@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "books",
   "items": [
     {
-      "title": "[단독] AI로 '딸깍 번역'하고 가짜 번역자까지…저자도 몰랐다",
-      "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
-      "source": "한겨레",
-      "published_iso": "2026-12-09T05:00:00+09:00",
-      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/896/780/imgdb/original/2026/1208/20261208503761.webp",
-      "excerpt": "Humanities publisher Geulhangari machine-translated the entire English original of its recent release 'Divided America' with AI and credited a fake translator with a fabricated résumé; the original author was not told.",
+      "title": "Dutch authors and journalists sue Meta over AI training",
+      "url": "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training",
+      "source": "IO+",
+      "published_iso": "2026-12-09T09:05:47Z",
+      "og_image": "https://ioplus.nl/api/media/file/pexels-hberganza-32266781.jpg",
+      "excerpt": "Dutch writers, journalists and translators are suing Meta, claiming it trained its AI on their work without permission or payment.",
       "tool": "Books",
       "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "An exclusive report that a named Korean publisher put out a fully AI-translated book under an invented translator. It is a concrete case behind the AI-translation disclosure debate, not more commentary."
+      "rationale": "A new lawsuit in a new country: Dutch writers, journalists and translators are taking Meta to court over AI training on their work. It turns September's protest at Meta's offices into a formal legal claim."
     },
     {
-      "title": "KADOKAWAとはてなの小説エディタ「RIKU」、誰でも参加できるオープンベータテスト開始 AIは代筆せず相談役に",
-      "url": "https://www.techno-edge.net/article/2026/12/08/5933.html",
-      "source": "TechnoEdge",
-      "published_iso": "2026-12-08T14:49:56+09:00",
-      "og_image": "https://www.techno-edge.net/imgs/ogp_f/36486.jpg",
-      "excerpt": "KADOKAWA and Hatena opened RIKU, a novel-writing editor where the AI acts as a sounding board rather than a ghostwriter, to an open beta: no invitation or application needed, with a free plan available.",
+      "title": "AI 번역 은폐한 출판사 글항아리 “신간 출간 중단…속죄할 것”",
+      "url": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
+      "source": "동아일보",
+      "published_iso": "2026-12-09T18:10:00+09:00",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135171648.2.jpg",
+      "excerpt": "After it emerged that Geulhangari had AI-translated a book and credited a fictional translator, the publisher's two co-CEOs apologized and announced it will suspend all new releases for the time being.",
       "tool": "Books",
       "category": "books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "A major Japanese publisher's AI writing editor is now open to everyone, and it is built so the AI advises but does not write. Writers can try it today."
+      "rationale": "The publisher at the center of the 12-09 fake-translator story has now acted formally: it is halting all new releases and its co-CEOs have apologized. Other publishers will feel the cost of hiding AI translation."
     },
     {
-      "title": "Wiley's Profits Rise in Q2 Despite Continued Decline in Learning",
-      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
-      "source": "Publishers Weekly",
-      "published_iso": "2026-12-08T12:00:00-05:00",
-      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133299-1.PNG",
-      "excerpt": "Wiley earned $26m in AI licensing revenue in the quarter (cumulative $150m+ since 2024), signed new AI deals in financial services and healthcare, and plans AI-powered platforms for corporate and academic customers.",
+      "title": "웹소설을 웹툰으로 뚝딱…노벨툰, 올인원 AI 웹툰 스튜디오 공개",
+      "url": "https://www.mt.co.kr/future/2026/12/07/2026120718005098052",
+      "source": "머니투데이",
+      "published_iso": "2026-12-07T21:45:00+09:00",
+      "og_image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120718005098052_1.jpg",
+      "excerpt": "AI content platform Noveltoon unveiled an all-in-one AI webtoon studio that turns a web-novel manuscript into a vertical-scroll webtoon and motion shorts in a single pipeline.",
       "tool": "Books",
       "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "Fresh quarterly figures show what AI content licensing is now worth to a major publisher: $26m this quarter and more than $150m since 2024, plus new deals in finance and healthcare."
+      "rationale": "A new product launch: one tool takes a web-novel manuscript to a vertical-scroll webtoon and motion shorts. It changes how small web-fiction studios adapt their IP."
     },
     {
-      "title": "How Do You Compare When it Comes to AI Discoverability? (Taming the Crocodile Update)",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
-      "source": "The Scholarly Kitchen",
-      "published_iso": "2026-12-08T10:30:30+00:00",
-      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_AI_third_research_discovery-scaled.png",
-      "excerpt": "Taming the Crocodile research on how AI research-discovery tools affect publishers' usage and visibility, plus GEO practices — with a benchmarking survey for publishers.",
+      "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "source": "ITmedia AI+",
+      "published_iso": "2026-12-09T11:39:28+09:00",
+      "og_image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048",
+      "excerpt": "Google added a manga-creation feature to Gemini Notebook, built on Nano Banana 3: users can specify the art style and edit panels after generation.",
       "tool": "Books",
       "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "New research on how AI discovery tools change publishers' usage and visibility, with GEO practices and an open benchmarking survey that publishers can take part in."
+      "rationale": "A new Gemini Notebook feature makes manga from your notes, with a chosen art style and edits after generation. It puts comic creation into a mainstream notebook tool."
     },
     {
-      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
-      "source": "ITmedia NEWS",
-      "published_iso": "2026-12-08T11:00:00+09:00",
-      "og_image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003743/10013921/2048",
-      "excerpt": "As Japanese books flow overseas as AI training data, the author examines how revenue is split in a RAG contract they signed themselves, and Visual Bank's 1-million-page manga dataset built with permission from manga artists and publishers, to ask how rights holders can actually be paid.",
+      "title": "Anne-Isabelle Tollet : soupçons d’IA et autres doutes sur son voyage en Corée du Nord",
+      "url": "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord",
+      "source": "ActuaLitté",
+      "published_iso": "2026-12-07T14:30:00+01:00",
+      "og_image": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a24d9625a792220361.png",
+      "excerpt": "Anne-Isabelle Tollet's immersive reportage 'Corée du Nord : Marathon en pays interdit' (Cherche Midi, Oct. 22) is under scrutiny: her trip itself is questioned, and the Pangram detector flags possible AI-written passages.",
       "tool": "Books",
       "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "A practical look at per-use payment for AI: a real RAG contract's revenue split and a 1-million-page manga dataset licensed by its creators. It shows how rights holders could be paid in practice."
+      "rationale": "A new case from a major French publisher: an AI detector has flagged a nonfiction reportage book whose trip is also in doubt. It tests how publishers check nonfiction when AI suspicion and fact-checking overlap."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.hani.co.kr/arti/society/labor/1291141.html": {
-        "verdict": "new",
-        "nearest": "https://www.thepublic.kr/news/articleView.html?idxno=326466",
-        "new_action": ""
-      },
-      "https://www.techno-edge.net/article/2026/12/08/5933.html": {
-        "verdict": "new",
-        "nearest": "https://forest.watch.impress.co.jp/docs/news/2160014.html",
-        "new_action": ""
-      },
-      "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html": {
+      "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training": {
         "verdict": "follow-up",
-        "nearest": "https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/100650-ai-research-drive-gains-at-wiley-in-fiscal-2026.html",
-        "new_action": "Wiley's Q2 results (released Dec 2026): $26m AI licensing revenue in the quarter, $150m+ cumulative since 2024, new AI deals in financial services and healthcare"
+        "nearest": "https://nltimes.nl/2026/09/28/authors-journalists-protest-facebook-headquarters-use-work-train-ai",
+        "new_action": "Lawsuit filed against Meta by Dutch writers, journalists and translators (the 10-01 card was a protest; the 12-02 National Post card was a separate Canadian suit)"
       },
-      "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/": {
+      "https://www.donga.com/news/Culture/article/all/20261209/135171647/2": {
+        "verdict": "follow-up",
+        "nearest": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+        "new_action": "Geulhangari formally suspends all new releases and its co-CEOs issue a public apology (12-09)"
+      },
+      "https://www.mt.co.kr/future/2026/12/07/2026120718005098052": {
         "verdict": "new",
-        "nearest": "https://scholarlykitchen.sspnet.org/2026/10/27/mcp-discovery/",
+        "nearest": "https://www.gukjenews.com/news/articleView.html?idxno=3758253",
         "new_action": ""
       },
-      "https://www.itmedia.co.jp/news/article/2612/08/2000003743/": {
+      "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/": {
+        "verdict": "follow-up",
+        "nearest": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/",
+        "new_action": "New manga-creation feature in Gemini Notebook (Nano Banana 3), with style selection and post-generation editing"
+      },
+      "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord": {
         "verdict": "new",
-        "nearest": "https://www.boersenblatt.net/news/boersenverein/verlagswissen-im-ki-chat-leitfaden-how-rag-erscheint-neuer-auflage-452333",
+        "nearest": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates or running stories: #1 Bookseller Bloomsbury £7.2m. It follows the 07-24 books card 'bloomsbury-lands-14m-in-anthropic-ai-settlement' and the 11-27 Verge 'Anthropic started paying out'. This is the receipt of a sum already announced, not a new decision, and the 12-08 curator dropped the same item for the same reason. #8 ALLi Spotify 21 markets duplicates the 11-19 Spotify newsroom card (likely-repeat). #13 Ichi the Killer was already carded in movies on 12-04 (orchestrator assignment). #18 ActuaLitte Australian writers is a reaction to the Joint Select Committee report already carded on 11-26 (no new decision). #6 Book Riot AI bots and libraries covers the same running story as the 11-07 CBC library-scraping-bots card; the 12-08 curator dropped a similar scraper feature. Avoided per brief: #4 Lit Hub and #5 Jane Friedman literary-prize AI suspicion (commentary, no formal decision; follows the 11-12 Caine Prize card). Lower-scored, not picked: #3 Good e-Reader 'Kindle using too much AI' (commentary on already-carded Ask This Book and Recaps), #7 kept, #9 Voice Over Herald Ramsey anecdote, #11 ITmedia JapanKnowledge interview, #15 PW literacy feature, #16 ActuaLitte Audible Q&A features (Audible AI carded 10-02 and 11-17), #17 ActuaLitte 'livres sans IA' analysis (follows the 11-27 Belgian label card). Cross-section: checked the books section of published_urls.json; none of the 5 picks' URLs appear. I could not grep other sections. Outlets: 5 distinct, 1 each."
+    "note": "Gemini manga pick: its history_match was the 11-23 Guardian Gödel-notebooks card, a spurious word match. The Gemini Notebook textbooks card (books, 11-02) is the closer predecessor, so it is named as nearest. Dropped: #2 TorrentFreak Anthropic/LibGen went to music under the cross-section assignment. #1 Bookseller Bloomsbury £7.2m first payment follows the 07-24 card 'bloomsbury-lands-14m-in-anthropic-ai-settlement' and the 11-27 Verge payout card. It is the receipt of a sum already announced, and the 12-09 curator dropped it for the same reason. #7 Hani publishing-union statement is the same Geulhangari story as #8; #8 was kept because the publisher's halt is the formal action, while the union statement is a reaction. #4 Lit Hub Caine Prize essay is commentary following the 11-12 BBC Caine card. #13 ABC Australia lawyers' warning is a reaction to proposed changes that follow the 11-26 Joint Select Committee card, with no new decision. #10 Book Riot library bots repeats the 11-07 CBC scraper story in roundup form. Lower-scored, not picked: #5 Good e-Reader Kindle (commentary), #6 Voice Over Herald Ramsey anecdote, #9 Jane Friedman voice cloning (paywalled, no image), #11 Chosun OSMU trend piece, #12 Kyunghyang ghost-references series (academic papers, follows the 11-30 Kyunghyang card), #15 Stellaan Mithril (second Korean webtoon-to-video tool; Noveltoon preferred for diversity). Cross-section: all 5 URLs checked against the books section of published_urls.json; none present. Per the orchestrator brief, none of the picks clash with another section. Outlets: 5 distinct, 1 each."
   }
 }

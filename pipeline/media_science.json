@@ -1,7 +1,30 @@
-{"date":"2026-12-09","section":"science","media":[
-{"id":"cellgemma-deepmind-cell-response","type":"video","src":"pipeline/media/cellgemma-deepmind-cell-response.mp4","poster":"pipeline/media/cellgemma-deepmind-cell-response.jpg"},
-{"id":"coevfold-warwick-alphafold-check","type":"image","src":"pipeline/media/coevfold-warwick-alphafold-check.jpg"},
-{"id":"cucrzr-ml-copper-alloy-wire","type":"image","src":"pipeline/media/cucrzr-ml-copper-alloy-wire.png"},
-{"id":"lunar-crater-age-symbolic-regression","type":"image","src":"pipeline/media/lunar-crater-age-symbolic-regression.png"},
-{"id":"visnet-pima-biomolecular-forcefield","type":"image","src":"pipeline/media/visnet-pima-biomolecular-forcefield.png"}
-]}
+{
+  "date": "2026-12-10",
+  "section": "science",
+  "media": [
+    {
+      "id": "science-molecule-one-gemini-coupling",
+      "type": "image",
+      "src": "pipeline/media/science-molecule-one-gemini-coupling.jpg"
+    },
+    {
+      "id": "science-claude-tess-tno2",
+      "type": "image",
+      "src": "pipeline/media/science-claude-tess-tno2.png"
+    },
+    {
+      "id": "science-nboi2-triple-detector",
+      "type": "svg"
+    },
+    {
+      "id": "science-gan-raman-graphene",
+      "type": "image",
+      "src": "pipeline/media/science-gan-raman-graphene.jpg"
+    },
+    {
+      "id": "science-michigan-phononic-metastructure",
+      "type": "image",
+      "src": "pipeline/media/science-michigan-phononic-metastructure.jpg"
+    }
+  ]
+}

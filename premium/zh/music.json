@@ -13320,6 +13320,140 @@
           "x": "Suno还在规划一项名为“Linear Notes”的功能，即用户可与平台、厂牌或合作者分享的只读链接，但无法保证平台会接受这些链接或该标签作为证据。Bandcamp和iHeartRadio已禁止AI音乐，Tidal表示将移除AI音乐，并称其中94%的曲目来自Suno。"
         }
       ]
+    },
+    "music/music-neutune-rbw-mixaudio": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+        },
+        {
+          "t": "p",
+          "x": "由Lee Soo-man支持的AI音乐公司Neutune与K-pop公司RBW签署授权协议，将RBW及其旗下包括DSP Media在内的关联厂牌曲库引入Neutune的授权AI混音平台MixAudio。"
+        },
+        {
+          "t": "p",
+          "x": "MAMAMOO、OH MY GIRL、KARD和ONEWE的粉丝将可以混音他们的音乐。权利人会“在生成的那一刻”被识别并署名，在混音生成时获得报酬，并在原始录音和AI-generated混音被播放时再次获得报酬。"
+        },
+        {
+          "t": "p",
+          "x": "Neutune还与拥有超过35,000首歌曲版权的Beyond Music启动试点，测试MixAudio及其B2B平台musicDNA在授权AI混音、权利归属、版权侵权检测以及AI-generated内容检测方面的表现。"
+        },
+        {
+          "t": "p",
+          "x": "musicDNA将完整曲目分为人类创作、AI-generated或混合类型。Neutune称，它能以98.7%的准确率识别制作曲目所用的AI模型及其版本。"
+        },
+        {
+          "t": "p",
+          "x": "Beyond Music CEO Jinwoo Jo表示：“只有授权与保护齐头并进，AI才能为音乐IP创造持久价值。”"
+        }
+      ]
+    },
+    "music/music-tidal-ban-lawsuit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Alabama州词曲作者Mark Douglas Grissom于12月7日对Tidal提起联邦诉讼，以保护约400首歌曲免受该平台对完全由AI生成（fully AI-generated）音乐的禁令影响。两天后，Tidal就计划开始下架此类曲目。"
+        },
+        {
+          "t": "p",
+          "x": "Grissom称，歌词由他本人创作，人声和器乐则使用Suno生成；他为歌词主张了版权，并明确排除了软件生成的声音。他希望法官阻止Tidal及其母公司Block删除他的作品，或将其排除在版税支付之外。"
+        },
+        {
+          "t": "p",
+          "x": "Tidal在11月宣布，已将约2700万首曲目标记为完全由AI生成（wholly AI-generated），并将其移出版税池。"
+        },
+        {
+          "t": "video",
+          "yt": "OzZr5Csmvxg"
+        },
+        {
+          "t": "p",
+          "x": "Grissom还起诉了Suno，并提议采用署名“Human-authored lyrics and composition; software-rendered vocals and instrumentation.”。他估算每首歌损失$150,000，合计6000万美元，并请求法院将其提高至三倍，即1.8亿美元。"
+        }
+      ]
+    },
+    "music/music-ifpi-sweden-labels": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+        },
+        {
+          "t": "p",
+          "x": "IFPI Sweden的Music Engagement Sweden 2026调查显示，80%的受访者希望AI创作的音乐被明确标注，高于2023年的65%；77%的人认为人类创造力对音乐创作不可或缺。"
+        },
+        {
+          "t": "p",
+          "x": "75%的人认为未经授权不应使用艺人的音乐或声音训练AI，2025年和2023年这一比例分别为72%和61%。74%的人希望限制AI可做的事，2023年为57%。"
+        },
+        {
+          "t": "p",
+          "x": "62%的人希望能通过流媒体服务中的设置完全屏蔽AI-generated音乐，60%的人认为主要由AI生成的音乐不应进入排行榜。过去一个月中，18%的人用AI工具创作过音乐，2025年为19%。"
+        },
+        {
+          "t": "p",
+          "x": "IFPI Sweden CEO Ludvig Werner表示：“瑞典音乐听众显然重视人类的创造力。”"
+        }
+      ]
+    },
+    "music/music-komca-ai-training-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+          "cap": "韩国音乐著作权协会"
+        },
+        {
+          "t": "p",
+          "x": "社团法人韩国音乐著作权协会（以下简称音著协）会长Lee Si-ha强调，有必要针对100% AI生成歌曲建立人类创作者补偿金制度。Lee会长于3日在首尔一所大学以“AI技术发展带来的音乐创作环境变化与著作权的未来”为题发表特别演讲。"
+        },
+        {
+          "t": "p",
+          "x": "没有人类创作贡献的100% AI生成物不受著作权保护，音著协和海外主要音乐著作权团体也将其排除在登记对象之外。但Lee会长强调：“仅仅将AI生成歌曲排除在登记对象之外，并不能实现对创作者的完整保护”，“现在是时候讨论如何让AI所学习音乐的创作者获得正当报酬了”。"
+        },
+        {
+          "t": "p",
+          "x": "Lee会长提出了覆盖AI音乐训练与流通全过程的新型创作者补偿体系：AI企业在用音乐作品进行训练时应依法取得使用许可并支付著作权使用费，音乐平台则应将通过流通AI生成物获得的部分收益返还给原有创作者。他补充说，有必要考虑引入“平台流通收益补偿金”等新权利。"
+        },
+        {
+          "t": "p",
+          "x": "Lee会长还介绍了通过技术检测、专家审核及创作过程说明等多阶段核查来防止虚假登记的方案。音著协计划根据会员听证会和国会研讨会等征求意见的结果，进一步完善相关标准草案。"
+        }
+      ]
+    },
+    "music/magenta-realtime3-accompany": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+        },
+        {
+          "t": "p",
+          "x": "今天，我们推出 Magenta RealTime 3（MRT3），这是一款面向现场伴奏的开放权重本地音乐模型。MRT3 持续处理输入的音频流并随之演奏，动态适应和声与节奏的变化，同时遵循风格与角色引导。"
+        },
+        {
+          "t": "p",
+          "x": "此前的模型侧重于风格和 MIDI 控制。有了 MRT3，任何现场音频流都能成为控制手段。接入乐器、哼一段旋律，或输入 DAW 的输出，MRT3 都会实时回应。"
+        },
+        {
+          "t": "img",
+          "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+          "cap": "Grammy 获奖小提琴家、作曲家 Charles Yang 在 Google Zeitgeist 上与 MRT3 同台演出"
+        },
+        {
+          "t": "p",
+          "x": "为打造 MRT3，团队与 Grammy 获奖小提琴家、作曲家 Charles Yang 合作。早期原型过于偏向简单模仿时，他们推动模型展开更多音乐对话与你来我往的互动。"
+        },
+        {
+          "t": "p",
+          "x": "MRT3 是一个全双工音频到音频模型（2.3B 参数，40 ms 帧），会预测未来 320 ms 的内容以与输入保持同步。一项机制可解释性研究发现，它会明确地分别追踪自身与搭档的时间节奏。"
+        },
+        {
+          "t": "p",
+          "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
+        }
+      ]
     }
   }
 }

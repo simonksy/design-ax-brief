@@ -7250,6 +7250,122 @@
           "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
         }
       ]
+    },
+    "medicine/doximity-scribe-prior-auth": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "该功能会告诉医疗服务提供者应在临床记录中补充哪些细节，以符合保险公司的预授权政策，目标是简化事先审批流程。"
+        },
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+          "cap": "Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Doximity的新功能名为PayerProof，内嵌于其环境式AI记录工具中；公司称该工具已在超过190家医疗系统部署。它会将记录工具生成的病历与保险公司的预授权要求进行比对，并建议补充的细节——例如某个Cigna计划对特定治疗要求提供的基因检测日期，Doximity临床AI合作副总裁Dr. Kamal Menghrajani表示。"
+        },
+        {
+          "t": "p",
+          "x": "“如果我们能帮助医生第一次就弄清需要什么，流程就会真正简化，并有望让患者更快获得所需的治疗，”她说。是否采纳建议由临床医生决定；保险公司发布新政策时，该功能会自动更新。"
+        },
+        {
+          "t": "p",
+          "x": "Humana、Abridge和Suki也在将AI应用于预授权，整个行业正赶在1月1日截止日期前达标——该规定要求受政府监管的支付方使用APIs进行电子预授权。"
+        }
+      ]
+    },
+    "medicine/mit-csail-antidepressant-sensor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+          "cap": "照片插画：一名熟睡的男子，周围有代表呼吸的线条和数字节点符号"
+        },
+        {
+          "t": "p",
+          "x": "约一半重度抑郁症患者在开始用药后六个月内就不再按处方服药。MIT CSAIL研究人员在Nature Biomedical Engineering（Dec. 1）上报告称，他们的AI系统能从睡眠呼吸中识别抗抑郁药使用迹象，呼吸数据由一款利用无线信号的无接触卧室传感器记录。"
+        },
+        {
+          "t": "p",
+          "x": "该模型先学会根据呼吸预测脑活动（EEG），再由第二个组件据此识别抗抑郁药使用。在六个数据集中来自20,552人的62,606个夜晚睡眠数据上测试，它区分有无使用抗抑郁药的夜晚的准确率约为84%（在未见过的数据集上为87%），SSRIs约为90%，SNRIs为95%。"
+        },
+        {
+          "t": "p",
+          "x": "“对于一名有详细给药记录的参与者，大约连续四个夜晚的数据就足以可靠地检测到剂量变化，”第一作者Ali Mirzazadeh说。精神科医生可借此及早获得患者可能已停药的信号。该研究为回顾性研究；“要主张因果关系，需要进行前瞻性研究。”"
+        }
+      ]
+    },
+    "medicine/cydar-aorta-aneurysm-3d": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "根据在Southern Surgical Association第138届年会上公布的数据，一种AI-based的三维主动脉瘤测量方法，在血管腔内动脉瘤修复术（EVAR）后，可能比传统2D直径指标识别出明显更多正在扩大的动脉瘤囊。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员评估了Cydar Medical的深度学习Whole Aorta Model，该模型可在非增强CT上自动分割主动脉外壁，并计算3D瘤囊体积。分析纳入了3,508名患者的超过13,000次post-EVAR CT扫描。"
+        },
+        {
+          "t": "p",
+          "x": "体积分析对晚期扩大的预测更好（AUC 0.868 vs. 0.805）。基于九个月时的扫描，它识别出333个扩大的瘤囊，直径法为200个，且敏感性（82% vs. 62.5%）和阳性预测值（64.4% vs. 48.1%）更高。"
+        },
+        {
+          "t": "p",
+          "x": "“动脉瘤是三维结构，但几十年来我们一直用一把二维的尺子来监测它，”第一作者Hernan Bazan, MD说。该研究并未确定调整监测时间表能否改善结局。"
+        }
+      ]
+    },
+    "medicine/oura-arpah-heart-failure": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Oura智能戒指将用于研究可穿戴设备数据如何帮助心力衰竭患者。"
+        },
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+          "cap": "智能戒指制造商Oura将参与ARPA-H一项开发心脏护理AI工具的项目。图片由Oura提供"
+        },
+        {
+          "t": "p",
+          "x": "ARPA-H于九月授出首批合同，用于构建支持心脏病治疗的智能体AI系统。Oura将加入这一名为Advocate的项目，测试其可穿戴设备能否检测与心力衰竭相关的体液潴留。"
+        },
+        {
+          "t": "p",
+          "x": "Oura将与Wake Forest University School of Medicine合作，对最多400名心力衰竭患者开展为期一年的观察性研究。数据将用于开发一款在就诊前提示可能存在充血的工具，并可能为未来的FDA申报提供依据。Oura还将协助制定在智能体AI架构中共享可穿戴数据的标准。"
+        },
+        {
+          "t": "p",
+          "x": "“及早发现心衰加重，能让护理团队在症状加重前有机会干预，这将为患者带来实质性的改变，”Oura首席医疗官Dr. Ricky Bloomfield说。ARPA-H估计，若整个Advocate项目取得成功，可节省$28B 成本。"
+        }
+      ]
+    },
+    "medicine/medlog-protocol-nature": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "现代计算机系统依赖 syslog——一种在异构基础设施中记录关键事件的通用协议。快速扩张的医疗 AI 技术栈却没有对应物：目前没有标准方式记录这些模型如何、何时、由谁、为谁使用，因而难以衡量真实世界中的性能与结局、发现不良事件，或识别偏倚与数据集漂移。"
+        },
+        {
+          "t": "p",
+          "x": "作者提出了 MedLog，一种面向医疗 AI 的事件级日志协议。每当 AI 模型与人、另一种算法或自动化工作流交互时，MedLog 都会生成一条包含九个核心字段的记录：标头、模型、用户、对象、输入、产物、输出、结局和反馈。"
+        },
+        {
+          "t": "p",
+          "x": "MedLog 已在美国、瑞士和越南的四个部署场景中应用：ICU 病情恶化预测、基于可穿戴设备信号的破伤风进展监测、脓毒症质量报告自动化，以及患者就诊预测。记录捕捉到了就诊预测在恶劣天气期间的 AI 性能下降，以及 ICU 恶化警报发出后实验室检测的增加。"
+        },
+        {
+          "t": "p",
+          "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
+        }
+      ]
     }
   }
 }

@@ -15260,6 +15260,148 @@
           "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
         }
       ]
+    },
+    "gadgets/rivian-claude-openai-voice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "自動車メーカー各社が車両へのAI機能搭載を急ぐなか、Rivianは業界の最大手であるOpenAIとAnthropicを取り込む。同社は本日、両AI研究所のモデル、すなわちOpenAIのGPT-Live音声モデルとAnthropicのClaudeを、自社のRivian Intelligenceソフトウェアプラットフォームに統合すると発表した。"
+        },
+        {
+          "t": "p",
+          "x": "ドライバーはClaudeと自然に会話し、仕事のメッセージの要約と送信、デジタルカートへの食料品の追加、週末の予定づくりといった生産性タスクや日々の用事をこなせる。Rivianの音声アシスタントは、より滑らかな対話型のリクエストにGPT-Liveを使い、新たなStarbucks連携により音声でコーヒーを注文できるようになる。"
+        },
+        {
+          "t": "p",
+          "x": "Rivianは独自開発のRAP1（Rivian Autonomy Processor）チップが量産に入ったことも明らかにした。同社の見積もりでは、このチップのニューラルエンジンは毎秒800兆回の演算（TOPS）が可能で、第三世代のコンピュートモジュールはデータのスパース性を活用して1,600 INT8 TOPSに達する。"
+        },
+        {
+          "t": "p",
+          "x": "Rivianはすでに従業員の車両で新チップを試験しており、2027年に顧客向けに展開する計画だ。STAR Inference CardはRAP1のシリコンをデータセンターのサーバーラックに直接組み込み、自動運転のエッジケースを学習・検証するための1:1のテスト環境をつくる。"
+        }
+      ]
+    },
+    "gadgets/hp-elitepad-ai-tablet": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
+          "cap": "無機質な白いテーブルに置かれたHP ElitePad G2iタブレットの側面。"
+        },
+        {
+          "t": "p",
+          "x": "HPは水曜日、Amplifyカンファレンスで多数の新製品を発表した。AIソフトウェアと高負荷処理向けのPCsに重点を置いている。価格情報はまだ明らかになっていない。"
+        },
+        {
+          "t": "p",
+          "x": "ElitePad 1000 G2の発売から十年以上がたった。今回、HPのビジネス向けタブレットのラインアップが13-inchのElitePad G2iで復活する。HPは、Intel Core Ultraのシリコンとベイパーチャンバー冷却により、外出先でAI-assistedのワークフローに使える選択肢になるとアピールする。スマートペンとキーボードケースに接続でき、過酷な環境向けのフィールドケースも用意する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
+          "cap": "HP EliteBook X G3i（右）と、その2-in-1版であるEliteBook X Flip G3i（左）。"
+        },
+        {
+          "t": "p",
+          "x": "14-inchのEliteBook X G3iは、エージェント型AIソフトウェアに向けたビジネス向けの入門機と位置づけられ、新しいHP Wolf AIのサンドボックス型セキュリティソフトウェアを搭載する。コンバーチブル型のEliteBook X Flip G3iはほぼ同じ仕様だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
+          "cap": "HP ZBook Ultra G3a（左）とHP Z2 Mini G3（右）。"
+        },
+        {
+          "t": "p",
+          "x": "14-inchのAMD-basedワークステーションZBook Ultra G3aは最大192GBのRAMを備え、AIを多用するユーザーが複数のLLMsをローカルで動かせるよう設計されている。HPの新しいDynamic Computeソフトウェアは、複数のAIエージェントを動かすユーザーが負荷の高い処理をローカルのコンピューター間で分散できるようにする。"
+        }
+      ]
+    },
+    "gadgets/google-home-gemini-pet-memory": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "最新のGoogle Homeアップデートが、Gemini、Nest、アプリの更新とともに配信されている。Google WalletのHomeキーは広く展開され、AIエージェントとのHome MCP連携も改善される。"
+        },
+        {
+          "t": "p",
+          "x": "Google HomeはGemini for Homeによる情報の保存に対応した。犬の名前や家の中の特定の物の場所といった重要な情報を覚えるよう頼めるほか、複数のユーザーにまたがる既定の設定もできる。この情報は、（名前で指定した）犬の居場所や、車が私道にあるかといった「個人向けカメラ検索」に使える。"
+        },
+        {
+          "t": "p",
+          "x": "この機能は米国のGoogle Home Premium加入者に限られるが、Gemini for Homeは12月15日からブラジル、コロンビア、インド、シンガポール、韓国、台湾に拡大する。"
+        },
+        {
+          "t": "p",
+          "x": "修正点としては、Nest CamとDoorbell機器向けGoogle Homeアプリで、特に複数のカメラフィードのタイルを同時に表示した際に出ていた「Live video unavailable」エラーの減少がある。Nest Thermostatの利用者は、推定の省エネ量（USとカナダのみ）を確認でき、HVACシステムの電源が落ちると通知を受け取れるようになった。"
+        }
+      ]
+    },
+    "gadgets/edifier-lolli-spark-earbuds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
+          "cap": "Edifier Lolli Sparkイヤホン"
+        },
+        {
+          "t": "p",
+          "x": "Edifierは中国でLolli Sparkイヤホンを発売した。サードパーティーブランドのインイヤー型イヤホンとして初めて、従来のBluetoothに加えてNearLink接続に対応する。価格はJD.comで379元（$56）だ。"
+        },
+        {
+          "t": "p",
+          "x": "HiSiliconのオーディオチップがBluetooth 6.0とNearLink SLE 2.0の両方に対応する。Edifierによると、NearLinkモードでは最大100メートルの通信距離と、L2HC 4.0コーデックによる2.3Mbpsの伝送で48kHz/24-bitのロスレスオーディオを実現する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
+          "cap": "Edifier Lolli Sparkイヤホン"
+        },
+        {
+          "t": "p",
+          "x": "アダプティブANCは周囲の音を最大50dB低減し、AI-assistedのノイズ低減機能が通話中の声と背景ノイズを分離する。バッテリー駆動時間は、BluetoothモードでANCをオフにした場合に約11時間（ケース込みで36時間）だ。"
+        },
+        {
+          "t": "p",
+          "x": "EdifierはAIソフトウェア機能として、DoubaoとDeepSeekの言語モデルを使う翻訳ツールやQ&A機能を組み込んだ。イヤホンはIP54-ratedで、カラーはJade Black、Pearl White、Sky Blueを用意する。"
+        }
+      ]
+    },
+    "gadgets/nothing-ear-note-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+        },
+        {
+          "t": "p",
+          "x": "メモリや部品の価格上昇でスマートフォン市場が減速するなか、Nothingは初のAIデバイスで事業の多角化を図る。会議を録音して書き起こせる$199のイヤホンで、PlaudやPocketといったメモ取り製品がひしめく分野に参入する。"
+        },
+        {
+          "t": "p",
+          "x": "CEOのCarl Peiは、Nothingはプロシューマー向けの文脈に応じた製品を求め、ペンダントではなく既存のフォームファクターを選んだと述べた。「毎日身につけ、毎日充電しなければならないまったく新しいものの使い方を、ユーザーに教え込むのはやめよう」。"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+          "cap": "Image Credits: Nothing"
+        },
+        {
+          "t": "p",
+          "x": "アルミ製ケースは角ばったレトロなテープレコーダー風で、TalkとRecordのボタンを備える。Super Micsは最大5メートル(16フィート)離れた音声を拾う。連携アプリEssential(iOS、Android、Mac、web)は会議を書き起こして要約し、アクションアイテムを抽出する。要約テンプレートは六種類ある。通話中はインジケーターランプと音声アラートで録音を知らせるが、対面の会話を同意なく録音することを防ぐ仕組みはない。"
+        },
+        {
+          "t": "p",
+          "x": "ケースは512 MBに53時間分の録音を保存でき、一度の充電で28時間録音できる。NothingはEssential向けのMCP連携を公開し、Granolaとの提携も発表した。価格は$199(£179)で、毎月300分の無料書き起こし枠が付く。プランは年$69.99(1,200分)または年$149.99(無制限)で、発売時の購入者は12か月間無制限を無料で使える。"
+        }
+      ]
     }
   }
 }

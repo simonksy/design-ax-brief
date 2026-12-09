@@ -7250,6 +7250,122 @@
           "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
         }
       ]
+    },
+    "medicine/doximity-scribe-prior-auth": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La función indicará a los profesionales qué detalles añadir a las notas clínicas para ajustarlas a las políticas de autorización previa de las aseguradoras, con el objetivo de agilizar el proceso de aprobación previa."
+        },
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+          "cap": "Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "La nueva función de Doximity, llamada PayerProof, está integrada en su escriba AI ambiental, que según la empresa se ha implantado en más de 190 sistemas de salud. Contrasta las notas generadas por el escriba con los requisitos de autorización previa de las aseguradoras y sugiere detalles que añadir; por ejemplo, la fecha de una prueba genética que un plan de Cigna exige para cierto tratamiento, explicó la Dr. Kamal Menghrajani, vicepresidenta de alianzas de AI clínica de Doximity."
+        },
+        {
+          "t": "p",
+          "x": "“Si podemos ayudar a los médicos a entender lo que se necesita desde la primera vez, realmente agilizará las cosas y, con suerte, los pacientes recibirán mucho antes la atención que necesitan”, dijo. Los clínicos deciden si aceptan las sugerencias, y la función se actualiza automáticamente cuando las aseguradoras publican nuevas políticas."
+        },
+        {
+          "t": "p",
+          "x": "Humana, Abridge y Suki también aplican AI a la autorización previa, mientras el sector se apresura a cumplir el plazo del 1 de enero que obliga a los pagadores regulados por el gobierno a usar APIs para la autorización previa electrónica."
+        }
+      ]
+    },
+    "medicine/mit-csail-antidepressant-sensor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+          "cap": "Fotoilustración de un hombre dormido con líneas que representan la respiración y símbolos de nodos digitales a su alrededor"
+        },
+        {
+          "t": "p",
+          "x": "Aproximadamente la mitad de las personas con depresión mayor deja de tomar la medicación según lo prescrito en los seis meses posteriores a empezarla. Investigadores de MIT CSAIL informan en Nature Biomedical Engineering (1 de diciembre) de que su sistema de AI puede detectar señales del uso de antidepresivos a partir de la respiración durante el sueño, registrada por un sensor de dormitorio sin contacto que usa señales inalámbricas."
+        },
+        {
+          "t": "p",
+          "x": "El modelo aprendió a predecir la actividad cerebral (EEG) a partir de la respiración y luego un segundo componente la usó para detectar el uso de antidepresivos. Probado con 62,606 noches de sueño de 20,552 personas en seis conjuntos de datos, distinguió las noches con y sin antidepresivos alrededor del 84% de las veces (87% en un conjunto no visto), cerca del 90% con SSRIs y el 95% con SNRIs."
+        },
+        {
+          "t": "p",
+          "x": "“En un participante con registros detallados de dosis, unas cuatro noches consecutivas de datos bastaron para detectar de forma fiable un cambio de dosis”, afirma el autor principal, Ali Mirzazadeh. Un psiquiatra podría recibir una señal temprana de que un paciente quizá dejó su medicación. El estudio fue retrospectivo; “Para afirmar una relación causal, se necesita un estudio prospectivo”."
+        }
+      ]
+    },
+    "medicine/cydar-aorta-aneurysm-3d": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Un método AI-based para medir los aneurismas aórticos en tres dimensiones podría identificar bastantes más sacos aneurismáticos en expansión que las métricas convencionales de diámetro 2D tras la reparación endovascular de aneurismas (EVAR), según datos presentados en la 138.ª Sesión Anual de la Southern Surgical Association."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores evaluaron el Whole Aorta Model de aprendizaje profundo de Cydar Medical, que segmenta automáticamente la pared aórtica externa y calcula el volumen 3D del saco a partir de una CT sin contraste. El análisis incluyó más de 13,000 CT post-EVAR de 3,508 pacientes."
+        },
+        {
+          "t": "p",
+          "x": "El análisis volumétrico predijo mejor la expansión tardía (AUC 0.868 vs. 0.805). Con las imágenes a los nueve meses, identificó 333 sacos en expansión, frente a 200 por diámetro, con mayor sensibilidad (82% vs. 62.5%) y valor predictivo positivo (64.4% vs. 48.1%)."
+        },
+        {
+          "t": "p",
+          "x": "“Un aneurisma es una estructura tridimensional y, sin embargo, durante décadas lo hemos vigilado con una sola regla bidimensional”, dijo el autor principal, Hernan Bazan, MD. El estudio no determinó si cambiar los calendarios de vigilancia mejora los resultados."
+        }
+      ]
+    },
+    "medicine/oura-arpah-heart-failure": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los anillos inteligentes de Oura se usarán para estudiar cómo los datos de wearables pueden ayudar a las personas que viven con insuficiencia cardiaca."
+        },
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+          "cap": "El fabricante de anillos inteligentes Oura participará en un proyecto de ARPA-H para desarrollar herramientas de AI para la atención cardiaca. Cortesía de Oura"
+        },
+        {
+          "t": "p",
+          "x": "ARPA-H adjudicó en septiembre los primeros contratos para construir un sistema de AI agéntica que apoye el tratamiento de las enfermedades cardiacas. Oura se suma al programa, llamado Advocate, para probar si sus wearables pueden detectar la acumulación de líquido asociada a la insuficiencia cardiaca."
+        },
+        {
+          "t": "p",
+          "x": "Oura colaborará con la Wake Forest University School of Medicine en un estudio observacional de hasta 400 pacientes con insuficiencia cardiaca durante un año. Los datos servirán para desarrollar una herramienta que alerte de una posible congestión antes de una consulta clínica y podrían respaldar una eventual solicitud ante la FDA. Oura también ayudará a crear un estándar para compartir datos de wearables en una arquitectura de AI agéntica."
+        },
+        {
+          "t": "p",
+          "x": "“Detectar a tiempo las exacerbaciones de la insuficiencia cardiaca marcaría una diferencia significativa para los pacientes, porque daría a los equipos asistenciales la oportunidad de intervenir antes de que los síntomas se agraven”, dijo el director médico de Oura, Dr. Ricky Bloomfield. ARPA-H calcula que, si tiene éxito, el programa Advocate en su conjunto podría generar ahorros de $28B en costos."
+        }
+      ]
+    },
+    "medicine/medlog-protocol-nature": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los sistemas informáticos modernos dependen de syslog, un protocolo universal que registra eventos críticos en infraestructuras heterogéneas. La pila de IA de la medicina, en rápido crecimiento, no tiene un equivalente: no existe una forma estándar de registrar cómo, cuándo, por quién y para quién se usan estos modelos, lo que dificulta medir el rendimiento y los resultados en el mundo real, detectar eventos adversos o identificar sesgos y la deriva de los conjuntos de datos."
+        },
+        {
+          "t": "p",
+          "x": "Los autores presentan MedLog, un protocolo para el registro de la IA médica a nivel de evento. Cada vez que un modelo de IA interactúa con una persona, otro algoritmo o un flujo de trabajo automatizado, MedLog crea un registro con nueve campos básicos: encabezado, modelo, usuario, objetivo, entradas, artefactos, salidas, resultados y retroalimentación."
+        },
+        {
+          "t": "p",
+          "x": "MedLog se aplicó en cuatro implantaciones en Estados Unidos, Suiza y Vietnam: predicción del deterioro en la ICU (unidad de cuidados intensivos), seguimiento de la progresión del tétanos a partir de señales de dispositivos portátiles, informes automatizados de calidad sobre sepsis y predicción de la asistencia de pacientes. Los registros captaron una degradación del rendimiento de la IA durante fenómenos meteorológicos severos en la predicción de asistencia y un aumento de las pruebas de laboratorio tras las alertas de deterioro en la ICU."
+        },
+        {
+          "t": "p",
+          "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
+        }
+      ]
     }
   }
 }

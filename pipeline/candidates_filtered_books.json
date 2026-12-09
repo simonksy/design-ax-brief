@@ -1,20 +1,19 @@
 {
   "section": "books",
-  "now_iso": "2026-12-08T22:01:12Z",
+  "now_iso": "2026-12-09T22:01:08Z",
   "window_hours": 336,
-  "expansion_note": "Feeds-first harvest (outlet RSS + Google News RSS); 3 WebSearch used. Added Japanese terms (許諾済み漫画データセット, 小説エディタ AI, Gemini Notebook comics), Korean AI 번역 출판 표기 / 딸깍 번역, Wiley AI licensing. Off-list: techno-edge.net (RIKU).",
   "items": [
     {
       "title": "Bloomsbury receives £7.2m in first Anthropic settlement",
       "url": "https://www.thebookseller.com/news/bloomsbury-receives-72m-in-first-anthropic-settlement",
       "source": "The Bookseller",
-      "published_iso": "2026-12-07T08:45:00Z",
-      "excerpt": "Harry Potter publisher Bloomsbury has received £7.2m ($9.3m) as the first payment from Anthropic's $1.5bn class settlement over pirated books used to train Claude — the first confirmed publisher-level payout figure.",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Anthropic-c-gguy_Shutterstock.com.jpg",
-      "keyword": "AI copyright authors",
       "category": "books",
+      "published_iso": "2026-12-07T08:45:00Z",
+      "excerpt": "Bloomsbury has received £7.2m ($9.3m) in the first Anthropic settlement.",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Anthropic-c-gguy_Shutterstock.com.jpg",
+      "note": "Also ActuaLitte 12-08 https://actualitte.com/article/135732/droit-justice/livres-pirates-anthropic-verse-7-2-millions-a-l-editeur-de-harry-potter",
       "history_match": {
-        "score": 0.263,
+        "score": 0.284,
         "date": "2026-11-27",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1043087/anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
         "title": "Anthropic has started paying out its copyright settlement to authors",
@@ -22,36 +21,43 @@
       }
     },
     {
-      "title": "[단독] AI로 '딸깍 번역'하고 가짜 번역자까지…저자도 몰랐다",
-      "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
-      "source": "한겨레",
-      "published_iso": "2026-12-09T05:00:00+09:00",
-      "excerpt": "인문·사회과학 출판사 글항아리가 최근 출간한 '분열하는 미국'의 영어 원문 전체를 AI로 번역하고 허위 경력의 가짜 번역가를 내세운 것으로 확인됐다. 원저자도 몰랐다.",
-      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/896/780/imgdb/original/2026/1208/20261208503761.webp",
-      "keyword": "AI literary translation",
-      "category": "books"
+      "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+      "source": "TorrentFreak",
+      "category": "books",
+      "published_iso": "2026-12-09T09:25:33+00:00",
+      "excerpt": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit pos",
+      "og_image": "https://torrentfreak.com/images/court-pixels.png",
+      "note": "Music publishers' suit vs Anthropic; books angle = LibGen pirated-book library."
     },
     {
-      "title": "The Amazon Kindle is using too much AI",
-      "url": "https://goodereader.com/blog/kindle/the-amazon-kindle-is-using-too-much-ai",
-      "source": "Good e-Reader",
-      "published_iso": "2026-12-08T02:23:51+00:00",
-      "excerpt": "Amazon's Kindle ecosystem now leans heavily on generative AI, from a storefront full of undisclosed AI-written books to built-in reading features like Recaps and Ask This Book.",
-      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/07212128/Main-Slate-Kindle-Alpine-Sky-Aluminum.jpg",
-      "keyword": "AI reading assistant",
-      "category": "books"
+      "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "source": "ITmedia AI+",
+      "category": "books",
+      "published_iso": "2026-12-09T11:39:28+09:00",
+      "excerpt": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。（1/2 ページ）",
+      "og_image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048",
+      "note": "Same story also at Impress Watch https://www.watch.impress.co.jp/docs/news/2163294.html",
+      "history_match": {
+        "score": 0.153,
+        "date": "2026-11-23",
+        "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+        "title": "'Ahead of his time': AI helps unlock discoveries hidden in notebooks of man who transformed maths",
+        "band": "related"
+      }
     },
     {
       "title": "Whose Language? On Literary Prizes in the Age of AI",
       "url": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/",
       "source": "Literary Hub",
+      "category": "books",
       "published_iso": "2026-12-08T09:00:40+00:00",
-      "excerpt": "After 2026 Caine Prize winner Simbarashe Steyn Kundizeza was accused of AI-generated writing, an essay asks how prizes judge language — and whose English gets flagged as 'AI-like'.",
+      "excerpt": "Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of literary prize-winners accused of AI-generated writing was …",
       "og_image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-04T145608.210.png",
-      "keyword": "AI manuscript",
-      "category": "books",
+      "note": "Essay on Caine Prize AI accusations; Caine exoneration already carded - analysis angle only.",
       "history_match": {
-        "score": 0.212,
+        "score": 0.25,
         "date": "2026-11-12",
         "url": "https://www.bbc.co.uk/news/articles/cmglr260z7eko",
         "title": "Caine Prize for African writing finds 'no evidence' winning story was AI generated",
@@ -59,219 +65,158 @@
       }
     },
     {
-      "title": "More literary prize winners carry suspected AI use. Do experts prefer AI writing?",
-      "url": "https://janefriedman.com/more-literary-prize-winners-carry-suspected-ai-use-do-experts-prefer-ai-writing/",
-      "source": "Jane Friedman",
-      "published_iso": "2026-12-02T17:00:00+00:00",
-      "excerpt": "Contests and awards drawing thousands of submissions largely have no measures to stop AI-generated work from winning; Jane Friedman reviews new suspected cases and a study on whether experts prefer AI prose.",
-      "og_image": "https://janefriedman.com/wp-content/uploads/2025/02/Premium-Content-image.png",
-      "keyword": "AI manuscript",
+      "title": "The Amazon Kindle is using too much AI",
+      "url": "https://goodereader.com/blog/kindle/the-amazon-kindle-is-using-too-much-ai",
+      "source": "Good e-Reader",
       "category": "books",
-      "history_match": {
-        "score": 0.205,
-        "date": "2026-11-12",
-        "url": "https://www.bbc.co.uk/news/articles/cmglr260z7eko",
-        "title": "Caine Prize for African writing finds 'no evidence' winning story was AI generated",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI Bots are Making Library Collections Less Accessible",
-      "url": "https://bookriot.com/ai-bots-target-library-collections/",
-      "source": "Book Riot",
-      "published_iso": "2026-12-08T11:01:00+00:00",
-      "excerpt": "AI scraper bots are making many academic libraries' online collections inaccessible to the public; the roundup also notes Audible's new AI-assisted synopsis feature.",
-      "og_image": "https://bookriot.com/cdn-cgi/image/format=auto,quality=60,fit=scale-down,metadata=none,width=960/wp-content/uploads/2022/03/library-computer-research-databases.jpg",
-      "keyword": "AI book recommendation",
-      "category": "books"
-    },
-    {
-      "title": "How Do You Compare When it Comes to AI Discoverability? (Taming the Crocodile Update)",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
-      "source": "The Scholarly Kitchen",
-      "published_iso": "2026-12-08T10:30:30+00:00",
-      "excerpt": "Taming the Crocodile research on how AI research-discovery tools affect publishers' usage and visibility, plus GEO practices — with a benchmarking survey for publishers.",
-      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_AI_third_research_discovery-scaled.png",
-      "keyword": "AI publishing",
-      "category": "books"
-    },
-    {
-      "title": "Spotify Opens Free AI Audiobook Creation Tools to Authors in 21 More Markets",
-      "url": "https://selfpublishingadvice.org/podcast-spotify-expands-free-ai-audiobooks/",
-      "source": "ALLi (Alliance of Independent Authors)",
-      "published_iso": "2026-11-27T13:00:16+00:00",
-      "excerpt": "Spotify's ElevenLabs-powered tool letting authors make up to five free AI-narrated audiobooks from EPUB expands from the US to 21 more markets; ALLi also covers Audible's Audio Discovery.",
-      "og_image": "https://selfpublishingadvice.org/wp-content/uploads/2026/11/AskALLi-Podcast-Twitter-Banner-News-3.jpg",
-      "keyword": "AI audiobook narration",
-      "category": "books",
-      "history_match": {
-        "score": 0.449,
-        "date": "2026-11-19",
-        "url": "https://newsroom.spotify.com/2026-11-18/audiobook-creation-tools-expansion/",
-        "title": "Spotify Brings Audiobook Creation Tools to 21 New Markets, Now With Spanish-Language Support",
-        "band": "likely-repeat"
-      }
+      "published_iso": "2026-12-08T02:23:51+00:00",
+      "excerpt": "Amazon’s Kindle ecosystem relies heavily on generative AI across both its storefront catalog of undisclosed AI-written books and its built-in reading features.",
+      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/07212128/Main-Slate-Kindle-Alpine-Sky-Aluminum.jpg"
     },
     {
       "title": "Voiceover Artist Tells Ramsey Show AI Is Halving Her Income",
       "url": "https://www.voiceoverherald.com/ramsey-show-voiceover-artist-ai-income-halved/",
       "source": "Voice Over Herald",
+      "category": "books",
       "published_iso": "2026-12-08T14:00:00+00:00",
-      "excerpt": "A Boston-area voiceover artist told The Ramsey Show AI will cut her income in half this year; the host admitted AI fakes of his own voice circulate online.",
+      "excerpt": "Molly, a voiceover artist near Boston, says AI will cut her income in half this year. The Ramsey Show told her to fight for the business, not panic.",
       "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/a-hero.jpg",
-      "keyword": "AI narration voices",
-      "category": "books"
+      "note": "General VO (incl. narration) income hit by AI; weaker books hook."
     },
     {
-      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
-      "source": "ITmedia NEWS",
-      "published_iso": "2026-12-08T11:00:00+09:00",
-      "excerpt": "日本の本がAI学習データとして海外へ渡る中、筆者自身が結んだRAG契約の配分の仕組みと、Visual Bankが漫画家・出版社の許諾を得て整えた100万ページの漫画データセットから、権利者還元の現実解を探る。",
-      "og_image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003743/10013921/2048",
-      "keyword": "AI comic manga",
+      "title": "AI 번역 ‘글항아리 사태’에 “저자와 독자 기만”…출판노조 성명",
+      "url": "https://www.hani.co.kr/arti/culture/book/1291186.html",
+      "source": "한겨레",
       "category": "books",
+      "published_iso": "2026-12-09T13:58:00+09:00",
+      "excerpt": "인공지능(AI)을 활용해 도서를 번역한 뒤 실존하지 않는 ‘유령 번역가’ 이름을 담아 펴낸 출판사 글항아리 사태에 대해 9일 전국언론노동조합 출판노동조합협의회(출판노조)가 “저자와 독자 기만, 욕심만 앞선 기획”이라고 비판하는 성명을 냈다. 출판노조는 성명에서 9일치",
+      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/550/688/imgdb/original/2026/1209/20261209501629.webp",
+      "note": "Follow-up to 12-09 Geulhangari card: publishing workers' union statement (new actor/action)."
+    },
+    {
+      "title": "AI 번역 은폐한 출판사 글항아리 “신간 출간 중단…속죄할 것”",
+      "url": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
+      "source": "동아일보",
+      "category": "books",
+      "published_iso": "2026-12-09T18:10:00+09:00",
+      "excerpt": "출판사 글항아리가 인공지능(AI)을 활용해 서적을 번역한 후 가상인물을 번역가로 내세운 사실이 드러나자 신간 출간을 당분간 중지하기로 했다. 글항아리 강성민·이은혜 공동대표는 이날 “이번 일은 전적으로 저희 두 대표의 잘못된 인식과 판단으로 벌어진 일”이라며 사과했다…",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135171648.2.jpg",
+      "note": "Follow-up to 12-09 Geulhangari card: publisher halts all new releases; co-CEOs apologize."
+    },
+    {
+      "title": "Authors: Be aware of voice cloning",
+      "url": "https://janefriedman.com/authors-be-aware-of-voice-cloning/",
+      "source": "Jane Friedman",
+      "category": "books",
+      "published_iso": "2026-12-09T17:00:00+00:00",
+      "excerpt": "Writers who often appear on podcasts and radio interviews create a library of reference material that might now be used for AI-cloning.",
+      "og_image": null,
+      "note": "Bottom Line newsletter item; body partly paywalled; og image generic (nulled)."
+    },
+    {
+      "title": "AI Bots are Making Library Collections Less Accessible",
+      "url": "https://bookriot.com/ai-bots-target-library-collections/",
+      "source": "Book Riot",
+      "category": "books",
+      "published_iso": "2026-12-08T11:01:00+00:00",
+      "excerpt": "AI bots are making online library collection inaccessible. Plus, the best books of the year, and more library-relevant news.",
+      "og_image": "https://bookriot.com/cdn-cgi/image/format=auto,quality=60,fit=scale-down,metadata=none,width=960/wp-content/uploads/2022/03/library-computer-research-databases.jpg",
+      "note": "Similar angle to the CBC library-scraper card (Nov); roundup format."
+    },
+    {
+      "title": "만화 뜬 뒤 몇년 뒤에 영화로? 이젠 웹툰·게임·영화 한꺼번에",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/10/TL47IZQMXZGW5NO2M6HC5C6PSA/",
+      "source": "조선일보",
+      "category": "books",
+      "published_iso": "2026-12-06T04:19:13Z",
+      "excerpt": "인공지능 기술 도입으로 콘텐츠 제작 효율이 높아지면서, 스타트업들이 웹툰과 영화, 게임을 동시에 개발하는 원 소스 멀티 유즈 전략을 새롭게 구현하고 있습니다. 제작비 절감과 플랫폼의 지원을 통해 대형 스튜디오의 전유물이었던 멀티 플랫폼 콘텐츠 확장이 소규모 기업들에게도 가능해진 상황을 다루고 있습니다.",
+      "og_image": "https://www.chosun.com/resizer/v2/FQVME3W6CBAPVIN3K5XBAZ5PNU.jpg?auth=9f8dca2ab06b45698b28319fd81ed7b8b6337a21bd5b35818ce76fd26f440514&width=1200&height=630&smart=true"
+    },
+    {
+      "title": "[유령 문헌의 습격]‘AI 윤리 가이드’ 넘어 모든 참고문헌 검증 시스템 마련해야",
+      "url": "https://www.khan.co.kr/article/202612080600081",
+      "source": "경향신문",
+      "category": "books",
+      "published_iso": "2026-12-08T06:00:00+09:00",
+      "excerpt": "'유령 참고문헌' 인용은 인공지능을 연구에 활용할 때 나타날 수 있는 가장 단순한 오류다. 주요 학술지에 게재된 논문과 전국 대학의 석박사 학위논문에서 다수의 가짜 혹은 잘못된 참고문헌 인용이 확인됐다는 경향신문 보도 이후 한국연구재단은 \"문제의 심각성과 예방 필요성에 깊이 공감하고 있다\"며 \"한국학술지인용색인의 참고문헌 자동 검증 서비스 도입 방안에 대해서도 다각적으로 검토하는 등 문제 해결을 위해 노력하겠다\"고 6일 밝혔다. 올해 한국연구재단 우수등재 학술지에 게재된 논문 10편 중 1편꼴로 '인공지능 표절'이 의심되는 잘못된",
+      "og_image": "https://img.khan.co.kr/news/2026/12/08/news-p.v1.20261203.217d36186682445bb1a79e23f9c5634b_P1.png"
+    },
+    {
+      "title": "Copyright changes to allow AI scraping a threat to contracts, lawyers say",
+      "url": "https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508",
+      "source": "ABC News (Australia)",
+      "category": "books",
+      "published_iso": "2026-12-08T02:45:02Z",
+      "excerpt": "Law experts say legislative changes could affect existing contracts between authors and publishers and that there needs to be a \"compelling justification and genuine consultation with the people affected\".",
+      "og_image": "https://live-production.wcms.abc-cdn.net.au/90f7d8f275cdf6d52ad5bcc4de557fa6?impolicy=wcms_watermark_news&cropH=1125&cropW=2000&xPos=0&yPos=70&width=862&height=485&imformat=generic",
+      "note": "Off-list (no on-list coverage found): lawyers warn AI text-and-data-mining copyright changes threaten existing author-publisher contracts."
+    },
+    {
+      "title": "웹소설을 웹툰으로 뚝딱…노벨툰, 올인원 AI 웹툰 스튜디오 공개",
+      "url": "https://www.mt.co.kr/future/2026/12/07/2026120718005098052",
+      "source": "머니투데이",
+      "category": "books",
+      "published_iso": "2026-12-07T21:45:00+09:00",
+      "excerpt": "[스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다. ]  AI(인공지능) 콘텐츠 제작 플랫폼 노벨툰이 웹소설 원고를 세로 스크롤 웹툰과 모션 숏츠까지 한 번에 제작하는 올인원 AI 웹툰 스튜디오를 선보였다고 7일 밝혔다.",
+      "og_image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120718005098052_1.jpg",
+      "note": "Off-list: no on-list outlet carried this launch."
+    },
+    {
+      "title": "스텔라앤, AI 제작 플랫폼 '미스릴'로 웹툰·웹소설을 영상화 추진...캐나다 RESO와 협약",
+      "url": "https://www.etnews.com/20261208000409",
+      "source": "전자신문",
+      "category": "books",
+      "published_iso": "2026-12-09T10:00:00+09:00",
+      "excerpt": "웹툰과 웹소설의 해외 현지화·유통 사업을 이어온 스텔라앤(대표 강서연)이 자체 개발한 AI 제작 플랫폼 '미스릴(MITHRIL)'을 활용해 원작의 영상화에 나선다. 미스릴은 웹툰과 웹소설의 이야기를 숏폼 영상에 맞게 각색하고, 장면 연출과 스토리보드 설계부터 숏폼 애니메이션 및 트레일러 제작까지 지원하는 플랫폼이다. 스텔라앤은 지난 2일 싱가포르에서 열린 '아시아 TV 포럼&마켓(ATF) 2026' 서울관에서 캐나다 비영리 영상산업 지원기관 R",
+      "og_image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.a76eb36d099943cea5d6f1b63d750a9a_P1.jpg",
+      "note": "Off-list: no on-list outlet carried this."
+    },
+    {
+      "title": "Dutch authors and journalists sue Meta over AI training",
+      "url": "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training",
+      "source": "IO+",
+      "category": "books",
+      "published_iso": "2026-12-09T09:05:47Z",
+      "excerpt": "Dutch writers, journalists and translators are suing Meta, claiming it trained its AI on their work without permission or payment.",
+      "og_image": "https://ioplus.nl/api/media/file/pexels-hberganza-32266781.jpg",
+      "note": "Off-list: new suit by Dutch writers, journalists and translators vs Meta; no on-list coverage found.",
       "history_match": {
-        "score": 0.173,
-        "date": "2026-12-08",
-        "url": "https://www.boersenblatt.net/news/boersenverein/verlagswissen-im-ki-chat-leitfaden-how-rag-erscheint-neuer-auflage-452333",
-        "title": "Verlagswissen im KI-Chat: Leitfaden \"How to RAG\" erscheint in neuer Auflage",
+        "score": 0.188,
+        "date": "2026-12-02",
+        "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/",
+        "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
         "band": "related"
       }
     },
     {
-      "title": "“チャピる“現代に「辞書はもう不要」？ 小学館グループのWeb百科辞典、AI時代の生存戦略を幹部に聞く",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/02/news022.html",
-      "source": "ITmedia ビジネスオンライン",
-      "published_iso": "2026-12-02T05:30:00+09:00",
-      "excerpt": "AI生成情報がWebにあふれる時代、人の手で作られた辞書・百科事典の価値はどう変わるのか。小学館グループの辞書データベース「ジャパンナレッジ」の歩みと展望。",
-      "og_image": "https://image.itmedia.co.jp/business/articles/2612/02/cover_news022.jpg",
-      "keyword": "AI publishing",
-      "category": "books"
-    },
-    {
-      "title": "KADOKAWAとはてなの小説エディタ「RIKU」、誰でも参加できるオープンベータテスト開始 AIは代筆せず相談役に",
-      "url": "https://www.techno-edge.net/article/2026/12/08/5933.html",
-      "source": "TechnoEdge",
-      "published_iso": "2026-12-08T14:49:56+09:00",
-      "excerpt": "KADOKAWAとはてなは、AIと対話しながら書き手自身が執筆する小説エディタ「RIKU」のオープンβテストを開始。招待・応募不要、無料プランから利用可能。",
-      "og_image": "https://www.techno-edge.net/imgs/ogp_f/36486.jpg",
-      "keyword": "AI co-writing",
-      "off_list_reason": "PR TIMES original (allowed) could not be resolved to a URL; story absent from other allowed outlets",
-      "category": "books"
-    },
-    {
-      "title": "Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
-      "source": "Anime News Network",
-      "published_iso": "2026-12-06T05:15:00-05:00",
-      "excerpt": "Stars Collective and C-C Entertainment are developing an animated adaptation of Hideo Yamamoto's Shogakukan manga Ichi the Killer using AI tools at every stage of production.",
-      "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA7/cms/news.10/244505/ichi-the-killer-1.jpg",
-      "keyword": "AI comic manga",
-      "category": "books"
-    },
-    {
-      "title": "Wiley's Profits Rise in Q2 Despite Continued Decline in Learning",
-      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
-      "source": "Publishers Weekly",
-      "published_iso": "2026-12-08T12:00:00-05:00",
-      "excerpt": "Wiley earned $26m in AI licensing revenue in the quarter (cumulative $150m+ since 2024), signed new AI deals in financial services and healthcare, and plans AI-powered platforms for corporate and academic customers.",
-      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133299-1.PNG",
-      "keyword": "AI textbook",
-      "category": "books"
-    },
-    {
-      "title": "Global Literacy Efforts Are Up Against AI and YouTube",
-      "url": "https://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101904-global-push-to-get-kids-reading-is-up-against-ai-and-youtube.html",
-      "source": "Publishers Weekly",
-      "published_iso": "2026-12-01T12:00:00-05:00",
-      "excerpt": "Reading-promotion drives from Queen Camilla's 800,000-book giveaway onward now compete with AI chatbots and companions: 64% of US teens have used an AI chatbot, three in ten daily.",
-      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133148-2.PNG",
-      "keyword": "AI children's book",
-      "category": "books"
-    },
-    {
-      "title": "L'intelligence artificielle répond aux questions sur les livres audio chez Audible",
-      "url": "https://actualitte.com/article/135534/technologie/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible",
+      "title": "Anne-Isabelle Tollet : soupçons d’IA et autres doutes sur son voyage en Corée du Nord",
+      "url": "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord",
       "source": "ActuaLitté",
-      "published_iso": "2026-11-29T14:38:00+01:00",
-      "excerpt": "Audible étend deux dispositifs d'IA permettant d'interroger un livre audio ou de retrouver les événements précédant une interruption de l'écoute.",
-      "og_image": "https://actualitte.com/uploads/images/l-intelligence-artificielle-repond-aux-questions-sur-les-livres-audio-chez-audible-6b0c2ab3939b6749786062.jpg",
-      "keyword": "AI reading assistant",
-      "category": "books"
-    },
-    {
-      "title": "Livres sans IA : les éditeurs redéfinissent le contrat de confiance",
-      "url": "https://actualitte.com/article/135595/technologie/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance",
-      "source": "ActuaLitté",
-      "published_iso": "2026-12-01T14:33:00+01:00",
-      "excerpt": "Déclarations signées par les écrivains, manuscrits passés aux détecteurs, labels sur les couvertures : les éditeurs multiplient les initiatives pour garantir l'origine humaine des livres.",
-      "og_image": "https://actualitte.com/uploads/images/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance-6b0ecc6640d27565908677.jpg",
-      "keyword": "AI publishing",
       "category": "books",
+      "published_iso": "2026-12-07T14:30:00+01:00",
+      "excerpt": "Paru le 22 octobre au Cherche Midi, l'enquête en immersion Corée du Nord : Marathon en pays interdit, d’Anne-Isabelle Tollet, est elle-même au cœur de plusieurs enquêtes. Le voyage de la journaliste est mis en doute et le logiciel Pangram suspecte l’interve",
+      "og_image": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a24d9625a792220361.png",
       "history_match": {
-        "score": 0.283,
-        "date": "2026-11-27",
-        "url": "https://www.rtl.be/actu/les-editeurs-belges-veulent-un-label-sans-ia-pour-rassurer-les-lecteurs/2026-11-26/article/807924",
-        "title": "Les éditeurs belges veulent un label « sans IA » pour rassurer les lecteurs",
-        "band": "related"
-      }
-    },
-    {
-      "title": "IA et droit d'auteur : les écrivains australiens refusent de perdre le contrôle de leurs œuvres",
-      "url": "https://actualitte.com/article/135670/international/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-",
-      "source": "ActuaLitté",
-      "published_iso": "2026-12-05T13:30:00+01:00",
-      "excerpt": "Après le rapport d'une commission parlementaire (24 novembre) visant à rémunérer les créateurs dont les œuvres entraînent les IA tout en attirant la tech, les écrivains australiens refusent de perdre le contrôle de leurs livres.",
-      "og_image": "https://actualitte.com/uploads/images/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-de-leurs-oeuvres-6b1403ab5d7bd442310058.jpg",
-      "keyword": "AI copyright authors",
-      "category": "books",
-      "history_match": {
-        "score": 0.225,
+        "score": 0.163,
         "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
-        "title": "Meta accusé d’avoir utilisé des dizaines de livres autochtones pour entraîner son IA",
+        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
         "band": "related"
       }
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 18,
+    "kept": 17,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-09",
-      "title": "The 2026 PW Salary & Jobs Report: 73% of publishers use AI, 77% of staff view it negatively",
-      "url": "http://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101719-salary-and-jobs-report-2026.html"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "AI Controversy Puts Critically Acclaimed Vinland Saga Creator in the Spotlight",
-      "url": "https://comicbook.com/anime/news/ai-controversy-puts-critically-acclaimed-vinland-saga-creator-in-the-spotlight/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "What AI can't learn about peer review, because nobody can explain it",
-      "url": "https://scholarlykitchen.sspnet.org/2026/11/05/guest-post-what-ai-cant-learn-about-peer-review-because-nobody-can-explain-it/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Vellum reverses course on AI automation after author backlash",
-      "url": "https://smbtech.au/news/macbook-book-formatting-tool-vellum-reverses-course-on-ai-automation-after-author-backlash/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "RNIB poll: 65% won't listen to AI audiobooks",
-      "url": "https://www.voiceoverherald.com/rnib-poll-ai-narrated-audiobooks-talking-books-90-narrators/"
-    },
     {
       "date": "2026-11-10",
       "title": "Medium's new TK app brings AI assistance directly into the writing process",
@@ -991,6 +936,31 @@
       "date": "2026-12-08",
       "title": "[단독] 정가 2만원이 '63만원'으로…AI 학습 책 '몸값' 정해졌다",
       "url": "https://www.joongang.co.kr/article/25485482"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "How Do You Compare When it Comes to AI Discoverability? (Taming the Crocodile Update)",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "[단독] AI로 '딸깍 번역'하고 가짜 번역자까지…저자도 몰랐다",
+      "url": "https://www.hani.co.kr/arti/society/labor/1291141.html"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Wiley's Profits Rise in Q2 Despite Continued Decline in Learning",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "KADOKAWAとはてなの小説エディタ「RIKU」、誰でも参加できるオープンベータテスト開始 AIは代筆せず相談役に",
+      "url": "https://www.techno-edge.net/article/2026/12/08/5933.html"
     }
   ]
 }

@@ -104,6 +104,146 @@
           "x": "WAGは、Anthropic、Defakto、Okta、OpenAI、Ping Identityのエンジニアが共同執筆したIETFドラフトとして提案されている。Claude Tagではパブリックベータ、Claude Managed Agentsではプライベートベータだ。"
         }
       ]
+    },
+    "develop/jetbrains-kite-slack-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
+        },
+        {
+          "t": "p",
+          "x": "本日、ソフトウェアチーム向けのSlack上のAIエージェント、KiteのEarly Access Programを開始する。Kiteはチームのコードやチャンネル、チケットからそのチームのソフトウェア開発の進め方を学び、その文脈をあらゆるタスクに生かす。"
+        },
+        {
+          "t": "p",
+          "x": "Kiteは自ら進んで仕事をこなす。タグ付けを待たずに、設定されたイベントや監視に応じて動き、次のステップを自分で進め、朝のダイジェストのような定例業務も受け持つ。Kiteが何にアクセスでき、何をしてよいかはユーザーが決める。"
+        },
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
+        },
+        {
+          "t": "p",
+          "x": "スレッドでKiteをタグ付けするだけでよく、先にチケットを書く必要はない。KiteはAirで選んだハーネス(Junie、Claude Code、Codex)を使い、クラウド上の専用コンピューターで作業する。コードを調べ、変更を用意し、プルリクエストを作成し、レビューのフィードバックに対応する。より重いエンジニアリング作業では、Airのクラウドタスクを開始することもできる。"
+        },
+        {
+          "t": "p",
+          "x": "KiteはJetBrains Airの一部であり、Airのセットアップ、権限、課金を使う。管理者はクォータを設定し、トリガーごとのクレジット使用量を確認できる。Early Access ProgramはすべてのJetBrainsの法人顧客に開かれており、利用料はJetBrains AIクレジットで請求される。"
+        }
+      ]
+    },
+    "develop/paypal-mcp-gateway-scale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
+        },
+        {
+          "t": "p",
+          "x": "PayPalは、稼働中の約200のMCPサーバーと呼び出し可能な3,318のツールをつなぐ企業向けModel Context Protocol(MCP)ゲートウェイを構築した。PayPalのエンジニアリングチームによると、このゲートウェイはこれまでに3.6M 件を超えるツール呼び出しを処理した。接続、ID、認可、ツール探索を一元化しつつ、下流のサービス全体で呼び出し元ごとの権限を保つ。"
+        },
+        {
+          "t": "p",
+          "x": "クライアントはゲートウェイで一度だけ認証すればよく、ゲートウェイはリクエストのIDを探索から実行まで引き継ぐ。ユーザーは企業のSSOでサインインし、エージェントにはより範囲を絞ったアクセスポリシーが適用される。ゲートウェイは対応するAIツールからワンクリックでインストールできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+          "cap": "PayPalのMCPゲートウェイのアーキテクチャ(Source: PayPal Blog Post)"
+        },
+        {
+          "t": "p",
+          "x": "アクセス権は探索時に確認され、実行前に再検証される。サーバー登録時には、ソースと依存関係のチェックに加え、誤解を招く説明や隠れた内容がないかツールのメタデータも検査する。「リクエストの転送は簡単な部分だった。時間の大半を取られたのはID、認可、オンボーディングだ」"
+        },
+        {
+          "t": "p",
+          "x": "PayPalは数千のツールスキーマをモデルにさらす代わりに、ふたつのメタツールを用意している。セマンティック検索で呼び出し元が使える関連ツールを返すtool_searchと、認可を再確認したうえで選ばれたツールを実行するexecute_toolだ。"
+        }
+      ]
+    },
+    "develop/github-malicious-repos-agent-configs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "サイバーセキュリティ企業のSocketによると、攻撃者はGitHubの人気指標を操作し、3,500を超えるリポジトリを使ったキャンペーンで、認証情報を盗むマルウェアをユーザーにダウンロードさせようとした。キャンペーンには350を超えるGitHubアカウントが関与し、リポジトリの約95%は11月24日から25日にかけての22時間で作成された。"
+        },
+        {
+          "t": "p",
+          "x": "リポジトリは、ゲームソフトやAIをローカルで動かすためのツールに見えるものを提供していた。ダウンロードされたのは、自動スキャンを逃れるためにパスワード付きアーカイブに収められたMops Stealerだった。このマルウェアは、VPNクライアントを含むブラウザーやネットワーク接続ツールに保存された認証情報を狙い、AnthropicのClaude Code、OpenAIのCodex、GoogleのGemini CLIのローカル設定フォルダーを丸ごとコピーする。"
+        },
+        {
+          "t": "p",
+          "x": "悪意あるアーカイブは少なくとも2,446回ダウンロードされた。AIコーディングアシスタントから盗まれた設定ファイルには、攻撃者が当該サービスへのアクセスに使える認証トークンが含まれている可能性がある。KanerikaのCISOであるLalit Rawat氏は「開発者のノートパソコンは、会社のほかの部分を開ける鍵束だ」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "専門家は、感染後のセッション無効化と鍵のローテーション、有効期間が短く範囲を絞ったトークンの利用、そしてAIツールやエージェントと、それらの社内リソースへのアクセス権の棚卸しを勧めている。Rawat氏は「安全な道を速い道にせよ」と語った。"
+        }
+      ]
+    },
+    "develop/alpine-linux-ai-code-policy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "Alpine Linux 3.25が登場し、続いて議論を呼びそうな追加があった。AI-assisted(AI支援)の貢献を明示的に認めるポリシーだ。"
+        },
+        {
+          "t": "p",
+          "x": "貢献者には「コミットメッセージでCo-authored-by、Assisted-by、または同様の表記によってAIツールをクレジットしないこと」と指示されている。Alpine Linuxにはこれまでどちらの方向にも明示的なポリシーがなく、メンテナーと貢献者は正しい立場をめぐって激しく議論してきた。AlpineとNuraの開発者であるAriadne Conillは5月、Alpine LinuxがLLMのコードを締め出さないならディストリビューションのフォークも検討するかもしれないとMastodonに投稿した。"
+        },
+        {
+          "t": "p",
+          "x": "3.25リリースではPostgreSQL 19などの主要パッケージが更新され、カーネル7.3が採用された。Alpineの下流ディストリビューションで特に目立つもののひとつが、かつてpostmarketOSと呼ばれていたスマートフォン向けLinuxのNuraだ。NuraのAIポリシーは正反対の立場を取り、AI-generatedの貢献や、コミュニティ内で問題解決に生成AIツールを勧めることを禁じている。"
+        }
+      ]
+    },
+    "develop/develop-copilot-fusion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+          "cap": "モデル選択メニューにCopilot Fusionと3段階の推論強度が並ぶCopilot CLIの画面。"
+        },
+        {
+          "t": "p",
+          "x": "一時間かかるコーディング作業では、モデル呼び出しが数百回に及ぶことがある。大半は定型的で、作業の成否を分けるのはごく一部だ。Project HydraFusionの研究プレビューから生まれたGitHub Copilot Fusionが、すべてのCopilotプランで一般提供となった。利用者が強度（Standard、High、Max）を選ぶと、Copilot Fusionはターンごとに使うモデル、モデル同士の連携方法、各モデルがどこまで考えるかを決める。"
+        },
+        {
+          "t": "p",
+          "x": "単一のモデルではなく、プランを選ぶ。Single（一つのモデルがターンを処理）、Cascade（効率的なモデルが下書きし、判定役が採点し、より強いモデルが修正）、Critique（別系統のモデルから最大三つの批評役が下書きを検証）のいずれかだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+          "cap": "図1. Copilot Fusionの仕組み：ルーティングがターンに必要なものを採点し、強度ごとの決定表が役割別にワークフロー、モデル、推論強度を選ぶ。"
+        },
+        {
+          "t": "p",
+          "x": "モデルを切り替えるとセッション履歴が改めて課金されるため、一つのルートモデルが会話を受け持ち、Fusionは得になる場合にだけ切り替える。95%のキャッシュヒット率は、上位五つのエージェントの最高値に並ぶ。"
+        },
+        {
+          "t": "p",
+          "x": "Artificial Analysis Coding Agent Index v2.1で、Copilot Fusion Maxはスコア60、タスク当たり$4.13 で17のエージェント中首位に立った。Claude Opus 5.5 (max)を使うClaude Codeと比べ、タスク当たりのコストは67%低く、トークン使用量は約半分、所要時間は半分未満だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+          "cap": "図2. Coding Agent Index vs. タスク当たりコスト。出典：Artificial Analysis、2026年12月4日。"
+        },
+        {
+          "t": "p",
+          "x": "Terminal-Bench 4.1では71.2%で首位となり、Opus 5.5またはFable 5.2を使うClaude Codeを5.4ポイント上回った。2026年12月31日まで、有料Copilotプランではモデル費用が30%割引となる。"
+        }
+      ]
     }
   }
 }

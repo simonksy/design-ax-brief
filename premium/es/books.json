@@ -13425,6 +13425,172 @@
           "cap": "Situación del comercio de datos para entrenar IA en el extranjero"
         }
       ]
+    },
+    "books/geulhangari-release-halt": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135171648.2.jpg",
+          "cap": "Libro que Geulhangari tradujo con IA. 'Kim Ju-heon' resultó ser un personaje ficticio. Newsis"
+        },
+        {
+          "t": "p",
+          "x": "Se ha revelado que la editorial Geulhangari tradujo un libro con inteligencia artificial (AI) y luego presentó a una persona ficticia como traductora. Tras la polémica, la editorial decidió suspender por un tiempo la publicación de novedades."
+        },
+        {
+          "t": "p",
+          "x": "Los codirectores de Geulhangari, Kang Seong-min y Lee Eun-hye, se disculparon ese día: «Esto ocurrió enteramente por la percepción y el juicio equivocados de nosotros dos, los directores». La editorial tradujo con IA 'Bunyeolhaneun Miguk' (Estados Unidos dividido), de Colin Woodard, publicado en traducción el 16 de octubre. Sin embargo, lo presentó como si lo hubiera traducido una persona ficticia llamada 'Kim Ju-heon'. La editorial describió a esta persona diciendo que «estudió administración de empresas y ciencias políticas en la universidad» y que «trabajó como periodista de revista y editor en una editorial»."
+        },
+        {
+          "t": "p",
+          "x": "Según explicaron, la decisión fue de los dos directores. «El personal de la redacción nos señaló nuestro error y nos hizo sugerencias, pero no las aceptamos», dijeron. «Hubo errores en muchos aspectos, pero nos arrepentimos profundamente sobre todo de haber engañado a los lectores con un personaje inventado. Ninguna palabra puede justificarlo», añadieron al pedir perdón. «La vergüenza y el dolor son enteramente nuestros», dijeron, y «nos arrepentiremos y expiaremos esto toda la vida»."
+        },
+        {
+          "t": "p",
+          "x": "Los dos directores también pidieron disculpas a los lectores, a los traductores, a los colegas del sector editorial, al autor Colin Woodard y al personal de redacción. «En esta situación creemos que es difícil seguir publicando con normalidad, por lo que suspenderemos la salida de novedades hasta establecer normas claras de ética editorial para evitar que se repita y criterios de trabajo relacionados con la IA», afirmaron. «Seguiremos reflexionando y haciendo examen de conciencia»."
+        }
+      ]
+    },
+    "books/noveltoon-webtoon-studio": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120718005098052_1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Noveltoon, plataforma de producción de contenidos con AI (inteligencia artificial), anunció el día 7 que ha lanzado un estudio de webtoon con IA todo en uno que convierte de una sola vez manuscritos de novela web en webtoons de desplazamiento vertical e incluso en cortos animados."
+        },
+        {
+          "t": "p",
+          "x": "Noveltoon ha integrado en un único navegador web todo el proceso, desde el análisis del manuscrito hasta la exportación de los archivos finales de entrega. Mientras el mercado coreano de webtoons con IA acelera la eficiencia de sus flujos B2B (entre empresas), centrados en grandes productoras y plataformas, Noveltoon apunta a los creadores individuales (1 persona)."
+        },
+        {
+          "t": "p",
+          "x": "Un responsable de Noveltoon dijo: «A los autores individuales de novelas web y a los aspirantes a creadores les resulta difícil adoptar soluciones empresariales caras». Y añadió: «Incluso con una IA generalista de generación de imágenes, la cara y la ropa de los personajes cambian de viñeta en viñeta, o hay que editar a mano los bocadillos y los formatos de entrega»."
+        },
+        {
+          "t": "p",
+          "x": "La función central es la división automática del guion gráfico. Cuando el usuario introduce un manuscrito de novela web o un archivo de guion, la IA divide el texto en viñetas con la extensión de un webtoon vertical según el número de caracteres. La referencia es de unas 60 a 100 viñetas por cada 5000 a 6000 caracteres."
+        },
+        {
+          "t": "p",
+          "x": "La puesta en escena también se añade automáticamente. En las escenas de acción coloca planos contrapicados en los ataques y picados en las esquivas y contraataques, y cuando se suceden los diálogos intercala primeros planos de ojos y boca, aplicando composiciones acordes con la gramática del webtoon."
+        },
+        {
+          "t": "p",
+          "x": "El problema de la coherencia, considerado uno de los grandes retos del webtoon con IA, se resuelve con una estructura de 'catálogo de 4 tipos'. Si se registran por obra los rostros de frente y de perfil de los personajes, 3 tipos de vestuario (formal, llamativo y cotidiano), los objetos recurrentes y los fondos de lugares vacíos, se puede seguir dibujando a los mismos personajes y espacios aunque cambien los episodios."
+        },
+        {
+          "t": "p",
+          "x": "El coste se calcula en tokens. La generación del guion gráfico cuesta 50 tokens y el dibujo por lotes con reserva económica, 7 tokens por viñeta, de modo que producir 1 episodio de 100 viñetas requiere unos 750 tokens. Como 10 tokens equivalen a 100 wones, el coste ronda los 7500 wones por episodio, y la exportación final, de 50 tokens, se cobra aparte."
+        },
+        {
+          "t": "p",
+          "x": "Al terminar el dibujo, la 'revisión automática de imágenes', que no descuenta tokens, inspecciona todas las viñetas para detectar personajes ausentes, personajes superpuestos o texto no deseado, entre otros problemas. Según la empresa, el creador puede elegir solo las viñetas con problemas y regenerarlas parcialmente, lo que reduce el tiempo de revisión."
+        },
+        {
+          "t": "p",
+          "x": "Los manuscritos terminados se exportan en formatos listos para su publicación en plataformas y para concursos. Admite el ancho estándar de publicación de 690px y el formato de concurso de 860px, y permite exportar en 3 formatos: △JPG vertical unificado △PDF de desplazamiento continuo △PDF dividido para móvil que evita cortar las viñetas."
+        },
+        {
+          "t": "p",
+          "x": "También incluye funciones para la publicación en el extranjero. Al introducir diálogos en japonés, cambia automáticamente a tipografías y saltos de línea propios del japonés, de modo que la localización se resuelve a la vez."
+        },
+        {
+          "t": "p",
+          "x": "A las viñetas terminadas se les pueden añadir voces de IA, efectos de sonido, sincronización labial, vibraciones de impacto y efectos de desplazamiento. Así se producen en el mismo estudio vídeos de webtoon con movimiento en formato vertical (proporción 9:16) para YouTube Shorts o Instagram Reels."
+        },
+        {
+          "t": "p",
+          "x": "Kim Ki-hwan, director de Noveltoon, afirmó: «Hasta ahora, la tecnología de webtoon con IA se ha concentrado sobre todo en los procesos B2B de grandes productoras con capital». Y añadió: «Crearemos un entorno en el que cualquier autor de novelas web o creador individual (1 persona) pueda convertir su obra, con poco dinero, en webtoons con formato real de publicación y en cortos promocionales, y llegar a lectores dentro y fuera del país»."
+        }
+      ]
+    },
+    "books/gemini-notebook-manga": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google anunció el 8 de diciembre (hora local) que ha añadido a su herramienta de IA «Gemini Notebook» una función para crear manga. Según la empresa, con su nuevo modelo de generación de imágenes «Nano Banana 3», presentado ese mismo día, los usuarios pueden convertir sus notas e ideas en manga. Primero se ofrecerá de forma gradual a los usuarios de pago «Pro» y «Ultra»."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048"
+        },
+        {
+          "t": "p",
+          "x": "Gemini Notebook permite cargar materiales como páginas Web y PDF y generar con IA respuestas a preguntas sobre su contenido, resúmenes y más."
+        },
+        {
+          "t": "p",
+          "x": "Para crear un manga, se selecciona «Comic» en el panel «Studio» de cada cuaderno. Se pueden especificar el estilo de dibujo, el idioma, el formato y la extensión, y también editar el resultado después de generarlo."
+        },
+        {
+          "t": "p",
+          "x": "Sobre la llegada a los usuarios gratuitos, la empresa indicó «esperen novedades» (cuenta oficial en X)."
+        }
+      ]
+    },
+    "books/tollet-pangram-coree": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a24d9625a792220361.png",
+          "cap": "Anne-Isabelle Tollet (HazteOir.org, CC BY-SA 2.0)"
+        },
+        {
+          "t": "p",
+          "x": "Publicada el 22 de octubre por Cherche Midi, la investigación inmersiva Corée du Nord : Marathon en pays interdit, de Anne-Isabelle Tollet, está a su vez en el centro de varias investigaciones. Se pone en duda el viaje de la periodista, y el programa Pangram sospecha la intervención de una inteligencia artificial en el 53 % del texto."
+        },
+        {
+          "t": "p",
+          "x": "Los periodistas de CheckNews, el servicio de verificación de datos de Libération, pasaron el texto por Pangram. Señalan en particular el uso frecuente del ritmo ternario: «Te llevan allí. Te dejan allí. Vienen a buscarte allí». Atención: Pangram también puede atribuir por error un texto a una máquina. Cherche Midi precisa que la autora «conversa abiertamente con ChatGPT» en su obra."
+        },
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a455e7589225796852.png"
+        },
+        {
+          "t": "p",
+          "x": "El diario sospecha también que la portada, que muestra a la autora con el dorsal número 1407, fue generada por IA. Koryo Tours afirma que el dorsal 1407 nunca existió, y NK News no encontró ningún rastro de su participación en el maratón de Pyongyang."
+        },
+        {
+          "t": "p",
+          "x": "Anne-Isabelle Tollet sostiene que viajó a Corea del Norte. Cherche Midi, consultada por ActuaLitté, no había respondido a nuestras preguntas al cierre de esta edición."
+        }
+      ]
+    },
+    "books/books-hani-ai-fake-translator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://flexible.img.hani.co.kr/flexible/normal/896/780/imgdb/original/2026/1208/20261208503761.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Se ha confirmado que Geulhangari, editorial de humanidades y ciencias sociales, tradujo con inteligencia artificial (AI) todo el original en inglés de su reciente ‘Estados Unidos dividido’ (‘분열하는 미국’) y lo atribuyó a un traductor falso con una trayectoria inventada. Es el primer caso comprobado de ‘traducción con un clic’ en una editorial consolidada."
+        },
+        {
+          "t": "p",
+          "x": "Hacia noviembre del año pasado, el jefe de redacción de Geulhangari, identificado como A, encargó la traducción al editor B con la instrucción de ‘hacer un primer borrador con inteligencia artificial’. B propuso buscar un nuevo traductor por preocupaciones éticas, entre otras, pero la propuesta no fue aceptada y quedó fuera del trabajo de edición. ‘Kim Ju-heon’, el traductor que figura en el libro publicado el pasado octubre, es una persona ficticia y su trayectoria también era falsa."
+        },
+        {
+          "t": "p",
+          "x": "El autor, Colin Woodard, dijo a The Hankyoreh: “No se me informó de que se traduciría usando inteligencia artificial”. Kang Seong-min, director de Geulhangari, afirmó: “Tomé una mala decisión en el momento”, y añadió: “Detendremos la venta del libro, contrataremos a un traductor profesional y lo publicaremos de nuevo”. La editorial suspendió la venta el día 7."
+        },
+        {
+          "t": "p",
+          "x": "En septiembre, 12 organizaciones del sector editorial publicaron los ‘Principios de uso de la AI de editoriales y autores para los lectores’, que piden clasificar el grado de uso de AI en 3 niveles e indicarlo en la página de créditos, pero el Consejo de Editores de Corea constata que ninguna editorial lo ha hecho en los últimos 3 meses."
+        },
+        {
+          "t": "img",
+          "src": "https://flexible.img.hani.co.kr/flexible/normal/1023/569/imgdb/original/2026/1208/20261208503759.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En una encuesta de la Agencia de Contenidos Creativos de Corea, el 61.2% de las empresas editoriales, el 60.7% de los trabajadores y la mitad de los autónomos previeron que “los empleos se reducirán en parte o de forma considerable por la inteligencia artificial”. No existe un mecanismo para que un editor se niegue cuando la empresa ordena usar AI."
+        }
+      ]
     }
   }
 }

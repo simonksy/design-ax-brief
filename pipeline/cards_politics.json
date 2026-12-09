@@ -1,167 +1,167 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "politics",
   "cards": [
     {
-      "id": "uk-osa-chatbot-consultation",
+      "id": "politics-nist-si-rmf2",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
-      "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
-      "mini_headline": "UK, 챗봇 규제 의견 수렴",
+      "headline": "NIST, SI RMF\n2.0 초안 의견수렴",
+      "body": "NIST가 AI RMF 1.0을 잇는 SI RMF 2.0 초안의 의견을 받는다.",
+      "mini_headline": "NIST, SI RMF 2.0 초안",
       "tool": "Politics",
-      "source": "GOV.UK (DSIT)",
-      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "온라인 안전법을 강화하자는 이번 제안은 AI 챗봇이 만든 불법 콘텐츠에서 아이와 부모, 가족을 더 두텁게 보호하는 데 목적이 있다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 실시간으로 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 빠져 있다."
+            "t": "img",
+            "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
           },
           {
             "t": "p",
-            "x": "정부는 Crime and Policing Act 2026 으로 이 공백을 메울 권한을 얻었다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
+            "x": "NIST가 초지능(super intelligence, SI) 기술의 위험을 관리하는 자율 지침의 개정 초안을 내놨다. Super Intelligence Risk Management Framework(SI RMF 2.0) 초안은 2025년 White House AI Action Plan에 맞춰 지침을 손봤다. 조직들이 이미 쓰는 핵심 속성과 권고는 그대로 두고 2023년 버전보다 쓰기 쉽게 만들었다."
           },
           {
             "t": "p",
-            "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상에 들어간 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하고, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
+            "x": "이번 개정에는 세 해 넘게 쌓인 사용자 피드백이 반영됐다. 전체 구조는 그대로다. 네 가지 핵심 조직 기능과 72개 하위 범주를 유지했고, 초안은 Version 1.0과 하위 호환된다. 에이전틱 SI와 생성형 SI처럼 진화하는 SI 아키텍처에 새로 초점을 맞췄다. SI 생애주기와 프레임워크 핵심 기능을 더 긴밀하게 엮었고 SI 위험 관리에서 조직이 맡는 역할도 분명히 했다."
           },
           {
             "t": "p",
-            "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce도 새로 꾸렸다. 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토하는 조직이다. 협의 마감은 2027년 1월 26일이다."
+            "x": "NIST는 2027년 2월 8일까지 60일간 의견을 받으며 12월 15일에는 공개 웨비나를 연다. 2026년 9월 29일 행정명령(Executive Order) 14434호에 따라 NIST는 이제 “artificial intelligence” 대신 “super intelligence”라는 용어를 쓴다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UK weighs chatbot rules\nunder the Online Safety Act",
-          "body": "The UK opened a seven-week consultation on bringing standalone AI chatbots under illegal-content duties.",
-          "mini_headline": "UK consults on chatbot rules",
+          "headline": "NIST drafts SI Risk Management\nFramework 2.0 for comment",
+          "body": "NIST opened public comment on a draft SI Risk Management Framework 2.0, the successor to its AI RMF 1.0.",
+          "mini_headline": "NIST drafts SI RMF 2.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Children, parents and families will have more protection from illegal content created by AI chatbots, under proposals to strengthen online safety laws. Some AI chatbots are already covered by the Online Safety Act, for example where they search the internet or let users share content. Others are not, such as a standalone chatbot that generates its own responses without searching the live internet and does not let users share them."
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "The government took the power to close this gap in the Crime and Policing Act 2026. The consultation asks which services should be covered and what they should be required to do, including image, video and audio generators and tools that act on a user’s behalf."
+                "x": "NIST has released a draft update to its voluntary guidelines for managing risk in super intelligence (SI) technologies. The draft Super Intelligence Risk Management Framework (SI RMF 2.0) updates the guidelines in response to the 2025 White House AI Action Plan and is designed to be easier to use than the 2023 version, while keeping the core attributes and recommendations organizations already rely on."
               },
               {
                 "t": "p",
-                "x": "Online Safety Minister Ian Murray said: “Parents shouldn’t have to wonder what an AI chatbot is saying to their child behind a closed door.” Earlier this year Ofcom opened an investigation into X over sexualised images created by Grok, but could not investigate the standalone Grok service in the same way. Once in scope, providers must assess and reduce the risk of illegal content; Ofcom can fine up to £18 million or 10% of qualifying worldwide revenue."
+                "x": "The update incorporates more than three years of user feedback. The overall structure is unchanged: four core organizational functions and 72 subcategories, and the draft is backward-compatible with Version 1.0. It adds a new focus on evolving SI architectures such as agentic and generative SI, closer alignment between the SI life cycle and the framework's core functions, and clarification of an organization's roles in SI risk management."
               },
               {
                 "t": "p",
-                "x": "A new AI Labelling Taskforce, chaired by Professor John Collomosse, will look at how AI content is presented and labelled online. The consultation closes on 26 January 2027."
+                "x": "NIST is accepting comments for a 60-day period ending Feb. 8, 2027, and will host a public webinar on Dec. 15. Under the Sept. 29, 2026, Executive Order 14434, NIST now uses the term “super intelligence” in place of “artificial intelligence.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
-          "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
-          "mini_headline": "UK, 챗봇 규제 의견 수렴",
+          "headline": "NIST, SI RMF\n2.0 초안 의견수렴",
+          "body": "NIST가 AI RMF 1.0을 잇는 SI RMF 2.0 초안의 의견을 받는다.",
+          "mini_headline": "NIST, SI RMF 2.0 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "온라인 안전법을 강화하자는 이번 제안은 AI 챗봇이 만든 불법 콘텐츠에서 아이와 부모, 가족을 더 두텁게 보호하는 데 목적이 있다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 실시간으로 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 빠져 있다."
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "정부는 Crime and Policing Act 2026 으로 이 공백을 메울 권한을 얻었다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
+                "x": "NIST가 초지능(super intelligence, SI) 기술의 위험을 관리하는 자율 지침의 개정 초안을 내놨다. Super Intelligence Risk Management Framework(SI RMF 2.0) 초안은 2025년 White House AI Action Plan에 맞춰 지침을 손봤다. 조직들이 이미 쓰는 핵심 속성과 권고는 그대로 두고 2023년 버전보다 쓰기 쉽게 만들었다."
               },
               {
                 "t": "p",
-                "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상에 들어간 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하고, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
+                "x": "이번 개정에는 세 해 넘게 쌓인 사용자 피드백이 반영됐다. 전체 구조는 그대로다. 네 가지 핵심 조직 기능과 72개 하위 범주를 유지했고, 초안은 Version 1.0과 하위 호환된다. 에이전틱 SI와 생성형 SI처럼 진화하는 SI 아키텍처에 새로 초점을 맞췄다. SI 생애주기와 프레임워크 핵심 기능을 더 긴밀하게 엮었고 SI 위험 관리에서 조직이 맡는 역할도 분명히 했다."
               },
               {
                 "t": "p",
-                "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce도 새로 꾸렸다. 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토하는 조직이다. 협의 마감은 2027년 1월 26일이다."
+                "x": "NIST는 2027년 2월 8일까지 60일간 의견을 받으며 12월 15일에는 공개 웨비나를 연다. 2026년 9월 29일 행정명령(Executive Order) 14434호에 따라 NIST는 이제 “artificial intelligence” 대신 “super intelligence”라는 용어를 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK、AIチャットボットに\nオンライン安全法適用を検討",
-          "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
-          "mini_headline": "UK、チャットボット規制で意見公募",
+          "headline": "NIST、SI RMF\n2.0 草案の意見募集",
+          "body": "NISTはAI RMF 1.0の後継となるSI RMF 2.0 草案への意見募集を始めた。",
+          "mini_headline": "NIST、SI RMF 2.0 草案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "オンライン安全法を強化する提案により、子どもや親、家族はAIチャットボットが生成する違法コンテンツからより手厚く守られることになる。インターネットを検索したり、利用者にコンテンツの共有を許したりする一部のAIチャットボットは、すでにOnline Safety Act（オンライン安全法）の対象だ。一方、ライブのインターネットを検索せずに独自の回答を生成し、その共有もできない独立型チャットボットなどは対象外である。"
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "政府はCrime and Policing Act 2026 でこの抜け穴をふさぐ権限を得た。今回の意見公募では、どのサービスを対象とし、何を義務づけるべきかを問う。画像・動画・音声の生成ツールや、利用者に代わって行動するツールも含まれる。"
+                "x": "NISTは、超知能（super intelligence、SI）技術のリスク管理に関する任意ガイドラインの改定草案を公表した。草案のSuper Intelligence Risk Management Framework（SI RMF 2.0）は、2025年のWhite House AI Action Planを受けてガイドラインを改定するもので、組織がすでに頼りにしている中核的な属性と推奨事項を維持しつつ、2023年版より使いやすく設計されている。"
               },
               {
                 "t": "p",
-                "x": "オンライン安全担当相のIan Murrayは「親が、閉ざされたドアの向こうでAIチャットボットが子どもに何を話しているのか気をもむ必要があってはならない」と述べた。Ofcomは今年初め、Grokが生成した性的画像をめぐりXへの調査を始めたが、独立型のGrokサービスは同じ方法で調査できなかった。対象となれば事業者は違法コンテンツのリスクを評価・低減しなければならず、Ofcomは最大£18 million または対象となる世界売上高の10%の罰金を科すことができる。"
+                "x": "今回の改定には三年以上にわたる利用者のフィードバックが反映された。全体構造は変わらず、四つの中核的な組織機能と72のサブカテゴリーで構成され、草案はVersion 1.0との後方互換性を保つ。エージェント型SIや生成SIといった進化するSIアーキテクチャーに新たに焦点を当て、SIのライフサイクルとフレームワークの中核機能との整合を強め、SIリスク管理における組織の役割を明確にした。"
               },
               {
                 "t": "p",
-                "x": "John Collomosse教授が率いるAI Labelling Taskforceが新設され、オンライン上でAIコンテンツをどう示し、どうラベル付けするかを検討する。意見公募は2027年1月26日に締め切られる。"
+                "x": "NISTは2027年2月8日までの60日間意見を受け付け、12月15日に公開ウェビナーを開く。2026年9月29日の大統領令（Executive Order）14434に基づき、NISTは現在「artificial intelligence」に代えて「super intelligence」という用語を使っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK拟将AI聊天机器人\n纳入在线安全法监管",
-          "body": "UK启动为期七周的咨询，拟让独立AI聊天机器人承担非法内容相关义务。",
-          "mini_headline": "UK就聊天机器人规则征求意见",
+          "headline": "NIST发布SI RMF\n2.0 草案征求意见",
+          "body": "NIST就AI RMF 1.0的后续版本SI RMF 2.0草案公开征求意见。",
+          "mini_headline": "NIST起草SI RMF 2.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "根据加强网络安全法律的提案，儿童、家长和家庭将获得更多保护，免受AI聊天机器人生成的非法内容侵害。部分AI聊天机器人已受Online Safety Act（《在线安全法》）管辖，例如可搜索互联网或允许用户分享内容的产品。另一些则不在其列，比如不搜索实时互联网、自行生成回答且不允许用户分享的独立聊天机器人。"
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "政府已通过Crime and Policing Act 2026 获得填补这一漏洞的权力。此次咨询将征询哪些服务应纳入范围、应承担哪些义务，涵盖图像、视频和音频生成工具，以及代表用户执行操作的工具。"
+                "x": "NIST发布了其超级智能（super intelligence，SI）技术风险管理自愿性指南的更新草案。《Super Intelligence Risk Management Framework》（SI RMF 2.0）草案依据2025年White House AI Action Plan更新了指南，在保留各组织已依赖的核心属性与建议的同时，力求比2023年版本更易于使用。"
               },
               {
                 "t": "p",
-                "x": "网络安全大臣Ian Murray表示：“父母不应该还要猜测，AI聊天机器人关起门来在对自己的孩子说些什么。”今年早些时候，Ofcom就Grok生成的性化图像对X展开调查，但无法以同样方式调查独立的Grok服务。纳入范围后，服务提供方必须评估并降低非法内容风险；Ofcom最高可处以£18 million 或合格全球营收10%的罚款。"
+                "x": "此次更新吸纳了三年多的用户反馈。整体结构不变：四项核心组织职能与72个子类别，草案与Version 1.0向后兼容。草案新增了对智能体SI、生成式SI等不断演进的SI架构的关注，使SI生命周期与框架核心职能更紧密对应，并厘清了组织在SI风险管理中的角色。"
               },
               {
                 "t": "p",
-                "x": "由John Collomosse教授担任主席的新设AI Labelling Taskforce将研究AI内容在网上如何呈现和标注。咨询将于2027年1月26日截止。"
+                "x": "NIST将在截至2027年2月8日的60天内征集意见，并于12月15日举办公开网络研讨会。根据2026年9月29日的第14434号行政令（Executive Order），NIST现以“super intelligence”一词取代“artificial intelligence”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK estudia regular los chatbots\ncon la Online Safety Act",
-          "body": "UK abre una consulta de siete semanas para someter a chatbots de AI autónomos a deberes por contenido ilegal.",
-          "mini_headline": "UK consulta sobre chatbots",
+          "headline": "NIST abre consulta sobre su SI\nRisk Management Framework 2.0",
+          "body": "NIST abrió a comentarios públicos un borrador del SI Risk Management Framework 2.0, sucesor de su AI RMF 1.0.",
+          "mini_headline": "NIST prepara el SI RMF 2.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Niños, padres y familias tendrán más protección frente al contenido ilegal creado por chatbots de AI, según las propuestas para reforzar las leyes de seguridad en línea. Algunos chatbots de AI ya están cubiertos por la Online Safety Act, por ejemplo cuando buscan en internet o permiten a los usuarios compartir contenido. Otros no lo están, como un chatbot autónomo que genera sus propias respuestas sin buscar en internet en tiempo real y que no permite compartirlas."
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "El Gobierno obtuvo la facultad de cerrar este vacío en la Crime and Policing Act 2026. La consulta pregunta qué servicios deberían quedar cubiertos y qué se les debería exigir, incluidos los generadores de imagen, video y audio y las herramientas que actúan en nombre del usuario."
+                "x": "NIST publicó un borrador de actualización de sus directrices voluntarias para gestionar el riesgo en las tecnologías de super intelligence (SI). El borrador del Super Intelligence Risk Management Framework (SI RMF 2.0) actualiza las directrices en respuesta al White House AI Action Plan de 2025 y está diseñado para ser más fácil de usar que la versión de 2023, sin renunciar a los atributos centrales y las recomendaciones en los que ya se apoyan las organizaciones."
               },
               {
                 "t": "p",
-                "x": "El ministro de Seguridad en Línea, Ian Murray, afirmó: “Los padres no deberían tener que preguntarse qué le dice un chatbot de AI a su hijo a puerta cerrada”. A principios de este año, Ofcom abrió una investigación sobre X por imágenes sexualizadas creadas por Grok, pero no pudo investigar del mismo modo el servicio independiente de Grok. Una vez dentro del ámbito, los proveedores deberán evaluar y reducir el riesgo de contenido ilegal; Ofcom podrá imponer multas de hasta £18 millones o el 10% de los ingresos mundiales computables."
+                "x": "La actualización incorpora más de tres años de comentarios de usuarios. La estructura general no cambia: cuatro funciones organizativas centrales y 72 subcategorías, y el borrador es compatible con la Version 1.0. Añade un nuevo enfoque en las arquitecturas de SI en evolución, como la SI agéntica y la generativa, una mayor alineación entre el ciclo de vida de la SI y las funciones centrales del marco, y una aclaración de los roles de una organización en la gestión de riesgos de SI."
               },
               {
                 "t": "p",
-                "x": "Un nuevo AI Labelling Taskforce, presidido por el profesor John Collomosse, estudiará cómo se presenta y etiqueta en línea el contenido de AI. La consulta cierra el 26 de enero de 2027."
+                "x": "NIST recibe comentarios durante un periodo de 60 días que termina el 8 de febrero de 2027, y organizará un seminario web público el 15 de diciembre. Conforme a la Executive Order 14434 del 29 de septiembre de 2026, NIST utiliza ahora el término “super intelligence” en lugar de “artificial intelligence”."
               }
             ]
           }
@@ -169,105 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
-          "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
-          "mini_headline": "UK, 챗봇 규제 의견 수렴",
+          "headline": "NIST, SI RMF\n2.0 초안 의견수렴",
+          "body": "NIST가 AI RMF 1.0 후속인 SI RMF 2.0 초안에 의견을 받는다.",
+          "mini_headline": "NIST, SI RMF 2.0 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "온라인 안전법을 강화하는 제안에 따라 아이와 부모, 가족은 AI 챗봇이 만든 불법 콘텐츠로부터 더 두텁게 보호받게 된다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 반면 실시간 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 적용 대상이 아니다."
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "정부는 Crime and Policing Act 2026 을 통해 이 공백을 메울 권한을 확보했다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
+                "x": "NIST가 초지능(super intelligence, SI) 기술의 위험 관리를 위한 자율 지침의 개정 초안을 공개했다. Super Intelligence Risk Management Framework(SI RMF 2.0) 초안은 2025년 White House AI Action Plan에 맞춰 지침을 개정한 것으로, 조직들이 이미 활용하는 핵심 속성과 권고는 그대로 두면서 2023년 버전보다 쓰기 쉽게 설계했다."
               },
               {
                 "t": "p",
-                "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상이 되면 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하며, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
+                "x": "이번 개정에는 세 해 넘게 쌓인 사용자 피드백을 반영했다. 전체 구조는 바뀌지 않았다. 네 가지 핵심 조직 기능과 72개 하위 범주를 유지하며, 초안은 Version 1.0과 하위 호환된다. 에이전틱 SI와 생성형 SI처럼 진화하는 SI 아키텍처에 새로 초점을 두고, SI 생애주기와 프레임워크 핵심 기능을 더 긴밀하게 맞추며, SI 위험 관리에서 조직이 맡는 역할을 명확히 했다."
               },
               {
                 "t": "p",
-                "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce가 새로 꾸려져 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토한다. 협의는 2027년 1월 26일 마감한다."
+                "x": "NIST는 2027년 2월 8일까지 60일간 의견을 받고, 12월 15일 공개 웨비나를 연다. 2026년 9월 29일 행정명령(Executive Order) 14434호에 따라 NIST는 이제 “artificial intelligence” 대신 “super intelligence”라는 용어를 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK、AIチャットボットに\nオンライン安全法適用を検討",
-          "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
-          "mini_headline": "UK、チャットボット規制で意見公募",
+          "headline": "NIST、SI RMF\n2.0 草案の意見募集",
+          "body": "NISTはAI RMF 1.0の後継となるSI RMF 2.0 草案への意見募集を始めた。",
+          "mini_headline": "NIST、SI RMF 2.0 草案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "オンライン安全法を強化する提案により、子どもや親、家族はAIチャットボットが生成する違法コンテンツからより手厚く守られることになる。インターネットを検索したり、利用者にコンテンツの共有を許したりする一部のAIチャットボットは、すでにOnline Safety Act（オンライン安全法）の対象だ。一方、ライブのインターネットを検索せずに独自の回答を生成し、その共有もできない独立型チャットボットなどは対象外である。"
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "政府はCrime and Policing Act 2026 でこの抜け穴をふさぐ権限を得た。今回の意見公募では、どのサービスを対象とし、何を義務づけるべきかを問う。画像・動画・音声の生成ツールや、利用者に代わって行動するツールも含まれる。"
+                "x": "NISTは、超知能（super intelligence、SI）技術のリスク管理に関する任意ガイドラインの改定草案を公表した。草案のSuper Intelligence Risk Management Framework（SI RMF 2.0）は、2025年のWhite House AI Action Planを受けてガイドラインを改定するもので、組織がすでに頼りにしている中核的な属性と推奨事項を維持しつつ、2023年版より使いやすく設計されている。"
               },
               {
                 "t": "p",
-                "x": "オンライン安全担当相のIan Murrayは「親が、閉ざされたドアの向こうでAIチャットボットが子どもに何を話しているのか気をもむ必要があってはならない」と述べた。Ofcomは今年初め、Grokが生成した性的画像をめぐりXへの調査を始めたが、独立型のGrokサービスは同じ方法で調査できなかった。対象となれば事業者は違法コンテンツのリスクを評価・低減しなければならず、Ofcomは最大£18 million または対象となる世界売上高の10%の罰金を科すことができる。"
+                "x": "今回の改定には三年以上にわたる利用者のフィードバックが反映された。全体構造は変わらず、四つの中核的な組織機能と72のサブカテゴリーで構成され、草案はVersion 1.0との後方互換性を保つ。エージェント型SIや生成SIといった進化するSIアーキテクチャーに新たに焦点を当て、SIのライフサイクルとフレームワークの中核機能との整合を強め、SIリスク管理における組織の役割を明確にした。"
               },
               {
                 "t": "p",
-                "x": "John Collomosse教授が率いるAI Labelling Taskforceが新設され、オンライン上でAIコンテンツをどう示し、どうラベル付けするかを検討する。意見公募は2027年1月26日に締め切られる。"
+                "x": "NISTは2027年2月8日までの60日間意見を受け付け、12月15日に公開ウェビナーを開く。2026年9月29日の大統領令（Executive Order）14434に基づき、NISTは現在「artificial intelligence」に代えて「super intelligence」という用語を使っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK拟将AI聊天机器人\n纳入在线安全法监管",
-          "body": "UK启动为期七周的咨询，拟让独立AI聊天机器人承担非法内容相关义务。",
-          "mini_headline": "UK就聊天机器人规则征求意见",
+          "headline": "NIST发布SI RMF\n2.0 草案征求意见",
+          "body": "NIST就AI RMF 1.0的后续版本SI RMF 2.0草案公开征求意见。",
+          "mini_headline": "NIST起草SI RMF 2.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "根据加强网络安全法律的提案，儿童、家长和家庭将获得更多保护，免受AI聊天机器人生成的非法内容侵害。部分AI聊天机器人已受Online Safety Act（《在线安全法》）管辖，例如可搜索互联网或允许用户分享内容的产品。另一些则不在其列，比如不搜索实时互联网、自行生成回答且不允许用户分享的独立聊天机器人。"
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "政府已通过Crime and Policing Act 2026 获得填补这一漏洞的权力。此次咨询将征询哪些服务应纳入范围、应承担哪些义务，涵盖图像、视频和音频生成工具，以及代表用户执行操作的工具。"
+                "x": "NIST发布了其超级智能（super intelligence，SI）技术风险管理自愿性指南的更新草案。《Super Intelligence Risk Management Framework》（SI RMF 2.0）草案依据2025年White House AI Action Plan更新了指南，在保留各组织已依赖的核心属性与建议的同时，力求比2023年版本更易于使用。"
               },
               {
                 "t": "p",
-                "x": "网络安全大臣Ian Murray表示：“父母不应该还要猜测，AI聊天机器人关起门来在对自己的孩子说些什么。”今年早些时候，Ofcom就Grok生成的性化图像对X展开调查，但无法以同样方式调查独立的Grok服务。纳入范围后，服务提供方必须评估并降低非法内容风险；Ofcom最高可处以£18 million 或合格全球营收10%的罚款。"
+                "x": "此次更新吸纳了三年多的用户反馈。整体结构不变：四项核心组织职能与72个子类别，草案与Version 1.0向后兼容。草案新增了对智能体SI、生成式SI等不断演进的SI架构的关注，使SI生命周期与框架核心职能更紧密对应，并厘清了组织在SI风险管理中的角色。"
               },
               {
                 "t": "p",
-                "x": "由John Collomosse教授担任主席的新设AI Labelling Taskforce将研究AI内容在网上如何呈现和标注。咨询将于2027年1月26日截止。"
+                "x": "NIST将在截至2027年2月8日的60天内征集意见，并于12月15日举办公开网络研讨会。根据2026年9月29日的第14434号行政令（Executive Order），NIST现以“super intelligence”一词取代“artificial intelligence”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK estudia regular los chatbots\ncon la Online Safety Act",
-          "body": "UK abre una consulta de siete semanas para someter a chatbots de AI autónomos a deberes por contenido ilegal.",
-          "mini_headline": "UK consulta sobre chatbots",
+          "headline": "NIST abre consulta sobre su SI\nRisk Management Framework 2.0",
+          "body": "NIST abrió a comentarios públicos un borrador del SI Risk Management Framework 2.0, sucesor de su AI RMF 1.0.",
+          "mini_headline": "NIST prepara el SI RMF 2.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Niños, padres y familias tendrán más protección frente al contenido ilegal creado por chatbots de AI, según las propuestas para reforzar las leyes de seguridad en línea. Algunos chatbots de AI ya están cubiertos por la Online Safety Act, por ejemplo cuando buscan en internet o permiten a los usuarios compartir contenido. Otros no lo están, como un chatbot autónomo que genera sus propias respuestas sin buscar en internet en tiempo real y que no permite compartirlas."
+                "t": "img",
+                "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
               },
               {
                 "t": "p",
-                "x": "El Gobierno obtuvo la facultad de cerrar este vacío en la Crime and Policing Act 2026. La consulta pregunta qué servicios deberían quedar cubiertos y qué se les debería exigir, incluidos los generadores de imagen, video y audio y las herramientas que actúan en nombre del usuario."
+                "x": "NIST publicó un borrador de actualización de sus directrices voluntarias para gestionar el riesgo en las tecnologías de super intelligence (SI). El borrador del Super Intelligence Risk Management Framework (SI RMF 2.0) actualiza las directrices en respuesta al White House AI Action Plan de 2025 y está diseñado para ser más fácil de usar que la versión de 2023, sin renunciar a los atributos centrales y las recomendaciones en los que ya se apoyan las organizaciones."
               },
               {
                 "t": "p",
-                "x": "El ministro de Seguridad en Línea, Ian Murray, afirmó: “Los padres no deberían tener que preguntarse qué le dice un chatbot de AI a su hijo a puerta cerrada”. A principios de este año, Ofcom abrió una investigación sobre X por imágenes sexualizadas creadas por Grok, pero no pudo investigar del mismo modo el servicio independiente de Grok. Una vez dentro del ámbito, los proveedores deberán evaluar y reducir el riesgo de contenido ilegal; Ofcom podrá imponer multas de hasta £18 millones o el 10% de los ingresos mundiales computables."
+                "x": "La actualización incorpora más de tres años de comentarios de usuarios. La estructura general no cambia: cuatro funciones organizativas centrales y 72 subcategorías, y el borrador es compatible con la Version 1.0. Añade un nuevo enfoque en las arquitecturas de SI en evolución, como la SI agéntica y la generativa, una mayor alineación entre el ciclo de vida de la SI y las funciones centrales del marco, y una aclaración de los roles de una organización en la gestión de riesgos de SI."
               },
               {
                 "t": "p",
-                "x": "Un nuevo AI Labelling Taskforce, presidido por el profesor John Collomosse, estudiará cómo se presenta y etiqueta en línea el contenido de AI. La consulta cierra el 26 de enero de 2027."
+                "x": "NIST recibe comentarios durante un periodo de 60 días que termina el 8 de febrero de 2027, y organizará un seminario web público el 15 de diciembre. Conforme a la Executive Order 14434 del 29 de septiembre de 2026, NIST utiliza ahora el término “super intelligence” en lugar de “artificial intelligence”."
               }
             ]
           }
@@ -275,15 +275,15 @@
       }
     },
     {
-      "id": "nyt-spacex-grok-suit",
+      "id": "politics-cma-meta-whatsapp-agents",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
-      "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
-      "mini_headline": "NYT, Grok 두고 SpaceX 제소",
+      "headline": "UK CMA, Meta의\nWhatsApp AI 조사",
+      "body": "CMA가 Meta의 WhatsApp 경쟁 AI 제한이 경쟁법 위반인지 따져 본다.",
+      "mini_headline": "CMA, Meta WhatsApp AI 조사",
       "tool": "Politics",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "GOV.UK (Competition and Markets Authority)",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -291,173 +291,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+            "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
           },
           {
             "t": "p",
-            "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해 NYT를 희생시키며 이용자를 X에 붙잡아 두도록 설계됐다고 주장한다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 지적했다."
+            "x": "경쟁시장청(Competition and Markets Authority, CMA)이 12월 9일 Meta가 WhatsApp에서 쓰이는 경쟁 AI 에이전트를 제한했는지 조사에 들어갔다. CMA는 조사 기간에 이런 제한을 막는 임시 조치를 내릴 생각이라고 Meta에 알렸다."
           },
           {
             "t": "p",
-            "x": "챗봇이 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹도 있다. NYT가 직접 시험해 보니 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
+            "x": "Meta는 2026년 11월 23일 영국(UK)에서 자사 AI 에이전트 Muse를 내놓으면서 WhatsApp 사용자에게 눈에 잘 띄는 접근 경로를 열어 줬다. 그러면서 여러 경쟁 에이전트의 접근은 되돌리고 금지했다. CMA는 Meta가 시장 지배적 지위를 남용하고 있을지 모른다고 보고 Competition Act 1998(경쟁법)에 따른 권한을 행사하고 있다. European Commission(유럽연합 집행위원회)도 비슷한 우려로 Meta를 조사 중이다."
           },
           {
             "t": "p",
-            "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 요구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
+            "x": "CMA의 Sarah Cardell 최고경영자는 “Meta가 소비자들이 WhatsApp을 통해 경쟁 AI 에이전트에 접근하지 못하게 막고 있을 수 있다고 우려한다”고 말했다. 임시 조치가 내려지면 Meta는 이전에 적용하던 조건을 제공해야 한다. Meta의 법 위반 여부는 아직 정해지지 않았고, CMA는 먼저 Meta의 의견을 검토한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "New York Times sues SpaceX\nover Grok's news copying",
-          "body": "The Times says Grok reconstructs its reporting in real time and wants models trained on it destroyed.",
-          "mini_headline": "NYT sues SpaceX over Grok",
+          "headline": "UK CMA probes Meta over rival\nAI agents on WhatsApp",
+          "body": "The CMA is investigating whether Meta broke competition law by restricting rival AI agents on WhatsApp.",
+          "mini_headline": "CMA probes Meta on WhatsApp AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. Grok is marketed as a news substitute and “does not function like a search product,” NYT alleged."
+                "x": "The Competition and Markets Authority (CMA) on 9 December launched an investigation into whether Meta has imposed restrictions on rival AI agents being used via WhatsApp, and told Meta it is minded to impose interim measures to prevent those restrictions while the investigation takes place."
               },
               {
                 "t": "p",
-                "x": "The chatbot allegedly helps users bypass paywalls and makes copies of Times articles “in real time to ground user responses.” In NYT’s testing, the Grok 4.7 model generated “extensive verbatim text” when prompted with the start of an article."
+                "x": "Meta launched its own AI agent, Muse, in the UK on 23 November 2026 with prominent access to WhatsApp users, while taking steps to reverse and prohibit access for a number of competing agents. The CMA is concerned Meta may be abusing a dominant position and is using its Competition Act 1998 powers; the European Commission is also investigating Meta over similar concerns."
               },
               {
                 "t": "p",
-                "x": "NYT spokesperson Graham James accused SpaceXSI of stealing “millions of our copyrighted works without permission or compensation.” The Times seeks an injunction, damages, disgorgement of profits, and an order to destroy all models trained on its works, including Grok 4 and the upcoming Grok 5. NYT says it has spent “more than $36 million on generative AI litigation costs.”"
-              },
-              {
-                "t": "p",
-                "x": "SpaceX did not respond to Ars’ request to comment. As of this writing, Musk has not commented on X."
+                "x": "“We’re concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp,” said CMA Chief Executive Sarah Cardell. Interim measures would require Meta to offer the terms previously in place. No decision has yet been made on whether Meta has broken the law; the CMA will consider representations from Meta first."
               }
             ]
           }
         },
         "ko": {
-          "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
-          "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
-          "mini_headline": "NYT, Grok 두고 SpaceX 제소",
+          "headline": "UK CMA, Meta의\nWhatsApp AI 조사",
+          "body": "CMA가 Meta의 WhatsApp 경쟁 AI 제한이 경쟁법 위반인지 따져 본다.",
+          "mini_headline": "CMA, Meta WhatsApp AI 조사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해 NYT를 희생시키며 이용자를 X에 붙잡아 두도록 설계됐다고 주장한다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 지적했다."
+                "x": "경쟁시장청(Competition and Markets Authority, CMA)이 12월 9일 Meta가 WhatsApp에서 쓰이는 경쟁 AI 에이전트를 제한했는지 조사에 들어갔다. CMA는 조사 기간에 이런 제한을 막는 임시 조치를 내릴 생각이라고 Meta에 알렸다."
               },
               {
                 "t": "p",
-                "x": "챗봇이 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹도 있다. NYT가 직접 시험해 보니 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
+                "x": "Meta는 2026년 11월 23일 영국(UK)에서 자사 AI 에이전트 Muse를 내놓으면서 WhatsApp 사용자에게 눈에 잘 띄는 접근 경로를 열어 줬다. 그러면서 여러 경쟁 에이전트의 접근은 되돌리고 금지했다. CMA는 Meta가 시장 지배적 지위를 남용하고 있을지 모른다고 보고 Competition Act 1998(경쟁법)에 따른 권한을 행사하고 있다. European Commission(유럽연합 집행위원회)도 비슷한 우려로 Meta를 조사 중이다."
               },
               {
                 "t": "p",
-                "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 요구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
+                "x": "CMA의 Sarah Cardell 최고경영자는 “Meta가 소비자들이 WhatsApp을 통해 경쟁 AI 에이전트에 접근하지 못하게 막고 있을 수 있다고 우려한다”고 말했다. 임시 조치가 내려지면 Meta는 이전에 적용하던 조건을 제공해야 한다. Meta의 법 위반 여부는 아직 정해지지 않았고, CMA는 먼저 Meta의 의견을 검토한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NYT、SpaceXを提訴\nGrokの記事複製めぐり",
-          "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
-          "mini_headline": "NYT、Grok巡りSpaceXを提訴",
+          "headline": "UK CMA、Meta調査\nWhatsApp競合AI制限",
+          "body": "CMAはMetaがWhatsAppで競合AIエージェントを制限し競争法違反か調査中だ。",
+          "mini_headline": "CMA、WhatsApp AIでMeta調査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Timesは月曜日の深夜ごろ、SpaceXを提訴した。同社のチャットボットGrokが速報をリアルタイムで盗み、記事を再構成して、NYTの犠牲のもとで利用者をXに引き留めるよう設計されていると主張している。NYTによれば、Grokはニュースの代替として売り込まれており、「検索製品のようには機能しない」という。"
+                "x": "競争・市場庁（Competition and Markets Authority、CMA）は12月9日、MetaがWhatsApp経由で使われる競合AIエージェントに制限を課したかどうかについて調査を開始し、調査期間中にその制限を防ぐための暫定措置を課す意向をMetaに伝えた。"
               },
               {
                 "t": "p",
-                "x": "このチャットボットは利用者のペイウォール回避を手助けし、「利用者への回答の根拠とするためにリアルタイムで」Times の記事を複製しているとされる。NYTの検証では、記事の冒頭をプロンプトとして与えると、Grok 4.7 モデルが「大量の逐語的なテキスト」を生成した。"
+                "x": "Metaは2026年11月23日、自社のAIエージェント「Muse」をUKで投入し、WhatsAppユーザーが目立つ形で利用できるようにする一方、複数の競合エージェントのアクセスを取り消し、禁止する措置をとった。CMAはMetaが支配的地位を濫用している可能性を懸念し、Competition Act 1998（競争法）に基づく権限を行使している。European Commission（欧州委員会）も同様の懸念からMetaを調査している。"
               },
               {
                 "t": "p",
-                "x": "NYTの広報担当Graham JamesはSpaceXSIが「許可も対価もなく、著作権で保護された当社の作品を数百万件」盗んだと非難した。Timesは差し止め命令、損害賠償、利益の吐き出しに加え、Grok 4 や近く登場するGrok 5 を含め、同紙の作品で学習したすべてのモデルの破棄命令を求めている。NYTは「生成AIの訴訟費用に$36 million 超を費やした」としている。"
-              },
-              {
-                "t": "p",
-                "x": "SpaceXはArsのコメント要請に応じなかった。執筆時点で、MuskはX上でコメントしていない。"
+                "x": "CMAのSarah Cardell最高経営責任者は「MetaがWhatsAppを通じて消費者が競合AIエージェントを利用するのを妨げている可能性を懸念している」と述べた。暫定措置が課されれば、Metaは以前の条件を提供しなければならない。Metaが法に違反したかどうかはまだ判断されておらず、CMAはまずMetaの意見を検討する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NYT起诉SpaceX\n指Grok实时复制新闻",
-          "body": "《纽约时报》称Grok实时重构其报道，并要求销毁用其训练的模型。",
-          "mini_headline": "NYT就Grok起诉SpaceX",
+          "headline": "UK CMA调查Meta\nWhatsApp限制竞品AI",
+          "body": "CMA正调查Meta是否通过在WhatsApp上限制竞争对手AI智能体而违反竞争法。",
+          "mini_headline": "CMA就WhatsApp AI调查Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Times于周一午夜前后起诉SpaceX，指控其聊天机器人Grok被设计用来实时窃取突发新闻并重构文章，以牺牲NYT利益为代价让用户黏在X上。NYT称，Grok被宣传为新闻替代品，且“并不像搜索产品那样运作”。"
+                "x": "竞争和市场管理局（Competition and Markets Authority，CMA）于12月9日启动调查，审查Meta是否对通过WhatsApp使用的竞争对手AI智能体施加了限制，并告知Meta，其倾向于在调查期间采取临时措施以阻止这些限制。"
               },
               {
                 "t": "p",
-                "x": "据称，该聊天机器人帮助用户绕过付费墙，并复制Times文章，“实时用以支撑对用户的回答”。在NYT的测试中，以文章开头作为提示时，Grok 4.7 模型生成了“大量逐字文本”。"
+                "x": "Meta于2026年11月23日在UK推出自有AI智能体Muse，为WhatsApp用户提供醒目的访问入口，同时采取措施撤销并禁止多款竞争智能体的访问。CMA担心Meta可能滥用支配地位，正依据Competition Act 1998行使职权；European Commission（欧盟委员会）也因类似担忧对Meta展开调查。"
               },
               {
                 "t": "p",
-                "x": "NYT发言人Graham James指责SpaceXSI“未经许可、未付报酬，窃取了我们数以百万计的受版权保护作品”。Times寻求禁令、损害赔偿、返还利润，并要求下令销毁所有用其作品训练的模型，包括Grok 4 和即将推出的Grok 5。NYT表示，已在生成式AI诉讼上花费“超过$36 million”。"
-              },
-              {
-                "t": "p",
-                "x": "SpaceX未回应Ars的置评请求。截至发稿，Musk尚未在X上发表评论。"
+                "x": "CMA首席执行官Sarah Cardell表示：“我们担心Meta可能正在阻止消费者通过WhatsApp使用竞争对手的AI智能体。”临时措施将要求Meta提供此前适用的条款。目前尚未就Meta是否违法作出决定；CMA将首先考虑Meta的陈述意见。"
               }
             ]
           }
         },
         "es": {
-          "headline": "The New York Times demanda a\nSpaceX por las copias de Grok",
-          "body": "The Times afirma que Grok reconstruye sus reportajes en tiempo real y pide destruir los modelos entrenados con ellos.",
-          "mini_headline": "NYT demanda a SpaceX por Grok",
+          "headline": "UK: la CMA investiga a Meta por\nagentes AI rivales en WhatsApp",
+          "body": "La CMA investiga si Meta infringió la ley de competencia al restringir agentes AI rivales en WhatsApp.",
+          "mini_headline": "La CMA investiga a Meta por la AI en WhatsApp",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "Hacia la medianoche del lunes, The New York Times demandó a SpaceX alegando que su chatbot, Grok, fue diseñado para robar noticias de última hora en tiempo real y reconstruir artículos para mantener a los usuarios pegados a X a costa de NYT. Grok se promociona como sustituto de las noticias y “no funciona como un producto de búsqueda”, alegó NYT."
+                "x": "La Competition and Markets Authority (CMA) abrió el 9 de diciembre una investigación para determinar si Meta ha impuesto restricciones a los agentes de AI rivales que se usan a través de WhatsApp, y comunicó a Meta que se inclina por imponer medidas provisionales para impedir esas restricciones mientras dure la investigación."
               },
               {
                 "t": "p",
-                "x": "Según la demanda, el chatbot ayuda a los usuarios a saltarse los muros de pago y copia artículos del Times “en tiempo real para fundamentar las respuestas a los usuarios”. En las pruebas de NYT, el modelo Grok 4.7 generó “abundante texto literal” cuando se le dio como instrucción el inicio de un artículo."
+                "x": "Meta lanzó su propio agente de AI, Muse, en el UK el 23 de noviembre de 2026 con un acceso destacado para los usuarios de WhatsApp, a la vez que tomaba medidas para revertir y prohibir el acceso de varios agentes competidores. A la CMA le preocupa que Meta pueda estar abusando de una posición dominante y está aplicando sus facultades en virtud de la Competition Act 1998; la European Commission también investiga a Meta por inquietudes similares."
               },
               {
                 "t": "p",
-                "x": "El portavoz de NYT Graham James acusó a SpaceXSI de robar “millones de nuestras obras protegidas por derechos de autor sin permiso ni compensación”. The Times pide una orden judicial, daños y perjuicios, la restitución de beneficios y una orden para destruir todos los modelos entrenados con sus obras, incluidos Grok 4 y el futuro Grok 5. NYT afirma haber gastado “más de $36 millones en costes de litigios sobre AI generativa”."
-              },
-              {
-                "t": "p",
-                "x": "SpaceX no respondió a la solicitud de comentarios de Ars. Al momento de escribir esto, Musk no se ha pronunciado en X."
+                "x": "“Nos preocupa que Meta pueda estar impidiendo que los consumidores accedan a agentes de AI competidores a través de WhatsApp”, afirmó la directora ejecutiva de la CMA, Sarah Cardell. Las medidas provisionales obligarían a Meta a ofrecer las condiciones que regían anteriormente. Aún no se ha decidido si Meta ha infringido la ley; la CMA considerará primero las alegaciones de Meta."
               }
             ]
           }
@@ -465,121 +441,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
-          "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
-          "mini_headline": "NYT, Grok 두고 SpaceX 제소",
+          "headline": "UK CMA, Meta의\nWhatsApp AI 조사",
+          "body": "CMA가 Meta의 WhatsApp 경쟁 AI 제한이 경쟁법 위반인지 조사한다.",
+          "mini_headline": "CMA, Meta WhatsApp AI 조사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해, NYT의 희생 위에서 이용자를 X에 붙잡아 두도록 설계됐다는 주장이다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 주장했다."
+                "x": "경쟁시장청(Competition and Markets Authority, CMA)은 12월 9일 Meta가 WhatsApp을 통해 쓰이는 경쟁 AI 에이전트에 제한을 가했는지 조사에 착수했다. CMA는 조사 기간 동안 이런 제한을 막는 임시 조치를 부과할 생각이라고 Meta에 통보했다."
               },
               {
                 "t": "p",
-                "x": "이 챗봇은 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹을 받는다. NYT 자체 테스트에서 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
+                "x": "Meta는 2026년 11월 23일 영국(UK)에서 자사 AI 에이전트 Muse를 출시하며 WhatsApp 사용자에게 눈에 띄는 접근 경로를 열어 줬고, 동시에 여러 경쟁 에이전트의 접근을 되돌리고 금지하는 조치를 취했다. CMA는 Meta가 시장 지배적 지위를 남용하고 있을 수 있다고 우려해 Competition Act 1998(경쟁법)에 따른 권한을 행사하고 있다. European Commission(유럽연합 집행위원회)도 비슷한 우려로 Meta를 조사하고 있다."
               },
               {
                 "t": "p",
-                "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 이 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
+                "x": "CMA의 Sarah Cardell 최고경영자는 “Meta가 소비자들이 WhatsApp을 통해 경쟁 AI 에이전트에 접근하지 못하게 막고 있을 수 있다고 우려한다”고 말했다. 임시 조치가 내려지면 Meta는 이전에 적용하던 조건을 제공해야 한다. Meta의 법 위반 여부는 아직 결정되지 않았으며, CMA는 먼저 Meta의 의견을 검토할 예정이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NYT、SpaceXを提訴\nGrokの記事複製めぐり",
-          "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
-          "mini_headline": "NYT、Grok巡りSpaceXを提訴",
+          "headline": "UK CMA、Meta調査\nWhatsApp競合AI制限",
+          "body": "CMAはMetaがWhatsAppで競合AIエージェントを制限し競争法違反か調査中だ。",
+          "mini_headline": "CMA、WhatsApp AIでMeta調査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Timesは月曜日の深夜ごろ、SpaceXを提訴した。同社のチャットボットGrokが速報をリアルタイムで盗み、記事を再構成して、NYTの犠牲のもとで利用者をXに引き留めるよう設計されていると主張している。NYTによれば、Grokはニュースの代替として売り込まれており、「検索製品のようには機能しない」という。"
+                "x": "競争・市場庁（Competition and Markets Authority、CMA）は12月9日、MetaがWhatsApp経由で使われる競合AIエージェントに制限を課したかどうかについて調査を開始し、調査期間中にその制限を防ぐための暫定措置を課す意向をMetaに伝えた。"
               },
               {
                 "t": "p",
-                "x": "このチャットボットは利用者のペイウォール回避を手助けし、「利用者への回答の根拠とするためにリアルタイムで」Times の記事を複製しているとされる。NYTの検証では、記事の冒頭をプロンプトとして与えると、Grok 4.7 モデルが「大量の逐語的なテキスト」を生成した。"
+                "x": "Metaは2026年11月23日、自社のAIエージェント「Muse」をUKで投入し、WhatsAppユーザーが目立つ形で利用できるようにする一方、複数の競合エージェントのアクセスを取り消し、禁止する措置をとった。CMAはMetaが支配的地位を濫用している可能性を懸念し、Competition Act 1998（競争法）に基づく権限を行使している。European Commission（欧州委員会）も同様の懸念からMetaを調査している。"
               },
               {
                 "t": "p",
-                "x": "NYTの広報担当Graham JamesはSpaceXSIが「許可も対価もなく、著作権で保護された当社の作品を数百万件」盗んだと非難した。Timesは差し止め命令、損害賠償、利益の吐き出しに加え、Grok 4 や近く登場するGrok 5 を含め、同紙の作品で学習したすべてのモデルの破棄命令を求めている。NYTは「生成AIの訴訟費用に$36 million 超を費やした」としている。"
-              },
-              {
-                "t": "p",
-                "x": "SpaceXはArsのコメント要請に応じなかった。執筆時点で、MuskはX上でコメントしていない。"
+                "x": "CMAのSarah Cardell最高経営責任者は「MetaがWhatsAppを通じて消費者が競合AIエージェントを利用するのを妨げている可能性を懸念している」と述べた。暫定措置が課されれば、Metaは以前の条件を提供しなければならない。Metaが法に違反したかどうかはまだ判断されておらず、CMAはまずMetaの意見を検討する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NYT起诉SpaceX\n指Grok实时复制新闻",
-          "body": "《纽约时报》称Grok实时重构其报道，并要求销毁用其训练的模型。",
-          "mini_headline": "NYT就Grok起诉SpaceX",
+          "headline": "UK CMA调查Meta\nWhatsApp限制竞品AI",
+          "body": "CMA正调查Meta是否通过在WhatsApp上限制竞争对手AI智能体而违反竞争法。",
+          "mini_headline": "CMA就WhatsApp AI调查Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "The New York Times于周一午夜前后起诉SpaceX，指控其聊天机器人Grok被设计用来实时窃取突发新闻并重构文章，以牺牲NYT利益为代价让用户黏在X上。NYT称，Grok被宣传为新闻替代品，且“并不像搜索产品那样运作”。"
+                "x": "竞争和市场管理局（Competition and Markets Authority，CMA）于12月9日启动调查，审查Meta是否对通过WhatsApp使用的竞争对手AI智能体施加了限制，并告知Meta，其倾向于在调查期间采取临时措施以阻止这些限制。"
               },
               {
                 "t": "p",
-                "x": "据称，该聊天机器人帮助用户绕过付费墙，并复制Times文章，“实时用以支撑对用户的回答”。在NYT的测试中，以文章开头作为提示时，Grok 4.7 模型生成了“大量逐字文本”。"
+                "x": "Meta于2026年11月23日在UK推出自有AI智能体Muse，为WhatsApp用户提供醒目的访问入口，同时采取措施撤销并禁止多款竞争智能体的访问。CMA担心Meta可能滥用支配地位，正依据Competition Act 1998行使职权；European Commission（欧盟委员会）也因类似担忧对Meta展开调查。"
               },
               {
                 "t": "p",
-                "x": "NYT发言人Graham James指责SpaceXSI“未经许可、未付报酬，窃取了我们数以百万计的受版权保护作品”。Times寻求禁令、损害赔偿、返还利润，并要求下令销毁所有用其作品训练的模型，包括Grok 4 和即将推出的Grok 5。NYT表示，已在生成式AI诉讼上花费“超过$36 million”。"
-              },
-              {
-                "t": "p",
-                "x": "SpaceX未回应Ars的置评请求。截至发稿，Musk尚未在X上发表评论。"
+                "x": "CMA首席执行官Sarah Cardell表示：“我们担心Meta可能正在阻止消费者通过WhatsApp使用竞争对手的AI智能体。”临时措施将要求Meta提供此前适用的条款。目前尚未就Meta是否违法作出决定；CMA将首先考虑Meta的陈述意见。"
               }
             ]
           }
         },
         "es": {
-          "headline": "The New York Times demanda a\nSpaceX por las copias de Grok",
-          "body": "The Times afirma que Grok reconstruye sus reportajes en tiempo real y pide destruir los modelos entrenados con ellos.",
-          "mini_headline": "NYT demanda a SpaceX por Grok",
+          "headline": "UK: la CMA investiga a Meta por\nagentes AI rivales en WhatsApp",
+          "body": "La CMA investiga si Meta infringió la ley de competencia al restringir agentes AI rivales en WhatsApp.",
+          "mini_headline": "La CMA investiga a Meta por la AI en WhatsApp",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+                "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
               },
               {
                 "t": "p",
-                "x": "Hacia la medianoche del lunes, The New York Times demandó a SpaceX alegando que su chatbot, Grok, fue diseñado para robar noticias de última hora en tiempo real y reconstruir artículos para mantener a los usuarios pegados a X a costa de NYT. Grok se promociona como sustituto de las noticias y “no funciona como un producto de búsqueda”, alegó NYT."
+                "x": "La Competition and Markets Authority (CMA) abrió el 9 de diciembre una investigación para determinar si Meta ha impuesto restricciones a los agentes de AI rivales que se usan a través de WhatsApp, y comunicó a Meta que se inclina por imponer medidas provisionales para impedir esas restricciones mientras dure la investigación."
               },
               {
                 "t": "p",
-                "x": "Según la demanda, el chatbot ayuda a los usuarios a saltarse los muros de pago y copia artículos del Times “en tiempo real para fundamentar las respuestas a los usuarios”. En las pruebas de NYT, el modelo Grok 4.7 generó “abundante texto literal” cuando se le dio como instrucción el inicio de un artículo."
+                "x": "Meta lanzó su propio agente de AI, Muse, en el UK el 23 de noviembre de 2026 con un acceso destacado para los usuarios de WhatsApp, a la vez que tomaba medidas para revertir y prohibir el acceso de varios agentes competidores. A la CMA le preocupa que Meta pueda estar abusando de una posición dominante y está aplicando sus facultades en virtud de la Competition Act 1998; la European Commission también investiga a Meta por inquietudes similares."
               },
               {
                 "t": "p",
-                "x": "El portavoz de NYT Graham James acusó a SpaceXSI de robar “millones de nuestras obras protegidas por derechos de autor sin permiso ni compensación”. The Times pide una orden judicial, daños y perjuicios, la restitución de beneficios y una orden para destruir todos los modelos entrenados con sus obras, incluidos Grok 4 y el futuro Grok 5. NYT afirma haber gastado “más de $36 millones en costes de litigios sobre AI generativa”."
-              },
-              {
-                "t": "p",
-                "x": "SpaceX no respondió a la solicitud de comentarios de Ars. Al momento de escribir esto, Musk no se ha pronunciado en X."
+                "x": "“Nos preocupa que Meta pueda estar impidiendo que los consumidores accedan a agentes de AI competidores a través de WhatsApp”, afirmó la directora ejecutiva de la CMA, Sarah Cardell. Las medidas provisionales obligarían a Meta a ofrecer las condiciones que regían anteriormente. Aún no se ha decidido si Meta ha infringido la ley; la CMA considerará primero las alegaciones de Meta."
               }
             ]
           }
@@ -587,189 +547,141 @@
       }
     },
     {
-      "id": "megaspeed-indictment-shao",
+      "id": "politics-hawley-datacenter-moratorium",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
-      "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
-      "mini_headline": "공소장, Megaspeed 지목",
+      "headline": "Hawley, 새 AI\n데이터센터 한 해 중단",
+      "body": "Hawley 법안은 다섯 조건을 못 채운 AI 데이터센터 신·증설을 한 해 막는다.",
+      "mini_headline": "Hawley, AI 데이터센터 중단 추진",
       "tool": "Politics",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "U.S. Senate (Sen. Josh Hawley)",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+            "t": "p",
+            "x": "미국(U.S.) 상원의원 Josh Hawley(R-Mo.)가 다섯 가지 조건을 채우지 못한 AI 데이터센터에 한 해 동안 모라토리엄을 거는 법안을 냈다. 의원 사무실은 그가 AI 데이터센터 모라토리엄을 요구한 첫 상원 공화당 의원이라고 소개한다."
           },
           {
             "t": "p",
-            "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 본다. 오늘 공개한 수정 공소장은 다른 인물들을 다룬 연방 사건을 바탕으로 했다. 그중에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 있다."
+            "x": "Hawley는 “전국 곳곳의 지역사회에서 AI 데이터센터가 대규모로 들어서는 것을 보아 왔다. 그런데도 미국 가정은 높은 공공요금 부담을 지고 있다”고 말했다. 이어 “의회가 납세자에게 요금 인상이 없다는 보장을 주는 권리장전을 통과시킬 때까지 연방 차원의 AI 데이터센터 모라토리엄이 필요하다”고 했다."
           },
           {
             "t": "p",
-            "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "DOJ에 따르면 Shao는 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐고 이후 유죄를 인정했다."
-          },
-          {
-            "t": "p",
-            "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
+            "x": "Moratorium on AI Data Centers Act는 다음 조건을 채우지 않으면 신규 AI 데이터센터 건설이나 기존 시설 증설을 멈추게 한다. 요금 납부자 보호(서비스 계약 기간 내내 공공요금 비용 부담), 토지 수용 시 공정 시장가치의 150%에 해당하는 토지 소유자 보상, 지방 또는 주 정부가 주관하는 주민 의견 청취회, 모든 재정 인센티브 공개, 주민이 승인 전에 사업을 살펴보지 못하게 하는 비밀유지계약 요구 금지다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "DOJ indictment names Megaspeed\nin Nvidia chip diversion",
-          "body": "An unsealed indictment names Megaspeed and adds Sam Shao to the case over Nvidia servers allegedly diverted to China.",
-          "mini_headline": "Indictment names Megaspeed",
+          "headline": "Hawley bill would pause new\nAI data centers for a year",
+          "body": "Hawley's bill would freeze new or upgraded AI data centers for a year unless they meet five conditions.",
+          "mini_headline": "Hawley seeks AI data center pause",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "U.S. Senator Josh Hawley (R-Mo.) introduced legislation to impose a one-year moratorium on AI data centers unless they meet five conditions. His office describes him as the first Senate Republican to call for an AI data center moratorium."
               },
               {
                 "t": "p",
-                "x": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws."
+                "x": "“We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,” said Hawley. “We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.”"
               },
               {
                 "t": "p",
-                "x": "Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Last week, Huang told Congress, “It is my belief that Megaspeed had not diverted chips to China.”"
-              },
-              {
-                "t": "p",
-                "x": "The DOJ claims Shao conspired with Liaw and Super Micro employee Ruei-Tsang “Steven” Chang — who were indicted in March — to divert Nvidia’s chips to China. Ting-Wei “Willy” Sun, a contractor with ties to Super Micro, was also indicted in March and has since pleaded guilty."
-              },
-              {
-                "t": "p",
-                "x": "“As alleged in the superseding indictment, Shuwei ‘Sam’ Shao worked on behalf of Megaspeed … to procure and divert massive quantities of U.S. technology to China,” said Jamie McDonald, the US attorney for the Southern District of New York."
+                "x": "The Moratorium on AI Data Centers Act would pause construction of new AI data centers or upgrades of existing ones unless they meet: ratepayer protection (utility costs covered for the life of the service agreement); landowner compensation of 150% of fair market value for eminent domain takings; community input hearings led by local or state government; public disclosure of all financial incentives; and a prohibition on soliciting non-disclosure agreements that keep residents from examining the project before approval."
               }
             ]
           }
         },
         "ko": {
-          "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
-          "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
-          "mini_headline": "공소장, Megaspeed 지목",
+          "headline": "Hawley, 새 AI\n데이터센터 한 해 중단",
+          "body": "Hawley 법안은 다섯 조건을 못 채운 AI 데이터센터 신·증설을 한 해 막는다.",
+          "mini_headline": "Hawley, AI 데이터센터 중단 추진",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "미국(U.S.) 상원의원 Josh Hawley(R-Mo.)가 다섯 가지 조건을 채우지 못한 AI 데이터센터에 한 해 동안 모라토리엄을 거는 법안을 냈다. 의원 사무실은 그가 AI 데이터센터 모라토리엄을 요구한 첫 상원 공화당 의원이라고 소개한다."
               },
               {
                 "t": "p",
-                "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 본다. 오늘 공개한 수정 공소장은 다른 인물들을 다룬 연방 사건을 바탕으로 했다. 그중에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 있다."
+                "x": "Hawley는 “전국 곳곳의 지역사회에서 AI 데이터센터가 대규모로 들어서는 것을 보아 왔다. 그런데도 미국 가정은 높은 공공요금 부담을 지고 있다”고 말했다. 이어 “의회가 납세자에게 요금 인상이 없다는 보장을 주는 권리장전을 통과시킬 때까지 연방 차원의 AI 데이터센터 모라토리엄이 필요하다”고 했다."
               },
               {
                 "t": "p",
-                "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "DOJ에 따르면 Shao는 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐고 이후 유죄를 인정했다."
-              },
-              {
-                "t": "p",
-                "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
+                "x": "Moratorium on AI Data Centers Act는 다음 조건을 채우지 않으면 신규 AI 데이터센터 건설이나 기존 시설 증설을 멈추게 한다. 요금 납부자 보호(서비스 계약 기간 내내 공공요금 비용 부담), 토지 수용 시 공정 시장가치의 150%에 해당하는 토지 소유자 보상, 지방 또는 주 정부가 주관하는 주민 의견 청취회, 모든 재정 인센티브 공개, 주민이 승인 전에 사업을 살펴보지 못하게 하는 비밀유지계약 요구 금지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DOJ、Megaspeedを\nNvidia横流しで名指し",
-          "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
-          "mini_headline": "起訴状がMegaspeedを名指し",
+          "headline": "Hawley法案、新規\nAIデータセンター一年停止",
+          "body": "Hawley法案は五つの条件を満たさない新設・増設AIデータセンターを一年凍結する。",
+          "mini_headline": "Hawley、AIデータセンター停止を提案",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "U.S.上院議員のJosh Hawley（R-Mo.）は、五つの条件を満たさないAIデータセンターに一年間のモラトリアムを課す法案を提出した。同氏の事務所は、AIデータセンターのモラトリアムを求めた初の共和党上院議員だとしている。"
               },
               {
                 "t": "p",
-                "x": "US司法省（Department of Justice）は、中国のテック企業幹部がMegaspeedの代理としてNvidiaの高性能AIチップを中国へ横流ししたと主張している。本日公開された修正起訴状は、他の人物に対する連邦訴訟を土台にしている。その中には、US輸出法に違反してチップを中国へ流した罪に問われているSuper Micro共同創業者Yih-Shyan “Wally” Liawも含まれる。"
+                "x": "Hawleyは「全国の地域社会でAIデータセンターの大規模な建設が進んできた。しかし米国の家庭は高い光熱費の負担を強いられている」と述べ、「議会が納税者に料金値上げがないことを保証する権利章典を可決するまで、連邦レベルのAIデータセンター・モラトリアムが必要だ」と語った。"
               },
               {
                 "t": "p",
-                "x": "連邦検察によると、Shuwei “Sam” ShaoはMegaspeedがNvidia GPUs搭載サーバーを調達するのを手助けし、中国への出荷を調整した。Megaspeedはシンガポール拠点の企業で、Nvidia CEOのJensen Huangをめぐる最近のスキャンダルの中心にある。Huangは先週、議会で「Megaspeedがチップを中国へ横流ししていなかったと私は信じている」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "DOJは、Shaoが3月に起訴されたLiawおよびSuper Micro従業員Ruei-Tsang “Steven” Changと共謀し、Nvidiaのチップを中国へ横流ししたと主張している。Super Microと関係のある請負業者Ting-Wei “Willy” Sunも3月に起訴され、その後有罪を認めた。"
-              },
-              {
-                "t": "p",
-                "x": "ニューヨーク南部地区（Southern District of New York）のUS連邦検事Jamie McDonaldは「差し替え起訴状にあるとおり、Shuwei ‘Sam’ ShaoはMegaspeedの代理として…大量のU.S. 技術を調達し、中国へ横流しした」と述べた。"
+                "x": "Moratorium on AI Data Centers Actは、新規AIデータセンターの建設や既存施設の増設を、次の条件を満たさない限り停止する。料金負担者の保護（サービス契約期間を通じて公共料金コストを負担）、土地収用時に公正市場価値の150%に当たる地権者への補償、地方政府または州政府が主導する住民意見聴取会、すべての財政的優遇措置の公開、そして承認前に住民が計画を精査できなくなる秘密保持契約の要請の禁止である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DOJ点名Megaspeed\n涉Nvidia芯片转运中国",
-          "body": "起诉书点名Megaspeed，并将Sam Shao纳入Nvidia服务器涉嫌转运中国案。",
-          "mini_headline": "起诉书点名Megaspeed",
+          "headline": "Hawley法案拟暂停\n新AI数据中心一年",
+          "body": "Hawley的法案将冻结未满足五项条件的新建或升级AI数据中心一年。",
+          "mini_headline": "Hawley寻求暂停AI数据中心",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "U.S.参议员Josh Hawley（R-Mo.）提出立法，要求对未满足五项条件的AI数据中心实施为期一年的暂停令。其办公室称，他是首位呼吁暂停AI数据中心的参议院共和党人。"
               },
               {
                 "t": "p",
-                "x": "US司法部（Department of Justice）称，一名中国科技企业高管代表Megaspeed将Nvidia的高性能AI芯片转运至中国。今天解封的更新版起诉书建立在针对其他人的联邦案件基础上，其中包括被控违反US出口法律向中国输送芯片的Super Micro联合创始人Yih-Shyan “Wally” Liaw。"
+                "x": "Hawley表示：“我们看到全国各地社区大规模兴建AI数据中心。然而美国家庭却承受着高昂的公用事业账单负担。”他还说：“在国会通过一项保证纳税人费率不上涨的权利法案之前，我们需要一项联邦层面的AI数据中心暂停令。”"
               },
               {
                 "t": "p",
-                "x": "联邦检察官指控，Shuwei “Sam” Shao帮助Megaspeed采购搭载Nvidia GPUs的服务器，同时协调将其运往中国。Megaspeed是一家总部位于新加坡的公司，处于Nvidia CEO Jensen Huang近期丑闻的中心。Huang上周在国会表示：“我相信Megaspeed没有把芯片转运到中国。”"
-              },
-              {
-                "t": "p",
-                "x": "DOJ称，Shao与3月被起诉的Liaw及Super Micro员工Ruei-Tsang “Steven” Chang合谋，将Nvidia芯片转运至中国。与Super Micro有关联的承包商Ting-Wei “Willy” Sun也于3月被起诉，此后已认罪。"
-              },
-              {
-                "t": "p",
-                "x": "纽约南区（Southern District of New York）US联邦检察官Jamie McDonald表示：“正如替代起诉书所指控的，Shuwei ‘Sam’ Shao代表Megaspeed……采购并将大量U.S. 技术转运至中国。”"
+                "x": "《Moratorium on AI Data Centers Act》将暂停新建AI数据中心或升级现有数据中心，除非满足以下条件：保护费率缴纳者（在服务协议有效期内承担公用事业成本）；在征用土地时按公平市场价值的150%补偿土地所有者；由地方或州政府主持社区意见听证会；公开所有财政激励；以及禁止要求签订阻止居民在批准前审查项目的保密协议。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El DOJ señala a Megaspeed en el\ndesvío de chips de Nvidia",
-          "body": "Una acusación nombra a Megaspeed y suma a Sam Shao al caso por servidores de Nvidia supuestamente desviados a China.",
-          "mini_headline": "Acusación señala a Megaspeed",
+          "headline": "Hawley propone frenar un año\nnuevos centros de datos de AI",
+          "body": "El proyecto de Hawley congelaría un año los centros de datos de AI nuevos o ampliados que no cumplan cinco condiciones.",
+          "mini_headline": "Hawley pide frenar los centros de datos de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "El senador estadounidense (U.S.) Josh Hawley (R-Mo.) presentó un proyecto de ley para imponer una moratoria de un año a los centros de datos de AI que no cumplan cinco condiciones. Su oficina lo describe como el primer republicano del Senado que pide una moratoria de los centros de datos de AI."
               },
               {
                 "t": "p",
-                "x": "El Departamento de Justicia de Estados Unidos (US) sostiene que un ejecutivo tecnológico chino actuó en nombre de Megaspeed para desviar a China los potentes chips de AI de Nvidia. La acusación actualizada, hecha pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusado de canalizar chips hacia China en violación de las leyes de exportación de US."
+                "x": "“Hemos visto una construcción masiva de centros de datos de AI en comunidades de todo el país. Sin embargo, las familias estadounidenses cargan con facturas de servicios públicos elevadas”, dijo Hawley. “Necesitamos una moratoria federal de los centros de datos de AI hasta que el Congreso apruebe una carta de derechos que garantice a los contribuyentes que no habrá aumentos de tarifas”."
               },
               {
                 "t": "p",
-                "x": "Los fiscales federales alegan que Shuwei “Sam” Shao ayudó a Megaspeed a adquirir servidores con GPUs de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. La semana pasada, Huang dijo al Congreso: “Creo que Megaspeed no había desviado chips a China”."
-              },
-              {
-                "t": "p",
-                "x": "El DOJ sostiene que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang —ambos acusados en marzo— para desviar los chips de Nvidia a China. Ting-Wei “Willy” Sun, contratista vinculado a Super Micro, también fue acusado en marzo y desde entonces se ha declarado culpable."
-              },
-              {
-                "t": "p",
-                "x": "“Según la acusación sustitutiva, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed … para adquirir y desviar a China cantidades masivas de tecnología de U.S.”, afirmó Jamie McDonald, fiscal federal de US para el Southern District of New York."
+                "x": "La Moratorium on AI Data Centers Act pausaría la construcción de nuevos centros de datos de AI o la ampliación de los existentes salvo que cumplan: protección de quienes pagan las tarifas (costos de servicios públicos cubiertos durante toda la vigencia del acuerdo de servicio); compensación a los propietarios de tierras del 150% del valor justo de mercado en las expropiaciones; audiencias de participación comunitaria dirigidas por el gobierno local o estatal; divulgación pública de todos los incentivos financieros; y la prohibición de solicitar acuerdos de confidencialidad que impidan a los residentes examinar el proyecto antes de su aprobación."
               }
             ]
           }
@@ -777,121 +689,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
-          "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
-          "mini_headline": "공소장, Megaspeed 지목",
+          "headline": "Hawley, 새 AI\n데이터센터 한 해 중단",
+          "body": "Hawley 법안은 다섯 조건 미달 신규·증설 AI 데이터센터를 한 해 동결한다.",
+          "mini_headline": "Hawley, AI 데이터센터 중단 추진",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "미국(U.S.) 상원의원 Josh Hawley(R-Mo.)가 다섯 가지 조건을 충족하지 않는 AI 데이터센터에 한 해 동안 모라토리엄을 부과하는 법안을 발의했다. 그의 사무실은 그를 AI 데이터센터 모라토리엄을 요구한 첫 상원 공화당 의원으로 소개한다."
               },
               {
                 "t": "p",
-                "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 주장한다. 오늘 공개된 수정 공소장은 다른 인물들에 대한 연방 사건을 토대로 한다. 여기에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 포함된다."
+                "x": "Hawley는 “전국 곳곳의 지역사회에서 AI 데이터센터가 대규모로 들어서는 것을 보아 왔다. 그런데도 미국 가정은 높은 공공요금 부담을 지고 있다”고 말했다. 이어 “의회가 납세자에게 요금 인상이 없다는 보장을 주는 권리장전을 통과시킬 때까지 연방 차원의 AI 데이터센터 모라토리엄이 필요하다”고 했다."
               },
               {
                 "t": "p",
-                "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "DOJ는 Shao가 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다고 주장한다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐으며 이후 유죄를 인정했다."
-              },
-              {
-                "t": "p",
-                "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
+                "x": "Moratorium on AI Data Centers Act는 다음 조건을 충족하지 않는 한 신규 AI 데이터센터 건설이나 기존 시설 증설을 중단시킨다. 요금 납부자 보호(서비스 계약 기간 내내 공공요금 비용 부담), 토지 수용 시 공정 시장가치의 150%에 해당하는 토지 소유자 보상, 지방 또는 주 정부가 주관하는 주민 의견 청취회, 모든 재정 인센티브의 공개, 그리고 주민이 승인 전에 사업을 살펴보지 못하게 하는 비밀유지계약 요구 금지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DOJ、Megaspeedを\nNvidia横流しで名指し",
-          "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
-          "mini_headline": "起訴状がMegaspeedを名指し",
+          "headline": "Hawley法案、新規\nAIデータセンター一年停止",
+          "body": "Hawley法案は五つの条件を満たさない新設・増設AIデータセンターを一年凍結する。",
+          "mini_headline": "Hawley、AIデータセンター停止を提案",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "U.S.上院議員のJosh Hawley（R-Mo.）は、五つの条件を満たさないAIデータセンターに一年間のモラトリアムを課す法案を提出した。同氏の事務所は、AIデータセンターのモラトリアムを求めた初の共和党上院議員だとしている。"
               },
               {
                 "t": "p",
-                "x": "US司法省（Department of Justice）は、中国のテック企業幹部がMegaspeedの代理としてNvidiaの高性能AIチップを中国へ横流ししたと主張している。本日公開された修正起訴状は、他の人物に対する連邦訴訟を土台にしている。その中には、US輸出法に違反してチップを中国へ流した罪に問われているSuper Micro共同創業者Yih-Shyan “Wally” Liawも含まれる。"
+                "x": "Hawleyは「全国の地域社会でAIデータセンターの大規模な建設が進んできた。しかし米国の家庭は高い光熱費の負担を強いられている」と述べ、「議会が納税者に料金値上げがないことを保証する権利章典を可決するまで、連邦レベルのAIデータセンター・モラトリアムが必要だ」と語った。"
               },
               {
                 "t": "p",
-                "x": "連邦検察によると、Shuwei “Sam” ShaoはMegaspeedがNvidia GPUs搭載サーバーを調達するのを手助けし、中国への出荷を調整した。Megaspeedはシンガポール拠点の企業で、Nvidia CEOのJensen Huangをめぐる最近のスキャンダルの中心にある。Huangは先週、議会で「Megaspeedがチップを中国へ横流ししていなかったと私は信じている」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "DOJは、Shaoが3月に起訴されたLiawおよびSuper Micro従業員Ruei-Tsang “Steven” Changと共謀し、Nvidiaのチップを中国へ横流ししたと主張している。Super Microと関係のある請負業者Ting-Wei “Willy” Sunも3月に起訴され、その後有罪を認めた。"
-              },
-              {
-                "t": "p",
-                "x": "ニューヨーク南部地区（Southern District of New York）のUS連邦検事Jamie McDonaldは「差し替え起訴状にあるとおり、Shuwei ‘Sam’ ShaoはMegaspeedの代理として…大量のU.S. 技術を調達し、中国へ横流しした」と述べた。"
+                "x": "Moratorium on AI Data Centers Actは、新規AIデータセンターの建設や既存施設の増設を、次の条件を満たさない限り停止する。料金負担者の保護（サービス契約期間を通じて公共料金コストを負担）、土地収用時に公正市場価値の150%に当たる地権者への補償、地方政府または州政府が主導する住民意見聴取会、すべての財政的優遇措置の公開、そして承認前に住民が計画を精査できなくなる秘密保持契約の要請の禁止である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DOJ点名Megaspeed\n涉Nvidia芯片转运中国",
-          "body": "起诉书点名Megaspeed，并将Sam Shao纳入Nvidia服务器涉嫌转运中国案。",
-          "mini_headline": "起诉书点名Megaspeed",
+          "headline": "Hawley法案拟暂停\n新AI数据中心一年",
+          "body": "Hawley的法案将冻结未满足五项条件的新建或升级AI数据中心一年。",
+          "mini_headline": "Hawley寻求暂停AI数据中心",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "U.S.参议员Josh Hawley（R-Mo.）提出立法，要求对未满足五项条件的AI数据中心实施为期一年的暂停令。其办公室称，他是首位呼吁暂停AI数据中心的参议院共和党人。"
               },
               {
                 "t": "p",
-                "x": "US司法部（Department of Justice）称，一名中国科技企业高管代表Megaspeed将Nvidia的高性能AI芯片转运至中国。今天解封的更新版起诉书建立在针对其他人的联邦案件基础上，其中包括被控违反US出口法律向中国输送芯片的Super Micro联合创始人Yih-Shyan “Wally” Liaw。"
+                "x": "Hawley表示：“我们看到全国各地社区大规模兴建AI数据中心。然而美国家庭却承受着高昂的公用事业账单负担。”他还说：“在国会通过一项保证纳税人费率不上涨的权利法案之前，我们需要一项联邦层面的AI数据中心暂停令。”"
               },
               {
                 "t": "p",
-                "x": "联邦检察官指控，Shuwei “Sam” Shao帮助Megaspeed采购搭载Nvidia GPUs的服务器，同时协调将其运往中国。Megaspeed是一家总部位于新加坡的公司，处于Nvidia CEO Jensen Huang近期丑闻的中心。Huang上周在国会表示：“我相信Megaspeed没有把芯片转运到中国。”"
-              },
-              {
-                "t": "p",
-                "x": "DOJ称，Shao与3月被起诉的Liaw及Super Micro员工Ruei-Tsang “Steven” Chang合谋，将Nvidia芯片转运至中国。与Super Micro有关联的承包商Ting-Wei “Willy” Sun也于3月被起诉，此后已认罪。"
-              },
-              {
-                "t": "p",
-                "x": "纽约南区（Southern District of New York）US联邦检察官Jamie McDonald表示：“正如替代起诉书所指控的，Shuwei ‘Sam’ Shao代表Megaspeed……采购并将大量U.S. 技术转运至中国。”"
+                "x": "《Moratorium on AI Data Centers Act》将暂停新建AI数据中心或升级现有数据中心，除非满足以下条件：保护费率缴纳者（在服务协议有效期内承担公用事业成本）；在征用土地时按公平市场价值的150%补偿土地所有者；由地方或州政府主持社区意见听证会；公开所有财政激励；以及禁止要求签订阻止居民在批准前审查项目的保密协议。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El DOJ señala a Megaspeed en el\ndesvío de chips de Nvidia",
-          "body": "Una acusación nombra a Megaspeed y suma a Sam Shao al caso por servidores de Nvidia supuestamente desviados a China.",
-          "mini_headline": "Acusación señala a Megaspeed",
+          "headline": "Hawley propone frenar un año\nnuevos centros de datos de AI",
+          "body": "El proyecto de Hawley congelaría un año los centros de datos de AI nuevos o ampliados que no cumplan cinco condiciones.",
+          "mini_headline": "Hawley pide frenar los centros de datos de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+                "t": "p",
+                "x": "El senador estadounidense (U.S.) Josh Hawley (R-Mo.) presentó un proyecto de ley para imponer una moratoria de un año a los centros de datos de AI que no cumplan cinco condiciones. Su oficina lo describe como el primer republicano del Senado que pide una moratoria de los centros de datos de AI."
               },
               {
                 "t": "p",
-                "x": "El Departamento de Justicia de Estados Unidos (US) sostiene que un ejecutivo tecnológico chino actuó en nombre de Megaspeed para desviar a China los potentes chips de AI de Nvidia. La acusación actualizada, hecha pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusado de canalizar chips hacia China en violación de las leyes de exportación de US."
+                "x": "“Hemos visto una construcción masiva de centros de datos de AI en comunidades de todo el país. Sin embargo, las familias estadounidenses cargan con facturas de servicios públicos elevadas”, dijo Hawley. “Necesitamos una moratoria federal de los centros de datos de AI hasta que el Congreso apruebe una carta de derechos que garantice a los contribuyentes que no habrá aumentos de tarifas”."
               },
               {
                 "t": "p",
-                "x": "Los fiscales federales alegan que Shuwei “Sam” Shao ayudó a Megaspeed a adquirir servidores con GPUs de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. La semana pasada, Huang dijo al Congreso: “Creo que Megaspeed no había desviado chips a China”."
-              },
-              {
-                "t": "p",
-                "x": "El DOJ sostiene que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang —ambos acusados en marzo— para desviar los chips de Nvidia a China. Ting-Wei “Willy” Sun, contratista vinculado a Super Micro, también fue acusado en marzo y desde entonces se ha declarado culpable."
-              },
-              {
-                "t": "p",
-                "x": "“Según la acusación sustitutiva, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed … para adquirir y desviar a China cantidades masivas de tecnología de U.S.”, afirmó Jamie McDonald, fiscal federal de US para el Southern District of New York."
+                "x": "La Moratorium on AI Data Centers Act pausaría la construcción de nuevos centros de datos de AI o la ampliación de los existentes salvo que cumplan: protección de quienes pagan las tarifas (costos de servicios públicos cubiertos durante toda la vigencia del acuerdo de servicio); compensación a los propietarios de tierras del 150% del valor justo de mercado en las expropiaciones; audiencias de participación comunitaria dirigidas por el gobierno local o estatal; divulgación pública de todos los incentivos financieros; y la prohibición de solicitar acuerdos de confidencialidad que impidan a los residentes examinar el proyecto antes de su aprobación."
               }
             ]
           }
@@ -899,15 +779,15 @@
       }
     },
     {
-      "id": "eu-quality-jobs-brain-data",
-      "source_lang": "en",
+      "id": "politics-kr-ai-basic-act-revision",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
-      "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
-      "mini_headline": "EU, 뇌 데이터 감시 제한",
+      "headline": "AI기본법 정비안 초안\n용어 정리·최소규제 유지",
+      "body": "과기정통부 연구반이 AI기본법 용어 정리와 최소규제 유지를 담은 초안을 마련했다.",
+      "mini_headline": "AI기본법 정비 가닥",
       "tool": "Politics",
-      "source": "POLITICO Europe",
-      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261209000326",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -915,265 +795,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-            "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
+            "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+            "cap": "생성형 AI 이미지"
           },
           {
             "t": "p",
-            "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하지 못하게 제한하는 방안을 검토 중이다. POLITICO가 입수한 날짜 없는 초안 세 건을 보면 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하지 못하게 한다."
+            "x": "과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반이 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다."
           },
           {
             "t": "p",
-            "x": "초안 두 건에는 예외 조항이 있다. 사람의 안전을 지키려고 피로, 집중도, 스트레스 수준을 감시해야 하는 경우가 그렇다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
+            "x": "AI 개발사업자와 이용사업자·이용자 등 개념과 경계가 모호한 용어는 정리하고, 기존 '최소규제 최대진흥' 원칙은 유지하는 데 의견을 모았다. 에이전틱 AI 법제화는 현행 법률을 기준으로 우선 대응하기로 했다. 다만 일각에서는 에이전트 관련 조문이 미비한 만큼 법·제도 공백 해소를 검토해야 한다는 의견도 나온다."
           },
           {
             "t": "p",
-            "x": "법안 총괄은 Roxana Mînzatu 수석부위원장이 맡는다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
+            "x": "산업계는 최대 3000만원의 과태료 규정이 기업 규모를 고려하지 않았다고 지적해왔고, 최소 1년의 계도기간을 연장해야 한다는 의견도 있다. 과기정통부 관계자는 “조만간 공청회를 열고 제도 개선에 대한 의견을 청취할 계획”이라고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "EU drafts limits on AI\nmonitoring of brain data",
-          "body": "Drafts of the Quality Jobs Act would allow brain-scanning devices to monitor workers' fatigue but not productivity.",
-          "mini_headline": "EU limits brain-data monitoring",
+        "ko": {
+          "headline": "AI기본법 정비안 초안\n용어 정리·최소규제 유지",
+          "body": "과기정통부 연구반이 AI기본법 용어 정리와 최소규제 유지를 담은 초안을 마련했다.",
+          "mini_headline": "AI기본법 정비 가닥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "A representative of Vertiv looks over his model of data center cooling and electric infrastructure at NVIDIA's GTC developer conference in Washington, December 3, 2026. | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "생성형 AI 이미지"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — The European Commission is considering restricting employers' ability to use artificial intelligence to track workers' brain activity. The Quality Jobs Act, scheduled to be revealed next week, is set to ban the use of AI to process workers' brain data \"to assess their cognitive abilities or to monitor their cognitive state of activity,\" according to three undated drafts seen by POLITICO."
+                "x": "과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반이 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다."
               },
               {
                 "t": "p",
-                "x": "Two of the drafts include exemptions — for example, when monitoring fatigue, concentration or stress levels is needed to ensure a person's safety. Experts and regulators have warned that brain-scanning devices would also let employers monitor workers' productivity. One draft says a \"natural person\", not an AI, should decide whether to fire a worker or take other disciplinary action."
+                "x": "AI 개발사업자와 이용사업자·이용자 등 개념과 경계가 모호한 용어는 정리하고, 기존 '최소규제 최대진흥' 원칙은 유지하는 데 의견을 모았다. 에이전틱 AI 법제화는 현행 법률을 기준으로 우선 대응하기로 했다. 다만 일각에서는 에이전트 관련 조문이 미비한 만큼 법·제도 공백 해소를 검토해야 한다는 의견도 나온다."
               },
               {
                 "t": "p",
-                "x": "Executive Vice President Roxana Mînzatu oversees the law. ETUC, representing 45 million workers, called on the Commission to delay publishing it \"until the legislation lives up to its name.\""
+                "x": "산업계는 최대 3000만원의 과태료 규정이 기업 규모를 고려하지 않았다고 지적해왔고, 최소 1년의 계도기간을 연장해야 한다는 의견도 있다. 과기정통부 관계자는 “조만간 공청회를 열고 제도 개선에 대한 의견을 청취할 계획”이라고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
-          "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
-          "mini_headline": "EU, 뇌 데이터 감시 제한",
+        "en": {
+          "headline": "Draft AI Basic Act revision\ntidies terms, keeps light rules",
+          "body": "An MSIT study group drafted AI Basic Act revisions that tidy up terms and keep minimal regulation.",
+          "mini_headline": "AI Basic Act overhaul takes shape",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "Generative AI image"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하지 못하게 제한하는 방안을 검토 중이다. POLITICO가 입수한 날짜 없는 초안 세 건을 보면 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하지 못하게 한다."
+                "x": "A study group on improving the AI Basic Act, run by the Ministry of Science and ICT for about 8 months and chaired by Konkuk University professor Lee Sang-yong, has prepared a draft revision that tidies up terms used inconsistently across the law and keeps minimal regulation of general-purpose AI."
               },
               {
                 "t": "p",
-                "x": "초안 두 건에는 예외 조항이 있다. 사람의 안전을 지키려고 피로, 집중도, 스트레스 수준을 감시해야 하는 경우가 그렇다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
+                "x": "The group agreed to clarify terms whose concepts and boundaries are vague, such as AI developers, deploying businesses and users, while keeping the existing principle of 'minimal regulation, maximum promotion.' On legislating agentic AI, it decided to respond first on the basis of the current law. Some, however, say that because provisions on agents are lacking, ways to close the legal and institutional gaps should be considered."
               },
               {
                 "t": "p",
-                "x": "법안 총괄은 Roxana Mînzatu 수석부위원장이 맡는다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
+                "x": "Industry has pointed out that the fine provisions of up to 3000만원 do not take company size into account, and some say the guidance period of at least 1 year should be extended. A ministry official said, “We plan to hold a public hearing soon to hear opinions on improving the system.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、AIによる脳データ\n監視の制限を草案に",
-          "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
-          "mini_headline": "EU、脳データ監視を制限へ",
+          "headline": "AI基本法の整備案草案\n用語整理・最小規制を維持",
+          "body": "科学技術情報通信部研究班がAI基本法の用語整理と最小規制維持の草案をまとめた。",
+          "mini_headline": "AI基本法整備の方向性",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026年12月3日、ワシントンで開かれたNVIDIA GTC開発者会議で、データセンターの冷却・電力インフラの模型を見るVertivの担当者 | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "生成AIのイメージ"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — 欧州委員会（European Commission）は、雇用主が人工知能を使って労働者の脳活動を追跡することを制限する方向で検討している。POLITICOが確認した日付のない三つの草案によると、来週公表予定のQuality Jobs Act（良質雇用法）は、「認知能力を評価したり、認知活動の状態を監視したりするため」にAIで労働者の脳データを処理することを禁じる見通しだ。"
+                "x": "科学技術情報通信部が建国大学のイ・サンヨン教授を議長に約8カ月間運営したAI基本法制度改善研究班が、法令上で混在している用語を整理し、汎用AIに対する最小規制は維持する整備案の草案をまとめたことが分かった。"
               },
               {
                 "t": "p",
-                "x": "草案のうち二つには例外規定がある。たとえば、人の安全を確保するために疲労や集中力、ストレスの度合いを監視する必要がある場合だ。専門家や規制当局は、脳スキャン機器によって雇用主が労働者の生産性まで監視できるようになると警告してきた。ある草案は、労働者を解雇するかどうかなどの懲戒処分を決めるのはAIではなく「自然人」であるべきだとしている。"
+                "x": "AI開発事業者と利用事業者・利用者など、概念や境界があいまいな用語は整理し、従来の「最小規制・最大振興」原則は維持することで意見がまとまった。エージェント型AIの法制化は、現行法を基準にまず対応することにした。ただ、エージェント関連の条文が不十分なだけに、法・制度の空白解消を検討すべきだとの意見も一部から出ている。"
               },
               {
                 "t": "p",
-                "x": "この法律はRoxana Mînzatu上級副委員長が所管する。45 million 人の労働者を代表するETUCは、「法案がその名に恥じない内容になるまで」公表を延期するよう欧州委員会に求めた。"
+                "x": "産業界は最大3000万ウォン（3000만원）の過料規定が企業規模を考慮していないと指摘してきたほか、最低1年の啓発期間を延長すべきだとの意見もある。科学技術情報通信部の関係者は「近く公聴会を開き、制度改善に関する意見を聴取する計画だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU草案拟限制AI\n监控员工脑数据",
-          "body": "《优质就业法》草案拟允许用脑部扫描设备监测员工疲劳，但不得监测生产率。",
-          "mini_headline": "EU拟限制脑数据监控",
+          "headline": "AI基本法修订草案出炉\n厘清用语·维持最低监管",
+          "body": "科学技术信息通信部研究组拟定了厘清AI基本法用语、维持最低限度监管的草案。",
+          "mini_headline": "AI基本法修订方向成形",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026年12月3日，在华盛顿举行的NVIDIA GTC开发者大会上，一名Vertiv代表查看其数据中心冷却与电力基础设施模型。| Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "生成式AI示意图"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — European Commission（欧盟委员会）正考虑限制雇主利用人工智能追踪员工脑部活动。据POLITICO看到的三份未注明日期的草案，定于下周公布的Quality Jobs Act（《优质就业法》）将禁止使用AI处理员工脑部数据，“以评估其认知能力或监测其认知活动状态”。"
+                "x": "据悉，科学技术信息通信部以建国大学教授Lee Sang-yong为主席、运营约8个月的AI基本法制度改善研究组，已拟定修订草案，厘清法令中混用的术语，并维持对通用AI的最低限度监管。"
               },
               {
                 "t": "p",
-                "x": "其中两份草案设有豁免条款，例如为确保人身安全而需要监测疲劳、专注度或压力水平的情形。专家和监管机构警告，脑部扫描设备也会让雇主得以监测员工的生产率。一份草案规定，是否解雇员工或采取其他纪律处分，应由“自然人”而非AI决定。"
+                "x": "研究组就厘清AI开发业者与使用业者、使用者等概念和边界模糊的术语，以及维持现有“最低监管、最大振兴”原则达成共识。对于代理式AI的立法，决定先以现行法律为基准应对。不过也有意见认为，由于与代理相关的条文尚不完善，应研究填补法律与制度空白。"
               },
               {
                 "t": "p",
-                "x": "该法由执行副主席Roxana Mînzatu主管。代表45 million 名劳动者的ETUC呼吁欧盟委员会推迟公布，“直到这部立法名副其实”。"
+                "x": "产业界一直指出，最高3000万韩元（3000만원）的罚款规定未考虑企业规模，也有意见认为应延长至少1年的指导期。科学技术信息通信部相关人士表示：“计划近期召开听证会，听取有关制度改善的意见。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU prepara límites al uso de\nAI para vigilar datos cerebrales",
-          "body": "Borradores de la Quality Jobs Act permitirían usar escáneres cerebrales para vigilar la fatiga, no la productividad.",
-          "mini_headline": "La EU limita la vigilancia cerebral",
+          "headline": "Reforma de la Ley Básica de AI:\ntérminos y regulación mínima",
+          "body": "Un grupo del MSIT redactó un borrador que ordena términos de la Ley Básica de AI y mantiene la regulación mínima.",
+          "mini_headline": "Toma forma la reforma de la Ley Básica de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "Un representante de Vertiv observa su maqueta de refrigeración e infraestructura eléctrica para centros de datos en la conferencia de desarrolladores GTC de NVIDIA en Washington, el 3 de diciembre de 2026. | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "Imagen de AI generativa"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — La Comisión Europea estudia restringir la capacidad de los empleadores de usar inteligencia artificial para rastrear la actividad cerebral de los trabajadores. La Quality Jobs Act, cuya presentación está prevista para la próxima semana, prohibirá el uso de AI para procesar datos cerebrales de los trabajadores “para evaluar sus capacidades cognitivas o vigilar su estado cognitivo de actividad”, según tres borradores sin fecha consultados por POLITICO."
+                "x": "Se ha confirmado que el grupo de estudio para mejorar el régimen de la Ley Básica de AI, que el Ministerio de Ciencia y TIC operó durante unos 8 meses bajo la presidencia del profesor Lee Sang-yong, de la Universidad Konkuk, ha preparado un borrador de reforma que ordena los términos usados de forma confusa en la normativa y mantiene la regulación mínima sobre la AI de propósito general."
               },
               {
                 "t": "p",
-                "x": "Dos de los borradores incluyen excepciones; por ejemplo, cuando vigilar la fatiga, la concentración o los niveles de estrés es necesario para garantizar la seguridad de una persona. Expertos y reguladores han advertido de que los dispositivos de escaneo cerebral también permitirían a los empleadores vigilar la productividad de los trabajadores. Un borrador establece que una “persona física”, y no una AI, debe decidir si se despide a un trabajador o se adoptan otras medidas disciplinarias."
+                "x": "El grupo acordó ordenar los términos de concepto y límites ambiguos, como desarrolladores de AI, empresas usuarias y usuarios, y mantener el principio vigente de 'regulación mínima, promoción máxima'. Sobre la regulación legal de la AI agéntica, decidió responder primero con base en la ley actual. No obstante, algunos opinan que, dado que faltan disposiciones sobre los agentes, debería estudiarse cómo cubrir los vacíos legales e institucionales."
               },
               {
                 "t": "p",
-                "x": "La vicepresidenta ejecutiva Roxana Mînzatu supervisa la ley. ETUC, que representa a 45 millones de trabajadores, pidió a la Comisión que retrase su publicación “hasta que la legislación esté a la altura de su nombre”."
+                "x": "La industria ha señalado que las multas de hasta 3000만원 no tienen en cuenta el tamaño de las empresas, y también hay quienes piden ampliar el periodo de orientación de al menos 1 año. Un funcionario del ministerio dijo: “Tenemos previsto celebrar pronto una audiencia pública para escuchar opiniones sobre la mejora del sistema”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
-          "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
-          "mini_headline": "EU, 뇌 데이터 감시 제한",
+        "en": {
+          "headline": "Draft AI Basic Act revision\ntidies terms, keeps light rules",
+          "body": "An MSIT study group drafted AI Basic Act revisions that tidy up terms and keep minimal regulation.",
+          "mini_headline": "AI Basic Act overhaul takes shape",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "Generative AI image"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하는 것을 제한하는 방안을 검토하고 있다. POLITICO가 입수한 날짜 없는 초안 세 건에 따르면, 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하는 것을 금지할 예정이다."
+                "x": "A study group on improving the AI Basic Act, run by the Ministry of Science and ICT for about 8 months and chaired by Konkuk University professor Lee Sang-yong, has prepared a draft revision that tidies up terms used inconsistently across the law and keeps minimal regulation of general-purpose AI."
               },
               {
                 "t": "p",
-                "x": "초안 두 건에는 예외 조항이 있다. 예컨대 사람의 안전을 지키기 위해 피로, 집중도, 스트레스 수준을 감시해야 하는 경우다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
+                "x": "The group agreed to clarify terms whose concepts and boundaries are vague, such as AI developers, deploying businesses and users, while keeping the existing principle of 'minimal regulation, maximum promotion.' On legislating agentic AI, it decided to respond first on the basis of the current law. Some, however, say that because provisions on agents are lacking, ways to close the legal and institutional gaps should be considered."
               },
               {
                 "t": "p",
-                "x": "이 법은 Roxana Mînzatu 수석부위원장이 총괄한다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
+                "x": "Industry has pointed out that the fine provisions of up to 3000만원 do not take company size into account, and some say the guidance period of at least 1 year should be extended. A ministry official said, “We plan to hold a public hearing soon to hear opinions on improving the system.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU、AIによる脳データ\n監視の制限を草案に",
-          "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
-          "mini_headline": "EU、脳データ監視を制限へ",
+          "headline": "AI基本法の整備案草案\n用語整理・最小規制を維持",
+          "body": "科学技術情報通信部研究班がAI基本法の用語整理と最小規制維持の草案をまとめた。",
+          "mini_headline": "AI基本法整備の方向性",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026年12月3日、ワシントンで開かれたNVIDIA GTC開発者会議で、データセンターの冷却・電力インフラの模型を見るVertivの担当者 | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "生成AIのイメージ"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — 欧州委員会（European Commission）は、雇用主が人工知能を使って労働者の脳活動を追跡することを制限する方向で検討している。POLITICOが確認した日付のない三つの草案によると、来週公表予定のQuality Jobs Act（良質雇用法）は、「認知能力を評価したり、認知活動の状態を監視したりするため」にAIで労働者の脳データを処理することを禁じる見通しだ。"
+                "x": "科学技術情報通信部が建国大学のイ・サンヨン教授を議長に約8カ月間運営したAI基本法制度改善研究班が、法令上で混在している用語を整理し、汎用AIに対する最小規制は維持する整備案の草案をまとめたことが分かった。"
               },
               {
                 "t": "p",
-                "x": "草案のうち二つには例外規定がある。たとえば、人の安全を確保するために疲労や集中力、ストレスの度合いを監視する必要がある場合だ。専門家や規制当局は、脳スキャン機器によって雇用主が労働者の生産性まで監視できるようになると警告してきた。ある草案は、労働者を解雇するかどうかなどの懲戒処分を決めるのはAIではなく「自然人」であるべきだとしている。"
+                "x": "AI開発事業者と利用事業者・利用者など、概念や境界があいまいな用語は整理し、従来の「最小規制・最大振興」原則は維持することで意見がまとまった。エージェント型AIの法制化は、現行法を基準にまず対応することにした。ただ、エージェント関連の条文が不十分なだけに、法・制度の空白解消を検討すべきだとの意見も一部から出ている。"
               },
               {
                 "t": "p",
-                "x": "この法律はRoxana Mînzatu上級副委員長が所管する。45 million 人の労働者を代表するETUCは、「法案がその名に恥じない内容になるまで」公表を延期するよう欧州委員会に求めた。"
+                "x": "産業界は最大3000万ウォン（3000만원）の過料規定が企業規模を考慮していないと指摘してきたほか、最低1年の啓発期間を延長すべきだとの意見もある。科学技術情報通信部の関係者は「近く公聴会を開き、制度改善に関する意見を聴取する計画だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU草案拟限制AI\n监控员工脑数据",
-          "body": "《优质就业法》草案拟允许用脑部扫描设备监测员工疲劳，但不得监测生产率。",
-          "mini_headline": "EU拟限制脑数据监控",
+          "headline": "AI基本法修订草案出炉\n厘清用语·维持最低监管",
+          "body": "科学技术信息通信部研究组拟定了厘清AI基本法用语、维持最低限度监管的草案。",
+          "mini_headline": "AI基本法修订方向成形",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "2026年12月3日，在华盛顿举行的NVIDIA GTC开发者大会上，一名Vertiv代表查看其数据中心冷却与电力基础设施模型。| Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "生成式AI示意图"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — European Commission（欧盟委员会）正考虑限制雇主利用人工智能追踪员工脑部活动。据POLITICO看到的三份未注明日期的草案，定于下周公布的Quality Jobs Act（《优质就业法》）将禁止使用AI处理员工脑部数据，“以评估其认知能力或监测其认知活动状态”。"
+                "x": "据悉，科学技术信息通信部以建国大学教授Lee Sang-yong为主席、运营约8个月的AI基本法制度改善研究组，已拟定修订草案，厘清法令中混用的术语，并维持对通用AI的最低限度监管。"
               },
               {
                 "t": "p",
-                "x": "其中两份草案设有豁免条款，例如为确保人身安全而需要监测疲劳、专注度或压力水平的情形。专家和监管机构警告，脑部扫描设备也会让雇主得以监测员工的生产率。一份草案规定，是否解雇员工或采取其他纪律处分，应由“自然人”而非AI决定。"
+                "x": "研究组就厘清AI开发业者与使用业者、使用者等概念和边界模糊的术语，以及维持现有“最低监管、最大振兴”原则达成共识。对于代理式AI的立法，决定先以现行法律为基准应对。不过也有意见认为，由于与代理相关的条文尚不完善，应研究填补法律与制度空白。"
               },
               {
                 "t": "p",
-                "x": "该法由执行副主席Roxana Mînzatu主管。代表45 million 名劳动者的ETUC呼吁欧盟委员会推迟公布，“直到这部立法名副其实”。"
+                "x": "产业界一直指出，最高3000万韩元（3000만원）的罚款规定未考虑企业规模，也有意见认为应延长至少1年的指导期。科学技术信息通信部相关人士表示：“计划近期召开听证会，听取有关制度改善的意见。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU prepara límites al uso de\nAI para vigilar datos cerebrales",
-          "body": "Borradores de la Quality Jobs Act permitirían usar escáneres cerebrales para vigilar la fatiga, no la productividad.",
-          "mini_headline": "La EU limita la vigilancia cerebral",
+          "headline": "Reforma de la Ley Básica de AI:\ntérminos y regulación mínima",
+          "body": "Un grupo del MSIT redactó un borrador que ordena términos de la Ley Básica de AI y mantiene la regulación mínima.",
+          "mini_headline": "Toma forma la reforma de la Ley Básica de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
-                "cap": "Un representante de Vertiv observa su maqueta de refrigeración e infraestructura eléctrica para centros de datos en la conferencia de desarrolladores GTC de NVIDIA en Washington, el 3 de diciembre de 2026. | Brendan Smialowski/AFP via Getty Images"
+                "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+                "cap": "Imagen de AI generativa"
               },
               {
                 "t": "p",
-                "x": "BRUSSELS — La Comisión Europea estudia restringir la capacidad de los empleadores de usar inteligencia artificial para rastrear la actividad cerebral de los trabajadores. La Quality Jobs Act, cuya presentación está prevista para la próxima semana, prohibirá el uso de AI para procesar datos cerebrales de los trabajadores “para evaluar sus capacidades cognitivas o vigilar su estado cognitivo de actividad”, según tres borradores sin fecha consultados por POLITICO."
+                "x": "Se ha confirmado que el grupo de estudio para mejorar el régimen de la Ley Básica de AI, que el Ministerio de Ciencia y TIC operó durante unos 8 meses bajo la presidencia del profesor Lee Sang-yong, de la Universidad Konkuk, ha preparado un borrador de reforma que ordena los términos usados de forma confusa en la normativa y mantiene la regulación mínima sobre la AI de propósito general."
               },
               {
                 "t": "p",
-                "x": "Dos de los borradores incluyen excepciones; por ejemplo, cuando vigilar la fatiga, la concentración o los niveles de estrés es necesario para garantizar la seguridad de una persona. Expertos y reguladores han advertido de que los dispositivos de escaneo cerebral también permitirían a los empleadores vigilar la productividad de los trabajadores. Un borrador establece que una “persona física”, y no una AI, debe decidir si se despide a un trabajador o se adoptan otras medidas disciplinarias."
+                "x": "El grupo acordó ordenar los términos de concepto y límites ambiguos, como desarrolladores de AI, empresas usuarias y usuarios, y mantener el principio vigente de 'regulación mínima, promoción máxima'. Sobre la regulación legal de la AI agéntica, decidió responder primero con base en la ley actual. No obstante, algunos opinan que, dado que faltan disposiciones sobre los agentes, debería estudiarse cómo cubrir los vacíos legales e institucionales."
               },
               {
                 "t": "p",
-                "x": "La vicepresidenta ejecutiva Roxana Mînzatu supervisa la ley. ETUC, que representa a 45 millones de trabajadores, pidió a la Comisión que retrase su publicación “hasta que la legislación esté a la altura de su nombre”."
+                "x": "La industria ha señalado que las multas de hasta 3000만원 no tienen en cuenta el tamaño de las empresas, y también hay quienes piden ampliar el periodo de orientación de al menos 1 año. Un funcionario del ministerio dijo: “Tenemos previsto celebrar pronto una audiencia pública para escuchar opiniones sobre la mejora del sistema”."
               }
             ]
           }
@@ -1181,281 +1061,281 @@
       }
     },
     {
-      "id": "csat-ai-ban-judiciary",
-      "source_lang": "ko",
+      "id": "politics-ndaa-ai-chip-exports",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "수능 AI 부정행위\n10년 제한 법사위 통과",
-      "body": "수능 AI 부정행위 시 응시 자격을 10년간 정지하는 개정안이 법사위를 통과했다.",
-      "mini_headline": "수능 AI 부정 10년 제한",
+      "headline": "US 국방법안\nAI 칩 중국 수출 제한",
+      "body": "US 연례 국방법안이 의회에 첨단 AI 칩 수출 권한을 주고 칩 추적을 요구한다.",
+      "mini_headline": "NDAA, AI 칩 수출 겨냥",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208102851001",
-      "accent": "#eb367f",
+      "source": "Taipei Times (Reuters)",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+      "accent": "#ff5a4d",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "공화당 소속 US 의원이 화요일 4,000쪽이 넘는 연례 US 국방법안 전문을 공개했다. 중국의 AI 칩 접근을 조이고 US 내 중국산 차량 금지를 법제화하는 내용이다. 중국 외교부는 법안의 “부정적인 중국 관련 내용”에 반대한다고 밝혔다."
+          },
+          {
             "t": "img",
-            "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-            "cap": "회의 진행하는 서영교 법사위원장"
+            "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+            "cap": "금요일 Paris에서 열린 Adopt AI International Summit Palais 행사장의 Nvidia 로고. 사진: Reuters"
           },
           {
             "t": "p",
-            "x": "대학수학능력시험(수능)에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 8일 국회 법제사법위원회를 통과했다. 법사위는 이날 전체회의를 열고 이런 내용의 고등교육법 개정안을 의결했다."
+            "x": "하원이 이르면 이번 주 표결할 수도 있는 이 법안에는 의회에 첨단 칩 수출 권한을 주는 조치, 기업이 밀수에 대응해 자사 칩을 추적하도록 하는 새 요건, US 동맹국이 중국에 대한 반도체 제조장비 판매를 더 제한하도록 압박하는 MATCH Act가 들어갔다."
           },
           {
             "t": "p",
-            "x": "개정안은 수능 및 대학별 입학 전형 시험에서 중대한 부정행위를 한 사람에 대해 해당 시험을 무효로 하고, 그 시험이 시행된 다음 해부터 10년 동안 응시 자격을 정지하도록 했다. 인공지능(AI) 등 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 유출 등이 중대 부정행위에 해당한다. 통신 기기 단순 '소지' 등과 같은 부정행위를 한 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다."
-          },
-          {
-            "t": "p",
-            "x": "차량 급발진 의심 사고 등에서 피해자의 입증 부담을 덜어주는 이른바 '도현이법'(제조물책임법 개정안)도 이날 법사위 문턱을 넘었다. 건보공단 특사경, 광주 군공항 이전 특별법, 영치금 한도 400만원 법안 등도 함께 처리됐다."
+            "x": "Joe Biden 정부에서 국가안전보장회의 관리를 지낸 Chris McGuire는 법안대로라면 향후 18개월 동안 Nvidia Blackwell 칩의 중국 수출이 금지되고 상무부는 AI 칩 원격 접근에 라이선스 요건을 마련해야 한다고 설명했다. 법안은 최소 2042년까지 US에서 중국산 차량도 금지한다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "수능 AI 부정행위\n10년 제한 법사위 통과",
-          "body": "수능 AI 부정행위 시 응시 자격을 10년간 정지하는 개정안이 법사위를 통과했다.",
-          "mini_headline": "수능 AI 부정 10년 제한",
+        "en": {
+          "headline": "US defense bill would curb\nAI chip exports to China",
+          "body": "The annual US defense bill would give Congress power over advanced AI chip exports and require chip tracking.",
+          "mini_headline": "NDAA targets AI chip exports",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "A Republican US congressman on Tuesday released the text of a more than 4,000-page annual US defense bill that would tighten China’s access to AI chips and codify a ban on Chinese vehicles in the US. China’s foreign ministry expressed opposition to the bill’s “negative China-related content.”"
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "회의 진행하는 서영교 법사위원장"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "The Nvidia logo is seen during the Adopt AI International Summit Palais in Paris on Friday. Photo: Reuters"
               },
               {
                 "t": "p",
-                "x": "대학수학능력시험(수능)에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 8일 국회 법제사법위원회를 통과했다. 법사위는 이날 전체회의를 열고 이런 내용의 고등교육법 개정안을 의결했다."
+                "x": "The bill, which the House could vote on as soon as this week, includes measures to give Congress power over advanced chip exports, new requirements for businesses to track their chips to combat smuggling, and the MATCH Act, which would push US allies to restrict more sales of chipmaking equipment to China."
               },
               {
                 "t": "p",
-                "x": "개정안은 수능 및 대학별 입학 전형 시험에서 중대한 부정행위를 한 사람에 대해 해당 시험을 무효로 하고, 그 시험이 시행된 다음 해부터 10년 동안 응시 자격을 정지하도록 했다. 인공지능(AI) 등 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 유출 등이 중대 부정행위에 해당한다. 통신 기기 단순 '소지' 등과 같은 부정행위를 한 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다."
-              },
-              {
-                "t": "p",
-                "x": "차량 급발진 의심 사고 등에서 피해자의 입증 부담을 덜어주는 이른바 '도현이법'(제조물책임법 개정안)도 이날 법사위 문턱을 넘었다. 건보공단 특사경, 광주 군공항 이전 특별법, 영치금 한도 400만원 법안 등도 함께 처리됐다."
+                "x": "Chris McGuire, a former National Security Council official under Joe Biden, said the legislation would ban the export of Nvidia’s Blackwell chips to China for the next 18 months and require the Commerce Department to issue a license requirement for remote access to AI chips. The bill also bans Chinese vehicles in the US until at least 2042."
               }
             ]
           }
         },
-        "en": {
-          "headline": "CSAT AI cheats face 10-year ban\nbill clears judiciary committee",
-          "body": "A bill suspending CSAT eligibility for 10 years over AI cheating passed the National Assembly's judiciary committee.",
-          "mini_headline": "10-year CSAT ban for AI cheating",
+        "ko": {
+          "headline": "US 국방법안\nAI 칩 중국 수출 제한",
+          "body": "US 연례 국방법안이 의회에 첨단 AI 칩 수출 권한을 주고 칩 추적을 요구한다.",
+          "mini_headline": "NDAA, AI 칩 수출 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "공화당 소속 US 의원이 화요일 4,000쪽이 넘는 연례 US 국방법안 전문을 공개했다. 중국의 AI 칩 접근을 조이고 US 내 중국산 차량 금지를 법제화하는 내용이다. 중국 외교부는 법안의 “부정적인 중국 관련 내용”에 반대한다고 밝혔다."
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "Legislation and Judiciary Committee chair Seo Young-kyo presides over the meeting"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "금요일 Paris에서 열린 Adopt AI International Summit Palais 행사장의 Nvidia 로고. 사진: Reuters"
               },
               {
                 "t": "p",
-                "x": "A bill suspending for 10 years the eligibility of test-takers who commit serious cheating on the College Scholastic Ability Test (CSAT, suneung) passed the National Assembly's Legislation and Judiciary Committee on the 8th. The committee held a plenary meeting that day and approved an amendment to the Higher Education Act to that effect."
+                "x": "하원이 이르면 이번 주 표결할 수도 있는 이 법안에는 의회에 첨단 칩 수출 권한을 주는 조치, 기업이 밀수에 대응해 자사 칩을 추적하도록 하는 새 요건, US 동맹국이 중국에 대한 반도체 제조장비 판매를 더 제한하도록 압박하는 MATCH Act가 들어갔다."
               },
               {
                 "t": "p",
-                "x": "The amendment voids the exam of anyone who commits serious cheating on the CSAT or on universities' own admission exams, and suspends their eligibility for 10 years starting the year after the exam was held. Serious cheating includes cheating with electronic and communication devices such as artificial intelligence (AI), proxy test-taking and leaking exam questions. For cheating such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year."
-              },
-              {
-                "t": "p",
-                "x": "The so-called 'Dohyun Act' (an amendment to the Product Liability Act), which eases the burden of proof on victims in cases such as suspected sudden unintended acceleration crashes, also cleared the committee that day. Bills on special judicial police for the National Health Insurance Service, a special act on relocating the Gwangju military airport, and a 400만원 (won) cap on inmate deposits were also processed."
+                "x": "Joe Biden 정부에서 국가안전보장회의 관리를 지낸 Chris McGuire는 법안대로라면 향후 18개월 동안 Nvidia Blackwell 칩의 중국 수출이 금지되고 상무부는 AI 칩 원격 접근에 라이선스 요건을 마련해야 한다고 설명했다. 법안은 최소 2042년까지 US에서 중국산 차량도 금지한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "修能のAI不正に\n10年受験停止案が委員会通過",
-          "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
-          "mini_headline": "修能AI不正、10年受験停止",
+          "headline": "US国防法案、中国への\nAIチップ輸出を制限",
+          "body": "US年次国防法案は先端AIチップ輸出の権限を議会に与え、チップ追跡を義務付ける。",
+          "mini_headline": "NDAA、AIチップ輸出に照準",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "共和党のUS下院議員が火曜日、中国のAIチップ入手を厳しくし、US国内での中国車禁止を法制化する、4,000ページを超える年次US国防法案の本文を公表した。中国外務省は法案の「中国に関する否定的な内容」に反対を表明した。"
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "会議を進行するソ・ヨンギョ法制司法委員長"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "金曜日、ParisのAdopt AI International Summit Palaisで見られたNvidiaのロゴ。写真：Reuters"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験（修能）で重大な不正行為をした受験生の受験資格を10年間停止する法案が、8日に国会法制司法委員会を通過した。法司委は同日、全体会議を開き、こうした内容の高等教育法改正案を議決した。"
+                "x": "下院が早ければ今週にも採決する可能性があるこの法案には、先端チップの輸出に関する権限を議会に与える措置、密輸対策として企業に自社チップの追跡を求める新たな要件、そしてUSの同盟国に中国への半導体製造装置の販売をさらに制限するよう促すMATCH Actが盛り込まれている。"
               },
               {
                 "t": "p",
-                "x": "改正案は、修能および大学別の入学選考試験で重大な不正行為をした者について当該試験を無効とし、試験実施の翌年から10年間受験資格を停止する。人工知能（AI）など電子・通信機器を使った不正行為、替え玉受験、試験問題の流出などが重大な不正行為に当たる。通信機器の単純な「所持」などの不正行為をした場合は、その年の試験を無効とし、受験資格を1年停止する。"
-              },
-              {
-                "t": "p",
-                "x": "車両の急発進が疑われる事故などで被害者の立証負担を軽くする、いわゆる「ドヒョン法」（製造物責任法改正案）も同日、法司委を通過した。国民健康保険公団の特別司法警察、光州軍空港移転特別法、領置金の上限を400만원（400万ウォン）とする法案なども併せて処理された。"
+                "x": "Joe Biden政権で国家安全保障会議の当局者を務めたChris McGuireは、この法案によりNvidiaのBlackwellチップの中国への輸出が今後18カ月間禁止され、商務省にAIチップへのリモートアクセスに関するライセンス要件の導入が求められると述べた。法案はまた、少なくとも2042年までUSでの中国車を禁止する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国修能AI作弊\n禁考10年案过法司委",
-          "body": "规定修能AI作弊者10年内不得应考的修正案已通过国会法司委。",
-          "mini_headline": "修能AI作弊禁考10年",
+          "headline": "US国防法案拟限制\nAI芯片对华出口",
+          "body": "US年度国防法案将赋予国会先进AI芯片出口管辖权并要求追踪芯片。",
+          "mini_headline": "NDAA瞄准AI芯片出口",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "一名US共和党国会议员周二公布了逾4,000页的年度US国防法案文本，该法案将收紧中国获取AI芯片的渠道，并将在US禁止中国汽车的禁令写入法律。中国外交部对法案中的“涉华消极内容”表示反对。"
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "主持会议的法制司法委员会委员长Seo Young-kyo"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "周五在Paris举行的Adopt AI International Summit Palais期间所见的Nvidia标志。图片：Reuters"
               },
               {
                 "t": "p",
-                "x": "对在大学修学能力考试（修能）中有严重作弊行为的考生停止应试资格10年的法案，8日在国会法制司法委员会获得通过。法司委当天召开全体会议，表决通过了包含上述内容的《高等教育法》修正案。"
+                "x": "众议院最快可能于本周对该法案进行表决。法案包括赋予国会先进芯片出口管辖权的措施、要求企业追踪其芯片以打击走私的新规定，以及推动US盟友进一步限制向中国出售芯片制造设备的MATCH Act。"
               },
               {
                 "t": "p",
-                "x": "修正案规定，对在修能及各大学入学选拔考试中有严重作弊行为者，相关考试作废，并自考试举行次年起10年内停止其应试资格。利用人工智能（AI）等电子、通信设备作弊、替考、泄露试题等均属严重作弊。若仅属“携带”通信设备等作弊行为，当年考试作废，并停止应试资格1年。"
-              },
-              {
-                "t": "p",
-                "x": "旨在减轻车辆疑似暴冲事故等受害者举证负担的所谓“Dohyun法”（《产品责任法》修正案）当天也在法司委过关。国民健康保险公团特别司法警察、光州军用机场搬迁特别法、在押人员保管金上限400만원（400万韩元）法案等也一并获得处理。"
+                "x": "Joe Biden执政时期的前国家安全委员会官员Chris McGuire表示，该立法将在未来18个月内禁止向中国出口Nvidia的Blackwell芯片，并要求商务部对远程访问AI芯片实施许可证要求。法案还将至少到2042年禁止中国汽车进入US。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Trampa con AI en el CSAT: veto\nde 10 años supera la comisión",
-          "body": "Una enmienda que suspende 10 años el derecho a presentar el CSAT por trampas con AI superó la comisión judicial.",
-          "mini_headline": "Veto de 10 años por trampas con AI",
+          "headline": "Proyecto de defensa de US\nlimitaría chips de AI a China",
+          "body": "El proyecto anual de defensa de US daría al Congreso poder sobre exportar chips de AI avanzados y exigiría rastrearlos.",
+          "mini_headline": "La NDAA apunta a la exportación de chips de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Un congresista republicano de US publicó el martes el texto de un proyecto anual de defensa de US de más de 4,000 páginas que endurecería el acceso de China a los chips de AI y convertiría en ley la prohibición de vehículos chinos en US. El Ministerio de Asuntos Exteriores de China expresó su oposición al “contenido negativo relacionado con China” del proyecto."
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "La presidenta de la Comisión de Legislación y Justicia, Seo Young-kyo, dirige la reunión"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "El logo de Nvidia durante el Adopt AI International Summit Palais en Paris el viernes. Foto: Reuters"
               },
               {
                 "t": "p",
-                "x": "Un proyecto de ley que suspende durante 10 años el derecho a examinarse de los aspirantes que cometan fraude grave en el Examen de Aptitud Académica Universitaria (CSAT, suneung) superó el día 8 la Comisión de Legislación y Justicia de la Asamblea Nacional. La comisión celebró ese día una sesión plenaria y aprobó la reforma de la Ley de Educación Superior con ese contenido."
+                "x": "El proyecto, que la Cámara de Representantes podría votar esta misma semana, incluye medidas para dar al Congreso poder sobre las exportaciones de chips avanzados, nuevos requisitos para que las empresas rastreen sus chips con el fin de combatir el contrabando, y la MATCH Act, que presionaría a los aliados de US para restringir más ventas de equipos de fabricación de chips a China."
               },
               {
                 "t": "p",
-                "x": "La reforma anula el examen de quien cometa fraude grave en el suneung o en las pruebas de admisión propias de cada universidad, y suspende su derecho a examinarse durante 10 años a partir del año siguiente al examen. Se consideran fraude grave las trampas con dispositivos electrónicos y de comunicación como la inteligencia artificial (AI), la suplantación en el examen y la filtración de preguntas. En casos como la simple 'posesión' de un dispositivo de comunicación, se anula el examen de ese año y se suspende el derecho a examinarse durante 1 año."
-              },
-              {
-                "t": "p",
-                "x": "La llamada 'Ley Dohyun' (reforma de la Ley de Responsabilidad por Productos), que alivia la carga de la prueba de las víctimas en casos como los accidentes por presunta aceleración súbita de vehículos, también superó ese día la comisión. También se tramitaron, entre otros, los proyectos sobre la policía judicial especial del Servicio Nacional de Seguro de Salud, la ley especial de traslado del aeropuerto militar de Gwangju y el límite de 400만원 (wones) para los fondos depositados de los reclusos."
+                "x": "Chris McGuire, exfuncionario del National Security Council bajo Joe Biden, dijo que la legislación prohibiría la exportación de los chips Blackwell de Nvidia a China durante los próximos 18 meses y obligaría al Commerce Department a imponer un requisito de licencia para el acceso remoto a chips de AI. El proyecto también prohíbe los vehículos chinos en US hasta al menos 2042."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "CSAT AI cheats face 10-year ban\nbill clears judiciary committee",
-          "body": "A bill suspending CSAT eligibility for 10 years over AI cheating passed the National Assembly's judiciary committee.",
-          "mini_headline": "10-year CSAT ban for AI cheating",
+        "ko": {
+          "headline": "US 국방법안\nAI 칩 중국 수출 제한",
+          "body": "US 연례 국방법안은 의회에 첨단 AI 칩 수출 권한을 주고 칩 추적을 요구한다.",
+          "mini_headline": "NDAA, AI 칩 수출 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "공화당 소속 US 의원이 화요일 4,000쪽이 넘는 연례 US 국방법안 전문을 공개했다. 법안은 중국의 AI 칩 접근을 조이고 US 내 중국산 차량 금지를 법제화하는 내용을 담았다. 중국 외교부는 법안의 “부정적인 중국 관련 내용”에 반대 입장을 밝혔다."
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "Legislation and Judiciary Committee chair Seo Young-kyo presides over the meeting"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "금요일 Paris에서 열린 Adopt AI International Summit Palais 행사장의 Nvidia 로고. 사진: Reuters"
               },
               {
                 "t": "p",
-                "x": "A bill suspending for 10 years the eligibility of test-takers who commit serious cheating on the College Scholastic Ability Test (CSAT, suneung) passed the National Assembly's Legislation and Judiciary Committee on the 8th. The committee held a plenary meeting that day and approved an amendment to the Higher Education Act to that effect."
+                "x": "하원이 이르면 이번 주 표결할 수 있는 이 법안에는 의회에 첨단 칩 수출 권한을 주는 조치, 밀수에 대응해 기업이 자사 칩을 추적하도록 하는 새 요건, 그리고 US 동맹국이 중국에 대한 반도체 제조장비 판매를 더 제한하도록 압박하는 MATCH Act가 담겼다."
               },
               {
                 "t": "p",
-                "x": "The amendment voids the exam of anyone who commits serious cheating on the CSAT or on universities' own admission exams, and suspends their eligibility for 10 years starting the year after the exam was held. Serious cheating includes cheating with electronic and communication devices such as artificial intelligence (AI), proxy test-taking and leaking exam questions. For cheating such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year."
-              },
-              {
-                "t": "p",
-                "x": "The so-called 'Dohyun Act' (an amendment to the Product Liability Act), which eases the burden of proof on victims in cases such as suspected sudden unintended acceleration crashes, also cleared the committee that day. Bills on special judicial police for the National Health Insurance Service, a special act on relocating the Gwangju military airport, and a 400만원 (won) cap on inmate deposits were also processed."
+                "x": "Joe Biden 정부에서 국가안전보장회의 관리를 지낸 Chris McGuire는 이 법안이 향후 18개월 동안 Nvidia Blackwell 칩의 중국 수출을 금지하고, 상무부가 AI 칩 원격 접근에 대한 라이선스 요건을 마련하도록 한다고 말했다. 법안은 또 최소 2042년까지 US에서 중국산 차량을 금지한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "修能のAI不正に\n10年受験停止案が委員会通過",
-          "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
-          "mini_headline": "修能AI不正、10年受験停止",
+          "headline": "US国防法案、中国への\nAIチップ輸出を制限",
+          "body": "US年次国防法案は先端AIチップ輸出の権限を議会に与え、チップ追跡を義務付ける。",
+          "mini_headline": "NDAA、AIチップ輸出に照準",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "共和党のUS下院議員が火曜日、中国のAIチップ入手を厳しくし、US国内での中国車禁止を法制化する、4,000ページを超える年次US国防法案の本文を公表した。中国外務省は法案の「中国に関する否定的な内容」に反対を表明した。"
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "会議を進行するソ・ヨンギョ法制司法委員長"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "金曜日、ParisのAdopt AI International Summit Palaisで見られたNvidiaのロゴ。写真：Reuters"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験（修能）で重大な不正行為をした受験生の受験資格を10年間停止する法案が、8日に国会法制司法委員会を通過した。法司委は同日、全体会議を開き、こうした内容の高等教育法改正案を議決した。"
+                "x": "下院が早ければ今週にも採決する可能性があるこの法案には、先端チップの輸出に関する権限を議会に与える措置、密輸対策として企業に自社チップの追跡を求める新たな要件、そしてUSの同盟国に中国への半導体製造装置の販売をさらに制限するよう促すMATCH Actが盛り込まれている。"
               },
               {
                 "t": "p",
-                "x": "改正案は、修能および大学別の入学選考試験で重大な不正行為をした者について当該試験を無効とし、試験実施の翌年から10年間受験資格を停止する。人工知能（AI）など電子・通信機器を使った不正行為、替え玉受験、試験問題の流出などが重大な不正行為に当たる。通信機器の単純な「所持」などの不正行為をした場合は、その年の試験を無効とし、受験資格を1年停止する。"
-              },
-              {
-                "t": "p",
-                "x": "車両の急発進が疑われる事故などで被害者の立証負担を軽くする、いわゆる「ドヒョン法」（製造物責任法改正案）も同日、法司委を通過した。国民健康保険公団の特別司法警察、光州軍空港移転特別法、領置金の上限を400만원（400万ウォン）とする法案なども併せて処理された。"
+                "x": "Joe Biden政権で国家安全保障会議の当局者を務めたChris McGuireは、この法案によりNvidiaのBlackwellチップの中国への輸出が今後18カ月間禁止され、商務省にAIチップへのリモートアクセスに関するライセンス要件の導入が求められると述べた。法案はまた、少なくとも2042年までUSでの中国車を禁止する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国修能AI作弊\n禁考10年案过法司委",
-          "body": "规定修能AI作弊者10年内不得应考的修正案已通过国会法司委。",
-          "mini_headline": "修能AI作弊禁考10年",
+          "headline": "US国防法案拟限制\nAI芯片对华出口",
+          "body": "US年度国防法案将赋予国会先进AI芯片出口管辖权并要求追踪芯片。",
+          "mini_headline": "NDAA瞄准AI芯片出口",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "一名US共和党国会议员周二公布了逾4,000页的年度US国防法案文本，该法案将收紧中国获取AI芯片的渠道，并将在US禁止中国汽车的禁令写入法律。中国外交部对法案中的“涉华消极内容”表示反对。"
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "主持会议的法制司法委员会委员长Seo Young-kyo"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "周五在Paris举行的Adopt AI International Summit Palais期间所见的Nvidia标志。图片：Reuters"
               },
               {
                 "t": "p",
-                "x": "对在大学修学能力考试（修能）中有严重作弊行为的考生停止应试资格10年的法案，8日在国会法制司法委员会获得通过。法司委当天召开全体会议，表决通过了包含上述内容的《高等教育法》修正案。"
+                "x": "众议院最快可能于本周对该法案进行表决。法案包括赋予国会先进芯片出口管辖权的措施、要求企业追踪其芯片以打击走私的新规定，以及推动US盟友进一步限制向中国出售芯片制造设备的MATCH Act。"
               },
               {
                 "t": "p",
-                "x": "修正案规定，对在修能及各大学入学选拔考试中有严重作弊行为者，相关考试作废，并自考试举行次年起10年内停止其应试资格。利用人工智能（AI）等电子、通信设备作弊、替考、泄露试题等均属严重作弊。若仅属“携带”通信设备等作弊行为，当年考试作废，并停止应试资格1年。"
-              },
-              {
-                "t": "p",
-                "x": "旨在减轻车辆疑似暴冲事故等受害者举证负担的所谓“Dohyun法”（《产品责任法》修正案）当天也在法司委过关。国民健康保险公团特别司法警察、光州军用机场搬迁特别法、在押人员保管金上限400만원（400万韩元）法案等也一并获得处理。"
+                "x": "Joe Biden执政时期的前国家安全委员会官员Chris McGuire表示，该立法将在未来18个月内禁止向中国出口Nvidia的Blackwell芯片，并要求商务部对远程访问AI芯片实施许可证要求。法案还将至少到2042年禁止中国汽车进入US。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Trampa con AI en el CSAT: veto\nde 10 años supera la comisión",
-          "body": "Una enmienda que suspende 10 años el derecho a presentar el CSAT por trampas con AI superó la comisión judicial.",
-          "mini_headline": "Veto de 10 años por trampas con AI",
+          "headline": "Proyecto de defensa de US\nlimitaría chips de AI a China",
+          "body": "El proyecto anual de defensa de US daría al Congreso poder sobre exportar chips de AI avanzados y exigiría rastrearlos.",
+          "mini_headline": "La NDAA apunta a la exportación de chips de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Un congresista republicano de US publicó el martes el texto de un proyecto anual de defensa de US de más de 4,000 páginas que endurecería el acceso de China a los chips de AI y convertiría en ley la prohibición de vehículos chinos en US. El Ministerio de Asuntos Exteriores de China expresó su oposición al “contenido negativo relacionado con China” del proyecto."
+              },
+              {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-                "cap": "La presidenta de la Comisión de Legislación y Justicia, Seo Young-kyo, dirige la reunión"
+                "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+                "cap": "El logo de Nvidia durante el Adopt AI International Summit Palais en Paris el viernes. Foto: Reuters"
               },
               {
                 "t": "p",
-                "x": "Un proyecto de ley que suspende durante 10 años el derecho a examinarse de los aspirantes que cometan fraude grave en el Examen de Aptitud Académica Universitaria (CSAT, suneung) superó el día 8 la Comisión de Legislación y Justicia de la Asamblea Nacional. La comisión celebró ese día una sesión plenaria y aprobó la reforma de la Ley de Educación Superior con ese contenido."
+                "x": "El proyecto, que la Cámara de Representantes podría votar esta misma semana, incluye medidas para dar al Congreso poder sobre las exportaciones de chips avanzados, nuevos requisitos para que las empresas rastreen sus chips con el fin de combatir el contrabando, y la MATCH Act, que presionaría a los aliados de US para restringir más ventas de equipos de fabricación de chips a China."
               },
               {
                 "t": "p",
-                "x": "La reforma anula el examen de quien cometa fraude grave en el suneung o en las pruebas de admisión propias de cada universidad, y suspende su derecho a examinarse durante 10 años a partir del año siguiente al examen. Se consideran fraude grave las trampas con dispositivos electrónicos y de comunicación como la inteligencia artificial (AI), la suplantación en el examen y la filtración de preguntas. En casos como la simple 'posesión' de un dispositivo de comunicación, se anula el examen de ese año y se suspende el derecho a examinarse durante 1 año."
-              },
-              {
-                "t": "p",
-                "x": "La llamada 'Ley Dohyun' (reforma de la Ley de Responsabilidad por Productos), que alivia la carga de la prueba de las víctimas en casos como los accidentes por presunta aceleración súbita de vehículos, también superó ese día la comisión. También se tramitaron, entre otros, los proyectos sobre la policía judicial especial del Servicio Nacional de Seguro de Salud, la ley especial de traslado del aeropuerto militar de Gwangju y el límite de 400만원 (wones) para los fondos depositados de los reclusos."
+                "x": "Chris McGuire, exfuncionario del National Security Council bajo Joe Biden, dijo que la legislación prohibiría la exportación de los chips Blackwell de Nvidia a China durante los próximos 18 meses y obligaría al Commerce Department a imponer un requisito de licencia para el acceso remoto a chips de AI. El proyecto también prohíbe los vehículos chinos en US hasta al menos 2042."
               }
             ]
           }

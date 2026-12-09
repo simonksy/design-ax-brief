@@ -1,62 +1,96 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "gadgets",
   "items": [
     {
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "title": "Nothing's $199 notetaking earbuds are the company's first bet at AI productivity",
-      "source": "TechCrunch",
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "rationale": "Nothing officially launches Ear (note): $199 earbuds plus a recording case that captures meetings and summarizes them through its Essential AI app. This is the company's first AI-first hardware, and the launch adds price and product details to the 11-21 teaser.",
-      "published_iso": "2026-12-08T16:00:00+00:00",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-      "excerpt": "Nothing launched Ear (note), $199 earbuds paired with a recording case and its Essential AI app that transcribe and summarize meetings; the company says it chose earbuds because people already carry them."
+      "title": "삼성·젠틀몬스터 'AI 안경' 10일 출격...통역·사물인식 성능 놀라워",
+      "url": "https://www.etnews.com/20261208000346",
+      "source": "전자신문",
+      "published_iso": "2026-12-09T00:00:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
+      "excerpt": "Hands-on ahead of the Dec 10 Korea/US sale: the Samsung-Google AI glasses (Gentle Monster design) run Gemini for live interpretation, object recognition and camera capture via voice; no display in the lens.",
+      "rationale": "Samsung's Gemini glasses go on sale today in Korea/US; hands-on covers live interpretation and object recognition. The launch itself is the new action after the 11-13 date announcement."
     },
     {
-      "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
-      "title": "Dex is making its AI language learning camera even more useful for kids",
-      "source": "Engadget",
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "rationale": "The new $279 Dex Pro is a lighter version of Dex's kids' AI camera. Kids photograph objects to learn their names in another language, and the Pro adds a noise-cancelling mic, voice notes and AI story reading in 16 languages.",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/l-intro-1796743081.jpg",
-      "excerpt": "The $279 Dex Pro is a lighter version of the kids' AI camera that teaches languages from photos of objects, adding a noise-cancelling mic, voice notes and AI story reading across 16 languages."
+      "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "source": "The Verge",
+      "published_iso": "2026-12-09T18:15:00+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "excerpt": "At its Autonomy & AI Day, Rivian said it will bring Anthropic's Claude and OpenAI Voice into its in-car assistant and detailed its in-house RAP1 AI chip, doubling down on vertical integration of software and silicon.",
+      "rationale": "First automaker to put both Claude and OpenAI Voice into its in-car assistant, plus an in-house AI chip; a fresh announcement from a primary event."
     },
     {
-      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-      "title": "Amazon's testing delivery robots that will carry packages to your door",
-      "source": "The Verge",
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "rationale": "Amazon is field-testing legged delivery robots in Austin, using hardware from RIVR, a physical-AI robotics company it acquired. The robots carry packages from the van to the customer's door while working alongside drivers, putting physical AI on real doorsteps.",
-      "published_iso": "2026-12-08T14:30:34+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0,10.75060072016,100,78.498798559681",
-      "excerpt": "After acquiring physical-AI robotics company RIVR, Amazon is field-testing legged delivery robots in Austin that carry packages from the van to customers' doors alongside drivers."
+      "title": "HP Resurrects the ElitePad as an AI-First Business Tablet",
+      "url": "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
+      "source": "CNET",
+      "published_iso": "2026-12-09T15:30:10-05:00",
+      "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg",
+      "excerpt": "At its Amplify conference HP revived the ElitePad as an AI-first business tablet and announced hardware aimed at running local LLMs with sandboxed AI security features.",
+      "rationale": "New HP hardware announced at Amplify: an AI-first tablet plus local-LLM machines with sandboxed AI security. It is a different product from design's HP workstation/MCP CAD story."
+    },
+    {
+      "tool": "Gadgets",
+      "accent": "#2ec5c5",
+      "motif": "headset",
+      "title": "New Google Home update fixes 'Live video unavailable' errors, lets Gemini remember your dog's name",
+      "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+      "source": "9to5Google",
+      "published_iso": "2026-12-09T20:05:00+00:00",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&resize=1200,628",
+      "excerpt": "Google Home's December update brings Gemini for Home memory (e.g. remembering a pet's name for camera alerts) and fixes 'Live video unavailable' errors on Nest cameras.",
+      "rationale": "The December Google Home release adds Gemini for Home memory for camera alerts. It is a new version, not the November updates already carded."
+    },
+    {
+      "tool": "Gadgets",
+      "accent": "#f5a623",
+      "motif": "headset",
+      "title": "Edifier launches Lolli Spark earbuds with 50dB ANC, NearLink connectivity & AI translation",
+      "url": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/",
+      "source": "Gizmochina",
+      "published_iso": "2026-12-09T21:26:40+00:00",
+      "og_image": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds.png",
+      "excerpt": "Edifier's 379-yuan (~$56) Lolli Spark earbuds launch in China with NearLink lossless audio plus a translation tool and Q&A function powered by Doubao and DeepSeek models, and AI call noise reduction.",
+      "rationale": "Budget (~$56) earbuds with on-board Doubao/DeepSeek translation and Q&A show AI assistants spreading into low-cost audio. It is a new product launch."
     }
   ],
   "dedup": {
     "checks": {
-      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": {
+      "https://www.etnews.com/20261208000346": {
         "verdict": "follow-up",
-        "nearest": "https://www.engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together/",
-        "new_action": "Official product launch on Dec 8: Ear (note) is announced with a $199 price, a recording case, 300 free monthly transcription minutes and Essential AI summaries. The 11-21 card only teased the launch date, and the 11-30 card (history_match https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/) was a generic explainer."
+        "nearest": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
+        "new_action": "Commercial launch: Intelligent Eyewear goes on sale Dec 10 in Korea/US, with hands-on of live interpretation and object recognition (11-13 card was only the December release-date announcement)."
       },
-      "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/": {
+      "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production": {
+        "verdict": "new",
+        "nearest": "https://www.digitaltrends.com/phones/openai-smartphone-foxconn-assembly-report/",
+        "new_action": ""
+      },
+      "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr": {
+      "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/": {
+        "verdict": "follow-up",
+        "nearest": "https://9to5google.com/2026/11/11/google-home-update-nest-hub-gemini-cameras/",
+        "new_action": "New December Google Home release: Gemini for Home memory (remembers names such as pets for camera alerts) plus a Live-video error fix. It is a distinct version from the 11-11/11-17/11-25 updates."
+      },
+      "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Pool had 6 items covering 3 distinct stories. Dropped #2 Engadget, #3 The Verge and #4 9to5Google as the same Nothing Ear (note) launch story (cluster c1); kept TechCrunch #1 as the brief prefers. No candidate repeats a published gadgets story from the 30-day history_digest. Dex Pro and the Amazon RIVR delivery-robot test have no prior gadgets card. The Muse Charm and Plaud earbud cards are different products. Picked 3 cards (floor) without padding, from 3 outlets (TechCrunch, Engadget, The Verge). The curator could not grep published_urls.json across sections (Read-only tools), so the orchestrator should confirm that Dex and Amazon RIVR were not carded in another section."
+    "note": "Dropped #2 SamMobile (same Samsung Intelligent Eyewear launch story as #1, one per cluster). Dropped #5 Verge Apple HomeView 2027 robot (HomeView carded 3 times, latest 12-08; a Bloomberg rumor, not a new release). Dropped #12 Xiaomi AI Glasses Pro (follows the 12-04 Xiaomi glasses card with no new action). Not picked on score: #7 Bee Eclipse review (Bee already carded 10-16, and a review is not a new release), #9 Banana Pi SBC (near-duplicate theme of the 12-06 reComputer NPU SBC card), #10 NYC humanoid showroom (weak: a retail showroom), #11 Leica AI-hack crackdown (AI incidental; overlaps the 12-08 vibe-coded camera theme). Cross-section: relied on the orchestrator's 12-10 archive/pool scan; there were no gadgets conflicts beyond those listed. published_urls.json was too large to exact-grep with the Read tool, so the orchestrator should confirm the Rivian Claude/OpenAI story is not in develop/marketing today."
   }
 }

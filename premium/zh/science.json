@@ -13640,6 +13640,132 @@
           "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
         }
       ]
+    },
+    "science/science-claude-tess-tno2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+          "cap": "Pan-STARRS（左）与Subaru Telescope（右）图像中的矮行星候选体TESS TNO-2。它未出现在Pan-STARRS图像中，这有助于确认它并非背景恒星。"
+        },
+        {
+          "t": "p",
+          "x": "专攻星系研究的University of Toronto博士生Nolan Koblischke让Anthropic的Claude在公开数据集中搜寻Planet Nine（第九行星）的迹象，若找不到，则寻找新的矮行星候选体。他写道：“这听起来可能很难，因为它确实很难。”“但你有能力解决非常难的问题。”"
+        },
+        {
+          "t": "p",
+          "x": "五小时后，Claude识别出NASA的TESS于2019年拍到的一个异常明亮的天体，它在2022年和2023年的图像中出现在新的位置，表明其绕太阳运行。Claude从头编写了“shift and stack”（移位叠加）搜索代码，以滤除拥挤的Milky Way（银河系）背景光。该天体直径估计为700至900公里。"
+        },
+        {
+          "t": "p",
+          "x": "Koblischke在其他望远镜的旧图像中也找到了这一天体，随后得知MIT的一个团队已在十一月一篇未经同行评审的预印本中独立将其报告为TESS TNO-2；对方邀请他加入论文。其大小仍待核实，团队希望借助射电望远镜观测加以确定。"
+        }
+      ]
+    },
+    "science/science-nboi2-triple-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+        },
+        {
+          "t": "p",
+          "x": "要同时测量光的强度、偏振和波长，通常需要由滤光片、光栅和探测器阵列组成的笨重装置。如今，中国Southern University of Science and Technology（南方科技大学）的Xiaolong Chen及其同事借助神经网络，展示了一个可同时提取这三种属性的微米级单一探测器。该成果为用于通信、成像等领域的超紧凑光学传感器铺平了道路。"
+        },
+        {
+          "t": "p",
+          "x": "该探测器包含层状半导体材料NbOI2，其晶体结构缺乏反演对称性。这种不对称性带来了所谓的体光伏效应：即使不施加电压，光照也能在材料中产生电流。关键在于，该电流取决于光的强度、偏振和波长，不同属性组合会产生独特的电信号。Chen及其同事测量了大量此类信号，并用它们训练神经网络。训练好的网络随后可根据探测器的电响应，反推出未知光的属性。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员发现，该方法可将光强测定在6%以内、偏振角在4°以内、波长在2 nm以内。与此前需要低温的扭转双双层石墨烯器件不同，该探测器还具备在室温下工作的优势。(Phys. Rev. Lett. 137, 246901 (2026))"
+        }
+      ]
+    },
+    "science/science-gan-raman-graphene": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "由Tohoku University（东北大学）助理教授Yaping Qi领导、Yong P. Chen教授参与的研究团队，利用Raman光谱对扭转双层石墨烯进行分类；其扭转角决定了材料的电子行为。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+          "cap": "石墨烯结构分类流程：生成的光谱用于扩充训练数据。图片来源：Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "研究人员以209条实测光谱为起点，用生成对抗网络（GAN）生成了4,000条合成光谱用于训练。随后，卷积神经网络（CNN）无需人工识别峰位，即可区分单层石墨烯与三个角度区间（0–9°、9–20°和20–30°）的扭转双层石墨烯，在10-fold交叉验证中准确率达99.8%，在加入与信号同等强度的模拟噪声后仍达99.6%。七项定量Raman描述符检验了生成光谱的物理真实性。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+          "cap": "Grad-CAM热图：激活集中在G-band和2D-band区域。图片来源：Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "“在实验数据有限时，生成式AI为提取这类信息提供了一条途径，”Qi说。下一步是提高角度分辨率，并在真实低信号测量中进行验证。该研究发表于Applied Materials Today（DOI 10.1016/j.apmt.2026.103516）。"
+        }
+      ]
+    },
+    "science/science-michigan-phononic-metastructure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+          "cap": "该硬件平台以机械比特编码记忆，并通过弹性波感知信息。图片来源：Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "University of Michigan的工程师制作了一个33×33 cm、三层结构的声子超结构，可在机械比特中存储非易失性记忆。11-by-11网格中的每个方格都是一个双稳态单元，通过改变磁铁间距在0和1之间切换，从而改变网格的刚度。由此形成的图案产生局域缺陷，在特定共振频率下捕获弹性波能量。"
+        },
+        {
+          "t": "p",
+          "x": "训练会调整频率权重，使不同的输入波与不同的图案发生共振。该模拟神经网络对正方形、三角形和十字形的训练准确率为98.1%、测试准确率为100%，对模拟手写数字“0”和“1”的测试准确率为93.3%。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+          "cap": "高速波成像显示，定制的输入波激发了角、边和环。图片来源：改编自Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "由于波成像能显示每个输入激发了哪些几何特征，作者称其为物理上透明的模拟神经网络，而非不透明的黑箱。通讯作者Kon-Well Wang将目标描述为“打造能通过自身内在物理动力学来感知、推理、学习和理解的认知物质”。该研究发表于Science Advances。"
+        }
+      ]
+    },
+    "science/cellgemma-deepmind-cell-response": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+          "cap": "CellGemma"
+        },
+        {
+          "t": "p",
+          "x": "今天，Google DeepMind推出CellGemma，这是用于预测细胞对候选疗法反应的新一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma帮助研究人员以虚拟方式筛选数千种药物和基因靶点，并优先考虑最有前景的治疗策略。"
+        },
+        {
+          "t": "p",
+          "x": "它基于Gemma 4 E4B架构构建，可直接在单块现代工作站GPU上运行。CellGemma在超过564M 个细胞状态上训练，能够预测细胞对小分子药物、细胞因子、CRISPR基因扰动以及患者肿瘤数据集中真实治疗的反应。"
+        },
+        {
+          "t": "p",
+          "x": "CellGemma的规模仅为我们去年27B 模型的六分之一，但比简单的统计平均多捕捉近50%的真实生物信号，并且是本研究中唯一在全部32项基准评估中都超过总体平均水平的模型。"
+        },
+        {
+          "t": "p",
+          "x": "我们与学术合作伙伴一起，在近20,000个人类基因和15,000种药物上运行了超过百万次虚拟模拟，寻找提高肿瘤细胞上GPNMB表达的方法。多种被优先筛选出的药物在甲状腺癌细胞系中提高了GPNMB水平；在与人GPNMB CAR T细胞共培养前对肿瘤细胞进行预处理，可将其清除，而单靠CAR T细胞则无法做到。"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
+        }
+      ]
     }
   }
 }

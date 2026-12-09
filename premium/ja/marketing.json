@@ -8001,6 +8001,141 @@
           "yt": "zPcL_ovmgPE"
         }
       ]
+    },
+    "marketing/openai-chatgpt-hero-image-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+          "cap": "Chat Hero"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIはヘルプ文書を更新し、ChatGPTのヒーロー広告ユニットがまだ完全には展開されていないと明記した。OpenAIは「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある」と記している。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIはさらに「この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい」と付け加えた。"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT Adsのヒーローユニットは次のような見た目だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+          "cap": "Heirloom Grocery Hero Ad 3x"
+        },
+        {
+          "t": "p",
+          "x": "文書にはこうある。「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある。この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい。横長（16:9）の画像は、見出し、説明文、行動喚起の上に表示される」"
+        },
+        {
+          "t": "p",
+          "x": "アカウントで使えるなら、かなりクリックされやすい広告ユニットに見える。"
+        }
+      ]
+    },
+    "marketing/botify-agent-journeys-replay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Botifyは本日、Agent Journeysを発表した。商品の検索から決済の試行まで、AIショッピングエージェントがウェブサイト上で何を経験しているかを小売事業者に示すツールだ。小売事業者は対応エージェントが実行したセッションを再生し、エージェントがどこでブロックされたかを確認したうえで、Botifyの自動化機能を使って問題に対処できる。対象リストの最初の二つのエージェントは、MetaのMuseとGrok Botである。"
+        },
+        {
+          "t": "p",
+          "x": "一般提供はまだ始まっていない。Botifyは「一部の小売顧客」を皮切りにウェイティングリストを開設したが、価格も広範な提供時期も示されていない。Botifyによると、一般的なオンライン小売事業者へのAIアシスタントからの訪問は前年比275%増加した。"
+        },
+        {
+          "t": "p",
+          "x": "製品は五つの段階で動く。AIショッピングエージェントの識別（「エージェントが自らを名乗るにつれて追加していく」）、どのエージェントが訪れ、各訪問が成功したかの報告、各セッションの「最初の検索から最後のクリックまで」の再生、エージェントの目的と行き詰まった箇所をまとめたAI-generatedの要約、そしてBotifyの自動化による改善である。"
+        },
+        {
+          "t": "p",
+          "x": "最近のデータでは、エージェントは頻繁に訪れるもののほとんど購入しない。Microsoft Clarityによると、979店舗のAIエージェントセッションのうち、購入が検出されたのは約500件に1件だった。発表は、Agent Journeysが不具合と小売事業者が意図的に設けたブロックをどう見分けるのかには触れていない。"
+        }
+      ]
+    },
+    "marketing/bigged-meta-creative-predict": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+        },
+        {
+          "t": "p",
+          "x": "2025年夏にクリエイティブエージェンシーとして始まったAIスタートアップのBiggedは現在、ブランドの文脈と過去の成果でモデルを学習させ、動画広告がMetaで配信される前にどのような成果を出すかを予測している。同社は水曜日、super{set}が主導した$1 million のプレシード資金調達を発表した。"
+        },
+        {
+          "t": "p",
+          "x": "ブランドがクリエイティブ素材と過去の広告をBigged独自のモデル「Preflight-1」にアップロードすると、$230 million 超のMeta広告費で学習したこのモデルが各要素を過去の成果と照らし合わせ、どのバリエーションが最も成果を上げるかを予測する。成果の高い広告の要素をつなぎ合わせ、ブランドガイドラインから新しいコンテンツを生成することで、Biggedは数千もの広告案を生み出し、そのうち最も成果の良い数十本が広告主に戻される。"
+        },
+        {
+          "t": "p",
+          "x": "Biggedが取引するのは、Preflight-1がブランドの基準値に対して少なくとも1.6x の成果を予測するブランドに限られる。今後のモデルではShopifyのデータも使い、顧客生涯価値などの指標への影響を予測する。"
+        },
+        {
+          "t": "p",
+          "x": "CEO兼共同創業者のZara Paulは、ターゲティングと入札がプラットフォームによって「解決」されるにつれ、最終的にはクリエイティブがブランドにとってMetaキャンペーン設定における「唯一のレバー」になると予測する。一方で、顧客は「いつもクリエイティブの強化機能をオフにするよう求めてくる」とPaulは述べ、それは「AIが自律的に動くことへの懸念」だという。"
+        }
+      ]
+    },
+    "marketing/google-search-research-ads-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GoogleでSearchと広告を統括する幹部のNick Foxによると、Googleはここ数週間でSearchにおいて初期の調査段階の質問向け広告の試験運用を始めた。Dec. 7にFortune Brainstorm AIで登壇した同氏は、試験は「初期段階」にあり、Googleには「発見の段階で機能する検索広告商品がこれまで実質的になかった」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "Foxは二つの段階を説明した。まずGoogleは、AI OverviewsやAI Modeのように「その移行のユーザー側」を推進する。二つ目は「むしろ収益化の移行」となり、「しばらく時間がかかる」という。Googleは「AIに広告を貼り付けてうまくいくことを願う」のではなく、「広告体験を再発明したい」としている。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+          "cap": "GoogleがMay 2026に示した、AI ModeにおけるConversational Discovery広告の例。出典：Google。"
+        },
+        {
+          "t": "p",
+          "x": "Foxは、試験がConversational Discovery形式を使っているのか、広告がどこに表示されるのか、どの広告主が参加しているのかは明かさなかった。既存のSearch、Shopping、Performance Maxキャンペーンは、すでにデフォルトでAI OverviewsとAI Modeに配信される対象となっている。"
+        }
+      ]
+    },
+    "marketing/adora-creative-agent-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+        },
+        {
+          "t": "p",
+          "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
+        },
+        {
+          "t": "p",
+          "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
+        },
+        {
+          "t": "p",
+          "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
+        }
+      ]
     }
   }
 }

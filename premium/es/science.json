@@ -14079,6 +14079,132 @@
           "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
         }
       ]
+    },
+    "science/science-claude-tess-tno2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+          "cap": "El posible planeta enano TESS TNO-2 en imágenes de Pan-STARRS (izquierda) y del Subaru Telescope (derecha). Su ausencia en las imágenes de Pan-STARRS ayudó a confirmar que no era una estrella de fondo."
+        },
+        {
+          "t": "p",
+          "x": "Nolan Koblischke, doctorando de la University of Toronto especializado en galaxias, pidió a Claude, de Anthropic, que buscara en conjuntos de datos públicos señales del Planet Nine y, si no las hallaba, un nuevo candidato a planeta enano. “Puede sonar difícil, y es porque lo es”, escribió. “Pero eres capaz de resolver problemas muy difíciles”."
+        },
+        {
+          "t": "p",
+          "x": "Tras cinco horas, Claude identificó un objeto inusualmente brillante captado por el TESS de NASA en 2019 que apareció en imágenes de 2022 y 2023 en nuevas posiciones, lo que indica que orbita el Sol. Claude programó desde el principio una búsqueda de tipo “shift and stack” para filtrar la luz del abarrotado fondo de la Milky Way (Vía Láctea). Se estima que el objeto mide entre 700 y 900 kilómetros de diámetro."
+        },
+        {
+          "t": "p",
+          "x": "Koblischke encontró el objeto en imágenes antiguas de otros telescopios y luego supo que un equipo del MIT lo había reportado de forma independiente como TESS TNO-2 en un preprint de noviembre que no ha sido revisado por pares; lo invitaron a sumarse a su artículo. Su tamaño aún debe verificarse, y el equipo espera que observaciones con radiotelescopios permitan precisarlo."
+        }
+      ]
+    },
+    "science/science-nboi2-triple-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+        },
+        {
+          "t": "p",
+          "x": "Medir a la vez la intensidad, la polarización y la longitud de onda de la luz suele requerir un voluminoso conjunto de filtros, redes de difracción y matrices de detectores. Ahora, Xiaolong Chen, de la Southern University of Science and Technology de China, y sus colegas han demostrado un único detector de tamaño micrométrico capaz de extraer las tres propiedades a la vez con ayuda de una red neuronal. Los resultados abren el camino a sensores ópticos ultracompactos para comunicaciones, imagen y otras aplicaciones."
+        },
+        {
+          "t": "p",
+          "x": "El detector contiene el material semiconductor laminar NbOI2, cuya estructura cristalina carece de simetría de inversión. Esta asimetría da lugar al llamado efecto fotovoltaico de volumen, en el que iluminar el material genera una corriente eléctrica incluso sin voltaje aplicado. Lo crucial es que esa corriente depende de la intensidad, la polarización y la longitud de onda de la luz, lo que produce señales eléctricas distintivas para cada combinación de esas propiedades. Chen y sus colegas midieron muchas de esas señales y las usaron para entrenar una red neuronal. La red entrenada pudo luego trabajar a la inversa e identificar propiedades desconocidas de la luz a partir de la respuesta eléctrica del detector."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores comprobaron que su método podía determinar la intensidad de la luz con un margen del 6%, su ángulo de polarización con un margen de 4° y su longitud de onda con un margen de 2 nm. El detector tiene además la ventaja de funcionar a temperatura ambiente, a diferencia de un dispositivo anterior basado en grafeno bicapa doble retorcido, que necesitaba temperaturas criogénicas. (Phys. Rev. Lett. 137, 246901 (2026))"
+        }
+      ]
+    },
+    "science/science-gan-raman-graphene": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores de la Tohoku University, dirigidos por el profesor asistente Yaping Qi junto con el profesor Yong P. Chen, usaron espectroscopia Raman para clasificar grafeno bicapa retorcido, cuyo ángulo de giro determina su comportamiento electrónico."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+          "cap": "Flujo de trabajo para clasificar estructuras de grafeno: los espectros generados amplían los datos de entrenamiento. Crédito: Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "A partir de 209 espectros medidos, una red generativa antagónica (GAN) creó 4,000 espectros sintéticos para el entrenamiento. Después, una red neuronal convolucional (CNN) distinguió el grafeno monocapa del grafeno bicapa retorcido en tres rangos de ángulo (0–9°, 9–20° y 20–30°) sin identificación manual de picos, con un 99.8% de precisión en una validación cruzada 10-fold y un 99.6% con ruido simulado tan intenso como la señal. Siete descriptores Raman cuantitativos verificaron el realismo físico de los espectros generados."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+          "cap": "Mapas de calor Grad-CAM: la activación se concentra en las regiones de la G-band y la 2D-band. Crédito: Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "“La AI generativa ofrece una vía para extraer esta información cuando los datos experimentales son limitados”, afirma Qi. Los próximos pasos son una resolución angular más fina y la validación con mediciones reales de baja señal. El estudio se publica en Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
+        }
+      ]
+    },
+    "science/science-michigan-phononic-metastructure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+          "cap": "La plataforma de hardware codifica la memoria en bits mecánicos y percibe información mediante ondas elásticas. Crédito: Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Ingenieros de la University of Michigan construyeron una metaestructura fonónica de tres capas y 33 por 33 cm que almacena memoria no volátil en bits mecánicos. Cada casilla de una cuadrícula 11-by-11 es un elemento biestable que alterna entre 0 y 1 al cambiar la separación de sus imanes, lo que modifica la rigidez de la cuadrícula. Los patrones resultantes crean defectos localizados que atrapan la energía de las ondas elásticas en frecuencias de resonancia específicas."
+        },
+        {
+          "t": "p",
+          "x": "El entrenamiento ajusta los pesos de frecuencia para que distintas ondas de entrada resuenen con distintos patrones. La red neuronal analógica clasificó cuadrados, triángulos y cruces con un 98.1% de precisión en entrenamiento y un 100% en prueba, y dígitos manuscritos simulados “0” y “1” con un 93.3% de precisión en prueba."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+          "cap": "Imágenes de ondas a alta velocidad muestran ondas de entrada diseñadas a medida que excitan esquinas, bordes y bucles. Crédito: adaptado de Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Como las imágenes de ondas muestran qué rasgos geométricos excita cada entrada, los autores la describen como una red neuronal analógica físicamente transparente y no como una caja negra opaca. El autor de correspondencia, Kon-Well Wang, describe el objetivo como “diseñar materia cognitiva capaz de percibir, razonar, aprender y comprender a través de su dinámica física intrínseca”. El estudio se publica en Science Advances."
+        }
+      ]
+    },
+    "science/cellgemma-deepmind-cell-response": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+          "cap": "CellGemma"
+        },
+        {
+          "t": "p",
+          "x": "Hoy presentamos CellGemma, el modelo fundacional abierto de nueva generación de Google DeepMind para predecir las respuestas celulares a tratamientos candidatos. Al modelar cómo reaccionan las células humanas a los medicamentos, CellGemma ayuda a los investigadores a cribar virtualmente miles de fármacos y dianas génicas y a priorizar las estrategias de tratamiento más prometedoras."
+        },
+        {
+          "t": "p",
+          "x": "Construido sobre la arquitectura Gemma 4 E4B, se ejecuta directamente en una sola GPU de estación de trabajo moderna. Entrenado con más de 564 millones de estados celulares, CellGemma predice cómo reaccionan las células a fármacos de molécula pequeña, citocinas, perturbaciones genéticas con CRISPR y tratamientos reales procedentes de conjuntos de datos de tumores de pacientes."
+        },
+        {
+          "t": "p",
+          "x": "Con una sexta parte del tamaño de nuestro modelo de 27B del año pasado, CellGemma capta casi un 50% más de señal biológica real que un simple promedio estadístico, y fue el único modelo de nuestro estudio que superó el promedio poblacional en las 32 evaluaciones de referencia."
+        },
+        {
+          "t": "p",
+          "x": "Junto con socios académicos, ejecutamos más de un millón de simulaciones virtuales sobre casi 20,000 genes humanos y 15,000 fármacos para encontrar formas de aumentar la expresión de GPNMB en las células tumorales. Varios de los fármacos priorizados aumentaron GPNMB en líneas celulares de cáncer de tiroides; pretratar las células tumorales antes del cocultivo con células CAR T humanas dirigidas a GPNMB las eliminó, mientras que las células CAR T por sí solas no lo lograron."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
+        }
+      ]
     }
   }
 }

@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "music",
   "items": [
     {
+      "title": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
+      "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
+      "source": "Music Business Worldwide",
+      "published_iso": "2026-12-09T16:47:00+00:00",
+      "og_image": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg",
+      "excerpt": "Music publishers' Dec 4 amended complaint in N.D. Cal. seeks to reinstate a direct infringement claim against Anthropic CEO Dario Amodei and now cites specific Claude outputs that allegedly reproduced lyrics, after Judge Eumi Lee said none of the 20,517 works had been shown in outputs.",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "Magenta RealTime 3: A Full-Duplex Live Accompaniment Model",
-      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
-      "source": "Google Magenta",
-      "published_iso": "2026-12-08T07:00:00-08:00",
-      "og_image": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero-thumbnail.jpg",
-      "excerpt": "Google's Magenta team released Magenta RealTime 3 (MRT3), an open-weights audio-to-audio model that listens to a live input stream and plays along in real time, steerable by style and role. It ships as a macOS app running locally on Apple Silicon via an open-source C++/MLX engine, with code on GitHub and weights on Hugging Face.",
-      "rationale": "Primary-source release of an open-weights live-accompaniment model that musicians can run locally on a Mac today - the most actionable item in the pool."
+      "rationale": "New court filing in the biggest publisher-vs-LLM lyrics case: specific Claude outputs now cited and a direct claim against the CEO sought (assigned to music only by the 12-10 cross-section scan)."
     },
     {
+      "title": "Lee Soo-man-backed Neutune signs AI remix licensing deal with K-pop company RBW, launches pilots with Beyond Music",
+      "url": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
+      "source": "Music Business Worldwide",
+      "published_iso": "2026-12-09T13:53:49+00:00",
+      "og_image": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg",
+      "excerpt": "Neutune licensed the catalogs of RBW and affiliate DSP Media (MAMAMOO, OH MY GIRL, KARD, ONEWE) to MixAudio, its licensed AI remix platform that credits and pays rights holders at generation and on streams; pilots with Beyond Music (35,000+ songs) test its musicDNA tool, which claims to classify human/AI/hybrid tracks and identify the generating model and version.",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "Introducing Audio Effects in ElevenCreative",
-      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
-      "source": "ElevenLabs",
-      "published_iso": "2026-12-07T12:00:00+00:00",
-      "og_image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp",
-      "excerpt": "ElevenLabs added Audio Effects to ElevenCreative: users choose where a voice is, what it is coming through (phone, radio, etc.) and what is happening around it, then generate the processed audio in one AI step, collapsing part of audio post-production.",
-      "rationale": "New shipped feature that turns room/device/ambience processing into one generative step - a concrete change to audio post workflow (distinct from iZotope Nectar 5)."
+      "rationale": "A K-pop label licensing whole catalogs to a paid-per-generation AI remix platform, plus an AI-track model-identification pilot - concrete licensing model creators and labels can act on."
     },
     {
+      "title": "Songwriter Sues To Keep Tidal's AI Ban From Sweeping Up His Music",
+      "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+      "source": "AllHipHop",
+      "published_iso": "2026-12-08T11:00:00+00:00",
+      "og_image": "https://allhiphop.com/wp-content/uploads/2026/11/tidal-official-company-logo-1200x800-1.png",
+      "excerpt": "Alabama songwriter Mark Douglas Grissom, who writes his own lyrics but uses Suno for vocals and instruments, sued Tidal on Dec 7 to keep his catalog off the removal list two days before Tidal's fully-AI ban took effect; a judge has since ordered him to refile by Dec 30. First lawsuit testing a DSP's AI-removal policy.",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "China Mobile's Migu Music Officially Launches AI Music App MGC — With Voice-Cloning Tools, 'Watermark-Free Downloads'",
-      "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
-      "source": "Digital Music News",
-      "published_iso": "2026-12-07T20:25:35+00:00",
-      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-      "excerpt": "Migu Music debuted MGC Music at the 2026 China AI Conference in Chengdu, a 'Chinese style' creation platform offering song/vocal/lyric generation plus AI mastering, voice cloning, audio-to-MIDI and music-video tools, with watermark-free downloads; Migu claims it beats Lyria, Eleven Music and MiniMax Music.",
-      "rationale": "Commercial launch of a state-carrier-backed AI music app with voice cloning and watermark-free exports - a new product action beyond the 12-06 research-paper card."
+      "rationale": "First lawsuit testing a streaming service's AI-removal policy, filed by a hybrid human/Suno creator - directly relevant to anyone releasing AI-assisted tracks."
     },
     {
+      "title": "New Study From IFPI Sweden Finds Four in Five Swedes Want Fully AI-Generated Music to Be Clearly Labeled",
+      "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
+      "source": "Digital Music News",
+      "published_iso": "2026-12-09T21:26:51+00:00",
+      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png",
+      "excerpt": "IFPI Sweden's Music Engagement Sweden 2026: 80% want AI music clearly labeled (65% in 2023), 75% oppose training on artists' music or voices without permission, 62% want a streaming opt-out for AI music, and 18% used AI tools to make music in the past month.",
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Google Recorder officially hands music generation duties over to Gemini",
-      "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
-      "source": "Android Authority",
-      "published_iso": "2026-12-07T19:34:57+00:00",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-      "excerpt": "Google is retiring the song-making tool that Pixel's Recorder app gained with the Pixel 10 and now points users to Gemini, whose music generation tools take over composing from vibes or short samples.",
-      "rationale": "Shipped product change consolidating Google's consumer music generation into Gemini - tells Pixel users where the feature now lives."
+      "rationale": "Fresh national listener data with a year-over-year trend on AI labeling, opt-outs and creator AI use (18% used AI tools last month)."
     },
     {
+      "title": "이시하 회장 \"'딸깍 음악' 속에 수많은 원작자 있어\"…AI 학습 보상 제안",
+      "url": "https://sports.khan.co.kr/article/202612092153003",
+      "source": "스포츠경향",
+      "published_iso": "2026-12-09T21:53:00+09:00",
+      "og_image": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+      "excerpt": "한국음악저작권협회 이시하 회장이 100% AI 생성곡에 대해 학습에 쓰인 인간 창작자에게 보상금을 지급하는 제도 도입을 제안했다.",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music",
-      "url": "https://arxiv.org/abs/2612.10455",
-      "source": "arXiv (cs.SD)",
-      "published_iso": "2026-12-07T06:52:50Z",
-      "og_image": null,
-      "excerpt": "The paper frames AI-vocal misuse as real-vs-synthetic singer verification, shows speaker-verification models that work on real singing fail on synthetic vocals, and proposes TIMBRETRACE, which adapts them with mixed real-synthetic supervision to trace which real singer an AI vocal imitates.",
-      "rationale": "Single research pick: tracing which real singer an AI vocal imitates speaks directly to the voice-likeness disputes dominating the section, distinct from the 11-26 IncrementDET detector."
+      "rationale": "Korea's main collecting society proposes a concrete training-compensation scheme for fully AI-generated songs - a specific remuneration model, distinct from the 12-05 copyright-law forum and the 12-01 creator survey."
     }
   ],
   "dedup": {
     "checks": {
-      "https://magenta.withgoogle.com/magenta-realtime-3": {
-        "verdict": "new",
-        "nearest": "https://www.semafor.com/article/11/17/2026/inside-googles-push-to-make-ai-the-new-auto-tune",
-        "new_action": ""
-      },
-      "https://elevenlabs.io/blog/introducing-audio-effects": {
-        "verdict": "new",
-        "nearest": "https://www.musicradar.com/music-tech/izotopes-nectar-5-introduces-a-clever-new-way-to-add-effects-to-vocals-one-word-at-a-time",
-        "new_action": ""
-      },
-      "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/": {
+      "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/": {
         "verdict": "follow-up",
-        "nearest": "https://arxiv.org/abs/2612.01638",
-        "new_action": "Official commercial launch of the MGC Music app (voice cloning, AI mastering, audio-to-MIDI, watermark-free downloads) at the 2026 China AI Conference; the 12-06 card was only the MiguMusic V1.0 research paper."
+        "nearest": "https://completemusicupdate.com/claudes-lyrics-are-diluting-real-lyrics-say-music-publishers-in-latest-anthropic-proceedings/",
+        "new_action": "Third amended complaint filed Dec 4 (N.D. Cal.) citing specific Claude lyric outputs and seeking to reinstate a direct infringement claim against CEO Dario Amodei."
       },
-      "https://www.androidauthority.com/google-recorder-music-generation-3743580/": {
+      "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/": {
+        "verdict": "follow-up",
+        "nearest": "https://wowtale.net/2026/10/19/266499/",
+        "new_action": "New catalog licensing deal with RBW/DSP Media for the MixAudio AI remix platform plus musicDNA pilots with Beyond Music."
+      },
+      "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+        "new_action": "Lawsuit filed Dec 7 against Tidal by songwriter Mark Douglas Grissom to keep his Suno-assisted catalog off the AI removal list (judge ordered refiling by Dec 30)."
+      },
+      "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2612.10455": {
-        "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2611.32023",
-        "new_action": ""
+      "https://sports.khan.co.kr/article/202612092153003": {
+        "verdict": "follow-up",
+        "nearest": "https://www.yna.co.kr/view/AKR20261204147800005",
+        "new_action": "KOMCA chair Lee Si-ha proposes (Dec 9) a compensation system paying human creators whose works trained 100% AI-generated songs - a new concrete remuneration proposal beyond the 12-05 copyright-law forum and the 12-01 KOMCA creator survey (yna AKR20261130119051005)."
       }
     },
-    "note": "Dropped as duplicate: #3 Mixmag Carl Craig / Suno class action - he is one of the plaintiffs in the amended Isbell complaint already carded 11-26 (MBW, The Chicks + 16 plaintiffs) and 11-27 (CMU, judge declines to dismiss); a named-plaintiff profile is no new filing. Not picked on score/brief: #2 Synthtopia Korg logue-SDK vibe coding (feature with no release; overlaps 11-28 MusicRadar 'AI revolution coming for your electronic instruments' and 11-29 Verge MPC vibe-coded firmware), #7 MusicJudge and #9 R2Sing arXiv (brief caps arXiv at 1; R2Sing is related to 12-05 Mureka-Synth), #10 Newsis Intract interview (interview, no new release), #11 Newsis musical (weak music relevance). Cross-section: no music candidate appears in the brief's binding assignments; exact published_urls.json grep not possible with this agent's tools - orchestrator should confirm Magenta RT3 / ElevenLabs Audio Effects did not run in gadgets/movies. Picks span 5 distinct outlets."
+    "note": "Dropped as duplicates: #3 Suno motion to dismiss Isbell/Chicks class action (running story carded 11-04/11-26/11-27; a motion is not a new ruling - brief says avoid); #9 Mixmag Carl Craig joins Suno class action (same amended complaint carded 11-26 MBW 'The Chicks join...'). Not picked: #7 Peel Stems 2.1 (minor update; Peel Stems 2 carded 07-09/07-17; also no clear ML in body); #8 Korg logue SDK AI (vibe-coded instrument firmware theme carded 10-20/10-29/11-28/11-29); #13 FL Studio 2026.2 (older, stem separation without clear AI framing); #15 Korea-China copyright forum (AI incidental); #10/#11/#12 arXiv (lower actionability). SWAP 12-10: #6 Bitwig Studio 6.2 (MusicRadar) DROPPED after enrichment found no AI/ML in the article body; replaced by #14 KOMCA AI-training compensation proposal (follow-up of 12-05 yna forum; enrichment should confirm the body states a concrete proposal, not just commentary). Neutune nearest: the 10-26 card `music-neutune-tal-dj` - published_urls shows two music URLs dated 10-26 (wowtale.net/2026/10/19/266499 and news.tf.co.kr/read/ptoday/2378150.htm); wowtale chosen as the likely source, orchestrator should confirm against archive.json. Anthropic case predecessor (10-23 CMU) is outside the 30-day digest, named from published_urls.json. Cross-section: none of the 5 URLs appear in other sections of published_urls.json (orchestrator should exact-grep the khan URL); Anthropic #2 assigned music-only per 12-10 brief."
   }
 }

@@ -104,6 +104,146 @@
           "x": "WAG已作为IETF草案提出，由来自Anthropic、Defakto、Okta、OpenAI和Ping Identity的工程师共同撰写。它在Claude Tag中为公开测试版，在Claude Managed Agents中为非公开测试版。"
         }
       ]
+    },
+    "develop/jetbrains-kite-slack-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
+        },
+        {
+          "t": "p",
+          "x": "今天，我们开放 Kite 的 Early Access Program。Kite 是面向软件团队、运行在 Slack 中的 AI 智能体，它会从你的代码、频道和工单中了解团队构建软件的方式，并把这些上下文运用到每一项任务中。"
+        },
+        {
+          "t": "p",
+          "x": "Kite 会主动完成工作：它无需等待被标记，就会根据你设置的事件和监控采取行动，自主推进后续步骤，并承担晨间摘要等例行职责。Kite 能访问什么、可以做什么，由你决定。"
+        },
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
+        },
+        {
+          "t": "p",
+          "x": "你只需在线程中标记 Kite，无需先写工单。Kite 使用你在 Air 中选定的 harness（Junie、Claude Code 或 Codex），在云端自己的电脑上工作。它会检查代码、准备改动、发起拉取请求并处理评审反馈。面对更繁重的工程工作，它还可以启动 Air 云任务。"
+        },
+        {
+          "t": "p",
+          "x": "Kite 是 JetBrains Air 的一部分，沿用 Air 的设置、权限和计费；管理员可以设定配额，并按触发器查看积分用量。Early Access Program 向所有 JetBrains 企业客户开放，用量通过 JetBrains AI 积分计费。"
+        }
+      ]
+    },
+    "develop/paypal-mcp-gateway-scale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
+        },
+        {
+          "t": "p",
+          "x": "PayPal 打造了一个企业级 Model Context Protocol（MCP）网关，连接近 200 个活跃 MCP 服务器和 3,318 个可调用工具。据 PayPal 工程团队介绍，该网关已处理超过 3.6M 次工具调用。它集中管理连接、身份、授权和工具发现，同时在下游各服务中保留针对每个调用方的权限。"
+        },
+        {
+          "t": "p",
+          "x": "客户端只需在网关完成一次认证，网关会在发现和执行全过程中携带请求身份。用户通过企业 SSO 登录，智能体则使用范围更窄的访问策略；在受支持的 AI 工具中可一键安装该网关。"
+        },
+        {
+          "t": "img",
+          "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+          "cap": "PayPal 的 MCP 网关架构（Source: PayPal Blog Post）"
+        },
+        {
+          "t": "p",
+          "x": "访问权限在发现阶段检查，并在执行前重新验证。服务器注册包括来源和依赖项检查，并会检查工具元数据中是否有误导性描述或隐藏内容。“转发请求是容易的部分。身份、授权和上线接入占用了我们大部分时间。”"
+        },
+        {
+          "t": "p",
+          "x": "PayPal 没有把数千个工具模式直接暴露给模型，而是提供两个元工具：tool_search 通过语义搜索返回调用方可用的相关工具；execute_tool 则在重新检查授权后运行所选工具。"
+        }
+      ]
+    },
+    "develop/github-malicious-repos-agent-configs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "网络安全公司 Socket 表示，攻击者操纵 GitHub 的热度指标，诱骗用户下载窃取凭据的恶意软件，这场攻击活动涉及超过 3,500 个仓库。活动动用了超过 350 个 GitHub 账号；约 95% 的仓库是在 11 月 24 日和 25 日的 22 小时内创建的。"
+        },
+        {
+          "t": "p",
+          "x": "这些仓库提供的看似是游戏软件和在本地运行 AI 的工具。下载内容实为装在带密码压缩包中的 Mops Stealer，以躲避自动扫描。该恶意软件针对浏览器和网络访问工具（包括 VPN 客户端）存储的凭据，并会完整复制 Anthropic 的 Claude Code、OpenAI 的 Codex 和 Google 的 Gemini CLI 的本地配置文件夹。"
+        },
+        {
+          "t": "p",
+          "x": "这些恶意压缩包至少被下载了 2,446 次。从 AI 编码助手窃取的配置文件可能包含认证令牌，攻击者或可借此访问相关服务。Kanerika 的 CISO Lalit Rawat 说：“开发者的笔记本电脑就是通往公司其他部分的一串钥匙。”"
+        },
+        {
+          "t": "p",
+          "x": "专家建议在感染后撤销会话并轮换密钥，使用短时效、窄范围的令牌，并清点 AI 工具和智能体及其对公司资源的访问权限。Rawat 说：“让安全的路径成为快捷的路径。”"
+        }
+      ]
+    },
+    "develop/alpine-linux-ai-code-policy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "Alpine Linux 3.25 已经发布，随后还加入了一项可能引发争议的内容：一项明确允许 AI-assisted（AI 辅助）贡献的政策。"
+        },
+        {
+          "t": "p",
+          "x": "贡献者被告知：“不要在提交信息中通过 Co-authored-by、Assisted-by 或类似署名方式为 AI 工具记功。”此前 Alpine Linux 在这一问题上没有任何明确政策，维护者和贡献者一直在激烈争论正确立场。Alpine 和 Nura 开发者 Ariadne Conill 曾在 5 月于 Mastodon 上发文称，如果 Alpine Linux 不阻止 LLM 代码，她可能会考虑分叉该发行版。"
+        },
+        {
+          "t": "p",
+          "x": "3.25 版本更新了 PostgreSQL 19 等主要软件包，并采用 7.3 内核。Alpine 最引人注目的下游发行版之一是智能手机 Linux 发行版 Nura，其前身为 postmarketOS。Nura 的 AI 政策采取了相反做法：禁止 AI-generated 贡献，也禁止在社区内推荐使用生成式 AI 工具解决问题。"
+        }
+      ]
+    },
+    "develop/develop-copilot-fusion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+          "cap": "Copilot CLI的模型选择器中显示Copilot Fusion及其3个推理强度档位。"
+        },
+        {
+          "t": "p",
+          "x": "一项耗时一小时的编程任务可能需要数百次模型调用。其中大多是常规调用，只有少数几次决定任务成败。脱胎于Project HydraFusion研究预览版的GitHub Copilot Fusion，现已在所有Copilot套餐中全面上线。用户选择强度档位（Standard、High或Max），Copilot Fusion便在每一轮决定使用哪些模型、模型之间如何协作，以及每个模型应思考到什么程度。"
+        },
+        {
+          "t": "p",
+          "x": "它挑选的不是单一模型，而是方案：Single（由一个模型处理该轮）、Cascade（高效模型起草，评审模型打分，更强的模型修正）或Critique（最多三个来自不同模型家族的评审者审阅草稿）。"
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+          "cap": "图1. Copilot Fusion的工作方式：路由为该轮需求打分，强度档位的决策表为每个角色选择工作流、模型和推理强度。"
+        },
+        {
+          "t": "p",
+          "x": "由于切换模型会让会话历史重新计费，对话由一个根模型主导，Fusion只在划算时才切换。其95%的缓存命中率与前五名智能体中的最佳水平持平。"
+        },
+        {
+          "t": "p",
+          "x": "在Artificial Analysis Coding Agent Index v2.1上，Copilot Fusion Max以60分、每项任务$4.13 的成本在17个智能体中排名第一。与使用Claude Opus 5.5 (max)的Claude Code相比，其每项任务成本低67%，token用量约为一半，完成时间不到一半。"
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+          "cap": "图2. Coding Agent Index vs. 每项任务成本。来源：Artificial Analysis，2026年12月4日。"
+        },
+        {
+          "t": "p",
+          "x": "在Terminal-Bench 4.1上，它以71.2%排名第一，比使用Opus 5.5或Fable 5.2的Claude Code高出5.4个百分点。2026年12月31日前，付费Copilot套餐的模型费用享受30%折扣。"
+        }
+      ]
     }
   }
 }

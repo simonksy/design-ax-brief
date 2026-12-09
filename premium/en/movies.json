@@ -14505,6 +14505,131 @@
           "x": "Chinese companies lead AI video rankings. In August, nine of the top 10 text-to-video models on the Artificial Analysis arena were Chinese, including two versions each of Alibaba’s Wan and HappyHorse."
         }
       ]
+    },
+    "movies/youtube-likeness-detection-all": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+          "cap": "The YouTube logo on a phone surrounded by a red ring."
+        },
+        {
+          "t": "p",
+          "x": "YouTube is expanding its deepfake detection tool and making it easier for people to access. Likeness detection, which can alert people to AI-generated clones of their face in videos, is now available to anyone with a YouTube account, according to an update shared by creator liaison Rene Ritchie."
+        },
+        {
+          "t": "p",
+          "x": "Until now, YouTube allowed all its creators to enroll, but there were no options for people without an existing channel, and the feature was only available via YouTube Studio on a computer. “You can now onboard, receive alerts for potential AI-generated or altered matches of your face, and submit removal requests directly from the YouTube app on iPhone and Android, and this protection is available to all signed-in users, even if you don't already have a channel,” Ritchie said."
+        },
+        {
+          "t": "p",
+          "x": "Likeness detection can currently only flag AI images of faces, but the company has said it plans to expand it to audio deepfakes. YouTube's help center page still says the feature is only for channel owners and managers in YouTube Studio, though it is available via the settings menu in the YouTube app."
+        },
+        {
+          "t": "p",
+          "x": "Once you opt in, you share a copy of your photo ID and record a brief video so the company has a sample of your face and voice. YouTube then scans videos for matches and flags clips with an AI-generated or AI-edited copy of your face. Users can review matches and request a takedown."
+        }
+      ]
+    },
+    "movies/arcos-labs-style-royalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Nelson Chu"
+        },
+        {
+          "t": "p",
+          "x": "Arcos Labs, a startup founded by Nelson Chu, noticed users of its generative-AI platform VN creating images and videos inspired by the styles of Disney’s Pixar, Studio Ghibli and A24. Its answer: sending monthly checks to those studios to account for the generations — without any prior relationship with the companies."
+        },
+        {
+          "t": "p",
+          "x": "The first checks amounted to “four-figure payouts,” Chu told Variety, and were sent late last week to the three studios. Reps for Pixar and A24 declined to comment, though a person familiar with the matter at A24 said the studio received no checks and has never interacted with the company. GKIDS, which distributes many Ghibli films, did not respond."
+        },
+        {
+          "t": "p",
+          "x": "“Style is not copyrightable per se,” Chu said. “They [the studios] are not technically entitled to any of this.” He hopes an initial financial incentive will open licensing conversations: “I think it’s a warm welcome to the table to have a conversation.”"
+        },
+        {
+          "t": "p",
+          "x": "Studios that decline the payments can instead block the use of their styles on VN, requests Chu plans to honor. Independent creators will also be able to register and license work generated through VN and collect royalties if VN detects it influenced others’ generations."
+        }
+      ]
+    },
+    "movies/microdrama-ai-shift-reelshort": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+          "cap": "The microdrama industry may be bigger than ever, but for the actors, crew members and other support staff who helped fuel its rapid rise, the opportunities are starting to dry up. (Credit: Christopher Smith/TheWrap)"
+        },
+        {
+          "t": "p",
+          "x": "Live-action production in the vertical series industry has fallen by an estimated 80% over the past year, according to talent manager Jordan Holtzer. Data from Owl & Co found that ReelShort, DramaBox and DramaWave’s live-action titles fell nearly 70% from July to November, with a sharp rise in AI productions in their stead."
+        },
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+          "cap": "Live-action production for microdramas declined in the second half of 2026 (Chart by Tess Patton)"
+        },
+        {
+          "t": "p",
+          "x": "Several leading Chinese-based microdrama companies, including ReelShort, GoodShort and DramaBox, have shifted their monetization strategy to AI-generated content. A live-action microdrama could cost $100,000 to $250,000 for a 10-day shoot, where AI can cost just $60,000 to $100,000."
+        },
+        {
+          "t": "p",
+          "x": "ReelShort’s AI-generated “The Great and Powerful Genie” was the most watched microdrama title in the third quarter with 632 million minutes-viewed. Owl & Co found roughly 67% of films released by leading microdrama apps outside China in Q3 2026 were AI-generated, up from just 3% in the first quarter."
+        },
+        {
+          "t": "p",
+          "x": "Actors say rates for leading roles have fallen by 50%. “AI shows are performing very well on these platforms, but they’re not sticking,” Holtzer said."
+        }
+      ]
+    },
+    "movies/legend-lore-audience-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+          "cap": "Zehra Naqvi, founder of Lore and Legend."
+        },
+        {
+          "t": "p",
+          "x": "Legend, the brainchild of New York-based Gen Z founder Zehra Naqvi, aims when it launches next year to comb through fan content across Reddit, social sites, fanfiction platforms like AO3, Etsy and potentially AI agent conversations, then distill findings that could influence castings, greenlights, script twists and even dialogue."
+        },
+        {
+          "t": "p",
+          "x": "A two-minute appearance by a character in Marvel’s upcoming Avengers: Doomsday, for instance, could be put through the tool to see how different people will react and whether the character should get more lines in future films. Legend uses AI to unpack very specific layers of fandom rather than overall trends."
+        },
+        {
+          "t": "p",
+          "x": "“Studio executives need more data than this,” says Naqvi, 27. Investors in Lore’s angel round include Diana Williams, David Goyer, Range Media Partners’ Kai Gayoso and Reid Hoffman-chaired Village Global. Legend and its consumer product Lore have raised $2.5 million to date and have four employees."
+        }
+      ]
+    },
+    "movies/ml-motion-inbetweener": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Naughty Dog Principal Character TD Mauro Lopez has released ML Motion Inbetweener, a promising free AI-based add-on for automatically inbetweening animation in Maya and Blender. Animators block the key poses, then have it generate the rest of the motion. Lopez describes it as “a tool that keeps artists in full creative control, built with animators in mind so they can block, direct, and polish shots”."
+        },
+        {
+          "t": "p",
+          "x": "At Naughty Dog he develops character deformation systems for the studio’s Maya pipeline, focusing on machine learning; he previously worked at Animal Logic and Ilion Animation Studios. Similar functionality is available in commercial apps like Cascadeur. The add-on isn’t intended to deliver a final result out of the box, but a working animation that artists can direct, then refine manually."
+        },
+        {
+          "t": "p",
+          "x": "You can draw a path on the floor for the character to follow, weight individual body parts or pin them to static or moving targets, and apply 17 readymade motion styles (Happy, Angry, Sneaky and so on) or keyframe control values. Output maps automatically to Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton and mGear rigs, baked to editable keyframes."
+        },
+        {
+          "t": "p",
+          "x": "It was trained on Ubisoft’s LaForge (LAFAN1) mocap data and Ian Mason’s 100STYLE data, and runs locally on AMD, Intel and NVIDIA GPUs. Version 1.0 supports Blender 3.6+ and Maya 2022+ on Windows 10+. Code is GPLv3; model weights are CC BY-NC 4.0."
+        }
+      ]
     }
   }
 }

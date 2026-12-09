@@ -1,281 +1,221 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "develop",
   "cards": [
     {
-      "id": "develop-copilot-fusion",
+      "id": "vscode-1150-agents-window",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Copilot Fusion\n3분의 1 비용에 선두",
-      "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 든다.",
-      "mini_headline": "Copilot Fusion, 에이전트 선두",
+      "headline": "VS Code 1.150\n에이전트에 맥락·원격 지원",
+      "body": "VS Code 1.150은 에이전트에 런타임 맥락을 넘기고 폰·웹 조종을 연다.",
+      "mini_headline": "VS Code 1.150 에이전트 강화",
       "tool": "Develop",
-      "source": "GitHub Blog",
-      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "VS Code Release Notes",
+      "url": "https://code.visualstudio.com/updates/v1_150",
       "accent": "#84cc16",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-            "cap": "모델 선택 메뉴에 Copilot Fusion과 3가지 강도 단계가 함께 보이는 Copilot CLI 화면."
+            "t": "video",
+            "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
           },
           {
             "t": "p",
-            "x": "한 시간짜리 코딩 작업에는 모델 호출이 수백 번 들어갈 수 있다. 대부분은 일상적인 호출이고 성패를 가르는 호출은 몇 번뿐이다. Project HydraFusion 연구 프리뷰에서 출발한 GitHub Copilot Fusion이 이제 모든 Copilot 요금제에 정식으로 들어왔다. 사용자가 강도 단계(Standard, High, Max)를 고르면 Copilot Fusion이 턴마다 어떤 모델을 쓸지, 모델끼리 어떻게 협업할지, 각 모델이 얼마나 깊이 생각할지를 정한다."
+            "x": "Visual Studio Code 1.150(출시일: 2026년 12월 9일). 이번 주부터는 여러 폴더와 저장소를 오가며 작업할 때 세션을 따로 열지 않아도 된다. 휴대폰이나 브라우저에서 작업을 이어 갈 수 있고, 버그 진단에 필요한 런타임 맥락을 에이전트에 넘겨줄 수도 있다."
           },
           {
             "t": "p",
-            "x": "모델 하나를 고르는 게 아니라 계획을 고른다. Single(모델 하나가 턴을 처리한다), Cascade(효율적인 모델이 초안을 쓰고, 심사 모델이 점수를 매기고, 더 강한 모델이 고친다), Critique(다른 모델 계열의 비평 모델이 최대 세 개까지 초안을 검토한다) 가운데 하나다."
-          },
-          {
-            "t": "img",
-            "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-            "cap": "그림 1. Copilot Fusion의 작동 방식: 라우팅이 턴에 필요한 것을 점수로 매기고, 강도 단계별 결정표가 역할마다 워크플로·모델·추론 강도를 고른다."
+            "x": "Multi-root workspaces(Experimental): Agents window 세션 하나에서 여러 로컬 폴더와 Git 저장소를 함께 다룬다. Remote sessions(Experimental): 원격 에이전트 호스트 전반에서 자체 모델 라우터와 모델 API 키를 쓴다. Sandbox profiles로는 원격 에이전트 호스트끼리 샌드박스 설정을 재사용하고, 필요한 곳에만 다른 규칙을 적용한다."
           },
           {
             "t": "p",
-            "x": "모델을 바꾸면 세션 기록 전체를 다시 과금하므로 루트 모델 하나가 대화를 맡고 Fusion은 이득이 될 때만 모델을 바꾼다. 캐시 적중률 95%는 상위 다섯 개 에이전트 중 최고 수준과 맞먹는다."
-          },
-          {
-            "t": "p",
-            "x": "Artificial Analysis Coding Agent Index v2.1에서 Copilot Fusion Max는 점수 60, 작업당 비용 $4.13 수준으로 17개 에이전트 중 선두에 섰다. Claude Opus 5.5 (max)를 쓴 Claude Code와 비교하면 작업당 비용이 67% 적고, 토큰은 절반가량만 쓰고 시간은 절반도 안 걸린다."
+            "x": "Continue on web or mobile(Experimental): 브라우저에서 진행 상황을 보거나 에이전트 질문에 답하고, QR 코드를 스캔해 GitHub Mobile에서 세션을 이어받는다. VS Code를 다시 시작하면 이제 활성 상태였던 로컬 Copilot 하네스 세션이 자동으로 이어진다."
           },
           {
             "t": "img",
-            "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-            "cap": "그림 2. Coding Agent Index vs. 작업당 비용. 출처: Artificial Analysis, 2026년 12월 4일."
+            "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+            "cap": "GitHub Mobile에서 세션을 여는 QR 코드가 담긴 Continue on Mobile 대화상자."
           },
           {
             "t": "p",
-            "x": "Terminal-Bench 4.1에서는 71.2%로 선두에 올라 Opus 5.5 또는 Fable 5.2를 쓴 Claude Code보다 5.4포인트 앞선다. 2026년 12월 31일까지 유료 Copilot 요금제는 모델 비용을 30% 할인받는다."
+            "x": "Debug session context: 실행 중인 디버그 세션이나 일시 정지된 디버거 항목을 채팅에 첨부하면 런타임 정보를 직접 복사하지 않아도 에이전트가 버그 진단을 돕는다. 첨부물에는 세션 상태, 호출 스택, 중단점, 조사식, 로드된 변수, 최근 Debug Console 출력이 특정 시점 스냅숏으로 담긴다. 디버거를 실시간으로 제어하는 권한까지 에이전트에 넘기지는 않는다. VS Code는 이제 SHA-256 Git 저장소도 지원한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Copilot Fusion leads coding\nagents at a third of the cost",
-          "body": "Copilot Fusion, now on every plan, picks the model and reasoning effort per turn, and its Max tier costs $4.13 a task.",
-          "mini_headline": "Copilot Fusion tops agents",
+          "headline": "VS Code 1.150 gives agents\nruntime context and remote use",
+          "body": "VS Code 1.150 gives agents runtime context to diagnose bugs and lets sessions be steered from a phone or browser.",
+          "mini_headline": "VS Code 1.150\nupgrades agents",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "Copilot CLI showing Copilot Fusion in the model picker alongside its 3 effort levels."
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "An hour-long coding task can take hundreds of model calls. Most are routine; a few decide whether the task succeeds. GitHub Copilot Fusion, which grew out of the Project HydraFusion research preview, is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max), and for every turn Copilot Fusion decides which models to use, how they work together, and how hard each one should think."
+                "x": "Visual Studio Code 1.150 (release date: December 9, 2026). This week, working across folders and repositories no longer requires separate sessions. Keep working from your phone or browser, and give agents the runtime context they need to help diagnose bugs."
               },
               {
                 "t": "p",
-                "x": "Instead of picking a single model, it picks a plan: Single (one model handles the turn), Cascade (an efficient model drafts, a judge scores it, a stronger model repairs) or Critique (up to three critics from a different model family review the draft)."
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "Figure 1. How Copilot Fusion works: routing scores what the turn needs, and the effort level's decision table picks the workflow, models, and reasoning effort for each role."
+                "x": "Multi-root workspaces (Experimental): work across multiple local folders and Git repositories in one Agents window session. Remote sessions (Experimental): use your own model routers and model API keys across remote agent hosts. Sandbox profiles let you reuse sandbox settings across remote agent hosts while applying different rules where needed."
               },
               {
                 "t": "p",
-                "x": "Because switching models re-bills a session's history, one root model owns the conversation and Fusion switches only when it pays. Its 95% cache hit rate ties the best among the top five agents."
-              },
-              {
-                "t": "p",
-                "x": "On the Artificial Analysis Coding Agent Index v2.1, Copilot Fusion Max ranks first of 17 agents with a score of 60, at $4.13 per task. Compared with Claude Code with Claude Opus 5.5 (max), it costs 67% less per task, uses about half the tokens and finishes in less than half the time."
+                "x": "Continue on web or mobile (Experimental): check progress or answer an agent's questions in your browser, or scan a QR code to pick up the session in GitHub Mobile. Local Copilot harness sessions that were still active now continue automatically after VS Code restarts."
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "Figure 2. Coding Agent Index vs. cost per task. Source: Artificial Analysis, December 4, 2026."
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "The Continue on Mobile dialog with a QR code that opens the session in GitHub Mobile."
               },
               {
                 "t": "p",
-                "x": "On Terminal-Bench 4.1 it ranks first at 71.2%, 5.4 points ahead of Claude Code with Opus 5.5 or Fable 5.2. Until December 31, 2026, paid Copilot plans get 30% off model costs."
+                "x": "Debug session context: attach a running debug session or paused debugger items to chat so an agent can help diagnose a bug without you copying runtime details. The attachment captures a point-in-time snapshot of the session state, call stack, breakpoints, watch expressions, loaded variables, and recent Debug Console output; it doesn't give the agent live debugger control. VS Code also now supports SHA-256 Git repositories."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Copilot Fusion\n3분의 1 비용에 선두",
-          "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 든다.",
-          "mini_headline": "Copilot Fusion, 에이전트 선두",
+          "headline": "VS Code 1.150\n에이전트에 맥락·원격 지원",
+          "body": "VS Code 1.150은 에이전트에 런타임 맥락을 넘기고 폰·웹 조종을 연다.",
+          "mini_headline": "VS Code 1.150 에이전트 강화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "모델 선택 메뉴에 Copilot Fusion과 3가지 강도 단계가 함께 보이는 Copilot CLI 화면."
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "한 시간짜리 코딩 작업에는 모델 호출이 수백 번 들어갈 수 있다. 대부분은 일상적인 호출이고 성패를 가르는 호출은 몇 번뿐이다. Project HydraFusion 연구 프리뷰에서 출발한 GitHub Copilot Fusion이 이제 모든 Copilot 요금제에 정식으로 들어왔다. 사용자가 강도 단계(Standard, High, Max)를 고르면 Copilot Fusion이 턴마다 어떤 모델을 쓸지, 모델끼리 어떻게 협업할지, 각 모델이 얼마나 깊이 생각할지를 정한다."
+                "x": "Visual Studio Code 1.150(출시일: 2026년 12월 9일). 이번 주부터는 여러 폴더와 저장소를 오가며 작업할 때 세션을 따로 열지 않아도 된다. 휴대폰이나 브라우저에서 작업을 이어 갈 수 있고, 버그 진단에 필요한 런타임 맥락을 에이전트에 넘겨줄 수도 있다."
               },
               {
                 "t": "p",
-                "x": "모델 하나를 고르는 게 아니라 계획을 고른다. Single(모델 하나가 턴을 처리한다), Cascade(효율적인 모델이 초안을 쓰고, 심사 모델이 점수를 매기고, 더 강한 모델이 고친다), Critique(다른 모델 계열의 비평 모델이 최대 세 개까지 초안을 검토한다) 가운데 하나다."
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "그림 1. Copilot Fusion의 작동 방식: 라우팅이 턴에 필요한 것을 점수로 매기고, 강도 단계별 결정표가 역할마다 워크플로·모델·추론 강도를 고른다."
+                "x": "Multi-root workspaces(Experimental): Agents window 세션 하나에서 여러 로컬 폴더와 Git 저장소를 함께 다룬다. Remote sessions(Experimental): 원격 에이전트 호스트 전반에서 자체 모델 라우터와 모델 API 키를 쓴다. Sandbox profiles로는 원격 에이전트 호스트끼리 샌드박스 설정을 재사용하고, 필요한 곳에만 다른 규칙을 적용한다."
               },
               {
                 "t": "p",
-                "x": "모델을 바꾸면 세션 기록 전체를 다시 과금하므로 루트 모델 하나가 대화를 맡고 Fusion은 이득이 될 때만 모델을 바꾼다. 캐시 적중률 95%는 상위 다섯 개 에이전트 중 최고 수준과 맞먹는다."
-              },
-              {
-                "t": "p",
-                "x": "Artificial Analysis Coding Agent Index v2.1에서 Copilot Fusion Max는 점수 60, 작업당 비용 $4.13 수준으로 17개 에이전트 중 선두에 섰다. Claude Opus 5.5 (max)를 쓴 Claude Code와 비교하면 작업당 비용이 67% 적고, 토큰은 절반가량만 쓰고 시간은 절반도 안 걸린다."
+                "x": "Continue on web or mobile(Experimental): 브라우저에서 진행 상황을 보거나 에이전트 질문에 답하고, QR 코드를 스캔해 GitHub Mobile에서 세션을 이어받는다. VS Code를 다시 시작하면 이제 활성 상태였던 로컬 Copilot 하네스 세션이 자동으로 이어진다."
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "그림 2. Coding Agent Index vs. 작업당 비용. 출처: Artificial Analysis, 2026년 12월 4일."
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "GitHub Mobile에서 세션을 여는 QR 코드가 담긴 Continue on Mobile 대화상자."
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1에서는 71.2%로 선두에 올라 Opus 5.5 또는 Fable 5.2를 쓴 Claude Code보다 5.4포인트 앞선다. 2026년 12월 31일까지 유료 Copilot 요금제는 모델 비용을 30% 할인받는다."
+                "x": "Debug session context: 실행 중인 디버그 세션이나 일시 정지된 디버거 항목을 채팅에 첨부하면 런타임 정보를 직접 복사하지 않아도 에이전트가 버그 진단을 돕는다. 첨부물에는 세션 상태, 호출 스택, 중단점, 조사식, 로드된 변수, 최근 Debug Console 출력이 특정 시점 스냅숏으로 담긴다. 디버거를 실시간으로 제어하는 권한까지 에이전트에 넘기지는 않는다. VS Code는 이제 SHA-256 Git 저장소도 지원한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Copilot Fusion\n費用三分の一で首位に立つ",
-          "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。",
-          "mini_headline": "Copilot Fusion、エージェント首位",
+          "headline": "VS Code 1.150\nエージェント文脈と遠隔操作",
+          "body": "VS Code 1.150はエージェントに実行時文脈を与え、スマホやブラウザで操作できる。",
+          "mini_headline": "VS Code 1.150 エージェント強化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "モデル選択メニューにCopilot Fusionと3段階の推論強度が並ぶCopilot CLIの画面。"
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "一時間かかるコーディング作業では、モデル呼び出しが数百回に及ぶことがある。大半は定型的で、作業の成否を分けるのはごく一部だ。Project HydraFusionの研究プレビューから生まれたGitHub Copilot Fusionが、すべてのCopilotプランで一般提供となった。利用者が強度（Standard、High、Max）を選ぶと、Copilot Fusionはターンごとに使うモデル、モデル同士の連携方法、各モデルがどこまで考えるかを決める。"
+                "x": "Visual Studio Code 1.150(リリース日:2026年12月9日)。今週から、複数のフォルダーやリポジトリにまたがる作業で別々のセッションを開く必要はなくなった。スマホやブラウザから作業を続けられ、エージェントにはバグ診断を手伝うのに必要な実行時のコンテキストを渡せる。"
               },
               {
                 "t": "p",
-                "x": "単一のモデルではなく、プランを選ぶ。Single（一つのモデルがターンを処理）、Cascade（効率的なモデルが下書きし、判定役が採点し、より強いモデルが修正）、Critique（別系統のモデルから最大三つの批評役が下書きを検証）のいずれかだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "図1. Copilot Fusionの仕組み：ルーティングがターンに必要なものを採点し、強度ごとの決定表が役割別にワークフロー、モデル、推論強度を選ぶ。"
+                "x": "Multi-root workspaces(Experimental):ひとつのAgents windowセッションで、複数のローカルフォルダーとGitリポジトリをまたいで作業できる。Remote sessions(Experimental):リモートのエージェントホスト全体で、独自のモデルルーターとモデルのAPIキーを使える。Sandbox profilesを使えば、リモートのエージェントホスト間でサンドボックス設定を再利用しつつ、必要な箇所には別のルールを適用できる。"
               },
               {
                 "t": "p",
-                "x": "モデルを切り替えるとセッション履歴が改めて課金されるため、一つのルートモデルが会話を受け持ち、Fusionは得になる場合にだけ切り替える。95%のキャッシュヒット率は、上位五つのエージェントの最高値に並ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "Artificial Analysis Coding Agent Index v2.1で、Copilot Fusion Maxはスコア60、タスク当たり$4.13 で17のエージェント中首位に立った。Claude Opus 5.5 (max)を使うClaude Codeと比べ、タスク当たりのコストは67%低く、トークン使用量は約半分、所要時間は半分未満だ。"
+                "x": "Continue on web or mobile(Experimental):ブラウザで進捗を確認したりエージェントの質問に答えたりできるほか、QRコードを読み取ってGitHub Mobileでセッションを引き継げる。まだ有効だったローカルのCopilotハーネスのセッションは、VS Codeの再起動後に自動で再開されるようになった。"
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "図2. Coding Agent Index vs. タスク当たりコスト。出典：Artificial Analysis、2026年12月4日。"
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "GitHub Mobileでセッションを開くQRコードを表示したContinue on Mobileダイアログ。"
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1では71.2%で首位となり、Opus 5.5またはFable 5.2を使うClaude Codeを5.4ポイント上回った。2026年12月31日まで、有料Copilotプランではモデル費用が30%割引となる。"
+                "x": "Debug session context:実行中のデバッグセッションや一時停止中のデバッガー項目をチャットに添付すれば、実行時の情報をコピーしなくてもエージェントがバグ診断を手伝える。添付されるのはセッションの状態、コールスタック、ブレークポイント、ウォッチ式、読み込まれた変数、直近のDebug Console出力のある時点のスナップショットで、エージェントにデバッガーをリアルタイムで操作させるものではない。VS Codeは新たにSHA-256のGitリポジトリにも対応した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Copilot Fusion\n以三分之一成本领跑编程智能体",
-          "body": "Copilot Fusion每轮自选模型与推理强度，其Max档每项任务花费$4.13。",
-          "mini_headline": "Copilot Fusion领跑智能体",
+          "headline": "VS Code 1.150\n智能体获运行时上下文与远程",
+          "body": "VS Code 1.150为智能体提供运行时上下文，并支持从手机或浏览器操控会话。",
+          "mini_headline": "VS Code 1.150 升级智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "Copilot CLI的模型选择器中显示Copilot Fusion及其3个推理强度档位。"
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "一项耗时一小时的编程任务可能需要数百次模型调用。其中大多是常规调用，只有少数几次决定任务成败。脱胎于Project HydraFusion研究预览版的GitHub Copilot Fusion，现已在所有Copilot套餐中全面上线。用户选择强度档位（Standard、High或Max），Copilot Fusion便在每一轮决定使用哪些模型、模型之间如何协作，以及每个模型应思考到什么程度。"
+                "x": "Visual Studio Code 1.150（发布日期：2026年12月9日）。本周起，跨文件夹和代码仓库工作不再需要分开的会话。你可以在手机或浏览器上继续工作，并为智能体提供协助诊断缺陷所需的运行时上下文。"
               },
               {
                 "t": "p",
-                "x": "它挑选的不是单一模型，而是方案：Single（由一个模型处理该轮）、Cascade（高效模型起草，评审模型打分，更强的模型修正）或Critique（最多三个来自不同模型家族的评审者审阅草稿）。"
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "图1. Copilot Fusion的工作方式：路由为该轮需求打分，强度档位的决策表为每个角色选择工作流、模型和推理强度。"
+                "x": "Multi-root workspaces（Experimental）：在同一个 Agents window 会话中跨多个本地文件夹和 Git 仓库工作。Remote sessions（Experimental）：在各远程智能体主机上使用自己的模型路由器和模型 API 密钥。Sandbox profiles 可让你在远程智能体主机之间复用沙箱设置，同时在需要时应用不同规则。"
               },
               {
                 "t": "p",
-                "x": "由于切换模型会让会话历史重新计费，对话由一个根模型主导，Fusion只在划算时才切换。其95%的缓存命中率与前五名智能体中的最佳水平持平。"
-              },
-              {
-                "t": "p",
-                "x": "在Artificial Analysis Coding Agent Index v2.1上，Copilot Fusion Max以60分、每项任务$4.13 的成本在17个智能体中排名第一。与使用Claude Opus 5.5 (max)的Claude Code相比，其每项任务成本低67%，token用量约为一半，完成时间不到一半。"
+                "x": "Continue on web or mobile（Experimental）：在浏览器中查看进度或回答智能体的问题，也可扫描 QR 码在 GitHub Mobile 中接续会话。仍处于活动状态的本地 Copilot harness 会话，如今会在 VS Code 重启后自动继续。"
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "图2. Coding Agent Index vs. 每项任务成本。来源：Artificial Analysis，2026年12月4日。"
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "Continue on Mobile 对话框，其中的 QR 码可在 GitHub Mobile 中打开会话。"
               },
               {
                 "t": "p",
-                "x": "在Terminal-Bench 4.1上，它以71.2%排名第一，比使用Opus 5.5或Fable 5.2的Claude Code高出5.4个百分点。2026年12月31日前，付费Copilot套餐的模型费用享受30%折扣。"
+                "x": "Debug session context：将正在运行的调试会话或已暂停的调试器项目附加到聊天中，智能体即可协助诊断缺陷，无需你手动复制运行时细节。附件会捕获会话状态、调用栈、断点、监视表达式、已加载变量和最近 Debug Console 输出的某一时刻快照，但不会让智能体实时控制调试器。VS Code 现在还支持 SHA-256 Git 仓库。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Copilot Fusion lidera agentes de\ncódigo a un tercio del costo",
-          "body": "Copilot Fusion, ya en todos los planes, elige modelo y razonamiento por turno; su nivel Max cuesta $4.13 por tarea.",
-          "mini_headline": "Copilot Fusion lidera a los agentes",
+          "headline": "VS Code 1.150 da a los agentes\ncontexto de ejecución y remoto",
+          "body": "VS Code 1.150 da a los agentes contexto de ejecución y permite guiar sesiones desde el móvil o el navegador.",
+          "mini_headline": "VS Code 1.150 mejora los agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "Copilot CLI con Copilot Fusion en el selector de modelos junto a sus 3 niveles de esfuerzo."
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "Una tarea de programación de una hora puede requerir cientos de llamadas a modelos. La mayoría son rutinarias; unas pocas deciden si la tarea sale bien. GitHub Copilot Fusion, surgido de la vista previa de investigación Project HydraFusion, ya está disponible de forma general en todos los planes de Copilot. Se elige un nivel de esfuerzo (Standard, High o Max) y, en cada turno, Copilot Fusion decide qué modelos usar, cómo colaboran y cuánto debe razonar cada uno."
+                "x": "Visual Studio Code 1.150 (fecha de lanzamiento: 9 de diciembre de 2026). Esta semana, trabajar entre carpetas y repositorios ya no exige sesiones separadas. Se puede seguir trabajando desde el teléfono o el navegador y dar a los agentes el contexto de ejecución que necesitan para ayudar a diagnosticar errores."
               },
               {
                 "t": "p",
-                "x": "En lugar de elegir un solo modelo, elige un plan: Single (un modelo se ocupa del turno), Cascade (un modelo eficiente redacta un borrador, un juez lo puntúa y un modelo más potente lo corrige) o Critique (hasta tres críticos de otra familia de modelos revisan el borrador)."
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "Figura 1. Cómo funciona Copilot Fusion: el enrutamiento evalúa lo que necesita el turno y la tabla de decisión del nivel de esfuerzo elige el flujo de trabajo, los modelos y el esfuerzo de razonamiento de cada rol."
+                "x": "Multi-root workspaces (Experimental): permite trabajar con varias carpetas locales y repositorios Git en una sola sesión de Agents window. Remote sessions (Experimental): permite usar sus propios enrutadores de modelos y claves de API de modelos en hosts remotos de agentes. Sandbox profiles permite reutilizar la configuración del sandbox entre hosts remotos de agentes y aplicar reglas distintas donde haga falta."
               },
               {
                 "t": "p",
-                "x": "Como cambiar de modelo vuelve a facturar el historial de la sesión, un modelo raíz se encarga de la conversación y Fusion solo cambia cuando compensa. Su tasa de aciertos de caché del 95% iguala la mejor entre los cinco principales agentes."
-              },
-              {
-                "t": "p",
-                "x": "En el Artificial Analysis Coding Agent Index v2.1, Copilot Fusion Max ocupa el primer puesto entre 17 agentes con una puntuación de 60, a $4.13 por tarea. Frente a Claude Code con Claude Opus 5.5 (max), cuesta un 67% menos por tarea, usa cerca de la mitad de tokens y termina en menos de la mitad del tiempo."
+                "x": "Continue on web or mobile (Experimental): permite comprobar el progreso o responder las preguntas de un agente en el navegador, o escanear un código QR para retomar la sesión en GitHub Mobile. Las sesiones locales del harness de Copilot que seguían activas ahora continúan automáticamente tras reiniciar VS Code."
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "Figura 2. Coding Agent Index vs. costo por tarea. Fuente: Artificial Analysis, 4 de diciembre de 2026."
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "El cuadro de diálogo Continue on Mobile con un código QR que abre la sesión en GitHub Mobile."
               },
               {
                 "t": "p",
-                "x": "En Terminal-Bench 4.1 ocupa el primer puesto con un 71.2%, 5.4 puntos por delante de Claude Code con Opus 5.5 o Fable 5.2. Hasta el 31 de diciembre de 2026, los planes de pago de Copilot tienen un 30% de descuento en el costo de los modelos."
+                "x": "Debug session context: permite adjuntar al chat una sesión de depuración en curso o elementos del depurador en pausa para que un agente ayude a diagnosticar un error sin que el usuario tenga que copiar los detalles de ejecución. El adjunto captura una instantánea puntual del estado de la sesión, la pila de llamadas, los puntos de interrupción, las expresiones de inspección, las variables cargadas y la salida reciente de Debug Console; no da al agente control en vivo del depurador. VS Code ahora también admite repositorios Git SHA-256."
               }
             ]
           }
@@ -283,181 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Copilot Fusion\n삼분의 일 값에 코딩 선두",
-          "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 이다.",
-          "mini_headline": "Copilot Fusion, 에이전트 선두",
+          "headline": "VS Code 1.150\n에이전트에 맥락·원격 지원",
+          "body": "VS Code 1.150은 에이전트에 런타임 맥락을 주고 폰·웹 조종을 연다.",
+          "mini_headline": "VS Code 1.150 에이전트 강화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "모델 선택 메뉴에 Copilot Fusion과 3가지 강도 단계가 함께 보이는 Copilot CLI 화면."
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "한 시간짜리 코딩 작업에는 모델 호출이 수백 번 들어갈 수 있다. 대부분은 일상적인 호출이고, 작업의 성패를 가르는 호출은 몇 번뿐이다. Project HydraFusion 연구 프리뷰에서 출발한 GitHub Copilot Fusion이 이제 모든 Copilot 요금제에 정식 제공된다. 사용자가 강도 단계(Standard, High, Max)를 고르면 Copilot Fusion이 턴마다 어떤 모델을 쓸지, 모델끼리 어떻게 협업할지, 각 모델이 얼마나 깊이 생각할지를 정한다."
+                "x": "Visual Studio Code 1.150(출시일: 2026년 12월 9일). 이번 주부터는 여러 폴더와 저장소를 오가며 작업할 때 세션을 따로 열 필요가 없다. 휴대폰이나 브라우저에서 작업을 이어 가고, 에이전트가 버그 진단을 도울 수 있도록 필요한 런타임 맥락을 넘겨줄 수 있다."
               },
               {
                 "t": "p",
-                "x": "단일 모델을 고르는 대신 계획을 고른다. Single(모델 하나가 턴을 처리한다), Cascade(효율적인 모델이 초안을 쓰고, 심사 모델이 점수를 매기고, 더 강한 모델이 고친다), Critique(다른 모델 계열의 비평 모델이 최대 세 개까지 초안을 검토한다) 가운데 하나다."
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "그림 1. Copilot Fusion의 작동 방식: 라우팅이 턴에 필요한 것을 점수로 매기고, 강도 단계별 결정표가 역할마다 워크플로·모델·추론 강도를 고른다."
+                "x": "Multi-root workspaces(Experimental): 하나의 Agents window 세션에서 여러 로컬 폴더와 Git 저장소를 함께 다룬다. Remote sessions(Experimental): 원격 에이전트 호스트 전반에서 자체 모델 라우터와 모델 API 키를 쓸 수 있다. Sandbox profiles를 쓰면 원격 에이전트 호스트 사이에서 샌드박스 설정을 재사용하면서 필요한 곳에는 다른 규칙을 적용할 수 있다."
               },
               {
                 "t": "p",
-                "x": "모델을 바꾸면 세션 기록 전체가 다시 과금되기 때문에, 루트 모델 하나가 대화를 맡고 Fusion은 이득이 될 때만 모델을 바꾼다. 95%의 캐시 적중률은 상위 다섯 개 에이전트 가운데 최고 수준과 같다."
-              },
-              {
-                "t": "p",
-                "x": "Artificial Analysis Coding Agent Index v2.1에서 Copilot Fusion Max는 점수 60, 작업당 $4.13 으로 17개 에이전트 중 선두에 섰다. Claude Opus 5.5 (max)를 쓴 Claude Code와 비교하면 작업당 비용이 67% 적고, 토큰은 절반가량만 쓰며, 걸리는 시간은 절반도 안 된다."
+                "x": "Continue on web or mobile(Experimental): 브라우저에서 진행 상황을 확인하거나 에이전트의 질문에 답할 수 있고, QR 코드를 스캔해 GitHub Mobile에서 세션을 이어받을 수도 있다. 아직 활성 상태였던 로컬 Copilot 하네스 세션은 이제 VS Code를 다시 시작한 뒤 자동으로 이어진다."
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "그림 2. Coding Agent Index vs. 작업당 비용. 출처: Artificial Analysis, 2026년 12월 4일."
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "GitHub Mobile에서 세션을 여는 QR 코드가 담긴 Continue on Mobile 대화상자."
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1에서는 71.2%로 선두이며, Opus 5.5 또는 Fable 5.2를 쓴 Claude Code보다 5.4포인트 앞선다. 2026년 12월 31일까지 유료 Copilot 요금제는 모델 비용을 30% 할인받는다."
+                "x": "Debug session context: 실행 중인 디버그 세션이나 일시 정지된 디버거 항목을 채팅에 첨부하면, 런타임 정보를 직접 복사하지 않아도 에이전트가 버그 진단을 도울 수 있다. 첨부물은 세션 상태, 호출 스택, 중단점, 조사식, 로드된 변수, 최근 Debug Console 출력을 특정 시점의 스냅숏으로 담으며, 에이전트에 디버거를 실시간으로 제어할 권한을 주지는 않는다. VS Code는 이제 SHA-256 Git 저장소도 지원한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Copilot Fusion\n費用三分の一で首位に立つ",
-          "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。",
-          "mini_headline": "Copilot Fusion、エージェント首位",
+          "headline": "VS Code 1.150\nエージェント文脈と遠隔操作",
+          "body": "VS Code 1.150はエージェントに実行時文脈を与え、スマホやブラウザで操作できる。",
+          "mini_headline": "VS Code 1.150 エージェント強化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "モデル選択メニューにCopilot Fusionと3段階の推論強度が並ぶCopilot CLIの画面。"
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "一時間かかるコーディング作業では、モデル呼び出しが数百回に及ぶことがある。大半は定型的で、作業の成否を分けるのはごく一部だ。Project HydraFusionの研究プレビューから生まれたGitHub Copilot Fusionが、すべてのCopilotプランで一般提供となった。利用者が強度（Standard、High、Max）を選ぶと、Copilot Fusionはターンごとに使うモデル、モデル同士の連携方法、各モデルがどこまで考えるかを決める。"
+                "x": "Visual Studio Code 1.150(リリース日:2026年12月9日)。今週から、複数のフォルダーやリポジトリにまたがる作業で別々のセッションを開く必要はなくなった。スマホやブラウザから作業を続けられ、エージェントにはバグ診断を手伝うのに必要な実行時のコンテキストを渡せる。"
               },
               {
                 "t": "p",
-                "x": "単一のモデルではなく、プランを選ぶ。Single（一つのモデルがターンを処理）、Cascade（効率的なモデルが下書きし、判定役が採点し、より強いモデルが修正）、Critique（別系統のモデルから最大三つの批評役が下書きを検証）のいずれかだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "図1. Copilot Fusionの仕組み：ルーティングがターンに必要なものを採点し、強度ごとの決定表が役割別にワークフロー、モデル、推論強度を選ぶ。"
+                "x": "Multi-root workspaces(Experimental):ひとつのAgents windowセッションで、複数のローカルフォルダーとGitリポジトリをまたいで作業できる。Remote sessions(Experimental):リモートのエージェントホスト全体で、独自のモデルルーターとモデルのAPIキーを使える。Sandbox profilesを使えば、リモートのエージェントホスト間でサンドボックス設定を再利用しつつ、必要な箇所には別のルールを適用できる。"
               },
               {
                 "t": "p",
-                "x": "モデルを切り替えるとセッション履歴が改めて課金されるため、一つのルートモデルが会話を受け持ち、Fusionは得になる場合にだけ切り替える。95%のキャッシュヒット率は、上位五つのエージェントの最高値に並ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "Artificial Analysis Coding Agent Index v2.1で、Copilot Fusion Maxはスコア60、タスク当たり$4.13 で17のエージェント中首位に立った。Claude Opus 5.5 (max)を使うClaude Codeと比べ、タスク当たりのコストは67%低く、トークン使用量は約半分、所要時間は半分未満だ。"
+                "x": "Continue on web or mobile(Experimental):ブラウザで進捗を確認したりエージェントの質問に答えたりできるほか、QRコードを読み取ってGitHub Mobileでセッションを引き継げる。まだ有効だったローカルのCopilotハーネスのセッションは、VS Codeの再起動後に自動で再開されるようになった。"
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "図2. Coding Agent Index vs. タスク当たりコスト。出典：Artificial Analysis、2026年12月4日。"
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "GitHub Mobileでセッションを開くQRコードを表示したContinue on Mobileダイアログ。"
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1では71.2%で首位となり、Opus 5.5またはFable 5.2を使うClaude Codeを5.4ポイント上回った。2026年12月31日まで、有料Copilotプランではモデル費用が30%割引となる。"
+                "x": "Debug session context:実行中のデバッグセッションや一時停止中のデバッガー項目をチャットに添付すれば、実行時の情報をコピーしなくてもエージェントがバグ診断を手伝える。添付されるのはセッションの状態、コールスタック、ブレークポイント、ウォッチ式、読み込まれた変数、直近のDebug Console出力のある時点のスナップショットで、エージェントにデバッガーをリアルタイムで操作させるものではない。VS Codeは新たにSHA-256のGitリポジトリにも対応した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Copilot Fusion\n以三分之一成本领跑编程智能体",
-          "body": "Copilot Fusion每轮自选模型与推理强度，其Max档每项任务花费$4.13。",
-          "mini_headline": "Copilot Fusion领跑智能体",
+          "headline": "VS Code 1.150\n智能体获运行时上下文与远程",
+          "body": "VS Code 1.150为智能体提供运行时上下文，并支持从手机或浏览器操控会话。",
+          "mini_headline": "VS Code 1.150 升级智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "Copilot CLI的模型选择器中显示Copilot Fusion及其3个推理强度档位。"
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "一项耗时一小时的编程任务可能需要数百次模型调用。其中大多是常规调用，只有少数几次决定任务成败。脱胎于Project HydraFusion研究预览版的GitHub Copilot Fusion，现已在所有Copilot套餐中全面上线。用户选择强度档位（Standard、High或Max），Copilot Fusion便在每一轮决定使用哪些模型、模型之间如何协作，以及每个模型应思考到什么程度。"
+                "x": "Visual Studio Code 1.150（发布日期：2026年12月9日）。本周起，跨文件夹和代码仓库工作不再需要分开的会话。你可以在手机或浏览器上继续工作，并为智能体提供协助诊断缺陷所需的运行时上下文。"
               },
               {
                 "t": "p",
-                "x": "它挑选的不是单一模型，而是方案：Single（由一个模型处理该轮）、Cascade（高效模型起草，评审模型打分，更强的模型修正）或Critique（最多三个来自不同模型家族的评审者审阅草稿）。"
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "图1. Copilot Fusion的工作方式：路由为该轮需求打分，强度档位的决策表为每个角色选择工作流、模型和推理强度。"
+                "x": "Multi-root workspaces（Experimental）：在同一个 Agents window 会话中跨多个本地文件夹和 Git 仓库工作。Remote sessions（Experimental）：在各远程智能体主机上使用自己的模型路由器和模型 API 密钥。Sandbox profiles 可让你在远程智能体主机之间复用沙箱设置，同时在需要时应用不同规则。"
               },
               {
                 "t": "p",
-                "x": "由于切换模型会让会话历史重新计费，对话由一个根模型主导，Fusion只在划算时才切换。其95%的缓存命中率与前五名智能体中的最佳水平持平。"
-              },
-              {
-                "t": "p",
-                "x": "在Artificial Analysis Coding Agent Index v2.1上，Copilot Fusion Max以60分、每项任务$4.13 的成本在17个智能体中排名第一。与使用Claude Opus 5.5 (max)的Claude Code相比，其每项任务成本低67%，token用量约为一半，完成时间不到一半。"
+                "x": "Continue on web or mobile（Experimental）：在浏览器中查看进度或回答智能体的问题，也可扫描 QR 码在 GitHub Mobile 中接续会话。仍处于活动状态的本地 Copilot harness 会话，如今会在 VS Code 重启后自动继续。"
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "图2. Coding Agent Index vs. 每项任务成本。来源：Artificial Analysis，2026年12月4日。"
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "Continue on Mobile 对话框，其中的 QR 码可在 GitHub Mobile 中打开会话。"
               },
               {
                 "t": "p",
-                "x": "在Terminal-Bench 4.1上，它以71.2%排名第一，比使用Opus 5.5或Fable 5.2的Claude Code高出5.4个百分点。2026年12月31日前，付费Copilot套餐的模型费用享受30%折扣。"
+                "x": "Debug session context：将正在运行的调试会话或已暂停的调试器项目附加到聊天中，智能体即可协助诊断缺陷，无需你手动复制运行时细节。附件会捕获会话状态、调用栈、断点、监视表达式、已加载变量和最近 Debug Console 输出的某一时刻快照，但不会让智能体实时控制调试器。VS Code 现在还支持 SHA-256 Git 仓库。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Copilot Fusion lidera agentes de\ncódigo a un tercio del costo",
-          "body": "Copilot Fusion, ya en todos los planes, elige modelo y razonamiento por turno; su nivel Max cuesta $4.13 por tarea.",
-          "mini_headline": "Copilot Fusion lidera a los agentes",
+          "headline": "VS Code 1.150 da a los agentes\ncontexto de ejecución y remoto",
+          "body": "VS Code 1.150 da a los agentes contexto de ejecución y permite guiar sesiones desde el móvil o el navegador.",
+          "mini_headline": "VS Code 1.150 mejora los agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-                "cap": "Copilot CLI con Copilot Fusion en el selector de modelos junto a sus 3 niveles de esfuerzo."
+                "t": "video",
+                "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
               },
               {
                 "t": "p",
-                "x": "Una tarea de programación de una hora puede requerir cientos de llamadas a modelos. La mayoría son rutinarias; unas pocas deciden si la tarea sale bien. GitHub Copilot Fusion, surgido de la vista previa de investigación Project HydraFusion, ya está disponible de forma general en todos los planes de Copilot. Se elige un nivel de esfuerzo (Standard, High o Max) y, en cada turno, Copilot Fusion decide qué modelos usar, cómo colaboran y cuánto debe razonar cada uno."
+                "x": "Visual Studio Code 1.150 (fecha de lanzamiento: 9 de diciembre de 2026). Esta semana, trabajar entre carpetas y repositorios ya no exige sesiones separadas. Se puede seguir trabajando desde el teléfono o el navegador y dar a los agentes el contexto de ejecución que necesitan para ayudar a diagnosticar errores."
               },
               {
                 "t": "p",
-                "x": "En lugar de elegir un solo modelo, elige un plan: Single (un modelo se ocupa del turno), Cascade (un modelo eficiente redacta un borrador, un juez lo puntúa y un modelo más potente lo corrige) o Critique (hasta tres críticos de otra familia de modelos revisan el borrador)."
-              },
-              {
-                "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-                "cap": "Figura 1. Cómo funciona Copilot Fusion: el enrutamiento evalúa lo que necesita el turno y la tabla de decisión del nivel de esfuerzo elige el flujo de trabajo, los modelos y el esfuerzo de razonamiento de cada rol."
+                "x": "Multi-root workspaces (Experimental): permite trabajar con varias carpetas locales y repositorios Git en una sola sesión de Agents window. Remote sessions (Experimental): permite usar sus propios enrutadores de modelos y claves de API de modelos en hosts remotos de agentes. Sandbox profiles permite reutilizar la configuración del sandbox entre hosts remotos de agentes y aplicar reglas distintas donde haga falta."
               },
               {
                 "t": "p",
-                "x": "Como cambiar de modelo vuelve a facturar el historial de la sesión, un modelo raíz se encarga de la conversación y Fusion solo cambia cuando compensa. Su tasa de aciertos de caché del 95% iguala la mejor entre los cinco principales agentes."
-              },
-              {
-                "t": "p",
-                "x": "En el Artificial Analysis Coding Agent Index v2.1, Copilot Fusion Max ocupa el primer puesto entre 17 agentes con una puntuación de 60, a $4.13 por tarea. Frente a Claude Code con Claude Opus 5.5 (max), cuesta un 67% menos por tarea, usa cerca de la mitad de tokens y termina en menos de la mitad del tiempo."
+                "x": "Continue on web or mobile (Experimental): permite comprobar el progreso o responder las preguntas de un agente en el navegador, o escanear un código QR para retomar la sesión en GitHub Mobile. Las sesiones locales del harness de Copilot que seguían activas ahora continúan automáticamente tras reiniciar VS Code."
               },
               {
                 "t": "img",
-                "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-                "cap": "Figura 2. Coding Agent Index vs. costo por tarea. Fuente: Artificial Analysis, 4 de diciembre de 2026."
+                "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+                "cap": "El cuadro de diálogo Continue on Mobile con un código QR que abre la sesión en GitHub Mobile."
               },
               {
                 "t": "p",
-                "x": "En Terminal-Bench 4.1 ocupa el primer puesto con un 71.2%, 5.4 puntos por delante de Claude Code con Opus 5.5 o Fable 5.2. Hasta el 31 de diciembre de 2026, los planes de pago de Copilot tienen un 30% de descuento en el costo de los modelos."
+                "x": "Debug session context: permite adjuntar al chat una sesión de depuración en curso o elementos del depurador en pausa para que un agente ayude a diagnosticar un error sin que el usuario tenga que copiar los detalles de ejecución. El adjunto captura una instantánea puntual del estado de la sesión, la pila de llamadas, los puntos de interrupción, las expresiones de inspección, las variables cargadas y la salida reciente de Debug Console; no da al agente control en vivo del depurador. VS Code ahora también admite repositorios Git SHA-256."
               }
             ]
           }
@@ -465,15 +365,15 @@
       }
     },
     {
-      "id": "develop-gemini-coding-api-price",
+      "id": "jetbrains-kite-slack-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Gemini\n코딩 API 가격 두 배로",
-      "body": "할인 끝난 Carbon·Argon API 값이 배로 뛰고 Flash는 1월 차례다.",
-      "mini_headline": "Gemini 코딩 APIs 가격 두 배",
+      "headline": "JetBrains Kite\nSlack에 코딩 에이전트",
+      "body": "Slack에서 태그하면 Kite가 코드 점검·풀 리퀘스트·리뷰 대응을 맡는다.",
+      "mini_headline": "JetBrains Kite, Slack 합류",
       "tool": "Develop",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "source": "JetBrains Blog",
+      "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -481,501 +381,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-            "cap": "Google, Gemini 코딩 모델 API 가격 두 배 인상"
+            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
           },
           {
             "t": "p",
-            "x": "Google이 출시 할인 종료에 맞춰 Gemini 4 Carbon과 Argon의 API 가격을 두 배로 올리자 AI-assisted 코딩 비용을 둘러싼 개발자들의 걱정이 커졌다. 두 모델의 Standard-tier 요금은 이제 입력 토큰 백만 개당 $2 에서 $4 로, 출력 토큰 백만 개당 $10 에서 $20 으로 올랐다. 캐시 입력 비용도 백만 토큰당 $0.10 에서 $0.20 으로 두 배가 됐다."
+            "x": "소프트웨어 팀용 Slack AI 에이전트 Kite의 Early Access Program이 오늘 열린다. Kite는 팀의 코드와 채널, 티켓을 보며 팀의 개발 방식을 익히고 그 맥락을 모든 작업에 적용한다."
           },
           {
             "t": "p",
-            "x": "Gemini 3.8 Flash 사용자도 2027년 1월 1일 같은 폭으로 오른다. 입력은 백만 토큰당 $0.75 에서 $1.50 으로, 출력은 $3.75 에서 $7.50 으로 오른다. 12월 15일부터는 Argon API 요청이 Carbon으로 자동 전환되고 요금도 Carbon 기준이 된다."
+            "x": "Kite는 먼저 나서서 일한다. 태그를 기다리지 않고 사용자가 설정한 이벤트와 모니터링에 따라 움직인다. 다음 단계는 스스로 처리하고 아침 다이제스트 같은 반복 업무도 맡는다. Kite가 무엇에 접근하고 무엇을 할지는 사용자가 정한다."
           },
-          {
-            "t": "p",
-            "x": "소프트웨어 가격 비교를 펴내는 Alan Lui는 올해 AI 가격 변동은 대부분 인하였다며 이렇게 말했다. “같은 모델 가격이 두 배가 됐다는 건 다른 신호다. AI를 돌리는 데 드는 비용이 이제 불리하게 움직일 수 있는 예산 항목이 됐다.”"
-          },
-          {
-            "t": "p",
-            "x": "Google 대변인은 이번 변경이 “출시 때 발표한 한시적 50% 도입 할인이 예정대로 끝난 것을 반영한다”며, 컨텍스트 캐싱 할인은 그대로 유지된다고 밝혔다. Gartner는 6월에 일부 지역에서 코딩 에이전트의 하루 비용이 엔지니어 급여를 넘을 수 있다고 경고했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Google doubles API prices\nfor Gemini coding models",
-          "body": "Carbon and Argon launch discounts have expired, doubling API prices, and Flash follows in January.",
-          "mini_headline": "Gemini coding APIs double",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google doubles API prices for Gemini coding models"
-              },
-              {
-                "t": "p",
-                "x": "Google has doubled API prices for Gemini 4 Carbon and Argon as introductory discounts expire, adding to developers' concerns about the cost of AI-assisted coding. Standard-tier rates for both models are now $4 per million input tokens, up from $2, and $20 per million output tokens, up from $10. Cached input costs have doubled from $0.10 to $0.20 per million tokens."
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flash users face the same doubling on January 1, 2027: input rises from $0.75 to $1.50 per million tokens, output from $3.75 to $7.50. From December 15, Google will automatically redirect Argon API requests to Carbon at Carbon's rates."
-              },
-              {
-                "t": "p",
-                "x": "Alan Lui, who publishes software pricing comparisons, said most AI price changes logged this year were cuts: \"A doubling on the same model is a different signal: what you pay to run AI is now a budget line that can move against you.\""
-              },
-              {
-                "t": "p",
-                "x": "A Google spokesperson said the updates \"reflect the scheduled end of temporary 50 percent introductory discounts announced at launch,\" and that context caching discounts remain in place. In June, Gartner warned that, in some regions, daily coding-agent costs could exceed an engineer's pay."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Google Gemini\n코딩 API 가격 두 배로",
-          "body": "할인 끝난 Carbon·Argon API 값이 배로 뛰고 Flash는 1월 차례다.",
-          "mini_headline": "Gemini 코딩 APIs 가격 두 배",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google, Gemini 코딩 모델 API 가격 두 배 인상"
-              },
-              {
-                "t": "p",
-                "x": "Google이 출시 할인 종료에 맞춰 Gemini 4 Carbon과 Argon의 API 가격을 두 배로 올리자 AI-assisted 코딩 비용을 둘러싼 개발자들의 걱정이 커졌다. 두 모델의 Standard-tier 요금은 이제 입력 토큰 백만 개당 $2 에서 $4 로, 출력 토큰 백만 개당 $10 에서 $20 으로 올랐다. 캐시 입력 비용도 백만 토큰당 $0.10 에서 $0.20 으로 두 배가 됐다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flash 사용자도 2027년 1월 1일 같은 폭으로 오른다. 입력은 백만 토큰당 $0.75 에서 $1.50 으로, 출력은 $3.75 에서 $7.50 으로 오른다. 12월 15일부터는 Argon API 요청이 Carbon으로 자동 전환되고 요금도 Carbon 기준이 된다."
-              },
-              {
-                "t": "p",
-                "x": "소프트웨어 가격 비교를 펴내는 Alan Lui는 올해 AI 가격 변동은 대부분 인하였다며 이렇게 말했다. “같은 모델 가격이 두 배가 됐다는 건 다른 신호다. AI를 돌리는 데 드는 비용이 이제 불리하게 움직일 수 있는 예산 항목이 됐다.”"
-              },
-              {
-                "t": "p",
-                "x": "Google 대변인은 이번 변경이 “출시 때 발표한 한시적 50% 도입 할인이 예정대로 끝난 것을 반영한다”며, 컨텍스트 캐싱 할인은 그대로 유지된다고 밝혔다. Gartner는 6월에 일부 지역에서 코딩 에이전트의 하루 비용이 엔지니어 급여를 넘을 수 있다고 경고했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Google Gemini\nコーディングAPI料金が倍に",
-          "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。",
-          "mini_headline": "Gemini コーディングAPIs料金が倍に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "GoogleがGeminiコーディングモデルのAPI料金を倍に引き上げ"
-              },
-              {
-                "t": "p",
-                "x": "Googleは導入割引の終了に伴い、Gemini 4 CarbonとArgonのAPI料金を倍に引き上げ、AI-assistedコーディングのコストをめぐる開発者の懸念に拍車をかけた。両モデルのStandard-tier料金は現在、入力トークン百万当たり$2 から$4 へ、出力トークン百万当たり$10 から$20 へと上がった。キャッシュ入力のコストも百万トークン当たり$0.10 から$0.20 に倍増した。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flashの利用者も2027年1月1日に同じく倍額となる。入力は百万トークン当たり$0.75 から$1.50 に、出力は$3.75 から$7.50 に上がる。12月15日からGoogleはArgon APIへのリクエストを自動的にCarbonへ振り向け、Carbonの料金を適用する。"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェアの価格比較を公開しているAlan Luiは、今年記録されたAIの価格変更の大半は値下げだったと指摘し、こう述べた。「同じモデルでの倍額は別のシグナルだ。AIを動かすための支払いは、今や不利に動きうる予算項目になった」"
-              },
-              {
-                "t": "p",
-                "x": "Googleの広報担当者は、今回の改定は「発売時に告知した一時的な50%の導入割引が予定どおり終了したことを反映したもの」だとし、コンテキストキャッシュの割引は維持されると述べた。Gartnerは6月、一部地域ではコーディングエージェントの一日当たりのコストがエンジニアの給与を上回りうると警告していた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Gemini\n编程模型API价格翻倍",
-          "body": "Carbon与Argon首发折扣到期，API价格翻倍，Flash将于1月跟进。",
-          "mini_headline": "Gemini编程APIs价格翻倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google将Gemini编程模型的API价格翻倍"
-              },
-              {
-                "t": "p",
-                "x": "随着首发折扣到期，Google将Gemini 4 Carbon和Argon的API价格翻倍，加剧了开发者对AI-assisted编程成本的担忧。两款模型的Standard-tier费率现为每百万输入token $4（此前为$2），每百万输出token $20（此前为$10）。缓存输入费用也从每百万token $0.10 翻倍至$0.20 。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flash用户将在2027年1月1日迎来同样的翻倍：输入价格从每百万token $0.75 涨至$1.50 ，输出价格从$3.75 涨至$7.50 。自12月15日起，Google将自动把Argon API请求转至Carbon，并按Carbon的费率计费。"
-              },
-              {
-                "t": "p",
-                "x": "发布软件价格对比的Alan Lui表示，今年记录到的AI价格变动大多是降价：“同一模型价格翻倍是另一种信号：运行AI的花费如今成了可能对你不利的预算项。”"
-              },
-              {
-                "t": "p",
-                "x": "Google发言人表示，此次调整“反映了发布时宣布的临时50%首发折扣按计划结束”，上下文缓存折扣仍然保留。Gartner曾在6月警告，在部分地区，编程智能体的每日成本可能超过工程师的薪资。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Google duplica precios de la API\nde sus modelos Gemini de código",
-          "body": "Expiraron los descuentos de lanzamiento de Carbon y Argon, la API duplica su precio y Flash seguirá en enero.",
-          "mini_headline": "Las APIs de código de Gemini se duplican",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google duplica los precios de la API de sus modelos Gemini de código"
-              },
-              {
-                "t": "p",
-                "x": "Google ha duplicado los precios de la API de Gemini 4 Carbon y Argon al expirar los descuentos de lanzamiento, lo que aumenta la preocupación de los desarrolladores por el costo de la programación AI-assisted. Las tarifas Standard-tier de ambos modelos son ahora de $4 por millón de tokens de entrada, frente a $2, y de $20 por millón de tokens de salida, frente a $10. El costo de la entrada en caché se ha duplicado de $0.10 a $0.20 por millón de tokens."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios de Gemini 3.8 Flash afrontarán la misma duplicación el 1 de enero de 2027: la entrada sube de $0.75 a $1.50 por millón de tokens y la salida, de $3.75 a $7.50. A partir del 15 de diciembre, Google redirigirá automáticamente las solicitudes a la Argon API hacia Carbon, con las tarifas de Carbon."
-              },
-              {
-                "t": "p",
-                "x": "Alan Lui, que publica comparativas de precios de software, dijo que la mayoría de los cambios de precios de AI registrados este año fueron rebajas: “Una duplicación en el mismo modelo es una señal distinta: lo que pagas por ejecutar AI es ahora una partida presupuestaria que puede moverse en tu contra.”"
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de Google dijo que los cambios “reflejan el fin previsto de los descuentos introductorios temporales del 50% anunciados en el lanzamiento”, y que los descuentos por caché de contexto se mantienen. En junio, Gartner advirtió que, en algunas regiones, el costo diario de los agentes de programación podría superar el salario de un ingeniero."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Google Gemini\n코딩 API 가격 두 배로",
-          "body": "Carbon·Argon API가 할인 종료로 배로 뛰었고 Flash는 1월 차례다.",
-          "mini_headline": "Gemini 코딩 APIs 가격 두 배",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google, Gemini 코딩 모델 API 가격 두 배 인상"
-              },
-              {
-                "t": "p",
-                "x": "Google이 출시 할인 종료에 맞춰 Gemini 4 Carbon과 Argon의 API 가격을 두 배로 올리면서, AI-assisted 코딩 비용을 둘러싼 개발자들의 우려가 커졌다. 두 모델의 Standard-tier 요금은 이제 입력 토큰 백만 개당 $2 에서 $4 로, 출력 토큰 백만 개당 $10 에서 $20 으로 올랐다. 캐시된 입력 비용도 백만 토큰당 $0.10 에서 $0.20 으로 두 배가 됐다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flash 사용자도 2027년 1월 1일 같은 인상을 맞는다. 입력은 백만 토큰당 $0.75 에서 $1.50 으로, 출력은 $3.75 에서 $7.50 으로 오른다. 12월 15일부터 Google은 Argon API 요청을 Carbon으로 자동 전환하고 Carbon 요금을 적용한다."
-              },
-              {
-                "t": "p",
-                "x": "소프트웨어 가격 비교를 펴내는 Alan Lui는 올해 기록된 AI 가격 변동 대부분이 인하였다며 이렇게 말했다. “같은 모델 가격이 두 배가 됐다는 건 다른 신호다. AI를 돌리는 데 드는 비용이 이제 불리하게 움직일 수 있는 예산 항목이 됐다.”"
-              },
-              {
-                "t": "p",
-                "x": "Google 대변인은 이번 변경이 “출시 때 발표한 한시적 50% 도입 할인이 예정대로 끝난 것을 반영한다”며, 컨텍스트 캐싱 할인은 그대로 유지된다고 밝혔다. Gartner는 6월, 일부 지역에서는 코딩 에이전트의 하루 비용이 엔지니어 급여를 넘을 수 있다고 경고했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Google Gemini\nコーディングAPI料金が倍に",
-          "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。",
-          "mini_headline": "Gemini コーディングAPIs料金が倍に",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "GoogleがGeminiコーディングモデルのAPI料金を倍に引き上げ"
-              },
-              {
-                "t": "p",
-                "x": "Googleは導入割引の終了に伴い、Gemini 4 CarbonとArgonのAPI料金を倍に引き上げ、AI-assistedコーディングのコストをめぐる開発者の懸念に拍車をかけた。両モデルのStandard-tier料金は現在、入力トークン百万当たり$2 から$4 へ、出力トークン百万当たり$10 から$20 へと上がった。キャッシュ入力のコストも百万トークン当たり$0.10 から$0.20 に倍増した。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flashの利用者も2027年1月1日に同じく倍額となる。入力は百万トークン当たり$0.75 から$1.50 に、出力は$3.75 から$7.50 に上がる。12月15日からGoogleはArgon APIへのリクエストを自動的にCarbonへ振り向け、Carbonの料金を適用する。"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェアの価格比較を公開しているAlan Luiは、今年記録されたAIの価格変更の大半は値下げだったと指摘し、こう述べた。「同じモデルでの倍額は別のシグナルだ。AIを動かすための支払いは、今や不利に動きうる予算項目になった」"
-              },
-              {
-                "t": "p",
-                "x": "Googleの広報担当者は、今回の改定は「発売時に告知した一時的な50%の導入割引が予定どおり終了したことを反映したもの」だとし、コンテキストキャッシュの割引は維持されると述べた。Gartnerは6月、一部地域ではコーディングエージェントの一日当たりのコストがエンジニアの給与を上回りうると警告していた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Gemini\n编程模型API价格翻倍",
-          "body": "Carbon与Argon首发折扣到期，API价格翻倍，Flash将于1月跟进。",
-          "mini_headline": "Gemini编程APIs价格翻倍",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google将Gemini编程模型的API价格翻倍"
-              },
-              {
-                "t": "p",
-                "x": "随着首发折扣到期，Google将Gemini 4 Carbon和Argon的API价格翻倍，加剧了开发者对AI-assisted编程成本的担忧。两款模型的Standard-tier费率现为每百万输入token $4（此前为$2），每百万输出token $20（此前为$10）。缓存输入费用也从每百万token $0.10 翻倍至$0.20 。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini 3.8 Flash用户将在2027年1月1日迎来同样的翻倍：输入价格从每百万token $0.75 涨至$1.50 ，输出价格从$3.75 涨至$7.50 。自12月15日起，Google将自动把Argon API请求转至Carbon，并按Carbon的费率计费。"
-              },
-              {
-                "t": "p",
-                "x": "发布软件价格对比的Alan Lui表示，今年记录到的AI价格变动大多是降价：“同一模型价格翻倍是另一种信号：运行AI的花费如今成了可能对你不利的预算项。”"
-              },
-              {
-                "t": "p",
-                "x": "Google发言人表示，此次调整“反映了发布时宣布的临时50%首发折扣按计划结束”，上下文缓存折扣仍然保留。Gartner曾在6月警告，在部分地区，编程智能体的每日成本可能超过工程师的薪资。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Google duplica precios de la API\nde sus modelos Gemini de código",
-          "body": "Expiraron los descuentos de lanzamiento de Carbon y Argon, la API duplica su precio y Flash seguirá en enero.",
-          "mini_headline": "Las APIs de código de Gemini se duplican",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-                "cap": "Google duplica los precios de la API de sus modelos Gemini de código"
-              },
-              {
-                "t": "p",
-                "x": "Google ha duplicado los precios de la API de Gemini 4 Carbon y Argon al expirar los descuentos de lanzamiento, lo que aumenta la preocupación de los desarrolladores por el costo de la programación AI-assisted. Las tarifas Standard-tier de ambos modelos son ahora de $4 por millón de tokens de entrada, frente a $2, y de $20 por millón de tokens de salida, frente a $10. El costo de la entrada en caché se ha duplicado de $0.10 a $0.20 por millón de tokens."
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios de Gemini 3.8 Flash afrontarán la misma duplicación el 1 de enero de 2027: la entrada sube de $0.75 a $1.50 por millón de tokens y la salida, de $3.75 a $7.50. A partir del 15 de diciembre, Google redirigirá automáticamente las solicitudes a la Argon API hacia Carbon, con las tarifas de Carbon."
-              },
-              {
-                "t": "p",
-                "x": "Alan Lui, que publica comparativas de precios de software, dijo que la mayoría de los cambios de precios de AI registrados este año fueron rebajas: “Una duplicación en el mismo modelo es una señal distinta: lo que pagas por ejecutar AI es ahora una partida presupuestaria que puede moverse en tu contra.”"
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de Google dijo que los cambios “reflejan el fin previsto de los descuentos introductorios temporales del 50% anunciados en el lanzamiento”, y que los descuentos por caché de contexto se mantienen. En junio, Gartner advirtió que, en algunas regiones, el costo diario de los agentes de programación podría superar el salario de un ingeniero."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "develop-sqlite-ai-assisted",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "SQLite 3.55.0\n사람만 짜던 코드 시대 끝",
-      "body": "AI-generated 버그 보고에 치인 SQLite 창시자가 코딩 도구를 쓴다.",
-      "mini_headline": "SQLite, AI-assisted로 전환",
-      "tool": "Develop",
-      "source": "The Register",
-      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-            "cap": "SQLite 3.55.0, 전부 사람이 써 온 데이터베이스의 역사에 마침표"
+            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
           },
           {
             "t": "p",
-            "x": "SQLite 창시자가 쏟아지는 AI-generated 버그 보고를 감당하려고 AI 코딩 어시스턴트를 쓰기 시작하면서 3.55.0은 이 프로젝트에서 처음으로 전부 사람이 쓰지는 않은 릴리스가 됐다."
+            "x": "티켓을 먼저 쓸 필요 없이 스레드에서 Kite를 태그하면 된다. Kite는 Air에서 고른 하네스(Junie, Claude Code, Codex)로 클라우드의 자체 컴퓨터에서 일한다. 코드를 살피고 변경을 준비해 풀 리퀘스트를 연 뒤 리뷰 피드백에도 대응한다. 더 무거운 엔지니어링 작업이라면 Air 클라우드 작업을 시작할 수도 있다."
           },
           {
             "t": "p",
-            "x": "새 버전은 AI-powered 버그 스캐너의 표적이 되지 않게 dbdump.c와 vtshim.c 확장을 없앴고, 새 dot-commands와 스위치, SQL 함수를 더했으며, “순수 CLI 스크립트로 쓴 새 테스트 약 10,000줄”도 담았다. 약 156,000줄의 프로덕션 C 코드를 약 9,200만 줄의 테스트 코드·스크립트·데이터로 검증한다."
-          },
-          {
-            "t": "p",
-            "x": "SQLite의 커미터는 여섯 명뿐이고 “실제로 활동하는 건 세 명”이며, 모든 버그는 D. Richard Hipp이나 Dan Kennedy를 거친다. 10월 이후 버그·취약점 보고가 하루 수십 건으로 늘면서 Hipp의 주간 달리기 거리는 30마일이나 35마일에서 15마일 남짓으로 줄었다."
-          },
-          {
-            "t": "p",
-            "x": "보고 상당수는 문서를 잘못 읽은 LLM 봇이 보낸 것이고 실제 문제라 해도 지엽적이지만, Hipp은 하나하나 분류해야 한다. 일에 파묻힌 그는 이제 LLM 코딩 도우미를 직접 쓰고, 3.55.0은 그렇게 만든 첫 버전이다."
+            "x": "JetBrains Air에 속한 Kite는 Air의 설정과 권한, 과금 체계를 그대로 쓴다. 관리자는 할당량을 정하고 트리거별 크레딧 사용량을 확인한다. Early Access Program은 모든 JetBrains 비즈니스 고객에게 열려 있고 사용량은 JetBrains AI 크레딧으로 청구된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "SQLite 3.55.0 ends its\nall-human code history",
-          "body": "SQLite's creator now uses coding assistants, as AI-generated bug reports swamp the project's small team.",
-          "mini_headline": "SQLite goes AI-assisted",
+          "headline": "JetBrains Kite puts a coding\nagent inside Slack threads",
+          "body": "Tagged in a Slack thread, Kite inspects code, opens the pull request and handles review feedback from a cloud computer.",
+          "mini_headline": "JetBrains Kite\njoins Slack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0 ends the database's entirely human-written run"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "SQLite's creator has turned to AI coding assistants to keep up with a flood of AI-generated bug reports, making version 3.55.0 the project's first release that isn't entirely human-written."
+                "x": "Today we're opening the Early Access Program for Kite, an AI agent in Slack for software teams. Kite learns how your team builds software from your code, channels, and tickets, and applies that context to every task."
               },
               {
                 "t": "p",
-                "x": "The new version removes the dbdump.c and vtshim.c extensions to stop AI-powered bug scanners targeting them, and adds new dot-commands, switches and SQL functions, with \"about 10,000 lines of new tests written as pure CLI scripts.\" Around 156,000 lines of production C are checked by some 92 million lines of test code, scripts, and data."
+                "x": "Kite is proactive about doing the work: it acts on the events and monitoring you set up without waiting to be tagged, works through next steps on its own, and owns recurring duties like a morning digest. You decide what Kite has access to and what it's allowed to do."
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite has only six committers, \"really three of them are active,\" and all bugs go through D. Richard Hipp or Dan Kennedy. Bug and vulnerability reports have risen to dozens a day since October, cutting Hipp's weekly runs from 30 or 35 miles to 15 or so."
+                "x": "You can simply tag Kite in a thread – you don't need to write a ticket first. Kite works on its own computer in the cloud using the harness you picked in Air: Junie, Claude Code, or Codex. It inspects the code, prepares the change, opens the pull request, and addresses review feedback. For heavier engineering work, it can start an Air cloud task."
               },
               {
                 "t": "p",
-                "x": "Many reports come from LLM bots misreading the documentation, and even real problems are obscure, but Hipp has to triage them all. Swamped, he is now using LLM coding assistance himself, and 3.55.0 is the first version produced this way."
+                "x": "Kite is part of JetBrains Air and uses Air's setup, permissions, and billing; admins can set quotas and see credit usage by trigger. The Early Access Program is open to all JetBrains business customers, and usage is billed through JetBrains AI credits."
               }
             ]
           }
         },
         "ko": {
-          "headline": "SQLite 3.55.0\n사람만 짜던 코드 시대 끝",
-          "body": "AI-generated 버그 보고에 치인 SQLite 창시자가 코딩 도구를 쓴다.",
-          "mini_headline": "SQLite, AI-assisted로 전환",
+          "headline": "JetBrains Kite\nSlack에 코딩 에이전트",
+          "body": "Slack에서 태그하면 Kite가 코드 점검·풀 리퀘스트·리뷰 대응을 맡는다.",
+          "mini_headline": "JetBrains Kite, Slack 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0, 전부 사람이 써 온 데이터베이스의 역사에 마침표"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "SQLite 창시자가 쏟아지는 AI-generated 버그 보고를 감당하려고 AI 코딩 어시스턴트를 쓰기 시작하면서 3.55.0은 이 프로젝트에서 처음으로 전부 사람이 쓰지는 않은 릴리스가 됐다."
+                "x": "소프트웨어 팀용 Slack AI 에이전트 Kite의 Early Access Program이 오늘 열린다. Kite는 팀의 코드와 채널, 티켓을 보며 팀의 개발 방식을 익히고 그 맥락을 모든 작업에 적용한다."
               },
               {
                 "t": "p",
-                "x": "새 버전은 AI-powered 버그 스캐너의 표적이 되지 않게 dbdump.c와 vtshim.c 확장을 없앴고, 새 dot-commands와 스위치, SQL 함수를 더했으며, “순수 CLI 스크립트로 쓴 새 테스트 약 10,000줄”도 담았다. 약 156,000줄의 프로덕션 C 코드를 약 9,200만 줄의 테스트 코드·스크립트·데이터로 검증한다."
+                "x": "Kite는 먼저 나서서 일한다. 태그를 기다리지 않고 사용자가 설정한 이벤트와 모니터링에 따라 움직인다. 다음 단계는 스스로 처리하고 아침 다이제스트 같은 반복 업무도 맡는다. Kite가 무엇에 접근하고 무엇을 할지는 사용자가 정한다."
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite의 커미터는 여섯 명뿐이고 “실제로 활동하는 건 세 명”이며, 모든 버그는 D. Richard Hipp이나 Dan Kennedy를 거친다. 10월 이후 버그·취약점 보고가 하루 수십 건으로 늘면서 Hipp의 주간 달리기 거리는 30마일이나 35마일에서 15마일 남짓으로 줄었다."
+                "x": "티켓을 먼저 쓸 필요 없이 스레드에서 Kite를 태그하면 된다. Kite는 Air에서 고른 하네스(Junie, Claude Code, Codex)로 클라우드의 자체 컴퓨터에서 일한다. 코드를 살피고 변경을 준비해 풀 리퀘스트를 연 뒤 리뷰 피드백에도 대응한다. 더 무거운 엔지니어링 작업이라면 Air 클라우드 작업을 시작할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "보고 상당수는 문서를 잘못 읽은 LLM 봇이 보낸 것이고 실제 문제라 해도 지엽적이지만, Hipp은 하나하나 분류해야 한다. 일에 파묻힌 그는 이제 LLM 코딩 도우미를 직접 쓰고, 3.55.0은 그렇게 만든 첫 버전이다."
+                "x": "JetBrains Air에 속한 Kite는 Air의 설정과 권한, 과금 체계를 그대로 쓴다. 관리자는 할당량을 정하고 트리거별 크레딧 사용량을 확인한다. Early Access Program은 모든 JetBrains 비즈니스 고객에게 열려 있고 사용량은 JetBrains AI 크레딧으로 청구된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SQLite 3.55.0\n人間だけのコードに幕",
-          "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。",
-          "mini_headline": "SQLite、AI-assistedへ",
+          "headline": "JetBrains Kite\nSlackに開発エージェント",
+          "body": "Slackでタグ付けされたKiteが、コード確認からプルリクエスト、レビュー対応まで担う。",
+          "mini_headline": "JetBrains Kite、Slackに参加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0、すべて人間が書いてきたデータベースの歴史に幕"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "SQLiteの作者は押し寄せるAI-generatedのバグ報告に対応するためAIコーディングアシスタントを使い始め、バージョン3.55.0はこのプロジェクトで初めて、すべてを人間が書いたわけではないリリースとなった。"
+                "x": "本日、ソフトウェアチーム向けのSlack上のAIエージェント、KiteのEarly Access Programを開始する。Kiteはチームのコードやチャンネル、チケットからそのチームのソフトウェア開発の進め方を学び、その文脈をあらゆるタスクに生かす。"
               },
               {
                 "t": "p",
-                "x": "新バージョンでは、AI-poweredのバグスキャナーに狙われるのを防ぐためdbdump.cとvtshim.cの拡張を削除し、新しいdot-commands、スイッチ、SQL関数を追加した。「純粋なCLIスクリプトとして書かれた約10,000行の新テスト」も含む。約156,000行の本番用Cコードを、約92百万行のテストコード、スクリプト、データが検証している。"
+                "x": "Kiteは自ら進んで仕事をこなす。タグ付けを待たずに、設定されたイベントや監視に応じて動き、次のステップを自分で進め、朝のダイジェストのような定例業務も受け持つ。Kiteが何にアクセスでき、何をしてよいかはユーザーが決める。"
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLiteのコミッターは六人だけで「実際に活動しているのは三人」、すべてのバグはD. Richard HippかDan Kennedyを通る。10月以降、バグと脆弱性の報告は一日に数十件へと増え、Hippの週ごとのランニング距離は30〜35マイルから15マイル程度に減った。"
+                "x": "スレッドでKiteをタグ付けするだけでよく、先にチケットを書く必要はない。KiteはAirで選んだハーネス(Junie、Claude Code、Codex)を使い、クラウド上の専用コンピューターで作業する。コードを調べ、変更を用意し、プルリクエストを作成し、レビューのフィードバックに対応する。より重いエンジニアリング作業では、Airのクラウドタスクを開始することもできる。"
               },
               {
                 "t": "p",
-                "x": "報告の多くはドキュメントを読み違えたLLMボットによるもので、本物の問題でさえ瑣末だが、Hippはすべてを選別しなければならない。手が回らなくなった彼は自らLLMによるコーディング支援を使い始め、3.55.0はこの方法で作られた最初のバージョンだ。"
+                "x": "KiteはJetBrains Airの一部であり、Airのセットアップ、権限、課金を使う。管理者はクォータを設定し、トリガーごとのクレジット使用量を確認できる。Early Access ProgramはすべてのJetBrainsの法人顧客に開かれており、利用料はJetBrains AIクレジットで請求される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SQLite 3.55.0\n告别纯人工代码时代",
-          "body": "AI-generated 缺陷报告压垮小团队，SQLite作者开始使用编程助手。",
-          "mini_headline": "SQLite转向AI-assisted",
+          "headline": "JetBrains Kite\n把编码智能体放进Slack",
+          "body": "在Slack线程中被标记后，Kite会在云端电脑上检查代码、发起拉取请求并处理评审反馈。",
+          "mini_headline": "JetBrains Kite 进驻 Slack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0终结了这一数据库完全由人类编写的历史"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "为应对大量AI-generated缺陷报告，SQLite的创建者开始借助AI编程助手，3.55.0版也因此成为该项目首个并非完全由人类编写的版本。"
+                "x": "今天，我们开放 Kite 的 Early Access Program。Kite 是面向软件团队、运行在 Slack 中的 AI 智能体，它会从你的代码、频道和工单中了解团队构建软件的方式，并把这些上下文运用到每一项任务中。"
               },
               {
                 "t": "p",
-                "x": "新版本移除了dbdump.c和vtshim.c扩展，以防AI-powered缺陷扫描工具盯上它们，并新增了dot-commands、开关和SQL函数，还包含“约10,000行以纯CLI脚本编写的新测试”。约156,000行生产环境C代码由约92百万行测试代码、脚本和数据进行检验。"
+                "x": "Kite 会主动完成工作：它无需等待被标记，就会根据你设置的事件和监控采取行动，自主推进后续步骤，并承担晨间摘要等例行职责。Kite 能访问什么、可以做什么，由你决定。"
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite只有六名提交者，“真正活跃的只有三人”，所有缺陷都要经过D. Richard Hipp或Dan Kennedy。自10月以来，缺陷和漏洞报告增至每天数十份，Hipp每周的跑步里程也从30或35英里降到15英里左右。"
+                "x": "你只需在线程中标记 Kite，无需先写工单。Kite 使用你在 Air 中选定的 harness（Junie、Claude Code 或 Codex），在云端自己的电脑上工作。它会检查代码、准备改动、发起拉取请求并处理评审反馈。面对更繁重的工程工作，它还可以启动 Air 云任务。"
               },
               {
                 "t": "p",
-                "x": "许多报告来自误读文档的LLM机器人，即便是真实问题也很冷僻，但Hipp必须逐一甄别。不堪重负的他如今也亲自使用LLM编程辅助，3.55.0就是以这种方式完成的首个版本。"
+                "x": "Kite 是 JetBrains Air 的一部分，沿用 Air 的设置、权限和计费；管理员可以设定配额，并按触发器查看积分用量。Early Access Program 向所有 JetBrains 企业客户开放，用量通过 JetBrains AI 积分计费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SQLite 3.55.0 pone fin a su\nhistoria de código solo humano",
-          "body": "El creador de SQLite usa asistentes de código: los informes AI-generated desbordan a su pequeño equipo.",
-          "mini_headline": "SQLite adopta el desarrollo AI-assisted",
+          "headline": "JetBrains Kite lleva un agente\nde código a los hilos de Slack",
+          "body": "Etiquetado en un hilo de Slack, Kite revisa el código, abre la pull request y atiende la revisión en la nube.",
+          "mini_headline": "JetBrains Kite llega a Slack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0 pone fin a la etapa de la base de datos escrita íntegramente por humanos"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "El creador de SQLite ha recurrido a asistentes de programación con AI para hacer frente a una avalancha de informes de errores AI-generated, lo que convierte la versión 3.55.0 en la primera del proyecto que no está escrita íntegramente por humanos."
+                "x": "Hoy abrimos el Early Access Program de Kite, un agente de AI en Slack para equipos de software. Kite aprende cómo construye software su equipo a partir del código, los canales y los tickets, y aplica ese contexto a cada tarea."
               },
               {
                 "t": "p",
-                "x": "La nueva versión elimina las extensiones dbdump.c y vtshim.c para evitar que los escáneres de errores AI-powered las tomen como objetivo, y añade nuevos dot-commands, opciones y funciones SQL, con “unas 10,000 líneas de nuevas pruebas escritas como scripts puros de CLI”. Unas 156,000 líneas de C de producción se verifican con unos 92 millones de líneas de código de prueba, scripts y datos."
+                "x": "Kite toma la iniciativa: actúa según los eventos y la monitorización que se configuren sin esperar a que lo etiqueten, avanza por su cuenta en los siguientes pasos y asume tareas recurrentes como un resumen matutino. El equipo decide a qué tiene acceso Kite y qué puede hacer."
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite solo tiene seis committers, “en realidad tres de ellos están activos”, y todos los errores pasan por D. Richard Hipp o Dan Kennedy. Desde octubre, los informes de errores y vulnerabilidades han subido a decenas al día, lo que ha reducido las carreras semanales de Hipp de 30 o 35 millas a unas 15."
+                "x": "Basta con etiquetar a Kite en un hilo; no hace falta redactar antes un ticket. Kite trabaja en su propio ordenador en la nube con el harness elegido en Air: Junie, Claude Code o Codex. Inspecciona el código, prepara el cambio, abre la pull request y atiende los comentarios de la revisión. Para trabajos de ingeniería más pesados, puede iniciar una tarea en la nube de Air."
               },
               {
                 "t": "p",
-                "x": "Muchos informes proceden de bots LLM que malinterpretan la documentación, e incluso los problemas reales son rebuscados, pero Hipp tiene que clasificarlos todos. Desbordado, ahora usa él mismo asistencia de programación con LLM, y 3.55.0 es la primera versión producida así."
+                "x": "Kite forma parte de JetBrains Air y utiliza la configuración, los permisos y la facturación de Air; los administradores pueden fijar cuotas y ver el consumo de créditos por disparador. El Early Access Program está abierto a todos los clientes empresariales de JetBrains, y el uso se factura mediante créditos de JetBrains AI."
               }
             ]
           }
@@ -983,125 +579,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "SQLite 3.55.0\n사람만 쓴 코드 시대 끝",
-          "body": "SQLite 창시자가 AI-generated 버그 보고에 밀려 코딩 도구를 쓴다.",
-          "mini_headline": "SQLite, AI-assisted로 전환",
+          "headline": "JetBrains Kite\nSlack에 코딩 에이전트",
+          "body": "Slack에서 태그된 Kite가 코드 점검·풀 리퀘스트·리뷰 대응을 맡는다.",
+          "mini_headline": "JetBrains Kite, Slack 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0, 전부 사람이 써 온 데이터베이스의 역사에 마침표"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "SQLite 창시자가 쏟아지는 AI-generated 버그 보고를 감당하려고 AI 코딩 어시스턴트를 쓰기 시작했고, 이에 따라 3.55.0은 이 프로젝트에서 처음으로 전부 사람이 쓰지는 않은 릴리스가 됐다."
+                "x": "오늘 소프트웨어 팀을 위한 Slack 속 AI 에이전트 Kite의 Early Access Program을 연다. Kite는 팀의 코드와 채널, 티켓을 보며 팀이 소프트웨어를 만드는 방식을 익히고, 그 맥락을 모든 작업에 적용한다."
               },
               {
                 "t": "p",
-                "x": "새 버전은 AI-powered 버그 스캐너의 표적이 되지 않도록 dbdump.c와 vtshim.c 확장을 없앴고, 새 dot-commands와 스위치, SQL 함수를 더했으며, “순수 CLI 스크립트로 쓴 새 테스트 약 10,000줄”도 담았다. 약 156,000줄의 프로덕션 C 코드를 약 92백만 줄의 테스트 코드·스크립트·데이터가 검증한다."
+                "x": "Kite는 먼저 나서서 일한다. 태그를 기다리지 않고 사용자가 설정한 이벤트와 모니터링에 따라 움직이고, 다음 단계를 스스로 처리하며, 아침 다이제스트 같은 반복 업무를 맡는다. Kite가 무엇에 접근하고 무엇을 할 수 있는지는 사용자가 정한다."
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite의 커미터는 여섯 명뿐이고 “실제로 활동하는 건 세 명”이며, 모든 버그는 D. Richard Hipp이나 Dan Kennedy를 거친다. 10월 이후 버그·취약점 보고가 하루 수십 건으로 늘면서 Hipp의 주간 달리기 거리는 30마일이나 35마일에서 15마일 남짓으로 줄었다."
+                "x": "스레드에서 Kite를 태그하기만 하면 된다. 티켓을 먼저 쓸 필요는 없다. Kite는 Air에서 고른 하네스(Junie, Claude Code, Codex)를 써서 클라우드에 있는 자체 컴퓨터에서 일한다. 코드를 살피고 변경을 준비해 풀 리퀘스트를 열고, 리뷰 피드백에 대응한다. 더 무거운 엔지니어링 작업이라면 Air 클라우드 작업을 시작할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "상당수 보고는 문서를 잘못 읽은 LLM 봇에서 나오고 실제 문제조차 지엽적이지만, Hipp은 모두 분류해야 한다. 일에 파묻힌 그는 이제 직접 LLM 코딩 지원을 쓰고 있으며, 3.55.0은 이렇게 만든 첫 버전이다."
+                "x": "Kite는 JetBrains Air의 일부로, Air의 설정과 권한, 과금 체계를 그대로 쓴다. 관리자는 할당량을 정하고 트리거별 크레딧 사용량을 볼 수 있다. Early Access Program은 모든 JetBrains 비즈니스 고객에게 열려 있으며, 사용량은 JetBrains AI 크레딧으로 청구된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SQLite 3.55.0\n人間だけのコードに幕",
-          "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。",
-          "mini_headline": "SQLite、AI-assistedへ",
+          "headline": "JetBrains Kite\nSlackに開発エージェント",
+          "body": "Slackでタグ付けされたKiteが、コード確認からプルリクエスト、レビュー対応まで担う。",
+          "mini_headline": "JetBrains Kite、Slackに参加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0、すべて人間が書いてきたデータベースの歴史に幕"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "SQLiteの作者は押し寄せるAI-generatedのバグ報告に対応するためAIコーディングアシスタントを使い始め、バージョン3.55.0はこのプロジェクトで初めて、すべてを人間が書いたわけではないリリースとなった。"
+                "x": "本日、ソフトウェアチーム向けのSlack上のAIエージェント、KiteのEarly Access Programを開始する。Kiteはチームのコードやチャンネル、チケットからそのチームのソフトウェア開発の進め方を学び、その文脈をあらゆるタスクに生かす。"
               },
               {
                 "t": "p",
-                "x": "新バージョンでは、AI-poweredのバグスキャナーに狙われるのを防ぐためdbdump.cとvtshim.cの拡張を削除し、新しいdot-commands、スイッチ、SQL関数を追加した。「純粋なCLIスクリプトとして書かれた約10,000行の新テスト」も含む。約156,000行の本番用Cコードを、約92百万行のテストコード、スクリプト、データが検証している。"
+                "x": "Kiteは自ら進んで仕事をこなす。タグ付けを待たずに、設定されたイベントや監視に応じて動き、次のステップを自分で進め、朝のダイジェストのような定例業務も受け持つ。Kiteが何にアクセスでき、何をしてよいかはユーザーが決める。"
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLiteのコミッターは六人だけで「実際に活動しているのは三人」、すべてのバグはD. Richard HippかDan Kennedyを通る。10月以降、バグと脆弱性の報告は一日に数十件へと増え、Hippの週ごとのランニング距離は30〜35マイルから15マイル程度に減った。"
+                "x": "スレッドでKiteをタグ付けするだけでよく、先にチケットを書く必要はない。KiteはAirで選んだハーネス(Junie、Claude Code、Codex)を使い、クラウド上の専用コンピューターで作業する。コードを調べ、変更を用意し、プルリクエストを作成し、レビューのフィードバックに対応する。より重いエンジニアリング作業では、Airのクラウドタスクを開始することもできる。"
               },
               {
                 "t": "p",
-                "x": "報告の多くはドキュメントを読み違えたLLMボットによるもので、本物の問題でさえ瑣末だが、Hippはすべてを選別しなければならない。手が回らなくなった彼は自らLLMによるコーディング支援を使い始め、3.55.0はこの方法で作られた最初のバージョンだ。"
+                "x": "KiteはJetBrains Airの一部であり、Airのセットアップ、権限、課金を使う。管理者はクォータを設定し、トリガーごとのクレジット使用量を確認できる。Early Access ProgramはすべてのJetBrainsの法人顧客に開かれており、利用料はJetBrains AIクレジットで請求される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SQLite 3.55.0\n告别纯人工代码时代",
-          "body": "AI-generated 缺陷报告压垮小团队，SQLite作者开始使用编程助手。",
-          "mini_headline": "SQLite转向AI-assisted",
+          "headline": "JetBrains Kite\n把编码智能体放进Slack",
+          "body": "在Slack线程中被标记后，Kite会在云端电脑上检查代码、发起拉取请求并处理评审反馈。",
+          "mini_headline": "JetBrains Kite 进驻 Slack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0终结了这一数据库完全由人类编写的历史"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "为应对大量AI-generated缺陷报告，SQLite的创建者开始借助AI编程助手，3.55.0版也因此成为该项目首个并非完全由人类编写的版本。"
+                "x": "今天，我们开放 Kite 的 Early Access Program。Kite 是面向软件团队、运行在 Slack 中的 AI 智能体，它会从你的代码、频道和工单中了解团队构建软件的方式，并把这些上下文运用到每一项任务中。"
               },
               {
                 "t": "p",
-                "x": "新版本移除了dbdump.c和vtshim.c扩展，以防AI-powered缺陷扫描工具盯上它们，并新增了dot-commands、开关和SQL函数，还包含“约10,000行以纯CLI脚本编写的新测试”。约156,000行生产环境C代码由约92百万行测试代码、脚本和数据进行检验。"
+                "x": "Kite 会主动完成工作：它无需等待被标记，就会根据你设置的事件和监控采取行动，自主推进后续步骤，并承担晨间摘要等例行职责。Kite 能访问什么、可以做什么，由你决定。"
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite只有六名提交者，“真正活跃的只有三人”，所有缺陷都要经过D. Richard Hipp或Dan Kennedy。自10月以来，缺陷和漏洞报告增至每天数十份，Hipp每周的跑步里程也从30或35英里降到15英里左右。"
+                "x": "你只需在线程中标记 Kite，无需先写工单。Kite 使用你在 Air 中选定的 harness（Junie、Claude Code 或 Codex），在云端自己的电脑上工作。它会检查代码、准备改动、发起拉取请求并处理评审反馈。面对更繁重的工程工作，它还可以启动 Air 云任务。"
               },
               {
                 "t": "p",
-                "x": "许多报告来自误读文档的LLM机器人，即便是真实问题也很冷僻，但Hipp必须逐一甄别。不堪重负的他如今也亲自使用LLM编程辅助，3.55.0就是以这种方式完成的首个版本。"
+                "x": "Kite 是 JetBrains Air 的一部分，沿用 Air 的设置、权限和计费；管理员可以设定配额，并按触发器查看积分用量。Early Access Program 向所有 JetBrains 企业客户开放，用量通过 JetBrains AI 积分计费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SQLite 3.55.0 pone fin a su\nhistoria de código solo humano",
-          "body": "El creador de SQLite usa asistentes de código: los informes AI-generated desbordan a su pequeño equipo.",
-          "mini_headline": "SQLite adopta el desarrollo AI-assisted",
+          "headline": "JetBrains Kite lleva un agente\nde código a los hilos de Slack",
+          "body": "Etiquetado en un hilo de Slack, Kite revisa el código, abre la pull request y atiende la revisión en la nube.",
+          "mini_headline": "JetBrains Kite llega a Slack",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "cap": "SQLite 3.55.0 pone fin a la etapa de la base de datos escrita íntegramente por humanos"
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
               },
               {
                 "t": "p",
-                "x": "El creador de SQLite ha recurrido a asistentes de programación con AI para hacer frente a una avalancha de informes de errores AI-generated, lo que convierte la versión 3.55.0 en la primera del proyecto que no está escrita íntegramente por humanos."
+                "x": "Hoy abrimos el Early Access Program de Kite, un agente de AI en Slack para equipos de software. Kite aprende cómo construye software su equipo a partir del código, los canales y los tickets, y aplica ese contexto a cada tarea."
               },
               {
                 "t": "p",
-                "x": "La nueva versión elimina las extensiones dbdump.c y vtshim.c para evitar que los escáneres de errores AI-powered las tomen como objetivo, y añade nuevos dot-commands, opciones y funciones SQL, con “unas 10,000 líneas de nuevas pruebas escritas como scripts puros de CLI”. Unas 156,000 líneas de C de producción se verifican con unos 92 millones de líneas de código de prueba, scripts y datos."
+                "x": "Kite toma la iniciativa: actúa según los eventos y la monitorización que se configuren sin esperar a que lo etiqueten, avanza por su cuenta en los siguientes pasos y asume tareas recurrentes como un resumen matutino. El equipo decide a qué tiene acceso Kite y qué puede hacer."
+              },
+              {
+                "t": "img",
+                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
               },
               {
                 "t": "p",
-                "x": "SQLite solo tiene seis committers, “en realidad tres de ellos están activos”, y todos los errores pasan por D. Richard Hipp o Dan Kennedy. Desde octubre, los informes de errores y vulnerabilidades han subido a decenas al día, lo que ha reducido las carreras semanales de Hipp de 30 o 35 millas a unas 15."
+                "x": "Basta con etiquetar a Kite en un hilo; no hace falta redactar antes un ticket. Kite trabaja en su propio ordenador en la nube con el harness elegido en Air: Junie, Claude Code o Codex. Inspecciona el código, prepara el cambio, abre la pull request y atiende los comentarios de la revisión. Para trabajos de ingeniería más pesados, puede iniciar una tarea en la nube de Air."
               },
               {
                 "t": "p",
-                "x": "Muchos informes proceden de bots LLM que malinterpretan la documentación, e incluso los problemas reales son rebuscados, pero Hipp tiene que clasificarlos todos. Desbordado, ahora usa él mismo asistencia de programación con LLM, y 3.55.0 es la primera versión producida así."
+                "x": "Kite forma parte de JetBrains Air y utiliza la configuración, los permisos y la facturación de Air; los administradores pueden fijar cuotas y ver el consumo de créditos por disparador. El Early Access Program está abierto a todos los clientes empresariales de JetBrains, y el uso se factura mediante créditos de JetBrains AI."
               }
             ]
           }
@@ -1109,15 +717,15 @@
       }
     },
     {
-      "id": "develop-claude-code-prompt-cut",
+      "id": "paypal-mcp-gateway-scale",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
-      "body": "Anthropic은 Claude 에이전트에 덧댄 낡은 장치를 걷어내라고 권한다.",
-      "mini_headline": "Claude Code 프롬프트 80% 삭감",
+      "headline": "PayPal 3.6M 호출\nMCP 게이트웨이 하나로",
+      "body": "PayPal MCP 게이트웨이는 서버 약 200개, 도구 3,318개를 잇는다.",
+      "mini_headline": "PayPal MCP 게이트웨이의 규모",
       "tool": "Develop",
-      "source": "The New Stack",
-      "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -1125,179 +733,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-            "cap": "AWS re:Invent 2026(Las Vegas)의 Anthropic Claude 부스"
+            "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
           },
           {
             "t": "p",
-            "x": "Anthropic은 개발자들이 Claude에 덧댄 우회 장치 중 아직 제 몫을 하는 게 무엇인지 따져 보길 바란다. Claude Code 2.1.335에 추가된 /claude-api harness-audit는 “구형 모델용으로 작성된 에이전트 하네스 코드”를 찾아 수정안을 diff로 제안한다."
+            "x": "PayPal이 엔터프라이즈 Model Context Protocol(MCP) 게이트웨이를 구축했다. 활성 MCP 서버 약 200개와 호출 가능한 도구 3,318개를 잇는 게이트웨이다. PayPal 엔지니어링 팀에 따르면 지금까지 처리한 도구 호출은 3.6M 건이 넘는다. 연결과 신원, 인가, 도구 탐색은 한곳에서 관리하면서도 다운스트림 서비스 전반에서 호출자별 권한은 그대로 유지한다."
           },
           {
             "t": "p",
-            "x": "Anthropic의 Lance Martin은 Opus 5와 Fable 5 같은 모델에 맞춰 Claude Code가 “고정 규칙 다수를 포함해 시스템 프롬프트의 80% 이상을 걷어냈지만, 코딩 평가에서 측정 가능한 손실은 없었다”고 썼다."
+            "x": "클라이언트는 게이트웨이에서 한 번만 인증하면 된다. 요청자의 신원은 탐색부터 실행까지 그대로 전달된다. 사용자는 엔터프라이즈 SSO로 로그인하고, 에이전트는 범위가 더 좁은 접근 정책을 쓴다. 지원되는 AI 도구에서는 게이트웨이를 원클릭으로 설치한다."
+          },
+          {
+            "t": "img",
+            "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+            "cap": "PayPal의 MCP 게이트웨이 아키텍처(Source: PayPal Blog Post)"
           },
           {
             "t": "p",
-            "x": "하루 전 공개된 Microsoft의 Freehand는 약 200단어 프롬프트에 bash 도구 하나만으로 동작한다. 연구진은 Freehand가 11개 설정 모두에서 Claude Code, Codex, Gemini CLI를 평균 5.1포인트 앞섰고 비용은 49% 낮았다고 밝혔다. Opus 5.5를 쓴 Terminal-Bench 4에서 Freehand는 작업당 비용 $3.38 수준에 61.9%를 기록해 $4.91 비용에 54.9%를 낸 Claude Code를 앞섰다."
+            "x": "접근 권한은 탐색 단계에서 확인하고 실행 직전에 다시 검증한다. 서버를 등록할 때는 출처와 의존성을 점검하고 오해를 부르는 설명이나 숨은 내용이 없는지 도구 메타데이터도 검사한다. \"요청을 전달하는 일은 쉬운 부분이었다. 시간 대부분은 신원, 인가, 온보딩에 들어갔다.\""
           },
           {
             "t": "p",
-            "x": "Martin은 “모델의 한계를 메우려고” 덧붙인 구조는 Claude가 좋아질수록 쓸모가 줄어든다고 말한다. Anthropic의 간이 고객지원 벤치마크에서는 심어 둔 패턴을 손보자 티켓당 비용이 약 23% 줄었다. 다만 하위 등급 모델에서는 자사 하네스가 Freehand보다 나았고, Anthropic은 변경 전후로 평가를 돌려 보라고 권한다."
+            "x": "PayPal은 도구 스키마 수천 개를 모델에 그대로 노출하지 않고 메타 도구 두 개를 둔다. 의미 기반 검색으로 호출자가 쓸 수 있는 관련 도구를 돌려주는 tool_search와, 인가를 다시 확인한 뒤 고른 도구를 실행하는 execute_tool이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Claude Code sheds 80% of its\nsystem prompt, scores hold",
-          "body": "Anthropic now advises stripping old scaffolding from Claude agents, as its prompt cut left coding scores flat.",
-          "mini_headline": "Claude Code prompt cut 80%",
+          "headline": "PayPal routes 3.6M tool calls\nthrough one MCP gateway",
+          "body": "PayPal's MCP gateway links nearly 200 servers and 3,318 tools while preserving each caller's permissions.",
+          "mini_headline": "PayPal's MCP\ngateway at scale",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "Anthropic's Claude booth at AWS re:Invent 2026, Las Vegas"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic wants developers to test which workarounds wrapped around Claude still earn their keep. Claude Code 2.1.335 added /claude-api harness-audit, which finds \"agent harness code written for older models\" and proposes fixes as a diff."
+                "x": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 active MCP servers and 3,318 callable tools. The gateway has handled more than 3.6 million tool calls, according to the PayPal engineering team. It centralizes connectivity, identity, authorization, and tool discovery while preserving caller-specific permissions across downstream services."
               },
               {
                 "t": "p",
-                "x": "Lance Martin of Anthropic writes that for models like Opus 5 and Fable 5, Claude Code \"removed over 80% of its system prompt, including many fixed rules, with no measurable loss on coding evaluations.\""
+                "x": "Clients authenticate once with the gateway, which carries request identity through discovery and execution. Users sign in through enterprise SSO, while agents use more narrowly scoped access policies, and the gateway is available through one-click installation in supported AI tools."
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPal's MCP gateway architecture (Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "Microsoft's Freehand, published the day before, runs via a single bash tool on a roughly 200-word prompt. Its researchers say it beat Claude Code, Codex and Gemini CLI in all 11 settings, by 5.1 points on average at 49% lower cost. On Terminal-Bench 4 with Opus 5.5, Freehand scored 61.9% at $3.38 per task versus Claude Code's 54.9% at $4.91."
+                "x": "Access is checked during discovery and revalidated before execution. Server registration includes source and dependency checks and inspection of tool metadata for misleading descriptions or hidden content. \"Forwarding requests was the easy part. Identity, authorization, and onboarding took most of our time.\""
               },
               {
                 "t": "p",
-                "x": "Martin says structure added to \"patch model limitations\" stops helping as Claude improves. In Anthropic's toy support-desk benchmark, auditing planted patterns cut cost per ticket by about 23%. But with lower-tier models, first-party harnesses beat Freehand, and Anthropic suggests running evals before and after any change."
+                "x": "Instead of exposing thousands of tool schemas to a model, PayPal provides two meta-tools: tool_search, which uses semantic search to return relevant tools available to the caller, and execute_tool, which runs the selected tool after re-checking authorization."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
-          "body": "Anthropic은 Claude 에이전트에 덧댄 낡은 장치를 걷어내라고 권한다.",
-          "mini_headline": "Claude Code 프롬프트 80% 삭감",
+          "headline": "PayPal 3.6M 호출\nMCP 게이트웨이 하나로",
+          "body": "PayPal MCP 게이트웨이는 서버 약 200개, 도구 3,318개를 잇는다.",
+          "mini_headline": "PayPal MCP 게이트웨이의 규모",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026(Las Vegas)의 Anthropic Claude 부스"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic은 개발자들이 Claude에 덧댄 우회 장치 중 아직 제 몫을 하는 게 무엇인지 따져 보길 바란다. Claude Code 2.1.335에 추가된 /claude-api harness-audit는 “구형 모델용으로 작성된 에이전트 하네스 코드”를 찾아 수정안을 diff로 제안한다."
+                "x": "PayPal이 엔터프라이즈 Model Context Protocol(MCP) 게이트웨이를 구축했다. 활성 MCP 서버 약 200개와 호출 가능한 도구 3,318개를 잇는 게이트웨이다. PayPal 엔지니어링 팀에 따르면 지금까지 처리한 도구 호출은 3.6M 건이 넘는다. 연결과 신원, 인가, 도구 탐색은 한곳에서 관리하면서도 다운스트림 서비스 전반에서 호출자별 권한은 그대로 유지한다."
               },
               {
                 "t": "p",
-                "x": "Anthropic의 Lance Martin은 Opus 5와 Fable 5 같은 모델에 맞춰 Claude Code가 “고정 규칙 다수를 포함해 시스템 프롬프트의 80% 이상을 걷어냈지만, 코딩 평가에서 측정 가능한 손실은 없었다”고 썼다."
+                "x": "클라이언트는 게이트웨이에서 한 번만 인증하면 된다. 요청자의 신원은 탐색부터 실행까지 그대로 전달된다. 사용자는 엔터프라이즈 SSO로 로그인하고, 에이전트는 범위가 더 좁은 접근 정책을 쓴다. 지원되는 AI 도구에서는 게이트웨이를 원클릭으로 설치한다."
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPal의 MCP 게이트웨이 아키텍처(Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "하루 전 공개된 Microsoft의 Freehand는 약 200단어 프롬프트에 bash 도구 하나만으로 동작한다. 연구진은 Freehand가 11개 설정 모두에서 Claude Code, Codex, Gemini CLI를 평균 5.1포인트 앞섰고 비용은 49% 낮았다고 밝혔다. Opus 5.5를 쓴 Terminal-Bench 4에서 Freehand는 작업당 비용 $3.38 수준에 61.9%를 기록해 $4.91 비용에 54.9%를 낸 Claude Code를 앞섰다."
+                "x": "접근 권한은 탐색 단계에서 확인하고 실행 직전에 다시 검증한다. 서버를 등록할 때는 출처와 의존성을 점검하고 오해를 부르는 설명이나 숨은 내용이 없는지 도구 메타데이터도 검사한다. \"요청을 전달하는 일은 쉬운 부분이었다. 시간 대부분은 신원, 인가, 온보딩에 들어갔다.\""
               },
               {
                 "t": "p",
-                "x": "Martin은 “모델의 한계를 메우려고” 덧붙인 구조는 Claude가 좋아질수록 쓸모가 줄어든다고 말한다. Anthropic의 간이 고객지원 벤치마크에서는 심어 둔 패턴을 손보자 티켓당 비용이 약 23% 줄었다. 다만 하위 등급 모델에서는 자사 하네스가 Freehand보다 나았고, Anthropic은 변경 전후로 평가를 돌려 보라고 권한다."
+                "x": "PayPal은 도구 스키마 수천 개를 모델에 그대로 노출하지 않고 메타 도구 두 개를 둔다. 의미 기반 검색으로 호출자가 쓸 수 있는 관련 도구를 돌려주는 tool_search와, 인가를 다시 확인한 뒤 고른 도구를 실행하는 execute_tool이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Claude Code\nプロンプト80%減も成績維持",
-          "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。",
-          "mini_headline": "Claude Code、プロンプト80%削減",
+          "headline": "PayPal、ツール呼び出し\n3.6M 件をMCPで一本化",
+          "body": "PayPalのMCPゲートウェイは約200サーバーと3,318ツールを権限を保ち束ねる。",
+          "mini_headline": "PayPalのMCPゲートウェイ、大規模運用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026（Las Vegas）のAnthropic Claudeブース"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropicは、Claudeの周りに巡らせた回避策のうち、どれがまだ役に立っているかを開発者に確かめてほしいと考えている。Claude Code 2.1.335に追加された/claude-api harness-auditは、「旧モデル向けに書かれたエージェントハーネスのコード」を見つけ、修正案をdiffとして提示する。"
+                "x": "PayPalは、稼働中の約200のMCPサーバーと呼び出し可能な3,318のツールをつなぐ企業向けModel Context Protocol(MCP)ゲートウェイを構築した。PayPalのエンジニアリングチームによると、このゲートウェイはこれまでに3.6M 件を超えるツール呼び出しを処理した。接続、ID、認可、ツール探索を一元化しつつ、下流のサービス全体で呼び出し元ごとの権限を保つ。"
               },
               {
                 "t": "p",
-                "x": "AnthropicのLance Martinは、Opus 5やFable 5のようなモデル向けにClaude Codeが「多くの固定ルールを含むシステムプロンプトの80%超を削除したが、コーディング評価で測定可能な低下はなかった」と書いている。"
+                "x": "クライアントはゲートウェイで一度だけ認証すればよく、ゲートウェイはリクエストのIDを探索から実行まで引き継ぐ。ユーザーは企業のSSOでサインインし、エージェントにはより範囲を絞ったアクセスポリシーが適用される。ゲートウェイは対応するAIツールからワンクリックでインストールできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPalのMCPゲートウェイのアーキテクチャ(Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "前日に公開されたMicrosoftのFreehandは、約200語のプロンプトとbashツール一つだけで動く。研究者によると、Claude Code、Codex、Gemini CLIを11の設定すべてで上回り、平均5.1ポイント高く、コストは49%低かった。Opus 5.5を用いたTerminal-Bench 4では、Freehandがタスク当たり$3.38 で61.9%を記録し、$4.91 で54.9%のClaude Codeを上回った。"
+                "x": "アクセス権は探索時に確認され、実行前に再検証される。サーバー登録時には、ソースと依存関係のチェックに加え、誤解を招く説明や隠れた内容がないかツールのメタデータも検査する。「リクエストの転送は簡単な部分だった。時間の大半を取られたのはID、認可、オンボーディングだ」"
               },
               {
                 "t": "p",
-                "x": "Martinは、「モデルの限界を補う」ために加えた構造は、Claudeが向上するにつれ役に立たなくなると言う。Anthropicの簡易的なサポートデスクのベンチマークでは、仕込まれたパターンを監査することでチケット当たりのコストが約23%下がった。ただし下位モデルでは自社製ハーネスがFreehandを上回っており、Anthropicは変更の前後で評価を実行するよう勧めている。"
+                "x": "PayPalは数千のツールスキーマをモデルにさらす代わりに、ふたつのメタツールを用意している。セマンティック検索で呼び出し元が使える関連ツールを返すtool_searchと、認可を再確認したうえで選ばれたツールを実行するexecute_toolだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Claude Code\n系统提示删去80%得分不变",
-          "body": "Anthropic称削减提示词后编程得分持平，建议清除Claude智能体的旧脚手架。",
-          "mini_headline": "Claude Code提示词删减80%",
+          "headline": "PayPal单一MCP网关\n承载3.6M 次工具调用",
+          "body": "PayPal的MCP网关连接近200个服务器和3,318个工具，同时保留每个调用方的权限。",
+          "mini_headline": "PayPal MCP网关规模化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026（Las Vegas）上的Anthropic Claude展台"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic希望开发者检验，包裹在Claude外围的各种变通手段中，哪些仍物有所值。Claude Code 2.1.335新增了/claude-api harness-audit，它能找出“为旧模型编写的智能体框架代码”，并以diff形式提出修改建议。"
+                "x": "PayPal 打造了一个企业级 Model Context Protocol（MCP）网关，连接近 200 个活跃 MCP 服务器和 3,318 个可调用工具。据 PayPal 工程团队介绍，该网关已处理超过 3.6M 次工具调用。它集中管理连接、身份、授权和工具发现，同时在下游各服务中保留针对每个调用方的权限。"
               },
               {
                 "t": "p",
-                "x": "Anthropic的Lance Martin写道，针对Opus 5和Fable 5等模型，Claude Code“删除了80%以上的系统提示，包括许多固定规则，而在编程评测中没有可测量的损失”。"
+                "x": "客户端只需在网关完成一次认证，网关会在发现和执行全过程中携带请求身份。用户通过企业 SSO 登录，智能体则使用范围更窄的访问策略；在受支持的 AI 工具中可一键安装该网关。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPal 的 MCP 网关架构（Source: PayPal Blog Post）"
               },
               {
                 "t": "p",
-                "x": "前一天发布的Microsoft Freehand仅凭一个bash工具和约200词的提示运行。其研究人员称，它在全部11种设置下都胜过Claude Code、Codex和Gemini CLI，平均高出5.1分，成本低49%。在使用Opus 5.5的Terminal-Bench 4上，Freehand以每项任务$3.38 取得61.9%，而Claude Code以$4.91 取得54.9%。"
+                "x": "访问权限在发现阶段检查，并在执行前重新验证。服务器注册包括来源和依赖项检查，并会检查工具元数据中是否有误导性描述或隐藏内容。“转发请求是容易的部分。身份、授权和上线接入占用了我们大部分时间。”"
               },
               {
                 "t": "p",
-                "x": "Martin表示，为“弥补模型局限”而添加的结构，会随着Claude的进步而不再有用。在Anthropic的简易客服台基准测试中，审查预设的模式使每张工单成本降低约23%。但在较低档的模型上，官方自带的框架优于Freehand，Anthropic建议在任何改动前后都运行评测。"
+                "x": "PayPal 没有把数千个工具模式直接暴露给模型，而是提供两个元工具：tool_search 通过语义搜索返回调用方可用的相关工具；execute_tool 则在重新检查授权后运行所选工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Claude Code quita el 80% de su\nprompt y mantiene sus resultados",
-          "body": "Anthropic aconseja quitar andamiaje viejo a los agentes Claude, pues recortar su prompt no alteró sus notas.",
-          "mini_headline": "Claude Code recorta el 80% del prompt",
+          "headline": "PayPal canaliza 3.6M llamadas\npor una sola pasarela MCP",
+          "body": "La pasarela MCP de PayPal conecta casi 200 servidores y 3,318 herramientas y preserva los permisos de cada llamante.",
+          "mini_headline": "La pasarela MCP de PayPal a escala",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "Stand de Claude de Anthropic en AWS re:Invent 2026, Las Vegas"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic quiere que los desarrolladores comprueben qué soluciones alternativas en torno a Claude siguen mereciendo la pena. Claude Code 2.1.335 añadió /claude-api harness-audit, que localiza “código de arnés de agentes escrito para modelos anteriores” y propone correcciones en forma de diff."
+                "x": "PayPal ha creado una pasarela empresarial de Model Context Protocol (MCP) que conecta casi 200 servidores MCP activos y 3,318 herramientas invocables. La pasarela ha gestionado más de 3.6 millones de llamadas a herramientas, según el equipo de ingeniería de PayPal. Centraliza la conectividad, la identidad, la autorización y el descubrimiento de herramientas, y mantiene los permisos específicos de cada llamante en los servicios posteriores."
               },
               {
                 "t": "p",
-                "x": "Lance Martin, de Anthropic, escribe que para modelos como Opus 5 y Fable 5, Claude Code “eliminó más del 80% de su prompt de sistema, incluidas muchas reglas fijas, sin pérdida medible en las evaluaciones de programación”."
+                "x": "Los clientes se autentican una sola vez en la pasarela, que traslada la identidad de la solicitud durante el descubrimiento y la ejecución. Los usuarios inician sesión mediante SSO empresarial, mientras que los agentes usan políticas de acceso de alcance más limitado, y la pasarela puede instalarse con un solo clic en las herramientas de AI compatibles."
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "Arquitectura de la pasarela MCP de PayPal (Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "Freehand, de Microsoft, publicado el día anterior, funciona con una sola herramienta bash y un prompt de unas 200 palabras. Sus investigadores afirman que superó a Claude Code, Codex y Gemini CLI en los 11 escenarios, por 5.1 puntos de media y con un costo un 49% menor. En Terminal-Bench 4 con Opus 5.5, Freehand obtuvo un 61.9% a $3.38 por tarea, frente al 54.9% de Claude Code a $4.91."
+                "x": "El acceso se comprueba durante el descubrimiento y se vuelve a validar antes de la ejecución. El registro de servidores incluye comprobaciones de origen y dependencias, así como la inspección de los metadatos de las herramientas en busca de descripciones engañosas o contenido oculto. \"Reenviar solicitudes fue la parte fácil. La identidad, la autorización y la incorporación nos llevaron la mayor parte del tiempo.\""
               },
               {
                 "t": "p",
-                "x": "Martin afirma que la estructura añadida para “parchear las limitaciones del modelo” deja de ayudar a medida que Claude mejora. En el benchmark de prueba de Anthropic sobre un servicio de soporte, auditar patrones introducidos a propósito redujo el costo por ticket en torno a un 23%. Pero con modelos de gama inferior, los arneses propios superaron a Freehand, y Anthropic sugiere ejecutar evaluaciones antes y después de cualquier cambio."
+                "x": "En lugar de exponer miles de esquemas de herramientas a un modelo, PayPal ofrece dos metaherramientas: tool_search, que usa búsqueda semántica para devolver las herramientas relevantes disponibles para quien llama, y execute_tool, que ejecuta la herramienta elegida tras volver a comprobar la autorización."
               }
             ]
           }
@@ -1305,125 +937,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
-          "body": "Anthropic은 Claude 에이전트의 낡은 보조 장치를 걷어내라고 권한다.",
-          "mini_headline": "Claude Code 프롬프트 80% 삭감",
+          "headline": "PayPal 3.6M 호출\nMCP 게이트웨이 하나로",
+          "body": "PayPal MCP 게이트웨이는 서버 약 200개, 도구 3,318개를 잇는다.",
+          "mini_headline": "PayPal MCP 게이트웨이의 규모",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026(Las Vegas)의 Anthropic Claude 부스"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic은 개발자들이 Claude를 감싼 우회 장치 가운데 무엇이 아직 제 몫을 하는지 점검하길 바란다. Claude Code 2.1.335에 추가된 /claude-api harness-audit는 “구형 모델용으로 작성된 에이전트 하네스 코드”를 찾아 수정안을 diff로 제안한다."
+                "x": "PayPal은 활성 MCP 서버 약 200개와 호출 가능한 도구 3,318개를 연결하는 엔터프라이즈 Model Context Protocol(MCP) 게이트웨이를 구축했다. PayPal 엔지니어링 팀에 따르면 이 게이트웨이는 지금까지 3.6M 건이 넘는 도구 호출을 처리했다. 연결, 신원, 인가, 도구 탐색을 한곳에서 관리하면서도 다운스트림 서비스 전반에서 호출자별 권한을 그대로 유지한다."
               },
               {
                 "t": "p",
-                "x": "Anthropic의 Lance Martin은 Opus 5와 Fable 5 같은 모델을 위해 Claude Code가 “고정 규칙 다수를 포함해 시스템 프롬프트의 80% 이상을 걷어냈지만, 코딩 평가에서 측정 가능한 손실은 없었다”고 썼다."
+                "x": "클라이언트는 게이트웨이에서 한 번만 인증하면 되고, 게이트웨이는 요청자의 신원을 탐색부터 실행까지 그대로 전달한다. 사용자는 엔터프라이즈 SSO로 로그인하고, 에이전트는 범위가 더 좁은 접근 정책을 쓴다. 게이트웨이는 지원되는 AI 도구에서 원클릭으로 설치할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPal의 MCP 게이트웨이 아키텍처(Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "하루 전 공개된 Microsoft의 Freehand는 약 200단어 프롬프트에 bash 도구 하나만으로 동작한다. 연구진은 Freehand가 11개 설정 모두에서 Claude Code, Codex, Gemini CLI를 평균 5.1포인트 앞섰고 비용은 49% 낮았다고 말한다. Opus 5.5를 쓴 Terminal-Bench 4에서 Freehand는 작업당 $3.38 에 61.9%를 기록해, $4.91 에 54.9%를 낸 Claude Code를 앞섰다."
+                "x": "접근 권한은 탐색 단계에서 확인하고 실행 직전에 다시 검증한다. 서버 등록 과정에는 출처와 의존성 점검, 그리고 오해를 부르는 설명이나 숨은 내용이 없는지 살피는 도구 메타데이터 검사가 포함된다. \"요청을 전달하는 일은 쉬운 부분이었다. 시간 대부분은 신원, 인가, 온보딩에 들어갔다.\""
               },
               {
                 "t": "p",
-                "x": "Martin은 “모델의 한계를 메우려고” 덧붙인 구조가 Claude가 나아질수록 도움이 되지 않는다고 말한다. Anthropic의 간이 고객지원 벤치마크에서는 심어 둔 패턴을 점검하자 티켓당 비용이 약 23% 줄었다. 다만 하위 등급 모델에서는 자사 하네스가 Freehand보다 나았고, Anthropic은 변경 전후로 평가를 돌려 보라고 권한다."
+                "x": "PayPal은 수천 개의 도구 스키마를 모델에 그대로 노출하는 대신 메타 도구 두 개를 제공한다. 의미 기반 검색으로 호출자가 쓸 수 있는 관련 도구를 돌려주는 tool_search, 그리고 인가를 다시 확인한 뒤 선택된 도구를 실행하는 execute_tool이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Claude Code\nプロンプト80%減も成績維持",
-          "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。",
-          "mini_headline": "Claude Code、プロンプト80%削減",
+          "headline": "PayPal、ツール呼び出し\n3.6M 件をMCPで一本化",
+          "body": "PayPalのMCPゲートウェイは約200サーバーと3,318ツールを権限を保ち束ねる。",
+          "mini_headline": "PayPalのMCPゲートウェイ、大規模運用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026（Las Vegas）のAnthropic Claudeブース"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropicは、Claudeの周りに巡らせた回避策のうち、どれがまだ役に立っているかを開発者に確かめてほしいと考えている。Claude Code 2.1.335に追加された/claude-api harness-auditは、「旧モデル向けに書かれたエージェントハーネスのコード」を見つけ、修正案をdiffとして提示する。"
+                "x": "PayPalは、稼働中の約200のMCPサーバーと呼び出し可能な3,318のツールをつなぐ企業向けModel Context Protocol(MCP)ゲートウェイを構築した。PayPalのエンジニアリングチームによると、このゲートウェイはこれまでに3.6M 件を超えるツール呼び出しを処理した。接続、ID、認可、ツール探索を一元化しつつ、下流のサービス全体で呼び出し元ごとの権限を保つ。"
               },
               {
                 "t": "p",
-                "x": "AnthropicのLance Martinは、Opus 5やFable 5のようなモデル向けにClaude Codeが「多くの固定ルールを含むシステムプロンプトの80%超を削除したが、コーディング評価で測定可能な低下はなかった」と書いている。"
+                "x": "クライアントはゲートウェイで一度だけ認証すればよく、ゲートウェイはリクエストのIDを探索から実行まで引き継ぐ。ユーザーは企業のSSOでサインインし、エージェントにはより範囲を絞ったアクセスポリシーが適用される。ゲートウェイは対応するAIツールからワンクリックでインストールできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPalのMCPゲートウェイのアーキテクチャ(Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "前日に公開されたMicrosoftのFreehandは、約200語のプロンプトとbashツール一つだけで動く。研究者によると、Claude Code、Codex、Gemini CLIを11の設定すべてで上回り、平均5.1ポイント高く、コストは49%低かった。Opus 5.5を用いたTerminal-Bench 4では、Freehandがタスク当たり$3.38 で61.9%を記録し、$4.91 で54.9%のClaude Codeを上回った。"
+                "x": "アクセス権は探索時に確認され、実行前に再検証される。サーバー登録時には、ソースと依存関係のチェックに加え、誤解を招く説明や隠れた内容がないかツールのメタデータも検査する。「リクエストの転送は簡単な部分だった。時間の大半を取られたのはID、認可、オンボーディングだ」"
               },
               {
                 "t": "p",
-                "x": "Martinは、「モデルの限界を補う」ために加えた構造は、Claudeが向上するにつれ役に立たなくなると言う。Anthropicの簡易的なサポートデスクのベンチマークでは、仕込まれたパターンを監査することでチケット当たりのコストが約23%下がった。ただし下位モデルでは自社製ハーネスがFreehandを上回っており、Anthropicは変更の前後で評価を実行するよう勧めている。"
+                "x": "PayPalは数千のツールスキーマをモデルにさらす代わりに、ふたつのメタツールを用意している。セマンティック検索で呼び出し元が使える関連ツールを返すtool_searchと、認可を再確認したうえで選ばれたツールを実行するexecute_toolだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Claude Code\n系统提示删去80%得分不变",
-          "body": "Anthropic称削减提示词后编程得分持平，建议清除Claude智能体的旧脚手架。",
-          "mini_headline": "Claude Code提示词删减80%",
+          "headline": "PayPal单一MCP网关\n承载3.6M 次工具调用",
+          "body": "PayPal的MCP网关连接近200个服务器和3,318个工具，同时保留每个调用方的权限。",
+          "mini_headline": "PayPal MCP网关规模化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "AWS re:Invent 2026（Las Vegas）上的Anthropic Claude展台"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic希望开发者检验，包裹在Claude外围的各种变通手段中，哪些仍物有所值。Claude Code 2.1.335新增了/claude-api harness-audit，它能找出“为旧模型编写的智能体框架代码”，并以diff形式提出修改建议。"
+                "x": "PayPal 打造了一个企业级 Model Context Protocol（MCP）网关，连接近 200 个活跃 MCP 服务器和 3,318 个可调用工具。据 PayPal 工程团队介绍，该网关已处理超过 3.6M 次工具调用。它集中管理连接、身份、授权和工具发现，同时在下游各服务中保留针对每个调用方的权限。"
               },
               {
                 "t": "p",
-                "x": "Anthropic的Lance Martin写道，针对Opus 5和Fable 5等模型，Claude Code“删除了80%以上的系统提示，包括许多固定规则，而在编程评测中没有可测量的损失”。"
+                "x": "客户端只需在网关完成一次认证，网关会在发现和执行全过程中携带请求身份。用户通过企业 SSO 登录，智能体则使用范围更窄的访问策略；在受支持的 AI 工具中可一键安装该网关。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "PayPal 的 MCP 网关架构（Source: PayPal Blog Post）"
               },
               {
                 "t": "p",
-                "x": "前一天发布的Microsoft Freehand仅凭一个bash工具和约200词的提示运行。其研究人员称，它在全部11种设置下都胜过Claude Code、Codex和Gemini CLI，平均高出5.1分，成本低49%。在使用Opus 5.5的Terminal-Bench 4上，Freehand以每项任务$3.38 取得61.9%，而Claude Code以$4.91 取得54.9%。"
+                "x": "访问权限在发现阶段检查，并在执行前重新验证。服务器注册包括来源和依赖项检查，并会检查工具元数据中是否有误导性描述或隐藏内容。“转发请求是容易的部分。身份、授权和上线接入占用了我们大部分时间。”"
               },
               {
                 "t": "p",
-                "x": "Martin表示，为“弥补模型局限”而添加的结构，会随着Claude的进步而不再有用。在Anthropic的简易客服台基准测试中，审查预设的模式使每张工单成本降低约23%。但在较低档的模型上，官方自带的框架优于Freehand，Anthropic建议在任何改动前后都运行评测。"
+                "x": "PayPal 没有把数千个工具模式直接暴露给模型，而是提供两个元工具：tool_search 通过语义搜索返回调用方可用的相关工具；execute_tool 则在重新检查授权后运行所选工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Claude Code quita el 80% de su\nprompt y mantiene sus resultados",
-          "body": "Anthropic aconseja quitar andamiaje viejo a los agentes Claude, pues recortar su prompt no alteró sus notas.",
-          "mini_headline": "Claude Code recorta el 80% del prompt",
+          "headline": "PayPal canaliza 3.6M llamadas\npor una sola pasarela MCP",
+          "body": "La pasarela MCP de PayPal conecta casi 200 servidores y 3,318 herramientas y preserva los permisos de cada llamante.",
+          "mini_headline": "La pasarela MCP de PayPal a escala",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-                "cap": "Stand de Claude de Anthropic en AWS re:Invent 2026, Las Vegas"
+                "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic quiere que los desarrolladores comprueben qué soluciones alternativas en torno a Claude siguen mereciendo la pena. Claude Code 2.1.335 añadió /claude-api harness-audit, que localiza “código de arnés de agentes escrito para modelos anteriores” y propone correcciones en forma de diff."
+                "x": "PayPal ha creado una pasarela empresarial de Model Context Protocol (MCP) que conecta casi 200 servidores MCP activos y 3,318 herramientas invocables. La pasarela ha gestionado más de 3.6 millones de llamadas a herramientas, según el equipo de ingeniería de PayPal. Centraliza la conectividad, la identidad, la autorización y el descubrimiento de herramientas, y mantiene los permisos específicos de cada llamante en los servicios posteriores."
               },
               {
                 "t": "p",
-                "x": "Lance Martin, de Anthropic, escribe que para modelos como Opus 5 y Fable 5, Claude Code “eliminó más del 80% de su prompt de sistema, incluidas muchas reglas fijas, sin pérdida medible en las evaluaciones de programación”."
+                "x": "Los clientes se autentican una sola vez en la pasarela, que traslada la identidad de la solicitud durante el descubrimiento y la ejecución. Los usuarios inician sesión mediante SSO empresarial, mientras que los agentes usan políticas de acceso de alcance más limitado, y la pasarela puede instalarse con un solo clic en las herramientas de AI compatibles."
+              },
+              {
+                "t": "img",
+                "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+                "cap": "Arquitectura de la pasarela MCP de PayPal (Source: PayPal Blog Post)"
               },
               {
                 "t": "p",
-                "x": "Freehand, de Microsoft, publicado el día anterior, funciona con una sola herramienta bash y un prompt de unas 200 palabras. Sus investigadores afirman que superó a Claude Code, Codex y Gemini CLI en los 11 escenarios, por 5.1 puntos de media y con un costo un 49% menor. En Terminal-Bench 4 con Opus 5.5, Freehand obtuvo un 61.9% a $3.38 por tarea, frente al 54.9% de Claude Code a $4.91."
+                "x": "El acceso se comprueba durante el descubrimiento y se vuelve a validar antes de la ejecución. El registro de servidores incluye comprobaciones de origen y dependencias, así como la inspección de los metadatos de las herramientas en busca de descripciones engañosas o contenido oculto. \"Reenviar solicitudes fue la parte fácil. La identidad, la autorización y la incorporación nos llevaron la mayor parte del tiempo.\""
               },
               {
                 "t": "p",
-                "x": "Martin afirma que la estructura añadida para “parchear las limitaciones del modelo” deja de ayudar a medida que Claude mejora. En el benchmark de prueba de Anthropic sobre un servicio de soporte, auditar patrones introducidos a propósito redujo el costo por ticket en torno a un 23%. Pero con modelos de gama inferior, los arneses propios superaron a Freehand, y Anthropic sugiere ejecutar evaluaciones antes y después de cualquier cambio."
+                "x": "En lugar de exponer miles de esquemas de herramientas a un modelo, PayPal ofrece dos metaherramientas: tool_search, que usa búsqueda semántica para devolver las herramientas relevantes disponibles para quien llama, y execute_tool, que ejecuta la herramienta elegida tras volver a comprobar la autorización."
               }
             ]
           }
@@ -1431,15 +1079,15 @@
       }
     },
     {
-      "id": "develop-workload-authorization-grant",
+      "id": "github-malicious-repos-agent-configs",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "WAG, 에이전트에\n정해진 범위만 허용",
-      "body": "공유 API 키 대신 에이전트별 MCP 신원을 주는 OAuth-based 규격이다.",
-      "mini_headline": "WAG: 범위 한정 에이전트 신원",
+      "headline": "가짜 GitHub 저장소\n코딩 에이전트 설정 노려",
+      "body": "가짜 GitHub 저장소 3,500여 개가 Claude Code 등 설정을 노린다.",
+      "mini_headline": "가짜 저장소, 에이전트 설정 노려",
       "tool": "Develop",
-      "source": "Claude (Anthropic)",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "InfoWorld",
+      "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1447,209 +1095,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-            "cap": "Workload Authorization Grant: 안전한 에이전트 접근을 위한 개방형 표준"
+            "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
           },
           {
             "t": "p",
-            "x": "Anthropic이 Workload Authorization Grant(WAG) 지원을 시작한다. OAuth 기반 개방형 표준인 WAG를 쓰면 에이전트는 추적 가능한 신원과 범위가 정해진 권한으로 도구와 시스템에 접근한다. Anthropic이 공동 저술했으며 Claude Tag와 Claude Managed Agents에서 베타로 지원된다."
+            "x": "사이버보안 업체 Socket에 따르면 공격자들은 GitHub 인기 지표를 조작해 자격 증명을 훔치는 악성코드를 사용자가 내려받게 했다. 이 캠페인에 동원된 저장소는 3,500개가 넘는다. GitHub 계정도 350개 넘게 쓰였고, 저장소의 약 95%는 11월 24일과 25일 사이 22시간 동안 만들어졌다."
           },
           {
             "t": "p",
-            "x": "인가 체계는 대개 모든 요청 뒤에 사람이 있다고 가정해서 팀 일을 대신하는 에이전트는 공유 API 키나 서비스 계정에 기댄다. WAG에서는 각 에이전트가 자기 플랫폼에서 수명이 짧은 고유 자격 증명을 받고, 시스템의 인가 서버가 이를 확인한 뒤 액세스 토큰을 돌려준다. 공유 키가 없고 접근 범위도 에이전트의 권한으로 한정된다."
-          },
-          {
-            "t": "img",
-            "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-            "cap": "에이전트가 플랫폼 자격 증명을 범위가 정해진 액세스 토큰으로 교환하는 방식"
+            "x": "저장소들은 게임 소프트웨어나 AI를 로컬에서 실행하는 도구처럼 보이는 파일을 내걸었다. 내려받은 파일은 Mops Stealer를 비밀번호 걸린 압축 파일에 담아 자동 검사를 피했다. 이 악성코드는 VPN 클라이언트를 비롯한 브라우저와 네트워크 접속 도구에 저장된 자격 증명을 노린다. Anthropic의 Claude Code, OpenAI의 Codex, Google의 Gemini CLI의 로컬 설정 폴더도 통째로 복사한다."
           },
           {
             "t": "p",
-            "x": "Datadog과 PostHog는 자사 MCP 서버에서 WAG를 지원한다. Defakto는 이미 지원하고 Okta는 지원을 준비 중이다. CVS Health는 WAG로 Claude Managed Agents를 사내 MCP 서버에 연결한다."
+            "x": "악성 압축 파일은 최소 2,446회 다운로드됐다. AI 코딩 어시스턴트에서 빼낸 설정 파일에 인증 토큰이 들어 있으면 공격자가 그 서비스에 접근할 수도 있다. Kanerika의 CISO인 Lalit Rawat는 \"개발자의 노트북은 회사 나머지 부분을 여는 열쇠 꾸러미\"라고 말했다."
           },
           {
             "t": "p",
-            "x": "WAG는 Anthropic, Defakto, Okta, OpenAI, Ping Identity 엔지니어들이 공동 저술한 IETF 초안으로 제안됐다. Claude Tag에서는 퍼블릭 베타, Claude Managed Agents에서는 프라이빗 베타다."
+            "x": "전문가들의 권고는 이렇다. 감염됐다면 세션을 폐기하고 키를 바꾼다. 토큰은 수명이 짧고 범위가 좁은 것을 쓴다. AI 도구·에이전트와 이들의 회사 자원 접근 권한은 목록으로 관리한다. Rawat는 \"안전한 길을 빠른 길로 만들라\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Workload Authorization Grant\ngives agents scoped access",
-          "body": "The OAuth-based spec swaps shared API keys for a short-lived, traceable identity per agent for MCP and tool access.",
-          "mini_headline": "WAG: scoped agent identity",
+          "headline": "Fake GitHub repos target\ncoding agent config folders",
+          "body": "Over 3,500 fake GitHub repos spread malware that copies the local config folders of Claude Code, Codex and Gemini CLI.",
+          "mini_headline": "Fake repos hunt\nagent configs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant: an open standard for secure agent access"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic is introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. WAG is co-authored by Anthropic and supported in Claude Tag and Claude Managed Agents in beta."
+                "x": "Attackers manipulated GitHub's popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 repositories, cybersecurity firm Socket said. The campaign involved more than 350 GitHub accounts; about 95% of the repositories were created over 22 hours on November 24 and 25."
               },
               {
                 "t": "p",
-                "x": "Authorization often assumes a person is behind every request, so agents working for teams rely on a shared API key or service account. With WAG, each agent gets its own short-lived credential from its platform, which a system's authorization server checks before returning an access token. There are no shared keys, and access is scoped to the agent's permissions."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "How an agent exchanges its platform credential for a scoped access token"
+                "x": "The repositories offered what appeared to be gaming software and tools for running AI locally. The downloads delivered Mops Stealer in password-protected archives to evade automated scanning. The malware targets credentials stored by browsers and network access tools, including VPN clients, and copies the full local configuration folders of Anthropic's Claude Code, OpenAI's Codex and Google's Gemini CLI."
               },
               {
                 "t": "p",
-                "x": "Datadog and PostHog support WAG in their MCP servers; Defakto supports it today and Okta is building support. CVS Health uses WAG to connect Claude Managed Agents to its internal MCP servers."
+                "x": "The malicious archives had been downloaded at least 2,446 times. Configuration files stolen from AI coding assistants could contain authentication tokens attackers might use to access those services. \"A developer's laptop is a key ring for the rest of the company,\" said Lalit Rawat, CISO at Kanerika."
               },
               {
                 "t": "p",
-                "x": "WAG is proposed as an IETF draft co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It is a public beta in Claude Tag and a private beta in Claude Managed Agents."
+                "x": "Experts recommend revoking sessions and rotating keys after infection, short-lived narrowly scoped tokens, and keeping an inventory of AI tools and agents and their access to corporate resources. \"Make the safe path the fast path,\" Rawat said."
               }
             ]
           }
         },
         "ko": {
-          "headline": "WAG, 에이전트에\n정해진 범위만 허용",
-          "body": "공유 API 키 대신 에이전트별 MCP 신원을 주는 OAuth-based 규격이다.",
-          "mini_headline": "WAG: 범위 한정 에이전트 신원",
+          "headline": "가짜 GitHub 저장소\n코딩 에이전트 설정 노려",
+          "body": "가짜 GitHub 저장소 3,500여 개가 Claude Code 등 설정을 노린다.",
+          "mini_headline": "가짜 저장소, 에이전트 설정 노려",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant: 안전한 에이전트 접근을 위한 개방형 표준"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic이 Workload Authorization Grant(WAG) 지원을 시작한다. OAuth 기반 개방형 표준인 WAG를 쓰면 에이전트는 추적 가능한 신원과 범위가 정해진 권한으로 도구와 시스템에 접근한다. Anthropic이 공동 저술했으며 Claude Tag와 Claude Managed Agents에서 베타로 지원된다."
+                "x": "사이버보안 업체 Socket에 따르면 공격자들은 GitHub 인기 지표를 조작해 자격 증명을 훔치는 악성코드를 사용자가 내려받게 했다. 이 캠페인에 동원된 저장소는 3,500개가 넘는다. GitHub 계정도 350개 넘게 쓰였고, 저장소의 약 95%는 11월 24일과 25일 사이 22시간 동안 만들어졌다."
               },
               {
                 "t": "p",
-                "x": "인가 체계는 대개 모든 요청 뒤에 사람이 있다고 가정해서 팀 일을 대신하는 에이전트는 공유 API 키나 서비스 계정에 기댄다. WAG에서는 각 에이전트가 자기 플랫폼에서 수명이 짧은 고유 자격 증명을 받고, 시스템의 인가 서버가 이를 확인한 뒤 액세스 토큰을 돌려준다. 공유 키가 없고 접근 범위도 에이전트의 권한으로 한정된다."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "에이전트가 플랫폼 자격 증명을 범위가 정해진 액세스 토큰으로 교환하는 방식"
+                "x": "저장소들은 게임 소프트웨어나 AI를 로컬에서 실행하는 도구처럼 보이는 파일을 내걸었다. 내려받은 파일은 Mops Stealer를 비밀번호 걸린 압축 파일에 담아 자동 검사를 피했다. 이 악성코드는 VPN 클라이언트를 비롯한 브라우저와 네트워크 접속 도구에 저장된 자격 증명을 노린다. Anthropic의 Claude Code, OpenAI의 Codex, Google의 Gemini CLI의 로컬 설정 폴더도 통째로 복사한다."
               },
               {
                 "t": "p",
-                "x": "Datadog과 PostHog는 자사 MCP 서버에서 WAG를 지원한다. Defakto는 이미 지원하고 Okta는 지원을 준비 중이다. CVS Health는 WAG로 Claude Managed Agents를 사내 MCP 서버에 연결한다."
+                "x": "악성 압축 파일은 최소 2,446회 다운로드됐다. AI 코딩 어시스턴트에서 빼낸 설정 파일에 인증 토큰이 들어 있으면 공격자가 그 서비스에 접근할 수도 있다. Kanerika의 CISO인 Lalit Rawat는 \"개발자의 노트북은 회사 나머지 부분을 여는 열쇠 꾸러미\"라고 말했다."
               },
               {
                 "t": "p",
-                "x": "WAG는 Anthropic, Defakto, Okta, OpenAI, Ping Identity 엔지니어들이 공동 저술한 IETF 초안으로 제안됐다. Claude Tag에서는 퍼블릭 베타, Claude Managed Agents에서는 프라이빗 베타다."
+                "x": "전문가들의 권고는 이렇다. 감염됐다면 세션을 폐기하고 키를 바꾼다. 토큰은 수명이 짧고 범위가 좁은 것을 쓴다. AI 도구·에이전트와 이들의 회사 자원 접근 권한은 목록으로 관리한다. Rawat는 \"안전한 길을 빠른 길로 만들라\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "WAG、エージェントに\n範囲限定のアクセス権",
-          "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。",
-          "mini_headline": "WAG：範囲限定のエージェントID",
+          "headline": "偽GitHubリポジトリが\nエージェント設定を狙う",
+          "body": "偽GitHubリポジトリ3,500超を介し、Claude Code等の設定が盗まれる。",
+          "mini_headline": "偽リポジトリがエージェント設定を狙う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant：エージェントの安全なアクセスのためのオープン標準"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "AnthropicはWorkload Authorization Grant（WAG）のサポートを開始する。WAGはOAuthを基盤とするオープン標準で、エージェントが追跡可能なIDと範囲を限定したアクセス権でツールやシステムにアクセスできるようにする。Anthropicが共同執筆し、Claude TagとClaude Managed Agentsでベータとして対応している。"
+                "x": "サイバーセキュリティ企業のSocketによると、攻撃者はGitHubの人気指標を操作し、3,500を超えるリポジトリを使ったキャンペーンで、認証情報を盗むマルウェアをユーザーにダウンロードさせようとした。キャンペーンには350を超えるGitHubアカウントが関与し、リポジトリの約95%は11月24日から25日にかけての22時間で作成された。"
               },
               {
                 "t": "p",
-                "x": "認可の仕組みは多くの場合、すべてのリクエストの背後に人がいると想定するため、チームのために働くエージェントは共有のAPIキーやサービスアカウントに頼ることになる。WAGでは、各エージェントが自らのプラットフォームから有効期間の短い固有の認証情報を受け取り、システムの認可サーバーがそれを確認したうえでアクセストークンを返す。共有キーは存在せず、アクセスはエージェントの権限の範囲に限られる。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "エージェントがプラットフォームの認証情報を範囲限定のアクセストークンと交換する仕組み"
+                "x": "リポジトリは、ゲームソフトやAIをローカルで動かすためのツールに見えるものを提供していた。ダウンロードされたのは、自動スキャンを逃れるためにパスワード付きアーカイブに収められたMops Stealerだった。このマルウェアは、VPNクライアントを含むブラウザーやネットワーク接続ツールに保存された認証情報を狙い、AnthropicのClaude Code、OpenAIのCodex、GoogleのGemini CLIのローカル設定フォルダーを丸ごとコピーする。"
               },
               {
                 "t": "p",
-                "x": "DatadogとPostHogは自社のMCPサーバーでWAGに対応している。Defaktoは現在対応済みで、Oktaは対応を進めている。CVS HealthはWAGを使い、Claude Managed Agentsを社内のMCPサーバーに接続している。"
+                "x": "悪意あるアーカイブは少なくとも2,446回ダウンロードされた。AIコーディングアシスタントから盗まれた設定ファイルには、攻撃者が当該サービスへのアクセスに使える認証トークンが含まれている可能性がある。KanerikaのCISOであるLalit Rawat氏は「開発者のノートパソコンは、会社のほかの部分を開ける鍵束だ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "WAGは、Anthropic、Defakto、Okta、OpenAI、Ping Identityのエンジニアが共同執筆したIETFドラフトとして提案されている。Claude Tagではパブリックベータ、Claude Managed Agentsではプライベートベータだ。"
+                "x": "専門家は、感染後のセッション無効化と鍵のローテーション、有効期間が短く範囲を絞ったトークンの利用、そしてAIツールやエージェントと、それらの社内リソースへのアクセス権の棚卸しを勧めている。Rawat氏は「安全な道を速い道にせよ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "WAG为智能体\n提供限定范围的访问权",
-          "body": "OAuth-based规范为每个智能体发放短期可追溯身份，取代共享API密钥接入MCP。",
-          "mini_headline": "WAG：限定范围的智能体身份",
+          "headline": "虚假GitHub仓库\n瞄准编码智能体配置",
+          "body": "超3,500个虚假GitHub仓库传播恶意软件，窃取Claude Code等工具的配置。",
+          "mini_headline": "虚假仓库盯上智能体配置",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant：面向智能体安全访问的开放标准"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic开始支持Workload Authorization Grant（WAG）。这是一项基于OAuth的开放标准，让智能体以可追溯的身份和限定范围的权限访问工具与系统。WAG由Anthropic参与共同撰写，并已在Claude Tag和Claude Managed Agents中以测试版形式提供支持。"
+                "x": "网络安全公司 Socket 表示，攻击者操纵 GitHub 的热度指标，诱骗用户下载窃取凭据的恶意软件，这场攻击活动涉及超过 3,500 个仓库。活动动用了超过 350 个 GitHub 账号；约 95% 的仓库是在 11 月 24 日和 25 日的 22 小时内创建的。"
               },
               {
                 "t": "p",
-                "x": "授权机制往往假定每个请求背后都有一个人，因此为团队工作的智能体只能依赖共享的API密钥或服务账号。有了WAG，每个智能体都从其平台获得专属的短期凭证，系统的授权服务器先核验该凭证，再返回访问令牌。不存在共享密钥，访问范围也限定在智能体的权限之内。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "智能体如何用平台凭证换取限定范围的访问令牌"
+                "x": "这些仓库提供的看似是游戏软件和在本地运行 AI 的工具。下载内容实为装在带密码压缩包中的 Mops Stealer，以躲避自动扫描。该恶意软件针对浏览器和网络访问工具（包括 VPN 客户端）存储的凭据，并会完整复制 Anthropic 的 Claude Code、OpenAI 的 Codex 和 Google 的 Gemini CLI 的本地配置文件夹。"
               },
               {
                 "t": "p",
-                "x": "Datadog和PostHog已在各自的MCP服务器中支持WAG；Defakto目前已支持，Okta正在开发支持。CVS Health借助WAG将Claude Managed Agents连接到其内部MCP服务器。"
+                "x": "这些恶意压缩包至少被下载了 2,446 次。从 AI 编码助手窃取的配置文件可能包含认证令牌，攻击者或可借此访问相关服务。Kanerika 的 CISO Lalit Rawat 说：“开发者的笔记本电脑就是通往公司其他部分的一串钥匙。”"
               },
               {
                 "t": "p",
-                "x": "WAG已作为IETF草案提出，由来自Anthropic、Defakto、Okta、OpenAI和Ping Identity的工程师共同撰写。它在Claude Tag中为公开测试版，在Claude Managed Agents中为非公开测试版。"
+                "x": "专家建议在感染后撤销会话并轮换密钥，使用短时效、窄范围的令牌，并清点 AI 工具和智能体及其对公司资源的访问权限。Rawat 说：“让安全的路径成为快捷的路径。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Workload Authorization Grant\nda a los agentes acceso acotado",
-          "body": "La norma OAuth-based cambia las claves API compartidas por una identidad breve y rastreable por agente para MCP.",
-          "mini_headline": "WAG: identidad acotada por agente",
+          "headline": "Repos falsos de GitHub atacan\ncarpetas de agentes de código",
+          "body": "Más de 3,500 repos falsos de GitHub difunden malware que copia la configuración de Claude Code, Codex y Gemini CLI.",
+          "mini_headline": "Repos falsos tras la configuración de agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant: un estándar abierto para el acceso seguro de agentes"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic incorpora compatibilidad con Workload Authorization Grant (WAG), un estándar abierto basado en OAuth que permite a los agentes acceder a herramientas y sistemas con una identidad rastreable y un acceso acotado. WAG está coescrito por Anthropic y es compatible, en beta, con Claude Tag y Claude Managed Agents."
+                "x": "Los atacantes manipularon las métricas de popularidad de GitHub para atraer a los usuarios a descargar malware que roba credenciales, en una campaña con más de 3,500 repositorios, según la empresa de ciberseguridad Socket. En la campaña participaron más de 350 cuentas de GitHub; cerca del 95% de los repositorios se crearon en 22 horas entre el 24 y el 25 de noviembre."
               },
               {
                 "t": "p",
-                "x": "La autorización suele dar por hecho que detrás de cada solicitud hay una persona, por lo que los agentes que trabajan para equipos dependen de una clave API compartida o de una cuenta de servicio. Con WAG, cada agente recibe de su plataforma una credencial propia de corta duración, que el servidor de autorización de un sistema verifica antes de devolver un token de acceso. No hay claves compartidas y el acceso se limita a los permisos del agente."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "Cómo un agente intercambia la credencial de su plataforma por un token de acceso acotado"
+                "x": "Los repositorios ofrecían lo que parecía software de juegos y herramientas para ejecutar AI en local. Las descargas entregaban Mops Stealer en archivos comprimidos protegidos con contraseña para eludir el análisis automatizado. El malware busca las credenciales guardadas por navegadores y herramientas de acceso a red, incluidos clientes VPN, y copia por completo las carpetas de configuración locales de Claude Code de Anthropic, Codex de OpenAI y Gemini CLI de Google."
               },
               {
                 "t": "p",
-                "x": "Datadog y PostHog admiten WAG en sus servidores MCP; Defakto ya lo admite y Okta está desarrollando la compatibilidad. CVS Health usa WAG para conectar Claude Managed Agents a sus servidores MCP internos."
+                "x": "Los archivos maliciosos se habían descargado al menos 2,446 veces. Los archivos de configuración robados a los asistentes de programación con AI podrían contener tokens de autenticación que los atacantes podrían usar para acceder a esos servicios. \"El portátil de un desarrollador es un llavero para el resto de la empresa\", dijo Lalit Rawat, CISO de Kanerika."
               },
               {
                 "t": "p",
-                "x": "WAG se ha propuesto como borrador del IETF, coescrito por ingenieros de Anthropic, Defakto, Okta, OpenAI y Ping Identity. Está en beta pública en Claude Tag y en beta privada en Claude Managed Agents."
+                "x": "Los expertos recomiendan revocar las sesiones y rotar las claves tras una infección, usar tokens de corta duración y alcance limitado, y mantener un inventario de las herramientas y agentes de AI y de su acceso a los recursos corporativos. \"Haz que el camino seguro sea el camino rápido\", dijo Rawat."
               }
             ]
           }
@@ -1657,145 +1269,393 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "WAG, 에이전트에\n범위 한정 권한 부여",
-          "body": "OAuth-based 규격이 공유 API 키 대신 MCP용 에이전트 신원을 준다.",
-          "mini_headline": "WAG: 범위 한정 에이전트 신원",
+          "headline": "가짜 GitHub 저장소\n코딩 에이전트 설정 노려",
+          "body": "가짜 GitHub 저장소 3,500여 개가 Claude Code 등 설정을 노린다.",
+          "mini_headline": "가짜 저장소, 에이전트 설정 노려",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant: 안전한 에이전트 접근을 위한 개방형 표준"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic이 Workload Authorization Grant(WAG) 지원을 시작한다. WAG는 OAuth 기반 개방형 표준으로, 에이전트가 추적 가능한 신원과 범위가 정해진 권한으로 도구와 시스템에 접근하게 해 준다. Anthropic이 공동 저술했으며 Claude Tag와 Claude Managed Agents에서 베타로 지원된다."
+                "x": "사이버보안 업체 Socket에 따르면, 공격자들은 GitHub 인기 지표를 조작해 사용자가 자격 증명을 훔치는 악성코드를 내려받도록 유도했고, 이 캠페인에는 3,500개가 넘는 저장소가 동원됐다. 캠페인에는 350개가 넘는 GitHub 계정이 쓰였으며, 저장소의 약 95%가 11월 24일과 25일 사이 22시간 동안 만들어졌다."
               },
               {
                 "t": "p",
-                "x": "인가 체계는 흔히 모든 요청 뒤에 사람이 있다고 가정하기 때문에, 팀을 위해 일하는 에이전트는 공유 API 키나 서비스 계정에 기댄다. WAG에서는 각 에이전트가 자기 플랫폼에서 수명이 짧은 고유 자격 증명을 받고, 시스템의 인가 서버가 이를 확인한 뒤 액세스 토큰을 돌려준다. 공유 키는 없고, 접근 범위는 에이전트의 권한으로 한정된다."
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "에이전트가 플랫폼 자격 증명을 범위가 정해진 액세스 토큰으로 교환하는 방식"
+                "x": "저장소들은 게임 소프트웨어나 AI를 로컬에서 실행하는 도구처럼 보이는 파일을 내걸었다. 내려받은 파일은 자동 검사를 피하려고 비밀번호가 걸린 압축 파일에 Mops Stealer를 담아 전달했다. 이 악성코드는 VPN 클라이언트를 포함한 브라우저와 네트워크 접속 도구에 저장된 자격 증명을 노리고, Anthropic의 Claude Code, OpenAI의 Codex, Google의 Gemini CLI의 로컬 설정 폴더 전체를 복사한다."
               },
               {
                 "t": "p",
-                "x": "Datadog과 PostHog는 자사 MCP 서버에서 WAG를 지원한다. Defakto는 현재 지원하고 있고 Okta는 지원을 준비하고 있다. CVS Health는 WAG로 Claude Managed Agents를 사내 MCP 서버에 연결한다."
+                "x": "악성 압축 파일의 다운로드 횟수는 최소 2,446회에 이른다. AI 코딩 어시스턴트에서 빼낸 설정 파일에는 공격자가 해당 서비스에 접근하는 데 쓸 수 있는 인증 토큰이 들어 있을 수 있다. Kanerika의 CISO인 Lalit Rawat는 \"개발자의 노트북은 회사 나머지 부분을 여는 열쇠 꾸러미\"라고 말했다."
               },
               {
                 "t": "p",
-                "x": "WAG는 Anthropic, Defakto, Okta, OpenAI, Ping Identity 엔지니어들이 공동 저술한 IETF 초안으로 제안됐다. Claude Tag에서는 퍼블릭 베타, Claude Managed Agents에서는 프라이빗 베타다."
+                "x": "전문가들은 감염 뒤 세션을 폐기하고 키를 교체할 것, 수명이 짧고 범위가 좁은 토큰을 쓸 것, AI 도구와 에이전트, 그리고 이들의 회사 자원 접근 권한을 목록으로 관리할 것을 권한다. Rawat는 \"안전한 길을 빠른 길로 만들라\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "WAG、エージェントに\n範囲限定のアクセス権",
-          "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。",
-          "mini_headline": "WAG：範囲限定のエージェントID",
+          "headline": "偽GitHubリポジトリが\nエージェント設定を狙う",
+          "body": "偽GitHubリポジトリ3,500超を介し、Claude Code等の設定が盗まれる。",
+          "mini_headline": "偽リポジトリがエージェント設定を狙う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant：エージェントの安全なアクセスのためのオープン標準"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "AnthropicはWorkload Authorization Grant（WAG）のサポートを開始する。WAGはOAuthを基盤とするオープン標準で、エージェントが追跡可能なIDと範囲を限定したアクセス権でツールやシステムにアクセスできるようにする。Anthropicが共同執筆し、Claude TagとClaude Managed Agentsでベータとして対応している。"
+                "x": "サイバーセキュリティ企業のSocketによると、攻撃者はGitHubの人気指標を操作し、3,500を超えるリポジトリを使ったキャンペーンで、認証情報を盗むマルウェアをユーザーにダウンロードさせようとした。キャンペーンには350を超えるGitHubアカウントが関与し、リポジトリの約95%は11月24日から25日にかけての22時間で作成された。"
               },
               {
                 "t": "p",
-                "x": "認可の仕組みは多くの場合、すべてのリクエストの背後に人がいると想定するため、チームのために働くエージェントは共有のAPIキーやサービスアカウントに頼ることになる。WAGでは、各エージェントが自らのプラットフォームから有効期間の短い固有の認証情報を受け取り、システムの認可サーバーがそれを確認したうえでアクセストークンを返す。共有キーは存在せず、アクセスはエージェントの権限の範囲に限られる。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "エージェントがプラットフォームの認証情報を範囲限定のアクセストークンと交換する仕組み"
+                "x": "リポジトリは、ゲームソフトやAIをローカルで動かすためのツールに見えるものを提供していた。ダウンロードされたのは、自動スキャンを逃れるためにパスワード付きアーカイブに収められたMops Stealerだった。このマルウェアは、VPNクライアントを含むブラウザーやネットワーク接続ツールに保存された認証情報を狙い、AnthropicのClaude Code、OpenAIのCodex、GoogleのGemini CLIのローカル設定フォルダーを丸ごとコピーする。"
               },
               {
                 "t": "p",
-                "x": "DatadogとPostHogは自社のMCPサーバーでWAGに対応している。Defaktoは現在対応済みで、Oktaは対応を進めている。CVS HealthはWAGを使い、Claude Managed Agentsを社内のMCPサーバーに接続している。"
+                "x": "悪意あるアーカイブは少なくとも2,446回ダウンロードされた。AIコーディングアシスタントから盗まれた設定ファイルには、攻撃者が当該サービスへのアクセスに使える認証トークンが含まれている可能性がある。KanerikaのCISOであるLalit Rawat氏は「開発者のノートパソコンは、会社のほかの部分を開ける鍵束だ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "WAGは、Anthropic、Defakto、Okta、OpenAI、Ping Identityのエンジニアが共同執筆したIETFドラフトとして提案されている。Claude Tagではパブリックベータ、Claude Managed Agentsではプライベートベータだ。"
+                "x": "専門家は、感染後のセッション無効化と鍵のローテーション、有効期間が短く範囲を絞ったトークンの利用、そしてAIツールやエージェントと、それらの社内リソースへのアクセス権の棚卸しを勧めている。Rawat氏は「安全な道を速い道にせよ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "WAG为智能体\n提供限定范围的访问权",
-          "body": "OAuth-based规范为每个智能体发放短期可追溯身份，取代共享API密钥接入MCP。",
-          "mini_headline": "WAG：限定范围的智能体身份",
+          "headline": "虚假GitHub仓库\n瞄准编码智能体配置",
+          "body": "超3,500个虚假GitHub仓库传播恶意软件，窃取Claude Code等工具的配置。",
+          "mini_headline": "虚假仓库盯上智能体配置",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant：面向智能体安全访问的开放标准"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic开始支持Workload Authorization Grant（WAG）。这是一项基于OAuth的开放标准，让智能体以可追溯的身份和限定范围的权限访问工具与系统。WAG由Anthropic参与共同撰写，并已在Claude Tag和Claude Managed Agents中以测试版形式提供支持。"
+                "x": "网络安全公司 Socket 表示，攻击者操纵 GitHub 的热度指标，诱骗用户下载窃取凭据的恶意软件，这场攻击活动涉及超过 3,500 个仓库。活动动用了超过 350 个 GitHub 账号；约 95% 的仓库是在 11 月 24 日和 25 日的 22 小时内创建的。"
               },
               {
                 "t": "p",
-                "x": "授权机制往往假定每个请求背后都有一个人，因此为团队工作的智能体只能依赖共享的API密钥或服务账号。有了WAG，每个智能体都从其平台获得专属的短期凭证，系统的授权服务器先核验该凭证，再返回访问令牌。不存在共享密钥，访问范围也限定在智能体的权限之内。"
-              },
-              {
-                "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "智能体如何用平台凭证换取限定范围的访问令牌"
+                "x": "这些仓库提供的看似是游戏软件和在本地运行 AI 的工具。下载内容实为装在带密码压缩包中的 Mops Stealer，以躲避自动扫描。该恶意软件针对浏览器和网络访问工具（包括 VPN 客户端）存储的凭据，并会完整复制 Anthropic 的 Claude Code、OpenAI 的 Codex 和 Google 的 Gemini CLI 的本地配置文件夹。"
               },
               {
                 "t": "p",
-                "x": "Datadog和PostHog已在各自的MCP服务器中支持WAG；Defakto目前已支持，Okta正在开发支持。CVS Health借助WAG将Claude Managed Agents连接到其内部MCP服务器。"
+                "x": "这些恶意压缩包至少被下载了 2,446 次。从 AI 编码助手窃取的配置文件可能包含认证令牌，攻击者或可借此访问相关服务。Kanerika 的 CISO Lalit Rawat 说：“开发者的笔记本电脑就是通往公司其他部分的一串钥匙。”"
               },
               {
                 "t": "p",
-                "x": "WAG已作为IETF草案提出，由来自Anthropic、Defakto、Okta、OpenAI和Ping Identity的工程师共同撰写。它在Claude Tag中为公开测试版，在Claude Managed Agents中为非公开测试版。"
+                "x": "专家建议在感染后撤销会话并轮换密钥，使用短时效、窄范围的令牌，并清点 AI 工具和智能体及其对公司资源的访问权限。Rawat 说：“让安全的路径成为快捷的路径。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Workload Authorization Grant\nda a los agentes acceso acotado",
-          "body": "La norma OAuth-based cambia las claves API compartidas por una identidad breve y rastreable por agente para MCP.",
-          "mini_headline": "WAG: identidad acotada por agente",
+          "headline": "Repos falsos de GitHub atacan\ncarpetas de agentes de código",
+          "body": "Más de 3,500 repos falsos de GitHub difunden malware que copia la configuración de Claude Code, Codex y Gemini CLI.",
+          "mini_headline": "Repos falsos tras la configuración de agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-                "cap": "Workload Authorization Grant: un estándar abierto para el acceso seguro de agentes"
+                "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
               },
               {
                 "t": "p",
-                "x": "Anthropic incorpora compatibilidad con Workload Authorization Grant (WAG), un estándar abierto basado en OAuth que permite a los agentes acceder a herramientas y sistemas con una identidad rastreable y un acceso acotado. WAG está coescrito por Anthropic y es compatible, en beta, con Claude Tag y Claude Managed Agents."
+                "x": "Los atacantes manipularon las métricas de popularidad de GitHub para atraer a los usuarios a descargar malware que roba credenciales, en una campaña con más de 3,500 repositorios, según la empresa de ciberseguridad Socket. En la campaña participaron más de 350 cuentas de GitHub; cerca del 95% de los repositorios se crearon en 22 horas entre el 24 y el 25 de noviembre."
               },
               {
                 "t": "p",
-                "x": "La autorización suele dar por hecho que detrás de cada solicitud hay una persona, por lo que los agentes que trabajan para equipos dependen de una clave API compartida o de una cuenta de servicio. Con WAG, cada agente recibe de su plataforma una credencial propia de corta duración, que el servidor de autorización de un sistema verifica antes de devolver un token de acceso. No hay claves compartidas y el acceso se limita a los permisos del agente."
+                "x": "Los repositorios ofrecían lo que parecía software de juegos y herramientas para ejecutar AI en local. Las descargas entregaban Mops Stealer en archivos comprimidos protegidos con contraseña para eludir el análisis automatizado. El malware busca las credenciales guardadas por navegadores y herramientas de acceso a red, incluidos clientes VPN, y copia por completo las carpetas de configuración locales de Claude Code de Anthropic, Codex de OpenAI y Gemini CLI de Google."
               },
+              {
+                "t": "p",
+                "x": "Los archivos maliciosos se habían descargado al menos 2,446 veces. Los archivos de configuración robados a los asistentes de programación con AI podrían contener tokens de autenticación que los atacantes podrían usar para acceder a esos servicios. \"El portátil de un desarrollador es un llavero para el resto de la empresa\", dijo Lalit Rawat, CISO de Kanerika."
+              },
+              {
+                "t": "p",
+                "x": "Los expertos recomiendan revocar las sesiones y rotar las claves tras una infección, usar tokens de corta duración y alcance limitado, y mantener un inventario de las herramientas y agentes de AI y de su acceso a los recursos corporativos. \"Haz que el camino seguro sea el camino rápido\", dijo Rawat."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "alpine-linux-ai-code-policy",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Alpine Linux,\nAI-assisted 허용",
+      "body": "Alpine Linux는 AI-assisted 코드를 받되 커밋 표기는 막는다.",
+      "mini_headline": "Alpine, AI-assisted 코드 허용",
+      "tool": "Develop",
+      "source": "The Register",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+          },
+          {
+            "t": "p",
+            "x": "Alpine Linux 3.25가 나왔다. 뒤이어 논란이 될 만한 항목도 하나 붙었다. AI-assisted(AI 보조) 기여를 명시적으로 허용하는 정책이다."
+          },
+          {
+            "t": "p",
+            "x": "기여자 지침은 이렇다. \"커밋 메시지에서 Co-authored-by, Assisted-by 또는 이와 비슷한 표기로 AI 도구를 크레딧하지 말 것.\" 그동안 Alpine Linux에는 어느 쪽으로든 명시한 정책이 없었다. 메인테이너와 기여자들은 어떤 입장이 옳은지를 두고 치열하게 다퉈 왔다. Alpine과 Nura 개발자 Ariadne Conill은 5월 Mastodon에 Alpine Linux가 LLM 코드를 막지 않으면 배포판 포크를 고려할 수도 있다고 썼다."
+          },
+          {
+            "t": "p",
+            "x": "3.25 릴리스에서는 PostgreSQL 19 등 주요 패키지가 업데이트됐고 커널은 7.3을 쓴다. Alpine의 다운스트림 배포판 가운데 눈에 띄는 곳으로는 스마트폰 Linux Nura가 있다. 예전 이름은 postmarketOS다. Nura의 AI 정책은 정반대다. AI-generated 기여를 막고, 커뮤니티 안에서 문제를 풀 때 생성형 AI 도구를 권하는 일도 금지한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Alpine Linux now accepts\nAI-assisted contributions",
+          "body": "Alpine Linux's new contribution policy allows AI-assisted code but bars crediting chatbots in commits.",
+          "mini_headline": "Alpine allows\nAI-assisted code",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
-                "cap": "Cómo un agente intercambia la credencial de su plataforma por un token de acceso acotado"
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "Datadog y PostHog admiten WAG en sus servidores MCP; Defakto ya lo admite y Okta está desarrollando la compatibilidad. CVS Health usa WAG para conectar Claude Managed Agents a sus servidores MCP internos."
+                "x": "Alpine Linux 3.25 has arrived, followed by a potentially contentious addition: a policy explicitly allowing AI-assisted contributions."
               },
               {
                 "t": "p",
-                "x": "WAG se ha propuesto como borrador del IETF, coescrito por ingenieros de Anthropic, Defakto, Okta, OpenAI y Ping Identity. Está en beta pública en Claude Tag y en beta privada en Claude Managed Agents."
+                "x": "Contributors are told: \"Do not credit AI tools in commit messages through Co-authored-by, Assisted-by, or similar attribution.\" Alpine Linux previously had no explicit policy either way, and maintainers and contributors have been fiercely debating the correct stance. Alpine and Nura developer Ariadne Conill posted on Mastodon in May that if Alpine Linux didn't block LLM code, she might consider forking the distribution."
+              },
+              {
+                "t": "p",
+                "x": "The 3.25 release updates major packages such as PostgreSQL 19 and uses kernel 7.3. One of the most visible downstream distros of Alpine is smartphone Linux Nura, formerly known as postmarketOS. Nura's AI policy takes the opposite approach: it bans AI-generated contributions and recommending generative AI tools to solve problems within its community."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Alpine Linux,\nAI-assisted 허용",
+          "body": "Alpine Linux는 AI-assisted 코드를 받되 커밋 표기는 막는다.",
+          "mini_headline": "Alpine, AI-assisted 코드 허용",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25가 나왔다. 뒤이어 논란이 될 만한 항목도 하나 붙었다. AI-assisted(AI 보조) 기여를 명시적으로 허용하는 정책이다."
+              },
+              {
+                "t": "p",
+                "x": "기여자 지침은 이렇다. \"커밋 메시지에서 Co-authored-by, Assisted-by 또는 이와 비슷한 표기로 AI 도구를 크레딧하지 말 것.\" 그동안 Alpine Linux에는 어느 쪽으로든 명시한 정책이 없었다. 메인테이너와 기여자들은 어떤 입장이 옳은지를 두고 치열하게 다퉈 왔다. Alpine과 Nura 개발자 Ariadne Conill은 5월 Mastodon에 Alpine Linux가 LLM 코드를 막지 않으면 배포판 포크를 고려할 수도 있다고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "3.25 릴리스에서는 PostgreSQL 19 등 주요 패키지가 업데이트됐고 커널은 7.3을 쓴다. Alpine의 다운스트림 배포판 가운데 눈에 띄는 곳으로는 스마트폰 Linux Nura가 있다. 예전 이름은 postmarketOS다. Nura의 AI 정책은 정반대다. AI-generated 기여를 막고, 커뮤니티 안에서 문제를 풀 때 생성형 AI 도구를 권하는 일도 금지한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Alpine Linux、\nAI-assistedを容認",
+          "body": "Alpine LinuxはAI-assistedコードを認め、コミットへの記名は禁じる。",
+          "mini_headline": "Alpine、AI-assistedコードを容認",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25が登場し、続いて議論を呼びそうな追加があった。AI-assisted(AI支援)の貢献を明示的に認めるポリシーだ。"
+              },
+              {
+                "t": "p",
+                "x": "貢献者には「コミットメッセージでCo-authored-by、Assisted-by、または同様の表記によってAIツールをクレジットしないこと」と指示されている。Alpine Linuxにはこれまでどちらの方向にも明示的なポリシーがなく、メンテナーと貢献者は正しい立場をめぐって激しく議論してきた。AlpineとNuraの開発者であるAriadne Conillは5月、Alpine LinuxがLLMのコードを締め出さないならディストリビューションのフォークも検討するかもしれないとMastodonに投稿した。"
+              },
+              {
+                "t": "p",
+                "x": "3.25リリースではPostgreSQL 19などの主要パッケージが更新され、カーネル7.3が採用された。Alpineの下流ディストリビューションで特に目立つもののひとつが、かつてpostmarketOSと呼ばれていたスマートフォン向けLinuxのNuraだ。NuraのAIポリシーは正反対の立場を取り、AI-generatedの貢献や、コミュニティ内で問題解決に生成AIツールを勧めることを禁じている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Alpine Linux\n接纳AI-assisted",
+          "body": "Alpine Linux政策允许AI-assisted代码，但禁止在提交中署名聊天机器人。",
+          "mini_headline": "Alpine接纳AI-assisted代码",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25 已经发布，随后还加入了一项可能引发争议的内容：一项明确允许 AI-assisted（AI 辅助）贡献的政策。"
+              },
+              {
+                "t": "p",
+                "x": "贡献者被告知：“不要在提交信息中通过 Co-authored-by、Assisted-by 或类似署名方式为 AI 工具记功。”此前 Alpine Linux 在这一问题上没有任何明确政策，维护者和贡献者一直在激烈争论正确立场。Alpine 和 Nura 开发者 Ariadne Conill 曾在 5 月于 Mastodon 上发文称，如果 Alpine Linux 不阻止 LLM 代码，她可能会考虑分叉该发行版。"
+              },
+              {
+                "t": "p",
+                "x": "3.25 版本更新了 PostgreSQL 19 等主要软件包，并采用 7.3 内核。Alpine 最引人注目的下游发行版之一是智能手机 Linux 发行版 Nura，其前身为 postmarketOS。Nura 的 AI 政策采取了相反做法：禁止 AI-generated 贡献，也禁止在社区内推荐使用生成式 AI 工具解决问题。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Alpine Linux ya acepta\ncontribuciones AI-assisted",
+          "body": "La nueva política de Alpine Linux admite código AI-assisted, pero prohíbe acreditar a chatbots en los commits.",
+          "mini_headline": "Alpine admite código AI-assisted",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Ha llegado Alpine Linux 3.25 y, tras ella, una incorporación que puede resultar polémica: una política que permite explícitamente las contribuciones AI-assisted (asistidas por AI)."
+              },
+              {
+                "t": "p",
+                "x": "A los colaboradores se les indica: \"No acrediten a las herramientas de AI en los mensajes de commit mediante Co-authored-by, Assisted-by o atribuciones similares\". Hasta ahora Alpine Linux no tenía una política explícita en ningún sentido, y mantenedores y colaboradores han debatido con intensidad cuál es la postura correcta. Ariadne Conill, desarrolladora de Alpine y Nura, publicó en Mastodon en mayo que, si Alpine Linux no bloqueaba el código de LLM, podría plantearse hacer un fork de la distribución."
+              },
+              {
+                "t": "p",
+                "x": "La versión 3.25 actualiza paquetes importantes como PostgreSQL 19 y usa el kernel 7.3. Una de las distribuciones derivadas más visibles de Alpine es Nura, el Linux para smartphones antes conocido como postmarketOS. La política de AI de Nura adopta el enfoque contrario: prohíbe las contribuciones AI-generated y recomendar herramientas de AI generativa para resolver problemas dentro de su comunidad."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Alpine Linux,\nAI-assisted 허용",
+          "body": "Alpine Linux는 AI-assisted 코드를 받되 커밋 표기는 막는다.",
+          "mini_headline": "Alpine, AI-assisted 코드 허용",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25가 나왔고, 뒤이어 논란이 될 만한 항목이 추가됐다. AI-assisted(AI 보조) 기여를 명시적으로 허용하는 정책이다."
+              },
+              {
+                "t": "p",
+                "x": "기여자에게는 이런 지침이 주어진다. \"커밋 메시지에서 Co-authored-by, Assisted-by 또는 이와 비슷한 표기로 AI 도구를 크레딧하지 말 것.\" Alpine Linux에는 그동안 어느 쪽으로도 명시적인 정책이 없었고, 메인테이너와 기여자들은 올바른 입장을 두고 치열하게 논쟁해 왔다. Alpine과 Nura 개발자 Ariadne Conill은 5월 Mastodon에 Alpine Linux가 LLM 코드를 막지 않으면 배포판 포크를 고려할 수도 있다고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "3.25 릴리스는 PostgreSQL 19 같은 주요 패키지를 업데이트했고 커널 7.3을 쓴다. Alpine의 다운스트림 배포판 가운데 가장 눈에 띄는 것 중 하나는 예전 이름이 postmarketOS인 스마트폰 Linux Nura다. Nura의 AI 정책은 정반대 접근을 택했다. AI-generated 기여를 금지하고, 커뮤니티 안에서 문제 해결에 생성형 AI 도구를 권하는 것도 금지한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Alpine Linux、\nAI-assistedを容認",
+          "body": "Alpine LinuxはAI-assistedコードを認め、コミットへの記名は禁じる。",
+          "mini_headline": "Alpine、AI-assistedコードを容認",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25が登場し、続いて議論を呼びそうな追加があった。AI-assisted(AI支援)の貢献を明示的に認めるポリシーだ。"
+              },
+              {
+                "t": "p",
+                "x": "貢献者には「コミットメッセージでCo-authored-by、Assisted-by、または同様の表記によってAIツールをクレジットしないこと」と指示されている。Alpine Linuxにはこれまでどちらの方向にも明示的なポリシーがなく、メンテナーと貢献者は正しい立場をめぐって激しく議論してきた。AlpineとNuraの開発者であるAriadne Conillは5月、Alpine LinuxがLLMのコードを締め出さないならディストリビューションのフォークも検討するかもしれないとMastodonに投稿した。"
+              },
+              {
+                "t": "p",
+                "x": "3.25リリースではPostgreSQL 19などの主要パッケージが更新され、カーネル7.3が採用された。Alpineの下流ディストリビューションで特に目立つもののひとつが、かつてpostmarketOSと呼ばれていたスマートフォン向けLinuxのNuraだ。NuraのAIポリシーは正反対の立場を取り、AI-generatedの貢献や、コミュニティ内で問題解決に生成AIツールを勧めることを禁じている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Alpine Linux\n接纳AI-assisted",
+          "body": "Alpine Linux政策允许AI-assisted代码，但禁止在提交中署名聊天机器人。",
+          "mini_headline": "Alpine接纳AI-assisted代码",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Alpine Linux 3.25 已经发布，随后还加入了一项可能引发争议的内容：一项明确允许 AI-assisted（AI 辅助）贡献的政策。"
+              },
+              {
+                "t": "p",
+                "x": "贡献者被告知：“不要在提交信息中通过 Co-authored-by、Assisted-by 或类似署名方式为 AI 工具记功。”此前 Alpine Linux 在这一问题上没有任何明确政策，维护者和贡献者一直在激烈争论正确立场。Alpine 和 Nura 开发者 Ariadne Conill 曾在 5 月于 Mastodon 上发文称，如果 Alpine Linux 不阻止 LLM 代码，她可能会考虑分叉该发行版。"
+              },
+              {
+                "t": "p",
+                "x": "3.25 版本更新了 PostgreSQL 19 等主要软件包，并采用 7.3 内核。Alpine 最引人注目的下游发行版之一是智能手机 Linux 发行版 Nura，其前身为 postmarketOS。Nura 的 AI 政策采取了相反做法：禁止 AI-generated 贡献，也禁止在社区内推荐使用生成式 AI 工具解决问题。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Alpine Linux ya acepta\ncontribuciones AI-assisted",
+          "body": "La nueva política de Alpine Linux admite código AI-assisted, pero prohíbe acreditar a chatbots en los commits.",
+          "mini_headline": "Alpine admite código AI-assisted",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Ha llegado Alpine Linux 3.25 y, tras ella, una incorporación que puede resultar polémica: una política que permite explícitamente las contribuciones AI-assisted (asistidas por AI)."
+              },
+              {
+                "t": "p",
+                "x": "A los colaboradores se les indica: \"No acrediten a las herramientas de AI en los mensajes de commit mediante Co-authored-by, Assisted-by o atribuciones similares\". Hasta ahora Alpine Linux no tenía una política explícita en ningún sentido, y mantenedores y colaboradores han debatido con intensidad cuál es la postura correcta. Ariadne Conill, desarrolladora de Alpine y Nura, publicó en Mastodon en mayo que, si Alpine Linux no bloqueaba el código de LLM, podría plantearse hacer un fork de la distribución."
+              },
+              {
+                "t": "p",
+                "x": "La versión 3.25 actualiza paquetes importantes como PostgreSQL 19 y usa el kernel 7.3. Una de las distribuciones derivadas más visibles de Alpine es Nura, el Linux para smartphones antes conocido como postmarketOS. La política de AI de Nura adopta el enfoque contrario: prohíbe las contribuciones AI-generated y recomendar herramientas de AI generativa para resolver problemas dentro de su comunidad."
               }
             ]
           }

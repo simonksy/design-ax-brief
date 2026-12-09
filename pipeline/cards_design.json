@@ -1,1163 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "design",
   "cards": [
     {
-      "id": "nanobanana3-image-control",
+      "id": "mazda-astra-crashcan",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Nano Banana 3\n투명 배경·안정적 편집",
-      "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
-      "mini_headline": "Nano Banana 3, 제어력 강화",
-      "tool": "KeyShot",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-          },
-          {
-            "t": "p",
-            "x": "오늘 Nano Banana 3를 공개한다. 지금까지 나온 이미지 모델 가운데 가장 뛰어나며, 작업물을 더 정밀하게 다루도록 만들었다. 컨트롤이 더 세밀해졌고 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집도 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸거나, 조명이 저절로 맞춰지는 상태에서 제품 위치를 옮길 수 있다. 정확한 hex 코드로 에셋 색을 바꾸거나 깔끔한 로고를 투명 배경으로 뽑아내기도 한다."
-          },
-          {
-            "t": "video",
-            "yt": "Np09kWcQXzU"
-          },
-          {
-            "t": "p",
-            "x": "Nano Banana 3는 공간을 이해하기 때문에 간단한 탭이나 낙서, 프롬프트만으로 객체를 떼어 내고 평면 이미지를 배경·객체·텍스트 레이어로 따로 나눈다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 고칠 수 있는 텍스트와 장면을 읽어 내는 효과가 따라온다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-            "cap": "투명 배경 스티커"
-          },
-          {
-            "t": "p",
-            "x": "개선된 부분은 다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지로 하는 브랜드·스타일 제어다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-            "cap": "피사체 일관성"
-          },
-          {
-            "t": "p",
-            "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Nano Banana 3 adds transparent\nbackgrounds and steady edits",
-          "body": "Google's Nano Banana 3 adds transparent backgrounds, consistent characters and multi-turn edits that hold.",
-          "mini_headline": "Nano Banana 3 sharpens control",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It introduces more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3 uses spatial understanding to isolate objects from a simple tap, doodle, or prompt, and can split a flat image into separate layers: the background, the objects, and the text. Request SVG outputs in the API or Google Flow for live editable text and scene-aware effects."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "Stickers with transparent backgrounds"
-              },
-              {
-                "t": "p",
-                "x": "Improvements include multi-turn consistency, subject consistency, text rendering and localization, native 1K and 2K outputs with options to upscale up to 4K and 8K, and brand and style control using multiple reference images."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "Subject consistency"
-              },
-              {
-                "t": "p",
-                "x": "Integrations are rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine. Every image generated or edited with Nano Banana 3 carries an imperceptible SynthID watermark and C2PA Content Credentials. It is rolling out globally starting today in the Gemini app, Google Search, Google Flow, the Gemini API and Google AI Studio."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Nano Banana 3\n투명 배경·안정적 편집",
-          "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
-          "mini_headline": "Nano Banana 3, 제어력 강화",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "오늘 Nano Banana 3를 공개한다. 지금까지 나온 이미지 모델 가운데 가장 뛰어나며, 작업물을 더 정밀하게 다루도록 만들었다. 컨트롤이 더 세밀해졌고 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집도 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸거나, 조명이 저절로 맞춰지는 상태에서 제품 위치를 옮길 수 있다. 정확한 hex 코드로 에셋 색을 바꾸거나 깔끔한 로고를 투명 배경으로 뽑아내기도 한다."
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3는 공간을 이해하기 때문에 간단한 탭이나 낙서, 프롬프트만으로 객체를 떼어 내고 평면 이미지를 배경·객체·텍스트 레이어로 따로 나눈다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 고칠 수 있는 텍스트와 장면을 읽어 내는 효과가 따라온다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "투명 배경 스티커"
-              },
-              {
-                "t": "p",
-                "x": "개선된 부분은 다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지로 하는 브랜드·스타일 제어다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "피사체 일관성"
-              },
-              {
-                "t": "p",
-                "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Nano Banana 3\n透明背景と安定した編集",
-          "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
-          "mini_headline": "Nano Banana 3、制御を強化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "透明背景のステッカー"
-              },
-              {
-                "t": "p",
-                "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "被写体の一貫性"
-              },
-              {
-                "t": "p",
-                "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Nano Banana 3\n支持透明背景与稳定编辑",
-          "body": "Google的Nano Banana 3新增透明背景、角色一致性和稳定的多轮编辑。",
-          "mini_headline": "Nano Banana 3 强化控制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "今天我们推出 Nano Banana 3——迄今最好的图像模型，旨在让人们更精确地掌控自己的作品。它带来更细致的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。可以在不破坏版式的情况下更换海报标题，移动产品时光线自动调整，用精确的 hex 色值为素材重新上色，或导出透明背景的干净标志。"
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3 借助空间理解，只需轻点、涂画或一句提示即可分离对象，还能把平面图像拆分为背景、对象和文字等独立图层。在 API 或 Google Flow 中请求 SVG 输出，即可获得可实时编辑的文字和感知场景的效果。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "透明背景贴纸"
-              },
-              {
-                "t": "p",
-                "x": "改进包括多轮一致性、主体一致性、文字渲染与本地化、原生 1K 和 2K 输出（可放大至 4K 和 8K ），以及借助多张参考图实现的品牌与风格控制。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "主体一致性"
-              },
-              {
-                "t": "p",
-                "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nano Banana 3 añade fondos\ntransparentes y edición estable",
-          "body": "Nano Banana 3, de Google, añade fondos transparentes, personajes coherentes y ediciones estables en varios turnos.",
-          "mini_headline": "Nano Banana 3 afina el control",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "Hoy presentamos Nano Banana 3, nuestro mejor modelo de imagen hasta ahora, diseñado para dar más precisión y control sobre las creaciones. Incorpora controles más detallados, fondos transparentes, una consistencia fiable de personajes y ediciones de varios turnos de alta calidad. Permite cambiar el titular de un póster sin romper el diseño, mover un producto mientras la iluminación se ajusta sola, recolorear un recurso con códigos hex exactos o exportar logotipos limpios sobre fondos transparentes."
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3 usa comprensión espacial para aislar objetos con un simple toque, un garabato o una instrucción, y puede dividir una imagen plana en capas separadas: el fondo, los objetos y el texto. Al solicitar salidas SVG en la API o en Google Flow se obtiene texto editable en vivo y efectos que tienen en cuenta la escena."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "Pegatinas con fondo transparente"
-              },
-              {
-                "t": "p",
-                "x": "Las mejoras incluyen consistencia en varios turnos, consistencia del sujeto, renderizado y localización de texto, salidas nativas en 1K y 2K con opción de escalar hasta 4K y 8K, y control de marca y estilo con varias imágenes de referencia."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "Consistencia del sujeto"
-              },
-              {
-                "t": "p",
-                "x": "Las integraciones llegan a plataformas como Adobe, Figma Weave, Comfy y Unreal Engine. Cada imagen generada o editada con Nano Banana 3 lleva una marca de agua SynthID imperceptible y C2PA Content Credentials. Desde hoy se despliega en todo el mundo en la app Gemini, Google Search, Google Flow, la Gemini API y Google AI Studio."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Nano Banana 3\n투명 배경·안정적 편집",
-          "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
-          "mini_headline": "Nano Banana 3, 제어력 강화",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "오늘 Nano Banana 3를 공개한다. 지금까지 가장 뛰어난 이미지 모델로, 작업물을 더 정밀하게 제어할 수 있도록 만들었다. 더 세밀한 컨트롤, 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집을 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸고, 조명이 자동으로 맞춰지는 가운데 제품 위치를 옮기고, 정확한 hex 코드로 에셋 색을 바꾸거나, 투명 배경의 깔끔한 로고를 내보낼 수 있다."
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3는 공간 이해 능력으로 간단한 탭, 낙서, 프롬프트만으로 객체를 분리하고, 평면 이미지를 배경·객체·텍스트의 개별 레이어로 나눌 수 있다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 편집 가능한 텍스트와 장면을 인식하는 효과를 쓸 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "투명 배경 스티커"
-              },
-              {
-                "t": "p",
-                "x": "다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지를 활용한 브랜드·스타일 제어가 개선됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "피사체 일관성"
-              },
-              {
-                "t": "p",
-                "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에 통합이 순차 적용되고 있다. Nano Banana 3로 생성하거나 편집한 모든 이미지에는 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Nano Banana 3\n透明背景と安定した編集",
-          "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
-          "mini_headline": "Nano Banana 3、制御を強化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "透明背景のステッカー"
-              },
-              {
-                "t": "p",
-                "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "被写体の一貫性"
-              },
-              {
-                "t": "p",
-                "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Nano Banana 3\n支持透明背景与稳定编辑",
-          "body": "Google的Nano Banana 3新增透明背景、角色一致性和稳定的多轮编辑。",
-          "mini_headline": "Nano Banana 3 强化控制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "今天我们推出 Nano Banana 3——迄今最好的图像模型，旨在让人们更精确地掌控自己的作品。它带来更细致的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。可以在不破坏版式的情况下更换海报标题，移动产品时光线自动调整，用精确的 hex 色值为素材重新上色，或导出透明背景的干净标志。"
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3 借助空间理解，只需轻点、涂画或一句提示即可分离对象，还能把平面图像拆分为背景、对象和文字等独立图层。在 API 或 Google Flow 中请求 SVG 输出，即可获得可实时编辑的文字和感知场景的效果。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "透明背景贴纸"
-              },
-              {
-                "t": "p",
-                "x": "改进包括多轮一致性、主体一致性、文字渲染与本地化、原生 1K 和 2K 输出（可放大至 4K 和 8K ），以及借助多张参考图实现的品牌与风格控制。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "主体一致性"
-              },
-              {
-                "t": "p",
-                "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nano Banana 3 añade fondos\ntransparentes y edición estable",
-          "body": "Nano Banana 3, de Google, añade fondos transparentes, personajes coherentes y ediciones estables en varios turnos.",
-          "mini_headline": "Nano Banana 3 afina el control",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-              },
-              {
-                "t": "p",
-                "x": "Hoy presentamos Nano Banana 3, nuestro mejor modelo de imagen hasta ahora, diseñado para dar más precisión y control sobre las creaciones. Incorpora controles más detallados, fondos transparentes, una consistencia fiable de personajes y ediciones de varios turnos de alta calidad. Permite cambiar el titular de un póster sin romper el diseño, mover un producto mientras la iluminación se ajusta sola, recolorear un recurso con códigos hex exactos o exportar logotipos limpios sobre fondos transparentes."
-              },
-              {
-                "t": "video",
-                "yt": "Np09kWcQXzU"
-              },
-              {
-                "t": "p",
-                "x": "Nano Banana 3 usa comprensión espacial para aislar objetos con un simple toque, un garabato o una instrucción, y puede dividir una imagen plana en capas separadas: el fondo, los objetos y el texto. Al solicitar salidas SVG en la API o en Google Flow se obtiene texto editable en vivo y efectos que tienen en cuenta la escena."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-                "cap": "Pegatinas con fondo transparente"
-              },
-              {
-                "t": "p",
-                "x": "Las mejoras incluyen consistencia en varios turnos, consistencia del sujeto, renderizado y localización de texto, salidas nativas en 1K y 2K con opción de escalar hasta 4K y 8K, y control de marca y estilo con varias imágenes de referencia."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-                "cap": "Consistencia del sujeto"
-              },
-              {
-                "t": "p",
-                "x": "Las integraciones llegan a plataformas como Adobe, Figma Weave, Comfy y Unreal Engine. Cada imagen generada o editada con Nano Banana 3 lleva una marca de agua SynthID imperceptible y C2PA Content Credentials. Desde hoy se despliega en todo el mundo en la app Gemini, Google Search, Google Flow, la Gemini API y Google AI Studio."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "canva-cora-agent-launch",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
-      "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
-      "mini_headline": "Canva, Cora 에이전트 출시",
-      "tool": "AI Workflow",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-            "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
-          },
-          {
-            "t": "p",
-            "x": "Canva가 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트를 플랫폼에 들인다고 밝혔다. Cora라는 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만든다. 사용자는 프롬프트를 쓰거나 Canva 편집기에서 결과물을 손보면 된다."
-          },
-          {
-            "t": "p",
-            "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트 때 내놓았다가 비용과 서버 부하 우려로 곧 접은 AI 어시스턴트의 자리를 잇는다. 효율이 떨어지는 하위 에이전트를 여럿 돌리지 않고 단일 에이전트 하나가 플랫폼 전반에서 일한다. Canva가 부담하는 운영 비용도 90퍼센트 넘게 줄었다."
-          },
-          {
-            "t": "p",
-            "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Cora는 사용자가 입력하는 동안 관련 템플릿을 제시하고, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계로 된 지시를 따르고 백그라운드에서 작업하며, 디자인은 편집 가능한 개별 요소로 짠다. 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Canva's Cora agent designs\nacross the whole platform",
-          "body": "Canva's new Cora agent, which replaces its AI assistant, can design across the company's entire platform.",
-          "mini_headline": "Canva launches Cora agent",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora can reference templates from across Canva to generate a design."
-              },
-              {
-                "t": "p",
-                "x": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools. The AI agent, called Cora, uses Canva’s creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or in Canva’s editor."
-              },
-              {
-                "t": "p",
-                "x": "Cora is a replacement for Canva’s AI assistant, which the company launched in April as part of its big AI 2.0 update and paused shortly afterward, citing concerns about cost and server load. Cora is a single agent that can operate across the platform, rather than using less efficient sub-agents, and is more than 90 percent cheaper for Canva to operate."
-              },
-              {
-                "t": "p",
-                "x": "“It [Cora] knows what your brand is, what images are like in a design, what templates are, animations, audio, video, graphics, and fonts look like, and it can manipulate them all itself directly,” said cofounder and chief product officer Cameron Adams."
-              },
-              {
-                "t": "p",
-                "x": "Cora presents relevant templates as you type, and Canva says it compensates creators each time Cora uses their templates. It follows multistep instructions, works in the background, and builds designs from individual elements you can edit. Cora is rolling out to free and paid users across the US, Canada, the UK, Australia, and New Zealand."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
-          "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
-          "mini_headline": "Canva, Cora 에이전트 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
-              },
-              {
-                "t": "p",
-                "x": "Canva가 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트를 플랫폼에 들인다고 밝혔다. Cora라는 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만든다. 사용자는 프롬프트를 쓰거나 Canva 편집기에서 결과물을 손보면 된다."
-              },
-              {
-                "t": "p",
-                "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트 때 내놓았다가 비용과 서버 부하 우려로 곧 접은 AI 어시스턴트의 자리를 잇는다. 효율이 떨어지는 하위 에이전트를 여럿 돌리지 않고 단일 에이전트 하나가 플랫폼 전반에서 일한다. Canva가 부담하는 운영 비용도 90퍼센트 넘게 줄었다."
-              },
-              {
-                "t": "p",
-                "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Cora는 사용자가 입력하는 동안 관련 템플릿을 제시하고, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계로 된 지시를 따르고 백그라운드에서 작업하며, 디자인은 편집 가능한 개별 요소로 짠다. 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "CanvaのCora\nプラットフォーム全体で設計",
-          "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
-          "mini_headline": "CanvaがCoraエージェントを公開",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "CoraはCanva全体のテンプレートを参照してデザインを生成できる。"
-              },
-              {
-                "t": "p",
-                "x": "Canvaは、自社のフォーマットとツールをより深く理解する新しいAIエージェントでプラットフォームを強化すると発表した。CoraというこのAIエージェントは、Canvaのクリエイティブスイートを使ってプレゼンテーション、ドキュメント、シート、ウェブサイト、ソーシャルメディア投稿、動画などを生成し、ユーザーはプロンプトやCanvaのエディタで出力を調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Coraは、Canvaが四月に大型アップデートAI 2.0の一環として投入し、コストとサーバー負荷への懸念から間もなく停止したAIアシスタントの後継だ。効率の劣るサブエージェントを使うのではなく、プラットフォーム全体で動く単一のエージェントであり、Canvaにとっての運用コストは90パーセント以上安い。"
-              },
-              {
-                "t": "p",
-                "x": "「それ[Cora]は、あなたのブランドが何か、デザインの中で画像がどうなっているか、テンプレートとは何か、アニメーション、オーディオ、動画、グラフィック、フォントがどういうものかを理解しており、それらすべてを自ら直接操作できる」と、共同創業者で最高製品責任者のCameron Adamsは語った。"
-              },
-              {
-                "t": "p",
-                "x": "Coraは入力中に関連するテンプレートを提示し、Canvaによれば、Coraがクリエイターのテンプレートを使うたびに報酬を支払う。複数ステップの指示に従い、バックグラウンドで動作し、編集可能な個別の要素からデザインを組み立てる。Coraは米国(US)、カナダ、英国(UK)、オーストラリア、ニュージーランドの無料・有料ユーザーに順次提供される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Canva推出Cora智能体\n可横跨整个平台做设计",
-          "body": "Canva新推出的Cora智能体取代原有AI助手，可在整个平台上完成设计。",
-          "mini_headline": "Canva 推出 Cora 智能体",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora 可参考 Canva 各处的模板来生成设计。"
-              },
-              {
-                "t": "p",
-                "x": "Canva 表示，正以一款更深入理解其格式与工具的新 AI 智能体升级平台。这款名为 Cora 的 AI 智能体借助 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，用户可通过提示词或在 Canva 编辑器中调整结果。"
-              },
-              {
-                "t": "p",
-                "x": "Cora 取代了 Canva 的 AI 助手。该助手于四月作为大型 AI 2.0 更新的一部分推出，不久便因成本和服务器负载方面的顾虑而暂停。Cora 是能在整个平台运行的单一智能体，而非使用效率较低的子智能体，对 Canva 而言运营成本要低 90% 以上。"
-              },
-              {
-                "t": "p",
-                "x": "“它[Cora]知道你的品牌是什么，设计中的图像是什么样，模板是什么，动画、音频、视频、图形和字体是什么样子，并能直接自行操控所有这些。”联合创始人兼首席产品官 Cameron Adams 说。"
-              },
-              {
-                "t": "p",
-                "x": "Cora 会在你输入时推荐相关模板，Canva 表示每次 Cora 使用创作者的模板都会向其付费。它能执行多步骤指令、在后台工作，并用可编辑的独立元素搭建设计。Cora 正面向美国（US）、加拿大、英国（UK）、澳大利亚和新西兰的免费及付费用户陆续推出。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El agente Cora de Canva\ndiseña en toda la plataforma",
-          "body": "El nuevo agente Cora de Canva, que reemplaza a su asistente de AI, puede diseñar en toda la plataforma de la empresa.",
-          "mini_headline": "Canva lanza el agente Cora",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora puede consultar plantillas de todo Canva para generar un diseño."
-              },
-              {
-                "t": "p",
-                "x": "Canva afirma que está mejorando su plataforma con un nuevo agente de AI que entiende mejor sus formatos y herramientas. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, hojas de cálculo, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o en el editor de Canva."
-              },
-              {
-                "t": "p",
-                "x": "Cora sustituye al asistente de AI de Canva, que la empresa lanzó en abril como parte de su gran actualización AI 2.0 y pausó poco después por preocupaciones sobre el costo y la carga de los servidores. Cora es un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes, y a Canva le cuesta más de un 90 por ciento menos operarlo."
-              },
-              {
-                "t": "p",
-                "x": "“Él [Cora] sabe cuál es tu marca, cómo son las imágenes de un diseño, qué son las plantillas y cómo son las animaciones, el audio, el video, los gráficos y las fuentes, y puede manipularlos todos directamente por sí mismo”, dijo el cofundador y director de producto Cameron Adams."
-              },
-              {
-                "t": "p",
-                "x": "Cora presenta plantillas relevantes mientras escribes, y Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas. Sigue instrucciones de varios pasos, trabaja en segundo plano y construye diseños a partir de elementos individuales editables. Cora se está desplegando para usuarios gratuitos y de pago en Estados Unidos (US), Canadá, Reino Unido (UK), Australia y Nueva Zelanda."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
-          "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
-          "mini_headline": "Canva, Cora 에이전트 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
-              },
-              {
-                "t": "p",
-                "x": "Canva는 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트로 플랫폼을 업그레이드한다고 밝혔다. Cora라는 이름의 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만들고, 사용자는 프롬프트나 Canva 편집기에서 결과물을 조정할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트의 일부로 내놓았다가 비용과 서버 부하 우려로 곧 중단한 AI 어시스턴트를 대체한다. Cora는 효율이 떨어지는 하위 에이전트를 쓰는 대신 플랫폼 전반에서 작동하는 단일 에이전트이며, Canva가 운영하는 비용은 90퍼센트 넘게 저렴하다."
-              },
-              {
-                "t": "p",
-                "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Cora는 입력하는 동안 관련 템플릿을 제시하며, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계 지시를 따르고, 백그라운드에서 작업하며, 편집 가능한 개별 요소로 디자인을 구성한다. Cora는 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "CanvaのCora\nプラットフォーム全体で設計",
-          "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
-          "mini_headline": "CanvaがCoraエージェントを公開",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "CoraはCanva全体のテンプレートを参照してデザインを生成できる。"
-              },
-              {
-                "t": "p",
-                "x": "Canvaは、自社のフォーマットとツールをより深く理解する新しいAIエージェントでプラットフォームを強化すると発表した。CoraというこのAIエージェントは、Canvaのクリエイティブスイートを使ってプレゼンテーション、ドキュメント、シート、ウェブサイト、ソーシャルメディア投稿、動画などを生成し、ユーザーはプロンプトやCanvaのエディタで出力を調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Coraは、Canvaが四月に大型アップデートAI 2.0の一環として投入し、コストとサーバー負荷への懸念から間もなく停止したAIアシスタントの後継だ。効率の劣るサブエージェントを使うのではなく、プラットフォーム全体で動く単一のエージェントであり、Canvaにとっての運用コストは90パーセント以上安い。"
-              },
-              {
-                "t": "p",
-                "x": "「それ[Cora]は、あなたのブランドが何か、デザインの中で画像がどうなっているか、テンプレートとは何か、アニメーション、オーディオ、動画、グラフィック、フォントがどういうものかを理解しており、それらすべてを自ら直接操作できる」と、共同創業者で最高製品責任者のCameron Adamsは語った。"
-              },
-              {
-                "t": "p",
-                "x": "Coraは入力中に関連するテンプレートを提示し、Canvaによれば、Coraがクリエイターのテンプレートを使うたびに報酬を支払う。複数ステップの指示に従い、バックグラウンドで動作し、編集可能な個別の要素からデザインを組み立てる。Coraは米国(US)、カナダ、英国(UK)、オーストラリア、ニュージーランドの無料・有料ユーザーに順次提供される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Canva推出Cora智能体\n可横跨整个平台做设计",
-          "body": "Canva新推出的Cora智能体取代原有AI助手，可在整个平台上完成设计。",
-          "mini_headline": "Canva 推出 Cora 智能体",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora 可参考 Canva 各处的模板来生成设计。"
-              },
-              {
-                "t": "p",
-                "x": "Canva 表示，正以一款更深入理解其格式与工具的新 AI 智能体升级平台。这款名为 Cora 的 AI 智能体借助 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，用户可通过提示词或在 Canva 编辑器中调整结果。"
-              },
-              {
-                "t": "p",
-                "x": "Cora 取代了 Canva 的 AI 助手。该助手于四月作为大型 AI 2.0 更新的一部分推出，不久便因成本和服务器负载方面的顾虑而暂停。Cora 是能在整个平台运行的单一智能体，而非使用效率较低的子智能体，对 Canva 而言运营成本要低 90% 以上。"
-              },
-              {
-                "t": "p",
-                "x": "“它[Cora]知道你的品牌是什么，设计中的图像是什么样，模板是什么，动画、音频、视频、图形和字体是什么样子，并能直接自行操控所有这些。”联合创始人兼首席产品官 Cameron Adams 说。"
-              },
-              {
-                "t": "p",
-                "x": "Cora 会在你输入时推荐相关模板，Canva 表示每次 Cora 使用创作者的模板都会向其付费。它能执行多步骤指令、在后台工作，并用可编辑的独立元素搭建设计。Cora 正面向美国（US）、加拿大、英国（UK）、澳大利亚和新西兰的免费及付费用户陆续推出。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El agente Cora de Canva\ndiseña en toda la plataforma",
-          "body": "El nuevo agente Cora de Canva, que reemplaza a su asistente de AI, puede diseñar en toda la plataforma de la empresa.",
-          "mini_headline": "Canva lanza el agente Cora",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
-                "cap": "Cora puede consultar plantillas de todo Canva para generar un diseño."
-              },
-              {
-                "t": "p",
-                "x": "Canva afirma que está mejorando su plataforma con un nuevo agente de AI que entiende mejor sus formatos y herramientas. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, hojas de cálculo, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o en el editor de Canva."
-              },
-              {
-                "t": "p",
-                "x": "Cora sustituye al asistente de AI de Canva, que la empresa lanzó en abril como parte de su gran actualización AI 2.0 y pausó poco después por preocupaciones sobre el costo y la carga de los servidores. Cora es un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes, y a Canva le cuesta más de un 90 por ciento menos operarlo."
-              },
-              {
-                "t": "p",
-                "x": "“Él [Cora] sabe cuál es tu marca, cómo son las imágenes de un diseño, qué son las plantillas y cómo son las animaciones, el audio, el video, los gráficos y las fuentes, y puede manipularlos todos directamente por sí mismo”, dijo el cofundador y director de producto Cameron Adams."
-              },
-              {
-                "t": "p",
-                "x": "Cora presenta plantillas relevantes mientras escribes, y Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas. Sigue instrucciones de varios pasos, trabaja en segundo plano y construye diseños a partir de elementos individuales editables. Cora se está desplegando para usuarios gratuitos y de pago en Estados Unidos (US), Canadá, Reino Unido (UK), Australia y Nueva Zelanda."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "smashing-ds-docs-agents",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
-      "body": "Luke Murphy가 약 1,000번 돌려 AI가 문서를 어떻게 읽는지 살폈다.",
-      "mini_headline": "AI 에이전트를 위한 문서",
-      "tool": "Design Tokens",
-      "source": "Smashing Magazine",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-          },
-          {
-            "t": "p",
-            "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서를 보면 실무자 123명 중 82%가 팀에서 AI를 쓰고 48%는 이미 MCP 서버를 운영한다. 그런데 자기 문서가 “매우 AI-ready”하다고 본 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
-          },
-          {
-            "t": "img",
-            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-            "cap": "DS ARC"
-          },
-          {
-            "t": "p",
-            "x": "수백 개 디자인 시스템에서 약 1,000번 돌려 보니 에이전트를 계속 넘어뜨린 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서는 네 시스템 중 세 곳이 props 질문에 아예 답하지 못했다. 같은 질문을 되풀이했을 때 산문형 답변끼리 겹친 단어는 28에서 61% 사이에 불과했다. “keyboard accessible”이라는 설명은 어떤 키가 무슨 일을 하는지 끝내 밝히지 않았다."
-          },
-          {
-            "t": "img",
-            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-            "cap": "zeroheight의 데모 디자인 시스템 Baseline에 텍스트로 적은 Props."
-          },
-          {
-            "t": "p",
-            "x": "해법은 Design System Documentation Spec(DSDS)에서 찾는다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하되 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Making design system docs\nready for AI agents",
-          "body": "Drawing on about 1,000 agent runs, Luke Murphy shows how AI agents read design system docs and where they fall over.",
-          "mini_headline": "Docs written for AI agents",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "What happens when AI agents read your design system documentation? In zeroheight’s State of AI in Design Systems report, 82% of 123 practitioners said their team uses AI, 48% already run an MCP server, but only 17% rate their documentation as “very AI-ready”. Luke Murphy built DS ARC, a free tool that points an AI agent at your docs and asks it the things a developer would ask."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "After around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing, not the plumbing. Gaps were most common, especially props: in pilot runs, three of the four systems couldn’t answer a props question at all. Repeated prose answers shared only between 28 and 61% of their words, and “keyboard accessible” never said which keys did what."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "Props as text in Baseline, zeroheight's demo design system."
-              },
-              {
-                "t": "p",
-                "x": "The fixes, drawing on the Design System Documentation Spec (DSDS): put the API on the page as data, say how strong a rule is (must, must-not, should, should-not), write down what isn’t allowed, and name the keys. Generate whatever can be generated, and when design and code disagree, the agent should flag the drift and stop."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
-          "body": "Luke Murphy가 약 1,000번 돌려 AI가 문서를 어떻게 읽는지 살폈다.",
-          "mini_headline": "AI 에이전트를 위한 문서",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서를 보면 실무자 123명 중 82%가 팀에서 AI를 쓰고 48%는 이미 MCP 서버를 운영한다. 그런데 자기 문서가 “매우 AI-ready”하다고 본 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "수백 개 디자인 시스템에서 약 1,000번 돌려 보니 에이전트를 계속 넘어뜨린 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서는 네 시스템 중 세 곳이 props 질문에 아예 답하지 못했다. 같은 질문을 되풀이했을 때 산문형 답변끼리 겹친 단어는 28에서 61% 사이에 불과했다. “keyboard accessible”이라는 설명은 어떤 키가 무슨 일을 하는지 끝내 밝히지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheight의 데모 디자인 시스템 Baseline에 텍스트로 적은 Props."
-              },
-              {
-                "t": "p",
-                "x": "해법은 Design System Documentation Spec(DSDS)에서 찾는다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하되 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "デザインシステム文書を\nAIエージェント対応に",
-          "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
-          "mini_headline": "AIエージェント向けの文書",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AIエージェントがデザインシステムのドキュメントを読むと何が起きるのか。zeroheightのState of AI in Design Systemsレポートでは、実務者123人のうち82%がチームでAIを使っていると答え、48%はすでにMCPサーバーを運用しているが、ドキュメントを「非常にAI-ready」と評価したのは17%にとどまった。Luke Murphyは、AIエージェントにドキュメントを読ませ、開発者が尋ねそうなことを質問する無料ツールDS ARCを作った。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "数百のデザインシステムを対象に約1,000回実行した結果、エージェントをつまずかせ続けたのは仕組みではなく文章だった。最も多かったのは抜け、特にpropsで、パイロット実行では四つのシステムのうち三つがpropsの質問にまったく答えられなかった。繰り返し尋ねた際の文章による回答で共通する単語は28から61%にすぎず、「keyboard accessible」はどのキーが何をするかを一度も示さなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheightのデモ用デザインシステムBaselineにおける、テキストで書かれたProps。"
-              },
-              {
-                "t": "p",
-                "x": "解決策はDesign System Documentation Spec(DSDS)に基づく。APIをデータとしてページに載せ、ルールの強さ(must、must-not、should、should-not)を明示し、許されないことを書き、キーの名前を挙げる。生成できるものは生成し、デザインとコードが食い違うときは、エージェントがそのずれを指摘して止まるべきだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "让设计系统文档\n为AI智能体做好准备",
-          "body": "Luke Murphy基于约1,000次运行，展示AI智能体读设计系统文档时的问题。",
-          "mini_headline": "为 AI 智能体而写的文档",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "当 AI 智能体阅读你的设计系统文档时会发生什么？在 zeroheight 的 State of AI in Design Systems 报告中，123 名从业者里有 82% 表示团队在使用 AI，48% 已在运行 MCP 服务器，但只有 17% 认为自己的文档“非常 AI-ready”。Luke Murphy 打造了免费工具 DS ARC，让 AI 智能体读取文档，并提出开发者会问的问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "在对数百个设计系统进行约 1,000 次运行后，一再让智能体出错的是文字，而不是底层管道。最常见的问题是缺漏，尤其是 props：在试点运行中，四个系统里有三个完全答不出 props 相关问题。重复提问时，文字回答之间只有 28 至 61% 的词语相同，而“keyboard accessible”从未说明哪个键做什么。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheight 的演示设计系统 Baseline 中以文本形式呈现的 Props。"
-              },
-              {
-                "t": "p",
-                "x": "借鉴 Design System Documentation Spec（DSDS）的修正办法：把 API 作为数据放到页面上，说明规则的强度（must、must-not、should、should-not），写明哪些不允许，并写出按键名称。能生成的就生成；当设计与代码不一致时，智能体应标记偏差并停下。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Documentar sistemas de diseño\npara agentes de AI",
-          "body": "A partir de unas 1,000 ejecuciones, Luke Murphy muestra cómo leen los agentes de AI la documentación y dónde fallan.",
-          "mini_headline": "Documentación para agentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "¿Qué ocurre cuando los agentes de AI leen la documentación de tu sistema de diseño? En el informe State of AI in Design Systems de zeroheight, el 82% de 123 profesionales dijo que su equipo usa AI, el 48% ya opera un servidor MCP, pero solo el 17% califica su documentación como “muy AI-ready”. Luke Murphy creó DS ARC, una herramienta gratuita que dirige un agente de AI a tu documentación y le pregunta lo que preguntaría un desarrollador."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "Tras unas 1,000 ejecuciones sobre cientos de sistemas de diseño, lo que hacía tropezar al agente una y otra vez era la redacción, no la infraestructura. Lo más común eran los vacíos, sobre todo en las props: en las pruebas piloto, tres de los cuatro sistemas no pudieron responder en absoluto una pregunta sobre props. Las respuestas en prosa repetidas compartían solo entre el 28 y el 61% de sus palabras, y “keyboard accessible” nunca decía qué teclas hacían qué."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "Props como texto en Baseline, el sistema de diseño de demostración de zeroheight."
-              },
-              {
-                "t": "p",
-                "x": "Las soluciones, basadas en la Design System Documentation Spec (DSDS): poner la API en la página como datos, indicar la fuerza de cada regla (must, must-not, should, should-not), escribir lo que no está permitido y nombrar las teclas. Generar todo lo que se pueda generar y, cuando el diseño y el código no coincidan, el agente debe señalar la desviación y detenerse."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
-          "body": "Luke Murphy가 약 1,000번 실행으로 AI의 문서 독해를 살폈다.",
-          "mini_headline": "AI 에이전트를 위한 문서",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서에서 실무자 123명 중 82%가 팀에서 AI를 쓴다고 답했고, 48%는 이미 MCP 서버를 운영하지만, 문서가 “매우 AI-ready”하다고 평가한 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "수백 개 디자인 시스템을 대상으로 약 1,000번 실행해 보니, 에이전트를 계속 넘어지게 한 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서 네 시스템 중 세 곳은 props 질문에 전혀 답하지 못했다. 같은 질문을 반복했을 때 산문형 답변이 공유한 단어는 28에서 61% 사이에 불과했고, “keyboard accessible”이라는 설명은 어떤 키가 무엇을 하는지 끝내 밝히지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheight의 데모 디자인 시스템 Baseline에서 텍스트로 작성된 Props."
-              },
-              {
-                "t": "p",
-                "x": "해법은 Design System Documentation Spec(DSDS)에 기댄다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하고, 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "デザインシステム文書を\nAIエージェント対応に",
-          "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
-          "mini_headline": "AIエージェント向けの文書",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AIエージェントがデザインシステムのドキュメントを読むと何が起きるのか。zeroheightのState of AI in Design Systemsレポートでは、実務者123人のうち82%がチームでAIを使っていると答え、48%はすでにMCPサーバーを運用しているが、ドキュメントを「非常にAI-ready」と評価したのは17%にとどまった。Luke Murphyは、AIエージェントにドキュメントを読ませ、開発者が尋ねそうなことを質問する無料ツールDS ARCを作った。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "数百のデザインシステムを対象に約1,000回実行した結果、エージェントをつまずかせ続けたのは仕組みではなく文章だった。最も多かったのは抜け、特にpropsで、パイロット実行では四つのシステムのうち三つがpropsの質問にまったく答えられなかった。繰り返し尋ねた際の文章による回答で共通する単語は28から61%にすぎず、「keyboard accessible」はどのキーが何をするかを一度も示さなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheightのデモ用デザインシステムBaselineにおける、テキストで書かれたProps。"
-              },
-              {
-                "t": "p",
-                "x": "解決策はDesign System Documentation Spec(DSDS)に基づく。APIをデータとしてページに載せ、ルールの強さ(must、must-not、should、should-not)を明示し、許されないことを書き、キーの名前を挙げる。生成できるものは生成し、デザインとコードが食い違うときは、エージェントがそのずれを指摘して止まるべきだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "让设计系统文档\n为AI智能体做好准备",
-          "body": "Luke Murphy基于约1,000次运行，展示AI智能体读设计系统文档时的问题。",
-          "mini_headline": "为 AI 智能体而写的文档",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "当 AI 智能体阅读你的设计系统文档时会发生什么？在 zeroheight 的 State of AI in Design Systems 报告中，123 名从业者里有 82% 表示团队在使用 AI，48% 已在运行 MCP 服务器，但只有 17% 认为自己的文档“非常 AI-ready”。Luke Murphy 打造了免费工具 DS ARC，让 AI 智能体读取文档，并提出开发者会问的问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "在对数百个设计系统进行约 1,000 次运行后，一再让智能体出错的是文字，而不是底层管道。最常见的问题是缺漏，尤其是 props：在试点运行中，四个系统里有三个完全答不出 props 相关问题。重复提问时，文字回答之间只有 28 至 61% 的词语相同，而“keyboard accessible”从未说明哪个键做什么。"
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "zeroheight 的演示设计系统 Baseline 中以文本形式呈现的 Props。"
-              },
-              {
-                "t": "p",
-                "x": "借鉴 Design System Documentation Spec（DSDS）的修正办法：把 API 作为数据放到页面上，说明规则的强度（must、must-not、should、should-not），写明哪些不允许，并写出按键名称。能生成的就生成；当设计与代码不一致时，智能体应标记偏差并停下。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Documentar sistemas de diseño\npara agentes de AI",
-          "body": "A partir de unas 1,000 ejecuciones, Luke Murphy muestra cómo leen los agentes de AI la documentación y dónde fallan.",
-          "mini_headline": "Documentación para agentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-              },
-              {
-                "t": "p",
-                "x": "¿Qué ocurre cuando los agentes de AI leen la documentación de tu sistema de diseño? En el informe State of AI in Design Systems de zeroheight, el 82% de 123 profesionales dijo que su equipo usa AI, el 48% ya opera un servidor MCP, pero solo el 17% califica su documentación como “muy AI-ready”. Luke Murphy creó DS ARC, una herramienta gratuita que dirige un agente de AI a tu documentación y le pregunta lo que preguntaría un desarrollador."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
-                "cap": "DS ARC"
-              },
-              {
-                "t": "p",
-                "x": "Tras unas 1,000 ejecuciones sobre cientos de sistemas de diseño, lo que hacía tropezar al agente una y otra vez era la redacción, no la infraestructura. Lo más común eran los vacíos, sobre todo en las props: en las pruebas piloto, tres de los cuatro sistemas no pudieron responder en absoluto una pregunta sobre props. Las respuestas en prosa repetidas compartían solo entre el 28 y el 61% de sus palabras, y “keyboard accessible” nunca decía qué teclas hacían qué."
-              },
-              {
-                "t": "img",
-                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
-                "cap": "Props como texto en Baseline, el sistema de diseño de demostración de zeroheight."
-              },
-              {
-                "t": "p",
-                "x": "Las soluciones, basadas en la Design System Documentation Spec (DSDS): poner la API en la página como datos, indicar la fuerza de cada regla (must, must-not, should, should-not), escribir lo que no está permitido y nombrar las teclas. Generar todo lo que se pueda generar y, cuando el diseño y el código no coincidan, el agente debe señalar la desviación y detenerse."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "nurb-ios-printable-parts",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
-      "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
-      "mini_headline": "AI 대화로 뽑는 출력 부품",
+      "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
+      "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
+      "mini_headline": "Mazda, 차량 설계에 Astra 시험",
       "tool": "Text-to-CAD",
-      "source": "3D Printing Industry",
-      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -1165,209 +19,185 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+            "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+            "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
           },
           {
             "t": "p",
-            "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 선보였다. 타이핑이나 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 확인한다. Mac용 nurb 데스크톱 애플리케이션과 짝을 이루는 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내고 쓰는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 붙이고, 이 환경이 모델마다 출력 제약을 검사한다."
+            "x": "OpenAI의 Forward Deployed Engineers가 Mazda 공기역학 팀, 충돌 안전 팀과 손을 잡았다. 작업은 직사각형 블랭크에서 시작했다. Mazda의 설계·시뮬레이션 지침을 Codex 스킬에 담자 Astra가 Siemens NX에서 크래시 캔 형상을 스스로 탐색하고 HyperMesh로 메시를 짠 뒤 충돌 시뮬레이션을 돌렸다. 수십 차례 반복한 끝에 나온 설계는 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수했다. 더 가벼우면서도 최대 하중 전달은 같았다."
+          },
+          {
+            "t": "p",
+            "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션으로 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 하지만 Mazda가 더 정밀한 STAR-CCM+로 검증하자 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력이 오히려 늘었다."
           },
           {
             "t": "img",
-            "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-            "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
+            "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+            "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션해 그 결과를 공용 메모리 보드에 공유한다."
           },
           {
             "t": "p",
-            "x": "부품은 저마다 짧은 Python 함수로 작성되고 기본값은 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치에는 누군가 캘리퍼스로 확인할 때까지 표시가 붙어 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-            "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
-          },
-          {
-            "t": "p",
-            "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 걸린다. 출력 시간과 필라멘트 양은 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본으로 추정하며, 프린터 프로필도 27개 담았다."
+            "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "nurb turns AI chat into\n3D printable parts",
-          "body": "nurb 1.2.0, a free iPhone and iPad app, lets users ask an AI agent for 3D printable parts by text, voice or photo.",
-          "mini_headline": "AI chat to printable parts",
+          "headline": "Mazda and OpenAI's Astra\nrework a car's crash can",
+          "body": "With Mazda's design rules as Codex skills, Astra found a lighter crash can absorbing nearly 2x the energy in simulation.",
+          "mini_headline": "Mazda tests Astra on car design",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "A red Mazda CX-5 surrounded by simulated airflow."
               },
               {
                 "t": "p",
-                "x": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D. The app is a companion to the nurb desktop application on the Mac, which connects the AI agent a user already pays for — Claude Code, Codex, Gemini, Cursor or Grok — to a CAD environment that checks each model against print constraints."
+                "x": "OpenAI's Forward Deployed Engineers worked with Mazda's aerodynamics and crash safety teams. Starting from a rectangular blank, Mazda's design and simulation guidelines were built into Codex skills; Astra then autonomously explored crash can shapes in Siemens NX, meshed them in HyperMesh and ran crash simulations. After dozens of iterations it found a design that, in simulation, absorbed nearly twice as much energy as the blank while weighing less and transmitting the same peak force."
+              },
+              {
+                "t": "p",
+                "x": "On the face upper, the panel between grille and hood, Astra ran OpenFOAM simulations and in about 24 hours found a shape with a 12.8% lower local pressure deficit. Mazda's higher-fidelity STAR-CCM+ runs showed total drag actually rose, because the redirected airflow disrupted the wake at the rear."
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "Desktop display of nurb. Image via nurb."
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "Agent teams exploring vehicle designs, simulating airflow, and sharing results through a common memory board."
               },
               {
                 "t": "p",
-                "x": "Each component is written as a short Python function whose default values become adjustable parameters. Geometry is stored as B-rep solids on the Open CASCADE Technology (OCCT) kernel through build123d. Estimates stay flagged until someone confirms them with calipers."
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "nurb display on Iphone. Image via nurb."
-              },
-              {
-                "t": "p",
-                "x": "Fifteen rules run against the solid model, including overhangs past 45 degrees, minimum wall thickness, warping risk and build volume fit. nurb uses a local copy of Bambu Studio, OrcaSlicer or PrusaSlicer for print time and filament estimates, and includes 27 printer profiles."
+                "x": "For a 2017 Mazda CX-5, four teams of four agents shared designs on a message board; a combined spoiler, rear-corner, nose and wheel design was estimated at 9.3% lower drag. Using the DrivAerML dataset, Astra built a surrogate whose drag error fell to 0.95% with 400 cars, then explored over 1,200 design trials in four hours for a predicted 8% drag reduction."
               }
             ]
           }
         },
         "ko": {
-          "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
-          "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
-          "mini_headline": "AI 대화로 뽑는 출력 부품",
+          "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
+          "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
+          "mini_headline": "Mazda, 차량 설계에 Astra 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
               },
               {
                 "t": "p",
-                "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 선보였다. 타이핑이나 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 확인한다. Mac용 nurb 데스크톱 애플리케이션과 짝을 이루는 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내고 쓰는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 붙이고, 이 환경이 모델마다 출력 제약을 검사한다."
+                "x": "OpenAI의 Forward Deployed Engineers가 Mazda 공기역학 팀, 충돌 안전 팀과 손을 잡았다. 작업은 직사각형 블랭크에서 시작했다. Mazda의 설계·시뮬레이션 지침을 Codex 스킬에 담자 Astra가 Siemens NX에서 크래시 캔 형상을 스스로 탐색하고 HyperMesh로 메시를 짠 뒤 충돌 시뮬레이션을 돌렸다. 수십 차례 반복한 끝에 나온 설계는 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수했다. 더 가벼우면서도 최대 하중 전달은 같았다."
+              },
+              {
+                "t": "p",
+                "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션으로 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 하지만 Mazda가 더 정밀한 STAR-CCM+로 검증하자 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력이 오히려 늘었다."
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션해 그 결과를 공용 메모리 보드에 공유한다."
               },
               {
                 "t": "p",
-                "x": "부품은 저마다 짧은 Python 함수로 작성되고 기본값은 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치에는 누군가 캘리퍼스로 확인할 때까지 표시가 붙어 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
-              },
-              {
-                "t": "p",
-                "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 걸린다. 출력 시간과 필라멘트 양은 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본으로 추정하며, 프린터 프로필도 27개 담았다."
+                "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
-          "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
-          "mini_headline": "AI対話から印刷部品へ",
+          "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
+          "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
+          "mini_headline": "Mazda、車両設計でAstraを試す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
               },
               {
                 "t": "p",
-                "x": "nurbは無料のiPhone・iPadアプリのバージョン1.2.0をリリースした。キー入力、音声入力、写真の送信でAIエージェントに3D プリント可能な部品を依頼し、結果を3D 表示で確認できる。このアプリはMac向けnurbデスクトップアプリケーションのコンパニオンで、デスクトップ版はユーザーがすでに料金を払っているAIエージェント(Claude Code、Codex、Gemini、Cursor、Grok)を、各モデルを印刷上の制約に照らして検証するCAD環境につなぐ。"
+                "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
+              },
+              {
+                "t": "p",
+                "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurbのデスクトップ表示。画像提供:nurb。"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
               },
               {
                 "t": "p",
-                "x": "各部品は短いPython関数として書かれ、そのデフォルト値が調整可能なパラメータになる。形状はbuild123dを介し、Open CASCADE Technology(OCCT)カーネル上のB-repソリッドとして保存される。推定値は、誰かがノギスで確認するまでフラグが付いたままになる。"
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "Iphone上のnurb表示。画像提供:nurb。"
-              },
-              {
-                "t": "p",
-                "x": "ソリッドモデルには、45度を超えるオーバーハング、最小肉厚、反りのリスク、造形サイズへの収まりなど十五のルールが適用される。nurbは印刷時間とフィラメントの見積もりにBambu Studio、OrcaSlicer、PrusaSlicerのローカルコピーを使い、27のプリンタープロファイルを備える。"
+                "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "nurb把AI对话\n变成可 3D 打印的零件",
-          "body": "免费应用nurb 1.2.0让用户在iPhone和iPad上向AI索取3D 打印零件。",
-          "mini_headline": "从 AI 对话到打印零件",
+          "headline": "Mazda与OpenAI\n用Astra改良吸能盒",
+          "body": "Mazda设计规则化为Codex技能后，Astra在仿真中找到更轻、吸能近2x 的吸能盒。",
+          "mini_headline": "Mazda用Astra试做汽车设计",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "被仿真气流环绕的一辆红色Mazda CX-5。"
               },
               {
                 "t": "p",
-                "x": "nurb 发布了免费 iPhone 和 iPad 应用的 1.2.0 版本，用户可通过打字、语音输入或发送照片，向 AI 智能体索取可 3D 打印的零件，再以 3D 形式查看结果。该应用是 Mac 上 nurb 桌面应用的配套应用；桌面版会把用户已付费的 AI 智能体——Claude Code、Codex、Gemini、Cursor 或 Grok——连接到一个 CAD 环境，由它按打印限制逐一检查每个模型。"
+                "x": "OpenAI的Forward Deployed Engineers与Mazda的空气动力学团队和碰撞安全团队合作。从一块矩形毛坯出发，Mazda的设计与仿真准则被写入Codex技能；随后Astra在Siemens NX中自主探索吸能盒形状，在HyperMesh中划分网格并运行碰撞仿真。经过数十轮迭代，它找到一种设计：在仿真中吸收的能量接近毛坯的两倍，重量更轻，传递的峰值力相同。"
+              },
+              {
+                "t": "p",
+                "x": "在格栅与引擎盖之间的面板上，Astra运行OpenFOAM仿真，约24小时便找到一种局部压力亏损降低12.8%的形状。但Mazda用精度更高的STAR-CCM+复核后发现，由于改向的气流扰乱了车尾尾流，总阻力反而上升。"
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurb 的桌面显示。图片来源：nurb。"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "智能体团队探索车辆设计、模拟气流，并通过共享记忆板分享结果。"
               },
               {
                 "t": "p",
-                "x": "每个部件都写成一个简短的 Python 函数，其默认值成为可调参数。几何体通过 build123d 以 B-rep 实体形式存储在 Open CASCADE Technology（OCCT）内核上。估算值会一直带有标记，直到有人用卡尺确认。"
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "nurb 在 Iphone 上的显示。图片来源：nurb。"
-              },
-              {
-                "t": "p",
-                "x": "十五条规则会对实体模型进行检查，包括超过 45 度的悬垂、最小壁厚、翘曲风险以及是否适合成型体积。nurb 使用本地的 Bambu Studio、OrcaSlicer 或 PrusaSlicer 来估算打印时间和耗材用量，并内置 27 个打印机配置文件。"
+                "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "nurb convierte el chat con AI\nen piezas imprimibles en 3D",
-          "body": "La app gratuita nurb 1.2.0 para iPhone y iPad permite pedir a un agente de AI piezas en 3D por texto, voz o foto.",
-          "mini_headline": "Del chat con AI a piezas imprimibles",
+          "headline": "Mazda y Astra de OpenAI\nrediseñan una caja de impacto",
+          "body": "Con reglas de Mazda como skills de Codex, Astra halló una caja de impacto más ligera que absorbe casi 2x la energía.",
+          "mini_headline": "Mazda prueba Astra en diseño de automóviles",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "Un Mazda CX-5 rojo rodeado de flujo de aire simulado."
               },
               {
                 "t": "p",
-                "x": "nurb lanzó la versión 1.2.0 de su app gratuita para iPhone y iPad, que permite pedir a un agente de AI piezas imprimibles en 3D escribiendo, dictando o enviando una foto, y luego ver el resultado en 3D. La app acompaña a la aplicación de escritorio nurb para Mac, que conecta el agente de AI que el usuario ya paga —Claude Code, Codex, Gemini, Cursor o Grok— con un entorno CAD que comprueba cada modelo frente a las restricciones de impresión."
+                "x": "Los Forward Deployed Engineers de OpenAI trabajaron con los equipos de aerodinámica y de seguridad en choques de Mazda. A partir de un bloque rectangular, las pautas de diseño y simulación de Mazda se incorporaron a skills de Codex; después, Astra exploró de forma autónoma formas de caja de impacto en Siemens NX, las malló en HyperMesh y ejecutó simulaciones de choque. Tras decenas de iteraciones, encontró un diseño que, en simulación, absorbía casi el doble de energía que el bloque inicial, pesaba menos y transmitía la misma fuerza máxima."
+              },
+              {
+                "t": "p",
+                "x": "En el panel superior frontal, entre la parrilla y el capó, Astra ejecutó simulaciones con OpenFOAM y en unas 24 horas encontró una forma con un déficit de presión local un 12.8% menor. Las simulaciones de mayor fidelidad de Mazda con STAR-CCM+ mostraron que la resistencia total en realidad aumentó, porque el flujo de aire redirigido alteró la estela en la parte trasera."
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "Vista de escritorio de nurb. Imagen: nurb."
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "Equipos de agentes exploran diseños de vehículos, simulan el flujo de aire y comparten resultados en un tablero de memoria común."
               },
               {
                 "t": "p",
-                "x": "Cada componente se escribe como una función breve de Python cuyos valores predeterminados se convierten en parámetros ajustables. La geometría se guarda como sólidos B-rep en el kernel Open CASCADE Technology (OCCT) mediante build123d. Las estimaciones siguen marcadas hasta que alguien las confirma con un calibre."
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "nurb en Iphone. Imagen: nurb."
-              },
-              {
-                "t": "p",
-                "x": "Quince reglas se aplican al modelo sólido, entre ellas voladizos de más de 45 grados, grosor mínimo de pared, riesgo de deformación y ajuste al volumen de impresión. nurb usa una copia local de Bambu Studio, OrcaSlicer o PrusaSlicer para estimar el tiempo de impresión y el filamento, e incluye 27 perfiles de impresora."
+                "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
               }
             ]
           }
@@ -1375,145 +205,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
-          "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
-          "mini_headline": "AI 대화로 출력 부품을",
+          "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
+          "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
+          "mini_headline": "Mazda, 차량 설계에 Astra 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
               },
               {
                 "t": "p",
-                "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 내놓았다. 사용자는 타이핑, 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 볼 수 있다. 이 앱은 Mac용 nurb 데스크톱 애플리케이션의 동반 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 연결하고, 이 환경이 모델마다 출력 제약을 검사한다."
+                "x": "OpenAI의 Forward Deployed Engineers가 Mazda의 공기역학 팀, 충돌 안전 팀과 함께 작업했다. 직사각형 블랭크에서 출발해 Mazda의 설계·시뮬레이션 지침을 Codex 스킬로 담았고, Astra는 Siemens NX에서 크래시 캔 형상을 스스로 탐색한 뒤 HyperMesh로 메시를 짜고 충돌 시뮬레이션을 돌렸다. 수십 차례 반복 끝에 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수하면서 더 가볍고 최대 하중 전달은 같은 설계를 찾아냈다."
+              },
+              {
+                "t": "p",
+                "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션을 돌려 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 그러나 Mazda가 더 정밀한 STAR-CCM+로 돌려 보니 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력은 오히려 늘었다."
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션하며 공용 메모리 보드로 결과를 공유한다."
               },
               {
                 "t": "p",
-                "x": "각 부품은 짧은 Python 함수로 작성되며, 기본값이 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치는 누군가 캘리퍼스로 확인할 때까지 표시가 남는다."
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
-              },
-              {
-                "t": "p",
-                "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 적용된다. nurb는 출력 시간과 필라멘트 추정에 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본을 쓰며, 프린터 프로필 27개를 담고 있다."
+                "x": "2017년형 Mazda CX-5에서는 에이전트 넷으로 꾸린 네 팀이 메시지 보드로 설계를 공유했고, 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮을 것으로 추정됐다. Astra는 DrivAerML 데이터셋으로 대리 모델을 만들었고 차량 400대에서 항력 오차가 0.95%까지 떨어졌다. 이어 네 시간 동안 1,200건이 넘는 설계 시도를 탐색해 8% 항력 감소를 예측했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
-          "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
-          "mini_headline": "AI対話から印刷部品へ",
+          "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
+          "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
+          "mini_headline": "Mazda、車両設計でAstraを試す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
               },
               {
                 "t": "p",
-                "x": "nurbは無料のiPhone・iPadアプリのバージョン1.2.0をリリースした。キー入力、音声入力、写真の送信でAIエージェントに3D プリント可能な部品を依頼し、結果を3D 表示で確認できる。このアプリはMac向けnurbデスクトップアプリケーションのコンパニオンで、デスクトップ版はユーザーがすでに料金を払っているAIエージェント(Claude Code、Codex、Gemini、Cursor、Grok)を、各モデルを印刷上の制約に照らして検証するCAD環境につなぐ。"
+                "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
+              },
+              {
+                "t": "p",
+                "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurbのデスクトップ表示。画像提供:nurb。"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
               },
               {
                 "t": "p",
-                "x": "各部品は短いPython関数として書かれ、そのデフォルト値が調整可能なパラメータになる。形状はbuild123dを介し、Open CASCADE Technology(OCCT)カーネル上のB-repソリッドとして保存される。推定値は、誰かがノギスで確認するまでフラグが付いたままになる。"
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "Iphone上のnurb表示。画像提供:nurb。"
-              },
-              {
-                "t": "p",
-                "x": "ソリッドモデルには、45度を超えるオーバーハング、最小肉厚、反りのリスク、造形サイズへの収まりなど十五のルールが適用される。nurbは印刷時間とフィラメントの見積もりにBambu Studio、OrcaSlicer、PrusaSlicerのローカルコピーを使い、27のプリンタープロファイルを備える。"
+                "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "nurb把AI对话\n变成可 3D 打印的零件",
-          "body": "免费应用nurb 1.2.0让用户在iPhone和iPad上向AI索取3D 打印零件。",
-          "mini_headline": "从 AI 对话到打印零件",
+          "headline": "Mazda与OpenAI\n用Astra改良吸能盒",
+          "body": "Mazda设计规则化为Codex技能后，Astra在仿真中找到更轻、吸能近2x 的吸能盒。",
+          "mini_headline": "Mazda用Astra试做汽车设计",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "被仿真气流环绕的一辆红色Mazda CX-5。"
               },
               {
                 "t": "p",
-                "x": "nurb 发布了免费 iPhone 和 iPad 应用的 1.2.0 版本，用户可通过打字、语音输入或发送照片，向 AI 智能体索取可 3D 打印的零件，再以 3D 形式查看结果。该应用是 Mac 上 nurb 桌面应用的配套应用；桌面版会把用户已付费的 AI 智能体——Claude Code、Codex、Gemini、Cursor 或 Grok——连接到一个 CAD 环境，由它按打印限制逐一检查每个模型。"
+                "x": "OpenAI的Forward Deployed Engineers与Mazda的空气动力学团队和碰撞安全团队合作。从一块矩形毛坯出发，Mazda的设计与仿真准则被写入Codex技能；随后Astra在Siemens NX中自主探索吸能盒形状，在HyperMesh中划分网格并运行碰撞仿真。经过数十轮迭代，它找到一种设计：在仿真中吸收的能量接近毛坯的两倍，重量更轻，传递的峰值力相同。"
+              },
+              {
+                "t": "p",
+                "x": "在格栅与引擎盖之间的面板上，Astra运行OpenFOAM仿真，约24小时便找到一种局部压力亏损降低12.8%的形状。但Mazda用精度更高的STAR-CCM+复核后发现，由于改向的气流扰乱了车尾尾流，总阻力反而上升。"
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "nurb 的桌面显示。图片来源：nurb。"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "智能体团队探索车辆设计、模拟气流，并通过共享记忆板分享结果。"
               },
               {
                 "t": "p",
-                "x": "每个部件都写成一个简短的 Python 函数，其默认值成为可调参数。几何体通过 build123d 以 B-rep 实体形式存储在 Open CASCADE Technology（OCCT）内核上。估算值会一直带有标记，直到有人用卡尺确认。"
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "nurb 在 Iphone 上的显示。图片来源：nurb。"
-              },
-              {
-                "t": "p",
-                "x": "十五条规则会对实体模型进行检查，包括超过 45 度的悬垂、最小壁厚、翘曲风险以及是否适合成型体积。nurb 使用本地的 Bambu Studio、OrcaSlicer 或 PrusaSlicer 来估算打印时间和耗材用量，并内置 27 个打印机配置文件。"
+                "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "nurb convierte el chat con AI\nen piezas imprimibles en 3D",
-          "body": "La app gratuita nurb 1.2.0 para iPhone y iPad permite pedir a un agente de AI piezas en 3D por texto, voz o foto.",
-          "mini_headline": "Del chat con AI a piezas imprimibles",
+          "headline": "Mazda y Astra de OpenAI\nrediseñan una caja de impacto",
+          "body": "Con reglas de Mazda como skills de Codex, Astra halló una caja de impacto más ligera que absorbe casi 2x la energía.",
+          "mini_headline": "Mazda prueba Astra en diseño de automóviles",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+                "cap": "Un Mazda CX-5 rojo rodeado de flujo de aire simulado."
               },
               {
                 "t": "p",
-                "x": "nurb lanzó la versión 1.2.0 de su app gratuita para iPhone y iPad, que permite pedir a un agente de AI piezas imprimibles en 3D escribiendo, dictando o enviando una foto, y luego ver el resultado en 3D. La app acompaña a la aplicación de escritorio nurb para Mac, que conecta el agente de AI que el usuario ya paga —Claude Code, Codex, Gemini, Cursor o Grok— con un entorno CAD que comprueba cada modelo frente a las restricciones de impresión."
+                "x": "Los Forward Deployed Engineers de OpenAI trabajaron con los equipos de aerodinámica y de seguridad en choques de Mazda. A partir de un bloque rectangular, las pautas de diseño y simulación de Mazda se incorporaron a skills de Codex; después, Astra exploró de forma autónoma formas de caja de impacto en Siemens NX, las malló en HyperMesh y ejecutó simulaciones de choque. Tras decenas de iteraciones, encontró un diseño que, en simulación, absorbía casi el doble de energía que el bloque inicial, pesaba menos y transmitía la misma fuerza máxima."
+              },
+              {
+                "t": "p",
+                "x": "En el panel superior frontal, entre la parrilla y el capó, Astra ejecutó simulaciones con OpenFOAM y en unas 24 horas encontró una forma con un déficit de presión local un 12.8% menor. Las simulaciones de mayor fidelidad de Mazda con STAR-CCM+ mostraron que la resistencia total en realidad aumentó, porque el flujo de aire redirigido alteró la estela en la parte trasera."
               },
               {
                 "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
-                "cap": "Vista de escritorio de nurb. Imagen: nurb."
+                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+                "cap": "Equipos de agentes exploran diseños de vehículos, simulan el flujo de aire y comparten resultados en un tablero de memoria común."
               },
               {
                 "t": "p",
-                "x": "Cada componente se escribe como una función breve de Python cuyos valores predeterminados se convierten en parámetros ajustables. La geometría se guarda como sólidos B-rep en el kernel Open CASCADE Technology (OCCT) mediante build123d. Las estimaciones siguen marcadas hasta que alguien las confirma con un calibre."
-              },
-              {
-                "t": "img",
-                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
-                "cap": "nurb en Iphone. Imagen: nurb."
-              },
-              {
-                "t": "p",
-                "x": "Quince reglas se aplican al modelo sólido, entre ellas voladizos de más de 45 grados, grosor mínimo de pared, riesgo de deformación y ajuste al volumen de impresión. nurb usa una copia local de Bambu Studio, OrcaSlicer o PrusaSlicer para estimar el tiempo de impresión y el filamento, e incluye 27 perfiles de impresora."
+                "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
               }
             ]
           }
@@ -1521,15 +335,15 @@
       }
     },
     {
-      "id": "uxcollective-designers-ai-evals",
+      "id": "figma-pm-ai-toolkit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
-      "body": "디자이너는 개발자·PMs가 정한 뒤 끼지 말고 AI 평가 기준을 함께 세워야 한다.",
-      "mini_headline": "AI 평가 속 디자이너",
+      "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
+      "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
+      "mini_headline": "Figma PM의 AI 툴킷",
       "tool": "Figma",
-      "source": "UX Collective",
-      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+      "source": "Figma Blog",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -1537,221 +351,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
           },
           {
             "t": "p",
-            "x": "팀이 AI 제품을 어떻게 평가할지 정하는 일은 곧 “좋음”이 무엇인지 정의하는 일이다. AI가 사용자의 작업을 제대로 끝내는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 경험이 일관된지를 따진다. 디자이너도 이 결정에 끼어야 하지만 평가 기준이 다 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
+            "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma PMs용으로 만든 공용 AI 툴킷으로, 스킬 31개가 들어 있다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. PM이면 누구나 같은 설정을 내려받는다. 한 오프사이트에서는 PM 전원이 이를 설치해 직접 고쳐 보고 가차 없이 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자도 각자 버전을 따로 쓴다."
           },
           {
             "t": "p",
-            "x": "AI 시스템은 기술 평가를 모두 통과하고도 사용자 앞에서는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모았고, 모든 결과를 1에서 4까지 두 가지 척도로 채점했다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+            "x": "그가 아끼는 스킬로는 문서에 맞는 리뷰어를 넣어 주는 조직도 조회가 있다. Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더를 토대로 한 코칭 스킬도 꼽았다."
           },
           {
             "t": "p",
-            "x": "디자이너가 차이를 만들 지점은 세 곳이다. 기준을 쓰고(시스템에 정보가 없으면 추측하지 말고 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”에 빠지지 않게 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매긴다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-          },
-          {
-            "t": "p",
-            "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
+            "x": "Ezra는 주로 Codex에서 일한다. 에이전트에 전용 테스트 계정을 주고 FigJam 지시대로 버그 배시를 돌린 뒤 결과를 보드에 다시 적게 한다. Jev 모델로 만든 글쓰기 도우미 프로토타입은 타이핑을 멈출 때마다 “TK” 빈칸을 채우고, 사용자의 자료 라이브러리에서 근거를 찾아 주장을 받친다. AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 그만이라는 게 그의 말이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Designers should help define\nwhat good means in AI evals",
-          "body": "Designers should shape AI eval criteria like accuracy and safety, not join after developers and PMs set them.",
-          "mini_headline": "Designers in AI evals",
+          "headline": "A Figma PM's everyday\nAI toolkit, now shared",
+          "body": "Figma PM Ezra Mechaber shares his everyday AI workflows and how they grew into a toolkit for other Figma PMs.",
+          "mini_headline": "A Figma PM's AI toolkit",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "When teams decide how to evaluate an AI product, they define what “good” means: whether the AI completes the user’s task correctly, produces accurate and relevant responses, behaves safely, handles edge cases, and delivers a consistent experience. Designers should be part of these decisions, but are often brought in only after the evaluation criteria are defined or not involved at all."
+                "x": "On the podcast “How I AI,” Figma PM Ezra Mechaber told host Claire Vo about PM OS, a shared AI toolkit of 31 skills he helped build for PMs at Figma with Lawrence Luk and Jinen Kamdar. It started as a simple repo told: “You’re the PM’s chief of staff. You know their work.” Every PM can download the same setup, and an offsite had every PM install it, hack on it and roast it. Engineering managers and data scientists now use their own versions."
               },
               {
                 "t": "p",
-                "x": "An AI system can pass every technical eval and fail the user. Figma included designers and product managers in evals for Make, collected around 1,000 examples, and scored every result on two scales from 1 to 4."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "Favorite skills include an org-chart lookup that adds the right reviewers to docs, a “what’s up” skill Ezra ran six times a day to pull outstanding decisions from Slack, a FigJam workshop-template builder using the Figma MCP server, and a coaching skill grounded in the career ladder."
               },
               {
                 "t": "p",
-                "x": "Designers can make a difference at three points: write the criteria (when the system doesn’t have the information, it says what’s missing instead of guessing), audit the test set to avoid the “golden path illusion,” and rank the failures using Jakob Nielsen’s 1994 severity scale."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“If you’re a designer working on an AI product, don’t leave the eval to technical teams.” — Arin Bhowmick, Chief Design Officer at SAP."
+                "x": "Working mostly in Codex, Ezra gives the agent its own test account to run bug bashes from FigJam instructions and write results back to the board. He also prototyped a writing assistant on the model Jev that fills “TK” gaps and supports claims from your library whenever you stop typing. When AI misbehaves, he says, it’s usually poor instructions: start a new conversation and move on."
               }
             ]
           }
         },
         "ko": {
-          "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
-          "body": "디자이너는 개발자·PMs가 정한 뒤 끼지 말고 AI 평가 기준을 함께 세워야 한다.",
-          "mini_headline": "AI 평가 속 디자이너",
+          "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
+          "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
+          "mini_headline": "Figma PM의 AI 툴킷",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "팀이 AI 제품을 어떻게 평가할지 정하는 일은 곧 “좋음”이 무엇인지 정의하는 일이다. AI가 사용자의 작업을 제대로 끝내는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 경험이 일관된지를 따진다. 디자이너도 이 결정에 끼어야 하지만 평가 기준이 다 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
+                "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma PMs용으로 만든 공용 AI 툴킷으로, 스킬 31개가 들어 있다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. PM이면 누구나 같은 설정을 내려받는다. 한 오프사이트에서는 PM 전원이 이를 설치해 직접 고쳐 보고 가차 없이 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자도 각자 버전을 따로 쓴다."
               },
               {
                 "t": "p",
-                "x": "AI 시스템은 기술 평가를 모두 통과하고도 사용자 앞에서는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모았고, 모든 결과를 1에서 4까지 두 가지 척도로 채점했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "그가 아끼는 스킬로는 문서에 맞는 리뷰어를 넣어 주는 조직도 조회가 있다. Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더를 토대로 한 코칭 스킬도 꼽았다."
               },
               {
                 "t": "p",
-                "x": "디자이너가 차이를 만들 지점은 세 곳이다. 기준을 쓰고(시스템에 정보가 없으면 추측하지 말고 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”에 빠지지 않게 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매긴다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
+                "x": "Ezra는 주로 Codex에서 일한다. 에이전트에 전용 테스트 계정을 주고 FigJam 지시대로 버그 배시를 돌린 뒤 결과를 보드에 다시 적게 한다. Jev 모델로 만든 글쓰기 도우미 프로토타입은 타이핑을 멈출 때마다 “TK” 빈칸을 채우고, 사용자의 자료 라이브러리에서 근거를 찾아 주장을 받친다. AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 그만이라는 게 그의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
-          "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
-          "mini_headline": "AI評価とデザイナー",
+          "headline": "Figma PMの日常\nAIツールキットを共有",
+          "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
+          "mini_headline": "Figma PMのAIツールキット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "チームがAI製品の評価方法を決めるとき、それは「良い」の意味を定義することになる。AIがユーザーのタスクを正しく完了するか、正確で適切な応答を出すか、安全に振る舞うか、エッジケースに対応するか、一貫した体験を提供するか、である。デザイナーもこうした判断に加わるべきだが、評価基準が決まった後に呼ばれるか、まったく関与しないことが多い。"
+                "x": "ポッドキャスト「How I AI」で、Figma PMのEzra Mechaberは司会のClaire VoにPM OSについて語った。Lawrence Luk、Jinen Kamdarとともに、FigmaのPMs向けに作った31のスキルからなる共有AIツールキットだ。始まりは“You’re the PM’s chief of staff. You know their work.”と指示しただけの単純なリポジトリだった。すべてのPMが同じセットアップをダウンロードでき、あるオフサイトでは全PMがインストールし、手を加え、遠慮なく批評した。いまではエンジニアリングマネージャーやデータサイエンティストもそれぞれのバージョンを使っている。"
               },
               {
                 "t": "p",
-                "x": "AIシステムは、あらゆる技術的評価に合格しながらユーザーにとっては失敗しうる。FigmaはMakeの評価にデザイナーとプロダクトマネージャーを加え、約1,000件の事例を集め、すべての結果を1から4の二つの尺度で採点した。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "お気に入りのスキルには、ドキュメントに適切なレビュアーを加える組織図検索、Ezraが一日六回実行してSlackから未決の判断を拾い出す“what’s up”スキル、Figma MCPサーバーを使うFigJamのワークショップテンプレート作成ツール、キャリアラダーに基づくコーチングスキルがある。"
               },
               {
                 "t": "p",
-                "x": "デザイナーが違いを生めるのは三つの場面だ。基準を書くこと(情報がないときは推測せず、何が欠けているかを伝える)、「golden path illusion」を避けるためにテストセットを監査すること、そしてJakob Nielsenの1994年の深刻度尺度で失敗に順位をつけることである。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "「AI製品に携わるデザイナーなら、評価を技術チームに任せきりにしてはいけない」— SAPのChief Design Officer、Arin Bhowmick。"
+                "x": "主にCodexで作業するEzraは、エージェントに専用のテスト用アカウントを与え、FigJamの指示に沿ってバグバッシュを実行させ、結果をボードに書き戻させている。また、Jevというモデル上で文章作成アシスタントを試作した。入力を止めるたびに“TK”の空欄を埋め、自分のライブラリから主張の裏付けを示すものだ。AIがおかしな振る舞いをするのは、たいてい指示が悪いからだと彼は言う。新しい会話を始めて先へ進めばよい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "设计师应参与定义\nAI评测中的“好”",
-          "body": "设计师应参与制定准确性、安全性等AI评测标准，而非在开发者和PMs定好后才加入。",
-          "mini_headline": "AI 评测中的设计师",
+          "headline": "Figma PM的日常\nAI工具包，现已共享",
+          "body": "Figma PM Ezra Mechaber分享日常AI工作流如何变成同事PMs的工具包。",
+          "mini_headline": "一位Figma PM的AI工具包",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "团队在决定如何评估一款 AI 产品时，就是在定义何为“好”：AI 能否正确完成用户的任务，能否给出准确且相关的回答，行为是否安全，能否处理边缘情况，能否提供一致的体验。设计师理应参与这些决策，却往往在评估标准确定之后才被拉进来，甚至完全不参与。"
+                "x": "在播客“How I AI”中，Figma PM Ezra Mechaber向主持人Claire Vo介绍了PM OS——他与Lawrence Luk、Jinen Kamdar一起为Figma的PMs打造的共享AI工具包，包含31项技能。它起初只是一个简单的代码库，指令是：“You’re the PM’s chief of staff. You know their work.” 每位PM都能下载同一套配置；在一次团队外出会议上，所有PM都安装了它，动手改造，并毫不客气地吐槽。如今工程经理和数据科学家也在使用各自的版本。"
               },
               {
                 "t": "p",
-                "x": "一个 AI 系统可能通过所有技术评测，却仍让用户失望。Figma 在 Make 的评测中纳入了设计师和产品经理，收集了约 1,000 个样例，并用两个 1 到 4 分的量表为每个结果打分。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "他偏爱的技能包括：为文档添加合适审阅者的组织架构查询；Ezra一天运行六次、从Slack中拉取待定决策的“what’s up”技能；借助Figma MCP服务器的FigJam工作坊模板生成器；以及基于职级阶梯的辅导技能。"
               },
               {
                 "t": "p",
-                "x": "设计师可以在三个环节发挥作用：撰写标准（系统缺少信息时，说明缺了什么而不是猜测），审查测试集以避免“golden path illusion”，并用 Jakob Nielsen 1994 年的严重程度量表为失败排序。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“如果你是做 AI 产品的设计师，别把评测交给技术团队。”——SAP Chief Design Officer Arin Bhowmick。"
+                "x": "Ezra主要在Codex中工作，他给智能体配了专属测试账号，让它按FigJam中的说明进行缺陷集中排查，并把结果写回白板。他还在Jev模型上做了一个写作助手原型：每当你停止打字，它就会填补“TK”空缺，并用你的资料库为论点提供支撑。他说，AI表现失常时，往往是指令写得不好：开个新对话，继续往前走。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los diseñadores deben definir\nqué es bueno en las evals de AI",
-          "body": "Los diseñadores deben fijar criterios de evals de AI como precisión y seguridad, no llegar tras desarrolladores y PMs.",
-          "mini_headline": "Diseñadores en las evals de AI",
+          "headline": "El kit de AI diario de un PM\nde Figma, ahora compartido",
+          "body": "Ezra Mechaber, PM de Figma, comparte sus flujos de AI diarios y cómo pasaron a ser un kit para otros PMs de Figma.",
+          "mini_headline": "El kit de AI de un PM de Figma",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Cuando los equipos deciden cómo evaluar un producto de AI, definen qué significa “bueno”: si la AI completa correctamente la tarea del usuario, produce respuestas precisas y pertinentes, se comporta de forma segura, maneja los casos límite y ofrece una experiencia coherente. Los diseñadores deberían participar en estas decisiones, pero a menudo se les incorpora solo después de definir los criterios de evaluación, o no se les incluye en absoluto."
+                "x": "En el pódcast “How I AI”, Ezra Mechaber, PM de Figma, le habló a la presentadora Claire Vo de PM OS, un kit de AI compartido de 31 skills que ayudó a crear para los PMs de Figma junto con Lawrence Luk y Jinen Kamdar. Empezó como un simple repositorio con una indicación: “You’re the PM’s chief of staff. You know their work.” Cualquier PM puede descargar la misma configuración, y en un offsite todos los PM la instalaron, la modificaron y la criticaron sin contemplaciones. Hoy, gerentes de ingeniería y científicos de datos usan sus propias versiones."
               },
               {
                 "t": "p",
-                "x": "Un sistema de AI puede superar todas las evaluaciones técnicas y fallarle al usuario. Figma incluyó a diseñadores y gerentes de producto en las evals de Make, reunió unos 1,000 ejemplos y puntuó cada resultado en dos escalas de 1 a 4."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "Entre sus skills favoritas están una búsqueda en el organigrama que añade a los revisores adecuados a los documentos, una skill “what’s up” que Ezra ejecutaba seis veces al día para extraer de Slack las decisiones pendientes, un generador de plantillas de talleres en FigJam que usa el servidor Figma MCP y una skill de coaching basada en la escalera de carrera."
               },
               {
                 "t": "p",
-                "x": "Los diseñadores pueden marcar la diferencia en tres puntos: redactar los criterios (cuando el sistema no tiene la información, dice qué falta en lugar de adivinar), auditar el conjunto de pruebas para evitar la “golden path illusion” y clasificar los fallos con la escala de gravedad de Jakob Nielsen de 1994."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“Si eres diseñador y trabajas en un producto de AI, no dejes la eval en manos de los equipos técnicos.” — Arin Bhowmick, Chief Design Officer de SAP."
+                "x": "Trabajando sobre todo en Codex, Ezra le da al agente su propia cuenta de prueba para ejecutar bug bashes a partir de instrucciones en FigJam y anotar los resultados en el tablero. También creó el prototipo de un asistente de escritura sobre el modelo Jev que rellena los huecos “TK” y respalda afirmaciones con tu biblioteca cada vez que dejas de escribir. Cuando la AI se comporta mal, dice, suele deberse a instrucciones deficientes: abre una nueva conversación y sigue adelante."
               }
             ]
           }
@@ -1759,153 +501,1061 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
-          "body": "디자이너는 개발자·PMs가 정한 뒤가 아니라 AI 평가 기준을 함께 세워야 한다.",
-          "mini_headline": "AI 평가 속 디자이너",
+          "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
+          "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
+          "mini_headline": "Figma PM의 AI 툴킷",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "팀이 AI 제품을 평가하는 방법을 정할 때는 “좋음”의 의미를 정의하게 된다. AI가 사용자의 작업을 제대로 완수하는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 일관된 경험을 주는지다. 디자이너도 이 결정에 참여해야 하지만, 평가 기준이 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
+                "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma의 PMs를 위해 만든, 스킬 31개로 이뤄진 공용 AI 툴킷이다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. 모든 PM이 같은 설정을 내려받을 수 있고, 한 오프사이트에서는 모든 PM이 이를 설치해 직접 고쳐 보고 신랄하게 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자들도 각자의 버전을 쓴다."
               },
               {
                 "t": "p",
-                "x": "AI 시스템은 모든 기술 평가를 통과하고도 사용자에게는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모으고, 모든 결과를 1에서 4까지의 두 가지 척도로 채점했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "그가 아끼는 스킬로는 문서에 알맞은 리뷰어를 넣어 주는 조직도 조회, Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더에 기반한 코칭 스킬이 있다."
               },
               {
                 "t": "p",
-                "x": "디자이너는 세 지점에서 차이를 만들 수 있다. 기준을 쓰고(시스템에 정보가 없으면 추측하는 대신 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”을 피하도록 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매기는 일이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
+                "x": "주로 Codex에서 일하는 Ezra는 에이전트에 전용 테스트 계정을 줘서 FigJam 지시에 따라 버그 배시를 돌리고 결과를 보드에 다시 적게 한다. Jev 모델 위에서 글쓰기 도우미 프로토타입도 만들었는데, 타이핑을 멈출 때마다 “TK” 빈칸을 채우고 사용자의 자료 라이브러리로 주장을 뒷받침한다. 그는 AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 된다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
-          "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
-          "mini_headline": "AI評価とデザイナー",
+          "headline": "Figma PMの日常\nAIツールキットを共有",
+          "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
+          "mini_headline": "Figma PMのAIツールキット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "チームがAI製品の評価方法を決めるとき、それは「良い」の意味を定義することになる。AIがユーザーのタスクを正しく完了するか、正確で適切な応答を出すか、安全に振る舞うか、エッジケースに対応するか、一貫した体験を提供するか、である。デザイナーもこうした判断に加わるべきだが、評価基準が決まった後に呼ばれるか、まったく関与しないことが多い。"
+                "x": "ポッドキャスト「How I AI」で、Figma PMのEzra Mechaberは司会のClaire VoにPM OSについて語った。Lawrence Luk、Jinen Kamdarとともに、FigmaのPMs向けに作った31のスキルからなる共有AIツールキットだ。始まりは“You’re the PM’s chief of staff. You know their work.”と指示しただけの単純なリポジトリだった。すべてのPMが同じセットアップをダウンロードでき、あるオフサイトでは全PMがインストールし、手を加え、遠慮なく批評した。いまではエンジニアリングマネージャーやデータサイエンティストもそれぞれのバージョンを使っている。"
               },
               {
                 "t": "p",
-                "x": "AIシステムは、あらゆる技術的評価に合格しながらユーザーにとっては失敗しうる。FigmaはMakeの評価にデザイナーとプロダクトマネージャーを加え、約1,000件の事例を集め、すべての結果を1から4の二つの尺度で採点した。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "お気に入りのスキルには、ドキュメントに適切なレビュアーを加える組織図検索、Ezraが一日六回実行してSlackから未決の判断を拾い出す“what’s up”スキル、Figma MCPサーバーを使うFigJamのワークショップテンプレート作成ツール、キャリアラダーに基づくコーチングスキルがある。"
               },
               {
                 "t": "p",
-                "x": "デザイナーが違いを生めるのは三つの場面だ。基準を書くこと(情報がないときは推測せず、何が欠けているかを伝える)、「golden path illusion」を避けるためにテストセットを監査すること、そしてJakob Nielsenの1994年の深刻度尺度で失敗に順位をつけることである。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "「AI製品に携わるデザイナーなら、評価を技術チームに任せきりにしてはいけない」— SAPのChief Design Officer、Arin Bhowmick。"
+                "x": "主にCodexで作業するEzraは、エージェントに専用のテスト用アカウントを与え、FigJamの指示に沿ってバグバッシュを実行させ、結果をボードに書き戻させている。また、Jevというモデル上で文章作成アシスタントを試作した。入力を止めるたびに“TK”の空欄を埋め、自分のライブラリから主張の裏付けを示すものだ。AIがおかしな振る舞いをするのは、たいてい指示が悪いからだと彼は言う。新しい会話を始めて先へ進めばよい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "设计师应参与定义\nAI评测中的“好”",
-          "body": "设计师应参与制定准确性、安全性等AI评测标准，而非在开发者和PMs定好后才加入。",
-          "mini_headline": "AI 评测中的设计师",
+          "headline": "Figma PM的日常\nAI工具包，现已共享",
+          "body": "Figma PM Ezra Mechaber分享日常AI工作流如何变成同事PMs的工具包。",
+          "mini_headline": "一位Figma PM的AI工具包",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "团队在决定如何评估一款 AI 产品时，就是在定义何为“好”：AI 能否正确完成用户的任务，能否给出准确且相关的回答，行为是否安全，能否处理边缘情况，能否提供一致的体验。设计师理应参与这些决策，却往往在评估标准确定之后才被拉进来，甚至完全不参与。"
+                "x": "在播客“How I AI”中，Figma PM Ezra Mechaber向主持人Claire Vo介绍了PM OS——他与Lawrence Luk、Jinen Kamdar一起为Figma的PMs打造的共享AI工具包，包含31项技能。它起初只是一个简单的代码库，指令是：“You’re the PM’s chief of staff. You know their work.” 每位PM都能下载同一套配置；在一次团队外出会议上，所有PM都安装了它，动手改造，并毫不客气地吐槽。如今工程经理和数据科学家也在使用各自的版本。"
               },
               {
                 "t": "p",
-                "x": "一个 AI 系统可能通过所有技术评测，却仍让用户失望。Figma 在 Make 的评测中纳入了设计师和产品经理，收集了约 1,000 个样例，并用两个 1 到 4 分的量表为每个结果打分。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "x": "他偏爱的技能包括：为文档添加合适审阅者的组织架构查询；Ezra一天运行六次、从Slack中拉取待定决策的“what’s up”技能；借助Figma MCP服务器的FigJam工作坊模板生成器；以及基于职级阶梯的辅导技能。"
               },
               {
                 "t": "p",
-                "x": "设计师可以在三个环节发挥作用：撰写标准（系统缺少信息时，说明缺了什么而不是猜测），审查测试集以避免“golden path illusion”，并用 Jakob Nielsen 1994 年的严重程度量表为失败排序。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
-              },
-              {
-                "t": "p",
-                "x": "“如果你是做 AI 产品的设计师，别把评测交给技术团队。”——SAP Chief Design Officer Arin Bhowmick。"
+                "x": "Ezra主要在Codex中工作，他给智能体配了专属测试账号，让它按FigJam中的说明进行缺陷集中排查，并把结果写回白板。他还在Jev模型上做了一个写作助手原型：每当你停止打字，它就会填补“TK”空缺，并用你的资料库为论点提供支撑。他说，AI表现失常时，往往是指令写得不好：开个新对话，继续往前走。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los diseñadores deben definir\nqué es bueno en las evals de AI",
-          "body": "Los diseñadores deben fijar criterios de evals de AI como precisión y seguridad, no llegar tras desarrolladores y PMs.",
-          "mini_headline": "Diseñadores en las evals de AI",
+          "headline": "El kit de AI diario de un PM\nde Figma, ahora compartido",
+          "body": "Ezra Mechaber, PM de Figma, comparte sus flujos de AI diarios y cómo pasaron a ser un kit para otros PMs de Figma.",
+          "mini_headline": "El kit de AI de un PM de Figma",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Cuando los equipos deciden cómo evaluar un producto de AI, definen qué significa “bueno”: si la AI completa correctamente la tarea del usuario, produce respuestas precisas y pertinentes, se comporta de forma segura, maneja los casos límite y ofrece una experiencia coherente. Los diseñadores deberían participar en estas decisiones, pero a menudo se les incorpora solo después de definir los criterios de evaluación, o no se les incluye en absoluto."
+                "x": "En el pódcast “How I AI”, Ezra Mechaber, PM de Figma, le habló a la presentadora Claire Vo de PM OS, un kit de AI compartido de 31 skills que ayudó a crear para los PMs de Figma junto con Lawrence Luk y Jinen Kamdar. Empezó como un simple repositorio con una indicación: “You’re the PM’s chief of staff. You know their work.” Cualquier PM puede descargar la misma configuración, y en un offsite todos los PM la instalaron, la modificaron y la criticaron sin contemplaciones. Hoy, gerentes de ingeniería y científicos de datos usan sus propias versiones."
               },
               {
                 "t": "p",
-                "x": "Un sistema de AI puede superar todas las evaluaciones técnicas y fallarle al usuario. Figma incluyó a diseñadores y gerentes de producto en las evals de Make, reunió unos 1,000 ejemplos y puntuó cada resultado en dos escalas de 1 a 4."
+                "x": "Entre sus skills favoritas están una búsqueda en el organigrama que añade a los revisores adecuados a los documentos, una skill “what’s up” que Ezra ejecutaba seis veces al día para extraer de Slack las decisiones pendientes, un generador de plantillas de talleres en FigJam que usa el servidor Figma MCP y una skill de coaching basada en la escalera de carrera."
+              },
+              {
+                "t": "p",
+                "x": "Trabajando sobre todo en Codex, Ezra le da al agente su propia cuenta de prueba para ejecutar bug bashes a partir de instrucciones en FigJam y anotar los resultados en el tablero. También creó el prototipo de un asistente de escritura sobre el modelo Jev que rellena los huecos “TK” y respalda afirmaciones con tu biblioteca cada vez que dejas de escribir. Cuando la AI se comporta mal, dice, suele deberse a instrucciones deficientes: abre una nueva conversación y sigue adelante."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "graebert-ares-dwg-mcp",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "ARES Commander\nAI가 MCP로 DWG편집",
+      "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
+      "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
+      "tool": "Text-to-CAD",
+      "source": "Architosh",
+      "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+            "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 지시하면 ARES Commander가 치수가 표기된 2D-only 기술 제품 시트와 이미지만 보고 3D 자전거를 통째로 모델링해 낸다."
+          },
+          {
+            "t": "p",
+            "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 내놨다. 전략은 네 축이다. 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집·생성하는 AI 에이전트에서 엔터프라이즈 규모 자동화까지 아우른다."
+          },
+          {
+            "t": "p",
+            "x": "일곱 가지 사례를 보면 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었다. 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨고 제품 컨피규레이터도 구성했다. 위성 이미지로 40분 만에 지형 현황 측량도를 그려 내기도 했다."
+          },
+          {
+            "t": "img",
+            "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+            "cap": "ARES Commander가 위성 이미지와 불러온 측량 데이터를 합쳐, 수목 데이터·일람표·대지 단면 등을 담은 온전한 지형 현황 측량 도면을 40분 만에 완성한다."
+          },
+          {
+            "t": "p",
+            "x": "네 축은 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다루는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 2027년 Q1에 배포될 자동화 서버 ARES Neo다."
+          },
+          {
+            "t": "video",
+            "yt": "5B99TQsEWzI"
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "ARES Commander lets AI agents\nedit DWG drawings via MCP",
+          "body": "Graebert's MCP layer lets ChatGPT, Claude and Gemini create and edit 2D/3D DWG geometry in ARES Commander.",
+          "mini_headline": "AI agents edit DWG in ARES",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "ARES Commander 2027 with MCP server. Using Claude, you can direct ARES Commander to fully model and produce a 3D bicycle from a dimensioned, 2D-only technical product sheet and image."
+              },
+              {
+                "t": "p",
+                "x": "Germany's Graebert announced new AI technologies for ARES Commander, its DWG CAD rival to AutoCAD. Its four-pillar strategy ranges from AI agents that edit and create 2D and 3D DWG geometry from natural language, images, PDFs and hand sketches to enterprise-scale automation."
+              },
+              {
+                "t": "p",
+                "x": "In seven examples, Claude connected via MCP built a 3D DWG bicycle model from dimensioned 2D drawings in about 20 minutes, turned a floor-plan image into a full DWG plan with sections and interior views, set up a product configurator, and produced a topographic site survey from satellite imagery in 40 minutes."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander can take a satellite image paired with ingested survey data and produce a full topographical site survey drawing— with tree data, schedules, site sections, and more—in 40 minutes."
               },
               {
                 "t": "p",
-                "x": "Los diseñadores pueden marcar la diferencia en tres puntos: redactar los criterios (cuando el sistema no tiene la información, dice qué falta en lugar de adivinar), auditar el conjunto de pruebas para evitar la “golden path illusion” y clasificar los fallos con la escala de gravedad de Jakob Nielsen de 1994."
+                "x": "The pillars: the A3 built-in assistant; desktop MCP connectors released this fall supporting Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop and GitHub Copilot; upcoming cloud MCP connectors for ARES Kudo, where agents can work on multiple drawings without a human; and ARES Neo, an automation server rolling out in Q1 2027."
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "ARES Commander\nAI가 MCP로 DWG편집",
+          "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
+          "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 지시하면 ARES Commander가 치수가 표기된 2D-only 기술 제품 시트와 이미지만 보고 3D 자전거를 통째로 모델링해 낸다."
+              },
+              {
+                "t": "p",
+                "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 내놨다. 전략은 네 축이다. 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집·생성하는 AI 에이전트에서 엔터프라이즈 규모 자동화까지 아우른다."
+              },
+              {
+                "t": "p",
+                "x": "일곱 가지 사례를 보면 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었다. 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨고 제품 컨피규레이터도 구성했다. 위성 이미지로 40분 만에 지형 현황 측량도를 그려 내기도 했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander가 위성 이미지와 불러온 측량 데이터를 합쳐, 수목 데이터·일람표·대지 단면 등을 담은 온전한 지형 현황 측량 도면을 40분 만에 완성한다."
               },
               {
                 "t": "p",
-                "x": "“Si eres diseñador y trabajas en un producto de AI, no dejes la eval en manos de los equipos técnicos.” — Arin Bhowmick, Chief Design Officer de SAP."
+                "x": "네 축은 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다루는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 2027년 Q1에 배포될 자동화 서버 ARES Neo다."
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ARES Commander\nAIがMCPでDWGを編集",
+          "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
+          "mini_headline": "AIエージェントがARESでDWGを編集",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "MCPサーバーを備えたARES Commander 2027。Claudeを使えば、寸法入りの2D-only の技術製品シートと画像から、ARES Commanderに3D の自転車を完全にモデリングして作成させられる。"
+              },
+              {
+                "t": "p",
+                "x": "ドイツのGraebertは、AutoCADに対抗するDWG CAD、ARES Commander向けの新たなAI技術を発表した。四本柱の戦略は、自然言語、画像、PDFs、手描きスケッチから2D・3DのDWGジオメトリを編集・作成するAIエージェントから、エンタープライズ規模の自動化にまで及ぶ。"
+              },
+              {
+                "t": "p",
+                "x": "七つの事例では、MCPで接続したClaudeが、寸法入りの2D図面から約20分で3D DWGの自転車モデルを作り、間取り図の画像を断面図と室内ビュー付きの完全なDWG平面図に変換し、製品コンフィギュレーターを構築し、衛星画像から40分で地形測量図を作成した。"
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commanderは、衛星画像と取り込んだ測量データを組み合わせ、樹木データ、一覧表、敷地断面などを含む完全な地形測量図を40分で作成できる。"
+              },
+              {
+                "t": "p",
+                "x": "四本柱は次のとおりだ。内蔵アシスタントのA3、今秋リリースされ、Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop、GitHub Copilotに対応するデスクトップ向けMCPコネクター、人を介さずにエージェントが複数の図面を扱えるARES Kudo向けクラウドMCPコネクター（提供予定）、そして2027年Q1に展開が始まる自動化サーバーARES Neoである。"
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "ARES Commander\nAI智能体经MCP编辑DWG",
+          "body": "MCP层让ChatGPT、Claude和Gemini创建并编辑2D/3D DWG。",
+          "mini_headline": "AI智能体在ARES中编辑DWG",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "搭载MCP服务器的ARES Commander 2027。借助Claude，可以指挥ARES Commander根据一份标注尺寸的2D-only 技术产品说明页和图片，完整建模并生成一辆3D 自行车。"
+              },
+              {
+                "t": "p",
+                "x": "德国Graebert为其对标AutoCAD的DWG CAD软件ARES Commander发布了新的AI技术。其四大支柱战略涵盖从AI智能体根据自然语言、图片、PDFs和手绘草图编辑与创建2D和3D DWG几何体，到企业级自动化。"
+              },
+              {
+                "t": "p",
+                "x": "在七个示例中，通过MCP连接的Claude用约20分钟根据标注尺寸的2D图纸构建了3D DWG自行车模型，把一张平面图图片转换成含剖面和室内视图的完整DWG平面图，搭建了产品配置器，并在40分钟内根据卫星影像完成地形测绘图。"
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander可将卫星影像与导入的测量数据结合，在40分钟内生成包含树木数据、明细表、场地剖面等内容的完整地形测绘图。"
+              },
+              {
+                "t": "p",
+                "x": "四大支柱分别是：内置助手A3；今年秋季发布的桌面MCP连接器，支持Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop和GitHub Copilot；即将推出的ARES Kudo云端MCP连接器，智能体可在无人参与的情况下处理多张图纸；以及将于2027年Q1推出的自动化服务器ARES Neo。"
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "ARES Commander deja que agentes\nde AI editen DWG vía MCP",
+          "body": "La capa MCP de Graebert permite a ChatGPT, Claude y Gemini crear y editar geometría DWG 2D/3D en ARES Commander.",
+          "mini_headline": "Agentes de AI editan DWG en ARES",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "ARES Commander 2027 con servidor MCP. Con Claude se puede indicar a ARES Commander que modele por completo y produzca una bicicleta 3D a partir de una ficha técnica de producto acotada y 2D-only, y de una imagen."
+              },
+              {
+                "t": "p",
+                "x": "La alemana Graebert anunció nuevas tecnologías de AI para ARES Commander, su CAD DWG rival de AutoCAD. Su estrategia de cuatro pilares abarca desde agentes de AI que editan y crean geometría DWG 2D y 3D a partir de lenguaje natural, imágenes, PDFs y bocetos a mano hasta la automatización a escala empresarial."
+              },
+              {
+                "t": "p",
+                "x": "En siete ejemplos, Claude, conectado mediante MCP, construyó en unos 20 minutos un modelo DWG 3D de una bicicleta a partir de planos 2D acotados, convirtió la imagen de una planta en un plano DWG completo con secciones y vistas interiores, montó un configurador de productos y elaboró un levantamiento topográfico del terreno a partir de imágenes satelitales en 40 minutos."
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander puede tomar una imagen satelital junto con datos topográficos importados y producir un plano topográfico completo del terreno —con datos de árboles, tablas, secciones del sitio y más— en 40 minutos."
+              },
+              {
+                "t": "p",
+                "x": "Los pilares: el asistente integrado A3; conectores MCP de escritorio lanzados este otoño compatibles con Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop y GitHub Copilot; próximos conectores MCP en la nube para ARES Kudo, donde los agentes podrán trabajar en varios planos sin intervención humana; y ARES Neo, un servidor de automatización que se desplegará en el Q1 de 2027."
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "ARES Commander\nAI가 MCP로 DWG편집",
+          "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
+          "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 ARES Commander에 지시하면 치수가 표기된 2D-only 기술 제품 시트와 이미지만으로 3D 자전거를 완전히 모델링해 만들어 낼 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 발표했다. 네 축으로 된 전략은 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집하고 생성하는 AI 에이전트부터 엔터프라이즈 규모의 자동화까지 아우른다."
+              },
+              {
+                "t": "p",
+                "x": "일곱 가지 사례에서 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었고, 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨으며, 제품 컨피규레이터를 구성하고, 위성 이미지로 40분 만에 지형 현황 측량도를 만들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander는 위성 이미지와 불러온 측량 데이터를 결합해 수목 데이터, 일람표, 대지 단면 등을 담은 완전한 지형 현황 측량 도면을 40분 만에 만들어 낸다."
+              },
+              {
+                "t": "p",
+                "x": "네 축은 다음과 같다. 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다룰 수 있는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 그리고 2027년 Q1에 배포되는 자동화 서버 ARES Neo다."
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ARES Commander\nAIがMCPでDWGを編集",
+          "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
+          "mini_headline": "AIエージェントがARESでDWGを編集",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "MCPサーバーを備えたARES Commander 2027。Claudeを使えば、寸法入りの2D-only の技術製品シートと画像から、ARES Commanderに3D の自転車を完全にモデリングして作成させられる。"
+              },
+              {
+                "t": "p",
+                "x": "ドイツのGraebertは、AutoCADに対抗するDWG CAD、ARES Commander向けの新たなAI技術を発表した。四本柱の戦略は、自然言語、画像、PDFs、手描きスケッチから2D・3DのDWGジオメトリを編集・作成するAIエージェントから、エンタープライズ規模の自動化にまで及ぶ。"
+              },
+              {
+                "t": "p",
+                "x": "七つの事例では、MCPで接続したClaudeが、寸法入りの2D図面から約20分で3D DWGの自転車モデルを作り、間取り図の画像を断面図と室内ビュー付きの完全なDWG平面図に変換し、製品コンフィギュレーターを構築し、衛星画像から40分で地形測量図を作成した。"
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commanderは、衛星画像と取り込んだ測量データを組み合わせ、樹木データ、一覧表、敷地断面などを含む完全な地形測量図を40分で作成できる。"
+              },
+              {
+                "t": "p",
+                "x": "四本柱は次のとおりだ。内蔵アシスタントのA3、今秋リリースされ、Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop、GitHub Copilotに対応するデスクトップ向けMCPコネクター、人を介さずにエージェントが複数の図面を扱えるARES Kudo向けクラウドMCPコネクター（提供予定）、そして2027年Q1に展開が始まる自動化サーバーARES Neoである。"
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "ARES Commander\nAI智能体经MCP编辑DWG",
+          "body": "MCP层让ChatGPT、Claude和Gemini创建并编辑2D/3D DWG。",
+          "mini_headline": "AI智能体在ARES中编辑DWG",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "搭载MCP服务器的ARES Commander 2027。借助Claude，可以指挥ARES Commander根据一份标注尺寸的2D-only 技术产品说明页和图片，完整建模并生成一辆3D 自行车。"
+              },
+              {
+                "t": "p",
+                "x": "德国Graebert为其对标AutoCAD的DWG CAD软件ARES Commander发布了新的AI技术。其四大支柱战略涵盖从AI智能体根据自然语言、图片、PDFs和手绘草图编辑与创建2D和3D DWG几何体，到企业级自动化。"
+              },
+              {
+                "t": "p",
+                "x": "在七个示例中，通过MCP连接的Claude用约20分钟根据标注尺寸的2D图纸构建了3D DWG自行车模型，把一张平面图图片转换成含剖面和室内视图的完整DWG平面图，搭建了产品配置器，并在40分钟内根据卫星影像完成地形测绘图。"
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander可将卫星影像与导入的测量数据结合，在40分钟内生成包含树木数据、明细表、场地剖面等内容的完整地形测绘图。"
+              },
+              {
+                "t": "p",
+                "x": "四大支柱分别是：内置助手A3；今年秋季发布的桌面MCP连接器，支持Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop和GitHub Copilot；即将推出的ARES Kudo云端MCP连接器，智能体可在无人参与的情况下处理多张图纸；以及将于2027年Q1推出的自动化服务器ARES Neo。"
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "ARES Commander deja que agentes\nde AI editen DWG vía MCP",
+          "body": "La capa MCP de Graebert permite a ChatGPT, Claude y Gemini crear y editar geometría DWG 2D/3D en ARES Commander.",
+          "mini_headline": "Agentes de AI editan DWG en ARES",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+                "cap": "ARES Commander 2027 con servidor MCP. Con Claude se puede indicar a ARES Commander que modele por completo y produzca una bicicleta 3D a partir de una ficha técnica de producto acotada y 2D-only, y de una imagen."
+              },
+              {
+                "t": "p",
+                "x": "La alemana Graebert anunció nuevas tecnologías de AI para ARES Commander, su CAD DWG rival de AutoCAD. Su estrategia de cuatro pilares abarca desde agentes de AI que editan y crean geometría DWG 2D y 3D a partir de lenguaje natural, imágenes, PDFs y bocetos a mano hasta la automatización a escala empresarial."
+              },
+              {
+                "t": "p",
+                "x": "En siete ejemplos, Claude, conectado mediante MCP, construyó en unos 20 minutos un modelo DWG 3D de una bicicleta a partir de planos 2D acotados, convirtió la imagen de una planta en un plano DWG completo con secciones y vistas interiores, montó un configurador de productos y elaboró un levantamiento topográfico del terreno a partir de imágenes satelitales en 40 minutos."
+              },
+              {
+                "t": "img",
+                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+                "cap": "ARES Commander puede tomar una imagen satelital junto con datos topográficos importados y producir un plano topográfico completo del terreno —con datos de árboles, tablas, secciones del sitio y más— en 40 minutos."
+              },
+              {
+                "t": "p",
+                "x": "Los pilares: el asistente integrado A3; conectores MCP de escritorio lanzados este otoño compatibles con Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop y GitHub Copilot; próximos conectores MCP en la nube para ARES Kudo, donde los agentes podrán trabajar en varios planos sin intervención humana; y ARES Neo, un servidor de automatización que se desplegará en el Q1 de 2027."
+              },
+              {
+                "t": "video",
+                "yt": "5B99TQsEWzI"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "niantic-vega-capture",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
+      "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
+      "mini_headline": "Niantic Vega, 실제 공간을 지도로",
+      "tool": "VR Prototype",
+      "source": "Niantic Spatial",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계 위치를 정밀하게 찾아내는 모델이다. 공간 재구성은 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량은 1분 만에, 25-acre 드론 측량은 2분이 채 안 돼 끝낸다. San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "Vega는 피드포워드 방식이다. 기하 구조에서 출발해 Gaussian 스플랫과 정확한 3D 메시를 함께 만든다. 폰, 360°, 드론, 수중 촬영 모두 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔할수록 변화를 담은 4D 그림이 쌓인다."
+          },
+          {
+            "t": "p",
+            "x": "위치 추정 쪽에서 Vega는 스캔을 몇 초 만에 압축 신경 지도로 컴파일한다. 다섯 개 벤치마크에서 평균 위치 오차가 가장 낮았고 지도 없는 재위치 추정(0.29 m)에서도 선두였다. 거리 수준 이미지를 항공 지도와 맞춰 보는데, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. 지금은 맞춤형 통합으로 Vega를 쓸 수 있고 정식 출시는 2027년 1월 예정이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Niantic Spatial's Vega maps\nreal places at metric scale",
+          "body": "Vega turns phone, 360°, drone and underwater captures into metric-scale splats and meshes, then locates cameras in them.",
+          "mini_headline": "Niantic's Vega maps real places",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial introduced Vega, its foundation model for physical AI, built to reconstruct customers' sites at metric scale and precisely locate machines within them. It reconstructs spaces 15× faster than the previous state of the art — a minute of 360° video in one minute, a 25-acre drone survey in under two minutes — and a 15-billion-Gaussian splat of San Francisco was built in a weekend."
+              },
+              {
+                "t": "p",
+                "x": "Vega works feed-forward and starts with geometry, producing an accurate 3D mesh alongside Gaussian splats. The same weights handle phone, 360°, drone and underwater capture. On HorizonGS it ran 16× faster than Spirula, with LPIPS 0.152 after refinement. Rescanning sites often builds a 4D picture of change."
+              },
+              {
+                "t": "p",
+                "x": "For localization, Vega compiles a scan into a compact neural map in seconds, posts the lowest mean positioning error across five benchmarks, ranks first on map-free relocalization (0.29 m), matches street-level images to aerial maps and beats GPS in urban canyons. Early results make sites searchable in plain text. Vega is available through custom integrations, with general availability planned for January 2027."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
+          "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
+          "mini_headline": "Niantic Vega, 실제 공간을 지도로",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계 위치를 정밀하게 찾아내는 모델이다. 공간 재구성은 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량은 1분 만에, 25-acre 드론 측량은 2분이 채 안 돼 끝낸다. San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "Vega는 피드포워드 방식이다. 기하 구조에서 출발해 Gaussian 스플랫과 정확한 3D 메시를 함께 만든다. 폰, 360°, 드론, 수중 촬영 모두 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔할수록 변화를 담은 4D 그림이 쌓인다."
+              },
+              {
+                "t": "p",
+                "x": "위치 추정 쪽에서 Vega는 스캔을 몇 초 만에 압축 신경 지도로 컴파일한다. 다섯 개 벤치마크에서 평균 위치 오차가 가장 낮았고 지도 없는 재위치 추정(0.29 m)에서도 선두였다. 거리 수준 이미지를 항공 지도와 맞춰 보는데, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. 지금은 맞춤형 통합으로 Vega를 쓸 수 있고 정식 출시는 2027년 1월 예정이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
+          "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
+          "mini_headline": "NianticのVegaが実空間を地図化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatialは、フィジカルAI向けの基盤モデルVegaを発表した。顧客の現場をメートル単位のスケールで再構築し、その中で機械の位置を精密に特定するためのものだ。空間の再構築は従来の最先端より15× 速く、360°動画一分ぶんを一分で、25-acre のドローン測量を二分足らずで処理する。San Franciscoの15-billion-Gaussian スプラットは週末のうちに構築された。"
+              },
+              {
+                "t": "p",
+                "x": "Vegaはフィードフォワード型で動作し、ジオメトリから出発して、Gaussian スプラットとともに正確な3D メッシュを生成する。スマホ、360°、ドローン、水中の撮影を同じ重みで扱う。HorizonGSではSpirulaより16× 速く、リファイン後のLPIPSは0.152だった。現場を頻繁に再スキャンすれば、変化を捉えた4D の姿が組み上がる。"
+              },
+              {
+                "t": "p",
+                "x": "位置推定では、Vegaはスキャンを数秒でコンパクトなニューラルマップにコンパイルし、五つのベンチマークで平均測位誤差が最も低く、マップフリー再ローカライゼーション（0.29 m）で首位となった。ストリートレベルの画像を航空地図と照合し、都市部のビル街ではGPSを上回る。初期の結果では、現場を平易なテキストで検索できる。Vegaはカスタム統合を通じて利用でき、一般提供は2027年1月の予定だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Niantic的Vega\n以米级尺度测绘真实场所",
+          "body": "Vega把手机、360°、无人机和水下拍摄转为米级尺度的泼溅与网格，并在其中定位相机。",
+          "mini_headline": "Niantic的Vega测绘真实场所",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial推出面向物理AI的基础模型Vega，旨在以米级尺度重建客户现场，并在其中精确定位机器。它的空间重建速度比此前最先进水平快15×：一分钟的360°视频只需一分钟，25-acre 的无人机测绘不到两分钟；San Francisco的一个15-billion-Gaussian 泼溅模型在一个周末内建成。"
+              },
+              {
+                "t": "p",
+                "x": "Vega以前馈方式运行，从几何结构入手，在生成Gaussian 泼溅的同时产出精确的3D 网格。同一套权重可处理手机、360°、无人机和水下拍摄。在HorizonGS上，它比Spirula快16×，精修后LPIPS为0.152。对现场的频繁重扫可构建出反映变化的4D 图景。"
+              },
+              {
+                "t": "p",
+                "x": "在定位方面，Vega能在数秒内把扫描编译成紧凑的神经地图，在五项基准测试中平均定位误差最低，在无地图重定位（0.29 m）上排名第一，能将街景图像与航拍地图匹配，并在城市峡谷中胜过GPS。早期结果显示，现场可用纯文本搜索。Vega目前通过定制集成提供，计划于2027年1月全面上市。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Vega, de Niantic Spatial, mapea\nlugares reales a escala métrica",
+          "body": "Vega convierte capturas de móvil, 360°, dron y submarinas en splats y mallas métricas, y ubica cámaras en ellas.",
+          "mini_headline": "Vega de Niantic mapea lugares reales",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial presentó Vega, su modelo fundacional para AI física, creado para reconstruir a escala métrica los espacios de sus clientes y localizar con precisión las máquinas dentro de ellos. Reconstruye espacios 15× más rápido que el estado del arte anterior —un minuto de video 360° en un minuto, un levantamiento con dron de 25-acre en menos de dos minutos— y un splat de 15-billion-Gaussian de San Francisco se construyó en un fin de semana."
+              },
+              {
+                "t": "p",
+                "x": "Vega funciona de forma feed-forward y parte de la geometría, con lo que genera una malla 3D precisa junto con Gaussian splats. Los mismos pesos sirven para capturas con móvil, 360°, dron y bajo el agua. En HorizonGS fue 16× más rápido que Spirula, con un LPIPS de 0.152 tras el refinamiento. Reescanear los sitios con frecuencia construye una imagen 4D del cambio."
+              },
+              {
+                "t": "p",
+                "x": "Para la localización, Vega compila un escaneo en un mapa neuronal compacto en segundos, registra el menor error medio de posicionamiento en cinco benchmarks, ocupa el primer lugar en relocalización sin mapa (0.29 m), empareja imágenes a nivel de calle con mapas aéreos y supera al GPS en cañones urbanos. Los primeros resultados permiten buscar en los sitios con texto sencillo. Vega está disponible mediante integraciones personalizadas, y su disponibilidad general está prevista para enero de 2027."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
+          "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
+          "mini_headline": "Niantic Vega, 실제 공간을 지도로",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계의 위치를 정밀하게 찾도록 만든 모델이다. 공간 재구성 속도는 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량을 1분 만에, 25-acre 드론 측량을 2분이 채 안 돼 처리하며, San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 완성됐다."
+              },
+              {
+                "t": "p",
+                "x": "Vega는 피드포워드 방식으로 작동하고 기하 구조에서 출발해 Gaussian 스플랫과 함께 정확한 3D 메시를 만든다. 폰, 360°, 드론, 수중 촬영을 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고, 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔하면 변화를 담은 4D 그림이 쌓인다."
+              },
+              {
+                "t": "p",
+                "x": "위치 추정에서 Vega는 스캔을 몇 초 만에 압축된 신경 지도로 컴파일하고, 다섯 개 벤치마크에서 가장 낮은 평균 위치 오차를 기록했으며, 지도 없는 재위치 추정(0.29 m)에서 선두에 올랐다. 거리 수준 이미지를 항공 지도와 맞춰 보고, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. Vega는 맞춤형 통합으로 이용할 수 있고, 정식 출시는 2027년 1월로 예정돼 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
+          "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
+          "mini_headline": "NianticのVegaが実空間を地図化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatialは、フィジカルAI向けの基盤モデルVegaを発表した。顧客の現場をメートル単位のスケールで再構築し、その中で機械の位置を精密に特定するためのものだ。空間の再構築は従来の最先端より15× 速く、360°動画一分ぶんを一分で、25-acre のドローン測量を二分足らずで処理する。San Franciscoの15-billion-Gaussian スプラットは週末のうちに構築された。"
+              },
+              {
+                "t": "p",
+                "x": "Vegaはフィードフォワード型で動作し、ジオメトリから出発して、Gaussian スプラットとともに正確な3D メッシュを生成する。スマホ、360°、ドローン、水中の撮影を同じ重みで扱う。HorizonGSではSpirulaより16× 速く、リファイン後のLPIPSは0.152だった。現場を頻繁に再スキャンすれば、変化を捉えた4D の姿が組み上がる。"
+              },
+              {
+                "t": "p",
+                "x": "位置推定では、Vegaはスキャンを数秒でコンパクトなニューラルマップにコンパイルし、五つのベンチマークで平均測位誤差が最も低く、マップフリー再ローカライゼーション（0.29 m）で首位となった。ストリートレベルの画像を航空地図と照合し、都市部のビル街ではGPSを上回る。初期の結果では、現場を平易なテキストで検索できる。Vegaはカスタム統合を通じて利用でき、一般提供は2027年1月の予定だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Niantic的Vega\n以米级尺度测绘真实场所",
+          "body": "Vega把手机、360°、无人机和水下拍摄转为米级尺度的泼溅与网格，并在其中定位相机。",
+          "mini_headline": "Niantic的Vega测绘真实场所",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial推出面向物理AI的基础模型Vega，旨在以米级尺度重建客户现场，并在其中精确定位机器。它的空间重建速度比此前最先进水平快15×：一分钟的360°视频只需一分钟，25-acre 的无人机测绘不到两分钟；San Francisco的一个15-billion-Gaussian 泼溅模型在一个周末内建成。"
+              },
+              {
+                "t": "p",
+                "x": "Vega以前馈方式运行，从几何结构入手，在生成Gaussian 泼溅的同时产出精确的3D 网格。同一套权重可处理手机、360°、无人机和水下拍摄。在HorizonGS上，它比Spirula快16×，精修后LPIPS为0.152。对现场的频繁重扫可构建出反映变化的4D 图景。"
+              },
+              {
+                "t": "p",
+                "x": "在定位方面，Vega能在数秒内把扫描编译成紧凑的神经地图，在五项基准测试中平均定位误差最低，在无地图重定位（0.29 m）上排名第一，能将街景图像与航拍地图匹配，并在城市峡谷中胜过GPS。早期结果显示，现场可用纯文本搜索。Vega目前通过定制集成提供，计划于2027年1月全面上市。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Vega, de Niantic Spatial, mapea\nlugares reales a escala métrica",
+          "body": "Vega convierte capturas de móvil, 360°, dron y submarinas en splats y mallas métricas, y ubica cámaras en ellas.",
+          "mini_headline": "Vega de Niantic mapea lugares reales",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Niantic Spatial presentó Vega, su modelo fundacional para AI física, creado para reconstruir a escala métrica los espacios de sus clientes y localizar con precisión las máquinas dentro de ellos. Reconstruye espacios 15× más rápido que el estado del arte anterior —un minuto de video 360° en un minuto, un levantamiento con dron de 25-acre en menos de dos minutos— y un splat de 15-billion-Gaussian de San Francisco se construyó en un fin de semana."
+              },
+              {
+                "t": "p",
+                "x": "Vega funciona de forma feed-forward y parte de la geometría, con lo que genera una malla 3D precisa junto con Gaussian splats. Los mismos pesos sirven para capturas con móvil, 360°, dron y bajo el agua. En HorizonGS fue 16× más rápido que Spirula, con un LPIPS de 0.152 tras el refinamiento. Reescanear los sitios con frecuencia construye una imagen 4D del cambio."
+              },
+              {
+                "t": "p",
+                "x": "Para la localización, Vega compila un escaneo en un mapa neuronal compacto en segundos, registra el menor error medio de posicionamiento en cinco benchmarks, ocupa el primer lugar en relocalización sin mapa (0.29 m), empareja imágenes a nivel de calle con mapas aéreos y supera al GPS en cañones urbanos. Los primeros resultados permiten buscar en los sitios con texto sencillo. Vega está disponible mediante integraciones personalizadas, y su disponibilidad general está prevista para enero de 2027."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "blaze-autopose-blender",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AutoPose 2.0,\nBlender에 AI 포징",
+      "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
+      "mini_headline": "Blender에 들어온 AI 포징",
+      "tool": "KeyShot",
+      "source": "80 Level",
+      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Blaze AutoPose는 AI-driven 방식을 쓴다. 느낌은 HumanIK와 비슷하지만, 개발자는 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교한다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화하면 애니메이션이 된다."
+          },
+          {
+            "t": "p",
+            "x": "설정을 조금만 하면 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환된다. 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위를 넓히고 포즈를 더 자연스럽게 다듬은 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 새로 들어갔다."
+          },
+          {
+            "t": "video",
+            "yt": "6PpnXDudmHc"
+          },
+          {
+            "t": "p",
+            "x": "한계도 있다. CPU에서 돌아가고 비휴머노이드 리그와 손가락·얼굴 컨트롤은 지원하지 않는다. 제약 슬롯은 최대 16개다. Blender 4.5 이상이 필요하며, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Blaze AutoPose 2.0 brings\nAI posing into Blender",
+          "body": "Drag any body part and Blaze AutoPose 2.0 poses the rest of the rig, working with Rigify, Auto-Rig Pro and Mixamo rigs.",
+          "mini_headline": "AI posing comes to Blender",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose feels similar to HumanIK, but uses an AI-driven approach that the developer compares more closely to Cascadeur's AutoPosing directly in Blender. It doesn't generate motion from a prompt: instead of manually adjusting individual bones, you grab and move parts of a character and the system adjusts the rest of the body. You can keyframe the results or record a posing session to create animations."
+              },
+              {
+                "t": "p",
+                "x": "With minimal setup it is compatible with Rigify, Auto-Rig Pro, Mixamo and custom humanoid rigs, applying results to the rig's FK controllers. AutoPose 2.0 adds Puppet Mode, an improved posing model for better reach and more natural poses, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens and a Pose Library."
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "Limits: it runs on the CPU, doesn't support non-humanoid rigs, fingers or facial controls, and allows up to 16 constraint slots. It requires Blender 4.5 or newer; finger support is planned for version 2.5 as a free update."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AutoPose 2.0,\nBlender에 AI 포징",
+          "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
+          "mini_headline": "Blender에 들어온 AI 포징",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose는 AI-driven 방식을 쓴다. 느낌은 HumanIK와 비슷하지만, 개발자는 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교한다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화하면 애니메이션이 된다."
+              },
+              {
+                "t": "p",
+                "x": "설정을 조금만 하면 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환된다. 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위를 넓히고 포즈를 더 자연스럽게 다듬은 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 새로 들어갔다."
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "한계도 있다. CPU에서 돌아가고 비휴머노이드 리그와 손가락·얼굴 컨트롤은 지원하지 않는다. 제약 슬롯은 최대 16개다. Blender 4.5 이상이 필요하며, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
+          "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
+          "mini_headline": "BlenderにAIポージング登場",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPoseの感触はHumanIKに近いが、開発者がBlender上で直接動くCascadeurのAutoPosingにより近いと例えるAI-drivenな手法を使う。プロンプトから動きを生成するわけではない。ボーンを一本ずつ手で調整する代わりに、キャラクターの一部をつかんで動かすと、システムが体の残りを合わせてくれる。結果にキーフレームを打つことも、ポージングのセッションを録画してアニメーションを作ることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "最小限のセットアップでRigify、Auto-Rig Pro、Mixamo、カスタムのヒューマノイドリグに対応し、結果はリグのFKコントローラーに適用される。AutoPose 2.0では、Puppet Mode、リーチが伸びてより自然なポーズになった改良版ポージングモデル、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens、Pose Libraryが加わった。"
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "制約もある。CPUで動作し、非ヒューマノイドのリグや指、フェイシャルコントロールには対応せず、コンストレイントスロットは最大16までだ。Blender 4.5以降が必要で、指への対応は無料アップデートとなるバージョン2.5で予定されている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AutoPose 2.0\n把AI摆姿带进Blender",
+          "body": "拖动任意身体部位，Blaze AutoPose 2.0就会摆好骨架其余部分。",
+          "mini_headline": "AI摆姿登陆Blender",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose用起来与HumanIK相似，但采用AI-driven的方法，开发者认为它更接近直接在Blender中运行的Cascadeur的AutoPosing。它并不根据提示词生成动作：无需逐根手动调整骨骼，只要抓住并移动角色的某个部位，系统就会调整身体其余部分。你可以为结果打关键帧，也可以录制一段摆姿过程来制作动画。"
+              },
+              {
+                "t": "p",
+                "x": "只需极少设置，它即可兼容Rigify、Auto-Rig Pro、Mixamo以及自定义人形骨架，并将结果应用到骨架的FK控制器上。AutoPose 2.0新增了Puppet Mode、可及范围更广且姿势更自然的改进摆姿模型、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens以及Pose Library。"
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "局限在于：它在CPU上运行，不支持非人形骨架、手指或面部控制，最多允许16个约束槽。它需要Blender 4.5或更高版本；手指支持计划作为免费更新在2.5版本中加入。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Blaze AutoPose 2.0 lleva\nla pose con AI a Blender",
+          "body": "Arrastra una parte del cuerpo y Blaze AutoPose 2.0 posa el resto del rig; funciona con Rigify, Auto-Rig Pro y Mixamo.",
+          "mini_headline": "La pose con AI llega a Blender",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose se siente parecido a HumanIK, pero usa un enfoque AI-driven que su desarrollador compara más bien con el AutoPosing de Cascadeur, directamente en Blender. No genera movimiento a partir de un prompt: en lugar de ajustar huesos uno por uno, se toman y se mueven partes del personaje y el sistema ajusta el resto del cuerpo. Los resultados pueden fijarse con keyframes, o se puede grabar una sesión de posado para crear animaciones."
+              },
+              {
+                "t": "p",
+                "x": "Con una configuración mínima, es compatible con Rigify, Auto-Rig Pro, Mixamo y rigs humanoides personalizados, y aplica los resultados a los controladores FK del rig. AutoPose 2.0 añade Puppet Mode, un modelo de posado mejorado con mayor alcance y poses más naturales, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens y una Pose Library."
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "Limitaciones: se ejecuta en la CPU, no admite rigs no humanoides, dedos ni controles faciales, y permite hasta 16 ranuras de restricciones. Requiere Blender 4.5 o posterior; el soporte para dedos está previsto para la versión 2.5 como actualización gratuita."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AutoPose 2.0,\nBlender에 AI 포징",
+          "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
+          "mini_headline": "Blender에 들어온 AI 포징",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose는 HumanIK와 비슷한 느낌이지만, 개발자가 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교하는 AI-driven 방식을 쓴다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터의 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화해 애니메이션을 만들 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "최소한의 설정만으로 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환되며, 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위가 넓어지고 포즈가 더 자연스러워진 개선된 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 더해졌다."
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "한계도 있다. CPU에서 실행되고, 비휴머노이드 리그와 손가락, 얼굴 컨트롤은 지원하지 않으며, 제약 슬롯은 최대 16개까지다. Blender 4.5 이상이 필요하고, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
+          "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
+          "mini_headline": "BlenderにAIポージング登場",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPoseの感触はHumanIKに近いが、開発者がBlender上で直接動くCascadeurのAutoPosingにより近いと例えるAI-drivenな手法を使う。プロンプトから動きを生成するわけではない。ボーンを一本ずつ手で調整する代わりに、キャラクターの一部をつかんで動かすと、システムが体の残りを合わせてくれる。結果にキーフレームを打つことも、ポージングのセッションを録画してアニメーションを作ることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "最小限のセットアップでRigify、Auto-Rig Pro、Mixamo、カスタムのヒューマノイドリグに対応し、結果はリグのFKコントローラーに適用される。AutoPose 2.0では、Puppet Mode、リーチが伸びてより自然なポーズになった改良版ポージングモデル、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens、Pose Libraryが加わった。"
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "制約もある。CPUで動作し、非ヒューマノイドのリグや指、フェイシャルコントロールには対応せず、コンストレイントスロットは最大16までだ。Blender 4.5以降が必要で、指への対応は無料アップデートとなるバージョン2.5で予定されている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AutoPose 2.0\n把AI摆姿带进Blender",
+          "body": "拖动任意身体部位，Blaze AutoPose 2.0就会摆好骨架其余部分。",
+          "mini_headline": "AI摆姿登陆Blender",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose用起来与HumanIK相似，但采用AI-driven的方法，开发者认为它更接近直接在Blender中运行的Cascadeur的AutoPosing。它并不根据提示词生成动作：无需逐根手动调整骨骼，只要抓住并移动角色的某个部位，系统就会调整身体其余部分。你可以为结果打关键帧，也可以录制一段摆姿过程来制作动画。"
+              },
+              {
+                "t": "p",
+                "x": "只需极少设置，它即可兼容Rigify、Auto-Rig Pro、Mixamo以及自定义人形骨架，并将结果应用到骨架的FK控制器上。AutoPose 2.0新增了Puppet Mode、可及范围更广且姿势更自然的改进摆姿模型、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens以及Pose Library。"
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "局限在于：它在CPU上运行，不支持非人形骨架、手指或面部控制，最多允许16个约束槽。它需要Blender 4.5或更高版本；手指支持计划作为免费更新在2.5版本中加入。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Blaze AutoPose 2.0 lleva\nla pose con AI a Blender",
+          "body": "Arrastra una parte del cuerpo y Blaze AutoPose 2.0 posa el resto del rig; funciona con Rigify, Auto-Rig Pro y Mixamo.",
+          "mini_headline": "La pose con AI llega a Blender",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Blaze AutoPose se siente parecido a HumanIK, pero usa un enfoque AI-driven que su desarrollador compara más bien con el AutoPosing de Cascadeur, directamente en Blender. No genera movimiento a partir de un prompt: en lugar de ajustar huesos uno por uno, se toman y se mueven partes del personaje y el sistema ajusta el resto del cuerpo. Los resultados pueden fijarse con keyframes, o se puede grabar una sesión de posado para crear animaciones."
+              },
+              {
+                "t": "p",
+                "x": "Con una configuración mínima, es compatible con Rigify, Auto-Rig Pro, Mixamo y rigs humanoides personalizados, y aplica los resultados a los controladores FK del rig. AutoPose 2.0 añade Puppet Mode, un modelo de posado mejorado con mayor alcance y poses más naturales, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens y una Pose Library."
+              },
+              {
+                "t": "video",
+                "yt": "6PpnXDudmHc"
+              },
+              {
+                "t": "p",
+                "x": "Limitaciones: se ejecuta en la CPU, no admite rigs no humanoides, dedos ni controles faciales, y permite hasta 16 ranuras de restricciones. Requiere Blender 4.5 o posterior; el soporte para dedos está previsto para la versión 2.5 como actualización gratuita."
               }
             ]
           }

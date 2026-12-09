@@ -13659,6 +13659,172 @@
           "cap": "Overseas AI training data deals"
         }
       ]
+    },
+    "books/geulhangari-release-halt": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135171648.2.jpg",
+          "cap": "A book Geulhangari translated with AI. 'Kim Ju-heon' turned out to be a fictional person. Newsis"
+        },
+        {
+          "t": "p",
+          "x": "Publisher Geulhangari has been found to have translated a book using artificial intelligence (AI) and then credited a fictional person as the translator. As controversy grew, the publisher decided to suspend new releases for the time being."
+        },
+        {
+          "t": "p",
+          "x": "Geulhangari co-heads Kang Seong-min and Lee Eun-hye apologized that day, saying, \"This happened entirely because of the mistaken awareness and judgment of the two of us as heads of the company.\" The publisher used AI to translate Colin Woodard's 'Bunyeolhaneun Miguk' (Divided America), released in translation on October 16. It then presented the book as if a fictional person named 'Kim Ju-heon' had translated it. The publisher introduced this person as someone who \"majored in business administration and political science at university\" and \"worked as a magazine reporter and a publishing editor.\""
+        },
+        {
+          "t": "p",
+          "x": "According to the publisher, the decision was made by the two heads. \"Staff in the editorial department pointed out our mistake and made suggestions about it, but we did not accept them,\" they said, bowing their heads. \"Many things were wrong, but we bitterly regret above all deceiving readers by putting forward a fictitious person. No words can excuse this.\" They added, \"The shame and pain are entirely ours to bear,\" and \"we will reflect and atone for the rest of our lives.\""
+        },
+        {
+          "t": "p",
+          "x": "The two also apologized to readers, translators, colleagues in the publishing industry, the author Colin Woodard and the editorial staff. \"In the current situation we find it hard to keep publishing normally, so we will stop shipping new books until we establish clear publishing ethics rules to prevent a recurrence and work standards related to AI,\" they said. \"We will reflect and examine ourselves again and again.\""
+        }
+      ]
+    },
+    "books/noveltoon-webtoon-studio": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120718005098052_1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Noveltoon, an AI (artificial intelligence) content production platform, said on the 7th that it has launched an all-in-one AI webtoon studio that turns web novel manuscripts into vertical-scroll webtoons and motion shorts in one go."
+        },
+        {
+          "t": "p",
+          "x": "Noveltoon has brought the entire process, from manuscript analysis to exporting final delivery files, into a single web browser. While Korea's AI webtoon market is speeding up the efficiency of B2B (business-to-business) pipelines centered on large studios and platforms, Noveltoon is targeting 1-person creators."
+        },
+        {
+          "t": "p",
+          "x": "A Noveltoon official said, \"Individual web novel writers and aspiring creators find it hard to adopt expensive enterprise solutions,\" adding, \"Even with general-purpose image generation AI, character faces and outfits change from cut to cut, and speech bubbles and delivery-spec editing still have to be handled by hand.\""
+        },
+        {
+          "t": "p",
+          "x": "The core feature is automatic storyboard splitting. When a user inputs a web novel manuscript or script file, the AI divides it into cuts sized for a vertical-scroll webtoon according to the character count. The benchmark is about 60 to 100 cuts for 5000 to 6000 characters."
+        },
+        {
+          "t": "p",
+          "x": "Direction is added automatically as well. In action scenes it uses low angles for attacks and high angles for dodges and counterattacks, and when dialogue continues it mixes in close-ups of eyes and mouths, applying compositions that follow webtoon grammar."
+        },
+        {
+          "t": "p",
+          "x": "The consistency problem, seen as a key challenge for AI webtoons, is solved with a '4-type catalog' structure. If users register, per work, characters' front and side faces, 3 types of outfits (formal, flashy and everyday), recurring props and empty location backgrounds, they can keep drawing the same characters and spaces even as episodes change."
+        },
+        {
+          "t": "p",
+          "x": "Costs are calculated in tokens. Storyboard generation costs 50 tokens and discounted scheduled batch drawing costs 7 tokens per cut, so producing 1 episode of 100 cuts takes about 750 tokens. At 10 tokens per 100 won, that comes to about 7500 won per episode, with the final export costing a separate 50 tokens."
+        },
+        {
+          "t": "p",
+          "x": "Once drawing is finished, 'Auto Image Check', offered without deducting tokens, inspects every cut to find missing characters, overlapping characters, unwanted inserted text and more. Creators can pick only the cuts where problems were detected and partially regenerate them, which the company says shortens review time."
+        },
+        {
+          "t": "p",
+          "x": "Finished manuscripts are output in formats ready for platform serialization and contest submissions. The studio supports the 690px standard serialization width and the 860px contest spec, and can export in 3 formats: △vertical merged JPG △full-scroll PDF △mobile split PDF that keeps cuts from being sliced."
+        },
+        {
+          "t": "p",
+          "x": "It also has features for overseas serialization. When Japanese dialogue is entered, it automatically switches to Japanese-specific fonts and line breaks, so localization can be handled at the same time."
+        },
+        {
+          "t": "p",
+          "x": "AI voices, sound effects, lip sync, hit vibrations and scroll effects can be added to finished webtoon cuts. This lets users produce vertical motion (9:16 ratio) webtoon videos for YouTube Shorts or Instagram Reels within the same studio."
+        },
+        {
+          "t": "p",
+          "x": "Kim Ki-hwan, a director at Noveltoon, said, \"Until now, AI webtoon technology has been concentrated mainly in the B2B processes of large, well-funded studios,\" adding, \"We will create an environment where any web novel writer or 1-person creator can turn their work into webtoons in real serialization formats and promotional shorts at low cost, and meet readers at home and abroad.\""
+        }
+      ]
+    },
+    "books/gemini-notebook-manga": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google announced on December 8 (local time) that it has added a manga creation feature to its AI tool \"Gemini Notebook.\" Using its latest image generation model \"Nano Banana 3,\" announced the same day, the company says users can turn their notes and ideas into manga. The feature will roll out first to paid \"Pro\" and \"Ultra\" users."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048"
+        },
+        {
+          "t": "p",
+          "x": "Gemini Notebook can take in materials such as Web pages and PDFs and use AI to generate answers to questions based on their content, summaries and more."
+        },
+        {
+          "t": "p",
+          "x": "To create a manga, users select \"Comic\" from the \"Studio\" panel in each notebook. They can specify the art style, language, format and length, and can also make edits after generation."
+        },
+        {
+          "t": "p",
+          "x": "As for availability to free users, the company said \"stay tuned for further updates\" (official X account)."
+        }
+      ]
+    },
+    "books/tollet-pangram-coree": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a24d9625a792220361.png",
+          "cap": "Anne-Isabelle Tollet (HazteOir.org, CC BY-SA 2.0)"
+        },
+        {
+          "t": "p",
+          "x": "Published on October 22 by Cherche Midi, Anne-Isabelle Tollet's immersive investigation Corée du Nord : Marathon en pays interdit (North Korea: Marathon in a Forbidden Country) is itself at the center of several investigations. The journalist's trip has been called into question, and the software Pangram suspects that artificial intelligence was involved in 53% of the text."
+        },
+        {
+          "t": "p",
+          "x": "Journalists at CheckNews, the fact-checking service of Libération, ran the text through Pangram. They note in particular the frequent use of a triple rhythm: \"They take you there. They leave you there. They come to get you there.\" Note that Pangram can also wrongly attribute a text to a machine. Cherche Midi says the author \"openly converses with ChatGPT\" in her book."
+        },
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a455e7589225796852.png"
+        },
+        {
+          "t": "p",
+          "x": "The daily also suspects that the cover, which shows the author wearing bib number 1407, was generated by AI (IA). Koryo Tours says bib 1407 never existed, and NK News found no trace of her taking part in the Pyongyang marathon."
+        },
+        {
+          "t": "p",
+          "x": "Anne-Isabelle Tollet maintains that she went to North Korea. Cherche Midi, contacted by ActuaLitté, had not answered our questions at the time of publication."
+        }
+      ]
+    },
+    "books/books-hani-ai-fake-translator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://flexible.img.hani.co.kr/flexible/normal/896/780/imgdb/original/2026/1208/20261208503761.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Geulhangari, a humanities and social science publisher, has been found to have translated the entire English original of its recent release ‘Divided America’ (‘분열하는 미국’) with artificial intelligence (AI) and to have credited a fake translator with a fabricated career. It is the first confirmed case of ‘one-click translation’ at an established publisher."
+        },
+        {
+          "t": "p",
+          "x": "Around November last year, Geulhangari’s editor-in-chief, identified as A, assigned the translation to editor B with the instruction to ‘produce a first draft with artificial intelligence.’ B, concerned about ethical problems among other things, proposed finding a new translator, but the proposal was rejected and B was removed from the publication work. ‘Kim Ju-heon,’ credited as the translator of the book published this past October, is a fictitious person, and the career listed was also false."
+        },
+        {
+          "t": "p",
+          "x": "Author Colin Woodard told The Hankyoreh, “I was not informed that it would be translated using artificial intelligence.” Kang Seong-min, head of Geulhangari, said, “I made a wrong judgment in the moment,” adding, “We will stop selling the book, bring in a professional translator and publish it anew.” The publisher halted sales on the 7th."
+        },
+        {
+          "t": "p",
+          "x": "In September, 12 publishing industry groups issued the ‘AI Use Principles of Publishers and Authors for Readers,’ which call for the degree of AI use to be classified into 3 levels and stated on the copyright page, but the Korean Publishers Society understands that no publisher has done so over the past 3 months."
+        },
+        {
+          "t": "img",
+          "src": "https://flexible.img.hani.co.kr/flexible/normal/1023/569/imgdb/original/2026/1208/20261208503759.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In a Korea Creative Content Agency survey, 61.2% of publishing businesses, 60.7% of workers and half of freelancers expected that “jobs will decrease partly or sharply because of artificial intelligence.” There is no mechanism for an editor to refuse when the company orders the use of AI."
+        }
+      ]
     }
   }
 }

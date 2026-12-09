@@ -6,56 +6,44 @@
     "label": "Design",
     "news": [
       {
-        "id": "nanobanana3-image-control",
+        "id": "mazda-astra-crashcan",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "KeyShot",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "video": "pipeline/media/nanobanana3-image-control.mp4",
-        "poster": "pipeline/media/nanobanana3-image-control.jpg",
-        "image": "pipeline/media/nanobanana3-image-control.jpg",
-        "headline": "Nano Banana 3\n透明背景と安定した編集",
-        "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
-        "mini_headline": "Nano Banana 3、制御を強化",
+        "tool": "Text-to-CAD",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "video": "pipeline/media/mazda-astra-crashcan.mp4",
+        "poster": "pipeline/media/mazda-astra-crashcan.jpg",
+        "image": "pipeline/media/mazda-astra-crashcan.jpg",
+        "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
+        "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
+        "mini_headline": "Mazda、車両設計でAstraを試す",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+              "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+              "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
             },
             {
               "t": "p",
-              "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
-            },
-            {
-              "t": "video",
-              "yt": "Np09kWcQXzU"
+              "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
             },
             {
               "t": "p",
-              "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
+              "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
             },
             {
               "t": "img",
-              "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-              "cap": "透明背景のステッカー"
+              "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+              "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
             },
             {
               "t": "p",
-              "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
-            },
-            {
-              "t": "img",
-              "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-              "cap": "被写体の一貫性"
-            },
-            {
-              "t": "p",
-              "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
+              "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
             }
           ]
         },
@@ -64,160 +52,83 @@
         "hasFull": true
       },
       {
-        "id": "canva-cora-agent-launch",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "AI Workflow",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "accent": "#ff5a4d",
-        "motif": "frame",
-        "image": "pipeline/media/canva-cora-agent-launch.png",
-        "headline": "CanvaのCora\nプラットフォーム全体で設計",
-        "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
-        "mini_headline": "CanvaがCoraエージェントを公開",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "smashing-ds-docs-agents",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Design Tokens",
-        "source": "Smashing Magazine",
-        "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/smashing-ds-docs-agents.jpg",
-        "headline": "デザインシステム文書を\nAIエージェント対応に",
-        "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
-        "mini_headline": "AIエージェント向けの文書",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "nurb-ios-printable-parts",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "3D Printing Industry",
-        "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/nurb-ios-printable-parts.jpg",
-        "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
-        "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
-        "mini_headline": "AI対話から印刷部品へ",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "uxcollective-designers-ai-evals",
+        "id": "figma-pm-ai-toolkit",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Figma",
-        "source": "UX Collective",
-        "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+        "source": "Figma Blog",
+        "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
         "accent": "#0070f3",
         "motif": "frame",
-        "image": "pipeline/media/uxcollective-designers-ai-evals.png",
-        "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
-        "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
-        "mini_headline": "AI評価とデザイナー",
+        "video": "pipeline/media/figma-pm-ai-toolkit.mp4",
+        "poster": "pipeline/media/figma-pm-ai-toolkit.jpg",
+        "image": "pipeline/media/figma-pm-ai-toolkit.jpg",
+        "headline": "Figma PMの日常\nAIツールキットを共有",
+        "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
+        "mini_headline": "Figma PMのAIツールキット",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "graebert-ares-dwg-mcp",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "Architosh",
+        "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+        "accent": "#3b6bff",
+        "motif": "cube",
+        "video": "pipeline/media/graebert-ares-dwg-mcp.mp4",
+        "poster": "pipeline/media/graebert-ares-dwg-mcp.jpg",
+        "image": "pipeline/media/graebert-ares-dwg-mcp.jpg",
+        "headline": "ARES Commander\nAIがMCPでDWGを編集",
+        "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
+        "mini_headline": "AIエージェントがARESでDWGを編集",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "niantic-vega-capture",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "VR Prototype",
+        "source": "Niantic Spatial",
+        "url": "https://www.nianticspatial.com/blog/vega",
+        "accent": "#eb367f",
+        "motif": "headset",
+        "video": "pipeline/media/niantic-vega-capture.mp4",
+        "poster": "pipeline/media/niantic-vega-capture.jpg",
+        "image": "pipeline/media/niantic-vega-capture.jpg",
+        "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
+        "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
+        "mini_headline": "NianticのVegaが実空間を地図化",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "blaze-autopose-blender",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "80 Level",
+        "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "video": "pipeline/media/blaze-autopose-blender.mp4",
+        "poster": "pipeline/media/blaze-autopose-blender.jpg",
+        "image": "pipeline/media/blaze-autopose-blender.jpg",
+        "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
+        "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
+        "mini_headline": "BlenderにAIポージング登場",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "figma-chatgpt-canvas",
-            "eyebrow": "AI NEWS",
-            "tool": "Social",
-            "source": "Figma (YouTube)",
-            "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-            "accent": "#ff2d55",
-            "motif": "frame",
-            "image": "pipeline/media/figma-chatgpt-canvas.jpg",
-            "source_lang": "en",
-            "headline": "ChatGPTにFigmaキャンバス",
-            "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "penpot-220-mcp-oauth",
-            "eyebrow": "AI NEWS",
-            "tool": "Design Tokens",
-            "source": "Penpot",
-            "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "image": "pipeline/media/penpot-220-mcp-oauth.jpg",
-            "source_lang": "en",
-            "headline": "Penpot 2.20 複数ファイルMCP",
-            "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "vercel-aisdk-71-steering",
-            "eyebrow": "AI NEWS",
-            "tool": "Figma",
-            "source": "Vercel",
-            "url": "https://vercel.com/blog/ai-sdk-7-1",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/vercel-aisdk-71-steering.jpg",
-            "source_lang": "en",
-            "headline": "AI SDK 7.1リリース",
-            "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "automattic-miles-wordpress",
-            "eyebrow": "AI NEWS",
-            "tool": "Figma",
-            "source": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-            "accent": "#3b6bff",
-            "motif": "frame",
-            "image": "pipeline/media/automattic-miles-wordpress.jpg",
-            "source_lang": "en",
-            "headline": "AutomatticがMilesを買収",
-            "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "mistral-crashtral-physics",
-            "eyebrow": "AI NEWS",
-            "tool": "Text-to-CAD",
-            "source": "The Decoder",
-            "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/mistral-crashtral-physics.jpg",
-            "source_lang": "en",
-            "headline": "MistralのCrashtral",
-            "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -556,6 +467,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "nanobanana3-image-control",
+            "eyebrow": "AI NEWS",
+            "tool": "KeyShot",
+            "source": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/nanobanana3-image-control.jpg",
+            "source_lang": "en",
+            "headline": "Nano Banana 3、制御を強化",
+            "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "canva-cora-agent-launch",
+            "eyebrow": "AI NEWS",
+            "tool": "AI Workflow",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+            "accent": "#ff5a4d",
+            "motif": "frame",
+            "image": "pipeline/media/canva-cora-agent-launch.png",
+            "source_lang": "en",
+            "headline": "CanvaがCoraエージェントを公開",
+            "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "smashing-ds-docs-agents",
+            "eyebrow": "AI NEWS",
+            "tool": "Design Tokens",
+            "source": "Smashing Magazine",
+            "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/smashing-ds-docs-agents.jpg",
+            "source_lang": "en",
+            "headline": "AIエージェント向けの文書",
+            "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "nurb-ios-printable-parts",
+            "eyebrow": "AI NEWS",
+            "tool": "Text-to-CAD",
+            "source": "3D Printing Industry",
+            "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/nurb-ios-printable-parts.jpg",
+            "source_lang": "en",
+            "headline": "AI対話から印刷部品へ",
+            "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "uxcollective-designers-ai-evals",
+            "eyebrow": "AI NEWS",
+            "tool": "Figma",
+            "source": "UX Collective",
+            "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/uxcollective-designers-ai-evals.png",
+            "source_lang": "en",
+            "headline": "AI評価とデザイナー",
+            "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -564,44 +560,57 @@
     "label": "Marketing",
     "news": [
       {
-        "id": "adora-creative-agent-beta",
-        "source_lang": "en",
+        "id": "cafe24-chatgpt-ads-console",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "PPC Land",
-        "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261209000368",
         "accent": "#ff8a3d",
         "motif": "frame",
-        "image": "pipeline/media/adora-creative-agent-beta.jpg",
-        "headline": "Adoraのエージェント、\n次の広告を作り承認待ち",
-        "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
-        "mini_headline": "Adoraのエージェントが次の広告を下書き",
+        "image": "pipeline/media/cafe24-chatgpt-ads-console.jpg",
+        "headline": "Cafe24の店舗で\nChatGPT広告を直接出稿",
+        "body": "商品情報が自動で連携され、Cafe24の管理画面からChatGPT広告をすぐ出稿できる。",
+        "mini_headline": "Cafe24のChatGPT広告",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
               "t": "img",
-              "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+              "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+              "cap": "〈資料 Cafe24〉"
             },
             {
               "t": "p",
-              "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
+              "x": "Cafe24を利用するオンラインショップ事業者が、別の広告管理ページにアクセスせずにChatGPT広告を直接出稿できるようになった。Cafe24は、自社プラットフォーム上のショップでChatGPT広告キャンペーンを作成・運用できる「ChatGPT広告」サービスを開始したと9日に明らかにした。"
             },
             {
               "t": "p",
-              "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
+              "x": "今回のサービスは、既存のショップ運営環境に生成型人工知能（AI）の広告機能を統合した点が特徴だ。商品情報の連携から広告キャンペーンの作成・出稿、成果管理まで、Cafe24のショップ管理画面で処理できる。"
             },
             {
               "t": "p",
-              "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
+              "x": "ChatGPT広告は、ユーザーがAIと対話しながら情報を探す過程で、関連する商品やサービスを表示する広告だ。従来の検索語やフィード表示を中心とした広告とは異なり、ユーザーの対話の文脈に合わせて商品を提案する。"
             },
             {
               "t": "p",
-              "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
+              "x": "利用方法も簡素化した。Cafe24のショップ管理画面でChatGPT広告アカウントを連携すると、商品名・価格・画像などショップに登録された情報が自動で連携される。商品情報が変わると、広告に使われるデータも定期的に更新される。"
             },
             {
               "t": "p",
-              "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
+              "x": "事業者は連携した商品をもとに、広告名や日別予算、終了日、広告目標などを設定できる。広告はOpenAIの審査を経て承認されるとChatGPTに表示される。審査中・配信中・一時停止・終了といったキャンペーンの状態もショップ管理画面で確認できる。"
+            },
+            {
+              "t": "p",
+              "x": "広告成果の分析機能も提供する。表示回数・クリック数・広告費・購入件数・売上高・広告費用対効果（ROAS）など主要指標を確認できる。事業者はこれを活用して広告効率を分析し、運営戦略を調整できる。"
+            },
+            {
+              "t": "p",
+              "x": "Cafe24のイ・ジェソク代表は「AIを通じて商品を探し比較する消費者が増えていることは、Cafe24とオンライン事業者の双方にとって新たな成長機会だ」と述べ、「変化する市場環境の中でもCafe24のコマースインフラが顧客の事業競争力につながるよう、プラットフォームの力を引き続き強化していく」と語った。"
+            },
+            {
+              "t": "p",
+              "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
             }
           ]
         },
@@ -610,143 +619,74 @@
         "hasFull": true
       },
       {
-        "id": "coupang-ai-thumbnail-video",
-        "source_lang": "ko",
+        "id": "openai-chatgpt-hero-image-ads",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261208000322",
+        "source": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
         "accent": "#0070f3",
         "motif": "frame",
-        "image": "pipeline/media/coupang-ai-thumbnail-video.png",
-        "headline": "Coupang、サムネイルを\nAI動画に変える",
-        "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
-        "mini_headline": "Coupang、サムネイルをAI動画に",
+        "image": "pipeline/media/openai-chatgpt-hero-image-ads.jpg",
+        "headline": "ChatGPTのヒーロー広告\nまだ段階的に展開中",
+        "body": "OpenAIのAds Manager文書では、ChatGPTの16:9大型広告は展開中だ。",
+        "mini_headline": "ChatGPTヒーロー広告",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "invoca-ai-agent-lead-ab-test",
+        "id": "botify-agent-journeys-replay",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
         "source": "PPC Land",
-        "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+        "url": "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/",
         "accent": "#7928ca",
         "motif": "frame",
-        "image": "pipeline/media/invoca-ai-agent-lead-ab-test.jpg",
-        "headline": "Invoca、リード対応で\nAIと営業担当が対決",
-        "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
-        "mini_headline": "Invoca、リード対応でAIエージェントを検証",
+        "image": "pipeline/media/botify-agent-journeys-replay.jpg",
+        "headline": "AIエージェントの購買\nBotifyが経路を再生",
+        "body": "BotifyのAgent JourneysはAIエージェントが詰まる箇所を再生で示す。",
+        "mini_headline": "BotifyがAI買い物を再生",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "ga-ask-advisor-2026-review",
+        "id": "bigged-meta-creative-predict",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Marketing",
-        "source": "Google Blog",
-        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "source": "AdExchanger",
+        "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
         "accent": "#2ec5c5",
         "motif": "frame",
-        "image": "pipeline/media/ga-ask-advisor-2026-review.png",
-        "headline": "Ask Advisorで\n2026年を振り返る",
-        "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
-        "mini_headline": "Ask Advisorで2026年を振り返る",
+        "headline": "Bigged、動画広告の\nMeta成果を事前予測",
+        "body": "Biggedはブランド文脈と過去実績から、Meta動画広告の成果を配信前に予測する。",
+        "mini_headline": "BiggedがMeta広告を予測",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "google-search-research-ads-pilot",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Marketing",
+        "source": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+        "accent": "#eb367f",
+        "motif": "frame",
+        "image": "pipeline/media/google-search-research-ads-pilot.jpg",
+        "headline": "GoogleがSearchで\n初期調査向け広告を試験",
+        "body": "GoogleのNick Foxが、AI検索の初期調査向け新広告の試験運用を認めた。",
+        "mini_headline": "Googleが調査向け広告を試験",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "iab-ai-signal-loss-report",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Marketing Dive",
-            "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
-            "accent": "#ff8a3d",
-            "motif": "frame",
-            "image": "pipeline/media/iab-ai-signal-loss-report.jpg",
-            "source_lang": "en",
-            "headline": "AIで曖昧になる顧客の道筋",
-            "body": "IAB調査では広告主の39%がAI-powered探索で検索クエリデータを失っている。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "snapchat-ads-manager-ai-assistant",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "Social Media Today",
-            "url": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/snapchat-ads-manager-ai-assistant.jpg",
-            "source_lang": "en",
-            "headline": "Snapchat、AI広告アシスタントを全面開放",
-            "body": "SnapchatはAds ManagerのAIアシスタントを全広告主に開放した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "niq-similarweb-ai-picks-sales",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/niq-similarweb-ai-picks-sales.jpg",
-            "source_lang": "en",
-            "headline": "NIQ、AIの推薦と売上を結ぶ",
-            "body": "NIQとSimilarwebは、AIの推薦とオンライン売上の関係をUSブランドに示す。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "kargo-os-ai-ad-layer",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "PPC Land",
-            "url": "https://ppc.land/kargo-os-puts-three-ai-tools-under-the-hood-of-kargos-ad-business/",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/kargo-os-ai-ad-layer.jpg",
-            "source_lang": "en",
-            "headline": "Kargo OS、広告購入にAIを追加",
-            "body": "Kargo OSは自動購入と制作ツールを加え、MCP連携を2027年にかけて計画する。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "electroland-novadeal-ai-mall",
-            "eyebrow": "AI NEWS",
-            "tool": "Marketing",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261203000338",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/electroland-novadeal-ai-mall.jpg",
-            "source_lang": "ko",
-            "headline": "電子ランドのAI家電モールNovaDeal",
-            "body": "電子ランドの運営会社が、AI推薦を掲げる家電専門モールNovaDealを開設した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -1086,191 +1026,124 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "adora-creative-agent-beta",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+            "accent": "#ff8a3d",
+            "motif": "frame",
+            "image": "pipeline/media/adora-creative-agent-beta.jpg",
+            "source_lang": "en",
+            "headline": "Adoraのエージェントが次の広告を下書き",
+            "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "coupang-ai-thumbnail-video",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261208000322",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/coupang-ai-thumbnail-video.png",
+            "source_lang": "ko",
+            "headline": "Coupang、サムネイルをAI動画に",
+            "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "invoca-ai-agent-lead-ab-test",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "PPC Land",
+            "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/invoca-ai-agent-lead-ab-test.jpg",
+            "source_lang": "en",
+            "headline": "Invoca、リード対応でAIエージェントを検証",
+            "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "ga-ask-advisor-2026-review",
+            "eyebrow": "AI NEWS",
+            "tool": "Marketing",
+            "source": "Google Blog",
+            "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/ga-ask-advisor-2026-review.png",
+            "source_lang": "en",
+            "headline": "Ask Advisorで2026年を振り返る",
+            "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
-    "lockedCount": 3
+    "lockedCount": 4
   },
   "develop": {
     "label": "Develop",
     "news": [
       {
-        "id": "develop-copilot-fusion",
+        "id": "vscode-1150-agents-window",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Develop",
-        "source": "GitHub Blog",
-        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "source": "VS Code Release Notes",
+        "url": "https://code.visualstudio.com/updates/v1_150",
         "accent": "#84cc16",
         "motif": "frame",
-        "image": "pipeline/media/develop-copilot-fusion.jpg",
-        "headline": "Copilot Fusion\n費用三分の一で首位に立つ",
-        "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。",
-        "mini_headline": "Copilot Fusion、エージェント首位",
-        "full": {
-          "mode": "summary",
-          "blocks": [
-            {
-              "t": "img",
-              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-              "cap": "モデル選択メニューにCopilot Fusionと3段階の推論強度が並ぶCopilot CLIの画面。"
-            },
-            {
-              "t": "p",
-              "x": "一時間かかるコーディング作業では、モデル呼び出しが数百回に及ぶことがある。大半は定型的で、作業の成否を分けるのはごく一部だ。Project HydraFusionの研究プレビューから生まれたGitHub Copilot Fusionが、すべてのCopilotプランで一般提供となった。利用者が強度（Standard、High、Max）を選ぶと、Copilot Fusionはターンごとに使うモデル、モデル同士の連携方法、各モデルがどこまで考えるかを決める。"
-            },
-            {
-              "t": "p",
-              "x": "単一のモデルではなく、プランを選ぶ。Single（一つのモデルがターンを処理）、Cascade（効率的なモデルが下書きし、判定役が採点し、より強いモデルが修正）、Critique（別系統のモデルから最大三つの批評役が下書きを検証）のいずれかだ。"
-            },
-            {
-              "t": "img",
-              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
-              "cap": "図1. Copilot Fusionの仕組み：ルーティングがターンに必要なものを採点し、強度ごとの決定表が役割別にワークフロー、モデル、推論強度を選ぶ。"
-            },
-            {
-              "t": "p",
-              "x": "モデルを切り替えるとセッション履歴が改めて課金されるため、一つのルートモデルが会話を受け持ち、Fusionは得になる場合にだけ切り替える。95%のキャッシュヒット率は、上位五つのエージェントの最高値に並ぶ。"
-            },
-            {
-              "t": "p",
-              "x": "Artificial Analysis Coding Agent Index v2.1で、Copilot Fusion Maxはスコア60、タスク当たり$4.13 で17のエージェント中首位に立った。Claude Opus 5.5 (max)を使うClaude Codeと比べ、タスク当たりのコストは67%低く、トークン使用量は約半分、所要時間は半分未満だ。"
-            },
-            {
-              "t": "img",
-              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
-              "cap": "図2. Coding Agent Index vs. タスク当たりコスト。出典：Artificial Analysis、2026年12月4日。"
-            },
-            {
-              "t": "p",
-              "x": "Terminal-Bench 4.1では71.2%で首位となり、Opus 5.5またはFable 5.2を使うClaude Codeを5.4ポイント上回った。2026年12月31日まで、有料Copilotプランではモデル費用が30%割引となる。"
-            }
-          ]
-        },
-        "lang": "ja",
-        "free": true,
-        "hasFull": true
-      },
-      {
-        "id": "develop-gemini-coding-api-price",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Develop",
-        "source": "The Register",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-        "accent": "#0070f3",
-        "motif": "frame",
-        "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
-        "headline": "Google Gemini\nコーディングAPI料金が倍に",
-        "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。",
-        "mini_headline": "Gemini コーディングAPIs料金が倍に",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "develop-sqlite-ai-assisted",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Develop",
-        "source": "The Register",
-        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-        "accent": "#f5a623",
-        "motif": "frame",
-        "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
-        "headline": "SQLite 3.55.0\n人間だけのコードに幕",
-        "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。",
-        "mini_headline": "SQLite、AI-assistedへ",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "develop-claude-code-prompt-cut",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Develop",
-        "source": "The New Stack",
-        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
-        "accent": "#7928ca",
-        "motif": "frame",
-        "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
-        "headline": "Claude Code\nプロンプト80%減も成績維持",
-        "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。",
-        "mini_headline": "Claude Code、プロンプト80%削減",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "develop-workload-authorization-grant",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Develop",
-        "source": "Claude (Anthropic)",
-        "url": "https://claude.com/resources/articles/workload-authorization-grant",
-        "accent": "#2ec5c5",
-        "motif": "frame",
-        "image": "pipeline/media/develop-workload-authorization-grant.png",
-        "headline": "WAG、エージェントに\n範囲限定のアクセス権",
-        "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。",
-        "mini_headline": "WAG：範囲限定のエージェントID",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      }
-    ],
-    "days": [],
-    "lockedCount": 4
-  },
-  "music": {
-    "label": "Music",
-    "news": [
-      {
-        "id": "magenta-realtime3-accompany",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "Google Magenta",
-        "url": "https://magenta.withgoogle.com/magenta-realtime-3",
-        "accent": "#ff2d55",
-        "motif": "sphere",
-        "video": "pipeline/media/magenta-realtime3-accompany.mp4",
-        "poster": "pipeline/media/magenta-realtime3-accompany.jpg",
-        "image": "pipeline/media/magenta-realtime3-accompany.jpg",
-        "headline": "RealTime 3が\nライブで共に演奏する",
-        "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
-        "mini_headline": "Magenta RT3、ライブで共演",
+        "video": "pipeline/media/vscode-1150-agents-window.mp4",
+        "poster": "pipeline/media/vscode-1150-agents-window.jpg",
+        "image": "pipeline/media/vscode-1150-agents-window.jpg",
+        "headline": "VS Code 1.150\nエージェント文脈と遠隔操作",
+        "body": "VS Code 1.150はエージェントに実行時文脈を与え、スマホやブラウザで操作できる。",
+        "mini_headline": "VS Code 1.150 エージェント強化",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "video",
-              "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
             },
             {
               "t": "p",
-              "x": "本日、ライブ伴奏のためのオープンウェイトのローカル音楽モデル、Magenta RealTime 3(MRT3)を発表する。MRT3は入力される音声ストリームを絶えず処理しながら共に演奏し、和声やリズムの変化に動的に適応すると同時に、スタイルや役割の指定にも従う。"
+              "x": "Visual Studio Code 1.150(リリース日:2026年12月9日)。今週から、複数のフォルダーやリポジトリにまたがる作業で別々のセッションを開く必要はなくなった。スマホやブラウザから作業を続けられ、エージェントにはバグ診断を手伝うのに必要な実行時のコンテキストを渡せる。"
             },
             {
               "t": "p",
-              "x": "従来のモデルはスタイルとMIDIによる制御が中心だった。MRT3では、あらゆるライブ音声ストリームがそのまま制御手段になる。楽器をつなぐ、メロディを口ずさむ、DAWの出力を流し込む。するとMRT3が実時間で応答する。"
+              "x": "Multi-root workspaces(Experimental):ひとつのAgents windowセッションで、複数のローカルフォルダーとGitリポジトリをまたいで作業できる。Remote sessions(Experimental):リモートのエージェントホスト全体で、独自のモデルルーターとモデルのAPIキーを使える。Sandbox profilesを使えば、リモートのエージェントホスト間でサンドボックス設定を再利用しつつ、必要な箇所には別のルールを適用できる。"
+            },
+            {
+              "t": "p",
+              "x": "Continue on web or mobile(Experimental):ブラウザで進捗を確認したりエージェントの質問に答えたりできるほか、QRコードを読み取ってGitHub Mobileでセッションを引き継げる。まだ有効だったローカルのCopilotハーネスのセッションは、VS Codeの再起動後に自動で再開されるようになった。"
             },
             {
               "t": "img",
-              "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-              "cap": "Google ZeitgeistでMRT3と共演するGrammy受賞のバイオリニスト兼作曲家Charles Yang"
+              "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+              "cap": "GitHub Mobileでセッションを開くQRコードを表示したContinue on Mobileダイアログ。"
             },
             {
               "t": "p",
-              "x": "MRT3の開発では、Grammy受賞のバイオリニスト兼作曲家Charles Yangと協働した。初期のプロトタイプが単純な模倣に偏りすぎたため、より音楽的な対話や掛け合いが生まれるようモデルを方向づけた。"
-            },
-            {
-              "t": "p",
-              "x": "MRT3は全二重のオーディオ・ツー・オーディオモデル(2.3B パラメータ、40 ms のフレーム)で、入力との同期を保つため320 ms 先を予測する。メカニスティック解釈可能性の研究では、自身と相手それぞれのタイミングを明示的に追跡していることがわかった。"
-            },
-            {
-              "t": "p",
-              "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
+              "x": "Debug session context:実行中のデバッグセッションや一時停止中のデバッガー項目をチャットに添付すれば、実行時の情報をコピーしなくてもエージェントがバグ診断を手伝える。添付されるのはセッションの状態、コールスタック、ブレークポイント、ウォッチ式、読み込まれた変数、直近のDebug Console出力のある時点のスナップショットで、エージェントにデバッガーをリアルタイムで操作させるものではない。VS Codeは新たにSHA-256のGitリポジトリにも対応した。"
             }
           ]
         },
@@ -1279,69 +1152,69 @@
         "hasFull": true
       },
       {
-        "id": "elevenlabs-audio-effects-creative",
+        "id": "jetbrains-kite-slack-agent",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "ElevenLabs",
-        "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+        "tool": "Develop",
+        "source": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
         "accent": "#0070f3",
-        "motif": "sphere",
-        "image": "pipeline/media/elevenlabs-audio-effects-creative.jpg",
-        "headline": "ElevenLabs、\n音声効果を一括で付与",
-        "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
-        "mini_headline": "ElevenLabs、効果を一括付与",
+        "motif": "frame",
+        "image": "pipeline/media/jetbrains-kite-slack-agent.png",
+        "headline": "JetBrains Kite\nSlackに開発エージェント",
+        "body": "Slackでタグ付けされたKiteが、コード確認からプルリクエスト、レビュー対応まで担う。",
+        "mini_headline": "JetBrains Kite、Slackに参加",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "migu-mgc-music-launch",
+        "id": "paypal-mcp-gateway-scale",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "Digital Music News",
-        "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
-        "accent": "#f5a623",
-        "motif": "sphere",
-        "image": "pipeline/media/migu-mgc-music-launch.jpg",
-        "headline": "Migu、MGCを発表\n声を複製するAIアプリ",
-        "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
-        "mini_headline": "Migu、MGC Musicを発表",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "google-recorder-gemini-music",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "Android Authority",
-        "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+        "tool": "Develop",
+        "source": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
         "accent": "#7928ca",
-        "motif": "sphere",
-        "image": "pipeline/media/google-recorder-gemini-music.jpg",
-        "headline": "Recorderの音楽生成、\nGeminiへ移管",
-        "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
-        "mini_headline": "Recorderの音楽、Geminiへ",
+        "motif": "frame",
+        "image": "pipeline/media/paypal-mcp-gateway-scale.png",
+        "headline": "PayPal、ツール呼び出し\n3.6M 件をMCPで一本化",
+        "body": "PayPalのMCPゲートウェイは約200サーバーと3,318ツールを権限を保ち束ねる。",
+        "mini_headline": "PayPalのMCPゲートウェイ、大規模運用",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "timbretrace-singer-misuse",
+        "id": "github-malicious-repos-agent-configs",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
-        "tool": "Music",
-        "source": "arXiv (cs.SD)",
-        "url": "https://arxiv.org/abs/2612.10455",
+        "tool": "Develop",
+        "source": "InfoWorld",
+        "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
         "accent": "#2ec5c5",
-        "motif": "sphere",
-        "image": "pipeline/media/timbretrace-singer-misuse.png",
-        "headline": "TimbreTrace、\nAIが真似る歌手を追跡",
-        "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
-        "mini_headline": "AI歌手の模倣元を追跡",
+        "motif": "frame",
+        "image": "pipeline/media/github-malicious-repos-agent-configs.jpg",
+        "headline": "偽GitHubリポジトリが\nエージェント設定を狙う",
+        "body": "偽GitHubリポジトリ3,500超を介し、Claude Code等の設定が盗まれる。",
+        "mini_headline": "偽リポジトリがエージェント設定を狙う",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "alpine-linux-ai-code-policy",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/alpine-linux-ai-code-policy.jpg",
+        "headline": "Alpine Linux、\nAI-assistedを容認",
+        "body": "Alpine LinuxはAI-assistedコードを認め、コミットへの記名は禁じる。",
+        "mini_headline": "Alpine、AI-assistedコードを容認",
         "lang": "ja",
         "hasFull": true,
         "locked": true
@@ -1349,90 +1222,213 @@
     ],
     "days": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "cards": [
           {
-            "id": "cdbaby-ai-release-checks",
+            "id": "develop-copilot-fusion",
             "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Music Week",
-            "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
-            "accent": "#ff2d55",
-            "motif": "sphere",
-            "image": "pipeline/media/cdbaby-ai-release-checks.jpg",
+            "tool": "Develop",
+            "source": "GitHub Blog",
+            "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+            "accent": "#84cc16",
+            "motif": "frame",
+            "image": "pipeline/media/develop-copilot-fusion.jpg",
             "source_lang": "en",
-            "headline": "CD BabyのAIリリースチェック",
-            "body": "再始動したCD Babyの新基盤は、人が確認する前にAIでリリースの問題を洗い出す。",
+            "headline": "Copilot Fusion、エージェント首位",
+            "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。",
             "lang": "ja",
             "hasFull": true,
             "locked": true
           },
           {
-            "id": "prs-koda-suno-suit",
+            "id": "develop-gemini-coding-api-price",
             "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Complete Music Update",
-            "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+            "tool": "Develop",
+            "source": "The Register",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
             "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/prs-koda-suno-suit.png",
+            "motif": "frame",
+            "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
             "source_lang": "en",
-            "headline": "PRSがSuno訴訟に参加",
-            "body": "UK PRS for MusicがKodaのSuno訴訟に加わり証拠を補強した。",
+            "headline": "Gemini コーディングAPIs料金が倍に",
+            "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。",
             "lang": "ja",
             "hasFull": true,
             "locked": true
           },
           {
-            "id": "giglab-venue-booking",
+            "id": "develop-sqlite-ai-assisted",
             "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Hypebot",
-            "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
+            "tool": "Develop",
+            "source": "The Register",
+            "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
             "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/giglab-venue-booking.jpg",
+            "motif": "frame",
+            "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
             "source_lang": "en",
-            "headline": "公演予約リスクを減らすAI",
-            "body": "UKのGig Labが、小規模会場の公演予約に伴う財務リスクを減らすAIツールを開発中だ。",
+            "headline": "SQLite、AI-assistedへ",
+            "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。",
             "lang": "ja",
             "hasFull": true,
             "locked": true
           },
           {
-            "id": "djay-tracksense-pro6",
+            "id": "develop-claude-code-prompt-cut",
             "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "The Verge",
-            "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+            "tool": "Develop",
+            "source": "The New Stack",
+            "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
             "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/djay-tracksense-pro6.jpg",
+            "motif": "frame",
+            "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
             "source_lang": "en",
-            "headline": "djay Pro 6 TrackSense",
-            "body": "TrackSenseはオンデバイスAIで曲を区間に分け、DJsがライブで再構成できる。",
+            "headline": "Claude Code、プロンプト80%削減",
+            "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。",
             "lang": "ja",
             "hasFull": true,
             "locked": true
           },
           {
-            "id": "taylor-swift-ai-guardrails",
+            "id": "develop-workload-authorization-grant",
             "eyebrow": "AI NEWS",
-            "tool": "Music",
-            "source": "Billboard",
-            "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+            "tool": "Develop",
+            "source": "Claude (Anthropic)",
+            "url": "https://claude.com/resources/articles/workload-authorization-grant",
             "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/taylor-swift-ai-guardrails.jpg",
+            "motif": "frame",
+            "image": "pipeline/media/develop-workload-authorization-grant.png",
             "source_lang": "en",
-            "headline": "SwiftがAIの歯止め求める",
-            "body": "Taylor SwiftがJulia Robertsとの対談でAIへの歯止めを求めた。",
+            "headline": "WAG：範囲限定のエージェントID",
+            "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。",
             "lang": "ja",
             "hasFull": true,
             "locked": true
           }
         ]
+      }
+    ],
+    "lockedCount": 4
+  },
+  "music": {
+    "label": "Music",
+    "news": [
+      {
+        "id": "music-anthropic-amended-complaint",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "Music Business Worldwide",
+        "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
+        "accent": "#ff2d55",
+        "motif": "sphere",
+        "image": "pipeline/media/music-anthropic-amended-complaint.jpg",
+        "headline": "出版社、Claude出力指摘\nAnthropic修正訴状",
+        "body": "修正訴状はClaudeの歌詞出力を挙げ、CEOのDario Amodeiを再び標的にした。",
+        "mini_headline": "出版社がClaude出力を引用",
+        "full": {
+          "mode": "summary",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+            },
+            {
+              "t": "p",
+              "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
+            },
+            {
+              "t": "p",
+              "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
+            },
+            {
+              "t": "p",
+              "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
+            },
+            {
+              "t": "p",
+              "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
+            },
+            {
+              "t": "p",
+              "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
+            }
+          ]
+        },
+        "lang": "ja",
+        "free": true,
+        "hasFull": true
       },
+      {
+        "id": "music-neutune-rbw-mixaudio",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "Music Business Worldwide",
+        "url": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
+        "accent": "#0070f3",
+        "motif": "sphere",
+        "headline": "NeutuneがRBWと契約\n許諾型AIリミックスへ",
+        "body": "RBWとDSP Mediaの楽曲がMixAudioに加わり、生成時と再生時に権利者へ支払う。",
+        "mini_headline": "NeutuneがRBWカタログを許諾取得",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "music-tidal-ban-lawsuit",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "AllHipHop",
+        "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "video": "pipeline/media/music-tidal-ban-lawsuit.mp4",
+        "poster": "pipeline/media/music-tidal-ban-lawsuit.jpg",
+        "image": "pipeline/media/music-tidal-ban-lawsuit.jpg",
+        "headline": "fully-AI音楽の禁止に\n作詞家がTidalを提訴",
+        "body": "歌詞は自作しボーカルにSunoを使う作詞家が、Tidalを提訴した。",
+        "mini_headline": "作詞家がAI禁止でTidalを提訴",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "music-ifpi-sweden-labels",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "Digital Music News",
+        "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
+        "accent": "#7928ca",
+        "motif": "sphere",
+        "image": "pipeline/media/music-ifpi-sweden-labels.jpg",
+        "headline": "スウェーデン人の五人に四人\nAI音楽の明示を要望",
+        "body": "IFPI Sweden調査、AI音楽表示要望は80%(2023年65%)、AI作曲18%だ。",
+        "mini_headline": "スウェーデン人、AI音楽の表示望む",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "music-komca-ai-training-pay",
+        "source_lang": "ko",
+        "eyebrow": "AI NEWS",
+        "tool": "Music",
+        "source": "스포츠경향",
+        "url": "https://sports.khan.co.kr/article/202612092153003",
+        "accent": "#2ec5c5",
+        "motif": "sphere",
+        "image": "pipeline/media/music-komca-ai-training-pay.jpg",
+        "headline": "韓国音著協会長、\nAI生成曲の学習補償提案",
+        "body": "韓国音著協会長が、100% AI生成曲の学習に使われた原作者への補償を提案した。",
+        "mini_headline": "音著協、AI学習補償を提案",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      }
+    ],
+    "days": [
       {
         "date": "2026-12-05",
         "cards": [
@@ -1770,6 +1766,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "magenta-realtime3-accompany",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Google Magenta",
+            "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+            "accent": "#ff2d55",
+            "motif": "sphere",
+            "image": "pipeline/media/magenta-realtime3-accompany.jpg",
+            "source_lang": "en",
+            "headline": "Magenta RT3、ライブで共演",
+            "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "elevenlabs-audio-effects-creative",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "ElevenLabs",
+            "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/elevenlabs-audio-effects-creative.jpg",
+            "source_lang": "en",
+            "headline": "ElevenLabs、効果を一括付与",
+            "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "migu-mgc-music-launch",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Digital Music News",
+            "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/migu-mgc-music-launch.jpg",
+            "source_lang": "en",
+            "headline": "Migu、MGC Musicを発表",
+            "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "google-recorder-gemini-music",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "Android Authority",
+            "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/google-recorder-gemini-music.jpg",
+            "source_lang": "en",
+            "headline": "Recorderの音楽、Geminiへ",
+            "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "timbretrace-singer-misuse",
+            "eyebrow": "AI NEWS",
+            "tool": "Music",
+            "source": "arXiv (cs.SD)",
+            "url": "https://arxiv.org/abs/2612.10455",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/timbretrace-singer-misuse.png",
+            "source_lang": "en",
+            "headline": "AI歌手の模倣元を追跡",
+            "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -1778,42 +1859,49 @@
     "label": "Movies",
     "news": [
       {
-        "id": "ml-motion-inbetweener",
+        "id": "stanislavsky-bekmambetov-platform",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "CG Channel",
-        "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+        "source": "Deadline",
+        "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
         "accent": "#0070f3",
         "motif": "frame",
-        "video": "pipeline/media/ml-motion-inbetweener.mp4",
-        "poster": "pipeline/media/ml-motion-inbetweener.jpg",
-        "image": "pipeline/media/ml-motion-inbetweener.jpg",
-        "headline": "Maya・Blender用\n無料AIの中割りツール",
-        "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
-        "mini_headline": "Maya向け無料AI中割りツール",
+        "image": "pipeline/media/stanislavsky-bekmambetov-platform.png",
+        "headline": "Bekmambetovが\nAI映画制作基盤を公開",
+        "body": "脚本を部門別の指示書に分解し、Premiere Proなどの編集ソフトへ書き出せる。",
+        "mini_headline": "Bekmambetov、Stanislavskyを公開",
         "full": {
-          "mode": "summary",
+          "mode": "full",
           "blocks": [
             {
-              "t": "video",
-              "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+              "t": "img",
+              "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+              "cap": "Stanislavsky"
             },
             {
               "t": "p",
-              "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
+              "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
             },
             {
               "t": "p",
-              "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
+              "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
             },
             {
               "t": "p",
-              "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
+              "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
             },
             {
               "t": "p",
-              "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
+              "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+            },
+            {
+              "t": "p",
+              "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
+            },
+            {
+              "t": "p",
+              "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
             }
           ]
         },
@@ -1822,162 +1910,77 @@
         "hasFull": true
       },
       {
-        "id": "syntheyes-2027-headtrack",
+        "id": "youtube-likeness-detection-all",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
-        "source": "CG Channel",
-        "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
         "accent": "#f5a623",
         "motif": "frame",
-        "video": "pipeline/media/syntheyes-2027-headtrack.mp4",
-        "poster": "pipeline/media/syntheyes-2027-headtrack.jpg",
-        "image": "pipeline/media/syntheyes-2027-headtrack.jpg",
-        "headline": "SynthEyes 2027\nMLで頭部追跡、MCP対応",
-        "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
-        "mini_headline": "SynthEyes 2027がML追跡を追加",
+        "image": "pipeline/media/youtube-likeness-detection-all.jpg",
+        "headline": "YouTubeの肖像検出\n全アカウントに開放",
+        "body": "YouTubeアカウントがあればアプリでAIの顔ディープフェイクを探し削除を求められる。",
+        "mini_headline": "YouTubeのディープフェイク検出を全員に",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "vidu-s3-realtime-video",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "The Defiant",
-        "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
-        "accent": "#7928ca",
-        "motif": "frame",
-        "image": "pipeline/media/vidu-s3-realtime-video.jpg",
-        "headline": "Vidu S3はローカル実行\nライセンスはUS除外",
-        "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
-        "mini_headline": "Vidu S3はオフラインで動く",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "holywater-tech-pictures",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Movies",
-        "source": "Deadline",
-        "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
-        "accent": "#2ec5c5",
-        "motif": "frame",
-        "image": "pipeline/media/holywater-tech-pictures.jpg",
-        "headline": "Holywaterが新設\nAIシリーズ・映画スタジオ",
-        "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
-        "mini_headline": "HolywaterがAIスタジオ設立",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "trueshort-goodwatch-kids",
+        "id": "arcos-labs-style-royalty",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Movies",
         "source": "Variety",
-        "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+        "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/arcos-labs-style-royalty.jpg",
+        "headline": "Arcos Labs、\nAI画風の対価支払いを主張",
+        "body": "Pixar、A24、Ghibliに四桁の小切手を送ったとするが、A24側は否定している。",
+        "mini_headline": "Arcos LabsのAI画風ロイヤルティ",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "microdrama-ai-shift-reelshort",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Movies",
+        "source": "TheWrap",
+        "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "video": "pipeline/media/microdrama-ai-shift-reelshort.mp4",
+        "poster": "pipeline/media/microdrama-ai-shift-reelshort.jpg",
+        "image": "pipeline/media/microdrama-ai-shift-reelshort.jpg",
+        "headline": "マイクロドラマ各社が\nAI-generatedへ",
+        "body": "ReelShortなどが実写の縦型撮影を減らし、AI生成シリーズへ移行している。",
+        "mini_headline": "マイクロドラマ、AIシリーズへ",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "legend-lore-audience-ai",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Movies",
+        "source": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
         "accent": "#eb367f",
         "motif": "frame",
-        "image": "pipeline/media/trueshort-goodwatch-kids.jpg",
-        "headline": "TrueShortのAI\n子ども向けGoodwatch",
-        "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
-        "mini_headline": "TrueShortのAIキッズ配信",
+        "image": "pipeline/media/legend-lore-audience-ai.jpg",
+        "headline": "Legend、観客の\nキャラクターへの反応を予測",
+        "body": "来年始動のLegendは、カメオの台詞を増やすべきかなど観客の反応を予測する。",
+        "mini_headline": "Legend、観客の反応を予測",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "higgsline-2d-inbetween",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Animation World Network",
-            "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
-            "accent": "#0070f3",
-            "motif": "frame",
-            "image": "pipeline/media/higgsline-2d-inbetween.jpg",
-            "source_lang": "en",
-            "headline": "HiggslineでAI中割りを修正",
-            "body": "HiggslineはAI中割りを全て描き直せ、12月11日にWebとデスクトップで出る。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "adobe-cornell-microedits",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Digital Trends",
-            "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
-            "accent": "#f5a623",
-            "motif": "frame",
-            "image": "pipeline/media/adobe-cornell-microedits.jpg",
-            "source_lang": "en",
-            "headline": "Micro-Editsでカットのテンポ調整",
-            "body": "Micro-Editsはフレーム単位の微調整をモデル化し、編集のテンポ検証を速める。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "gist-spell-3dvfx",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Tech Xplore",
-            "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
-            "accent": "#7928ca",
-            "motif": "frame",
-            "image": "pipeline/media/gist-spell-3dvfx.jpg",
-            "source_lang": "en",
-            "headline": "SpeLLが編集可能な3D VFXを生成",
-            "body": "SpeLLは編集可能な3D VFXを作り、VFXデザイナー20人がより高く評価した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "imagevault-likeness-audit",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "Broadcast",
-            "url": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
-            "accent": "#2ec5c5",
-            "motif": "frame",
-            "image": "pipeline/media/imagevault-likeness-audit.jpg",
-            "source_lang": "en",
-            "headline": "ImageVaultがデジタルダブルを監査",
-            "body": "ImageVaultは俳優スキャンを合意済み権限にひも付け、アクセス者と期間を管理する。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "ichi-killer-ai-anime",
-            "eyebrow": "AI NEWS",
-            "tool": "Movies",
-            "source": "The Hollywood Reporter",
-            "url": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
-            "accent": "#eb367f",
-            "motif": "frame",
-            "image": "pipeline/media/ichi-killer-ai-anime.jpg",
-            "source_lang": "en",
-            "headline": "『殺し屋1』がAIアニメに",
-            "body": "両社は『殺し屋1』の新たなアニメ化で、制作の全段階にAIツールを使う計画だ。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -2317,6 +2320,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "ml-motion-inbetweener",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "CG Channel",
+            "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+            "accent": "#0070f3",
+            "motif": "frame",
+            "image": "pipeline/media/ml-motion-inbetweener.jpg",
+            "source_lang": "en",
+            "headline": "Maya向け無料AI中割りツール",
+            "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "syntheyes-2027-headtrack",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "CG Channel",
+            "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+            "accent": "#f5a623",
+            "motif": "frame",
+            "image": "pipeline/media/syntheyes-2027-headtrack.jpg",
+            "source_lang": "en",
+            "headline": "SynthEyes 2027がML追跡を追加",
+            "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "vidu-s3-realtime-video",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "The Defiant",
+            "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
+            "accent": "#7928ca",
+            "motif": "frame",
+            "image": "pipeline/media/vidu-s3-realtime-video.jpg",
+            "source_lang": "en",
+            "headline": "Vidu S3はオフラインで動く",
+            "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "holywater-tech-pictures",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Deadline",
+            "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+            "accent": "#2ec5c5",
+            "motif": "frame",
+            "image": "pipeline/media/holywater-tech-pictures.jpg",
+            "source_lang": "en",
+            "headline": "HolywaterがAIスタジオ設立",
+            "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "trueshort-goodwatch-kids",
+            "eyebrow": "AI NEWS",
+            "tool": "Movies",
+            "source": "Variety",
+            "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+            "accent": "#eb367f",
+            "motif": "frame",
+            "image": "pipeline/media/trueshort-goodwatch-kids.jpg",
+            "source_lang": "en",
+            "headline": "TrueShortのAIキッズ配信",
+            "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2325,41 +2413,55 @@
     "label": "Games",
     "news": [
       {
-        "id": "games-roblox-build-us",
+        "id": "games-switch2-ndsr-upscaler",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/games-roblox-build-us.jpg",
-        "headline": "Roblox Build、\nAIゲーム制作をUSへ",
-        "body": "1.3M 人が300,000+本を作ったRobloxのAI BuildがUSで始まる。",
-        "mini_headline": "Roblox Build、USへ",
+        "video": "pipeline/media/games-switch2-ndsr-upscaler.mp4",
+        "poster": "pipeline/media/games-switch2-ndsr-upscaler.jpg",
+        "image": "pipeline/media/games-switch2-ndsr-upscaler.jpg",
+        "headline": "Nintendo、NDSRで\nSwitch 2を高画質化",
+        "body": "NintendoはAMDのFSR1に近いNDSRでSwitch 2の一部作品を高画質化した。",
+        "mini_headline": "Switch 2がNDSRでアップスケール",
         "full": {
-          "mode": "full",
+          "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-              "cap": "イラスト：The Verge"
+              "src": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
             },
             {
               "t": "p",
-              "x": "1.3M 人を超えるプレイヤーが、RobloxのBuild機能を使って300,000本以上のゲームを公開している。"
+              "x": "Nintendo Switch 2は、遊ぶゲームの見た目と手触りを良くするため、専用のアップスケーリング技術を使ってきたようだ。ソフトウェア開発者でNintendoのデータマイナーでもある「OatmealDome」氏の新たなレポートによると、この未発表の技術はSwitch 2のために作られた「ニューラルネットワークベースの空間アップスケーラー」であり、The Legend of Zelda: Ocarina of TimeのリメイクやDonkey Kong Bananzaが美しく快適に動く理由の一つだという。"
             },
             {
               "t": "p",
-              "x": "AIプロンプトでスマートフォン上でゲームを作れるRobloxのBuild機能が、本日からUSで展開される。広報担当のSophie Jennings氏によると、年齢確認を済ませた9歳以上のプレイヤーが利用できる。"
+              "x": "データマイナーによれば、このツールの名称は「NDSR」。一種のAIを使ってゲームの映像をアップスケールし、画面上でより高い解像度にするツールだ。"
+            },
+            {
+              "t": "video",
+              "yt": "T4Eh0M-Sh_g"
             },
             {
               "t": "p",
-              "x": "Robloxは今年初めにBuildを発表し、まずNew Zealandでalpha版として提供した。その後Canada、Singapore、Serbia、Thailandなどへ対象国を広げ、1.3M 人を超えるプレイヤーがこのツールで300,000本以上のゲームを公開したという。Robloxは2027年にBuildを世界展開する計画だ。"
+              "x": "「NDSR」は空間アップスケーラーであり、単一フレームの画像データのみを処理する。NvidiaのDLSS 5のようなAIツールではない。Nintendoのアップスケーリング技術はAMDのFSR1に近い。Ocarina of Timeのリメイクは「NDSRの三つのバリエーション」である「Normal」「VR」「VR Light」を使い、最も多いのは「VR Light」だという。一方、ほかの多くのSwitch 2タイトルは「Normal」を使う傾向にある。"
+            },
+            {
+              "t": "img",
+              "src": "https://assetsio.gnwcdn.com/Screenshot-2026-12-09-100302.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+              "cap": "優れたスライダーツール。 | Image credit: OatmealDome.me"
             },
             {
               "t": "p",
-              "x": "Buildは、市場に登場した比較的新しいAI-poweredゲーム制作ツールの一つだ。Googleは現在、十月に公開したGoogle Playgroundと先週発表したPillowfortの二つを提供しており、Unityとは共同でUnity Sparkツールを手がけた。Metaも、9月にアーリーアクセスを開始したゲーム制作用モバイルアプリHorizon Createを開発している。"
+              "x": "「NDSR」を使うゲームには、Mario Kart World、The Legend of Zelda: Ocarina of Time、Donkey Kong Bananza、Splatoon Raiders、Nintendo Switch Sports Resort、Xenoblade Chronicles X (Switch 2)、Kirby Air Riders、そしてThe Legend of Zelda: Tears of the KingdomとBreath of the Wildがある。"
+            },
+            {
+              "t": "p",
+              "x": "Nintendo自身は、この「NDSR」技術を正式に公表したことも、言及したこともない。"
             }
           ]
         },
@@ -2368,164 +2470,75 @@
         "hasFull": true
       },
       {
-        "id": "bafta-games-ai-eligibility",
+        "id": "hiddendoor-narrative-worldmodel",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+        "source": "GamesBeat",
+        "url": "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/",
         "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/bafta-games-ai-eligibility.jpg",
-        "headline": "BAFTA、AI使用を\n開示した作品を排除せず",
-        "body": "BAFTAは生成AIの使用を開示したゲームも対象とし、重視するのは人の貢献だという。",
-        "mini_headline": "BAFTA、開示済みAIを容認",
+        "image": "pipeline/media/hiddendoor-narrative-worldmodel.jpg",
+        "headline": "Hidden Doorが\nIP向け物語世界モデル",
+        "body": "Hidden Doorの物語世界モデルでスタジオはIPを正史内のファン参加型ゲームにできる。",
+        "mini_headline": "Hidden DoorのIP向け世界モデル",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "rayman-retold-ai-protest",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Games",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-        "accent": "#f5a623",
-        "motif": "cube",
-        "image": "pipeline/media/rayman-retold-ai-protest.jpg",
-        "headline": "Raymanリメイクに\n隠れたanti-AIの抗議",
-        "body": "UbisoftのRayman Legends: Retoldに開発者のAI抗議が潜む。",
-        "mini_headline": "RaymanにAIへの抗議",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "ctw-g123-ai-tools",
+        "id": "games-shortcut-finder-playtest-ai",
         "source_lang": "ja",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "4Gamer.net",
-        "url": "https://www.4gamer.net/games/991/G999101/20261208053/",
-        "accent": "#2ec5c5",
+        "source": "AUTOMATON",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "accent": "#f5a623",
         "motif": "cube",
-        "video": "pipeline/media/ctw-g123-ai-tools.mp4",
-        "poster": "pipeline/media/ctw-g123-ai-tools.jpg",
-        "image": "pipeline/media/ctw-g123-ai-tools.jpg",
-        "headline": "CTW、G123を開放し\nAI業務ツールを外部提供",
-        "body": "CTWがG123を外部開発者に開放し、社内で使ってきたAI業務ツールも他社に提供し始める。",
-        "mini_headline": "CTW、AI業務ツール外部提供",
+        "image": "pipeline/media/games-shortcut-finder-playtest-ai.jpg",
+        "headline": "ステージの抜け道を探すAI\n1万4000倍速の自動プレイ",
+        "body": "3D障害物ゲームを自動・高速でプレイし、想定外の抜け道を探す研究システムが発表された。",
+        "mini_headline": "抜け道探すAI\n1万4000倍速",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "lepoly-sketchfab-founders",
+        "id": "shadowverse-wb-ai-ban",
+        "source_lang": "ja",
+        "eyebrow": "AI NEWS",
+        "tool": "Games",
+        "source": "AUTOMATON",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
+        "accent": "#2ec5c5",
+        "motif": "cube",
+        "image": "pipeline/media/shadowverse-wb-ai-ban.jpg",
+        "headline": "シャドウバース公式が\n対戦中のAI利用を禁止",
+        "body": "公式は対戦中のAI利用を禁止し、AIに相談しながらのプレイも認めないと告知した。",
+        "mini_headline": "シャドバ\n対戦中AI禁止",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "drunken-goddess-reflux-launch",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Games",
-        "source": "80 Level",
-        "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/",
         "accent": "#eb367f",
         "motif": "cube",
-        "video": "pipeline/media/lepoly-sketchfab-founders.mp4",
-        "poster": "pipeline/media/lepoly-sketchfab-founders.jpg",
-        "image": "pipeline/media/lepoly-sketchfab-founders.jpg",
-        "headline": "Sketchfab創業者が\nAI検索のlepolyを公開",
-        "body": "Sketchfab創業者の3D資産基盤lepolyはAI画像検索と自動シーン設定を備える。",
-        "mini_headline": "lepoly、AI 3D検索",
+        "image": "pipeline/media/drunken-goddess-reflux-launch.jpg",
+        "headline": "AI複製を恐れデモ中止\nその新作がSteam首位",
+        "body": "AI複製を恐れてデモを中止した新作が、同時接続109,934人を記録した。",
+        "mini_headline": "デモなしの新作がSteam首位",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "google-pillowfort-gamelab",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Game Developer",
-            "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/google-pillowfort-gamelab.jpg",
-            "source_lang": "en",
-            "headline": "Google Labs、Pillowfort公開",
-            "body": "Google LabsのPillowfortはGemini 4で2D・3Dゲームを作れる。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "overseeker-ai-voice-face",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "Game*Spark",
-            "url": "http://www.gamespark.jp/article/2026/12/03/175649.html",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/overseeker-ai-voice-face.jpg",
-            "source_lang": "ja",
-            "headline": "元フロム開発者とAI音声",
-            "body": "元フロム開発者Hytacka氏が新作のAIボイスと表情制作の試行錯誤を明かした。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "subnautica2-ai-ad-pulled",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "GamesRadar+",
-            "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "image": "pipeline/media/subnautica2-ai-ad-pulled.jpg",
-            "source_lang": "en",
-            "headline": "Subnautica 2のAI広告を撤回",
-            "body": "Unknown WorldsはAI生成のSubnautica 2の広告を取り下げた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "lumine2-cyberpunk-agent",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "AUTOMATON",
-            "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/lumine2-cyberpunk-agent.jpg",
-            "source_lang": "ja",
-            "headline": "24時間で完走するゲームAI",
-            "body": "汎用ゲームAI「Lumine 2」は、サイバーパンク2077を24時間以内にクリアできる。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "horidashi-ai-filter-search",
-            "eyebrow": "AI NEWS",
-            "tool": "Games",
-            "source": "AUTOMATON",
-            "url": "https://automaton-media.com/articles/newsjp/20261203-482433/",
-            "accent": "#eb367f",
-            "motif": "cube",
-            "image": "pipeline/media/horidashi-ai-filter-search.jpg",
-            "source_lang": "ja",
-            "headline": "AI有無で探すゲーム検索",
-            "body": "無料サイト「ホリダシ」は、Steamとunityroomの作品をAI利用有無で絞り込める。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -2848,6 +2861,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "games-roblox-build-us",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/games-roblox-build-us.jpg",
+            "source_lang": "en",
+            "headline": "Roblox Build、USへ",
+            "body": "1.3M 人が300,000+本を作ったRobloxのAI BuildがUSで始まる。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "bafta-games-ai-eligibility",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "VGC",
+            "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/bafta-games-ai-eligibility.jpg",
+            "source_lang": "en",
+            "headline": "BAFTA、開示済みAIを容認",
+            "body": "BAFTAは生成AIの使用を開示したゲームも対象とし、重視するのは人の貢献だという。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "rayman-retold-ai-protest",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "Game Developer",
+            "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+            "accent": "#f5a623",
+            "motif": "cube",
+            "image": "pipeline/media/rayman-retold-ai-protest.jpg",
+            "source_lang": "en",
+            "headline": "RaymanにAIへの抗議",
+            "body": "UbisoftのRayman Legends: Retoldに開発者のAI抗議が潜む。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "ctw-g123-ai-tools",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "4Gamer.net",
+            "url": "https://www.4gamer.net/games/991/G999101/20261208053/",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/ctw-g123-ai-tools.jpg",
+            "source_lang": "ja",
+            "headline": "CTW、AI業務ツール外部提供",
+            "body": "CTWがG123を外部開発者に開放し、社内で使ってきたAI業務ツールも他社に提供し始める。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "lepoly-sketchfab-founders",
+            "eyebrow": "AI NEWS",
+            "tool": "Games",
+            "source": "80 Level",
+            "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/lepoly-sketchfab-founders.jpg",
+            "source_lang": "en",
+            "headline": "lepoly、AI 3D検索",
+            "body": "Sketchfab創業者の3D資産基盤lepolyはAI画像検索と自動シーン設定を備える。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -2856,48 +2954,45 @@
     "label": "Books",
     "news": [
       {
-        "id": "books-hani-ai-fake-translator",
-        "source_lang": "ko",
+        "id": "dutch-authors-meta-lawsuit",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "한겨레",
-        "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+        "source": "IO+",
+        "url": "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training",
         "accent": "#f5a623",
         "motif": "swatch",
-        "image": "pipeline/media/books-hani-ai-fake-translator.jpg",
-        "headline": "原書をAIで丸ごと翻訳\n架空の翻訳者を表記",
-        "body": "人文系出版社のクルハンアリが新刊の原書をAIで丸ごと翻訳し、架空の翻訳者を立てた。",
-        "mini_headline": "AI翻訳に架空の翻訳者",
+        "image": "pipeline/media/dutch-authors-meta-lawsuit.jpg",
+        "headline": "オランダの作家ら\nAI学習でMetaを提訴",
+        "body": "オランダの作家や記者、翻訳者が、作品の無断・無償AI学習でMetaを提訴した。",
+        "mini_headline": "オランダ作家らがMetaを提訴",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://flexible.img.hani.co.kr/flexible/normal/896/780/imgdb/original/2026/1208/20261208503761.jpg"
+              "src": "https://ioplus.nl/api/media/file/pexels-hberganza-32266781.jpg",
+              "cap": "© Héctor Berganza - Pexels"
             },
             {
               "t": "p",
-              "x": "人文・社会科学系出版社のクルハンアリ（글항아리）が最近刊行した『分裂するアメリカ』の英語原文すべてを人工知能（AI）で翻訳し、経歴を偽った架空の翻訳者を立てていたことが確認された。中堅出版社による「ワンクリック翻訳」が事実と判明した初の事例だ。"
+              "x": "オランダの作家、記者、翻訳者たちは、Metaが許可も対価もなく自分たちの作品を使ってAIを構築したと主張する。そして今、同社を法廷に訴える。著作権団体Liraは、NVJとAuthors' Guildの支援を受け、アムステルダムにあるMetaの本社に召喚状を送達した。"
             },
             {
               "t": "p",
-              "x": "クルハンアリのA編集長は昨年11月ごろ、編集者のB氏に翻訳を任せる際、「人工知能で草稿を作れ」と指示した。B氏は倫理的な問題などを懸念して新たな翻訳者を探そうと提案したが受け入れられず、刊行作業から外された。今年10月に刊行された本の訳者「キム・ジュホン」は架空の人物で、経歴も虚偽だった。"
+              "x": "Metaはいわゆる「シャドーライブラリー」からテキストを入手したとされる。Liraは特に、750万冊を超える盗まれた書籍を収める違法データベースLibGenを名指ししている。昨年の米国（US）での訴訟で明らかになった文書によれば、CEOのマーク・ザッカーバーグ（Mark Zuckerberg）は、このライブラリーの資料でモデルを学習させることを従業員に許可していた。"
             },
             {
               "t": "p",
-              "x": "著者のコリン・ウッダードはハンギョレに「人工知能を使って翻訳するという事実は知らされていなかった」と語った。クルハンアリのカン・ソンミン代表は「とっさに誤った判断をした」とし、「当該書籍の販売を中止し、専門の翻訳者を迎えて新たに刊行する」と明らかにした。出版社は7日に販売を中止した。"
+              "x": "Liraは裁判所に対し、テキストの使用禁止、この行為が違法であるとの判断、そして当該モデルの提供停止をMetaに命じるよう求めている。団体側は人工知能の全面禁止を求めているわけではない。代わりに集団的な対価支払いの仕組みを求めている。審理の日程はまだ明らかになっていない。"
             },
             {
               "t": "p",
-              "x": "出版界の12団体は9月、AIの活用度を3段階に分けて奥付に記載するよう求める「読者のための出版社と著作者のAI使用原則」を発表したが、韓国出版人会議は、この3カ月間に記載した出版社はないと把握している。"
-            },
-            {
-              "t": "img",
-              "src": "https://flexible.img.hani.co.kr/flexible/normal/1023/569/imgdb/original/2026/1208/20261208503759.jpg"
+              "x": "ジャーナリストのシーラ・シタルシング（Sheila Sitalsing）は「許可もなく、対価も払わずに使うことなどできない。Metaはこれを組織的に行っている。やめなければならない」と語る。作家のアウケ・ハルスト（Auke Hulst）も「文学は新たな地平を切り開く。言語モデルは既にあるものを吐き出すだけだ」と同調する。"
             },
             {
               "t": "p",
-              "x": "韓国コンテンツ振興院の調査では、出版事業者の61.2%、従事者の60.7%、フリーランスの半数が「人工知能によって仕事が一部または大幅に減る」と予想した。会社がAIの利用を指示した際、編集者がそれを拒否できる仕組みはない。"
+              "x": "同じく水曜日に公表された給付機関UWVの調査によれば、AIはすでにカスタマーサービス、金融、広告、そして翻訳者、作家、写真家、グラフィックデザイナーを含むクリエイティブ職で雇用の減少につながっている。"
             }
           ]
         },
@@ -2906,156 +3001,75 @@
         "hasFull": true
       },
       {
-        "id": "riku-kadokawa-hatena-beta",
-        "source_lang": "ja",
+        "id": "geulhangari-release-halt",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "TechnoEdge",
-        "url": "https://www.techno-edge.net/article/2026/12/08/5933.html",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
         "accent": "#0070f3",
         "motif": "swatch",
-        "headline": "AIは代筆しない\n小説エディタRIKU",
-        "body": "AIが代筆せず相談役を務める小説エディタRIKUが、オープンベータを始めた。",
-        "mini_headline": "RIKU公開ベータ開始",
+        "image": "pipeline/media/geulhangari-release-halt.jpg",
+        "headline": "クルハンアリ、AI翻訳隠蔽\n新刊刊行を当面中止",
+        "body": "AI翻訳書に架空の訳者を立てたクルハンアリの代表らが謝罪し、新刊刊行を止めた。",
+        "mini_headline": "クルハンアリ、新刊刊行を中止",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "wiley-q2-ai-licensing",
-        "source_lang": "en",
+        "id": "noveltoon-webtoon-studio",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "Publishers Weekly",
-        "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/future/2026/12/07/2026120718005098052",
         "accent": "#7928ca",
         "motif": "swatch",
-        "image": "pipeline/media/wiley-q2-ai-licensing.jpg",
-        "headline": "WileyのAIライセンス\n四半期で$26m 稼ぐ",
-        "body": "WileyはQ2にAIライセンスで$26m を稼ぎ、2024年以降は$150m 超だ。",
-        "mini_headline": "WileyのAIライセンス$26m",
+        "image": "pipeline/media/noveltoon-webtoon-studio.jpg",
+        "headline": "NoveltoonがAI\nウェブトゥーン工房公開",
+        "body": "NoveltoonのAIスタジオは、ウェブ小説原稿を縦読み漫画とショート動画に変える。",
+        "mini_headline": "NoveltoonのAIウェブトゥーン工房",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "scholarlykitchen-ai-discoverability",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Books",
-        "source": "The Scholarly Kitchen",
-        "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/scholarlykitchen-ai-discoverability.png",
-        "headline": "AI探索ツールが\n出版社の可視性に与える影響",
-        "body": "Taming the Crocodileの研究が、AI探索の出版社への影響を追う。",
-        "mini_headline": "AI探索と出版社",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "itmedia-manga-dataset-royalty",
+        "id": "gemini-notebook-manga",
         "source_lang": "ja",
         "eyebrow": "AI NEWS",
         "tool": "Books",
-        "source": "ITmedia NEWS",
-        "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+        "source": "ITmedia AI+",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/gemini-notebook-manga.jpg",
+        "headline": "Geminiのノートに\nマンガ作成機能",
+        "body": "Gemini Notebookのマンガ作成機能は、絵柄を指定でき、生成後の修正もできる。",
+        "mini_headline": "Geminiでマンガ作成",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "tollet-pangram-coree",
+        "source_lang": "fr",
+        "eyebrow": "AI NEWS",
+        "tool": "Books",
+        "source": "ActuaLitté",
+        "url": "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord",
         "accent": "#eb367f",
         "motif": "swatch",
-        "image": "pipeline/media/itmedia-manga-dataset-royalty.jpg",
-        "headline": "AI学習の対価を\nどう権利者に返すか",
-        "body": "許諾済みの100万ページ超の漫画データセットとRAG契約の分配から、権利者還元の道を探る。",
-        "mini_headline": "AI対価の権利者還元",
+        "image": "pipeline/media/tollet-pangram-coree.jpg",
+        "headline": "Anne-Isabelle\nTollet本にIA疑惑",
+        "body": "PangramはTollet氏の本にAI(IA)による記述を疑い、訪朝も疑われている。",
+        "mini_headline": "Tollet氏にAI(IA)疑惑",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "books-editis-illia-works",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "Livres Hebdo",
-            "url": "http://www.livreshebdo.fr/article/editis-lance-illia-works-une-maison-dedition-de-livres-audio-en-voix-de-synthese",
-            "accent": "#f5a623",
-            "motif": "swatch",
-            "source_lang": "fr",
-            "headline": "EditisがIllia Works始動",
-            "body": "EditisがIllia Worksを設立、2026年末までに合成音声の本を二十点ほど出す。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-cambridge-copyright-watchdog",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "The Bookseller",
-            "url": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
-            "accent": "#0070f3",
-            "motif": "swatch",
-            "image": "pipeline/media/books-cambridge-copyright-watchdog.jpg",
-            "source_lang": "en",
-            "headline": "UKにAI著作権の監視機関を求める声",
-            "body": "Cambridgeの報告書がUKに著作権監視機関の任命とAI学習データの開示を求めた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-webtoon-ai-audio-description",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "뉴시스",
-            "url": "https://www.newsis.com/view/NISX20261203_0003894915",
-            "accent": "#7928ca",
-            "motif": "swatch",
-            "image": "pipeline/media/books-webtoon-ai-audio-description.jpg",
-            "source_lang": "ko",
-            "headline": "AIが読み上げるウェブトゥーン",
-            "body": "国立障害者図書館がAIで人気ウェブトゥーン300話に場面解説と音声を付けた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-ridi-ai-piracy-agent",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "플래텀",
-            "url": "https://platum.kr/archives/300099",
-            "accent": "#2ec5c5",
-            "motif": "swatch",
-            "source_lang": "ko",
-            "headline": "RIDI、AIで海賊版を監視",
-            "body": "RIDIは自社AIエージェントで、毎月監視する違法流通作品を12倍以上に増やした。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "books-vellum-automation-reinstated",
-            "eyebrow": "AI NEWS",
-            "tool": "Books",
-            "source": "ALLi (Alliance of Independent Authors)",
-            "url": "https://selfpublishingadvice.org/vellum-reinstates-automation/",
-            "accent": "#eb367f",
-            "motif": "swatch",
-            "source_lang": "en",
-            "headline": "Vellum、AI機能Automationを復活",
-            "body": "Vellumは作家の声を受けAI機能Automationを復活させ、返金にも応じる。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -3395,6 +3409,90 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "books-hani-ai-fake-translator",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "한겨레",
+            "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+            "accent": "#f5a623",
+            "motif": "swatch",
+            "image": "pipeline/media/books-hani-ai-fake-translator.jpg",
+            "source_lang": "ko",
+            "headline": "AI翻訳に架空の翻訳者",
+            "body": "人文系出版社のクルハンアリが新刊の原書をAIで丸ごと翻訳し、架空の翻訳者を立てた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "riku-kadokawa-hatena-beta",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "TechnoEdge",
+            "url": "https://www.techno-edge.net/article/2026/12/08/5933.html",
+            "accent": "#0070f3",
+            "motif": "swatch",
+            "source_lang": "ja",
+            "headline": "RIKU公開ベータ開始",
+            "body": "AIが代筆せず相談役を務める小説エディタRIKUが、オープンベータを始めた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "wiley-q2-ai-licensing",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "Publishers Weekly",
+            "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
+            "accent": "#7928ca",
+            "motif": "swatch",
+            "image": "pipeline/media/wiley-q2-ai-licensing.jpg",
+            "source_lang": "en",
+            "headline": "WileyのAIライセンス$26m",
+            "body": "WileyはQ2にAIライセンスで$26m を稼ぎ、2024年以降は$150m 超だ。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "scholarlykitchen-ai-discoverability",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "The Scholarly Kitchen",
+            "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
+            "accent": "#2ec5c5",
+            "motif": "swatch",
+            "image": "pipeline/media/scholarlykitchen-ai-discoverability.png",
+            "source_lang": "en",
+            "headline": "AI探索と出版社",
+            "body": "Taming the Crocodileの研究が、AI探索の出版社への影響を追う。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "itmedia-manga-dataset-royalty",
+            "eyebrow": "AI NEWS",
+            "tool": "Books",
+            "source": "ITmedia NEWS",
+            "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+            "accent": "#eb367f",
+            "motif": "swatch",
+            "image": "pipeline/media/itmedia-manga-dataset-royalty.jpg",
+            "source_lang": "ja",
+            "headline": "AI対価の権利者還元",
+            "body": "許諾済みの100万ページ超の漫画データセットとRAG契約の分配から、権利者還元の道を探る。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -3403,45 +3501,60 @@
     "label": "Gadgets",
     "news": [
       {
-        "id": "nothing-ear-note-launch",
-        "source_lang": "en",
+        "id": "samsung-gentlemonster-glasses-launch",
+        "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261208000346",
         "accent": "#ff5a4d",
         "motif": "headset",
-        "image": "pipeline/media/nothing-ear-note-launch.jpg",
-        "headline": "Nothing、$199の\nメモ取りイヤホン",
-        "body": "Nothing Ear (note)はEssential AIアプリで会議を書き起こす。",
-        "mini_headline": "NothingのAIイヤホン",
+        "image": "pipeline/media/samsung-gentlemonster-glasses-launch.png",
+        "headline": "Samsung製AIグラス\n10日に韓国で発売",
+        "body": "Geminiで同時通訳や物体認識を行うこのグラスの重さは39.6〜43.9gだ。",
+        "mini_headline": "Samsung AIグラス発売",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "img",
-              "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
+              "cap": "8日にソウルで開かれたGentle Monster Intelligent Eyewearの報道向けプレビューイベントで展示されたAIグラスと充電ケース。"
             },
             {
               "t": "p",
-              "x": "メモリや部品の価格上昇でスマートフォン市場が減速するなか、Nothingは初のAIデバイスで事業の多角化を図る。会議を録音して書き起こせる$199のイヤホンで、PlaudやPocketといったメモ取り製品がひしめく分野に参入する。"
+              "x": "Samsung ElectronicsとGoogleが共同開発し、Gentle Monsterがデザインに参加した人工知能（AI）グラス「Intelligent Eyewear」が10日、韓国で正式に発売される。Samsung Electronicsのハードウェア技術、Googleの生成AI「Gemini」、Gentle Monsterのデザイン力を組み合わせたスマートグラスで、Metaが先行するAIグラス市場の競争も本格化する見通しだ。"
             },
             {
               "t": "p",
-              "x": "CEOのCarl Peiは、Nothingはプロシューマー向けの文脈に応じた製品を求め、ペンダントではなく既存のフォームファクターを選んだと述べた。「毎日身につけ、毎日充電しなければならないまったく新しいものの使い方を、ユーザーに教え込むのはやめよう」。"
+              "x": "外見は一般的なファッション眼鏡と大きく変わらない。主な電子部品をフレームとテンプル部分に配置し、重さはモデルによって39.6〜43.9g程度だ。製品は全16種類をそろえた。AIを使うときは、テンプルのタッチパッドを長押しするか「Hey Gemini」と話しかければよい。"
             },
             {
               "t": "img",
-              "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
-              "cap": "Image Credits: Nothing"
+              "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
+              "cap": "8日、ソウル市城東区聖水洞で開かれたGentle Monster Intelligent Eyewearのプレビューイベントで、記者がアルゼンチン出身の従業員とリアルタイム通訳機能を試している。"
             },
             {
               "t": "p",
-              "x": "アルミ製ケースは角ばったレトロなテープレコーダー風で、TalkとRecordのボタンを備える。Super Micsは最大5メートル(16フィート)離れた音声を拾う。連携アプリEssential(iOS、Android、Mac、web)は会議を書き起こして要約し、アクションアイテムを抽出する。要約テンプレートは六種類ある。通話中はインジケーターランプと音声アラートで録音を知らせるが、対面の会話を同意なく録音することを防ぐ仕組みはない。"
+              "x": "スマートグラスをかけたアルゼンチン出身の従業員がスペイン語で話すと、韓国語の翻訳がグラスのスピーカーから流れた。"
+            },
+            {
+              "t": "img",
+              "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
+              "cap": "AIグラスをかけた記者が、展示された食料品の情報を確認している。"
             },
             {
               "t": "p",
-              "x": "ケースは512 MBに53時間分の録音を保存でき、一度の充電で28時間録音できる。NothingはEssential向けのMCP連携を公開し、Granolaとの提携も発表した。価格は$199(£179)で、毎月300分の無料書き起こし枠が付く。プランは年$69.99(1,200分)または年$149.99(無制限)で、発売時の購入者は12か月間無制限を無料で使える。"
+              "x": "Google Geminiはグラスに搭載されたカメラを通じて、利用者が見ている物を認識し、関連情報を提供する。アートブックに載った絵を説明し、本に書かれた外国語のフレーズも韓国語に翻訳した。「ロードス島の巨像」についての説明は、音声コマンドでスマートフォンのメモに保存した。"
+            },
+            {
+              "t": "p",
+              "x": "1200万画素のカメラで撮影を始めると前面のインジケーターが点灯し、Geminiが周囲の場面を認識する際に他人の顔を自動でぼかす機能にも対応する。Gentle Monsterは10日から聖水など韓国内の5店舗で体験プログラムを実施し、正式販売を始める。韓国での販売価格はモデルによって65万〜70万ウォンだ。"
+            },
+            {
+              "t": "img",
+              "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
+              "cap": "Gentle Monster Intelligent Eyewear。"
             }
           ]
         },
@@ -3450,126 +3563,75 @@
         "hasFull": true
       },
       {
-        "id": "dex-pro-language-camera",
+        "id": "rivian-claude-openai-voice",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "Engadget",
-        "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
         "accent": "#0070f3",
         "motif": "headset",
-        "image": "pipeline/media/dex-pro-language-camera.jpg",
-        "headline": "Dex Proカメラ、\nAIで子どもに語学",
-        "body": "$279のDex Proは写真から子どもに外国語を教える軽量AIカメラだ。",
-        "mini_headline": "Dex Pro語学カメラ",
+        "image": "pipeline/media/rivian-claude-openai-voice.jpg",
+        "headline": "Rivian、Claudeと\nGPT-LiveをEVsに",
+        "body": "RivianはEVsにClaudeとOpenAIのGPT-Liveを載せRAP1を量産する。",
+        "mini_headline": "RivianのEVsにClaude",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "amazon-rivr-delivery-robots",
+        "id": "hp-elitepad-ai-tablet",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Gadgets",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+        "source": "CNET",
+        "url": "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
         "accent": "#7928ca",
         "motif": "headset",
-        "image": "pipeline/media/amazon-rivr-delivery-robots.jpg",
-        "headline": "Amazon、Austinで\n脚型配送ロボット試験",
-        "body": "Amazonが買収したRIVRの脚型ロボットで、玄関先への荷物配送を実地試験している。",
-        "mini_headline": "Amazonの玄関先ロボット",
+        "image": "pipeline/media/hp-elitepad-ai-tablet.jpg",
+        "headline": "HP ElitePad復活\nAI-firstタブレット",
+        "body": "HPがAmplifyでAI-firstのElitePadを復活、LLMs向け機器も出した。",
+        "mini_headline": "HP、ElitePadを復活",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "google-home-gemini-pet-memory",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Gadgets",
+        "source": "9to5Google",
+        "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+        "accent": "#2ec5c5",
+        "motif": "headset",
+        "image": "pipeline/media/google-home-gemini-pet-memory.jpg",
+        "headline": "Google Home更新\nGeminiが犬の名を記憶",
+        "body": "Google Home更新でGeminiがペットの名前を覚え、カメラ検索に生かす。",
+        "mini_headline": "Geminiが犬の名前を記憶",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "edifier-lolli-spark-earbuds",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Gadgets",
+        "source": "Gizmochina",
+        "url": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/",
+        "accent": "#f5a623",
+        "motif": "headset",
+        "image": "pipeline/media/edifier-lolli-spark-earbuds.png",
+        "headline": "Edifier格安イヤホン\nAI翻訳とQ&A搭載",
+        "body": "379元のLolli SparkはDoubaoとDeepSeekで翻訳とQ&Aに対応する。",
+        "mini_headline": "EdifierイヤホンにAI",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "snap-specs-us-shipping",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "The Verge",
-            "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
-            "accent": "#ff5a4d",
-            "motif": "headset",
-            "image": "pipeline/media/snap-specs-us-shipping.jpg",
-            "source_lang": "en",
-            "headline": "Snap Specs、$2,195で出荷",
-            "body": "$2,195のSnap Specs ARがHey Specs対応AI付きで出荷を始めた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "plaud-one-engadget-review",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Engadget",
-            "url": "https://www.engadget.com/2331559/plaud-one-review/",
-            "accent": "#0070f3",
-            "motif": "headset",
-            "image": "pipeline/media/plaud-one-engadget-review.jpg",
-            "source_lang": "en",
-            "headline": "Plaud One AIイヤホンのレビュー",
-            "body": "EngadgetはPlaud Oneを録音・要約するほぼ完成形のAIイヤホンと評した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "hunter-douglas-ai-shades",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "CNET",
-            "url": "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/",
-            "accent": "#7928ca",
-            "motif": "headset",
-            "image": "pipeline/media/hunter-douglas-ai-shades.jpg",
-            "source_lang": "en",
-            "headline": "Hunter Douglasのシェード、AIに気軽に指示",
-            "body": "Hunter DouglasのAIで、シェードに気軽な言葉で指示できるようになった。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "xiaomi-speaker2pro-xiaoai",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "The Gadgeteer",
-            "url": "https://the-gadgeteer.com/2026/12/03/xiaomi-smart-speaker-2-pro/",
-            "accent": "#eb367f",
-            "motif": "headset",
-            "image": "pipeline/media/xiaomi-speaker2pro-xiaoai.jpg",
-            "source_lang": "en",
-            "headline": "Xiaomiスピーカーは不満を聞き取る",
-            "body": "中国向けXiaomi Smart Speaker 2 Proは曖昧な不満にも反応する。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "xiaomi-aiglasses-gen2",
-            "eyebrow": "AI NEWS",
-            "tool": "Gadgets",
-            "source": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
-            "accent": "#2ec5c5",
-            "motif": "headset",
-            "image": "pipeline/media/xiaomi-aiglasses-gen2.jpg",
-            "source_lang": "en",
-            "headline": "Xiaomi、新AIグラスを準備",
-            "body": "Xiaomiが今月下旬に新AIグラスを出すと認め、画面付きを含む三モデルの噂もある。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -3877,59 +3939,102 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "nothing-ear-note-launch",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+            "accent": "#ff5a4d",
+            "motif": "headset",
+            "image": "pipeline/media/nothing-ear-note-launch.jpg",
+            "source_lang": "en",
+            "headline": "NothingのAIイヤホン",
+            "body": "Nothing Ear (note)はEssential AIアプリで会議を書き起こす。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "dex-pro-language-camera",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+            "accent": "#0070f3",
+            "motif": "headset",
+            "image": "pipeline/media/dex-pro-language-camera.jpg",
+            "source_lang": "en",
+            "headline": "Dex Pro語学カメラ",
+            "body": "$279のDex Proは写真から子どもに外国語を教える軽量AIカメラだ。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "amazon-rivr-delivery-robots",
+            "eyebrow": "AI NEWS",
+            "tool": "Gadgets",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+            "accent": "#7928ca",
+            "motif": "headset",
+            "image": "pipeline/media/amazon-rivr-delivery-robots.jpg",
+            "source_lang": "en",
+            "headline": "Amazonの玄関先ロボット",
+            "body": "Amazonが買収したRIVRの脚型ロボットで、玄関先への荷物配送を実地試験している。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
-    "lockedCount": 2
+    "lockedCount": 4
   },
   "science": {
     "label": "Science",
     "news": [
       {
-        "id": "cellgemma-deepmind-cell-response",
+        "id": "science-molecule-one-gemini-coupling",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "source": "C&EN",
+        "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "video": "pipeline/media/cellgemma-deepmind-cell-response.mp4",
-        "poster": "pipeline/media/cellgemma-deepmind-cell-response.jpg",
-        "image": "pipeline/media/cellgemma-deepmind-cell-response.jpg",
-        "headline": "CellGemma、\nがん治療への細胞反応を予測",
-        "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
-        "mini_headline": "CellGemma、細胞反応をモデル化",
+        "image": "pipeline/media/science-molecule-one-gemini-coupling.jpg",
+        "headline": "Geminiとロボットが\nワンポット炭素結合を発見",
+        "body": "Geminiが経路を提案しロボット実験室が検証、新たなワンポットC-Cカップリングを得た。",
+        "mini_headline": "Gemini、C-C結合を発見",
         "full": {
           "mode": "summary",
           "blocks": [
             {
+              "t": "p",
+              "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+            },
+            {
               "t": "img",
-              "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-              "cap": "CellGemma"
+              "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+              "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
             },
             {
               "t": "p",
-              "x": "本日、Google DeepMindは候補治療に対する細胞の反応を予測する次世代オープン基盤モデル、CellGemmaを発表する。ヒト細胞が医薬品にどう反応するかをモデル化することで、CellGemmaは研究者が数千種の薬剤と遺伝子標的を仮想的にスクリーニングし、最も有望な治療戦略に優先順位をつけるのを支援する。"
+              "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
             },
             {
               "t": "p",
-              "x": "Gemma 4 E4Bアーキテクチャを基盤とし、最新のワークステーション用GPU 1枚で直接動作する。564M 件を超える細胞状態で学習したCellGemmaは、低分子薬、サイトカイン、CRISPRによる遺伝子摂動、そして患者の腫瘍データセットに含まれる実際の治療に対して、細胞がどう反応するかを予測する。"
+              "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
             },
             {
               "t": "p",
-              "x": "昨年の27B モデルの六分の一の大きさながら、CellGemmaは単純な統計的平均と比べて真の生物学的シグナルを50%近く多く捉え、今回の研究で32件すべてのベンチマーク評価において集団平均を上回った唯一のモデルだった。"
-            },
-            {
-              "t": "p",
-              "x": "学術パートナーとともに、約20,000のヒト遺伝子と15,000の薬剤にわたって百万回を超える仮想シミュレーションを実行し、腫瘍細胞上のGPNMBの発現を高める方法を探った。優先候補となった複数の薬剤が甲状腺がん細胞株でGPNMBを増加させた。ヒトGPNMB CAR T細胞と共培養する前に腫瘍細胞を前処理すると腫瘍細胞は排除されたが、CAR T細胞単独では排除できなかった。"
-            },
-            {
-              "t": "video",
-              "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-            },
-            {
-              "t": "p",
-              "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
+              "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
             }
           ]
         },
@@ -3938,161 +4043,74 @@
         "hasFull": true
       },
       {
-        "id": "coevfold-warwick-alphafold-check",
+        "id": "science-claude-tess-tno2",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Phys.org (University of Warwick)",
-        "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+        "source": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/coevfold-warwick-alphafold-check.jpg",
-        "headline": "進化の手がかりでAI\nタンパク質構造予測を検証",
-        "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
-        "mini_headline": "AlphaFoldのモデルを検証する無料ツール",
+        "image": "pipeline/media/science-claude-tess-tno2.png",
+        "headline": "Claude、TESS画像で\n準惑星候補の発見に貢献",
+        "body": "TorontoのPhD学生の依頼でClaudeが約五時間でTESS画像の移動天体を発見した。",
+        "mini_headline": "Claudeが準惑星を発見",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "cucrzr-ml-copper-alloy-wire",
+        "id": "science-nboi2-triple-detector",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Nature Communications",
-        "url": "https://www.nature.com/articles/s41467-026-80678-3",
+        "source": "Physics (APS)",
+        "url": "https://physics.aps.org/articles/v19/s148",
         "accent": "#f5a623",
         "motif": "sphere",
-        "image": "pipeline/media/cucrzr-ml-copper-alloy-wire.png",
-        "headline": "ML-designed銅線\n強度と導電性を両立",
-        "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
-        "mini_headline": "ML-designed銅合金線材",
+        "headline": "小さな検出器ひとつで\n光を三通りに読み取る",
+        "body": "ニューラルネットワークが微小検出器ひとつの単一出力から光の強度・偏光・波長を読み取る。",
+        "mini_headline": "微小検出器で三重の視覚",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "lunar-crater-age-symbolic-regression",
+        "id": "science-gan-raman-graphene",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Universe Today",
-        "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+        "source": "Phys.org",
+        "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
         "accent": "#eb367f",
         "motif": "sphere",
-        "image": "pipeline/media/lunar-crater-age-symbolic-regression.png",
-        "headline": "AI-derived formula estimates\nthe age of lunar craters",
-        "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
-        "mini_headline": "Formula dates lunar craters",
-        "lang": "en",
-        "untranslated": true,
+        "image": "pipeline/media/science-gan-raman-graphene.jpg",
+        "headline": "合成スペクトルでAIが\nねじれグラフェンを読む",
+        "body": "CNNはRaman実測209件とGAN-made 4,000件で精度99.8%に達した。",
+        "mini_headline": "AIがねじれグラフェンを読む",
+        "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "visnet-pima-biomolecular-forcefield",
+        "id": "science-michigan-phononic-metastructure",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Science",
-        "source": "Nature Machine Intelligence",
-        "url": "https://www.nature.com/articles/s42256-026-01367-w",
+        "source": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
         "accent": "#ff5a4d",
         "motif": "sphere",
-        "image": "pipeline/media/visnet-pima-biomolecular-forcefield.png",
-        "headline": "ViSNet-PIMA、\n生体分子のAI力場を精緻化",
-        "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
-        "mini_headline": "生体分子向けAI力場",
+        "image": "pipeline/media/science-michigan-phononic-metastructure.jpg",
+        "headline": "機械式メタマテリアルが\nニューラルネットとして動く",
+        "body": "Michiganの双安定メタ構造がビットを保持し、図形を100%の精度で分類した。",
+        "mini_headline": "メタマテリアルのニューラルネット",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "steam-enhancer-atlas",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Phys.org",
-            "url": "https://phys.org/news/2026-12-explore-genetic.html",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/steam-enhancer-atlas.jpg",
-            "source_lang": "en",
-            "headline": "AIが哺乳類の遺伝子スイッチを地図化",
-            "body": "STEAMは32の細胞群でエンハンサー活性を予測し、7,700超の種横断マップを得た。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "ucmerced-robot-trust-vr",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Tech Xplore",
-            "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/ucmerced-robot-trust-vr.jpg",
-            "source_lang": "en",
-            "headline": "欠陥ロボットを信じた人々",
-            "body": "VR研究で、二度誤ったAIロボットに59%が従い危険へ向かい、人型では69%だった。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "sted-fm-microscopy-model",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Nature Methods",
-            "url": "https://www.nature.com/articles/s41592-026-03358-6",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/sted-fm-microscopy-model.png",
-            "source_lang": "en",
-            "headline": "STED向け基盤モデル",
-            "body": "Laval主導のSTED-FMは、超解像顕微鏡画像の定量解析に転用できる表現を生み出す。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "byu-ai-voice-persuasion",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "PsyPost",
-            "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
-            "accent": "#eb367f",
-            "motif": "sphere",
-            "image": "pipeline/media/byu-ai-voice-persuasion.jpg",
-            "source_lang": "en",
-            "headline": "男性AI音声の説得力は女性と同等",
-            "body": "AIが米国の成人約4,300人と電話で議論し、男女の声で説得力に差はなかった。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "jpas-quasar-sim-finetune",
-            "eyebrow": "AI NEWS",
-            "tool": "Science",
-            "source": "Phys.org",
-            "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/jpas-quasar-sim-finetune.jpg",
-            "source_lang": "en",
-            "headline": "遠方クエーサーを見つけるAI",
-            "body": "模擬で学びJ-PASで調整したAIは、遠方クエーサーのF1を0.40から0.68へ高めた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -4432,6 +4450,92 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "cellgemma-deepmind-cell-response",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "image": "pipeline/media/cellgemma-deepmind-cell-response.jpg",
+            "source_lang": "en",
+            "headline": "CellGemma、細胞反応をモデル化",
+            "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "coevfold-warwick-alphafold-check",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Phys.org (University of Warwick)",
+            "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/coevfold-warwick-alphafold-check.jpg",
+            "source_lang": "en",
+            "headline": "AlphaFoldのモデルを検証する無料ツール",
+            "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "cucrzr-ml-copper-alloy-wire",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Nature Communications",
+            "url": "https://www.nature.com/articles/s41467-026-80678-3",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "image": "pipeline/media/cucrzr-ml-copper-alloy-wire.png",
+            "source_lang": "en",
+            "headline": "ML-designed銅合金線材",
+            "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "lunar-crater-age-symbolic-regression",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Universe Today",
+            "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+            "accent": "#eb367f",
+            "motif": "sphere",
+            "image": "pipeline/media/lunar-crater-age-symbolic-regression.png",
+            "source_lang": "en",
+            "headline": "Formula dates lunar craters",
+            "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
+            "lang": "en",
+            "untranslated": true,
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "visnet-pima-biomolecular-forcefield",
+            "eyebrow": "AI NEWS",
+            "tool": "Science",
+            "source": "Nature Machine Intelligence",
+            "url": "https://www.nature.com/articles/s42256-026-01367-w",
+            "accent": "#ff5a4d",
+            "motif": "sphere",
+            "image": "pipeline/media/visnet-pima-biomolecular-forcefield.png",
+            "source_lang": "en",
+            "headline": "生体分子向けAI力場",
+            "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4440,35 +4544,37 @@
     "label": "Medicine",
     "news": [
       {
-        "id": "medlog-protocol-nature",
+        "id": "nature-raredx-reasoning-llm",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "Nature",
-        "url": "https://www.nature.com/articles/s41586-026-11510-7",
+        "source": "Nature Medicine",
+        "url": "https://www.nature.com/articles/s41591-026-04765-0",
         "accent": "#00897b",
         "motif": "sphere",
-        "headline": "全ての医療AI利用を\n記録する共通ログ規格",
-        "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
-        "mini_headline": "医療AIの共通ログ",
+        "image": "pipeline/media/nature-raredx-reasoning-llm.png",
+        "headline": "推論AIが医師の\n希少疾患診断を改善",
+        "body": "無作為化試験で、希少疾患向け推論LLMが医師の診断精度を大きく高めた。",
+        "mini_headline": "LLMが希少疾患診断を改善",
         "full": {
           "mode": "summary",
           "blocks": [
             {
               "t": "p",
-              "x": "現代のコンピューターシステムは、異種混在のインフラ全体で重要なイベントを記録する汎用プロトコル syslog に支えられている。急速に拡大する医療のAIスタックには、これに相当するものがない。これらのモデルがどのように、いつ、誰によって、誰のために使われたかを記録する標準的な方法がなく、実環境での性能や転帰の測定、有害事象の検出、バイアスやデータセットドリフトの特定が難しくなっている。"
+              "x": "希少疾患は世界で数百万人が抱えるが、適時の診断はいまも公衆衛生上の大きな課題である。著者らは希少疾患診断向けのオープンソース推論LLM、RaDaR（Rare Disease Navigator、32B パラメータ）を発表した。公開された自由記述の症例49,170件と合成症例104,666件を用い、推論蒸留と直接選好最適化で学習させた。"
+            },
+            {
+              "t": "img",
+              "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+              "cap": "Fig. 1: RaDaRモデルの開発と多段階検証の枠組み。"
             },
             {
               "t": "p",
-              "x": "著者らは、医療AIのイベント単位ロギングのためのプロトコル MedLog を提案する。AIモデルが人間、別のアルゴリズム、あるいは自動化されたワークフローとやり取りするたびに、MedLog はヘッダー、モデル、ユーザー、対象、入力、アーティファクト、出力、アウトカム、フィードバックという九つの中核フィールドからなる記録を作成する。"
+              "x": "RaDaRは、671-billion-parameterのDeepSeek-R1を含む評価対象のオープンソースモデルの中で、公開ベンチマークと四つの外部検証データセット全体を通じて最も高い性能を示した。後ろ向きコホート研究では、臨床的な疑いが記録される前に、61.1%の症例で最終診断を提示診断の上位五つに挙げた。平均リードタイムは1.9か月で、初診から臨床的な疑いまでの期間の50.2%に当たる。"
             },
             {
               "t": "p",
-              "x": "MedLog は米国、スイス、ベトナムの四つの導入例に適用された。ICU での病状悪化予測、ウェアラブル信号による破傷風の進行モニタリング、敗血症の品質報告の自動化、患者の来院予測である。記録からは、来院予測における悪天候時のAI性能低下と、ICU の悪化アラート後の臨床検査の増加が捉えられた。"
-            },
-            {
-              "t": "p",
-              "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
+              "x": "無作為化された医師支援試験では、RaDaRの支援により、主要評価項目である医師の希少疾患診断精度がインターネット検索のみの場合と比べて21.4パーセントポイント向上した（P < 0.0001）。アブレーション研究からは、合成データがロングテールの希少疾患に有用な学習シグナルとなることが示唆された。中国臨床試験登録センター（Chinese Clinical Trial Registry）の識別番号はChiCTR2500115619である。"
             }
           ]
         },
@@ -4477,158 +4583,75 @@
         "hasFull": true
       },
       {
-        "id": "epic-agent-connectors",
+        "id": "doximity-scribe-prior-auth",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "Fierce Healthcare",
-        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+        "source": "Healthcare Dive",
+        "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
         "accent": "#0070f3",
         "motif": "sphere",
-        "image": "pipeline/media/epic-agent-connectors.jpg",
-        "headline": "Epic、EHRを外部の\nAIエージェントに開放",
-        "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
-        "mini_headline": "Epic、AIエージェントにEHR開放",
+        "image": "pipeline/media/doximity-scribe-prior-auth.jpg",
+        "headline": "DoximityのAIが\n事前承認向け記載漏れを指摘",
+        "body": "DoximityのAIスクライブが、保険者の事前承認方針に合うよう追記すべき点を示す。",
+        "mini_headline": "Doximity、事前承認にAIスクライブ活用",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "mfds-ai-drugdev-guideline",
-        "source_lang": "ko",
+        "id": "mit-csail-antidepressant-sensor",
+        "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "메디칼타임즈",
-        "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+        "source": "MIT News",
+        "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
         "accent": "#7928ca",
         "motif": "sphere",
-        "image": "pipeline/media/mfds-ai-drugdev-guideline.png",
-        "headline": "食薬処がAI医薬品開発の\nガイドライン案を策定",
-        "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
-        "mini_headline": "食薬処のAI医薬品開発指針",
+        "image": "pipeline/media/mit-csail-antidepressant-sensor.jpg",
+        "headline": "非接触AIセンサーが\n睡眠中に抗うつ薬服用を検知",
+        "body": "MITのモデルは睡眠中の呼吸から非接触で抗うつ薬服用を見抜き、服薬中断の発見に役立ちうる。",
+        "mini_headline": "AIセンサーが抗うつ薬服用を検知",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "artera-tailorx-sabcs",
+        "id": "cydar-aorta-aneurysm-3d",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "Mount Sinai",
-        "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+        "source": "Radiology Business",
+        "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
         "accent": "#2ec5c5",
         "motif": "sphere",
-        "headline": "AI病理、TAILORxで\n21遺伝子スコアの先へ",
-        "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
-        "mini_headline": "AI病理とTAILORx",
+        "image": "pipeline/media/cydar-aorta-aneurysm-3d.jpg",
+        "headline": "AIの3D計測で\n動脈瘤拡大をより多く検出",
+        "body": "EVAR後3,508人、Cydarの3D AIは九か月で拡大瘤333個、2D径は200個。",
+        "mini_headline": "3D AIが動脈瘤の拡大を捉える",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "insilico-men2312-sabcs",
+        "id": "oura-arpah-heart-failure",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Medicine",
-        "source": "PR Newswire (via The Manila Times)",
-        "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+        "source": "MedTech Dive",
+        "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
         "accent": "#f5a623",
         "motif": "sphere",
-        "headline": "AI-designed新薬\nKAT6第1相をSABCSで",
-        "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
-        "mini_headline": "AI-designedのKAT6薬が第1相へ",
+        "image": "pipeline/media/oura-arpah-heart-failure.jpg",
+        "headline": "Oura、ARPA-Hの\n心不全AI計画に参加",
+        "body": "Ouraのリングが、心不全患者を支えるARPA-HのAIエージェント計画に使われる。",
+        "mini_headline": "Oura、ARPA-H心臓AIに参加",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "openevidence-free-ehr-enterprise",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Fierce Healthcare",
-            "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
-            "accent": "#00897b",
-            "motif": "sphere",
-            "image": "pipeline/media/openevidence-free-ehr-enterprise.jpg",
-            "source_lang": "en",
-            "headline": "OpenEvidence EHR AIが無償に",
-            "body": "OpenEvidenceが認証済みEHRを使う医療機関に臨床AIを無償で開放する。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "medgemma2-google-open-model",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Healthcare Dive",
-            "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
-            "accent": "#0070f3",
-            "motif": "sphere",
-            "image": "pipeline/media/medgemma2-google-open-model.jpg",
-            "source_lang": "en",
-            "headline": "Google、MedGemma 2を公開",
-            "body": "MedGemma 2は医療記録と医学文献を解析し、自前のハードで動くオープンモデルだ。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "hca-timpani-nurses-protest",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "MedPage Today",
-            "url": "https://www.medpagetoday.com/nursing/nursing/124125",
-            "accent": "#f5a623",
-            "motif": "sphere",
-            "image": "pipeline/media/hca-timpani-nurses-protest.jpg",
-            "source_lang": "en",
-            "headline": "看護師がAIシフトに抗議",
-            "body": "組合調査で看護師256人の60%がTimpaniのスキル配分は危険な人員配置を生むと答えた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "oracle-anaesthesia-foundation-model",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Nature Biomedical Engineering",
-            "url": "https://www.nature.com/articles/s41551-026-01847-9",
-            "accent": "#7928ca",
-            "motif": "sphere",
-            "image": "pipeline/media/oracle-anaesthesia-foundation-model.png",
-            "source_lang": "en",
-            "headline": "ORacle、麻酔向けAI",
-            "body": "ORacleは術中の不安定化を悪化前に予測し、麻酔科医と同等の性能を示す。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "duke-sage-triage-voice-agent",
-            "eyebrow": "AI NEWS",
-            "tool": "Medicine",
-            "source": "Healthcare Dive",
-            "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-            "accent": "#2ec5c5",
-            "motif": "sphere",
-            "image": "pipeline/media/duke-sage-triage-voice-agent.jpg",
-            "source_lang": "en",
-            "headline": "Duke、AIトリアージを拡大",
-            "body": "EllipsisのSageの三か月試験で、看護師に直接回る電話の割合が三分の二近く減った。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -4965,6 +4988,88 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "medlog-protocol-nature",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Nature",
+            "url": "https://www.nature.com/articles/s41586-026-11510-7",
+            "accent": "#00897b",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "医療AIの共通ログ",
+            "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "epic-agent-connectors",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Fierce Healthcare",
+            "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+            "accent": "#0070f3",
+            "motif": "sphere",
+            "image": "pipeline/media/epic-agent-connectors.jpg",
+            "source_lang": "en",
+            "headline": "Epic、AIエージェントにEHR開放",
+            "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "mfds-ai-drugdev-guideline",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "메디칼타임즈",
+            "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+            "accent": "#7928ca",
+            "motif": "sphere",
+            "image": "pipeline/media/mfds-ai-drugdev-guideline.png",
+            "source_lang": "ko",
+            "headline": "食薬処のAI医薬品開発指針",
+            "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "artera-tailorx-sabcs",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "Mount Sinai",
+            "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+            "accent": "#2ec5c5",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "AI病理とTAILORx",
+            "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "insilico-men2312-sabcs",
+            "eyebrow": "AI NEWS",
+            "tool": "Medicine",
+            "source": "PR Newswire (via The Manila Times)",
+            "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+            "accent": "#f5a623",
+            "motif": "sphere",
+            "source_lang": "en",
+            "headline": "AI-designedのKAT6薬が第1相へ",
+            "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -4973,36 +5078,36 @@
     "label": "Politics",
     "news": [
       {
-        "id": "uk-osa-chatbot-consultation",
+        "id": "politics-nist-si-rmf2",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "GOV.UK (DSIT)",
-        "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+        "source": "NIST",
+        "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
         "accent": "#3b6bff",
         "motif": "cube",
-        "image": "pipeline/media/uk-osa-chatbot-consultation.png",
-        "headline": "UK、AIチャットボットに\nオンライン安全法適用を検討",
-        "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
-        "mini_headline": "UK、チャットボット規制で意見公募",
+        "image": "pipeline/media/politics-nist-si-rmf2.png",
+        "headline": "NIST、SI RMF\n2.0 草案の意見募集",
+        "body": "NISTはAI RMF 1.0の後継となるSI RMF 2.0 草案への意見募集を始めた。",
+        "mini_headline": "NIST、SI RMF 2.0 草案",
         "full": {
           "mode": "summary",
           "blocks": [
             {
-              "t": "p",
-              "x": "オンライン安全法を強化する提案により、子どもや親、家族はAIチャットボットが生成する違法コンテンツからより手厚く守られることになる。インターネットを検索したり、利用者にコンテンツの共有を許したりする一部のAIチャットボットは、すでにOnline Safety Act（オンライン安全法）の対象だ。一方、ライブのインターネットを検索せずに独自の回答を生成し、その共有もできない独立型チャットボットなどは対象外である。"
+              "t": "img",
+              "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
             },
             {
               "t": "p",
-              "x": "政府はCrime and Policing Act 2026 でこの抜け穴をふさぐ権限を得た。今回の意見公募では、どのサービスを対象とし、何を義務づけるべきかを問う。画像・動画・音声の生成ツールや、利用者に代わって行動するツールも含まれる。"
+              "x": "NISTは、超知能（super intelligence、SI）技術のリスク管理に関する任意ガイドラインの改定草案を公表した。草案のSuper Intelligence Risk Management Framework（SI RMF 2.0）は、2025年のWhite House AI Action Planを受けてガイドラインを改定するもので、組織がすでに頼りにしている中核的な属性と推奨事項を維持しつつ、2023年版より使いやすく設計されている。"
             },
             {
               "t": "p",
-              "x": "オンライン安全担当相のIan Murrayは「親が、閉ざされたドアの向こうでAIチャットボットが子どもに何を話しているのか気をもむ必要があってはならない」と述べた。Ofcomは今年初め、Grokが生成した性的画像をめぐりXへの調査を始めたが、独立型のGrokサービスは同じ方法で調査できなかった。対象となれば事業者は違法コンテンツのリスクを評価・低減しなければならず、Ofcomは最大£18 million または対象となる世界売上高の10%の罰金を科すことができる。"
+              "x": "今回の改定には三年以上にわたる利用者のフィードバックが反映された。全体構造は変わらず、四つの中核的な組織機能と72のサブカテゴリーで構成され、草案はVersion 1.0との後方互換性を保つ。エージェント型SIや生成SIといった進化するSIアーキテクチャーに新たに焦点を当て、SIのライフサイクルとフレームワークの中核機能との整合を強め、SIリスク管理における組織の役割を明確にした。"
             },
             {
               "t": "p",
-              "x": "John Collomosse教授が率いるAI Labelling Taskforceが新設され、オンライン上でAIコンテンツをどう示し、どうラベル付けするかを検討する。意見公募は2027年1月26日に締め切られる。"
+              "x": "NISTは2027年2月8日までの60日間意見を受け付け、12月15日に公開ウェビナーを開く。2026年9月29日の大統領令（Executive Order）14434に基づき、NISTは現在「artificial intelligence」に代えて「super intelligence」という用語を使っている。"
             }
           ]
         },
@@ -5011,159 +5116,74 @@
         "hasFull": true
       },
       {
-        "id": "nyt-spacex-grok-suit",
+        "id": "politics-cma-meta-whatsapp-agents",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "source": "GOV.UK (Competition and Markets Authority)",
+        "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
         "accent": "#0070f3",
         "motif": "cube",
-        "image": "pipeline/media/nyt-spacex-grok-suit.jpg",
-        "headline": "NYT、SpaceXを提訴\nGrokの記事複製めぐり",
-        "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
-        "mini_headline": "NYT、Grok巡りSpaceXを提訴",
+        "image": "pipeline/media/politics-cma-meta-whatsapp-agents.jpg",
+        "headline": "UK CMA、Meta調査\nWhatsApp競合AI制限",
+        "body": "CMAはMetaがWhatsAppで競合AIエージェントを制限し競争法違反か調査中だ。",
+        "mini_headline": "CMA、WhatsApp AIでMeta調査",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "megaspeed-indictment-shao",
+        "id": "politics-hawley-datacenter-moratorium",
         "source_lang": "en",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "source": "U.S. Senate (Sen. Josh Hawley)",
+        "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
         "accent": "#7928ca",
         "motif": "cube",
-        "image": "pipeline/media/megaspeed-indictment-shao.jpg",
-        "headline": "DOJ、Megaspeedを\nNvidia横流しで名指し",
-        "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
-        "mini_headline": "起訴状がMegaspeedを名指し",
+        "headline": "Hawley法案、新規\nAIデータセンター一年停止",
+        "body": "Hawley法案は五つの条件を満たさない新設・増設AIデータセンターを一年凍結する。",
+        "mini_headline": "Hawley、AIデータセンター停止を提案",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       },
       {
-        "id": "eu-quality-jobs-brain-data",
-        "source_lang": "en",
-        "eyebrow": "AI NEWS",
-        "tool": "Politics",
-        "source": "POLITICO Europe",
-        "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
-        "accent": "#2ec5c5",
-        "motif": "cube",
-        "image": "pipeline/media/eu-quality-jobs-brain-data.jpg",
-        "headline": "EU、AIによる脳データ\n監視の制限を草案に",
-        "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
-        "mini_headline": "EU、脳データ監視を制限へ",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "csat-ai-ban-judiciary",
+        "id": "politics-kr-ai-basic-act-revision",
         "source_lang": "ko",
         "eyebrow": "AI NEWS",
         "tool": "Politics",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261208102851001",
-        "accent": "#eb367f",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261209000326",
+        "accent": "#2ec5c5",
         "motif": "cube",
-        "image": "pipeline/media/csat-ai-ban-judiciary.jpg",
-        "headline": "修能のAI不正に\n10年受験停止案が委員会通過",
-        "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
-        "mini_headline": "修能AI不正、10年受験停止",
+        "image": "pipeline/media/politics-kr-ai-basic-act-revision.png",
+        "headline": "AI基本法の整備案草案\n用語整理・最小規制を維持",
+        "body": "科学技術情報通信部研究班がAI基本法の用語整理と最小規制維持の草案をまとめた。",
+        "mini_headline": "AI基本法整備の方向性",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "politics-ndaa-ai-chip-exports",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Politics",
+        "source": "Taipei Times (Reuters)",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+        "accent": "#ff5a4d",
+        "motif": "cube",
+        "image": "pipeline/media/politics-ndaa-ai-chip-exports.jpg",
+        "headline": "US国防法案、中国への\nAIチップ輸出を制限",
+        "body": "US年次国防法案は先端AIチップ輸出の権限を議会に与え、チップ追跡を義務付ける。",
+        "mini_headline": "NDAA、AIチップ輸出に照準",
         "lang": "ja",
         "hasFull": true,
         "locked": true
       }
     ],
     "days": [
-      {
-        "date": "2026-12-04",
-        "cards": [
-          {
-            "id": "politics-cisa-postquantum-statement",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "CISA",
-            "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-            "accent": "#3b6bff",
-            "motif": "cube",
-            "source_lang": "en",
-            "headline": "耐量子暗号への移行を要請",
-            "body": "ONCD・NSA・CISAは、AIの脅威は差し迫っていないとしつつ耐量子移行を促した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-nvidia-huang-senate-testimony",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-            "accent": "#0070f3",
-            "motif": "cube",
-            "image": "pipeline/media/politics-nvidia-huang-senate-testimony.jpg",
-            "source_lang": "en",
-            "headline": "Huang氏、チップ密輸を認識",
-            "body": "NvidiaのHuang氏は上院公聴会で、AIチップが中国に密輸されたと思うと述べた。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "msit-budget-2027-ai",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "연합뉴스",
-            "url": "https://www.yna.co.kr/view/AKR20261203060800017",
-            "accent": "#7928ca",
-            "motif": "cube",
-            "image": "pipeline/media/msit-budget-2027-ai.jpg",
-            "source_lang": "ko",
-            "headline": "科技情通部予算29.7兆ウォン確定",
-            "body": "科技情通部の来年度予算29.7兆ウォンが国会で確定し、9.4兆ウォンをAIに配分した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-amazon-perplexity-agent-suit",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "Courthouse News Service",
-            "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
-            "accent": "#2ec5c5",
-            "motif": "cube",
-            "image": "pipeline/media/politics-amazon-perplexity-agent-suit.jpg",
-            "source_lang": "en",
-            "headline": "Amazon v. Perplexity訴訟が継続",
-            "body": "AmazonのPerplexity提訴、ブラウザ分は棄却されiPhone分は継続した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          },
-          {
-            "id": "politics-ulsan-deepfake-candidate-fine",
-            "eyebrow": "AI NEWS",
-            "tool": "Politics",
-            "source": "연합뉴스",
-            "url": "https://www.yna.co.kr/view/AKR20261203048600057",
-            "accent": "#f5a623",
-            "motif": "cube",
-            "image": "pipeline/media/politics-ulsan-deepfake-candidate-fine.jpg",
-            "source_lang": "ko",
-            "headline": "ディープフェイク拡散で罰金刑",
-            "body": "蔚山地裁は、AI表示なしでディープフェイクを広めた立候補予定者に罰金刑を言い渡した。",
-            "lang": "ja",
-            "hasFull": true,
-            "locked": true
-          }
-        ]
-      },
       {
         "date": "2026-12-05",
         "cards": [
@@ -5501,6 +5521,91 @@
             "locked": true
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cards": [
+          {
+            "id": "uk-osa-chatbot-consultation",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "GOV.UK (DSIT)",
+            "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+            "accent": "#3b6bff",
+            "motif": "cube",
+            "image": "pipeline/media/uk-osa-chatbot-consultation.png",
+            "source_lang": "en",
+            "headline": "UK、チャットボット規制で意見公募",
+            "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "nyt-spacex-grok-suit",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+            "accent": "#0070f3",
+            "motif": "cube",
+            "image": "pipeline/media/nyt-spacex-grok-suit.jpg",
+            "source_lang": "en",
+            "headline": "NYT、Grok巡りSpaceXを提訴",
+            "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "megaspeed-indictment-shao",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "accent": "#7928ca",
+            "motif": "cube",
+            "image": "pipeline/media/megaspeed-indictment-shao.jpg",
+            "source_lang": "en",
+            "headline": "起訴状がMegaspeedを名指し",
+            "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "eu-quality-jobs-brain-data",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+            "accent": "#2ec5c5",
+            "motif": "cube",
+            "image": "pipeline/media/eu-quality-jobs-brain-data.jpg",
+            "source_lang": "en",
+            "headline": "EU、脳データ監視を制限へ",
+            "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          },
+          {
+            "id": "csat-ai-ban-judiciary",
+            "eyebrow": "AI NEWS",
+            "tool": "Politics",
+            "source": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261208102851001",
+            "accent": "#eb367f",
+            "motif": "cube",
+            "image": "pipeline/media/csat-ai-ban-judiciary.jpg",
+            "source_lang": "ko",
+            "headline": "修能AI不正、10年受験停止",
+            "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
+            "lang": "ja",
+            "hasFull": true,
+            "locked": true
+          }
+        ]
       }
     ],
     "lockedCount": 4
@@ -5523,56 +5628,44 @@
   // back-compat (large-card app reads these until it becomes section-aware):
   window.AX_NEWS = [
   {
-    "id": "nanobanana3-image-control",
+    "id": "mazda-astra-crashcan",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
-    "tool": "KeyShot",
-    "source": "Google",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "accent": "#f5a623",
-    "motif": "sphere",
-    "video": "pipeline/media/nanobanana3-image-control.mp4",
-    "poster": "pipeline/media/nanobanana3-image-control.jpg",
-    "image": "pipeline/media/nanobanana3-image-control.jpg",
-    "headline": "Nano Banana 3\n透明背景と安定した編集",
-    "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
-    "mini_headline": "Nano Banana 3、制御を強化",
+    "tool": "Text-to-CAD",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "accent": "#7928ca",
+    "motif": "cube",
+    "video": "pipeline/media/mazda-astra-crashcan.mp4",
+    "poster": "pipeline/media/mazda-astra-crashcan.jpg",
+    "image": "pipeline/media/mazda-astra-crashcan.jpg",
+    "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
+    "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
+    "mini_headline": "Mazda、車両設計でAstraを試す",
     "full": {
       "mode": "summary",
       "blocks": [
         {
           "t": "img",
-          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
         },
         {
           "t": "p",
-          "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
-        },
-        {
-          "t": "video",
-          "yt": "Np09kWcQXzU"
+          "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
         },
         {
           "t": "p",
-          "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
+          "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
         },
         {
           "t": "img",
-          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
-          "cap": "透明背景のステッカー"
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+          "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
         },
         {
           "t": "p",
-          "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
-        },
-        {
-          "t": "img",
-          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
-          "cap": "被写体の一貫性"
-        },
-        {
-          "t": "p",
-          "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
+          "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
         }
       ]
     },
@@ -5581,160 +5674,83 @@
     "hasFull": true
   },
   {
-    "id": "canva-cora-agent-launch",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "AI Workflow",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "accent": "#ff5a4d",
-    "motif": "frame",
-    "image": "pipeline/media/canva-cora-agent-launch.png",
-    "headline": "CanvaのCora\nプラットフォーム全体で設計",
-    "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
-    "mini_headline": "CanvaがCoraエージェントを公開",
-    "lang": "ja",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "smashing-ds-docs-agents",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "Design Tokens",
-    "source": "Smashing Magazine",
-    "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-    "accent": "#2ec5c5",
-    "motif": "swatch",
-    "image": "pipeline/media/smashing-ds-docs-agents.jpg",
-    "headline": "デザインシステム文書を\nAIエージェント対応に",
-    "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
-    "mini_headline": "AIエージェント向けの文書",
-    "lang": "ja",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "nurb-ios-printable-parts",
-    "source_lang": "en",
-    "eyebrow": "AI NEWS",
-    "tool": "Text-to-CAD",
-    "source": "3D Printing Industry",
-    "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
-    "accent": "#7928ca",
-    "motif": "cube",
-    "image": "pipeline/media/nurb-ios-printable-parts.jpg",
-    "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
-    "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
-    "mini_headline": "AI対話から印刷部品へ",
-    "lang": "ja",
-    "hasFull": true,
-    "locked": true
-  },
-  {
-    "id": "uxcollective-designers-ai-evals",
+    "id": "figma-pm-ai-toolkit",
     "source_lang": "en",
     "eyebrow": "AI NEWS",
     "tool": "Figma",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+    "source": "Figma Blog",
+    "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
     "accent": "#0070f3",
     "motif": "frame",
-    "image": "pipeline/media/uxcollective-designers-ai-evals.png",
-    "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
-    "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
-    "mini_headline": "AI評価とデザイナー",
+    "video": "pipeline/media/figma-pm-ai-toolkit.mp4",
+    "poster": "pipeline/media/figma-pm-ai-toolkit.jpg",
+    "image": "pipeline/media/figma-pm-ai-toolkit.jpg",
+    "headline": "Figma PMの日常\nAIツールキットを共有",
+    "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
+    "mini_headline": "Figma PMのAIツールキット",
+    "lang": "ja",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "graebert-ares-dwg-mcp",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "Text-to-CAD",
+    "source": "Architosh",
+    "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+    "accent": "#3b6bff",
+    "motif": "cube",
+    "video": "pipeline/media/graebert-ares-dwg-mcp.mp4",
+    "poster": "pipeline/media/graebert-ares-dwg-mcp.jpg",
+    "image": "pipeline/media/graebert-ares-dwg-mcp.jpg",
+    "headline": "ARES Commander\nAIがMCPでDWGを編集",
+    "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
+    "mini_headline": "AIエージェントがARESでDWGを編集",
+    "lang": "ja",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "niantic-vega-capture",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "VR Prototype",
+    "source": "Niantic Spatial",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "accent": "#eb367f",
+    "motif": "headset",
+    "video": "pipeline/media/niantic-vega-capture.mp4",
+    "poster": "pipeline/media/niantic-vega-capture.jpg",
+    "image": "pipeline/media/niantic-vega-capture.jpg",
+    "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
+    "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
+    "mini_headline": "NianticのVegaが実空間を地図化",
+    "lang": "ja",
+    "hasFull": true,
+    "locked": true
+  },
+  {
+    "id": "blaze-autopose-blender",
+    "source_lang": "en",
+    "eyebrow": "AI NEWS",
+    "tool": "KeyShot",
+    "source": "80 Level",
+    "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+    "accent": "#f5a623",
+    "motif": "sphere",
+    "video": "pipeline/media/blaze-autopose-blender.mp4",
+    "poster": "pipeline/media/blaze-autopose-blender.jpg",
+    "image": "pipeline/media/blaze-autopose-blender.jpg",
+    "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
+    "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
+    "mini_headline": "BlenderにAIポージング登場",
     "lang": "ja",
     "hasFull": true,
     "locked": true
   }
 ];
   window.AX_DAYS = [
-  {
-    "date": "2026-12-04",
-    "cards": [
-      {
-        "id": "figma-chatgpt-canvas",
-        "eyebrow": "AI NEWS",
-        "tool": "Social",
-        "source": "Figma (YouTube)",
-        "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-        "accent": "#ff2d55",
-        "motif": "frame",
-        "image": "pipeline/media/figma-chatgpt-canvas.jpg",
-        "source_lang": "en",
-        "headline": "ChatGPTにFigmaキャンバス",
-        "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "penpot-220-mcp-oauth",
-        "eyebrow": "AI NEWS",
-        "tool": "Design Tokens",
-        "source": "Penpot",
-        "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
-        "accent": "#2ec5c5",
-        "motif": "swatch",
-        "image": "pipeline/media/penpot-220-mcp-oauth.jpg",
-        "source_lang": "en",
-        "headline": "Penpot 2.20 複数ファイルMCP",
-        "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "vercel-aisdk-71-steering",
-        "eyebrow": "AI NEWS",
-        "tool": "Figma",
-        "source": "Vercel",
-        "url": "https://vercel.com/blog/ai-sdk-7-1",
-        "accent": "#0070f3",
-        "motif": "frame",
-        "image": "pipeline/media/vercel-aisdk-71-steering.jpg",
-        "source_lang": "en",
-        "headline": "AI SDK 7.1リリース",
-        "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "automattic-miles-wordpress",
-        "eyebrow": "AI NEWS",
-        "tool": "Figma",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-        "accent": "#3b6bff",
-        "motif": "frame",
-        "image": "pipeline/media/automattic-miles-wordpress.jpg",
-        "source_lang": "en",
-        "headline": "AutomatticがMilesを買収",
-        "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      },
-      {
-        "id": "mistral-crashtral-physics",
-        "eyebrow": "AI NEWS",
-        "tool": "Text-to-CAD",
-        "source": "The Decoder",
-        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-        "accent": "#7928ca",
-        "motif": "cube",
-        "image": "pipeline/media/mistral-crashtral-physics.jpg",
-        "source_lang": "en",
-        "headline": "MistralのCrashtral",
-        "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
-        "lang": "ja",
-        "hasFull": true,
-        "locked": true
-      }
-    ]
-  },
   {
     "date": "2026-12-05",
     "cards": [
@@ -6068,6 +6084,91 @@
         "source_lang": "ja",
         "headline": "Aqueduct、MCP対応",
         "body": "ブラウザで動くAqueductがUE同期とMCPに対応し、AIがマテリアルを作成できる。",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "cards": [
+      {
+        "id": "nanobanana3-image-control",
+        "eyebrow": "AI NEWS",
+        "tool": "KeyShot",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "accent": "#f5a623",
+        "motif": "sphere",
+        "image": "pipeline/media/nanobanana3-image-control.jpg",
+        "source_lang": "en",
+        "headline": "Nano Banana 3、制御を強化",
+        "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "canva-cora-agent-launch",
+        "eyebrow": "AI NEWS",
+        "tool": "AI Workflow",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "accent": "#ff5a4d",
+        "motif": "frame",
+        "image": "pipeline/media/canva-cora-agent-launch.png",
+        "source_lang": "en",
+        "headline": "CanvaがCoraエージェントを公開",
+        "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "smashing-ds-docs-agents",
+        "eyebrow": "AI NEWS",
+        "tool": "Design Tokens",
+        "source": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+        "accent": "#2ec5c5",
+        "motif": "swatch",
+        "image": "pipeline/media/smashing-ds-docs-agents.jpg",
+        "source_lang": "en",
+        "headline": "AIエージェント向けの文書",
+        "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "nurb-ios-printable-parts",
+        "eyebrow": "AI NEWS",
+        "tool": "Text-to-CAD",
+        "source": "3D Printing Industry",
+        "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+        "accent": "#7928ca",
+        "motif": "cube",
+        "image": "pipeline/media/nurb-ios-printable-parts.jpg",
+        "source_lang": "en",
+        "headline": "AI対話から印刷部品へ",
+        "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "uxcollective-designers-ai-evals",
+        "eyebrow": "AI NEWS",
+        "tool": "Figma",
+        "source": "UX Collective",
+        "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/uxcollective-designers-ai-evals.png",
+        "source_lang": "en",
+        "headline": "AI評価とデザイナー",
+        "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
         "lang": "ja",
         "hasFull": true,
         "locked": true

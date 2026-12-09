@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "movies",
   "items": [
     {
-      "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
-      "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
-      "source": "CG Channel",
-      "published_iso": "2026-12-07",
-      "og_image": null,
-      "excerpt": "Naughty Dog principal character TD Mauro Lopez released ML Motion Inbetweener, a free local AI add-on for Maya and Blender that generates motion between blocked key poses, with path drawing and style controls so animators keep creative control.",
+      "title": "‘Searching’ Filmmaker Timur Bekmambetov Launches AI Filmmaking Platform Stanislavsky",
+      "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+      "source": "Deadline",
+      "published_iso": "2026-12-09T15:00:00+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+      "excerpt": "Bekmambetov's Stanislavsky leaves a nine-month private beta used by several Hollywood studios and opens to film professionals on an invite-only basis. It breaks an uploaded screenplay into scenes, characters and locations, generates briefs per department, lets each crew member virtually realize their work, and exports to Premiere Pro, Resolve and Final Cut.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Free, local AI tool animators can install today; keeps key poses under artist control."
+      "rationale": "New platform out of beta: script breakdown into per-department briefs, with export to Premiere, Resolve and Final Cut. Crews can put it into their pre-production now."
     },
     {
-      "title": "Boris FX releases SynthEyes 2027",
-      "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
-      "source": "CG Channel",
-      "published_iso": "2026-12-06",
-      "og_image": null,
-      "excerpt": "Boris FX SynthEyes 2027 adds Head Track ML, an AI system that tracks every human head in a shot and generates an animated mesh, plus a SyMCP server for controlling the matchmove tool from AI assistants and a COLMAP exporter for Gaussian splat training.",
+      "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+      "source": "Engadget",
+      "published_iso": "2026-12-08T23:00:16+00:00",
+      "og_image": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/l-intro-1796770623.jpg",
+      "excerpt": "YouTube has opened its likeness-detection tool, which finds AI deepfakes of a person's face so they can request takedowns, to anyone with an account via the mobile app. Previously it was limited to Partner Program creators.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "Shipping VFX release: ML head tracking, MCP control and splat export change matchmove workflows now."
+      "rationale": "Concrete rollout: likeness protection now covers every YouTube account, which actors and filmmakers can enroll in today."
     },
     {
-      "title": "Vidu Releases S3 Video Models With Limits on Who Can Use Them",
-      "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
-      "source": "The Defiant",
-      "published_iso": "2026-12-07T15:33:28Z",
-      "og_image": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85",
-      "excerpt": "ShengShu released its Vidu S3 family of real-time 1080p video models; developers can run the avatar and video-editing models offline on their own hardware, but the license excludes the US and other markets without written permission.",
+      "title": "This CEO Wants to Pay Studios Like Disney’s Pixar for AI-Based Content Without Asking Permission First. Will It Work? (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
+      "source": "Variety",
+      "published_iso": "2026-12-09T14:00:00+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=563&crop=1",
+      "excerpt": "Arcos Labs (Nelson Chu, VN platform) says it sent unsolicited four-figure 'style royalty' checks to Pixar, A24 and Studio Ghibli based on user generations that imitate their looks, hoping to head off legal action. A source at A24 says it received no check and has never dealt with the company.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "New real-time, locally runnable video model family; the regional license limit matters to anyone planning to use it."
+      "rationale": "New, contested attempt to pay studios 'style royalties' for AI imitation. It tests how studio aesthetics might be licensed."
     },
     {
-      "title": "Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio",
-      "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
-      "source": "Deadline",
-      "published_iso": "2026-12-08T14:00:00+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000",
-      "excerpt": "Deadline reveals microdrama platform Holywater has launched an AI content studio, Holywater Tech Pictures, to develop series, films and short-form content with generative AI for its own My Muse platform and third parties, and has exited AI-assisted VFX firm Jeynix.",
+      "title": "The Microdrama Gold Rush Is Already Over | Analysis",
+      "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
+      "source": "TheWrap",
+      "published_iso": "2026-12-09T14:00:00+00:00",
+      "og_image": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg",
+      "excerpt": "Leading Chinese microdrama companies, including ReelShort, GoodShort and DramaBox, are shifting their output and monetization to AI-generated series, and live-action vertical productions are drying up for actors and crews.",
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "New launch: Holywater opens a generative-AI production studio for series, films and microdramas."
+      "rationale": "Reports that AI series are replacing live-action microdrama shoots at the biggest platforms. This changes where vertical crews find work."
     },
     {
-      "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children's Platform Goodwatch, Billing It the AI 'Disney or Netflix' (EXCLUSIVE)",
-      "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
-      "source": "Variety",
-      "published_iso": "2026-12-08T15:00:00+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=563&crop=1",
-      "excerpt": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it's found the AI version of Netflix for kids.",
+      "title": "Meet the AI Startup A Surprising Number of Hollywood Power Players Believe In",
+      "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-09T20:29:51+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+      "excerpt": "Legend, an AI tool from the Gen Z founder of Lore, predicts how audience segments will react to specific characters and scenes, for example whether an 'Avengers: Doomsday' cameo warrants more lines or marketing spend. Investors include people at Range Media Partners and Village Global.",
       "tool": "Movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "New product launch: an AI-native kids' streaming platform, which shows AI-made content moving into distribution."
+      "rationale": "New AI tool that predicts audience reactions to individual characters and scenes, used to steer lines and marketing spend. Fills an analytics slot nothing else in the pool covers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/": {
+      "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/": {
         "verdict": "new",
-        "nearest": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+        "nearest": "https://www.broadcastnow.co.uk/tech-innovation/screenweaver-adds-ai-powered-production-platform-to-script-editor/5222724.article",
         "new_action": ""
       },
-      "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/": {
+      "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/": {
         "verdict": "new",
-        "nearest": "https://www.cgchannel.com/2026/11/boris-fx-releases-silhouette-2027/",
+        "nearest": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
         "new_action": ""
       },
-      "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them": {
+      "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/": {
         "verdict": "new",
-        "nearest": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+        "nearest": "https://variety.com/2026/film/global/docmakers-archive-sale-ai-training-dos-and-donts-1236951760/",
         "new_action": ""
       },
-      "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/": {
+      "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/": {
         "verdict": "new",
         "nearest": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
         "new_action": ""
       },
-      "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/": {
+      "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/": {
         "verdict": "new",
-        "nearest": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped under the binding brief: #11 World Labs Atlas (already carded), #15 Tripo H3.5 (carded 11-18 design), #17 Lepoly (assigned to games). Dropped as follow-ups with no new action: #6 Scott Caan and #7 Sarandos on Cliff Booth (commentary on the Fincher AI story carded 11-22 and 12-01); #8 Dear Upstairs Neighbors making-of (extra reporting on the 09-29 card, no new release); #5 PGA nominees (AI only incidental, and the short overlaps #8). Skipped as weak or commentary: #2 Utopai profile (feature, no new release); #4 Harry Potter no-AI statement (similar to the 12-08 Feige card); #13 Verge AI paranoia (opinion); #14 Sony firmware hacks (AI incidental); #16 Seoul DDP screening (local event). SynthEyes 2027 is a different product from the 11-24 Silhouette 2027 card, so it is new. Limitation: the curator has only Read, so published_urls.json (5.6k lines) could not be exact-grepped across sections. The orchestrator should scan archive for 'Vidu S3', 'SynthEyes', 'ML Motion Inbetweener', 'Holywater', 'TrueShort/Goodwatch' before roll."
+    "note": "Dropped under the binding brief: #2 Born of the Tide (same Kling Tanka/'Danjia' film carded 12-08, sedaily); #13 Nano Banana 3 in Flow (follow-up to 12-09 design Nano Banana 3, assigned away from movies). Dropped as follow-ups with no new action: #8 IndieWire exec analysis and #9 Sarandos remarks (commentary on the Feige card from 12-08 and the Fincher/Cliff Booth cards from 11-22 and 12-01); #7 Munmu VFX making-of (extra reporting on the 11-13 card, no new release). Skipped as weak or overlapping: #4 Variety NetShort microdrama (overlaps the TheWrap microdrama pick, and Variety would have a second card); #6 THR pin-ups commentary; #11 Mylod no-AI statement; #14 Dystopian Studios launch (saturated angle); #15 Autodesk vendor piece. Limitation: the curator has only Read, so published_urls.json could not be exact-grepped across sections. The orchestrator should scan the archive for 'Stanislavsky', 'likeness detection' (YouTube; possible earlier politics/gadgets card on an earlier expansion, but opening it to all accounts is a new rollout), 'Arcos Labs', 'Legend'/'Lore' and 'ReelShort AI' before roll."
   }
 }

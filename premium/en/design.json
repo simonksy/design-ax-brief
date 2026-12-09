@@ -15613,6 +15613,138 @@
           "x": "Conceptual iterations with Runway are 25–30% faster. The hours saved are reinvested into more variations, more films per project and more projects per team."
         }
       ]
+    },
+    "design/figma-pm-ai-toolkit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "On the podcast “How I AI,” Figma PM Ezra Mechaber told host Claire Vo about PM OS, a shared AI toolkit of 31 skills he helped build for PMs at Figma with Lawrence Luk and Jinen Kamdar. It started as a simple repo told: “You’re the PM’s chief of staff. You know their work.” Every PM can download the same setup, and an offsite had every PM install it, hack on it and roast it. Engineering managers and data scientists now use their own versions."
+        },
+        {
+          "t": "p",
+          "x": "Favorite skills include an org-chart lookup that adds the right reviewers to docs, a “what’s up” skill Ezra ran six times a day to pull outstanding decisions from Slack, a FigJam workshop-template builder using the Figma MCP server, and a coaching skill grounded in the career ladder."
+        },
+        {
+          "t": "p",
+          "x": "Working mostly in Codex, Ezra gives the agent its own test account to run bug bashes from FigJam instructions and write results back to the board. He also prototyped a writing assistant on the model Jev that fills “TK” gaps and supports claims from your library whenever you stop typing. When AI misbehaves, he says, it’s usually poor instructions: start a new conversation and move on."
+        }
+      ]
+    },
+    "design/graebert-ares-dwg-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+          "cap": "ARES Commander 2027 with MCP server. Using Claude, you can direct ARES Commander to fully model and produce a 3D bicycle from a dimensioned, 2D-only technical product sheet and image."
+        },
+        {
+          "t": "p",
+          "x": "Germany's Graebert announced new AI technologies for ARES Commander, its DWG CAD rival to AutoCAD. Its four-pillar strategy ranges from AI agents that edit and create 2D and 3D DWG geometry from natural language, images, PDFs and hand sketches to enterprise-scale automation."
+        },
+        {
+          "t": "p",
+          "x": "In seven examples, Claude connected via MCP built a 3D DWG bicycle model from dimensioned 2D drawings in about 20 minutes, turned a floor-plan image into a full DWG plan with sections and interior views, set up a product configurator, and produced a topographic site survey from satellite imagery in 40 minutes."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+          "cap": "ARES Commander can take a satellite image paired with ingested survey data and produce a full topographical site survey drawing— with tree data, schedules, site sections, and more—in 40 minutes."
+        },
+        {
+          "t": "p",
+          "x": "The pillars: the A3 built-in assistant; desktop MCP connectors released this fall supporting Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop and GitHub Copilot; upcoming cloud MCP connectors for ARES Kudo, where agents can work on multiple drawings without a human; and ARES Neo, an automation server rolling out in Q1 2027."
+        },
+        {
+          "t": "video",
+          "yt": "5B99TQsEWzI"
+        }
+      ]
+    },
+    "design/niantic-vega-capture": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Niantic Spatial introduced Vega, its foundation model for physical AI, built to reconstruct customers' sites at metric scale and precisely locate machines within them. It reconstructs spaces 15× faster than the previous state of the art — a minute of 360° video in one minute, a 25-acre drone survey in under two minutes — and a 15-billion-Gaussian splat of San Francisco was built in a weekend."
+        },
+        {
+          "t": "p",
+          "x": "Vega works feed-forward and starts with geometry, producing an accurate 3D mesh alongside Gaussian splats. The same weights handle phone, 360°, drone and underwater capture. On HorizonGS it ran 16× faster than Spirula, with LPIPS 0.152 after refinement. Rescanning sites often builds a 4D picture of change."
+        },
+        {
+          "t": "p",
+          "x": "For localization, Vega compiles a scan into a compact neural map in seconds, posts the lowest mean positioning error across five benchmarks, ranks first on map-free relocalization (0.29 m), matches street-level images to aerial maps and beats GPS in urban canyons. Early results make sites searchable in plain text. Vega is available through custom integrations, with general availability planned for January 2027."
+        }
+      ]
+    },
+    "design/blaze-autopose-blender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Blaze AutoPose feels similar to HumanIK, but uses an AI-driven approach that the developer compares more closely to Cascadeur's AutoPosing directly in Blender. It doesn't generate motion from a prompt: instead of manually adjusting individual bones, you grab and move parts of a character and the system adjusts the rest of the body. You can keyframe the results or record a posing session to create animations."
+        },
+        {
+          "t": "p",
+          "x": "With minimal setup it is compatible with Rigify, Auto-Rig Pro, Mixamo and custom humanoid rigs, applying results to the rig's FK controllers. AutoPose 2.0 adds Puppet Mode, an improved posing model for better reach and more natural poses, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens and a Pose Library."
+        },
+        {
+          "t": "video",
+          "yt": "6PpnXDudmHc"
+        },
+        {
+          "t": "p",
+          "x": "Limits: it runs on the CPU, doesn't support non-humanoid rigs, fingers or facial controls, and allows up to 16 constraint slots. It requires Blender 4.5 or newer; finger support is planned for version 2.5 as a free update."
+        }
+      ]
+    },
+    "design/nanobanana3-image-control": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It introduces more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
+        },
+        {
+          "t": "video",
+          "yt": "Np09kWcQXzU"
+        },
+        {
+          "t": "p",
+          "x": "Nano Banana 3 uses spatial understanding to isolate objects from a simple tap, doodle, or prompt, and can split a flat image into separate layers: the background, the objects, and the text. Request SVG outputs in the API or Google Flow for live editable text and scene-aware effects."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+          "cap": "Stickers with transparent backgrounds"
+        },
+        {
+          "t": "p",
+          "x": "Improvements include multi-turn consistency, subject consistency, text rendering and localization, native 1K and 2K outputs with options to upscale up to 4K and 8K, and brand and style control using multiple reference images."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+          "cap": "Subject consistency"
+        },
+        {
+          "t": "p",
+          "x": "Integrations are rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine. Every image generated or edited with Nano Banana 3 carries an imperceptible SynthID watermark and C2PA Content Credentials. It is rolling out globally starting today in the Gemini app, Google Search, Google Flow, the Gemini API and Google AI Studio."
+        }
+      ]
     }
   }
 }

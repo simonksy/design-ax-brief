@@ -14583,6 +14583,146 @@
           "x": "这波反弹紧随Fortnite史上最盛大的周末而来：超过1900万名玩家参与了Out of Time活动，创下其同时在线人数峰值纪录。Sweeney曾在10月称，Valve和Steam的AI内容披露是一种“政治行为”。"
         }
       ]
+    },
+    "games/hiddendoor-narrative-worldmodel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/image-2.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door刚刚推出新的叙事世界模型，让娱乐工作室把自己的知识产权变成游戏、故事和角色聊天，粉丝可以在所有者设定的规则内参与塑造。这家纽约公司正把该平台推介给电影和TV工作室、图像小说出版商以及其他IP持有者——他们希望粉丝投入自己的世界，同时又不失去对这些世界的掌控。"
+        },
+        {
+          "t": "p",
+          "x": "首席产品官兼联合创始人Matt Brandwein表示：“如果你在游戏里帮助了一个角色，它会在下一个故事里记得你。”CEO兼联合创始人Hilary Mason将这一模型形容为“故事的物理学”。Mason说：“它了解一个特定的世界，了解其中的角色、地点、关系和秘密，也知道故事通常会如何展开。”"
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door表示，其模型与通用前沿模型有三点不同：一是为在持续的多次会话中保持故事连贯而设计，会追踪世界状态并规划故事节拍；二是版权方可通过世界规则、内容成熟度设置和作者控制来掌控正典；三是使用为故事微调的专用模型，比前沿模型更小、更快，让工作室负担得起面向大量受众运营消费级产品。"
+        },
+        {
+          "t": "p",
+          "x": "该公司最近还推出了Atlas Studio，创作者可以在这个中心构建、发布和分享自己的故事世界，可通过API或Hidden Door MCP使用；后者让AI助手能够调用Atlas Studio的工具。"
+        }
+      ]
+    },
+    "games/games-shortcut-finder-playtest-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "一项研究发布了一套系统，可自动、高速地对3D障碍游戏进行试玩测试，查找是否存在设计之外的捷径。由斯坦福大学及Roblox Corporation的Zander Majercik担任第一作者的研究团队论文《Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries》，在12月1日至4日举行的国际会议“SIGGRAPH Asia”上发表。"
+        },
+        {
+          "t": "p",
+          "x": "在游戏制作中，确认“游戏会以何种方式被通关”仍在很大程度上依赖人工试玩测试。为此，研究团队提出了扩展现有探索算法“Go-Explore”的“Go-Explore Policy-Selection”。它根据起点与终点、必经地点、禁止通过的区域、跳跃次数和时间限制等条件寻找通关方法，并把在程序化生成的关卡中经过强化学习的AI的行为也纳入探索。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-001-1080x369.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "系统利用可进行GPU模拟的引擎“Madrona”，把结果以3D轨迹的形式绘制在《Roblox》中。它可并行探索多达8000个案例，测试效率约为60fps实时游玩的1万4000倍，仅用10秒就能模拟累计约39小时的游戏过程。"
+        },
+        {
+          "t": "p",
+          "x": "在作者的实验中，系统发现玩家可以违背设计意图跳过墙顶；在把墙加高的修改之后，又再次确认已无法通关。据称，系统给出的通关方法，人类测试员全部都能复现。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-002-1080x719.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "由于该方法是在专用模拟器上复现游戏行为，未必能检测出利用实际游戏特有漏洞的攻略方式。尽管如此，发现开发者意想不到的“捷径”并在必要时将其堵上的工作，应当可以变得更高效。"
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483703-header.jpg",
+          "cap": "＊图中排名第1的玩家曾自称借助AI挑战排位赛，并在多个职业的评分中拿下第1"
+        },
+        {
+          "t": "p",
+          "x": "Cygames于12月9日公布了《Shadowverse: Worlds Beyond》中借助AI进行游戏的应对方针。无论排位赛还是大赛，所有对战中都禁止借助外部工具进行判断辅助或自动操作。为降低疑似使用外部工具的对战频率，官方将采取事前预防措施，并通过事后调查对相关用户实施处罚。具体检测手段不会公开，以免被用作规避参考。"
+        },
+        {
+          "t": "p",
+          "x": "在本作的排位赛中，一名自称从12月起借助AI挑战排位赛的玩家，在多个职业的评分中登上第1。社交平台（SNS）上围绕AI使用的是非以及对线上大赛的担忧引发讨论，运营团队曾于12月6日表示正在核实情况。"
+        },
+        {
+          "t": "p",
+          "x": "关于线上大赛，如何应对对战中借助外部工具获得判断辅助的行为已成为重大课题，而且有时难以确保足够的监管，因此运营团队将对2027年以后的各项线上大赛进行研究，包括是否继续举办。此外，直播、通话以及面对面的评论和交谈等不属于外部工具，除大赛等明确禁止的场合外不受禁止。"
+        }
+      ]
+    },
+    "games/drunken-goddess-reflux-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/drunken-goddess-reflux-player-count.jpg?width=1200&quality=60&format=auto"
+        },
+        {
+          "t": "p",
+          "x": "Drunken Goddess Reflux于12月8日创下109,934名同时在线玩家的峰值。此前，开发者担心有人会在发售前用AI抄袭这款游戏，因此取消了公开试玩版。"
+        },
+        {
+          "t": "p",
+          "x": "这款售价$4.99的Steam游戏在日本名为Pukey Goddess Shot Trick，玩家要在地狱中与名为Femme Soule的恶魔拼酒。每只小酒杯里的酒精含量各不相同，目标是在自己失去灵魂之前，让Femme先把她的灵魂吐出来。"
+        },
+        {
+          "t": "p",
+          "x": "Alliance Arts原计划在10月19日为Steam Next Fest推出试玩版。在提出有人可能利用AI或其他工具复刻游戏的呈现方式和玩法机制的担忧后，工作室改为举行有限的线上游戏测试。团队还表示，缺乏资源来执行原计划中对公开试玩版录像分享的限制。"
+        },
+        {
+          "t": "p",
+          "x": "发售前一周，Alliance Arts警告称，有非官方的Google Play应用未经许可使用游戏图片。Automaton West发现至少两款冒充该游戏的应用，Alliance Arts表示已联系Google。"
+        },
+        {
+          "t": "p",
+          "x": "据Gamer发布的上市信息，Drunken Goddess Reflux于12月3日突破一百万个Steam愿望单。SteamDB也显示，它在发售当天登上Steam畅销榜第1名。"
+        },
+        {
+          "t": "p",
+          "x": "以WHO YOU为名活动的总监Fuyuki Hayashi表示，游戏玩法的灵感来自Buckshot Roulette和Inscryption，画面风格则参考了Hazbin Hotel和Helltaker。"
+        }
+      ]
+    },
+    "games/games-roblox-build-us": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "插图：The Verge"
+        },
+        {
+          "t": "p",
+          "x": "已有超过1.3M 名玩家使用Roblox的Build功能发布了超过300,000款游戏。"
+        },
+        {
+          "t": "p",
+          "x": "Roblox的Build功能让用户通过AI提示词在手机上制作游戏，今天起在US推出。据发言人Sophie Jennings介绍，完成年龄验证的9岁及以上玩家均可使用该工具。"
+        },
+        {
+          "t": "p",
+          "x": "Roblox今年早些时候发布Build，最初在New Zealand以alpha版形式提供。此后该工具扩展到Canada、Singapore、Serbia和Thailand等更多国家，公司称已有超过1.3M 名玩家用它发布了超过300,000款游戏。Roblox计划于2027年在全球推出Build。"
+        },
+        {
+          "t": "p",
+          "x": "Build是近来上市的众多AI-powered游戏制作工具之一。Google目前提供两款——十月推出的Google Playground和上周发布的Pillowfort——并与Unity合作打造了Unity Spark工具。Meta也在开发名为Horizon Create的游戏制作手机应用，该应用已于9月开启抢先体验。"
+        }
+      ]
     }
   }
 }

@@ -104,6 +104,146 @@
           "x": "WAG se ha propuesto como borrador del IETF, coescrito por ingenieros de Anthropic, Defakto, Okta, OpenAI y Ping Identity. Está en beta pública en Claude Tag y en beta privada en Claude Managed Agents."
         }
       ]
+    },
+    "develop/jetbrains-kite-slack-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
+        },
+        {
+          "t": "p",
+          "x": "Hoy abrimos el Early Access Program de Kite, un agente de AI en Slack para equipos de software. Kite aprende cómo construye software su equipo a partir del código, los canales y los tickets, y aplica ese contexto a cada tarea."
+        },
+        {
+          "t": "p",
+          "x": "Kite toma la iniciativa: actúa según los eventos y la monitorización que se configuren sin esperar a que lo etiqueten, avanza por su cuenta en los siguientes pasos y asume tareas recurrentes como un resumen matutino. El equipo decide a qué tiene acceso Kite y qué puede hacer."
+        },
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_demo_short_1600.gif"
+        },
+        {
+          "t": "p",
+          "x": "Basta con etiquetar a Kite en un hilo; no hace falta redactar antes un ticket. Kite trabaja en su propio ordenador en la nube con el harness elegido en Air: Junie, Claude Code o Codex. Inspecciona el código, prepara el cambio, abre la pull request y atiende los comentarios de la revisión. Para trabajos de ingeniería más pesados, puede iniciar una tarea en la nube de Air."
+        },
+        {
+          "t": "p",
+          "x": "Kite forma parte de JetBrains Air y utiliza la configuración, los permisos y la facturación de Air; los administradores pueden fijar cuotas y ver el consumo de créditos por disparador. El Early Access Program está abierto a todos los clientes empresariales de JetBrains, y el uso se factura mediante créditos de JetBrains AI."
+        }
+      ]
+    },
+    "develop/paypal-mcp-gateway-scale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
+        },
+        {
+          "t": "p",
+          "x": "PayPal ha creado una pasarela empresarial de Model Context Protocol (MCP) que conecta casi 200 servidores MCP activos y 3,318 herramientas invocables. La pasarela ha gestionado más de 3.6 millones de llamadas a herramientas, según el equipo de ingeniería de PayPal. Centraliza la conectividad, la identidad, la autorización y el descubrimiento de herramientas, y mantiene los permisos específicos de cada llamante en los servicios posteriores."
+        },
+        {
+          "t": "p",
+          "x": "Los clientes se autentican una sola vez en la pasarela, que traslada la identidad de la solicitud durante el descubrimiento y la ejecución. Los usuarios inician sesión mediante SSO empresarial, mientras que los agentes usan políticas de acceso de alcance más limitado, y la pasarela puede instalarse con un solo clic en las herramientas de AI compatibles."
+        },
+        {
+          "t": "img",
+          "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/paypal-mcp-gateway-tool/en/resources/1Screenshot%202026-11-27%20at%207.01.49%E2%80%AFPM-1795835844513.png",
+          "cap": "Arquitectura de la pasarela MCP de PayPal (Source: PayPal Blog Post)"
+        },
+        {
+          "t": "p",
+          "x": "El acceso se comprueba durante el descubrimiento y se vuelve a validar antes de la ejecución. El registro de servidores incluye comprobaciones de origen y dependencias, así como la inspección de los metadatos de las herramientas en busca de descripciones engañosas o contenido oculto. \"Reenviar solicitudes fue la parte fácil. La identidad, la autorización y la incorporación nos llevaron la mayor parte del tiempo.\""
+        },
+        {
+          "t": "p",
+          "x": "En lugar de exponer miles de esquemas de herramientas a un modelo, PayPal ofrece dos metaherramientas: tool_search, que usa búsqueda semántica para devolver las herramientas relevantes disponibles para quien llama, y execute_tool, que ejecuta la herramienta elegida tras volver a comprobar la autorización."
+        }
+      ]
+    },
+    "develop/github-malicious-repos-agent-configs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Los atacantes manipularon las métricas de popularidad de GitHub para atraer a los usuarios a descargar malware que roba credenciales, en una campaña con más de 3,500 repositorios, según la empresa de ciberseguridad Socket. En la campaña participaron más de 350 cuentas de GitHub; cerca del 95% de los repositorios se crearon en 22 horas entre el 24 y el 25 de noviembre."
+        },
+        {
+          "t": "p",
+          "x": "Los repositorios ofrecían lo que parecía software de juegos y herramientas para ejecutar AI en local. Las descargas entregaban Mops Stealer en archivos comprimidos protegidos con contraseña para eludir el análisis automatizado. El malware busca las credenciales guardadas por navegadores y herramientas de acceso a red, incluidos clientes VPN, y copia por completo las carpetas de configuración locales de Claude Code de Anthropic, Codex de OpenAI y Gemini CLI de Google."
+        },
+        {
+          "t": "p",
+          "x": "Los archivos maliciosos se habían descargado al menos 2,446 veces. Los archivos de configuración robados a los asistentes de programación con AI podrían contener tokens de autenticación que los atacantes podrían usar para acceder a esos servicios. \"El portátil de un desarrollador es un llavero para el resto de la empresa\", dijo Lalit Rawat, CISO de Kanerika."
+        },
+        {
+          "t": "p",
+          "x": "Los expertos recomiendan revocar las sesiones y rotar las claves tras una infección, usar tokens de corta duración y alcance limitado, y mantener un inventario de las herramientas y agentes de AI y de su acceso a los recursos corporativos. \"Haz que el camino seguro sea el camino rápido\", dijo Rawat."
+        }
+      ]
+    },
+    "develop/alpine-linux-ai-code-policy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "Ha llegado Alpine Linux 3.25 y, tras ella, una incorporación que puede resultar polémica: una política que permite explícitamente las contribuciones AI-assisted (asistidas por AI)."
+        },
+        {
+          "t": "p",
+          "x": "A los colaboradores se les indica: \"No acrediten a las herramientas de AI en los mensajes de commit mediante Co-authored-by, Assisted-by o atribuciones similares\". Hasta ahora Alpine Linux no tenía una política explícita en ningún sentido, y mantenedores y colaboradores han debatido con intensidad cuál es la postura correcta. Ariadne Conill, desarrolladora de Alpine y Nura, publicó en Mastodon en mayo que, si Alpine Linux no bloqueaba el código de LLM, podría plantearse hacer un fork de la distribución."
+        },
+        {
+          "t": "p",
+          "x": "La versión 3.25 actualiza paquetes importantes como PostgreSQL 19 y usa el kernel 7.3. Una de las distribuciones derivadas más visibles de Alpine es Nura, el Linux para smartphones antes conocido como postmarketOS. La política de AI de Nura adopta el enfoque contrario: prohíbe las contribuciones AI-generated y recomendar herramientas de AI generativa para resolver problemas dentro de su comunidad."
+        }
+      ]
+    },
+    "develop/develop-copilot-fusion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+          "cap": "Copilot CLI con Copilot Fusion en el selector de modelos junto a sus 3 niveles de esfuerzo."
+        },
+        {
+          "t": "p",
+          "x": "Una tarea de programación de una hora puede requerir cientos de llamadas a modelos. La mayoría son rutinarias; unas pocas deciden si la tarea sale bien. GitHub Copilot Fusion, surgido de la vista previa de investigación Project HydraFusion, ya está disponible de forma general en todos los planes de Copilot. Se elige un nivel de esfuerzo (Standard, High o Max) y, en cada turno, Copilot Fusion decide qué modelos usar, cómo colaboran y cuánto debe razonar cada uno."
+        },
+        {
+          "t": "p",
+          "x": "En lugar de elegir un solo modelo, elige un plan: Single (un modelo se ocupa del turno), Cascade (un modelo eficiente redacta un borrador, un juez lo puntúa y un modelo más potente lo corrige) o Critique (hasta tres críticos de otra familia de modelos revisan el borrador)."
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+          "cap": "Figura 1. Cómo funciona Copilot Fusion: el enrutamiento evalúa lo que necesita el turno y la tabla de decisión del nivel de esfuerzo elige el flujo de trabajo, los modelos y el esfuerzo de razonamiento de cada rol."
+        },
+        {
+          "t": "p",
+          "x": "Como cambiar de modelo vuelve a facturar el historial de la sesión, un modelo raíz se encarga de la conversación y Fusion solo cambia cuando compensa. Su tasa de aciertos de caché del 95% iguala la mejor entre los cinco principales agentes."
+        },
+        {
+          "t": "p",
+          "x": "En el Artificial Analysis Coding Agent Index v2.1, Copilot Fusion Max ocupa el primer puesto entre 17 agentes con una puntuación de 60, a $4.13 por tarea. Frente a Claude Code con Claude Opus 5.5 (max), cuesta un 67% menos por tarea, usa cerca de la mitad de tokens y termina en menos de la mitad del tiempo."
+        },
+        {
+          "t": "img",
+          "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+          "cap": "Figura 2. Coding Agent Index vs. costo por tarea. Fuente: Artificial Analysis, 4 de diciembre de 2026."
+        },
+        {
+          "t": "p",
+          "x": "En Terminal-Bench 4.1 ocupa el primer puesto con un 71.2%, 5.4 puntos por delante de Claude Code con Opus 5.5 o Fable 5.2. Hasta el 31 de diciembre de 2026, los planes de pago de Copilot tienen un 30% de descuento en el costo de los modelos."
+        }
+      ]
     }
   }
 }

@@ -14090,6 +14090,131 @@
           "x": "Las empresas chinas lideran las clasificaciones de video con IA. En agosto, nueve de los 10 mejores modelos de texto a video en la arena de Artificial Analysis eran chinos, entre ellos dos versiones de Wan y dos de HappyHorse, ambos de Alibaba."
         }
       ]
+    },
+    "movies/youtube-likeness-detection-all": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+          "cap": "El logotipo de YouTube en un teléfono rodeado por un anillo rojo."
+        },
+        {
+          "t": "p",
+          "x": "YouTube amplía su herramienta de detección de deepfakes y facilita el acceso a ella. La detección de parecido, que avisa a las personas de clones AI-generated de su rostro en videos, ya está disponible para cualquiera con una cuenta de YouTube, según una actualización compartida por el enlace con creadores Rene Ritchie."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora, YouTube permitía inscribirse a todos sus creadores, pero no había opciones para quienes no tenían un canal, y la función solo estaba disponible en YouTube Studio desde una computadora. “Ahora puedes inscribirte, recibir alertas de posibles coincidencias de tu rostro AI-generated o alteradas y enviar solicitudes de retirada directamente desde la app de YouTube en iPhone y Android, y esta protección está disponible para todos los usuarios que hayan iniciado sesión, aunque todavía no tengan un canal”, dijo Ritchie."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora, la detección de parecido solo puede señalar imágenes de rostros creadas con AI, pero la empresa ha dicho que planea ampliarla a los deepfakes de audio. La página del centro de ayuda de YouTube todavía indica que la función es solo para propietarios y administradores de canales en YouTube Studio, aunque está disponible en el menú de configuración de la app de YouTube."
+        },
+        {
+          "t": "p",
+          "x": "Al inscribirte, compartes una copia de tu documento de identidad con foto (ID) y grabas un video breve para que la empresa tenga una muestra de tu rostro y tu voz. Después, YouTube analiza los videos en busca de coincidencias y marca los clips con una copia AI-generated o AI-edited de tu rostro. Los usuarios pueden revisar las coincidencias y solicitar su retirada."
+        }
+      ]
+    },
+    "movies/arcos-labs-style-royalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Nelson Chu"
+        },
+        {
+          "t": "p",
+          "x": "Arcos Labs, una startup fundada por Nelson Chu, detectó que los usuarios de su plataforma de generative-AI, VN, creaban imágenes y videos inspirados en los estilos de Pixar, de Disney, Studio Ghibli y A24. Su respuesta: enviar cheques mensuales a esos estudios para compensar esas generaciones, sin ninguna relación previa con las compañías."
+        },
+        {
+          "t": "p",
+          "x": "Los primeros cheques fueron “pagos de cuatro cifras”, dijo Chu a Variety, y se enviaron a finales de la semana pasada a los tres estudios. Los representantes de Pixar y A24 declinaron hacer comentarios, aunque una persona conocedora del asunto en A24 dijo que el estudio no recibió ningún cheque y nunca ha tenido contacto con la empresa. GKIDS, que distribuye muchas películas de Ghibli, no respondió."
+        },
+        {
+          "t": "p",
+          "x": "“El estilo no está protegido por derechos de autor per se”, dijo Chu. “Técnicamente, ellos [los estudios] no tienen derecho a nada de esto”. Espera que un incentivo económico inicial abra conversaciones sobre licencias: “Creo que es una cálida invitación a sentarse a la mesa para conversar”."
+        },
+        {
+          "t": "p",
+          "x": "Los estudios que rechacen los pagos podrán, en cambio, bloquear el uso de sus estilos en VN, solicitudes que Chu planea respetar. Los creadores independientes también podrán registrar y licenciar obras generadas con VN y cobrar regalías si VN detecta que influyeron en las generaciones de otros."
+        }
+      ]
+    },
+    "movies/microdrama-ai-shift-reelshort": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+          "cap": "La industria del microdrama puede ser más grande que nunca, pero para los actores, los miembros del equipo técnico y el resto del personal de apoyo que impulsaron su rápido ascenso, las oportunidades empiezan a escasear. (Credit: Christopher Smith/TheWrap)"
+        },
+        {
+          "t": "p",
+          "x": "Se estima que la producción de acción real en la industria de series verticales cayó un 80% en el último año, según el representante de talento Jordan Holtzer. Datos de Owl & Co muestran que los títulos de acción real de ReelShort, DramaBox y DramaWave cayeron casi un 70% de julio a noviembre, con un fuerte aumento de las producciones con AI en su lugar."
+        },
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+          "cap": "La producción de microdramas de acción real cayó en la segunda mitad de 2026 (Chart by Tess Patton)"
+        },
+        {
+          "t": "p",
+          "x": "Varias de las principales empresas de microdramas con sede en China, entre ellas ReelShort, GoodShort y DramaBox, han trasladado su estrategia de monetización al contenido AI-generated. Un microdrama de acción real puede costar entre $100,000 y $250,000 por un rodaje de 10 días, mientras que con AI puede costar solo entre $60,000 y $100,000."
+        },
+        {
+          "t": "p",
+          "x": "La serie AI-generated de ReelShort “The Great and Powerful Genie” fue el microdrama más visto del tercer trimestre, con 632 millones de minutos vistos. Owl & Co determinó que alrededor del 67% de las películas lanzadas por las principales apps de microdramas fuera de China en el Q3 2026 fueron AI-generated, frente a solo el 3% del primer trimestre."
+        },
+        {
+          "t": "p",
+          "x": "Los actores dicen que las tarifas de los papeles protagonistas han caído un 50%. “Las series con AI funcionan muy bien en estas plataformas, pero no perduran”, dijo Holtzer."
+        }
+      ]
+    },
+    "movies/legend-lore-audience-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+          "cap": "Zehra Naqvi, fundadora de Lore y Legend."
+        },
+        {
+          "t": "p",
+          "x": "Legend, creación de Zehra Naqvi, fundadora Gen Z con sede en New York, busca, cuando se lance el próximo año, rastrear el contenido de fans en Reddit, sitios sociales, plataformas de fanfiction como AO3, Etsy y posiblemente conversaciones con agentes de AI, para luego destilar conclusiones que podrían influir en los castings, la aprobación de proyectos, los giros de guion e incluso los diálogos."
+        },
+        {
+          "t": "p",
+          "x": "Por ejemplo, una aparición de dos minutos de un personaje en la próxima Avengers: Doomsday de Marvel podría pasar por la herramienta para ver cómo reaccionarán distintas personas y si el personaje debería tener más diálogo en futuras películas. Legend usa AI para desentrañar capas muy específicas del fandom en lugar de tendencias generales."
+        },
+        {
+          "t": "p",
+          "x": "“Los ejecutivos de los estudios necesitan más datos que esto”, dice Naqvi, de 27 años. Entre los inversores de la ronda ángel de Lore figuran Diana Williams, David Goyer, Kai Gayoso, de Range Media Partners, y Village Global, presidida por Reid Hoffman. Legend y su producto de consumo, Lore, han recaudado $2.5 millones hasta la fecha y tienen cuatro empleados."
+        }
+      ]
+    },
+    "movies/ml-motion-inbetweener": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Mauro Lopez, Principal Character TD de Naughty Dog, ha publicado ML Motion Inbetweener, un prometedor complemento gratuito AI-based para intercalar animación de forma automática en Maya y Blender. Los animadores bloquean las poses clave y la herramienta genera el resto del movimiento. Lopez lo describe como “una herramienta que mantiene a los artistas con pleno control creativo, pensada para los animadores, para que puedan bloquear, dirigir y pulir planos”."
+        },
+        {
+          "t": "p",
+          "x": "En Naughty Dog desarrolla sistemas de deformación de personajes para el pipeline de Maya del estudio, con foco en el aprendizaje automático; antes trabajó en Animal Logic e Ilion Animation Studios. Aplicaciones comerciales como Cascadeur ofrecen funciones similares. El complemento no pretende dar un resultado final listo para usar, sino una animación de trabajo que los artistas puedan dirigir y luego refinar a mano."
+        },
+        {
+          "t": "p",
+          "x": "Se puede dibujar en el suelo una trayectoria para que el personaje la siga, ponderar partes del cuerpo o fijarlas a objetivos estáticos o en movimiento, y aplicar 17 estilos de movimiento predefinidos (Happy, Angry, Sneaky, entre otros) o poner keyframes a los valores de control. La salida se asigna automáticamente a rigs de Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton y mGear, horneada en keyframes editables."
+        },
+        {
+          "t": "p",
+          "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
+        }
+      ]
     }
   }
 }

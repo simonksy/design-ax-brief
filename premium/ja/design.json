@@ -15740,6 +15740,138 @@
           "x": "Runwayを使うとコンセプトの反復作業は25–30%速くなる。浮いた時間は、より多くのバリエーション、プロジェクトあたりの映像の増加、チームあたりのプロジェクト数の増加に再投資される。"
         }
       ]
+    },
+    "design/figma-pm-ai-toolkit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "ポッドキャスト「How I AI」で、Figma PMのEzra Mechaberは司会のClaire VoにPM OSについて語った。Lawrence Luk、Jinen Kamdarとともに、FigmaのPMs向けに作った31のスキルからなる共有AIツールキットだ。始まりは“You’re the PM’s chief of staff. You know their work.”と指示しただけの単純なリポジトリだった。すべてのPMが同じセットアップをダウンロードでき、あるオフサイトでは全PMがインストールし、手を加え、遠慮なく批評した。いまではエンジニアリングマネージャーやデータサイエンティストもそれぞれのバージョンを使っている。"
+        },
+        {
+          "t": "p",
+          "x": "お気に入りのスキルには、ドキュメントに適切なレビュアーを加える組織図検索、Ezraが一日六回実行してSlackから未決の判断を拾い出す“what’s up”スキル、Figma MCPサーバーを使うFigJamのワークショップテンプレート作成ツール、キャリアラダーに基づくコーチングスキルがある。"
+        },
+        {
+          "t": "p",
+          "x": "主にCodexで作業するEzraは、エージェントに専用のテスト用アカウントを与え、FigJamの指示に沿ってバグバッシュを実行させ、結果をボードに書き戻させている。また、Jevというモデル上で文章作成アシスタントを試作した。入力を止めるたびに“TK”の空欄を埋め、自分のライブラリから主張の裏付けを示すものだ。AIがおかしな振る舞いをするのは、たいてい指示が悪いからだと彼は言う。新しい会話を始めて先へ進めばよい。"
+        }
+      ]
+    },
+    "design/graebert-ares-dwg-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+          "cap": "MCPサーバーを備えたARES Commander 2027。Claudeを使えば、寸法入りの2D-only の技術製品シートと画像から、ARES Commanderに3D の自転車を完全にモデリングして作成させられる。"
+        },
+        {
+          "t": "p",
+          "x": "ドイツのGraebertは、AutoCADに対抗するDWG CAD、ARES Commander向けの新たなAI技術を発表した。四本柱の戦略は、自然言語、画像、PDFs、手描きスケッチから2D・3DのDWGジオメトリを編集・作成するAIエージェントから、エンタープライズ規模の自動化にまで及ぶ。"
+        },
+        {
+          "t": "p",
+          "x": "七つの事例では、MCPで接続したClaudeが、寸法入りの2D図面から約20分で3D DWGの自転車モデルを作り、間取り図の画像を断面図と室内ビュー付きの完全なDWG平面図に変換し、製品コンフィギュレーターを構築し、衛星画像から40分で地形測量図を作成した。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+          "cap": "ARES Commanderは、衛星画像と取り込んだ測量データを組み合わせ、樹木データ、一覧表、敷地断面などを含む完全な地形測量図を40分で作成できる。"
+        },
+        {
+          "t": "p",
+          "x": "四本柱は次のとおりだ。内蔵アシスタントのA3、今秋リリースされ、Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop、GitHub Copilotに対応するデスクトップ向けMCPコネクター、人を介さずにエージェントが複数の図面を扱えるARES Kudo向けクラウドMCPコネクター（提供予定）、そして2027年Q1に展開が始まる自動化サーバーARES Neoである。"
+        },
+        {
+          "t": "video",
+          "yt": "5B99TQsEWzI"
+        }
+      ]
+    },
+    "design/niantic-vega-capture": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Niantic Spatialは、フィジカルAI向けの基盤モデルVegaを発表した。顧客の現場をメートル単位のスケールで再構築し、その中で機械の位置を精密に特定するためのものだ。空間の再構築は従来の最先端より15× 速く、360°動画一分ぶんを一分で、25-acre のドローン測量を二分足らずで処理する。San Franciscoの15-billion-Gaussian スプラットは週末のうちに構築された。"
+        },
+        {
+          "t": "p",
+          "x": "Vegaはフィードフォワード型で動作し、ジオメトリから出発して、Gaussian スプラットとともに正確な3D メッシュを生成する。スマホ、360°、ドローン、水中の撮影を同じ重みで扱う。HorizonGSではSpirulaより16× 速く、リファイン後のLPIPSは0.152だった。現場を頻繁に再スキャンすれば、変化を捉えた4D の姿が組み上がる。"
+        },
+        {
+          "t": "p",
+          "x": "位置推定では、Vegaはスキャンを数秒でコンパクトなニューラルマップにコンパイルし、五つのベンチマークで平均測位誤差が最も低く、マップフリー再ローカライゼーション（0.29 m）で首位となった。ストリートレベルの画像を航空地図と照合し、都市部のビル街ではGPSを上回る。初期の結果では、現場を平易なテキストで検索できる。Vegaはカスタム統合を通じて利用でき、一般提供は2027年1月の予定だ。"
+        }
+      ]
+    },
+    "design/blaze-autopose-blender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Blaze AutoPoseの感触はHumanIKに近いが、開発者がBlender上で直接動くCascadeurのAutoPosingにより近いと例えるAI-drivenな手法を使う。プロンプトから動きを生成するわけではない。ボーンを一本ずつ手で調整する代わりに、キャラクターの一部をつかんで動かすと、システムが体の残りを合わせてくれる。結果にキーフレームを打つことも、ポージングのセッションを録画してアニメーションを作ることもできる。"
+        },
+        {
+          "t": "p",
+          "x": "最小限のセットアップでRigify、Auto-Rig Pro、Mixamo、カスタムのヒューマノイドリグに対応し、結果はリグのFKコントローラーに適用される。AutoPose 2.0では、Puppet Mode、リーチが伸びてより自然なポーズになった改良版ポージングモデル、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens、Pose Libraryが加わった。"
+        },
+        {
+          "t": "video",
+          "yt": "6PpnXDudmHc"
+        },
+        {
+          "t": "p",
+          "x": "制約もある。CPUで動作し、非ヒューマノイドのリグや指、フェイシャルコントロールには対応せず、コンストレイントスロットは最大16までだ。Blender 4.5以降が必要で、指への対応は無料アップデートとなるバージョン2.5で予定されている。"
+        }
+      ]
+    },
+    "design/nanobanana3-image-control": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
+        },
+        {
+          "t": "video",
+          "yt": "Np09kWcQXzU"
+        },
+        {
+          "t": "p",
+          "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+          "cap": "透明背景のステッカー"
+        },
+        {
+          "t": "p",
+          "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+          "cap": "被写体の一貫性"
+        },
+        {
+          "t": "p",
+          "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
+        }
+      ]
     }
   }
 }

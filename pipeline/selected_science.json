@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "science",
   "items": [
     {
@@ -8,13 +8,13 @@
       "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "published_iso": "2026-12-01T17:00:00+00:00",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-      "excerpt": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies (virtual-cell/perturbation model; borderline medicine).",
-      "rationale": "Primary-source model release from Google DeepMind (virtual-cell perturbation prediction); a named new model, distinct from the 11-22 phys.org virtual-cell study. Research tool, not a clinical deployment, so science per the brief."
+      "title": "Google and Molecule One use AI to simplify carbon-carbon coupling",
+      "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
+      "source": "C&EN",
+      "published_iso": "2026-12-08T00:00:00+00:00",
+      "og_image": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+      "excerpt": "Google DeepMind's Gemini proposed 10 purification-free routes; Molecule One's robotic lab and Maria platform ran 384- and 1,728-well screens (37 of 96 amine-aldehyde pairs above 10% yield), leading to a one-pot reductive-amination/nitrogen-deletion C-C coupling with 3.9-20.5% isolated yields (ChemRxiv preprint, not peer reviewed).",
+      "rationale": "An LLM proposed the routes and a robotic lab tested them end to end, producing a new one-pot C-C coupling. It is a concrete AI-for-chemistry result from a reputable trade outlet. Preprint caveat to carry into the copy."
     },
     {
       "rank": 2,
@@ -22,13 +22,13 @@
       "category": "science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
-      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
-      "source": "Phys.org (University of Warwick)",
-      "published_iso": "2026-12-03",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-      "excerpt": "University of Warwick's browser-based CoEVFold uses coevolution across species to audit AlphaFold 3 predictions; it helped identify a 30-unit ring-shaped bacterial channel matching the experimental structure (PLOS Computational Biology).",
-      "rationale": "Free, browser-based tool researchers can use right away to sanity-check AlphaFold 3 output; confirmed against an experimental structure. Structure-checking, not design, so it's on the brief's OK list."
+      "title": "Astronomer discovers new dwarf planet with Anthropic's Claude",
+      "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+      "source": "Scientific American",
+      "published_iso": "2026-12-08T14:00:00-05:00",
+      "og_image": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+      "excerpt": "University of Toronto PhD student Nolan Koblischke prompted Claude to search public TESS images (2019, 2022, 2023); in ~5 hours it flagged a moving object and wrote its own shift-and-stack code. TESS TNO-2 also appears in Subaru and Pan-STARRS archives and in an independent MIT preprint; not formally confirmed.",
+      "rationale": "This is a different discovery from the 12-06 card: a different person (Koblischke, U of Toronto), a different dataset (TESS) and a different object (TESS TNO-2). The 12-06 card covered Wolk, Farritor and DePue finding a candidate in Rubin data. The object is cross-checked in Subaru and Pan-STARRS archives."
     },
     {
       "rank": 3,
@@ -36,13 +36,13 @@
       "category": "science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
-      "url": "https://www.nature.com/articles/s41467-026-80678-3",
-      "source": "Nature Communications",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": null,
-      "excerpt": "ML-guided composition screening plus microstructure engineering (elongated grains, radial <111> texture, Cr-rich nanoprecipitates) yields Cu-Cr-Zr wires that improve strength and electrical conductivity at the same time, made and measured experimentally.",
-      "rationale": "Experimentally made and tested alloy that breaks the usual tradeoff between strength and conductivity; a materials result with real-world use. No og_image, so ax-media must source an image."
+      "title": "Tiny Detector Has Triple Vision",
+      "url": "https://physics.aps.org/articles/v19/s148",
+      "source": "Physics (APS)",
+      "published_iso": "2026-12-08T10:00:00+00:00",
+      "og_image": "https://physics.aps.org/assets/ba122d93-21d9-4a34-be0b-5996bc001a4b/e148_1_thumb.png",
+      "excerpt": "SUSTech (Xiaolong Chen): a single micrometer-sized self-powered NbOI2 photodetector plus a neural network trained on its responses infers light intensity, polarization and wavelength from one signal (Physical Review Letters 137, 246901).",
+      "rationale": "A peer-reviewed PRL device result in which a neural network reads light intensity, polarization and wavelength from a single tiny detector. Adds physics and optical sensing, and the outlet is on the whitelist."
     },
     {
       "rank": 4,
@@ -50,13 +50,13 @@
       "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
-      "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
-      "source": "Universe Today",
-      "published_iso": "2026-12-08T21:24:49+00:00",
-      "og_image": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
-      "excerpt": "A Chinese team combined diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches for underlying formulas, to derive a model of lunar crater age and degradation rate.",
-      "rationale": "Freshest item (12-08). Uses symbolic regression to find a formula that can be read and checked, rather than an opaque model. Adds planetary science and a third outlet."
+      "title": "Generative AI decodes structural fingerprints in quantum materials",
+      "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-09T10:40:00+00:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+      "excerpt": "Tohoku University (Yaping Qi, Yong P. Chen): a CNN trained on 209 measured plus 4,000 GAN-synthesized Raman spectra classifies monolayer vs twisted bilayer graphene across three twist-angle ranges at 99.8% accuracy, 99.6% under signal-level noise (Applied Materials Today).",
+      "rationale": "The freshest item (12-09). It uses GAN-generated synthetic spectra to make up for scarce lab data, a pattern other labs can reuse. Materials characterization of twisted graphene."
     },
     {
       "rank": 5,
@@ -64,43 +64,43 @@
       "category": "science",
       "accent": "#ff5a4d",
       "motif": "sphere",
-      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
-      "url": "https://www.nature.com/articles/s42256-026-01367-w",
-      "source": "Nature Machine Intelligence",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-      "excerpt": "ViSNet-PIMA learns long-range interatomic interactions so an AI force field predicts biomolecular energies and forces more accurately than existing approaches, enabling ab initio-quality biomolecular simulation.",
-      "rationale": "Peer-reviewed AI force field that captures long-range interactions, a known weak spot for ML potentials. Picked for spread across subfields (quantum chemistry) over a third life-science card. Second nature.com card (cap 2)."
+      "title": "Building mechanical intelligence through phononic wave dynamics",
+      "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-09T15:20:00+00:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+      "excerpt": "University of Michigan: a 33 x 33 cm bistable mechanical metastructure stores nonvolatile bits that reshape stiffness and trap elastic waves, acting as an analog neural network with 100% accuracy on geometric shapes and 93.3% on simulated handwritten digits (Science Advances).",
+      "rationale": "A physical (mechanical) neural network published in Science Advances. It is distinct from every published card and adds metamaterials/physical computing as a fifth outlet and subfield."
     }
   ],
   "dedup": {
     "checks": {
-      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
+      "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-virtual-cell-technology-reveal.html",
+        "nearest": "https://techxplore.com/news/2026-11-ai-agent-experimental-robotic-wastewater.html",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html": {
+      "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/": {
+        "verdict": "new",
+        "nearest": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+        "new_action": ""
+      },
+      "https://physics.aps.org/articles/v19/s148": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41467-026-80678-3": {
+      "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html": {
         "verdict": "new",
-        "nearest": "https://www.eurekalert.org/news-releases/1153743",
+        "nearest": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
         "new_action": ""
       },
-      "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters": {
+      "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html": {
         "verdict": "new",
         "nearest": "",
-        "new_action": ""
-      },
-      "https://www.nature.com/articles/s42256-026-01367-w": {
-        "verdict": "new",
-        "nearest": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
         "new_action": ""
       }
     },
-    "note": "Checked all 12 candidates against the 30-day history_digest. None repeats a published story, so nothing was dropped as a duplicate. The 3 history_match tags are only 'related': CellGemma is a different model from the 11-22 phys.org virtual-cell study; the copper-alloy paper is a different material from the 12-01 halide solid-electrolyte card; Pasqal (not picked) is a different work from the 11-22 Qubrio card. SKIPPED per curator brief (safety classifier): #1 pCoMole protein shortening and #4 IPD RFDpoly RNA design. Not picked (lower rank, not duplicates): #2 DeepEST (third life-science card, no wet-lab validation, covers pathogen proteins); #7 AF3 MSA benchmark (third life-science/AF3 card next to CoEVFold); #9 ScienceDaily fuel-cell catalysts, #10 Ai2 Vernier downscaling and #12 Pasqal QML (all marked deprioritized). Cross-section: CellGemma is not in medicine's 30-day digest and is not named in the orchestrator's assignments. published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm all 5 URLs, especially CellGemma vs medicine. Diversity: 4 outlets (deepmind.google, phys.org, nature.com x2, universetoday.com); subtopics are virtual cell, structure-prediction QA, materials, planetary science and quantum chemistry."
+    "note": "Checked all 20 candidates against the 30-day history_digest and against the 12-06 card text in news_data.json. Dwarf planet (#4): the 12-06 card `sciam-dwarf-planet-llm` covered Wolk, Farritor and DePue finding a candidate in early Rubin data. Today's article is Koblischke (U of Toronto) finding TESS TNO-2 in TESS images, a different discovery, so it is kept as new. DROPPED as running-story follow-ups with no new formal action: #1 Quanta Yang-Mills (a retrospective of the November constructions, follows the 11-12 card) and #5 Alpoge math claims (follows the 11-21 Riemann card, and math is deprioritized). DROPPED as a likely duplicate: #12 MIT ICEBERG mass-spec, probably the same Nature paper as the 12-01 dongascience card 'unknown chemical structure prediction AI 3x' (and related to the 11-26 DeepMind Mass Spec card). SKIPPED per the brief's safety rule: #7 IPD RNA design and #8 pCoMole molecule shortening. #20 CASP17 skipped because of the immune-complex angle. #13 cat-eyes, #19 celebrity couples (AI incidental), #17 BabyLM commentary and #18 Nature AI-suffering opinion were judged weak. Not picked (lower rank, not duplicates): #2/#3 quantum error mitigation, #10 Cornell creativity (deprioritized), #14 PPPL fusion ML, #15 Chemistry World MLIP (too close to yesterday's ViSNet-PIMA force field) and #16 DeepENSO (no image, science.org blocked). Cross-section: published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's archive scan should confirm the 5 URLs, especially the Google/Molecule One C&EN piece against develop and the Claude dwarf planet against develop. Diversity: 5 distinct outlets (cen.acs.org, scientificamerican.com, physics.aps.org, phys.org, techxplore.com) and 5 subfields (chemistry, astronomy, optics/devices, materials, physical computing)."
   }
 }

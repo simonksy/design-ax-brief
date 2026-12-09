@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "games",
   "items": [
     {
-      "title": "Roblox's AI game-making tool is rolling out in the US",
-      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-      "source": "The Verge",
-      "published_iso": "2026-12-08T14:00:00+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "excerpt": "Roblox is rolling out Build, its AI game-creation tool that turns prompts into playable Roblox experiences, to users in the US after an alpha with 1.3M users; a global rollout is planned for 2027.",
+      "title": "It looks like Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\" - here are the games that use it",
+      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "source": "Eurogamer",
+      "published_iso": "2026-12-09T10:54:00+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Nintendo has quietly been upscaling some of its games on Switch 2 with dedicated tech designed to make your experience better.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Roblox Build, a prompt-to-playable-game tool, leaves alpha (1.3M users) for a US rollout; a concrete release, distinct from the 11-21 creator program and 12-01 Studio MCP cards."
+      "rationale": "Developer teardown reveals Nintendo's own AI upscaler (NDSR) in ~10 Switch 2 titles incl. Mario Kart World; first evidence of a first-party ML upscaler on Switch 2, distinct from the PS5 QSSR (11-14) and Auto SR (11-12) cards. Chosen over the Game*Spark (#1) version of the same story."
     },
     {
-      "title": "BAFTA Awards says games that use AI won't be banned, but 'the emphasis really is on the human contribution'",
-      "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
-      "source": "VGC",
-      "published_iso": "2026-12-08T17:10:13+00:00",
-      "og_image": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg",
-      "excerpt": "BAFTA Games committee chair Charu Desodt told VGC games that disclose generative AI use won't be ineligible for the BAFTA Games Awards; judging emphasises human contribution to origination, realisation and shaping of the work.",
+      "title": "Hidden Door launches narrative world model for studios to run fan-driven stories within IP canon",
+      "url": "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/",
+      "source": "GamesBeat",
+      "published_iso": "2026-12-09T19:40:45+00:00",
+      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/image-2.jpeg",
+      "excerpt": "Hidden Door has launched a narrative world model that lets entertainment studios turn their intellectual property into games",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "BAFTA Games sets its eligibility position on gen-AI games (allowed if disclosed, judged on human contribution); a new awards-body rule, unlike the 11-25 Atari Homebrew cancellation or 12-03 itch.io fest."
+      "rationale": "Product launch: a narrative world model that lets IP holders run fan-driven story games constrained to canon; new tool category for licensed-IP game design."
     },
     {
-      "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
-      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-      "source": "Game Developer",
-      "published_iso": "2026-12-08T19:16:10.000Z",
-      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?disable=upscale&width=1200&height=630&fit=crop",
-      "excerpt": "Rayman Legends: Retold hides a cheat-code-unlocked message, read by its text-to-speech feature, in which developers protest the use of generative AI over human developers amid Ubisoft's AI push.",
+      "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
+      "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+      "source": "AUTOMATON",
+      "published_iso": "2026-12-09T08:38:29+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg",
+      "excerpt": "3D障害物ゲームのプレイテストを自動かつ高速におこない、想定外の抜け道がないかを探すシステムが研究によって発表された。",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "Developers hid an anti-gen-AI protest inside a shipped Ubisoft game; a new event in the Ubisoft AI push (Motherbrain 11-20, pitch rule 11-26), not a repeat of either."
+      "rationale": "New research system auto-playtests 3D obstacle levels at ~14,000x human speed to find unintended shortcuts; directly actionable for level designers/QA, unlike the 12-04 generalist Cyberpunk-clearing agent."
     },
     {
-      "title": "CTW opens G123 platform to game developers worldwide and starts offering its AI tools to outside companies",
-      "url": "https://www.4gamer.net/games/991/G999101/20261208053/",
-      "source": "4Gamer.net",
-      "published_iso": "2026-12-08T21:15:52+09:00",
-      "og_image": "https://www.4gamer.net/games/991/G999101/20261208053/SS/001.jpg",
-      "excerpt": "CTW is opening its G123 HTML5 game platform to third-party developers globally and launching G123.AI services, offering its in-house generative-AI production tools to external studios.",
+      "title": "『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプレイ”もダメ、対策の難しさからオンライン大会の存続も不透明に",
+      "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
+      "source": "AUTOMATON",
+      "published_iso": "2026-12-09T11:31:40+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483703-header.jpg",
+      "excerpt": "『シャドウバース ワールズビヨンド』におけるAIを用いたゲームプレイについて、対応方針が告知された。",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "CTW launches G123.AI, offering its in-house gen-AI production tools to outside studios, as it opens G123 to third parties; new service announcement, unrelated to the Roblox creator-program match."
+      "rationale": "Follow-up with a new formal action: Cygames officially bans AI use during matches (including consulting AI mid-game) and flags online tournaments as uncertain; the 12-07 card only reported the AI topping the ladder while Cygames weighed a response."
     },
     {
-      "title": "Sketchfab founders are back with a new 3D platform called lepoly",
-      "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
-      "source": "80 Level",
-      "published_iso": "2026-12-08T12:23:00+00:00",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51334/images/6b17e1c575887/contain_1200x630.jpeg",
-      "excerpt": "Alban Denoyel and Cedric Pinson launched lepoly, a 3D asset management platform with AI-powered visual search, automated scene setup, batch uploads and model version comparison.",
+      "title": "Steam game that axed its demo over AI cloning fears hits 109,934 players on launch day - Dexerto",
+      "url": "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/",
+      "source": "Dexerto",
+      "published_iso": "2026-12-08T20:28:41.000Z",
+      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/drunken-goddess-reflux-player-count.jpg",
+      "excerpt": "Drunken Goddess Reflux topped Steam's best sellers after its developers scrapped a public demo over fears that an AI copies could beat it to launch.",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New 3D asset platform from the Sketchfab founders with AI visual search and automated scene setup; product launch for game-art pipelines. Assigned to games only (movies must not pick). Writer should lead with the AI features."
+      "rationale": "Concrete launch outcome for a studio that dropped its public demo to avoid AI clones (109,934 players on launch day, topped Steam best sellers); a real-world data point on the anti-clone tactic discussed in the 11-24 GI.biz piece, not a repeat of it. Writer: confirm whether 109,934 is peak concurrent before stating it."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us": {
+      "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
+        "nearest": "https://wccftech.com/quick-spectral-super-resolution-six-ps5-games/",
         "new_action": ""
       },
-      "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/": {
+      "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/": {
         "verdict": "new",
-        "nearest": "https://kotaku.com/atari-homebrew-awards-canceled-over-torrent-of-ai-games-i-saw-no-path-forward-2001000096",
+        "nearest": "https://gamesbeat.com/ai-native-game-development-making-games-that-can-only-be-made-with-ai-gamesbeat-next-2026/",
         "new_action": ""
       },
-      "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title": {
+      "https://automaton-media.com/articles/newsjp/20261209-483610/": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims",
+        "nearest": "https://automaton-media.com/articles/newsjp/20261203-482459/",
         "new_action": ""
       },
-      "https://www.4gamer.net/games/991/G999101/20261208053/": {
-        "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
-        "new_action": ""
+      "https://automaton-media.com/articles/newsjp/20261209-483703/": {
+        "verdict": "follow-up",
+        "nearest": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+        "new_action": "Cygames' official notice banning AI use during Shadowverse: Worlds Beyond matches (incl. consulting AI mid-game), with online tournaments' future put in doubt"
       },
-      "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/": {
+      "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.gamesindustry.biz/one-way-to-stave-off-ai-clones-minimise-the-gap-between-announcement-and-launch",
         "new_action": ""
       }
     },
-    "note": "Dropped per orchestrator brief: #6 Tripo H3.5 (carded design 11-18 tripo-polipop-h35); #10 Epic exec Vogel (commentary follow-up to 12-08 Sweeney and 12-07 Fortnite skins cards, no new action). Not picked: #5 RPS Paradox studios' AI disclosures (follow-up to 12-05 CK3 card; statements/reporting, no new release); #4 Witcher 4 CFO-to-Reuters remark (restatement of CDPR AI stance carded 09-03/09-14); #13 Unity Spark live co-creation (Spark carded 4x, latest 12-01); #8 Segagaga and #12 Yoshida/Nine Sols interviews (commentary; #12 also deprioritized 12-08); #9 Bagelcode campus jam (minor); #14 MAGES Juggernaut (12-02, stale, response/interview). Outlets: 5 distinct (Verge, VGC, Game Developer, 4Gamer, 80 Level). Cross-section: published_urls.json too large to grep with Read-only tools; relied on the orchestrator's archive scan in curator_brief (Lepoly assigned to games) — orchestrator post-curation scan should confirm Roblox Build / G123.AI / BAFTA were not carded in another section."
+    "note": "Dropped as duplicates/repeats: #10 Wccftech DX12 neural rendering Evolve benchmarks (likely-repeat of 12-03 Shader Model 6.10 card); #1 Game*Spark NDSR (same story as picked #13 Eurogamer); #9/#15 CDPR CFO 'created by people for people' (restatement of CDPR AI stance carded 09-03/09-14, already dropped 12-09 as the Reuters remark); #12 Roblox Build backlash (follows 12-09 card, reactions only); #17 Iron Man disclosure re-added (follows 12-08 card, no new formal action); #18 Mark Rein Fortnite comments (commentary on 12-07/12-08 cards); #16/#22 Paradox statements (follow 12-05 CK3 card, statements not a new release); #2 Aftermath / #5 GamesBeat / #19 GamesRadar GTA VI AI ports/clones/slop (running GTA6-port story, 11-25/12-08 cards, commentary). #14 Eurogamer Steam gen-AI disclosure count overlaps 12-06 Kotaku Steam slop +500% and 11-24 disclosure data. Not picked (weak): #7 Mobidictum explainer, #8 Unity blog tutorial, #20 Bagelcode jam, #21 KOCCA survey. Outlets: Eurogamer, GamesBeat, AUTOMATON x2, Dexerto (4 distinct). Cross-section: published_urls.json too large to grep with Read-only tools; relied on orchestrator's archive scan in curator_brief (no cross-section flags on these picks)."
   }
 }

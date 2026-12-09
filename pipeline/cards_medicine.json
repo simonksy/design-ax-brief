@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "medicine",
   "cards": [
     {
-      "id": "medlog-protocol-nature",
+      "id": "nature-raredx-reasoning-llm",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
-      "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
-      "mini_headline": "의료 AI 범용 로그",
+      "headline": "추론 AI가 높인\n의사 희귀질환 진단",
+      "body": "무작위 시험에서 희귀질환 추론 LLM이 의사의 진단 정확도를 크게 높였다.",
+      "mini_headline": "LLM, 희귀질환 진단 정확도 높여",
       "tool": "Medicine",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41586-026-11510-7",
+      "source": "Nature Medicine",
+      "url": "https://www.nature.com/articles/s41591-026-04765-0",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,149 +19,155 @@
         "blocks": [
           {
             "t": "p",
-            "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기댄다. 빠르게 커지는 의료 AI 스택에는 그런 프로토콜이 없다. 이 모델을 누가 언제, 어떻게, 누구를 위해 쓰는지 기록하는 표준 방식이 없다 보니 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
+            "x": "희귀질환을 앓는 사람은 전 세계 수백만 명에 이르지만, 제때 진단하는 일은 여전히 큰 공중보건 과제다. 연구진은 희귀질환 진단용 오픈소스 추론 LLM인 RaDaR(Rare Disease Navigator, 32B 파라미터)를 내놓았다. 공개된 자유 서술형 증례 49,170건과 합성 증례 104,666건을 학습 데이터로 삼았고, 추론 증류와 직접 선호 최적화를 적용했다."
+          },
+          {
+            "t": "img",
+            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+            "cap": "Fig. 1: RaDaR 모델의 개발과 다단계 검증 체계."
           },
           {
             "t": "p",
-            "x": "저자들이 내놓은 MedLog는 의료 AI용 이벤트 단위 로깅 프로토콜이다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
+            "x": "671-billion-parameter 규모의 DeepSeek-R1을 비롯한 평가 대상 오픈소스 모델 가운데 RaDaR는 공개 벤치마크와 외부 검증 데이터셋 네 개 전반에서 성능이 가장 좋았다. 후향적 코호트 연구에서는 증례의 61.1%에서 임상적 의심이 기록되기도 전에 최종 진단을 상위 다섯 개 제안 진단 안에 올렸다. 앞당긴 기간은 평균 1.9개월로, 첫 내원에서 임상적 의심까지 걸린 시간의 50.2%였다."
           },
           {
             "t": "p",
-            "x": "연구진은 MedLog를 미국, 스위스, 베트남의 네 가지 배치에 적용했다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 악천후 때 환자 내원 예측 AI의 성능이 떨어진 일과 ICU 악화 경보 뒤 검사실 검사가 늘어난 일이 잡혔다."
-          },
-          {
-            "t": "p",
-            "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 묶고 write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 참여했다."
+            "x": "무작위 의사 보조 시험에서는 RaDaR의 도움을 받은 의사가 인터넷 검색만 쓴 경우보다 1차 평가변수인 희귀질환 진단 정확도가 21.4퍼센트포인트 높았다(P < 0.0001). 절제 연구로는 합성 데이터가 롱테일 희귀질환 학습에 쓸모 있는 신호라는 사실이 확인됐다. 중국 임상시험 등록소(Chinese Clinical Trial Registry) 식별번호는 ChiCTR2500115619다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A universal log standard for\nevery medical AI interaction",
-          "body": "Real-world deployments of the MedLog protocol caught an attendance model degrading in severe weather.",
-          "mini_headline": "Universal log for medical AI",
+          "headline": "Reasoning AI lifts doctors'\nrare-disease diagnoses",
+          "body": "In a randomized trial, a rare-disease reasoning LLM strongly improved physicians' diagnostic accuracy.",
+          "mini_headline": "LLM lifts rare-disease diagnosis",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Modern computer systems rely on syslog, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent: there is no standard way to record how, when, by whom, and for whom these models are used, making it difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift."
+                "x": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Here the authors present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis, trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: Development and multistage validation framework of the RaDaR model."
               },
               {
                 "t": "p",
-                "x": "The authors introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record with nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback."
+                "x": "RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external validation datasets. In a retrospective cohort study, it ranked the final diagnosis in the top five suggested diagnoses before documentation of clinical suspicion in 61.1% of cases; the mean lead time was 1.9 months, 50.2% of the interval from first presentation to clinical suspicion."
               },
               {
                 "t": "p",
-                "x": "MedLog was applied across four deployments in the US, Switzerland, and Vietnam: ICU deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. Records captured AI performance degradation during severe weather events in patient attendance prediction and increased laboratory testing after ICU deterioration alerts."
-              },
-              {
-                "t": "p",
-                "x": "Risk-based sampling and lifecycle-aware retention limit the data footprint, write-behind caching supports low-resource settings with intermittent network access, and detailed traces cover complex, agentic, or multi-stage workflows. Authors include researchers from Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser and the WHO Regional Office for Europe."
+                "x": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). Ablation studies suggested synthetic data provided a useful training signal for long-tail rare diseases. Chinese Clinical Trial Registry identifier: ChiCTR2500115619."
               }
             ]
           }
         },
         "ko": {
-          "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
-          "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
-          "mini_headline": "의료 AI 범용 로그",
+          "headline": "추론 AI가 높인\n의사 희귀질환 진단",
+          "body": "무작위 시험에서 희귀질환 추론 LLM이 의사의 진단 정확도를 크게 높였다.",
+          "mini_headline": "LLM, 희귀질환 진단 정확도 높여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기댄다. 빠르게 커지는 의료 AI 스택에는 그런 프로토콜이 없다. 이 모델을 누가 언제, 어떻게, 누구를 위해 쓰는지 기록하는 표준 방식이 없다 보니 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
+                "x": "희귀질환을 앓는 사람은 전 세계 수백만 명에 이르지만, 제때 진단하는 일은 여전히 큰 공중보건 과제다. 연구진은 희귀질환 진단용 오픈소스 추론 LLM인 RaDaR(Rare Disease Navigator, 32B 파라미터)를 내놓았다. 공개된 자유 서술형 증례 49,170건과 합성 증례 104,666건을 학습 데이터로 삼았고, 추론 증류와 직접 선호 최적화를 적용했다."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaR 모델의 개발과 다단계 검증 체계."
               },
               {
                 "t": "p",
-                "x": "저자들이 내놓은 MedLog는 의료 AI용 이벤트 단위 로깅 프로토콜이다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
+                "x": "671-billion-parameter 규모의 DeepSeek-R1을 비롯한 평가 대상 오픈소스 모델 가운데 RaDaR는 공개 벤치마크와 외부 검증 데이터셋 네 개 전반에서 성능이 가장 좋았다. 후향적 코호트 연구에서는 증례의 61.1%에서 임상적 의심이 기록되기도 전에 최종 진단을 상위 다섯 개 제안 진단 안에 올렸다. 앞당긴 기간은 평균 1.9개월로, 첫 내원에서 임상적 의심까지 걸린 시간의 50.2%였다."
               },
               {
                 "t": "p",
-                "x": "연구진은 MedLog를 미국, 스위스, 베트남의 네 가지 배치에 적용했다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 악천후 때 환자 내원 예측 AI의 성능이 떨어진 일과 ICU 악화 경보 뒤 검사실 검사가 늘어난 일이 잡혔다."
-              },
-              {
-                "t": "p",
-                "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 묶고 write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 참여했다."
+                "x": "무작위 의사 보조 시험에서는 RaDaR의 도움을 받은 의사가 인터넷 검색만 쓴 경우보다 1차 평가변수인 희귀질환 진단 정확도가 21.4퍼센트포인트 높았다(P < 0.0001). 절제 연구로는 합성 데이터가 롱테일 희귀질환 학습에 쓸모 있는 신호라는 사실이 확인됐다. 중국 임상시험 등록소(Chinese Clinical Trial Registry) 식별번호는 ChiCTR2500115619다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "全ての医療AI利用を\n記録する共通ログ規格",
-          "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
-          "mini_headline": "医療AIの共通ログ",
+          "headline": "推論AIが医師の\n希少疾患診断を改善",
+          "body": "無作為化試験で、希少疾患向け推論LLMが医師の診断精度を大きく高めた。",
+          "mini_headline": "LLMが希少疾患診断を改善",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "現代のコンピューターシステムは、異種混在のインフラ全体で重要なイベントを記録する汎用プロトコル syslog に支えられている。急速に拡大する医療のAIスタックには、これに相当するものがない。これらのモデルがどのように、いつ、誰によって、誰のために使われたかを記録する標準的な方法がなく、実環境での性能や転帰の測定、有害事象の検出、バイアスやデータセットドリフトの特定が難しくなっている。"
+                "x": "希少疾患は世界で数百万人が抱えるが、適時の診断はいまも公衆衛生上の大きな課題である。著者らは希少疾患診断向けのオープンソース推論LLM、RaDaR（Rare Disease Navigator、32B パラメータ）を発表した。公開された自由記述の症例49,170件と合成症例104,666件を用い、推論蒸留と直接選好最適化で学習させた。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaRモデルの開発と多段階検証の枠組み。"
               },
               {
                 "t": "p",
-                "x": "著者らは、医療AIのイベント単位ロギングのためのプロトコル MedLog を提案する。AIモデルが人間、別のアルゴリズム、あるいは自動化されたワークフローとやり取りするたびに、MedLog はヘッダー、モデル、ユーザー、対象、入力、アーティファクト、出力、アウトカム、フィードバックという九つの中核フィールドからなる記録を作成する。"
+                "x": "RaDaRは、671-billion-parameterのDeepSeek-R1を含む評価対象のオープンソースモデルの中で、公開ベンチマークと四つの外部検証データセット全体を通じて最も高い性能を示した。後ろ向きコホート研究では、臨床的な疑いが記録される前に、61.1%の症例で最終診断を提示診断の上位五つに挙げた。平均リードタイムは1.9か月で、初診から臨床的な疑いまでの期間の50.2%に当たる。"
               },
               {
                 "t": "p",
-                "x": "MedLog は米国、スイス、ベトナムの四つの導入例に適用された。ICU での病状悪化予測、ウェアラブル信号による破傷風の進行モニタリング、敗血症の品質報告の自動化、患者の来院予測である。記録からは、来院予測における悪天候時のAI性能低下と、ICU の悪化アラート後の臨床検査の増加が捉えられた。"
-              },
-              {
-                "t": "p",
-                "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
+                "x": "無作為化された医師支援試験では、RaDaRの支援により、主要評価項目である医師の希少疾患診断精度がインターネット検索のみの場合と比べて21.4パーセントポイント向上した（P < 0.0001）。アブレーション研究からは、合成データがロングテールの希少疾患に有用な学習シグナルとなることが示唆された。中国臨床試験登録センター（Chinese Clinical Trial Registry）の識別番号はChiCTR2500115619である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "覆盖所有医疗AI交互的\n通用日志标准",
-          "body": "MedLog协议在实际部署中发现，就诊预测模型在恶劣天气下性能下降。",
-          "mini_headline": "医疗AI通用日志",
+          "headline": "推理AI大幅提升\n医生罕见病诊断",
+          "body": "在一项随机试验中，罕见病推理LLM显著提高了医生的诊断准确率。",
+          "mini_headline": "LLM提升罕见病诊断",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "现代计算机系统依赖 syslog——一种在异构基础设施中记录关键事件的通用协议。快速扩张的医疗 AI 技术栈却没有对应物：目前没有标准方式记录这些模型如何、何时、由谁、为谁使用，因而难以衡量真实世界中的性能与结局、发现不良事件，或识别偏倚与数据集漂移。"
+                "x": "罕见病影响着全球数百万人，但及时诊断仍是重大的公共卫生难题。作者推出了用于罕见病诊断的开源推理LLM RaDaR（Rare Disease Navigator，32B 参数），以49,170例公开的自由文本病例和104,666例合成病例为训练数据，采用推理蒸馏和直接偏好优化方法。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaR模型的开发与多阶段验证框架。"
               },
               {
                 "t": "p",
-                "x": "作者提出了 MedLog，一种面向医疗 AI 的事件级日志协议。每当 AI 模型与人、另一种算法或自动化工作流交互时，MedLog 都会生成一条包含九个核心字段的记录：标头、模型、用户、对象、输入、产物、输出、结局和反馈。"
+                "x": "在包括671-billion-parameter的DeepSeek-R1在内的受评开源模型中，RaDaR在公开基准和四个外部验证数据集上均表现最强。在一项回顾性队列研究中，它在临床怀疑被记录之前，就在61.1%的病例中把最终诊断列入建议诊断的前五位；平均提前时间为1.9个月，相当于从首次就诊到临床怀疑这段时间的50.2%。"
               },
               {
                 "t": "p",
-                "x": "MedLog 已在美国、瑞士和越南的四个部署场景中应用：ICU 病情恶化预测、基于可穿戴设备信号的破伤风进展监测、脓毒症质量报告自动化，以及患者就诊预测。记录捕捉到了就诊预测在恶劣天气期间的 AI 性能下降，以及 ICU 恶化警报发出后实验室检测的增加。"
-              },
-              {
-                "t": "p",
-                "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
+                "x": "在一项随机医生辅助试验中，与仅使用互联网搜索相比，RaDaR辅助使医生的罕见病诊断准确率（主要结局）提高了21.4个百分点（P < 0.0001）。消融研究表明，合成数据可为长尾罕见病提供有用的训练信号。中国临床试验注册中心（Chinese Clinical Trial Registry）注册号：ChiCTR2500115619。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un registro universal para\ntoda interacción con IA médica",
-          "body": "Las implantaciones reales del protocolo MedLog detectaron que un modelo de asistencia se degradaba con mal tiempo.",
-          "mini_headline": "Registro universal para IA médica",
+          "headline": "Una IA razonadora ayuda a\ndiagnosticar enfermedades raras",
+          "body": "En un ensayo aleatorizado, un LLM que razona sobre enfermedades raras elevó mucho la precisión diagnóstica médica.",
+          "mini_headline": "Un LLM mejora el diagnóstico de enfermedades raras",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los sistemas informáticos modernos dependen de syslog, un protocolo universal que registra eventos críticos en infraestructuras heterogéneas. La pila de IA de la medicina, en rápido crecimiento, no tiene un equivalente: no existe una forma estándar de registrar cómo, cuándo, por quién y para quién se usan estos modelos, lo que dificulta medir el rendimiento y los resultados en el mundo real, detectar eventos adversos o identificar sesgos y la deriva de los conjuntos de datos."
+                "x": "Las enfermedades raras afectan a millones de personas en todo el mundo, pero el diagnóstico oportuno sigue siendo un gran desafío de salud pública. Los autores presentan RaDaR (Rare Disease Navigator), un LLM de razonamiento de código abierto (32B de parámetros) para el diagnóstico de enfermedades raras, entrenado con 49,170 casos públicos en texto libre y 104,666 casos sintéticos mediante destilación de razonamiento y optimización directa de preferencias."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: Desarrollo y marco de validación en varias etapas del modelo RaDaR."
               },
               {
                 "t": "p",
-                "x": "Los autores presentan MedLog, un protocolo para el registro de la IA médica a nivel de evento. Cada vez que un modelo de IA interactúa con una persona, otro algoritmo o un flujo de trabajo automatizado, MedLog crea un registro con nueve campos básicos: encabezado, modelo, usuario, objetivo, entradas, artefactos, salidas, resultados y retroalimentación."
+                "x": "RaDaR mostró el mejor rendimiento entre los modelos de código abierto evaluados, incluido DeepSeek-R1 (671-billion-parameter), en los benchmarks públicos y en cuatro conjuntos de validación externa. En un estudio de cohorte retrospectivo, situó el diagnóstico final entre los cinco primeros diagnósticos sugeridos antes de que se documentara la sospecha clínica en el 61.1% de los casos; la antelación media fue de 1.9 meses, el 50.2% del intervalo entre la primera consulta y la sospecha clínica."
               },
               {
                 "t": "p",
-                "x": "MedLog se aplicó en cuatro implantaciones en Estados Unidos, Suiza y Vietnam: predicción del deterioro en la ICU (unidad de cuidados intensivos), seguimiento de la progresión del tétanos a partir de señales de dispositivos portátiles, informes automatizados de calidad sobre sepsis y predicción de la asistencia de pacientes. Los registros captaron una degradación del rendimiento de la IA durante fenómenos meteorológicos severos en la predicción de asistencia y un aumento de las pruebas de laboratorio tras las alertas de deterioro en la ICU."
-              },
-              {
-                "t": "p",
-                "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
+                "x": "En un ensayo aleatorizado de asistencia a médicos, la ayuda de RaDaR mejoró la precisión diagnóstica de enfermedades raras de los médicos, el criterio principal de valoración, en 21.4 puntos porcentuales frente a la búsqueda en internet sola (P < 0.0001). Los estudios de ablación sugirieron que los datos sintéticos aportan una señal de entrenamiento útil para las enfermedades raras de cola larga. Identificador en el Chinese Clinical Trial Registry: ChiCTR2500115619."
               }
             ]
           }
@@ -169,105 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
-          "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
-          "mini_headline": "의료 AI 범용 로그",
+          "headline": "추론 AI가 높인\n의사 희귀질환 진단",
+          "body": "무작위 시험에서 희귀질환 추론 LLM이 의사의 진단 정확도를 크게 높였다.",
+          "mini_headline": "LLM, 희귀질환 진단 정확도 높여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기대고 있다. 빠르게 커지는 의료 AI 스택에는 이에 해당하는 것이 없다. 이 모델들이 어떻게, 언제, 누구에 의해, 누구를 위해 쓰이는지 기록하는 표준 방식이 없어 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
+                "x": "희귀질환은 전 세계 수백만 명에게 영향을 미치지만, 제때 진단하는 일은 여전히 큰 공중보건 과제다. 연구진은 희귀질환 진단용 오픈소스 추론 LLM인 RaDaR(Rare Disease Navigator, 32B 파라미터)를 내놓았다. 공개된 자유 서술형 증례 49,170건과 합성 증례 104,666건으로 학습했고, 추론 증류와 직접 선호 최적화 기법을 썼다."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaR 모델의 개발과 다단계 검증 체계."
               },
               {
                 "t": "p",
-                "x": "저자들은 의료 AI의 이벤트 단위 로깅 프로토콜인 MedLog를 제시한다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
+                "x": "RaDaR는 671-billion-parameter 규모의 DeepSeek-R1을 포함해 평가 대상 오픈소스 모델 가운데 공개 벤치마크와 외부 검증 데이터셋 네 개 전반에서 가장 강한 성능을 보였다. 후향적 코호트 연구에서는 임상적 의심이 기록되기 전에 61.1%의 증례에서 최종 진단을 제안 진단 상위 다섯 개 안에 올렸다. 평균 선행 시간은 1.9개월로, 첫 내원부터 임상적 의심까지 걸린 기간의 50.2%에 해당했다."
               },
               {
                 "t": "p",
-                "x": "MedLog는 미국, 스위스, 베트남의 네 가지 배치에 적용됐다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 환자 내원 예측에서 악천후 동안 나타난 AI 성능 저하와, ICU 악화 경보 이후 늘어난 검사실 검사가 담겼다."
-              },
-              {
-                "t": "p",
-                "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 제한하고, write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 포함됐다."
+                "x": "무작위 의사 보조 시험에서 RaDaR의 도움은 1차 평가변수인 의사의 희귀질환 진단 정확도를 인터넷 검색만 쓴 경우보다 21.4퍼센트포인트 높였다(P < 0.0001). 절제 연구에서는 합성 데이터가 롱테일 희귀질환 학습에 쓸모 있는 신호가 된다는 점이 드러났다. 중국 임상시험 등록소(Chinese Clinical Trial Registry) 식별번호는 ChiCTR2500115619다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "全ての医療AI利用を\n記録する共通ログ規格",
-          "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
-          "mini_headline": "医療AIの共通ログ",
+          "headline": "推論AIが医師の\n希少疾患診断を改善",
+          "body": "無作為化試験で、希少疾患向け推論LLMが医師の診断精度を大きく高めた。",
+          "mini_headline": "LLMが希少疾患診断を改善",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "現代のコンピューターシステムは、異種混在のインフラ全体で重要なイベントを記録する汎用プロトコル syslog に支えられている。急速に拡大する医療のAIスタックには、これに相当するものがない。これらのモデルがどのように、いつ、誰によって、誰のために使われたかを記録する標準的な方法がなく、実環境での性能や転帰の測定、有害事象の検出、バイアスやデータセットドリフトの特定が難しくなっている。"
+                "x": "希少疾患は世界で数百万人が抱えるが、適時の診断はいまも公衆衛生上の大きな課題である。著者らは希少疾患診断向けのオープンソース推論LLM、RaDaR（Rare Disease Navigator、32B パラメータ）を発表した。公開された自由記述の症例49,170件と合成症例104,666件を用い、推論蒸留と直接選好最適化で学習させた。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaRモデルの開発と多段階検証の枠組み。"
               },
               {
                 "t": "p",
-                "x": "著者らは、医療AIのイベント単位ロギングのためのプロトコル MedLog を提案する。AIモデルが人間、別のアルゴリズム、あるいは自動化されたワークフローとやり取りするたびに、MedLog はヘッダー、モデル、ユーザー、対象、入力、アーティファクト、出力、アウトカム、フィードバックという九つの中核フィールドからなる記録を作成する。"
+                "x": "RaDaRは、671-billion-parameterのDeepSeek-R1を含む評価対象のオープンソースモデルの中で、公開ベンチマークと四つの外部検証データセット全体を通じて最も高い性能を示した。後ろ向きコホート研究では、臨床的な疑いが記録される前に、61.1%の症例で最終診断を提示診断の上位五つに挙げた。平均リードタイムは1.9か月で、初診から臨床的な疑いまでの期間の50.2%に当たる。"
               },
               {
                 "t": "p",
-                "x": "MedLog は米国、スイス、ベトナムの四つの導入例に適用された。ICU での病状悪化予測、ウェアラブル信号による破傷風の進行モニタリング、敗血症の品質報告の自動化、患者の来院予測である。記録からは、来院予測における悪天候時のAI性能低下と、ICU の悪化アラート後の臨床検査の増加が捉えられた。"
-              },
-              {
-                "t": "p",
-                "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
+                "x": "無作為化された医師支援試験では、RaDaRの支援により、主要評価項目である医師の希少疾患診断精度がインターネット検索のみの場合と比べて21.4パーセントポイント向上した（P < 0.0001）。アブレーション研究からは、合成データがロングテールの希少疾患に有用な学習シグナルとなることが示唆された。中国臨床試験登録センター（Chinese Clinical Trial Registry）の識別番号はChiCTR2500115619である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "覆盖所有医疗AI交互的\n通用日志标准",
-          "body": "MedLog协议在实际部署中发现，就诊预测模型在恶劣天气下性能下降。",
-          "mini_headline": "医疗AI通用日志",
+          "headline": "推理AI大幅提升\n医生罕见病诊断",
+          "body": "在一项随机试验中，罕见病推理LLM显著提高了医生的诊断准确率。",
+          "mini_headline": "LLM提升罕见病诊断",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "现代计算机系统依赖 syslog——一种在异构基础设施中记录关键事件的通用协议。快速扩张的医疗 AI 技术栈却没有对应物：目前没有标准方式记录这些模型如何、何时、由谁、为谁使用，因而难以衡量真实世界中的性能与结局、发现不良事件，或识别偏倚与数据集漂移。"
+                "x": "罕见病影响着全球数百万人，但及时诊断仍是重大的公共卫生难题。作者推出了用于罕见病诊断的开源推理LLM RaDaR（Rare Disease Navigator，32B 参数），以49,170例公开的自由文本病例和104,666例合成病例为训练数据，采用推理蒸馏和直接偏好优化方法。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: RaDaR模型的开发与多阶段验证框架。"
               },
               {
                 "t": "p",
-                "x": "作者提出了 MedLog，一种面向医疗 AI 的事件级日志协议。每当 AI 模型与人、另一种算法或自动化工作流交互时，MedLog 都会生成一条包含九个核心字段的记录：标头、模型、用户、对象、输入、产物、输出、结局和反馈。"
+                "x": "在包括671-billion-parameter的DeepSeek-R1在内的受评开源模型中，RaDaR在公开基准和四个外部验证数据集上均表现最强。在一项回顾性队列研究中，它在临床怀疑被记录之前，就在61.1%的病例中把最终诊断列入建议诊断的前五位；平均提前时间为1.9个月，相当于从首次就诊到临床怀疑这段时间的50.2%。"
               },
               {
                 "t": "p",
-                "x": "MedLog 已在美国、瑞士和越南的四个部署场景中应用：ICU 病情恶化预测、基于可穿戴设备信号的破伤风进展监测、脓毒症质量报告自动化，以及患者就诊预测。记录捕捉到了就诊预测在恶劣天气期间的 AI 性能下降，以及 ICU 恶化警报发出后实验室检测的增加。"
-              },
-              {
-                "t": "p",
-                "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
+                "x": "在一项随机医生辅助试验中，与仅使用互联网搜索相比，RaDaR辅助使医生的罕见病诊断准确率（主要结局）提高了21.4个百分点（P < 0.0001）。消融研究表明，合成数据可为长尾罕见病提供有用的训练信号。中国临床试验注册中心（Chinese Clinical Trial Registry）注册号：ChiCTR2500115619。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un registro universal para\ntoda interacción con IA médica",
-          "body": "Las implantaciones reales del protocolo MedLog detectaron que un modelo de asistencia se degradaba con mal tiempo.",
-          "mini_headline": "Registro universal para IA médica",
+          "headline": "Una IA razonadora ayuda a\ndiagnosticar enfermedades raras",
+          "body": "En un ensayo aleatorizado, un LLM que razona sobre enfermedades raras elevó mucho la precisión diagnóstica médica.",
+          "mini_headline": "Un LLM mejora el diagnóstico de enfermedades raras",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los sistemas informáticos modernos dependen de syslog, un protocolo universal que registra eventos críticos en infraestructuras heterogéneas. La pila de IA de la medicina, en rápido crecimiento, no tiene un equivalente: no existe una forma estándar de registrar cómo, cuándo, por quién y para quién se usan estos modelos, lo que dificulta medir el rendimiento y los resultados en el mundo real, detectar eventos adversos o identificar sesgos y la deriva de los conjuntos de datos."
+                "x": "Las enfermedades raras afectan a millones de personas en todo el mundo, pero el diagnóstico oportuno sigue siendo un gran desafío de salud pública. Los autores presentan RaDaR (Rare Disease Navigator), un LLM de razonamiento de código abierto (32B de parámetros) para el diagnóstico de enfermedades raras, entrenado con 49,170 casos públicos en texto libre y 104,666 casos sintéticos mediante destilación de razonamiento y optimización directa de preferencias."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+                "cap": "Fig. 1: Desarrollo y marco de validación en varias etapas del modelo RaDaR."
               },
               {
                 "t": "p",
-                "x": "Los autores presentan MedLog, un protocolo para el registro de la IA médica a nivel de evento. Cada vez que un modelo de IA interactúa con una persona, otro algoritmo o un flujo de trabajo automatizado, MedLog crea un registro con nueve campos básicos: encabezado, modelo, usuario, objetivo, entradas, artefactos, salidas, resultados y retroalimentación."
+                "x": "RaDaR mostró el mejor rendimiento entre los modelos de código abierto evaluados, incluido DeepSeek-R1 (671-billion-parameter), en los benchmarks públicos y en cuatro conjuntos de validación externa. En un estudio de cohorte retrospectivo, situó el diagnóstico final entre los cinco primeros diagnósticos sugeridos antes de que se documentara la sospecha clínica en el 61.1% de los casos; la antelación media fue de 1.9 meses, el 50.2% del intervalo entre la primera consulta y la sospecha clínica."
               },
               {
                 "t": "p",
-                "x": "MedLog se aplicó en cuatro implantaciones en Estados Unidos, Suiza y Vietnam: predicción del deterioro en la ICU (unidad de cuidados intensivos), seguimiento de la progresión del tétanos a partir de señales de dispositivos portátiles, informes automatizados de calidad sobre sepsis y predicción de la asistencia de pacientes. Los registros captaron una degradación del rendimiento de la IA durante fenómenos meteorológicos severos en la predicción de asistencia y un aumento de las pruebas de laboratorio tras las alertas de deterioro en la ICU."
-              },
-              {
-                "t": "p",
-                "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
+                "x": "En un ensayo aleatorizado de asistencia a médicos, la ayuda de RaDaR mejoró la precisión diagnóstica de enfermedades raras de los médicos, el criterio principal de valoración, en 21.4 puntos porcentuales frente a la búsqueda en internet sola (P < 0.0001). Los estudios de ablación sugirieron que los datos sintéticos aportan una señal de entrenamiento útil para las enfermedades raras de cola larga. Identificador en el Chinese Clinical Trial Registry: ChiCTR2500115619."
               }
             ]
           }
@@ -275,189 +285,195 @@
       }
     },
     {
-      "id": "epic-agent-connectors",
+      "id": "doximity-scribe-prior-auth",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
-      "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
-      "mini_headline": "Epic, AI 에이전트에 EHR 개방",
+      "headline": "Doximity AI가\n사전승인 누락 짚는다",
+      "body": "Doximity AI 스크라이브가 보험사 사전승인 기준으로 빠진 내용을 짚는다.",
+      "mini_headline": "Doximity 스크라이브, 사전승인 겨냥",
       "tool": "Medicine",
-      "source": "Fierce Healthcare",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "이 기능은 보험사 사전승인 정책에 맞추려면 진료 기록에 무엇을 더 적어야 하는지 의료진에게 알려 준다. 사전승인 절차를 간소하게 하려는 취지다."
+          },
+          {
             "t": "img",
-            "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+            "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+            "cap": "Getty Images"
           },
           {
             "t": "p",
-            "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템으로 임상 데이터에 접근하게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs 위에서 돌아간다."
+            "x": "Doximity의 새 기능 PayerProof는 자사 앰비언트 AI 스크라이브에 들어간다. 회사 설명으로는 이 스크라이브를 도입한 의료 시스템이 190곳이 넘는다. 스크라이브가 작성한 기록을 보험사 사전승인 요건과 맞춰 보고 더 넣을 내용을 제안하는 식이다. 특정 치료에 Cigna 플랜이 요구하는 유전자 검사 날짜 같은 항목이 그 예라고 Doximity 임상 AI 파트너십 부사장 Dr. Kamal Menghrajani는 설명했다."
           },
           {
             "t": "p",
-            "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
+            "x": "“처음부터 무엇이 필요한지 의사가 알 수 있도록 도우면 절차가 한층 간소해지고, 환자도 필요한 치료를 훨씬 빨리 받을 수 있을 것”이라고 Menghrajani는 말했다. 제안 수용 여부는 의료진이 정하고, 보험사가 새 정책을 내면 기능도 자동으로 갱신된다."
           },
           {
             "t": "p",
-            "x": "초기 MCP 기능은 읽기 전용이다. Agent Factory 개발을 이끄는 Derek De Young은 Epic이 이를 넓힐 계획이며 외부 에이전트가 Epic에 정보를 다시 써넣게 될 수도 있다고 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
-          },
-          {
-            "t": "p",
-            "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 올려놓는 만큼 서드파티 앱은 점점 Epic의 AI가 쓰는 도구 역할을 하게 될 수 있다고 짚었다."
+            "x": "정부 규제를 받는 보험사는 1월 1일까지 전자 사전승인에 APIs를 써야 해서 업계가 기한 맞추기에 바쁘다. Humana, Abridge, Suki도 사전승인에 AI를 쓴다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Epic opens its EHR to\nthird-party AI agents",
-          "body": "Epic will add an MCP server in early 2027 that lets outside AI agents read clinical data from its EHR.",
-          "mini_headline": "Epic opens EHR to AI agents",
+          "headline": "Doximity's AI scribe now\nflags note gaps for prior auth",
+          "body": "Doximity's AI scribe now flags details clinicians should add so notes match insurers' prior-authorization policies.",
+          "mini_headline": "Doximity scribe targets prior auth",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "The feature will tell providers what details to add to clinical notes to align with insurers’ prior authorization policies, with the goal of streamlining the preapproval process."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "Electronic health record giant Epic is expanding its interoperability strategy to allow outside AI agents to access its clinical data through its EHR system. The company plans to introduce Model Context Protocol (MCP) server capabilities in the first quarter of 2027, initially building on its existing USCDI FHIR APIs."
+                "x": "Doximity’s new feature, called PayerProof, is embedded within its ambient AI scribe, which the company says has been deployed at more than 190 health systems. It checks the notes generated by the scribe against insurers’ prior authorization requirements and suggests details to add — for example, the date of a genetic test a Cigna plan requires for a certain treatment, said Dr. Kamal Menghrajani, vice president of clinical AI partnerships at Doximity."
               },
               {
                 "t": "p",
-                "x": "The move builds on October's launch of Agent Factory \"Connectors,\" which let Epic's agents—Emmie for patients, Art for clinicians and Penny for revenue cycle—reach outside data sources and act in third-party apps, cutting \"swivel-chair\" work. Developer-created connectors will appear on Epic Showroom starting in March 2027; Epic will charge developers to distribute them."
+                "x": "“If we can help physicians understand what's needed the first time, it'll really streamline things and hopefully get patients the care they need much faster,” she said. Clinicians decide whether to accept the suggestions, and the feature updates automatically as insurers put out new policies."
               },
               {
                 "t": "p",
-                "x": "Initial MCP capabilities will be read-only, but Epic intends to expand them, potentially letting outside agents write information back into Epic, said Derek De Young, who leads Agent Factory development. Epic will authenticate outside agents with OAuth."
-              },
-              {
-                "t": "p",
-                "x": "\"We believe that the best experience is going to be an integrated one, where this intelligence is embedded directly into the workflows,\" De Young said. A William Blair report notes the approach positions Epic's agents as the orchestration layer, so third-party apps could increasingly function as tools used by Epic's AI."
+                "x": "Humana, Abridge and Suki are also applying AI to prior authorization, as the industry races to meet a Jan. 1 deadline requiring government-regulated payers to use APIs for electronic prior authorization."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
-          "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
-          "mini_headline": "Epic, AI 에이전트에 EHR 개방",
+          "headline": "Doximity AI가\n사전승인 누락 짚는다",
+          "body": "Doximity AI 스크라이브가 보험사 사전승인 기준으로 빠진 내용을 짚는다.",
+          "mini_headline": "Doximity 스크라이브, 사전승인 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "이 기능은 보험사 사전승인 정책에 맞추려면 진료 기록에 무엇을 더 적어야 하는지 의료진에게 알려 준다. 사전승인 절차를 간소하게 하려는 취지다."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템으로 임상 데이터에 접근하게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs 위에서 돌아간다."
+                "x": "Doximity의 새 기능 PayerProof는 자사 앰비언트 AI 스크라이브에 들어간다. 회사 설명으로는 이 스크라이브를 도입한 의료 시스템이 190곳이 넘는다. 스크라이브가 작성한 기록을 보험사 사전승인 요건과 맞춰 보고 더 넣을 내용을 제안하는 식이다. 특정 치료에 Cigna 플랜이 요구하는 유전자 검사 날짜 같은 항목이 그 예라고 Doximity 임상 AI 파트너십 부사장 Dr. Kamal Menghrajani는 설명했다."
               },
               {
                 "t": "p",
-                "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
+                "x": "“처음부터 무엇이 필요한지 의사가 알 수 있도록 도우면 절차가 한층 간소해지고, 환자도 필요한 치료를 훨씬 빨리 받을 수 있을 것”이라고 Menghrajani는 말했다. 제안 수용 여부는 의료진이 정하고, 보험사가 새 정책을 내면 기능도 자동으로 갱신된다."
               },
               {
                 "t": "p",
-                "x": "초기 MCP 기능은 읽기 전용이다. Agent Factory 개발을 이끄는 Derek De Young은 Epic이 이를 넓힐 계획이며 외부 에이전트가 Epic에 정보를 다시 써넣게 될 수도 있다고 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
-              },
-              {
-                "t": "p",
-                "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 올려놓는 만큼 서드파티 앱은 점점 Epic의 AI가 쓰는 도구 역할을 하게 될 수 있다고 짚었다."
+                "x": "정부 규제를 받는 보험사는 1월 1일까지 전자 사전승인에 APIs를 써야 해서 업계가 기한 맞추기에 바쁘다. Humana, Abridge, Suki도 사전승인에 AI를 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Epic、EHRを外部の\nAIエージェントに開放",
-          "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
-          "mini_headline": "Epic、AIエージェントにEHR開放",
+          "headline": "DoximityのAIが\n事前承認向け記載漏れを指摘",
+          "body": "DoximityのAIスクライブが、保険者の事前承認方針に合うよう追記すべき点を示す。",
+          "mini_headline": "Doximity、事前承認にAIスクライブ活用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "この機能は、保険者の事前承認方針に沿うよう臨床記録に何を追記すべきかを医療者に示し、事前承認プロセスの効率化を目指す。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "電子カルテ(EHR)大手のEpicは相互運用性戦略を拡大し、外部のAIエージェントが同社のEHRシステムを通じて臨床データにアクセスできるようにする。同社は2027年第1四半期にModel Context Protocol(MCP)サーバー機能を導入する計画で、当初は既存のUSCDI FHIR APIsを土台とする。"
+                "x": "Doximityの新機能PayerProofは、同社のアンビエントAIスクライブに組み込まれている。同社によると、このスクライブは190を超える医療システムに導入済みだ。スクライブが生成した記録を保険者の事前承認要件と照合し、追記すべき内容を提案する。たとえば、ある治療についてCignaのプランが求める遺伝子検査の日付などだと、Doximityの臨床AIパートナーシップ担当副社長Dr. Kamal Menghrajaniは述べた。"
               },
               {
                 "t": "p",
-                "x": "この動きは、10月に始まったAgent Factoryの「Connectors」を発展させるものだ。Connectorsにより、患者向けのEmmie、臨床医向けのArt、収益サイクル向けのPennyといったEpicのエージェントが外部データソースにアクセスし、サードパーティーのアプリ上で操作を行えるようになり、「スイベルチェア(swivel-chair)」型の作業が減る。開発者が作成したコネクターは2027年3月からEpic Showroomに掲載され、Epicはその配布について開発者から料金を徴収する。"
+                "x": "「最初から何が必要かを医師が理解できるよう支援できれば、手続きは大きく効率化され、患者が必要な治療をずっと早く受けられるようになるはずだ」と同氏は語った。提案を採用するかは臨床医が判断し、保険者が新たな方針を出すと機能は自動で更新される。"
               },
               {
                 "t": "p",
-                "x": "当初のMCP機能は読み取り専用だが、Epicはこれを拡張する意向で、外部エージェントがEpicに情報を書き戻せるようになる可能性もあると、Agent Factoryの開発を率いるDerek De Young氏は述べた。EpicはOAuthで外部エージェントを認証する。"
-              },
-              {
-                "t": "p",
-                "x": "「最良の体験は、このインテリジェンスがワークフローに直接組み込まれた統合型のものになると考えている」とDe Young氏は語った。William Blairのレポートは、この手法がEpicのエージェントをオーケストレーション層に位置づけるもので、サードパーティーのアプリはEpicのAIが使うツールとして機能する場面が増える可能性があると指摘している。"
+                "x": "政府規制下の支払者に電子事前承認でのAPIs利用を義務づける1月1日の期限に向けて業界が急ぐなか、Humana、Abridge、SukiもAIを事前承認に応用している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Epic向第三方AI智能体\n开放其EHR系统",
-          "body": "Epic将于2027年初推出MCP服务器，让外部AI智能体读取其EHR临床数据。",
-          "mini_headline": "Epic向AI智能体开放EHR",
+          "headline": "Doximity的AI\n能提示预授权病历缺漏",
+          "body": "Doximity的AI记录工具会提示医生补充哪些内容，使病历符合保险公司预授权政策。",
+          "mini_headline": "Doximity记录工具瞄准预授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "该功能会告诉医疗服务提供者应在临床记录中补充哪些细节，以符合保险公司的预授权政策，目标是简化事先审批流程。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "电子病历巨头 Epic 正在扩展其互操作性战略，允许外部 AI 智能体通过其 EHR 系统访问临床数据。公司计划在 2027 年第一季度推出 Model Context Protocol（MCP）服务器功能，初期基于其现有的 USCDI FHIR APIs 构建。"
+                "x": "Doximity的新功能名为PayerProof，内嵌于其环境式AI记录工具中；公司称该工具已在超过190家医疗系统部署。它会将记录工具生成的病历与保险公司的预授权要求进行比对，并建议补充的细节——例如某个Cigna计划对特定治疗要求提供的基因检测日期，Doximity临床AI合作副总裁Dr. Kamal Menghrajani表示。"
               },
               {
                 "t": "p",
-                "x": "此举延续了 10 月推出的 Agent Factory“Connectors”。Connectors 让 Epic 的智能体——面向患者的 Emmie、面向临床医生的 Art 和面向收入周期的 Penny——能够访问外部数据源并在第三方应用中执行操作，减少“转椅式”（swivel-chair）工作。开发者创建的连接器将从 2027 年 3 月起上架 Epic Showroom，Epic 将向开发者收取分发费用。"
+                "x": "“如果我们能帮助医生第一次就弄清需要什么，流程就会真正简化，并有望让患者更快获得所需的治疗，”她说。是否采纳建议由临床医生决定；保险公司发布新政策时，该功能会自动更新。"
               },
               {
                 "t": "p",
-                "x": "负责 Agent Factory 开发的 Derek De Young 表示，最初的 MCP 功能为只读，但 Epic 打算加以扩展，未来可能允许外部智能体将信息写回 Epic。Epic 将使用 OAuth 对外部智能体进行身份验证。"
-              },
-              {
-                "t": "p",
-                "x": "De Young 说：“我们相信，最好的体验将是一种集成式体验，让这种智能直接嵌入工作流程。”William Blair 的一份报告指出，这一做法将 Epic 的智能体定位为编排层，第三方应用可能会越来越多地成为 Epic 的 AI 所使用的工具。"
+                "x": "Humana、Abridge和Suki也在将AI应用于预授权，整个行业正赶在1月1日截止日期前达标——该规定要求受政府监管的支付方使用APIs进行电子预授权。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Epic abre su EHR a agentes\nde IA de terceros",
-          "body": "Epic añadirá a comienzos de 2027 un servidor MCP para que agentes de IA externos lean datos clínicos de su EHR.",
-          "mini_headline": "Epic abre su EHR a agentes de IA",
+          "headline": "El escriba AI de Doximity marca\nvacíos para la preautorización",
+          "body": "El escriba AI de Doximity indica qué datos añadir para que las notas cumplan las políticas de autorización previa.",
+          "mini_headline": "Doximity apunta a la autorización previa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "La función indicará a los profesionales qué detalles añadir a las notas clínicas para ajustarlas a las políticas de autorización previa de las aseguradoras, con el objetivo de agilizar el proceso de aprobación previa."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "Epic, gigante de los historiales clínicos electrónicos, amplía su estrategia de interoperabilidad para que agentes de IA externos accedan a sus datos clínicos a través de su sistema EHR. La compañía prevé introducir capacidades de servidor Model Context Protocol (MCP) en el primer trimestre de 2027, inicialmente sobre sus APIs USCDI FHIR existentes."
+                "x": "La nueva función de Doximity, llamada PayerProof, está integrada en su escriba AI ambiental, que según la empresa se ha implantado en más de 190 sistemas de salud. Contrasta las notas generadas por el escriba con los requisitos de autorización previa de las aseguradoras y sugiere detalles que añadir; por ejemplo, la fecha de una prueba genética que un plan de Cigna exige para cierto tratamiento, explicó la Dr. Kamal Menghrajani, vicepresidenta de alianzas de AI clínica de Doximity."
               },
               {
                 "t": "p",
-                "x": "La medida amplía el lanzamiento en octubre de los \"Connectors\" de Agent Factory, que permiten a los agentes de Epic —Emmie para pacientes, Art para clínicos y Penny para el ciclo de ingresos— acceder a fuentes de datos externas y actuar en aplicaciones de terceros, lo que reduce el trabajo de \"silla giratoria\" (swivel-chair). Los conectores creados por desarrolladores aparecerán en Epic Showroom a partir de marzo de 2027; Epic cobrará a los desarrolladores por distribuirlos."
+                "x": "“Si podemos ayudar a los médicos a entender lo que se necesita desde la primera vez, realmente agilizará las cosas y, con suerte, los pacientes recibirán mucho antes la atención que necesitan”, dijo. Los clínicos deciden si aceptan las sugerencias, y la función se actualiza automáticamente cuando las aseguradoras publican nuevas políticas."
               },
               {
                 "t": "p",
-                "x": "Las capacidades iniciales de MCP serán de solo lectura, pero Epic tiene intención de ampliarlas, lo que podría permitir que agentes externos escriban información de vuelta en Epic, dijo Derek De Young, responsable del desarrollo de Agent Factory. Epic autenticará a los agentes externos con OAuth."
-              },
-              {
-                "t": "p",
-                "x": "\"Creemos que la mejor experiencia será una integrada, en la que esta inteligencia esté incorporada directamente en los flujos de trabajo\", dijo De Young. Un informe de William Blair señala que el enfoque sitúa a los agentes de Epic como la capa de orquestación, de modo que las aplicaciones de terceros podrían funcionar cada vez más como herramientas utilizadas por la IA de Epic."
+                "x": "Humana, Abridge y Suki también aplican AI a la autorización previa, mientras el sector se apresura a cumplir el plazo del 1 de enero que obliga a los pagadores regulados por el gobierno a usar APIs para la autorización previa electrónica."
               }
             ]
           }
@@ -465,121 +481,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
-          "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
-          "mini_headline": "Epic, AI 에이전트에 EHR 개방",
+          "headline": "Doximity AI가\n사전승인용 누락 짚는다",
+          "body": "Doximity AI 스크라이브가 보험사 사전승인 기준에 맞춰 보완점을 짚는다.",
+          "mini_headline": "Doximity 스크라이브, 사전승인 겨냥",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "이 기능은 보험사의 사전승인 정책에 맞도록 진료 기록에 어떤 내용을 더해야 하는지 의료진에게 알려 준다. 목표는 사전승인 절차를 간소화하는 것이다."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템을 통해 임상 데이터에 접근할 수 있게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs를 기반으로 한다."
+                "x": "Doximity의 새 기능 PayerProof는 회사의 앰비언트 AI 스크라이브에 내장돼 있으며, 회사에 따르면 이 스크라이브는 190곳이 넘는 의료 시스템에 도입됐다. 스크라이브가 만든 기록을 보험사의 사전승인 요건과 대조해 추가할 내용을 제안한다. 예를 들어 특정 치료에 대해 Cigna 플랜이 요구하는 유전자 검사 날짜 같은 것이라고 Doximity 임상 AI 파트너십 부사장 Dr. Kamal Menghrajani는 설명했다."
               },
               {
                 "t": "p",
-                "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업을 수행하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
+                "x": "“처음부터 무엇이 필요한지 의사가 알 수 있도록 도우면 절차가 한층 간소해지고, 환자도 필요한 치료를 훨씬 빨리 받을 수 있을 것”이라고 Menghrajani는 말했다. 제안을 받아들일지는 의료진이 정하며, 보험사가 새 정책을 내면 기능도 자동으로 갱신된다."
               },
               {
                 "t": "p",
-                "x": "초기 MCP 기능은 읽기 전용이지만 Epic은 이를 확대할 계획이며, 외부 에이전트가 Epic에 정보를 다시 써넣을 수 있게 될 수도 있다고 Agent Factory 개발을 이끄는 Derek De Young이 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
-              },
-              {
-                "t": "p",
-                "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 두는 것이어서, 서드파티 앱이 점점 Epic의 AI가 쓰는 도구로 기능할 수 있다고 짚었다."
+                "x": "정부 규제를 받는 보험사가 전자 사전승인에 APIs를 쓰도록 한 1월 1일 기한을 맞추려 업계가 서두르는 가운데, Humana, Abridge, Suki도 사전승인에 AI를 적용하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Epic、EHRを外部の\nAIエージェントに開放",
-          "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
-          "mini_headline": "Epic、AIエージェントにEHR開放",
+          "headline": "DoximityのAIが\n事前承認向け記載漏れを指摘",
+          "body": "DoximityのAIスクライブが、保険者の事前承認方針に合うよう追記すべき点を示す。",
+          "mini_headline": "Doximity、事前承認にAIスクライブ活用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "この機能は、保険者の事前承認方針に沿うよう臨床記録に何を追記すべきかを医療者に示し、事前承認プロセスの効率化を目指す。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "電子カルテ(EHR)大手のEpicは相互運用性戦略を拡大し、外部のAIエージェントが同社のEHRシステムを通じて臨床データにアクセスできるようにする。同社は2027年第1四半期にModel Context Protocol(MCP)サーバー機能を導入する計画で、当初は既存のUSCDI FHIR APIsを土台とする。"
+                "x": "Doximityの新機能PayerProofは、同社のアンビエントAIスクライブに組み込まれている。同社によると、このスクライブは190を超える医療システムに導入済みだ。スクライブが生成した記録を保険者の事前承認要件と照合し、追記すべき内容を提案する。たとえば、ある治療についてCignaのプランが求める遺伝子検査の日付などだと、Doximityの臨床AIパートナーシップ担当副社長Dr. Kamal Menghrajaniは述べた。"
               },
               {
                 "t": "p",
-                "x": "この動きは、10月に始まったAgent Factoryの「Connectors」を発展させるものだ。Connectorsにより、患者向けのEmmie、臨床医向けのArt、収益サイクル向けのPennyといったEpicのエージェントが外部データソースにアクセスし、サードパーティーのアプリ上で操作を行えるようになり、「スイベルチェア(swivel-chair)」型の作業が減る。開発者が作成したコネクターは2027年3月からEpic Showroomに掲載され、Epicはその配布について開発者から料金を徴収する。"
+                "x": "「最初から何が必要かを医師が理解できるよう支援できれば、手続きは大きく効率化され、患者が必要な治療をずっと早く受けられるようになるはずだ」と同氏は語った。提案を採用するかは臨床医が判断し、保険者が新たな方針を出すと機能は自動で更新される。"
               },
               {
                 "t": "p",
-                "x": "当初のMCP機能は読み取り専用だが、Epicはこれを拡張する意向で、外部エージェントがEpicに情報を書き戻せるようになる可能性もあると、Agent Factoryの開発を率いるDerek De Young氏は述べた。EpicはOAuthで外部エージェントを認証する。"
-              },
-              {
-                "t": "p",
-                "x": "「最良の体験は、このインテリジェンスがワークフローに直接組み込まれた統合型のものになると考えている」とDe Young氏は語った。William Blairのレポートは、この手法がEpicのエージェントをオーケストレーション層に位置づけるもので、サードパーティーのアプリはEpicのAIが使うツールとして機能する場面が増える可能性があると指摘している。"
+                "x": "政府規制下の支払者に電子事前承認でのAPIs利用を義務づける1月1日の期限に向けて業界が急ぐなか、Humana、Abridge、SukiもAIを事前承認に応用している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Epic向第三方AI智能体\n开放其EHR系统",
-          "body": "Epic将于2027年初推出MCP服务器，让外部AI智能体读取其EHR临床数据。",
-          "mini_headline": "Epic向AI智能体开放EHR",
+          "headline": "Doximity的AI\n能提示预授权病历缺漏",
+          "body": "Doximity的AI记录工具会提示医生补充哪些内容，使病历符合保险公司预授权政策。",
+          "mini_headline": "Doximity记录工具瞄准预授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "该功能会告诉医疗服务提供者应在临床记录中补充哪些细节，以符合保险公司的预授权政策，目标是简化事先审批流程。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "电子病历巨头 Epic 正在扩展其互操作性战略，允许外部 AI 智能体通过其 EHR 系统访问临床数据。公司计划在 2027 年第一季度推出 Model Context Protocol（MCP）服务器功能，初期基于其现有的 USCDI FHIR APIs 构建。"
+                "x": "Doximity的新功能名为PayerProof，内嵌于其环境式AI记录工具中；公司称该工具已在超过190家医疗系统部署。它会将记录工具生成的病历与保险公司的预授权要求进行比对，并建议补充的细节——例如某个Cigna计划对特定治疗要求提供的基因检测日期，Doximity临床AI合作副总裁Dr. Kamal Menghrajani表示。"
               },
               {
                 "t": "p",
-                "x": "此举延续了 10 月推出的 Agent Factory“Connectors”。Connectors 让 Epic 的智能体——面向患者的 Emmie、面向临床医生的 Art 和面向收入周期的 Penny——能够访问外部数据源并在第三方应用中执行操作，减少“转椅式”（swivel-chair）工作。开发者创建的连接器将从 2027 年 3 月起上架 Epic Showroom，Epic 将向开发者收取分发费用。"
+                "x": "“如果我们能帮助医生第一次就弄清需要什么，流程就会真正简化，并有望让患者更快获得所需的治疗，”她说。是否采纳建议由临床医生决定；保险公司发布新政策时，该功能会自动更新。"
               },
               {
                 "t": "p",
-                "x": "负责 Agent Factory 开发的 Derek De Young 表示，最初的 MCP 功能为只读，但 Epic 打算加以扩展，未来可能允许外部智能体将信息写回 Epic。Epic 将使用 OAuth 对外部智能体进行身份验证。"
-              },
-              {
-                "t": "p",
-                "x": "De Young 说：“我们相信，最好的体验将是一种集成式体验，让这种智能直接嵌入工作流程。”William Blair 的一份报告指出，这一做法将 Epic 的智能体定位为编排层，第三方应用可能会越来越多地成为 Epic 的 AI 所使用的工具。"
+                "x": "Humana、Abridge和Suki也在将AI应用于预授权，整个行业正赶在1月1日截止日期前达标——该规定要求受政府监管的支付方使用APIs进行电子预授权。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Epic abre su EHR a agentes\nde IA de terceros",
-          "body": "Epic añadirá a comienzos de 2027 un servidor MCP para que agentes de IA externos lean datos clínicos de su EHR.",
-          "mini_headline": "Epic abre su EHR a agentes de IA",
+          "headline": "El escriba AI de Doximity marca\nvacíos para la preautorización",
+          "body": "El escriba AI de Doximity indica qué datos añadir para que las notas cumplan las políticas de autorización previa.",
+          "mini_headline": "Doximity apunta a la autorización previa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "La función indicará a los profesionales qué detalles añadir a las notas clínicas para ajustarlas a las políticas de autorización previa de las aseguradoras, con el objetivo de agilizar el proceso de aprobación previa."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+                "src": "https://imgproxy.divecdn.com/RBLn094-coxSBEHkduHShMkLwf_8Lqk4ABWaO-zr7cQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "Epic, gigante de los historiales clínicos electrónicos, amplía su estrategia de interoperabilidad para que agentes de IA externos accedan a sus datos clínicos a través de su sistema EHR. La compañía prevé introducir capacidades de servidor Model Context Protocol (MCP) en el primer trimestre de 2027, inicialmente sobre sus APIs USCDI FHIR existentes."
+                "x": "La nueva función de Doximity, llamada PayerProof, está integrada en su escriba AI ambiental, que según la empresa se ha implantado en más de 190 sistemas de salud. Contrasta las notas generadas por el escriba con los requisitos de autorización previa de las aseguradoras y sugiere detalles que añadir; por ejemplo, la fecha de una prueba genética que un plan de Cigna exige para cierto tratamiento, explicó la Dr. Kamal Menghrajani, vicepresidenta de alianzas de AI clínica de Doximity."
               },
               {
                 "t": "p",
-                "x": "La medida amplía el lanzamiento en octubre de los \"Connectors\" de Agent Factory, que permiten a los agentes de Epic —Emmie para pacientes, Art para clínicos y Penny para el ciclo de ingresos— acceder a fuentes de datos externas y actuar en aplicaciones de terceros, lo que reduce el trabajo de \"silla giratoria\" (swivel-chair). Los conectores creados por desarrolladores aparecerán en Epic Showroom a partir de marzo de 2027; Epic cobrará a los desarrolladores por distribuirlos."
+                "x": "“Si podemos ayudar a los médicos a entender lo que se necesita desde la primera vez, realmente agilizará las cosas y, con suerte, los pacientes recibirán mucho antes la atención que necesitan”, dijo. Los clínicos deciden si aceptan las sugerencias, y la función se actualiza automáticamente cuando las aseguradoras publican nuevas políticas."
               },
               {
                 "t": "p",
-                "x": "Las capacidades iniciales de MCP serán de solo lectura, pero Epic tiene intención de ampliarlas, lo que podría permitir que agentes externos escriban información de vuelta en Epic, dijo Derek De Young, responsable del desarrollo de Agent Factory. Epic autenticará a los agentes externos con OAuth."
-              },
-              {
-                "t": "p",
-                "x": "\"Creemos que la mejor experiencia será una integrada, en la que esta inteligencia esté incorporada directamente en los flujos de trabajo\", dijo De Young. Un informe de William Blair señala que el enfoque sitúa a los agentes de Epic como la capa de orquestación, de modo que las aplicaciones de terceros podrían funcionar cada vez más como herramientas utilizadas por la IA de Epic."
+                "x": "Humana, Abridge y Suki también aplican AI a la autorización previa, mientras el sector se apresura a cumplir el plazo del 1 de enero que obliga a los pagadores regulados por el gobierno a usar APIs para la autorización previa electrónica."
               }
             ]
           }
@@ -587,321 +607,281 @@
       }
     },
     {
-      "id": "mfds-ai-drugdev-guideline",
-      "source_lang": "ko",
+      "id": "mit-csail-antidepressant-sensor",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "식약처, AI 의약품 개발\n가이드라인 마련",
-      "body": "식약처는 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차를 담았다.",
-      "mini_headline": "식약처 AI 의약품 개발 지침",
+      "headline": "비접촉 AI 센서가\n수면 중 항우울제 감지",
+      "body": "MIT 모델이 비접촉 수면 호흡으로 항우울제 복용을 감지해 중단을 짚을 수 있다.",
+      "mini_headline": "AI 센서, 항우울제 복용 감지",
       "tool": "Medicine",
-      "source": "메디칼타임즈",
-      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "국내 제약바이오기업들의 인공지능(AI)을 활용한 의약품 개발이 확대되는 가운데 식품의약품안전처가 '인공지능(AI)을 활용한 의약품 개발 시 고려사항' 가이드라인 제정안을 마련하고 의견 수렴에 나섰다. 업계의 검토의견은 오는 10일까지 접수한다."
-          },
-          {
             "t": "img",
-            "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-            "cap": "식품의약품안전처가 AI를 활용한 의약품 개발의 규제 불확실성을 해소하기 위해 가이드라인 마련에 나섰다. (AI 생성 이미지)"
+            "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+            "cap": "잠든 남성 주위에 호흡을 나타내는 선과 디지털 노드 기호를 배치한 사진 일러스트"
           },
           {
             "t": "p",
-            "x": "2024년 안내서를 보완해 AI 산출물을 규제적 근거로 활용할 경우 필요한 모델의 신뢰성 평가와 생애주기 관리 방안을 제시했다. 신뢰성 평가 절차는 ▲관심 질문 정의 ▲사용맥락 정의 ▲모델 위험도 평가 ▲신뢰성 확보 계획 수립 ▲평가계획 실행 ▲결과 및 계획 일탈 문서화 ▲모델 적정성 판단 등 7단계로 구분했다. 모델 위험도는 낮음, 중간, 높음으로 평가하도록 했다."
+            "x": "주요우울장애 환자의 약 절반은 복용을 시작한 지 여섯 달 안에 처방대로 약을 먹지 않게 된다. MIT CSAIL 연구진은 Nature Biomedical Engineering(Dec. 1)에 낸 논문에서, 무선 신호로 작동하는 비접촉 침실 센서가 잡은 수면 중 호흡만으로 자체 AI 시스템이 항우울제 복용 징후를 감지할 수 있다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "후기 확증 임상시험에서는 전처리 과정과 AI 모델을 데이터베이스 잠금 및 눈가림 해제 전에 고정하고 통계분석계획에 문서화할 것을 권고했으며, 시험 도중 점진적 학습은 적용하지 않는 것이 바람직하다는 입장이다."
+            "x": "모델은 먼저 호흡에서 뇌 활동(EEG)을 예측하도록 학습했고, 두 번째 구성 요소가 그 예측값으로 항우울제 복용을 가려냈다. 데이터셋 여섯 개에서 20,552명이 잔 62,606밤을 시험해 보니, 항우울제를 먹은 밤과 먹지 않은 밤을 약 84% 맞혔다(처음 보는 데이터셋에서는 87%). SSRIs는 약 90%, SNRIs는 95%였다."
           },
           {
             "t": "p",
-            "x": "외부 AI 모델을 활용하더라도 적합성을 확인하고 산출물 활용 과정을 관리할 책임은 개발사와 신청자에게 있다. 단순 업무 효율화 목적의 AI 활용은 적용 범위에서 제외했다."
+            "x": "“상세한 투약 기록이 있는 한 참가자의 경우, 약 나흘 연속 밤의 데이터면 용량 변화를 안정적으로 감지하기에 충분했다”고 주저자 Ali Mirzazadeh는 말했다. 정신과 의사로서는 환자가 약을 끊었을지 모른다는 신호를 일찍 받아 볼 수 있다. 다만 이번 연구는 후향적 분석이었다. “인과관계를 주장하려면 전향적 연구가 필요하다.”"
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "식약처, AI 의약품 개발\n가이드라인 마련",
-          "body": "식약처는 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차를 담았다.",
-          "mini_headline": "식약처 AI 의약품 개발 지침",
+        "en": {
+          "headline": "Contactless AI sensor spots\nantidepressant use in sleep",
+          "body": "An MIT model spots antidepressant use from contactless breathing in sleep, which could flag patients who stop treatment.",
+          "mini_headline": "AI sensor detects antidepressant use",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "국내 제약바이오기업들의 인공지능(AI)을 활용한 의약품 개발이 확대되는 가운데 식품의약품안전처가 '인공지능(AI)을 활용한 의약품 개발 시 고려사항' 가이드라인 제정안을 마련하고 의견 수렴에 나섰다. 업계의 검토의견은 오는 10일까지 접수한다."
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "식품의약품안전처가 AI를 활용한 의약품 개발의 규제 불확실성을 해소하기 위해 가이드라인 마련에 나섰다. (AI 생성 이미지)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "Photo illustration of sleeping man with lines representing breath and digital node symbols around him"
               },
               {
                 "t": "p",
-                "x": "2024년 안내서를 보완해 AI 산출물을 규제적 근거로 활용할 경우 필요한 모델의 신뢰성 평가와 생애주기 관리 방안을 제시했다. 신뢰성 평가 절차는 ▲관심 질문 정의 ▲사용맥락 정의 ▲모델 위험도 평가 ▲신뢰성 확보 계획 수립 ▲평가계획 실행 ▲결과 및 계획 일탈 문서화 ▲모델 적정성 판단 등 7단계로 구분했다. 모델 위험도는 낮음, 중간, 높음으로 평가하도록 했다."
+                "x": "Roughly half of people with major depression are no longer taking their medication as prescribed within six months of starting. MIT CSAIL researchers report in Nature Biomedical Engineering (Dec. 1) that their AI system can detect signs of antidepressant use from breathing during sleep, recorded by a contactless bedroom sensor that uses wireless signals."
               },
               {
                 "t": "p",
-                "x": "후기 확증 임상시험에서는 전처리 과정과 AI 모델을 데이터베이스 잠금 및 눈가림 해제 전에 고정하고 통계분석계획에 문서화할 것을 권고했으며, 시험 도중 점진적 학습은 적용하지 않는 것이 바람직하다는 입장이다."
+                "x": "The model learned to predict brain activity (EEG) from breathing, then a second component used that to detect antidepressant use. Tested on 62,606 nights of sleep from 20,552 people across six datasets, it told apart nights with and without antidepressant use about 84 percent of the time (87 percent on an unseen dataset), around 90 percent for SSRIs and 95 percent for SNRIs."
               },
               {
                 "t": "p",
-                "x": "외부 AI 모델을 활용하더라도 적합성을 확인하고 산출물 활용 과정을 관리할 책임은 개발사와 신청자에게 있다. 단순 업무 효율화 목적의 AI 활용은 적용 범위에서 제외했다."
+                "x": "“For one participant with detailed dosing records, about four consecutive nights of data were enough to reliably detect a change in dose,” says lead author Ali Mirzazadeh. A psychiatrist could get an early signal that a patient might have stopped their medication. The study was retrospective; “To claim a causal relationship, it needs a prospective study.”"
               }
             ]
           }
         },
-        "en": {
-          "headline": "Korea's MFDS drafts guideline\non AI in drug development",
-          "body": "The MFDS guideline sets out model credibility assessment steps for using AI outputs as regulatory evidence.",
-          "mini_headline": "MFDS guideline on AI drug development",
+        "ko": {
+          "headline": "비접촉 AI 센서가\n수면 중 항우울제 감지",
+          "body": "MIT 모델이 비접촉 수면 호흡으로 항우울제 복용을 감지해 중단을 짚을 수 있다.",
+          "mini_headline": "AI 센서, 항우울제 복용 감지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "As domestic pharmaceutical and biotech companies increasingly use artificial intelligence (AI) in drug development, the Ministry of Food and Drug Safety (MFDS) has drafted a guideline, 'Considerations for Drug Development Using Artificial Intelligence (AI),' and opened it for comment. Industry review comments will be accepted until the 10th."
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "The Ministry of Food and Drug Safety has begun preparing a guideline to resolve regulatory uncertainty in drug development using AI. (AI-generated image)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "잠든 남성 주위에 호흡을 나타내는 선과 디지털 노드 기호를 배치한 사진 일러스트"
               },
               {
                 "t": "p",
-                "x": "Supplementing a 2024 guidance document, it sets out the model credibility assessment and lifecycle management needed when AI outputs are used as regulatory evidence. The credibility assessment process is divided into 7 steps: defining the question of interest; defining the context of use; assessing model risk; drawing up a credibility plan; executing the assessment plan; documenting results and deviations from the plan; and judging model adequacy. Model risk is to be rated low, medium or high."
+                "x": "주요우울장애 환자의 약 절반은 복용을 시작한 지 여섯 달 안에 처방대로 약을 먹지 않게 된다. MIT CSAIL 연구진은 Nature Biomedical Engineering(Dec. 1)에 낸 논문에서, 무선 신호로 작동하는 비접촉 침실 센서가 잡은 수면 중 호흡만으로 자체 AI 시스템이 항우울제 복용 징후를 감지할 수 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "For late-stage confirmatory clinical trials, it recommends fixing the preprocessing steps and the AI model before database lock and unblinding and documenting them in the statistical analysis plan, and its position is that incremental learning should preferably not be applied during the trial."
+                "x": "모델은 먼저 호흡에서 뇌 활동(EEG)을 예측하도록 학습했고, 두 번째 구성 요소가 그 예측값으로 항우울제 복용을 가려냈다. 데이터셋 여섯 개에서 20,552명이 잔 62,606밤을 시험해 보니, 항우울제를 먹은 밤과 먹지 않은 밤을 약 84% 맞혔다(처음 보는 데이터셋에서는 87%). SSRIs는 약 90%, SNRIs는 95%였다."
               },
               {
                 "t": "p",
-                "x": "Even when an external AI model is used, developers and applicants remain responsible for confirming its suitability and managing how its outputs are used. AI used simply to improve work efficiency is excluded from the scope."
+                "x": "“상세한 투약 기록이 있는 한 참가자의 경우, 약 나흘 연속 밤의 데이터면 용량 변화를 안정적으로 감지하기에 충분했다”고 주저자 Ali Mirzazadeh는 말했다. 정신과 의사로서는 환자가 약을 끊었을지 모른다는 신호를 일찍 받아 볼 수 있다. 다만 이번 연구는 후향적 분석이었다. “인과관계를 주장하려면 전향적 연구가 필요하다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "食薬処がAI医薬品開発の\nガイドライン案を策定",
-          "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
-          "mini_headline": "食薬処のAI医薬品開発指針",
+          "headline": "非接触AIセンサーが\n睡眠中に抗うつ薬服用を検知",
+          "body": "MITのモデルは睡眠中の呼吸から非接触で抗うつ薬服用を見抜き、服薬中断の発見に役立ちうる。",
+          "mini_headline": "AIセンサーが抗うつ薬服用を検知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "国内の製薬・バイオ企業による人工知能(AI)を活用した医薬品開発が広がるなか、食品医薬品安全処(食薬処)は「人工知能(AI)を活用した医薬品開発時の考慮事項」ガイドラインの制定案をまとめ、意見募集を始めた。業界からの検討意見は10日まで受け付ける。"
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "食品医薬品安全処は、AIを活用した医薬品開発における規制の不確実性を解消するため、ガイドラインの策定に乗り出した。(AI生成画像)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "眠る男性の周囲に、呼吸を表す線とデジタルノードの記号を配した写真イラスト"
               },
               {
                 "t": "p",
-                "x": "2024年の案内書を補完し、AIの出力を規制上の根拠として活用する場合に必要なモデルの信頼性評価とライフサイクル管理の方策を示した。信頼性評価の手順は、▲関心のある問いの定義 ▲使用コンテキストの定義 ▲モデルリスクの評価 ▲信頼性確保計画の策定 ▲評価計画の実行 ▲結果と計画からの逸脱の文書化 ▲モデル適正性の判断の7段階に分けた。モデルリスクは低・中・高で評価するとした。"
+                "x": "大うつ病の人の約半数は、服薬開始から六か月以内に処方どおりの服用をやめている。MIT CSAILの研究者らはNature Biomedical Engineering（Dec. 1）で、無線信号を使う非接触の寝室センサーで記録した睡眠中の呼吸から、自分たちのAIシステムが抗うつ薬使用の兆候を検出できると報告した。"
               },
               {
                 "t": "p",
-                "x": "後期の検証的臨床試験では、前処理の過程とAIモデルをデータベースロックおよび盲検解除の前に固定し、統計解析計画に文書化するよう勧告した。試験中の漸進的学習は適用しないことが望ましいとの立場だ。"
+                "x": "モデルはまず呼吸から脳活動（EEG）を予測するよう学習し、続いて二つ目の構成要素がそれを用いて抗うつ薬使用を検出した。六つのデータセットにわたる20,552人の睡眠62,606夜で検証したところ、抗うつ薬使用の有無を約84%の確率で見分けた（未知のデータセットでは87%）。SSRIsでは約90%、SNRIsでは95%だった。"
               },
               {
                 "t": "p",
-                "x": "外部のAIモデルを活用する場合でも、適合性を確認し出力の活用過程を管理する責任は開発企業と申請者にある。単なる業務効率化を目的としたAI活用は適用範囲から除外した。"
+                "x": "「詳細な投薬記録を持つ参加者では、約四夜連続のデータで用量の変化を確実に検出できた」と筆頭著者のAli Mirzazadehは言う。精神科医は、患者が服薬をやめた可能性について早期のシグナルを得られる。研究は後ろ向きで、「因果関係を主張するには前向き研究が必要だ」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国食药处制定\nAI药物研发指南草案",
-          "body": "食药处在指南中纳入了将AI产出用作监管依据所需的模型可信度评估程序。",
-          "mini_headline": "食药处AI药物研发指南",
+          "headline": "无接触AI传感器\n从睡眠中识别抗抑郁药",
+          "body": "MIT模型通过无接触监测睡眠呼吸识别抗抑郁药使用，有望发现停药患者。",
+          "mini_headline": "AI传感器识别抗抑郁药使用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "随着韩国国内制药和生物企业越来越多地利用人工智能（AI）开发药物，食品医药品安全处（食药处）拟定了《利用人工智能（AI）开发药物时的考虑事项》指南草案，并开始征求意见。业界审查意见受理截至10日。"
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "食品医药品安全处着手制定指南，以消除利用AI开发药物时的监管不确定性。（AI生成图片）"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "照片插画：一名熟睡的男子，周围有代表呼吸的线条和数字节点符号"
               },
               {
                 "t": "p",
-                "x": "指南补充了2024年的指导文件，提出了将AI产出用作监管依据时所需的模型可信度评估与生命周期管理方案。可信度评估程序分为7个步骤：▲定义关注问题 ▲定义使用情境 ▲评估模型风险 ▲制定可信度保障计划 ▲执行评估计划 ▲记录结果及与计划的偏离 ▲判断模型适当性。模型风险按低、中、高进行评估。"
+                "x": "约一半重度抑郁症患者在开始用药后六个月内就不再按处方服药。MIT CSAIL研究人员在Nature Biomedical Engineering（Dec. 1）上报告称，他们的AI系统能从睡眠呼吸中识别抗抑郁药使用迹象，呼吸数据由一款利用无线信号的无接触卧室传感器记录。"
               },
               {
                 "t": "p",
-                "x": "在后期确证性临床试验中，指南建议在数据库锁定和揭盲之前固定预处理流程和AI模型，并记录在统计分析计划中；同时认为试验期间最好不要采用增量学习。"
+                "x": "该模型先学会根据呼吸预测脑活动（EEG），再由第二个组件据此识别抗抑郁药使用。在六个数据集中来自20,552人的62,606个夜晚睡眠数据上测试，它区分有无使用抗抑郁药的夜晚的准确率约为84%（在未见过的数据集上为87%），SSRIs约为90%，SNRIs为95%。"
               },
               {
                 "t": "p",
-                "x": "即使使用外部AI模型，确认其适用性并管理产出使用过程的责任也在于开发企业和申请人。仅以提升工作效率为目的的AI使用不在适用范围内。"
+                "x": "“对于一名有详细给药记录的参与者，大约连续四个夜晚的数据就足以可靠地检测到剂量变化，”第一作者Ali Mirzazadeh说。精神科医生可借此及早获得患者可能已停药的信号。该研究为回顾性研究；“要主张因果关系，需要进行前瞻性研究。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La MFDS prepara una guía sobre\nIA en el desarrollo de fármacos",
-          "body": "La guía de la MFDS fija cómo evaluar la credibilidad de modelos para usar resultados de IA como base regulatoria.",
-          "mini_headline": "Guía de la MFDS sobre IA en fármacos",
+          "headline": "Sensor AI sin contacto detecta\nantidepresivos durante el sueño",
+          "body": "Un modelo del MIT detecta antidepresivos en la respiración nocturna, sin contacto, y podría alertar de abandonos.",
+          "mini_headline": "Un sensor AI detecta el uso de antidepresivos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mientras las farmacéuticas y biotecnológicas surcoreanas amplían el uso de la inteligencia artificial (IA) en el desarrollo de medicamentos, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) ha elaborado un borrador de guía titulado 'Consideraciones para el desarrollo de medicamentos con inteligencia artificial (IA)' y lo ha sometido a consulta. Las observaciones del sector se recibirán hasta el día 10."
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "El Ministerio de Seguridad de Alimentos y Medicamentos prepara una guía para despejar la incertidumbre regulatoria en el desarrollo de medicamentos con IA. (Imagen generada por IA)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "Fotoilustración de un hombre dormido con líneas que representan la respiración y símbolos de nodos digitales a su alrededor"
               },
               {
                 "t": "p",
-                "x": "Complementa la guía de 2024 y expone la evaluación de credibilidad del modelo y la gestión de su ciclo de vida necesarias cuando los resultados de la IA se usan como base regulatoria. El procedimiento de evaluación de credibilidad se divide en 7 etapas: ▲definir la pregunta de interés ▲definir el contexto de uso ▲evaluar el riesgo del modelo ▲elaborar un plan para asegurar la credibilidad ▲ejecutar el plan de evaluación ▲documentar los resultados y las desviaciones del plan ▲determinar la idoneidad del modelo. El riesgo del modelo se calificará como bajo, medio o alto."
+                "x": "Aproximadamente la mitad de las personas con depresión mayor deja de tomar la medicación según lo prescrito en los seis meses posteriores a empezarla. Investigadores de MIT CSAIL informan en Nature Biomedical Engineering (1 de diciembre) de que su sistema de AI puede detectar señales del uso de antidepresivos a partir de la respiración durante el sueño, registrada por un sensor de dormitorio sin contacto que usa señales inalámbricas."
               },
               {
                 "t": "p",
-                "x": "Para los ensayos clínicos confirmatorios de fase tardía, recomienda fijar el preprocesamiento y el modelo de IA antes del cierre de la base de datos y el desenmascaramiento, y documentarlos en el plan de análisis estadístico; además, considera preferible no aplicar aprendizaje incremental durante el ensayo."
+                "x": "El modelo aprendió a predecir la actividad cerebral (EEG) a partir de la respiración y luego un segundo componente la usó para detectar el uso de antidepresivos. Probado con 62,606 noches de sueño de 20,552 personas en seis conjuntos de datos, distinguió las noches con y sin antidepresivos alrededor del 84% de las veces (87% en un conjunto no visto), cerca del 90% con SSRIs y el 95% con SNRIs."
               },
               {
                 "t": "p",
-                "x": "Aunque se utilicen modelos de IA externos, la responsabilidad de verificar su idoneidad y gestionar el uso de sus resultados recae en el desarrollador y el solicitante. El uso de la IA con el único fin de mejorar la eficiencia del trabajo queda fuera del ámbito de aplicación."
+                "x": "“En un participante con registros detallados de dosis, unas cuatro noches consecutivas de datos bastaron para detectar de forma fiable un cambio de dosis”, afirma el autor principal, Ali Mirzazadeh. Un psiquiatra podría recibir una señal temprana de que un paciente quizá dejó su medicación. El estudio fue retrospectivo; “Para afirmar una relación causal, se necesita un estudio prospectivo”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Korea's MFDS drafts guideline\non AI in drug development",
-          "body": "The MFDS guideline sets out model credibility assessment steps for using AI outputs as regulatory evidence.",
-          "mini_headline": "MFDS guideline on AI drug development",
+        "ko": {
+          "headline": "비접촉 AI 센서가\n수면 중 항우울제 감지",
+          "body": "MIT 모델이 비접촉 수면 호흡으로 항우울제 복용을 감지해 중단을 짚을 수 있다.",
+          "mini_headline": "AI 센서, 항우울제 복용 감지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "As domestic pharmaceutical and biotech companies increasingly use artificial intelligence (AI) in drug development, the Ministry of Food and Drug Safety (MFDS) has drafted a guideline, 'Considerations for Drug Development Using Artificial Intelligence (AI),' and opened it for comment. Industry review comments will be accepted until the 10th."
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "The Ministry of Food and Drug Safety has begun preparing a guideline to resolve regulatory uncertainty in drug development using AI. (AI-generated image)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "잠든 남성 주위에 호흡을 나타내는 선과 디지털 노드 기호를 배치한 사진 일러스트"
               },
               {
                 "t": "p",
-                "x": "Supplementing a 2024 guidance document, it sets out the model credibility assessment and lifecycle management needed when AI outputs are used as regulatory evidence. The credibility assessment process is divided into 7 steps: defining the question of interest; defining the context of use; assessing model risk; drawing up a credibility plan; executing the assessment plan; documenting results and deviations from the plan; and judging model adequacy. Model risk is to be rated low, medium or high."
+                "x": "주요우울장애 환자의 약 절반은 복용을 시작한 지 여섯 달 안에 처방대로 약을 먹지 않게 된다. MIT CSAIL 연구진은 Nature Biomedical Engineering(Dec. 1)에서, 무선 신호를 쓰는 비접촉 침실 센서로 기록한 수면 중 호흡에서 자신들의 AI 시스템이 항우울제 복용 징후를 감지할 수 있다고 보고했다."
               },
               {
                 "t": "p",
-                "x": "For late-stage confirmatory clinical trials, it recommends fixing the preprocessing steps and the AI model before database lock and unblinding and documenting them in the statistical analysis plan, and its position is that incremental learning should preferably not be applied during the trial."
+                "x": "모델은 먼저 호흡으로 뇌 활동(EEG)을 예측하도록 학습했고, 이어 두 번째 구성 요소가 이를 바탕으로 항우울제 복용을 감지했다. 여섯 개 데이터셋에 걸친 20,552명의 수면 62,606밤으로 시험한 결과, 항우울제를 복용한 밤과 그렇지 않은 밤을 약 84%의 경우 구분했다(처음 보는 데이터셋에서는 87%). SSRIs는 약 90%, SNRIs는 95%였다."
               },
               {
                 "t": "p",
-                "x": "Even when an external AI model is used, developers and applicants remain responsible for confirming its suitability and managing how its outputs are used. AI used simply to improve work efficiency is excluded from the scope."
+                "x": "“상세한 투약 기록이 있는 한 참가자의 경우, 약 나흘 연속 밤의 데이터면 용량 변화를 안정적으로 감지하기에 충분했다”고 주저자 Ali Mirzazadeh는 말했다. 정신과 의사는 환자가 약을 끊었을 수 있다는 조기 신호를 받을 수 있다. 이번 연구는 후향적이었다. “인과관계를 주장하려면 전향적 연구가 필요하다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "食薬処がAI医薬品開発の\nガイドライン案を策定",
-          "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
-          "mini_headline": "食薬処のAI医薬品開発指針",
+          "headline": "非接触AIセンサーが\n睡眠中に抗うつ薬服用を検知",
+          "body": "MITのモデルは睡眠中の呼吸から非接触で抗うつ薬服用を見抜き、服薬中断の発見に役立ちうる。",
+          "mini_headline": "AIセンサーが抗うつ薬服用を検知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "国内の製薬・バイオ企業による人工知能(AI)を活用した医薬品開発が広がるなか、食品医薬品安全処(食薬処)は「人工知能(AI)を活用した医薬品開発時の考慮事項」ガイドラインの制定案をまとめ、意見募集を始めた。業界からの検討意見は10日まで受け付ける。"
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "食品医薬品安全処は、AIを活用した医薬品開発における規制の不確実性を解消するため、ガイドラインの策定に乗り出した。(AI生成画像)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "眠る男性の周囲に、呼吸を表す線とデジタルノードの記号を配した写真イラスト"
               },
               {
                 "t": "p",
-                "x": "2024年の案内書を補完し、AIの出力を規制上の根拠として活用する場合に必要なモデルの信頼性評価とライフサイクル管理の方策を示した。信頼性評価の手順は、▲関心のある問いの定義 ▲使用コンテキストの定義 ▲モデルリスクの評価 ▲信頼性確保計画の策定 ▲評価計画の実行 ▲結果と計画からの逸脱の文書化 ▲モデル適正性の判断の7段階に分けた。モデルリスクは低・中・高で評価するとした。"
+                "x": "大うつ病の人の約半数は、服薬開始から六か月以内に処方どおりの服用をやめている。MIT CSAILの研究者らはNature Biomedical Engineering（Dec. 1）で、無線信号を使う非接触の寝室センサーで記録した睡眠中の呼吸から、自分たちのAIシステムが抗うつ薬使用の兆候を検出できると報告した。"
               },
               {
                 "t": "p",
-                "x": "後期の検証的臨床試験では、前処理の過程とAIモデルをデータベースロックおよび盲検解除の前に固定し、統計解析計画に文書化するよう勧告した。試験中の漸進的学習は適用しないことが望ましいとの立場だ。"
+                "x": "モデルはまず呼吸から脳活動（EEG）を予測するよう学習し、続いて二つ目の構成要素がそれを用いて抗うつ薬使用を検出した。六つのデータセットにわたる20,552人の睡眠62,606夜で検証したところ、抗うつ薬使用の有無を約84%の確率で見分けた（未知のデータセットでは87%）。SSRIsでは約90%、SNRIsでは95%だった。"
               },
               {
                 "t": "p",
-                "x": "外部のAIモデルを活用する場合でも、適合性を確認し出力の活用過程を管理する責任は開発企業と申請者にある。単なる業務効率化を目的としたAI活用は適用範囲から除外した。"
+                "x": "「詳細な投薬記録を持つ参加者では、約四夜連続のデータで用量の変化を確実に検出できた」と筆頭著者のAli Mirzazadehは言う。精神科医は、患者が服薬をやめた可能性について早期のシグナルを得られる。研究は後ろ向きで、「因果関係を主張するには前向き研究が必要だ」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国食药处制定\nAI药物研发指南草案",
-          "body": "食药处在指南中纳入了将AI产出用作监管依据所需的模型可信度评估程序。",
-          "mini_headline": "食药处AI药物研发指南",
+          "headline": "无接触AI传感器\n从睡眠中识别抗抑郁药",
+          "body": "MIT模型通过无接触监测睡眠呼吸识别抗抑郁药使用，有望发现停药患者。",
+          "mini_headline": "AI传感器识别抗抑郁药使用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "随着韩国国内制药和生物企业越来越多地利用人工智能（AI）开发药物，食品医药品安全处（食药处）拟定了《利用人工智能（AI）开发药物时的考虑事项》指南草案，并开始征求意见。业界审查意见受理截至10日。"
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "食品医药品安全处着手制定指南，以消除利用AI开发药物时的监管不确定性。（AI生成图片）"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "照片插画：一名熟睡的男子，周围有代表呼吸的线条和数字节点符号"
               },
               {
                 "t": "p",
-                "x": "指南补充了2024年的指导文件，提出了将AI产出用作监管依据时所需的模型可信度评估与生命周期管理方案。可信度评估程序分为7个步骤：▲定义关注问题 ▲定义使用情境 ▲评估模型风险 ▲制定可信度保障计划 ▲执行评估计划 ▲记录结果及与计划的偏离 ▲判断模型适当性。模型风险按低、中、高进行评估。"
+                "x": "约一半重度抑郁症患者在开始用药后六个月内就不再按处方服药。MIT CSAIL研究人员在Nature Biomedical Engineering（Dec. 1）上报告称，他们的AI系统能从睡眠呼吸中识别抗抑郁药使用迹象，呼吸数据由一款利用无线信号的无接触卧室传感器记录。"
               },
               {
                 "t": "p",
-                "x": "在后期确证性临床试验中，指南建议在数据库锁定和揭盲之前固定预处理流程和AI模型，并记录在统计分析计划中；同时认为试验期间最好不要采用增量学习。"
+                "x": "该模型先学会根据呼吸预测脑活动（EEG），再由第二个组件据此识别抗抑郁药使用。在六个数据集中来自20,552人的62,606个夜晚睡眠数据上测试，它区分有无使用抗抑郁药的夜晚的准确率约为84%（在未见过的数据集上为87%），SSRIs约为90%，SNRIs为95%。"
               },
               {
                 "t": "p",
-                "x": "即使使用外部AI模型，确认其适用性并管理产出使用过程的责任也在于开发企业和申请人。仅以提升工作效率为目的的AI使用不在适用范围内。"
+                "x": "“对于一名有详细给药记录的参与者，大约连续四个夜晚的数据就足以可靠地检测到剂量变化，”第一作者Ali Mirzazadeh说。精神科医生可借此及早获得患者可能已停药的信号。该研究为回顾性研究；“要主张因果关系，需要进行前瞻性研究。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La MFDS prepara una guía sobre\nIA en el desarrollo de fármacos",
-          "body": "La guía de la MFDS fija cómo evaluar la credibilidad de modelos para usar resultados de IA como base regulatoria.",
-          "mini_headline": "Guía de la MFDS sobre IA en fármacos",
+          "headline": "Sensor AI sin contacto detecta\nantidepresivos durante el sueño",
+          "body": "Un modelo del MIT detecta antidepresivos en la respiración nocturna, sin contacto, y podría alertar de abandonos.",
+          "mini_headline": "Un sensor AI detecta el uso de antidepresivos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mientras las farmacéuticas y biotecnológicas surcoreanas amplían el uso de la inteligencia artificial (IA) en el desarrollo de medicamentos, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) ha elaborado un borrador de guía titulado 'Consideraciones para el desarrollo de medicamentos con inteligencia artificial (IA)' y lo ha sometido a consulta. Las observaciones del sector se recibirán hasta el día 10."
-              },
-              {
                 "t": "img",
-                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
-                "cap": "El Ministerio de Seguridad de Alimentos y Medicamentos prepara una guía para despejar la incertidumbre regulatoria en el desarrollo de medicamentos con IA. (Imagen generada por IA)"
+                "src": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+                "cap": "Fotoilustración de un hombre dormido con líneas que representan la respiración y símbolos de nodos digitales a su alrededor"
               },
               {
                 "t": "p",
-                "x": "Complementa la guía de 2024 y expone la evaluación de credibilidad del modelo y la gestión de su ciclo de vida necesarias cuando los resultados de la IA se usan como base regulatoria. El procedimiento de evaluación de credibilidad se divide en 7 etapas: ▲definir la pregunta de interés ▲definir el contexto de uso ▲evaluar el riesgo del modelo ▲elaborar un plan para asegurar la credibilidad ▲ejecutar el plan de evaluación ▲documentar los resultados y las desviaciones del plan ▲determinar la idoneidad del modelo. El riesgo del modelo se calificará como bajo, medio o alto."
+                "x": "Aproximadamente la mitad de las personas con depresión mayor deja de tomar la medicación según lo prescrito en los seis meses posteriores a empezarla. Investigadores de MIT CSAIL informan en Nature Biomedical Engineering (1 de diciembre) de que su sistema de AI puede detectar señales del uso de antidepresivos a partir de la respiración durante el sueño, registrada por un sensor de dormitorio sin contacto que usa señales inalámbricas."
               },
               {
                 "t": "p",
-                "x": "Para los ensayos clínicos confirmatorios de fase tardía, recomienda fijar el preprocesamiento y el modelo de IA antes del cierre de la base de datos y el desenmascaramiento, y documentarlos en el plan de análisis estadístico; además, considera preferible no aplicar aprendizaje incremental durante el ensayo."
+                "x": "El modelo aprendió a predecir la actividad cerebral (EEG) a partir de la respiración y luego un segundo componente la usó para detectar el uso de antidepresivos. Probado con 62,606 noches de sueño de 20,552 personas en seis conjuntos de datos, distinguió las noches con y sin antidepresivos alrededor del 84% de las veces (87% en un conjunto no visto), cerca del 90% con SSRIs y el 95% con SNRIs."
               },
               {
                 "t": "p",
-                "x": "Aunque se utilicen modelos de IA externos, la responsabilidad de verificar su idoneidad y gestionar el uso de sus resultados recae en el desarrollador y el solicitante. El uso de la IA con el único fin de mejorar la eficiencia del trabajo queda fuera del ámbito de aplicación."
+                "x": "“En un participante con registros detallados de dosis, unas cuatro noches consecutivas de datos bastaron para detectar de forma fiable un cambio de dosis”, afirma el autor principal, Ali Mirzazadeh. Un psiquiatra podría recibir una señal temprana de que un paciente quizá dejó su medicación. El estudio fue retrospectivo; “Para afirmar una relación causal, se necesita un estudio prospectivo”."
               }
             ]
           }
@@ -909,141 +889,195 @@
       }
     },
     {
-      "id": "artera-tailorx-sabcs",
+      "id": "cydar-aorta-aneurysm-3d",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
-      "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
-      "mini_headline": "AI 병리, TAILORx를 만나다",
+      "headline": "AI 3D 측정, 동맥류\n확대 더 많이 잡는다",
+      "body": "3,508명 중 Cydar 3D AI는 팽창 낭 333개, 2D는 200개 찾았다.",
+      "mini_headline": "3D AI, 동맥류 확대 포착",
       "tool": "Medicine",
-      "source": "Mount Sinai",
-      "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+      "source": "Radiology Business",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Mount Sinai Tisch Cancer Center 연구진이 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존 연구를 발표한다. TAILORx 임상시험을 토대로 한 연구를 비롯해 여러 발표가 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+            "t": "img",
+            "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려내는지 따져 본다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+            "x": "대동맥류를 입체로 재는 AI-based 방법이 혈관내 동맥류 복구술(EVAR) 뒤 기존 2D 지름 지표보다 확장하는 동맥류 낭을 훨씬 많이 찾아낸다는 데이터가 Southern Surgical Association 제138차 연례 학술대회에서 발표됐다."
           },
           {
             "t": "p",
-            "x": "Sparano 박사는 H&E에서 도출한 유전자 발현을 바탕으로 한 멀티모달 멀티태스크 모델링도 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
+            "x": "연구진은 Cydar Medical의 딥러닝 Whole Aorta Model을 평가했다. 비조영 CT에서 대동맥 외벽을 자동으로 분할해 3D 낭 부피를 계산하는 모델이다. 환자 3,508명의 post-EVAR CT 스캔 13,000건 이상을 분석했다."
+          },
+          {
+            "t": "p",
+            "x": "후기 확장 예측력은 부피 분석이 앞섰다(AUC 0.868 vs. 0.805). 아홉 달째 스캔에서 찾은 확장 낭은 333개로 지름 기준(200개)보다 많았고, 민감도(82% vs. 62.5%)와 양성 예측도(64.4% vs. 48.1%)도 높았다."
+          },
+          {
+            "t": "p",
+            "x": "“동맥류는 삼차원 구조인데도 우리는 수십 년 동안 이차원 자 하나로 그것을 추적해 왔다”고 주저자 Hernan Bazan, MD는 말했다. 추적 관찰 일정을 바꿨을 때 결과가 나아지는지는 이번 연구에서 확인하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI pathology tested beyond\nthe 21-gene score in TAILORx",
-          "body": "A late-breaking SABCS abstract tests Artera's AI pathology model for late breast cancer recurrence in TAILORx.",
-          "mini_headline": "AI pathology meets TAILORx",
+          "headline": "AI 3D measurements catch\nmore aneurysm growth",
+          "body": "In 3,508 post-EVAR patients, Cydar's 3D AI flagged 333 growing aneurysm sacs at nine months, versus 200 by 2D diameter.",
+          "mini_headline": "3D AI spots aneurysm growth",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Researchers from the Mount Sinai Tisch Cancer Center will present studies on breast cancer treatment, precision medicine, artificial intelligence (AI), and survival at the 2026 San Antonio Breast Cancer Symposium, December 8 through 11. Several presentations will examine multimodal AI and digital pathology for predicting breast cancer recurrence and chemotherapy benefit, including research building on the TAILORx clinical trial."
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "One late-breaking abstract, presented by Rima Patel, MD, of the Icahn School of Medicine, examines the ability of Artera’s multimodal AI digital pathology model to identify the risk of distant metastasis and late recurrence beyond the traditional recurrence score in an external validation of TAILORx (oral presentation, Abstract 3415, December 9; senior author Joseph A. Sparano, MD)."
+                "x": "An AI-based method for measuring aortic aneurysms in three dimensions may identify significantly more expanding aneurysm sacs than conventional 2D diameter metrics after endovascular aneurysm repair (EVAR), according to data presented at the 138th Annual Session of the Southern Surgical Association."
               },
               {
                 "t": "p",
-                "x": "Dr. Sparano will also present H&E-derived gene-expression multimodal multitask modeling that predicts chemotherapy benefit, distant recurrence risk, and the 21-gene Recurrence Score in TAILORx (rapid-fire presentation, Abstract 2602, December 10)."
+                "x": "Researchers evaluated Cydar Medical’s deep learning Whole Aorta Model, which automatically segments the outer aortic wall and calculates 3D sac volume from noncontrast CT. The analysis included more than 13,000 post-EVAR CT scans involving 3,508 patients."
+              },
+              {
+                "t": "p",
+                "x": "Volumetric analysis predicted late expansion better (AUC 0.868 vs. 0.805). Using nine-month scans, it identified 333 expanding sacs, compared with 200 by diameter, with higher sensitivity (82% vs. 62.5%) and positive predictive value (64.4% vs. 48.1%)."
+              },
+              {
+                "t": "p",
+                "x": "“An aneurysm is a three-dimensional structure, yet for decades we have monitored it with a single two-dimensional ruler,” said lead author Hernan Bazan, MD. The study did not establish whether changing surveillance schedules improves outcomes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
-          "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
-          "mini_headline": "AI 병리, TAILORx를 만나다",
+          "headline": "AI 3D 측정, 동맥류\n확대 더 많이 잡는다",
+          "body": "3,508명 중 Cydar 3D AI는 팽창 낭 333개, 2D는 200개 찾았다.",
+          "mini_headline": "3D AI, 동맥류 확대 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Center 연구진이 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존 연구를 발표한다. TAILORx 임상시험을 토대로 한 연구를 비롯해 여러 발표가 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려내는지 따져 본다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+                "x": "대동맥류를 입체로 재는 AI-based 방법이 혈관내 동맥류 복구술(EVAR) 뒤 기존 2D 지름 지표보다 확장하는 동맥류 낭을 훨씬 많이 찾아낸다는 데이터가 Southern Surgical Association 제138차 연례 학술대회에서 발표됐다."
               },
               {
                 "t": "p",
-                "x": "Sparano 박사는 H&E에서 도출한 유전자 발현을 바탕으로 한 멀티모달 멀티태스크 모델링도 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI病理、TAILORxで\n21遺伝子スコアの先へ",
-          "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
-          "mini_headline": "AI病理とTAILORx",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Centerの研究者らは、12月8日から11日まで開かれる2026 San Antonio Breast Cancer Symposium(SABCS)で、乳がん治療、精密医療、人工知能(AI)、生存に関する研究を発表する。複数の発表は、TAILORx臨床試験を基にした研究を含め、乳がんの再発と化学療法の効果を予測するマルチモーダルAIとデジタル病理を取り上げる。"
+                "x": "연구진은 Cydar Medical의 딥러닝 Whole Aorta Model을 평가했다. 비조영 CT에서 대동맥 외벽을 자동으로 분할해 3D 낭 부피를 계산하는 모델이다. 환자 3,508명의 post-EVAR CT 스캔 13,000건 이상을 분석했다."
               },
               {
                 "t": "p",
-                "x": "Icahn School of MedicineのRima Patel, MDが発表するレイトブレイキング演題の一つは、TAILORxの外部検証において、ArteraのマルチモーダルAIデジタル病理モデルが従来の再発スコアを超えて遠隔転移と晩期再発のリスクを見分けられるかを検討する(口頭発表、Abstract 3415、12月9日。責任著者はJoseph A. Sparano, MD)。"
+                "x": "후기 확장 예측력은 부피 분석이 앞섰다(AUC 0.868 vs. 0.805). 아홉 달째 스캔에서 찾은 확장 낭은 333개로 지름 기준(200개)보다 많았고, 민감도(82% vs. 62.5%)와 양성 예측도(64.4% vs. 48.1%)도 높았다."
               },
               {
                 "t": "p",
-                "x": "Sparano医師はまた、H&E由来の遺伝子発現を用いたマルチモーダル・マルチタスクのモデリングを発表する。TAILORxにおける化学療法の効果、遠隔再発リスク、21-gene Recurrence Scoreを予測するものだ(ラピッドファイア発表、Abstract 2602、12月10日)。"
+                "x": "“동맥류는 삼차원 구조인데도 우리는 수십 년 동안 이차원 자 하나로 그것을 추적해 왔다”고 주저자 Hernan Bazan, MD는 말했다. 추적 관찰 일정을 바꿨을 때 결과가 나아지는지는 이번 연구에서 확인하지 않았다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI病理在TAILORx中\n检验超越21基因评分",
-          "body": "SABCS最新摘要在TAILORx中检验Artera的AI病理模型对乳腺癌晚期复发的预测。",
-          "mini_headline": "AI病理遇上TAILORx",
+          "headline": "AI 3D测量发现\n更多动脉瘤扩大",
+          "body": "在3,508名患者中，Cydar的3D AI发现333个增大瘤囊，2D直径仅200个。",
+          "mini_headline": "3D AI发现动脉瘤增大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Center 的研究人员将于12月8日至11日在 2026 San Antonio Breast Cancer Symposium（SABCS）上发表关于乳腺癌治疗、精准医学、人工智能（AI）和生存的研究。多项报告将探讨用于预测乳腺癌复发和化疗获益的多模态 AI 与数字病理，其中包括基于 TAILORx 临床试验的研究。"
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "由 Icahn School of Medicine 的 Rima Patel, MD 报告的一项最新突破（late-breaking）摘要，在 TAILORx 的外部验证中考察了 Artera 多模态 AI 数字病理模型在传统复发评分之外识别远处转移和晚期复发风险的能力（口头报告，Abstract 3415，12月9日；资深作者 Joseph A. Sparano, MD）。"
+                "x": "根据在Southern Surgical Association第138届年会上公布的数据，一种AI-based的三维主动脉瘤测量方法，在血管腔内动脉瘤修复术（EVAR）后，可能比传统2D直径指标识别出明显更多正在扩大的动脉瘤囊。"
               },
               {
                 "t": "p",
-                "x": "Sparano 博士还将报告一项基于 H&E 的基因表达多模态多任务建模研究，该模型可在 TAILORx 中预测化疗获益、远处复发风险以及 21-gene Recurrence Score（快速报告，Abstract 2602，12月10日）。"
+                "x": "研究人员评估了Cydar Medical的深度学习Whole Aorta Model，该模型可在非增强CT上自动分割主动脉外壁，并计算3D瘤囊体积。分析纳入了3,508名患者的超过13,000次post-EVAR CT扫描。"
+              },
+              {
+                "t": "p",
+                "x": "体积分析对晚期扩大的预测更好（AUC 0.868 vs. 0.805）。基于九个月时的扫描，它识别出333个扩大的瘤囊，直径法为200个，且敏感性（82% vs. 62.5%）和阳性预测值（64.4% vs. 48.1%）更高。"
+              },
+              {
+                "t": "p",
+                "x": "“动脉瘤是三维结构，但几十年来我们一直用一把二维的尺子来监测它，”第一作者Hernan Bazan, MD说。该研究并未确定调整监测时间表能否改善结局。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Patología con IA, más allá de\nla prueba de 21 genes en TAILORx",
-          "body": "Un resumen de última hora del SABCS prueba en TAILORx la IA de Artera para la recaída tardía de cáncer de mama.",
-          "mini_headline": "La patología con IA llega a TAILORx",
+          "headline": "Medir en 3D con AI detecta\nmás aneurismas en crecimiento",
+          "body": "En 3,508 pacientes post-EVAR, la AI 3D de Cydar detectó 333 sacos que crecen a los nueve meses, frente a 200 en 2D.",
+          "mini_headline": "La AI 3D detecta el crecimiento de aneurismas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores del Mount Sinai Tisch Cancer Center presentarán estudios sobre tratamiento del cáncer de mama, medicina de precisión, inteligencia artificial (IA) y supervivencia en el 2026 San Antonio Breast Cancer Symposium (SABCS), del 8 al 11 de diciembre. Varias presentaciones examinarán la IA multimodal y la patología digital para predecir la recaída del cáncer de mama y el beneficio de la quimioterapia, incluida investigación basada en el ensayo clínico TAILORx."
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Un resumen de última hora, presentado por Rima Patel, MD, de la Icahn School of Medicine, examina la capacidad del modelo multimodal de patología digital con IA de Artera para identificar el riesgo de metástasis a distancia y de recaída tardía más allá de la puntuación de recurrencia tradicional, en una validación externa de TAILORx (presentación oral, Abstract 3415, 9 de diciembre; autor sénior Joseph A. Sparano, MD)."
+                "x": "Un método AI-based para medir los aneurismas aórticos en tres dimensiones podría identificar bastantes más sacos aneurismáticos en expansión que las métricas convencionales de diámetro 2D tras la reparación endovascular de aneurismas (EVAR), según datos presentados en la 138.ª Sesión Anual de la Southern Surgical Association."
               },
               {
                 "t": "p",
-                "x": "El Dr. Sparano también presentará un modelado multimodal y multitarea de expresión génica derivada de H&E que predice el beneficio de la quimioterapia, el riesgo de recurrencia a distancia y el 21-gene Recurrence Score en TAILORx (presentación rápida, Abstract 2602, 10 de diciembre)."
+                "x": "Los investigadores evaluaron el Whole Aorta Model de aprendizaje profundo de Cydar Medical, que segmenta automáticamente la pared aórtica externa y calcula el volumen 3D del saco a partir de una CT sin contraste. El análisis incluyó más de 13,000 CT post-EVAR de 3,508 pacientes."
+              },
+              {
+                "t": "p",
+                "x": "El análisis volumétrico predijo mejor la expansión tardía (AUC 0.868 vs. 0.805). Con las imágenes a los nueve meses, identificó 333 sacos en expansión, frente a 200 por diámetro, con mayor sensibilidad (82% vs. 62.5%) y valor predictivo positivo (64.4% vs. 48.1%)."
+              },
+              {
+                "t": "p",
+                "x": "“Un aneurisma es una estructura tridimensional y, sin embargo, durante décadas lo hemos vigilado con una sola regla bidimensional”, dijo el autor principal, Hernan Bazan, MD. El estudio no determinó si cambiar los calendarios de vigilancia mejora los resultados."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIの3D計測で\n動脈瘤拡大をより多く検出",
+          "body": "EVAR後3,508人、Cydarの3D AIは九か月で拡大瘤333個、2D径は200個。",
+          "mini_headline": "3D AIが動脈瘤の拡大を捉える",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
+              },
+              {
+                "t": "p",
+                "x": "大動脈瘤を三次元で計測するAI-basedの手法は、ステントグラフト内挿術（EVAR）後、従来の2D径指標より拡大する瘤嚢を有意に多く見つけられる可能性がある。Southern Surgical Associationの第138回年次総会で発表されたデータが示した。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らはCydar Medicalの深層学習モデルWhole Aorta Modelを評価した。非造影CTから大動脈外壁を自動で分割し、3Dの瘤嚢体積を算出するモデルである。解析対象は患者3,508人の13,000件を超えるpost-EVAR CT画像だった。"
+              },
+              {
+                "t": "p",
+                "x": "体積解析は後期拡大をより正確に予測した（AUC 0.868 vs. 0.805）。九か月時点の画像では拡大瘤嚢を333個特定し、径による200個を上回った。感度（82% vs. 62.5%）と陽性的中率（64.4% vs. 48.1%）も高かった。"
+              },
+              {
+                "t": "p",
+                "x": "筆頭著者のHernan Bazan, MDは「動脈瘤は三次元の構造物なのに、私たちは何十年も一本の二次元の物差しで監視してきた」と述べた。なお、監視スケジュールの変更が転帰を改善するかどうかは本研究では確かめられていない。"
               }
             ]
           }
@@ -1051,89 +1085,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
-          "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
-          "mini_headline": "AI 병리, TAILORx를 만나다",
+          "headline": "AI 3D 측정, 동맥류\n확대 더 많이 잡는다",
+          "body": "3,508명 중 Cydar 3D AI는 팽창 낭 333개, 2D는 200개 찾았다.",
+          "mini_headline": "3D AI, 동맥류 확대 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Center 연구진은 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존에 관한 연구를 발표한다. 여러 발표는 TAILORx 임상시험을 토대로 한 연구를 포함해, 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려낼 수 있는지 살핀다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+                "x": "대동맥류를 입체적으로 측정하는 AI-based 방법이 혈관내 동맥류 복구술(EVAR) 뒤 기존 2D 지름 지표보다 확장하는 동맥류 낭을 훨씬 많이 찾아낼 수 있다는 데이터가 Southern Surgical Association 제138차 연례 학술대회에서 발표됐다."
               },
               {
                 "t": "p",
-                "x": "Sparano 박사는 또 H&E에서 도출한 유전자 발현 기반 멀티모달 멀티태스크 모델링을 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI病理、TAILORxで\n21遺伝子スコアの先へ",
-          "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
-          "mini_headline": "AI病理とTAILORx",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Centerの研究者らは、12月8日から11日まで開かれる2026 San Antonio Breast Cancer Symposium(SABCS)で、乳がん治療、精密医療、人工知能(AI)、生存に関する研究を発表する。複数の発表は、TAILORx臨床試験を基にした研究を含め、乳がんの再発と化学療法の効果を予測するマルチモーダルAIとデジタル病理を取り上げる。"
+                "x": "연구진은 Cydar Medical의 딥러닝 Whole Aorta Model을 평가했다. 이 모델은 비조영 CT에서 대동맥 외벽을 자동으로 분할하고 3D 낭 부피를 계산한다. 분석에는 환자 3,508명의 post-EVAR CT 스캔 13,000건 이상이 포함됐다."
               },
               {
                 "t": "p",
-                "x": "Icahn School of MedicineのRima Patel, MDが発表するレイトブレイキング演題の一つは、TAILORxの外部検証において、ArteraのマルチモーダルAIデジタル病理モデルが従来の再発スコアを超えて遠隔転移と晩期再発のリスクを見分けられるかを検討する(口頭発表、Abstract 3415、12月9日。責任著者はJoseph A. Sparano, MD)。"
+                "x": "부피 분석은 후기 확장을 더 잘 예측했다(AUC 0.868 vs. 0.805). 아홉 달 시점 스캔으로 확장 낭 333개를 찾아 지름 기준 200개보다 많았고, 민감도(82% vs. 62.5%)와 양성 예측도(64.4% vs. 48.1%)도 더 높았다."
               },
               {
                 "t": "p",
-                "x": "Sparano医師はまた、H&E由来の遺伝子発現を用いたマルチモーダル・マルチタスクのモデリングを発表する。TAILORxにおける化学療法の効果、遠隔再発リスク、21-gene Recurrence Scoreを予測するものだ(ラピッドファイア発表、Abstract 2602、12月10日)。"
+                "x": "“동맥류는 삼차원 구조인데도 우리는 수십 년 동안 이차원 자 하나로 그것을 추적해 왔다”고 주저자 Hernan Bazan, MD는 말했다. 이번 연구는 추적 관찰 일정을 바꾸면 결과가 나아지는지는 확인하지 않았다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI病理在TAILORx中\n检验超越21基因评分",
-          "body": "SABCS最新摘要在TAILORx中检验Artera的AI病理模型对乳腺癌晚期复发的预测。",
-          "mini_headline": "AI病理遇上TAILORx",
+          "headline": "AI 3D测量发现\n更多动脉瘤扩大",
+          "body": "在3,508名患者中，Cydar的3D AI发现333个增大瘤囊，2D直径仅200个。",
+          "mini_headline": "3D AI发现动脉瘤增大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Mount Sinai Tisch Cancer Center 的研究人员将于12月8日至11日在 2026 San Antonio Breast Cancer Symposium（SABCS）上发表关于乳腺癌治疗、精准医学、人工智能（AI）和生存的研究。多项报告将探讨用于预测乳腺癌复发和化疗获益的多模态 AI 与数字病理，其中包括基于 TAILORx 临床试验的研究。"
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "由 Icahn School of Medicine 的 Rima Patel, MD 报告的一项最新突破（late-breaking）摘要，在 TAILORx 的外部验证中考察了 Artera 多模态 AI 数字病理模型在传统复发评分之外识别远处转移和晚期复发风险的能力（口头报告，Abstract 3415，12月9日；资深作者 Joseph A. Sparano, MD）。"
+                "x": "根据在Southern Surgical Association第138届年会上公布的数据，一种AI-based的三维主动脉瘤测量方法，在血管腔内动脉瘤修复术（EVAR）后，可能比传统2D直径指标识别出明显更多正在扩大的动脉瘤囊。"
               },
               {
                 "t": "p",
-                "x": "Sparano 博士还将报告一项基于 H&E 的基因表达多模态多任务建模研究，该模型可在 TAILORx 中预测化疗获益、远处复发风险以及 21-gene Recurrence Score（快速报告，Abstract 2602，12月10日）。"
+                "x": "研究人员评估了Cydar Medical的深度学习Whole Aorta Model，该模型可在非增强CT上自动分割主动脉外壁，并计算3D瘤囊体积。分析纳入了3,508名患者的超过13,000次post-EVAR CT扫描。"
+              },
+              {
+                "t": "p",
+                "x": "体积分析对晚期扩大的预测更好（AUC 0.868 vs. 0.805）。基于九个月时的扫描，它识别出333个扩大的瘤囊，直径法为200个，且敏感性（82% vs. 62.5%）和阳性预测值（64.4% vs. 48.1%）更高。"
+              },
+              {
+                "t": "p",
+                "x": "“动脉瘤是三维结构，但几十年来我们一直用一把二维的尺子来监测它，”第一作者Hernan Bazan, MD说。该研究并未确定调整监测时间表能否改善结局。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Patología con IA, más allá de\nla prueba de 21 genes en TAILORx",
-          "body": "Un resumen de última hora del SABCS prueba en TAILORx la IA de Artera para la recaída tardía de cáncer de mama.",
-          "mini_headline": "La patología con IA llega a TAILORx",
+          "headline": "Medir en 3D con AI detecta\nmás aneurismas en crecimiento",
+          "body": "En 3,508 pacientes post-EVAR, la AI 3D de Cydar detectó 333 sacos que crecen a los nueve meses, frente a 200 en 2D.",
+          "mini_headline": "La AI 3D detecta el crecimiento de aneurismas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores del Mount Sinai Tisch Cancer Center presentarán estudios sobre tratamiento del cáncer de mama, medicina de precisión, inteligencia artificial (IA) y supervivencia en el 2026 San Antonio Breast Cancer Symposium (SABCS), del 8 al 11 de diciembre. Varias presentaciones examinarán la IA multimodal y la patología digital para predecir la recaída del cáncer de mama y el beneficio de la quimioterapia, incluida investigación basada en el ensayo clínico TAILORx."
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Un resumen de última hora, presentado por Rima Patel, MD, de la Icahn School of Medicine, examina la capacidad del modelo multimodal de patología digital con IA de Artera para identificar el riesgo de metástasis a distancia y de recaída tardía más allá de la puntuación de recurrencia tradicional, en una validación externa de TAILORx (presentación oral, Abstract 3415, 9 de diciembre; autor sénior Joseph A. Sparano, MD)."
+                "x": "Un método AI-based para medir los aneurismas aórticos en tres dimensiones podría identificar bastantes más sacos aneurismáticos en expansión que las métricas convencionales de diámetro 2D tras la reparación endovascular de aneurismas (EVAR), según datos presentados en la 138.ª Sesión Anual de la Southern Surgical Association."
               },
               {
                 "t": "p",
-                "x": "El Dr. Sparano también presentará un modelado multimodal y multitarea de expresión génica derivada de H&E que predice el beneficio de la quimioterapia, el riesgo de recurrencia a distancia y el 21-gene Recurrence Score en TAILORx (presentación rápida, Abstract 2602, 10 de diciembre)."
+                "x": "Los investigadores evaluaron el Whole Aorta Model de aprendizaje profundo de Cydar Medical, que segmenta automáticamente la pared aórtica externa y calcula el volumen 3D del saco a partir de una CT sin contraste. El análisis incluyó más de 13,000 CT post-EVAR de 3,508 pacientes."
+              },
+              {
+                "t": "p",
+                "x": "El análisis volumétrico predijo mejor la expansión tardía (AUC 0.868 vs. 0.805). Con las imágenes a los nueve meses, identificó 333 sacos en expansión, frente a 200 por diámetro, con mayor sensibilidad (82% vs. 62.5%) y valor predictivo positivo (64.4% vs. 48.1%)."
+              },
+              {
+                "t": "p",
+                "x": "“Un aneurisma es una estructura tridimensional y, sin embargo, durante décadas lo hemos vigilado con una sola regla bidimensional”, dijo el autor principal, Hernan Bazan, MD. El estudio no determinó si cambiar los calendarios de vigilancia mejora los resultados."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIの3D計測で\n動脈瘤拡大をより多く検出",
+          "body": "EVAR後3,508人、Cydarの3D AIは九か月で拡大瘤333個、2D径は200個。",
+          "mini_headline": "3D AIが動脈瘤の拡大を捉える",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://radiologybusiness.com/sites/default/files/styles/top_stories/public/2022-05/aaa_abdominal_aortic_aneurym.jpg.webp?itok=Vs6EKXhv",
+                "cap": ""
+              },
+              {
+                "t": "p",
+                "x": "大動脈瘤を三次元で計測するAI-basedの手法は、ステントグラフト内挿術（EVAR）後、従来の2D径指標より拡大する瘤嚢を有意に多く見つけられる可能性がある。Southern Surgical Associationの第138回年次総会で発表されたデータが示した。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らはCydar Medicalの深層学習モデルWhole Aorta Modelを評価した。非造影CTから大動脈外壁を自動で分割し、3Dの瘤嚢体積を算出するモデルである。解析対象は患者3,508人の13,000件を超えるpost-EVAR CT画像だった。"
+              },
+              {
+                "t": "p",
+                "x": "体積解析は後期拡大をより正確に予測した（AUC 0.868 vs. 0.805）。九か月時点の画像では拡大瘤嚢を333個特定し、径による200個を上回った。感度（82% vs. 62.5%）と陽性的中率（64.4% vs. 48.1%）も高かった。"
+              },
+              {
+                "t": "p",
+                "x": "筆頭著者のHernan Bazan, MDは「動脈瘤は三次元の構造物なのに、私たちは何十年も一本の二次元の物差しで監視してきた」と述べた。なお、監視スケジュールの変更が転帰を改善するかどうかは本研究では確かめられていない。"
               }
             ]
           }
@@ -1141,15 +1211,15 @@
       }
     },
     {
-      "id": "insilico-men2312-sabcs",
+      "id": "oura-arpah-heart-failure",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-designed KAT6 drug's\nfirst Phase I data at SABCS",
-      "body": "Phase I results for Insilico's AI-designed MEN2312 in ER+/HER2- advanced breast cancer will be presented Dec 10.",
-      "mini_headline": "AI-designed KAT6 drug in Phase I",
+      "headline": "Oura 링이 ARPA-H\n심부전 AI 사업 합류",
+      "body": "Oura 링이 심부전 환자를 돕는 ARPA-H 에이전틱 AI 사업에 쓰인다.",
+      "mini_headline": "Oura, ARPA-H 심장 AI 합류",
       "tool": "Medicine",
-      "source": "PR Newswire (via The Manila Times)",
-      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+      "source": "MedTech Dive",
+      "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -1157,178 +1227,309 @@
         "blocks": [
           {
             "t": "p",
-            "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
+            "x": "Oura 스마트 링이 웨어러블 데이터로 심부전을 안고 사는 사람들을 어떻게 도울지 살피는 연구에 쓰인다."
+          },
+          {
+            "t": "img",
+            "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+            "cap": "스마트 링 제조사 Oura가 심장 치료용 AI 도구를 개발하는 ARPA-H 프로젝트에 참여한다. Oura 제공"
           },
           {
             "t": "p",
-            "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
+            "x": "ARPA-H는 구월, 심장병 치료를 돕는 에이전틱 AI 시스템 구축의 첫 계약을 맺었다. Advocate라는 이 프로그램에 합류한 Oura는 자사 웨어러블이 심부전 관련 체액 저류를 잡아낼 수 있는지 시험한다."
           },
           {
             "t": "p",
-            "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
+            "x": "Oura는 Wake Forest University School of Medicine과 함께 심부전 환자 최대 400명을 한 해 동안 지켜보는 연구를 한다. 모은 데이터로 진료 전에 울혈 가능성을 알려 주는 도구를 만들고, 나중에 FDA에 제출할 때 참고할 수도 있다. 에이전틱 AI 아키텍처에서 웨어러블 데이터를 주고받는 표준을 만드는 일에도 Oura가 힘을 보탠다."
+          },
+          {
+            "t": "p",
+            "x": "“심부전 악화를 조기에 발견하면 증상이 심해지기 전에 의료팀이 개입할 기회를 얻게 돼 환자에게 의미 있는 변화를 만들 것”이라고 Oura 최고의료책임자 Dr. Ricky Bloomfield는 말했다. ARPA-H는 Advocate 프로그램 전체가 성공하면 $28B 규모의 비용을 아낄 수 있다고 추산한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI-designed KAT6 drug's\nfirst Phase I data at SABCS",
-          "body": "Phase I results for Insilico's AI-designed MEN2312 in ER+/HER2- advanced breast cancer will be presented Dec 10.",
-          "mini_headline": "AI-designed KAT6 drug in Phase I",
+          "headline": "Oura rings join ARPA-H\nheart-failure AI project",
+          "body": "Oura's smart rings will feed an ARPA-H project building an agentic AI to support people living with heart failure.",
+          "mini_headline": "Oura joins ARPA-H heart AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
+                "x": "Oura’s smart rings will be used to study how wearable data can support people living with heart failure."
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "Smart ring maker Oura will participate in an ARPA-H project to devleop AI tools for heart care. Courtesy of Oura"
               },
               {
                 "t": "p",
-                "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
+                "x": "ARPA-H awarded the first contracts in September to build an agentic AI system to support heart disease treatment. Oura is joining the program, called Advocate, to test whether its wearables can detect fluid buildup associated with heart failure."
               },
               {
                 "t": "p",
-                "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
+                "x": "Oura will partner with Wake Forest University School of Medicine on an observational study of up to 400 patients with heart failure for one year. The data will be used to develop a tool to flag possible congestion before a clinical visit, and may inform a potential FDA submission. Oura will also help develop a standard for sharing wearable data in an agentic AI architecture."
+              },
+              {
+                "t": "p",
+                "x": "“Early detection of heart failure exacerbations would make a meaningful difference for patients by giving care teams a chance to intervene before symptoms become more severe,” Oura Chief Medical Officer Dr. Ricky Bloomfield said. ARPA-H estimates the combined Advocate program could lead to $28 billion in cost savings, if successful."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Oura 링이 ARPA-H\n심부전 AI 사업 합류",
+          "body": "Oura 링이 심부전 환자를 돕는 ARPA-H 에이전틱 AI 사업에 쓰인다.",
+          "mini_headline": "Oura, ARPA-H 심장 AI 합류",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Oura 스마트 링이 웨어러블 데이터로 심부전을 안고 사는 사람들을 어떻게 도울지 살피는 연구에 쓰인다."
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "스마트 링 제조사 Oura가 심장 치료용 AI 도구를 개발하는 ARPA-H 프로젝트에 참여한다. Oura 제공"
+              },
+              {
+                "t": "p",
+                "x": "ARPA-H는 구월, 심장병 치료를 돕는 에이전틱 AI 시스템 구축의 첫 계약을 맺었다. Advocate라는 이 프로그램에 합류한 Oura는 자사 웨어러블이 심부전 관련 체액 저류를 잡아낼 수 있는지 시험한다."
+              },
+              {
+                "t": "p",
+                "x": "Oura는 Wake Forest University School of Medicine과 함께 심부전 환자 최대 400명을 한 해 동안 지켜보는 연구를 한다. 모은 데이터로 진료 전에 울혈 가능성을 알려 주는 도구를 만들고, 나중에 FDA에 제출할 때 참고할 수도 있다. 에이전틱 AI 아키텍처에서 웨어러블 데이터를 주고받는 표준을 만드는 일에도 Oura가 힘을 보탠다."
+              },
+              {
+                "t": "p",
+                "x": "“심부전 악화를 조기에 발견하면 증상이 심해지기 전에 의료팀이 개입할 기회를 얻게 돼 환자에게 의미 있는 변화를 만들 것”이라고 Oura 최고의료책임자 Dr. Ricky Bloomfield는 말했다. ARPA-H는 Advocate 프로그램 전체가 성공하면 $28B 규모의 비용을 아낄 수 있다고 추산한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-designed新薬\nKAT6第1相をSABCSで",
-          "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
-          "mini_headline": "AI-designedのKAT6薬が第1相へ",
+          "headline": "Oura、ARPA-Hの\n心不全AI計画に参加",
+          "body": "Ouraのリングが、心不全患者を支えるARPA-HのAIエージェント計画に使われる。",
+          "mini_headline": "Oura、ARPA-H心臓AIに参加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Insilico Medicineの生成AIプラットフォームを用いて設計された経口低分子KAT6阻害薬MEN2312(ISM5043)について、ヒト初回投与(first-in-human)第1相試験の予備結果がSABCS 2026のPoster Spotlightセッションで発表される。Insilicoは2024年、グローバル独占権をMenarini Groupに導出しており、契約規模は5億ドル超とされる。"
+                "x": "Ouraのスマートリングは、ウェアラブルデータが心不全とともに生きる人をどう支えられるかの研究に使われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "スマートリングメーカーのOuraは、心臓ケア向けAIツールを開発するARPA-Hのプロジェクトに参加する。Oura提供"
               },
               {
                 "t": "p",
-                "x": "演題PS5-7は、Massachusetts General HospitalのSeth Wander医師が2026年12月10日に発表する。内分泌療法とCDK4/6阻害薬の併用後に進行したER+/HER2−進行乳がんを対象に、MEN2312の単剤療法と内分泌療法(elacestrantまたはfulvestrant)との併用療法を扱う。"
+                "x": "ARPA-Hは九月、心疾患治療を支援するエージェンティックAIシステム構築に向けた最初の契約を結んだ。OuraはAdvocateと呼ばれるこのプログラムに加わり、自社のウェアラブルが心不全に伴う体液貯留を検知できるか検証する。"
               },
               {
                 "t": "p",
-                "x": "2026年9月時点で88人が登録された。内訳は単剤療法53人、fulvestrant併用13人、elacestrant併用22人である。単剤療法の患者は前治療ライン数の中央値が4だった。12月10日には77人の更新データが発表される予定で、リリースには有効性や安全性の数値は示されていない。"
+                "x": "OuraはWake Forest University School of Medicineと組み、心不全患者最大400人を一年間追跡する観察研究を行う。データは受診前にうっ血の可能性を知らせるツールの開発に使われ、将来のFDA申請に生かされる可能性もある。OuraはエージェンティックAIアーキテクチャでウェアラブルデータを共有するための標準づくりにも協力する。"
+              },
+              {
+                "t": "p",
+                "x": "「心不全の増悪を早期に発見できれば、症状が重くなる前にケアチームが介入する機会が生まれ、患者にとって意味のある違いになる」とOuraの最高医療責任者Dr. Ricky Bloomfieldは述べた。ARPA-Hは、Advocateプログラム全体が成功すれば$28B のコスト削減につながりうると見積もっている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-designed新药\nKAT6 I期亮相SABCS",
-          "body": "AI-designed药物MEN2312将于12月10日公布乳腺癌I期结果。",
-          "mini_headline": "AI-designed KAT6药物进入I期",
+          "headline": "Oura戒指加入ARPA-H\n心力衰竭AI项目",
+          "body": "Oura智能戒指将为ARPA-H一项支持心衰患者的智能体AI项目提供数据。",
+          "mini_headline": "Oura加入ARPA-H心脏AI项目",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "MEN2312（ISM5043）是一款利用 Insilico Medicine 生成式 AI 平台设计的口服小分子 KAT6 抑制剂，其首次人体（first-in-human）I期研究的初步结果将在 SABCS 2026 的 Poster Spotlight 环节公布。Insilico 已于2024年将全球独家权益授权给 Menarini Group，交易价值超过5亿美元。"
+                "x": "Oura智能戒指将用于研究可穿戴设备数据如何帮助心力衰竭患者。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "智能戒指制造商Oura将参与ARPA-H一项开发心脏护理AI工具的项目。图片由Oura提供"
               },
               {
                 "t": "p",
-                "x": "摘要 PS5-7 将由 Massachusetts General Hospital 的 Seth Wander 博士于2026年12月10日报告，内容涵盖 MEN2312 单药治疗以及与内分泌治疗（elacestrant 或 fulvestrant）的联合治疗，对象为接受内分泌治疗联合 CDK4/6 抑制剂后进展的 ER+/HER2− 晚期乳腺癌。"
+                "x": "ARPA-H于九月授出首批合同，用于构建支持心脏病治疗的智能体AI系统。Oura将加入这一名为Advocate的项目，测试其可穿戴设备能否检测与心力衰竭相关的体液潴留。"
               },
               {
                 "t": "p",
-                "x": "截至2026年9月，共入组88例患者：单药组53例，联合 fulvestrant 13例，联合 elacestrant 22例。单药组患者既往治疗线数中位数为4。77例患者的更新数据将于12月10日公布；新闻稿未披露任何疗效或安全性数据。"
+                "x": "Oura将与Wake Forest University School of Medicine合作，对最多400名心力衰竭患者开展为期一年的观察性研究。数据将用于开发一款在就诊前提示可能存在充血的工具，并可能为未来的FDA申报提供依据。Oura还将协助制定在智能体AI架构中共享可穿戴数据的标准。"
+              },
+              {
+                "t": "p",
+                "x": "“及早发现心衰加重，能让护理团队在症状加重前有机会干预，这将为患者带来实质性的改变，”Oura首席医疗官Dr. Ricky Bloomfield说。ARPA-H估计，若整个Advocate项目取得成功，可节省$28B 成本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fármaco AI-designed contra KAT6\nestrena datos de fase I en SABCS",
-          "body": "El 10 de diciembre se presentarán los datos de fase I del AI-designed MEN2312 de Insilico en cáncer de mama ER+/HER2-.",
-          "mini_headline": "Fármaco AI-designed contra KAT6, en fase I",
+          "headline": "Anillos Oura se unen a ARPA-H:\nAI para insuficiencia cardiaca",
+          "body": "Los anillos de Oura alimentarán un proyecto de ARPA-H que crea una AI agéntica para la insuficiencia cardiaca.",
+          "mini_headline": "Oura se une a la AI cardiaca de ARPA-H",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los resultados preliminares del primer estudio de fase I en humanos (first-in-human) de MEN2312 (ISM5043), un inhibidor oral de KAT6 de molécula pequeña diseñado con la plataforma de IA generativa de Insilico Medicine, se presentarán en una sesión Poster Spotlight del SABCS 2026. Insilico licenció en 2024 los derechos exclusivos mundiales al Menarini Group en un acuerdo valorado en más de 500 millones de dólares."
+                "x": "Los anillos inteligentes de Oura se usarán para estudiar cómo los datos de wearables pueden ayudar a las personas que viven con insuficiencia cardiaca."
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "El fabricante de anillos inteligentes Oura participará en un proyecto de ARPA-H para desarrollar herramientas de AI para la atención cardiaca. Cortesía de Oura"
               },
               {
                 "t": "p",
-                "x": "El resumen PS5-7 lo presentará el Dr. Seth Wander, del Massachusetts General Hospital, el 10 de diciembre de 2026, y abarca MEN2312 en monoterapia y en combinación con terapia endocrina (elacestrant o fulvestrant) en cáncer de mama avanzado ER+/HER2− tras progresión con terapia endocrina más un inhibidor de CDK4/6."
+                "x": "ARPA-H adjudicó en septiembre los primeros contratos para construir un sistema de AI agéntica que apoye el tratamiento de las enfermedades cardiacas. Oura se suma al programa, llamado Advocate, para probar si sus wearables pueden detectar la acumulación de líquido asociada a la insuficiencia cardiaca."
               },
               {
                 "t": "p",
-                "x": "A septiembre de 2026 se habían inscrito 88 pacientes: 53 en monoterapia, 13 con fulvestrant y 22 con elacestrant. Los pacientes en monoterapia habían recibido una mediana de 4 líneas de tratamiento previas. Los datos actualizados de 77 pacientes se presentarán el 10 de diciembre; el comunicado no informa cifras de eficacia ni de seguridad."
+                "x": "Oura colaborará con la Wake Forest University School of Medicine en un estudio observacional de hasta 400 pacientes con insuficiencia cardiaca durante un año. Los datos servirán para desarrollar una herramienta que alerte de una posible congestión antes de una consulta clínica y podrían respaldar una eventual solicitud ante la FDA. Oura también ayudará a crear un estándar para compartir datos de wearables en una arquitectura de AI agéntica."
+              },
+              {
+                "t": "p",
+                "x": "“Detectar a tiempo las exacerbaciones de la insuficiencia cardiaca marcaría una diferencia significativa para los pacientes, porque daría a los equipos asistenciales la oportunidad de intervenir antes de que los síntomas se agraven”, dijo el director médico de Oura, Dr. Ricky Bloomfield. ARPA-H calcula que, si tiene éxito, el programa Advocate en su conjunto podría generar ahorros de $28B en costos."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "AI-designed新薬\nKAT6第1相をSABCSで",
-          "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
-          "mini_headline": "AI-designedのKAT6薬が第1相へ",
+        "ko": {
+          "headline": "Oura 링이 ARPA-H\n심부전 AI 사업 합류",
+          "body": "Oura 링이 심부전 환자를 돕는 ARPA-H 에이전틱 AI 사업에 쓰인다.",
+          "mini_headline": "Oura, ARPA-H 심장 AI 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Insilico Medicineの生成AIプラットフォームを用いて設計された経口低分子KAT6阻害薬MEN2312(ISM5043)について、ヒト初回投与(first-in-human)第1相試験の予備結果がSABCS 2026のPoster Spotlightセッションで発表される。Insilicoは2024年、グローバル独占権をMenarini Groupに導出しており、契約規模は5億ドル超とされる。"
+                "x": "Oura 스마트 링은 웨어러블 데이터가 심부전과 함께 살아가는 사람들을 어떻게 도울 수 있는지 연구하는 데 쓰인다."
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "스마트 링 제조사 Oura가 심장 치료용 AI 도구를 개발하는 ARPA-H 프로젝트에 참여한다. Oura 제공"
               },
               {
                 "t": "p",
-                "x": "演題PS5-7は、Massachusetts General HospitalのSeth Wander医師が2026年12月10日に発表する。内分泌療法とCDK4/6阻害薬の併用後に進行したER+/HER2−進行乳がんを対象に、MEN2312の単剤療法と内分泌療法(elacestrantまたはfulvestrant)との併用療法を扱う。"
+                "x": "ARPA-H는 구월 심장병 치료를 돕는 에이전틱 AI 시스템을 구축하기 위한 첫 계약을 체결했다. Oura는 Advocate라는 이 프로그램에 합류해, 자사 웨어러블이 심부전과 관련된 체액 저류를 감지할 수 있는지 시험한다."
               },
               {
                 "t": "p",
-                "x": "2026年9月時点で88人が登録された。内訳は単剤療法53人、fulvestrant併用13人、elacestrant併用22人である。単剤療法の患者は前治療ライン数の中央値が4だった。12月10日には77人の更新データが発表される予定で、リリースには有効性や安全性の数値は示されていない。"
+                "x": "Oura는 Wake Forest University School of Medicine과 함께 심부전 환자 최대 400명을 한 해 동안 관찰하는 연구를 진행한다. 이 데이터는 진료 전에 울혈 가능성을 알려 주는 도구 개발에 쓰이며, 향후 FDA 제출에 참고될 수도 있다. Oura는 에이전틱 AI 아키텍처에서 웨어러블 데이터를 공유하는 표준 개발도 돕는다."
+              },
+              {
+                "t": "p",
+                "x": "“심부전 악화를 조기에 발견하면 증상이 심해지기 전에 의료팀이 개입할 기회를 얻게 돼 환자에게 의미 있는 변화를 만들 것”이라고 Oura 최고의료책임자 Dr. Ricky Bloomfield는 말했다. ARPA-H는 Advocate 프로그램 전체가 성공하면 $28B 규모의 비용 절감으로 이어질 수 있다고 추산한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Oura、ARPA-Hの\n心不全AI計画に参加",
+          "body": "Ouraのリングが、心不全患者を支えるARPA-HのAIエージェント計画に使われる。",
+          "mini_headline": "Oura、ARPA-H心臓AIに参加",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Ouraのスマートリングは、ウェアラブルデータが心不全とともに生きる人をどう支えられるかの研究に使われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "スマートリングメーカーのOuraは、心臓ケア向けAIツールを開発するARPA-Hのプロジェクトに参加する。Oura提供"
+              },
+              {
+                "t": "p",
+                "x": "ARPA-Hは九月、心疾患治療を支援するエージェンティックAIシステム構築に向けた最初の契約を結んだ。OuraはAdvocateと呼ばれるこのプログラムに加わり、自社のウェアラブルが心不全に伴う体液貯留を検知できるか検証する。"
+              },
+              {
+                "t": "p",
+                "x": "OuraはWake Forest University School of Medicineと組み、心不全患者最大400人を一年間追跡する観察研究を行う。データは受診前にうっ血の可能性を知らせるツールの開発に使われ、将来のFDA申請に生かされる可能性もある。OuraはエージェンティックAIアーキテクチャでウェアラブルデータを共有するための標準づくりにも協力する。"
+              },
+              {
+                "t": "p",
+                "x": "「心不全の増悪を早期に発見できれば、症状が重くなる前にケアチームが介入する機会が生まれ、患者にとって意味のある違いになる」とOuraの最高医療責任者Dr. Ricky Bloomfieldは述べた。ARPA-Hは、Advocateプログラム全体が成功すれば$28B のコスト削減につながりうると見積もっている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-designed新药\nKAT6 I期亮相SABCS",
-          "body": "AI-designed药物MEN2312将于12月10日公布乳腺癌I期结果。",
-          "mini_headline": "AI-designed KAT6药物进入I期",
+          "headline": "Oura戒指加入ARPA-H\n心力衰竭AI项目",
+          "body": "Oura智能戒指将为ARPA-H一项支持心衰患者的智能体AI项目提供数据。",
+          "mini_headline": "Oura加入ARPA-H心脏AI项目",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "MEN2312（ISM5043）是一款利用 Insilico Medicine 生成式 AI 平台设计的口服小分子 KAT6 抑制剂，其首次人体（first-in-human）I期研究的初步结果将在 SABCS 2026 的 Poster Spotlight 环节公布。Insilico 已于2024年将全球独家权益授权给 Menarini Group，交易价值超过5亿美元。"
+                "x": "Oura智能戒指将用于研究可穿戴设备数据如何帮助心力衰竭患者。"
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "智能戒指制造商Oura将参与ARPA-H一项开发心脏护理AI工具的项目。图片由Oura提供"
               },
               {
                 "t": "p",
-                "x": "摘要 PS5-7 将由 Massachusetts General Hospital 的 Seth Wander 博士于2026年12月10日报告，内容涵盖 MEN2312 单药治疗以及与内分泌治疗（elacestrant 或 fulvestrant）的联合治疗，对象为接受内分泌治疗联合 CDK4/6 抑制剂后进展的 ER+/HER2− 晚期乳腺癌。"
+                "x": "ARPA-H于九月授出首批合同，用于构建支持心脏病治疗的智能体AI系统。Oura将加入这一名为Advocate的项目，测试其可穿戴设备能否检测与心力衰竭相关的体液潴留。"
               },
               {
                 "t": "p",
-                "x": "截至2026年9月，共入组88例患者：单药组53例，联合 fulvestrant 13例，联合 elacestrant 22例。单药组患者既往治疗线数中位数为4。77例患者的更新数据将于12月10日公布；新闻稿未披露任何疗效或安全性数据。"
+                "x": "Oura将与Wake Forest University School of Medicine合作，对最多400名心力衰竭患者开展为期一年的观察性研究。数据将用于开发一款在就诊前提示可能存在充血的工具，并可能为未来的FDA申报提供依据。Oura还将协助制定在智能体AI架构中共享可穿戴数据的标准。"
+              },
+              {
+                "t": "p",
+                "x": "“及早发现心衰加重，能让护理团队在症状加重前有机会干预，这将为患者带来实质性的改变，”Oura首席医疗官Dr. Ricky Bloomfield说。ARPA-H估计，若整个Advocate项目取得成功，可节省$28B 成本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fármaco AI-designed contra KAT6\nestrena datos de fase I en SABCS",
-          "body": "El 10 de diciembre se presentarán los datos de fase I del AI-designed MEN2312 de Insilico en cáncer de mama ER+/HER2-.",
-          "mini_headline": "Fármaco AI-designed contra KAT6, en fase I",
+          "headline": "Anillos Oura se unen a ARPA-H:\nAI para insuficiencia cardiaca",
+          "body": "Los anillos de Oura alimentarán un proyecto de ARPA-H que crea una AI agéntica para la insuficiencia cardiaca.",
+          "mini_headline": "Oura se une a la AI cardiaca de ARPA-H",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los resultados preliminares del primer estudio de fase I en humanos (first-in-human) de MEN2312 (ISM5043), un inhibidor oral de KAT6 de molécula pequeña diseñado con la plataforma de IA generativa de Insilico Medicine, se presentarán en una sesión Poster Spotlight del SABCS 2026. Insilico licenció en 2024 los derechos exclusivos mundiales al Menarini Group en un acuerdo valorado en más de 500 millones de dólares."
+                "x": "Los anillos inteligentes de Oura se usarán para estudiar cómo los datos de wearables pueden ayudar a las personas que viven con insuficiencia cardiaca."
+              },
+              {
+                "t": "img",
+                "src": "https://imgproxy.divecdn.com/nLEl-bu8sfl1qbccLFNHnLe99vfqy9PnlKPKGGvqDaY/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+                "cap": "El fabricante de anillos inteligentes Oura participará en un proyecto de ARPA-H para desarrollar herramientas de AI para la atención cardiaca. Cortesía de Oura"
               },
               {
                 "t": "p",
-                "x": "El resumen PS5-7 lo presentará el Dr. Seth Wander, del Massachusetts General Hospital, el 10 de diciembre de 2026, y abarca MEN2312 en monoterapia y en combinación con terapia endocrina (elacestrant o fulvestrant) en cáncer de mama avanzado ER+/HER2− tras progresión con terapia endocrina más un inhibidor de CDK4/6."
+                "x": "ARPA-H adjudicó en septiembre los primeros contratos para construir un sistema de AI agéntica que apoye el tratamiento de las enfermedades cardiacas. Oura se suma al programa, llamado Advocate, para probar si sus wearables pueden detectar la acumulación de líquido asociada a la insuficiencia cardiaca."
               },
               {
                 "t": "p",
-                "x": "A septiembre de 2026 se habían inscrito 88 pacientes: 53 en monoterapia, 13 con fulvestrant y 22 con elacestrant. Los pacientes en monoterapia habían recibido una mediana de 4 líneas de tratamiento previas. Los datos actualizados de 77 pacientes se presentarán el 10 de diciembre; el comunicado no informa cifras de eficacia ni de seguridad."
+                "x": "Oura colaborará con la Wake Forest University School of Medicine en un estudio observacional de hasta 400 pacientes con insuficiencia cardiaca durante un año. Los datos servirán para desarrollar una herramienta que alerte de una posible congestión antes de una consulta clínica y podrían respaldar una eventual solicitud ante la FDA. Oura también ayudará a crear un estándar para compartir datos de wearables en una arquitectura de AI agéntica."
+              },
+              {
+                "t": "p",
+                "x": "“Detectar a tiempo las exacerbaciones de la insuficiencia cardiaca marcaría una diferencia significativa para los pacientes, porque daría a los equipos asistenciales la oportunidad de intervenir antes de que los síntomas se agraven”, dijo el director médico de Oura, Dr. Ricky Bloomfield. ARPA-H calcula que, si tiene éxito, el programa Advocate en su conjunto podría generar ahorros de $28B en costos."
               }
             ]
           }
         }
-      },
-      "i18n_status": {
-        "ko": "fallback"
       }
     }
   ]

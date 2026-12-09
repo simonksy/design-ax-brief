@@ -14710,6 +14710,146 @@
           "x": "La reacción llega justo después del mayor fin de semana de la historia de Fortnite: más de 19 millones de jugadores se reunieron en su evento Out of Time, su mayor pico de usuarios simultáneos. En octubre, Sweeney dijo que la divulgación de contenido de IA de Valve y Steam es un \"acto político\"."
         }
       ]
+    },
+    "games/hiddendoor-narrative-worldmodel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/image-2.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door acaba de presentar su nuevo modelo de mundo narrativo, que permite a los estudios de entretenimiento convertir su propiedad intelectual en juegos, historias y chats con personajes que los fans pueden moldear dentro de las reglas del propietario. La empresa de Nueva York ofrece la plataforma a estudios de cine y TV, editoriales de novela gráfica y otros titulares de IP que quieren que los fans participen en sus mundos sin perder el control sobre ellos."
+        },
+        {
+          "t": "p",
+          "x": "Matt Brandwein, director de producto y cofundador, dijo: “Si ayudas a un personaje en un juego, te recordará en la siguiente historia”. La CEO y cofundadora Hilary Mason describió el modelo como “la física de la historia”. “Conoce un mundo concreto, sus personajes, lugares, relaciones y secretos, y sabe cómo suelen desarrollarse las historias”, dijo Mason."
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door afirmó que su modelo se diferencia de los modelos de frontera de uso general en tres aspectos: está diseñado para mantener la coherencia de la historia a lo largo de sesiones continuas, siguiendo el estado del mundo y planificando los momentos clave de la trama; los titulares de derechos controlan el canon mediante reglas del mundo, ajustes de madurez del contenido y controles de autor; y usa modelos de propósito específico ajustados para narrativa, más pequeños y rápidos que los modelos de frontera, de modo que los estudios pueden permitirse ofrecer productos de consumo a grandes audiencias."
+        },
+        {
+          "t": "p",
+          "x": "La empresa también lanzó hace poco Atlas Studio, un espacio donde los creadores pueden construir, publicar y compartir sus propios mundos narrativos, mediante una API o el Hidden Door MCP, que permite a los asistentes de AI usar las herramientas de Atlas Studio."
+        }
+      ]
+    },
+    "games/games-shortcut-finder-playtest-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Un trabajo de investigación presentó un sistema que realiza pruebas de juego automáticas y a alta velocidad en juegos de obstáculos 3D para detectar atajos imprevistos. El artículo \"Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries\", de un equipo cuyo primer autor es Zander Majercik, de la Universidad de Stanford y Roblox Corporation, se presentó en la conferencia internacional SIGGRAPH Asia, celebrada del 1 al 4 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "En el desarrollo de juegos, comprobar \"cómo se supera un juego\" todavía depende en gran medida de las pruebas de juego humanas. Por eso, el equipo propuso \"Go-Explore Policy-Selection\", una extensión del algoritmo de búsqueda existente \"Go-Explore\". El sistema busca formas de superar el recorrido a partir de condiciones como el inicio y la meta, los puntos de paso obligatorio, las zonas prohibidas, el número de saltos o el límite de tiempo, e incorpora a la búsqueda el comportamiento de una AI entrenada con aprendizaje por refuerzo en recorridos generados por procedimientos."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-001-1080x369.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "Usa Madrona, un motor capaz de realizar simulaciones en GPU, y dibuja los resultados como trayectorias 3D dentro de Roblox. Explora hasta 8000 casos en paralelo, lo que permite probar con una eficiencia unas 14000 veces mayor que el juego en tiempo real a 60fps, y simular en solo 10 segundos el equivalente a unas 39 horas acumuladas de juego."
+        },
+        {
+          "t": "p",
+          "x": "En los experimentos de los autores, el sistema reveló que, contra lo previsto, se podía saltar por encima de un muro, y tras corregirlo elevando el muro se confirmó de nuevo que ya no era posible superar el recorrido. Según se informa, los probadores humanos pudieron reproducir todas las soluciones que propuso el sistema."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-002-1080x719.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "Como el método reproduce el comportamiento en un simulador propio, no necesariamente detecta estrategias que aprovechan errores específicos del juego real. Aun así, debería agilizar la tarea de encontrar \"atajos\" que los desarrolladores no previeron y cerrarlos cuando sea necesario."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483703-header.jpg",
+          "cap": "*El jugador número 1 del ranking en la imagen había contado que usó AI para competir en partidas clasificatorias y que logró el número 1 en la clasificación de varias clases."
+        },
+        {
+          "t": "p",
+          "x": "El 9 de diciembre, Cygames anunció su política sobre el juego con AI en Shadowverse: Worlds Beyond. Se prohíben el apoyo a la toma de decisiones y el manejo automático mediante herramientas externas durante cualquier partida, ya sea clasificatoria o de torneo. Para reducir la frecuencia de partidas en las que se sospeche el uso de herramientas externas, la compañía aplicará medidas preventivas y sanciones a los usuarios implicados tras investigaciones posteriores. Los métodos concretos de detección no se harán públicos para que no sirvan de guía para eludirlos."
+        },
+        {
+          "t": "p",
+          "x": "En las partidas clasificatorias del juego, un jugador que afirmó haber usado AI desde principios de diciembre alcanzó el número 1 en la clasificación de varias clases. En las redes sociales (SNS) se debatió si el uso de AI es aceptable y surgieron dudas sobre los torneos en línea, y el 6 de diciembre el equipo de operaciones anunció que estaba verificando los hechos."
+        },
+        {
+          "t": "p",
+          "x": "En cuanto a los torneos en línea, frenar a quienes reciben apoyo para decidir mediante herramientas externas durante las partidas se ha convertido en un gran desafío, y en algunos casos es difícil garantizar una supervisión suficiente, por lo que el equipo de operaciones estudiará cada torneo en línea a partir de 2027, incluida la posibilidad de seguir celebrándolos. Las retransmisiones, las llamadas y los comentarios o conversaciones en persona no son herramientas externas, por lo que no están prohibidos salvo en contextos como los torneos, donde se prohíben de forma explícita."
+        }
+      ]
+    },
+    "games/drunken-goddess-reflux-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/drunken-goddess-reflux-player-count.jpg?width=1200&quality=60&format=auto"
+        },
+        {
+          "t": "p",
+          "x": "Drunken Goddess Reflux alcanzó un pico de 109,934 jugadores simultáneos el 8 de diciembre, después de que sus desarrolladores cancelaran una demo pública por temor a que alguien usara AI para copiar el juego antes del lanzamiento."
+        },
+        {
+          "t": "p",
+          "x": "Este juego de Steam de $4.99, conocido en Japón como Pukey Goddess Shot Trick, enfrenta a los jugadores con una demonio llamada Femme Soule en un concurso de bebida en el infierno. Los vasos de chupito contienen distintas cantidades de alcohol, y el objetivo es hacer que Femme vomite su alma antes de que tú pierdas la tuya."
+        },
+        {
+          "t": "p",
+          "x": "Alliance Arts tenía previsto lanzar una demo para el Steam Next Fest del 19 de octubre. El estudio pasó a pruebas en línea limitadas después de expresar su preocupación por que alguien pudiera usar AI u otras herramientas para recrear la presentación y las mecánicas del juego. El equipo también dijo que no tenía los recursos para hacer cumplir las restricciones previstas sobre compartir vídeos de una demo pública."
+        },
+        {
+          "t": "p",
+          "x": "Una semana antes del lanzamiento, Alliance Arts advirtió que aplicaciones no oficiales de Google Play usaban imágenes del juego sin permiso. Automaton West encontró al menos dos aplicaciones que se hacían pasar por el juego, y Alliance Arts dijo que se había puesto en contacto con Google."
+        },
+        {
+          "t": "p",
+          "x": "Drunken Goddess Reflux superó un millón de listas de deseados en Steam el 3 de diciembre, según la información de lanzamiento publicada por Gamer. SteamDB también lo situó en el número 1 de los más vendidos de Steam el día del lanzamiento."
+        },
+        {
+          "t": "p",
+          "x": "El director Fuyuki Hayashi, conocido como WHO YOU, citó Buckshot Roulette e Inscryption como inspiraciones de jugabilidad y señaló Hazbin Hotel y Helltaker como referencias para el aspecto visual del juego."
+        }
+      ]
+    },
+    "games/games-roblox-build-us": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Ilustración: The Verge"
+        },
+        {
+          "t": "p",
+          "x": "Más de 1.3 millones de jugadores han usado la función Build de Roblox para publicar más de 300,000 juegos."
+        },
+        {
+          "t": "p",
+          "x": "La función Build de Roblox, que permite crear juegos en el teléfono móvil con instrucciones de AI, se lanza en US a partir de hoy. Podrán usar la herramienta los jugadores de 9 años o más que hayan verificado su edad, según la portavoz Sophie Jennings."
+        },
+        {
+          "t": "p",
+          "x": "Roblox anunció Build a principios de este año y lo ofreció inicialmente en versión alpha en New Zealand. Desde entonces ha ampliado la herramienta a más países, como Canada, Singapore, Serbia y Thailand, y la compañía afirma que más de 1.3 millones de jugadores la han usado para publicar más de 300,000 juegos. Roblox prevé lanzar Build a nivel mundial en 2027."
+        },
+        {
+          "t": "p",
+          "x": "Build es una de las muchas herramientas AI-powered de creación de juegos, relativamente nuevas, que han llegado al mercado. Google ofrece ahora dos —Google Playground, lanzada en octubre, y Pillowfort, anunciada la semana pasada— y la compañía trabajó con Unity en su herramienta Unity Spark. Meta también desarrolla una app móvil para crear juegos llamada Horizon Create, que se lanzó en acceso anticipado en septiembre."
+        }
+      ]
     }
   }
 }

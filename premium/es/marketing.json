@@ -8001,6 +8001,141 @@
           "yt": "zPcL_ovmgPE"
         }
       ]
+    },
+    "marketing/openai-chatgpt-hero-image-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+          "cap": "Chat Hero"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI actualizó su documentación de ayuda para indicar que la unidad de anuncio hero de ChatGPT todavía no se ha desplegado por completo. OpenAI escribió: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta\"."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI añadió: \"Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos\"."
+        },
+        {
+          "t": "p",
+          "x": "Así se ve una unidad hero en ChatGPT Ads:"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+          "cap": "Heirloom Grocery Hero Ad 3x"
+        },
+        {
+          "t": "p",
+          "x": "La documentación dice: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta. Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos. Una imagen ancha (16:9) aparece sobre el titular, la descripción y la llamada a la acción\"."
+        },
+        {
+          "t": "p",
+          "x": "Parecen unidades de anuncio muy propensas a recibir clics, si logras tenerlas en tu cuenta."
+        }
+      ]
+    },
+    "marketing/botify-agent-journeys-replay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Botify presentó hoy Agent Journeys, una herramienta diseñada para mostrar a los minoristas lo que experimentan los agentes de compra con AI en sus sitios web, desde encontrar un producto hasta intentar pagar. Los minoristas podrán reproducir las sesiones de los agentes compatibles, ver dónde fueron bloqueados y luego usar la automatización de Botify para resolver el problema. Los dos primeros agentes de la lista son Muse, de Meta, y Grok Bot."
+        },
+        {
+          "t": "p",
+          "x": "Todavía no hay disponibilidad general. Botify abrió una lista de espera que empieza con \"clientes minoristas seleccionados\"; no hay precio ni fecha para una disponibilidad más amplia. Según Botify, las visitas de asistentes de AI al minorista en línea típico crecieron un 275% interanual."
+        },
+        {
+          "t": "p",
+          "x": "El producto funciona en cinco etapas: identificación de los agentes de compra con AI, \"añadiendo más a medida que los agentes se identifiquen\"; informes sobre qué agentes llegan y si cada visita tuvo éxito; reproducción de cada sesión \"desde la primera búsqueda hasta el último clic\"; un resumen AI-generated del objetivo del agente y del punto donde se atascó; y corrección mediante la automatización de Botify."
+        },
+        {
+          "t": "p",
+          "x": "Datos recientes muestran que los agentes visitan a menudo pero rara vez compran: Microsoft Clarity halló que alrededor de 1 de cada 500 sesiones de agentes de AI en 979 tiendas incluyó una compra detectada. El anuncio no explica cómo distingue Agent Journeys un fallo de un bloqueo que el minorista decidió aplicar."
+        }
+      ]
+    },
+    "marketing/bigged-meta-creative-predict": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bigged, una startup de AI que empezó como agencia creativa en el verano de 2025, entrena ahora sus modelos con el contexto de marca y el rendimiento histórico para predecir cómo funcionará un anuncio de video en Meta antes de publicarse. El miércoles, la empresa anunció una ronda pre-seed de $1 million liderada por super{set}."
+        },
+        {
+          "t": "p",
+          "x": "Una marca sube sus recursos creativos y anuncios anteriores a Preflight-1, el modelo propio de Bigged, entrenado con más de $230 million de inversión publicitaria en Meta, que contrasta sus componentes con el rendimiento histórico para predecir qué variaciones funcionarán mejor. Combinando elementos de anuncios de alto rendimiento y generando contenido nuevo a partir de las pautas de marca, Bigged genera miles de anuncios posibles; las pocas decenas que mejor rinden vuelven al anunciante."
+        },
+        {
+          "t": "p",
+          "x": "Bigged solo trabaja con marcas para las que Preflight-1 predice al menos 1.6x de rendimiento frente a la referencia de la marca. Los futuros modelos usarán también datos de Shopify para predecir efectos en métricas como el valor de vida del cliente."
+        },
+        {
+          "t": "p",
+          "x": "Con el tiempo, lo creativo será “la única palanca” que tengan las marcas en la configuración de sus campañas de Meta, predice Zara Paul, CEO y parte del equipo fundador, ya que la segmentación y las pujas quedarán “resueltas” por las plataformas. Aun así, los clientes “siempre nos piden que desactivemos las mejoras creativas”, dijo Paul: “una preocupación por que la AI actúe de forma autónoma”."
+        }
+      ]
+    },
+    "marketing/google-search-research-ads-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google empezó a probar en las últimas semanas anuncios para consultas de investigación en fase inicial en Search, según Nick Fox, el directivo de Google a cargo de Search y de los anuncios. En su intervención en Fortune Brainstorm AI el Dec. 7, dijo que la prueba está en \"fases iniciales\" y que Google \"nunca ha tenido realmente un producto publicitario en la búsqueda en el nivel de descubrimiento\"."
+        },
+        {
+          "t": "p",
+          "x": "Fox describió dos fases: primero, Google impulsa \"el lado del usuario de esa transición\", como con AI Overviews y AI Mode; la segunda \"acaba siendo más bien la transición de la monetización\" y \"llevará algo de tiempo\". En lugar de \"pegarlos sobre la AI y esperar lo mejor\", Google quiere \"reinventar la experiencia publicitaria\"."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+          "cap": "Ejemplo de Google de May 2026 de un anuncio Conversational Discovery en AI Mode. Fuente: Google."
+        },
+        {
+          "t": "p",
+          "x": "Fox no dijo si la prueba usa el formato Conversational Discovery, dónde aparecen sus anuncios ni qué anunciantes participan. Las campañas existentes de Search, Shopping y Performance Max ya pueden publicarse por defecto en AI Overviews y AI Mode."
+        }
+      ]
+    },
+    "marketing/adora-creative-agent-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Adora, una empresa de Seattle que vende a grandes marcas una plataforma de marketing de rendimiento con IA, anunció hoy Ask Adora, un agente que dirige a un conjunto de agentes de IA más especializados en el análisis de anuncios, la redacción de briefs, la generación de nuevas creatividades, su revisión y su preparación para el lanzamiento. El producto está en beta, solo disponible para clientes actuales de Adora, y funciona a partir de cuentas de Meta, TikTok, Pinterest y Reddit."
+        },
+        {
+          "t": "p",
+          "x": "Cuando se le pide, analiza cada anuncio de la cuenta de una marca hasta el nivel de atributo creativo, recomienda qué crear a continuación y redacta el brief. Después genera variantes que siguen las directrices de la marca, contrasta cada imagen con el producto real, corrige lo que encuentra, escribe el texto a partir del plan de medios y deja los anuncios preparados para su aprobación."
+        },
+        {
+          "t": "p",
+          "x": "\"La mayoría de los equipos de marketing tiene datos de rendimiento, pero convertir los hallazgos en acciones puede llevar semanas\", señala el anuncio. El CEO Marco Matos: \"Ask Adora está transformando no solo el trabajo, sino quién puede hacerlo\"."
+        },
+        {
+          "t": "p",
+          "x": "Según Adora, Ask Adora no publica anuncios, no los pausa ni mueve presupuesto por su cuenta. Los agentes preparan y dejan todo listo; una persona da la salida. La responsable de producto Allison Light: \"Ask Adora aporta el contexto; la dirección es humana\"."
+        },
+        {
+          "t": "p",
+          "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
+        }
+      ]
     }
   }
 }

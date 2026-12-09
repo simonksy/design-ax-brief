@@ -1,7 +1,31 @@
-{"date":"2026-12-09","section":"medicine","media":[
- {"id":"medlog-protocol-nature","type":"svg"},
- {"id":"epic-agent-connectors","type":"image","src":"pipeline/media/epic-agent-connectors.jpg"},
- {"id":"mfds-ai-drugdev-guideline","type":"image","src":"pipeline/media/mfds-ai-drugdev-guideline.png"},
- {"id":"artera-tailorx-sabcs","type":"svg"},
- {"id":"insilico-men2312-sabcs","type":"svg"}
-]}
+{
+    "date": "2026-12-10",
+    "section": "medicine",
+    "media": [
+        {
+            "id": "nature-raredx-reasoning-llm",
+            "type": "image",
+            "src": "pipeline/media/nature-raredx-reasoning-llm.png"
+        },
+        {
+            "id": "doximity-scribe-prior-auth",
+            "type": "image",
+            "src": "pipeline/media/doximity-scribe-prior-auth.jpg"
+        },
+        {
+            "id": "mit-csail-antidepressant-sensor",
+            "type": "image",
+            "src": "pipeline/media/mit-csail-antidepressant-sensor.jpg"
+        },
+        {
+            "id": "cydar-aorta-aneurysm-3d",
+            "type": "image",
+            "src": "pipeline/media/cydar-aorta-aneurysm-3d.jpg"
+        },
+        {
+            "id": "oura-arpah-heart-failure",
+            "type": "image",
+            "src": "pipeline/media/oura-arpah-heart-failure.jpg"
+        }
+    ]
+}

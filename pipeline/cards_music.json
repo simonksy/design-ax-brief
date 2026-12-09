@@ -1,245 +1,215 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "music",
   "cards": [
     {
-      "id": "magenta-realtime3-accompany",
+      "id": "music-anthropic-amended-complaint",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "RealTime 3이\n라이브로 함께 연주한다",
-      "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
-      "mini_headline": "Magenta RT3, 라이브 합주",
+      "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
+      "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
+      "mini_headline": "출판사, Claude 출력 인용",
       "tool": "Music",
-      "source": "Google Magenta",
-      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-          },
-          {
-            "t": "p",
-            "x": "오늘 Magenta RealTime 3(MRT3)를 공개한다. 라이브 반주용 오픈 웨이트 로컬 음악 모델이다. MRT3는 들어오는 오디오 스트림을 쉬지 않고 처리하며 함께 연주한다. 화성과 리듬이 바뀌면 유연하게 따라가면서도 스타일과 역할 지정은 지킨다."
-          },
-          {
-            "t": "p",
-            "x": "이전 모델은 스타일과 MIDI 제어에 무게를 뒀다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
-          },
-          {
             "t": "img",
-            "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-            "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
+            "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
           },
           {
             "t": "p",
-            "x": "팀은 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 함께 MRT3를 개발했다. 초기 프로토타입이 흉내 내기에 치우치자 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
+            "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 낸 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei의 직접 저작권 침해 책임을 다시 묻겠다는 것이다."
           },
           {
             "t": "p",
-            "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)이며, 입력과 박자를 맞추려고 320 ms 앞을 내다본다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 따로따로 명시적으로 추적한다."
+            "x": "Eumi K. Lee 판사는 11월 4일 이 청구를 기각하면서 수정을 허용했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
           },
           {
             "t": "p",
-            "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬 실행된다. 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류 덕분에 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
+            "x": "113쪽짜리 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 내세운다. Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid를 출력한 사례가 여기 담겼다. 그 소송이 제기된 뒤에도 Claude가 출판사들의 가사를 생성한 사례는 최소 93건이다."
+          },
+          {
+            "t": "p",
+            "x": "소장은 OpenAI 소송에서 봉인이 풀린 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다는 주장도 담았다."
+          },
+          {
+            "t": "p",
+            "x": "Anthropic, Amodei, Mann의 답변 기한은 2027년 1월 11일이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Magenta RealTime 3 plays\nalong with you live",
-          "body": "Google's Magenta team released MRT3, an open-weights model that listens to live audio and plays along in real time.",
-          "mini_headline": "Magenta RT3 plays along live",
+          "headline": "Publishers cite Claude outputs\nin amended Anthropic suit",
+          "body": "Publishers' amended complaint now cites specific Claude lyric outputs and again targets CEO Dario Amodei.",
+          "mini_headline": "Publishers cite Claude outputs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Today, we’re introducing Magenta RealTime 3 (MRT3), an open-weights, local music model for live accompaniment. MRT3 continuously processes an incoming audio stream and plays along, dynamically adapting to changes in harmony and rhythm while also following style and role steering."
-              },
-              {
-                "t": "p",
-                "x": "Our previous models focused on style and MIDI controls. With MRT3, any live audio stream becomes the control. Plug in an instrument, hum a melody, or feed in your DAW output, and MRT3 responds in real time."
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Grammy award-winning violinist and composer Charles Yang performing with MRT3 at Google Zeitgeist"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "For MRT3, the team worked with Grammy award-winning violinist and composer Charles Yang. When early prototypes leaned too much into simple imitation, they pushed the model to encourage more musical dialogue and back and forth."
+                "x": "Universal Music Publishing Group, Concord and ABKCO filed a third amended complaint on Friday (December 4) in the US District Court for the Northern District of California in their second copyright lawsuit against Anthropic, seeking to reinstate a direct copyright infringement claim against CEO Dario Amodei."
               },
               {
                 "t": "p",
-                "x": "MRT3 is a full-duplex audio-to-audio model (2.3B parameters, 40 ms frames) that predicts 320 ms into the future to stay in sync with the input. A mechanistic interpretability study found it explicitly tracks the separate timing of both itself and its partner."
+                "x": "Judge Eumi K. Lee dismissed that claim with leave to amend on November 4, and wrote on November 6: “Yet Publishers have not alleged a single instance of any of the 20,517 works at issue in this case being reproduced as a Claude output.”"
               },
               {
                 "t": "p",
-                "x": "MRT3 runs locally on Apple Silicon through an open-source C++/MLX streaming engine, sustaining one frame every 40 ms, using a sliding-window KV cache, 8-bit quantization and single-pass CFG distillation."
+                "x": "The 113-page complaint now points to Claude records from “Concord I” showing outputs of Elton John’s Bennie and the Jets “nearly word for word” and Sam Cooke’s Cupid, and at least 93 instances of Claude producing the publishers’ lyrics after that suit was filed."
+              },
+              {
+                "t": "p",
+                "x": "It also cites unsealed documents from the OpenAI litigation alleging Amodei and co-founder Benjamin Mann torrented pirated content from LibGen, and alleges Claude system prompts instruct it to “[n]ever apologize or admit to any copyright infringement.”"
+              },
+              {
+                "t": "p",
+                "x": "Anthropic, Amodei and Mann must respond by January 11, 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "RealTime 3이\n라이브로 함께 연주한다",
-          "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
-          "mini_headline": "Magenta RT3, 라이브 합주",
+          "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
+          "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
+          "mini_headline": "출판사, Claude 출력 인용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "오늘 Magenta RealTime 3(MRT3)를 공개한다. 라이브 반주용 오픈 웨이트 로컬 음악 모델이다. MRT3는 들어오는 오디오 스트림을 쉬지 않고 처리하며 함께 연주한다. 화성과 리듬이 바뀌면 유연하게 따라가면서도 스타일과 역할 지정은 지킨다."
-              },
-              {
-                "t": "p",
-                "x": "이전 모델은 스타일과 MIDI 제어에 무게를 뒀다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "팀은 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 함께 MRT3를 개발했다. 초기 프로토타입이 흉내 내기에 치우치자 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
+                "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 낸 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei의 직접 저작권 침해 책임을 다시 묻겠다는 것이다."
               },
               {
                 "t": "p",
-                "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)이며, 입력과 박자를 맞추려고 320 ms 앞을 내다본다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 따로따로 명시적으로 추적한다."
+                "x": "Eumi K. Lee 판사는 11월 4일 이 청구를 기각하면서 수정을 허용했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
               },
               {
                 "t": "p",
-                "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬 실행된다. 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류 덕분에 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
+                "x": "113쪽짜리 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 내세운다. Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid를 출력한 사례가 여기 담겼다. 그 소송이 제기된 뒤에도 Claude가 출판사들의 가사를 생성한 사례는 최소 93건이다."
+              },
+              {
+                "t": "p",
+                "x": "소장은 OpenAI 소송에서 봉인이 풀린 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다는 주장도 담았다."
+              },
+              {
+                "t": "p",
+                "x": "Anthropic, Amodei, Mann의 답변 기한은 2027년 1월 11일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RealTime 3が\nライブで共に演奏する",
-          "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
-          "mini_headline": "Magenta RT3、ライブで共演",
+          "headline": "出版社、Claude出力指摘\nAnthropic修正訴状",
+          "body": "修正訴状はClaudeの歌詞出力を挙げ、CEOのDario Amodeiを再び標的にした。",
+          "mini_headline": "出版社がClaude出力を引用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "本日、ライブ伴奏のためのオープンウェイトのローカル音楽モデル、Magenta RealTime 3(MRT3)を発表する。MRT3は入力される音声ストリームを絶えず処理しながら共に演奏し、和声やリズムの変化に動的に適応すると同時に、スタイルや役割の指定にも従う。"
-              },
-              {
-                "t": "p",
-                "x": "従来のモデルはスタイルとMIDIによる制御が中心だった。MRT3では、あらゆるライブ音声ストリームがそのまま制御手段になる。楽器をつなぐ、メロディを口ずさむ、DAWの出力を流し込む。するとMRT3が実時間で応答する。"
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Google ZeitgeistでMRT3と共演するGrammy受賞のバイオリニスト兼作曲家Charles Yang"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "MRT3の開発では、Grammy受賞のバイオリニスト兼作曲家Charles Yangと協働した。初期のプロトタイプが単純な模倣に偏りすぎたため、より音楽的な対話や掛け合いが生まれるようモデルを方向づけた。"
+                "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
               },
               {
                 "t": "p",
-                "x": "MRT3は全二重のオーディオ・ツー・オーディオモデル(2.3B パラメータ、40 ms のフレーム)で、入力との同期を保つため320 ms 先を予測する。メカニスティック解釈可能性の研究では、自身と相手それぞれのタイミングを明示的に追跡していることがわかった。"
+                "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
               },
               {
                 "t": "p",
-                "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
+                "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
+              },
+              {
+                "t": "p",
+                "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
+              },
+              {
+                "t": "p",
+                "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RealTime 3\n实时陪你现场合奏",
-          "body": "Google Magenta团队发布开放权重模型MRT3，可聆听现场音频并实时伴奏。",
-          "mini_headline": "Magenta RT3现场合奏",
+          "headline": "出版商援引Claude输出\n修订Anthropic诉状",
+          "body": "出版商修订诉状援引Claude歌词输出，并再次将矛头指向CEO Dario Amodei。",
+          "mini_headline": "出版商援引Claude输出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "今天，我们推出 Magenta RealTime 3（MRT3），这是一款面向现场伴奏的开放权重本地音乐模型。MRT3 持续处理输入的音频流并随之演奏，动态适应和声与节奏的变化，同时遵循风格与角色引导。"
-              },
-              {
-                "t": "p",
-                "x": "此前的模型侧重于风格和 MIDI 控制。有了 MRT3，任何现场音频流都能成为控制手段。接入乐器、哼一段旋律，或输入 DAW 的输出，MRT3 都会实时回应。"
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Grammy 获奖小提琴家、作曲家 Charles Yang 在 Google Zeitgeist 上与 MRT3 同台演出"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "为打造 MRT3，团队与 Grammy 获奖小提琴家、作曲家 Charles Yang 合作。早期原型过于偏向简单模仿时，他们推动模型展开更多音乐对话与你来我往的互动。"
+                "x": "Universal Music Publishing Group、Concord和ABKCO于周五（12月4日）在针对Anthropic的第二起版权诉讼中，向US加利福尼亚北区联邦地区法院提交了第三次修订起诉书，寻求恢复对CEO Dario Amodei的直接版权侵权索赔。"
               },
               {
                 "t": "p",
-                "x": "MRT3 是一个全双工音频到音频模型（2.3B 参数，40 ms 帧），会预测未来 320 ms 的内容以与输入保持同步。一项机制可解释性研究发现，它会明确地分别追踪自身与搭档的时间节奏。"
+                "x": "法官Eumi K. Lee于11月4日驳回该索赔并准许修改，并在11月6日写道：“然而，出版商并未指控本案涉及的20,517部作品中有任何一部作为Claude输出被复制的单一实例。”"
               },
               {
                 "t": "p",
-                "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
+                "x": "这份113页的起诉书援引了“Concord I”案中的Claude记录，显示其“几乎逐字逐句”输出了Elton John的Bennie and the Jets以及Sam Cooke的Cupid，并指出在该案起诉后，Claude至少有93次生成了出版商的歌词。"
+              },
+              {
+                "t": "p",
+                "x": "起诉书还援引OpenAI诉讼中解封的文件，指控Amodei与联合创始人Benjamin Mann通过种子下载了来自LibGen的盗版内容，并称Claude的系统提示要求其“[绝]不道歉或承认任何版权侵权”。"
+              },
+              {
+                "t": "p",
+                "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Magenta RealTime 3 toca\ncontigo en directo",
-          "body": "El equipo Magenta de Google lanzó MRT3, un modelo de pesos abiertos que escucha audio en vivo y toca en tiempo real.",
-          "mini_headline": "Magenta RT3 toca en directo",
+          "headline": "Las editoriales citan a Claude\nen demanda enmendada a Anthropic",
+          "body": "La demanda enmendada de las editoriales cita letras concretas de Claude y vuelve a apuntar al CEO Dario Amodei.",
+          "mini_headline": "Las editoriales citan a Claude",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Hoy presentamos Magenta RealTime 3 (MRT3), un modelo musical local de pesos abiertos para acompañamiento en directo. MRT3 procesa de forma continua un flujo de audio entrante y toca a la par, adaptándose de manera dinámica a los cambios de armonía y ritmo, al tiempo que sigue indicaciones de estilo y de rol."
-              },
-              {
-                "t": "p",
-                "x": "Nuestros modelos anteriores se centraban en controles de estilo y MIDI. Con MRT3, cualquier flujo de audio en directo se convierte en el control. Conecta un instrumento, tararea una melodía o introduce la salida de tu DAW, y MRT3 responde en tiempo real."
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "El violinista y compositor Charles Yang, ganador de un Grammy, actúa con MRT3 en Google Zeitgeist"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "Para MRT3, el equipo trabajó con el violinista y compositor Charles Yang, ganador de un Grammy. Cuando los primeros prototipos se inclinaban demasiado hacia la simple imitación, impulsaron el modelo hacia un mayor diálogo musical y más intercambio."
+                "x": "Universal Music Publishing Group, Concord y ABKCO presentaron el viernes (4 de diciembre) una tercera demanda enmendada ante el tribunal federal de distrito (US District Court) del Distrito Norte de California, en su segunda demanda por derechos de autor contra Anthropic, con la que buscan restablecer una reclamación por infracción directa de derechos de autor contra el CEO Dario Amodei."
               },
               {
                 "t": "p",
-                "x": "MRT3 es un modelo full-duplex de audio a audio (2.3B parámetros, tramas de 40 ms) que predice 320 ms hacia el futuro para mantenerse sincronizado con la entrada. Un estudio de interpretabilidad mecanicista halló que rastrea de forma explícita la temporización separada de sí mismo y de su compañero."
+                "x": "La jueza Eumi K. Lee desestimó esa reclamación el 4 de noviembre, con permiso para enmendarla, y escribió el 6 de noviembre: “Sin embargo, las editoriales no han alegado un solo caso en que alguna de las 20,517 obras en cuestión en este caso se haya reproducido como una respuesta de Claude”."
               },
               {
                 "t": "p",
-                "x": "MRT3 se ejecuta localmente en Apple Silicon mediante un motor de streaming de código abierto en C++/MLX, y mantiene una trama cada 40 ms gracias a una caché KV de ventana deslizante, cuantización de 8-bit y destilación CFG de una sola pasada."
+                "x": "La demanda de 113 páginas señala ahora registros de Claude de “Concord I” que muestran respuestas con Bennie and the Jets de Elton John “casi palabra por palabra” y Cupid de Sam Cooke, y al menos 93 casos en que Claude produjo letras de las editoriales después de presentarse esa demanda."
+              },
+              {
+                "t": "p",
+                "x": "También cita documentos desclasificados del litigio de OpenAI que alegan que Amodei y el cofundador Benjamin Mann descargaron mediante torrent contenido pirateado de LibGen, y sostiene que las instrucciones de sistema de Claude le ordenan “[n]unca disculparse ni admitir ninguna infracción de derechos de autor”."
+              },
+              {
+                "t": "p",
+                "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
               }
             ]
           }
@@ -247,157 +217,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "RealTime 3이\n라이브로 함께 연주한다",
-          "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
-          "mini_headline": "Magenta RT3, 라이브 합주",
+          "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
+          "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
+          "mini_headline": "출판사, Claude 출력 인용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "오늘 라이브 반주를 위한 오픈 웨이트 로컬 음악 모델 Magenta RealTime 3(MRT3)를 공개한다. MRT3는 들어오는 오디오 스트림을 끊임없이 처리하며 함께 연주하고, 화성과 리듬의 변화에 유연하게 맞추는 동시에 스타일과 역할 지정도 따른다."
-              },
-              {
-                "t": "p",
-                "x": "이전 모델은 스타일과 MIDI 제어에 초점을 맞췄다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "팀은 MRT3 개발에 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 협업했다. 초기 프로토타입이 단순한 모방에 치우치자, 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
+                "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 한 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei에 대한 직접 저작권 침해 청구를 되살리려는 것이다."
               },
               {
                 "t": "p",
-                "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)로, 입력과 박자를 맞추려고 320 ms 앞을 예측한다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 각각 명시적으로 추적한다."
+                "x": "Eumi K. Lee 판사는 11월 4일 수정을 허용하는 조건으로 이 청구를 기각했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
               },
               {
                 "t": "p",
-                "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬로 실행되며, 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류를 써서 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
+                "x": "113쪽 분량의 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 든다. 이 기록에는 Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid 출력 사례가 담겼고, 그 소송 제기 이후 Claude가 출판사들의 가사를 생성한 사례도 최소 93건에 이른다."
+              },
+              {
+                "t": "p",
+                "x": "소장은 OpenAI 소송에서 봉인 해제된 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. 또 Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다고 주장한다."
+              },
+              {
+                "t": "p",
+                "x": "Anthropic, Amodei, Mann은 2027년 1월 11일까지 답변해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RealTime 3が\nライブで共に演奏する",
-          "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
-          "mini_headline": "Magenta RT3、ライブで共演",
+          "headline": "出版社、Claude出力指摘\nAnthropic修正訴状",
+          "body": "修正訴状はClaudeの歌詞出力を挙げ、CEOのDario Amodeiを再び標的にした。",
+          "mini_headline": "出版社がClaude出力を引用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "本日、ライブ伴奏のためのオープンウェイトのローカル音楽モデル、Magenta RealTime 3(MRT3)を発表する。MRT3は入力される音声ストリームを絶えず処理しながら共に演奏し、和声やリズムの変化に動的に適応すると同時に、スタイルや役割の指定にも従う。"
-              },
-              {
-                "t": "p",
-                "x": "従来のモデルはスタイルとMIDIによる制御が中心だった。MRT3では、あらゆるライブ音声ストリームがそのまま制御手段になる。楽器をつなぐ、メロディを口ずさむ、DAWの出力を流し込む。するとMRT3が実時間で応答する。"
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Google ZeitgeistでMRT3と共演するGrammy受賞のバイオリニスト兼作曲家Charles Yang"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "MRT3の開発では、Grammy受賞のバイオリニスト兼作曲家Charles Yangと協働した。初期のプロトタイプが単純な模倣に偏りすぎたため、より音楽的な対話や掛け合いが生まれるようモデルを方向づけた。"
+                "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
               },
               {
                 "t": "p",
-                "x": "MRT3は全二重のオーディオ・ツー・オーディオモデル(2.3B パラメータ、40 ms のフレーム)で、入力との同期を保つため320 ms 先を予測する。メカニスティック解釈可能性の研究では、自身と相手それぞれのタイミングを明示的に追跡していることがわかった。"
+                "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
               },
               {
                 "t": "p",
-                "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
+                "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
+              },
+              {
+                "t": "p",
+                "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
+              },
+              {
+                "t": "p",
+                "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RealTime 3\n实时陪你现场合奏",
-          "body": "Google Magenta团队发布开放权重模型MRT3，可聆听现场音频并实时伴奏。",
-          "mini_headline": "Magenta RT3现场合奏",
+          "headline": "出版商援引Claude输出\n修订Anthropic诉状",
+          "body": "出版商修订诉状援引Claude歌词输出，并再次将矛头指向CEO Dario Amodei。",
+          "mini_headline": "出版商援引Claude输出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "今天，我们推出 Magenta RealTime 3（MRT3），这是一款面向现场伴奏的开放权重本地音乐模型。MRT3 持续处理输入的音频流并随之演奏，动态适应和声与节奏的变化，同时遵循风格与角色引导。"
-              },
-              {
-                "t": "p",
-                "x": "此前的模型侧重于风格和 MIDI 控制。有了 MRT3，任何现场音频流都能成为控制手段。接入乐器、哼一段旋律，或输入 DAW 的输出，MRT3 都会实时回应。"
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "Grammy 获奖小提琴家、作曲家 Charles Yang 在 Google Zeitgeist 上与 MRT3 同台演出"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "为打造 MRT3，团队与 Grammy 获奖小提琴家、作曲家 Charles Yang 合作。早期原型过于偏向简单模仿时，他们推动模型展开更多音乐对话与你来我往的互动。"
+                "x": "Universal Music Publishing Group、Concord和ABKCO于周五（12月4日）在针对Anthropic的第二起版权诉讼中，向US加利福尼亚北区联邦地区法院提交了第三次修订起诉书，寻求恢复对CEO Dario Amodei的直接版权侵权索赔。"
               },
               {
                 "t": "p",
-                "x": "MRT3 是一个全双工音频到音频模型（2.3B 参数，40 ms 帧），会预测未来 320 ms 的内容以与输入保持同步。一项机制可解释性研究发现，它会明确地分别追踪自身与搭档的时间节奏。"
+                "x": "法官Eumi K. Lee于11月4日驳回该索赔并准许修改，并在11月6日写道：“然而，出版商并未指控本案涉及的20,517部作品中有任何一部作为Claude输出被复制的单一实例。”"
               },
               {
                 "t": "p",
-                "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
+                "x": "这份113页的起诉书援引了“Concord I”案中的Claude记录，显示其“几乎逐字逐句”输出了Elton John的Bennie and the Jets以及Sam Cooke的Cupid，并指出在该案起诉后，Claude至少有93次生成了出版商的歌词。"
+              },
+              {
+                "t": "p",
+                "x": "起诉书还援引OpenAI诉讼中解封的文件，指控Amodei与联合创始人Benjamin Mann通过种子下载了来自LibGen的盗版内容，并称Claude的系统提示要求其“[绝]不道歉或承认任何版权侵权”。"
+              },
+              {
+                "t": "p",
+                "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Magenta RealTime 3 toca\ncontigo en directo",
-          "body": "El equipo Magenta de Google lanzó MRT3, un modelo de pesos abiertos que escucha audio en vivo y toca en tiempo real.",
-          "mini_headline": "Magenta RT3 toca en directo",
+          "headline": "Las editoriales citan a Claude\nen demanda enmendada a Anthropic",
+          "body": "La demanda enmendada de las editoriales cita letras concretas de Claude y vuelve a apuntar al CEO Dario Amodei.",
+          "mini_headline": "Las editoriales citan a Claude",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Hoy presentamos Magenta RealTime 3 (MRT3), un modelo musical local de pesos abiertos para acompañamiento en directo. MRT3 procesa de forma continua un flujo de audio entrante y toca a la par, adaptándose de manera dinámica a los cambios de armonía y ritmo, al tiempo que sigue indicaciones de estilo y de rol."
-              },
-              {
-                "t": "p",
-                "x": "Nuestros modelos anteriores se centraban en controles de estilo y MIDI. Con MRT3, cualquier flujo de audio en directo se convierte en el control. Conecta un instrumento, tararea una melodía o introduce la salida de tu DAW, y MRT3 responde en tiempo real."
-              },
-              {
                 "t": "img",
-                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
-                "cap": "El violinista y compositor Charles Yang, ganador de un Grammy, actúa con MRT3 en Google Zeitgeist"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
               },
               {
                 "t": "p",
-                "x": "Para MRT3, el equipo trabajó con el violinista y compositor Charles Yang, ganador de un Grammy. Cuando los primeros prototipos se inclinaban demasiado hacia la simple imitación, impulsaron el modelo hacia un mayor diálogo musical y más intercambio."
+                "x": "Universal Music Publishing Group, Concord y ABKCO presentaron el viernes (4 de diciembre) una tercera demanda enmendada ante el tribunal federal de distrito (US District Court) del Distrito Norte de California, en su segunda demanda por derechos de autor contra Anthropic, con la que buscan restablecer una reclamación por infracción directa de derechos de autor contra el CEO Dario Amodei."
               },
               {
                 "t": "p",
-                "x": "MRT3 es un modelo full-duplex de audio a audio (2.3B parámetros, tramas de 40 ms) que predice 320 ms hacia el futuro para mantenerse sincronizado con la entrada. Un estudio de interpretabilidad mecanicista halló que rastrea de forma explícita la temporización separada de sí mismo y de su compañero."
+                "x": "La jueza Eumi K. Lee desestimó esa reclamación el 4 de noviembre, con permiso para enmendarla, y escribió el 6 de noviembre: “Sin embargo, las editoriales no han alegado un solo caso en que alguna de las 20,517 obras en cuestión en este caso se haya reproducido como una respuesta de Claude”."
               },
               {
                 "t": "p",
-                "x": "MRT3 se ejecuta localmente en Apple Silicon mediante un motor de streaming de código abierto en C++/MLX, y mantiene una trama cada 40 ms gracias a una caché KV de ventana deslizante, cuantización de 8-bit y destilación CFG de una sola pasada."
+                "x": "La demanda de 113 páginas señala ahora registros de Claude de “Concord I” que muestran respuestas con Bennie and the Jets de Elton John “casi palabra por palabra” y Cupid de Sam Cooke, y al menos 93 casos en que Claude produjo letras de las editoriales después de presentarse esa demanda."
+              },
+              {
+                "t": "p",
+                "x": "También cita documentos desclasificados del litigio de OpenAI que alegan que Amodei y el cofundador Benjamin Mann descargaron mediante torrent contenido pirateado de LibGen, y sostiene que las instrucciones de sistema de Claude le ordenan “[n]unca disculparse ni admitir ninguna infracción de derechos de autor”."
+              },
+              {
+                "t": "p",
+                "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
               }
             ]
           }
@@ -405,15 +355,15 @@
       }
     },
     {
-      "id": "elevenlabs-audio-effects-creative",
+      "id": "music-neutune-rbw-mixaudio",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ElevenLabs가\n음성 효과 한 번에 입힌다",
-      "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
-      "mini_headline": "ElevenLabs 원스텝 효과",
+      "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
+      "body": "RBW·DSP Media가 생성·재생마다 권리료를 주는 MixAudio에 합류했다.",
+      "mini_headline": "Neutune, RBW 카탈로그 라이선스",
       "tool": "Music",
-      "source": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -421,197 +371,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+            "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
           },
           {
             "t": "p",
-            "x": "목소리는 둘러싼 세계가 그럴듯한 만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립마다 일일이 더해야 했다."
+            "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
           },
           {
             "t": "p",
-            "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 거쳐 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
+            "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬이 이들의 음악을 리믹스할 수 있게 된다. 권리자는 “생성 순간에” 식별돼 크레디트를 받는다. 대가는 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 또 한 번 돌아간다."
           },
           {
             "t": "p",
-            "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번 생성할 때 여러 개를 겹쳐 써도 된다."
+            "x": "Neutune은 35,000곡 이상의 권리를 가진 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
           },
           {
             "t": "p",
-            "x": "Text to Speech, Agents, Flows, API 어디서나 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 어떤 오디오에든 Audio Effects를 입힌다. 효과는 실시간으로 돌아가 에이전트 대화가 늦어지지 않는다."
+            "x": "musicDNA는 트랙 전체를 인간 제작, AI-generated, 하이브리드로 나눈다. 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 가려낸다는 게 Neutune의 주장이다."
           },
           {
             "t": "p",
-            "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
+            "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ElevenLabs adds one-step\naudio effects for voices",
-          "body": "ElevenCreative lets users set a voice's room, device and surroundings, then generate the processed audio in one step.",
-          "mini_headline": "ElevenLabs one-step effects",
+          "headline": "Neutune signs RBW catalogs\nfor licensed AI remixes",
+          "body": "RBW and DSP Media catalogs join MixAudio, which credits and pays rights holders at generation and on streams.",
+          "mini_headline": "Neutune licenses RBW catalogs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "A voice is only as believable as the world around it. Until now, getting that realism meant generating clean speech, then taking it into a separate audio editor to add reverb, EQ, background noise and stereo placement one clip at a time."
+                "x": "Lee Soo-man-backed AI music company Neutune has signed a licensing agreement with K-pop company RBW, bringing the catalogs of RBW and its affiliated labels, including DSP Media, to MixAudio, Neutune’s licensed AI remix platform."
               },
               {
                 "t": "p",
-                "x": "Audio Effects puts that whole step inside ElevenCreative. Choose where the voice is, what it's coming through and what's happening around it, then generate. You don't need a DAW, plugins or any mixing knowledge."
+                "x": "Fans of MAMAMOO, OH MY GIRL, KARD and ONEWE will be able to remix their music. Rights holders are identified and credited “at the moment of generation,” and paid when a remix is generated and again when the original recording and the AI-generated remix are streamed."
               },
               {
                 "t": "p",
-                "x": "Five controls: Filter (phone call, walkie-talkie, old radio, PA system, laptop mic), Noise (keyboard clatter, café chatter, crowds, traffic, rain), Space (closet to cathedral), Distance and Panning (API). You can layer them in a single generation."
+                "x": "Neutune has also launched pilots with Beyond Music, which holds rights to more than 35,000 songs, testing MixAudio and its B2B platform musicDNA for licensed AI remixing, rights attribution, copyright infringement detection and detection of AI-generated content."
               },
               {
                 "t": "p",
-                "x": "It works in Text to Speech, Agents, Flows and the API. In Flows, Audio Effects applies to any audio, including music, sound effects, voiceovers and uploaded clips. Effects run in real time without slowing agent conversations."
+                "x": "musicDNA classifies full tracks as human-made, AI-generated or hybrid. Neutune claims it can identify which AI model, and which version, was used to make a track with 98.7% accuracy."
               },
               {
                 "t": "p",
-                "x": "Audio Effects is available now in ElevenCreative Text to Speech, Agents, Flows and the API."
+                "x": "“AI will only create lasting value for music IP if licensing and protection go hand in hand,” said Jinwoo Jo, CEO of Beyond Music."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ElevenLabs가\n음성 효과 한 번에 입힌다",
-          "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
-          "mini_headline": "ElevenLabs 원스텝 효과",
+          "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
+          "body": "RBW·DSP Media가 생성·재생마다 권리료를 주는 MixAudio에 합류했다.",
+          "mini_headline": "Neutune, RBW 카탈로그 라이선스",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "목소리는 둘러싼 세계가 그럴듯한 만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립마다 일일이 더해야 했다."
+                "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
               },
               {
                 "t": "p",
-                "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 거쳐 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
+                "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬이 이들의 음악을 리믹스할 수 있게 된다. 권리자는 “생성 순간에” 식별돼 크레디트를 받는다. 대가는 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 또 한 번 돌아간다."
               },
               {
                 "t": "p",
-                "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번 생성할 때 여러 개를 겹쳐 써도 된다."
+                "x": "Neutune은 35,000곡 이상의 권리를 가진 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
               },
               {
                 "t": "p",
-                "x": "Text to Speech, Agents, Flows, API 어디서나 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 어떤 오디오에든 Audio Effects를 입힌다. 효과는 실시간으로 돌아가 에이전트 대화가 늦어지지 않는다."
+                "x": "musicDNA는 트랙 전체를 인간 제작, AI-generated, 하이브리드로 나눈다. 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 가려낸다는 게 Neutune의 주장이다."
               },
               {
                 "t": "p",
-                "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
+                "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ElevenLabs、\n音声効果を一括で付与",
-          "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
-          "mini_headline": "ElevenLabs、効果を一括付与",
+          "headline": "NeutuneがRBWと契約\n許諾型AIリミックスへ",
+          "body": "RBWとDSP Mediaの楽曲がMixAudioに加わり、生成時と再生時に権利者へ支払う。",
+          "mini_headline": "NeutuneがRBWカタログを許諾取得",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "声のリアルさは、それを取り巻く世界のリアルさで決まる。これまでその臨場感を得るには、クリーンな音声を生成してから別のオーディオ編集ソフトに持ち込み、リバーブ、EQ、背景ノイズ、ステレオ定位をクリップごとに一つずつ加える必要があった。"
+                "x": "Lee Soo-manが支援するAI音楽企業Neutuneは、K-pop企業RBWとライセンス契約を結んだ。RBWとDSP Mediaを含む傘下レーベルのカタログが、Neutuneのライセンス型AIリミックスプラットフォームMixAudioに加わる。"
               },
               {
                 "t": "p",
-                "x": "Audio Effectsは、その工程をまるごとElevenCreativeの中に収めた。声がどこにあるか、何を通して聞こえるか、周囲で何が起きているかを選び、生成するだけだ。DAWもプラグインもミキシングの知識も要らない。"
+                "x": "MAMAMOO、OH MY GIRL、KARD、ONEWEのファンは彼らの楽曲をリミックスできるようになる。権利者は「生成の瞬間に」特定・クレジットされ、リミックスの生成時に加え、原盤とAI-generatedリミックスがストリーミングされた際にも支払いを受ける。"
               },
               {
                 "t": "p",
-                "x": "コントロールは五つある。Filter(電話、トランシーバー、古いラジオ、PAシステム、ノートパソコンのマイク)、Noise(キーボードの打鍵音、カフェの話し声、群衆、交通、雨)、Space(クローゼットから大聖堂まで)、Distance、そしてPanning(API)だ。これらは一度の生成で重ねて使える。"
+                "x": "Neutuneはまた、35,000曲超の権利を持つBeyond Musicとパイロットを開始した。MixAudioとB2BプラットフォームmusicDNAを使い、ライセンス型AIリミックス、権利帰属、著作権侵害の検出、AI-generatedコンテンツの検出を試す。"
               },
               {
                 "t": "p",
-                "x": "Text to Speech、Agents、Flows、APIで動作する。FlowsではAudio Effectsを音楽、効果音、ボイスオーバー、アップロードしたクリップなど、あらゆる音声に適用できる。エフェクトは実時間で処理され、エージェントとの会話を遅らせない。"
+                "x": "musicDNAは楽曲全体を人間制作、AI-generated、ハイブリッドに分類する。Neutuneは、楽曲制作に使われたAIモデルとそのバージョンを98.7%の精度で特定できるとしている。"
               },
               {
                 "t": "p",
-                "x": "Audio EffectsはElevenCreativeのText to Speech、Agents、Flows、APIで現在利用できる。"
+                "x": "「ライセンスと保護が両輪となって初めて、AIは音楽IPに持続的な価値をもたらす」と、Beyond MusicのCEOであるJinwoo Joは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ElevenLabs\n一键为人声添加音效",
-          "body": "ElevenCreative让用户设定人声所处空间、设备与环境，并一步生成处理后的音频。",
-          "mini_headline": "ElevenLabs一键音效",
+          "headline": "Neutune签下RBW曲库\n用于授权AI混音",
+          "body": "RBW与DSP Media曲库加入MixAudio，该平台在生成和播放时为权利人署名并付费。",
+          "mini_headline": "Neutune获RBW曲库授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "一个声音是否可信，取决于它周围的世界。此前要获得这种真实感，需要先生成干净的语音，再导入单独的音频编辑器，逐个片段添加混响、EQ、背景噪音和立体声定位。"
+                "x": "由Lee Soo-man支持的AI音乐公司Neutune与K-pop公司RBW签署授权协议，将RBW及其旗下包括DSP Media在内的关联厂牌曲库引入Neutune的授权AI混音平台MixAudio。"
               },
               {
                 "t": "p",
-                "x": "Audio Effects 把这整个步骤放进了 ElevenCreative。选择声音所处的位置、经由什么传出、周围正在发生什么，然后生成即可。无需 DAW、插件或任何混音知识。"
+                "x": "MAMAMOO、OH MY GIRL、KARD和ONEWE的粉丝将可以混音他们的音乐。权利人会“在生成的那一刻”被识别并署名，在混音生成时获得报酬，并在原始录音和AI-generated混音被播放时再次获得报酬。"
               },
               {
                 "t": "p",
-                "x": "共有五项控制：Filter（电话通话、对讲机、老式收音机、PA 系统、笔记本麦克风）、Noise（键盘敲击声、咖啡馆交谈声、人群、交通、雨声）、Space（从壁橱到大教堂）、Distance 和 Panning（API）。它们可以在一次生成中叠加使用。"
+                "x": "Neutune还与拥有超过35,000首歌曲版权的Beyond Music启动试点，测试MixAudio及其B2B平台musicDNA在授权AI混音、权利归属、版权侵权检测以及AI-generated内容检测方面的表现。"
               },
               {
                 "t": "p",
-                "x": "它适用于 Text to Speech、Agents、Flows 和 API。在 Flows 中，Audio Effects 可作用于任何音频，包括音乐、音效、旁白和上传的片段。效果实时运行，不会拖慢智能体对话。"
+                "x": "musicDNA将完整曲目分为人类创作、AI-generated或混合类型。Neutune称，它能以98.7%的准确率识别制作曲目所用的AI模型及其版本。"
               },
               {
                 "t": "p",
-                "x": "Audio Effects 现已在 ElevenCreative 的 Text to Speech、Agents、Flows 和 API 中上线。"
+                "x": "Beyond Music CEO Jinwoo Jo表示：“只有授权与保护齐头并进，AI才能为音乐IP创造持久价值。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "ElevenLabs añade efectos\nde voz en un solo paso",
-          "body": "ElevenCreative permite fijar la sala, el dispositivo y el entorno de una voz y generar el audio procesado en un paso.",
-          "mini_headline": "ElevenLabs: efectos en un paso",
+          "headline": "RBW licencia catálogos a Neutune\npara remezclas AI con licencia",
+          "body": "Los catálogos de RBW y DSP Media llegan a MixAudio, que acredita y paga a los titulares al generar y por reproducción.",
+          "mini_headline": "Neutune licencia catálogos de RBW",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "Una voz solo es tan creíble como el mundo que la rodea. Hasta ahora, lograr ese realismo implicaba generar una locución limpia y luego llevarla a un editor de audio aparte para añadir reverberación, EQ, ruido de fondo y ubicación estéreo, clip por clip."
+                "x": "Neutune, empresa de música con AI respaldada por Lee Soo-man, ha firmado un acuerdo de licencia con la compañía de K-pop RBW que lleva los catálogos de RBW y de sus sellos afiliados, entre ellos DSP Media, a MixAudio, la plataforma de remezclas con AI bajo licencia de Neutune."
               },
               {
                 "t": "p",
-                "x": "Audio Effects integra todo ese paso dentro de ElevenCreative. Elige dónde está la voz, a través de qué se escucha y qué ocurre a su alrededor, y genera. No se necesita un DAW, plugins ni conocimientos de mezcla."
+                "x": "Los fans de MAMAMOO, OH MY GIRL, KARD y ONEWE podrán remezclar su música. Los titulares de derechos se identifican y acreditan “en el momento de la generación”, y cobran cuando se genera una remezcla y de nuevo cuando se reproducen la grabación original y la remezcla generada por AI."
               },
               {
                 "t": "p",
-                "x": "Cinco controles: Filter (llamada telefónica, walkie-talkie, radio antigua, sistema PA, micrófono de portátil), Noise (tecleo, charla de cafetería, multitudes, tráfico, lluvia), Space (de un armario a una catedral), Distance y Panning (API). Se pueden combinar en una sola generación."
+                "x": "Neutune también ha puesto en marcha pilotos con Beyond Music, titular de los derechos de más de 35,000 canciones, para probar MixAudio y su plataforma B2B musicDNA en remezclas con AI bajo licencia, atribución de derechos, detección de infracciones de copyright y detección de contenido generado por AI."
               },
               {
                 "t": "p",
-                "x": "Funciona en Text to Speech, Agents, Flows y la API. En Flows, Audio Effects se aplica a cualquier audio, incluidos música, efectos de sonido, locuciones y clips subidos. Los efectos se ejecutan en tiempo real sin ralentizar las conversaciones de los agentes."
+                "x": "musicDNA clasifica las pistas completas como hechas por humanos (human-made), generadas por AI (AI-generated) o híbridas. Neutune afirma que puede identificar qué modelo de AI, y qué versión, se usó para crear una pista con un 98.7% de precisión."
               },
               {
                 "t": "p",
-                "x": "Audio Effects ya está disponible en Text to Speech, Agents, Flows y la API de ElevenCreative."
+                "x": "“La AI solo creará valor duradero para la IP musical si la licencia y la protección van de la mano”, afirmó Jinwoo Jo, CEO de Beyond Music."
               }
             ]
           }
@@ -619,137 +569,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ElevenLabs,\n음성 효과 한 번에 입힌다",
-          "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
-          "mini_headline": "ElevenLabs 원스텝 효과",
+          "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
+          "body": "RBW·DSP Media가 생성·재생마다 권리료 주는 MixAudio에 합류했다.",
+          "mini_headline": "Neutune, RBW 카탈로그 라이선스",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "목소리는 그것을 둘러싼 세계만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립 하나씩 더해야 했다."
+                "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. 이에 따라 RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
               },
               {
                 "t": "p",
-                "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 통해 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
+                "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬은 이들의 음악을 리믹스할 수 있다. 권리자는 “생성 순간에” 식별되고 크레디트를 받으며, 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 다시 대가를 받는다."
               },
               {
                 "t": "p",
-                "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번의 생성에서 이들을 겹쳐 쓸 수 있다."
+                "x": "Neutune은 35,000곡 이상의 권리를 보유한 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
               },
               {
                 "t": "p",
-                "x": "Text to Speech, Agents, Flows, API에서 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 모든 오디오에 Audio Effects를 적용할 수 있다. 효과는 실시간으로 돌아가며 에이전트 대화를 늦추지 않는다."
+                "x": "musicDNA는 전체 트랙을 인간 제작, AI-generated, 하이브리드로 분류한다. Neutune은 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 식별할 수 있다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
+                "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ElevenLabs、\n音声効果を一括で付与",
-          "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
-          "mini_headline": "ElevenLabs、効果を一括付与",
+          "headline": "NeutuneがRBWと契約\n許諾型AIリミックスへ",
+          "body": "RBWとDSP Mediaの楽曲がMixAudioに加わり、生成時と再生時に権利者へ支払う。",
+          "mini_headline": "NeutuneがRBWカタログを許諾取得",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "声のリアルさは、それを取り巻く世界のリアルさで決まる。これまでその臨場感を得るには、クリーンな音声を生成してから別のオーディオ編集ソフトに持ち込み、リバーブ、EQ、背景ノイズ、ステレオ定位をクリップごとに一つずつ加える必要があった。"
+                "x": "Lee Soo-manが支援するAI音楽企業Neutuneは、K-pop企業RBWとライセンス契約を結んだ。RBWとDSP Mediaを含む傘下レーベルのカタログが、Neutuneのライセンス型AIリミックスプラットフォームMixAudioに加わる。"
               },
               {
                 "t": "p",
-                "x": "Audio Effectsは、その工程をまるごとElevenCreativeの中に収めた。声がどこにあるか、何を通して聞こえるか、周囲で何が起きているかを選び、生成するだけだ。DAWもプラグインもミキシングの知識も要らない。"
+                "x": "MAMAMOO、OH MY GIRL、KARD、ONEWEのファンは彼らの楽曲をリミックスできるようになる。権利者は「生成の瞬間に」特定・クレジットされ、リミックスの生成時に加え、原盤とAI-generatedリミックスがストリーミングされた際にも支払いを受ける。"
               },
               {
                 "t": "p",
-                "x": "コントロールは五つある。Filter(電話、トランシーバー、古いラジオ、PAシステム、ノートパソコンのマイク)、Noise(キーボードの打鍵音、カフェの話し声、群衆、交通、雨)、Space(クローゼットから大聖堂まで)、Distance、そしてPanning(API)だ。これらは一度の生成で重ねて使える。"
+                "x": "Neutuneはまた、35,000曲超の権利を持つBeyond Musicとパイロットを開始した。MixAudioとB2BプラットフォームmusicDNAを使い、ライセンス型AIリミックス、権利帰属、著作権侵害の検出、AI-generatedコンテンツの検出を試す。"
               },
               {
                 "t": "p",
-                "x": "Text to Speech、Agents、Flows、APIで動作する。FlowsではAudio Effectsを音楽、効果音、ボイスオーバー、アップロードしたクリップなど、あらゆる音声に適用できる。エフェクトは実時間で処理され、エージェントとの会話を遅らせない。"
+                "x": "musicDNAは楽曲全体を人間制作、AI-generated、ハイブリッドに分類する。Neutuneは、楽曲制作に使われたAIモデルとそのバージョンを98.7%の精度で特定できるとしている。"
               },
               {
                 "t": "p",
-                "x": "Audio EffectsはElevenCreativeのText to Speech、Agents、Flows、APIで現在利用できる。"
+                "x": "「ライセンスと保護が両輪となって初めて、AIは音楽IPに持続的な価値をもたらす」と、Beyond MusicのCEOであるJinwoo Joは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ElevenLabs\n一键为人声添加音效",
-          "body": "ElevenCreative让用户设定人声所处空间、设备与环境，并一步生成处理后的音频。",
-          "mini_headline": "ElevenLabs一键音效",
+          "headline": "Neutune签下RBW曲库\n用于授权AI混音",
+          "body": "RBW与DSP Media曲库加入MixAudio，该平台在生成和播放时为权利人署名并付费。",
+          "mini_headline": "Neutune获RBW曲库授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "一个声音是否可信，取决于它周围的世界。此前要获得这种真实感，需要先生成干净的语音，再导入单独的音频编辑器，逐个片段添加混响、EQ、背景噪音和立体声定位。"
+                "x": "由Lee Soo-man支持的AI音乐公司Neutune与K-pop公司RBW签署授权协议，将RBW及其旗下包括DSP Media在内的关联厂牌曲库引入Neutune的授权AI混音平台MixAudio。"
               },
               {
                 "t": "p",
-                "x": "Audio Effects 把这整个步骤放进了 ElevenCreative。选择声音所处的位置、经由什么传出、周围正在发生什么，然后生成即可。无需 DAW、插件或任何混音知识。"
+                "x": "MAMAMOO、OH MY GIRL、KARD和ONEWE的粉丝将可以混音他们的音乐。权利人会“在生成的那一刻”被识别并署名，在混音生成时获得报酬，并在原始录音和AI-generated混音被播放时再次获得报酬。"
               },
               {
                 "t": "p",
-                "x": "共有五项控制：Filter（电话通话、对讲机、老式收音机、PA 系统、笔记本麦克风）、Noise（键盘敲击声、咖啡馆交谈声、人群、交通、雨声）、Space（从壁橱到大教堂）、Distance 和 Panning（API）。它们可以在一次生成中叠加使用。"
+                "x": "Neutune还与拥有超过35,000首歌曲版权的Beyond Music启动试点，测试MixAudio及其B2B平台musicDNA在授权AI混音、权利归属、版权侵权检测以及AI-generated内容检测方面的表现。"
               },
               {
                 "t": "p",
-                "x": "它适用于 Text to Speech、Agents、Flows 和 API。在 Flows 中，Audio Effects 可作用于任何音频，包括音乐、音效、旁白和上传的片段。效果实时运行，不会拖慢智能体对话。"
+                "x": "musicDNA将完整曲目分为人类创作、AI-generated或混合类型。Neutune称，它能以98.7%的准确率识别制作曲目所用的AI模型及其版本。"
               },
               {
                 "t": "p",
-                "x": "Audio Effects 现已在 ElevenCreative 的 Text to Speech、Agents、Flows 和 API 中上线。"
+                "x": "Beyond Music CEO Jinwoo Jo表示：“只有授权与保护齐头并进，AI才能为音乐IP创造持久价值。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "ElevenLabs añade efectos\nde voz en un solo paso",
-          "body": "ElevenCreative permite fijar la sala, el dispositivo y el entorno de una voz y generar el audio procesado en un paso.",
-          "mini_headline": "ElevenLabs: efectos en un paso",
+          "headline": "RBW licencia catálogos a Neutune\npara remezclas AI con licencia",
+          "body": "Los catálogos de RBW y DSP Media llegan a MixAudio, que acredita y paga a los titulares al generar y por reproducción.",
+          "mini_headline": "Neutune licencia catálogos de RBW",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
               },
               {
                 "t": "p",
-                "x": "Una voz solo es tan creíble como el mundo que la rodea. Hasta ahora, lograr ese realismo implicaba generar una locución limpia y luego llevarla a un editor de audio aparte para añadir reverberación, EQ, ruido de fondo y ubicación estéreo, clip por clip."
+                "x": "Neutune, empresa de música con AI respaldada por Lee Soo-man, ha firmado un acuerdo de licencia con la compañía de K-pop RBW que lleva los catálogos de RBW y de sus sellos afiliados, entre ellos DSP Media, a MixAudio, la plataforma de remezclas con AI bajo licencia de Neutune."
               },
               {
                 "t": "p",
-                "x": "Audio Effects integra todo ese paso dentro de ElevenCreative. Elige dónde está la voz, a través de qué se escucha y qué ocurre a su alrededor, y genera. No se necesita un DAW, plugins ni conocimientos de mezcla."
+                "x": "Los fans de MAMAMOO, OH MY GIRL, KARD y ONEWE podrán remezclar su música. Los titulares de derechos se identifican y acreditan “en el momento de la generación”, y cobran cuando se genera una remezcla y de nuevo cuando se reproducen la grabación original y la remezcla generada por AI."
               },
               {
                 "t": "p",
-                "x": "Cinco controles: Filter (llamada telefónica, walkie-talkie, radio antigua, sistema PA, micrófono de portátil), Noise (tecleo, charla de cafetería, multitudes, tráfico, lluvia), Space (de un armario a una catedral), Distance y Panning (API). Se pueden combinar en una sola generación."
+                "x": "Neutune también ha puesto en marcha pilotos con Beyond Music, titular de los derechos de más de 35,000 canciones, para probar MixAudio y su plataforma B2B musicDNA en remezclas con AI bajo licencia, atribución de derechos, detección de infracciones de copyright y detección de contenido generado por AI."
               },
               {
                 "t": "p",
-                "x": "Funciona en Text to Speech, Agents, Flows y la API. En Flows, Audio Effects se aplica a cualquier audio, incluidos música, efectos de sonido, locuciones y clips subidos. Los efectos se ejecutan en tiempo real sin ralentizar las conversaciones de los agentes."
+                "x": "musicDNA clasifica las pistas completas como hechas por humanos (human-made), generadas por AI (AI-generated) o híbridas. Neutune afirma que puede identificar qué modelo de AI, y qué versión, se usó para crear una pista con un 98.7% de precisión."
               },
               {
                 "t": "p",
-                "x": "Audio Effects ya está disponible en Text to Speech, Agents, Flows y la API de ElevenCreative."
+                "x": "“La AI solo creará valor duradero para la IP musical si la licencia y la protección van de la mano”, afirmó Jinwoo Jo, CEO de Beyond Music."
               }
             ]
           }
@@ -757,195 +707,189 @@
       }
     },
     {
-      "id": "migu-mgc-music-launch",
+      "id": "music-tidal-ban-lawsuit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
-      "body": "Migu Music이 음성 복제까지 되는 AI 앱 MGC Music을 내놨다.",
-      "mini_headline": "Migu, MGC Music 출시",
+      "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
+      "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
+      "mini_headline": "작곡가, AI 금지로 Tidal 고소",
       "tool": "Music",
-      "source": "Digital Music News",
-      "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-            "cap": "사진: Franck V."
+            "t": "p",
+            "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지한 Tidal의 정책에서 약 400곡을 지키려는 소송이다. Tidal이 해당 곡을 지우기 시작하기 이틀 전이었다."
           },
           {
             "t": "p",
-            "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. 새 플랫폼은 Suno와 달리 “워터마크 없는 다운로드”를 지원한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
+            "x": "Grissom 말로는 가사는 직접 쓰고 보컬과 악기는 Suno로 만들었다. 저작권도 가사에만 주장했고 소프트웨어가 생성한 소리는 명시적으로 뺐다. Tidal과 모회사 Block이 자기 작품을 삭제하거나 로열티 지급에서 빼지 못하게 법원이 막아 달라는 게 그의 요구다."
           },
           {
             "t": "p",
-            "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
+            "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 밝혔다."
+          },
+          {
+            "t": "video",
+            "yt": "OzZr5Csmvxg"
           },
           {
             "t": "p",
-            "x": "이 서비스는 스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 부른다. 연주·보컬·가사 생성에 더해 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등도 갖췄다. 이용 승인 약관에 따라 이용자는 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인해야 한다."
-          },
-          {
-            "t": "p",
-            "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에 들어 있다."
+            "x": "Grissom은 Suno도 고소했다. 크레딧 문구로는 “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”을 제안했다. 손해액은 곡당 $150,000, 모두 6,000만 달러로 잡고 이를 세 배인 1.8억 달러로 늘려 달라고 법원에 요청한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Migu Music launches MGC,\nan AI app with voice cloning",
-          "body": "China Mobile's Migu Music launched MGC Music, offering song generation, voice cloning and watermark-free downloads.",
-          "mini_headline": "Migu launches MGC Music",
+          "headline": "Songwriter sues Tidal over\nits fully-AI music ban",
+          "body": "A songwriter who pens his own lyrics but uses Suno for vocals sued Tidal to keep his catalog off its removal list.",
+          "mini_headline": "Songwriter sues Tidal over AI ban",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "Photo Credit: Franck V."
+                "t": "p",
+                "x": "Alabama songwriter Mark Douglas Grissom filed a federal lawsuit against Tidal on December 7 to protect roughly 400 songs from the service’s ban on fully AI-generated music, two days before Tidal plans to start removing such tracks."
               },
               {
                 "t": "p",
-                "x": "China Mobile’s Migu Music has launched an AI music app called MGC Music, and unlike Suno, the newly minted platform offers “watermark-free downloads.” Migu officially debuted MGC at the 2026 China AI Conference in Chengdu, per Pandaily."
+                "x": "Grissom says he wrote his own lyrics and used Suno for vocals and instruments, and claimed copyright for his lyrics while expressly excluding the software-generated sounds. He wants a judge to stop Tidal and its parent company, Block, from removing his work or cutting it out of royalty payments."
               },
               {
                 "t": "p",
-                "x": "“As of September 2026, Migu Music has over 140 million high-value users, more than 67 million monthly active users engaged across various scenarios, and a library of over 40 million licensed songs,” the platform’s website reads."
+                "x": "Tidal announced in November that it had labeled roughly 27 million tracks as wholly AI-generated and taken them out of the royalty pool."
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "The self-described “one-stop Chinese style music creation platform” deals in AI mastering, voice cloning, audio-to-MIDI conversion, music-video tools, and more – besides instrumental, vocal, and lyric outputs. An authorization agreement requires users to confirm they are “the legitimate rights holder of the uploaded content.”"
-              },
-              {
-                "t": "p",
-                "x": "Watermark-free downloads come with a Standard plan ($1.50/CNY 10 a month, up to 20 tracks with two variations apiece) and an Advanced tier ($3.00/CNY 20, 45 tracks)."
+                "x": "Grissom also sued Suno and proposed the credit “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” He puts his losses at $150,000 per song, or $60 million, and asks the court to triple that to $180 million."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
-          "body": "Migu Music이 음성 복제까지 되는 AI 앱 MGC Music을 내놨다.",
-          "mini_headline": "Migu, MGC Music 출시",
+          "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
+          "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
+          "mini_headline": "작곡가, AI 금지로 Tidal 고소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "사진: Franck V."
+                "t": "p",
+                "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지한 Tidal의 정책에서 약 400곡을 지키려는 소송이다. Tidal이 해당 곡을 지우기 시작하기 이틀 전이었다."
               },
               {
                 "t": "p",
-                "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. 새 플랫폼은 Suno와 달리 “워터마크 없는 다운로드”를 지원한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
+                "x": "Grissom 말로는 가사는 직접 쓰고 보컬과 악기는 Suno로 만들었다. 저작권도 가사에만 주장했고 소프트웨어가 생성한 소리는 명시적으로 뺐다. Tidal과 모회사 Block이 자기 작품을 삭제하거나 로열티 지급에서 빼지 못하게 법원이 막아 달라는 게 그의 요구다."
               },
               {
                 "t": "p",
-                "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
+                "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 밝혔다."
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "이 서비스는 스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 부른다. 연주·보컬·가사 생성에 더해 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등도 갖췄다. 이용 승인 약관에 따라 이용자는 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에 들어 있다."
+                "x": "Grissom은 Suno도 고소했다. 크레딧 문구로는 “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”을 제안했다. 손해액은 곡당 $150,000, 모두 6,000만 달러로 잡고 이를 세 배인 1.8억 달러로 늘려 달라고 법원에 요청한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Migu、MGCを発表\n声を複製するAIアプリ",
-          "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
-          "mini_headline": "Migu、MGC Musicを発表",
+          "headline": "fully-AI音楽の禁止に\n作詞家がTidalを提訴",
+          "body": "歌詞は自作しボーカルにSunoを使う作詞家が、Tidalを提訴した。",
+          "mini_headline": "作詞家がAI禁止でTidalを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "写真：Franck V."
+                "t": "p",
+                "x": "Alabama州の作詞家Mark Douglas Grissomは12月7日、Tidalを相手取り連邦裁判所に提訴した。完全にAIで生成された（fully AI-generated）音楽を禁じるTidalの方針から、約400曲を守るためである。Tidalが該当曲の削除を始める2日前のことだ。"
               },
               {
                 "t": "p",
-                "x": "China MobileのMigu Musicが、AI音楽アプリMGC Musicを開始した。Sunoと異なり、この新プラットフォームは「透かしなしのダウンロード」を提供する。Pandailyによると、Miguは成都（Chengdu）で開かれた2026 China AI ConferenceでMGCを正式に発表した。"
+                "x": "Grissomによれば、歌詞は自ら書き、ボーカルと楽器にはSunoを使い、ソフトウェアが生成した音は明確に除外したうえで歌詞の著作権を主張した。Tidalと親会社Blockが作品を削除したり、ロイヤルティの支払い対象から外したりするのを、裁判所に差し止めてほしいとしている。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームのウェブサイトには「2026年9月時点で、Migu Musicは1億4000万人超の高価値ユーザー、さまざまな場面で利用する6700万人超の月間アクティブユーザー、4000万曲超のライセンス楽曲ライブラリを持つ」と記されている。"
+                "x": "Tidalは11月、約2,700万曲を全面的にAIが生成した（wholly AI-generated）楽曲と判定し、ロイヤルティプールから外したと発表していた。"
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "自ら「ワンストップ（one-stop）の中国風音楽制作プラットフォーム」と称するこのサービスは、インスト・ボーカル・歌詞の生成に加え、AIマスタリング、声のクローン、audio-to-MIDI変換、ミュージックビデオ用ツールなどを扱う。利用許諾契約では、ユーザーが「アップロードしたコンテンツの正当な権利者」であることの確認を求めている。"
-              },
-              {
-                "t": "p",
-                "x": "透かしなしのダウンロードは、Standardプラン（月$1.50/CNY 10、1曲につき2通りのバリエーションで最大20曲）とAdvancedプラン（$3.00/CNY 20、45曲）で利用できる。"
+                "x": "GrissomはSunoも提訴し、「Human-authored lyrics and composition; software-rendered vocals and instrumentation.」というクレジット表記を提案した。損害額は1曲あたり$150,000、計6,000万ドルとし、裁判所にその3倍の1.8億ドルを求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Migu推出MGC\n可克隆声音的AI应用",
-          "body": "Migu Music推出MGC Music，提供歌曲生成、声音克隆和无水印下载。",
-          "mini_headline": "Migu推出MGC Music",
+          "headline": "词曲作者起诉Tidal\n反对fully-AI音乐禁令",
+          "body": "一名自写歌词、用Suno生成人声的词曲作者起诉Tidal，要求不删其作品。",
+          "mini_headline": "词曲作者就AI禁令起诉Tidal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "图片来源：Franck V."
+                "t": "p",
+                "x": "Alabama州词曲作者Mark Douglas Grissom于12月7日对Tidal提起联邦诉讼，以保护约400首歌曲免受该平台对完全由AI生成（fully AI-generated）音乐的禁令影响。两天后，Tidal就计划开始下架此类曲目。"
               },
               {
                 "t": "p",
-                "x": "China Mobile旗下的Migu Music推出了AI音乐应用MGC Music。与Suno不同，这一新平台提供“无水印下载”。据Pandaily报道，Migu在成都（Chengdu）举行的2026 China AI Conference上正式发布了MGC。"
+                "x": "Grissom称，歌词由他本人创作，人声和器乐则使用Suno生成；他为歌词主张了版权，并明确排除了软件生成的声音。他希望法官阻止Tidal及其母公司Block删除他的作品，或将其排除在版税支付之外。"
               },
               {
                 "t": "p",
-                "x": "该平台官网写道：“截至2026年9月，Migu Music拥有超过1亿4000万高价值用户、超过6700万在各类场景中活跃的月活跃用户，以及超过4000万首正版授权歌曲的曲库。”"
+                "x": "Tidal在11月宣布，已将约2700万首曲目标记为完全由AI生成（wholly AI-generated），并将其移出版税池。"
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "这一自称“一站式（one-stop）中国风音乐创作平台”的服务，除器乐、人声和歌词生成外，还提供AI母带处理、声音克隆、audio-to-MIDI转换、音乐视频工具等功能。授权协议要求用户确认自己是“上传内容的合法权利人”。"
-              },
-              {
-                "t": "p",
-                "x": "无水印下载包含在Standard套餐（每月$1.50/CNY 10，最多20首，每首两个版本）和Advanced档（$3.00/CNY 20，45首）中。"
+                "x": "Grissom还起诉了Suno，并提议采用署名“Human-authored lyrics and composition; software-rendered vocals and instrumentation.”。他估算每首歌损失$150,000，合计6000万美元，并请求法院将其提高至三倍，即1.8亿美元。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Migu Music lanza MGC,\nuna app de IA que clona voces",
-          "body": "Migu Music, de China Mobile, lanzó MGC Music con creación de canciones, clonación de voz y descargas sin marca de agua.",
-          "mini_headline": "Migu lanza MGC Music",
+          "headline": "Un compositor demanda a Tidal\npor vetar la música fully-AI",
+          "body": "Un compositor que escribe sus letras y usa Suno para las voces demandó a Tidal para que no retire su catálogo.",
+          "mini_headline": "Un compositor demanda a Tidal por su veto a la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "Foto: Franck V."
+                "t": "p",
+                "x": "El compositor de Alabama Mark Douglas Grissom presentó el 7 de diciembre una demanda federal contra Tidal para proteger unas 400 canciones de la prohibición del servicio a la música íntegramente generada por AI (fully AI-generated), dos días antes de que Tidal empiece a retirar esas pistas."
               },
               {
                 "t": "p",
-                "x": "Migu Music, de China Mobile, lanzó una app de música con AI llamada MGC Music y, a diferencia de Suno, la nueva plataforma ofrece “descargas sin marca de agua”. Migu presentó oficialmente MGC en la 2026 China AI Conference de Chengdu, según Pandaily."
+                "x": "Grissom afirma que escribió sus propias letras y usó Suno para las voces y los instrumentos, y que registró el copyright de sus letras excluyendo de forma expresa los sonidos generados por el software. Pide a un juez que impida a Tidal y a su empresa matriz, Block, retirar su obra o excluirla del pago de regalías."
               },
               {
                 "t": "p",
-                "x": "“A septiembre de 2026, Migu Music tiene más de 140 millones de usuarios de alto valor, más de 67 millones de usuarios activos mensuales en distintos escenarios y un catálogo de más de 40 millones de canciones con licencia”, indica el sitio web de la plataforma."
+                "x": "Tidal anunció en noviembre que había etiquetado unos 27 millones de pistas como generadas por completo por AI (wholly AI-generated) y las había sacado del fondo de regalías."
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "La que se describe como “plataforma one-stop de creación musical de estilo chino” ofrece masterización con AI, clonación de voz, conversión audio-to-MIDI, herramientas de videoclip y más, además de generar instrumentales, voces y letras. Un acuerdo de autorización exige a los usuarios confirmar que son “el titular legítimo de los derechos del contenido subido”."
-              },
-              {
-                "t": "p",
-                "x": "Las descargas sin marca de agua se incluyen en el plan Standard ($1.50/CNY 10 al mes, hasta 20 pistas con dos variaciones cada una) y en el nivel Advanced ($3.00/CNY 20, 45 pistas)."
+                "x": "Grissom también demandó a Suno y propuso el crédito “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” Cifra sus pérdidas en $150,000 por canción, o 60 millones de dólares, y pide al tribunal que las triplique hasta 180 millones de dólares."
               }
             ]
           }
@@ -953,125 +897,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
-          "body": "Migu Music이 음성 복제 기능을 갖춘 MGC Music을 출시했다.",
-          "mini_headline": "Migu, MGC Music 출시",
+          "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
+          "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
+          "mini_headline": "작곡가, AI 금지로 Tidal 고소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "사진: Franck V."
+                "t": "p",
+                "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지하는 Tidal의 정책에서 약 400곡을 지키기 위해서다. Tidal이 해당 곡 삭제를 시작하기 이틀 전이다."
               },
               {
                 "t": "p",
-                "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. Suno와 달리 새 플랫폼은 “워터마크 없는 다운로드”를 제공한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
+                "x": "Grissom은 가사는 직접 쓰고 보컬과 악기에는 Suno를 썼으며, 소프트웨어가 생성한 소리는 명시적으로 제외한 채 가사에 대해서만 저작권을 주장했다고 말한다. 그는 Tidal과 모회사 Block이 자신의 작품을 삭제하거나 로열티 지급에서 빼지 못하도록 법원이 막아 주기를 원한다."
               },
               {
                 "t": "p",
-                "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
+                "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 발표했다."
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 소개하는 이 서비스는 연주·보컬·가사 생성 외에도 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등을 제공한다. 이용 승인 약관은 이용자가 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인하도록 요구한다."
-              },
-              {
-                "t": "p",
-                "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에서 이용할 수 있다."
+                "x": "Grissom은 Suno도 고소했고, “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”이라는 크레딧 문구를 제안했다. 그는 손해액을 곡당 $150,000, 모두 6,000만 달러로 보고, 법원에 이를 세 배인 1.8억 달러로 늘려 달라고 요청한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Migu、MGCを発表\n声を複製するAIアプリ",
-          "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
-          "mini_headline": "Migu、MGC Musicを発表",
+          "headline": "fully-AI音楽の禁止に\n作詞家がTidalを提訴",
+          "body": "歌詞は自作しボーカルにSunoを使う作詞家が、Tidalを提訴した。",
+          "mini_headline": "作詞家がAI禁止でTidalを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "写真：Franck V."
+                "t": "p",
+                "x": "Alabama州の作詞家Mark Douglas Grissomは12月7日、Tidalを相手取り連邦裁判所に提訴した。完全にAIで生成された（fully AI-generated）音楽を禁じるTidalの方針から、約400曲を守るためである。Tidalが該当曲の削除を始める2日前のことだ。"
               },
               {
                 "t": "p",
-                "x": "China MobileのMigu Musicが、AI音楽アプリMGC Musicを開始した。Sunoと異なり、この新プラットフォームは「透かしなしのダウンロード」を提供する。Pandailyによると、Miguは成都（Chengdu）で開かれた2026 China AI ConferenceでMGCを正式に発表した。"
+                "x": "Grissomによれば、歌詞は自ら書き、ボーカルと楽器にはSunoを使い、ソフトウェアが生成した音は明確に除外したうえで歌詞の著作権を主張した。Tidalと親会社Blockが作品を削除したり、ロイヤルティの支払い対象から外したりするのを、裁判所に差し止めてほしいとしている。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームのウェブサイトには「2026年9月時点で、Migu Musicは1億4000万人超の高価値ユーザー、さまざまな場面で利用する6700万人超の月間アクティブユーザー、4000万曲超のライセンス楽曲ライブラリを持つ」と記されている。"
+                "x": "Tidalは11月、約2,700万曲を全面的にAIが生成した（wholly AI-generated）楽曲と判定し、ロイヤルティプールから外したと発表していた。"
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "自ら「ワンストップ（one-stop）の中国風音楽制作プラットフォーム」と称するこのサービスは、インスト・ボーカル・歌詞の生成に加え、AIマスタリング、声のクローン、audio-to-MIDI変換、ミュージックビデオ用ツールなどを扱う。利用許諾契約では、ユーザーが「アップロードしたコンテンツの正当な権利者」であることの確認を求めている。"
-              },
-              {
-                "t": "p",
-                "x": "透かしなしのダウンロードは、Standardプラン（月$1.50/CNY 10、1曲につき2通りのバリエーションで最大20曲）とAdvancedプラン（$3.00/CNY 20、45曲）で利用できる。"
+                "x": "GrissomはSunoも提訴し、「Human-authored lyrics and composition; software-rendered vocals and instrumentation.」というクレジット表記を提案した。損害額は1曲あたり$150,000、計6,000万ドルとし、裁判所にその3倍の1.8億ドルを求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Migu推出MGC\n可克隆声音的AI应用",
-          "body": "Migu Music推出MGC Music，提供歌曲生成、声音克隆和无水印下载。",
-          "mini_headline": "Migu推出MGC Music",
+          "headline": "词曲作者起诉Tidal\n反对fully-AI音乐禁令",
+          "body": "一名自写歌词、用Suno生成人声的词曲作者起诉Tidal，要求不删其作品。",
+          "mini_headline": "词曲作者就AI禁令起诉Tidal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "图片来源：Franck V."
+                "t": "p",
+                "x": "Alabama州词曲作者Mark Douglas Grissom于12月7日对Tidal提起联邦诉讼，以保护约400首歌曲免受该平台对完全由AI生成（fully AI-generated）音乐的禁令影响。两天后，Tidal就计划开始下架此类曲目。"
               },
               {
                 "t": "p",
-                "x": "China Mobile旗下的Migu Music推出了AI音乐应用MGC Music。与Suno不同，这一新平台提供“无水印下载”。据Pandaily报道，Migu在成都（Chengdu）举行的2026 China AI Conference上正式发布了MGC。"
+                "x": "Grissom称，歌词由他本人创作，人声和器乐则使用Suno生成；他为歌词主张了版权，并明确排除了软件生成的声音。他希望法官阻止Tidal及其母公司Block删除他的作品，或将其排除在版税支付之外。"
               },
               {
                 "t": "p",
-                "x": "该平台官网写道：“截至2026年9月，Migu Music拥有超过1亿4000万高价值用户、超过6700万在各类场景中活跃的月活跃用户，以及超过4000万首正版授权歌曲的曲库。”"
+                "x": "Tidal在11月宣布，已将约2700万首曲目标记为完全由AI生成（wholly AI-generated），并将其移出版税池。"
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "这一自称“一站式（one-stop）中国风音乐创作平台”的服务，除器乐、人声和歌词生成外，还提供AI母带处理、声音克隆、audio-to-MIDI转换、音乐视频工具等功能。授权协议要求用户确认自己是“上传内容的合法权利人”。"
-              },
-              {
-                "t": "p",
-                "x": "无水印下载包含在Standard套餐（每月$1.50/CNY 10，最多20首，每首两个版本）和Advanced档（$3.00/CNY 20，45首）中。"
+                "x": "Grissom还起诉了Suno，并提议采用署名“Human-authored lyrics and composition; software-rendered vocals and instrumentation.”。他估算每首歌损失$150,000，合计6000万美元，并请求法院将其提高至三倍，即1.8亿美元。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Migu Music lanza MGC,\nuna app de IA que clona voces",
-          "body": "Migu Music, de China Mobile, lanzó MGC Music con creación de canciones, clonación de voz y descargas sin marca de agua.",
-          "mini_headline": "Migu lanza MGC Music",
+          "headline": "Un compositor demanda a Tidal\npor vetar la música fully-AI",
+          "body": "Un compositor que escribe sus letras y usa Suno para las voces demandó a Tidal para que no retire su catálogo.",
+          "mini_headline": "Un compositor demanda a Tidal por su veto a la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
-                "cap": "Foto: Franck V."
+                "t": "p",
+                "x": "El compositor de Alabama Mark Douglas Grissom presentó el 7 de diciembre una demanda federal contra Tidal para proteger unas 400 canciones de la prohibición del servicio a la música íntegramente generada por AI (fully AI-generated), dos días antes de que Tidal empiece a retirar esas pistas."
               },
               {
                 "t": "p",
-                "x": "Migu Music, de China Mobile, lanzó una app de música con AI llamada MGC Music y, a diferencia de Suno, la nueva plataforma ofrece “descargas sin marca de agua”. Migu presentó oficialmente MGC en la 2026 China AI Conference de Chengdu, según Pandaily."
+                "x": "Grissom afirma que escribió sus propias letras y usó Suno para las voces y los instrumentos, y que registró el copyright de sus letras excluyendo de forma expresa los sonidos generados por el software. Pide a un juez que impida a Tidal y a su empresa matriz, Block, retirar su obra o excluirla del pago de regalías."
               },
               {
                 "t": "p",
-                "x": "“A septiembre de 2026, Migu Music tiene más de 140 millones de usuarios de alto valor, más de 67 millones de usuarios activos mensuales en distintos escenarios y un catálogo de más de 40 millones de canciones con licencia”, indica el sitio web de la plataforma."
+                "x": "Tidal anunció en noviembre que había etiquetado unos 27 millones de pistas como generadas por completo por AI (wholly AI-generated) y las había sacado del fondo de regalías."
+              },
+              {
+                "t": "video",
+                "yt": "OzZr5Csmvxg"
               },
               {
                 "t": "p",
-                "x": "La que se describe como “plataforma one-stop de creación musical de estilo chino” ofrece masterización con AI, clonación de voz, conversión audio-to-MIDI, herramientas de videoclip y más, además de generar instrumentales, voces y letras. Un acuerdo de autorización exige a los usuarios confirmar que son “el titular legítimo de los derechos del contenido subido”."
-              },
-              {
-                "t": "p",
-                "x": "Las descargas sin marca de agua se incluyen en el plan Standard ($1.50/CNY 10 al mes, hasta 20 pistas con dos variaciones cada una) y en el nivel Advanced ($3.00/CNY 20, 45 pistas)."
+                "x": "Grissom también demandó a Suno y propuso el crédito “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” Cifra sus pérdidas en $150,000 por canción, o 60 millones de dólares, y pide al tribunal que las triplique hasta 180 millones de dólares."
               }
             ]
           }
@@ -1079,15 +1019,15 @@
       }
     },
     {
-      "id": "google-recorder-gemini-music",
+      "id": "music-ifpi-sweden-labels",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Recorder 음악 생성\nGemini로 넘어간다",
-      "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
-      "mini_headline": "Recorder 음악, Gemini로",
+      "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
+      "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
+      "mini_headline": "스웨덴인, AI 음악 표시 원해",
       "tool": "Music",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+      "source": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1095,385 +1035,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-            "cap": "Mishaal Rahman / Android Authority"
+            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
           },
           {
             "t": "p",
-            "x": "Google Recorder는 Pixel 10이 나올 때 노래 만들기 도구를 더했다. 이후 Pixel 9와 이제 11까지 쓸 수 있는 기기가 늘었는데, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
+            "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에서 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년 65%에서 늘어난 수치다. 77%는 음악을 만드는 데 인간의 창의성이 꼭 필요하다고 봤다."
           },
           {
             "t": "p",
-            "x": "4.2.20261122.1036639304 버전을 깔고 Recorder를 열면 음악 생성은 이제 Gemini에서 하라는 안내가 뜬다. Recorder 안에 있던 음악 만들기 옵션은 사라졌다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+            "x": "아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써선 안 된다는 응답은 75%였다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일을 제한하자는 응답도 74%로 2023년의 57%보다 높다."
           },
           {
             "t": "p",
-            "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 안내하고, 몇 소절을 흥얼거려 Gemini에 들려줘도 된다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+            "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 아예 걸러내고 싶어 했고, 60%는 주로 AI로 만든 음악이 차트에 오르면 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고 2025년에는 19%였다."
           },
           {
             "t": "p",
-            "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내한다. 모든 사용자에게서 당장 사라지지는 않을 수도 있다."
+            "x": "IFPI Sweden의 CEO Ludvig Werner는 “스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google Recorder hands music\ngeneration over to Gemini",
-          "body": "Google is retiring the Pixel Recorder app's song-making tool and pointing users to Gemini's music generation instead.",
-          "mini_headline": "Recorder music moves to Gemini",
+          "headline": "Four in five Swedes want\nAI music clearly labeled",
+          "body": "IFPI Sweden found 80% want AI music labeled, up from 65% in 2023, while 18% used AI tools to make music last month.",
+          "mini_headline": "Swedes want AI music labeled",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google Recorder added a song-making tool with the release of the Pixel 10. While access has since expanded to the Pixel 9 and now 11, Gemini has also picked up robust music generation tools of its own, boosted by Lyria 3.5."
+                "x": "IFPI Sweden’s Music Engagement Sweden 2026 study found that 80% of those surveyed want music created by AI to be clearly labeled, up from 65% in 2023, while 77% believe human creativity is essential to making music."
               },
               {
                 "t": "p",
-                "x": "Opening Recorder after installing version 4.2.20261122.1036639304, users are greeted by a message informing them it’s time to take their music generation over to Gemini, and the option for music creation within Recorder is gone."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "x": "75% believe an artist’s music or voice should not be used to train AI without authorization, compared to 72% in 2025 and 61% in 2023. 74% want limits on what AI is allowed to do, versus 57% in 2023."
               },
               {
                 "t": "p",
-                "x": "Google helps users start making songs in Gemini with a prompt, or they can hum Gemini a few bars. Recorder won’t lose old songs: a dedicated AI music folder lets users re-listen to existing creations."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "62% want to be able to opt out of AI-generated music completely through a setting in streaming services, and 60% believe mainly AI-generated music should not be allowed on the charts. In the past month, 18% have used AI tools to create music, compared with 19% in 2025."
               },
               {
                 "t": "p",
-                "x": "Google’s Recorder support page still lists the feature as active on the Pixel 9 and newer, so this may not be leaving right away for everyone."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Recorder 음악 생성\nGemini로 넘어간다",
-          "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
-          "mini_headline": "Recorder 음악, Gemini로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
-              },
-              {
-                "t": "p",
-                "x": "Google Recorder는 Pixel 10이 나올 때 노래 만들기 도구를 더했다. 이후 Pixel 9와 이제 11까지 쓸 수 있는 기기가 늘었는데, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
-              },
-              {
-                "t": "p",
-                "x": "4.2.20261122.1036639304 버전을 깔고 Recorder를 열면 음악 생성은 이제 Gemini에서 하라는 안내가 뜬다. Recorder 안에 있던 음악 만들기 옵션은 사라졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 안내하고, 몇 소절을 흥얼거려 Gemini에 들려줘도 된다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내한다. 모든 사용자에게서 당장 사라지지는 않을 수도 있다."
+                "x": "“Swedish music listeners clearly value human creativity,” said Ludvig Werner, CEO of IFPI Sweden."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Recorderの音楽生成、\nGeminiへ移管",
-          "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
-          "mini_headline": "Recorderの音楽、Geminiへ",
+          "headline": "スウェーデン人の五人に四人\nAI音楽の明示を要望",
+          "body": "IFPI Sweden調査、AI音楽表示要望は80%(2023年65%)、AI作曲18%だ。",
+          "mini_headline": "スウェーデン人、AI音楽の表示望む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google RecorderはPixel 10の発売とともに曲作りツールを追加した。その後Pixel 9、そして今では11にも提供範囲が広がったが、GeminiもLyria 3.5の後押しを受けて独自の強力な音楽生成ツールを備えるようになった。"
+                "x": "IFPI SwedenのMusic Engagement Sweden 2026調査によると、回答者の80%がAIで作られた音楽を明確に表示すべきだと答え、2023年の65%から増えた。77%は音楽づくりに人間の創造性が不可欠だと考えている。"
               },
               {
                 "t": "p",
-                "x": "バージョン4.2.20261122.1036639304をインストールしてRecorderを開くと、音楽生成をGeminiに移す時が来たと知らせるメッセージが表示され、Recorder内の音楽作成オプションはなくなっている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "x": "75%はアーティストの音楽や声を無許可でAIの学習に使うべきではないと考えており、2025年の72%、2023年の61%から増えた。74%はAIに許される行為に制限を求めており、2023年は57%だった。"
               },
               {
                 "t": "p",
-                "x": "GoogleはGeminiでプロンプトから曲作りを始められるよう手助けし、Geminiに数小節を口ずさんで聞かせることもできる。Recorderの過去の曲は失われない。専用のAI音楽フォルダで既存の作品を聴き直せる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "62%はストリーミングサービスの設定でAI-generated音楽を完全に除外できるようにしたいと答え、60%は主にAIで生成された音楽をチャートに入れるべきではないと考えている。過去一か月にAIツールで音楽を作った人は18%で、2025年は19%だった。"
               },
               {
                 "t": "p",
-                "x": "GoogleのRecorderサポートページでは今もPixel 9以降でこの機能が有効とされており、すべてのユーザーからすぐに消えるわけではないかもしれない。"
+                "x": "「スウェーデンの音楽リスナーは明らかに人間の創造性を重視している」と、IFPI SwedenのCEOであるLudvig Wernerは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Recorder音乐生成\n交给Gemini",
-          "body": "Google将停用Pixel Recorder的写歌工具，转而引导用户使用Gemini。",
-          "mini_headline": "Recorder音乐转至Gemini",
+          "headline": "五分之四瑞典人希望\nAI音乐明确标注",
+          "body": "IFPI Sweden调查中80%希望标注AI音乐（2023年65%），18%上月AI作曲。",
+          "mini_headline": "瑞典人希望标注AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google Recorder 随 Pixel 10 发布加入了歌曲创作工具。此后该功能已扩展到 Pixel 9，如今又扩展到 11，而 Gemini 也凭借 Lyria 3.5 拥有了自己强大的音乐生成工具。"
+                "x": "IFPI Sweden的Music Engagement Sweden 2026调查显示，80%的受访者希望AI创作的音乐被明确标注，高于2023年的65%；77%的人认为人类创造力对音乐创作不可或缺。"
               },
               {
                 "t": "p",
-                "x": "安装 4.2.20261122.1036639304 版本后打开 Recorder，用户会看到一条提示，告知是时候把音乐生成转到 Gemini 上了，Recorder 内的音乐创作选项也已消失。"
+                "x": "75%的人认为未经授权不应使用艺人的音乐或声音训练AI，2025年和2023年这一比例分别为72%和61%。74%的人希望限制AI可做的事，2023年为57%。"
               },
+              {
+                "t": "p",
+                "x": "62%的人希望能通过流媒体服务中的设置完全屏蔽AI-generated音乐，60%的人认为主要由AI生成的音乐不应进入排行榜。过去一个月中，18%的人用AI工具创作过音乐，2025年为19%。"
+              },
+              {
+                "t": "p",
+                "x": "IFPI Sweden CEO Ludvig Werner表示：“瑞典音乐听众显然重视人类的创造力。”"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
+          "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
+          "mini_headline": "스웨덴인, AI 음악 표시 원해",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google 会帮助用户通过提示词在 Gemini 中开始创作歌曲，用户也可以向 Gemini 哼几小节。Recorder 不会丢失旧歌曲：专门的 AI 音乐文件夹可让用户重听已有作品。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에서 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년 65%에서 늘어난 수치다. 77%는 음악을 만드는 데 인간의 창의성이 꼭 필요하다고 봤다."
               },
               {
                 "t": "p",
-                "x": "Google 的 Recorder 支持页面仍将该功能列为在 Pixel 9 及更新机型上可用，因此它未必会立即对所有人下线。"
+                "x": "아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써선 안 된다는 응답은 75%였다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일을 제한하자는 응답도 74%로 2023년의 57%보다 높다."
+              },
+              {
+                "t": "p",
+                "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 아예 걸러내고 싶어 했고, 60%는 주로 AI로 만든 음악이 차트에 오르면 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고 2025년에는 19%였다."
+              },
+              {
+                "t": "p",
+                "x": "IFPI Sweden의 CEO Ludvig Werner는 “스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 말했다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Google Recorder cede a Gemini\nla generación de música",
-          "body": "Google retira la herramienta para crear canciones de la app Pixel Recorder y remite a los usuarios a Gemini.",
-          "mini_headline": "La música de Recorder pasa a Gemini",
+          "headline": "Cuatro de cada cinco suecos\npiden etiquetar la música con AI",
+          "body": "Según IFPI Sweden, el 80% pide etiquetar la música con AI (65% en 2023) y el 18% creó música con AI el mes pasado.",
+          "mini_headline": "Los suecos piden etiquetar la música con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google Recorder incorporó una herramienta para crear canciones con el lanzamiento del Pixel 10. Aunque desde entonces el acceso se amplió al Pixel 9 y ahora al 11, Gemini también ha sumado sus propias y potentes herramientas de generación musical, impulsadas por Lyria 3.5."
+                "x": "El estudio Music Engagement Sweden 2026 de IFPI Sweden concluye que el 80% de los encuestados quiere que la música creada con AI se etiquete con claridad, frente al 65% en 2023, mientras que el 77% considera que la creatividad humana es esencial para hacer música."
               },
               {
                 "t": "p",
-                "x": "Al abrir Recorder tras instalar la versión 4.2.20261122.1036639304, los usuarios ven un mensaje que les informa de que es hora de llevar su generación musical a Gemini, y la opción de crear música dentro de Recorder ha desaparecido."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "x": "El 75% cree que la música o la voz de un artista no debe usarse para entrenar AI sin autorización, frente al 72% en 2025 y el 61% en 2023. El 74% quiere límites a lo que se permite hacer a la AI, frente al 57% en 2023."
               },
               {
                 "t": "p",
-                "x": "Google ayuda a empezar a crear canciones en Gemini con un prompt, o se le pueden tararear a Gemini unos compases. Recorder no perderá las canciones anteriores: una carpeta dedicada de música con AI permite volver a escuchar las creaciones existentes."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "El 62% quiere poder excluir por completo la música generada por AI (AI-generated) mediante un ajuste en los servicios de streaming, y el 60% cree que la música generada principalmente por AI no debería entrar en las listas. En el último mes, el 18% ha usado herramientas de AI para crear música, frente al 19% en 2025."
               },
               {
                 "t": "p",
-                "x": "La página de soporte de Recorder de Google aún indica que la función está activa en el Pixel 9 y modelos posteriores, así que quizá no desaparezca de inmediato para todos."
+                "x": "“Los oyentes de música suecos valoran claramente la creatividad humana”, afirmó Ludvig Werner, CEO de IFPI Sweden."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Recorder 음악 생성\nGemini로 넘어간다",
-          "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
-          "mini_headline": "Recorder 음악, Gemini로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
-              },
-              {
-                "t": "p",
-                "x": "Google Recorder는 Pixel 10 출시와 함께 노래 만들기 도구를 추가했다. 이후 Pixel 9와 이제 11까지 이용 범위가 넓어졌지만, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
-              },
-              {
-                "t": "p",
-                "x": "4.2.20261122.1036639304 버전을 설치한 뒤 Recorder를 열면 이제 음악 생성은 Gemini에서 하라는 안내 메시지가 뜨고, Recorder 안의 음악 만들기 옵션은 사라졌다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 돕고, 사용자는 Gemini에 몇 소절을 흥얼거려 들려줄 수도 있다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내하고 있어, 모든 사용자에게서 곧바로 사라지지는 않을 수 있다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "Recorderの音楽生成、\nGeminiへ移管",
-          "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
-          "mini_headline": "Recorderの音楽、Geminiへ",
+          "headline": "スウェーデン人の五人に四人\nAI音楽の明示を要望",
+          "body": "IFPI Sweden調査、AI音楽表示要望は80%(2023年65%)、AI作曲18%だ。",
+          "mini_headline": "スウェーデン人、AI音楽の表示望む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google RecorderはPixel 10の発売とともに曲作りツールを追加した。その後Pixel 9、そして今では11にも提供範囲が広がったが、GeminiもLyria 3.5の後押しを受けて独自の強力な音楽生成ツールを備えるようになった。"
+                "x": "IFPI SwedenのMusic Engagement Sweden 2026調査によると、回答者の80%がAIで作られた音楽を明確に表示すべきだと答え、2023年の65%から増えた。77%は音楽づくりに人間の創造性が不可欠だと考えている。"
               },
               {
                 "t": "p",
-                "x": "バージョン4.2.20261122.1036639304をインストールしてRecorderを開くと、音楽生成をGeminiに移す時が来たと知らせるメッセージが表示され、Recorder内の音楽作成オプションはなくなっている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "x": "75%はアーティストの音楽や声を無許可でAIの学習に使うべきではないと考えており、2025年の72%、2023年の61%から増えた。74%はAIに許される行為に制限を求めており、2023年は57%だった。"
               },
               {
                 "t": "p",
-                "x": "GoogleはGeminiでプロンプトから曲作りを始められるよう手助けし、Geminiに数小節を口ずさんで聞かせることもできる。Recorderの過去の曲は失われない。専用のAI音楽フォルダで既存の作品を聴き直せる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "62%はストリーミングサービスの設定でAI-generated音楽を完全に除外できるようにしたいと答え、60%は主にAIで生成された音楽をチャートに入れるべきではないと考えている。過去一か月にAIツールで音楽を作った人は18%で、2025年は19%だった。"
               },
               {
                 "t": "p",
-                "x": "GoogleのRecorderサポートページでは今もPixel 9以降でこの機能が有効とされており、すべてのユーザーからすぐに消えるわけではないかもしれない。"
+                "x": "「スウェーデンの音楽リスナーは明らかに人間の創造性を重視している」と、IFPI SwedenのCEOであるLudvig Wernerは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Recorder音乐生成\n交给Gemini",
-          "body": "Google将停用Pixel Recorder的写歌工具，转而引导用户使用Gemini。",
-          "mini_headline": "Recorder音乐转至Gemini",
+          "headline": "五分之四瑞典人希望\nAI音乐明确标注",
+          "body": "IFPI Sweden调查中80%希望标注AI音乐（2023年65%），18%上月AI作曲。",
+          "mini_headline": "瑞典人希望标注AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google Recorder 随 Pixel 10 发布加入了歌曲创作工具。此后该功能已扩展到 Pixel 9，如今又扩展到 11，而 Gemini 也凭借 Lyria 3.5 拥有了自己强大的音乐生成工具。"
+                "x": "IFPI Sweden的Music Engagement Sweden 2026调查显示，80%的受访者希望AI创作的音乐被明确标注，高于2023年的65%；77%的人认为人类创造力对音乐创作不可或缺。"
               },
               {
                 "t": "p",
-                "x": "安装 4.2.20261122.1036639304 版本后打开 Recorder，用户会看到一条提示，告知是时候把音乐生成转到 Gemini 上了，Recorder 内的音乐创作选项也已消失。"
+                "x": "75%的人认为未经授权不应使用艺人的音乐或声音训练AI，2025年和2023年这一比例分别为72%和61%。74%的人希望限制AI可做的事，2023年为57%。"
               },
+              {
+                "t": "p",
+                "x": "62%的人希望能通过流媒体服务中的设置完全屏蔽AI-generated音乐，60%的人认为主要由AI生成的音乐不应进入排行榜。过去一个月中，18%的人用AI工具创作过音乐，2025年为19%。"
+              },
+              {
+                "t": "p",
+                "x": "IFPI Sweden CEO Ludvig Werner表示：“瑞典音乐听众显然重视人类的创造力。”"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
+          "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
+          "mini_headline": "스웨덴인, AI 음악 표시 원해",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google 会帮助用户通过提示词在 Gemini 中开始创作歌曲，用户也可以向 Gemini 哼几小节。Recorder 不会丢失旧歌曲：专门的 AI 音乐文件夹可让用户重听已有作品。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에 따르면 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년의 65%보다 늘었다. 77%는 음악을 만드는 데 인간의 창의성이 필수라고 본다."
               },
               {
                 "t": "p",
-                "x": "Google 的 Recorder 支持页面仍将该功能列为在 Pixel 9 及更新机型上可用，因此它未必会立即对所有人下线。"
+                "x": "75%는 아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써서는 안 된다고 답했다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일에 제한을 원하는 비율은 74%로, 2023년의 57%보다 높다."
+              },
+              {
+                "t": "p",
+                "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 완전히 걸러낼 수 있기를 원했고, 60%는 주로 AI로 생성된 음악이 차트에 올라서는 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고, 2025년에는 19%였다."
+              },
+              {
+                "t": "p",
+                "x": "“스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 IFPI Sweden의 CEO Ludvig Werner는 말했다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Google Recorder cede a Gemini\nla generación de música",
-          "body": "Google retira la herramienta para crear canciones de la app Pixel Recorder y remite a los usuarios a Gemini.",
-          "mini_headline": "La música de Recorder pasa a Gemini",
+          "headline": "Cuatro de cada cinco suecos\npiden etiquetar la música con AI",
+          "body": "Según IFPI Sweden, el 80% pide etiquetar la música con AI (65% en 2023) y el 18% creó música con AI el mes pasado.",
+          "mini_headline": "Los suecos piden etiquetar la música con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
-                "cap": "Mishaal Rahman / Android Authority"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
               },
               {
                 "t": "p",
-                "x": "Google Recorder incorporó una herramienta para crear canciones con el lanzamiento del Pixel 10. Aunque desde entonces el acceso se amplió al Pixel 9 y ahora al 11, Gemini también ha sumado sus propias y potentes herramientas de generación musical, impulsadas por Lyria 3.5."
+                "x": "El estudio Music Engagement Sweden 2026 de IFPI Sweden concluye que el 80% de los encuestados quiere que la música creada con AI se etiquete con claridad, frente al 65% en 2023, mientras que el 77% considera que la creatividad humana es esencial para hacer música."
               },
               {
                 "t": "p",
-                "x": "Al abrir Recorder tras instalar la versión 4.2.20261122.1036639304, los usuarios ven un mensaje que les informa de que es hora de llevar su generación musical a Gemini, y la opción de crear música dentro de Recorder ha desaparecido."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+                "x": "El 75% cree que la música o la voz de un artista no debe usarse para entrenar AI sin autorización, frente al 72% en 2025 y el 61% en 2023. El 74% quiere límites a lo que se permite hacer a la AI, frente al 57% en 2023."
               },
               {
                 "t": "p",
-                "x": "Google ayuda a empezar a crear canciones en Gemini con un prompt, o se le pueden tararear a Gemini unos compases. Recorder no perderá las canciones anteriores: una carpeta dedicada de música con AI permite volver a escuchar las creaciones existentes."
-              },
-              {
-                "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+                "x": "El 62% quiere poder excluir por completo la música generada por AI (AI-generated) mediante un ajuste en los servicios de streaming, y el 60% cree que la música generada principalmente por AI no debería entrar en las listas. En el último mes, el 18% ha usado herramientas de AI para crear música, frente al 19% en 2025."
               },
               {
                 "t": "p",
-                "x": "La página de soporte de Recorder de Google aún indica que la función está activa en el Pixel 9 y modelos posteriores, así que quizá no desaparezca de inmediato para todos."
+                "x": "“Los oyentes de música suecos valoran claramente la creatividad humana”, afirmó Ludvig Werner, CEO de IFPI Sweden."
               }
             ]
           }
@@ -1481,281 +1331,321 @@
       }
     },
     {
-      "id": "timbretrace-singer-misuse",
-      "source_lang": "en",
+      "id": "music-komca-ai-training-pay",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "TimbreTrace로\nAI가 흉내 낸 가수 추적",
-      "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
-      "mini_headline": "AI 가수 모방 추적",
+      "headline": "음저협 회장, AI 생성곡\n학습 보상제 제안",
+      "body": "음저협 회장이 100% AI 생성곡 학습에 쓰인 원작자에게 보상하자고 제안했다.",
+      "mini_headline": "음저협, AI 학습 보상 제안",
       "tool": "Music",
-      "source": "arXiv (cs.SD)",
-      "url": "https://arxiv.org/abs/2612.10455",
+      "source": "스포츠경향",
+      "url": "https://sports.khan.co.kr/article/202612092153003",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-          },
-          {
-            "t": "p",
-            "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있기에 DeepFake 탐지 너머의 질문이 생긴다. AI는 누구의 목소리로 노래하는가? 연구진은 이 문제를 실제-합성 가수 검증으로 다루면서 정체성 격차가 상당하다는 사실을 확인했다. 실제 노래에서는 잘 맞던 사전학습 화자 검증 모델이 합성 보컬 앞에서는 크게 실패할 수 있다. 이 격차를 살피려고 만든 TIMBRETRACE는 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시킨다."
-          },
-          {
             "t": "img",
-            "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-            "cap": "그림 1: TimbreTrace 개요."
+            "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+            "cap": "한국음악저작권협회"
           },
           {
             "t": "p",
-            "x": "분석해 보니 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델에는 원래 가수의 특성이 남아 있을 수 있다. 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 끌어올린다. 연구진은 이 개선이 Zero-day AI Songs로 어떻게 이어지는지도 평가했다. 결과를 보면 실제-합성 가수 정체성 격차는 가수 검증이 풀어야 할 과제이고, 실제-합성 지도 학습으로 이를 크게 줄일 수 있다."
+            "x": "사단법인 한국음악저작권협회(이하 음저협) 이시하 회장이 100% AI 생성곡에 대한 인간 창작자 보상금 제도의 필요성을 역설했다. 이 회장은 지난 3일 서울 소재 한 대학에서 ‘AI 기술의 발전에 따른 음악 창작 환경의 변화와 저작권의 미래’를 주제로 특별강연을 진행했다."
+          },
+          {
+            "t": "p",
+            "x": "인간의 창작적 기여가 없는 100% AI 생성물은 저작권 보호 대상이 아니며, 음저협과 해외 주요 음악저작권단체들도 이를 등록 대상에서 제외하고 있다. 그러나 이 회장은 “AI 생성곡을 등록 대상에서 제외하는 것만으로 창작자 보호가 완성되는 것은 아니다”라며 “AI가 학습한 음악의 창작자에게 정당한 대가가 돌아갈 수 있는 방안을 논의해야 할 때”라고 강조했다."
+          },
+          {
+            "t": "p",
+            "x": "이 회장은 AI 음악의 학습과 유통 전반에 걸친 새로운 창작자 보상 체계를 제안했다. AI 기업은 음악저작물을 학습할 때 정당하게 이용허락을 받고 저작권료를 지급해야 하며, 음악 플랫폼은 AI 생성물 유통으로 얻은 수익의 일부를 기존 창작자에게 돌려줘야 한다는 것이다. 이를 위한 ‘플랫폼 유통 수익 보상금’과 같은 새로운 권리의 도입을 검토할 필요가 있다고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "이 회장은 기술적 탐지와 전문가 검토, 창작 과정에 대한 소명 등 여러 단계의 검증을 통해 허위 등록을 방지하는 방안도 설명했다. 음저협은 회원 공청회와 국회 토론회 등 의견수렴 결과를 바탕으로 관련 기준안을 보완해 나갈 계획이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "TimbreTrace traces which\nsinger an AI vocal imitates",
-          "body": "Researchers show speaker-verification models fail on synthetic vocals and adapt them to trace the real singer imitated.",
-          "mini_headline": "Tracing AI singer imitation",
+        "ko": {
+          "headline": "음저협 회장, AI 생성곡\n학습 보상제 제안",
+          "body": "음저협 회장이 100% AI 생성곡 학습에 쓰인 원작자에게 보상하자고 제안했다.",
+          "mini_headline": "음저협, AI 학습 보상 제안",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-              },
-              {
-                "t": "p",
-                "x": "AI-generated music can imitate the vocal identity of real singers, raising a question beyond DeepFake detection: who is AI singing as? We study this problem as real-synthetic singer verification and identify a substantial identity gap: pretrained speaker-verification models that perform well on real singing can fail severely on synthetic vocals. To study this gap, we develop TIMBRETRACE, which adapts pretrained speaker-verification models using mixed real-synthetic supervision."
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "Figure 1: Overview of TimbreTrace."
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "한국음악저작권협회"
               },
               {
                 "t": "p",
-                "x": "Our analysis shows that pretrained models can retain source-singer characteristics even when converted vocals are perceived as the intended target singer, while post-training shifts representations toward the target singer and improves real-synthetic verification. We evaluate how these gains transfer to Zero-day AI Songs. These results highlight the real-synthetic singer identity gap as a challenge for singer verification and show that real-synthetic supervision can markedly reduce it."
+                "x": "사단법인 한국음악저작권협회(이하 음저협) 이시하 회장이 100% AI 생성곡에 대한 인간 창작자 보상금 제도의 필요성을 역설했다. 이 회장은 지난 3일 서울 소재 한 대학에서 ‘AI 기술의 발전에 따른 음악 창작 환경의 변화와 저작권의 미래’를 주제로 특별강연을 진행했다."
+              },
+              {
+                "t": "p",
+                "x": "인간의 창작적 기여가 없는 100% AI 생성물은 저작권 보호 대상이 아니며, 음저협과 해외 주요 음악저작권단체들도 이를 등록 대상에서 제외하고 있다. 그러나 이 회장은 “AI 생성곡을 등록 대상에서 제외하는 것만으로 창작자 보호가 완성되는 것은 아니다”라며 “AI가 학습한 음악의 창작자에게 정당한 대가가 돌아갈 수 있는 방안을 논의해야 할 때”라고 강조했다."
+              },
+              {
+                "t": "p",
+                "x": "이 회장은 AI 음악의 학습과 유통 전반에 걸친 새로운 창작자 보상 체계를 제안했다. AI 기업은 음악저작물을 학습할 때 정당하게 이용허락을 받고 저작권료를 지급해야 하며, 음악 플랫폼은 AI 생성물 유통으로 얻은 수익의 일부를 기존 창작자에게 돌려줘야 한다는 것이다. 이를 위한 ‘플랫폼 유통 수익 보상금’과 같은 새로운 권리의 도입을 검토할 필요가 있다고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "이 회장은 기술적 탐지와 전문가 검토, 창작 과정에 대한 소명 등 여러 단계의 검증을 통해 허위 등록을 방지하는 방안도 설명했다. 음저협은 회원 공청회와 국회 토론회 등 의견수렴 결과를 바탕으로 관련 기준안을 보완해 나갈 계획이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "TimbreTrace로\nAI가 흉내 낸 가수 추적",
-          "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
-          "mini_headline": "AI 가수 모방 추적",
+        "en": {
+          "headline": "KOMCA chief proposes training\npay for AI-generated songs",
+          "body": "KOMCA's chief proposed compensating the original creators whose works are used to train 100% AI-generated songs.",
+          "mini_headline": "KOMCA proposes AI training pay",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-              },
-              {
-                "t": "p",
-                "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있기에 DeepFake 탐지 너머의 질문이 생긴다. AI는 누구의 목소리로 노래하는가? 연구진은 이 문제를 실제-합성 가수 검증으로 다루면서 정체성 격차가 상당하다는 사실을 확인했다. 실제 노래에서는 잘 맞던 사전학습 화자 검증 모델이 합성 보컬 앞에서는 크게 실패할 수 있다. 이 격차를 살피려고 만든 TIMBRETRACE는 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시킨다."
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "그림 1: TimbreTrace 개요."
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "Korea Music Copyright Association"
               },
               {
                 "t": "p",
-                "x": "분석해 보니 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델에는 원래 가수의 특성이 남아 있을 수 있다. 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 끌어올린다. 연구진은 이 개선이 Zero-day AI Songs로 어떻게 이어지는지도 평가했다. 결과를 보면 실제-합성 가수 정체성 격차는 가수 검증이 풀어야 할 과제이고, 실제-합성 지도 학습으로 이를 크게 줄일 수 있다."
+                "x": "Lee Si-ha, president of the Korea Music Copyright Association (KOMCA), an incorporated association, stressed the need for a compensation system for human creators in relation to 100% AI-generated songs. Lee gave a special lecture on the 3rd at a university in Seoul on the theme ‘Changes in the music creation environment brought by advances in AI technology and the future of copyright.’"
+              },
+              {
+                "t": "p",
+                "x": "100% AI-generated works with no human creative contribution are not protected by copyright, and KOMCA and major overseas music copyright organizations also exclude them from registration. But Lee stressed, “Excluding AI-generated songs from registration alone does not complete the protection of creators,” adding, “It is time to discuss ways for fair compensation to go to the creators of the music that AI has learned from.”"
+              },
+              {
+                "t": "p",
+                "x": "Lee proposed a new creator compensation system covering the training and distribution of AI music as a whole. AI companies should obtain proper licenses and pay royalties when training on musical works, and music platforms should return part of the revenue earned from distributing AI-generated content to existing creators. He added that it is necessary to consider introducing new rights such as a ‘platform distribution revenue compensation.’"
+              },
+              {
+                "t": "p",
+                "x": "Lee also explained ways to prevent false registrations through multiple stages of verification, including technical detection, expert review and explanations of the creative process. KOMCA plans to refine its draft standards based on the opinions gathered through member hearings and National Assembly forums."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TimbreTrace、\nAIが真似る歌手を追跡",
-          "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
-          "mini_headline": "AI歌手の模倣元を追跡",
+          "headline": "韓国音著協会長、\nAI生成曲の学習補償提案",
+          "body": "韓国音著協会長が、100% AI生成曲の学習に使われた原作者への補償を提案した。",
+          "mini_headline": "音著協、AI学習補償を提案",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AIは誰として歌うのか? AI音楽における歌手の声色の悪用検出)— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成(AI-generated)の音楽は実在の歌手の声のアイデンティティを模倣でき、DeepFake検出を超える問いを投げかける。AIは誰として歌っているのか。本研究はこの問題を実在・合成間の歌手照合として扱い、大きなアイデンティティの隔たりを明らかにした。実在の歌唱では高い性能を示す事前学習済み話者照合モデルが、合成ボーカルでは大きく失敗しうる。この隔たりを調べるため、実在と合成を混ぜた教師データで事前学習済み話者照合モデルを適応させるTIMBRETRACEを開発した。"
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "図 1: TimbreTraceの概要。"
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "韓国音楽著作権協会"
               },
               {
                 "t": "p",
-                "x": "分析によると、変換されたボーカルが意図した目標歌手として知覚される場合でも、事前学習済みモデルは元の歌手の特徴を保持しうる一方、事後学習は表現を目標歌手の側へ移し、実在・合成間の照合を改善する。こうした改善がZero-day AI Songsにどう波及するかも評価した。これらの結果は、実在・合成間の歌手アイデンティティの隔たりが歌手照合の課題であることを示すとともに、実在・合成の混合教師データによってそれを大幅に縮小できることを示している。"
+                "x": "社団法人韓国音楽著作権協会(以下、音著協)のイ・シハ会長は、100% AI生成曲に対する人間の創作者への補償金制度の必要性を力説した。イ会長は去る3日、ソウルのある大学で「AI技術の発展に伴う音楽創作環境の変化と著作権の未来」をテーマに特別講演を行った。"
+              },
+              {
+                "t": "p",
+                "x": "人間の創作的寄与のない100% AI生成物は著作権保護の対象ではなく、音著協や海外の主要な音楽著作権団体もこれを登録対象から除外している。しかしイ会長は「AI生成曲を登録対象から除外するだけで創作者の保護が完成するわけではない」とし、「AIが学習した音楽の創作者に正当な対価が戻る方策を議論すべき時だ」と強調した。"
+              },
+              {
+                "t": "p",
+                "x": "イ会長は、AI音楽の学習と流通全般にわたる新たな創作者補償体系を提案した。AI企業は音楽著作物を学習する際に正当に利用許諾を得て著作権使用料を支払うべきであり、音楽プラットフォームはAI生成物の流通で得た収益の一部を既存の創作者に還元すべきだという。そのための「プラットフォーム流通収益補償金」のような新たな権利の導入を検討する必要があると付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "イ会長は、技術的な検出や専門家によるレビュー、創作過程の説明など複数段階の検証によって虚偽登録を防ぐ方策も説明した。音著協は、会員公聴会や国会討論会などでの意見集約の結果をもとに、関連基準案を補完していく計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TimbreTrace\n追踪AI模仿的歌手",
-          "body": "研究者发现说话人验证模型在合成人声上失效，并加以改造以追踪被模仿的真实歌手。",
-          "mini_headline": "追踪AI歌手模仿对象",
+          "headline": "韩国音著协会长提议\nAI生成曲训练补偿",
+          "body": "韩国音著协会长提议，向被用于训练100% AI生成歌曲的原作者给予补偿。",
+          "mini_headline": "音著协提议AI训练补偿",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music（AI 在以谁的身份歌唱？AI 音乐中的歌手音色滥用检测）— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
-              },
-              {
-                "t": "p",
-                "x": "AI 生成（AI-generated）的音乐能够模仿真实歌手的声音身份，由此引出一个超越 DeepFake 检测的问题：AI 在以谁的身份歌唱？我们将这一问题视为真实—合成歌手验证，并发现了显著的身份差距：在真实歌唱上表现良好的预训练说话人验证模型，在合成人声上可能严重失效。为研究这一差距，我们开发了 TIMBRETRACE，利用真实与合成混合监督来适配预训练说话人验证模型。"
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "图 1：TimbreTrace 概览。"
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "韩国音乐著作权协会"
               },
               {
                 "t": "p",
-                "x": "分析表明，即使转换后的人声被感知为预期的目标歌手，预训练模型仍可能保留源歌手的特征，而后训练会使表征向目标歌手偏移，并提升真实—合成验证效果。我们评估了这些提升在 Zero-day AI Songs 上的迁移情况。这些结果凸显出真实—合成歌手身份差距是歌手验证面临的挑战，并表明真实—合成监督可以显著缩小这一差距。"
+                "x": "社团法人韩国音乐著作权协会（以下简称音著协）会长Lee Si-ha强调，有必要针对100% AI生成歌曲建立人类创作者补偿金制度。Lee会长于3日在首尔一所大学以“AI技术发展带来的音乐创作环境变化与著作权的未来”为题发表特别演讲。"
+              },
+              {
+                "t": "p",
+                "x": "没有人类创作贡献的100% AI生成物不受著作权保护，音著协和海外主要音乐著作权团体也将其排除在登记对象之外。但Lee会长强调：“仅仅将AI生成歌曲排除在登记对象之外，并不能实现对创作者的完整保护”，“现在是时候讨论如何让AI所学习音乐的创作者获得正当报酬了”。"
+              },
+              {
+                "t": "p",
+                "x": "Lee会长提出了覆盖AI音乐训练与流通全过程的新型创作者补偿体系：AI企业在用音乐作品进行训练时应依法取得使用许可并支付著作权使用费，音乐平台则应将通过流通AI生成物获得的部分收益返还给原有创作者。他补充说，有必要考虑引入“平台流通收益补偿金”等新权利。"
+              },
+              {
+                "t": "p",
+                "x": "Lee会长还介绍了通过技术检测、专家审核及创作过程说明等多阶段核查来防止虚假登记的方案。音著协计划根据会员听证会和国会研讨会等征求意见的结果，进一步完善相关标准草案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "TimbreTrace rastrea a qué\ncantante imita una voz de AI",
-          "body": "Un estudio muestra que la verificación de hablante falla con voz sintética y la adapta para hallar al cantante real.",
-          "mini_headline": "Rastrear la imitación de cantantes con AI",
+          "headline": "El jefe de KOMCA propone pagar\npor entrenar canciones con IA",
+          "body": "El presidente de KOMCA propuso compensar a los autores cuyas obras entrenan canciones 100% generadas por IA.",
+          "mini_headline": "KOMCA propone pagar por el entrenamiento de IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music (¿Como quién canta la AI? Detección del uso indebido del timbre de cantantes en la música con AI) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-              },
-              {
-                "t": "p",
-                "x": "La música generada por AI (AI-generated) puede imitar la identidad vocal de cantantes reales, lo que plantea una pregunta que va más allá de la detección de DeepFake: ¿como quién canta la AI? Estudiamos este problema como verificación de cantantes real-sintética e identificamos una brecha de identidad sustancial: los modelos preentrenados de verificación de hablante que funcionan bien con canto real pueden fallar gravemente con voces sintéticas. Para estudiar esta brecha, desarrollamos TIMBRETRACE, que adapta modelos preentrenados de verificación de hablante mediante supervisión mixta real-sintética."
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "Figura 1: Panorama general de TimbreTrace."
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "Asociación de Derechos de Autor Musicales de Corea"
               },
               {
                 "t": "p",
-                "x": "Nuestro análisis muestra que los modelos preentrenados pueden conservar las características del cantante de origen incluso cuando las voces convertidas se perciben como el cantante objetivo previsto, mientras que el posentrenamiento desplaza las representaciones hacia el cantante objetivo y mejora la verificación real-sintética. Evaluamos cómo se trasladan estas mejoras a Zero-day AI Songs. Estos resultados ponen de relieve la brecha de identidad real-sintética entre cantantes como un reto para la verificación de cantantes y muestran que la supervisión real-sintética puede reducirla notablemente."
+                "x": "Lee Si-ha, presidente de la Asociación de Derechos de Autor Musicales de Corea (KOMCA), entidad constituida como asociación, defendió la necesidad de un sistema de compensación para los creadores humanos frente a las canciones 100% generadas por IA. Lee dio el día 3 una conferencia especial en una universidad de Seúl sobre el tema ‘Los cambios en el entorno de creación musical por el avance de la tecnología de IA y el futuro de los derechos de autor’."
+              },
+              {
+                "t": "p",
+                "x": "Las obras 100% generadas por IA sin aportación creativa humana no están protegidas por derechos de autor, y KOMCA y las principales entidades de derechos de autor musicales del extranjero también las excluyen del registro. Sin embargo, Lee subrayó: “Excluir del registro las canciones generadas por IA no basta para completar la protección de los creadores”, y añadió: “Es momento de debatir cómo garantizar una retribución justa a los creadores de la música con la que aprende la IA”."
+              },
+              {
+                "t": "p",
+                "x": "Lee propuso un nuevo sistema de compensación para los creadores que abarque el entrenamiento y la distribución de la música de IA. Las empresas de IA deberían obtener las licencias correspondientes y pagar derechos de autor al entrenar con obras musicales, y las plataformas musicales deberían devolver a los creadores existentes parte de los ingresos obtenidos por distribuir contenido generado por IA. Añadió que es necesario estudiar la introducción de nuevos derechos, como una ‘compensación por ingresos de distribución en plataformas’."
+              },
+              {
+                "t": "p",
+                "x": "Lee también explicó cómo evitar registros falsos mediante una verificación en varias fases, que incluye detección técnica, revisión de expertos y la justificación del proceso creativo. KOMCA prevé completar el borrador de criterios a partir de las opiniones recogidas en audiencias con socios y foros en la Asamblea Nacional."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "TimbreTrace,\nAI가 흉내 낸 가수 추적",
-          "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
-          "mini_headline": "AI 가수 모방 추적",
+        "en": {
+          "headline": "KOMCA chief proposes training\npay for AI-generated songs",
+          "body": "KOMCA's chief proposed compensating the original creators whose works are used to train 100% AI-generated songs.",
+          "mini_headline": "KOMCA proposes AI training pay",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-              },
-              {
-                "t": "p",
-                "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있어, DeepFake 탐지를 넘어서는 질문을 던진다. AI는 누구로서 노래하는가? 우리는 이 문제를 실제-합성 가수 검증으로 다루며 상당한 정체성 격차를 확인했다. 실제 노래에서는 잘 작동하는 사전학습 화자 검증 모델이 합성 보컬에서는 심각하게 실패할 수 있다. 이 격차를 살피려고 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시키는 TIMBRETRACE를 개발했다."
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "그림 1: TimbreTrace 개요."
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "Korea Music Copyright Association"
               },
               {
                 "t": "p",
-                "x": "분석 결과, 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델은 원래 가수의 특성을 유지할 수 있는 반면, 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 개선한다. 우리는 이런 개선이 Zero-day AI Songs로 어떻게 이어지는지 평가했다. 이 결과는 실제-합성 가수 정체성 격차가 가수 검증의 과제임을 드러내며, 실제-합성 지도 학습이 이를 크게 줄일 수 있음을 보여 준다."
+                "x": "Lee Si-ha, president of the Korea Music Copyright Association (KOMCA), an incorporated association, stressed the need for a compensation system for human creators in relation to 100% AI-generated songs. Lee gave a special lecture on the 3rd at a university in Seoul on the theme ‘Changes in the music creation environment brought by advances in AI technology and the future of copyright.’"
+              },
+              {
+                "t": "p",
+                "x": "100% AI-generated works with no human creative contribution are not protected by copyright, and KOMCA and major overseas music copyright organizations also exclude them from registration. But Lee stressed, “Excluding AI-generated songs from registration alone does not complete the protection of creators,” adding, “It is time to discuss ways for fair compensation to go to the creators of the music that AI has learned from.”"
+              },
+              {
+                "t": "p",
+                "x": "Lee proposed a new creator compensation system covering the training and distribution of AI music as a whole. AI companies should obtain proper licenses and pay royalties when training on musical works, and music platforms should return part of the revenue earned from distributing AI-generated content to existing creators. He added that it is necessary to consider introducing new rights such as a ‘platform distribution revenue compensation.’"
+              },
+              {
+                "t": "p",
+                "x": "Lee also explained ways to prevent false registrations through multiple stages of verification, including technical detection, expert review and explanations of the creative process. KOMCA plans to refine its draft standards based on the opinions gathered through member hearings and National Assembly forums."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TimbreTrace、\nAIが真似る歌手を追跡",
-          "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
-          "mini_headline": "AI歌手の模倣元を追跡",
+          "headline": "韓国音著協会長、\nAI生成曲の学習補償提案",
+          "body": "韓国音著協会長が、100% AI生成曲の学習に使われた原作者への補償を提案した。",
+          "mini_headline": "音著協、AI学習補償を提案",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AIは誰として歌うのか? AI音楽における歌手の声色の悪用検出)— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成(AI-generated)の音楽は実在の歌手の声のアイデンティティを模倣でき、DeepFake検出を超える問いを投げかける。AIは誰として歌っているのか。本研究はこの問題を実在・合成間の歌手照合として扱い、大きなアイデンティティの隔たりを明らかにした。実在の歌唱では高い性能を示す事前学習済み話者照合モデルが、合成ボーカルでは大きく失敗しうる。この隔たりを調べるため、実在と合成を混ぜた教師データで事前学習済み話者照合モデルを適応させるTIMBRETRACEを開発した。"
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "図 1: TimbreTraceの概要。"
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "韓国音楽著作権協会"
               },
               {
                 "t": "p",
-                "x": "分析によると、変換されたボーカルが意図した目標歌手として知覚される場合でも、事前学習済みモデルは元の歌手の特徴を保持しうる一方、事後学習は表現を目標歌手の側へ移し、実在・合成間の照合を改善する。こうした改善がZero-day AI Songsにどう波及するかも評価した。これらの結果は、実在・合成間の歌手アイデンティティの隔たりが歌手照合の課題であることを示すとともに、実在・合成の混合教師データによってそれを大幅に縮小できることを示している。"
+                "x": "社団法人韓国音楽著作権協会(以下、音著協)のイ・シハ会長は、100% AI生成曲に対する人間の創作者への補償金制度の必要性を力説した。イ会長は去る3日、ソウルのある大学で「AI技術の発展に伴う音楽創作環境の変化と著作権の未来」をテーマに特別講演を行った。"
+              },
+              {
+                "t": "p",
+                "x": "人間の創作的寄与のない100% AI生成物は著作権保護の対象ではなく、音著協や海外の主要な音楽著作権団体もこれを登録対象から除外している。しかしイ会長は「AI生成曲を登録対象から除外するだけで創作者の保護が完成するわけではない」とし、「AIが学習した音楽の創作者に正当な対価が戻る方策を議論すべき時だ」と強調した。"
+              },
+              {
+                "t": "p",
+                "x": "イ会長は、AI音楽の学習と流通全般にわたる新たな創作者補償体系を提案した。AI企業は音楽著作物を学習する際に正当に利用許諾を得て著作権使用料を支払うべきであり、音楽プラットフォームはAI生成物の流通で得た収益の一部を既存の創作者に還元すべきだという。そのための「プラットフォーム流通収益補償金」のような新たな権利の導入を検討する必要があると付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "イ会長は、技術的な検出や専門家によるレビュー、創作過程の説明など複数段階の検証によって虚偽登録を防ぐ方策も説明した。音著協は、会員公聴会や国会討論会などでの意見集約の結果をもとに、関連基準案を補完していく計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TimbreTrace\n追踪AI模仿的歌手",
-          "body": "研究者发现说话人验证模型在合成人声上失效，并加以改造以追踪被模仿的真实歌手。",
-          "mini_headline": "追踪AI歌手模仿对象",
+          "headline": "韩国音著协会长提议\nAI生成曲训练补偿",
+          "body": "韩国音著协会长提议，向被用于训练100% AI生成歌曲的原作者给予补偿。",
+          "mini_headline": "音著协提议AI训练补偿",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music（AI 在以谁的身份歌唱？AI 音乐中的歌手音色滥用检测）— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
-              },
-              {
-                "t": "p",
-                "x": "AI 生成（AI-generated）的音乐能够模仿真实歌手的声音身份，由此引出一个超越 DeepFake 检测的问题：AI 在以谁的身份歌唱？我们将这一问题视为真实—合成歌手验证，并发现了显著的身份差距：在真实歌唱上表现良好的预训练说话人验证模型，在合成人声上可能严重失效。为研究这一差距，我们开发了 TIMBRETRACE，利用真实与合成混合监督来适配预训练说话人验证模型。"
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "图 1：TimbreTrace 概览。"
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "韩国音乐著作权协会"
               },
               {
                 "t": "p",
-                "x": "分析表明，即使转换后的人声被感知为预期的目标歌手，预训练模型仍可能保留源歌手的特征，而后训练会使表征向目标歌手偏移，并提升真实—合成验证效果。我们评估了这些提升在 Zero-day AI Songs 上的迁移情况。这些结果凸显出真实—合成歌手身份差距是歌手验证面临的挑战，并表明真实—合成监督可以显著缩小这一差距。"
+                "x": "社团法人韩国音乐著作权协会（以下简称音著协）会长Lee Si-ha强调，有必要针对100% AI生成歌曲建立人类创作者补偿金制度。Lee会长于3日在首尔一所大学以“AI技术发展带来的音乐创作环境变化与著作权的未来”为题发表特别演讲。"
+              },
+              {
+                "t": "p",
+                "x": "没有人类创作贡献的100% AI生成物不受著作权保护，音著协和海外主要音乐著作权团体也将其排除在登记对象之外。但Lee会长强调：“仅仅将AI生成歌曲排除在登记对象之外，并不能实现对创作者的完整保护”，“现在是时候讨论如何让AI所学习音乐的创作者获得正当报酬了”。"
+              },
+              {
+                "t": "p",
+                "x": "Lee会长提出了覆盖AI音乐训练与流通全过程的新型创作者补偿体系：AI企业在用音乐作品进行训练时应依法取得使用许可并支付著作权使用费，音乐平台则应将通过流通AI生成物获得的部分收益返还给原有创作者。他补充说，有必要考虑引入“平台流通收益补偿金”等新权利。"
+              },
+              {
+                "t": "p",
+                "x": "Lee会长还介绍了通过技术检测、专家审核及创作过程说明等多阶段核查来防止虚假登记的方案。音著协计划根据会员听证会和国会研讨会等征求意见的结果，进一步完善相关标准草案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "TimbreTrace rastrea a qué\ncantante imita una voz de AI",
-          "body": "Un estudio muestra que la verificación de hablante falla con voz sintética y la adapta para hallar al cantante real.",
-          "mini_headline": "Rastrear la imitación de cantantes con AI",
+          "headline": "El jefe de KOMCA propone pagar\npor entrenar canciones con IA",
+          "body": "El presidente de KOMCA propuso compensar a los autores cuyas obras entrenan canciones 100% generadas por IA.",
+          "mini_headline": "KOMCA propone pagar por el entrenamiento de IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music (¿Como quién canta la AI? Detección del uso indebido del timbre de cantantes en la música con AI) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
-              },
-              {
-                "t": "p",
-                "x": "La música generada por AI (AI-generated) puede imitar la identidad vocal de cantantes reales, lo que plantea una pregunta que va más allá de la detección de DeepFake: ¿como quién canta la AI? Estudiamos este problema como verificación de cantantes real-sintética e identificamos una brecha de identidad sustancial: los modelos preentrenados de verificación de hablante que funcionan bien con canto real pueden fallar gravemente con voces sintéticas. Para estudiar esta brecha, desarrollamos TIMBRETRACE, que adapta modelos preentrenados de verificación de hablante mediante supervisión mixta real-sintética."
-              },
-              {
                 "t": "img",
-                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
-                "cap": "Figura 1: Panorama general de TimbreTrace."
+                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+                "cap": "Asociación de Derechos de Autor Musicales de Corea"
               },
               {
                 "t": "p",
-                "x": "Nuestro análisis muestra que los modelos preentrenados pueden conservar las características del cantante de origen incluso cuando las voces convertidas se perciben como el cantante objetivo previsto, mientras que el posentrenamiento desplaza las representaciones hacia el cantante objetivo y mejora la verificación real-sintética. Evaluamos cómo se trasladan estas mejoras a Zero-day AI Songs. Estos resultados ponen de relieve la brecha de identidad real-sintética entre cantantes como un reto para la verificación de cantantes y muestran que la supervisión real-sintética puede reducirla notablemente."
+                "x": "Lee Si-ha, presidente de la Asociación de Derechos de Autor Musicales de Corea (KOMCA), entidad constituida como asociación, defendió la necesidad de un sistema de compensación para los creadores humanos frente a las canciones 100% generadas por IA. Lee dio el día 3 una conferencia especial en una universidad de Seúl sobre el tema ‘Los cambios en el entorno de creación musical por el avance de la tecnología de IA y el futuro de los derechos de autor’."
+              },
+              {
+                "t": "p",
+                "x": "Las obras 100% generadas por IA sin aportación creativa humana no están protegidas por derechos de autor, y KOMCA y las principales entidades de derechos de autor musicales del extranjero también las excluyen del registro. Sin embargo, Lee subrayó: “Excluir del registro las canciones generadas por IA no basta para completar la protección de los creadores”, y añadió: “Es momento de debatir cómo garantizar una retribución justa a los creadores de la música con la que aprende la IA”."
+              },
+              {
+                "t": "p",
+                "x": "Lee propuso un nuevo sistema de compensación para los creadores que abarque el entrenamiento y la distribución de la música de IA. Las empresas de IA deberían obtener las licencias correspondientes y pagar derechos de autor al entrenar con obras musicales, y las plataformas musicales deberían devolver a los creadores existentes parte de los ingresos obtenidos por distribuir contenido generado por IA. Añadió que es necesario estudiar la introducción de nuevos derechos, como una ‘compensación por ingresos de distribución en plataformas’."
+              },
+              {
+                "t": "p",
+                "x": "Lee también explicó cómo evitar registros falsos mediante una verificación en varias fases, que incluye detección técnica, revisión de expertos y la justificación del proceso creativo. KOMCA prevé completar el borrador de criterios a partir de las opiniones recogidas en audiencias con socios y foros en la Asamblea Nacional."
               }
             ]
           }

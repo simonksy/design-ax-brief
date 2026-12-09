@@ -1,191 +1,245 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "movies",
   "cards": [
     {
-      "id": "ml-motion-inbetweener",
+      "id": "stanislavsky-bekmambetov-platform",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Maya·Blender용\n무료 AI 인비트위너",
-      "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
-      "mini_headline": "Maya용 무료 AI 인비트위너",
+      "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
+      "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
+      "mini_headline": "Bekmambetov, Stanislavsky 공개",
       "tool": "Movies",
-      "source": "CG Channel",
-      "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "video",
-            "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+            "t": "img",
+            "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+            "cap": "Stanislavsky"
           },
           {
             "t": "p",
-            "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채워 주는, 꽤 유망한 도구다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
+            "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
           },
           {
             "t": "p",
-            "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발한다. 그 전에는 Animal Logic과 Ilion Animation Studios에 있었다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 설치만 하면 최종 결과물이 나오는 애드온은 아니다. 아티스트가 연출한 뒤 손으로 다듬을 작업용 애니메이션을 만들어 준다."
+            "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 돌았다. 회사 설명으로는 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 같은 경력 있는 영화인들이 이 플랫폼을 써 왔다."
           },
           {
             "t": "p",
-            "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고 편집 가능한 키프레임으로 베이크된다."
+            "x": "Stanislavsky는 지금 영화업계 종사자에게만 초대제로 열려 있다. 회원마다 동료에게 나눠 줄 초대장이 주어지고, 플랫폼 웹사이트에서 직접 신청해도 된다."
           },
           {
             "t": "p",
-            "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
+            "x": "팀이 시나리오를 올리면 Stanislavsky가 장면·인물·장소로 나누고 제작 분야별 브리프를 만든다. 제작진은 이를 받아 각자 맡은 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로도 내보낸다."
+          },
+          {
+            "t": "p",
+            "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
+          },
+          {
+            "t": "p",
+            "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Free AI inbetweener lands\nin Maya and Blender",
-          "body": "A Naughty Dog TD's free local add-on fills motion between blocked key poses, keeping animators in control.",
-          "mini_headline": "Free AI inbetweener for Maya",
+          "headline": "Bekmambetov opens Stanislavsky\nAI filmmaking platform",
+          "body": "Stanislavsky breaks a screenplay into per-department briefs and exports to Premiere Pro, Resolve and Final Cut.",
+          "mini_headline": "Bekmambetov opens Stanislavsky",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty Dog Principal Character TD Mauro Lopez has released ML Motion Inbetweener, a promising free AI-based add-on for automatically inbetweening animation in Maya and Blender. Animators block the key poses, then have it generate the rest of the motion. Lopez describes it as “a tool that keeps artists in full creative control, built with animators in mind so they can block, direct, and polish shots”."
+                "x": "Stanislavsky, the AI filmmaking platform from director Timur Bekmambetov (Searching), is now available to the public."
               },
               {
                 "t": "p",
-                "x": "At Naughty Dog he develops character deformation systems for the studio’s Maya pipeline, focusing on machine learning; he previously worked at Animal Logic and Ilion Animation Studios. Similar functionality is available in commercial apps like Cascadeur. The add-on isn’t intended to deliver a final result out of the box, but a working animation that artists can direct, then refine manually."
+                "x": "Over the past nine months, Stanislavsky has been in private beta. The company says the platform has been used by several Hollywood studios and established film professionals, including production designer John Myhre (Chicago)."
               },
               {
                 "t": "p",
-                "x": "You can draw a path on the floor for the character to follow, weight individual body parts or pin them to static or moving targets, and apply 17 readymade motion styles (Happy, Angry, Sneaky and so on) or keyframe control values. Output maps automatically to Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton and mGear rigs, baked to editable keyframes."
+                "x": "Stanislavsky is now available to film industry professionals on an invite-only basis. Each member will receive invitations to share with their peers. Professionals can also request access through the platform’s website."
               },
               {
                 "t": "p",
-                "x": "It was trained on Ubisoft’s LaForge (LAFAN1) mocap data and Ian Mason’s 100STYLE data, and runs locally on AMD, Intel and NVIDIA GPUs. Version 1.0 supports Blender 3.6+ and Maya 2022+ on Windows 10+. Code is GPLv3; model weights are CC BY-NC 4.0."
+                "x": "The platform allows teams to upload a screenplay, which Stanislavsky breaks down into scenes, characters, and locations, generating briefs for each area of production. The platform then allows each member of a production to virtually realize their work. Projects can also be exported to standard industry editing software including Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro."
+              },
+              {
+                "t": "p",
+                "x": "“I believe cinema is a collective art form. Most of us got into filmmaking because we love making movies together,” Bekmambetov said in a statement."
+              },
+              {
+                "t": "p",
+                "x": "“I wanted to bring that same spirit of collaboration and community into the new technological era and put the power of AI in the hands of the people who actually make movies, including the below-the-line professionals whose contributions are so often overlooked. Hollywood spends billions of dollars on production every year, and most of that money goes to people, not technology. I believe the AI transformation should champion these people and elevate their role in filmmaking.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Maya·Blender용\n무료 AI 인비트위너",
-          "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
-          "mini_headline": "Maya용 무료 AI 인비트위너",
+          "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
+          "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
+          "mini_headline": "Bekmambetov, Stanislavsky 공개",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채워 주는, 꽤 유망한 도구다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
+                "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
               },
               {
                 "t": "p",
-                "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발한다. 그 전에는 Animal Logic과 Ilion Animation Studios에 있었다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 설치만 하면 최종 결과물이 나오는 애드온은 아니다. 아티스트가 연출한 뒤 손으로 다듬을 작업용 애니메이션을 만들어 준다."
+                "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 돌았다. 회사 설명으로는 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 같은 경력 있는 영화인들이 이 플랫폼을 써 왔다."
               },
               {
                 "t": "p",
-                "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고 편집 가능한 키프레임으로 베이크된다."
+                "x": "Stanislavsky는 지금 영화업계 종사자에게만 초대제로 열려 있다. 회원마다 동료에게 나눠 줄 초대장이 주어지고, 플랫폼 웹사이트에서 직접 신청해도 된다."
               },
               {
                 "t": "p",
-                "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
+                "x": "팀이 시나리오를 올리면 Stanislavsky가 장면·인물·장소로 나누고 제작 분야별 브리프를 만든다. 제작진은 이를 받아 각자 맡은 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로도 내보낸다."
+              },
+              {
+                "t": "p",
+                "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
+              },
+              {
+                "t": "p",
+                "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Maya・Blender用\n無料AIの中割りツール",
-          "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
-          "mini_headline": "Maya向け無料AI中割りツール",
+          "headline": "Bekmambetovが\nAI映画制作基盤を公開",
+          "body": "脚本を部門別の指示書に分解し、Premiere Proなどの編集ソフトへ書き出せる。",
+          "mini_headline": "Bekmambetov、Stanislavskyを公開",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
+                "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
               },
               {
                 "t": "p",
-                "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
+                "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
               },
               {
                 "t": "p",
-                "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
+                "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
               },
               {
                 "t": "p",
-                "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
+                "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+              },
+              {
+                "t": "p",
+                "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
+              },
+              {
+                "t": "p",
+                "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Maya与Blender迎来\n免费AI中间帧工具",
-          "body": "Naughty Dog TD推出免费本地插件，自动补全关键姿势间的动作。",
-          "mini_headline": "Maya免费AI中间帧工具",
+          "headline": "Bekmambetov\n推出AI电影制作平台",
+          "body": "该平台将剧本拆解为各部门简报，并可导出至Premiere Pro等剪辑软件。",
+          "mini_headline": "Bekmambetov推出Stanislavsky",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty Dog的Principal Character TD Mauro Lopez发布了ML Motion Inbetweener，这是一款颇具潜力的免费AI-based插件，可在Maya和Blender中自动生成动画中间帧。动画师先摆好关键姿势，其余动作由插件生成。Lopez称它是“让艺术家完全掌握创作主导权的工具，专为动画师打造，让他们可以摆姿势、指导并打磨镜头”。"
+                "x": "导演Timur Bekmambetov（Searching）打造的AI电影制作平台Stanislavsky现已向公众开放。"
               },
               {
                 "t": "p",
-                "x": "他在Naughty Dog以机器学习为重点，为工作室的Maya流程开发角色变形系统，此前曾任职于Animal Logic和Ilion Animation Studios。Cascadeur等商业软件也提供类似功能。该插件并非要开箱即得最终成品，而是生成一段可用的动画，供艺术家指导并手动精修。"
+                "x": "过去九个月，Stanislavsky一直处于非公开测试阶段。公司表示，多家Hollywood制片厂和资深电影从业者使用过该平台，其中包括美术指导John Myhre（Chicago）。"
               },
               {
                 "t": "p",
-                "x": "用户可以在地面上绘制路径让角色沿线移动，为各身体部位设置权重，或将其固定到静止或移动的目标上，还可套用17种现成动作风格（Happy、Angry、Sneaky等）或为控制值设置关键帧。输出会自动映射到Rigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton和mGear绑定，并烘焙为可编辑的关键帧。"
+                "x": "Stanislavsky目前以邀请制向电影行业专业人士开放。每位成员都会获得可分享给同行的邀请名额。专业人士也可以通过平台官网申请使用。"
               },
               {
                 "t": "p",
-                "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
+                "x": "团队上传剧本后，Stanislavsky会将其拆解为场景、角色和地点，并为各个制作环节生成简报。随后，剧组每位成员都可以在虚拟环境中实现自己的工作。项目还可导出至Adobe Premiere Pro、DaVinci Resolve和Final Cut Pro等行业标准剪辑软件。"
+              },
+              {
+                "t": "p",
+                "x": "“我相信电影是一门集体艺术。我们大多数人投身电影，是因为热爱一起拍电影。”Bekmambetov在声明中说。"
+              },
+              {
+                "t": "p",
+                "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un intercalador AI gratuito\nllega a Maya y Blender",
-          "body": "Un add-on gratuito de un TD de Naughty Dog rellena el movimiento entre poses clave y deja el control al animador.",
-          "mini_headline": "Intercalador AI gratuito para Maya",
+          "headline": "Bekmambetov abre Stanislavsky,\nsu plataforma de cine con AI",
+          "body": "Stanislavsky divide un guion en informes por departamento y exporta a Premiere Pro, Resolve y Final Cut.",
+          "mini_headline": "Bekmambetov abre Stanislavsky",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Mauro Lopez, Principal Character TD de Naughty Dog, ha publicado ML Motion Inbetweener, un prometedor complemento gratuito AI-based para intercalar animación de forma automática en Maya y Blender. Los animadores bloquean las poses clave y la herramienta genera el resto del movimiento. Lopez lo describe como “una herramienta que mantiene a los artistas con pleno control creativo, pensada para los animadores, para que puedan bloquear, dirigir y pulir planos”."
+                "x": "Stanislavsky, la plataforma de cine con AI del director Timur Bekmambetov (Searching), ya está disponible para el público."
               },
               {
                 "t": "p",
-                "x": "En Naughty Dog desarrolla sistemas de deformación de personajes para el pipeline de Maya del estudio, con foco en el aprendizaje automático; antes trabajó en Animal Logic e Ilion Animation Studios. Aplicaciones comerciales como Cascadeur ofrecen funciones similares. El complemento no pretende dar un resultado final listo para usar, sino una animación de trabajo que los artistas puedan dirigir y luego refinar a mano."
+                "x": "Durante los últimos nueve meses, Stanislavsky ha estado en beta privada. La empresa afirma que la plataforma ha sido utilizada por varios estudios de Hollywood y por profesionales consolidados del cine, entre ellos el diseñador de producción John Myhre (Chicago)."
               },
               {
                 "t": "p",
-                "x": "Se puede dibujar en el suelo una trayectoria para que el personaje la siga, ponderar partes del cuerpo o fijarlas a objetivos estáticos o en movimiento, y aplicar 17 estilos de movimiento predefinidos (Happy, Angry, Sneaky, entre otros) o poner keyframes a los valores de control. La salida se asigna automáticamente a rigs de Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton y mGear, horneada en keyframes editables."
+                "x": "Stanislavsky ya está disponible para profesionales de la industria cinematográfica solo por invitación. Cada miembro recibirá invitaciones para compartir con sus colegas. Los profesionales también pueden solicitar acceso a través del sitio web de la plataforma."
               },
               {
                 "t": "p",
-                "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
+                "x": "La plataforma permite a los equipos subir un guion, que Stanislavsky desglosa en escenas, personajes y localizaciones, y genera informes para cada área de la producción. Después, cada miembro de la producción puede materializar su trabajo de forma virtual. Los proyectos también pueden exportarse a programas de edición estándar del sector, como Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+              },
+              {
+                "t": "p",
+                "x": "“Creo que el cine es una forma de arte colectiva. La mayoría de nosotros llegamos al cine porque nos encanta hacer películas juntos”, dijo Bekmambetov en un comunicado."
+              },
+              {
+                "t": "p",
+                "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
               }
             ]
           }
@@ -193,121 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Maya·Blender용\n무료 AI 인비트위너",
-          "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
-          "mini_headline": "Maya용 무료 AI 인비트위너",
+          "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
+          "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
+          "mini_headline": "Bekmambetov, Stanislavsky 공개",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채우는 유망한 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
+                "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
               },
               {
                 "t": "p",
-                "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발하며, 이전에는 Animal Logic과 Ilion Animation Studios에서 일했다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 이 애드온은 설치하자마자 최종 결과물을 내는 도구가 아니라, 아티스트가 연출한 뒤 손으로 다듬을 수 있는 작업용 애니메이션을 만드는 도구다."
+                "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 운영됐다. 회사에 따르면 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 등 경력 있는 영화인들이 이 플랫폼을 써 왔다."
               },
               {
                 "t": "p",
-                "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고, 편집 가능한 키프레임으로 베이크된다."
+                "x": "Stanislavsky는 현재 영화업계 종사자에게 초대제로 열려 있다. 각 회원은 동료와 나눌 초대장을 받는다. 플랫폼 웹사이트에서 직접 이용을 신청할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했으며, AMD, Intel, NVIDIA GPUs에서 로컬로 실행된다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
+                "x": "팀이 시나리오를 올리면 Stanislavsky가 장면, 인물, 장소로 나누고 제작 분야별 브리프를 만든다. 이어 제작진 각자가 자기 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로 내보낼 수도 있다."
+              },
+              {
+                "t": "p",
+                "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
+              },
+              {
+                "t": "p",
+                "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Maya・Blender用\n無料AIの中割りツール",
-          "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
-          "mini_headline": "Maya向け無料AI中割りツール",
+          "headline": "Bekmambetovが\nAI映画制作基盤を公開",
+          "body": "脚本を部門別の指示書に分解し、Premiere Proなどの編集ソフトへ書き出せる。",
+          "mini_headline": "Bekmambetov、Stanislavskyを公開",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
+                "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
               },
               {
                 "t": "p",
-                "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
+                "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
               },
               {
                 "t": "p",
-                "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
+                "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
               },
               {
                 "t": "p",
-                "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
+                "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+              },
+              {
+                "t": "p",
+                "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
+              },
+              {
+                "t": "p",
+                "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Maya与Blender迎来\n免费AI中间帧工具",
-          "body": "Naughty Dog TD推出免费本地插件，自动补全关键姿势间的动作。",
-          "mini_headline": "Maya免费AI中间帧工具",
+          "headline": "Bekmambetov\n推出AI电影制作平台",
+          "body": "该平台将剧本拆解为各部门简报，并可导出至Premiere Pro等剪辑软件。",
+          "mini_headline": "Bekmambetov推出Stanislavsky",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Naughty Dog的Principal Character TD Mauro Lopez发布了ML Motion Inbetweener，这是一款颇具潜力的免费AI-based插件，可在Maya和Blender中自动生成动画中间帧。动画师先摆好关键姿势，其余动作由插件生成。Lopez称它是“让艺术家完全掌握创作主导权的工具，专为动画师打造，让他们可以摆姿势、指导并打磨镜头”。"
+                "x": "导演Timur Bekmambetov（Searching）打造的AI电影制作平台Stanislavsky现已向公众开放。"
               },
               {
                 "t": "p",
-                "x": "他在Naughty Dog以机器学习为重点，为工作室的Maya流程开发角色变形系统，此前曾任职于Animal Logic和Ilion Animation Studios。Cascadeur等商业软件也提供类似功能。该插件并非要开箱即得最终成品，而是生成一段可用的动画，供艺术家指导并手动精修。"
+                "x": "过去九个月，Stanislavsky一直处于非公开测试阶段。公司表示，多家Hollywood制片厂和资深电影从业者使用过该平台，其中包括美术指导John Myhre（Chicago）。"
               },
               {
                 "t": "p",
-                "x": "用户可以在地面上绘制路径让角色沿线移动，为各身体部位设置权重，或将其固定到静止或移动的目标上，还可套用17种现成动作风格（Happy、Angry、Sneaky等）或为控制值设置关键帧。输出会自动映射到Rigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton和mGear绑定，并烘焙为可编辑的关键帧。"
+                "x": "Stanislavsky目前以邀请制向电影行业专业人士开放。每位成员都会获得可分享给同行的邀请名额。专业人士也可以通过平台官网申请使用。"
               },
               {
                 "t": "p",
-                "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
+                "x": "团队上传剧本后，Stanislavsky会将其拆解为场景、角色和地点，并为各个制作环节生成简报。随后，剧组每位成员都可以在虚拟环境中实现自己的工作。项目还可导出至Adobe Premiere Pro、DaVinci Resolve和Final Cut Pro等行业标准剪辑软件。"
+              },
+              {
+                "t": "p",
+                "x": "“我相信电影是一门集体艺术。我们大多数人投身电影，是因为热爱一起拍电影。”Bekmambetov在声明中说。"
+              },
+              {
+                "t": "p",
+                "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un intercalador AI gratuito\nllega a Maya y Blender",
-          "body": "Un add-on gratuito de un TD de Naughty Dog rellena el movimiento entre poses clave y deja el control al animador.",
-          "mini_headline": "Intercalador AI gratuito para Maya",
+          "headline": "Bekmambetov abre Stanislavsky,\nsu plataforma de cine con AI",
+          "body": "Stanislavsky divide un guion en informes por departamento y exporta a Premiere Pro, Resolve y Final Cut.",
+          "mini_headline": "Bekmambetov abre Stanislavsky",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+                "cap": "Stanislavsky"
               },
               {
                 "t": "p",
-                "x": "Mauro Lopez, Principal Character TD de Naughty Dog, ha publicado ML Motion Inbetweener, un prometedor complemento gratuito AI-based para intercalar animación de forma automática en Maya y Blender. Los animadores bloquean las poses clave y la herramienta genera el resto del movimiento. Lopez lo describe como “una herramienta que mantiene a los artistas con pleno control creativo, pensada para los animadores, para que puedan bloquear, dirigir y pulir planos”."
+                "x": "Stanislavsky, la plataforma de cine con AI del director Timur Bekmambetov (Searching), ya está disponible para el público."
               },
               {
                 "t": "p",
-                "x": "En Naughty Dog desarrolla sistemas de deformación de personajes para el pipeline de Maya del estudio, con foco en el aprendizaje automático; antes trabajó en Animal Logic e Ilion Animation Studios. Aplicaciones comerciales como Cascadeur ofrecen funciones similares. El complemento no pretende dar un resultado final listo para usar, sino una animación de trabajo que los artistas puedan dirigir y luego refinar a mano."
+                "x": "Durante los últimos nueve meses, Stanislavsky ha estado en beta privada. La empresa afirma que la plataforma ha sido utilizada por varios estudios de Hollywood y por profesionales consolidados del cine, entre ellos el diseñador de producción John Myhre (Chicago)."
               },
               {
                 "t": "p",
-                "x": "Se puede dibujar en el suelo una trayectoria para que el personaje la siga, ponderar partes del cuerpo o fijarlas a objetivos estáticos o en movimiento, y aplicar 17 estilos de movimiento predefinidos (Happy, Angry, Sneaky, entre otros) o poner keyframes a los valores de control. La salida se asigna automáticamente a rigs de Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton y mGear, horneada en keyframes editables."
+                "x": "Stanislavsky ya está disponible para profesionales de la industria cinematográfica solo por invitación. Cada miembro recibirá invitaciones para compartir con sus colegas. Los profesionales también pueden solicitar acceso a través del sitio web de la plataforma."
               },
               {
                 "t": "p",
-                "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
+                "x": "La plataforma permite a los equipos subir un guion, que Stanislavsky desglosa en escenas, personajes y localizaciones, y genera informes para cada área de la producción. Después, cada miembro de la producción puede materializar su trabajo de forma virtual. Los proyectos también pueden exportarse a programas de edición estándar del sector, como Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+              },
+              {
+                "t": "p",
+                "x": "“Creo que el cine es una forma de arte colectiva. La mayoría de nosotros llegamos al cine porque nos encanta hacer películas juntos”, dijo Bekmambetov en un comunicado."
+              },
+              {
+                "t": "p",
+                "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
               }
             ]
           }
@@ -315,213 +405,195 @@
       }
     },
     {
-      "id": "syntheyes-2027-headtrack",
+      "id": "youtube-likeness-detection-all",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
-      "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 이어진다.",
-      "mini_headline": "SynthEyes 2027, ML 추적 추가",
+      "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
+      "body": "YouTube 계정만 있으면 앱에서 AI 딥페이크를 찾아 삭제를 요청할 수 있다.",
+      "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
       "tool": "Movies",
-      "source": "CG Channel",
-      "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "KkgBv2P84CU"
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+            "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
           },
           {
             "t": "p",
-            "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번에 새 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 이어 주는 COLMAP 익스포터가 들어갔다."
+            "x": "YouTube가 딥페이크 탐지 도구의 적용 범위를 넓히고 문턱도 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트를 보면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정만 있으면 누구나 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "Head Track ML은 장면 속 사람 머리를 모두 자동으로 찾아내 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 만든다. 전체 움직임은 물론 표정, 말할 때 생기는 변형까지 잡아낸다."
+            "x": "지금까지 YouTube는 크리에이터라면 누구나 가입하게 했지만 채널이 없는 사람은 쓸 길이 없었고, 기능도 컴퓨터의 YouTube Studio에서만 열렸다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
           },
           {
             "t": "p",
-            "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 처리한다. SyPy3는 이제 지속형 환경을 유지한다."
+            "x": "초상 탐지는 아직 얼굴이 담긴 AI 이미지만 잡아내지만, 회사는 음성 딥페이크까지 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 여전히 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용으로 적혀 있다. 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모도 들어갔다."
-          },
-          {
-            "t": "p",
-            "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 돌아간다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 가격은 2027년 1월 1일부터 올라 영구 라이선스가 $895가 된다."
+            "x": "이용에 동의하면 사진이 붙은 신분증(ID) 사본을 공유하고 짧은 영상을 찍어 회사에 얼굴과 목소리 샘플을 넘기게 된다. 그러면 YouTube가 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토해 삭제를 요청하면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "SynthEyes 2027 adds ML\nhead tracking and MCP control",
-          "body": "Boris FX's matchmove tool now tracks every head in a shot with ML and can be driven from AI assistants via MCP.",
-          "mini_headline": "SynthEyes 2027 adds ML tracking",
+          "headline": "YouTube likeness detection\nnow open to every account",
+          "body": "Any YouTube account holder can now enroll via the mobile app to find AI deepfakes of their face and request takedowns.",
+          "mini_headline": "YouTube deepfake detection for all",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "The YouTube logo on a phone surrounded by a red ring."
               },
               {
                 "t": "p",
-                "x": "Boris FX has released SynthEyes 2027, the latest version of the 3D tracking software. The update adds a new AI-based head tracking system, a MCP server for controlling SynthEyes to third-party AI tools, and a COLMAP exporter to connect it to Gaussian Splatting software."
+                "x": "YouTube is expanding its deepfake detection tool and making it easier for people to access. Likeness detection, which can alert people to AI-generated clones of their face in videos, is now available to anyone with a YouTube account, according to an update shared by creator liaison Rene Ritchie."
               },
               {
                 "t": "p",
-                "x": "Head Track ML automatically identifies every human head in a scene and individually generates an object track and fully animated mesh for it, capturing global movement and deformations like facial expressions and speech."
+                "x": "Until now, YouTube allowed all its creators to enroll, but there were no options for people without an existing channel, and the feature was only available via YouTube Studio on a computer. “You can now onboard, receive alerts for potential AI-generated or altered matches of your face, and submit removal requests directly from the YouTube app on iPhone and Android, and this protection is available to all signed-in users, even if you don't already have a channel,” Ritchie said."
               },
               {
                 "t": "p",
-                "x": "SyMCP, a new Model Context Protocol server, connects SynthEyes to AI tools like Claude and ChatGPT, so users can control it with natural-language commands — from analyzing scenes to generating and running Python or Sizzle scripts. SyPy3 now maintains a persistent environment."
+                "x": "Likeness detection can currently only flag AI images of faces, but the company has said it plans to expand it to audio deepfakes. YouTube's help center page still says the feature is only for channel owners and managers in YouTube Studio, though it is available via the settings menu in the YouTube app."
               },
               {
                 "t": "p",
-                "x": "The COLMAP exporter “feeds a tracked solve directly into a training-ready dataset” for tools like LichtFeld Studio, Nerfstudio and Postshot. Other additions: Geometry Constraints, an OFX lens distortion plugin for Flame, Fusion and Nuke, a camera sensor database and redesigned viewport gizmos."
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0 runs on Windows 10+, RHEL 8+ Linux and macOS 12.7.6+. Perpetual licenses cost $655; subscriptions $62/month or $325/year. Prices rise on 1 January 2027, with a perpetual license going to $895."
+                "x": "Once you opt in, you share a copy of your photo ID and record a brief video so the company has a sample of your face and voice. YouTube then scans videos for matches and flags clips with an AI-generated or AI-edited copy of your face. Users can review matches and request a takedown."
               }
             ]
           }
         },
         "ko": {
-          "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
-          "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 이어진다.",
-          "mini_headline": "SynthEyes 2027, ML 추적 추가",
+          "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
+          "body": "YouTube 계정만 있으면 앱에서 AI 딥페이크를 찾아 삭제를 요청할 수 있다.",
+          "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
               },
               {
                 "t": "p",
-                "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번에 새 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 이어 주는 COLMAP 익스포터가 들어갔다."
+                "x": "YouTube가 딥페이크 탐지 도구의 적용 범위를 넓히고 문턱도 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트를 보면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정만 있으면 누구나 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Head Track ML은 장면 속 사람 머리를 모두 자동으로 찾아내 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 만든다. 전체 움직임은 물론 표정, 말할 때 생기는 변형까지 잡아낸다."
+                "x": "지금까지 YouTube는 크리에이터라면 누구나 가입하게 했지만 채널이 없는 사람은 쓸 길이 없었고, 기능도 컴퓨터의 YouTube Studio에서만 열렸다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 처리한다. SyPy3는 이제 지속형 환경을 유지한다."
+                "x": "초상 탐지는 아직 얼굴이 담긴 AI 이미지만 잡아내지만, 회사는 음성 딥페이크까지 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 여전히 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용으로 적혀 있다. 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모도 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 돌아간다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 가격은 2027년 1월 1일부터 올라 영구 라이선스가 $895가 된다."
+                "x": "이용에 동의하면 사진이 붙은 신분증(ID) 사본을 공유하고 짧은 영상을 찍어 회사에 얼굴과 목소리 샘플을 넘기게 된다. 그러면 YouTube가 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토해 삭제를 요청하면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SynthEyes 2027\nMLで頭部追跡、MCP対応",
-          "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
-          "mini_headline": "SynthEyes 2027がML追跡を追加",
+          "headline": "YouTubeの肖像検出\n全アカウントに開放",
+          "body": "YouTubeアカウントがあればアプリでAIの顔ディープフェイクを探し削除を求められる。",
+          "mini_headline": "YouTubeのディープフェイク検出を全員に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "赤いリングに囲まれたスマートフォン上のYouTubeロゴ。"
               },
               {
                 "t": "p",
-                "x": "Boris FXは3DトラッキングソフトSynthEyesの最新版、SynthEyes 2027をリリースした。新たなAI-basedヘッドトラッキングシステム、外部のAIツールからSynthEyesを操作するためのMCPサーバー、Gaussian Splattingソフトと連携するCOLMAPエクスポーターが加わった。"
+                "x": "YouTubeはディープフェイク検出ツールを拡大し、より利用しやすくした。クリエイター・リエゾンのRene Ritchieが共有したアップデートによると、動画内の自分の顔のAI-generatedな複製を知らせる肖像検出機能が、YouTubeアカウントを持つ誰でも使えるようになった。"
               },
               {
                 "t": "p",
-                "x": "Head Track MLはシーン内の人の頭部をすべて自動で識別し、頭部ごとにオブジェクトトラックと完全にアニメーションするメッシュを生成する。全体の動きに加え、表情や発話による変形も捉える。"
+                "x": "これまでYouTubeはすべてのクリエイターに登録を認めていたが、チャンネルを持たない人には選択肢がなく、機能もパソコンのYouTube Studioからしか使えなかった。Ritchieは「iPhoneとAndroidのYouTubeアプリから直接登録し、AI-generatedまたは改変された可能性のある顔の一致についてアラートを受け取り、削除リクエストを送信できるようになった。この保護はチャンネルを持っていなくても、サインインしたすべてのユーザーが利用できる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "新しいModel Context ProtocolサーバーのSyMCPは、SynthEyesをClaudeやChatGPTなどのAIツールとつなぐ。ユーザーはシーン解析からPythonやSizzleスクリプトの生成・実行まで、自然言語のコマンドで操作できる。SyPy3は永続的な環境を保持するようになった。"
+                "x": "肖像検出は現在、顔のAI画像しか検出できないが、同社は音声のディープフェイクにも広げる計画だとしている。YouTubeのヘルプセンターのページには、この機能はYouTube Studioのチャンネル所有者と管理者向けだとまだ書かれているが、YouTubeアプリの設定メニューからも利用できる。"
               },
               {
                 "t": "p",
-                "x": "COLMAPエクスポーターは「トラッキングしたソルブを学習用データセットへ直接送り込む」もので、LichtFeld Studio、Nerfstudio、Postshotなどのツールで使える。ほかにGeometry Constraints、Flame・Fusion・Nuke向けのOFXレンズ歪みプラグイン、カメラセンサーデータベース、刷新されたビューポートギズモが加わった。"
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0はWindows 10+、RHEL 8+ Linux、macOS 12.7.6+で動作する。永続ライセンスは$655、サブスクリプションは月$62または年$325である。2027年1月1日に値上げされ、永続ライセンスは$895になる。"
+                "x": "オプトインすると、写真付きID（身分証）のコピーを共有し、短い動画を録画して、同社に顔と声のサンプルを提供する。YouTubeはその後、動画をスキャンして一致を探し、顔のAI-generatedまたはAI-editedな複製を含むクリップにフラグを付ける。ユーザーは一致を確認し、削除を求めることができる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SynthEyes 2027\n加入ML头部追踪与MCP",
-          "body": "Boris FX的匹配移动工具用ML追踪画面中每个头部，并可经MCP由AI助手操控。",
-          "mini_headline": "SynthEyes 2027新增ML追踪",
+          "headline": "YouTube肖像检测\n向所有账户开放",
+          "body": "任何YouTube账户持有者都可通过手机应用注册，查找自己面孔的AI深度伪造并申请删除。",
+          "mini_headline": "YouTube深度伪造检测向所有人开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "手机上的YouTube标志，周围环绕着一圈红环。"
               },
               {
                 "t": "p",
-                "x": "Boris FX发布了3D追踪软件的最新版本SynthEyes 2027。此次更新新增AI-based头部追踪系统、可让第三方AI工具控制SynthEyes的MCP服务器，以及连接Gaussian Splatting软件的COLMAP导出器。"
+                "x": "YouTube正在扩大其深度伪造检测工具，并降低使用门槛。根据创作者联络人Rene Ritchie分享的更新，肖像检测功能可以提醒用户视频中出现了自己面孔的AI-generated克隆，现在所有拥有YouTube账户的人都可以使用。"
               },
               {
                 "t": "p",
-                "x": "Head Track ML会自动识别场景中的每一个人头，并为每个头部分别生成物体追踪和完整动画网格，捕捉整体运动以及面部表情、说话等形变。"
+                "x": "此前，YouTube允许所有创作者注册，但没有频道的人无从使用，而且该功能只能在电脑上通过YouTube Studio使用。Ritchie表示：“现在你可以直接在iPhone和Android上的YouTube应用中注册，接收可能是AI-generated或经过篡改的面孔匹配提醒，并提交删除请求；即使你还没有频道，所有已登录用户都能获得这项保护。”"
               },
               {
                 "t": "p",
-                "x": "新的Model Context Protocol服务器SyMCP将SynthEyes与Claude、ChatGPT等AI工具相连，用户可用自然语言指令进行控制，从分析场景到生成并运行Python或Sizzle脚本。SyPy3现在会保持持久化环境。"
+                "x": "肖像检测目前只能标记面孔的AI图像，但公司表示计划将其扩展到音频深度伪造。YouTube帮助中心页面仍写着该功能仅面向YouTube Studio中的频道所有者和管理者，不过在YouTube应用的设置菜单中也能使用。"
               },
               {
                 "t": "p",
-                "x": "COLMAP导出器可“将追踪解算结果直接送入可用于训练的数据集”，供LichtFeld Studio、Nerfstudio和Postshot等工具使用。其他新增内容包括Geometry Constraints、适用于Flame、Fusion和Nuke的OFX镜头畸变插件、相机传感器数据库，以及重新设计的视口操纵器。"
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0支持Windows 10+、RHEL 8+ Linux和macOS 12.7.6+。永久许可证售价$655；订阅为每月$62或每年$325。价格将于2027年1月1日上调，永久许可证将涨至$895。"
+                "x": "选择加入后，用户需要分享一份带照片的ID复印件，并录制一段简短视频，让公司获得其面孔和声音的样本。随后，YouTube会扫描视频寻找匹配项，并标记含有用户面孔AI-generated或AI-edited副本的片段。用户可以审核匹配项并申请删除。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SynthEyes 2027 rastrea cabezas\ncon ML y se controla por MCP",
-          "body": "El software de matchmove de Boris FX rastrea cada cabeza con ML y se controla desde asistentes de AI vía MCP.",
-          "mini_headline": "SynthEyes 2027 suma tracking ML",
+          "headline": "Detección de rostros de YouTube\nabierta ya a todas las cuentas",
+          "body": "Quien tenga cuenta de YouTube ya puede usar la app móvil para hallar deepfakes con AI de su cara y pedir su retirada.",
+          "mini_headline": "Detección de deepfakes de YouTube para todos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "El logotipo de YouTube en un teléfono rodeado por un anillo rojo."
               },
               {
                 "t": "p",
-                "x": "Boris FX ha lanzado SynthEyes 2027, la última versión de su software de tracking 3D. La actualización añade un nuevo sistema de seguimiento de cabezas AI-based, un servidor MCP para controlar SynthEyes desde herramientas de AI de terceros y un exportador COLMAP para conectarlo con software de Gaussian Splatting."
+                "x": "YouTube amplía su herramienta de detección de deepfakes y facilita el acceso a ella. La detección de parecido, que avisa a las personas de clones AI-generated de su rostro en videos, ya está disponible para cualquiera con una cuenta de YouTube, según una actualización compartida por el enlace con creadores Rene Ritchie."
               },
               {
                 "t": "p",
-                "x": "Head Track ML identifica automáticamente cada cabeza humana de una escena y genera para cada una un track de objeto y una malla totalmente animada, que capta el movimiento global y deformaciones como las expresiones faciales y el habla."
+                "x": "Hasta ahora, YouTube permitía inscribirse a todos sus creadores, pero no había opciones para quienes no tenían un canal, y la función solo estaba disponible en YouTube Studio desde una computadora. “Ahora puedes inscribirte, recibir alertas de posibles coincidencias de tu rostro AI-generated o alteradas y enviar solicitudes de retirada directamente desde la app de YouTube en iPhone y Android, y esta protección está disponible para todos los usuarios que hayan iniciado sesión, aunque todavía no tengan un canal”, dijo Ritchie."
               },
               {
                 "t": "p",
-                "x": "SyMCP, un nuevo servidor Model Context Protocol, conecta SynthEyes con herramientas de AI como Claude y ChatGPT, de modo que los usuarios pueden controlarlo con órdenes en lenguaje natural: desde analizar escenas hasta generar y ejecutar scripts de Python o Sizzle. SyPy3 ahora mantiene un entorno persistente."
+                "x": "Por ahora, la detección de parecido solo puede señalar imágenes de rostros creadas con AI, pero la empresa ha dicho que planea ampliarla a los deepfakes de audio. La página del centro de ayuda de YouTube todavía indica que la función es solo para propietarios y administradores de canales en YouTube Studio, aunque está disponible en el menú de configuración de la app de YouTube."
               },
               {
                 "t": "p",
-                "x": "El exportador COLMAP “lleva un solve de tracking directamente a un dataset listo para entrenar” para herramientas como LichtFeld Studio, Nerfstudio y Postshot. Otras novedades: Geometry Constraints, un plugin OFX de distorsión de lente para Flame, Fusion y Nuke, una base de datos de sensores de cámara y gizmos de viewport rediseñados."
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0 funciona en Windows 10+, RHEL 8+ Linux y macOS 12.7.6+. Las licencias perpetuas cuestan $655; las suscripciones, $62 al mes o $325 al año. Los precios suben el 1 de enero de 2027, y la licencia perpetua pasará a $895."
+                "x": "Al inscribirte, compartes una copia de tu documento de identidad con foto (ID) y grabas un video breve para que la empresa tenga una muestra de tu rostro y tu voz. Después, YouTube analiza los videos en busca de coincidencias y marca los clips con una copia AI-generated o AI-edited de tu rostro. Los usuarios pueden revisar las coincidencias y solicitar su retirada."
               }
             ]
           }
@@ -529,137 +601,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
-          "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 연동된다.",
-          "mini_headline": "SynthEyes 2027, ML 추적 추가",
+          "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
+          "body": "YouTube 계정만 있으면 앱으로 AI 딥페이크를 찾아 삭제 요청할 수 있다.",
+          "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
               },
               {
                 "t": "p",
-                "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번 업데이트에는 새로운 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 연결하는 COLMAP 익스포터가 추가됐다."
+                "x": "YouTube가 딥페이크 탐지 도구를 확대하고 이용 문턱을 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트에 따르면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정이 있는 누구나 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Head Track ML은 장면 속 모든 사람 머리를 자동으로 식별해 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 생성하고, 전체 움직임은 물론 표정과 말할 때 생기는 변형까지 잡아낸다."
+                "x": "지금까지 YouTube는 모든 크리에이터에게 가입을 허용했지만, 채널이 없는 사람은 이용할 방법이 없었고 기능도 컴퓨터의 YouTube Studio에서만 쓸 수 있었다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 사용자는 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 제어할 수 있다. SyPy3는 이제 지속형 환경을 유지한다."
+                "x": "초상 탐지는 현재 얼굴이 담긴 AI 이미지만 잡아낼 수 있지만, 회사는 음성 딥페이크로도 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 아직 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용이라고 적혀 있지만, 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. 그 밖에 Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모가 추가됐다."
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 실행된다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 2027년 1월 1일부터 가격이 오르며, 영구 라이선스는 $895가 된다."
+                "x": "이용에 동의하면 사진이 있는 신분증(ID) 사본을 공유하고 짧은 영상을 녹화해, 회사가 얼굴과 목소리 샘플을 확보하게 한다. 이후 YouTube는 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토하고 삭제를 요청할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SynthEyes 2027\nMLで頭部追跡、MCP対応",
-          "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
-          "mini_headline": "SynthEyes 2027がML追跡を追加",
+          "headline": "YouTubeの肖像検出\n全アカウントに開放",
+          "body": "YouTubeアカウントがあればアプリでAIの顔ディープフェイクを探し削除を求められる。",
+          "mini_headline": "YouTubeのディープフェイク検出を全員に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "赤いリングに囲まれたスマートフォン上のYouTubeロゴ。"
               },
               {
                 "t": "p",
-                "x": "Boris FXは3DトラッキングソフトSynthEyesの最新版、SynthEyes 2027をリリースした。新たなAI-basedヘッドトラッキングシステム、外部のAIツールからSynthEyesを操作するためのMCPサーバー、Gaussian Splattingソフトと連携するCOLMAPエクスポーターが加わった。"
+                "x": "YouTubeはディープフェイク検出ツールを拡大し、より利用しやすくした。クリエイター・リエゾンのRene Ritchieが共有したアップデートによると、動画内の自分の顔のAI-generatedな複製を知らせる肖像検出機能が、YouTubeアカウントを持つ誰でも使えるようになった。"
               },
               {
                 "t": "p",
-                "x": "Head Track MLはシーン内の人の頭部をすべて自動で識別し、頭部ごとにオブジェクトトラックと完全にアニメーションするメッシュを生成する。全体の動きに加え、表情や発話による変形も捉える。"
+                "x": "これまでYouTubeはすべてのクリエイターに登録を認めていたが、チャンネルを持たない人には選択肢がなく、機能もパソコンのYouTube Studioからしか使えなかった。Ritchieは「iPhoneとAndroidのYouTubeアプリから直接登録し、AI-generatedまたは改変された可能性のある顔の一致についてアラートを受け取り、削除リクエストを送信できるようになった。この保護はチャンネルを持っていなくても、サインインしたすべてのユーザーが利用できる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "新しいModel Context ProtocolサーバーのSyMCPは、SynthEyesをClaudeやChatGPTなどのAIツールとつなぐ。ユーザーはシーン解析からPythonやSizzleスクリプトの生成・実行まで、自然言語のコマンドで操作できる。SyPy3は永続的な環境を保持するようになった。"
+                "x": "肖像検出は現在、顔のAI画像しか検出できないが、同社は音声のディープフェイクにも広げる計画だとしている。YouTubeのヘルプセンターのページには、この機能はYouTube Studioのチャンネル所有者と管理者向けだとまだ書かれているが、YouTubeアプリの設定メニューからも利用できる。"
               },
               {
                 "t": "p",
-                "x": "COLMAPエクスポーターは「トラッキングしたソルブを学習用データセットへ直接送り込む」もので、LichtFeld Studio、Nerfstudio、Postshotなどのツールで使える。ほかにGeometry Constraints、Flame・Fusion・Nuke向けのOFXレンズ歪みプラグイン、カメラセンサーデータベース、刷新されたビューポートギズモが加わった。"
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0はWindows 10+、RHEL 8+ Linux、macOS 12.7.6+で動作する。永続ライセンスは$655、サブスクリプションは月$62または年$325である。2027年1月1日に値上げされ、永続ライセンスは$895になる。"
+                "x": "オプトインすると、写真付きID（身分証）のコピーを共有し、短い動画を録画して、同社に顔と声のサンプルを提供する。YouTubeはその後、動画をスキャンして一致を探し、顔のAI-generatedまたはAI-editedな複製を含むクリップにフラグを付ける。ユーザーは一致を確認し、削除を求めることができる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SynthEyes 2027\n加入ML头部追踪与MCP",
-          "body": "Boris FX的匹配移动工具用ML追踪画面中每个头部，并可经MCP由AI助手操控。",
-          "mini_headline": "SynthEyes 2027新增ML追踪",
+          "headline": "YouTube肖像检测\n向所有账户开放",
+          "body": "任何YouTube账户持有者都可通过手机应用注册，查找自己面孔的AI深度伪造并申请删除。",
+          "mini_headline": "YouTube深度伪造检测向所有人开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "手机上的YouTube标志，周围环绕着一圈红环。"
               },
               {
                 "t": "p",
-                "x": "Boris FX发布了3D追踪软件的最新版本SynthEyes 2027。此次更新新增AI-based头部追踪系统、可让第三方AI工具控制SynthEyes的MCP服务器，以及连接Gaussian Splatting软件的COLMAP导出器。"
+                "x": "YouTube正在扩大其深度伪造检测工具，并降低使用门槛。根据创作者联络人Rene Ritchie分享的更新，肖像检测功能可以提醒用户视频中出现了自己面孔的AI-generated克隆，现在所有拥有YouTube账户的人都可以使用。"
               },
               {
                 "t": "p",
-                "x": "Head Track ML会自动识别场景中的每一个人头，并为每个头部分别生成物体追踪和完整动画网格，捕捉整体运动以及面部表情、说话等形变。"
+                "x": "此前，YouTube允许所有创作者注册，但没有频道的人无从使用，而且该功能只能在电脑上通过YouTube Studio使用。Ritchie表示：“现在你可以直接在iPhone和Android上的YouTube应用中注册，接收可能是AI-generated或经过篡改的面孔匹配提醒，并提交删除请求；即使你还没有频道，所有已登录用户都能获得这项保护。”"
               },
               {
                 "t": "p",
-                "x": "新的Model Context Protocol服务器SyMCP将SynthEyes与Claude、ChatGPT等AI工具相连，用户可用自然语言指令进行控制，从分析场景到生成并运行Python或Sizzle脚本。SyPy3现在会保持持久化环境。"
+                "x": "肖像检测目前只能标记面孔的AI图像，但公司表示计划将其扩展到音频深度伪造。YouTube帮助中心页面仍写着该功能仅面向YouTube Studio中的频道所有者和管理者，不过在YouTube应用的设置菜单中也能使用。"
               },
               {
                 "t": "p",
-                "x": "COLMAP导出器可“将追踪解算结果直接送入可用于训练的数据集”，供LichtFeld Studio、Nerfstudio和Postshot等工具使用。其他新增内容包括Geometry Constraints、适用于Flame、Fusion和Nuke的OFX镜头畸变插件、相机传感器数据库，以及重新设计的视口操纵器。"
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0支持Windows 10+、RHEL 8+ Linux和macOS 12.7.6+。永久许可证售价$655；订阅为每月$62或每年$325。价格将于2027年1月1日上调，永久许可证将涨至$895。"
+                "x": "选择加入后，用户需要分享一份带照片的ID复印件，并录制一段简短视频，让公司获得其面孔和声音的样本。随后，YouTube会扫描视频寻找匹配项，并标记含有用户面孔AI-generated或AI-edited副本的片段。用户可以审核匹配项并申请删除。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SynthEyes 2027 rastrea cabezas\ncon ML y se controla por MCP",
-          "body": "El software de matchmove de Boris FX rastrea cada cabeza con ML y se controla desde asistentes de AI vía MCP.",
-          "mini_headline": "SynthEyes 2027 suma tracking ML",
+          "headline": "Detección de rostros de YouTube\nabierta ya a todas las cuentas",
+          "body": "Quien tenga cuenta de YouTube ya puede usar la app móvil para hallar deepfakes con AI de su cara y pedir su retirada.",
+          "mini_headline": "Detección de deepfakes de YouTube para todos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "KkgBv2P84CU"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+                "cap": "El logotipo de YouTube en un teléfono rodeado por un anillo rojo."
               },
               {
                 "t": "p",
-                "x": "Boris FX ha lanzado SynthEyes 2027, la última versión de su software de tracking 3D. La actualización añade un nuevo sistema de seguimiento de cabezas AI-based, un servidor MCP para controlar SynthEyes desde herramientas de AI de terceros y un exportador COLMAP para conectarlo con software de Gaussian Splatting."
+                "x": "YouTube amplía su herramienta de detección de deepfakes y facilita el acceso a ella. La detección de parecido, que avisa a las personas de clones AI-generated de su rostro en videos, ya está disponible para cualquiera con una cuenta de YouTube, según una actualización compartida por el enlace con creadores Rene Ritchie."
               },
               {
                 "t": "p",
-                "x": "Head Track ML identifica automáticamente cada cabeza humana de una escena y genera para cada una un track de objeto y una malla totalmente animada, que capta el movimiento global y deformaciones como las expresiones faciales y el habla."
+                "x": "Hasta ahora, YouTube permitía inscribirse a todos sus creadores, pero no había opciones para quienes no tenían un canal, y la función solo estaba disponible en YouTube Studio desde una computadora. “Ahora puedes inscribirte, recibir alertas de posibles coincidencias de tu rostro AI-generated o alteradas y enviar solicitudes de retirada directamente desde la app de YouTube en iPhone y Android, y esta protección está disponible para todos los usuarios que hayan iniciado sesión, aunque todavía no tengan un canal”, dijo Ritchie."
               },
               {
                 "t": "p",
-                "x": "SyMCP, un nuevo servidor Model Context Protocol, conecta SynthEyes con herramientas de AI como Claude y ChatGPT, de modo que los usuarios pueden controlarlo con órdenes en lenguaje natural: desde analizar escenas hasta generar y ejecutar scripts de Python o Sizzle. SyPy3 ahora mantiene un entorno persistente."
+                "x": "Por ahora, la detección de parecido solo puede señalar imágenes de rostros creadas con AI, pero la empresa ha dicho que planea ampliarla a los deepfakes de audio. La página del centro de ayuda de YouTube todavía indica que la función es solo para propietarios y administradores de canales en YouTube Studio, aunque está disponible en el menú de configuración de la app de YouTube."
               },
               {
                 "t": "p",
-                "x": "El exportador COLMAP “lleva un solve de tracking directamente a un dataset listo para entrenar” para herramientas como LichtFeld Studio, Nerfstudio y Postshot. Otras novedades: Geometry Constraints, un plugin OFX de distorsión de lente para Flame, Fusion y Nuke, una base de datos de sensores de cámara y gizmos de viewport rediseñados."
-              },
-              {
-                "t": "p",
-                "x": "SynthEyes 2027.0 funciona en Windows 10+, RHEL 8+ Linux y macOS 12.7.6+. Las licencias perpetuas cuestan $655; las suscripciones, $62 al mes o $325 al año. Los precios suben el 1 de enero de 2027, y la licencia perpetua pasará a $895."
+                "x": "Al inscribirte, compartes una copia de tu documento de identidad con foto (ID) y grabas un video breve para que la empresa tenga una muestra de tu rostro y tu voz. Después, YouTube analiza los videos en busca de coincidencias y marca los clips con una copia AI-generated o AI-edited de tu rostro. Los usuarios pueden revisar las coincidencias y solicitar su retirada."
               }
             ]
           }
@@ -667,15 +727,15 @@
       }
     },
     {
-      "id": "vidu-s3-realtime-video",
+      "id": "arcos-labs-style-royalty",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
-      "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
-      "mini_headline": "Vidu S3 오프라인 구동",
+      "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
+      "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
+      "mini_headline": "Arcos Labs의 AI 화풍 로열티",
       "tool": "Movies",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -683,101 +743,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+            "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+            "cap": "Nelson Chu"
           },
           {
             "t": "p",
-            "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있다. 다만 라이선스상 서면 허가가 없으면 US와 다른 시장은 제외된다. 오프라인 생성용으로 제안된 vLLM-Omni 통합은 아직 검토 단계이고 병합되지 않았다."
+            "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만든다는 걸 알아챘다. 회사는 이 생성물의 대가로 해당 스튜디오들에 매달 수표를 보내기로 했다. 이들 회사와는 사전에 아무 관계도 없었다."
+          },
+          {
+            "t": "p",
+            "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었고 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 대변인은 언급을 거부했다. 다만 A24 내부 사정에 밝은 한 관계자는 스튜디오가 수표를 받은 적도, 이 회사와 접촉한 적도 없다고 전했다. Ghibli 영화를 다수 배급하는 GKIDS는 답하지 않았다."
+          },
+          {
+            "t": "p",
+            "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 초기에 건넨 돈이 라이선스 논의의 물꼬를 트길 기대한다는 것이다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
+          },
+          {
+            "t": "p",
+            "x": "지급을 거절한 스튜디오는 대신 VN에서 자사 화풍을 쓰지 못하게 막을 수 있고, Chu는 이런 요청을 따를 생각이다. 독립 창작자도 VN으로 만든 작업물을 등록해 라이선스할 수 있다. 그 작업물이 다른 사람의 생성물에 영향을 줬다고 VN이 감지하면 로열티가 돌아간다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Vidu S3 runs video offline\nbut its license skips the US",
-          "body": "Vidu's S3 avatar and video-editing models run offline on local hardware, but the license bars US use without permission.",
-          "mini_headline": "Vidu S3 runs video offline",
+          "headline": "Arcos Labs says it paid studios\nfor AI style imitation",
+          "body": "Arcos Labs says it sent four-figure checks to Pixar, A24 and Ghibli for AI style copies; an A24 source says none came.",
+          "mini_headline": "Arcos Labs' AI style royalties",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu released S3 avatar and video-editing code and weights with geographic and revenue limits. Developers can run the avatar and editing models offline on their own hardware, but the license excludes the US and other markets without written permission. The proposed vLLM-Omni integration is for offline generation and is still under review; it has not been merged."
+                "x": "Arcos Labs, a startup founded by Nelson Chu, noticed users of its generative-AI platform VN creating images and videos inspired by the styles of Disney’s Pixar, Studio Ghibli and A24. Its answer: sending monthly checks to those studios to account for the generations — without any prior relationship with the companies."
+              },
+              {
+                "t": "p",
+                "x": "The first checks amounted to “four-figure payouts,” Chu told Variety, and were sent late last week to the three studios. Reps for Pixar and A24 declined to comment, though a person familiar with the matter at A24 said the studio received no checks and has never interacted with the company. GKIDS, which distributes many Ghibli films, did not respond."
+              },
+              {
+                "t": "p",
+                "x": "“Style is not copyrightable per se,” Chu said. “They [the studios] are not technically entitled to any of this.” He hopes an initial financial incentive will open licensing conversations: “I think it’s a warm welcome to the table to have a conversation.”"
+              },
+              {
+                "t": "p",
+                "x": "Studios that decline the payments can instead block the use of their styles on VN, requests Chu plans to honor. Independent creators will also be able to register and license work generated through VN and collect royalties if VN detects it influenced others’ generations."
               }
             ]
           }
         },
         "ko": {
-          "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
-          "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
-          "mini_headline": "Vidu S3 오프라인 구동",
+          "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
+          "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
+          "mini_headline": "Arcos Labs의 AI 화풍 로열티",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있다. 다만 라이선스상 서면 허가가 없으면 US와 다른 시장은 제외된다. 오프라인 생성용으로 제안된 vLLM-Omni 통합은 아직 검토 단계이고 병합되지 않았다."
+                "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만든다는 걸 알아챘다. 회사는 이 생성물의 대가로 해당 스튜디오들에 매달 수표를 보내기로 했다. 이들 회사와는 사전에 아무 관계도 없었다."
+              },
+              {
+                "t": "p",
+                "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었고 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 대변인은 언급을 거부했다. 다만 A24 내부 사정에 밝은 한 관계자는 스튜디오가 수표를 받은 적도, 이 회사와 접촉한 적도 없다고 전했다. Ghibli 영화를 다수 배급하는 GKIDS는 답하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 초기에 건넨 돈이 라이선스 논의의 물꼬를 트길 기대한다는 것이다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
+              },
+              {
+                "t": "p",
+                "x": "지급을 거절한 스튜디오는 대신 VN에서 자사 화풍을 쓰지 못하게 막을 수 있고, Chu는 이런 요청을 따를 생각이다. 독립 창작자도 VN으로 만든 작업물을 등록해 라이선스할 수 있다. 그 작업물이 다른 사람의 생성물에 영향을 줬다고 VN이 감지하면 로열티가 돌아간다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vidu S3はローカル実行\nライセンスはUS除外",
-          "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
-          "mini_headline": "Vidu S3はオフラインで動く",
+          "headline": "Arcos Labs、\nAI画風の対価支払いを主張",
+          "body": "Pixar、A24、Ghibliに四桁の小切手を送ったとするが、A24側は否定している。",
+          "mini_headline": "Arcos LabsのAI画風ロイヤルティ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Viduが地域と収益の制限付きで、S3のアバター・映像編集のコードと重みを公開した。開発者はアバターと編集のモデルを自前のハードウェアでオフライン実行できるが、ライセンスは書面の許可がない限りUSなどの市場を除外する。提案中のvLLM-Omni統合はオフライン生成向けで、まだレビュー段階にあり、マージされていない。"
+                "x": "Nelson Chuが創業したスタートアップArcos Labsは、自社のgenerative-AIプラットフォームVNのユーザーが、DisneyのPixar、Studio Ghibli、A24の画風に着想を得た画像や動画を作っていることに気づいた。同社の答えは、こうした生成物の対価としてそれらのスタジオに毎月小切手を送ることだった。各社とは事前に何の関係もなかった。"
+              },
+              {
+                "t": "p",
+                "x": "ChuはVarietyに対し、最初の小切手は「四桁の支払い」で、先週後半に三つのスタジオへ送ったと語った。PixarとA24の広報担当者はコメントを控えたが、A24の事情に詳しい人物は、同スタジオは小切手を受け取っておらず、同社とやり取りしたこともないと述べた。Ghibli作品の多くを配給するGKIDSは回答しなかった。"
+              },
+              {
+                "t": "p",
+                "x": "「スタイルそのものは著作権の対象にならない」とChuは言う。「彼ら［スタジオ］には、厳密に言えばこのどれも受け取る権利はない」。彼は最初の金銭的インセンティブがライセンス交渉の糸口になることを期待している。「対話のテーブルへの温かい招待だと思う」"
+              },
+              {
+                "t": "p",
+                "x": "支払いを断るスタジオは、代わりにVN上での自社の画風の使用をブロックでき、Chuはそうした要請に応じる方針だ。独立系クリエイターもVNで生成した作品を登録・ライセンスでき、VNがその作品が他者の生成物に影響を与えたと検出すれば、ロイヤルティを受け取れるようになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vidu S3可离线运行\n但许可证排除US",
-          "body": "Vidu S3数字人与视频编辑模型可在本地离线运行，但未经许可不得在US使用。",
-          "mini_headline": "Vidu S3可离线运行",
+          "headline": "Arcos Labs称\n已向片厂支付AI画风费",
+          "body": "该公司称已向Pixar、A24和Ghibli寄出四位数支票，但A24知情人士称从未收到。",
+          "mini_headline": "Arcos Labs的AI画风版税",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu发布了S3数字人和视频编辑的代码与权重，但附带地域和收入限制。开发者可在自己的硬件上离线运行数字人和编辑模型，但未经书面许可，许可证不适用于US及其他市场。拟议中的vLLM-Omni集成面向离线生成，仍在审核中，尚未合并。"
+                "x": "由Nelson Chu创办的初创公司Arcos Labs注意到，其generative-AI平台VN的用户正在创作受Disney旗下Pixar、Studio Ghibli和A24风格启发的图像和视频。它的应对方式是：为这些生成内容每月向上述片厂寄送支票——而此前与这些公司没有任何往来。"
+              },
+              {
+                "t": "p",
+                "x": "Chu告诉Variety，首批支票为“四位数的款项”，已于上周晚些时候寄给这三家片厂。Pixar和A24的发言人拒绝置评，不过一位了解A24内情的人士表示，该片厂没有收到任何支票，也从未与该公司有过接触。发行多部Ghibli影片的GKIDS未作回应。"
+              },
+              {
+                "t": "p",
+                "x": "“风格本身不受版权保护，”Chu说，“严格来说，他们［片厂］无权获得其中任何一部分。”他希望初期的经济激励能打开授权谈判的大门：“我认为这是热情地邀请对方坐到桌前展开对话。”"
+              },
+              {
+                "t": "p",
+                "x": "拒绝付款的片厂可以转而在VN上屏蔽对其风格的使用，Chu计划尊重此类请求。独立创作者也将能够登记并授权通过VN生成的作品，如果VN检测到其作品影响了他人的生成内容，就可以收取版税。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vidu S3 funciona sin conexión,\npero su licencia excluye a US",
-          "body": "Los modelos S3 de Vidu funcionan sin conexión en hardware local, pero la licencia veta su uso en US sin permiso.",
-          "mini_headline": "Vidu S3 funciona sin conexión",
+          "headline": "Arcos Labs dice que pagó a\nestudios por imitación con AI",
+          "body": "La firma dice que envió cheques de cuatro cifras a Pixar, A24 y Ghibli por copias con AI; una fuente de A24 lo niega.",
+          "mini_headline": "Las regalías por estilo AI de Arcos Labs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu publicó el código y los pesos de S3 para avatares y edición de video con límites geográficos y de ingresos. Los desarrolladores pueden ejecutar los modelos de avatar y edición sin conexión en su propio hardware, pero la licencia excluye a US y otros mercados sin permiso por escrito. La integración propuesta con vLLM-Omni es para generación sin conexión y sigue en revisión; no se ha fusionado."
+                "x": "Arcos Labs, una startup fundada por Nelson Chu, detectó que los usuarios de su plataforma de generative-AI, VN, creaban imágenes y videos inspirados en los estilos de Pixar, de Disney, Studio Ghibli y A24. Su respuesta: enviar cheques mensuales a esos estudios para compensar esas generaciones, sin ninguna relación previa con las compañías."
+              },
+              {
+                "t": "p",
+                "x": "Los primeros cheques fueron “pagos de cuatro cifras”, dijo Chu a Variety, y se enviaron a finales de la semana pasada a los tres estudios. Los representantes de Pixar y A24 declinaron hacer comentarios, aunque una persona conocedora del asunto en A24 dijo que el estudio no recibió ningún cheque y nunca ha tenido contacto con la empresa. GKIDS, que distribuye muchas películas de Ghibli, no respondió."
+              },
+              {
+                "t": "p",
+                "x": "“El estilo no está protegido por derechos de autor per se”, dijo Chu. “Técnicamente, ellos [los estudios] no tienen derecho a nada de esto”. Espera que un incentivo económico inicial abra conversaciones sobre licencias: “Creo que es una cálida invitación a sentarse a la mesa para conversar”."
+              },
+              {
+                "t": "p",
+                "x": "Los estudios que rechacen los pagos podrán, en cambio, bloquear el uso de sus estilos en VN, solicitudes que Chu planea respetar. Los creadores independientes también podrán registrar y licenciar obras generadas con VN y cobrar regalías si VN detecta que influyeron en las generaciones de otros."
               }
             ]
           }
@@ -785,73 +923,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
-          "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
-          "mini_headline": "Vidu S3 오프라인 구동",
+          "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
+          "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
+          "mini_headline": "Arcos Labs의 AI 화풍 로열티",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있지만, 라이선스는 서면 허가 없이는 US와 다른 시장을 제외한다. 제안된 vLLM-Omni 통합은 오프라인 생성용으로 아직 검토 중이며, 병합되지 않았다."
+                "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만드는 것을 알아챘다. 회사가 내놓은 답은 이 생성물에 대한 대가로 해당 스튜디오들에 매달 수표를 보내는 것이었다. 이들 회사와 사전 관계는 전혀 없었다."
+              },
+              {
+                "t": "p",
+                "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었으며 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 측 대변인은 언급을 거부했다. 다만 A24 내부 사정을 아는 한 관계자는 스튜디오가 수표를 받은 적이 없고 이 회사와 접촉한 적도 없다고 말했다. Ghibli 영화를 다수 배급하는 GKIDS는 응답하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 그는 초기의 금전적 유인이 라이선스 논의의 문을 열기를 바란다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
+              },
+              {
+                "t": "p",
+                "x": "지급을 거절하는 스튜디오는 대신 VN에서 자사 화풍 사용을 막을 수 있으며, Chu는 이런 요청을 따를 계획이다. 독립 창작자도 VN으로 생성한 작업물을 등록하고 라이선스할 수 있으며, VN이 그 작업물이 다른 사람의 생성물에 영향을 줬다고 감지하면 로열티를 받게 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vidu S3はローカル実行\nライセンスはUS除外",
-          "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
-          "mini_headline": "Vidu S3はオフラインで動く",
+          "headline": "Arcos Labs、\nAI画風の対価支払いを主張",
+          "body": "Pixar、A24、Ghibliに四桁の小切手を送ったとするが、A24側は否定している。",
+          "mini_headline": "Arcos LabsのAI画風ロイヤルティ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Viduが地域と収益の制限付きで、S3のアバター・映像編集のコードと重みを公開した。開発者はアバターと編集のモデルを自前のハードウェアでオフライン実行できるが、ライセンスは書面の許可がない限りUSなどの市場を除外する。提案中のvLLM-Omni統合はオフライン生成向けで、まだレビュー段階にあり、マージされていない。"
+                "x": "Nelson Chuが創業したスタートアップArcos Labsは、自社のgenerative-AIプラットフォームVNのユーザーが、DisneyのPixar、Studio Ghibli、A24の画風に着想を得た画像や動画を作っていることに気づいた。同社の答えは、こうした生成物の対価としてそれらのスタジオに毎月小切手を送ることだった。各社とは事前に何の関係もなかった。"
+              },
+              {
+                "t": "p",
+                "x": "ChuはVarietyに対し、最初の小切手は「四桁の支払い」で、先週後半に三つのスタジオへ送ったと語った。PixarとA24の広報担当者はコメントを控えたが、A24の事情に詳しい人物は、同スタジオは小切手を受け取っておらず、同社とやり取りしたこともないと述べた。Ghibli作品の多くを配給するGKIDSは回答しなかった。"
+              },
+              {
+                "t": "p",
+                "x": "「スタイルそのものは著作権の対象にならない」とChuは言う。「彼ら［スタジオ］には、厳密に言えばこのどれも受け取る権利はない」。彼は最初の金銭的インセンティブがライセンス交渉の糸口になることを期待している。「対話のテーブルへの温かい招待だと思う」"
+              },
+              {
+                "t": "p",
+                "x": "支払いを断るスタジオは、代わりにVN上での自社の画風の使用をブロックでき、Chuはそうした要請に応じる方針だ。独立系クリエイターもVNで生成した作品を登録・ライセンスでき、VNがその作品が他者の生成物に影響を与えたと検出すれば、ロイヤルティを受け取れるようになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vidu S3可离线运行\n但许可证排除US",
-          "body": "Vidu S3数字人与视频编辑模型可在本地离线运行，但未经许可不得在US使用。",
-          "mini_headline": "Vidu S3可离线运行",
+          "headline": "Arcos Labs称\n已向片厂支付AI画风费",
+          "body": "该公司称已向Pixar、A24和Ghibli寄出四位数支票，但A24知情人士称从未收到。",
+          "mini_headline": "Arcos Labs的AI画风版税",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu发布了S3数字人和视频编辑的代码与权重，但附带地域和收入限制。开发者可在自己的硬件上离线运行数字人和编辑模型，但未经书面许可，许可证不适用于US及其他市场。拟议中的vLLM-Omni集成面向离线生成，仍在审核中，尚未合并。"
+                "x": "由Nelson Chu创办的初创公司Arcos Labs注意到，其generative-AI平台VN的用户正在创作受Disney旗下Pixar、Studio Ghibli和A24风格启发的图像和视频。它的应对方式是：为这些生成内容每月向上述片厂寄送支票——而此前与这些公司没有任何往来。"
+              },
+              {
+                "t": "p",
+                "x": "Chu告诉Variety，首批支票为“四位数的款项”，已于上周晚些时候寄给这三家片厂。Pixar和A24的发言人拒绝置评，不过一位了解A24内情的人士表示，该片厂没有收到任何支票，也从未与该公司有过接触。发行多部Ghibli影片的GKIDS未作回应。"
+              },
+              {
+                "t": "p",
+                "x": "“风格本身不受版权保护，”Chu说，“严格来说，他们［片厂］无权获得其中任何一部分。”他希望初期的经济激励能打开授权谈判的大门：“我认为这是热情地邀请对方坐到桌前展开对话。”"
+              },
+              {
+                "t": "p",
+                "x": "拒绝付款的片厂可以转而在VN上屏蔽对其风格的使用，Chu计划尊重此类请求。独立创作者也将能够登记并授权通过VN生成的作品，如果VN检测到其作品影响了他人的生成内容，就可以收取版税。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vidu S3 funciona sin conexión,\npero su licencia excluye a US",
-          "body": "Los modelos S3 de Vidu funcionan sin conexión en hardware local, pero la licencia veta su uso en US sin permiso.",
-          "mini_headline": "Vidu S3 funciona sin conexión",
+          "headline": "Arcos Labs dice que pagó a\nestudios por imitación con AI",
+          "body": "La firma dice que envió cheques de cuatro cifras a Pixar, A24 y Ghibli por copias con AI; una fuente de A24 lo niega.",
+          "mini_headline": "Las regalías por estilo AI de Arcos Labs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+                "cap": "Nelson Chu"
               },
               {
                 "t": "p",
-                "x": "Vidu publicó el código y los pesos de S3 para avatares y edición de video con límites geográficos y de ingresos. Los desarrolladores pueden ejecutar los modelos de avatar y edición sin conexión en su propio hardware, pero la licencia excluye a US y otros mercados sin permiso por escrito. La integración propuesta con vLLM-Omni es para generación sin conexión y sigue en revisión; no se ha fusionado."
+                "x": "Arcos Labs, una startup fundada por Nelson Chu, detectó que los usuarios de su plataforma de generative-AI, VN, creaban imágenes y videos inspirados en los estilos de Pixar, de Disney, Studio Ghibli y A24. Su respuesta: enviar cheques mensuales a esos estudios para compensar esas generaciones, sin ninguna relación previa con las compañías."
+              },
+              {
+                "t": "p",
+                "x": "Los primeros cheques fueron “pagos de cuatro cifras”, dijo Chu a Variety, y se enviaron a finales de la semana pasada a los tres estudios. Los representantes de Pixar y A24 declinaron hacer comentarios, aunque una persona conocedora del asunto en A24 dijo que el estudio no recibió ningún cheque y nunca ha tenido contacto con la empresa. GKIDS, que distribuye muchas películas de Ghibli, no respondió."
+              },
+              {
+                "t": "p",
+                "x": "“El estilo no está protegido por derechos de autor per se”, dijo Chu. “Técnicamente, ellos [los estudios] no tienen derecho a nada de esto”. Espera que un incentivo económico inicial abra conversaciones sobre licencias: “Creo que es una cálida invitación a sentarse a la mesa para conversar”."
+              },
+              {
+                "t": "p",
+                "x": "Los estudios que rechacen los pagos podrán, en cambio, bloquear el uso de sus estilos en VN, solicitudes que Chu planea respetar. Los creadores independientes también podrán registrar y licenciar obras generadas con VN y cobrar regalías si VN detecta que influyeron en las generaciones de otros."
               }
             ]
           }
@@ -859,15 +1049,15 @@
       }
     },
     {
-      "id": "holywater-tech-pictures",
+      "id": "microdrama-ai-shift-reelshort",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
-      "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
-      "mini_headline": "Holywater, AI 스튜디오 출범",
+      "headline": "마이크로드라마 플랫폼\nAI-generated로",
+      "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
+      "mini_headline": "마이크로드라마, AI 시리즈로 선회",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+      "source": "TheWrap",
+      "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -875,149 +1065,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+            "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+            "cap": "마이크로드라마 산업은 어느 때보다 커졌을지 몰라도, 급성장을 이끈 배우·스태프·지원 인력의 기회는 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
           },
           {
             "t": "p",
-            "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐다고 말했다. Fox의 카탈로그에서 세로형 포맷으로 옮길 작품도 찾는 중이라고 했다."
+            "x": "탤런트 매니저 Jordan Holtzer는 세로형 시리즈 업계의 실사 제작이 지난 한 해 약 80% 줄었다고 추정한다. Owl & Co 자료를 보면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 빈자리는 AI 제작물이 빠르게 채웠다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+            "cap": "마이크로드라마 실사 제작은 2026년 하반기 들어 감소했다 (Chart by Tess Patton)"
           },
           {
             "t": "p",
-            "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 새로 띄우는 한편, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객에게 줄 시리즈, 영화, 숏폼 콘텐츠를 개발한다. 세로형 엔터테인먼트는 물론 가로형, 브랜디드, IP-driven 작업까지 아우른다."
+            "x": "ReelShort, GoodShort, DramaBox 등 China에 본거지를 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략의 축을 AI-generated 콘텐츠로 옮겼다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000까지 들기도 하지만, AI로는 $60,000에서 $100,000면 충분하다."
           },
           {
             "t": "p",
-            "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”로 꼽으면서도 시장은 중국이 쥐고 있다고 했다."
+            "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마에 올랐다. Owl & Co 집계로는 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 내놓은 작품의 약 67%가 AI-generated였다. 첫 분기 3%에서 크게 뛰었다."
+          },
+          {
+            "t": "p",
+            "x": "배우들은 주연 출연료가 50% 깎였다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Holywater opens an AI studio\nfor series, films and shorts",
-          "body": "Microdrama platform Holywater launched Holywater Tech Pictures to make AI series and films for My Muse and others.",
-          "mini_headline": "Holywater opens an AI studio",
+          "headline": "Microdrama platforms turn\nto AI-generated series",
+          "body": "ReelShort, GoodShort and DramaBox are moving to AI-generated series as live-action vertical shoots dry up for crews.",
+          "mini_headline": "Microdramas pivot to AI series",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "The microdrama industry may be bigger than ever, but for the actors, crew members and other support staff who helped fuel its rapid rise, the opportunities are starting to dry up. (Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Just over a year after Fox took a minority stake in Ukrainian vertical video company Holywater and pledged 200 titles for its My Drama platform, the pair have made 40 of those shows. Holywater boss Bogdan Nesvit said conversations have begun over a feature film version of hit series Secret Society, which has generated more than 50 million views on social platforms, and that Fox’s catalogue is being mined for vertical formats."
+                "x": "Live-action production in the vertical series industry has fallen by an estimated 80% over the past year, according to talent manager Jordan Holtzer. Data from Owl & Co found that ReelShort, DramaBox and DramaWave’s live-action titles fell nearly 70% from July to November, with a sharp rise in AI productions in their stead."
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "Live-action production for microdramas declined in the second half of 2026 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadline reveals Holywater has launched an AI content studio and exited AI-assisted VFX firm Jeynix, which it bought earlier this year. Holywater Tech Pictures will use generative AI to develop series, films and short-form content for both the in-house My Muse platform and third parties, across vertical entertainment, horizontal, and branded and IP-driven work."
+                "x": "Several leading Chinese-based microdrama companies, including ReelShort, GoodShort and DramaBox, have shifted their monetization strategy to AI-generated content. A live-action microdrama could cost $100,000 to $250,000 for a 10-day shoot, where AI can cost just $60,000 to $100,000."
               },
               {
                 "t": "p",
-                "x": "“We realized that our AI production capabilities are strong and that there’s significant market demand for hybrid or AI production,” Nesvit said. “If you’re a studio considering AI production or looking for distribution, come to us; you can commission work and bring us your IP.” He called AI “the biggest shift” in microdrama this past year, while saying the market is dominated by China."
+                "x": "ReelShort’s AI-generated “The Great and Powerful Genie” was the most watched microdrama title in the third quarter with 632 million minutes-viewed. Owl & Co found roughly 67% of films released by leading microdrama apps outside China in Q3 2026 were AI-generated, up from just 3% in the first quarter."
+              },
+              {
+                "t": "p",
+                "x": "Actors say rates for leading roles have fallen by 50%. “AI shows are performing very well on these platforms, but they’re not sticking,” Holtzer said."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
-          "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
-          "mini_headline": "Holywater, AI 스튜디오 출범",
+          "headline": "마이크로드라마 플랫폼\nAI-generated로",
+          "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
+          "mini_headline": "마이크로드라마, AI 시리즈로 선회",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "마이크로드라마 산업은 어느 때보다 커졌을지 몰라도, 급성장을 이끈 배우·스태프·지원 인력의 기회는 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐다고 말했다. Fox의 카탈로그에서 세로형 포맷으로 옮길 작품도 찾는 중이라고 했다."
+                "x": "탤런트 매니저 Jordan Holtzer는 세로형 시리즈 업계의 실사 제작이 지난 한 해 약 80% 줄었다고 추정한다. Owl & Co 자료를 보면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 빈자리는 AI 제작물이 빠르게 채웠다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "마이크로드라마 실사 제작은 2026년 하반기 들어 감소했다 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 새로 띄우는 한편, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객에게 줄 시리즈, 영화, 숏폼 콘텐츠를 개발한다. 세로형 엔터테인먼트는 물론 가로형, 브랜디드, IP-driven 작업까지 아우른다."
+                "x": "ReelShort, GoodShort, DramaBox 등 China에 본거지를 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략의 축을 AI-generated 콘텐츠로 옮겼다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000까지 들기도 하지만, AI로는 $60,000에서 $100,000면 충분하다."
               },
               {
                 "t": "p",
-                "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”로 꼽으면서도 시장은 중국이 쥐고 있다고 했다."
+                "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마에 올랐다. Owl & Co 집계로는 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 내놓은 작품의 약 67%가 AI-generated였다. 첫 분기 3%에서 크게 뛰었다."
+              },
+              {
+                "t": "p",
+                "x": "배우들은 주연 출연료가 50% 깎였다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Holywaterが新設\nAIシリーズ・映画スタジオ",
-          "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
-          "mini_headline": "HolywaterがAIスタジオ設立",
+          "headline": "マイクロドラマ各社が\nAI-generatedへ",
+          "body": "ReelShortなどが実写の縦型撮影を減らし、AI生成シリーズへ移行している。",
+          "mini_headline": "マイクロドラマ、AIシリーズへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "マイクロドラマ産業はかつてなく大きくなっているかもしれないが、その急成長を支えた俳優やスタッフ、サポート要員にとって、仕事の機会は減り始めている。(Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Foxがウクライナの縦型動画企業Holywaterに少数出資し、同社のMy Dramaプラットフォーム向けに200作品を約束してから一年あまりで、両社はそのうち40作品を制作した。Holywaterの代表Bogdan Nesvitによると、ソーシャルプラットフォームで5000万回以上再生されたヒットシリーズSecret Societyの長編映画化に向けた話し合いが始まっており、Foxのカタログから縦型フォーマットに向く作品の掘り起こしも進んでいる。"
+                "x": "タレントマネージャーのJordan Holtzerによると、縦型シリーズ業界の実写制作は過去一年で推定80%減少した。Owl & Coのデータでは、ReelShort、DramaBox、DramaWaveの実写作品は七月から十一月にかけて70%近く減り、代わりにAI制作が急増した。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "マイクロドラマの実写制作は2026年下半期に減少した (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadlineの報道によると、HolywaterはAIコンテンツスタジオを立ち上げ、今年初めに買収したAI-assistedのVFX企業Jeynixからは撤退した。Holywater Tech Picturesは生成AIを使い、自社のMy Museプラットフォームと外部向けに、シリーズ、映画、ショートフォームを開発する。対象は縦型エンタメ、横型、ブランデッドやIP-drivenの作品に及ぶ。"
+                "x": "ReelShort、GoodShort、DramaBoxをはじめ、China拠点の大手マイクロドラマ企業数社が、収益化戦略をAI-generatedコンテンツへと切り替えた。実写のマイクロドラマは10日間の撮影で$100,000から$250,000かかることがあるが、AIなら$60,000から$100,000で済む。"
               },
               {
                 "t": "p",
-                "x": "Nesvitは「当社のAI制作能力は高く、ハイブリッドやAI制作への市場需要が大きいと気づいた」と述べ、「AI制作を検討している、あるいは配給先を探しているスタジオは、当社に来てほしい。制作を依頼し、IPを持ち込むことができる」と語った。AIをこの一年のマイクロドラマにおける「最大の変化」と呼ぶ一方、市場は中国が支配しているとも述べた。"
+                "x": "ReelShortのAI-generated作品「The Great and Powerful Genie」は視聴時間632M 分で、第三四半期に最も視聴されたマイクロドラマとなった。Owl & Coによると、Q3 2026にChina以外で大手マイクロドラマアプリが公開した作品の約67%がAI-generatedで、第一四半期のわずか3%から急増した。"
+              },
+              {
+                "t": "p",
+                "x": "俳優たちによると、主役の出演料は50%下がった。「AI作品はこれらのプラットフォームで非常によく見られているが、定着はしていない」とHoltzerは語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Holywater新设\nAI剧集·电影·短片工作室",
-          "body": "Holywater Tech Pictures将为My Muse等平台制作AI剧集与电影。",
-          "mini_headline": "Holywater成立AI工作室",
+          "headline": "微短剧平台纷纷转向\nAI-generated剧集",
+          "body": "竖屏实拍渐少，ReelShort、GoodShort和DramaBox转向AI剧集。",
+          "mini_headline": "微短剧转向AI剧集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "微短剧行业的规模或许前所未有，但对于推动其迅速崛起的演员、剧组人员和其他幕后人员来说，机会正开始枯竭。(Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Fox入股乌克兰竖屏视频公司Holywater成为少数股东，并为其My Drama平台承诺200部作品，一年多后，双方已完成其中40部。Holywater负责人Bogdan Nesvit表示，热门剧集Secret Society在社交平台上播放量已超过5000万次，其电影长片版本的洽谈已经启动，Fox的片库也正被挖掘改编为竖屏格式。"
+                "x": "据艺人经纪人Jordan Holtzer称，竖屏剧集行业的实拍制作在过去一年估计下降了80%。Owl & Co的数据显示，从七月到十一月，ReelShort、DramaBox和DramaWave的实拍作品下降了近70%，取而代之的是AI制作的大幅增长。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "微短剧实拍制作在2026年下半年下滑 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "据Deadline报道，Holywater已成立一家AI内容工作室，并退出了今年早些时候收购的AI-assisted VFX公司Jeynix。Holywater Tech Pictures将利用生成式AI，为自有平台My Muse及第三方开发剧集、电影和短内容，涵盖竖屏娱乐、横屏，以及品牌和IP-driven作品。"
+                "x": "包括ReelShort、GoodShort和DramaBox在内，多家总部位于China的头部微短剧公司已将变现策略转向AI-generated内容。一部实拍微短剧10天的拍摄可能花费$100,000至$250,000，而AI只需$60,000至$100,000。"
               },
               {
                 "t": "p",
-                "x": "Nesvit说：“我们意识到自己的AI制作能力很强，市场对混合或AI制作的需求也很大。”“如果你是一家考虑AI制作或寻找发行渠道的工作室，欢迎来找我们；你可以委托我们制作，也可以把你的IP带来。”他称AI是过去一年微短剧领域“最大的变化”，同时表示这个市场由中国主导。"
+                "x": "ReelShort的AI-generated作品《The Great and Powerful Genie》以632M 分钟的观看时长，成为第三季度观看量最高的微短剧。Owl & Co发现，Q3 2026在China以外，头部微短剧应用发布的作品中约67%为AI-generated，而第一季度仅为3%。"
+              },
+              {
+                "t": "p",
+                "x": "演员们表示，主角片酬已下降50%。Holtzer说：“AI剧在这些平台上表现非常好，但并不持久。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Holywater abre un estudio de AI\npara series, cine y cortos",
-          "body": "Holywater lanzó Holywater Tech Pictures para crear series y películas con AI para My Muse y otros.",
-          "mini_headline": "Holywater abre un estudio de AI",
+          "headline": "Plataformas de microdramas\ngiran hacia series AI-generated",
+          "body": "ReelShort, GoodShort y DramaBox pasan a series generadas con AI a medida que escasean los rodajes verticales reales.",
+          "mini_headline": "Los microdramas giran hacia la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "La industria del microdrama puede ser más grande que nunca, pero para los actores, los miembros del equipo técnico y el resto del personal de apoyo que impulsaron su rápido ascenso, las oportunidades empiezan a escasear. (Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Poco más de un año después de que Fox tomara una participación minoritaria en la empresa ucraniana de video vertical Holywater y se comprometiera a 200 títulos para su plataforma My Drama, ambas han producido 40 de esas series. El director de Holywater, Bogdan Nesvit, dijo que han comenzado las conversaciones sobre una versión en largometraje de la exitosa serie Secret Society, que supera los 50 millones de visualizaciones en redes sociales, y que el catálogo de Fox se está explorando para formatos verticales."
+                "x": "Se estima que la producción de acción real en la industria de series verticales cayó un 80% en el último año, según el representante de talento Jordan Holtzer. Datos de Owl & Co muestran que los títulos de acción real de ReelShort, DramaBox y DramaWave cayeron casi un 70% de julio a noviembre, con un fuerte aumento de las producciones con AI en su lugar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "La producción de microdramas de acción real cayó en la segunda mitad de 2026 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadline revela que Holywater ha lanzado un estudio de contenido con AI y se ha desprendido de Jeynix, empresa de VFX AI-assisted que compró a principios de este año. Holywater Tech Pictures usará AI generativa para desarrollar series, películas y contenido de formato corto tanto para su plataforma My Muse como para terceros, en entretenimiento vertical, horizontal y proyectos de marca e IP-driven."
+                "x": "Varias de las principales empresas de microdramas con sede en China, entre ellas ReelShort, GoodShort y DramaBox, han trasladado su estrategia de monetización al contenido AI-generated. Un microdrama de acción real puede costar entre $100,000 y $250,000 por un rodaje de 10 días, mientras que con AI puede costar solo entre $60,000 y $100,000."
               },
               {
                 "t": "p",
-                "x": "“Nos dimos cuenta de que nuestras capacidades de producción con AI son sólidas y de que existe una demanda de mercado significativa de producción híbrida o con AI”, dijo Nesvit. “Si eres un estudio que se plantea producir con AI o busca distribución, ven a nosotros; puedes encargarnos trabajo y traernos tu IP”. Calificó la AI como “el mayor cambio” del microdrama en el último año, aunque señaló que el mercado está dominado por China."
+                "x": "La serie AI-generated de ReelShort “The Great and Powerful Genie” fue el microdrama más visto del tercer trimestre, con 632 millones de minutos vistos. Owl & Co determinó que alrededor del 67% de las películas lanzadas por las principales apps de microdramas fuera de China en el Q3 2026 fueron AI-generated, frente a solo el 3% del primer trimestre."
+              },
+              {
+                "t": "p",
+                "x": "Los actores dicen que las tarifas de los papeles protagonistas han caído un 50%. “Las series con AI funcionan muy bien en estas plataformas, pero no perduran”, dijo Holtzer."
               }
             ]
           }
@@ -1025,105 +1275,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
-          "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
-          "mini_headline": "Holywater, AI 스튜디오 설립",
+          "headline": "마이크로드라마 플랫폼\nAI-generated로",
+          "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
+          "mini_headline": "마이크로드라마, AI 시리즈로 선회",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "마이크로드라마 산업은 그 어느 때보다 커졌을지 모르지만, 이 산업의 급성장을 이끈 배우와 스태프, 지원 인력에게는 기회가 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에, 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐고, Fox의 카탈로그에서 세로형 포맷으로 옮길 작품을 찾고 있다고 말했다."
+                "x": "탤런트 매니저 Jordan Holtzer에 따르면, 세로형 시리즈 업계의 실사 제작은 지난 한 해 동안 약 80% 줄어든 것으로 추정된다. Owl & Co 자료에 따르면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 그 자리를 AI 제작물이 빠르게 채웠다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "마이크로드라마 실사 제작은 2026년 하반기에 줄었다 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 출범시키고, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객을 위한 시리즈, 영화, 숏폼 콘텐츠를 개발하며, 세로형 엔터테인먼트와 가로형, 브랜디드 및 IP-driven 작업을 모두 아우른다."
+                "x": "ReelShort, GoodShort, DramaBox 등 China에 기반을 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략을 AI-generated 콘텐츠로 바꿨다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000가 들 수 있지만, AI로는 $60,000에서 $100,000면 된다."
               },
               {
                 "t": "p",
-                "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”라고 부르면서도, 시장은 중국이 장악하고 있다고 말했다."
+                "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마였다. Owl & Co에 따르면 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 공개한 작품의 약 67%가 AI-generated였다. 첫 분기의 3%에서 크게 늘어난 수치다."
+              },
+              {
+                "t": "p",
+                "x": "배우들은 주연 출연료가 50% 떨어졌다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Holywaterが新設\nAIシリーズ・映画スタジオ",
-          "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
-          "mini_headline": "HolywaterがAIスタジオ設立",
+          "headline": "マイクロドラマ各社が\nAI-generatedへ",
+          "body": "ReelShortなどが実写の縦型撮影を減らし、AI生成シリーズへ移行している。",
+          "mini_headline": "マイクロドラマ、AIシリーズへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "マイクロドラマ産業はかつてなく大きくなっているかもしれないが、その急成長を支えた俳優やスタッフ、サポート要員にとって、仕事の機会は減り始めている。(Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Foxがウクライナの縦型動画企業Holywaterに少数出資し、同社のMy Dramaプラットフォーム向けに200作品を約束してから一年あまりで、両社はそのうち40作品を制作した。Holywaterの代表Bogdan Nesvitによると、ソーシャルプラットフォームで5000万回以上再生されたヒットシリーズSecret Societyの長編映画化に向けた話し合いが始まっており、Foxのカタログから縦型フォーマットに向く作品の掘り起こしも進んでいる。"
+                "x": "タレントマネージャーのJordan Holtzerによると、縦型シリーズ業界の実写制作は過去一年で推定80%減少した。Owl & Coのデータでは、ReelShort、DramaBox、DramaWaveの実写作品は七月から十一月にかけて70%近く減り、代わりにAI制作が急増した。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "マイクロドラマの実写制作は2026年下半期に減少した (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadlineの報道によると、HolywaterはAIコンテンツスタジオを立ち上げ、今年初めに買収したAI-assistedのVFX企業Jeynixからは撤退した。Holywater Tech Picturesは生成AIを使い、自社のMy Museプラットフォームと外部向けに、シリーズ、映画、ショートフォームを開発する。対象は縦型エンタメ、横型、ブランデッドやIP-drivenの作品に及ぶ。"
+                "x": "ReelShort、GoodShort、DramaBoxをはじめ、China拠点の大手マイクロドラマ企業数社が、収益化戦略をAI-generatedコンテンツへと切り替えた。実写のマイクロドラマは10日間の撮影で$100,000から$250,000かかることがあるが、AIなら$60,000から$100,000で済む。"
               },
               {
                 "t": "p",
-                "x": "Nesvitは「当社のAI制作能力は高く、ハイブリッドやAI制作への市場需要が大きいと気づいた」と述べ、「AI制作を検討している、あるいは配給先を探しているスタジオは、当社に来てほしい。制作を依頼し、IPを持ち込むことができる」と語った。AIをこの一年のマイクロドラマにおける「最大の変化」と呼ぶ一方、市場は中国が支配しているとも述べた。"
+                "x": "ReelShortのAI-generated作品「The Great and Powerful Genie」は視聴時間632M 分で、第三四半期に最も視聴されたマイクロドラマとなった。Owl & Coによると、Q3 2026にChina以外で大手マイクロドラマアプリが公開した作品の約67%がAI-generatedで、第一四半期のわずか3%から急増した。"
+              },
+              {
+                "t": "p",
+                "x": "俳優たちによると、主役の出演料は50%下がった。「AI作品はこれらのプラットフォームで非常によく見られているが、定着はしていない」とHoltzerは語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Holywater新设\nAI剧集·电影·短片工作室",
-          "body": "Holywater Tech Pictures将为My Muse等平台制作AI剧集与电影。",
-          "mini_headline": "Holywater成立AI工作室",
+          "headline": "微短剧平台纷纷转向\nAI-generated剧集",
+          "body": "竖屏实拍渐少，ReelShort、GoodShort和DramaBox转向AI剧集。",
+          "mini_headline": "微短剧转向AI剧集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "微短剧行业的规模或许前所未有，但对于推动其迅速崛起的演员、剧组人员和其他幕后人员来说，机会正开始枯竭。(Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Fox入股乌克兰竖屏视频公司Holywater成为少数股东，并为其My Drama平台承诺200部作品，一年多后，双方已完成其中40部。Holywater负责人Bogdan Nesvit表示，热门剧集Secret Society在社交平台上播放量已超过5000万次，其电影长片版本的洽谈已经启动，Fox的片库也正被挖掘改编为竖屏格式。"
+                "x": "据艺人经纪人Jordan Holtzer称，竖屏剧集行业的实拍制作在过去一年估计下降了80%。Owl & Co的数据显示，从七月到十一月，ReelShort、DramaBox和DramaWave的实拍作品下降了近70%，取而代之的是AI制作的大幅增长。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "微短剧实拍制作在2026年下半年下滑 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "据Deadline报道，Holywater已成立一家AI内容工作室，并退出了今年早些时候收购的AI-assisted VFX公司Jeynix。Holywater Tech Pictures将利用生成式AI，为自有平台My Muse及第三方开发剧集、电影和短内容，涵盖竖屏娱乐、横屏，以及品牌和IP-driven作品。"
+                "x": "包括ReelShort、GoodShort和DramaBox在内，多家总部位于China的头部微短剧公司已将变现策略转向AI-generated内容。一部实拍微短剧10天的拍摄可能花费$100,000至$250,000，而AI只需$60,000至$100,000。"
               },
               {
                 "t": "p",
-                "x": "Nesvit说：“我们意识到自己的AI制作能力很强，市场对混合或AI制作的需求也很大。”“如果你是一家考虑AI制作或寻找发行渠道的工作室，欢迎来找我们；你可以委托我们制作，也可以把你的IP带来。”他称AI是过去一年微短剧领域“最大的变化”，同时表示这个市场由中国主导。"
+                "x": "ReelShort的AI-generated作品《The Great and Powerful Genie》以632M 分钟的观看时长，成为第三季度观看量最高的微短剧。Owl & Co发现，Q3 2026在China以外，头部微短剧应用发布的作品中约67%为AI-generated，而第一季度仅为3%。"
+              },
+              {
+                "t": "p",
+                "x": "演员们表示，主角片酬已下降50%。Holtzer说：“AI剧在这些平台上表现非常好，但并不持久。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Holywater abre un estudio de AI\npara series, cine y cortos",
-          "body": "Holywater lanzó Holywater Tech Pictures para crear series y películas con AI para My Muse y otros.",
-          "mini_headline": "Holywater abre un estudio de AI",
+          "headline": "Plataformas de microdramas\ngiran hacia series AI-generated",
+          "body": "ReelShort, GoodShort y DramaBox pasan a series generadas con AI a medida que escasean los rodajes verticales reales.",
+          "mini_headline": "Los microdramas giran hacia la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+                "cap": "La industria del microdrama puede ser más grande que nunca, pero para los actores, los miembros del equipo técnico y el resto del personal de apoyo que impulsaron su rápido ascenso, las oportunidades empiezan a escasear. (Credit: Christopher Smith/TheWrap)"
               },
               {
                 "t": "p",
-                "x": "Poco más de un año después de que Fox tomara una participación minoritaria en la empresa ucraniana de video vertical Holywater y se comprometiera a 200 títulos para su plataforma My Drama, ambas han producido 40 de esas series. El director de Holywater, Bogdan Nesvit, dijo que han comenzado las conversaciones sobre una versión en largometraje de la exitosa serie Secret Society, que supera los 50 millones de visualizaciones en redes sociales, y que el catálogo de Fox se está explorando para formatos verticales."
+                "x": "Se estima que la producción de acción real en la industria de series verticales cayó un 80% en el último año, según el representante de talento Jordan Holtzer. Datos de Owl & Co muestran que los títulos de acción real de ReelShort, DramaBox y DramaWave cayeron casi un 70% de julio a noviembre, con un fuerte aumento de las producciones con AI en su lugar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+                "cap": "La producción de microdramas de acción real cayó en la segunda mitad de 2026 (Chart by Tess Patton)"
               },
               {
                 "t": "p",
-                "x": "Deadline revela que Holywater ha lanzado un estudio de contenido con AI y se ha desprendido de Jeynix, empresa de VFX AI-assisted que compró a principios de este año. Holywater Tech Pictures usará AI generativa para desarrollar series, películas y contenido de formato corto tanto para su plataforma My Muse como para terceros, en entretenimiento vertical, horizontal y proyectos de marca e IP-driven."
+                "x": "Varias de las principales empresas de microdramas con sede en China, entre ellas ReelShort, GoodShort y DramaBox, han trasladado su estrategia de monetización al contenido AI-generated. Un microdrama de acción real puede costar entre $100,000 y $250,000 por un rodaje de 10 días, mientras que con AI puede costar solo entre $60,000 y $100,000."
               },
               {
                 "t": "p",
-                "x": "“Nos dimos cuenta de que nuestras capacidades de producción con AI son sólidas y de que existe una demanda de mercado significativa de producción híbrida o con AI”, dijo Nesvit. “Si eres un estudio que se plantea producir con AI o busca distribución, ven a nosotros; puedes encargarnos trabajo y traernos tu IP”. Calificó la AI como “el mayor cambio” del microdrama en el último año, aunque señaló que el mercado está dominado por China."
+                "x": "La serie AI-generated de ReelShort “The Great and Powerful Genie” fue el microdrama más visto del tercer trimestre, con 632 millones de minutos vistos. Owl & Co determinó que alrededor del 67% de las películas lanzadas por las principales apps de microdramas fuera de China en el Q3 2026 fueron AI-generated, frente a solo el 3% del primer trimestre."
+              },
+              {
+                "t": "p",
+                "x": "Los actores dicen que las tarifas de los papeles protagonistas han caído un 50%. “Las series con AI funcionan muy bien en estas plataformas, pero no perduran”, dijo Holtzer."
               }
             ]
           }
@@ -1131,15 +1421,15 @@
       }
     },
     {
-      "id": "trueshort-goodwatch-kids",
+      "id": "legend-lore-audience-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
-      "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
-      "mini_headline": "TrueShort의 AI 키즈 플랫폼",
+      "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
+      "body": "내년 나오는 Legend는 카메오 대사를 늘릴지 같은 관객 반응을 내다본다.",
+      "mini_headline": "Legend, 관객 반응을 예측",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1147,155 +1437,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-            "cap": "Goodwatch 팀"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+            "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
           },
           {
             "t": "p",
-            "x": "TrueShort는 Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼이다. 이 회사는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동용 애니메이션 기반 플랫폼 Goodwatch는 화요일 오리지널 쇼 아홉 편, 에피소드 100편으로 문을 열고, 4월까지 에피소드가 300편으로 늘어날 것으로 본다."
+            "x": "New York에서 활동하는 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년에 나온다. Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 팬 콘텐츠를 샅샅이 훑은 뒤 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 만한 결과를 추려 내는 게 목표다."
           },
           {
             "t": "p",
-            "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월 출범 이후 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했고, 앱 유료 구독자는 50,000명이라고 밝혔다."
+            "x": "가령 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분짜리 출연 장면을 넣으면, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 가늠해 볼 수 있다. Legend는 AI로 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 파고든다."
           },
           {
             "t": "p",
-            "x": "45명 규모의 Los Angeles 팀은 최고 크리에이티브 책임자 Hayden Schwartz가 이끈다. Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 꾸렸다. 이들은 “크리에이티브 포드” 단위로 일하며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝낸다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
+            "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드에는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 참여했다. Legend와 소비자용 제품 Lore가 지금까지 모은 자금은 $2.5M 이고 직원은 네 명이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "TrueShort unveils Goodwatch\nfor kids' AI streaming",
-          "body": "The Hollywood-backed AI studio unveiled Goodwatch for kids, saying the next Disney or Netflix will come out of AI.",
-          "mini_headline": "TrueShort's AI kids' platform",
+          "headline": "Legend aims to predict how\naudiences react to characters",
+          "body": "Legend, launching next year, aims to predict how audiences react to characters, like whether a cameo needs more lines.",
+          "mini_headline": "Legend forecasts audience reactions",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "The Goodwatch team"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Zehra Naqvi, founder of Lore and Legend."
               },
               {
                 "t": "p",
-                "x": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it’s found the AI version of Netflix for kids. Goodwatch, an animation-based platform for children aged 2 through 12, launches on Tuesday with 100 episodes across nine original shows and expects to hit 300 episodes by April."
+                "x": "Legend, the brainchild of New York-based Gen Z founder Zehra Naqvi, aims when it launches next year to comb through fan content across Reddit, social sites, fanfiction platforms like AO3, Etsy and potentially AI agent conversations, then distill findings that could influence castings, greenlights, script twists and even dialogue."
               },
               {
                 "t": "p",
-                "x": "“The next Disney or Netflix is going to come out of AI, and it’s going to be built by artists who use technology to make better stories, not just faster ones,” said CEO and founder Nate Tepper. TrueShort launched in February, has raised $17 million from investors including Jeffrey Katzenberg, and says its app has 50,000 paid subscribers."
+                "x": "A two-minute appearance by a character in Marvel’s upcoming Avengers: Doomsday, for instance, could be put through the tool to see how different people will react and whether the character should get more lines in future films. Legend uses AI to unpack very specific layers of fandom rather than overall trends."
               },
               {
                 "t": "p",
-                "x": "The 45-person Los Angeles team, run by chief creative officer Hayden Schwartz, mixes Disney, Nickelodeon and Cartoon Network veterans with recent graduates, working in “creative pods” that take a show from idea to completion within ten days using its proprietary TrueStudios software. Goodwatch costs $14.99 a month on Roku TV, tablets, iPhone and Android."
+                "x": "“Studio executives need more data than this,” says Naqvi, 27. Investors in Lore’s angel round include Diana Williams, David Goyer, Range Media Partners’ Kai Gayoso and Reid Hoffman-chaired Village Global. Legend and its consumer product Lore have raised $2.5 million to date and have four employees."
               }
             ]
           }
         },
         "ko": {
-          "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
-          "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
-          "mini_headline": "TrueShort의 AI 키즈 플랫폼",
+          "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
+          "body": "내년 나오는 Legend는 카메오 대사를 늘릴지 같은 관객 반응을 내다본다.",
+          "mini_headline": "Legend, 관객 반응을 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatch 팀"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
               },
               {
                 "t": "p",
-                "x": "TrueShort는 Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼이다. 이 회사는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동용 애니메이션 기반 플랫폼 Goodwatch는 화요일 오리지널 쇼 아홉 편, 에피소드 100편으로 문을 열고, 4월까지 에피소드가 300편으로 늘어날 것으로 본다."
+                "x": "New York에서 활동하는 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년에 나온다. Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 팬 콘텐츠를 샅샅이 훑은 뒤 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 만한 결과를 추려 내는 게 목표다."
               },
               {
                 "t": "p",
-                "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월 출범 이후 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했고, 앱 유료 구독자는 50,000명이라고 밝혔다."
+                "x": "가령 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분짜리 출연 장면을 넣으면, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 가늠해 볼 수 있다. Legend는 AI로 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 파고든다."
               },
               {
                 "t": "p",
-                "x": "45명 규모의 Los Angeles 팀은 최고 크리에이티브 책임자 Hayden Schwartz가 이끈다. Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 꾸렸다. 이들은 “크리에이티브 포드” 단위로 일하며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝낸다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
+                "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드에는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 참여했다. Legend와 소비자용 제품 Lore가 지금까지 모은 자금은 $2.5M 이고 직원은 네 명이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TrueShortのAI\n子ども向けGoodwatch",
-          "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
-          "mini_headline": "TrueShortのAIキッズ配信",
+          "headline": "Legend、観客の\nキャラクターへの反応を予測",
+          "body": "来年始動のLegendは、カメオの台詞を増やすべきかなど観客の反応を予測する。",
+          "mini_headline": "Legend、観客の反応を予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatchのチーム"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "LoreとLegendの創業者、Zehra Naqvi。"
               },
               {
                 "t": "p",
-                "x": "Hollywoodのベテランが支援するAI-nativeの映画スタジオ兼ストリーミングプラットフォームTrueShortは、子ども向けのAI版Netflixを見つけたと考えている。2歳から12歳の子どもを対象にしたアニメーション中心のプラットフォームGoodwatchは、火曜日に九つのオリジナル番組、計100エピソードでスタートし、4月までに300エピソードに達する見込みだ。"
+                "x": "New Yorkを拠点とするGen Z世代の創業者Zehra Naqviが構想したLegendは、来年のローンチ後、Reddit、ソーシャルサイト、AO3のようなファンフィクションのプラットフォーム、Etsy、さらにはAIエージェントとの会話にまで及ぶファンコンテンツを精査し、キャスティング、企画承認、脚本の展開、さらには台詞にまで影響しうる知見を抽出することを目指している。"
               },
               {
                 "t": "p",
-                "x": "CEOで創業者のNate Tepperは「次のDisneyやNetflixはAIから生まれる。それを築くのは、技術を使って単に速いだけでなく、より良い物語をつくるアーティストだ」と語った。TrueShortは2月に始動し、Jeffrey Katzenbergらの投資家から1700万ドルを調達しており、アプリの有料会員は50,000人だという。"
+                "x": "例えば、Marvelの公開予定作Avengers: Doomsdayに登場するあるキャラクターの二分間の出演をこのツールにかけ、人々がどう反応するか、今後の作品でそのキャラクターにもっと台詞を与えるべきかを探ることができる。LegendはAIを使い、全体的なトレンドではなく、ファンダムの非常に具体的な層を読み解く。"
               },
               {
                 "t": "p",
-                "x": "チーフクリエイティブオフィサーのHayden Schwartzが率いるLos Angelesの45人のチームは、Disney、Nickelodeon、Cartoon Network出身のベテランと新卒者が混在し、独自ソフトTrueStudiosを使って番組をアイデアから十日以内で完成させる「クリエイティブポッド」単位で動く。GoodwatchはRoku TV、タブレット、iPhone、Androidで月額$14.99である。"
+                "x": "「スタジオの幹部にはこれ以上のデータが必要だ」と27歳のNaqviは言う。Loreのエンジェルラウンドの投資家には、Diana Williams、David Goyer、Range Media PartnersのKai Gayoso、Reid Hoffmanが会長を務めるVillage Globalが名を連ねる。Legendとその消費者向け製品Loreはこれまでに$2.5M を調達し、従業員は四人だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TrueShort推出儿童\nAI流媒体Goodwatch",
-          "body": "AI工作室推出儿童平台Goodwatch，称下一个Disney或Netflix将出自AI。",
-          "mini_headline": "TrueShort的AI儿童平台",
+          "headline": "Legend欲预测观众\n对角色的反应",
+          "body": "明年上线的Legend旨在预测观众对角色的反应，比如客串角色是否需要更多台词。",
+          "mini_headline": "Legend预测观众反应",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatch团队"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Lore与Legend的创始人Zehra Naqvi。"
               },
               {
                 "t": "p",
-                "x": "由Hollywood资深人士支持的AI-native电影工作室兼流媒体平台TrueShort认为，它找到了儿童版的AI Netflix。面向2至12岁儿童的动画平台Goodwatch于周二上线，首批推出九部原创节目共100集，预计到4月达到300集。"
+                "x": "Legend由驻New York的Gen Z创始人Zehra Naqvi构想，计划在明年上线后梳理Reddit、社交网站、AO3等同人小说平台、Etsy乃至AI智能体对话中的粉丝内容，并提炼出可能影响选角、立项、剧本转折甚至台词的洞察。"
               },
               {
                 "t": "p",
-                "x": "CEO兼创始人Nate Tepper说：“下一个Disney或Netflix将出自AI，它将由利用技术讲出更好故事、而不只是更快故事的艺术家打造。”TrueShort于2月上线，已从Jeffrey Katzenberg等投资者处融资1700万美元，并称其应用拥有50,000名付费订阅用户。"
+                "x": "例如，Marvel即将上映的《Avengers: Doomsday》中某个角色两分钟的出场，可以放进这一工具，看看不同的人会作何反应，以及该角色在未来的影片中是否应获得更多台词。Legend利用AI剖析粉丝群体中非常具体的层面，而非整体趋势。"
               },
               {
                 "t": "p",
-                "x": "这支45人的Los Angeles团队由首席创意官Hayden Schwartz领导，成员既有来自Disney、Nickelodeon和Cartoon Network的资深人士，也有应届毕业生，他们以“创意小组”形式工作，借助自研软件TrueStudios在十天内把一部节目从创意做到完成。Goodwatch在Roku TV、平板、iPhone和Android上的价格为每月$14.99。"
+                "x": "“制片厂高管需要比这更多的数据，”27岁的Naqvi说。Lore天使轮的投资方包括Diana Williams、David Goyer、Range Media Partners的Kai Gayoso，以及由Reid Hoffman担任董事长的Village Global。Legend及其消费级产品Lore迄今已融资$2.5M ，共有四名员工。"
               }
             ]
           }
         },
         "es": {
-          "headline": "TrueShort presenta Goodwatch,\nstreaming de AI para niños",
-          "body": "Con Goodwatch para niños, el estudio respaldado por Hollywood dice que el próximo Disney o Netflix saldrá de la AI.",
-          "mini_headline": "Plataforma AI infantil de TrueShort",
+          "headline": "Legend busca prever cómo\nresponde el público a personajes",
+          "body": "Legend, que debuta el próximo año, predecirá la reacción del público a personajes y si un cameo merece más diálogo.",
+          "mini_headline": "Legend anticipa la reacción del público",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "El equipo de Goodwatch"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Zehra Naqvi, fundadora de Lore y Legend."
               },
               {
                 "t": "p",
-                "x": "TrueShort, el estudio de cine y plataforma de streaming AI-native respaldado por veteranos de Hollywood, cree haber encontrado la versión AI de Netflix para niños. Goodwatch, una plataforma basada en animación para niños de 2 a 12 años, se lanza el martes con 100 episodios repartidos en nueve series originales y prevé llegar a 300 episodios en abril."
+                "x": "Legend, creación de Zehra Naqvi, fundadora Gen Z con sede en New York, busca, cuando se lance el próximo año, rastrear el contenido de fans en Reddit, sitios sociales, plataformas de fanfiction como AO3, Etsy y posiblemente conversaciones con agentes de AI, para luego destilar conclusiones que podrían influir en los castings, la aprobación de proyectos, los giros de guion e incluso los diálogos."
               },
               {
                 "t": "p",
-                "x": "“El próximo Disney o Netflix saldrá de la AI, y lo construirán artistas que usen la tecnología para contar historias mejores, no solo más rápidas”, dijo el CEO y fundador Nate Tepper. TrueShort se lanzó en febrero, ha recaudado $17 millones de inversores como Jeffrey Katzenberg y asegura que su app tiene 50,000 suscriptores de pago."
+                "x": "Por ejemplo, una aparición de dos minutos de un personaje en la próxima Avengers: Doomsday de Marvel podría pasar por la herramienta para ver cómo reaccionarán distintas personas y si el personaje debería tener más diálogo en futuras películas. Legend usa AI para desentrañar capas muy específicas del fandom en lugar de tendencias generales."
               },
               {
                 "t": "p",
-                "x": "El equipo de 45 personas en Los Angeles, dirigido por el director creativo Hayden Schwartz, combina veteranos de Disney, Nickelodeon y Cartoon Network con recién graduados, y trabaja en “creative pods” que llevan una serie de la idea a su finalización en diez días con su software propio TrueStudios. Goodwatch cuesta $14.99 al mes en Roku TV, tabletas, iPhone y Android."
+                "x": "“Los ejecutivos de los estudios necesitan más datos que esto”, dice Naqvi, de 27 años. Entre los inversores de la ronda ángel de Lore figuran Diana Williams, David Goyer, Kai Gayoso, de Range Media Partners, y Village Global, presidida por Reid Hoffman. Legend y su producto de consumo, Lore, han recaudado $2.5 millones hasta la fecha y tienen cuatro empleados."
               }
             ]
           }
@@ -1303,109 +1593,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
-          "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
-          "mini_headline": "TrueShort의 AI 키즈 플랫폼",
+          "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
+          "body": "내년 출시되는 Legend는 카메오 대사를 늘릴지 등 관객 반응을 예측한다.",
+          "mini_headline": "Legend, 관객 반응을 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatch 팀"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
               },
               {
                 "t": "p",
-                "x": "Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼 TrueShort는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동을 위한 애니메이션 기반 플랫폼 Goodwatch는 화요일에 오리지널 쇼 아홉 편, 에피소드 100편으로 출범하며, 4월까지 에피소드 300편에 이를 것으로 내다본다."
+                "x": "New York에 기반을 둔 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년 출시되면 Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 아우르는 팬 콘텐츠를 샅샅이 훑은 뒤, 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 수 있는 결과를 추려 내는 것을 목표로 한다."
               },
               {
                 "t": "p",
-                "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월에 출범해 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했으며, 앱 유료 구독자가 50,000명이라고 밝혔다."
+                "x": "예를 들어 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분 길이 출연을 이 도구에 넣어, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 살펴볼 수 있다. Legend는 AI를 활용해 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 풀어낸다."
               },
               {
                 "t": "p",
-                "x": "최고 크리에이티브 책임자 Hayden Schwartz가 이끄는 45명 규모의 Los Angeles 팀은 Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 이뤄졌으며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝내는 “크리에이티브 포드” 단위로 일한다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
+                "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드 투자자로는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 있다. Legend와 소비자용 제품 Lore가 지금까지 조달한 자금은 $2.5M 이며, 직원은 네 명이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TrueShortのAI\n子ども向けGoodwatch",
-          "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
-          "mini_headline": "TrueShortのAIキッズ配信",
+          "headline": "Legend、観客の\nキャラクターへの反応を予測",
+          "body": "来年始動のLegendは、カメオの台詞を増やすべきかなど観客の反応を予測する。",
+          "mini_headline": "Legend、観客の反応を予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatchのチーム"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "LoreとLegendの創業者、Zehra Naqvi。"
               },
               {
                 "t": "p",
-                "x": "Hollywoodのベテランが支援するAI-nativeの映画スタジオ兼ストリーミングプラットフォームTrueShortは、子ども向けのAI版Netflixを見つけたと考えている。2歳から12歳の子どもを対象にしたアニメーション中心のプラットフォームGoodwatchは、火曜日に九つのオリジナル番組、計100エピソードでスタートし、4月までに300エピソードに達する見込みだ。"
+                "x": "New Yorkを拠点とするGen Z世代の創業者Zehra Naqviが構想したLegendは、来年のローンチ後、Reddit、ソーシャルサイト、AO3のようなファンフィクションのプラットフォーム、Etsy、さらにはAIエージェントとの会話にまで及ぶファンコンテンツを精査し、キャスティング、企画承認、脚本の展開、さらには台詞にまで影響しうる知見を抽出することを目指している。"
               },
               {
                 "t": "p",
-                "x": "CEOで創業者のNate Tepperは「次のDisneyやNetflixはAIから生まれる。それを築くのは、技術を使って単に速いだけでなく、より良い物語をつくるアーティストだ」と語った。TrueShortは2月に始動し、Jeffrey Katzenbergらの投資家から1700万ドルを調達しており、アプリの有料会員は50,000人だという。"
+                "x": "例えば、Marvelの公開予定作Avengers: Doomsdayに登場するあるキャラクターの二分間の出演をこのツールにかけ、人々がどう反応するか、今後の作品でそのキャラクターにもっと台詞を与えるべきかを探ることができる。LegendはAIを使い、全体的なトレンドではなく、ファンダムの非常に具体的な層を読み解く。"
               },
               {
                 "t": "p",
-                "x": "チーフクリエイティブオフィサーのHayden Schwartzが率いるLos Angelesの45人のチームは、Disney、Nickelodeon、Cartoon Network出身のベテランと新卒者が混在し、独自ソフトTrueStudiosを使って番組をアイデアから十日以内で完成させる「クリエイティブポッド」単位で動く。GoodwatchはRoku TV、タブレット、iPhone、Androidで月額$14.99である。"
+                "x": "「スタジオの幹部にはこれ以上のデータが必要だ」と27歳のNaqviは言う。Loreのエンジェルラウンドの投資家には、Diana Williams、David Goyer、Range Media PartnersのKai Gayoso、Reid Hoffmanが会長を務めるVillage Globalが名を連ねる。Legendとその消費者向け製品Loreはこれまでに$2.5M を調達し、従業員は四人だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TrueShort推出儿童\nAI流媒体Goodwatch",
-          "body": "AI工作室推出儿童平台Goodwatch，称下一个Disney或Netflix将出自AI。",
-          "mini_headline": "TrueShort的AI儿童平台",
+          "headline": "Legend欲预测观众\n对角色的反应",
+          "body": "明年上线的Legend旨在预测观众对角色的反应，比如客串角色是否需要更多台词。",
+          "mini_headline": "Legend预测观众反应",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "Goodwatch团队"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Lore与Legend的创始人Zehra Naqvi。"
               },
               {
                 "t": "p",
-                "x": "由Hollywood资深人士支持的AI-native电影工作室兼流媒体平台TrueShort认为，它找到了儿童版的AI Netflix。面向2至12岁儿童的动画平台Goodwatch于周二上线，首批推出九部原创节目共100集，预计到4月达到300集。"
+                "x": "Legend由驻New York的Gen Z创始人Zehra Naqvi构想，计划在明年上线后梳理Reddit、社交网站、AO3等同人小说平台、Etsy乃至AI智能体对话中的粉丝内容，并提炼出可能影响选角、立项、剧本转折甚至台词的洞察。"
               },
               {
                 "t": "p",
-                "x": "CEO兼创始人Nate Tepper说：“下一个Disney或Netflix将出自AI，它将由利用技术讲出更好故事、而不只是更快故事的艺术家打造。”TrueShort于2月上线，已从Jeffrey Katzenberg等投资者处融资1700万美元，并称其应用拥有50,000名付费订阅用户。"
+                "x": "例如，Marvel即将上映的《Avengers: Doomsday》中某个角色两分钟的出场，可以放进这一工具，看看不同的人会作何反应，以及该角色在未来的影片中是否应获得更多台词。Legend利用AI剖析粉丝群体中非常具体的层面，而非整体趋势。"
               },
               {
                 "t": "p",
-                "x": "这支45人的Los Angeles团队由首席创意官Hayden Schwartz领导，成员既有来自Disney、Nickelodeon和Cartoon Network的资深人士，也有应届毕业生，他们以“创意小组”形式工作，借助自研软件TrueStudios在十天内把一部节目从创意做到完成。Goodwatch在Roku TV、平板、iPhone和Android上的价格为每月$14.99。"
+                "x": "“制片厂高管需要比这更多的数据，”27岁的Naqvi说。Lore天使轮的投资方包括Diana Williams、David Goyer、Range Media Partners的Kai Gayoso，以及由Reid Hoffman担任董事长的Village Global。Legend及其消费级产品Lore迄今已融资$2.5M ，共有四名员工。"
               }
             ]
           }
         },
         "es": {
-          "headline": "TrueShort presenta Goodwatch,\nstreaming de AI para niños",
-          "body": "Con Goodwatch para niños, el estudio respaldado por Hollywood dice que el próximo Disney o Netflix saldrá de la AI.",
-          "mini_headline": "Plataforma AI infantil de TrueShort",
+          "headline": "Legend busca prever cómo\nresponde el público a personajes",
+          "body": "Legend, que debuta el próximo año, predecirá la reacción del público a personajes y si un cameo merece más diálogo.",
+          "mini_headline": "Legend anticipa la reacción del público",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
-                "cap": "El equipo de Goodwatch"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+                "cap": "Zehra Naqvi, fundadora de Lore y Legend."
               },
               {
                 "t": "p",
-                "x": "TrueShort, el estudio de cine y plataforma de streaming AI-native respaldado por veteranos de Hollywood, cree haber encontrado la versión AI de Netflix para niños. Goodwatch, una plataforma basada en animación para niños de 2 a 12 años, se lanza el martes con 100 episodios repartidos en nueve series originales y prevé llegar a 300 episodios en abril."
+                "x": "Legend, creación de Zehra Naqvi, fundadora Gen Z con sede en New York, busca, cuando se lance el próximo año, rastrear el contenido de fans en Reddit, sitios sociales, plataformas de fanfiction como AO3, Etsy y posiblemente conversaciones con agentes de AI, para luego destilar conclusiones que podrían influir en los castings, la aprobación de proyectos, los giros de guion e incluso los diálogos."
               },
               {
                 "t": "p",
-                "x": "“El próximo Disney o Netflix saldrá de la AI, y lo construirán artistas que usen la tecnología para contar historias mejores, no solo más rápidas”, dijo el CEO y fundador Nate Tepper. TrueShort se lanzó en febrero, ha recaudado $17 millones de inversores como Jeffrey Katzenberg y asegura que su app tiene 50,000 suscriptores de pago."
+                "x": "Por ejemplo, una aparición de dos minutos de un personaje en la próxima Avengers: Doomsday de Marvel podría pasar por la herramienta para ver cómo reaccionarán distintas personas y si el personaje debería tener más diálogo en futuras películas. Legend usa AI para desentrañar capas muy específicas del fandom en lugar de tendencias generales."
               },
               {
                 "t": "p",
-                "x": "El equipo de 45 personas en Los Angeles, dirigido por el director creativo Hayden Schwartz, combina veteranos de Disney, Nickelodeon y Cartoon Network con recién graduados, y trabaja en “creative pods” que llevan una serie de la idea a su finalización en diez días con su software propio TrueStudios. Goodwatch cuesta $14.99 al mes en Roku TV, tabletas, iPhone y Android."
+                "x": "“Los ejecutivos de los estudios necesitan más datos que esto”, dice Naqvi, de 27 años. Entre los inversores de la ronda ángel de Lore figuran Diana Williams, David Goyer, Kai Gayoso, de Range Media Partners, y Village Global, presidida por Reid Hoffman. Legend y su producto de consumo, Lore, han recaudado $2.5 millones hasta la fecha y tienen cuatro empleados."
               }
             ]
           }

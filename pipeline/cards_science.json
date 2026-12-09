@@ -1,245 +1,197 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "science",
   "cards": [
     {
-      "id": "cellgemma-deepmind-cell-response",
+      "id": "science-molecule-one-gemini-coupling",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "CellGemma가\n항암 치료 세포 반응 예측",
-      "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
-      "mini_headline": "CellGemma, 세포 반응 모델링",
+      "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
+      "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
+      "mini_headline": "Gemini, C-C 커플링 발견",
       "tool": "Science",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇으로 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 결과는 두 회사가 Nov. 30에 공개한 ChemRxiv 프리프린트에 담겼고, 아직 동료 심사는 거치지 않았다."
+          },
+          {
             "t": "img",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-            "cap": "CellGemma"
+            "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+            "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비한다. 제공: Molecule One"
           },
           {
             "t": "p",
-            "x": "Google DeepMind가 오늘 후보 치료제에 세포가 어떻게 반응할지 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 공개했다. 인간 세포의 약물 반응을 모델링하는 이 모델로 연구자는 수천 종의 약물과 유전자 표적을 가상으로 걸러 가장 유망한 치료 전략부터 추려낼 수 있다."
+            "x": "반응은 환원적 아민화로 일차 아민과 알데하이드를 잇고, 다리 역할을 하던 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제가 필요 없는 제안 10건 가운데 3건을 골라 시험했다. 실험 설계는 Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 맡았고, 마이크로리터 규모로 반응을 돌려 수율까지 추정했다."
           },
           {
             "t": "p",
-            "x": "Gemma 4 E4B 아키텍처를 바탕으로 해 최신 워크스테이션 GPU 한 대로도 바로 돌릴 수 있다. 564M 개가 넘는 세포 상태를 학습했고, 저분자 약물과 사이토카인, CRISPR 유전자 교란은 물론 환자 종양 데이터셋에 담긴 실제 치료에 대한 세포 반응까지 예측한다."
+            "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 적어도 한 가지 조건에서 추정 수율 10%를 넘겼다. 이어 메탄올을 쓴 원팟 벤치 실험에서 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
           },
           {
             "t": "p",
-            "x": "크기는 지난해 공개한 27B 모델의 육분의 일에 불과하지만, 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 잡아냈다. 이번 연구의 32개 벤치마크 평가에서 모두 모집단 평균을 넘어선 모델은 CellGemma뿐이었다."
-          },
-          {
-            "t": "p",
-            "x": "연구진은 학술 파트너들과 함께 인간 유전자 약 20,000개와 약물 15,000종을 대상으로 백만 건이 넘는 가상 시뮬레이션을 돌려 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위로 꼽힌 약물 여러 개가 갑상선암 세포주에서 GPNMB를 끌어올렸다. 종양 세포를 먼저 전처리한 뒤 인간 GPNMB CAR T 세포와 공동 배양하자 종양 세포가 사라졌다. CAR T 세포만 넣었을 때는 제거되지 않았다."
-          },
-          {
-            "t": "video",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-          },
-          {
-            "t": "p",
-            "x": "CellGemma는 오픈 Apache 2.0 라이선스로 풀린다. 가중치는 Hugging Face에, 데모는 Google Colab과 Google AI Studio에 올라 있다."
+            "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "CellGemma predicts how cells\nrespond to cancer treatments",
-          "body": "DeepMind's CellGemma predicts how human cells respond to candidate treatments to help prioritize cancer therapies.",
-          "mini_headline": "CellGemma models cell responses",
+          "headline": "Gemini and a robot lab find\na one-pot carbon coupling",
+          "body": "Gemini proposed routes and a robotic lab tested them, yielding a new one-pot C-C coupling reported in a preprint.",
+          "mini_headline": "Gemini finds\na C-C coupling",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Researchers at Google DeepMind and Molecule One have used artificial intelligence and laboratory robots to help develop a way to form carbon-carbon bonds without an intermediate purification step. The companies announced the findings Nov. 30 in a ChemRxiv preprint that has not been peer reviewed."
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "An Opentrons OT-2 pipetting robot sets up chemical reactions at Molecule One’s Maria Lab. Credit: Molecule One"
               },
               {
                 "t": "p",
-                "x": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
+                "x": "The chemistry joins a primary amine and an aldehyde through reductive amination, then removes the bridging nitrogen atom to form a carbon-carbon bond. Chemists selected 3 of 10 purification-free proposals from Google’s Gemini 4 model for testing; Molecule One’s automated lab and AI platform, Maria, planned the experiments, ran microliter-scale reactions and estimated yields."
               },
               {
                 "t": "p",
-                "x": "Built on the Gemma 4 E4B architecture, it runs directly on a single modern workstation GPU. Trained on more than 564 million cell states, CellGemma predicts how cells react to small-molecule drugs, cytokines, CRISPR genetic perturbations and real-world treatments from patient tumor datasets."
+                "x": "A first 384-well screen produced no final product. A revised screen of 1,728 experiments found that 37 of 96 amine-aldehyde pairs gave estimated yields above 10% under at least one set of conditions. In later one-pot bench experiments using methanol, the team isolated three products in yields of 3.9% to 20.5%."
               },
               {
                 "t": "p",
-                "x": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average, and was the only model in our study to beat the population average across all 32 benchmark evaluations."
-              },
-              {
-                "t": "p",
-                "x": "With academic partners, we ran over a million virtual simulations across nearly 20,000 human genes and 15,000 drugs to find ways to increase expression of GPNMB on tumor cells. Several prioritized drugs increased GPNMB in thyroid cancer cell lines; pretreating the tumor cells before co-culture with human GPNMB CAR T cells eliminated them, while CAR T cells alone could not."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma is released under an open Apache 2.0 license, with weights on Hugging Face and demos in Google Colab and Google AI Studio."
+                "x": "“From the perspective of process chemistry, every purification step you can avoid translates into cost savings,” says Stanisław Jastrzębski of Molecule One. UC Berkeley’s Richmond Sarpong notes the modest yields and limited substrate range remain obstacles."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CellGemma가\n항암 치료 세포 반응 예측",
-          "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
-          "mini_headline": "CellGemma, 세포 반응 모델링",
+          "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
+          "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
+          "mini_headline": "Gemini, C-C 커플링 발견",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇으로 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 결과는 두 회사가 Nov. 30에 공개한 ChemRxiv 프리프린트에 담겼고, 아직 동료 심사는 거치지 않았다."
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비한다. 제공: Molecule One"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind가 오늘 후보 치료제에 세포가 어떻게 반응할지 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 공개했다. 인간 세포의 약물 반응을 모델링하는 이 모델로 연구자는 수천 종의 약물과 유전자 표적을 가상으로 걸러 가장 유망한 치료 전략부터 추려낼 수 있다."
+                "x": "반응은 환원적 아민화로 일차 아민과 알데하이드를 잇고, 다리 역할을 하던 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제가 필요 없는 제안 10건 가운데 3건을 골라 시험했다. 실험 설계는 Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 맡았고, 마이크로리터 규모로 반응을 돌려 수율까지 추정했다."
               },
               {
                 "t": "p",
-                "x": "Gemma 4 E4B 아키텍처를 바탕으로 해 최신 워크스테이션 GPU 한 대로도 바로 돌릴 수 있다. 564M 개가 넘는 세포 상태를 학습했고, 저분자 약물과 사이토카인, CRISPR 유전자 교란은 물론 환자 종양 데이터셋에 담긴 실제 치료에 대한 세포 반응까지 예측한다."
+                "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 적어도 한 가지 조건에서 추정 수율 10%를 넘겼다. 이어 메탄올을 쓴 원팟 벤치 실험에서 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
               },
               {
                 "t": "p",
-                "x": "크기는 지난해 공개한 27B 모델의 육분의 일에 불과하지만, 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 잡아냈다. 이번 연구의 32개 벤치마크 평가에서 모두 모집단 평균을 넘어선 모델은 CellGemma뿐이었다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 학술 파트너들과 함께 인간 유전자 약 20,000개와 약물 15,000종을 대상으로 백만 건이 넘는 가상 시뮬레이션을 돌려 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위로 꼽힌 약물 여러 개가 갑상선암 세포주에서 GPNMB를 끌어올렸다. 종양 세포를 먼저 전처리한 뒤 인간 GPNMB CAR T 세포와 공동 배양하자 종양 세포가 사라졌다. CAR T 세포만 넣었을 때는 제거되지 않았다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma는 오픈 Apache 2.0 라이선스로 풀린다. 가중치는 Hugging Face에, 데모는 Google Colab과 Google AI Studio에 올라 있다."
+                "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CellGemma、\nがん治療への細胞反応を予測",
-          "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
-          "mini_headline": "CellGemma、細胞反応をモデル化",
+          "headline": "Geminiとロボットが\nワンポット炭素結合を発見",
+          "body": "Geminiが経路を提案しロボット実験室が検証、新たなワンポットC-Cカップリングを得た。",
+          "mini_headline": "Gemini、C-C結合を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
               },
               {
                 "t": "p",
-                "x": "本日、Google DeepMindは候補治療に対する細胞の反応を予測する次世代オープン基盤モデル、CellGemmaを発表する。ヒト細胞が医薬品にどう反応するかをモデル化することで、CellGemmaは研究者が数千種の薬剤と遺伝子標的を仮想的にスクリーニングし、最も有望な治療戦略に優先順位をつけるのを支援する。"
+                "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
               },
               {
                 "t": "p",
-                "x": "Gemma 4 E4Bアーキテクチャを基盤とし、最新のワークステーション用GPU 1枚で直接動作する。564M 件を超える細胞状態で学習したCellGemmaは、低分子薬、サイトカイン、CRISPRによる遺伝子摂動、そして患者の腫瘍データセットに含まれる実際の治療に対して、細胞がどう反応するかを予測する。"
+                "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
               },
               {
                 "t": "p",
-                "x": "昨年の27B モデルの六分の一の大きさながら、CellGemmaは単純な統計的平均と比べて真の生物学的シグナルを50%近く多く捉え、今回の研究で32件すべてのベンチマーク評価において集団平均を上回った唯一のモデルだった。"
-              },
-              {
-                "t": "p",
-                "x": "学術パートナーとともに、約20,000のヒト遺伝子と15,000の薬剤にわたって百万回を超える仮想シミュレーションを実行し、腫瘍細胞上のGPNMBの発現を高める方法を探った。優先候補となった複数の薬剤が甲状腺がん細胞株でGPNMBを増加させた。ヒトGPNMB CAR T細胞と共培養する前に腫瘍細胞を前処理すると腫瘍細胞は排除されたが、CAR T細胞単独では排除できなかった。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
+                "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CellGemma预测\n细胞对癌症疗法的反应",
-          "body": "DeepMind的CellGemma可预测人类细胞对候选疗法的反应，帮助筛选癌症疗法。",
-          "mini_headline": "CellGemma模拟细胞反应",
+          "headline": "Gemini携手机器人实验室\n发现一锅法碳偶联",
+          "body": "Gemini提出路线、机器人实验室验证，预印本报告了一种新的一锅法C-C偶联。",
+          "mini_headline": "Gemini找到C-C偶联",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMind与Molecule One的研究人员借助人工智能和实验室机器人，开发出一种无需中间纯化步骤即可形成碳-碳键的方法。两家公司于Nov. 30在一篇未经同行评审的ChemRxiv预印本中公布了这一成果。"
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "在Molecule One的Maria Lab，一台Opentrons OT-2移液机器人正在配置化学反应。图片来源：Molecule One"
               },
               {
                 "t": "p",
-                "x": "今天，Google DeepMind推出CellGemma，这是用于预测细胞对候选疗法反应的新一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma帮助研究人员以虚拟方式筛选数千种药物和基因靶点，并优先考虑最有前景的治疗策略。"
+                "x": "该反应先通过还原胺化将伯胺与醛连接，再移除起桥接作用的氮原子，形成碳-碳键。化学家从Google的Gemini 4模型给出的10个免纯化方案中选出3个进行测试；Molecule One的自动化实验室兼AI平台Maria负责规划实验、运行微升级反应并估算产率。"
               },
               {
                 "t": "p",
-                "x": "它基于Gemma 4 E4B架构构建，可直接在单块现代工作站GPU上运行。CellGemma在超过564M 个细胞状态上训练，能够预测细胞对小分子药物、细胞因子、CRISPR基因扰动以及患者肿瘤数据集中真实治疗的反应。"
+                "x": "首轮384-well筛选没有得到最终产物。改进后的筛选共进行1,728次实验，发现96对胺-醛组合中有37对至少在一组条件下估算产率超过10%。在随后使用甲醇的一锅法台架实验中，团队分离出三种产物，产率为3.9%至20.5%。"
               },
               {
                 "t": "p",
-                "x": "CellGemma的规模仅为我们去年27B 模型的六分之一，但比简单的统计平均多捕捉近50%的真实生物信号，并且是本研究中唯一在全部32项基准评估中都超过总体平均水平的模型。"
-              },
-              {
-                "t": "p",
-                "x": "我们与学术合作伙伴一起，在近20,000个人类基因和15,000种药物上运行了超过百万次虚拟模拟，寻找提高肿瘤细胞上GPNMB表达的方法。多种被优先筛选出的药物在甲状腺癌细胞系中提高了GPNMB水平；在与人GPNMB CAR T细胞共培养前对肿瘤细胞进行预处理，可将其清除，而单靠CAR T细胞则无法做到。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
+                "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
               }
             ]
           }
         },
         "es": {
-          "headline": "CellGemma predice la respuesta\ncelular a terapias oncológicas",
-          "body": "CellGemma, de DeepMind, predice cómo responden las células a tratamientos para priorizar terapias contra el cáncer.",
-          "mini_headline": "CellGemma modela respuestas celulares",
+          "headline": "Gemini y un robot de laboratorio\nhallan un acoplamiento one-pot",
+          "body": "Gemini propuso rutas y un laboratorio robótico las probó: un nuevo acoplamiento C-C one-pot, según un preprint.",
+          "mini_headline": "Gemini halla un acoplamiento C-C",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de Google DeepMind y Molecule One han usado inteligencia artificial y robots de laboratorio para desarrollar una forma de crear enlaces carbono-carbono sin un paso intermedio de purificación. Las empresas anunciaron los resultados el 30 de noviembre en un preprint de ChemRxiv que no ha sido revisado por pares."
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Un robot pipeteador Opentrons OT-2 prepara reacciones químicas en el Maria Lab de Molecule One. Crédito: Molecule One"
               },
               {
                 "t": "p",
-                "x": "Hoy presentamos CellGemma, el modelo fundacional abierto de nueva generación de Google DeepMind para predecir las respuestas celulares a tratamientos candidatos. Al modelar cómo reaccionan las células humanas a los medicamentos, CellGemma ayuda a los investigadores a cribar virtualmente miles de fármacos y dianas génicas y a priorizar las estrategias de tratamiento más prometedoras."
+                "x": "La reacción une una amina primaria y un aldehído mediante aminación reductora y luego elimina el átomo de nitrógeno que hace de puente para formar un enlace carbono-carbono. Los químicos seleccionaron 3 de 10 propuestas sin purificación del modelo Gemini 4 de Google para probarlas; el laboratorio automatizado y plataforma de AI de Molecule One, Maria, planificó los experimentos, ejecutó reacciones a escala de microlitros y estimó los rendimientos."
               },
               {
                 "t": "p",
-                "x": "Construido sobre la arquitectura Gemma 4 E4B, se ejecuta directamente en una sola GPU de estación de trabajo moderna. Entrenado con más de 564 millones de estados celulares, CellGemma predice cómo reaccionan las células a fármacos de molécula pequeña, citocinas, perturbaciones genéticas con CRISPR y tratamientos reales procedentes de conjuntos de datos de tumores de pacientes."
+                "x": "Un primer cribado en placa 384-well no produjo el producto final. Un cribado revisado de 1,728 experimentos halló que 37 de 96 pares amina-aldehído dieron rendimientos estimados superiores al 10% en al menos un conjunto de condiciones. En experimentos posteriores one-pot en mesa de laboratorio con metanol, el equipo aisló tres productos con rendimientos de entre el 3.9% y el 20.5%."
               },
               {
                 "t": "p",
-                "x": "Con una sexta parte del tamaño de nuestro modelo de 27B del año pasado, CellGemma capta casi un 50% más de señal biológica real que un simple promedio estadístico, y fue el único modelo de nuestro estudio que superó el promedio poblacional en las 32 evaluaciones de referencia."
-              },
-              {
-                "t": "p",
-                "x": "Junto con socios académicos, ejecutamos más de un millón de simulaciones virtuales sobre casi 20,000 genes humanos y 15,000 fármacos para encontrar formas de aumentar la expresión de GPNMB en las células tumorales. Varios de los fármacos priorizados aumentaron GPNMB en líneas celulares de cáncer de tiroides; pretratar las células tumorales antes del cocultivo con células CAR T humanas dirigidas a GPNMB las eliminó, mientras que las células CAR T por sí solas no lo lograron."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
+                "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
               }
             ]
           }
@@ -247,157 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CellGemma가\n항암 치료 세포 반응 예측",
-          "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
-          "mini_headline": "CellGemma, 세포 반응 모델링",
+          "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
+          "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
+          "mini_headline": "Gemini, C-C 커플링 발견",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇을 활용해 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 두 회사는 Nov. 30에 공개한 ChemRxiv 프리프린트에서 이 결과를 발표했으며, 이 프리프린트는 아직 동료 심사를 거치지 않았다."
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비하고 있다. 제공: Molecule One"
               },
               {
                 "t": "p",
-                "x": "오늘 Google DeepMind는 후보 치료제에 대한 세포 반응을 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 소개한다. CellGemma는 인간 세포가 약물에 어떻게 반응하는지 모델링해, 연구자가 수천 종의 약물과 유전자 표적을 가상으로 선별하고 가장 유망한 치료 전략에 우선순위를 매기도록 돕는다."
+                "x": "이 반응은 환원적 아민화로 일차 아민과 알데하이드를 연결한 뒤, 다리 역할을 하는 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제 불필요 제안 10건 중 3건을 골라 시험했다. Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 실험을 설계하고 마이크로리터 규모 반응을 수행해 수율을 추정했다."
               },
               {
                 "t": "p",
-                "x": "Gemma 4 E4B 아키텍처를 기반으로 만들어져 최신 워크스테이션 GPU 한 대에서 바로 돌아간다. 564M 개가 넘는 세포 상태로 학습한 CellGemma는 저분자 약물, 사이토카인, CRISPR 유전자 교란, 그리고 환자 종양 데이터셋에 담긴 실제 치료에 세포가 어떻게 반응하는지 예측한다."
+                "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 최소 한 가지 조건에서 추정 수율 10%를 넘었다. 이후 메탄올을 쓴 원팟 벤치 실험에서 연구팀은 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
               },
               {
                 "t": "p",
-                "x": "지난해 공개한 27B 모델의 육분의 일 크기인 CellGemma는 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 포착했고, 이번 연구에서 32개 벤치마크 평가 전부에서 모집단 평균을 넘어선 유일한 모델이었다."
-              },
-              {
-                "t": "p",
-                "x": "학술 파트너들과 함께 약 20,000개의 인간 유전자와 15,000종의 약물에 걸쳐 백만 건이 넘는 가상 시뮬레이션을 돌려, 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위에 오른 여러 약물이 갑상선암 세포주에서 GPNMB를 늘렸다. 인간 GPNMB CAR T 세포와 공동 배양하기 전에 종양 세포를 전처리하자 종양 세포가 제거됐지만, CAR T 세포만으로는 제거하지 못했다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma는 오픈 Apache 2.0 라이선스로 공개되며, 가중치는 Hugging Face에서, 데모는 Google Colab과 Google AI Studio에서 제공된다."
+                "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. UC Berkeley의 Richmond Sarpong은 낮은 수율과 제한된 기질 범위가 여전히 걸림돌이라고 지적한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CellGemma、\nがん治療への細胞反応を予測",
-          "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
-          "mini_headline": "CellGemma、細胞反応をモデル化",
+          "headline": "Geminiとロボットが\nワンポット炭素結合を発見",
+          "body": "Geminiが経路を提案しロボット実験室が検証、新たなワンポットC-Cカップリングを得た。",
+          "mini_headline": "Gemini、C-C結合を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
               },
               {
                 "t": "p",
-                "x": "本日、Google DeepMindは候補治療に対する細胞の反応を予測する次世代オープン基盤モデル、CellGemmaを発表する。ヒト細胞が医薬品にどう反応するかをモデル化することで、CellGemmaは研究者が数千種の薬剤と遺伝子標的を仮想的にスクリーニングし、最も有望な治療戦略に優先順位をつけるのを支援する。"
+                "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
               },
               {
                 "t": "p",
-                "x": "Gemma 4 E4Bアーキテクチャを基盤とし、最新のワークステーション用GPU 1枚で直接動作する。564M 件を超える細胞状態で学習したCellGemmaは、低分子薬、サイトカイン、CRISPRによる遺伝子摂動、そして患者の腫瘍データセットに含まれる実際の治療に対して、細胞がどう反応するかを予測する。"
+                "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
               },
               {
                 "t": "p",
-                "x": "昨年の27B モデルの六分の一の大きさながら、CellGemmaは単純な統計的平均と比べて真の生物学的シグナルを50%近く多く捉え、今回の研究で32件すべてのベンチマーク評価において集団平均を上回った唯一のモデルだった。"
-              },
-              {
-                "t": "p",
-                "x": "学術パートナーとともに、約20,000のヒト遺伝子と15,000の薬剤にわたって百万回を超える仮想シミュレーションを実行し、腫瘍細胞上のGPNMBの発現を高める方法を探った。優先候補となった複数の薬剤が甲状腺がん細胞株でGPNMBを増加させた。ヒトGPNMB CAR T細胞と共培養する前に腫瘍細胞を前処理すると腫瘍細胞は排除されたが、CAR T細胞単独では排除できなかった。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
+                "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CellGemma预测\n细胞对癌症疗法的反应",
-          "body": "DeepMind的CellGemma可预测人类细胞对候选疗法的反应，帮助筛选癌症疗法。",
-          "mini_headline": "CellGemma模拟细胞反应",
+          "headline": "Gemini携手机器人实验室\n发现一锅法碳偶联",
+          "body": "Gemini提出路线、机器人实验室验证，预印本报告了一种新的一锅法C-C偶联。",
+          "mini_headline": "Gemini找到C-C偶联",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google DeepMind与Molecule One的研究人员借助人工智能和实验室机器人，开发出一种无需中间纯化步骤即可形成碳-碳键的方法。两家公司于Nov. 30在一篇未经同行评审的ChemRxiv预印本中公布了这一成果。"
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "在Molecule One的Maria Lab，一台Opentrons OT-2移液机器人正在配置化学反应。图片来源：Molecule One"
               },
               {
                 "t": "p",
-                "x": "今天，Google DeepMind推出CellGemma，这是用于预测细胞对候选疗法反应的新一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma帮助研究人员以虚拟方式筛选数千种药物和基因靶点，并优先考虑最有前景的治疗策略。"
+                "x": "该反应先通过还原胺化将伯胺与醛连接，再移除起桥接作用的氮原子，形成碳-碳键。化学家从Google的Gemini 4模型给出的10个免纯化方案中选出3个进行测试；Molecule One的自动化实验室兼AI平台Maria负责规划实验、运行微升级反应并估算产率。"
               },
               {
                 "t": "p",
-                "x": "它基于Gemma 4 E4B架构构建，可直接在单块现代工作站GPU上运行。CellGemma在超过564M 个细胞状态上训练，能够预测细胞对小分子药物、细胞因子、CRISPR基因扰动以及患者肿瘤数据集中真实治疗的反应。"
+                "x": "首轮384-well筛选没有得到最终产物。改进后的筛选共进行1,728次实验，发现96对胺-醛组合中有37对至少在一组条件下估算产率超过10%。在随后使用甲醇的一锅法台架实验中，团队分离出三种产物，产率为3.9%至20.5%。"
               },
               {
                 "t": "p",
-                "x": "CellGemma的规模仅为我们去年27B 模型的六分之一，但比简单的统计平均多捕捉近50%的真实生物信号，并且是本研究中唯一在全部32项基准评估中都超过总体平均水平的模型。"
-              },
-              {
-                "t": "p",
-                "x": "我们与学术合作伙伴一起，在近20,000个人类基因和15,000种药物上运行了超过百万次虚拟模拟，寻找提高肿瘤细胞上GPNMB表达的方法。多种被优先筛选出的药物在甲状腺癌细胞系中提高了GPNMB水平；在与人GPNMB CAR T细胞共培养前对肿瘤细胞进行预处理，可将其清除，而单靠CAR T细胞则无法做到。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
+                "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
               }
             ]
           }
         },
         "es": {
-          "headline": "CellGemma predice la respuesta\ncelular a terapias oncológicas",
-          "body": "CellGemma, de DeepMind, predice cómo responden las células a tratamientos para priorizar terapias contra el cáncer.",
-          "mini_headline": "CellGemma modela respuestas celulares",
+          "headline": "Gemini y un robot de laboratorio\nhallan un acoplamiento one-pot",
+          "body": "Gemini propuso rutas y un laboratorio robótico las probó: un nuevo acoplamiento C-C one-pot, según un preprint.",
+          "mini_headline": "Gemini halla un acoplamiento C-C",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de Google DeepMind y Molecule One han usado inteligencia artificial y robots de laboratorio para desarrollar una forma de crear enlaces carbono-carbono sin un paso intermedio de purificación. Las empresas anunciaron los resultados el 30 de noviembre en un preprint de ChemRxiv que no ha sido revisado por pares."
+              },
+              {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-                "cap": "CellGemma"
+                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+                "cap": "Un robot pipeteador Opentrons OT-2 prepara reacciones químicas en el Maria Lab de Molecule One. Crédito: Molecule One"
               },
               {
                 "t": "p",
-                "x": "Hoy presentamos CellGemma, el modelo fundacional abierto de nueva generación de Google DeepMind para predecir las respuestas celulares a tratamientos candidatos. Al modelar cómo reaccionan las células humanas a los medicamentos, CellGemma ayuda a los investigadores a cribar virtualmente miles de fármacos y dianas génicas y a priorizar las estrategias de tratamiento más prometedoras."
+                "x": "La reacción une una amina primaria y un aldehído mediante aminación reductora y luego elimina el átomo de nitrógeno que hace de puente para formar un enlace carbono-carbono. Los químicos seleccionaron 3 de 10 propuestas sin purificación del modelo Gemini 4 de Google para probarlas; el laboratorio automatizado y plataforma de AI de Molecule One, Maria, planificó los experimentos, ejecutó reacciones a escala de microlitros y estimó los rendimientos."
               },
               {
                 "t": "p",
-                "x": "Construido sobre la arquitectura Gemma 4 E4B, se ejecuta directamente en una sola GPU de estación de trabajo moderna. Entrenado con más de 564 millones de estados celulares, CellGemma predice cómo reaccionan las células a fármacos de molécula pequeña, citocinas, perturbaciones genéticas con CRISPR y tratamientos reales procedentes de conjuntos de datos de tumores de pacientes."
+                "x": "Un primer cribado en placa 384-well no produjo el producto final. Un cribado revisado de 1,728 experimentos halló que 37 de 96 pares amina-aldehído dieron rendimientos estimados superiores al 10% en al menos un conjunto de condiciones. En experimentos posteriores one-pot en mesa de laboratorio con metanol, el equipo aisló tres productos con rendimientos de entre el 3.9% y el 20.5%."
               },
               {
                 "t": "p",
-                "x": "Con una sexta parte del tamaño de nuestro modelo de 27B del año pasado, CellGemma capta casi un 50% más de señal biológica real que un simple promedio estadístico, y fue el único modelo de nuestro estudio que superó el promedio poblacional en las 32 evaluaciones de referencia."
-              },
-              {
-                "t": "p",
-                "x": "Junto con socios académicos, ejecutamos más de un millón de simulaciones virtuales sobre casi 20,000 genes humanos y 15,000 fármacos para encontrar formas de aumentar la expresión de GPNMB en las células tumorales. Varios de los fármacos priorizados aumentaron GPNMB en líneas celulares de cáncer de tiroides; pretratar las células tumorales antes del cocultivo con células CAR T humanas dirigidas a GPNMB las eliminó, mientras que las células CAR T por sí solas no lo lograron."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
+                "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
               }
             ]
           }
@@ -405,15 +325,15 @@
       }
     },
     {
-      "id": "coevfold-warwick-alphafold-check",
+      "id": "science-claude-tess-tno2",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
-      "body": "Warwick의 CoEVFold가 공진화로 AlphaFold AI 예측을 검증한다.",
-      "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
+      "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
+      "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
+      "mini_headline": "Claude, 왜소행성 포착",
       "tool": "Science",
-      "source": "Phys.org (University of Warwick)",
-      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -421,179 +341,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-            "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
+            "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+            "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 사실이 배경 별이 아님을 확인하는 단서가 됐다."
           },
           {
             "t": "p",
-            "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
+            "x": "University of Toronto에서 은하를 연구하는 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 못 찾으면 새 왜소행성 후보라도 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+            "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 2022년과 2023년 영상에서는 자리를 옮겨 나타나, 태양 주위를 돈다는 사실이 드러났다. 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 Claude는 “shift and stack” 탐색 코드를 처음부터 짰다. 지름은 700~900km로 추정된다."
           },
           {
             "t": "p",
-            "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
-          },
-          {
-            "t": "p",
-            "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
+            "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 확인했다. 그 뒤 MIT 연구팀이 지난달 동료 심사 전 프리프린트에서 같은 천체를 TESS TNO-2로 따로 보고했다는 사실을 알게 됐다. 연구팀은 그에게 논문에 합류해 달라고 청했다. 크기는 더 검증해야 하고, 연구팀은 전파망원경 관측으로 확정하기를 기대한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Evolution clues check AI\nprotein structure predictions",
-          "body": "Warwick's free browser tool CoEVFold uses coevolution across species to check AI protein predictions like AlphaFold's.",
-          "mini_headline": "Free tool checks AlphaFold models",
+          "headline": "Claude helps spot a candidate\ndwarf planet in TESS images",
+          "body": "Prompted by a Toronto PhD student, Claude flagged a moving object in public TESS images in about five hours.",
+          "mini_headline": "Claude spots\na dwarf planet",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "A coevolution coupling prediction run by the CoEVFold suite on the triosephosphate dimer (1TRE), used in benchmarking. Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "The candidate dwarf planet TESS TNO-2 in Pan-STARRS (left) and Subaru Telescope (right) images. Its absence from the Pan-STARRS images helped confirm it wasn’t a background star."
               },
               {
                 "t": "p",
-                "x": "AI systems such as AlphaFold can now predict protein shapes from a protein's sequence, but the models don't show their work, making it hard to judge how far to trust a prediction. A new toolkit from the University of Warwick, CoEVFold, published in PLOS Computational Biology, compares a protein across thousands of related species: regions that change together over evolutionary time are likely to be in contact, and the tools turn that signal into maps and 3D images. The tools run for free in a web browser."
+                "x": "Nolan Koblischke, a University of Toronto doctoral student who specializes in galaxies, prompted Anthropic’s Claude to search public datasets for signs of Planet Nine and, failing that, a new dwarf planet candidate. “This may sound tough, that’s because it is,” he wrote. “But you are capable of solving very tough problems.”"
               },
               {
                 "t": "p",
-                "x": "\"AI tools like AlphaFold have changed biology, but they hand you an answer without showing you the evidence behind it,\" said lead author Dr. Chris Graham, a research fellow at Warwick."
+                "x": "After five hours, Claude identified an unusually bright object imaged by NASA’s TESS in 2019 that turned up in 2022 and 2023 images in new locations, indicating it orbits the sun. Claude coded a “shift and stack” search from scratch to filter out light from the crowded Milky Way background. The object is an estimated 700 to 900 kilometers across."
               },
               {
                 "t": "p",
-                "x": "Tested on proteins from bacteria, yeast and viruses, the tools were applied to a ring-shaped channel that Bacillus subtilis needs to form tough spores. The public AlphaFold 3 could not model the channel in full and its confidence score favored a smaller assembly; combining coevolution evidence with predicted structures pointed to a ring of 30 identical units, matching the experimentally determined structure."
-              },
-              {
-                "t": "p",
-                "x": "The authors stress that coevolution is supporting evidence rather than proof of a direct contact, and recommend using the tools alongside AI predictions and lab data. Data is available on GitHub."
+                "x": "Koblischke found the object in old images from other telescopes, then learned an MIT team had independently reported it as TESS TNO-2 in a November preprint that has not been peer-reviewed; they invited him to join their paper. Its size still needs verification, and the team hopes radio telescope observations will pin it down."
               }
             ]
           }
         },
         "ko": {
-          "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
-          "body": "Warwick의 CoEVFold가 공진화로 AlphaFold AI 예측을 검증한다.",
-          "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
+          "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
+          "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
+          "mini_headline": "Claude, 왜소행성 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 사실이 배경 별이 아님을 확인하는 단서가 됐다."
               },
               {
                 "t": "p",
-                "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
+                "x": "University of Toronto에서 은하를 연구하는 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 못 찾으면 새 왜소행성 후보라도 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+                "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 2022년과 2023년 영상에서는 자리를 옮겨 나타나, 태양 주위를 돈다는 사실이 드러났다. 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 Claude는 “shift and stack” 탐색 코드를 처음부터 짰다. 지름은 700~900km로 추정된다."
               },
               {
                 "t": "p",
-                "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
+                "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 확인했다. 그 뒤 MIT 연구팀이 지난달 동료 심사 전 프리프린트에서 같은 천체를 TESS TNO-2로 따로 보고했다는 사실을 알게 됐다. 연구팀은 그에게 논문에 합류해 달라고 청했다. 크기는 더 검증해야 하고, 연구팀은 전파망원경 관측으로 확정하기를 기대한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "進化の手がかりでAI\nタンパク質構造予測を検証",
-          "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
-          "mini_headline": "AlphaFoldのモデルを検証する無料ツール",
+          "headline": "Claude、TESS画像で\n準惑星候補の発見に貢献",
+          "body": "TorontoのPhD学生の依頼でClaudeが約五時間でTESS画像の移動天体を発見した。",
+          "mini_headline": "Claudeが準惑星を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "ベンチマークに用いたトリオースリン酸の二量体(1TRE)について、CoEVFoldスイートで共進化カップリングを予測した結果。Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS（左）とSubaru Telescope（右）の画像に写る準惑星候補TESS TNO-2。Pan-STARRSの画像に写っていないことが、背景の恒星ではないと確認する助けになった。"
               },
               {
                 "t": "p",
-                "x": "AlphaFoldなどのAIシステムは、タンパク質の配列からその形を予測できるようになったが、モデルは導出の過程を示さないため、予測をどこまで信頼すべきか判断しにくい。University of Warwickが開発し、PLOS Computational Biologyに発表した新ツール群CoEVFoldは、あるタンパク質を数千の近縁種と比較する。進化の過程で連動して変化してきた領域は互いに接している可能性が高く、ツールはその信号をマップや3D画像に変換する。ツールはウェブブラウザ上で無料で動作する。"
+                "x": "銀河を専門とするUniversity of Torontoの博士課程学生Nolan Koblischkeは、AnthropicのClaudeに、公開データセットからPlanet Nineの兆候を探し、見つからなければ新たな準惑星候補を探すよう指示した。「難しそうに聞こえるかもしれないが、それは実際に難しいからだ」と彼は書いた。「だが、君はとても難しい問題も解ける」"
               },
               {
                 "t": "p",
-                "x": "「AlphaFoldのようなAIツールは生物学を変えたが、その裏付けとなる証拠を示さずに答えだけを渡してくる」と、筆頭著者でWarwickの研究員であるDr. Chris Grahamは述べた。"
+                "x": "五時間後、ClaudeはNASAのTESSが2019年に撮影した異常に明るい天体を特定した。この天体は2022年と2023年の画像で新たな位置に現れ、太陽を周回していることを示していた。Claudeは混み合ったMilky Way（天の川）の背景光を取り除くため、「shift and stack」探索を一から自らコード化した。天体の直径は700〜900キロメートルと推定される。"
               },
               {
                 "t": "p",
-                "x": "ツールは細菌、酵母、ウイルスのタンパク質で検証され、Bacillus subtilisが丈夫な胞子を形成するのに必要なリング状チャネルにも適用された。公開版のAlphaFold 3はこのチャネルを完全にはモデル化できず、信頼度スコアはより小さな集合体を支持した。共進化の証拠と予測構造を組み合わせると、30個の同一ユニットからなるリングが示され、実験で決定された構造と一致した。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、共進化は直接の接触を証明するものではなく裏付けの証拠にすぎないと強調し、AIの予測や実験データと併用するよう勧めている。データはGitHubで公開されている。"
+                "x": "Koblischkeは他の望遠鏡の古い画像からもこの天体を見つけたが、その後、MITのチームが十一月に査読前のプレプリントでTESS TNO-2として独自に報告していたことを知った。チームは彼を論文に招いた。大きさはまだ検証が必要で、チームは電波望遠鏡の観測で確定させたいとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "进化线索助力核查AI\n蛋白质结构预测",
-          "body": "Warwick大学免费工具CoEVFold借助共进化核查AlphaFold等AI预测。",
-          "mini_headline": "免费工具核查AlphaFold模型",
+          "headline": "Claude从TESS图像中\n找到矮行星候选体",
+          "body": "应Toronto一名PhD学生之请，Claude约五小时在公开TESS图像中标出移动天体。",
+          "mini_headline": "Claude发现矮行星",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "用于基准测试的磷酸丙糖二聚体（1TRE）上，由CoEVFold套件运行的共进化耦合预测。Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS（左）与Subaru Telescope（右）图像中的矮行星候选体TESS TNO-2。它未出现在Pan-STARRS图像中，这有助于确认它并非背景恒星。"
               },
               {
                 "t": "p",
-                "x": "AlphaFold等AI系统如今能根据蛋白质序列预测其形状，但模型不展示推导过程，因此难以判断预测可信到什么程度。University of Warwick推出、发表于PLOS Computational Biology的新工具包CoEVFold，会将一种蛋白质与数千个近缘物种进行比较：在进化过程中协同变化的区域很可能彼此接触，工具再把这一信号转化为图谱和3D图像。这些工具可在网页浏览器中免费运行。"
+                "x": "专攻星系研究的University of Toronto博士生Nolan Koblischke让Anthropic的Claude在公开数据集中搜寻Planet Nine（第九行星）的迹象，若找不到，则寻找新的矮行星候选体。他写道：“这听起来可能很难，因为它确实很难。”“但你有能力解决非常难的问题。”"
               },
               {
                 "t": "p",
-                "x": "“AlphaFold这样的AI工具改变了生物学，但它们只给你答案，却不展示背后的证据。”第一作者、Warwick研究员Dr. Chris Graham说。"
+                "x": "五小时后，Claude识别出NASA的TESS于2019年拍到的一个异常明亮的天体，它在2022年和2023年的图像中出现在新的位置，表明其绕太阳运行。Claude从头编写了“shift and stack”（移位叠加）搜索代码，以滤除拥挤的Milky Way（银河系）背景光。该天体直径估计为700至900公里。"
               },
               {
                 "t": "p",
-                "x": "这些工具在细菌、酵母和病毒的蛋白质上接受了测试，并被用于Bacillus subtilis形成坚韧孢子所需的环状通道。公开版AlphaFold 3无法完整建模该通道，其置信度评分倾向于更小的组装体；将共进化证据与预测结构结合后，结果指向由30个相同单元组成的环，与实验测定的结构一致。"
-              },
-              {
-                "t": "p",
-                "x": "作者强调，共进化只是支持性证据，而非直接接触的证明，并建议将这些工具与AI预测和实验数据结合使用。数据已在GitHub上公开。"
+                "x": "Koblischke在其他望远镜的旧图像中也找到了这一天体，随后得知MIT的一个团队已在十一月一篇未经同行评审的预印本中独立将其报告为TESS TNO-2；对方邀请他加入论文。其大小仍待核实，团队希望借助射电望远镜观测加以确定。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pistas evolutivas verifican\nproteínas predichas por AI",
-          "body": "La herramienta gratuita CoEVFold de Warwick verifica con coevolución entre especies predicciones de AI como AlphaFold.",
-          "mini_headline": "Herramienta gratuita verifica modelos de AlphaFold",
+          "headline": "Claude ayuda a hallar un posible\nplaneta enano en fotos de TESS",
+          "body": "Guiado por un estudiante de PhD de Toronto, Claude halló un objeto móvil en imágenes de TESS en unas cinco horas.",
+          "mini_headline": "Claude halla un planeta enano",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "Predicción de acoplamientos coevolutivos realizada con el conjunto CoEVFold sobre el dímero de triosafosfato (1TRE), usado en las pruebas comparativas. Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "El posible planeta enano TESS TNO-2 en imágenes de Pan-STARRS (izquierda) y del Subaru Telescope (derecha). Su ausencia en las imágenes de Pan-STARRS ayudó a confirmar que no era una estrella de fondo."
               },
               {
                 "t": "p",
-                "x": "Sistemas de AI como AlphaFold ya pueden predecir la forma de una proteína a partir de su secuencia, pero los modelos no muestran su razonamiento, lo que dificulta juzgar hasta qué punto confiar en una predicción. Un nuevo conjunto de herramientas de la University of Warwick, CoEVFold, publicado en PLOS Computational Biology, compara una proteína en miles de especies emparentadas: las regiones que cambian juntas a lo largo de la evolución probablemente están en contacto, y las herramientas convierten esa señal en mapas e imágenes 3D. Las herramientas funcionan gratis en un navegador web."
+                "x": "Nolan Koblischke, doctorando de la University of Toronto especializado en galaxias, pidió a Claude, de Anthropic, que buscara en conjuntos de datos públicos señales del Planet Nine y, si no las hallaba, un nuevo candidato a planeta enano. “Puede sonar difícil, y es porque lo es”, escribió. “Pero eres capaz de resolver problemas muy difíciles”."
               },
               {
                 "t": "p",
-                "x": "\"Las herramientas de AI como AlphaFold han cambiado la biología, pero te entregan una respuesta sin mostrarte la evidencia que la respalda\", dijo el autor principal, Dr. Chris Graham, investigador en Warwick."
+                "x": "Tras cinco horas, Claude identificó un objeto inusualmente brillante captado por el TESS de NASA en 2019 que apareció en imágenes de 2022 y 2023 en nuevas posiciones, lo que indica que orbita el Sol. Claude programó desde el principio una búsqueda de tipo “shift and stack” para filtrar la luz del abarrotado fondo de la Milky Way (Vía Láctea). Se estima que el objeto mide entre 700 y 900 kilómetros de diámetro."
               },
               {
                 "t": "p",
-                "x": "Probadas con proteínas de bacterias, levaduras y virus, las herramientas se aplicaron a un canal en forma de anillo que Bacillus subtilis necesita para formar esporas resistentes. La versión pública de AlphaFold 3 no pudo modelar el canal completo y su puntuación de confianza favorecía un ensamblaje más pequeño; al combinar la evidencia coevolutiva con las estructuras predichas, el resultado apuntó a un anillo de 30 unidades idénticas, coincidente con la estructura determinada experimentalmente."
-              },
-              {
-                "t": "p",
-                "x": "Los autores subrayan que la coevolución es evidencia de apoyo y no prueba de un contacto directo, y recomiendan usar las herramientas junto con predicciones de AI y datos de laboratorio. Los datos están disponibles en GitHub."
+                "x": "Koblischke encontró el objeto en imágenes antiguas de otros telescopios y luego supo que un equipo del MIT lo había reportado de forma independiente como TESS TNO-2 en un preprint de noviembre que no ha sido revisado por pares; lo invitaron a sumarse a su artículo. Su tamaño aún debe verificarse, y el equipo espera que observaciones con radiotelescopios permitan precisarlo."
               }
             ]
           }
@@ -601,125 +497,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
-          "body": "Warwick의 CoEVFold는 공진화로 AlphaFold AI 예측을 검증한다.",
-          "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
+          "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
+          "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
+          "mini_headline": "Claude, 왜소행성 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 점이 배경 별이 아님을 확인하는 데 도움이 됐다."
               },
               {
                 "t": "p",
-                "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
+                "x": "은하를 전공하는 University of Toronto 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 그것이 안 되면 새로운 왜소행성 후보를 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+                "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 이 천체는 2022년과 2023년 영상에서 새로운 위치에 나타나 태양 주위를 공전하고 있음을 보여 줬다. Claude는 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 “shift and stack” 탐색 코드를 처음부터 작성했다. 이 천체의 지름은 700~900km로 추정된다."
               },
               {
                 "t": "p",
-                "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
+                "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 찾아냈고, 이후 MIT 연구팀이 지난달 동료 심사를 거치지 않은 프리프린트에서 이를 TESS TNO-2로 독자적으로 보고했다는 사실을 알게 됐다. 연구팀은 그를 논문에 합류하도록 초대했다. 크기는 아직 검증이 필요하며, 연구팀은 전파망원경 관측으로 이를 확정하길 기대한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "進化の手がかりでAI\nタンパク質構造予測を検証",
-          "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
-          "mini_headline": "AlphaFoldのモデルを検証する無料ツール",
+          "headline": "Claude、TESS画像で\n準惑星候補の発見に貢献",
+          "body": "TorontoのPhD学生の依頼でClaudeが約五時間でTESS画像の移動天体を発見した。",
+          "mini_headline": "Claudeが準惑星を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "ベンチマークに用いたトリオースリン酸の二量体(1TRE)について、CoEVFoldスイートで共進化カップリングを予測した結果。Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS（左）とSubaru Telescope（右）の画像に写る準惑星候補TESS TNO-2。Pan-STARRSの画像に写っていないことが、背景の恒星ではないと確認する助けになった。"
               },
               {
                 "t": "p",
-                "x": "AlphaFoldなどのAIシステムは、タンパク質の配列からその形を予測できるようになったが、モデルは導出の過程を示さないため、予測をどこまで信頼すべきか判断しにくい。University of Warwickが開発し、PLOS Computational Biologyに発表した新ツール群CoEVFoldは、あるタンパク質を数千の近縁種と比較する。進化の過程で連動して変化してきた領域は互いに接している可能性が高く、ツールはその信号をマップや3D画像に変換する。ツールはウェブブラウザ上で無料で動作する。"
+                "x": "銀河を専門とするUniversity of Torontoの博士課程学生Nolan Koblischkeは、AnthropicのClaudeに、公開データセットからPlanet Nineの兆候を探し、見つからなければ新たな準惑星候補を探すよう指示した。「難しそうに聞こえるかもしれないが、それは実際に難しいからだ」と彼は書いた。「だが、君はとても難しい問題も解ける」"
               },
               {
                 "t": "p",
-                "x": "「AlphaFoldのようなAIツールは生物学を変えたが、その裏付けとなる証拠を示さずに答えだけを渡してくる」と、筆頭著者でWarwickの研究員であるDr. Chris Grahamは述べた。"
+                "x": "五時間後、ClaudeはNASAのTESSが2019年に撮影した異常に明るい天体を特定した。この天体は2022年と2023年の画像で新たな位置に現れ、太陽を周回していることを示していた。Claudeは混み合ったMilky Way（天の川）の背景光を取り除くため、「shift and stack」探索を一から自らコード化した。天体の直径は700〜900キロメートルと推定される。"
               },
               {
                 "t": "p",
-                "x": "ツールは細菌、酵母、ウイルスのタンパク質で検証され、Bacillus subtilisが丈夫な胞子を形成するのに必要なリング状チャネルにも適用された。公開版のAlphaFold 3はこのチャネルを完全にはモデル化できず、信頼度スコアはより小さな集合体を支持した。共進化の証拠と予測構造を組み合わせると、30個の同一ユニットからなるリングが示され、実験で決定された構造と一致した。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、共進化は直接の接触を証明するものではなく裏付けの証拠にすぎないと強調し、AIの予測や実験データと併用するよう勧めている。データはGitHubで公開されている。"
+                "x": "Koblischkeは他の望遠鏡の古い画像からもこの天体を見つけたが、その後、MITのチームが十一月に査読前のプレプリントでTESS TNO-2として独自に報告していたことを知った。チームは彼を論文に招いた。大きさはまだ検証が必要で、チームは電波望遠鏡の観測で確定させたいとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "进化线索助力核查AI\n蛋白质结构预测",
-          "body": "Warwick大学免费工具CoEVFold借助共进化核查AlphaFold等AI预测。",
-          "mini_headline": "免费工具核查AlphaFold模型",
+          "headline": "Claude从TESS图像中\n找到矮行星候选体",
+          "body": "应Toronto一名PhD学生之请，Claude约五小时在公开TESS图像中标出移动天体。",
+          "mini_headline": "Claude发现矮行星",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "用于基准测试的磷酸丙糖二聚体（1TRE）上，由CoEVFold套件运行的共进化耦合预测。Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "Pan-STARRS（左）与Subaru Telescope（右）图像中的矮行星候选体TESS TNO-2。它未出现在Pan-STARRS图像中，这有助于确认它并非背景恒星。"
               },
               {
                 "t": "p",
-                "x": "AlphaFold等AI系统如今能根据蛋白质序列预测其形状，但模型不展示推导过程，因此难以判断预测可信到什么程度。University of Warwick推出、发表于PLOS Computational Biology的新工具包CoEVFold，会将一种蛋白质与数千个近缘物种进行比较：在进化过程中协同变化的区域很可能彼此接触，工具再把这一信号转化为图谱和3D图像。这些工具可在网页浏览器中免费运行。"
+                "x": "专攻星系研究的University of Toronto博士生Nolan Koblischke让Anthropic的Claude在公开数据集中搜寻Planet Nine（第九行星）的迹象，若找不到，则寻找新的矮行星候选体。他写道：“这听起来可能很难，因为它确实很难。”“但你有能力解决非常难的问题。”"
               },
               {
                 "t": "p",
-                "x": "“AlphaFold这样的AI工具改变了生物学，但它们只给你答案，却不展示背后的证据。”第一作者、Warwick研究员Dr. Chris Graham说。"
+                "x": "五小时后，Claude识别出NASA的TESS于2019年拍到的一个异常明亮的天体，它在2022年和2023年的图像中出现在新的位置，表明其绕太阳运行。Claude从头编写了“shift and stack”（移位叠加）搜索代码，以滤除拥挤的Milky Way（银河系）背景光。该天体直径估计为700至900公里。"
               },
               {
                 "t": "p",
-                "x": "这些工具在细菌、酵母和病毒的蛋白质上接受了测试，并被用于Bacillus subtilis形成坚韧孢子所需的环状通道。公开版AlphaFold 3无法完整建模该通道，其置信度评分倾向于更小的组装体；将共进化证据与预测结构结合后，结果指向由30个相同单元组成的环，与实验测定的结构一致。"
-              },
-              {
-                "t": "p",
-                "x": "作者强调，共进化只是支持性证据，而非直接接触的证明，并建议将这些工具与AI预测和实验数据结合使用。数据已在GitHub上公开。"
+                "x": "Koblischke在其他望远镜的旧图像中也找到了这一天体，随后得知MIT的一个团队已在十一月一篇未经同行评审的预印本中独立将其报告为TESS TNO-2；对方邀请他加入论文。其大小仍待核实，团队希望借助射电望远镜观测加以确定。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pistas evolutivas verifican\nproteínas predichas por AI",
-          "body": "La herramienta gratuita CoEVFold de Warwick verifica con coevolución entre especies predicciones de AI como AlphaFold.",
-          "mini_headline": "Herramienta gratuita verifica modelos de AlphaFold",
+          "headline": "Claude ayuda a hallar un posible\nplaneta enano en fotos de TESS",
+          "body": "Guiado por un estudiante de PhD de Toronto, Claude halló un objeto móvil en imágenes de TESS en unas cinco horas.",
+          "mini_headline": "Claude halla un planeta enano",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-                "cap": "Predicción de acoplamientos coevolutivos realizada con el conjunto CoEVFold sobre el dímero de triosafosfato (1TRE), usado en las pruebas comparativas. Credit: Chris Graham/University of Warwick"
+                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+                "cap": "El posible planeta enano TESS TNO-2 en imágenes de Pan-STARRS (izquierda) y del Subaru Telescope (derecha). Su ausencia en las imágenes de Pan-STARRS ayudó a confirmar que no era una estrella de fondo."
               },
               {
                 "t": "p",
-                "x": "Sistemas de AI como AlphaFold ya pueden predecir la forma de una proteína a partir de su secuencia, pero los modelos no muestran su razonamiento, lo que dificulta juzgar hasta qué punto confiar en una predicción. Un nuevo conjunto de herramientas de la University of Warwick, CoEVFold, publicado en PLOS Computational Biology, compara una proteína en miles de especies emparentadas: las regiones que cambian juntas a lo largo de la evolución probablemente están en contacto, y las herramientas convierten esa señal en mapas e imágenes 3D. Las herramientas funcionan gratis en un navegador web."
+                "x": "Nolan Koblischke, doctorando de la University of Toronto especializado en galaxias, pidió a Claude, de Anthropic, que buscara en conjuntos de datos públicos señales del Planet Nine y, si no las hallaba, un nuevo candidato a planeta enano. “Puede sonar difícil, y es porque lo es”, escribió. “Pero eres capaz de resolver problemas muy difíciles”."
               },
               {
                 "t": "p",
-                "x": "\"Las herramientas de AI como AlphaFold han cambiado la biología, pero te entregan una respuesta sin mostrarte la evidencia que la respalda\", dijo el autor principal, Dr. Chris Graham, investigador en Warwick."
+                "x": "Tras cinco horas, Claude identificó un objeto inusualmente brillante captado por el TESS de NASA en 2019 que apareció en imágenes de 2022 y 2023 en nuevas posiciones, lo que indica que orbita el Sol. Claude programó desde el principio una búsqueda de tipo “shift and stack” para filtrar la luz del abarrotado fondo de la Milky Way (Vía Láctea). Se estima que el objeto mide entre 700 y 900 kilómetros de diámetro."
               },
               {
                 "t": "p",
-                "x": "Probadas con proteínas de bacterias, levaduras y virus, las herramientas se aplicaron a un canal en forma de anillo que Bacillus subtilis necesita para formar esporas resistentes. La versión pública de AlphaFold 3 no pudo modelar el canal completo y su puntuación de confianza favorecía un ensamblaje más pequeño; al combinar la evidencia coevolutiva con las estructuras predichas, el resultado apuntó a un anillo de 30 unidades idénticas, coincidente con la estructura determinada experimentalmente."
-              },
-              {
-                "t": "p",
-                "x": "Los autores subrayan que la coevolución es evidencia de apoyo y no prueba de un contacto directo, y recomiendan usar las herramientas junto con predicciones de AI y datos de laboratorio. Los datos están disponibles en GitHub."
+                "x": "Koblischke encontró el objeto en imágenes antiguas de otros telescopios y luego supo que un equipo del MIT lo había reportado de forma independiente como TESS TNO-2 en un preprint de noviembre que no ha sido revisado por pares; lo invitaron a sumarse a su artículo. Su tamaño aún debe verificarse, y el equipo espera que observaciones con radiotelescopios permitan precisarlo."
               }
             ]
           }
@@ -727,141 +607,165 @@
       }
     },
     {
-      "id": "cucrzr-ml-copper-alloy-wire",
+      "id": "science-nboi2-triple-detector",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ML-designed 동선\n강도·전도도 함께 높여",
-      "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재 강도·전도도를 함께 올렸다.",
-      "mini_headline": "ML-designed 구리 합금 선재",
+      "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
+      "body": "초소형 검출기 하나의 출력만으로 신경망이 빛의 세기·편광·파장을 읽어 낸다.",
+      "mini_headline": "작은 검출기, 세 겹의 시야",
       "tool": "Science",
-      "source": "Nature Communications",
-      "url": "https://www.nature.com/articles/s41467-026-80678-3",
+      "source": "Physics (APS)",
+      "url": "https://physics.aps.org/articles/v19/s148",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "금속에서 기계적 강도와 전기전도도는 오랫동안 상충해 왔다. 전위 이동을 막는 결함이 전자까지 산란시키기 때문이다. 조성과 공정이 강하게 얽힌 석출강화형 Cu 합금에서는 이 문제가 특히 심각하다. 연구진은 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 하나로 묶은 이중 구동 폐루프 패러다임을 내놓았다."
+            "t": "img",
+            "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
           },
           {
             "t": "p",
-            "x": "연구진은 다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아 실험으로 구현했다. 미세조직에는 축 방향으로 길게 늘어난 미세 결정립, 반경 방향의 강한 <111> 집합조직, 분산된 Cr-rich 나노 석출물이 나타났다. 이렇게 만든 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 동시에 기록해 Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
+            "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망을 곁들여 세 특성을 한 번에 뽑아내는 마이크로미터 크기 검출기 하나를 시연했다. 통신, 영상 등에 쓸 초소형 광센서로 이어질 결과다."
           },
           {
             "t": "p",
-            "x": "이 성능은 두 요인이 맞물린 결과다. 방향성 결정립계 제어가 강화와 전자 수송 사이의 균형을 잡았고, Cr 석출은 Orowan 강화를 주면서 용질 산란을 줄였다. 이 프레임워크는 석출강화형 전도성 합금 전반에 옮겨 쓸 수 있는 전략이다."
+            "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성 때문에 이른바 벌크 광전 효과가 생긴다. 전압을 걸지 않아도 빛만 비추면 물질에 전류가 흐르는 현상이다. 이 전류는 빛의 세기, 편광, 파장에 따라 달라지므로 특성 조합마다 고유한 전기 신호가 나온다. Chen 연구팀은 이런 신호를 많이 측정해 신경망을 학습시켰고, 학습을 마친 신경망은 검출기의 전기 반응만 보고 미지의 빛 특성을 거꾸로 알아냈다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 이 방식으로 빛의 세기는 6% 이내, 편광각은 4° 이내, 파장은 2 nm 이내로 특정했다. 극저온이 필요했던 기존 뒤틀린 이중 이층 그래핀 소자와 달리 상온에서 작동한다는 점도 장점이다. (Phys. Rev. Lett. 137, 246901 (2026))"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ML-designed copper wires gain\nstrength and conductivity",
-          "body": "ML-guided composition screening yielded Cu-Cr-Zr wires that improve both strength and electrical conductivity.",
-          "mini_headline": "ML-designed copper alloy wires",
+          "headline": "One tiny detector reads light\nthree ways with a neural net",
+          "body": "A neural network reads light intensity, polarization and wavelength from one tiny detector's single output.",
+          "mini_headline": "Tiny detector,\ntriple vision",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The long-standing trade-off between mechanical strength and electrical conductivity in metals arises because defects that impede dislocation motion also scatter electrons. This challenge is acute in precipitation-strengthened Cu alloys, where composition and processing are strongly coupled. Here we report a dual-driven closed loop paradigm that integrates machine-learning guided composition screening with mechanism driven microstructure to overcome this constraint."
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "Multi-objective optimization identifies a high-performance Cr-Zr composition window, which is experimentally translated into a microstructure featuring axially elongated fine grains, strong radial <111> texture, and dispersed Cr-rich nanoprecipitates. The resulting wire exhibits an ultimate tensile strength of 565.2 MPa alongside an electrical conductivity of 85.5 %IACS, surpassing the reported performance envelope for Cu-Cr-Zr alloys."
+                "x": "Simultaneously measuring the intensity, polarization, and wavelength of light typically requires a bulky assembly of filters, gratings, and detector arrays. Now Xiaolong Chen at the Southern University of Science and Technology in China and his colleagues have demonstrated a single micrometer-sized detector that can extract all three properties at once, with the help of a neural network. The team’s results pave the way for ultracompact optical sensors for communication, imaging, and other applications."
               },
               {
                 "t": "p",
-                "x": "This performance arises from directional grain-boundary control, which balances strengthening and electron transport, together with Cr precipitation that provides Orowan strengthening while reducing solute scattering. The framework offers a transferable strategy for precipitation-strengthened conductive alloys."
+                "x": "The detector contains the layered semiconducting material NbOI2, whose crystal structure lacks inversion symmetry. This asymmetry gives rise to the so-called bulk photovoltaic effect, in which shining light on the material generates an electric current even without an applied voltage. Crucially, that current depends on the light’s intensity, polarization, and wavelength, providing distinctive electrical signals for different combinations of those properties. Chen and his colleagues measured many such signals and used them to train a neural network. The trained network could then work backward to identify unknown properties of light on the basis of the detector’s electrical response."
+              },
+              {
+                "t": "p",
+                "x": "The researchers found that their approach could pin down the intensity of light to within 6%, its polarization angle to within 4°, and its wavelength to within 2 nm. The detector also has the advantage of working at room temperature, unlike a previous device based on twisted double bilayer graphene, which needed cryogenic temperatures. (Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "ko": {
-          "headline": "ML-designed 동선\n강도·전도도 함께 높여",
-          "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재 강도·전도도를 함께 올렸다.",
-          "mini_headline": "ML-designed 구리 합금 선재",
+          "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
+          "body": "초소형 검출기 하나의 출력만으로 신경망이 빛의 세기·편광·파장을 읽어 낸다.",
+          "mini_headline": "작은 검출기, 세 겹의 시야",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "금속에서 기계적 강도와 전기전도도는 오랫동안 상충해 왔다. 전위 이동을 막는 결함이 전자까지 산란시키기 때문이다. 조성과 공정이 강하게 얽힌 석출강화형 Cu 합금에서는 이 문제가 특히 심각하다. 연구진은 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 하나로 묶은 이중 구동 폐루프 패러다임을 내놓았다."
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "연구진은 다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아 실험으로 구현했다. 미세조직에는 축 방향으로 길게 늘어난 미세 결정립, 반경 방향의 강한 <111> 집합조직, 분산된 Cr-rich 나노 석출물이 나타났다. 이렇게 만든 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 동시에 기록해 Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
+                "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망을 곁들여 세 특성을 한 번에 뽑아내는 마이크로미터 크기 검출기 하나를 시연했다. 통신, 영상 등에 쓸 초소형 광센서로 이어질 결과다."
               },
               {
                 "t": "p",
-                "x": "이 성능은 두 요인이 맞물린 결과다. 방향성 결정립계 제어가 강화와 전자 수송 사이의 균형을 잡았고, Cr 석출은 Orowan 강화를 주면서 용질 산란을 줄였다. 이 프레임워크는 석출강화형 전도성 합금 전반에 옮겨 쓸 수 있는 전략이다."
+                "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성 때문에 이른바 벌크 광전 효과가 생긴다. 전압을 걸지 않아도 빛만 비추면 물질에 전류가 흐르는 현상이다. 이 전류는 빛의 세기, 편광, 파장에 따라 달라지므로 특성 조합마다 고유한 전기 신호가 나온다. Chen 연구팀은 이런 신호를 많이 측정해 신경망을 학습시켰고, 학습을 마친 신경망은 검출기의 전기 반응만 보고 미지의 빛 특성을 거꾸로 알아냈다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 이 방식으로 빛의 세기는 6% 이내, 편광각은 4° 이내, 파장은 2 nm 이내로 특정했다. 극저온이 필요했던 기존 뒤틀린 이중 이층 그래핀 소자와 달리 상온에서 작동한다는 점도 장점이다. (Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ML-designed銅線\n強度と導電性を両立",
-          "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
-          "mini_headline": "ML-designed銅合金線材",
+          "headline": "小さな検出器ひとつで\n光を三通りに読み取る",
+          "body": "ニューラルネットワークが微小検出器ひとつの単一出力から光の強度・偏光・波長を読み取る。",
+          "mini_headline": "微小検出器で三重の視覚",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "金属の機械的強度と電気伝導性が長年トレードオフの関係にあるのは、転位の運動を妨げる欠陥が電子も散乱させるためである。この課題は、組成とプロセスが強く結びついた析出強化型Cu合金で特に深刻だ。本研究では、この制約を克服するため、machine-learning(機械学習)に導かれた組成スクリーニングとメカニズム主導の微細組織設計を統合した、二重駆動型の閉ループパラダイムを報告する。"
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "多目的最適化により高性能なCr-Zr組成ウィンドウを特定し、それを実験的に、軸方向に伸長した微細結晶粒、強い径方向<111>集合組織、分散したCr-rich ナノ析出物を備えた微細組織へと落とし込んだ。得られた線材は565.2 MPaの引張強さと85.5 %IACSの電気伝導率を併せ持ち、Cu-Cr-Zr合金で報告されてきた性能範囲を上回る。"
+                "x": "光の強度、偏光、波長を同時に測るには、通常フィルターや回折格子、検出器アレイを組み合わせたかさばる装置が必要だ。中国のSouthern University of Science and Technology（南方科技大学）のXiaolong Chenらは、ニューラルネットワークの助けを借りて三つの特性を一度に引き出せる、マイクロメートルサイズの単一検出器を実証した。この成果は、通信やイメージングなどに使う超小型光センサーへの道を開く。"
               },
               {
                 "t": "p",
-                "x": "この性能は、強化と電子輸送のバランスを取る方向性のある粒界制御と、Orowan強化をもたらしつつ溶質散乱を抑えるCrの析出によって生まれる。この枠組みは、析出強化型の導電性合金に応用可能な戦略となる。"
+                "x": "検出器には、結晶構造が反転対称性を持たない層状半導体材料NbOI2が使われている。この非対称性がいわゆるバルク光起電力効果を生み、電圧をかけなくても光を当てるだけで材料に電流が流れる。重要なのは、この電流が光の強度、偏光、波長に依存し、それらの組み合わせごとに特有の電気信号を生むことだ。Chenらは多数の信号を測定し、それを使ってニューラルネットワークを訓練した。訓練済みのネットワークは、検出器の電気応答から未知の光の特性を逆算できた。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは、この手法で光の強度を6%以内、偏光角を4°以内、波長を2 nm以内の精度で特定できることを示した。極低温を必要としたねじれ二重二層グラフェンによる従来素子と異なり、室温で動作する利点もある。(Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ML-designed铜线\n强度与导电性同步提升",
-          "body": "ML-guided成分筛选得到的Cu-Cr-Zr线材，强度和导电率同时提升。",
-          "mini_headline": "ML-designed铜合金线材",
+          "headline": "一个微型探测器借神经网络\n从三方面读取光",
+          "body": "神经网络从单个微型探测器的一路输出中读出光的强度、偏振和波长。",
+          "mini_headline": "微型探测器，三重视觉",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "金属的机械强度与导电性长期存在此消彼长的矛盾，原因在于阻碍位错运动的缺陷同样会散射电子。在成分与工艺强烈耦合的析出强化Cu合金中，这一难题尤为突出。本文提出一种双驱动闭环范式，将machine-learning（机器学习）引导的成分筛选与机制驱动的微观组织设计相结合，以突破这一限制。"
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "多目标优化确定了高性能Cr-Zr成分窗口，并通过实验转化为一种微观组织：轴向拉长的细小晶粒、强烈的径向<111>织构以及弥散分布的Cr-rich 纳米析出相。所得线材的极限抗拉强度达565.2 MPa，导电率达85.5 %IACS，超越了已报道的Cu-Cr-Zr合金性能范围。"
+                "x": "要同时测量光的强度、偏振和波长，通常需要由滤光片、光栅和探测器阵列组成的笨重装置。如今，中国Southern University of Science and Technology（南方科技大学）的Xiaolong Chen及其同事借助神经网络，展示了一个可同时提取这三种属性的微米级单一探测器。该成果为用于通信、成像等领域的超紧凑光学传感器铺平了道路。"
               },
               {
                 "t": "p",
-                "x": "这一性能源于兼顾强化与电子传输的定向晶界调控，以及提供Orowan强化并降低溶质散射的Cr析出。该框架为析出强化导电合金提供了一种可迁移的策略。"
+                "x": "该探测器包含层状半导体材料NbOI2，其晶体结构缺乏反演对称性。这种不对称性带来了所谓的体光伏效应：即使不施加电压，光照也能在材料中产生电流。关键在于，该电流取决于光的强度、偏振和波长，不同属性组合会产生独特的电信号。Chen及其同事测量了大量此类信号，并用它们训练神经网络。训练好的网络随后可根据探测器的电响应，反推出未知光的属性。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员发现，该方法可将光强测定在6%以内、偏振角在4°以内、波长在2 nm以内。与此前需要低温的扭转双双层石墨烯器件不同，该探测器还具备在室温下工作的优势。(Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cables de cobre ML-designed\nganan fuerza y conductividad",
-          "body": "Un cribado de composición ML-guided dio cables de Cu-Cr-Zr con más resistencia y conductividad eléctrica a la vez.",
-          "mini_headline": "Cables de aleación de cobre ML-designed",
+          "headline": "Un detector diminuto lee la luz\nde tres modos con red neuronal",
+          "body": "Una red neuronal lee intensidad, polarización y longitud de onda de la luz en la única salida de un detector diminuto.",
+          "mini_headline": "Detector diminuto, visión triple",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El antiguo compromiso entre resistencia mecánica y conductividad eléctrica en los metales surge porque los defectos que dificultan el movimiento de las dislocaciones también dispersan los electrones. Este reto es especialmente agudo en las aleaciones de Cu endurecidas por precipitación, donde composición y procesado están fuertemente acoplados. Aquí presentamos un paradigma de ciclo cerrado de doble impulso que integra el cribado de composición guiado por machine-learning con una microestructura basada en mecanismos para superar esta limitación."
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "La optimización multiobjetivo identifica una ventana de composición Cr-Zr de alto rendimiento, que se traslada experimentalmente a una microestructura con granos finos alargados axialmente, una fuerte textura radial <111> y nanoprecipitados Cr-rich dispersos. El cable resultante alcanza una resistencia a la tracción última de 565.2 MPa junto con una conductividad eléctrica de 85.5 %IACS, por encima del rango de rendimiento descrito para las aleaciones Cu-Cr-Zr."
+                "x": "Medir a la vez la intensidad, la polarización y la longitud de onda de la luz suele requerir un voluminoso conjunto de filtros, redes de difracción y matrices de detectores. Ahora, Xiaolong Chen, de la Southern University of Science and Technology de China, y sus colegas han demostrado un único detector de tamaño micrométrico capaz de extraer las tres propiedades a la vez con ayuda de una red neuronal. Los resultados abren el camino a sensores ópticos ultracompactos para comunicaciones, imagen y otras aplicaciones."
               },
               {
                 "t": "p",
-                "x": "Este rendimiento se debe al control direccional de los límites de grano, que equilibra el endurecimiento y el transporte de electrones, junto con la precipitación de Cr, que aporta endurecimiento de Orowan y reduce la dispersión por soluto. El marco ofrece una estrategia transferible para aleaciones conductoras endurecidas por precipitación."
+                "x": "El detector contiene el material semiconductor laminar NbOI2, cuya estructura cristalina carece de simetría de inversión. Esta asimetría da lugar al llamado efecto fotovoltaico de volumen, en el que iluminar el material genera una corriente eléctrica incluso sin voltaje aplicado. Lo crucial es que esa corriente depende de la intensidad, la polarización y la longitud de onda de la luz, lo que produce señales eléctricas distintivas para cada combinación de esas propiedades. Chen y sus colegas midieron muchas de esas señales y las usaron para entrenar una red neuronal. La red entrenada pudo luego trabajar a la inversa e identificar propiedades desconocidas de la luz a partir de la respuesta eléctrica del detector."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores comprobaron que su método podía determinar la intensidad de la luz con un margen del 6%, su ángulo de polarización con un margen de 4° y su longitud de onda con un margen de 2 nm. El detector tiene además la ventaja de funcionar a temperatura ambiente, a diferencia de un dispositivo anterior basado en grafeno bicapa doble retorcido, que necesitaba temperaturas criogénicas. (Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
@@ -869,89 +773,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ML-designed 동선\n강도·전도도 모두 향상",
-          "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재의 강도·전도도를 함께 높였다.",
-          "mini_headline": "ML-designed 구리 합금 선재",
+          "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
+          "body": "신경망이 초소형 검출기 하나의 단일 출력에서 빛의 세기·편광·파장을 읽어 낸다.",
+          "mini_headline": "작은 검출기, 세 겹의 시야",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "금속에서 기계적 강도와 전기전도도가 오랫동안 상충해 온 것은 전위 이동을 막는 결함이 전자도 산란시키기 때문이다. 이 문제는 조성과 공정이 강하게 얽혀 있는 석출강화형 Cu 합금에서 특히 심각하다. 연구진은 이 제약을 넘기 위해 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 통합한 이중 구동 폐루프 패러다임을 제시한다."
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아냈고, 이를 실험으로 구현해 축 방향으로 길게 늘어난 미세 결정립, 강한 반경 방향 <111> 집합조직, 분산된 Cr-rich 나노 석출물을 갖춘 미세조직을 얻었다. 그 결과 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 함께 보여, Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
+                "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망의 도움을 받아 이 세 가지 특성을 한꺼번에 추출하는 마이크로미터 크기의 단일 검출기를 시연했다. 이 결과는 통신, 영상 등에 쓰일 초소형 광센서로 가는 길을 연다."
               },
               {
                 "t": "p",
-                "x": "이 성능은 강화와 전자 수송의 균형을 맞추는 방향성 결정립계 제어, 그리고 Orowan 강화를 제공하면서 용질 산란을 줄이는 Cr 석출이 함께 작용한 결과다. 이 프레임워크는 석출강화형 전도성 합금에 옮겨 적용할 수 있는 전략을 제시한다."
+                "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성은 이른바 벌크 광전 효과를 낳는데, 전압을 걸지 않아도 빛을 비추면 물질에 전류가 흐르는 현상이다. 핵심은 이 전류가 빛의 세기, 편광, 파장에 따라 달라져 특성 조합마다 고유한 전기 신호를 낸다는 점이다. Chen 연구팀은 이런 신호를 다수 측정해 신경망을 학습시켰다. 학습된 신경망은 검출기의 전기적 반응을 바탕으로 미지의 빛 특성을 거꾸로 알아낼 수 있었다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 이 방식으로 빛의 세기를 6% 이내, 편광각을 4° 이내, 파장을 2 nm 이내로 특정할 수 있음을 확인했다. 이 검출기는 극저온이 필요했던 기존의 뒤틀린 이중 이층 그래핀 기반 소자와 달리 상온에서 작동한다는 장점도 있다. (Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ML-designed銅線\n強度と導電性を両立",
-          "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
-          "mini_headline": "ML-designed銅合金線材",
+          "headline": "小さな検出器ひとつで\n光を三通りに読み取る",
+          "body": "ニューラルネットワークが微小検出器ひとつの単一出力から光の強度・偏光・波長を読み取る。",
+          "mini_headline": "微小検出器で三重の視覚",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "金属の機械的強度と電気伝導性が長年トレードオフの関係にあるのは、転位の運動を妨げる欠陥が電子も散乱させるためである。この課題は、組成とプロセスが強く結びついた析出強化型Cu合金で特に深刻だ。本研究では、この制約を克服するため、machine-learning(機械学習)に導かれた組成スクリーニングとメカニズム主導の微細組織設計を統合した、二重駆動型の閉ループパラダイムを報告する。"
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "多目的最適化により高性能なCr-Zr組成ウィンドウを特定し、それを実験的に、軸方向に伸長した微細結晶粒、強い径方向<111>集合組織、分散したCr-rich ナノ析出物を備えた微細組織へと落とし込んだ。得られた線材は565.2 MPaの引張強さと85.5 %IACSの電気伝導率を併せ持ち、Cu-Cr-Zr合金で報告されてきた性能範囲を上回る。"
+                "x": "光の強度、偏光、波長を同時に測るには、通常フィルターや回折格子、検出器アレイを組み合わせたかさばる装置が必要だ。中国のSouthern University of Science and Technology（南方科技大学）のXiaolong Chenらは、ニューラルネットワークの助けを借りて三つの特性を一度に引き出せる、マイクロメートルサイズの単一検出器を実証した。この成果は、通信やイメージングなどに使う超小型光センサーへの道を開く。"
               },
               {
                 "t": "p",
-                "x": "この性能は、強化と電子輸送のバランスを取る方向性のある粒界制御と、Orowan強化をもたらしつつ溶質散乱を抑えるCrの析出によって生まれる。この枠組みは、析出強化型の導電性合金に応用可能な戦略となる。"
+                "x": "検出器には、結晶構造が反転対称性を持たない層状半導体材料NbOI2が使われている。この非対称性がいわゆるバルク光起電力効果を生み、電圧をかけなくても光を当てるだけで材料に電流が流れる。重要なのは、この電流が光の強度、偏光、波長に依存し、それらの組み合わせごとに特有の電気信号を生むことだ。Chenらは多数の信号を測定し、それを使ってニューラルネットワークを訓練した。訓練済みのネットワークは、検出器の電気応答から未知の光の特性を逆算できた。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは、この手法で光の強度を6%以内、偏光角を4°以内、波長を2 nm以内の精度で特定できることを示した。極低温を必要としたねじれ二重二層グラフェンによる従来素子と異なり、室温で動作する利点もある。(Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ML-designed铜线\n强度与导电性同步提升",
-          "body": "ML-guided成分筛选得到的Cu-Cr-Zr线材，强度和导电率同时提升。",
-          "mini_headline": "ML-designed铜合金线材",
+          "headline": "一个微型探测器借神经网络\n从三方面读取光",
+          "body": "神经网络从单个微型探测器的一路输出中读出光的强度、偏振和波长。",
+          "mini_headline": "微型探测器，三重视觉",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "金属的机械强度与导电性长期存在此消彼长的矛盾，原因在于阻碍位错运动的缺陷同样会散射电子。在成分与工艺强烈耦合的析出强化Cu合金中，这一难题尤为突出。本文提出一种双驱动闭环范式，将machine-learning（机器学习）引导的成分筛选与机制驱动的微观组织设计相结合，以突破这一限制。"
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "多目标优化确定了高性能Cr-Zr成分窗口，并通过实验转化为一种微观组织：轴向拉长的细小晶粒、强烈的径向<111>织构以及弥散分布的Cr-rich 纳米析出相。所得线材的极限抗拉强度达565.2 MPa，导电率达85.5 %IACS，超越了已报道的Cu-Cr-Zr合金性能范围。"
+                "x": "要同时测量光的强度、偏振和波长，通常需要由滤光片、光栅和探测器阵列组成的笨重装置。如今，中国Southern University of Science and Technology（南方科技大学）的Xiaolong Chen及其同事借助神经网络，展示了一个可同时提取这三种属性的微米级单一探测器。该成果为用于通信、成像等领域的超紧凑光学传感器铺平了道路。"
               },
               {
                 "t": "p",
-                "x": "这一性能源于兼顾强化与电子传输的定向晶界调控，以及提供Orowan强化并降低溶质散射的Cr析出。该框架为析出强化导电合金提供了一种可迁移的策略。"
+                "x": "该探测器包含层状半导体材料NbOI2，其晶体结构缺乏反演对称性。这种不对称性带来了所谓的体光伏效应：即使不施加电压，光照也能在材料中产生电流。关键在于，该电流取决于光的强度、偏振和波长，不同属性组合会产生独特的电信号。Chen及其同事测量了大量此类信号，并用它们训练神经网络。训练好的网络随后可根据探测器的电响应，反推出未知光的属性。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员发现，该方法可将光强测定在6%以内、偏振角在4°以内、波长在2 nm以内。与此前需要低温的扭转双双层石墨烯器件不同，该探测器还具备在室温下工作的优势。(Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cables de cobre ML-designed\nganan fuerza y conductividad",
-          "body": "Un cribado de composición ML-guided dio cables de Cu-Cr-Zr con más resistencia y conductividad eléctrica a la vez.",
-          "mini_headline": "Cables de aleación de cobre ML-designed",
+          "headline": "Un detector diminuto lee la luz\nde tres modos con red neuronal",
+          "body": "Una red neuronal lee intensidad, polarización y longitud de onda de la luz en la única salida de un detector diminuto.",
+          "mini_headline": "Detector diminuto, visión triple",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El antiguo compromiso entre resistencia mecánica y conductividad eléctrica en los metales surge porque los defectos que dificultan el movimiento de las dislocaciones también dispersan los electrones. Este reto es especialmente agudo en las aleaciones de Cu endurecidas por precipitación, donde composición y procesado están fuertemente acoplados. Aquí presentamos un paradigma de ciclo cerrado de doble impulso que integra el cribado de composición guiado por machine-learning con una microestructura basada en mecanismos para superar esta limitación."
+                "t": "img",
+                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
               },
               {
                 "t": "p",
-                "x": "La optimización multiobjetivo identifica una ventana de composición Cr-Zr de alto rendimiento, que se traslada experimentalmente a una microestructura con granos finos alargados axialmente, una fuerte textura radial <111> y nanoprecipitados Cr-rich dispersos. El cable resultante alcanza una resistencia a la tracción última de 565.2 MPa junto con una conductividad eléctrica de 85.5 %IACS, por encima del rango de rendimiento descrito para las aleaciones Cu-Cr-Zr."
+                "x": "Medir a la vez la intensidad, la polarización y la longitud de onda de la luz suele requerir un voluminoso conjunto de filtros, redes de difracción y matrices de detectores. Ahora, Xiaolong Chen, de la Southern University of Science and Technology de China, y sus colegas han demostrado un único detector de tamaño micrométrico capaz de extraer las tres propiedades a la vez con ayuda de una red neuronal. Los resultados abren el camino a sensores ópticos ultracompactos para comunicaciones, imagen y otras aplicaciones."
               },
               {
                 "t": "p",
-                "x": "Este rendimiento se debe al control direccional de los límites de grano, que equilibra el endurecimiento y el transporte de electrones, junto con la precipitación de Cr, que aporta endurecimiento de Orowan y reduce la dispersión por soluto. El marco ofrece una estrategia transferible para aleaciones conductoras endurecidas por precipitación."
+                "x": "El detector contiene el material semiconductor laminar NbOI2, cuya estructura cristalina carece de simetría de inversión. Esta asimetría da lugar al llamado efecto fotovoltaico de volumen, en el que iluminar el material genera una corriente eléctrica incluso sin voltaje aplicado. Lo crucial es que esa corriente depende de la intensidad, la polarización y la longitud de onda de la luz, lo que produce señales eléctricas distintivas para cada combinación de esas propiedades. Chen y sus colegas midieron muchas de esas señales y las usaron para entrenar una red neuronal. La red entrenada pudo luego trabajar a la inversa e identificar propiedades desconocidas de la luz a partir de la respuesta eléctrica del detector."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores comprobaron que su método podía determinar la intensidad de la luz con un margen del 6%, su ángulo de polarización con un margen de 4° y su longitud de onda con un margen de 2 nm. El detector tiene además la ventaja de funcionar a temperatura ambiente, a diferencia de un dispositivo anterior basado en grafeno bicapa doble retorcido, que necesitaba temperaturas criogénicas. (Phys. Rev. Lett. 137, 246901 (2026))"
               }
             ]
           }
@@ -959,346 +879,533 @@
       }
     },
     {
-      "id": "lunar-crater-age-symbolic-regression",
+      "id": "science-gan-raman-graphene",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-derived formula estimates\nthe age of lunar craters",
-      "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
-      "mini_headline": "Formula dates lunar craters",
+      "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
+      "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
+      "mini_headline": "AI가 꼬인 그래핀을 읽다",
       "tool": "Science",
-      "source": "Universe Today",
-      "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
-            "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
-          },
-          {
             "t": "p",
-            "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
-          },
-          {
-            "t": "p",
-            "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
+            "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 참여한 연구진이 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 꼬인 이층 그래핀은 꼬임 각도에 따라 전자 성질이 달라진다."
           },
           {
             "t": "img",
-            "src": "https://www.universetoday.com/article_images/13638.jpg",
-            "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+            "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
           },
           {
             "t": "p",
-            "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
+            "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 합성곱 신경망(CNN)은 피크를 손으로 판별하지 않고도 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 생성 스펙트럼이 물리적으로 그럴듯한지는 일곱 가지 정량 Raman 지표로 따로 확인했다."
+          },
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+            "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
+          },
+          {
+            "t": "p",
+            "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 남은 과제는 각도 분해능을 더 세밀하게 높이고 실제 저신호 측정에서 검증하는 일이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI-derived formula estimates\nthe age of lunar craters",
-          "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
-          "mini_headline": "Formula dates lunar craters",
+          "headline": "Synthetic spectra teach AI\nto read twisted graphene",
+          "body": "A CNN trained on 209 real and 4,000 GAN-made Raman spectra sorts graphene layers and twist angles with 99.8% accuracy.",
+          "mini_headline": "AI reads\ntwisted graphene",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
-                "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
-              },
-              {
                 "t": "p",
-                "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
-              },
-              {
-                "t": "p",
-                "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
+                "x": "Researchers at Tohoku University, led by Assistant Professor Yaping Qi with Professor Yong P. Chen, used Raman spectroscopy to classify twisted bilayer graphene, whose twist angle shapes its electronic behavior."
               },
               {
                 "t": "img",
-                "src": "https://www.universetoday.com/article_images/13638.jpg",
-                "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "Workflow for classifying graphene structures: generated spectra augment the training data. Credit: Qi et al., CC BY 4.0"
               },
               {
                 "t": "p",
-                "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
+                "x": "Starting from 209 measured spectra, a generative adversarial network (GAN) created 4,000 synthetic spectra for training. A convolutional neural network (CNN) then distinguished monolayer graphene from twisted bilayer graphene in three angle ranges (0–9°, 9–20° and 20–30°) without manual peak identification, reaching 99.8% accuracy in 10-fold cross-validation and 99.6% with simulated noise as strong as the signal. Seven quantitative Raman descriptors checked the physical realism of the generated spectra."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAM heatmaps: activation concentrates on the G-band and 2D-band regions. Credit: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "“Generative AI offers a route to extracting this information when experimental data are limited,” Qi says. Finer angle resolution and validation on real low-signal measurements are next. The study appears in Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
+          "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
+          "mini_headline": "AI가 꼬인 그래핀을 읽다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 참여한 연구진이 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 꼬인 이층 그래핀은 꼬임 각도에 따라 전자 성질이 달라진다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 합성곱 신경망(CNN)은 피크를 손으로 판별하지 않고도 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 생성 스펙트럼이 물리적으로 그럴듯한지는 일곱 가지 정량 Raman 지표로 따로 확인했다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 남은 과제는 각도 분해능을 더 세밀하게 높이고 실제 저신호 측정에서 검증하는 일이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "合成スペクトルでAIが\nねじれグラフェンを読む",
+          "body": "CNNはRaman実測209件とGAN-made 4,000件で精度99.8%に達した。",
+          "mini_headline": "AIがねじれグラフェンを読む",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Tohoku University（東北大学）のYaping Qi助教が率い、Yong P. Chen教授も加わった研究チームは、Raman分光法を用いてねじれ二層グラフェンを分類した。ねじれ角はこの物質の電子的性質を左右する。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "グラフェン構造の分類ワークフロー：生成したスペクトルで学習データを拡張する。提供：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは実測した209本のスペクトルを出発点に、敵対的生成ネットワーク（GAN）で学習用の合成スペクトル4,000本を作成した。続いて畳み込みニューラルネットワーク（CNN）が、手作業によるピーク同定なしに単層グラフェンと三つの角度範囲（0–9°、9–20°、20–30°）のねじれ二層グラフェンを識別し、10-fold交差検証で99.8%、信号と同程度の強さの模擬ノイズ下でも99.6%の精度を達成した。七つの定量的なRaman記述子で、生成スペクトルの物理的妥当性を確認した。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAMヒートマップ：活性化はG-bandと2D-bandの領域に集中する。提供：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "「実験データが限られる場合、生成AIはこうした情報を引き出す道を開く」とQiは語る。今後はより細かい角度分解能と、実際の低信号測定での検証に取り組む。研究はApplied Materials Today（DOI 10.1016/j.apmt.2026.103516）に掲載された。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "合成光谱教AI\n读懂扭转石墨烯",
+          "body": "CNN以209条实测与4,000条GAN-made Raman光谱训练，准确率达99.8%。",
+          "mini_headline": "AI读懂扭转石墨烯",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "由Tohoku University（东北大学）助理教授Yaping Qi领导、Yong P. Chen教授参与的研究团队，利用Raman光谱对扭转双层石墨烯进行分类；其扭转角决定了材料的电子行为。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "石墨烯结构分类流程：生成的光谱用于扩充训练数据。图片来源：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "研究人员以209条实测光谱为起点，用生成对抗网络（GAN）生成了4,000条合成光谱用于训练。随后，卷积神经网络（CNN）无需人工识别峰位，即可区分单层石墨烯与三个角度区间（0–9°、9–20°和20–30°）的扭转双层石墨烯，在10-fold交叉验证中准确率达99.8%，在加入与信号同等强度的模拟噪声后仍达99.6%。七项定量Raman描述符检验了生成光谱的物理真实性。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAM热图：激活集中在G-band和2D-band区域。图片来源：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "“在实验数据有限时，生成式AI为提取这类信息提供了一条途径，”Qi说。下一步是提高角度分辨率，并在真实低信号测量中进行验证。该研究发表于Applied Materials Today（DOI 10.1016/j.apmt.2026.103516）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Fórmula AI-derived estima\nla edad de cráteres lunares",
-          "body": "Un equipo chino unió simulaciones de degradación y regresión simbólica en una fórmula para datar cráteres lunares.",
-          "mini_headline": "Una fórmula data los cráteres lunares",
+          "headline": "Con espectros sintéticos, la AI\naprende a leer grafeno retorcido",
+          "body": "Una CNN con 209 espectros Raman reales y 4,000 GAN-made clasifica capas y giros de grafeno con 99.8% de acierto.",
+          "mini_headline": "La AI lee grafeno retorcido",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
-                "cap": "Esta vista del cráter Aristarchus desde el Lunar Reconnaissance Orbiter (LRO) muestra con claridad paredes en terrazas y picos centrales. Credit: NASA/GSFC/ASU"
-              },
-              {
                 "t": "p",
-                "x": "En un estudio reciente dirigido por investigadores del Aerospace Information Research Institute de la Academia China de Ciencias (AIRCAS), un equipo analizó 140 cráteres de impacto lunares alrededor del sitio de aterrizaje de la misión Chang'e-6. El resultado es un modelo matemático que usa parámetros morfométricos para estimar con rapidez la degradación y la edad de los cráteres de impacto lunares, publicado en la revista Icarus."
-              },
-              {
-                "t": "p",
-                "x": "Los micrometeoroides añaden cada día entre 11 y 1,100 toneladas de polvo a la superficie lunar, lo que vuelve los cráteres gradualmente menos profundos. Tradicionalmente, los científicos medían la degradación a partir de la difusión topográfica, lo que exigía repetir simulaciones y comparar perfiles de cráteres."
+                "x": "Investigadores de la Tohoku University, dirigidos por el profesor asistente Yaping Qi junto con el profesor Yong P. Chen, usaron espectroscopia Raman para clasificar grafeno bicapa retorcido, cuyo ángulo de giro determina su comportamiento electrónico."
               },
               {
                 "t": "img",
-                "src": "https://www.universetoday.com/article_images/13638.jpg",
-                "cap": "Esta imagen del Lunar Reconnaissance Orbiter de NASA muestra el módulo de aterrizaje chino Chang'e 6 en la cuenca Apollo, en la cara oculta de la Luna, el 7 de junio de 2024. Credit: NASA/Goddard/Arizona State University"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "Flujo de trabajo para clasificar estructuras de grafeno: los espectros generados amplían los datos de entrenamiento. Crédito: Qi et al., CC BY 4.0"
               },
               {
                 "t": "p",
-                "x": "El nuevo modelo combina simulaciones de degradación topográfica basadas en difusión con regresión simbólica, una técnica de AI que explora variables conocidas para descubrir las fórmulas subyacentes, y obtiene una ecuación sencilla que vincula el diámetro actual del cráter y la relación profundidad-diámetro con el modelo de degradación estandarizado (K 1000). Aplicado a 140 cráteres mayores de 480 m, arrojó un estado de degradación de 14,830 ± 645 m²; combinado con la edad 2.83-billion-year de las muestras de Chang'e-6, da una tasa de degradación de 5.24 ± 0.22 m² por millón de años. La fórmula, rápida y lista para usar, permite a los científicos cartografiar y datar con rapidez miles de cráteres (de 0.4–5.0 km de diámetro)."
+                "x": "A partir de 209 espectros medidos, una red generativa antagónica (GAN) creó 4,000 espectros sintéticos para el entrenamiento. Después, una red neuronal convolucional (CNN) distinguió el grafeno monocapa del grafeno bicapa retorcido en tres rangos de ángulo (0–9°, 9–20° y 20–30°) sin identificación manual de picos, con un 99.8% de precisión en una validación cruzada 10-fold y un 99.6% con ruido simulado tan intenso como la señal. Siete descriptores Raman cuantitativos verificaron el realismo físico de los espectros generados."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Mapas de calor Grad-CAM: la activación se concentra en las regiones de la G-band y la 2D-band. Crédito: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "“La AI generativa ofrece una vía para extraer esta información cuando los datos experimentales son limitados”, afirma Qi. Los próximos pasos son una resolución angular más fina y la validación con mediciones reales de baja señal. El estudio se publica en Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Fórmula AI-derived estima\nla edad de cráteres lunares",
-          "body": "Un equipo chino unió simulaciones de degradación y regresión simbólica en una fórmula para datar cráteres lunares.",
-          "mini_headline": "Una fórmula data los cráteres lunares",
+        "ko": {
+          "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
+          "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
+          "mini_headline": "AI가 꼬인 그래핀을 읽다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
-                "cap": "Esta vista del cráter Aristarchus desde el Lunar Reconnaissance Orbiter (LRO) muestra con claridad paredes en terrazas y picos centrales. Credit: NASA/GSFC/ASU"
-              },
-              {
                 "t": "p",
-                "x": "En un estudio reciente dirigido por investigadores del Aerospace Information Research Institute de la Academia China de Ciencias (AIRCAS), un equipo analizó 140 cráteres de impacto lunares alrededor del sitio de aterrizaje de la misión Chang'e-6. El resultado es un modelo matemático que usa parámetros morfométricos para estimar con rapidez la degradación y la edad de los cráteres de impacto lunares, publicado en la revista Icarus."
-              },
-              {
-                "t": "p",
-                "x": "Los micrometeoroides añaden cada día entre 11 y 1,100 toneladas de polvo a la superficie lunar, lo que vuelve los cráteres gradualmente menos profundos. Tradicionalmente, los científicos medían la degradación a partir de la difusión topográfica, lo que exigía repetir simulaciones y comparar perfiles de cráteres."
+                "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 함께한 연구진은 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 이 물질은 꼬임 각도에 따라 전자적 성질이 달라진다."
               },
               {
                 "t": "img",
-                "src": "https://www.universetoday.com/article_images/13638.jpg",
-                "cap": "Esta imagen del Lunar Reconnaissance Orbiter de NASA muestra el módulo de aterrizaje chino Chang'e 6 en la cuenca Apollo, en la cara oculta de la Luna, el 7 de junio de 2024. Credit: NASA/Goddard/Arizona State University"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
               },
               {
                 "t": "p",
-                "x": "El nuevo modelo combina simulaciones de degradación topográfica basadas en difusión con regresión simbólica, una técnica de AI que explora variables conocidas para descubrir las fórmulas subyacentes, y obtiene una ecuación sencilla que vincula el diámetro actual del cráter y la relación profundidad-diámetro con el modelo de degradación estandarizado (K 1000). Aplicado a 140 cráteres mayores de 480 m, arrojó un estado de degradación de 14,830 ± 645 m²; combinado con la edad 2.83-billion-year de las muestras de Chang'e-6, da una tasa de degradación de 5.24 ± 0.22 m² por millón de años. La fórmula, rápida y lista para usar, permite a los científicos cartografiar y datar con rapidez miles de cráteres (de 0.4–5.0 km de diámetro)."
+                "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 이어 합성곱 신경망(CNN)이 수동 피크 판별 없이 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 일곱 가지 정량적 Raman 지표로 생성 스펙트럼의 물리적 사실성도 확인했다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 다음 과제는 더 세밀한 각도 분해능과 실제 저신호 측정에서의 검증이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "合成スペクトルでAIが\nねじれグラフェンを読む",
+          "body": "CNNはRaman実測209件とGAN-made 4,000件で精度99.8%に達した。",
+          "mini_headline": "AIがねじれグラフェンを読む",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Tohoku University（東北大学）のYaping Qi助教が率い、Yong P. Chen教授も加わった研究チームは、Raman分光法を用いてねじれ二層グラフェンを分類した。ねじれ角はこの物質の電子的性質を左右する。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "グラフェン構造の分類ワークフロー：生成したスペクトルで学習データを拡張する。提供：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは実測した209本のスペクトルを出発点に、敵対的生成ネットワーク（GAN）で学習用の合成スペクトル4,000本を作成した。続いて畳み込みニューラルネットワーク（CNN）が、手作業によるピーク同定なしに単層グラフェンと三つの角度範囲（0–9°、9–20°、20–30°）のねじれ二層グラフェンを識別し、10-fold交差検証で99.8%、信号と同程度の強さの模擬ノイズ下でも99.6%の精度を達成した。七つの定量的なRaman記述子で、生成スペクトルの物理的妥当性を確認した。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAMヒートマップ：活性化はG-bandと2D-bandの領域に集中する。提供：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "「実験データが限られる場合、生成AIはこうした情報を引き出す道を開く」とQiは語る。今後はより細かい角度分解能と、実際の低信号測定での検証に取り組む。研究はApplied Materials Today（DOI 10.1016/j.apmt.2026.103516）に掲載された。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "合成光谱教AI\n读懂扭转石墨烯",
+          "body": "CNN以209条实测与4,000条GAN-made Raman光谱训练，准确率达99.8%。",
+          "mini_headline": "AI读懂扭转石墨烯",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "由Tohoku University（东北大学）助理教授Yaping Qi领导、Yong P. Chen教授参与的研究团队，利用Raman光谱对扭转双层石墨烯进行分类；其扭转角决定了材料的电子行为。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "石墨烯结构分类流程：生成的光谱用于扩充训练数据。图片来源：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "研究人员以209条实测光谱为起点，用生成对抗网络（GAN）生成了4,000条合成光谱用于训练。随后，卷积神经网络（CNN）无需人工识别峰位，即可区分单层石墨烯与三个角度区间（0–9°、9–20°和20–30°）的扭转双层石墨烯，在10-fold交叉验证中准确率达99.8%，在加入与信号同等强度的模拟噪声后仍达99.6%。七项定量Raman描述符检验了生成光谱的物理真实性。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Grad-CAM热图：激活集中在G-band和2D-band区域。图片来源：Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "“在实验数据有限时，生成式AI为提取这类信息提供了一条途径，”Qi说。下一步是提高角度分辨率，并在真实低信号测量中进行验证。该研究发表于Applied Materials Today（DOI 10.1016/j.apmt.2026.103516）。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Con espectros sintéticos, la AI\naprende a leer grafeno retorcido",
+          "body": "Una CNN con 209 espectros Raman reales y 4,000 GAN-made clasifica capas y giros de grafeno con 99.8% de acierto.",
+          "mini_headline": "La AI lee grafeno retorcido",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Investigadores de la Tohoku University, dirigidos por el profesor asistente Yaping Qi junto con el profesor Yong P. Chen, usaron espectroscopia Raman para clasificar grafeno bicapa retorcido, cuyo ángulo de giro determina su comportamiento electrónico."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+                "cap": "Flujo de trabajo para clasificar estructuras de grafeno: los espectros generados amplían los datos de entrenamiento. Crédito: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "A partir de 209 espectros medidos, una red generativa antagónica (GAN) creó 4,000 espectros sintéticos para el entrenamiento. Después, una red neuronal convolucional (CNN) distinguió el grafeno monocapa del grafeno bicapa retorcido en tres rangos de ángulo (0–9°, 9–20° y 20–30°) sin identificación manual de picos, con un 99.8% de precisión en una validación cruzada 10-fold y un 99.6% con ruido simulado tan intenso como la señal. Siete descriptores Raman cuantitativos verificaron el realismo físico de los espectros generados."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+                "cap": "Mapas de calor Grad-CAM: la activación se concentra en las regiones de la G-band y la 2D-band. Crédito: Qi et al., CC BY 4.0"
+              },
+              {
+                "t": "p",
+                "x": "“La AI generativa ofrece una vía para extraer esta información cuando los datos experimentales son limitados”, afirma Qi. Los próximos pasos son una resolución angular más fina y la validación con mediciones reales de baja señal. El estudio se publica en Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
               }
             ]
           }
         }
-      },
-      "i18n_status": {
-        "ko": "fallback",
-        "ja": "fallback",
-        "zh": "fallback"
       }
     },
     {
-      "id": "visnet-pima-biomolecular-forcefield",
+      "id": "science-michigan-phononic-metastructure",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
-      "body": "ViSNet-PIMA는 장거리 상호작용을 익혀 생체분자 에너지·힘을 정밀 예측한다.",
-      "mini_headline": "생체분자용 AI 역장",
+      "headline": "기계식 메타물질이\n신경망으로 작동한다",
+      "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
+      "mini_headline": "메타물질 신경망",
       "tool": "Science",
-      "source": "Nature Machine Intelligence",
-      "url": "https://www.nature.com/articles/s42256-026-01367-w",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
       "accent": "#ff5a4d",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+            "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
+          },
+          {
             "t": "p",
-            "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하게 해 준다. 그 핵심은 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이다. 하지만 기존 MLFFs는 대부분 원자 간 상호작용을 국소적이라고 가정한다. 그래서 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하기 어렵다."
+            "x": "University of Michigan 공학자들이 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들어 기계적 비트에 비휘발성 메모리를 저장했다. 11-by-11 격자의 각 칸은 자석 간격에 따라 0과 1을 오가는 쌍안정 요소다. 칸이 전환되면 격자의 강성이 바뀌고, 이렇게 생긴 패턴이 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
+          },
+          {
+            "t": "p",
+            "x": "학습 과정에서는 주파수 가중치를 조정해 입력파마다 다른 패턴과 공진하게 만든다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 가려냈다. 시뮬레이션한 손글씨 숫자 “0”과 “1”의 테스트 정확도는 93.3%였다."
           },
           {
             "t": "img",
-            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-            "cap": "Fig. 1: ViSNet-PIMA 전체 파이프라인과 AI2BMD 통합 구조."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+            "cap": "고속 파동 영상에 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습이 담겼다. 출처: Science Advances (2026)에서 각색"
           },
           {
             "t": "p",
-            "x": "연구진이 소개한 ViSNet-PIMA는 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현으로 장거리 정전기 효과를 잡아내고, 분자 기하 구조도 정확히 인코딩한다. MD22와 AIMD-Chig에서 ViSNet-PIMA는 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들보다 앞섰다. PIMA를 다른 MLFFs에 붙이면 성능이 최대 59.5% 좋아진다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-            "cap": "Fig. 2: AIMD-Chig 데이터셋으로 평가한 ViSNet-PIMA."
-          },
-          {
-            "t": "p",
-            "x": "AI2BMD-PIMA는 단백질 조각 사이의 비국소 계산을 분자역학 대신 ViSNet-PIMA로 처리한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차가 50% 넘게 줄었다."
+            "x": "각 입력이 어떤 기하학적 특징을 들뜨게 하는지 파동 영상으로 직접 볼 수 있다. 그래서 저자들은 이 장치를 불투명한 블랙박스가 아닌, 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ViSNet-PIMA sharpens AI force\nfields for biomolecules",
-          "body": "ViSNet-PIMA models long-range atomic interactions to predict biomolecular energies and forces more accurately.",
-          "mini_headline": "AI force field for biomolecules",
+          "headline": "A mechanical metamaterial\nworks as a neural network",
+          "body": "A Michigan bistable metastructure stores bits that trap elastic waves and classifies shapes with 100% accuracy.",
+          "mini_headline": "Metamaterial\nneural network",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "The hardware platform encodes memory in mechanical bits and perceives information with elastic waves. Credit: Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Artificial intelligence (AI)-based molecular dynamics simulation efficiently brings ab initio calculations to biomolecules, with machine learning force fields (MLFFs) at its core for predicting molecular energies and forces. Most existing MLFFs assume localized interatomic interactions, limiting their ability to accurately model non-local interactions, which are crucial in biomolecular dynamics."
+                "x": "University of Michigan engineers built a 33 by 33 cm, three-layer phononic metastructure that stores nonvolatile memory in mechanical bits. Each square in an 11-by-11 grid is a bistable element that switches between 0 and 1 by changing the spacing of its magnets, altering the grid’s stiffness. The resulting patterns create localized defects that trap elastic wave energy at specific resonance frequencies."
+              },
+              {
+                "t": "p",
+                "x": "Training tunes frequency weights so different input waves resonate with different patterns. The analog neural network classified squares, triangles and crosses with 98.1% training and 100% testing accuracy, and simulated handwritten “0” and “1” digits with 93.3% testing accuracy."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: The overall pipeline of ViSNet-PIMA and its incorporation into AI2BMD."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "High-speed wave imaging shows tailored input waves exciting corners, edges and loops. Credit: adapted from Science Advances (2026)"
               },
               {
                 "t": "p",
-                "x": "Here we introduce ViSNet-PIMA, which learns non-local interactions through a physics-informed multipole aggregator (PIMA) that uses learnable charge- and dipole-like representations to capture long-range electrostatic effects while accurately encoding molecular geometry. ViSNet-PIMA outperforms state-of-the-art MLFF baselines for energy and force predictions across biomolecules and conformations on MD22 and AIMD-Chig. Adding PIMA to other MLFFs yields performance gains of up to 59.5%."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: Evaluations of ViSNet-PIMA on AIMD-Chig dataset."
-              },
-              {
-                "t": "p",
-                "x": "The proposed AI2BMD-PIMA replaces molecular mechanics-based non-local calculations among protein fragments with ViSNet-PIMA and thus reduces the energy and force errors by more than 50% across diverse protein conformations, including folding and unfolding trajectories."
+                "x": "Because wave imaging shows which geometric features each input excites, the authors call it a physically transparent analog neural network rather than an opaque black box. Corresponding author Kon-Well Wang describes the goal as “engineering cognitive matter that can sense, reason, learn and understand through its intrinsic physical dynamics.” The study appears in Science Advances."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
-          "body": "ViSNet-PIMA는 장거리 상호작용을 익혀 생체분자 에너지·힘을 정밀 예측한다.",
-          "mini_headline": "생체분자용 AI 역장",
+          "headline": "기계식 메타물질이\n신경망으로 작동한다",
+          "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
+          "mini_headline": "메타물질 신경망",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하게 해 준다. 그 핵심은 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이다. 하지만 기존 MLFFs는 대부분 원자 간 상호작용을 국소적이라고 가정한다. 그래서 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하기 어렵다."
+                "x": "University of Michigan 공학자들이 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들어 기계적 비트에 비휘발성 메모리를 저장했다. 11-by-11 격자의 각 칸은 자석 간격에 따라 0과 1을 오가는 쌍안정 요소다. 칸이 전환되면 격자의 강성이 바뀌고, 이렇게 생긴 패턴이 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
+              },
+              {
+                "t": "p",
+                "x": "학습 과정에서는 주파수 가중치를 조정해 입력파마다 다른 패턴과 공진하게 만든다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 가려냈다. 시뮬레이션한 손글씨 숫자 “0”과 “1”의 테스트 정확도는 93.3%였다."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMA 전체 파이프라인과 AI2BMD 통합 구조."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "고속 파동 영상에 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습이 담겼다. 출처: Science Advances (2026)에서 각색"
               },
               {
                 "t": "p",
-                "x": "연구진이 소개한 ViSNet-PIMA는 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현으로 장거리 정전기 효과를 잡아내고, 분자 기하 구조도 정확히 인코딩한다. MD22와 AIMD-Chig에서 ViSNet-PIMA는 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들보다 앞섰다. PIMA를 다른 MLFFs에 붙이면 성능이 최대 59.5% 좋아진다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: AIMD-Chig 데이터셋으로 평가한 ViSNet-PIMA."
-              },
-              {
-                "t": "p",
-                "x": "AI2BMD-PIMA는 단백질 조각 사이의 비국소 계산을 분자역학 대신 ViSNet-PIMA로 처리한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차가 50% 넘게 줄었다."
+                "x": "각 입력이 어떤 기하학적 특징을 들뜨게 하는지 파동 영상으로 직접 볼 수 있다. 그래서 저자들은 이 장치를 불투명한 블랙박스가 아닌, 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ViSNet-PIMA、\n生体分子のAI力場を精緻化",
-          "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
-          "mini_headline": "生体分子向けAI力場",
+          "headline": "機械式メタマテリアルが\nニューラルネットとして動く",
+          "body": "Michiganの双安定メタ構造がビットを保持し、図形を100%の精度で分類した。",
+          "mini_headline": "メタマテリアルのニューラルネット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "このハードウェア基盤は機械的ビットに記憶を符号化し、弾性波で情報を知覚する。提供：Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "人工知能(AI)に基づく分子動力学シミュレーションは、ab initio計算を生体分子へ効率的に適用するものであり、その中核には分子のエネルギーと力を予測する機械学習力場(MLFFs)がある。既存のMLFFsの多くは原子間相互作用を局所的と仮定しており、生体分子の動力学で重要な非局所相互作用を正確にモデル化する能力が限られている。"
+                "x": "University of Michiganの技術者たちは、機械的ビットに不揮発性メモリを保存する、33×33 cmの三層フォノニック・メタ構造を作製した。11-by-11の格子の各マスは、磁石の間隔を変えることで0と1を切り替える双安定素子で、これにより格子の剛性が変わる。生じたパターンが局所的な欠陥をつくり、特定の共振周波数で弾性波のエネルギーを閉じ込める。"
+              },
+              {
+                "t": "p",
+                "x": "学習では周波数の重みを調整し、異なる入力波が異なるパターンと共振するようにする。このアナログ・ニューラルネットワークは、正方形、三角形、十字を訓練精度98.1%、テスト精度100%で分類し、シミュレーションした手書き数字「0」と「1」をテスト精度93.3%で分類した。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMAの全体パイプラインとAI2BMDへの組み込み。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "高速波動イメージングは、設計した入力波が角、辺、ループを励起する様子を示す。提供：Science Advances (2026)より改変"
               },
               {
                 "t": "p",
-                "x": "本研究ではViSNet-PIMAを提案する。物理情報に基づく多重極アグリゲーター(PIMA)によって非局所相互作用を学習するモデルである。PIMAは学習可能な電荷・双極子様の表現を用いて長距離の静電効果を捉えつつ、分子の幾何構造も正確に符号化する。ViSNet-PIMAはMD22とAIMD-Chigにおいて、多様な生体分子と立体配座にわたるエネルギーと力の予測で最先端のMLFFベースラインを上回る。他のMLFFsにPIMAを加えると、性能は最大59.5%向上する。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: AIMD-ChigデータセットでのViSNet-PIMAの評価。"
-              },
-              {
-                "t": "p",
-                "x": "提案するAI2BMD-PIMAは、タンパク質断片間の分子力学に基づく非局所計算をViSNet-PIMAに置き換える。これにより、フォールディングとアンフォールディングの軌跡を含む多様なタンパク質立体配座で、エネルギーと力の誤差を50%以上削減した。"
+                "x": "波動イメージングで各入力がどの幾何学的特徴を励起するかが見えるため、著者らはこれを不透明なブラックボックスではなく、物理的に透明なアナログ・ニューラルネットワークと呼ぶ。責任著者のKon-Well Wangは目標を「固有の物理ダイナミクスを通じて感知し、推論し、学習し、理解できる認知物質を設計すること」と説明する。研究はScience Advancesに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ViSNet-PIMA\n让生物分子AI力场更精准",
-          "body": "ViSNet-PIMA通过建模原子间长程相互作用，更准确地预测生物分子的能量与受力。",
-          "mini_headline": "面向生物分子的AI力场",
+          "headline": "机械超材料\n化身神经网络",
+          "body": "Michigan的双稳态超结构以存储比特捕获弹性波，形状分类准确率达100%。",
+          "mini_headline": "超材料神经网络",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "该硬件平台以机械比特编码记忆，并通过弹性波感知信息。图片来源：Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "基于人工智能(AI)的分子动力学模拟能高效地将ab initio计算应用于生物分子，其核心是预测分子能量与受力的机器学习力场(MLFFs)。现有MLFFs大多假设原子间相互作用是局域的，因而难以准确建模对生物分子动力学至关重要的非局域相互作用。"
+                "x": "University of Michigan的工程师制作了一个33×33 cm、三层结构的声子超结构，可在机械比特中存储非易失性记忆。11-by-11网格中的每个方格都是一个双稳态单元，通过改变磁铁间距在0和1之间切换，从而改变网格的刚度。由此形成的图案产生局域缺陷，在特定共振频率下捕获弹性波能量。"
+              },
+              {
+                "t": "p",
+                "x": "训练会调整频率权重，使不同的输入波与不同的图案发生共振。该模拟神经网络对正方形、三角形和十字形的训练准确率为98.1%、测试准确率为100%，对模拟手写数字“0”和“1”的测试准确率为93.3%。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMA的整体流程及其在AI2BMD中的集成。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "高速波成像显示，定制的输入波激发了角、边和环。图片来源：改编自Science Advances (2026)"
               },
               {
                 "t": "p",
-                "x": "本文提出ViSNet-PIMA，它通过物理信息多极聚合器(PIMA)学习非局域相互作用。PIMA利用可学习的类电荷与类偶极表示捕捉长程静电效应，同时准确编码分子几何结构。在MD22和AIMD-Chig上，ViSNet-PIMA在多种生物分子和构象的能量与受力预测中均优于最先进的MLFF基线。将PIMA加入其他MLFFs，性能最多可提升59.5%。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: ViSNet-PIMA在AIMD-Chig数据集上的评估。"
-              },
-              {
-                "t": "p",
-                "x": "所提出的AI2BMD-PIMA用ViSNet-PIMA取代蛋白质片段间基于分子力学的非局域计算，从而在包括折叠与去折叠轨迹在内的多种蛋白质构象中，将能量与受力误差降低了50%以上。"
+                "x": "由于波成像能显示每个输入激发了哪些几何特征，作者称其为物理上透明的模拟神经网络，而非不透明的黑箱。通讯作者Kon-Well Wang将目标描述为“打造能通过自身内在物理动力学来感知、推理、学习和理解的认知物质”。该研究发表于Science Advances。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ViSNet-PIMA afina los campos\nde fuerza AI para biomoléculas",
-          "body": "ViSNet-PIMA modela interacciones atómicas de largo alcance para predecir mejor energías y fuerzas biomoleculares.",
-          "mini_headline": "Campo de fuerza AI para biomoléculas",
+          "headline": "Un metamaterial mecánico\nfunciona como red neuronal",
+          "body": "Una metaestructura biestable de Michigan guarda bits que atrapan ondas elásticas y clasifica formas con 100% de éxito.",
+          "mini_headline": "Metamaterial como red neuronal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "La plataforma de hardware codifica la memoria en bits mecánicos y percibe información mediante ondas elásticas. Crédito: Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "La simulación de dinámica molecular basada en inteligencia artificial (AI) lleva de forma eficiente los cálculos ab initio a las biomoléculas, y en su núcleo están los campos de fuerza de aprendizaje automático (MLFFs), que predicen energías y fuerzas moleculares. La mayoría de los MLFFs existentes asume interacciones interatómicas localizadas, lo que limita su capacidad para modelar con precisión las interacciones no locales, cruciales en la dinámica biomolecular."
+                "x": "Ingenieros de la University of Michigan construyeron una metaestructura fonónica de tres capas y 33 por 33 cm que almacena memoria no volátil en bits mecánicos. Cada casilla de una cuadrícula 11-by-11 es un elemento biestable que alterna entre 0 y 1 al cambiar la separación de sus imanes, lo que modifica la rigidez de la cuadrícula. Los patrones resultantes crean defectos localizados que atrapan la energía de las ondas elásticas en frecuencias de resonancia específicas."
+              },
+              {
+                "t": "p",
+                "x": "El entrenamiento ajusta los pesos de frecuencia para que distintas ondas de entrada resuenen con distintos patrones. La red neuronal analógica clasificó cuadrados, triángulos y cruces con un 98.1% de precisión en entrenamiento y un 100% en prueba, y dígitos manuscritos simulados “0” y “1” con un 93.3% de precisión en prueba."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: El flujo general de ViSNet-PIMA y su incorporación en AI2BMD."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "Imágenes de ondas a alta velocidad muestran ondas de entrada diseñadas a medida que excitan esquinas, bordes y bucles. Crédito: adaptado de Science Advances (2026)"
               },
               {
                 "t": "p",
-                "x": "Aquí presentamos ViSNet-PIMA, que aprende interacciones no locales mediante un agregador multipolar informado por la física (PIMA), el cual usa representaciones aprendibles similares a cargas y dipolos para capturar efectos electrostáticos de largo alcance mientras codifica con precisión la geometría molecular. ViSNet-PIMA supera a las referencias MLFF más avanzadas en la predicción de energías y fuerzas en distintas biomoléculas y conformaciones en MD22 y AIMD-Chig. Añadir PIMA a otros MLFFs produce mejoras de rendimiento de hasta el 59.5%."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: Evaluaciones de ViSNet-PIMA en el conjunto de datos AIMD-Chig."
-              },
-              {
-                "t": "p",
-                "x": "El AI2BMD-PIMA propuesto sustituye por ViSNet-PIMA los cálculos no locales basados en mecánica molecular entre fragmentos de proteínas y, así, reduce los errores de energía y fuerza en más del 50% en diversas conformaciones proteicas, incluidas trayectorias de plegamiento y desplegamiento."
+                "x": "Como las imágenes de ondas muestran qué rasgos geométricos excita cada entrada, los autores la describen como una red neuronal analógica físicamente transparente y no como una caja negra opaca. El autor de correspondencia, Kon-Well Wang, describe el objetivo como “diseñar materia cognitiva capaz de percibir, razonar, aprender y comprender a través de su dinámica física intrínseca”. El estudio se publica en Science Advances."
               }
             ]
           }
@@ -1306,129 +1413,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
-          "body": "ViSNet-PIMA는 장거리 상호작용으로 생체분자 에너지·힘을 정밀 예측한다.",
-          "mini_headline": "생체분자용 AI 역장",
+          "headline": "기계식 메타물질이\n신경망으로 작동한다",
+          "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
+          "mini_headline": "메타물질 신경망",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하며, 그 핵심에는 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이 있다. 기존 MLFFs 대부분은 원자 간 상호작용을 국소적이라고 가정해, 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하는 데 한계가 있다."
+                "x": "University of Michigan 공학자들이 기계적 비트에 비휘발성 메모리를 저장하는 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들었다. 11-by-11 격자의 각 칸은 자석 간격을 바꿔 0과 1 사이를 전환하는 쌍안정 요소이며, 이 전환이 격자의 강성을 바꾼다. 그렇게 생긴 패턴은 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
+              },
+              {
+                "t": "p",
+                "x": "학습은 주파수 가중치를 조정해 서로 다른 입력파가 서로 다른 패턴과 공진하도록 한다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 분류했고, 시뮬레이션한 손글씨 숫자 “0”과 “1”은 테스트 정확도 93.3%로 분류했다."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMA의 전체 파이프라인과 AI2BMD 통합 구조."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "고속 파동 영상은 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습을 보여 준다. 출처: Science Advances (2026)에서 각색"
               },
               {
                 "t": "p",
-                "x": "연구진은 ViSNet-PIMA를 소개한다. 이 모델은 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현을 써서 장거리 정전기 효과를 포착하면서 분자 기하 구조도 정확히 인코딩한다. ViSNet-PIMA는 MD22와 AIMD-Chig에서 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들을 앞선다. 다른 MLFFs에 PIMA를 더하면 성능이 최대 59.5% 향상된다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: AIMD-Chig 데이터셋에서의 ViSNet-PIMA 평가."
-              },
-              {
-                "t": "p",
-                "x": "제안된 AI2BMD-PIMA는 단백질 조각 사이의 분자역학 기반 비국소 계산을 ViSNet-PIMA로 대체한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차를 50% 넘게 줄였다."
+                "x": "파동 영상으로 각 입력이 어떤 기하학적 특징을 들뜨게 하는지 볼 수 있기 때문에, 저자들은 이를 불투명한 블랙박스가 아니라 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ViSNet-PIMA、\n生体分子のAI力場を精緻化",
-          "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
-          "mini_headline": "生体分子向けAI力場",
+          "headline": "機械式メタマテリアルが\nニューラルネットとして動く",
+          "body": "Michiganの双安定メタ構造がビットを保持し、図形を100%の精度で分類した。",
+          "mini_headline": "メタマテリアルのニューラルネット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "このハードウェア基盤は機械的ビットに記憶を符号化し、弾性波で情報を知覚する。提供：Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "人工知能(AI)に基づく分子動力学シミュレーションは、ab initio計算を生体分子へ効率的に適用するものであり、その中核には分子のエネルギーと力を予測する機械学習力場(MLFFs)がある。既存のMLFFsの多くは原子間相互作用を局所的と仮定しており、生体分子の動力学で重要な非局所相互作用を正確にモデル化する能力が限られている。"
+                "x": "University of Michiganの技術者たちは、機械的ビットに不揮発性メモリを保存する、33×33 cmの三層フォノニック・メタ構造を作製した。11-by-11の格子の各マスは、磁石の間隔を変えることで0と1を切り替える双安定素子で、これにより格子の剛性が変わる。生じたパターンが局所的な欠陥をつくり、特定の共振周波数で弾性波のエネルギーを閉じ込める。"
+              },
+              {
+                "t": "p",
+                "x": "学習では周波数の重みを調整し、異なる入力波が異なるパターンと共振するようにする。このアナログ・ニューラルネットワークは、正方形、三角形、十字を訓練精度98.1%、テスト精度100%で分類し、シミュレーションした手書き数字「0」と「1」をテスト精度93.3%で分類した。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMAの全体パイプラインとAI2BMDへの組み込み。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "高速波動イメージングは、設計した入力波が角、辺、ループを励起する様子を示す。提供：Science Advances (2026)より改変"
               },
               {
                 "t": "p",
-                "x": "本研究ではViSNet-PIMAを提案する。物理情報に基づく多重極アグリゲーター(PIMA)によって非局所相互作用を学習するモデルである。PIMAは学習可能な電荷・双極子様の表現を用いて長距離の静電効果を捉えつつ、分子の幾何構造も正確に符号化する。ViSNet-PIMAはMD22とAIMD-Chigにおいて、多様な生体分子と立体配座にわたるエネルギーと力の予測で最先端のMLFFベースラインを上回る。他のMLFFsにPIMAを加えると、性能は最大59.5%向上する。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: AIMD-ChigデータセットでのViSNet-PIMAの評価。"
-              },
-              {
-                "t": "p",
-                "x": "提案するAI2BMD-PIMAは、タンパク質断片間の分子力学に基づく非局所計算をViSNet-PIMAに置き換える。これにより、フォールディングとアンフォールディングの軌跡を含む多様なタンパク質立体配座で、エネルギーと力の誤差を50%以上削減した。"
+                "x": "波動イメージングで各入力がどの幾何学的特徴を励起するかが見えるため、著者らはこれを不透明なブラックボックスではなく、物理的に透明なアナログ・ニューラルネットワークと呼ぶ。責任著者のKon-Well Wangは目標を「固有の物理ダイナミクスを通じて感知し、推論し、学習し、理解できる認知物質を設計すること」と説明する。研究はScience Advancesに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ViSNet-PIMA\n让生物分子AI力场更精准",
-          "body": "ViSNet-PIMA通过建模原子间长程相互作用，更准确地预测生物分子的能量与受力。",
-          "mini_headline": "面向生物分子的AI力场",
+          "headline": "机械超材料\n化身神经网络",
+          "body": "Michigan的双稳态超结构以存储比特捕获弹性波，形状分类准确率达100%。",
+          "mini_headline": "超材料神经网络",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "该硬件平台以机械比特编码记忆，并通过弹性波感知信息。图片来源：Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "基于人工智能(AI)的分子动力学模拟能高效地将ab initio计算应用于生物分子，其核心是预测分子能量与受力的机器学习力场(MLFFs)。现有MLFFs大多假设原子间相互作用是局域的，因而难以准确建模对生物分子动力学至关重要的非局域相互作用。"
+                "x": "University of Michigan的工程师制作了一个33×33 cm、三层结构的声子超结构，可在机械比特中存储非易失性记忆。11-by-11网格中的每个方格都是一个双稳态单元，通过改变磁铁间距在0和1之间切换，从而改变网格的刚度。由此形成的图案产生局域缺陷，在特定共振频率下捕获弹性波能量。"
+              },
+              {
+                "t": "p",
+                "x": "训练会调整频率权重，使不同的输入波与不同的图案发生共振。该模拟神经网络对正方形、三角形和十字形的训练准确率为98.1%、测试准确率为100%，对模拟手写数字“0”和“1”的测试准确率为93.3%。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: ViSNet-PIMA的整体流程及其在AI2BMD中的集成。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "高速波成像显示，定制的输入波激发了角、边和环。图片来源：改编自Science Advances (2026)"
               },
               {
                 "t": "p",
-                "x": "本文提出ViSNet-PIMA，它通过物理信息多极聚合器(PIMA)学习非局域相互作用。PIMA利用可学习的类电荷与类偶极表示捕捉长程静电效应，同时准确编码分子几何结构。在MD22和AIMD-Chig上，ViSNet-PIMA在多种生物分子和构象的能量与受力预测中均优于最先进的MLFF基线。将PIMA加入其他MLFFs，性能最多可提升59.5%。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: ViSNet-PIMA在AIMD-Chig数据集上的评估。"
-              },
-              {
-                "t": "p",
-                "x": "所提出的AI2BMD-PIMA用ViSNet-PIMA取代蛋白质片段间基于分子力学的非局域计算，从而在包括折叠与去折叠轨迹在内的多种蛋白质构象中，将能量与受力误差降低了50%以上。"
+                "x": "由于波成像能显示每个输入激发了哪些几何特征，作者称其为物理上透明的模拟神经网络，而非不透明的黑箱。通讯作者Kon-Well Wang将目标描述为“打造能通过自身内在物理动力学来感知、推理、学习和理解的认知物质”。该研究发表于Science Advances。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ViSNet-PIMA afina los campos\nde fuerza AI para biomoléculas",
-          "body": "ViSNet-PIMA modela interacciones atómicas de largo alcance para predecir mejor energías y fuerzas biomoleculares.",
-          "mini_headline": "Campo de fuerza AI para biomoléculas",
+          "headline": "Un metamaterial mecánico\nfunciona como red neuronal",
+          "body": "Una metaestructura biestable de Michigan guarda bits que atrapan ondas elásticas y clasifica formas con 100% de éxito.",
+          "mini_headline": "Metamaterial como red neuronal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+                "cap": "La plataforma de hardware codifica la memoria en bits mecánicos y percibe información mediante ondas elásticas. Crédito: Science Advances (2026)"
+              },
+              {
                 "t": "p",
-                "x": "La simulación de dinámica molecular basada en inteligencia artificial (AI) lleva de forma eficiente los cálculos ab initio a las biomoléculas, y en su núcleo están los campos de fuerza de aprendizaje automático (MLFFs), que predicen energías y fuerzas moleculares. La mayoría de los MLFFs existentes asume interacciones interatómicas localizadas, lo que limita su capacidad para modelar con precisión las interacciones no locales, cruciales en la dinámica biomolecular."
+                "x": "Ingenieros de la University of Michigan construyeron una metaestructura fonónica de tres capas y 33 por 33 cm que almacena memoria no volátil en bits mecánicos. Cada casilla de una cuadrícula 11-by-11 es un elemento biestable que alterna entre 0 y 1 al cambiar la separación de sus imanes, lo que modifica la rigidez de la cuadrícula. Los patrones resultantes crean defectos localizados que atrapan la energía de las ondas elásticas en frecuencias de resonancia específicas."
+              },
+              {
+                "t": "p",
+                "x": "El entrenamiento ajusta los pesos de frecuencia para que distintas ondas de entrada resuenen con distintos patrones. La red neuronal analógica clasificó cuadrados, triángulos y cruces con un 98.1% de precisión en entrenamiento y un 100% en prueba, y dígitos manuscritos simulados “0” y “1” con un 93.3% de precisión en prueba."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
-                "cap": "Fig. 1: El flujo general de ViSNet-PIMA y su incorporación en AI2BMD."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+                "cap": "Imágenes de ondas a alta velocidad muestran ondas de entrada diseñadas a medida que excitan esquinas, bordes y bucles. Crédito: adaptado de Science Advances (2026)"
               },
               {
                 "t": "p",
-                "x": "Aquí presentamos ViSNet-PIMA, que aprende interacciones no locales mediante un agregador multipolar informado por la física (PIMA), el cual usa representaciones aprendibles similares a cargas y dipolos para capturar efectos electrostáticos de largo alcance mientras codifica con precisión la geometría molecular. ViSNet-PIMA supera a las referencias MLFF más avanzadas en la predicción de energías y fuerzas en distintas biomoléculas y conformaciones en MD22 y AIMD-Chig. Añadir PIMA a otros MLFFs produce mejoras de rendimiento de hasta el 59.5%."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
-                "cap": "Fig. 2: Evaluaciones de ViSNet-PIMA en el conjunto de datos AIMD-Chig."
-              },
-              {
-                "t": "p",
-                "x": "El AI2BMD-PIMA propuesto sustituye por ViSNet-PIMA los cálculos no locales basados en mecánica molecular entre fragmentos de proteínas y, así, reduce los errores de energía y fuerza en más del 50% en diversas conformaciones proteicas, incluidas trayectorias de plegamiento y desplegamiento."
+                "x": "Como las imágenes de ondas muestran qué rasgos geométricos excita cada entrada, los autores la describen como una red neuronal analógica físicamente transparente y no como una caja negra opaca. El autor de correspondencia, Kon-Well Wang, describe el objetivo como “diseñar materia cognitiva capaz de percibir, razonar, aprender y comprender a través de su dinámica física intrínseca”. El estudio se publica en Science Advances."
               }
             ]
           }
