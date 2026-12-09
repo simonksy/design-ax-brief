@@ -2231,6 +2231,7 @@ const INSIGHTS_COLORS = {
 const insightsLabel = (sec) => tx('insights.legend_' + sec);   // legend label per section key
 const INSIGHTS_CARD_W = 384;    // 뉴스 카드 열 너비
 const INSIGHTS_GAP = 14;
+const INSIGHTS_FS_STRIP_H = 262;   // 전체화면 하단 연관 뉴스 띠 높이 (StripCard 한 줄 + 여백)
 const INSIGHTS_H = Math.round(INSIGHTS_CARD_W * 760 / 480);   // 카드(480:760) 높이 = 두 칸 공통 높이
 const INSIGHTS_DIM = 'rgba(128,136,162,0.38)';   // 포커스 밖 노드·엣지 — 배경보다 살짝 밝게 + 반투명(시야 확보)
 
@@ -2278,6 +2279,20 @@ function InsightsView({ t, mobile, entitled }) {
     ro.observe(box);
     return () => ro.disconnect();
   }, []);
+  // 전체화면 — 그래프가 화면을 다 쓰고, 고른 노드의 카드는 오른쪽에 떠 있고, 연관 뉴스는
+  // 아래에 깔린다(지도 앱처럼 캔버스 위 오버레이). 검색창은 연관 뉴스 바로 위.
+  const fsRef = useRef();
+  const [fs, setFs] = useState(false);
+  const fsAble = typeof document !== 'undefined' && !!document.fullscreenEnabled;
+  useEffect(() => {
+    const on = () => setFs(!!fsRef.current && document.fullscreenElement === fsRef.current);
+    document.addEventListener('fullscreenchange', on);
+    return () => document.removeEventListener('fullscreenchange', on);
+  }, []);
+  const toggleFs = () => {
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    else if (fsRef.current) fsRef.current.requestFullscreen().catch(() => {});
+  };
   const searchRef = useRef(null);              // 검색 매치 id Set (null = 검색 꺼짐)
   const hiddenRef = useRef(new Set());         // 범례에서 끈 카테고리(섹션) — accessor가 읽는다
   const [hiddenSecs, setHiddenSecs] = useState(() => new Set());
@@ -2324,6 +2339,10 @@ function InsightsView({ t, mobile, entitled }) {
     let dragId = null;   // 드래그 중인 노드 — 호버와 동일하게 클러스터·엣지 하이라이트
     const hovId = () => (hoverRef.current ? hoverRef.current.id : dragId);
     const secColor = (n) => INSIGHTS_COLORS[n.section] || '#8a8377';
+    // 좌표는 빌드 때 계산돼 온다(build_archive.py → graph_layout.mjs). 브라우저에서 5천 노드
+    // 시뮬레이션을 돌리면 처음 3초가 멈추고 몇 초 더 끊겼다 — 윈도우 PC에서 특히 심했다.
+    // 좌표가 있으면 시뮬레이션 없이 바로 그리고, 없으면(옛 파일) 예전처럼 돌린다.
+    const preset = GD.nodes.length > 0 && GD.nodes.every((n) => n.x != null);
 
     const g = ForceGraph3D({ controlType: 'orbit', rendererConfig: { antialias: true, powerPreference: 'high-performance' } })(el)
       .graphData({ nodes: GD.nodes.map((n) => Object.assign({}, n)), links: GD.links.map((l) => ({ source: l.source, target: l.target, w: l.w, kw: l.kw })) })
@@ -2336,7 +2355,7 @@ function InsightsView({ t, mobile, entitled }) {
       // 선택 중에도 배경 노드는 회색으로 떠 있고(색만 dim), 엣지만 클러스터
       // 것으로 제한된다(hairball은 선택 중 숨김 — fx 루프 참고).
       .enableNodeDrag(true)       // 노드를 잡아 끌면 연결 노드들이 탄성 있게 딸려온다 (Second-Brain식)
-      .warmupTicks(60)
+      .warmupTicks(preset ? 0 : 60)
       // 링크 8천 개를 개별 오브젝트로 그리면 드로우콜 폭발 → 평상시 hairball은
       // 배칭된 LineSegments 하나가 담당하고, lib에는 포커스(선택·호버·검색)
       // 관련 소수의 컬러 엣지만 보이게 한다. (accessor는 init 뒤에 주입 — 아래
@@ -2410,6 +2429,9 @@ function InsightsView({ t, mobile, entitled }) {
         restyle();
       })
       .onNodeDrag((n) => {
+        // 좌표를 받아 0틱으로 시작했으면 드래그 때 비로소 엔진을 살린다 — 예전처럼 이웃이
+        // 탄성 있게 딸려 온다. (onEngineStop에서 미리 바꾸면 그 자리에서 90틱을 다시 돈다.)
+        if (preset && g.cooldownTicks() === 0) g.cooldownTicks(90);
         const id = n ? n.id : null;
         if (id !== dragId) { dragId = id; restyle(); }
       })
@@ -2431,7 +2453,7 @@ function InsightsView({ t, mobile, entitled }) {
         restyle();
       })
       .width(el.clientWidth).height(el.clientHeight)
-      .cooldownTicks(90);
+      .cooldownTicks(preset ? 0 : 90);
 
     // 실제 링크 가시성: 포커스(선택·호버·검색) 관련 엣지만 lib이 그린다
     const secOfId = (id) => (typeof id === 'string' ? id.slice(0, id.indexOf('/')) : '');
@@ -2724,6 +2746,12 @@ function InsightsView({ t, mobile, entitled }) {
   }, [ready]);
 
   const D = dataRef.current;
+  // 전체화면 카드의 × — 빈 곳 클릭과 같다(선택 해제 + 자전 재개).
+  const clearSel = () => {
+    selRef.current = null; setSel(null);
+    const g = graphRef.current;
+    if (g) { g.__setRotate(true); g.__restyle(); }
+  };
   const selectFromList = (id) => {
     if (!gateSelect(id)) return;
     selRef.current = id; setSel(id);
@@ -2858,16 +2886,20 @@ function InsightsView({ t, mobile, entitled }) {
   const solid = t.cardSolid || '#fbf8f3';
   const stripIds = card ? neighbors.map((e) => e.id) : recent.map((c) => c.section + '/' + c.id);
   return (
-    <div style={{ width: '100vw', position: 'relative', left: '50%', transform: 'translateX(-50%)' }}>
+    <div ref={fsRef} style={fs
+      ? { width: '100vw', height: '100vh', position: 'relative', overflow: 'hidden',
+          background: 'radial-gradient(120% 95% at 50% 38%, #2b2f3d 0%, #20232f 46%, #171923 82%, #101219 100%)' }
+      : { width: '100vw', position: 'relative', left: '50%', transform: 'translateX(-50%)' }}>
     {/* 상단 2분할: [3D 네트워크 창 | 클릭된 노드의 뉴스 카드] */}
-    <div style={{ display: 'flex', flexDirection: mobile ? 'column' : 'row', gap: INSIGHTS_GAP,
+    <div style={fs ? { position: 'absolute', inset: 0 } : { display: 'flex', flexDirection: mobile ? 'column' : 'row', gap: INSIGHTS_GAP,
       alignItems: 'flex-start', maxWidth: 1320, margin: '8px auto 0', padding: '0 16px',
       boxSizing: 'border-box' }}>
       {/* 네트워크 창 — 히어로 프레임, 남는 폭 전부 사용 */}
-      <div style={{ flex: mobile ? 'none' : '1 1 auto', minWidth: 0, position: 'relative',
-        width: mobile ? '100%' : 'auto',
-        height: mobile ? 'max(52vh, 320px)' : INSIGHTS_H,
-        borderRadius: t.radius, border: t.cardBorder, boxShadow: t.cardShadow,
+      <div style={{ flex: mobile ? 'none' : '1 1 auto', minWidth: 0, position: fs ? 'absolute' : 'relative',
+        ...(fs ? { inset: 0 } : {}),
+        width: mobile || fs ? '100%' : 'auto',
+        height: fs ? '100%' : mobile ? 'max(52vh, 320px)' : INSIGHTS_H,
+        borderRadius: fs ? 0 : t.radius, border: fs ? 'none' : t.cardBorder, boxShadow: fs ? 'none' : t.cardShadow,
         background: 'radial-gradient(120% 95% at 50% 38%, #2b2f3d 0%, #20232f 46%, #171923 82%, #101219 100%)',
         overflow: 'hidden' }}>
         {/* 어두운 심도 비네트 — 구가 우주에 떠 있는 느낌 */}
@@ -2877,6 +2909,21 @@ function InsightsView({ t, mobile, entitled }) {
         {!ready && (
           <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center',
             justifyContent: 'center', color: '#9aa1b4', fontSize: 13 }}>{tx('insights.loading')}</div>
+        )}
+        {fsAble && !mobile && (
+          <button onClick={toggleFs} aria-label={tx(fs ? 'insights.exit_fullscreen' : 'insights.fullscreen')}
+            title={tx(fs ? 'insights.exit_fullscreen' : 'insights.fullscreen')}
+            style={{ position: 'absolute', top: 12, ...(fs && card ? { left: 12 } : { right: 12 }), zIndex: 4,
+              width: 36, height: 36, borderRadius: 10, border: '1px solid rgba(255,255,255,.18)',
+              background: 'rgba(20,22,30,.55)', color: '#e8e6e1', cursor: 'pointer', padding: 0,
+              display: 'flex', alignItems: 'center', justifyContent: 'center', backdropFilter: 'blur(6px)' }}>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6"
+              strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              {fs
+                ? <path d="M6 1.5V6H1.5M10 1.5V6h4.5M6 14.5V10H1.5M10 14.5V10h4.5" />
+                : <path d="M1.5 6V1.5H6M14.5 6V1.5H10M1.5 10v4.5H6M14.5 10v4.5H10" />}
+            </svg>
+          </button>
         )}
         {/* 범례 — 모바일: 창 상단 가로 칩 바 / 데스크톱: 좌측 중앙 세로 박스 */}
         {mobile ? (
@@ -2935,7 +2982,8 @@ function InsightsView({ t, mobile, entitled }) {
         </div>
         )}
         {/* 키워드 검색 — 창 하단 중앙, 기다란 pill. 매치 노드만 색이 남는다 */}
-        <div style={{ position: 'absolute', left: '50%', transform: 'translateX(-50%)', bottom: mobile ? 10 : 14,
+        <div style={{ position: 'absolute', left: '50%', transform: 'translateX(-50%)',
+          bottom: fs ? INSIGHTS_FS_STRIP_H + 14 : mobile ? 10 : 14, zIndex: 3,
           width: mobile ? '90%' : 'min(520px, 74%)' }}>
           <input value={query} onChange={(e) => onSearch(e.target.value)}
             onKeyDown={(e) => { if (e.key === 'Escape') onSearch(''); }}
@@ -2963,7 +3011,20 @@ function InsightsView({ t, mobile, entitled }) {
         </div>
       </div>
       {/* 클릭된 노드의 뉴스 카드 (히어로 프레임 — 불투명·라운드·플립) */}
-      <div style={{ width: mobile ? '100%' : INSIGHTS_CARD_W, flex: 'none' }}>
+      <div style={fs
+        ? { display: card ? 'block' : 'none', position: 'absolute', top: 20, right: 20, zIndex: 3,
+            width: `min(${INSIGHTS_CARD_W}px, calc((100vh - ${INSIGHTS_FS_STRIP_H + 40}px) * 480 / 760))` }
+        : { width: mobile ? '100%' : INSIGHTS_CARD_W, flex: 'none' }}>
+        {fs && card && (
+          <button onClick={clearSel} aria-label={tx('insights.close_card')} title={tx('insights.close_card')}
+            style={{ position: 'absolute', top: -8, left: -8, zIndex: 2, width: 28, height: 28, borderRadius: '50%',
+              border: '1px solid #ddd5c7', background: '#f1ece2', color: '#57534a', cursor: 'pointer', padding: 0,
+              display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 12px rgba(0,0,0,.3)' }}>
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+              <path d="M1.5 1.5l7 7M8.5 1.5l-7 7" />
+            </svg>
+          </button>
+        )}
         <div ref={cardBoxRef} style={{ aspectRatio: '480 / 760', position: 'relative',
           borderRadius: t.radius, border: t.cardBorder, boxShadow: t.cardShadow,
           background: solid, overflow: 'clip' }}>
@@ -2988,7 +3049,11 @@ function InsightsView({ t, mobile, entitled }) {
     </div>
     {showSubscribe && <SubscribeModal t={t} onClose={() => setShowSubscribe(false)} />}
     {/* 하단: 연관 뉴스 카루셀 — 넘치면 좌우 화살표로 가로 스크롤 넛징 */}
-    <div style={{ maxWidth: 1320, margin: '18px auto 40px', padding: '0 2px', boxSizing: 'border-box', position: 'relative' }}>
+    <div style={fs
+      ? { position: 'absolute', left: 0, right: 0, bottom: 0, height: INSIGHTS_FS_STRIP_H, zIndex: 2,
+          padding: '22px 12px 0', boxSizing: 'border-box',
+          background: 'linear-gradient(180deg, rgba(16,18,25,0) 0%, rgba(16,18,25,.82) 38%)' }
+      : { maxWidth: 1320, margin: '18px auto 40px', padding: '0 2px', boxSizing: 'border-box', position: 'relative' }}>
       <div className="ax-strip" ref={stripRef} onScroll={stripScrollCheck}>
         {stripIds.map((id) => <StripCard key={id} id={id} />)}
       </div>
@@ -3067,6 +3132,11 @@ function ThemedPage({ themeKey }) {
     try { history.replaceState(null, '', '#insights'); } catch (e) {}
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+  // 데스크톱 화면 맞춤 배율(index.html의 axFitZoom)은 그래프 뷰에서 꺼진다 — 뷰를 알려 준다.
+  useEffect(() => {
+    document.documentElement.setAttribute('data-ax-view', view);
+    if (window.axFitZoom) window.axFitZoom();
+  }, [view]);
   const closeInsights = () => {
     if (view !== 'insights') return;
     setView('brief');

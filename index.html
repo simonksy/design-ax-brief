@@ -28,6 +28,29 @@
   * { box-sizing: border-box; }
 </style>
 
+<!-- 데스크톱 화면 맞춤 배율. 카드·글자는 고정 px로 설계돼 맥북(뷰포트 약 1512×860)에서
+     꽉 차 보인다. 윈도우 PC는 같은 브라우저 배율이라도 OS 배율이 100%인 경우가 많아
+     뷰포트가 1920×940, 2560×1300처럼 넓어지고, 고정 px 카드가 화면에서 작게 남는다.
+     그래서 뷰포트가 맥북 기준보다 넓고 높으면 페이지 전체를 그 비율만큼 키운다.
+     카드가 세로로 잘리지 않게 높이 비율(÷900 — 카드 끝까지 한 화면에 들어오는 높이)도 함께 보고 작은 쪽을 쓴다.
+     폰·좁은 창(≤760)과 맥북 크기 이하는 1 — 지금 모습 그대로다.
+     지식 그래프(insights) 뷰는 1로 둔다: 3D 그래프 라이브러리가 zoom을 몰라 호버·클릭
+     위치가 어긋난다. 앱이 뷰를 바꿀 때 <html data-ax-view>를 고치고 axFitZoom()을 부른다. -->
+<script>(function () {
+  var root = document.documentElement;
+  function fit() {
+    var w = window.innerWidth, h = window.innerHeight;
+    var graph = root.getAttribute('data-ax-view') === 'insights' ||
+      (!root.hasAttribute('data-ax-view') && window.location.hash === '#insights');
+    var z = (w <= 760 || graph) ? 1 : Math.max(1, Math.min(w / 1512, h / 900, 1.6));
+    z = Math.round(z * 100) / 100;
+    root.style.zoom = z === 1 ? '' : String(z);
+  }
+  window.axFitZoom = fit;
+  fit();
+  window.addEventListener('resize', fit);
+})();</script>
+
 <!-- Google AdSense — loaded ONLY for non-Pro visitors (ad-free reading is a Pro perk).
      The review crawler is logged-out → sees the script; entitled members never load it. -->
 <script>(function () {
