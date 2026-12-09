@@ -33,18 +33,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SOCIAL = os.path.join(ROOT, "social", "instagram")
 
-SECTIONS = ["design", "marketing", "music", "movies", "games",
+SECTIONS = ["design", "marketing", "develop", "music", "movies", "games",
             "books", "gadgets", "science", "medicine", "politics"]
 ACCENT = {"design": "#0070f3", "music": "#eb367f", "movies": "#7928ca",
           "games": "#2ec5c5", "books": "#f5a623", "gadgets": "#ff5a4d",
           "science": "#3aa655", "politics": "#9aa8c7", "marketing": "#ff8a3d",
-          "medicine": "#00897b"}
-KO = {"design": "디자인", "marketing": "마케팅", "music": "음악", "movies": "영화",
+          "medicine": "#00897b", "develop": "#84cc16"}
+KO = {"design": "디자인", "marketing": "마케팅", "develop": "개발", "music": "음악", "movies": "영화",
       "games": "게임", "books": "책", "gadgets": "가젯", "science": "과학",
       "medicine": "의료", "politics": "정책"}
 OUTRO = {"kind": "outro", "eyebrow": "매일 아침, AI가 바꾸는 현장",
          "headline": "더 많은 소식은 axitnow.com",
-         "body": "매일 아침 열 개 분야에서 새 카드 50장. "
+         "body": "매일 아침 분야마다 새 카드 다섯 장. "
                  "분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
          "foot": ""}
 TREND_SPAN = 7                   # trend 가 거슬러 올라가는 날수
@@ -208,7 +208,7 @@ def caption_for(spec, kind):
     lines += [f"· {c['headline']}" for c in body]
     lines += ["", f"밀어서 {len(spec['cards'])}장 →", "",
               "출처: " + " · ".join(s for s in spec["meta"]["sources"] if s), "",
-              "매일 아침 열 개 분야 AI 뉴스와 분야를 넘나드는 지식 그래프 → axitnow.com (프로필 링크)",
+              "매일 아침 분야별 AI 뉴스와 분야를 넘나드는 지식 그래프 → axitnow.com (프로필 링크)",
               "", "#AI #axitnow"]
     return "\n".join(lines) + "\n"
 

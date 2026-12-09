@@ -73,6 +73,7 @@ window.AX_I18N = {
  "insights.hide": "숨기기",
  "insights.legend_books": "Books",
  "insights.legend_design": "Design",
+ "insights.legend_develop": "Develop",
  "insights.legend_gadgets": "Gadgets",
  "insights.legend_games": "Games",
  "insights.legend_marketing": "Marketing",

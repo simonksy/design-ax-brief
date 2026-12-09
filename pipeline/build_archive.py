@@ -26,9 +26,9 @@ ROOT = os.path.dirname(HERE)
 
 from i18n_text import LANGS, flatten
 
-SECTION_ORDER = ["design", "marketing", "music", "movies", "games",
+SECTION_ORDER = ["design", "marketing", "develop", "music", "movies", "games",
                  "books", "gadgets", "science", "medicine", "politics"]
-SECTION_LABELS = {"design": "Design", "marketing": "Marketing", "music": "Music",
+SECTION_LABELS = {"design": "Design", "marketing": "Marketing", "develop": "Develop", "music": "Music",
                   "movies": "Movies", "games": "Games", "books": "Books",
                   "gadgets": "Gadgets", "science": "Science",
                   "medicine": "Medicine", "politics": "Politics"}
