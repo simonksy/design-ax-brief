@@ -1090,6 +1090,138 @@
     ],
     "lockedCount": 3
   },
+  "develop": {
+    "label": "Develop",
+    "news": [
+      {
+        "id": "develop-copilot-fusion",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "GitHub Blog",
+        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "accent": "#84cc16",
+        "motif": "frame",
+        "image": "pipeline/media/develop-copilot-fusion.jpg",
+        "headline": "Copilot Fusion\n以三分之一成本领跑编程智能体",
+        "body": "Copilot Fusion每轮自选模型与推理强度，其Max档每项任务花费$4.13。",
+        "mini_headline": "Copilot Fusion领跑智能体",
+        "full": {
+          "mode": "summary",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+              "cap": "Copilot CLI的模型选择器中显示Copilot Fusion及其3个推理强度档位。"
+            },
+            {
+              "t": "p",
+              "x": "一项耗时一小时的编程任务可能需要数百次模型调用。其中大多是常规调用，只有少数几次决定任务成败。脱胎于Project HydraFusion研究预览版的GitHub Copilot Fusion，现已在所有Copilot套餐中全面上线。用户选择强度档位（Standard、High或Max），Copilot Fusion便在每一轮决定使用哪些模型、模型之间如何协作，以及每个模型应思考到什么程度。"
+            },
+            {
+              "t": "p",
+              "x": "它挑选的不是单一模型，而是方案：Single（由一个模型处理该轮）、Cascade（高效模型起草，评审模型打分，更强的模型修正）或Critique（最多三个来自不同模型家族的评审者审阅草稿）。"
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+              "cap": "图1. Copilot Fusion的工作方式：路由为该轮需求打分，强度档位的决策表为每个角色选择工作流、模型和推理强度。"
+            },
+            {
+              "t": "p",
+              "x": "由于切换模型会让会话历史重新计费，对话由一个根模型主导，Fusion只在划算时才切换。其95%的缓存命中率与前五名智能体中的最佳水平持平。"
+            },
+            {
+              "t": "p",
+              "x": "在Artificial Analysis Coding Agent Index v2.1上，Copilot Fusion Max以60分、每项任务$4.13 的成本在17个智能体中排名第一。与使用Claude Opus 5.5 (max)的Claude Code相比，其每项任务成本低67%，token用量约为一半，完成时间不到一半。"
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+              "cap": "图2. Coding Agent Index vs. 每项任务成本。来源：Artificial Analysis，2026年12月4日。"
+            },
+            {
+              "t": "p",
+              "x": "在Terminal-Bench 4.1上，它以71.2%排名第一，比使用Opus 5.5或Fable 5.2的Claude Code高出5.4个百分点。2026年12月31日前，付费Copilot套餐的模型费用享受30%折扣。"
+            }
+          ]
+        },
+        "lang": "zh",
+        "free": true,
+        "hasFull": true
+      },
+      {
+        "id": "develop-gemini-coding-api-price",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
+        "headline": "Google Gemini\n编程模型API价格翻倍",
+        "body": "Carbon与Argon首发折扣到期，API价格翻倍，Flash将于1月跟进。",
+        "mini_headline": "Gemini编程APIs价格翻倍",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-sqlite-ai-assisted",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "accent": "#f5a623",
+        "motif": "frame",
+        "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
+        "headline": "SQLite 3.55.0\n告别纯人工代码时代",
+        "body": "AI-generated 缺陷报告压垮小团队，SQLite作者开始使用编程助手。",
+        "mini_headline": "SQLite转向AI-assisted",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-claude-code-prompt-cut",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
+        "headline": "Claude Code\n系统提示删去80%得分不变",
+        "body": "Anthropic称削减提示词后编程得分持平，建议清除Claude智能体的旧脚手架。",
+        "mini_headline": "Claude Code提示词删减80%",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-workload-authorization-grant",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "Claude (Anthropic)",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "image": "pipeline/media/develop-workload-authorization-grant.png",
+        "headline": "WAG为智能体\n提供限定范围的访问权",
+        "body": "OAuth-based规范为每个智能体发放短期可追溯身份，取代共享API密钥接入MCP。",
+        "mini_headline": "WAG：限定范围的智能体身份",
+        "lang": "zh",
+        "hasFull": true,
+        "locked": true
+      }
+    ],
+    "days": [],
+    "lockedCount": 4
+  },
   "music": {
     "label": "Music",
     "news": [
@@ -5378,6 +5510,7 @@
   window.AX_SECTION_ORDER = [
   "design",
   "marketing",
+  "develop",
   "music",
   "movies",
   "games",

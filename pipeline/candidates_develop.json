@@ -1,0 +1,241 @@
+{
+  "section": "develop",
+  "now_iso": "2026-12-09T02:35:33Z",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "category": "develop",
+      "published_iso": "2026-12-07T16:54:29Z",
+      "excerpt": "Copilot Fusion, now GA on all Copilot plans, picks the model, workflow and reasoning effort for every turn of an agentic coding task; Fusion Max ranked first of 17 agents on the Artificial Analysis Coding Agent Index at $4.13 per task, about 67% below Claude Code.",
+      "og_image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
+    },
+    {
+      "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+      "url": "https://news.hada.io/topic?id=38633",
+      "source": "GeekNews",
+      "category": "develop",
+      "published_iso": "2026-12-09T09:15:02+09:00",
+      "excerpt": "Capture is a Codex plugin that drives the running app itself to record screenshots or short captioned demo videos and attaches them to pull requests, so reviewers can see UI and behavior changes without checking out the branch.",
+      "og_image": "https://social.news.hada.io/topic/38633/p64bdd09472a426472d54af23339f0f3"
+    },
+    {
+      "title": "Projections - PR이 시스템을 어떻게 바꾸는지 보여주는 코드 리뷰 도구 (GitHub Next)",
+      "url": "https://news.hada.io/topic?id=38635",
+      "source": "GeekNews",
+      "category": "develop",
+      "published_iso": "2026-12-09T09:26:02+09:00",
+      "excerpt": "GitHub Next's open-source experiment Projections visualizes how a PR changes public APIs, DB schemas and service dependencies before line-by-line review, aimed at reviewing high-volume agent-written changes. (GitHub Next project page dated 2026-12-01; GeekNews post 12-09.)",
+      "og_image": "https://githubnext.com/og/projects/projections.png"
+    },
+    {
+      "title": "로컬 LLM으로 개발할 시대가 왔나?",
+      "url": "https://news.hada.io/topic?id=38628",
+      "source": "GeekNews",
+      "category": "develop",
+      "published_iso": "2026-12-09T07:38:56+09:00",
+      "excerpt": "A hands-on comparison of local Qwen4 35B A3B against GPT Terra 6.1 on real frontend/backend tasks: similar speed, but Qwen needed more revisions and missed security checks; Copilot Review flagged 2 security issues in Qwen's code vs 0 for GPT.",
+      "og_image": "https://social.news.hada.io/topic/38628/p20d48264d515c1a4dd748545ca8ea72"
+    },
+    {
+      "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
+      "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "source": "The New Stack",
+      "category": "develop",
+      "published_iso": "2026-12-08T15:49:43+00:00",
+      "excerpt": "Anthropic now tells developers to strip old scaffolding from Claude agents after cutting more than 80% of Claude Code's system prompt with no measurable drop on coding tests; Microsoft's Freehand suggests the less a harness does, the better it scores.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-scaled.jpg"
+    },
+    {
+      "title": "Devin is no longer just a coding agent — now it hacks software, too",
+      "url": "https://thenewstack.io/cognition-devin-red-teaming/",
+      "source": "The New Stack",
+      "category": "develop",
+      "published_iso": "2026-12-07T21:27:59+00:00",
+      "excerpt": "Cognition's Devin Red Teaming sends swarms of AI agents to attack live apps, prove the vulnerabilities, and open pull requests that fix the code.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/c4964e39-getty-images-ltpb_winc3y-unsplash-scaled.jpg"
+    },
+    {
+      "title": "AI coding agents are forcing us to automate verification",
+      "url": "https://thenewstack.io/automate-ai-agent-verification/",
+      "source": "The New Stack",
+      "category": "develop",
+      "published_iso": "2026-12-08T14:00:00+00:00",
+      "excerpt": "AI coding agents shift the bottleneck from writing code to proving it works; the piece lays out how to build automated verification into the agent loop.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/d7149f29-alim-yf3gnhsxtzq-unsplash.jpg"
+    },
+    {
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "source": "The Register",
+      "category": "develop",
+      "published_iso": "2026-12-08T18:15:00Z",
+      "excerpt": "SQLite's creator has turned to coding assistants for release 3.55.0 as AI-generated bug reports swamp the project's small team, ending its fully human-written history.",
+      "og_image": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+      "source": "The Register",
+      "category": "develop",
+      "published_iso": "2026-12-08T12:29:00Z",
+      "excerpt": "Alpine Linux's new contribution policy allows AI-assisted code but bars chatbot credits in commits, while downstream distro Nura keeps its ban.",
+      "og_image": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "source": "The Register",
+      "category": "develop",
+      "published_iso": "2026-12-07T15:31:00Z",
+      "excerpt": "Launch discounts on Google's Carbon and Argon Gemini coding models have expired, doubling API prices, with Flash users facing the same jump in January.",
+      "og_image": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683"
+    },
+    {
+      "title": "Cursor: Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "source": "Cursor",
+      "category": "develop",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "excerpt": "Cursor Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub and Jira, running as team service accounts with per-user auth, attribution and billing.",
+      "og_image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+    },
+    {
+      "title": "Kiro CLI 3.9: Background Jobs and Hooks in Agent Plugins",
+      "url": "https://kiro.dev/changelog/cli/3-9/",
+      "source": "Kiro",
+      "category": "develop",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "excerpt": "Kiro CLI 3.9.0 runs long shell commands as background jobs and adds hooks to agent plugins. (Date from kiro.dev changelog listing: Dec 7, 2026.)",
+      "og_image": "https://kiro.dev/images/changelog/cli/3-9.png"
+    },
+    {
+      "title": "DataGrip Comes to VS Code: Database Tools for You and Your AI Agents",
+      "url": "https://blog.jetbrains.com/datagrip/2026/12/08/datagrip-comes-to-vs-code-database-tools-for-you-and-your-ai-agents/",
+      "source": "JetBrains Blog",
+      "category": "develop",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "excerpt": "JetBrains brings DataGrip's database tooling to VS Code in Early Access, with purpose-built MCP tools, database skills and controls for AI agents.",
+      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/DG-video-YouTubeThumbnail-1280x720-2x-16.png"
+    },
+    {
+      "title": "Rider 2026.3.1: Unity for AI Agents, Chrome DevTools for Agents",
+      "url": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/",
+      "source": "JetBrains Blog",
+      "category": "develop",
+      "published_iso": "2026-12-07T11:21:19Z",
+      "excerpt": "Rider 2026.3.1 adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect for agents, and supports unit tests in Native mode for WSL.",
+      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/RD-releases-BlogSocialShare-1280x720-1.png"
+    },
+    {
+      "title": "Your Agent's Agent: Under the Hood of IntelliJ IDEA's Debugger",
+      "url": "https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/",
+      "source": "JetBrains Blog",
+      "category": "develop",
+      "published_iso": "2026-12-08T16:17:21Z",
+      "excerpt": "JetBrains explains how IntelliJ IDEA's debugger exposes runtime information to coding agents, since runtime data is especially valuable for agents fixing bugs.",
+      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/IJ-social-BlogSocialShare-1280x720-1-1.png"
+    },
+    {
+      "title": "BugFixAgent uses Gemini to automate patch remediation at scale",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "source": "Google Cloud Blog",
+      "category": "develop",
+      "published_iso": "2026-12-08T17:00:00Z",
+      "excerpt": "Google's Gemini-based BugFixAgent turns security findings, sanitizer crashes and production crash reports into tested, review-ready code changes that prove their patches and improve as it learns.",
+      "og_image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/39_-_Systems_ugpuEWX.max-2600x2600.jpg"
+    },
+    {
+      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/",
+      "source": "InfoQ",
+      "category": "develop",
+      "published_iso": "2026-12-08T19:00:00Z",
+      "excerpt": "Google AI Studio's build agent now generates production-ready Kotlin Android apps with data persistence, authentication and AI features from a prompt, backed by Firebase.",
+      "og_image": "https://res.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/en/headerimage/cloudflare-ai-search-1796753669113.jpeg"
+    },
+    {
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+      "source": "InfoQ",
+      "category": "develop",
+      "published_iso": "2026-12-07T07:51:00Z",
+      "excerpt": "AWS relaunched Amplify bundling hosting, managed PostgreSQL, auth and a Data API on flat plans, built for developers and coding agents with per-branch databases and rollback to any of the last 50 deployments.",
+      "og_image": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg"
+    },
+    {
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+      "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/",
+      "source": "InfoQ",
+      "category": "develop",
+      "published_iso": "2026-12-08T12:00:00Z",
+      "excerpt": "OpenAI built an autonomous performance-engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT.",
+      "og_image": "https://res.infoq.com/news/2026/12/openai-performance-factory/en/headerimage/generatedHeaderImage-1796133198379.jpg"
+    },
+    {
+      "title": "AI coding tools broke the engineering career ladder",
+      "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder",
+      "source": "LeadDev",
+      "category": "develop",
+      "published_iso": "2026-12-08T08:07:13Z",
+      "excerpt": "AI is reducing demand for junior developers, and the repercussions of hiring fewer entry-level engineers are already being felt further up the career ladder.",
+      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/05/Career-development-1.png"
+    },
+    {
+      "title": "AI onboarding skips the mental model",
+      "url": "https://leaddev.com/management/ai-onboarding-skips-the-mental-model",
+      "source": "LeadDev",
+      "category": "develop",
+      "published_iso": "2026-12-08T10:54:39Z",
+      "excerpt": "AI-assisted onboarding can speed up learning a new codebase, but only if engineers build their own mental model before handing work to agents.",
+      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/10/Culture-3.png"
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "Claude (Anthropic)",
+      "category": "develop",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "excerpt": "Anthropic's WAG is an OAuth-based open standard that gives each agent its own short-lived, traceable identity and scoped access to MCP servers and tools, replacing shared API keys.",
+      "og_image": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "category": "develop",
+      "published_iso": "2026-12-07T00:00:00.783Z",
+      "excerpt": "Hugging Face shows how the community trains small 'harness adapter' weights so open-weight models work better inside existing agent harnesses, with a recipe from training Inkling 2 Mini adapters for six harnesses.",
+      "og_image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
+    },
+    {
+      "title": "Why git blame is not enough to trace a production bug",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+      "source": "Stack Overflow Blog",
+      "category": "develop",
+      "published_iso": "2026-12-07T21:39:08Z",
+      "excerpt": "As agents write more code, tracing a production bug needs the PR that caused it, who or what wrote it and who approved it; a 2026 study of ~2,100 bug fixes found git blame recovered only 57% of causes.",
+      "og_image": null
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "category": "develop",
+      "published_iso": "2026-12-06T21:42:49Z",
+      "excerpt": "Vibe-coding app builder Anything is shutting down and recommending its app-building customers migrate to rival Replit.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "category": "develop",
+      "published_iso": "2026-12-08T13:11:17Z",
+      "excerpt": "Anthropic published a practical guide to taking agents to production: prototypes take days, but most effort goes to system access, security reviews and approvals; it recommends a five-phase process and checking whether plain code suffices.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+    }
+  ]
+}

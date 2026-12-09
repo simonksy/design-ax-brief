@@ -1,0 +1,109 @@
+{
+  "cards": {
+    "develop/develop-gemini-coding-api-price": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
+          "cap": "GoogleがGeminiコーディングモデルのAPI料金を倍に引き上げ"
+        },
+        {
+          "t": "p",
+          "x": "Googleは導入割引の終了に伴い、Gemini 4 CarbonとArgonのAPI料金を倍に引き上げ、AI-assistedコーディングのコストをめぐる開発者の懸念に拍車をかけた。両モデルのStandard-tier料金は現在、入力トークン百万当たり$2 から$4 へ、出力トークン百万当たり$10 から$20 へと上がった。キャッシュ入力のコストも百万トークン当たり$0.10 から$0.20 に倍増した。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini 3.8 Flashの利用者も2027年1月1日に同じく倍額となる。入力は百万トークン当たり$0.75 から$1.50 に、出力は$3.75 から$7.50 に上がる。12月15日からGoogleはArgon APIへのリクエストを自動的にCarbonへ振り向け、Carbonの料金を適用する。"
+        },
+        {
+          "t": "p",
+          "x": "ソフトウェアの価格比較を公開しているAlan Luiは、今年記録されたAIの価格変更の大半は値下げだったと指摘し、こう述べた。「同じモデルでの倍額は別のシグナルだ。AIを動かすための支払いは、今や不利に動きうる予算項目になった」"
+        },
+        {
+          "t": "p",
+          "x": "Googleの広報担当者は、今回の改定は「発売時に告知した一時的な50%の導入割引が予定どおり終了したことを反映したもの」だとし、コンテキストキャッシュの割引は維持されると述べた。Gartnerは6月、一部地域ではコーディングエージェントの一日当たりのコストがエンジニアの給与を上回りうると警告していた。"
+        }
+      ]
+    },
+    "develop/develop-sqlite-ai-assisted": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+          "cap": "SQLite 3.55.0、すべて人間が書いてきたデータベースの歴史に幕"
+        },
+        {
+          "t": "p",
+          "x": "SQLiteの作者は押し寄せるAI-generatedのバグ報告に対応するためAIコーディングアシスタントを使い始め、バージョン3.55.0はこのプロジェクトで初めて、すべてを人間が書いたわけではないリリースとなった。"
+        },
+        {
+          "t": "p",
+          "x": "新バージョンでは、AI-poweredのバグスキャナーに狙われるのを防ぐためdbdump.cとvtshim.cの拡張を削除し、新しいdot-commands、スイッチ、SQL関数を追加した。「純粋なCLIスクリプトとして書かれた約10,000行の新テスト」も含む。約156,000行の本番用Cコードを、約92百万行のテストコード、スクリプト、データが検証している。"
+        },
+        {
+          "t": "p",
+          "x": "SQLiteのコミッターは六人だけで「実際に活動しているのは三人」、すべてのバグはD. Richard HippかDan Kennedyを通る。10月以降、バグと脆弱性の報告は一日に数十件へと増え、Hippの週ごとのランニング距離は30〜35マイルから15マイル程度に減った。"
+        },
+        {
+          "t": "p",
+          "x": "報告の多くはドキュメントを読み違えたLLMボットによるもので、本物の問題でさえ瑣末だが、Hippはすべてを選別しなければならない。手が回らなくなった彼は自らLLMによるコーディング支援を使い始め、3.55.0はこの方法で作られた最初のバージョンだ。"
+        }
+      ]
+    },
+    "develop/develop-claude-code-prompt-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+          "cap": "AWS re:Invent 2026（Las Vegas）のAnthropic Claudeブース"
+        },
+        {
+          "t": "p",
+          "x": "Anthropicは、Claudeの周りに巡らせた回避策のうち、どれがまだ役に立っているかを開発者に確かめてほしいと考えている。Claude Code 2.1.335に追加された/claude-api harness-auditは、「旧モデル向けに書かれたエージェントハーネスのコード」を見つけ、修正案をdiffとして提示する。"
+        },
+        {
+          "t": "p",
+          "x": "AnthropicのLance Martinは、Opus 5やFable 5のようなモデル向けにClaude Codeが「多くの固定ルールを含むシステムプロンプトの80%超を削除したが、コーディング評価で測定可能な低下はなかった」と書いている。"
+        },
+        {
+          "t": "p",
+          "x": "前日に公開されたMicrosoftのFreehandは、約200語のプロンプトとbashツール一つだけで動く。研究者によると、Claude Code、Codex、Gemini CLIを11の設定すべてで上回り、平均5.1ポイント高く、コストは49%低かった。Opus 5.5を用いたTerminal-Bench 4では、Freehandがタスク当たり$3.38 で61.9%を記録し、$4.91 で54.9%のClaude Codeを上回った。"
+        },
+        {
+          "t": "p",
+          "x": "Martinは、「モデルの限界を補う」ために加えた構造は、Claudeが向上するにつれ役に立たなくなると言う。Anthropicの簡易的なサポートデスクのベンチマークでは、仕込まれたパターンを監査することでチケット当たりのコストが約23%下がった。ただし下位モデルでは自社製ハーネスがFreehandを上回っており、Anthropicは変更の前後で評価を実行するよう勧めている。"
+        }
+      ]
+    },
+    "develop/develop-workload-authorization-grant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+          "cap": "Workload Authorization Grant：エージェントの安全なアクセスのためのオープン標準"
+        },
+        {
+          "t": "p",
+          "x": "AnthropicはWorkload Authorization Grant（WAG）のサポートを開始する。WAGはOAuthを基盤とするオープン標準で、エージェントが追跡可能なIDと範囲を限定したアクセス権でツールやシステムにアクセスできるようにする。Anthropicが共同執筆し、Claude TagとClaude Managed Agentsでベータとして対応している。"
+        },
+        {
+          "t": "p",
+          "x": "認可の仕組みは多くの場合、すべてのリクエストの背後に人がいると想定するため、チームのために働くエージェントは共有のAPIキーやサービスアカウントに頼ることになる。WAGでは、各エージェントが自らのプラットフォームから有効期間の短い固有の認証情報を受け取り、システムの認可サーバーがそれを確認したうえでアクセストークンを返す。共有キーは存在せず、アクセスはエージェントの権限の範囲に限られる。"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
+          "cap": "エージェントがプラットフォームの認証情報を範囲限定のアクセストークンと交換する仕組み"
+        },
+        {
+          "t": "p",
+          "x": "DatadogとPostHogは自社のMCPサーバーでWAGに対応している。Defaktoは現在対応済みで、Oktaは対応を進めている。CVS HealthはWAGを使い、Claude Managed Agentsを社内のMCPサーバーに接続している。"
+        },
+        {
+          "t": "p",
+          "x": "WAGは、Anthropic、Defakto、Okta、OpenAI、Ping Identityのエンジニアが共同執筆したIETFドラフトとして提案されている。Claude Tagではパブリックベータ、Claude Managed Agentsではプライベートベータだ。"
+        }
+      ]
+    }
+  }
+}

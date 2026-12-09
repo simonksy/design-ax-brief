@@ -1,0 +1,109 @@
+{
+  "cards": {
+    "develop/develop-gemini-coding-api-price": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
+          "cap": "Google将Gemini编程模型的API价格翻倍"
+        },
+        {
+          "t": "p",
+          "x": "随着首发折扣到期，Google将Gemini 4 Carbon和Argon的API价格翻倍，加剧了开发者对AI-assisted编程成本的担忧。两款模型的Standard-tier费率现为每百万输入token $4（此前为$2），每百万输出token $20（此前为$10）。缓存输入费用也从每百万token $0.10 翻倍至$0.20 。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini 3.8 Flash用户将在2027年1月1日迎来同样的翻倍：输入价格从每百万token $0.75 涨至$1.50 ，输出价格从$3.75 涨至$7.50 。自12月15日起，Google将自动把Argon API请求转至Carbon，并按Carbon的费率计费。"
+        },
+        {
+          "t": "p",
+          "x": "发布软件价格对比的Alan Lui表示，今年记录到的AI价格变动大多是降价：“同一模型价格翻倍是另一种信号：运行AI的花费如今成了可能对你不利的预算项。”"
+        },
+        {
+          "t": "p",
+          "x": "Google发言人表示，此次调整“反映了发布时宣布的临时50%首发折扣按计划结束”，上下文缓存折扣仍然保留。Gartner曾在6月警告，在部分地区，编程智能体的每日成本可能超过工程师的薪资。"
+        }
+      ]
+    },
+    "develop/develop-sqlite-ai-assisted": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+          "cap": "SQLite 3.55.0终结了这一数据库完全由人类编写的历史"
+        },
+        {
+          "t": "p",
+          "x": "为应对大量AI-generated缺陷报告，SQLite的创建者开始借助AI编程助手，3.55.0版也因此成为该项目首个并非完全由人类编写的版本。"
+        },
+        {
+          "t": "p",
+          "x": "新版本移除了dbdump.c和vtshim.c扩展，以防AI-powered缺陷扫描工具盯上它们，并新增了dot-commands、开关和SQL函数，还包含“约10,000行以纯CLI脚本编写的新测试”。约156,000行生产环境C代码由约92百万行测试代码、脚本和数据进行检验。"
+        },
+        {
+          "t": "p",
+          "x": "SQLite只有六名提交者，“真正活跃的只有三人”，所有缺陷都要经过D. Richard Hipp或Dan Kennedy。自10月以来，缺陷和漏洞报告增至每天数十份，Hipp每周的跑步里程也从30或35英里降到15英里左右。"
+        },
+        {
+          "t": "p",
+          "x": "许多报告来自误读文档的LLM机器人，即便是真实问题也很冷僻，但Hipp必须逐一甄别。不堪重负的他如今也亲自使用LLM编程辅助，3.55.0就是以这种方式完成的首个版本。"
+        }
+      ]
+    },
+    "develop/develop-claude-code-prompt-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+          "cap": "AWS re:Invent 2026（Las Vegas）上的Anthropic Claude展台"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic希望开发者检验，包裹在Claude外围的各种变通手段中，哪些仍物有所值。Claude Code 2.1.335新增了/claude-api harness-audit，它能找出“为旧模型编写的智能体框架代码”，并以diff形式提出修改建议。"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic的Lance Martin写道，针对Opus 5和Fable 5等模型，Claude Code“删除了80%以上的系统提示，包括许多固定规则，而在编程评测中没有可测量的损失”。"
+        },
+        {
+          "t": "p",
+          "x": "前一天发布的Microsoft Freehand仅凭一个bash工具和约200词的提示运行。其研究人员称，它在全部11种设置下都胜过Claude Code、Codex和Gemini CLI，平均高出5.1分，成本低49%。在使用Opus 5.5的Terminal-Bench 4上，Freehand以每项任务$3.38 取得61.9%，而Claude Code以$4.91 取得54.9%。"
+        },
+        {
+          "t": "p",
+          "x": "Martin表示，为“弥补模型局限”而添加的结构，会随着Claude的进步而不再有用。在Anthropic的简易客服台基准测试中，审查预设的模式使每张工单成本降低约23%。但在较低档的模型上，官方自带的框架优于Freehand，Anthropic建议在任何改动前后都运行评测。"
+        }
+      ]
+    },
+    "develop/develop-workload-authorization-grant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+          "cap": "Workload Authorization Grant：面向智能体安全访问的开放标准"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic开始支持Workload Authorization Grant（WAG）。这是一项基于OAuth的开放标准，让智能体以可追溯的身份和限定范围的权限访问工具与系统。WAG由Anthropic参与共同撰写，并已在Claude Tag和Claude Managed Agents中以测试版形式提供支持。"
+        },
+        {
+          "t": "p",
+          "x": "授权机制往往假定每个请求背后都有一个人，因此为团队工作的智能体只能依赖共享的API密钥或服务账号。有了WAG，每个智能体都从其平台获得专属的短期凭证，系统的授权服务器先核验该凭证，再返回访问令牌。不存在共享密钥，访问范围也限定在智能体的权限之内。"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
+          "cap": "智能体如何用平台凭证换取限定范围的访问令牌"
+        },
+        {
+          "t": "p",
+          "x": "Datadog和PostHog已在各自的MCP服务器中支持WAG；Defakto目前已支持，Okta正在开发支持。CVS Health借助WAG将Claude Managed Agents连接到其内部MCP服务器。"
+        },
+        {
+          "t": "p",
+          "x": "WAG已作为IETF草案提出，由来自Anthropic、Defakto、Okta、OpenAI和Ping Identity的工程师共同撰写。它在Claude Tag中为公开测试版，在Claude Managed Agents中为非公开测试版。"
+        }
+      ]
+    }
+  }
+}

@@ -191386,6 +191386,191 @@
    "has_full": true
   },
   {
+   "id": "develop-claude-code-prompt-cut",
+   "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
+   "body": "Anthropic은 Claude 에이전트에 덧댄 낡은 장치를 걷어내라고 권한다.",
+   "tool": "Develop",
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+   "accent": "#7928ca",
+   "motif": "frame",
+   "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Claude Code sheds 80% of its\nsystem prompt, scores hold",
+     "body": "Anthropic now advises stripping old scaffolding from Claude agents, as its prompt cut left coding scores flat."
+    },
+    "ko": {
+     "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
+     "body": "Anthropic은 Claude 에이전트에 덧댄 낡은 장치를 걷어내라고 권한다."
+    },
+    "ja": {
+     "headline": "Claude Code\nプロンプト80%減も成績維持",
+     "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。"
+    },
+    "zh": {
+     "headline": "Claude Code\n系统提示删去80%得分不变",
+     "body": "Anthropic称削减提示词后编程得分持平，建议清除Claude智能体的旧脚手架。"
+    },
+    "es": {
+     "headline": "Claude Code quita el 80% de su\nprompt y mantiene sus resultados",
+     "body": "Anthropic aconseja quitar andamiaje viejo a los agentes Claude, pues recortar su prompt no alteró sus notas."
+    }
+   },
+   "date": "2026-12-09",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "develop-copilot-fusion",
+   "headline": "Copilot Fusion\n3분의 1 비용에 선두",
+   "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 든다.",
+   "tool": "Develop",
+   "source": "GitHub Blog",
+   "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "accent": "#84cc16",
+   "motif": "frame",
+   "image": "pipeline/media/develop-copilot-fusion.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Copilot Fusion leads coding\nagents at a third of the cost",
+     "body": "Copilot Fusion, now on every plan, picks the model and reasoning effort per turn, and its Max tier costs $4.13 a task."
+    },
+    "ko": {
+     "headline": "Copilot Fusion\n3분의 1 비용에 선두",
+     "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 든다."
+    },
+    "ja": {
+     "headline": "Copilot Fusion\n費用三分の一で首位に立つ",
+     "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。"
+    },
+    "zh": {
+     "headline": "Copilot Fusion\n以三分之一成本领跑编程智能体",
+     "body": "Copilot Fusion每轮自选模型与推理强度，其Max档每项任务花费$4.13。"
+    },
+    "es": {
+     "headline": "Copilot Fusion lidera agentes de\ncódigo a un tercio del costo",
+     "body": "Copilot Fusion, ya en todos los planes, elige modelo y razonamiento por turno; su nivel Max cuesta $4.13 por tarea."
+    }
+   },
+   "date": "2026-12-09",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "develop-gemini-coding-api-price",
+   "headline": "Google Gemini\n코딩 API 가격 두 배로",
+   "body": "할인 끝난 Carbon·Argon API 값이 배로 뛰고 Flash는 1월 차례다.",
+   "tool": "Develop",
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+   "accent": "#0070f3",
+   "motif": "frame",
+   "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Google doubles API prices\nfor Gemini coding models",
+     "body": "Carbon and Argon launch discounts have expired, doubling API prices, and Flash follows in January."
+    },
+    "ko": {
+     "headline": "Google Gemini\n코딩 API 가격 두 배로",
+     "body": "할인 끝난 Carbon·Argon API 값이 배로 뛰고 Flash는 1월 차례다."
+    },
+    "ja": {
+     "headline": "Google Gemini\nコーディングAPI料金が倍に",
+     "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。"
+    },
+    "zh": {
+     "headline": "Google Gemini\n编程模型API价格翻倍",
+     "body": "Carbon与Argon首发折扣到期，API价格翻倍，Flash将于1月跟进。"
+    },
+    "es": {
+     "headline": "Google duplica precios de la API\nde sus modelos Gemini de código",
+     "body": "Expiraron los descuentos de lanzamiento de Carbon y Argon, la API duplica su precio y Flash seguirá en enero."
+    }
+   },
+   "date": "2026-12-09",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "develop-sqlite-ai-assisted",
+   "headline": "SQLite 3.55.0\n사람만 짜던 코드 시대 끝",
+   "body": "AI-generated 버그 보고에 치인 SQLite 창시자가 코딩 도구를 쓴다.",
+   "tool": "Develop",
+   "source": "The Register",
+   "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+   "accent": "#f5a623",
+   "motif": "frame",
+   "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "SQLite 3.55.0 ends its\nall-human code history",
+     "body": "SQLite's creator now uses coding assistants, as AI-generated bug reports swamp the project's small team."
+    },
+    "ko": {
+     "headline": "SQLite 3.55.0\n사람만 짜던 코드 시대 끝",
+     "body": "AI-generated 버그 보고에 치인 SQLite 창시자가 코딩 도구를 쓴다."
+    },
+    "ja": {
+     "headline": "SQLite 3.55.0\n人間だけのコードに幕",
+     "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。"
+    },
+    "zh": {
+     "headline": "SQLite 3.55.0\n告别纯人工代码时代",
+     "body": "AI-generated 缺陷报告压垮小团队，SQLite作者开始使用编程助手。"
+    },
+    "es": {
+     "headline": "SQLite 3.55.0 pone fin a su\nhistoria de código solo humano",
+     "body": "El creador de SQLite usa asistentes de código: los informes AI-generated desbordan a su pequeño equipo."
+    }
+   },
+   "date": "2026-12-09",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "develop-workload-authorization-grant",
+   "headline": "WAG, 에이전트에\n정해진 범위만 허용",
+   "body": "공유 API 키 대신 에이전트별 MCP 신원을 주는 OAuth-based 규격이다.",
+   "tool": "Develop",
+   "source": "Claude (Anthropic)",
+   "url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "accent": "#2ec5c5",
+   "motif": "frame",
+   "image": "pipeline/media/develop-workload-authorization-grant.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Workload Authorization Grant\ngives agents scoped access",
+     "body": "The OAuth-based spec swaps shared API keys for a short-lived, traceable identity per agent for MCP and tool access."
+    },
+    "ko": {
+     "headline": "WAG, 에이전트에\n정해진 범위만 허용",
+     "body": "공유 API 키 대신 에이전트별 MCP 신원을 주는 OAuth-based 규격이다."
+    },
+    "ja": {
+     "headline": "WAG、エージェントに\n範囲限定のアクセス権",
+     "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。"
+    },
+    "zh": {
+     "headline": "WAG为智能体\n提供限定范围的访问权",
+     "body": "OAuth-based规范为每个智能体发放短期可追溯身份，取代共享API密钥接入MCP。"
+    },
+    "es": {
+     "headline": "Workload Authorization Grant\nda a los agentes acceso acotado",
+     "body": "La norma OAuth-based cambia las claves API compartidas por una identidad breve y rastreable por agente para MCP."
+    }
+   },
+   "date": "2026-12-09",
+   "section": "develop",
+   "has_full": true
+  },
+  {
    "id": "amazon-rivr-delivery-robots",
    "headline": "Amazon 보행형 로봇\nAustin서 배송 시험",
    "body": "Amazon이 인수한 RIVR의 보행 로봇으로 문앞 배송을 시험한다.",

@@ -1,0 +1,109 @@
+{
+  "cards": {
+    "develop/develop-gemini-coding-api-price": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
+          "cap": "Google doubles API prices for Gemini coding models"
+        },
+        {
+          "t": "p",
+          "x": "Google has doubled API prices for Gemini 4 Carbon and Argon as introductory discounts expire, adding to developers' concerns about the cost of AI-assisted coding. Standard-tier rates for both models are now $4 per million input tokens, up from $2, and $20 per million output tokens, up from $10. Cached input costs have doubled from $0.10 to $0.20 per million tokens."
+        },
+        {
+          "t": "p",
+          "x": "Gemini 3.8 Flash users face the same doubling on January 1, 2027: input rises from $0.75 to $1.50 per million tokens, output from $3.75 to $7.50. From December 15, Google will automatically redirect Argon API requests to Carbon at Carbon's rates."
+        },
+        {
+          "t": "p",
+          "x": "Alan Lui, who publishes software pricing comparisons, said most AI price changes logged this year were cuts: \"A doubling on the same model is a different signal: what you pay to run AI is now a budget line that can move against you.\""
+        },
+        {
+          "t": "p",
+          "x": "A Google spokesperson said the updates \"reflect the scheduled end of temporary 50 percent introductory discounts announced at launch,\" and that context caching discounts remain in place. In June, Gartner warned that, in some regions, daily coding-agent costs could exceed an engineer's pay."
+        }
+      ]
+    },
+    "develop/develop-sqlite-ai-assisted": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+          "cap": "SQLite 3.55.0 ends the database's entirely human-written run"
+        },
+        {
+          "t": "p",
+          "x": "SQLite's creator has turned to AI coding assistants to keep up with a flood of AI-generated bug reports, making version 3.55.0 the project's first release that isn't entirely human-written."
+        },
+        {
+          "t": "p",
+          "x": "The new version removes the dbdump.c and vtshim.c extensions to stop AI-powered bug scanners targeting them, and adds new dot-commands, switches and SQL functions, with \"about 10,000 lines of new tests written as pure CLI scripts.\" Around 156,000 lines of production C are checked by some 92 million lines of test code, scripts, and data."
+        },
+        {
+          "t": "p",
+          "x": "SQLite has only six committers, \"really three of them are active,\" and all bugs go through D. Richard Hipp or Dan Kennedy. Bug and vulnerability reports have risen to dozens a day since October, cutting Hipp's weekly runs from 30 or 35 miles to 15 or so."
+        },
+        {
+          "t": "p",
+          "x": "Many reports come from LLM bots misreading the documentation, and even real problems are obscure, but Hipp has to triage them all. Swamped, he is now using LLM coding assistance himself, and 3.55.0 is the first version produced this way."
+        }
+      ]
+    },
+    "develop/develop-claude-code-prompt-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+          "cap": "Anthropic's Claude booth at AWS re:Invent 2026, Las Vegas"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic wants developers to test which workarounds wrapped around Claude still earn their keep. Claude Code 2.1.335 added /claude-api harness-audit, which finds \"agent harness code written for older models\" and proposes fixes as a diff."
+        },
+        {
+          "t": "p",
+          "x": "Lance Martin of Anthropic writes that for models like Opus 5 and Fable 5, Claude Code \"removed over 80% of its system prompt, including many fixed rules, with no measurable loss on coding evaluations.\""
+        },
+        {
+          "t": "p",
+          "x": "Microsoft's Freehand, published the day before, runs via a single bash tool on a roughly 200-word prompt. Its researchers say it beat Claude Code, Codex and Gemini CLI in all 11 settings, by 5.1 points on average at 49% lower cost. On Terminal-Bench 4 with Opus 5.5, Freehand scored 61.9% at $3.38 per task versus Claude Code's 54.9% at $4.91."
+        },
+        {
+          "t": "p",
+          "x": "Martin says structure added to \"patch model limitations\" stops helping as Claude improves. In Anthropic's toy support-desk benchmark, auditing planted patterns cut cost per ticket by about 23%. But with lower-tier models, first-party harnesses beat Freehand, and Anthropic suggests running evals before and after any change."
+        }
+      ]
+    },
+    "develop/develop-workload-authorization-grant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+          "cap": "Workload Authorization Grant: an open standard for secure agent access"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic is introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. WAG is co-authored by Anthropic and supported in Claude Tag and Claude Managed Agents in beta."
+        },
+        {
+          "t": "p",
+          "x": "Authorization often assumes a person is behind every request, so agents working for teams rely on a shared API key or service account. With WAG, each agent gets its own short-lived credential from its platform, which a system's authorization server checks before returning an access token. There are no shared keys, and access is scoped to the agent's permissions."
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
+          "cap": "How an agent exchanges its platform credential for a scoped access token"
+        },
+        {
+          "t": "p",
+          "x": "Datadog and PostHog support WAG in their MCP servers; Defakto supports it today and Okta is building support. CVS Health uses WAG to connect Claude Managed Agents to its internal MCP servers."
+        },
+        {
+          "t": "p",
+          "x": "WAG is proposed as an IETF draft co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It is a public beta in Claude Tag and a private beta in Claude Managed Agents."
+        }
+      ]
+    }
+  }
+}
