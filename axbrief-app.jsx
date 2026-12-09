@@ -2231,7 +2231,8 @@ const INSIGHTS_COLORS = {
 const insightsLabel = (sec) => tx('insights.legend_' + sec);   // legend label per section key
 const INSIGHTS_CARD_W = 384;    // 뉴스 카드 열 너비
 const INSIGHTS_GAP = 14;
-const INSIGHTS_FS_STRIP_H = 262;   // 전체화면 하단 연관 뉴스 띠 높이 (StripCard 한 줄 + 여백)
+const INSIGHTS_FS_PANEL_W = 372;   // 전체화면 왼쪽 패널(검색·결과)과 카드 패널의 폭 — 구글 지도의 장소 패널처럼
+const INSIGHTS_FS_LIST_MAX = 150;  // 결과 목록은 최신순 상위 150건만 그린다
 const INSIGHTS_H = Math.round(INSIGHTS_CARD_W * 760 / 480);   // 카드(480:760) 높이 = 두 칸 공통 높이
 const INSIGHTS_DIM = 'rgba(128,136,162,0.38)';   // 포커스 밖 노드·엣지 — 배경보다 살짝 밝게 + 반투명(시야 확보)
 
@@ -2366,7 +2367,8 @@ function InsightsView({ t, mobile, entitled }) {
       .showNavInfo(false)
       .nodeColor((n) => {
         const sset = searchRef.current;
-        if (sset) return sset.has(n.id) ? secColor(n) : INSIGHTS_DIM;   // 검색 모드
+        // 검색 중에도 노드를 고르면 그 노드와 이웃이 우선이다(전체화면 결과 목록 → 클릭).
+        if (sset && !selRef.current) return sset.has(n.id) ? secColor(n) : INSIGHTS_DIM;   // 검색 모드
         const f = selRef.current, h = hovId();
         if (!f && !h) return secColor(n);
         return (inCluster(f, n.id) || inCluster(h, n.id)) ? secColor(n) : INSIGHTS_DIM;
@@ -2374,7 +2376,7 @@ function InsightsView({ t, mobile, entitled }) {
       .linkColor((l) => {
         const sset = searchRef.current;
         const s0 = l.source.id || l.source, t0 = l.target.id || l.target;
-        if (sset) {
+        if (sset && !selRef.current) {
           if (sset.has(s0) && sset.has(t0)) { const sn = D.nodeById[s0]; return sn ? secColor(sn) : '#8a8377'; }
           return INSIGHTS_DIM;
         }
@@ -2462,7 +2464,7 @@ function InsightsView({ t, mobile, entitled }) {
       const hid = hiddenRef.current;
       if (hid.size && (hid.has(secOfId(s)) || hid.has(secOfId(tg)))) return false;
       const sset = searchRef.current;
-      if (sset) return sset.has(s) && sset.has(tg);
+      if (sset && !selRef.current) return sset.has(s) && sset.has(tg);
       const f = selRef.current, h = hovId(), pid = pulseRef.current;
       if (f && (s === f || tg === f || s === pid || tg === pid)) return true;
       return !!(h && (s === h || tg === h));
@@ -2881,6 +2883,120 @@ function InsightsView({ t, mobile, entitled }) {
     );
   };
 
+  /* (함수로 부른다 — 렌더 안에서 만든 컴포넌트를 <태그>로 쓰면 매 렌더 다시 마운트돼
+     검색창이 글자마다 포커스를 잃는다.)
+     전체화면 = 구글 지도식. 왼쪽 패널: 검색창 + 결과 목록(장소 목록처럼). 결과나 노드를 고르면
+     그 오른쪽에 카드 패널: 위에 카드, 아래에 연결된 뉴스. 그래프는 고른 노드와 이웃만 밝힌다. */
+  const FsRow = ({ id, kw }) => {
+    const c = D.card[id]; const n = D.nodeById[id];
+    if (!c || !n) return null;
+    const on = id === sel;
+    return (
+      <button onClick={() => selectFromList(id)}
+        onMouseEnter={() => rowHover(id, true)} onMouseLeave={() => rowHover(id, false)}
+        style={{ display: 'flex', gap: 10, width: '100%', textAlign: 'left', cursor: 'pointer',
+          padding: '10px 12px', border: 'none', borderBottom: '1px solid #eee6d9', borderRadius: 0,
+          background: on ? 'rgba(121,40,202,.08)' : 'transparent', font: 'inherit' }}>
+        <div style={{ flex: '0 0 64px', width: 64, height: 48, borderRadius: 8, overflow: 'hidden',
+          position: 'relative', background: '#efe9e1' }}>
+          {c.image ? <img src={'/' + c.image} alt="" loading="lazy"
+            style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+            : <div style={{ position: 'absolute', inset: 0, opacity: .8,
+                background: `radial-gradient(circle at 50% 55%, ${c.accent || '#ccc'}, transparent 70%)` }} />}
+        </div>
+        <div style={{ minWidth: 0, flex: 1 }}>
+          <div className="ax-eyebrow" style={{ fontSize: 9.5, color: t.faint, display: 'flex', alignItems: 'center', gap: 5,
+            marginBottom: 3, whiteSpace: 'nowrap', overflow: 'hidden' }}>
+            <span aria-hidden style={{ width: 7, height: 7, borderRadius: '50%', flex: '0 0 auto',
+              background: INSIGHTS_COLORS[n.section] || '#8a8377' }} />
+            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              {insightsLabel(n.section)} · {n.date.replace(/-/g, '.')}{c.source ? ' · ' + c.source : ''}
+            </span>
+          </div>
+          <div className="ax-hl" style={{ fontSize: 13, lineHeight: 1.32, color: t.hl,
+            display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+            {(c.headline || '').replace(/\n/g, ' ')}
+          </div>
+          {kw && kw.length > 0 && (
+            <div style={{ marginTop: 4, fontSize: 10.5, color: '#8a8377', whiteSpace: 'nowrap',
+              overflow: 'hidden', textOverflow: 'ellipsis' }}>{kw.join(' · ')}</div>
+          )}
+        </div>
+      </button>
+    );
+  };
+  const FsPanels = () => {
+    const q = query.trim();
+    const hits = q && searchRef.current ? Array.from(searchRef.current) : null;
+    const byDate = (a, b) => ((D.nodeById[b] || {}).date || '').localeCompare((D.nodeById[a] || {}).date || '');
+    const ids = hits ? hits.sort(byDate).slice(0, INSIGHTS_FS_LIST_MAX)
+      : recent.map((c) => c.section + '/' + c.id);
+    const panel = { position: 'absolute', top: 16, bottom: 16, width: INSIGHTS_FS_PANEL_W, zIndex: 3,
+      background: solid, borderRadius: 16, boxShadow: '0 18px 48px -12px rgba(0,0,0,.55)',
+      display: 'flex', flexDirection: 'column', overflow: 'hidden' };
+    const head = { padding: '12px 14px 8px', fontSize: 11, color: t.mute, letterSpacing: '.04em' };
+    return (
+      <React.Fragment>
+        <div style={{ ...panel, left: 16 }}>
+          <div style={{ padding: 12, borderBottom: '1px solid #eee6d9', position: 'relative' }}>
+            <input value={query} autoFocus onChange={(e) => onSearch(e.target.value)}
+              onKeyDown={(e) => { if (e.key === 'Escape') onSearch(''); }}
+              placeholder={tx('insights.search_placeholder_mobile')}
+              style={{ width: '100%', boxSizing: 'border-box', padding: '11px 40px 11px 16px', borderRadius: 999,
+                border: '1px solid #ddd5c7', background: '#fff', color: '#171717', fontSize: 14,
+                fontFamily: 'inherit', outline: 'none' }} />
+            {q && (
+              <button aria-label={tx('insights.clear_search')} onClick={() => onSearch('')}
+                style={{ position: 'absolute', right: 20, top: '50%', transform: 'translateY(-50%)',
+                  width: 24, height: 24, borderRadius: '50%', border: '1px solid #ddd5c7', background: '#f1ece2',
+                  color: '#57534a', cursor: 'pointer', padding: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+                  <path d="M1.5 1.5l7 7M8.5 1.5l-7 7" />
+                </svg>
+              </button>
+            )}
+          </div>
+          <div className="ax-eyebrow" style={head}>
+            {hits ? (hits.length ? tx('insights.results_title', { n: hits.length }) : tx('insights.no_results'))
+              : tx('insights.recent_title')}
+            {hits && hits.length > INSIGHTS_FS_LIST_MAX ? ' · ' + tx('insights.results_capped', { n: INSIGHTS_FS_LIST_MAX }) : ''}
+          </div>
+          <div style={{ flex: 1, overflowY: 'auto' }}>
+            {ids.map((id) => <React.Fragment key={id}>{FsRow({ id })}</React.Fragment>)}
+          </div>
+        </div>
+        {card && (
+          <div style={{ ...panel, left: 16 + INSIGHTS_FS_PANEL_W + 12 }}>
+            <div style={{ flex: 1, overflowY: 'auto' }}>
+              <div style={{ position: 'relative', padding: 6 }}>
+                <button onClick={clearSel} aria-label={tx('insights.close_card')} title={tx('insights.close_card')}
+                  style={{ position: 'absolute', top: 14, right: 14, zIndex: 2, width: 28, height: 28, borderRadius: '50%',
+                    border: '1px solid #ddd5c7', background: 'rgba(241,236,226,.95)', color: '#57534a', cursor: 'pointer',
+                    padding: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+                    <path d="M1.5 1.5l7 7M8.5 1.5l-7 7" />
+                  </svg>
+                </button>
+                <div style={{ width: INSIGHTS_FS_PANEL_W - 12, height: (INSIGHTS_FS_PANEL_W - 12) * 760 / 480,
+                  position: 'relative', overflow: 'hidden', borderRadius: 12 }}>
+                  <div style={{ width: 480, height: 760, transform: `scale(${(INSIGHTS_FS_PANEL_W - 12) / 480})`,
+                    transformOrigin: 'top left' }}>
+                    <FlipCard key={sel} item={toItem(card)} index={0} total={1} active={true}
+                      t={t} mobile={false} section={selNode.section} entitled={entitled} />
+                  </div>
+                </div>
+              </div>
+              <div className="ax-eyebrow" style={{ ...head, borderTop: '1px solid #eee6d9' }}>
+                {tx('insights.related_title', { n: neighbors.length })}
+              </div>
+              {neighbors.map((e) => <React.Fragment key={e.id}>{FsRow({ id: e.id, kw: e.kw })}</React.Fragment>)}
+            </div>
+          </div>
+        )}
+      </React.Fragment>
+    );
+  };
+
   if (failed) return <div style={{ textAlign: 'center', padding: '60px 0', color: t.mute }}>{tx('insights.load_failed')}</div>;
 
   const solid = t.cardSolid || '#fbf8f3';
@@ -2913,7 +3029,7 @@ function InsightsView({ t, mobile, entitled }) {
         {fsAble && !mobile && (
           <button onClick={toggleFs} aria-label={tx(fs ? 'insights.exit_fullscreen' : 'insights.fullscreen')}
             title={tx(fs ? 'insights.exit_fullscreen' : 'insights.fullscreen')}
-            style={{ position: 'absolute', top: 12, ...(fs && card ? { left: 12 } : { right: 12 }), zIndex: 4,
+            style={{ position: 'absolute', top: 12, right: 12, zIndex: 4,
               width: 36, height: 36, borderRadius: 10, border: '1px solid rgba(255,255,255,.18)',
               background: 'rgba(20,22,30,.55)', color: '#e8e6e1', cursor: 'pointer', padding: 0,
               display: 'flex', alignItems: 'center', justifyContent: 'center', backdropFilter: 'blur(6px)' }}>
@@ -2944,7 +3060,7 @@ function InsightsView({ t, mobile, entitled }) {
             })}
           </div>
         ) : (
-        <div style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', background: 'rgba(255,255,255,.92)',
+        <div style={{ position: 'absolute', ...(fs ? { right: 12 } : { left: 12 }), top: '50%', transform: 'translateY(-50%)', background: 'rgba(255,255,255,.92)',
           border: '1px solid #e6dfd3', borderRadius: 12, padding: '9px 11px' }}>
           {Object.keys(INSIGHTS_COLORS).map((s) => {
             const off = hiddenSecs.has(s);
@@ -2981,9 +3097,11 @@ function InsightsView({ t, mobile, entitled }) {
           </div>
         </div>
         )}
-        {/* 키워드 검색 — 창 하단 중앙, 기다란 pill. 매치 노드만 색이 남는다 */}
+        {/* 키워드 검색 — 창 하단 중앙, 기다란 pill. 매치 노드만 색이 남는다
+            (전체화면에서는 왼쪽 패널의 검색창이 대신한다) */}
+        {!fs && (
         <div style={{ position: 'absolute', left: '50%', transform: 'translateX(-50%)',
-          bottom: fs ? INSIGHTS_FS_STRIP_H + 14 : mobile ? 10 : 14, zIndex: 3,
+          bottom: mobile ? 10 : 14, zIndex: 3,
           width: mobile ? '90%' : 'min(520px, 74%)' }}>
           <input value={query} onChange={(e) => onSearch(e.target.value)}
             onKeyDown={(e) => { if (e.key === 'Escape') onSearch(''); }}
@@ -3009,22 +3127,11 @@ function InsightsView({ t, mobile, entitled }) {
             </div>
           )}
         </div>
+        )}
       </div>
       {/* 클릭된 노드의 뉴스 카드 (히어로 프레임 — 불투명·라운드·플립) */}
-      <div style={fs
-        ? { display: card ? 'block' : 'none', position: 'absolute', top: 20, right: 20, zIndex: 3,
-            width: `min(${INSIGHTS_CARD_W}px, calc((100vh - ${INSIGHTS_FS_STRIP_H + 40}px) * 480 / 760))` }
-        : { width: mobile ? '100%' : INSIGHTS_CARD_W, flex: 'none' }}>
-        {fs && card && (
-          <button onClick={clearSel} aria-label={tx('insights.close_card')} title={tx('insights.close_card')}
-            style={{ position: 'absolute', top: -8, left: -8, zIndex: 2, width: 28, height: 28, borderRadius: '50%',
-              border: '1px solid #ddd5c7', background: '#f1ece2', color: '#57534a', cursor: 'pointer', padding: 0,
-              display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 12px rgba(0,0,0,.3)' }}>
-            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
-              <path d="M1.5 1.5l7 7M8.5 1.5l-7 7" />
-            </svg>
-          </button>
-        )}
+      {!fs && (
+      <div style={{ width: mobile ? '100%' : INSIGHTS_CARD_W, flex: 'none' }}>
         <div ref={cardBoxRef} style={{ aspectRatio: '480 / 760', position: 'relative',
           borderRadius: t.radius, border: t.cardBorder, boxShadow: t.cardShadow,
           background: solid, overflow: 'clip' }}>
@@ -3046,14 +3153,13 @@ function InsightsView({ t, mobile, entitled }) {
           )}
         </div>
       </div>
+      )}
     </div>
     {showSubscribe && <SubscribeModal t={t} onClose={() => setShowSubscribe(false)} />}
     {/* 하단: 연관 뉴스 카루셀 — 넘치면 좌우 화살표로 가로 스크롤 넛징 */}
-    <div style={fs
-      ? { position: 'absolute', left: 0, right: 0, bottom: 0, height: INSIGHTS_FS_STRIP_H, zIndex: 2,
-          padding: '22px 12px 0', boxSizing: 'border-box',
-          background: 'linear-gradient(180deg, rgba(16,18,25,0) 0%, rgba(16,18,25,.82) 38%)' }
-      : { maxWidth: 1320, margin: '18px auto 40px', padding: '0 2px', boxSizing: 'border-box', position: 'relative' }}>
+    {fs && FsPanels()}
+    {!fs && (
+    <div style={{ maxWidth: 1320, margin: '18px auto 40px', padding: '0 2px', boxSizing: 'border-box', position: 'relative' }}>
       <div className="ax-strip" ref={stripRef} onScroll={stripScrollCheck}>
         {stripIds.map((id) => <StripCard key={id} id={id} />)}
       </div>
@@ -3068,6 +3174,7 @@ function InsightsView({ t, mobile, entitled }) {
         </div>
       )}
     </div>
+    )}
     </div>
   );
 }
