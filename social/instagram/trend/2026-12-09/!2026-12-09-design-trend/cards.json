@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "디자인 시스템, 에이전트의 교본으로",
+    "date": "2026.12.09",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Supernova 11.20→11.17, Figma 12.05→12.03, 전자신문 12.08→12.07, Smashing 12.09→12.08). 30곳·16곳·0곳, 62%·6~10차례·CLAY·MCP·Code Connect, 약 1,000번·48%·17% 확인. 사진은 Supernova 한 장만 쓰고(Figma 사진은 12-07 회차에 이미 씀) 나머지는 quote·stat. 12-05·12-07 디자인 회차와 겹치지 않는 축(문서·맥락)으로 묶음. 12-09 재대조(curl): 게재일 Supernova 11.17·Figma 12.03·전자신문 12.07(웨비나는 11.19)·Smashing 12.08 확인. 30곳 중 16곳·사용 팀용 0곳(11.16 점검), Pitre '신입 엔지니어인데 질문을 안 한다'·다섯 층, Figma APAC 705명 조사 한국 62% 6~10차례, zeroheight 123명 중 MCP 48%·'very AI-ready' 17%·약 1,000번 실행 확인. 고침: 4장 62%가 Figma 조사임을 화살표에 밝힘, 5장 17%는 자기 평가라 '본 팀'으로. 사진: Supernova 블로그 공식 히어로 이미지(캡션 크레딧).",
+    "sources": [
+      "Supernova — What Your AGENTS.md Should Say About Your Design System (2026.11.17)",
+      "Figma Blog — How to prevent drift in your design system (2026.12.03)",
+      "전자신문 — 우아한형제들, AI로 디자인·개발 간극 좁힌다 (2026.12.07)",
+      "Smashing Magazine — How To Make Your Design System Documentation AI-Ready (2026.12.08)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 디자인 · 11.17~12.08",
+      "thread": [
+        {
+          "d": "11.17",
+          "t": "파일 점검",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.03",
+          "t": "드리프트",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.07",
+          "t": "CLAY",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.08",
+          "t": "문서 실험",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "디자인 시스템의 첫 독자가 사람에서 에이전트로 바뀌고 있다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "디자인 시스템의 새 독자",
+      "body": "한 건씩 보면 문서 정리 팁이다. 3주 새 점검·가이드·사례·실험이 이어지며 문서의 독자가 에이전트로 바뀌었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.17",
+      "headline": "에이전트 파일의 빈칸",
+      "body": "Supernova가 디자인 시스템 저장소 30곳을 보니 16곳에 에이전트 파일이 있었다. 쓰는 팀용은 0곳이었다.",
+      "foot": "2026.11.17",
+      "_src": "https://www.supernova.io/blog/agents-md-design-system",
+      "_id": "supernova-agentsmd-audit",
+      "media": "pipeline/media/supernova-agentsmd-audit.png"
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.03",
+      "headline": "에이전트는 묻지 않는 신입",
+      "body": "토큰 대신 박힌 색값 하나도 에이전트를 타고 코드로 번진다. Figma는 토큰부터 컴포넌트까지 다섯 겹 맥락을 적으라 했다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "_id": "figma-design-system-drift",
+      "quote": "에이전트는 신입 엔지니어다.\n다만 질문을 하지 않는다",
+      "quote_by": "TJ Pitre · Figma Blog"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "배민 CLAY, AI에 잇다",
+      "body": "배민 운영사가 디자인 시스템 CLAY의 원칙과 맥락을 AI에 이었다. 다리는 Figma MCP 서버와 Code Connect.",
+      "foot": "2026.12.07",
+      "_src": "https://www.etnews.com/20261207000319",
+      "_id": "woowahan-design-system-ai",
+      "stat_top": "AI 결과물, 배포 전 수정",
+      "stat_arrow": "Figma 조사, 한국 개발자 62%의 답",
+      "stat_bottom": "6~10차례",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "걸림돌은 배관 아닌 글",
+      "body": "Luke Murphy가 약 1,000번 돌려 보니 에이전트를 넘어뜨린 건 배관이 아닌 글이었다. 답을 아는 독자용 문서여서다.",
+      "foot": "2026.12.08",
+      "_src": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "_id": "smashing-ds-docs-agents",
+      "stat_top": "MCP 서버 운영 48%",
+      "stat_arrow": "문서가 'AI 준비 매우 잘 됨'이라 본 팀",
+      "stat_bottom": "17%",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

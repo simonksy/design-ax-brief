@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "issue": "Nothing 첫 AI 기기, 회의 받아쓰는 199달러 이어폰",
+    "date": "2026.12.08",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "TechCrunch(Ivan Mehta, datePublished 2026-12-08 16:00 UTC = 08:00 PT) 원문을 Nothing 공식 발표 'Introducing the all new Ear (note)'(nothing.community 뉴스룸, 2026.12.07 게시)와 제품 페이지(nothing.tech/products/ear-note 스펙·요금표)로 대조. 확인: 199달러/179파운드, Super Mic 최대 5m(16ft), 통화 녹음 시 안내음, 케이스 녹음 표시등, 요약 템플릿 6종, MCP 연결, 11mm 다이내믹 드라이버(공식은 4mm BA를 더한 듀얼 드라이버), 오프라인 녹음 최대 28시간(공식 스펙 Standard 기준), 무료 월 300분·Pro 월 1,200분, 출시 묶음에 Unlimited 1년 포함, 판매 12월 15일 16:00 GMT(공식 — TechCrunch엔 없음). 연 69.99달러/149.99달러 요금과 249달러/229파운드 묶음은 TechCrunch 기준(영국 제품 페이지 £229 묶음 일치). '512MB에 53시간 저장'은 TechCrunch에만 있고 공식 스펙에 없어 싣지 않음. Pei 인용은 TechCrunch 브리핑 발언. '동의 없이 대면 녹음을 막을 장치는 없다'는 TechCrunch의 지적으로 돌림. Granola 제휴는 TechCrunch '월요일(12.07) 발표' + 제품 페이지 'Sync your meetings with Granola'. 정정: 초안 날짜 2026.12.09(브리프 날짜) → 기사 게재일 2026.12.08. 초안 썸네일(pipeline/media/nothing-ear-note-launch.jpg, TechCrunch 대표 이미지 축소본)은 쓰지 않고 Nothing 공식 제품 페이지 미디어로 교체: 표지=케이스 TALK 버튼 클로즈업 영상(Mux 스트림 aKlxHm…, 0–5s를 1280×720으로), 2장=케이스에 대고 말하는 사진(Sanity 145dd8c2…), 3장=화자별 받아쓰기 화면 녹화(Mux 2mKWZG…). 문구·워터마크 없음. 4·5장은 stat·quote.",
+    "sources": [
+      "TechCrunch — Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity (2026.12.08)",
+      "Nothing — Introducing the all new Ear (note) (2026.12.07)",
+      "Nothing — Ear (note) + Essential 제품 페이지 (2026.12.09 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "video": "src/case-talk.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "AI × 가젯 · 2026.12.08",
+      "headline": "회의 받아쓰는 이어폰",
+      "body": "스마트폰 시장이 주춤한 사이 Nothing이 첫 AI 기기를 내놨다. 회의를 녹음해 글로 옮기는 199달러짜리 Ear (note)다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "media": "src/super-mic.jpg",
+      "eyebrow": "어떻게 녹음하나",
+      "headline": "케이스가 마이크다",
+      "body": "Record 버튼을 길게 누르면 케이스가 최대 5m 밖 목소리까지 잡는다. 통화 중에는 상대 목소리도 함께 담는다.",
+      "foot": "2026.12.08",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "video": "src/transcript.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "녹음 다음은",
+      "headline": "누가 무슨 말을 했나",
+      "body": "Essential 앱이 화자를 나눠 받아쓰고 요약과 할 일을 뽑는다. MCP로 Claude·ChatGPT 같은 AI 비서에도 이어진다.",
+      "foot": "2026.12.08",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "무료 월 300분",
+      "stat_arrow": "연 149.99달러 구독이면",
+      "stat_bottom": "무제한",
+      "stat_strike": false,
+      "eyebrow": "얼마인가",
+      "headline": "받아쓰기는 구독제",
+      "body": "이어폰은 미국 199달러, 영국 179파운드. 출시 물량에는 무제한 1년이 딸려 오고, 12월 15일부터 판다.",
+      "foot": "2026.12.08",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "소비자 회사가 갑자기\n기업용 회사가 되긴 어렵다.",
+      "quote_by": "Carl Pei · Nothing CEO",
+      "eyebrow": "그래서 지금",
+      "headline": "기업보다 개인 먼저",
+      "body": "다음 단계는 프로슈머라는 게 Pei의 말이다. 다만 대면 녹음의 동의를 받는 일은 여전히 쓰는 사람 몫이다.",
+      "foot": "2026.12.08",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
