@@ -21,6 +21,13 @@
       ]
     },
     {
+      "section": "develop",
+      "label": "Develop",
+      "categories": [
+        "develop"
+      ]
+    },
+    {
       "section": "music",
       "label": "Music",
       "categories": [
@@ -488,6 +495,65 @@
         "press.aboutamazon.com"
       ],
       "_note": "AI×마케팅: 광고와 세일즈다. 브랜드가 돈을 써서 사람을 사오고, 그 사람을 사게 만드는 영역만 — 광고 플랫폼과 지면, 광고 포맷, 미디어 바잉과 입찰(에이전틱 바잉 포함), 광고 크리에이티브 제작, 타게팅, 측정·어트리뷰션·MMM·증분성, 광고 게재를 위한 브랜드 세이프티·적합성, 리테일 미디어, 커머스·쇼핑 광고, 크리에이터 유료 협업, 세일즈 자동화·CRM·아웃바운드, 리드 제너레이션, 판매 수단으로서의 가격·프로모션, 고객 획득. 검색은 유료 지면과 얽힐 때만 들어온다. AI 검색·챗 화면에 광고가 붙는 일, 어시스턴트 안의 광고 포맷, 그 지면을 사는 입찰, 브랜드 광고 예산이 그쪽으로 옮겨 가는 일은 마케팅이다. 반면 순수 SEO 배관은 아니다 — 사이트맵, 크롤러 동작, robots.txt, 순위 추적, Search Console 설정은 돈이 오가는 자리가 아니므로 뺀다. 제외: 광고와 무관한 에이전시 내부 엔지니어링·운영, 일반 검색 제품 기능, 콘텐츠 모더레이션 인프라, 퍼블리셔 라이선싱, 투자 유치·인수합병·인사 이동·어워드, 벤더 소프트웨어 홍보성 기사. 판별: AI가 그 기사를 만드는 요인이어야 하고(헤드라인에서 AI를 지우면 남는 기사는 일반 마케팅 뉴스다), 동시에 광고를 사고팔거나 물건을 파는 자리에 닿아야 한다. 둘 중 하나만 맞으면 뺀다."
+    },
+    {
+      "category": "develop",
+      "label": "Develop",
+      "motif": "frame",
+      "accent": "#84cc16",
+      "allowed_domains": [
+        "github.blog",
+        "githubnext.com",
+        "devblogs.microsoft.com",
+        "code.visualstudio.com",
+        "blog.jetbrains.com",
+        "developers.googleblog.com",
+        "cloud.google.com",
+        "aws.amazon.com",
+        "anthropic.com",
+        "claude.com",
+        "openai.com",
+        "cursor.com",
+        "windsurf.com",
+        "replit.com",
+        "vercel.com",
+        "about.gitlab.com",
+        "atlassian.com",
+        "sourcegraph.com",
+        "docker.com",
+        "huggingface.co",
+        "mistral.ai",
+        "stackoverflow.blog",
+        "survey.stackoverflow.co",
+        "infoq.com",
+        "thenewstack.io",
+        "sdtimes.com",
+        "devops.com",
+        "infoworld.com",
+        "leaddev.com",
+        "simonwillison.net",
+        "latent.space",
+        "changelog.com",
+        "techcrunch.com",
+        "theverge.com",
+        "arstechnica.com",
+        "theregister.com",
+        "venturebeat.com",
+        "zdnet.com",
+        "wired.com",
+        "404media.co",
+        "arxiv.org",
+        "zdnet.co.kr",
+        "itworld.co.kr",
+        "ciokorea.com",
+        "bloter.net",
+        "byline.network",
+        "aitimes.com",
+        "it.chosun.com",
+        "ddaily.co.kr",
+        "news.hada.io"
+      ],
+      "_note": "AI×개발: 소프트웨어를 만드는 일이 AI로 어떻게 바뀌는가다. 코드를 쓰고, 읽고, 고치고, 테스트하고, 배포하고, 운영하는 자리만 — 코딩 에이전트와 AI IDE(Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, JetBrains AI 등)의 출시·기능·가격·한도 변화, AI 코드 리뷰·테스트 생성·디버깅·리팩터링·마이그레이션, CI/CD·DevOps·SRE·인시던트 대응의 AI, AI가 만든 코드의 보안·취약점·공급망 문제, 개발자 플랫폼과 연결 규격(API·SDK·MCP·에이전트 프레임워크)이 빌더의 일을 바꾸는 소식, 개발 조직의 생산성·채용·업무 방식 변화를 다룬 조사와 연구, 오픈소스 유지보수와 AI(AI 생성 PR·버그 리포트 홍수, 라이선스). 판별: AI를 지우면 남는 기사는 일반 개발 뉴스이고, '개발자가 일하는 방식'을 지우면 남는 기사는 일반 AI 뉴스다 — 둘 다 걸려야 한다. design과의 경계: 디자인 도구 안의 기능(Figma의 AI, 디자인 시스템)은 design이고, 개발자 도구·코드 생성이 주인공이면 develop이다. 디자인을 코드로 바꾸는 도구는 사용자가 개발자인 쪽(IDE·저장소에서 쓰는 것)이면 develop, 디자이너인 쪽이면 design. 같은 기사를 두 섹션에 싣지 않는다 — 카드 id와 pipeline/media/ 파일이 충돌한다. 제외: 개발 방식에 대한 언급 없이 벤치마크 점수만 겨루는 모델 출시, 투자 유치·인수합병·인사 이동·밸류에이션, 데이터센터·칩 공급 같은 인프라 사업 뉴스, 특정 벤더 제품의 홍보성 튜토리얼·리스티클."
     },
     {
       "category": "medicine",

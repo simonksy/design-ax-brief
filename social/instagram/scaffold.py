@@ -28,11 +28,11 @@ ARCHIVE = os.path.join(ROOT, "pipeline", "archive.json")
 ACCENT = {"design": "#0070f3", "music": "#eb367f", "movies": "#7928ca",
           "games": "#2ec5c5", "books": "#f5a623", "gadgets": "#ff5a4d",
           "science": "#3aa655", "politics": "#9aa8c7", "marketing": "#ff8a3d",
-          "medicine": "#00897b"}
+          "medicine": "#00897b", "develop": "#84cc16"}
 
 OUTRO = {"kind": "outro", "eyebrow": "매일 아침, AI가 바꾸는 현장",
          "headline": "더 많은 소식은 axitnow.com",
-         "body": "매일 아침 열 개 분야에서 새 카드 50장. "
+         "body": "매일 아침 분야마다 새 카드 다섯 장. "
                  "분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
          "foot": ""}
 

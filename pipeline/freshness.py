@@ -15,7 +15,7 @@ SLOW_WINDOW_H = 336  # 14 days
 # Sections whose beat is dense enough to sustain the tight window.
 # marketing도 빠른 쪽에 둔다 — 광고·검색 플랫폼은 매일 바뀌고, 2주 지난
 # 알고리즘 변경은 이미 틀린 정보다. 양이 모자라면 느린 쪽으로 옮기면 된다.
-FAST_SECTIONS = {"design", "politics", "marketing"}
+FAST_SECTIONS = {"design", "politics", "marketing", "develop"}
 
 def _parse(iso):
     if not iso:

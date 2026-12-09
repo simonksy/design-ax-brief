@@ -17,7 +17,15 @@ source categories): `design` (AI×design tools/work culture), `music` (AI×Music
 환자 안전·편향·책임), `politics` (AI×politics on three axes: **policy/regulation**, **AI in
 elections & public opinion**, **AI geopolitics**), `marketing` (AI×marketing on four axes:
 **creative production**, **targeting & measurement**, **search/discovery shift**, **customer
-operations**). AI is the constant axis; each section pairs AI with its domain.
+operations**), `develop` (AI×소프트웨어 개발 — 코드를 쓰고·고치고·테스트하고·배포하고·운영하는
+일이 AI로 바뀌는 자리: 코딩 에이전트·AI IDE, 코드 리뷰·테스트·디버깅, DevOps·SRE, AI 생성 코드의
+보안, API·SDK·MCP 같은 개발자 플랫폼, 개발 조직 생산성 조사, 오픈소스와 AI). AI is the
+constant axis; each section pairs AI with its domain.
+
+**Develop와 design의 경계.** 디자인 도구 안의 기능은 design, 개발자 도구·코드 생성이 주인공이면
+develop. 디자인→코드 도구는 쓰는 사람이 개발자면 develop, 디자이너면 design. 벤치마크만
+겨루는 모델 출시는 개발 방식이 어떻게 바뀌는지가 없으면 뺀다. 전문 규칙은 `sources.json` →
+`categories[develop]._note`.
 
 **Medicine와 science의 경계.** 'AI가 생물학을 더 잘 알게 됐다'는 science, '그 결과가 환자·
 임상의·규제기관에 닿았다'는 medicine이다. 단백질 구조 예측 자체는 science, 그 모델로 만든
@@ -50,7 +58,7 @@ fresh, non-duplicate, on-topic items after expansion — and then note the short
 Never pad with stale or off-topic items.
 
 **Freshness window is per-section** (`pipeline/freshness.py <pub_iso> <now_iso> <section>`):
-`design` / `politics` / `marketing` = **72h** — these beats move fast and are dense, and a two-week-old
+`design` / `politics` / `marketing` / `develop` = **72h** — these beats move fast and are dense, and a two-week-old
 ruling or export-control decision is already stale. `music` / `movies` / `games` / `books`
 / `gadgets` / `science` / `medicine` = **14 days (336h)** — those domains publish AI news less
 often, so a wider window is needed to fill 5. (medicine은 의도적으로 느린 쪽이다: 임상 결과와
