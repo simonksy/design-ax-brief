@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-10",
-  "section": "books",
-  "media": [
-    {
-      "id": "dutch-authors-meta-lawsuit",
-      "type": "image",
-      "src": "pipeline/media/dutch-authors-meta-lawsuit.jpg"
-    },
-    {
-      "id": "geulhangari-release-halt",
-      "type": "image",
-      "src": "pipeline/media/geulhangari-release-halt.jpg"
-    },
-    {
-      "id": "noveltoon-webtoon-studio",
-      "type": "image",
-      "src": "pipeline/media/noveltoon-webtoon-studio.jpg"
-    },
-    {
-      "id": "gemini-notebook-manga",
-      "type": "image",
-      "src": "pipeline/media/gemini-notebook-manga.jpg"
-    },
-    {
-      "id": "tollet-pangram-coree",
-      "type": "image",
-      "src": "pipeline/media/tollet-pangram-coree.jpg"
-    }
-  ]
-}
+{"date":"2026-12-11","section":"books","media":[
+{"id":"kadocomi-mantra-ai-english","type":"image","src":"pipeline/media/kadocomi-mantra-ai-english.jpg"},
+{"id":"webtoon-canvas-translation-7regions","type":"image","src":"pipeline/media/webtoon-canvas-translation-7regions.jpg"},
+{"id":"kyobo-ebook-ondevice-tts","type":"svg"},
+{"id":"commbooks-ai-series-1000","type":"image","src":"pipeline/media/commbooks-ai-series-1000.jpg"},
+{"id":"kindle-scribe-notes-ai","type":"image","src":"pipeline/media/kindle-scribe-notes-ai.jpg"}
+]}

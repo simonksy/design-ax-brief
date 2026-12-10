@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-10",
-  "section": "gadgets",
-  "media": [
-    {
-      "id": "samsung-gentlemonster-glasses-launch",
-      "type": "image",
-      "src": "pipeline/media/samsung-gentlemonster-glasses-launch.png"
-    },
-    {
-      "id": "rivian-claude-openai-voice",
-      "type": "image",
-      "src": "pipeline/media/rivian-claude-openai-voice.jpg"
-    },
-    {
-      "id": "hp-elitepad-ai-tablet",
-      "type": "image",
-      "src": "pipeline/media/hp-elitepad-ai-tablet.jpg"
-    },
-    {
-      "id": "google-home-gemini-pet-memory",
-      "type": "image",
-      "src": "pipeline/media/google-home-gemini-pet-memory.jpg"
-    },
-    {
-      "id": "edifier-lolli-spark-earbuds",
-      "type": "image",
-      "src": "pipeline/media/edifier-lolli-spark-earbuds.png"
-    }
-  ]
-}
+{"date":"2026-12-11","section":"gadgets","media":[
+{"id":"amazon-panay-mobile-ai-2027","type":"image","src":"pipeline/media/amazon-panay-mobile-ai-2027.jpg"},
+{"id":"google-eyewear-us-onsale","type":"video","src":"pipeline/media/google-eyewear-us-onsale.mp4","poster":"pipeline/media/google-eyewear-us-onsale.jpg"},
+{"id":"xiaomi-glasses-pro-launch","type":"image","src":"pipeline/media/xiaomi-glasses-pro-launch.jpg"},
+{"id":"nintendo-ndsr-upscaler","type":"image","src":"pipeline/media/nintendo-ndsr-upscaler.jpg"},
+{"id":"qualcomm-physical-ai-robotics","type":"image","src":"pipeline/media/qualcomm-physical-ai-robotics.jpg"}
+]}

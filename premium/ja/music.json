@@ -13658,6 +13658,122 @@
           "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
         }
       ]
+    },
+    "music/nz-aotearoa-charts-aiban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ニュージーランドはオーストラリアに続き、Official Aotearoa Music Chartsに新たな資格規定を導入し、AI音楽を全面的に締め出すことを決めた。12月14日から施行される新規定により、完全にAIで生成された（AI-generated）音源はニュージーランドのチャートに登場できなくなる。"
+        },
+        {
+          "t": "p",
+          "x": "ただし、人間による創作の要素を実質的に上回らない限り、アーティストは制作過程に人工知能の要素を取り入れることができる。エントリーする各曲は関連法規を守り、ストリーミングやチャート操作の懸念がないことも求められる。"
+        },
+        {
+          "t": "p",
+          "x": "資格のない音源は将来に向けて、あるいは遡ってチャートから削除される場合があり、その際はチャート順位が修正され、認定が取り消され、Number One Awardも剥奪される。これらの音源はAotearoa Music Awardsの対象にもならない。"
+        },
+        {
+          "t": "p",
+          "x": "今年8月、ARIAは世界の音楽業界が示した原則に沿ってCode of Practiceを改定した。この決定には、Josh FawazによるAI支援（AI-assisted）のMadonna『Like a Prayer』カバーがオーストラリアのラジオで最も多く流れた曲になったことが、ある程度影響している。"
+        },
+        {
+          "t": "p",
+          "x": "一方、Tidalは最近、AI生成（AI-generated）楽曲を禁止し、現在システム内にある29 million 曲をすべて削除する計画を発表した。"
+        }
+      ]
+    },
+    "music/dalessio-voice-clone": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ナポリ出身のシンガーソングライター、Gigi D'Alessioは水曜日、人工知能が自身の作っていない曲で声を複製したと明かし、こうした動きによってエンタメ界は「まずい状況」にあると強調した。"
+        },
+        {
+          "t": "p",
+          "x": "「数日前、私の声が入った曲がリリースされているのに気づいた。だが私はそれを録音していない。まずい状況だ」。D'Alessioは、University of Salerno（サレルノ大学）が主催した人工知能と人間の創造性に関する会議の合間にこう語った。"
+        },
+        {
+          "t": "p",
+          "x": "「レコード会社のSonyに何ができるかと尋ねたら、『何もない』と言われた」と彼は説明した。「それが最悪だ。でも自分のことは心配していない。音楽を信じてこの道に進みたいと願う、これからの多くの若者が心配だ」"
+        },
+        {
+          "t": "p",
+          "x": "「人工知能に反対しているわけではない」とD'Alessioは付け加えた。「むしろ賛成だ。ただ、この分野を理解しなければならない。人工知能を自分の奴隷にさせてはいけない」"
+        },
+        {
+          "t": "p",
+          "x": "歌手の声の著作権について、彼はこう述べた。「私の声は事実上、著作権で守られている。録音された声だからだ。理論上、人工知能はそれを再現できないはずだ。それでも彼らは私の声で曲を作る方法を見つけたし、ほかの人たちにも同じことをするだろう」"
+        }
+      ]
+    },
+    "music/music-distributors-ai-gating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AIで生成された（AI-generated）音楽が山のようにストリーミングサービスに押し寄せている。Deezerによれば、一日あたり約90,000曲にのぼる。"
+        },
+        {
+          "t": "p",
+          "x": "これを受けて音楽業界では「どうすべきか（What Should Be Done About This）」をめぐる議論が盛んで、とりわけ「配信業者が何か手を打つべきだ（Distributors Should Be Doing Something About This）」という声が強い。こうしたAIトラックがサービスに載る経路こそ配信業者だからだ。"
+        },
+        {
+          "t": "p",
+          "x": "Music Allyは配信業者三社に、AI音楽にどう取り組んでいるかを尋ねた。"
+        }
+      ]
+    },
+    "music/vespa-ensemble-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ボーカルアンサンブルから個々の歌い手を分離するのは難しい。音色が似ているうえ、ピッチと倍音が大きく重なるためだ。多くの分離手法は各声部のピッチや識別を考慮せず、ピッチ条件付き（pitch-conditioned）のシステムは通常、外部から与えられるピッチ輪郭や固定された声部割り当てを必要とする。本研究では、採譜してから分離する（transcribe-then-separate）フレームワークVESPAを提案する。VESPAは、凍結したvoice-flexibleなmulti-pitch推定器が持つidentity-consistentなピッチスロットを転用し、波形再構成を導く。VESPAは予測した各F0軌跡を倍音事前分布に変換し、混合音のSTFT上で動作する軽量な時間マスクヘッドで精緻化する。システムは3.6 million パラメータの分離ヘッドだけを学習し、声部ごと（per-voice）のピッチ、活動、音色埋め込み、波形を出力する。"
+        },
+        {
+          "t": "p",
+          "x": "jaCappellaのテスト曲で、VESPAは声部ごと（per-voice）の平均SI-SDR 8.6 dBを達成した。全体ではin-domainのTF-GridNetベースラインと同等で、声部数が増えるほど差を広げて上回る。VESPAはオラクル知識なしでアクティブな音源数も推定し、MUSHRA聴取テストでは平均8.5ポイント差でTF-GridNetより好まれた。"
+        }
+      ]
+    },
+    "music/music-anthropic-amended-complaint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
+        },
+        {
+          "t": "p",
+          "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
+        },
+        {
+          "t": "p",
+          "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
+        },
+        {
+          "t": "p",
+          "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
+        }
+      ]
     }
   }
 }

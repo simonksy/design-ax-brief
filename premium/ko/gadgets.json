@@ -21072,6 +21072,173 @@
           "x": "케이스는 512 MB에 녹음 53시간 분량을 담고 한 번 충전으로 28시간 녹음한다. Nothing은 Essential용 MCP 연동을 내놓고 Granola와 제휴도 발표했다. 가격은 $199(£179)이고 매달 300분까지 무료로 전사한다. 요금제는 연 $69.99(1,200분) 또는 연 $149.99(무제한)이고, 출시 구매자는 12개월 무제한을 무료로 쓴다."
         }
       ]
+    },
+    "gadgets/google-eyewear-us-onsale": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Samsung과 함께 만든 Google의 지능형 아이웨어를 오늘부터 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini가 들어간 이 안경으로 70개 이상 언어 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 이용한다."
+        },
+        {
+          "t": "p",
+          "x": "써 볼 만한 기능은 10가지다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 튼다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내도 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정하고 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
+        },
+        {
+          "t": "p",
+          "x": "내년에는 쓸모 있는 기능이 더 붙는다. U.S.와 한국에서 쓸 수 있다."
+        }
+      ]
+    },
+    "gadgets/xiaomi-glasses-pro-launch": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서 덕분에 빛을 69% 더 받아들인다. 4K 영상 외에 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정도 지원한다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+          "cap": "Xiaomi AI Glasses Pro 디자인"
+        },
+        {
+          "t": "p",
+          "x": "디자인은 D자형(D-shaped) 사각형과 더 작은 반원형 두 가지다. 둘 다 프레임이 곡면이라 얼굴에 밀착된다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+        },
+        {
+          "t": "p",
+          "x": "시선 추적 장치는 작은 코받침 안에 있다. 적외선 조명과 초소형 고속 카메라로 착용자의 시선을 따라간다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+          "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
+        },
+        {
+          "t": "p",
+          "x": "덕분에 메뉴 번역 같은 기능도 쓸 수 있다. 홍채 결제도 더했는데, Xiaomi는 금융급 보안을 갖췄다고 설명한다. 음성 명령으로 다른 Xiaomi 기기도 제어한다. Dolby 사운드를 지원하고 한 번 충전하면 최대 16시간 간다."
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
+        }
+      ]
+    },
+    "gadgets/nintendo-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+        },
+        {
+          "t": "p",
+          "x": "2024년 말 이미 AI-powered 이미지 업스케일링을 다룬 Nintendo 특허가 보도됐고, 당시에는 Switch 2가 DLSS를 지원한다는 신호로 읽혔다. 그런데 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰인 것으로 보이지만 공식 발표는 아직 없다."
+        },
+        {
+          "t": "p",
+          "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했다."
+        },
+        {
+          "t": "p",
+          "x": "DLSS는 시간적 방식을 쓰지만 NDSR은 현재 프레임만 보는 공간적 업스케일링에 기댄다. 다만 DLSS처럼 Nvidia GPU의 Tensor 코어를 쓴다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+          "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+          "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+        },
+        {
+          "t": "p",
+          "x": "칩 제조사를 바꿀 때를 대비해 Nintendo가 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있다. 업스케일링에 들이는 연산 능력을 직접 조절하려 한다는 해석도 나온다. Nintendo는 아직 입장을 밝히지 않았다."
+        }
+      ]
+    },
+    "gadgets/qualcomm-physical-ai-robotics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+          "cap": "지난 8월 열린 퀄컴 드래곤윙 IoT데이에서 관람객들이 이족보행 로봇을 보고 있다.(사진=퀄컴)"
+        },
+        {
+          "t": "p",
+          "x": "퀄컴이 로보틱스 생태계 확장에 나섰다. 산업·임베디드 사물인터넷(IoT) 플랫폼 경쟁력을 앞세워 기기에서 바로 인공지능(AI) 연산을 수행하는 '피지컬 AI' 시장을 키운다는 전략이다. 로봇 활용도가 높은 국내에도 파트너와의 협업을 강화하며 시장 저변을 넓힌다."
+        },
+        {
+          "t": "p",
+          "x": "현대자동차그룹 로보틱스랩은 퀄컴 드래곤 윙 IQ9 시리즈로 표준 로보틱스 플랫폼을 개발, 다양한 로봇에 확대 적용하는 방안을 추진한다. TYM(옛 동양물산기업)은 드래곤윙 IQ 10으로 자율주행 트랙터와 잔디깎이 카트를, 인티그리트는 드래곤윙 QCS8550 기반 AI 홈 에이전트 로봇 스노캣을 개발한다. 사파이어스트림테크놀로지(SST)도 같은 플랫폼으로 휴머노이드 로봇 플랫폼을 구축했고, 휴리엇 로보틱스는 아두이노의 벤투노 Q로 온디바이스 AI 기반 결함 탐지·품질 검사 솔루션을 개발한다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+          "cap": "퀄컴 드래곤윙 IQ9 시리즈 기반 사족로봇(사진=퀄컴)"
+        },
+        {
+          "t": "p",
+          "x": "퀄컴은 칩 공급에 그치지 않고 '실리콘에서 스킬까지(Silicon-to-Skills)' 전략으로 로봇이 현장에서 작업을 수행하도록 전주기를 지원한다. 국제로봇연맹(IFR)에 따르면 한국은 제조업 근로자 1만명 당 로봇 1000대를 웃도는 세계 1위 로봇 밀도 국가다. 퀄컴 측은 “피지컬 AI 경쟁의 무게중심은 개별 칩의 성능에서 현장 적용과 생태계 협력으로 옮겨가고 있다”고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+          "cap": "퀄컴 드래곤윙 IQ 시리즈 주요 특징"
+        }
+      ]
+    },
+    "gadgets/samsung-gentlemonster-glasses-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
+          "cap": "8일 서울에서 열린 젠틀몬스터 인텔리전트 아이웨어 언론 대상 프리뷰 행사에 전시된 AI 안경과 충전 케이스."
+        },
+        {
+          "t": "p",
+          "x": "삼성전자와 구글이 공동 개발하고 젠틀몬스터가 디자인에 참여한 인공지능(AI) 안경 '인텔리전트 아이웨어'가 10일 국내 공식 출시된다. 삼성전자의 하드웨어 기술과 구글의 생성형 AI '제미나이', 젠틀몬스터의 디자인 역량을 결합한 스마트 글래스로, 메타가 선점한 AI 글래스 시장의 경쟁도 본격화할 전망이다."
+        },
+        {
+          "t": "p",
+          "x": "외형은 일반 패션 안경과 크게 다르지 않다. 주요 전자부품을 안경테와 다리 부분에 배치했으며, 무게는 모델에 따라 39.6~43.9g 수준이다. 총 16종의 제품을 마련했다. AI를 이용할 때는 안경다리의 터치 패드를 길게 누르거나 '헤이 제미나이'라고 말하면 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
+          "cap": "8일 서울 성동구 성수동에서 열린 젠틀몬스터 인텔리전트 아이웨어 프리뷰 행사에서 기자가 아르헨티나 출신 직원과 실시간 통역 기능을 체험하고 있다."
+        },
+        {
+          "t": "p",
+          "x": "스마트안경을 낀 아르헨티나 출신 직원이 스페인어로 말하자 한국어 번역이 안경 스피커를 통해 흘러나왔다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
+          "cap": "AI 안경을 착용한 기자가 전시된 식료품에 대한 정보를 확인하고 있다."
+        },
+        {
+          "t": "p",
+          "x": "구글 제미나이는 안경에 탑재된 카메라를 통해 이용자가 바라보는 사물을 인식하고 관련 정보를 제공한다. 아트북에 실린 그림을 설명하고, 책에 적힌 외국어 문구도 한국어로 번역했다. '로도스의 거상'에 관한 설명은 음성 명령으로 스마트폰 메모에 저장했다."
+        },
+        {
+          "t": "p",
+          "x": "1200만 화소 카메라로 촬영을 시작하면 전면 표시등에 불이 들어오고, 제미나이가 주변 장면을 인식할 때 타인의 얼굴을 자동으로 가리는 기능도 지원한다. 젠틀몬스터는 10일부터 성수 등 국내 5개 매장에서 체험 프로그램을 운영하고 정식 판매에 나선다. 국내 판매 가격은 모델에 따라 65만~70만원이다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
+          "cap": "젠틀몬스터 인텔리전트 아이웨어."
+        }
+      ]
     }
   }
 }

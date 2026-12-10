@@ -14877,6 +14877,153 @@
           "x": "Buildは、市場に登場した比較的新しいAI-poweredゲーム制作ツールの一つだ。Googleは現在、十月に公開したGoogle Playgroundと先週発表したPillowfortの二つを提供しており、Unityとは共同でUnity Sparkツールを手がけた。Metaも、9月にアーリーアクセスを開始したゲーム制作用モバイルアプリHorizon Createを開発している。"
         }
       ]
+    },
+    "games/unity-6-7-lts-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+          "cap": "Unity 6.7 LTSが提供開始"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTSが、Project Auditor、Surface Cache GI、Neural Texture Compression、Unity CLIを携えて登場した。Long-Term Supportリリースとして、6.7には二年間の定期的なバグ修正パッチと重要なプラットフォーム更新が提供される。"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7の新機能であるProject Auditorビューは、プロジェクト内でMono-specificな挙動に依存する箇所を特定し、2027年初頭に登場するUnity 7のCoreCLR基盤へ移行する前に解決すべき点を示す。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
+          "cap": "新しいAtrioサンプルシーンでのSurface Cache GIによるライティング効果"
+        },
+        {
+          "t": "p",
+          "x": "Surface Cache GIは、ベイクもライトマップUVの作成も不要で、幅広いハードウェアに動的なリアルタイム間接光をもたらす。ネイティブのNTCは学習済みモデルを使い、従来フォーマットをはるかに超える圧縮率でテクスチャをほぼロスレスの品質のまま圧縮し、ランタイムメモリとダウンロードサイズを削減する。"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTSはUnity CLIを活用してワークフローを自動化し、普段使っているツールにプロジェクトを開く。ビルドの自動化や反復作業のスクリプト化に加え、コーディングエージェントをUnityプロジェクト内で直接動かせる。"
+        }
+      ]
+    },
+    "games/directx-compute-graph-compiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoftのエンジニアによれば、最新のプロセッサーがますます強力なAI専用アクセラレーションハードウェアを搭載しているにもかかわらず、AIワークロードは想定される理論スループットの5–10%しか出せないことが多い。最大の原因の一つはメモリだという。"
+        },
+        {
+          "t": "p",
+          "x": "これに対処するため、MicrosoftはAIワークロードを基盤となるハードウェア向けに自動で最適化する技術、DirectX Compute Graph Compiler (DXCGC)を開発している。複数の計算をまとめ、不要なメモリ転送を減らせる。MicrosoftはAMD、NVIDIA、Intel、Qualcommと協力し、Windows上のAIアクセラレーションの共通基盤づくりを進めている。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
+          "cap": "DirectX Compute Graph Compilerのフロー。Image credit: AMD GPUOpen."
+        },
+        {
+          "t": "p",
+          "x": "DXCGCは2026年9月から一部のゲームパートナー向けにプライベートプレビューとして提供されてきた。同社は現在、パブリックプレビューとオープンソース公開をいずれも2027年初頭に予定している。PCゲーマーにとっては、高度なライティングや画像再構成などのニューラルレンダリング技術を含む、より効率的なAI-poweredグラフィックスにつながる可能性がある。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
+          "cap": "ニューラルデノイズ、AI-poweredアップスケーリング、さらには水のシミュレーションも恩恵を受けうる。Image credit: Microsoft."
+        }
+      ]
+    },
+    "games/playstation-cto-ai-pipelines": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "PlayStationのCTO、Luis Villegas氏は、効率向上のために開発でAIツールを活用しているが、「人を置き換えるツールとしてではない」と述べた。Globantの取材に対し、Villegas氏はPlayStationが数十年来のワークフローを改善し、AIで「クリエイティブのスループットを増幅」していると語った。"
+        },
+        {
+          "t": "p",
+          "x": "「数十年前に組まれたワークフローがあり、多くのタイトルで安定して機能してきたため、誰も見直してこなかった[...]イテレーション時間の面でもっと効率化できるはずで、AIはその多くを見直す絶好の口実になった」"
+        },
+        {
+          "t": "p",
+          "x": "PlayStationは今年初め、ファーストパーティのチームがパフォーマンスキャプチャから顔のモデルを生成するMockingbirdなどのAIツールを導入した経緯を説明していた。Villegas氏は、機械学習がDestinyでの手作業によるチート対策を数百時間分削減したことにも触れた。"
+        },
+        {
+          "t": "p",
+          "x": "同氏は「$200 millionを超える」予算にも警鐘を鳴らした。「本当に200〜300時間のゲームを作る必要があるのか？それが本当にプレイヤーの望むものなのか？」"
+        }
+      ]
+    },
+    "games/kaizen-fortnite-ai-refusal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
+          "cap": "Promise Mascot Agencyのキーアート (Image credit: Kaizen Game Works)"
+        },
+        {
+          "t": "p",
+          "x": "インディーRPG「Promise Mascot Agency」がFortniteとコラボする。このバトルロイヤルに最近向けられたAIへの反発を受け、開発元のKaizen Game Worksは、Epicがクロスオーバーでの AI使用の許可を求め、それを断ったと明かした。"
+        },
+        {
+          "t": "p",
+          "x": "スタジオはBlueskyでEpicについてこう述べた。「AIを使ってもいいかと聞かれたので、ノーと答えた。だから私たちのアセット開発にAIは使われていない。それは私たちにとってとても大事なことだった」"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
+          "cap": "Fortnite Infinite (Image credit: Epic Games)"
+        },
+        {
+          "t": "p",
+          "x": "続く投稿でスタジオはこう述べた。「正直に言うと、Promise Mascot Agencyの次の作品の契約は取れなかった。この契約がスタジオを存続させている」。さらに「最後の望みをかけて魂を売るのは、私たちのパンク精神のビジョンボードにはなかったが、今は生き残りの問題だ」と付け加えた。"
+        }
+      ]
+    },
+    "games/games-switch2-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "Nintendo Switch 2は、遊ぶゲームの見た目と手触りを良くするため、専用のアップスケーリング技術を使ってきたようだ。ソフトウェア開発者でNintendoのデータマイナーでもある「OatmealDome」氏の新たなレポートによると、この未発表の技術はSwitch 2のために作られた「ニューラルネットワークベースの空間アップスケーラー」であり、The Legend of Zelda: Ocarina of TimeのリメイクやDonkey Kong Bananzaが美しく快適に動く理由の一つだという。"
+        },
+        {
+          "t": "p",
+          "x": "データマイナーによれば、このツールの名称は「NDSR」。一種のAIを使ってゲームの映像をアップスケールし、画面上でより高い解像度にするツールだ。"
+        },
+        {
+          "t": "video",
+          "yt": "T4Eh0M-Sh_g"
+        },
+        {
+          "t": "p",
+          "x": "「NDSR」は空間アップスケーラーであり、単一フレームの画像データのみを処理する。NvidiaのDLSS 5のようなAIツールではない。Nintendoのアップスケーリング技術はAMDのFSR1に近い。Ocarina of Timeのリメイクは「NDSRの三つのバリエーション」である「Normal」「VR」「VR Light」を使い、最も多いのは「VR Light」だという。一方、ほかの多くのSwitch 2タイトルは「Normal」を使う傾向にある。"
+        },
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Screenshot-2026-12-09-100302.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+          "cap": "優れたスライダーツール。 | Image credit: OatmealDome.me"
+        },
+        {
+          "t": "p",
+          "x": "「NDSR」を使うゲームには、Mario Kart World、The Legend of Zelda: Ocarina of Time、Donkey Kong Bananza、Splatoon Raiders、Nintendo Switch Sports Resort、Xenoblade Chronicles X (Switch 2)、Kirby Air Riders、そしてThe Legend of Zelda: Tears of the KingdomとBreath of the Wildがある。"
+        },
+        {
+          "t": "p",
+          "x": "Nintendo自身は、この「NDSR」技術を正式に公表したことも、言及したこともない。"
+        }
+      ]
     }
   }
 }

@@ -1,187 +1,197 @@
 {
  "section": "science",
- "now_iso": "2026-12-09T22:01:08Z",
+ "now_iso": "2026-12-10T22:01:18Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-   "source": "Quanta Magazine",
-   "published_iso": "2026-12-09T17:05:25+00:00",
-   "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
-   "excerpt": "Quanta reconstructs the two November AI-built Yang-Mills constructions (an internal OpenAI model; Sussman + Alpoge with Claude, both Lean-certified). Neither proves the mass gap; new since mid-Nov: Scott Armstrong's 287-page English version, and Hairer/Dybalski groups launching readability and independent-proof projects with public AI models. Follow-up to 11-12 Yang-Mills card.",
-   "category": "science"
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "category": "science",
+   "subcategory": "life_science",
+   "published_iso": "2026-12-10T14:00:00Z",
+   "excerpt": "AlphaFold 3-based AlphaFold Kinome releases 150M+ kinase-substrate signalling predictions across six species via EMBL-EBI's AlphaFold Database; Francis Crick Institute (Paul Nurse lab) confirmed predicted Ark1 targets in live fission yeast lose phosphate tags within minutes of switching the kinase off.",
+   "og_image": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
   },
   {
-   "title": "Generative AI decodes structural fingerprints in quantum materials",
-   "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
-   "source": "Phys.org",
-   "published_iso": "2026-12-09T10:40:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-   "excerpt": "Tohoku University (Yaping Qi, Yong P. Chen): a CNN trained on 209 measured plus 4,000 GAN-synthesized Raman spectra classifies monolayer vs twisted bilayer graphene across three twist-angle ranges at 99.8% accuracy, 99.6% under signal-level noise (Applied Materials Today).",
-   "category": "science"
-  },
-  {
-   "title": "AI method helps recover hidden information from quantum computations",
-   "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
-   "source": "Tech Xplore",
-   "published_iso": "2026-12-09T10:13:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-   "excerpt": "KTH Royal Institute of Technology: theory-informed Fourier neural operator error mitigation for Shor order finding lifts correct-answer recovery from 19% to 34% in 1,351 simulated cases and successful configurations from 35 to 53 of 101 on five IBM quantum processors (Algorithms/MDPI). Note: error-mitigation, borderline vs today's quantum exclusions.",
-   "category": "science"
-  },
-  {
-   "title": "Astronomer discovers new dwarf planet with Anthropic's Claude",
-   "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
-   "source": "Scientific American",
-   "published_iso": "2026-12-08T14:00:00-05:00",
-   "og_image": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-   "excerpt": "University of Toronto PhD student Nolan Koblischke prompted Claude to search public TESS images (2019, 2022, 2023); in ~5 hours it flagged a moving object and wrote its own shift-and-stack code. TESS TNO-2 also appears in Subaru and Pan-STARRS archives and in an independent MIT preprint; not formally confirmed. Distinct from the 12-06 amateur/Rubin candidate card.",
-   "category": "science"
-  },
-  {
-   "title": "Anthropic employee claims to have toppled several of math's most famous problems",
-   "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/",
-   "source": "Scientific American",
-   "published_iso": "2026-12-08T12:00:00-05:00",
-   "og_image": null,
-   "excerpt": "Levent Alpoge (Anthropic), after his 11-20 Riemann claim, posted dozens of further results including the abc conjecture, obtained with heavy use of Claude, with Lean files stating each claim but no proofs released. MIT's Andrew Sutherland calls them unverified until proofs appear. Follow-up to 11-21 card (new action: Lean statement posting); math is deprioritized.",
-   "category": "science"
-  },
-  {
-   "title": "Google and Molecule One use AI to simplify carbon-carbon coupling",
-   "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
-   "source": "C&EN",
-   "published_iso": "2026-12-08T00:00:00+00:00",
-   "og_image": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-   "excerpt": "Google DeepMind's Gemini proposed 10 purification-free routes; Molecule One's robotic lab and Maria platform ran 384- and 1,728-well screens (37 of 96 amine-aldehyde pairs above 10% yield), leading to a one-pot reductive-amination/nitrogen-deletion C-C coupling with 3.9-20.5% isolated yields (ChemRxiv preprint, not peer reviewed).",
-   "category": "science"
+   "title": "ChatGPT and Claude Show Startling Signs They've Picked Up the Language of Biology",
+   "url": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+   "source": "SingularityHub",
+   "category": "science",
+   "subcategory": "life_science",
+   "published_iso": "2026-12-10T07:00:00-08:00",
+   "excerpt": "General-purpose Claude models predicted next amino acids in ~670 obscure bacterial/archaeal proteins (54% vs 9% on shuffled), beating several protein language models (Tu & Chen); OpenAI's GPT-6 protein paper reports ~11% of 322 synthesized binder designs bound targets in the lab.",
+   "og_image": "https://singularityhub.com/uploads/2026/12/antibody-structure-1.jpeg?auto=webp"
   },
   {
    "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
    "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
    "source": "Institute for Protein Design (UW)",
-   "published_iso": "2026-12-07T17:07:44+00:00",
-   "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg",
-   "excerpt": "Baker lab IPD extends de novo design from proteins to RNA with two new computational frameworks for designing novel RNA structures, aimed at therapeutics, diagnostics and synthetic biological systems (check wet-lab validation in body).",
-   "category": "science"
+   "category": "science",
+   "subcategory": "life_science",
+   "published_iso": "2026-12-07T17:07:44Z",
+   "excerpt": "Baker lab's RFDpoly diffusion framework and NA-MPNN design de novo RNA, DNA and protein-nucleic-acid structures (two Nature Methods papers); Rhiju Das's Stanford group experimentally confirmed designed RNA folds and EM showed complexes matching models.",
+   "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg"
   },
   {
-   "title": "Using AI to shrink the molecules behind modern medicine",
-   "url": "https://phys.org/news/2026-12-ai-molecules-modern-medicine.html",
+   "title": "Grammar of life: How AI creates new genetic switches",
+   "url": "https://phys.org/news/2026-12-grammar-life-ai-genetic.html",
    "source": "Phys.org",
-   "published_iso": "2026-12-08T17:00:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-ai-to-shrink-the.jpg",
-   "excerpt": "University of Pennsylvania pCoMole (NeurIPS 2026) uses predicted properties of finished molecules to guide shortening; two ~4%-smaller GFP designs were validated and still glowed in living cells, while Cas9 and semaglutide analogs remain computational only.",
-   "category": "science"
+   "category": "science",
+   "subcategory": "life_science",
+   "published_iso": "2026-12-07T13:10:04Z",
+   "excerpt": "CeMM (Vienna) DNA-CRAFT guided discrete diffusion model, trained on 3.2M regulatory sequences, designs cell-type-specific regulatory DNA switches and beats other methods across 3 human cell lines and 8 immune cell types (NeurIPS 2026); not yet validated in living cells.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2024/neuron.jpg"
   },
   {
-   "title": "Tiny Detector Has Triple Vision",
-   "url": "https://physics.aps.org/articles/v19/s148",
-   "source": "Physics (APS)",
-   "published_iso": "2026-12-08T10:00:00+00:00",
-   "og_image": "https://physics.aps.org/assets/ba122d93-21d9-4a34-be0b-5996bc001a4b/e148_1_thumb.png",
-   "excerpt": "SUSTech (Xiaolong Chen): a single micrometer-sized self-powered NbOI2 photodetector plus a neural network trained on its responses infers light intensity, polarization and wavelength from one signal (Physical Review Letters 137, 246901).",
-   "category": "science"
-  },
-  {
-   "title": "Human-AI teams strike the best balance of creativity and variety in story experiment",
-   "url": "https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html",
+   "title": "New AI tool can reveal the functions of unknown bacterial proteins",
+   "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
    "source": "Phys.org",
-   "published_iso": "2026-12-09T16:40:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/better-together-human.jpg",
-   "excerpt": "Cornell-led transmission-chain experiment with 879 participants and ~600 raters over 25 revision rounds: AI-only chains wrote more creative but less varied stories than human-only ones; mixed human-AI chains balanced both (PNAS, Dec 8). Note: creativity is deprioritized for psychology.",
-   "category": "science"
+   "category": "science",
+   "subcategory": "life_science",
+   "published_iso": "2026-12-04T12:00:00Z",
+   "excerpt": "Umea University, MPI Biochemistry and ETH Zurich's DeepEST combines predicted structures, gene neighbourhood and stress expression to assign functions to hundreds of ~7,000 uncharacterized proteins across 25 bacterial species (Genome Research).",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-tool-can-reveal.jpg"
   },
   {
-   "title": "Building mechanical intelligence through phononic wave dynamics",
-   "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
+   "title": "AI method helps recover hidden information from quantum computations",
+   "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
    "source": "Tech Xplore",
-   "published_iso": "2026-12-09T15:20:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-   "excerpt": "University of Michigan: a 33 x 33 cm bistable mechanical metastructure stores nonvolatile bits that reshape stiffness and trap elastic waves, acting as an analog neural network with 100% accuracy on geometric shapes and 93.3% on simulated handwritten digits (Science Advances).",
-   "category": "science"
+   "category": "science",
+   "subcategory": "quantum",
+   "published_iso": "2026-12-09T15:13:15Z",
+   "excerpt": "KTH Fourier neural operator, informed by Shor order-finding structure, reconstructs error-free outputs: 19%->34% recovery in simulation and, zero-shot on five IBM quantum processors, successful configurations rose from 35 to 53 of 101 (Algorithms).",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg"
   },
   {
-   "title": "A better way to identify unknown molecules",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-   "source": "MIT News",
-   "published_iso": "2026-12-09T10:00:00Z",
-   "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-SpectralPrediction-01-press.jpg",
-   "excerpt": "MIT's ICEBERG deep-learning model predicts tandem mass spectra to annotate unknown molecular structures (Nature, 'Neural spectral prediction for structure annotation with tandem mass spectrometry'). Note: mass-spec AI is deprioritized.",
-   "category": "science"
+   "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
+   "url": "https://arxiv.org/abs/2612.08449",
+   "source": "arXiv (Baldelli, Vicentini)",
+   "category": "science",
+   "subcategory": "quantum",
+   "published_iso": "2026-12-05T00:27:11Z",
+   "excerpt": "Quasiparticle ansatz on a Vision-Transformer neural quantum state computes dynamical structure factors of the square-lattice Heisenberg model up to 48x48 and the triangular lattice up to 1,728 spins.",
+   "og_image": null
   },
   {
-   "title": "Man starts seeing his cat's eyes on human faces after brain surgery",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-   "source": "ScienceDaily",
-   "published_iso": "2026-12-08T23:22:00+00:00",
-   "og_image": "https://www.sciencedaily.com/images/1920/cats-eyes-in-human-faces.webp",
-   "excerpt": "A rare post-surgery prosopometamorphopsia case: the patient sees his cat's features on human faces, and researchers use AI image generation to recreate his visual experiences and probe how the brain blends memory with perception.",
-   "category": "science"
+   "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+   "url": "https://arxiv.org/abs/2612.07965",
+   "source": "arXiv (Bohrdt group)",
+   "category": "science",
+   "subcategory": "quantum",
+   "published_iso": "2026-12-04T18:55:48Z",
+   "excerpt": "CNN + Gaussian process + neural surrogate pipeline infers Fermi-Hubbard/t-J couplings from a single spectrum; applied to RIXS data on cuprate ladder Sr14Cu24O41 it recovers an attractive hole-hole interaction consistent with prior studies.",
+   "og_image": null
+  },
+  {
+   "title": "Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States",
+   "url": "https://arxiv.org/abs/2612.15105",
+   "source": "arXiv (Vicentini group)",
+   "category": "science",
+   "subcategory": "quantum",
+   "published_iso": "2026-12-09T15:02:09Z",
+   "excerpt": "Foundation Neural Quantum States, differentiable in Hamiltonian parameters, map fidelity susceptibility of the long-range transverse-field Ising chain and show the alpha-response is inherited from the field response via the critical line slope.",
+   "og_image": null
   },
   {
    "title": "Unlocking a decade of data from fusion energy experiments with machine learning",
-   "url": "https://www.eurekalert.org/news-releases/1154646",
-   "source": "EurekAlert! (PPPL)",
-   "published_iso": "2026-12-09T00:00:00Z",
-   "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/dfcc68a5-94a4-4ef3-bb7f-99fa42cc5860/Rendition/low-res/Content/Public",
-   "excerpt": "PPPL, General Atomics and Princeton: ML spectral fitting for DIII-D's main-ion charge-exchange (MICER) diagnostic cuts deuterium-light analysis from hours to seconds, enabling reanalysis of 12+ years of experiments for direct edge-deuterium temperature/rotation (Review of Scientific Instruments). Note: tokamak ML deprioritized; this is diagnostics, not control. Release date 9-Dec-2026, no time given.",
-   "category": "science"
+   "url": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
+   "source": "Phys.org",
+   "category": "science",
+   "subcategory": "physics",
+   "published_iso": "2026-12-09T22:40:06Z",
+   "excerpt": "PPPL/General Atomics ML spectral fitting of main-ion charge-exchange spectroscopy on DIII-D cuts analysis from hours to seconds, giving direct deuterium ion temperature, rotation and density and opening 12+ years of archive data (Review of Scientific Instruments).",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg"
   },
   {
-   "title": "Marrying quantum chemistry with machine learning reveals how ions interact in water",
-   "url": "https://www.chemistryworld.com/news/marrying-quantum-chemistry-with-machine-learning-reveals-how-ions-interact-in-water/4024623.article",
-   "source": "Chemistry World",
-   "published_iso": "2026-12-07T00:00:00+00:00",
-   "og_image": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_96865.jpg",
-   "excerpt": "Max Planck Institute for Polymer Research (Niamh O'Neill): an ML potential trained on CCSD(T) data simulates calcium carbonate in water at near-gold-standard accuracy, matches experimental ion pairing and finds Ca2+ holds 5-9 waters (7-8 most stable) (JACS 148, 49885). Note: MLIP-adjacent; quantum-chemistry emphasis.",
-   "category": "science"
-  },
-  {
-   "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
-   "url": "https://www.science.org/doi/10.1126/sciadv.aej4669",
-   "source": "Science Advances",
-   "published_iso": "2026-12-09T18:58:42Z",
-   "og_image": null,
-   "excerpt": "Yale-affiliated team's DeepENSO, a physically constrained deep-learning model predicting 3D ocean temperature fields, aims for robust multiyear El Nino-Southern Oscillation forecasts across consecutive spring predictability barriers (date from Crossref created; science.org blocked to fetch).",
-   "category": "science"
+   "title": "The listening human brain exhibits AI-like language processing patterns, study finds",
+   "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+   "source": "Medical Xpress",
+   "category": "science",
+   "subcategory": "cognition",
+   "published_iso": "2026-12-02T12:00:00Z",
+   "excerpt": "Baylor/Rice single-neuron hippocampal recordings in 10 people listening to a podcast show context weighting of prior words that correlates with LLM attention weights (Nature Human Behaviour).",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg"
   },
   {
    "title": "Human babies are better than AI at learning language",
    "url": "https://techxplore.com/news/2026-12-human-babies-ai-language.html",
    "source": "Tech Xplore",
-   "published_iso": "2026-12-07T08:54:00+00:00",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/toddler-book.jpg",
-   "excerpt": "University of Sydney's Joshua Hartshorne on the fourth BabyLM Challenge: models trained on ~100M words (a 10-year-old's input) still lag children, with grammar scores at 2023 levels and real-world reasoning near chance; models need ~50,000x more words than a child. Commentary, not a new study.",
-   "category": "science"
+   "category": "science",
+   "subcategory": "cognition",
+   "published_iso": "2026-12-07T13:54:27Z",
+   "excerpt": "Fourth BabyLM Challenge: 44 teams trained models on ~100M words (a 10-year-old's exposure); models still lag humans and grammar/meaning scores have stalled at 2023 levels.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/toddler-book.jpg"
   },
   {
-   "title": "We should plan for the possibility of AI suffering",
-   "url": "https://www.nature.com/articles/d41586-026-04006-x",
-   "source": "Nature",
-   "published_iso": "2026-12-08T00:00:00Z",
-   "og_image": null,
-   "excerpt": "Nature correspondence/comment arguing researchers and labs should plan for the possibility that AI systems could suffer (AI welfare). Opinion, no new empirical data.",
-   "category": "science"
+   "title": "What are people asking ChatGPT? Researchers examine millions of conversations",
+   "url": "https://techxplore.com/news/2026-12-people-chatgpt-millions-conversations.html",
+   "source": "Tech Xplore",
+   "category": "science",
+   "subcategory": "psychology",
+   "published_iso": "2026-12-03T12:00:00Z",
+   "excerpt": "Rutgers analysed 3.9M ChatGPT conversations from 73,852 US panelists: 22% involve health (emotional support largest), politics ~1 in 13, and users dispute answers only 1.6% of the time.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-chatgpt.jpg"
   },
   {
-   "title": "Celebrity couples who look alike aren't more likely to last",
-   "url": "https://www.psypost.org/celebrity-couples-who-look-alike-arent-more-likely-to-last-scientists-found-married-stars-looked-no-more-similar-to-their-partners-than-unmarried-ones/",
-   "source": "PsyPost",
-   "published_iso": "2026-12-08T19:00:37+00:00",
-   "og_image": "https://www.psypost.org/wp-content/uploads/2026/12/img1-1.jpg",
-   "excerpt": "A machine-learning face-similarity study of 1,822 celebrity couples found no link between facial resemblance and relationship length; married partners looked no more alike than unmarried ones.",
-   "category": "science"
-  },
-  {
-   "title": "SNU Teams Win Two Top Prizes at CASP17 Protein Structure Prediction Challenge",
-   "url": "https://www.dongascience.com/en/news/81328",
+   "title": "[Sci-Tech NOW] KAIST study finds 'AI-written' labels fail to stop comment-driven opinion manipulation",
+   "url": "https://www.dongascience.com/en/news/81355",
    "source": "DongA Science",
-   "published_iso": "2026-12-09T13:40:08+09:00",
-   "og_image": "https://image.dongascience.com/Photo/2026/12/17967813468902.jpeg",
-   "excerpt": "Seoul National University labs of Seok Chaok (Galux) and Baek Minkyung won CASP17 first place in small-molecule ligand prediction and hard immune-complex prediction with AI models that avoid training-set binding-mode bias (CASP17, Rome, Dec 1-5). Caution: immune-complex angle may touch antigen prediction; prefer the ligand framing.",
-   "category": "science"
+   "category": "science",
+   "subcategory": "psychology",
+   "published_iso": "2026-12-10T18:34:30+09:00",
+   "excerpt": "KAIST-led EMNLP 2026 experiment with 1,000 US adults: coordinated LLM comment sections shifted ~1/3 of readers and narrowed opinion diversity ~12%; 'Likely AI-generated' badges cut trust but not opinion movement.",
+   "og_image": "https://image.dongascience.com/Photo/2026/12/17968800529979.png"
+  },
+  {
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "source": "Quanta Magazine",
+   "category": "science",
+   "subcategory": "formal_math",
+   "published_iso": "2026-12-09T17:05:25+00:00",
+   "excerpt": "OpenAI and Claude-assisted Sussman-Alpoge constructions build Yang-Mills fields at short distances (no mass gap); both have Lean code, Scott Armstrong wrote a 287-page English version and Martin Hairer launched a humanizing project.",
+   "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg"
+  },
+  {
+   "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+   "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+   "source": "Scientific American",
+   "category": "science",
+   "subcategory": "formal_math",
+   "published_iso": "2026-12-10T06:00:00-05:00",
+   "excerpt": "Follow-up to the 4D smooth Poincare disproof: MIT's Andrew Sutherland independently rebuilt and checked the single exotic 4-spheres from OpenAI and Anthropic (both passed); the infinite family remains unchecked.",
+   "og_image": "https://static.scientificamerican.com/dam/asset/4a67cdab-82d2-4a3c-a06c-befd57467d29/Rainbow-sphere.jpg?m=1796850674.493&w=1200"
+  },
+  {
+   "title": "Mathematicians race to understand earth-shattering proof of Riemann hypothesis",
+   "url": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
+   "source": "Scientific American",
+   "category": "science",
+   "subcategory": "formal_math",
+   "published_iso": "2026-12-08T12:00:00-05:00",
+   "excerpt": "Despite 'alien math' reports, mathematicians are already working through and making sense of the AI-assisted Riemann hypothesis proof.",
+   "og_image": "https://static.scientificamerican.com/dam/asset/10811298-8af3-4e4d-ba49-1e167affe35f/alien-math.jpeg?m=1796748699.615&w=1200"
+  },
+  {
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "source": "Google Research",
+   "category": "science",
+   "subcategory": "earth",
+   "published_iso": "2026-12-08T22:34:04Z",
+   "excerpt": "Google Research + WMO piloted an LSTM flood model (trained on ~15,000 watersheds) with national services in Czechia, Nigeria, Uruguay and Viet Nam; adding national streamflow raised median KGE from 0.57 to 0.73.",
+   "og_image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png"
+  },
+  {
+   "title": "Emergent weight morphologies in deep neural networks",
+   "url": "https://www.nature.com/articles/s41467-026-79714-z",
+   "source": "Nature Communications",
+   "category": "science",
+   "subcategory": "cognition",
+   "published_iso": "2026-12-06T00:00:00Z",
+   "excerpt": "Shows that structured weight patterns emerge in deep networks during training through a data-independent self-organization mechanism, a physics-style account of how networks develop internal structure.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79714-z/MediaObjects/41467_2026_79714_Fig1_HTML.png"
   }
  ]
 }

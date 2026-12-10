@@ -1,483 +1,313 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "marketing",
   "cards": [
     {
-      "id": "cafe24-chatgpt-ads-console",
-      "source_lang": "ko",
+      "id": "openai-chatgpt-ads-credits",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "카페24 쇼핑몰서\n챗GPT 광고 직접 집행",
-      "body": "상품 정보가 자동 연동돼 카페24 관리자에서 챗GPT 광고를 바로 집행한다.",
-      "mini_headline": "카페24 챗GPT 광고",
+      "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
+      "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
+      "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
       "tool": "Marketing",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261209000368",
+      "source": "Digiday",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-            "cap": "〈자료 카페24〉"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
           },
           {
             "t": "p",
-            "x": "카페24를 이용하는 온라인 쇼핑몰 사업자가 별도 광고 관리 페이지에 접속하지 않고도 챗GPT 광고를 직접 집행할 수 있게 됐다. 카페24는 자사 플랫폼 기반 쇼핑몰에서 챗GPT 광고 캠페인을 생성·운영할 수 있는 '챗GPT 광고' 서비스를 선보였다고 9일 밝혔다."
+            "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없다. OpenAI도 이를 알아챈 모양이다. 규모를 가리지 않고 신규·기존 광고주에게 연말 동안 ChatGPT 광고를 사라며 인센티브 여러 개를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
           },
           {
             "t": "p",
-            "x": "이번 서비스는 기존 쇼핑몰 운영 환경에 생성형 인공지능(AI) 광고 기능을 통합한 것이 특징이다. 상품 정보 연동부터 광고 캠페인 생성·집행, 성과 관리까지 카페24 쇼핑몰 관리자 페이지에서 처리할 수 있다."
+            "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지다. 인센티브는 세 가지이고, 모두 적격 지출이 최소 $100,000은 돼야 한다. 기존 광고주는 합의한 기준선을 넘긴 지출의 20%를 크레딧으로 받으며 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받는다. 상한은 $10,000이다. 세 번째는 Conversion Optimization을 시험하는 광고주용으로, 적격 지출 $100,000에 10% 크레딧을 주고 상한은 역시 $10,000이다. 지출이 적은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
           },
           {
             "t": "p",
-            "x": "챗GPT 광고는 이용자가 AI와 대화하며 정보를 탐색하는 과정에서 관련 상품이나 서비스를 노출하는 광고다. 기존 검색어나 피드 노출 중심의 광고와 달리 이용자의 대화 맥락에 맞춰 상품을 제안하는 방식이다."
+            "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin은 리테일러들이 분기 내내 ChatGPT 광고 지출을 늘려 왔다고 전했다. 고객사 대부분은 이 돈을 증분 예산이나 테스트 예산으로 잡는다고 한다."
           },
           {
             "t": "p",
-            "x": "이용 방법도 간소화했다. 카페24 쇼핑몰 관리자에서 챗GPT 광고 계정을 연결하면 상품명·가격·이미지 등 쇼핑몰에 등록된 정보가 자동으로 연동된다. 상품 정보가 변경되면 광고에 활용되는 데이터도 주기적으로 업데이트된다."
-          },
-          {
-            "t": "p",
-            "x": "사업자는 연동된 상품을 바탕으로 광고명과 일일 예산, 종료일, 광고 목표 등을 설정할 수 있다. 광고는 오픈AI의 심사를 거쳐 승인되면 챗GPT에 노출된다. 심사 중·집행 중·일시 중지·종료 등 캠페인 상태도 쇼핑몰 관리자에서 확인할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "광고 성과 분석 기능도 제공한다. 노출·클릭·광고비·구매 건수·매출액·광고비 대비 매출액(ROAS) 등 주요 지표를 확인할 수 있다. 사업자는 이를 활용해 광고 효율을 분석하고 운영 전략을 조정할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "이재석 카페24 대표는 “AI를 통해 상품을 탐색하고 비교하는 소비자가 늘어나는 것은 카페24와 온라인 사업자 모두에게 새로운 성장 기회”라면서 “카페24의 커머스 인프라가 변화하는 시장 환경에서도 고객의 사업 경쟁력으로 이어질 수 있도록 플랫폼 역량을 지속 강화하겠다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "한편 카페24는 이번 서비스를 시작으로 생성형 AI 기반 판매·마케팅 채널과의 연동을 확대한다. 온라인 사업자가 기존 자사몰 운영 환경에서 다양한 AI 마케팅 서비스를 활용할 수 있도록 지원한다는 방침이다."
+            "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 하루치 광고 매출, 곧 Cyber Monday 실적을 1년으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B, 2030년까지 $100B 이상을 목표로 잡았다고 보도했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "카페24 쇼핑몰서\n챗GPT 광고 직접 집행",
-          "body": "상품 정보가 자동 연동돼 카페24 관리자에서 챗GPT 광고를 바로 집행한다.",
-          "mini_headline": "카페24 챗GPT 광고",
+        "en": {
+          "headline": "OpenAI pays advertisers to\nspend on ChatGPT Ads",
+          "body": "OpenAI is offering ad credits, reportedly up to $300K, so advertisers spend year-end budgets on ChatGPT Ads.",
+          "mini_headline": "OpenAI funds ChatGPT ad spend",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈자료 카페24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "카페24를 이용하는 온라인 쇼핑몰 사업자가 별도 광고 관리 페이지에 접속하지 않고도 챗GPT 광고를 직접 집행할 수 있게 됐다. 카페24는 자사 플랫폼 기반 쇼핑몰에서 챗GPT 광고 캠페인을 생성·운영할 수 있는 '챗GPT 광고' 서비스를 선보였다고 9일 밝혔다."
+                "x": "Nothing focuses a marketer’s mind like unspent budget in December, which OpenAI seems to have worked out. It is offering new and current advertisers of all sizes a medley of incentives to buy ChatGPT ads over the festive season. The most generous is worth up to $300,000 a brand."
               },
               {
                 "t": "p",
-                "x": "이번 서비스는 기존 쇼핑몰 운영 환경에 생성형 인공지능(AI) 광고 기능을 통합한 것이 특징이다. 상품 정보 연동부터 광고 캠페인 생성·집행, 성과 관리까지 카페24 쇼핑몰 관리자 페이지에서 처리할 수 있다."
+                "x": "The main holiday program runs from Oct. 15 to Dec 31 and has three incentives, each needing at least $100,000 in qualifying spend. Existing advertisers can receive credits worth 20% of any spend above their agreed baseline, capped at $300,000. New advertisers, and anyone coming back after at least 60 days, can get a 10% credit on their first $100,000 of spend, capped at $10,000. A third offer, for advertisers testing Conversion Optimization, gives a 10% credit on $100,000 of eligible spend, also capped at $10,000. Smaller spenders have been emailed offers of £500 or $500 in ad credits."
               },
               {
                 "t": "p",
-                "x": "챗GPT 광고는 이용자가 AI와 대화하며 정보를 탐색하는 과정에서 관련 상품이나 서비스를 노출하는 광고다. 기존 검색어나 피드 노출 중심의 광고와 달리 이용자의 대화 맥락에 맞춰 상품을 제안하는 방식이다."
+                "x": "“I just think OpenAI wants to hit their number,” said one ad exec. Retailers have been ramping up ChatGPT ad spend all quarter, according to Tinuiti’s Michelle Merklin, with most clients treating it as incremental or testing budget."
               },
               {
                 "t": "p",
-                "x": "이용 방법도 간소화했다. 카페24 쇼핑몰 관리자에서 챗GPT 광고 계정을 연결하면 상품명·가격·이미지 등 쇼핑몰에 등록된 정보가 자동으로 연동된다. 상품 정보가 변경되면 광고에 활용되는 데이터도 주기적으로 업데이트된다."
-              },
-              {
-                "t": "p",
-                "x": "사업자는 연동된 상품을 바탕으로 광고명과 일일 예산, 종료일, 광고 목표 등을 설정할 수 있다. 광고는 오픈AI의 심사를 거쳐 승인되면 챗GPT에 노출된다. 심사 중·집행 중·일시 중지·종료 등 캠페인 상태도 쇼핑몰 관리자에서 확인할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "광고 성과 분석 기능도 제공한다. 노출·클릭·광고비·구매 건수·매출액·광고비 대비 매출액(ROAS) 등 주요 지표를 확인할 수 있다. 사업자는 이를 활용해 광고 효율을 분석하고 운영 전략을 조정할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이재석 카페24 대표는 “AI를 통해 상품을 탐색하고 비교하는 소비자가 늘어나는 것은 카페24와 온라인 사업자 모두에게 새로운 성장 기회”라면서 “카페24의 커머스 인프라가 변화하는 시장 환경에서도 고객의 사업 경쟁력으로 이어질 수 있도록 플랫폼 역량을 지속 강화하겠다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "한편 카페24는 이번 서비스를 시작으로 생성형 AI 기반 판매·마케팅 채널과의 연동을 확대한다. 온라인 사업자가 기존 자사몰 운영 환경에서 다양한 AI 마케팅 서비스를 활용할 수 있도록 지원한다는 방침이다."
+                "x": "CFO Sarah Friar said the ads business reached a $3 billion annualized revenue run rate, a figure annualized from one day of ad sales — Cyber Monday. In April, The Information reported OpenAI was aiming for $2.5 billion in ad revenue this year and more than $100 billion by 2030."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Cafe24 shops can now run\nChatGPT ads directly",
-          "body": "Product data syncs automatically, so ChatGPT ads can be run directly from the Cafe24 admin.",
-          "mini_headline": "Cafe24 ChatGPT ads",
+        "ko": {
+          "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
+          "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
+          "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈Source: Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Online shop operators using Cafe24 can now run ChatGPT ads directly without visiting a separate ad management page. Cafe24 said on the 9th that it has launched a 'ChatGPT Ads' service that lets merchants create and run ChatGPT ad campaigns from shops built on its platform."
+                "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없다. OpenAI도 이를 알아챈 모양이다. 규모를 가리지 않고 신규·기존 광고주에게 연말 동안 ChatGPT 광고를 사라며 인센티브 여러 개를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
               },
               {
                 "t": "p",
-                "x": "The service integrates generative artificial intelligence (AI) advertising features into the existing shop operating environment. Everything from syncing product information to creating and running ad campaigns and managing performance can be handled in the Cafe24 shop admin page."
+                "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지다. 인센티브는 세 가지이고, 모두 적격 지출이 최소 $100,000은 돼야 한다. 기존 광고주는 합의한 기준선을 넘긴 지출의 20%를 크레딧으로 받으며 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받는다. 상한은 $10,000이다. 세 번째는 Conversion Optimization을 시험하는 광고주용으로, 적격 지출 $100,000에 10% 크레딧을 주고 상한은 역시 $10,000이다. 지출이 적은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT ads surface relevant products or services while users explore information in conversation with AI. Unlike conventional ads centered on search keywords or feed placements, they suggest products that fit the context of the user's conversation."
+                "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin은 리테일러들이 분기 내내 ChatGPT 광고 지출을 늘려 왔다고 전했다. 고객사 대부분은 이 돈을 증분 예산이나 테스트 예산으로 잡는다고 한다."
               },
               {
                 "t": "p",
-                "x": "Setup has also been simplified. Once a ChatGPT ad account is connected in the Cafe24 shop admin, information registered to the shop, such as product names, prices and images, is synced automatically. When product information changes, the data used in the ads is also updated periodically."
-              },
-              {
-                "t": "p",
-                "x": "Based on the synced products, merchants can set the ad name, daily budget, end date, ad objective and more. Ads appear in ChatGPT once they pass OpenAI's review and are approved. Campaign status, such as under review, running, paused or ended, can also be checked in the shop admin."
-              },
-              {
-                "t": "p",
-                "x": "Ad performance analytics are also provided. Merchants can check key metrics such as impressions, clicks, ad spend, number of purchases, revenue and return on ad spend (ROAS), and use them to analyze ad efficiency and adjust their operating strategy."
-              },
-              {
-                "t": "p",
-                "x": "Lee Jae-seok, CEO of Cafe24, said, “The growing number of consumers who search for and compare products through AI is a new growth opportunity for both Cafe24 and online businesses,” adding, “We will keep strengthening our platform capabilities so that Cafe24's commerce infrastructure can translate into business competitiveness for our customers even as the market environment changes.”"
-              },
-              {
-                "t": "p",
-                "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
+                "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 하루치 광고 매출, 곧 Cyber Monday 실적을 1년으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B, 2030년까지 $100B 이상을 목표로 잡았다고 보도했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cafe24の店舗で\nChatGPT広告を直接出稿",
-          "body": "商品情報が自動で連携され、Cafe24の管理画面からChatGPT広告をすぐ出稿できる。",
-          "mini_headline": "Cafe24のChatGPT広告",
+          "headline": "OpenAIが費用負担\nChatGPT Adsへ誘導",
+          "body": "OpenAIは最大$300K のクレジットで年末予算をChatGPT Adsに誘うという。",
+          "mini_headline": "OpenAI、ChatGPT広告費を負担",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈資料 Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Cafe24を利用するオンラインショップ事業者が、別の広告管理ページにアクセスせずにChatGPT広告を直接出稿できるようになった。Cafe24は、自社プラットフォーム上のショップでChatGPT広告キャンペーンを作成・運用できる「ChatGPT広告」サービスを開始したと9日に明らかにした。"
+                "x": "12月の未消化予算ほどマーケターの意識を集中させるものはなく、OpenAIはそれを見抜いたようだ。規模を問わず新規・既存の広告主に、年末商戦期にChatGPT広告を購入するよう多様なインセンティブを用意している。最も手厚いものはブランドあたり最大$300,000に上る。"
               },
               {
                 "t": "p",
-                "x": "今回のサービスは、既存のショップ運営環境に生成型人工知能（AI）の広告機能を統合した点が特徴だ。商品情報の連携から広告キャンペーンの作成・出稿、成果管理まで、Cafe24のショップ管理画面で処理できる。"
+                "x": "主要なホリデープログラムは10月15日から12月31日まで実施され、三つのインセンティブはいずれも最低$100,000の対象支出を条件とする。既存広告主は合意済みのベースラインを超える支出の20%をクレジットとして受け取れ、上限は$300,000だ。新規広告主と、60日以上空けて復帰した広告主は、最初の$100,000の支出に対して10%のクレジットを得られ、上限は$10,000だ。三つ目はConversion Optimizationを試す広告主向けで、対象支出$100,000に10%のクレジットを付与し、こちらも上限は$10,000だ。支出の少ない広告主には£500または$500の広告クレジットがメールで提案されている。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT広告は、ユーザーがAIと対話しながら情報を探す過程で、関連する商品やサービスを表示する広告だ。従来の検索語やフィード表示を中心とした広告とは異なり、ユーザーの対話の文脈に合わせて商品を提案する。"
+                "x": "「OpenAIは単に数字を達成したいのだと思う」とある広告幹部は語った。TinuitiのMichelle Merklinによれば、小売企業は四半期を通じてChatGPT広告への支出を増やしており、多くのクライアントはそれを増分予算やテスト予算として扱っている。"
               },
               {
                 "t": "p",
-                "x": "利用方法も簡素化した。Cafe24のショップ管理画面でChatGPT広告アカウントを連携すると、商品名・価格・画像などショップに登録された情報が自動で連携される。商品情報が変わると、広告に使われるデータも定期的に更新される。"
-              },
-              {
-                "t": "p",
-                "x": "事業者は連携した商品をもとに、広告名や日別予算、終了日、広告目標などを設定できる。広告はOpenAIの審査を経て承認されるとChatGPTに表示される。審査中・配信中・一時停止・終了といったキャンペーンの状態もショップ管理画面で確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "広告成果の分析機能も提供する。表示回数・クリック数・広告費・購入件数・売上高・広告費用対効果（ROAS）など主要指標を確認できる。事業者はこれを活用して広告効率を分析し、運営戦略を調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Cafe24のイ・ジェソク代表は「AIを通じて商品を探し比較する消費者が増えていることは、Cafe24とオンライン事業者の双方にとって新たな成長機会だ」と述べ、「変化する市場環境の中でもCafe24のコマースインフラが顧客の事業競争力につながるよう、プラットフォームの力を引き続き強化していく」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
+                "x": "CFOのSarah Friarは、広告事業の年換算売上ランレートが$3B 規模に達したと述べた。これは広告販売の一日分、つまりCyber Mondayの実績を年換算した数字だ。The Informationは4月、OpenAIが今年の広告収入で$2.5B を、2030年までに$100B 超を目指していると報じていた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cafe24商家可直接\n投放ChatGPT广告",
-          "body": "商品信息自动同步，商家可在Cafe24后台直接投放ChatGPT广告。",
-          "mini_headline": "Cafe24 ChatGPT广告",
+          "headline": "OpenAI出钱请广告主\n投放ChatGPT Ads",
+          "body": "OpenAI据报以最高$300K 广告额度，吸引年终预算投向ChatGPT Ads。",
+          "mini_headline": "OpenAI为ChatGPT广告投放买单",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈资料 Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "使用Cafe24的网店经营者无需登录单独的广告管理页面，即可直接投放ChatGPT广告。Cafe24于9日宣布，推出“ChatGPT广告”服务，可在基于其平台的网店中创建和运营ChatGPT广告活动。"
+                "x": "没有什么比12月还没花完的预算更能让营销人员集中注意力，OpenAI似乎深谙此道。它正向各种规模的新老广告主提供一系列激励，鼓励他们在节日季购买ChatGPT广告。其中最优厚的一项，每个品牌最高可达$300,000。"
               },
               {
                 "t": "p",
-                "x": "该服务的特点是将生成式人工智能（AI）广告功能整合进现有的网店运营环境。从商品信息同步到广告活动的创建与投放、效果管理，均可在Cafe24网店后台完成。"
+                "x": "主要的节日计划从10月15日持续到12月31日，包含三项激励，每项都要求至少$100,000的合格支出。现有广告主的支出超过约定基准后，可获得超出部分20%的抵扣金，上限$300,000。新广告主以及停投至少60天后回归的广告主，首笔$100,000支出可获得10%的抵扣金，上限$10,000。第三项面向测试Conversion Optimization的广告主，对$100,000的合格支出给予10%的抵扣金，上限同样为$10,000。支出较小的广告主则通过邮件收到了£500或$500广告抵扣金的优惠。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT广告是在用户与AI对话、探索信息的过程中展示相关商品或服务的广告。与以搜索词或信息流展示为主的传统广告不同，它会根据用户的对话语境推荐商品。"
+                "x": "“我觉得OpenAI就是想完成他们的数字。”一位广告高管说。据Tinuiti的Michelle Merklin介绍，零售商整个季度都在加大ChatGPT广告投入，多数客户把它当作增量预算或测试预算。"
               },
               {
                 "t": "p",
-                "x": "使用方式也有所简化。在Cafe24网店后台连接ChatGPT广告账户后，商品名称、价格、图片等网店已登记的信息会自动同步。商品信息变更时，广告所用数据也会定期更新。"
-              },
-              {
-                "t": "p",
-                "x": "商家可基于已同步的商品设置广告名称、每日预算、结束日期和广告目标等。广告经OpenAI审核通过后会在ChatGPT中展示。审核中、投放中、已暂停、已结束等广告活动状态也可在网店后台查看。"
-              },
-              {
-                "t": "p",
-                "x": "该服务还提供广告效果分析功能，可查看展示、点击、广告费用、购买笔数、销售额及广告支出回报率（ROAS）等主要指标。商家可借此分析广告效率并调整运营策略。"
-              },
-              {
-                "t": "p",
-                "x": "Cafe24代表李在锡表示：“通过AI搜索和比较商品的消费者不断增加，这对Cafe24和网店经营者而言都是新的增长机遇。”他还表示：“我们将持续强化平台能力，让Cafe24的电商基础设施在不断变化的市场环境中也能转化为客户的业务竞争力。”"
-              },
-              {
-                "t": "p",
-                "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
+                "x": "CFO Sarah Friar表示，广告业务的年化收入运行率已达到$3B 规模，这一数字是按一天的广告销售额——Cyber Monday——年化得出的。The Information曾在4月报道，OpenAI的目标是今年实现$2.5B 广告收入，到2030年超过$100B。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las tiendas de Cafe24 ya pueden\nlanzar anuncios en ChatGPT",
-          "body": "Los datos de producto se sincronizan solos y los anuncios de ChatGPT se gestionan desde el panel de Cafe24.",
-          "mini_headline": "Anuncios de ChatGPT en Cafe24",
+          "headline": "OpenAI paga a los anunciantes\npor invertir en ChatGPT Ads",
+          "body": "OpenAI ofrece créditos de hasta $300K, según informes, para atraer presupuestos de fin de año a ChatGPT Ads.",
+          "mini_headline": "OpenAI financia el gasto en ChatGPT",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈Fuente: Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Los comerciantes en línea que usan Cafe24 ya pueden lanzar anuncios de ChatGPT directamente sin entrar en una página aparte de gestión publicitaria. Cafe24 anunció el día 9 que ha lanzado el servicio 'Anuncios de ChatGPT', que permite crear y gestionar campañas publicitarias de ChatGPT desde las tiendas basadas en su plataforma."
+                "x": "Nada concentra tanto la atención de un profesional del marketing como el presupuesto sin gastar en diciembre, y OpenAI parece haberlo entendido. Ofrece a anunciantes nuevos y actuales de todos los tamaños un conjunto de incentivos para comprar anuncios en ChatGPT durante la temporada festiva. El más generoso vale hasta $300,000 por marca."
               },
               {
                 "t": "p",
-                "x": "El servicio se caracteriza por integrar funciones publicitarias de inteligencia artificial (AI) generativa en el entorno de gestión de la tienda. Desde la sincronización de la información de productos hasta la creación y ejecución de campañas y la gestión de resultados, todo puede hacerse en la página de administración de la tienda de Cafe24."
+                "x": "El principal programa navideño va del 15 de octubre al 31 de diciembre e incluye tres incentivos, cada uno con un gasto elegible mínimo de $100,000. Los anunciantes existentes pueden recibir créditos equivalentes al 20% de cualquier gasto que supere su base acordada, con un tope de $300,000. Los nuevos anunciantes, y quienes regresen tras al menos 60 días, pueden obtener un crédito del 10% sobre sus primeros $100,000 de gasto, con un tope de $10,000. Una tercera oferta, para anunciantes que prueban Conversion Optimization, otorga un crédito del 10% sobre $100,000 de gasto elegible, también con un tope de $10,000. A los anunciantes más pequeños se les han enviado por correo electrónico ofertas de £500 o $500 en créditos publicitarios."
               },
               {
                 "t": "p",
-                "x": "Los anuncios de ChatGPT muestran productos o servicios relacionados mientras el usuario busca información conversando con la AI. A diferencia de los anuncios tradicionales centrados en palabras de búsqueda o en el feed, proponen productos acordes al contexto de la conversación del usuario."
+                "x": "“Creo que OpenAI simplemente quiere alcanzar su cifra”, dijo un ejecutivo publicitario. Los minoristas han aumentado su inversión en anuncios de ChatGPT durante todo el trimestre, según Michelle Merklin, de Tinuiti, y la mayoría de los clientes lo tratan como presupuesto incremental o de prueba."
               },
               {
                 "t": "p",
-                "x": "También se simplificó el uso. Al vincular una cuenta de anuncios de ChatGPT en el panel de administración de Cafe24, la información registrada en la tienda, como nombres de productos, precios e imágenes, se sincroniza automáticamente. Cuando cambia la información del producto, los datos usados en los anuncios también se actualizan periódicamente."
-              },
-              {
-                "t": "p",
-                "x": "A partir de los productos sincronizados, el comerciante puede fijar el nombre del anuncio, el presupuesto diario, la fecha de finalización y el objetivo, entre otros. Los anuncios aparecen en ChatGPT una vez que superan la revisión de OpenAI y son aprobados. El estado de la campaña (en revisión, activa, en pausa o finalizada) también puede consultarse en el panel de la tienda."
-              },
-              {
-                "t": "p",
-                "x": "También ofrece análisis del rendimiento publicitario. Se pueden consultar métricas clave como impresiones, clics, gasto publicitario, número de compras, ventas y retorno de la inversión publicitaria (ROAS). Con ellas, los comerciantes pueden analizar la eficiencia de sus anuncios y ajustar su estrategia."
-              },
-              {
-                "t": "p",
-                "x": "Lee Jae-seok, director ejecutivo de Cafe24, afirmó: “Que cada vez más consumidores busquen y comparen productos mediante la AI es una nueva oportunidad de crecimiento tanto para Cafe24 como para los comerciantes en línea”, y añadió: “Seguiremos reforzando las capacidades de la plataforma para que la infraestructura comercial de Cafe24 se traduzca en competitividad para el negocio de nuestros clientes, incluso en un mercado cambiante”."
-              },
-              {
-                "t": "p",
-                "x": "Por otra parte, Cafe24 ampliará, a partir de este servicio, la integración con canales de venta y marketing basados en AI generativa. Su objetivo es que los comerciantes en línea puedan usar diversos servicios de marketing con AI desde el entorno de gestión de su propia tienda."
+                "x": "La CFO Sarah Friar dijo que el negocio publicitario alcanzó una tasa anualizada de ingresos de $3 mil millones, una cifra anualizada a partir de un solo día de ventas publicitarias: el Cyber Monday. En abril, The Information informó que OpenAI aspiraba a $2.5 mil millones en ingresos publicitarios este año y a más de $100 mil millones para 2030."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Cafe24 shops can now run\nChatGPT ads directly",
-          "body": "Product data syncs automatically, so ChatGPT ads can be run directly from the Cafe24 admin.",
-          "mini_headline": "Cafe24 ChatGPT ads",
+        "ko": {
+          "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
+          "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
+          "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈Source: Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Online shop operators using Cafe24 can now run ChatGPT ads directly without visiting a separate ad management page. Cafe24 said on the 9th that it has launched a 'ChatGPT Ads' service that lets merchants create and run ChatGPT ad campaigns from shops built on its platform."
+                "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없는데, OpenAI가 이 점을 간파한 듯하다. 규모와 관계없이 신규·기존 광고주에게 연말 시즌 동안 ChatGPT 광고를 사도록 여러 인센티브를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
               },
               {
                 "t": "p",
-                "x": "The service integrates generative artificial intelligence (AI) advertising features into the existing shop operating environment. Everything from syncing product information to creating and running ad campaigns and managing performance can be handled in the Cafe24 shop admin page."
+                "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지 진행되며, 인센티브는 세 가지로 각각 최소 $100,000의 적격 지출이 필요하다. 기존 광고주는 합의된 기준선을 넘는 지출의 20%를 크레딧으로 받을 수 있고 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받을 수 있으며 상한은 $10,000이다. 세 번째 혜택은 Conversion Optimization을 시험하는 광고주를 위한 것으로, 적격 지출 $100,000에 10% 크레딧을 주며 역시 상한은 $10,000이다. 지출 규모가 작은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT ads surface relevant products or services while users explore information in conversation with AI. Unlike conventional ads centered on search keywords or feed placements, they suggest products that fit the context of the user's conversation."
+                "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin에 따르면 리테일러들은 분기 내내 ChatGPT 광고 지출을 늘려 왔고, 대부분의 고객사는 이를 증분 예산이나 테스트 예산으로 다루고 있다."
               },
               {
                 "t": "p",
-                "x": "Setup has also been simplified. Once a ChatGPT ad account is connected in the Cafe24 shop admin, information registered to the shop, such as product names, prices and images, is synced automatically. When product information changes, the data used in the ads is also updated periodically."
-              },
-              {
-                "t": "p",
-                "x": "Based on the synced products, merchants can set the ad name, daily budget, end date, ad objective and more. Ads appear in ChatGPT once they pass OpenAI's review and are approved. Campaign status, such as under review, running, paused or ended, can also be checked in the shop admin."
-              },
-              {
-                "t": "p",
-                "x": "Ad performance analytics are also provided. Merchants can check key metrics such as impressions, clicks, ad spend, number of purchases, revenue and return on ad spend (ROAS), and use them to analyze ad efficiency and adjust their operating strategy."
-              },
-              {
-                "t": "p",
-                "x": "Lee Jae-seok, CEO of Cafe24, said, “The growing number of consumers who search for and compare products through AI is a new growth opportunity for both Cafe24 and online businesses,” adding, “We will keep strengthening our platform capabilities so that Cafe24's commerce infrastructure can translate into business competitiveness for our customers even as the market environment changes.”"
-              },
-              {
-                "t": "p",
-                "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
+                "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 이는 하루치 광고 매출, 즉 Cyber Monday 실적을 연간으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B 달성, 2030년까지 $100B 이상을 목표로 한다고 보도했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cafe24の店舗で\nChatGPT広告を直接出稿",
-          "body": "商品情報が自動で連携され、Cafe24の管理画面からChatGPT広告をすぐ出稿できる。",
-          "mini_headline": "Cafe24のChatGPT広告",
+          "headline": "OpenAIが費用負担\nChatGPT Adsへ誘導",
+          "body": "OpenAIは最大$300K のクレジットで年末予算をChatGPT Adsに誘うという。",
+          "mini_headline": "OpenAI、ChatGPT広告費を負担",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈資料 Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Cafe24を利用するオンラインショップ事業者が、別の広告管理ページにアクセスせずにChatGPT広告を直接出稿できるようになった。Cafe24は、自社プラットフォーム上のショップでChatGPT広告キャンペーンを作成・運用できる「ChatGPT広告」サービスを開始したと9日に明らかにした。"
+                "x": "12月の未消化予算ほどマーケターの意識を集中させるものはなく、OpenAIはそれを見抜いたようだ。規模を問わず新規・既存の広告主に、年末商戦期にChatGPT広告を購入するよう多様なインセンティブを用意している。最も手厚いものはブランドあたり最大$300,000に上る。"
               },
               {
                 "t": "p",
-                "x": "今回のサービスは、既存のショップ運営環境に生成型人工知能（AI）の広告機能を統合した点が特徴だ。商品情報の連携から広告キャンペーンの作成・出稿、成果管理まで、Cafe24のショップ管理画面で処理できる。"
+                "x": "主要なホリデープログラムは10月15日から12月31日まで実施され、三つのインセンティブはいずれも最低$100,000の対象支出を条件とする。既存広告主は合意済みのベースラインを超える支出の20%をクレジットとして受け取れ、上限は$300,000だ。新規広告主と、60日以上空けて復帰した広告主は、最初の$100,000の支出に対して10%のクレジットを得られ、上限は$10,000だ。三つ目はConversion Optimizationを試す広告主向けで、対象支出$100,000に10%のクレジットを付与し、こちらも上限は$10,000だ。支出の少ない広告主には£500または$500の広告クレジットがメールで提案されている。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT広告は、ユーザーがAIと対話しながら情報を探す過程で、関連する商品やサービスを表示する広告だ。従来の検索語やフィード表示を中心とした広告とは異なり、ユーザーの対話の文脈に合わせて商品を提案する。"
+                "x": "「OpenAIは単に数字を達成したいのだと思う」とある広告幹部は語った。TinuitiのMichelle Merklinによれば、小売企業は四半期を通じてChatGPT広告への支出を増やしており、多くのクライアントはそれを増分予算やテスト予算として扱っている。"
               },
               {
                 "t": "p",
-                "x": "利用方法も簡素化した。Cafe24のショップ管理画面でChatGPT広告アカウントを連携すると、商品名・価格・画像などショップに登録された情報が自動で連携される。商品情報が変わると、広告に使われるデータも定期的に更新される。"
-              },
-              {
-                "t": "p",
-                "x": "事業者は連携した商品をもとに、広告名や日別予算、終了日、広告目標などを設定できる。広告はOpenAIの審査を経て承認されるとChatGPTに表示される。審査中・配信中・一時停止・終了といったキャンペーンの状態もショップ管理画面で確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "広告成果の分析機能も提供する。表示回数・クリック数・広告費・購入件数・売上高・広告費用対効果（ROAS）など主要指標を確認できる。事業者はこれを活用して広告効率を分析し、運営戦略を調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Cafe24のイ・ジェソク代表は「AIを通じて商品を探し比較する消費者が増えていることは、Cafe24とオンライン事業者の双方にとって新たな成長機会だ」と述べ、「変化する市場環境の中でもCafe24のコマースインフラが顧客の事業競争力につながるよう、プラットフォームの力を引き続き強化していく」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
+                "x": "CFOのSarah Friarは、広告事業の年換算売上ランレートが$3B 規模に達したと述べた。これは広告販売の一日分、つまりCyber Mondayの実績を年換算した数字だ。The Informationは4月、OpenAIが今年の広告収入で$2.5B を、2030年までに$100B 超を目指していると報じていた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cafe24商家可直接\n投放ChatGPT广告",
-          "body": "商品信息自动同步，商家可在Cafe24后台直接投放ChatGPT广告。",
-          "mini_headline": "Cafe24 ChatGPT广告",
+          "headline": "OpenAI出钱请广告主\n投放ChatGPT Ads",
+          "body": "OpenAI据报以最高$300K 广告额度，吸引年终预算投向ChatGPT Ads。",
+          "mini_headline": "OpenAI为ChatGPT广告投放买单",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈资料 Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "使用Cafe24的网店经营者无需登录单独的广告管理页面，即可直接投放ChatGPT广告。Cafe24于9日宣布，推出“ChatGPT广告”服务，可在基于其平台的网店中创建和运营ChatGPT广告活动。"
+                "x": "没有什么比12月还没花完的预算更能让营销人员集中注意力，OpenAI似乎深谙此道。它正向各种规模的新老广告主提供一系列激励，鼓励他们在节日季购买ChatGPT广告。其中最优厚的一项，每个品牌最高可达$300,000。"
               },
               {
                 "t": "p",
-                "x": "该服务的特点是将生成式人工智能（AI）广告功能整合进现有的网店运营环境。从商品信息同步到广告活动的创建与投放、效果管理，均可在Cafe24网店后台完成。"
+                "x": "主要的节日计划从10月15日持续到12月31日，包含三项激励，每项都要求至少$100,000的合格支出。现有广告主的支出超过约定基准后，可获得超出部分20%的抵扣金，上限$300,000。新广告主以及停投至少60天后回归的广告主，首笔$100,000支出可获得10%的抵扣金，上限$10,000。第三项面向测试Conversion Optimization的广告主，对$100,000的合格支出给予10%的抵扣金，上限同样为$10,000。支出较小的广告主则通过邮件收到了£500或$500广告抵扣金的优惠。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT广告是在用户与AI对话、探索信息的过程中展示相关商品或服务的广告。与以搜索词或信息流展示为主的传统广告不同，它会根据用户的对话语境推荐商品。"
+                "x": "“我觉得OpenAI就是想完成他们的数字。”一位广告高管说。据Tinuiti的Michelle Merklin介绍，零售商整个季度都在加大ChatGPT广告投入，多数客户把它当作增量预算或测试预算。"
               },
               {
                 "t": "p",
-                "x": "使用方式也有所简化。在Cafe24网店后台连接ChatGPT广告账户后，商品名称、价格、图片等网店已登记的信息会自动同步。商品信息变更时，广告所用数据也会定期更新。"
-              },
-              {
-                "t": "p",
-                "x": "商家可基于已同步的商品设置广告名称、每日预算、结束日期和广告目标等。广告经OpenAI审核通过后会在ChatGPT中展示。审核中、投放中、已暂停、已结束等广告活动状态也可在网店后台查看。"
-              },
-              {
-                "t": "p",
-                "x": "该服务还提供广告效果分析功能，可查看展示、点击、广告费用、购买笔数、销售额及广告支出回报率（ROAS）等主要指标。商家可借此分析广告效率并调整运营策略。"
-              },
-              {
-                "t": "p",
-                "x": "Cafe24代表李在锡表示：“通过AI搜索和比较商品的消费者不断增加，这对Cafe24和网店经营者而言都是新的增长机遇。”他还表示：“我们将持续强化平台能力，让Cafe24的电商基础设施在不断变化的市场环境中也能转化为客户的业务竞争力。”"
-              },
-              {
-                "t": "p",
-                "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
+                "x": "CFO Sarah Friar表示，广告业务的年化收入运行率已达到$3B 规模，这一数字是按一天的广告销售额——Cyber Monday——年化得出的。The Information曾在4月报道，OpenAI的目标是今年实现$2.5B 广告收入，到2030年超过$100B。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las tiendas de Cafe24 ya pueden\nlanzar anuncios en ChatGPT",
-          "body": "Los datos de producto se sincronizan solos y los anuncios de ChatGPT se gestionan desde el panel de Cafe24.",
-          "mini_headline": "Anuncios de ChatGPT en Cafe24",
+          "headline": "OpenAI paga a los anunciantes\npor invertir en ChatGPT Ads",
+          "body": "OpenAI ofrece créditos de hasta $300K, según informes, para atraer presupuestos de fin de año a ChatGPT Ads.",
+          "mini_headline": "OpenAI financia el gasto en ChatGPT",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-                "cap": "〈Fuente: Cafe24〉"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Los comerciantes en línea que usan Cafe24 ya pueden lanzar anuncios de ChatGPT directamente sin entrar en una página aparte de gestión publicitaria. Cafe24 anunció el día 9 que ha lanzado el servicio 'Anuncios de ChatGPT', que permite crear y gestionar campañas publicitarias de ChatGPT desde las tiendas basadas en su plataforma."
+                "x": "Nada concentra tanto la atención de un profesional del marketing como el presupuesto sin gastar en diciembre, y OpenAI parece haberlo entendido. Ofrece a anunciantes nuevos y actuales de todos los tamaños un conjunto de incentivos para comprar anuncios en ChatGPT durante la temporada festiva. El más generoso vale hasta $300,000 por marca."
               },
               {
                 "t": "p",
-                "x": "El servicio se caracteriza por integrar funciones publicitarias de inteligencia artificial (AI) generativa en el entorno de gestión de la tienda. Desde la sincronización de la información de productos hasta la creación y ejecución de campañas y la gestión de resultados, todo puede hacerse en la página de administración de la tienda de Cafe24."
+                "x": "El principal programa navideño va del 15 de octubre al 31 de diciembre e incluye tres incentivos, cada uno con un gasto elegible mínimo de $100,000. Los anunciantes existentes pueden recibir créditos equivalentes al 20% de cualquier gasto que supere su base acordada, con un tope de $300,000. Los nuevos anunciantes, y quienes regresen tras al menos 60 días, pueden obtener un crédito del 10% sobre sus primeros $100,000 de gasto, con un tope de $10,000. Una tercera oferta, para anunciantes que prueban Conversion Optimization, otorga un crédito del 10% sobre $100,000 de gasto elegible, también con un tope de $10,000. A los anunciantes más pequeños se les han enviado por correo electrónico ofertas de £500 o $500 en créditos publicitarios."
               },
               {
                 "t": "p",
-                "x": "Los anuncios de ChatGPT muestran productos o servicios relacionados mientras el usuario busca información conversando con la AI. A diferencia de los anuncios tradicionales centrados en palabras de búsqueda o en el feed, proponen productos acordes al contexto de la conversación del usuario."
+                "x": "“Creo que OpenAI simplemente quiere alcanzar su cifra”, dijo un ejecutivo publicitario. Los minoristas han aumentado su inversión en anuncios de ChatGPT durante todo el trimestre, según Michelle Merklin, de Tinuiti, y la mayoría de los clientes lo tratan como presupuesto incremental o de prueba."
               },
               {
                 "t": "p",
-                "x": "También se simplificó el uso. Al vincular una cuenta de anuncios de ChatGPT en el panel de administración de Cafe24, la información registrada en la tienda, como nombres de productos, precios e imágenes, se sincroniza automáticamente. Cuando cambia la información del producto, los datos usados en los anuncios también se actualizan periódicamente."
-              },
-              {
-                "t": "p",
-                "x": "A partir de los productos sincronizados, el comerciante puede fijar el nombre del anuncio, el presupuesto diario, la fecha de finalización y el objetivo, entre otros. Los anuncios aparecen en ChatGPT una vez que superan la revisión de OpenAI y son aprobados. El estado de la campaña (en revisión, activa, en pausa o finalizada) también puede consultarse en el panel de la tienda."
-              },
-              {
-                "t": "p",
-                "x": "También ofrece análisis del rendimiento publicitario. Se pueden consultar métricas clave como impresiones, clics, gasto publicitario, número de compras, ventas y retorno de la inversión publicitaria (ROAS). Con ellas, los comerciantes pueden analizar la eficiencia de sus anuncios y ajustar su estrategia."
-              },
-              {
-                "t": "p",
-                "x": "Lee Jae-seok, director ejecutivo de Cafe24, afirmó: “Que cada vez más consumidores busquen y comparen productos mediante la AI es una nueva oportunidad de crecimiento tanto para Cafe24 como para los comerciantes en línea”, y añadió: “Seguiremos reforzando las capacidades de la plataforma para que la infraestructura comercial de Cafe24 se traduzca en competitividad para el negocio de nuestros clientes, incluso en un mercado cambiante”."
-              },
-              {
-                "t": "p",
-                "x": "Por otra parte, Cafe24 ampliará, a partir de este servicio, la integración con canales de venta y marketing basados en AI generativa. Su objetivo es que los comerciantes en línea puedan usar diversos servicios de marketing con AI desde el entorno de gestión de su propia tienda."
+                "x": "La CFO Sarah Friar dijo que el negocio publicitario alcanzó una tasa anualizada de ingresos de $3 mil millones, una cifra anualizada a partir de un solo día de ventas publicitarias: el Cyber Monday. En abril, The Information informó que OpenAI aspiraba a $2.5 mil millones en ingresos publicitarios este año y a más de $100 mil millones para 2030."
               }
             ]
           }
@@ -485,249 +315,213 @@
       }
     },
     {
-      "id": "openai-chatgpt-hero-image-ads",
+      "id": "google-aimode-ad-urls",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ChatGPT 히어로 광고\n아직 순차 배포 중",
-      "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
-      "mini_headline": "ChatGPT 히어로 광고",
+      "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
+      "body": "Google이 AI Mode 광고에 URLs를 붙이는 시험에 나섰다.",
+      "mini_headline": "AI Mode 광고, URLs 시험",
       "tool": "Marketing",
       "source": "Search Engine Roundtable",
-      "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-            "cap": "Chat Hero"
+            "t": "p",
+            "x": "Google이 AI Mode 스폰서 결과의 광고 스니펫에 URLs를 띄우는 시험을 하고 있다. 같은 스폰서 광고가 제목 링크, 곧 헤드라인 아래에 URL이 붙은 버전과 없는 버전으로 모두 나타났다."
           },
           {
             "t": "p",
-            "x": "OpenAI가 도움말 문서를 고쳐 ChatGPT 히어로 광고 단위를 아직 전면 배포하지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
+            "x": "처음 발견한 사람은 Sachin Patel이다. 그는 SEW에 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 올렸다."
           },
           {
             "t": "p",
-            "x": "\"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"는 안내도 OpenAI는 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "ChatGPT Ads의 히어로 단위는 이렇게 생겼다."
+            "x": "직접 재현해 봤다. 나란히 비교한 스크린샷을 아래에 싣는다."
           },
           {
             "t": "img",
-            "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-            "cap": "Heirloom Grocery Hero Ad 3x"
+            "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
           },
           {
             "t": "p",
-            "x": "문서 원문은 이렇다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
+            "x": "URLs가 붙으면 광고 클릭이 늘 법하다. Google도 실제 데이터로 이를 따져 보는 중일 것이다."
           },
           {
             "t": "p",
-            "x": "계정에 열려 있다면 클릭을 꽤 끌어올 만한 광고 단위다."
+            "x": "관련 포럼 토론은 X에 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ChatGPT hero image ads\nstill rolling out",
-          "body": "OpenAI's Ads Manager docs describe larger 16:9 hero image ads in ChatGPT, still rolling out to accounts.",
-          "mini_headline": "ChatGPT hero ads",
+          "headline": "Google tests URLs on\nAI Mode sponsored results",
+          "body": "Google is testing URLs in sponsored-result ads inside AI Mode, with the same ad seen both with and without one.",
+          "mini_headline": "AI Mode ads test URLs",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode. I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode."
               },
               {
                 "t": "p",
-                "x": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\""
+                "x": "This was first spotted by Sachin Patel who posted this at SEW and wrote, \"Google AI Mode is now showing URLs with the sponsored ads that appear at the bottom of the page.\""
               },
               {
                 "t": "p",
-                "x": "OpenAI added that \"Until this format is available to you, use square (1:1) images for compact image ads.\""
-              },
-              {
-                "t": "p",
-                "x": "This is what a hero unit looks like on ChatGPT Ads:"
+                "x": "I was able to replicate this, here is a screenshot of this side-by-side, so you can see for yourself:"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "The documentation says: \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account. Until this format is available to you, use square (1:1) images for compact image ads. A wide (16:9) image appears above the headline, description, and call to action.\""
+                "x": "URLs should drive more clicks on these ads, but I assume Google is testing that with actual data."
               },
               {
                 "t": "p",
-                "x": "These seem like super clickable ad units, if you are able to get them on your account."
+                "x": "Forum discussion at X."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ChatGPT 히어로 광고\n아직 순차 배포 중",
-          "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
-          "mini_headline": "ChatGPT 히어로 광고",
+          "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
+          "body": "Google이 AI Mode 광고에 URLs를 붙이는 시험에 나섰다.",
+          "mini_headline": "AI Mode 광고, URLs 시험",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google이 AI Mode 스폰서 결과의 광고 스니펫에 URLs를 띄우는 시험을 하고 있다. 같은 스폰서 광고가 제목 링크, 곧 헤드라인 아래에 URL이 붙은 버전과 없는 버전으로 모두 나타났다."
               },
               {
                 "t": "p",
-                "x": "OpenAI가 도움말 문서를 고쳐 ChatGPT 히어로 광고 단위를 아직 전면 배포하지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
+                "x": "처음 발견한 사람은 Sachin Patel이다. 그는 SEW에 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 올렸다."
               },
               {
                 "t": "p",
-                "x": "\"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"는 안내도 OpenAI는 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT Ads의 히어로 단위는 이렇게 생겼다."
+                "x": "직접 재현해 봤다. 나란히 비교한 스크린샷을 아래에 싣는다."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "문서 원문은 이렇다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
+                "x": "URLs가 붙으면 광고 클릭이 늘 법하다. Google도 실제 데이터로 이를 따져 보는 중일 것이다."
               },
               {
                 "t": "p",
-                "x": "계정에 열려 있다면 클릭을 꽤 끌어올 만한 광고 단위다."
+                "x": "관련 포럼 토론은 X에 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTのヒーロー広告\nまだ段階的に展開中",
-          "body": "OpenAIのAds Manager文書では、ChatGPTの16:9大型広告は展開中だ。",
-          "mini_headline": "ChatGPTヒーロー広告",
+          "headline": "Google、AI Mode\n広告にURLs表示を試験",
+          "body": "GoogleがAI Mode広告でURLsを試験し、同じ広告で有無が分かれた。",
+          "mini_headline": "AI Mode広告でURLsを試験",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "GoogleはAI Mode内のスポンサー結果の広告スニペットにURLsを表示するテストを行っている。Google AI Modeで、同じスポンサー広告について、タイトルリンク(見出し)の下にURLがあるものとないものの両方を確認できた。"
               },
               {
                 "t": "p",
-                "x": "OpenAIはヘルプ文書を更新し、ChatGPTのヒーロー広告ユニットがまだ完全には展開されていないと明記した。OpenAIは「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある」と記している。"
+                "x": "最初に見つけたのはSachin Patelで、SEWに投稿し「Google AI Modeはページ下部に表示されるスポンサー広告にURLsを表示するようになった」と書いた。"
               },
               {
                 "t": "p",
-                "x": "OpenAIはさらに「この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT Adsのヒーローユニットは次のような見た目だ。"
+                "x": "筆者もこれを再現できた。自分の目で確かめられるよう、並べて比較したスクリーンショットを掲載する。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "文書にはこうある。「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある。この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい。横長（16:9）の画像は、見出し、説明文、行動喚起の上に表示される」"
+                "x": "URLsはこれらの広告のクリックを増やすはずだが、Googleは実データでそれを検証しているのだろう。"
               },
               {
                 "t": "p",
-                "x": "アカウントで使えるなら、かなりクリックされやすい広告ユニットに見える。"
+                "x": "フォーラムでの議論はXで行われている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT主图广告\n仍在逐步推出",
-          "body": "OpenAI的Ads Manager文档显示，ChatGPT的16:9大图广告仍在推出。",
-          "mini_headline": "ChatGPT主图广告",
+          "headline": "Google在AI Mode\n赞助结果中测试URLs",
+          "body": "Google正在AI Mode赞助结果广告中测试URLs，同一广告有时带网址有时不带。",
+          "mini_headline": "AI Mode广告测试URLs",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google正在测试在AI Mode的赞助结果广告摘要中显示URLs。我在Google AI Mode中看到，同一条赞助广告在标题链接（即标题）下方既有带URL的版本，也有不带URL的版本。"
               },
               {
                 "t": "p",
-                "x": "OpenAI更新了帮助文档，说明ChatGPT主图广告单元尚未全面推出。OpenAI写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。”"
+                "x": "最早发现这一现象的是Sachin Patel，他在SEW上发帖写道：“Google AI Mode现在会在页面底部出现的赞助广告中显示URLs。”"
               },
               {
                 "t": "p",
-                "x": "OpenAI还补充道：“在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。”"
-              },
-              {
-                "t": "p",
-                "x": "以下是ChatGPT Ads中主图单元的样子："
+                "x": "我成功复现了这一点，下面是并排对比的截图，大家可以自己看："
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "文档写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。宽幅（16:9）图片显示在标题、描述和行动号召上方。”"
+                "x": "URLs应该能为这些广告带来更多点击，但我猜Google正在用真实数据检验这一点。"
               },
               {
                 "t": "p",
-                "x": "如果你的账户能用上，这类广告单元看起来会很吸引点击。"
+                "x": "论坛讨论见X。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los anuncios hero de ChatGPT\nsiguen en despliegue",
-          "body": "La documentación de Ads Manager de OpenAI describe anuncios hero de 16:9 más grandes en ChatGPT, aún en despliegue.",
-          "mini_headline": "Anuncios hero de ChatGPT",
+          "headline": "Google prueba URLs en anuncios\npatrocinados de AI Mode",
+          "body": "Google prueba URLs en los anuncios de resultados patrocinados de AI Mode, y el mismo anuncio aparece con y sin URL.",
+          "mini_headline": "AI Mode prueba URLs en anuncios",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google está probando mostrar URLs en los fragmentos de anuncios de resultados patrocinados dentro de AI Mode. Pude ver el mismo anuncio patrocinado con y sin una URL bajo el enlace del título o titular del resultado patrocinado en Google AI Mode."
               },
               {
                 "t": "p",
-                "x": "OpenAI actualizó su documentación de ayuda para indicar que la unidad de anuncio hero de ChatGPT todavía no se ha desplegado por completo. OpenAI escribió: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta\"."
+                "x": "Lo detectó primero Sachin Patel, que lo publicó en SEW y escribió: “Google AI Mode ahora muestra URLs en los anuncios patrocinados que aparecen al final de la página”."
               },
               {
                 "t": "p",
-                "x": "OpenAI añadió: \"Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos\"."
-              },
-              {
-                "t": "p",
-                "x": "Así se ve una unidad hero en ChatGPT Ads:"
+                "x": "Pude replicarlo; aquí hay una captura de pantalla comparativa para que lo compruebes tú mismo:"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "La documentación dice: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta. Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos. Una imagen ancha (16:9) aparece sobre el titular, la descripción y la llamada a la acción\"."
+                "x": "Las URLs deberían generar más clics en estos anuncios, pero supongo que Google lo está probando con datos reales."
               },
               {
                 "t": "p",
-                "x": "Parecen unidades de anuncio muy propensas a recibir clics, si logras tenerlas en tu cuenta."
+                "x": "Debate del foro en X."
               }
             ]
           }
@@ -735,161 +529,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ChatGPT 히어로 광고\n아직 순차 적용 중",
-          "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
-          "mini_headline": "ChatGPT 히어로 광고",
+          "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
+          "body": "Google이 AI Mode 광고 URLs를 시험해 같은 광고도 유무가 다르다.",
+          "mini_headline": "AI Mode 광고, URLs 시험",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google이 AI Mode 안의 스폰서 결과 광고 스니펫에 URLs를 표시하는 시험을 하고 있다. Google AI Mode에서 같은 스폰서 광고가 제목 링크, 즉 헤드라인 아래에 URL이 있는 버전과 없는 버전으로 모두 보이는 것을 확인했다."
               },
               {
                 "t": "p",
-                "x": "OpenAI는 도움말 문서를 갱신해 ChatGPT 히어로 광고 단위가 아직 전면 배포되지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
+                "x": "처음 발견한 사람은 Sachin Patel로, SEW에 이를 올리며 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 썼다."
               },
               {
                 "t": "p",
-                "x": "OpenAI는 \"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT Ads에서 히어로 단위는 다음과 같은 모습이다."
+                "x": "직접 재현해 봤다. 직접 확인할 수 있도록 나란히 비교한 스크린샷을 싣는다."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "문서에는 이렇게 적혀 있다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
+                "x": "URLs는 이 광고의 클릭을 늘릴 것으로 보이지만, Google이 실제 데이터로 이를 시험하고 있을 것으로 짐작한다."
               },
               {
                 "t": "p",
-                "x": "계정에서 쓸 수 있다면 클릭을 꽤 많이 끌어낼 만한 광고 단위로 보인다."
+                "x": "관련 포럼 토론은 X에서 볼 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTのヒーロー広告\nまだ段階的に展開中",
-          "body": "OpenAIのAds Manager文書では、ChatGPTの16:9大型広告は展開中だ。",
-          "mini_headline": "ChatGPTヒーロー広告",
+          "headline": "Google、AI Mode\n広告にURLs表示を試験",
+          "body": "GoogleがAI Mode広告でURLsを試験し、同じ広告で有無が分かれた。",
+          "mini_headline": "AI Mode広告でURLsを試験",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "GoogleはAI Mode内のスポンサー結果の広告スニペットにURLsを表示するテストを行っている。Google AI Modeで、同じスポンサー広告について、タイトルリンク(見出し)の下にURLがあるものとないものの両方を確認できた。"
               },
               {
                 "t": "p",
-                "x": "OpenAIはヘルプ文書を更新し、ChatGPTのヒーロー広告ユニットがまだ完全には展開されていないと明記した。OpenAIは「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある」と記している。"
+                "x": "最初に見つけたのはSachin Patelで、SEWに投稿し「Google AI Modeはページ下部に表示されるスポンサー広告にURLsを表示するようになった」と書いた。"
               },
               {
                 "t": "p",
-                "x": "OpenAIはさらに「この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ChatGPT Adsのヒーローユニットは次のような見た目だ。"
+                "x": "筆者もこれを再現できた。自分の目で確かめられるよう、並べて比較したスクリーンショットを掲載する。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "文書にはこうある。「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある。この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい。横長（16:9）の画像は、見出し、説明文、行動喚起の上に表示される」"
+                "x": "URLsはこれらの広告のクリックを増やすはずだが、Googleは実データでそれを検証しているのだろう。"
               },
               {
                 "t": "p",
-                "x": "アカウントで使えるなら、かなりクリックされやすい広告ユニットに見える。"
+                "x": "フォーラムでの議論はXで行われている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT主图广告\n仍在逐步推出",
-          "body": "OpenAI的Ads Manager文档显示，ChatGPT的16:9大图广告仍在推出。",
-          "mini_headline": "ChatGPT主图广告",
+          "headline": "Google在AI Mode\n赞助结果中测试URLs",
+          "body": "Google正在AI Mode赞助结果广告中测试URLs，同一广告有时带网址有时不带。",
+          "mini_headline": "AI Mode广告测试URLs",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google正在测试在AI Mode的赞助结果广告摘要中显示URLs。我在Google AI Mode中看到，同一条赞助广告在标题链接（即标题）下方既有带URL的版本，也有不带URL的版本。"
               },
               {
                 "t": "p",
-                "x": "OpenAI更新了帮助文档，说明ChatGPT主图广告单元尚未全面推出。OpenAI写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。”"
+                "x": "最早发现这一现象的是Sachin Patel，他在SEW上发帖写道：“Google AI Mode现在会在页面底部出现的赞助广告中显示URLs。”"
               },
               {
                 "t": "p",
-                "x": "OpenAI还补充道：“在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。”"
-              },
-              {
-                "t": "p",
-                "x": "以下是ChatGPT Ads中主图单元的样子："
+                "x": "我成功复现了这一点，下面是并排对比的截图，大家可以自己看："
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "文档写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。宽幅（16:9）图片显示在标题、描述和行动号召上方。”"
+                "x": "URLs应该能为这些广告带来更多点击，但我猜Google正在用真实数据检验这一点。"
               },
               {
                 "t": "p",
-                "x": "如果你的账户能用上，这类广告单元看起来会很吸引点击。"
+                "x": "论坛讨论见X。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los anuncios hero de ChatGPT\nsiguen en despliegue",
-          "body": "La documentación de Ads Manager de OpenAI describe anuncios hero de 16:9 más grandes en ChatGPT, aún en despliegue.",
-          "mini_headline": "Anuncios hero de ChatGPT",
+          "headline": "Google prueba URLs en anuncios\npatrocinados de AI Mode",
+          "body": "Google prueba URLs en los anuncios de resultados patrocinados de AI Mode, y el mismo anuncio aparece con y sin URL.",
+          "mini_headline": "AI Mode prueba URLs en anuncios",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
-                "cap": "Chat Hero"
+                "t": "p",
+                "x": "Google está probando mostrar URLs en los fragmentos de anuncios de resultados patrocinados dentro de AI Mode. Pude ver el mismo anuncio patrocinado con y sin una URL bajo el enlace del título o titular del resultado patrocinado en Google AI Mode."
               },
               {
                 "t": "p",
-                "x": "OpenAI actualizó su documentación de ayuda para indicar que la unidad de anuncio hero de ChatGPT todavía no se ha desplegado por completo. OpenAI escribió: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta\"."
+                "x": "Lo detectó primero Sachin Patel, que lo publicó en SEW y escribió: “Google AI Mode ahora muestra URLs en los anuncios patrocinados que aparecen al final de la página”."
               },
               {
                 "t": "p",
-                "x": "OpenAI añadió: \"Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos\"."
-              },
-              {
-                "t": "p",
-                "x": "Así se ve una unidad hero en ChatGPT Ads:"
+                "x": "Pude replicarlo; aquí hay una captura de pantalla comparativa para que lo compruebes tú mismo:"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-                "cap": "Heirloom Grocery Hero Ad 3x"
+                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
               },
               {
                 "t": "p",
-                "x": "La documentación dice: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta. Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos. Una imagen ancha (16:9) aparece sobre el titular, la descripción y la llamada a la acción\"."
+                "x": "Las URLs deberían generar más clics en estos anuncios, pero supongo que Google lo está probando con datos reales."
               },
               {
                 "t": "p",
-                "x": "Parecen unidades de anuncio muy propensas a recibir clics, si logras tenerlas en tu cuenta."
+                "x": "Debate del foro en X."
               }
             ]
           }
@@ -897,15 +667,15 @@
       }
     },
     {
-      "id": "botify-agent-journeys-replay",
+      "id": "ucp-youtube-ads-checkout",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
-      "body": "Botify Agent Journeys로 AI 에이전트가 막힌 지점을 다시 본다.",
-      "mini_headline": "Botify AI 쇼핑 재생",
+      "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
+      "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
+      "mini_headline": "UCP 결제, YouTube Ads로",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/",
+      "source": "Google Blog",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -913,173 +683,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
           },
           {
             "t": "p",
-            "x": "Botify가 오늘 Agent Journeys를 공개했다. AI 쇼핑 에이전트가 상품 검색부터 결제 시도까지 웹사이트에서 무슨 일을 겪는지 리테일러에게 보여주는 도구다. 리테일러는 지원 대상 에이전트의 세션을 재생해 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 고친다. 지원 목록의 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
+            "x": "U.S. 전역의 모바일·TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃이 들어가 Google Pay로 상품을 바로 살 수 있다. 새 탭을 열거나 결제 정보를 다시 넣을 필요 없이 영상에서 상품을 본 순간 구매하면 된다."
           },
           {
             "t": "p",
-            "x": "정식 출시는 아직이다. Botify는 \"일부 리테일 고객\"에게 먼저 대기자 명단을 열었고 가격이나 확대 출시 일정은 내놓지 않았다. Botify 집계로는 일반 온라인 리테일러를 찾는 AI 어시스턴트 방문이 전년보다 275% 늘었다."
+            "x": "Universal Commerce Protocol(UCP)은 업계와 함께 만든 개방형 표준이다. Google에서는 이미 Gemini 앱과 Search의 AI Mode, 오가닉 상품 목록에 들어가 있다. Google 전반에서 UCP를 쓰는 브랜드만 수십만 개다."
+          },
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
           },
           {
             "t": "p",
-            "x": "제품은 다섯 단계로 돌아간다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 왔고 방문마다 성공했는지 알려주는 보고, 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, Botify 자동화로 문제를 푸는 단계다."
+            "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 거쳐 YouTube Ads의 Demand Gen·Performance Max 캠페인 안에서 돌아간다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
           },
           {
             "t": "p",
-            "x": "최근 데이터로 보면 에이전트는 자주 오지만 사 가는 일은 드물다. Microsoft Clarity에 따르면 979개 쇼핑몰에서 AI 에이전트 세션 약 500건 중 1건꼴로 구매가 잡혔다. Agent Journeys가 오류와 리테일러가 일부러 걸어 둔 차단을 어떻게 가려내는지는 발표문에 나오지 않는다."
+            "x": "이커머스 플랫폼 연동도 차례로 붙는다. BigCommerce를 쓰는 KONG, Salesforce 기반 SharkNinja, Stripe를 쓰는 여러 판매자가 먼저다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 적격 판매자 전체로 넓힌다. UCP는 에이전트가 소비자 대신 웹을 돌아다니는 방식을 보완해 Gemini의 Tasks 같은 믿을 만한 에이전트 경험을 여는 데 힘을 보탠다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Botify replays how AI agents\nshop retailer sites",
-          "body": "Botify's Agent Journeys replays AI shopping agents' paths through retail sites to show where agent-driven sales stall.",
-          "mini_headline": "Botify replays AI shoppers",
+          "headline": "UCP agentic checkout\nreaches YouTube Ads",
+          "body": "Google brings agentic UCP checkout to U.S. YouTube Ads on mobile and TV, adding BigCommerce, Salesforce and Stripe.",
+          "mini_headline": "UCP checkout hits YouTube Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify today introduced Agent Journeys, a tool designed to show retailers what AI shopping agents experience on their websites, from finding a product to attempting checkout. Retailers will be able to replay sessions run by supported agents, see where those agents were blocked, and then use Botify's automation to deal with the problem. The first two agents on the list are Meta's Muse and Grok Bot."
+                "x": "We're rolling out Universal Commerce Protocol-powered checkout to YouTube Ads on mobile and TV across the U.S., letting you buy items directly with Google Pay. You can now purchase products the moment you see them in videos without opening new tabs or re-entering payment details."
               },
               {
                 "t": "p",
-                "x": "Nothing is on general release yet. Botify opened a waitlist, starting with \"select retail customers\"; there is no price and no date for wider availability. According to Botify, visits from AI assistants to the typical online retailer grew 275% year over year."
+                "x": "We co-developed the Universal Commerce Protocol (UCP) as an open standard with the industry. On Google, that already includes the Gemini app, as well as AI Mode and organic product listings on Search. Hundreds of thousands of brands are already active on UCP across Google."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "The product runs in five stages: identification of AI shopping agents, \"adding more as agents identify themselves\"; reporting on which agents arrive and whether each visit succeeded; replay of each session \"from first search to last click\"; an AI-generated summary of the agent's goal and where it got stuck; and remediation through Botify's automation."
+                "x": "UCP-powered checkout works within Demand Gen and Performance Max campaigns in YouTube Ads, through Google Ads and Display & Video 360. Products come from your Google Merchant Center feed."
               },
               {
                 "t": "p",
-                "x": "Recent data shows agents visit often but rarely buy: Microsoft Clarity found about 1 in 500 AI agent sessions at 979 shops included a detected purchase. The release does not say how Agent Journeys tells a fault apart from a block a retailer chose to enforce."
+                "x": "New e-commerce platform integrations are rolling out, like KONG via BigCommerce, SharkNinja powered by Salesforce, and various merchants using Stripe. PayPal and WooCommerce will follow, and Shopify is expanding UCP-powered checkout on Google to all eligible merchants across the U.S., Canada, and Australia. Because UCP complements how agents can browse the web on consumers’ behalf, it helps unlock reliable agentic experiences, including Tasks in Gemini."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
-          "body": "Botify Agent Journeys로 AI 에이전트가 막힌 지점을 다시 본다.",
-          "mini_headline": "Botify AI 쇼핑 재생",
+          "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
+          "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
+          "mini_headline": "UCP 결제, YouTube Ads로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify가 오늘 Agent Journeys를 공개했다. AI 쇼핑 에이전트가 상품 검색부터 결제 시도까지 웹사이트에서 무슨 일을 겪는지 리테일러에게 보여주는 도구다. 리테일러는 지원 대상 에이전트의 세션을 재생해 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 고친다. 지원 목록의 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
+                "x": "U.S. 전역의 모바일·TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃이 들어가 Google Pay로 상품을 바로 살 수 있다. 새 탭을 열거나 결제 정보를 다시 넣을 필요 없이 영상에서 상품을 본 순간 구매하면 된다."
               },
               {
                 "t": "p",
-                "x": "정식 출시는 아직이다. Botify는 \"일부 리테일 고객\"에게 먼저 대기자 명단을 열었고 가격이나 확대 출시 일정은 내놓지 않았다. Botify 집계로는 일반 온라인 리테일러를 찾는 AI 어시스턴트 방문이 전년보다 275% 늘었다."
+                "x": "Universal Commerce Protocol(UCP)은 업계와 함께 만든 개방형 표준이다. Google에서는 이미 Gemini 앱과 Search의 AI Mode, 오가닉 상품 목록에 들어가 있다. Google 전반에서 UCP를 쓰는 브랜드만 수십만 개다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "제품은 다섯 단계로 돌아간다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 왔고 방문마다 성공했는지 알려주는 보고, 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, Botify 자동화로 문제를 푸는 단계다."
+                "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 거쳐 YouTube Ads의 Demand Gen·Performance Max 캠페인 안에서 돌아간다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
               },
               {
                 "t": "p",
-                "x": "최근 데이터로 보면 에이전트는 자주 오지만 사 가는 일은 드물다. Microsoft Clarity에 따르면 979개 쇼핑몰에서 AI 에이전트 세션 약 500건 중 1건꼴로 구매가 잡혔다. Agent Journeys가 오류와 리테일러가 일부러 걸어 둔 차단을 어떻게 가려내는지는 발표문에 나오지 않는다."
+                "x": "이커머스 플랫폼 연동도 차례로 붙는다. BigCommerce를 쓰는 KONG, Salesforce 기반 SharkNinja, Stripe를 쓰는 여러 판매자가 먼저다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 적격 판매자 전체로 넓힌다. UCP는 에이전트가 소비자 대신 웹을 돌아다니는 방식을 보완해 Gemini의 Tasks 같은 믿을 만한 에이전트 경험을 여는 데 힘을 보탠다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントの購買\nBotifyが経路を再生",
-          "body": "BotifyのAgent JourneysはAIエージェントが詰まる箇所を再生で示す。",
-          "mini_headline": "BotifyがAI買い物を再生",
+          "headline": "UCPのエージェント決済\nYouTube Adsに到達",
+          "body": "GoogleはU.S.のモバイルとTVのYouTube AdsでUCP決済を始めた。",
+          "mini_headline": "UCP決済がYouTube Adsに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botifyは本日、Agent Journeysを発表した。商品の検索から決済の試行まで、AIショッピングエージェントがウェブサイト上で何を経験しているかを小売事業者に示すツールだ。小売事業者は対応エージェントが実行したセッションを再生し、エージェントがどこでブロックされたかを確認したうえで、Botifyの自動化機能を使って問題に対処できる。対象リストの最初の二つのエージェントは、MetaのMuseとGrok Botである。"
+                "x": "U.S.全域のモバイルとTVのYouTube AdsにUniversal Commerce Protocol-poweredのチェックアウトを展開し、Google Payで商品を直接購入できるようにする。新しいタブを開いたり支払い情報を再入力したりせずに、動画で見たその瞬間に商品を購入できる。"
               },
               {
                 "t": "p",
-                "x": "一般提供はまだ始まっていない。Botifyは「一部の小売顧客」を皮切りにウェイティングリストを開設したが、価格も広範な提供時期も示されていない。Botifyによると、一般的なオンライン小売事業者へのAIアシスタントからの訪問は前年比275%増加した。"
+                "x": "Universal Commerce Protocol(UCP)は業界と共同開発したオープン標準だ。Googleではすでに、GeminiアプリのほかSearchのAI Modeやオーガニック商品リスティングにも導入されている。Google全体で数十万のブランドがすでにUCPを利用している。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "製品は五つの段階で動く。AIショッピングエージェントの識別（「エージェントが自らを名乗るにつれて追加していく」）、どのエージェントが訪れ、各訪問が成功したかの報告、各セッションの「最初の検索から最後のクリックまで」の再生、エージェントの目的と行き詰まった箇所をまとめたAI-generatedの要約、そしてBotifyの自動化による改善である。"
+                "x": "UCP-poweredのチェックアウトは、Google AdsとDisplay & Video 360を通じ、YouTube AdsのDemand GenおよびPerformance Maxキャンペーン内で機能する。商品はGoogle Merchant Centerのフィードから取得される。"
               },
               {
                 "t": "p",
-                "x": "最近のデータでは、エージェントは頻繁に訪れるもののほとんど購入しない。Microsoft Clarityによると、979店舗のAIエージェントセッションのうち、購入が検出されたのは約500件に1件だった。発表は、Agent Journeysが不具合と小売事業者が意図的に設けたブロックをどう見分けるのかには触れていない。"
+                "x": "BigCommerce経由のKONG、Salesforceを基盤とするSharkNinja、Stripeを使う各種販売事業者など、新たな電子商取引プラットフォームとの連携が展開されている。PayPalとWooCommerceが続き、ShopifyはGoogle上のUCP-poweredチェックアウトをU.S.、カナダ、オーストラリアのすべての対象販売事業者に拡大する。UCPはエージェントが消費者に代わってウェブを閲覧する仕組みを補完するため、GeminiのTasksを含む信頼性の高いエージェント体験の実現に役立つ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Botify回放AI代理\n在零售网站的购物路径",
-          "body": "Botify的Agent Journeys回放AI购物代理的浏览路径，找出销售受阻处。",
-          "mini_headline": "Botify回放AI购物代理",
+          "headline": "UCP智能体结账\n登陆YouTube Ads",
+          "body": "Google在U.S.的YouTube Ads移动端和TV上推出UCP智能体结账。",
+          "mini_headline": "UCP结账登陆YouTube Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify今天推出Agent Journeys，这款工具旨在向零售商展示AI购物代理在其网站上的经历，从查找商品到尝试结账。零售商可以回放受支持代理运行的会话，查看这些代理在哪里被拦截，再借助Botify的自动化功能处理问题。首批列入名单的两个代理是Meta的Muse和Grok Bot。"
+                "x": "我们正在U.S.全境的移动端和TV端YouTube Ads上推出Universal Commerce Protocol-powered结账功能，让你可以直接用Google Pay购买商品。现在，你在视频中看到商品的那一刻就能下单，无需打开新标签页或重新输入支付信息。"
               },
               {
                 "t": "p",
-                "x": "目前尚未全面开放。Botify已开放候补名单，先从“部分零售客户”开始；价格和更大范围上线的日期均未公布。据Botify称，AI助手对典型在线零售商的访问量同比增长275%。"
+                "x": "我们与业界共同开发了Universal Commerce Protocol（UCP）这一开放标准。在Google上，它已覆盖Gemini应用，以及Search中的AI Mode和自然商品列表。Google各平台上已有数十万个品牌在使用UCP。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "该产品分五个阶段运行：识别AI购物代理，“随着代理表明身份而不断增加”；报告哪些代理到访以及每次访问是否成功；“从第一次搜索到最后一次点击”回放每个会话；提供AI-generated摘要，说明代理的目标和卡住的位置；以及通过Botify的自动化进行修复。"
+                "x": "UCP-powered结账可通过Google Ads和Display & Video 360，在YouTube Ads的Demand Gen与Performance Max广告系列中使用。商品来自你的Google Merchant Center数据源。"
               },
               {
                 "t": "p",
-                "x": "近期数据显示，代理访问频繁但很少购买：Microsoft Clarity发现，在979家商店的AI代理会话中，约每500次中有1次检测到购买。公告并未说明Agent Journeys如何区分故障与零售商有意实施的拦截。"
+                "x": "新的电商平台集成正陆续上线，例如通过BigCommerce接入的KONG、基于Salesforce的SharkNinja，以及使用Stripe的多家商家。PayPal和WooCommerce将随后跟进，Shopify也正将Google上的UCP-powered结账扩展到U.S.、加拿大和澳大利亚的所有符合条件的商家。由于UCP与智能体代表消费者浏览网页的方式相辅相成，它有助于实现可靠的智能体体验，包括Gemini中的Tasks。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Botify reproduce cómo compran\nlos agentes de AI en tiendas",
-          "body": "Agent Journeys, de Botify, reproduce las rutas de los agentes de compra con AI para ver dónde se frenan las ventas.",
-          "mini_headline": "Botify reproduce compras con AI",
+          "headline": "El checkout agéntico de UCP\nllega a YouTube Ads",
+          "body": "Google lleva el checkout agéntico de UCP a YouTube Ads en móviles y TV en U.S., con BigCommerce, Salesforce y Stripe.",
+          "mini_headline": "El checkout de UCP llega a YouTube Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify presentó hoy Agent Journeys, una herramienta diseñada para mostrar a los minoristas lo que experimentan los agentes de compra con AI en sus sitios web, desde encontrar un producto hasta intentar pagar. Los minoristas podrán reproducir las sesiones de los agentes compatibles, ver dónde fueron bloqueados y luego usar la automatización de Botify para resolver el problema. Los dos primeros agentes de la lista son Muse, de Meta, y Grok Bot."
+                "x": "Estamos implementando el checkout Universal Commerce Protocol-powered en YouTube Ads para móviles y TV en todo U.S., lo que permite comprar artículos directamente con Google Pay. Ahora puedes comprar productos en el momento en que los ves en los videos, sin abrir nuevas pestañas ni volver a introducir los datos de pago."
               },
               {
                 "t": "p",
-                "x": "Todavía no hay disponibilidad general. Botify abrió una lista de espera que empieza con \"clientes minoristas seleccionados\"; no hay precio ni fecha para una disponibilidad más amplia. Según Botify, las visitas de asistentes de AI al minorista en línea típico crecieron un 275% interanual."
+                "x": "Desarrollamos junto con la industria el Universal Commerce Protocol (UCP) como estándar abierto. En Google, ya incluye la app Gemini, así como AI Mode y las fichas orgánicas de productos en Search. Cientos de miles de marcas ya están activas en UCP en Google."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "El producto funciona en cinco etapas: identificación de los agentes de compra con AI, \"añadiendo más a medida que los agentes se identifiquen\"; informes sobre qué agentes llegan y si cada visita tuvo éxito; reproducción de cada sesión \"desde la primera búsqueda hasta el último clic\"; un resumen AI-generated del objetivo del agente y del punto donde se atascó; y corrección mediante la automatización de Botify."
+                "x": "El checkout UCP-powered funciona en las campañas Demand Gen y Performance Max de YouTube Ads, a través de Google Ads y Display & Video 360. Los productos proceden de tu feed de Google Merchant Center."
               },
               {
                 "t": "p",
-                "x": "Datos recientes muestran que los agentes visitan a menudo pero rara vez compran: Microsoft Clarity halló que alrededor de 1 de cada 500 sesiones de agentes de AI en 979 tiendas incluyó una compra detectada. El anuncio no explica cómo distingue Agent Journeys un fallo de un bloqueo que el minorista decidió aplicar."
+                "x": "Se están implementando nuevas integraciones con plataformas de comercio electrónico, como KONG a través de BigCommerce, SharkNinja con Salesforce y diversos comerciantes que usan Stripe. PayPal y WooCommerce llegarán después, y Shopify está ampliando el checkout UCP-powered en Google a todos los comerciantes elegibles de U.S., Canadá y Australia. Como UCP complementa la forma en que los agentes pueden navegar por la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas fiables, incluidas las Tasks en Gemini."
               }
             ]
           }
@@ -1087,121 +881,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
-          "body": "Botify Agent Journeys는 AI 에이전트가 막히는 지점을 재생한다.",
-          "mini_headline": "Botify AI 쇼핑 재생",
+          "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
+          "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
+          "mini_headline": "UCP 결제, YouTube Ads로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify는 오늘 Agent Journeys를 공개했다. 상품을 찾는 단계부터 결제를 시도하는 단계까지 AI 쇼핑 에이전트가 웹사이트에서 겪는 일을 리테일러에게 보여주는 도구다. 리테일러는 지원 에이전트가 수행한 세션을 재생하고, 에이전트가 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 처리할 수 있다. 목록에 오른 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
+                "x": "U.S. 전역의 모바일과 TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃을 도입해 Google Pay로 상품을 바로 살 수 있게 한다. 이제 새 탭을 열거나 결제 정보를 다시 입력하지 않고도 영상에서 상품을 본 순간 구매할 수 있다."
               },
               {
                 "t": "p",
-                "x": "아직 정식 출시된 것은 없다. Botify는 \"일부 리테일 고객\"부터 대기자 명단을 열었고, 가격이나 확대 출시 일정은 나오지 않았다. Botify에 따르면 일반적인 온라인 리테일러를 찾는 AI 어시스턴트 방문은 전년 대비 275% 늘었다."
+                "x": "Universal Commerce Protocol(UCP)은 업계와 함께 공동 개발한 개방형 표준이다. Google에서는 이미 Gemini 앱은 물론 Search의 AI Mode와 오가닉 상품 목록에도 적용돼 있다. Google 전반에서 수십만 개 브랜드가 이미 UCP를 쓰고 있다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "제품은 다섯 단계로 작동한다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 방문했고 각 방문이 성공했는지에 대한 보고, 각 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, 그리고 Botify 자동화를 통한 문제 해결이다."
+                "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 통해 YouTube Ads의 Demand Gen 및 Performance Max 캠페인 안에서 작동한다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
               },
               {
                 "t": "p",
-                "x": "최근 데이터를 보면 에이전트는 자주 방문하지만 구매는 드물다. Microsoft Clarity는 979개 쇼핑몰의 AI 에이전트 세션 약 500건 중 1건에서 구매가 감지됐다고 밝혔다. 발표문은 Agent Journeys가 오류와 리테일러가 일부러 적용한 차단을 어떻게 구분하는지 설명하지 않는다."
+                "x": "BigCommerce를 통한 KONG, Salesforce 기반의 SharkNinja, Stripe를 쓰는 여러 판매자 등 새로운 이커머스 플랫폼 연동이 순차 적용되고 있다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google에서의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 모든 적격 판매자로 확대한다. UCP는 에이전트가 소비자 대신 웹을 탐색하는 방식을 보완하므로, Gemini의 Tasks를 비롯해 신뢰할 수 있는 에이전트 경험을 여는 데 도움이 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェントの購買\nBotifyが経路を再生",
-          "body": "BotifyのAgent JourneysはAIエージェントが詰まる箇所を再生で示す。",
-          "mini_headline": "BotifyがAI買い物を再生",
+          "headline": "UCPのエージェント決済\nYouTube Adsに到達",
+          "body": "GoogleはU.S.のモバイルとTVのYouTube AdsでUCP決済を始めた。",
+          "mini_headline": "UCP決済がYouTube Adsに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botifyは本日、Agent Journeysを発表した。商品の検索から決済の試行まで、AIショッピングエージェントがウェブサイト上で何を経験しているかを小売事業者に示すツールだ。小売事業者は対応エージェントが実行したセッションを再生し、エージェントがどこでブロックされたかを確認したうえで、Botifyの自動化機能を使って問題に対処できる。対象リストの最初の二つのエージェントは、MetaのMuseとGrok Botである。"
+                "x": "U.S.全域のモバイルとTVのYouTube AdsにUniversal Commerce Protocol-poweredのチェックアウトを展開し、Google Payで商品を直接購入できるようにする。新しいタブを開いたり支払い情報を再入力したりせずに、動画で見たその瞬間に商品を購入できる。"
               },
               {
                 "t": "p",
-                "x": "一般提供はまだ始まっていない。Botifyは「一部の小売顧客」を皮切りにウェイティングリストを開設したが、価格も広範な提供時期も示されていない。Botifyによると、一般的なオンライン小売事業者へのAIアシスタントからの訪問は前年比275%増加した。"
+                "x": "Universal Commerce Protocol(UCP)は業界と共同開発したオープン標準だ。Googleではすでに、GeminiアプリのほかSearchのAI Modeやオーガニック商品リスティングにも導入されている。Google全体で数十万のブランドがすでにUCPを利用している。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "製品は五つの段階で動く。AIショッピングエージェントの識別（「エージェントが自らを名乗るにつれて追加していく」）、どのエージェントが訪れ、各訪問が成功したかの報告、各セッションの「最初の検索から最後のクリックまで」の再生、エージェントの目的と行き詰まった箇所をまとめたAI-generatedの要約、そしてBotifyの自動化による改善である。"
+                "x": "UCP-poweredのチェックアウトは、Google AdsとDisplay & Video 360を通じ、YouTube AdsのDemand GenおよびPerformance Maxキャンペーン内で機能する。商品はGoogle Merchant Centerのフィードから取得される。"
               },
               {
                 "t": "p",
-                "x": "最近のデータでは、エージェントは頻繁に訪れるもののほとんど購入しない。Microsoft Clarityによると、979店舗のAIエージェントセッションのうち、購入が検出されたのは約500件に1件だった。発表は、Agent Journeysが不具合と小売事業者が意図的に設けたブロックをどう見分けるのかには触れていない。"
+                "x": "BigCommerce経由のKONG、Salesforceを基盤とするSharkNinja、Stripeを使う各種販売事業者など、新たな電子商取引プラットフォームとの連携が展開されている。PayPalとWooCommerceが続き、ShopifyはGoogle上のUCP-poweredチェックアウトをU.S.、カナダ、オーストラリアのすべての対象販売事業者に拡大する。UCPはエージェントが消費者に代わってウェブを閲覧する仕組みを補完するため、GeminiのTasksを含む信頼性の高いエージェント体験の実現に役立つ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Botify回放AI代理\n在零售网站的购物路径",
-          "body": "Botify的Agent Journeys回放AI购物代理的浏览路径，找出销售受阻处。",
-          "mini_headline": "Botify回放AI购物代理",
+          "headline": "UCP智能体结账\n登陆YouTube Ads",
+          "body": "Google在U.S.的YouTube Ads移动端和TV上推出UCP智能体结账。",
+          "mini_headline": "UCP结账登陆YouTube Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify今天推出Agent Journeys，这款工具旨在向零售商展示AI购物代理在其网站上的经历，从查找商品到尝试结账。零售商可以回放受支持代理运行的会话，查看这些代理在哪里被拦截，再借助Botify的自动化功能处理问题。首批列入名单的两个代理是Meta的Muse和Grok Bot。"
+                "x": "我们正在U.S.全境的移动端和TV端YouTube Ads上推出Universal Commerce Protocol-powered结账功能，让你可以直接用Google Pay购买商品。现在，你在视频中看到商品的那一刻就能下单，无需打开新标签页或重新输入支付信息。"
               },
               {
                 "t": "p",
-                "x": "目前尚未全面开放。Botify已开放候补名单，先从“部分零售客户”开始；价格和更大范围上线的日期均未公布。据Botify称，AI助手对典型在线零售商的访问量同比增长275%。"
+                "x": "我们与业界共同开发了Universal Commerce Protocol（UCP）这一开放标准。在Google上，它已覆盖Gemini应用，以及Search中的AI Mode和自然商品列表。Google各平台上已有数十万个品牌在使用UCP。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "该产品分五个阶段运行：识别AI购物代理，“随着代理表明身份而不断增加”；报告哪些代理到访以及每次访问是否成功；“从第一次搜索到最后一次点击”回放每个会话；提供AI-generated摘要，说明代理的目标和卡住的位置；以及通过Botify的自动化进行修复。"
+                "x": "UCP-powered结账可通过Google Ads和Display & Video 360，在YouTube Ads的Demand Gen与Performance Max广告系列中使用。商品来自你的Google Merchant Center数据源。"
               },
               {
                 "t": "p",
-                "x": "近期数据显示，代理访问频繁但很少购买：Microsoft Clarity发现，在979家商店的AI代理会话中，约每500次中有1次检测到购买。公告并未说明Agent Journeys如何区分故障与零售商有意实施的拦截。"
+                "x": "新的电商平台集成正陆续上线，例如通过BigCommerce接入的KONG、基于Salesforce的SharkNinja，以及使用Stripe的多家商家。PayPal和WooCommerce将随后跟进，Shopify也正将Google上的UCP-powered结账扩展到U.S.、加拿大和澳大利亚的所有符合条件的商家。由于UCP与智能体代表消费者浏览网页的方式相辅相成，它有助于实现可靠的智能体体验，包括Gemini中的Tasks。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Botify reproduce cómo compran\nlos agentes de AI en tiendas",
-          "body": "Agent Journeys, de Botify, reproduce las rutas de los agentes de compra con AI para ver dónde se frenan las ventas.",
-          "mini_headline": "Botify reproduce compras con AI",
+          "headline": "El checkout agéntico de UCP\nllega a YouTube Ads",
+          "body": "Google lleva el checkout agéntico de UCP a YouTube Ads en móviles y TV en U.S., con BigCommerce, Salesforce y Stripe.",
+          "mini_headline": "El checkout de UCP llega a YouTube Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "Botify presentó hoy Agent Journeys, una herramienta diseñada para mostrar a los minoristas lo que experimentan los agentes de compra con AI en sus sitios web, desde encontrar un producto hasta intentar pagar. Los minoristas podrán reproducir las sesiones de los agentes compatibles, ver dónde fueron bloqueados y luego usar la automatización de Botify para resolver el problema. Los dos primeros agentes de la lista son Muse, de Meta, y Grok Bot."
+                "x": "Estamos implementando el checkout Universal Commerce Protocol-powered en YouTube Ads para móviles y TV en todo U.S., lo que permite comprar artículos directamente con Google Pay. Ahora puedes comprar productos en el momento en que los ves en los videos, sin abrir nuevas pestañas ni volver a introducir los datos de pago."
               },
               {
                 "t": "p",
-                "x": "Todavía no hay disponibilidad general. Botify abrió una lista de espera que empieza con \"clientes minoristas seleccionados\"; no hay precio ni fecha para una disponibilidad más amplia. Según Botify, las visitas de asistentes de AI al minorista en línea típico crecieron un 275% interanual."
+                "x": "Desarrollamos junto con la industria el Universal Commerce Protocol (UCP) como estándar abierto. En Google, ya incluye la app Gemini, así como AI Mode y las fichas orgánicas de productos en Search. Cientos de miles de marcas ya están activas en UCP en Google."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
               },
               {
                 "t": "p",
-                "x": "El producto funciona en cinco etapas: identificación de los agentes de compra con AI, \"añadiendo más a medida que los agentes se identifiquen\"; informes sobre qué agentes llegan y si cada visita tuvo éxito; reproducción de cada sesión \"desde la primera búsqueda hasta el último clic\"; un resumen AI-generated del objetivo del agente y del punto donde se atascó; y corrección mediante la automatización de Botify."
+                "x": "El checkout UCP-powered funciona en las campañas Demand Gen y Performance Max de YouTube Ads, a través de Google Ads y Display & Video 360. Los productos proceden de tu feed de Google Merchant Center."
               },
               {
                 "t": "p",
-                "x": "Datos recientes muestran que los agentes visitan a menudo pero rara vez compran: Microsoft Clarity halló que alrededor de 1 de cada 500 sesiones de agentes de AI en 979 tiendas incluyó una compra detectada. El anuncio no explica cómo distingue Agent Journeys un fallo de un bloqueo que el minorista decidió aplicar."
+                "x": "Se están implementando nuevas integraciones con plataformas de comercio electrónico, como KONG a través de BigCommerce, SharkNinja con Salesforce y diversos comerciantes que usan Stripe. PayPal y WooCommerce llegarán después, y Shopify está ampliando el checkout UCP-powered en Google a todos los comerciantes elegibles de U.S., Canadá y Australia. Como UCP complementa la forma en que los agentes pueden navegar por la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas fiables, incluidas las Tasks en Gemini."
               }
             ]
           }
@@ -1209,15 +1019,15 @@
       }
     },
     {
-      "id": "bigged-meta-creative-predict",
+      "id": "butlertill-agentic-buying",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
-      "body": "Bigged가 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 미리 점친다.",
-      "mini_headline": "Bigged의 Meta 광고 예측",
+      "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
+      "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
+      "mini_headline": "Butler/Till, 구매 20% 에이전트로",
       "tool": "Marketing",
-      "source": "AdExchanger",
-      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+      "source": "Digiday",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1225,173 +1035,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
           },
           {
             "t": "p",
-            "x": "AI 스타트업 Bigged는 2025년 여름 크리에이티브 에이전시로 출발했다. 지금은 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜 영상 광고가 Meta에 걸리기 전에 성과를 예측한다. 수요일에는 super{set}이 주도한 $1 million 규모 프리시드 투자를 발표했다."
+            "x": "이 직원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월이면 그 두 배를 에이전트에 넘길 계획이다."
           },
           {
             "t": "p",
-            "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged 자체 모델 Preflight-1에 올리면 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 잘 먹힐지 가려낸다. 이 모델은 $230 million 이상의 Meta 광고비로 학습했다. Bigged는 성과 좋은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 뽑아 후보 광고 수천 개를 만든다. 광고주에게는 그중 성과가 가장 좋은 수십 개가 돌아간다."
+            "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자의 동력으로 Model Context Protocol, 곧 MCP를 꼽았다. MCP 서버를 연 플랫폼이라면 따로 연동하지 않아도 에이전트가 구매할 수 있다는 얘기다. 대표 사례로는 Meta의 서버를 들었다."
           },
           {
             "t": "p",
-            "x": "Bigged는 Preflight-1이 브랜드 기준치보다 최소 1.6x 높은 성과를 예측한 브랜드하고만 일한다. 앞으로 모델은 Shopify 데이터까지 써서 고객 생애 가치 같은 지표에 미칠 영향도 예측할 계획이다."
+            "x": "내년 12월까지 구매의 오분의 일을 에이전트가 처리해도 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 잡는다."
           },
           {
             "t": "p",
-            "x": "CEO이자 공동 창업자 Zara Paul은 플랫폼이 타기팅과 입찰을 “해결”하면서 Meta 캠페인 설정에서 브랜드가 쥘 “유일한 레버”는 결국 크리에이티브가 될 것이라고 내다봤다. 다만 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”로 풀이했다."
+            "x": "손이 많이 가는 계획이다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 건 전부 사람에게 넘긴다. Butler/Till의 첫 에이전트 구매는 2025년 연말 시즌 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 진행됐고, DSP 수수료를 크게 줄였다. 뒤이어 iHeartMedia와 CTV, 디스플레이, 오디오 파일럿을 돌렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Bigged predicts how video ads\nwill perform on Meta",
-          "body": "Bigged trains models on brand context and past results to predict how a video ad will perform on Meta before it runs.",
-          "mini_headline": "Bigged scores Meta ads",
+          "headline": "Butler/Till hands a fifth\nof its buying to agents",
+          "body": "Butler/Till expects agents to run about 10% of its buying by January and 20% by December 2027, under human oversight.",
+          "mini_headline": "Butler/Till goes 20% agentic",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Bigged, an AI startup that initially began as a creative agency in the summer of 2025, now trains its models on brand context and historical performance to predict how a video ad will perform on Meta before it runs. On Wednesday, the company announced $1 million in pre-seed funding, led by super{set}."
+                "x": "Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December."
               },
               {
                 "t": "p",
-                "x": "A brand uploads its creative assets and past ads to Bigged's proprietary model, Preflight-1, which is trained on over $230 million of Meta ad spend and maps their components against historical performance to predict which variations will perform best. By splicing elements of high-performing ads and generating new content from brand guidelines, Bigged generates thousands of potential ads; the few dozen that perform best go back to the advertiser."
+                "x": "VP of channel activation Ryan Lammela said the investments were being driven by the Model Context Protocol, or MCP: every platform that opens an MCP server becomes somewhere an agent can buy without a bespoke integration. He singled out Meta’s server as the example."
               },
               {
                 "t": "p",
-                "x": "Bigged only works with brands where Preflight-1 predicts at least 1.6x performance compared to the brand's baseline. Future models will also use Shopify data to predict effects on metrics like lifetime value."
+                "x": "Even with a fifth of all its buying through agents by next December, he expects “most of our buying will still happen like the quote-unquote traditional way.” WPP doesn’t expect its buying agent to handle scaled buys until 2028 at the earliest."
               },
               {
                 "t": "p",
-                "x": "Eventually, creative will be “the only lever” brands have over their Meta campaign setup, CEO and co-founder Zara Paul predicts, as targeting and bidding are “solved” by the platforms. Yet clients are “always telling us to turn off the creative enhancements,” Paul said — “a concern about AI behaving autonomously.”"
+                "x": "The plan involves a lot of babysitting: agents pull in data every day and anything that looks off gets kicked to a person. Butler/Till’s first agentic buy, for brewer Geloso Beverage Group alongside Pubmatic, ran over the 2025 holidays and slashed DSP fees; pilots in CTV, display and audio with iHeartMedia followed."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
-          "body": "Bigged가 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 미리 점친다.",
-          "mini_headline": "Bigged의 Meta 광고 예측",
+          "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
+          "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
+          "mini_headline": "Butler/Till, 구매 20% 에이전트로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "AI 스타트업 Bigged는 2025년 여름 크리에이티브 에이전시로 출발했다. 지금은 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜 영상 광고가 Meta에 걸리기 전에 성과를 예측한다. 수요일에는 super{set}이 주도한 $1 million 규모 프리시드 투자를 발표했다."
+                "x": "이 직원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월이면 그 두 배를 에이전트에 넘길 계획이다."
               },
               {
                 "t": "p",
-                "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged 자체 모델 Preflight-1에 올리면 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 잘 먹힐지 가려낸다. 이 모델은 $230 million 이상의 Meta 광고비로 학습했다. Bigged는 성과 좋은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 뽑아 후보 광고 수천 개를 만든다. 광고주에게는 그중 성과가 가장 좋은 수십 개가 돌아간다."
+                "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자의 동력으로 Model Context Protocol, 곧 MCP를 꼽았다. MCP 서버를 연 플랫폼이라면 따로 연동하지 않아도 에이전트가 구매할 수 있다는 얘기다. 대표 사례로는 Meta의 서버를 들었다."
               },
               {
                 "t": "p",
-                "x": "Bigged는 Preflight-1이 브랜드 기준치보다 최소 1.6x 높은 성과를 예측한 브랜드하고만 일한다. 앞으로 모델은 Shopify 데이터까지 써서 고객 생애 가치 같은 지표에 미칠 영향도 예측할 계획이다."
+                "x": "내년 12월까지 구매의 오분의 일을 에이전트가 처리해도 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 잡는다."
               },
               {
                 "t": "p",
-                "x": "CEO이자 공동 창업자 Zara Paul은 플랫폼이 타기팅과 입찰을 “해결”하면서 Meta 캠페인 설정에서 브랜드가 쥘 “유일한 레버”는 결국 크리에이티브가 될 것이라고 내다봤다. 다만 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”로 풀이했다."
+                "x": "손이 많이 가는 계획이다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 건 전부 사람에게 넘긴다. Butler/Till의 첫 에이전트 구매는 2025년 연말 시즌 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 진행됐고, DSP 수수료를 크게 줄였다. 뒤이어 iHeartMedia와 CTV, 디스플레이, 오디오 파일럿을 돌렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bigged、動画広告の\nMeta成果を事前予測",
-          "body": "Biggedはブランド文脈と過去実績から、Meta動画広告の成果を配信前に予測する。",
-          "mini_headline": "BiggedがMeta広告を予測",
+          "headline": "Butler/Tillが\n購買五分の一をエージェントに",
+          "body": "Butler/Tillは購買の約10%を1月、20%を2027年末にエージェントへ移す。",
+          "mini_headline": "Butler/Till、20%をエージェントに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "2025年夏にクリエイティブエージェンシーとして始まったAIスタートアップのBiggedは現在、ブランドの文脈と過去の成果でモデルを学習させ、動画広告がMetaで配信される前にどのような成果を出すかを予測している。同社は水曜日、super{set}が主導した$1 million のプレシード資金調達を発表した。"
+                "x": "この従業員所有のエージェンシーでは、メディア購買の約10%を1月までに、12月までにはその倍をエージェントが担う見通しだ。"
               },
               {
                 "t": "p",
-                "x": "ブランドがクリエイティブ素材と過去の広告をBigged独自のモデル「Preflight-1」にアップロードすると、$230 million 超のMeta広告費で学習したこのモデルが各要素を過去の成果と照らし合わせ、どのバリエーションが最も成果を上げるかを予測する。成果の高い広告の要素をつなぎ合わせ、ブランドガイドラインから新しいコンテンツを生成することで、Biggedは数千もの広告案を生み出し、そのうち最も成果の良い数十本が広告主に戻される。"
+                "x": "チャネル・アクティベーション担当VPのRyan Lammelaによれば、投資を後押ししているのはModel Context Protocol、つまりMCPだ。MCPサーバーを公開するプラットフォームはどれも、個別の統合なしにエージェントが購買できる場になる。彼はその例としてMetaのサーバーを挙げた。"
               },
               {
                 "t": "p",
-                "x": "Biggedが取引するのは、Preflight-1がブランドの基準値に対して少なくとも1.6x の成果を予測するブランドに限られる。今後のモデルではShopifyのデータも使い、顧客生涯価値などの指標への影響を予測する。"
+                "x": "来年12月までに購買全体の五分の一をエージェント経由にしても、彼は「購買の大半は依然として、いわゆる従来のやり方で行われる」と見ている。WPPは、自社の購買エージェントが大規模な買い付けを担うのは早くても2028年になると見込んでいる。"
               },
               {
                 "t": "p",
-                "x": "CEO兼共同創業者のZara Paulは、ターゲティングと入札がプラットフォームによって「解決」されるにつれ、最終的にはクリエイティブがブランドにとってMetaキャンペーン設定における「唯一のレバー」になると予測する。一方で、顧客は「いつもクリエイティブの強化機能をオフにするよう求めてくる」とPaulは述べ、それは「AIが自律的に動くことへの懸念」だという。"
+                "x": "この計画には多くの見守りが伴う。エージェントは毎日データを取り込み、おかしく見えるものはすべて人間に回される。Butler/Tillにとって初のエージェント購買は、ビール会社Geloso Beverage Group向けにPubmaticと組んで2025年のホリデーシーズンに実施され、DSP手数料を大幅に削減した。その後、iHeartMediaとのCTV、ディスプレイ、オーディオでのパイロットが続いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bigged预测视频广告\n在Meta上的表现",
-          "body": "Bigged用品牌背景和过往成效训练模型，在投放前预测Meta视频广告表现。",
-          "mini_headline": "Bigged预测Meta广告",
+          "headline": "Butler/Till\n五分之一采购交给智能体",
+          "body": "Butler/Till计划人工监督下，1月约10%、2027年12月达20%采购交智能体。",
+          "mini_headline": "Butler/Till两成采购交给智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Bigged是一家AI初创公司，最初于2025年夏天以创意代理商起步，如今用品牌背景和历史表现数据训练模型，在视频广告于Meta投放前预测其表现。该公司周三宣布完成由super{set}领投的$1 million 种子前轮融资。"
+                "x": "这家员工持股的代理商预计，到1月约10%的媒体采购将由智能体处理，到12月这一比例将翻倍。"
               },
               {
                 "t": "p",
-                "x": "品牌将创意素材和过往广告上传至Bigged的自有模型Preflight-1。该模型基于超过$230 million 的Meta广告支出训练，会将这些素材的组成部分与历史表现对照，预测哪些变体表现最好。通过拼接高效广告的元素并依据品牌规范生成新内容，Bigged会生成数千条备选广告，其中表现最好的几十条交还给广告主。"
+                "x": "渠道激活副总裁（VP）Ryan Lammela表示，推动这些投资的是Model Context Protocol，即MCP：每个开放MCP服务器的平台，都会成为智能体无需定制集成即可采购的地方。他特别以Meta的服务器为例。"
               },
               {
                 "t": "p",
-                "x": "Bigged只与Preflight-1预测其表现至少达到品牌基准1.6x 的品牌合作。未来的模型还将使用Shopify数据，预测对客户终身价值等指标的影响。"
+                "x": "即便到明年12月有五分之一的采购通过智能体完成，他仍预计“我们大部分的采购仍会以所谓的传统方式进行”。WPP预计其采购智能体最早也要到2028年才能处理规模化采购。"
               },
               {
                 "t": "p",
-                "x": "CEO兼联合创始人Zara Paul预测，随着定向和出价被平台“解决”，创意最终将成为品牌在Meta广告活动设置中“唯一的杠杆”。但Paul表示，客户“总是让我们关掉创意增强功能”——“这是对AI自主行事的担忧。”"
+                "x": "这一计划需要大量看护：智能体每天拉取数据，任何看起来不对劲的情况都会转交给人处理。Butler/Till首次智能体采购是与Pubmatic合作，为啤酒商Geloso Beverage Group在2025年假日季开展的，大幅削减了DSP费用；随后又与iHeartMedia在CTV、展示和音频领域进行了试点。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Bigged predice el rendimiento\nde anuncios de video en Meta",
-          "body": "Bigged usa el contexto de marca y resultados pasados para predecir cómo rendirá un video publicitario en Meta.",
-          "mini_headline": "Bigged puntúa anuncios de Meta",
+          "headline": "Butler/Till cede una quinta\nparte de sus compras a agentes",
+          "body": "Butler/Till prevé que agentes hagan cerca del 10% de sus compras en enero y el 20% en diciembre de 2027.",
+          "mini_headline": "Butler/Till apuesta un 20% a agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Bigged, una startup de AI que empezó como agencia creativa en el verano de 2025, entrena ahora sus modelos con el contexto de marca y el rendimiento histórico para predecir cómo funcionará un anuncio de video en Meta antes de publicarse. El miércoles, la empresa anunció una ronda pre-seed de $1 million liderada por super{set}."
+                "x": "Los agentes deberían gestionar cerca del 10% de las compras de medios de la agencia, propiedad de sus empleados, para enero, y el doble para diciembre."
               },
               {
                 "t": "p",
-                "x": "Una marca sube sus recursos creativos y anuncios anteriores a Preflight-1, el modelo propio de Bigged, entrenado con más de $230 million de inversión publicitaria en Meta, que contrasta sus componentes con el rendimiento histórico para predecir qué variaciones funcionarán mejor. Combinando elementos de anuncios de alto rendimiento y generando contenido nuevo a partir de las pautas de marca, Bigged genera miles de anuncios posibles; las pocas decenas que mejor rinden vuelven al anunciante."
+                "x": "El VP de activación de canales, Ryan Lammela, dijo que las inversiones están impulsadas por el Model Context Protocol, o MCP: cada plataforma que abre un servidor MCP se convierte en un lugar donde un agente puede comprar sin una integración a medida. Puso como ejemplo el servidor de Meta."
               },
               {
                 "t": "p",
-                "x": "Bigged solo trabaja con marcas para las que Preflight-1 predice al menos 1.6x de rendimiento frente a la referencia de la marca. Los futuros modelos usarán también datos de Shopify para predecir efectos en métricas como el valor de vida del cliente."
+                "x": "Incluso con una quinta parte de todas sus compras realizadas por agentes para el próximo diciembre, espera que “la mayor parte de nuestras compras siga haciéndose de la forma, entre comillas, tradicional”. WPP no prevé que su agente de compras gestione compras a escala hasta 2028 como pronto."
               },
               {
                 "t": "p",
-                "x": "Con el tiempo, lo creativo será “la única palanca” que tengan las marcas en la configuración de sus campañas de Meta, predice Zara Paul, CEO y parte del equipo fundador, ya que la segmentación y las pujas quedarán “resueltas” por las plataformas. Aun así, los clientes “siempre nos piden que desactivemos las mejoras creativas”, dijo Paul: “una preocupación por que la AI actúe de forma autónoma”."
+                "x": "El plan requiere mucha vigilancia: los agentes recopilan datos a diario y todo lo que parece anómalo se deriva a una persona. La primera compra agéntica de Butler/Till, para la cervecera Geloso Beverage Group junto con Pubmatic, se realizó durante las fiestas de 2025 y redujo drásticamente las comisiones de DSP; después llegaron pilotos en CTV, display y audio con iHeartMedia."
               }
             ]
           }
@@ -1399,121 +1209,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
-          "body": "Bigged는 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 예측한다.",
-          "mini_headline": "Bigged의 Meta 광고 예측",
+          "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
+          "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
+          "mini_headline": "Butler/Till, 구매 20% 에이전트로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "2025년 여름 크리에이티브 에이전시로 출발한 AI 스타트업 Bigged는 이제 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜, 영상 광고가 Meta에서 집행되기 전에 어떤 성과를 낼지 예측한다. 회사는 수요일 super{set}이 주도한 $1 million 규모의 프리시드 투자를 발표했다."
+                "x": "이 종업원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월까지는 그 두 배를 에이전트에 맡길 계획이다."
               },
               {
                 "t": "p",
-                "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged의 자체 모델 Preflight-1에 올리면, $230 million 이상의 Meta 광고비로 학습한 이 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 좋은 성과를 낼지 예측한다. Bigged는 성과가 높은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 만들어 수천 개의 후보 광고를 생성하며, 이 중 성과가 가장 좋은 수십 개가 광고주에게 돌아간다."
+                "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자를 이끄는 것이 Model Context Protocol, 즉 MCP라고 말했다. MCP 서버를 여는 플랫폼은 모두 별도 연동 없이 에이전트가 구매할 수 있는 곳이 된다는 것이다. 그는 대표적인 예로 Meta의 서버를 꼽았다."
               },
               {
                 "t": "p",
-                "x": "Bigged는 Preflight-1이 브랜드 기준치 대비 최소 1.6x 성과를 예측하는 브랜드와만 일한다. 향후 모델은 Shopify 데이터도 활용해 고객 생애 가치 같은 지표에 미칠 영향을 예측할 예정이다."
+                "x": "내년 12월까지 전체 구매의 오분의 일을 에이전트로 처리하더라도, 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 예상한다."
               },
               {
                 "t": "p",
-                "x": "CEO이자 공동 창업자인 Zara Paul은 타기팅과 입찰이 플랫폼에 의해 “해결”되면서 결국 크리에이티브가 브랜드가 Meta 캠페인 설정에서 쥘 수 있는 “유일한 레버”가 될 것이라고 내다봤다. 그러나 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”라고 말했다."
+                "x": "이 계획에는 손이 많이 간다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 것은 모두 사람에게 넘어간다. Butler/Till의 첫 에이전트 구매는 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 2025년 연말 시즌에 진행됐고 DSP 수수료를 크게 줄였다. 이후 iHeartMedia와 함께한 CTV, 디스플레이, 오디오 파일럿이 이어졌다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bigged、動画広告の\nMeta成果を事前予測",
-          "body": "Biggedはブランド文脈と過去実績から、Meta動画広告の成果を配信前に予測する。",
-          "mini_headline": "BiggedがMeta広告を予測",
+          "headline": "Butler/Tillが\n購買五分の一をエージェントに",
+          "body": "Butler/Tillは購買の約10%を1月、20%を2027年末にエージェントへ移す。",
+          "mini_headline": "Butler/Till、20%をエージェントに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "2025年夏にクリエイティブエージェンシーとして始まったAIスタートアップのBiggedは現在、ブランドの文脈と過去の成果でモデルを学習させ、動画広告がMetaで配信される前にどのような成果を出すかを予測している。同社は水曜日、super{set}が主導した$1 million のプレシード資金調達を発表した。"
+                "x": "この従業員所有のエージェンシーでは、メディア購買の約10%を1月までに、12月までにはその倍をエージェントが担う見通しだ。"
               },
               {
                 "t": "p",
-                "x": "ブランドがクリエイティブ素材と過去の広告をBigged独自のモデル「Preflight-1」にアップロードすると、$230 million 超のMeta広告費で学習したこのモデルが各要素を過去の成果と照らし合わせ、どのバリエーションが最も成果を上げるかを予測する。成果の高い広告の要素をつなぎ合わせ、ブランドガイドラインから新しいコンテンツを生成することで、Biggedは数千もの広告案を生み出し、そのうち最も成果の良い数十本が広告主に戻される。"
+                "x": "チャネル・アクティベーション担当VPのRyan Lammelaによれば、投資を後押ししているのはModel Context Protocol、つまりMCPだ。MCPサーバーを公開するプラットフォームはどれも、個別の統合なしにエージェントが購買できる場になる。彼はその例としてMetaのサーバーを挙げた。"
               },
               {
                 "t": "p",
-                "x": "Biggedが取引するのは、Preflight-1がブランドの基準値に対して少なくとも1.6x の成果を予測するブランドに限られる。今後のモデルではShopifyのデータも使い、顧客生涯価値などの指標への影響を予測する。"
+                "x": "来年12月までに購買全体の五分の一をエージェント経由にしても、彼は「購買の大半は依然として、いわゆる従来のやり方で行われる」と見ている。WPPは、自社の購買エージェントが大規模な買い付けを担うのは早くても2028年になると見込んでいる。"
               },
               {
                 "t": "p",
-                "x": "CEO兼共同創業者のZara Paulは、ターゲティングと入札がプラットフォームによって「解決」されるにつれ、最終的にはクリエイティブがブランドにとってMetaキャンペーン設定における「唯一のレバー」になると予測する。一方で、顧客は「いつもクリエイティブの強化機能をオフにするよう求めてくる」とPaulは述べ、それは「AIが自律的に動くことへの懸念」だという。"
+                "x": "この計画には多くの見守りが伴う。エージェントは毎日データを取り込み、おかしく見えるものはすべて人間に回される。Butler/Tillにとって初のエージェント購買は、ビール会社Geloso Beverage Group向けにPubmaticと組んで2025年のホリデーシーズンに実施され、DSP手数料を大幅に削減した。その後、iHeartMediaとのCTV、ディスプレイ、オーディオでのパイロットが続いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bigged预测视频广告\n在Meta上的表现",
-          "body": "Bigged用品牌背景和过往成效训练模型，在投放前预测Meta视频广告表现。",
-          "mini_headline": "Bigged预测Meta广告",
+          "headline": "Butler/Till\n五分之一采购交给智能体",
+          "body": "Butler/Till计划人工监督下，1月约10%、2027年12月达20%采购交智能体。",
+          "mini_headline": "Butler/Till两成采购交给智能体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Bigged是一家AI初创公司，最初于2025年夏天以创意代理商起步，如今用品牌背景和历史表现数据训练模型，在视频广告于Meta投放前预测其表现。该公司周三宣布完成由super{set}领投的$1 million 种子前轮融资。"
+                "x": "这家员工持股的代理商预计，到1月约10%的媒体采购将由智能体处理，到12月这一比例将翻倍。"
               },
               {
                 "t": "p",
-                "x": "品牌将创意素材和过往广告上传至Bigged的自有模型Preflight-1。该模型基于超过$230 million 的Meta广告支出训练，会将这些素材的组成部分与历史表现对照，预测哪些变体表现最好。通过拼接高效广告的元素并依据品牌规范生成新内容，Bigged会生成数千条备选广告，其中表现最好的几十条交还给广告主。"
+                "x": "渠道激活副总裁（VP）Ryan Lammela表示，推动这些投资的是Model Context Protocol，即MCP：每个开放MCP服务器的平台，都会成为智能体无需定制集成即可采购的地方。他特别以Meta的服务器为例。"
               },
               {
                 "t": "p",
-                "x": "Bigged只与Preflight-1预测其表现至少达到品牌基准1.6x 的品牌合作。未来的模型还将使用Shopify数据，预测对客户终身价值等指标的影响。"
+                "x": "即便到明年12月有五分之一的采购通过智能体完成，他仍预计“我们大部分的采购仍会以所谓的传统方式进行”。WPP预计其采购智能体最早也要到2028年才能处理规模化采购。"
               },
               {
                 "t": "p",
-                "x": "CEO兼联合创始人Zara Paul预测，随着定向和出价被平台“解决”，创意最终将成为品牌在Meta广告活动设置中“唯一的杠杆”。但Paul表示，客户“总是让我们关掉创意增强功能”——“这是对AI自主行事的担忧。”"
+                "x": "这一计划需要大量看护：智能体每天拉取数据，任何看起来不对劲的情况都会转交给人处理。Butler/Till首次智能体采购是与Pubmatic合作，为啤酒商Geloso Beverage Group在2025年假日季开展的，大幅削减了DSP费用；随后又与iHeartMedia在CTV、展示和音频领域进行了试点。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Bigged predice el rendimiento\nde anuncios de video en Meta",
-          "body": "Bigged usa el contexto de marca y resultados pasados para predecir cómo rendirá un video publicitario en Meta.",
-          "mini_headline": "Bigged puntúa anuncios de Meta",
+          "headline": "Butler/Till cede una quinta\nparte de sus compras a agentes",
+          "body": "Butler/Till prevé que agentes hagan cerca del 10% de sus compras en enero y el 20% en diciembre de 2027.",
+          "mini_headline": "Butler/Till apuesta un 20% a agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
               },
               {
                 "t": "p",
-                "x": "Bigged, una startup de AI que empezó como agencia creativa en el verano de 2025, entrena ahora sus modelos con el contexto de marca y el rendimiento histórico para predecir cómo funcionará un anuncio de video en Meta antes de publicarse. El miércoles, la empresa anunció una ronda pre-seed de $1 million liderada por super{set}."
+                "x": "Los agentes deberían gestionar cerca del 10% de las compras de medios de la agencia, propiedad de sus empleados, para enero, y el doble para diciembre."
               },
               {
                 "t": "p",
-                "x": "Una marca sube sus recursos creativos y anuncios anteriores a Preflight-1, el modelo propio de Bigged, entrenado con más de $230 million de inversión publicitaria en Meta, que contrasta sus componentes con el rendimiento histórico para predecir qué variaciones funcionarán mejor. Combinando elementos de anuncios de alto rendimiento y generando contenido nuevo a partir de las pautas de marca, Bigged genera miles de anuncios posibles; las pocas decenas que mejor rinden vuelven al anunciante."
+                "x": "El VP de activación de canales, Ryan Lammela, dijo que las inversiones están impulsadas por el Model Context Protocol, o MCP: cada plataforma que abre un servidor MCP se convierte en un lugar donde un agente puede comprar sin una integración a medida. Puso como ejemplo el servidor de Meta."
               },
               {
                 "t": "p",
-                "x": "Bigged solo trabaja con marcas para las que Preflight-1 predice al menos 1.6x de rendimiento frente a la referencia de la marca. Los futuros modelos usarán también datos de Shopify para predecir efectos en métricas como el valor de vida del cliente."
+                "x": "Incluso con una quinta parte de todas sus compras realizadas por agentes para el próximo diciembre, espera que “la mayor parte de nuestras compras siga haciéndose de la forma, entre comillas, tradicional”. WPP no prevé que su agente de compras gestione compras a escala hasta 2028 como pronto."
               },
               {
                 "t": "p",
-                "x": "Con el tiempo, lo creativo será “la única palanca” que tengan las marcas en la configuración de sus campañas de Meta, predice Zara Paul, CEO y parte del equipo fundador, ya que la segmentación y las pujas quedarán “resueltas” por las plataformas. Aun así, los clientes “siempre nos piden que desactivemos las mejoras creativas”, dijo Paul: “una preocupación por que la AI actúe de forma autónoma”."
+                "x": "El plan requiere mucha vigilancia: los agentes recopilan datos a diario y todo lo que parece anómalo se deriva a una persona. La primera compra agéntica de Butler/Till, para la cervecera Geloso Beverage Group junto con Pubmatic, se realizó durante las fiestas de 2025 y redujo drásticamente las comisiones de DSP; después llegaron pilotos en CTV, display y audio con iHeartMedia."
               }
             ]
           }
@@ -1521,15 +1331,15 @@
       }
     },
     {
-      "id": "google-search-research-ads-pilot",
+      "id": "profound-coding-agent-marketing",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Search\n초기 탐색용 광고 시험",
-      "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 밝혔다.",
-      "mini_headline": "Google 탐색 광고 시범",
+      "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
+      "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
+      "mini_headline": "코딩 에이전트 대상 마케팅",
       "tool": "Marketing",
-      "source": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "source": "AdExchanger",
+      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1537,179 +1347,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+            "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
           },
           {
             "t": "p",
-            "x": "Google이 최근 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. Search와 광고를 총괄하는 Google 임원 Nick Fox가 밝힌 내용이다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"라며 Google에 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+            "x": "B2A(business-to-agent) 마케팅이라는 새 용어가 나왔다. 사람 대신 최종 구매를 하는 AI 에이전트에 닿아 그 선택을 움직이려는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드를 짜면서 어떤 도구를 쓸지 스스로 정하기도 한다."
           },
           {
             "t": "p",
-            "x": "Fox가 설명한 단계는 둘이다. 우선 Google이 AI Overviews와 AI Mode 같은 \"그 전환의 사용자 측면\"을 이끈다. 두 번째는 \"결국 수익화 전환에 더 가까운 것\"이고 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-            "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+            "x": "AI 마케팅 플랫폼 Profound는 목요일 Coding Agent Experience를 발표했다. 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음이다."
           },
           {
             "t": "p",
-            "x": "이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 뜨는지, 어떤 광고주가 참여하는지는 Fox가 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정만으로 AI Overviews와 AI Mode에 노출될 수 있다."
+            "x": "Head of Product Joey Loi에 따르면 AEO에서는 사용자 리뷰와 소셜 미디어 댓글의 영향력이 크지만, 코딩 에이전트는 대체로 기업이 직접 낸 개발자 문서를 더 무겁게 본다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”) 네 가지 지표를 평가한다."
+          },
+          {
+            "t": "p",
+            "x": "Profound는 라이선스 패널로 확보해 업종별로 나눈 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google tests ads for early\nresearch questions in Search",
-          "body": "Google's Nick Fox confirms a pilot of a new ad type built for early-stage research questions in AI search.",
-          "mini_headline": "Google pilots research ads",
+          "headline": "Profound wants software\nmarketed to coding agents",
+          "body": "Profound pitches vendors a way to see why coding agents pick or skip their tools, marketing to agents, not just humans.",
+          "mini_headline": "Marketing to coding agents",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Google started piloting ads for early research questions in Search in the past couple of weeks, according to Nick Fox, the Google executive over Search and ads. Speaking at Fortune Brainstorm AI on Dec. 7, he said the pilot is in \"early stages\" and that Google has \"never really had an ad product in search at the discovery level.\""
+                "x": "Welcome to the lexicon, B2A – or business-to-agent – marketing: reaching and influencing AI agents who are making the final purchase in place of a human. Coding agents like Claude Code and OpenAI Codex can autonomously decide which tools to use in the process of code development."
               },
               {
                 "t": "p",
-                "x": "Fox described two phases: first Google drives \"the user side of that transition,\" as with AI Overviews and AI Mode; the second \"ends up being more of the monetization transition\" and \"will take some time.\" Rather than \"slap them on AI and kind of hope for the best,\" Google wants to \"reinvent the advertising experience.\""
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Google's May 2026 example of a Conversational Discovery ad in AI Mode. Source: Google."
+                "x": "On Thursday, AI marketing platform Profound announced a set of capabilities called Coding Agent Experience to help software companies determine when and why their tools are – and aren’t – being selected by coding agents."
               },
               {
                 "t": "p",
-                "x": "Fox didn't say whether the pilot uses the Conversational Discovery format, where its ads appear or which advertisers are in it. Existing Search, Shopping and Performance Max campaigns are already eligible to serve in AI Overviews and AI Mode by default."
+                "x": "While user reviews and social media comments hold sway in AEO, coding agents generally weigh developer documentation from first-party sources more heavily, said Head of Product Joey Loi. Coding Agent Experience assesses four metrics: presence, recommendation, alternative and negative sentiment (“rejected”)."
+              },
+              {
+                "t": "p",
+                "x": "Profound analyzes prompt data accessed through licensed panels and categorized by industry. “The more that your content or documentation speaks to exactly what the agent or the customer wants,” said Loi, “the easier it is for them to go understand you and reference your content.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google Search\n초기 탐색용 광고 시험",
-          "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 밝혔다.",
-          "mini_headline": "Google 탐색 광고 시범",
+          "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
+          "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
+          "mini_headline": "코딩 에이전트 대상 마케팅",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Google이 최근 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. Search와 광고를 총괄하는 Google 임원 Nick Fox가 밝힌 내용이다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"라며 Google에 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+                "x": "B2A(business-to-agent) 마케팅이라는 새 용어가 나왔다. 사람 대신 최종 구매를 하는 AI 에이전트에 닿아 그 선택을 움직이려는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드를 짜면서 어떤 도구를 쓸지 스스로 정하기도 한다."
               },
               {
                 "t": "p",
-                "x": "Fox가 설명한 단계는 둘이다. 우선 Google이 AI Overviews와 AI Mode 같은 \"그 전환의 사용자 측면\"을 이끈다. 두 번째는 \"결국 수익화 전환에 더 가까운 것\"이고 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+                "x": "AI 마케팅 플랫폼 Profound는 목요일 Coding Agent Experience를 발표했다. 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음이다."
               },
               {
                 "t": "p",
-                "x": "이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 뜨는지, 어떤 광고주가 참여하는지는 Fox가 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정만으로 AI Overviews와 AI Mode에 노출될 수 있다."
+                "x": "Head of Product Joey Loi에 따르면 AEO에서는 사용자 리뷰와 소셜 미디어 댓글의 영향력이 크지만, 코딩 에이전트는 대체로 기업이 직접 낸 개발자 문서를 더 무겁게 본다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”) 네 가지 지표를 평가한다."
+              },
+              {
+                "t": "p",
+                "x": "Profound는 라이선스 패널로 확보해 업종별로 나눈 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleがSearchで\n初期調査向け広告を試験",
-          "body": "GoogleのNick Foxが、AI検索の初期調査向け新広告の試験運用を認めた。",
-          "mini_headline": "Googleが調査向け広告を試験",
+          "headline": "Profound、ソフトを\nコーディングエージェントへ",
+          "body": "Profoundは、コーディングエージェントがツールを選ぶ・選ばない理由を可視化する。",
+          "mini_headline": "コーディングエージェントへのマーケティング",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "GoogleでSearchと広告を統括する幹部のNick Foxによると、Googleはここ数週間でSearchにおいて初期の調査段階の質問向け広告の試験運用を始めた。Dec. 7にFortune Brainstorm AIで登壇した同氏は、試験は「初期段階」にあり、Googleには「発見の段階で機能する検索広告商品がこれまで実質的になかった」と語った。"
+                "x": "新語B2A(business-to-agent)マーケティングの登場だ。人間に代わって最終的な購入を行うAIエージェントにリーチし、影響を与えることを指す。Claude CodeやOpenAI Codexのようなコーディングエージェントは、コード開発の過程でどのツールを使うかを自律的に決めることができる。"
               },
               {
                 "t": "p",
-                "x": "Foxは二つの段階を説明した。まずGoogleは、AI OverviewsやAI Modeのように「その移行のユーザー側」を推進する。二つ目は「むしろ収益化の移行」となり、「しばらく時間がかかる」という。Googleは「AIに広告を貼り付けてうまくいくことを願う」のではなく、「広告体験を再発明したい」としている。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "GoogleがMay 2026に示した、AI ModeにおけるConversational Discovery広告の例。出典：Google。"
+                "x": "木曜日、AIマーケティングプラットフォームのProfoundは、ソフトウェア企業が自社ツールがいつ、なぜコーディングエージェントに選ばれる(あるいは選ばれない)のかを把握できるよう支援する機能群「Coding Agent Experience」を発表した。"
               },
               {
                 "t": "p",
-                "x": "Foxは、試験がConversational Discovery形式を使っているのか、広告がどこに表示されるのか、どの広告主が参加しているのかは明かさなかった。既存のSearch、Shopping、Performance Maxキャンペーンは、すでにデフォルトでAI OverviewsとAI Modeに配信される対象となっている。"
+                "x": "AEOではユーザーレビューやソーシャルメディアのコメントが大きな影響力を持つが、コーディングエージェントは一般にファーストパーティの開発者ドキュメントをより重視すると、Head of ProductのJoey Loiは述べた。Coding Agent Experienceは、プレゼンス、レコメンデーション、代替、ネガティブな評価(“rejected”)の四つの指標を評価する。"
+              },
+              {
+                "t": "p",
+                "x": "Profoundは、ライセンスを受けたパネルを通じて取得し業界別に分類したプロンプトデータを分析する。「コンテンツやドキュメントがエージェントや顧客の求めるものに的確に応えているほど、彼らはあなたを理解し、あなたのコンテンツを参照しやすくなる」とLoiは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google在Search中\n试点早期研究类广告",
-          "body": "Google的Nick Fox证实，正试点一种面向AI搜索早期研究问题的新广告。",
-          "mini_headline": "Google试点研究类广告",
+          "headline": "Profound主张\n向编程智能体营销软件",
+          "body": "Profound帮厂商看清编程智能体为何选用或弃用其工具，面向智能体而非只面向人营销。",
+          "mini_headline": "向编程智能体营销",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "据负责Search和广告业务的Google高管Nick Fox介绍，Google在过去几周开始在Search中试点面向早期研究问题的广告。他于Dec. 7在Fortune Brainstorm AI上表示，该试点处于“早期阶段”，而Google“在搜索中从未真正有过发现层面的广告产品”。"
+                "x": "欢迎认识这个新词：B2A，即business-to-agent营销——触达并影响那些代替人类做出最终购买决定的AI智能体。Claude Code和OpenAI Codex等编程智能体可以在代码开发过程中自主决定使用哪些工具。"
               },
               {
                 "t": "p",
-                "x": "Fox描述了两个阶段：首先，Google推动“这一转变的用户侧”，如AI Overviews和AI Mode；第二阶段“最终更多是变现转型”，并且“需要一些时间”。Google不想“把广告贴到AI上然后听天由命”，而是希望“重塑广告体验”。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Google于May 2026展示的AI Mode中Conversational Discovery广告示例。来源：Google。"
+                "x": "周四，AI营销平台Profound发布了一组名为Coding Agent Experience的功能，帮助软件公司判断自家工具何时、为何被编程智能体选中——或未被选中。"
               },
               {
                 "t": "p",
-                "x": "Fox没有说明此次试点是否采用Conversational Discovery格式、广告出现在哪里，以及有哪些广告主参与。现有的Search、Shopping和Performance Max广告系列默认已可在AI Overviews和AI Mode中投放。"
+                "x": "产品负责人（Head of Product）Joey Loi表示，在AEO中用户评论和社交媒体评论影响很大，但编程智能体通常更看重第一方来源的开发者文档。Coding Agent Experience评估四项指标：出现率、推荐、替代以及负面情绪（“rejected”）。"
+              },
+              {
+                "t": "p",
+                "x": "Profound分析通过授权样本库获取、并按行业分类的提示词数据。“你的内容或文档越是精准对应智能体或客户的需求，”Loi说，“他们就越容易理解你并引用你的内容。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba anuncios en Search\npara consultas de investigación",
-          "body": "Nick Fox, de Google, confirma la prueba de un nuevo anuncio para consultas iniciales en la búsqueda con AI.",
-          "mini_headline": "Google prueba anuncios de investigación",
+          "headline": "Profound quiere vender software\na los agentes de programación",
+          "body": "Profound ofrece a los proveedores ver por qué los agentes de programación eligen o descartan sus herramientas.",
+          "mini_headline": "Marketing para agentes de programación",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Google empezó a probar en las últimas semanas anuncios para consultas de investigación en fase inicial en Search, según Nick Fox, el directivo de Google a cargo de Search y de los anuncios. En su intervención en Fortune Brainstorm AI el Dec. 7, dijo que la prueba está en \"fases iniciales\" y que Google \"nunca ha tenido realmente un producto publicitario en la búsqueda en el nivel de descubrimiento\"."
+                "x": "Bienvenido al léxico, el marketing B2A, o business-to-agent: llegar a los agentes de AI que hacen la compra final en lugar de una persona e influir en ellos. Agentes de programación como Claude Code y OpenAI Codex pueden decidir de forma autónoma qué herramientas usar durante el desarrollo de código."
               },
               {
                 "t": "p",
-                "x": "Fox describió dos fases: primero, Google impulsa \"el lado del usuario de esa transición\", como con AI Overviews y AI Mode; la segunda \"acaba siendo más bien la transición de la monetización\" y \"llevará algo de tiempo\". En lugar de \"pegarlos sobre la AI y esperar lo mejor\", Google quiere \"reinventar la experiencia publicitaria\"."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Ejemplo de Google de May 2026 de un anuncio Conversational Discovery en AI Mode. Fuente: Google."
+                "x": "El jueves, la plataforma de marketing con AI Profound anunció un conjunto de funciones llamado Coding Agent Experience para ayudar a las empresas de software a determinar cuándo y por qué sus herramientas son —y no son— seleccionadas por los agentes de programación."
               },
               {
                 "t": "p",
-                "x": "Fox no dijo si la prueba usa el formato Conversational Discovery, dónde aparecen sus anuncios ni qué anunciantes participan. Las campañas existentes de Search, Shopping y Performance Max ya pueden publicarse por defecto en AI Overviews y AI Mode."
+                "x": "Aunque las reseñas de usuarios y los comentarios en redes sociales tienen peso en AEO, los agentes de programación suelen dar más importancia a la documentación para desarrolladores de fuentes propias, según Joey Loi, Head of Product. Coding Agent Experience evalúa cuatro métricas: presencia, recomendación, alternativa y sentimiento negativo (“rejected”)."
+              },
+              {
+                "t": "p",
+                "x": "Profound analiza datos de prompts obtenidos a través de paneles con licencia y clasificados por sector. “Cuanto más responda tu contenido o tu documentación exactamente a lo que quiere el agente o el cliente”, dijo Loi, “más fácil les resulta entenderte y citar tu contenido”."
               }
             ]
           }
@@ -1717,125 +1521,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google Search\n초기 탐색용 광고 시험",
-          "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 확인했다.",
-          "mini_headline": "Google 탐색 광고 시범",
+          "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
+          "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
+          "mini_headline": "코딩 에이전트 대상 마케팅",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Google에서 Search와 광고를 총괄하는 임원 Nick Fox에 따르면, Google은 지난 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"이며 Google에는 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+                "x": "새 용어 B2A(business-to-agent) 마케팅이 등장했다. 사람 대신 최종 구매를 하는 AI 에이전트에 도달하고 영향을 미치는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드 개발 과정에서 어떤 도구를 쓸지 스스로 결정할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Fox는 두 단계를 설명했다. 먼저 Google은 AI Overviews와 AI Mode처럼 \"그 전환의 사용자 측면\"을 이끌고, 두 번째 단계는 \"결국 수익화 전환에 더 가까운 것\"으로 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+                "x": "목요일 AI 마케팅 플랫폼 Profound는 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음 Coding Agent Experience를 발표했다."
               },
               {
                 "t": "p",
-                "x": "Fox는 이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 노출되는지, 어떤 광고주가 참여하는지는 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정으로 AI Overviews와 AI Mode에 노출될 수 있다."
+                "x": "AEO에서는 사용자 리뷰와 소셜 미디어 댓글이 큰 영향력을 갖지만, 코딩 에이전트는 대체로 자사 공식 출처의 개발자 문서에 더 큰 비중을 둔다고 Head of Product Joey Loi는 말했다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”)의 네 가지 지표를 평가한다."
+              },
+              {
+                "t": "p",
+                "x": "Profound는 라이선스 패널로 확보해 업종별로 분류한 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleがSearchで\n初期調査向け広告を試験",
-          "body": "GoogleのNick Foxが、AI検索の初期調査向け新広告の試験運用を認めた。",
-          "mini_headline": "Googleが調査向け広告を試験",
+          "headline": "Profound、ソフトを\nコーディングエージェントへ",
+          "body": "Profoundは、コーディングエージェントがツールを選ぶ・選ばない理由を可視化する。",
+          "mini_headline": "コーディングエージェントへのマーケティング",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "GoogleでSearchと広告を統括する幹部のNick Foxによると、Googleはここ数週間でSearchにおいて初期の調査段階の質問向け広告の試験運用を始めた。Dec. 7にFortune Brainstorm AIで登壇した同氏は、試験は「初期段階」にあり、Googleには「発見の段階で機能する検索広告商品がこれまで実質的になかった」と語った。"
+                "x": "新語B2A(business-to-agent)マーケティングの登場だ。人間に代わって最終的な購入を行うAIエージェントにリーチし、影響を与えることを指す。Claude CodeやOpenAI Codexのようなコーディングエージェントは、コード開発の過程でどのツールを使うかを自律的に決めることができる。"
               },
               {
                 "t": "p",
-                "x": "Foxは二つの段階を説明した。まずGoogleは、AI OverviewsやAI Modeのように「その移行のユーザー側」を推進する。二つ目は「むしろ収益化の移行」となり、「しばらく時間がかかる」という。Googleは「AIに広告を貼り付けてうまくいくことを願う」のではなく、「広告体験を再発明したい」としている。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "GoogleがMay 2026に示した、AI ModeにおけるConversational Discovery広告の例。出典：Google。"
+                "x": "木曜日、AIマーケティングプラットフォームのProfoundは、ソフトウェア企業が自社ツールがいつ、なぜコーディングエージェントに選ばれる(あるいは選ばれない)のかを把握できるよう支援する機能群「Coding Agent Experience」を発表した。"
               },
               {
                 "t": "p",
-                "x": "Foxは、試験がConversational Discovery形式を使っているのか、広告がどこに表示されるのか、どの広告主が参加しているのかは明かさなかった。既存のSearch、Shopping、Performance Maxキャンペーンは、すでにデフォルトでAI OverviewsとAI Modeに配信される対象となっている。"
+                "x": "AEOではユーザーレビューやソーシャルメディアのコメントが大きな影響力を持つが、コーディングエージェントは一般にファーストパーティの開発者ドキュメントをより重視すると、Head of ProductのJoey Loiは述べた。Coding Agent Experienceは、プレゼンス、レコメンデーション、代替、ネガティブな評価(“rejected”)の四つの指標を評価する。"
+              },
+              {
+                "t": "p",
+                "x": "Profoundは、ライセンスを受けたパネルを通じて取得し業界別に分類したプロンプトデータを分析する。「コンテンツやドキュメントがエージェントや顧客の求めるものに的確に応えているほど、彼らはあなたを理解し、あなたのコンテンツを参照しやすくなる」とLoiは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google在Search中\n试点早期研究类广告",
-          "body": "Google的Nick Fox证实，正试点一种面向AI搜索早期研究问题的新广告。",
-          "mini_headline": "Google试点研究类广告",
+          "headline": "Profound主张\n向编程智能体营销软件",
+          "body": "Profound帮厂商看清编程智能体为何选用或弃用其工具，面向智能体而非只面向人营销。",
+          "mini_headline": "向编程智能体营销",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "据负责Search和广告业务的Google高管Nick Fox介绍，Google在过去几周开始在Search中试点面向早期研究问题的广告。他于Dec. 7在Fortune Brainstorm AI上表示，该试点处于“早期阶段”，而Google“在搜索中从未真正有过发现层面的广告产品”。"
+                "x": "欢迎认识这个新词：B2A，即business-to-agent营销——触达并影响那些代替人类做出最终购买决定的AI智能体。Claude Code和OpenAI Codex等编程智能体可以在代码开发过程中自主决定使用哪些工具。"
               },
               {
                 "t": "p",
-                "x": "Fox描述了两个阶段：首先，Google推动“这一转变的用户侧”，如AI Overviews和AI Mode；第二阶段“最终更多是变现转型”，并且“需要一些时间”。Google不想“把广告贴到AI上然后听天由命”，而是希望“重塑广告体验”。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Google于May 2026展示的AI Mode中Conversational Discovery广告示例。来源：Google。"
+                "x": "周四，AI营销平台Profound发布了一组名为Coding Agent Experience的功能，帮助软件公司判断自家工具何时、为何被编程智能体选中——或未被选中。"
               },
               {
                 "t": "p",
-                "x": "Fox没有说明此次试点是否采用Conversational Discovery格式、广告出现在哪里，以及有哪些广告主参与。现有的Search、Shopping和Performance Max广告系列默认已可在AI Overviews和AI Mode中投放。"
+                "x": "产品负责人（Head of Product）Joey Loi表示，在AEO中用户评论和社交媒体评论影响很大，但编程智能体通常更看重第一方来源的开发者文档。Coding Agent Experience评估四项指标：出现率、推荐、替代以及负面情绪（“rejected”）。"
+              },
+              {
+                "t": "p",
+                "x": "Profound分析通过授权样本库获取、并按行业分类的提示词数据。“你的内容或文档越是精准对应智能体或客户的需求，”Loi说，“他们就越容易理解你并引用你的内容。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba anuncios en Search\npara consultas de investigación",
-          "body": "Nick Fox, de Google, confirma la prueba de un nuevo anuncio para consultas iniciales en la búsqueda con AI.",
-          "mini_headline": "Google prueba anuncios de investigación",
+          "headline": "Profound quiere vender software\na los agentes de programación",
+          "body": "Profound ofrece a los proveedores ver por qué los agentes de programación eligen o descartan sus herramientas.",
+          "mini_headline": "Marketing para agentes de programación",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Google empezó a probar en las últimas semanas anuncios para consultas de investigación en fase inicial en Search, según Nick Fox, el directivo de Google a cargo de Search y de los anuncios. En su intervención en Fortune Brainstorm AI el Dec. 7, dijo que la prueba está en \"fases iniciales\" y que Google \"nunca ha tenido realmente un producto publicitario en la búsqueda en el nivel de descubrimiento\"."
+                "x": "Bienvenido al léxico, el marketing B2A, o business-to-agent: llegar a los agentes de AI que hacen la compra final en lugar de una persona e influir en ellos. Agentes de programación como Claude Code y OpenAI Codex pueden decidir de forma autónoma qué herramientas usar durante el desarrollo de código."
               },
               {
                 "t": "p",
-                "x": "Fox describió dos fases: primero, Google impulsa \"el lado del usuario de esa transición\", como con AI Overviews y AI Mode; la segunda \"acaba siendo más bien la transición de la monetización\" y \"llevará algo de tiempo\". En lugar de \"pegarlos sobre la AI y esperar lo mejor\", Google quiere \"reinventar la experiencia publicitaria\"."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
-                "cap": "Ejemplo de Google de May 2026 de un anuncio Conversational Discovery en AI Mode. Fuente: Google."
+                "x": "El jueves, la plataforma de marketing con AI Profound anunció un conjunto de funciones llamado Coding Agent Experience para ayudar a las empresas de software a determinar cuándo y por qué sus herramientas son —y no son— seleccionadas por los agentes de programación."
               },
               {
                 "t": "p",
-                "x": "Fox no dijo si la prueba usa el formato Conversational Discovery, dónde aparecen sus anuncios ni qué anunciantes participan. Las campañas existentes de Search, Shopping y Performance Max ya pueden publicarse por defecto en AI Overviews y AI Mode."
+                "x": "Aunque las reseñas de usuarios y los comentarios en redes sociales tienen peso en AEO, los agentes de programación suelen dar más importancia a la documentación para desarrolladores de fuentes propias, según Joey Loi, Head of Product. Coding Agent Experience evalúa cuatro métricas: presencia, recomendación, alternativa y sentimiento negativo (“rejected”)."
+              },
+              {
+                "t": "p",
+                "x": "Profound analiza datos de prompts obtenidos a través de paneles con licencia y clasificados por sector. “Cuanto más responda tu contenido o tu documentación exactamente a lo que quiere el agente o el cliente”, dijo Loi, “más fácil les resulta entenderte y citar tu contenido”."
               }
             ]
           }

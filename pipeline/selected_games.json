@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "games",
   "items": [
     {
-      "title": "It looks like Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\" - here are the games that use it",
-      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-      "source": "Eurogamer",
-      "published_iso": "2026-12-09T10:54:00+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Nintendo has quietly been upscaling some of its games on Switch 2 with dedicated tech designed to make your experience better.",
+      "title": "Unreal Engine 5.9 is now available",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "source": "Unreal Engine",
+      "published_iso": "2026-12-10T00:00:00Z",
+      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/cmx7o9c969ubh08ohha90vvem",
+      "excerpt": "Unreal Engine 5.9 ships with Unreal Canvas (Experimental) for generating concept art, images, 3D meshes and video inside the editor, Unreal Assistant support for Claude Code, Codex, Cursor and OpenCode, and an auto-launching Unreal MCP with a new FabToolset; date from page (day only).",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Developer teardown reveals Nintendo's own AI upscaler (NDSR) in ~10 Switch 2 titles incl. Mario Kart World; first evidence of a first-party ML upscaler on Switch 2, distinct from the PS5 QSSR (11-14) and Auto SR (11-12) cards. Chosen over the Game*Spark (#1) version of the same story."
+      "rationale": "Primary-source final release of UE 5.9: in-editor generative Unreal Canvas, Unreal Assistant for Claude Code/Codex/Cursor/OpenCode and auto-launching Unreal MCP + FabToolset; the shipped release is a new action after the 11-11/11-29 preview cards."
     },
     {
-      "title": "Hidden Door launches narrative world model for studios to run fan-driven stories within IP canon",
-      "url": "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/",
-      "source": "GamesBeat",
-      "published_iso": "2026-12-09T19:40:45+00:00",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/image-2.jpeg",
-      "excerpt": "Hidden Door has launched a narrative world model that lets entertainment studios turn their intellectual property into games",
+      "title": "Unity 6.7 LTS is here: the best Unity yet and a bridge to Unity 7",
+      "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+      "source": "Unity",
+      "published_iso": "2026-12-09T00:00:00Z",
+      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+      "excerpt": "Unity 6.7 LTS ships Unity CLI with agent plug-ins for Claude Code, Codex and Grok, Neural Texture Compression and on-device inference via Sentis as the start of Unity Neural, plus a Project Auditor for Unity 7 migration (date from page, day only).",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Product launch: a narrative world model that lets IP holders run fan-driven story games constrained to canon; new tool category for licensed-IP game design."
+      "rationale": "Official LTS release that ships the Unity Neural features (neural texture compression, Sentis on-device inference) and coding-agent plug-ins announced at Unite Tokyo (11-22 card) — the production release is the new action. Chosen over the 80 Level write-up of the same release (#5)."
     },
     {
-      "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-      "source": "AUTOMATON",
-      "published_iso": "2026-12-09T08:38:29+00:00",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg",
-      "excerpt": "3D障害物ゲームのプレイテストを自動かつ高速におこない、想定外の抜け道がないかを探すシステムが研究によって発表された。",
+      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
+      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
+      "source": "Wccftech",
+      "published_iso": "2026-12-10T18:00:00+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg",
+      "excerpt": "Microsoft's DirectX Compute Graph Compiler aims to unlock more AI performance from existing hardware, with an open-source release planned for early 2027.",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New research system auto-playtests 3D obstacle levels at ~14,000x human speed to find unintended shortcuts; directly actionable for level designers/QA, unlike the 12-04 generalist Cyberpunk-clearing agent."
+      "rationale": "New Microsoft announcement — the DirectX Compute Graph Compiler, a distinct tool from the Shader Model 6.10 neural-rendering card (12-03), with an open-source release slated for early 2027; relevant to engine/graphics devs running ML inference in games. Replaces the 80 Level Blaze AutoPose pick (already published 12-10 in design)."
     },
     {
-      "title": "『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプレイ”もダメ、対策の難しさからオンライン大会の存続も不透明に",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
-      "source": "AUTOMATON",
-      "published_iso": "2026-12-09T11:31:40+00:00",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483703-header.jpg",
-      "excerpt": "『シャドウバース ワールズビヨンド』におけるAIを用いたゲームプレイについて、対応方針が告知された。",
+      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+      "source": "GamesIndustry.biz",
+      "published_iso": "2026-12-10T15:00:00+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "CTO Luis Villegas said \"AI has been the perfect excuse\" for PS to look at optimising pipelines and free up developers to focus on creative tasks",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Follow-up with a new formal action: Cygames officially bans AI use during matches (including consulting AI mid-game) and flags online tournaments as uncertain; the 12-07 card only reported the AI topping the ladder while Cygames weighed a response."
+      "rationale": "First on-record description from PlayStation's CTO of how Sony's studios use AI in dev pipelines (efficiency, not replacement); a platform-holder stance not previously carded (prior cards cover Xbox, Ubisoft, Pearl Abyss)."
     },
     {
-      "title": "Steam game that axed its demo over AI cloning fears hits 109,934 players on launch day - Dexerto",
-      "url": "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/",
-      "source": "Dexerto",
-      "published_iso": "2026-12-08T20:28:41.000Z",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/drunken-goddess-reflux-player-count.jpg",
-      "excerpt": "Drunken Goddess Reflux topped Steam's best sellers after its developers scrapped a public demo over fears that an AI copies could beat it to launch.",
+      "title": "Indie studio says Epic asked to use AI in Fortnite crossover – a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
+      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+      "source": "GamesRadar+",
+      "published_iso": "2026-12-10T16:19:25Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
+      "excerpt": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Concrete launch outcome for a studio that dropped its public demo to avoid AI clones (109,934 players on launch day, topped Steam best sellers); a real-world data point on the anti-clone tactic discussed in the 11-24 GI.biz piece, not a repeat of it. Writer: confirm whether 109,934 is peak concurrent before stating it."
+      "rationale": "New disclosure from a partner studio (Kaizen Game Works) that Epic asked it to use AI for its Fortnite crossover assets and it refused — a distinct first-hand event, not the 12-07/12-08 skin-accusation or Sweeney-comment stories. Writer: attribute the claim to the studio."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list": {
-        "verdict": "new",
-        "nearest": "https://wccftech.com/quick-spectral-super-resolution-six-ps5-games/",
-        "new_action": ""
-      },
-      "https://gamesbeat.com/hidden-door-launches-narrative-world-model-for-studios-to-run-fan-driven-stories-within-ip-canon/": {
-        "verdict": "new",
-        "nearest": "https://gamesbeat.com/ai-native-game-development-making-games-that-can-only-be-made-with-ai-gamesbeat-next-2026/",
-        "new_action": ""
-      },
-      "https://automaton-media.com/articles/newsjp/20261209-483610/": {
-        "verdict": "new",
-        "nearest": "https://automaton-media.com/articles/newsjp/20261203-482459/",
-        "new_action": ""
-      },
-      "https://automaton-media.com/articles/newsjp/20261209-483703/": {
+      "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available": {
         "verdict": "follow-up",
-        "nearest": "https://automaton-media.com/articles/newsjp/20261206-483095/",
-        "new_action": "Cygames' official notice banning AI use during Shadowverse: Worlds Beyond matches (incl. consulting AI mid-game), with online tournaments' future put in doubt"
+        "nearest": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
+        "new_action": "Final (non-preview) release of Unreal Engine 5.9 shipped 12-10, with Unreal Canvas (Experimental), Unreal Assistant agent support and auto-launching Unreal MCP/FabToolset"
       },
-      "https://www.dexerto.com/gaming/steam-game-that-axed-its-demo-over-ai-cloning-fears-hits-109934-players-on-launch-day-3435082/": {
+      "https://unity.com/blog/unity-6.7-lts-is-now-available": {
+        "verdict": "follow-up",
+        "nearest": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
+        "new_action": "Unity 6.7 LTS production release (12-09) shipping Unity Neural texture compression, Sentis on-device inference, CLI agent plug-ins and Project Auditor"
+      },
+      "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/one-way-to-stave-off-ai-clones-minimise-the-gap-between-announcement-and-launch",
+        "nearest": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+        "new_action": ""
+      },
+      "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people": {
+        "verdict": "new",
+        "nearest": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
+        "new_action": ""
+      },
+      "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/": {
+        "verdict": "new",
+        "nearest": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/repeats: #10 Wccftech DX12 neural rendering Evolve benchmarks (likely-repeat of 12-03 Shader Model 6.10 card); #1 Game*Spark NDSR (same story as picked #13 Eurogamer); #9/#15 CDPR CFO 'created by people for people' (restatement of CDPR AI stance carded 09-03/09-14, already dropped 12-09 as the Reuters remark); #12 Roblox Build backlash (follows 12-09 card, reactions only); #17 Iron Man disclosure re-added (follows 12-08 card, no new formal action); #18 Mark Rein Fortnite comments (commentary on 12-07/12-08 cards); #16/#22 Paradox statements (follow 12-05 CK3 card, statements not a new release); #2 Aftermath / #5 GamesBeat / #19 GamesRadar GTA VI AI ports/clones/slop (running GTA6-port story, 11-25/12-08 cards, commentary). #14 Eurogamer Steam gen-AI disclosure count overlaps 12-06 Kotaku Steam slop +500% and 11-24 disclosure data. Not picked (weak): #7 Mobidictum explainer, #8 Unity blog tutorial, #20 Bagelcode jam, #21 KOCCA survey. Outlets: Eurogamer, GamesBeat, AUTOMATON x2, Dexerto (4 distinct). Cross-section: published_urls.json too large to grep with Read-only tools; relied on orchestrator's archive scan in curator_brief (no cross-section flags on these picks)."
+    "note": "SWAP: removed #4 80 Level 'This Blender Tool Makes Full-Body Character Posing Easier' (Blaze AutoPose) — same URL already published 2026-12-10 in the design section (cross-section rule). Replacement: #11 Wccftech DirectX Compute Graph Compiler — a new Microsoft tool announcement (open-source early 2027), distinct from the 12-03 Shader Model 6.10 card it history-matches (related band, score 0.191). Still dropped as duplicates/repeats: #5 80 Level Unity 6.7 LTS (same release as #2, cluster c1); #3 Tripo H3.5 (Tripo carded 11-18/11-22 per brief); #9/#12/#13/#14 Paradox AI statements (follow 12-05 CK3 card; commentary, no new release); #8 CDPR internal AI tools (restates CDPR stance, dropped 12-10); #16 Roblox Build backlash (reactions to 12-09 rollout card); #15 GamesBeat GTA VI AI clones (commentary on running GTA6-port story). Not picked (lower score): #10 Assetto Corsa EVO DLSS 5 (incremental 8th title), #17 Petit Planet hanbok AI answer (12-07, related to 11-22 card), #18 Mobidictum explainer. Outlets: Unreal Engine, Unity, Wccftech, GamesIndustry.biz, GamesRadar+ (5 distinct). Cross-section: published_urls.json not grepped (Read/Write-only tools) — orchestrator should confirm the Wccftech DirectX Compute Graph Compiler URL/key term is absent from other sections."
   }
 }

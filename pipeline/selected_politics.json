@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "politics",
-  "picks": [
-    {
-      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-      "source": "NIST",
-      "tool": "Politics",
-      "accent": "#3b6bff",
-      "motif": "cube",
-      "rationale": "Primary agency release: NIST published a draft SI Risk Management Framework 2.0, the successor to AI RMF 1.0, and opened a public comment period. This affects every builder who uses the RMF as a compliance baseline, and nothing in the 30-day history covers it.",
-      "published_iso": "2026-12-09T07:00:00-05:00",
-      "og_image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo",
-      "excerpt": "NIST released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0, and opened it for public comment."
-    },
-    {
-      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
-      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-      "source": "GOV.UK (Competition and Markets Authority)",
-      "tool": "Politics",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "rationale": "New formal enforcement action from the primary source: the CMA opened a Competition Act investigation into whether Meta's WhatsApp Business API restricts rival AI agents, and says interim measures are possible. Meta's position (no reason to intervene) is attributed. This is a different matter from the 11-25 ICO and 11-27 FCA Meta Muse items.",
-      "published_iso": "2026-12-09T15:13:07+00:00",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-      "excerpt": "The UK CMA opened a Competition Act investigation into whether Meta broke competition law by restricting rival AI agents from the WhatsApp Business API; CEO Sarah Cardell said interim measures to restore access are possible. Meta says there is no reason for the CMA to intervene."
-    },
-    {
-      "title": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
-      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
-      "source": "U.S. Senate (Sen. Josh Hawley)",
-      "tool": "Politics",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "rationale": "New bill, from the sponsor's own release: the Moratorium on AI Data Centers Act would pause new or upgraded AI data centers for one year unless five conditions are met (ratepayer protection, 150% eminent-domain compensation, community hearings, incentive disclosure, no NDAs). It is a datacenter-siting bill and distinct from the 12-08 California frontier-development bill.",
-      "published_iso": "2026-12-09T19:09:43+00:00",
-      "og_image": null,
-      "excerpt": "The Moratorium on AI Data Centers Act would impose a one-year moratorium on new or upgraded AI data centers unless they meet five conditions: ratepayer protection, 150% landowner compensation for eminent-domain takings, community hearings, public disclosure of incentives, and a ban on NDAs."
-    },
-    {
-      "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
-      "url": "https://www.etnews.com/20261209000326",
-      "source": "전자신문",
-      "tool": "Politics",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "rationale": "Korean national AI law: MSIT's AI Basic Act improvement working group has drafted a revision that cleans up the act's terminology, keeps minimal regulation for general-purpose AI, and leaves AI agents under current law. This is a concrete policy direction for anyone building in Korea, and no AI Basic Act revision card exists in history.",
-      "published_iso": "2026-12-09T14:27:21+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
-      "excerpt": "과기정통부 AI기본법 제도개선 연구반이 법령상 혼재된 용어를 정리하고 범용 AI 최소규제를 유지하는 정비안 초안을 마련했다. AI 에이전트는 현행 법제로 다루는 방향이다."
-    },
-    {
-      "title": "US defense bill would restrict AI exports to China",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
-      "source": "Taipei Times (Reuters)",
-      "tool": "Politics",
-      "accent": "#ff5a4d",
-      "motif": "cube",
-      "rationale": "New legislative text in the chip-export running story: House Republicans released the FY2027 NDAA text, which would give Congress a say over advanced AI chip exports, require chip tracking against smuggling, and fold in the MATCH Act's pressure on allies over chipmaking tools. China's foreign ministry opposition is attributed. Earlier cards covered EU opposition to the standalone bill (12-01) and calls to tighten rules (11-16).",
-      "published_iso": "2026-12-10T00:00:00+08:00",
-      "og_image": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
-      "excerpt": "House Republicans released the 4,000-plus-page FY2027 NDAA text that would give Congress a say over advanced AI chip exports, require chip tracking to curb smuggling, and include the MATCH Act pressing allies to restrict chipmaking-tool sales to China; China's foreign ministry voiced opposition."
-    }
-  ],
   "dedup": {
     "checks": {
-      "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": {
+      "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": {
         "verdict": "new",
-        "nearest": "https://www.rapporteur.com/news/commission-updates-election-guidelines-for-ai-deepfake-risks/",
+        "nearest": "https://www.thestar.com/business/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/article_5e78ecd0-e974-554c-a739-662e0f68b658.html",
         "new_action": ""
       },
-      "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp": {
+      "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice": {
         "verdict": "new",
-        "nearest": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/",
+        "nearest": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
         "new_action": ""
       },
-      "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/": {
-        "verdict": "new",
-        "nearest": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
-        "new_action": ""
-      },
-      "https://www.etnews.com/20261209000326": {
+      "https://www.etnews.com/20261209000455": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183": {
+      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
         "verdict": "follow-up",
-        "nearest": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
-        "new_action": "House Republicans released the FY2027 NDAA bill text (Dec 2026), which includes congressional review of advanced AI chip exports, chip-tracking requirements and the MATCH Act. Earlier cards covered EU opposition to the standalone chip export bill (12-01) and congressional calls to tighten rules (11-16), not this legislative text."
+        "nearest": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "new_action": "New House Intelligence Committee hearing (12-04 was a Senate hearing) where Huang announced a new Nvidia policy: it will retain ownership of overseas AI cloud systems instead of selling some systems outright"
+      },
+      "https://www.yna.co.kr/view/AKR20261210132900001": {
+        "verdict": "follow-up",
+        "nearest": "https://www.yna.co.kr/view/AKR20261208102851001",
+        "new_action": "National Assembly plenary passage of the Higher Education Act amendment on 12-10 (previous cards covered the subcommittee and Legislation and Judiciary Committee stages)"
       }
     },
-    "note": "Dropped as running-story duplicates: #15 CBC Tumbler Ridge chat logs, which follows the 12-06 unsealing card and adds detail from the unsealed filings but no new ruling. #14 BBC Nvidia 'non-public' China agreement, which is congressional testimony in the Nvidia/China chip running story (12-04 Huang hearing, 12-09 Megaspeed indictment) and was already passed over on 12-09. Deprioritised: #8 Hochul '500 reforms' (governor's claim about government use of AI, no new rule; NY already carded 3 times), #9 Ribera speech and #10 EU antisemitism programme (speeches and announcements), #11/#12 Axios hiring push and NSA statement, #13 CIA intel sharing (second-hand from a WaPo report), #16 Lyric antitrust suit against insurers (strong, but already 5 picks; next in line for a backfill), #6 public-IT AI productivity measurement, #7 모두의 AI preview (the service launch on the 15th is the real action), #17/#18 UK funding announcements, #19 Korea datacenter breach (security, weak politics axis). Outlets: 5 distinct (nist.gov, gov.uk, senate.gov, etnews, taipeitimes). Cross-section: none of the picks appear in the orchestrator's 12-10 assignments. The curator has no grep tool, so the orchestrator should keep its post-curation archive.json scan, especially for the CMA Meta item (marketing #13 Meta Muse is a different story) and the NDAA item."
-  }
+    "note": "Dropped: #3 Ars Alice Huang unsealed texts and #4 BBC Huang $1 pay and fines (the Nvidia smuggling cluster allows at most one pick and #2 has the new action; #4 is business noise). Not picked on merit: #7 KAIST organized AI comments (politics-only assignment, but it is a research study and the slate was full; geographic balance), #8 Trump CEO cyber meeting (meeting, no decision), #10 UK Cyber Action Plan (AI incidental), #11/#12 LiveLaw (personality-rights ruling follows the 12-07 Prabhu card pattern; the AI-order inquiry is minor), #13 IAPP California bills (follows the 12-08 Becker bill), #14 IAPP Brussels roundup (roundup, overlaps the 12-01 EU AI-image curbs), #15 Hochul (4 NY cards, a self-claim), #16 Macron Mistral (a statement), #17 Axios NSA (reporting), #18 WIRED Iran malware (security, AI-coded only suspected), #19 방미통위 user choice (discussion only), #20 hiring public deliberation (process), #21 watermark test (analysis). Cross-section: the orchestrator assigned Getty v Stability to politics only. I could not grep published_urls.json (Read-only tools), so I relied on the orchestrator's archive scan in curator_brief.md."
+  },
+  "items": [
+    {
+      "title": "UK Court of Appeal: Stability AI model weights are not an infringing copy — Getty loses UK appeal",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "source": "The Decoder",
+      "tool": "Politics",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "rationale": "New appellate ruling. The Court of Appeal ruled unanimously that model weights hold no copies of the training images, so the model is not an 'infringing copy'. This is a precedent for UK AI-training copyright law, and it is a different case from the 11-14 and 12-05 OpenAI news-publisher items.",
+      "published_iso": "2026-12-10T19:01:31+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
+      "excerpt": "Getty Images lost its UK copyright appeal against Stability AI; the Court of Appeal ruled unanimously that model weights contain no copies of the training images, so the model is not an 'infringing copy'."
+    },
+    {
+      "title": "UK AI Security Institute publishes first draft AI safety best-practice documents",
+      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "source": "GOV.UK (AI Security Institute)",
+      "tool": "Politics",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "rationale": "Primary official release. AISI published its first draft best-practice documents for frontier developers. These are concrete draft guidance, not a blog post, so they are distinct from the 12-08 AISI influence-research blog.",
+      "published_iso": "2026-12-10T13:57:32+00:00",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "excerpt": "AISI published its first drafts on AI safety best practice for frontier developers, opening a global conversation on how humans stay in control of AI."
+    },
+    {
+      "title": "방미통위, '방송 분야 AI 활용 윤리원칙' 제정 — AI 생성물 표시, 보도·시사 증거자료 AI 생성 금지",
+      "url": "https://www.etnews.com/20261209000455",
+      "source": "전자신문",
+      "tool": "Politics",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "rationale": "New regulator decision on the labelling/provenance axis. The commission's plenary adopted broadcast AI ethics principles that require AI-generated audio and video to be labelled and ban AI-generated evidence in news and current-affairs programmes. Nothing in the history covers it.",
+      "published_iso": "2026-12-09T17:09:52+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
+      "excerpt": "방송미디어통신위원회가 9일 전체회의에서 방송 AI 윤리원칙을 제정했다. AI 생성 영상·음성은 시청자가 인지하도록 표시하고, 보도·시사 프로그램에서 사실관계 입증 증거자료를 AI로 생성하는 것을 금지한다."
+    },
+    {
+      "title": "Jensen Huang tells House Intelligence hearing Nvidia will 'retain ownership' of AI cloud systems to curb chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "tool": "Politics",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "Follow-up on the chip-export axis with a new action. At a separate House Intelligence Committee hearing, Huang testified to a new policy: Nvidia will stop some outright sales and keep ownership of overseas AI cloud deployments. Per Huang, the aim is to curb smuggling.",
+      "published_iso": "2026-12-10T21:28:16+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "excerpt": "At a House Intelligence Committee hearing, Huang said Nvidia will stop selling some advanced AI systems outright and keep ownership of overseas AI cloud deployments, conceding reporting 'appears to confirm' smuggling concerns."
+    },
+    {
+      "title": "'AI 커닝시 수능 10년 응시 제한' 고등교육법 개정안 국회 본회의 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261210132900001",
+      "source": "연합뉴스",
+      "tool": "Politics",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "rationale": "Follow-up with a final legislative action. The National Assembly plenary passed the Higher Education Act amendment, which bars test-takers caught in serious misconduct, such as using AI devices, from university entrance exams for up to 10 years, starting with this year's CSAT. The earlier cards covered only the subcommittee (12-01) and Legislation and Judiciary Committee (12-09) stages.",
+      "published_iso": "2026-12-10T17:24:38+09:00",
+      "og_image": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
+      "excerpt": "AI 기기 활용 등 중대 부정행위를 한 수험생의 수능 등 대입 시험 응시 자격을 최대 10년 정지하는 고등교육법 개정안이 10일 국회 본회의를 통과했다(올해 수능부터 적용)."
+    }
+  ]
 }

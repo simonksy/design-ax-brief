@@ -15582,6 +15582,146 @@
           "x": "Las integraciones llegan a plataformas como Adobe, Figma Weave, Comfy y Unreal Engine. Cada imagen generada o editada con Nano Banana 3 lleva una marca de agua SynthID imperceptible y C2PA Content Credentials. Desde hoy se despliega en todo el mundo en la app Gemini, Google Search, Google Flow, la Gemini API y Google AI Studio."
         }
       ]
+    },
+    "design/adobe-meta-muse-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+          "cap": "Ilustración de una ventana de chat en la que Muse de Meta encarga al agente de AI trabajar en un PDF. (Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Adobe lanzó la integración de Adobe para Muse, que lleva cuatro herramientas de su suite creativa al agente de AI. En el lanzamiento, Adobe for Muse funciona con los servicios Express, Photoshop, Lightroom y Acrobat. El conector de Adobe permite acceder a esas funciones y hacer que el agente ejecute tareas con imágenes y PDFs sin salir de Muse, de modo que ya no hace falta cambiar al software de Adobe. Los usuarios pueden pedir a su agente de Muse que se conecte con Adobe en la ventana de chat o vincular sus cuentas manualmente en el menú de configuración de Muse. Por ahora, el lanzamiento se limita a usuarios en US, aunque más adelante se sumarán otros mercados."
+        },
+        {
+          "t": "p",
+          "x": "Además de la nueva integración con la plataforma de Meta, Adobe anunció que lanza un conector para Copilot Cowork de Microsoft. Esta opción de AI agéntica de Microsoft obtiene acceso a un conjunto más completo del software Creative Cloud de Adobe en todo el paquete Microsoft 365. Es un acuerdo orientado a empresas, disponible solo para clientes empresariales de Copilot, pero la unión de estas dos grandes plataformas corporativas podría ahorrar mucho tiempo a ese público."
+        },
+        {
+          "t": "p",
+          "x": "Adobe ha buscado alianzas amplias con empresas de AI, incluso mientras desarrolla su propia herramienta, Firefly. A lo largo de este año ha ido sumando funciones a sus conectores con ChatGPT y Claude. El anuncio de hoy incluye una actualización del conector de Adobe para Claude que ofrece una edición de imágenes más precisa y controlada en el chatbot de Anthropic."
+        }
+      ]
+    },
+    "design/midjourney-v9-live-preview": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Midjourney presentó el 10 de diciembre, hora de Corea, su modelo de generación de imágenes V9. En esta versión, las imágenes se previsualizan mientras se escribe el prompt. Incluso antes de terminar una frase y enviarla, se puede ver a qué escena conducen las palabras escritas hasta ese momento."
+        },
+        {
+          "t": "p",
+          "x": "La diferencia es que se puede elegir la siguiente palabra mientras se mira la imagen. Por ejemplo, si primero se escribe el tema ‘flamenco’ y luego se añaden el color de fondo y la textura, se puede pulir la frase observando cómo cada expresión se refleja en la escena. En cambio, para trabajos en los que la composición, los colores e incluso el texto que irá en la imagen están decididos de antemano, ofrece un ‘modo de razonamiento’ que procesa instrucciones largas y complejas."
+        },
+        {
+          "t": "p",
+          "x": "Las cuatro imágenes publicadas por Midjourney muestran ejemplos de cómo V9 representa distintos materiales y letras. En la primera, un flamenco ante un fondo azul y unas tijeras junto a su pico se disponen como un par de fotografías. La segunda coloca lado a lado un rostro completo y un primer plano del párpado, y muestra la textura de la pintura blanca aplicada sobre piel oscura. En la imagen que reúne seis carteles se aprecia desde el pequeño texto de cuerpo de impresos descoloridos hasta gruesos títulos sinuosos en varios colores."
+        },
+        {
+          "t": "p",
+          "x": "V9 incluye también un nuevo modelo de edición para modificar las imágenes generadas y un escalador 4K que aumenta la resolución. Midjourney indicó que ofrecerá 25 generaciones de imágenes para probar V9 a las cuentas que estuvieron suscritas en el pasado y que actualmente no tienen una suscripción de pago."
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+          "cap": "Primer plano de un flamenco y unas tijeras sobre fondo azul"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+          "cap": "Textura de un rostro y un párpado pintados con pintura blanca"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+          "cap": "Seis carteles antiguos con distintos tipos de letra"
+        }
+      ]
+    },
+    "design/flux31-video-bfl": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Black Forest Labs presentó FLUX 3.1 Video, “el modelo #1-ranked y más rápido para reference-to-video de alta calidad”. Combina imágenes, clips y audio en una sola solicitud para generar video con sonido, y está entrenado para conservar los detalles de tus personajes y productos mientras pruebas nuevas tomas."
+        },
+        {
+          "t": "p",
+          "x": "Novedades: generación con múltiples referencias (varias imágenes, clips de video y audio en una sola solicitud, o un video con varias imágenes), mejor identidad de personas y productos, resultados naturales sin el aspecto sobreprocesado y generación, referencia y edición más rápidas. Un solo endpoint cubre además la prueba virtual de prendas, el driving video, las hojas de personaje, la conversión de imagen a video y la edición de video."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+          "cap": "Tabla de Design Arena: FLUX 3.1 Video es #1 en Multi-Image to Video con 1338 Elo."
+        },
+        {
+          "t": "p",
+          "x": "FLUX 3.1 Video debuta en el #1 de las dos tablas de reference-to-video de Design Arena y genera videos más de 2.4× más rápido que el modelo promedio (28.1 s por video 720p de 5-second a partir de dos imágenes de referencia)."
+        },
+        {
+          "t": "p",
+          "x": "Limitaciones conocidas: los videos muy largos, los prompts con muchas referencias y algunas escenas cinematográficas o con mucha acción siguen siendo más difíciles para el modelo. FLUX 3.1 Video está disponible a través de la BFL API, con modos rápido y de calidad."
+        }
+      ]
+    },
+    "design/leoai-simulation-drawing-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+        },
+        {
+          "t": "p",
+          "x": "Durante el verano, Leo AI, una startup que desarrolla un copiloto de ingeniería mecánica, anunció Leo Design Agent y Leo Inspection Agent. Ahora ha anunciado dos agentes más: Leo Simulation Agent, que ejecuta análisis FEA, y Leo Drawing Agent, que genera planos 2D. En conjunto, los cuatro agentes “se corresponden con las cuatro partes principales de la ingeniería”, según el CEO de Leo AI, Maor Farid."
+        },
+        {
+          "t": "p",
+          "x": "El Simulation Agent no usa simulación AI-based (modelado sustituto), sino técnicas clásicas de FEA. “No hacemos simulaciones con AI”, dijo Farid. “Los agentes de simulación de Leo ejecutan solvers tradicionales en segundo plano… Nuestro agente resuelve con rigor el pandeo y los problemas lineales y no lineales.”"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+          "cap": "Resultados de una simulación en Leo. (Imagen: Leo AI.)"
+        },
+        {
+          "t": "p",
+          "x": "Farid afirma que el agente supera a herramientas establecidas como Ansys, Abaqus y Nastran. Leo realiza sus análisis con solvers de elementos finitos de código abierto, cuyo nombre Farid no quiso revelar, apoyados en buenas prácticas de fuentes y manuales de ingeniería de alta fidelidad. Leo AI prevé publicar en un par de semanas informes de benchmarks frente a las herramientas establecidas, incluidos los benchmarks estándar de NAFEMS."
+        }
+      ]
+    },
+    "design/mazda-astra-crashcan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "cap": "Un Mazda CX-5 rojo rodeado de flujo de aire simulado."
+        },
+        {
+          "t": "p",
+          "x": "Los Forward Deployed Engineers de OpenAI trabajaron con los equipos de aerodinámica y de seguridad en choques de Mazda. A partir de un bloque rectangular, las pautas de diseño y simulación de Mazda se incorporaron a skills de Codex; después, Astra exploró de forma autónoma formas de caja de impacto en Siemens NX, las malló en HyperMesh y ejecutó simulaciones de choque. Tras decenas de iteraciones, encontró un diseño que, en simulación, absorbía casi el doble de energía que el bloque inicial, pesaba menos y transmitía la misma fuerza máxima."
+        },
+        {
+          "t": "p",
+          "x": "En el panel superior frontal, entre la parrilla y el capó, Astra ejecutó simulaciones con OpenFOAM y en unas 24 horas encontró una forma con un déficit de presión local un 12.8% menor. Las simulaciones de mayor fidelidad de Mazda con STAR-CCM+ mostraron que la resistencia total en realidad aumentó, porque el flujo de aire redirigido alteró la estela en la parte trasera."
+        },
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+          "cap": "Equipos de agentes exploran diseños de vehículos, simulan el flujo de aire y comparten resultados en un tablero de memoria común."
+        },
+        {
+          "t": "p",
+          "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
+        }
+      ]
     }
   }
 }

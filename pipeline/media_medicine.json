@@ -1,31 +1,7 @@
-{
-    "date": "2026-12-10",
-    "section": "medicine",
-    "media": [
-        {
-            "id": "nature-raredx-reasoning-llm",
-            "type": "image",
-            "src": "pipeline/media/nature-raredx-reasoning-llm.png"
-        },
-        {
-            "id": "doximity-scribe-prior-auth",
-            "type": "image",
-            "src": "pipeline/media/doximity-scribe-prior-auth.jpg"
-        },
-        {
-            "id": "mit-csail-antidepressant-sensor",
-            "type": "image",
-            "src": "pipeline/media/mit-csail-antidepressant-sensor.jpg"
-        },
-        {
-            "id": "cydar-aorta-aneurysm-3d",
-            "type": "image",
-            "src": "pipeline/media/cydar-aorta-aneurysm-3d.jpg"
-        },
-        {
-            "id": "oura-arpah-heart-failure",
-            "type": "image",
-            "src": "pipeline/media/oura-arpah-heart-failure.jpg"
-        }
-    ]
-}
+{"date":"2026-12-11","section":"medicine","media":[
+{"id":"mfds-ai-virtual-doctor-ad","type":"svg"},
+{"id":"fsmb-clinical-ai-framework","type":"image","src":"pipeline/media/fsmb-clinical-ai-framework.jpg"},
+{"id":"cescail-capsule-polyp-cade","type":"svg"},
+{"id":"medscape-gray-areas-ai","type":"image","src":"pipeline/media/medscape-gray-areas-ai.jpg"},
+{"id":"stat-baibys-ivf-sperm-ai","type":"image","src":"pipeline/media/stat-baibys-ivf-sperm-ai.jpg"}
+]}

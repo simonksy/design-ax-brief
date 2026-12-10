@@ -7366,6 +7366,105 @@
           "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
         }
       ]
+    },
+    "medicine/fsmb-clinical-ai-framework": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+        },
+        {
+          "t": "p",
+          "x": "La Federation of State Medical Boards (FSMB) publicó el martes un marco propuesto para supervisar la AI que realiza ciertas funciones sanitarias, como elegir tratamientos."
+        },
+        {
+          "t": "p",
+          "x": "El borrador, abierto a comentarios de las partes interesadas, sostiene que cuando la AI realiza una tarea que normalmente se consideraría ejercicio de la medicina, deben aplicarse las mismas protecciones. Las herramientas pasarían por revisión federal cuando corresponda, despliegue supervisado y evaluación independiente antes de figurar en un registro nacional compartido para cada función clínica concreta, con un profesional licenciado responsable designado para cada despliegue."
+        },
+        {
+          "t": "p",
+          "x": "Los estados conservarían la autoridad sobre el despliegue, y las juntas usarían el registro para identificar al responsable cuando surjan quejas. El borrador aún no constituye una política adoptada por la FSMB."
+        }
+      ]
+    },
+    "medicine/cescail-capsule-polyp-cade": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Precisión diagnóstica de la lectura asistida por detección asistida por computadora frente a la lectura clínica para la detección de pólipos en la cápsula endoscópica de colon (CESCAIL): estudio multicéntrico, pareado y de no inferioridad de precisión diagnóstica."
+        },
+        {
+          "t": "p",
+          "x": "La lectura AI-assisted con prelectura de enfermería preserva la precisión diagnóstica y reduce de forma sustancial el tiempo de lectura del clínico durante el examen de CCE en comparación con la lectura estándar."
+        },
+        {
+          "t": "p",
+          "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, grupo de estudio CESCAIL. The Lancet Digital Health, publicado en línea el 10 de diciembre de 2026. DOI 10.1016/j.landig.2026.101091."
+        }
+      ]
+    },
+    "medicine/medscape-gray-areas-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
+          "cap": "Foto: gece33, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Medscape lanza Gray Areas como parte de su plataforma de AI de búsqueda clínica para ayudar a los profesionales a orientarse en las vías clínicas cuando la evidencia de base no es clara. Con ella, los clínicos pueden “sopesar evidencia contrapuesta, entender por qué distintos enfoques de atención pueden ser adecuados y abordar decisiones complejas que no tienen una respuesta definitiva”, según la empresa de WebMD."
+        },
+        {
+          "t": "p",
+          "x": "Según la consulta, la respuesta generada por AI incluirá un módulo con un aviso de “Gray Area”, una señal visual de que la evidencia no es sencilla. “No les dice que hay otra opción, sino que les muestra la amplitud de opciones y lo que cambia en tiempo real a partir de la evidencia médica disponible ahora mismo”, dijo Brian Kim, vicepresidente de producto de Medscape."
+        },
+        {
+          "t": "p",
+          "x": "Ante la creciente competencia de nuevas empresas como OpenEvidence, cuyo modelo Snow apunta a preguntas en las que la literatura no es concluyente, Medscape une noticias y formación médica con una búsqueda clínica con AI mejorada. Kim dijo que la idea surgió de los propios usuarios y añadió que la plataforma tiene 14 millones de usuarios."
+        }
+      ]
+    },
+    "medicine/stat-baibys-ivf-sperm-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+          "cap": "APStock"
+        },
+        {
+          "t": "p",
+          "x": "La AI llega al esperma. Muchos casos de infertilidad por factor masculino pueden superarse mediante fecundación in vitro (in-vitro fertilization). Pero elegir el espermatozoide adecuado para inyectar en el óvulo puede ser complicado: hasta el 96% de los espermatozoides de una muestra típica son anómalos, y encontrar los adecuados puede llevar mucho tiempo y ser bastante delicado."
+        },
+        {
+          "t": "p",
+          "x": "Por primera vez, un sistema automatizado (llamado BAIBYS) que combina AI y robótica logró seleccionar y aislar los espermatozoides de forma independiente, sin necesidad de un embriólogo dedicado. El sistema coincidió en un 95% con la selección que habría hecho un experto humano. El procedimiento, publicado por primera vez en Human Reproduction en julio, se realizó en el Hôpital des Diaconesses de París (Paris, France) y dio lugar a dos embriones y un embarazo. El parto fue en septiembre y los investigadores acaban de anunciar que, tres meses después del nacimiento, madre e hijo están bien."
+        },
+        {
+          "t": "p",
+          "x": "Aunque otros sistemas ya podían identificar espermatozoides viables, este es el primero que los clasifica y además recoge físicamente las células elegidas para aislarlas en una gota aparte. Así, podría ampliar en gran medida la disponibilidad —y la asequibilidad— de los tratamientos de IVF. – Annalisa Merelli"
+        }
+      ]
+    },
+    "medicine/nature-raredx-reasoning-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Las enfermedades raras afectan a millones de personas en todo el mundo, pero el diagnóstico oportuno sigue siendo un gran desafío de salud pública. Los autores presentan RaDaR (Rare Disease Navigator), un LLM de razonamiento de código abierto (32B de parámetros) para el diagnóstico de enfermedades raras, entrenado con 49,170 casos públicos en texto libre y 104,666 casos sintéticos mediante destilación de razonamiento y optimización directa de preferencias."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+          "cap": "Fig. 1: Desarrollo y marco de validación en varias etapas del modelo RaDaR."
+        },
+        {
+          "t": "p",
+          "x": "RaDaR mostró el mejor rendimiento entre los modelos de código abierto evaluados, incluido DeepSeek-R1 (671-billion-parameter), en los benchmarks públicos y en cuatro conjuntos de validación externa. En un estudio de cohorte retrospectivo, situó el diagnóstico final entre los cinco primeros diagnósticos sugeridos antes de que se documentara la sospecha clínica en el 61.1% de los casos; la antelación media fue de 1.9 meses, el 50.2% del intervalo entre la primera consulta y la sospecha clínica."
+        },
+        {
+          "t": "p",
+          "x": "En un ensayo aleatorizado de asistencia a médicos, la ayuda de RaDaR mejoró la precisión diagnóstica de enfermedades raras de los médicos, el criterio principal de valoración, en 21.4 puntos porcentuales frente a la búsqueda en internet sola (P < 0.0001). Los estudios de ablación sugirieron que los datos sintéticos aportan una señal de entrenamiento útil para las enfermedades raras de cola larga. Identificador en el Chinese Clinical Trial Registry: ChiCTR2500115619."
+        }
+      ]
     }
   }
 }

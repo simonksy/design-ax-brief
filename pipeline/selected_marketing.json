@@ -1,96 +1,101 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "marketing",
-  "picks": [
+  "items": [
     {
-      "title": "카페24 쇼핑몰서 챗GPT 광고 바로 집행한다",
-      "url": "https://www.etnews.com/20261209000368",
-      "source": "전자신문",
       "tool": "Marketing",
+      "category": "marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "rationale": "New product launch: Cafe24 merchants can now create, run and measure ChatGPT ad campaigns from the store admin with product name/price/images synced automatically - the first Korean D2C platform integration for buying ChatGPT ads.",
-      "published_iso": "2026-12-09T15:04:11+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
-      "excerpt": "카페24가 쇼핑몰 관리자 페이지에서 상품 정보 연동부터 챗GPT 광고 캠페인 생성·집행·성과 관리까지 처리하는 '챗GPT 광고' 서비스를 출시했다. 상품명·가격·이미지가 자동 연동되고, 광고는 오픈AI 심사 후 챗GPT에 노출된다 - 국내 D2C 몰이 ChatGPT 광고를 직접 집행하는 첫 플랫폼 연동."
+      "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first-year numbers",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      "source": "Digiday",
+      "published_iso": "2026-12-09T05:01:00+00:00",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg",
+      "excerpt": "OpenAI is offering ad credits (eMarketer reports up to $300K) to advertisers to spend year-end budgets on ChatGPT Ads as it pushes toward first-year revenue targets.",
+      "rationale": "Concrete new buying incentive on the AI-chat ad surface; directly changes year-end budget decisions for advertisers."
     },
     {
-      "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
-      "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
-      "source": "Search Engine Roundtable",
       "tool": "Marketing",
+      "category": "marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "New ad format: OpenAI's Ads Manager docs now describe 16:9 hero image ads in ChatGPT, a larger visual unit still rolling out to accounts - creative teams need new assets sized for it.",
-      "published_iso": "2026-12-09T07:51:00-05:00",
-      "og_image": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
-      "excerpt": "OpenAI updated its Ads Manager help docs to say 16:9 hero image ads in ChatGPT 'are still rolling out' and may not yet be available for every account - a new larger visual ChatGPT ad format."
+      "title": "Google tests URLs on sponsored results in AI Mode",
+      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+      "source": "Search Engine Roundtable",
+      "published_iso": "2026-12-10T07:41:00-05:00",
+      "og_image": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png",
+      "excerpt": "Google is testing showing URLs in the sponsored-result ad snippets inside AI Mode; the same ad was seen with and without a URL under the headline.",
+      "rationale": "New ad-format test inside Google's AI search surface — paid placement in AI answers, core to the section brief."
     },
     {
-      "title": "Botify will replay AI agents' shopping trips to show where sales stall",
-      "url": "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/",
-      "source": "PPC Land",
       "tool": "Marketing",
+      "category": "marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "New agentic-commerce measurement tool: Botify Agent Journeys replays how AI shopping agents (Meta Muse, Grok) move through a retailer's site to show where agent-driven sales drop off.",
-      "published_iso": "2026-12-08T21:20:53+00:00",
-      "og_image": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg",
-      "excerpt": "Botify's new Agent Journeys replays how AI shopping agents (Meta's Muse and Grok Bot first) navigate a retailer's site, to show where agentic sales stall; enterprise retailers on a waitlist."
+      "title": "UCP checkout expands to YouTube Ads and more platforms",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "source": "Google Blog",
+      "published_iso": "2026-12-10T17:00:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png",
+      "excerpt": "Google is rolling out Universal Commerce Protocol (its agentic-commerce standard) checkout to YouTube Ads on mobile and TV in the U.S., plus BigCommerce, Salesforce and Stripe integrations.",
+      "rationale": "Primary source; agentic checkout lands inside YouTube ad units for the first time — a new shoppable-ad surface, not another AI Mode market expansion."
     },
     {
-      "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
-      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
-      "source": "AdExchanger",
       "tool": "Marketing",
+      "category": "marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "AI creative prediction: Bigged trains models on brand context and past performance to score how a video ad will do on Meta before it runs - a pre-flight check creative teams can use as Meta automates targeting and bidding.",
-      "published_iso": "2026-12-09T07:00:11+00:00",
-      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/08/creativecomesouttoplay.jpg",
-      "excerpt": "Bigged trains models on brand context and historical performance to predict how a video ad will perform on Meta before it runs, positioning AI creative prediction as the lever brands still control on Meta."
+      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
+      "source": "Digiday",
+      "published_iso": "2026-12-09T05:01:00+00:00",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg",
+      "excerpt": "AI agents should handle about 10% of the employee-owned agency's media buying by January and roughly 20% by December 2027, with humans supervising.",
+      "rationale": "Hard numbers on agentic media buying adoption at an agency, with a human-in-the-loop model other buyers can benchmark."
     },
     {
-      "title": "Google Tests Ads For Early Research Questions In Search",
-      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
-      "source": "Search Engine Journal",
       "tool": "Marketing",
+      "category": "marketing",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "New ad pilot: Google confirms it is piloting a new ad type for early-stage research questions in AI search, signalling paid placement moving up-funnel inside AI answers.",
-      "published_iso": "2026-12-08T23:05:08+00:00",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg",
-      "excerpt": "Google's Nick Fox says Google is piloting a new kind of ad for early-stage research questions in AI search and is 'reinventing the advertising experience' in Search, adding that rebuilding ads for AI answers will take time."
+      "title": "Profound wants software companies to market to coding agents, not just humans",
+      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+      "source": "AdExchanger",
+      "published_iso": "2026-12-10T14:00:16+00:00",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg",
+      "excerpt": "Coding agents now autonomously pick software tools; Profound is pitching vendors a way to see why agents do or don't select their products - marketing aimed at agents rather than developers.",
+      "rationale": "New customer-acquisition frontier: B2B software selling to the agents that pick tools; fills the agent-as-buyer angle from a third outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.etnews.com/20261209000368": {
+      "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261120000232",
+        "nearest": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
         "new_action": ""
       },
-      "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html": {
+      "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html": {
         "verdict": "new",
-        "nearest": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
+        "nearest": "https://www.searchenginejournal.com/google-ads-tests-asset-activity-page-with-weekly-ai-insights/596442/",
         "new_action": ""
       },
-      "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/": {
+      "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+        "new_action": "Google released UCP checkout inside YouTube Ads (mobile and TV, U.S.) plus BigCommerce, Salesforce and Stripe integrations — a new ad surface, not the AI Mode country expansion carded 11-30/12-02."
+      },
+      "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/": {
         "verdict": "new",
-        "nearest": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/": {
+      "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/": {
         "verdict": "new",
-        "nearest": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
-        "new_action": ""
-      },
-      "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/": {
-        "verdict": "new",
-        "nearest": "https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "SWAP 2026-12-10: Adweek 'Publicis Made an AI Holiday Action Movie in a Week' dropped after enrichment fact-check (AI only incidental; filmed live in an XR studio). Replaced with #11 AdExchanger Bigged (AI creative-performance prediction for Meta video ads; no history_match; nearest published creative-AI story is 12-09 PPC Land Adora ad-drafting agent - different company/product, so new). Considered #10 Butler/Till (an agency's agentic-buying share forecast, a plan rather than a release; Digiday) and #7 Coca-Cola System1 (follow-up of 11-20, ranking not a release) - Bigged ranked higher on creative actionability and adds a new outlet. Original curation: Dropped as duplicates / running stories: #4 SER Google Shopping ads AI label (likely-repeat of 12-03 SER 'Google AI Disclosure: Ad Created Or Edited With AI' - same disclosure label, extended surface); #6 PPC Land ChatGPT ads Start chat / agent chats (running story of 11-11 Digiday business agents sold as an ad and 11-27 SER 'ChatGPT Ads New Call-To-Actions, Business Agents Expand'; 12-09 curator dropped the same item); #15 Business Insider $3B run-rate question (analysis of the 12-07 Adweek $3B card, no new action); #13 TechCrunch Muse on Messenger (follow-up of 12-08 Muse EU; commerce agent surface, not ads - left out). Out of scope per marketing _note: #5 Search Console API (Search Console/SEO plumbing), #2 Google SearchInject GEO spam research (SEO, no paid placement), #17 11st ad award (awards excluded), #9 OpenAI advertiser incentives (business/revenue). Not picked on score: #10 Butler/Till agentic buying forecast, #14 InternetRetailing survey. ChatGPT Ads capped at 2 (#16 Cafe24 integration, #3 hero format - distinct actions). Outlets: 전자신문, SER, PPC Land, AdExchanger, SEJ - 5 distinct. #1 SEJ Nick Fox: 12-09 curator skipped a SER write-up of the same interview as commentary (not published, so no dup); kept today because the pilot of a new ad type is a concrete disclosure. Could not exact-grep published_urls.json (Read/Write only; file too large) - orchestrator should confirm URLs and key terms Cafe24 ChatGPT 광고 / hero ad 16:9 / Botify Agent Journeys / Bigged / Google discovery ads pilot across all sections."
+    "note": "Dropped: #9 TechCrunch Muse integrations (cross-section assignment -> design only). #2/#3 SER Search Console/GA AI metrics (one cluster c1; pure SEO/analytics plumbing, outside marketing _note). #4 Cloudflare page-data sharing and #5 Google GEO-spam research (crawler/SEO, no paid surface). #6 SEJ multilingual brand recommendations (organic AI visibility, no ad/sale angle). #8 Adweek Mendelsohn interview (commentary; Muse saturated). #13 Digiday Confessions and #15 InternetRetailing survey (weak/opinion). #14 Modern Retail AI scam marketing and #16 eMarketer Amazon agents (lower actionability; eMarketer has no og_image). #17 Coca-Cola System1 ranking (follows 11-20 Coca-Cola card; low). Outlets: Digiday x2, SER, Google Blog, AdExchanger."
   }
 }

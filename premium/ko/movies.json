@@ -19489,6 +19489,87 @@
           "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
         }
       ]
+    },
+    "movies/equity-fry-personality-rights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+        },
+        {
+          "t": "p",
+          "x": "Sir Stephen Fry가 AI 남용을 막을 법 개정을 정부에 촉구하는 Equity 새 영상에 나왔다. 소셜미디어용 짧은 영상으로, 연기자와 대중을 디지털 복제물에서 지킬 새 '인격권'을 요구하는 우리 캠페인의 하나다."
+        },
+        {
+          "t": "p",
+          "x": "코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 영상에 함께했다."
+        },
+        {
+          "t": "p",
+          "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
+        },
+        {
+          "t": "p",
+          "x": "정부는 이 문제로 의견을 수렴하겠다고 약속했지만 일정은 아직 정하지 않았다. 초상권이라고도 하는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호한다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리로 이뤄진다."
+        },
+        {
+          "t": "p",
+          "x": "우리는 시민들이 지역구 MP에게 이메일로 인격권 도입 지지를 요청해 주길 바란다."
+        }
+      ]
+    },
+    "movies/fxguide-nichols-gaussian-splats": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "WjTeUQDNTuk"
+        },
+        {
+          "t": "p",
+          "x": "가우시안 스플랫(Gaussian splats)은 시각효과 분야에서 손꼽히게 흥미로운 기술로 빠르게 떠올랐다. 실제 제작에 쓸 만큼 준비됐을까. 영화 제작자에게는 어떤 기회가 열릴까?"
+        },
+        {
+          "t": "p",
+          "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만났다. Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 토대로, 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 쓰는지 짚는다."
+        },
+        {
+          "t": "p",
+          "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 이어진다."
+        }
+      ]
+    },
+    "movies/stanislavsky-bekmambetov-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+          "cap": "Stanislavsky"
+        },
+        {
+          "t": "p",
+          "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 돌았다. 회사 설명으로는 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 같은 경력 있는 영화인들이 이 플랫폼을 써 왔다."
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky는 지금 영화업계 종사자에게만 초대제로 열려 있다. 회원마다 동료에게 나눠 줄 초대장이 주어지고, 플랫폼 웹사이트에서 직접 신청해도 된다."
+        },
+        {
+          "t": "p",
+          "x": "팀이 시나리오를 올리면 Stanislavsky가 장면·인물·장소로 나누고 제작 분야별 브리프를 만든다. 제작진은 이를 받아 각자 맡은 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로도 내보낸다."
+        },
+        {
+          "t": "p",
+          "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
+        },
+        {
+          "t": "p",
+          "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
+        }
+      ]
     }
   }
 }

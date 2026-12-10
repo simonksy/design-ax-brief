@@ -1,36 +1,7 @@
-{
-  "date": "2026-12-10",
-  "section": "design",
-  "media": [
-    {
-      "id": "mazda-astra-crashcan",
-      "type": "video",
-      "src": "pipeline/media/mazda-astra-crashcan.mp4",
-      "poster": "pipeline/media/mazda-astra-crashcan.jpg"
-    },
-    {
-      "id": "figma-pm-ai-toolkit",
-      "type": "video",
-      "src": "pipeline/media/figma-pm-ai-toolkit.mp4",
-      "poster": "pipeline/media/figma-pm-ai-toolkit.jpg"
-    },
-    {
-      "id": "graebert-ares-dwg-mcp",
-      "type": "video",
-      "src": "pipeline/media/graebert-ares-dwg-mcp.mp4",
-      "poster": "pipeline/media/graebert-ares-dwg-mcp.jpg"
-    },
-    {
-      "id": "niantic-vega-capture",
-      "type": "video",
-      "src": "pipeline/media/niantic-vega-capture.mp4",
-      "poster": "pipeline/media/niantic-vega-capture.jpg"
-    },
-    {
-      "id": "blaze-autopose-blender",
-      "type": "video",
-      "src": "pipeline/media/blaze-autopose-blender.mp4",
-      "poster": "pipeline/media/blaze-autopose-blender.jpg"
-    }
-  ]
-}
+{"date":"2026-12-11","section":"design","media":[
+{"id":"figma-agent-prototyping","type":"video","src":"pipeline/media/figma-agent-prototyping.mp4","poster":"pipeline/media/figma-agent-prototyping.jpg"},
+{"id":"adobe-meta-muse-agent","type":"image","src":"pipeline/media/adobe-meta-muse-agent.jpg"},
+{"id":"midjourney-v9-live-preview","type":"image","src":"pipeline/media/midjourney-v9-live-preview.jpg"},
+{"id":"flux31-video-bfl","type":"video","src":"pipeline/media/flux31-video-bfl.mp4","poster":"pipeline/media/flux31-video-bfl.jpg"},
+{"id":"leoai-simulation-drawing-agents","type":"image","src":"pipeline/media/leoai-simulation-drawing-agents.png"}
+]}

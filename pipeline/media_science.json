@@ -1,30 +1,7 @@
-{
-  "date": "2026-12-10",
-  "section": "science",
-  "media": [
-    {
-      "id": "science-molecule-one-gemini-coupling",
-      "type": "image",
-      "src": "pipeline/media/science-molecule-one-gemini-coupling.jpg"
-    },
-    {
-      "id": "science-claude-tess-tno2",
-      "type": "image",
-      "src": "pipeline/media/science-claude-tess-tno2.png"
-    },
-    {
-      "id": "science-nboi2-triple-detector",
-      "type": "svg"
-    },
-    {
-      "id": "science-gan-raman-graphene",
-      "type": "image",
-      "src": "pipeline/media/science-gan-raman-graphene.jpg"
-    },
-    {
-      "id": "science-michigan-phononic-metastructure",
-      "type": "image",
-      "src": "pipeline/media/science-michigan-phononic-metastructure.jpg"
-    }
-  ]
-}
+{"date":"2026-12-11","section":"science","media":[
+{"id":"alphafold-kinome-atlas","type":"video","src":"pipeline/media/alphafold-kinome-atlas.mp4","poster":"pipeline/media/alphafold-kinome-atlas.jpg"},
+{"id":"google-wmo-flood-pilot","type":"image","src":"pipeline/media/google-wmo-flood-pilot.png"},
+{"id":"diii-d-ml-spectroscopy","type":"image","src":"pipeline/media/diii-d-ml-spectroscopy.jpg"},
+{"id":"kth-quantum-neural-operator","type":"image","src":"pipeline/media/kth-quantum-neural-operator.jpg"},
+{"id":"baylor-hippocampus-llm-attention","type":"image","src":"pipeline/media/baylor-hippocampus-llm-attention.jpg"}
+]}

@@ -8136,6 +8136,151 @@
           "x": "The announcement gives no price, no error rates for product QA and no performance figures for Ask Adora; features are free during the beta."
         }
       ]
+    },
+    "marketing/google-aimode-ad-urls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode. I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode."
+        },
+        {
+          "t": "p",
+          "x": "This was first spotted by Sachin Patel who posted this at SEW and wrote, \"Google AI Mode is now showing URLs with the sponsored ads that appear at the bottom of the page.\""
+        },
+        {
+          "t": "p",
+          "x": "I was able to replicate this, here is a screenshot of this side-by-side, so you can see for yourself:"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+        },
+        {
+          "t": "p",
+          "x": "URLs should drive more clicks on these ads, but I assume Google is testing that with actual data."
+        },
+        {
+          "t": "p",
+          "x": "Forum discussion at X."
+        }
+      ]
+    },
+    "marketing/ucp-youtube-ads-checkout": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "We're rolling out Universal Commerce Protocol-powered checkout to YouTube Ads on mobile and TV across the U.S., letting you buy items directly with Google Pay. You can now purchase products the moment you see them in videos without opening new tabs or re-entering payment details."
+        },
+        {
+          "t": "p",
+          "x": "We co-developed the Universal Commerce Protocol (UCP) as an open standard with the industry. On Google, that already includes the Gemini app, as well as AI Mode and organic product listings on Search. Hundreds of thousands of brands are already active on UCP across Google."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+        },
+        {
+          "t": "p",
+          "x": "UCP-powered checkout works within Demand Gen and Performance Max campaigns in YouTube Ads, through Google Ads and Display & Video 360. Products come from your Google Merchant Center feed."
+        },
+        {
+          "t": "p",
+          "x": "New e-commerce platform integrations are rolling out, like KONG via BigCommerce, SharkNinja powered by Salesforce, and various merchants using Stripe. PayPal and WooCommerce will follow, and Shopify is expanding UCP-powered checkout on Google to all eligible merchants across the U.S., Canada, and Australia. Because UCP complements how agents can browse the web on consumers’ behalf, it helps unlock reliable agentic experiences, including Tasks in Gemini."
+        }
+      ]
+    },
+    "marketing/butlertill-agentic-buying": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December."
+        },
+        {
+          "t": "p",
+          "x": "VP of channel activation Ryan Lammela said the investments were being driven by the Model Context Protocol, or MCP: every platform that opens an MCP server becomes somewhere an agent can buy without a bespoke integration. He singled out Meta’s server as the example."
+        },
+        {
+          "t": "p",
+          "x": "Even with a fifth of all its buying through agents by next December, he expects “most of our buying will still happen like the quote-unquote traditional way.” WPP doesn’t expect its buying agent to handle scaled buys until 2028 at the earliest."
+        },
+        {
+          "t": "p",
+          "x": "The plan involves a lot of babysitting: agents pull in data every day and anything that looks off gets kicked to a person. Butler/Till’s first agentic buy, for brewer Geloso Beverage Group alongside Pubmatic, ran over the 2025 holidays and slashed DSP fees; pilots in CTV, display and audio with iHeartMedia followed."
+        }
+      ]
+    },
+    "marketing/profound-coding-agent-marketing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Welcome to the lexicon, B2A – or business-to-agent – marketing: reaching and influencing AI agents who are making the final purchase in place of a human. Coding agents like Claude Code and OpenAI Codex can autonomously decide which tools to use in the process of code development."
+        },
+        {
+          "t": "p",
+          "x": "On Thursday, AI marketing platform Profound announced a set of capabilities called Coding Agent Experience to help software companies determine when and why their tools are – and aren’t – being selected by coding agents."
+        },
+        {
+          "t": "p",
+          "x": "While user reviews and social media comments hold sway in AEO, coding agents generally weigh developer documentation from first-party sources more heavily, said Head of Product Joey Loi. Coding Agent Experience assesses four metrics: presence, recommendation, alternative and negative sentiment (“rejected”)."
+        },
+        {
+          "t": "p",
+          "x": "Profound analyzes prompt data accessed through licensed panels and categorized by industry. “The more that your content or documentation speaks to exactly what the agent or the customer wants,” said Loi, “the easier it is for them to go understand you and reference your content.”"
+        }
+      ]
+    },
+    "marketing/cafe24-chatgpt-ads-console": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+          "cap": "〈Source: Cafe24〉"
+        },
+        {
+          "t": "p",
+          "x": "Online shop operators using Cafe24 can now run ChatGPT ads directly without visiting a separate ad management page. Cafe24 said on the 9th that it has launched a 'ChatGPT Ads' service that lets merchants create and run ChatGPT ad campaigns from shops built on its platform."
+        },
+        {
+          "t": "p",
+          "x": "The service integrates generative artificial intelligence (AI) advertising features into the existing shop operating environment. Everything from syncing product information to creating and running ad campaigns and managing performance can be handled in the Cafe24 shop admin page."
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT ads surface relevant products or services while users explore information in conversation with AI. Unlike conventional ads centered on search keywords or feed placements, they suggest products that fit the context of the user's conversation."
+        },
+        {
+          "t": "p",
+          "x": "Setup has also been simplified. Once a ChatGPT ad account is connected in the Cafe24 shop admin, information registered to the shop, such as product names, prices and images, is synced automatically. When product information changes, the data used in the ads is also updated periodically."
+        },
+        {
+          "t": "p",
+          "x": "Based on the synced products, merchants can set the ad name, daily budget, end date, ad objective and more. Ads appear in ChatGPT once they pass OpenAI's review and are approved. Campaign status, such as under review, running, paused or ended, can also be checked in the shop admin."
+        },
+        {
+          "t": "p",
+          "x": "Ad performance analytics are also provided. Merchants can check key metrics such as impressions, clicks, ad spend, number of purchases, revenue and return on ad spend (ROAS), and use them to analyze ad efficiency and adjust their operating strategy."
+        },
+        {
+          "t": "p",
+          "x": "Lee Jae-seok, CEO of Cafe24, said, “The growing number of consumers who search for and compare products through AI is a new growth opportunity for both Cafe24 and online businesses,” adding, “We will keep strengthening our platform capabilities so that Cafe24's commerce infrastructure can translate into business competitiveness for our customers even as the market environment changes.”"
+        },
+        {
+          "t": "p",
+          "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
+        }
+      ]
     }
   }
 }

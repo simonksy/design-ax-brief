@@ -15486,6 +15486,146 @@
           "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
         }
       ]
+    },
+    "design/adobe-meta-muse-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+          "cap": "插图：Meta的Muse在聊天窗口中让AI智能体处理一份PDF。(Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Adobe推出了面向Muse的Adobe集成，把其创意套件中的四款工具带给这一AI智能体。上线时，Adobe for Muse可配合Express、Photoshop、Lightroom和Acrobat服务使用。借助Adobe连接器，用户无需切换到Adobe软件，就能在Muse内使用这些功能，并让智能体处理图像和PDFs相关任务。用户可以在聊天窗口中让Muse智能体连接Adobe，也可以在Muse的设置菜单中手动关联账户。目前仅面向US用户推出，之后会增加更多市场。"
+        },
+        {
+          "t": "p",
+          "x": "除了与Meta平台的新合作，Adobe还宣布推出面向Microsoft的Copilot Cowork的连接器。Microsoft的这一智能体AI将能在整个Microsoft 365套件中使用更全面的Adobe Creative Cloud软件。这是一项面向企业的合作，仅向Copilot企业客户开放，但这两大企业平台的联手可能为目标用户节省大量时间。"
+        },
+        {
+          "t": "p",
+          "x": "Adobe一边开发自家工具Firefly，一边广泛寻求与AI公司合作。今年以来，它不断为ChatGPT和Claude的连接器增加功能。今天的消息还包括Adobe Claude连接器的更新，可在Anthropic的聊天机器人中提供更精确、更可控的图像编辑。"
+        }
+      ]
+    },
+    "design/midjourney-v9-live-preview": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Midjourney于韩国时间12月10日发布图像生成模型V9。在这一版本中，撰写提示词的同时就能预览图像。即使还没把一句话写完并发送，也能看到目前输入的词语会引出怎样的画面。"
+        },
+        {
+          "t": "p",
+          "x": "变化在于可以一边看图像一边选择下一个词。比如先写下“火烈鸟”这一主题，再依次加上背景色和质感，就能一边观察每个表达如何体现在画面中，一边打磨句子。反之，对于构图、颜色乃至画面中的文字都已事先确定的工作，它提供可处理冗长复杂指令的“思考模式”。"
+        },
+        {
+          "t": "p",
+          "x": "Midjourney公开的四张图片展示了V9表现不同材质和文字的示例。第一张把蓝色背景前的火烈鸟与放在其喙旁的剪刀像一组照片那样并置。第二张将整张脸与眼睑特写并排，呈现涂在深色皮肤上的白色颜料的纹理。在汇集六张海报的图片中，从褪色印刷品上的细小正文到多色蜿蜒的粗体标题字都清晰可见。"
+        },
+        {
+          "t": "p",
+          "x": "V9还包含用于修改已生成图像的新编辑模型，以及提升分辨率的4K 放大器。Midjourney表示，将向过去订阅过、目前未使用付费订阅的账户提供25次图像生成额度，用于体验V9。"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+          "cap": "蓝色背景上的火烈鸟与剪刀特写"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+          "cap": "涂有白色颜料的脸部与眼睑质感"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+          "cap": "使用不同字体的六张复古海报"
+        }
+      ]
+    },
+    "design/flux31-video-bfl": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Black Forest Labs推出FLUX 3.1 Video，称其为“高质量reference-to-video领域#1-ranked且最快的模型”。它能在一次请求中结合图像、片段和音频，生成带声音的视频，并经过训练，在尝试新镜头时保留角色和产品的细节。"
+        },
+        {
+          "t": "p",
+          "x": "新功能包括：多参考生成（一次请求中使用多张图像、多个视频片段和音频，或一段视频搭配多张图像）、更好的人物与产品一致性、没有过度处理感的自然输出，以及更快的生成、参考与编辑。同一个端点还支持虚拟试穿、驱动视频、角色设定图、图像转视频和视频编辑。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+          "cap": "Design Arena榜单：FLUX 3.1 Video以1338 Elo在Multi-Image to Video中排名#1。"
+        },
+        {
+          "t": "p",
+          "x": "FLUX 3.1 Video在Design Arena的两个reference-to-video排行榜上均以#1首次亮相，生成视频的速度比平均模型快2.4×以上（用两张参考图像生成一段5-second 720p视频需28.1 s）。"
+        },
+        {
+          "t": "p",
+          "x": "已知局限：超长视频、包含大量参考的提示词以及部分电影感或动作密集的场景，对该模型来说仍较困难。FLUX 3.1 Video可通过BFL API使用，提供快速和高质量设置。"
+        }
+      ]
+    },
+    "design/leoai-simulation-drawing-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+        },
+        {
+          "t": "p",
+          "x": "开发机械工程副驾驶的初创公司Leo AI在夏季发布了Leo Design Agent和Leo Inspection Agent。如今它又发布了两个智能体：运行FEA分析的Leo Simulation Agent，以及生成2D 图纸的Leo Drawing Agent。Leo AI CEO Maor Farid表示，这四个智能体合在一起“对应工程的四个主要部分”。"
+        },
+        {
+          "t": "p",
+          "x": "Simulation Agent并不使用AI-based仿真（代理建模），而是采用经典FEA技术。“我们做的不是AI仿真，”Farid说，“Leo仿真智能体在后台运行传统求解器……屈曲、线性和非线性问题都由我们的智能体严格求解。”"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+          "cap": "在Leo中运行的仿真结果。（图片：Leo AI）"
+        },
+        {
+          "t": "p",
+          "x": "Farid称，该智能体胜过Ansys、Abaqus和Nastran等现有工具。Leo使用开源有限元求解器进行分析（Farid拒绝透露具体名称），并结合来自高保真工程资料和手册的最佳实践。Leo AI计划在几周内发布与现有工具对比的基准报告，其中包括标准NAFEMS基准测试。"
+        }
+      ]
+    },
+    "design/mazda-astra-crashcan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "cap": "被仿真气流环绕的一辆红色Mazda CX-5。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI的Forward Deployed Engineers与Mazda的空气动力学团队和碰撞安全团队合作。从一块矩形毛坯出发，Mazda的设计与仿真准则被写入Codex技能；随后Astra在Siemens NX中自主探索吸能盒形状，在HyperMesh中划分网格并运行碰撞仿真。经过数十轮迭代，它找到一种设计：在仿真中吸收的能量接近毛坯的两倍，重量更轻，传递的峰值力相同。"
+        },
+        {
+          "t": "p",
+          "x": "在格栅与引擎盖之间的面板上，Astra运行OpenFOAM仿真，约24小时便找到一种局部压力亏损降低12.8%的形状。但Mazda用精度更高的STAR-CCM+复核后发现，由于改向的气流扰乱了车尾尾流，总阻力反而上升。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+          "cap": "智能体团队探索车辆设计、模拟气流，并通过共享记忆板分享结果。"
+        },
+        {
+          "t": "p",
+          "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
+        }
+      ]
     }
   }
 }

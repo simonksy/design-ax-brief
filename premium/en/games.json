@@ -15249,6 +15249,153 @@
           "x": "Build is one of many relatively new AI-powered game-making tools that have hit the market. Google now offers two — Google Playground, which launched in October, and Pillowfort, which was announced last week — and the company worked with Unity on its Unity Spark tool. Meta is also building a mobile app for making games called Horizon Create that launched in early access in September."
         }
       ]
+    },
+    "games/unity-6-7-lts-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+          "cap": "Unity 6.7 LTS is now available"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS is here with Project Auditor, Surface Cache GI, Neural Texture Compression, and Unity CLI. As a Long-Term Support release, 6.7 comes with two years of regular bug-fix patches and critical platform updates."
+        },
+        {
+          "t": "p",
+          "x": "New in Unity 6.7 is a Project Auditor view that identifies areas of your project that rely on Mono-specific behavior and flags what to resolve before moving to Unity 7's CoreCLR foundation, arriving in early 2027."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
+          "cap": "Surface Cache GI lighting effects in the new Atrio sample scene"
+        },
+        {
+          "t": "p",
+          "x": "Surface Cache GI brings dynamic, real-time indirect lighting to a wide range of hardware with no baking and no lightmap UV authoring. Native NTC uses a trained model to compress textures far beyond traditional formats at near-lossless quality, cutting runtime memory and shrinking download sizes."
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS utilizes the Unity CLI to automate your workflows and open your project to the tools you already work in. Automate builds, script repetitive tasks, and let coding agents operate directly in your Unity project."
+        }
+      ]
+    },
+    "games/directx-compute-graph-compiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft's engineers explained that AI workloads can often achieve just 5–10% of their expected theoretical throughput, despite modern processors packing increasingly powerful dedicated AI acceleration hardware. One of the biggest culprits is memory."
+        },
+        {
+          "t": "p",
+          "x": "To address this, Microsoft is developing the DirectX Compute Graph Compiler (DXCGC), a technology designed to automatically optimize AI workloads for the underlying hardware. It can combine multiple calculations to reduce unnecessary memory transfers. Microsoft is working alongside AMD, NVIDIA, Intel, and Qualcomm to establish a common foundation for AI acceleration on Windows."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
+          "cap": "DirectX Compute Graph Compiler flow. Image credit: AMD GPUOpen."
+        },
+        {
+          "t": "p",
+          "x": "DXCGC has been in private preview with select gaming partners since September 2026. The company is now targeting early 2027 for both its public preview and open-source release. For PC gamers, this could translate into more efficient AI-powered graphics, including advanced lighting, image reconstruction, and other neural rendering techniques."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
+          "cap": "Neural denoising, AI-powered upscaling, and even water simulations could benefit. Image credit: Microsoft."
+        }
+      ]
+    },
+    "games/playstation-cto-ai-pipelines": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Speaking to Globant, Villegas said PlayStation is using AI to \"amplify creative throughput\" by improving decades-old workflows."
+        },
+        {
+          "t": "p",
+          "x": "\"We have these workflows that were set up decades ago, and nobody has looked at them because they have worked reliably for many releases [...] They could be more efficient in terms of iteration times, and AI has been the perfect excuse to look at many of them.\""
+        },
+        {
+          "t": "p",
+          "x": "Earlier this year, PlayStation explained how its first-party teams adopted AI tools such as Mockingbird to generate facial models from performance capture. Villegas also recalled how machine learning saved hundreds of hours of manual anti-cheat work on Destiny."
+        },
+        {
+          "t": "p",
+          "x": "He also warned of budgets \"of over $200 million\": \"Do we really need to make 200 to 300 hour games? Is that really what the players want?\""
+        }
+      ]
+    },
+    "games/kaizen-fortnite-ai-refusal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
+          "cap": "Promise Mascot Agency key art (Image credit: Kaizen Game Works)"
+        },
+        {
+          "t": "p",
+          "x": "Indie RPG Promise Mascot Agency is getting a Fortnite collaboration, and in the wake of recent AI backlash aimed at the battle royale, developer Kaizen Game Works clarifies that Epic asked permission to use AI in the crossover – a request it denied."
+        },
+        {
+          "t": "p",
+          "x": "On Bluesky, the studio says on Epic: \"They asked if they were able to use AI on it, we said no. So no AI was used in the development of our assets. That was very important to us.\""
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
+          "cap": "Fortnite Infinite (Image credit: Epic Games)"
+        },
+        {
+          "t": "p",
+          "x": "In a follow-up post, the studio says: \"For transparency, we didn't manage to secure a deal for our next game after Promise Mascot Agency. This deal is keeping our studio open.\" It adds: \"Selling out for one last ditch at another chance wasn't on our punk-ethos vision board, but it's survival at this point.\""
+        }
+      ]
+    },
+    "games/games-switch2-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a \"neural network-based spatial upscaler\" that has been purpose-built for Switch 2, and is part of the reason games like The Legend of Zelda: Ocarina of Time remake and Donkey Kong Bananza look and perform so well."
+        },
+        {
+          "t": "p",
+          "x": "This tool, per the dataminer, is called \"NDSR\" - a tool that uses a version of AI to upscale the visuals of a game and make them higher resolution on the screen."
+        },
+        {
+          "t": "video",
+          "yt": "T4Eh0M-Sh_g"
+        },
+        {
+          "t": "p",
+          "x": "\"NDSR\" is a spatial upscaler, which means it only operates on the image data of a single frame - this isn't an AI tool like Nvidia's DLSS 5. Nintendo's take on upscaling tech is more akin to AMD's FSR1. The Ocarina of Time remake reportedly uses \"three different variants of NDSR\": \"Normal\", \"VR\", and \"VR Light\" - most frequently \"VR Light\", whereas most other Switch 2 games tend to use \"Normal\"."
+        },
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Screenshot-2026-12-09-100302.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+          "cap": "A great slider tool. | Image credit: OatmealDome.me"
+        },
+        {
+          "t": "p",
+          "x": "Games that use \"NDSR\" include Mario Kart World, The Legend of Zelda: Ocarina of Time, Donkey Kong Bananza, Splatoon Raiders, Nintendo Switch Sports Resort, Xenoblade Chronicles X (Switch 2), Kirby Air Riders, and The Legend of Zelda: Tears of the Kingdom and Breath of the Wild."
+        },
+        {
+          "t": "p",
+          "x": "Nintendo itself has not formally revealed or spoken about this \"NDSR\" tech."
+        }
+      ]
     }
   }
 }

@@ -1,32 +1,7 @@
-{
-  "date": "2026-12-10",
-  "section": "develop",
-  "media": [
-    {
-      "id": "vscode-1150-agents-window",
-      "type": "video",
-      "src": "pipeline/media/vscode-1150-agents-window.mp4",
-      "poster": "pipeline/media/vscode-1150-agents-window.jpg"
-    },
-    {
-      "id": "jetbrains-kite-slack-agent",
-      "type": "image",
-      "src": "pipeline/media/jetbrains-kite-slack-agent.png"
-    },
-    {
-      "id": "paypal-mcp-gateway-scale",
-      "type": "image",
-      "src": "pipeline/media/paypal-mcp-gateway-scale.png"
-    },
-    {
-      "id": "github-malicious-repos-agent-configs",
-      "type": "image",
-      "src": "pipeline/media/github-malicious-repos-agent-configs.jpg"
-    },
-    {
-      "id": "alpine-linux-ai-code-policy",
-      "type": "image",
-      "src": "pipeline/media/alpine-linux-ai-code-policy.jpg"
-    }
-  ]
-}
+{"date":"2026-12-11","section":"develop","media":[
+{"id":"copilot-programmatic-toolcalls","type":"image","src":"pipeline/media/copilot-programmatic-toolcalls.jpg"},
+{"id":"proton-lumo-code-agent","type":"image","src":"pipeline/media/proton-lumo-code-agent.png"},
+{"id":"agent-exploit-disclosure-study","type":"image","src":"pipeline/media/agent-exploit-disclosure-study.jpg"},
+{"id":"gitlab-hidden-agent-prompt","type":"image","src":"pipeline/media/gitlab-hidden-agent-prompt.png"},
+{"id":"harnesstax-cost-study","type":"image","src":"pipeline/media/harnesstax-cost-study.png"}
+]}

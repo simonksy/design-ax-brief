@@ -14215,6 +14215,87 @@
           "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
         }
       ]
+    },
+    "movies/equity-fry-personality-rights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+        },
+        {
+          "t": "p",
+          "x": "Sir Stephen Fry aparece en un nuevo video de Equity que pide al Gobierno cambiar la ley para frenar los abusos de la inteligencia artificial (AI). El corto para redes sociales forma parte de nuestra campaña por nuevos 'derechos de personalidad' que protejan a los intérpretes y al público de las réplicas digitales."
+        },
+        {
+          "t": "p",
+          "x": "También participan en el video el humorista Ben Miller; el actor y director Freddie Fox; la actriz Chipo Chung; la actriz y consejera de Equity Roshani Abbey; y la actriz y presidenta de Equity Lynda Rooke."
+        },
+        {
+          "t": "p",
+          "x": "Comienza con Sir Stephen diciendo: “En un mundo de IA, debemos protegernos del robo de las grandes tecnológicas”. Y continúa: “Ahora mismo, las empresas de IA pueden tomar tu voz o tu imagen para crear réplicas digitales, que pueden usar casi como quieran, sin tu consentimiento y sin pagarte”."
+        },
+        {
+          "t": "p",
+          "x": "El Gobierno ha prometido abrir una consulta sobre el tema, pero aún no ha fijado un calendario. Los derechos de personalidad, a veces llamados derechos de imagen, protegerían la apariencia física, la voz, los gestos y el movimiento únicos de una persona: un derecho de propiedad que permitiría a los intérpretes profesionales licenciar el uso de su imagen, y derechos personales que permitirían a cualquiera oponerse a réplicas digitales no autorizadas."
+        },
+        {
+          "t": "p",
+          "x": "Pedimos a la gente que escriba un correo a su MP para pedirle que apoye la introducción de los derechos de personalidad."
+        }
+      ]
+    },
+    "movies/fxguide-nichols-gaussian-splats": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "WjTeUQDNTuk"
+        },
+        {
+          "t": "p",
+          "x": "Los Gaussian splats se han convertido rápidamente en una de las tecnologías más interesantes de los efectos visuales, pero ¿hasta qué punto están listos para la producción y qué oportunidades ofrecen a los cineastas?"
+        },
+        {
+          "t": "p",
+          "x": "En este episodio del fxpodcast, Mike Seymour conversa con Chris Nichols, director de Proyectos Especiales en Chaos, para explorar la aplicación práctica de los Gaussian splats en la producción virtual, a partir de la experiencia de Nichols en el desarrollo de su largometraje independiente del Oeste, June, July."
+        },
+        {
+          "t": "p",
+          "x": "Los capítulos incluyen los Gaussian splats en grandes producciones, la manipulación de la iluminación sobre Gaussian splats, NeRFs frente a Gaussian splats, los 4D splats, cómo puede intervenir la IA (AI) y si los Gaussian splats están listos para la producción."
+        }
+      ]
+    },
+    "movies/stanislavsky-bekmambetov-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+          "cap": "Stanislavsky"
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky, la plataforma de cine con AI del director Timur Bekmambetov (Searching), ya está disponible para el público."
+        },
+        {
+          "t": "p",
+          "x": "Durante los últimos nueve meses, Stanislavsky ha estado en beta privada. La empresa afirma que la plataforma ha sido utilizada por varios estudios de Hollywood y por profesionales consolidados del cine, entre ellos el diseñador de producción John Myhre (Chicago)."
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky ya está disponible para profesionales de la industria cinematográfica solo por invitación. Cada miembro recibirá invitaciones para compartir con sus colegas. Los profesionales también pueden solicitar acceso a través del sitio web de la plataforma."
+        },
+        {
+          "t": "p",
+          "x": "La plataforma permite a los equipos subir un guion, que Stanislavsky desglosa en escenas, personajes y localizaciones, y genera informes para cada área de la producción. Después, cada miembro de la producción puede materializar su trabajo de forma virtual. Los proyectos también pueden exportarse a programas de edición estándar del sector, como Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+        },
+        {
+          "t": "p",
+          "x": "“Creo que el cine es una forma de arte colectiva. La mayoría de nosotros llegamos al cine porque nos encanta hacer películas juntos”, dijo Bekmambetov en un comunicado."
+        },
+        {
+          "t": "p",
+          "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
+        }
+      ]
     }
   }
 }

@@ -1,96 +1,62 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "movies",
   "items": [
     {
-      "title": "‘Searching’ Filmmaker Timur Bekmambetov Launches AI Filmmaking Platform Stanislavsky",
-      "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
-      "source": "Deadline",
-      "published_iso": "2026-12-09T15:00:00+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-      "excerpt": "Bekmambetov's Stanislavsky leaves a nine-month private beta used by several Hollywood studios and opens to film professionals on an invite-only basis. It breaks an uploaded screenplay into scenes, characters and locations, generates briefs per department, lets each crew member virtually realize their work, and exports to Premiere Pro, Resolve and Final Cut.",
+      "title": "AI Microdrama 'My Boyfriend Is a Black Cat' Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia",
+      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+      "source": "Variety",
+      "published_iso": "2026-12-09T08:53:27+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=563&crop=1",
+      "excerpt": "A Singapore-conceived, Korean-language generative-AI romantic fantasy series launches worldwide on NetShort in January 2027; at ATF's AIGCXCHANGE zone MO2 Media and TVD Asia also announced a plan to produce up to 1,000 AI-made vertical dramas for Indonesia next year.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "New platform out of beta: script breakdown into per-department briefs, with export to Premiere, Resolve and Final Cut. Crews can put it into their pre-production now."
+      "rationale": "Two concrete deals: a global NetShort release for an AI series and a plan for up to 1,000 AI vertical dramas for Indonesia. This is where AI microdrama production is actually being commissioned."
     },
     {
-      "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
-      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
-      "source": "Engadget",
-      "published_iso": "2026-12-08T23:00:16+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/l-intro-1796770623.jpg",
-      "excerpt": "YouTube has opened its likeness-detection tool, which finds AI deepfakes of a person's face so they can request takedowns, to anyone with an account via the mobile app. Previously it was limited to Partner Program creators.",
+      "title": "Sir Stephen Fry fronts call for new law to curb AI abuse",
+      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
+      "source": "Equity",
+      "published_iso": "2026-12-10T16:02:00+00:00",
+      "og_image": "https://www.equity.org.uk/media/b23dlxg3/equity-commitees-womens-committee.jpg",
+      "excerpt": "UK performers' union Equity launches a campaign video fronted by Stephen Fry (with Ben Miller, Freddie Fox, Lynda Rooke) urging the public to email MPs demanding new 'personality rights' against unconsented AI digital replicas of voice and likeness.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "Concrete rollout: likeness protection now covers every YouTube account, which actors and filmmakers can enroll in today."
+      "rationale": "The union's primary source on a formal new campaign for UK personality rights against AI replicas of voice and likeness. It names what performers are asking Parliament to legislate."
     },
     {
-      "title": "This CEO Wants to Pay Studios Like Disney’s Pixar for AI-Based Content Without Asking Permission First. Will It Work? (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
-      "source": "Variety",
-      "published_iso": "2026-12-09T14:00:00+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=563&crop=1",
-      "excerpt": "Arcos Labs (Nelson Chu, VN platform) says it sent unsolicited four-figure 'style royalty' checks to Pixar, A24 and Studio Ghibli based on user generations that imitate their looks, hoping to head off legal action. A source at A24 says it received no check and has never dealt with the company.",
+      "title": "Chris Nichols on 3D Gaussian splats and more (fxguide)",
+      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
+      "source": "fxguide",
+      "published_iso": "2026-12-09T07:19:09-08:00",
+      "og_image": "https://i.ytimg.com/vi/WjTeUQDNTuk/maxresdefault.jpg",
+      "excerpt": "fxguide talks with Chris Nichols about how production-ready 3D Gaussian splats are for visual effects and the opportunities they open for VFX pipelines.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "New, contested attempt to pay studios 'style royalties' for AI imitation. It tests how studio aesthetics might be licensed."
-    },
-    {
-      "title": "The Microdrama Gold Rush Is Already Over | Analysis",
-      "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
-      "source": "TheWrap",
-      "published_iso": "2026-12-09T14:00:00+00:00",
-      "og_image": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg",
-      "excerpt": "Leading Chinese microdrama companies, including ReelShort, GoodShort and DramaBox, are shifting their output and monetization to AI-generated series, and live-action vertical productions are drying up for actors and crews.",
-      "tool": "Movies",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "rationale": "Reports that AI series are replacing live-action microdrama shoots at the biggest platforms. This changes where vertical crews find work."
-    },
-    {
-      "title": "Meet the AI Startup A Surprising Number of Hollywood Power Players Believe In",
-      "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-09T20:29:51+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-      "excerpt": "Legend, an AI tool from the Gen Z founder of Lore, predicts how audience segments will react to specific characters and scenes, for example whether an 'Avengers: Doomsday' cameo warrants more lines or marketing spend. Investors include people at Range Media Partners and Village Global.",
-      "tool": "Movies",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "rationale": "New AI tool that predicts audience reactions to individual characters and scenes, used to steer lines and marketing spend. Fills an analytics slot nothing else in the pool covers."
+      "rationale": "A practitioner's assessment of whether Gaussian splats are ready for VFX production pipelines. It is a craft and pipeline view that is otherwise missing from today's pool."
     }
   ],
   "dedup": {
     "checks": {
-      "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/": {
+      "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/": {
         "verdict": "new",
-        "nearest": "https://www.broadcastnow.co.uk/tech-innovation/screenweaver-adds-ai-powered-production-platform-to-script-editor/5222724.article",
+        "nearest": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
         "new_action": ""
       },
-      "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/": {
+      "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse": {
         "verdict": "new",
-        "nearest": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
+        "nearest": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
         "new_action": ""
       },
-      "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/": {
+      "https://www.youtube.com/watch?v=WjTeUQDNTuk": {
         "verdict": "new",
-        "nearest": "https://variety.com/2026/film/global/docmakers-archive-sale-ai-training-dos-and-donts-1236951760/",
-        "new_action": ""
-      },
-      "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/": {
-        "verdict": "new",
-        "nearest": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
-        "new_action": ""
-      },
-      "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/": {
-        "verdict": "new",
-        "nearest": "",
+        "nearest": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
         "new_action": ""
       }
     },
-    "note": "Dropped under the binding brief: #2 Born of the Tide (same Kling Tanka/'Danjia' film carded 12-08, sedaily); #13 Nano Banana 3 in Flow (follow-up to 12-09 design Nano Banana 3, assigned away from movies). Dropped as follow-ups with no new action: #8 IndieWire exec analysis and #9 Sarandos remarks (commentary on the Feige card from 12-08 and the Fincher/Cliff Booth cards from 11-22 and 12-01); #7 Munmu VFX making-of (extra reporting on the 11-13 card, no new release). Skipped as weak or overlapping: #4 Variety NetShort microdrama (overlaps the TheWrap microdrama pick, and Variety would have a second card); #6 THR pin-ups commentary; #11 Mylod no-AI statement; #14 Dystopian Studios launch (saturated angle); #15 Autodesk vendor piece. Limitation: the curator has only Read, so published_urls.json could not be exact-grepped across sections. The orchestrator should scan the archive for 'Stanislavsky', 'likeness detection' (YouTube; possible earlier politics/gadgets card on an earlier expansion, but opening it to all accounts is a new rollout), 'Arcos Labs', 'Legend'/'Lore' and 'ReelShort AI' before roll."
+    "note": "Only 3 picks: the pool had 7 items and 4 were dropped, so the floor of 3 is met with no padding. Dropped under the binding brief: #1 Variety 'Born of the Tide' (same Kling feature film carded 12-08 via sedaily, history_match related); #2 IndieWire 'Gods Don't Give Gifts' review (likely-repeat of 12-06 THR, and the film was carded 11-24 and 11-30 as well; a review is not a new action); #7 The Decoder Getty v Stability appeal (assigned to politics only). Dropped as a follow-up with no new action: #6 Deadline Screenburn '600 writers' (same product as the 11-14 Broadcast launch card; beta usage stats come ahead of a wider launch, not a new release). Nearest stories: the NetShort/Indonesia deal differs from the 12-10 TheWrap microdrama analysis and the 12-01 JAFF panel. The Fry 'personality rights' campaign differs from the 12-03 Equity-Pact vote and the 12-01 open letter against deepfakes. The fxguide splats interview differs from the 12-01 Vizrt product release. Limitation: the curator has only Read, so published_urls.json was not exact-grepped across sections. The orchestrator should scan for 'Stephen Fry' / 'Equity personality rights' (possible politics overlap), 'NetShort' and 'Black Cat' before roll."
   }
 }

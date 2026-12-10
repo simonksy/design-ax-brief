@@ -13692,6 +13692,122 @@
           "x": "MRT3 se ejecuta localmente en Apple Silicon mediante un motor de streaming de código abierto en C++/MLX, y mantiene una trama cada 40 ms gracias a una caché KV de ventana deslizante, cuantización de 8-bit y destilación CFG de una sola pasada."
         }
       ]
+    },
+    "music/nz-aotearoa-charts-aiban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Nueva Zelanda sigue los pasos de Australia y ha decidido introducir nuevas reglas de elegibilidad para las Official Aotearoa Music Charts, que prohíben por completo la música de AI. Con las nuevas reglas, que entrarán en vigor el 14 de diciembre, las grabaciones generadas íntegramente por AI (AI-generated) no podrán aparecer en las listas de Nueva Zelanda."
+        },
+        {
+          "t": "p",
+          "x": "No obstante, los artistas podrán seguir incorporando elementos de inteligencia artificial a su proceso creativo, siempre que no superen de forma sustancial el componente humano de su trabajo. Cada canción presentada también deberá cumplir la legislación aplicable y no suscitar sospechas de manipulación del streaming o de las listas."
+        },
+        {
+          "t": "p",
+          "x": "Las grabaciones no elegibles podrán retirarse de las listas de forma prospectiva o retroactiva, con ajuste de posiciones, retirada de certificaciones y revocación de cualquier Number One Award; tampoco podrán optar a los Aotearoa Music Awards."
+        },
+        {
+          "t": "p",
+          "x": "En agosto de este año, ARIA actualizó su Code of Practice para alinearlo con los principios expresados por la industria discográfica mundial. La decisión estuvo motivada en cierta medida por el éxito de la versión de 'Like a Prayer', de Madonna, hecha por Josh Fawaz con ayuda de AI (AI-assisted), que se convirtió en la canción más radiada en Australia."
+        },
+        {
+          "t": "p",
+          "x": "Por otra parte, Tidal anunció recientemente planes para prohibir las canciones generadas por AI (AI-generated) y eliminar los 29 millones que hay actualmente en su sistema."
+        }
+      ]
+    },
+    "music/dalessio-voice-clone": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El cantautor napolitano Gigi D'Alessio afirmó el miércoles que la inteligencia artificial había clonado su voz para una canción que nunca hizo, y subrayó que el mundo del espectáculo está «en un mal momento» por estos avances."
+        },
+        {
+          "t": "p",
+          "x": "«Hace apenas unos días noté que se había publicado una canción con mi voz, pero yo nunca la grabé. Estamos en un mal momento», dijo D'Alessio al margen de un congreso sobre inteligencia artificial y creatividad humana organizado por la University of Salerno (Universidad de Salerno)."
+        },
+        {
+          "t": "p",
+          "x": "«Le pregunté a mi discográfica, Sony, qué se podía hacer, y me dijeron: 'Nada'», explicó. «Eso es lo peor. Pero no me preocupo por mí; me preocupan los muchos jóvenes que vienen detrás, que creen en la música y quieren seguir este camino»."
+        },
+        {
+          "t": "p",
+          "x": "«No estoy en contra de la inteligencia artificial», añadió D'Alessio. «De hecho, estoy a favor, pero hay que entender el terreno; no puedes dejar que la inteligencia artificial se convierta en tu esclava»."
+        },
+        {
+          "t": "p",
+          "x": "Sobre los derechos de autor de las voces de los cantantes, dijo: «Mi propia voz está, en la práctica, protegida por derechos de autor: es una voz grabada. En teoría, la inteligencia artificial no debería poder reproducirla. Aun así, han encontrado la manera de crear una canción con mi voz, y harán lo mismo con otros»."
+        }
+      ]
+    },
+    "music/music-distributors-ai-gating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Una montaña de música generada por AI (AI-generated) está llegando a los servicios de streaming: unas 90,000 pistas al día, según Deezer."
+        },
+        {
+          "t": "p",
+          "x": "Eso está generando mucho debate en la industria musical sobre qué hacer al respecto (What Should Be Done About This) y, en concreto, sobre la idea de que las distribuidoras deberían hacer algo (Distributors Should Be Doing Something About This), porque son las tuberías por las que estas pistas de AI llegan a los servicios."
+        },
+        {
+          "t": "p",
+          "x": "Music Ally preguntó a tres distribuidoras cómo están abordando la música de AI."
+        }
+      ]
+    },
+    "music/vespa-ensemble-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Separar a cada cantante de un conjunto vocal es difícil porque comparten timbre y se solapan mucho en tono y armónicos. La mayoría de los separadores ignoran el tono y la identidad de cada voz, mientras que los sistemas pitch-conditioned (condicionados por el tono) suelen requerir contornos de tono aportados externamente o asignaciones fijas de voces. Presentamos VESPA, un marco transcribe-then-separate (transcribir y luego separar) que reutiliza los espacios de tono identity-consistent (coherentes con la identidad) de un estimador multi-pitch voice-flexible congelado para guiar la reconstrucción de la forma de onda. VESPA convierte cada trayectoria de F0 predicha en un prior armónico y la refina con un cabezal ligero de máscara temporal que opera sobre la STFT de la mezcla. El sistema produce tono, actividad, embeddings de timbre y formas de onda per-voice (por voz), y solo entrena un cabezal de separación de 3.6 millones de parámetros."
+        },
+        {
+          "t": "p",
+          "x": "En las canciones de prueba de jaCappella, VESPA logra un SI-SDR medio per-voice (por voz) de 8.6 dB, comparable en conjunto a una línea base TF-GridNet in-domain y cada vez mejor que ella a medida que crece el número de voces. VESPA también estima el número de fuentes activas sin conocimiento oracle y es preferido frente a TF-GridNet en una prueba de escucha MUSHRA por 8.5 puntos de media."
+        }
+      ]
+    },
+    "music/music-anthropic-amended-complaint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music Publishing Group, Concord y ABKCO presentaron el viernes (4 de diciembre) una tercera demanda enmendada ante el tribunal federal de distrito (US District Court) del Distrito Norte de California, en su segunda demanda por derechos de autor contra Anthropic, con la que buscan restablecer una reclamación por infracción directa de derechos de autor contra el CEO Dario Amodei."
+        },
+        {
+          "t": "p",
+          "x": "La jueza Eumi K. Lee desestimó esa reclamación el 4 de noviembre, con permiso para enmendarla, y escribió el 6 de noviembre: “Sin embargo, las editoriales no han alegado un solo caso en que alguna de las 20,517 obras en cuestión en este caso se haya reproducido como una respuesta de Claude”."
+        },
+        {
+          "t": "p",
+          "x": "La demanda de 113 páginas señala ahora registros de Claude de “Concord I” que muestran respuestas con Bennie and the Jets de Elton John “casi palabra por palabra” y Cupid de Sam Cooke, y al menos 93 casos en que Claude produjo letras de las editoriales después de presentarse esa demanda."
+        },
+        {
+          "t": "p",
+          "x": "También cita documentos desclasificados del litigio de OpenAI que alegan que Amodei y el cofundador Benjamin Mann descargaron mediante torrent contenido pirateado de LibGen, y sostiene que las instrucciones de sistema de Claude le ordenan “[n]unca disculparse ni admitir ninguna infracción de derechos de autor”."
+        },
+        {
+          "t": "p",
+          "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
+        }
+      ]
     }
   }
 }

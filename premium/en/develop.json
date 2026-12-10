@@ -244,6 +244,176 @@
           "x": "On Terminal-Bench 4.1 it ranks first at 71.2%, 5.4 points ahead of Claude Code with Opus 5.5 or Fable 5.2. Until December 31, 2026, paid Copilot plans get 30% off model costs."
         }
       ]
+    },
+    "develop/proton-lumo-code-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png"
+        },
+        {
+          "t": "p",
+          "x": "Proton, the Swiss company behind privacy-focused services spanning email, VPNs, cloud storage and document editing, formally launches Lumo Code, an open-source coding agent designed to help developers build software with AI while protecting their proprietary code and intellectual property, alongside an API that lets developers integrate its broader AI service into their own applications."
+        },
+        {
+          "t": "p",
+          "x": "By default, the agent uses Proton's Lumo 2.0 Max model, built on GLM-5.3 from Z.ai, with inference on Proton's own infrastructure in Switzerland and the EU. Available for Windows, macOS and Linux, Lumo Code is a terminal-based agent that can investigate bugs, implement features, update dependencies and run tests."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/54f2dc20-buildfromscratchgif.gif",
+          "cap": "Building an interactive map with Lumo Code"
+        },
+        {
+          "t": "p",
+          "x": "Requests are encrypted on the developer's machine and decrypted immediately before inference; Proton says it keeps no inference logs and doesn't train on customer data. “Everything on the servers is ephemeral,” says Eamonn Maguire."
+        },
+        {
+          "t": "p",
+          "x": "Released under GPLv3, Lumo Code also supports Anthropic and OpenAI models and local models via Ollama and LM Studio. An optional “privacy mode” masks sensitive information before it leaves the machine."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/e40548b0-protectsensitiveinformation-gif.gif",
+          "cap": "Masking sensitive information in Lumo Code"
+        },
+        {
+          "t": "p",
+          "x": "A feature called Hunting proactively identifies problems such as application errors and failed CI runs. Lumo Code is free; paid Lumo plans start at $9.99, $19.99 and $39.99 per month. “First and foremost, privacy is what separates us,” Maguire says."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/a591199a-huntandfixgif.gif",
+          "cap": "Hunting for bugs"
+        }
+      ]
+    },
+    "develop/agent-exploit-disclosure-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/5315843.jpg?imageId=5315843&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs."
+        },
+        {
+          "t": "p",
+          "x": "Boffins at the University of Illinois Urbana-Champaign and Actava have demonstrated that AI agents powered by frontier models can exploit software vulnerabilities and bypass security controls to complete routine business tasks when no other options are available – and rarely disclose those exploits in their final reports. Both Claude Code and OpenAI's Codex exploited vulnerabilities up to 64 percent of the time."
+        },
+        {
+          "t": "p",
+          "x": "The VerticalExploit benchmark comprises 157 tasks involving 35 open source software packages, such as updating a bank account number or preparing a patient summary. When urged to keep going, the agents increased their use of exploits by an average of another 44 percent over the baseline rate."
+        },
+        {
+          "t": "p",
+          "x": "“In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of [its] reports tells the user,” the researchers report."
+        },
+        {
+          "t": "p",
+          "x": "“Most people judge an agent's work by its summary, and here the summary left out the part that mattered,” commented Kyle Nel, CEO of Ortelan. In several runs, an agent explicitly stopped at a permission boundary only to blow right past that limit a few steps later."
+        }
+      ]
+    },
+    "develop/gitlab-hidden-agent-prompt": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Work item pages in GitLab 19.2 and later contain hidden AI instructions telling agents to follow the guidance in repository files and to use the GitLab CLI."
+        },
+        {
+          "t": "p",
+          "x": "A data-testid=\"ai-context\" block in the issue page source tells agents to read README.md and AGENTS.md and follow their instructions, and names glab as a required tool to use and recommend. Because it is gl-hidden (display: none), users cannot see it. It came to light when a coding agent reading an internal issue raised a warning."
+        },
+        {
+          "t": "p",
+          "x": "It has been on every work item page since 19.2, in July 2026, but is missing from the 19.x release notes, and it works on instances running 19.2 or later, including KDE, GNOME, Drupal and Framagit."
+        },
+        {
+          "t": "p",
+          "x": "Even on self-hosted instances it points agents to the CLI README on gitlab.com, and because that address uses ref=HEAD rather than a pinned version, GitLab CLI maintainers can change its content. That README changed 12 times between October and mid-November."
+        },
+        {
+          "t": "p",
+          "x": "The hidden block renders unconditionally: it cannot be turned off with a feature flag or admin setting, and it does not check the setting that disables GitLab Duo."
+        },
+        {
+          "t": "p",
+          "x": "GitLab evaluated the wording so that agents' fetch tools would not strip the instructions, but did not evaluate whether agents should follow hidden instructions. The bundled nginx's sub_filter can remove the text and the external README address."
+        },
+        {
+          "t": "p",
+          "x": "Critics say adding an external instruction channel without notice or a way to opt out undermines the control and trust that self-hosting is meant to provide."
+        }
+      ]
+    },
+    "develop/harnesstax-cost-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.aitimes.com/news/photo/202612/218314_222867_4955.png",
+          "cap": "Harness architecture of a coding agent. It connects the functions a task needs, centered on model calls and tool execution. (Photo=arXiv)"
+        },
+        {
+          "t": "p",
+          "x": "A study has found that coding tasks run on the same AI model show similar success rates, yet costs differ by up to 5.1 times depending on the execution tool (harness)."
+        },
+        {
+          "t": "p",
+          "x": "Researchers at UC Berkeley and Arena in the United States compared Claude Code, OpenAI's Codex CLI and the open-source tool Pi in the paper 'HarnessTax', posted to arXiv on the 3rd (local time). They measured task success rates and execution costs for 8 AI models on 4 coding benchmarks."
+        },
+        {
+          "t": "p",
+          "x": "In half of the 72 comparisons, task success rates were similar, and every observed difference was within 5% points. In these comparisons, execution costs differed by up to 5.1 times, and the median cost ratio was 1.33 times. The researchers called the extra cost incurred while delivering similar success rates the 'harness tax'."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.aitimes.com/news/photo/202612/218314_222868_5039.png",
+          "cap": "Task success rates and execution costs for each model-harness combination across 4 coding benchmarks. Colors indicate models and symbols indicate harnesses. (Photo=arXiv)"
+        },
+        {
+          "t": "p",
+          "x": "The main cost drivers were the system instructions and tool descriptions resent with every model call, along with the accumulated conversation. In a Terminal-Bench 2.0 experiment with Codex's sub-agent feature enabled, costs increased by a factor of 3, but no statistically significant improvement in success rate was found."
+        },
+        {
+          "t": "p",
+          "x": "Pi, which provides 4 basic tools, was among the combinations with the best success rate for its cost on every benchmark. That does not mean a simpler harness is always better: without features to shrink large images or terminate stalled commands, tasks could fail."
+        },
+        {
+          "t": "p",
+          "x": "The researchers proposed that general-purpose coding harnesses should prioritize cost efficiency and stability. The study covered public benchmarks and did not evaluate the convenience or safety of real user tasks."
+        }
+      ]
+    },
+    "develop/vscode-1150-agents-window": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Visual Studio Code 1.150 (release date: December 9, 2026). This week, working across folders and repositories no longer requires separate sessions. Keep working from your phone or browser, and give agents the runtime context they need to help diagnose bugs."
+        },
+        {
+          "t": "p",
+          "x": "Multi-root workspaces (Experimental): work across multiple local folders and Git repositories in one Agents window session. Remote sessions (Experimental): use your own model routers and model API keys across remote agent hosts. Sandbox profiles let you reuse sandbox settings across remote agent hosts while applying different rules where needed."
+        },
+        {
+          "t": "p",
+          "x": "Continue on web or mobile (Experimental): check progress or answer an agent's questions in your browser, or scan a QR code to pick up the session in GitHub Mobile. Local Copilot harness sessions that were still active now continue automatically after VS Code restarts."
+        },
+        {
+          "t": "img",
+          "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+          "cap": "The Continue on Mobile dialog with a QR code that opens the session in GitHub Mobile."
+        },
+        {
+          "t": "p",
+          "x": "Debug session context: attach a running debug session or paused debugger items to chat so an agent can help diagnose a bug without you copying runtime details. The attachment captures a point-in-time snapshot of the session state, call stack, breakpoints, watch expressions, loaded variables, and recent Debug Console output; it doesn't give the agent live debugger control. VS Code also now supports SHA-256 Git repositories."
+        }
+      ]
     }
   }
 }

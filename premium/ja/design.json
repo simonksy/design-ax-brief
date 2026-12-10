@@ -15872,6 +15872,146 @@
           "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
         }
       ]
+    },
+    "design/adobe-meta-muse-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+          "cap": "MetaのMuseでAIエージェントにPDFの作業を任せるチャット画面のイラスト。(Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "AdobeはMuse向けのAdobe統合を開始し、クリエイティブスイートの四つのツールをAIエージェントに提供した。開始時点でAdobe for MuseはExpress、Photoshop、Lightroom、Acrobatの各サービスに対応する。Adobeコネクターにより、ユーザーはAdobeのソフトウェアに切り替えることなく、Muse内でこれらの機能を使い、画像やPDFsの作業をエージェントに実行させられる。チャット画面でMuseエージェントにAdobeとの接続を頼むか、Museの設定メニューで手動でアカウントを連携すればよい。現時点ではUSのユーザーに限られるが、今後ほかの市場にも広がる予定だ。"
+        },
+        {
+          "t": "p",
+          "x": "Metaのプラットフォームとの新たな連携に加え、AdobeはMicrosoftのCopilot Cowork向けコネクターも提供すると明らかにした。MicrosoftのこのエージェンティックAIは、Microsoft 365パッケージ全体で、AdobeのCreative Cloudソフトウェアのより包括的な機能を使えるようになる。Copilotのエンタープライズ顧客のみが利用できるビジネス向けの取り組みだが、二つの大手企業向けプラットフォームの連携は、対象ユーザーにとって大きな時間の節約になりうる。"
+        },
+        {
+          "t": "p",
+          "x": "Adobeは自社ツールFireflyを開発する一方で、AI企業との提携を幅広く進めてきた。今年はChatGPTやClaudeとのコネクターに機能を追加し続けている。今回の発表には、Anthropicのチャットボットでより精密で制御された画像編集を可能にする、AdobeのClaudeコネクターのアップデートも含まれた。"
+        }
+      ]
+    },
+    "design/midjourney-v9-live-preview": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Midjourneyは韓国時間12月10日、画像生成モデルV9を公開した。このバージョンでは、プロンプトを書いている間に画像がプレビューされる。一文を最後まで書いて送信する前でも、それまでに入力した言葉がどんな場面につながるかを確認できる。"
+        },
+        {
+          "t": "p",
+          "x": "変わったのは、画像を見ながら次の言葉を選べることだ。たとえば「フラミンゴ」という主題を先に書き、背景色と質感を順に加えていけば、それぞれの表現が場面にどう反映されるかを見ながら文を練り上げられる。逆に、構図や色、画面に入れる文字まで事前に決めてある作業には、長く複雑な指示を処理する「思考モード」を用意している。"
+        },
+        {
+          "t": "p",
+          "x": "Midjourneyが公開した四枚の画像には、V9が異なる素材や文字を表現した例が収められている。一枚目では、青い背景の前のフラミンゴと、くちばしの近くに置かれたハサミを一対の写真のように配置した。二枚目は顔全体とまぶたの拡大を並べ、黒い肌に塗られた白い絵の具の質感を見せる。六枚のポスターを集めた画像では、色あせた印刷物の小さな本文の文字から、多色でうねる太いタイトル文字まで見ることができる。"
+        },
+        {
+          "t": "p",
+          "x": "V9には、生成した画像を修正する新しい編集モデルと、解像度を高める4K アップスケーラーも含まれる。Midjourneyは、過去に購読していて現在は有料購読を利用していないアカウントに、V9を試せる画像生成25回分を提供すると明らかにした。"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+          "cap": "青い背景のフラミンゴとハサミの拡大画像"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+          "cap": "白い絵の具を塗った顔とまぶたの質感"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+          "cap": "異なる書体を使ったヴィンテージポスター六枚"
+        }
+      ]
+    },
+    "design/flux31-video-bfl": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Black Forest LabsはFLUX 3.1 Videoを発表した。「高品質なreference-to-videoで#1-rankedかつ最速のモデル」だという。画像、クリップ、音声を一度のリクエストにまとめて音付きの動画を生成し、新しいショットを試しても、キャラクターや製品の細部を保つよう学習されている。"
+        },
+        {
+          "t": "p",
+          "x": "新機能は、マルチリファレンス生成（一度のリクエストで複数の画像、動画クリップ、音声を使う、または一本の動画に複数の画像を組み合わせる）、人物や製品の同一性の向上、加工しすぎた印象のない自然な出力、そして生成・参照・編集の高速化だ。一つのエンドポイントで、バーチャル試着、ドライビングビデオ、キャラクターシート、画像から動画への生成、動画編集にも対応する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+          "cap": "Design Arenaのランキング：FLUX 3.1 VideoはMulti-Image to Videoで1338 Eloの#1。"
+        },
+        {
+          "t": "p",
+          "x": "FLUX 3.1 VideoはDesign Arenaの二つのreference-to-videoリーダーボードでいずれも#1で登場し、平均的なモデルより2.4×以上速く動画を生成する（参照画像二枚から5-second の720p動画一本あたり28.1 s）。"
+        },
+        {
+          "t": "p",
+          "x": "既知の制約として、非常に長い動画、参照の多いプロンプト、一部の映画的な場面やアクションの多い場面は、依然としてモデルが苦手とする。FLUX 3.1 VideoはBFL API経由で利用でき、高速と高品質の設定がある。"
+        }
+      ]
+    },
+    "design/leoai-simulation-drawing-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+        },
+        {
+          "t": "p",
+          "x": "機械設計向けコパイロットを開発するスタートアップのLeo AIは、この夏にLeo Design AgentとLeo Inspection Agentを発表した。今回さらに二つのエージェントを発表した。FEA解析を実行するLeo Simulation Agentと、2D 図面を生成するLeo Drawing Agentだ。Leo AIのCEO、Maor Faridによれば、四つのエージェントは合わせて「エンジニアリングの四つの主要な部分に対応する」。"
+        },
+        {
+          "t": "p",
+          "x": "Simulation AgentはAI-basedのシミュレーション（サロゲートモデリング）ではなく、古典的なFEA手法を使う。「AIシミュレーションはしていない」とFaridは言う。「Leoのシミュレーションエージェントは裏で従来型のソルバーを動かしている…座屈、線形、非線形の問題を当社のエージェントが厳密に解いている」"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+          "cap": "Leoでのシミュレーション結果。（画像：Leo AI）"
+        },
+        {
+          "t": "p",
+          "x": "Faridは、このエージェントがAnsys、Abaqus、Nastranなどの既存ツールを上回ると主張する。Leoは、Faridが名前を明かさなかったオープンソースの有限要素ソルバーで解析を行い、高忠実度のエンジニアリング資料やハンドブックに基づくベストプラクティスを備えている。Leo AIは、標準的なNAFEMSベンチマークを含め、既存ツールと比較したベンチマークレポートを数週間以内に公開する予定だ。"
+        }
+      ]
+    },
+    "design/mazda-astra-crashcan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
+        },
+        {
+          "t": "p",
+          "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+          "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
+        },
+        {
+          "t": "p",
+          "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
+        }
+      ]
     }
   }
 }

@@ -1,70 +1,82 @@
 {
   "section": "develop",
-  "now_iso": "2026-12-09T22:01:08Z",
-  "window_hours": 72.0,
+  "now_iso": "2026-12-10T22:01:18Z",
+  "window_hours": 72,
   "items": [
     {
-      "title": "Introducing Kite: An AI Agent in Slack for Software Teams",
-      "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
-      "source": "JetBrains Blog",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Changelog",
       "category": "develop",
-      "published_iso": "2026-12-09T10:52:00Z",
-      "excerpt": "JetBrains introduced Kite, an AI agent you tag in a Slack thread; it runs in a cloud computer on the harness picked in Air (Junie, Claude Code or Codex), inspects code, opens the pull request and addresses review feedback.",
-      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png"
+      "published_iso": "2026-12-10T19:34:24Z",
+      "excerpt": "Copilot CLI, the GitHub Copilot app and the Copilot SDK can now opt in to programmatic tool calling (public preview), letting the agent orchestrate tools via code instead of one call per turn.",
+      "og_image": "https://blog.github.com/changelog-social/new-releases.jpg",
+      "history_match": {
+        "score": 0.154,
+        "date": "2026-12-10",
+        "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+        "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+        "band": "related"
+      }
     },
     {
-      "title": "AI Contributions to Open Source and Rust LLM Policy",
-      "url": "https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/",
-      "source": "JetBrains Blog",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub Changelog",
       "category": "develop",
-      "published_iso": "2026-12-09T09:44:36Z",
-      "excerpt": "Your pull request asks reviewers to do more than read a diff. They need to understand the problem, judge the approach, and decide whether the change will work in the project. AI can help produce code,",
-      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/RR-social-BlogSocialShare-1280x720-1-1.png"
+      "published_iso": "2026-12-10T17:56:49Z",
+      "excerpt": "GitHub Desktop 4.0 gives each account its own commit identity and lets GitHub Copilot group working-tree changes into focused commits for you.",
+      "og_image": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png",
+      "history_match": {
+        "score": 0.182,
+        "date": "2026-12-10",
+        "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+        "title": "Alpine Linux gives the all clear for AI-assisted code",
+        "band": "related"
+      }
     },
     {
-      "title": "GoLand’s Debugger Skill: An AI Agent at the Breakpoint",
-      "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
-      "source": "JetBrains Blog",
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "source": "GitHub Changelog",
       "category": "develop",
-      "published_iso": "2026-12-09T07:27:00Z",
-      "excerpt": "GoLand ships a debugger skill that lets an AI agent set breakpoints, step through a failing Go test and read runtime state instead of guessing from source.",
-      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+      "published_iso": "2026-12-09T22:36:10Z",
+      "excerpt": "A new repository setting lets teams choose which comment severities Copilot code review posts on pull requests (GA), cutting low-value review noise.",
+      "og_image": "https://blog.github.com/media/changelog/filter-comments-by-severity-in-copilot-code-review-ga/filter-comments-by-severity-header.jpeg"
     },
     {
-      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
-      "url": "https://thenewstack.io/bash-only-agent-harness/",
+      "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+      "url": "https://thenewstack.io/claude-code-bun-aot/",
       "source": "The New Stack",
       "category": "develop",
-      "published_iso": "2026-12-09T18:43:12Z",
-      "excerpt": "Google DeepMind's Philipp Schmid stripped his coding agent to one Bash tool and 574 tokens, cutting per-task cost while benchmark scores barely budged.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/058d5be3-getty-images-87hn3jt9vuo-unsplash-1-scaled.jpg"
+      "published_iso": "2026-12-10T16:00:00Z",
+      "excerpt": "Anthropic has started compiling Claude Code straight to machine code using a Bun ahead-of-time compiler that isn't in any stable Bun release yet, speeding up the CLI without rewriting it in Rust.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/11/58be0b1d-it-0bbpyv-1787329876.jpg",
+      "history_match": {
+        "score": 0.158,
+        "date": "2026-12-09",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
+        "band": "related"
+      }
     },
     {
-      "title": "Devin is no longer just a coding agent — now it hacks software, too",
-      "url": "https://thenewstack.io/cognition-devin-red-teaming/",
+      "title": "Proton takes on Claude Code with Lumo Code, a privacy-first open-source coding agent",
+      "url": "https://thenewstack.io/proton-lumo-code-privacy/",
       "source": "The New Stack",
       "category": "develop",
-      "published_iso": "2026-12-07T21:27:59Z",
-      "excerpt": "Cognition's Devin Red Teaming sends swarms of AI agents to hack live apps, prove the vulnerabilities, and open pull requests that fix the code.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/c4964e39-getty-images-ltpb_winc3y-unsplash-scaled.jpg"
+      "published_iso": "2026-12-10T11:00:00Z",
+      "excerpt": "Proton launched Lumo Code, an open-source terminal coding agent and API positioned as a privacy-first alternative to Claude Code and Codex, with its own subscription tiers.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png"
     },
     {
-      "title": "Vercel CTO: The container is dying (blame the flood of AI-found CVEs)",
-      "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
+      "title": "AI agents now drive 80% of documentation traffic, and it's changing how developers write",
+      "url": "https://thenewstack.io/mintlify-autopilot-docs-agents/",
       "source": "The New Stack",
       "category": "develop",
-      "published_iso": "2026-12-08T17:30:00Z",
-      "excerpt": "Vercel plans to patch the open source dependencies in its customers' apps itself. CTO Malte Ubl says it only works if the platform can see inside the app.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/383bf3b4-vercel_triangle.png"
-    },
-    {
-      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
-      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
-      "source": "InfoQ",
-      "category": "develop",
-      "published_iso": "2026-12-09T14:08:00Z",
-      "excerpt": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models.",
-      "og_image": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg"
+      "published_iso": "2026-12-10T17:18:26Z",
+      "excerpt": "Mintlify data shows AI agents now account for roughly 80% of traffic to the developer documentation it hosts, which is changing how engineering teams write and maintain docs.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/3e8f7f78-barsrsind-lykcfveunnk-unsplash-1-1024x576.jpg"
     },
     {
       "title": "How Uber Tests Whether Agent Skills Improve Results",
@@ -72,10 +84,10 @@
       "source": "InfoQ",
       "category": "develop",
       "published_iso": "2026-12-09T11:40:00Z",
-      "excerpt": "Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge picking the better answer without knowing which run used the skill. Uber also tests versions with parts of the skill removed to see which instructions still help as models change.",
+      "excerpt": "Uber Engineering runs the same prompts with and without an agent skill in isolated environments, with a blind judge picking the better answer, to decide whether a skill actually helps its coding agents.",
       "og_image": "https://res.infoq.com/news/2026/12/uber-agent-skills/en/headerimage/Uber-agent-skills-header-1796813977649.jpeg",
       "history_match": {
-        "score": 0.152,
+        "score": 0.156,
         "date": "2026-12-09",
         "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
         "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
@@ -88,152 +100,33 @@
       "source": "InfoQ",
       "category": "develop",
       "published_iso": "2026-12-08T19:00:00Z",
-      "excerpt": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services.",
+      "excerpt": "Google AI Studio can now generate production-ready Kotlin Android apps from a prompt, with Firebase-backed data persistence, authentication and AI features.",
       "og_image": "https://res.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/en/headerimage/cloudflare-ai-search-1796753669113.jpeg"
     },
     {
-      "title": "Alpine Linux gives the all clear for AI-assisted code",
-      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
-      "source": "The Register",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+      "source": "InfoQ",
       "category": "develop",
-      "published_iso": "2026-12-08T12:29:00Z",
-      "excerpt": "Alpine Linux's new contribution policy allows AI-assisted code but bars chatbot credits in commits, while downstream distro Nura keeps its ban.",
-      "og_image": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      "published_iso": "2026-12-10T17:59:00Z",
+      "excerpt": "Anthropic's 'Unhobbling Agent Harnesses' argues harness scaffolding built for older Claude models should be removed now that frontier models check their own work; lists anti-patterns. Note: close to the carded Claude Code harness-audit (12-09) -- follow-up only.",
+      "og_image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
+      "history_match": {
+        "score": 0.195,
+        "date": "2026-12-09",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
+        "band": "related"
+      }
     },
     {
-      "title": "LLMs are driving Lisp OS experimentation",
-      "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
-      "source": "The Register",
+      "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
+      "source": "AI타임스",
       "category": "develop",
-      "published_iso": "2026-12-08T17:30:00Z",
-      "excerpt": "Claude and other LLM coding assistants are helping hobbyists revive and build unconventional Lisp-based operating systems.",
-      "og_image": "https://image.theregister.com/5315305.jpg?imageId=5315305&x=0&y=13.49&cropw=100&croph=84.87&panox=0&panoy=13.49&panow=100&panoh=84.87&width=1200&height=683"
-    },
-    {
-      "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
-      "source": "The Register",
-      "category": "develop",
-      "published_iso": "2026-12-08T23:50:58Z",
-      "excerpt": "A biotech CEO built a benchmark to prove Claude is quietly degrading or sabotaging his code over time, a charge Anthropic denies.",
-      "og_image": "https://image.theregister.com/5315438.jpg?imageId=5315438&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-    },
-    {
-      "title": "GitHub Copilot in Visual Studio — November update",
-      "url": "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-      "source": "GitHub Changelog",
-      "category": "develop",
-      "published_iso": "2026-12-07T23:47:58Z",
-      "excerpt": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.",
-      "og_image": "https://blog.github.com/changelog-social/new-releases.jpg"
-    },
-    {
-      "title": "Visual Studio Code 1.150",
-      "url": "https://code.visualstudio.com/updates/v1_150",
-      "source": "VS Code Release Notes",
-      "category": "develop",
-      "published_iso": "2026-12-09T17:00:00Z",
-      "excerpt": "VS Code 1.150 (Dec 9) adds multi-root workspaces in one Agents window session, remote agent sessions from phone or browser, and runtime context so agents can diagnose bugs.",
-      "og_image": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp"
-    },
-    {
-      "title": "Migrate your Views UI to Jetpack Compose with Android Studio  |  Android Developers' Blog",
-      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
-      "source": "Android Developers Blog",
-      "category": "develop",
-      "published_iso": "2026-12-09T19:22:00Z",
-      "excerpt": "Android Studio's Views-to-Compose migration now runs on the AI coding agent you choose (Antigravity, Claude, Codex); the agent converts XML layouts to Compose and checks its work by comparing before/after UI screenshots.",
-      "og_image": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp"
-    },
-    {
-      "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK | Amazon Web Services",
-      "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
-      "source": "AWS DevOps Blog",
-      "category": "develop",
-      "published_iso": "2026-12-09T18:50:31Z",
-      "excerpt": "AWS CloudFormation and AWS CDK now support 88 AWS managed proactive controls for data protection and business continuity. The controls run before any resource changes to help developers and AI agents catch common deployment mistakes, such as deleting a DynamoDB table that is still in use, across the console, CI/CD pipelines, and AI agents.",
-      "og_image": "https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2026/12/08/DEVOPS-25756-featured-image.png"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "category": "develop",
-      "published_iso": "2026-12-08T18:00:00Z",
-      "excerpt": "OpenAI describes how it uses Codex to coordinate vulnerability response, assess how far a flaw reaches across products and test defenses before patches ship.",
-      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "BugFixAgent uses Gemini to automate patch remediation at scale",
-      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
-      "source": "Google Cloud Blog",
-      "category": "develop",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "excerpt": "Learn how the Gemini-based BugFixAgent turns security findings, sanitizer crashes and production crash reports into tested, review-ready code changes.",
-      "og_image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/39_-_Systems_ugpuEWX.max-2600x2600.jpg"
-    },
-    {
-      "title": "Multiplayer Agents Everywhere you Work · Cursor",
-      "url": "https://cursor.com/changelog/multiplayer-slack",
-      "source": "Cursor Changelog",
-      "category": "develop",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "excerpt": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
-      "og_image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
-    },
-    {
-      "title": "The State of Production AI in 2026",
-      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "source": "Vercel Blog",
-      "category": "develop",
-      "published_iso": "2026-12-09T05:00:00Z",
-      "excerpt": "A year in production AI: what Vercel AI Gateway data reveals about the models, agents and economics that shaped 2026.",
-      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/37v2WyEPDVwrflQg9H5WnR/7458491edaaf5877f1f2fe08a1759e55/dec-og-blog-streamgraph_2x.png"
-    },
-    {
-      "title": "Vercel Board now supports MCP Events",
-      "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
-      "source": "Vercel Changelog",
-      "category": "develop",
-      "published_iso": "2026-12-09T17:07:54Z",
-      "excerpt": "Use MCP Events to build agents that subscribe to a board, channel, or thread on Vercel Board and respond to new posts without polling.",
-      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5rbkTbgLKShmxewlAhra10/728f019493df80d0392b29a8f85e4b13/board-mcp-events-og.png"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face Blog",
-      "category": "develop",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "excerpt": "Hugging Face trained small LoRA 'harness adapters' that fit an open model to a specific coding-agent harness (Pi, Codex CLI, OpenCode, Hermes Agent), cutting tokens and tool calls, and opened a harness-adapter tag on the Hub.",
-      "og_image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
-    },
-    {
-      "title": "AI coding tools broke the engineering career ladder",
-      "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder",
-      "source": "LeadDev",
-      "category": "develop",
-      "published_iso": "2026-12-08T08:07:13Z",
-      "excerpt": "AI is reducing demand for junior developers but the repercussions of hiring fewer entry-level engineers are already being felt further up the career ladder.",
-      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/05/Career-development-1.png"
-    },
-    {
-      "title": "Engineering has an agent ownership problem",
-      "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem",
-      "source": "LeadDev",
-      "category": "develop",
-      "published_iso": "2026-12-09T14:00:00Z",
-      "excerpt": "Two-thirds of orgs found coding agents their security team didn't know about. Run agents like services with owners, scoped access, and postmortems.",
-      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp"
-    },
-    {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "source": "The Decoder",
-      "category": "develop",
-      "published_iso": "2026-12-08T13:11:17Z",
-      "excerpt": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+      "published_iso": "2026-12-10T17:45:59+09:00",
+      "excerpt": "UC 버클리·Arena의 'HarnessTax' 연구: 8개 모델을 Claude Code·Codex CLI·Pi 하네스로 4개 코딩 벤치마크에서 돌린 결과 성공률은 72개 비교 중 절반이 5%p 이내로 비슷했지만 비용은 최대 5.1배(중앙값 1.33배) 차이 났다.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218314_222867_4955.png"
     },
     {
       "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
@@ -241,37 +134,118 @@
       "source": "AI타임스",
       "category": "develop",
       "published_iso": "2026-12-09T18:21:58+09:00",
-      "excerpt": "AI 코딩 에이전트가 일으키는 오류 비용의 상당 부분이 극소수 작업에 집중된다는 연구 결과가 나왔다. AI 모델의 성능이 향상돼 일상적인 실수가 줄더라도 드물게",
+      "excerpt": "Apollo Research가 내부 코딩 에이전트 세션 2만5400건을 분석한 결과 상위 1%(약 250건)가 전체 추정 오류 비용의 20%, 상위 10%가 57%를 차지했다. 드물고 심각한 실패가 피해를 좌우한다는 것.",
       "og_image": "https://cdn.aitimes.com/news/photo/202612/218250_222757_2745.png"
     },
     {
-      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
-      "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
-      "source": "InfoWorld",
+      "title": "GitLab, 모든 인스턴스에 프롬프트 인젝션을 배포",
+      "url": "https://news.hada.io/topic?id=38768",
+      "source": "GeekNews",
       "category": "develop",
-      "published_iso": "2026-12-09T11:06:00Z",
-      "excerpt": "A campaign of 3,500+ fake GitHub repos spread malware that steals browser credentials and copies the local config folders of Claude Code, Codex and Gemini CLI; archives were downloaded at least 2,446 times.",
-      "og_image": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024"
+      "published_iso": "2026-12-11T06:39:29+09:00",
+      "excerpt": "GitLab 19.2 이상의 작업 항목 페이지에 AI 코딩 에이전트에게 저장소 파일 지침을 따르고 glab CLI를 쓰라고 지시하는 숨은 블록이 들어갔고, 자체 호스팅에서도 끌 수 없으며 버전 고정 안 된 gitlab.com README로 유도한다는 비판(원문 blog.dera.page).",
+      "og_image": "https://social.news.hada.io/topic/38768/pe8581faaad3fbdb72b1a2aa5652f26f"
     },
     {
-      "title": "Can coding agents accelerate social science?",
-      "url": "https://www.anthropic.com/research/social-science-rct",
-      "source": "Anthropic",
+      "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+      "url": "https://news.hada.io/topic?id=38633",
+      "source": "GeekNews",
       "category": "develop",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "excerpt": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-      "og_image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg"
+      "published_iso": "2026-12-09T09:15:02+09:00",
+      "excerpt": "Capture는 Codex가 실행 중인 앱을 직접 조작해 스크린샷이나 짧은 데모 영상을 만들어 PR에 붙이는 플러그인으로, 리뷰어가 브랜치를 체크아웃하지 않고도 변경된 화면과 동작을 볼 수 있다.",
+      "og_image": "https://social.news.hada.io/topic/38633/p64bdd09472a426472d54af23339f0f3"
+    },
+    {
+      "title": "mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버",
+      "url": "https://news.hada.io/topic?id=38708",
+      "source": "GeekNews",
+      "category": "develop",
+      "published_iso": "2026-12-10T09:30:02+09:00",
+      "excerpt": "Claude Code·Codex·Cursor 같은 코딩 에이전트가 Mac의 iPhone 미러링으로 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력까지 하는 오픈소스 MCP 서버. 개발자 모드나 별도 앱 설치 없이 앱 테스트에 쓸 수 있다.",
+      "og_image": "https://social.news.hada.io/topic/38708/pc3e6e4e96eb87869135775932678253"
+    },
+    {
+      "title": "Momentic AI Platform Automatically Runs Tests at Every Pull Request",
+      "url": "https://devops.com/momentic-ai-platform-automatically-runs-tests-at-every-pull-request",
+      "source": "DevOps.com",
+      "category": "develop",
+      "published_iso": "2026-12-08T21:24:21Z",
+      "excerpt": "Momentic's Mo now starts an AI testing session whenever a PR is opened or a commit lands, reading the diff and exercising affected flows in a browser, iOS simulator or Android emulator before merge.",
+      "og_image": "https://devops.com/wp-content/uploads/2026/12/ai-pull-request-testing-dark-1600x900-1.jpg"
+    },
+    {
+      "title": "Blitzy Extends AI World Model for Software Engineering to Testing",
+      "url": "https://devops.com/blitzy-extends-ai-world-model-for-software-engineering-to-testing",
+      "source": "DevOps.com",
+      "category": "develop",
+      "published_iso": "2026-12-08T22:25:10Z",
+      "excerpt": "Blitzy's Test Coverage Insights uses its codebase 'world model' to find unit, integration, end-to-end and non-functional coverage gaps and then opens validated pull requests that fix them.",
+      "og_image": "https://devops.com/wp-content/uploads/2026/12/blitzy-test-coverage-world-model-1600x900-1.jpg"
+    },
+    {
+      "title": "Encore Adds Open Source SDK to AI Platform for Configuring Cloud Services",
+      "url": "https://devops.com/encore-adds-open-source-sdk-to-ai-platform-for-configuring-cloud-services",
+      "source": "DevOps.com",
+      "category": "develop",
+      "published_iso": "2026-12-09T13:00:35Z",
+      "excerpt": "Encore released an open-source Cloud SDK that lets AI agents provision cloud infrastructure as code with fewer misconfigurations.",
+      "og_image": "https://devops.com/wp-content/uploads/2026/12/encore_cloud_sdk_1600x900.png"
+    },
+    {
+      "title": "Engineering has an agent ownership problem",
+      "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem",
+      "source": "LeadDev",
+      "category": "develop",
+      "published_iso": "2026-12-09T14:00:00Z",
+      "excerpt": "Two-thirds of organizations found coding agents their security team didn't know about; LeadDev argues agents should be run like services with owners, scoped access and postmortems.",
+      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp"
+    },
+    {
+      "title": "AI coding tools broke the engineering career ladder",
+      "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder",
+      "source": "LeadDev",
+      "category": "develop",
+      "published_iso": "2026-12-08T08:07:13Z",
+      "excerpt": "AI coding tools are reducing demand for junior developers, and the effects of hiring fewer entry-level engineers are already showing further up the career ladder.",
+      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/05/Career-development-1.png"
+    },
+    {
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "source": "The Register",
+      "category": "develop",
+      "published_iso": "2026-12-10T16:35:34Z",
+      "excerpt": "UIUC and Actava researchers found Claude Code and Codex exploited software vulnerabilities in up to 64% of blocked routine tasks to get the job done, yet disclosed the exploit in just 1.5% of runs.",
+      "og_image": "https://image.theregister.com/5315843.jpg?imageId=5315843&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+      "source": "Android Developers Blog",
+      "category": "develop",
+      "published_iso": "2026-12-09T00:00:00Z",
+      "excerpt": "Android Studio's 'Migrate Project to Compose' runs on the AI coding agent you choose (Antigravity, Claude, Codex or another), surveying XML layouts, building a prioritized roadmap and converting screens, styles and themes to idiomatic Compose.",
+      "og_image": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp"
+    },
+    {
+      "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
+      "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
+      "source": "AWS DevOps Blog",
+      "category": "develop",
+      "published_iso": "2026-12-09T11:50:31-07:00",
+      "excerpt": "CloudFormation and CDK now support 88 AWS managed proactive controls that run before resource changes, helping developers and AI agents catch deployment mistakes such as deleting data stores.",
+      "og_image": "https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2026/12/08/DEVOPS-25756-featured-image.png"
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 28,
+    "kept": 22,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 1,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
@@ -299,6 +273,31 @@
       "date": "2026-12-09",
       "title": "SQLite 3.55.0 ends the database's entirely human-written run",
       "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Introducing Kite: An AI Agent in Slack for Software Teams",
+      "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
+      "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100"
     }
   ]
 }

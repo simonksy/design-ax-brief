@@ -19543,6 +19543,153 @@
           "x": "Build는 최근 시장에 나온 AI-powered 게임 제작 도구 가운데 하나다. Google은 지금까지 두 가지를 내놓았다. 시월 출시한 Google Playground와 지난주 발표한 Pillowfort다. Unity와 손잡고 Unity Spark 도구도 만들었다. Meta는 게임 제작 모바일 앱 Horizon Create를 만드는 중이며, 9월 앞서 해보기(early access)로 공개했다."
         }
       ]
+    },
+    "games/unity-6-7-lts-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+          "cap": "Unity 6.7 LTS 출시"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS가 Project Auditor, Surface Cache GI, Neural Texture Compression, Unity CLI를 담고 나왔다. Long-Term Support 릴리스인 6.7은 두 해 동안 정기 버그 수정 패치와 핵심 플랫폼 업데이트를 받는다."
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7에 새로 생긴 Project Auditor 뷰는 프로젝트에서 Mono-specific 동작에 기대는 부분을 찾아낸다. 2027년 초 나올 Unity 7의 CoreCLR 기반으로 옮기기 전에 손볼 곳도 미리 짚어 준다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
+          "cap": "새 Atrio 샘플 장면 속 Surface Cache GI 조명 효과"
+        },
+        {
+          "t": "p",
+          "x": "Surface Cache GI는 베이킹이나 라이트맵 UV 작업 없이 폭넓은 하드웨어에서 동적 실시간 간접광을 낸다. 네이티브 NTC는 학습된 모델로 텍스처를 기존 포맷보다 훨씬 작게, 거의 무손실로 압축한다. 런타임 메모리와 다운로드 용량이 그만큼 준다."
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS는 Unity CLI로 작업 흐름을 자동화하고, 이미 쓰는 도구에서 프로젝트를 연다. 빌드를 자동으로 돌리고 반복 작업은 스크립트로 처리하며, 코딩 에이전트가 Unity 프로젝트 안에서 직접 일하게 할 수도 있다."
+        }
+      ]
+    },
+    "games/directx-compute-graph-compiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft 엔지니어들에 따르면 최신 프로세서에 갈수록 강력한 AI 가속 전용 하드웨어가 실리는데도, AI 워크로드는 기대되는 이론 처리량의 5–10%밖에 못 내는 경우가 많다. 가장 큰 걸림돌 중 하나가 메모리다."
+        },
+        {
+          "t": "p",
+          "x": "Microsoft는 이 문제를 풀려고 AI 워크로드를 하부 하드웨어에 맞춰 자동 최적화하는 DirectX Compute Graph Compiler (DXCGC)를 개발 중이다. 여러 연산을 하나로 묶어 불필요한 메모리 전송을 줄이는 방식이다. Microsoft는 AMD, NVIDIA, Intel, Qualcomm과 함께 Windows AI 가속의 공통 기반을 다지고 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
+          "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 덕을 볼 수 있다. Image credit: Microsoft."
+        },
+        {
+          "t": "p",
+          "x": "DXCGC는 2026년 9월부터 일부 게임 파트너와 비공개 프리뷰로 돌아가고 있다. 회사는 공개 프리뷰와 오픈소스 공개를 모두 2027년 초로 잡았다. PC 게이머라면 고급 조명과 이미지 재구성, 그 밖의 뉴럴 렌더링 기법까지 아우르는 더 효율적인 AI-powered 그래픽을 기대할 만하다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
+          "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 혜택을 볼 수 있다. Image credit: Microsoft."
+        }
+      ]
+    },
+    "games/playstation-cto-ai-pipelines": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "PlayStation CTO Luis Villegas는 효율을 높이려고 개발에 AI 도구를 쓰지만 \"사람을 대체하는 도구로서가 아니\"라고 말했다. Villegas는 Globant와의 인터뷰에서 PlayStation이 수십 년 된 워크플로를 손봐 \"창작 처리량을 증폭\"하는 데 AI를 쓴다고 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "\"수십 년 전에 만들어진 워크플로가 있는데, 여러 작품에 걸쳐 안정적으로 돌아갔기 때문에 아무도 들여다보지 않았습니다 [...] 반복 작업 시간 측면에서 더 효율적일 수 있고, AI는 그중 많은 것을 살펴볼 완벽한 구실이 됐습니다.\""
+        },
+        {
+          "t": "p",
+          "x": "PlayStation은 올해 초 퍼스트파티 팀들이 Mockingbird 같은 AI 도구를 들여온 과정을 소개했다. Mockingbird는 퍼포먼스 캡처로 얼굴 모델을 만든다. Villegas는 Destiny에서 머신러닝이 수작업 안티치트 업무 수백 시간을 덜어 준 일도 꺼냈다."
+        },
+        {
+          "t": "p",
+          "x": "그는 \"$200 million 이상\" 예산에도 경고를 보냈다. \"정말로 200~300시간짜리 게임을 만들어야 할까요? 그게 정말 플레이어가 원하는 걸까요?\""
+        }
+      ]
+    },
+    "games/kaizen-fortnite-ai-refusal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
+          "cap": "Promise Mascot Agency 키 아트 (Image credit: Kaizen Game Works)"
+        },
+        {
+          "t": "p",
+          "x": "인디 RPG Promise Mascot Agency가 Fortnite와 협업한다. 이 배틀로얄 게임을 두고 AI 반발이 이어지는 가운데, 개발사 Kaizen Game Works는 Epic이 이번 크로스오버에 AI를 써도 되는지 물어 왔고 이를 거절했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "스튜디오는 Bluesky에 Epic과의 일을 이렇게 적었다. \"그들이 AI를 써도 되는지 물었고, 우리는 안 된다고 했습니다. 그래서 우리 에셋 개발에는 AI가 전혀 쓰이지 않았습니다. 그건 우리에게 아주 중요했습니다.\""
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
+          "cap": "Fortnite Infinite (Image credit: Epic Games)"
+        },
+        {
+          "t": "p",
+          "x": "스튜디오는 후속 게시물에서 \"투명하게 말씀드리면, 우리는 Promise Mascot Agency 이후 다음 게임 계약을 따내지 못했습니다. 이번 계약이 스튜디오를 지탱하고 있습니다.\"라고 밝혔다. \"마지막 기회를 붙잡으려 타협하는 건 우리의 펑크 정신 비전 보드에 없었지만, 지금은 생존의 문제입니다.\"라는 말도 덧붙였다."
+        }
+      ]
+    },
+    "games/games-switch2-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "Nintendo Switch 2가 전용 업스케일링 기술로 게임 화면과 체감을 끌어올려 온 것으로 보인다. 소프트웨어 개발자이자 Nintendo 데이터마이너인 'OatmealDome'이 새로 낸 보고서를 보면, 아직 발표되지 않은 이 기술은 Switch 2용으로 따로 만든 \"신경망 기반 공간 업스케일러\"다. The Legend of Zelda: Ocarina of Time 리메이크와 Donkey Kong Bananza가 보기 좋고 잘 돌아가는 이유 가운데 하나이기도 하다."
+        },
+        {
+          "t": "p",
+          "x": "데이터마이너가 밝힌 도구 이름은 \"NDSR\"이다. 일종의 AI로 게임 화면을 업스케일해 더 높은 해상도로 보여 준다."
+        },
+        {
+          "t": "video",
+          "yt": "T4Eh0M-Sh_g"
+        },
+        {
+          "t": "p",
+          "x": "\"NDSR\"은 공간 업스케일러라 프레임 하나의 이미지 데이터만 처리한다. Nvidia의 DLSS 5 같은 AI 도구와 달리 Nintendo의 업스케일링 기술은 AMD의 FSR1에 더 가깝다. Ocarina of Time 리메이크는 \"NDSR의 세 가지 변형\"인 \"Normal\", \"VR\", \"VR Light\"를 쓰는데, 그중 \"VR Light\"를 가장 자주 쓴다고 한다. 다른 Switch 2 게임은 대체로 \"Normal\"을 쓴다."
+        },
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Screenshot-2026-12-09-100302.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+          "cap": "훌륭한 슬라이더 도구. | Image credit: OatmealDome.me"
+        },
+        {
+          "t": "p",
+          "x": "\"NDSR\"을 쓰는 게임으로는 Mario Kart World, The Legend of Zelda: Ocarina of Time, Donkey Kong Bananza, Splatoon Raiders, Nintendo Switch Sports Resort, Xenoblade Chronicles X (Switch 2), Kirby Air Riders, The Legend of Zelda: Tears of the Kingdom과 Breath of the Wild가 있다."
+        },
+        {
+          "t": "p",
+          "x": "Nintendo는 \"NDSR\" 기술을 공식적으로 밝히거나 언급한 적이 없다."
+        }
+      ]
     }
   }
 }

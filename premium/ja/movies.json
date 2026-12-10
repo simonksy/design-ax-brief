@@ -14228,6 +14228,87 @@
           "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
         }
       ]
+    },
+    "movies/equity-fry-personality-rights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+        },
+        {
+          "t": "p",
+          "x": "Sir Stephen Fryが、AIの悪用を取り締まるよう政府に法改正を求めるEquityの新しい動画に出演した。このSNS向けショート動画は、デジタルレプリカから俳優と市民を守る新たな「人格権」を求める私たちのキャンペーンの一環だ。"
+        },
+        {
+          "t": "p",
+          "x": "動画にはほかに、コメディアンのBen Miller、俳優・監督のFreddie Fox、俳優のChipo Chung、俳優でEquity評議員のRoshani Abbey、俳優でEquity会長のLynda Rookeも参加している。"
+        },
+        {
+          "t": "p",
+          "x": "動画はSir Stephenの次の言葉で始まる。「AIの世界で、私たちは巨大テックの盗みから身を守らなければならない」。さらにこう続ける。「今、AI企業はあなたの声や容姿を取り込んでデジタルレプリカを作り、ほぼ好きなように使える。あなたの同意もなく、対価も払わずに」"
+        },
+        {
+          "t": "p",
+          "x": "政府はこの問題について協議を行うと約束したが、時期はまだ決めていない。肖像権とも呼ばれる人格権は、人の固有の外見、声、癖、動きを守るものだ。職業俳優が自らの肖像の使用をライセンスできる財産権と、誰もが無断のデジタルレプリカに異議を唱えられる人格的権利から成る。"
+        },
+        {
+          "t": "p",
+          "x": "私たちは、地元のMPにメールを送り、人格権の導入を支持するよう求めてほしいと呼びかけている。"
+        }
+      ]
+    },
+    "movies/fxguide-nichols-gaussian-splats": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "WjTeUQDNTuk"
+        },
+        {
+          "t": "p",
+          "x": "ガウシアンスプラット（Gaussian splats）は、視覚効果の分野で急速に注目度の高い技術の一つになった。だが、実際の制作にどこまで使えるのか。映画制作者にどんな機会をもたらすのか。"
+        },
+        {
+          "t": "p",
+          "x": "今回のfxpodcastでは、Mike SeymourがChaosのスペシャルプロジェクト担当ディレクターChris Nicholsに話を聞き、Nicholsが自主制作の西部劇長編『June, July』を開発した経験をもとに、バーチャルプロダクションにおけるガウシアンスプラットの実践的な活用を探る。"
+        },
+        {
+          "t": "p",
+          "x": "チャプターは、大規模制作でのガウシアンスプラット、ガウシアンスプラットのライティング操作、NeRFs対ガウシアンスプラット、4Dスプラット、AIがどう関わりうるか、そしてガウシアンスプラットは制作に使えるのか、で構成される。"
+        }
+      ]
+    },
+    "movies/stanislavsky-bekmambetov-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+          "cap": "Stanislavsky"
+        },
+        {
+          "t": "p",
+          "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
+        },
+        {
+          "t": "p",
+          "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
+        },
+        {
+          "t": "p",
+          "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
+        },
+        {
+          "t": "p",
+          "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+        },
+        {
+          "t": "p",
+          "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
+        },
+        {
+          "t": "p",
+          "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
+        }
+      ]
     }
   }
 }

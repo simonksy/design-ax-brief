@@ -14723,6 +14723,153 @@
           "x": "Build是近来上市的众多AI-powered游戏制作工具之一。Google目前提供两款——十月推出的Google Playground和上周发布的Pillowfort——并与Unity合作打造了Unity Spark工具。Meta也在开发名为Horizon Create的游戏制作手机应用，该应用已于9月开启抢先体验。"
         }
       ]
+    },
+    "games/unity-6-7-lts-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+          "cap": "Unity 6.7 LTS现已推出"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS正式推出，带来Project Auditor、Surface Cache GI、Neural Texture Compression和Unity CLI。作为Long-Term Support版本，6.7将提供为期两年的定期错误修复补丁和关键平台更新。"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7新增Project Auditor视图，可找出项目中依赖Mono-specific行为的部分，并标出在迁移到将于2027年初推出的Unity 7 CoreCLR基础之前需要解决的问题。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
+          "cap": "新Atrio示例场景中的Surface Cache GI光照效果"
+        },
+        {
+          "t": "p",
+          "x": "Surface Cache GI无需烘焙、无需制作光照贴图UV，即可在多种硬件上实现动态实时间接光照。原生NTC使用训练好的模型压缩纹理，压缩程度远超传统格式，同时保持近乎无损的画质，从而降低运行时内存并缩小下载体积。"
+        },
+        {
+          "t": "p",
+          "x": "Unity 6.7 LTS借助Unity CLI自动化工作流程，并让项目对接你已在使用的工具。你可以自动化构建、用脚本处理重复任务，并让编程智能体直接在Unity项目中操作。"
+        }
+      ]
+    },
+    "games/directx-compute-graph-compiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft的工程师解释说，尽管现代处理器搭载的专用AI加速硬件越来越强，AI工作负载往往只能达到预期理论吞吐量的5–10%。最大的症结之一是内存。"
+        },
+        {
+          "t": "p",
+          "x": "为解决这一问题，Microsoft正在开发DirectX Compute Graph Compiler (DXCGC)，这项技术旨在针对底层硬件自动优化AI工作负载。它可以合并多项计算，减少不必要的内存传输。Microsoft正与AMD、NVIDIA、Intel和Qualcomm合作，为Windows上的AI加速建立共同基础。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
+          "cap": "DirectX Compute Graph Compiler流程。Image credit: AMD GPUOpen."
+        },
+        {
+          "t": "p",
+          "x": "自2026年9月起，DXCGC已面向部分游戏合作伙伴开放私有预览。公司目前计划在2027年初同时推出公开预览和开源版本。对PC玩家而言，这可能带来更高效的AI-powered图形，包括高级光照、图像重建以及其他神经渲染技术。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
+          "cap": "神经降噪、AI-powered超分辨率，甚至水体模拟都可能受益。Image credit: Microsoft."
+        }
+      ]
+    },
+    "games/playstation-cto-ai-pipelines": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "PlayStation的CTO Luis Villegas表示，公司在开发中使用AI工具是为了提升效率，“而不是作为取代人的工具”。Villegas在接受Globant采访时说，PlayStation正通过改进沿用数十年的工作流程，用AI来“放大创意产出”。"
+        },
+        {
+          "t": "p",
+          "x": "“我们有一些几十年前搭建的工作流程，因为它们在许多作品中一直稳定运行，所以没人去审视过[...]它们在迭代时间上本可以更高效，而AI成了重新审视其中许多流程的绝佳理由。”"
+        },
+        {
+          "t": "p",
+          "x": "今年早些时候，PlayStation介绍了旗下第一方团队如何采用Mockingbird等AI工具，从表演捕捉中生成面部模型。Villegas还回忆了机器学习如何在Destiny上节省了数百小时的人工反作弊工作。"
+        },
+        {
+          "t": "p",
+          "x": "他还对“超过$200 million”的预算发出警告：“我们真的需要做200到300小时的游戏吗？这真的是玩家想要的吗？”"
+        }
+      ]
+    },
+    "games/kaizen-fortnite-ai-refusal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
+          "cap": "Promise Mascot Agency主视觉图 (Image credit: Kaizen Game Works)"
+        },
+        {
+          "t": "p",
+          "x": "独立RPG《Promise Mascot Agency》将与Fortnite联动。在这款大逃杀游戏近期遭遇AI争议之际，开发商Kaizen Game Works澄清称，Epic曾请求在联动中使用AI，但被其拒绝。"
+        },
+        {
+          "t": "p",
+          "x": "工作室在Bluesky上谈到Epic时表示：“他们问能否在其中使用AI，我们拒绝了。所以我们的素材开发中没有使用任何AI。这对我们非常重要。”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
+          "cap": "Fortnite Infinite (Image credit: Epic Games)"
+        },
+        {
+          "t": "p",
+          "x": "在后续帖子中，工作室表示：“坦白说，在Promise Mascot Agency之后，我们没能为下一款游戏谈成合作。正是这笔合作让工作室得以维持。”并补充说：“为抓住最后一次机会而妥协，并不在我们朋克精神的愿景板上，但眼下这关乎生存。”"
+        }
+      ]
+    },
+    "games/games-switch2-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "t": "p",
+          "x": "看起来，Nintendo Switch 2一直在使用某种专用升频技术，让玩家所玩的游戏在观感和手感上更好。根据软件开发者、Nintendo数据挖掘者“OatmealDome”的最新报告，这项尚未公布的技术是专为Switch 2打造的“基于神经网络的空间升频器”，也是The Legend of Zelda: Ocarina of Time重制版和Donkey Kong Bananza画面与表现如此出色的原因之一。"
+        },
+        {
+          "t": "p",
+          "x": "据这位数据挖掘者称，这一工具名为“NDSR”，它借助某种AI来提升游戏画面，使其在屏幕上以更高分辨率呈现。"
+        },
+        {
+          "t": "video",
+          "yt": "T4Eh0M-Sh_g"
+        },
+        {
+          "t": "p",
+          "x": "“NDSR”是空间升频器，只处理单帧的图像数据——它并不是Nvidia DLSS 5那样的AI工具。Nintendo的升频技术更接近AMD的FSR1。据报道，Ocarina of Time重制版使用了“NDSR的三种变体”：“Normal”“VR”和“VR Light”，其中最常用的是“VR Light”，而其他大多数Switch 2游戏往往使用“Normal”。"
+        },
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Screenshot-2026-12-09-100302.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+          "cap": "很棒的滑块对比工具。| Image credit: OatmealDome.me"
+        },
+        {
+          "t": "p",
+          "x": "使用“NDSR”的游戏包括Mario Kart World、The Legend of Zelda: Ocarina of Time、Donkey Kong Bananza、Splatoon Raiders、Nintendo Switch Sports Resort、Xenoblade Chronicles X (Switch 2)、Kirby Air Riders，以及The Legend of Zelda: Tears of the Kingdom和Breath of the Wild。"
+        },
+        {
+          "t": "p",
+          "x": "Nintendo本身尚未正式公布或谈及这项“NDSR”技术。"
+        }
+      ]
     }
   }
 }

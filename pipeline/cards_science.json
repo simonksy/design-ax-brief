@@ -1,197 +1,275 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "science",
   "cards": [
     {
-      "id": "science-molecule-one-gemini-coupling",
+      "id": "alphafold-kinome-atlas",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
-      "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
-      "mini_headline": "Gemini, C-C 커플링 발견",
+      "headline": "AlphaFold가 그린\n세포 신호 배선도",
+      "body": "AlphaFold Kinome이 여섯 종의 키나아제 예측 1억5천만여 건을 내놨다.",
+      "mini_headline": "AlphaFold, 세포 신호를 지도로",
       "tool": "Science",
-      "source": "C&EN",
-      "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+          },
+          {
             "t": "p",
-            "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇으로 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 결과는 두 회사가 Nov. 30에 공개한 ChemRxiv 프리프린트에 담겼고, 아직 동료 심사는 거치지 않았다."
+            "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측하는 모델이다. EMBL-EBI와 함께 여섯 종에서 나온 키나아제 신호 예측 1억5천만 건 이상을 AlphaFold Database에 올린다."
+          },
+          {
+            "t": "p",
+            "x": "알려진 단백질 인산화 부위의 95% 이상은 어떤 키나아제가 스위치를 켜는지 아직 밝혀지지 않았다. 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 한꺼번에 3D로 다룬다."
+          },
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+          },
+          {
+            "t": "p",
+            "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험하자 알려진 키나아제가 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝으로는 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누며, Very Low 신뢰 부위에는 판단을 보류하라는 표시가 붙는다."
           },
           {
             "t": "img",
-            "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-            "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비한다. 제공: Molecule One"
+            "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+            "cap": "부위 신뢰 점수가 높을수록 모델 정확도도 오른다."
           },
           {
             "t": "p",
-            "x": "반응은 환원적 아민화로 일차 아민과 알데하이드를 잇고, 다리 역할을 하던 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제가 필요 없는 제안 10건 가운데 3건을 골라 시험했다. 실험 설계는 Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 맡았고, 마이크로리터 규모로 반응을 돌려 수율까지 추정했다."
+            "x": "학습에는 인간과 생쥐 데이터만 썼지만 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올려놓았다. Francis Crick Institute의 Sir Paul Nurse 연구실 실험에서는 새로 예측된 Ark1 표적들이 키나아제를 끄고 몇 분 만에 인산 표지를 잃었다."
           },
           {
-            "t": "p",
-            "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 적어도 한 가지 조건에서 추정 수율 10%를 넘겼다. 이어 메탄올을 쓴 원팟 벤치 실험에서 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
-          },
-          {
-            "t": "p",
-            "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
+            "t": "img",
+            "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+            "cap": "AlphaFold Kinome은 효모의 대표 신호 경로를 zero-shot으로 되살렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Gemini and a robot lab find\na one-pot carbon coupling",
-          "body": "Gemini proposed routes and a robotic lab tested them, yielding a new one-pot C-C coupling reported in a preprint.",
-          "mini_headline": "Gemini finds\na C-C coupling",
+          "headline": "AlphaFold Kinome maps\nthe cell's signalling wiring",
+          "body": "AlphaFold Kinome adds over 150 million kinase-substrate predictions across six species to the AlphaFold Database.",
+          "mini_headline": "AlphaFold maps cell signalling",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Researchers at Google DeepMind and Molecule One have used artificial intelligence and laboratory robots to help develop a way to form carbon-carbon bonds without an intermediate purification step. The companies announced the findings Nov. 30 in a ChemRxiv preprint that has not been peer reviewed."
+                "x": "Google DeepMind introduced AlphaFold Kinome, a molecular biology model built on AlphaFold 3 that predicts how a cell's signaling enzymes — kinases, collectively the kinome — flip the molecular switches that coordinate its responses. With EMBL-EBI, it is releasing more than 150 million kinase signaling predictions across six species in the AlphaFold Database."
+              },
+              {
+                "t": "p",
+                "x": "For more than 95% of known protein phosphate sites, scientists still do not know which kinase flips the switch. The model treats the kinase, the full-length target protein and essential cofactors together in 3D."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "Tested against all 372 active human serine and threonine kinases, a known kinase typically appears in its top 12 predictions, versus the top 33 for wet-lab peptide screens. A site trust score sorts predictions into five tiers and flags Very Low trust sites for abstention."
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "An Opentrons OT-2 pipetting robot sets up chemical reactions at Molecule One’s Maria Lab. Credit: Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "Model accuracy improves with higher site trust scores."
               },
               {
                 "t": "p",
-                "x": "The chemistry joins a primary amine and an aldehyde through reductive amination, then removes the bridging nitrogen atom to form a carbon-carbon bond. Chemists selected 3 of 10 purification-free proposals from Google’s Gemini 4 model for testing; Molecule One’s automated lab and AI platform, Maria, planned the experiments, ran microliter-scale reactions and estimated yields."
+                "x": "Trained only on human and mouse data, it placed the true kinase at a median rank of 4 across 109 fission yeast kinases. In Sir Paul Nurse's lab at the Francis Crick Institute, newly predicted Ark1 targets lost their phosphate tags within minutes of the kinase being switched off."
               },
               {
-                "t": "p",
-                "x": "A first 384-well screen produced no final product. A revised screen of 1,728 experiments found that 37 of 96 amine-aldehyde pairs gave estimated yields above 10% under at least one set of conditions. In later one-pot bench experiments using methanol, the team isolated three products in yields of 3.9% to 20.5%."
-              },
-              {
-                "t": "p",
-                "x": "“From the perspective of process chemistry, every purification step you can avoid translates into cost savings,” says Stanisław Jastrzębski of Molecule One. UC Berkeley’s Richmond Sarpong notes the modest yields and limited substrate range remain obstacles."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
-          "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
-          "mini_headline": "Gemini, C-C 커플링 발견",
+          "headline": "AlphaFold가 그린\n세포 신호 배선도",
+          "body": "AlphaFold Kinome이 여섯 종의 키나아제 예측 1억5천만여 건을 내놨다.",
+          "mini_headline": "AlphaFold, 세포 신호를 지도로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇으로 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 결과는 두 회사가 Nov. 30에 공개한 ChemRxiv 프리프린트에 담겼고, 아직 동료 심사는 거치지 않았다."
+                "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측하는 모델이다. EMBL-EBI와 함께 여섯 종에서 나온 키나아제 신호 예측 1억5천만 건 이상을 AlphaFold Database에 올린다."
+              },
+              {
+                "t": "p",
+                "x": "알려진 단백질 인산화 부위의 95% 이상은 어떤 키나아제가 스위치를 켜는지 아직 밝혀지지 않았다. 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 한꺼번에 3D로 다룬다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험하자 알려진 키나아제가 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝으로는 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누며, Very Low 신뢰 부위에는 판단을 보류하라는 표시가 붙는다."
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비한다. 제공: Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "부위 신뢰 점수가 높을수록 모델 정확도도 오른다."
               },
               {
                 "t": "p",
-                "x": "반응은 환원적 아민화로 일차 아민과 알데하이드를 잇고, 다리 역할을 하던 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제가 필요 없는 제안 10건 가운데 3건을 골라 시험했다. 실험 설계는 Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 맡았고, 마이크로리터 규모로 반응을 돌려 수율까지 추정했다."
+                "x": "학습에는 인간과 생쥐 데이터만 썼지만 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올려놓았다. Francis Crick Institute의 Sir Paul Nurse 연구실 실험에서는 새로 예측된 Ark1 표적들이 키나아제를 끄고 몇 분 만에 인산 표지를 잃었다."
               },
               {
-                "t": "p",
-                "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 적어도 한 가지 조건에서 추정 수율 10%를 넘겼다. 이어 메탄올을 쓴 원팟 벤치 실험에서 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
-              },
-              {
-                "t": "p",
-                "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome은 효모의 대표 신호 경로를 zero-shot으로 되살렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Geminiとロボットが\nワンポット炭素結合を発見",
-          "body": "Geminiが経路を提案しロボット実験室が検証、新たなワンポットC-Cカップリングを得た。",
-          "mini_headline": "Gemini、C-C結合を発見",
+          "headline": "AlphaFoldが描く\n細胞の信号配線図",
+          "body": "AlphaFold Kinomeが六つの生物種で1億5千万件超のキナーゼ予測を加えた。",
+          "mini_headline": "AlphaFold、細胞シグナルを地図化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+                "x": "Google DeepMindは、AlphaFold 3を基盤とする分子生物学モデルAlphaFold Kinomeを発表した。細胞のシグナル伝達酵素であるキナーゼ(総称kinome)が、細胞の応答を調整する分子スイッチをどう切り替えるかを予測する。EMBL-EBIと共同で、六つの生物種にわたる1億5千万件超のキナーゼシグナル予測をAlphaFold Databaseで公開する。"
+              },
+              {
+                "t": "p",
+                "x": "既知のタンパク質リン酸化部位の95%超について、どのキナーゼがスイッチを入れるのか、科学者はまだ分かっていない。モデルはキナーゼ、全長の標的タンパク質、必須の補因子を3Dでまとめて扱う。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "活性を持つヒトのセリン・スレオニンキナーゼ372種すべてで検証したところ、既知のキナーゼは通常、予測の上位12位以内に現れた。ウェットラボのペプチドスクリーニングでは上位33位だった。部位信頼スコアは予測を五段階に分け、Very Lowの部位には判断保留の印を付ける。"
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "部位信頼スコアが高いほどモデルの精度は上がる。"
               },
               {
                 "t": "p",
-                "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
+                "x": "ヒトとマウスのデータだけで学習したにもかかわらず、分裂酵母のキナーゼ109種で真のキナーゼを中央値4位に置いた。Francis Crick InstituteのSir Paul Nurse研究室では、新たに予測されたArk1の標的が、キナーゼを停止して数分以内にリン酸タグを失った。"
               },
               {
-                "t": "p",
-                "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
-              },
-              {
-                "t": "p",
-                "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gemini携手机器人实验室\n发现一锅法碳偶联",
-          "body": "Gemini提出路线、机器人实验室验证，预印本报告了一种新的一锅法C-C偶联。",
-          "mini_headline": "Gemini找到C-C偶联",
+          "headline": "AlphaFold绘出\n细胞信号线路图",
+          "body": "AlphaFold Kinome新增六个物种逾1.5亿条激酶预测。",
+          "mini_headline": "AlphaFold绘制细胞信号图谱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMind与Molecule One的研究人员借助人工智能和实验室机器人，开发出一种无需中间纯化步骤即可形成碳-碳键的方法。两家公司于Nov. 30在一篇未经同行评审的ChemRxiv预印本中公布了这一成果。"
+                "x": "Google DeepMind发布了基于AlphaFold 3的分子生物学模型AlphaFold Kinome,用于预测细胞的信号酶——激酶,统称kinome——如何拨动协调细胞反应的分子开关。它与EMBL-EBI合作,在AlphaFold Database中发布涵盖六个物种、超过1.5亿条的激酶信号预测。"
+              },
+              {
+                "t": "p",
+                "x": "在已知的蛋白质磷酸化位点中,超过95%仍不清楚是哪种激酶拨动了开关。该模型以3D方式同时处理激酶、全长靶蛋白和必需辅因子。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "在全部372种活性人类丝氨酸和苏氨酸激酶上测试时,已知激酶通常出现在其前12位预测中,而湿实验肽筛选为前33位。位点可信度评分将预测分为五档,并将Very Low可信度位点标记为放弃判断。"
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "在Molecule One的Maria Lab，一台Opentrons OT-2移液机器人正在配置化学反应。图片来源：Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "位点可信度评分越高,模型准确度越高。"
               },
               {
                 "t": "p",
-                "x": "该反应先通过还原胺化将伯胺与醛连接，再移除起桥接作用的氮原子，形成碳-碳键。化学家从Google的Gemini 4模型给出的10个免纯化方案中选出3个进行测试；Molecule One的自动化实验室兼AI平台Maria负责规划实验、运行微升级反应并估算产率。"
+                "x": "仅用人类和小鼠数据训练,它在109种裂殖酵母激酶中将真实激酶排在中位数第4位。在Francis Crick Institute的Sir Paul Nurse实验室,新预测的Ark1靶标在该激酶被关闭后几分钟内就失去了磷酸标记。"
               },
               {
-                "t": "p",
-                "x": "首轮384-well筛选没有得到最终产物。改进后的筛选共进行1,728次实验，发现96对胺-醛组合中有37对至少在一组条件下估算产率超过10%。在随后使用甲醇的一锅法台架实验中，团队分离出三种产物，产率为3.9%至20.5%。"
-              },
-              {
-                "t": "p",
-                "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gemini y un robot de laboratorio\nhallan un acoplamiento one-pot",
-          "body": "Gemini propuso rutas y un laboratorio robótico las probó: un nuevo acoplamiento C-C one-pot, según un preprint.",
-          "mini_headline": "Gemini halla un acoplamiento C-C",
+          "headline": "AlphaFold Kinome traza\nel cableado de la señal celular",
+          "body": "AlphaFold Kinome añade más de 150 millones de predicciones cinasa-sustrato de seis especies a la AlphaFold Database.",
+          "mini_headline": "AlphaFold mapea la señalización celular",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Investigadores de Google DeepMind y Molecule One han usado inteligencia artificial y robots de laboratorio para desarrollar una forma de crear enlaces carbono-carbono sin un paso intermedio de purificación. Las empresas anunciaron los resultados el 30 de noviembre en un preprint de ChemRxiv que no ha sido revisado por pares."
+                "x": "Google DeepMind presentó AlphaFold Kinome, un modelo de biología molecular basado en AlphaFold 3 que predice cómo las enzimas de señalización de la célula —las cinasas, que en conjunto forman el kinome— accionan los interruptores moleculares que coordinan sus respuestas. Junto con EMBL-EBI, publica en la AlphaFold Database más de 150 millones de predicciones de señalización de cinasas en seis especies."
+              },
+              {
+                "t": "p",
+                "x": "En más del 95% de los sitios de fosfato conocidos en proteínas, los científicos aún no saben qué cinasa acciona el interruptor. El modelo trata en 3D, de forma conjunta, la cinasa, la proteína diana completa y los cofactores esenciales."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "Evaluado con las 372 cinasas humanas de serina y treonina activas, una cinasa conocida suele aparecer entre sus 12 primeras predicciones, frente a las 33 primeras en los cribados de péptidos de laboratorio húmedo. Una puntuación de confianza por sitio clasifica las predicciones en cinco niveles y marca los sitios de confianza Very Low para abstenerse."
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Un robot pipeteador Opentrons OT-2 prepara reacciones químicas en el Maria Lab de Molecule One. Crédito: Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "La precisión del modelo mejora cuanto más alta es la puntuación de confianza por sitio."
               },
               {
                 "t": "p",
-                "x": "La reacción une una amina primaria y un aldehído mediante aminación reductora y luego elimina el átomo de nitrógeno que hace de puente para formar un enlace carbono-carbono. Los químicos seleccionaron 3 de 10 propuestas sin purificación del modelo Gemini 4 de Google para probarlas; el laboratorio automatizado y plataforma de AI de Molecule One, Maria, planificó los experimentos, ejecutó reacciones a escala de microlitros y estimó los rendimientos."
+                "x": "Entrenado solo con datos de humanos y ratones, situó la cinasa verdadera en una posición mediana de 4 entre 109 cinasas de levadura de fisión. En el laboratorio de Sir Paul Nurse en el Francis Crick Institute, las dianas de Ark1 recién predichas perdieron sus marcas de fosfato a los pocos minutos de desactivar la cinasa."
               },
               {
-                "t": "p",
-                "x": "Un primer cribado en placa 384-well no produjo el producto final. Un cribado revisado de 1,728 experimentos halló que 37 de 96 pares amina-aldehído dieron rendimientos estimados superiores al 10% en al menos un conjunto de condiciones. En experimentos posteriores one-pot en mesa de laboratorio con metanol, el equipo aisló tres productos con rendimientos de entre el 3.9% y el 20.5%."
-              },
-              {
-                "t": "p",
-                "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
               }
             ]
           }
@@ -199,125 +277,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Gemini·로봇 실험실\n원팟 탄소 커플링 찾다",
-          "body": "Gemini 제안을 로봇 실험실이 검증해 새 원팟 C-C 커플링을 찾았다.",
-          "mini_headline": "Gemini, C-C 커플링 발견",
+          "headline": "AlphaFold가 그린\n세포 신호 배선도",
+          "body": "AlphaFold Kinome이 여섯 종 키나아제 예측 1억5천만여 건을 더했다.",
+          "mini_headline": "AlphaFold, 세포 신호를 지도로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇을 활용해 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 두 회사는 Nov. 30에 공개한 ChemRxiv 프리프린트에서 이 결과를 발표했으며, 이 프리프린트는 아직 동료 심사를 거치지 않았다."
+                "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포의 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측한다. EMBL-EBI와 함께 여섯 종에 걸친 1억5천만 건 이상의 키나아제 신호 예측을 AlphaFold Database에 공개한다."
+              },
+              {
+                "t": "p",
+                "x": "알려진 단백질 인산화 부위의 95% 이상에서 어떤 키나아제가 스위치를 켜는지 과학자들은 아직 모른다. 이 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 3D로 함께 다룬다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험한 결과, 알려진 키나아제는 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝은 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누고, Very Low 신뢰 부위는 판단을 보류하도록 표시한다."
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비하고 있다. 제공: Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "부위 신뢰 점수가 높을수록 모델 정확도가 올라간다."
               },
               {
                 "t": "p",
-                "x": "이 반응은 환원적 아민화로 일차 아민과 알데하이드를 연결한 뒤, 다리 역할을 하는 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제 불필요 제안 10건 중 3건을 골라 시험했다. Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 실험을 설계하고 마이크로리터 규모 반응을 수행해 수율을 추정했다."
+                "x": "인간과 생쥐 데이터로만 학습했는데도 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올렸다. Francis Crick Institute의 Sir Paul Nurse 연구실에서는 새로 예측된 Ark1 표적들이 키나아제를 끈 지 몇 분 만에 인산 표지를 잃었다."
               },
               {
-                "t": "p",
-                "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 최소 한 가지 조건에서 추정 수율 10%를 넘었다. 이후 메탄올을 쓴 원팟 벤치 실험에서 연구팀은 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
-              },
-              {
-                "t": "p",
-                "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. UC Berkeley의 Richmond Sarpong은 낮은 수율과 제한된 기질 범위가 여전히 걸림돌이라고 지적한다."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome은 효모의 대표적 신호 경로를 zero-shot으로 복원했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Geminiとロボットが\nワンポット炭素結合を発見",
-          "body": "Geminiが経路を提案しロボット実験室が検証、新たなワンポットC-Cカップリングを得た。",
-          "mini_headline": "Gemini、C-C結合を発見",
+          "headline": "AlphaFoldが描く\n細胞の信号配線図",
+          "body": "AlphaFold Kinomeが六つの生物種で1億5千万件超のキナーゼ予測を加えた。",
+          "mini_headline": "AlphaFold、細胞シグナルを地図化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+                "x": "Google DeepMindは、AlphaFold 3を基盤とする分子生物学モデルAlphaFold Kinomeを発表した。細胞のシグナル伝達酵素であるキナーゼ(総称kinome)が、細胞の応答を調整する分子スイッチをどう切り替えるかを予測する。EMBL-EBIと共同で、六つの生物種にわたる1億5千万件超のキナーゼシグナル予測をAlphaFold Databaseで公開する。"
+              },
+              {
+                "t": "p",
+                "x": "既知のタンパク質リン酸化部位の95%超について、どのキナーゼがスイッチを入れるのか、科学者はまだ分かっていない。モデルはキナーゼ、全長の標的タンパク質、必須の補因子を3Dでまとめて扱う。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "活性を持つヒトのセリン・スレオニンキナーゼ372種すべてで検証したところ、既知のキナーゼは通常、予測の上位12位以内に現れた。ウェットラボのペプチドスクリーニングでは上位33位だった。部位信頼スコアは予測を五段階に分け、Very Lowの部位には判断保留の印を付ける。"
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "部位信頼スコアが高いほどモデルの精度は上がる。"
               },
               {
                 "t": "p",
-                "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
+                "x": "ヒトとマウスのデータだけで学習したにもかかわらず、分裂酵母のキナーゼ109種で真のキナーゼを中央値4位に置いた。Francis Crick InstituteのSir Paul Nurse研究室では、新たに予測されたArk1の標的が、キナーゼを停止して数分以内にリン酸タグを失った。"
               },
               {
-                "t": "p",
-                "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
-              },
-              {
-                "t": "p",
-                "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gemini携手机器人实验室\n发现一锅法碳偶联",
-          "body": "Gemini提出路线、机器人实验室验证，预印本报告了一种新的一锅法C-C偶联。",
-          "mini_headline": "Gemini找到C-C偶联",
+          "headline": "AlphaFold绘出\n细胞信号线路图",
+          "body": "AlphaFold Kinome新增六个物种逾1.5亿条激酶预测。",
+          "mini_headline": "AlphaFold绘制细胞信号图谱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Google DeepMind与Molecule One的研究人员借助人工智能和实验室机器人，开发出一种无需中间纯化步骤即可形成碳-碳键的方法。两家公司于Nov. 30在一篇未经同行评审的ChemRxiv预印本中公布了这一成果。"
+                "x": "Google DeepMind发布了基于AlphaFold 3的分子生物学模型AlphaFold Kinome,用于预测细胞的信号酶——激酶,统称kinome——如何拨动协调细胞反应的分子开关。它与EMBL-EBI合作,在AlphaFold Database中发布涵盖六个物种、超过1.5亿条的激酶信号预测。"
+              },
+              {
+                "t": "p",
+                "x": "在已知的蛋白质磷酸化位点中,超过95%仍不清楚是哪种激酶拨动了开关。该模型以3D方式同时处理激酶、全长靶蛋白和必需辅因子。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "在全部372种活性人类丝氨酸和苏氨酸激酶上测试时,已知激酶通常出现在其前12位预测中,而湿实验肽筛选为前33位。位点可信度评分将预测分为五档,并将Very Low可信度位点标记为放弃判断。"
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "在Molecule One的Maria Lab，一台Opentrons OT-2移液机器人正在配置化学反应。图片来源：Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "位点可信度评分越高,模型准确度越高。"
               },
               {
                 "t": "p",
-                "x": "该反应先通过还原胺化将伯胺与醛连接，再移除起桥接作用的氮原子，形成碳-碳键。化学家从Google的Gemini 4模型给出的10个免纯化方案中选出3个进行测试；Molecule One的自动化实验室兼AI平台Maria负责规划实验、运行微升级反应并估算产率。"
+                "x": "仅用人类和小鼠数据训练,它在109种裂殖酵母激酶中将真实激酶排在中位数第4位。在Francis Crick Institute的Sir Paul Nurse实验室,新预测的Ark1靶标在该激酶被关闭后几分钟内就失去了磷酸标记。"
               },
               {
-                "t": "p",
-                "x": "首轮384-well筛选没有得到最终产物。改进后的筛选共进行1,728次实验，发现96对胺-醛组合中有37对至少在一组条件下估算产率超过10%。在随后使用甲醇的一锅法台架实验中，团队分离出三种产物，产率为3.9%至20.5%。"
-              },
-              {
-                "t": "p",
-                "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gemini y un robot de laboratorio\nhallan un acoplamiento one-pot",
-          "body": "Gemini propuso rutas y un laboratorio robótico las probó: un nuevo acoplamiento C-C one-pot, según un preprint.",
-          "mini_headline": "Gemini halla un acoplamiento C-C",
+          "headline": "AlphaFold Kinome traza\nel cableado de la señal celular",
+          "body": "AlphaFold Kinome añade más de 150 millones de predicciones cinasa-sustrato de seis especies a la AlphaFold Database.",
+          "mini_headline": "AlphaFold mapea la señalización celular",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+              },
+              {
                 "t": "p",
-                "x": "Investigadores de Google DeepMind y Molecule One han usado inteligencia artificial y robots de laboratorio para desarrollar una forma de crear enlaces carbono-carbono sin un paso intermedio de purificación. Las empresas anunciaron los resultados el 30 de noviembre en un preprint de ChemRxiv que no ha sido revisado por pares."
+                "x": "Google DeepMind presentó AlphaFold Kinome, un modelo de biología molecular basado en AlphaFold 3 que predice cómo las enzimas de señalización de la célula —las cinasas, que en conjunto forman el kinome— accionan los interruptores moleculares que coordinan sus respuestas. Junto con EMBL-EBI, publica en la AlphaFold Database más de 150 millones de predicciones de señalización de cinasas en seis especies."
+              },
+              {
+                "t": "p",
+                "x": "En más del 95% de los sitios de fosfato conocidos en proteínas, los científicos aún no saben qué cinasa acciona el interruptor. El modelo trata en 3D, de forma conjunta, la cinasa, la proteína diana completa y los cofactores esenciales."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+              },
+              {
+                "t": "p",
+                "x": "Evaluado con las 372 cinasas humanas de serina y treonina activas, una cinasa conocida suele aparecer entre sus 12 primeras predicciones, frente a las 33 primeras en los cribados de péptidos de laboratorio húmedo. Una puntuación de confianza por sitio clasifica las predicciones en cinco niveles y marca los sitios de confianza Very Low para abstenerse."
               },
               {
                 "t": "img",
-                "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-                "cap": "Un robot pipeteador Opentrons OT-2 prepara reacciones químicas en el Maria Lab de Molecule One. Crédito: Molecule One"
+                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+                "cap": "La precisión del modelo mejora cuanto más alta es la puntuación de confianza por sitio."
               },
               {
                 "t": "p",
-                "x": "La reacción une una amina primaria y un aldehído mediante aminación reductora y luego elimina el átomo de nitrógeno que hace de puente para formar un enlace carbono-carbono. Los químicos seleccionaron 3 de 10 propuestas sin purificación del modelo Gemini 4 de Google para probarlas; el laboratorio automatizado y plataforma de AI de Molecule One, Maria, planificó los experimentos, ejecutó reacciones a escala de microlitros y estimó los rendimientos."
+                "x": "Entrenado solo con datos de humanos y ratones, situó la cinasa verdadera en una posición mediana de 4 entre 109 cinasas de levadura de fisión. En el laboratorio de Sir Paul Nurse en el Francis Crick Institute, las dianas de Ark1 recién predichas perdieron sus marcas de fosfato a los pocos minutos de desactivar la cinasa."
               },
               {
-                "t": "p",
-                "x": "Un primer cribado en placa 384-well no produjo el producto final. Un cribado revisado de 1,728 experimentos halló que 37 de 96 pares amina-aldehído dieron rendimientos estimados superiores al 10% en al menos un conjunto de condiciones. En experimentos posteriores one-pot en mesa de laboratorio con metanol, el equipo aisló tres productos con rendimientos de entre el 3.9% y el 20.5%."
-              },
-              {
-                "t": "p",
-                "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+                "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
               }
             ]
           }
@@ -325,15 +455,347 @@
       }
     },
     {
-      "id": "science-claude-tess-tno2",
+      "id": "google-wmo-flood-pilot",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
-      "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
-      "mini_headline": "Claude, 왜소행성 포착",
+      "headline": "Google·WMO,\n지역 홍수 예보 시험",
+      "body": "국가 유량 자료를 넣자 Google 모델 KGE가 0.57에서 0.73으로 올랐다.",
+      "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
       "tool": "Science",
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+      "source": "Google Research",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "accent": "#0070f3",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam) 국가 기관들과 손잡고 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 검증했다. 파트너들이 하천 관측소 279곳의 과거 유량 기록을 내줬다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+            "cap": "글로벌 모델 학습에 쓴 공개 하천 관측소 약 15,000곳과 WMO 시범 지역 네 곳."
+          },
+          {
+            "t": "p",
+            "x": "모델은 전 세계 공개 유역 약 15,000곳으로 학습한 LSTM 신경망이다. 국가 유량 기록을 넣자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 뛰었다. 같은 하천망 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차를 72%(KGE)에서 89%(NSE)까지 메웠다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+            "cap": "파트너 관측소별 0-day KGE 성능 분포."
+          },
+          {
+            "t": "p",
+            "x": "체코(Czechia)에서는 리드타임 0–1일 구간에서 CHMI의 현지 운영 모델이 Google의 관측소 기반 모델을 앞섰고 7일째에는 둘이 비슷했다. Google은 파트너 의견을 받아들여 수문학 프레임워크를 오픈소스로 풀었다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 함께하는 WMO 후속 시범 사업으로 이어졌다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Google and WMO pilot\nlocal flood forecasts",
+          "body": "Adding national streamflow data to Google's global flood model raised median KGE from 0.57 to 0.73 in four countries.",
+          "mini_headline": "Google, WMO pilot flood forecasts",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Over the past three years, Google partnered with the World Meteorological Organization and national agencies in Czechia, Nigeria, Uruguay and Viet Nam to evaluate global machine learning flood forecasts in operational settings. The partners shared historical streamflow records from 279 river gauges."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "Roughly 15,000 public river gauges used to train the global model, and the four WMO pilot regions."
+              },
+              {
+                "t": "p",
+                "x": "The model is an LSTM neural network trained on roughly 15,000 public watersheds worldwide. Adding national streamflow records raised median Kling-Gupta Efficiency (KGE) from 0.57 to 0.73 and Nash-Sutcliffe Efficiency from 0.51 to 0.64. Training on gauges along the same river networks recovered 72% (KGE) to 89% (NSE) of the skill gap between gauged and ungauged watersheds."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "0-day KGE skill distributions across partner gauges."
+              },
+              {
+                "t": "p",
+                "x": "In Czechia, CHMI's local operational model outperformed Google's gauged model at lead times of 0–1 days; at day 7 the two were comparable. Partner feedback led Google to open-source its hydrology framework, and the lessons shaped WMO's follow-on pilot with seven modeling centers and 14 national agencies."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Google·WMO,\n지역 홍수 예보 시험",
+          "body": "국가 유량 자료를 넣자 Google 모델 KGE가 0.57에서 0.73으로 올랐다.",
+          "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam) 국가 기관들과 손잡고 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 검증했다. 파트너들이 하천 관측소 279곳의 과거 유량 기록을 내줬다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "글로벌 모델 학습에 쓴 공개 하천 관측소 약 15,000곳과 WMO 시범 지역 네 곳."
+              },
+              {
+                "t": "p",
+                "x": "모델은 전 세계 공개 유역 약 15,000곳으로 학습한 LSTM 신경망이다. 국가 유량 기록을 넣자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 뛰었다. 같은 하천망 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차를 72%(KGE)에서 89%(NSE)까지 메웠다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "파트너 관측소별 0-day KGE 성능 분포."
+              },
+              {
+                "t": "p",
+                "x": "체코(Czechia)에서는 리드타임 0–1일 구간에서 CHMI의 현지 운영 모델이 Google의 관측소 기반 모델을 앞섰고 7일째에는 둘이 비슷했다. Google은 파트너 의견을 받아들여 수문학 프레임워크를 오픈소스로 풀었다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 함께하는 WMO 후속 시범 사업으로 이어졌다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleとWMO、\n地域洪水予報を試行",
+          "body": "国の流量データでGoogleモデルのKGE中央値は0.57から0.73に上がった。",
+          "mini_headline": "GoogleとWMO、洪水予報を試験運用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Googleは過去三年間、世界気象機関(World Meteorological Organization)およびチェコ(Czechia)、ナイジェリア(Nigeria)、ウルグアイ(Uruguay)、ベトナム(Viet Nam)の国家機関と協力し、グローバルな機械学習洪水予報を実運用環境で評価した。パートナーは279か所の河川観測所の過去の流量記録を共有した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "グローバルモデルの学習に使った約15,000か所の公開河川観測所と、WMOの四つの試行地域。"
+              },
+              {
+                "t": "p",
+                "x": "モデルは世界の約15,000の公開流域で学習したLSTMニューラルネットワークだ。国の流量記録を加えると、Kling-Gupta Efficiency(KGE)の中央値は0.57から0.73へ、Nash-Sutcliffe Efficiencyは0.51から0.64へ上がった。同じ河川網の観測所で学習すると、観測流域と未観測流域の性能差の72%(KGE)から89%(NSE)を取り戻した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "パートナー観測所における0-dayのKGEスキル分布。"
+              },
+              {
+                "t": "p",
+                "x": "チェコ(Czechia)では、CHMIの現地運用モデルがリードタイム0–1日でGoogleの観測所モデルを上回り、7日目には両者が同程度だった。パートナーの意見を受けてGoogleは水文フレームワークをオープンソース化し、その教訓は七つのモデリングセンターと14の国家機関が参加するWMOの後続試行に生かされた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google与WMO试点\n本地洪水预报",
+          "body": "四国试点中,加入国家径流数据后,Google洪水模型的KGE中位数从0.57升至0.73。",
+          "mini_headline": "Google与WMO试点洪水预报",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "过去三年,Google与世界气象组织(World Meteorological Organization)以及捷克(Czechia)、尼日利亚(Nigeria)、乌拉圭(Uruguay)和越南(Viet Nam)的国家机构合作,在业务运行环境中评估全球机器学习洪水预报。合作方共享了279个河流水文站的历史径流记录。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "用于训练全球模型的约15,000个公开河流水文站,以及WMO的四个试点地区。"
+              },
+              {
+                "t": "p",
+                "x": "该模型是一个LSTM神经网络,基于全球约15,000个公开流域训练。加入国家径流记录后,Kling-Gupta Efficiency(KGE)中位数从0.57升至0.73,Nash-Sutcliffe Efficiency从0.51升至0.64。用同一河网上的水文站训练,可弥补有站流域与无站流域之间技能差距的72%(KGE)至89%(NSE)。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "各合作水文站的0-day KGE技能分布。"
+              },
+              {
+                "t": "p",
+                "x": "在捷克(Czechia),CHMI的本地业务模型在0–1天预见期上优于Google的有站模型;到第7天两者相当。合作方的反馈促使Google开源其水文框架,这些经验也塑造了WMO的后续试点,参与者包括七个建模中心和14个国家机构。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Google y la WMO prueban\npronósticos locales de crecidas",
+          "body": "Añadir datos fluviales nacionales al modelo de crecidas de Google elevó la KGE mediana de 0.57 a 0.73 en cuatro países.",
+          "mini_headline": "Google y la WMO prueban pronósticos de crecidas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Durante los últimos tres años, Google colaboró con la World Meteorological Organization y con agencias nacionales de Czechia, Nigeria, Uruguay y Viet Nam para evaluar en entornos operativos pronósticos globales de inundaciones basados en aprendizaje automático. Los socios compartieron registros históricos de caudal de 279 estaciones de aforo."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "Unas 15,000 estaciones de aforo públicas usadas para entrenar el modelo global y las cuatro regiones piloto de la WMO."
+              },
+              {
+                "t": "p",
+                "x": "El modelo es una red neuronal LSTM entrenada con unas 15,000 cuencas públicas de todo el mundo. Añadir los registros nacionales de caudal elevó la mediana de la Kling-Gupta Efficiency (KGE) de 0.57 a 0.73 y la Nash-Sutcliffe Efficiency de 0.51 a 0.64. Entrenar con estaciones de las mismas redes fluviales recuperó entre el 72% (KGE) y el 89% (NSE) de la brecha de rendimiento entre cuencas aforadas y no aforadas."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "Distribuciones de la habilidad KGE a 0-day en las estaciones de los socios."
+              },
+              {
+                "t": "p",
+                "x": "En Czechia, el modelo operativo local del CHMI superó al modelo con aforos de Google con plazos de 0–1 días; al día 7 ambos fueron comparables. Los comentarios de los socios llevaron a Google a liberar como código abierto su marco hidrológico, y las lecciones dieron forma al piloto posterior de la WMO con siete centros de modelización y 14 agencias nacionales."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Google·WMO,\n지역 홍수 예보 시험",
+          "body": "국가 유량 자료를 더한 Google 모델의 KGE가 0.57에서 0.73이 됐다.",
+          "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam)의 국가 기관과 함께 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 평가했다. 파트너들은 하천 관측소 279곳의 과거 유량 기록을 공유했다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "글로벌 모델 학습에 쓰인 약 15,000곳의 공개 하천 관측소와 WMO 시범 지역 네 곳."
+              },
+              {
+                "t": "p",
+                "x": "이 모델은 전 세계 약 15,000개 공개 유역으로 학습한 LSTM 신경망이다. 국가 유량 기록을 더하자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 올랐다. 같은 하천망의 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차의 72%(KGE)에서 89%(NSE)까지 메웠다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "파트너 관측소별 0-day KGE 성능 분포."
+              },
+              {
+                "t": "p",
+                "x": "체코(Czechia)에서는 CHMI의 현지 운영 모델이 리드타임 0–1일에서 Google의 관측소 기반 모델을 앞섰고, 7일째에는 둘이 비슷했다. 파트너 의견을 받아 Google은 수문학 프레임워크를 오픈소스로 공개했다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 참여하는 WMO 후속 시범 사업에 반영됐다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleとWMO、\n地域洪水予報を試行",
+          "body": "国の流量データでGoogleモデルのKGE中央値は0.57から0.73に上がった。",
+          "mini_headline": "GoogleとWMO、洪水予報を試験運用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Googleは過去三年間、世界気象機関(World Meteorological Organization)およびチェコ(Czechia)、ナイジェリア(Nigeria)、ウルグアイ(Uruguay)、ベトナム(Viet Nam)の国家機関と協力し、グローバルな機械学習洪水予報を実運用環境で評価した。パートナーは279か所の河川観測所の過去の流量記録を共有した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "グローバルモデルの学習に使った約15,000か所の公開河川観測所と、WMOの四つの試行地域。"
+              },
+              {
+                "t": "p",
+                "x": "モデルは世界の約15,000の公開流域で学習したLSTMニューラルネットワークだ。国の流量記録を加えると、Kling-Gupta Efficiency(KGE)の中央値は0.57から0.73へ、Nash-Sutcliffe Efficiencyは0.51から0.64へ上がった。同じ河川網の観測所で学習すると、観測流域と未観測流域の性能差の72%(KGE)から89%(NSE)を取り戻した。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "パートナー観測所における0-dayのKGEスキル分布。"
+              },
+              {
+                "t": "p",
+                "x": "チェコ(Czechia)では、CHMIの現地運用モデルがリードタイム0–1日でGoogleの観測所モデルを上回り、7日目には両者が同程度だった。パートナーの意見を受けてGoogleは水文フレームワークをオープンソース化し、その教訓は七つのモデリングセンターと14の国家機関が参加するWMOの後続試行に生かされた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google与WMO试点\n本地洪水预报",
+          "body": "四国试点中,加入国家径流数据后,Google洪水模型的KGE中位数从0.57升至0.73。",
+          "mini_headline": "Google与WMO试点洪水预报",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "过去三年,Google与世界气象组织(World Meteorological Organization)以及捷克(Czechia)、尼日利亚(Nigeria)、乌拉圭(Uruguay)和越南(Viet Nam)的国家机构合作,在业务运行环境中评估全球机器学习洪水预报。合作方共享了279个河流水文站的历史径流记录。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "用于训练全球模型的约15,000个公开河流水文站,以及WMO的四个试点地区。"
+              },
+              {
+                "t": "p",
+                "x": "该模型是一个LSTM神经网络,基于全球约15,000个公开流域训练。加入国家径流记录后,Kling-Gupta Efficiency(KGE)中位数从0.57升至0.73,Nash-Sutcliffe Efficiency从0.51升至0.64。用同一河网上的水文站训练,可弥补有站流域与无站流域之间技能差距的72%(KGE)至89%(NSE)。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "各合作水文站的0-day KGE技能分布。"
+              },
+              {
+                "t": "p",
+                "x": "在捷克(Czechia),CHMI的本地业务模型在0–1天预见期上优于Google的有站模型;到第7天两者相当。合作方的反馈促使Google开源其水文框架,这些经验也塑造了WMO的后续试点,参与者包括七个建模中心和14个国家机构。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Google y la WMO prueban\npronósticos locales de crecidas",
+          "body": "Añadir datos fluviales nacionales al modelo de crecidas de Google elevó la KGE mediana de 0.57 a 0.73 en cuatro países.",
+          "mini_headline": "Google y la WMO prueban pronósticos de crecidas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Durante los últimos tres años, Google colaboró con la World Meteorological Organization y con agencias nacionales de Czechia, Nigeria, Uruguay y Viet Nam para evaluar en entornos operativos pronósticos globales de inundaciones basados en aprendizaje automático. Los socios compartieron registros históricos de caudal de 279 estaciones de aforo."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+                "cap": "Unas 15,000 estaciones de aforo públicas usadas para entrenar el modelo global y las cuatro regiones piloto de la WMO."
+              },
+              {
+                "t": "p",
+                "x": "El modelo es una red neuronal LSTM entrenada con unas 15,000 cuencas públicas de todo el mundo. Añadir los registros nacionales de caudal elevó la mediana de la Kling-Gupta Efficiency (KGE) de 0.57 a 0.73 y la Nash-Sutcliffe Efficiency de 0.51 a 0.64. Entrenar con estaciones de las mismas redes fluviales recuperó entre el 72% (KGE) y el 89% (NSE) de la brecha de rendimiento entre cuencas aforadas y no aforadas."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+                "cap": "Distribuciones de la habilidad KGE a 0-day en las estaciones de los socios."
+              },
+              {
+                "t": "p",
+                "x": "En Czechia, el modelo operativo local del CHMI superó al modelo con aforos de Google con plazos de 0–1 días; al día 7 ambos fueron comparables. Los comentarios de los socios llevaron a Google a liberar como código abierto su marco hidrológico, y las lecciones dieron forma al piloto posterior de la WMO con siete centros de modelización y 14 agencias nacionales."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "diii-d-ml-spectroscopy",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
+      "body": "PPPL이 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
+      "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
+      "tool": "Science",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -341,155 +803,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-            "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 사실이 배경 별이 아님을 확인하는 단서가 됐다."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+            "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
           },
           {
             "t": "p",
-            "x": "University of Toronto에서 은하를 연구하는 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 못 찾으면 새 왜소행성 후보라도 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
+            "x": "PPPL, General Atomics, Princeton University 연구진이 Main Ion Charge Exchange Recombination(MICER) 진단 장치 데이터로 DIII-D 토카막의 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 몇 시간 걸리던 분석이 몇 초로 줄어든다."
           },
           {
             "t": "p",
-            "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 2022년과 2023년 영상에서는 자리를 옮겨 나타나, 태양 주위를 돈다는 사실이 드러났다. 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 Claude는 “shift and stack” 탐색 코드를 처음부터 짰다. 지름은 700~900km로 추정된다."
+            "x": "지금까지 학계는 주로 탄소 불순물을 중수소 대신 분석해 왔다. 새 방식은 연료 온도와 플라스마 회전 속도를 직접 잰다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 확인했다. 그 뒤 MIT 연구팀이 지난달 동료 심사 전 프리프린트에서 같은 천체를 TESS TNO-2로 따로 보고했다는 사실을 알게 됐다. 연구팀은 그에게 논문에 합류해 달라고 청했다. 크기는 더 검증해야 하고, 연구팀은 전파망원경 관측으로 확정하기를 기대한다."
+            "x": "연구팀은 진단 장치가 12년여 전 가동된 뒤의 모든 DIII-D 실험은 물론 앞으로의 실험에도 이 시스템을 적용할 계획이다. 연구 결과는 Review of Scientific Instruments에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Claude helps spot a candidate\ndwarf planet in TESS images",
-          "body": "Prompted by a Toronto PhD student, Claude flagged a moving object in public TESS images in about five hours.",
-          "mini_headline": "Claude spots\na dwarf planet",
+          "headline": "Machine learning unlocks\na decade of fusion data",
+          "body": "PPPL and General Atomics used ML to cut DIII-D spectral fitting from hours to seconds, opening 12+ years of archives.",
+          "mini_headline": "ML opens a decade of fusion data",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "The candidate dwarf planet TESS TNO-2 in Pan-STARRS (left) and Subaru Telescope (right) images. Its absence from the Pan-STARRS images helped confirm it wasn’t a background star."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "Light from the fusion fuel travels through optical fibers to a custom spectrometer. Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "Nolan Koblischke, a University of Toronto doctoral student who specializes in galaxies, prompted Anthropic’s Claude to search public datasets for signs of Planet Nine and, failing that, a new dwarf planet candidate. “This may sound tough, that’s because it is,” he wrote. “But you are capable of solving very tough problems.”"
+                "x": "Researchers at PPPL, General Atomics and Princeton University built a machine learning system that analyzes light emitted by fusion fuel in the DIII-D tokamak, using data from the Main Ion Charge Exchange Recombination (MICER) diagnostic. It reduces the time needed to analyze this data from several hours to seconds."
               },
               {
                 "t": "p",
-                "x": "After five hours, Claude identified an unusually bright object imaged by NASA’s TESS in 2019 that turned up in 2022 and 2023 images in new locations, indicating it orbits the sun. Claude coded a “shift and stack” search from scratch to filter out light from the crowded Milky Way background. The object is an estimated 700 to 900 kilometers across."
+                "x": "The community had mostly analyzed carbon impurities as a stand-in for deuterium; the new approach measures the fuel directly — how hot it is and how fast the plasma is spinning. Alessandro Bortolon said the community \"has been looking at the shadow of the quantities that we wanted to know.\""
               },
               {
                 "t": "p",
-                "x": "Koblischke found the object in old images from other telescopes, then learned an MIT team had independently reported it as TESS TNO-2 in a November preprint that has not been peer-reviewed; they invited him to join their paper. Its size still needs verification, and the team hopes radio telescope observations will pin it down."
+                "x": "The team plans to apply it to all DIII-D experiments since the diagnostic began operating more than 12 years ago, and to future experiments. The work appears in Review of Scientific Instruments."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
-          "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
-          "mini_headline": "Claude, 왜소행성 포착",
+          "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
+          "body": "PPPL이 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
+          "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 사실이 배경 별이 아님을 확인하는 단서가 됐다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "University of Toronto에서 은하를 연구하는 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 못 찾으면 새 왜소행성 후보라도 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
+                "x": "PPPL, General Atomics, Princeton University 연구진이 Main Ion Charge Exchange Recombination(MICER) 진단 장치 데이터로 DIII-D 토카막의 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 몇 시간 걸리던 분석이 몇 초로 줄어든다."
               },
               {
                 "t": "p",
-                "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 2022년과 2023년 영상에서는 자리를 옮겨 나타나, 태양 주위를 돈다는 사실이 드러났다. 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 Claude는 “shift and stack” 탐색 코드를 처음부터 짰다. 지름은 700~900km로 추정된다."
+                "x": "지금까지 학계는 주로 탄소 불순물을 중수소 대신 분석해 왔다. 새 방식은 연료 온도와 플라스마 회전 속도를 직접 잰다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 확인했다. 그 뒤 MIT 연구팀이 지난달 동료 심사 전 프리프린트에서 같은 천체를 TESS TNO-2로 따로 보고했다는 사실을 알게 됐다. 연구팀은 그에게 논문에 합류해 달라고 청했다. 크기는 더 검증해야 하고, 연구팀은 전파망원경 관측으로 확정하기를 기대한다."
+                "x": "연구팀은 진단 장치가 12년여 전 가동된 뒤의 모든 DIII-D 실험은 물론 앞으로의 실험에도 이 시스템을 적용할 계획이다. 연구 결과는 Review of Scientific Instruments에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Claude、TESS画像で\n準惑星候補の発見に貢献",
-          "body": "TorontoのPhD学生の依頼でClaudeが約五時間でTESS画像の移動天体を発見した。",
-          "mini_headline": "Claudeが準惑星を発見",
+          "headline": "機械学習が開く\n核融合データの十年",
+          "body": "PPPLとGeneral AtomicsはMLでDIII-Dの分光解析を数秒に短縮した。",
+          "mini_headline": "MLが開く核融合データの十年",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS（左）とSubaru Telescope（右）の画像に写る準惑星候補TESS TNO-2。Pan-STARRSの画像に写っていないことが、背景の恒星ではないと確認する助けになった。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "核融合燃料からの光は光ファイバーを通って特注の分光器に届く。Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "銀河を専門とするUniversity of Torontoの博士課程学生Nolan Koblischkeは、AnthropicのClaudeに、公開データセットからPlanet Nineの兆候を探し、見つからなければ新たな準惑星候補を探すよう指示した。「難しそうに聞こえるかもしれないが、それは実際に難しいからだ」と彼は書いた。「だが、君はとても難しい問題も解ける」"
+                "x": "PPPL、General Atomics、Princeton Universityの研究者は、Main Ion Charge Exchange Recombination(MICER)診断のデータを用い、DIII-Dトカマクで核融合燃料が放つ光を解析する機械学習システムを構築した。このデータの解析にかかる時間を数時間から数秒に縮める。"
               },
               {
                 "t": "p",
-                "x": "五時間後、ClaudeはNASAのTESSが2019年に撮影した異常に明るい天体を特定した。この天体は2022年と2023年の画像で新たな位置に現れ、太陽を周回していることを示していた。Claudeは混み合ったMilky Way（天の川）の背景光を取り除くため、「shift and stack」探索を一から自らコード化した。天体の直径は700〜900キロメートルと推定される。"
+                "x": "研究者コミュニティはこれまで主に炭素不純物を重水素の代わりとして解析してきた。新手法は燃料を直接測る。燃料がどれほど高温か、プラズマがどれほど速く回転しているかである。Alessandro Bortolonは、コミュニティは「知りたかった量の影を見てきた」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Koblischkeは他の望遠鏡の古い画像からもこの天体を見つけたが、その後、MITのチームが十一月に査読前のプレプリントでTESS TNO-2として独自に報告していたことを知った。チームは彼を論文に招いた。大きさはまだ検証が必要で、チームは電波望遠鏡の観測で確定させたいとしている。"
+                "x": "チームは、この診断が12年以上前に稼働して以来のすべてのDIII-D実験と、今後の実験に適用する計画だ。成果はReview of Scientific Instrumentsに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Claude从TESS图像中\n找到矮行星候选体",
-          "body": "应Toronto一名PhD学生之请，Claude约五小时在公开TESS图像中标出移动天体。",
-          "mini_headline": "Claude发现矮行星",
+          "headline": "机器学习解锁\n十年核聚变数据",
+          "body": "PPPL与General Atomics用ML将DIII-D光谱拟合从数小时缩至数秒。",
+          "mini_headline": "ML解锁十年核聚变数据",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS（左）与Subaru Telescope（右）图像中的矮行星候选体TESS TNO-2。它未出现在Pan-STARRS图像中，这有助于确认它并非背景恒星。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "核聚变燃料发出的光经光纤传到定制光谱仪。Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "专攻星系研究的University of Toronto博士生Nolan Koblischke让Anthropic的Claude在公开数据集中搜寻Planet Nine（第九行星）的迹象，若找不到，则寻找新的矮行星候选体。他写道：“这听起来可能很难，因为它确实很难。”“但你有能力解决非常难的问题。”"
+                "x": "PPPL、General Atomics和Princeton University的研究人员利用Main Ion Charge Exchange Recombination(MICER)诊断的数据,构建了一个机器学习系统,用于分析DIII-D托卡马克中核聚变燃料发出的光。它把分析这些数据所需的时间从几个小时缩短到几秒。"
               },
               {
                 "t": "p",
-                "x": "五小时后，Claude识别出NASA的TESS于2019年拍到的一个异常明亮的天体，它在2022年和2023年的图像中出现在新的位置，表明其绕太阳运行。Claude从头编写了“shift and stack”（移位叠加）搜索代码，以滤除拥挤的Milky Way（银河系）背景光。该天体直径估计为700至900公里。"
+                "x": "学界过去主要分析碳杂质,以此代替氘;新方法直接测量燃料本身——它有多热,等离子体旋转得有多快。Alessandro Bortolon表示,学界\"一直在看我们想知道的那些量的影子\"。"
               },
               {
                 "t": "p",
-                "x": "Koblischke在其他望远镜的旧图像中也找到了这一天体，随后得知MIT的一个团队已在十一月一篇未经同行评审的预印本中独立将其报告为TESS TNO-2；对方邀请他加入论文。其大小仍待核实，团队希望借助射电望远镜观测加以确定。"
+                "x": "团队计划将其应用于该诊断12年多前投入运行以来的所有DIII-D实验,以及未来的实验。该研究发表于Review of Scientific Instruments。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Claude ayuda a hallar un posible\nplaneta enano en fotos de TESS",
-          "body": "Guiado por un estudiante de PhD de Toronto, Claude halló un objeto móvil en imágenes de TESS en unas cinco horas.",
-          "mini_headline": "Claude halla un planeta enano",
+          "headline": "El aprendizaje automático abre\nuna década de datos de fusión",
+          "body": "Con ML, PPPL y General Atomics bajaron el ajuste espectral de DIII-D de horas a segundos y abrieron 12+ años de datos.",
+          "mini_headline": "El ML abre una década de datos de fusión",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "El posible planeta enano TESS TNO-2 en imágenes de Pan-STARRS (izquierda) y del Subaru Telescope (derecha). Su ausencia en las imágenes de Pan-STARRS ayudó a confirmar que no era una estrella de fondo."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "La luz del combustible de fusión viaja por fibras ópticas hasta un espectrómetro hecho a medida. Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "Nolan Koblischke, doctorando de la University of Toronto especializado en galaxias, pidió a Claude, de Anthropic, que buscara en conjuntos de datos públicos señales del Planet Nine y, si no las hallaba, un nuevo candidato a planeta enano. “Puede sonar difícil, y es porque lo es”, escribió. “Pero eres capaz de resolver problemas muy difíciles”."
+                "x": "Investigadores de PPPL, General Atomics y Princeton University crearon un sistema de aprendizaje automático que analiza la luz emitida por el combustible de fusión en el tokamak DIII-D, con datos del diagnóstico Main Ion Charge Exchange Recombination (MICER). Reduce el tiempo necesario para analizar estos datos de varias horas a segundos."
               },
               {
                 "t": "p",
-                "x": "Tras cinco horas, Claude identificó un objeto inusualmente brillante captado por el TESS de NASA en 2019 que apareció en imágenes de 2022 y 2023 en nuevas posiciones, lo que indica que orbita el Sol. Claude programó desde el principio una búsqueda de tipo “shift and stack” para filtrar la luz del abarrotado fondo de la Milky Way (Vía Láctea). Se estima que el objeto mide entre 700 y 900 kilómetros de diámetro."
+                "x": "La comunidad había analizado sobre todo impurezas de carbono como sustituto del deuterio; el nuevo enfoque mide el combustible directamente: cuánta temperatura alcanza y a qué velocidad gira el plasma. Alessandro Bortolon dijo que la comunidad \"ha estado mirando la sombra de las magnitudes que queríamos conocer\"."
               },
               {
                 "t": "p",
-                "x": "Koblischke encontró el objeto en imágenes antiguas de otros telescopios y luego supo que un equipo del MIT lo había reportado de forma independiente como TESS TNO-2 en un preprint de noviembre que no ha sido revisado por pares; lo invitaron a sumarse a su artículo. Su tamaño aún debe verificarse, y el equipo espera que observaciones con radiotelescopios permitan precisarlo."
+                "x": "El equipo planea aplicarlo a todos los experimentos de DIII-D desde que el diagnóstico empezó a funcionar hace más de 12 años, y a experimentos futuros. El trabajo se publica en Review of Scientific Instruments."
               }
             ]
           }
@@ -497,109 +959,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Claude가 TESS서\n왜소행성 후보 찾았다",
-          "body": "Toronto PhD생 요청에 Claude가 TESS 영상 속 이동 천체를 찾았다.",
-          "mini_headline": "Claude, 왜소행성 포착",
+          "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
+          "body": "PPPL은 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
+          "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS(왼쪽)와 Subaru Telescope(오른쪽) 영상 속 왜소행성 후보 TESS TNO-2. Pan-STARRS 영상에 보이지 않는다는 점이 배경 별이 아님을 확인하는 데 도움이 됐다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "은하를 전공하는 University of Toronto 박사과정생 Nolan Koblischke는 Anthropic의 Claude에게 공개 데이터셋에서 Planet Nine의 흔적을 찾고, 그것이 안 되면 새로운 왜소행성 후보를 찾으라고 지시했다. 그는 “어렵게 들릴 수 있는데, 실제로 어렵기 때문이다”라고 쓰고 “하지만 너는 아주 어려운 문제도 풀 수 있다”고 덧붙였다."
+                "x": "PPPL, General Atomics, Princeton University 연구진은 Main Ion Charge Exchange Recombination(MICER) 진단 장치의 데이터를 활용해 DIII-D 토카막에서 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 이 데이터 분석에 드는 시간을 몇 시간에서 몇 초로 줄인다."
               },
               {
                 "t": "p",
-                "x": "다섯 시간 뒤 Claude는 NASA의 TESS가 2019년에 촬영한 유난히 밝은 천체를 찾아냈다. 이 천체는 2022년과 2023년 영상에서 새로운 위치에 나타나 태양 주위를 공전하고 있음을 보여 줬다. Claude는 붐비는 Milky Way(우리은하) 배경의 빛을 걸러 내려고 “shift and stack” 탐색 코드를 처음부터 작성했다. 이 천체의 지름은 700~900km로 추정된다."
+                "x": "학계는 그동안 주로 탄소 불순물을 중수소의 대용으로 분석해 왔다. 새 방식은 연료가 얼마나 뜨거운지, 플라스마가 얼마나 빠르게 회전하는지를 직접 측정한다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Koblischke는 다른 망원경의 옛 영상에서도 이 천체를 찾아냈고, 이후 MIT 연구팀이 지난달 동료 심사를 거치지 않은 프리프린트에서 이를 TESS TNO-2로 독자적으로 보고했다는 사실을 알게 됐다. 연구팀은 그를 논문에 합류하도록 초대했다. 크기는 아직 검증이 필요하며, 연구팀은 전파망원경 관측으로 이를 확정하길 기대한다."
+                "x": "연구팀은 이 진단 장치가 12년여 전 가동을 시작한 이후의 모든 DIII-D 실험과 앞으로의 실험에 이를 적용할 계획이다. 연구는 Review of Scientific Instruments에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Claude、TESS画像で\n準惑星候補の発見に貢献",
-          "body": "TorontoのPhD学生の依頼でClaudeが約五時間でTESS画像の移動天体を発見した。",
-          "mini_headline": "Claudeが準惑星を発見",
+          "headline": "機械学習が開く\n核融合データの十年",
+          "body": "PPPLとGeneral AtomicsはMLでDIII-Dの分光解析を数秒に短縮した。",
+          "mini_headline": "MLが開く核融合データの十年",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS（左）とSubaru Telescope（右）の画像に写る準惑星候補TESS TNO-2。Pan-STARRSの画像に写っていないことが、背景の恒星ではないと確認する助けになった。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "核融合燃料からの光は光ファイバーを通って特注の分光器に届く。Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "銀河を専門とするUniversity of Torontoの博士課程学生Nolan Koblischkeは、AnthropicのClaudeに、公開データセットからPlanet Nineの兆候を探し、見つからなければ新たな準惑星候補を探すよう指示した。「難しそうに聞こえるかもしれないが、それは実際に難しいからだ」と彼は書いた。「だが、君はとても難しい問題も解ける」"
+                "x": "PPPL、General Atomics、Princeton Universityの研究者は、Main Ion Charge Exchange Recombination(MICER)診断のデータを用い、DIII-Dトカマクで核融合燃料が放つ光を解析する機械学習システムを構築した。このデータの解析にかかる時間を数時間から数秒に縮める。"
               },
               {
                 "t": "p",
-                "x": "五時間後、ClaudeはNASAのTESSが2019年に撮影した異常に明るい天体を特定した。この天体は2022年と2023年の画像で新たな位置に現れ、太陽を周回していることを示していた。Claudeは混み合ったMilky Way（天の川）の背景光を取り除くため、「shift and stack」探索を一から自らコード化した。天体の直径は700〜900キロメートルと推定される。"
+                "x": "研究者コミュニティはこれまで主に炭素不純物を重水素の代わりとして解析してきた。新手法は燃料を直接測る。燃料がどれほど高温か、プラズマがどれほど速く回転しているかである。Alessandro Bortolonは、コミュニティは「知りたかった量の影を見てきた」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Koblischkeは他の望遠鏡の古い画像からもこの天体を見つけたが、その後、MITのチームが十一月に査読前のプレプリントでTESS TNO-2として独自に報告していたことを知った。チームは彼を論文に招いた。大きさはまだ検証が必要で、チームは電波望遠鏡の観測で確定させたいとしている。"
+                "x": "チームは、この診断が12年以上前に稼働して以来のすべてのDIII-D実験と、今後の実験に適用する計画だ。成果はReview of Scientific Instrumentsに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Claude从TESS图像中\n找到矮行星候选体",
-          "body": "应Toronto一名PhD学生之请，Claude约五小时在公开TESS图像中标出移动天体。",
-          "mini_headline": "Claude发现矮行星",
+          "headline": "机器学习解锁\n十年核聚变数据",
+          "body": "PPPL与General Atomics用ML将DIII-D光谱拟合从数小时缩至数秒。",
+          "mini_headline": "ML解锁十年核聚变数据",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "Pan-STARRS（左）与Subaru Telescope（右）图像中的矮行星候选体TESS TNO-2。它未出现在Pan-STARRS图像中，这有助于确认它并非背景恒星。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "核聚变燃料发出的光经光纤传到定制光谱仪。Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "专攻星系研究的University of Toronto博士生Nolan Koblischke让Anthropic的Claude在公开数据集中搜寻Planet Nine（第九行星）的迹象，若找不到，则寻找新的矮行星候选体。他写道：“这听起来可能很难，因为它确实很难。”“但你有能力解决非常难的问题。”"
+                "x": "PPPL、General Atomics和Princeton University的研究人员利用Main Ion Charge Exchange Recombination(MICER)诊断的数据,构建了一个机器学习系统,用于分析DIII-D托卡马克中核聚变燃料发出的光。它把分析这些数据所需的时间从几个小时缩短到几秒。"
               },
               {
                 "t": "p",
-                "x": "五小时后，Claude识别出NASA的TESS于2019年拍到的一个异常明亮的天体，它在2022年和2023年的图像中出现在新的位置，表明其绕太阳运行。Claude从头编写了“shift and stack”（移位叠加）搜索代码，以滤除拥挤的Milky Way（银河系）背景光。该天体直径估计为700至900公里。"
+                "x": "学界过去主要分析碳杂质,以此代替氘;新方法直接测量燃料本身——它有多热,等离子体旋转得有多快。Alessandro Bortolon表示,学界\"一直在看我们想知道的那些量的影子\"。"
               },
               {
                 "t": "p",
-                "x": "Koblischke在其他望远镜的旧图像中也找到了这一天体，随后得知MIT的一个团队已在十一月一篇未经同行评审的预印本中独立将其报告为TESS TNO-2；对方邀请他加入论文。其大小仍待核实，团队希望借助射电望远镜观测加以确定。"
+                "x": "团队计划将其应用于该诊断12年多前投入运行以来的所有DIII-D实验,以及未来的实验。该研究发表于Review of Scientific Instruments。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Claude ayuda a hallar un posible\nplaneta enano en fotos de TESS",
-          "body": "Guiado por un estudiante de PhD de Toronto, Claude halló un objeto móvil en imágenes de TESS en unas cinco horas.",
-          "mini_headline": "Claude halla un planeta enano",
+          "headline": "El aprendizaje automático abre\nuna década de datos de fusión",
+          "body": "Con ML, PPPL y General Atomics bajaron el ajuste espectral de DIII-D de horas a segundos y abrieron 12+ años de datos.",
+          "mini_headline": "El ML abre una década de datos de fusión",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-                "cap": "El posible planeta enano TESS TNO-2 en imágenes de Pan-STARRS (izquierda) y del Subaru Telescope (derecha). Su ausencia en las imágenes de Pan-STARRS ayudó a confirmar que no era una estrella de fondo."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+                "cap": "La luz del combustible de fusión viaja por fibras ópticas hasta un espectrómetro hecho a medida. Credit: Shaun Haskey / PPPL"
               },
               {
                 "t": "p",
-                "x": "Nolan Koblischke, doctorando de la University of Toronto especializado en galaxias, pidió a Claude, de Anthropic, que buscara en conjuntos de datos públicos señales del Planet Nine y, si no las hallaba, un nuevo candidato a planeta enano. “Puede sonar difícil, y es porque lo es”, escribió. “Pero eres capaz de resolver problemas muy difíciles”."
+                "x": "Investigadores de PPPL, General Atomics y Princeton University crearon un sistema de aprendizaje automático que analiza la luz emitida por el combustible de fusión en el tokamak DIII-D, con datos del diagnóstico Main Ion Charge Exchange Recombination (MICER). Reduce el tiempo necesario para analizar estos datos de varias horas a segundos."
               },
               {
                 "t": "p",
-                "x": "Tras cinco horas, Claude identificó un objeto inusualmente brillante captado por el TESS de NASA en 2019 que apareció en imágenes de 2022 y 2023 en nuevas posiciones, lo que indica que orbita el Sol. Claude programó desde el principio una búsqueda de tipo “shift and stack” para filtrar la luz del abarrotado fondo de la Milky Way (Vía Láctea). Se estima que el objeto mide entre 700 y 900 kilómetros de diámetro."
+                "x": "La comunidad había analizado sobre todo impurezas de carbono como sustituto del deuterio; el nuevo enfoque mide el combustible directamente: cuánta temperatura alcanza y a qué velocidad gira el plasma. Alessandro Bortolon dijo que la comunidad \"ha estado mirando la sombra de las magnitudes que queríamos conocer\"."
               },
               {
                 "t": "p",
-                "x": "Koblischke encontró el objeto en imágenes antiguas de otros telescopios y luego supo que un equipo del MIT lo había reportado de forma independiente como TESS TNO-2 en un preprint de noviembre que no ha sido revisado por pares; lo invitaron a sumarse a su artículo. Su tamaño aún debe verificarse, y el equipo espera que observaciones con radiotelescopios permitan precisarlo."
+                "x": "El equipo planea aplicarlo a todos los experimentos de DIII-D desde que el diagnóstico empezó a funcionar hace más de 12 años, y a experimentos futuros. El trabajo se publica en Review of Scientific Instruments."
               }
             ]
           }
@@ -607,15 +1069,15 @@
       }
     },
     {
-      "id": "science-nboi2-triple-detector",
+      "id": "kth-quantum-neural-operator",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
-      "body": "초소형 검출기 하나의 출력만으로 신경망이 빛의 세기·편광·파장을 읽어 낸다.",
-      "mini_headline": "작은 검출기, 세 겹의 시야",
+      "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
+      "body": "KTH 모델이 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
+      "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
       "tool": "Science",
-      "source": "Physics (APS)",
-      "url": "https://physics.aps.org/articles/v19/s148",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -623,149 +1085,185 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+            "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
           },
           {
             "t": "p",
-            "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망을 곁들여 세 특성을 한 번에 뽑아내는 마이크로미터 크기 검출기 하나를 시연했다. 통신, 영상 등에 쓸 초소형 광센서로 이어질 결과다."
+            "x": "KTH Royal Institute of Technology 연구진이 잡음 낀 양자 계산에서 정답을 되살리는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘에 담긴 수학적 구조를 이용해 오류가 없었다면 나왔을 결과를 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성 때문에 이른바 벌크 광전 효과가 생긴다. 전압을 걸지 않아도 빛만 비추면 물질에 전류가 흐르는 현상이다. 이 전류는 빛의 세기, 편광, 파장에 따라 달라지므로 특성 조합마다 고유한 전기 신호가 나온다. Chen 연구팀은 이런 신호를 많이 측정해 신경망을 학습시켰고, 학습을 마친 신경망은 검출기의 전기 반응만 보고 미지의 빛 특성을 거꾸로 알아냈다."
+            "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습한 모델을 IBM 양자 프로세서 다섯 대에서 돌리자 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+          },
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+            "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
           },
           {
             "t": "p",
-            "x": "연구진은 이 방식으로 빛의 세기는 6% 이내, 편광각은 4° 이내, 파장은 2 nm 이내로 특정했다. 극저온이 필요했던 기존 뒤틀린 이중 이층 그래핀 소자와 달리 상온에서 작동한다는 점도 장점이다. (Phys. Rev. Lett. 137, 246901 (2026))"
+            "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 본다. 연구는 Algorithms에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "One tiny detector reads light\nthree ways with a neural net",
-          "body": "A neural network reads light intensity, polarization and wavelength from one tiny detector's single output.",
-          "mini_headline": "Tiny detector,\ntriple vision",
+          "headline": "AI recovers hidden results\nfrom noisy quantum runs",
+          "body": "KTH's neural operator, run zero-shot on five IBM quantum chips, lifted successes from 35 to 53 of 101 setups.",
+          "mini_headline": "AI recovers hidden quantum results",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "Noisy measured output, expected noise-free output, and the error-mitigated result."
               },
               {
                 "t": "p",
-                "x": "Simultaneously measuring the intensity, polarization, and wavelength of light typically requires a bulky assembly of filters, gratings, and detector arrays. Now Xiaolong Chen at the Southern University of Science and Technology in China and his colleagues have demonstrated a single micrometer-sized detector that can extract all three properties at once, with the help of a neural network. The team’s results pave the way for ultracompact optical sensors for communication, imaging, and other applications."
+                "x": "Researchers at KTH Royal Institute of Technology developed a machine-learning method that recovers correct answers from noisy quantum computations, using the mathematical structure of Shor's order-finding algorithm to reconstruct what the results would look like without errors. \"Noise doesn't always erase that pattern completely,\" said co-author Stefano Markidis."
               },
               {
                 "t": "p",
-                "x": "The detector contains the layered semiconducting material NbOI2, whose crystal structure lacks inversion symmetry. This asymmetry gives rise to the so-called bulk photovoltaic effect, in which shining light on the material generates an electric current even without an applied voltage. Crucially, that current depends on the light’s intensity, polarization, and wavelength, providing distinctive electrical signals for different combinations of those properties. Chen and his colleagues measured many such signals and used them to train a neural network. The trained network could then work backward to identify unknown properties of light on the basis of the detector’s electrical response."
+                "x": "In 1,351 simulated test cases, the recovery rate for correct answers rose from a baseline of 19% to 34%. Trained on simulated data and tested on five IBM quantum processors, it increased successful circuit configurations from 35 to 53 out of 101."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "Zero-shot transfer of FNO-based mitigation to IBM quantum hardware."
               },
               {
                 "t": "p",
-                "x": "The researchers found that their approach could pin down the intensity of light to within 6%, its polarization angle to within 4°, and its wavelength to within 2 nm. The detector also has the advantage of working at room temperature, unlike a previous device based on twisted double bilayer graphene, which needed cryogenic temperatures. (Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "The authors say the approach could complement conventional quantum error correction. The study appears in Algorithms."
               }
             ]
           }
         },
         "ko": {
-          "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
-          "body": "초소형 검출기 하나의 출력만으로 신경망이 빛의 세기·편광·파장을 읽어 낸다.",
-          "mini_headline": "작은 검출기, 세 겹의 시야",
+          "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
+          "body": "KTH 모델이 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
+          "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
               },
               {
                 "t": "p",
-                "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망을 곁들여 세 특성을 한 번에 뽑아내는 마이크로미터 크기 검출기 하나를 시연했다. 통신, 영상 등에 쓸 초소형 광센서로 이어질 결과다."
+                "x": "KTH Royal Institute of Technology 연구진이 잡음 낀 양자 계산에서 정답을 되살리는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘에 담긴 수학적 구조를 이용해 오류가 없었다면 나왔을 결과를 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성 때문에 이른바 벌크 광전 효과가 생긴다. 전압을 걸지 않아도 빛만 비추면 물질에 전류가 흐르는 현상이다. 이 전류는 빛의 세기, 편광, 파장에 따라 달라지므로 특성 조합마다 고유한 전기 신호가 나온다. Chen 연구팀은 이런 신호를 많이 측정해 신경망을 학습시켰고, 학습을 마친 신경망은 검출기의 전기 반응만 보고 미지의 빛 특성을 거꾸로 알아냈다."
+                "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습한 모델을 IBM 양자 프로세서 다섯 대에서 돌리자 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
               },
               {
                 "t": "p",
-                "x": "연구진은 이 방식으로 빛의 세기는 6% 이내, 편광각은 4° 이내, 파장은 2 nm 이내로 특정했다. 극저온이 필요했던 기존 뒤틀린 이중 이층 그래핀 소자와 달리 상온에서 작동한다는 점도 장점이다. (Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 본다. 연구는 Algorithms에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "小さな検出器ひとつで\n光を三通りに読み取る",
-          "body": "ニューラルネットワークが微小検出器ひとつの単一出力から光の強度・偏光・波長を読み取る。",
-          "mini_headline": "微小検出器で三重の視覚",
+          "headline": "ノイズだらけの量子計算\nAIが隠れた答えを復元",
+          "body": "KTHの手法はIBMの量子チップ五基で、成功を101構成中35から53に増やした。",
+          "mini_headline": "AIが量子計算の隠れた答えを復元",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "ノイズを含む測定出力、ノイズのない期待出力、誤り緩和後の結果。"
               },
               {
                 "t": "p",
-                "x": "光の強度、偏光、波長を同時に測るには、通常フィルターや回折格子、検出器アレイを組み合わせたかさばる装置が必要だ。中国のSouthern University of Science and Technology（南方科技大学）のXiaolong Chenらは、ニューラルネットワークの助けを借りて三つの特性を一度に引き出せる、マイクロメートルサイズの単一検出器を実証した。この成果は、通信やイメージングなどに使う超小型光センサーへの道を開く。"
+                "x": "KTH Royal Institute of Technologyの研究者は、ノイズの多い量子計算から正しい答えを取り戻す機械学習手法を開発した。Shorの位数発見アルゴリズムの数学的構造を使い、誤りがなければ結果がどう見えるかを再構成する。共著者のStefano Markidisは「ノイズがそのパターンを常に完全に消すわけではない」と述べた。"
               },
               {
                 "t": "p",
-                "x": "検出器には、結晶構造が反転対称性を持たない層状半導体材料NbOI2が使われている。この非対称性がいわゆるバルク光起電力効果を生み、電圧をかけなくても光を当てるだけで材料に電流が流れる。重要なのは、この電流が光の強度、偏光、波長に依存し、それらの組み合わせごとに特有の電気信号を生むことだ。Chenらは多数の信号を測定し、それを使ってニューラルネットワークを訓練した。訓練済みのネットワークは、検出器の電気応答から未知の光の特性を逆算できた。"
+                "x": "1,351件のシミュレーションテストで、正答の復元率は基準の19%から34%に上がった。シミュレーションデータで学習し、IBMの量子プロセッサ五基で試したところ、成功した回路構成は101のうち35から53に増えた。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "FNOベースの誤り緩和をIBMの量子ハードウェアへzero-shotで転用した結果。"
               },
               {
                 "t": "p",
-                "x": "研究チームは、この手法で光の強度を6%以内、偏光角を4°以内、波長を2 nm以内の精度で特定できることを示した。極低温を必要としたねじれ二重二層グラフェンによる従来素子と異なり、室温で動作する利点もある。(Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "著者らは、この手法が従来の量子誤り訂正を補完しうるとしている。研究はAlgorithmsに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "一个微型探测器借神经网络\n从三方面读取光",
-          "body": "神经网络从单个微型探测器的一路输出中读出光的强度、偏振和波长。",
-          "mini_headline": "微型探测器，三重视觉",
+          "headline": "AI从含噪量子运算中\n找回隐藏的结果",
+          "body": "KTH的神经算子在五台IBM量子芯片上零样本运行,将101组设置中的成功数从35提至53。",
+          "mini_headline": "AI找回隐藏的量子结果",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "含噪声的测量输出、预期的无噪声输出,以及误差缓解后的结果。"
               },
               {
                 "t": "p",
-                "x": "要同时测量光的强度、偏振和波长，通常需要由滤光片、光栅和探测器阵列组成的笨重装置。如今，中国Southern University of Science and Technology（南方科技大学）的Xiaolong Chen及其同事借助神经网络，展示了一个可同时提取这三种属性的微米级单一探测器。该成果为用于通信、成像等领域的超紧凑光学传感器铺平了道路。"
+                "x": "KTH Royal Institute of Technology的研究人员开发了一种机器学习方法,可从含噪声的量子计算中找回正确答案:利用Shor求阶算法的数学结构,重建结果在无误差时应有的样子。合著者Stefano Markidis说:\"噪声并不总会把那种模式完全抹去。\""
               },
               {
                 "t": "p",
-                "x": "该探测器包含层状半导体材料NbOI2，其晶体结构缺乏反演对称性。这种不对称性带来了所谓的体光伏效应：即使不施加电压，光照也能在材料中产生电流。关键在于，该电流取决于光的强度、偏振和波长，不同属性组合会产生独特的电信号。Chen及其同事测量了大量此类信号，并用它们训练神经网络。训练好的网络随后可根据探测器的电响应，反推出未知光的属性。"
+                "x": "在1,351个模拟测试案例中,正确答案的找回率从基线19%升至34%。该方法用模拟数据训练,在五台IBM量子处理器上测试,使成功的电路配置从101个中的35个增至53个。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "基于FNO的误差缓解以zero-shot方式迁移到IBM量子硬件。"
               },
               {
                 "t": "p",
-                "x": "研究人员发现，该方法可将光强测定在6%以内、偏振角在4°以内、波长在2 nm以内。与此前需要低温的扭转双双层石墨烯器件不同，该探测器还具备在室温下工作的优势。(Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "作者表示,该方法可补充传统的量子纠错。该研究发表于Algorithms。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un detector diminuto lee la luz\nde tres modos con red neuronal",
-          "body": "Una red neuronal lee intensidad, polarización y longitud de onda de la luz en la única salida de un detector diminuto.",
-          "mini_headline": "Detector diminuto, visión triple",
+          "headline": "La AI rescata resultados ocultos\nen cómputos cuánticos ruidosos",
+          "body": "El operador neuronal de KTH, aplicado zero-shot en cinco chips de IBM, elevó los aciertos de 35 a 53 de 101 casos.",
+          "mini_headline": "La AI recupera resultados cuánticos ocultos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "Salida medida con ruido, salida esperada sin ruido y resultado con mitigación de errores."
               },
               {
                 "t": "p",
-                "x": "Medir a la vez la intensidad, la polarización y la longitud de onda de la luz suele requerir un voluminoso conjunto de filtros, redes de difracción y matrices de detectores. Ahora, Xiaolong Chen, de la Southern University of Science and Technology de China, y sus colegas han demostrado un único detector de tamaño micrométrico capaz de extraer las tres propiedades a la vez con ayuda de una red neuronal. Los resultados abren el camino a sensores ópticos ultracompactos para comunicaciones, imagen y otras aplicaciones."
+                "x": "Investigadores del KTH Royal Institute of Technology desarrollaron un método de aprendizaje automático que recupera respuestas correctas de cálculos cuánticos con ruido, usando la estructura matemática del algoritmo de búsqueda de orden de Shor para reconstruir cómo serían los resultados sin errores. \"El ruido no siempre borra ese patrón por completo\", dijo el coautor Stefano Markidis."
               },
               {
                 "t": "p",
-                "x": "El detector contiene el material semiconductor laminar NbOI2, cuya estructura cristalina carece de simetría de inversión. Esta asimetría da lugar al llamado efecto fotovoltaico de volumen, en el que iluminar el material genera una corriente eléctrica incluso sin voltaje aplicado. Lo crucial es que esa corriente depende de la intensidad, la polarización y la longitud de onda de la luz, lo que produce señales eléctricas distintivas para cada combinación de esas propiedades. Chen y sus colegas midieron muchas de esas señales y las usaron para entrenar una red neuronal. La red entrenada pudo luego trabajar a la inversa e identificar propiedades desconocidas de la luz a partir de la respuesta eléctrica del detector."
+                "x": "En 1,351 casos de prueba simulados, la tasa de recuperación de respuestas correctas pasó de una base del 19% al 34%. Entrenado con datos simulados y probado en cinco procesadores cuánticos de IBM, aumentó las configuraciones de circuito exitosas de 35 a 53 de 101."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "Transferencia zero-shot de la mitigación basada en FNO al hardware cuántico de IBM."
               },
               {
                 "t": "p",
-                "x": "Los investigadores comprobaron que su método podía determinar la intensidad de la luz con un margen del 6%, su ángulo de polarización con un margen de 4° y su longitud de onda con un margen de 2 nm. El detector tiene además la ventaja de funcionar a temperatura ambiente, a diferencia de un dispositivo anterior basado en grafeno bicapa doble retorcido, que necesitaba temperaturas criogénicas. (Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "Los autores señalan que el enfoque podría complementar la corrección de errores cuánticos convencional. El estudio se publica en Algorithms."
               }
             ]
           }
@@ -773,105 +1271,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "작은 검출기 하나와 신경망\n빛을 세 가지로 읽는다",
-          "body": "신경망이 초소형 검출기 하나의 단일 출력에서 빛의 세기·편광·파장을 읽어 낸다.",
-          "mini_headline": "작은 검출기, 세 겹의 시야",
+          "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
+          "body": "KTH 모델은 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
+          "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
               },
               {
                 "t": "p",
-                "x": "빛의 세기, 편광, 파장을 동시에 측정하려면 보통 필터, 회절격자, 검출기 배열로 이뤄진 부피 큰 장치가 필요하다. 중국 Southern University of Science and Technology의 Xiaolong Chen 연구팀은 신경망의 도움을 받아 이 세 가지 특성을 한꺼번에 추출하는 마이크로미터 크기의 단일 검출기를 시연했다. 이 결과는 통신, 영상 등에 쓰일 초소형 광센서로 가는 길을 연다."
+                "x": "KTH Royal Institute of Technology 연구진은 잡음 낀 양자 계산에서 정답을 복원하는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘이 지닌 수학적 구조를 이용해 오류가 없었다면 결과가 어떤 모습일지 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "검출기에는 결정 구조에 반전 대칭이 없는 층상 반도체 물질 NbOI2가 들어 있다. 이 비대칭성은 이른바 벌크 광전 효과를 낳는데, 전압을 걸지 않아도 빛을 비추면 물질에 전류가 흐르는 현상이다. 핵심은 이 전류가 빛의 세기, 편광, 파장에 따라 달라져 특성 조합마다 고유한 전기 신호를 낸다는 점이다. Chen 연구팀은 이런 신호를 다수 측정해 신경망을 학습시켰다. 학습된 신경망은 검출기의 전기적 반응을 바탕으로 미지의 빛 특성을 거꾸로 알아낼 수 있었다."
+                "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습해 IBM 양자 프로세서 다섯 대에서 시험한 결과, 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
               },
               {
                 "t": "p",
-                "x": "연구진은 이 방식으로 빛의 세기를 6% 이내, 편광각을 4° 이내, 파장을 2 nm 이내로 특정할 수 있음을 확인했다. 이 검출기는 극저온이 필요했던 기존의 뒤틀린 이중 이층 그래핀 기반 소자와 달리 상온에서 작동한다는 장점도 있다. (Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 말한다. 연구는 Algorithms에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "小さな検出器ひとつで\n光を三通りに読み取る",
-          "body": "ニューラルネットワークが微小検出器ひとつの単一出力から光の強度・偏光・波長を読み取る。",
-          "mini_headline": "微小検出器で三重の視覚",
+          "headline": "ノイズだらけの量子計算\nAIが隠れた答えを復元",
+          "body": "KTHの手法はIBMの量子チップ五基で、成功を101構成中35から53に増やした。",
+          "mini_headline": "AIが量子計算の隠れた答えを復元",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "ノイズを含む測定出力、ノイズのない期待出力、誤り緩和後の結果。"
               },
               {
                 "t": "p",
-                "x": "光の強度、偏光、波長を同時に測るには、通常フィルターや回折格子、検出器アレイを組み合わせたかさばる装置が必要だ。中国のSouthern University of Science and Technology（南方科技大学）のXiaolong Chenらは、ニューラルネットワークの助けを借りて三つの特性を一度に引き出せる、マイクロメートルサイズの単一検出器を実証した。この成果は、通信やイメージングなどに使う超小型光センサーへの道を開く。"
+                "x": "KTH Royal Institute of Technologyの研究者は、ノイズの多い量子計算から正しい答えを取り戻す機械学習手法を開発した。Shorの位数発見アルゴリズムの数学的構造を使い、誤りがなければ結果がどう見えるかを再構成する。共著者のStefano Markidisは「ノイズがそのパターンを常に完全に消すわけではない」と述べた。"
               },
               {
                 "t": "p",
-                "x": "検出器には、結晶構造が反転対称性を持たない層状半導体材料NbOI2が使われている。この非対称性がいわゆるバルク光起電力効果を生み、電圧をかけなくても光を当てるだけで材料に電流が流れる。重要なのは、この電流が光の強度、偏光、波長に依存し、それらの組み合わせごとに特有の電気信号を生むことだ。Chenらは多数の信号を測定し、それを使ってニューラルネットワークを訓練した。訓練済みのネットワークは、検出器の電気応答から未知の光の特性を逆算できた。"
+                "x": "1,351件のシミュレーションテストで、正答の復元率は基準の19%から34%に上がった。シミュレーションデータで学習し、IBMの量子プロセッサ五基で試したところ、成功した回路構成は101のうち35から53に増えた。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "FNOベースの誤り緩和をIBMの量子ハードウェアへzero-shotで転用した結果。"
               },
               {
                 "t": "p",
-                "x": "研究チームは、この手法で光の強度を6%以内、偏光角を4°以内、波長を2 nm以内の精度で特定できることを示した。極低温を必要としたねじれ二重二層グラフェンによる従来素子と異なり、室温で動作する利点もある。(Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "著者らは、この手法が従来の量子誤り訂正を補完しうるとしている。研究はAlgorithmsに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "一个微型探测器借神经网络\n从三方面读取光",
-          "body": "神经网络从单个微型探测器的一路输出中读出光的强度、偏振和波长。",
-          "mini_headline": "微型探测器，三重视觉",
+          "headline": "AI从含噪量子运算中\n找回隐藏的结果",
+          "body": "KTH的神经算子在五台IBM量子芯片上零样本运行,将101组设置中的成功数从35提至53。",
+          "mini_headline": "AI找回隐藏的量子结果",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "含噪声的测量输出、预期的无噪声输出,以及误差缓解后的结果。"
               },
               {
                 "t": "p",
-                "x": "要同时测量光的强度、偏振和波长，通常需要由滤光片、光栅和探测器阵列组成的笨重装置。如今，中国Southern University of Science and Technology（南方科技大学）的Xiaolong Chen及其同事借助神经网络，展示了一个可同时提取这三种属性的微米级单一探测器。该成果为用于通信、成像等领域的超紧凑光学传感器铺平了道路。"
+                "x": "KTH Royal Institute of Technology的研究人员开发了一种机器学习方法,可从含噪声的量子计算中找回正确答案:利用Shor求阶算法的数学结构,重建结果在无误差时应有的样子。合著者Stefano Markidis说:\"噪声并不总会把那种模式完全抹去。\""
               },
               {
                 "t": "p",
-                "x": "该探测器包含层状半导体材料NbOI2，其晶体结构缺乏反演对称性。这种不对称性带来了所谓的体光伏效应：即使不施加电压，光照也能在材料中产生电流。关键在于，该电流取决于光的强度、偏振和波长，不同属性组合会产生独特的电信号。Chen及其同事测量了大量此类信号，并用它们训练神经网络。训练好的网络随后可根据探测器的电响应，反推出未知光的属性。"
+                "x": "在1,351个模拟测试案例中,正确答案的找回率从基线19%升至34%。该方法用模拟数据训练,在五台IBM量子处理器上测试,使成功的电路配置从101个中的35个增至53个。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "基于FNO的误差缓解以zero-shot方式迁移到IBM量子硬件。"
               },
               {
                 "t": "p",
-                "x": "研究人员发现，该方法可将光强测定在6%以内、偏振角在4°以内、波长在2 nm以内。与此前需要低温的扭转双双层石墨烯器件不同，该探测器还具备在室温下工作的优势。(Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "作者表示,该方法可补充传统的量子纠错。该研究发表于Algorithms。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un detector diminuto lee la luz\nde tres modos con red neuronal",
-          "body": "Una red neuronal lee intensidad, polarización y longitud de onda de la luz en la única salida de un detector diminuto.",
-          "mini_headline": "Detector diminuto, visión triple",
+          "headline": "La AI rescata resultados ocultos\nen cómputos cuánticos ruidosos",
+          "body": "El operador neuronal de KTH, aplicado zero-shot en cinco chips de IBM, elevó los aciertos de 35 a 53 de 101 casos.",
+          "mini_headline": "La AI recupera resultados cuánticos ocultos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+                "cap": "Salida medida con ruido, salida esperada sin ruido y resultado con mitigación de errores."
               },
               {
                 "t": "p",
-                "x": "Medir a la vez la intensidad, la polarización y la longitud de onda de la luz suele requerir un voluminoso conjunto de filtros, redes de difracción y matrices de detectores. Ahora, Xiaolong Chen, de la Southern University of Science and Technology de China, y sus colegas han demostrado un único detector de tamaño micrométrico capaz de extraer las tres propiedades a la vez con ayuda de una red neuronal. Los resultados abren el camino a sensores ópticos ultracompactos para comunicaciones, imagen y otras aplicaciones."
+                "x": "Investigadores del KTH Royal Institute of Technology desarrollaron un método de aprendizaje automático que recupera respuestas correctas de cálculos cuánticos con ruido, usando la estructura matemática del algoritmo de búsqueda de orden de Shor para reconstruir cómo serían los resultados sin errores. \"El ruido no siempre borra ese patrón por completo\", dijo el coautor Stefano Markidis."
               },
               {
                 "t": "p",
-                "x": "El detector contiene el material semiconductor laminar NbOI2, cuya estructura cristalina carece de simetría de inversión. Esta asimetría da lugar al llamado efecto fotovoltaico de volumen, en el que iluminar el material genera una corriente eléctrica incluso sin voltaje aplicado. Lo crucial es que esa corriente depende de la intensidad, la polarización y la longitud de onda de la luz, lo que produce señales eléctricas distintivas para cada combinación de esas propiedades. Chen y sus colegas midieron muchas de esas señales y las usaron para entrenar una red neuronal. La red entrenada pudo luego trabajar a la inversa e identificar propiedades desconocidas de la luz a partir de la respuesta eléctrica del detector."
+                "x": "En 1,351 casos de prueba simulados, la tasa de recuperación de respuestas correctas pasó de una base del 19% al 34%. Entrenado con datos simulados y probado en cinco procesadores cuánticos de IBM, aumentó las configuraciones de circuito exitosas de 35 a 53 de 101."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+                "cap": "Transferencia zero-shot de la mitigación basada en FNO al hardware cuántico de IBM."
               },
               {
                 "t": "p",
-                "x": "Los investigadores comprobaron que su método podía determinar la intensidad de la luz con un margen del 6%, su ángulo de polarización con un margen de 4° y su longitud de onda con un margen de 2 nm. El detector tiene además la ventaja de funcionar a temperatura ambiente, a diferencia de un dispositivo anterior basado en grafeno bicapa doble retorcido, que necesitaba temperaturas criogénicas. (Phys. Rev. Lett. 137, 246901 (2026))"
+                "x": "Los autores señalan que el enfoque podría complementar la corrección de errores cuánticos convencional. El estudio se publica en Algorithms."
               }
             ]
           }
@@ -879,201 +1401,201 @@
       }
     },
     {
-      "id": "science-gan-raman-graphene",
+      "id": "baylor-hippocampus-llm-attention",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
-      "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
-      "mini_headline": "AI가 꼬인 그래핀을 읽다",
+      "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
+      "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
+      "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+            "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+          },
+          {
             "t": "p",
-            "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 참여한 연구진이 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 꼬인 이층 그래핀은 꼬임 각도에 따라 전자 성질이 달라진다."
+            "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진이 뇌전증 환자 10명에게 The Moth Radio Hour 팟캐스트를 약 45분간 들려주며 해마 뉴런을 하나하나 기록했다."
+          },
+          {
+            "t": "p",
+            "x": "뉴런은 단어의 의미와 절 안에서 단어가 놓인 위치를 함께 부호화했다. 한 단어에 뉴런이 보인 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 값이었다. 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
           },
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-            "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+            "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
           },
           {
             "t": "p",
-            "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 합성곱 신경망(CNN)은 피크를 손으로 판별하지 않고도 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 생성 스펙트럼이 물리적으로 그럴듯한지는 일곱 가지 정량 Raman 지표로 따로 확인했다."
-          },
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-            "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
-          },
-          {
-            "t": "p",
-            "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 남은 과제는 각도 분해능을 더 세밀하게 높이고 실제 저신호 측정에서 검증하는 일이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
+            "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸지도 모른다고 본다. 연구는 Nature Human Behaviour에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Synthetic spectra teach AI\nto read twisted graphene",
-          "body": "A CNN trained on 209 real and 4,000 GAN-made Raman spectra sorts graphene layers and twist angles with 99.8% accuracy.",
-          "mini_headline": "AI reads\ntwisted graphene",
+          "headline": "Listening brains weigh words\nmuch like AI models do",
+          "body": "Single neurons in 10 podcast listeners' hippocampi weighted prior words in ways that correlate with LLM attention.",
+          "mini_headline": "Brains weigh words like LLMs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "Recording sites in the hippocampus. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Researchers at Tohoku University, led by Assistant Professor Yaping Qi with Professor Yong P. Chen, used Raman spectroscopy to classify twisted bilayer graphene, whose twist angle shapes its electronic behavior."
+                "x": "Researchers at Baylor College of Medicine, Rice University and other institutions recorded individual neurons in the hippocampus of 10 people with epilepsy as they listened to about 45 minutes of The Moth Radio Hour podcast."
+              },
+              {
+                "t": "p",
+                "x": "The neurons encoded word meaning and each word's position within a clause. Responses to a word combined its own meaning with weighted contributions from preceding words, and those weights correlated with the attention weights of an LLM processing the same language."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "Workflow for classifying graphene structures: generated spectra augment the training data. Credit: Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "How much each prior word influenced \"team\" in the LLM (blue) and the brain data (red)."
               },
               {
                 "t": "p",
-                "x": "Starting from 209 measured spectra, a generative adversarial network (GAN) created 4,000 synthetic spectra for training. A convolutional neural network (CNN) then distinguished monolayer graphene from twisted bilayer graphene in three angle ranges (0–9°, 9–20° and 20–30°) without manual peak identification, reaching 99.8% accuracy in 10-fold cross-validation and 99.6% with simulated noise as strong as the signal. Seven quantitative Raman descriptors checked the physical realism of the generated spectra."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAM heatmaps: activation concentrates on the G-band and 2D-band regions. Credit: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "“Generative AI offers a route to extracting this information when experimental data are limited,” Qi says. Finer angle resolution and validation on real low-signal measurements are next. The study appears in Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
+                "x": "The authors suggest the hippocampus may use computations resembling LLM self-attention. The study appears in Nature Human Behaviour."
               }
             ]
           }
         },
         "ko": {
-          "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
-          "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
-          "mini_headline": "AI가 꼬인 그래핀을 읽다",
+          "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
+          "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
+          "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 참여한 연구진이 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 꼬인 이층 그래핀은 꼬임 각도에 따라 전자 성질이 달라진다."
+                "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진이 뇌전증 환자 10명에게 The Moth Radio Hour 팟캐스트를 약 45분간 들려주며 해마 뉴런을 하나하나 기록했다."
+              },
+              {
+                "t": "p",
+                "x": "뉴런은 단어의 의미와 절 안에서 단어가 놓인 위치를 함께 부호화했다. 한 단어에 뉴런이 보인 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 값이었다. 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
               },
               {
                 "t": "p",
-                "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 합성곱 신경망(CNN)은 피크를 손으로 판별하지 않고도 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 생성 스펙트럼이 물리적으로 그럴듯한지는 일곱 가지 정량 Raman 지표로 따로 확인했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 남은 과제는 각도 분해능을 더 세밀하게 높이고 실제 저신호 측정에서 검증하는 일이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
+                "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸지도 모른다고 본다. 연구는 Nature Human Behaviour에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "合成スペクトルでAIが\nねじれグラフェンを読む",
-          "body": "CNNはRaman実測209件とGAN-made 4,000件で精度99.8%に達した。",
-          "mini_headline": "AIがねじれグラフェンを読む",
+          "headline": "聞く脳もAIのように\n言葉に重みを付ける",
+          "body": "ポッドキャスト聴取者10人の海馬ニューロンが、LLMの注意と相関して前の語を重み付けした。",
+          "mini_headline": "脳もLLMsのように言葉を重み付け",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "海馬における記録部位。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Tohoku University（東北大学）のYaping Qi助教が率い、Yong P. Chen教授も加わった研究チームは、Raman分光法を用いてねじれ二層グラフェンを分類した。ねじれ角はこの物質の電子的性質を左右する。"
+                "x": "Baylor College of Medicine、Rice Universityなどの研究者は、てんかん患者10人がThe Moth Radio Hourのポッドキャストを約45分聴く間、海馬の個々のニューロンを記録した。"
+              },
+              {
+                "t": "p",
+                "x": "ニューロンは単語の意味と、節の中での各単語の位置を符号化していた。ある単語への応答は、その単語自体の意味に先行する単語からの重み付き寄与を組み合わせたもので、その重みは同じ言語を処理するLLMのアテンション重みと相関していた。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "グラフェン構造の分類ワークフロー：生成したスペクトルで学習データを拡張する。提供：Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "LLM(青)と脳データ(赤)で、先行する各単語が「team」にどれだけ影響したか。"
               },
               {
                 "t": "p",
-                "x": "研究チームは実測した209本のスペクトルを出発点に、敵対的生成ネットワーク（GAN）で学習用の合成スペクトル4,000本を作成した。続いて畳み込みニューラルネットワーク（CNN）が、手作業によるピーク同定なしに単層グラフェンと三つの角度範囲（0–9°、9–20°、20–30°）のねじれ二層グラフェンを識別し、10-fold交差検証で99.8%、信号と同程度の強さの模擬ノイズ下でも99.6%の精度を達成した。七つの定量的なRaman記述子で、生成スペクトルの物理的妥当性を確認した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAMヒートマップ：活性化はG-bandと2D-bandの領域に集中する。提供：Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "「実験データが限られる場合、生成AIはこうした情報を引き出す道を開く」とQiは語る。今後はより細かい角度分解能と、実際の低信号測定での検証に取り組む。研究はApplied Materials Today（DOI 10.1016/j.apmt.2026.103516）に掲載された。"
+                "x": "著者らは、海馬がLLMのself-attentionに似た計算を使っている可能性を示唆する。研究はNature Human Behaviourに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "合成光谱教AI\n读懂扭转石墨烯",
-          "body": "CNN以209条实测与4,000条GAN-made Raman光谱训练，准确率达99.8%。",
-          "mini_headline": "AI读懂扭转石墨烯",
+          "headline": "倾听的大脑\n像AI模型一样权衡词语",
+          "body": "10名播客听众的海马体单个神经元对前文词语的加权方式与LLM注意力相关。",
+          "mini_headline": "大脑像LLMs一样权衡词语",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "海马体中的记录位点。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "由Tohoku University（东北大学）助理教授Yaping Qi领导、Yong P. Chen教授参与的研究团队，利用Raman光谱对扭转双层石墨烯进行分类；其扭转角决定了材料的电子行为。"
+                "x": "Baylor College of Medicine、Rice University等机构的研究人员,在10名癫痫患者收听约45分钟The Moth Radio Hour播客时,记录了他们海马体中的单个神经元。"
+              },
+              {
+                "t": "p",
+                "x": "这些神经元编码了词义以及每个词在从句中的位置。对某个词的反应结合了该词本身的含义与前面各词的加权贡献,而这些权重与处理同一语言的LLM的注意力权重相关。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "石墨烯结构分类流程：生成的光谱用于扩充训练数据。图片来源：Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "在LLM(蓝)和大脑数据(红)中,前面每个词对\"team\"的影响程度。"
               },
               {
                 "t": "p",
-                "x": "研究人员以209条实测光谱为起点，用生成对抗网络（GAN）生成了4,000条合成光谱用于训练。随后，卷积神经网络（CNN）无需人工识别峰位，即可区分单层石墨烯与三个角度区间（0–9°、9–20°和20–30°）的扭转双层石墨烯，在10-fold交叉验证中准确率达99.8%，在加入与信号同等强度的模拟噪声后仍达99.6%。七项定量Raman描述符检验了生成光谱的物理真实性。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAM热图：激活集中在G-band和2D-band区域。图片来源：Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "“在实验数据有限时，生成式AI为提取这类信息提供了一条途径，”Qi说。下一步是提高角度分辨率，并在真实低信号测量中进行验证。该研究发表于Applied Materials Today（DOI 10.1016/j.apmt.2026.103516）。"
+                "x": "作者认为,海马体可能使用类似LLM self-attention的计算。该研究发表于Nature Human Behaviour。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con espectros sintéticos, la AI\naprende a leer grafeno retorcido",
-          "body": "Una CNN con 209 espectros Raman reales y 4,000 GAN-made clasifica capas y giros de grafeno con 99.8% de acierto.",
-          "mini_headline": "La AI lee grafeno retorcido",
+          "headline": "El cerebro que escucha pondera\npalabras como los modelos de AI",
+          "body": "En 10 oyentes de pódcast, neuronas del hipocampo ponderaron las palabras previas en línea con la atención de un LLM.",
+          "mini_headline": "El cerebro pondera palabras como los LLMs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "Puntos de registro en el hipocampo. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Investigadores de la Tohoku University, dirigidos por el profesor asistente Yaping Qi junto con el profesor Yong P. Chen, usaron espectroscopia Raman para clasificar grafeno bicapa retorcido, cuyo ángulo de giro determina su comportamiento electrónico."
+                "x": "Investigadores del Baylor College of Medicine, la Rice University y otras instituciones registraron neuronas individuales del hipocampo de 10 personas con epilepsia mientras escuchaban unos 45 minutos del pódcast The Moth Radio Hour."
+              },
+              {
+                "t": "p",
+                "x": "Las neuronas codificaban el significado de las palabras y la posición de cada palabra dentro de una cláusula. La respuesta a una palabra combinaba su propio significado con contribuciones ponderadas de las palabras anteriores, y esos pesos se correlacionaban con los pesos de atención de un LLM que procesaba el mismo lenguaje."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "Flujo de trabajo para clasificar estructuras de grafeno: los espectros generados amplían los datos de entrenamiento. Crédito: Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "Cuánto influyó cada palabra previa en \"team\" en el LLM (azul) y en los datos cerebrales (rojo)."
               },
               {
                 "t": "p",
-                "x": "A partir de 209 espectros medidos, una red generativa antagónica (GAN) creó 4,000 espectros sintéticos para el entrenamiento. Después, una red neuronal convolucional (CNN) distinguió el grafeno monocapa del grafeno bicapa retorcido en tres rangos de ángulo (0–9°, 9–20° y 20–30°) sin identificación manual de picos, con un 99.8% de precisión en una validación cruzada 10-fold y un 99.6% con ruido simulado tan intenso como la señal. Siete descriptores Raman cuantitativos verificaron el realismo físico de los espectros generados."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Mapas de calor Grad-CAM: la activación se concentra en las regiones de la G-band y la 2D-band. Crédito: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "“La AI generativa ofrece una vía para extraer esta información cuando los datos experimentales son limitados”, afirma Qi. Los próximos pasos son una resolución angular más fina y la validación con mediciones reales de baja señal. El estudio se publica en Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
+                "x": "Los autores sugieren que el hipocampo podría usar cálculos parecidos a la self-attention de un LLM. El estudio se publica en Nature Human Behaviour."
               }
             ]
           }
@@ -1081,461 +1603,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "합성 스펙트럼으로\nAI가 꼬인 그래핀 읽다",
-          "body": "CNN이 Raman 실측 209개·GAN-made 4,000개로 99.8% 맞혔다.",
-          "mini_headline": "AI가 꼬인 그래핀을 읽다",
+          "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
+          "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
+          "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Tohoku University의 Yaping Qi 조교수가 이끌고 Yong P. Chen 교수가 함께한 연구진은 Raman 분광법으로 꼬인 이층 그래핀을 분류했다. 이 물질은 꼬임 각도에 따라 전자적 성질이 달라진다."
+                "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진은 뇌전증 환자 10명이 The Moth Radio Hour 팟캐스트를 약 45분간 듣는 동안 해마의 개별 뉴런을 기록했다."
+              },
+              {
+                "t": "p",
+                "x": "뉴런은 단어의 의미와 절 안에서 각 단어가 놓인 위치를 부호화했다. 한 단어에 대한 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 것이었고, 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "그래핀 구조 분류 워크플로: 생성한 스펙트럼으로 학습 데이터를 보강한다. 제공: Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
               },
               {
                 "t": "p",
-                "x": "연구진은 측정 스펙트럼 209개에서 출발해 생성적 적대 신경망(GAN)으로 학습용 합성 스펙트럼 4,000개를 만들었다. 이어 합성곱 신경망(CNN)이 수동 피크 판별 없이 단층 그래핀과 세 각도 구간(0–9°, 9–20°, 20–30°)의 꼬인 이층 그래핀을 구분했다. 정확도는 10-fold 교차 검증에서 99.8%, 신호만큼 강한 모의 잡음을 더했을 때 99.6%였다. 일곱 가지 정량적 Raman 지표로 생성 스펙트럼의 물리적 사실성도 확인했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAM 히트맵: 활성화가 G-band와 2D-band 영역에 집중된다. 제공: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "Qi는 “실험 데이터가 부족할 때 생성형 AI가 이런 정보를 추출할 길을 열어 준다”고 말한다. 다음 과제는 더 세밀한 각도 분해능과 실제 저신호 측정에서의 검증이다. 연구는 Applied Materials Today(DOI 10.1016/j.apmt.2026.103516)에 실렸다."
+                "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸 수 있다고 본다. 연구는 Nature Human Behaviour에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "合成スペクトルでAIが\nねじれグラフェンを読む",
-          "body": "CNNはRaman実測209件とGAN-made 4,000件で精度99.8%に達した。",
-          "mini_headline": "AIがねじれグラフェンを読む",
+          "headline": "聞く脳もAIのように\n言葉に重みを付ける",
+          "body": "ポッドキャスト聴取者10人の海馬ニューロンが、LLMの注意と相関して前の語を重み付けした。",
+          "mini_headline": "脳もLLMsのように言葉を重み付け",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "海馬における記録部位。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "Tohoku University（東北大学）のYaping Qi助教が率い、Yong P. Chen教授も加わった研究チームは、Raman分光法を用いてねじれ二層グラフェンを分類した。ねじれ角はこの物質の電子的性質を左右する。"
+                "x": "Baylor College of Medicine、Rice Universityなどの研究者は、てんかん患者10人がThe Moth Radio Hourのポッドキャストを約45分聴く間、海馬の個々のニューロンを記録した。"
+              },
+              {
+                "t": "p",
+                "x": "ニューロンは単語の意味と、節の中での各単語の位置を符号化していた。ある単語への応答は、その単語自体の意味に先行する単語からの重み付き寄与を組み合わせたもので、その重みは同じ言語を処理するLLMのアテンション重みと相関していた。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "グラフェン構造の分類ワークフロー：生成したスペクトルで学習データを拡張する。提供：Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "LLM(青)と脳データ(赤)で、先行する各単語が「team」にどれだけ影響したか。"
               },
               {
                 "t": "p",
-                "x": "研究チームは実測した209本のスペクトルを出発点に、敵対的生成ネットワーク（GAN）で学習用の合成スペクトル4,000本を作成した。続いて畳み込みニューラルネットワーク（CNN）が、手作業によるピーク同定なしに単層グラフェンと三つの角度範囲（0–9°、9–20°、20–30°）のねじれ二層グラフェンを識別し、10-fold交差検証で99.8%、信号と同程度の強さの模擬ノイズ下でも99.6%の精度を達成した。七つの定量的なRaman記述子で、生成スペクトルの物理的妥当性を確認した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAMヒートマップ：活性化はG-bandと2D-bandの領域に集中する。提供：Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "「実験データが限られる場合、生成AIはこうした情報を引き出す道を開く」とQiは語る。今後はより細かい角度分解能と、実際の低信号測定での検証に取り組む。研究はApplied Materials Today（DOI 10.1016/j.apmt.2026.103516）に掲載された。"
+                "x": "著者らは、海馬がLLMのself-attentionに似た計算を使っている可能性を示唆する。研究はNature Human Behaviourに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "合成光谱教AI\n读懂扭转石墨烯",
-          "body": "CNN以209条实测与4,000条GAN-made Raman光谱训练，准确率达99.8%。",
-          "mini_headline": "AI读懂扭转石墨烯",
+          "headline": "倾听的大脑\n像AI模型一样权衡词语",
+          "body": "10名播客听众的海马体单个神经元对前文词语的加权方式与LLM注意力相关。",
+          "mini_headline": "大脑像LLMs一样权衡词语",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "海马体中的记录位点。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+              },
+              {
                 "t": "p",
-                "x": "由Tohoku University（东北大学）助理教授Yaping Qi领导、Yong P. Chen教授参与的研究团队，利用Raman光谱对扭转双层石墨烯进行分类；其扭转角决定了材料的电子行为。"
+                "x": "Baylor College of Medicine、Rice University等机构的研究人员,在10名癫痫患者收听约45分钟The Moth Radio Hour播客时,记录了他们海马体中的单个神经元。"
+              },
+              {
+                "t": "p",
+                "x": "这些神经元编码了词义以及每个词在从句中的位置。对某个词的反应结合了该词本身的含义与前面各词的加权贡献,而这些权重与处理同一语言的LLM的注意力权重相关。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "石墨烯结构分类流程：生成的光谱用于扩充训练数据。图片来源：Qi et al., CC BY 4.0"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "在LLM(蓝)和大脑数据(红)中,前面每个词对\"team\"的影响程度。"
               },
               {
                 "t": "p",
-                "x": "研究人员以209条实测光谱为起点，用生成对抗网络（GAN）生成了4,000条合成光谱用于训练。随后，卷积神经网络（CNN）无需人工识别峰位，即可区分单层石墨烯与三个角度区间（0–9°、9–20°和20–30°）的扭转双层石墨烯，在10-fold交叉验证中准确率达99.8%，在加入与信号同等强度的模拟噪声后仍达99.6%。七项定量Raman描述符检验了生成光谱的物理真实性。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Grad-CAM热图：激活集中在G-band和2D-band区域。图片来源：Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "“在实验数据有限时，生成式AI为提取这类信息提供了一条途径，”Qi说。下一步是提高角度分辨率，并在真实低信号测量中进行验证。该研究发表于Applied Materials Today（DOI 10.1016/j.apmt.2026.103516）。"
+                "x": "作者认为,海马体可能使用类似LLM self-attention的计算。该研究发表于Nature Human Behaviour。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con espectros sintéticos, la AI\naprende a leer grafeno retorcido",
-          "body": "Una CNN con 209 espectros Raman reales y 4,000 GAN-made clasifica capas y giros de grafeno con 99.8% de acierto.",
-          "mini_headline": "La AI lee grafeno retorcido",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Investigadores de la Tohoku University, dirigidos por el profesor asistente Yaping Qi junto con el profesor Yong P. Chen, usaron espectroscopia Raman para clasificar grafeno bicapa retorcido, cuyo ángulo de giro determina su comportamiento electrónico."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-                "cap": "Flujo de trabajo para clasificar estructuras de grafeno: los espectros generados amplían los datos de entrenamiento. Crédito: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "A partir de 209 espectros medidos, una red generativa antagónica (GAN) creó 4,000 espectros sintéticos para el entrenamiento. Después, una red neuronal convolucional (CNN) distinguió el grafeno monocapa del grafeno bicapa retorcido en tres rangos de ángulo (0–9°, 9–20° y 20–30°) sin identificación manual de picos, con un 99.8% de precisión en una validación cruzada 10-fold y un 99.6% con ruido simulado tan intenso como la señal. Siete descriptores Raman cuantitativos verificaron el realismo físico de los espectros generados."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
-                "cap": "Mapas de calor Grad-CAM: la activación se concentra en las regiones de la G-band y la 2D-band. Crédito: Qi et al., CC BY 4.0"
-              },
-              {
-                "t": "p",
-                "x": "“La AI generativa ofrece una vía para extraer esta información cuando los datos experimentales son limitados”, afirma Qi. Los próximos pasos son una resolución angular más fina y la validación con mediciones reales de baja señal. El estudio se publica en Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "science-michigan-phononic-metastructure",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "기계식 메타물질이\n신경망으로 작동한다",
-      "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
-      "mini_headline": "메타물질 신경망",
-      "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
-      "accent": "#ff5a4d",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-            "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
-          },
-          {
-            "t": "p",
-            "x": "University of Michigan 공학자들이 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들어 기계적 비트에 비휘발성 메모리를 저장했다. 11-by-11 격자의 각 칸은 자석 간격에 따라 0과 1을 오가는 쌍안정 요소다. 칸이 전환되면 격자의 강성이 바뀌고, 이렇게 생긴 패턴이 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
-          },
-          {
-            "t": "p",
-            "x": "학습 과정에서는 주파수 가중치를 조정해 입력파마다 다른 패턴과 공진하게 만든다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 가려냈다. 시뮬레이션한 손글씨 숫자 “0”과 “1”의 테스트 정확도는 93.3%였다."
-          },
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-            "cap": "고속 파동 영상에 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습이 담겼다. 출처: Science Advances (2026)에서 각색"
-          },
-          {
-            "t": "p",
-            "x": "각 입력이 어떤 기하학적 특징을 들뜨게 하는지 파동 영상으로 직접 볼 수 있다. 그래서 저자들은 이 장치를 불투명한 블랙박스가 아닌, 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A mechanical metamaterial\nworks as a neural network",
-          "body": "A Michigan bistable metastructure stores bits that trap elastic waves and classifies shapes with 100% accuracy.",
-          "mini_headline": "Metamaterial\nneural network",
+          "headline": "El cerebro que escucha pondera\npalabras como los modelos de AI",
+          "body": "En 10 oyentes de pódcast, neuronas del hipocampo ponderaron las palabras previas en línea con la atención de un LLM.",
+          "mini_headline": "El cerebro pondera palabras como los LLMs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "The hardware platform encodes memory in mechanical bits and perceives information with elastic waves. Credit: Science Advances (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+                "cap": "Puntos de registro en el hipocampo. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
               },
               {
                 "t": "p",
-                "x": "University of Michigan engineers built a 33 by 33 cm, three-layer phononic metastructure that stores nonvolatile memory in mechanical bits. Each square in an 11-by-11 grid is a bistable element that switches between 0 and 1 by changing the spacing of its magnets, altering the grid’s stiffness. The resulting patterns create localized defects that trap elastic wave energy at specific resonance frequencies."
+                "x": "Investigadores del Baylor College of Medicine, la Rice University y otras instituciones registraron neuronas individuales del hipocampo de 10 personas con epilepsia mientras escuchaban unos 45 minutos del pódcast The Moth Radio Hour."
               },
               {
                 "t": "p",
-                "x": "Training tunes frequency weights so different input waves resonate with different patterns. The analog neural network classified squares, triangles and crosses with 98.1% training and 100% testing accuracy, and simulated handwritten “0” and “1” digits with 93.3% testing accuracy."
+                "x": "Las neuronas codificaban el significado de las palabras y la posición de cada palabra dentro de una cláusula. La respuesta a una palabra combinaba su propio significado con contribuciones ponderadas de las palabras anteriores, y esos pesos se correlacionaban con los pesos de atención de un LLM que procesaba el mismo lenguaje."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "High-speed wave imaging shows tailored input waves exciting corners, edges and loops. Credit: adapted from Science Advances (2026)"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+                "cap": "Cuánto influyó cada palabra previa en \"team\" en el LLM (azul) y en los datos cerebrales (rojo)."
               },
               {
                 "t": "p",
-                "x": "Because wave imaging shows which geometric features each input excites, the authors call it a physically transparent analog neural network rather than an opaque black box. Corresponding author Kon-Well Wang describes the goal as “engineering cognitive matter that can sense, reason, learn and understand through its intrinsic physical dynamics.” The study appears in Science Advances."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "기계식 메타물질이\n신경망으로 작동한다",
-          "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
-          "mini_headline": "메타물질 신경망",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michigan 공학자들이 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들어 기계적 비트에 비휘발성 메모리를 저장했다. 11-by-11 격자의 각 칸은 자석 간격에 따라 0과 1을 오가는 쌍안정 요소다. 칸이 전환되면 격자의 강성이 바뀌고, 이렇게 생긴 패턴이 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
-              },
-              {
-                "t": "p",
-                "x": "학습 과정에서는 주파수 가중치를 조정해 입력파마다 다른 패턴과 공진하게 만든다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 가려냈다. 시뮬레이션한 손글씨 숫자 “0”과 “1”의 테스트 정확도는 93.3%였다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "고속 파동 영상에 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습이 담겼다. 출처: Science Advances (2026)에서 각색"
-              },
-              {
-                "t": "p",
-                "x": "각 입력이 어떤 기하학적 특징을 들뜨게 하는지 파동 영상으로 직접 볼 수 있다. 그래서 저자들은 이 장치를 불투명한 블랙박스가 아닌, 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "機械式メタマテリアルが\nニューラルネットとして動く",
-          "body": "Michiganの双安定メタ構造がビットを保持し、図形を100%の精度で分類した。",
-          "mini_headline": "メタマテリアルのニューラルネット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "このハードウェア基盤は機械的ビットに記憶を符号化し、弾性波で情報を知覚する。提供：Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michiganの技術者たちは、機械的ビットに不揮発性メモリを保存する、33×33 cmの三層フォノニック・メタ構造を作製した。11-by-11の格子の各マスは、磁石の間隔を変えることで0と1を切り替える双安定素子で、これにより格子の剛性が変わる。生じたパターンが局所的な欠陥をつくり、特定の共振周波数で弾性波のエネルギーを閉じ込める。"
-              },
-              {
-                "t": "p",
-                "x": "学習では周波数の重みを調整し、異なる入力波が異なるパターンと共振するようにする。このアナログ・ニューラルネットワークは、正方形、三角形、十字を訓練精度98.1%、テスト精度100%で分類し、シミュレーションした手書き数字「0」と「1」をテスト精度93.3%で分類した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "高速波動イメージングは、設計した入力波が角、辺、ループを励起する様子を示す。提供：Science Advances (2026)より改変"
-              },
-              {
-                "t": "p",
-                "x": "波動イメージングで各入力がどの幾何学的特徴を励起するかが見えるため、著者らはこれを不透明なブラックボックスではなく、物理的に透明なアナログ・ニューラルネットワークと呼ぶ。責任著者のKon-Well Wangは目標を「固有の物理ダイナミクスを通じて感知し、推論し、学習し、理解できる認知物質を設計すること」と説明する。研究はScience Advancesに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "机械超材料\n化身神经网络",
-          "body": "Michigan的双稳态超结构以存储比特捕获弹性波，形状分类准确率达100%。",
-          "mini_headline": "超材料神经网络",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "该硬件平台以机械比特编码记忆，并通过弹性波感知信息。图片来源：Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michigan的工程师制作了一个33×33 cm、三层结构的声子超结构，可在机械比特中存储非易失性记忆。11-by-11网格中的每个方格都是一个双稳态单元，通过改变磁铁间距在0和1之间切换，从而改变网格的刚度。由此形成的图案产生局域缺陷，在特定共振频率下捕获弹性波能量。"
-              },
-              {
-                "t": "p",
-                "x": "训练会调整频率权重，使不同的输入波与不同的图案发生共振。该模拟神经网络对正方形、三角形和十字形的训练准确率为98.1%、测试准确率为100%，对模拟手写数字“0”和“1”的测试准确率为93.3%。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "高速波成像显示，定制的输入波激发了角、边和环。图片来源：改编自Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "由于波成像能显示每个输入激发了哪些几何特征，作者称其为物理上透明的模拟神经网络，而非不透明的黑箱。通讯作者Kon-Well Wang将目标描述为“打造能通过自身内在物理动力学来感知、推理、学习和理解的认知物质”。该研究发表于Science Advances。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un metamaterial mecánico\nfunciona como red neuronal",
-          "body": "Una metaestructura biestable de Michigan guarda bits que atrapan ondas elásticas y clasifica formas con 100% de éxito.",
-          "mini_headline": "Metamaterial como red neuronal",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "La plataforma de hardware codifica la memoria en bits mecánicos y percibe información mediante ondas elásticas. Crédito: Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Ingenieros de la University of Michigan construyeron una metaestructura fonónica de tres capas y 33 por 33 cm que almacena memoria no volátil en bits mecánicos. Cada casilla de una cuadrícula 11-by-11 es un elemento biestable que alterna entre 0 y 1 al cambiar la separación de sus imanes, lo que modifica la rigidez de la cuadrícula. Los patrones resultantes crean defectos localizados que atrapan la energía de las ondas elásticas en frecuencias de resonancia específicas."
-              },
-              {
-                "t": "p",
-                "x": "El entrenamiento ajusta los pesos de frecuencia para que distintas ondas de entrada resuenen con distintos patrones. La red neuronal analógica clasificó cuadrados, triángulos y cruces con un 98.1% de precisión en entrenamiento y un 100% en prueba, y dígitos manuscritos simulados “0” y “1” con un 93.3% de precisión en prueba."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "Imágenes de ondas a alta velocidad muestran ondas de entrada diseñadas a medida que excitan esquinas, bordes y bucles. Crédito: adaptado de Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Como las imágenes de ondas muestran qué rasgos geométricos excita cada entrada, los autores la describen como una red neuronal analógica físicamente transparente y no como una caja negra opaca. El autor de correspondencia, Kon-Well Wang, describe el objetivo como “diseñar materia cognitiva capaz de percibir, razonar, aprender y comprender a través de su dinámica física intrínseca”. El estudio se publica en Science Advances."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "기계식 메타물질이\n신경망으로 작동한다",
-          "body": "Michigan의 쌍안정 메타구조가 비트를 저장하고 도형을 100% 맞혔다.",
-          "mini_headline": "메타물질 신경망",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "이 하드웨어 플랫폼은 기계적 비트에 메모리를 저장하고 탄성파로 정보를 인식한다. 제공: Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michigan 공학자들이 기계적 비트에 비휘발성 메모리를 저장하는 33×33 cm 크기의 세 층짜리 포노닉 메타구조를 만들었다. 11-by-11 격자의 각 칸은 자석 간격을 바꿔 0과 1 사이를 전환하는 쌍안정 요소이며, 이 전환이 격자의 강성을 바꾼다. 그렇게 생긴 패턴은 국소 결함을 만들어 특정 공진 주파수에서 탄성파 에너지를 가둔다."
-              },
-              {
-                "t": "p",
-                "x": "학습은 주파수 가중치를 조정해 서로 다른 입력파가 서로 다른 패턴과 공진하도록 한다. 이 아날로그 신경망은 정사각형, 삼각형, 십자 모양을 학습 정확도 98.1%, 테스트 정확도 100%로 분류했고, 시뮬레이션한 손글씨 숫자 “0”과 “1”은 테스트 정확도 93.3%로 분류했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "고속 파동 영상은 맞춤 설계한 입력파가 모서리, 가장자리, 고리를 들뜨게 하는 모습을 보여 준다. 출처: Science Advances (2026)에서 각색"
-              },
-              {
-                "t": "p",
-                "x": "파동 영상으로 각 입력이 어떤 기하학적 특징을 들뜨게 하는지 볼 수 있기 때문에, 저자들은 이를 불투명한 블랙박스가 아니라 물리적으로 투명한 아날로그 신경망이라고 부른다. 교신저자 Kon-Well Wang은 목표를 “고유한 물리적 동역학을 통해 감지하고, 추론하고, 학습하고, 이해하는 인지 물질을 설계하는 것”이라고 설명한다. 연구는 Science Advances에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "機械式メタマテリアルが\nニューラルネットとして動く",
-          "body": "Michiganの双安定メタ構造がビットを保持し、図形を100%の精度で分類した。",
-          "mini_headline": "メタマテリアルのニューラルネット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "このハードウェア基盤は機械的ビットに記憶を符号化し、弾性波で情報を知覚する。提供：Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michiganの技術者たちは、機械的ビットに不揮発性メモリを保存する、33×33 cmの三層フォノニック・メタ構造を作製した。11-by-11の格子の各マスは、磁石の間隔を変えることで0と1を切り替える双安定素子で、これにより格子の剛性が変わる。生じたパターンが局所的な欠陥をつくり、特定の共振周波数で弾性波のエネルギーを閉じ込める。"
-              },
-              {
-                "t": "p",
-                "x": "学習では周波数の重みを調整し、異なる入力波が異なるパターンと共振するようにする。このアナログ・ニューラルネットワークは、正方形、三角形、十字を訓練精度98.1%、テスト精度100%で分類し、シミュレーションした手書き数字「0」と「1」をテスト精度93.3%で分類した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "高速波動イメージングは、設計した入力波が角、辺、ループを励起する様子を示す。提供：Science Advances (2026)より改変"
-              },
-              {
-                "t": "p",
-                "x": "波動イメージングで各入力がどの幾何学的特徴を励起するかが見えるため、著者らはこれを不透明なブラックボックスではなく、物理的に透明なアナログ・ニューラルネットワークと呼ぶ。責任著者のKon-Well Wangは目標を「固有の物理ダイナミクスを通じて感知し、推論し、学習し、理解できる認知物質を設計すること」と説明する。研究はScience Advancesに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "机械超材料\n化身神经网络",
-          "body": "Michigan的双稳态超结构以存储比特捕获弹性波，形状分类准确率达100%。",
-          "mini_headline": "超材料神经网络",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "该硬件平台以机械比特编码记忆，并通过弹性波感知信息。图片来源：Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "University of Michigan的工程师制作了一个33×33 cm、三层结构的声子超结构，可在机械比特中存储非易失性记忆。11-by-11网格中的每个方格都是一个双稳态单元，通过改变磁铁间距在0和1之间切换，从而改变网格的刚度。由此形成的图案产生局域缺陷，在特定共振频率下捕获弹性波能量。"
-              },
-              {
-                "t": "p",
-                "x": "训练会调整频率权重，使不同的输入波与不同的图案发生共振。该模拟神经网络对正方形、三角形和十字形的训练准确率为98.1%、测试准确率为100%，对模拟手写数字“0”和“1”的测试准确率为93.3%。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "高速波成像显示，定制的输入波激发了角、边和环。图片来源：改编自Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "由于波成像能显示每个输入激发了哪些几何特征，作者称其为物理上透明的模拟神经网络，而非不透明的黑箱。通讯作者Kon-Well Wang将目标描述为“打造能通过自身内在物理动力学来感知、推理、学习和理解的认知物质”。该研究发表于Science Advances。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un metamaterial mecánico\nfunciona como red neuronal",
-          "body": "Una metaestructura biestable de Michigan guarda bits que atrapan ondas elásticas y clasifica formas con 100% de éxito.",
-          "mini_headline": "Metamaterial como red neuronal",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-                "cap": "La plataforma de hardware codifica la memoria en bits mecánicos y percibe información mediante ondas elásticas. Crédito: Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Ingenieros de la University of Michigan construyeron una metaestructura fonónica de tres capas y 33 por 33 cm que almacena memoria no volátil en bits mecánicos. Cada casilla de una cuadrícula 11-by-11 es un elemento biestable que alterna entre 0 y 1 al cambiar la separación de sus imanes, lo que modifica la rigidez de la cuadrícula. Los patrones resultantes crean defectos localizados que atrapan la energía de las ondas elásticas en frecuencias de resonancia específicas."
-              },
-              {
-                "t": "p",
-                "x": "El entrenamiento ajusta los pesos de frecuencia para que distintas ondas de entrada resuenen con distintos patrones. La red neuronal analógica clasificó cuadrados, triángulos y cruces con un 98.1% de precisión en entrenamiento y un 100% en prueba, y dígitos manuscritos simulados “0” y “1” con un 93.3% de precisión en prueba."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
-                "cap": "Imágenes de ondas a alta velocidad muestran ondas de entrada diseñadas a medida que excitan esquinas, bordes y bucles. Crédito: adaptado de Science Advances (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Como las imágenes de ondas muestran qué rasgos geométricos excita cada entrada, los autores la describen como una red neuronal analógica físicamente transparente y no como una caja negra opaca. El autor de correspondencia, Kon-Well Wang, describe el objetivo como “diseñar materia cognitiva capaz de percibir, razonar, aprender y comprender a través de su dinámica física intrínseca”. El estudio se publica en Science Advances."
+                "x": "Los autores sugieren que el hipocampo podría usar cálculos parecidos a la self-attention de un LLM. El estudio se publica en Nature Human Behaviour."
               }
             ]
           }

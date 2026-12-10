@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "section": "medicine",
+  "cards": [
+    {
+      "id": "stat-baibys-ivf-sperm-ai",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Automated AI system picks\nsperm for IVF on its own",
+      "body": "For the first time, an AI-and-robotics system called BAIBYS independently chose sperm to inject into eggs for IVF.",
+      "mini_headline": "AI picks sperm for IVF",
+      "tool": "Medicine",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+            "cap": "APStock"
+          },
+          {
+            "t": "p",
+            "x": "AI is coming for your sperm. Many cases of male factor infertility can be overcome through in-vitro fertilization. But picking the right sperm to inject into the egg can be tricky: Up to 96% of sperm cells in a typical sample are abnormal, and the process of finding the right ones can be time consuming and quite finicky."
+          },
+          {
+            "t": "p",
+            "x": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to select and isolate the sperm independently, with no need for a dedicated embryologist. The automated system was in 95% agreement with the selection that a human expert would have made. The process, which was first published in Human Reproduction in July, was done at Hôpital des Diaconesses in Paris, France, and led to two embryos and one pregnancy. The delivery was in September and researchers just announced that three months after the birth, both mother and child are well."
+          },
+          {
+            "t": "p",
+            "x": "Although other systems have been able to identify viable sperm, this is the first to both classify and physically pick up the chosen cells to isolate them in a separate droplet. In doing so, it could greatly expand the availability — and affordability — of IVF treatments. – Annalisa Merelli"
+          }
+        ]
+      }
+    }
+  ]
+}

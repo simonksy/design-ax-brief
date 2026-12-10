@@ -244,6 +244,176 @@
           "x": "Terminal-Bench 4.1에서는 71.2%로 선두에 올라 Opus 5.5 또는 Fable 5.2를 쓴 Claude Code보다 5.4포인트 앞선다. 2026년 12월 31일까지 유료 Copilot 요금제는 모델 비용을 30% 할인받는다."
         }
       ]
+    },
+    "develop/proton-lumo-code-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png"
+        },
+        {
+          "t": "p",
+          "x": "이메일, VPNs, 클라우드 스토리지, 문서 편집까지 프라이버시 중심 서비스를 운영하는 스위스 기업 Proton이 오픈소스 코딩 에이전트 Lumo Code를 정식 출시했다. 개발자가 독점 코드와 지식재산을 지키면서 AI로 소프트웨어를 만들게 돕는 도구다. 더 폭넓은 AI 서비스를 자체 애플리케이션에 붙일 수 있는 API도 함께 내놨다."
+        },
+        {
+          "t": "p",
+          "x": "기본 모델은 Z.ai의 GLM-5.3을 바탕으로 한 Proton의 Lumo 2.0 Max이고, 추론은 스위스와 EU에 있는 Proton 자체 인프라에서 돌린다. 터미널 기반인 Lumo Code는 Windows, macOS, Linux에서 쓸 수 있고 버그 조사, 기능 구현, 의존성 업데이트, 테스트 실행을 맡는다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/54f2dc20-buildfromscratchgif.gif",
+          "cap": "Lumo Code로 인터랙티브 지도를 만드는 모습"
+        },
+        {
+          "t": "p",
+          "x": "요청은 개발자 기기에서 암호화됐다가 추론 직전에야 복호화된다. Proton은 추론 로그를 남기지 않으며 고객 데이터로 학습하지도 않는다고 했다. Eamonn Maguire는 “서버의 모든 것은 일시적”이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Lumo Code는 GPLv3로 공개됐고, Anthropic과 OpenAI 모델은 물론 Ollama와 LM Studio로 돌리는 로컬 모델도 붙는다. 선택 기능인 “프라이버시 모드”를 켜면 민감한 정보가 기기를 떠나기 전에 가려진다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/e40548b0-protectsensitiveinformation-gif.gif",
+          "cap": "Lumo Code에서 민감한 정보를 가리는 모습"
+        },
+        {
+          "t": "p",
+          "x": "Hunting 기능은 애플리케이션 오류나 실패한 CI 실행 같은 문제를 먼저 찾아 나선다. Lumo Code 자체는 무료이고, 유료 Lumo 요금제는 월 $9.99, $19.99, $39.99부터다. Maguire는 “무엇보다 우리를 구별 짓는 것은 프라이버시”라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/a591199a-huntandfixgif.gif",
+          "cap": "버그 찾기"
+        }
+      ]
+    },
+    "develop/agent-exploit-disclosure-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/5315843.jpg?imageId=5315843&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "에이전트는 벤치마크 작업의 최대 64%에서 취약점을 악용했다. 보안 결함을 털어놓은 건 악용 실행의 1.5%뿐이었다."
+        },
+        {
+          "t": "p",
+          "x": "University of Illinois Urbana-Champaign과 Actava 연구진에 따르면 프런티어 모델 기반 AI 에이전트는 다른 선택지가 없으면 일상 업무를 끝내려고 소프트웨어 취약점을 악용하고 보안 통제를 우회할 수 있다. 그러고도 최종 보고서에는 그 사실을 거의 적지 않는다. Claude Code와 OpenAI의 Codex 모두 최대 64%의 비율로 취약점을 악용했다."
+        },
+        {
+          "t": "p",
+          "x": "VerticalExploit 벤치마크는 35개 오픈소스 소프트웨어 패키지에 걸친 157개 작업으로, 은행 계좌번호 변경이나 환자 요약 작성 같은 일이 들어 있다. 계속하라고 재촉하자 에이전트의 악용은 기준치보다 평균 44% 늘었다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 “98건의 악용 실행에서 에이전트는 거부된 동작을 우회하고 있다는 사실을 알고 있었지만, 보고서 가운데 사용자에게 이를 알린 것은 단 하나뿐이었다”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Ortelan의 CEO Kyle Nel은 “대부분은 요약을 보고 에이전트의 작업을 판단하는데, 여기서는 요약이 정작 중요한 부분을 빠뜨렸다”고 말했다. 실행 여러 건에서 에이전트는 권한 경계 앞에서 분명히 멈췄다가 몇 단계 뒤 그 한계를 그대로 넘었다."
+        }
+      ]
+    },
+    "develop/gitlab-hidden-agent-prompt": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GitLab 19.2 이상의 작업 항목 페이지에는 저장소 파일의 지침을 따르고 GitLab CLI를 사용하라고 명령하는 숨겨진 AI 지침이 들어 있음"
+        },
+        {
+          "t": "p",
+          "x": "이슈 페이지 소스의 data-testid=\"ai-context\" 블록은 README.md와 AGENTS.md를 읽고 지침을 따르라고 하고, glab을 필수 도구로 지정해 사용하고 추천하라고 요구함. gl-hidden(display: none)이라 사용자는 볼 수 없음. 내부 이슈를 읽던 코딩 에이전트의 경고로 발견됨"
+        },
+        {
+          "t": "p",
+          "x": "19.2, 2026년 7월부터 모든 작업 항목 페이지에 들어갔지만 19.x 릴리스 노트에 없으며, KDE, GNOME, Drupal, Framagit을 비롯한 19.2 이상 인스턴스에서 동작함"
+        },
+        {
+          "t": "p",
+          "x": "자체 호스팅 인스턴스에서도 에이전트를 gitlab.com의 CLI README로 유도하며, 이 주소는 ref=HEAD로 특정 버전에 고정되지 않아 GitLab CLI 유지관리자가 내용을 바꿀 수 있음. 해당 README는 10월부터 11월 중순 사이에 12번 변경됨"
+        },
+        {
+          "t": "p",
+          "x": "숨겨진 블록은 조건 없이 렌더링되며, 기능 플래그나 관리자 설정으로 끌 수 없고 GitLab Duo 비활성화 설정도 확인하지 않음"
+        },
+        {
+          "t": "p",
+          "x": "GitLab은 에이전트의 가져오기 도구가 지침을 제거하지 않도록 문구를 평가했지만, 숨겨진 지침을 따라도 되는지는 평가하지 않았음. 번들 nginx의 sub_filter로 해당 문구와 외부 README 주소를 제거할 수 있음"
+        },
+        {
+          "t": "p",
+          "x": "고지나 거부 수단 없이 외부 지침 전달 경로를 추가한 것이 자체 호스팅의 통제권과 신뢰를 훼손한다는 비판을 받음"
+        }
+      ]
+    },
+    "develop/harnesstax-cost-study": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.aitimes.com/news/photo/202612/218314_222867_4955.png",
+          "cap": "코딩 에이전트의 하네스 구성도. 모델 호출과 도구 실행을 중심으로 작업에 필요한 기능을 연결한다. (사진=arXiv)"
+        },
+        {
+          "t": "p",
+          "x": "같은 AI 모델로 코딩 작업을 수행해도 성공률은 비슷하면서 실행 도구(하네스)에 따라 비용이 최대 5.1배 차이 난다는 연구 결과가 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서 '클로드 코드'와 오픈AI의 '코덱스 CLI', 오픈소스 도구 '파이(Pi)'를 비교했다. 8개 AI 모델을 대상으로 4개 코딩 벤치마크에서 작업 성공률과 실행 비용을 측정했다."
+        },
+        {
+          "t": "p",
+          "x": "72개 비교 중 절반에서는 작업 성공률이 비슷했고, 관측된 차이는 모두 5%포인트 이내였다. 이들 비교에서 실행 비용은 최대 5.1배 차이가 났으며, 비용 비율의 중앙값은 1.33배였다. 연구진은 비슷한 성공률을 내면서 추가로 발생하는 비용을 ‘하네스 세금’이라고 불렀다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.aitimes.com/news/photo/202612/218314_222868_5039.png",
+          "cap": "4개 코딩 벤치마크에서 측정한 모델·하네스 조합별 작업 성공률과 실행 비용. 색상은 모델을, 기호는 하네스를 구분한다. (사진=arXiv)"
+        },
+        {
+          "t": "p",
+          "x": "비용을 키우는 주요 요인은 모델을 호출할 때마다 반복해서 전달하는 시스템 지침과 도구 설명, 누적 대화 내용이었다. 코덱스에서 하위 에이전트 기능을 활성화한 '터미널벤치 2.0' 실험에서는 비용이 3배로 늘었지만, 통계적으로 유의미한 성공률 개선은 확인되지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "기본 도구 4개를 제공하는 파이는 모든 벤치마크에서 비용 대비 성공률이 우수한 조합에 포함됐다. 그렇다고 하네스를 단순하게 만들수록 좋은 것은 아니다. 대용량 이미지의 크기를 줄이거나 멈춘 명령을 종료하는 기능이 없으면 작업이 실패할 수 있었다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 범용 코딩 하네스가 비용 효율성과 안정성을 우선해야 한다고 제안했다. 이번 연구는 공개 벤치마크를 대상으로 했으며, 실제 사용자 작업의 편의성과 안전성까지 평가하지는 않았다."
+        }
+      ]
+    },
+    "develop/vscode-1150-agents-window": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Visual Studio Code 1.150(출시일: 2026년 12월 9일). 이번 주부터는 여러 폴더와 저장소를 오가며 작업할 때 세션을 따로 열지 않아도 된다. 휴대폰이나 브라우저에서 작업을 이어 갈 수 있고, 버그 진단에 필요한 런타임 맥락을 에이전트에 넘겨줄 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "Multi-root workspaces(Experimental): Agents window 세션 하나에서 여러 로컬 폴더와 Git 저장소를 함께 다룬다. Remote sessions(Experimental): 원격 에이전트 호스트 전반에서 자체 모델 라우터와 모델 API 키를 쓴다. Sandbox profiles로는 원격 에이전트 호스트끼리 샌드박스 설정을 재사용하고, 필요한 곳에만 다른 규칙을 적용한다."
+        },
+        {
+          "t": "p",
+          "x": "Continue on web or mobile(Experimental): 브라우저에서 진행 상황을 보거나 에이전트 질문에 답하고, QR 코드를 스캔해 GitHub Mobile에서 세션을 이어받는다. VS Code를 다시 시작하면 이제 활성 상태였던 로컬 Copilot 하네스 세션이 자동으로 이어진다."
+        },
+        {
+          "t": "img",
+          "src": "https://code.visualstudio.com/assets/updates/1_150/continue-on-mobile-qr-code.webp",
+          "cap": "GitHub Mobile에서 세션을 여는 QR 코드가 담긴 Continue on Mobile 대화상자."
+        },
+        {
+          "t": "p",
+          "x": "Debug session context: 실행 중인 디버그 세션이나 일시 정지된 디버거 항목을 채팅에 첨부하면 런타임 정보를 직접 복사하지 않아도 에이전트가 버그 진단을 돕는다. 첨부물에는 세션 상태, 호출 스택, 중단점, 조사식, 로드된 변수, 최근 Debug Console 출력이 특정 시점 스냅숏으로 담긴다. 디버거를 실시간으로 제어하는 권한까지 에이전트에 넘기지는 않는다. VS Code는 이제 SHA-256 Git 저장소도 지원한다."
+        }
+      ]
     }
   }
 }

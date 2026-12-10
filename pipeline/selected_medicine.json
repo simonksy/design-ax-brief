@@ -1,106 +1,101 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "medicine",
   "items": [
     {
-      "rank": 1,
-      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
-      "url": "https://www.nature.com/articles/s41591-026-04765-0",
-      "source": "Nature Medicine",
-      "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
-      "excerpt": "In a randomized physician-assistance trial, a newly developed reasoning LLM for rare-disease diagnosis strongly improved physicians' diagnostic accuracy compared with usual resources.",
-      "rationale": "Randomized trial evidence in Nature Medicine that a reasoning LLM lifts physicians' rare-disease diagnostic accuracy; clinician-facing RCT, distinct from the 11-15 AMC rare kidney cancer imaging card (topic-only match)."
+      "category": "medicine",
+      "title": "식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정 — AI 가상 전문가 의료기기 광고 금지",
+      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
+      "source": "식품의약품안전처",
+      "published_iso": "2026-12-10T09:00:00+09:00",
+      "og_image": null,
+      "excerpt": "식약처가 의료기기법 시행규칙을 개정해 긴급도입 의료기기 공급 체계를 정비하고, AI로 만든 가상 의사·전문가가 의료기기를 추천하는 광고를 금지하며 위반 시 최대 6개월 판매정지 처분 기준을 신설했다.",
+      "rationale": "Primary regulator release: Korea bans AI-generated virtual doctors/experts in medical-device ads, with sales-suspension penalties — a concrete new rule."
     },
     {
-      "rank": 2,
-      "title": "Doximity unveils prior authorization feature for AI scribing tool",
-      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
-      "source": "Healthcare Dive",
-      "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-09T10:57:19-05:00",
-      "og_image": "https://imgproxy.divecdn.com/vuZYSWNmeGPwRCx0qCKMZ0EbDA3-cKINgX-C5tr4I4c/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
-      "excerpt": "Doximity's AI scribe now tells clinicians which details to add to notes so they match insurers' prior-authorization policies (PayerProof), aiming to streamline preapproval.",
-      "rationale": "New product release changing clinicians' documentation: the AI scribe now flags note details needed to satisfy payer prior-auth policies; different company and action from the 12-05 Humana/Ochsner payer-side pilot."
+      "category": "medicine",
+      "title": "State medical board group proposes framework for overseeing clinical AI",
+      "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+      "source": "Endpoints News",
+      "published_iso": "2026-12-09T15:17:29+00:00",
+      "og_image": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg",
+      "excerpt": "FSMB proposed framework to oversee autonomous clinical AI, treating it as practicing medicine. Includes staged deployment, national registry, and input from Anthropic, Google.",
+      "rationale": "FSMB proposes treating autonomous clinical AI as practicing medicine (staged deployment, national registry) — a new formal proposal that directly affects clinician licensure."
     },
     {
-      "rank": 3,
-      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "source": "MIT News",
-      "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-09T16:25:00Z",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
-      "excerpt": "An MIT CSAIL AI model detects antidepressant use from a single night of contactless breathing data, potentially enabling passive at-home monitoring to flag missed medication before symptoms return.",
-      "rationale": "Novel patient-facing monitoring: contactless radio sensing plus AI detects antidepressant use from one night's breathing, aimed at catching missed medication at home; not previously carded."
-    },
-    {
-      "rank": 4,
-      "title": "AI-based 3D measurements significantly increase detection of aneurysm growth",
-      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
-      "source": "Radiology Business",
       "category": "medicine",
-      "tool": "Medicine",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "published_iso": "2026-12-08T23:34:11+00:00",
+      "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
+      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
+      "source": "The Lancet Digital Health",
+      "published_iso": "2026-12-10T16:42:08+00:00",
       "og_image": null,
-      "excerpt": "Cydar Medical's deep-learning Whole Aorta Model, tested on 13,000+ post-EVAR CT scans from 3,508 patients, flagged 333 expanding aneurysm sacs at nine months vs 200 by 2D diameter (AUC 0.868 vs 0.805).",
-      "rationale": "Large real-world imaging study with concrete numbers: AI 3D volumetry finds far more post-EVAR sac growth than standard 2D diameter, directly relevant to surveillance follow-up; no prior aortic/EVAR card."
+      "excerpt": "AI-assisted reading with nurse pre-reading preserved diagnostic accuracy for polyp detection in colon capsule endoscopy while substantially reducing clinician reading time versus standard reading, in a multicentre paired non-inferiority study.",
+      "rationale": "Multicentre non-inferiority study: CADe plus nurse pre-reading keeps polyp-detection accuracy while cutting clinician reading time — a workflow-changing result."
     },
     {
-      "rank": 5,
-      "title": "Oura joins ARPA-H project using AI for heart disease",
-      "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
-      "source": "MedTech Dive",
-      "category": "medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-09T13:49:16-05:00",
-      "og_image": "https://imgproxy.divecdn.com/b9W0CzJOQwNmMAmYCAz1qSy0m2CYl65BLdy5-p45mzk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
-      "excerpt": "Oura's smart rings will feed an ARPA-H project building an agentic AI to support people living with heart failure.",
-      "rationale": "Federal program bringing wearable data into an agentic AI for heart-failure patients; disease-specific and patient-facing, distinct from the 11-11 voice-based heart-failure detection card."
+      "category": "medicine",
+      "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
+      "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
+      "source": "MedCity News",
+      "published_iso": "2026-12-10T19:38:13+00:00",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911.jpg",
+      "excerpt": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut.",
+      "rationale": "New clinician-facing product launch: Medscape 'Gray Areas' surfaces how to act when evidence is not clear-cut."
+    },
+    {
+      "tool": "Medicine",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "category": "medicine",
+      "title": "How AI could reshape IVF treatments",
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+      "source": "STAT",
+      "published_iso": "2026-12-10T12:46:39+00:00",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+      "excerpt": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
+      "rationale": "Swap-in replacement: first fully automated AI+robotics system (BAIBYS) independently selecting sperm for IVF injection — a patient-facing clinical first, not commentary, unrelated to the FSMB oversight pick."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41591-026-04765-0": {
+      "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592": {
         "verdict": "new",
-        "nearest": "https://www.koreabiomed.com/news/articleView.html?idxno=33846",
+        "nearest": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
         "new_action": ""
       },
-      "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/": {
+      "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/": {
         "verdict": "new",
-        "nearest": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+        "nearest": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
         "new_action": ""
       },
-      "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209": {
+      "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth": {
+      "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
         "new_action": ""
       },
-      "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/": {
+      "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/": {
         "verdict": "new",
-        "nearest": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/voice-changes-may-detect-worsening-heart-failure-weeks-other-symptoms-appear",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Pool of 17, no likely-repeat bands, no clusters; all history_match tags are 'related' topic-only overlaps and were checked. Dropped/skipped: STAT 'White House, FDA, state officials wrestle with health AI oversight' (running oversight story; related to 11-13 STAT FDA/CMS-states card and 12-08 Healthcare Dive state-rules card; summit discussion with no new decision -> duplicate of running story). STAT FDA tech-chief interview (interview, no new action). Fierce FSMB autonomous-AI oversight proposal (12-09 curator flagged it as a likely follow-up to an archived STAT FSMB panel story outside the 30-day digest; nearest can't be named honestly, so held back again -- orchestrator may substitute it if the archive shows no predecessor). Not picked (not dups): STAT ML4H takeaways (commentary), BBC ChatGPT teen deaths (weak per brief), RepurposeAgent (science-leaning), npj transplant qualitative study, Ataraxis SABCS (12-09 already ran Artera SABCS pathology), Labcorp/Zocdoc ChatGPT PRs (press releases; Zocdoc related to 11-24 Photon ChatGPT card), SimBioSys PR, Microsoft Dragon Copilot Basel (vendor deployment PR). Cross-section: orchestrator scan in curator_brief lists no medicine conflicts; full exact-grep of published_urls.json not possible with Read-only tools on the large file -- orchestrator should confirm none of the 5 URLs/events appear in another section (Oura ARPA-H in gadgets is the one to check). Outlets: Nature Medicine, Healthcare Dive, MIT News, Radiology Business, MedTech Dive (5 distinct domains)."
+    "note": "SWAP (re-curation): dropped medigatenews 2158830038 (Dongsan DeepCARS 3-year) — runs under vendor series banner '[뷰노메드 딥카스 KOL 인터뷰]', i.e. advertorial; replaced with STAT BAIBYS IVF item (no history_match; no IVF/sperm-selection card in the 30-day digest). Original drops stand: cluster c9 kept CESCAIL, dropped PCAVISION prostate (related to 12-01 RSNA prostate MRI AI card). Dropped STAT 'White House, FDA, state officials wrestle' (commentary, overlaps FSMB pick and 11-13/12-08 oversight cards). Not picked on score/guard: FDA Seehafer postmarket remarks (statement only, no formal action; related to 12-05 ECRI contract), AI scribes market piece (business), Google AMA training and BBC ChatGPT deaths (weak per brief), Ataraxis SABCS (related to 12-09 Artera SABCS card), MedCity liver-scan HF and npj RL-HFRx (heart-failure saturation), Google cancer partnerships (promotional), Basel Dragon Copilot (vendor PR), ML4H takeaways (commentary), npj/NBE perspectives, LATTE. Outlets: 5 distinct (MFDS, Endpoints, Lancet DH, MedCity, STAT), max 1 each."
   }
 }
