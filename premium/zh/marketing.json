@@ -8136,6 +8136,151 @@
           "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
         }
       ]
+    },
+    "marketing/google-aimode-ad-urls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google正在测试在AI Mode的赞助结果广告摘要中显示URLs。我在Google AI Mode中看到，同一条赞助广告在标题链接（即标题）下方既有带URL的版本，也有不带URL的版本。"
+        },
+        {
+          "t": "p",
+          "x": "最早发现这一现象的是Sachin Patel，他在SEW上发帖写道：“Google AI Mode现在会在页面底部出现的赞助广告中显示URLs。”"
+        },
+        {
+          "t": "p",
+          "x": "我成功复现了这一点，下面是并排对比的截图，大家可以自己看："
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+        },
+        {
+          "t": "p",
+          "x": "URLs应该能为这些广告带来更多点击，但我猜Google正在用真实数据检验这一点。"
+        },
+        {
+          "t": "p",
+          "x": "论坛讨论见X。"
+        }
+      ]
+    },
+    "marketing/ucp-youtube-ads-checkout": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "我们正在U.S.全境的移动端和TV端YouTube Ads上推出Universal Commerce Protocol-powered结账功能，让你可以直接用Google Pay购买商品。现在，你在视频中看到商品的那一刻就能下单，无需打开新标签页或重新输入支付信息。"
+        },
+        {
+          "t": "p",
+          "x": "我们与业界共同开发了Universal Commerce Protocol（UCP）这一开放标准。在Google上，它已覆盖Gemini应用，以及Search中的AI Mode和自然商品列表。Google各平台上已有数十万个品牌在使用UCP。"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+        },
+        {
+          "t": "p",
+          "x": "UCP-powered结账可通过Google Ads和Display & Video 360，在YouTube Ads的Demand Gen与Performance Max广告系列中使用。商品来自你的Google Merchant Center数据源。"
+        },
+        {
+          "t": "p",
+          "x": "新的电商平台集成正陆续上线，例如通过BigCommerce接入的KONG、基于Salesforce的SharkNinja，以及使用Stripe的多家商家。PayPal和WooCommerce将随后跟进，Shopify也正将Google上的UCP-powered结账扩展到U.S.、加拿大和澳大利亚的所有符合条件的商家。由于UCP与智能体代表消费者浏览网页的方式相辅相成，它有助于实现可靠的智能体体验，包括Gemini中的Tasks。"
+        }
+      ]
+    },
+    "marketing/butlertill-agentic-buying": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "这家员工持股的代理商预计，到1月约10%的媒体采购将由智能体处理，到12月这一比例将翻倍。"
+        },
+        {
+          "t": "p",
+          "x": "渠道激活副总裁（VP）Ryan Lammela表示，推动这些投资的是Model Context Protocol，即MCP：每个开放MCP服务器的平台，都会成为智能体无需定制集成即可采购的地方。他特别以Meta的服务器为例。"
+        },
+        {
+          "t": "p",
+          "x": "即便到明年12月有五分之一的采购通过智能体完成，他仍预计“我们大部分的采购仍会以所谓的传统方式进行”。WPP预计其采购智能体最早也要到2028年才能处理规模化采购。"
+        },
+        {
+          "t": "p",
+          "x": "这一计划需要大量看护：智能体每天拉取数据，任何看起来不对劲的情况都会转交给人处理。Butler/Till首次智能体采购是与Pubmatic合作，为啤酒商Geloso Beverage Group在2025年假日季开展的，大幅削减了DSP费用；随后又与iHeartMedia在CTV、展示和音频领域进行了试点。"
+        }
+      ]
+    },
+    "marketing/profound-coding-agent-marketing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "欢迎认识这个新词：B2A，即business-to-agent营销——触达并影响那些代替人类做出最终购买决定的AI智能体。Claude Code和OpenAI Codex等编程智能体可以在代码开发过程中自主决定使用哪些工具。"
+        },
+        {
+          "t": "p",
+          "x": "周四，AI营销平台Profound发布了一组名为Coding Agent Experience的功能，帮助软件公司判断自家工具何时、为何被编程智能体选中——或未被选中。"
+        },
+        {
+          "t": "p",
+          "x": "产品负责人（Head of Product）Joey Loi表示，在AEO中用户评论和社交媒体评论影响很大，但编程智能体通常更看重第一方来源的开发者文档。Coding Agent Experience评估四项指标：出现率、推荐、替代以及负面情绪（“rejected”）。"
+        },
+        {
+          "t": "p",
+          "x": "Profound分析通过授权样本库获取、并按行业分类的提示词数据。“你的内容或文档越是精准对应智能体或客户的需求，”Loi说，“他们就越容易理解你并引用你的内容。”"
+        }
+      ]
+    },
+    "marketing/cafe24-chatgpt-ads-console": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+          "cap": "〈资料 Cafe24〉"
+        },
+        {
+          "t": "p",
+          "x": "使用Cafe24的网店经营者无需登录单独的广告管理页面，即可直接投放ChatGPT广告。Cafe24于9日宣布，推出“ChatGPT广告”服务，可在基于其平台的网店中创建和运营ChatGPT广告活动。"
+        },
+        {
+          "t": "p",
+          "x": "该服务的特点是将生成式人工智能（AI）广告功能整合进现有的网店运营环境。从商品信息同步到广告活动的创建与投放、效果管理，均可在Cafe24网店后台完成。"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT广告是在用户与AI对话、探索信息的过程中展示相关商品或服务的广告。与以搜索词或信息流展示为主的传统广告不同，它会根据用户的对话语境推荐商品。"
+        },
+        {
+          "t": "p",
+          "x": "使用方式也有所简化。在Cafe24网店后台连接ChatGPT广告账户后，商品名称、价格、图片等网店已登记的信息会自动同步。商品信息变更时，广告所用数据也会定期更新。"
+        },
+        {
+          "t": "p",
+          "x": "商家可基于已同步的商品设置广告名称、每日预算、结束日期和广告目标等。广告经OpenAI审核通过后会在ChatGPT中展示。审核中、投放中、已暂停、已结束等广告活动状态也可在网店后台查看。"
+        },
+        {
+          "t": "p",
+          "x": "该服务还提供广告效果分析功能，可查看展示、点击、广告费用、购买笔数、销售额及广告支出回报率（ROAS）等主要指标。商家可借此分析广告效率并调整运营策略。"
+        },
+        {
+          "t": "p",
+          "x": "Cafe24代表李在锡表示：“通过AI搜索和比较商品的消费者不断增加，这对Cafe24和网店经营者而言都是新的增长机遇。”他还表示：“我们将持续强化平台能力，让Cafe24的电商基础设施在不断变化的市场环境中也能转化为客户的业务竞争力。”"
+        },
+        {
+          "t": "p",
+          "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
+        }
+      ]
     }
   }
 }

@@ -14630,6 +14630,87 @@
           "x": "It was trained on Ubisoft’s LaForge (LAFAN1) mocap data and Ian Mason’s 100STYLE data, and runs locally on AMD, Intel and NVIDIA GPUs. Version 1.0 supports Blender 3.6+ and Maya 2022+ on Windows 10+. Code is GPLv3; model weights are CC BY-NC 4.0."
         }
       ]
+    },
+    "movies/equity-fry-personality-rights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+        },
+        {
+          "t": "p",
+          "x": "Sir Stephen Fry features in a new Equity video calling for the government to change the law to clamp down on AI abuses. The social media short is part of our campaign for new 'personality rights' to protect performers and the public from digital replicas."
+        },
+        {
+          "t": "p",
+          "x": "Other contributors to the video are comedian Ben Miller; actor and director Freddie Fox; actor Chipo Chung; actor and Equity councillor Roshani Abbey; and actor and Equity president Lynda Rooke."
+        },
+        {
+          "t": "p",
+          "x": "It opens with Sir Stephen saying: \"In a world of AI, we must protect ourselves from big tech theft.\" And goes on to say: \"Right now, AI companies can take your voice or likeness to create digital replicas, which they can use in nearly any way they like – without your consent and without paying you.\""
+        },
+        {
+          "t": "p",
+          "x": "The government has promised to consult on the issue but has not yet set a timeframe. Personality rights, sometimes called image rights, would protect a person's unique physical appearance, voice, mannerisms and movement: a property right enabling professional performers to license use of their likeness, and personal rights allowing everyone to object to unauthorised digital replicas."
+        },
+        {
+          "t": "p",
+          "x": "We are asking people to email their MP to ask them to back the introduction of personality rights."
+        }
+      ]
+    },
+    "movies/fxguide-nichols-gaussian-splats": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "WjTeUQDNTuk"
+        },
+        {
+          "t": "p",
+          "x": "Gaussian splats have quickly become one of the more intriguing technologies in visual effects, but how production-ready are they, and what opportunities do they present for filmmakers?"
+        },
+        {
+          "t": "p",
+          "x": "In this episode of the fxpodcast, Mike Seymour catches up with Chris Nichols, Director of Special Projects at Chaos, to explore the practical application of Gaussian splats in virtual production, drawing on Nichols’ experiences developing his independent Western feature film, June, July."
+        },
+        {
+          "t": "p",
+          "x": "Chapters include Gaussian splats in major production, manipulating lighting on Gaussian splats, NeRFs vs Gaussian splats, 4D splats, how AI can play into this, and whether Gaussian splats are production ready."
+        }
+      ]
+    },
+    "movies/stanislavsky-bekmambetov-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+          "cap": "Stanislavsky"
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky, the AI filmmaking platform from director Timur Bekmambetov (Searching), is now available to the public."
+        },
+        {
+          "t": "p",
+          "x": "Over the past nine months, Stanislavsky has been in private beta. The company says the platform has been used by several Hollywood studios and established film professionals, including production designer John Myhre (Chicago)."
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky is now available to film industry professionals on an invite-only basis. Each member will receive invitations to share with their peers. Professionals can also request access through the platform’s website."
+        },
+        {
+          "t": "p",
+          "x": "The platform allows teams to upload a screenplay, which Stanislavsky breaks down into scenes, characters, and locations, generating briefs for each area of production. The platform then allows each member of a production to virtually realize their work. Projects can also be exported to standard industry editing software including Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro."
+        },
+        {
+          "t": "p",
+          "x": "“I believe cinema is a collective art form. Most of us got into filmmaking because we love making movies together,” Bekmambetov said in a statement."
+        },
+        {
+          "t": "p",
+          "x": "“I wanted to bring that same spirit of collaboration and community into the new technological era and put the power of AI in the hands of the people who actually make movies, including the below-the-line professionals whose contributions are so often overlooked. Hollywood spends billions of dollars on production every year, and most of that money goes to people, not technology. I believe the AI transformation should champion these people and elevate their role in filmmaking.”"
+        }
+      ]
     }
   }
 }

@@ -13454,6 +13454,122 @@
           "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
         }
       ]
+    },
+    "music/nz-aotearoa-charts-aiban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+        },
+        {
+          "t": "p",
+          "x": "新西兰追随澳大利亚的脚步，决定为Official Aotearoa Music Charts引入新的资格规则，全面禁止AI音乐。新规将于12月14日起生效，届时完全由AI生成（AI-generated）的录音将无法登上新西兰榜单。"
+        },
+        {
+          "t": "p",
+          "x": "不过，只要不在实质上压过创作中的人类成分，艺人仍可在创作过程中融入人工智能元素。每首参评歌曲还必须遵守相关法律，且不得引发流媒体或榜单操纵方面的疑虑。"
+        },
+        {
+          "t": "p",
+          "x": "不合格的录音可能被前瞻性或追溯性地从榜单中移除，并相应调整榜单排名、撤销认证、收回任何Number One Award；这些录音也没有资格参评Aotearoa Music Awards。"
+        },
+        {
+          "t": "p",
+          "x": "今年8月，ARIA更新了其Code of Practice，以与全球唱片业提出的原则保持一致。这一决定在一定程度上受到Josh Fawaz借助AI（AI-assisted）翻唱Madonna的'Like a Prayer'走红的影响，这首翻唱成为澳大利亚电台播放最多的歌曲。"
+        },
+        {
+          "t": "p",
+          "x": "另外，Tidal近日宣布计划禁止AI生成（AI-generated）歌曲，并删除系统中现有的全部29 million 首。"
+        }
+      ]
+    },
+    "music/dalessio-voice-clone": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+        },
+        {
+          "t": "p",
+          "x": "那不勒斯创作歌手Gigi D'Alessio周三表示，人工智能在一首他从未创作的歌曲中克隆了他的声音，并强调娱乐圈因这些发展而“处境糟糕”。"
+        },
+        {
+          "t": "p",
+          "x": "“就在几天前，我发现有一首用了我声音的歌发行了，可我从没录过它。我们的处境很糟糕，”D'Alessio在University of Salerno（萨勒诺大学）主办的人工智能与人类创造力会议间隙说道。"
+        },
+        {
+          "t": "p",
+          "x": "“我问我的唱片公司Sony能做些什么，他们告诉我：‘什么也做不了。’”他解释说，“这是最糟糕的。但我不担心自己，我担心的是许多正在成长、相信音乐、想走这条路的年轻人。”"
+        },
+        {
+          "t": "p",
+          "x": "“我并不反对人工智能，”D'Alessio补充道，“我其实支持它——但你必须了解这个领域，不能让人工智能变成你的奴隶。”"
+        },
+        {
+          "t": "p",
+          "x": "谈到歌手声音的版权，他说：“我的声音实际上是受版权保护的——它是录制下来的声音。理论上，人工智能不应该能复制它。但无论如何，他们找到了用我的声音制作歌曲的方法，也会对其他人这么做。”"
+        }
+      ]
+    },
+    "music/music-distributors-ai-gating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+        },
+        {
+          "t": "p",
+          "x": "大量AI生成（AI-generated）音乐正涌入流媒体平台：据Deezer统计，每天约有90,000首。"
+        },
+        {
+          "t": "p",
+          "x": "这在音乐行业内引发了大量讨论，焦点是“该怎么办”（What Should Be Done About This），尤其是“发行商应该有所作为”（Distributors Should Be Doing Something About This）——因为这些AI曲目正是经由发行商这条管道进入各平台的。"
+        },
+        {
+          "t": "p",
+          "x": "Music Ally询问了三家发行商如何应对AI音乐。"
+        }
+      ]
+    },
+    "music/vespa-ensemble-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "从人声合唱中分离出每位歌手颇具挑战，因为他们音色相近，音高与谐波大量重叠。多数分离器并不关注每个声部的音高与身份，而音高条件化（pitch-conditioned）系统通常需要外部提供的音高轮廓或固定的声部分配。我们提出VESPA，这是一种先转录后分离（transcribe-then-separate）的框架，它将一个冻结的声部灵活（voice-flexible）多音高（multi-pitch）估计器中身份一致（identity-consistent）的音高槽位重新用于引导波形重建。VESPA将每条预测的F0轨迹转换为谐波先验，并通过一个作用于混合STFT的轻量时间掩码头加以细化。该系统输出逐声部（per-voice）的音高、活动、音色嵌入与波形，而只需训练一个3.6 million 参数的分离头。"
+        },
+        {
+          "t": "p",
+          "x": "在jaCappella测试歌曲上，VESPA实现了8.6 dB的逐声部（per-voice）平均SI-SDR，整体与域内（in-domain）TF-GridNet基线相当，且随着声部数量增加而越来越明显地超越它。VESPA还能在没有oracle信息的情况下估计活跃音源数量，并在MUSHRA听感测试中平均以8.5分的优势比TF-GridNet更受青睐。"
+        }
+      ]
+    },
+    "music/music-anthropic-amended-complaint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music Publishing Group、Concord和ABKCO于周五（12月4日）在针对Anthropic的第二起版权诉讼中，向US加利福尼亚北区联邦地区法院提交了第三次修订起诉书，寻求恢复对CEO Dario Amodei的直接版权侵权索赔。"
+        },
+        {
+          "t": "p",
+          "x": "法官Eumi K. Lee于11月4日驳回该索赔并准许修改，并在11月6日写道：“然而，出版商并未指控本案涉及的20,517部作品中有任何一部作为Claude输出被复制的单一实例。”"
+        },
+        {
+          "t": "p",
+          "x": "这份113页的起诉书援引了“Concord I”案中的Claude记录，显示其“几乎逐字逐句”输出了Elton John的Bennie and the Jets以及Sam Cooke的Cupid，并指出在该案起诉后，Claude至少有93次生成了出版商的歌词。"
+        },
+        {
+          "t": "p",
+          "x": "起诉书还援引OpenAI诉讼中解封的文件，指控Amodei与联合创始人Benjamin Mann通过种子下载了来自LibGen的盗版内容，并称Claude的系统提示要求其“[绝]不道歉或承认任何版权侵权”。"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
+        }
+      ]
     }
   }
 }

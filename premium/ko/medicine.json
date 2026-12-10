@@ -7366,6 +7366,105 @@
           "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 묶고 write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 참여했다."
         }
       ]
+    },
+    "medicine/fsmb-clinical-ai-framework": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+        },
+        {
+          "t": "p",
+          "x": "주의료위원회연맹(Federation of State Medical Boards, FSMB)이 화요일 치료법 선택 같은 특정 의료 기능을 맡는 AI를 감독할 프레임워크 초안을 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "이해관계자 의견을 듣기 위해 나온 보고서 초안은 AI가 통상 의료 행위에 해당하는 일을 한다면 같은 보호 장치를 둬야 한다고 본다. 도구는 해당하면 연방 심사를 받고 감독 아래 배치와 독립 평가를 거친 뒤 특정 임상 기능별로 공유 전국 등록부에 오른다. 배치마다 책임질 면허 보유자도 정한다."
+        },
+        {
+          "t": "p",
+          "x": "배치 권한은 각 주가 그대로 갖고, 민원이 들어오면 위원회가 등록부에서 책임자를 확인한다. FSMB가 채택한 정책은 아직 아니다."
+        }
+      ]
+    },
+    "medicine/cescail-capsule-polyp-cade": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "대장 캡슐 내시경의 용종 검출에서 컴퓨터 보조 검출 기반 판독과 임상의 판독의 진단 정확도 비교(CESCAIL): 다기관·쌍대·비열등성 진단 정확도 연구."
+        },
+        {
+          "t": "p",
+          "x": "간호사 선판독을 결합한 AI-assisted 판독은 표준 판독만큼 진단 정확도를 지키면서 CCE 검사에서 임상의 판독 시간을 크게 줄인다."
+        },
+        {
+          "t": "p",
+          "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL 연구 그룹. The Lancet Digital Health, 2026년 12월 10일 온라인 게재. DOI 10.1016/j.landig.2026.101091."
+        }
+      ]
+    },
+    "medicine/medscape-gray-areas-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
+          "cap": "사진: gece33, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Medscape가 임상 검색 AI 플랫폼에 Gray Areas를 더한다. 근거가 뚜렷하지 않을 때 의료진이 임상 경로를 찾도록 돕는 기능이다. WebMD 계열사인 이 회사는 이 기능으로 임상의가 “상충하는 근거를 저울질하고, 서로 다른 진료 방식이 왜 적절할 수 있는지 이해하며, 정답이 없는 복잡한 결정을 헤쳐 나갈 수 있다”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "질의마다 생성되는 AI 답변에는 “Gray Area” 표시를 단 모듈이 붙는다. 근거가 간단치 않다는 시각 신호다. Medscape 제품 담당 부사장 Brian Kim은 “다른 선택지가 있다고 알려 주는 게 아니라, 선택지의 폭과 지금 나와 있는 의학적 근거에 따라 실시간으로 무엇이 바뀌고 있는지를 보여 주는 것”이라고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Medscape는 의학 뉴스·교육에 강화된 임상 AI 검색을 묶고 있다. 문헌상 결론이 나지 않은 질문을 노린 Snow 모델을 앞세운 OpenEvidence 같은 신생 기업과 경쟁이 거세지면서다. Kim은 이 아이디어가 사용자들에게서 나왔다며 플랫폼 사용자가 1400만 명이라고 덧붙였다."
+        }
+      ]
+    },
+    "medicine/stat-baibys-ivf-sperm-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+          "cap": "APStock"
+        },
+        {
+          "t": "p",
+          "x": "AI가 정자 선별까지 맡기 시작했다. 남성 요인 불임은 상당수 체외수정(in-vitro fertilization)으로 극복할 수 있다. 문제는 난자에 주입할 알맞은 정자를 고르는 일이다. 일반 샘플에서 정자 세포의 최대 96%가 비정상이라 적합한 정자를 찾는 데 시간이 오래 걸리고 손도 많이 간다."
+        },
+        {
+          "t": "p",
+          "x": "AI와 로보틱스를 결합한 자동화 시스템(BAIBYS)이 전담 배아학자 없이 처음으로 정자를 직접 선별해 분리했다. 시스템의 선택은 인간 전문가가 했을 선택과 95% 일치했다. 7월 Human Reproduction에 처음 발표된 이 과정은 프랑스 파리(Paris, France)의 Hôpital des Diaconesses에서 이뤄졌고 배아 두 개와 임신 한 건으로 이어졌다. 아이는 9월에 태어났다. 연구진은 출산 석 달 뒤 산모와 아이 모두 건강하다고 막 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "생존 가능한 정자를 가려내는 시스템은 전에도 있었다. 하지만 고른 세포를 분류하고 물리적으로 집어 별도의 방울로 분리까지 한 건 이번이 처음이다. IVF 치료의 문턱과 비용을 크게 낮출 수 있는 대목이다. – Annalisa Merelli"
+        }
+      ]
+    },
+    "medicine/nature-raredx-reasoning-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "희귀질환을 앓는 사람은 전 세계 수백만 명에 이르지만, 제때 진단하는 일은 여전히 큰 공중보건 과제다. 연구진은 희귀질환 진단용 오픈소스 추론 LLM인 RaDaR(Rare Disease Navigator, 32B 파라미터)를 내놓았다. 공개된 자유 서술형 증례 49,170건과 합성 증례 104,666건을 학습 데이터로 삼았고, 추론 증류와 직접 선호 최적화를 적용했다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+          "cap": "Fig. 1: RaDaR 모델의 개발과 다단계 검증 체계."
+        },
+        {
+          "t": "p",
+          "x": "671-billion-parameter 규모의 DeepSeek-R1을 비롯한 평가 대상 오픈소스 모델 가운데 RaDaR는 공개 벤치마크와 외부 검증 데이터셋 네 개 전반에서 성능이 가장 좋았다. 후향적 코호트 연구에서는 증례의 61.1%에서 임상적 의심이 기록되기도 전에 최종 진단을 상위 다섯 개 제안 진단 안에 올렸다. 앞당긴 기간은 평균 1.9개월로, 첫 내원에서 임상적 의심까지 걸린 시간의 50.2%였다."
+        },
+        {
+          "t": "p",
+          "x": "무작위 의사 보조 시험에서는 RaDaR의 도움을 받은 의사가 인터넷 검색만 쓴 경우보다 1차 평가변수인 희귀질환 진단 정확도가 21.4퍼센트포인트 높았다(P < 0.0001). 절제 연구로는 합성 데이터가 롱테일 희귀질환 학습에 쓸모 있는 신호라는 사실이 확인됐다. 중국 임상시험 등록소(Chinese Clinical Trial Registry) 식별번호는 ChiCTR2500115619다."
+        }
+      ]
     }
   }
 }

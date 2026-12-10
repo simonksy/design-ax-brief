@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "gadgets",
   "cards": [
     {
-      "id": "samsung-gentlemonster-glasses-launch",
-      "source_lang": "ko",
+      "id": "amazon-panay-mobile-ai-2027",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "삼성·젠틀몬스터 AI 안경\n10일 국내 출시",
-      "body": "제미나이로 실시간 통역과 사물 인식을 하는 안경의 무게는 39.6~43.9g이다.",
-      "mini_headline": "삼성 AI 안경 출시",
+      "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
+      "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
+      "mini_headline": "Amazon, 2027년 AI 기기",
       "tool": "Gadgets",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261208000346",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,495 +19,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-            "cap": "8일 서울에서 열린 젠틀몬스터 인텔리전트 아이웨어 언론 대상 프리뷰 행사에 전시된 AI 안경과 충전 케이스."
+            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
           },
           {
             "t": "p",
-            "x": "삼성전자와 구글이 공동 개발하고 젠틀몬스터가 디자인에 참여한 인공지능(AI) 안경 '인텔리전트 아이웨어'가 10일 국내 공식 출시된다. 삼성전자의 하드웨어 기술과 구글의 생성형 AI '제미나이', 젠틀몬스터의 디자인 역량을 결합한 스마트 글래스로, 메타가 선점한 AI 글래스 시장의 경쟁도 본격화할 전망이다."
+            "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년부터 모바일 AI 기기 시장에 “틀림없이” 뛰어든다고 말했다. 어떤 기기인지는 밝히지 않았다. 다만 Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비 중이라며 “다양한 폼팩터”를 언급했다."
           },
           {
             "t": "p",
-            "x": "외형은 일반 패션 안경과 크게 다르지 않다. 주요 전자부품을 안경테와 다리 부분에 배치했으며, 무게는 모델에 따라 39.6~43.9g 수준이다. 총 16종의 제품을 마련했다. AI를 이용할 때는 안경다리의 터치 패드를 길게 누르거나 '헤이 제미나이'라고 말하면 된다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-            "cap": "8일 서울 성동구 성수동에서 열린 젠틀몬스터 인텔리전트 아이웨어 프리뷰 행사에서 기자가 아르헨티나 출신 직원과 실시간 통역 기능을 체험하고 있다."
+            "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
           },
           {
             "t": "p",
-            "x": "스마트안경을 낀 아르헨티나 출신 직원이 스페인어로 말하자 한국어 번역이 안경 스피커를 통해 흘러나왔다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-            "cap": "AI 안경을 착용한 기자가 전시된 식료품에 대한 정보를 확인하고 있다."
+            "x": "스마트폰 여부는 확인하지 않았지만 스마트 안경 얘기에는 더 적극적이었다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 지금은 Echo 기기에서 쓸 수 있고, 내년에는 다른 기기로 넓어질 전망이다."
           },
           {
             "t": "p",
-            "x": "구글 제미나이는 안경에 탑재된 카메라를 통해 이용자가 바라보는 사물을 인식하고 관련 정보를 제공한다. 아트북에 실린 그림을 설명하고, 책에 적힌 외국어 문구도 한국어로 번역했다. '로도스의 거상'에 관한 설명은 음성 명령으로 스마트폰 메모에 저장했다."
-          },
-          {
-            "t": "p",
-            "x": "1200만 화소 카메라로 촬영을 시작하면 전면 표시등에 불이 들어오고, 제미나이가 주변 장면을 인식할 때 타인의 얼굴을 자동으로 가리는 기능도 지원한다. 젠틀몬스터는 10일부터 성수 등 국내 5개 매장에서 체험 프로그램을 운영하고 정식 판매에 나선다. 국내 판매 가격은 모델에 따라 65만~70만원이다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-            "cap": "젠틀몬스터 인텔리전트 아이웨어."
+            "x": "Panay에 따르면 사람들은 Alexa+와 두세 배 더 많이 대화하고 쇼핑도 세 배 더 한다. 하지만 모바일 AI 기기 시장은 아직 걸음마 단계다. Circana의 1월 보고서에서는 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기는 팔기가 훨씬 어려울 수도 있다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "삼성·젠틀몬스터 AI 안경\n10일 국내 출시",
-          "body": "제미나이로 실시간 통역과 사물 인식을 하는 안경의 무게는 39.6~43.9g이다.",
-          "mini_headline": "삼성 AI 안경 출시",
+        "en": {
+          "headline": "Amazon plans mobile Alexa+\ngadgets for 2027",
+          "body": "Devices chief Panos Panay says Amazon will push into mobile AI gadgets in 2027, hinting at smart glasses.",
+          "mini_headline": "Amazon AI gadgets in 2027",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "8일 서울에서 열린 젠틀몬스터 인텔리전트 아이웨어 언론 대상 프리뷰 행사에 전시된 AI 안경과 충전 케이스."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "삼성전자와 구글이 공동 개발하고 젠틀몬스터가 디자인에 참여한 인공지능(AI) 안경 '인텔리전트 아이웨어'가 10일 국내 공식 출시된다. 삼성전자의 하드웨어 기술과 구글의 생성형 AI '제미나이', 젠틀몬스터의 디자인 역량을 결합한 스마트 글래스로, 메타가 선점한 AI 글래스 시장의 경쟁도 본격화할 전망이다."
+                "x": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast. He didn’t specify the types of gadgets but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.”"
               },
               {
                 "t": "p",
-                "x": "외형은 일반 패션 안경과 크게 다르지 않다. 주요 전자부품을 안경테와 다리 부분에 배치했으며, 무게는 모델에 따라 39.6~43.9g 수준이다. 총 16종의 제품을 마련했다. AI를 이용할 때는 안경다리의 터치 패드를 길게 누르거나 '헤이 제미나이'라고 말하면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "8일 서울 성동구 성수동에서 열린 젠틀몬스터 인텔리전트 아이웨어 프리뷰 행사에서 기자가 아르헨티나 출신 직원과 실시간 통역 기능을 체험하고 있다."
+                "x": "“There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.”"
               },
               {
                 "t": "p",
-                "x": "스마트안경을 낀 아르헨티나 출신 직원이 스페인어로 말하자 한국어 번역이 안경 스피커를 통해 흘러나왔다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "AI 안경을 착용한 기자가 전시된 식료품에 대한 정보를 확인하고 있다."
+                "x": "He stopped short of confirming a smartphone but was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023: “I’m not sitting here saying we’re not doing glasses.” Alexa+, the generative AI, subscription-based Alexa, is currently on Echo devices but seems set to expand beyond them next year."
               },
               {
                 "t": "p",
-                "x": "구글 제미나이는 안경에 탑재된 카메라를 통해 이용자가 바라보는 사물을 인식하고 관련 정보를 제공한다. 아트북에 실린 그림을 설명하고, 책에 적힌 외국어 문구도 한국어로 번역했다. '로도스의 거상'에 관한 설명은 음성 명령으로 스마트폰 메모에 저장했다."
-              },
-              {
-                "t": "p",
-                "x": "1200만 화소 카메라로 촬영을 시작하면 전면 표시등에 불이 들어오고, 제미나이가 주변 장면을 인식할 때 타인의 얼굴을 자동으로 가리는 기능도 지원한다. 젠틀몬스터는 10일부터 성수 등 국내 5개 매장에서 체험 프로그램을 운영하고 정식 판매에 나선다. 국내 판매 가격은 모델에 따라 65만~70만원이다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "젠틀몬스터 인텔리전트 아이웨어."
+                "x": "Panay said people talk to Alexa+ two to three times more and shop three times as much. But the mobile AI gadget market is still nascent, and in Circana’s January report 35 percent of US adults said they are uninterested in having AI in their devices, making an Alexa+ mobile device a much more difficult sell."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Samsung, Gentle Monster AI\nglasses reach Korea on the 10th",
-          "body": "The Gemini-powered glasses, which handle live interpretation and object recognition, weigh 39.6 to 43.9g.",
-          "mini_headline": "Samsung AI glasses launch",
+        "ko": {
+          "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
+          "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
+          "mini_headline": "Amazon, 2027년 AI 기기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "AI glasses and a charging case on display at a press preview of Gentle Monster Intelligent Eyewear in Seoul on the 8th."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Intelligent Eyewear, artificial intelligence (AI) glasses co-developed by Samsung Electronics and Google with design input from Gentle Monster, officially launches in Korea on the 10th. The smart glasses combine Samsung Electronics’ hardware technology, Google’s generative AI ‘Gemini’ and Gentle Monster’s design capabilities, and are expected to intensify competition in an AI glasses market where Meta took an early lead."
+                "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년부터 모바일 AI 기기 시장에 “틀림없이” 뛰어든다고 말했다. 어떤 기기인지는 밝히지 않았다. 다만 Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비 중이라며 “다양한 폼팩터”를 언급했다."
               },
               {
                 "t": "p",
-                "x": "They look much like ordinary fashion glasses. The main electronic components sit in the frame and temples, and the weight is around 39.6 to 43.9g depending on the model. There are 16 products in total. To use the AI, the wearer presses and holds the touch pad on the temple or says ‘Hey Gemini.’"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "At a Gentle Monster Intelligent Eyewear preview event in Seongsu-dong, Seongdong-gu, Seoul, on the 8th, a reporter tries the real-time interpretation feature with a staff member from Argentina."
+                "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "When a staff member from Argentina wearing the smart glasses spoke in Spanish, a Korean translation played through the glasses’ speakers."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "A reporter wearing the AI glasses checks information about groceries on display."
+                "x": "스마트폰 여부는 확인하지 않았지만 스마트 안경 얘기에는 더 적극적이었다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 지금은 Echo 기기에서 쓸 수 있고, 내년에는 다른 기기로 넓어질 전망이다."
               },
               {
                 "t": "p",
-                "x": "Google Gemini recognizes what the user is looking at through the camera built into the glasses and provides related information. It described a painting in an art book and translated a foreign-language phrase in a book into Korean. An explanation of the ‘Colossus of Rhodes’ was saved to a smartphone memo by voice command."
-              },
-              {
-                "t": "p",
-                "x": "When the camera, which has 12 million pixels, starts recording, a front indicator light turns on, and the glasses can automatically blur other people’s faces when Gemini recognizes the surrounding scene. Starting on the 10th, Gentle Monster will run hands-on programs at 5 stores in Korea, including Seongsu, and begin official sales. Prices in Korea range from 650,000 to 700,000 won depending on the model."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear."
+                "x": "Panay에 따르면 사람들은 Alexa+와 두세 배 더 많이 대화하고 쇼핑도 세 배 더 한다. 하지만 모바일 AI 기기 시장은 아직 걸음마 단계다. Circana의 1월 보고서에서는 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기는 팔기가 훨씬 어려울 수도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Samsung製AIグラス\n10日に韓国で発売",
-          "body": "Geminiで同時通訳や物体認識を行うこのグラスの重さは39.6〜43.9gだ。",
-          "mini_headline": "Samsung AIグラス発売",
+          "headline": "Amazon、2027年に\nモバイルAlexa+端末",
+          "body": "Panos Panay氏はAmazonが2027年にモバイルAI機器へ進出すると述べた。",
+          "mini_headline": "Amazon、2027年にAI端末",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "8日にソウルで開かれたGentle Monster Intelligent Eyewearの報道向けプレビューイベントで展示されたAIグラスと充電ケース。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Samsung ElectronicsとGoogleが共同開発し、Gentle Monsterがデザインに参加した人工知能（AI）グラス「Intelligent Eyewear」が10日、韓国で正式に発売される。Samsung Electronicsのハードウェア技術、Googleの生成AI「Gemini」、Gentle Monsterのデザイン力を組み合わせたスマートグラスで、Metaが先行するAIグラス市場の競争も本格化する見通しだ。"
+                "x": "Amazonのデバイス・サービス担当SVPであるPanos Panay氏は、BloombergのポッドキャストPower Onで、Amazonは来年「間違いなく」モバイルAIガジェット分野に乗り出すと語った。端末の種類には触れなかったが、今後数年で「新しいデバイスを大量に」計画しているとし、「さまざまなフォームファクター」に言及した。"
               },
               {
                 "t": "p",
-                "x": "外見は一般的なファッション眼鏡と大きく変わらない。主な電子部品をフレームとテンプル部分に配置し、重さはモデルによって39.6〜43.9g程度だ。製品は全16種類をそろえた。AIを使うときは、テンプルのタッチパッドを長押しするか「Hey Gemini」と話しかければよい。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "8日、ソウル市城東区聖水洞で開かれたGentle Monster Intelligent Eyewearのプレビューイベントで、記者がアルゼンチン出身の従業員とリアルタイム通訳機能を試している。"
+                "x": "「私たちが提供するエージェント機能、そして家庭のコアなAlexaにもたらされる深い推論が、今度はポケットの中の深い推論とエージェント機能へと広がる必要があることに疑いの余地はない」とPanay氏は述べた。「顧客が求めている。彼らはそれを望んでいる」"
               },
               {
                 "t": "p",
-                "x": "スマートグラスをかけたアルゼンチン出身の従業員がスペイン語で話すと、韓国語の翻訳がグラスのスピーカーから流れた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "AIグラスをかけた記者が、展示された食料品の情報を確認している。"
+                "x": "スマートフォンについては明言を避けたが、スマートグラスについてはより踏み込んだ。Amazonは2023年の第三世代Echo Frames以降、スマートグラスを出していない。同氏は「グラスをやらないと言っているわけではない」と語った。生成AIを使ったサブスクリプション型のAlexaであるAlexa+は現在Echoデバイスで利用できるが、来年はその枠を超えて広がる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "Google Geminiはグラスに搭載されたカメラを通じて、利用者が見ている物を認識し、関連情報を提供する。アートブックに載った絵を説明し、本に書かれた外国語のフレーズも韓国語に翻訳した。「ロードス島の巨像」についての説明は、音声コマンドでスマートフォンのメモに保存した。"
-              },
-              {
-                "t": "p",
-                "x": "1200万画素のカメラで撮影を始めると前面のインジケーターが点灯し、Geminiが周囲の場面を認識する際に他人の顔を自動でぼかす機能にも対応する。Gentle Monsterは10日から聖水など韓国内の5店舗で体験プログラムを実施し、正式販売を始める。韓国での販売価格はモデルによって65万〜70万ウォンだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear。"
+                "x": "Panay氏によると、人々はAlexa+と二〜三倍多く会話し、買い物も三倍に増えている。ただしモバイルAIガジェット市場はまだ黎明期にある。Circanaの1月のレポートでは、US成人の35%がデバイスへのAI搭載に関心がないと答えており、Alexa+のモバイル端末を売り込むのははるかに難しい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Samsung AI眼镜\n10日在韩国上市",
-          "body": "这款眼镜借助Gemini实现实时翻译与物体识别，重量为39.6~43.9g。",
-          "mini_headline": "Samsung AI眼镜上市",
+          "headline": "Amazon计划2027年\n推出移动Alexa+设备",
+          "body": "Panos Panay称Amazon将于2027年进军移动AI设备，并暗示智能眼镜。",
+          "mini_headline": "Amazon 2027年AI设备",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "8日在首尔举行的Gentle Monster Intelligent Eyewear媒体预览活动上展出的AI眼镜和充电盒。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "由Samsung Electronics与Google共同开发、Gentle Monster参与设计的人工智能（AI）眼镜“Intelligent Eyewear”将于10日在韩国正式上市。这款智能眼镜结合了Samsung Electronics的硬件技术、Google的生成式AI“Gemini”以及Gentle Monster的设计能力，预计将使Meta率先布局的AI眼镜市场竞争全面升温。"
+                "x": "Amazon设备与服务SVP Panos Panay在Bloomberg的Power On播客中表示，Amazon明年“肯定”会开始进军移动AI设备领域。他没有具体说明设备类型，但表示Amazon计划在未来几年推出“一大批新设备”，并提到“不同的形态”。"
               },
               {
                 "t": "p",
-                "x": "其外观与普通时尚眼镜差别不大。主要电子元件分布在镜框和镜腿上，重量因型号而异，约为39.6~43.9g。产品共有16款。使用AI时，只需长按镜腿上的触控板，或说出“Hey Gemini”即可。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "8日在首尔城东区圣水洞举行的Gentle Monster Intelligent Eyewear预览活动上，记者与一名来自阿根廷的员工体验实时口译功能。"
+                "x": "“毫无疑问，我们带来的智能体能力，以及正进入家中核心Alexa的更深层推理能力，现在需要延伸到口袋里的更深层推理和智能体能力，”Panay说，“我们的客户在要求，他们想要。”"
               },
               {
                 "t": "p",
-                "x": "戴着智能眼镜的阿根廷籍员工用西班牙语说话后，韩语译文随即从眼镜扬声器中传出。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "佩戴AI眼镜的记者正在查看展示食品的相关信息。"
+                "x": "他没有证实会推出智能手机，但谈到智能眼镜时更为坦率。Amazon自2023年推出第三代Echo Frames后再未发布智能眼镜。他说：“我并不是坐在这里说我们不做眼镜。”Alexa+是基于生成式AI的订阅版Alexa，目前用于Echo设备，但明年似乎将扩展到Echo之外。"
               },
               {
                 "t": "p",
-                "x": "Google Gemini通过眼镜内置的摄像头识别用户所看的物体，并提供相关信息。它讲解了画册中的画作，还把书上的外语句子翻译成了韩语。关于“罗得岛太阳神巨像”的讲解，则通过语音指令保存到了手机备忘录中。"
-              },
-              {
-                "t": "p",
-                "x": "用1200万像素摄像头开始拍摄时，正面指示灯会亮起；Gemini识别周围场景时，还支持自动遮挡他人面部。Gentle Monster将从10日起在圣水等韩国国内5家门店开展体验活动并正式开售。韩国国内售价因型号而异，为65万~70万韩元。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear。"
+                "x": "Panay称，人们与Alexa+的对话次数多了两到三倍，购物次数是原来的三倍。但移动AI设备市场仍处于起步阶段。在Circana一月份的报告中，35%的US成年人表示对设备内置AI不感兴趣，这使Alexa+移动设备更难打开销路。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Samsung y Gentle Monster:\ngafas AI en Corea el día 10",
-          "body": "Las gafas, que usan Gemini para interpretación simultánea y reconocimiento de objetos, pesan entre 39.6 y 43.9g.",
-          "mini_headline": "Samsung lanza gafas AI",
+          "headline": "Amazon prepara gadgets Alexa+\nmóviles para 2027",
+          "body": "Panos Panay dice que Amazon entrará en gadgets móviles de AI en 2027 y apunta a gafas inteligentes.",
+          "mini_headline": "Gadgets AI de Amazon en 2027",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "Gafas AI y estuche de carga expuestos en una presentación previa para la prensa de Gentle Monster Intelligent Eyewear celebrada en Seúl el día 8."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Intelligent Eyewear, unas gafas de inteligencia artificial (AI) desarrolladas conjuntamente por Samsung Electronics y Google con diseño de Gentle Monster, sale oficialmente a la venta en Corea el día 10. Estas gafas inteligentes combinan la tecnología de hardware de Samsung Electronics, la AI generativa ‘Gemini’ de Google y la capacidad de diseño de Gentle Monster, y se espera que intensifiquen la competencia en un mercado de gafas AI en el que Meta tomó la delantera."
+                "x": "Amazon empezará “con toda seguridad” a entrar el próximo año en el terreno de los gadgets móviles de AI, dijo Panos Panay, SVP de dispositivos y servicios, en el podcast Power On de Bloomberg. No precisó qué tipo de dispositivos, pero afirmó que Amazon prepara “toda una serie de nuevos dispositivos” para los próximos años y habló de “distintos formatos”."
               },
               {
                 "t": "p",
-                "x": "Por fuera no se diferencian mucho de unas gafas de moda corrientes. Los principales componentes electrónicos se sitúan en la montura y las patillas, y el peso ronda entre 39.6 y 43.9g según el modelo. Hay 16 productos en total. Para usar la AI basta con mantener pulsado el panel táctil de la patilla o decir ‘Hey Gemini’."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "En la presentación previa de Gentle Monster Intelligent Eyewear celebrada el día 8 en Seongsu-dong, Seongdong-gu (Seúl), un periodista prueba la función de interpretación en tiempo real con un empleado argentino."
+                "x": "“No hay duda de que las capacidades agénticas que estamos aportando —y el razonamiento más profundo que llega a Alexa en el hogar— ahora deben trasladarse al razonamiento más profundo y a las capacidades agénticas en el bolsillo”, dijo Panay. “Nuestros clientes lo piden. Lo quieren”."
               },
               {
                 "t": "p",
-                "x": "Cuando un empleado argentino que llevaba las gafas inteligentes habló en español, la traducción al coreano sonó por los altavoces de las gafas."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "Un periodista con las gafas AI consulta información sobre los alimentos expuestos."
+                "x": "No llegó a confirmar un teléfono inteligente, pero fue más explícito sobre las gafas inteligentes, que Amazon no lanza desde la tercera generación de Echo Frames en 2023: “No estoy aquí diciendo que no vayamos a hacer gafas”. Alexa+, la versión de Alexa por suscripción con AI generativa, está hoy en los dispositivos Echo, pero todo apunta a que se extenderá más allá de ellos el próximo año."
               },
               {
                 "t": "p",
-                "x": "Google Gemini reconoce lo que mira el usuario a través de la cámara integrada en las gafas y ofrece información relacionada. Describió un cuadro de un libro de arte y tradujo al coreano una frase en otro idioma escrita en un libro. La explicación sobre el ‘Coloso de Rodas’ se guardó en una nota del teléfono mediante una orden de voz."
-              },
-              {
-                "t": "p",
-                "x": "Al empezar a grabar con la cámara de 12 millones de píxeles se enciende un indicador frontal, y cuando Gemini reconoce la escena también puede ocultar automáticamente el rostro de otras personas. A partir del día 10, Gentle Monster ofrecerá programas de prueba en 5 tiendas de Corea, entre ellas la de Seongsu, e iniciará la venta oficial. El precio en Corea va de 650,000 a 700,000 wones según el modelo."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear."
+                "x": "Panay dijo que la gente habla con Alexa+ entre dos y tres veces más y compra el triple. Pero el mercado de gadgets móviles de AI aún es incipiente y, en el informe de enero de Circana, el 35 por ciento de los adultos de EE. UU. (US) dijo no tener interés en contar con AI en sus dispositivos, lo que hace mucho más difícil vender un dispositivo móvil con Alexa+."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Samsung, Gentle Monster AI\nglasses reach Korea on the 10th",
-          "body": "The Gemini-powered glasses, which handle live interpretation and object recognition, weigh 39.6 to 43.9g.",
-          "mini_headline": "Samsung AI glasses launch",
+        "ko": {
+          "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
+          "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
+          "mini_headline": "Amazon, 2027년 AI 기기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "AI glasses and a charging case on display at a press preview of Gentle Monster Intelligent Eyewear in Seoul on the 8th."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Intelligent Eyewear, artificial intelligence (AI) glasses co-developed by Samsung Electronics and Google with design input from Gentle Monster, officially launches in Korea on the 10th. The smart glasses combine Samsung Electronics’ hardware technology, Google’s generative AI ‘Gemini’ and Gentle Monster’s design capabilities, and are expected to intensify competition in an AI glasses market where Meta took an early lead."
+                "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년 모바일 AI 기기 시장에 “틀림없이” 진출하기 시작할 것이라고 말했다. 그는 기기 종류를 밝히지 않았지만, Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비하고 있다며 “다양한 폼팩터”를 언급했다."
               },
               {
                 "t": "p",
-                "x": "They look much like ordinary fashion glasses. The main electronic components sit in the frame and temples, and the weight is around 39.6 to 43.9g depending on the model. There are 16 products in total. To use the AI, the wearer presses and holds the touch pad on the temple or says ‘Hey Gemini.’"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "At a Gentle Monster Intelligent Eyewear preview event in Seongsu-dong, Seongdong-gu, Seoul, on the 8th, a reporter tries the real-time interpretation feature with a staff member from Argentina."
+                "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "When a staff member from Argentina wearing the smart glasses spoke in Spanish, a Korean translation played through the glasses’ speakers."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "A reporter wearing the AI glasses checks information about groceries on display."
+                "x": "그는 스마트폰 여부는 확인하지 않았지만 스마트 안경에 대해서는 더 적극적으로 말했다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 현재 Echo 기기에서 쓸 수 있지만 내년에는 그 밖으로 넓어질 전망이다."
               },
               {
                 "t": "p",
-                "x": "Google Gemini recognizes what the user is looking at through the camera built into the glasses and provides related information. It described a painting in an art book and translated a foreign-language phrase in a book into Korean. An explanation of the ‘Colossus of Rhodes’ was saved to a smartphone memo by voice command."
-              },
-              {
-                "t": "p",
-                "x": "When the camera, which has 12 million pixels, starts recording, a front indicator light turns on, and the glasses can automatically blur other people’s faces when Gemini recognizes the surrounding scene. Starting on the 10th, Gentle Monster will run hands-on programs at 5 stores in Korea, including Seongsu, and begin official sales. Prices in Korea range from 650,000 to 700,000 won depending on the model."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear."
+                "x": "Panay는 사람들이 Alexa+와 두세 배 더 많이 대화하고 쇼핑은 세 배 더 한다고 말했다. 그러나 모바일 AI 기기 시장은 아직 초기 단계다. Circana의 1월 보고서에서 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기를 팔기는 훨씬 어려울 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Samsung製AIグラス\n10日に韓国で発売",
-          "body": "Geminiで同時通訳や物体認識を行うこのグラスの重さは39.6〜43.9gだ。",
-          "mini_headline": "Samsung AIグラス発売",
+          "headline": "Amazon、2027年に\nモバイルAlexa+端末",
+          "body": "Panos Panay氏はAmazonが2027年にモバイルAI機器へ進出すると述べた。",
+          "mini_headline": "Amazon、2027年にAI端末",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "8日にソウルで開かれたGentle Monster Intelligent Eyewearの報道向けプレビューイベントで展示されたAIグラスと充電ケース。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Samsung ElectronicsとGoogleが共同開発し、Gentle Monsterがデザインに参加した人工知能（AI）グラス「Intelligent Eyewear」が10日、韓国で正式に発売される。Samsung Electronicsのハードウェア技術、Googleの生成AI「Gemini」、Gentle Monsterのデザイン力を組み合わせたスマートグラスで、Metaが先行するAIグラス市場の競争も本格化する見通しだ。"
+                "x": "Amazonのデバイス・サービス担当SVPであるPanos Panay氏は、BloombergのポッドキャストPower Onで、Amazonは来年「間違いなく」モバイルAIガジェット分野に乗り出すと語った。端末の種類には触れなかったが、今後数年で「新しいデバイスを大量に」計画しているとし、「さまざまなフォームファクター」に言及した。"
               },
               {
                 "t": "p",
-                "x": "外見は一般的なファッション眼鏡と大きく変わらない。主な電子部品をフレームとテンプル部分に配置し、重さはモデルによって39.6〜43.9g程度だ。製品は全16種類をそろえた。AIを使うときは、テンプルのタッチパッドを長押しするか「Hey Gemini」と話しかければよい。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "8日、ソウル市城東区聖水洞で開かれたGentle Monster Intelligent Eyewearのプレビューイベントで、記者がアルゼンチン出身の従業員とリアルタイム通訳機能を試している。"
+                "x": "「私たちが提供するエージェント機能、そして家庭のコアなAlexaにもたらされる深い推論が、今度はポケットの中の深い推論とエージェント機能へと広がる必要があることに疑いの余地はない」とPanay氏は述べた。「顧客が求めている。彼らはそれを望んでいる」"
               },
               {
                 "t": "p",
-                "x": "スマートグラスをかけたアルゼンチン出身の従業員がスペイン語で話すと、韓国語の翻訳がグラスのスピーカーから流れた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "AIグラスをかけた記者が、展示された食料品の情報を確認している。"
+                "x": "スマートフォンについては明言を避けたが、スマートグラスについてはより踏み込んだ。Amazonは2023年の第三世代Echo Frames以降、スマートグラスを出していない。同氏は「グラスをやらないと言っているわけではない」と語った。生成AIを使ったサブスクリプション型のAlexaであるAlexa+は現在Echoデバイスで利用できるが、来年はその枠を超えて広がる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "Google Geminiはグラスに搭載されたカメラを通じて、利用者が見ている物を認識し、関連情報を提供する。アートブックに載った絵を説明し、本に書かれた外国語のフレーズも韓国語に翻訳した。「ロードス島の巨像」についての説明は、音声コマンドでスマートフォンのメモに保存した。"
-              },
-              {
-                "t": "p",
-                "x": "1200万画素のカメラで撮影を始めると前面のインジケーターが点灯し、Geminiが周囲の場面を認識する際に他人の顔を自動でぼかす機能にも対応する。Gentle Monsterは10日から聖水など韓国内の5店舗で体験プログラムを実施し、正式販売を始める。韓国での販売価格はモデルによって65万〜70万ウォンだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear。"
+                "x": "Panay氏によると、人々はAlexa+と二〜三倍多く会話し、買い物も三倍に増えている。ただしモバイルAIガジェット市場はまだ黎明期にある。Circanaの1月のレポートでは、US成人の35%がデバイスへのAI搭載に関心がないと答えており、Alexa+のモバイル端末を売り込むのははるかに難しい。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Samsung AI眼镜\n10日在韩国上市",
-          "body": "这款眼镜借助Gemini实现实时翻译与物体识别，重量为39.6~43.9g。",
-          "mini_headline": "Samsung AI眼镜上市",
+          "headline": "Amazon计划2027年\n推出移动Alexa+设备",
+          "body": "Panos Panay称Amazon将于2027年进军移动AI设备，并暗示智能眼镜。",
+          "mini_headline": "Amazon 2027年AI设备",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "8日在首尔举行的Gentle Monster Intelligent Eyewear媒体预览活动上展出的AI眼镜和充电盒。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "由Samsung Electronics与Google共同开发、Gentle Monster参与设计的人工智能（AI）眼镜“Intelligent Eyewear”将于10日在韩国正式上市。这款智能眼镜结合了Samsung Electronics的硬件技术、Google的生成式AI“Gemini”以及Gentle Monster的设计能力，预计将使Meta率先布局的AI眼镜市场竞争全面升温。"
+                "x": "Amazon设备与服务SVP Panos Panay在Bloomberg的Power On播客中表示，Amazon明年“肯定”会开始进军移动AI设备领域。他没有具体说明设备类型，但表示Amazon计划在未来几年推出“一大批新设备”，并提到“不同的形态”。"
               },
               {
                 "t": "p",
-                "x": "其外观与普通时尚眼镜差别不大。主要电子元件分布在镜框和镜腿上，重量因型号而异，约为39.6~43.9g。产品共有16款。使用AI时，只需长按镜腿上的触控板，或说出“Hey Gemini”即可。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "8日在首尔城东区圣水洞举行的Gentle Monster Intelligent Eyewear预览活动上，记者与一名来自阿根廷的员工体验实时口译功能。"
+                "x": "“毫无疑问，我们带来的智能体能力，以及正进入家中核心Alexa的更深层推理能力，现在需要延伸到口袋里的更深层推理和智能体能力，”Panay说，“我们的客户在要求，他们想要。”"
               },
               {
                 "t": "p",
-                "x": "戴着智能眼镜的阿根廷籍员工用西班牙语说话后，韩语译文随即从眼镜扬声器中传出。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "佩戴AI眼镜的记者正在查看展示食品的相关信息。"
+                "x": "他没有证实会推出智能手机，但谈到智能眼镜时更为坦率。Amazon自2023年推出第三代Echo Frames后再未发布智能眼镜。他说：“我并不是坐在这里说我们不做眼镜。”Alexa+是基于生成式AI的订阅版Alexa，目前用于Echo设备，但明年似乎将扩展到Echo之外。"
               },
               {
                 "t": "p",
-                "x": "Google Gemini通过眼镜内置的摄像头识别用户所看的物体，并提供相关信息。它讲解了画册中的画作，还把书上的外语句子翻译成了韩语。关于“罗得岛太阳神巨像”的讲解，则通过语音指令保存到了手机备忘录中。"
-              },
-              {
-                "t": "p",
-                "x": "用1200万像素摄像头开始拍摄时，正面指示灯会亮起；Gemini识别周围场景时，还支持自动遮挡他人面部。Gentle Monster将从10日起在圣水等韩国国内5家门店开展体验活动并正式开售。韩国国内售价因型号而异，为65万~70万韩元。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear。"
+                "x": "Panay称，人们与Alexa+的对话次数多了两到三倍，购物次数是原来的三倍。但移动AI设备市场仍处于起步阶段。在Circana一月份的报告中，35%的US成年人表示对设备内置AI不感兴趣，这使Alexa+移动设备更难打开销路。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Samsung y Gentle Monster:\ngafas AI en Corea el día 10",
-          "body": "Las gafas, que usan Gemini para interpretación simultánea y reconocimiento de objetos, pesan entre 39.6 y 43.9g.",
-          "mini_headline": "Samsung lanza gafas AI",
+          "headline": "Amazon prepara gadgets Alexa+\nmóviles para 2027",
+          "body": "Panos Panay dice que Amazon entrará en gadgets móviles de AI en 2027 y apunta a gafas inteligentes.",
+          "mini_headline": "Gadgets AI de Amazon en 2027",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
-                "cap": "Gafas AI y estuche de carga expuestos en una presentación previa para la prensa de Gentle Monster Intelligent Eyewear celebrada en Seúl el día 8."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "Intelligent Eyewear, unas gafas de inteligencia artificial (AI) desarrolladas conjuntamente por Samsung Electronics y Google con diseño de Gentle Monster, sale oficialmente a la venta en Corea el día 10. Estas gafas inteligentes combinan la tecnología de hardware de Samsung Electronics, la AI generativa ‘Gemini’ de Google y la capacidad de diseño de Gentle Monster, y se espera que intensifiquen la competencia en un mercado de gafas AI en el que Meta tomó la delantera."
+                "x": "Amazon empezará “con toda seguridad” a entrar el próximo año en el terreno de los gadgets móviles de AI, dijo Panos Panay, SVP de dispositivos y servicios, en el podcast Power On de Bloomberg. No precisó qué tipo de dispositivos, pero afirmó que Amazon prepara “toda una serie de nuevos dispositivos” para los próximos años y habló de “distintos formatos”."
               },
               {
                 "t": "p",
-                "x": "Por fuera no se diferencian mucho de unas gafas de moda corrientes. Los principales componentes electrónicos se sitúan en la montura y las patillas, y el peso ronda entre 39.6 y 43.9g según el modelo. Hay 16 productos en total. Para usar la AI basta con mantener pulsado el panel táctil de la patilla o decir ‘Hey Gemini’."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
-                "cap": "En la presentación previa de Gentle Monster Intelligent Eyewear celebrada el día 8 en Seongsu-dong, Seongdong-gu (Seúl), un periodista prueba la función de interpretación en tiempo real con un empleado argentino."
+                "x": "“No hay duda de que las capacidades agénticas que estamos aportando —y el razonamiento más profundo que llega a Alexa en el hogar— ahora deben trasladarse al razonamiento más profundo y a las capacidades agénticas en el bolsillo”, dijo Panay. “Nuestros clientes lo piden. Lo quieren”."
               },
               {
                 "t": "p",
-                "x": "Cuando un empleado argentino que llevaba las gafas inteligentes habló en español, la traducción al coreano sonó por los altavoces de las gafas."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
-                "cap": "Un periodista con las gafas AI consulta información sobre los alimentos expuestos."
+                "x": "No llegó a confirmar un teléfono inteligente, pero fue más explícito sobre las gafas inteligentes, que Amazon no lanza desde la tercera generación de Echo Frames en 2023: “No estoy aquí diciendo que no vayamos a hacer gafas”. Alexa+, la versión de Alexa por suscripción con AI generativa, está hoy en los dispositivos Echo, pero todo apunta a que se extenderá más allá de ellos el próximo año."
               },
               {
                 "t": "p",
-                "x": "Google Gemini reconoce lo que mira el usuario a través de la cámara integrada en las gafas y ofrece información relacionada. Describió un cuadro de un libro de arte y tradujo al coreano una frase en otro idioma escrita en un libro. La explicación sobre el ‘Coloso de Rodas’ se guardó en una nota del teléfono mediante una orden de voz."
-              },
-              {
-                "t": "p",
-                "x": "Al empezar a grabar con la cámara de 12 millones de píxeles se enciende un indicador frontal, y cuando Gemini reconoce la escena también puede ocultar automáticamente el rostro de otras personas. A partir del día 10, Gentle Monster ofrecerá programas de prueba en 5 tiendas de Corea, entre ellas la de Seongsu, e iniciará la venta oficial. El precio en Corea va de 650,000 a 700,000 wones según el modelo."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
-                "cap": "Gentle Monster Intelligent Eyewear."
+                "x": "Panay dijo que la gente habla con Alexa+ entre dos y tres veces más y compra el triple. Pero el mercado de gadgets móviles de AI aún es incipiente y, en el informe de enero de Circana, el 35 por ciento de los adultos de EE. UU. (US) dijo no tener interés en contar con AI en sus dispositivos, lo que hace mucho más difícil vender un dispositivo móvil con Alexa+."
               }
             ]
           }
@@ -515,189 +315,165 @@
       }
     },
     {
-      "id": "rivian-claude-openai-voice",
+      "id": "google-eyewear-us-onsale",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Rivian, Claude\nGPT-Live도 EVs에",
-      "body": "Rivian이 EVs에 Claude·GPT-Live를 넣고 RAP1을 양산한다.",
-      "mini_headline": "Rivian EVs에 Claude 탑재",
+      "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
+      "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매에 들어갔다.",
+      "mini_headline": "Gemini 아이웨어 판매 시작",
       "tool": "Gadgets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+            "t": "video",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
           },
           {
             "t": "p",
-            "x": "자동차 회사들이 앞다퉈 차에 AI 기능을 넣는 가운데 Rivian은 업계에서 가장 이름난 OpenAI와 Anthropic을 끌어들였다. 회사는 오늘 OpenAI의 GPT-Live 음성 모델과 Anthropic의 Claude를 자사 Rivian Intelligence 소프트웨어 플랫폼에 통합한다고 발표했다."
+            "x": "Samsung과 함께 만든 Google의 지능형 아이웨어를 오늘부터 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini가 들어간 이 안경으로 70개 이상 언어 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 이용한다."
           },
           {
             "t": "p",
-            "x": "운전자는 Claude와 자연스럽게 대화하면서 업무 메시지를 요약해 보내거나 디지털 장바구니에 식료품을 담고 주말 활동을 계획하는 등 생산성 작업과 일상 용무를 처리할 수 있다. Rivian의 음성 비서는 더 매끄러운 대화형 요청을 GPT-Live로 처리한다. 새로 들어가는 Starbucks 연동을 쓰면 음성으로 커피도 주문할 수 있다."
+            "x": "써 볼 만한 기능은 10가지다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 튼다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내도 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정하고 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
           },
           {
             "t": "p",
-            "x": "자체 개발한 RAP1(Rivian Autonomy Processor) 칩도 양산에 들어갔다고 Rivian은 밝혔다. 회사 추산으로 이 칩의 뉴럴 엔진은 초당 800조 회 연산(TOPS)을 처리하고, 3세대 컴퓨트 모듈은 데이터 희소성을 활용해 1,600 INT8 TOPS에 이른다."
-          },
-          {
-            "t": "p",
-            "x": "새 칩은 이미 직원 차량에서 시험 중이며 2027년에는 고객 차량에 적용할 계획이다. STAR Inference Card는 RAP1 실리콘을 데이터센터 서버 랙에 바로 넣어 자율주행 엣지 케이스를 학습·검증하는 1:1 테스트 환경을 만든다."
+            "x": "내년에는 쓸모 있는 기능이 더 붙는다. U.S.와 한국에서 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Rivian brings Claude and\nGPT-Live voice to its EVs",
-          "body": "Rivian will add Claude and OpenAI's GPT-Live voice model to its EVs, and its RAP1 AI chip is now in volume production.",
-          "mini_headline": "Rivian adds Claude to EVs",
+          "headline": "Google's Gemini eyewear\ngoes on sale in the US",
+          "body": "Intelligent eyewear from Gentle Monster and Warby Parker goes on sale in the US with 10 hands-free Gemini features.",
+          "mini_headline": "Gemini eyewear on sale",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry’s biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs’ models — OpenAI’s GPT-Live voice model and Anthropic’s Claude — into its Rivian Intelligence software platform."
+                "x": "Starting today, you can buy our intelligent eyewear online and in retail stores at Gentle Monster and Warby Parker, built in collaboration with Samsung. With Gemini built in, these frames give you hands-free assistance with live translation across more than 70 languages, turn-by-turn directions, and spoken notifications."
               },
               {
                 "t": "p",
-                "x": "Drivers will be able to speak naturally with Claude to handle productivity tasks and everyday errands, such as summarizing and sending work messages, adding groceries to a digital cart, or planning weekend activities. Rivian’s voice-activated assistant will use GPT-Live for more fluid, conversational requests, and a new Starbucks integration will let drivers order coffee by voice."
+                "x": "Here are 10 things to try: ask Gemini for help with “Hey, Gemini…” or show it what you’re looking at through the built-in camera; get live translation in your ear, powered by Google Translate; play music from YouTube Music, Spotify or Apple Music through open-ear speakers; get answers tailored to you with Personal Intelligence; capture photos with the 12-megapixel camera and record video in 3K or 2K HDR; get Google Maps directions in your ear (NAVER Maps and TMap in South Korea); set reminders and plans; take calls; hear spoken notifications (beta); and connect apps like Audible, Uber and Calm or control the glasses with a Wear OS watch."
               },
               {
                 "t": "p",
-                "x": "Rivian also announced that its custom RAP1 (Rivian Autonomy Processor) chip has entered volume production. Rivian estimates the chip’s neural engine can perform 800 trillion operations per second (TOPS), while its third-generation compute module reaches 1,600 INT8 TOPS by leveraging data sparsity."
-              },
-              {
-                "t": "p",
-                "x": "Rivian is already testing the new chip in employee vehicles and plans to roll it out to customers in 2027. Its STAR Inference Card places RAP1 silicon directly into data-center server racks, creating a 1:1 testing environment to train and validate autonomous driving edge cases."
+                "x": "More helpful features are on the way next year. Available in the U.S. and Korea."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Rivian, Claude\nGPT-Live도 EVs에",
-          "body": "Rivian이 EVs에 Claude·GPT-Live를 넣고 RAP1을 양산한다.",
-          "mini_headline": "Rivian EVs에 Claude 탑재",
+          "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
+          "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매에 들어갔다.",
+          "mini_headline": "Gemini 아이웨어 판매 시작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "자동차 회사들이 앞다퉈 차에 AI 기능을 넣는 가운데 Rivian은 업계에서 가장 이름난 OpenAI와 Anthropic을 끌어들였다. 회사는 오늘 OpenAI의 GPT-Live 음성 모델과 Anthropic의 Claude를 자사 Rivian Intelligence 소프트웨어 플랫폼에 통합한다고 발표했다."
+                "x": "Samsung과 함께 만든 Google의 지능형 아이웨어를 오늘부터 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini가 들어간 이 안경으로 70개 이상 언어 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 이용한다."
               },
               {
                 "t": "p",
-                "x": "운전자는 Claude와 자연스럽게 대화하면서 업무 메시지를 요약해 보내거나 디지털 장바구니에 식료품을 담고 주말 활동을 계획하는 등 생산성 작업과 일상 용무를 처리할 수 있다. Rivian의 음성 비서는 더 매끄러운 대화형 요청을 GPT-Live로 처리한다. 새로 들어가는 Starbucks 연동을 쓰면 음성으로 커피도 주문할 수 있다."
+                "x": "써 볼 만한 기능은 10가지다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 튼다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내도 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정하고 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
               },
               {
                 "t": "p",
-                "x": "자체 개발한 RAP1(Rivian Autonomy Processor) 칩도 양산에 들어갔다고 Rivian은 밝혔다. 회사 추산으로 이 칩의 뉴럴 엔진은 초당 800조 회 연산(TOPS)을 처리하고, 3세대 컴퓨트 모듈은 데이터 희소성을 활용해 1,600 INT8 TOPS에 이른다."
-              },
-              {
-                "t": "p",
-                "x": "새 칩은 이미 직원 차량에서 시험 중이며 2027년에는 고객 차량에 적용할 계획이다. STAR Inference Card는 RAP1 실리콘을 데이터센터 서버 랙에 바로 넣어 자율주행 엣지 케이스를 학습·검증하는 1:1 테스트 환경을 만든다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Rivian、Claudeと\nGPT-LiveをEVsに",
-          "body": "RivianはEVsにClaudeとOpenAIのGPT-Liveを載せRAP1を量産する。",
-          "mini_headline": "RivianのEVsにClaude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "自動車メーカー各社が車両へのAI機能搭載を急ぐなか、Rivianは業界の最大手であるOpenAIとAnthropicを取り込む。同社は本日、両AI研究所のモデル、すなわちOpenAIのGPT-Live音声モデルとAnthropicのClaudeを、自社のRivian Intelligenceソフトウェアプラットフォームに統合すると発表した。"
-              },
-              {
-                "t": "p",
-                "x": "ドライバーはClaudeと自然に会話し、仕事のメッセージの要約と送信、デジタルカートへの食料品の追加、週末の予定づくりといった生産性タスクや日々の用事をこなせる。Rivianの音声アシスタントは、より滑らかな対話型のリクエストにGPT-Liveを使い、新たなStarbucks連携により音声でコーヒーを注文できるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "Rivianは独自開発のRAP1（Rivian Autonomy Processor）チップが量産に入ったことも明らかにした。同社の見積もりでは、このチップのニューラルエンジンは毎秒800兆回の演算（TOPS）が可能で、第三世代のコンピュートモジュールはデータのスパース性を活用して1,600 INT8 TOPSに達する。"
-              },
-              {
-                "t": "p",
-                "x": "Rivianはすでに従業員の車両で新チップを試験しており、2027年に顧客向けに展開する計画だ。STAR Inference CardはRAP1のシリコンをデータセンターのサーバーラックに直接組み込み、自動運転のエッジケースを学習・検証するための1:1のテスト環境をつくる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Rivian接入Claude\nEVs也搭载GPT-Live",
-          "body": "Rivian将为EVs引入Claude与OpenAI的GPT-Live，RAP1芯片已量产。",
-          "mini_headline": "Rivian EVs引入Claude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "在汽车厂商竞相为车辆加入AI功能之际，Rivian引入了业内最有分量的两家公司：OpenAI和Anthropic。该公司今天宣布，将把这两家AI实验室的模型——OpenAI的GPT-Live语音模型和Anthropic的Claude——整合进自家的Rivian Intelligence软件平台。"
-              },
-              {
-                "t": "p",
-                "x": "驾驶者可以与Claude自然对话，处理生产力任务和日常事务，例如总结并发送工作消息、把食品加入数字购物车或规划周末活动。Rivian的语音助手将用GPT-Live处理更流畅的对话式请求，新的Starbucks集成还能让驾驶者用语音点咖啡。"
-              },
-              {
-                "t": "p",
-                "x": "Rivian还宣布，其自研的RAP1（Rivian Autonomy Processor）芯片已进入量产。Rivian估计，该芯片的神经网络引擎每秒可执行800万亿次运算（TOPS），而其第三代计算模块借助数据稀疏性可达到1,600 INT8 TOPS。"
-              },
-              {
-                "t": "p",
-                "x": "Rivian已在员工车辆上测试这款新芯片，并计划于2027年向客户推出。其STAR Inference Card将RAP1芯片直接装入数据中心服务器机架，构建1:1的测试环境，用于训练和验证自动驾驶的边缘场景。"
+                "x": "내년에는 쓸모 있는 기능이 더 붙는다. U.S.와 한국에서 쓸 수 있다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Rivian lleva Claude y\nla voz GPT-Live a sus EVs",
-          "body": "Rivian añadirá a sus EVs Claude y GPT-Live, la voz de OpenAI, y su chip RAP1 AI ya se produce en serie.",
-          "mini_headline": "Rivian suma Claude a sus EVs",
+          "headline": "Las gafas Gemini de Google\nya se venden en EE. UU. (US)",
+          "body": "Las gafas de Gentle Monster y Warby Parker salen a la venta en EE. UU. (US) con 10 funciones manos libres de Gemini.",
+          "mini_headline": "Gafas Gemini a la venta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "Mientras los fabricantes de automóviles se apresuran a añadir funciones de AI a sus vehículos, Rivian incorpora a algunos de los nombres más grandes del sector: OpenAI y Anthropic. La compañía anunció hoy que integrará los modelos de ambos laboratorios de AI —el modelo de voz GPT-Live de OpenAI y Claude de Anthropic— en su plataforma de software Rivian Intelligence."
+                "x": "Desde hoy se pueden comprar en línea y en las tiendas de Gentle Monster y Warby Parker nuestras gafas inteligentes, desarrolladas en colaboración con Samsung. Con Gemini integrado, estas monturas ofrecen asistencia manos libres con traducción en vivo en más de 70 idiomas, indicaciones paso a paso y notificaciones habladas."
               },
               {
                 "t": "p",
-                "x": "Los conductores podrán hablar con naturalidad con Claude para resolver tareas de productividad y gestiones cotidianas, como resumir y enviar mensajes de trabajo, añadir comestibles a un carrito digital o planificar actividades para el fin de semana. El asistente de voz de Rivian usará GPT-Live para peticiones más fluidas y conversacionales, y una nueva integración con Starbucks permitirá a los conductores pedir café por voz."
+                "x": "Estas son 10 cosas para probar: pedir ayuda a Gemini con “Hey, Gemini…” o mostrarle lo que se está viendo con la cámara integrada; recibir traducción en vivo al oído, con tecnología de Google Translate; reproducir música de YouTube Music, Spotify o Apple Music a través de altavoces abiertos; obtener respuestas personalizadas con Personal Intelligence; tomar fotos con la cámara de 12 megapíxeles y grabar video en 3K o 2K HDR; recibir indicaciones de Google Maps al oído (NAVER Maps y TMap en Corea del Sur); configurar recordatorios y planes; atender llamadas; escuchar notificaciones habladas (beta); y conectar apps como Audible, Uber y Calm o controlar las gafas con un reloj Wear OS."
               },
               {
                 "t": "p",
-                "x": "Rivian también anunció que su chip propio RAP1 (Rivian Autonomy Processor) ha entrado en producción en serie. Rivian calcula que el motor neuronal del chip puede realizar 800 billones de operaciones por segundo (TOPS), mientras que su módulo de cómputo de tercera generación alcanza 1,600 INT8 TOPS gracias a la dispersión de datos."
+                "x": "El próximo año llegarán más funciones útiles. Disponible en EE. UU. (U.S.) y Corea."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleのGemini\n眼鏡がUSで発売",
+          "body": "Gentle MonsterとWarby Parkerの10機能付き眼鏡がUSで発売された。",
+          "mini_headline": "Gemini眼鏡が発売",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "Rivian ya prueba el nuevo chip en vehículos de sus empleados y prevé ofrecerlo a los clientes en 2027. Su STAR Inference Card coloca el silicio RAP1 directamente en racks de servidores de centros de datos y crea un entorno de pruebas 1:1 para entrenar y validar casos límite de conducción autónoma."
+                "x": "本日から、Samsungと共同開発したインテリジェント眼鏡を、Gentle MonsterとWarby Parkerのオンラインストアと実店舗で購入できる。Geminiを内蔵したこのフレームは、70以上の言語に対応するライブ翻訳、ターンバイターンの道案内、音声通知をハンズフリーで提供する。"
+              },
+              {
+                "t": "p",
+                "x": "試したい10のこと。「Hey, Gemini…」とGeminiに助けを求めるか、内蔵カメラで見ているものを見せる。Google Translateによるライブ翻訳を耳元で聞く。オープンイヤー型スピーカーでYouTube Music、Spotify、Apple Musicの音楽を再生する。Personal Intelligenceで自分に合わせた回答を得る。12メガピクセルのカメラで写真を撮り、3K または 2K HDRで動画を録画する。Google Mapsの道案内を耳元で聞く（韓国ではNAVER MapsとTMap）。リマインダーや予定を設定する。通話する。音声通知を聞く（ベータ版）。Audible、Uber、Calmなどのアプリと連携するか、Wear OSウォッチで眼鏡を操作する。"
+              },
+              {
+                "t": "p",
+                "x": "来年にはさらに便利な機能が加わる予定だ。U.S.（米国）と韓国で提供される。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google的Gemini\n眼镜在US开售",
+          "body": "Gentle Monster与Warby Parker眼镜在US开售，具备10项免提功能。",
+          "mini_headline": "Gemini眼镜开售",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "即日起，与Samsung合作打造的智能眼镜可在Gentle Monster和Warby Parker的线上及线下门店购买。这些镜框内置Gemini，可免提提供覆盖70多种语言的实时翻译、逐向导航和语音通知。"
+              },
+              {
+                "t": "p",
+                "x": "可以尝试的10件事：用“Hey, Gemini…”向Gemini求助，或通过内置摄像头让它看到你眼前的事物；在耳边收听由Google Translate驱动的实时翻译；通过开放式扬声器播放YouTube Music、Spotify或Apple Music的音乐；借助Personal Intelligence获得为你量身定制的回答；用12-megapixel 摄像头拍照，并录制3K 或 2K HDR视频；在耳边收听Google Maps导航（在韩国为NAVER Maps和TMap）；设置提醒和计划；接听电话；收听语音通知（测试版）；连接Audible、Uber和Calm等应用，或用Wear OS手表控制眼镜。"
+              },
+              {
+                "t": "p",
+                "x": "更多实用功能将于明年推出。目前在U.S.（美国）和韩国提供。"
               }
             ]
           }
@@ -705,121 +481,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Rivian, Claude\nGPT-Live도 EVs에",
-          "body": "Rivian EVs에 Claude·OpenAI GPT-Live, RAP1을 싣는다.",
-          "mini_headline": "Rivian EVs에 Claude 탑재",
+          "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
+          "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매를 시작했다.",
+          "mini_headline": "Gemini 아이웨어 판매 시작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "자동차 회사들이 앞다퉈 차량에 AI 기능을 넣는 가운데, Rivian은 업계에서 가장 큰 이름인 OpenAI와 Anthropic을 끌어들였다. 회사는 오늘 두 AI 연구소의 모델, 즉 OpenAI의 GPT-Live 음성 모델과 Anthropic의 Claude를 자사 Rivian Intelligence 소프트웨어 플랫폼에 통합한다고 발표했다."
+                "x": "오늘부터 Samsung과 협업해 만든 Google의 지능형 아이웨어를 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini를 내장한 이 안경은 70개 이상 언어의 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 제공한다."
               },
               {
                 "t": "p",
-                "x": "운전자는 Claude와 자연스럽게 대화하며 업무 메시지 요약·전송, 디지털 장바구니에 식료품 담기, 주말 활동 계획 같은 생산성 작업과 일상 용무를 처리할 수 있다. Rivian의 음성 비서는 더 매끄러운 대화형 요청에 GPT-Live를 쓰고, 새로 들어가는 Starbucks 연동으로 운전자는 음성으로 커피를 주문할 수 있다."
+                "x": "써 볼 만한 기능 10가지는 다음과 같다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 재생한다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내를 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정한다. 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
               },
               {
                 "t": "p",
-                "x": "Rivian은 자체 개발한 RAP1(Rivian Autonomy Processor) 칩이 양산에 들어갔다고도 밝혔다. Rivian은 이 칩의 뉴럴 엔진이 초당 800조 회 연산(TOPS)을 할 수 있다고 추산하며, 세 번째 세대 컴퓨트 모듈은 데이터 희소성을 활용해 1,600 INT8 TOPS에 이른다."
-              },
-              {
-                "t": "p",
-                "x": "Rivian은 이미 직원 차량에서 새 칩을 시험하고 있으며 2027년 고객 차량에 적용할 계획이다. STAR Inference Card는 RAP1 실리콘을 데이터센터 서버 랙에 직접 넣어, 자율주행 엣지 케이스를 학습·검증하는 1:1 테스트 환경을 만든다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Rivian、Claudeと\nGPT-LiveをEVsに",
-          "body": "RivianはEVsにClaudeとOpenAIのGPT-Liveを載せRAP1を量産する。",
-          "mini_headline": "RivianのEVsにClaude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "自動車メーカー各社が車両へのAI機能搭載を急ぐなか、Rivianは業界の最大手であるOpenAIとAnthropicを取り込む。同社は本日、両AI研究所のモデル、すなわちOpenAIのGPT-Live音声モデルとAnthropicのClaudeを、自社のRivian Intelligenceソフトウェアプラットフォームに統合すると発表した。"
-              },
-              {
-                "t": "p",
-                "x": "ドライバーはClaudeと自然に会話し、仕事のメッセージの要約と送信、デジタルカートへの食料品の追加、週末の予定づくりといった生産性タスクや日々の用事をこなせる。Rivianの音声アシスタントは、より滑らかな対話型のリクエストにGPT-Liveを使い、新たなStarbucks連携により音声でコーヒーを注文できるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "Rivianは独自開発のRAP1（Rivian Autonomy Processor）チップが量産に入ったことも明らかにした。同社の見積もりでは、このチップのニューラルエンジンは毎秒800兆回の演算（TOPS）が可能で、第三世代のコンピュートモジュールはデータのスパース性を活用して1,600 INT8 TOPSに達する。"
-              },
-              {
-                "t": "p",
-                "x": "Rivianはすでに従業員の車両で新チップを試験しており、2027年に顧客向けに展開する計画だ。STAR Inference CardはRAP1のシリコンをデータセンターのサーバーラックに直接組み込み、自動運転のエッジケースを学習・検証するための1:1のテスト環境をつくる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Rivian接入Claude\nEVs也搭载GPT-Live",
-          "body": "Rivian将为EVs引入Claude与OpenAI的GPT-Live，RAP1芯片已量产。",
-          "mini_headline": "Rivian EVs引入Claude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "在汽车厂商竞相为车辆加入AI功能之际，Rivian引入了业内最有分量的两家公司：OpenAI和Anthropic。该公司今天宣布，将把这两家AI实验室的模型——OpenAI的GPT-Live语音模型和Anthropic的Claude——整合进自家的Rivian Intelligence软件平台。"
-              },
-              {
-                "t": "p",
-                "x": "驾驶者可以与Claude自然对话，处理生产力任务和日常事务，例如总结并发送工作消息、把食品加入数字购物车或规划周末活动。Rivian的语音助手将用GPT-Live处理更流畅的对话式请求，新的Starbucks集成还能让驾驶者用语音点咖啡。"
-              },
-              {
-                "t": "p",
-                "x": "Rivian还宣布，其自研的RAP1（Rivian Autonomy Processor）芯片已进入量产。Rivian估计，该芯片的神经网络引擎每秒可执行800万亿次运算（TOPS），而其第三代计算模块借助数据稀疏性可达到1,600 INT8 TOPS。"
-              },
-              {
-                "t": "p",
-                "x": "Rivian已在员工车辆上测试这款新芯片，并计划于2027年向客户推出。其STAR Inference Card将RAP1芯片直接装入数据中心服务器机架，构建1:1的测试环境，用于训练和验证自动驾驶的边缘场景。"
+                "x": "내년에는 더 유용한 기능이 추가된다. U.S.와 한국에서 이용할 수 있다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Rivian lleva Claude y\nla voz GPT-Live a sus EVs",
-          "body": "Rivian añadirá a sus EVs Claude y GPT-Live, la voz de OpenAI, y su chip RAP1 AI ya se produce en serie.",
-          "mini_headline": "Rivian suma Claude a sus EVs",
+          "headline": "Las gafas Gemini de Google\nya se venden en EE. UU. (US)",
+          "body": "Las gafas de Gentle Monster y Warby Parker salen a la venta en EE. UU. (US) con 10 funciones manos libres de Gemini.",
+          "mini_headline": "Gafas Gemini a la venta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "Mientras los fabricantes de automóviles se apresuran a añadir funciones de AI a sus vehículos, Rivian incorpora a algunos de los nombres más grandes del sector: OpenAI y Anthropic. La compañía anunció hoy que integrará los modelos de ambos laboratorios de AI —el modelo de voz GPT-Live de OpenAI y Claude de Anthropic— en su plataforma de software Rivian Intelligence."
+                "x": "Desde hoy se pueden comprar en línea y en las tiendas de Gentle Monster y Warby Parker nuestras gafas inteligentes, desarrolladas en colaboración con Samsung. Con Gemini integrado, estas monturas ofrecen asistencia manos libres con traducción en vivo en más de 70 idiomas, indicaciones paso a paso y notificaciones habladas."
               },
               {
                 "t": "p",
-                "x": "Los conductores podrán hablar con naturalidad con Claude para resolver tareas de productividad y gestiones cotidianas, como resumir y enviar mensajes de trabajo, añadir comestibles a un carrito digital o planificar actividades para el fin de semana. El asistente de voz de Rivian usará GPT-Live para peticiones más fluidas y conversacionales, y una nueva integración con Starbucks permitirá a los conductores pedir café por voz."
+                "x": "Estas son 10 cosas para probar: pedir ayuda a Gemini con “Hey, Gemini…” o mostrarle lo que se está viendo con la cámara integrada; recibir traducción en vivo al oído, con tecnología de Google Translate; reproducir música de YouTube Music, Spotify o Apple Music a través de altavoces abiertos; obtener respuestas personalizadas con Personal Intelligence; tomar fotos con la cámara de 12 megapíxeles y grabar video en 3K o 2K HDR; recibir indicaciones de Google Maps al oído (NAVER Maps y TMap en Corea del Sur); configurar recordatorios y planes; atender llamadas; escuchar notificaciones habladas (beta); y conectar apps como Audible, Uber y Calm o controlar las gafas con un reloj Wear OS."
               },
               {
                 "t": "p",
-                "x": "Rivian también anunció que su chip propio RAP1 (Rivian Autonomy Processor) ha entrado en producción en serie. Rivian calcula que el motor neuronal del chip puede realizar 800 billones de operaciones por segundo (TOPS), mientras que su módulo de cómputo de tercera generación alcanza 1,600 INT8 TOPS gracias a la dispersión de datos."
+                "x": "El próximo año llegarán más funciones útiles. Disponible en EE. UU. (U.S.) y Corea."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleのGemini\n眼鏡がUSで発売",
+          "body": "Gentle MonsterとWarby Parkerの10機能付き眼鏡がUSで発売された。",
+          "mini_headline": "Gemini眼鏡が発売",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
               },
               {
                 "t": "p",
-                "x": "Rivian ya prueba el nuevo chip en vehículos de sus empleados y prevé ofrecerlo a los clientes en 2027. Su STAR Inference Card coloca el silicio RAP1 directamente en racks de servidores de centros de datos y crea un entorno de pruebas 1:1 para entrenar y validar casos límite de conducción autónoma."
+                "x": "本日から、Samsungと共同開発したインテリジェント眼鏡を、Gentle MonsterとWarby Parkerのオンラインストアと実店舗で購入できる。Geminiを内蔵したこのフレームは、70以上の言語に対応するライブ翻訳、ターンバイターンの道案内、音声通知をハンズフリーで提供する。"
+              },
+              {
+                "t": "p",
+                "x": "試したい10のこと。「Hey, Gemini…」とGeminiに助けを求めるか、内蔵カメラで見ているものを見せる。Google Translateによるライブ翻訳を耳元で聞く。オープンイヤー型スピーカーでYouTube Music、Spotify、Apple Musicの音楽を再生する。Personal Intelligenceで自分に合わせた回答を得る。12メガピクセルのカメラで写真を撮り、3K または 2K HDRで動画を録画する。Google Mapsの道案内を耳元で聞く（韓国ではNAVER MapsとTMap）。リマインダーや予定を設定する。通話する。音声通知を聞く（ベータ版）。Audible、Uber、Calmなどのアプリと連携するか、Wear OSウォッチで眼鏡を操作する。"
+              },
+              {
+                "t": "p",
+                "x": "来年にはさらに便利な機能が加わる予定だ。U.S.（米国）と韓国で提供される。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google的Gemini\n眼镜在US开售",
+          "body": "Gentle Monster与Warby Parker眼镜在US开售，具备10项免提功能。",
+          "mini_headline": "Gemini眼镜开售",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "即日起，与Samsung合作打造的智能眼镜可在Gentle Monster和Warby Parker的线上及线下门店购买。这些镜框内置Gemini，可免提提供覆盖70多种语言的实时翻译、逐向导航和语音通知。"
+              },
+              {
+                "t": "p",
+                "x": "可以尝试的10件事：用“Hey, Gemini…”向Gemini求助，或通过内置摄像头让它看到你眼前的事物；在耳边收听由Google Translate驱动的实时翻译；通过开放式扬声器播放YouTube Music、Spotify或Apple Music的音乐；借助Personal Intelligence获得为你量身定制的回答；用12-megapixel 摄像头拍照，并录制3K 或 2K HDR视频；在耳边收听Google Maps导航（在韩国为NAVER Maps和TMap）；设置提醒和计划；接听电话；收听语音通知（测试版）；连接Audible、Uber和Calm等应用，或用Wear OS手表控制眼镜。"
+              },
+              {
+                "t": "p",
+                "x": "更多实用功能将于明年推出。目前在U.S.（美国）和韩国提供。"
               }
             ]
           }
@@ -827,255 +587,273 @@
       }
     },
     {
-      "id": "hp-elitepad-ai-tablet",
+      "id": "xiaomi-glasses-pro-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "HP ElitePad 부활\nAI-first 태블릿",
-      "body": "HP가 Amplify에서 AI-first ElitePad와 LLMs용 기기를 냈다.",
-      "mini_headline": "HP ElitePad 부활",
+      "headline": "AI Glasses Pro\nXiaomi 2,799위안",
+      "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
+      "mini_headline": "Xiaomi AI Glasses Pro",
       "tool": "Gadgets",
-      "source": "CNET",
-      "url": "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
+      "source": "Gizmochina",
+      "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-            "cap": "깔끔한 흰 테이블에 놓인 HP ElitePad G2i 태블릿 옆모습."
+            "t": "p",
+            "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
           },
           {
             "t": "p",
-            "x": "HP가 수요일 Amplify 콘퍼런스에서 신제품을 대거 내놨다. AI 소프트웨어와 고성능 PCs에 무게를 뒀고, 가격은 아직 공개되지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "ElitePad 1000 G2가 나온 지 10년이 넘었다. HP의 비즈니스 태블릿 라인업이 13-inch ElitePad G2i로 돌아온다. HP는 Intel Core Ultra 실리콘과 베이퍼 챔버 냉각을 갖춰 이동하면서 AI-assisted 워크플로를 돌리기에 알맞다고 내세운다. 스마트 펜과 키보드 케이스를 연결할 수 있고 험한 현장용 필드 케이스도 있다."
+            "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서 덕분에 빛을 69% 더 받아들인다. 4K 영상 외에 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정도 지원한다."
           },
           {
             "t": "img",
-            "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-            "cap": "HP EliteBook X G3i(오른쪽)와 2-in-1 모델인 EliteBook X Flip G3i(왼쪽)."
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+            "cap": "Xiaomi AI Glasses Pro 디자인"
           },
           {
             "t": "p",
-            "x": "14-inch EliteBook X G3i는 기업이 에이전트형 AI 소프트웨어를 처음 들이기 좋은 제품으로, 새 HP Wolf AI 샌드박싱 보안 소프트웨어를 얹었다. 컨버터블인 EliteBook X Flip G3i도 사양이 거의 같다."
+            "x": "디자인은 D자형(D-shaped) 사각형과 더 작은 반원형 두 가지다. 둘 다 프레임이 곡면이라 얼굴에 밀착된다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+          },
+          {
+            "t": "p",
+            "x": "시선 추적 장치는 작은 코받침 안에 있다. 적외선 조명과 초소형 고속 카메라로 착용자의 시선을 따라간다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
           },
           {
             "t": "img",
-            "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-            "cap": "HP ZBook Ultra G3a(왼쪽)와 HP Z2 Mini G3(오른쪽)."
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+            "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
           },
           {
             "t": "p",
-            "x": "14-inch AMD-based ZBook Ultra G3a 워크스테이션은 RAM을 최대 192GB까지 담는다. AI를 많이 쓰는 사용자가 여러 LLMs를 로컬에서 돌리도록 설계했다. HP의 새 Dynamic Compute 소프트웨어를 쓰면 여러 AI 에이전트를 돌리는 사용자가 무거운 작업을 로컬 컴퓨터 여러 대에 나눠 맡길 수 있다."
+            "x": "덕분에 메뉴 번역 같은 기능도 쓸 수 있다. 홍채 결제도 더했는데, Xiaomi는 금융급 보안을 갖췄다고 설명한다. 음성 명령으로 다른 Xiaomi 기기도 제어한다. Dolby 사운드를 지원하고 한 번 충전하면 최대 16시간 간다."
+          },
+          {
+            "t": "p",
+            "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "HP brings back the ElitePad\nas an AI-first tablet",
-          "body": "At Amplify, HP revived the ElitePad as an AI-first business tablet and unveiled hardware for running local LLMs.",
-          "mini_headline": "HP revives the ElitePad",
+          "headline": "Xiaomi AI Glasses Pro\nlaunch at 2,799 yuan",
+          "body": "Xiaomi's AI Glasses Pro launches at 2,799 yuan with 4K recording, eye tracking, iris payments and a 16-hour battery.",
+          "mini_headline": "Xiaomi AI Glasses Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "Side view of the HP ElitePad G2i tablet on a sterile white table."
+                "t": "p",
+                "x": "Xiaomi has launched the AI Glasses Pro in China with 4K video recording, eye tracking, and iris-based payments in its smart eyewear lineup."
               },
               {
                 "t": "p",
-                "x": "HP announced a bevy of new releases at its Amplify conference on Wednesday, with a heavy focus on AI software and power-intensive PCs. Pricing information isn't available yet."
-              },
-              {
-                "t": "p",
-                "x": "It’s been more than a decade since the ElitePad 1000 G2 was released. Now HP’s business tablet lineup is being resurrected with the 13-inch ElitePad G2i. HP touts that Intel Core Ultra silicon and vapor chamber cooling make it a viable on-the-go option for AI-assisted workflows. It has smart pen and keyboard case connectivity, plus a field case for rugged environments."
+                "x": "Xiaomi is pitching the glasses as a wearable first-person camera for vlogging. They use a new 1/2.76-inch sensor that captures 69% more light, according to the company. Along with 4K video, the camera supports 120fps slow-motion recording, dynamic photos, time-lapse clips, and AI stabilization."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "The HP EliteBook X G3i (right) and its 2-in-1 counterpart, the EliteBook X Flip G3i (left)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Pro Design"
               },
               {
                 "t": "p",
-                "x": "The 14-inch EliteBook X G3i is positioned as a business-friendly entry point for agentic AI software and gets the new HP Wolf AI sandboxing security software. A convertible EliteBook X Flip G3i has nearly identical specs."
+                "x": "You can choose between a D-shaped square design and a smaller semi-circular option. Both have curved frames that sit close to the face. The available colors are classic black, piano black, and transparent brown."
+              },
+              {
+                "t": "p",
+                "x": "The eye-tracking system is built into the compact nose pad. It combines an infrared light with a tiny high-speed camera to track where the wearer is looking. Xiaomi claims the glasses have a recognition error of less than 1.5 degrees when viewing an object from one meter away."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "The HP ZBook Ultra G3a (left) and the HP Z2 Mini G3 (right)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro Launch Specs Price"
               },
               {
                 "t": "p",
-                "x": "The 14-inch AMD-based ZBook Ultra G3a workstation includes up to 192GB of RAM and is designed to let intensive AI users run multiple LLMs locally. HP’s new Dynamic Compute software lets people running multiple AI agents distribute demanding tasks across local computers."
+                "x": "This also enables features such as menu translation. Xiaomi has added iris-based payments, which it describes as having financial-grade security. Voice commands can also control other Xiaomi devices. The glasses support Dolby sound and can run for up to 16 hours on a single charge."
+              },
+              {
+                "t": "p",
+                "x": "The Xiaomi AI Glasses Pro retails at 2,799 yuan (around $420) in China. Xiaomi has not announced a global release for the Pro model."
               }
             ]
           }
         },
         "ko": {
-          "headline": "HP ElitePad 부활\nAI-first 태블릿",
-          "body": "HP가 Amplify에서 AI-first ElitePad와 LLMs용 기기를 냈다.",
-          "mini_headline": "HP ElitePad 부활",
+          "headline": "AI Glasses Pro\nXiaomi 2,799위안",
+          "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
+          "mini_headline": "Xiaomi AI Glasses Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "깔끔한 흰 테이블에 놓인 HP ElitePad G2i 태블릿 옆모습."
+                "t": "p",
+                "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
               },
               {
                 "t": "p",
-                "x": "HP가 수요일 Amplify 콘퍼런스에서 신제품을 대거 내놨다. AI 소프트웨어와 고성능 PCs에 무게를 뒀고, 가격은 아직 공개되지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2가 나온 지 10년이 넘었다. HP의 비즈니스 태블릿 라인업이 13-inch ElitePad G2i로 돌아온다. HP는 Intel Core Ultra 실리콘과 베이퍼 챔버 냉각을 갖춰 이동하면서 AI-assisted 워크플로를 돌리기에 알맞다고 내세운다. 스마트 펜과 키보드 케이스를 연결할 수 있고 험한 현장용 필드 케이스도 있다."
+                "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서 덕분에 빛을 69% 더 받아들인다. 4K 영상 외에 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정도 지원한다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i(오른쪽)와 2-in-1 모델인 EliteBook X Flip G3i(왼쪽)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Pro 디자인"
               },
               {
                 "t": "p",
-                "x": "14-inch EliteBook X G3i는 기업이 에이전트형 AI 소프트웨어를 처음 들이기 좋은 제품으로, 새 HP Wolf AI 샌드박싱 보안 소프트웨어를 얹었다. 컨버터블인 EliteBook X Flip G3i도 사양이 거의 같다."
+                "x": "디자인은 D자형(D-shaped) 사각형과 더 작은 반원형 두 가지다. 둘 다 프레임이 곡면이라 얼굴에 밀착된다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+              },
+              {
+                "t": "p",
+                "x": "시선 추적 장치는 작은 코받침 안에 있다. 적외선 조명과 초소형 고속 카메라로 착용자의 시선을 따라간다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a(왼쪽)와 HP Z2 Mini G3(오른쪽)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
               },
               {
                 "t": "p",
-                "x": "14-inch AMD-based ZBook Ultra G3a 워크스테이션은 RAM을 최대 192GB까지 담는다. AI를 많이 쓰는 사용자가 여러 LLMs를 로컬에서 돌리도록 설계했다. HP의 새 Dynamic Compute 소프트웨어를 쓰면 여러 AI 에이전트를 돌리는 사용자가 무거운 작업을 로컬 컴퓨터 여러 대에 나눠 맡길 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "HP ElitePad復活\nAI-firstタブレット",
-          "body": "HPがAmplifyでAI-firstのElitePadを復活、LLMs向け機器も出した。",
-          "mini_headline": "HP、ElitePadを復活",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "無機質な白いテーブルに置かれたHP ElitePad G2iタブレットの側面。"
+                "x": "덕분에 메뉴 번역 같은 기능도 쓸 수 있다. 홍채 결제도 더했는데, Xiaomi는 금융급 보안을 갖췄다고 설명한다. 음성 명령으로 다른 Xiaomi 기기도 제어한다. Dolby 사운드를 지원하고 한 번 충전하면 최대 16시간 간다."
               },
               {
                 "t": "p",
-                "x": "HPは水曜日、Amplifyカンファレンスで多数の新製品を発表した。AIソフトウェアと高負荷処理向けのPCsに重点を置いている。価格情報はまだ明らかになっていない。"
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2の発売から十年以上がたった。今回、HPのビジネス向けタブレットのラインアップが13-inchのElitePad G2iで復活する。HPは、Intel Core Ultraのシリコンとベイパーチャンバー冷却により、外出先でAI-assistedのワークフローに使える選択肢になるとアピールする。スマートペンとキーボードケースに接続でき、過酷な環境向けのフィールドケースも用意する。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i（右）と、その2-in-1版であるEliteBook X Flip G3i（左）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inchのEliteBook X G3iは、エージェント型AIソフトウェアに向けたビジネス向けの入門機と位置づけられ、新しいHP Wolf AIのサンドボックス型セキュリティソフトウェアを搭載する。コンバーチブル型のEliteBook X Flip G3iはほぼ同じ仕様だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a（左）とHP Z2 Mini G3（右）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inchのAMD-basedワークステーションZBook Ultra G3aは最大192GBのRAMを備え、AIを多用するユーザーが複数のLLMsをローカルで動かせるよう設計されている。HPの新しいDynamic Computeソフトウェアは、複数のAIエージェントを動かすユーザーが負荷の高い処理をローカルのコンピューター間で分散できるようにする。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "HP ElitePad回归\n定位AI-first平板",
-          "body": "HP在Amplify上让ElitePad以AI-first平板回归，还发布本地LLMs硬件。",
-          "mini_headline": "HP重启ElitePad",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "放在素白桌面上的HP ElitePad G2i平板侧面。"
-              },
-              {
-                "t": "p",
-                "x": "HP周三在Amplify大会上发布了一系列新品，重点是AI软件和高性能PCs。价格信息尚未公布。"
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2发布至今已有十多年。如今，HP的商务平板产品线以13-inch ElitePad G2i重新回归。HP称，凭借Intel Core Ultra芯片和均热板散热，它是移动中处理AI-assisted工作流的可行选择。它可连接智能笔和键盘保护套，还配有适用于恶劣环境的加固保护套。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i（右）及其2-in-1版本EliteBook X Flip G3i（左）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inch EliteBook X G3i定位为面向智能体AI软件的商务入门机型，并搭载新的HP Wolf AI沙箱安全软件。可翻转的EliteBook X Flip G3i规格几乎相同。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a（左）与HP Z2 Mini G3（右）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inch AMD-based工作站ZBook Ultra G3a最高配备192GB内存（RAM），旨在让重度AI用户在本地运行多个LLMs。HP新的Dynamic Compute软件可让运行多个AI智能体的用户把繁重任务分配到多台本地电脑上。"
+                "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
               }
             ]
           }
         },
         "es": {
-          "headline": "HP recupera la ElitePad\ncomo tableta AI-first",
-          "body": "En Amplify, HP recuperó la ElitePad como tableta empresarial AI-first y presentó hardware para ejecutar LLMs locales.",
-          "mini_headline": "HP recupera la ElitePad",
+          "headline": "Xiaomi lanza AI Glasses Pro\npor 2,799 yuanes",
+          "body": "Xiaomi lanza sus AI Glasses Pro por 2,799 yuanes con 4K, seguimiento ocular, pago por iris y 16 horas de batería.",
+          "mini_headline": "Xiaomi AI Glasses Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "Vista lateral de la tableta HP ElitePad G2i sobre una mesa blanca y despejada."
+                "t": "p",
+                "x": "Xiaomi ha lanzado en China las AI Glasses Pro, que suman grabación de video 4K, seguimiento ocular y pagos mediante el iris a su línea de gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "HP anunció el miércoles una serie de lanzamientos en su conferencia Amplify, con un fuerte enfoque en software de AI y PCs de alto rendimiento. Todavía no hay información de precios."
-              },
-              {
-                "t": "p",
-                "x": "Ha pasado más de una década desde el lanzamiento de la ElitePad 1000 G2. Ahora HP recupera su línea de tabletas empresariales con la ElitePad G2i 13-inch. HP asegura que el procesador Intel Core Ultra y la refrigeración por cámara de vapor la convierten en una opción viable para flujos de trabajo AI-assisted fuera de la oficina. Admite lápiz inteligente y funda con teclado, además de una funda reforzada para entornos exigentes."
+                "x": "Xiaomi presenta las gafas como una cámara en primera persona para hacer vlogs. Según la empresa, usan un nuevo sensor de 1/2.76 pulgadas que capta un 69% más de luz. Además de video 4K, la cámara admite grabación en cámara lenta a 120fps, fotos dinámicas, clips en time-lapse y estabilización por AI."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "El HP EliteBook X G3i (derecha) y su versión 2-in-1, el EliteBook X Flip G3i (izquierda)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Diseño de las Xiaomi AI Glasses Pro"
               },
               {
                 "t": "p",
-                "x": "El EliteBook X G3i 14-inch se presenta como un punto de entrada para empresas al software de AI agéntica e incorpora el nuevo software de seguridad con aislamiento HP Wolf AI. El convertible EliteBook X Flip G3i tiene especificaciones casi idénticas."
+                "x": "Se puede elegir entre un diseño cuadrado en forma de D y una opción semicircular más pequeña. Ambos tienen monturas curvas que se ajustan al rostro. Los colores disponibles son negro clásico, negro piano y marrón transparente."
+              },
+              {
+                "t": "p",
+                "x": "El sistema de seguimiento ocular está integrado en las compactas almohadillas nasales. Combina una luz infrarroja con una diminuta cámara de alta velocidad para seguir hacia dónde mira el usuario. Xiaomi asegura que las gafas tienen un error de reconocimiento inferior a 1.5 grados al mirar un objeto a un metro de distancia."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "El HP ZBook Ultra G3a (izquierda) y el HP Z2 Mini G3 (derecha)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro: especificaciones y precio de lanzamiento"
               },
               {
                 "t": "p",
-                "x": "La estación de trabajo AMD-based ZBook Ultra G3a 14-inch incluye hasta 192GB de RAM y está pensada para que los usuarios intensivos de AI ejecuten varios LLMs en local. El nuevo software Dynamic Compute de HP permite a quienes usan varios agentes de AI repartir las tareas exigentes entre ordenadores locales."
+                "x": "Esto también permite funciones como la traducción de menús. Xiaomi ha añadido pagos mediante el iris, con una seguridad que describe como de nivel financiero. Los comandos de voz también pueden controlar otros dispositivos Xiaomi. Las gafas admiten sonido Dolby y ofrecen hasta 16 horas de uso con una sola carga."
+              },
+              {
+                "t": "p",
+                "x": "Las Xiaomi AI Glasses Pro cuestan 2,799 yuanes (unos $420) en China. Xiaomi no ha anunciado un lanzamiento global del modelo Pro."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "XiaomiのAI眼鏡Pro\n2,799元で発売",
+          "body": "Xiaomi AI Glasses Proが2,799元で発売、4K 録画と虹彩決済対応。",
+          "mini_headline": "Xiaomi AI Glasses Pro",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Xiaomiは中国でAI Glasses Proを発売した。スマート眼鏡のラインアップに、4K 動画撮影、アイトラッキング、虹彩認証による決済を加えた。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomiはこの眼鏡を、vlog向けの装着型一人称カメラとして打ち出している。新しい1/2.76インチセンサーを採用し、同社によれば取り込む光の量は69%多い。4K 動画に加え、120fpsのスローモーション撮影、ダイナミックフォト、タイムラプス、AI手ブレ補正に対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Proのデザイン"
+              },
+              {
+                "t": "p",
+                "x": "D-shaped（D字型）のスクエアデザインと、より小ぶりな半円形デザインから選べる。いずれも顔に沿う曲面フレームだ。カラーはクラシックブラック、ピアノブラック、トランスペアレントブラウンが用意される。"
+              },
+              {
+                "t": "p",
+                "x": "アイトラッキング機構はコンパクトなノーズパッドに内蔵されている。赤外線ライトと小型の高速カメラを組み合わせ、装着者の視線の先を追跡する。Xiaomiによれば、一メートル先の物体を見たときの認識誤差は1.5度未満だという。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Proの発売、仕様、価格"
+              },
+              {
+                "t": "p",
+                "x": "これによりメニュー翻訳などの機能も使える。Xiaomiは虹彩認証による決済を追加し、金融グレードのセキュリティを備えるとしている。音声コマンドで他のXiaomiデバイスも操作できる。Dolbyサウンドに対応し、フル充電で最大16時間駆動する。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi AI Glasses Proの中国での販売価格は2,799元（約$420）だ。XiaomiはProモデルのグローバル発売を発表していない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Xiaomi AI眼镜Pro\n售价2,799元",
+          "body": "Xiaomi AI Glasses Pro售价2,799元，支持4K 录像与虹膜支付。",
+          "mini_headline": "Xiaomi AI Glasses Pro",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Xiaomi在中国发布AI Glasses Pro，为其智能眼镜产品线带来4K 视频录制、眼动追踪和基于虹膜的支付。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi将这款眼镜定位为用于vlog的可穿戴第一人称相机。据该公司介绍，它采用新的1/2.76英寸传感器，进光量多出69%。除4K 视频外，相机还支持120fps慢动作录制、动态照片、延时摄影和AI防抖。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Pro 设计"
+              },
+              {
+                "t": "p",
+                "x": "用户可在D-shaped（D形）方形设计和更小巧的半圆形款式之间选择。两者都采用贴合面部的弧形镜框。可选颜色为经典黑、钢琴黑和透明棕。"
+              },
+              {
+                "t": "p",
+                "x": "眼动追踪系统内置于小巧的鼻托中，结合红外光源与微型高速摄像头，追踪佩戴者的视线方向。Xiaomi称，在一米外观看物体时，识别误差小于1.5度。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro 发布、规格与价格"
+              },
+              {
+                "t": "p",
+                "x": "这也让菜单翻译等功能成为可能。Xiaomi加入了基于虹膜的支付，并称其具备金融级安全性。语音指令还可控制其他Xiaomi设备。眼镜支持Dolby音效，充满电后最长可使用16小时。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi AI Glasses Pro在中国的售价为2,799元（约$420）。Xiaomi尚未宣布Pro型号的全球发布计划。"
               }
             ]
           }
@@ -1083,165 +861,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "HP ElitePad 부활\nAI-first 태블릿",
-          "body": "HP가 Amplify에서 AI-first ElitePad와 LLMs용 기기를 냈다.",
-          "mini_headline": "HP ElitePad 부활",
+          "headline": "AI Glasses Pro\nXiaomi 2,799위안",
+          "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
+          "mini_headline": "Xiaomi AI Glasses Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "깔끔한 흰 테이블 위에 놓인 HP ElitePad G2i 태블릿의 측면."
+                "t": "p",
+                "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
               },
               {
                 "t": "p",
-                "x": "HP는 수요일 Amplify 콘퍼런스에서 AI 소프트웨어와 고성능 PCs에 무게를 둔 신제품을 대거 발표했다. 가격 정보는 아직 나오지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2가 나온 지 십여 년이 넘었다. 이제 HP의 비즈니스 태블릿 라인업이 13-inch ElitePad G2i로 부활한다. HP는 Intel Core Ultra 실리콘과 베이퍼 챔버 냉각 덕분에 이동 중 AI-assisted 워크플로에 쓸 만한 선택지라고 강조한다. 스마트 펜과 키보드 케이스를 연결할 수 있고, 험한 환경을 위한 필드 케이스도 있다."
+                "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서를 써서 빛을 69% 더 받아들인다. 4K 영상과 함께 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정을 지원한다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i(오른쪽)와 2-in-1 모델인 EliteBook X Flip G3i(왼쪽)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Pro 디자인"
               },
               {
                 "t": "p",
-                "x": "14-inch EliteBook X G3i는 에이전트형 AI 소프트웨어를 위한 기업용 입문 제품으로, 새 HP Wolf AI 샌드박싱 보안 소프트웨어를 탑재한다. 컨버터블 모델 EliteBook X Flip G3i는 사양이 거의 같다."
+                "x": "D자형(D-shaped) 사각 디자인과 더 작은 반원형 디자인 중에서 고를 수 있다. 둘 다 얼굴에 밀착되는 곡면 프레임을 갖췄다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+              },
+              {
+                "t": "p",
+                "x": "시선 추적 시스템은 작은 코받침에 들어 있다. 적외선 조명과 초소형 고속 카메라를 결합해 착용자가 어디를 보는지 추적한다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a(왼쪽)와 HP Z2 Mini G3(오른쪽)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
               },
               {
                 "t": "p",
-                "x": "14-inch AMD-based ZBook Ultra G3a 워크스테이션은 최대 192GB RAM을 갖췄고, AI를 많이 쓰는 사용자가 여러 LLMs를 로컬에서 돌릴 수 있게 설계했다. HP의 새 Dynamic Compute 소프트웨어는 여러 AI 에이전트를 돌리는 사용자가 무거운 작업을 로컬 컴퓨터들에 나눠 처리하게 한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "HP ElitePad復活\nAI-firstタブレット",
-          "body": "HPがAmplifyでAI-firstのElitePadを復活、LLMs向け機器も出した。",
-          "mini_headline": "HP、ElitePadを復活",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "無機質な白いテーブルに置かれたHP ElitePad G2iタブレットの側面。"
+                "x": "이를 통해 메뉴 번역 같은 기능도 쓸 수 있다. Xiaomi는 금융급 보안을 갖췄다고 설명하는 홍채 결제를 더했다. 음성 명령으로 다른 Xiaomi 기기도 제어할 수 있다. 안경은 Dolby 사운드를 지원하며 한 번 충전으로 최대 16시간 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "HPは水曜日、Amplifyカンファレンスで多数の新製品を発表した。AIソフトウェアと高負荷処理向けのPCsに重点を置いている。価格情報はまだ明らかになっていない。"
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2の発売から十年以上がたった。今回、HPのビジネス向けタブレットのラインアップが13-inchのElitePad G2iで復活する。HPは、Intel Core Ultraのシリコンとベイパーチャンバー冷却により、外出先でAI-assistedのワークフローに使える選択肢になるとアピールする。スマートペンとキーボードケースに接続でき、過酷な環境向けのフィールドケースも用意する。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i（右）と、その2-in-1版であるEliteBook X Flip G3i（左）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inchのEliteBook X G3iは、エージェント型AIソフトウェアに向けたビジネス向けの入門機と位置づけられ、新しいHP Wolf AIのサンドボックス型セキュリティソフトウェアを搭載する。コンバーチブル型のEliteBook X Flip G3iはほぼ同じ仕様だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a（左）とHP Z2 Mini G3（右）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inchのAMD-basedワークステーションZBook Ultra G3aは最大192GBのRAMを備え、AIを多用するユーザーが複数のLLMsをローカルで動かせるよう設計されている。HPの新しいDynamic Computeソフトウェアは、複数のAIエージェントを動かすユーザーが負荷の高い処理をローカルのコンピューター間で分散できるようにする。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "HP ElitePad回归\n定位AI-first平板",
-          "body": "HP在Amplify上让ElitePad以AI-first平板回归，还发布本地LLMs硬件。",
-          "mini_headline": "HP重启ElitePad",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "放在素白桌面上的HP ElitePad G2i平板侧面。"
-              },
-              {
-                "t": "p",
-                "x": "HP周三在Amplify大会上发布了一系列新品，重点是AI软件和高性能PCs。价格信息尚未公布。"
-              },
-              {
-                "t": "p",
-                "x": "ElitePad 1000 G2发布至今已有十多年。如今，HP的商务平板产品线以13-inch ElitePad G2i重新回归。HP称，凭借Intel Core Ultra芯片和均热板散热，它是移动中处理AI-assisted工作流的可行选择。它可连接智能笔和键盘保护套，还配有适用于恶劣环境的加固保护套。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "HP EliteBook X G3i（右）及其2-in-1版本EliteBook X Flip G3i（左）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inch EliteBook X G3i定位为面向智能体AI软件的商务入门机型，并搭载新的HP Wolf AI沙箱安全软件。可翻转的EliteBook X Flip G3i规格几乎相同。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "HP ZBook Ultra G3a（左）与HP Z2 Mini G3（右）。"
-              },
-              {
-                "t": "p",
-                "x": "14-inch AMD-based工作站ZBook Ultra G3a最高配备192GB内存（RAM），旨在让重度AI用户在本地运行多个LLMs。HP新的Dynamic Compute软件可让运行多个AI智能体的用户把繁重任务分配到多台本地电脑上。"
+                "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
               }
             ]
           }
         },
         "es": {
-          "headline": "HP recupera la ElitePad\ncomo tableta AI-first",
-          "body": "En Amplify, HP recuperó la ElitePad como tableta empresarial AI-first y presentó hardware para ejecutar LLMs locales.",
-          "mini_headline": "HP recupera la ElitePad",
+          "headline": "Xiaomi lanza AI Glasses Pro\npor 2,799 yuanes",
+          "body": "Xiaomi lanza sus AI Glasses Pro por 2,799 yuanes con 4K, seguimiento ocular, pago por iris y 16 horas de batería.",
+          "mini_headline": "Xiaomi AI Glasses Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
-                "cap": "Vista lateral de la tableta HP ElitePad G2i sobre una mesa blanca y despejada."
+                "t": "p",
+                "x": "Xiaomi ha lanzado en China las AI Glasses Pro, que suman grabación de video 4K, seguimiento ocular y pagos mediante el iris a su línea de gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "HP anunció el miércoles una serie de lanzamientos en su conferencia Amplify, con un fuerte enfoque en software de AI y PCs de alto rendimiento. Todavía no hay información de precios."
-              },
-              {
-                "t": "p",
-                "x": "Ha pasado más de una década desde el lanzamiento de la ElitePad 1000 G2. Ahora HP recupera su línea de tabletas empresariales con la ElitePad G2i 13-inch. HP asegura que el procesador Intel Core Ultra y la refrigeración por cámara de vapor la convierten en una opción viable para flujos de trabajo AI-assisted fuera de la oficina. Admite lápiz inteligente y funda con teclado, además de una funda reforzada para entornos exigentes."
+                "x": "Xiaomi presenta las gafas como una cámara en primera persona para hacer vlogs. Según la empresa, usan un nuevo sensor de 1/2.76 pulgadas que capta un 69% más de luz. Además de video 4K, la cámara admite grabación en cámara lenta a 120fps, fotos dinámicas, clips en time-lapse y estabilización por AI."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
-                "cap": "El HP EliteBook X G3i (derecha) y su versión 2-in-1, el EliteBook X Flip G3i (izquierda)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Diseño de las Xiaomi AI Glasses Pro"
               },
               {
                 "t": "p",
-                "x": "El EliteBook X G3i 14-inch se presenta como un punto de entrada para empresas al software de AI agéntica e incorpora el nuevo software de seguridad con aislamiento HP Wolf AI. El convertible EliteBook X Flip G3i tiene especificaciones casi idénticas."
+                "x": "Se puede elegir entre un diseño cuadrado en forma de D y una opción semicircular más pequeña. Ambos tienen monturas curvas que se ajustan al rostro. Los colores disponibles son negro clásico, negro piano y marrón transparente."
+              },
+              {
+                "t": "p",
+                "x": "El sistema de seguimiento ocular está integrado en las compactas almohadillas nasales. Combina una luz infrarroja con una diminuta cámara de alta velocidad para seguir hacia dónde mira el usuario. Xiaomi asegura que las gafas tienen un error de reconocimiento inferior a 1.5 grados al mirar un objeto a un metro de distancia."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
-                "cap": "El HP ZBook Ultra G3a (izquierda) y el HP Z2 Mini G3 (derecha)."
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro: especificaciones y precio de lanzamiento"
               },
               {
                 "t": "p",
-                "x": "La estación de trabajo AMD-based ZBook Ultra G3a 14-inch incluye hasta 192GB de RAM y está pensada para que los usuarios intensivos de AI ejecuten varios LLMs en local. El nuevo software Dynamic Compute de HP permite a quienes usan varios agentes de AI repartir las tareas exigentes entre ordenadores locales."
+                "x": "Esto también permite funciones como la traducción de menús. Xiaomi ha añadido pagos mediante el iris, con una seguridad que describe como de nivel financiero. Los comandos de voz también pueden controlar otros dispositivos Xiaomi. Las gafas admiten sonido Dolby y ofrecen hasta 16 horas de uso con una sola carga."
+              },
+              {
+                "t": "p",
+                "x": "Las Xiaomi AI Glasses Pro cuestan 2,799 yuanes (unos $420) en China. Xiaomi no ha anunciado un lanzamiento global del modelo Pro."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "XiaomiのAI眼鏡Pro\n2,799元で発売",
+          "body": "Xiaomi AI Glasses Proが2,799元で発売、4K 録画と虹彩決済対応。",
+          "mini_headline": "Xiaomi AI Glasses Pro",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Xiaomiは中国でAI Glasses Proを発売した。スマート眼鏡のラインアップに、4K 動画撮影、アイトラッキング、虹彩認証による決済を加えた。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomiはこの眼鏡を、vlog向けの装着型一人称カメラとして打ち出している。新しい1/2.76インチセンサーを採用し、同社によれば取り込む光の量は69%多い。4K 動画に加え、120fpsのスローモーション撮影、ダイナミックフォト、タイムラプス、AI手ブレ補正に対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Proのデザイン"
+              },
+              {
+                "t": "p",
+                "x": "D-shaped（D字型）のスクエアデザインと、より小ぶりな半円形デザインから選べる。いずれも顔に沿う曲面フレームだ。カラーはクラシックブラック、ピアノブラック、トランスペアレントブラウンが用意される。"
+              },
+              {
+                "t": "p",
+                "x": "アイトラッキング機構はコンパクトなノーズパッドに内蔵されている。赤外線ライトと小型の高速カメラを組み合わせ、装着者の視線の先を追跡する。Xiaomiによれば、一メートル先の物体を見たときの認識誤差は1.5度未満だという。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Proの発売、仕様、価格"
+              },
+              {
+                "t": "p",
+                "x": "これによりメニュー翻訳などの機能も使える。Xiaomiは虹彩認証による決済を追加し、金融グレードのセキュリティを備えるとしている。音声コマンドで他のXiaomiデバイスも操作できる。Dolbyサウンドに対応し、フル充電で最大16時間駆動する。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi AI Glasses Proの中国での販売価格は2,799元（約$420）だ。XiaomiはProモデルのグローバル発売を発表していない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Xiaomi AI眼镜Pro\n售价2,799元",
+          "body": "Xiaomi AI Glasses Pro售价2,799元，支持4K 录像与虹膜支付。",
+          "mini_headline": "Xiaomi AI Glasses Pro",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Xiaomi在中国发布AI Glasses Pro，为其智能眼镜产品线带来4K 视频录制、眼动追踪和基于虹膜的支付。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi将这款眼镜定位为用于vlog的可穿戴第一人称相机。据该公司介绍，它采用新的1/2.76英寸传感器，进光量多出69%。除4K 视频外，相机还支持120fps慢动作录制、动态照片、延时摄影和AI防抖。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+                "cap": "Xiaomi AI Glasses Pro 设计"
+              },
+              {
+                "t": "p",
+                "x": "用户可在D-shaped（D形）方形设计和更小巧的半圆形款式之间选择。两者都采用贴合面部的弧形镜框。可选颜色为经典黑、钢琴黑和透明棕。"
+              },
+              {
+                "t": "p",
+                "x": "眼动追踪系统内置于小巧的鼻托中，结合红外光源与微型高速摄像头，追踪佩戴者的视线方向。Xiaomi称，在一米外观看物体时，识别误差小于1.5度。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+                "cap": "Xiaomi AI Glasses Pro 发布、规格与价格"
+              },
+              {
+                "t": "p",
+                "x": "这也让菜单翻译等功能成为可能。Xiaomi加入了基于虹膜的支付，并称其具备金融级安全性。语音指令还可控制其他Xiaomi设备。眼镜支持Dolby音效，充满电后最长可使用16小时。"
+              },
+              {
+                "t": "p",
+                "x": "Xiaomi AI Glasses Pro在中国的售价为2,799元（约$420）。Xiaomi尚未宣布Pro型号的全球发布计划。"
               }
             ]
           }
@@ -1249,15 +1039,15 @@
       }
     },
     {
-      "id": "google-home-gemini-pet-memory",
+      "id": "nintendo-ndsr-upscaler",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Home 갱신\nGemini 개 이름 기억",
-      "body": "Google Home 업데이트로 Gemini가 펫 이름을 기억해 카메라로 찾는다.",
-      "mini_headline": "Gemini가 개 이름을 기억",
+      "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
+      "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
+      "mini_headline": "Nintendo의 숨은 AI 업스케일러",
       "tool": "Gadgets",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1265,295 +1055,395 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
           },
           {
             "t": "p",
-            "x": "Gemini와 Nest, 앱 기능을 손본 최신 Google Home 업데이트가 배포되고 있다. Google Wallet의 Home 키는 이제 널리 풀렸고 AI 에이전트와 Home MCP 연동도 좋아진다."
+            "x": "2024년 말 이미 AI-powered 이미지 업스케일링을 다룬 Nintendo 특허가 보도됐고, 당시에는 Switch 2가 DLSS를 지원한다는 신호로 읽혔다. 그런데 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰인 것으로 보이지만 공식 발표는 아직 없다."
           },
           {
             "t": "p",
-            "x": "이제 Google Home에서 Gemini for Home으로 정보를 저장할 수 있다. 반려견 이름이나 집 안 물건이 놓인 위치 같은 핵심 정보를 기억해 달라고 할 수 있고, 여러 사용자에 걸쳐 기본 설정도 정해 둘 수 있다. 저장한 정보는 반려견이 어디 있는지(이름으로 찾는다), 차가 진입로에 있는지 같은 ‘개인 카메라 검색’에 쓰인다."
+            "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했다."
           },
           {
             "t": "p",
-            "x": "이 기능은 미국 Google Home Premium 구독자만 쓸 수 있다. 다만 Gemini for Home 자체는 12월 15일부터 브라질, 콜롬비아, 인도, 싱가포르, 한국, 대만으로 넓어진다."
+            "x": "DLSS는 시간적 방식을 쓰지만 NDSR은 현재 프레임만 보는 공간적 업스케일링에 기댄다. 다만 DLSS처럼 Nvidia GPU의 Tensor 코어를 쓴다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+            "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+            "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
           },
           {
             "t": "p",
-            "x": "Nest Cam과 Doorbell 기기용 Google Home 앱에서는 “Live video unavailable” 오류가 줄었다. 여러 카메라 피드 타일을 한꺼번에 띄울 때 특히 잦던 오류다. Nest Thermostat 사용자는 예상 에너지 절감량(US와 캐나다만 해당)을 볼 수 있고 HVAC 시스템 전원이 끊기면 알림도 받는다."
+            "x": "칩 제조사를 바꿀 때를 대비해 Nintendo가 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있다. 업스케일링에 들이는 연산 능력을 직접 조절하려 한다는 해석도 나온다. Nintendo는 아직 입장을 밝히지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google Home update teaches\nGemini your dog's name",
-          "body": "Google Home's latest update lets Gemini remember a pet's name for camera searches and fixes live-video errors.",
-          "mini_headline": "Gemini learns your dog's name",
+          "headline": "Switch 2 quietly runs\nNintendo's own AI upscaler",
+          "body": "Since launch, some Switch 2 games have apparently used Nintendo's own AI-based upscaler, NDSR, rather than Nvidia DLSS.",
+          "mini_headline": "Nintendo's hidden AI upscaler",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
               },
               {
                 "t": "p",
-                "x": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates. Home keys in Google Wallet are now widely rolled out, and Home MCP integrations with AI agents are also getting improvements."
+                "x": "Back in late 2024, there were already reports of a Nintendo patent for AI-powered image upscaling, interpreted as a hint that the Switch 2 would support DLSS. As it now turns out, Nintendo may have been describing a proprietary solution called NDSR, which has apparently been in use since the Switch 2 launched but has yet to be officially unveiled."
               },
               {
                 "t": "p",
-                "x": "Google Home now supports saved information via Gemini for Home. You can ask it to remember key information such as your dog’s name, where certain items are in your home, and set default settings across different users. This information can be used for “personal camera searches” such as the location of your dog (by name) or if your car is in the driveway."
+                "x": "According to dataminer OatmealDome, NDSR is used in Mario Kart World, Donkey Kong Bananza and Kirby Air Riders, among others. Digital Foundry had previously assumed Donkey Kong Bananza was using AMD's FSR 1."
               },
               {
                 "t": "p",
-                "x": "This functionality is limited to Google Home Premium subscribers in the United States, but Gemini for Home is expanding to Brazil, Colombia, India, Singapore, South Korea, and Taiwan starting on December 15."
+                "x": "While DLSS takes a temporal approach, NDSR relies on spatial upscaling, working exclusively with the current frame – using the same Tensor cores on the Nvidia GPU that DLSS uses. It is likely less computationally demanding but falls well short of DLSS in image quality."
               },
-              {
-                "t": "p",
-                "x": "Fixes include a reduction to “Live video unavailable” errors in the Google Home app for Nest Cam and Doorbell devices, especially with multiple camera feed tiles visible at once. Nest Thermostat owners can now see estimated energy savings (US and Canada only) and get an alert if their HVAC system loses power."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Google Home 갱신\nGemini 개 이름 기억",
-          "body": "Google Home 업데이트로 Gemini가 펫 이름을 기억해 카메라로 찾는다.",
-          "mini_headline": "Gemini가 개 이름을 기억",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "NDSR comparison at 8x magnification. (Pictured: A screenshot from oatmealdome.me.)"
               },
-              {
-                "t": "p",
-                "x": "Gemini와 Nest, 앱 기능을 손본 최신 Google Home 업데이트가 배포되고 있다. Google Wallet의 Home 키는 이제 널리 풀렸고 AI 에이전트와 Home MCP 연동도 좋아진다."
-              },
-              {
-                "t": "p",
-                "x": "이제 Google Home에서 Gemini for Home으로 정보를 저장할 수 있다. 반려견 이름이나 집 안 물건이 놓인 위치 같은 핵심 정보를 기억해 달라고 할 수 있고, 여러 사용자에 걸쳐 기본 설정도 정해 둘 수 있다. 저장한 정보는 반려견이 어디 있는지(이름으로 찾는다), 차가 진입로에 있는지 같은 ‘개인 카메라 검색’에 쓰인다."
-              },
-              {
-                "t": "p",
-                "x": "이 기능은 미국 Google Home Premium 구독자만 쓸 수 있다. 다만 Gemini for Home 자체는 12월 15일부터 브라질, 콜롬비아, 인도, 싱가포르, 한국, 대만으로 넓어진다."
-              },
-              {
-                "t": "p",
-                "x": "Nest Cam과 Doorbell 기기용 Google Home 앱에서는 “Live video unavailable” 오류가 줄었다. 여러 카메라 피드 타일을 한꺼번에 띄울 때 특히 잦던 오류다. Nest Thermostat 사용자는 예상 에너지 절감량(US와 캐나다만 해당)을 볼 수 있고 HVAC 시스템 전원이 끊기면 알림도 받는다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Google Home更新\nGeminiが犬の名を記憶",
-          "body": "Google Home更新でGeminiがペットの名前を覚え、カメラ検索に生かす。",
-          "mini_headline": "Geminiが犬の名前を記憶",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "DLSS comparison at 8x magnification. (Pictured: A screenshot from oatmealdome.me.)"
               },
               {
                 "t": "p",
-                "x": "最新のGoogle Homeアップデートが、Gemini、Nest、アプリの更新とともに配信されている。Google WalletのHomeキーは広く展開され、AIエージェントとのHome MCP連携も改善される。"
-              },
-              {
-                "t": "p",
-                "x": "Google HomeはGemini for Homeによる情報の保存に対応した。犬の名前や家の中の特定の物の場所といった重要な情報を覚えるよう頼めるほか、複数のユーザーにまたがる既定の設定もできる。この情報は、（名前で指定した）犬の居場所や、車が私道にあるかといった「個人向けカメラ検索」に使える。"
-              },
-              {
-                "t": "p",
-                "x": "この機能は米国のGoogle Home Premium加入者に限られるが、Gemini for Homeは12月15日からブラジル、コロンビア、インド、シンガポール、韓国、台湾に拡大する。"
-              },
-              {
-                "t": "p",
-                "x": "修正点としては、Nest CamとDoorbell機器向けGoogle Homeアプリで、特に複数のカメラフィードのタイルを同時に表示した際に出ていた「Live video unavailable」エラーの減少がある。Nest Thermostatの利用者は、推定の省エネ量（USとカナダのみ）を確認でき、HVACシステムの電源が落ちると通知を受け取れるようになった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Home更新\nGemini记住狗狗名字",
-          "body": "Google Home更新后，Gemini能记住宠物名字用于摄像头搜索，并修复视频错误。",
-          "mini_headline": "Gemini记住狗狗名字",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "最新的Google Home更新正在推送，带来更多Gemini、Nest和应用方面的更新。Google Wallet中的Home钥匙已广泛上线，与AI智能体的Home MCP集成也在改进。"
-              },
-              {
-                "t": "p",
-                "x": "Google Home现在支持通过Gemini for Home保存信息。你可以让它记住关键信息，例如狗狗的名字、家中某些物品的位置，还可以为不同用户设定默认设置。这些信息可用于“个人摄像头搜索”，例如（按名字）查找狗狗的位置，或查看车是否停在车道上。"
-              },
-              {
-                "t": "p",
-                "x": "该功能仅限美国的Google Home Premium订阅用户，但Gemini for Home将从12月15日起扩展至巴西、哥伦比亚、印度、新加坡、韩国和台湾。"
-              },
-              {
-                "t": "p",
-                "x": "修复内容包括：减少Nest Cam和Doorbell设备在Google Home应用中出现的“Live video unavailable”错误，尤其是在同时显示多个摄像头画面图块时。Nest Thermostat用户现在可以查看预估节能量（仅限US和加拿大），并在HVAC系统断电时收到提醒。"
+                "x": "One theory is that Nintendo wants to avoid relying on proprietary Nvidia technology should it switch chip makers; others believe it wants control over how much processing power goes to upscaling. Nintendo has yet to comment."
               }
             ]
           }
         },
         "es": {
-          "headline": "Google Home enseña a Gemini\nel nombre de tu perro",
-          "body": "La actualización de Google Home permite a Gemini recordar el nombre de una mascota y corrige errores de video.",
-          "mini_headline": "Gemini aprende el nombre de tu perro",
+          "headline": "Switch 2 usa en silencio\nun reescalador AI de Nintendo",
+          "body": "Algunos juegos de Switch 2 usan al parecer NDSR, un reescalador AI-based de Nintendo, y no Nvidia DLSS.",
+          "mini_headline": "El reescalador AI oculto de Nintendo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
               },
               {
                 "t": "p",
-                "x": "La última actualización de Google Home ya se está distribuyendo con más novedades para Gemini, Nest y la aplicación. Las llaves de Home en Google Wallet ya están ampliamente disponibles, y las integraciones de Home MCP con agentes de AI también reciben mejoras."
+                "x": "Ya a finales de 2024 se informó de una patente de Nintendo sobre reescalado de imagen AI-powered, interpretada como una señal de que Switch 2 sería compatible con DLSS. Ahora parece que Nintendo podría haber estado describiendo una solución propia llamada NDSR, que al parecer se usa desde el lanzamiento de Switch 2 pero aún no se ha presentado oficialmente."
               },
               {
                 "t": "p",
-                "x": "Google Home ahora admite información guardada a través de Gemini for Home. Se le puede pedir que recuerde datos clave, como el nombre del perro o dónde están ciertos objetos en casa, y definir ajustes predeterminados para distintos usuarios. Esta información puede usarse en “búsquedas personales con cámara”, como la ubicación del perro (por su nombre) o si el coche está en la entrada."
+                "x": "Según el dataminer OatmealDome, NDSR se usa en Mario Kart World, Donkey Kong Bananza y Kirby Air Riders, entre otros. Digital Foundry había supuesto antes que Donkey Kong Bananza usaba FSR 1 de AMD."
               },
               {
                 "t": "p",
-                "x": "Esta función se limita a los suscriptores de Google Home Premium en Estados Unidos, pero Gemini for Home se amplía a Brasil, Colombia, India, Singapur, Corea del Sur y Taiwán a partir del 15 de diciembre."
+                "x": "Mientras DLSS adopta un enfoque temporal, NDSR se basa en un reescalado espacial y trabaja solo con el fotograma actual, usando los mismos núcleos Tensor de la GPU de Nvidia que emplea DLSS. Probablemente exige menos cálculo, pero queda muy por debajo de DLSS en calidad de imagen."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "Comparación de NDSR con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "Comparación de DLSS con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
               },
               {
                 "t": "p",
-                "x": "Entre las correcciones figura una reducción de los errores “Live video unavailable” en la aplicación Google Home para dispositivos Nest Cam y Doorbell, sobre todo cuando se ven varias miniaturas de cámara a la vez. Los propietarios de Nest Thermostat ya pueden ver el ahorro energético estimado (solo en US y Canadá) y recibir una alerta si su sistema HVAC se queda sin corriente."
+                "x": "Una teoría es que Nintendo quiere evitar depender de tecnología propietaria de Nvidia por si cambia de fabricante de chips; otros creen que busca controlar cuánta potencia de procesamiento se dedica al reescalado. Nintendo aún no ha hecho comentarios."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
+          "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
+          "mini_headline": "Nintendo의 숨은 AI 업스케일러",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+              },
+              {
+                "t": "p",
+                "x": "2024년 말 이미 AI-powered 이미지 업스케일링을 다룬 Nintendo 특허가 보도됐고, 당시에는 Switch 2가 DLSS를 지원한다는 신호로 읽혔다. 그런데 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰인 것으로 보이지만 공식 발표는 아직 없다."
+              },
+              {
+                "t": "p",
+                "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했다."
+              },
+              {
+                "t": "p",
+                "x": "DLSS는 시간적 방식을 쓰지만 NDSR은 현재 프레임만 보는 공간적 업스케일링에 기댄다. 다만 DLSS처럼 Nvidia GPU의 Tensor 코어를 쓴다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+              },
+              {
+                "t": "p",
+                "x": "칩 제조사를 바꿀 때를 대비해 Nintendo가 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있다. 업스케일링에 들이는 연산 능력을 직접 조절하려 한다는 해석도 나온다. Nintendo는 아직 입장을 밝히지 않았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Switch 2が密かに使う\nNintendo独自AI",
+          "body": "Switch 2の一部ゲームはDLSSでなくAI-basedのNDSRを使っていたようだ。",
+          "mini_headline": "Nintendoの隠れたAIアップスケーラー",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+              },
+              {
+                "t": "p",
+                "x": "2024年末には、AI-poweredの画像アップスケーリングに関するNintendoの特許がすでに報じられ、Switch 2がDLSSに対応する兆しと受け止められていた。だが実際には、Nintendoが記していたのはNDSRという独自技術だった可能性がある。NDSRはSwitch 2の発売当初から使われていたとみられるが、まだ正式には発表されていない。"
+              },
+              {
+                "t": "p",
+                "x": "データマイナーのOatmealDomeによると、NDSRはMario Kart World、Donkey Kong Bananza、Kirby Air Ridersなどで使われている。Digital Foundryは以前、Donkey Kong BananzaがAMDのFSR 1を使っていると推測していた。"
+              },
+              {
+                "t": "p",
+                "x": "DLSSが時間方向の手法を取るのに対し、NDSRは現在のフレームだけを使う空間的アップスケーリングに頼る。使うのはDLSSと同じNvidia GPUのTensorコアだ。計算負荷はおそらく軽いが、画質ではDLSSに大きく及ばない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 拡大でのNDSR比較。（画像：oatmealdome.meのスクリーンショット）"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 拡大でのDLSS比較。（画像：oatmealdome.meのスクリーンショット）"
+              },
+              {
+                "t": "p",
+                "x": "Nintendoがチップメーカーを切り替えた場合に備え、Nvidia独自の技術への依存を避けたいのだという説がある。アップスケーリングに回す処理能力を自ら管理したいのだとみる向きもある。Nintendoはまだコメントしていない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Switch 2暗中使用\nNintendo自研AI",
+          "body": "部分Switch 2游戏似乎在用Nintendo的AI-based NDSR，而非DLSS。",
+          "mini_headline": "Nintendo隐藏的AI超分技术",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+              },
+              {
+                "t": "p",
+                "x": "早在2024年底，就有报道称Nintendo拥有一项AI-powered图像超分辨率专利，并被解读为Switch 2将支持DLSS的迹象。如今看来，Nintendo描述的可能是一套名为NDSR的自研方案。它似乎自Switch 2发售以来就在使用，但尚未正式公布。"
+              },
+              {
+                "t": "p",
+                "x": "据数据挖掘者OatmealDome称，Mario Kart World、Donkey Kong Bananza和Kirby Air Riders等游戏都使用了NDSR。Digital Foundry此前曾推测Donkey Kong Bananza使用的是AMD的FSR 1。"
+              },
+              {
+                "t": "p",
+                "x": "DLSS采用时间性方法，而NDSR依靠空间超分，只处理当前帧，使用的是与DLSS相同的Nvidia GPU Tensor核心。它的计算开销可能更低，但画质远不及DLSS。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 放大下的NDSR对比。（图：oatmealdome.me截图）"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 放大下的DLSS对比。（图：oatmealdome.me截图）"
+              },
+              {
+                "t": "p",
+                "x": "一种说法是，Nintendo希望在更换芯片厂商时不必依赖Nvidia的专有技术；也有人认为它想自行掌控用于超分的算力。Nintendo尚未置评。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Google Home 갱신\nGemini 개 이름 기억",
-          "body": "Google Home 업데이트로 Gemini가 펫 이름을 카메라 검색에 쓴다.",
-          "mini_headline": "Gemini가 개 이름을 기억",
+        "es": {
+          "headline": "Switch 2 usa en silencio\nun reescalador AI de Nintendo",
+          "body": "Algunos juegos de Switch 2 usan al parecer NDSR, un reescalador AI-based de Nintendo, y no Nvidia DLSS.",
+          "mini_headline": "El reescalador AI oculto de Nintendo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
               },
               {
                 "t": "p",
-                "x": "최신 Google Home 업데이트가 Gemini, Nest, 앱 개선 사항과 함께 배포되고 있다. Google Wallet의 Home 키가 널리 배포됐고, AI 에이전트와의 Home MCP 연동도 개선된다."
+                "x": "Ya a finales de 2024 se informó de una patente de Nintendo sobre reescalado de imagen AI-powered, interpretada como una señal de que Switch 2 sería compatible con DLSS. Ahora parece que Nintendo podría haber estado describiendo una solución propia llamada NDSR, que al parecer se usa desde el lanzamiento de Switch 2 pero aún no se ha presentado oficialmente."
               },
               {
                 "t": "p",
-                "x": "Google Home은 이제 Gemini for Home을 통한 정보 저장을 지원한다. 반려견 이름, 집 안 특정 물건의 위치 같은 핵심 정보를 기억하도록 요청할 수 있고, 여러 사용자에 걸쳐 기본 설정도 지정할 수 있다. 이 정보는 (이름으로 찾는) 반려견의 위치나 차가 진입로에 있는지 같은 ‘개인 카메라 검색’에 쓰일 수 있다."
+                "x": "Según el dataminer OatmealDome, NDSR se usa en Mario Kart World, Donkey Kong Bananza y Kirby Air Riders, entre otros. Digital Foundry había supuesto antes que Donkey Kong Bananza usaba FSR 1 de AMD."
               },
               {
                 "t": "p",
-                "x": "이 기능은 미국의 Google Home Premium 구독자로 한정되지만, Gemini for Home은 12월 15일부터 브라질, 콜롬비아, 인도, 싱가포르, 한국, 대만으로 확대된다."
+                "x": "Mientras DLSS adopta un enfoque temporal, NDSR se basa en un reescalado espacial y trabaja solo con el fotograma actual, usando los mismos núcleos Tensor de la GPU de Nvidia que emplea DLSS. Probablemente exige menos cálculo, pero queda muy por debajo de DLSS en calidad de imagen."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "Comparación de NDSR con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "Comparación de DLSS con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
               },
               {
                 "t": "p",
-                "x": "수정 사항으로는 Nest Cam과 Doorbell 기기용 Google Home 앱에서, 특히 여러 카메라 피드 타일을 한꺼번에 띄울 때 나타나던 “Live video unavailable” 오류 감소가 있다. Nest Thermostat 사용자는 이제 예상 에너지 절감량(US와 캐나다만 해당)을 볼 수 있고, HVAC 시스템의 전원이 끊기면 알림을 받는다."
+                "x": "Una teoría es que Nintendo quiere evitar depender de tecnología propietaria de Nvidia por si cambia de fabricante de chips; otros creen que busca controlar cuánta potencia de procesamiento se dedica al reescalado. Nintendo aún no ha hecho comentarios."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
+          "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
+          "mini_headline": "Nintendo의 숨은 AI 업스케일러",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+              },
+              {
+                "t": "p",
+                "x": "2024년 말에도 이미 AI-powered 이미지 업스케일링에 관한 Nintendo 특허가 보도됐고, 이는 Switch 2가 DLSS를 지원한다는 신호로 해석됐다. 이제 보니 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰여 온 것으로 보이지만 아직 공식 발표되지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했었다."
+              },
+              {
+                "t": "p",
+                "x": "DLSS가 시간적 방식을 쓰는 반면, NDSR은 현재 프레임만으로 작동하는 공간적 업스케일링에 의존하며, DLSS와 같은 Nvidia GPU의 Tensor 코어를 사용한다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+              },
+              {
+                "t": "p",
+                "x": "Nintendo가 칩 제조사를 바꿀 경우에 대비해 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있고, 업스케일링에 들어가는 연산 능력을 직접 조절하려 한다는 견해도 있다. Nintendo는 아직 입장을 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google Home更新\nGeminiが犬の名を記憶",
-          "body": "Google Home更新でGeminiがペットの名前を覚え、カメラ検索に生かす。",
-          "mini_headline": "Geminiが犬の名前を記憶",
+          "headline": "Switch 2が密かに使う\nNintendo独自AI",
+          "body": "Switch 2の一部ゲームはDLSSでなくAI-basedのNDSRを使っていたようだ。",
+          "mini_headline": "Nintendoの隠れたAIアップスケーラー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
               },
               {
                 "t": "p",
-                "x": "最新のGoogle Homeアップデートが、Gemini、Nest、アプリの更新とともに配信されている。Google WalletのHomeキーは広く展開され、AIエージェントとのHome MCP連携も改善される。"
+                "x": "2024年末には、AI-poweredの画像アップスケーリングに関するNintendoの特許がすでに報じられ、Switch 2がDLSSに対応する兆しと受け止められていた。だが実際には、Nintendoが記していたのはNDSRという独自技術だった可能性がある。NDSRはSwitch 2の発売当初から使われていたとみられるが、まだ正式には発表されていない。"
               },
               {
                 "t": "p",
-                "x": "Google HomeはGemini for Homeによる情報の保存に対応した。犬の名前や家の中の特定の物の場所といった重要な情報を覚えるよう頼めるほか、複数のユーザーにまたがる既定の設定もできる。この情報は、（名前で指定した）犬の居場所や、車が私道にあるかといった「個人向けカメラ検索」に使える。"
+                "x": "データマイナーのOatmealDomeによると、NDSRはMario Kart World、Donkey Kong Bananza、Kirby Air Ridersなどで使われている。Digital Foundryは以前、Donkey Kong BananzaがAMDのFSR 1を使っていると推測していた。"
               },
               {
                 "t": "p",
-                "x": "この機能は米国のGoogle Home Premium加入者に限られるが、Gemini for Homeは12月15日からブラジル、コロンビア、インド、シンガポール、韓国、台湾に拡大する。"
+                "x": "DLSSが時間方向の手法を取るのに対し、NDSRは現在のフレームだけを使う空間的アップスケーリングに頼る。使うのはDLSSと同じNvidia GPUのTensorコアだ。計算負荷はおそらく軽いが、画質ではDLSSに大きく及ばない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 拡大でのNDSR比較。（画像：oatmealdome.meのスクリーンショット）"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 拡大でのDLSS比較。（画像：oatmealdome.meのスクリーンショット）"
               },
               {
                 "t": "p",
-                "x": "修正点としては、Nest CamとDoorbell機器向けGoogle Homeアプリで、特に複数のカメラフィードのタイルを同時に表示した際に出ていた「Live video unavailable」エラーの減少がある。Nest Thermostatの利用者は、推定の省エネ量（USとカナダのみ）を確認でき、HVACシステムの電源が落ちると通知を受け取れるようになった。"
+                "x": "Nintendoがチップメーカーを切り替えた場合に備え、Nvidia独自の技術への依存を避けたいのだという説がある。アップスケーリングに回す処理能力を自ら管理したいのだとみる向きもある。Nintendoはまだコメントしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google Home更新\nGemini记住狗狗名字",
-          "body": "Google Home更新后，Gemini能记住宠物名字用于摄像头搜索，并修复视频错误。",
-          "mini_headline": "Gemini记住狗狗名字",
+          "headline": "Switch 2暗中使用\nNintendo自研AI",
+          "body": "部分Switch 2游戏似乎在用Nintendo的AI-based NDSR，而非DLSS。",
+          "mini_headline": "Nintendo隐藏的AI超分技术",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
               },
               {
                 "t": "p",
-                "x": "最新的Google Home更新正在推送，带来更多Gemini、Nest和应用方面的更新。Google Wallet中的Home钥匙已广泛上线，与AI智能体的Home MCP集成也在改进。"
+                "x": "早在2024年底，就有报道称Nintendo拥有一项AI-powered图像超分辨率专利，并被解读为Switch 2将支持DLSS的迹象。如今看来，Nintendo描述的可能是一套名为NDSR的自研方案。它似乎自Switch 2发售以来就在使用，但尚未正式公布。"
               },
               {
                 "t": "p",
-                "x": "Google Home现在支持通过Gemini for Home保存信息。你可以让它记住关键信息，例如狗狗的名字、家中某些物品的位置，还可以为不同用户设定默认设置。这些信息可用于“个人摄像头搜索”，例如（按名字）查找狗狗的位置，或查看车是否停在车道上。"
+                "x": "据数据挖掘者OatmealDome称，Mario Kart World、Donkey Kong Bananza和Kirby Air Riders等游戏都使用了NDSR。Digital Foundry此前曾推测Donkey Kong Bananza使用的是AMD的FSR 1。"
               },
               {
                 "t": "p",
-                "x": "该功能仅限美国的Google Home Premium订阅用户，但Gemini for Home将从12月15日起扩展至巴西、哥伦比亚、印度、新加坡、韩国和台湾。"
+                "x": "DLSS采用时间性方法，而NDSR依靠空间超分，只处理当前帧，使用的是与DLSS相同的Nvidia GPU Tensor核心。它的计算开销可能更低，但画质远不及DLSS。"
               },
-              {
-                "t": "p",
-                "x": "修复内容包括：减少Nest Cam和Doorbell设备在Google Home应用中出现的“Live video unavailable”错误，尤其是在同时显示多个摄像头画面图块时。Nest Thermostat用户现在可以查看预估节能量（仅限US和加拿大），并在HVAC系统断电时收到提醒。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Google Home enseña a Gemini\nel nombre de tu perro",
-          "body": "La actualización de Google Home permite a Gemini recordar el nombre de una mascota y corrige errores de video.",
-          "mini_headline": "Gemini aprende el nombre de tu perro",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+                "cap": "8x 放大下的NDSR对比。（图：oatmealdome.me截图）"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+                "cap": "8x 放大下的DLSS对比。（图：oatmealdome.me截图）"
               },
               {
                 "t": "p",
-                "x": "La última actualización de Google Home ya se está distribuyendo con más novedades para Gemini, Nest y la aplicación. Las llaves de Home en Google Wallet ya están ampliamente disponibles, y las integraciones de Home MCP con agentes de AI también reciben mejoras."
-              },
-              {
-                "t": "p",
-                "x": "Google Home ahora admite información guardada a través de Gemini for Home. Se le puede pedir que recuerde datos clave, como el nombre del perro o dónde están ciertos objetos en casa, y definir ajustes predeterminados para distintos usuarios. Esta información puede usarse en “búsquedas personales con cámara”, como la ubicación del perro (por su nombre) o si el coche está en la entrada."
-              },
-              {
-                "t": "p",
-                "x": "Esta función se limita a los suscriptores de Google Home Premium en Estados Unidos, pero Gemini for Home se amplía a Brasil, Colombia, India, Singapur, Corea del Sur y Taiwán a partir del 15 de diciembre."
-              },
-              {
-                "t": "p",
-                "x": "Entre las correcciones figura una reducción de los errores “Live video unavailable” en la aplicación Google Home para dispositivos Nest Cam y Doorbell, sobre todo cuando se ven varias miniaturas de cámara a la vez. Los propietarios de Nest Thermostat ya pueden ver el ahorro energético estimado (solo en US y Canadá) y recibir una alerta si su sistema HVAC se queda sin corriente."
+                "x": "一种说法是，Nintendo希望在更换芯片厂商时不必依赖Nvidia的专有技术；也有人认为它想自行掌控用于超分的算力。Nintendo尚未置评。"
               }
             ]
           }
@@ -1561,15 +1451,15 @@
       }
     },
     {
-      "id": "edifier-lolli-spark-earbuds",
-      "source_lang": "en",
+      "id": "qualcomm-physical-ai-robotics",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Edifier 저가 이어폰\nAI 번역·Q&A 탑재",
-      "body": "379위안 Lolli Spark는 Doubao·DeepSeek로 번역·Q&A한다.",
-      "mini_headline": "Edifier 이어폰에 AI",
+      "headline": "퀄컴, 피지컬 AI\n로보틱스 생태계 확장",
+      "body": "퀄컴이 피지컬 AI 로보틱스 생태계를 넓히며 국내 기업·스타트업과 협업을 강화한다.",
+      "mini_headline": "퀄컴 피지컬 AI",
       "tool": "Gadgets",
-      "source": "Gizmochina",
-      "url": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261210000175",
       "accent": "#f5a623",
       "motif": "headset",
       "full": {
@@ -1577,355 +1467,365 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-            "cap": "Edifier Lolli Spark 이어폰"
+            "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+            "cap": "지난 8월 열린 퀄컴 드래곤윙 IoT데이에서 관람객들이 이족보행 로봇을 보고 있다.(사진=퀄컴)"
           },
           {
             "t": "p",
-            "x": "Edifier가 중국에 Lolli Spark 이어폰을 내놨다. 서드파티 브랜드 인이어 이어폰으로는 처음으로 기존 Bluetooth에 더해 NearLink 연결까지 지원한다. JD.com 판매가는 379위안($56)이다."
+            "x": "퀄컴이 로보틱스 생태계 확장에 나섰다. 산업·임베디드 사물인터넷(IoT) 플랫폼 경쟁력을 앞세워 기기에서 바로 인공지능(AI) 연산을 수행하는 '피지컬 AI' 시장을 키운다는 전략이다. 로봇 활용도가 높은 국내에도 파트너와의 협업을 강화하며 시장 저변을 넓힌다."
           },
           {
             "t": "p",
-            "x": "HiSilicon 오디오 칩은 Bluetooth 6.0과 NearLink SLE 2.0을 함께 지원한다. Edifier에 따르면 NearLink 모드에서는 최대 100미터까지 연결되고, L2HC 4.0 코덱으로 2.3Mbps를 전송해 48kHz/24-bit 무손실 오디오를 들려준다."
+            "x": "현대자동차그룹 로보틱스랩은 퀄컴 드래곤 윙 IQ9 시리즈로 표준 로보틱스 플랫폼을 개발, 다양한 로봇에 확대 적용하는 방안을 추진한다. TYM(옛 동양물산기업)은 드래곤윙 IQ 10으로 자율주행 트랙터와 잔디깎이 카트를, 인티그리트는 드래곤윙 QCS8550 기반 AI 홈 에이전트 로봇 스노캣을 개발한다. 사파이어스트림테크놀로지(SST)도 같은 플랫폼으로 휴머노이드 로봇 플랫폼을 구축했고, 휴리엇 로보틱스는 아두이노의 벤투노 Q로 온디바이스 AI 기반 결함 탐지·품질 검사 솔루션을 개발한다."
           },
           {
             "t": "img",
-            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-            "cap": "Edifier Lolli Spark 이어폰"
+            "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+            "cap": "퀄컴 드래곤윙 IQ9 시리즈 기반 사족로봇(사진=퀄컴)"
           },
           {
             "t": "p",
-            "x": "적응형 ANC가 주변 소음을 최대 50dB 줄이고, 통화 중에는 AI-assisted 노이즈 감소 기능이 목소리와 배경 소음을 갈라낸다. Bluetooth 모드에서 ANC를 끄면 배터리는 약 11시간(케이스 포함 36시간) 간다."
+            "x": "퀄컴은 칩 공급에 그치지 않고 '실리콘에서 스킬까지(Silicon-to-Skills)' 전략으로 로봇이 현장에서 작업을 수행하도록 전주기를 지원한다. 국제로봇연맹(IFR)에 따르면 한국은 제조업 근로자 1만명 당 로봇 1000대를 웃도는 세계 1위 로봇 밀도 국가다. 퀄컴 측은 “피지컬 AI 경쟁의 무게중심은 개별 칩의 성능에서 현장 적용과 생태계 협력으로 옮겨가고 있다”고 말했다."
           },
           {
-            "t": "p",
-            "x": "Edifier는 AI 소프트웨어 기능도 넣었다. Doubao와 DeepSeek 언어 모델로 돌아가는 번역 도구와 Q&A 기능이다. 이어폰은 IP54-rated 제품이며 색상은 Jade Black, Pearl White, Sky Blue다."
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+            "cap": "퀄컴 드래곤윙 IQ 시리즈 주요 특징"
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Edifier's budget earbuds bring\nAI translation and Q&A",
-          "body": "Edifier's 379-yuan Lolli Spark earbuds pair NearLink audio with translation and Q&A powered by Doubao and DeepSeek.",
-          "mini_headline": "Edifier earbuds add AI",
+        "ko": {
+          "headline": "퀄컴, 피지컬 AI\n로보틱스 생태계 확장",
+          "body": "퀄컴이 피지컬 AI 로보틱스 생태계를 넓히며 국내 기업·스타트업과 협업을 강화한다.",
+          "mini_headline": "퀄컴 피지컬 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Spark earbuds"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "지난 8월 열린 퀄컴 드래곤윙 IoT데이에서 관람객들이 이족보행 로봇을 보고 있다.(사진=퀄컴)"
               },
               {
                 "t": "p",
-                "x": "Edifier has launched the Lolli Spark earbuds in China, the first in-ear earbuds from a third-party brand to feature NearLink connectivity alongside conventional Bluetooth. They are priced at 379 yuan ($56) on JD.com."
+                "x": "퀄컴이 로보틱스 생태계 확장에 나섰다. 산업·임베디드 사물인터넷(IoT) 플랫폼 경쟁력을 앞세워 기기에서 바로 인공지능(AI) 연산을 수행하는 '피지컬 AI' 시장을 키운다는 전략이다. 로봇 활용도가 높은 국내에도 파트너와의 협업을 강화하며 시장 저변을 넓힌다."
               },
               {
                 "t": "p",
-                "x": "A HiSilicon audio chip supports both Bluetooth 6.0 and NearLink SLE 2.0. In NearLink mode, Edifier claims a range of up to 100 meters and 2.3Mbps transmission via the L2HC 4.0 codec for 48kHz/24-bit lossless audio."
+                "x": "현대자동차그룹 로보틱스랩은 퀄컴 드래곤 윙 IQ9 시리즈로 표준 로보틱스 플랫폼을 개발, 다양한 로봇에 확대 적용하는 방안을 추진한다. TYM(옛 동양물산기업)은 드래곤윙 IQ 10으로 자율주행 트랙터와 잔디깎이 카트를, 인티그리트는 드래곤윙 QCS8550 기반 AI 홈 에이전트 로봇 스노캣을 개발한다. 사파이어스트림테크놀로지(SST)도 같은 플랫폼으로 휴머노이드 로봇 플랫폼을 구축했고, 휴리엇 로보틱스는 아두이노의 벤투노 Q로 온디바이스 AI 기반 결함 탐지·품질 검사 솔루션을 개발한다."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Spark earbuds"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "퀄컴 드래곤윙 IQ9 시리즈 기반 사족로봇(사진=퀄컴)"
               },
               {
                 "t": "p",
-                "x": "Adaptive ANC reduces ambient sound by up to 50dB, and an AI-assisted noise reduction feature separates speech from background noise on calls. Battery life is about 11 hours (36 hours with the case) in Bluetooth mode with ANC off."
+                "x": "퀄컴은 칩 공급에 그치지 않고 '실리콘에서 스킬까지(Silicon-to-Skills)' 전략으로 로봇이 현장에서 작업을 수행하도록 전주기를 지원한다. 국제로봇연맹(IFR)에 따르면 한국은 제조업 근로자 1만명 당 로봇 1000대를 웃도는 세계 1위 로봇 밀도 국가다. 퀄컴 측은 “피지컬 AI 경쟁의 무게중심은 개별 칩의 성능에서 현장 적용과 생태계 협력으로 옮겨가고 있다”고 말했다."
               },
               {
-                "t": "p",
-                "x": "Edifier has integrated AI software features, including a translation tool and a Q&A function powered by the Doubao and DeepSeek language models. The earbuds are IP54-rated and come in Jade Black, Pearl White, and Sky Blue."
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "퀄컴 드래곤윙 IQ 시리즈 주요 특징"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Edifier 저가 이어폰\nAI 번역·Q&A 탑재",
-          "body": "379위안 Lolli Spark는 Doubao·DeepSeek로 번역·Q&A한다.",
-          "mini_headline": "Edifier 이어폰에 AI",
+        "en": {
+          "headline": "Qualcomm expands physical AI\nrobotics ecosystem",
+          "body": "Qualcomm is widening its physical AI robotics ecosystem and deepening work with Korean companies and startups.",
+          "mini_headline": "Qualcomm physical AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Spark 이어폰"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "Visitors look at a bipedal robot at the Qualcomm Dragonwing IoT Day held in August. (Photo: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "Edifier가 중국에 Lolli Spark 이어폰을 내놨다. 서드파티 브랜드 인이어 이어폰으로는 처음으로 기존 Bluetooth에 더해 NearLink 연결까지 지원한다. JD.com 판매가는 379위안($56)이다."
+                "x": "Qualcomm is moving to expand its robotics ecosystem. The strategy is to grow the 'physical AI' market, where artificial intelligence (AI) computing runs directly on the device, by leaning on the competitiveness of its industrial and embedded Internet of Things (IoT) platforms. In Korea, where robots are widely used, it is also deepening collaboration with partners to broaden the market base."
               },
               {
                 "t": "p",
-                "x": "HiSilicon 오디오 칩은 Bluetooth 6.0과 NearLink SLE 2.0을 함께 지원한다. Edifier에 따르면 NearLink 모드에서는 최대 100미터까지 연결되고, L2HC 4.0 코덱으로 2.3Mbps를 전송해 48kHz/24-bit 무손실 오디오를 들려준다."
+                "x": "Hyundai Motor Group's Robotics Lab is developing a standard robotics platform on the Qualcomm Dragonwing IQ9 Series and plans to extend it to a range of robots. TYM (formerly Tongyang Moolsan) is developing an autonomous tractor and a lawn-mowing cart with Dragonwing IQ 10, and Integrit is developing Snowcat, an AI home agent robot based on Dragonwing QCS8550. Sapphire Stream Technology (SST) has also built a humanoid robot platform on the same platform, and Huriot Robotics is developing an on-device AI defect detection and quality inspection solution with Arduino's Ventuno Q."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Spark 이어폰"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "A quadruped robot based on the Qualcomm Dragonwing IQ9 Series (Photo: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "적응형 ANC가 주변 소음을 최대 50dB 줄이고, 통화 중에는 AI-assisted 노이즈 감소 기능이 목소리와 배경 소음을 갈라낸다. Bluetooth 모드에서 ANC를 끄면 배터리는 약 11시간(케이스 포함 36시간) 간다."
+                "x": "Rather than stopping at supplying chips, Qualcomm supports the full cycle so that robots can carry out tasks in the field, under its 'Silicon-to-Skills' strategy. According to the International Federation of Robotics (IFR), Korea ranks No. 1 in the world for robot density, with more than 1000 robots per 1만 (ten thousand) manufacturing workers. Qualcomm said, “The center of gravity in physical AI competition is shifting from the performance of individual chips to field deployment and ecosystem collaboration.”"
               },
               {
-                "t": "p",
-                "x": "Edifier는 AI 소프트웨어 기능도 넣었다. Doubao와 DeepSeek 언어 모델로 돌아가는 번역 도구와 Q&A 기능이다. 이어폰은 IP54-rated 제품이며 색상은 Jade Black, Pearl White, Sky Blue다."
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Key features of the Qualcomm Dragonwing IQ Series"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Edifier格安イヤホン\nAI翻訳とQ&A搭載",
-          "body": "379元のLolli SparkはDoubaoとDeepSeekで翻訳とQ&Aに対応する。",
-          "mini_headline": "EdifierイヤホンにAI",
+          "headline": "Qualcommが拡大\nフィジカルAIロボット生態系",
+          "body": "QualcommがフィジカルAIロボット生態系を広げ、韓国企業・新興企業と協業を強める。",
+          "mini_headline": "QualcommのフィジカルAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Sparkイヤホン"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "8月に開かれたQualcomm Dragonwing IoTデーで、来場者が二足歩行ロボットを見ている（写真=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "Edifierは中国でLolli Sparkイヤホンを発売した。サードパーティーブランドのインイヤー型イヤホンとして初めて、従来のBluetoothに加えてNearLink接続に対応する。価格はJD.comで379元（$56）だ。"
+                "x": "Qualcommがロボティクス生態系の拡大に乗り出した。産業用・組み込みのモノのインターネット（IoT）プラットフォームの競争力を武器に、機器上で直接人工知能（AI）演算を行う「フィジカルAI」市場を育てる戦略だ。ロボットの活用度が高い韓国でもパートナーとの協業を強め、市場の裾野を広げる。"
               },
               {
                 "t": "p",
-                "x": "HiSiliconのオーディオチップがBluetooth 6.0とNearLink SLE 2.0の両方に対応する。Edifierによると、NearLinkモードでは最大100メートルの通信距離と、L2HC 4.0コーデックによる2.3Mbpsの伝送で48kHz/24-bitのロスレスオーディオを実現する。"
+                "x": "現代自動車グループのロボティクスラボは、Qualcomm Dragonwing IQ9シリーズで標準ロボティクスプラットフォームを開発し、さまざまなロボットに広げる方針だ。TYM（旧・東洋物産企業）はDragonwing IQ 10で自動運転トラクターと芝刈りカートを、インティグリットはDragonwing QCS8550ベースのAIホームエージェントロボット「スノーキャット」を開発する。サファイアストリームテクノロジー（SST）も同じプラットフォームでヒューマノイドロボットプラットフォームを構築し、ヒューリエットロボティクスはArduinoのVentuno QでオンデバイスAIベースの欠陥検出・品質検査ソリューションを開発する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Sparkイヤホン"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "Qualcomm Dragonwing IQ9シリーズベースの四足ロボット（写真=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "アダプティブANCは周囲の音を最大50dB低減し、AI-assistedのノイズ低減機能が通話中の声と背景ノイズを分離する。バッテリー駆動時間は、BluetoothモードでANCをオフにした場合に約11時間（ケース込みで36時間）だ。"
+                "x": "Qualcommはチップ供給にとどまらず、「シリコンからスキルまで（Silicon-to-Skills）」戦略で、ロボットが現場で作業を行えるよう全サイクルを支援する。国際ロボット連盟（IFR）によると、韓国は製造業労働者1万人当たりのロボットが1000台を超え、ロボット密度で世界1位の国だ。Qualcomm側は「フィジカルAI競争の重心は、個々のチップ性能から現場への適用とエコシステム協力へと移りつつある」と述べた。"
               },
               {
-                "t": "p",
-                "x": "EdifierはAIソフトウェア機能として、DoubaoとDeepSeekの言語モデルを使う翻訳ツールやQ&A機能を組み込んだ。イヤホンはIP54-ratedで、カラーはJade Black、Pearl White、Sky Blueを用意する。"
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Qualcomm Dragonwing IQシリーズの主な特徴"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Edifier平价耳机\n搭载AI翻译与Q&A",
-          "body": "379元的Lolli Spark借Doubao和DeepSeek实现翻译与Q&A。",
-          "mini_headline": "Edifier耳机加入AI",
+          "headline": "Qualcomm扩展物理AI\n机器人生态系统",
+          "body": "Qualcomm正扩大物理AI机器人生态，并加强与韩国企业及初创公司的合作。",
+          "mini_headline": "Qualcomm物理AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Spark耳机"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "在8月举行的Qualcomm Dragonwing IoT日上，观众正在观看双足行走机器人。（图片=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "Edifier在中国推出Lolli Spark耳机，这是首款在传统Bluetooth之外支持NearLink连接的第三方品牌入耳式耳机。其在JD.com的售价为379元（$56）。"
+                "x": "Qualcomm开始扩展机器人生态系统。其战略是凭借工业与嵌入式物联网（IoT）平台的竞争力，培育直接在设备端进行人工智能（AI）运算的“物理AI”市场。在机器人应用率较高的韩国，Qualcomm也在加强与合作伙伴的协作，拓宽市场基础。"
               },
               {
                 "t": "p",
-                "x": "HiSilicon音频芯片同时支持Bluetooth 6.0和NearLink SLE 2.0。Edifier称，在NearLink模式下，传输距离最远可达100米，并可通过L2HC 4.0编解码器以2.3Mbps速率传输48kHz/24-bit无损音频。"
+                "x": "现代汽车集团机器人实验室正基于Qualcomm Dragonwing IQ9系列开发标准机器人平台，并推进将其推广到多种机器人上。TYM（原东洋物产企业）正以Dragonwing IQ 10开发自动驾驶拖拉机和割草车，Integrit则在开发基于Dragonwing QCS8550的AI家庭智能体机器人Snowcat。Sapphire Stream Technology（SST）也用同一平台搭建了人形机器人平台，Huriot Robotics则利用Arduino的Ventuno Q开发基于端侧AI的缺陷检测与质量检查解决方案。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Spark耳机"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "基于Qualcomm Dragonwing IQ9系列的四足机器人（图片=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "自适应ANC最多可降低50dB环境噪声，AI-assisted降噪功能可在通话时将人声与背景噪声分离。在Bluetooth模式下关闭ANC时，续航约为11小时（配合充电盒为36小时）。"
+                "x": "Qualcomm不止于供应芯片，而是以“从芯片到技能（Silicon-to-Skills）”战略支持全周期，让机器人能在现场执行任务。据国际机器人联合会（IFR）数据，韩国每1万名制造业工人拥有超过1000台机器人，机器人密度居世界第1位。Qualcomm方面表示：“物理AI竞争的重心正从单颗芯片的性能转向现场应用与生态合作。”"
               },
               {
-                "t": "p",
-                "x": "Edifier集成了多项AI软件功能，包括由Doubao和DeepSeek语言模型驱动的翻译工具和Q&A功能。耳机为IP54-rated，提供Jade Black、Pearl White和Sky Blue配色。"
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Qualcomm Dragonwing IQ系列主要特点"
               }
             ]
           }
         },
         "es": {
-          "headline": "Auriculares baratos de Edifier\ncon traducción AI y Q&A",
-          "body": "Los Lolli Spark de Edifier, de 379 yuanes, combinan audio NearLink con traducción y Q&A de Doubao y DeepSeek.",
-          "mini_headline": "Edifier suma AI a sus auriculares",
+          "headline": "Qualcomm amplía su ecosistema\nde robótica con AI física",
+          "body": "Qualcomm amplía su ecosistema de robótica con AI física y refuerza la colaboración con empresas y startups coreanas.",
+          "mini_headline": "La AI física de Qualcomm",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Auriculares Edifier Lolli Spark"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "Visitantes observan un robot bípedo en el Qualcomm Dragonwing IoT Day celebrado en agosto. (Foto: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "Edifier ha lanzado en China los auriculares Lolli Spark, los primeros intraurales de una marca externa que ofrecen conectividad NearLink junto al Bluetooth convencional. Cuestan 379 yuanes ($56) en JD.com."
+                "x": "Qualcomm se ha propuesto ampliar su ecosistema de robótica. Su estrategia es hacer crecer el mercado de la 'AI física', en el que el cálculo de inteligencia artificial (AI) se ejecuta directamente en el dispositivo, apoyándose en la competitividad de sus plataformas de internet de las cosas (IoT) industriales y embebidas. En Corea, donde el uso de robots es elevado, también refuerza la colaboración con socios para ampliar la base del mercado."
               },
               {
                 "t": "p",
-                "x": "Un chip de audio HiSilicon admite tanto Bluetooth 6.0 como NearLink SLE 2.0. En modo NearLink, Edifier asegura un alcance de hasta 100 metros y una transmisión de 2.3Mbps mediante el códec L2HC 4.0 para audio sin pérdidas de 48kHz/24-bit."
+                "x": "El Robotics Lab de Hyundai Motor Group desarrolla una plataforma robótica estándar con la serie Qualcomm Dragonwing IQ9 y prevé extenderla a diversos robots. TYM (antes Tongyang Moolsan) desarrolla un tractor autónomo y un carro cortacésped con Dragonwing IQ 10, e Integrit desarrolla Snowcat, un robot agente doméstico con AI basado en Dragonwing QCS8550. Sapphire Stream Technology (SST) también ha construido una plataforma de robot humanoide con la misma plataforma, y Huriot Robotics desarrolla con el Ventuno Q de Arduino una solución de detección de defectos e inspección de calidad basada en AI en el dispositivo."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Auriculares Edifier Lolli Spark"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "Robot cuadrúpedo basado en la serie Qualcomm Dragonwing IQ9 (Foto: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "La ANC adaptativa reduce el sonido ambiente hasta 50dB, y una función de reducción de ruido AI-assisted separa la voz del ruido de fondo en las llamadas. La batería dura unas 11 horas (36 horas con el estuche) en modo Bluetooth con la ANC desactivada."
+                "x": "Qualcomm no se limita a suministrar chips: con su estrategia 'del silicio a las habilidades' (Silicon-to-Skills) apoya todo el ciclo para que los robots puedan realizar tareas sobre el terreno. Según la Federación Internacional de Robótica (IFR), Corea es el país número 1 del mundo en densidad robótica, con más de 1000 robots por cada 1만 (diez mil) trabajadores de la industria manufacturera. Qualcomm afirmó: “El centro de gravedad de la competencia en AI física se está desplazando del rendimiento de cada chip hacia la aplicación sobre el terreno y la colaboración en el ecosistema”."
               },
               {
-                "t": "p",
-                "x": "Edifier ha integrado funciones de software de AI, entre ellas una herramienta de traducción y una función de Q&A basadas en los modelos de lenguaje Doubao y DeepSeek. Los auriculares son IP54-rated y se venden en Jade Black, Pearl White y Sky Blue."
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Principales características de la serie Qualcomm Dragonwing IQ"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Edifier 저가 이어폰\nAI 번역·Q&A 탑재",
-          "body": "379위안 Lolli Spark는 Doubao·DeepSeek로 번역·Q&A한다.",
-          "mini_headline": "Edifier 이어폰에 AI",
+        "en": {
+          "headline": "Qualcomm expands physical AI\nrobotics ecosystem",
+          "body": "Qualcomm is widening its physical AI robotics ecosystem and deepening work with Korean companies and startups.",
+          "mini_headline": "Qualcomm physical AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Spark 이어폰"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "Visitors look at a bipedal robot at the Qualcomm Dragonwing IoT Day held in August. (Photo: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "Edifier가 중국에서 Lolli Spark 이어폰을 출시했다. 서드파티 브랜드의 인이어 이어폰 가운데 처음으로 기존 Bluetooth와 함께 NearLink 연결을 지원한다. 가격은 JD.com에서 379위안($56)이다."
+                "x": "Qualcomm is moving to expand its robotics ecosystem. The strategy is to grow the 'physical AI' market, where artificial intelligence (AI) computing runs directly on the device, by leaning on the competitiveness of its industrial and embedded Internet of Things (IoT) platforms. In Korea, where robots are widely used, it is also deepening collaboration with partners to broaden the market base."
               },
               {
                 "t": "p",
-                "x": "HiSilicon 오디오 칩이 Bluetooth 6.0과 NearLink SLE 2.0을 모두 지원한다. Edifier는 NearLink 모드에서 최대 100미터 거리와, L2HC 4.0 코덱을 통한 2.3Mbps 전송으로 48kHz/24-bit 무손실 오디오를 낸다고 밝혔다."
+                "x": "Hyundai Motor Group's Robotics Lab is developing a standard robotics platform on the Qualcomm Dragonwing IQ9 Series and plans to extend it to a range of robots. TYM (formerly Tongyang Moolsan) is developing an autonomous tractor and a lawn-mowing cart with Dragonwing IQ 10, and Integrit is developing Snowcat, an AI home agent robot based on Dragonwing QCS8550. Sapphire Stream Technology (SST) has also built a humanoid robot platform on the same platform, and Huriot Robotics is developing an on-device AI defect detection and quality inspection solution with Arduino's Ventuno Q."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Spark 이어폰"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "A quadruped robot based on the Qualcomm Dragonwing IQ9 Series (Photo: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "적응형 ANC는 주변 소음을 최대 50dB 줄이고, AI-assisted 노이즈 감소 기능이 통화 중 음성과 배경 소음을 분리한다. 배터리 사용 시간은 Bluetooth 모드에서 ANC를 끄면 약 11시간(케이스 포함 36시간)이다."
+                "x": "Rather than stopping at supplying chips, Qualcomm supports the full cycle so that robots can carry out tasks in the field, under its 'Silicon-to-Skills' strategy. According to the International Federation of Robotics (IFR), Korea ranks No. 1 in the world for robot density, with more than 1000 robots per 1만 (ten thousand) manufacturing workers. Qualcomm said, “The center of gravity in physical AI competition is shifting from the performance of individual chips to field deployment and ecosystem collaboration.”"
               },
               {
-                "t": "p",
-                "x": "Edifier는 Doubao와 DeepSeek 언어 모델 기반의 번역 도구와 Q&A 기능 등 AI 소프트웨어 기능을 넣었다. 이어폰은 IP54-rated 제품이며 Jade Black, Pearl White, Sky Blue 색상으로 나온다."
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Key features of the Qualcomm Dragonwing IQ Series"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Edifier格安イヤホン\nAI翻訳とQ&A搭載",
-          "body": "379元のLolli SparkはDoubaoとDeepSeekで翻訳とQ&Aに対応する。",
-          "mini_headline": "EdifierイヤホンにAI",
+          "headline": "Qualcommが拡大\nフィジカルAIロボット生態系",
+          "body": "QualcommがフィジカルAIロボット生態系を広げ、韓国企業・新興企業と協業を強める。",
+          "mini_headline": "QualcommのフィジカルAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Sparkイヤホン"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "8月に開かれたQualcomm Dragonwing IoTデーで、来場者が二足歩行ロボットを見ている（写真=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "Edifierは中国でLolli Sparkイヤホンを発売した。サードパーティーブランドのインイヤー型イヤホンとして初めて、従来のBluetoothに加えてNearLink接続に対応する。価格はJD.comで379元（$56）だ。"
+                "x": "Qualcommがロボティクス生態系の拡大に乗り出した。産業用・組み込みのモノのインターネット（IoT）プラットフォームの競争力を武器に、機器上で直接人工知能（AI）演算を行う「フィジカルAI」市場を育てる戦略だ。ロボットの活用度が高い韓国でもパートナーとの協業を強め、市場の裾野を広げる。"
               },
               {
                 "t": "p",
-                "x": "HiSiliconのオーディオチップがBluetooth 6.0とNearLink SLE 2.0の両方に対応する。Edifierによると、NearLinkモードでは最大100メートルの通信距離と、L2HC 4.0コーデックによる2.3Mbpsの伝送で48kHz/24-bitのロスレスオーディオを実現する。"
+                "x": "現代自動車グループのロボティクスラボは、Qualcomm Dragonwing IQ9シリーズで標準ロボティクスプラットフォームを開発し、さまざまなロボットに広げる方針だ。TYM（旧・東洋物産企業）はDragonwing IQ 10で自動運転トラクターと芝刈りカートを、インティグリットはDragonwing QCS8550ベースのAIホームエージェントロボット「スノーキャット」を開発する。サファイアストリームテクノロジー（SST）も同じプラットフォームでヒューマノイドロボットプラットフォームを構築し、ヒューリエットロボティクスはArduinoのVentuno QでオンデバイスAIベースの欠陥検出・品質検査ソリューションを開発する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Sparkイヤホン"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "Qualcomm Dragonwing IQ9シリーズベースの四足ロボット（写真=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "アダプティブANCは周囲の音を最大50dB低減し、AI-assistedのノイズ低減機能が通話中の声と背景ノイズを分離する。バッテリー駆動時間は、BluetoothモードでANCをオフにした場合に約11時間（ケース込みで36時間）だ。"
+                "x": "Qualcommはチップ供給にとどまらず、「シリコンからスキルまで（Silicon-to-Skills）」戦略で、ロボットが現場で作業を行えるよう全サイクルを支援する。国際ロボット連盟（IFR）によると、韓国は製造業労働者1万人当たりのロボットが1000台を超え、ロボット密度で世界1位の国だ。Qualcomm側は「フィジカルAI競争の重心は、個々のチップ性能から現場への適用とエコシステム協力へと移りつつある」と述べた。"
               },
               {
-                "t": "p",
-                "x": "EdifierはAIソフトウェア機能として、DoubaoとDeepSeekの言語モデルを使う翻訳ツールやQ&A機能を組み込んだ。イヤホンはIP54-ratedで、カラーはJade Black、Pearl White、Sky Blueを用意する。"
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Qualcomm Dragonwing IQシリーズの主な特徴"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Edifier平价耳机\n搭载AI翻译与Q&A",
-          "body": "379元的Lolli Spark借Doubao和DeepSeek实现翻译与Q&A。",
-          "mini_headline": "Edifier耳机加入AI",
+          "headline": "Qualcomm扩展物理AI\n机器人生态系统",
+          "body": "Qualcomm正扩大物理AI机器人生态，并加强与韩国企业及初创公司的合作。",
+          "mini_headline": "Qualcomm物理AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Edifier Lolli Spark耳机"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "在8月举行的Qualcomm Dragonwing IoT日上，观众正在观看双足行走机器人。（图片=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "Edifier在中国推出Lolli Spark耳机，这是首款在传统Bluetooth之外支持NearLink连接的第三方品牌入耳式耳机。其在JD.com的售价为379元（$56）。"
+                "x": "Qualcomm开始扩展机器人生态系统。其战略是凭借工业与嵌入式物联网（IoT）平台的竞争力，培育直接在设备端进行人工智能（AI）运算的“物理AI”市场。在机器人应用率较高的韩国，Qualcomm也在加强与合作伙伴的协作，拓宽市场基础。"
               },
               {
                 "t": "p",
-                "x": "HiSilicon音频芯片同时支持Bluetooth 6.0和NearLink SLE 2.0。Edifier称，在NearLink模式下，传输距离最远可达100米，并可通过L2HC 4.0编解码器以2.3Mbps速率传输48kHz/24-bit无损音频。"
+                "x": "现代汽车集团机器人实验室正基于Qualcomm Dragonwing IQ9系列开发标准机器人平台，并推进将其推广到多种机器人上。TYM（原东洋物产企业）正以Dragonwing IQ 10开发自动驾驶拖拉机和割草车，Integrit则在开发基于Dragonwing QCS8550的AI家庭智能体机器人Snowcat。Sapphire Stream Technology（SST）也用同一平台搭建了人形机器人平台，Huriot Robotics则利用Arduino的Ventuno Q开发基于端侧AI的缺陷检测与质量检查解决方案。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Edifier Lolli Spark耳机"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "基于Qualcomm Dragonwing IQ9系列的四足机器人（图片=Qualcomm）"
               },
               {
                 "t": "p",
-                "x": "自适应ANC最多可降低50dB环境噪声，AI-assisted降噪功能可在通话时将人声与背景噪声分离。在Bluetooth模式下关闭ANC时，续航约为11小时（配合充电盒为36小时）。"
+                "x": "Qualcomm不止于供应芯片，而是以“从芯片到技能（Silicon-to-Skills）”战略支持全周期，让机器人能在现场执行任务。据国际机器人联合会（IFR）数据，韩国每1万名制造业工人拥有超过1000台机器人，机器人密度居世界第1位。Qualcomm方面表示：“物理AI竞争的重心正从单颗芯片的性能转向现场应用与生态合作。”"
               },
               {
-                "t": "p",
-                "x": "Edifier集成了多项AI软件功能，包括由Doubao和DeepSeek语言模型驱动的翻译工具和Q&A功能。耳机为IP54-rated，提供Jade Black、Pearl White和Sky Blue配色。"
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Qualcomm Dragonwing IQ系列主要特点"
               }
             ]
           }
         },
         "es": {
-          "headline": "Auriculares baratos de Edifier\ncon traducción AI y Q&A",
-          "body": "Los Lolli Spark de Edifier, de 379 yuanes, combinan audio NearLink con traducción y Q&A de Doubao y DeepSeek.",
-          "mini_headline": "Edifier suma AI a sus auriculares",
+          "headline": "Qualcomm amplía su ecosistema\nde robótica con AI física",
+          "body": "Qualcomm amplía su ecosistema de robótica con AI física y refuerza la colaboración con empresas y startups coreanas.",
+          "mini_headline": "La AI física de Qualcomm",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
-                "cap": "Auriculares Edifier Lolli Spark"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+                "cap": "Visitantes observan un robot bípedo en el Qualcomm Dragonwing IoT Day celebrado en agosto. (Foto: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "Edifier ha lanzado en China los auriculares Lolli Spark, los primeros intraurales de una marca externa que ofrecen conectividad NearLink junto al Bluetooth convencional. Cuestan 379 yuanes ($56) en JD.com."
+                "x": "Qualcomm se ha propuesto ampliar su ecosistema de robótica. Su estrategia es hacer crecer el mercado de la 'AI física', en el que el cálculo de inteligencia artificial (AI) se ejecuta directamente en el dispositivo, apoyándose en la competitividad de sus plataformas de internet de las cosas (IoT) industriales y embebidas. En Corea, donde el uso de robots es elevado, también refuerza la colaboración con socios para ampliar la base del mercado."
               },
               {
                 "t": "p",
-                "x": "Un chip de audio HiSilicon admite tanto Bluetooth 6.0 como NearLink SLE 2.0. En modo NearLink, Edifier asegura un alcance de hasta 100 metros y una transmisión de 2.3Mbps mediante el códec L2HC 4.0 para audio sin pérdidas de 48kHz/24-bit."
+                "x": "El Robotics Lab de Hyundai Motor Group desarrolla una plataforma robótica estándar con la serie Qualcomm Dragonwing IQ9 y prevé extenderla a diversos robots. TYM (antes Tongyang Moolsan) desarrolla un tractor autónomo y un carro cortacésped con Dragonwing IQ 10, e Integrit desarrolla Snowcat, un robot agente doméstico con AI basado en Dragonwing QCS8550. Sapphire Stream Technology (SST) también ha construido una plataforma de robot humanoide con la misma plataforma, y Huriot Robotics desarrolla con el Ventuno Q de Arduino una solución de detección de defectos e inspección de calidad basada en AI en el dispositivo."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
-                "cap": "Auriculares Edifier Lolli Spark"
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+                "cap": "Robot cuadrúpedo basado en la serie Qualcomm Dragonwing IQ9 (Foto: Qualcomm)"
               },
               {
                 "t": "p",
-                "x": "La ANC adaptativa reduce el sonido ambiente hasta 50dB, y una función de reducción de ruido AI-assisted separa la voz del ruido de fondo en las llamadas. La batería dura unas 11 horas (36 horas con el estuche) en modo Bluetooth con la ANC desactivada."
+                "x": "Qualcomm no se limita a suministrar chips: con su estrategia 'del silicio a las habilidades' (Silicon-to-Skills) apoya todo el ciclo para que los robots puedan realizar tareas sobre el terreno. Según la Federación Internacional de Robótica (IFR), Corea es el país número 1 del mundo en densidad robótica, con más de 1000 robots por cada 1만 (diez mil) trabajadores de la industria manufacturera. Qualcomm afirmó: “El centro de gravedad de la competencia en AI física se está desplazando del rendimiento de cada chip hacia la aplicación sobre el terreno y la colaboración en el ecosistema”."
               },
               {
-                "t": "p",
-                "x": "Edifier ha integrado funciones de software de AI, entre ellas una herramienta de traducción y una función de Q&A basadas en los modelos de lenguaje Doubao y DeepSeek. Los auriculares son IP54-rated y se venden en Jade Black, Pearl White y Sky Blue."
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+                "cap": "Principales características de la serie Qualcomm Dragonwing IQ"
               }
             ]
           }

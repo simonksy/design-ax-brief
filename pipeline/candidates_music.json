@@ -1,142 +1,115 @@
 {
- "section": "music",
- "now_iso": "2026-12-09T22:01:08Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "Lee Soo-man-backed Neutune signs AI remix licensing deal with K-pop company RBW, launches pilots with Beyond Music",
-   "url": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
-   "source": "Music Business Worldwide",
-   "category": "music",
-   "published_iso": "2026-12-09T13:53:49+00:00",
-   "excerpt": "Neutune licensed the catalogs of RBW and affiliate DSP Media (MAMAMOO, OH MY GIRL, KARD, ONEWE) to MixAudio, its licensed AI remix platform that credits and pays rights holders at generation and on streams; pilots with Beyond Music (35,000+ songs) test its musicDNA tool, which claims to classify human/AI/hybrid tracks and identify the generating model and version.",
-   "og_image": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
-  },
-  {
-   "title": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
-   "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
-   "source": "Music Business Worldwide",
-   "category": "music",
-   "published_iso": "2026-12-09T16:47:00+00:00",
-   "excerpt": "Music publishers' Dec 4 amended complaint in N.D. Cal. seeks to reinstate a direct infringement claim against Anthropic CEO Dario Amodei and now cites specific Claude outputs that allegedly reproduced lyrics, after Judge Eumi Lee said none of the 20,517 works had been shown in outputs.",
-   "og_image": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
-  },
-  {
-   "title": "Suno asks court to dismiss Jason Isbell and The Chicks' expanded class action, claiming it would create a 'shadow state law IP regime'",
-   "url": "https://www.musicbusinessworldwide.com/suno-asks-court-to-dismiss-jason-isbell-and-the-chicks-expanded-class-action-claiming-it-would-create-a-shadow-state-law-ip-regime/",
-   "source": "Music Business Worldwide",
-   "category": "music",
-   "published_iso": "2026-12-09T13:17:17+00:00",
-   "excerpt": "Suno filed a second motion to dismiss the expanded artist class action over its AI music generator, arguing the state-law right-of-publicity claims would create a shadow IP regime.",
-   "og_image": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2707140975-1.jpg"
-  },
-  {
-   "title": "Songwriter Sues To Keep Tidal's AI Ban From Sweeping Up His Music",
-   "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
-   "source": "AllHipHop",
-   "category": "music",
-   "published_iso": "2026-12-08T11:00:00+00:00",
-   "excerpt": "Alabama songwriter Mark Douglas Grissom, who writes his own lyrics but uses Suno for vocals and instruments, sued Tidal on Dec 7 to keep his catalog off the removal list two days before Tidal's fully-AI ban took effect; a judge has since ordered him to refile by Dec 30. First lawsuit testing a DSP's AI-removal policy.",
-   "og_image": "https://allhiphop.com/wp-content/uploads/2026/11/tidal-official-company-logo-1200x800-1.png"
-  },
-  {
-   "title": "New Study From IFPI Sweden Finds Four in Five Swedes Want Fully AI-Generated Music to Be Clearly Labeled",
-   "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
-   "source": "Digital Music News",
-   "category": "music",
-   "published_iso": "2026-12-09T21:26:51+00:00",
-   "excerpt": "IFPI Sweden's Music Engagement Sweden 2026: 80% want AI music clearly labeled (65% in 2023), 75% oppose training on artists' music or voices without permission, 62% want a streaming opt-out for AI music, and 18% used AI tools to make music in the past month.",
-   "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
-  },
-  {
-   "title": "\"Anything can modulate everything\": Bitwig Studio 6.2 is here with new modulation tools, stem separation and ARA 2 support",
-   "url": "https://www.musicradar.com/music-tech/anything-can-modulate-everything-bitwig-studio-6-2-is-here-with-new-modulation-tools-stem-separation-and-ara-2-support",
-   "source": "MusicRadar",
-   "category": "music",
-   "published_iso": "2026-12-08T16:48:09Z",
-   "excerpt": "Bitwig Studio 6.2 public beta adds built-in stem separation alongside event modulators and ARA 2 support. Note: AI/ML is mostly implicit in coverage (stem splitting), body has ~1 explicit AI mention.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/xGWw4tSUFtGtKYnAUkMBmC-1600-80.png"
-  },
-  {
-   "title": "Zplane updates Peel Stems real-time stem separation plugin to v2.1",
-   "url": "https://rekkerd.org/zplane-updates-peel-stems-real-time-stem-separation-plugin-to-v2-1/",
-   "source": "Rekkerd.org",
-   "category": "music",
-   "published_iso": "2026-12-08T23:25:36+00:00",
-   "excerpt": "Peel Stems 2.1 adds four dedicated outputs for real-time routing of individually separated stems in supported DAWs.",
-   "og_image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/zplane-Peel-Stems-2-update.jpg"
-  },
-  {
-   "title": "Korg's 'logue SDK Renaissance: AI And Community Developers Expanding Platform's Options",
-   "url": "https://www.synthtopia.com/content/2026/12/08/korgs-logue-sdk-renaissance-ai-and-community-developers-expanding-platforms-options/",
-   "source": "Synthtopia",
-   "category": "music",
-   "published_iso": "2026-12-08T19:02:21+00:00",
-   "excerpt": "AI-assisted effects, Pure Data converters and ports of open-source synth engines are expanding what musicians can build for Korg's 'logue-compatible instruments, as developers use AI coding tools on the SDK.",
-   "og_image": "https://www.synthtopia.com/wp-content/uploads/2024/01/korg-microkorg2-synthesizer.jpg"
-  },
-  {
-   "title": "Carl Craig joins class action image rights lawsuit against Suno",
-   "url": "https://mixmag.net/read/carl-craig-named-class-action-lawsuit-against-ai-music-firm-suno-news",
-   "source": "Mixmag",
-   "category": "music",
-   "published_iso": "2026-12-08T00:00:00+00:00",
-   "excerpt": "Detroit techno producer Carl Craig is one of 20 plaintiffs accusing Suno of exploiting artists' names, voices and identities; the filing says prompting his name yields 'Detroit techno' outputs. (Published time from body date only.)",
-   "og_image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Carl-Craig-press-photo.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=2Ruy5_cqYYNy1nT9hAO-NnQaZA6aD7umPhfYbwiOxkM"
-  },
-  {
-   "title": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation",
-   "url": "https://arxiv.org/abs/2612.13366",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-12-08T15:29:31Z",
-   "excerpt": "Extends Pop2Piano into Greek2Piano and Pop2Guitar for generating covers across musical cultures and instruments, with an evaluation method using cover-identification and music-understanding models.",
-   "og_image": null
-  },
-  {
-   "title": "One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning (R2Sing)",
-   "url": "https://arxiv.org/abs/2612.10275",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-12-07T03:42:50Z",
-   "excerpt": "R2Sing is a training-free framework that makes a pretrained music generation model sing in the voice of an unseen speaker from a short speech reference, without singing data or explicit melody conditions.",
-   "og_image": null
-  },
-  {
-   "title": "MusicJudge: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
-   "url": "https://arxiv.org/abs/2612.11348",
-   "source": "arXiv",
-   "category": "music",
-   "published_iso": "2026-12-07T15:54:17Z",
-   "excerpt": "Balanced benchmark of 10,532 annotated tracks (5,335 human, 5,197 AI-generated; vocal and instrumental) with a six-dimensional aesthetic evaluation framework for music models.",
-   "og_image": null
-  },
-  {
-   "title": "FL Studio 2026.2: PitchHiker real-time vocal tuner, Pressure compressor & more",
-   "url": "https://rekkerd.org/fl-studio-2026-2-pitchhiker-pitch-correction-pressure-compressor-and-6-stem-separation/",
-   "source": "Rekkerd.org",
-   "category": "music",
-   "published_iso": "2026-12-04T09:51:01+00:00",
-   "excerpt": "Image-Line's FL Studio 2026.2 adds real-time pitch correction, a new compressor and faster stem separation with up to six stems.",
-   "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/Image-Line-FL-Studio-2026.2-update.jpg"
-  },
-  {
-   "title": "이시하 회장 \"'딸깍 음악' 속에 수많은 원작자 있어\"…AI 학습 보상 제안",
-   "url": "https://sports.khan.co.kr/article/202612092153003",
-   "source": "스포츠경향",
-   "category": "music",
-   "published_iso": "2026-12-09T21:53:00+09:00",
-   "excerpt": "한국음악저작권협회 이시하 회장이 100% AI 생성곡에 대해 학습에 쓰인 인간 창작자에게 보상금을 지급하는 제도 도입을 제안했다. (off-list outlet; 12-05 국회 토론회 후속 — 실제 제도 제안)",
-   "og_image": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg"
-  },
-  {
-   "title": "한중 저작권 협력 20주년…AI 시대 대응·합법 유통 논의",
-   "url": "https://www.newsis.com/view/NISX20261209_0003901509",
-   "source": "뉴시스",
-   "category": "music",
-   "published_iso": "2026-12-09T10:17:52+09:00",
-   "excerpt": "문체부와 중국 국가판권국이 상하이에서 '생성형 AI 시대, 한중 저작권의 새로운 가치와 미래'를 주제로 포럼을 열고, 함께하는음악저작인협회와 중국음악저작권협회가 관리계약에 서명한다. AI 비중은 포럼 주제 수준.",
-   "og_image": "https://img1.newsis.com/2023/05/09/NISI20230509_0001261086_web.jpg"
-  }
- ]
+  "section": "music",
+  "now_iso": "2026-12-10T22:01:18Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances",
+      "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
+      "source": "Music Business Worldwide",
+      "category": "music",
+      "published_iso": "2026-12-10T12:02:57Z",
+      "excerpt": "LANDR is opening its Fair Trade AI program, which licenses opted-in artists' tracks for AI training, to musicians on any distributor rather than only LANDR users, paying a $10 advance per eligible track. (Published time from MBW's own RSS; the article page returns 403 to curl and WebFetch.)",
+      "og_image": null
+    },
+    {
+      "title": "How are distributors tackling AI music? We asked three to find out",
+      "url": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
+      "source": "Music Ally",
+      "category": "music",
+      "published_iso": "2026-12-10T10:20:35+00:00",
+      "excerpt": "With around 90,000 AI-generated tracks a day hitting streaming services (Deezer figures), Music Ally asked three distributors how they detect, label and gate AI uploads before they reach DSPs. Most of the body is behind a free-signup wall.",
+      "og_image": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+    },
+    {
+      "title": "AI companies can circumvent UK copyright rules by 'offshoring' training says Court Of Appeal judgement in Stability vs Getty battle",
+      "url": "https://completemusicupdate.com/ai-companies-can-circumvent-uk-copyright-rules-by-offshoring-training-says-court-of-appeal-judgement-in-stability-vs-getty-battle/",
+      "source": "Complete Music Update",
+      "category": "music",
+      "published_iso": "2026-12-10T17:20:19.000Z",
+      "excerpt": "The UK Court of Appeal ruled Stability AI is not liable under UK law for training on Getty's images because the training happened in the US. CMU reads it as a signal that AI music companies can sidestep UK copyright by training offshore, which strengthens the music industry's lobbying for a change in the law.",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/2026/12/Getty-v-Stablity-.png"
+    },
+    {
+      "title": "Carl Craig joins class action image rights lawsuit against Suno",
+      "url": "https://mixmag.net/read/carl-craig-named-class-action-lawsuit-against-ai-music-firm-suno-news",
+      "source": "Mixmag",
+      "category": "music",
+      "published_iso": "2026-12-08T14:59:00Z",
+      "excerpt": "Detroit techno pioneer Carl Craig has joined the right-of-publicity class action against Suno. It alleges Suno's interface generates 'musician-based output' when users type artists' names, after Judge Angel Kelley denied Suno's motion to dismiss on Nov 26. (Published time from Mixmag RSS; the page has no date meta.)",
+      "og_image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Carl-Craig-press-photo.jpg?fit=cover&quality=82&width=660&s=EozGhoxpAmhRLx2_4q_C7RP-TkAAVNzm7aFRC02Di2Y"
+    },
+    {
+      "title": "New Zealand follows Australia to ban AI music from charts",
+      "url": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+      "source": "Far Out Magazine",
+      "category": "music",
+      "published_iso": "2026-12-10T15:24:40+00:00",
+      "excerpt": "From December 14 the Official Aotearoa Music Charts adopt new eligibility rules that bar fully AI-generated music, following ARIA's Australian ban. This is chart policy on AI-credited tracks. (Off-list outlet: no on-list outlet had a fetchable report.)",
+      "og_image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+    },
+    {
+      "title": "sonicLAB updates SSNN spiking neural network synthesizer to v2",
+      "url": "https://rekkerd.org/soniclab-updates-ssnn-spiking-neural-network-synthesizer-to-v2/",
+      "source": "Rekkerd.org",
+      "category": "music",
+      "published_iso": "2026-12-10T08:45:49+00:00",
+      "excerpt": "sonicLAB's SSNN, a synth driven by a spiking neural network, reaches v2. The update adds finer control over how neuron activity propagates across the network and improves its DSP, especially SynapticFM and Neural Buffer FM.",
+      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/sonicLAB-SSNN.jpg"
+    },
+    {
+      "title": "Universal Audio is now letting LUNA users create and share their own custom tools for its flagship DAW",
+      "url": "https://musictech.com/news/gear/universal-audio-ua-universe/",
+      "source": "MusicTech",
+      "category": "music",
+      "published_iso": "2026-12-10T12:19:20+00:00",
+      "excerpt": "UA Universe, a new public beta, lets LUNA users build, share and download custom DAW tools from natural-language prompts, which amounts to AI-coded extensions for a free DAW. (Related to the UA Universe item carded 11-27 via Gearnews.)",
+      "og_image": "https://musictech.com/wp-content/uploads/2026/12/ua-universe@2000x1500-1068x801.jpg"
+    },
+    {
+      "title": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation (arXiv 2612.13366)",
+      "url": "https://arxiv.org/abs/2612.13366",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-08T15:29:31Z",
+      "excerpt": "MultiCover is a framework that generates music covers across cultural traditions and instruments, a base for arrangement systems that bridge different musical traditions. It is a generation paper with an AI song-cover angle.",
+      "og_image": null
+    },
+    {
+      "title": "Modeling What's Fake, Not What's Real: One-Class AI-Music Detection (arXiv 2612.14491)",
+      "url": "https://arxiv.org/abs/2612.14491",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-09T07:28:23Z",
+      "excerpt": "AI-generated music is flooding streaming platforms. Instead of modelling real music and flagging deviations, this detector models the distribution of AI-generated music itself, for tagging and moderation.",
+      "og_image": null
+    },
+    {
+      "title": "VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis (arXiv 2612.13907)",
+      "url": "https://arxiv.org/abs/2612.13907",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-08T19:35:52Z",
+      "excerpt": "VESPA separates individual singers from a vocal ensemble, where shared timbre and heavy pitch and harmonic overlap defeat standard separators, by conditioning on each voice's pitch. It extends stem separation to choirs and vocal groups.",
+      "og_image": null
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google Blog",
+      "category": "music",
+      "published_iso": "2026-12-10T17:00:00Z",
+      "excerpt": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners, and Google launched a Verify AI API. The detector covers Lyria-made music, but the music angle is indirect.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
+    },
+    {
+      "title": "Gigi D'Alessio says AI cloned his voice for 'song I never made'",
+      "url": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/09/gigi-dalessio-says-ai-cloned-his-voice-for-song-i-never-made_4b3c51f6-1a7b-446e-ba73-b5e34fbde3c4.html",
+      "source": "ANSA",
+      "category": "music",
+      "published_iso": "2026-12-09T15:40:00+01:00",
+      "excerpt": "Neapolitan singer-songwriter Gigi D'Alessio said AI had cloned his voice on a song he never recorded and warned the entertainment world is 'in a bad spot'. It is an unlicensed vocal-cloning case from Italy. (Off-list outlet.)",
+      "og_image": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+    }
+  ]
 }

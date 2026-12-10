@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "design",
   "items": [
     {
-      "tool": "Text-to-CAD",
-      "category": "cad",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "published_iso": "2026-12-09T16:00:00Z",
-      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-      "excerpt": "OpenAI's Astra agents, given Mazda's design rules as Codex skills, iterated a crash-can shape in Siemens NX/HyperMesh and found a design absorbing nearly 2x the energy of the blank at lower weight, and worked on aero drag of the face-upper panel.",
-      "rationale": "Primary-source case study with hard numbers: agents driving Siemens NX/HyperMesh under an OEM's own design rules (encoded as skills). A concrete template for AI in engineering design orgs, and a different event from science's Astra math card."
-    },
-    {
-      "tool": "Figma",
-      "category": "figma",
-      "accent": "#0070f3",
+      "tool": "Social",
+      "category": "social",
+      "accent": "#ff2d55",
       "motif": "frame",
-      "title": "Inside a Figma PM's AI Toolkit",
-      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "source": "Figma Blog",
-      "published_iso": "2026-12-09T00:04:00Z",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format",
-      "excerpt": "Figma PM Ezra Mechaber shows the AI workflows he uses for everyday product work and how his experiments became a shared toolkit for other PMs at Figma.",
-      "rationale": "First-party walkthrough of AI workflows that one person built and then shared across a product team. Readers can copy them directly, and none of the recent Figma blog cards (drift, multiplayer security, Specs) cover the same ground."
+      "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
+      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
+      "source": "Figma (YouTube)",
+      "published_iso": "2026-12-10T09:00:14-08:00",
+      "og_image": "https://i.ytimg.com/vi/fGh48uaLH3k/maxresdefault.jpg",
+      "excerpt": "Figma's Dec 10 release ('Prototype with more creative control', tagged AI/MCP in release notes): you can now prototype with the Figma agent, apply easing and timing variables to prototype transitions, and set autoplay/looping for motion frames.",
+      "rationale": "First-party Dec 10 release: designers can now prototype through the Figma agent and use variables for transition timing. It changes everyday prototyping right away and has not run before; earlier Figma agent cards covered FigJam/Slides, Specs and ChatGPT."
     },
     {
-      "tool": "Text-to-CAD",
-      "category": "cad",
-      "accent": "#3b6bff",
-      "motif": "cube",
-      "title": "ARES CAD - Mind-Blowing DWG AI Workflows - ChatGPT, Claude and Gemini",
-      "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
-      "source": "Architosh",
-      "published_iso": "2026-12-08T14:10:13Z",
-      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-      "excerpt": "Graebert's new MCP-based AI for ARES Commander lets ChatGPT, Claude and Gemini agents edit and create 2D/3D DWG geometry from natural language, images, PDFs and hand sketches, as part of a four-pillar AI strategy against AutoCAD.",
-      "rationale": "New release: an MCP layer lets ChatGPT, Claude and Gemini edit DWG drawings directly. It matters to every DWG-based drafting team and is a different product from the Nomic and FundaCAD MCP cards."
-    },
-    {
-      "tool": "VR Prototype",
-      "category": "vr",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "title": "Introducing Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "source": "Niantic Spatial",
-      "published_iso": "2026-12-08T18:00:00Z",
-      "og_image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-      "excerpt": "Niantic Spatial's Vega is a real-world foundation model that turns phone, 360, LiDAR, drone and satellite captures into metric-scale splats, aligned meshes and 4D representations of places, plus visual localization.",
-      "rationale": "Primary-source launch of a real-world capture model that outputs metric splats and meshes, useful for site capture in XR and architecture. Niantic Spatial has not appeared in the 30-day history."
+      "tool": "AI Workflow",
+      "category": "workflow",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "title": "Adobe announces integration with Meta's Muse AI agent (plus Copilot and Claude connector updates)",
+      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+      "source": "Engadget",
+      "published_iso": "2026-12-10T19:45:22+00:00",
+      "og_image": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg",
+      "excerpt": "Adobe for Muse lets Meta's agent use Express, Photoshop, Lightroom and Acrobat tools (US); a unified Creative Cloud connector arrives in Copilot Cowork for enterprises; the Claude connector gains an interactive image editor (saturation, lighting, Pixelate, Halftone).",
+      "rationale": "New Adobe agent integrations announced in one go: Meta Muse, Copilot Cowork, and the Claude connector's new interactive editor. Creative Cloud tools now run inside three more assistants. The orchestrator assigned this story to design only."
     },
     {
       "tool": "KeyShot",
       "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "This Blender Tool Makes Full-Body Character Posing Easier",
-      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
-      "source": "80 Level",
-      "published_iso": "2026-12-09T15:13:00Z",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg",
-      "excerpt": "Blaze AutoPose 2.0 brings Cascadeur-style AI-driven posing into Blender: drag any body part and the model adjusts the rest of the rig, with a new Puppet Mode and improved posing model; works with Rigify, Auto-Rig Pro and Mixamo rigs.",
-      "rationale": "Versioned release (2.0) of an AI posing add-on that works with the common Blender rigs, so 3D artists can install it right away. It is a different product from the 11-28 Cascadeur 2026.3 card."
+      "title": "Midjourney V9: images update live while you type the prompt",
+      "url": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/",
+      "source": "Design Compass (디자인 나침반)",
+      "published_iso": "2026-12-10T02:00:00+00:00",
+      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg",
+      "excerpt": "Midjourney released V9 as default: live image previews as you type, a 'thinking mode' for long compositional/typographic prompts, a new edit model and a 4K upscaler; lapsed subscribers get 25 trial generations.",
+      "rationale": "Major new Midjourney model with a different way to work: previews that update as you type, a thinking mode for typography and layout, and a 4K upscaler. The 11-27 Niji V8 card was a separate anime model. The enrichment pass must confirm the release in the article body."
+    },
+    {
+      "tool": "KeyShot",
+      "category": "render",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "title": "FLUX 3.1 Video: ranked #1 for reference-to-video",
+      "url": "https://bfl.ai/blog/flux-3-1-video",
+      "source": "Black Forest Labs",
+      "published_iso": "2026-12-09T00:00:00Z",
+      "og_image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=90",
+      "excerpt": "BFL launched FLUX 3.1 Video, which combines image, clip and audio references in one request to produce up to 20-second video with synchronized sound; tops both Design Arena reference-to-video leaderboards.",
+      "rationale": "Primary-source launch of a video model: image, clip and audio references go into one request and come back as up to 20s of video with sound. It is a separate release from the 12-05 FLUX 3.1 Image card and from Sand AI's MAGI-2."
+    },
+    {
+      "tool": "Text-to-CAD",
+      "category": "cad",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "title": "Leo AI launches simulation and drawing agents",
+      "url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+      "source": "Engineering.com",
+      "published_iso": "2026-12-10T20:17:56+00:00",
+      "og_image": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png",
+      "excerpt": "Leo AI added a Simulation Agent that runs traditional finite element analysis and a Drawing Agent for engineering drawings, extending its mechanical-design copilot.",
+      "rationale": "New agents from a mechanical-design copilot that run FEA and produce engineering drawings, which product engineers can use directly. Leo AI has not appeared in the 30-day history; the related SimScale card was a different vendor."
     }
   ],
   "dedup": {
     "checks": {
-      "https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "https://www.youtube.com/watch?v=fGh48uaLH3k": {
         "verdict": "new",
-        "nearest": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+        "nearest": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
         "new_action": ""
       },
-      "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/": {
+      "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+        "nearest": "https://claude.com/resources/articles/interactive-connectors-full-tool",
         "new_action": ""
       },
-      "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/": {
+      "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/": {
         "verdict": "new",
-        "nearest": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
+        "nearest": "https://ascii.jp/en/elem/000/004/454/4454596/",
         "new_action": ""
       },
-      "https://www.nianticspatial.com/blog/vega": {
+      "https://bfl.ai/blog/flux-3-1-video": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
         "new_action": ""
       },
-      "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/": {
+      "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/": {
         "verdict": "new",
-        "nearest": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
+        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-blueprint/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #7 Tripo H3.5 (likely-repeat of 11-18 VoxelMatters card; orchestrator ban); #14 World Labs Atlas (carded in games/movies; orchestrator ban); #16 Sans AI font (same anti-scraper font already carded in books 2026-08-14 arstechnica and lithub 2026-09-04; also dropped on 12-09); #12 Snaptrude 'next Revit' (in-depth review of the 10-30 Snaptrude agent card, so analysis rather than a new release). Skipped: #4 Midjourney V9 (release unverified: Cloudflare-gated, RSS date only, per orchestrator); #2/#3 DEV Community posts (weak; #3 is the same author's series after the 11-24 and 11-30 cards); #19 Matt Wolfe roundup (weak, includes the already-carded FLUX 3.1). Not chosen on score: #5 RenderMan 28 (AI is incidental), #8 Hi3D V3.0 Flash, #9 HP workstations/MCP (hardware-led, AEC Mag), #13 Graphisoft Archicad AI (would be a 3rd cad card), #17 AI bookcase, #18 Figma AI credits admin video, #20 Adobe student portfolio video. Diversity: 5 distinct outlets (OpenAI, Figma, Architosh, Niantic Spatial, 80 Level); categories cad x2 (second gets palette #3b6bff), figma, vr, render. published_urls.json is too large to exact-grep with Read-only tools (5,681 lines), so this relied on the orchestrator's cross-section assignments plus a partial read; the orchestrator should confirm 'Mazda', 'Graebert/ARES', 'Niantic Vega' and 'Blaze AutoPose' are absent from archive.json."
+    "note": "Dropped as duplicates or because of cross-section assignment: #24 Getty v Stability UK appeal (politics only, per orchestrator); #23 Verge Google AI glasses hands-on (gadgets only); #22 Sans AI font (the same anti-scraper font was carded in books on 2026-08-14 via arstechnica, also dropped on 12-09 and 12-10). Within-pool: #18 Adobe x OpenAI ChatGPT plugin (Adobe-agent story from the same week; kept the Engadget Muse item, which the orchestrator assigned to design; ChatGPT x Figma canvas was carded 12-04). Skipped as weak: #3/#4 DEV Community posts, #6/#7/#8 UX Collective essays, #5 Figma leadership blog, #16 Bentley MCP interview, #21 Penpot listicle, #2 Figma AI-credits admin video (housekeeping). Not chosen on score/diversity: #11 Ideogram 4.6 Dev open weights (strong; the backup if Midjourney V9 fails enrichment verification, since V9 was skipped on 12-10 as Cloudflare-gated/unverified), #12 Hi3D V3.0 Flash, #19 Flora Ivy (WIRED; would make a 2nd workflow card), #20 Tango, #14 Siemens Designcenter (no og_image), #15 HP workstations/MCP (hardware-led). Diversity: 5 distinct outlets (Figma YouTube, Engadget, Design Compass, Black Forest Labs, Engineering.com); categories social, workflow, render x2 (second gets palette #3b6bff), cad. published_urls.json is too large to exact-grep with Read-only tools, so this relied on the orchestrator's cross-section assignments; the orchestrator should confirm 'Midjourney V9', 'FLUX 3.1 Video', 'Leo AI' and 'Figma prototyping agent' are absent from other sections in archive.json."
   }
 }

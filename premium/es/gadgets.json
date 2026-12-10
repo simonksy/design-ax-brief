@@ -15851,6 +15851,173 @@
           "x": "El estuche almacena 53 horas de grabaciones en 512 MB y puede grabar 28 horas con una carga. Nothing lanzará una integración MCP para Essential y anunció una alianza con Granola. El precio es de $199 (£179) con 300 minutos gratuitos de transcripción al mes; los planes cuestan $69.99/año (1,200 minutos) o $149.99/año (ilimitado), y quienes compren en el lanzamiento obtienen 12 meses ilimitados gratis."
         }
       ]
+    },
+    "gadgets/google-eyewear-us-onsale": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Desde hoy se pueden comprar en línea y en las tiendas de Gentle Monster y Warby Parker nuestras gafas inteligentes, desarrolladas en colaboración con Samsung. Con Gemini integrado, estas monturas ofrecen asistencia manos libres con traducción en vivo en más de 70 idiomas, indicaciones paso a paso y notificaciones habladas."
+        },
+        {
+          "t": "p",
+          "x": "Estas son 10 cosas para probar: pedir ayuda a Gemini con “Hey, Gemini…” o mostrarle lo que se está viendo con la cámara integrada; recibir traducción en vivo al oído, con tecnología de Google Translate; reproducir música de YouTube Music, Spotify o Apple Music a través de altavoces abiertos; obtener respuestas personalizadas con Personal Intelligence; tomar fotos con la cámara de 12 megapíxeles y grabar video en 3K o 2K HDR; recibir indicaciones de Google Maps al oído (NAVER Maps y TMap en Corea del Sur); configurar recordatorios y planes; atender llamadas; escuchar notificaciones habladas (beta); y conectar apps como Audible, Uber y Calm o controlar las gafas con un reloj Wear OS."
+        },
+        {
+          "t": "p",
+          "x": "El próximo año llegarán más funciones útiles. Disponible en EE. UU. (U.S.) y Corea."
+        }
+      ]
+    },
+    "gadgets/xiaomi-glasses-pro-launch": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Xiaomi ha lanzado en China las AI Glasses Pro, que suman grabación de video 4K, seguimiento ocular y pagos mediante el iris a su línea de gafas inteligentes."
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi presenta las gafas como una cámara en primera persona para hacer vlogs. Según la empresa, usan un nuevo sensor de 1/2.76 pulgadas que capta un 69% más de luz. Además de video 4K, la cámara admite grabación en cámara lenta a 120fps, fotos dinámicas, clips en time-lapse y estabilización por AI."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+          "cap": "Diseño de las Xiaomi AI Glasses Pro"
+        },
+        {
+          "t": "p",
+          "x": "Se puede elegir entre un diseño cuadrado en forma de D y una opción semicircular más pequeña. Ambos tienen monturas curvas que se ajustan al rostro. Los colores disponibles son negro clásico, negro piano y marrón transparente."
+        },
+        {
+          "t": "p",
+          "x": "El sistema de seguimiento ocular está integrado en las compactas almohadillas nasales. Combina una luz infrarroja con una diminuta cámara de alta velocidad para seguir hacia dónde mira el usuario. Xiaomi asegura que las gafas tienen un error de reconocimiento inferior a 1.5 grados al mirar un objeto a un metro de distancia."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+          "cap": "Xiaomi AI Glasses Pro: especificaciones y precio de lanzamiento"
+        },
+        {
+          "t": "p",
+          "x": "Esto también permite funciones como la traducción de menús. Xiaomi ha añadido pagos mediante el iris, con una seguridad que describe como de nivel financiero. Los comandos de voz también pueden controlar otros dispositivos Xiaomi. Las gafas admiten sonido Dolby y ofrecen hasta 16 horas de uso con una sola carga."
+        },
+        {
+          "t": "p",
+          "x": "Las Xiaomi AI Glasses Pro cuestan 2,799 yuanes (unos $420) en China. Xiaomi no ha anunciado un lanzamiento global del modelo Pro."
+        }
+      ]
+    },
+    "gadgets/nintendo-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ya a finales de 2024 se informó de una patente de Nintendo sobre reescalado de imagen AI-powered, interpretada como una señal de que Switch 2 sería compatible con DLSS. Ahora parece que Nintendo podría haber estado describiendo una solución propia llamada NDSR, que al parecer se usa desde el lanzamiento de Switch 2 pero aún no se ha presentado oficialmente."
+        },
+        {
+          "t": "p",
+          "x": "Según el dataminer OatmealDome, NDSR se usa en Mario Kart World, Donkey Kong Bananza y Kirby Air Riders, entre otros. Digital Foundry había supuesto antes que Donkey Kong Bananza usaba FSR 1 de AMD."
+        },
+        {
+          "t": "p",
+          "x": "Mientras DLSS adopta un enfoque temporal, NDSR se basa en un reescalado espacial y trabaja solo con el fotograma actual, usando los mismos núcleos Tensor de la GPU de Nvidia que emplea DLSS. Probablemente exige menos cálculo, pero queda muy por debajo de DLSS en calidad de imagen."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+          "cap": "Comparación de NDSR con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+          "cap": "Comparación de DLSS con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
+        },
+        {
+          "t": "p",
+          "x": "Una teoría es que Nintendo quiere evitar depender de tecnología propietaria de Nvidia por si cambia de fabricante de chips; otros creen que busca controlar cuánta potencia de procesamiento se dedica al reescalado. Nintendo aún no ha hecho comentarios."
+        }
+      ]
+    },
+    "gadgets/qualcomm-physical-ai-robotics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+          "cap": "Visitantes observan un robot bípedo en el Qualcomm Dragonwing IoT Day celebrado en agosto. (Foto: Qualcomm)"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm se ha propuesto ampliar su ecosistema de robótica. Su estrategia es hacer crecer el mercado de la 'AI física', en el que el cálculo de inteligencia artificial (AI) se ejecuta directamente en el dispositivo, apoyándose en la competitividad de sus plataformas de internet de las cosas (IoT) industriales y embebidas. En Corea, donde el uso de robots es elevado, también refuerza la colaboración con socios para ampliar la base del mercado."
+        },
+        {
+          "t": "p",
+          "x": "El Robotics Lab de Hyundai Motor Group desarrolla una plataforma robótica estándar con la serie Qualcomm Dragonwing IQ9 y prevé extenderla a diversos robots. TYM (antes Tongyang Moolsan) desarrolla un tractor autónomo y un carro cortacésped con Dragonwing IQ 10, e Integrit desarrolla Snowcat, un robot agente doméstico con AI basado en Dragonwing QCS8550. Sapphire Stream Technology (SST) también ha construido una plataforma de robot humanoide con la misma plataforma, y Huriot Robotics desarrolla con el Ventuno Q de Arduino una solución de detección de defectos e inspección de calidad basada en AI en el dispositivo."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+          "cap": "Robot cuadrúpedo basado en la serie Qualcomm Dragonwing IQ9 (Foto: Qualcomm)"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm no se limita a suministrar chips: con su estrategia 'del silicio a las habilidades' (Silicon-to-Skills) apoya todo el ciclo para que los robots puedan realizar tareas sobre el terreno. Según la Federación Internacional de Robótica (IFR), Corea es el país número 1 del mundo en densidad robótica, con más de 1000 robots por cada 1만 (diez mil) trabajadores de la industria manufacturera. Qualcomm afirmó: “El centro de gravedad de la competencia en AI física se está desplazando del rendimiento de cada chip hacia la aplicación sobre el terreno y la colaboración en el ecosistema”."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+          "cap": "Principales características de la serie Qualcomm Dragonwing IQ"
+        }
+      ]
+    },
+    "gadgets/samsung-gentlemonster-glasses-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
+          "cap": "Gafas AI y estuche de carga expuestos en una presentación previa para la prensa de Gentle Monster Intelligent Eyewear celebrada en Seúl el día 8."
+        },
+        {
+          "t": "p",
+          "x": "Intelligent Eyewear, unas gafas de inteligencia artificial (AI) desarrolladas conjuntamente por Samsung Electronics y Google con diseño de Gentle Monster, sale oficialmente a la venta en Corea el día 10. Estas gafas inteligentes combinan la tecnología de hardware de Samsung Electronics, la AI generativa ‘Gemini’ de Google y la capacidad de diseño de Gentle Monster, y se espera que intensifiquen la competencia en un mercado de gafas AI en el que Meta tomó la delantera."
+        },
+        {
+          "t": "p",
+          "x": "Por fuera no se diferencian mucho de unas gafas de moda corrientes. Los principales componentes electrónicos se sitúan en la montura y las patillas, y el peso ronda entre 39.6 y 43.9g según el modelo. Hay 16 productos en total. Para usar la AI basta con mantener pulsado el panel táctil de la patilla o decir ‘Hey Gemini’."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
+          "cap": "En la presentación previa de Gentle Monster Intelligent Eyewear celebrada el día 8 en Seongsu-dong, Seongdong-gu (Seúl), un periodista prueba la función de interpretación en tiempo real con un empleado argentino."
+        },
+        {
+          "t": "p",
+          "x": "Cuando un empleado argentino que llevaba las gafas inteligentes habló en español, la traducción al coreano sonó por los altavoces de las gafas."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
+          "cap": "Un periodista con las gafas AI consulta información sobre los alimentos expuestos."
+        },
+        {
+          "t": "p",
+          "x": "Google Gemini reconoce lo que mira el usuario a través de la cámara integrada en las gafas y ofrece información relacionada. Describió un cuadro de un libro de arte y tradujo al coreano una frase en otro idioma escrita en un libro. La explicación sobre el ‘Coloso de Rodas’ se guardó en una nota del teléfono mediante una orden de voz."
+        },
+        {
+          "t": "p",
+          "x": "Al empezar a grabar con la cámara de 12 millones de píxeles se enciende un indicador frontal, y cuando Gemini reconoce la escena también puede ocultar automáticamente el rostro de otras personas. A partir del día 10, Gentle Monster ofrecerá programas de prueba en 5 tiendas de Corea, entre ellas la de Seongsu, e iniciará la venta oficial. El precio en Corea va de 650,000 a 700,000 wones según el modelo."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
+          "cap": "Gentle Monster Intelligent Eyewear."
+        }
+      ]
     }
   }
 }

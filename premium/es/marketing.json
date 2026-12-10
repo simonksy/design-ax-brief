@@ -8136,6 +8136,151 @@
           "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
         }
       ]
+    },
+    "marketing/google-aimode-ad-urls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google está probando mostrar URLs en los fragmentos de anuncios de resultados patrocinados dentro de AI Mode. Pude ver el mismo anuncio patrocinado con y sin una URL bajo el enlace del título o titular del resultado patrocinado en Google AI Mode."
+        },
+        {
+          "t": "p",
+          "x": "Lo detectó primero Sachin Patel, que lo publicó en SEW y escribió: “Google AI Mode ahora muestra URLs en los anuncios patrocinados que aparecen al final de la página”."
+        },
+        {
+          "t": "p",
+          "x": "Pude replicarlo; aquí hay una captura de pantalla comparativa para que lo compruebes tú mismo:"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+        },
+        {
+          "t": "p",
+          "x": "Las URLs deberían generar más clics en estos anuncios, pero supongo que Google lo está probando con datos reales."
+        },
+        {
+          "t": "p",
+          "x": "Debate del foro en X."
+        }
+      ]
+    },
+    "marketing/ucp-youtube-ads-checkout": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "Estamos implementando el checkout Universal Commerce Protocol-powered en YouTube Ads para móviles y TV en todo U.S., lo que permite comprar artículos directamente con Google Pay. Ahora puedes comprar productos en el momento en que los ves en los videos, sin abrir nuevas pestañas ni volver a introducir los datos de pago."
+        },
+        {
+          "t": "p",
+          "x": "Desarrollamos junto con la industria el Universal Commerce Protocol (UCP) como estándar abierto. En Google, ya incluye la app Gemini, así como AI Mode y las fichas orgánicas de productos en Search. Cientos de miles de marcas ya están activas en UCP en Google."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+        },
+        {
+          "t": "p",
+          "x": "El checkout UCP-powered funciona en las campañas Demand Gen y Performance Max de YouTube Ads, a través de Google Ads y Display & Video 360. Los productos proceden de tu feed de Google Merchant Center."
+        },
+        {
+          "t": "p",
+          "x": "Se están implementando nuevas integraciones con plataformas de comercio electrónico, como KONG a través de BigCommerce, SharkNinja con Salesforce y diversos comerciantes que usan Stripe. PayPal y WooCommerce llegarán después, y Shopify está ampliando el checkout UCP-powered en Google a todos los comerciantes elegibles de U.S., Canadá y Australia. Como UCP complementa la forma en que los agentes pueden navegar por la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas fiables, incluidas las Tasks en Gemini."
+        }
+      ]
+    },
+    "marketing/butlertill-agentic-buying": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Los agentes deberían gestionar cerca del 10% de las compras de medios de la agencia, propiedad de sus empleados, para enero, y el doble para diciembre."
+        },
+        {
+          "t": "p",
+          "x": "El VP de activación de canales, Ryan Lammela, dijo que las inversiones están impulsadas por el Model Context Protocol, o MCP: cada plataforma que abre un servidor MCP se convierte en un lugar donde un agente puede comprar sin una integración a medida. Puso como ejemplo el servidor de Meta."
+        },
+        {
+          "t": "p",
+          "x": "Incluso con una quinta parte de todas sus compras realizadas por agentes para el próximo diciembre, espera que “la mayor parte de nuestras compras siga haciéndose de la forma, entre comillas, tradicional”. WPP no prevé que su agente de compras gestione compras a escala hasta 2028 como pronto."
+        },
+        {
+          "t": "p",
+          "x": "El plan requiere mucha vigilancia: los agentes recopilan datos a diario y todo lo que parece anómalo se deriva a una persona. La primera compra agéntica de Butler/Till, para la cervecera Geloso Beverage Group junto con Pubmatic, se realizó durante las fiestas de 2025 y redujo drásticamente las comisiones de DSP; después llegaron pilotos en CTV, display y audio con iHeartMedia."
+        }
+      ]
+    },
+    "marketing/profound-coding-agent-marketing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bienvenido al léxico, el marketing B2A, o business-to-agent: llegar a los agentes de AI que hacen la compra final en lugar de una persona e influir en ellos. Agentes de programación como Claude Code y OpenAI Codex pueden decidir de forma autónoma qué herramientas usar durante el desarrollo de código."
+        },
+        {
+          "t": "p",
+          "x": "El jueves, la plataforma de marketing con AI Profound anunció un conjunto de funciones llamado Coding Agent Experience para ayudar a las empresas de software a determinar cuándo y por qué sus herramientas son —y no son— seleccionadas por los agentes de programación."
+        },
+        {
+          "t": "p",
+          "x": "Aunque las reseñas de usuarios y los comentarios en redes sociales tienen peso en AEO, los agentes de programación suelen dar más importancia a la documentación para desarrolladores de fuentes propias, según Joey Loi, Head of Product. Coding Agent Experience evalúa cuatro métricas: presencia, recomendación, alternativa y sentimiento negativo (“rejected”)."
+        },
+        {
+          "t": "p",
+          "x": "Profound analiza datos de prompts obtenidos a través de paneles con licencia y clasificados por sector. “Cuanto más responda tu contenido o tu documentación exactamente a lo que quiere el agente o el cliente”, dijo Loi, “más fácil les resulta entenderte y citar tu contenido”."
+        }
+      ]
+    },
+    "marketing/cafe24-chatgpt-ads-console": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+          "cap": "〈Fuente: Cafe24〉"
+        },
+        {
+          "t": "p",
+          "x": "Los comerciantes en línea que usan Cafe24 ya pueden lanzar anuncios de ChatGPT directamente sin entrar en una página aparte de gestión publicitaria. Cafe24 anunció el día 9 que ha lanzado el servicio 'Anuncios de ChatGPT', que permite crear y gestionar campañas publicitarias de ChatGPT desde las tiendas basadas en su plataforma."
+        },
+        {
+          "t": "p",
+          "x": "El servicio se caracteriza por integrar funciones publicitarias de inteligencia artificial (AI) generativa en el entorno de gestión de la tienda. Desde la sincronización de la información de productos hasta la creación y ejecución de campañas y la gestión de resultados, todo puede hacerse en la página de administración de la tienda de Cafe24."
+        },
+        {
+          "t": "p",
+          "x": "Los anuncios de ChatGPT muestran productos o servicios relacionados mientras el usuario busca información conversando con la AI. A diferencia de los anuncios tradicionales centrados en palabras de búsqueda o en el feed, proponen productos acordes al contexto de la conversación del usuario."
+        },
+        {
+          "t": "p",
+          "x": "También se simplificó el uso. Al vincular una cuenta de anuncios de ChatGPT en el panel de administración de Cafe24, la información registrada en la tienda, como nombres de productos, precios e imágenes, se sincroniza automáticamente. Cuando cambia la información del producto, los datos usados en los anuncios también se actualizan periódicamente."
+        },
+        {
+          "t": "p",
+          "x": "A partir de los productos sincronizados, el comerciante puede fijar el nombre del anuncio, el presupuesto diario, la fecha de finalización y el objetivo, entre otros. Los anuncios aparecen en ChatGPT una vez que superan la revisión de OpenAI y son aprobados. El estado de la campaña (en revisión, activa, en pausa o finalizada) también puede consultarse en el panel de la tienda."
+        },
+        {
+          "t": "p",
+          "x": "También ofrece análisis del rendimiento publicitario. Se pueden consultar métricas clave como impresiones, clics, gasto publicitario, número de compras, ventas y retorno de la inversión publicitaria (ROAS). Con ellas, los comerciantes pueden analizar la eficiencia de sus anuncios y ajustar su estrategia."
+        },
+        {
+          "t": "p",
+          "x": "Lee Jae-seok, director ejecutivo de Cafe24, afirmó: “Que cada vez más consumidores busquen y comparen productos mediante la AI es una nueva oportunidad de crecimiento tanto para Cafe24 como para los comerciantes en línea”, y añadió: “Seguiremos reforzando las capacidades de la plataforma para que la infraestructura comercial de Cafe24 se traduzca en competitividad para el negocio de nuestros clientes, incluso en un mercado cambiante”."
+        },
+        {
+          "t": "p",
+          "x": "Por otra parte, Cafe24 ampliará, a partir de este servicio, la integración con canales de venta y marketing basados en AI generativa. Su objetivo es que los comerciantes en línea puedan usar diversos servicios de marketing con AI desde el entorno de gestión de su propia tienda."
+        }
+      ]
     }
   }
 }

@@ -14640,6 +14640,130 @@
           "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
         }
       ]
+    },
+    "science/google-wmo-flood-pilot": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Googleは過去三年間、世界気象機関(World Meteorological Organization)およびチェコ(Czechia)、ナイジェリア(Nigeria)、ウルグアイ(Uruguay)、ベトナム(Viet Nam)の国家機関と協力し、グローバルな機械学習洪水予報を実運用環境で評価した。パートナーは279か所の河川観測所の過去の流量記録を共有した。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+          "cap": "グローバルモデルの学習に使った約15,000か所の公開河川観測所と、WMOの四つの試行地域。"
+        },
+        {
+          "t": "p",
+          "x": "モデルは世界の約15,000の公開流域で学習したLSTMニューラルネットワークだ。国の流量記録を加えると、Kling-Gupta Efficiency(KGE)の中央値は0.57から0.73へ、Nash-Sutcliffe Efficiencyは0.51から0.64へ上がった。同じ河川網の観測所で学習すると、観測流域と未観測流域の性能差の72%(KGE)から89%(NSE)を取り戻した。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+          "cap": "パートナー観測所における0-dayのKGEスキル分布。"
+        },
+        {
+          "t": "p",
+          "x": "チェコ(Czechia)では、CHMIの現地運用モデルがリードタイム0–1日でGoogleの観測所モデルを上回り、7日目には両者が同程度だった。パートナーの意見を受けてGoogleは水文フレームワークをオープンソース化し、その教訓は七つのモデリングセンターと14の国家機関が参加するWMOの後続試行に生かされた。"
+        }
+      ]
+    },
+    "science/diii-d-ml-spectroscopy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+          "cap": "核融合燃料からの光は光ファイバーを通って特注の分光器に届く。Credit: Shaun Haskey / PPPL"
+        },
+        {
+          "t": "p",
+          "x": "PPPL、General Atomics、Princeton Universityの研究者は、Main Ion Charge Exchange Recombination(MICER)診断のデータを用い、DIII-Dトカマクで核融合燃料が放つ光を解析する機械学習システムを構築した。このデータの解析にかかる時間を数時間から数秒に縮める。"
+        },
+        {
+          "t": "p",
+          "x": "研究者コミュニティはこれまで主に炭素不純物を重水素の代わりとして解析してきた。新手法は燃料を直接測る。燃料がどれほど高温か、プラズマがどれほど速く回転しているかである。Alessandro Bortolonは、コミュニティは「知りたかった量の影を見てきた」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "チームは、この診断が12年以上前に稼働して以来のすべてのDIII-D実験と、今後の実験に適用する計画だ。成果はReview of Scientific Instrumentsに掲載された。"
+        }
+      ]
+    },
+    "science/kth-quantum-neural-operator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+          "cap": "ノイズを含む測定出力、ノイズのない期待出力、誤り緩和後の結果。"
+        },
+        {
+          "t": "p",
+          "x": "KTH Royal Institute of Technologyの研究者は、ノイズの多い量子計算から正しい答えを取り戻す機械学習手法を開発した。Shorの位数発見アルゴリズムの数学的構造を使い、誤りがなければ結果がどう見えるかを再構成する。共著者のStefano Markidisは「ノイズがそのパターンを常に完全に消すわけではない」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "1,351件のシミュレーションテストで、正答の復元率は基準の19%から34%に上がった。シミュレーションデータで学習し、IBMの量子プロセッサ五基で試したところ、成功した回路構成は101のうち35から53に増えた。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+          "cap": "FNOベースの誤り緩和をIBMの量子ハードウェアへzero-shotで転用した結果。"
+        },
+        {
+          "t": "p",
+          "x": "著者らは、この手法が従来の量子誤り訂正を補完しうるとしている。研究はAlgorithmsに掲載された。"
+        }
+      ]
+    },
+    "science/baylor-hippocampus-llm-attention": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+          "cap": "海馬における記録部位。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Baylor College of Medicine、Rice Universityなどの研究者は、てんかん患者10人がThe Moth Radio Hourのポッドキャストを約45分聴く間、海馬の個々のニューロンを記録した。"
+        },
+        {
+          "t": "p",
+          "x": "ニューロンは単語の意味と、節の中での各単語の位置を符号化していた。ある単語への応答は、その単語自体の意味に先行する単語からの重み付き寄与を組み合わせたもので、その重みは同じ言語を処理するLLMのアテンション重みと相関していた。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+          "cap": "LLM(青)と脳データ(赤)で、先行する各単語が「team」にどれだけ影響したか。"
+        },
+        {
+          "t": "p",
+          "x": "著者らは、海馬がLLMのself-attentionに似た計算を使っている可能性を示唆する。研究はNature Human Behaviourに掲載された。"
+        }
+      ]
+    },
+    "science/science-molecule-one-gemini-coupling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google DeepMindとMolecule Oneの研究者は、人工知能と実験用ロボットを使い、中間精製を挟まずに炭素-炭素結合をつくる手法の開発につなげた。両社はNov. 30、査読前のChemRxivプレプリントで成果を発表した。"
+        },
+        {
+          "t": "img",
+          "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+          "cap": "Molecule OneのMaria Labで化学反応を準備するOpentrons OT-2ピペッティングロボット。提供：Molecule One"
+        },
+        {
+          "t": "p",
+          "x": "この反応は還元的アミノ化で第一級アミンとアルデヒドをつなぎ、橋渡し役の窒素原子を取り除いて炭素-炭素結合をつくる。化学者たちはGoogleのGemini 4モデルが示した精製不要の提案10件から3件を選んで試験した。Molecule Oneの自動化ラボ兼AIプラットフォーム「Maria」が実験を計画し、マイクロリットル規模の反応を実行して収率を推定した。"
+        },
+        {
+          "t": "p",
+          "x": "最初の384-wellスクリーニングでは最終生成物が得られなかった。条件を見直した1,728件の実験では、96組のアミン-アルデヒドの組み合わせのうち37組が、少なくとも一つの条件で推定収率10%を超えた。その後メタノールを用いたワンポットのベンチ実験で、チームは三つの生成物を3.9%〜20.5%の収率で単離した。"
+        },
+        {
+          "t": "p",
+          "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
+        }
+      ]
     }
   }
 }

@@ -9668,6 +9668,145 @@
           "x": "A new AI Labelling Taskforce, chaired by Professor John Collomosse, will look at how AI content is presented and labelled online. The consultation closes on 26 January 2027."
         }
       ]
+    },
+    "politics/politics-aisi-draft-best-practice": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Today (Thursday 10 December), the AI Security Institute has published the first versions of three voluntary technical best practices for frontier AI development - firing the starting pistol on a renewed global conversation on how we ensure humans remain firmly in control of AI."
+        },
+        {
+          "t": "p",
+          "x": "The three documents represent experts’ initial thinking on the practical things AI developers could do, following engagement with leading AI companies and industry. They’re underpinned by three principles, knowing when AI goes wrong and being able to step in, transparency around the speed of AI’s development, as well as checking and documenting risks."
+        },
+        {
+          "t": "p",
+          "x": "These are not binding rules and create no new legal obligations. AISI is publishing a ‘first draft’ of what practical AI guardrails could look like, following engagement with Anthropic, Google DeepMind, Meta and OpenAI. They are being published now, ahead of next week’s G20 Summit in Miami."
+        },
+        {
+          "t": "p",
+          "x": "UK AI Minister Kanishka Narayan said: “Last week, the Prime Minister drew his line in the sand: humans must stay in control of AI. Today is about starting the hard work, of finding the practical solutions that make it possible.”"
+        },
+        {
+          "t": "p",
+          "x": "The best practices build on commitments already made in the White House Accord, plus previous commitments like the Bletchley Declaration. They are a first version, to be refined after further engagement, in the coming months."
+        }
+      ]
+    },
+    "politics/politics-broadcast-ai-ethics-code": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
+          "cap": "Kim Jong-cheol, chairman of the Broadcasting Media and Communications Commission, presides over the 56th plenary meeting at the Government Complex Gwacheon on the 9th. [Courtesy of the Broadcasting Media and Communications Commission]"
+        },
+        {
+          "t": "p",
+          "x": "Standards have been set requiring broadcasters to label video, audio and other content generated with artificial intelligence (AI) so that viewers can recognize it. News and current affairs programs may not use AI to generate evidence that establishes the facts of incidents and accidents."
+        },
+        {
+          "t": "p",
+          "x": "The Broadcasting Media and Communications Commission held its 56th plenary meeting on the 9th and adopted the 'Ethical Principles for AI Use in Broadcasting.'"
+        },
+        {
+          "t": "p",
+          "x": "The code consists of 8 basic principles: △human-centeredness △public value and fairness △accountability and compliance △accuracy and reliability △transparency and viewers' right to know △diversity and neutrality △protection of rights and ethical use △innovation through AI technology. It applies to broadcasters, internet multimedia broadcasters (IPTV), and the online video services (OTT) they provide."
+        },
+        {
+          "t": "p",
+          "x": "Stricter standards apply to news and current affairs programs. Direct newsgathering by reporters remains the rule, and AI may be used only as a supporting tool. AI-assisted reports must go through checks and approval by a responsible editor before broadcast. Material depicting or reenacting evidence of incidents and accidents, or the one-sided claims of informants, may not be generated with AI."
+        },
+        {
+          "t": "p",
+          "x": "Labeling methods for AI-generated content differ by program type. News, current affairs, and product promotion and sales broadcasts must display a label on screen while the content airs, while entertainment and educational programs give notice by caption or voice at the start and end. Labels may be omitted, however, for simple backgrounds, production support such as translation or subtitle generation, and clear fiction, where the risk of viewers being misled is low."
+        },
+        {
+          "t": "p",
+          "x": "When the likeness or voice of a real person or a deceased person is recreated, the personal interests of that person or their bereaved family must be respected. The voices and images of reporters, anchors, hosts, performers and others may not be recreated with AI without their consent."
+        },
+        {
+          "t": "p",
+          "x": "In a commission survey of 500 citizens, 83.6% of respondents said they had encountered AI-generated content on broadcasts, and 60.5% of them said they had mistaken it for real footage. Overall, 95.6% of respondents said AI-generated content should be labeled."
+        },
+        {
+          "t": "p",
+          "x": "Commission Chairman Kim Jong-cheol said, “Using AI technology is an opportunity to raise the creativity and competitiveness of broadcasting, but its value can only be fully realized when it is backed by viewers' trust.”"
+        }
+      ]
+    },
+    "politics/politics-nvidia-house-cloud-ownership": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg."
+        },
+        {
+          "t": "p",
+          "x": "“Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say. The new framework will give Nvidia “visibility into where every system is and who is using it,” according to Huang, and will also include physical equipment inspections."
+        },
+        {
+          "t": "p",
+          "x": "“Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China. The supply chain for chips and computers is vast and complex,” Huang’s remarks say. “That complexity explains how diversion happens. It does not excuse it.”"
+        },
+        {
+          "t": "p",
+          "x": "Cloud providers will be required to disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access. This marks the third congressional hearing for Huang. His prepared remarks add that Nvidia is working with the US government and will only offer “regional cloud providers” access to its newest Vera Rubin chip under its new framework."
+        }
+      ]
+    },
+    "politics/politics-csat-ai-cheating-law": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
+          "cap": "A notice on cheating with smart devices [Yonhap News file photo]"
+        },
+        {
+          "t": "p",
+          "x": "A bill suspending for 10 years the exam eligibility of test-takers who commit serious cheating on college entrance exams such as the College Scholastic Ability Test (CSAT) passed the National Assembly plenary session on the 10th. At its plenary session that afternoon, the Assembly passed the amendment to the Higher Education Act with 222 of the 222 members present voting in favor."
+        },
+        {
+          "t": "p",
+          "x": "The bill was drafted to secure the fairness of college entrance exams as cheating with cutting-edge technology such as artificial intelligence (AI) has recently emerged as a social problem. At its core, the amendment voids the exam for serious cheating on the CSAT, university-administered exams and similar tests, and suspends eligibility for that exam for 10 years starting the following year."
+        },
+        {
+          "t": "p",
+          "x": "Serious cheating includes cheating with AI or electronic and communication devices, proxy test-taking, leaking exam questions in advance, and obtaining or using leaked questions. Merely carrying a prohibited item with communication functions voids the exam and suspends eligibility for 1 year. Other minor cheating only voids the exam in question."
+        },
+        {
+          "t": "p",
+          "x": "The amendment also has the Minister of Education consolidate and manage a list of cheaters and notify and share it with each university. Universities must not allow those cheaters to apply for admission or enroll in the year they took the exam or during their suspension period."
+        },
+        {
+          "t": "p",
+          "x": "The amendment takes effect on the day it is promulgated. Provisions on eligibility suspension and on managing and sharing the cheater list apply to cheating caught on or after the 2027 CSAT exam date (November 19 this year). Agreed on by the ruling and opposition parties, the amendment went through the Assembly's Education Committee and Legislation and Judiciary Committee and was put to the plenary session the previous day."
+        }
+      ]
+    },
+    "politics/politics-nist-si-rmf2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo"
+        },
+        {
+          "t": "p",
+          "x": "NIST has released a draft update to its voluntary guidelines for managing risk in super intelligence (SI) technologies. The draft Super Intelligence Risk Management Framework (SI RMF 2.0) updates the guidelines in response to the 2025 White House AI Action Plan and is designed to be easier to use than the 2023 version, while keeping the core attributes and recommendations organizations already rely on."
+        },
+        {
+          "t": "p",
+          "x": "The update incorporates more than three years of user feedback. The overall structure is unchanged: four core organizational functions and 72 subcategories, and the draft is backward-compatible with Version 1.0. It adds a new focus on evolving SI architectures such as agentic and generative SI, closer alignment between the SI life cycle and the framework's core functions, and clarification of an organization's roles in SI risk management."
+        },
+        {
+          "t": "p",
+          "x": "NIST is accepting comments for a 60-day period ending Feb. 8, 2027, and will host a public webinar on Dec. 15. Under the Sept. 29, 2026, Executive Order 14434, NIST now uses the term “super intelligence” in place of “artificial intelligence.”"
+        }
+      ]
     }
   }
 }

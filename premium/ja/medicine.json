@@ -7366,6 +7366,105 @@
           "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
         }
       ]
+    },
+    "medicine/fsmb-clinical-ai-framework": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+        },
+        {
+          "t": "p",
+          "x": "州医事委員会連盟(Federation of State Medical Boards、FSMB)は火曜日、治療法の選択など特定の医療機能を担うAIを監督するための枠組み案を公表した。"
+        },
+        {
+          "t": "p",
+          "x": "利害関係者の意見募集のために出された報告書草案は、通常なら医療行為とみなされる業務をAIが行う場合、同じ保護が適用されるべきだとしている。ツールは該当する場合は連邦の審査を経て、監督下での導入と独立評価を受けたうえで、個々の臨床機能ごとに共有の全国登録簿に掲載され、導入ごとに責任を負う免許保有者が指名される。"
+        },
+        {
+          "t": "p",
+          "x": "導入の権限は州が保持し、各委員会は苦情が生じた際に登録簿を使って責任者を特定する。草案はまだFSMBが採択した方針ではない。"
+        }
+      ]
+    },
+    "medicine/cescail-capsule-polyp-cade": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "大腸カプセル内視鏡でのポリープ検出における、コンピュータ支援検出による読影と臨床医読影の診断精度比較(CESCAIL):多施設・ペア・非劣性診断精度研究。"
+        },
+        {
+          "t": "p",
+          "x": "看護師の事前読影を組み合わせたAI-assisted読影は、標準読影と比べて診断精度を保ちながら、CCE検査における臨床医の読影時間を大幅に短縮する。"
+        },
+        {
+          "t": "p",
+          "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究グループ。The Lancet Digital Health、2026年12月10日オンライン掲載。DOI 10.1016/j.landig.2026.101091。"
+        }
+      ]
+    },
+    "medicine/medscape-gray-areas-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
+          "cap": "写真:gece33, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Medscapeは臨床検索AIプラットフォームの一部としてGray Areasを導入する。根拠となるエビデンスが明確でない場合に、医療者が臨床経路を見極められるよう支援する。WebMD傘下の同社によると、臨床医はこれを通じて「相反するエビデンスを比較検討し、異なる治療アプローチがなぜ適切でありうるかを理解し、明確な答えのない複雑な判断を進める」ことができる。"
+        },
+        {
+          "t": "p",
+          "x": "クエリに応じて生成されるAIの回答には「Gray Area」の表示が付いたモジュールが含まれ、エビデンスが単純ではないことを視覚的に示す。Medscapeの製品担当副社長Brian Kim氏は「別の選択肢があると伝えるのではなく、選択肢の幅と、今ある医学的エビデンスに基づいてリアルタイムで何が変わっているかを示すものだ」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "文献上の結論が定まらない問いを対象とするSnowモデルを持つOpenEvidenceなど新興勢との競争が激しくなるなか、Medscapeは医療ニュースや教育と強化した臨床AI検索を組み合わせている。Kim氏はこの発想がユーザー自身から生まれたと述べ、プラットフォームの利用者は1400万人に上ると付け加えた。"
+        }
+      ]
+    },
+    "medicine/stat-baibys-ivf-sperm-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+          "cap": "APStock"
+        },
+        {
+          "t": "p",
+          "x": "AIが精子選びにも乗り出した。男性因子による不妊の多くは体外受精(in-vitro fertilization)で克服できる。しかし卵子に注入する適切な精子を選ぶのは難しい。一般的な検体では精子細胞の最大96%が異常で、適切な精子を探す作業は時間がかかり、非常に繊細だ。"
+        },
+        {
+          "t": "p",
+          "x": "AIとロボティクスを組み合わせた自動システム(BAIBYS)が初めて、専任の胚培養士なしで精子を自律的に選別・分離した。このシステムの選択は人間の専門家が行うであろう選択と95%一致した。7月にHuman Reproductionで初めて発表されたこの手法は、フランス・パリ(Paris, France)のHôpital des Diaconessesで実施され、二つの胚と一件の妊娠につながった。出産は9月で、研究チームは出産から三カ月後、母子ともに健康だと発表したばかりだ。"
+        },
+        {
+          "t": "p",
+          "x": "生存可能な精子を識別できるシステムはこれまでもあったが、選んだ細胞を分類したうえで物理的に拾い上げ、別の液滴に分離するまで行うのはこれが初めてだ。これによりIVF治療の利用しやすさと費用の手頃さが大きく広がる可能性がある。– Annalisa Merelli"
+        }
+      ]
+    },
+    "medicine/nature-raredx-reasoning-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "希少疾患は世界で数百万人が抱えるが、適時の診断はいまも公衆衛生上の大きな課題である。著者らは希少疾患診断向けのオープンソース推論LLM、RaDaR（Rare Disease Navigator、32B パラメータ）を発表した。公開された自由記述の症例49,170件と合成症例104,666件を用い、推論蒸留と直接選好最適化で学習させた。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+          "cap": "Fig. 1: RaDaRモデルの開発と多段階検証の枠組み。"
+        },
+        {
+          "t": "p",
+          "x": "RaDaRは、671-billion-parameterのDeepSeek-R1を含む評価対象のオープンソースモデルの中で、公開ベンチマークと四つの外部検証データセット全体を通じて最も高い性能を示した。後ろ向きコホート研究では、臨床的な疑いが記録される前に、61.1%の症例で最終診断を提示診断の上位五つに挙げた。平均リードタイムは1.9か月で、初診から臨床的な疑いまでの期間の50.2%に当たる。"
+        },
+        {
+          "t": "p",
+          "x": "無作為化された医師支援試験では、RaDaRの支援により、主要評価項目である医師の希少疾患診断精度がインターネット検索のみの場合と比べて21.4パーセントポイント向上した（P < 0.0001）。アブレーション研究からは、合成データがロングテールの希少疾患に有用な学習シグナルとなることが示唆された。中国臨床試験登録センター（Chinese Clinical Trial Registry）の識別番号はChiCTR2500115619である。"
+        }
+      ]
     }
   }
 }

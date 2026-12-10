@@ -1,245 +1,221 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "movies",
   "cards": [
     {
-      "id": "stanislavsky-bekmambetov-platform",
+      "id": "netshort-black-cat-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
-      "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
-      "mini_headline": "Bekmambetov, Stanislavsky 공개",
+      "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
+      "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
+      "mini_headline": "NetShort에 AI 시리즈",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-            "cap": "Stanislavsky"
+            "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+            "cap": "My Boyfriend Is a Black Cat"
           },
           {
             "t": "p",
-            "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
+            "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존 AIGCXCHANGE @ ATF에서 처음 소개된 작품이다."
           },
           {
             "t": "p",
-            "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 돌았다. 회사 설명으로는 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 같은 경력 있는 영화인들이 이 플랫폼을 써 왔다."
+            "x": "이 존에서 발표된 협업 다섯 건 중 하나다. 가장 눈길을 끈 계약은 MO2 Media와 TVD Asia의 협력이다. 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작한다는 계획이다."
           },
           {
             "t": "p",
-            "x": "Stanislavsky는 지금 영화업계 종사자에게만 초대제로 열려 있다. 회원마다 동료에게 나눠 줄 초대장이 주어지고, 플랫폼 웹사이트에서 직접 신청해도 된다."
+            "x": "시리즈는 50편이 넘고 한 편이 약 90초에서 2분 길이다. 아이디어는 August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 다듬었고, 제작은 MO2 Media가 자사 AI 플랫폼으로 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 창작 판단은 사람 작가와 감독, 편집자가 내렸다고 제작진은 밝혔다."
           },
           {
             "t": "p",
-            "x": "팀이 시나리오를 올리면 Stanislavsky가 장면·인물·장소로 나누고 제작 분야별 브리프를 만든다. 제작진은 이를 받아 각자 맡은 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로도 내보낸다."
+            "x": "NetShort는 2024년 9월 출시돼 170개국 이상에서 서비스 중이다. 10월 Overseas AI Drama Top 100에는 54편을 올려 플랫폼 가운데 가장 많았다."
           },
           {
             "t": "p",
-            "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
-          },
-          {
-            "t": "p",
-            "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
+            "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi가 한 말이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Bekmambetov opens Stanislavsky\nAI filmmaking platform",
-          "body": "Stanislavsky breaks a screenplay into per-department briefs and exports to Premiere Pro, Resolve and Final Cut.",
-          "mini_headline": "Bekmambetov opens Stanislavsky",
+          "headline": "AI series lands on NetShort\nas up to 1,000 more are planned",
+          "body": "An AI romance series heads to NetShort in January 2027, as up to 1,000 AI vertical dramas are planned for Indonesia.",
+          "mini_headline": "AI series lands on NetShort",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Stanislavsky, the AI filmmaking platform from director Timur Bekmambetov (Searching), is now available to the public."
+                "x": "“My Boyfriend Is a Black Cat,” a Korean-language romantic fantasy comedy conceived in Singapore and made with generative AI, will launch worldwide on microdrama platform NetShort in January 2027. It was unveiled at AIGCXCHANGE @ ATF, the AI content zone at Singapore’s Asia TV Forum & Market."
               },
               {
                 "t": "p",
-                "x": "Over the past nine months, Stanislavsky has been in private beta. The company says the platform has been used by several Hollywood studios and established film professionals, including production designer John Myhre (Chicago)."
+                "x": "The title was one of five collaborations announced at the zone. The headline deal pairs MO2 Media with TVD Asia on a plan to produce as many as 1,000 AI-made vertical dramas for the Indonesian market next year."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky is now available to film industry professionals on an invite-only basis. Each member will receive invitations to share with their peers. Professionals can also request access through the platform’s website."
+                "x": "The series runs to more than 50 episodes of roughly 90 seconds to two minutes each. August Pictures developed the idea in AI story incubation workshops led by filmmaker Gavin Lim; MO2 Media handled production on its AI platform, with generative AI used for visual development, character and scene design, video generation and the Korean-language voices. Human writers, directors and editors made the creative calls, according to the producers."
               },
               {
                 "t": "p",
-                "x": "The platform allows teams to upload a screenplay, which Stanislavsky breaks down into scenes, characters, and locations, generating briefs for each area of production. The platform then allows each member of a production to virtually realize their work. Projects can also be exported to standard industry editing software including Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro."
+                "x": "NetShort, launched in September 2024, operates in more than 170 countries; in October it had 54 titles in the Overseas AI Drama Top 100, more than any other platform."
               },
               {
                 "t": "p",
-                "x": "“I believe cinema is a collective art form. Most of us got into filmmaking because we love making movies together,” Bekmambetov said in a statement."
-              },
-              {
-                "t": "p",
-                "x": "“I wanted to bring that same spirit of collaboration and community into the new technological era and put the power of AI in the hands of the people who actually make movies, including the below-the-line professionals whose contributions are so often overlooked. Hollywood spends billions of dollars on production every year, and most of that money goes to people, not technology. I believe the AI transformation should champion these people and elevate their role in filmmaking.”"
+                "x": "“AI does not replace the people who make film and television. It redeploys them,” said YoyWow Space CEO Edmund Ooi."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
-          "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
-          "mini_headline": "Bekmambetov, Stanislavsky 공개",
+          "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
+          "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
+          "mini_headline": "NetShort에 AI 시리즈",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
+                "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존 AIGCXCHANGE @ ATF에서 처음 소개된 작품이다."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 돌았다. 회사 설명으로는 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 같은 경력 있는 영화인들이 이 플랫폼을 써 왔다."
+                "x": "이 존에서 발표된 협업 다섯 건 중 하나다. 가장 눈길을 끈 계약은 MO2 Media와 TVD Asia의 협력이다. 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작한다는 계획이다."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky는 지금 영화업계 종사자에게만 초대제로 열려 있다. 회원마다 동료에게 나눠 줄 초대장이 주어지고, 플랫폼 웹사이트에서 직접 신청해도 된다."
+                "x": "시리즈는 50편이 넘고 한 편이 약 90초에서 2분 길이다. 아이디어는 August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 다듬었고, 제작은 MO2 Media가 자사 AI 플랫폼으로 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 창작 판단은 사람 작가와 감독, 편집자가 내렸다고 제작진은 밝혔다."
               },
               {
                 "t": "p",
-                "x": "팀이 시나리오를 올리면 Stanislavsky가 장면·인물·장소로 나누고 제작 분야별 브리프를 만든다. 제작진은 이를 받아 각자 맡은 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로도 내보낸다."
+                "x": "NetShort는 2024년 9월 출시돼 170개국 이상에서 서비스 중이다. 10월 Overseas AI Drama Top 100에는 54편을 올려 플랫폼 가운데 가장 많았다."
               },
               {
                 "t": "p",
-                "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
+                "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi가 한 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bekmambetovが\nAI映画制作基盤を公開",
-          "body": "脚本を部門別の指示書に分解し、Premiere Proなどの編集ソフトへ書き出せる。",
-          "mini_headline": "Bekmambetov、Stanislavskyを公開",
+          "headline": "NetShortにAI作品\n最大1,000本も計画",
+          "body": "AI作品が2027年1月にNetShortで配信、インドネシアでは最大1,000本を計画。",
+          "mini_headline": "NetShortにAIシリーズ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
+                "x": "シンガポールで企画され、生成AIで制作された韓国語のロマンティック・ファンタジー・コメディ『My Boyfriend Is a Black Cat』が、2027年1月にマイクロドラマ配信プラットフォームNetShortで世界に向けて公開される。シンガポールのAsia TV Forum & MarketのAIコンテンツゾーン「AIGCXCHANGE @ ATF」で発表された。"
               },
               {
                 "t": "p",
-                "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
+                "x": "同作は、このゾーンで発表された五つの協業の一つだ。最大の目玉はMO2 MediaとTVD Asiaの提携で、来年インドネシア市場向けにAIで制作した（AI-made）縦型ドラマを最大1,000本制作する計画である。"
               },
               {
                 "t": "p",
-                "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
+                "x": "シリーズは50話を超え、各話は約90秒から二分ほど。August Picturesが映画監督Gavin Limの主導するAIストーリー・インキュベーション・ワークショップで構想を練り、MO2 Mediaが自社のAIプラットフォームで制作を担った。生成AIはビジュアル開発、キャラクターとシーンのデザイン、映像生成、韓国語の音声に使われた。制作側によれば、創作上の判断は人間の脚本家、監督、編集者が下したという。"
               },
               {
                 "t": "p",
-                "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+                "x": "2024年9月に始まったNetShortは170以上の国で展開している。10月には「Overseas AI Drama Top 100」に54作品が入り、どのプラットフォームよりも多かった。"
               },
               {
                 "t": "p",
-                "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
-              },
-              {
-                "t": "p",
-                "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
+                "x": "「AIは映画やテレビを作る人々に取って代わるものではない。彼らを再配置するのだ」と、YoyWow Space CEOのEdmund Ooiは語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bekmambetov\n推出AI电影制作平台",
-          "body": "该平台将剧本拆解为各部门简报，并可导出至Premiere Pro等剪辑软件。",
-          "mini_headline": "Bekmambetov推出Stanislavsky",
+          "headline": "AI剧集登陆NetShort\n另有至多1,000部在规划",
+          "body": "AI爱情剧将于2027年1月登陆NetShort，印尼另计划至多1,000部AI竖屏剧。",
+          "mini_headline": "AI剧集登陆NetShort",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "导演Timur Bekmambetov（Searching）打造的AI电影制作平台Stanislavsky现已向公众开放。"
+                "x": "《My Boyfriend Is a Black Cat》是一部在新加坡构思、借助生成式AI制作的韩语浪漫奇幻喜剧，将于2027年1月在微短剧平台NetShort全球上线。该剧在新加坡Asia TV Forum & Market的AI内容专区AIGCXCHANGE @ ATF亮相。"
               },
               {
                 "t": "p",
-                "x": "过去九个月，Stanislavsky一直处于非公开测试阶段。公司表示，多家Hollywood制片厂和资深电影从业者使用过该平台，其中包括美术指导John Myhre（Chicago）。"
+                "x": "该剧是专区内公布的五项合作之一。其中最受瞩目的协议由MO2 Media与TVD Asia达成，计划明年为印度尼西亚市场制作多达1,000部AI制作（AI-made）的竖屏剧。"
               },
               {
                 "t": "p",
-                "x": "Stanislavsky目前以邀请制向电影行业专业人士开放。每位成员都会获得可分享给同行的邀请名额。专业人士也可以通过平台官网申请使用。"
+                "x": "该剧共50多集，每集约90秒至两分钟。August Pictures在电影人Gavin Lim主持的AI故事孵化工作坊中打磨了创意；MO2 Media在其AI平台上负责制作，生成式AI用于视觉开发、角色与场景设计、视频生成以及韩语配音。据制作方介绍，创作决策由人类编剧、导演和剪辑师作出。"
               },
               {
                 "t": "p",
-                "x": "团队上传剧本后，Stanislavsky会将其拆解为场景、角色和地点，并为各个制作环节生成简报。随后，剧组每位成员都可以在虚拟环境中实现自己的工作。项目还可导出至Adobe Premiere Pro、DaVinci Resolve和Final Cut Pro等行业标准剪辑软件。"
+                "x": "NetShort于2024年9月上线，业务覆盖170多个国家；10月，它有54部作品进入Overseas AI Drama Top 100，超过其他任何平台。"
               },
               {
                 "t": "p",
-                "x": "“我相信电影是一门集体艺术。我们大多数人投身电影，是因为热爱一起拍电影。”Bekmambetov在声明中说。"
-              },
-              {
-                "t": "p",
-                "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
+                "x": "“AI不会取代制作电影和电视的人，而是重新调配他们。”YoyWow Space CEO Edmund Ooi说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Bekmambetov abre Stanislavsky,\nsu plataforma de cine con AI",
-          "body": "Stanislavsky divide un guion en informes por departamento y exporta a Premiere Pro, Resolve y Final Cut.",
-          "mini_headline": "Bekmambetov abre Stanislavsky",
+          "headline": "Serie de IA llega a NetShort\ny se planean hasta 1,000 más",
+          "body": "Una serie romántica de IA llega a NetShort en enero de 2027 y se prevén hasta 1,000 dramas verticales para Indonesia.",
+          "mini_headline": "Serie de IA llega a NetShort",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Stanislavsky, la plataforma de cine con AI del director Timur Bekmambetov (Searching), ya está disponible para el público."
+                "x": "“My Boyfriend Is a Black Cat”, una comedia romántica de fantasía en coreano concebida en Singapur y realizada con IA generativa, se estrenará en todo el mundo en la plataforma de microdramas NetShort en enero de 2027. Se presentó en AIGCXCHANGE @ ATF, la zona de contenidos de IA del Asia TV Forum & Market de Singapur."
               },
               {
                 "t": "p",
-                "x": "Durante los últimos nueve meses, Stanislavsky ha estado en beta privada. La empresa afirma que la plataforma ha sido utilizada por varios estudios de Hollywood y por profesionales consolidados del cine, entre ellos el diseñador de producción John Myhre (Chicago)."
+                "x": "El título fue una de las cinco colaboraciones anunciadas en la zona. El acuerdo principal une a MO2 Media con TVD Asia en un plan para producir hasta 1,000 dramas verticales hechos con IA (AI-made) para el mercado indonesio el próximo año."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky ya está disponible para profesionales de la industria cinematográfica solo por invitación. Cada miembro recibirá invitaciones para compartir con sus colegas. Los profesionales también pueden solicitar acceso a través del sitio web de la plataforma."
+                "x": "La serie tiene más de 50 episodios de entre unos 90 segundos y dos minutos cada uno. August Pictures desarrolló la idea en talleres de incubación de historias con IA dirigidos por el cineasta Gavin Lim; MO2 Media se encargó de la producción en su plataforma de IA, y la IA generativa se usó para el desarrollo visual, el diseño de personajes y escenas, la generación de video y las voces en coreano. Según los productores, las decisiones creativas las tomaron guionistas, directores y editores humanos."
               },
               {
                 "t": "p",
-                "x": "La plataforma permite a los equipos subir un guion, que Stanislavsky desglosa en escenas, personajes y localizaciones, y genera informes para cada área de la producción. Después, cada miembro de la producción puede materializar su trabajo de forma virtual. Los proyectos también pueden exportarse a programas de edición estándar del sector, como Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+                "x": "NetShort, lanzada en septiembre de 2024, opera en más de 170 países; en octubre tenía 54 títulos en el Overseas AI Drama Top 100, más que cualquier otra plataforma."
               },
               {
                 "t": "p",
-                "x": "“Creo que el cine es una forma de arte colectiva. La mayoría de nosotros llegamos al cine porque nos encanta hacer películas juntos”, dijo Bekmambetov en un comunicado."
-              },
-              {
-                "t": "p",
-                "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
+                "x": "“La IA no reemplaza a las personas que hacen cine y televisión. Las redistribuye”, dijo Edmund Ooi, CEO de YoyWow Space."
               }
             ]
           }
@@ -247,157 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Bekmambetov,\nAI 영화 플랫폼 공개",
-          "body": "대본을 부서별 브리프로 쪼개 Premiere Pro 등 편집툴로 내보낸다.",
-          "mini_headline": "Bekmambetov, Stanislavsky 공개",
+          "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
+          "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
+          "mini_headline": "NetShort에 AI 시리즈",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Timur Bekmambetov(Searching) 감독의 AI 영화 제작 플랫폼 Stanislavsky가 일반에 공개됐다."
+                "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 작품은 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존인 AIGCXCHANGE @ ATF에서 처음 소개됐다."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky는 지난 아홉 달 동안 비공개 베타로 운영됐다. 회사에 따르면 여러 Hollywood 스튜디오와 프로덕션 디자이너 John Myhre(Chicago) 등 경력 있는 영화인들이 이 플랫폼을 써 왔다."
+                "x": "이 작품은 이 존에서 발표된 협업 다섯 건 가운데 하나다. 가장 주목받은 계약은 MO2 Media와 TVD Asia의 협력으로, 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작하는 계획이다."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky는 현재 영화업계 종사자에게 초대제로 열려 있다. 각 회원은 동료와 나눌 초대장을 받는다. 플랫폼 웹사이트에서 직접 이용을 신청할 수도 있다."
+                "x": "시리즈는 50편이 넘고, 한 편 길이는 약 90초에서 2분이다. August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 아이디어를 발전시켰고, MO2 Media가 자사 AI 플랫폼으로 제작을 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 제작진에 따르면 창작상의 판단은 사람 작가와 감독, 편집자가 내렸다."
               },
               {
                 "t": "p",
-                "x": "팀이 시나리오를 올리면 Stanislavsky가 장면, 인물, 장소로 나누고 제작 분야별 브리프를 만든다. 이어 제작진 각자가 자기 작업을 가상으로 구현해 볼 수 있다. 프로젝트는 Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro 같은 업계 표준 편집 소프트웨어로 내보낼 수도 있다."
+                "x": "2024년 9월 출시된 NetShort는 170개국 이상에서 서비스한다. 10월에는 Overseas AI Drama Top 100에 54편을 올려 어느 플랫폼보다 많았다."
               },
               {
                 "t": "p",
-                "x": "“영화는 집단 예술이라고 믿는다. 우리 대부분은 함께 영화를 만드는 일이 좋아서 이 일을 시작했다.” Bekmambetov는 성명에서 이렇게 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
+                "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi의 말이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Bekmambetovが\nAI映画制作基盤を公開",
-          "body": "脚本を部門別の指示書に分解し、Premiere Proなどの編集ソフトへ書き出せる。",
-          "mini_headline": "Bekmambetov、Stanislavskyを公開",
+          "headline": "NetShortにAI作品\n最大1,000本も計画",
+          "body": "AI作品が2027年1月にNetShortで配信、インドネシアでは最大1,000本を計画。",
+          "mini_headline": "NetShortにAIシリーズ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Timur Bekmambetov監督（Searching）のAI映画制作プラットフォームStanislavskyが一般公開された。"
+                "x": "シンガポールで企画され、生成AIで制作された韓国語のロマンティック・ファンタジー・コメディ『My Boyfriend Is a Black Cat』が、2027年1月にマイクロドラマ配信プラットフォームNetShortで世界に向けて公開される。シンガポールのAsia TV Forum & MarketのAIコンテンツゾーン「AIGCXCHANGE @ ATF」で発表された。"
               },
               {
                 "t": "p",
-                "x": "Stanislavskyは過去九か月にわたりプライベートベータとして運用されてきた。同社によると、複数のHollywoodスタジオや、プロダクションデザイナーのJohn Myhre（Chicago）をはじめとする実績ある映画人が利用してきたという。"
+                "x": "同作は、このゾーンで発表された五つの協業の一つだ。最大の目玉はMO2 MediaとTVD Asiaの提携で、来年インドネシア市場向けにAIで制作した（AI-made）縦型ドラマを最大1,000本制作する計画である。"
               },
               {
                 "t": "p",
-                "x": "Stanislavskyは現在、映画業界のプロに招待制で開放されている。各メンバーには仲間と共有できる招待枠が配られる。プラットフォームのウェブサイトから利用を申請することもできる。"
+                "x": "シリーズは50話を超え、各話は約90秒から二分ほど。August Picturesが映画監督Gavin Limの主導するAIストーリー・インキュベーション・ワークショップで構想を練り、MO2 Mediaが自社のAIプラットフォームで制作を担った。生成AIはビジュアル開発、キャラクターとシーンのデザイン、映像生成、韓国語の音声に使われた。制作側によれば、創作上の判断は人間の脚本家、監督、編集者が下したという。"
               },
               {
                 "t": "p",
-                "x": "チームが脚本をアップロードすると、Stanislavskyがシーン、登場人物、ロケーションに分解し、制作の各分野向けの指示書を生成する。そのうえで制作に関わる各メンバーが自分の仕事を仮想的に形にできる。プロジェクトはAdobe Premiere Pro、DaVinci Resolve、Final Cut Proといった業界標準の編集ソフトに書き出すことも可能だ。"
+                "x": "2024年9月に始まったNetShortは170以上の国で展開している。10月には「Overseas AI Drama Top 100」に54作品が入り、どのプラットフォームよりも多かった。"
               },
               {
                 "t": "p",
-                "x": "「映画は集団の芸術だと信じている。私たちの多くは、皆で映画を作ることが好きでこの道に入った」とBekmambetovは声明で述べた。"
-              },
-              {
-                "t": "p",
-                "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
+                "x": "「AIは映画やテレビを作る人々に取って代わるものではない。彼らを再配置するのだ」と、YoyWow Space CEOのEdmund Ooiは語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Bekmambetov\n推出AI电影制作平台",
-          "body": "该平台将剧本拆解为各部门简报，并可导出至Premiere Pro等剪辑软件。",
-          "mini_headline": "Bekmambetov推出Stanislavsky",
+          "headline": "AI剧集登陆NetShort\n另有至多1,000部在规划",
+          "body": "AI爱情剧将于2027年1月登陆NetShort，印尼另计划至多1,000部AI竖屏剧。",
+          "mini_headline": "AI剧集登陆NetShort",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "导演Timur Bekmambetov（Searching）打造的AI电影制作平台Stanislavsky现已向公众开放。"
+                "x": "《My Boyfriend Is a Black Cat》是一部在新加坡构思、借助生成式AI制作的韩语浪漫奇幻喜剧，将于2027年1月在微短剧平台NetShort全球上线。该剧在新加坡Asia TV Forum & Market的AI内容专区AIGCXCHANGE @ ATF亮相。"
               },
               {
                 "t": "p",
-                "x": "过去九个月，Stanislavsky一直处于非公开测试阶段。公司表示，多家Hollywood制片厂和资深电影从业者使用过该平台，其中包括美术指导John Myhre（Chicago）。"
+                "x": "该剧是专区内公布的五项合作之一。其中最受瞩目的协议由MO2 Media与TVD Asia达成，计划明年为印度尼西亚市场制作多达1,000部AI制作（AI-made）的竖屏剧。"
               },
               {
                 "t": "p",
-                "x": "Stanislavsky目前以邀请制向电影行业专业人士开放。每位成员都会获得可分享给同行的邀请名额。专业人士也可以通过平台官网申请使用。"
+                "x": "该剧共50多集，每集约90秒至两分钟。August Pictures在电影人Gavin Lim主持的AI故事孵化工作坊中打磨了创意；MO2 Media在其AI平台上负责制作，生成式AI用于视觉开发、角色与场景设计、视频生成以及韩语配音。据制作方介绍，创作决策由人类编剧、导演和剪辑师作出。"
               },
               {
                 "t": "p",
-                "x": "团队上传剧本后，Stanislavsky会将其拆解为场景、角色和地点，并为各个制作环节生成简报。随后，剧组每位成员都可以在虚拟环境中实现自己的工作。项目还可导出至Adobe Premiere Pro、DaVinci Resolve和Final Cut Pro等行业标准剪辑软件。"
+                "x": "NetShort于2024年9月上线，业务覆盖170多个国家；10月，它有54部作品进入Overseas AI Drama Top 100，超过其他任何平台。"
               },
               {
                 "t": "p",
-                "x": "“我相信电影是一门集体艺术。我们大多数人投身电影，是因为热爱一起拍电影。”Bekmambetov在声明中说。"
-              },
-              {
-                "t": "p",
-                "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
+                "x": "“AI不会取代制作电影和电视的人，而是重新调配他们。”YoyWow Space CEO Edmund Ooi说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Bekmambetov abre Stanislavsky,\nsu plataforma de cine con AI",
-          "body": "Stanislavsky divide un guion en informes por departamento y exporta a Premiere Pro, Resolve y Final Cut.",
-          "mini_headline": "Bekmambetov abre Stanislavsky",
+          "headline": "Serie de IA llega a NetShort\ny se planean hasta 1,000 más",
+          "body": "Una serie romántica de IA llega a NetShort en enero de 2027 y se prevén hasta 1,000 dramas verticales para Indonesia.",
+          "mini_headline": "Serie de IA llega a NetShort",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
-                "cap": "Stanislavsky"
+                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+                "cap": "My Boyfriend Is a Black Cat"
               },
               {
                 "t": "p",
-                "x": "Stanislavsky, la plataforma de cine con AI del director Timur Bekmambetov (Searching), ya está disponible para el público."
+                "x": "“My Boyfriend Is a Black Cat”, una comedia romántica de fantasía en coreano concebida en Singapur y realizada con IA generativa, se estrenará en todo el mundo en la plataforma de microdramas NetShort en enero de 2027. Se presentó en AIGCXCHANGE @ ATF, la zona de contenidos de IA del Asia TV Forum & Market de Singapur."
               },
               {
                 "t": "p",
-                "x": "Durante los últimos nueve meses, Stanislavsky ha estado en beta privada. La empresa afirma que la plataforma ha sido utilizada por varios estudios de Hollywood y por profesionales consolidados del cine, entre ellos el diseñador de producción John Myhre (Chicago)."
+                "x": "El título fue una de las cinco colaboraciones anunciadas en la zona. El acuerdo principal une a MO2 Media con TVD Asia en un plan para producir hasta 1,000 dramas verticales hechos con IA (AI-made) para el mercado indonesio el próximo año."
               },
               {
                 "t": "p",
-                "x": "Stanislavsky ya está disponible para profesionales de la industria cinematográfica solo por invitación. Cada miembro recibirá invitaciones para compartir con sus colegas. Los profesionales también pueden solicitar acceso a través del sitio web de la plataforma."
+                "x": "La serie tiene más de 50 episodios de entre unos 90 segundos y dos minutos cada uno. August Pictures desarrolló la idea en talleres de incubación de historias con IA dirigidos por el cineasta Gavin Lim; MO2 Media se encargó de la producción en su plataforma de IA, y la IA generativa se usó para el desarrollo visual, el diseño de personajes y escenas, la generación de video y las voces en coreano. Según los productores, las decisiones creativas las tomaron guionistas, directores y editores humanos."
               },
               {
                 "t": "p",
-                "x": "La plataforma permite a los equipos subir un guion, que Stanislavsky desglosa en escenas, personajes y localizaciones, y genera informes para cada área de la producción. Después, cada miembro de la producción puede materializar su trabajo de forma virtual. Los proyectos también pueden exportarse a programas de edición estándar del sector, como Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+                "x": "NetShort, lanzada en septiembre de 2024, opera en más de 170 países; en octubre tenía 54 títulos en el Overseas AI Drama Top 100, más que cualquier otra plataforma."
               },
               {
                 "t": "p",
-                "x": "“Creo que el cine es una forma de arte colectiva. La mayoría de nosotros llegamos al cine porque nos encanta hacer películas juntos”, dijo Bekmambetov en un comunicado."
-              },
-              {
-                "t": "p",
-                "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
+                "x": "“La IA no reemplaza a las personas que hacen cine y televisión. Las redistribuye”, dijo Edmund Ooi, CEO de YoyWow Space."
               }
             ]
           }
@@ -405,15 +365,15 @@
       }
     },
     {
-      "id": "youtube-likeness-detection-all",
+      "id": "equity-fry-personality-rights",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
-      "body": "YouTube 계정만 있으면 앱에서 AI 딥페이크를 찾아 삭제를 요청할 수 있다.",
-      "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
+      "headline": "Stephen Fry 나선\nEquity AI 인격권",
+      "body": "Equity가 무단 AI 복제를 막는 인격권을 MPs에 메일로 요구하자고 나섰다.",
+      "mini_headline": "Fry, AI 인격권 운동 앞장",
       "tool": "Movies",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+      "source": "Equity",
+      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -421,179 +381,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-            "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
+            "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
           },
           {
             "t": "p",
-            "x": "YouTube가 딥페이크 탐지 도구의 적용 범위를 넓히고 문턱도 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트를 보면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정만 있으면 누구나 쓸 수 있다."
+            "x": "Sir Stephen Fry가 AI 남용을 막을 법 개정을 정부에 촉구하는 Equity 새 영상에 나왔다. 소셜미디어용 짧은 영상으로, 연기자와 대중을 디지털 복제물에서 지킬 새 '인격권'을 요구하는 우리 캠페인의 하나다."
           },
           {
             "t": "p",
-            "x": "지금까지 YouTube는 크리에이터라면 누구나 가입하게 했지만 채널이 없는 사람은 쓸 길이 없었고, 기능도 컴퓨터의 YouTube Studio에서만 열렸다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
+            "x": "코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 영상에 함께했다."
           },
           {
             "t": "p",
-            "x": "초상 탐지는 아직 얼굴이 담긴 AI 이미지만 잡아내지만, 회사는 음성 딥페이크까지 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 여전히 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용으로 적혀 있다. 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
+            "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
           },
           {
             "t": "p",
-            "x": "이용에 동의하면 사진이 붙은 신분증(ID) 사본을 공유하고 짧은 영상을 찍어 회사에 얼굴과 목소리 샘플을 넘기게 된다. 그러면 YouTube가 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토해 삭제를 요청하면 된다."
+            "x": "정부는 이 문제로 의견을 수렴하겠다고 약속했지만 일정은 아직 정하지 않았다. 초상권이라고도 하는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호한다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리로 이뤄진다."
+          },
+          {
+            "t": "p",
+            "x": "우리는 시민들이 지역구 MP에게 이메일로 인격권 도입 지지를 요청해 주길 바란다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "YouTube likeness detection\nnow open to every account",
-          "body": "Any YouTube account holder can now enroll via the mobile app to find AI deepfakes of their face and request takedowns.",
-          "mini_headline": "YouTube deepfake detection for all",
+          "headline": "Stephen Fry fronts Equity call\nfor AI personality rights",
+          "body": "Equity urges the public to email MPs for personality rights against unconsented AI replicas of voice and likeness.",
+          "mini_headline": "Fry fronts AI rights push",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "The YouTube logo on a phone surrounded by a red ring."
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube is expanding its deepfake detection tool and making it easier for people to access. Likeness detection, which can alert people to AI-generated clones of their face in videos, is now available to anyone with a YouTube account, according to an update shared by creator liaison Rene Ritchie."
+                "x": "Sir Stephen Fry features in a new Equity video calling for the government to change the law to clamp down on AI abuses. The social media short is part of our campaign for new 'personality rights' to protect performers and the public from digital replicas."
               },
               {
                 "t": "p",
-                "x": "Until now, YouTube allowed all its creators to enroll, but there were no options for people without an existing channel, and the feature was only available via YouTube Studio on a computer. “You can now onboard, receive alerts for potential AI-generated or altered matches of your face, and submit removal requests directly from the YouTube app on iPhone and Android, and this protection is available to all signed-in users, even if you don't already have a channel,” Ritchie said."
+                "x": "Other contributors to the video are comedian Ben Miller; actor and director Freddie Fox; actor Chipo Chung; actor and Equity councillor Roshani Abbey; and actor and Equity president Lynda Rooke."
               },
               {
                 "t": "p",
-                "x": "Likeness detection can currently only flag AI images of faces, but the company has said it plans to expand it to audio deepfakes. YouTube's help center page still says the feature is only for channel owners and managers in YouTube Studio, though it is available via the settings menu in the YouTube app."
+                "x": "It opens with Sir Stephen saying: \"In a world of AI, we must protect ourselves from big tech theft.\" And goes on to say: \"Right now, AI companies can take your voice or likeness to create digital replicas, which they can use in nearly any way they like – without your consent and without paying you.\""
               },
               {
                 "t": "p",
-                "x": "Once you opt in, you share a copy of your photo ID and record a brief video so the company has a sample of your face and voice. YouTube then scans videos for matches and flags clips with an AI-generated or AI-edited copy of your face. Users can review matches and request a takedown."
+                "x": "The government has promised to consult on the issue but has not yet set a timeframe. Personality rights, sometimes called image rights, would protect a person's unique physical appearance, voice, mannerisms and movement: a property right enabling professional performers to license use of their likeness, and personal rights allowing everyone to object to unauthorised digital replicas."
+              },
+              {
+                "t": "p",
+                "x": "We are asking people to email their MP to ask them to back the introduction of personality rights."
               }
             ]
           }
         },
         "ko": {
-          "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
-          "body": "YouTube 계정만 있으면 앱에서 AI 딥페이크를 찾아 삭제를 요청할 수 있다.",
-          "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
+          "headline": "Stephen Fry 나선\nEquity AI 인격권",
+          "body": "Equity가 무단 AI 복제를 막는 인격권을 MPs에 메일로 요구하자고 나섰다.",
+          "mini_headline": "Fry, AI 인격권 운동 앞장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube가 딥페이크 탐지 도구의 적용 범위를 넓히고 문턱도 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트를 보면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정만 있으면 누구나 쓸 수 있다."
+                "x": "Sir Stephen Fry가 AI 남용을 막을 법 개정을 정부에 촉구하는 Equity 새 영상에 나왔다. 소셜미디어용 짧은 영상으로, 연기자와 대중을 디지털 복제물에서 지킬 새 '인격권'을 요구하는 우리 캠페인의 하나다."
               },
               {
                 "t": "p",
-                "x": "지금까지 YouTube는 크리에이터라면 누구나 가입하게 했지만 채널이 없는 사람은 쓸 길이 없었고, 기능도 컴퓨터의 YouTube Studio에서만 열렸다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
+                "x": "코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 영상에 함께했다."
               },
               {
                 "t": "p",
-                "x": "초상 탐지는 아직 얼굴이 담긴 AI 이미지만 잡아내지만, 회사는 음성 딥페이크까지 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 여전히 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용으로 적혀 있다. 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
+                "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
               },
               {
                 "t": "p",
-                "x": "이용에 동의하면 사진이 붙은 신분증(ID) 사본을 공유하고 짧은 영상을 찍어 회사에 얼굴과 목소리 샘플을 넘기게 된다. 그러면 YouTube가 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토해 삭제를 요청하면 된다."
+                "x": "정부는 이 문제로 의견을 수렴하겠다고 약속했지만 일정은 아직 정하지 않았다. 초상권이라고도 하는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호한다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리로 이뤄진다."
+              },
+              {
+                "t": "p",
+                "x": "우리는 시민들이 지역구 MP에게 이메일로 인격권 도입 지지를 요청해 주길 바란다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "YouTubeの肖像検出\n全アカウントに開放",
-          "body": "YouTubeアカウントがあればアプリでAIの顔ディープフェイクを探し削除を求められる。",
-          "mini_headline": "YouTubeのディープフェイク検出を全員に",
+          "headline": "Stephen Fry起用\nEquityがAI人格権訴え",
+          "body": "Equityは声や容姿の無断AI複製に対抗する人格権を求め、MPsへのメールを呼びかけた。",
+          "mini_headline": "FryがAI人格権を後押し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "赤いリングに囲まれたスマートフォン上のYouTubeロゴ。"
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTubeはディープフェイク検出ツールを拡大し、より利用しやすくした。クリエイター・リエゾンのRene Ritchieが共有したアップデートによると、動画内の自分の顔のAI-generatedな複製を知らせる肖像検出機能が、YouTubeアカウントを持つ誰でも使えるようになった。"
+                "x": "Sir Stephen Fryが、AIの悪用を取り締まるよう政府に法改正を求めるEquityの新しい動画に出演した。このSNS向けショート動画は、デジタルレプリカから俳優と市民を守る新たな「人格権」を求める私たちのキャンペーンの一環だ。"
               },
               {
                 "t": "p",
-                "x": "これまでYouTubeはすべてのクリエイターに登録を認めていたが、チャンネルを持たない人には選択肢がなく、機能もパソコンのYouTube Studioからしか使えなかった。Ritchieは「iPhoneとAndroidのYouTubeアプリから直接登録し、AI-generatedまたは改変された可能性のある顔の一致についてアラートを受け取り、削除リクエストを送信できるようになった。この保護はチャンネルを持っていなくても、サインインしたすべてのユーザーが利用できる」と述べた。"
+                "x": "動画にはほかに、コメディアンのBen Miller、俳優・監督のFreddie Fox、俳優のChipo Chung、俳優でEquity評議員のRoshani Abbey、俳優でEquity会長のLynda Rookeも参加している。"
               },
               {
                 "t": "p",
-                "x": "肖像検出は現在、顔のAI画像しか検出できないが、同社は音声のディープフェイクにも広げる計画だとしている。YouTubeのヘルプセンターのページには、この機能はYouTube Studioのチャンネル所有者と管理者向けだとまだ書かれているが、YouTubeアプリの設定メニューからも利用できる。"
+                "x": "動画はSir Stephenの次の言葉で始まる。「AIの世界で、私たちは巨大テックの盗みから身を守らなければならない」。さらにこう続ける。「今、AI企業はあなたの声や容姿を取り込んでデジタルレプリカを作り、ほぼ好きなように使える。あなたの同意もなく、対価も払わずに」"
               },
               {
                 "t": "p",
-                "x": "オプトインすると、写真付きID（身分証）のコピーを共有し、短い動画を録画して、同社に顔と声のサンプルを提供する。YouTubeはその後、動画をスキャンして一致を探し、顔のAI-generatedまたはAI-editedな複製を含むクリップにフラグを付ける。ユーザーは一致を確認し、削除を求めることができる。"
+                "x": "政府はこの問題について協議を行うと約束したが、時期はまだ決めていない。肖像権とも呼ばれる人格権は、人の固有の外見、声、癖、動きを守るものだ。職業俳優が自らの肖像の使用をライセンスできる財産権と、誰もが無断のデジタルレプリカに異議を唱えられる人格的権利から成る。"
+              },
+              {
+                "t": "p",
+                "x": "私たちは、地元のMPにメールを送り、人格権の導入を支持するよう求めてほしいと呼びかけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "YouTube肖像检测\n向所有账户开放",
-          "body": "任何YouTube账户持有者都可通过手机应用注册，查找自己面孔的AI深度伪造并申请删除。",
-          "mini_headline": "YouTube深度伪造检测向所有人开放",
+          "headline": "Stephen Fry助阵\nEquity呼吁AI人格权",
+          "body": "Equity呼吁公众给MPs发邮件，争取人格权以对抗未经同意的AI声音与肖像复制。",
+          "mini_headline": "Fry为AI人格权发声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "手机上的YouTube标志，周围环绕着一圈红环。"
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube正在扩大其深度伪造检测工具，并降低使用门槛。根据创作者联络人Rene Ritchie分享的更新，肖像检测功能可以提醒用户视频中出现了自己面孔的AI-generated克隆，现在所有拥有YouTube账户的人都可以使用。"
+                "x": "Sir Stephen Fry出演了Equity的一段新视频，呼吁政府修改法律、遏制AI滥用。这部社交媒体短片是我们争取新“人格权”运动的一部分，旨在保护表演者和公众免受数字复制品侵害。"
               },
               {
                 "t": "p",
-                "x": "此前，YouTube允许所有创作者注册，但没有频道的人无从使用，而且该功能只能在电脑上通过YouTube Studio使用。Ritchie表示：“现在你可以直接在iPhone和Android上的YouTube应用中注册，接收可能是AI-generated或经过篡改的面孔匹配提醒，并提交删除请求；即使你还没有频道，所有已登录用户都能获得这项保护。”"
+                "x": "参与视频的还有喜剧演员Ben Miller、演员兼导演Freddie Fox、演员Chipo Chung、演员兼Equity理事Roshani Abbey，以及演员兼Equity主席Lynda Rooke。"
               },
               {
                 "t": "p",
-                "x": "肖像检测目前只能标记面孔的AI图像，但公司表示计划将其扩展到音频深度伪造。YouTube帮助中心页面仍写着该功能仅面向YouTube Studio中的频道所有者和管理者，不过在YouTube应用的设置菜单中也能使用。"
+                "x": "视频开头，Sir Stephen说：“在AI的世界里，我们必须保护自己免遭大型科技公司的窃取。”他接着说：“眼下，AI公司可以拿走你的声音或肖像来制作数字复制品，几乎可以随心所欲地使用——既不经你同意，也不付你报酬。”"
               },
               {
                 "t": "p",
-                "x": "选择加入后，用户需要分享一份带照片的ID复印件，并录制一段简短视频，让公司获得其面孔和声音的样本。随后，YouTube会扫描视频寻找匹配项，并标记含有用户面孔AI-generated或AI-edited副本的片段。用户可以审核匹配项并申请删除。"
+                "x": "政府已承诺就此问题征求意见，但尚未确定时间表。人格权有时也称形象权，将保护一个人独特的外貌、声音、举止和动作：其中的财产权让职业表演者可以授权他人使用自己的形象，人身权利则让每个人都能反对未经授权的数字复制品。"
+              },
+              {
+                "t": "p",
+                "x": "我们呼吁大家给自己选区的MP发邮件，请他们支持引入人格权。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Detección de rostros de YouTube\nabierta ya a todas las cuentas",
-          "body": "Quien tenga cuenta de YouTube ya puede usar la app móvil para hallar deepfakes con AI de su cara y pedir su retirada.",
-          "mini_headline": "Detección de deepfakes de YouTube para todos",
+          "headline": "Stephen Fry encabeza el llamado\nde Equity: derechos ante la IA",
+          "body": "Equity pide escribir a los MPs por derechos de personalidad ante réplicas de voz e imagen con IA no consentidas.",
+          "mini_headline": "Fry impulsa derechos ante la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "El logotipo de YouTube en un teléfono rodeado por un anillo rojo."
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube amplía su herramienta de detección de deepfakes y facilita el acceso a ella. La detección de parecido, que avisa a las personas de clones AI-generated de su rostro en videos, ya está disponible para cualquiera con una cuenta de YouTube, según una actualización compartida por el enlace con creadores Rene Ritchie."
+                "x": "Sir Stephen Fry aparece en un nuevo video de Equity que pide al Gobierno cambiar la ley para frenar los abusos de la inteligencia artificial (AI). El corto para redes sociales forma parte de nuestra campaña por nuevos 'derechos de personalidad' que protejan a los intérpretes y al público de las réplicas digitales."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, YouTube permitía inscribirse a todos sus creadores, pero no había opciones para quienes no tenían un canal, y la función solo estaba disponible en YouTube Studio desde una computadora. “Ahora puedes inscribirte, recibir alertas de posibles coincidencias de tu rostro AI-generated o alteradas y enviar solicitudes de retirada directamente desde la app de YouTube en iPhone y Android, y esta protección está disponible para todos los usuarios que hayan iniciado sesión, aunque todavía no tengan un canal”, dijo Ritchie."
+                "x": "También participan en el video el humorista Ben Miller; el actor y director Freddie Fox; la actriz Chipo Chung; la actriz y consejera de Equity Roshani Abbey; y la actriz y presidenta de Equity Lynda Rooke."
               },
               {
                 "t": "p",
-                "x": "Por ahora, la detección de parecido solo puede señalar imágenes de rostros creadas con AI, pero la empresa ha dicho que planea ampliarla a los deepfakes de audio. La página del centro de ayuda de YouTube todavía indica que la función es solo para propietarios y administradores de canales en YouTube Studio, aunque está disponible en el menú de configuración de la app de YouTube."
+                "x": "Comienza con Sir Stephen diciendo: “En un mundo de IA, debemos protegernos del robo de las grandes tecnológicas”. Y continúa: “Ahora mismo, las empresas de IA pueden tomar tu voz o tu imagen para crear réplicas digitales, que pueden usar casi como quieran, sin tu consentimiento y sin pagarte”."
               },
               {
                 "t": "p",
-                "x": "Al inscribirte, compartes una copia de tu documento de identidad con foto (ID) y grabas un video breve para que la empresa tenga una muestra de tu rostro y tu voz. Después, YouTube analiza los videos en busca de coincidencias y marca los clips con una copia AI-generated o AI-edited de tu rostro. Los usuarios pueden revisar las coincidencias y solicitar su retirada."
+                "x": "El Gobierno ha prometido abrir una consulta sobre el tema, pero aún no ha fijado un calendario. Los derechos de personalidad, a veces llamados derechos de imagen, protegerían la apariencia física, la voz, los gestos y el movimiento únicos de una persona: un derecho de propiedad que permitiría a los intérpretes profesionales licenciar el uso de su imagen, y derechos personales que permitirían a cualquiera oponerse a réplicas digitales no autorizadas."
+              },
+              {
+                "t": "p",
+                "x": "Pedimos a la gente que escriba un correo a su MP para pedirle que apoye la introducción de los derechos de personalidad."
               }
             ]
           }
@@ -601,125 +579,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "YouTube 초상 탐지,\n모든 계정에 개방",
-          "body": "YouTube 계정만 있으면 앱으로 AI 딥페이크를 찾아 삭제 요청할 수 있다.",
-          "mini_headline": "YouTube 딥페이크 탐지, 모든 계정에",
+          "headline": "Stephen Fry 나선\nEquity AI 인격권",
+          "body": "Equity가 무단 AI 복제를 막을 인격권을 MPs에 메일로 요구하자고 했다.",
+          "mini_headline": "Fry, AI 인격권 운동 앞장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube가 딥페이크 탐지 도구를 확대하고 이용 문턱을 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트에 따르면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정이 있는 누구나 쓸 수 있다."
+                "x": "Sir Stephen Fry가 AI 남용을 막도록 정부에 법 개정을 촉구하는 Equity의 새 영상에 출연했다. 이 소셜미디어용 짧은 영상은 디지털 복제물로부터 연기자와 대중을 보호할 새 '인격권'을 요구하는 우리 캠페인의 하나다."
               },
               {
                 "t": "p",
-                "x": "지금까지 YouTube는 모든 크리에이터에게 가입을 허용했지만, 채널이 없는 사람은 이용할 방법이 없었고 기능도 컴퓨터의 YouTube Studio에서만 쓸 수 있었다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
+                "x": "영상에는 코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 참여했다."
               },
               {
                 "t": "p",
-                "x": "초상 탐지는 현재 얼굴이 담긴 AI 이미지만 잡아낼 수 있지만, 회사는 음성 딥페이크로도 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 아직 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용이라고 적혀 있지만, 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
+                "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
               },
               {
                 "t": "p",
-                "x": "이용에 동의하면 사진이 있는 신분증(ID) 사본을 공유하고 짧은 영상을 녹화해, 회사가 얼굴과 목소리 샘플을 확보하게 한다. 이후 YouTube는 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토하고 삭제를 요청할 수 있다."
+                "x": "정부는 이 문제를 두고 의견 수렴을 약속했지만 아직 일정은 정하지 않았다. 초상권이라고도 불리는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호하게 된다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권과, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리가 그 내용이다."
+              },
+              {
+                "t": "p",
+                "x": "우리는 시민들이 지역구 MP에게 이메일을 보내 인격권 도입을 지지해 달라고 요청하길 바란다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "YouTubeの肖像検出\n全アカウントに開放",
-          "body": "YouTubeアカウントがあればアプリでAIの顔ディープフェイクを探し削除を求められる。",
-          "mini_headline": "YouTubeのディープフェイク検出を全員に",
+          "headline": "Stephen Fry起用\nEquityがAI人格権訴え",
+          "body": "Equityは声や容姿の無断AI複製に対抗する人格権を求め、MPsへのメールを呼びかけた。",
+          "mini_headline": "FryがAI人格権を後押し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "赤いリングに囲まれたスマートフォン上のYouTubeロゴ。"
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTubeはディープフェイク検出ツールを拡大し、より利用しやすくした。クリエイター・リエゾンのRene Ritchieが共有したアップデートによると、動画内の自分の顔のAI-generatedな複製を知らせる肖像検出機能が、YouTubeアカウントを持つ誰でも使えるようになった。"
+                "x": "Sir Stephen Fryが、AIの悪用を取り締まるよう政府に法改正を求めるEquityの新しい動画に出演した。このSNS向けショート動画は、デジタルレプリカから俳優と市民を守る新たな「人格権」を求める私たちのキャンペーンの一環だ。"
               },
               {
                 "t": "p",
-                "x": "これまでYouTubeはすべてのクリエイターに登録を認めていたが、チャンネルを持たない人には選択肢がなく、機能もパソコンのYouTube Studioからしか使えなかった。Ritchieは「iPhoneとAndroidのYouTubeアプリから直接登録し、AI-generatedまたは改変された可能性のある顔の一致についてアラートを受け取り、削除リクエストを送信できるようになった。この保護はチャンネルを持っていなくても、サインインしたすべてのユーザーが利用できる」と述べた。"
+                "x": "動画にはほかに、コメディアンのBen Miller、俳優・監督のFreddie Fox、俳優のChipo Chung、俳優でEquity評議員のRoshani Abbey、俳優でEquity会長のLynda Rookeも参加している。"
               },
               {
                 "t": "p",
-                "x": "肖像検出は現在、顔のAI画像しか検出できないが、同社は音声のディープフェイクにも広げる計画だとしている。YouTubeのヘルプセンターのページには、この機能はYouTube Studioのチャンネル所有者と管理者向けだとまだ書かれているが、YouTubeアプリの設定メニューからも利用できる。"
+                "x": "動画はSir Stephenの次の言葉で始まる。「AIの世界で、私たちは巨大テックの盗みから身を守らなければならない」。さらにこう続ける。「今、AI企業はあなたの声や容姿を取り込んでデジタルレプリカを作り、ほぼ好きなように使える。あなたの同意もなく、対価も払わずに」"
               },
               {
                 "t": "p",
-                "x": "オプトインすると、写真付きID（身分証）のコピーを共有し、短い動画を録画して、同社に顔と声のサンプルを提供する。YouTubeはその後、動画をスキャンして一致を探し、顔のAI-generatedまたはAI-editedな複製を含むクリップにフラグを付ける。ユーザーは一致を確認し、削除を求めることができる。"
+                "x": "政府はこの問題について協議を行うと約束したが、時期はまだ決めていない。肖像権とも呼ばれる人格権は、人の固有の外見、声、癖、動きを守るものだ。職業俳優が自らの肖像の使用をライセンスできる財産権と、誰もが無断のデジタルレプリカに異議を唱えられる人格的権利から成る。"
+              },
+              {
+                "t": "p",
+                "x": "私たちは、地元のMPにメールを送り、人格権の導入を支持するよう求めてほしいと呼びかけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "YouTube肖像检测\n向所有账户开放",
-          "body": "任何YouTube账户持有者都可通过手机应用注册，查找自己面孔的AI深度伪造并申请删除。",
-          "mini_headline": "YouTube深度伪造检测向所有人开放",
+          "headline": "Stephen Fry助阵\nEquity呼吁AI人格权",
+          "body": "Equity呼吁公众给MPs发邮件，争取人格权以对抗未经同意的AI声音与肖像复制。",
+          "mini_headline": "Fry为AI人格权发声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "手机上的YouTube标志，周围环绕着一圈红环。"
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube正在扩大其深度伪造检测工具，并降低使用门槛。根据创作者联络人Rene Ritchie分享的更新，肖像检测功能可以提醒用户视频中出现了自己面孔的AI-generated克隆，现在所有拥有YouTube账户的人都可以使用。"
+                "x": "Sir Stephen Fry出演了Equity的一段新视频，呼吁政府修改法律、遏制AI滥用。这部社交媒体短片是我们争取新“人格权”运动的一部分，旨在保护表演者和公众免受数字复制品侵害。"
               },
               {
                 "t": "p",
-                "x": "此前，YouTube允许所有创作者注册，但没有频道的人无从使用，而且该功能只能在电脑上通过YouTube Studio使用。Ritchie表示：“现在你可以直接在iPhone和Android上的YouTube应用中注册，接收可能是AI-generated或经过篡改的面孔匹配提醒，并提交删除请求；即使你还没有频道，所有已登录用户都能获得这项保护。”"
+                "x": "参与视频的还有喜剧演员Ben Miller、演员兼导演Freddie Fox、演员Chipo Chung、演员兼Equity理事Roshani Abbey，以及演员兼Equity主席Lynda Rooke。"
               },
               {
                 "t": "p",
-                "x": "肖像检测目前只能标记面孔的AI图像，但公司表示计划将其扩展到音频深度伪造。YouTube帮助中心页面仍写着该功能仅面向YouTube Studio中的频道所有者和管理者，不过在YouTube应用的设置菜单中也能使用。"
+                "x": "视频开头，Sir Stephen说：“在AI的世界里，我们必须保护自己免遭大型科技公司的窃取。”他接着说：“眼下，AI公司可以拿走你的声音或肖像来制作数字复制品，几乎可以随心所欲地使用——既不经你同意，也不付你报酬。”"
               },
               {
                 "t": "p",
-                "x": "选择加入后，用户需要分享一份带照片的ID复印件，并录制一段简短视频，让公司获得其面孔和声音的样本。随后，YouTube会扫描视频寻找匹配项，并标记含有用户面孔AI-generated或AI-edited副本的片段。用户可以审核匹配项并申请删除。"
+                "x": "政府已承诺就此问题征求意见，但尚未确定时间表。人格权有时也称形象权，将保护一个人独特的外貌、声音、举止和动作：其中的财产权让职业表演者可以授权他人使用自己的形象，人身权利则让每个人都能反对未经授权的数字复制品。"
+              },
+              {
+                "t": "p",
+                "x": "我们呼吁大家给自己选区的MP发邮件，请他们支持引入人格权。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Detección de rostros de YouTube\nabierta ya a todas las cuentas",
-          "body": "Quien tenga cuenta de YouTube ya puede usar la app móvil para hallar deepfakes con AI de su cara y pedir su retirada.",
-          "mini_headline": "Detección de deepfakes de YouTube para todos",
+          "headline": "Stephen Fry encabeza el llamado\nde Equity: derechos ante la IA",
+          "body": "Equity pide escribir a los MPs por derechos de personalidad ante réplicas de voz e imagen con IA no consentidas.",
+          "mini_headline": "Fry impulsa derechos ante la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
-                "cap": "El logotipo de YouTube en un teléfono rodeado por un anillo rojo."
+                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
               },
               {
                 "t": "p",
-                "x": "YouTube amplía su herramienta de detección de deepfakes y facilita el acceso a ella. La detección de parecido, que avisa a las personas de clones AI-generated de su rostro en videos, ya está disponible para cualquiera con una cuenta de YouTube, según una actualización compartida por el enlace con creadores Rene Ritchie."
+                "x": "Sir Stephen Fry aparece en un nuevo video de Equity que pide al Gobierno cambiar la ley para frenar los abusos de la inteligencia artificial (AI). El corto para redes sociales forma parte de nuestra campaña por nuevos 'derechos de personalidad' que protejan a los intérpretes y al público de las réplicas digitales."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, YouTube permitía inscribirse a todos sus creadores, pero no había opciones para quienes no tenían un canal, y la función solo estaba disponible en YouTube Studio desde una computadora. “Ahora puedes inscribirte, recibir alertas de posibles coincidencias de tu rostro AI-generated o alteradas y enviar solicitudes de retirada directamente desde la app de YouTube en iPhone y Android, y esta protección está disponible para todos los usuarios que hayan iniciado sesión, aunque todavía no tengan un canal”, dijo Ritchie."
+                "x": "También participan en el video el humorista Ben Miller; el actor y director Freddie Fox; la actriz Chipo Chung; la actriz y consejera de Equity Roshani Abbey; y la actriz y presidenta de Equity Lynda Rooke."
               },
               {
                 "t": "p",
-                "x": "Por ahora, la detección de parecido solo puede señalar imágenes de rostros creadas con AI, pero la empresa ha dicho que planea ampliarla a los deepfakes de audio. La página del centro de ayuda de YouTube todavía indica que la función es solo para propietarios y administradores de canales en YouTube Studio, aunque está disponible en el menú de configuración de la app de YouTube."
+                "x": "Comienza con Sir Stephen diciendo: “En un mundo de IA, debemos protegernos del robo de las grandes tecnológicas”. Y continúa: “Ahora mismo, las empresas de IA pueden tomar tu voz o tu imagen para crear réplicas digitales, que pueden usar casi como quieran, sin tu consentimiento y sin pagarte”."
               },
               {
                 "t": "p",
-                "x": "Al inscribirte, compartes una copia de tu documento de identidad con foto (ID) y grabas un video breve para que la empresa tenga una muestra de tu rostro y tu voz. Después, YouTube analiza los videos en busca de coincidencias y marca los clips con una copia AI-generated o AI-edited de tu rostro. Los usuarios pueden revisar las coincidencias y solicitar su retirada."
+                "x": "El Gobierno ha prometido abrir una consulta sobre el tema, pero aún no ha fijado un calendario. Los derechos de personalidad, a veces llamados derechos de imagen, protegerían la apariencia física, la voz, los gestos y el movimiento únicos de una persona: un derecho de propiedad que permitiría a los intérpretes profesionales licenciar el uso de su imagen, y derechos personales que permitirían a cualquiera oponerse a réplicas digitales no autorizadas."
+              },
+              {
+                "t": "p",
+                "x": "Pedimos a la gente que escriba un correo a su MP para pedirle que apoye la introducción de los derechos de personalidad."
               }
             ]
           }
@@ -727,195 +717,165 @@
       }
     },
     {
-      "id": "arcos-labs-style-royalty",
+      "id": "fxguide-nichols-gaussian-splats",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
-      "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
-      "mini_headline": "Arcos Labs의 AI 화풍 로열티",
+      "headline": "Chris Nichols\n가우시안 스플랫과 VFX",
+      "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫의 실전성을 따졌다.",
+      "mini_headline": "가우시안 스플랫과 VFX",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
+      "source": "fxguide",
+      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-            "cap": "Nelson Chu"
+            "t": "video",
+            "yt": "WjTeUQDNTuk"
           },
           {
             "t": "p",
-            "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만든다는 걸 알아챘다. 회사는 이 생성물의 대가로 해당 스튜디오들에 매달 수표를 보내기로 했다. 이들 회사와는 사전에 아무 관계도 없었다."
+            "x": "가우시안 스플랫(Gaussian splats)은 시각효과 분야에서 손꼽히게 흥미로운 기술로 빠르게 떠올랐다. 실제 제작에 쓸 만큼 준비됐을까. 영화 제작자에게는 어떤 기회가 열릴까?"
           },
           {
             "t": "p",
-            "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었고 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 대변인은 언급을 거부했다. 다만 A24 내부 사정에 밝은 한 관계자는 스튜디오가 수표를 받은 적도, 이 회사와 접촉한 적도 없다고 전했다. Ghibli 영화를 다수 배급하는 GKIDS는 답하지 않았다."
+            "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만났다. Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 토대로, 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 쓰는지 짚는다."
           },
           {
             "t": "p",
-            "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 초기에 건넨 돈이 라이선스 논의의 물꼬를 트길 기대한다는 것이다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
-          },
-          {
-            "t": "p",
-            "x": "지급을 거절한 스튜디오는 대신 VN에서 자사 화풍을 쓰지 못하게 막을 수 있고, Chu는 이런 요청을 따를 생각이다. 독립 창작자도 VN으로 만든 작업물을 등록해 라이선스할 수 있다. 그 작업물이 다른 사람의 생성물에 영향을 줬다고 VN이 감지하면 로열티가 돌아간다."
+            "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 이어진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Arcos Labs says it paid studios\nfor AI style imitation",
-          "body": "Arcos Labs says it sent four-figure checks to Pixar, A24 and Ghibli for AI style copies; an A24 source says none came.",
-          "mini_headline": "Arcos Labs' AI style royalties",
+          "headline": "Chris Nichols weighs Gaussian\nsplats for VFX pipelines",
+          "body": "fxguide talks with Chris Nichols about how production-ready 3D Gaussian splats are for visual effects pipelines.",
+          "mini_headline": "Gaussian splats meet VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Arcos Labs, a startup founded by Nelson Chu, noticed users of its generative-AI platform VN creating images and videos inspired by the styles of Disney’s Pixar, Studio Ghibli and A24. Its answer: sending monthly checks to those studios to account for the generations — without any prior relationship with the companies."
+                "x": "Gaussian splats have quickly become one of the more intriguing technologies in visual effects, but how production-ready are they, and what opportunities do they present for filmmakers?"
               },
               {
                 "t": "p",
-                "x": "The first checks amounted to “four-figure payouts,” Chu told Variety, and were sent late last week to the three studios. Reps for Pixar and A24 declined to comment, though a person familiar with the matter at A24 said the studio received no checks and has never interacted with the company. GKIDS, which distributes many Ghibli films, did not respond."
+                "x": "In this episode of the fxpodcast, Mike Seymour catches up with Chris Nichols, Director of Special Projects at Chaos, to explore the practical application of Gaussian splats in virtual production, drawing on Nichols’ experiences developing his independent Western feature film, June, July."
               },
               {
                 "t": "p",
-                "x": "“Style is not copyrightable per se,” Chu said. “They [the studios] are not technically entitled to any of this.” He hopes an initial financial incentive will open licensing conversations: “I think it’s a warm welcome to the table to have a conversation.”"
-              },
-              {
-                "t": "p",
-                "x": "Studios that decline the payments can instead block the use of their styles on VN, requests Chu plans to honor. Independent creators will also be able to register and license work generated through VN and collect royalties if VN detects it influenced others’ generations."
+                "x": "Chapters include Gaussian splats in major production, manipulating lighting on Gaussian splats, NeRFs vs Gaussian splats, 4D splats, how AI can play into this, and whether Gaussian splats are production ready."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
-          "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
-          "mini_headline": "Arcos Labs의 AI 화풍 로열티",
+          "headline": "Chris Nichols\n가우시안 스플랫과 VFX",
+          "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫의 실전성을 따졌다.",
+          "mini_headline": "가우시안 스플랫과 VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만든다는 걸 알아챘다. 회사는 이 생성물의 대가로 해당 스튜디오들에 매달 수표를 보내기로 했다. 이들 회사와는 사전에 아무 관계도 없었다."
+                "x": "가우시안 스플랫(Gaussian splats)은 시각효과 분야에서 손꼽히게 흥미로운 기술로 빠르게 떠올랐다. 실제 제작에 쓸 만큼 준비됐을까. 영화 제작자에게는 어떤 기회가 열릴까?"
               },
               {
                 "t": "p",
-                "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었고 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 대변인은 언급을 거부했다. 다만 A24 내부 사정에 밝은 한 관계자는 스튜디오가 수표를 받은 적도, 이 회사와 접촉한 적도 없다고 전했다. Ghibli 영화를 다수 배급하는 GKIDS는 답하지 않았다."
+                "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만났다. Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 토대로, 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 쓰는지 짚는다."
               },
               {
                 "t": "p",
-                "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 초기에 건넨 돈이 라이선스 논의의 물꼬를 트길 기대한다는 것이다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
-              },
-              {
-                "t": "p",
-                "x": "지급을 거절한 스튜디오는 대신 VN에서 자사 화풍을 쓰지 못하게 막을 수 있고, Chu는 이런 요청을 따를 생각이다. 독립 창작자도 VN으로 만든 작업물을 등록해 라이선스할 수 있다. 그 작업물이 다른 사람의 생성물에 영향을 줬다고 VN이 감지하면 로열티가 돌아간다."
+                "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 이어진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Arcos Labs、\nAI画風の対価支払いを主張",
-          "body": "Pixar、A24、Ghibliに四桁の小切手を送ったとするが、A24側は否定している。",
-          "mini_headline": "Arcos LabsのAI画風ロイヤルティ",
+          "headline": "Chris Nichols、\nVFXとガウシアンスプラット",
+          "body": "fxguideがChris Nicholsに、3Dガウシアンスプラットの実用度を聞いた。",
+          "mini_headline": "ガウシアンスプラットとVFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Nelson Chuが創業したスタートアップArcos Labsは、自社のgenerative-AIプラットフォームVNのユーザーが、DisneyのPixar、Studio Ghibli、A24の画風に着想を得た画像や動画を作っていることに気づいた。同社の答えは、こうした生成物の対価としてそれらのスタジオに毎月小切手を送ることだった。各社とは事前に何の関係もなかった。"
+                "x": "ガウシアンスプラット（Gaussian splats）は、視覚効果の分野で急速に注目度の高い技術の一つになった。だが、実際の制作にどこまで使えるのか。映画制作者にどんな機会をもたらすのか。"
               },
               {
                 "t": "p",
-                "x": "ChuはVarietyに対し、最初の小切手は「四桁の支払い」で、先週後半に三つのスタジオへ送ったと語った。PixarとA24の広報担当者はコメントを控えたが、A24の事情に詳しい人物は、同スタジオは小切手を受け取っておらず、同社とやり取りしたこともないと述べた。Ghibli作品の多くを配給するGKIDSは回答しなかった。"
+                "x": "今回のfxpodcastでは、Mike SeymourがChaosのスペシャルプロジェクト担当ディレクターChris Nicholsに話を聞き、Nicholsが自主制作の西部劇長編『June, July』を開発した経験をもとに、バーチャルプロダクションにおけるガウシアンスプラットの実践的な活用を探る。"
               },
               {
                 "t": "p",
-                "x": "「スタイルそのものは著作権の対象にならない」とChuは言う。「彼ら［スタジオ］には、厳密に言えばこのどれも受け取る権利はない」。彼は最初の金銭的インセンティブがライセンス交渉の糸口になることを期待している。「対話のテーブルへの温かい招待だと思う」"
-              },
-              {
-                "t": "p",
-                "x": "支払いを断るスタジオは、代わりにVN上での自社の画風の使用をブロックでき、Chuはそうした要請に応じる方針だ。独立系クリエイターもVNで生成した作品を登録・ライセンスでき、VNがその作品が他者の生成物に影響を与えたと検出すれば、ロイヤルティを受け取れるようになる。"
+                "x": "チャプターは、大規模制作でのガウシアンスプラット、ガウシアンスプラットのライティング操作、NeRFs対ガウシアンスプラット、4Dスプラット、AIがどう関わりうるか、そしてガウシアンスプラットは制作に使えるのか、で構成される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Arcos Labs称\n已向片厂支付AI画风费",
-          "body": "该公司称已向Pixar、A24和Ghibli寄出四位数支票，但A24知情人士称从未收到。",
-          "mini_headline": "Arcos Labs的AI画风版税",
+          "headline": "Chris Nichols\n谈VFX中的高斯泼溅",
+          "body": "fxguide与Chris Nichols探讨3D高斯泼溅能否用于视觉特效流程的实际制作。",
+          "mini_headline": "高斯泼溅遇上VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "由Nelson Chu创办的初创公司Arcos Labs注意到，其generative-AI平台VN的用户正在创作受Disney旗下Pixar、Studio Ghibli和A24风格启发的图像和视频。它的应对方式是：为这些生成内容每月向上述片厂寄送支票——而此前与这些公司没有任何往来。"
+                "x": "高斯泼溅（Gaussian splats）已迅速成为视觉特效领域颇为引人关注的技术之一，但它们离投入实际制作还有多远？又能为电影人带来哪些机会？"
               },
               {
                 "t": "p",
-                "x": "Chu告诉Variety，首批支票为“四位数的款项”，已于上周晚些时候寄给这三家片厂。Pixar和A24的发言人拒绝置评，不过一位了解A24内情的人士表示，该片厂没有收到任何支票，也从未与该公司有过接触。发行多部Ghibli影片的GKIDS未作回应。"
+                "x": "在本期fxpodcast中，Mike Seymour与Chaos特别项目总监Chris Nichols对谈，结合Nichols开发其独立西部长片《June, July》的经历，探讨高斯泼溅在虚拟制片中的实际应用。"
               },
               {
                 "t": "p",
-                "x": "“风格本身不受版权保护，”Chu说，“严格来说，他们［片厂］无权获得其中任何一部分。”他希望初期的经济激励能打开授权谈判的大门：“我认为这是热情地邀请对方坐到桌前展开对话。”"
-              },
-              {
-                "t": "p",
-                "x": "拒绝付款的片厂可以转而在VN上屏蔽对其风格的使用，Chu计划尊重此类请求。独立创作者也将能够登记并授权通过VN生成的作品，如果VN检测到其作品影响了他人的生成内容，就可以收取版税。"
+                "x": "章节包括：大型制作中的高斯泼溅、在高斯泼溅上调整光照、NeRFs与高斯泼溅之比、4D泼溅、AI可以在其中发挥什么作用，以及高斯泼溅是否已可投入制作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arcos Labs dice que pagó a\nestudios por imitación con AI",
-          "body": "La firma dice que envió cheques de cuatro cifras a Pixar, A24 y Ghibli por copias con AI; una fuente de A24 lo niega.",
-          "mini_headline": "Las regalías por estilo AI de Arcos Labs",
+          "headline": "Chris Nichols y los Gaussian\nsplats en los pipelines de VFX",
+          "body": "fxguide habla con Chris Nichols sobre si los Gaussian splats 3D están listos para los pipelines de efectos visuales.",
+          "mini_headline": "Los Gaussian splats llegan a los VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Arcos Labs, una startup fundada por Nelson Chu, detectó que los usuarios de su plataforma de generative-AI, VN, creaban imágenes y videos inspirados en los estilos de Pixar, de Disney, Studio Ghibli y A24. Su respuesta: enviar cheques mensuales a esos estudios para compensar esas generaciones, sin ninguna relación previa con las compañías."
+                "x": "Los Gaussian splats se han convertido rápidamente en una de las tecnologías más interesantes de los efectos visuales, pero ¿hasta qué punto están listos para la producción y qué oportunidades ofrecen a los cineastas?"
               },
               {
                 "t": "p",
-                "x": "Los primeros cheques fueron “pagos de cuatro cifras”, dijo Chu a Variety, y se enviaron a finales de la semana pasada a los tres estudios. Los representantes de Pixar y A24 declinaron hacer comentarios, aunque una persona conocedora del asunto en A24 dijo que el estudio no recibió ningún cheque y nunca ha tenido contacto con la empresa. GKIDS, que distribuye muchas películas de Ghibli, no respondió."
+                "x": "En este episodio del fxpodcast, Mike Seymour conversa con Chris Nichols, director de Proyectos Especiales en Chaos, para explorar la aplicación práctica de los Gaussian splats en la producción virtual, a partir de la experiencia de Nichols en el desarrollo de su largometraje independiente del Oeste, June, July."
               },
               {
                 "t": "p",
-                "x": "“El estilo no está protegido por derechos de autor per se”, dijo Chu. “Técnicamente, ellos [los estudios] no tienen derecho a nada de esto”. Espera que un incentivo económico inicial abra conversaciones sobre licencias: “Creo que es una cálida invitación a sentarse a la mesa para conversar”."
-              },
-              {
-                "t": "p",
-                "x": "Los estudios que rechacen los pagos podrán, en cambio, bloquear el uso de sus estilos en VN, solicitudes que Chu planea respetar. Los creadores independientes también podrán registrar y licenciar obras generadas con VN y cobrar regalías si VN detecta que influyeron en las generaciones de otros."
+                "x": "Los capítulos incluyen los Gaussian splats en grandes producciones, la manipulación de la iluminación sobre Gaussian splats, NeRFs frente a Gaussian splats, los 4D splats, cómo puede intervenir la IA (AI) y si los Gaussian splats están listos para la producción."
               }
             ]
           }
@@ -923,779 +883,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Arcos Labs,\nAI 화풍값 지급 주장",
-          "body": "Pixar·A24·Ghibli에 네 자릿수 수표를 보냈다는데 A24는 부인했다.",
-          "mini_headline": "Arcos Labs의 AI 화풍 로열티",
+          "headline": "Chris Nichols의\n가우시안 스플랫 VFX론",
+          "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫 실전성을 따졌다.",
+          "mini_headline": "가우시안 스플랫과 VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만드는 것을 알아챘다. 회사가 내놓은 답은 이 생성물에 대한 대가로 해당 스튜디오들에 매달 수표를 보내는 것이었다. 이들 회사와 사전 관계는 전혀 없었다."
+                "x": "가우시안 스플랫(Gaussian splats)은 빠르게 시각효과 분야에서 손꼽히게 흥미로운 기술이 됐다. 그렇다면 실제 제작에 쓸 만큼 준비됐을까, 그리고 영화 제작자에게 어떤 기회를 줄까?"
               },
               {
                 "t": "p",
-                "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었으며 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 측 대변인은 언급을 거부했다. 다만 A24 내부 사정을 아는 한 관계자는 스튜디오가 수표를 받은 적이 없고 이 회사와 접촉한 적도 없다고 말했다. Ghibli 영화를 다수 배급하는 GKIDS는 응답하지 않았다."
+                "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만나, Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 바탕으로 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 활용하는지 살핀다."
               },
               {
                 "t": "p",
-                "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 그는 초기의 금전적 유인이 라이선스 논의의 문을 열기를 바란다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
-              },
-              {
-                "t": "p",
-                "x": "지급을 거절하는 스튜디오는 대신 VN에서 자사 화풍 사용을 막을 수 있으며, Chu는 이런 요청을 따를 계획이다. 독립 창작자도 VN으로 생성한 작업물을 등록하고 라이선스할 수 있으며, VN이 그 작업물이 다른 사람의 생성물에 영향을 줬다고 감지하면 로열티를 받게 된다."
+                "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 여기에 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 구성된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Arcos Labs、\nAI画風の対価支払いを主張",
-          "body": "Pixar、A24、Ghibliに四桁の小切手を送ったとするが、A24側は否定している。",
-          "mini_headline": "Arcos LabsのAI画風ロイヤルティ",
+          "headline": "Chris Nichols、\nVFXとガウシアンスプラット",
+          "body": "fxguideがChris Nicholsに、3Dガウシアンスプラットの実用度を聞いた。",
+          "mini_headline": "ガウシアンスプラットとVFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Nelson Chuが創業したスタートアップArcos Labsは、自社のgenerative-AIプラットフォームVNのユーザーが、DisneyのPixar、Studio Ghibli、A24の画風に着想を得た画像や動画を作っていることに気づいた。同社の答えは、こうした生成物の対価としてそれらのスタジオに毎月小切手を送ることだった。各社とは事前に何の関係もなかった。"
+                "x": "ガウシアンスプラット（Gaussian splats）は、視覚効果の分野で急速に注目度の高い技術の一つになった。だが、実際の制作にどこまで使えるのか。映画制作者にどんな機会をもたらすのか。"
               },
               {
                 "t": "p",
-                "x": "ChuはVarietyに対し、最初の小切手は「四桁の支払い」で、先週後半に三つのスタジオへ送ったと語った。PixarとA24の広報担当者はコメントを控えたが、A24の事情に詳しい人物は、同スタジオは小切手を受け取っておらず、同社とやり取りしたこともないと述べた。Ghibli作品の多くを配給するGKIDSは回答しなかった。"
+                "x": "今回のfxpodcastでは、Mike SeymourがChaosのスペシャルプロジェクト担当ディレクターChris Nicholsに話を聞き、Nicholsが自主制作の西部劇長編『June, July』を開発した経験をもとに、バーチャルプロダクションにおけるガウシアンスプラットの実践的な活用を探る。"
               },
               {
                 "t": "p",
-                "x": "「スタイルそのものは著作権の対象にならない」とChuは言う。「彼ら［スタジオ］には、厳密に言えばこのどれも受け取る権利はない」。彼は最初の金銭的インセンティブがライセンス交渉の糸口になることを期待している。「対話のテーブルへの温かい招待だと思う」"
-              },
-              {
-                "t": "p",
-                "x": "支払いを断るスタジオは、代わりにVN上での自社の画風の使用をブロックでき、Chuはそうした要請に応じる方針だ。独立系クリエイターもVNで生成した作品を登録・ライセンスでき、VNがその作品が他者の生成物に影響を与えたと検出すれば、ロイヤルティを受け取れるようになる。"
+                "x": "チャプターは、大規模制作でのガウシアンスプラット、ガウシアンスプラットのライティング操作、NeRFs対ガウシアンスプラット、4Dスプラット、AIがどう関わりうるか、そしてガウシアンスプラットは制作に使えるのか、で構成される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Arcos Labs称\n已向片厂支付AI画风费",
-          "body": "该公司称已向Pixar、A24和Ghibli寄出四位数支票，但A24知情人士称从未收到。",
-          "mini_headline": "Arcos Labs的AI画风版税",
+          "headline": "Chris Nichols\n谈VFX中的高斯泼溅",
+          "body": "fxguide与Chris Nichols探讨3D高斯泼溅能否用于视觉特效流程的实际制作。",
+          "mini_headline": "高斯泼溅遇上VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "由Nelson Chu创办的初创公司Arcos Labs注意到，其generative-AI平台VN的用户正在创作受Disney旗下Pixar、Studio Ghibli和A24风格启发的图像和视频。它的应对方式是：为这些生成内容每月向上述片厂寄送支票——而此前与这些公司没有任何往来。"
+                "x": "高斯泼溅（Gaussian splats）已迅速成为视觉特效领域颇为引人关注的技术之一，但它们离投入实际制作还有多远？又能为电影人带来哪些机会？"
               },
               {
                 "t": "p",
-                "x": "Chu告诉Variety，首批支票为“四位数的款项”，已于上周晚些时候寄给这三家片厂。Pixar和A24的发言人拒绝置评，不过一位了解A24内情的人士表示，该片厂没有收到任何支票，也从未与该公司有过接触。发行多部Ghibli影片的GKIDS未作回应。"
+                "x": "在本期fxpodcast中，Mike Seymour与Chaos特别项目总监Chris Nichols对谈，结合Nichols开发其独立西部长片《June, July》的经历，探讨高斯泼溅在虚拟制片中的实际应用。"
               },
               {
                 "t": "p",
-                "x": "“风格本身不受版权保护，”Chu说，“严格来说，他们［片厂］无权获得其中任何一部分。”他希望初期的经济激励能打开授权谈判的大门：“我认为这是热情地邀请对方坐到桌前展开对话。”"
-              },
-              {
-                "t": "p",
-                "x": "拒绝付款的片厂可以转而在VN上屏蔽对其风格的使用，Chu计划尊重此类请求。独立创作者也将能够登记并授权通过VN生成的作品，如果VN检测到其作品影响了他人的生成内容，就可以收取版税。"
+                "x": "章节包括：大型制作中的高斯泼溅、在高斯泼溅上调整光照、NeRFs与高斯泼溅之比、4D泼溅、AI可以在其中发挥什么作用，以及高斯泼溅是否已可投入制作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Arcos Labs dice que pagó a\nestudios por imitación con AI",
-          "body": "La firma dice que envió cheques de cuatro cifras a Pixar, A24 y Ghibli por copias con AI; una fuente de A24 lo niega.",
-          "mini_headline": "Las regalías por estilo AI de Arcos Labs",
+          "headline": "Chris Nichols y los Gaussian\nsplats en los pipelines de VFX",
+          "body": "fxguide habla con Chris Nichols sobre si los Gaussian splats 3D están listos para los pipelines de efectos visuales.",
+          "mini_headline": "Los Gaussian splats llegan a los VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
-                "cap": "Nelson Chu"
+                "t": "video",
+                "yt": "WjTeUQDNTuk"
               },
               {
                 "t": "p",
-                "x": "Arcos Labs, una startup fundada por Nelson Chu, detectó que los usuarios de su plataforma de generative-AI, VN, creaban imágenes y videos inspirados en los estilos de Pixar, de Disney, Studio Ghibli y A24. Su respuesta: enviar cheques mensuales a esos estudios para compensar esas generaciones, sin ninguna relación previa con las compañías."
+                "x": "Los Gaussian splats se han convertido rápidamente en una de las tecnologías más interesantes de los efectos visuales, pero ¿hasta qué punto están listos para la producción y qué oportunidades ofrecen a los cineastas?"
               },
               {
                 "t": "p",
-                "x": "Los primeros cheques fueron “pagos de cuatro cifras”, dijo Chu a Variety, y se enviaron a finales de la semana pasada a los tres estudios. Los representantes de Pixar y A24 declinaron hacer comentarios, aunque una persona conocedora del asunto en A24 dijo que el estudio no recibió ningún cheque y nunca ha tenido contacto con la empresa. GKIDS, que distribuye muchas películas de Ghibli, no respondió."
+                "x": "En este episodio del fxpodcast, Mike Seymour conversa con Chris Nichols, director de Proyectos Especiales en Chaos, para explorar la aplicación práctica de los Gaussian splats en la producción virtual, a partir de la experiencia de Nichols en el desarrollo de su largometraje independiente del Oeste, June, July."
               },
               {
                 "t": "p",
-                "x": "“El estilo no está protegido por derechos de autor per se”, dijo Chu. “Técnicamente, ellos [los estudios] no tienen derecho a nada de esto”. Espera que un incentivo económico inicial abra conversaciones sobre licencias: “Creo que es una cálida invitación a sentarse a la mesa para conversar”."
-              },
-              {
-                "t": "p",
-                "x": "Los estudios que rechacen los pagos podrán, en cambio, bloquear el uso de sus estilos en VN, solicitudes que Chu planea respetar. Los creadores independientes también podrán registrar y licenciar obras generadas con VN y cobrar regalías si VN detecta que influyeron en las generaciones de otros."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "microdrama-ai-shift-reelshort",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "마이크로드라마 플랫폼\nAI-generated로",
-      "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
-      "mini_headline": "마이크로드라마, AI 시리즈로 선회",
-      "tool": "Movies",
-      "source": "TheWrap",
-      "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-            "cap": "마이크로드라마 산업은 어느 때보다 커졌을지 몰라도, 급성장을 이끈 배우·스태프·지원 인력의 기회는 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
-          },
-          {
-            "t": "p",
-            "x": "탤런트 매니저 Jordan Holtzer는 세로형 시리즈 업계의 실사 제작이 지난 한 해 약 80% 줄었다고 추정한다. Owl & Co 자료를 보면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 빈자리는 AI 제작물이 빠르게 채웠다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-            "cap": "마이크로드라마 실사 제작은 2026년 하반기 들어 감소했다 (Chart by Tess Patton)"
-          },
-          {
-            "t": "p",
-            "x": "ReelShort, GoodShort, DramaBox 등 China에 본거지를 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략의 축을 AI-generated 콘텐츠로 옮겼다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000까지 들기도 하지만, AI로는 $60,000에서 $100,000면 충분하다."
-          },
-          {
-            "t": "p",
-            "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마에 올랐다. Owl & Co 집계로는 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 내놓은 작품의 약 67%가 AI-generated였다. 첫 분기 3%에서 크게 뛰었다."
-          },
-          {
-            "t": "p",
-            "x": "배우들은 주연 출연료가 50% 깎였다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Microdrama platforms turn\nto AI-generated series",
-          "body": "ReelShort, GoodShort and DramaBox are moving to AI-generated series as live-action vertical shoots dry up for crews.",
-          "mini_headline": "Microdramas pivot to AI series",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "The microdrama industry may be bigger than ever, but for the actors, crew members and other support staff who helped fuel its rapid rise, the opportunities are starting to dry up. (Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "Live-action production in the vertical series industry has fallen by an estimated 80% over the past year, according to talent manager Jordan Holtzer. Data from Owl & Co found that ReelShort, DramaBox and DramaWave’s live-action titles fell nearly 70% from July to November, with a sharp rise in AI productions in their stead."
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "Live-action production for microdramas declined in the second half of 2026 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "Several leading Chinese-based microdrama companies, including ReelShort, GoodShort and DramaBox, have shifted their monetization strategy to AI-generated content. A live-action microdrama could cost $100,000 to $250,000 for a 10-day shoot, where AI can cost just $60,000 to $100,000."
-              },
-              {
-                "t": "p",
-                "x": "ReelShort’s AI-generated “The Great and Powerful Genie” was the most watched microdrama title in the third quarter with 632 million minutes-viewed. Owl & Co found roughly 67% of films released by leading microdrama apps outside China in Q3 2026 were AI-generated, up from just 3% in the first quarter."
-              },
-              {
-                "t": "p",
-                "x": "Actors say rates for leading roles have fallen by 50%. “AI shows are performing very well on these platforms, but they’re not sticking,” Holtzer said."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "마이크로드라마 플랫폼\nAI-generated로",
-          "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
-          "mini_headline": "마이크로드라마, AI 시리즈로 선회",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "마이크로드라마 산업은 어느 때보다 커졌을지 몰라도, 급성장을 이끈 배우·스태프·지원 인력의 기회는 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "탤런트 매니저 Jordan Holtzer는 세로형 시리즈 업계의 실사 제작이 지난 한 해 약 80% 줄었다고 추정한다. Owl & Co 자료를 보면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 빈자리는 AI 제작물이 빠르게 채웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "마이크로드라마 실사 제작은 2026년 하반기 들어 감소했다 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort, GoodShort, DramaBox 등 China에 본거지를 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략의 축을 AI-generated 콘텐츠로 옮겼다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000까지 들기도 하지만, AI로는 $60,000에서 $100,000면 충분하다."
-              },
-              {
-                "t": "p",
-                "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마에 올랐다. Owl & Co 집계로는 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 내놓은 작품의 약 67%가 AI-generated였다. 첫 분기 3%에서 크게 뛰었다."
-              },
-              {
-                "t": "p",
-                "x": "배우들은 주연 출연료가 50% 깎였다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "マイクロドラマ各社が\nAI-generatedへ",
-          "body": "ReelShortなどが実写の縦型撮影を減らし、AI生成シリーズへ移行している。",
-          "mini_headline": "マイクロドラマ、AIシリーズへ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "マイクロドラマ産業はかつてなく大きくなっているかもしれないが、その急成長を支えた俳優やスタッフ、サポート要員にとって、仕事の機会は減り始めている。(Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "タレントマネージャーのJordan Holtzerによると、縦型シリーズ業界の実写制作は過去一年で推定80%減少した。Owl & Coのデータでは、ReelShort、DramaBox、DramaWaveの実写作品は七月から十一月にかけて70%近く減り、代わりにAI制作が急増した。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "マイクロドラマの実写制作は2026年下半期に減少した (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort、GoodShort、DramaBoxをはじめ、China拠点の大手マイクロドラマ企業数社が、収益化戦略をAI-generatedコンテンツへと切り替えた。実写のマイクロドラマは10日間の撮影で$100,000から$250,000かかることがあるが、AIなら$60,000から$100,000で済む。"
-              },
-              {
-                "t": "p",
-                "x": "ReelShortのAI-generated作品「The Great and Powerful Genie」は視聴時間632M 分で、第三四半期に最も視聴されたマイクロドラマとなった。Owl & Coによると、Q3 2026にChina以外で大手マイクロドラマアプリが公開した作品の約67%がAI-generatedで、第一四半期のわずか3%から急増した。"
-              },
-              {
-                "t": "p",
-                "x": "俳優たちによると、主役の出演料は50%下がった。「AI作品はこれらのプラットフォームで非常によく見られているが、定着はしていない」とHoltzerは語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "微短剧平台纷纷转向\nAI-generated剧集",
-          "body": "竖屏实拍渐少，ReelShort、GoodShort和DramaBox转向AI剧集。",
-          "mini_headline": "微短剧转向AI剧集",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "微短剧行业的规模或许前所未有，但对于推动其迅速崛起的演员、剧组人员和其他幕后人员来说，机会正开始枯竭。(Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "据艺人经纪人Jordan Holtzer称，竖屏剧集行业的实拍制作在过去一年估计下降了80%。Owl & Co的数据显示，从七月到十一月，ReelShort、DramaBox和DramaWave的实拍作品下降了近70%，取而代之的是AI制作的大幅增长。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "微短剧实拍制作在2026年下半年下滑 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "包括ReelShort、GoodShort和DramaBox在内，多家总部位于China的头部微短剧公司已将变现策略转向AI-generated内容。一部实拍微短剧10天的拍摄可能花费$100,000至$250,000，而AI只需$60,000至$100,000。"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort的AI-generated作品《The Great and Powerful Genie》以632M 分钟的观看时长，成为第三季度观看量最高的微短剧。Owl & Co发现，Q3 2026在China以外，头部微短剧应用发布的作品中约67%为AI-generated，而第一季度仅为3%。"
-              },
-              {
-                "t": "p",
-                "x": "演员们表示，主角片酬已下降50%。Holtzer说：“AI剧在这些平台上表现非常好，但并不持久。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Plataformas de microdramas\ngiran hacia series AI-generated",
-          "body": "ReelShort, GoodShort y DramaBox pasan a series generadas con AI a medida que escasean los rodajes verticales reales.",
-          "mini_headline": "Los microdramas giran hacia la AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "La industria del microdrama puede ser más grande que nunca, pero para los actores, los miembros del equipo técnico y el resto del personal de apoyo que impulsaron su rápido ascenso, las oportunidades empiezan a escasear. (Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "Se estima que la producción de acción real en la industria de series verticales cayó un 80% en el último año, según el representante de talento Jordan Holtzer. Datos de Owl & Co muestran que los títulos de acción real de ReelShort, DramaBox y DramaWave cayeron casi un 70% de julio a noviembre, con un fuerte aumento de las producciones con AI en su lugar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "La producción de microdramas de acción real cayó en la segunda mitad de 2026 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "Varias de las principales empresas de microdramas con sede en China, entre ellas ReelShort, GoodShort y DramaBox, han trasladado su estrategia de monetización al contenido AI-generated. Un microdrama de acción real puede costar entre $100,000 y $250,000 por un rodaje de 10 días, mientras que con AI puede costar solo entre $60,000 y $100,000."
-              },
-              {
-                "t": "p",
-                "x": "La serie AI-generated de ReelShort “The Great and Powerful Genie” fue el microdrama más visto del tercer trimestre, con 632 millones de minutos vistos. Owl & Co determinó que alrededor del 67% de las películas lanzadas por las principales apps de microdramas fuera de China en el Q3 2026 fueron AI-generated, frente a solo el 3% del primer trimestre."
-              },
-              {
-                "t": "p",
-                "x": "Los actores dicen que las tarifas de los papeles protagonistas han caído un 50%. “Las series con AI funcionan muy bien en estas plataformas, pero no perduran”, dijo Holtzer."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "마이크로드라마 플랫폼\nAI-generated로",
-          "body": "ReelShort 등 플랫폼이 실사 세로 촬영을 줄이고 AI 시리즈로 옮겨 간다.",
-          "mini_headline": "마이크로드라마, AI 시리즈로 선회",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "마이크로드라마 산업은 그 어느 때보다 커졌을지 모르지만, 이 산업의 급성장을 이끈 배우와 스태프, 지원 인력에게는 기회가 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "탤런트 매니저 Jordan Holtzer에 따르면, 세로형 시리즈 업계의 실사 제작은 지난 한 해 동안 약 80% 줄어든 것으로 추정된다. Owl & Co 자료에 따르면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 그 자리를 AI 제작물이 빠르게 채웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "마이크로드라마 실사 제작은 2026년 하반기에 줄었다 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort, GoodShort, DramaBox 등 China에 기반을 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략을 AI-generated 콘텐츠로 바꿨다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000가 들 수 있지만, AI로는 $60,000에서 $100,000면 된다."
-              },
-              {
-                "t": "p",
-                "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마였다. Owl & Co에 따르면 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 공개한 작품의 약 67%가 AI-generated였다. 첫 분기의 3%에서 크게 늘어난 수치다."
-              },
-              {
-                "t": "p",
-                "x": "배우들은 주연 출연료가 50% 떨어졌다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "マイクロドラマ各社が\nAI-generatedへ",
-          "body": "ReelShortなどが実写の縦型撮影を減らし、AI生成シリーズへ移行している。",
-          "mini_headline": "マイクロドラマ、AIシリーズへ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "マイクロドラマ産業はかつてなく大きくなっているかもしれないが、その急成長を支えた俳優やスタッフ、サポート要員にとって、仕事の機会は減り始めている。(Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "タレントマネージャーのJordan Holtzerによると、縦型シリーズ業界の実写制作は過去一年で推定80%減少した。Owl & Coのデータでは、ReelShort、DramaBox、DramaWaveの実写作品は七月から十一月にかけて70%近く減り、代わりにAI制作が急増した。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "マイクロドラマの実写制作は2026年下半期に減少した (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort、GoodShort、DramaBoxをはじめ、China拠点の大手マイクロドラマ企業数社が、収益化戦略をAI-generatedコンテンツへと切り替えた。実写のマイクロドラマは10日間の撮影で$100,000から$250,000かかることがあるが、AIなら$60,000から$100,000で済む。"
-              },
-              {
-                "t": "p",
-                "x": "ReelShortのAI-generated作品「The Great and Powerful Genie」は視聴時間632M 分で、第三四半期に最も視聴されたマイクロドラマとなった。Owl & Coによると、Q3 2026にChina以外で大手マイクロドラマアプリが公開した作品の約67%がAI-generatedで、第一四半期のわずか3%から急増した。"
-              },
-              {
-                "t": "p",
-                "x": "俳優たちによると、主役の出演料は50%下がった。「AI作品はこれらのプラットフォームで非常によく見られているが、定着はしていない」とHoltzerは語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "微短剧平台纷纷转向\nAI-generated剧集",
-          "body": "竖屏实拍渐少，ReelShort、GoodShort和DramaBox转向AI剧集。",
-          "mini_headline": "微短剧转向AI剧集",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "微短剧行业的规模或许前所未有，但对于推动其迅速崛起的演员、剧组人员和其他幕后人员来说，机会正开始枯竭。(Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "据艺人经纪人Jordan Holtzer称，竖屏剧集行业的实拍制作在过去一年估计下降了80%。Owl & Co的数据显示，从七月到十一月，ReelShort、DramaBox和DramaWave的实拍作品下降了近70%，取而代之的是AI制作的大幅增长。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "微短剧实拍制作在2026年下半年下滑 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "包括ReelShort、GoodShort和DramaBox在内，多家总部位于China的头部微短剧公司已将变现策略转向AI-generated内容。一部实拍微短剧10天的拍摄可能花费$100,000至$250,000，而AI只需$60,000至$100,000。"
-              },
-              {
-                "t": "p",
-                "x": "ReelShort的AI-generated作品《The Great and Powerful Genie》以632M 分钟的观看时长，成为第三季度观看量最高的微短剧。Owl & Co发现，Q3 2026在China以外，头部微短剧应用发布的作品中约67%为AI-generated，而第一季度仅为3%。"
-              },
-              {
-                "t": "p",
-                "x": "演员们表示，主角片酬已下降50%。Holtzer说：“AI剧在这些平台上表现非常好，但并不持久。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Plataformas de microdramas\ngiran hacia series AI-generated",
-          "body": "ReelShort, GoodShort y DramaBox pasan a series generadas con AI a medida que escasean los rodajes verticales reales.",
-          "mini_headline": "Los microdramas giran hacia la AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
-                "cap": "La industria del microdrama puede ser más grande que nunca, pero para los actores, los miembros del equipo técnico y el resto del personal de apoyo que impulsaron su rápido ascenso, las oportunidades empiezan a escasear. (Credit: Christopher Smith/TheWrap)"
-              },
-              {
-                "t": "p",
-                "x": "Se estima que la producción de acción real en la industria de series verticales cayó un 80% en el último año, según el representante de talento Jordan Holtzer. Datos de Owl & Co muestran que los títulos de acción real de ReelShort, DramaBox y DramaWave cayeron casi un 70% de julio a noviembre, con un fuerte aumento de las producciones con AI en su lugar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
-                "cap": "La producción de microdramas de acción real cayó en la segunda mitad de 2026 (Chart by Tess Patton)"
-              },
-              {
-                "t": "p",
-                "x": "Varias de las principales empresas de microdramas con sede en China, entre ellas ReelShort, GoodShort y DramaBox, han trasladado su estrategia de monetización al contenido AI-generated. Un microdrama de acción real puede costar entre $100,000 y $250,000 por un rodaje de 10 días, mientras que con AI puede costar solo entre $60,000 y $100,000."
-              },
-              {
-                "t": "p",
-                "x": "La serie AI-generated de ReelShort “The Great and Powerful Genie” fue el microdrama más visto del tercer trimestre, con 632 millones de minutos vistos. Owl & Co determinó que alrededor del 67% de las películas lanzadas por las principales apps de microdramas fuera de China en el Q3 2026 fueron AI-generated, frente a solo el 3% del primer trimestre."
-              },
-              {
-                "t": "p",
-                "x": "Los actores dicen que las tarifas de los papeles protagonistas han caído un 50%. “Las series con AI funcionan muy bien en estas plataformas, pero no perduran”, dijo Holtzer."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "legend-lore-audience-ai",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
-      "body": "내년 나오는 Legend는 카메오 대사를 늘릴지 같은 관객 반응을 내다본다.",
-      "mini_headline": "Legend, 관객 반응을 예측",
-      "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-            "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
-          },
-          {
-            "t": "p",
-            "x": "New York에서 활동하는 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년에 나온다. Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 팬 콘텐츠를 샅샅이 훑은 뒤 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 만한 결과를 추려 내는 게 목표다."
-          },
-          {
-            "t": "p",
-            "x": "가령 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분짜리 출연 장면을 넣으면, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 가늠해 볼 수 있다. Legend는 AI로 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 파고든다."
-          },
-          {
-            "t": "p",
-            "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드에는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 참여했다. Legend와 소비자용 제품 Lore가 지금까지 모은 자금은 $2.5M 이고 직원은 네 명이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Legend aims to predict how\naudiences react to characters",
-          "body": "Legend, launching next year, aims to predict how audiences react to characters, like whether a cameo needs more lines.",
-          "mini_headline": "Legend forecasts audience reactions",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Zehra Naqvi, founder of Lore and Legend."
-              },
-              {
-                "t": "p",
-                "x": "Legend, the brainchild of New York-based Gen Z founder Zehra Naqvi, aims when it launches next year to comb through fan content across Reddit, social sites, fanfiction platforms like AO3, Etsy and potentially AI agent conversations, then distill findings that could influence castings, greenlights, script twists and even dialogue."
-              },
-              {
-                "t": "p",
-                "x": "A two-minute appearance by a character in Marvel’s upcoming Avengers: Doomsday, for instance, could be put through the tool to see how different people will react and whether the character should get more lines in future films. Legend uses AI to unpack very specific layers of fandom rather than overall trends."
-              },
-              {
-                "t": "p",
-                "x": "“Studio executives need more data than this,” says Naqvi, 27. Investors in Lore’s angel round include Diana Williams, David Goyer, Range Media Partners’ Kai Gayoso and Reid Hoffman-chaired Village Global. Legend and its consumer product Lore have raised $2.5 million to date and have four employees."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
-          "body": "내년 나오는 Legend는 카메오 대사를 늘릴지 같은 관객 반응을 내다본다.",
-          "mini_headline": "Legend, 관객 반응을 예측",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
-              },
-              {
-                "t": "p",
-                "x": "New York에서 활동하는 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년에 나온다. Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 팬 콘텐츠를 샅샅이 훑은 뒤 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 만한 결과를 추려 내는 게 목표다."
-              },
-              {
-                "t": "p",
-                "x": "가령 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분짜리 출연 장면을 넣으면, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 가늠해 볼 수 있다. Legend는 AI로 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 파고든다."
-              },
-              {
-                "t": "p",
-                "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드에는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 참여했다. Legend와 소비자용 제품 Lore가 지금까지 모은 자금은 $2.5M 이고 직원은 네 명이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Legend、観客の\nキャラクターへの反応を予測",
-          "body": "来年始動のLegendは、カメオの台詞を増やすべきかなど観客の反応を予測する。",
-          "mini_headline": "Legend、観客の反応を予測",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "LoreとLegendの創業者、Zehra Naqvi。"
-              },
-              {
-                "t": "p",
-                "x": "New Yorkを拠点とするGen Z世代の創業者Zehra Naqviが構想したLegendは、来年のローンチ後、Reddit、ソーシャルサイト、AO3のようなファンフィクションのプラットフォーム、Etsy、さらにはAIエージェントとの会話にまで及ぶファンコンテンツを精査し、キャスティング、企画承認、脚本の展開、さらには台詞にまで影響しうる知見を抽出することを目指している。"
-              },
-              {
-                "t": "p",
-                "x": "例えば、Marvelの公開予定作Avengers: Doomsdayに登場するあるキャラクターの二分間の出演をこのツールにかけ、人々がどう反応するか、今後の作品でそのキャラクターにもっと台詞を与えるべきかを探ることができる。LegendはAIを使い、全体的なトレンドではなく、ファンダムの非常に具体的な層を読み解く。"
-              },
-              {
-                "t": "p",
-                "x": "「スタジオの幹部にはこれ以上のデータが必要だ」と27歳のNaqviは言う。Loreのエンジェルラウンドの投資家には、Diana Williams、David Goyer、Range Media PartnersのKai Gayoso、Reid Hoffmanが会長を務めるVillage Globalが名を連ねる。Legendとその消費者向け製品Loreはこれまでに$2.5M を調達し、従業員は四人だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Legend欲预测观众\n对角色的反应",
-          "body": "明年上线的Legend旨在预测观众对角色的反应，比如客串角色是否需要更多台词。",
-          "mini_headline": "Legend预测观众反应",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Lore与Legend的创始人Zehra Naqvi。"
-              },
-              {
-                "t": "p",
-                "x": "Legend由驻New York的Gen Z创始人Zehra Naqvi构想，计划在明年上线后梳理Reddit、社交网站、AO3等同人小说平台、Etsy乃至AI智能体对话中的粉丝内容，并提炼出可能影响选角、立项、剧本转折甚至台词的洞察。"
-              },
-              {
-                "t": "p",
-                "x": "例如，Marvel即将上映的《Avengers: Doomsday》中某个角色两分钟的出场，可以放进这一工具，看看不同的人会作何反应，以及该角色在未来的影片中是否应获得更多台词。Legend利用AI剖析粉丝群体中非常具体的层面，而非整体趋势。"
-              },
-              {
-                "t": "p",
-                "x": "“制片厂高管需要比这更多的数据，”27岁的Naqvi说。Lore天使轮的投资方包括Diana Williams、David Goyer、Range Media Partners的Kai Gayoso，以及由Reid Hoffman担任董事长的Village Global。Legend及其消费级产品Lore迄今已融资$2.5M ，共有四名员工。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Legend busca prever cómo\nresponde el público a personajes",
-          "body": "Legend, que debuta el próximo año, predecirá la reacción del público a personajes y si un cameo merece más diálogo.",
-          "mini_headline": "Legend anticipa la reacción del público",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Zehra Naqvi, fundadora de Lore y Legend."
-              },
-              {
-                "t": "p",
-                "x": "Legend, creación de Zehra Naqvi, fundadora Gen Z con sede en New York, busca, cuando se lance el próximo año, rastrear el contenido de fans en Reddit, sitios sociales, plataformas de fanfiction como AO3, Etsy y posiblemente conversaciones con agentes de AI, para luego destilar conclusiones que podrían influir en los castings, la aprobación de proyectos, los giros de guion e incluso los diálogos."
-              },
-              {
-                "t": "p",
-                "x": "Por ejemplo, una aparición de dos minutos de un personaje en la próxima Avengers: Doomsday de Marvel podría pasar por la herramienta para ver cómo reaccionarán distintas personas y si el personaje debería tener más diálogo en futuras películas. Legend usa AI para desentrañar capas muy específicas del fandom en lugar de tendencias generales."
-              },
-              {
-                "t": "p",
-                "x": "“Los ejecutivos de los estudios necesitan más datos que esto”, dice Naqvi, de 27 años. Entre los inversores de la ronda ángel de Lore figuran Diana Williams, David Goyer, Kai Gayoso, de Range Media Partners, y Village Global, presidida por Reid Hoffman. Legend y su producto de consumo, Lore, han recaudado $2.5 millones hasta la fecha y tienen cuatro empleados."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Legend, 관객의\n캐릭터 반응 예측한다",
-          "body": "내년 출시되는 Legend는 카메오 대사를 늘릴지 등 관객 반응을 예측한다.",
-          "mini_headline": "Legend, 관객 반응을 예측",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
-              },
-              {
-                "t": "p",
-                "x": "New York에 기반을 둔 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년 출시되면 Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 아우르는 팬 콘텐츠를 샅샅이 훑은 뒤, 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 수 있는 결과를 추려 내는 것을 목표로 한다."
-              },
-              {
-                "t": "p",
-                "x": "예를 들어 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분 길이 출연을 이 도구에 넣어, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 살펴볼 수 있다. Legend는 AI를 활용해 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 풀어낸다."
-              },
-              {
-                "t": "p",
-                "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드 투자자로는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 있다. Legend와 소비자용 제품 Lore가 지금까지 조달한 자금은 $2.5M 이며, 직원은 네 명이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Legend、観客の\nキャラクターへの反応を予測",
-          "body": "来年始動のLegendは、カメオの台詞を増やすべきかなど観客の反応を予測する。",
-          "mini_headline": "Legend、観客の反応を予測",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "LoreとLegendの創業者、Zehra Naqvi。"
-              },
-              {
-                "t": "p",
-                "x": "New Yorkを拠点とするGen Z世代の創業者Zehra Naqviが構想したLegendは、来年のローンチ後、Reddit、ソーシャルサイト、AO3のようなファンフィクションのプラットフォーム、Etsy、さらにはAIエージェントとの会話にまで及ぶファンコンテンツを精査し、キャスティング、企画承認、脚本の展開、さらには台詞にまで影響しうる知見を抽出することを目指している。"
-              },
-              {
-                "t": "p",
-                "x": "例えば、Marvelの公開予定作Avengers: Doomsdayに登場するあるキャラクターの二分間の出演をこのツールにかけ、人々がどう反応するか、今後の作品でそのキャラクターにもっと台詞を与えるべきかを探ることができる。LegendはAIを使い、全体的なトレンドではなく、ファンダムの非常に具体的な層を読み解く。"
-              },
-              {
-                "t": "p",
-                "x": "「スタジオの幹部にはこれ以上のデータが必要だ」と27歳のNaqviは言う。Loreのエンジェルラウンドの投資家には、Diana Williams、David Goyer、Range Media PartnersのKai Gayoso、Reid Hoffmanが会長を務めるVillage Globalが名を連ねる。Legendとその消費者向け製品Loreはこれまでに$2.5M を調達し、従業員は四人だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Legend欲预测观众\n对角色的反应",
-          "body": "明年上线的Legend旨在预测观众对角色的反应，比如客串角色是否需要更多台词。",
-          "mini_headline": "Legend预测观众反应",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Lore与Legend的创始人Zehra Naqvi。"
-              },
-              {
-                "t": "p",
-                "x": "Legend由驻New York的Gen Z创始人Zehra Naqvi构想，计划在明年上线后梳理Reddit、社交网站、AO3等同人小说平台、Etsy乃至AI智能体对话中的粉丝内容，并提炼出可能影响选角、立项、剧本转折甚至台词的洞察。"
-              },
-              {
-                "t": "p",
-                "x": "例如，Marvel即将上映的《Avengers: Doomsday》中某个角色两分钟的出场，可以放进这一工具，看看不同的人会作何反应，以及该角色在未来的影片中是否应获得更多台词。Legend利用AI剖析粉丝群体中非常具体的层面，而非整体趋势。"
-              },
-              {
-                "t": "p",
-                "x": "“制片厂高管需要比这更多的数据，”27岁的Naqvi说。Lore天使轮的投资方包括Diana Williams、David Goyer、Range Media Partners的Kai Gayoso，以及由Reid Hoffman担任董事长的Village Global。Legend及其消费级产品Lore迄今已融资$2.5M ，共有四名员工。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Legend busca prever cómo\nresponde el público a personajes",
-          "body": "Legend, que debuta el próximo año, predecirá la reacción del público a personajes y si un cameo merece más diálogo.",
-          "mini_headline": "Legend anticipa la reacción del público",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
-                "cap": "Zehra Naqvi, fundadora de Lore y Legend."
-              },
-              {
-                "t": "p",
-                "x": "Legend, creación de Zehra Naqvi, fundadora Gen Z con sede en New York, busca, cuando se lance el próximo año, rastrear el contenido de fans en Reddit, sitios sociales, plataformas de fanfiction como AO3, Etsy y posiblemente conversaciones con agentes de AI, para luego destilar conclusiones que podrían influir en los castings, la aprobación de proyectos, los giros de guion e incluso los diálogos."
-              },
-              {
-                "t": "p",
-                "x": "Por ejemplo, una aparición de dos minutos de un personaje en la próxima Avengers: Doomsday de Marvel podría pasar por la herramienta para ver cómo reaccionarán distintas personas y si el personaje debería tener más diálogo en futuras películas. Legend usa AI para desentrañar capas muy específicas del fandom en lugar de tendencias generales."
-              },
-              {
-                "t": "p",
-                "x": "“Los ejecutivos de los estudios necesitan más datos que esto”, dice Naqvi, de 27 años. Entre los inversores de la ronda ángel de Lore figuran Diana Williams, David Goyer, Kai Gayoso, de Range Media Partners, y Village Global, presidida por Reid Hoffman. Legend y su producto de consumo, Lore, han recaudado $2.5 millones hasta la fecha y tienen cuatro empleados."
+                "x": "Los capítulos incluyen los Gaussian splats en grandes producciones, la manipulación de la iluminación sobre Gaussian splats, NeRFs frente a Gaussian splats, los 4D splats, cómo puede intervenir la IA (AI) y si los Gaussian splats están listos para la producción."
               }
             ]
           }

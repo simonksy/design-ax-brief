@@ -1,1143 +1,143 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "design",
   "cards": [
     {
-      "id": "mazda-astra-crashcan",
+      "id": "figma-agent-prototyping",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
-      "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
-      "mini_headline": "Mazda, 차량 설계에 Astra 시험",
-      "tool": "Text-to-CAD",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-            "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
-          },
-          {
-            "t": "p",
-            "x": "OpenAI의 Forward Deployed Engineers가 Mazda 공기역학 팀, 충돌 안전 팀과 손을 잡았다. 작업은 직사각형 블랭크에서 시작했다. Mazda의 설계·시뮬레이션 지침을 Codex 스킬에 담자 Astra가 Siemens NX에서 크래시 캔 형상을 스스로 탐색하고 HyperMesh로 메시를 짠 뒤 충돌 시뮬레이션을 돌렸다. 수십 차례 반복한 끝에 나온 설계는 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수했다. 더 가벼우면서도 최대 하중 전달은 같았다."
-          },
-          {
-            "t": "p",
-            "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션으로 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 하지만 Mazda가 더 정밀한 STAR-CCM+로 검증하자 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력이 오히려 늘었다."
-          },
-          {
-            "t": "img",
-            "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-            "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션해 그 결과를 공용 메모리 보드에 공유한다."
-          },
-          {
-            "t": "p",
-            "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Mazda and OpenAI's Astra\nrework a car's crash can",
-          "body": "With Mazda's design rules as Codex skills, Astra found a lighter crash can absorbing nearly 2x the energy in simulation.",
-          "mini_headline": "Mazda tests Astra on car design",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "A red Mazda CX-5 surrounded by simulated airflow."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI's Forward Deployed Engineers worked with Mazda's aerodynamics and crash safety teams. Starting from a rectangular blank, Mazda's design and simulation guidelines were built into Codex skills; Astra then autonomously explored crash can shapes in Siemens NX, meshed them in HyperMesh and ran crash simulations. After dozens of iterations it found a design that, in simulation, absorbed nearly twice as much energy as the blank while weighing less and transmitting the same peak force."
-              },
-              {
-                "t": "p",
-                "x": "On the face upper, the panel between grille and hood, Astra ran OpenFOAM simulations and in about 24 hours found a shape with a 12.8% lower local pressure deficit. Mazda's higher-fidelity STAR-CCM+ runs showed total drag actually rose, because the redirected airflow disrupted the wake at the rear."
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "Agent teams exploring vehicle designs, simulating airflow, and sharing results through a common memory board."
-              },
-              {
-                "t": "p",
-                "x": "For a 2017 Mazda CX-5, four teams of four agents shared designs on a message board; a combined spoiler, rear-corner, nose and wheel design was estimated at 9.3% lower drag. Using the DrivAerML dataset, Astra built a surrogate whose drag error fell to 0.95% with 400 cars, then explored over 1,200 design trials in four hours for a predicted 8% drag reduction."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
-          "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
-          "mini_headline": "Mazda, 차량 설계에 Astra 시험",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI의 Forward Deployed Engineers가 Mazda 공기역학 팀, 충돌 안전 팀과 손을 잡았다. 작업은 직사각형 블랭크에서 시작했다. Mazda의 설계·시뮬레이션 지침을 Codex 스킬에 담자 Astra가 Siemens NX에서 크래시 캔 형상을 스스로 탐색하고 HyperMesh로 메시를 짠 뒤 충돌 시뮬레이션을 돌렸다. 수십 차례 반복한 끝에 나온 설계는 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수했다. 더 가벼우면서도 최대 하중 전달은 같았다."
-              },
-              {
-                "t": "p",
-                "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션으로 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 하지만 Mazda가 더 정밀한 STAR-CCM+로 검증하자 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력이 오히려 늘었다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션해 그 결과를 공용 메모리 보드에 공유한다."
-              },
-              {
-                "t": "p",
-                "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
-          "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
-          "mini_headline": "Mazda、車両設計でAstraを試す",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
-              },
-              {
-                "t": "p",
-                "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
-              },
-              {
-                "t": "p",
-                "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Mazda与OpenAI\n用Astra改良吸能盒",
-          "body": "Mazda设计规则化为Codex技能后，Astra在仿真中找到更轻、吸能近2x 的吸能盒。",
-          "mini_headline": "Mazda用Astra试做汽车设计",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "被仿真气流环绕的一辆红色Mazda CX-5。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI的Forward Deployed Engineers与Mazda的空气动力学团队和碰撞安全团队合作。从一块矩形毛坯出发，Mazda的设计与仿真准则被写入Codex技能；随后Astra在Siemens NX中自主探索吸能盒形状，在HyperMesh中划分网格并运行碰撞仿真。经过数十轮迭代，它找到一种设计：在仿真中吸收的能量接近毛坯的两倍，重量更轻，传递的峰值力相同。"
-              },
-              {
-                "t": "p",
-                "x": "在格栅与引擎盖之间的面板上，Astra运行OpenFOAM仿真，约24小时便找到一种局部压力亏损降低12.8%的形状。但Mazda用精度更高的STAR-CCM+复核后发现，由于改向的气流扰乱了车尾尾流，总阻力反而上升。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "智能体团队探索车辆设计、模拟气流，并通过共享记忆板分享结果。"
-              },
-              {
-                "t": "p",
-                "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Mazda y Astra de OpenAI\nrediseñan una caja de impacto",
-          "body": "Con reglas de Mazda como skills de Codex, Astra halló una caja de impacto más ligera que absorbe casi 2x la energía.",
-          "mini_headline": "Mazda prueba Astra en diseño de automóviles",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "Un Mazda CX-5 rojo rodeado de flujo de aire simulado."
-              },
-              {
-                "t": "p",
-                "x": "Los Forward Deployed Engineers de OpenAI trabajaron con los equipos de aerodinámica y de seguridad en choques de Mazda. A partir de un bloque rectangular, las pautas de diseño y simulación de Mazda se incorporaron a skills de Codex; después, Astra exploró de forma autónoma formas de caja de impacto en Siemens NX, las malló en HyperMesh y ejecutó simulaciones de choque. Tras decenas de iteraciones, encontró un diseño que, en simulación, absorbía casi el doble de energía que el bloque inicial, pesaba menos y transmitía la misma fuerza máxima."
-              },
-              {
-                "t": "p",
-                "x": "En el panel superior frontal, entre la parrilla y el capó, Astra ejecutó simulaciones con OpenFOAM y en unas 24 horas encontró una forma con un déficit de presión local un 12.8% menor. Las simulaciones de mayor fidelidad de Mazda con STAR-CCM+ mostraron que la resistencia total en realidad aumentó, porque el flujo de aire redirigido alteró la estela en la parte trasera."
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "Equipos de agentes exploran diseños de vehículos, simulan el flujo de aire y comparten resultados en un tablero de memoria común."
-              },
-              {
-                "t": "p",
-                "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Mazda·OpenAI,\nAstra로 크래시캔 개량",
-          "body": "Astra가 Mazda식 Codex 스킬로 약 2x 흡수 경량 크래시캔을 찾았다.",
-          "mini_headline": "Mazda, 차량 설계에 Astra 시험",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
-              },
-              {
-                "t": "p",
-                "x": "OpenAI의 Forward Deployed Engineers가 Mazda의 공기역학 팀, 충돌 안전 팀과 함께 작업했다. 직사각형 블랭크에서 출발해 Mazda의 설계·시뮬레이션 지침을 Codex 스킬로 담았고, Astra는 Siemens NX에서 크래시 캔 형상을 스스로 탐색한 뒤 HyperMesh로 메시를 짜고 충돌 시뮬레이션을 돌렸다. 수십 차례 반복 끝에 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수하면서 더 가볍고 최대 하중 전달은 같은 설계를 찾아냈다."
-              },
-              {
-                "t": "p",
-                "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션을 돌려 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 그러나 Mazda가 더 정밀한 STAR-CCM+로 돌려 보니 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력은 오히려 늘었다."
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션하며 공용 메모리 보드로 결과를 공유한다."
-              },
-              {
-                "t": "p",
-                "x": "2017년형 Mazda CX-5에서는 에이전트 넷으로 꾸린 네 팀이 메시지 보드로 설계를 공유했고, 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮을 것으로 추정됐다. Astra는 DrivAerML 데이터셋으로 대리 모델을 만들었고 차량 400대에서 항력 오차가 0.95%까지 떨어졌다. 이어 네 시간 동안 1,200건이 넘는 설계 시도를 탐색해 8% 항력 감소를 예측했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Mazda・OpenAIの\nAstraが衝突部材を改良",
-          "body": "Mazdaの規則をCodexスキル化し、Astraが約2x 吸収の軽い衝突部材を見出した。",
-          "mini_headline": "Mazda、車両設計でAstraを試す",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "シミュレーションの気流に包まれた赤いMazda CX-5。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIのForward Deployed Engineersが、Mazdaの空力チームおよび衝突安全チームと協働した。長方形のブランクを出発点に、Mazdaの設計・シミュレーション指針をCodexスキルに組み込み、AstraがSiemens NXでクラッシュカンの形状を自律的に探索し、HyperMeshでメッシュを作成して衝突シミュレーションを実行した。数十回の反復の末、シミュレーション上でブランクのほぼ二倍のエネルギーを吸収しながら、より軽く、ピーク荷重の伝達は同等という設計を見つけた。"
-              },
-              {
-                "t": "p",
-                "x": "グリルとフードの間のパネルであるフェイスアッパーでは、AstraがOpenFOAMシミュレーションを回し、約24時間で局所的な圧力欠損を12.8%低減する形状を見つけた。だが、Mazdaがより高精度なSTAR-CCM+で解析すると、向きを変えた気流が後部の後流を乱し、全体の抗力はむしろ増えていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "車両デザインを探索し、気流をシミュレーションし、共通のメモリーボードで結果を共有するエージェントチーム。"
-              },
-              {
-                "t": "p",
-                "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Mazda与OpenAI\n用Astra改良吸能盒",
-          "body": "Mazda设计规则化为Codex技能后，Astra在仿真中找到更轻、吸能近2x 的吸能盒。",
-          "mini_headline": "Mazda用Astra试做汽车设计",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "被仿真气流环绕的一辆红色Mazda CX-5。"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI的Forward Deployed Engineers与Mazda的空气动力学团队和碰撞安全团队合作。从一块矩形毛坯出发，Mazda的设计与仿真准则被写入Codex技能；随后Astra在Siemens NX中自主探索吸能盒形状，在HyperMesh中划分网格并运行碰撞仿真。经过数十轮迭代，它找到一种设计：在仿真中吸收的能量接近毛坯的两倍，重量更轻，传递的峰值力相同。"
-              },
-              {
-                "t": "p",
-                "x": "在格栅与引擎盖之间的面板上，Astra运行OpenFOAM仿真，约24小时便找到一种局部压力亏损降低12.8%的形状。但Mazda用精度更高的STAR-CCM+复核后发现，由于改向的气流扰乱了车尾尾流，总阻力反而上升。"
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "智能体团队探索车辆设计、模拟气流，并通过共享记忆板分享结果。"
-              },
-              {
-                "t": "p",
-                "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Mazda y Astra de OpenAI\nrediseñan una caja de impacto",
-          "body": "Con reglas de Mazda como skills de Codex, Astra halló una caja de impacto más ligera que absorbe casi 2x la energía.",
-          "mini_headline": "Mazda prueba Astra en diseño de automóviles",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-                "cap": "Un Mazda CX-5 rojo rodeado de flujo de aire simulado."
-              },
-              {
-                "t": "p",
-                "x": "Los Forward Deployed Engineers de OpenAI trabajaron con los equipos de aerodinámica y de seguridad en choques de Mazda. A partir de un bloque rectangular, las pautas de diseño y simulación de Mazda se incorporaron a skills de Codex; después, Astra exploró de forma autónoma formas de caja de impacto en Siemens NX, las malló en HyperMesh y ejecutó simulaciones de choque. Tras decenas de iteraciones, encontró un diseño que, en simulación, absorbía casi el doble de energía que el bloque inicial, pesaba menos y transmitía la misma fuerza máxima."
-              },
-              {
-                "t": "p",
-                "x": "En el panel superior frontal, entre la parrilla y el capó, Astra ejecutó simulaciones con OpenFOAM y en unas 24 horas encontró una forma con un déficit de presión local un 12.8% menor. Las simulaciones de mayor fidelidad de Mazda con STAR-CCM+ mostraron que la resistencia total en realidad aumentó, porque el flujo de aire redirigido alteró la estela en la parte trasera."
-              },
-              {
-                "t": "img",
-                "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
-                "cap": "Equipos de agentes exploran diseños de vehículos, simulan el flujo de aire y comparten resultados en un tablero de memoria común."
-              },
-              {
-                "t": "p",
-                "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "figma-pm-ai-toolkit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
-      "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
-      "mini_headline": "Figma PM의 AI 툴킷",
-      "tool": "Figma",
-      "source": "Figma Blog",
-      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "accent": "#0070f3",
+      "headline": "Figma, 에이전트로\n프로토타입 만든다",
+      "body": "Figma 에이전트로 프로토타입을 만들고, 전환엔 이징·타이밍 변수를 건다.",
+      "mini_headline": "Figma 에이전트 프로토타입",
+      "tool": "Social",
+      "source": "Figma (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
+      "accent": "#ff2d55",
       "motif": "frame",
       "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-          },
-          {
-            "t": "p",
-            "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma PMs용으로 만든 공용 AI 툴킷으로, 스킬 31개가 들어 있다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. PM이면 누구나 같은 설정을 내려받는다. 한 오프사이트에서는 PM 전원이 이를 설치해 직접 고쳐 보고 가차 없이 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자도 각자 버전을 따로 쓴다."
-          },
-          {
-            "t": "p",
-            "x": "그가 아끼는 스킬로는 문서에 맞는 리뷰어를 넣어 주는 조직도 조회가 있다. Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더를 토대로 한 코칭 스킬도 꼽았다."
-          },
-          {
-            "t": "p",
-            "x": "Ezra는 주로 Codex에서 일한다. 에이전트에 전용 테스트 계정을 주고 FigJam 지시대로 버그 배시를 돌린 뒤 결과를 보드에 다시 적게 한다. Jev 모델로 만든 글쓰기 도우미 프로토타입은 타이핑을 멈출 때마다 “TK” 빈칸을 채우고, 사용자의 자료 라이브러리에서 근거를 찾아 주장을 받친다. AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 그만이라는 게 그의 말이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A Figma PM's everyday\nAI toolkit, now shared",
-          "body": "Figma PM Ezra Mechaber shares his everyday AI workflows and how they grew into a toolkit for other Figma PMs.",
-          "mini_headline": "A Figma PM's AI toolkit",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "On the podcast “How I AI,” Figma PM Ezra Mechaber told host Claire Vo about PM OS, a shared AI toolkit of 31 skills he helped build for PMs at Figma with Lawrence Luk and Jinen Kamdar. It started as a simple repo told: “You’re the PM’s chief of staff. You know their work.” Every PM can download the same setup, and an offsite had every PM install it, hack on it and roast it. Engineering managers and data scientists now use their own versions."
-              },
-              {
-                "t": "p",
-                "x": "Favorite skills include an org-chart lookup that adds the right reviewers to docs, a “what’s up” skill Ezra ran six times a day to pull outstanding decisions from Slack, a FigJam workshop-template builder using the Figma MCP server, and a coaching skill grounded in the career ladder."
-              },
-              {
-                "t": "p",
-                "x": "Working mostly in Codex, Ezra gives the agent its own test account to run bug bashes from FigJam instructions and write results back to the board. He also prototyped a writing assistant on the model Jev that fills “TK” gaps and supports claims from your library whenever you stop typing. When AI misbehaves, he says, it’s usually poor instructions: start a new conversation and move on."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
-          "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
-          "mini_headline": "Figma PM의 AI 툴킷",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma PMs용으로 만든 공용 AI 툴킷으로, 스킬 31개가 들어 있다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. PM이면 누구나 같은 설정을 내려받는다. 한 오프사이트에서는 PM 전원이 이를 설치해 직접 고쳐 보고 가차 없이 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자도 각자 버전을 따로 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "그가 아끼는 스킬로는 문서에 맞는 리뷰어를 넣어 주는 조직도 조회가 있다. Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더를 토대로 한 코칭 스킬도 꼽았다."
-              },
-              {
-                "t": "p",
-                "x": "Ezra는 주로 Codex에서 일한다. 에이전트에 전용 테스트 계정을 주고 FigJam 지시대로 버그 배시를 돌린 뒤 결과를 보드에 다시 적게 한다. Jev 모델로 만든 글쓰기 도우미 프로토타입은 타이핑을 멈출 때마다 “TK” 빈칸을 채우고, 사용자의 자료 라이브러리에서 근거를 찾아 주장을 받친다. AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 그만이라는 게 그의 말이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Figma PMの日常\nAIツールキットを共有",
-          "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
-          "mini_headline": "Figma PMのAIツールキット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "ポッドキャスト「How I AI」で、Figma PMのEzra Mechaberは司会のClaire VoにPM OSについて語った。Lawrence Luk、Jinen Kamdarとともに、FigmaのPMs向けに作った31のスキルからなる共有AIツールキットだ。始まりは“You’re the PM’s chief of staff. You know their work.”と指示しただけの単純なリポジトリだった。すべてのPMが同じセットアップをダウンロードでき、あるオフサイトでは全PMがインストールし、手を加え、遠慮なく批評した。いまではエンジニアリングマネージャーやデータサイエンティストもそれぞれのバージョンを使っている。"
-              },
-              {
-                "t": "p",
-                "x": "お気に入りのスキルには、ドキュメントに適切なレビュアーを加える組織図検索、Ezraが一日六回実行してSlackから未決の判断を拾い出す“what’s up”スキル、Figma MCPサーバーを使うFigJamのワークショップテンプレート作成ツール、キャリアラダーに基づくコーチングスキルがある。"
-              },
-              {
-                "t": "p",
-                "x": "主にCodexで作業するEzraは、エージェントに専用のテスト用アカウントを与え、FigJamの指示に沿ってバグバッシュを実行させ、結果をボードに書き戻させている。また、Jevというモデル上で文章作成アシスタントを試作した。入力を止めるたびに“TK”の空欄を埋め、自分のライブラリから主張の裏付けを示すものだ。AIがおかしな振る舞いをするのは、たいてい指示が悪いからだと彼は言う。新しい会話を始めて先へ進めばよい。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma PM的日常\nAI工具包，现已共享",
-          "body": "Figma PM Ezra Mechaber分享日常AI工作流如何变成同事PMs的工具包。",
-          "mini_headline": "一位Figma PM的AI工具包",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "在播客“How I AI”中，Figma PM Ezra Mechaber向主持人Claire Vo介绍了PM OS——他与Lawrence Luk、Jinen Kamdar一起为Figma的PMs打造的共享AI工具包，包含31项技能。它起初只是一个简单的代码库，指令是：“You’re the PM’s chief of staff. You know their work.” 每位PM都能下载同一套配置；在一次团队外出会议上，所有PM都安装了它，动手改造，并毫不客气地吐槽。如今工程经理和数据科学家也在使用各自的版本。"
-              },
-              {
-                "t": "p",
-                "x": "他偏爱的技能包括：为文档添加合适审阅者的组织架构查询；Ezra一天运行六次、从Slack中拉取待定决策的“what’s up”技能；借助Figma MCP服务器的FigJam工作坊模板生成器；以及基于职级阶梯的辅导技能。"
-              },
-              {
-                "t": "p",
-                "x": "Ezra主要在Codex中工作，他给智能体配了专属测试账号，让它按FigJam中的说明进行缺陷集中排查，并把结果写回白板。他还在Jev模型上做了一个写作助手原型：每当你停止打字，它就会填补“TK”空缺，并用你的资料库为论点提供支撑。他说，AI表现失常时，往往是指令写得不好：开个新对话，继续往前走。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El kit de AI diario de un PM\nde Figma, ahora compartido",
-          "body": "Ezra Mechaber, PM de Figma, comparte sus flujos de AI diarios y cómo pasaron a ser un kit para otros PMs de Figma.",
-          "mini_headline": "El kit de AI de un PM de Figma",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "En el pódcast “How I AI”, Ezra Mechaber, PM de Figma, le habló a la presentadora Claire Vo de PM OS, un kit de AI compartido de 31 skills que ayudó a crear para los PMs de Figma junto con Lawrence Luk y Jinen Kamdar. Empezó como un simple repositorio con una indicación: “You’re the PM’s chief of staff. You know their work.” Cualquier PM puede descargar la misma configuración, y en un offsite todos los PM la instalaron, la modificaron y la criticaron sin contemplaciones. Hoy, gerentes de ingeniería y científicos de datos usan sus propias versiones."
-              },
-              {
-                "t": "p",
-                "x": "Entre sus skills favoritas están una búsqueda en el organigrama que añade a los revisores adecuados a los documentos, una skill “what’s up” que Ezra ejecutaba seis veces al día para extraer de Slack las decisiones pendientes, un generador de plantillas de talleres en FigJam que usa el servidor Figma MCP y una skill de coaching basada en la escalera de carrera."
-              },
-              {
-                "t": "p",
-                "x": "Trabajando sobre todo en Codex, Ezra le da al agente su propia cuenta de prueba para ejecutar bug bashes a partir de instrucciones en FigJam y anotar los resultados en el tablero. También creó el prototipo de un asistente de escritura sobre el modelo Jev que rellena los huecos “TK” y respalda afirmaciones con tu biblioteca cada vez que dejas de escribir. Cuando la AI se comporta mal, dice, suele deberse a instrucciones deficientes: abre una nueva conversación y sigue adelante."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Figma PM의 일상\nAI 툴킷을 나누다",
-          "body": "Figma PM Ezra Mechaber가 AI 활용법을 PMs 툴킷으로 키웠다.",
-          "mini_headline": "Figma PM의 AI 툴킷",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma의 PMs를 위해 만든, 스킬 31개로 이뤄진 공용 AI 툴킷이다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. 모든 PM이 같은 설정을 내려받을 수 있고, 한 오프사이트에서는 모든 PM이 이를 설치해 직접 고쳐 보고 신랄하게 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자들도 각자의 버전을 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "그가 아끼는 스킬로는 문서에 알맞은 리뷰어를 넣어 주는 조직도 조회, Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더에 기반한 코칭 스킬이 있다."
-              },
-              {
-                "t": "p",
-                "x": "주로 Codex에서 일하는 Ezra는 에이전트에 전용 테스트 계정을 줘서 FigJam 지시에 따라 버그 배시를 돌리고 결과를 보드에 다시 적게 한다. Jev 모델 위에서 글쓰기 도우미 프로토타입도 만들었는데, 타이핑을 멈출 때마다 “TK” 빈칸을 채우고 사용자의 자료 라이브러리로 주장을 뒷받침한다. 그는 AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 된다고 말한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Figma PMの日常\nAIツールキットを共有",
-          "body": "Figma PMのEzra Mechaberが日々のAI活用をPMs向けツール群にした。",
-          "mini_headline": "Figma PMのAIツールキット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "ポッドキャスト「How I AI」で、Figma PMのEzra Mechaberは司会のClaire VoにPM OSについて語った。Lawrence Luk、Jinen Kamdarとともに、FigmaのPMs向けに作った31のスキルからなる共有AIツールキットだ。始まりは“You’re the PM’s chief of staff. You know their work.”と指示しただけの単純なリポジトリだった。すべてのPMが同じセットアップをダウンロードでき、あるオフサイトでは全PMがインストールし、手を加え、遠慮なく批評した。いまではエンジニアリングマネージャーやデータサイエンティストもそれぞれのバージョンを使っている。"
-              },
-              {
-                "t": "p",
-                "x": "お気に入りのスキルには、ドキュメントに適切なレビュアーを加える組織図検索、Ezraが一日六回実行してSlackから未決の判断を拾い出す“what’s up”スキル、Figma MCPサーバーを使うFigJamのワークショップテンプレート作成ツール、キャリアラダーに基づくコーチングスキルがある。"
-              },
-              {
-                "t": "p",
-                "x": "主にCodexで作業するEzraは、エージェントに専用のテスト用アカウントを与え、FigJamの指示に沿ってバグバッシュを実行させ、結果をボードに書き戻させている。また、Jevというモデル上で文章作成アシスタントを試作した。入力を止めるたびに“TK”の空欄を埋め、自分のライブラリから主張の裏付けを示すものだ。AIがおかしな振る舞いをするのは、たいてい指示が悪いからだと彼は言う。新しい会話を始めて先へ進めばよい。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma PM的日常\nAI工具包，现已共享",
-          "body": "Figma PM Ezra Mechaber分享日常AI工作流如何变成同事PMs的工具包。",
-          "mini_headline": "一位Figma PM的AI工具包",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "在播客“How I AI”中，Figma PM Ezra Mechaber向主持人Claire Vo介绍了PM OS——他与Lawrence Luk、Jinen Kamdar一起为Figma的PMs打造的共享AI工具包，包含31项技能。它起初只是一个简单的代码库，指令是：“You’re the PM’s chief of staff. You know their work.” 每位PM都能下载同一套配置；在一次团队外出会议上，所有PM都安装了它，动手改造，并毫不客气地吐槽。如今工程经理和数据科学家也在使用各自的版本。"
-              },
-              {
-                "t": "p",
-                "x": "他偏爱的技能包括：为文档添加合适审阅者的组织架构查询；Ezra一天运行六次、从Slack中拉取待定决策的“what’s up”技能；借助Figma MCP服务器的FigJam工作坊模板生成器；以及基于职级阶梯的辅导技能。"
-              },
-              {
-                "t": "p",
-                "x": "Ezra主要在Codex中工作，他给智能体配了专属测试账号，让它按FigJam中的说明进行缺陷集中排查，并把结果写回白板。他还在Jev模型上做了一个写作助手原型：每当你停止打字，它就会填补“TK”空缺，并用你的资料库为论点提供支撑。他说，AI表现失常时，往往是指令写得不好：开个新对话，继续往前走。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El kit de AI diario de un PM\nde Figma, ahora compartido",
-          "body": "Ezra Mechaber, PM de Figma, comparte sus flujos de AI diarios y cómo pasaron a ser un kit para otros PMs de Figma.",
-          "mini_headline": "El kit de AI de un PM de Figma",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-              },
-              {
-                "t": "p",
-                "x": "En el pódcast “How I AI”, Ezra Mechaber, PM de Figma, le habló a la presentadora Claire Vo de PM OS, un kit de AI compartido de 31 skills que ayudó a crear para los PMs de Figma junto con Lawrence Luk y Jinen Kamdar. Empezó como un simple repositorio con una indicación: “You’re the PM’s chief of staff. You know their work.” Cualquier PM puede descargar la misma configuración, y en un offsite todos los PM la instalaron, la modificaron y la criticaron sin contemplaciones. Hoy, gerentes de ingeniería y científicos de datos usan sus propias versiones."
-              },
-              {
-                "t": "p",
-                "x": "Entre sus skills favoritas están una búsqueda en el organigrama que añade a los revisores adecuados a los documentos, una skill “what’s up” que Ezra ejecutaba seis veces al día para extraer de Slack las decisiones pendientes, un generador de plantillas de talleres en FigJam que usa el servidor Figma MCP y una skill de coaching basada en la escalera de carrera."
-              },
-              {
-                "t": "p",
-                "x": "Trabajando sobre todo en Codex, Ezra le da al agente su propia cuenta de prueba para ejecutar bug bashes a partir de instrucciones en FigJam y anotar los resultados en el tablero. También creó el prototipo de un asistente de escritura sobre el modelo Jev que rellena los huecos “TK” y respalda afirmaciones con tu biblioteca cada vez que dejas de escribir. Cuando la AI se comporta mal, dice, suele deberse a instrucciones deficientes: abre una nueva conversación y sigue adelante."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "graebert-ares-dwg-mcp",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "ARES Commander\nAI가 MCP로 DWG편집",
-      "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
-      "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
-      "tool": "Text-to-CAD",
-      "source": "Architosh",
-      "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
-      "accent": "#3b6bff",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-            "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 지시하면 ARES Commander가 치수가 표기된 2D-only 기술 제품 시트와 이미지만 보고 3D 자전거를 통째로 모델링해 낸다."
-          },
-          {
-            "t": "p",
-            "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 내놨다. 전략은 네 축이다. 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집·생성하는 AI 에이전트에서 엔터프라이즈 규모 자동화까지 아우른다."
-          },
-          {
-            "t": "p",
-            "x": "일곱 가지 사례를 보면 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었다. 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨고 제품 컨피규레이터도 구성했다. 위성 이미지로 40분 만에 지형 현황 측량도를 그려 내기도 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-            "cap": "ARES Commander가 위성 이미지와 불러온 측량 데이터를 합쳐, 수목 데이터·일람표·대지 단면 등을 담은 온전한 지형 현황 측량 도면을 40분 만에 완성한다."
-          },
-          {
-            "t": "p",
-            "x": "네 축은 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다루는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 2027년 Q1에 배포될 자동화 서버 ARES Neo다."
-          },
-          {
-            "t": "video",
-            "yt": "5B99TQsEWzI"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "ARES Commander lets AI agents\nedit DWG drawings via MCP",
-          "body": "Graebert's MCP layer lets ChatGPT, Claude and Gemini create and edit 2D/3D DWG geometry in ARES Commander.",
-          "mini_headline": "AI agents edit DWG in ARES",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "ARES Commander 2027 with MCP server. Using Claude, you can direct ARES Commander to fully model and produce a 3D bicycle from a dimensioned, 2D-only technical product sheet and image."
-              },
-              {
-                "t": "p",
-                "x": "Germany's Graebert announced new AI technologies for ARES Commander, its DWG CAD rival to AutoCAD. Its four-pillar strategy ranges from AI agents that edit and create 2D and 3D DWG geometry from natural language, images, PDFs and hand sketches to enterprise-scale automation."
-              },
-              {
-                "t": "p",
-                "x": "In seven examples, Claude connected via MCP built a 3D DWG bicycle model from dimensioned 2D drawings in about 20 minutes, turned a floor-plan image into a full DWG plan with sections and interior views, set up a product configurator, and produced a topographic site survey from satellite imagery in 40 minutes."
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander can take a satellite image paired with ingested survey data and produce a full topographical site survey drawing— with tree data, schedules, site sections, and more—in 40 minutes."
-              },
-              {
-                "t": "p",
-                "x": "The pillars: the A3 built-in assistant; desktop MCP connectors released this fall supporting Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop and GitHub Copilot; upcoming cloud MCP connectors for ARES Kudo, where agents can work on multiple drawings without a human; and ARES Neo, an automation server rolling out in Q1 2027."
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "ARES Commander\nAI가 MCP로 DWG편집",
-          "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
-          "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 지시하면 ARES Commander가 치수가 표기된 2D-only 기술 제품 시트와 이미지만 보고 3D 자전거를 통째로 모델링해 낸다."
-              },
-              {
-                "t": "p",
-                "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 내놨다. 전략은 네 축이다. 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집·생성하는 AI 에이전트에서 엔터프라이즈 규모 자동화까지 아우른다."
-              },
-              {
-                "t": "p",
-                "x": "일곱 가지 사례를 보면 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었다. 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨고 제품 컨피규레이터도 구성했다. 위성 이미지로 40분 만에 지형 현황 측량도를 그려 내기도 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander가 위성 이미지와 불러온 측량 데이터를 합쳐, 수목 데이터·일람표·대지 단면 등을 담은 온전한 지형 현황 측량 도면을 40분 만에 완성한다."
-              },
-              {
-                "t": "p",
-                "x": "네 축은 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다루는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 2027년 Q1에 배포될 자동화 서버 ARES Neo다."
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ARES Commander\nAIがMCPでDWGを編集",
-          "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
-          "mini_headline": "AIエージェントがARESでDWGを編集",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "MCPサーバーを備えたARES Commander 2027。Claudeを使えば、寸法入りの2D-only の技術製品シートと画像から、ARES Commanderに3D の自転車を完全にモデリングして作成させられる。"
-              },
-              {
-                "t": "p",
-                "x": "ドイツのGraebertは、AutoCADに対抗するDWG CAD、ARES Commander向けの新たなAI技術を発表した。四本柱の戦略は、自然言語、画像、PDFs、手描きスケッチから2D・3DのDWGジオメトリを編集・作成するAIエージェントから、エンタープライズ規模の自動化にまで及ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "七つの事例では、MCPで接続したClaudeが、寸法入りの2D図面から約20分で3D DWGの自転車モデルを作り、間取り図の画像を断面図と室内ビュー付きの完全なDWG平面図に変換し、製品コンフィギュレーターを構築し、衛星画像から40分で地形測量図を作成した。"
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commanderは、衛星画像と取り込んだ測量データを組み合わせ、樹木データ、一覧表、敷地断面などを含む完全な地形測量図を40分で作成できる。"
-              },
-              {
-                "t": "p",
-                "x": "四本柱は次のとおりだ。内蔵アシスタントのA3、今秋リリースされ、Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop、GitHub Copilotに対応するデスクトップ向けMCPコネクター、人を介さずにエージェントが複数の図面を扱えるARES Kudo向けクラウドMCPコネクター（提供予定）、そして2027年Q1に展開が始まる自動化サーバーARES Neoである。"
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "ARES Commander\nAI智能体经MCP编辑DWG",
-          "body": "MCP层让ChatGPT、Claude和Gemini创建并编辑2D/3D DWG。",
-          "mini_headline": "AI智能体在ARES中编辑DWG",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "搭载MCP服务器的ARES Commander 2027。借助Claude，可以指挥ARES Commander根据一份标注尺寸的2D-only 技术产品说明页和图片，完整建模并生成一辆3D 自行车。"
-              },
-              {
-                "t": "p",
-                "x": "德国Graebert为其对标AutoCAD的DWG CAD软件ARES Commander发布了新的AI技术。其四大支柱战略涵盖从AI智能体根据自然语言、图片、PDFs和手绘草图编辑与创建2D和3D DWG几何体，到企业级自动化。"
-              },
-              {
-                "t": "p",
-                "x": "在七个示例中，通过MCP连接的Claude用约20分钟根据标注尺寸的2D图纸构建了3D DWG自行车模型，把一张平面图图片转换成含剖面和室内视图的完整DWG平面图，搭建了产品配置器，并在40分钟内根据卫星影像完成地形测绘图。"
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander可将卫星影像与导入的测量数据结合，在40分钟内生成包含树木数据、明细表、场地剖面等内容的完整地形测绘图。"
-              },
-              {
-                "t": "p",
-                "x": "四大支柱分别是：内置助手A3；今年秋季发布的桌面MCP连接器，支持Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop和GitHub Copilot；即将推出的ARES Kudo云端MCP连接器，智能体可在无人参与的情况下处理多张图纸；以及将于2027年Q1推出的自动化服务器ARES Neo。"
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "ARES Commander deja que agentes\nde AI editen DWG vía MCP",
-          "body": "La capa MCP de Graebert permite a ChatGPT, Claude y Gemini crear y editar geometría DWG 2D/3D en ARES Commander.",
-          "mini_headline": "Agentes de AI editan DWG en ARES",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "ARES Commander 2027 con servidor MCP. Con Claude se puede indicar a ARES Commander que modele por completo y produzca una bicicleta 3D a partir de una ficha técnica de producto acotada y 2D-only, y de una imagen."
-              },
-              {
-                "t": "p",
-                "x": "La alemana Graebert anunció nuevas tecnologías de AI para ARES Commander, su CAD DWG rival de AutoCAD. Su estrategia de cuatro pilares abarca desde agentes de AI que editan y crean geometría DWG 2D y 3D a partir de lenguaje natural, imágenes, PDFs y bocetos a mano hasta la automatización a escala empresarial."
-              },
-              {
-                "t": "p",
-                "x": "En siete ejemplos, Claude, conectado mediante MCP, construyó en unos 20 minutos un modelo DWG 3D de una bicicleta a partir de planos 2D acotados, convirtió la imagen de una planta en un plano DWG completo con secciones y vistas interiores, montó un configurador de productos y elaboró un levantamiento topográfico del terreno a partir de imágenes satelitales en 40 minutos."
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander puede tomar una imagen satelital junto con datos topográficos importados y producir un plano topográfico completo del terreno —con datos de árboles, tablas, secciones del sitio y más— en 40 minutos."
-              },
-              {
-                "t": "p",
-                "x": "Los pilares: el asistente integrado A3; conectores MCP de escritorio lanzados este otoño compatibles con Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop y GitHub Copilot; próximos conectores MCP en la nube para ARES Kudo, donde los agentes podrán trabajar en varios planos sin intervención humana; y ARES Neo, un servidor de automatización que se desplegará en el Q1 de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "ARES Commander\nAI가 MCP로 DWG편집",
-          "body": "MCP로 ChatGPT·Claude·Gemini가 2D/3D DWG를 편집한다.",
-          "mini_headline": "AI 에이전트가 ARES에서 DWG 편집",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 ARES Commander에 지시하면 치수가 표기된 2D-only 기술 제품 시트와 이미지만으로 3D 자전거를 완전히 모델링해 만들어 낼 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 발표했다. 네 축으로 된 전략은 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집하고 생성하는 AI 에이전트부터 엔터프라이즈 규모의 자동화까지 아우른다."
-              },
-              {
-                "t": "p",
-                "x": "일곱 가지 사례에서 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었고, 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨으며, 제품 컨피규레이터를 구성하고, 위성 이미지로 40분 만에 지형 현황 측량도를 만들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander는 위성 이미지와 불러온 측량 데이터를 결합해 수목 데이터, 일람표, 대지 단면 등을 담은 완전한 지형 현황 측량 도면을 40분 만에 만들어 낸다."
-              },
-              {
-                "t": "p",
-                "x": "네 축은 다음과 같다. 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다룰 수 있는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 그리고 2027년 Q1에 배포되는 자동화 서버 ARES Neo다."
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ARES Commander\nAIがMCPでDWGを編集",
-          "body": "MCP経由でChatGPT・Claude・Geminiが2D/3D DWGを編集する。",
-          "mini_headline": "AIエージェントがARESでDWGを編集",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "MCPサーバーを備えたARES Commander 2027。Claudeを使えば、寸法入りの2D-only の技術製品シートと画像から、ARES Commanderに3D の自転車を完全にモデリングして作成させられる。"
-              },
-              {
-                "t": "p",
-                "x": "ドイツのGraebertは、AutoCADに対抗するDWG CAD、ARES Commander向けの新たなAI技術を発表した。四本柱の戦略は、自然言語、画像、PDFs、手描きスケッチから2D・3DのDWGジオメトリを編集・作成するAIエージェントから、エンタープライズ規模の自動化にまで及ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "七つの事例では、MCPで接続したClaudeが、寸法入りの2D図面から約20分で3D DWGの自転車モデルを作り、間取り図の画像を断面図と室内ビュー付きの完全なDWG平面図に変換し、製品コンフィギュレーターを構築し、衛星画像から40分で地形測量図を作成した。"
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commanderは、衛星画像と取り込んだ測量データを組み合わせ、樹木データ、一覧表、敷地断面などを含む完全な地形測量図を40分で作成できる。"
-              },
-              {
-                "t": "p",
-                "x": "四本柱は次のとおりだ。内蔵アシスタントのA3、今秋リリースされ、Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop、GitHub Copilotに対応するデスクトップ向けMCPコネクター、人を介さずにエージェントが複数の図面を扱えるARES Kudo向けクラウドMCPコネクター（提供予定）、そして2027年Q1に展開が始まる自動化サーバーARES Neoである。"
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "ARES Commander\nAI智能体经MCP编辑DWG",
-          "body": "MCP层让ChatGPT、Claude和Gemini创建并编辑2D/3D DWG。",
-          "mini_headline": "AI智能体在ARES中编辑DWG",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "搭载MCP服务器的ARES Commander 2027。借助Claude，可以指挥ARES Commander根据一份标注尺寸的2D-only 技术产品说明页和图片，完整建模并生成一辆3D 自行车。"
-              },
-              {
-                "t": "p",
-                "x": "德国Graebert为其对标AutoCAD的DWG CAD软件ARES Commander发布了新的AI技术。其四大支柱战略涵盖从AI智能体根据自然语言、图片、PDFs和手绘草图编辑与创建2D和3D DWG几何体，到企业级自动化。"
-              },
-              {
-                "t": "p",
-                "x": "在七个示例中，通过MCP连接的Claude用约20分钟根据标注尺寸的2D图纸构建了3D DWG自行车模型，把一张平面图图片转换成含剖面和室内视图的完整DWG平面图，搭建了产品配置器，并在40分钟内根据卫星影像完成地形测绘图。"
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander可将卫星影像与导入的测量数据结合，在40分钟内生成包含树木数据、明细表、场地剖面等内容的完整地形测绘图。"
-              },
-              {
-                "t": "p",
-                "x": "四大支柱分别是：内置助手A3；今年秋季发布的桌面MCP连接器，支持Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop和GitHub Copilot；即将推出的ARES Kudo云端MCP连接器，智能体可在无人参与的情况下处理多张图纸；以及将于2027年Q1推出的自动化服务器ARES Neo。"
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "ARES Commander deja que agentes\nde AI editen DWG vía MCP",
-          "body": "La capa MCP de Graebert permite a ChatGPT, Claude y Gemini crear y editar geometría DWG 2D/3D en ARES Commander.",
-          "mini_headline": "Agentes de AI editan DWG en ARES",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
-                "cap": "ARES Commander 2027 con servidor MCP. Con Claude se puede indicar a ARES Commander que modele por completo y produzca una bicicleta 3D a partir de una ficha técnica de producto acotada y 2D-only, y de una imagen."
-              },
-              {
-                "t": "p",
-                "x": "La alemana Graebert anunció nuevas tecnologías de AI para ARES Commander, su CAD DWG rival de AutoCAD. Su estrategia de cuatro pilares abarca desde agentes de AI que editan y crean geometría DWG 2D y 3D a partir de lenguaje natural, imágenes, PDFs y bocetos a mano hasta la automatización a escala empresarial."
-              },
-              {
-                "t": "p",
-                "x": "En siete ejemplos, Claude, conectado mediante MCP, construyó en unos 20 minutos un modelo DWG 3D de una bicicleta a partir de planos 2D acotados, convirtió la imagen de una planta en un plano DWG completo con secciones y vistas interiores, montó un configurador de productos y elaboró un levantamiento topográfico del terreno a partir de imágenes satelitales en 40 minutos."
-              },
-              {
-                "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
-                "cap": "ARES Commander puede tomar una imagen satelital junto con datos topográficos importados y producir un plano topográfico completo del terreno —con datos de árboles, tablas, secciones del sitio y más— en 40 minutos."
-              },
-              {
-                "t": "p",
-                "x": "Los pilares: el asistente integrado A3; conectores MCP de escritorio lanzados este otoño compatibles con Codex by ChatGPT, Google Antigravity (Gemini), Claude Code, Devin Desktop y GitHub Copilot; próximos conectores MCP en la nube para ARES Kudo, donde los agentes podrán trabajar en varios planos sin intervención humana; y ARES Neo, un servidor de automatización que se desplegará en el Q1 de 2027."
-              },
-              {
-                "t": "video",
-                "yt": "5B99TQsEWzI"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "niantic-vega-capture",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
-      "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
-      "mini_headline": "Niantic Vega, 실제 공간을 지도로",
-      "tool": "VR Prototype",
-      "source": "Niantic Spatial",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "video",
-            "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+            "yt": "fGh48uaLH3k"
           },
           {
             "t": "p",
-            "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계 위치를 정밀하게 찾아내는 모델이다. 공간 재구성은 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량은 1분 만에, 25-acre 드론 측량은 2분이 채 안 돼 끝낸다. San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 나왔다."
+            "x": "이제 Figma 에이전트로 프로토타입을 만들 수 있다. 프로토타입 전환에는 이징과 타이밍 변수를 걸고, 모션 프레임과 인스턴스는 자동 재생과 반복을 설정한다."
           },
           {
             "t": "p",
-            "x": "Vega는 피드포워드 방식이다. 기하 구조에서 출발해 Gaussian 스플랫과 정확한 3D 메시를 함께 만든다. 폰, 360°, 드론, 수중 촬영 모두 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔할수록 변화를 담은 4D 그림이 쌓인다."
-          },
-          {
-            "t": "p",
-            "x": "위치 추정 쪽에서 Vega는 스캔을 몇 초 만에 압축 신경 지도로 컴파일한다. 다섯 개 벤치마크에서 평균 위치 오차가 가장 낮았고 지도 없는 재위치 추정(0.29 m)에서도 선두였다. 거리 수준 이미지를 항공 지도와 맞춰 보는데, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. 지금은 맞춤형 통합으로 Vega를 쓸 수 있고 정식 출시는 2027년 1월 예정이다."
+            "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Niantic Spatial's Vega maps\nreal places at metric scale",
-          "body": "Vega turns phone, 360°, drone and underwater captures into metric-scale splats and meshes, then locates cameras in them.",
-          "mini_headline": "Niantic's Vega maps real places",
+          "headline": "Figma brings its agent\nto prototyping",
+          "body": "Figma now lets you prototype with its agent and apply easing and timing variables to prototype transitions.",
+          "mini_headline": "Figma agent prototypes",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial introduced Vega, its foundation model for physical AI, built to reconstruct customers' sites at metric scale and precisely locate machines within them. It reconstructs spaces 15× faster than the previous state of the art — a minute of 360° video in one minute, a 25-acre drone survey in under two minutes — and a 15-billion-Gaussian splat of San Francisco was built in a weekend."
+                "x": "You can now prototype with Figma agent, apply easing and timing variables for prototype transitions, and set autoplay and looping of motion frames and instances."
               },
               {
                 "t": "p",
-                "x": "Vega works feed-forward and starts with geometry, producing an accurate 3D mesh alongside Gaussian splats. The same weights handle phone, 360°, drone and underwater capture. On HorizonGS it ran 16× faster than Spirula, with LPIPS 0.152 after refinement. Rescanning sites often builds a 4D picture of change."
-              },
-              {
-                "t": "p",
-                "x": "For localization, Vega compiles a scan into a compact neural map in seconds, posts the lowest mean positioning error across five benchmarks, ranks first on map-free relocalization (0.29 m), matches street-level images to aerial maps and beats GPS in urban canyons. Early results make sites searchable in plain text. Vega is available through custom integrations, with general availability planned for January 2027."
+                "x": "0:00 Intro · 0:16 Motion frame autoplay settings in prototypes · 0:45 Motion playback loop options · 1:16 Easing & timing variables on transitions · 2:14 Swapping modes in the Appearance panel · 2:42 Prototyping with the Figma agent · 2:54 Writing the prompt on the canvas · 3:36 Running the agent · 3:57 Testing the prototype · 4:30 Outro"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
-          "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
-          "mini_headline": "Niantic Vega, 실제 공간을 지도로",
+          "headline": "Figma, 에이전트로\n프로토타입 만든다",
+          "body": "Figma 에이전트로 프로토타입을 만들고, 전환엔 이징·타이밍 변수를 건다.",
+          "mini_headline": "Figma 에이전트 프로토타입",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계 위치를 정밀하게 찾아내는 모델이다. 공간 재구성은 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량은 1분 만에, 25-acre 드론 측량은 2분이 채 안 돼 끝낸다. San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 나왔다."
+                "x": "이제 Figma 에이전트로 프로토타입을 만들 수 있다. 프로토타입 전환에는 이징과 타이밍 변수를 걸고, 모션 프레임과 인스턴스는 자동 재생과 반복을 설정한다."
               },
               {
                 "t": "p",
-                "x": "Vega는 피드포워드 방식이다. 기하 구조에서 출발해 Gaussian 스플랫과 정확한 3D 메시를 함께 만든다. 폰, 360°, 드론, 수중 촬영 모두 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔할수록 변화를 담은 4D 그림이 쌓인다."
-              },
-              {
-                "t": "p",
-                "x": "위치 추정 쪽에서 Vega는 스캔을 몇 초 만에 압축 신경 지도로 컴파일한다. 다섯 개 벤치마크에서 평균 위치 오차가 가장 낮았고 지도 없는 재위치 추정(0.29 m)에서도 선두였다. 거리 수준 이미지를 항공 지도와 맞춰 보는데, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. 지금은 맞춤형 통합으로 Vega를 쓸 수 있고 정식 출시는 2027년 1월 예정이다."
+                "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
               }
             ]
           }
         },
         "ja": {
-          "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
-          "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
-          "mini_headline": "NianticのVegaが実空間を地図化",
+          "headline": "Figmaのエージェントが\nプロトタイプ作成に",
+          "body": "Figmaのエージェントでプロトタイプを作り、遷移にイージングとタイミング変数を使える。",
+          "mini_headline": "Figmaエージェントでプロトタイプ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatialは、フィジカルAI向けの基盤モデルVegaを発表した。顧客の現場をメートル単位のスケールで再構築し、その中で機械の位置を精密に特定するためのものだ。空間の再構築は従来の最先端より15× 速く、360°動画一分ぶんを一分で、25-acre のドローン測量を二分足らずで処理する。San Franciscoの15-billion-Gaussian スプラットは週末のうちに構築された。"
+                "x": "Figmaエージェントでプロトタイプを作成し、プロトタイプの遷移にイージングとタイミングの変数を適用し、モーションフレームとインスタンスの自動再生とループを設定できるようになった。"
               },
               {
                 "t": "p",
-                "x": "Vegaはフィードフォワード型で動作し、ジオメトリから出発して、Gaussian スプラットとともに正確な3D メッシュを生成する。スマホ、360°、ドローン、水中の撮影を同じ重みで扱う。HorizonGSではSpirulaより16× 速く、リファイン後のLPIPSは0.152だった。現場を頻繁に再スキャンすれば、変化を捉えた4D の姿が組み上がる。"
-              },
-              {
-                "t": "p",
-                "x": "位置推定では、Vegaはスキャンを数秒でコンパクトなニューラルマップにコンパイルし、五つのベンチマークで平均測位誤差が最も低く、マップフリー再ローカライゼーション（0.29 m）で首位となった。ストリートレベルの画像を航空地図と照合し、都市部のビル街ではGPSを上回る。初期の結果では、現場を平易なテキストで検索できる。Vegaはカスタム統合を通じて利用でき、一般提供は2027年1月の予定だ。"
+                "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Niantic的Vega\n以米级尺度测绘真实场所",
-          "body": "Vega把手机、360°、无人机和水下拍摄转为米级尺度的泼溅与网格，并在其中定位相机。",
-          "mini_headline": "Niantic的Vega测绘真实场所",
+          "headline": "Figma 把智能体\n带进原型设计",
+          "body": "Figma 现可用其智能体制作原型，并为原型过渡应用缓动与时间变量。",
+          "mini_headline": "Figma 智能体做原型",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial推出面向物理AI的基础模型Vega，旨在以米级尺度重建客户现场，并在其中精确定位机器。它的空间重建速度比此前最先进水平快15×：一分钟的360°视频只需一分钟，25-acre 的无人机测绘不到两分钟；San Francisco的一个15-billion-Gaussian 泼溅模型在一个周末内建成。"
+                "x": "现在可以用 Figma 智能体制作原型，为原型过渡应用缓动和时间变量，并设置动效帧和实例的自动播放与循环。"
               },
               {
                 "t": "p",
-                "x": "Vega以前馈方式运行，从几何结构入手，在生成Gaussian 泼溅的同时产出精确的3D 网格。同一套权重可处理手机、360°、无人机和水下拍摄。在HorizonGS上，它比Spirula快16×，精修后LPIPS为0.152。对现场的频繁重扫可构建出反映变化的4D 图景。"
-              },
-              {
-                "t": "p",
-                "x": "在定位方面，Vega能在数秒内把扫描编译成紧凑的神经地图，在五项基准测试中平均定位误差最低，在无地图重定位（0.29 m）上排名第一，能将街景图像与航拍地图匹配，并在城市峡谷中胜过GPS。早期结果显示，现场可用纯文本搜索。Vega目前通过定制集成提供，计划于2027年1月全面上市。"
+                "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vega, de Niantic Spatial, mapea\nlugares reales a escala métrica",
-          "body": "Vega convierte capturas de móvil, 360°, dron y submarinas en splats y mallas métricas, y ubica cámaras en ellas.",
-          "mini_headline": "Vega de Niantic mapea lugares reales",
+          "headline": "Figma lleva su agente\nal prototipado",
+          "body": "Figma ya permite crear prototipos con su agente y aplicar variables de easing y tiempo a las transiciones.",
+          "mini_headline": "Prototipos con el agente de Figma",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial presentó Vega, su modelo fundacional para AI física, creado para reconstruir a escala métrica los espacios de sus clientes y localizar con precisión las máquinas dentro de ellos. Reconstruye espacios 15× más rápido que el estado del arte anterior —un minuto de video 360° en un minuto, un levantamiento con dron de 25-acre en menos de dos minutos— y un splat de 15-billion-Gaussian de San Francisco se construyó en un fin de semana."
+                "x": "Ahora es posible crear prototipos con el agente de Figma, aplicar variables de easing y tiempo a las transiciones de los prototipos, y configurar la reproducción automática y el bucle de los frames de movimiento y las instancias."
               },
               {
                 "t": "p",
-                "x": "Vega funciona de forma feed-forward y parte de la geometría, con lo que genera una malla 3D precisa junto con Gaussian splats. Los mismos pesos sirven para capturas con móvil, 360°, dron y bajo el agua. En HorizonGS fue 16× más rápido que Spirula, con un LPIPS de 0.152 tras el refinamiento. Reescanear los sitios con frecuencia construye una imagen 4D del cambio."
-              },
-              {
-                "t": "p",
-                "x": "Para la localización, Vega compila un escaneo en un mapa neuronal compacto en segundos, registra el menor error medio de posicionamiento en cinco benchmarks, ocupa el primer lugar en relocalización sin mapa (0.29 m), empareja imágenes a nivel de calle con mapas aéreos y supera al GPS en cañones urbanos. Los primeros resultados permiten buscar en los sitios con texto sencillo. Vega está disponible mediante integraciones personalizadas, y su disponibilidad general está prevista para enero de 2027."
+                "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
               }
             ]
           }
@@ -1145,105 +145,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Niantic Vega,\n실공간을 미터 척도로 매핑",
-          "body": "Vega는 폰·360°·드론·수중 영상을 실척 스플랫·메시로 바꿔 카메라를 찾는다.",
-          "mini_headline": "Niantic Vega, 실제 공간을 지도로",
+          "headline": "Figma, 에이전트로\n프로토타입 만든다",
+          "body": "Figma 에이전트로 프로토타입을 만들고 전환에 이징·타이밍 변수를 적용한다.",
+          "mini_headline": "Figma 에이전트 프로토타입",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계의 위치를 정밀하게 찾도록 만든 모델이다. 공간 재구성 속도는 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량을 1분 만에, 25-acre 드론 측량을 2분이 채 안 돼 처리하며, San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 완성됐다."
+                "x": "이제 Figma 에이전트로 프로토타입을 만들고, 프로토타입 전환에 이징과 타이밍 변수를 적용하며, 모션 프레임과 인스턴스의 자동 재생과 반복을 설정할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Vega는 피드포워드 방식으로 작동하고 기하 구조에서 출발해 Gaussian 스플랫과 함께 정확한 3D 메시를 만든다. 폰, 360°, 드론, 수중 촬영을 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고, 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔하면 변화를 담은 4D 그림이 쌓인다."
-              },
-              {
-                "t": "p",
-                "x": "위치 추정에서 Vega는 스캔을 몇 초 만에 압축된 신경 지도로 컴파일하고, 다섯 개 벤치마크에서 가장 낮은 평균 위치 오차를 기록했으며, 지도 없는 재위치 추정(0.29 m)에서 선두에 올랐다. 거리 수준 이미지를 항공 지도와 맞춰 보고, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. Vega는 맞춤형 통합으로 이용할 수 있고, 정식 출시는 2027년 1월로 예정돼 있다."
+                "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
               }
             ]
           }
         },
         "ja": {
-          "headline": "NianticのVegaが\n実空間をメートル単位で地図化",
-          "body": "Vegaはスマホ・360°・ドローン・水中撮影を実寸スプラット化し、カメラ位置を特定する。",
-          "mini_headline": "NianticのVegaが実空間を地図化",
+          "headline": "Figmaのエージェントが\nプロトタイプ作成に",
+          "body": "Figmaのエージェントでプロトタイプを作り、遷移にイージングとタイミング変数を使える。",
+          "mini_headline": "Figmaエージェントでプロトタイプ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatialは、フィジカルAI向けの基盤モデルVegaを発表した。顧客の現場をメートル単位のスケールで再構築し、その中で機械の位置を精密に特定するためのものだ。空間の再構築は従来の最先端より15× 速く、360°動画一分ぶんを一分で、25-acre のドローン測量を二分足らずで処理する。San Franciscoの15-billion-Gaussian スプラットは週末のうちに構築された。"
+                "x": "Figmaエージェントでプロトタイプを作成し、プロトタイプの遷移にイージングとタイミングの変数を適用し、モーションフレームとインスタンスの自動再生とループを設定できるようになった。"
               },
               {
                 "t": "p",
-                "x": "Vegaはフィードフォワード型で動作し、ジオメトリから出発して、Gaussian スプラットとともに正確な3D メッシュを生成する。スマホ、360°、ドローン、水中の撮影を同じ重みで扱う。HorizonGSではSpirulaより16× 速く、リファイン後のLPIPSは0.152だった。現場を頻繁に再スキャンすれば、変化を捉えた4D の姿が組み上がる。"
-              },
-              {
-                "t": "p",
-                "x": "位置推定では、Vegaはスキャンを数秒でコンパクトなニューラルマップにコンパイルし、五つのベンチマークで平均測位誤差が最も低く、マップフリー再ローカライゼーション（0.29 m）で首位となった。ストリートレベルの画像を航空地図と照合し、都市部のビル街ではGPSを上回る。初期の結果では、現場を平易なテキストで検索できる。Vegaはカスタム統合を通じて利用でき、一般提供は2027年1月の予定だ。"
+                "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Niantic的Vega\n以米级尺度测绘真实场所",
-          "body": "Vega把手机、360°、无人机和水下拍摄转为米级尺度的泼溅与网格，并在其中定位相机。",
-          "mini_headline": "Niantic的Vega测绘真实场所",
+          "headline": "Figma 把智能体\n带进原型设计",
+          "body": "Figma 现可用其智能体制作原型，并为原型过渡应用缓动与时间变量。",
+          "mini_headline": "Figma 智能体做原型",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial推出面向物理AI的基础模型Vega，旨在以米级尺度重建客户现场，并在其中精确定位机器。它的空间重建速度比此前最先进水平快15×：一分钟的360°视频只需一分钟，25-acre 的无人机测绘不到两分钟；San Francisco的一个15-billion-Gaussian 泼溅模型在一个周末内建成。"
+                "x": "现在可以用 Figma 智能体制作原型，为原型过渡应用缓动和时间变量，并设置动效帧和实例的自动播放与循环。"
               },
               {
                 "t": "p",
-                "x": "Vega以前馈方式运行，从几何结构入手，在生成Gaussian 泼溅的同时产出精确的3D 网格。同一套权重可处理手机、360°、无人机和水下拍摄。在HorizonGS上，它比Spirula快16×，精修后LPIPS为0.152。对现场的频繁重扫可构建出反映变化的4D 图景。"
-              },
-              {
-                "t": "p",
-                "x": "在定位方面，Vega能在数秒内把扫描编译成紧凑的神经地图，在五项基准测试中平均定位误差最低，在无地图重定位（0.29 m）上排名第一，能将街景图像与航拍地图匹配，并在城市峡谷中胜过GPS。早期结果显示，现场可用纯文本搜索。Vega目前通过定制集成提供，计划于2027年1月全面上市。"
+                "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vega, de Niantic Spatial, mapea\nlugares reales a escala métrica",
-          "body": "Vega convierte capturas de móvil, 360°, dron y submarinas en splats y mallas métricas, y ubica cámaras en ellas.",
-          "mini_headline": "Vega de Niantic mapea lugares reales",
+          "headline": "Figma lleva su agente\nal prototipado",
+          "body": "Figma ya permite crear prototipos con su agente y aplicar variables de easing y tiempo a las transiciones.",
+          "mini_headline": "Prototipos con el agente de Figma",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+                "yt": "fGh48uaLH3k"
               },
               {
                 "t": "p",
-                "x": "Niantic Spatial presentó Vega, su modelo fundacional para AI física, creado para reconstruir a escala métrica los espacios de sus clientes y localizar con precisión las máquinas dentro de ellos. Reconstruye espacios 15× más rápido que el estado del arte anterior —un minuto de video 360° en un minuto, un levantamiento con dron de 25-acre en menos de dos minutos— y un splat de 15-billion-Gaussian de San Francisco se construyó en un fin de semana."
+                "x": "Ahora es posible crear prototipos con el agente de Figma, aplicar variables de easing y tiempo a las transiciones de los prototipos, y configurar la reproducción automática y el bucle de los frames de movimiento y las instancias."
               },
               {
                 "t": "p",
-                "x": "Vega funciona de forma feed-forward y parte de la geometría, con lo que genera una malla 3D precisa junto con Gaussian splats. Los mismos pesos sirven para capturas con móvil, 360°, dron y bajo el agua. En HorizonGS fue 16× más rápido que Spirula, con un LPIPS de 0.152 tras el refinamiento. Reescanear los sitios con frecuencia construye una imagen 4D del cambio."
-              },
-              {
-                "t": "p",
-                "x": "Para la localización, Vega compila un escaneo en un mapa neuronal compacto en segundos, registra el menor error medio de posicionamiento en cinco benchmarks, ocupa el primer lugar en relocalización sin mapa (0.29 m), empareja imágenes a nivel de calle con mapas aéreos y supera al GPS en cañones urbanos. Los primeros resultados permiten buscar en los sitios con texto sencillo. Vega está disponible mediante integraciones personalizadas, y su disponibilidad general está prevista para enero de 2027."
+                "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
               }
             ]
           }
@@ -1251,15 +235,297 @@
       }
     },
     {
-      "id": "blaze-autopose-blender",
+      "id": "adobe-meta-muse-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AutoPose 2.0,\nBlender에 AI 포징",
-      "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
-      "mini_headline": "Blender에 들어온 AI 포징",
+      "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
+      "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
+      "mini_headline": "Adobe, Meta Muse 합류",
+      "tool": "AI Workflow",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+            "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
+          },
+          {
+            "t": "p",
+            "x": "Adobe가 Muse용 Adobe 통합을 내놓으며 크리에이티브 제품군 도구 네 가지를 AI 에이전트에 들였다. 출시 시점에 Adobe for Muse가 연동하는 서비스는 Express, Photoshop, Lightroom, Acrobat이다. Adobe 커넥터가 있으면 Adobe 소프트웨어로 옮겨 가지 않고 Muse 안에서 이 기능을 쓰고, 이미지와 PDFs 작업도 에이전트에게 맡긴다. 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 지금은 US 사용자만 쓸 수 있고, 다른 시장은 나중에 추가된다."
+          },
+          {
+            "t": "p",
+            "x": "Adobe는 Meta 플랫폼 연동과 함께 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 에이전틱 AI가 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓰게 된다. Copilot 기업 고객 전용인 비즈니스 계약이지만, 대형 기업용 플랫폼 두 곳이 맞물리면 해당 사용자의 시간을 크게 아낄 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Adobe는 자체 도구 Firefly를 만들면서도 여러 AI 기업과 손잡아 왔다. 올해는 ChatGPT, Claude 커넥터에 기능을 꾸준히 보탰다. 이날 발표에는 Anthropic 챗봇에서 이미지를 더 정밀하고 통제된 방식으로 편집하게 해 주는 Adobe Claude 커넥터 업데이트도 들어 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Adobe tools come to\nMeta's Muse agent",
+          "body": "Adobe for Muse lets Meta's agent use Express, Photoshop, Lightroom and Acrobat tools for users in the US.",
+          "mini_headline": "Adobe joins Meta Muse",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "Illustration of a chat window with Meta's Muse tasking the AI agent to work on a PDF. (Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe has launched Adobe integration for Muse, bringing a quartet of tools in its creative suite to the AI agent. At launch, Adobe for Muse can work with the Express, Photoshop, Lightroom and Acrobat services. The Adobe connector means a user can access those capabilities and have their agent execute tasks with images and PDFs all within Muse, taking away the need for switching into the Adobe software. Users can ask their Muse agent to connect with Adobe in the chat window or manually link their accounts in Muse's settings menu. For now, the launch is limited to US users, although more markets will be added later."
+              },
+              {
+                "t": "p",
+                "x": "In addition to the new tie-in with Meta's platform, Adobe also shared that it is launching a connector for Microsoft's Copilot Cowork. This agentic AI option from Microsoft is getting access to a more comprehensive set of Adobe's Creative Cloud software across the Microsoft 365 package. It's a business-focused deal, only available to Copilot enterprise customers, but the link-up between these two major corporate platforms could be a big time-saver for that target audience."
+              },
+              {
+                "t": "p",
+                "x": "Adobe has been casting a wide net for partnerships with AI companies, even as it develops its own tool in Firefly. It has been adding more capabilities to its connectors with ChatGPT and Claude over the course of this year. Today's news included an update to Adobe's Claude connector to offer more precise and controlled image editing in the Anthropic chatbot."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
+          "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
+          "mini_headline": "Adobe, Meta Muse 합류",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe가 Muse용 Adobe 통합을 내놓으며 크리에이티브 제품군 도구 네 가지를 AI 에이전트에 들였다. 출시 시점에 Adobe for Muse가 연동하는 서비스는 Express, Photoshop, Lightroom, Acrobat이다. Adobe 커넥터가 있으면 Adobe 소프트웨어로 옮겨 가지 않고 Muse 안에서 이 기능을 쓰고, 이미지와 PDFs 작업도 에이전트에게 맡긴다. 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 지금은 US 사용자만 쓸 수 있고, 다른 시장은 나중에 추가된다."
+              },
+              {
+                "t": "p",
+                "x": "Adobe는 Meta 플랫폼 연동과 함께 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 에이전틱 AI가 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓰게 된다. Copilot 기업 고객 전용인 비즈니스 계약이지만, 대형 기업용 플랫폼 두 곳이 맞물리면 해당 사용자의 시간을 크게 아낄 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Adobe는 자체 도구 Firefly를 만들면서도 여러 AI 기업과 손잡아 왔다. 올해는 ChatGPT, Claude 커넥터에 기능을 꾸준히 보탰다. 이날 발표에는 Anthropic 챗봇에서 이미지를 더 정밀하고 통제된 방식으로 편집하게 해 주는 Adobe Claude 커넥터 업데이트도 들어 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MetaのMuseに\nAdobeのツールが加わる",
+          "body": "Adobe for MuseでMetaのエージェントがUSでAdobeツールを使える。",
+          "mini_headline": "AdobeがMeta Museに参加",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "MetaのMuseでAIエージェントにPDFの作業を任せるチャット画面のイラスト。(Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "AdobeはMuse向けのAdobe統合を開始し、クリエイティブスイートの四つのツールをAIエージェントに提供した。開始時点でAdobe for MuseはExpress、Photoshop、Lightroom、Acrobatの各サービスに対応する。Adobeコネクターにより、ユーザーはAdobeのソフトウェアに切り替えることなく、Muse内でこれらの機能を使い、画像やPDFsの作業をエージェントに実行させられる。チャット画面でMuseエージェントにAdobeとの接続を頼むか、Museの設定メニューで手動でアカウントを連携すればよい。現時点ではUSのユーザーに限られるが、今後ほかの市場にも広がる予定だ。"
+              },
+              {
+                "t": "p",
+                "x": "Metaのプラットフォームとの新たな連携に加え、AdobeはMicrosoftのCopilot Cowork向けコネクターも提供すると明らかにした。MicrosoftのこのエージェンティックAIは、Microsoft 365パッケージ全体で、AdobeのCreative Cloudソフトウェアのより包括的な機能を使えるようになる。Copilotのエンタープライズ顧客のみが利用できるビジネス向けの取り組みだが、二つの大手企業向けプラットフォームの連携は、対象ユーザーにとって大きな時間の節約になりうる。"
+              },
+              {
+                "t": "p",
+                "x": "Adobeは自社ツールFireflyを開発する一方で、AI企業との提携を幅広く進めてきた。今年はChatGPTやClaudeとのコネクターに機能を追加し続けている。今回の発表には、Anthropicのチャットボットでより精密で制御された画像編集を可能にする、AdobeのClaudeコネクターのアップデートも含まれた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe工具\n接入Meta的Muse智能体",
+          "body": "Adobe for Muse让Meta智能体为US用户调用Photoshop等工具。",
+          "mini_headline": "Adobe接入Meta Muse",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "插图：Meta的Muse在聊天窗口中让AI智能体处理一份PDF。(Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe推出了面向Muse的Adobe集成，把其创意套件中的四款工具带给这一AI智能体。上线时，Adobe for Muse可配合Express、Photoshop、Lightroom和Acrobat服务使用。借助Adobe连接器，用户无需切换到Adobe软件，就能在Muse内使用这些功能，并让智能体处理图像和PDFs相关任务。用户可以在聊天窗口中让Muse智能体连接Adobe，也可以在Muse的设置菜单中手动关联账户。目前仅面向US用户推出，之后会增加更多市场。"
+              },
+              {
+                "t": "p",
+                "x": "除了与Meta平台的新合作，Adobe还宣布推出面向Microsoft的Copilot Cowork的连接器。Microsoft的这一智能体AI将能在整个Microsoft 365套件中使用更全面的Adobe Creative Cloud软件。这是一项面向企业的合作，仅向Copilot企业客户开放，但这两大企业平台的联手可能为目标用户节省大量时间。"
+              },
+              {
+                "t": "p",
+                "x": "Adobe一边开发自家工具Firefly，一边广泛寻求与AI公司合作。今年以来，它不断为ChatGPT和Claude的连接器增加功能。今天的消息还包括Adobe Claude连接器的更新，可在Anthropic的聊天机器人中提供更精确、更可控的图像编辑。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las herramientas de Adobe\nllegan al agente Muse de Meta",
+          "body": "Adobe for Muse permite al agente de Meta usar Express, Photoshop, Lightroom y Acrobat para usuarios en US.",
+          "mini_headline": "Adobe se suma a Meta Muse",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "Ilustración de una ventana de chat en la que Muse de Meta encarga al agente de AI trabajar en un PDF. (Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe lanzó la integración de Adobe para Muse, que lleva cuatro herramientas de su suite creativa al agente de AI. En el lanzamiento, Adobe for Muse funciona con los servicios Express, Photoshop, Lightroom y Acrobat. El conector de Adobe permite acceder a esas funciones y hacer que el agente ejecute tareas con imágenes y PDFs sin salir de Muse, de modo que ya no hace falta cambiar al software de Adobe. Los usuarios pueden pedir a su agente de Muse que se conecte con Adobe en la ventana de chat o vincular sus cuentas manualmente en el menú de configuración de Muse. Por ahora, el lanzamiento se limita a usuarios en US, aunque más adelante se sumarán otros mercados."
+              },
+              {
+                "t": "p",
+                "x": "Además de la nueva integración con la plataforma de Meta, Adobe anunció que lanza un conector para Copilot Cowork de Microsoft. Esta opción de AI agéntica de Microsoft obtiene acceso a un conjunto más completo del software Creative Cloud de Adobe en todo el paquete Microsoft 365. Es un acuerdo orientado a empresas, disponible solo para clientes empresariales de Copilot, pero la unión de estas dos grandes plataformas corporativas podría ahorrar mucho tiempo a ese público."
+              },
+              {
+                "t": "p",
+                "x": "Adobe ha buscado alianzas amplias con empresas de AI, incluso mientras desarrolla su propia herramienta, Firefly. A lo largo de este año ha ido sumando funciones a sus conectores con ChatGPT y Claude. El anuncio de hoy incluye una actualización del conector de Adobe para Claude que ofrece una edición de imágenes más precisa y controlada en el chatbot de Anthropic."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
+          "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
+          "mini_headline": "Adobe, Meta Muse 합류",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe가 Muse용 Adobe 통합을 출시해 크리에이티브 제품군의 도구 네 가지를 AI 에이전트에 들여왔다. 출시 시점에 Adobe for Muse는 Express, Photoshop, Lightroom, Acrobat 서비스와 연동된다. Adobe 커넥터 덕분에 사용자는 Adobe 소프트웨어로 옮겨 가지 않고도 Muse 안에서 이 기능을 쓰고, 에이전트에게 이미지와 PDFs 작업을 맡길 수 있다. 사용자는 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 현재는 US 사용자에게만 제공되며, 다른 시장은 나중에 추가될 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "Meta 플랫폼과의 새 연동에 더해, Adobe는 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 이 에이전틱 AI는 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓸 수 있게 된다. Copilot 기업 고객만 이용할 수 있는 비즈니스 중심 계약이지만, 두 대형 기업용 플랫폼의 결합은 대상 사용자의 시간을 크게 아껴 줄 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Adobe는 자체 도구 Firefly를 개발하면서도 AI 기업들과 폭넓게 제휴해 왔다. 올해 들어 ChatGPT, Claude와의 커넥터에 기능을 꾸준히 더했다. 오늘 발표에는 Anthropic 챗봇에서 더 정밀하고 통제된 이미지 편집을 제공하는 Adobe Claude 커넥터 업데이트도 포함됐다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MetaのMuseに\nAdobeのツールが加わる",
+          "body": "Adobe for MuseでMetaのエージェントがUSでAdobeツールを使える。",
+          "mini_headline": "AdobeがMeta Museに参加",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "MetaのMuseでAIエージェントにPDFの作業を任せるチャット画面のイラスト。(Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "AdobeはMuse向けのAdobe統合を開始し、クリエイティブスイートの四つのツールをAIエージェントに提供した。開始時点でAdobe for MuseはExpress、Photoshop、Lightroom、Acrobatの各サービスに対応する。Adobeコネクターにより、ユーザーはAdobeのソフトウェアに切り替えることなく、Muse内でこれらの機能を使い、画像やPDFsの作業をエージェントに実行させられる。チャット画面でMuseエージェントにAdobeとの接続を頼むか、Museの設定メニューで手動でアカウントを連携すればよい。現時点ではUSのユーザーに限られるが、今後ほかの市場にも広がる予定だ。"
+              },
+              {
+                "t": "p",
+                "x": "Metaのプラットフォームとの新たな連携に加え、AdobeはMicrosoftのCopilot Cowork向けコネクターも提供すると明らかにした。MicrosoftのこのエージェンティックAIは、Microsoft 365パッケージ全体で、AdobeのCreative Cloudソフトウェアのより包括的な機能を使えるようになる。Copilotのエンタープライズ顧客のみが利用できるビジネス向けの取り組みだが、二つの大手企業向けプラットフォームの連携は、対象ユーザーにとって大きな時間の節約になりうる。"
+              },
+              {
+                "t": "p",
+                "x": "Adobeは自社ツールFireflyを開発する一方で、AI企業との提携を幅広く進めてきた。今年はChatGPTやClaudeとのコネクターに機能を追加し続けている。今回の発表には、Anthropicのチャットボットでより精密で制御された画像編集を可能にする、AdobeのClaudeコネクターのアップデートも含まれた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Adobe工具\n接入Meta的Muse智能体",
+          "body": "Adobe for Muse让Meta智能体为US用户调用Photoshop等工具。",
+          "mini_headline": "Adobe接入Meta Muse",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "插图：Meta的Muse在聊天窗口中让AI智能体处理一份PDF。(Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe推出了面向Muse的Adobe集成，把其创意套件中的四款工具带给这一AI智能体。上线时，Adobe for Muse可配合Express、Photoshop、Lightroom和Acrobat服务使用。借助Adobe连接器，用户无需切换到Adobe软件，就能在Muse内使用这些功能，并让智能体处理图像和PDFs相关任务。用户可以在聊天窗口中让Muse智能体连接Adobe，也可以在Muse的设置菜单中手动关联账户。目前仅面向US用户推出，之后会增加更多市场。"
+              },
+              {
+                "t": "p",
+                "x": "除了与Meta平台的新合作，Adobe还宣布推出面向Microsoft的Copilot Cowork的连接器。Microsoft的这一智能体AI将能在整个Microsoft 365套件中使用更全面的Adobe Creative Cloud软件。这是一项面向企业的合作，仅向Copilot企业客户开放，但这两大企业平台的联手可能为目标用户节省大量时间。"
+              },
+              {
+                "t": "p",
+                "x": "Adobe一边开发自家工具Firefly，一边广泛寻求与AI公司合作。今年以来，它不断为ChatGPT和Claude的连接器增加功能。今天的消息还包括Adobe Claude连接器的更新，可在Anthropic的聊天机器人中提供更精确、更可控的图像编辑。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las herramientas de Adobe\nllegan al agente Muse de Meta",
+          "body": "Adobe for Muse permite al agente de Meta usar Express, Photoshop, Lightroom y Acrobat para usuarios en US.",
+          "mini_headline": "Adobe se suma a Meta Muse",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+                "cap": "Ilustración de una ventana de chat en la que Muse de Meta encarga al agente de AI trabajar en un PDF. (Adobe)"
+              },
+              {
+                "t": "p",
+                "x": "Adobe lanzó la integración de Adobe para Muse, que lleva cuatro herramientas de su suite creativa al agente de AI. En el lanzamiento, Adobe for Muse funciona con los servicios Express, Photoshop, Lightroom y Acrobat. El conector de Adobe permite acceder a esas funciones y hacer que el agente ejecute tareas con imágenes y PDFs sin salir de Muse, de modo que ya no hace falta cambiar al software de Adobe. Los usuarios pueden pedir a su agente de Muse que se conecte con Adobe en la ventana de chat o vincular sus cuentas manualmente en el menú de configuración de Muse. Por ahora, el lanzamiento se limita a usuarios en US, aunque más adelante se sumarán otros mercados."
+              },
+              {
+                "t": "p",
+                "x": "Además de la nueva integración con la plataforma de Meta, Adobe anunció que lanza un conector para Copilot Cowork de Microsoft. Esta opción de AI agéntica de Microsoft obtiene acceso a un conjunto más completo del software Creative Cloud de Adobe en todo el paquete Microsoft 365. Es un acuerdo orientado a empresas, disponible solo para clientes empresariales de Copilot, pero la unión de estas dos grandes plataformas corporativas podría ahorrar mucho tiempo a ese público."
+              },
+              {
+                "t": "p",
+                "x": "Adobe ha buscado alianzas amplias con empresas de AI, incluso mientras desarrolla su propia herramienta, Firefly. A lo largo de este año ha ido sumando funciones a sus conectores con ChatGPT y Claude. El anuncio de hoy incluye una actualización del conector de Adobe para Claude que ofrece una edición de imágenes más precisa y controlada en el chatbot de Anthropic."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "midjourney-v9-live-preview",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "미드저니 V9, 입력 중\n이미지 실시간 미리보기",
+      "body": "미드저니 V9는 프롬프트를 입력하는 동안 이미지를 실시간으로 보여준다.",
+      "mini_headline": "미드저니 V9 출시",
       "tool": "KeyShot",
-      "source": "80 Level",
-      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+      "source": "Design Compass (디자인 나침반)",
+      "url": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -1267,173 +533,665 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
           },
           {
             "t": "p",
-            "x": "Blaze AutoPose는 AI-driven 방식을 쓴다. 느낌은 HumanIK와 비슷하지만, 개발자는 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교한다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화하면 애니메이션이 된다."
+            "x": "미드저니가 12월 10일 한국 시간으로 이미지 생성 모델 V9를 공개했습니다. 이번 버전에서는 프롬프트를 쓰는 동안 이미지가 미리 보입니다. 한 문장을 끝까지 써서 전송하기 전에도 지금까지 입력한 단어가 어떤 장면으로 이어지는지 볼 수 있습니다."
           },
           {
             "t": "p",
-            "x": "설정을 조금만 하면 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환된다. 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위를 넓히고 포즈를 더 자연스럽게 다듬은 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 새로 들어갔다."
-          },
-          {
-            "t": "video",
-            "yt": "6PpnXDudmHc"
+            "x": "달라진 점은 이미지를 보며 다음 단어를 고를 수 있다는 것입니다. 가령 ‘홍학’이라는 주제를 먼저 적고 배경색과 질감을 차례로 덧붙인다면, 각 표현이 장면에 어떻게 반영되는지 살피며 문장을 다듬을 수 있습니다. 반대로 구도와 색, 화면 안에 들어갈 글자까지 미리 정해 둔 작업에는 길고 복잡한 지시를 처리하는 ‘사고 모드’를 제공합니다."
           },
           {
             "t": "p",
-            "x": "한계도 있다. CPU에서 돌아가고 비휴머노이드 리그와 손가락·얼굴 컨트롤은 지원하지 않는다. 제약 슬롯은 최대 16개다. Blender 4.5 이상이 필요하며, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+            "x": "미드저니가 공개한 이미지 네 장에는 V9가 서로 다른 재질과 글자를 표현한 예가 담겼습니다. 첫 번째 이미지에서는 파란 배경 앞의 홍학과 부리 가까이에 놓인 가위를 한 쌍의 사진처럼 배치했습니다. 두 번째는 얼굴 전체와 눈꺼풀을 확대한 장면을 나란히 놓아 검은 피부 위에 칠한 흰 물감의 결을 보여줍니다. 포스터 여섯 장을 모은 이미지에서는 빛바랜 인쇄물의 작은 본문 글씨부터 여러 색으로 굽이치는 굵은 제목 글자까지 살펴볼 수 있습니다."
+          },
+          {
+            "t": "p",
+            "x": "V9에는 생성한 이미지를 수정하는 새 편집 모델과 해상도를 높이는 4K 업스케일러도 포함됐습니다. 미드저니는 과거에 구독했고 현재는 유료 구독을 이용하지 않는 계정에 V9를 체험할 수 있는 이미지 생성 25회분을 제공한다고 밝혔습니다."
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+            "cap": "파란 배경의 홍학과 가위를 확대한 이미지"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+            "cap": "흰 물감을 칠한 얼굴과 눈꺼풀의 질감"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+            "cap": "서로 다른 글자체를 사용한 빈티지 포스터 여섯 장"
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Blaze AutoPose 2.0 brings\nAI posing into Blender",
-          "body": "Drag any body part and Blaze AutoPose 2.0 poses the rest of the rig, working with Rigify, Auto-Rig Pro and Mixamo rigs.",
-          "mini_headline": "AI posing comes to Blender",
+        "ko": {
+          "headline": "미드저니 V9, 입력 중\n이미지 실시간 미리보기",
+          "body": "미드저니 V9는 프롬프트를 입력하는 동안 이미지를 실시간으로 보여준다.",
+          "mini_headline": "미드저니 V9 출시",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPose feels similar to HumanIK, but uses an AI-driven approach that the developer compares more closely to Cascadeur's AutoPosing directly in Blender. It doesn't generate motion from a prompt: instead of manually adjusting individual bones, you grab and move parts of a character and the system adjusts the rest of the body. You can keyframe the results or record a posing session to create animations."
+                "x": "미드저니가 12월 10일 한국 시간으로 이미지 생성 모델 V9를 공개했습니다. 이번 버전에서는 프롬프트를 쓰는 동안 이미지가 미리 보입니다. 한 문장을 끝까지 써서 전송하기 전에도 지금까지 입력한 단어가 어떤 장면으로 이어지는지 볼 수 있습니다."
               },
               {
                 "t": "p",
-                "x": "With minimal setup it is compatible with Rigify, Auto-Rig Pro, Mixamo and custom humanoid rigs, applying results to the rig's FK controllers. AutoPose 2.0 adds Puppet Mode, an improved posing model for better reach and more natural poses, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens and a Pose Library."
-              },
-              {
-                "t": "video",
-                "yt": "6PpnXDudmHc"
+                "x": "달라진 점은 이미지를 보며 다음 단어를 고를 수 있다는 것입니다. 가령 ‘홍학’이라는 주제를 먼저 적고 배경색과 질감을 차례로 덧붙인다면, 각 표현이 장면에 어떻게 반영되는지 살피며 문장을 다듬을 수 있습니다. 반대로 구도와 색, 화면 안에 들어갈 글자까지 미리 정해 둔 작업에는 길고 복잡한 지시를 처리하는 ‘사고 모드’를 제공합니다."
               },
               {
                 "t": "p",
-                "x": "Limits: it runs on the CPU, doesn't support non-humanoid rigs, fingers or facial controls, and allows up to 16 constraint slots. It requires Blender 4.5 or newer; finger support is planned for version 2.5 as a free update."
+                "x": "미드저니가 공개한 이미지 네 장에는 V9가 서로 다른 재질과 글자를 표현한 예가 담겼습니다. 첫 번째 이미지에서는 파란 배경 앞의 홍학과 부리 가까이에 놓인 가위를 한 쌍의 사진처럼 배치했습니다. 두 번째는 얼굴 전체와 눈꺼풀을 확대한 장면을 나란히 놓아 검은 피부 위에 칠한 흰 물감의 결을 보여줍니다. 포스터 여섯 장을 모은 이미지에서는 빛바랜 인쇄물의 작은 본문 글씨부터 여러 색으로 굽이치는 굵은 제목 글자까지 살펴볼 수 있습니다."
+              },
+              {
+                "t": "p",
+                "x": "V9에는 생성한 이미지를 수정하는 새 편집 모델과 해상도를 높이는 4K 업스케일러도 포함됐습니다. 미드저니는 과거에 구독했고 현재는 유료 구독을 이용하지 않는 계정에 V9를 체험할 수 있는 이미지 생성 25회분을 제공한다고 밝혔습니다."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "파란 배경의 홍학과 가위를 확대한 이미지"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "흰 물감을 칠한 얼굴과 눈꺼풀의 질감"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "서로 다른 글자체를 사용한 빈티지 포스터 여섯 장"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AutoPose 2.0,\nBlender에 AI 포징",
-          "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
-          "mini_headline": "Blender에 들어온 AI 포징",
+        "en": {
+          "headline": "Midjourney V9 previews images\nlive as you type",
+          "body": "Midjourney V9 shows images in real time while you are still typing your prompt.",
+          "mini_headline": "Midjourney V9 launches",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPose는 AI-driven 방식을 쓴다. 느낌은 HumanIK와 비슷하지만, 개발자는 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교한다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화하면 애니메이션이 된다."
+                "x": "Midjourney released its image generation model V9 on December 10, Korea time. In this version, images appear as a preview while you write your prompt. Even before you finish a sentence and send it, you can see what kind of scene the words typed so far are leading to."
               },
               {
                 "t": "p",
-                "x": "설정을 조금만 하면 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환된다. 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위를 넓히고 포즈를 더 자연스럽게 다듬은 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 새로 들어갔다."
-              },
-              {
-                "t": "video",
-                "yt": "6PpnXDudmHc"
+                "x": "What changes is that you can choose the next word while looking at the image. For example, if you first write the subject ‘flamingo’ and then add a background color and texture in turn, you can refine the sentence while watching how each expression is reflected in the scene. Conversely, for work where the composition, colors and even the text that goes on the image are decided in advance, it offers a ‘thinking mode’ that handles long, complex instructions."
               },
               {
                 "t": "p",
-                "x": "한계도 있다. CPU에서 돌아가고 비휴머노이드 리그와 손가락·얼굴 컨트롤은 지원하지 않는다. 제약 슬롯은 최대 16개다. Blender 4.5 이상이 필요하며, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+                "x": "The four images Midjourney released show examples of V9 rendering different materials and lettering. The first places a flamingo in front of a blue background and scissors near its beak, arranged like a pair of photographs. The second sets a full face and a close-up of an eyelid side by side, showing the texture of white paint applied to dark skin. An image collecting six posters lets you look at everything from small body text on faded prints to bold, multicolored, winding title lettering."
+              },
+              {
+                "t": "p",
+                "x": "V9 also includes a new editing model for modifying generated images and a 4K upscaler that raises resolution. Midjourney said it is giving accounts that subscribed in the past but do not currently have a paid subscription 25 image generations to try V9."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "A close-up of a flamingo and scissors on a blue background"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "The texture of a face and eyelid painted with white paint"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "Six vintage posters using different typefaces"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
-          "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
-          "mini_headline": "BlenderにAIポージング登場",
+          "headline": "Midjourney V9、\n入力中に画像をプレビュー",
+          "body": "Midjourney V9は、プロンプトの入力中に画像をリアルタイムで表示する。",
+          "mini_headline": "Midjourney V9が公開",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPoseの感触はHumanIKに近いが、開発者がBlender上で直接動くCascadeurのAutoPosingにより近いと例えるAI-drivenな手法を使う。プロンプトから動きを生成するわけではない。ボーンを一本ずつ手で調整する代わりに、キャラクターの一部をつかんで動かすと、システムが体の残りを合わせてくれる。結果にキーフレームを打つことも、ポージングのセッションを録画してアニメーションを作ることもできる。"
+                "x": "Midjourneyは韓国時間12月10日、画像生成モデルV9を公開した。このバージョンでは、プロンプトを書いている間に画像がプレビューされる。一文を最後まで書いて送信する前でも、それまでに入力した言葉がどんな場面につながるかを確認できる。"
               },
               {
                 "t": "p",
-                "x": "最小限のセットアップでRigify、Auto-Rig Pro、Mixamo、カスタムのヒューマノイドリグに対応し、結果はリグのFKコントローラーに適用される。AutoPose 2.0では、Puppet Mode、リーチが伸びてより自然なポーズになった改良版ポージングモデル、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens、Pose Libraryが加わった。"
-              },
-              {
-                "t": "video",
-                "yt": "6PpnXDudmHc"
+                "x": "変わったのは、画像を見ながら次の言葉を選べることだ。たとえば「フラミンゴ」という主題を先に書き、背景色と質感を順に加えていけば、それぞれの表現が場面にどう反映されるかを見ながら文を練り上げられる。逆に、構図や色、画面に入れる文字まで事前に決めてある作業には、長く複雑な指示を処理する「思考モード」を用意している。"
               },
               {
                 "t": "p",
-                "x": "制約もある。CPUで動作し、非ヒューマノイドのリグや指、フェイシャルコントロールには対応せず、コンストレイントスロットは最大16までだ。Blender 4.5以降が必要で、指への対応は無料アップデートとなるバージョン2.5で予定されている。"
+                "x": "Midjourneyが公開した四枚の画像には、V9が異なる素材や文字を表現した例が収められている。一枚目では、青い背景の前のフラミンゴと、くちばしの近くに置かれたハサミを一対の写真のように配置した。二枚目は顔全体とまぶたの拡大を並べ、黒い肌に塗られた白い絵の具の質感を見せる。六枚のポスターを集めた画像では、色あせた印刷物の小さな本文の文字から、多色でうねる太いタイトル文字まで見ることができる。"
+              },
+              {
+                "t": "p",
+                "x": "V9には、生成した画像を修正する新しい編集モデルと、解像度を高める4K アップスケーラーも含まれる。Midjourneyは、過去に購読していて現在は有料購読を利用していないアカウントに、V9を試せる画像生成25回分を提供すると明らかにした。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "青い背景のフラミンゴとハサミの拡大画像"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "白い絵の具を塗った顔とまぶたの質感"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "異なる書体を使ったヴィンテージポスター六枚"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AutoPose 2.0\n把AI摆姿带进Blender",
-          "body": "拖动任意身体部位，Blaze AutoPose 2.0就会摆好骨架其余部分。",
-          "mini_headline": "AI摆姿登陆Blender",
+          "headline": "Midjourney V9\n输入时实时预览图像",
+          "body": "Midjourney V9在你输入提示词的同时实时显示图像。",
+          "mini_headline": "Midjourney V9发布",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPose用起来与HumanIK相似，但采用AI-driven的方法，开发者认为它更接近直接在Blender中运行的Cascadeur的AutoPosing。它并不根据提示词生成动作：无需逐根手动调整骨骼，只要抓住并移动角色的某个部位，系统就会调整身体其余部分。你可以为结果打关键帧，也可以录制一段摆姿过程来制作动画。"
+                "x": "Midjourney于韩国时间12月10日发布图像生成模型V9。在这一版本中，撰写提示词的同时就能预览图像。即使还没把一句话写完并发送，也能看到目前输入的词语会引出怎样的画面。"
               },
               {
                 "t": "p",
-                "x": "只需极少设置，它即可兼容Rigify、Auto-Rig Pro、Mixamo以及自定义人形骨架，并将结果应用到骨架的FK控制器上。AutoPose 2.0新增了Puppet Mode、可及范围更广且姿势更自然的改进摆姿模型、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens以及Pose Library。"
-              },
-              {
-                "t": "video",
-                "yt": "6PpnXDudmHc"
+                "x": "变化在于可以一边看图像一边选择下一个词。比如先写下“火烈鸟”这一主题，再依次加上背景色和质感，就能一边观察每个表达如何体现在画面中，一边打磨句子。反之，对于构图、颜色乃至画面中的文字都已事先确定的工作，它提供可处理冗长复杂指令的“思考模式”。"
               },
               {
                 "t": "p",
-                "x": "局限在于：它在CPU上运行，不支持非人形骨架、手指或面部控制，最多允许16个约束槽。它需要Blender 4.5或更高版本；手指支持计划作为免费更新在2.5版本中加入。"
+                "x": "Midjourney公开的四张图片展示了V9表现不同材质和文字的示例。第一张把蓝色背景前的火烈鸟与放在其喙旁的剪刀像一组照片那样并置。第二张将整张脸与眼睑特写并排，呈现涂在深色皮肤上的白色颜料的纹理。在汇集六张海报的图片中，从褪色印刷品上的细小正文到多色蜿蜒的粗体标题字都清晰可见。"
+              },
+              {
+                "t": "p",
+                "x": "V9还包含用于修改已生成图像的新编辑模型，以及提升分辨率的4K 放大器。Midjourney表示，将向过去订阅过、目前未使用付费订阅的账户提供25次图像生成额度，用于体验V9。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "蓝色背景上的火烈鸟与剪刀特写"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "涂有白色颜料的脸部与眼睑质感"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "使用不同字体的六张复古海报"
               }
             ]
           }
         },
         "es": {
-          "headline": "Blaze AutoPose 2.0 lleva\nla pose con AI a Blender",
-          "body": "Arrastra una parte del cuerpo y Blaze AutoPose 2.0 posa el resto del rig; funciona con Rigify, Auto-Rig Pro y Mixamo.",
-          "mini_headline": "La pose con AI llega a Blender",
+          "headline": "Midjourney V9 muestra imágenes\nen vivo mientras escribes",
+          "body": "Midjourney V9 muestra las imágenes en tiempo real mientras se escribe el prompt.",
+          "mini_headline": "Llega Midjourney V9",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPose se siente parecido a HumanIK, pero usa un enfoque AI-driven que su desarrollador compara más bien con el AutoPosing de Cascadeur, directamente en Blender. No genera movimiento a partir de un prompt: en lugar de ajustar huesos uno por uno, se toman y se mueven partes del personaje y el sistema ajusta el resto del cuerpo. Los resultados pueden fijarse con keyframes, o se puede grabar una sesión de posado para crear animaciones."
+                "x": "Midjourney presentó el 10 de diciembre, hora de Corea, su modelo de generación de imágenes V9. En esta versión, las imágenes se previsualizan mientras se escribe el prompt. Incluso antes de terminar una frase y enviarla, se puede ver a qué escena conducen las palabras escritas hasta ese momento."
               },
               {
                 "t": "p",
-                "x": "Con una configuración mínima, es compatible con Rigify, Auto-Rig Pro, Mixamo y rigs humanoides personalizados, y aplica los resultados a los controladores FK del rig. AutoPose 2.0 añade Puppet Mode, un modelo de posado mejorado con mayor alcance y poses más naturales, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens y una Pose Library."
+                "x": "La diferencia es que se puede elegir la siguiente palabra mientras se mira la imagen. Por ejemplo, si primero se escribe el tema ‘flamenco’ y luego se añaden el color de fondo y la textura, se puede pulir la frase observando cómo cada expresión se refleja en la escena. En cambio, para trabajos en los que la composición, los colores e incluso el texto que irá en la imagen están decididos de antemano, ofrece un ‘modo de razonamiento’ que procesa instrucciones largas y complejas."
               },
+              {
+                "t": "p",
+                "x": "Las cuatro imágenes publicadas por Midjourney muestran ejemplos de cómo V9 representa distintos materiales y letras. En la primera, un flamenco ante un fondo azul y unas tijeras junto a su pico se disponen como un par de fotografías. La segunda coloca lado a lado un rostro completo y un primer plano del párpado, y muestra la textura de la pintura blanca aplicada sobre piel oscura. En la imagen que reúne seis carteles se aprecia desde el pequeño texto de cuerpo de impresos descoloridos hasta gruesos títulos sinuosos en varios colores."
+              },
+              {
+                "t": "p",
+                "x": "V9 incluye también un nuevo modelo de edición para modificar las imágenes generadas y un escalador 4K que aumenta la resolución. Midjourney indicó que ofrecerá 25 generaciones de imágenes para probar V9 a las cuentas que estuvieron suscritas en el pasado y que actualmente no tienen una suscripción de pago."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "Primer plano de un flamenco y unas tijeras sobre fondo azul"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "Textura de un rostro y un párpado pintados con pintura blanca"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "Seis carteles antiguos con distintos tipos de letra"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Midjourney V9 previews images\nlive as you type",
+          "body": "Midjourney V9 shows images in real time while you are still typing your prompt.",
+          "mini_headline": "Midjourney V9 launches",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Midjourney released its image generation model V9 on December 10, Korea time. In this version, images appear as a preview while you write your prompt. Even before you finish a sentence and send it, you can see what kind of scene the words typed so far are leading to."
+              },
+              {
+                "t": "p",
+                "x": "What changes is that you can choose the next word while looking at the image. For example, if you first write the subject ‘flamingo’ and then add a background color and texture in turn, you can refine the sentence while watching how each expression is reflected in the scene. Conversely, for work where the composition, colors and even the text that goes on the image are decided in advance, it offers a ‘thinking mode’ that handles long, complex instructions."
+              },
+              {
+                "t": "p",
+                "x": "The four images Midjourney released show examples of V9 rendering different materials and lettering. The first places a flamingo in front of a blue background and scissors near its beak, arranged like a pair of photographs. The second sets a full face and a close-up of an eyelid side by side, showing the texture of white paint applied to dark skin. An image collecting six posters lets you look at everything from small body text on faded prints to bold, multicolored, winding title lettering."
+              },
+              {
+                "t": "p",
+                "x": "V9 also includes a new editing model for modifying generated images and a 4K upscaler that raises resolution. Midjourney said it is giving accounts that subscribed in the past but do not currently have a paid subscription 25 image generations to try V9."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "A close-up of a flamingo and scissors on a blue background"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "The texture of a face and eyelid painted with white paint"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "Six vintage posters using different typefaces"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Midjourney V9、\n入力中に画像をプレビュー",
+          "body": "Midjourney V9は、プロンプトの入力中に画像をリアルタイムで表示する。",
+          "mini_headline": "Midjourney V9が公開",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Midjourneyは韓国時間12月10日、画像生成モデルV9を公開した。このバージョンでは、プロンプトを書いている間に画像がプレビューされる。一文を最後まで書いて送信する前でも、それまでに入力した言葉がどんな場面につながるかを確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "変わったのは、画像を見ながら次の言葉を選べることだ。たとえば「フラミンゴ」という主題を先に書き、背景色と質感を順に加えていけば、それぞれの表現が場面にどう反映されるかを見ながら文を練り上げられる。逆に、構図や色、画面に入れる文字まで事前に決めてある作業には、長く複雑な指示を処理する「思考モード」を用意している。"
+              },
+              {
+                "t": "p",
+                "x": "Midjourneyが公開した四枚の画像には、V9が異なる素材や文字を表現した例が収められている。一枚目では、青い背景の前のフラミンゴと、くちばしの近くに置かれたハサミを一対の写真のように配置した。二枚目は顔全体とまぶたの拡大を並べ、黒い肌に塗られた白い絵の具の質感を見せる。六枚のポスターを集めた画像では、色あせた印刷物の小さな本文の文字から、多色でうねる太いタイトル文字まで見ることができる。"
+              },
+              {
+                "t": "p",
+                "x": "V9には、生成した画像を修正する新しい編集モデルと、解像度を高める4K アップスケーラーも含まれる。Midjourneyは、過去に購読していて現在は有料購読を利用していないアカウントに、V9を試せる画像生成25回分を提供すると明らかにした。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "青い背景のフラミンゴとハサミの拡大画像"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "白い絵の具を塗った顔とまぶたの質感"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "異なる書体を使ったヴィンテージポスター六枚"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Midjourney V9\n输入时实时预览图像",
+          "body": "Midjourney V9在你输入提示词的同时实时显示图像。",
+          "mini_headline": "Midjourney V9发布",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Midjourney于韩国时间12月10日发布图像生成模型V9。在这一版本中，撰写提示词的同时就能预览图像。即使还没把一句话写完并发送，也能看到目前输入的词语会引出怎样的画面。"
+              },
+              {
+                "t": "p",
+                "x": "变化在于可以一边看图像一边选择下一个词。比如先写下“火烈鸟”这一主题，再依次加上背景色和质感，就能一边观察每个表达如何体现在画面中，一边打磨句子。反之，对于构图、颜色乃至画面中的文字都已事先确定的工作，它提供可处理冗长复杂指令的“思考模式”。"
+              },
+              {
+                "t": "p",
+                "x": "Midjourney公开的四张图片展示了V9表现不同材质和文字的示例。第一张把蓝色背景前的火烈鸟与放在其喙旁的剪刀像一组照片那样并置。第二张将整张脸与眼睑特写并排，呈现涂在深色皮肤上的白色颜料的纹理。在汇集六张海报的图片中，从褪色印刷品上的细小正文到多色蜿蜒的粗体标题字都清晰可见。"
+              },
+              {
+                "t": "p",
+                "x": "V9还包含用于修改已生成图像的新编辑模型，以及提升分辨率的4K 放大器。Midjourney表示，将向过去订阅过、目前未使用付费订阅的账户提供25次图像生成额度，用于体验V9。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "蓝色背景上的火烈鸟与剪刀特写"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "涂有白色颜料的脸部与眼睑质感"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "使用不同字体的六张复古海报"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Midjourney V9 muestra imágenes\nen vivo mientras escribes",
+          "body": "Midjourney V9 muestra las imágenes en tiempo real mientras se escribe el prompt.",
+          "mini_headline": "Llega Midjourney V9",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Midjourney presentó el 10 de diciembre, hora de Corea, su modelo de generación de imágenes V9. En esta versión, las imágenes se previsualizan mientras se escribe el prompt. Incluso antes de terminar una frase y enviarla, se puede ver a qué escena conducen las palabras escritas hasta ese momento."
+              },
+              {
+                "t": "p",
+                "x": "La diferencia es que se puede elegir la siguiente palabra mientras se mira la imagen. Por ejemplo, si primero se escribe el tema ‘flamenco’ y luego se añaden el color de fondo y la textura, se puede pulir la frase observando cómo cada expresión se refleja en la escena. En cambio, para trabajos en los que la composición, los colores e incluso el texto que irá en la imagen están decididos de antemano, ofrece un ‘modo de razonamiento’ que procesa instrucciones largas y complejas."
+              },
+              {
+                "t": "p",
+                "x": "Las cuatro imágenes publicadas por Midjourney muestran ejemplos de cómo V9 representa distintos materiales y letras. En la primera, un flamenco ante un fondo azul y unas tijeras junto a su pico se disponen como un par de fotografías. La segunda coloca lado a lado un rostro completo y un primer plano del párpado, y muestra la textura de la pintura blanca aplicada sobre piel oscura. En la imagen que reúne seis carteles se aprecia desde el pequeño texto de cuerpo de impresos descoloridos hasta gruesos títulos sinuosos en varios colores."
+              },
+              {
+                "t": "p",
+                "x": "V9 incluye también un nuevo modelo de edición para modificar las imágenes generadas y un escalador 4K que aumenta la resolución. Midjourney indicó que ofrecerá 25 generaciones de imágenes para probar V9 a las cuentas que estuvieron suscritas en el pasado y que actualmente no tienen una suscripción de pago."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+                "cap": "Primer plano de un flamenco y unas tijeras sobre fondo azul"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+                "cap": "Textura de un rostro y un párpado pintados con pintura blanca"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+                "cap": "Seis carteles antiguos con distintos tipos de letra"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "flux31-video-bfl",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
+      "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
+      "mini_headline": "FLUX 3.1 Video 출시",
+      "tool": "KeyShot",
+      "source": "Black Forest Labs",
+      "url": "https://bfl.ai/blog/flux-3-1-video",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "video",
+            "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. 회사는 “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라고 소개한다. 이미지, 클립, 오디오를 한 번의 요청에 묶어 소리 있는 영상을 만들고, 새 샷을 시도해도 캐릭터와 제품의 세부가 유지되도록 학습했다."
+          },
+          {
+            "t": "p",
+            "x": "새로 들어간 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 더 나아진 인물·제품 정체성 유지, 과하게 가공된 티가 없는 결과물, 더 빨라진 생성·참조·편집이다. 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 엔드포인트 하나로 처리한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+            "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+          },
+          {
+            "t": "p",
+            "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했다. 생성 속도도 평균 모델보다 2.4× 넘게 빠르다(참조 이미지 두 장으로 5-second 720p 영상 하나를 만드는 데 28.1 s)."
+          },
+          {
+            "t": "p",
+            "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 아직 모델이 잘 다루지 못한다. FLUX 3.1 Video는 BFL API로 쓸 수 있고, 빠른 설정과 품질 설정 중에 고를 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "FLUX 3.1 Video turns mixed\nreferences into clips",
+          "body": "FLUX 3.1 Video combines image, clip and audio references in one request to generate video with sound.",
+          "mini_headline": "FLUX 3.1 Video launches",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "video",
-                "yt": "6PpnXDudmHc"
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
               },
               {
                 "t": "p",
-                "x": "Limitaciones: se ejecuta en la CPU, no admite rigs no humanoides, dedos ni controles faciales, y permite hasta 16 ranuras de restricciones. Requiere Blender 4.5 o posterior; el soporte para dedos está previsto para la versión 2.5 como actualización gratuita."
+                "x": "Black Forest Labs introduced FLUX 3.1 Video, “the #1-ranked and fastest model for high-quality reference-to-video.” It combines images, clips and audio in one request to generate video with sound, and is trained to preserve the details of your characters and products as you try new shots."
+              },
+              {
+                "t": "p",
+                "x": "New: multi-reference generation (several images, video clips and audio in one request, or one video with multiple images), improved people and product identity, natural outputs without the over-processed look, and faster generation, reference and edit. One endpoint also covers virtual try-on, driving video, character sheets, image to video and video editing."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arena board: FLUX 3.1 Video is #1 on Multi-Image to Video with 1338 Elo."
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video debuts at #1 on both reference-to-video leaderboards on Design Arena, and generates videos more than 2.4× faster than the average model (28.1 s per 5-second 720p video from two reference images)."
+              },
+              {
+                "t": "p",
+                "x": "Known limitations: very long videos, prompts with many references, and some cinematic or action-heavy scenes are still harder for the model. FLUX 3.1 Video is available through the BFL API, with fast and quality settings."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
+          "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
+          "mini_headline": "FLUX 3.1 Video 출시",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. 회사는 “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라고 소개한다. 이미지, 클립, 오디오를 한 번의 요청에 묶어 소리 있는 영상을 만들고, 새 샷을 시도해도 캐릭터와 제품의 세부가 유지되도록 학습했다."
+              },
+              {
+                "t": "p",
+                "x": "새로 들어간 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 더 나아진 인물·제품 정체성 유지, 과하게 가공된 티가 없는 결과물, 더 빨라진 생성·참조·편집이다. 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 엔드포인트 하나로 처리한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했다. 생성 속도도 평균 모델보다 2.4× 넘게 빠르다(참조 이미지 두 장으로 5-second 720p 영상 하나를 만드는 데 28.1 s)."
+              },
+              {
+                "t": "p",
+                "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 아직 모델이 잘 다루지 못한다. FLUX 3.1 Video는 BFL API로 쓸 수 있고, 빠른 설정과 품질 설정 중에 고를 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "FLUX 3.1 Video\n複数参照から動画生成",
+          "body": "FLUX 3.1 Videoは画像・クリップ・音声の参照から音付き動画を作る。",
+          "mini_headline": "FLUX 3.1 Video登場",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Black Forest LabsはFLUX 3.1 Videoを発表した。「高品質なreference-to-videoで#1-rankedかつ最速のモデル」だという。画像、クリップ、音声を一度のリクエストにまとめて音付きの動画を生成し、新しいショットを試しても、キャラクターや製品の細部を保つよう学習されている。"
+              },
+              {
+                "t": "p",
+                "x": "新機能は、マルチリファレンス生成（一度のリクエストで複数の画像、動画クリップ、音声を使う、または一本の動画に複数の画像を組み合わせる）、人物や製品の同一性の向上、加工しすぎた印象のない自然な出力、そして生成・参照・編集の高速化だ。一つのエンドポイントで、バーチャル試着、ドライビングビデオ、キャラクターシート、画像から動画への生成、動画編集にも対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arenaのランキング：FLUX 3.1 VideoはMulti-Image to Videoで1338 Eloの#1。"
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 VideoはDesign Arenaの二つのreference-to-videoリーダーボードでいずれも#1で登場し、平均的なモデルより2.4×以上速く動画を生成する（参照画像二枚から5-second の720p動画一本あたり28.1 s）。"
+              },
+              {
+                "t": "p",
+                "x": "既知の制約として、非常に長い動画、参照の多いプロンプト、一部の映画的な場面やアクションの多い場面は、依然としてモデルが苦手とする。FLUX 3.1 VideoはBFL API経由で利用でき、高速と高品質の設定がある。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "FLUX 3.1 Video\n多种参考素材合成视频",
+          "body": "FLUX 3.1 Video在一次请求中结合图像、片段和音频参考，生成带声音的视频。",
+          "mini_headline": "FLUX 3.1 Video发布",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Black Forest Labs推出FLUX 3.1 Video，称其为“高质量reference-to-video领域#1-ranked且最快的模型”。它能在一次请求中结合图像、片段和音频，生成带声音的视频，并经过训练，在尝试新镜头时保留角色和产品的细节。"
+              },
+              {
+                "t": "p",
+                "x": "新功能包括：多参考生成（一次请求中使用多张图像、多个视频片段和音频，或一段视频搭配多张图像）、更好的人物与产品一致性、没有过度处理感的自然输出，以及更快的生成、参考与编辑。同一个端点还支持虚拟试穿、驱动视频、角色设定图、图像转视频和视频编辑。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arena榜单：FLUX 3.1 Video以1338 Elo在Multi-Image to Video中排名#1。"
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video在Design Arena的两个reference-to-video排行榜上均以#1首次亮相，生成视频的速度比平均模型快2.4×以上（用两张参考图像生成一段5-second 720p视频需28.1 s）。"
+              },
+              {
+                "t": "p",
+                "x": "已知局限：超长视频、包含大量参考的提示词以及部分电影感或动作密集的场景，对该模型来说仍较困难。FLUX 3.1 Video可通过BFL API使用，提供快速和高质量设置。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "FLUX 3.1 Video convierte\nreferencias mixtas en clips",
+          "body": "FLUX 3.1 Video combina referencias de imagen, clip y audio en una sola solicitud para generar video con sonido.",
+          "mini_headline": "Llega FLUX 3.1 Video",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Black Forest Labs presentó FLUX 3.1 Video, “el modelo #1-ranked y más rápido para reference-to-video de alta calidad”. Combina imágenes, clips y audio en una sola solicitud para generar video con sonido, y está entrenado para conservar los detalles de tus personajes y productos mientras pruebas nuevas tomas."
+              },
+              {
+                "t": "p",
+                "x": "Novedades: generación con múltiples referencias (varias imágenes, clips de video y audio en una sola solicitud, o un video con varias imágenes), mejor identidad de personas y productos, resultados naturales sin el aspecto sobreprocesado y generación, referencia y edición más rápidas. Un solo endpoint cubre además la prueba virtual de prendas, el driving video, las hojas de personaje, la conversión de imagen a video y la edición de video."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Tabla de Design Arena: FLUX 3.1 Video es #1 en Multi-Image to Video con 1338 Elo."
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video debuta en el #1 de las dos tablas de reference-to-video de Design Arena y genera videos más de 2.4× más rápido que el modelo promedio (28.1 s por video 720p de 5-second a partir de dos imágenes de referencia)."
+              },
+              {
+                "t": "p",
+                "x": "Limitaciones conocidas: los videos muy largos, los prompts con muchas referencias y algunas escenas cinematográficas o con mucha acción siguen siendo más difíciles para el modelo. FLUX 3.1 Video está disponible a través de la BFL API, con modos rápido y de calidad."
               }
             ]
           }
@@ -1441,121 +1199,463 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AutoPose 2.0,\nBlender에 AI 포징",
-          "body": "신체 한 곳을 끌면 Blaze AutoPose 2.0이 나머지 포즈를 잡아 준다.",
-          "mini_headline": "Blender에 들어온 AI 포징",
+          "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
+          "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
+          "mini_headline": "FLUX 3.1 Video 출시",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Blaze AutoPose는 HumanIK와 비슷한 느낌이지만, 개발자가 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교하는 AI-driven 방식을 쓴다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터의 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화해 애니메이션을 만들 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "최소한의 설정만으로 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환되며, 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위가 넓어지고 포즈가 더 자연스러워진 개선된 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 더해졌다."
-              },
-              {
                 "t": "video",
-                "yt": "6PpnXDudmHc"
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
               },
               {
                 "t": "p",
-                "x": "한계도 있다. CPU에서 실행되고, 비휴머노이드 리그와 손가락, 얼굴 컨트롤은 지원하지 않으며, 제약 슬롯은 최대 16개까지다. Blender 4.5 이상이 필요하고, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+                "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라는 설명이다. 이미지, 클립, 오디오를 한 번의 요청으로 묶어 소리가 있는 영상을 만들고, 새로운 샷을 시도할 때도 캐릭터와 제품의 세부를 유지하도록 학습됐다."
+              },
+              {
+                "t": "p",
+                "x": "새 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 인물과 제품의 정체성 유지 개선, 과하게 가공된 느낌 없는 자연스러운 결과물, 더 빨라진 생성·참조·편집이다. 엔드포인트 하나로 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 처리한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했고, 평균 모델보다 2.4× 넘게 빠르게 영상을 만든다(참조 이미지 두 장으로 5-second 720p 영상 하나에 28.1 s)."
+              },
+              {
+                "t": "p",
+                "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 여전히 모델이 다루기 어렵다. FLUX 3.1 Video는 BFL API로 이용할 수 있으며, 빠른 설정과 품질 설정을 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AutoPose 2.0、\nBlenderにAIポーズ",
-          "body": "体のどこかをドラッグすると、Blaze AutoPose 2.0が残りのポーズを付ける。",
-          "mini_headline": "BlenderにAIポージング登場",
+          "headline": "FLUX 3.1 Video\n複数参照から動画生成",
+          "body": "FLUX 3.1 Videoは画像・クリップ・音声の参照から音付き動画を作る。",
+          "mini_headline": "FLUX 3.1 Video登場",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Blaze AutoPoseの感触はHumanIKに近いが、開発者がBlender上で直接動くCascadeurのAutoPosingにより近いと例えるAI-drivenな手法を使う。プロンプトから動きを生成するわけではない。ボーンを一本ずつ手で調整する代わりに、キャラクターの一部をつかんで動かすと、システムが体の残りを合わせてくれる。結果にキーフレームを打つことも、ポージングのセッションを録画してアニメーションを作ることもできる。"
-              },
-              {
-                "t": "p",
-                "x": "最小限のセットアップでRigify、Auto-Rig Pro、Mixamo、カスタムのヒューマノイドリグに対応し、結果はリグのFKコントローラーに適用される。AutoPose 2.0では、Puppet Mode、リーチが伸びてより自然なポーズになった改良版ポージングモデル、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens、Pose Libraryが加わった。"
-              },
-              {
                 "t": "video",
-                "yt": "6PpnXDudmHc"
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
               },
               {
                 "t": "p",
-                "x": "制約もある。CPUで動作し、非ヒューマノイドのリグや指、フェイシャルコントロールには対応せず、コンストレイントスロットは最大16までだ。Blender 4.5以降が必要で、指への対応は無料アップデートとなるバージョン2.5で予定されている。"
+                "x": "Black Forest LabsはFLUX 3.1 Videoを発表した。「高品質なreference-to-videoで#1-rankedかつ最速のモデル」だという。画像、クリップ、音声を一度のリクエストにまとめて音付きの動画を生成し、新しいショットを試しても、キャラクターや製品の細部を保つよう学習されている。"
+              },
+              {
+                "t": "p",
+                "x": "新機能は、マルチリファレンス生成（一度のリクエストで複数の画像、動画クリップ、音声を使う、または一本の動画に複数の画像を組み合わせる）、人物や製品の同一性の向上、加工しすぎた印象のない自然な出力、そして生成・参照・編集の高速化だ。一つのエンドポイントで、バーチャル試着、ドライビングビデオ、キャラクターシート、画像から動画への生成、動画編集にも対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arenaのランキング：FLUX 3.1 VideoはMulti-Image to Videoで1338 Eloの#1。"
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 VideoはDesign Arenaの二つのreference-to-videoリーダーボードでいずれも#1で登場し、平均的なモデルより2.4×以上速く動画を生成する（参照画像二枚から5-second の720p動画一本あたり28.1 s）。"
+              },
+              {
+                "t": "p",
+                "x": "既知の制約として、非常に長い動画、参照の多いプロンプト、一部の映画的な場面やアクションの多い場面は、依然としてモデルが苦手とする。FLUX 3.1 VideoはBFL API経由で利用でき、高速と高品質の設定がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AutoPose 2.0\n把AI摆姿带进Blender",
-          "body": "拖动任意身体部位，Blaze AutoPose 2.0就会摆好骨架其余部分。",
-          "mini_headline": "AI摆姿登陆Blender",
+          "headline": "FLUX 3.1 Video\n多种参考素材合成视频",
+          "body": "FLUX 3.1 Video在一次请求中结合图像、片段和音频参考，生成带声音的视频。",
+          "mini_headline": "FLUX 3.1 Video发布",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Blaze AutoPose用起来与HumanIK相似，但采用AI-driven的方法，开发者认为它更接近直接在Blender中运行的Cascadeur的AutoPosing。它并不根据提示词生成动作：无需逐根手动调整骨骼，只要抓住并移动角色的某个部位，系统就会调整身体其余部分。你可以为结果打关键帧，也可以录制一段摆姿过程来制作动画。"
-              },
-              {
-                "t": "p",
-                "x": "只需极少设置，它即可兼容Rigify、Auto-Rig Pro、Mixamo以及自定义人形骨架，并将结果应用到骨架的FK控制器上。AutoPose 2.0新增了Puppet Mode、可及范围更广且姿势更自然的改进摆姿模型、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens以及Pose Library。"
-              },
-              {
                 "t": "video",
-                "yt": "6PpnXDudmHc"
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
               },
               {
                 "t": "p",
-                "x": "局限在于：它在CPU上运行，不支持非人形骨架、手指或面部控制，最多允许16个约束槽。它需要Blender 4.5或更高版本；手指支持计划作为免费更新在2.5版本中加入。"
+                "x": "Black Forest Labs推出FLUX 3.1 Video，称其为“高质量reference-to-video领域#1-ranked且最快的模型”。它能在一次请求中结合图像、片段和音频，生成带声音的视频，并经过训练，在尝试新镜头时保留角色和产品的细节。"
+              },
+              {
+                "t": "p",
+                "x": "新功能包括：多参考生成（一次请求中使用多张图像、多个视频片段和音频，或一段视频搭配多张图像）、更好的人物与产品一致性、没有过度处理感的自然输出，以及更快的生成、参考与编辑。同一个端点还支持虚拟试穿、驱动视频、角色设定图、图像转视频和视频编辑。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Design Arena榜单：FLUX 3.1 Video以1338 Elo在Multi-Image to Video中排名#1。"
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video在Design Arena的两个reference-to-video排行榜上均以#1首次亮相，生成视频的速度比平均模型快2.4×以上（用两张参考图像生成一段5-second 720p视频需28.1 s）。"
+              },
+              {
+                "t": "p",
+                "x": "已知局限：超长视频、包含大量参考的提示词以及部分电影感或动作密集的场景，对该模型来说仍较困难。FLUX 3.1 Video可通过BFL API使用，提供快速和高质量设置。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Blaze AutoPose 2.0 lleva\nla pose con AI a Blender",
-          "body": "Arrastra una parte del cuerpo y Blaze AutoPose 2.0 posa el resto del rig; funciona con Rigify, Auto-Rig Pro y Mixamo.",
-          "mini_headline": "La pose con AI llega a Blender",
+          "headline": "FLUX 3.1 Video convierte\nreferencias mixtas en clips",
+          "body": "FLUX 3.1 Video combina referencias de imagen, clip y audio en una sola solicitud para generar video con sonido.",
+          "mini_headline": "Llega FLUX 3.1 Video",
           "full": {
-            "mode": "full",
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Black Forest Labs presentó FLUX 3.1 Video, “el modelo #1-ranked y más rápido para reference-to-video de alta calidad”. Combina imágenes, clips y audio en una sola solicitud para generar video con sonido, y está entrenado para conservar los detalles de tus personajes y productos mientras pruebas nuevas tomas."
+              },
+              {
+                "t": "p",
+                "x": "Novedades: generación con múltiples referencias (varias imágenes, clips de video y audio en una sola solicitud, o un video con varias imágenes), mejor identidad de personas y productos, resultados naturales sin el aspecto sobreprocesado y generación, referencia y edición más rápidas. Un solo endpoint cubre además la prueba virtual de prendas, el driving video, las hojas de personaje, la conversión de imagen a video y la edición de video."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+                "cap": "Tabla de Design Arena: FLUX 3.1 Video es #1 en Multi-Image to Video con 1338 Elo."
+              },
+              {
+                "t": "p",
+                "x": "FLUX 3.1 Video debuta en el #1 de las dos tablas de reference-to-video de Design Arena y genera videos más de 2.4× más rápido que el modelo promedio (28.1 s por video 720p de 5-second a partir de dos imágenes de referencia)."
+              },
+              {
+                "t": "p",
+                "x": "Limitaciones conocidas: los videos muy largos, los prompts con muchas referencias y algunas escenas cinematográficas o con mucha acción siguen siendo más difíciles para el modelo. FLUX 3.1 Video está disponible a través de la BFL API, con modos rápido y de calidad."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "leoai-simulation-drawing-agents",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
+      "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
+      "mini_headline": "Leo AI의 새 에이전트",
+      "tool": "Text-to-CAD",
+      "source": "Engineering.com",
+      "url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+          },
+          {
+            "t": "p",
+            "x": "기계공학 코파일럿 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표한 데 이어 이번에 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent, 2D 도면을 만드는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+          },
+          {
+            "t": "p",
+            "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아닌 고전적 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+            "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+          },
+          {
+            "t": "p",
+            "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 같은 기존 도구보다 낫다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌린다. 고충실도 엔지니어링 자료와 핸드북의 모범 사례도 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Leo AI adds simulation\nand drawing agents",
+          "body": "Leo AI added a Simulation Agent that runs finite element analysis and a Drawing Agent for engineering drawings.",
+          "mini_headline": "Leo AI's new agents",
+          "full": {
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
               },
               {
                 "t": "p",
-                "x": "Blaze AutoPose se siente parecido a HumanIK, pero usa un enfoque AI-driven que su desarrollador compara más bien con el AutoPosing de Cascadeur, directamente en Blender. No genera movimiento a partir de un prompt: en lugar de ajustar huesos uno por uno, se toman y se mueven partes del personaje y el sistema ajusta el resto del cuerpo. Los resultados pueden fijarse con keyframes, o se puede grabar una sesión de posado para crear animaciones."
+                "x": "Over the summer Leo AI, a startup developing a mechanical engineering copilot, announced Leo Design Agent and Leo Inspection Agent. Now it has announced two more agents: Leo Simulation Agent, which runs FEA analyses, and Leo Drawing Agent, which generates 2D drawings. Altogether, the four agents “correspond with the four main parts of engineering,” according to Leo AI CEO Maor Farid."
               },
               {
                 "t": "p",
-                "x": "Con una configuración mínima, es compatible con Rigify, Auto-Rig Pro, Mixamo y rigs humanoides personalizados, y aplica los resultados a los controladores FK del rig. AutoPose 2.0 añade Puppet Mode, un modelo de posado mejorado con mayor alcance y poses más naturales, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens y una Pose Library."
+                "x": "The Simulation Agent does not use AI-based simulation (surrogate modeling) but classic FEA techniques. “We’re not doing AI simulations,” Farid said. “The Leo simulation agents run traditional solvers behind the scenes… Buckling, linear, and nonlinear are being solved rigorously by our agent.”"
               },
               {
-                "t": "video",
-                "yt": "6PpnXDudmHc"
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "The results of a simulation in Leo. (Image: Leo AI.)"
               },
               {
                 "t": "p",
-                "x": "Limitaciones: se ejecuta en la CPU, no admite rigs no humanoides, dedos ni controles faciales, y permite hasta 16 ranuras de restricciones. Requiere Blender 4.5 o posterior; el soporte para dedos está previsto para la versión 2.5 como actualización gratuita."
+                "x": "Farid claims the agent outperforms incumbent tools including Ansys, Abaqus, and Nastran. Leo runs its analyses with open source finite element solvers, which Farid declined to name, armed with best practices from high fidelity engineering sources and handbooks. Leo AI plans benchmark reports against the incumbents, including the standard NAFEMS benchmarks, within a couple of weeks."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
+          "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
+          "mini_headline": "Leo AI의 새 에이전트",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "기계공학 코파일럿 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표한 데 이어 이번에 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent, 2D 도면을 만드는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아닌 고전적 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+              },
+              {
+                "t": "p",
+                "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 같은 기존 도구보다 낫다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌린다. 고충실도 엔지니어링 자료와 핸드북의 모범 사례도 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Leo AIが解析と\n図面のエージェント追加",
+          "body": "Leo AIは有限要素解析を行うエージェントと図面作成エージェントを追加した。",
+          "mini_headline": "Leo AIの新エージェント",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "機械設計向けコパイロットを開発するスタートアップのLeo AIは、この夏にLeo Design AgentとLeo Inspection Agentを発表した。今回さらに二つのエージェントを発表した。FEA解析を実行するLeo Simulation Agentと、2D 図面を生成するLeo Drawing Agentだ。Leo AIのCEO、Maor Faridによれば、四つのエージェントは合わせて「エンジニアリングの四つの主要な部分に対応する」。"
+              },
+              {
+                "t": "p",
+                "x": "Simulation AgentはAI-basedのシミュレーション（サロゲートモデリング）ではなく、古典的なFEA手法を使う。「AIシミュレーションはしていない」とFaridは言う。「Leoのシミュレーションエージェントは裏で従来型のソルバーを動かしている…座屈、線形、非線形の問題を当社のエージェントが厳密に解いている」"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Leoでのシミュレーション結果。（画像：Leo AI）"
+              },
+              {
+                "t": "p",
+                "x": "Faridは、このエージェントがAnsys、Abaqus、Nastranなどの既存ツールを上回ると主張する。Leoは、Faridが名前を明かさなかったオープンソースの有限要素ソルバーで解析を行い、高忠実度のエンジニアリング資料やハンドブックに基づくベストプラクティスを備えている。Leo AIは、標準的なNAFEMSベンチマークを含め、既存ツールと比較したベンチマークレポートを数週間以内に公開する予定だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Leo AI新增仿真\n与制图智能体",
+          "body": "Leo AI新增运行有限元分析的仿真智能体和工程制图智能体。",
+          "mini_headline": "Leo AI的新智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "开发机械工程副驾驶的初创公司Leo AI在夏季发布了Leo Design Agent和Leo Inspection Agent。如今它又发布了两个智能体：运行FEA分析的Leo Simulation Agent，以及生成2D 图纸的Leo Drawing Agent。Leo AI CEO Maor Farid表示，这四个智能体合在一起“对应工程的四个主要部分”。"
+              },
+              {
+                "t": "p",
+                "x": "Simulation Agent并不使用AI-based仿真（代理建模），而是采用经典FEA技术。“我们做的不是AI仿真，”Farid说，“Leo仿真智能体在后台运行传统求解器……屈曲、线性和非线性问题都由我们的智能体严格求解。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "在Leo中运行的仿真结果。（图片：Leo AI）"
+              },
+              {
+                "t": "p",
+                "x": "Farid称，该智能体胜过Ansys、Abaqus和Nastran等现有工具。Leo使用开源有限元求解器进行分析（Farid拒绝透露具体名称），并结合来自高保真工程资料和手册的最佳实践。Leo AI计划在几周内发布与现有工具对比的基准报告，其中包括标准NAFEMS基准测试。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Leo AI suma agentes de\nsimulación y de planos",
+          "body": "Leo AI añadió un Simulation Agent que hace análisis de elementos finitos y un Drawing Agent para planos de ingeniería.",
+          "mini_headline": "Los nuevos agentes de Leo AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "Durante el verano, Leo AI, una startup que desarrolla un copiloto de ingeniería mecánica, anunció Leo Design Agent y Leo Inspection Agent. Ahora ha anunciado dos agentes más: Leo Simulation Agent, que ejecuta análisis FEA, y Leo Drawing Agent, que genera planos 2D. En conjunto, los cuatro agentes “se corresponden con las cuatro partes principales de la ingeniería”, según el CEO de Leo AI, Maor Farid."
+              },
+              {
+                "t": "p",
+                "x": "El Simulation Agent no usa simulación AI-based (modelado sustituto), sino técnicas clásicas de FEA. “No hacemos simulaciones con AI”, dijo Farid. “Los agentes de simulación de Leo ejecutan solvers tradicionales en segundo plano… Nuestro agente resuelve con rigor el pandeo y los problemas lineales y no lineales.”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Resultados de una simulación en Leo. (Imagen: Leo AI.)"
+              },
+              {
+                "t": "p",
+                "x": "Farid afirma que el agente supera a herramientas establecidas como Ansys, Abaqus y Nastran. Leo realiza sus análisis con solvers de elementos finitos de código abierto, cuyo nombre Farid no quiso revelar, apoyados en buenas prácticas de fuentes y manuales de ingeniería de alta fidelidad. Leo AI prevé publicar en un par de semanas informes de benchmarks frente a las herramientas establecidas, incluidos los benchmarks estándar de NAFEMS."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
+          "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
+          "mini_headline": "Leo AI의 새 에이전트",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "기계공학 코파일럿을 개발하는 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표했다. 이번에는 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent와 2D 도면을 생성하는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+              },
+              {
+                "t": "p",
+                "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아니라 고전적인 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+              },
+              {
+                "t": "p",
+                "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 등 기존 도구보다 뛰어나다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌리며, 고충실도 엔지니어링 자료와 핸드북의 모범 사례를 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Leo AIが解析と\n図面のエージェント追加",
+          "body": "Leo AIは有限要素解析を行うエージェントと図面作成エージェントを追加した。",
+          "mini_headline": "Leo AIの新エージェント",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "機械設計向けコパイロットを開発するスタートアップのLeo AIは、この夏にLeo Design AgentとLeo Inspection Agentを発表した。今回さらに二つのエージェントを発表した。FEA解析を実行するLeo Simulation Agentと、2D 図面を生成するLeo Drawing Agentだ。Leo AIのCEO、Maor Faridによれば、四つのエージェントは合わせて「エンジニアリングの四つの主要な部分に対応する」。"
+              },
+              {
+                "t": "p",
+                "x": "Simulation AgentはAI-basedのシミュレーション（サロゲートモデリング）ではなく、古典的なFEA手法を使う。「AIシミュレーションはしていない」とFaridは言う。「Leoのシミュレーションエージェントは裏で従来型のソルバーを動かしている…座屈、線形、非線形の問題を当社のエージェントが厳密に解いている」"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Leoでのシミュレーション結果。（画像：Leo AI）"
+              },
+              {
+                "t": "p",
+                "x": "Faridは、このエージェントがAnsys、Abaqus、Nastranなどの既存ツールを上回ると主張する。Leoは、Faridが名前を明かさなかったオープンソースの有限要素ソルバーで解析を行い、高忠実度のエンジニアリング資料やハンドブックに基づくベストプラクティスを備えている。Leo AIは、標準的なNAFEMSベンチマークを含め、既存ツールと比較したベンチマークレポートを数週間以内に公開する予定だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Leo AI新增仿真\n与制图智能体",
+          "body": "Leo AI新增运行有限元分析的仿真智能体和工程制图智能体。",
+          "mini_headline": "Leo AI的新智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "开发机械工程副驾驶的初创公司Leo AI在夏季发布了Leo Design Agent和Leo Inspection Agent。如今它又发布了两个智能体：运行FEA分析的Leo Simulation Agent，以及生成2D 图纸的Leo Drawing Agent。Leo AI CEO Maor Farid表示，这四个智能体合在一起“对应工程的四个主要部分”。"
+              },
+              {
+                "t": "p",
+                "x": "Simulation Agent并不使用AI-based仿真（代理建模），而是采用经典FEA技术。“我们做的不是AI仿真，”Farid说，“Leo仿真智能体在后台运行传统求解器……屈曲、线性和非线性问题都由我们的智能体严格求解。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "在Leo中运行的仿真结果。（图片：Leo AI）"
+              },
+              {
+                "t": "p",
+                "x": "Farid称，该智能体胜过Ansys、Abaqus和Nastran等现有工具。Leo使用开源有限元求解器进行分析（Farid拒绝透露具体名称），并结合来自高保真工程资料和手册的最佳实践。Leo AI计划在几周内发布与现有工具对比的基准报告，其中包括标准NAFEMS基准测试。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Leo AI suma agentes de\nsimulación y de planos",
+          "body": "Leo AI añadió un Simulation Agent que hace análisis de elementos finitos y un Drawing Agent para planos de ingeniería.",
+          "mini_headline": "Los nuevos agentes de Leo AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+              },
+              {
+                "t": "p",
+                "x": "Durante el verano, Leo AI, una startup que desarrolla un copiloto de ingeniería mecánica, anunció Leo Design Agent y Leo Inspection Agent. Ahora ha anunciado dos agentes más: Leo Simulation Agent, que ejecuta análisis FEA, y Leo Drawing Agent, que genera planos 2D. En conjunto, los cuatro agentes “se corresponden con las cuatro partes principales de la ingeniería”, según el CEO de Leo AI, Maor Farid."
+              },
+              {
+                "t": "p",
+                "x": "El Simulation Agent no usa simulación AI-based (modelado sustituto), sino técnicas clásicas de FEA. “No hacemos simulaciones con AI”, dijo Farid. “Los agentes de simulación de Leo ejecutan solvers tradicionales en segundo plano… Nuestro agente resuelve con rigor el pandeo y los problemas lineales y no lineales.”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+                "cap": "Resultados de una simulación en Leo. (Imagen: Leo AI.)"
+              },
+              {
+                "t": "p",
+                "x": "Farid afirma que el agente supera a herramientas establecidas como Ansys, Abaqus y Nastran. Leo realiza sus análisis con solvers de elementos finitos de código abierto, cuyo nombre Farid no quiso revelar, apoyados en buenas prácticas de fuentes y manuales de ingeniería de alta fidelidad. Leo AI prevé publicar en un par de semanas informes de benchmarks frente a las herramientas establecidas, incluidos los benchmarks estándar de NAFEMS."
               }
             ]
           }

@@ -15063,6 +15063,173 @@
           "x": "外壳以512 MB存储53小时录音，充一次电可录音28小时。Nothing将为Essential推出MCP集成，并宣布与Granola合作。定价$199（£179），每月含300分钟免费转写；订阅方案为每年$69.99（1,200分钟）或每年$149.99（无限），首发购买者可免费享受12个月无限使用。"
         }
       ]
+    },
+    "gadgets/google-eyewear-us-onsale": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "即日起，与Samsung合作打造的智能眼镜可在Gentle Monster和Warby Parker的线上及线下门店购买。这些镜框内置Gemini，可免提提供覆盖70多种语言的实时翻译、逐向导航和语音通知。"
+        },
+        {
+          "t": "p",
+          "x": "可以尝试的10件事：用“Hey, Gemini…”向Gemini求助，或通过内置摄像头让它看到你眼前的事物；在耳边收听由Google Translate驱动的实时翻译；通过开放式扬声器播放YouTube Music、Spotify或Apple Music的音乐；借助Personal Intelligence获得为你量身定制的回答；用12-megapixel 摄像头拍照，并录制3K 或 2K HDR视频；在耳边收听Google Maps导航（在韩国为NAVER Maps和TMap）；设置提醒和计划；接听电话；收听语音通知（测试版）；连接Audible、Uber和Calm等应用，或用Wear OS手表控制眼镜。"
+        },
+        {
+          "t": "p",
+          "x": "更多实用功能将于明年推出。目前在U.S.（美国）和韩国提供。"
+        }
+      ]
+    },
+    "gadgets/xiaomi-glasses-pro-launch": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Xiaomi在中国发布AI Glasses Pro，为其智能眼镜产品线带来4K 视频录制、眼动追踪和基于虹膜的支付。"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi将这款眼镜定位为用于vlog的可穿戴第一人称相机。据该公司介绍，它采用新的1/2.76英寸传感器，进光量多出69%。除4K 视频外，相机还支持120fps慢动作录制、动态照片、延时摄影和AI防抖。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
+          "cap": "Xiaomi AI Glasses Pro 设计"
+        },
+        {
+          "t": "p",
+          "x": "用户可在D-shaped（D形）方形设计和更小巧的半圆形款式之间选择。两者都采用贴合面部的弧形镜框。可选颜色为经典黑、钢琴黑和透明棕。"
+        },
+        {
+          "t": "p",
+          "x": "眼动追踪系统内置于小巧的鼻托中，结合红外光源与微型高速摄像头，追踪佩戴者的视线方向。Xiaomi称，在一米外观看物体时，识别误差小于1.5度。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
+          "cap": "Xiaomi AI Glasses Pro 发布、规格与价格"
+        },
+        {
+          "t": "p",
+          "x": "这也让菜单翻译等功能成为可能。Xiaomi加入了基于虹膜的支付，并称其具备金融级安全性。语音指令还可控制其他Xiaomi设备。眼镜支持Dolby音效，充满电后最长可使用16小时。"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi AI Glasses Pro在中国的售价为2,799元（约$420）。Xiaomi尚未宣布Pro型号的全球发布计划。"
+        }
+      ]
+    },
+    "gadgets/nintendo-ndsr-upscaler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+        },
+        {
+          "t": "p",
+          "x": "早在2024年底，就有报道称Nintendo拥有一项AI-powered图像超分辨率专利，并被解读为Switch 2将支持DLSS的迹象。如今看来，Nintendo描述的可能是一套名为NDSR的自研方案。它似乎自Switch 2发售以来就在使用，但尚未正式公布。"
+        },
+        {
+          "t": "p",
+          "x": "据数据挖掘者OatmealDome称，Mario Kart World、Donkey Kong Bananza和Kirby Air Riders等游戏都使用了NDSR。Digital Foundry此前曾推测Donkey Kong Bananza使用的是AMD的FSR 1。"
+        },
+        {
+          "t": "p",
+          "x": "DLSS采用时间性方法，而NDSR依靠空间超分，只处理当前帧，使用的是与DLSS相同的Nvidia GPU Tensor核心。它的计算开销可能更低，但画质远不及DLSS。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
+          "cap": "8x 放大下的NDSR对比。（图：oatmealdome.me截图）"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
+          "cap": "8x 放大下的DLSS对比。（图：oatmealdome.me截图）"
+        },
+        {
+          "t": "p",
+          "x": "一种说法是，Nintendo希望在更换芯片厂商时不必依赖Nvidia的专有技术；也有人认为它想自行掌控用于超分的算力。Nintendo尚未置评。"
+        }
+      ]
+    },
+    "gadgets/qualcomm-physical-ai-robotics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
+          "cap": "在8月举行的Qualcomm Dragonwing IoT日上，观众正在观看双足行走机器人。（图片=Qualcomm）"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm开始扩展机器人生态系统。其战略是凭借工业与嵌入式物联网（IoT）平台的竞争力，培育直接在设备端进行人工智能（AI）运算的“物理AI”市场。在机器人应用率较高的韩国，Qualcomm也在加强与合作伙伴的协作，拓宽市场基础。"
+        },
+        {
+          "t": "p",
+          "x": "现代汽车集团机器人实验室正基于Qualcomm Dragonwing IQ9系列开发标准机器人平台，并推进将其推广到多种机器人上。TYM（原东洋物产企业）正以Dragonwing IQ 10开发自动驾驶拖拉机和割草车，Integrit则在开发基于Dragonwing QCS8550的AI家庭智能体机器人Snowcat。Sapphire Stream Technology（SST）也用同一平台搭建了人形机器人平台，Huriot Robotics则利用Arduino的Ventuno Q开发基于端侧AI的缺陷检测与质量检查解决方案。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
+          "cap": "基于Qualcomm Dragonwing IQ9系列的四足机器人（图片=Qualcomm）"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm不止于供应芯片，而是以“从芯片到技能（Silicon-to-Skills）”战略支持全周期，让机器人能在现场执行任务。据国际机器人联合会（IFR）数据，韩国每1万名制造业工人拥有超过1000台机器人，机器人密度居世界第1位。Qualcomm方面表示：“物理AI竞争的重心正从单颗芯片的性能转向现场应用与生态合作。”"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
+          "cap": "Qualcomm Dragonwing IQ系列主要特点"
+        }
+      ]
+    },
+    "gadgets/samsung-gentlemonster-glasses-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f444c8b01f949a0b2ae12234e7ee8d7_P1.png",
+          "cap": "8日在首尔举行的Gentle Monster Intelligent Eyewear媒体预览活动上展出的AI眼镜和充电盒。"
+        },
+        {
+          "t": "p",
+          "x": "由Samsung Electronics与Google共同开发、Gentle Monster参与设计的人工智能（AI）眼镜“Intelligent Eyewear”将于10日在韩国正式上市。这款智能眼镜结合了Samsung Electronics的硬件技术、Google的生成式AI“Gemini”以及Gentle Monster的设计能力，预计将使Meta率先布局的AI眼镜市场竞争全面升温。"
+        },
+        {
+          "t": "p",
+          "x": "其外观与普通时尚眼镜差别不大。主要电子元件分布在镜框和镜腿上，重量因型号而异，约为39.6~43.9g。产品共有16款。使用AI时，只需长按镜腿上的触控板，或说出“Hey Gemini”即可。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.92556988a710487cb96f4f73e8a2f428_P1.gif",
+          "cap": "8日在首尔城东区圣水洞举行的Gentle Monster Intelligent Eyewear预览活动上，记者与一名来自阿根廷的员工体验实时口译功能。"
+        },
+        {
+          "t": "p",
+          "x": "戴着智能眼镜的阿根廷籍员工用西班牙语说话后，韩语译文随即从眼镜扬声器中传出。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.5f41b5230c124fb88138b183dc55abdb_P1.png",
+          "cap": "佩戴AI眼镜的记者正在查看展示食品的相关信息。"
+        },
+        {
+          "t": "p",
+          "x": "Google Gemini通过眼镜内置的摄像头识别用户所看的物体，并提供相关信息。它讲解了画册中的画作，还把书上的外语句子翻译成了韩语。关于“罗得岛太阳神巨像”的讲解，则通过语音指令保存到了手机备忘录中。"
+        },
+        {
+          "t": "p",
+          "x": "用1200万像素摄像头开始拍摄时，正面指示灯会亮起；Gemini识别周围场景时，还支持自动遮挡他人面部。Gentle Monster将从10日起在圣水等韩国国内5家门店开展体验活动并正式开售。韩国国内售价因型号而异，为65万~70万韩元。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.18e625ccfd7743049153b005b2c7130e_P1.png",
+          "cap": "Gentle Monster Intelligent Eyewear。"
+        }
+      ]
     }
   }
 }

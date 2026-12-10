@@ -7366,6 +7366,105 @@
           "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
         }
       ]
+    },
+    "medicine/fsmb-clinical-ai-framework": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+        },
+        {
+          "t": "p",
+          "x": "州医学委员会联合会(Federation of State Medical Boards，FSMB)周二发布一项拟议框架，用于监管执行特定医疗功能(如选择治疗方案)的AI。"
+        },
+        {
+          "t": "p",
+          "x": "这份征求利益相关方意见的报告草案认为，当AI执行通常被视为行医的任务时，应适用同样的保护措施。相关工具将视情况接受联邦审查，经过受监督的部署和独立评估后，按具体临床功能列入共享的全国登记库，每次部署都须指定一名负责的持证人。"
+        },
+        {
+          "t": "p",
+          "x": "部署权限仍归各州所有，各委员会在出现投诉时可借助登记库确定责任人。该草案尚不代表FSMB已采纳的政策。"
+        }
+      ]
+    },
+    "medicine/cescail-capsule-polyp-cade": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "结肠胶囊内镜息肉检出中计算机辅助检测辅助判读与临床医生判读的诊断准确性比较(CESCAIL)：一项多中心、配对、非劣效性诊断准确性研究。"
+        },
+        {
+          "t": "p",
+          "x": "与标准判读相比，结合护士预读的AI-assisted判读在保持诊断准确性的同时，大幅缩短了CCE检查中临床医生的判读时间。"
+        },
+        {
+          "t": "p",
+          "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究组。The Lancet Digital Health，2026年12月10日在线发表。DOI 10.1016/j.landig.2026.101091。"
+        }
+      ]
+    },
+    "medicine/medscape-gray-areas-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
+          "cap": "图片：gece33, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Medscape正在其临床搜索AI平台中推出Gray Areas功能，帮助医疗人员在基础证据不明确时把握临床路径。这家WebMD旗下公司表示，临床医生可借此“权衡相互矛盾的证据，理解为何不同的诊疗方式都可能合适，并应对没有确定答案的复杂决策”。"
+        },
+        {
+          "t": "p",
+          "x": "根据查询内容，生成的AI回答会包含一个带有“Gray Area”标注的模块，以直观提示证据并不简单。Medscape产品副总裁Brian Kim表示：“它不是告诉他们这里有另一个选项，而是展示选项的范围，以及根据现有医学证据实时发生的变化。”"
+        },
+        {
+          "t": "p",
+          "x": "随着OpenEvidence等新兴公司的竞争加剧(其Snow模型专门针对文献尚无定论的问题)，Medscape正将医学新闻和教育与增强的临床AI搜索相结合。Kim表示，这一想法来自用户本身，并补充说平台用户达1400万。"
+        }
+      ]
+    },
+    "medicine/stat-baibys-ivf-sperm-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+          "cap": "APStock"
+        },
+        {
+          "t": "p",
+          "x": "AI开始介入精子挑选。许多男性因素不育可通过体外受精(in-vitro fertilization)解决。但挑选合适的精子注入卵子并不容易：一份典型样本中多达96%的精子细胞异常，寻找合适精子的过程既耗时又相当繁琐。"
+        },
+        {
+          "t": "p",
+          "x": "一套结合AI与机器人技术的自动化系统(名为BAIBYS)首次在无需专职胚胎学家的情况下，独立完成了精子的挑选与分离。该系统的选择与人类专家会做出的选择有95%一致。该流程于7月首次发表在Human Reproduction上，在法国巴黎(Paris, France)的Hôpital des Diaconesses完成，产生了两个胚胎和一次妊娠。分娩在9月，研究人员刚刚宣布，出生三个月后母婴均健康。"
+        },
+        {
+          "t": "p",
+          "x": "虽然此前已有系统能识别有活力的精子，但这是首个既能分类、又能物理拾取所选细胞并将其分离到单独液滴中的系统。这有望大幅提高IVF治疗的可及性和可负担性。– Annalisa Merelli"
+        }
+      ]
+    },
+    "medicine/nature-raredx-reasoning-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "罕见病影响着全球数百万人，但及时诊断仍是重大的公共卫生难题。作者推出了用于罕见病诊断的开源推理LLM RaDaR（Rare Disease Navigator，32B 参数），以49,170例公开的自由文本病例和104,666例合成病例为训练数据，采用推理蒸馏和直接偏好优化方法。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+          "cap": "Fig. 1: RaDaR模型的开发与多阶段验证框架。"
+        },
+        {
+          "t": "p",
+          "x": "在包括671-billion-parameter的DeepSeek-R1在内的受评开源模型中，RaDaR在公开基准和四个外部验证数据集上均表现最强。在一项回顾性队列研究中，它在临床怀疑被记录之前，就在61.1%的病例中把最终诊断列入建议诊断的前五位；平均提前时间为1.9个月，相当于从首次就诊到临床怀疑这段时间的50.2%。"
+        },
+        {
+          "t": "p",
+          "x": "在一项随机医生辅助试验中，与仅使用互联网搜索相比，RaDaR辅助使医生的罕见病诊断准确率（主要结局）提高了21.4个百分点（P < 0.0001）。消融研究表明，合成数据可为长尾罕见病提供有用的训练信号。中国临床试验注册中心（Chinese Clinical Trial Registry）注册号：ChiCTR2500115619。"
+        }
+      ]
     }
   }
 }

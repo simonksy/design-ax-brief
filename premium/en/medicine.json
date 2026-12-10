@@ -7366,6 +7366,105 @@
           "x": "Risk-based sampling and lifecycle-aware retention limit the data footprint, write-behind caching supports low-resource settings with intermittent network access, and detailed traces cover complex, agentic, or multi-stage workflows. Authors include researchers from Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser and the WHO Regional Office for Europe."
         }
       ]
+    },
+    "medicine/fsmb-clinical-ai-framework": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments."
+        },
+        {
+          "t": "p",
+          "x": "The draft report, issued for stakeholder comment, holds that when AI performs a task that would ordinarily be considered the practice of medicine, the same protections should apply. Tools would move through federal review where applicable, supervised deployment and independent evaluation before listing on a shared national registry for each specific clinical function, with an accountable licensee named for every deployment."
+        },
+        {
+          "t": "p",
+          "x": "States would keep authority over deployment, and boards would use the registry to identify who is accountable when complaints arise. The draft does not yet represent adopted FSMB policy."
+        }
+      ]
+    },
+    "medicine/cescail-capsule-polyp-cade": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study."
+        },
+        {
+          "t": "p",
+          "x": "AI-assisted reading with nurse pre-reading preserves diagnostic accuracy while substantially reducing clinician reading time during CCE examination compared with standard reading."
+        },
+        {
+          "t": "p",
+          "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL study group. The Lancet Digital Health, published online December 10, 2026. DOI 10.1016/j.landig.2026.101091."
+        }
+      ]
+    },
+    "medicine/medscape-gray-areas-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
+          "cap": "Photo: gece33, Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut. Through it, clinicians can “weigh competing evidence, understand why different approaches to care may be appropriate, and navigate complex decisions that don’t have a definitive answer,” the WebMD company said."
+        },
+        {
+          "t": "p",
+          "x": "Based on the query, the generated AI answer will have a module with a “Gray Area” callout — a visual clue that the evidence is not simple. “So it’s not telling them here’s a different option, but it’s showing them the breadth of options and what’s changing in real time off of the medical evidence that’s out there right now,” said Brian Kim, Medscape’s vice president of product."
+        },
+        {
+          "t": "p",
+          "x": "As competition revs up from upstarts like OpenEvidence, whose Snow model targets questions where the literature is unsettled, Medscape is marrying medical news and education with enhanced clinical AI search. Kim said the idea came from users themselves, adding that 14 million users are on the platform."
+        }
+      ]
+    },
+    "medicine/stat-baibys-ivf-sperm-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+          "cap": "APStock"
+        },
+        {
+          "t": "p",
+          "x": "AI is coming for your sperm. Many cases of male factor infertility can be overcome through in-vitro fertilization. But picking the right sperm to inject into the egg can be tricky: Up to 96% of sperm cells in a typical sample are abnormal, and the process of finding the right ones can be time consuming and quite finicky."
+        },
+        {
+          "t": "p",
+          "x": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to select and isolate the sperm independently, with no need for a dedicated embryologist. The automated system was in 95% agreement with the selection that a human expert would have made. The process, which was first published in Human Reproduction in July, was done at Hôpital des Diaconesses in Paris, France, and led to two embryos and one pregnancy. The delivery was in September and researchers just announced that three months after the birth, both mother and child are well."
+        },
+        {
+          "t": "p",
+          "x": "Although other systems have been able to identify viable sperm, this is the first to both classify and physically pick up the chosen cells to isolate them in a separate droplet. In doing so, it could greatly expand the availability — and affordability — of IVF treatments. – Annalisa Merelli"
+        }
+      ]
+    },
+    "medicine/nature-raredx-reasoning-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Here the authors present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis, trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+          "cap": "Fig. 1: Development and multistage validation framework of the RaDaR model."
+        },
+        {
+          "t": "p",
+          "x": "RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external validation datasets. In a retrospective cohort study, it ranked the final diagnosis in the top five suggested diagnoses before documentation of clinical suspicion in 61.1% of cases; the mean lead time was 1.9 months, 50.2% of the interval from first presentation to clinical suspicion."
+        },
+        {
+          "t": "p",
+          "x": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). Ablation studies suggested synthetic data provided a useful training signal for long-tail rare diseases. Chinese Clinical Trial Registry identifier: ChiCTR2500115619."
+        }
+      ]
     }
   }
 }

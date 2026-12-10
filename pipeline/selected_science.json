@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "science",
   "items": [
     {
@@ -8,99 +8,99 @@
       "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Google and Molecule One use AI to simplify carbon-carbon coupling",
-      "url": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
-      "source": "C&EN",
-      "published_iso": "2026-12-08T00:00:00+00:00",
-      "og_image": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
-      "excerpt": "Google DeepMind's Gemini proposed 10 purification-free routes; Molecule One's robotic lab and Maria platform ran 384- and 1,728-well screens (37 of 96 amine-aldehyde pairs above 10% yield), leading to a one-pot reductive-amination/nitrogen-deletion C-C coupling with 3.9-20.5% isolated yields (ChemRxiv preprint, not peer reviewed).",
-      "rationale": "An LLM proposed the routes and a robotic lab tested them end to end, producing a new one-pot C-C coupling. It is a concrete AI-for-chemistry result from a reputable trade outlet. Preprint caveat to carry into the copy."
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "published_iso": "2026-12-10T14:00:00Z",
+      "og_image": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu",
+      "excerpt": "AlphaFold 3-based AlphaFold Kinome releases 150M+ kinase-substrate signalling predictions across six species via EMBL-EBI's AlphaFold Database; Francis Crick Institute (Paul Nurse lab) confirmed predicted Ark1 targets in live fission yeast lose phosphate tags within minutes of switching the kinase off.",
+      "rationale": "Primary-source release of an open dataset with more than 150M kinase-substrate predictions, with wet-lab validation by the Crick Institute. It is a new resource, distinct from the 11-12 AlphaGenome 2 and 12-09 CellGemma cards."
     },
     {
       "rank": 2,
       "tool": "Science",
       "category": "science",
-      "accent": "#7928ca",
+      "accent": "#0070f3",
       "motif": "sphere",
-      "title": "Astronomer discovers new dwarf planet with Anthropic's Claude",
-      "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
-      "source": "Scientific American",
-      "published_iso": "2026-12-08T14:00:00-05:00",
-      "og_image": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
-      "excerpt": "University of Toronto PhD student Nolan Koblischke prompted Claude to search public TESS images (2019, 2022, 2023); in ~5 hours it flagged a moving object and wrote its own shift-and-stack code. TESS TNO-2 also appears in Subaru and Pan-STARRS archives and in an independent MIT preprint; not formally confirmed.",
-      "rationale": "This is a different discovery from the 12-06 card: a different person (Koblischke, U of Toronto), a different dataset (TESS) and a different object (TESS TNO-2). The 12-06 card covered Wolk, Farritor and DePue finding a candidate in Rubin data. The object is cross-checked in Subaru and Pan-STARRS archives."
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "source": "Google Research",
+      "published_iso": "2026-12-08T22:34:04Z",
+      "og_image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+      "excerpt": "Google Research + WMO piloted an LSTM flood model (trained on ~15,000 watersheds) with national services in Czechia, Nigeria, Uruguay and Viet Nam; adding national streamflow raised median KGE from 0.57 to 0.73.",
+      "rationale": "A real-world earth-science deployment with four national hydrological services, reporting a measured skill gain (KGE 0.57 to 0.73). It brings an earth/climate angle not in recent science cards."
     },
     {
       "rank": 3,
       "tool": "Science",
       "category": "science",
-      "accent": "#f5a623",
+      "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Tiny Detector Has Triple Vision",
-      "url": "https://physics.aps.org/articles/v19/s148",
-      "source": "Physics (APS)",
-      "published_iso": "2026-12-08T10:00:00+00:00",
-      "og_image": "https://physics.aps.org/assets/ba122d93-21d9-4a34-be0b-5996bc001a4b/e148_1_thumb.png",
-      "excerpt": "SUSTech (Xiaolong Chen): a single micrometer-sized self-powered NbOI2 photodetector plus a neural network trained on its responses infers light intensity, polarization and wavelength from one signal (Physical Review Letters 137, 246901).",
-      "rationale": "A peer-reviewed PRL device result in which a neural network reads light intensity, polarization and wavelength from a single tiny detector. Adds physics and optical sensing, and the outlet is on the whitelist."
+      "title": "Unlocking a decade of data from fusion energy experiments with machine learning",
+      "url": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-09T22:40:06Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+      "excerpt": "PPPL/General Atomics ML spectral fitting of main-ion charge-exchange spectroscopy on DIII-D cuts analysis from hours to seconds, giving direct deuterium ion temperature, rotation and density and opening 12+ years of archive data (Review of Scientific Instruments).",
+      "rationale": "A peer-reviewed fusion-diagnostics result: ML turns hours of spectral fitting into seconds and unlocks more than 12 years of DIII-D archive data. It covers the plasma physics slot, and its topic differs from the 11-23 tokamak density-limit card."
     },
     {
       "rank": 4,
       "tool": "Science",
       "category": "science",
-      "accent": "#eb367f",
+      "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Generative AI decodes structural fingerprints in quantum materials",
-      "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-09T10:40:00+00:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
-      "excerpt": "Tohoku University (Yaping Qi, Yong P. Chen): a CNN trained on 209 measured plus 4,000 GAN-synthesized Raman spectra classifies monolayer vs twisted bilayer graphene across three twist-angle ranges at 99.8% accuracy, 99.6% under signal-level noise (Applied Materials Today).",
-      "rationale": "The freshest item (12-09). It uses GAN-generated synthetic spectra to make up for scarce lab data, a pattern other labs can reuse. Materials characterization of twisted graphene."
+      "title": "AI method helps recover hidden information from quantum computations",
+      "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-09T15:13:15Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+      "excerpt": "KTH Fourier neural operator, informed by Shor order-finding structure, reconstructs error-free outputs: 19%->34% recovery in simulation and, zero-shot on five IBM quantum processors, successful configurations rose from 35 to 53 of 101 (Algorithms).",
+      "rationale": "A quantum-computing result tested zero-shot on real IBM hardware (successful configurations rose from 35 to 53 of 101). It is concrete and new, and the method differs from earlier qubit-decoder and simulator cards."
     },
     {
       "rank": 5,
       "tool": "Science",
       "category": "science",
-      "accent": "#ff5a4d",
+      "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Building mechanical intelligence through phononic wave dynamics",
-      "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-09T15:20:00+00:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
-      "excerpt": "University of Michigan: a 33 x 33 cm bistable mechanical metastructure stores nonvolatile bits that reshape stiffness and trap elastic waves, acting as an analog neural network with 100% accuracy on geometric shapes and 93.3% on simulated handwritten digits (Science Advances).",
-      "rationale": "A physical (mechanical) neural network published in Science Advances. It is distinct from every published card and adds metamaterials/physical computing as a fifth outlet and subfield."
+      "title": "The listening human brain exhibits AI-like language processing patterns, study finds",
+      "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+      "source": "Medical Xpress",
+      "published_iso": "2026-12-02T12:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+      "excerpt": "Baylor/Rice single-neuron hippocampal recordings in 10 people listening to a podcast show context weighting of prior words that correlates with LLM attention weights (Nature Human Behaviour).",
+      "rationale": "A cognition pick: single-neuron recordings from human hippocampus correlate with LLM attention weights (Nature Human Behaviour). It is a different study from the 11-16 visual-decoding card, the 11-22 'AI may not work like the brain' card and the 11-24 MIT multilingual card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12": {
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-ai-agent-experimental-robotic-wastewater.html",
+        "nearest": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
         "new_action": ""
       },
-      "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/": {
+      "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/": {
         "verdict": "new",
-        "nearest": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+        "nearest": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
         "new_action": ""
       },
-      "https://physics.aps.org/articles/v19/s148": {
+      "https://phys.org/news/2026-12-decade-fusion-energy-machine.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://arxiv.org/abs/2611.21899",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html": {
+      "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html": {
         "verdict": "new",
-        "nearest": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
+        "nearest": "https://arxiv.org/abs/2611.34891",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html": {
+      "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.livescience.com/technology/artificial-intelligence/this-ai-finds-patterns-in-visual-brain-activity-and-turns-them-into-pictures",
         "new_action": ""
       }
     },
-    "note": "Checked all 20 candidates against the 30-day history_digest and against the 12-06 card text in news_data.json. Dwarf planet (#4): the 12-06 card `sciam-dwarf-planet-llm` covered Wolk, Farritor and DePue finding a candidate in early Rubin data. Today's article is Koblischke (U of Toronto) finding TESS TNO-2 in TESS images, a different discovery, so it is kept as new. DROPPED as running-story follow-ups with no new formal action: #1 Quanta Yang-Mills (a retrospective of the November constructions, follows the 11-12 card) and #5 Alpoge math claims (follows the 11-21 Riemann card, and math is deprioritized). DROPPED as a likely duplicate: #12 MIT ICEBERG mass-spec, probably the same Nature paper as the 12-01 dongascience card 'unknown chemical structure prediction AI 3x' (and related to the 11-26 DeepMind Mass Spec card). SKIPPED per the brief's safety rule: #7 IPD RNA design and #8 pCoMole molecule shortening. #20 CASP17 skipped because of the immune-complex angle. #13 cat-eyes, #19 celebrity couples (AI incidental), #17 BabyLM commentary and #18 Nature AI-suffering opinion were judged weak. Not picked (lower rank, not duplicates): #2/#3 quantum error mitigation, #10 Cornell creativity (deprioritized), #14 PPPL fusion ML, #15 Chemistry World MLIP (too close to yesterday's ViSNet-PIMA force field) and #16 DeepENSO (no image, science.org blocked). Cross-section: published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's archive scan should confirm the 5 URLs, especially the Google/Molecule One C&EN piece against develop and the Claude dwarf planet against develop. Diversity: 5 distinct outlets (cen.acs.org, scientificamerican.com, physics.aps.org, phys.org, techxplore.com) and 5 subfields (chemistry, astronomy, optics/devices, materials, physical computing)."
+    "note": "Dropped as duplicates or follow-ups: #17 SciAm Riemann 'race to understand' (likely-repeat of the 11-21 Riemann card; commentary, no new action); #15 Quanta Yang-Mills (follows the 11-12 'shepherds affirm' card; explainer, no new release); #16 SciAm exotic spheres (follows the 12-06 Poincare card; independent re-check is extra reporting, and the brief allows at most 1 math follow-up, so I skipped it). Dropped under the cross-section rule: #14 KAIST AI-comments study (assigned to politics only). Avoided for the safety classifier per the brief: #3 IPD RNA design and #4 DNA-CRAFT regulatory switches. Weaker or not chosen: #2 SingularityHub LLM-biology (protein-binder design framing, a classifier risk); #5 DeepEST (near the 12-09 protein-tool card); #7/#8/#9 arXiv neural quantum states (niche, no images); #12 BabyLM (weaker; the 11-15 baby-language card is adjacent); #13 Rutgers ChatGPT conversations (usage survey, weaker science); #19 Nature Comms weight morphologies (nature.com is off the whitelist). Diversity: 5 domains (deepmind.google, research.google, phys.org, techxplore.com, medicalxpress.com), and 5 subcategories (life science, earth, plasma physics, quantum, cognition)."
   }
 }

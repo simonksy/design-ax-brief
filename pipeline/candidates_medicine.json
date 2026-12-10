@@ -1,196 +1,232 @@
 {
-  "section": "medicine",
-  "now_iso": "2026-12-09T22:01:08Z",
-  "window_hours": 336,
-  "items": [
-    {
-      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
-      "url": "https://www.nature.com/articles/s41591-026-04765-0",
-      "source": "Nature Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "excerpt": "In a randomized physician-assistance trial, a newly developed reasoning LLM for rare-disease diagnosis strongly improved physicians' diagnostic accuracy compared with usual resources.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png"
-    },
-    {
-      "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design",
-      "url": "https://www.nature.com/articles/s41746-026-03575-5",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "excerpt": "A longitudinal qualitative interview study with 31 kidney transplant patients at a German transplant center examined how AI decision-support systems used in their care shape patient experience and trust.",
-      "og_image": null
-    },
-    {
-      "title": "Large language models meet biomedical knowledge graphs for therapeutic prioritization",
-      "url": "https://www.nature.com/articles/s41746-026-03478-5",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "excerpt": "RepurposeAgent combines biomedical knowledge-graph structure with LLM reasoning to separate biologically plausible drug-repurposing candidates from merely well-connected ones.",
-      "og_image": null
-    },
-    {
-      "title": "Doximity unveils prior authorization feature for AI scribing tool",
-      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
-      "source": "Healthcare Dive",
-      "category": "medicine",
-      "published_iso": "2026-12-09T10:57:19-05:00",
-      "excerpt": "Doximity's AI scribe now tells clinicians which details to add to notes so they match insurers' prior-authorization policies (PayerProof), aiming to streamline preapproval.",
-      "og_image": "https://imgproxy.divecdn.com/vuZYSWNmeGPwRCx0qCKMZ0EbDA3-cKINgX-C5tr4I4c/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp"
-    },
-    {
-      "title": "Oura joins ARPA-H project using AI for heart disease",
-      "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
-      "source": "MedTech Dive",
-      "category": "medicine",
-      "published_iso": "2026-12-09T13:49:16-05:00",
-      "excerpt": "Oura's smart rings will feed an ARPA-H project building an agentic AI to support people living with heart failure.",
-      "og_image": "https://imgproxy.divecdn.com/b9W0CzJOQwNmMAmYCAz1qSy0m2CYl65BLdy5-p45mzk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp"
-    },
-    {
-      "title": "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai",
-      "source": "Fierce Healthcare",
-      "category": "medicine",
-      "published_iso": "2026-12-08T15:30:00-05:00",
-      "excerpt": "The Federation of State Medical Boards proposed treating autonomous clinical AI as practicing medicine, with staged deployment, a national registry and physician-level accountability standards.",
-      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-1646106148%20%281%29.jpg?VersionId=xOalZvUp3s8aemxyT_rmWml9t0XnDIIe"
-    },
-    {
-      "title": "AI-based 3D measurements significantly increase detection of aneurysm growth",
-      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
-      "source": "Radiology Business",
-      "category": "medicine",
-      "published_iso": "2026-12-08T23:34:11+00:00",
-      "excerpt": "Cydar Medical's deep-learning Whole Aorta Model, tested on 13,000+ post-EVAR CT scans from 3,508 patients, flagged 333 expanding aneurysm sacs at nine months vs 200 by 2D diameter (AUC 0.868 vs 0.805).",
-      "og_image": null
-    },
-    {
-      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "source": "MIT News",
-      "category": "medicine",
-      "published_iso": "2026-12-09T16:25:00Z",
-      "excerpt": "An MIT CSAIL AI model detects antidepressant use from a single night of contactless breathing data, potentially enabling passive at-home monitoring to flag missed medication before symptoms return.",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg"
-    },
-    {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-      "source": "BBC News",
-      "category": "medicine",
-      "published_iso": "2026-12-08T23:12:06Z",
-      "excerpt": "Doctors issued a warning as families of two teenagers blamed ChatGPT for their sons' deaths, urging awareness of the risks young people face when they treat AI as a friend.",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Korean researchers develop AI tool for personalized heart failure treatment",
-      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34119",
-      "source": "Korea Biomedical Review",
-      "category": "medicine",
-      "published_iso": "2026-12-08T10:57:43+09:00",
-      "excerpt": "SNUBH and SNU researchers built an AI tool that predicts individual patients' responses to heart failure treatment, aiming at personalized drug selection.",
-      "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34119_37368_3448_v150.jpg"
-    },
-    {
-      "title": "GC Genome expands AI blood test to cover 15 cancer types",
-      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34107",
-      "source": "Korea Biomedical Review",
-      "category": "medicine",
-      "published_iso": "2026-12-07T13:54:54+09:00",
-      "excerpt": "GC Genome will launch ai-CANCERCH 15 Plus in January 2027, expanding its AI-based blood screening from 10 to 15 cancer types and predicting the likely tissue of origin.",
-      "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34107_37351_5443_v150.jpg"
-    },
-    {
-      "title": "The FDA's new technology chief sees AI, other tools as 'supporting our experts'",
-      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/",
-      "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-09T09:30:00+00:00",
-      "excerpt": "As the FDA ramps up AI regulation, its first deputy commissioner of technology, Jared Seehafer, describes how AI tools will support the agency's reviewers.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2016/06/AP_1603241516216061-1024x576.jpg"
-    },
-    {
-      "title": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
-      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
-      "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-09T19:41:20+00:00",
-      "excerpt": "Federal and state officials acknowledged confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/ai_summit_2026-1776-1024x576.jpg"
-    },
-    {
-      "title": "The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
-      "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/",
-      "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-09T15:15:58+00:00",
-      "excerpt": "AI Prognosis: takeaways from the Machine Learning for Health (ML4H) symposium in Sydney, including the case for slowing clinical AI deployment.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AIPrognosis_Wordpress_MLHC-1024x576.jpg"
-    },
-    {
-      "title": "웨이센 태국 국립병원 23곳에 AI 내시경 보급 추진",
-      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172444",
-      "source": "메디칼타임즈",
-      "category": "medicine",
-      "published_iso": "2026-12-09T08:48:25+09:00",
-      "excerpt": "웨이센이 태국 킹몽쿳공대(KMITL)와 협약을 맺고 태국 국립병원 23곳에 AI 내시경 '웨이메드 엔도' 보급을 추진한다. 태국 국가 암관리 정책 '타일랜드 캔서 문샷'의 조기진단 강화 사업의 일환이다.",
-      "og_image": "https://pds.medicaltimes.com/Thumnail/20261209/1796773698.jpg"
-    },
-    {
-      "title": "유럽 의료 AI 중복규제 손질…국산 제품 심사 쟁점은",
-      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172436",
-      "source": "메디칼타임즈",
-      "category": "medicine",
-      "published_iso": "2026-12-09T06:20:00+09:00",
-      "excerpt": "유럽의회 공중보건위원회가 MDR·IVDR 개정 보고서를 채택하면서, 국산 의료 AI가 의료기기 인증 때 낸 성능평가 자료를 EU AI법 요건에 얼마나 활용할 수 있을지가 쟁점이 됐다.",
-      "og_image": "https://pds.medicaltimes.com/Thumnail/20261208/1796715930.png"
-    },
-    {
-      "title": "Ataraxis Breast CTX AI Model Identifies Chemotherapy-Responsive Subset in Node-Negative HR+/HER2- Breast Cancer",
-      "url": "https://www.onclive.com/view/ataraxis-breast-ctx-ai-model-identifies-chemotherapy-responsive-subset-in-hr-her2-breast-cancer",
-      "source": "OncLive",
-      "category": "medicine",
-      "published_iso": "2026-12-09T18:29:05Z",
-      "excerpt": "At SABCS 2026, Ataraxis' pathology-based AI model flagged TAILORx patients with intermediate recurrence scores who may benefit from chemotherapy (different group/model from Artera).",
-      "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/f35bd74033d74f35c849cec3454fd2d104fb851b-1280x720.png?w=1200&fit=max&q=75&fm=png"
-    },
-    {
-      "title": "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
-      "url": "https://www.prnewswire.com/news-releases/labcorp-integrates-with-chatgpt-to-help-consumers-access-lab-results-and-laboratory-testing-services-302962292.html",
-      "source": "PR Newswire (Labcorp)",
-      "category": "medicine",
-      "published_iso": "2026-12-09T21:15:00Z",
-      "excerpt": "Labcorp announced a collaboration with OpenAI letting consumers access their lab results and order laboratory testing services inside ChatGPT.",
-      "og_image": "https://mmx.prnewswire.com/media/MS1034544/Labcorp-Logo.jpg?id=OA3123418&p=facebook"
-    },
-    {
-      "title": "Zocdoc Now Powers Real-Time Appointment Booking for Patients in ChatGPT",
-      "url": "https://www.prnewswire.com/news-releases/zocdoc-now-powers-real-time-appointment-booking-for-patients-in-chatgpt-302962405.html",
-      "source": "PR Newswire (Zocdoc)",
-      "category": "medicine",
-      "published_iso": "2026-12-09T21:17:00Z",
-      "excerpt": "Zocdoc announced a collaboration with ChatGPT enabling users to find and book real-time in-network doctor appointments within ChatGPT.",
-      "og_image": "https://mmx.prnewswire.com/media/MS1815010/ZOCDOC-Logo.jpg?id=OA3123618&p=facebook"
-    },
-    {
-      "title": "SimBioSys to Showcase New FDA-Cleared TumorSight Risk and Present Breast Cancer Research at 2026 SABCS",
-      "url": "https://www.prnewswire.com/news-releases/simbiosys-to-showcase-new-fda-cleared-tumorsight-risk-and-present-breast-cancer-research-at-2026-san-antonio-breast-cancer-symposium-sabcs-302959729.html",
-      "source": "PR Newswire (SimBioSys)",
-      "category": "medicine",
-      "published_iso": "2026-12-09T13:00:00Z",
-      "excerpt": "AI precision-medicine company SimBioSys will showcase TumorSight Risk, the newest FDA-cleared addition to its TumorSight breast cancer treatment-planning platform, at SABCS 2026.",
-      "og_image": "https://mmx.prnewswire.com/media/MS1636036/SimBioSys-Logo.jpg?id=OA3118162&p=facebook"
-    },
-    {
-      "title": "A Swiss first: Basel children's hospital deploys Microsoft Dragon Copilot to give clinicians more time with young patients",
-      "url": "https://news.microsoft.com/source/emea/2026/12/a-swiss-first-basel-childrens-hospital-deploys-microsoft-dragon-copilot-to-give-clinicians-more-time-with-young-patients/",
-      "source": "Microsoft Source EMEA",
-      "category": "medicine",
-      "published_iso": "2026-12-08T07:00:47+00:00",
-      "excerpt": "University Children's Hospital Basel, whose doctors spend almost a fifth of their time on admin, is the first Swiss hospital to deploy Microsoft Dragon Copilot ambient AI documentation.",
-      "og_image": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/11/Microsoft-Innovationspotlight-Rashida-Caroline-V4-Final.jpg"
-    }
-  ]
+ "section": "medicine",
+ "now_iso": "2026-12-10T22:01:18Z",
+ "window_hours": 336,
+ "items": [
+  {
+   "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+   "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+   "source": "Endpoints News",
+   "category": "medicine",
+   "published_iso": "2026-12-10T19:14:39+00:00",
+   "excerpt": "FDA's new technology chief Jared Seehafer says the agency is weighing more postmarket oversight for generative AI-powered medical devices, as regulators work out how to review AI devices that change after clearance.",
+   "og_image": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg"
+  },
+  {
+   "title": "AI scribes lost their edge. Now they’re trying on new identities",
+   "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
+   "source": "Endpoints News",
+   "category": "medicine",
+   "published_iso": "2026-12-10T14:00:46+00:00",
+   "excerpt": "AI scribe startups court insurers, pharma and billers as Microsoft and Epic grab 46% of a $950M market.",
+   "og_image": "https://endpoints.news/wp-content/uploads/2025/10/AI-health-shutterstock-1.jpg"
+  },
+  {
+   "title": "State medical board group proposes framework for overseeing clinical AI",
+   "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+   "source": "Endpoints News",
+   "category": "medicine",
+   "published_iso": "2026-12-09T15:17:29+00:00",
+   "excerpt": "FSMB proposed framework to oversee autonomous clinical AI, treating it as practicing medicine. Includes staged deployment, national registry, and input from Anthropic, Google.",
+   "og_image": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+  },
+  {
+   "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
+   "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
+   "source": "MedCity News",
+   "category": "medicine",
+   "published_iso": "2026-12-10T19:38:13+00:00",
+   "excerpt": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut.",
+   "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911.jpg"
+  },
+  {
+   "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+   "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+   "source": "MedCity News",
+   "category": "medicine",
+   "published_iso": "2026-12-10T01:26:18+00:00",
+   "excerpt": "A recent study found that AI scoring was able to identify heart failure risk in patients - even those who would otherwise be considered low-risk - by analyzing images of their liver.",
+   "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+  },
+  {
+   "title": "RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm",
+   "url": "https://www.nature.com/articles/s41746-026-03490-9",
+   "source": "npj Digital Medicine",
+   "category": "medicine",
+   "published_iso": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Uncertainty in the risk-benefit assessment of guideline-directed medical therapy (GDMT) for heart failure impedes their clinical effectiveness—a challenge particularly pronounced in China. In this study, we aim to leverage large-scale electronic health record (EHR) data via offline deep reinforcemen",
+   "og_image": null
+  },
+  {
+   "title": "Understanding medical AI by point of entry into care",
+   "url": "https://www.nature.com/articles/s41746-026-03480-x",
+   "source": "npj Digital Medicine",
+   "category": "medicine",
+   "published_iso": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Medical AI increasingly enters care through patient-facing, administrative, and documentation pathways, yet evaluation and oversight often overlook where systems enter care and who can intervene. We propose a point-of-entry framework that classifies deployed functions by output recipient and pathway",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03480-x/MediaObjects/41746_2026_3480_Fig1_HTML.png"
+  },
+  {
+   "title": "Multimodal clinical AI needs traceable evidence",
+   "url": "https://www.nature.com/articles/s41551-026-01848-8",
+   "source": "Nature Biomedical Engineering",
+   "category": "medicine",
+   "published_iso": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Multimodal clinical artificial intelligence can now combine many sources of biomedical data, but herein we argue that clinicians still need to know what supports each recommendation, what information is missing or estimated, and when uncertainty warrants another test or review.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01848-8/MediaObjects/41551_2026_1848_Fig1_HTML.png"
+  },
+  {
+   "title": "How AI could reshape IVF treatments",
+   "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+   "source": "STAT",
+   "category": "medicine",
+   "published_iso": "2026-12-10T12:46:39+00:00",
+   "excerpt": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
+   "og_image": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg"
+  },
+  {
+   "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
+   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
+   "source": "The Lancet Digital Health",
+   "category": "medicine",
+   "published_iso": "2026-12-10T16:42:08+00:00",
+   "excerpt": "AI-assisted reading with nurse pre-reading preserved diagnostic accuracy for polyp detection in colon capsule endoscopy while substantially reducing clinician reading time versus standard reading, in a multicentre paired non-inferiority study.",
+   "og_image": null
+  },
+  {
+   "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext",
+   "source": "The Lancet Digital Health",
+   "category": "medicine",
+   "published_iso": "2026-12-09T14:42:36+00:00",
+   "excerpt": "In a prospective multicentre Dutch study, AI-assisted multiparametric ultrasound did not show non-inferiority to MRI for ISUP grade 2+ prostate cancer, but stayed within the margin for higher-grade disease, suggesting it could widen access to prostate cancer diagnostics.",
+   "og_image": null
+  },
+  {
+   "title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study",
+   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00057-9/fulltext",
+   "source": "The Lancet Digital Health",
+   "category": "medicine",
+   "published_iso": "2026-12-07T17:41:38+00:00",
+   "excerpt": "LATTE, a one-shot lossless federated algorithm, emulates target trials across decentralised EHRs from multiple sites to screen existing drugs for Alzheimer's disease repurposing without pooling patient data.",
+   "og_image": null
+  },
+  {
+   "title": "에이아이트릭스 “실측 안 해도 허가 범위”…바이탈케어 해석 정면 반박",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045381",
+   "source": "청년의사",
+   "category": "medicine",
+   "published_iso": "2026-12-10T14:56:41+09:00",
+   "excerpt": "의료 인공지능(AI) 기업 에이아이트릭스(대표 김광준)가 환자 상태 악화 예측 AI ‘바이탈케어(AITRICS-VC)’를 쓰려면 입력 항목 19종을 모두 실제로 측정해야 한다는 일각의 주장에 반박했다.회사는 10일 입장문을 내고 19종을 실측하지 않으면 ",
+   "og_image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045381_3049508_3744_v150.jpg"
+  },
+  {
+   "title": "계명대 동산병원에서 심정지 예측 AI 3년 써보니…\"98점보다 위험할 수 있는 80점 환자 있다\"",
+   "url": "https://www.medigatenews.com/news/2158830038",
+   "source": "메디게이트뉴스",
+   "category": "medicine",
+   "published_iso": "2026-12-08T07:39:00+09:00",
+   "excerpt": "계명대 동산병원은 2022년 말 시범 도입 후 2023년 10월 정식 도입한 뷰노 딥카스(DeepCARS)를 약 3년간 병동에서 써왔다. 90점 선별 기준과 15~20점 상승 시 간호사 확인 체계로 하루 30~100건이던 알람이 거의 사라졌다고 밝혔다.",
+   "og_image": "https://medigatenews.com/file/news/546768"
+  },
+  {
+   "title": "The American Medical Association brings our AI training to healthcare professionals",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+   "source": "Google Blog",
+   "category": "medicine",
+   "published_iso": "2026-12-10T17:00:00+00:00",
+   "excerpt": "The AMA now offers the Google AI for Healthcare Professionals Certificate at no cost to help clinicians earn CME credits. Get the details.",
+   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPXo.max-1440x810.png"
+  },
+  {
+   "title": "Partnering with scientists and clinicians to advance cancer research",
+   "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+   "source": "Google Blog",
+   "category": "medicine",
+   "published_iso": "2026-12-09T17:00:00+00:00",
+   "excerpt": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment resistance.",
+   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_triptych_2784x156.width-1300.jpg"
+  },
+  {
+   "title": "식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정 — AI 가상 전문가 의료기기 광고 금지",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
+   "source": "식품의약품안전처",
+   "category": "medicine",
+   "published_iso": "2026-12-10T09:00:00+09:00",
+   "excerpt": "식약처가 의료기기법 시행규칙을 개정해 긴급도입 의료기기 공급 체계를 정비하고, AI로 만든 가상 의사·전문가가 의료기기를 추천하는 광고를 금지하며 위반 시 최대 6개월 판매정지 처분 기준을 신설했다.",
+   "og_image": null
+  },
+  {
+   "title": "Ataraxis Breast CTX AI Model Identifies Chemotherapy-Responsive Subset in Node-Negative HR+/HER2- Breast Cancer",
+   "url": "https://www.onclive.com/view/ataraxis-breast-ctx-ai-model-identifies-chemotherapy-responsive-subset-in-hr-her2-breast-cancer",
+   "source": "OncLive",
+   "category": "medicine",
+   "published_iso": "2026-12-09T18:29:05Z",
+   "excerpt": "At SABCS 2026, Ataraxis' pathology-based AI model flagged TAILORx patients with intermediate recurrence scores who may benefit from chemotherapy (different group/model from Artera).",
+   "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/f35bd74033d74f35c849cec3454fd2d104fb851b-1280x720.png?w=1200&fit=max&q=75&fm=png"
+  },
+  {
+   "title": "The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
+   "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/",
+   "source": "STAT",
+   "category": "medicine",
+   "published_iso": "2026-12-09T15:15:58+00:00",
+   "excerpt": "AI Prognosis: takeaways from the Machine Learning for Health (ML4H) symposium in Sydney, including the case for slowing clinical AI deployment.",
+   "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AIPrognosis_Wordpress_MLHC-1024x576.jpg"
+  },
+  {
+   "title": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+   "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+   "source": "STAT",
+   "category": "medicine",
+   "published_iso": "2026-12-09T19:41:20+00:00",
+   "excerpt": "Federal and state officials acknowledged confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
+   "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/ai_summit_2026-1776-1024x576.jpg"
+  },
+  {
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+   "source": "BBC News",
+   "category": "medicine",
+   "published_iso": "2026-12-08T23:12:06Z",
+   "excerpt": "Doctors issued a warning as families of two teenagers blamed ChatGPT for their sons' deaths, urging awareness of the risks young people face when they treat AI as a friend.",
+   "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Korean researchers develop AI tool for personalized heart failure treatment",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34119",
+   "source": "Korea Biomedical Review",
+   "category": "medicine",
+   "published_iso": "2026-12-08T10:57:43+09:00",
+   "excerpt": "SNUBH and SNU researchers built an AI tool that predicts individual patients' responses to heart failure treatment, aiming at personalized drug selection.",
+   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34119_37368_3448_v150.jpg"
+  },
+  {
+   "title": "GC Genome expands AI blood test to cover 15 cancer types",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34107",
+   "source": "Korea Biomedical Review",
+   "category": "medicine",
+   "published_iso": "2026-12-07T13:54:54+09:00",
+   "excerpt": "GC Genome will launch ai-CANCERCH 15 Plus in January 2027, expanding its AI-based blood screening from 10 to 15 cancer types and predicting the likely tissue of origin.",
+   "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34107_37351_5443_v150.jpg"
+  },
+  {
+   "title": "웨이센 태국 국립병원 23곳에 AI 내시경 보급 추진",
+   "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172444",
+   "source": "메디칼타임즈",
+   "category": "medicine",
+   "published_iso": "2026-12-09T08:48:25+09:00",
+   "excerpt": "웨이센이 태국 킹몽쿳공대(KMITL)와 협약을 맺고 태국 국립병원 23곳에 AI 내시경 '웨이메드 엔도' 보급을 추진한다. 태국 국가 암관리 정책 '타일랜드 캔서 문샷'의 조기진단 강화 사업의 일환이다.",
+   "og_image": "https://pds.medicaltimes.com/Thumnail/20261209/1796773698.jpg"
+  },
+  {
+   "title": "A Swiss first: Basel children's hospital deploys Microsoft Dragon Copilot to give clinicians more time with young patients",
+   "url": "https://news.microsoft.com/source/emea/2026/12/a-swiss-first-basel-childrens-hospital-deploys-microsoft-dragon-copilot-to-give-clinicians-more-time-with-young-patients/",
+   "source": "Microsoft Source EMEA",
+   "category": "medicine",
+   "published_iso": "2026-12-08T07:00:47+00:00",
+   "excerpt": "University Children's Hospital Basel, whose doctors spend almost a fifth of their time on admin, is the first Swiss hospital to deploy Microsoft Dragon Copilot ambient AI documentation.",
+   "og_image": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/11/Microsoft-Innovationspotlight-Rashida-Caroline-V4-Final.jpg"
+  }
+ ]
 }

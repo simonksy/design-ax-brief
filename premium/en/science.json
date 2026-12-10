@@ -14455,6 +14455,130 @@
           "x": "CellGemma is released under an open Apache 2.0 license, with weights on Hugging Face and demos in Google Colab and Google AI Studio."
         }
       ]
+    },
+    "science/google-wmo-flood-pilot": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Over the past three years, Google partnered with the World Meteorological Organization and national agencies in Czechia, Nigeria, Uruguay and Viet Nam to evaluate global machine learning flood forecasts in operational settings. The partners shared historical streamflow records from 279 river gauges."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+          "cap": "Roughly 15,000 public river gauges used to train the global model, and the four WMO pilot regions."
+        },
+        {
+          "t": "p",
+          "x": "The model is an LSTM neural network trained on roughly 15,000 public watersheds worldwide. Adding national streamflow records raised median Kling-Gupta Efficiency (KGE) from 0.57 to 0.73 and Nash-Sutcliffe Efficiency from 0.51 to 0.64. Training on gauges along the same river networks recovered 72% (KGE) to 89% (NSE) of the skill gap between gauged and ungauged watersheds."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+          "cap": "0-day KGE skill distributions across partner gauges."
+        },
+        {
+          "t": "p",
+          "x": "In Czechia, CHMI's local operational model outperformed Google's gauged model at lead times of 0–1 days; at day 7 the two were comparable. Partner feedback led Google to open-source its hydrology framework, and the lessons shaped WMO's follow-on pilot with seven modeling centers and 14 national agencies."
+        }
+      ]
+    },
+    "science/diii-d-ml-spectroscopy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+          "cap": "Light from the fusion fuel travels through optical fibers to a custom spectrometer. Credit: Shaun Haskey / PPPL"
+        },
+        {
+          "t": "p",
+          "x": "Researchers at PPPL, General Atomics and Princeton University built a machine learning system that analyzes light emitted by fusion fuel in the DIII-D tokamak, using data from the Main Ion Charge Exchange Recombination (MICER) diagnostic. It reduces the time needed to analyze this data from several hours to seconds."
+        },
+        {
+          "t": "p",
+          "x": "The community had mostly analyzed carbon impurities as a stand-in for deuterium; the new approach measures the fuel directly — how hot it is and how fast the plasma is spinning. Alessandro Bortolon said the community \"has been looking at the shadow of the quantities that we wanted to know.\""
+        },
+        {
+          "t": "p",
+          "x": "The team plans to apply it to all DIII-D experiments since the diagnostic began operating more than 12 years ago, and to future experiments. The work appears in Review of Scientific Instruments."
+        }
+      ]
+    },
+    "science/kth-quantum-neural-operator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+          "cap": "Noisy measured output, expected noise-free output, and the error-mitigated result."
+        },
+        {
+          "t": "p",
+          "x": "Researchers at KTH Royal Institute of Technology developed a machine-learning method that recovers correct answers from noisy quantum computations, using the mathematical structure of Shor's order-finding algorithm to reconstruct what the results would look like without errors. \"Noise doesn't always erase that pattern completely,\" said co-author Stefano Markidis."
+        },
+        {
+          "t": "p",
+          "x": "In 1,351 simulated test cases, the recovery rate for correct answers rose from a baseline of 19% to 34%. Trained on simulated data and tested on five IBM quantum processors, it increased successful circuit configurations from 35 to 53 out of 101."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+          "cap": "Zero-shot transfer of FNO-based mitigation to IBM quantum hardware."
+        },
+        {
+          "t": "p",
+          "x": "The authors say the approach could complement conventional quantum error correction. The study appears in Algorithms."
+        }
+      ]
+    },
+    "science/baylor-hippocampus-llm-attention": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+          "cap": "Recording sites in the hippocampus. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Researchers at Baylor College of Medicine, Rice University and other institutions recorded individual neurons in the hippocampus of 10 people with epilepsy as they listened to about 45 minutes of The Moth Radio Hour podcast."
+        },
+        {
+          "t": "p",
+          "x": "The neurons encoded word meaning and each word's position within a clause. Responses to a word combined its own meaning with weighted contributions from preceding words, and those weights correlated with the attention weights of an LLM processing the same language."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+          "cap": "How much each prior word influenced \"team\" in the LLM (blue) and the brain data (red)."
+        },
+        {
+          "t": "p",
+          "x": "The authors suggest the hippocampus may use computations resembling LLM self-attention. The study appears in Nature Human Behaviour."
+        }
+      ]
+    },
+    "science/science-molecule-one-gemini-coupling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Researchers at Google DeepMind and Molecule One have used artificial intelligence and laboratory robots to help develop a way to form carbon-carbon bonds without an intermediate purification step. The companies announced the findings Nov. 30 in a ChemRxiv preprint that has not been peer reviewed."
+        },
+        {
+          "t": "img",
+          "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+          "cap": "An Opentrons OT-2 pipetting robot sets up chemical reactions at Molecule One’s Maria Lab. Credit: Molecule One"
+        },
+        {
+          "t": "p",
+          "x": "The chemistry joins a primary amine and an aldehyde through reductive amination, then removes the bridging nitrogen atom to form a carbon-carbon bond. Chemists selected 3 of 10 purification-free proposals from Google’s Gemini 4 model for testing; Molecule One’s automated lab and AI platform, Maria, planned the experiments, ran microliter-scale reactions and estimated yields."
+        },
+        {
+          "t": "p",
+          "x": "A first 384-well screen produced no final product. A revised screen of 1,728 experiments found that 37 of 96 amine-aldehyde pairs gave estimated yields above 10% under at least one set of conditions. In later one-pot bench experiments using methanol, the team isolated three products in yields of 3.9% to 20.5%."
+        },
+        {
+          "t": "p",
+          "x": "“From the perspective of process chemistry, every purification step you can avoid translates into cost savings,” says Stanisław Jastrzębski of Molecule One. UC Berkeley’s Richmond Sarpong notes the modest yields and limited substrate range remain obstacles."
+        }
+      ]
     }
   }
 }

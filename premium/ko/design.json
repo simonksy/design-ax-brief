@@ -21707,6 +21707,146 @@
           "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
         }
       ]
+    },
+    "design/adobe-meta-muse-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
+          "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
+        },
+        {
+          "t": "p",
+          "x": "Adobe가 Muse용 Adobe 통합을 내놓으며 크리에이티브 제품군 도구 네 가지를 AI 에이전트에 들였다. 출시 시점에 Adobe for Muse가 연동하는 서비스는 Express, Photoshop, Lightroom, Acrobat이다. Adobe 커넥터가 있으면 Adobe 소프트웨어로 옮겨 가지 않고 Muse 안에서 이 기능을 쓰고, 이미지와 PDFs 작업도 에이전트에게 맡긴다. 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 지금은 US 사용자만 쓸 수 있고, 다른 시장은 나중에 추가된다."
+        },
+        {
+          "t": "p",
+          "x": "Adobe는 Meta 플랫폼 연동과 함께 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 에이전틱 AI가 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓰게 된다. Copilot 기업 고객 전용인 비즈니스 계약이지만, 대형 기업용 플랫폼 두 곳이 맞물리면 해당 사용자의 시간을 크게 아낄 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Adobe는 자체 도구 Firefly를 만들면서도 여러 AI 기업과 손잡아 왔다. 올해는 ChatGPT, Claude 커넥터에 기능을 꾸준히 보탰다. 이날 발표에는 Anthropic 챗봇에서 이미지를 더 정밀하고 통제된 방식으로 편집하게 해 주는 Adobe Claude 커넥터 업데이트도 들어 있다."
+        }
+      ]
+    },
+    "design/midjourney-v9-live-preview": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "미드저니가 12월 10일 한국 시간으로 이미지 생성 모델 V9를 공개했습니다. 이번 버전에서는 프롬프트를 쓰는 동안 이미지가 미리 보입니다. 한 문장을 끝까지 써서 전송하기 전에도 지금까지 입력한 단어가 어떤 장면으로 이어지는지 볼 수 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "달라진 점은 이미지를 보며 다음 단어를 고를 수 있다는 것입니다. 가령 ‘홍학’이라는 주제를 먼저 적고 배경색과 질감을 차례로 덧붙인다면, 각 표현이 장면에 어떻게 반영되는지 살피며 문장을 다듬을 수 있습니다. 반대로 구도와 색, 화면 안에 들어갈 글자까지 미리 정해 둔 작업에는 길고 복잡한 지시를 처리하는 ‘사고 모드’를 제공합니다."
+        },
+        {
+          "t": "p",
+          "x": "미드저니가 공개한 이미지 네 장에는 V9가 서로 다른 재질과 글자를 표현한 예가 담겼습니다. 첫 번째 이미지에서는 파란 배경 앞의 홍학과 부리 가까이에 놓인 가위를 한 쌍의 사진처럼 배치했습니다. 두 번째는 얼굴 전체와 눈꺼풀을 확대한 장면을 나란히 놓아 검은 피부 위에 칠한 흰 물감의 결을 보여줍니다. 포스터 여섯 장을 모은 이미지에서는 빛바랜 인쇄물의 작은 본문 글씨부터 여러 색으로 굽이치는 굵은 제목 글자까지 살펴볼 수 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "V9에는 생성한 이미지를 수정하는 새 편집 모델과 해상도를 높이는 4K 업스케일러도 포함됐습니다. 미드저니는 과거에 구독했고 현재는 유료 구독을 이용하지 않는 계정에 V9를 체험할 수 있는 이미지 생성 25회분을 제공한다고 밝혔습니다."
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
+          "cap": "파란 배경의 홍학과 가위를 확대한 이미지"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
+          "cap": "흰 물감을 칠한 얼굴과 눈꺼풀의 질감"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
+          "cap": "서로 다른 글자체를 사용한 빈티지 포스터 여섯 장"
+        }
+      ]
+    },
+    "design/flux31-video-bfl": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. 회사는 “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라고 소개한다. 이미지, 클립, 오디오를 한 번의 요청에 묶어 소리 있는 영상을 만들고, 새 샷을 시도해도 캐릭터와 제품의 세부가 유지되도록 학습했다."
+        },
+        {
+          "t": "p",
+          "x": "새로 들어간 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 더 나아진 인물·제품 정체성 유지, 과하게 가공된 티가 없는 결과물, 더 빨라진 생성·참조·편집이다. 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 엔드포인트 하나로 처리한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
+          "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+        },
+        {
+          "t": "p",
+          "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했다. 생성 속도도 평균 모델보다 2.4× 넘게 빠르다(참조 이미지 두 장으로 5-second 720p 영상 하나를 만드는 데 28.1 s)."
+        },
+        {
+          "t": "p",
+          "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 아직 모델이 잘 다루지 못한다. FLUX 3.1 Video는 BFL API로 쓸 수 있고, 빠른 설정과 품질 설정 중에 고를 수 있다."
+        }
+      ]
+    },
+    "design/leoai-simulation-drawing-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+        },
+        {
+          "t": "p",
+          "x": "기계공학 코파일럿 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표한 데 이어 이번에 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent, 2D 도면을 만드는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+        },
+        {
+          "t": "p",
+          "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아닌 고전적 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
+          "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+        },
+        {
+          "t": "p",
+          "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 같은 기존 도구보다 낫다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌린다. 고충실도 엔지니어링 자료와 핸드북의 모범 사례도 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+        }
+      ]
+    },
+    "design/mazda-astra-crashcan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "cap": "시뮬레이션 기류에 둘러싸인 빨간 Mazda CX-5."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI의 Forward Deployed Engineers가 Mazda 공기역학 팀, 충돌 안전 팀과 손을 잡았다. 작업은 직사각형 블랭크에서 시작했다. Mazda의 설계·시뮬레이션 지침을 Codex 스킬에 담자 Astra가 Siemens NX에서 크래시 캔 형상을 스스로 탐색하고 HyperMesh로 메시를 짠 뒤 충돌 시뮬레이션을 돌렸다. 수십 차례 반복한 끝에 나온 설계는 시뮬레이션상 블랭크보다 에너지를 거의 두 배 흡수했다. 더 가벼우면서도 최대 하중 전달은 같았다."
+        },
+        {
+          "t": "p",
+          "x": "그릴과 후드 사이 패널인 페이스 어퍼에서는 Astra가 OpenFOAM 시뮬레이션으로 약 24시간 만에 국부 압력 결손을 12.8% 줄인 형상을 찾았다. 하지만 Mazda가 더 정밀한 STAR-CCM+로 검증하자 방향이 바뀐 기류가 후방 후류를 흐트러뜨려 전체 항력이 오히려 늘었다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+          "cap": "에이전트 팀이 차량 설계를 탐색하고 기류를 시뮬레이션해 그 결과를 공용 메모리 보드에 공유한다."
+        },
+        {
+          "t": "p",
+          "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
+        }
+      ]
     }
   }
 }

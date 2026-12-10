@@ -18648,6 +18648,130 @@
           "x": "CellGemma는 오픈 Apache 2.0 라이선스로 풀린다. 가중치는 Hugging Face에, 데모는 Google Colab과 Google AI Studio에 올라 있다."
         }
       ]
+    },
+    "science/google-wmo-flood-pilot": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam) 국가 기관들과 손잡고 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 검증했다. 파트너들이 하천 관측소 279곳의 과거 유량 기록을 내줬다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+          "cap": "글로벌 모델 학습에 쓴 공개 하천 관측소 약 15,000곳과 WMO 시범 지역 네 곳."
+        },
+        {
+          "t": "p",
+          "x": "모델은 전 세계 공개 유역 약 15,000곳으로 학습한 LSTM 신경망이다. 국가 유량 기록을 넣자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 뛰었다. 같은 하천망 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차를 72%(KGE)에서 89%(NSE)까지 메웠다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+          "cap": "파트너 관측소별 0-day KGE 성능 분포."
+        },
+        {
+          "t": "p",
+          "x": "체코(Czechia)에서는 리드타임 0–1일 구간에서 CHMI의 현지 운영 모델이 Google의 관측소 기반 모델을 앞섰고 7일째에는 둘이 비슷했다. Google은 파트너 의견을 받아들여 수문학 프레임워크를 오픈소스로 풀었다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 함께하는 WMO 후속 시범 사업으로 이어졌다."
+        }
+      ]
+    },
+    "science/diii-d-ml-spectroscopy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+          "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
+        },
+        {
+          "t": "p",
+          "x": "PPPL, General Atomics, Princeton University 연구진이 Main Ion Charge Exchange Recombination(MICER) 진단 장치 데이터로 DIII-D 토카막의 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 몇 시간 걸리던 분석이 몇 초로 줄어든다."
+        },
+        {
+          "t": "p",
+          "x": "지금까지 학계는 주로 탄소 불순물을 중수소 대신 분석해 왔다. 새 방식은 연료 온도와 플라스마 회전 속도를 직접 잰다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "연구팀은 진단 장치가 12년여 전 가동된 뒤의 모든 DIII-D 실험은 물론 앞으로의 실험에도 이 시스템을 적용할 계획이다. 연구 결과는 Review of Scientific Instruments에 실렸다."
+        }
+      ]
+    },
+    "science/kth-quantum-neural-operator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+          "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
+        },
+        {
+          "t": "p",
+          "x": "KTH Royal Institute of Technology 연구진이 잡음 낀 양자 계산에서 정답을 되살리는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘에 담긴 수학적 구조를 이용해 오류가 없었다면 나왔을 결과를 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습한 모델을 IBM 양자 프로세서 다섯 대에서 돌리자 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+          "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
+        },
+        {
+          "t": "p",
+          "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 본다. 연구는 Algorithms에 실렸다."
+        }
+      ]
+    },
+    "science/baylor-hippocampus-llm-attention": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+          "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진이 뇌전증 환자 10명에게 The Moth Radio Hour 팟캐스트를 약 45분간 들려주며 해마 뉴런을 하나하나 기록했다."
+        },
+        {
+          "t": "p",
+          "x": "뉴런은 단어의 의미와 절 안에서 단어가 놓인 위치를 함께 부호화했다. 한 단어에 뉴런이 보인 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 값이었다. 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+          "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
+        },
+        {
+          "t": "p",
+          "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸지도 모른다고 본다. 연구는 Nature Human Behaviour에 실렸다."
+        }
+      ]
+    },
+    "science/science-molecule-one-gemini-coupling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google DeepMind와 Molecule One 연구진이 인공지능과 실험실 로봇으로 중간 정제 단계 없이 탄소-탄소 결합을 만드는 방법을 개발했다. 결과는 두 회사가 Nov. 30에 공개한 ChemRxiv 프리프린트에 담겼고, 아직 동료 심사는 거치지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+          "cap": "Molecule One의 Maria Lab에서 Opentrons OT-2 피펫팅 로봇이 화학 반응을 준비한다. 제공: Molecule One"
+        },
+        {
+          "t": "p",
+          "x": "반응은 환원적 아민화로 일차 아민과 알데하이드를 잇고, 다리 역할을 하던 질소 원자를 떼어 내 탄소-탄소 결합을 만든다. 화학자들은 Google의 Gemini 4 모델이 내놓은 정제가 필요 없는 제안 10건 가운데 3건을 골라 시험했다. 실험 설계는 Molecule One의 자동화 실험실이자 AI 플랫폼인 Maria가 맡았고, 마이크로리터 규모로 반응을 돌려 수율까지 추정했다."
+        },
+        {
+          "t": "p",
+          "x": "첫 384-well 스크리닝에서는 최종 생성물이 나오지 않았다. 수정한 1,728건 실험 스크리닝에서는 아민-알데하이드 쌍 96개 중 37개가 적어도 한 가지 조건에서 추정 수율 10%를 넘겼다. 이어 메탄올을 쓴 원팟 벤치 실험에서 생성물 세 가지를 3.9%에서 20.5%의 수율로 분리했다."
+        },
+        {
+          "t": "p",
+          "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
+        }
+      ]
     }
   }
 }

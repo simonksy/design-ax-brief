@@ -13820,6 +13820,87 @@
           "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
         }
       ]
+    },
+    "movies/equity-fry-personality-rights": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+        },
+        {
+          "t": "p",
+          "x": "Sir Stephen Fry出演了Equity的一段新视频，呼吁政府修改法律、遏制AI滥用。这部社交媒体短片是我们争取新“人格权”运动的一部分，旨在保护表演者和公众免受数字复制品侵害。"
+        },
+        {
+          "t": "p",
+          "x": "参与视频的还有喜剧演员Ben Miller、演员兼导演Freddie Fox、演员Chipo Chung、演员兼Equity理事Roshani Abbey，以及演员兼Equity主席Lynda Rooke。"
+        },
+        {
+          "t": "p",
+          "x": "视频开头，Sir Stephen说：“在AI的世界里，我们必须保护自己免遭大型科技公司的窃取。”他接着说：“眼下，AI公司可以拿走你的声音或肖像来制作数字复制品，几乎可以随心所欲地使用——既不经你同意，也不付你报酬。”"
+        },
+        {
+          "t": "p",
+          "x": "政府已承诺就此问题征求意见，但尚未确定时间表。人格权有时也称形象权，将保护一个人独特的外貌、声音、举止和动作：其中的财产权让职业表演者可以授权他人使用自己的形象，人身权利则让每个人都能反对未经授权的数字复制品。"
+        },
+        {
+          "t": "p",
+          "x": "我们呼吁大家给自己选区的MP发邮件，请他们支持引入人格权。"
+        }
+      ]
+    },
+    "movies/fxguide-nichols-gaussian-splats": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "WjTeUQDNTuk"
+        },
+        {
+          "t": "p",
+          "x": "高斯泼溅（Gaussian splats）已迅速成为视觉特效领域颇为引人关注的技术之一，但它们离投入实际制作还有多远？又能为电影人带来哪些机会？"
+        },
+        {
+          "t": "p",
+          "x": "在本期fxpodcast中，Mike Seymour与Chaos特别项目总监Chris Nichols对谈，结合Nichols开发其独立西部长片《June, July》的经历，探讨高斯泼溅在虚拟制片中的实际应用。"
+        },
+        {
+          "t": "p",
+          "x": "章节包括：大型制作中的高斯泼溅、在高斯泼溅上调整光照、NeRFs与高斯泼溅之比、4D泼溅、AI可以在其中发挥什么作用，以及高斯泼溅是否已可投入制作。"
+        }
+      ]
+    },
+    "movies/stanislavsky-bekmambetov-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+          "cap": "Stanislavsky"
+        },
+        {
+          "t": "p",
+          "x": "导演Timur Bekmambetov（Searching）打造的AI电影制作平台Stanislavsky现已向公众开放。"
+        },
+        {
+          "t": "p",
+          "x": "过去九个月，Stanislavsky一直处于非公开测试阶段。公司表示，多家Hollywood制片厂和资深电影从业者使用过该平台，其中包括美术指导John Myhre（Chicago）。"
+        },
+        {
+          "t": "p",
+          "x": "Stanislavsky目前以邀请制向电影行业专业人士开放。每位成员都会获得可分享给同行的邀请名额。专业人士也可以通过平台官网申请使用。"
+        },
+        {
+          "t": "p",
+          "x": "团队上传剧本后，Stanislavsky会将其拆解为场景、角色和地点，并为各个制作环节生成简报。随后，剧组每位成员都可以在虚拟环境中实现自己的工作。项目还可导出至Adobe Premiere Pro、DaVinci Resolve和Final Cut Pro等行业标准剪辑软件。"
+        },
+        {
+          "t": "p",
+          "x": "“我相信电影是一门集体艺术。我们大多数人投身电影，是因为热爱一起拍电影。”Bekmambetov在声明中说。"
+        },
+        {
+          "t": "p",
+          "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
+        }
+      ]
     }
   }
 }

@@ -1,353 +1,313 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "music",
   "cards": [
     {
-      "id": "music-anthropic-amended-complaint",
+      "id": "landr-fairtrade-anydistributor",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
-      "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
-      "mini_headline": "출판사, Claude 출력 인용",
+      "headline": "LANDR AI 라이선스\n유통사 상관없이 연다",
+      "body": "LANDR가 유통사와 상관없이 AI 학습 라이선스를 열고 곡당 $10을 먼저 준다.",
+      "mini_headline": "LANDR, AI 라이선스 문을 활짝 열다",
       "tool": "Music",
       "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/",
+      "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+            "t": "p",
+            "x": "LANDR는 오늘 Fair Trade AI Access를 출시한다고 밝히고, 옵트인(opt-in) 방식 AI 라이선스 프로그램을 유통사와 상관없이 독립 아티스트에게 열었다. 아티스트는 돈을 내지 않고 이미 발매한 음악을 제출할 수 있다. 음악 소유권은 그대로 지키면서 적격 트랙마다 LANDR에서 $10 선급금을 받는다. 이 선급금은 나중에 AI 라이선스 수익 몫에서 회수된다."
           },
           {
             "t": "p",
-            "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 낸 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei의 직접 저작권 침해 책임을 다시 묻겠다는 것이다."
+            "x": "Fair Trade AI에 가입한 LANDR 아티스트는 30,000명이 넘는다. 어떤 녹음을 낼지는 아티스트가 직접 고른다. LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거두고, 그중 아티스트 몫을 나눠 준다."
           },
           {
             "t": "p",
-            "x": "Eumi K. Lee 판사는 11월 4일 이 청구를 기각하면서 수정을 허용했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
+            "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 나눠 갖는다. 가입은 무료이고 LANDR Distribution 구독도 필요 없다. 지금 쓰는 유통 방식도 그대로 둘 수 있다."
           },
           {
             "t": "p",
-            "x": "113쪽짜리 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 내세운다. Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid를 출력한 사례가 여기 담겼다. 그 소송이 제기된 뒤에도 Claude가 출판사들의 가사를 생성한 사례는 최소 93건이다."
+            "x": "대상은 녹음과 그 바탕이 된 작곡을 아티스트가 모두 100% 소유하고 관리하는 트랙뿐이다. 선급금을 받았다면 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록해 둬야 한다."
           },
           {
             "t": "p",
-            "x": "소장은 OpenAI 소송에서 봉인이 풀린 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다는 주장도 담았다."
-          },
-          {
-            "t": "p",
-            "x": "Anthropic, Amodei, Mann의 답변 기한은 2027년 1월 11일이다."
+            "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Publishers cite Claude outputs\nin amended Anthropic suit",
-          "body": "Publishers' amended complaint now cites specific Claude lyric outputs and again targets CEO Dario Amodei.",
-          "mini_headline": "Publishers cite Claude outputs",
+          "headline": "LANDR opens Fair Trade AI\nto artists on any distributor",
+          "body": "LANDR now lets artists on any distributor license tracks for AI training, paying a $10 advance per eligible track.",
+          "mini_headline": "LANDR opens AI licensing to all",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+                "t": "p",
+                "x": "LANDR today announced the launch of Fair Trade AI Access, opening its opt-in AI licensing program to independent artists regardless of their distributor. Artists can participate at no cost, submit music they've already released and receive a $10 recoupable advance from LANDR per eligible track against their share of AI licensing revenue, while retaining full ownership of their music."
               },
               {
                 "t": "p",
-                "x": "Universal Music Publishing Group, Concord and ABKCO filed a third amended complaint on Friday (December 4) in the US District Court for the Northern District of California in their second copyright lawsuit against Anthropic, seeking to reinstate a direct copyright infringement claim against CEO Dario Amodei."
+                "x": "More than 30,000 LANDR artists have signed up for Fair Trade AI. Artists choose which eligible recordings to submit, while LANDR negotiates licensing agreements with AI developers such as ElevenLabs, collects revenue and distributes the artists' share."
               },
               {
                 "t": "p",
-                "x": "Judge Eumi K. Lee dismissed that claim with leave to amend on November 4, and wrote on November 6: “Yet Publishers have not alleged a single instance of any of the 20,517 works at issue in this case being reproduced as a Claude output.”"
+                "x": "Participants collectively share in 25% of net AI licensing revenue received by LANDR, join for free with no LANDR Distribution subscription required, and keep their current distribution unchanged."
               },
               {
                 "t": "p",
-                "x": "The 113-page complaint now points to Claude records from “Concord I” showing outputs of Elton John’s Bennie and the Jets “nearly word for word” and Sam Cooke’s Cupid, and at least 93 instances of Claude producing the publishers’ lyrics after that suit was filed."
+                "x": "Eligibility is limited to tracks where the artist owns and controls 100% of both the recording and the underlying composition. Artists who accept an advance must keep the recordings enrolled until it is recouped or for up to 24 months, whichever comes first."
               },
               {
                 "t": "p",
-                "x": "It also cites unsealed documents from the OpenAI litigation alleging Amodei and co-founder Benjamin Mann torrented pirated content from LibGen, and alleges Claude system prompts instruct it to “[n]ever apologize or admit to any copyright infringement.”"
-              },
-              {
-                "t": "p",
-                "x": "Anthropic, Amodei and Mann must respond by January 11, 2027."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
-          "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
-          "mini_headline": "출판사, Claude 출력 인용",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 낸 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei의 직접 저작권 침해 책임을 다시 묻겠다는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "Eumi K. Lee 판사는 11월 4일 이 청구를 기각하면서 수정을 허용했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "113쪽짜리 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 내세운다. Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid를 출력한 사례가 여기 담겼다. 그 소송이 제기된 뒤에도 Claude가 출판사들의 가사를 생성한 사례는 최소 93건이다."
-              },
-              {
-                "t": "p",
-                "x": "소장은 OpenAI 소송에서 봉인이 풀린 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다는 주장도 담았다."
-              },
-              {
-                "t": "p",
-                "x": "Anthropic, Amodei, Mann의 답변 기한은 2027년 1월 11일이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "出版社、Claude出力指摘\nAnthropic修正訴状",
-          "body": "修正訴状はClaudeの歌詞出力を挙げ、CEOのDario Amodeiを再び標的にした。",
-          "mini_headline": "出版社がClaude出力を引用",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
-              },
-              {
-                "t": "p",
-                "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
-              },
-              {
-                "t": "p",
-                "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
-              },
-              {
-                "t": "p",
-                "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
-              },
-              {
-                "t": "p",
-                "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "出版商援引Claude输出\n修订Anthropic诉状",
-          "body": "出版商修订诉状援引Claude歌词输出，并再次将矛头指向CEO Dario Amodei。",
-          "mini_headline": "出版商援引Claude输出",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Universal Music Publishing Group、Concord和ABKCO于周五（12月4日）在针对Anthropic的第二起版权诉讼中，向US加利福尼亚北区联邦地区法院提交了第三次修订起诉书，寻求恢复对CEO Dario Amodei的直接版权侵权索赔。"
-              },
-              {
-                "t": "p",
-                "x": "法官Eumi K. Lee于11月4日驳回该索赔并准许修改，并在11月6日写道：“然而，出版商并未指控本案涉及的20,517部作品中有任何一部作为Claude输出被复制的单一实例。”"
-              },
-              {
-                "t": "p",
-                "x": "这份113页的起诉书援引了“Concord I”案中的Claude记录，显示其“几乎逐字逐句”输出了Elton John的Bennie and the Jets以及Sam Cooke的Cupid，并指出在该案起诉后，Claude至少有93次生成了出版商的歌词。"
-              },
-              {
-                "t": "p",
-                "x": "起诉书还援引OpenAI诉讼中解封的文件，指控Amodei与联合创始人Benjamin Mann通过种子下载了来自LibGen的盗版内容，并称Claude的系统提示要求其“[绝]不道歉或承认任何版权侵权”。"
-              },
-              {
-                "t": "p",
-                "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
+                "x": "“We believe independent artists should be significant economic participants in the development of AI,” said Pascal Pilon, Co-Founder and CEO of LANDR."
               }
             ]
           }
         },
         "es": {
-          "headline": "Las editoriales citan a Claude\nen demanda enmendada a Anthropic",
-          "body": "La demanda enmendada de las editoriales cita letras concretas de Claude y vuelve a apuntar al CEO Dario Amodei.",
-          "mini_headline": "Las editoriales citan a Claude",
+          "headline": "LANDR abre Fair Trade AI\na artistas de toda distribuidora",
+          "body": "LANDR deja que artistas de cualquier distribuidora licencien temas para entrenar AI, con $10 de anticipo por tema.",
+          "mini_headline": "LANDR abre las licencias de AI a todos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+                "t": "p",
+                "x": "LANDR anunció hoy el lanzamiento de Fair Trade AI Access, que abre su programa opt-in de licencias de AI a artistas independientes sin importar su distribuidora. Los artistas pueden participar sin coste, enviar música ya publicada y recibir de LANDR un anticipo recuperable de $10 por cada tema elegible, a cuenta de su parte de los ingresos por licencias de AI, sin perder la plena propiedad de su música."
               },
               {
                 "t": "p",
-                "x": "Universal Music Publishing Group, Concord y ABKCO presentaron el viernes (4 de diciembre) una tercera demanda enmendada ante el tribunal federal de distrito (US District Court) del Distrito Norte de California, en su segunda demanda por derechos de autor contra Anthropic, con la que buscan restablecer una reclamación por infracción directa de derechos de autor contra el CEO Dario Amodei."
+                "x": "Más de 30,000 artistas de LANDR se han inscrito en Fair Trade AI. Los artistas eligen qué grabaciones elegibles envían, mientras LANDR negocia acuerdos de licencia con desarrolladores de AI como ElevenLabs, cobra los ingresos y reparte la parte que corresponde a los artistas."
               },
               {
                 "t": "p",
-                "x": "La jueza Eumi K. Lee desestimó esa reclamación el 4 de noviembre, con permiso para enmendarla, y escribió el 6 de noviembre: “Sin embargo, las editoriales no han alegado un solo caso en que alguna de las 20,517 obras en cuestión en este caso se haya reproducido como una respuesta de Claude”."
+                "x": "Los participantes se reparten de forma colectiva el 25% de los ingresos netos por licencias de AI que recibe LANDR, se unen gratis sin necesidad de suscribirse a LANDR Distribution y mantienen su distribución actual sin cambios."
               },
               {
                 "t": "p",
-                "x": "La demanda de 113 páginas señala ahora registros de Claude de “Concord I” que muestran respuestas con Bennie and the Jets de Elton John “casi palabra por palabra” y Cupid de Sam Cooke, y al menos 93 casos en que Claude produjo letras de las editoriales después de presentarse esa demanda."
+                "x": "Solo son elegibles los temas cuya grabación y composición subyacente sean propiedad del artista y estén controladas por él al 100%. Quienes acepten un anticipo deben mantener las grabaciones inscritas hasta recuperarlo o durante un máximo de 24 meses, lo que ocurra primero."
               },
               {
                 "t": "p",
-                "x": "También cita documentos desclasificados del litigio de OpenAI que alegan que Amodei y el cofundador Benjamin Mann descargaron mediante torrent contenido pirateado de LibGen, y sostiene que las instrucciones de sistema de Claude le ordenan “[n]unca disculparse ni admitir ninguna infracción de derechos de autor”."
+                "x": "«Creemos que los artistas independientes deben ser participantes económicos relevantes en el desarrollo de la AI», afirmó Pascal Pilon, Co-Founder y CEO de LANDR."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "LANDR AI 라이선스\n유통사 상관없이 연다",
+          "body": "LANDR가 유통사와 상관없이 AI 학습 라이선스를 열고 곡당 $10을 먼저 준다.",
+          "mini_headline": "LANDR, AI 라이선스 문을 활짝 열다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "LANDR는 오늘 Fair Trade AI Access를 출시한다고 밝히고, 옵트인(opt-in) 방식 AI 라이선스 프로그램을 유통사와 상관없이 독립 아티스트에게 열었다. 아티스트는 돈을 내지 않고 이미 발매한 음악을 제출할 수 있다. 음악 소유권은 그대로 지키면서 적격 트랙마다 LANDR에서 $10 선급금을 받는다. 이 선급금은 나중에 AI 라이선스 수익 몫에서 회수된다."
               },
               {
                 "t": "p",
-                "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
+                "x": "Fair Trade AI에 가입한 LANDR 아티스트는 30,000명이 넘는다. 어떤 녹음을 낼지는 아티스트가 직접 고른다. LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거두고, 그중 아티스트 몫을 나눠 준다."
+              },
+              {
+                "t": "p",
+                "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 나눠 갖는다. 가입은 무료이고 LANDR Distribution 구독도 필요 없다. 지금 쓰는 유통 방식도 그대로 둘 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "대상은 녹음과 그 바탕이 된 작곡을 아티스트가 모두 100% 소유하고 관리하는 트랙뿐이다. 선급금을 받았다면 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록해 둬야 한다."
+              },
+              {
+                "t": "p",
+                "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "LANDRのAI学習許諾\n配信会社を問わず開放",
+          "body": "LANDRは配信会社を問わずAI学習用ライセンスを開放し、対象曲ごとに$10を前払いする。",
+          "mini_headline": "LANDR、AIライセンスを全面開放",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "LANDRは本日、Fair Trade AI Accessの開始を発表し、オプトイン（opt-in）型のAIライセンスプログラムを配信会社を問わず独立系アーティストに開放した。アーティストは無料で参加でき、すでにリリースした楽曲を提出できる。楽曲の所有権を完全に保持したまま、対象トラックごとにAIライセンス収益の取り分から回収される$10の前払い金をLANDRから受け取る。"
+              },
+              {
+                "t": "p",
+                "x": "Fair Trade AIには30,000人を超えるLANDRのアーティストが登録している。アーティストは提出する対象録音を選び、LANDRはElevenLabsなどのAI開発企業とライセンス契約を交渉し、収益を回収してアーティストの取り分を分配する。"
+              },
+              {
+                "t": "p",
+                "x": "参加者はLANDRが受け取るAIライセンス純収益の25%を共同で分け合う。LANDR Distributionへの加入は不要で無料で参加でき、現在の配信体制もそのまま維持される。"
+              },
+              {
+                "t": "p",
+                "x": "対象は、アーティストが録音とその基となる作曲の両方を100%所有・管理するトラックに限られる。前払い金を受け取ったアーティストは、前払い金が回収されるまで、または最長24カ月のいずれか早い方まで、録音の登録を続けなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "LANDRの共同創業者（co-founder）兼CEOであるPascal Pilonは「独立系アーティストはAIの発展において重要な経済的参加者であるべきだと考えている」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "LANDR的AI授权计划\n向所有发行商的艺人开放",
+          "body": "LANDR向任何发行商旗下艺人开放AI训练授权，每首合格曲目预付$10。",
+          "mini_headline": "LANDR全面开放AI授权",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "LANDR今天宣布推出Fair Trade AI Access，将其自愿加入（opt-in）的AI授权计划向独立艺人开放，不论其使用哪家发行商。艺人可免费参与，提交已发行的音乐，并在完全保留音乐所有权的同时，每首合格曲目从LANDR获得$10预付款，该款项将从其AI授权收入分成中扣回。"
+              },
+              {
+                "t": "p",
+                "x": "已有超过30,000名LANDR艺人加入Fair Trade AI。艺人自行选择提交哪些合格录音，LANDR则与ElevenLabs等AI开发商谈判授权协议、收取收入并分配艺人应得的份额。"
+              },
+              {
+                "t": "p",
+                "x": "参与者共同分享LANDR所获AI授权净收入的25%，无需订阅LANDR Distribution即可免费加入，现有发行安排也保持不变。"
+              },
+              {
+                "t": "p",
+                "x": "参与资格仅限艺人对录音及其所依据的词曲作品均拥有并控制100%权利的曲目。接受预付款的艺人须让录音保持登记状态，直至预付款扣回或最长24个月，以先到者为准。"
+              },
+              {
+                "t": "p",
+                "x": "LANDR联合创始人（co-founder）兼CEO Pascal Pilon表示：“我们相信，独立艺人应当成为AI发展中重要的经济参与者。”"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Claude 출력물 인용한\nAnthropic 수정소장",
-          "body": "소장은 Claude 가사 출력을 들어 CEO Dario Amodei를 또 겨냥했다.",
-          "mini_headline": "출판사, Claude 출력 인용",
+        "es": {
+          "headline": "LANDR abre Fair Trade AI\na artistas de toda distribuidora",
+          "body": "LANDR deja que artistas de cualquier distribuidora licencien temas para entrenar AI, con $10 de anticipo por tema.",
+          "mini_headline": "LANDR abre las licencias de AI a todos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+                "t": "p",
+                "x": "LANDR anunció hoy el lanzamiento de Fair Trade AI Access, que abre su programa opt-in de licencias de AI a artistas independientes sin importar su distribuidora. Los artistas pueden participar sin coste, enviar música ya publicada y recibir de LANDR un anticipo recuperable de $10 por cada tema elegible, a cuenta de su parte de los ingresos por licencias de AI, sin perder la plena propiedad de su música."
               },
               {
                 "t": "p",
-                "x": "Universal Music Publishing Group, Concord, ABKCO는 금요일(12월 4일) US 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 한 두 번째 저작권 소송의 세 번째 수정 소장을 냈다. CEO Dario Amodei에 대한 직접 저작권 침해 청구를 되살리려는 것이다."
+                "x": "Más de 30,000 artistas de LANDR se han inscrito en Fair Trade AI. Los artistas eligen qué grabaciones elegibles envían, mientras LANDR negocia acuerdos de licencia con desarrolladores de AI como ElevenLabs, cobra los ingresos y reparte la parte que corresponde a los artistas."
               },
               {
                 "t": "p",
-                "x": "Eumi K. Lee 판사는 11월 4일 수정을 허용하는 조건으로 이 청구를 기각했고, 11월 6일에는 “그러나 출판사들은 이 사건에서 쟁점이 된 20,517개 저작물 중 어느 하나라도 Claude 출력물로 복제된 사례를 단 한 건도 주장하지 않았다”고 썼다."
+                "x": "Los participantes se reparten de forma colectiva el 25% de los ingresos netos por licencias de AI que recibe LANDR, se unen gratis sin necesidad de suscribirse a LANDR Distribution y mantienen su distribución actual sin cambios."
               },
               {
                 "t": "p",
-                "x": "113쪽 분량의 이번 소장은 “Concord I” 사건의 Claude 기록을 근거로 든다. 이 기록에는 Elton John의 Bennie and the Jets를 “거의 한 단어도 다르지 않게” 출력한 사례와 Sam Cooke의 Cupid 출력 사례가 담겼고, 그 소송 제기 이후 Claude가 출판사들의 가사를 생성한 사례도 최소 93건에 이른다."
+                "x": "Solo son elegibles los temas cuya grabación y composición subyacente sean propiedad del artista y estén controladas por él al 100%. Quienes acepten un anticipo deben mantener las grabaciones inscritas hasta recuperarlo o durante un máximo de 24 meses, lo que ocurra primero."
               },
               {
                 "t": "p",
-                "x": "소장은 OpenAI 소송에서 봉인 해제된 문서를 인용해 Amodei와 공동창업자 Benjamin Mann이 LibGen에서 불법 복제 콘텐츠를 토렌트로 내려받았다고 주장한다. 또 Claude 시스템 프롬프트가 “어떤 저작권 침해에 대해서도 [절]대 사과하거나 인정하지 말라”고 지시한다고 주장한다."
+                "x": "«Creemos que los artistas independientes deben ser participantes económicos relevantes en el desarrollo de la AI», afirmó Pascal Pilon, Co-Founder y CEO de LANDR."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "LANDR AI 라이선스\n모든 유통사에 개방",
+          "body": "LANDR는 유통사 무관 AI 학습 라이선스를 열고 곡당 $10을 선지급한다.",
+          "mini_headline": "LANDR, AI 라이선스 전면 개방",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "LANDR는 오늘 Fair Trade AI Access 출시를 발표하고, 옵트인(opt-in) 방식의 AI 라이선스 프로그램을 유통사와 관계없이 독립 아티스트에게 개방했다. 아티스트는 비용 없이 참여해 이미 발매한 음악을 제출할 수 있고, 음악 소유권을 온전히 유지하면서 적격 트랙마다 AI 라이선스 수익 몫에서 회수되는 $10 선급금을 LANDR로부터 받는다."
               },
               {
                 "t": "p",
-                "x": "Anthropic, Amodei, Mann은 2027년 1월 11일까지 답변해야 한다."
+                "x": "Fair Trade AI에는 30,000명이 넘는 LANDR 아티스트가 가입했다. 아티스트는 제출할 적격 녹음을 직접 고르고, LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거둔 뒤 아티스트 몫을 분배한다."
+              },
+              {
+                "t": "p",
+                "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 함께 나눈다. LANDR Distribution 구독 없이 무료로 가입할 수 있고, 기존 유통 방식도 그대로 유지된다."
+              },
+              {
+                "t": "p",
+                "x": "대상은 아티스트가 녹음과 그 바탕이 되는 작곡을 모두 100% 소유하고 관리하는 트랙으로 한정된다. 선급금을 받은 아티스트는 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록 상태로 유지해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "出版社、Claude出力指摘\nAnthropic修正訴状",
-          "body": "修正訴状はClaudeの歌詞出力を挙げ、CEOのDario Amodeiを再び標的にした。",
-          "mini_headline": "出版社がClaude出力を引用",
+          "headline": "LANDRのAI学習許諾\n配信会社を問わず開放",
+          "body": "LANDRは配信会社を問わずAI学習用ライセンスを開放し、対象曲ごとに$10を前払いする。",
+          "mini_headline": "LANDR、AIライセンスを全面開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+                "t": "p",
+                "x": "LANDRは本日、Fair Trade AI Accessの開始を発表し、オプトイン（opt-in）型のAIライセンスプログラムを配信会社を問わず独立系アーティストに開放した。アーティストは無料で参加でき、すでにリリースした楽曲を提出できる。楽曲の所有権を完全に保持したまま、対象トラックごとにAIライセンス収益の取り分から回収される$10の前払い金をLANDRから受け取る。"
               },
               {
                 "t": "p",
-                "x": "Universal Music Publishing Group、Concord、ABKCOは金曜日(12月4日)、Anthropicを相手取った二件目の著作権訴訟で、カリフォルニア北部地区のUS連邦地方裁判所に三度目の修正訴状を提出した。CEOのDario Amodeiに対する直接的な著作権侵害の請求を復活させる狙いだ。"
+                "x": "Fair Trade AIには30,000人を超えるLANDRのアーティストが登録している。アーティストは提出する対象録音を選び、LANDRはElevenLabsなどのAI開発企業とライセンス契約を交渉し、収益を回収してアーティストの取り分を分配する。"
               },
               {
                 "t": "p",
-                "x": "Eumi K. Lee判事は11月4日、修正を認めたうえでこの請求を棄却し、11月6日には「しかし出版社側は、本件で争点となっている20,517件の作品のいずれかがClaudeの出力として複製された事例を一件も主張していない」と記した。"
+                "x": "参加者はLANDRが受け取るAIライセンス純収益の25%を共同で分け合う。LANDR Distributionへの加入は不要で無料で参加でき、現在の配信体制もそのまま維持される。"
               },
               {
                 "t": "p",
-                "x": "113ページに及ぶ今回の訴状は「Concord I」のClaude記録を挙げる。そこにはElton JohnのBennie and the Jetsを「ほぼ一語一句そのまま」出力した例やSam CookeのCupidの出力が含まれ、同訴訟の提起後にClaudeが出版社の歌詞を生成した例も少なくとも93件あるという。"
+                "x": "対象は、アーティストが録音とその基となる作曲の両方を100%所有・管理するトラックに限られる。前払い金を受け取ったアーティストは、前払い金が回収されるまで、または最長24カ月のいずれか早い方まで、録音の登録を続けなければならない。"
               },
               {
                 "t": "p",
-                "x": "さらにOpenAI訴訟で開示された文書を引用し、Amodeiと共同創業者Benjamin MannがLibGenから海賊版コンテンツをトレントで入手したと主張する。Claudeのシステムプロンプトが「いかなる著作権侵害についても[決]して謝罪せず、認めるな」と指示しているとも主張している。"
-              },
-              {
-                "t": "p",
-                "x": "Anthropic、Amodei、Mannは2027年1月11日までに回答しなければならない。"
+                "x": "LANDRの共同創業者（co-founder）兼CEOであるPascal Pilonは「独立系アーティストはAIの発展において重要な経済的参加者であるべきだと考えている」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "出版商援引Claude输出\n修订Anthropic诉状",
-          "body": "出版商修订诉状援引Claude歌词输出，并再次将矛头指向CEO Dario Amodei。",
-          "mini_headline": "出版商援引Claude输出",
+          "headline": "LANDR的AI授权计划\n向所有发行商的艺人开放",
+          "body": "LANDR向任何发行商旗下艺人开放AI训练授权，每首合格曲目预付$10。",
+          "mini_headline": "LANDR全面开放AI授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+                "t": "p",
+                "x": "LANDR今天宣布推出Fair Trade AI Access，将其自愿加入（opt-in）的AI授权计划向独立艺人开放，不论其使用哪家发行商。艺人可免费参与，提交已发行的音乐，并在完全保留音乐所有权的同时，每首合格曲目从LANDR获得$10预付款，该款项将从其AI授权收入分成中扣回。"
               },
               {
                 "t": "p",
-                "x": "Universal Music Publishing Group、Concord和ABKCO于周五（12月4日）在针对Anthropic的第二起版权诉讼中，向US加利福尼亚北区联邦地区法院提交了第三次修订起诉书，寻求恢复对CEO Dario Amodei的直接版权侵权索赔。"
+                "x": "已有超过30,000名LANDR艺人加入Fair Trade AI。艺人自行选择提交哪些合格录音，LANDR则与ElevenLabs等AI开发商谈判授权协议、收取收入并分配艺人应得的份额。"
               },
               {
                 "t": "p",
-                "x": "法官Eumi K. Lee于11月4日驳回该索赔并准许修改，并在11月6日写道：“然而，出版商并未指控本案涉及的20,517部作品中有任何一部作为Claude输出被复制的单一实例。”"
+                "x": "参与者共同分享LANDR所获AI授权净收入的25%，无需订阅LANDR Distribution即可免费加入，现有发行安排也保持不变。"
               },
               {
                 "t": "p",
-                "x": "这份113页的起诉书援引了“Concord I”案中的Claude记录，显示其“几乎逐字逐句”输出了Elton John的Bennie and the Jets以及Sam Cooke的Cupid，并指出在该案起诉后，Claude至少有93次生成了出版商的歌词。"
+                "x": "参与资格仅限艺人对录音及其所依据的词曲作品均拥有并控制100%权利的曲目。接受预付款的艺人须让录音保持登记状态，直至预付款扣回或最长24个月，以先到者为准。"
               },
               {
                 "t": "p",
-                "x": "起诉书还援引OpenAI诉讼中解封的文件，指控Amodei与联合创始人Benjamin Mann通过种子下载了来自LibGen的盗版内容，并称Claude的系统提示要求其“[绝]不道歉或承认任何版权侵权”。"
-              },
-              {
-                "t": "p",
-                "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Las editoriales citan a Claude\nen demanda enmendada a Anthropic",
-          "body": "La demanda enmendada de las editoriales cita letras concretas de Claude y vuelve a apuntar al CEO Dario Amodei.",
-          "mini_headline": "Las editoriales citan a Claude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Universal Music Publishing Group, Concord y ABKCO presentaron el viernes (4 de diciembre) una tercera demanda enmendada ante el tribunal federal de distrito (US District Court) del Distrito Norte de California, en su segunda demanda por derechos de autor contra Anthropic, con la que buscan restablecer una reclamación por infracción directa de derechos de autor contra el CEO Dario Amodei."
-              },
-              {
-                "t": "p",
-                "x": "La jueza Eumi K. Lee desestimó esa reclamación el 4 de noviembre, con permiso para enmendarla, y escribió el 6 de noviembre: “Sin embargo, las editoriales no han alegado un solo caso en que alguna de las 20,517 obras en cuestión en este caso se haya reproducido como una respuesta de Claude”."
-              },
-              {
-                "t": "p",
-                "x": "La demanda de 113 páginas señala ahora registros de Claude de “Concord I” que muestran respuestas con Bennie and the Jets de Elton John “casi palabra por palabra” y Cupid de Sam Cooke, y al menos 93 casos en que Claude produjo letras de las editoriales después de presentarse esa demanda."
-              },
-              {
-                "t": "p",
-                "x": "También cita documentos desclasificados del litigio de OpenAI que alegan que Amodei y el cofundador Benjamin Mann descargaron mediante torrent contenido pirateado de LibGen, y sostiene que las instrucciones de sistema de Claude le ordenan “[n]unca disculparse ni admitir ninguna infracción de derechos de autor”."
-              },
-              {
-                "t": "p",
-                "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
+                "x": "LANDR联合创始人（co-founder）兼CEO Pascal Pilon表示：“我们相信，独立艺人应当成为AI发展中重要的经济参与者。”"
               }
             ]
           }
@@ -355,15 +315,15 @@
       }
     },
     {
-      "id": "music-neutune-rbw-mixaudio",
+      "id": "nz-aotearoa-charts-aiban",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
-      "body": "RBW·DSP Media가 생성·재생마다 권리료를 주는 MixAudio에 합류했다.",
-      "mini_headline": "Neutune, RBW 카탈로그 라이선스",
+      "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
+      "body": "뉴질랜드 차트도 ARIA를 따라 12월 14일부터 완전 AI 생성곡을 뺀다.",
+      "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
       "tool": "Music",
-      "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
+      "source": "Far Out Magazine",
+      "url": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -371,197 +331,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+            "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
           },
           {
             "t": "p",
-            "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
+            "x": "뉴질랜드가 호주에 이어 Official Aotearoa Music Charts에 새 자격 규정을 들이고 AI 음악을 전면 금지한다. 12월 14일 시행되는 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
           },
           {
             "t": "p",
-            "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬이 이들의 음악을 리믹스할 수 있게 된다. 권리자는 “생성 순간에” 식별돼 크레디트를 받는다. 대가는 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 또 한 번 돌아간다."
+            "x": "창작 과정에 인공지능 요소를 쓰는 것까지 막지는 않는다. 인간의 창작 요소를 실질적으로 압도하지만 않으면 된다. 출품곡은 관련 법을 지켜야 하고 스트리밍이나 차트 조작 우려도 없어야 한다."
           },
           {
             "t": "p",
-            "x": "Neutune은 35,000곡 이상의 권리를 가진 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
+            "x": "자격 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 그러면 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. Aotearoa Music Awards 후보 자격도 잃는다."
           },
           {
             "t": "p",
-            "x": "musicDNA는 트랙 전체를 인간 제작, AI-generated, 하이브리드로 나눈다. 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 가려낸다는 게 Neutune의 주장이다."
+            "x": "ARIA는 올해 8월 세계 음반업계가 내세운 원칙에 맞춰 Code of Practice를 고쳤다. Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡에 오른 일도 이 결정에 어느 정도 영향을 줬다."
           },
           {
             "t": "p",
-            "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
+            "x": "Tidal도 최근 AI 생성(AI-generated) 곡을 금지하고 지금 시스템에 있는 29 million 곡을 모두 지우겠다고 발표했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Neutune signs RBW catalogs\nfor licensed AI remixes",
-          "body": "RBW and DSP Media catalogs join MixAudio, which credits and pays rights holders at generation and on streams.",
-          "mini_headline": "Neutune licenses RBW catalogs",
+          "headline": "New Zealand follows Australia\nin barring AI music from charts",
+          "body": "New Zealand's official charts will bar fully AI-generated music from December 14, following ARIA's ban in Australia.",
+          "mini_headline": "New Zealand charts bar AI music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Lee Soo-man-backed AI music company Neutune has signed a licensing agreement with K-pop company RBW, bringing the catalogs of RBW and its affiliated labels, including DSP Media, to MixAudio, Neutune’s licensed AI remix platform."
+                "x": "New Zealand is following in Australia's footsteps and has decided to introduce new eligibility rules for the Official Aotearoa Music Charts, which altogether ban AI music. Under the new rules, which will take effect from December 14th, fully AI-generated recordings will be prevented from appearing on the New Zealand charts."
               },
               {
                 "t": "p",
-                "x": "Fans of MAMAMOO, OH MY GIRL, KARD and ONEWE will be able to remix their music. Rights holders are identified and credited “at the moment of generation,” and paid when a remix is generated and again when the original recording and the AI-generated remix are streamed."
+                "x": "However, artists will still be allowed to incorporate elements of artificial intelligence into their creative process, as long as it doesn't substantially overtake the human element of their craft. Each song entered must also comply with applicable laws and raise no concerns about streaming or chart manipulation."
               },
               {
                 "t": "p",
-                "x": "Neutune has also launched pilots with Beyond Music, which holds rights to more than 35,000 songs, testing MixAudio and its B2B platform musicDNA for licensed AI remixing, rights attribution, copyright infringement detection and detection of AI-generated content."
+                "x": "Ineligible recordings may be removed from the Charts prospectively or retrospectively, with chart positions adjusted, accreditations withdrawn and any Number One Award revoked; they are also not eligible for the Aotearoa Music Awards."
               },
               {
                 "t": "p",
-                "x": "musicDNA classifies full tracks as human-made, AI-generated or hybrid. Neutune claims it can identify which AI model, and which version, was used to make a track with 98.7% accuracy."
+                "x": "This August, ARIA updated its Code of Practice to align with principles stated by the global recording industry. The decision was in some way informed by the success of Josh Fawaz's AI-assisted cover of Madonna's 'Like a Prayer', which became the most-played song on Australian radio."
               },
               {
                 "t": "p",
-                "x": "“AI will only create lasting value for music IP if licensing and protection go hand in hand,” said Jinwoo Jo, CEO of Beyond Music."
+                "x": "Elsewhere, Tidal recently announced plans to ban AI-generated songs, deleting all 29 million currently in the system."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
-          "body": "RBW·DSP Media가 생성·재생마다 권리료를 주는 MixAudio에 합류했다.",
-          "mini_headline": "Neutune, RBW 카탈로그 라이선스",
+          "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
+          "body": "뉴질랜드 차트도 ARIA를 따라 12월 14일부터 완전 AI 생성곡을 뺀다.",
+          "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
+                "x": "뉴질랜드가 호주에 이어 Official Aotearoa Music Charts에 새 자격 규정을 들이고 AI 음악을 전면 금지한다. 12월 14일 시행되는 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
               },
               {
                 "t": "p",
-                "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬이 이들의 음악을 리믹스할 수 있게 된다. 권리자는 “생성 순간에” 식별돼 크레디트를 받는다. 대가는 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 또 한 번 돌아간다."
+                "x": "창작 과정에 인공지능 요소를 쓰는 것까지 막지는 않는다. 인간의 창작 요소를 실질적으로 압도하지만 않으면 된다. 출품곡은 관련 법을 지켜야 하고 스트리밍이나 차트 조작 우려도 없어야 한다."
               },
               {
                 "t": "p",
-                "x": "Neutune은 35,000곡 이상의 권리를 가진 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
+                "x": "자격 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 그러면 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. Aotearoa Music Awards 후보 자격도 잃는다."
               },
               {
                 "t": "p",
-                "x": "musicDNA는 트랙 전체를 인간 제작, AI-generated, 하이브리드로 나눈다. 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 가려낸다는 게 Neutune의 주장이다."
+                "x": "ARIA는 올해 8월 세계 음반업계가 내세운 원칙에 맞춰 Code of Practice를 고쳤다. Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡에 오른 일도 이 결정에 어느 정도 영향을 줬다."
               },
               {
                 "t": "p",
-                "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
+                "x": "Tidal도 최근 AI 생성(AI-generated) 곡을 금지하고 지금 시스템에 있는 29 million 곡을 모두 지우겠다고 발표했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NeutuneがRBWと契約\n許諾型AIリミックスへ",
-          "body": "RBWとDSP Mediaの楽曲がMixAudioに加わり、生成時と再生時に権利者へ支払う。",
-          "mini_headline": "NeutuneがRBWカタログを許諾取得",
+          "headline": "ニュージーランドも豪州に続く\nAI音楽をチャートから排除",
+          "body": "ニュージーランドの公式チャートは12月14日から完全AI生成曲を除外し、豪州ARIAに続く。",
+          "mini_headline": "ニュージーランドのチャート、AI音楽を排除",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Lee Soo-manが支援するAI音楽企業Neutuneは、K-pop企業RBWとライセンス契約を結んだ。RBWとDSP Mediaを含む傘下レーベルのカタログが、Neutuneのライセンス型AIリミックスプラットフォームMixAudioに加わる。"
+                "x": "ニュージーランドはオーストラリアに続き、Official Aotearoa Music Chartsに新たな資格規定を導入し、AI音楽を全面的に締め出すことを決めた。12月14日から施行される新規定により、完全にAIで生成された（AI-generated）音源はニュージーランドのチャートに登場できなくなる。"
               },
               {
                 "t": "p",
-                "x": "MAMAMOO、OH MY GIRL、KARD、ONEWEのファンは彼らの楽曲をリミックスできるようになる。権利者は「生成の瞬間に」特定・クレジットされ、リミックスの生成時に加え、原盤とAI-generatedリミックスがストリーミングされた際にも支払いを受ける。"
+                "x": "ただし、人間による創作の要素を実質的に上回らない限り、アーティストは制作過程に人工知能の要素を取り入れることができる。エントリーする各曲は関連法規を守り、ストリーミングやチャート操作の懸念がないことも求められる。"
               },
               {
                 "t": "p",
-                "x": "Neutuneはまた、35,000曲超の権利を持つBeyond Musicとパイロットを開始した。MixAudioとB2BプラットフォームmusicDNAを使い、ライセンス型AIリミックス、権利帰属、著作権侵害の検出、AI-generatedコンテンツの検出を試す。"
+                "x": "資格のない音源は将来に向けて、あるいは遡ってチャートから削除される場合があり、その際はチャート順位が修正され、認定が取り消され、Number One Awardも剥奪される。これらの音源はAotearoa Music Awardsの対象にもならない。"
               },
               {
                 "t": "p",
-                "x": "musicDNAは楽曲全体を人間制作、AI-generated、ハイブリッドに分類する。Neutuneは、楽曲制作に使われたAIモデルとそのバージョンを98.7%の精度で特定できるとしている。"
+                "x": "今年8月、ARIAは世界の音楽業界が示した原則に沿ってCode of Practiceを改定した。この決定には、Josh FawazによるAI支援（AI-assisted）のMadonna『Like a Prayer』カバーがオーストラリアのラジオで最も多く流れた曲になったことが、ある程度影響している。"
               },
               {
                 "t": "p",
-                "x": "「ライセンスと保護が両輪となって初めて、AIは音楽IPに持続的な価値をもたらす」と、Beyond MusicのCEOであるJinwoo Joは述べた。"
+                "x": "一方、Tidalは最近、AI生成（AI-generated）楽曲を禁止し、現在システム内にある29 million 曲をすべて削除する計画を発表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Neutune签下RBW曲库\n用于授权AI混音",
-          "body": "RBW与DSP Media曲库加入MixAudio，该平台在生成和播放时为权利人署名并付费。",
-          "mini_headline": "Neutune获RBW曲库授权",
+          "headline": "新西兰继澳大利亚之后\n禁止AI音乐上榜",
+          "body": "新西兰官方榜单将自12月14日起排除完全由AI生成的音乐，追随澳大利亚ARIA的禁令。",
+          "mini_headline": "新西兰榜单禁止AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "由Lee Soo-man支持的AI音乐公司Neutune与K-pop公司RBW签署授权协议，将RBW及其旗下包括DSP Media在内的关联厂牌曲库引入Neutune的授权AI混音平台MixAudio。"
+                "x": "新西兰追随澳大利亚的脚步，决定为Official Aotearoa Music Charts引入新的资格规则，全面禁止AI音乐。新规将于12月14日起生效，届时完全由AI生成（AI-generated）的录音将无法登上新西兰榜单。"
               },
               {
                 "t": "p",
-                "x": "MAMAMOO、OH MY GIRL、KARD和ONEWE的粉丝将可以混音他们的音乐。权利人会“在生成的那一刻”被识别并署名，在混音生成时获得报酬，并在原始录音和AI-generated混音被播放时再次获得报酬。"
+                "x": "不过，只要不在实质上压过创作中的人类成分，艺人仍可在创作过程中融入人工智能元素。每首参评歌曲还必须遵守相关法律，且不得引发流媒体或榜单操纵方面的疑虑。"
               },
               {
                 "t": "p",
-                "x": "Neutune还与拥有超过35,000首歌曲版权的Beyond Music启动试点，测试MixAudio及其B2B平台musicDNA在授权AI混音、权利归属、版权侵权检测以及AI-generated内容检测方面的表现。"
+                "x": "不合格的录音可能被前瞻性或追溯性地从榜单中移除，并相应调整榜单排名、撤销认证、收回任何Number One Award；这些录音也没有资格参评Aotearoa Music Awards。"
               },
               {
                 "t": "p",
-                "x": "musicDNA将完整曲目分为人类创作、AI-generated或混合类型。Neutune称，它能以98.7%的准确率识别制作曲目所用的AI模型及其版本。"
+                "x": "今年8月，ARIA更新了其Code of Practice，以与全球唱片业提出的原则保持一致。这一决定在一定程度上受到Josh Fawaz借助AI（AI-assisted）翻唱Madonna的'Like a Prayer'走红的影响，这首翻唱成为澳大利亚电台播放最多的歌曲。"
               },
               {
                 "t": "p",
-                "x": "Beyond Music CEO Jinwoo Jo表示：“只有授权与保护齐头并进，AI才能为音乐IP创造持久价值。”"
+                "x": "另外，Tidal近日宣布计划禁止AI生成（AI-generated）歌曲，并删除系统中现有的全部29 million 首。"
               }
             ]
           }
         },
         "es": {
-          "headline": "RBW licencia catálogos a Neutune\npara remezclas AI con licencia",
-          "body": "Los catálogos de RBW y DSP Media llegan a MixAudio, que acredita y paga a los titulares al generar y por reproducción.",
-          "mini_headline": "Neutune licencia catálogos de RBW",
+          "headline": "Nueva Zelanda sigue a Australia\ny veta la música de AI en listas",
+          "body": "Las listas de Nueva Zelanda excluirán desde el 14 de diciembre la música hecha solo con AI, como ya hizo ARIA.",
+          "mini_headline": "Las listas de Nueva Zelanda vetan la música de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Neutune, empresa de música con AI respaldada por Lee Soo-man, ha firmado un acuerdo de licencia con la compañía de K-pop RBW que lleva los catálogos de RBW y de sus sellos afiliados, entre ellos DSP Media, a MixAudio, la plataforma de remezclas con AI bajo licencia de Neutune."
+                "x": "Nueva Zelanda sigue los pasos de Australia y ha decidido introducir nuevas reglas de elegibilidad para las Official Aotearoa Music Charts, que prohíben por completo la música de AI. Con las nuevas reglas, que entrarán en vigor el 14 de diciembre, las grabaciones generadas íntegramente por AI (AI-generated) no podrán aparecer en las listas de Nueva Zelanda."
               },
               {
                 "t": "p",
-                "x": "Los fans de MAMAMOO, OH MY GIRL, KARD y ONEWE podrán remezclar su música. Los titulares de derechos se identifican y acreditan “en el momento de la generación”, y cobran cuando se genera una remezcla y de nuevo cuando se reproducen la grabación original y la remezcla generada por AI."
+                "x": "No obstante, los artistas podrán seguir incorporando elementos de inteligencia artificial a su proceso creativo, siempre que no superen de forma sustancial el componente humano de su trabajo. Cada canción presentada también deberá cumplir la legislación aplicable y no suscitar sospechas de manipulación del streaming o de las listas."
               },
               {
                 "t": "p",
-                "x": "Neutune también ha puesto en marcha pilotos con Beyond Music, titular de los derechos de más de 35,000 canciones, para probar MixAudio y su plataforma B2B musicDNA en remezclas con AI bajo licencia, atribución de derechos, detección de infracciones de copyright y detección de contenido generado por AI."
+                "x": "Las grabaciones no elegibles podrán retirarse de las listas de forma prospectiva o retroactiva, con ajuste de posiciones, retirada de certificaciones y revocación de cualquier Number One Award; tampoco podrán optar a los Aotearoa Music Awards."
               },
               {
                 "t": "p",
-                "x": "musicDNA clasifica las pistas completas como hechas por humanos (human-made), generadas por AI (AI-generated) o híbridas. Neutune afirma que puede identificar qué modelo de AI, y qué versión, se usó para crear una pista con un 98.7% de precisión."
+                "x": "En agosto de este año, ARIA actualizó su Code of Practice para alinearlo con los principios expresados por la industria discográfica mundial. La decisión estuvo motivada en cierta medida por el éxito de la versión de 'Like a Prayer', de Madonna, hecha por Josh Fawaz con ayuda de AI (AI-assisted), que se convirtió en la canción más radiada en Australia."
               },
               {
                 "t": "p",
-                "x": "“La AI solo creará valor duradero para la IP musical si la licencia y la protección van de la mano”, afirmó Jinwoo Jo, CEO de Beyond Music."
+                "x": "Por otra parte, Tidal anunció recientemente planes para prohibir las canciones generadas por AI (AI-generated) y eliminar los 29 millones que hay actualmente en su sistema."
               }
             ]
           }
@@ -569,137 +529,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Neutune·RBW 계약\nAI 리믹스 라이선스",
-          "body": "RBW·DSP Media가 생성·재생마다 권리료 주는 MixAudio에 합류했다.",
-          "mini_headline": "Neutune, RBW 카탈로그 라이선스",
+          "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
+          "body": "뉴질랜드 차트가 ARIA에 이어 12월 14일부터 완전 AI 생성곡을 막는다.",
+          "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Lee Soo-man이 후원하는 AI 음악 기업 Neutune이 K-pop 기업 RBW와 라이선스 계약을 맺었다. 이에 따라 RBW와 DSP Media 등 계열 레이블의 카탈로그가 Neutune의 라이선스 AI 리믹스 플랫폼 MixAudio에 들어간다."
+                "x": "뉴질랜드가 호주의 뒤를 이어 Official Aotearoa Music Charts에 새 자격 규정을 도입하고 AI 음악을 전면 금지하기로 했다. 12월 14일부터 시행되는 새 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
               },
               {
                 "t": "p",
-                "x": "MAMAMOO, OH MY GIRL, KARD, ONEWE의 팬은 이들의 음악을 리믹스할 수 있다. 권리자는 “생성 순간에” 식별되고 크레디트를 받으며, 리믹스가 생성될 때 한 번, 원곡 녹음과 AI-generated 리믹스가 스트리밍될 때 다시 대가를 받는다."
+                "x": "다만 아티스트는 창작 과정에 인공지능 요소를 계속 활용할 수 있다. 인간의 창작 요소를 실질적으로 압도하지 않는 선에서다. 출품곡은 관련 법을 지켜야 하며 스트리밍이나 차트 조작 우려도 없어야 한다."
               },
               {
                 "t": "p",
-                "x": "Neutune은 35,000곡 이상의 권리를 보유한 Beyond Music과도 파일럿을 시작했다. MixAudio와 B2B 플랫폼 musicDNA로 라이선스 AI 리믹스, 권리 귀속, 저작권 침해 탐지, AI-generated 콘텐츠 탐지를 시험한다."
+                "x": "자격이 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 이때 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. 이런 음원은 Aotearoa Music Awards 후보 자격도 없다."
               },
               {
                 "t": "p",
-                "x": "musicDNA는 전체 트랙을 인간 제작, AI-generated, 하이브리드로 분류한다. Neutune은 트랙 제작에 쓰인 AI 모델과 그 버전을 98.7% 정확도로 식별할 수 있다고 주장한다."
+                "x": "올해 8월 ARIA는 세계 음반업계가 밝힌 원칙에 맞춰 Code of Practice를 개정했다. 이 결정에는 Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡이 된 일이 어느 정도 영향을 줬다."
               },
               {
                 "t": "p",
-                "x": "Beyond Music의 CEO Jinwoo Jo는 “라이선스와 보호가 함께 갈 때에만 AI는 음악 IP에 지속적인 가치를 만들어낼 것”이라고 말했다."
+                "x": "한편 Tidal은 최근 AI 생성(AI-generated) 곡을 금지하고 현재 시스템에 있는 29 million 곡을 모두 삭제하겠다고 발표했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NeutuneがRBWと契約\n許諾型AIリミックスへ",
-          "body": "RBWとDSP Mediaの楽曲がMixAudioに加わり、生成時と再生時に権利者へ支払う。",
-          "mini_headline": "NeutuneがRBWカタログを許諾取得",
+          "headline": "ニュージーランドも豪州に続く\nAI音楽をチャートから排除",
+          "body": "ニュージーランドの公式チャートは12月14日から完全AI生成曲を除外し、豪州ARIAに続く。",
+          "mini_headline": "ニュージーランドのチャート、AI音楽を排除",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Lee Soo-manが支援するAI音楽企業Neutuneは、K-pop企業RBWとライセンス契約を結んだ。RBWとDSP Mediaを含む傘下レーベルのカタログが、Neutuneのライセンス型AIリミックスプラットフォームMixAudioに加わる。"
+                "x": "ニュージーランドはオーストラリアに続き、Official Aotearoa Music Chartsに新たな資格規定を導入し、AI音楽を全面的に締め出すことを決めた。12月14日から施行される新規定により、完全にAIで生成された（AI-generated）音源はニュージーランドのチャートに登場できなくなる。"
               },
               {
                 "t": "p",
-                "x": "MAMAMOO、OH MY GIRL、KARD、ONEWEのファンは彼らの楽曲をリミックスできるようになる。権利者は「生成の瞬間に」特定・クレジットされ、リミックスの生成時に加え、原盤とAI-generatedリミックスがストリーミングされた際にも支払いを受ける。"
+                "x": "ただし、人間による創作の要素を実質的に上回らない限り、アーティストは制作過程に人工知能の要素を取り入れることができる。エントリーする各曲は関連法規を守り、ストリーミングやチャート操作の懸念がないことも求められる。"
               },
               {
                 "t": "p",
-                "x": "Neutuneはまた、35,000曲超の権利を持つBeyond Musicとパイロットを開始した。MixAudioとB2BプラットフォームmusicDNAを使い、ライセンス型AIリミックス、権利帰属、著作権侵害の検出、AI-generatedコンテンツの検出を試す。"
+                "x": "資格のない音源は将来に向けて、あるいは遡ってチャートから削除される場合があり、その際はチャート順位が修正され、認定が取り消され、Number One Awardも剥奪される。これらの音源はAotearoa Music Awardsの対象にもならない。"
               },
               {
                 "t": "p",
-                "x": "musicDNAは楽曲全体を人間制作、AI-generated、ハイブリッドに分類する。Neutuneは、楽曲制作に使われたAIモデルとそのバージョンを98.7%の精度で特定できるとしている。"
+                "x": "今年8月、ARIAは世界の音楽業界が示した原則に沿ってCode of Practiceを改定した。この決定には、Josh FawazによるAI支援（AI-assisted）のMadonna『Like a Prayer』カバーがオーストラリアのラジオで最も多く流れた曲になったことが、ある程度影響している。"
               },
               {
                 "t": "p",
-                "x": "「ライセンスと保護が両輪となって初めて、AIは音楽IPに持続的な価値をもたらす」と、Beyond MusicのCEOであるJinwoo Joは述べた。"
+                "x": "一方、Tidalは最近、AI生成（AI-generated）楽曲を禁止し、現在システム内にある29 million 曲をすべて削除する計画を発表した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Neutune签下RBW曲库\n用于授权AI混音",
-          "body": "RBW与DSP Media曲库加入MixAudio，该平台在生成和播放时为权利人署名并付费。",
-          "mini_headline": "Neutune获RBW曲库授权",
+          "headline": "新西兰继澳大利亚之后\n禁止AI音乐上榜",
+          "body": "新西兰官方榜单将自12月14日起排除完全由AI生成的音乐，追随澳大利亚ARIA的禁令。",
+          "mini_headline": "新西兰榜单禁止AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "由Lee Soo-man支持的AI音乐公司Neutune与K-pop公司RBW签署授权协议，将RBW及其旗下包括DSP Media在内的关联厂牌曲库引入Neutune的授权AI混音平台MixAudio。"
+                "x": "新西兰追随澳大利亚的脚步，决定为Official Aotearoa Music Charts引入新的资格规则，全面禁止AI音乐。新规将于12月14日起生效，届时完全由AI生成（AI-generated）的录音将无法登上新西兰榜单。"
               },
               {
                 "t": "p",
-                "x": "MAMAMOO、OH MY GIRL、KARD和ONEWE的粉丝将可以混音他们的音乐。权利人会“在生成的那一刻”被识别并署名，在混音生成时获得报酬，并在原始录音和AI-generated混音被播放时再次获得报酬。"
+                "x": "不过，只要不在实质上压过创作中的人类成分，艺人仍可在创作过程中融入人工智能元素。每首参评歌曲还必须遵守相关法律，且不得引发流媒体或榜单操纵方面的疑虑。"
               },
               {
                 "t": "p",
-                "x": "Neutune还与拥有超过35,000首歌曲版权的Beyond Music启动试点，测试MixAudio及其B2B平台musicDNA在授权AI混音、权利归属、版权侵权检测以及AI-generated内容检测方面的表现。"
+                "x": "不合格的录音可能被前瞻性或追溯性地从榜单中移除，并相应调整榜单排名、撤销认证、收回任何Number One Award；这些录音也没有资格参评Aotearoa Music Awards。"
               },
               {
                 "t": "p",
-                "x": "musicDNA将完整曲目分为人类创作、AI-generated或混合类型。Neutune称，它能以98.7%的准确率识别制作曲目所用的AI模型及其版本。"
+                "x": "今年8月，ARIA更新了其Code of Practice，以与全球唱片业提出的原则保持一致。这一决定在一定程度上受到Josh Fawaz借助AI（AI-assisted）翻唱Madonna的'Like a Prayer'走红的影响，这首翻唱成为澳大利亚电台播放最多的歌曲。"
               },
               {
                 "t": "p",
-                "x": "Beyond Music CEO Jinwoo Jo表示：“只有授权与保护齐头并进，AI才能为音乐IP创造持久价值。”"
+                "x": "另外，Tidal近日宣布计划禁止AI生成（AI-generated）歌曲，并删除系统中现有的全部29 million 首。"
               }
             ]
           }
         },
         "es": {
-          "headline": "RBW licencia catálogos a Neutune\npara remezclas AI con licencia",
-          "body": "Los catálogos de RBW y DSP Media llegan a MixAudio, que acredita y paga a los titulares al generar y por reproducción.",
-          "mini_headline": "Neutune licencia catálogos de RBW",
+          "headline": "Nueva Zelanda sigue a Australia\ny veta la música de AI en listas",
+          "body": "Las listas de Nueva Zelanda excluirán desde el 14 de diciembre la música hecha solo con AI, como ya hizo ARIA.",
+          "mini_headline": "Las listas de Nueva Zelanda vetan la música de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
               },
               {
                 "t": "p",
-                "x": "Neutune, empresa de música con AI respaldada por Lee Soo-man, ha firmado un acuerdo de licencia con la compañía de K-pop RBW que lleva los catálogos de RBW y de sus sellos afiliados, entre ellos DSP Media, a MixAudio, la plataforma de remezclas con AI bajo licencia de Neutune."
+                "x": "Nueva Zelanda sigue los pasos de Australia y ha decidido introducir nuevas reglas de elegibilidad para las Official Aotearoa Music Charts, que prohíben por completo la música de AI. Con las nuevas reglas, que entrarán en vigor el 14 de diciembre, las grabaciones generadas íntegramente por AI (AI-generated) no podrán aparecer en las listas de Nueva Zelanda."
               },
               {
                 "t": "p",
-                "x": "Los fans de MAMAMOO, OH MY GIRL, KARD y ONEWE podrán remezclar su música. Los titulares de derechos se identifican y acreditan “en el momento de la generación”, y cobran cuando se genera una remezcla y de nuevo cuando se reproducen la grabación original y la remezcla generada por AI."
+                "x": "No obstante, los artistas podrán seguir incorporando elementos de inteligencia artificial a su proceso creativo, siempre que no superen de forma sustancial el componente humano de su trabajo. Cada canción presentada también deberá cumplir la legislación aplicable y no suscitar sospechas de manipulación del streaming o de las listas."
               },
               {
                 "t": "p",
-                "x": "Neutune también ha puesto en marcha pilotos con Beyond Music, titular de los derechos de más de 35,000 canciones, para probar MixAudio y su plataforma B2B musicDNA en remezclas con AI bajo licencia, atribución de derechos, detección de infracciones de copyright y detección de contenido generado por AI."
+                "x": "Las grabaciones no elegibles podrán retirarse de las listas de forma prospectiva o retroactiva, con ajuste de posiciones, retirada de certificaciones y revocación de cualquier Number One Award; tampoco podrán optar a los Aotearoa Music Awards."
               },
               {
                 "t": "p",
-                "x": "musicDNA clasifica las pistas completas como hechas por humanos (human-made), generadas por AI (AI-generated) o híbridas. Neutune afirma que puede identificar qué modelo de AI, y qué versión, se usó para crear una pista con un 98.7% de precisión."
+                "x": "En agosto de este año, ARIA actualizó su Code of Practice para alinearlo con los principios expresados por la industria discográfica mundial. La decisión estuvo motivada en cierta medida por el éxito de la versión de 'Like a Prayer', de Madonna, hecha por Josh Fawaz con ayuda de AI (AI-assisted), que se convirtió en la canción más radiada en Australia."
               },
               {
                 "t": "p",
-                "x": "“La AI solo creará valor duradero para la IP musical si la licencia y la protección van de la mano”, afirmó Jinwoo Jo, CEO de Beyond Music."
+                "x": "Por otra parte, Tidal anunció recientemente planes para prohibir las canciones generadas por AI (AI-generated) y eliminar los 29 millones que hay actualmente en su sistema."
               }
             ]
           }
@@ -707,189 +667,213 @@
       }
     },
     {
-      "id": "music-tidal-ban-lawsuit",
+      "id": "dalessio-voice-clone",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
-      "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
-      "mini_headline": "작곡가, AI 금지로 Tidal 고소",
+      "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
+      "body": "Gigi D'Alessio가 녹음한 적 없는 곡에 AI가 그의 목소리를 복제했다.",
+      "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
       "tool": "Music",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/09/gigi-dalessio-says-ai-cloned-his-voice-for-song-i-never-made_4b3c51f6-1a7b-446e-ba73-b5e34fbde3c4.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지한 Tidal의 정책에서 약 400곡을 지키려는 소송이다. Tidal이 해당 곡을 지우기 시작하기 이틀 전이었다."
+            "t": "img",
+            "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
           },
           {
             "t": "p",
-            "x": "Grissom 말로는 가사는 직접 쓰고 보컬과 악기는 Suno로 만들었다. 저작권도 가사에만 주장했고 소프트웨어가 생성한 소리는 명시적으로 뺐다. Tidal과 모회사 Block이 자기 작품을 삭제하거나 로열티 지급에서 빼지 못하게 법원이 막아 달라는 게 그의 요구다."
+            "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio가 수요일, 자신이 만든 적 없는 노래에 인공지능이 자기 목소리를 복제해 넣었다고 밝혔다. 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고도 강조했다."
           },
           {
             "t": "p",
-            "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 밝혔다."
-          },
-          {
-            "t": "video",
-            "yt": "OzZr5Csmvxg"
+            "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 연 인공지능과 인간 창의성 콘퍼런스에서 이렇게 말했다."
           },
           {
             "t": "p",
-            "x": "Grissom은 Suno도 고소했다. 크레딧 문구로는 “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”을 제안했다. 손해액은 곡당 $150,000, 모두 6,000만 달러로 잡고 이를 세 배인 1.8억 달러로 늘려 달라고 법원에 요청한다."
+            "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그의 설명이다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
+          },
+          {
+            "t": "p",
+            "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio의 말은 이어졌다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
+          },
+          {
+            "t": "p",
+            "x": "가수 목소리 저작권을 두고는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Songwriter sues Tidal over\nits fully-AI music ban",
-          "body": "A songwriter who pens his own lyrics but uses Suno for vocals sued Tidal to keep his catalog off its removal list.",
-          "mini_headline": "Songwriter sues Tidal over AI ban",
+          "headline": "Gigi D'Alessio says AI cloned\nhis voice on an unrecorded song",
+          "body": "Gigi D'Alessio said AI cloned his voice on a song he never recorded, warning that entertainment is 'in a bad spot'.",
+          "mini_headline": "AI cloned Gigi D'Alessio's voice",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama songwriter Mark Douglas Grissom filed a federal lawsuit against Tidal on December 7 to protect roughly 400 songs from the service’s ban on fully AI-generated music, two days before Tidal plans to start removing such tracks."
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom says he wrote his own lyrics and used Suno for vocals and instruments, and claimed copyright for his lyrics while expressly excluding the software-generated sounds. He wants a judge to stop Tidal and its parent company, Block, from removing his work or cutting it out of royalty payments."
+                "x": "Neapolitan singer-songwiter Gigi D'Alessio said Wednesday that Artificial Intelligence had cloned his voice for a song he never made, stressing that the entertainment world was \"in a bad spot\" because of these developments."
               },
               {
                 "t": "p",
-                "x": "Tidal announced in November that it had labeled roughly 27 million tracks as wholly AI-generated and taken them out of the royalty pool."
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "\"Just a few days ago, I noticed a song had been released that features my voice—yet I never recorded it. We're in a bad spot,\" said D'Alessio on the sidelines of a conference on artificial intelligence and human creativity, hosted by the University of Salerno."
               },
               {
                 "t": "p",
-                "x": "Grissom also sued Suno and proposed the credit “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” He puts his losses at $150,000 per song, or $60 million, and asks the court to triple that to $180 million."
+                "x": "\"I asked my record label, Sony, what could be done, and they told me, 'Nothing,'\" he explained. \"That's the worst part. But I'm not worried about myself; I'm worried about the many young people coming up who believe in music and want to pursue this path.\""
+              },
+              {
+                "t": "p",
+                "x": "\"I'm not against artificial intelligence,\" D'Alessio added. \"I'm actually in favor of it—but you have to understand the field; you can't let artificial intelligence become your slave.\""
+              },
+              {
+                "t": "p",
+                "x": "On copyright for singers' voices, he said: \"My own voice is, in effect, copyrighted—it's a recorded voice. In theory, artificial intelligence shouldn't be able to reproduce it. Regardless, they've found a way to create a song using my voice, and they'll be doing the same with others, too.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
-          "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
-          "mini_headline": "작곡가, AI 금지로 Tidal 고소",
+          "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
+          "body": "Gigi D'Alessio가 녹음한 적 없는 곡에 AI가 그의 목소리를 복제했다.",
+          "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지한 Tidal의 정책에서 약 400곡을 지키려는 소송이다. Tidal이 해당 곡을 지우기 시작하기 이틀 전이었다."
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom 말로는 가사는 직접 쓰고 보컬과 악기는 Suno로 만들었다. 저작권도 가사에만 주장했고 소프트웨어가 생성한 소리는 명시적으로 뺐다. Tidal과 모회사 Block이 자기 작품을 삭제하거나 로열티 지급에서 빼지 못하게 법원이 막아 달라는 게 그의 요구다."
+                "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio가 수요일, 자신이 만든 적 없는 노래에 인공지능이 자기 목소리를 복제해 넣었다고 밝혔다. 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고도 강조했다."
               },
               {
                 "t": "p",
-                "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 밝혔다."
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 연 인공지능과 인간 창의성 콘퍼런스에서 이렇게 말했다."
               },
               {
                 "t": "p",
-                "x": "Grissom은 Suno도 고소했다. 크레딧 문구로는 “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”을 제안했다. 손해액은 곡당 $150,000, 모두 6,000만 달러로 잡고 이를 세 배인 1.8억 달러로 늘려 달라고 법원에 요청한다."
+                "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그의 설명이다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
+              },
+              {
+                "t": "p",
+                "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio의 말은 이어졌다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
+              },
+              {
+                "t": "p",
+                "x": "가수 목소리 저작권을 두고는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "fully-AI音楽の禁止に\n作詞家がTidalを提訴",
-          "body": "歌詞は自作しボーカルにSunoを使う作詞家が、Tidalを提訴した。",
-          "mini_headline": "作詞家がAI禁止でTidalを提訴",
+          "headline": "Gigi D'Alessio\nAIが未録音曲で声を複製",
+          "body": "Gigi D'Alessioは、録音していない曲でAIに声を複製されたと語った。",
+          "mini_headline": "AIがGigi D'Alessioの声を複製",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama州の作詞家Mark Douglas Grissomは12月7日、Tidalを相手取り連邦裁判所に提訴した。完全にAIで生成された（fully AI-generated）音楽を禁じるTidalの方針から、約400曲を守るためである。Tidalが該当曲の削除を始める2日前のことだ。"
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissomによれば、歌詞は自ら書き、ボーカルと楽器にはSunoを使い、ソフトウェアが生成した音は明確に除外したうえで歌詞の著作権を主張した。Tidalと親会社Blockが作品を削除したり、ロイヤルティの支払い対象から外したりするのを、裁判所に差し止めてほしいとしている。"
+                "x": "ナポリ出身のシンガーソングライター、Gigi D'Alessioは水曜日、人工知能が自身の作っていない曲で声を複製したと明かし、こうした動きによってエンタメ界は「まずい状況」にあると強調した。"
               },
               {
                 "t": "p",
-                "x": "Tidalは11月、約2,700万曲を全面的にAIが生成した（wholly AI-generated）楽曲と判定し、ロイヤルティプールから外したと発表していた。"
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "「数日前、私の声が入った曲がリリースされているのに気づいた。だが私はそれを録音していない。まずい状況だ」。D'Alessioは、University of Salerno（サレルノ大学）が主催した人工知能と人間の創造性に関する会議の合間にこう語った。"
               },
               {
                 "t": "p",
-                "x": "GrissomはSunoも提訴し、「Human-authored lyrics and composition; software-rendered vocals and instrumentation.」というクレジット表記を提案した。損害額は1曲あたり$150,000、計6,000万ドルとし、裁判所にその3倍の1.8億ドルを求めている。"
+                "x": "「レコード会社のSonyに何ができるかと尋ねたら、『何もない』と言われた」と彼は説明した。「それが最悪だ。でも自分のことは心配していない。音楽を信じてこの道に進みたいと願う、これからの多くの若者が心配だ」"
+              },
+              {
+                "t": "p",
+                "x": "「人工知能に反対しているわけではない」とD'Alessioは付け加えた。「むしろ賛成だ。ただ、この分野を理解しなければならない。人工知能を自分の奴隷にさせてはいけない」"
+              },
+              {
+                "t": "p",
+                "x": "歌手の声の著作権について、彼はこう述べた。「私の声は事実上、著作権で守られている。録音された声だからだ。理論上、人工知能はそれを再現できないはずだ。それでも彼らは私の声で曲を作る方法を見つけたし、ほかの人たちにも同じことをするだろう」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "词曲作者起诉Tidal\n反对fully-AI音乐禁令",
-          "body": "一名自写歌词、用Suno生成人声的词曲作者起诉Tidal，要求不删其作品。",
-          "mini_headline": "词曲作者就AI禁令起诉Tidal",
+          "headline": "Gigi D'Alessio\n称AI克隆其声音演唱未录歌曲",
+          "body": "Gigi D'Alessio称AI在他从未录制的歌曲中克隆其声音，警告娱乐业“处境糟糕”。",
+          "mini_headline": "AI克隆Gigi D'Alessio的声音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama州词曲作者Mark Douglas Grissom于12月7日对Tidal提起联邦诉讼，以保护约400首歌曲免受该平台对完全由AI生成（fully AI-generated）音乐的禁令影响。两天后，Tidal就计划开始下架此类曲目。"
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom称，歌词由他本人创作，人声和器乐则使用Suno生成；他为歌词主张了版权，并明确排除了软件生成的声音。他希望法官阻止Tidal及其母公司Block删除他的作品，或将其排除在版税支付之外。"
+                "x": "那不勒斯创作歌手Gigi D'Alessio周三表示，人工智能在一首他从未创作的歌曲中克隆了他的声音，并强调娱乐圈因这些发展而“处境糟糕”。"
               },
               {
                 "t": "p",
-                "x": "Tidal在11月宣布，已将约2700万首曲目标记为完全由AI生成（wholly AI-generated），并将其移出版税池。"
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "“就在几天前，我发现有一首用了我声音的歌发行了，可我从没录过它。我们的处境很糟糕，”D'Alessio在University of Salerno（萨勒诺大学）主办的人工智能与人类创造力会议间隙说道。"
               },
               {
                 "t": "p",
-                "x": "Grissom还起诉了Suno，并提议采用署名“Human-authored lyrics and composition; software-rendered vocals and instrumentation.”。他估算每首歌损失$150,000，合计6000万美元，并请求法院将其提高至三倍，即1.8亿美元。"
+                "x": "“我问我的唱片公司Sony能做些什么，他们告诉我：‘什么也做不了。’”他解释说，“这是最糟糕的。但我不担心自己，我担心的是许多正在成长、相信音乐、想走这条路的年轻人。”"
+              },
+              {
+                "t": "p",
+                "x": "“我并不反对人工智能，”D'Alessio补充道，“我其实支持它——但你必须了解这个领域，不能让人工智能变成你的奴隶。”"
+              },
+              {
+                "t": "p",
+                "x": "谈到歌手声音的版权，他说：“我的声音实际上是受版权保护的——它是录制下来的声音。理论上，人工智能不应该能复制它。但无论如何，他们找到了用我的声音制作歌曲的方法，也会对其他人这么做。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un compositor demanda a Tidal\npor vetar la música fully-AI",
-          "body": "Un compositor que escribe sus letras y usa Suno para las voces demandó a Tidal para que no retire su catálogo.",
-          "mini_headline": "Un compositor demanda a Tidal por su veto a la AI",
+          "headline": "Gigi D'Alessio dice que la AI\nclonó su voz en un tema inédito",
+          "body": "Según Gigi D'Alessio, la AI clonó su voz en una canción que nunca grabó; el sector está «en un mal momento».",
+          "mini_headline": "La AI clonó la voz de Gigi D'Alessio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El compositor de Alabama Mark Douglas Grissom presentó el 7 de diciembre una demanda federal contra Tidal para proteger unas 400 canciones de la prohibición del servicio a la música íntegramente generada por AI (fully AI-generated), dos días antes de que Tidal empiece a retirar esas pistas."
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom afirma que escribió sus propias letras y usó Suno para las voces y los instrumentos, y que registró el copyright de sus letras excluyendo de forma expresa los sonidos generados por el software. Pide a un juez que impida a Tidal y a su empresa matriz, Block, retirar su obra o excluirla del pago de regalías."
+                "x": "El cantautor napolitano Gigi D'Alessio afirmó el miércoles que la inteligencia artificial había clonado su voz para una canción que nunca hizo, y subrayó que el mundo del espectáculo está «en un mal momento» por estos avances."
               },
               {
                 "t": "p",
-                "x": "Tidal anunció en noviembre que había etiquetado unos 27 millones de pistas como generadas por completo por AI (wholly AI-generated) y las había sacado del fondo de regalías."
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "«Hace apenas unos días noté que se había publicado una canción con mi voz, pero yo nunca la grabé. Estamos en un mal momento», dijo D'Alessio al margen de un congreso sobre inteligencia artificial y creatividad humana organizado por la University of Salerno (Universidad de Salerno)."
               },
               {
                 "t": "p",
-                "x": "Grissom también demandó a Suno y propuso el crédito “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” Cifra sus pérdidas en $150,000 por canción, o 60 millones de dólares, y pide al tribunal que las triplique hasta 180 millones de dólares."
+                "x": "«Le pregunté a mi discográfica, Sony, qué se podía hacer, y me dijeron: 'Nada'», explicó. «Eso es lo peor. Pero no me preocupo por mí; me preocupan los muchos jóvenes que vienen detrás, que creen en la música y quieren seguir este camino»."
+              },
+              {
+                "t": "p",
+                "x": "«No estoy en contra de la inteligencia artificial», añadió D'Alessio. «De hecho, estoy a favor, pero hay que entender el terreno; no puedes dejar que la inteligencia artificial se convierta en tu esclava»."
+              },
+              {
+                "t": "p",
+                "x": "Sobre los derechos de autor de las voces de los cantantes, dijo: «Mi propia voz está, en la práctica, protegida por derechos de autor: es una voz grabada. En teoría, la inteligencia artificial no debería poder reproducirla. Aun así, han encontrado la manera de crear una canción con mi voz, y harán lo mismo con otros»."
               }
             ]
           }
@@ -897,121 +881,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "fully-AI 금지에\n작곡가 Tidal 고소",
-          "body": "가사는 직접 쓰고 보컬은 Suno로 만든 작곡가가 Tidal을 고소했다.",
-          "mini_headline": "작곡가, AI 금지로 Tidal 고소",
+          "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
+          "body": "Gigi D'Alessio는 AI가 녹음 안 한 곡에 목소리를 복제했다고 밝혔다.",
+          "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama의 작곡가 Mark Douglas Grissom이 12월 7일 Tidal을 상대로 연방 소송을 냈다. 완전히 AI로 생성된(fully AI-generated) 음악을 금지하는 Tidal의 정책에서 약 400곡을 지키기 위해서다. Tidal이 해당 곡 삭제를 시작하기 이틀 전이다."
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom은 가사는 직접 쓰고 보컬과 악기에는 Suno를 썼으며, 소프트웨어가 생성한 소리는 명시적으로 제외한 채 가사에 대해서만 저작권을 주장했다고 말한다. 그는 Tidal과 모회사 Block이 자신의 작품을 삭제하거나 로열티 지급에서 빼지 못하도록 법원이 막아 주기를 원한다."
+                "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio는 수요일, 인공지능이 자신이 만든 적 없는 노래에 자기 목소리를 복제했다고 밝혔다. 그는 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고 강조했다."
               },
               {
                 "t": "p",
-                "x": "Tidal은 11월에 약 2,700만 곡을 전적으로 AI가 생성한(wholly AI-generated) 곡으로 분류해 로열티 풀에서 뺐다고 발표했다."
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 주최한 인공지능과 인간 창의성 콘퍼런스 자리에서 이렇게 말했다."
               },
               {
                 "t": "p",
-                "x": "Grissom은 Suno도 고소했고, “Human-authored lyrics and composition; software-rendered vocals and instrumentation.”이라는 크레딧 문구를 제안했다. 그는 손해액을 곡당 $150,000, 모두 6,000만 달러로 보고, 법원에 이를 세 배인 1.8억 달러로 늘려 달라고 요청한다."
+                "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그는 이렇게 설명했다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
+              },
+              {
+                "t": "p",
+                "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio는 이렇게 덧붙였다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
+              },
+              {
+                "t": "p",
+                "x": "가수 목소리의 저작권에 대해 그는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "fully-AI音楽の禁止に\n作詞家がTidalを提訴",
-          "body": "歌詞は自作しボーカルにSunoを使う作詞家が、Tidalを提訴した。",
-          "mini_headline": "作詞家がAI禁止でTidalを提訴",
+          "headline": "Gigi D'Alessio\nAIが未録音曲で声を複製",
+          "body": "Gigi D'Alessioは、録音していない曲でAIに声を複製されたと語った。",
+          "mini_headline": "AIがGigi D'Alessioの声を複製",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama州の作詞家Mark Douglas Grissomは12月7日、Tidalを相手取り連邦裁判所に提訴した。完全にAIで生成された（fully AI-generated）音楽を禁じるTidalの方針から、約400曲を守るためである。Tidalが該当曲の削除を始める2日前のことだ。"
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissomによれば、歌詞は自ら書き、ボーカルと楽器にはSunoを使い、ソフトウェアが生成した音は明確に除外したうえで歌詞の著作権を主張した。Tidalと親会社Blockが作品を削除したり、ロイヤルティの支払い対象から外したりするのを、裁判所に差し止めてほしいとしている。"
+                "x": "ナポリ出身のシンガーソングライター、Gigi D'Alessioは水曜日、人工知能が自身の作っていない曲で声を複製したと明かし、こうした動きによってエンタメ界は「まずい状況」にあると強調した。"
               },
               {
                 "t": "p",
-                "x": "Tidalは11月、約2,700万曲を全面的にAIが生成した（wholly AI-generated）楽曲と判定し、ロイヤルティプールから外したと発表していた。"
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "「数日前、私の声が入った曲がリリースされているのに気づいた。だが私はそれを録音していない。まずい状況だ」。D'Alessioは、University of Salerno（サレルノ大学）が主催した人工知能と人間の創造性に関する会議の合間にこう語った。"
               },
               {
                 "t": "p",
-                "x": "GrissomはSunoも提訴し、「Human-authored lyrics and composition; software-rendered vocals and instrumentation.」というクレジット表記を提案した。損害額は1曲あたり$150,000、計6,000万ドルとし、裁判所にその3倍の1.8億ドルを求めている。"
+                "x": "「レコード会社のSonyに何ができるかと尋ねたら、『何もない』と言われた」と彼は説明した。「それが最悪だ。でも自分のことは心配していない。音楽を信じてこの道に進みたいと願う、これからの多くの若者が心配だ」"
+              },
+              {
+                "t": "p",
+                "x": "「人工知能に反対しているわけではない」とD'Alessioは付け加えた。「むしろ賛成だ。ただ、この分野を理解しなければならない。人工知能を自分の奴隷にさせてはいけない」"
+              },
+              {
+                "t": "p",
+                "x": "歌手の声の著作権について、彼はこう述べた。「私の声は事実上、著作権で守られている。録音された声だからだ。理論上、人工知能はそれを再現できないはずだ。それでも彼らは私の声で曲を作る方法を見つけたし、ほかの人たちにも同じことをするだろう」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "词曲作者起诉Tidal\n反对fully-AI音乐禁令",
-          "body": "一名自写歌词、用Suno生成人声的词曲作者起诉Tidal，要求不删其作品。",
-          "mini_headline": "词曲作者就AI禁令起诉Tidal",
+          "headline": "Gigi D'Alessio\n称AI克隆其声音演唱未录歌曲",
+          "body": "Gigi D'Alessio称AI在他从未录制的歌曲中克隆其声音，警告娱乐业“处境糟糕”。",
+          "mini_headline": "AI克隆Gigi D'Alessio的声音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Alabama州词曲作者Mark Douglas Grissom于12月7日对Tidal提起联邦诉讼，以保护约400首歌曲免受该平台对完全由AI生成（fully AI-generated）音乐的禁令影响。两天后，Tidal就计划开始下架此类曲目。"
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom称，歌词由他本人创作，人声和器乐则使用Suno生成；他为歌词主张了版权，并明确排除了软件生成的声音。他希望法官阻止Tidal及其母公司Block删除他的作品，或将其排除在版税支付之外。"
+                "x": "那不勒斯创作歌手Gigi D'Alessio周三表示，人工智能在一首他从未创作的歌曲中克隆了他的声音，并强调娱乐圈因这些发展而“处境糟糕”。"
               },
               {
                 "t": "p",
-                "x": "Tidal在11月宣布，已将约2700万首曲目标记为完全由AI生成（wholly AI-generated），并将其移出版税池。"
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "“就在几天前，我发现有一首用了我声音的歌发行了，可我从没录过它。我们的处境很糟糕，”D'Alessio在University of Salerno（萨勒诺大学）主办的人工智能与人类创造力会议间隙说道。"
               },
               {
                 "t": "p",
-                "x": "Grissom还起诉了Suno，并提议采用署名“Human-authored lyrics and composition; software-rendered vocals and instrumentation.”。他估算每首歌损失$150,000，合计6000万美元，并请求法院将其提高至三倍，即1.8亿美元。"
+                "x": "“我问我的唱片公司Sony能做些什么，他们告诉我：‘什么也做不了。’”他解释说，“这是最糟糕的。但我不担心自己，我担心的是许多正在成长、相信音乐、想走这条路的年轻人。”"
+              },
+              {
+                "t": "p",
+                "x": "“我并不反对人工智能，”D'Alessio补充道，“我其实支持它——但你必须了解这个领域，不能让人工智能变成你的奴隶。”"
+              },
+              {
+                "t": "p",
+                "x": "谈到歌手声音的版权，他说：“我的声音实际上是受版权保护的——它是录制下来的声音。理论上，人工智能不应该能复制它。但无论如何，他们找到了用我的声音制作歌曲的方法，也会对其他人这么做。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un compositor demanda a Tidal\npor vetar la música fully-AI",
-          "body": "Un compositor que escribe sus letras y usa Suno para las voces demandó a Tidal para que no retire su catálogo.",
-          "mini_headline": "Un compositor demanda a Tidal por su veto a la AI",
+          "headline": "Gigi D'Alessio dice que la AI\nclonó su voz en un tema inédito",
+          "body": "Según Gigi D'Alessio, la AI clonó su voz en una canción que nunca grabó; el sector está «en un mal momento».",
+          "mini_headline": "La AI clonó la voz de Gigi D'Alessio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El compositor de Alabama Mark Douglas Grissom presentó el 7 de diciembre una demanda federal contra Tidal para proteger unas 400 canciones de la prohibición del servicio a la música íntegramente generada por AI (fully AI-generated), dos días antes de que Tidal empiece a retirar esas pistas."
+                "t": "img",
+                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
               },
               {
                 "t": "p",
-                "x": "Grissom afirma que escribió sus propias letras y usó Suno para las voces y los instrumentos, y que registró el copyright de sus letras excluyendo de forma expresa los sonidos generados por el software. Pide a un juez que impida a Tidal y a su empresa matriz, Block, retirar su obra o excluirla del pago de regalías."
+                "x": "El cantautor napolitano Gigi D'Alessio afirmó el miércoles que la inteligencia artificial había clonado su voz para una canción que nunca hizo, y subrayó que el mundo del espectáculo está «en un mal momento» por estos avances."
               },
               {
                 "t": "p",
-                "x": "Tidal anunció en noviembre que había etiquetado unos 27 millones de pistas como generadas por completo por AI (wholly AI-generated) y las había sacado del fondo de regalías."
-              },
-              {
-                "t": "video",
-                "yt": "OzZr5Csmvxg"
+                "x": "«Hace apenas unos días noté que se había publicado una canción con mi voz, pero yo nunca la grabé. Estamos en un mal momento», dijo D'Alessio al margen de un congreso sobre inteligencia artificial y creatividad humana organizado por la University of Salerno (Universidad de Salerno)."
               },
               {
                 "t": "p",
-                "x": "Grissom también demandó a Suno y propuso el crédito “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” Cifra sus pérdidas en $150,000 por canción, o 60 millones de dólares, y pide al tribunal que las triplique hasta 180 millones de dólares."
+                "x": "«Le pregunté a mi discográfica, Sony, qué se podía hacer, y me dijeron: 'Nada'», explicó. «Eso es lo peor. Pero no me preocupo por mí; me preocupan los muchos jóvenes que vienen detrás, que creen en la música y quieren seguir este camino»."
+              },
+              {
+                "t": "p",
+                "x": "«No estoy en contra de la inteligencia artificial», añadió D'Alessio. «De hecho, estoy a favor, pero hay que entender el terreno; no puedes dejar que la inteligencia artificial se convierta en tu esclava»."
+              },
+              {
+                "t": "p",
+                "x": "Sobre los derechos de autor de las voces de los cantantes, dijo: «Mi propia voz está, en la práctica, protegida por derechos de autor: es una voz grabada. En teoría, la inteligencia artificial no debería poder reproducirla. Aun así, han encontrado la manera de crear una canción con mi voz, y harán lo mismo con otros»."
               }
             ]
           }
@@ -1019,15 +1019,15 @@
       }
     },
     {
-      "id": "music-ifpi-sweden-labels",
+      "id": "music-distributors-ai-gating",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
-      "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
-      "mini_headline": "스웨덴인, AI 음악 표시 원해",
+      "headline": "세 유통사, AI 음원\n홍수에 어떻게 맞서나",
+      "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
+      "mini_headline": "유통사 세 곳의 AI 음원 대응",
       "tool": "Music",
-      "source": "Digital Music News",
-      "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
+      "source": "Music Ally",
+      "url": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1035,173 +1035,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+            "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
           },
           {
             "t": "p",
-            "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에서 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년 65%에서 늘어난 수치다. 77%는 음악을 만드는 데 인간의 창의성이 꼭 필요하다고 봤다."
+            "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스로 산더미처럼 밀려든다. Deezer 집계로는 하루 약 90,000곡이다."
           },
           {
             "t": "p",
-            "x": "아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써선 안 된다는 응답은 75%였다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일을 제한하자는 응답도 74%로 2023년의 57%보다 높다."
+            "x": "음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 놓고 말이 많다. '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 특히 크다. AI 곡이 서비스에 올라가는 통로가 바로 유통사여서다."
           },
           {
             "t": "p",
-            "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 아예 걸러내고 싶어 했고, 60%는 주로 AI로 만든 음악이 차트에 오르면 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고 2025년에는 19%였다."
-          },
-          {
-            "t": "p",
-            "x": "IFPI Sweden의 CEO Ludvig Werner는 “스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 말했다."
+            "x": "Music Ally가 유통사 세 곳에 AI 음악에 어떻게 대응하는지 물었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Four in five Swedes want\nAI music clearly labeled",
-          "body": "IFPI Sweden found 80% want AI music labeled, up from 65% in 2023, while 18% used AI tools to make music last month.",
-          "mini_headline": "Swedes want AI music labeled",
+          "headline": "How three distributors handle\nthe flood of AI music uploads",
+          "body": "Facing some 90,000 AI tracks a day, Music Ally asked three distributors how they are tackling AI uploads.",
+          "mini_headline": "How distributors tackle AI music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "IFPI Sweden’s Music Engagement Sweden 2026 study found that 80% of those surveyed want music created by AI to be clearly labeled, up from 65% in 2023, while 77% believe human creativity is essential to making music."
+                "x": "A mountain of AI-generated music is hitting streaming services: around 90,000 tracks a day according to Deezer."
               },
               {
                 "t": "p",
-                "x": "75% believe an artist’s music or voice should not be used to train AI without authorization, compared to 72% in 2025 and 61% in 2023. 74% want limits on what AI is allowed to do, versus 57% in 2023."
+                "x": "That's sparking a lot of conversation within the music industry about What Should Be Done About This, and specifically that Distributors Should Be Doing Something About This – because they're the pipes through which these AI tracks get onto the services."
               },
               {
                 "t": "p",
-                "x": "62% want to be able to opt out of AI-generated music completely through a setting in streaming services, and 60% believe mainly AI-generated music should not be allowed on the charts. In the past month, 18% have used AI tools to create music, compared with 19% in 2025."
-              },
-              {
-                "t": "p",
-                "x": "“Swedish music listeners clearly value human creativity,” said Ludvig Werner, CEO of IFPI Sweden."
+                "x": "Music Ally asked three distributors how they are tackling AI music."
               }
             ]
           }
         },
         "ja": {
-          "headline": "スウェーデン人の五人に四人\nAI音楽の明示を要望",
-          "body": "IFPI Sweden調査、AI音楽表示要望は80%(2023年65%)、AI作曲18%だ。",
-          "mini_headline": "スウェーデン人、AI音楽の表示望む",
+          "headline": "配信業者三社は\nAI楽曲の洪水にどう対処",
+          "body": "一日約90,000曲のAI楽曲を前に、Music Allyが配信業者三社に対策を聞いた。",
+          "mini_headline": "配信業者のAI音楽対策",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "IFPI SwedenのMusic Engagement Sweden 2026調査によると、回答者の80%がAIで作られた音楽を明確に表示すべきだと答え、2023年の65%から増えた。77%は音楽づくりに人間の創造性が不可欠だと考えている。"
+                "x": "AIで生成された（AI-generated）音楽が山のようにストリーミングサービスに押し寄せている。Deezerによれば、一日あたり約90,000曲にのぼる。"
               },
               {
                 "t": "p",
-                "x": "75%はアーティストの音楽や声を無許可でAIの学習に使うべきではないと考えており、2025年の72%、2023年の61%から増えた。74%はAIに許される行為に制限を求めており、2023年は57%だった。"
+                "x": "これを受けて音楽業界では「どうすべきか（What Should Be Done About This）」をめぐる議論が盛んで、とりわけ「配信業者が何か手を打つべきだ（Distributors Should Be Doing Something About This）」という声が強い。こうしたAIトラックがサービスに載る経路こそ配信業者だからだ。"
               },
               {
                 "t": "p",
-                "x": "62%はストリーミングサービスの設定でAI-generated音楽を完全に除外できるようにしたいと答え、60%は主にAIで生成された音楽をチャートに入れるべきではないと考えている。過去一か月にAIツールで音楽を作った人は18%で、2025年は19%だった。"
-              },
-              {
-                "t": "p",
-                "x": "「スウェーデンの音楽リスナーは明らかに人間の創造性を重視している」と、IFPI SwedenのCEOであるLudvig Wernerは述べた。"
+                "x": "Music Allyは配信業者三社に、AI音楽にどう取り組んでいるかを尋ねた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "五分之四瑞典人希望\nAI音乐明确标注",
-          "body": "IFPI Sweden调查中80%希望标注AI音乐（2023年65%），18%上月AI作曲。",
-          "mini_headline": "瑞典人希望标注AI音乐",
+          "headline": "三家发行商如何应对\nAI音乐上传洪流",
+          "body": "面对每天约90,000首AI曲目，Music Ally询问三家发行商如何应对AI上传。",
+          "mini_headline": "发行商如何应对AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "IFPI Sweden的Music Engagement Sweden 2026调查显示，80%的受访者希望AI创作的音乐被明确标注，高于2023年的65%；77%的人认为人类创造力对音乐创作不可或缺。"
+                "x": "大量AI生成（AI-generated）音乐正涌入流媒体平台：据Deezer统计，每天约有90,000首。"
               },
               {
                 "t": "p",
-                "x": "75%的人认为未经授权不应使用艺人的音乐或声音训练AI，2025年和2023年这一比例分别为72%和61%。74%的人希望限制AI可做的事，2023年为57%。"
+                "x": "这在音乐行业内引发了大量讨论，焦点是“该怎么办”（What Should Be Done About This），尤其是“发行商应该有所作为”（Distributors Should Be Doing Something About This）——因为这些AI曲目正是经由发行商这条管道进入各平台的。"
               },
               {
                 "t": "p",
-                "x": "62%的人希望能通过流媒体服务中的设置完全屏蔽AI-generated音乐，60%的人认为主要由AI生成的音乐不应进入排行榜。过去一个月中，18%的人用AI工具创作过音乐，2025年为19%。"
-              },
-              {
-                "t": "p",
-                "x": "IFPI Sweden CEO Ludvig Werner表示：“瑞典音乐听众显然重视人类的创造力。”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
-          "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
-          "mini_headline": "스웨덴인, AI 음악 표시 원해",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
-              },
-              {
-                "t": "p",
-                "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에서 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년 65%에서 늘어난 수치다. 77%는 음악을 만드는 데 인간의 창의성이 꼭 필요하다고 봤다."
-              },
-              {
-                "t": "p",
-                "x": "아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써선 안 된다는 응답은 75%였다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일을 제한하자는 응답도 74%로 2023년의 57%보다 높다."
-              },
-              {
-                "t": "p",
-                "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 아예 걸러내고 싶어 했고, 60%는 주로 AI로 만든 음악이 차트에 오르면 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고 2025년에는 19%였다."
-              },
-              {
-                "t": "p",
-                "x": "IFPI Sweden의 CEO Ludvig Werner는 “스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 말했다."
+                "x": "Music Ally询问了三家发行商如何应对AI音乐。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cuatro de cada cinco suecos\npiden etiquetar la música con AI",
-          "body": "Según IFPI Sweden, el 80% pide etiquetar la música con AI (65% en 2023) y el 18% creó música con AI el mes pasado.",
-          "mini_headline": "Los suecos piden etiquetar la música con AI",
+          "headline": "Tres distribuidoras frente a\nla avalancha de música con AI",
+          "body": "Ante unas 90,000 pistas de AI al día, Music Ally preguntó a tres distribuidoras cómo gestionan las subidas de AI.",
+          "mini_headline": "Cómo afrontan las distribuidoras la música de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "El estudio Music Engagement Sweden 2026 de IFPI Sweden concluye que el 80% de los encuestados quiere que la música creada con AI se etiquete con claridad, frente al 65% en 2023, mientras que el 77% considera que la creatividad humana es esencial para hacer música."
+                "x": "Una montaña de música generada por AI (AI-generated) está llegando a los servicios de streaming: unas 90,000 pistas al día, según Deezer."
               },
               {
                 "t": "p",
-                "x": "El 75% cree que la música o la voz de un artista no debe usarse para entrenar AI sin autorización, frente al 72% en 2025 y el 61% en 2023. El 74% quiere límites a lo que se permite hacer a la AI, frente al 57% en 2023."
+                "x": "Eso está generando mucho debate en la industria musical sobre qué hacer al respecto (What Should Be Done About This) y, en concreto, sobre la idea de que las distribuidoras deberían hacer algo (Distributors Should Be Doing Something About This), porque son las tuberías por las que estas pistas de AI llegan a los servicios."
               },
               {
                 "t": "p",
-                "x": "El 62% quiere poder excluir por completo la música generada por AI (AI-generated) mediante un ajuste en los servicios de streaming, y el 60% cree que la música generada principalmente por AI no debería entrar en las listas. En el último mes, el 18% ha usado herramientas de AI para crear música, frente al 19% en 2025."
+                "x": "Music Ally preguntó a tres distribuidoras cómo están abordando la música de AI."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "세 유통사, AI 음원\n홍수에 어떻게 맞서나",
+          "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
+          "mini_headline": "유통사 세 곳의 AI 음원 대응",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "“Los oyentes de música suecos valoran claramente la creatividad humana”, afirmó Ludvig Werner, CEO de IFPI Sweden."
+                "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스로 산더미처럼 밀려든다. Deezer 집계로는 하루 약 90,000곡이다."
+              },
+              {
+                "t": "p",
+                "x": "음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 놓고 말이 많다. '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 특히 크다. AI 곡이 서비스에 올라가는 통로가 바로 유통사여서다."
+              },
+              {
+                "t": "p",
+                "x": "Music Ally가 유통사 세 곳에 AI 음악에 어떻게 대응하는지 물었다."
               }
             ]
           }
@@ -1209,121 +1185,105 @@
       },
       "_i18n_passed": {
         "ja": {
-          "headline": "スウェーデン人の五人に四人\nAI音楽の明示を要望",
-          "body": "IFPI Sweden調査、AI音楽表示要望は80%(2023年65%)、AI作曲18%だ。",
-          "mini_headline": "スウェーデン人、AI音楽の表示望む",
+          "headline": "配信業者三社は\nAI楽曲の洪水にどう対処",
+          "body": "一日約90,000曲のAI楽曲を前に、Music Allyが配信業者三社に対策を聞いた。",
+          "mini_headline": "配信業者のAI音楽対策",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "IFPI SwedenのMusic Engagement Sweden 2026調査によると、回答者の80%がAIで作られた音楽を明確に表示すべきだと答え、2023年の65%から増えた。77%は音楽づくりに人間の創造性が不可欠だと考えている。"
+                "x": "AIで生成された（AI-generated）音楽が山のようにストリーミングサービスに押し寄せている。Deezerによれば、一日あたり約90,000曲にのぼる。"
               },
               {
                 "t": "p",
-                "x": "75%はアーティストの音楽や声を無許可でAIの学習に使うべきではないと考えており、2025年の72%、2023年の61%から増えた。74%はAIに許される行為に制限を求めており、2023年は57%だった。"
+                "x": "これを受けて音楽業界では「どうすべきか（What Should Be Done About This）」をめぐる議論が盛んで、とりわけ「配信業者が何か手を打つべきだ（Distributors Should Be Doing Something About This）」という声が強い。こうしたAIトラックがサービスに載る経路こそ配信業者だからだ。"
               },
               {
                 "t": "p",
-                "x": "62%はストリーミングサービスの設定でAI-generated音楽を完全に除外できるようにしたいと答え、60%は主にAIで生成された音楽をチャートに入れるべきではないと考えている。過去一か月にAIツールで音楽を作った人は18%で、2025年は19%だった。"
-              },
-              {
-                "t": "p",
-                "x": "「スウェーデンの音楽リスナーは明らかに人間の創造性を重視している」と、IFPI SwedenのCEOであるLudvig Wernerは述べた。"
+                "x": "Music Allyは配信業者三社に、AI音楽にどう取り組んでいるかを尋ねた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "五分之四瑞典人希望\nAI音乐明确标注",
-          "body": "IFPI Sweden调查中80%希望标注AI音乐（2023年65%），18%上月AI作曲。",
-          "mini_headline": "瑞典人希望标注AI音乐",
+          "headline": "三家发行商如何应对\nAI音乐上传洪流",
+          "body": "面对每天约90,000首AI曲目，Music Ally询问三家发行商如何应对AI上传。",
+          "mini_headline": "发行商如何应对AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "IFPI Sweden的Music Engagement Sweden 2026调查显示，80%的受访者希望AI创作的音乐被明确标注，高于2023年的65%；77%的人认为人类创造力对音乐创作不可或缺。"
+                "x": "大量AI生成（AI-generated）音乐正涌入流媒体平台：据Deezer统计，每天约有90,000首。"
               },
               {
                 "t": "p",
-                "x": "75%的人认为未经授权不应使用艺人的音乐或声音训练AI，2025年和2023年这一比例分别为72%和61%。74%的人希望限制AI可做的事，2023年为57%。"
+                "x": "这在音乐行业内引发了大量讨论，焦点是“该怎么办”（What Should Be Done About This），尤其是“发行商应该有所作为”（Distributors Should Be Doing Something About This）——因为这些AI曲目正是经由发行商这条管道进入各平台的。"
               },
               {
                 "t": "p",
-                "x": "62%的人希望能通过流媒体服务中的设置完全屏蔽AI-generated音乐，60%的人认为主要由AI生成的音乐不应进入排行榜。过去一个月中，18%的人用AI工具创作过音乐，2025年为19%。"
-              },
-              {
-                "t": "p",
-                "x": "IFPI Sweden CEO Ludvig Werner表示：“瑞典音乐听众显然重视人类的创造力。”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "스웨덴인 다섯 중 넷\nAI 음악 표시 원한다",
-          "body": "IFPI Sweden 조사에서 AI 음악 표시 요구는 65%에서 80%로 늘었다.",
-          "mini_headline": "스웨덴인, AI 음악 표시 원해",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
-              },
-              {
-                "t": "p",
-                "x": "IFPI Sweden의 Music Engagement Sweden 2026 연구에 따르면 응답자의 80%가 AI로 만든 음악에 명확한 표시를 원했다. 2023년의 65%보다 늘었다. 77%는 음악을 만드는 데 인간의 창의성이 필수라고 본다."
-              },
-              {
-                "t": "p",
-                "x": "75%는 아티스트의 음악이나 목소리를 허가 없이 AI 학습에 써서는 안 된다고 답했다. 2025년에는 72%, 2023년에는 61%였다. AI가 할 수 있는 일에 제한을 원하는 비율은 74%로, 2023년의 57%보다 높다."
-              },
-              {
-                "t": "p",
-                "x": "62%는 스트리밍 서비스 설정으로 AI 생성(AI-generated) 음악을 완전히 걸러낼 수 있기를 원했고, 60%는 주로 AI로 생성된 음악이 차트에 올라서는 안 된다고 봤다. 지난 한 달 동안 AI 도구로 음악을 만든 응답자는 18%였고, 2025년에는 19%였다."
-              },
-              {
-                "t": "p",
-                "x": "“스웨덴 음악 청취자는 인간의 창의성을 분명히 중시한다”고 IFPI Sweden의 CEO Ludvig Werner는 말했다."
+                "x": "Music Ally询问了三家发行商如何应对AI音乐。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cuatro de cada cinco suecos\npiden etiquetar la música con AI",
-          "body": "Según IFPI Sweden, el 80% pide etiquetar la música con AI (65% en 2023) y el 18% creó música con AI el mes pasado.",
-          "mini_headline": "Los suecos piden etiquetar la música con AI",
+          "headline": "Tres distribuidoras frente a\nla avalancha de música con AI",
+          "body": "Ante unas 90,000 pistas de AI al día, Music Ally preguntó a tres distribuidoras cómo gestionan las subidas de AI.",
+          "mini_headline": "Cómo afrontan las distribuidoras la música de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "El estudio Music Engagement Sweden 2026 de IFPI Sweden concluye que el 80% de los encuestados quiere que la música creada con AI se etiquete con claridad, frente al 65% en 2023, mientras que el 77% considera que la creatividad humana es esencial para hacer música."
+                "x": "Una montaña de música generada por AI (AI-generated) está llegando a los servicios de streaming: unas 90,000 pistas al día, según Deezer."
               },
               {
                 "t": "p",
-                "x": "El 75% cree que la música o la voz de un artista no debe usarse para entrenar AI sin autorización, frente al 72% en 2025 y el 61% en 2023. El 74% quiere límites a lo que se permite hacer a la AI, frente al 57% en 2023."
+                "x": "Eso está generando mucho debate en la industria musical sobre qué hacer al respecto (What Should Be Done About This) y, en concreto, sobre la idea de que las distribuidoras deberían hacer algo (Distributors Should Be Doing Something About This), porque son las tuberías por las que estas pistas de AI llegan a los servicios."
               },
               {
                 "t": "p",
-                "x": "El 62% quiere poder excluir por completo la música generada por AI (AI-generated) mediante un ajuste en los servicios de streaming, y el 60% cree que la música generada principalmente por AI no debería entrar en las listas. En el último mes, el 18% ha usado herramientas de AI para crear música, frente al 19% en 2025."
+                "x": "Music Ally preguntó a tres distribuidoras cómo están abordando la música de AI."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "세 유통사는 AI 음원\n홍수에 어떻게 대처하나",
+          "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
+          "mini_headline": "유통사들의 AI 음원 대응법",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
               },
               {
                 "t": "p",
-                "x": "“Los oyentes de música suecos valoran claramente la creatividad humana”, afirmó Ludvig Werner, CEO de IFPI Sweden."
+                "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스에 산더미처럼 밀려들고 있다. Deezer에 따르면 하루 약 90,000곡에 이른다."
+              },
+              {
+                "t": "p",
+                "x": "이 때문에 음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 두고 논의가 활발하고, 특히 '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 크다. 이런 AI 곡들이 서비스에 올라가는 통로가 바로 유통사이기 때문이다."
+              },
+              {
+                "t": "p",
+                "x": "Music Ally는 유통사 세 곳에 AI 음악에 어떻게 대응하고 있는지 물었다."
               }
             ]
           }
@@ -1331,321 +1291,191 @@
       }
     },
     {
-      "id": "music-komca-ai-training-pay",
-      "source_lang": "ko",
+      "id": "vespa-ensemble-separation",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "음저협 회장, AI 생성곡\n학습 보상제 제안",
-      "body": "음저협 회장이 100% AI 생성곡 학습에 쓰인 원작자에게 보상하자고 제안했다.",
-      "mini_headline": "음저협, AI 학습 보상 제안",
+      "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
+      "body": "VESPA는 화성이 크게 겹쳐도 목소리별 음높이를 실마리로 가수를 갈라낸다.",
+      "mini_headline": "VESPA, 합창을 목소리별로 분리",
       "tool": "Music",
-      "source": "스포츠경향",
-      "url": "https://sports.khan.co.kr/article/202612092153003",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.13907",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-            "cap": "한국음악저작권협회"
+            "t": "p",
+            "x": "보컬 앙상블에서 가수를 한 명씩 떼어 내기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹쳐서다. 분리기 대부분은 목소리마다 음높이와 정체를 따지지 않고, 음높이 조건부(pitch-conditioned) 시스템은 보통 외부에서 준 음높이 윤곽이나 고정된 성부 배정이 있어야 돌아간다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 내놓았다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기에서 나온 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 다시 쓴다. VESPA가 예측한 F0 궤적은 하나하나 화성 사전 정보로 바뀌고, 혼합 STFT 위에서 도는 경량 시간 마스크 헤드가 이를 다듬는다. 학습하는 건 3.6 million 파라미터 분리 헤드뿐이지만 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 모두 내놓는다."
           },
           {
             "t": "p",
-            "x": "사단법인 한국음악저작권협회(이하 음저협) 이시하 회장이 100% AI 생성곡에 대한 인간 창작자 보상금 제도의 필요성을 역설했다. 이 회장은 지난 3일 서울 소재 한 대학에서 ‘AI 기술의 발전에 따른 음악 창작 환경의 변화와 저작권의 미래’를 주제로 특별강연을 진행했다."
-          },
-          {
-            "t": "p",
-            "x": "인간의 창작적 기여가 없는 100% AI 생성물은 저작권 보호 대상이 아니며, 음저협과 해외 주요 음악저작권단체들도 이를 등록 대상에서 제외하고 있다. 그러나 이 회장은 “AI 생성곡을 등록 대상에서 제외하는 것만으로 창작자 보호가 완성되는 것은 아니다”라며 “AI가 학습한 음악의 창작자에게 정당한 대가가 돌아갈 수 있는 방안을 논의해야 할 때”라고 강조했다."
-          },
-          {
-            "t": "p",
-            "x": "이 회장은 AI 음악의 학습과 유통 전반에 걸친 새로운 창작자 보상 체계를 제안했다. AI 기업은 음악저작물을 학습할 때 정당하게 이용허락을 받고 저작권료를 지급해야 하며, 음악 플랫폼은 AI 생성물 유통으로 얻은 수익의 일부를 기존 창작자에게 돌려줘야 한다는 것이다. 이를 위한 ‘플랫폼 유통 수익 보상금’과 같은 새로운 권리의 도입을 검토할 필요가 있다고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "이 회장은 기술적 탐지와 전문가 검토, 창작 과정에 대한 소명 등 여러 단계의 검증을 통해 허위 등록을 방지하는 방안도 설명했다. 음저협은 회원 공청회와 국회 토론회 등 의견수렴 결과를 바탕으로 관련 기준안을 보완해 나갈 계획이다."
+            "x": "VESPA는 jaCappella 테스트곡에서 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체 성적은 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 격차를 벌린다. 오라클 정보 없이 활성 음원 수도 추정하고, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "음저협 회장, AI 생성곡\n학습 보상제 제안",
-          "body": "음저협 회장이 100% AI 생성곡 학습에 쓰인 원작자에게 보상하자고 제안했다.",
-          "mini_headline": "음저협, AI 학습 보상 제안",
+        "en": {
+          "headline": "VESPA pulls individual voices\nout of choirs and vocal groups",
+          "body": "VESPA isolates each singer in a vocal ensemble by conditioning on that voice's pitch, despite heavy harmonic overlap.",
+          "mini_headline": "VESPA splits choirs into voices",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "한국음악저작권협회"
+                "t": "p",
+                "x": "Separating individual singers from a vocal ensemble is challenging due to their shared timbre and extensive overlap in pitch and harmonics. Most separators are agnostic to the pitch and identity of each voice, while pitch-conditioned systems typically require externally supplied pitch contours or fixed voice assignments. We introduce VESPA, a transcribe-then-separate framework that repurposes the identity-consistent pitch slots of a frozen voice-flexible multi-pitch estimator to guide waveform reconstruction. VESPA converts each predicted F0 trajectory into a harmonic prior and refines it with a lightweight temporal mask head operating on the mixture STFT. The system outputs per-voice pitch, activity, timbre embeddings, and waveforms while training only a 3.6 million parameter separation head."
               },
               {
                 "t": "p",
-                "x": "사단법인 한국음악저작권협회(이하 음저협) 이시하 회장이 100% AI 생성곡에 대한 인간 창작자 보상금 제도의 필요성을 역설했다. 이 회장은 지난 3일 서울 소재 한 대학에서 ‘AI 기술의 발전에 따른 음악 창작 환경의 변화와 저작권의 미래’를 주제로 특별강연을 진행했다."
-              },
-              {
-                "t": "p",
-                "x": "인간의 창작적 기여가 없는 100% AI 생성물은 저작권 보호 대상이 아니며, 음저협과 해외 주요 음악저작권단체들도 이를 등록 대상에서 제외하고 있다. 그러나 이 회장은 “AI 생성곡을 등록 대상에서 제외하는 것만으로 창작자 보호가 완성되는 것은 아니다”라며 “AI가 학습한 음악의 창작자에게 정당한 대가가 돌아갈 수 있는 방안을 논의해야 할 때”라고 강조했다."
-              },
-              {
-                "t": "p",
-                "x": "이 회장은 AI 음악의 학습과 유통 전반에 걸친 새로운 창작자 보상 체계를 제안했다. AI 기업은 음악저작물을 학습할 때 정당하게 이용허락을 받고 저작권료를 지급해야 하며, 음악 플랫폼은 AI 생성물 유통으로 얻은 수익의 일부를 기존 창작자에게 돌려줘야 한다는 것이다. 이를 위한 ‘플랫폼 유통 수익 보상금’과 같은 새로운 권리의 도입을 검토할 필요가 있다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "이 회장은 기술적 탐지와 전문가 검토, 창작 과정에 대한 소명 등 여러 단계의 검증을 통해 허위 등록을 방지하는 방안도 설명했다. 음저협은 회원 공청회와 국회 토론회 등 의견수렴 결과를 바탕으로 관련 기준안을 보완해 나갈 계획이다."
+                "x": "On the jaCappella test songs, VESPA achieves a mean per-voice SI-SDR of 8.6 dB, comparable to an in-domain TF-GridNet baseline overall while increasingly outperforming it as the number of voices grows. VESPA also estimates the number of active sources without oracle knowledge and is preferred over TF-GridNet in a MUSHRA listening test by 8.5 points on average."
               }
             ]
           }
         },
-        "en": {
-          "headline": "KOMCA chief proposes training\npay for AI-generated songs",
-          "body": "KOMCA's chief proposed compensating the original creators whose works are used to train 100% AI-generated songs.",
-          "mini_headline": "KOMCA proposes AI training pay",
+        "ko": {
+          "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
+          "body": "VESPA는 화성이 크게 겹쳐도 목소리별 음높이를 실마리로 가수를 갈라낸다.",
+          "mini_headline": "VESPA, 합창을 목소리별로 분리",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "Korea Music Copyright Association"
+                "t": "p",
+                "x": "보컬 앙상블에서 가수를 한 명씩 떼어 내기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹쳐서다. 분리기 대부분은 목소리마다 음높이와 정체를 따지지 않고, 음높이 조건부(pitch-conditioned) 시스템은 보통 외부에서 준 음높이 윤곽이나 고정된 성부 배정이 있어야 돌아간다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 내놓았다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기에서 나온 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 다시 쓴다. VESPA가 예측한 F0 궤적은 하나하나 화성 사전 정보로 바뀌고, 혼합 STFT 위에서 도는 경량 시간 마스크 헤드가 이를 다듬는다. 학습하는 건 3.6 million 파라미터 분리 헤드뿐이지만 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 모두 내놓는다."
               },
               {
                 "t": "p",
-                "x": "Lee Si-ha, president of the Korea Music Copyright Association (KOMCA), an incorporated association, stressed the need for a compensation system for human creators in relation to 100% AI-generated songs. Lee gave a special lecture on the 3rd at a university in Seoul on the theme ‘Changes in the music creation environment brought by advances in AI technology and the future of copyright.’"
-              },
-              {
-                "t": "p",
-                "x": "100% AI-generated works with no human creative contribution are not protected by copyright, and KOMCA and major overseas music copyright organizations also exclude them from registration. But Lee stressed, “Excluding AI-generated songs from registration alone does not complete the protection of creators,” adding, “It is time to discuss ways for fair compensation to go to the creators of the music that AI has learned from.”"
-              },
-              {
-                "t": "p",
-                "x": "Lee proposed a new creator compensation system covering the training and distribution of AI music as a whole. AI companies should obtain proper licenses and pay royalties when training on musical works, and music platforms should return part of the revenue earned from distributing AI-generated content to existing creators. He added that it is necessary to consider introducing new rights such as a ‘platform distribution revenue compensation.’"
-              },
-              {
-                "t": "p",
-                "x": "Lee also explained ways to prevent false registrations through multiple stages of verification, including technical detection, expert review and explanations of the creative process. KOMCA plans to refine its draft standards based on the opinions gathered through member hearings and National Assembly forums."
+                "x": "VESPA는 jaCappella 테스트곡에서 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체 성적은 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 격차를 벌린다. 오라클 정보 없이 활성 음원 수도 추정하고, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "韓国音著協会長、\nAI生成曲の学習補償提案",
-          "body": "韓国音著協会長が、100% AI生成曲の学習に使われた原作者への補償を提案した。",
-          "mini_headline": "音著協、AI学習補償を提案",
+          "headline": "VESPA、合唱から\n個々の声を分離",
+          "body": "VESPAは倍音が大きく重なっても、各声部のピッチを手がかりに歌い手を個別に分離する。",
+          "mini_headline": "VESPA、合唱を声部ごとに分離",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "韓国音楽著作権協会"
+                "t": "p",
+                "x": "ボーカルアンサンブルから個々の歌い手を分離するのは難しい。音色が似ているうえ、ピッチと倍音が大きく重なるためだ。多くの分離手法は各声部のピッチや識別を考慮せず、ピッチ条件付き（pitch-conditioned）のシステムは通常、外部から与えられるピッチ輪郭や固定された声部割り当てを必要とする。本研究では、採譜してから分離する（transcribe-then-separate）フレームワークVESPAを提案する。VESPAは、凍結したvoice-flexibleなmulti-pitch推定器が持つidentity-consistentなピッチスロットを転用し、波形再構成を導く。VESPAは予測した各F0軌跡を倍音事前分布に変換し、混合音のSTFT上で動作する軽量な時間マスクヘッドで精緻化する。システムは3.6 million パラメータの分離ヘッドだけを学習し、声部ごと（per-voice）のピッチ、活動、音色埋め込み、波形を出力する。"
               },
               {
                 "t": "p",
-                "x": "社団法人韓国音楽著作権協会(以下、音著協)のイ・シハ会長は、100% AI生成曲に対する人間の創作者への補償金制度の必要性を力説した。イ会長は去る3日、ソウルのある大学で「AI技術の発展に伴う音楽創作環境の変化と著作権の未来」をテーマに特別講演を行った。"
-              },
-              {
-                "t": "p",
-                "x": "人間の創作的寄与のない100% AI生成物は著作権保護の対象ではなく、音著協や海外の主要な音楽著作権団体もこれを登録対象から除外している。しかしイ会長は「AI生成曲を登録対象から除外するだけで創作者の保護が完成するわけではない」とし、「AIが学習した音楽の創作者に正当な対価が戻る方策を議論すべき時だ」と強調した。"
-              },
-              {
-                "t": "p",
-                "x": "イ会長は、AI音楽の学習と流通全般にわたる新たな創作者補償体系を提案した。AI企業は音楽著作物を学習する際に正当に利用許諾を得て著作権使用料を支払うべきであり、音楽プラットフォームはAI生成物の流通で得た収益の一部を既存の創作者に還元すべきだという。そのための「プラットフォーム流通収益補償金」のような新たな権利の導入を検討する必要があると付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "イ会長は、技術的な検出や専門家によるレビュー、創作過程の説明など複数段階の検証によって虚偽登録を防ぐ方策も説明した。音著協は、会員公聴会や国会討論会などでの意見集約の結果をもとに、関連基準案を補完していく計画だ。"
+                "x": "jaCappellaのテスト曲で、VESPAは声部ごと（per-voice）の平均SI-SDR 8.6 dBを達成した。全体ではin-domainのTF-GridNetベースラインと同等で、声部数が増えるほど差を広げて上回る。VESPAはオラクル知識なしでアクティブな音源数も推定し、MUSHRA聴取テストでは平均8.5ポイント差でTF-GridNetより好まれた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国音著协会长提议\nAI生成曲训练补偿",
-          "body": "韩国音著协会长提议，向被用于训练100% AI生成歌曲的原作者给予补偿。",
-          "mini_headline": "音著协提议AI训练补偿",
+          "headline": "VESPA从合唱中\n分离出每个人声",
+          "body": "VESPA以各声部的音高为条件，在和声高度重叠时仍能分离出每位歌手。",
+          "mini_headline": "VESPA将合唱拆分为单个人声",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "韩国音乐著作权协会"
+                "t": "p",
+                "x": "从人声合唱中分离出每位歌手颇具挑战，因为他们音色相近，音高与谐波大量重叠。多数分离器并不关注每个声部的音高与身份，而音高条件化（pitch-conditioned）系统通常需要外部提供的音高轮廓或固定的声部分配。我们提出VESPA，这是一种先转录后分离（transcribe-then-separate）的框架，它将一个冻结的声部灵活（voice-flexible）多音高（multi-pitch）估计器中身份一致（identity-consistent）的音高槽位重新用于引导波形重建。VESPA将每条预测的F0轨迹转换为谐波先验，并通过一个作用于混合STFT的轻量时间掩码头加以细化。该系统输出逐声部（per-voice）的音高、活动、音色嵌入与波形，而只需训练一个3.6 million 参数的分离头。"
               },
               {
                 "t": "p",
-                "x": "社团法人韩国音乐著作权协会（以下简称音著协）会长Lee Si-ha强调，有必要针对100% AI生成歌曲建立人类创作者补偿金制度。Lee会长于3日在首尔一所大学以“AI技术发展带来的音乐创作环境变化与著作权的未来”为题发表特别演讲。"
-              },
-              {
-                "t": "p",
-                "x": "没有人类创作贡献的100% AI生成物不受著作权保护，音著协和海外主要音乐著作权团体也将其排除在登记对象之外。但Lee会长强调：“仅仅将AI生成歌曲排除在登记对象之外，并不能实现对创作者的完整保护”，“现在是时候讨论如何让AI所学习音乐的创作者获得正当报酬了”。"
-              },
-              {
-                "t": "p",
-                "x": "Lee会长提出了覆盖AI音乐训练与流通全过程的新型创作者补偿体系：AI企业在用音乐作品进行训练时应依法取得使用许可并支付著作权使用费，音乐平台则应将通过流通AI生成物获得的部分收益返还给原有创作者。他补充说，有必要考虑引入“平台流通收益补偿金”等新权利。"
-              },
-              {
-                "t": "p",
-                "x": "Lee会长还介绍了通过技术检测、专家审核及创作过程说明等多阶段核查来防止虚假登记的方案。音著协计划根据会员听证会和国会研讨会等征求意见的结果，进一步完善相关标准草案。"
+                "x": "在jaCappella测试歌曲上，VESPA实现了8.6 dB的逐声部（per-voice）平均SI-SDR，整体与域内（in-domain）TF-GridNet基线相当，且随着声部数量增加而越来越明显地超越它。VESPA还能在没有oracle信息的情况下估计活跃音源数量，并在MUSHRA听感测试中平均以8.5分的优势比TF-GridNet更受青睐。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El jefe de KOMCA propone pagar\npor entrenar canciones con IA",
-          "body": "El presidente de KOMCA propuso compensar a los autores cuyas obras entrenan canciones 100% generadas por IA.",
-          "mini_headline": "KOMCA propone pagar por el entrenamiento de IA",
+          "headline": "VESPA separa cada voz\nde coros y grupos vocales",
+          "body": "VESPA aísla a cada cantante de un conjunto vocal a partir del tono de su voz, pese al gran solapamiento armónico.",
+          "mini_headline": "VESPA separa los coros en voces",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "Asociación de Derechos de Autor Musicales de Corea"
+                "t": "p",
+                "x": "Separar a cada cantante de un conjunto vocal es difícil porque comparten timbre y se solapan mucho en tono y armónicos. La mayoría de los separadores ignoran el tono y la identidad de cada voz, mientras que los sistemas pitch-conditioned (condicionados por el tono) suelen requerir contornos de tono aportados externamente o asignaciones fijas de voces. Presentamos VESPA, un marco transcribe-then-separate (transcribir y luego separar) que reutiliza los espacios de tono identity-consistent (coherentes con la identidad) de un estimador multi-pitch voice-flexible congelado para guiar la reconstrucción de la forma de onda. VESPA convierte cada trayectoria de F0 predicha en un prior armónico y la refina con un cabezal ligero de máscara temporal que opera sobre la STFT de la mezcla. El sistema produce tono, actividad, embeddings de timbre y formas de onda per-voice (por voz), y solo entrena un cabezal de separación de 3.6 millones de parámetros."
               },
               {
                 "t": "p",
-                "x": "Lee Si-ha, presidente de la Asociación de Derechos de Autor Musicales de Corea (KOMCA), entidad constituida como asociación, defendió la necesidad de un sistema de compensación para los creadores humanos frente a las canciones 100% generadas por IA. Lee dio el día 3 una conferencia especial en una universidad de Seúl sobre el tema ‘Los cambios en el entorno de creación musical por el avance de la tecnología de IA y el futuro de los derechos de autor’."
-              },
-              {
-                "t": "p",
-                "x": "Las obras 100% generadas por IA sin aportación creativa humana no están protegidas por derechos de autor, y KOMCA y las principales entidades de derechos de autor musicales del extranjero también las excluyen del registro. Sin embargo, Lee subrayó: “Excluir del registro las canciones generadas por IA no basta para completar la protección de los creadores”, y añadió: “Es momento de debatir cómo garantizar una retribución justa a los creadores de la música con la que aprende la IA”."
-              },
-              {
-                "t": "p",
-                "x": "Lee propuso un nuevo sistema de compensación para los creadores que abarque el entrenamiento y la distribución de la música de IA. Las empresas de IA deberían obtener las licencias correspondientes y pagar derechos de autor al entrenar con obras musicales, y las plataformas musicales deberían devolver a los creadores existentes parte de los ingresos obtenidos por distribuir contenido generado por IA. Añadió que es necesario estudiar la introducción de nuevos derechos, como una ‘compensación por ingresos de distribución en plataformas’."
-              },
-              {
-                "t": "p",
-                "x": "Lee también explicó cómo evitar registros falsos mediante una verificación en varias fases, que incluye detección técnica, revisión de expertos y la justificación del proceso creativo. KOMCA prevé completar el borrador de criterios a partir de las opiniones recogidas en audiencias con socios y foros en la Asamblea Nacional."
+                "x": "En las canciones de prueba de jaCappella, VESPA logra un SI-SDR medio per-voice (por voz) de 8.6 dB, comparable en conjunto a una línea base TF-GridNet in-domain y cada vez mejor que ella a medida que crece el número de voces. VESPA también estima el número de fuentes activas sin conocimiento oracle y es preferido frente a TF-GridNet en una prueba de escucha MUSHRA por 8.5 puntos de media."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "KOMCA chief proposes training\npay for AI-generated songs",
-          "body": "KOMCA's chief proposed compensating the original creators whose works are used to train 100% AI-generated songs.",
-          "mini_headline": "KOMCA proposes AI training pay",
+        "ko": {
+          "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
+          "body": "VESPA는 화성이 크게 겹쳐도 각 목소리의 음높이를 조건으로 가수를 분리한다.",
+          "mini_headline": "VESPA, 합창을 목소리별로 분리",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "Korea Music Copyright Association"
+                "t": "p",
+                "x": "보컬 앙상블에서 가수 한 명 한 명을 분리하기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹치기 때문이다. 대부분의 분리기는 각 목소리의 음높이와 정체를 고려하지 않으며, 음높이 조건부(pitch-conditioned) 시스템은 대개 외부에서 주어진 음높이 윤곽이나 고정된 성부 배정을 필요로 한다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 제안한다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기의 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 재활용한다. VESPA는 예측한 각 F0 궤적을 화성 사전 정보로 바꾸고, 혼합 STFT 위에서 작동하는 경량 시간 마스크 헤드로 이를 다듬는다. 이 시스템은 3.6 million 파라미터 분리 헤드만 학습하면서 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 출력한다."
               },
               {
                 "t": "p",
-                "x": "Lee Si-ha, president of the Korea Music Copyright Association (KOMCA), an incorporated association, stressed the need for a compensation system for human creators in relation to 100% AI-generated songs. Lee gave a special lecture on the 3rd at a university in Seoul on the theme ‘Changes in the music creation environment brought by advances in AI technology and the future of copyright.’"
-              },
-              {
-                "t": "p",
-                "x": "100% AI-generated works with no human creative contribution are not protected by copyright, and KOMCA and major overseas music copyright organizations also exclude them from registration. But Lee stressed, “Excluding AI-generated songs from registration alone does not complete the protection of creators,” adding, “It is time to discuss ways for fair compensation to go to the creators of the music that AI has learned from.”"
-              },
-              {
-                "t": "p",
-                "x": "Lee proposed a new creator compensation system covering the training and distribution of AI music as a whole. AI companies should obtain proper licenses and pay royalties when training on musical works, and music platforms should return part of the revenue earned from distributing AI-generated content to existing creators. He added that it is necessary to consider introducing new rights such as a ‘platform distribution revenue compensation.’"
-              },
-              {
-                "t": "p",
-                "x": "Lee also explained ways to prevent false registrations through multiple stages of verification, including technical detection, expert review and explanations of the creative process. KOMCA plans to refine its draft standards based on the opinions gathered through member hearings and National Assembly forums."
+                "x": "jaCappella 테스트곡에서 VESPA는 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체적으로는 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 점점 더 앞선다. VESPA는 오라클 정보 없이 활성 음원 수도 추정하며, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "韓国音著協会長、\nAI生成曲の学習補償提案",
-          "body": "韓国音著協会長が、100% AI生成曲の学習に使われた原作者への補償を提案した。",
-          "mini_headline": "音著協、AI学習補償を提案",
+          "headline": "VESPA、合唱から\n個々の声を分離",
+          "body": "VESPAは倍音が大きく重なっても、各声部のピッチを手がかりに歌い手を個別に分離する。",
+          "mini_headline": "VESPA、合唱を声部ごとに分離",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "韓国音楽著作権協会"
+                "t": "p",
+                "x": "ボーカルアンサンブルから個々の歌い手を分離するのは難しい。音色が似ているうえ、ピッチと倍音が大きく重なるためだ。多くの分離手法は各声部のピッチや識別を考慮せず、ピッチ条件付き（pitch-conditioned）のシステムは通常、外部から与えられるピッチ輪郭や固定された声部割り当てを必要とする。本研究では、採譜してから分離する（transcribe-then-separate）フレームワークVESPAを提案する。VESPAは、凍結したvoice-flexibleなmulti-pitch推定器が持つidentity-consistentなピッチスロットを転用し、波形再構成を導く。VESPAは予測した各F0軌跡を倍音事前分布に変換し、混合音のSTFT上で動作する軽量な時間マスクヘッドで精緻化する。システムは3.6 million パラメータの分離ヘッドだけを学習し、声部ごと（per-voice）のピッチ、活動、音色埋め込み、波形を出力する。"
               },
               {
                 "t": "p",
-                "x": "社団法人韓国音楽著作権協会(以下、音著協)のイ・シハ会長は、100% AI生成曲に対する人間の創作者への補償金制度の必要性を力説した。イ会長は去る3日、ソウルのある大学で「AI技術の発展に伴う音楽創作環境の変化と著作権の未来」をテーマに特別講演を行った。"
-              },
-              {
-                "t": "p",
-                "x": "人間の創作的寄与のない100% AI生成物は著作権保護の対象ではなく、音著協や海外の主要な音楽著作権団体もこれを登録対象から除外している。しかしイ会長は「AI生成曲を登録対象から除外するだけで創作者の保護が完成するわけではない」とし、「AIが学習した音楽の創作者に正当な対価が戻る方策を議論すべき時だ」と強調した。"
-              },
-              {
-                "t": "p",
-                "x": "イ会長は、AI音楽の学習と流通全般にわたる新たな創作者補償体系を提案した。AI企業は音楽著作物を学習する際に正当に利用許諾を得て著作権使用料を支払うべきであり、音楽プラットフォームはAI生成物の流通で得た収益の一部を既存の創作者に還元すべきだという。そのための「プラットフォーム流通収益補償金」のような新たな権利の導入を検討する必要があると付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "イ会長は、技術的な検出や専門家によるレビュー、創作過程の説明など複数段階の検証によって虚偽登録を防ぐ方策も説明した。音著協は、会員公聴会や国会討論会などでの意見集約の結果をもとに、関連基準案を補完していく計画だ。"
+                "x": "jaCappellaのテスト曲で、VESPAは声部ごと（per-voice）の平均SI-SDR 8.6 dBを達成した。全体ではin-domainのTF-GridNetベースラインと同等で、声部数が増えるほど差を広げて上回る。VESPAはオラクル知識なしでアクティブな音源数も推定し、MUSHRA聴取テストでは平均8.5ポイント差でTF-GridNetより好まれた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国音著协会长提议\nAI生成曲训练补偿",
-          "body": "韩国音著协会长提议，向被用于训练100% AI生成歌曲的原作者给予补偿。",
-          "mini_headline": "音著协提议AI训练补偿",
+          "headline": "VESPA从合唱中\n分离出每个人声",
+          "body": "VESPA以各声部的音高为条件，在和声高度重叠时仍能分离出每位歌手。",
+          "mini_headline": "VESPA将合唱拆分为单个人声",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "韩国音乐著作权协会"
+                "t": "p",
+                "x": "从人声合唱中分离出每位歌手颇具挑战，因为他们音色相近，音高与谐波大量重叠。多数分离器并不关注每个声部的音高与身份，而音高条件化（pitch-conditioned）系统通常需要外部提供的音高轮廓或固定的声部分配。我们提出VESPA，这是一种先转录后分离（transcribe-then-separate）的框架，它将一个冻结的声部灵活（voice-flexible）多音高（multi-pitch）估计器中身份一致（identity-consistent）的音高槽位重新用于引导波形重建。VESPA将每条预测的F0轨迹转换为谐波先验，并通过一个作用于混合STFT的轻量时间掩码头加以细化。该系统输出逐声部（per-voice）的音高、活动、音色嵌入与波形，而只需训练一个3.6 million 参数的分离头。"
               },
               {
                 "t": "p",
-                "x": "社团法人韩国音乐著作权协会（以下简称音著协）会长Lee Si-ha强调，有必要针对100% AI生成歌曲建立人类创作者补偿金制度。Lee会长于3日在首尔一所大学以“AI技术发展带来的音乐创作环境变化与著作权的未来”为题发表特别演讲。"
-              },
-              {
-                "t": "p",
-                "x": "没有人类创作贡献的100% AI生成物不受著作权保护，音著协和海外主要音乐著作权团体也将其排除在登记对象之外。但Lee会长强调：“仅仅将AI生成歌曲排除在登记对象之外，并不能实现对创作者的完整保护”，“现在是时候讨论如何让AI所学习音乐的创作者获得正当报酬了”。"
-              },
-              {
-                "t": "p",
-                "x": "Lee会长提出了覆盖AI音乐训练与流通全过程的新型创作者补偿体系：AI企业在用音乐作品进行训练时应依法取得使用许可并支付著作权使用费，音乐平台则应将通过流通AI生成物获得的部分收益返还给原有创作者。他补充说，有必要考虑引入“平台流通收益补偿金”等新权利。"
-              },
-              {
-                "t": "p",
-                "x": "Lee会长还介绍了通过技术检测、专家审核及创作过程说明等多阶段核查来防止虚假登记的方案。音著协计划根据会员听证会和国会研讨会等征求意见的结果，进一步完善相关标准草案。"
+                "x": "在jaCappella测试歌曲上，VESPA实现了8.6 dB的逐声部（per-voice）平均SI-SDR，整体与域内（in-domain）TF-GridNet基线相当，且随着声部数量增加而越来越明显地超越它。VESPA还能在没有oracle信息的情况下估计活跃音源数量，并在MUSHRA听感测试中平均以8.5分的优势比TF-GridNet更受青睐。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El jefe de KOMCA propone pagar\npor entrenar canciones con IA",
-          "body": "El presidente de KOMCA propuso compensar a los autores cuyas obras entrenan canciones 100% generadas por IA.",
-          "mini_headline": "KOMCA propone pagar por el entrenamiento de IA",
+          "headline": "VESPA separa cada voz\nde coros y grupos vocales",
+          "body": "VESPA aísla a cada cantante de un conjunto vocal a partir del tono de su voz, pese al gran solapamiento armónico.",
+          "mini_headline": "VESPA separa los coros en voces",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
-                "cap": "Asociación de Derechos de Autor Musicales de Corea"
+                "t": "p",
+                "x": "Separar a cada cantante de un conjunto vocal es difícil porque comparten timbre y se solapan mucho en tono y armónicos. La mayoría de los separadores ignoran el tono y la identidad de cada voz, mientras que los sistemas pitch-conditioned (condicionados por el tono) suelen requerir contornos de tono aportados externamente o asignaciones fijas de voces. Presentamos VESPA, un marco transcribe-then-separate (transcribir y luego separar) que reutiliza los espacios de tono identity-consistent (coherentes con la identidad) de un estimador multi-pitch voice-flexible congelado para guiar la reconstrucción de la forma de onda. VESPA convierte cada trayectoria de F0 predicha en un prior armónico y la refina con un cabezal ligero de máscara temporal que opera sobre la STFT de la mezcla. El sistema produce tono, actividad, embeddings de timbre y formas de onda per-voice (por voz), y solo entrena un cabezal de separación de 3.6 millones de parámetros."
               },
               {
                 "t": "p",
-                "x": "Lee Si-ha, presidente de la Asociación de Derechos de Autor Musicales de Corea (KOMCA), entidad constituida como asociación, defendió la necesidad de un sistema de compensación para los creadores humanos frente a las canciones 100% generadas por IA. Lee dio el día 3 una conferencia especial en una universidad de Seúl sobre el tema ‘Los cambios en el entorno de creación musical por el avance de la tecnología de IA y el futuro de los derechos de autor’."
-              },
-              {
-                "t": "p",
-                "x": "Las obras 100% generadas por IA sin aportación creativa humana no están protegidas por derechos de autor, y KOMCA y las principales entidades de derechos de autor musicales del extranjero también las excluyen del registro. Sin embargo, Lee subrayó: “Excluir del registro las canciones generadas por IA no basta para completar la protección de los creadores”, y añadió: “Es momento de debatir cómo garantizar una retribución justa a los creadores de la música con la que aprende la IA”."
-              },
-              {
-                "t": "p",
-                "x": "Lee propuso un nuevo sistema de compensación para los creadores que abarque el entrenamiento y la distribución de la música de IA. Las empresas de IA deberían obtener las licencias correspondientes y pagar derechos de autor al entrenar con obras musicales, y las plataformas musicales deberían devolver a los creadores existentes parte de los ingresos obtenidos por distribuir contenido generado por IA. Añadió que es necesario estudiar la introducción de nuevos derechos, como una ‘compensación por ingresos de distribución en plataformas’."
-              },
-              {
-                "t": "p",
-                "x": "Lee también explicó cómo evitar registros falsos mediante una verificación en varias fases, que incluye detección técnica, revisión de expertos y la justificación del proceso creativo. KOMCA prevé completar el borrador de criterios a partir de las opiniones recogidas en audiencias con socios y foros en la Asamblea Nacional."
+                "x": "En las canciones de prueba de jaCappella, VESPA logra un SI-SDR medio per-voice (por voz) de 8.6 dB, comparable en conjunto a una línea base TF-GridNet in-domain y cada vez mejor que ella a medida que crece el número de voces. VESPA también estima el número de fuentes activas sin conocimiento oracle y es preferido frente a TF-GridNet en una prueba de escucha MUSHRA por 8.5 puntos de media."
               }
             ]
           }

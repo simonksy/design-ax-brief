@@ -14205,6 +14205,130 @@
           "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
         }
       ]
+    },
+    "science/google-wmo-flood-pilot": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Durante los últimos tres años, Google colaboró con la World Meteorological Organization y con agencias nacionales de Czechia, Nigeria, Uruguay y Viet Nam para evaluar en entornos operativos pronósticos globales de inundaciones basados en aprendizaje automático. Los socios compartieron registros históricos de caudal de 279 estaciones de aforo."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+          "cap": "Unas 15,000 estaciones de aforo públicas usadas para entrenar el modelo global y las cuatro regiones piloto de la WMO."
+        },
+        {
+          "t": "p",
+          "x": "El modelo es una red neuronal LSTM entrenada con unas 15,000 cuencas públicas de todo el mundo. Añadir los registros nacionales de caudal elevó la mediana de la Kling-Gupta Efficiency (KGE) de 0.57 a 0.73 y la Nash-Sutcliffe Efficiency de 0.51 a 0.64. Entrenar con estaciones de las mismas redes fluviales recuperó entre el 72% (KGE) y el 89% (NSE) de la brecha de rendimiento entre cuencas aforadas y no aforadas."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+          "cap": "Distribuciones de la habilidad KGE a 0-day en las estaciones de los socios."
+        },
+        {
+          "t": "p",
+          "x": "En Czechia, el modelo operativo local del CHMI superó al modelo con aforos de Google con plazos de 0–1 días; al día 7 ambos fueron comparables. Los comentarios de los socios llevaron a Google a liberar como código abierto su marco hidrológico, y las lecciones dieron forma al piloto posterior de la WMO con siete centros de modelización y 14 agencias nacionales."
+        }
+      ]
+    },
+    "science/diii-d-ml-spectroscopy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+          "cap": "La luz del combustible de fusión viaja por fibras ópticas hasta un espectrómetro hecho a medida. Credit: Shaun Haskey / PPPL"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de PPPL, General Atomics y Princeton University crearon un sistema de aprendizaje automático que analiza la luz emitida por el combustible de fusión en el tokamak DIII-D, con datos del diagnóstico Main Ion Charge Exchange Recombination (MICER). Reduce el tiempo necesario para analizar estos datos de varias horas a segundos."
+        },
+        {
+          "t": "p",
+          "x": "La comunidad había analizado sobre todo impurezas de carbono como sustituto del deuterio; el nuevo enfoque mide el combustible directamente: cuánta temperatura alcanza y a qué velocidad gira el plasma. Alessandro Bortolon dijo que la comunidad \"ha estado mirando la sombra de las magnitudes que queríamos conocer\"."
+        },
+        {
+          "t": "p",
+          "x": "El equipo planea aplicarlo a todos los experimentos de DIII-D desde que el diagnóstico empezó a funcionar hace más de 12 años, y a experimentos futuros. El trabajo se publica en Review of Scientific Instruments."
+        }
+      ]
+    },
+    "science/kth-quantum-neural-operator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+          "cap": "Salida medida con ruido, salida esperada sin ruido y resultado con mitigación de errores."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores del KTH Royal Institute of Technology desarrollaron un método de aprendizaje automático que recupera respuestas correctas de cálculos cuánticos con ruido, usando la estructura matemática del algoritmo de búsqueda de orden de Shor para reconstruir cómo serían los resultados sin errores. \"El ruido no siempre borra ese patrón por completo\", dijo el coautor Stefano Markidis."
+        },
+        {
+          "t": "p",
+          "x": "En 1,351 casos de prueba simulados, la tasa de recuperación de respuestas correctas pasó de una base del 19% al 34%. Entrenado con datos simulados y probado en cinco procesadores cuánticos de IBM, aumentó las configuraciones de circuito exitosas de 35 a 53 de 101."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+          "cap": "Transferencia zero-shot de la mitigación basada en FNO al hardware cuántico de IBM."
+        },
+        {
+          "t": "p",
+          "x": "Los autores señalan que el enfoque podría complementar la corrección de errores cuánticos convencional. El estudio se publica en Algorithms."
+        }
+      ]
+    },
+    "science/baylor-hippocampus-llm-attention": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+          "cap": "Puntos de registro en el hipocampo. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores del Baylor College of Medicine, la Rice University y otras instituciones registraron neuronas individuales del hipocampo de 10 personas con epilepsia mientras escuchaban unos 45 minutos del pódcast The Moth Radio Hour."
+        },
+        {
+          "t": "p",
+          "x": "Las neuronas codificaban el significado de las palabras y la posición de cada palabra dentro de una cláusula. La respuesta a una palabra combinaba su propio significado con contribuciones ponderadas de las palabras anteriores, y esos pesos se correlacionaban con los pesos de atención de un LLM que procesaba el mismo lenguaje."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+          "cap": "Cuánto influyó cada palabra previa en \"team\" en el LLM (azul) y en los datos cerebrales (rojo)."
+        },
+        {
+          "t": "p",
+          "x": "Los autores sugieren que el hipocampo podría usar cálculos parecidos a la self-attention de un LLM. El estudio se publica en Nature Human Behaviour."
+        }
+      ]
+    },
+    "science/science-molecule-one-gemini-coupling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores de Google DeepMind y Molecule One han usado inteligencia artificial y robots de laboratorio para desarrollar una forma de crear enlaces carbono-carbono sin un paso intermedio de purificación. Las empresas anunciaron los resultados el 30 de noviembre en un preprint de ChemRxiv que no ha sido revisado por pares."
+        },
+        {
+          "t": "img",
+          "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+          "cap": "Un robot pipeteador Opentrons OT-2 prepara reacciones químicas en el Maria Lab de Molecule One. Crédito: Molecule One"
+        },
+        {
+          "t": "p",
+          "x": "La reacción une una amina primaria y un aldehído mediante aminación reductora y luego elimina el átomo de nitrógeno que hace de puente para formar un enlace carbono-carbono. Los químicos seleccionaron 3 de 10 propuestas sin purificación del modelo Gemini 4 de Google para probarlas; el laboratorio automatizado y plataforma de AI de Molecule One, Maria, planificó los experimentos, ejecutó reacciones a escala de microlitros y estimó los rendimientos."
+        },
+        {
+          "t": "p",
+          "x": "Un primer cribado en placa 384-well no produjo el producto final. Un cribado revisado de 1,728 experimentos halló que 37 de 96 pares amina-aldehído dieron rendimientos estimados superiores al 10% en al menos un conjunto de condiciones. En experimentos posteriores one-pot en mesa de laboratorio con metanol, el equipo aisló tres productos con rendimientos de entre el 3.9% y el 20.5%."
+        },
+        {
+          "t": "p",
+          "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
+        }
+      ]
     }
   }
 }

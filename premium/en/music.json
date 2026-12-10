@@ -14305,6 +14305,122 @@
           "x": "MRT3 runs locally on Apple Silicon through an open-source C++/MLX streaming engine, sustaining one frame every 40 ms, using a sliding-window KV cache, 8-bit quantization and single-pass CFG distillation."
         }
       ]
+    },
+    "music/nz-aotearoa-charts-aiban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+        },
+        {
+          "t": "p",
+          "x": "New Zealand is following in Australia's footsteps and has decided to introduce new eligibility rules for the Official Aotearoa Music Charts, which altogether ban AI music. Under the new rules, which will take effect from December 14th, fully AI-generated recordings will be prevented from appearing on the New Zealand charts."
+        },
+        {
+          "t": "p",
+          "x": "However, artists will still be allowed to incorporate elements of artificial intelligence into their creative process, as long as it doesn't substantially overtake the human element of their craft. Each song entered must also comply with applicable laws and raise no concerns about streaming or chart manipulation."
+        },
+        {
+          "t": "p",
+          "x": "Ineligible recordings may be removed from the Charts prospectively or retrospectively, with chart positions adjusted, accreditations withdrawn and any Number One Award revoked; they are also not eligible for the Aotearoa Music Awards."
+        },
+        {
+          "t": "p",
+          "x": "This August, ARIA updated its Code of Practice to align with principles stated by the global recording industry. The decision was in some way informed by the success of Josh Fawaz's AI-assisted cover of Madonna's 'Like a Prayer', which became the most-played song on Australian radio."
+        },
+        {
+          "t": "p",
+          "x": "Elsewhere, Tidal recently announced plans to ban AI-generated songs, deleting all 29 million currently in the system."
+        }
+      ]
+    },
+    "music/dalessio-voice-clone": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Neapolitan singer-songwiter Gigi D'Alessio said Wednesday that Artificial Intelligence had cloned his voice for a song he never made, stressing that the entertainment world was \"in a bad spot\" because of these developments."
+        },
+        {
+          "t": "p",
+          "x": "\"Just a few days ago, I noticed a song had been released that features my voice—yet I never recorded it. We're in a bad spot,\" said D'Alessio on the sidelines of a conference on artificial intelligence and human creativity, hosted by the University of Salerno."
+        },
+        {
+          "t": "p",
+          "x": "\"I asked my record label, Sony, what could be done, and they told me, 'Nothing,'\" he explained. \"That's the worst part. But I'm not worried about myself; I'm worried about the many young people coming up who believe in music and want to pursue this path.\""
+        },
+        {
+          "t": "p",
+          "x": "\"I'm not against artificial intelligence,\" D'Alessio added. \"I'm actually in favor of it—but you have to understand the field; you can't let artificial intelligence become your slave.\""
+        },
+        {
+          "t": "p",
+          "x": "On copyright for singers' voices, he said: \"My own voice is, in effect, copyrighted—it's a recorded voice. In theory, artificial intelligence shouldn't be able to reproduce it. Regardless, they've found a way to create a song using my voice, and they'll be doing the same with others, too.\""
+        }
+      ]
+    },
+    "music/music-distributors-ai-gating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A mountain of AI-generated music is hitting streaming services: around 90,000 tracks a day according to Deezer."
+        },
+        {
+          "t": "p",
+          "x": "That's sparking a lot of conversation within the music industry about What Should Be Done About This, and specifically that Distributors Should Be Doing Something About This – because they're the pipes through which these AI tracks get onto the services."
+        },
+        {
+          "t": "p",
+          "x": "Music Ally asked three distributors how they are tackling AI music."
+        }
+      ]
+    },
+    "music/vespa-ensemble-separation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Separating individual singers from a vocal ensemble is challenging due to their shared timbre and extensive overlap in pitch and harmonics. Most separators are agnostic to the pitch and identity of each voice, while pitch-conditioned systems typically require externally supplied pitch contours or fixed voice assignments. We introduce VESPA, a transcribe-then-separate framework that repurposes the identity-consistent pitch slots of a frozen voice-flexible multi-pitch estimator to guide waveform reconstruction. VESPA converts each predicted F0 trajectory into a harmonic prior and refines it with a lightweight temporal mask head operating on the mixture STFT. The system outputs per-voice pitch, activity, timbre embeddings, and waveforms while training only a 3.6 million parameter separation head."
+        },
+        {
+          "t": "p",
+          "x": "On the jaCappella test songs, VESPA achieves a mean per-voice SI-SDR of 8.6 dB, comparable to an in-domain TF-GridNet baseline overall while increasingly outperforming it as the number of voices grows. VESPA also estimates the number of active sources without oracle knowledge and is preferred over TF-GridNet in a MUSHRA listening test by 8.5 points on average."
+        }
+      ]
+    },
+    "music/music-anthropic-amended-complaint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/06/shutterstock_2382077153-e1780399806898.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music Publishing Group, Concord and ABKCO filed a third amended complaint on Friday (December 4) in the US District Court for the Northern District of California in their second copyright lawsuit against Anthropic, seeking to reinstate a direct copyright infringement claim against CEO Dario Amodei."
+        },
+        {
+          "t": "p",
+          "x": "Judge Eumi K. Lee dismissed that claim with leave to amend on November 4, and wrote on November 6: “Yet Publishers have not alleged a single instance of any of the 20,517 works at issue in this case being reproduced as a Claude output.”"
+        },
+        {
+          "t": "p",
+          "x": "The 113-page complaint now points to Claude records from “Concord I” showing outputs of Elton John’s Bennie and the Jets “nearly word for word” and Sam Cooke’s Cupid, and at least 93 instances of Claude producing the publishers’ lyrics after that suit was filed."
+        },
+        {
+          "t": "p",
+          "x": "It also cites unsealed documents from the OpenAI litigation alleging Amodei and co-founder Benjamin Mann torrented pirated content from LibGen, and alleges Claude system prompts instruct it to “[n]ever apologize or admit to any copyright infringement.”"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic, Amodei and Mann must respond by January 11, 2027."
+        }
+      ]
     }
   }
 }

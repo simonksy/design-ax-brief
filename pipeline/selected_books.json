@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "section": "books",
   "items": [
     {
-      "title": "Dutch authors and journalists sue Meta over AI training",
-      "url": "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training",
-      "source": "IO+",
-      "published_iso": "2026-12-09T09:05:47Z",
-      "og_image": "https://ioplus.nl/api/media/file/pexels-hberganza-32266781.jpg",
-      "excerpt": "Dutch writers, journalists and translators are suing Meta, claiming it trained its AI on their work without permission or payment.",
+      "title": "カドコミ、AIによる英訳を吹き出しや字幕で表示 MantraとKADOKAWAが共同開発",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2163351.html",
+      "source": "Impress AI Watch",
+      "published_iso": "2026-12-09T18:43:44+09:00",
+      "og_image": "https://ai.watch.impress.co.jp/img/aiw/list/2163/351/00.jpg",
+      "excerpt": "Mantra and KADOKAWA built a reading aid for English speakers on the manga site Kadocomi. It shows AI English translations in the speech bubbles or as subtitles without changing the Japanese pages, and a free trial now covers more than 60,000 pages.",
       "tool": "Books",
       "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "A new lawsuit in a new country: Dutch writers, journalists and translators are taking Meta to court over AI training on their work. It turns September's protest at Meta's offices into a formal legal claim."
+      "rationale": "A major Japanese publisher is now putting AI translation in front of readers on its own manga platform, with the original Japanese pages left unchanged. It is a new product, separate from KADOKAWA's RIKU novel editor."
     },
     {
-      "title": "AI 번역 은폐한 출판사 글항아리 “신간 출간 중단…속죄할 것”",
-      "url": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
-      "source": "동아일보",
-      "published_iso": "2026-12-09T18:10:00+09:00",
-      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/09/135171648.2.jpg",
-      "excerpt": "After it emerged that Geulhangari had AI-translated a book and credited a fictional translator, the publisher's two co-CEOs apologized and announced it will suspend all new releases for the time being.",
+      "title": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
+      "source": "Anime News Network",
+      "published_iso": "2026-12-07T08:45:00-05:00",
+      "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.8/224522/thumb_basic.png.jpg",
+      "excerpt": "WEBTOON has expanded its AI-powered CANVAS Translation Program beta to all seven regions, so creators can publish in seven languages. Weekly non-English reads are up 39.3% since the May launch.",
       "tool": "Books",
       "category": "books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "The publisher at the center of the 12-09 fake-translator story has now acted formally: it is halting all new releases and its co-CEOs have apologized. Other publishers will feel the cost of hiding AI translation."
+      "rationale": "Any CANVAS creator can now publish in seven languages, and WEBTOON reports the first hard number on the program: non-English reads up 39.3%. That shows indie comic creators what AI localization can do for their reach."
     },
     {
-      "title": "웹소설을 웹툰으로 뚝딱…노벨툰, 올인원 AI 웹툰 스튜디오 공개",
-      "url": "https://www.mt.co.kr/future/2026/12/07/2026120718005098052",
-      "source": "머니투데이",
-      "published_iso": "2026-12-07T21:45:00+09:00",
-      "og_image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120718005098052_1.jpg",
-      "excerpt": "AI content platform Noveltoon unveiled an all-in-one AI webtoon studio that turns a web-novel manuscript into a vertical-scroll webtoon and motion shorts in a single pipeline.",
+      "title": "교보문고, AI가 전자책 자연스럽게 읽어준다…영어·한자도 문맥에 맞게 낭독",
+      "url": "https://www.slist.kr/news/articleView.html?idxno=788350",
+      "source": "싱글리스트",
+      "published_iso": "2026-12-09T09:28:35+09:00",
+      "og_image": "https://cdn.slist.kr/news/thumbnail/202612/788350_1202898_2827_v150.jpg",
+      "excerpt": "Kyobo Book Centre has added on-device AI text-to-speech to its Kyobo eBook and Kyobo Digital Library apps. It reads English, Chinese characters and numbers inside Korean sentences according to context.",
       "tool": "Books",
       "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "A new product launch: one tool takes a web-novel manuscript to a vertical-scroll webtoon and motion shorts. It changes how small web-fiction studios adapt their IP."
+      "rationale": "A new feature from Korea's largest bookseller: on-device AI narration that handles mixed-script Korean text in context, for every ebook and library title it serves."
     },
     {
-      "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
-      "source": "ITmedia AI+",
-      "published_iso": "2026-12-09T11:39:28+09:00",
-      "og_image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048",
-      "excerpt": "Google added a manga-creation feature to Gemini Notebook, built on Nano Banana 3: users can specify the art style and edit panels after generation.",
+      "title": "커뮤니케이션북스, AI 총서 1000종 발간…“지도 빠진 곳 찾아 계속 출간”",
+      "url": "https://www.hani.co.kr/arti/culture/book/1291517.html",
+      "source": "한겨레",
+      "published_iso": "2026-12-11T05:00:00+09:00",
+      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/500/734/imgdb/original/2026/1210/20261210504150.webp",
+      "excerpt": "CommunicationBooks has published the 1,000th title in its AI book series. Publishing director Hwang In-hyuk said the key questions are how to work with AI without depending on it, and how to protect human thought.",
       "tool": "Books",
       "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "A new Gemini Notebook feature makes manga from your notes, with a chosen art style and edits after generation. It puts comic creation into a mainstream notebook tool."
+      "rationale": "A Korean publisher has reached 1,000 titles in a series about AI. It shows what the publishing business is building around the topic, beyond the usual lawsuit and scandal coverage."
     },
     {
-      "title": "Anne-Isabelle Tollet : soupçons d’IA et autres doutes sur son voyage en Corée du Nord",
-      "url": "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord",
-      "source": "ActuaLitté",
-      "published_iso": "2026-12-07T14:30:00+01:00",
-      "og_image": "https://actualitte.com/uploads/images/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord-6b16a24d9625a792220361.png",
-      "excerpt": "Anne-Isabelle Tollet's immersive reportage 'Corée du Nord : Marathon en pays interdit' (Cherche Midi, Oct. 22) is under scrutiny: her trip itself is questioned, and the Pangram detector flags possible AI-written passages.",
+      "title": "Kindle Scribe Announces Major Updates",
+      "url": "https://goodereader.com/blog/kindle/kindle-scribe-announces-major-updates",
+      "source": "Good e-Reader",
+      "published_iso": "2026-12-02T19:01:32+00:00",
+      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/02135647/PDF-Annotation.jpg",
+      "excerpt": "Kindle Scribe adds voice search and AI answers drawn from your handwritten notes, such as key takeaways and action items. Voice dictation for note-taking is due in early 2027.",
       "tool": "Books",
       "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "A new case from a major French publisher: an AI detector has flagged a nonfiction reportage book whose trip is also in doubt. It tests how publishers check nonfiction when AI suspicion and fact-checking overlap."
+      "rationale": "A new Kindle Scribe release lets AI answer questions about your own handwritten notes. It is a different feature from the Ask This Book card on 11-02, which answered questions about the book itself."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ioplus.nl/en/posts/dutch-authors-and-journalists-sue-meta-over-ai-training": {
-        "verdict": "follow-up",
-        "nearest": "https://nltimes.nl/2026/09/28/authors-journalists-protest-facebook-headquarters-use-work-train-ai",
-        "new_action": "Lawsuit filed against Meta by Dutch writers, journalists and translators (the 10-01 card was a protest; the 12-02 National Post card was a separate Canadian suit)"
-      },
-      "https://www.donga.com/news/Culture/article/all/20261209/135171647/2": {
-        "verdict": "follow-up",
-        "nearest": "https://www.hani.co.kr/arti/society/labor/1291141.html",
-        "new_action": "Geulhangari formally suspends all new releases and its co-CEOs issue a public apology (12-09)"
-      },
-      "https://www.mt.co.kr/future/2026/12/07/2026120718005098052": {
+      "https://ai.watch.impress.co.jp/docs/news/2163351.html": {
         "verdict": "new",
-        "nearest": "https://www.gukjenews.com/news/articleView.html?idxno=3758253",
+        "nearest": "https://www.techno-edge.net/article/2026/12/08/5933.html",
         "new_action": ""
       },
-      "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/": {
+      "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544": {
         "verdict": "follow-up",
-        "nearest": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/",
-        "new_action": "New manga-creation feature in Gemini Notebook (Nano Banana 3), with style selection and post-generation editing"
+        "nearest": "https://www.publishersweekly.com/pw/by-topic/industry-news/comics/article/101199-what-webtoon-s-ai-partnership-could-mean-for-translators.html",
+        "new_action": "WEBTOON expands the CANVAS AI Translation Program beta to all 7 regions and reports a 39.3% rise in weekly non-English reads"
       },
-      "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord": {
+      "https://www.slist.kr/news/articleView.html?idxno=788350": {
         "verdict": "new",
-        "nearest": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+        "nearest": "https://www.readersnews.com/news/articleView.html?idxno=200863",
+        "new_action": ""
+      },
+      "https://www.hani.co.kr/arti/culture/book/1291517.html": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://goodereader.com/blog/kindle/kindle-scribe-announces-major-updates": {
+        "verdict": "new",
+        "nearest": "https://goodereader.com/blog/kindle/ask-this-book-feature-now-on-kindle-ereaders",
         "new_action": ""
       }
     },
-    "note": "Gemini manga pick: its history_match was the 11-23 Guardian Gödel-notebooks card, a spurious word match. The Gemini Notebook textbooks card (books, 11-02) is the closer predecessor, so it is named as nearest. Dropped: #2 TorrentFreak Anthropic/LibGen went to music under the cross-section assignment. #1 Bookseller Bloomsbury £7.2m first payment follows the 07-24 card 'bloomsbury-lands-14m-in-anthropic-ai-settlement' and the 11-27 Verge payout card. It is the receipt of a sum already announced, and the 12-09 curator dropped it for the same reason. #7 Hani publishing-union statement is the same Geulhangari story as #8; #8 was kept because the publisher's halt is the formal action, while the union statement is a reaction. #4 Lit Hub Caine Prize essay is commentary following the 11-12 BBC Caine card. #13 ABC Australia lawyers' warning is a reaction to proposed changes that follow the 11-26 Joint Select Committee card, with no new decision. #10 Book Riot library bots repeats the 11-07 CBC scraper story in roundup form. Lower-scored, not picked: #5 Good e-Reader Kindle (commentary), #6 Voice Over Herald Ramsey anecdote, #9 Jane Friedman voice cloning (paywalled, no image), #11 Chosun OSMU trend piece, #12 Kyunghyang ghost-references series (academic papers, follows the 11-30 Kyunghyang card), #15 Stellaan Mithril (second Korean webtoon-to-video tool; Noveltoon preferred for diversity). Cross-section: all 5 URLs checked against the books section of published_urls.json; none present. Per the orchestrator brief, none of the picks clash with another section. Outlets: 5 distinct, 1 each."
+    "note": "Kadocomi carries a history_match to the 12-09 RIKU card. Per the brief it is a different KADOKAWA product (AI English translation on the Kadocomi manga site, made with Mantra, not the RIKU novel editor), so it is marked new with RIKU as nearest. Dropped: #5 TorrentFreak Amodei/LibGen, which was carded 12-10 in music (cross-section rule). #6 404 Media 'Piracy Kingpin' is commentary on the same torrenting allegations with no new filing. #3 Bookseller Bloomsbury £7.2m first payment, an allowed low-priority follow-up of the 07-24 £14m card and the 11-27 Verge payout card, was outscored by five fresher items. The 12-09 and 12-10 curators also dropped it. Lower-scored, not picked: #1 Jane Friedman voice-cloning warning (advisory, no new event), #2 Lit Hub year-end top-ten list (commentary), #4 Bookseller AI survey launch (weak, Bookseller already in the pool), #7 Good e-Reader 'Kindle uses too much AI' (opinion), #8 Viwoods AiPaper on Amazon (retail listing of e-ink tablets, closer to gadgets). Cross-section: all 5 URLs checked against the books section of published_urls.json; none present. The orchestrator brief names no cross-section clash for these picks. Outlets: 5 distinct, 1 each. Two picks are comics translation (Kadocomi is for readers, WEBTOON is for creators); the other three are ebook TTS, publishing and an e-reader feature."
   }
 }

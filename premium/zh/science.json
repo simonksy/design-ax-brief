@@ -13766,6 +13766,130 @@
           "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
         }
       ]
+    },
+    "science/google-wmo-flood-pilot": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "过去三年,Google与世界气象组织(World Meteorological Organization)以及捷克(Czechia)、尼日利亚(Nigeria)、乌拉圭(Uruguay)和越南(Viet Nam)的国家机构合作,在业务运行环境中评估全球机器学习洪水预报。合作方共享了279个河流水文站的历史径流记录。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
+          "cap": "用于训练全球模型的约15,000个公开河流水文站,以及WMO的四个试点地区。"
+        },
+        {
+          "t": "p",
+          "x": "该模型是一个LSTM神经网络,基于全球约15,000个公开流域训练。加入国家径流记录后,Kling-Gupta Efficiency(KGE)中位数从0.57升至0.73,Nash-Sutcliffe Efficiency从0.51升至0.64。用同一河网上的水文站训练,可弥补有站流域与无站流域之间技能差距的72%(KGE)至89%(NSE)。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
+          "cap": "各合作水文站的0-day KGE技能分布。"
+        },
+        {
+          "t": "p",
+          "x": "在捷克(Czechia),CHMI的本地业务模型在0–1天预见期上优于Google的有站模型;到第7天两者相当。合作方的反馈促使Google开源其水文框架,这些经验也塑造了WMO的后续试点,参与者包括七个建模中心和14个国家机构。"
+        }
+      ]
+    },
+    "science/diii-d-ml-spectroscopy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
+          "cap": "核聚变燃料发出的光经光纤传到定制光谱仪。Credit: Shaun Haskey / PPPL"
+        },
+        {
+          "t": "p",
+          "x": "PPPL、General Atomics和Princeton University的研究人员利用Main Ion Charge Exchange Recombination(MICER)诊断的数据,构建了一个机器学习系统,用于分析DIII-D托卡马克中核聚变燃料发出的光。它把分析这些数据所需的时间从几个小时缩短到几秒。"
+        },
+        {
+          "t": "p",
+          "x": "学界过去主要分析碳杂质,以此代替氘;新方法直接测量燃料本身——它有多热,等离子体旋转得有多快。Alessandro Bortolon表示,学界\"一直在看我们想知道的那些量的影子\"。"
+        },
+        {
+          "t": "p",
+          "x": "团队计划将其应用于该诊断12年多前投入运行以来的所有DIII-D实验,以及未来的实验。该研究发表于Review of Scientific Instruments。"
+        }
+      ]
+    },
+    "science/kth-quantum-neural-operator": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
+          "cap": "含噪声的测量输出、预期的无噪声输出,以及误差缓解后的结果。"
+        },
+        {
+          "t": "p",
+          "x": "KTH Royal Institute of Technology的研究人员开发了一种机器学习方法,可从含噪声的量子计算中找回正确答案:利用Shor求阶算法的数学结构,重建结果在无误差时应有的样子。合著者Stefano Markidis说:\"噪声并不总会把那种模式完全抹去。\""
+        },
+        {
+          "t": "p",
+          "x": "在1,351个模拟测试案例中,正确答案的找回率从基线19%升至34%。该方法用模拟数据训练,在五台IBM量子处理器上测试,使成功的电路配置从101个中的35个增至53个。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
+          "cap": "基于FNO的误差缓解以zero-shot方式迁移到IBM量子硬件。"
+        },
+        {
+          "t": "p",
+          "x": "作者表示,该方法可补充传统的量子纠错。该研究发表于Algorithms。"
+        }
+      ]
+    },
+    "science/baylor-hippocampus-llm-attention": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
+          "cap": "海马体中的记录位点。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Baylor College of Medicine、Rice University等机构的研究人员,在10名癫痫患者收听约45分钟The Moth Radio Hour播客时,记录了他们海马体中的单个神经元。"
+        },
+        {
+          "t": "p",
+          "x": "这些神经元编码了词义以及每个词在从句中的位置。对某个词的反应结合了该词本身的含义与前面各词的加权贡献,而这些权重与处理同一语言的LLM的注意力权重相关。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
+          "cap": "在LLM(蓝)和大脑数据(红)中,前面每个词对\"team\"的影响程度。"
+        },
+        {
+          "t": "p",
+          "x": "作者认为,海马体可能使用类似LLM self-attention的计算。该研究发表于Nature Human Behaviour。"
+        }
+      ]
+    },
+    "science/science-molecule-one-gemini-coupling": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Google DeepMind与Molecule One的研究人员借助人工智能和实验室机器人，开发出一种无需中间纯化步骤即可形成碳-碳键的方法。两家公司于Nov. 30在一篇未经同行评审的ChemRxiv预印本中公布了这一成果。"
+        },
+        {
+          "t": "img",
+          "src": "https://cen.acs.org/content/dam/cen/104/12/WEB/News--Google-and-Molecule-one-use-AI-to-simplify-carbon–carbon-coupling---710553.jpg",
+          "cap": "在Molecule One的Maria Lab，一台Opentrons OT-2移液机器人正在配置化学反应。图片来源：Molecule One"
+        },
+        {
+          "t": "p",
+          "x": "该反应先通过还原胺化将伯胺与醛连接，再移除起桥接作用的氮原子，形成碳-碳键。化学家从Google的Gemini 4模型给出的10个免纯化方案中选出3个进行测试；Molecule One的自动化实验室兼AI平台Maria负责规划实验、运行微升级反应并估算产率。"
+        },
+        {
+          "t": "p",
+          "x": "首轮384-well筛选没有得到最终产物。改进后的筛选共进行1,728次实验，发现96对胺-醛组合中有37对至少在一组条件下估算产率超过10%。在随后使用甲醇的一锅法台架实验中，团队分离出三种产物，产率为3.9%至20.5%。"
+        },
+        {
+          "t": "p",
+          "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
+        }
+      ]
     }
   }
 }
