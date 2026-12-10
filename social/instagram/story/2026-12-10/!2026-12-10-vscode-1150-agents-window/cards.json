@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "VS Code 1.150, 에이전트 세션이 저장소·기기를 넘나든다",
+    "date": "2026.12.09",
+    "section": "DEVELOP",
+    "accent": "#84cc16",
+    "note": "Microsoft 공식 VS Code 1.150 릴리스 노트(code.visualstudio.com/updates/v1_150, 'Release date: December 9, 2026 Stable') 원문 대조. 정정: 초안 날짜 2026.12.10(실행일) → 릴리스일 2026.12.09. 확인: 멀티 루트 워크스페이스 — Agents window 세션 하나에서 여러 로컬 폴더·Git 저장소(Experimental, 원격 호스트·Dev Container·Cloud 세션 제외), 'New Worktree for All Folders'로 저장소별 워크트리. Continue on web/mobile(Experimental) — QR 코드로 GitHub Mobile에서 이어 받기 또는 브라우저 Agents window, 진행 확인·질문 답변. 디버그 세션 맥락 — 실행 중/일시 정지 세션 첨부 시 세션 상태·호출 스택·중단점·watch·변수·최근 Debug Console 출력의 시점 스냅숏, 'doesn't give the agent live debugger control'(이 항목엔 Experimental 표기 없음). 재시작 후 세션 재개 — 업데이트 등으로 재시작되면 돌던 로컬 Copilot harness 세션이 자동으로 이어지고, 입력 대기 세션은 재시작 전에 경고. 초안 영상 pipeline/media/vscode-1150-agents-window.mp4(8초)는 프레임 대조 결과 공식 release-highlights.mp4(릴리스 노트 'Watch release highlights', code.visualstudio.com 자체 호스팅)의 약 13~21초 구간 — 출처는 공식이나 한 클립을 다섯 장에 깔고 있어, 릴리스 노트에 실린 공식 영상 세 개에서 기능별 4초씩 새로 잘라 src/에 둠: multi-root.mp4(multi-root-workspace-2026120801.mp4 21~25초), continue-on-mobile.mp4(release-highlights.mp4 38~42초, 아래 영어 자막 띠는 trim_bottom 0.22로 제거), debug-context.mp4(debug-session-context-short-2026120701.mp4 4~8초). 화면 속 파란 설명 띠는 Microsoft가 넣은 것. 4·5장은 stat·quote.",
+    "sources": [
+      "Microsoft — Visual Studio Code 1.150 릴리스 노트 (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "video": "src/multi-root.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "AI × 개발 · 2026.12.09",
+      "headline": "한 세션, 여러 저장소",
+      "body": "VS Code 1.150의 에이전트 창은 세션 하나에서 여러 폴더와 Git 저장소를 함께 다룬다. 아직 실험 기능이다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "video": "src/continue-on-mobile.mp4",
+      "start": 0,
+      "dur": 4,
+      "trim_bottom": 0.22,
+      "eyebrow": "자리를 비우면?",
+      "headline": "폰에서 이어 받는다",
+      "body": "QR 코드를 찍으면 GitHub Mobile로 넘어간다. 브라우저에서도 진행을 보고 에이전트 질문에 답한다.",
+      "foot": "2026.12.09",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "video": "src/debug-context.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "버그를 잡을 땐?",
+      "headline": "디버거째 채팅에 첨부",
+      "body": "멈춘 디버그 세션을 붙이면 호출 스택, 변수, 콘솔 출력이 함께 간다. 런타임 정보를 옮겨 적을 필요가 없다.",
+      "foot": "2026.12.09",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "끝날 때까지 대기",
+      "stat_arrow": "VS Code가 재시작돼도",
+      "stat_bottom": "세션 자동 재개",
+      "stat_strike": false,
+      "eyebrow": "업데이트는 언제?",
+      "headline": "업데이트해도 계속",
+      "body": "업데이트로 재시작되면 돌던 로컬 Copilot 세션이 알아서 이어진다. 답을 기다리던 세션은 미리 경고한다.",
+      "foot": "2026.12.09",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "디버그 세션을 첨부해도\n에이전트가 디버거를 실시간 조종하진 않는다.",
+      "quote_by": "VS Code 1.150 릴리스 노트",
+      "eyebrow": "그래서 지금",
+      "headline": "맥락은 주고 손은 묶고",
+      "body": "넘기는 건 그 순간의 스냅숏이다. 에이전트가 볼 것은 늘리고, 쥐는 권한은 사람에게 남겼다.",
+      "foot": "2026.12.09",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

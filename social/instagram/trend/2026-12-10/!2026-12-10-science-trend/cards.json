@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "issue": "계측 신호, 이제 AI가 읽는다",
+    "date": "2026.12.10",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 5건 대조. 게재일: Phys.org 팔라듐 12.02(RSS pubDate), APS 혈장 12.04, Science Advances RHEED 12.04(Crossref·PMC), APS 검출기 12.08, Phys.org 그래핀 12.09(RSS). 수치 확인: 팔라듐 동위원소 6개·10⁻⁸ mol/L(10 nM)·ROC AUC 0.99(Nat Commun Table 2, Pd 최고 CatBoost 0.995 — 신경망이 아니라 부스팅 트리라 '신경망'을 '분류 모델'로, thread_note·1장도 'AI'로 고침); 혈장 4,704명·5회 방문·4,500명 기준 64%·약 73%·합쳐 90% 이상; RHEED Cascade Mask R-CNN·베이즈 최적화·27회 반복에 h-TbFeO3 단일상(1.33 Pa·831°C·10 Hz); 검출기 NbOI2·6%·4°·2 nm·상온; 그래핀 실측 209+GAN 4,000(프리프린트 총 4,209와 일치)·99.8%. 사진: 팔라듐 그림은 Nat Commun CC BY-NC-ND(변형 금지)라 빼고 stat로. RHEED Fig.1은 CC BY-NC(비상업)라 계정 유료 구독과 겹칠 수 있어 빼고 stat로. 그래핀 그림은 Applied Materials Today CC BY 4.0(Qi 외) — 캡션에 출처 표기.",
+    "sources": [
+      "Phys.org — AI spots palladium in chemical mixtures, helping chemists see how reactions unfold (2026.12.02)",
+      "Physics (APS) — Blood Spectrum Captures New Information (2026.12.04)",
+      "Science Advances — Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction (2026.12.04)",
+      "Physics (APS) — Tiny Detector Has Triple Vision (2026.12.08)",
+      "Phys.org — Generative AI decodes structural fingerprints in quantum materials (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 과학 · 12.02~12.09",
+      "thread": [
+        {
+          "d": "12.02",
+          "t": "질량분석",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.04",
+          "t": "적외선",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.04",
+          "t": "전자회절",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.08",
+          "t": "광검출",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.09",
+          "t": "라만",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "AI가 계측 신호를 사람 대신 읽는 판독기가 된다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "계측 신호,\n이제 AI가 읽는다",
+      "body": "한 건씩 보면 분광 논문 한 편이다. 여드레 사이 질량·적외선·회절·빛·라만 신호를 모두 AI가 읽었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "질량 스펙트럼 속\n팔라듐을 찾다",
+      "body": "동위원소가 여섯이라 피크가 겹친다. 그래프 알고리즘이 이온을 가르고, 분류 모델이 팔라듐을 짚는다.",
+      "foot": "2026.12.02",
+      "_src": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "_id": "skoltech-palladium-massspec",
+      "stat_top": "10 nM 농도까지",
+      "stat_arrow": "실측 스펙트럼 판별 ROC AUC",
+      "stat_bottom": "0.99",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "혈액 스펙트럼이\n신분증이 되다",
+      "body": "4,704명의 혈장 적외선 스펙트럼. 네 번 방문으로 학습하고, 다섯 번째 방문 때 4,500명 중 누구인지 맞혔다.",
+      "foot": "2026.12.04",
+      "_src": "https://physics.aps.org/articles/v19/168",
+      "_id": "aps-blood-plasma-ir-fingerprint",
+      "stat_top": "일반 혈액검사 64%",
+      "stat_arrow": "적외선 지문 73%, 둘을 합치면",
+      "stat_bottom": "90% 이상",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "회절 무늬 읽고\n레시피를 고친다",
+      "body": "RHEED 영상을 프레임마다 읽는 비전 모델과 베이즈 최적화가 27회 만에 TbFeO3 단일상 조건에 닿았다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
+      "_id": "rheed-vision-epitaxy-sciadv",
+      "stat_top": "비전 모델 + 베이즈 최적화",
+      "stat_arrow": "TbFeO3 단일상 조건까지",
+      "stat_bottom": "27회",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "검출기 하나로\n빛을 세 번 읽다",
+      "body": "필터·격자·배열 대신 미세 검출기 하나. 전기 신호를 신경망이 풀어 세기·편광·파장을 함께 잰다.",
+      "foot": "2026.12.08",
+      "_src": "https://physics.aps.org/articles/v19/s148",
+      "_id": "science-nboi2-triple-detector",
+      "stat_top": "세기 6% 이내",
+      "stat_arrow": "편광각 4° 이내, 그리고 파장",
+      "stat_bottom": "2 nm 이내",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "모자란 데이터는\n생성해 채운다",
+      "body": "실측 라만 스펙트럼 209개에 GAN이 만든 4,000개를 보탰다. CNN은 꼬인 그래핀 각도 구간을 99.8% 맞혔다.",
+      "foot": "2026.12.09",
+      "_src": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
+      "_id": "science-gan-raman-graphene",
+      "media": "pipeline/media/science-gan-raman-graphene.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

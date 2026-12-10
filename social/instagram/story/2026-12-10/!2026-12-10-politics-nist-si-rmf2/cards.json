@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "issue": "NIST, 'AI' 위험관리 지침 2.0 초안… 이름은 '초지능'",
+    "date": "2026.12.09",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "NIST 보도자료(2026.12.09 게재, article:published_time 2026-12-09T07:00-05:00) 원문 대조. 정정: 초안 날짜 2026.12.10 → 게재일 12.09. 확인한 사실: SI RMF 2.0은 AI RMF 1.0(2023) 후속 자율 지침 초안, 2025 백악관 AI 실행계획 반영, 4대 핵심 기능·하위 범주 72개 구조 유지, 1.0과 하위 호환, 3년 넘는 사용자 피드백 반영, 에이전트·생성형 SI 등 새 구조 강조·수명주기와 핵심 기능 정렬·조직 역할 명확화. 의견 수렴 60일, 2027.02.08 마감(웨비나 페이지도 동일). 웨비나 2026.12.15(화) 11:30~12:00 EST — NIST 행사 페이지로 확인. 명칭 변경 근거 행정명령 14434 'Inaugurating the Era of Super Intelligence'(2026.09.29)는 백악관 원문으로 확인: 연방 기관이 공식 문서·웹사이트 등에서 'AI' 대신 'Super Intelligence/SI'를 쓰도록 하고, 정의는 15 U.S.C. 9401(3)의 '인공지능' 정의를 그대로 따름(새 연방 정의 입법안은 60일 내 별도 제출 지시 — 현재는 용어 교체). '주요 테크 기업 등 폭넓은 지지'는 NIST 주장으로만 표기. 이미지: NIST 보도자료 게재 그래픽(Credit: Natasha Hanacek/NIST, 미 연방정부 저작물) 원본 PNG를 받아 한 장에만 사용.",
+    "sources": [
+      "NIST — NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment (2026.12.09)",
+      "NIST — Informational Webinar on Draft Updates to the SI RMF 2.0 (2026.12.09 갱신)",
+      "The White House — Executive Order 14434: Inaugurating the Era of Super Intelligence (2026.09.29)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "AI RMF 1.0",
+      "stat_arrow": "2023년판 첫 개정 초안",
+      "stat_bottom": "SI RMF 2.0",
+      "stat_strike": false,
+      "eyebrow": "AI × 정책 · 2026.12.09",
+      "headline": "AI 위험지침 2.0",
+      "body": "미국 NIST가 2023년 낸 AI 위험관리 프레임워크의 후속판 초안을 공개하고 의견을 받기 시작했다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "AI",
+      "stat_arrow": "행정명령 14434 (9.29)",
+      "stat_bottom": "SI · 초지능",
+      "stat_strike": false,
+      "eyebrow": "왜 이름이 바뀌었나",
+      "headline": "AI 대신 '초지능'",
+      "body": "연방 기관은 AI 대신 '초지능(SI)'이란 말을 쓰라는 행정명령이다. 정의는 당분간 기존 법의 AI 정의를 따른다.",
+      "foot": "2026.12.09",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "media": "src/nist-si-rmf-core.png",
+      "eyebrow": "무엇이 바뀌나",
+      "headline": "뼈대는 그대로",
+      "body": "거버넌스·매핑·측정·관리 4대 기능과 하위 범주 72개를 유지한다. 1.0과 호환돼 쓰던 곳은 크게 안 바꿔도 된다.",
+      "foot": "2026.12.09",
+      "n": 3
+    },
+    {
+      "kind": "quote",
+      "quote": "2023년판보다\n쓰기 쉽게 설계했다.",
+      "quote_by": "NIST · 보도자료",
+      "eyebrow": "새로 담은 것",
+      "headline": "에이전트까지 짚는다",
+      "body": "에이전트형·생성형 같은 새 구조를 따로 다루고, 개발부터 평가까지 수명주기를 핵심 기능과 맞췄다.",
+      "foot": "2026.12.09",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "12.9 초안 공개",
+      "stat_arrow": "60일 의견 수렴",
+      "stat_bottom": "2027.2.8 마감",
+      "stat_strike": false,
+      "eyebrow": "그래서 지금",
+      "headline": "2월 8일까지 의견",
+      "body": "이름은 '초지능'으로 바뀌어도 내용은 1.0의 연장선이다. 12월 15일(미 동부) 웨비나에서 변경점을 설명한다.",
+      "foot": "2026.12.09",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
