@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "issue": "AI 신약, 사람 앞에 서다",
+    "date": "2026.12.10",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 4건 대조(PR Newswire 2건·MIT Technology Review·메디칼타임즈 본문). 날짜를 원문 게재일로 고침: ISM9528 12.05→12.02, MITTR 12.07→12.04(메디칼타임즈 12.09, MEN2312 12.09 확인). 수치 확인: ISM9528 2026년 7월 후보 지정→넉 달 내 첫 투여, 건강인 1명(창업자 겸 CEO Zhavoronkov)·25/45/90 mg; Boshoff(Pfizer CSO·R&D 사장) '모든 일에' AI, 140개국 안전성 보고 요약, 후기 임상 유망 약물 두 배 목표; 식약처 제정안 신뢰성 평가 7단계·확증 임상 모델은 DB 잠금·눈가림 해제 전 고정·외부 모델도 책임은 개발사, 의견 12.10까지; MEN2312 2023 SABCS 전임상→12.10 포스터 스포트라이트, Menarini 기술이전. MITTR 대표 이미지는 'Stephanie Arnett/MIT Technology Review | Adobe Stock' 매체 제작·스톡 아트라 빼고 Boshoff 인용 quote로. 식약처 기사 이미지는 AI 생성이라 stat. 사진 없음.",
+    "sources": [
+      "PR Newswire — Establishing Local R&D Loop in Abu Dhabi, Insilico Medicine Completes First-in-Human Dosing for ISM9528 (2026.12.02)",
+      "MIT Technology Review — Here's how AI is hijacking the drug industry from the inside (2026.12.04)",
+      "메디칼타임즈 — AI 활용 의약품 개발 가이드라인 가시화…신뢰성 평가 방점 (2026.12.09)",
+      "PR Newswire — SABCS 2026: Out-licensed by Insilico to Menarini Group, Preliminary Phase I Clinical Results for MEN2312 to Be Presented (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의학 · 12.02~12.09",
+      "thread": [
+        {
+          "d": "12.02",
+          "t": "첫 투여",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.04",
+          "t": "빅파마",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "식약처",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "1상 결과",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "AI가 찾은 약이 실험실을 나와 사람 몸과 규제 서류로 들어간다",
+      "eyebrow": "흐름 · 의학",
+      "headline": "AI 신약,\n사람 앞에 서다",
+      "body": "한 건씩 보면 흩어진 소식이다. 일주일 새 첫 인체 투여, Pfizer R&D 수장 인터뷰, 식약처 지침안, 첫 임상 성적이 이어졌다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "후보 넉 달 만에\n첫 인체 투여",
+      "body": "아부다비에서 AI로 찾은 비마약성 진통제 후보 ISM9528. 창업자 겸 CEO가 자원한 건강인 1명에게 첫 투여했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
+      "_id": "insilico-ism9528-first-dosing",
+      "stat_top": "2026년 7월 후보 지정",
+      "stat_arrow": "넉 달 안에",
+      "stat_bottom": "첫 인체 투여",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.04",
+      "headline": "Pfizer, 모든 일에\nAI를 쓴다",
+      "body": "문서 작성부터 140개국 안전성 보고 요약까지 AI가 맡는다. 목표는 후기 임상에 올릴 유망 약물 두 배.",
+      "foot": "2026.12.04",
+      "_src": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "_id": "mittr-pfizer-ai-drug-industry",
+      "quote": "하루 만에 AI로\n풀리는 일은 아니다.\n매일 스며들고 있다",
+      "quote_by": "크리스 보쇼프 · Pfizer 최고과학책임자"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "식약처, AI 산출물\n근거 기준 내놓다",
+      "body": "AI 산출물을 규제 근거로 쓰는 지침 제정안. 확증 임상 모델은 눈가림 해제 전에 고정하고, 외부 모델도 책임은 개발사.",
+      "foot": "2026.12.09",
+      "_src": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+      "_id": "mfds-ai-drugdev-guideline",
+      "stat_top": "AI 산출물을 규제 근거로",
+      "stat_arrow": "모델 신뢰성 평가",
+      "stat_bottom": "7단계",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "AI 설계 항암제,\n첫 임상 성적표",
+      "body": "AI로 설계해 Menarini에 넘긴 KAT6 억제제 MEN2312. 진행성 유방암 1상 예비 결과를 10일 SABCS에서 낸다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+      "_id": "insilico-men2312-sabcs",
+      "stat_top": "2023년 SABCS 전임상",
+      "stat_arrow": "3년 뒤 같은 학회",
+      "stat_bottom": "1상 결과",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
