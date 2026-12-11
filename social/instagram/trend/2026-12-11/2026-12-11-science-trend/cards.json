@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "AI가 낸 발견, 검증은 사람이",
+    "date": "2026.12.11",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(SciAm 왜행성 12.06→11.29, Nature 12.06→12.05, C&EN·SciAm TESS 12.10→12.08). 시간순 재배열. 사진은 Nature Poincaré 1장만, 나머지 stat. 수치 약 500억 궤도·약 590km, 원고 여섯 편, 제안 10건 중 3건·1,728건·96쌍 중 37·3.9~20.5%, 다섯 시간·700~900km 확인.",
+    "sources": [
+      "Scientific American — Amateur astronomers and AI spot a potential dwarf planet (2026.11.29)",
+      "Nature — OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI (2026.12.05)",
+      "C&EN — Google and Molecule One use AI to simplify carbon-carbon coupling (2026.12.08)",
+      "Scientific American — Astronomer discovers new dwarf planet with Anthropic’s Claude (2026.12.08)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 11.29~12.08",
+      "thread": [
+        {
+          "d": "11.29",
+          "t": "왜행성",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.5",
+          "t": "4D 구",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.8",
+          "t": "C-C 결합",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.8",
+          "t": "TESS",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "범용 AI가 발견 후보를 내고, 확인은 사람이 한다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "AI가 낸 발견,\n검증은 사람이",
+      "body": "한 건씩 보면 화제성 발표다. 열흘 새 Claude·OpenAI·Gemini가 천문·수학·화학에서 후보를 냈고, 모두 검증을 기다린다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "Rubin 데이터 속\n왜행성 후보",
+      "body": "엔지니어 셋이 Claude로 코드를 짜 초기 Rubin 데이터에서 찾았다. 지름 약 590km, 공식 인정은 아직이다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "_id": "sciam-dwarf-planet-llm",
+      "stat_top": "Claude로 짠 탐색 코드",
+      "stat_arrow": "보관 이미지와 맞춰 본 궤도",
+      "stat_bottom": "약 500억 개",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.05",
+      "headline": "AI가 깬\n4D Poincaré 추측",
+      "body": "OpenAI는 모델이 일반화된 Poincaré 추측을 반증했다고 밝혔다. 원고 여섯 편은 아직 독립 검증 전이다.",
+      "foot": "2026.12.05",
+      "_src": "https://www.nature.com/articles/d41586-026-03994-0",
+      "_id": "openai-poincare-4d",
+      "media": "pipeline/media/openai-poincare-4d.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "Gemini 제안을\n로봇이 시험하다",
+      "body": "Gemini 4 제안을 Molecule One 로봇 실험실이 돌려 정제 없는 C-C 커플링을 찾았다. 수율은 3.9~20.5%.",
+      "foot": "2026.12.08",
+      "_src": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12",
+      "_id": "science-molecule-one-gemini-coupling",
+      "stat_top": "제안 10건 중 3건 시험",
+      "stat_arrow": "1,728건 스크리닝, 수율 10% 넘긴 쌍",
+      "stat_bottom": "96쌍 중 37",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "Claude 다섯 시간,\n새 왜소행성 후보",
+      "body": "Toronto 박사과정생 지시에 Claude가 탐색 코드를 직접 짜 TESS 영상에서 찾았다. 크기는 더 검증해야 한다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+      "_id": "science-claude-tess-tno2",
+      "stat_top": "Claude가 TESS를 뒤진 시간",
+      "stat_arrow": "찾아낸 천체의 추정 지름",
+      "stat_bottom": "700~900km",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
