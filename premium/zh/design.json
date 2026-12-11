@@ -15626,6 +15626,158 @@
           "x": "针对2017款Mazda CX-5，四个各由四个智能体组成的团队在留言板上共享设计；结合扰流板、后角、车头与车轮的组合设计预计可降低9.3%的阻力。Astra利用DrivAerML数据集构建代理模型，在400辆车时阻力误差降至0.95%，随后在四小时内探索了1,200多个设计方案，预测阻力可降低8%。"
         }
       ]
+    },
+    "design/qwen-svg-code-scenes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "图像、动画、字幕和语音，全都装进一个可在任何浏览器中播放的文件：阿里巴巴Qwen团队推出了一个完全用代码编写短篇卡通场景的AI模型。Qwen-SVG不使用潜在空间，而是用代码来表示文本、图像、视频和声音，因此每个元素都能直接编辑。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+          "cap": "Qwen-SVG将照片转换为矢量图形。| 图片：Qwen"
+        },
+        {
+          "t": "p",
+          "x": "该模型用路径和基本形状绘制物体，用渐变表现光线、阴影和材质，并用命名分组把物体及其部件归在一起。它能绘制室内、街景和静物，也能把照片转换为矢量图形。动态效果则使用SVG动画或CSS关键帧。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+          "cap": "十五张照片及其SVG重建结果。| 图片：Qwen"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+          "cap": "代码只在少数几个时间点指定蝴蝶的动作。| 图片：Qwen"
+        },
+        {
+          "t": "p",
+          "x": "普通文本保留在文本元素中，仍可编辑；书法字则被描摹为SVG路径。在声音方面，团队开发了CodeAudio，它把音频切成短而相互重叠的窗口，并用改进离散余弦变换（MDCT）将每个窗口表示为余弦波之和。一段略多于73,000个采样点的语音片段只需107行代码。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+          "cap": "CodeAudio将每个窗口存为一行代码。| 图片：Qwen"
+        },
+        {
+          "t": "p",
+          "x": "报告涵盖九项任务。团队尚未发布基准测试结果或模型权重，也未披露基础模型、训练数据和模型规模等细节。"
+        }
+      ]
+    },
+    "design/tango-node-prototyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+        },
+        {
+          "t": "p",
+          "x": "亚当·普雷森（Adam Presson）发布了Mac开源设计工具“Tango”。它把放在屏幕上的卡片和按钮、点击动作和动画分别作为名为“补丁”的单元来处理。在补丁之间连线，就能决定哪个输入改变屏幕的哪个部分。"
+        },
+        {
+          "t": "p",
+          "x": "按下卡片时展开的动作就是一个例子：把点击连接到卡片的状态，再把变化后的状态连接到弹簧动画。弹簧的输出接到卡片的尺寸、位置和圆角上。设计师调整弹簧参数后，可以立即在旁边打开的查看器中测试卡片展开得多快、停在哪里。"
+        },
+        {
+          "t": "p",
+          "x": "同一个画面也可以与AI智能体分工编辑。用语言提出修改要求，并排生成多个方案，再挑出想要的方案在画布上细调。Tango还通过MCP，让Claude Code和Codex也能创建并测试运行中的原型。"
+        },
+        {
+          "t": "p",
+          "x": "将iPhone版播放器与Mac连接后，正在编辑的画面也会在真机上打开。每次在Mac上修改，变化都会同步到iPhone。Mac应用和源代码已在作者的GitHub上公开，运行该应用需要macOS 27。"
+        },
+        {
+          "t": "video",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/hp-zbook-fusion-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+          "cap": "HP Z2 Mini G3a与HP ZBook Ultra G3a"
+        },
+        {
+          "t": "p",
+          "x": "HP Z2 Mini G3a和14英寸HP ZBook Ultra G3a可为GPU分配最多160 GB，在单台设备上运行CAD、LLMs和MCP服务器。HP将AMD Ryzen AI Max PRO 400系列处理器引入这两种新外形，面向希望降低云端AI成本、同时更好掌控自身数据和工作流程的工程、建筑和产品设计公司。"
+        },
+        {
+          "t": "p",
+          "x": "新工作站将加入9月推出的16英寸HP ZBook Ultra G3a的行列，最多提供192 GB统一内存，其中最多160 GB可供GPU使用，高于现有G1a机型的128 GB（GPU可用96 GB）。HP表示，用户将能在本地运行最多3000亿参数的AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "Perplexity Computer将预装，Autodesk Fusion用户可以通过Autodesk的MCP连接器和一套HP独家技能（HP-exclusive Skills）使用AI驱动的工作流程（AI-powered workflows）。HP的Christina Gill表示：“对于经验丰富的专业人士，它可以承担重复性任务，例如检查组件是否缺少零件编号、材料或存在命名错误。”"
+        },
+        {
+          "t": "p",
+          "x": "在媒体简报会上，HP演示了Autodesk Fusion、Nemotron 3.5 Bolt 74B LLM和MCP服务器在一台G3a工作站上同时运行，工作流程涵盖将2D草图转换为可编辑的3D模型、通过自然语言提示修改现有设计，以及生成全新的3D模型。"
+        }
+      ]
+    },
+    "design/zeroheight-breaking-changes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "当我们团队需要对颜色变量发布一次破坏性变更时，我弄明白了交付修复的过程中哪些环节适合交给LLM，哪些不适合。破坏性变更是一把双刃剑：重命名属性或升级到插槽这类良好的改进，仍可能破坏使用者的工作流程和覆盖设置。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+          "cap": "显示从库文件发布内容的Figma对话框。"
+        },
+        {
+          "t": "p",
+          "x": "一个新品牌打破了三个强调色变量中自然形成的“Light, Mid, Dark”模式，导致对比度偏低。团队把这一模式固化为规则，这意味着要调换新品牌的颜色值——对系统而言微不足道，对该品牌的设计师来说却可能是个麻烦。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+          "cap": "Figma变量对话框，显示三个品牌的三种强调色。"
+        },
+        {
+          "t": "p",
+          "x": "Packard最初提议为Figma的应用内AI编写一个技能文件。技术负责人指出，结果是确定性的：插件每次运行都能产出完全相同的结果，LLM做不到。用氛围编程直接做出插件，才是对token更合适的用法。Claude生成了一份JSON颜色映射，再与Figma的AI来回交互大约五到10次，就得到了一个可用的插件。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+          "cap": "生成的Figma插件模型图，用于重新映射变量颜色。"
+        },
+        {
+          "t": "p",
+          "x": "发布当天，一位使用者发现插件漏掉了含有多种颜色的文本节点；技术负责人修复了问题，插件随后在内部发布。Figma的分析数据只显示它“被使用了十次”。经验教训：把插件代码放在GitHub上，发布内部插件，并始终追问一项工作是否真的适合交给LLM。"
+        }
+      ]
+    },
+    "design/figma-agent-prototyping": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "fGh48uaLH3k"
+        },
+        {
+          "t": "p",
+          "x": "现在可以用 Figma 智能体制作原型，为原型过渡应用缓动和时间变量，并设置动效帧和实例的自动播放与循环。"
+        },
+        {
+          "t": "p",
+          "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
+        }
+      ]
     }
   }
 }

@@ -19570,6 +19570,141 @@
           "x": "“그 협업과 공동체의 정신을 새로운 기술의 시대로 가져오고, 실제로 영화를 만드는 사람들, 특히 기여가 자주 간과되는 below-the-line 스태프의 손에 AI의 힘을 쥐여 주고 싶었다. Hollywood는 해마다 제작에 수십억 달러를 쓰고, 그 돈 대부분은 기술이 아니라 사람에게 간다. AI 전환은 이 사람들을 지지하고 영화 제작에서 그들의 역할을 높여야 한다고 믿는다.”"
         }
       ]
+    },
+    "movies/renderman28-gpu-ai-denoiser": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "j1RypPwwYoQ"
+        },
+        {
+          "t": "p",
+          "x": "Pixar가 시각효과·애니메이션용 대형 프로덕션 렌더러 RenderMan의 최신 버전 RenderMan 28.0을 내놓았다. RenderMan의 CPU/GPU 엔진 XPU가 빨라졌고, XPU의 CPU 모드가 기존 RIS 엔진 대신 Windows와 Linux의 기본 렌더러를 맡는다. Pixar는 XPU가 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "XPU에는 조명 수백만 개까지 감당하는 새 라이트 선택 시스템, 체크포인트에서 렌더를 이어 가는 옵션도 들어갔다. USD와 Hydra 경로로 Gaussian Splats를 네이티브 렌더링할 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "XPU와 RIS에 함께 적용된 변화도 있다. RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번에 새 학습 데이터 세트가 더해졌다. 기존 OptiX 디노이저는 빠졌다."
+        },
+        {
+          "t": "p",
+          "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 돈다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
+        }
+      ]
+    },
+    "movies/mifa-annecy-ai-thinktank-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에 22개국 전문가 49명이 모여 AI가 애니메이션 비즈니스에 어떤 의미인지 다뤘다. EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서였다. 워크숍은 세 해 동안 이어지며, AI와 애니메이션을 다룬 유럽 백서를 내는 게 목표다. 다음 회의는 2027년 6월 14일이다."
+        },
+        {
+          "t": "p",
+          "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각을 반박했다. 한 참가자는 “비싼 부분은 통제”라고 했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 손이 많이 간다. 프랑스 CNC는 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸지 밝히라고 요구한다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+        },
+        {
+          "t": "p",
+          "x": "양극화는 테이블마다 거론됐고, 초급 일자리 걱정도 거듭 나왔다. 한 스튜디오는 AI로 생성한(AI-generated) 단편으로 피칭해 두 주 만에 작품 네 편을 팔았다고 했다. 작품에 AI가 얼마나 들어갔는지 알려 주는 라벨, 출처 추적, 애니메이션 속 AI를 지켜볼 유럽 관측 기구 같은 제안이 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "AWN은 보고서 속 발언이 모두 익명이고, 참가자 선정 방식이나 백서 집필자는 밝히지 않았다고 짚는다."
+        }
+      ]
+    },
+    "movies/indiewire-americans-ai-arts-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+          "cap": "'Artificial' 사진 제공: Everett Collection"
+        },
+        {
+          "t": "p",
+          "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들였다. Skydance의 David Ellison 같은 거물은 이 새 도구들이 영화 제작의 미래를 정의하리라 믿는다. 그런데 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "Pew Research Center의 새 조사를 보면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 52%다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+        },
+        {
+          "t": "p",
+          "x": "AI가 예술에 미치는 영향을 부정적으로 보는 18~29세 미국인은 2024년 47%에서 2026년 69%로 늘었다. 30~49세는 41%에서 55%로, 50~64세는 36%에서 47%로, 65세 이상은 32%에서 40%로 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼친다고 본다. 2024년 35%에서 늘었다. 성인 네 명 중 세 명 가까이는 AI 발전이 너무 빠르다고 여긴다. 향후 이십 년 동안 AI가 환경을 해칠 거라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+        }
+      ]
+    },
+    "movies/thr-doc-roundtable-ai-truth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+        },
+        {
+          "t": "p",
+          "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모였다. 이들은 서로의 공통점과 AI 사용을 포함해 작업마다 도사린 윤리적 함정, 진실을 찾는 각자의 전략을 이야기했다."
+        },
+        {
+          "t": "p",
+          "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
+        },
+        {
+          "t": "p",
+          "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+          "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
+        },
+        {
+          "t": "p",
+          "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 되살리고, 아버지 목소리로 그 글을 읽게 했다."
+        }
+      ]
+    },
+    "movies/netshort-black-cat-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+          "cap": "My Boyfriend Is a Black Cat"
+        },
+        {
+          "t": "p",
+          "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존 AIGCXCHANGE @ ATF에서 처음 소개된 작품이다."
+        },
+        {
+          "t": "p",
+          "x": "이 존에서 발표된 협업 다섯 건 중 하나다. 가장 눈길을 끈 계약은 MO2 Media와 TVD Asia의 협력이다. 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작한다는 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "시리즈는 50편이 넘고 한 편이 약 90초에서 2분 길이다. 아이디어는 August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 다듬었고, 제작은 MO2 Media가 자사 AI 플랫폼으로 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 창작 판단은 사람 작가와 감독, 편집자가 내렸다고 제작진은 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "NetShort는 2024년 9월 출시돼 170개국 이상에서 서비스 중이다. 10월 Overseas AI Drama Top 100에는 54편을 올려 플랫폼 가운데 가장 많았다."
+        },
+        {
+          "t": "p",
+          "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi가 한 말이다."
+        }
+      ]
     }
   }
 }

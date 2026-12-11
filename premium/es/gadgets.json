@@ -16018,6 +16018,129 @@
           "cap": "Gentle Monster Intelligent Eyewear."
         }
       ]
+    },
+    "gadgets/chamberlain-myq-optin-reversal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+          "cap": "Un accesorio para puertas de garaje de Chamberlain."
+        },
+        {
+          "t": "p",
+          "x": "Chamberlain, fabricante de accesorios para puertas de garaje, había cambiado sus términos de servicio para reclamar la propiedad de los datos de los clientes, una licencia perpetua que podía abarcar el entrenamiento de sus sistemas de AI o su venta. Ahora, según un informe de The Verge, Chamberlain ha dado marcha atrás por completo."
+        },
+        {
+          "t": "p",
+          "x": "Los nuevos términos, que entran en vigor el 6 de enero, establecen claramente que Chamberlain Group no es dueña de tus datos y que cualquier entrenamiento de AI con estos videos será totalmente opt-in. “Entre tú y CG, conservas todos tus derechos de propiedad sobre tu contenido”, dicen los términos actualizados. “Puedes desactivar la búsqueda de video, las descripciones de eventos y otras Video AI Processing Features en cualquier momento”."
+        },
+        {
+          "t": "p",
+          "x": "Aún no es perfecto: quienes aceptan siguen otorgando a Chamberlain un “derecho no exclusivo, libre de regalías y mundial” sobre ese contenido. Los términos tampoco mencionan la AI que no usa video, como la anterior función Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”."
+        }
+      ]
+    },
+    "gadgets/silent-speech-river-telepath": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+          "cap": "Los auriculares inalámbricos de River usan un conjunto de sensores biométricos para convertir los movimientos de la boca en palabras que un chatbot podría entender. © River"
+        },
+        {
+          "t": "p",
+          "x": "Varias empresas compiten por crear dispositivos de “habla silenciosa” (silent speech) que permiten hablar con asistentes de AI sin decir nada en voz alta. Los auriculares inalámbricos de River combinan ultrasonido, presión de aire en el canal auditivo y detección por conducción ósea, y usan la detección en el canal auditivo para seguir los movimientos de la mandíbula, la lengua y los labios."
+        },
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+          "cap": "Así imagina Tacit sus cascos inalámbricos que leen los labios. © Tacit"
+        },
+        {
+          "t": "p",
+          "x": "Tacit desarrolla cascos inalámbricos que usan ondas de radio para leer los movimientos de la cara y los labios. Telepath ofrece un accesorio para gafas que lee el rostro con ondas de radio, y Subvocal fabrica gafas equipadas con radar. Apple adquirió Q.Ai, una empresa israelí que detecta el habla silenciosa por medios ópticos, por una suma no revelada, aunque todavía no ha aparecido en ningún producto de Apple."
+        },
+        {
+          "t": "p",
+          "x": "El autor se pregunta si el habla silenciosa resultará natural y si la gente aceptará el seguimiento constante de sus movimientos faciales. Ninguno de estos productos está ampliamente disponible todavía."
+        }
+      ]
+    },
+    "gadgets/amazon-bee-eclipse-handson": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Durante unos cuatro días, la autora llevó a todas partes el Amazon Bee Eclipse: un dispositivo de grabación del tamaño de una tarjeta de crédito, con una batería que dura semanas y que se fija magnéticamente a la parte trasera del teléfono. Amazon adquirió el año pasado la startup de wearables de AI Bee; el Eclipse y la pulsera Frontier son sus primeros productos en una categoría que llama “ambient AI”."
+        },
+        {
+          "t": "p",
+          "x": "Bee escucha tus conversaciones y genera resúmenes, transcripciones, listas de tareas y análisis llamados ‘Grow’. Procesa las conversaciones en el propio dispositivo, cifra las transcripciones y elimina de inmediato las grabaciones de audio. En un paseo matutino, transcribió una conversación entre desconocidos sobre el cuidado de los hijos."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+        },
+        {
+          "t": "p",
+          "x": "En una llamada, Bee tuvo dificultades para distinguir las voces de dos amigos y las fusionó en una sola persona, pero captó una broma sarcástica sobre un pago de $1,000 por Venmo. Con tres semanas de batería, la autora se pregunta cuánto tiempo podría grabar sin ser detectado un Bee delgado y discreto si se dejara escondido en la casa de alguien."
+        }
+      ]
+    },
+    "gadgets/grok-bot-apple-watch-calls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "El Apple Watch suma otra app de AI. Grok Bot ya está disponible en el Apple Watch (actualmente en oferta desde $199) y lleva a la muñeca las llamadas de voz con tu bot."
+        },
+        {
+          "t": "p",
+          "x": "La app para el reloj incluye un botón de llamada, ajustes y una interfaz que muestra en texto las respuestas del bot durante la conversación."
+        },
+        {
+          "t": "p",
+          "x": "También puedes silenciar el micrófono o terminar la llamada directamente desde el reloj."
+        },
+        {
+          "t": "p",
+          "x": "Grok Bot se une a una lista creciente de apps de AI en watchOS, entre ellas Claude y Muse de Meta, que incluimos en nuestro reciente resumen de seis lanzamientos populares de apps para Apple Watch."
+        },
+        {
+          "t": "p",
+          "x": "Para probarlo, actualiza la app móvil de Grok Bot a la última versión. También parece que CarPlay podría ser lo siguiente, lo que daría a los usuarios otro lugar para hablar con sus bots."
+        }
+      ]
+    },
+    "gadgets/amazon-panay-mobile-ai-2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Amazon empezará “con toda seguridad” a entrar el próximo año en el terreno de los gadgets móviles de AI, dijo Panos Panay, SVP de dispositivos y servicios, en el podcast Power On de Bloomberg. No precisó qué tipo de dispositivos, pero afirmó que Amazon prepara “toda una serie de nuevos dispositivos” para los próximos años y habló de “distintos formatos”."
+        },
+        {
+          "t": "p",
+          "x": "“No hay duda de que las capacidades agénticas que estamos aportando —y el razonamiento más profundo que llega a Alexa en el hogar— ahora deben trasladarse al razonamiento más profundo y a las capacidades agénticas en el bolsillo”, dijo Panay. “Nuestros clientes lo piden. Lo quieren”."
+        },
+        {
+          "t": "p",
+          "x": "No llegó a confirmar un teléfono inteligente, pero fue más explícito sobre las gafas inteligentes, que Amazon no lanza desde la tercera generación de Echo Frames en 2023: “No estoy aquí diciendo que no vayamos a hacer gafas”. Alexa+, la versión de Alexa por suscripción con AI generativa, está hoy en los dispositivos Echo, pero todo apunta a que se extenderá más allá de ellos el próximo año."
+        },
+        {
+          "t": "p",
+          "x": "Panay dijo que la gente habla con Alexa+ entre dos y tres veces más y compra el triple. Pero el mercado de gadgets móviles de AI aún es incipiente y, en el informe de enero de Circana, el 35 por ciento de los adultos de EE. UU. (US) dijo no tener interés en contar con AI en sus dispositivos, lo que hace mucho más difícil vender un dispositivo móvil con Alexa+."
+        }
+      ]
     }
   }
 }

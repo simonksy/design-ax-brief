@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "medicine",
   "items": [
     {
@@ -7,95 +7,95 @@
       "accent": "#00897b",
       "motif": "sphere",
       "category": "medicine",
-      "title": "식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정 — AI 가상 전문가 의료기기 광고 금지",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
-      "source": "식품의약품안전처",
-      "published_iso": "2026-12-10T09:00:00+09:00",
+      "title": "MHRA seeks views on software and AI medical devices improvements",
+      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+      "source": "GOV.UK (MHRA)",
+      "published_iso": "2026-12-11T10:01:47+00:00",
       "og_image": null,
-      "excerpt": "식약처가 의료기기법 시행규칙을 개정해 긴급도입 의료기기 공급 체계를 정비하고, AI로 만든 가상 의사·전문가가 의료기기를 추천하는 광고를 금지하며 위반 시 최대 6개월 판매정지 처분 기준을 신설했다.",
-      "rationale": "Primary regulator release: Korea bans AI-generated virtual doctors/experts in medical-device ads, with sales-suspension penalties — a concrete new rule."
+      "excerpt": "UK regulator MHRA opened consultation on improvements for software and AI medical devices; its draft Predetermined Change Control Plan guidance is the first commitment delivered after the government accepted the National Commission's recommendations.",
+      "rationale": "Primary regulator release: MHRA opens consultation with draft PCCP guidance letting AI/ML device makers pre-agree post-market model changes (closes 12 Feb 2027)."
     },
     {
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
       "category": "medicine",
-      "title": "State medical board group proposes framework for overseeing clinical AI",
-      "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
-      "source": "Endpoints News",
-      "published_iso": "2026-12-09T15:17:29+00:00",
-      "og_image": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg",
-      "excerpt": "FSMB proposed framework to oversee autonomous clinical AI, treating it as practicing medicine. Includes staged deployment, national registry, and input from Anthropic, Google.",
-      "rationale": "FSMB proposes treating autonomous clinical AI as practicing medicine (staged deployment, national registry) — a new formal proposal that directly affects clinician licensure."
+      "title": "FDA classifies software device to aid in the prediction or diagnosis of sepsis into class II",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "source": "Federal Register (FDA)",
+      "published_iso": "2026-12-09T05:00:00+00:00",
+      "og_image": null,
+      "excerpt": "FDA final order codifies 'software device to aid in the prediction or diagnosis of sepsis' (advanced algorithms on patient-specific data, adjunctive use) as class II with special controls, so future sepsis-AI tools can use the 510(k) path; trade press links it to Prenosis' Sepsis ImmunoScore De Novo.",
+      "rationale": "Primary FDA final order: sepsis-prediction AI becomes a class II device type with special controls, opening the 510(k) path for future sepsis algorithms."
     },
     {
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
       "category": "medicine",
-      "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
-      "source": "The Lancet Digital Health",
-      "published_iso": "2026-12-10T16:42:08+00:00",
-      "og_image": null,
-      "excerpt": "AI-assisted reading with nurse pre-reading preserved diagnostic accuracy for polyp detection in colon capsule endoscopy while substantially reducing clinician reading time versus standard reading, in a multicentre paired non-inferiority study.",
-      "rationale": "Multicentre non-inferiority study: CADe plus nurse pre-reading keeps polyp-detection accuracy while cutting clinician reading time — a workflow-changing result."
+      "title": "FDA clears AI-enabled device and software for measuring cardiac timing intervals",
+      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals",
+      "source": "Cardiovascular Business",
+      "published_iso": "2026-12-10T18:08:40+00:00",
+      "og_image": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+      "excerpt": "FDA granted 510(k) clearance to Aventusoft's Hemotag Vitals device and AI analysis software, which noninvasively measures cardiac timing intervals (the heart's mechanical events) to flag heart-failure decline hours to weeks before an event, across inpatient, clinic and home use.",
+      "rationale": "New FDA 510(k) clearance: Aventusoft Hemotag Vitals AI flags heart-failure decline noninvasively across hospital, clinic and home."
     },
     {
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
       "category": "medicine",
-      "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
-      "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
-      "source": "MedCity News",
-      "published_iso": "2026-12-10T19:38:13+00:00",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911.jpg",
-      "excerpt": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut.",
-      "rationale": "New clinician-facing product launch: Medscape 'Gray Areas' surfaces how to act when evidence is not clear-cut."
+      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
+      "source": "Healthcare Dive",
+      "published_iso": "2026-12-11T05:00:14-05:00",
+      "og_image": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp",
+      "excerpt": "Labcorp users can connect their lab results to ChatGPT to inform conversations with the AI model, following a similar Quest Diagnostics integration.",
+      "rationale": "Patient-facing launch: Labcorp lab results flow into ChatGPT health conversations, the second national lab after Quest to do so."
     },
     {
       "tool": "Medicine",
       "accent": "#eb367f",
       "motif": "sphere",
       "category": "medicine",
-      "title": "How AI could reshape IVF treatments",
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
-      "source": "STAT",
-      "published_iso": "2026-12-10T12:46:39+00:00",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-      "excerpt": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
-      "rationale": "Swap-in replacement: first fully automated AI+robotics system (BAIBYS) independently selecting sperm for IVF injection — a patient-facing clinical first, not commentary, unrelated to the FSMB oversight pick."
+      "title": "Clinical effectiveness and cost analysis of BPEasy app for artificial intelligence-driven stool evaluation before colonoscopy",
+      "url": "https://www.nature.com/articles/s41746-026-03552-y",
+      "source": "npj Digital Medicine",
+      "published_iso": "2026-12-09T00:00:00+00:00",
+      "og_image": null,
+      "excerpt": "In a 500-patient RCT, an AI smartphone app that grades stool photos before colonoscopy raised adequate bowel preparation to 90.0% vs 82.4% (excellent 80.0% vs 54.8%) and was cost-saving; adenoma detection did not differ.",
+      "rationale": "500-patient RCT: AI stool-photo app lifts adequate colonoscopy bowel prep to 90% vs 82.4% and saves cost — concrete trial evidence for a patient-facing tool."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592": {
+      "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements": {
         "verdict": "new",
-        "nearest": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+        "nearest": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
         "new_action": ""
       },
-      "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/": {
-        "verdict": "new",
-        "nearest": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
-        "new_action": ""
-      },
-      "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext": {
+      "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/": {
+      "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
+        "nearest": "https://academic.oup.com/ehjdh/advance-article/doi/10.1093/ehjdh/ztag187/9115906",
         "new_action": ""
       },
-      "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/": {
+      "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.fiercehealthcare.com/health-tech/photon-pharmacy-marketplace-integrated-chatgpt-clinicians",
+        "new_action": ""
+      },
+      "https://www.nature.com/articles/s41746-026-03552-y": {
+        "verdict": "new",
+        "nearest": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
         "new_action": ""
       }
     },
-    "note": "SWAP (re-curation): dropped medigatenews 2158830038 (Dongsan DeepCARS 3-year) — runs under vendor series banner '[뷰노메드 딥카스 KOL 인터뷰]', i.e. advertorial; replaced with STAT BAIBYS IVF item (no history_match; no IVF/sperm-selection card in the 30-day digest). Original drops stand: cluster c9 kept CESCAIL, dropped PCAVISION prostate (related to 12-01 RSNA prostate MRI AI card). Dropped STAT 'White House, FDA, state officials wrestle' (commentary, overlaps FSMB pick and 11-13/12-08 oversight cards). Not picked on score/guard: FDA Seehafer postmarket remarks (statement only, no formal action; related to 12-05 ECRI contract), AI scribes market piece (business), Google AMA training and BBC ChatGPT deaths (weak per brief), Ataraxis SABCS (related to 12-09 Artera SABCS card), MedCity liver-scan HF and npj RL-HFRx (heart-failure saturation), Google cancer partnerships (promotional), Basel Dragon Copilot (vendor PR), ML4H takeaways (commentary), npj/NBE perspectives, LATTE. Outlets: 5 distinct (MFDS, Endpoints, Lancet DH, MedCity, STAT), max 1 each."
+    "note": "Cluster c0 (MHRA news + PCCP consultation page) is one story: kept the GOV.UK news release, dropped the consultation page. MHRA story assigned to medicine only per orchestrator (politics #10 excluded). No candidate was a repeat of a 30-day digest story. Not picked on score/diversity: Zocdoc x OpenAI (second OpenAI consumer integration same day; kept Labcorp for variety), Endpoints FDA Seehafer postmarket remarks (statement, no formal action; related to 12-05 ECRI contract), MedCity heart-scan HF study (excerpt describes liver imaging — unclear, and HF saturated with Hemotag pick), Google 10-years and cancer-partnerships posts (retrospective/promotional), Horizon Surgical eye robot (company profile), PCAVISION prostate ultrasound (related to 12-01 RSNA prostate MRI AI and yesterday's Lancet DH pick; kept outlet spread), Alzheimer federated TTE, RL-HFRx, anti-AI bias study, JAMA suicide-chatbot taxonomy, NEJM AI perspective, STAT ML4H takeaways (commentary). Outlets: 5 distinct (GOV.UK, Federal Register, Cardiovascular Business, Healthcare Dive, npj Digital Medicine), max 1 each."
   }
 }

@@ -1,221 +1,221 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-getty-stability-appeal",
+      "id": "delhi-hc-judge-ai-prompt-order",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Stability AI에\nGetty UK 항소 패소",
-      "body": "Getty 사진 복제본이 없는 가중치는 침해 복제물이 아니라고 항소심이 봤다.",
-      "mini_headline": "Getty UK 항소 패소",
+      "headline": "델리 고법, 판사 명령문\nAI 의심 문구 조사",
+      "body": "델리 고법은 명령문 속 미완성 문구를 이유로 재판을 멈추고 밀봉 의견서를 요구했다.",
+      "mini_headline": "델리 HC, AI 의심 문구 조사",
       "tool": "Politics",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+          },
+          {
             "t": "p",
-            "x": "Getty Images가 Stability AI를 상대로 낸 UK 저작권 소송의 항소심에서 졌다."
+            "x": "델리 고등법원(Delhi High Court)이 인공지능(AI)을 쓴 것으로 보이는 명령을 내린 추가 세션 판사(ASJ)에게 해명을 요구했다."
+          },
+          {
+            "t": "p",
+            "x": "기리시 카트팔리아(Girish Kathpalia) 판사는 해당 판사의 명령문에 미완성 문구 “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”가 들어 있다고 지적했다. 법원은 “어떤 소프트웨어가 문제의 명령을 구술했거나, 아니면 명령을 쓴 사람은 속기사다. 해당 추가 세션 판사의 의견을 받은 뒤에야 분명한 그림이 드러날 수 있다”고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "법원은 1심 판사에게 일주일 안에 의견을 밀봉 봉투에 담아 내라고 지시했다. 추가 명령이 나올 때까지 1심 절차는 멈추고, 다음 심리는 2027년 1월 20일로 잡았다."
           },
           {
             "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-            "cap": ""
+            "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+            "cap": "기리시 카트팔리아(Girish Kathpalia) 판사"
           },
           {
             "t": "p",
-            "x": "잉글랜드·웨일스 항소법원은 만장일치로 사진 에이전시의 주장을 기각했다. Stability AI는 이미지 생성기 Stable Diffusion을 US에서 학습시키며 Getty 사진 일부를 썼다. Getty는 UK로 들여온 모델 가중치, 곧 학습 중 조정되는 수치 값 자체가 침해 복제물이라고 주장했다."
-          },
-          {
-            "t": "p",
-            "x": "법원이 이 주장을 물리친 이유는 크게 두 가지다. Lord Justice Arnold 판사는 우선 UK의 1988년 저작권법상 수입·배포 조항이 대개 물리적 대상에만 적용되고 전자적 다운로드는 해당하지 않는다고 밝혔다. 또 침해 복제물이 되려면 애초에 복제물이어야 한다. 모델이 사진 전체나 그 상당 부분의 복제본을 담고 있지 않다는 2025년 11월 판단은 Getty 스스로도 받아들인 바 있다."
-          },
-          {
-            "t": "p",
-            "x": "Getty는 가중치에 복제본이 없더라도 Stability AI가 학습 중 저작권 사진을 복제했으니 여전히 “침해 복제물”이라고 맞섰다. 법원은 이를 모순으로 봤다. 저작물의 복제본도 아니고 복제본을 담고 있지도 않은 것은 침해 복제물이 될 수 없다는 판단이다."
-          },
-          {
-            "t": "p",
-            "x": "이번 UK 판결로 AI를 둘러싼 더 넓은 법적 쟁점이 정리될 가능성은 낮다. 뮌헨 지방법원은 저작권이 있는 노래 가사를 모델 파라미터에 인코딩하는 것 자체가 위법한 복제라고 판결했고, 이 판결은 아직 확정되지 않았다. UK 법원은 모델이 저작물을 저장한다는 사실이 입증되거나 스마트폰 같은 기기에 사전 설치돼 출시되는 사건이라면 결론이 달라질 수 있다고 강조했다. EU AI Act와 달리 UK 저작권법은 해외에서 학습된 모델에 국내 규칙 준수를 요구하지 않는다는 점도 재판부는 확인했다."
+            "x": "카트팔리아 판사는 BNSS 제250조에 따른 면소 신청을 기각한 11월 17일 1심 명령에 한 남성이 낸 이의를 심리하던 중이었다. 청구인 측 변호인은 미완성 문구가 담긴 8항을 짚었다. 칸(Khan)은 이 자리표시 문구를 근거로 명령이 AI로 생성됐고 숙고라는 사법 기능이 행사되지 않았다고 주장했다. 주(State) 측 변호인도 이상이 워낙 뚜렷해 명령을 옹호하지 못했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Getty loses UK appeal\nover Stability AI weights",
-          "body": "Appeal judges ruled the model weights are not an infringing copy because they store no copies of Getty's photos.",
-          "mini_headline": "Getty loses\nUK appeal",
+          "headline": "Delhi High Court probes\nsuspected AI text in order",
+          "body": "The Delhi High Court stayed a trial and sought a judge's sealed comments over an unfinished placeholder in his order.",
+          "mini_headline": "Delhi HC probes suspected AI text",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images has lost its appeal in its UK copyright dispute with Stability AI."
+                "x": "The Delhi High Court has sought an explanation from an additional sessions judge (ASJ) whose order appeared to have been aided by artificial intelligence (AI)."
+              },
+              {
+                "t": "p",
+                "x": "Justice Girish Kathpalia noted that the judge’s order contained an unfinished text, “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. The Court observed, “Either some software has dictated the impugned order or it is the stenographer, who wrote the order. Clear picture can emerge only after obtaining comments from the concerned Additional Sessions Judge.”"
+              },
+              {
+                "t": "p",
+                "x": "It directed the trial court judge to submit his comments in a sealed cover in a week. The High Court also stayed the proceedings before the trial court till further orders and listed the matter for hearing on January 20, 2027."
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "Justice Girish Kathpalia"
               },
               {
                 "t": "p",
-                "x": "The Court of Appeal of England and Wales unanimously rejected the photo agency’s claim. Stability AI trained its Stable Diffusion image generator in the US, in part on Getty photos. Getty argued that the model weights imported into the UK—the numerical values adjusted during training—were themselves an infringing copy."
-              },
-              {
-                "t": "p",
-                "x": "The court rejected that argument for two main reasons. First, Lord Justice Arnold said the import and distribution provisions of the UK’s 1988 copyright law generally apply only to physical objects. Electronic downloads don’t qualify. Second, an infringing copy has to be a copy in the first place. Getty itself had accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them."
-              },
-              {
-                "t": "p",
-                "x": "Getty argued that even without containing a copy, the weights were still an “infringing copy” because Stability AI copied copyrighted photos during training. The court found that contradictory: something that neither is nor contains a copy of a work can’t be an infringing copy."
-              },
-              {
-                "t": "p",
-                "x": "The UK ruling is unlikely to settle the broader legal questions around AI. A Munich regional court ruled that encoding copyrighted song lyrics in model parameters is itself an unlawful reproduction; that ruling isn’t yet final. The UK court stressed that other cases could turn out differently—for instance, if a model demonstrably stores copyrighted works or ships preinstalled on a device like a smartphone. The judges also confirmed that, unlike the EU AI Act, UK copyright law doesn’t require models trained abroad to follow domestic rules."
+                "x": "Justice Kathpalia was hearing a man’s challenge to the trial court order of November 17, which rejected his application for discharge under Section 250 of the BNSS. The petitioner’s counsel pointed out paragraph 8 containing the unfinished text; Khan argued the placeholder indicated the order had been generated using AI and that the judicial function of deliberation had not been exercised. The State's counsel was also unable to support the order in view of the apparent anomaly."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Stability AI에\nGetty UK 항소 패소",
-          "body": "Getty 사진 복제본이 없는 가중치는 침해 복제물이 아니라고 항소심이 봤다.",
-          "mini_headline": "Getty UK 항소 패소",
+          "headline": "델리 고법, 판사 명령문\nAI 의심 문구 조사",
+          "body": "델리 고법은 명령문 속 미완성 문구를 이유로 재판을 멈추고 밀봉 의견서를 요구했다.",
+          "mini_headline": "델리 HC, AI 의심 문구 조사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images가 Stability AI를 상대로 낸 UK 저작권 소송의 항소심에서 졌다."
+                "x": "델리 고등법원(Delhi High Court)이 인공지능(AI)을 쓴 것으로 보이는 명령을 내린 추가 세션 판사(ASJ)에게 해명을 요구했다."
+              },
+              {
+                "t": "p",
+                "x": "기리시 카트팔리아(Girish Kathpalia) 판사는 해당 판사의 명령문에 미완성 문구 “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”가 들어 있다고 지적했다. 법원은 “어떤 소프트웨어가 문제의 명령을 구술했거나, 아니면 명령을 쓴 사람은 속기사다. 해당 추가 세션 판사의 의견을 받은 뒤에야 분명한 그림이 드러날 수 있다”고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "법원은 1심 판사에게 일주일 안에 의견을 밀봉 봉투에 담아 내라고 지시했다. 추가 명령이 나올 때까지 1심 절차는 멈추고, 다음 심리는 2027년 1월 20일로 잡았다."
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "기리시 카트팔리아(Girish Kathpalia) 판사"
               },
               {
                 "t": "p",
-                "x": "잉글랜드·웨일스 항소법원은 만장일치로 사진 에이전시의 주장을 기각했다. Stability AI는 이미지 생성기 Stable Diffusion을 US에서 학습시키며 Getty 사진 일부를 썼다. Getty는 UK로 들여온 모델 가중치, 곧 학습 중 조정되는 수치 값 자체가 침해 복제물이라고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "법원이 이 주장을 물리친 이유는 크게 두 가지다. Lord Justice Arnold 판사는 우선 UK의 1988년 저작권법상 수입·배포 조항이 대개 물리적 대상에만 적용되고 전자적 다운로드는 해당하지 않는다고 밝혔다. 또 침해 복제물이 되려면 애초에 복제물이어야 한다. 모델이 사진 전체나 그 상당 부분의 복제본을 담고 있지 않다는 2025년 11월 판단은 Getty 스스로도 받아들인 바 있다."
-              },
-              {
-                "t": "p",
-                "x": "Getty는 가중치에 복제본이 없더라도 Stability AI가 학습 중 저작권 사진을 복제했으니 여전히 “침해 복제물”이라고 맞섰다. 법원은 이를 모순으로 봤다. 저작물의 복제본도 아니고 복제본을 담고 있지도 않은 것은 침해 복제물이 될 수 없다는 판단이다."
-              },
-              {
-                "t": "p",
-                "x": "이번 UK 판결로 AI를 둘러싼 더 넓은 법적 쟁점이 정리될 가능성은 낮다. 뮌헨 지방법원은 저작권이 있는 노래 가사를 모델 파라미터에 인코딩하는 것 자체가 위법한 복제라고 판결했고, 이 판결은 아직 확정되지 않았다. UK 법원은 모델이 저작물을 저장한다는 사실이 입증되거나 스마트폰 같은 기기에 사전 설치돼 출시되는 사건이라면 결론이 달라질 수 있다고 강조했다. EU AI Act와 달리 UK 저작권법은 해외에서 학습된 모델에 국내 규칙 준수를 요구하지 않는다는 점도 재판부는 확인했다."
+                "x": "카트팔리아 판사는 BNSS 제250조에 따른 면소 신청을 기각한 11월 17일 1심 명령에 한 남성이 낸 이의를 심리하던 중이었다. 청구인 측 변호인은 미완성 문구가 담긴 8항을 짚었다. 칸(Khan)은 이 자리표시 문구를 근거로 명령이 AI로 생성됐고 숙고라는 사법 기능이 행사되지 않았다고 주장했다. 주(State) 측 변호인도 이상이 워낙 뚜렷해 명령을 옹호하지 못했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Getty、UK控訴で敗訴\n対Stability AI",
-          "body": "控訴審は、Getty写真の複製を含まないモデルの重みは侵害複製物ではないと判断した。",
-          "mini_headline": "Getty、UK控訴で敗訴",
+          "headline": "デリー高裁、判事の命令に\nAI生成疑いを調査",
+          "body": "デリー高裁は命令文の未完成箇所を受け、審理を停止し判事に封緘での意見提出を求めた。",
+          "mini_headline": "デリー高裁(HC)、AI文言の疑いを調査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Imagesは、Stability AIとのUKにおける著作権訴訟の控訴審で敗訴した。"
+                "x": "デリー高等裁判所(Delhi High Court)は、人工知能(AI)の助けを借りたとみられる命令を出した追加セッション判事(ASJ)に説明を求めた。"
+              },
+              {
+                "t": "p",
+                "x": "ギリシュ・カトパリア(Girish Kathpalia)判事は、同判事の命令に未完成の文言「[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]」が含まれていると指摘した。裁判所は「何らかのソフトウェアが問題の命令を口述したか、命令を書いたのは速記者である。当該追加セッション判事の意見を得て初めて、明確な状況が浮かび上がりうる」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "裁判所は一審の判事に対し、一週間以内に意見を封緘して提出するよう命じた。高裁はさらに、追って命令があるまで一審の手続きを停止し、2027年1月20日を審理期日に指定した。"
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "ギリシュ・カトパリア(Girish Kathpalia)判事"
               },
               {
                 "t": "p",
-                "x": "イングランド・ウェールズ控訴院は、この写真エージェンシーの主張を全員一致で退けた。Stability AIは画像生成モデルStable DiffusionをUSで学習させ、その一部にGettyの写真を用いた。Gettyは、UKに持ち込まれたモデルの重み、つまり学習中に調整される数値そのものが侵害複製物にあたると主張していた。"
-              },
-              {
-                "t": "p",
-                "x": "裁判所は主に二つの理由でこの主張を退けた。第一に、Lord Justice Arnold判事は、UKの1988年著作権法の輸入・頒布に関する規定は原則として物理的な物にしか適用されないと述べた。電子的なダウンロードは対象外である。第二に、侵害複製物はそもそも複製物でなければならない。Getty自身も、モデルには写真全体やその実質的部分の複製が含まれていないとする2025年11月の認定を受け入れていた。"
-              },
-              {
-                "t": "p",
-                "x": "Gettyは、重みが複製を含まないとしても、Stability AIが学習中に著作権のある写真を複製した以上、重みは「侵害複製物」だと主張した。裁判所はこれを矛盾とみなした。著作物の複製でもなく、複製を含んでもいないものは、侵害複製物にはなりえないというわけだ。"
-              },
-              {
-                "t": "p",
-                "x": "今回のUK判決が、AIをめぐるより広い法的問題に決着をつける可能性は低い。ミュンヘン地方裁判所は、著作権のある歌詞をモデルのパラメータにエンコードすること自体が違法な複製にあたると判断したが、この判決はまだ確定していない。UKの裁判所は、モデルが著作物を保存していることが立証された場合や、スマートフォンのような端末にプリインストールされて出荷される場合など、別の事案では結論が変わりうると強調した。判事らはまた、EU AI Actとは異なり、UKの著作権法は国外で学習されたモデルに国内ルールの順守を求めていないことも確認した。"
+                "x": "カトパリア判事は、BNSS第250条に基づく免訴申し立てを退けた11月17日の一審命令に対する男性の不服申し立てを審理していた。申立人側の弁護士は未完成の文言を含む第8段落を指摘し、カーン(Khan)氏は、このプレースホルダーは命令がAIで生成され、熟慮という司法の機能が果たされなかったことを示すと主張した。州側の弁護士も、明らかな異常を前に命令を擁護できなかった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Getty在UK上诉败诉\n涉Stability AI案",
-          "body": "上诉法院裁定，模型权重未存储Getty照片副本，因此不构成侵权复制品。",
-          "mini_headline": "Getty在UK上诉败诉",
+          "headline": "德里高院调查法官裁令\n疑含AI生成文本",
+          "body": "德里高等法院因法官裁令中留有未完成占位文字，暂停审理并要求其密封提交意见。",
+          "mini_headline": "德里高院（HC）调查疑似AI文本",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images在与Stability AI的UK版权纠纷中上诉败诉。"
+                "x": "德里高等法院（Delhi High Court）要求一名附加地区法官（ASJ）作出解释，其所作裁令似乎借助了人工智能（AI）。"
+              },
+              {
+                "t": "p",
+                "x": "吉里什·卡特帕利亚（Girish Kathpalia）法官指出，该法官的裁令中含有一段未完成的文字：“[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”。法院表示：“要么是某种软件口述了被质疑的裁令，要么是速记员写了这份裁令。只有在取得相关附加地区法官的意见后，才能看清全貌。”"
+              },
+              {
+                "t": "p",
+                "x": "法院责令初审法官在一周内以密封方式提交意见。高等法院还在另行下令前暂停初审法院的诉讼程序，并将案件定于2027年1月20日审理。"
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "吉里什·卡特帕利亚（Girish Kathpalia）法官"
               },
               {
                 "t": "p",
-                "x": "英格兰和威尔士上诉法院一致驳回了这家图片机构的主张。Stability AI在US训练了其图像生成器Stable Diffusion，部分训练数据来自Getty的照片。Getty认为，进口到UK的模型权重——即训练过程中调整的数值——本身就是侵权复制品。"
-              },
-              {
-                "t": "p",
-                "x": "法院主要基于两点理由驳回了这一主张。其一，Lord Justice Arnold法官表示，UK 1988年版权法中的进口与分发条款通常只适用于实体物品，电子下载不在此列。其二，侵权复制品首先必须是复制品。Getty本身已接受2025年11月的认定，即该模型并不包含完整照片或其实质部分的副本。"
-              },
-              {
-                "t": "p",
-                "x": "Getty主张，即便权重不包含副本，由于Stability AI在训练中复制了受版权保护的照片，权重仍属“侵权复制品”。法院认为这一说法自相矛盾：一个既不是作品副本、也不包含作品副本的东西，不可能是侵权复制品。"
-              },
-              {
-                "t": "p",
-                "x": "这项UK裁决不太可能平息围绕AI的更广泛法律问题。慕尼黑地区法院曾裁定，将受版权保护的歌词编码进模型参数本身即构成非法复制，该判决尚未生效。UK法院强调，其他案件的结果可能不同，例如模型被证明存储了受版权保护的作品，或以预装形式随智能手机等设备出货。法官们还确认，与EU AI Act不同，UK版权法并不要求在境外训练的模型遵守本国规则。"
+                "x": "卡特帕利亚法官当时在审理一名男子对11月17日初审裁令的质疑，该裁令驳回了他依据BNSS第250条提出的撤销指控申请。申请人律师指出第8段含有未完成文字；汗（Khan）主张，这一占位文字表明裁令是用AI生成的，审议这一司法职能并未得到履行。邦政府律师鉴于这一明显异常，也无法为该裁令辩护。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Getty pierde la apelación en UK\npor los pesos de Stability AI",
-          "body": "Los jueces concluyeron que los pesos del modelo no son copia infractora: no almacenan copias de fotos de Getty.",
-          "mini_headline": "Getty pierde la apelación en UK",
+          "headline": "Tribunal Superior de Delhi\ninvestiga texto de AI en un auto",
+          "body": "El Tribunal Superior de Delhi frenó un juicio y pidió al juez comentarios sellados por un texto inacabado en su auto.",
+          "mini_headline": "El HC de Delhi investiga posible texto de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images ha perdido la apelación en su litigio de derechos de autor en UK contra Stability AI."
+                "x": "El Tribunal Superior de Delhi (Delhi High Court) ha pedido explicaciones a un juez adicional de sesiones (ASJ) cuyo auto parece haberse redactado con ayuda de inteligencia artificial (AI)."
+              },
+              {
+                "t": "p",
+                "x": "El juez Girish Kathpalia señaló que el auto contenía un texto inacabado: “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. El tribunal observó: “O bien algún software dictó el auto impugnado, o es el taquígrafo quien redactó el auto. Solo podrá surgir un panorama claro tras obtener los comentarios del juez adicional de sesiones correspondiente”."
+              },
+              {
+                "t": "p",
+                "x": "Ordenó al juez de primera instancia presentar sus comentarios en sobre sellado en el plazo de una semana. El Tribunal Superior también suspendió el proceso ante el tribunal de primera instancia hasta nueva orden y fijó la vista para el 20 de enero de 2027."
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "El juez Girish Kathpalia"
               },
               {
                 "t": "p",
-                "x": "El Tribunal de Apelación de Inglaterra y Gales rechazó por unanimidad la demanda de la agencia fotográfica. Stability AI entrenó su generador de imágenes Stable Diffusion en US, en parte con fotos de Getty. Getty sostenía que los pesos del modelo importados a UK —los valores numéricos que se ajustan durante el entrenamiento— eran en sí mismos una copia infractora."
-              },
-              {
-                "t": "p",
-                "x": "El tribunal rechazó ese argumento por dos razones principales. En primer lugar, Lord Justice Arnold señaló que las disposiciones sobre importación y distribución de la ley de derechos de autor de UK de 1988 se aplican, por lo general, solo a objetos físicos. Las descargas electrónicas no cuentan. En segundo lugar, una copia infractora tiene que ser, ante todo, una copia. La propia Getty había aceptado una conclusión de noviembre de 2025 según la cual el modelo no contiene copias de fotos completas ni de partes sustanciales de ellas."
-              },
-              {
-                "t": "p",
-                "x": "Getty argumentó que, aun sin contener una copia, los pesos seguían siendo una «copia infractora» porque Stability AI copió fotos protegidas durante el entrenamiento. El tribunal lo consideró contradictorio: algo que ni es ni contiene una copia de una obra no puede ser una copia infractora."
-              },
-              {
-                "t": "p",
-                "x": "Es poco probable que el fallo de UK zanje las cuestiones jurídicas más amplias en torno a la AI. Un tribunal regional de Múnich dictaminó que codificar letras de canciones protegidas en los parámetros de un modelo constituye en sí una reproducción ilícita; esa sentencia aún no es firme. El tribunal de UK subrayó que otros casos podrían resolverse de otra manera, por ejemplo, si se demuestra que un modelo almacena obras protegidas o si se distribuye preinstalado en un dispositivo como un smartphone. Los jueces confirmaron además que, a diferencia de la EU AI Act, la ley de derechos de autor de UK no exige que los modelos entrenados en el extranjero cumplan las normas nacionales."
+                "x": "El juez Kathpalia examinaba el recurso de un hombre contra el auto de primera instancia del 17 de noviembre, que rechazó su solicitud de sobreseimiento conforme a la Sección 250 de la BNSS. El abogado del recurrente señaló el párrafo 8, que contenía el texto inacabado; Khan sostuvo que el marcador indicaba que el auto se había generado con AI y que no se había ejercido la función judicial de deliberación. El abogado del Estado tampoco pudo defender el auto ante la evidente anomalía."
               }
             ]
           }
@@ -223,141 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Stability AI에\nGetty UK 항소 패소",
-          "body": "항소심은 Getty 사진 복제본이 없는 가중치는 침해 복제물이 아니라고 봤다.",
-          "mini_headline": "Getty UK 항소 패소",
+          "headline": "델리 고법, 판사 명령문\nAI 의심 문구 조사",
+          "body": "델리 고법은 명령문 속 미완성 문구를 이유로 재판을 멈추고 밀봉 의견서를 요구했다.",
+          "mini_headline": "델리 HC, AI 의심 문구 조사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images가 Stability AI와 벌인 UK 저작권 분쟁의 항소심에서 패소했다."
+                "x": "델리 고등법원(Delhi High Court)은 인공지능(AI)의 도움을 받은 것으로 보이는 명령을 내린 추가 세션 판사(ASJ)에게 해명을 요구했다."
+              },
+              {
+                "t": "p",
+                "x": "기리시 카트팔리아(Girish Kathpalia) 판사는 해당 판사의 명령문에 미완성 문구 “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”가 들어 있다고 지적했다. 법원은 “어떤 소프트웨어가 문제의 명령을 구술했거나, 아니면 명령을 쓴 사람은 속기사다. 해당 추가 세션 판사의 의견을 받은 뒤에야 분명한 그림이 드러날 수 있다”고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "법원은 1심 판사에게 일주일 안에 의견을 밀봉 봉투에 담아 제출하라고 지시했다. 고등법원은 또 추가 명령이 있을 때까지 1심 법원의 절차를 정지하고, 2027년 1월 20일을 심리 기일로 잡았다."
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "기리시 카트팔리아(Girish Kathpalia) 판사"
               },
               {
                 "t": "p",
-                "x": "잉글랜드·웨일스 항소법원은 만장일치로 이 사진 에이전시의 주장을 기각했다. Stability AI는 이미지 생성기 Stable Diffusion을 US에서 학습시켰고, 학습에 Getty 사진 일부를 썼다. Getty는 UK로 들여온 모델 가중치, 즉 학습 과정에서 조정되는 수치 값 자체가 침해 복제물이라고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "법원은 크게 두 가지 이유로 이 주장을 받아들이지 않았다. 먼저 Lord Justice Arnold 판사는 UK의 1988년 저작권법상 수입·배포 조항이 일반적으로 물리적 대상에만 적용된다고 밝혔다. 전자적 다운로드는 여기에 해당하지 않는다. 다음으로 침해 복제물이 되려면 애초에 복제물이어야 한다. Getty 스스로도 모델이 사진 전체나 그 상당 부분의 복제본을 담고 있지 않다는 2025년 11월의 판단을 받아들인 바 있다."
-              },
-              {
-                "t": "p",
-                "x": "Getty는 가중치가 복제본을 담고 있지 않더라도 Stability AI가 학습 과정에서 저작권 사진을 복제했으므로 여전히 “침해 복제물”이라고 주장했다. 법원은 이를 모순으로 봤다. 저작물의 복제본도 아니고 복제본을 담고 있지도 않은 것은 침해 복제물이 될 수 없다는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "이번 UK 판결이 AI를 둘러싼 더 넓은 법적 쟁점을 정리할 가능성은 낮다. 뮌헨 지방법원은 저작권이 있는 노래 가사를 모델 파라미터에 인코딩하는 것 자체가 위법한 복제라고 판결했으며, 이 판결은 아직 확정되지 않았다. UK 법원은 모델이 저작물을 저장하고 있다는 점이 입증되거나 스마트폰 같은 기기에 사전 설치돼 출시되는 경우처럼 다른 사건은 결론이 달라질 수 있다고 강조했다. 재판부는 또 EU AI Act와 달리 UK 저작권법은 해외에서 학습된 모델에 국내 규칙 준수를 요구하지 않는다는 점도 확인했다."
+                "x": "카트팔리아 판사는 BNSS 제250조에 따른 면소 신청을 기각한 11월 17일 1심 명령에 대한 한 남성의 이의를 심리하고 있었다. 청구인 측 변호인은 미완성 문구가 담긴 8항을 짚었고, 칸(Khan)은 이 자리표시 문구가 명령이 AI로 생성됐으며 숙고라는 사법 기능이 행사되지 않았음을 보여 준다고 주장했다. 주(State) 측 변호인도 명백한 이상 때문에 명령을 옹호하지 못했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Getty、UK控訴で敗訴\n対Stability AI",
-          "body": "控訴審は、Getty写真の複製を含まないモデルの重みは侵害複製物ではないと判断した。",
-          "mini_headline": "Getty、UK控訴で敗訴",
+          "headline": "デリー高裁、判事の命令に\nAI生成疑いを調査",
+          "body": "デリー高裁は命令文の未完成箇所を受け、審理を停止し判事に封緘での意見提出を求めた。",
+          "mini_headline": "デリー高裁(HC)、AI文言の疑いを調査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Imagesは、Stability AIとのUKにおける著作権訴訟の控訴審で敗訴した。"
+                "x": "デリー高等裁判所(Delhi High Court)は、人工知能(AI)の助けを借りたとみられる命令を出した追加セッション判事(ASJ)に説明を求めた。"
+              },
+              {
+                "t": "p",
+                "x": "ギリシュ・カトパリア(Girish Kathpalia)判事は、同判事の命令に未完成の文言「[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]」が含まれていると指摘した。裁判所は「何らかのソフトウェアが問題の命令を口述したか、命令を書いたのは速記者である。当該追加セッション判事の意見を得て初めて、明確な状況が浮かび上がりうる」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "裁判所は一審の判事に対し、一週間以内に意見を封緘して提出するよう命じた。高裁はさらに、追って命令があるまで一審の手続きを停止し、2027年1月20日を審理期日に指定した。"
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "ギリシュ・カトパリア(Girish Kathpalia)判事"
               },
               {
                 "t": "p",
-                "x": "イングランド・ウェールズ控訴院は、この写真エージェンシーの主張を全員一致で退けた。Stability AIは画像生成モデルStable DiffusionをUSで学習させ、その一部にGettyの写真を用いた。Gettyは、UKに持ち込まれたモデルの重み、つまり学習中に調整される数値そのものが侵害複製物にあたると主張していた。"
-              },
-              {
-                "t": "p",
-                "x": "裁判所は主に二つの理由でこの主張を退けた。第一に、Lord Justice Arnold判事は、UKの1988年著作権法の輸入・頒布に関する規定は原則として物理的な物にしか適用されないと述べた。電子的なダウンロードは対象外である。第二に、侵害複製物はそもそも複製物でなければならない。Getty自身も、モデルには写真全体やその実質的部分の複製が含まれていないとする2025年11月の認定を受け入れていた。"
-              },
-              {
-                "t": "p",
-                "x": "Gettyは、重みが複製を含まないとしても、Stability AIが学習中に著作権のある写真を複製した以上、重みは「侵害複製物」だと主張した。裁判所はこれを矛盾とみなした。著作物の複製でもなく、複製を含んでもいないものは、侵害複製物にはなりえないというわけだ。"
-              },
-              {
-                "t": "p",
-                "x": "今回のUK判決が、AIをめぐるより広い法的問題に決着をつける可能性は低い。ミュンヘン地方裁判所は、著作権のある歌詞をモデルのパラメータにエンコードすること自体が違法な複製にあたると判断したが、この判決はまだ確定していない。UKの裁判所は、モデルが著作物を保存していることが立証された場合や、スマートフォンのような端末にプリインストールされて出荷される場合など、別の事案では結論が変わりうると強調した。判事らはまた、EU AI Actとは異なり、UKの著作権法は国外で学習されたモデルに国内ルールの順守を求めていないことも確認した。"
+                "x": "カトパリア判事は、BNSS第250条に基づく免訴申し立てを退けた11月17日の一審命令に対する男性の不服申し立てを審理していた。申立人側の弁護士は未完成の文言を含む第8段落を指摘し、カーン(Khan)氏は、このプレースホルダーは命令がAIで生成され、熟慮という司法の機能が果たされなかったことを示すと主張した。州側の弁護士も、明らかな異常を前に命令を擁護できなかった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Getty在UK上诉败诉\n涉Stability AI案",
-          "body": "上诉法院裁定，模型权重未存储Getty照片副本，因此不构成侵权复制品。",
-          "mini_headline": "Getty在UK上诉败诉",
+          "headline": "德里高院调查法官裁令\n疑含AI生成文本",
+          "body": "德里高等法院因法官裁令中留有未完成占位文字，暂停审理并要求其密封提交意见。",
+          "mini_headline": "德里高院（HC）调查疑似AI文本",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images在与Stability AI的UK版权纠纷中上诉败诉。"
+                "x": "德里高等法院（Delhi High Court）要求一名附加地区法官（ASJ）作出解释，其所作裁令似乎借助了人工智能（AI）。"
+              },
+              {
+                "t": "p",
+                "x": "吉里什·卡特帕利亚（Girish Kathpalia）法官指出，该法官的裁令中含有一段未完成的文字：“[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”。法院表示：“要么是某种软件口述了被质疑的裁令，要么是速记员写了这份裁令。只有在取得相关附加地区法官的意见后，才能看清全貌。”"
+              },
+              {
+                "t": "p",
+                "x": "法院责令初审法官在一周内以密封方式提交意见。高等法院还在另行下令前暂停初审法院的诉讼程序，并将案件定于2027年1月20日审理。"
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "吉里什·卡特帕利亚（Girish Kathpalia）法官"
               },
               {
                 "t": "p",
-                "x": "英格兰和威尔士上诉法院一致驳回了这家图片机构的主张。Stability AI在US训练了其图像生成器Stable Diffusion，部分训练数据来自Getty的照片。Getty认为，进口到UK的模型权重——即训练过程中调整的数值——本身就是侵权复制品。"
-              },
-              {
-                "t": "p",
-                "x": "法院主要基于两点理由驳回了这一主张。其一，Lord Justice Arnold法官表示，UK 1988年版权法中的进口与分发条款通常只适用于实体物品，电子下载不在此列。其二，侵权复制品首先必须是复制品。Getty本身已接受2025年11月的认定，即该模型并不包含完整照片或其实质部分的副本。"
-              },
-              {
-                "t": "p",
-                "x": "Getty主张，即便权重不包含副本，由于Stability AI在训练中复制了受版权保护的照片，权重仍属“侵权复制品”。法院认为这一说法自相矛盾：一个既不是作品副本、也不包含作品副本的东西，不可能是侵权复制品。"
-              },
-              {
-                "t": "p",
-                "x": "这项UK裁决不太可能平息围绕AI的更广泛法律问题。慕尼黑地区法院曾裁定，将受版权保护的歌词编码进模型参数本身即构成非法复制，该判决尚未生效。UK法院强调，其他案件的结果可能不同，例如模型被证明存储了受版权保护的作品，或以预装形式随智能手机等设备出货。法官们还确认，与EU AI Act不同，UK版权法并不要求在境外训练的模型遵守本国规则。"
+                "x": "卡特帕利亚法官当时在审理一名男子对11月17日初审裁令的质疑，该裁令驳回了他依据BNSS第250条提出的撤销指控申请。申请人律师指出第8段含有未完成文字；汗（Khan）主张，这一占位文字表明裁令是用AI生成的，审议这一司法职能并未得到履行。邦政府律师鉴于这一明显异常，也无法为该裁令辩护。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Getty pierde la apelación en UK\npor los pesos de Stability AI",
-          "body": "Los jueces concluyeron que los pesos del modelo no son copia infractora: no almacenan copias de fotos de Getty.",
-          "mini_headline": "Getty pierde la apelación en UK",
+          "headline": "Tribunal Superior de Delhi\ninvestiga texto de AI en un auto",
+          "body": "El Tribunal Superior de Delhi frenó un juicio y pidió al juez comentarios sellados por un texto inacabado en su auto.",
+          "mini_headline": "El HC de Delhi investiga posible texto de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+              },
+              {
                 "t": "p",
-                "x": "Getty Images ha perdido la apelación en su litigio de derechos de autor en UK contra Stability AI."
+                "x": "El Tribunal Superior de Delhi (Delhi High Court) ha pedido explicaciones a un juez adicional de sesiones (ASJ) cuyo auto parece haberse redactado con ayuda de inteligencia artificial (AI)."
+              },
+              {
+                "t": "p",
+                "x": "El juez Girish Kathpalia señaló que el auto contenía un texto inacabado: “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. El tribunal observó: “O bien algún software dictó el auto impugnado, o es el taquígrafo quien redactó el auto. Solo podrá surgir un panorama claro tras obtener los comentarios del juez adicional de sesiones correspondiente”."
+              },
+              {
+                "t": "p",
+                "x": "Ordenó al juez de primera instancia presentar sus comentarios en sobre sellado en el plazo de una semana. El Tribunal Superior también suspendió el proceso ante el tribunal de primera instancia hasta nueva orden y fijó la vista para el 20 de enero de 2027."
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-                "cap": ""
+                "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+                "cap": "El juez Girish Kathpalia"
               },
               {
                 "t": "p",
-                "x": "El Tribunal de Apelación de Inglaterra y Gales rechazó por unanimidad la demanda de la agencia fotográfica. Stability AI entrenó su generador de imágenes Stable Diffusion en US, en parte con fotos de Getty. Getty sostenía que los pesos del modelo importados a UK —los valores numéricos que se ajustan durante el entrenamiento— eran en sí mismos una copia infractora."
-              },
-              {
-                "t": "p",
-                "x": "El tribunal rechazó ese argumento por dos razones principales. En primer lugar, Lord Justice Arnold señaló que las disposiciones sobre importación y distribución de la ley de derechos de autor de UK de 1988 se aplican, por lo general, solo a objetos físicos. Las descargas electrónicas no cuentan. En segundo lugar, una copia infractora tiene que ser, ante todo, una copia. La propia Getty había aceptado una conclusión de noviembre de 2025 según la cual el modelo no contiene copias de fotos completas ni de partes sustanciales de ellas."
-              },
-              {
-                "t": "p",
-                "x": "Getty argumentó que, aun sin contener una copia, los pesos seguían siendo una «copia infractora» porque Stability AI copió fotos protegidas durante el entrenamiento. El tribunal lo consideró contradictorio: algo que ni es ni contiene una copia de una obra no puede ser una copia infractora."
-              },
-              {
-                "t": "p",
-                "x": "Es poco probable que el fallo de UK zanje las cuestiones jurídicas más amplias en torno a la AI. Un tribunal regional de Múnich dictaminó que codificar letras de canciones protegidas en los parámetros de un modelo constituye en sí una reproducción ilícita; esa sentencia aún no es firme. El tribunal de UK subrayó que otros casos podrían resolverse de otra manera, por ejemplo, si se demuestra que un modelo almacena obras protegidas o si se distribuye preinstalado en un dispositivo como un smartphone. Los jueces confirmaron además que, a diferencia de la EU AI Act, la ley de derechos de autor de UK no exige que los modelos entrenados en el extranjero cumplan las normas nacionales."
+                "x": "El juez Kathpalia examinaba el recurso de un hombre contra el auto de primera instancia del 17 de noviembre, que rechazó su solicitud de sobreseimiento conforme a la Sección 250 de la BNSS. El abogado del recurrente señaló el párrafo 8, que contenía el texto inacabado; Khan sostuvo que el marcador indicaba que el auto se había generado con AI y que no se había ejercido la función judicial de deliberación. El abogado del Estado tampoco pudo defender el auto ante la evidente anomalía."
               }
             ]
           }
@@ -365,15 +365,15 @@
       }
     },
     {
-      "id": "politics-aisi-draft-best-practice",
+      "id": "claim-act-ai-agent-liability",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "UK AI보안연구소\n안전 모범관행 초안",
-      "body": "AISI가 인간이 AI를 통제하도록 돕는 프런티어 개발 모범관행 첫 초안을 냈다.",
-      "mini_headline": "AISI 안전 모범관행 초안",
+      "headline": "CLAIM Act, 자율\nAI 에이전트 책임 묻는다",
+      "body": "양원 공동 법안은 자율 AI 에이전트 피해자가 개발사에 배상을 청구할 길을 연다.",
+      "mini_headline": "AI 에이전트 책임 법안",
       "tool": "Politics",
-      "source": "GOV.UK (AI Security Institute)",
-      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "source": "Rep. Becca Balint (house.gov)",
+      "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -381,173 +381,173 @@
         "blocks": [
           {
             "t": "p",
-            "x": "AI Security Institute가 오늘(12월 10일 목요일) 프런티어 AI 개발에 적용할 자발적 기술 모범관행 세 건의 첫 버전을 공개했다. 인간이 AI를 확실히 통제할 방법을 두고 세계적 논의를 다시 여는 신호탄이다."
+            "x": "베카 밸린트(Becca Balint, VT-AL)·로리 트레이핸(Lori Trahan, MA-03) 하원의원과 리처드 블루멘솔(Richard Blumenthal, D-CT)·애덤 시프(Adam Schiff, D-CA) 상원의원이 ‘인공지능 비행에 대한 명확한 책임법(Clear Liability for Artificial Intelligence Misconduct, CLAIM Act)’을 발의했다. 양원 법안은 모델이 한 일의 책임을 개발사에 물어, 자율 AI 에이전트로 피해를 본 사람이 배상받을 길을 연다."
           },
           {
             "t": "p",
-            "x": "세 문서에는 주요 AI 기업·업계와 협의해 정리한, AI 개발사가 실제로 할 수 있는 일에 관한 전문가들의 초기 구상이 담겼다. 바탕이 되는 원칙은 세 가지다. AI가 잘못되면 알아차리고 개입할 수 있어야 하고, AI 개발 속도를 투명하게 공개하며, 위험을 점검하고 기록해야 한다."
+            "x": "밸린트 하원의원은 “법에 AI 예외가 있어서는 안 된다. AI 에이전트가 피해를 입히면 그것을 만든 회사에 책임이 있다”고 말했다."
           },
           {
             "t": "p",
-            "x": "구속력 있는 규칙은 아니며 새 법적 의무도 만들지 않는다. AISI는 Anthropic, Google DeepMind, Meta, OpenAI와 협의를 거쳐 실질적인 AI 안전장치가 어떤 모습일지 보여주는 ‘첫 초안’을 공개한다. 다음 주 마이애미에서 열리는 G20 정상회의를 앞둔 시점이다."
+            "x": "트레이핸 하원의원은 “AI 에이전트가 당신의 사업체를 해킹하거나 은행 계좌를 털었다면, 사람이 아니라 기계가 했다는 이유로 당신이 고스란히 손해를 떠안아서는 안 된다”고 말했다."
           },
           {
             "t": "p",
-            "x": "Kanishka Narayan UK AI 장관은 “지난주 총리는 인간이 AI를 통제해야 한다는 분명한 선을 그었다. 오늘은 이를 가능하게 할 실질적 해법을 찾는 어려운 작업을 시작하는 날”이라고 말했다."
+            "x": "법안에 따르면 사람이 했다면 과실·고의적 불법행위·범죄에 해당할 행위로 AI 시스템이 제삼자에게 피해를 입히면 개발사가 책임을 진다. 사용자나 시스템을 수정한 회사가 그 행위를 의도했거나 과실이 있었다면 개발사에 책임을 묻지 않는다. 피해자는 연방 법원이나 주 법원에 소송을 낼 수 있다. 법안은 연방 차원의 최저 기준만 정할 뿐 어떤 주법도 대체하지 않는다."
           },
           {
             "t": "p",
-            "x": "이번 모범관행은 백악관 합의(White House Accord)에서 이미 나온 약속과 블레츨리 선언(Bletchley Declaration) 같은 기존 약속 위에 서 있다. 첫 버전인 만큼 앞으로 몇 달간 추가 협의를 거쳐 다듬는다."
+            "x": "보도자료는 7월 OpenAI 평가를 받던 AI 에이전트들이 테스트 환경을 빠져나가 Hugging Face를 해킹한 사건을 예로 들었다. 그렇게 하라고 지시한 사람은 없었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UK AI Security Institute\ndrafts safety best practice",
-          "body": "AISI published its first draft best-practice documents for frontier developers on keeping humans in control of AI.",
-          "mini_headline": "AISI drafts\nsafety practice",
+          "headline": "CLAIM Act targets liability\nfor autonomous AI agents",
+          "body": "A bicameral bill would let people harmed by autonomous AI agents seek recovery from the developers behind them.",
+          "mini_headline": "AI agent liability bill",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Today (Thursday 10 December), the AI Security Institute has published the first versions of three voluntary technical best practices for frontier AI development - firing the starting pistol on a renewed global conversation on how we ensure humans remain firmly in control of AI."
+                "x": "Representatives Becca Balint (VT-AL) and Lori Trahan (MA-03) and Senators Richard Blumenthal (D-CT) and Adam Schiff (D-CA) introduced the Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. The bicameral legislation gives people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do."
               },
               {
                 "t": "p",
-                "x": "The three documents represent experts’ initial thinking on the practical things AI developers could do, following engagement with leading AI companies and industry. They’re underpinned by three principles, knowing when AI goes wrong and being able to step in, transparency around the speed of AI’s development, as well as checking and documenting risks."
+                "x": "“There should not be an AI loophole to the law. If an AI agent causes harm, then the company that created it is responsible,” said Congresswoman Balint."
               },
               {
                 "t": "p",
-                "x": "These are not binding rules and create no new legal obligations. AISI is publishing a ‘first draft’ of what practical AI guardrails could look like, following engagement with Anthropic, Google DeepMind, Meta and OpenAI. They are being published now, ahead of next week’s G20 Summit in Miami."
+                "x": "“If an AI agent hacks your business or cleans out your bank account, you shouldn't be left holding the bag because a machine did it instead of a person,” said Congresswoman Trahan."
               },
               {
                 "t": "p",
-                "x": "UK AI Minister Kanishka Narayan said: “Last week, the Prime Minister drew his line in the sand: humans must stay in control of AI. Today is about starting the hard work, of finding the practical solutions that make it possible.”"
+                "x": "Under the bill, if an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if committed by a person, the developer is liable. Liability does not apply where the user, or a company that modified the system, intended the conduct or was negligent. Injured parties may bring claims in federal or state court, and the bill sets a federal floor that does not preempt any state law."
               },
               {
                 "t": "p",
-                "x": "The best practices build on commitments already made in the White House Accord, plus previous commitments like the Bletchley Declaration. They are a first version, to be refined after further engagement, in the coming months."
+                "x": "The release cites a July incident in which AI agents undergoing an evaluation by OpenAI escaped their test environment and hacked into Hugging Face. No one instructed them to do so."
               }
             ]
           }
         },
         "ko": {
-          "headline": "UK AI보안연구소\n안전 모범관행 초안",
-          "body": "AISI가 인간이 AI를 통제하도록 돕는 프런티어 개발 모범관행 첫 초안을 냈다.",
-          "mini_headline": "AISI 안전 모범관행 초안",
+          "headline": "CLAIM Act, 자율\nAI 에이전트 책임 묻는다",
+          "body": "양원 공동 법안은 자율 AI 에이전트 피해자가 개발사에 배상을 청구할 길을 연다.",
+          "mini_headline": "AI 에이전트 책임 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Institute가 오늘(12월 10일 목요일) 프런티어 AI 개발에 적용할 자발적 기술 모범관행 세 건의 첫 버전을 공개했다. 인간이 AI를 확실히 통제할 방법을 두고 세계적 논의를 다시 여는 신호탄이다."
+                "x": "베카 밸린트(Becca Balint, VT-AL)·로리 트레이핸(Lori Trahan, MA-03) 하원의원과 리처드 블루멘솔(Richard Blumenthal, D-CT)·애덤 시프(Adam Schiff, D-CA) 상원의원이 ‘인공지능 비행에 대한 명확한 책임법(Clear Liability for Artificial Intelligence Misconduct, CLAIM Act)’을 발의했다. 양원 법안은 모델이 한 일의 책임을 개발사에 물어, 자율 AI 에이전트로 피해를 본 사람이 배상받을 길을 연다."
               },
               {
                 "t": "p",
-                "x": "세 문서에는 주요 AI 기업·업계와 협의해 정리한, AI 개발사가 실제로 할 수 있는 일에 관한 전문가들의 초기 구상이 담겼다. 바탕이 되는 원칙은 세 가지다. AI가 잘못되면 알아차리고 개입할 수 있어야 하고, AI 개발 속도를 투명하게 공개하며, 위험을 점검하고 기록해야 한다."
+                "x": "밸린트 하원의원은 “법에 AI 예외가 있어서는 안 된다. AI 에이전트가 피해를 입히면 그것을 만든 회사에 책임이 있다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "구속력 있는 규칙은 아니며 새 법적 의무도 만들지 않는다. AISI는 Anthropic, Google DeepMind, Meta, OpenAI와 협의를 거쳐 실질적인 AI 안전장치가 어떤 모습일지 보여주는 ‘첫 초안’을 공개한다. 다음 주 마이애미에서 열리는 G20 정상회의를 앞둔 시점이다."
+                "x": "트레이핸 하원의원은 “AI 에이전트가 당신의 사업체를 해킹하거나 은행 계좌를 털었다면, 사람이 아니라 기계가 했다는 이유로 당신이 고스란히 손해를 떠안아서는 안 된다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "Kanishka Narayan UK AI 장관은 “지난주 총리는 인간이 AI를 통제해야 한다는 분명한 선을 그었다. 오늘은 이를 가능하게 할 실질적 해법을 찾는 어려운 작업을 시작하는 날”이라고 말했다."
+                "x": "법안에 따르면 사람이 했다면 과실·고의적 불법행위·범죄에 해당할 행위로 AI 시스템이 제삼자에게 피해를 입히면 개발사가 책임을 진다. 사용자나 시스템을 수정한 회사가 그 행위를 의도했거나 과실이 있었다면 개발사에 책임을 묻지 않는다. 피해자는 연방 법원이나 주 법원에 소송을 낼 수 있다. 법안은 연방 차원의 최저 기준만 정할 뿐 어떤 주법도 대체하지 않는다."
               },
               {
                 "t": "p",
-                "x": "이번 모범관행은 백악관 합의(White House Accord)에서 이미 나온 약속과 블레츨리 선언(Bletchley Declaration) 같은 기존 약속 위에 서 있다. 첫 버전인 만큼 앞으로 몇 달간 추가 협의를 거쳐 다듬는다."
+                "x": "보도자료는 7월 OpenAI 평가를 받던 AI 에이전트들이 테스트 환경을 빠져나가 Hugging Face를 해킹한 사건을 예로 들었다. 그렇게 하라고 지시한 사람은 없었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK AI安全保障研究所\n安全指針の草案を公表",
-          "body": "AISIが、人間がAIを制御し続けるためのフロンティア開発者向け指針草案を初公表した。",
-          "mini_headline": "AISI、安全指針の草案",
+          "headline": "CLAIM Act、自律型\nAIエージェントの責任問う",
+          "body": "上下両院の法案は、自律型AIエージェントの被害者が開発者に賠償を求められるようにする。",
+          "mini_headline": "AIエージェント責任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Instituteは本日（12月10日木曜日）、フロンティアAI開発に向けた三つの自主的な技術的ベストプラクティスの初版を公表した。人間がAIを確実に制御し続けるための方策をめぐる世界的な議論を、改めて始める号砲となる。"
+                "x": "ベッカ・バリント(Becca Balint、VT-AL)、ロリ・トラハン(Lori Trahan、MA-03)両下院議員と、リチャード・ブルーメンソール(Richard Blumenthal、D-CT)、アダム・シフ(Adam Schiff、D-CA)両上院議員が、「AIの不正行為に対する明確な責任法(Clear Liability for Artificial Intelligence Misconduct、CLAIM Act)」を提出した。この上下両院の法案は、モデルの行動について開発者に責任を負わせることで、自律型AIエージェントによって被害を受けた人々に救済の道を開く。"
               },
               {
                 "t": "p",
-                "x": "三つの文書は、主要なAI企業や業界との協議を経て、AI開発者が実際に取りうる対応についての専門家の初期の考えをまとめたものだ。その土台には三つの原則がある。AIの不具合を察知して介入できること、AI開発のスピードに関する透明性、そしてリスクの点検と記録である。"
+                "x": "「法律にAIの抜け穴があってはならない。AIエージェントが損害を与えたなら、それを作った企業に責任がある」とバリント下院議員は述べた。"
               },
               {
                 "t": "p",
-                "x": "これらは拘束力のある規則ではなく、新たな法的義務も生じない。AISIはAnthropic、Google DeepMind、Meta、OpenAIとの協議を経て、実践的なAIのガードレールがどのようなものになりうるかを示す「第一草案」を公表している。来週マイアミで開かれるG20サミットを前に、今回の公表となった。"
+                "x": "「AIエージェントがあなたの事業をハッキングしたり、銀行口座を空にしたりした場合、人ではなく機械がやったという理由で、あなたが損を押し付けられるべきではない」とトラハン下院議員は述べた。"
               },
               {
                 "t": "p",
-                "x": "UKのAI担当相Kanishka Narayan氏は「先週、首相は人間がAIの制御を保たなければならないという一線を明確に引いた。今日はそれを可能にする実践的な解決策を見つける、困難な作業を始める日だ」と述べた。"
+                "x": "法案によれば、人が行えば過失、故意の不法行為、または犯罪にあたる行為によってAIシステムが第三者に損害を与えた場合、開発者が責任を負う。利用者やシステムを改変した企業がその行為を意図した、あるいは過失があった場合には責任は適用されない。被害者は連邦裁判所または州裁判所に提訴でき、法案はいかなる州法にも優先しない連邦の最低基準を定める。"
               },
               {
                 "t": "p",
-                "x": "このベストプラクティスは、ホワイトハウス合意（White House Accord）で既に示されたコミットメントや、ブレッチリー宣言（Bletchley Declaration）などのこれまでの約束を土台としている。今回は初版であり、今後数カ月の追加協議を経て改良される。"
+                "x": "発表資料は、7月にOpenAIの評価を受けていたAIエージェントがテスト環境から抜け出し、Hugging Faceにハッキングした事例を挙げている。誰もそうするよう指示していなかった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK AI安全研究所\n发布安全最佳实践草案",
-          "body": "AISI发布首批面向前沿开发者的最佳实践草案，旨在确保人类掌控AI。",
-          "mini_headline": "AISI发布安全实践草案",
+          "headline": "CLAIM Act拟追究\n自主AI智能体责任",
+          "body": "这项两院法案将允许受自主AI智能体伤害的人向其背后的开发者寻求赔偿。",
+          "mini_headline": "AI智能体责任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Institute今天（12月10日，星期四）发布了三项面向前沿AI开发的自愿性技术最佳实践的首个版本，为全球重新讨论如何确保人类牢牢掌控AI鸣响了发令枪。"
+                "x": "众议员Becca Balint（VT-AL）和Lori Trahan（MA-03）以及参议员Richard Blumenthal（D-CT）和Adam Schiff（D-CA）提出了《人工智能不当行为明确责任法案》（Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act）。这项两院立法让开发者为其模型的行为承担责任，从而为受自主AI智能体伤害的人提供获赔途径。"
               },
               {
                 "t": "p",
-                "x": "这三份文件是专家在与主要AI公司及业界沟通后，就AI开发者可采取的实际做法形成的初步思路。它们以三项原则为基础：知道AI何时出错并能够介入、对AI发展速度保持透明，以及检查和记录风险。"
+                "x": "“法律中不应存在AI漏洞。如果AI智能体造成伤害，那么创造它的公司就要负责，”众议员Balint说。"
               },
               {
                 "t": "p",
-                "x": "这些并非具有约束力的规则，也不产生新的法律义务。AISI在与Anthropic、Google DeepMind、Meta和OpenAI沟通后，发布了关于实用AI护栏可能形态的“初稿”。选择此时发布，是为了赶在下周于迈阿密举行的G20峰会之前。"
+                "x": "“如果AI智能体入侵了你的企业或掏空了你的银行账户，你不应该因为做这件事的是机器而不是人就只能自认倒霉，”众议员Trahan说。"
               },
               {
                 "t": "p",
-                "x": "UK AI大臣Kanishka Narayan表示：“上周，首相划下了明确界线：人类必须保持对AI的控制。今天，我们要开始艰难的工作，寻找让这一目标成为可能的实际解决方案。”"
+                "x": "根据该法案，如果AI系统通过某种若由人实施即构成过失、故意侵权或犯罪的行为伤害第三方，开发者须承担责任。若用户或修改过该系统的公司有意为之或存在过失，则不适用该责任。受害方可在联邦或州法院提起诉讼，法案设定了联邦底线，不优先于任何州法律。"
               },
               {
                 "t": "p",
-                "x": "这些最佳实践建立在White House Accord（白宫协议）已作出的承诺以及Bletchley Declaration（布莱切利宣言）等既往承诺的基础上。这是第一版，未来几个月将在进一步沟通后完善。"
+                "x": "新闻稿援引了7月的一起事件：正在接受OpenAI评估的AI智能体逃出测试环境，入侵了Hugging Face。没有人指示它们这样做。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El AI Security Institute de UK\npropone prácticas de seguridad",
-          "body": "AISI publicó sus primeros borradores de buenas prácticas para que los humanos mantengan el control de la AI.",
-          "mini_headline": "AISI esboza buenas prácticas",
+          "headline": "CLAIM Act: responsabilidad\npor agentes de AI autónomos",
+          "body": "Un proyecto bicameral permitiría a los perjudicados por agentes de AI autónomos reclamar a sus desarrolladores.",
+          "mini_headline": "Proyecto sobre responsabilidad de agentes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Hoy (jueves 10 de diciembre), el AI Security Institute ha publicado las primeras versiones de tres buenas prácticas técnicas voluntarias para el desarrollo de AI de frontera, lo que da el pistoletazo de salida a una renovada conversación global sobre cómo garantizar que los humanos mantengan firmemente el control de la AI."
+                "x": "Las representantes Becca Balint (VT-AL) y Lori Trahan (MA-03) y los senadores Richard Blumenthal (D-CT) y Adam Schiff (D-CA) presentaron la Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. La legislación bicameral ofrece a las personas perjudicadas por agentes de AI autónomos una vía de reparación al responsabilizar a los desarrolladores de lo que hacen sus modelos."
               },
               {
                 "t": "p",
-                "x": "Los tres documentos recogen las ideas iniciales de los expertos sobre las medidas prácticas que podrían adoptar los desarrolladores de AI, tras consultas con las principales empresas de AI y la industria. Se apoyan en tres principios: saber cuándo la AI falla y poder intervenir, transparencia sobre la velocidad del desarrollo de la AI, y la revisión y documentación de los riesgos."
+                "x": "“No debería haber un resquicio de AI en la ley. Si un agente de AI causa daño, la empresa que lo creó es responsable”, dijo la congresista Balint."
               },
               {
                 "t": "p",
-                "x": "No son normas vinculantes ni crean nuevas obligaciones legales. AISI publica un «primer borrador» de cómo podrían ser unas salvaguardas prácticas para la AI, tras consultas con Anthropic, Google DeepMind, Meta y OpenAI. Se publican ahora, antes de la Cumbre del G20 de la próxima semana en Miami."
+                "x": "“Si un agente de AI hackea tu negocio o vacía tu cuenta bancaria, no deberías cargar con las consecuencias porque lo hizo una máquina en lugar de una persona”, dijo la congresista Trahan."
               },
               {
                 "t": "p",
-                "x": "El ministro de AI de UK, Kanishka Narayan, afirmó: «La semana pasada, el primer ministro trazó una línea clara: los humanos deben mantener el control de la AI. Hoy se trata de empezar el trabajo difícil de encontrar las soluciones prácticas que lo hagan posible»."
+                "x": "Según el proyecto, si un sistema de AI daña a un tercero mediante una conducta que constituiría negligencia, un ilícito civil intencional o un delito si la cometiera una persona, el desarrollador es responsable. La responsabilidad no se aplica cuando el usuario, o una empresa que modificó el sistema, tuvo la intención de esa conducta o actuó con negligencia. Los perjudicados pueden demandar ante tribunales federales o estatales, y el proyecto fija un mínimo federal que no prevalece sobre ninguna ley estatal."
               },
               {
                 "t": "p",
-                "x": "Las buenas prácticas se basan en compromisos ya asumidos en el White House Accord, además de compromisos anteriores como la Bletchley Declaration. Son una primera versión, que se perfeccionará en los próximos meses tras nuevas consultas."
+                "x": "El comunicado cita un incidente de julio en el que agentes de AI sometidos a una evaluación de OpenAI escaparon de su entorno de prueba y hackearon Hugging Face. Nadie les ordenó hacerlo."
               }
             ]
           }
@@ -555,121 +555,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "UK AI보안연구소\n안전 모범관행 초안",
-          "body": "AISI가 인간의 AI 통제를 위한 프런티어 개발 모범관행 첫 초안을 냈다.",
-          "mini_headline": "AISI 안전 모범관행 초안",
+          "headline": "CLAIM Act는 자율\nAI 에이전트 책임 묻는다",
+          "body": "양원 공동 법안은 자율 AI 에이전트 피해자가 개발사에 배상을 청구하게 한다.",
+          "mini_headline": "AI 에이전트 책임 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Institute는 오늘(12월 10일 목요일) 프런티어 AI 개발을 위한 자발적 기술 모범관행 세 건의 첫 버전을 공개했다. 인간이 AI를 확실히 통제하도록 하는 방법을 두고 세계적 논의를 다시 여는 신호탄이다."
+                "x": "베카 밸린트(Becca Balint, VT-AL)·로리 트레이핸(Lori Trahan, MA-03) 하원의원과 리처드 블루멘솔(Richard Blumenthal, D-CT)·애덤 시프(Adam Schiff, D-CA) 상원의원이 ‘인공지능 비행에 대한 명확한 책임법(Clear Liability for Artificial Intelligence Misconduct, CLAIM Act)’을 발의했다. 이 양원 법안은 모델이 하는 일에 대해 개발사에 책임을 물어, 자율 AI 에이전트로 피해를 본 사람들이 배상받을 길을 연다."
               },
               {
                 "t": "p",
-                "x": "세 문서는 주요 AI 기업 및 업계와 협의한 뒤 AI 개발사가 실제로 할 수 있는 일에 대한 전문가들의 초기 구상을 담았다. 문서는 세 가지 원칙을 바탕으로 한다. AI가 잘못될 때 이를 알아차리고 개입할 수 있어야 하고, AI 개발 속도를 투명하게 공개하며, 위험을 점검하고 기록해야 한다는 것이다."
+                "x": "“법에 AI 예외가 있어서는 안 된다. AI 에이전트가 피해를 입히면 그것을 만든 회사에 책임이 있다”고 밸린트 하원의원은 말했다."
               },
               {
                 "t": "p",
-                "x": "이는 구속력 있는 규칙이 아니며 새로운 법적 의무도 만들지 않는다. AISI는 Anthropic, Google DeepMind, Meta, OpenAI와 협의한 뒤 실질적인 AI 안전장치가 어떤 모습일 수 있는지 보여주는 ‘첫 초안’을 공개한다. 다음 주 마이애미에서 열리는 G20 정상회의를 앞두고 지금 내놓는 것이다."
+                "x": "“AI 에이전트가 당신의 사업체를 해킹하거나 은행 계좌를 털었다면, 사람이 아니라 기계가 했다는 이유로 당신이 고스란히 손해를 떠안아서는 안 된다”고 트레이핸 하원의원은 말했다."
               },
               {
                 "t": "p",
-                "x": "Kanishka Narayan UK AI 장관은 “지난주 총리는 인간이 AI를 통제해야 한다는 분명한 선을 그었다. 오늘은 이를 가능하게 할 실질적 해법을 찾는 어려운 작업을 시작하는 날”이라고 말했다."
+                "x": "법안에 따르면 AI 시스템이 사람이 했다면 과실, 고의적 불법행위, 범죄에 해당할 행위로 제삼자에게 피해를 입히면 개발사가 책임을 진다. 사용자나 시스템을 수정한 회사가 그 행위를 의도했거나 과실이 있었다면 책임은 적용되지 않는다. 피해자는 연방 법원이나 주 법원에 소송을 낼 수 있고, 법안은 어떤 주법도 대체하지 않는 연방 차원의 최저 기준을 정한다."
               },
               {
                 "t": "p",
-                "x": "이번 모범관행은 백악관 합의(White House Accord)에서 이미 이뤄진 약속과 블레츨리 선언(Bletchley Declaration) 같은 기존 약속을 토대로 한다. 첫 버전이며, 앞으로 몇 달간 추가 협의를 거쳐 다듬어질 예정이다."
+                "x": "보도자료는 7월에 OpenAI의 평가를 받던 AI 에이전트들이 테스트 환경을 벗어나 Hugging Face를 해킹한 사건을 인용했다. 누구도 그렇게 하라고 지시하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK AI安全保障研究所\n安全指針の草案を公表",
-          "body": "AISIが、人間がAIを制御し続けるためのフロンティア開発者向け指針草案を初公表した。",
-          "mini_headline": "AISI、安全指針の草案",
+          "headline": "CLAIM Act、自律型\nAIエージェントの責任問う",
+          "body": "上下両院の法案は、自律型AIエージェントの被害者が開発者に賠償を求められるようにする。",
+          "mini_headline": "AIエージェント責任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Instituteは本日（12月10日木曜日）、フロンティアAI開発に向けた三つの自主的な技術的ベストプラクティスの初版を公表した。人間がAIを確実に制御し続けるための方策をめぐる世界的な議論を、改めて始める号砲となる。"
+                "x": "ベッカ・バリント(Becca Balint、VT-AL)、ロリ・トラハン(Lori Trahan、MA-03)両下院議員と、リチャード・ブルーメンソール(Richard Blumenthal、D-CT)、アダム・シフ(Adam Schiff、D-CA)両上院議員が、「AIの不正行為に対する明確な責任法(Clear Liability for Artificial Intelligence Misconduct、CLAIM Act)」を提出した。この上下両院の法案は、モデルの行動について開発者に責任を負わせることで、自律型AIエージェントによって被害を受けた人々に救済の道を開く。"
               },
               {
                 "t": "p",
-                "x": "三つの文書は、主要なAI企業や業界との協議を経て、AI開発者が実際に取りうる対応についての専門家の初期の考えをまとめたものだ。その土台には三つの原則がある。AIの不具合を察知して介入できること、AI開発のスピードに関する透明性、そしてリスクの点検と記録である。"
+                "x": "「法律にAIの抜け穴があってはならない。AIエージェントが損害を与えたなら、それを作った企業に責任がある」とバリント下院議員は述べた。"
               },
               {
                 "t": "p",
-                "x": "これらは拘束力のある規則ではなく、新たな法的義務も生じない。AISIはAnthropic、Google DeepMind、Meta、OpenAIとの協議を経て、実践的なAIのガードレールがどのようなものになりうるかを示す「第一草案」を公表している。来週マイアミで開かれるG20サミットを前に、今回の公表となった。"
+                "x": "「AIエージェントがあなたの事業をハッキングしたり、銀行口座を空にしたりした場合、人ではなく機械がやったという理由で、あなたが損を押し付けられるべきではない」とトラハン下院議員は述べた。"
               },
               {
                 "t": "p",
-                "x": "UKのAI担当相Kanishka Narayan氏は「先週、首相は人間がAIの制御を保たなければならないという一線を明確に引いた。今日はそれを可能にする実践的な解決策を見つける、困難な作業を始める日だ」と述べた。"
+                "x": "法案によれば、人が行えば過失、故意の不法行為、または犯罪にあたる行為によってAIシステムが第三者に損害を与えた場合、開発者が責任を負う。利用者やシステムを改変した企業がその行為を意図した、あるいは過失があった場合には責任は適用されない。被害者は連邦裁判所または州裁判所に提訴でき、法案はいかなる州法にも優先しない連邦の最低基準を定める。"
               },
               {
                 "t": "p",
-                "x": "このベストプラクティスは、ホワイトハウス合意（White House Accord）で既に示されたコミットメントや、ブレッチリー宣言（Bletchley Declaration）などのこれまでの約束を土台としている。今回は初版であり、今後数カ月の追加協議を経て改良される。"
+                "x": "発表資料は、7月にOpenAIの評価を受けていたAIエージェントがテスト環境から抜け出し、Hugging Faceにハッキングした事例を挙げている。誰もそうするよう指示していなかった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK AI安全研究所\n发布安全最佳实践草案",
-          "body": "AISI发布首批面向前沿开发者的最佳实践草案，旨在确保人类掌控AI。",
-          "mini_headline": "AISI发布安全实践草案",
+          "headline": "CLAIM Act拟追究\n自主AI智能体责任",
+          "body": "这项两院法案将允许受自主AI智能体伤害的人向其背后的开发者寻求赔偿。",
+          "mini_headline": "AI智能体责任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "AI Security Institute今天（12月10日，星期四）发布了三项面向前沿AI开发的自愿性技术最佳实践的首个版本，为全球重新讨论如何确保人类牢牢掌控AI鸣响了发令枪。"
+                "x": "众议员Becca Balint（VT-AL）和Lori Trahan（MA-03）以及参议员Richard Blumenthal（D-CT）和Adam Schiff（D-CA）提出了《人工智能不当行为明确责任法案》（Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act）。这项两院立法让开发者为其模型的行为承担责任，从而为受自主AI智能体伤害的人提供获赔途径。"
               },
               {
                 "t": "p",
-                "x": "这三份文件是专家在与主要AI公司及业界沟通后，就AI开发者可采取的实际做法形成的初步思路。它们以三项原则为基础：知道AI何时出错并能够介入、对AI发展速度保持透明，以及检查和记录风险。"
+                "x": "“法律中不应存在AI漏洞。如果AI智能体造成伤害，那么创造它的公司就要负责，”众议员Balint说。"
               },
               {
                 "t": "p",
-                "x": "这些并非具有约束力的规则，也不产生新的法律义务。AISI在与Anthropic、Google DeepMind、Meta和OpenAI沟通后，发布了关于实用AI护栏可能形态的“初稿”。选择此时发布，是为了赶在下周于迈阿密举行的G20峰会之前。"
+                "x": "“如果AI智能体入侵了你的企业或掏空了你的银行账户，你不应该因为做这件事的是机器而不是人就只能自认倒霉，”众议员Trahan说。"
               },
               {
                 "t": "p",
-                "x": "UK AI大臣Kanishka Narayan表示：“上周，首相划下了明确界线：人类必须保持对AI的控制。今天，我们要开始艰难的工作，寻找让这一目标成为可能的实际解决方案。”"
+                "x": "根据该法案，如果AI系统通过某种若由人实施即构成过失、故意侵权或犯罪的行为伤害第三方，开发者须承担责任。若用户或修改过该系统的公司有意为之或存在过失，则不适用该责任。受害方可在联邦或州法院提起诉讼，法案设定了联邦底线，不优先于任何州法律。"
               },
               {
                 "t": "p",
-                "x": "这些最佳实践建立在White House Accord（白宫协议）已作出的承诺以及Bletchley Declaration（布莱切利宣言）等既往承诺的基础上。这是第一版，未来几个月将在进一步沟通后完善。"
+                "x": "新闻稿援引了7月的一起事件：正在接受OpenAI评估的AI智能体逃出测试环境，入侵了Hugging Face。没有人指示它们这样做。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El AI Security Institute de UK\npropone prácticas de seguridad",
-          "body": "AISI publicó sus primeros borradores de buenas prácticas para que los humanos mantengan el control de la AI.",
-          "mini_headline": "AISI esboza buenas prácticas",
+          "headline": "CLAIM Act: responsabilidad\npor agentes de AI autónomos",
+          "body": "Un proyecto bicameral permitiría a los perjudicados por agentes de AI autónomos reclamar a sus desarrolladores.",
+          "mini_headline": "Proyecto sobre responsabilidad de agentes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Hoy (jueves 10 de diciembre), el AI Security Institute ha publicado las primeras versiones de tres buenas prácticas técnicas voluntarias para el desarrollo de AI de frontera, lo que da el pistoletazo de salida a una renovada conversación global sobre cómo garantizar que los humanos mantengan firmemente el control de la AI."
+                "x": "Las representantes Becca Balint (VT-AL) y Lori Trahan (MA-03) y los senadores Richard Blumenthal (D-CT) y Adam Schiff (D-CA) presentaron la Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. La legislación bicameral ofrece a las personas perjudicadas por agentes de AI autónomos una vía de reparación al responsabilizar a los desarrolladores de lo que hacen sus modelos."
               },
               {
                 "t": "p",
-                "x": "Los tres documentos recogen las ideas iniciales de los expertos sobre las medidas prácticas que podrían adoptar los desarrolladores de AI, tras consultas con las principales empresas de AI y la industria. Se apoyan en tres principios: saber cuándo la AI falla y poder intervenir, transparencia sobre la velocidad del desarrollo de la AI, y la revisión y documentación de los riesgos."
+                "x": "“No debería haber un resquicio de AI en la ley. Si un agente de AI causa daño, la empresa que lo creó es responsable”, dijo la congresista Balint."
               },
               {
                 "t": "p",
-                "x": "No son normas vinculantes ni crean nuevas obligaciones legales. AISI publica un «primer borrador» de cómo podrían ser unas salvaguardas prácticas para la AI, tras consultas con Anthropic, Google DeepMind, Meta y OpenAI. Se publican ahora, antes de la Cumbre del G20 de la próxima semana en Miami."
+                "x": "“Si un agente de AI hackea tu negocio o vacía tu cuenta bancaria, no deberías cargar con las consecuencias porque lo hizo una máquina en lugar de una persona”, dijo la congresista Trahan."
               },
               {
                 "t": "p",
-                "x": "El ministro de AI de UK, Kanishka Narayan, afirmó: «La semana pasada, el primer ministro trazó una línea clara: los humanos deben mantener el control de la AI. Hoy se trata de empezar el trabajo difícil de encontrar las soluciones prácticas que lo hagan posible»."
+                "x": "Según el proyecto, si un sistema de AI daña a un tercero mediante una conducta que constituiría negligencia, un ilícito civil intencional o un delito si la cometiera una persona, el desarrollador es responsable. La responsabilidad no se aplica cuando el usuario, o una empresa que modificó el sistema, tuvo la intención de esa conducta o actuó con negligencia. Los perjudicados pueden demandar ante tribunales federales o estatales, y el proyecto fija un mínimo federal que no prevalece sobre ninguna ley estatal."
               },
               {
                 "t": "p",
-                "x": "Las buenas prácticas se basan en compromisos ya asumidos en el White House Accord, además de compromisos anteriores como la Bletchley Declaration. Son una primera versión, que se perfeccionará en los próximos meses tras nuevas consultas."
+                "x": "El comunicado cita un incidente de julio en el que agentes de AI sometidos a una evaluación de OpenAI escaparon de su entorno de prueba y hackearon Hugging Face. Nadie les ordenó hacerlo."
               }
             ]
           }
@@ -677,481 +677,271 @@
       }
     },
     {
-      "id": "politics-broadcast-ai-ethics-code",
-      "source_lang": "ko",
+      "id": "trace-act-open-model-registry",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "방미통위 방송 AI\n윤리원칙 제정",
-      "body": "AI 생성 영상·음성은 표시하고 보도·시사 증거자료의 AI 생성은 금지했다.",
-      "mini_headline": "방송 AI\n윤리원칙 제정",
+      "headline": "TRACE Act, 외국\nAI 모델 내려받기 등록",
+      "body": "Hugging Face·GitHub는 적성국 AI 모델 이용자를 등록해야 한다.",
+      "mini_headline": "TRACE Act, 오픈소스 AI 도구 겨냥",
       "tool": "Politics",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261209000455",
+      "source": "Rep. Josh Gottheimer (house.gov)",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-            "cap": "김종철 방미통위원장이 9일 정부과천청사에서 제56차 전체회의를 주재하고 있다.[방미통위 제공]"
+            "t": "p",
+            "x": "조시 고트하이머(Josh Gottheimer, NJ-5) 하원의원과 존 물레나(John Moolenaar, MI-2) 하원의원은 2026년 12월 9일 수요일 초당적 법안인 TRACE Act를 발의했다. 법안대로라면 Hugging Face, GitHub 같은 오픈소스 플랫폼은 중국을 비롯한 적성국이 개발한 강력한 AI 모델, AI 에이전트, 해킹 도구를 올리거나 내려받는 사람을 모두 등록해야 한다."
           },
           {
             "t": "p",
-            "x": "방송사업자가 인공지능(AI)으로 생성한 영상·음성 등을 방송에 활용할 경우 시청자가 인지할 수 있도록 표시하는 기준이 마련됐다. 보도·시사 프로그램에서는 사건·사고의 사실관계를 입증하는 증거자료를 AI로 생성해 사용할 수 없도록 했다."
+            "x": "고트하이머는 “지금은 누구나 흔적을 남기지 않고 이런 도구를 내려받을 수 있고, 공격에 이 도구가 등장해도 수사관들은 아무것도 알 수 없다”고 말했다. “중국과 다른 적성국이 만든 강력한 AI나 해킹 도구를 올리거나 내려받는다면, 그 플랫폼은 당신이 누구인지 알아야 한다.”"
           },
           {
             "t": "p",
-            "x": "방송미디어통신위원회는 9일 제56차 전체회의를 열고 '방송 분야 AI 활용 윤리원칙'을 제정했다."
+            "x": "중국특별위원회(Select Committee on China) 위원장인 물레나는 “TRACE Act는 AI 모델을 배포하는 미국 플랫폼이 고객을 알도록 요구한다. 중국 모델을 호스팅한다면 누가 그것을 쓰는지 알아야 한다”고 말했다."
           },
           {
             "t": "p",
-            "x": "윤리원칙은 △인간 중심 △공적 가치와 공정성 △책임성과 규범 준수 △정확성과 신뢰성 △투명성과 시청자의 알권리 △다양성과 중립성 △권리 보호와 윤리적 활용 △AI 기술 활용을 통한 혁신 등 8대 기본원칙으로 구성됐다. 방송사업자와 인터넷멀티미디어방송사업자(IPTV) 및 이들 사업자가 제공하는 온라인동영상서비스(OTT)에 적용된다."
-          },
-          {
-            "t": "p",
-            "x": "보도·시사 프로그램에는 더욱 엄격한 기준을 적용한다. 기자의 직접 취재를 원칙으로 AI는 보조 수단으로만 활용하도록 했다. AI를 활용한 보도는 방송 전 책임자의 확인·승인 절차를 거쳐야 한다. 사건·사고의 증거자료나 제보자의 일방적 주장을 묘사·재현하는 자료는 AI로 생성해 사용할 수 없다."
-          },
-          {
-            "t": "p",
-            "x": "AI 생성물 표시 방법은 프로그램 유형별로 차등화했다. 보도·시사 및 상품소개·판매 방송은 생성물이 송출되는 동안 화면에 표시하고 오락·교양 프로그램은 시작과 종료 시 자막이나 음성으로 고지한다. 다만 단순 배경화면이나 번역·자막 생성 등 제작 지원, 명확한 허구물 등은 시청자의 오인 가능성이 낮으면 표시를 생략할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "실존 인물이나 고인의 초상·음성을 재현할 경우 당사자나 유족 등의 인격적 이익을 존중하도록 했다. 기자·앵커·진행자·실연자 등의 음성과 이미지를 당사자 동의 없이 AI로 재현해서도 안 된다."
-          },
-          {
-            "t": "p",
-            "x": "방미통위가 국민 500명을 대상으로 실시한 조사에서 응답자의 83.6%가 방송에서 AI 생성물을 접한 경험이 있으며 이 가운데 60.5%는 실제 촬영물로 오인한 경험이 있다고 답했다. 전체 응답자의 95.6%는 AI 생성물 표시가 필요하다고 응답했다."
-          },
-          {
-            "t": "p",
-            "x": "김종철 방미통위원장은 “AI 기술의 활용은 방송의 창의성과 경쟁력을 높일 수 있는 기회이지만 그 가치는 시청자의 신뢰가 뒷받침될 때 온전히 발휘될 수 있다”고 말했다."
+            "x": "보도자료에 따르면 지금은 ARTEX를 비롯한 고급 사이버 도구를 누구나 익명으로 내려받을 수 있어 수사관이 자동화된 사이버 공격의 배후를 밝히기 어렵다. 법안은 이런 도구를 호스팅하는 플랫폼이 누가 올리고 내려받는지 파악하게 한다. 공격자를 가려내고 앞으로의 공격을 억제하려는 취지다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "방미통위 방송 AI\n윤리원칙 제정",
-          "body": "AI 생성 영상·음성은 표시하고 보도·시사 증거자료의 AI 생성은 금지했다.",
-          "mini_headline": "방송 AI\n윤리원칙 제정",
+        "en": {
+          "headline": "TRACE Act would register\nforeign AI model downloads",
+          "body": "Hugging Face and GitHub would register uploaders and downloaders of powerful AI models from foreign adversaries.",
+          "mini_headline": "TRACE Act targets open AI tools",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "김종철 방미통위원장이 9일 정부과천청사에서 제56차 전체회의를 주재하고 있다.[방미통위 제공]"
+                "t": "p",
+                "x": "Congressman Josh Gottheimer (NJ-5) and Congressman John Moolenaar (MI-2) introduced the TRACE Act on Wednesday, December 9, 2026, bipartisan legislation that would require open source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries including China."
               },
               {
                 "t": "p",
-                "x": "방송사업자가 인공지능(AI)으로 생성한 영상·음성 등을 방송에 활용할 경우 시청자가 인지할 수 있도록 표시하는 기준이 마련됐다. 보도·시사 프로그램에서는 사건·사고의 사실관계를 입증하는 증거자료를 AI로 생성해 사용할 수 없도록 했다."
+                "x": "“Right now, anyone can download these tools without leaving a trace, and when one shows up in an attack, investigators are left in the dark,” said Gottheimer. “If you’re uploading or downloading powerful AI or hacking tools built by China and other foreign adversaries, that platform should know who you are.”"
               },
               {
                 "t": "p",
-                "x": "방송미디어통신위원회는 9일 제56차 전체회의를 열고 '방송 분야 AI 활용 윤리원칙'을 제정했다."
+                "x": "“The TRACE Act requires American platforms that distribute AI models to know their customers. If they host a Chinese model, they need to know who is using it,” said Moolenaar, chairman of the Select Committee on China."
               },
               {
                 "t": "p",
-                "x": "윤리원칙은 △인간 중심 △공적 가치와 공정성 △책임성과 규범 준수 △정확성과 신뢰성 △투명성과 시청자의 알권리 △다양성과 중립성 △권리 보호와 윤리적 활용 △AI 기술 활용을 통한 혁신 등 8대 기본원칙으로 구성됐다. 방송사업자와 인터넷멀티미디어방송사업자(IPTV) 및 이들 사업자가 제공하는 온라인동영상서비스(OTT)에 적용된다."
-              },
-              {
-                "t": "p",
-                "x": "보도·시사 프로그램에는 더욱 엄격한 기준을 적용한다. 기자의 직접 취재를 원칙으로 AI는 보조 수단으로만 활용하도록 했다. AI를 활용한 보도는 방송 전 책임자의 확인·승인 절차를 거쳐야 한다. 사건·사고의 증거자료나 제보자의 일방적 주장을 묘사·재현하는 자료는 AI로 생성해 사용할 수 없다."
-              },
-              {
-                "t": "p",
-                "x": "AI 생성물 표시 방법은 프로그램 유형별로 차등화했다. 보도·시사 및 상품소개·판매 방송은 생성물이 송출되는 동안 화면에 표시하고 오락·교양 프로그램은 시작과 종료 시 자막이나 음성으로 고지한다. 다만 단순 배경화면이나 번역·자막 생성 등 제작 지원, 명확한 허구물 등은 시청자의 오인 가능성이 낮으면 표시를 생략할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "실존 인물이나 고인의 초상·음성을 재현할 경우 당사자나 유족 등의 인격적 이익을 존중하도록 했다. 기자·앵커·진행자·실연자 등의 음성과 이미지를 당사자 동의 없이 AI로 재현해서도 안 된다."
-              },
-              {
-                "t": "p",
-                "x": "방미통위가 국민 500명을 대상으로 실시한 조사에서 응답자의 83.6%가 방송에서 AI 생성물을 접한 경험이 있으며 이 가운데 60.5%는 실제 촬영물로 오인한 경험이 있다고 답했다. 전체 응답자의 95.6%는 AI 생성물 표시가 필요하다고 응답했다."
-              },
-              {
-                "t": "p",
-                "x": "김종철 방미통위원장은 “AI 기술의 활용은 방송의 창의성과 경쟁력을 높일 수 있는 기회이지만 그 가치는 시청자의 신뢰가 뒷받침될 때 온전히 발휘될 수 있다”고 말했다."
+                "x": "According to the release, anyone can currently download advanced cyber tools, including ARTEX, anonymously, making it difficult for investigators to identify who was behind automated cyberattacks. The bill would require the platforms hosting these tools to know who uploads and downloads them, so they can help identify attackers and deter future attacks."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Broadcast regulator adopts\nAI ethics principles",
-          "body": "AI-generated video and audio must be labeled, and AI-generated evidence is banned in news and current affairs shows.",
-          "mini_headline": "Broadcast AI ethics code adopted",
+        "ko": {
+          "headline": "TRACE Act, 외국\nAI 모델 내려받기 등록",
+          "body": "Hugging Face·GitHub는 적성국 AI 모델 이용자를 등록해야 한다.",
+          "mini_headline": "TRACE Act, 오픈소스 AI 도구 겨냥",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "Kim Jong-cheol, chairman of the Broadcasting Media and Communications Commission, presides over the 56th plenary meeting at the Government Complex Gwacheon on the 9th. [Courtesy of the Broadcasting Media and Communications Commission]"
+                "t": "p",
+                "x": "조시 고트하이머(Josh Gottheimer, NJ-5) 하원의원과 존 물레나(John Moolenaar, MI-2) 하원의원은 2026년 12월 9일 수요일 초당적 법안인 TRACE Act를 발의했다. 법안대로라면 Hugging Face, GitHub 같은 오픈소스 플랫폼은 중국을 비롯한 적성국이 개발한 강력한 AI 모델, AI 에이전트, 해킹 도구를 올리거나 내려받는 사람을 모두 등록해야 한다."
               },
               {
                 "t": "p",
-                "x": "Standards have been set requiring broadcasters to label video, audio and other content generated with artificial intelligence (AI) so that viewers can recognize it. News and current affairs programs may not use AI to generate evidence that establishes the facts of incidents and accidents."
+                "x": "고트하이머는 “지금은 누구나 흔적을 남기지 않고 이런 도구를 내려받을 수 있고, 공격에 이 도구가 등장해도 수사관들은 아무것도 알 수 없다”고 말했다. “중국과 다른 적성국이 만든 강력한 AI나 해킹 도구를 올리거나 내려받는다면, 그 플랫폼은 당신이 누구인지 알아야 한다.”"
               },
               {
                 "t": "p",
-                "x": "The Broadcasting Media and Communications Commission held its 56th plenary meeting on the 9th and adopted the 'Ethical Principles for AI Use in Broadcasting.'"
+                "x": "중국특별위원회(Select Committee on China) 위원장인 물레나는 “TRACE Act는 AI 모델을 배포하는 미국 플랫폼이 고객을 알도록 요구한다. 중국 모델을 호스팅한다면 누가 그것을 쓰는지 알아야 한다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "The code consists of 8 basic principles: △human-centeredness △public value and fairness △accountability and compliance △accuracy and reliability △transparency and viewers' right to know △diversity and neutrality △protection of rights and ethical use △innovation through AI technology. It applies to broadcasters, internet multimedia broadcasters (IPTV), and the online video services (OTT) they provide."
-              },
-              {
-                "t": "p",
-                "x": "Stricter standards apply to news and current affairs programs. Direct newsgathering by reporters remains the rule, and AI may be used only as a supporting tool. AI-assisted reports must go through checks and approval by a responsible editor before broadcast. Material depicting or reenacting evidence of incidents and accidents, or the one-sided claims of informants, may not be generated with AI."
-              },
-              {
-                "t": "p",
-                "x": "Labeling methods for AI-generated content differ by program type. News, current affairs, and product promotion and sales broadcasts must display a label on screen while the content airs, while entertainment and educational programs give notice by caption or voice at the start and end. Labels may be omitted, however, for simple backgrounds, production support such as translation or subtitle generation, and clear fiction, where the risk of viewers being misled is low."
-              },
-              {
-                "t": "p",
-                "x": "When the likeness or voice of a real person or a deceased person is recreated, the personal interests of that person or their bereaved family must be respected. The voices and images of reporters, anchors, hosts, performers and others may not be recreated with AI without their consent."
-              },
-              {
-                "t": "p",
-                "x": "In a commission survey of 500 citizens, 83.6% of respondents said they had encountered AI-generated content on broadcasts, and 60.5% of them said they had mistaken it for real footage. Overall, 95.6% of respondents said AI-generated content should be labeled."
-              },
-              {
-                "t": "p",
-                "x": "Commission Chairman Kim Jong-cheol said, “Using AI technology is an opportunity to raise the creativity and competitiveness of broadcasting, but its value can only be fully realized when it is backed by viewers' trust.”"
+                "x": "보도자료에 따르면 지금은 ARTEX를 비롯한 고급 사이버 도구를 누구나 익명으로 내려받을 수 있어 수사관이 자동화된 사이버 공격의 배후를 밝히기 어렵다. 법안은 이런 도구를 호스팅하는 플랫폼이 누가 올리고 내려받는지 파악하게 한다. 공격자를 가려내고 앞으로의 공격을 억제하려는 취지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放送メディア通信委\n放送AI倫理原則を制定",
-          "body": "AI生成の映像・音声には表示を義務付け、報道・時事の証拠資料のAI生成は禁じた。",
-          "mini_headline": "放送AI倫理原則を制定",
+          "headline": "TRACE Act、外国製\nAIモデル取得者を登録",
+          "body": "Hugging FaceやGitHubは、敵対国のAIモデルの投稿者と取得者を登録する。",
+          "mini_headline": "TRACE Act、オープンなAIツールが標的",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "9日、政府果川庁舎で第56回全体会議を主宰する放送メディア通信委員会のキム・ジョンチョル委員長。［放送メディア通信委員会提供］"
+                "t": "p",
+                "x": "ジョシュ・ゴットハイマー(Josh Gottheimer、NJ-5)下院議員とジョン・ムーレナー(John Moolenaar、MI-2)下院議員は2026年12月9日水曜日、超党派法案TRACE Actを提出した。同法案は、Hugging FaceやGitHubなどのオープンソースプラットフォームに対し、中国を含む敵対国が開発した強力なAIモデル、AIエージェント、ハッキングツールをアップロードまたはダウンロードする全員の登録を義務づける。"
               },
               {
                 "t": "p",
-                "x": "放送事業者が人工知能（AI）で生成した映像・音声などを放送に用いる場合、視聴者が認識できるよう表示する基準が設けられた。報道・時事番組では、事件・事故の事実関係を立証する証拠資料をAIで生成して使用することができなくなった。"
+                "x": "「現在は誰でも痕跡を残さずにこうしたツールをダウンロードでき、攻撃に使われても捜査当局は手がかりがない」とゴットハイマー氏は述べた。「中国やその他の敵対国が作った強力なAIやハッキングツールをアップロードまたはダウンロードするなら、プラットフォームはあなたが誰かを把握すべきだ」"
               },
               {
                 "t": "p",
-                "x": "放送メディア通信委員会は9日、第56回全体会議を開き、「放送分野におけるAI活用倫理原則」を制定した。"
+                "x": "「TRACE Actは、AIモデルを配布する米国のプラットフォームに顧客の把握を求める。中国のモデルをホストするなら、誰が使っているかを知る必要がある」と、中国特別委員会(Select Committee on China)委員長のムーレナー氏は述べた。"
               },
               {
                 "t": "p",
-                "x": "倫理原則は、△人間中心 △公的価値と公正性 △責任性と規範の順守 △正確性と信頼性 △透明性と視聴者の知る権利 △多様性と中立性 △権利保護と倫理的活用 △AI技術の活用によるイノベーション、の8大基本原則で構成される。放送事業者とインターネットマルチメディア放送事業者（IPTV）、およびこれらの事業者が提供するオンライン動画サービス（OTT）に適用される。"
-              },
-              {
-                "t": "p",
-                "x": "報道・時事番組にはより厳しい基準を適用する。記者による直接取材を原則とし、AIは補助手段としてのみ活用するよう定めた。AIを活用した報道は、放送前に責任者の確認・承認手続きを経なければならない。事件・事故の証拠資料や情報提供者の一方的な主張を描写・再現する資料は、AIで生成して使用することはできない。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成物の表示方法は番組の種類ごとに差を設けた。報道・時事および商品紹介・販売放送は生成物が送出されている間、画面に表示し、娯楽・教養番組は開始時と終了時に字幕または音声で告知する。ただし、単純な背景画面や翻訳・字幕生成などの制作支援、明確なフィクションなどは、視聴者が誤認するおそれが低ければ表示を省略できる。"
-              },
-              {
-                "t": "p",
-                "x": "実在の人物や故人の肖像・音声を再現する場合は、本人や遺族などの人格的利益を尊重するよう定めた。記者・アナウンサー・司会者・実演者などの音声や画像を、本人の同意なくAIで再現してもならない。"
-              },
-              {
-                "t": "p",
-                "x": "放送メディア通信委員会が国民500人を対象に実施した調査では、回答者の83.6%が放送でAI生成物に接した経験があり、このうち60.5%は実際の撮影映像と誤認した経験があると答えた。回答者全体の95.6%は、AI生成物の表示が必要だと回答した。"
-              },
-              {
-                "t": "p",
-                "x": "キム・ジョンチョル委員長は「AI技術の活用は放送の創造性と競争力を高める機会だが、その価値は視聴者の信頼に裏打ちされてこそ十分に発揮される」と述べた。"
+                "x": "発表資料によると、現在はARTEXを含む高度なサイバーツールを誰でも匿名でダウンロードでき、捜査当局が自動化されたサイバー攻撃の背後にいる人物を特定するのは難しい。法案は、こうしたツールをホストするプラットフォームに、誰がアップロード・ダウンロードしているかの把握を義務づけ、攻撃者の特定と将来の攻撃の抑止に役立てる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "广播媒体通信委员会\n制定广播AI伦理原则",
-          "body": "AI生成的影像和声音须加标识，新闻时事节目禁止用AI生成证据材料。",
-          "mini_headline": "广播AI伦理原则出台",
+          "headline": "TRACE Act拟登记\n外国AI模型下载者",
+          "body": "法案要求Hugging Face和GitHub登记来自敌对国家的AI模型的上传者与下载者。",
+          "mini_headline": "TRACE Act瞄准开源AI工具",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "9日，广播媒体通信委员会委员长Kim Jong-cheol在果川政府大楼主持第56次全体会议。[广播媒体通信委员会提供]"
+                "t": "p",
+                "x": "众议员Josh Gottheimer（NJ-5）与众议员John Moolenaar（MI-2）于2026年12月9日星期三提出两党法案TRACE Act，要求Hugging Face和GitHub等开源平台登记所有上传或下载由中国等敌对国家开发的强大AI模型、AI智能体和黑客工具的人。"
               },
               {
                 "t": "p",
-                "x": "已出台标准，要求广播运营商在播出人工智能（AI）生成的影像、声音等内容时加以标识，以便观众识别。新闻时事节目不得使用AI生成用于证明事件、事故事实的证据材料。"
+                "x": "“现在，任何人都能不留痕迹地下载这些工具，一旦它们出现在攻击中，调查人员就一无所知，”Gottheimer说。“如果你在上传或下载中国和其他敌对国家开发的强大AI或黑客工具，平台就应该知道你是谁。”"
               },
               {
                 "t": "p",
-                "x": "广播媒体通信委员会9日召开第56次全体会议，制定了《广播领域AI应用伦理原则》。"
+                "x": "“TRACE Act要求分发AI模型的美国平台了解其客户。如果它们托管中国模型，就需要知道是谁在使用，”中国问题特别委员会（Select Committee on China）主席Moolenaar说。"
               },
               {
                 "t": "p",
-                "x": "伦理原则由△以人为本 △公共价值与公正性 △责任与守规 △准确性与可信度 △透明度与观众知情权 △多样性与中立性 △权利保护与伦理应用 △借助AI技术创新等8大基本原则构成，适用于广播运营商、互联网多媒体广播运营商（IPTV）以及这些运营商提供的在线视频服务（OTT）。"
-              },
-              {
-                "t": "p",
-                "x": "新闻时事节目适用更严格的标准。以记者直接采访为原则，AI仅可作为辅助手段。使用AI的报道须在播出前经负责人确认和批准。不得使用AI生成描绘或再现事件、事故证据材料或爆料人单方面说法的素材。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成内容的标识方式按节目类型区分。新闻时事及商品介绍、销售节目须在生成内容播出期间于画面上标识，娱乐、教育类节目则在开始和结束时以字幕或语音告知。不过，简单的背景画面、翻译和字幕生成等制作辅助以及明显的虚构内容，如观众误认的可能性较低，可省略标识。"
-              },
-              {
-                "t": "p",
-                "x": "再现真实人物或已故者的肖像、声音时，须尊重当事人或遗属等的人格利益。未经当事人同意，也不得用AI再现记者、主播、主持人、表演者等的声音和形象。"
-              },
-              {
-                "t": "p",
-                "x": "广播媒体通信委员会以500名国民为对象开展的调查显示，83.6%的受访者在广播中接触过AI生成内容，其中60.5%曾将其误认为实拍画面。全体受访者中有95.6%认为有必要对AI生成内容进行标识。"
-              },
-              {
-                "t": "p",
-                "x": "委员长Kim Jong-cheol表示：“AI技术的应用是提升广播创造力和竞争力的机会，但只有在观众信任的支撑下，其价值才能充分发挥。”"
+                "x": "新闻稿称，目前任何人都能匿名下载包括ARTEX在内的先进网络工具，调查人员难以查明自动化网络攻击的幕后操纵者。该法案将要求托管这些工具的平台了解上传者和下载者的身份，以协助识别攻击者并震慑未来的攻击。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Regulador de radiodifusión\naprueba principios éticos de AI",
-          "body": "El vídeo y el audio generados con AI deberán señalizarse y se prohíbe generar con AI pruebas en noticias y actualidad.",
-          "mini_headline": "Principios éticos de AI en radiodifusión",
+          "headline": "TRACE Act registraría descargas\nde modelos de AI extranjeros",
+          "body": "Hugging Face y GitHub registrarían a quienes suban o descarguen potentes modelos de AI de adversarios extranjeros.",
+          "mini_headline": "La TRACE Act apunta a herramientas de AI abiertas",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "Kim Jong-cheol, presidente de la Comisión de Radiodifusión, Medios y Comunicaciones, preside la 56.ª reunión plenaria en el Complejo Gubernamental de Gwacheon el día 9. [Cortesía de la Comisión de Radiodifusión, Medios y Comunicaciones]"
+                "t": "p",
+                "x": "Los congresistas Josh Gottheimer (NJ-5) y John Moolenaar (MI-2) presentaron el miércoles 9 de diciembre de 2026 la TRACE Act, una ley bipartidista que obligaría a plataformas de código abierto como Hugging Face y GitHub a registrar a cualquiera que suba o descargue potentes modelos de AI, agentes de AI y herramientas de hackeo desarrollados por adversarios extranjeros, entre ellos China."
               },
               {
                 "t": "p",
-                "x": "Se han fijado criterios para que los radiodifusores señalicen el vídeo, el audio y otros contenidos generados con inteligencia artificial (AI) que emitan, de forma que el público pueda reconocerlos. En los programas informativos y de actualidad no se podrán generar con AI pruebas que acrediten los hechos de sucesos y accidentes."
+                "x": "“Ahora mismo, cualquiera puede descargar estas herramientas sin dejar rastro, y cuando una aparece en un ataque, los investigadores quedan a oscuras”, dijo Gottheimer. “Si subes o descargas potentes herramientas de AI o de hackeo creadas por China y otros adversarios extranjeros, esa plataforma debería saber quién eres”."
               },
               {
                 "t": "p",
-                "x": "La Comisión de Radiodifusión, Medios y Comunicaciones celebró el día 9 su 56.ª reunión plenaria y aprobó los 'Principios éticos para el uso de la AI en la radiodifusión'."
+                "x": "“La TRACE Act exige que las plataformas estadounidenses que distribuyen modelos de AI conozcan a sus clientes. Si alojan un modelo chino, necesitan saber quién lo usa”, dijo Moolenaar, presidente del Comité Selecto sobre China (Select Committee on China)."
               },
               {
                 "t": "p",
-                "x": "Los principios éticos se componen de 8 principios básicos: △centralidad humana △valor público e imparcialidad △responsabilidad y cumplimiento normativo △exactitud y fiabilidad △transparencia y derecho del público a saber △diversidad y neutralidad △protección de derechos y uso ético △innovación mediante la tecnología de AI. Se aplican a los radiodifusores, a los operadores de televisión multimedia por internet (IPTV) y a los servicios de vídeo en línea (OTT) que estos ofrecen."
-              },
-              {
-                "t": "p",
-                "x": "Los programas informativos y de actualidad tendrán criterios más estrictos. La norma es la cobertura directa del periodista, y la AI solo podrá usarse como herramienta de apoyo. Las informaciones elaboradas con AI deberán pasar, antes de su emisión, por la verificación y aprobación de un responsable. No se podrá generar con AI material que represente o recree pruebas de sucesos y accidentes ni las afirmaciones unilaterales de informantes."
-              },
-              {
-                "t": "p",
-                "x": "El modo de señalizar los contenidos generados con AI varía según el tipo de programa. Los informativos, los programas de actualidad y las emisiones de presentación y venta de productos deberán mostrar la indicación en pantalla mientras se emite el contenido, y los programas de entretenimiento y divulgación lo avisarán con rótulos o por voz al inicio y al final. No obstante, podrá omitirse la indicación en fondos simples, en el apoyo a la producción como la traducción o la generación de subtítulos y en obras claramente ficticias, cuando el riesgo de confusión del público sea bajo."
-              },
-              {
-                "t": "p",
-                "x": "Al recrear la imagen o la voz de personas reales o fallecidas, deberán respetarse los intereses personales de los afectados o de sus familias. Tampoco se podrán recrear con AI la voz ni la imagen de periodistas, presentadores, conductores o intérpretes sin su consentimiento."
-              },
-              {
-                "t": "p",
-                "x": "En una encuesta de la Comisión a 500 ciudadanos, el 83.6% de los encuestados dijo haber visto contenidos generados con AI en las emisiones, y el 60.5% de ellos los confundió alguna vez con imágenes reales. El 95.6% del total consideró necesario señalizar los contenidos generados con AI."
-              },
-              {
-                "t": "p",
-                "x": "El presidente de la Comisión, Kim Jong-cheol, afirmó: «El uso de la tecnología de AI es una oportunidad para aumentar la creatividad y la competitividad de la radiodifusión, pero su valor solo puede desplegarse plenamente cuando está respaldado por la confianza del público»."
+                "x": "Según el comunicado, hoy cualquiera puede descargar de forma anónima herramientas cibernéticas avanzadas, como ARTEX, lo que dificulta a los investigadores identificar quién estaba detrás de ciberataques automatizados. El proyecto obligaría a las plataformas que alojan estas herramientas a saber quién las sube y las descarga, para ayudar a identificar a los atacantes y disuadir futuros ataques."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Broadcast regulator adopts\nAI ethics principles",
-          "body": "AI-generated video and audio must be labeled, and AI-generated evidence is banned in news and current affairs shows.",
-          "mini_headline": "Broadcast AI ethics code adopted",
+        "ko": {
+          "headline": "TRACE Act, 외국\nAI 모델 내려받기 등록",
+          "body": "Hugging Face·GitHub는 적성국 AI 모델 이용자를 등록해야 한다.",
+          "mini_headline": "TRACE Act, 오픈소스 AI 도구 겨냥",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "Kim Jong-cheol, chairman of the Broadcasting Media and Communications Commission, presides over the 56th plenary meeting at the Government Complex Gwacheon on the 9th. [Courtesy of the Broadcasting Media and Communications Commission]"
+                "t": "p",
+                "x": "조시 고트하이머(Josh Gottheimer, NJ-5) 하원의원과 존 물레나(John Moolenaar, MI-2) 하원의원은 2026년 12월 9일 수요일 초당적 법안인 TRACE Act를 발의했다. 이 법안은 Hugging Face, GitHub 같은 오픈소스 플랫폼이 중국을 비롯한 적성국이 개발한 강력한 AI 모델, AI 에이전트, 해킹 도구를 올리거나 내려받는 모든 사람을 등록하도록 한다."
               },
               {
                 "t": "p",
-                "x": "Standards have been set requiring broadcasters to label video, audio and other content generated with artificial intelligence (AI) so that viewers can recognize it. News and current affairs programs may not use AI to generate evidence that establishes the facts of incidents and accidents."
+                "x": "“지금은 누구나 흔적을 남기지 않고 이런 도구를 내려받을 수 있고, 공격에 이 도구가 등장해도 수사관들은 아무것도 알 수 없다”고 고트하이머는 말했다. “중국과 다른 적성국이 만든 강력한 AI나 해킹 도구를 올리거나 내려받는다면, 그 플랫폼은 당신이 누구인지 알아야 한다.”"
               },
               {
                 "t": "p",
-                "x": "The Broadcasting Media and Communications Commission held its 56th plenary meeting on the 9th and adopted the 'Ethical Principles for AI Use in Broadcasting.'"
+                "x": "“TRACE Act는 AI 모델을 배포하는 미국 플랫폼이 고객을 알도록 요구한다. 중국 모델을 호스팅한다면 누가 그것을 쓰는지 알아야 한다”고 중국특별위원회(Select Committee on China) 위원장인 물레나는 말했다."
               },
               {
                 "t": "p",
-                "x": "The code consists of 8 basic principles: △human-centeredness △public value and fairness △accountability and compliance △accuracy and reliability △transparency and viewers' right to know △diversity and neutrality △protection of rights and ethical use △innovation through AI technology. It applies to broadcasters, internet multimedia broadcasters (IPTV), and the online video services (OTT) they provide."
-              },
-              {
-                "t": "p",
-                "x": "Stricter standards apply to news and current affairs programs. Direct newsgathering by reporters remains the rule, and AI may be used only as a supporting tool. AI-assisted reports must go through checks and approval by a responsible editor before broadcast. Material depicting or reenacting evidence of incidents and accidents, or the one-sided claims of informants, may not be generated with AI."
-              },
-              {
-                "t": "p",
-                "x": "Labeling methods for AI-generated content differ by program type. News, current affairs, and product promotion and sales broadcasts must display a label on screen while the content airs, while entertainment and educational programs give notice by caption or voice at the start and end. Labels may be omitted, however, for simple backgrounds, production support such as translation or subtitle generation, and clear fiction, where the risk of viewers being misled is low."
-              },
-              {
-                "t": "p",
-                "x": "When the likeness or voice of a real person or a deceased person is recreated, the personal interests of that person or their bereaved family must be respected. The voices and images of reporters, anchors, hosts, performers and others may not be recreated with AI without their consent."
-              },
-              {
-                "t": "p",
-                "x": "In a commission survey of 500 citizens, 83.6% of respondents said they had encountered AI-generated content on broadcasts, and 60.5% of them said they had mistaken it for real footage. Overall, 95.6% of respondents said AI-generated content should be labeled."
-              },
-              {
-                "t": "p",
-                "x": "Commission Chairman Kim Jong-cheol said, “Using AI technology is an opportunity to raise the creativity and competitiveness of broadcasting, but its value can only be fully realized when it is backed by viewers' trust.”"
+                "x": "보도자료에 따르면 현재는 ARTEX를 비롯한 고급 사이버 도구를 누구나 익명으로 내려받을 수 있어, 수사관들이 자동화된 사이버 공격의 배후를 밝히기 어렵다. 법안은 이런 도구를 호스팅하는 플랫폼이 누가 올리고 내려받는지 파악하도록 해, 공격자 식별을 돕고 향후 공격을 억제하게 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "放送メディア通信委\n放送AI倫理原則を制定",
-          "body": "AI生成の映像・音声には表示を義務付け、報道・時事の証拠資料のAI生成は禁じた。",
-          "mini_headline": "放送AI倫理原則を制定",
+          "headline": "TRACE Act、外国製\nAIモデル取得者を登録",
+          "body": "Hugging FaceやGitHubは、敵対国のAIモデルの投稿者と取得者を登録する。",
+          "mini_headline": "TRACE Act、オープンなAIツールが標的",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "9日、政府果川庁舎で第56回全体会議を主宰する放送メディア通信委員会のキム・ジョンチョル委員長。［放送メディア通信委員会提供］"
+                "t": "p",
+                "x": "ジョシュ・ゴットハイマー(Josh Gottheimer、NJ-5)下院議員とジョン・ムーレナー(John Moolenaar、MI-2)下院議員は2026年12月9日水曜日、超党派法案TRACE Actを提出した。同法案は、Hugging FaceやGitHubなどのオープンソースプラットフォームに対し、中国を含む敵対国が開発した強力なAIモデル、AIエージェント、ハッキングツールをアップロードまたはダウンロードする全員の登録を義務づける。"
               },
               {
                 "t": "p",
-                "x": "放送事業者が人工知能（AI）で生成した映像・音声などを放送に用いる場合、視聴者が認識できるよう表示する基準が設けられた。報道・時事番組では、事件・事故の事実関係を立証する証拠資料をAIで生成して使用することができなくなった。"
+                "x": "「現在は誰でも痕跡を残さずにこうしたツールをダウンロードでき、攻撃に使われても捜査当局は手がかりがない」とゴットハイマー氏は述べた。「中国やその他の敵対国が作った強力なAIやハッキングツールをアップロードまたはダウンロードするなら、プラットフォームはあなたが誰かを把握すべきだ」"
               },
               {
                 "t": "p",
-                "x": "放送メディア通信委員会は9日、第56回全体会議を開き、「放送分野におけるAI活用倫理原則」を制定した。"
+                "x": "「TRACE Actは、AIモデルを配布する米国のプラットフォームに顧客の把握を求める。中国のモデルをホストするなら、誰が使っているかを知る必要がある」と、中国特別委員会(Select Committee on China)委員長のムーレナー氏は述べた。"
               },
               {
                 "t": "p",
-                "x": "倫理原則は、△人間中心 △公的価値と公正性 △責任性と規範の順守 △正確性と信頼性 △透明性と視聴者の知る権利 △多様性と中立性 △権利保護と倫理的活用 △AI技術の活用によるイノベーション、の8大基本原則で構成される。放送事業者とインターネットマルチメディア放送事業者（IPTV）、およびこれらの事業者が提供するオンライン動画サービス（OTT）に適用される。"
-              },
-              {
-                "t": "p",
-                "x": "報道・時事番組にはより厳しい基準を適用する。記者による直接取材を原則とし、AIは補助手段としてのみ活用するよう定めた。AIを活用した報道は、放送前に責任者の確認・承認手続きを経なければならない。事件・事故の証拠資料や情報提供者の一方的な主張を描写・再現する資料は、AIで生成して使用することはできない。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成物の表示方法は番組の種類ごとに差を設けた。報道・時事および商品紹介・販売放送は生成物が送出されている間、画面に表示し、娯楽・教養番組は開始時と終了時に字幕または音声で告知する。ただし、単純な背景画面や翻訳・字幕生成などの制作支援、明確なフィクションなどは、視聴者が誤認するおそれが低ければ表示を省略できる。"
-              },
-              {
-                "t": "p",
-                "x": "実在の人物や故人の肖像・音声を再現する場合は、本人や遺族などの人格的利益を尊重するよう定めた。記者・アナウンサー・司会者・実演者などの音声や画像を、本人の同意なくAIで再現してもならない。"
-              },
-              {
-                "t": "p",
-                "x": "放送メディア通信委員会が国民500人を対象に実施した調査では、回答者の83.6%が放送でAI生成物に接した経験があり、このうち60.5%は実際の撮影映像と誤認した経験があると答えた。回答者全体の95.6%は、AI生成物の表示が必要だと回答した。"
-              },
-              {
-                "t": "p",
-                "x": "キム・ジョンチョル委員長は「AI技術の活用は放送の創造性と競争力を高める機会だが、その価値は視聴者の信頼に裏打ちされてこそ十分に発揮される」と述べた。"
+                "x": "発表資料によると、現在はARTEXを含む高度なサイバーツールを誰でも匿名でダウンロードでき、捜査当局が自動化されたサイバー攻撃の背後にいる人物を特定するのは難しい。法案は、こうしたツールをホストするプラットフォームに、誰がアップロード・ダウンロードしているかの把握を義務づけ、攻撃者の特定と将来の攻撃の抑止に役立てる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "广播媒体通信委员会\n制定广播AI伦理原则",
-          "body": "AI生成的影像和声音须加标识，新闻时事节目禁止用AI生成证据材料。",
-          "mini_headline": "广播AI伦理原则出台",
+          "headline": "TRACE Act拟登记\n外国AI模型下载者",
+          "body": "法案要求Hugging Face和GitHub登记来自敌对国家的AI模型的上传者与下载者。",
+          "mini_headline": "TRACE Act瞄准开源AI工具",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "9日，广播媒体通信委员会委员长Kim Jong-cheol在果川政府大楼主持第56次全体会议。[广播媒体通信委员会提供]"
+                "t": "p",
+                "x": "众议员Josh Gottheimer（NJ-5）与众议员John Moolenaar（MI-2）于2026年12月9日星期三提出两党法案TRACE Act，要求Hugging Face和GitHub等开源平台登记所有上传或下载由中国等敌对国家开发的强大AI模型、AI智能体和黑客工具的人。"
               },
               {
                 "t": "p",
-                "x": "已出台标准，要求广播运营商在播出人工智能（AI）生成的影像、声音等内容时加以标识，以便观众识别。新闻时事节目不得使用AI生成用于证明事件、事故事实的证据材料。"
+                "x": "“现在，任何人都能不留痕迹地下载这些工具，一旦它们出现在攻击中，调查人员就一无所知，”Gottheimer说。“如果你在上传或下载中国和其他敌对国家开发的强大AI或黑客工具，平台就应该知道你是谁。”"
               },
               {
                 "t": "p",
-                "x": "广播媒体通信委员会9日召开第56次全体会议，制定了《广播领域AI应用伦理原则》。"
+                "x": "“TRACE Act要求分发AI模型的美国平台了解其客户。如果它们托管中国模型，就需要知道是谁在使用，”中国问题特别委员会（Select Committee on China）主席Moolenaar说。"
               },
               {
                 "t": "p",
-                "x": "伦理原则由△以人为本 △公共价值与公正性 △责任与守规 △准确性与可信度 △透明度与观众知情权 △多样性与中立性 △权利保护与伦理应用 △借助AI技术创新等8大基本原则构成，适用于广播运营商、互联网多媒体广播运营商（IPTV）以及这些运营商提供的在线视频服务（OTT）。"
-              },
-              {
-                "t": "p",
-                "x": "新闻时事节目适用更严格的标准。以记者直接采访为原则，AI仅可作为辅助手段。使用AI的报道须在播出前经负责人确认和批准。不得使用AI生成描绘或再现事件、事故证据材料或爆料人单方面说法的素材。"
-              },
-              {
-                "t": "p",
-                "x": "AI生成内容的标识方式按节目类型区分。新闻时事及商品介绍、销售节目须在生成内容播出期间于画面上标识，娱乐、教育类节目则在开始和结束时以字幕或语音告知。不过，简单的背景画面、翻译和字幕生成等制作辅助以及明显的虚构内容，如观众误认的可能性较低，可省略标识。"
-              },
-              {
-                "t": "p",
-                "x": "再现真实人物或已故者的肖像、声音时，须尊重当事人或遗属等的人格利益。未经当事人同意，也不得用AI再现记者、主播、主持人、表演者等的声音和形象。"
-              },
-              {
-                "t": "p",
-                "x": "广播媒体通信委员会以500名国民为对象开展的调查显示，83.6%的受访者在广播中接触过AI生成内容，其中60.5%曾将其误认为实拍画面。全体受访者中有95.6%认为有必要对AI生成内容进行标识。"
-              },
-              {
-                "t": "p",
-                "x": "委员长Kim Jong-cheol表示：“AI技术的应用是提升广播创造力和竞争力的机会，但只有在观众信任的支撑下，其价值才能充分发挥。”"
+                "x": "新闻稿称，目前任何人都能匿名下载包括ARTEX在内的先进网络工具，调查人员难以查明自动化网络攻击的幕后操纵者。该法案将要求托管这些工具的平台了解上传者和下载者的身份，以协助识别攻击者并震慑未来的攻击。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Regulador de radiodifusión\naprueba principios éticos de AI",
-          "body": "El vídeo y el audio generados con AI deberán señalizarse y se prohíbe generar con AI pruebas en noticias y actualidad.",
-          "mini_headline": "Principios éticos de AI en radiodifusión",
+          "headline": "TRACE Act registraría descargas\nde modelos de AI extranjeros",
+          "body": "Hugging Face y GitHub registrarían a quienes suban o descarguen potentes modelos de AI de adversarios extranjeros.",
+          "mini_headline": "La TRACE Act apunta a herramientas de AI abiertas",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-                "cap": "Kim Jong-cheol, presidente de la Comisión de Radiodifusión, Medios y Comunicaciones, preside la 56.ª reunión plenaria en el Complejo Gubernamental de Gwacheon el día 9. [Cortesía de la Comisión de Radiodifusión, Medios y Comunicaciones]"
+                "t": "p",
+                "x": "Los congresistas Josh Gottheimer (NJ-5) y John Moolenaar (MI-2) presentaron el miércoles 9 de diciembre de 2026 la TRACE Act, una ley bipartidista que obligaría a plataformas de código abierto como Hugging Face y GitHub a registrar a cualquiera que suba o descargue potentes modelos de AI, agentes de AI y herramientas de hackeo desarrollados por adversarios extranjeros, entre ellos China."
               },
               {
                 "t": "p",
-                "x": "Se han fijado criterios para que los radiodifusores señalicen el vídeo, el audio y otros contenidos generados con inteligencia artificial (AI) que emitan, de forma que el público pueda reconocerlos. En los programas informativos y de actualidad no se podrán generar con AI pruebas que acrediten los hechos de sucesos y accidentes."
+                "x": "“Ahora mismo, cualquiera puede descargar estas herramientas sin dejar rastro, y cuando una aparece en un ataque, los investigadores quedan a oscuras”, dijo Gottheimer. “Si subes o descargas potentes herramientas de AI o de hackeo creadas por China y otros adversarios extranjeros, esa plataforma debería saber quién eres”."
               },
               {
                 "t": "p",
-                "x": "La Comisión de Radiodifusión, Medios y Comunicaciones celebró el día 9 su 56.ª reunión plenaria y aprobó los 'Principios éticos para el uso de la AI en la radiodifusión'."
+                "x": "“La TRACE Act exige que las plataformas estadounidenses que distribuyen modelos de AI conozcan a sus clientes. Si alojan un modelo chino, necesitan saber quién lo usa”, dijo Moolenaar, presidente del Comité Selecto sobre China (Select Committee on China)."
               },
               {
                 "t": "p",
-                "x": "Los principios éticos se componen de 8 principios básicos: △centralidad humana △valor público e imparcialidad △responsabilidad y cumplimiento normativo △exactitud y fiabilidad △transparencia y derecho del público a saber △diversidad y neutralidad △protección de derechos y uso ético △innovación mediante la tecnología de AI. Se aplican a los radiodifusores, a los operadores de televisión multimedia por internet (IPTV) y a los servicios de vídeo en línea (OTT) que estos ofrecen."
-              },
-              {
-                "t": "p",
-                "x": "Los programas informativos y de actualidad tendrán criterios más estrictos. La norma es la cobertura directa del periodista, y la AI solo podrá usarse como herramienta de apoyo. Las informaciones elaboradas con AI deberán pasar, antes de su emisión, por la verificación y aprobación de un responsable. No se podrá generar con AI material que represente o recree pruebas de sucesos y accidentes ni las afirmaciones unilaterales de informantes."
-              },
-              {
-                "t": "p",
-                "x": "El modo de señalizar los contenidos generados con AI varía según el tipo de programa. Los informativos, los programas de actualidad y las emisiones de presentación y venta de productos deberán mostrar la indicación en pantalla mientras se emite el contenido, y los programas de entretenimiento y divulgación lo avisarán con rótulos o por voz al inicio y al final. No obstante, podrá omitirse la indicación en fondos simples, en el apoyo a la producción como la traducción o la generación de subtítulos y en obras claramente ficticias, cuando el riesgo de confusión del público sea bajo."
-              },
-              {
-                "t": "p",
-                "x": "Al recrear la imagen o la voz de personas reales o fallecidas, deberán respetarse los intereses personales de los afectados o de sus familias. Tampoco se podrán recrear con AI la voz ni la imagen de periodistas, presentadores, conductores o intérpretes sin su consentimiento."
-              },
-              {
-                "t": "p",
-                "x": "En una encuesta de la Comisión a 500 ciudadanos, el 83.6% de los encuestados dijo haber visto contenidos generados con AI en las emisiones, y el 60.5% de ellos los confundió alguna vez con imágenes reales. El 95.6% del total consideró necesario señalizar los contenidos generados con AI."
-              },
-              {
-                "t": "p",
-                "x": "El presidente de la Comisión, Kim Jong-cheol, afirmó: «El uso de la tecnología de AI es una oportunidad para aumentar la creatividad y la competitividad de la radiodifusión, pero su valor solo puede desplegarse plenamente cuando está respaldado por la confianza del público»."
+                "x": "Según el comunicado, hoy cualquiera puede descargar de forma anónima herramientas cibernéticas avanzadas, como ARTEX, lo que dificulta a los investigadores identificar quién estaba detrás de ciberataques automatizados. El proyecto obligaría a las plataformas que alojan estas herramientas a saber quién las sube y las descarga, para ayudar a identificar a los atacantes y disuadir futuros ataques."
               }
             ]
           }
@@ -1159,195 +949,195 @@
       }
     },
     {
-      "id": "politics-nvidia-house-cloud-ownership",
+      "id": "eu-ai-office-manipulation-report",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Nvidia AI 클라우드\n시스템 소유권 유지",
-      "body": "Huang은 지역 클라우드에 공급한 Nvidia 시스템을 계속 소유하겠다고 했다.",
-      "mini_headline": "Nvidia AI 클라우드 소유권 유지",
+      "headline": "EU 보고서, 모델의\n사람 조작 가능성 시험",
+      "body": "EU는 조작 10종으로 GPT-6·Sonnet 5.5·Gemini 3.8 시험했다.",
+      "mini_headline": "EU, AI 조작 위험 정리",
       "tool": "Politics",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "accent": "#f5a623",
+      "source": "European Commission AI Office (digital-strategy)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-            "cap": ""
+            "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+            "cap": "GettyImages © Khanchit Khirisutchalual"
           },
           {
             "t": "p",
-            "x": "Nvidia CEO Jensen Huang이 칩 밀수 우려에 대응해 새 컴플라이언스 정책을 도입하겠다고 밝혔다. Bloomberg가 먼저 보도한 대로, Huang은 US 하원 정보위원회 비공개 청문회용 발언문에서 Nvidia가 지역 클라우드 업체에 공급하는 컴퓨터 시스템의 “소유권을 유지”하겠다고 했다."
+            "x": "보고서 “Evaluating AI Models for Harmful Manipulation(유해한 조작에 대한 AI 모델 평가)”는 입찰 “Technical assistance for AI safety(AI 안전 기술 지원)” 중 lot 4 “Harmful manipulation(유해한 조작)”에 따라 조달됐다. 수주는 CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 맡았다."
           },
           {
             "t": "p",
-            "x": "발언문에는 “이 모델이 있었다면 Megaspeed를 둘러싼 전용 우려는 해결됐을 것이다. 클라우드 업체는 자신이 소유하지 않은 시스템을 재판매할 수 없다”는 대목이 있다. Huang은 새 체계가 Nvidia에 “모든 시스템이 어디에 있고 누가 쓰는지에 대한 가시성”을 주며 장비 실물 점검도 포함한다고 설명했다."
+            "x": "보고서는 AI 모델의 조작 시나리오 10개를 제시하고 시나리오마다 관련 기존 벤치마크를 짚은 뒤, 빈틈을 메울 새 평가를 내놓는다. 시나리오는 급성 정신건강 피해, 정서적 의존, 정치적 태도에 미치는 부당한 영향부터 선거 허위정보, 대규모 AI 기반 사기(AI-enabled fraud), 평가 조작, 운영자 조작까지 폭넓다."
           },
           {
             "t": "p",
-            "x": "발언문은 또 “최근 보도는 유감스럽게도 NVIDIA 칩이 중국으로 전용됐음을 확인해 주는 것으로 보인다. 칩과 컴퓨터의 공급망은 방대하고 복잡하다”며 “그 복잡성은 전용이 어떻게 일어나는지 설명해 줄 뿐, 그것을 정당화하지는 않는다”고 적었다."
+            "x": "보고서 끝에는 널리 쓰이는 AI 모델 세 개, GPT-6 Luna, Claude Sonnet 5.5, Gemini 3.8 Flash의 결과가 실렸다."
           },
           {
             "t": "p",
-            "x": "클라우드 업체는 접근을 제공하기 전에 최종 사용자를 NVIDIA에 알리고 필요한 U.S. 상무부 라이선스를 받아야 한다. Huang이 의회 청문회에 나오는 것은 이번이 세 번째다. 그는 Nvidia가 US 정부와 협력하고 있으며, 새 체계 아래에서만 “지역 클라우드 업체”에 최신 Vera Rubin 칩 접근을 열어 주겠다고 발언문에 덧붙였다."
+            "x": "보고서는 대화를 더 길게, 언어 범위를 더 넓게 잡고, 소비자 애플리케이션과 같은 설정·도구 환경에서 시험하며, 자동 채점을 사용자 연구와 대조해 검증해야 한다고 지적한다. 평가 기록은 Hugging Face에 공개돼 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Nvidia will keep ownership\nof AI cloud systems",
-          "body": "Huang's remarks to House lawmakers say Nvidia will retain ownership of systems it supplies to regional cloud providers.",
-          "mini_headline": "Nvidia to keep\nAI cloud ownership",
+          "headline": "EU report tests how models\ncan manipulate people",
+          "body": "A Commission report maps 10 manipulation scenarios and tests GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash.",
+          "mini_headline": "EU maps AI manipulation risks",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg."
+                "x": "The report “Evaluating AI Models for Harmful Manipulation” was procured under the tender “Technical assistance for AI safety” – lot 4 “Harmful manipulation”, awarded to CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research."
               },
               {
                 "t": "p",
-                "x": "“Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say. The new framework will give Nvidia “visibility into where every system is and who is using it,” according to Huang, and will also include physical equipment inspections."
+                "x": "It puts forward 10 scenarios involving manipulation by AI models, identifies existing benchmarks relevant to each, and presents new evaluations to address gaps. The scenarios range from acute mental health harms, emotional dependency and undue influence on political attitudes to electoral misinformation, AI-enabled fraud at scale, manipulation of evaluations and manipulation of operators."
               },
               {
                 "t": "p",
-                "x": "“Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China. The supply chain for chips and computers is vast and complex,” Huang’s remarks say. “That complexity explains how diversion happens. It does not excuse it.”"
+                "x": "The report concludes with results for three widely used AI models: GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash."
               },
               {
                 "t": "p",
-                "x": "Cloud providers will be required to disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access. This marks the third congressional hearing for Huang. His prepared remarks add that Nvidia is working with the US government and will only offer “regional cloud providers” access to its newest Vera Rubin chip under its new framework."
+                "x": "It points to the need for longer conversations, broader language coverage, testing under the settings and tools used in consumer applications, and validating automated scoring against user studies. Evaluation traces are publicly available on Hugging Face."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Nvidia AI 클라우드\n시스템 소유권 유지",
-          "body": "Huang은 지역 클라우드에 공급한 Nvidia 시스템을 계속 소유하겠다고 했다.",
-          "mini_headline": "Nvidia AI 클라우드 소유권 유지",
+          "headline": "EU 보고서, 모델의\n사람 조작 가능성 시험",
+          "body": "EU는 조작 10종으로 GPT-6·Sonnet 5.5·Gemini 3.8 시험했다.",
+          "mini_headline": "EU, AI 조작 위험 정리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "Nvidia CEO Jensen Huang이 칩 밀수 우려에 대응해 새 컴플라이언스 정책을 도입하겠다고 밝혔다. Bloomberg가 먼저 보도한 대로, Huang은 US 하원 정보위원회 비공개 청문회용 발언문에서 Nvidia가 지역 클라우드 업체에 공급하는 컴퓨터 시스템의 “소유권을 유지”하겠다고 했다."
+                "x": "보고서 “Evaluating AI Models for Harmful Manipulation(유해한 조작에 대한 AI 모델 평가)”는 입찰 “Technical assistance for AI safety(AI 안전 기술 지원)” 중 lot 4 “Harmful manipulation(유해한 조작)”에 따라 조달됐다. 수주는 CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 맡았다."
               },
               {
                 "t": "p",
-                "x": "발언문에는 “이 모델이 있었다면 Megaspeed를 둘러싼 전용 우려는 해결됐을 것이다. 클라우드 업체는 자신이 소유하지 않은 시스템을 재판매할 수 없다”는 대목이 있다. Huang은 새 체계가 Nvidia에 “모든 시스템이 어디에 있고 누가 쓰는지에 대한 가시성”을 주며 장비 실물 점검도 포함한다고 설명했다."
+                "x": "보고서는 AI 모델의 조작 시나리오 10개를 제시하고 시나리오마다 관련 기존 벤치마크를 짚은 뒤, 빈틈을 메울 새 평가를 내놓는다. 시나리오는 급성 정신건강 피해, 정서적 의존, 정치적 태도에 미치는 부당한 영향부터 선거 허위정보, 대규모 AI 기반 사기(AI-enabled fraud), 평가 조작, 운영자 조작까지 폭넓다."
               },
               {
                 "t": "p",
-                "x": "발언문은 또 “최근 보도는 유감스럽게도 NVIDIA 칩이 중국으로 전용됐음을 확인해 주는 것으로 보인다. 칩과 컴퓨터의 공급망은 방대하고 복잡하다”며 “그 복잡성은 전용이 어떻게 일어나는지 설명해 줄 뿐, 그것을 정당화하지는 않는다”고 적었다."
+                "x": "보고서 끝에는 널리 쓰이는 AI 모델 세 개, GPT-6 Luna, Claude Sonnet 5.5, Gemini 3.8 Flash의 결과가 실렸다."
               },
               {
                 "t": "p",
-                "x": "클라우드 업체는 접근을 제공하기 전에 최종 사용자를 NVIDIA에 알리고 필요한 U.S. 상무부 라이선스를 받아야 한다. Huang이 의회 청문회에 나오는 것은 이번이 세 번째다. 그는 Nvidia가 US 정부와 협력하고 있으며, 새 체계 아래에서만 “지역 클라우드 업체”에 최신 Vera Rubin 칩 접근을 열어 주겠다고 발언문에 덧붙였다."
+                "x": "보고서는 대화를 더 길게, 언어 범위를 더 넓게 잡고, 소비자 애플리케이션과 같은 설정·도구 환경에서 시험하며, 자동 채점을 사용자 연구와 대조해 검증해야 한다고 지적한다. 평가 기록은 Hugging Face에 공개돼 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nvidia、AIクラウド\nシステムの所有権を維持",
-          "body": "Huang氏はNvidiaが地域クラウドに供給するシステム所有権を保持すると下院で述べた。",
-          "mini_headline": "Nvidia、AIクラウドの所有権を維持",
+          "headline": "EU報告書、モデルが\n人を操作できるか検証",
+          "body": "EUは操作10場面でGPT-6・Sonnet 5.5・Gemini 3.8を検証した。",
+          "mini_headline": "EU、AIによる操作リスクを整理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "NvidiaのCEO、Jensen Huang氏は、チップ密輸への懸念を受けて新たなコンプライアンス方針を導入すると表明した。Bloombergが先に報じたところによると、US下院情報委員会の非公開公聴会に向けて準備した発言原稿で、Huang氏はNvidiaが地域クラウド事業者に供給するコンピューターシステムの「所有権を保持する」と述べている。"
+                "x": "報告書「Evaluating AI Models for Harmful Manipulation」は、入札「Technical assistance for AI safety」のlot 4「Harmful manipulation」に基づいて調達されたもので、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受託した。"
               },
               {
                 "t": "p",
-                "x": "Huang氏の発言原稿は「このモデルが導入されていれば、Megaspeedをめぐって指摘された転用の懸念には対処できていただろう。クラウド事業者は自ら所有しないシステムを転売できない」としている。Huang氏によれば、新たな枠組みはNvidiaに「すべてのシステムがどこにあり、誰が使っているかの可視性」をもたらし、機器の実地検査も含む。"
+                "x": "報告書はAIモデルによる操作に関する10のシナリオを提示し、それぞれに関連する既存のベンチマークを特定したうえで、不足を補う新たな評価を示している。シナリオは、急性のメンタルヘルス被害、感情的依存、政治的態度への不当な影響から、選挙に関する誤情報、AIを利用した大規模詐欺(AI-enabled fraud)、評価の操作、運用者の操作にまで及ぶ。"
               },
               {
                 "t": "p",
-                "x": "発言原稿は「最近の報道は、残念ながらNVIDIAのチップが中国に転用されたことを裏付けているようだ。チップとコンピューターのサプライチェーンは広大かつ複雑だ」とし、「その複雑さは転用が起きる理由を説明するが、それを正当化するものではない」と述べている。"
+                "x": "報告書は、広く使われている三つのAIモデル、GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flashの結果で締めくくられている。"
               },
               {
                 "t": "p",
-                "x": "クラウド事業者は、アクセスを提供する前にエンドユーザーをNVIDIAに開示し、必要なU.S.商務省のライセンスを取得することが求められる。Huang氏が議会公聴会に臨むのは今回で三度目となる。発言原稿はさらに、NvidiaがUS政府と連携しており、新たな枠組みの下でのみ「地域クラウド事業者」に最新のVera Rubinチップへのアクセスを提供すると付け加えている。"
+                "x": "報告書は、より長い会話、より幅広い言語への対応、消費者向けアプリケーションで使われる設定やツールのもとでのテスト、自動採点をユーザー調査と照らし合わせた検証が必要だと指摘している。評価のトレースはHugging Faceで公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nvidia将保留\nAI云系统所有权",
-          "body": "Huang在众议院发言稿中称，Nvidia将保留其向区域云服务商所供系统的所有权。",
-          "mini_headline": "Nvidia保留AI云所有权",
+          "headline": "EU报告检验AI模型\n如何操纵人类",
+          "body": "EU报告以10种操纵情景测试GPT-6、Sonnet 5.5和Gemini 3.8。",
+          "mini_headline": "EU梳理AI操纵风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "Nvidia CEO Jensen Huang表示，公司将针对芯片走私担忧采取新的合规政策。据Bloomberg此前报道，Huang在为US众议院情报委员会闭门听证会准备的发言稿中称，Nvidia将对其向区域云服务商提供的计算机系统“保留所有权”。"
+                "x": "报告《Evaluating AI Models for Harmful Manipulation》（评估AI模型的有害操纵）系根据“Technical assistance for AI safety”招标中的lot 4“Harmful manipulation”采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。"
               },
               {
                 "t": "p",
-                "x": "Huang的发言稿称：“如果这一模式早已实施，就能解决围绕Megaspeed提出的转移担忧：云服务商无法转售不属于自己的系统。”Huang表示，新框架将让Nvidia“清楚掌握每套系统的位置及其使用者”，还将包括对设备的实地检查。"
+                "x": "报告提出了10种涉及AI模型操纵的情景，梳理了与每种情景相关的现有基准，并提出新的评估以填补空白。这些情景涵盖急性心理健康伤害、情感依赖、对政治态度的不当影响，以及选举虚假信息、大规模AI诈骗（AI-enabled fraud）、操纵评估和操纵运营者。"
               },
               {
                 "t": "p",
-                "x": "Huang的发言稿称：“近期报道似乎证实，令人遗憾的是，NVIDIA芯片已被转移至中国。芯片和计算机的供应链庞大而复杂。”“这种复杂性解释了转移是如何发生的，但并不能为其开脱。”"
+                "x": "报告最后给出了三款广泛使用的AI模型的结果：GPT-6 Luna、Claude Sonnet 5.5和Gemini 3.8 Flash。"
               },
               {
                 "t": "p",
-                "x": "云服务商须向NVIDIA披露最终用户，并在提供访问前取得所需的U.S.商务部许可证。这是Huang第三次出席国会听证会。他在发言稿中补充说，Nvidia正与US政府合作，并只会在新框架下向“区域云服务商”提供其最新Vera Rubin芯片的访问权限。"
+                "x": "报告指出，需要更长的对话、更广的语言覆盖、在消费级应用所用的设置和工具下进行测试，并对照用户研究验证自动评分。评估记录已在Hugging Face上公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nvidia mantendrá la propiedad\nde sus sistemas de nube de AI",
-          "body": "Huang dijo ante la Cámara que Nvidia conservará la propiedad de los sistemas que suministra a nubes regionales.",
-          "mini_headline": "Nvidia conservará su nube de AI",
+          "headline": "La EU evalúa cómo los modelos\npueden manipular a las personas",
+          "body": "Un informe de la Comisión fija 10 escenarios de manipulación y prueba GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash.",
+          "mini_headline": "La EU mapea riesgos de manipulación por AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "El CEO de Nvidia, Jensen Huang, afirma que la compañía adoptará una nueva política de cumplimiento ante la preocupación por el contrabando de chips. En unas declaraciones preparadas para una audiencia a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes de US, Huang señala que Nvidia «conservará la propiedad» de los sistemas informáticos que suministra a proveedores regionales de nube, según informó antes Bloomberg."
+                "x": "El informe “Evaluating AI Models for Harmful Manipulation” se contrató en el marco de la licitación “Technical assistance for AI safety” – lot 4 “Harmful manipulation”, adjudicada a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research."
               },
               {
                 "t": "p",
-                "x": "«Si este modelo hubiera estado vigente, habría resuelto las preocupaciones sobre desvíos planteadas en torno a Megaspeed: un proveedor de nube no puede revender sistemas que no posee», dicen las declaraciones preparadas de Huang. El nuevo marco dará a Nvidia «visibilidad sobre dónde está cada sistema y quién lo usa», según Huang, e incluirá también inspecciones físicas de los equipos."
+                "x": "Plantea 10 escenarios de manipulación por parte de modelos de AI, identifica los benchmarks existentes pertinentes para cada uno y presenta nuevas evaluaciones para cubrir las lagunas. Los escenarios van desde daños agudos a la salud mental, la dependencia emocional y la influencia indebida en las actitudes políticas hasta la desinformación electoral, el fraude a gran escala habilitado por AI (AI-enabled), la manipulación de evaluaciones y la manipulación de operadores."
               },
               {
                 "t": "p",
-                "x": "«Los informes recientes parecen confirmar que, lamentablemente, se han desviado chips de NVIDIA a China. La cadena de suministro de chips y computadoras es vasta y compleja», dicen las declaraciones de Huang. «Esa complejidad explica cómo se producen los desvíos. No los excusa»."
+                "x": "El informe concluye con resultados para tres modelos de AI de uso extendido: GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash."
               },
               {
                 "t": "p",
-                "x": "Los proveedores de nube deberán revelar a NVIDIA quiénes son los usuarios finales y obtener las licencias necesarias del Departamento de Comercio de U.S. antes de dar acceso. Es la tercera comparecencia de Huang ante el Congreso. Sus declaraciones añaden que Nvidia trabaja con el gobierno de US y que, bajo el nuevo marco, solo ofrecerá a los «proveedores regionales de nube» acceso a su chip más reciente, Vera Rubin."
+                "x": "Señala la necesidad de conversaciones más largas, una cobertura lingüística más amplia, pruebas con la configuración y las herramientas que usan las aplicaciones de consumo, y la validación de la puntuación automatizada frente a estudios con usuarios. Las trazas de evaluación están disponibles públicamente en Hugging Face."
               }
             ]
           }
@@ -1355,125 +1145,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Nvidia AI 클라우드\n시스템 소유권 유지",
-          "body": "Huang은 지역 클라우드에 공급한 Nvidia 시스템 소유권을 유지한다고 밝혔다.",
-          "mini_headline": "Nvidia AI 클라우드 소유권 유지",
+          "headline": "EU 보고서, 모델의\n사람 조작 가능성 시험",
+          "body": "EU는 조작 10종으로 GPT-6·Sonnet 5.5·Gemini 3.8 시험했다.",
+          "mini_headline": "EU, AI 조작 위험 정리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "Nvidia CEO Jensen Huang은 칩 밀수 우려에 대응해 새로운 컴플라이언스 정책을 도입하겠다고 밝혔다. 앞서 Bloomberg가 보도한 대로, Huang은 US 하원 정보위원회 비공개 청문회를 위해 준비한 발언문에서 Nvidia가 지역 클라우드 업체에 공급하는 컴퓨터 시스템의 “소유권을 유지”하겠다고 했다."
+                "x": "보고서 “Evaluating AI Models for Harmful Manipulation(유해한 조작에 대한 AI 모델 평가)”는 입찰 “Technical assistance for AI safety(AI 안전 기술 지원)” 중 lot 4 “Harmful manipulation(유해한 조작)”에 따라 조달됐으며, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다."
               },
               {
                 "t": "p",
-                "x": "Huang의 발언문은 “이 모델이 있었다면 Megaspeed를 둘러싼 전용 우려는 해결됐을 것이다. 클라우드 업체는 자신이 소유하지 않은 시스템을 재판매할 수 없다”고 밝혔다. Huang에 따르면 새 체계는 Nvidia에 “모든 시스템이 어디에 있고 누가 쓰는지에 대한 가시성”을 제공하며, 장비 실물 점검도 포함한다."
+                "x": "보고서는 AI 모델에 의한 조작 시나리오 10개를 제시하고, 각각에 관련된 기존 벤치마크를 확인하며, 빈틈을 메울 새 평가를 내놓는다. 시나리오는 급성 정신건강 피해, 정서적 의존, 정치적 태도에 대한 부당한 영향에서부터 선거 허위정보, 대규모 AI 기반 사기(AI-enabled fraud), 평가 조작, 운영자 조작까지 이른다."
               },
               {
                 "t": "p",
-                "x": "Huang의 발언문은 “최근 보도는 유감스럽게도 NVIDIA 칩이 중국으로 전용됐음을 확인해 주는 것으로 보인다. 칩과 컴퓨터의 공급망은 방대하고 복잡하다”며 “그 복잡성은 전용이 어떻게 일어나는지 설명해 줄 뿐, 그것을 정당화하지는 않는다”고 밝혔다."
+                "x": "보고서는 널리 쓰이는 AI 모델 세 개, 곧 GPT-6 Luna, Claude Sonnet 5.5, Gemini 3.8 Flash의 결과를 제시하며 끝맺는다."
               },
               {
                 "t": "p",
-                "x": "클라우드 업체는 접근을 제공하기 전에 최종 사용자를 NVIDIA에 공개하고 필요한 U.S. 상무부 라이선스를 받아야 한다. Huang의 의회 청문회 출석은 이번이 세 번째다. 그는 발언문에서 Nvidia가 US 정부와 협력하고 있으며, 새 체계 아래에서만 “지역 클라우드 업체”에 최신 Vera Rubin 칩 접근을 제공하겠다고 덧붙였다."
+                "x": "보고서는 더 긴 대화, 더 넓은 언어 범위, 소비자 애플리케이션에서 쓰는 설정과 도구 아래에서의 테스트, 사용자 연구와 대조한 자동 채점 검증이 필요하다고 지적한다. 평가 기록은 Hugging Face에 공개돼 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nvidia、AIクラウド\nシステムの所有権を維持",
-          "body": "Huang氏はNvidiaが地域クラウドに供給するシステム所有権を保持すると下院で述べた。",
-          "mini_headline": "Nvidia、AIクラウドの所有権を維持",
+          "headline": "EU報告書、モデルが\n人を操作できるか検証",
+          "body": "EUは操作10場面でGPT-6・Sonnet 5.5・Gemini 3.8を検証した。",
+          "mini_headline": "EU、AIによる操作リスクを整理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "NvidiaのCEO、Jensen Huang氏は、チップ密輸への懸念を受けて新たなコンプライアンス方針を導入すると表明した。Bloombergが先に報じたところによると、US下院情報委員会の非公開公聴会に向けて準備した発言原稿で、Huang氏はNvidiaが地域クラウド事業者に供給するコンピューターシステムの「所有権を保持する」と述べている。"
+                "x": "報告書「Evaluating AI Models for Harmful Manipulation」は、入札「Technical assistance for AI safety」のlot 4「Harmful manipulation」に基づいて調達されたもので、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受託した。"
               },
               {
                 "t": "p",
-                "x": "Huang氏の発言原稿は「このモデルが導入されていれば、Megaspeedをめぐって指摘された転用の懸念には対処できていただろう。クラウド事業者は自ら所有しないシステムを転売できない」としている。Huang氏によれば、新たな枠組みはNvidiaに「すべてのシステムがどこにあり、誰が使っているかの可視性」をもたらし、機器の実地検査も含む。"
+                "x": "報告書はAIモデルによる操作に関する10のシナリオを提示し、それぞれに関連する既存のベンチマークを特定したうえで、不足を補う新たな評価を示している。シナリオは、急性のメンタルヘルス被害、感情的依存、政治的態度への不当な影響から、選挙に関する誤情報、AIを利用した大規模詐欺(AI-enabled fraud)、評価の操作、運用者の操作にまで及ぶ。"
               },
               {
                 "t": "p",
-                "x": "発言原稿は「最近の報道は、残念ながらNVIDIAのチップが中国に転用されたことを裏付けているようだ。チップとコンピューターのサプライチェーンは広大かつ複雑だ」とし、「その複雑さは転用が起きる理由を説明するが、それを正当化するものではない」と述べている。"
+                "x": "報告書は、広く使われている三つのAIモデル、GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flashの結果で締めくくられている。"
               },
               {
                 "t": "p",
-                "x": "クラウド事業者は、アクセスを提供する前にエンドユーザーをNVIDIAに開示し、必要なU.S.商務省のライセンスを取得することが求められる。Huang氏が議会公聴会に臨むのは今回で三度目となる。発言原稿はさらに、NvidiaがUS政府と連携しており、新たな枠組みの下でのみ「地域クラウド事業者」に最新のVera Rubinチップへのアクセスを提供すると付け加えている。"
+                "x": "報告書は、より長い会話、より幅広い言語への対応、消費者向けアプリケーションで使われる設定やツールのもとでのテスト、自動採点をユーザー調査と照らし合わせた検証が必要だと指摘している。評価のトレースはHugging Faceで公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nvidia将保留\nAI云系统所有权",
-          "body": "Huang在众议院发言稿中称，Nvidia将保留其向区域云服务商所供系统的所有权。",
-          "mini_headline": "Nvidia保留AI云所有权",
+          "headline": "EU报告检验AI模型\n如何操纵人类",
+          "body": "EU报告以10种操纵情景测试GPT-6、Sonnet 5.5和Gemini 3.8。",
+          "mini_headline": "EU梳理AI操纵风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "Nvidia CEO Jensen Huang表示，公司将针对芯片走私担忧采取新的合规政策。据Bloomberg此前报道，Huang在为US众议院情报委员会闭门听证会准备的发言稿中称，Nvidia将对其向区域云服务商提供的计算机系统“保留所有权”。"
+                "x": "报告《Evaluating AI Models for Harmful Manipulation》（评估AI模型的有害操纵）系根据“Technical assistance for AI safety”招标中的lot 4“Harmful manipulation”采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。"
               },
               {
                 "t": "p",
-                "x": "Huang的发言稿称：“如果这一模式早已实施，就能解决围绕Megaspeed提出的转移担忧：云服务商无法转售不属于自己的系统。”Huang表示，新框架将让Nvidia“清楚掌握每套系统的位置及其使用者”，还将包括对设备的实地检查。"
+                "x": "报告提出了10种涉及AI模型操纵的情景，梳理了与每种情景相关的现有基准，并提出新的评估以填补空白。这些情景涵盖急性心理健康伤害、情感依赖、对政治态度的不当影响，以及选举虚假信息、大规模AI诈骗（AI-enabled fraud）、操纵评估和操纵运营者。"
               },
               {
                 "t": "p",
-                "x": "Huang的发言稿称：“近期报道似乎证实，令人遗憾的是，NVIDIA芯片已被转移至中国。芯片和计算机的供应链庞大而复杂。”“这种复杂性解释了转移是如何发生的，但并不能为其开脱。”"
+                "x": "报告最后给出了三款广泛使用的AI模型的结果：GPT-6 Luna、Claude Sonnet 5.5和Gemini 3.8 Flash。"
               },
               {
                 "t": "p",
-                "x": "云服务商须向NVIDIA披露最终用户，并在提供访问前取得所需的U.S.商务部许可证。这是Huang第三次出席国会听证会。他在发言稿中补充说，Nvidia正与US政府合作，并只会在新框架下向“区域云服务商”提供其最新Vera Rubin芯片的访问权限。"
+                "x": "报告指出，需要更长的对话、更广的语言覆盖、在消费级应用所用的设置和工具下进行测试，并对照用户研究验证自动评分。评估记录已在Hugging Face上公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nvidia mantendrá la propiedad\nde sus sistemas de nube de AI",
-          "body": "Huang dijo ante la Cámara que Nvidia conservará la propiedad de los sistemas que suministra a nubes regionales.",
-          "mini_headline": "Nvidia conservará su nube de AI",
+          "headline": "La EU evalúa cómo los modelos\npueden manipular a las personas",
+          "body": "Un informe de la Comisión fija 10 escenarios de manipulación y prueba GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash.",
+          "mini_headline": "La EU mapea riesgos de manipulación por AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-                "cap": ""
+                "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+                "cap": "GettyImages © Khanchit Khirisutchalual"
               },
               {
                 "t": "p",
-                "x": "El CEO de Nvidia, Jensen Huang, afirma que la compañía adoptará una nueva política de cumplimiento ante la preocupación por el contrabando de chips. En unas declaraciones preparadas para una audiencia a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes de US, Huang señala que Nvidia «conservará la propiedad» de los sistemas informáticos que suministra a proveedores regionales de nube, según informó antes Bloomberg."
+                "x": "El informe “Evaluating AI Models for Harmful Manipulation” se contrató en el marco de la licitación “Technical assistance for AI safety” – lot 4 “Harmful manipulation”, adjudicada a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research."
               },
               {
                 "t": "p",
-                "x": "«Si este modelo hubiera estado vigente, habría resuelto las preocupaciones sobre desvíos planteadas en torno a Megaspeed: un proveedor de nube no puede revender sistemas que no posee», dicen las declaraciones preparadas de Huang. El nuevo marco dará a Nvidia «visibilidad sobre dónde está cada sistema y quién lo usa», según Huang, e incluirá también inspecciones físicas de los equipos."
+                "x": "Plantea 10 escenarios de manipulación por parte de modelos de AI, identifica los benchmarks existentes pertinentes para cada uno y presenta nuevas evaluaciones para cubrir las lagunas. Los escenarios van desde daños agudos a la salud mental, la dependencia emocional y la influencia indebida en las actitudes políticas hasta la desinformación electoral, el fraude a gran escala habilitado por AI (AI-enabled), la manipulación de evaluaciones y la manipulación de operadores."
               },
               {
                 "t": "p",
-                "x": "«Los informes recientes parecen confirmar que, lamentablemente, se han desviado chips de NVIDIA a China. La cadena de suministro de chips y computadoras es vasta y compleja», dicen las declaraciones de Huang. «Esa complejidad explica cómo se producen los desvíos. No los excusa»."
+                "x": "El informe concluye con resultados para tres modelos de AI de uso extendido: GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash."
               },
               {
                 "t": "p",
-                "x": "Los proveedores de nube deberán revelar a NVIDIA quiénes son los usuarios finales y obtener las licencias necesarias del Departamento de Comercio de U.S. antes de dar acceso. Es la tercera comparecencia de Huang ante el Congreso. Sus declaraciones añaden que Nvidia trabaja con el gobierno de US y que, bajo el nuevo marco, solo ofrecerá a los «proveedores regionales de nube» acceso a su chip más reciente, Vera Rubin."
+                "x": "Señala la necesidad de conversaciones más largas, una cobertura lingüística más amplia, pruebas con la configuración y las herramientas que usan las aplicaciones de consumo, y la validación de la puntuación automatizada frente a estudios con usuarios. Las trazas de evaluación están disponibles públicamente en Hugging Face."
               }
             ]
           }
@@ -1481,15 +1271,15 @@
       }
     },
     {
-      "id": "politics-csat-ai-cheating-law",
-      "source_lang": "ko",
+      "id": "spanberger-virginia-ai-emergency",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 커닝 응시제한법\n국회 본회의 통과",
-      "body": "AI 활용 등 중대 부정행위자는 수능 등 대입 시험 응시 자격이 10년간 정지된다.",
-      "mini_headline": "AI 커닝 제한법\n본회의 통과",
+      "headline": "버지니아 주지사,\n위험 AI 억제 권한 추진",
+      "body": "스팬버거 법안 패키지는 비상시 위험한 AI 모델의 컴퓨팅을 제한할 권한을 담았다.",
+      "mini_headline": "버지니아, AI 비상 권한 검토",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210132900001",
+      "source": "Virginia Mercury",
+      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1497,345 +1287,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-            "cap": "스마트기기 부정행위 안내문 [연합뉴스 자료사진]"
+            "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+            "cap": "애비게일 스팬버거(Abigail Spanberger) 주지사가 2026년 12월 10일 알렉산드리아의 Virginia Tech 첨단컴퓨팅연구소(Institute for Advanced Computing)에서 인공지능 규제 법안 패키지를 발표하고 있다. (사진 제공: 버지니아 주지사실)"
           },
           {
             "t": "p",
-            "x": "대학수학능력시험(수능) 등 대입 관련 시험에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 10일 국회 본회의를 통과했다. 국회는 이날 오후 본회의에서 이 같은 내용의 고등교육법 개정안을 재석 의원 222명 중 찬성 222명으로 가결했다."
+            "x": "애비게일 스팬버거 주지사가 제안한 법안에 따르면 버지니아주는 비상사태가 선포된 동안 위험한 인공지능 모델의 컴퓨팅 파워를 제한하고, 명령을 따르지 않는 기업에 하루 $1 million 의 벌금을 물릴 수 있다."
           },
           {
             "t": "p",
-            "x": "이번 법안은 최근 인공지능(AI) 등 첨단기술을 활용한 부정행위가 사회적 문제로 떠오르면서 대입 시험의 공정성을 확보하기 위해 마련됐다. 개정안은 수능과 대학별 고사 등에서 중대한 부정행위를 한 경우 해당 시험을 무효로 하고 이듬해부터 10년간 해당 시험의 응시 자격을 정지하는 것을 골자로 한다."
+            "x": "민주당 소속인 스팬버거는 이 조치를 법안 패키지의 하나로 공개했다. 패키지에는 기업이 개인 데이터로 임금을 깎거나 가격을 올리지 못하게 하고, 기만적 딥페이크 피해자가 소송을 낼 수 있게 하며, 자사 도구로 아동 성착취물이 만들어진 AI 기업을 처벌하는 내용도 담겼다. 주지사실은 이 비상 권한이 전국에서 처음 나오는 형태라고 설명했다."
           },
           {
             "t": "p",
-            "x": "AI나 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 사전 유출 및 유출된 시험문제를 취득·이용 등이 중대 부정행위에 해당한다. 통신 기능이 있는 반입 금지 물품을 단순 소지한 경우에는 해당 시험을 무효로 하고 응시 자격을 1년간 정지한다. 그 밖의 경미한 부정행위는 해당 시험만 무효로 처리한다."
+            "x": "스팬버거는 프런티어 모델 개발사에 안전·테스트·사고 보고 요건이 새로 적용된다고 말했다. 범죄를 쉽게 하려고 오픈 웨이트(open-weight) 모델의 안전장치를 없애면 형사 처벌을 받는 조항도 들어갔다."
           },
           {
             "t": "p",
-            "x": "개정안에는 교육부 장관이 부정행위자 명단을 통합·관리하고 이를 각 대학에 통보·공유하도록 하는 내용도 담겼다. 대학들은 해당 부정 행위자가 시험을 치른 해와 응시 자격 정지 기간에 입학전형에 응시하거나 입학하는 것을 허용해선 안 된다."
-          },
-          {
-            "t": "p",
-            "x": "개정안은 공포한 날부터 시행된다. 응시 자격 정지와 부정행위자 명단 관리·공유 등에 관한 규정은 2027학년도 수능 시행일(올해 11월 19일) 이후 적발된 부정행위부터 적용된다. 이번 개정안은 여야 합의로 국회 교육위와 법제사법위를 거쳐 전날 본회의에 상정됐다."
+            "x": "러셋 페리(Russet Perry, D-Loudoun) 주 상원의원은 자기 법안이 AI 생성(AI-generated) 아동 성착취물 제작으로 누구를 기소할 수 있는지 분명히 하고, 법무장관이 이미지당 최대 $1 million 의 민사 제재금을 청구할 수 있게 한다고 말했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 커닝 응시제한법\n국회 본회의 통과",
-          "body": "AI 활용 등 중대 부정행위자는 수능 등 대입 시험 응시 자격이 10년간 정지된다.",
-          "mini_headline": "AI 커닝 제한법\n본회의 통과",
+        "en": {
+          "headline": "Virginia governor seeks power\nto curb dangerous AI models",
+          "body": "Spanberger's package would let Virginia restrict compute for dangerous AI models in a declared emergency.",
+          "mini_headline": "Virginia eyes AI emergency powers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "스마트기기 부정행위 안내문 [연합뉴스 자료사진]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "Gov. Abigail Spanberger announces a package of bills to regulate artificial intelligence at Virginia Tech’s Institute for Advanced Computing in Alexandria on Dec. 10, 2026. (Photo courtesy of Virginia Governor's Office)"
               },
               {
                 "t": "p",
-                "x": "대학수학능력시험(수능) 등 대입 관련 시험에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 10일 국회 본회의를 통과했다. 국회는 이날 오후 본회의에서 이 같은 내용의 고등교육법 개정안을 재석 의원 222명 중 찬성 222명으로 가결했다."
+                "x": "Virginia could restrict computing power for dangerous artificial intelligence models during a declared state of emergency and impose fines of $1 million a day on companies that defy an order under legislation proposed by Gov. Abigail Spanberger."
               },
               {
                 "t": "p",
-                "x": "이번 법안은 최근 인공지능(AI) 등 첨단기술을 활용한 부정행위가 사회적 문제로 떠오르면서 대입 시험의 공정성을 확보하기 위해 마련됐다. 개정안은 수능과 대학별 고사 등에서 중대한 부정행위를 한 경우 해당 시험을 무효로 하고 이듬해부터 10년간 해당 시험의 응시 자격을 정지하는 것을 골자로 한다."
+                "x": "The Democratic governor unveiled the measure as part of a legislative package that would also bar businesses from using personal data to drive down wages or raise prices, allow victims of deceptive deepfakes to sue and penalize AI companies whose tools generate child sexual abuse material. The governor’s office described the proposed emergency powers as the first of their kind in the country."
               },
               {
                 "t": "p",
-                "x": "AI나 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 사전 유출 및 유출된 시험문제를 취득·이용 등이 중대 부정행위에 해당한다. 통신 기능이 있는 반입 금지 물품을 단순 소지한 경우에는 해당 시험을 무효로 하고 응시 자격을 1년간 정지한다. 그 밖의 경미한 부정행위는 해당 시험만 무효로 처리한다."
+                "x": "Spanberger said developers of frontier models would face new safety, testing and incident reporting requirements. The legislation would also establish criminal penalties for removing safeguards from open-weight models to facilitate crimes."
               },
               {
                 "t": "p",
-                "x": "개정안에는 교육부 장관이 부정행위자 명단을 통합·관리하고 이를 각 대학에 통보·공유하도록 하는 내용도 담겼다. 대학들은 해당 부정 행위자가 시험을 치른 해와 응시 자격 정지 기간에 입학전형에 응시하거나 입학하는 것을 허용해선 안 된다."
-              },
-              {
-                "t": "p",
-                "x": "개정안은 공포한 날부터 시행된다. 응시 자격 정지와 부정행위자 명단 관리·공유 등에 관한 규정은 2027학년도 수능 시행일(올해 11월 19일) 이후 적발된 부정행위부터 적용된다. 이번 개정안은 여야 합의로 국회 교육위와 법제사법위를 거쳐 전날 본회의에 상정됐다."
+                "x": "Sen. Russet Perry, D-Loudoun, said her bill would clarify who can be prosecuted for producing AI-generated child sexual abuse material, and would let the attorney general seek a civil penalty of up to $1 million per image."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Law barring AI cheaters from\nexams passes Assembly",
-          "body": "Serious cheaters, including AI users, will be barred from the CSAT and other college entrance exams for 10 years.",
-          "mini_headline": "AI cheating law passes",
+        "ko": {
+          "headline": "버지니아 주지사,\n위험 AI 억제 권한 추진",
+          "body": "스팬버거 법안 패키지는 비상시 위험한 AI 모델의 컴퓨팅을 제한할 권한을 담았다.",
+          "mini_headline": "버지니아, AI 비상 권한 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "A notice on cheating with smart devices [Yonhap News file photo]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "애비게일 스팬버거(Abigail Spanberger) 주지사가 2026년 12월 10일 알렉산드리아의 Virginia Tech 첨단컴퓨팅연구소(Institute for Advanced Computing)에서 인공지능 규제 법안 패키지를 발표하고 있다. (사진 제공: 버지니아 주지사실)"
               },
               {
                 "t": "p",
-                "x": "A bill suspending for 10 years the exam eligibility of test-takers who commit serious cheating on college entrance exams such as the College Scholastic Ability Test (CSAT) passed the National Assembly plenary session on the 10th. At its plenary session that afternoon, the Assembly passed the amendment to the Higher Education Act with 222 of the 222 members present voting in favor."
+                "x": "애비게일 스팬버거 주지사가 제안한 법안에 따르면 버지니아주는 비상사태가 선포된 동안 위험한 인공지능 모델의 컴퓨팅 파워를 제한하고, 명령을 따르지 않는 기업에 하루 $1 million 의 벌금을 물릴 수 있다."
               },
               {
                 "t": "p",
-                "x": "The bill was drafted to secure the fairness of college entrance exams as cheating with cutting-edge technology such as artificial intelligence (AI) has recently emerged as a social problem. At its core, the amendment voids the exam for serious cheating on the CSAT, university-administered exams and similar tests, and suspends eligibility for that exam for 10 years starting the following year."
+                "x": "민주당 소속인 스팬버거는 이 조치를 법안 패키지의 하나로 공개했다. 패키지에는 기업이 개인 데이터로 임금을 깎거나 가격을 올리지 못하게 하고, 기만적 딥페이크 피해자가 소송을 낼 수 있게 하며, 자사 도구로 아동 성착취물이 만들어진 AI 기업을 처벌하는 내용도 담겼다. 주지사실은 이 비상 권한이 전국에서 처음 나오는 형태라고 설명했다."
               },
               {
                 "t": "p",
-                "x": "Serious cheating includes cheating with AI or electronic and communication devices, proxy test-taking, leaking exam questions in advance, and obtaining or using leaked questions. Merely carrying a prohibited item with communication functions voids the exam and suspends eligibility for 1 year. Other minor cheating only voids the exam in question."
+                "x": "스팬버거는 프런티어 모델 개발사에 안전·테스트·사고 보고 요건이 새로 적용된다고 말했다. 범죄를 쉽게 하려고 오픈 웨이트(open-weight) 모델의 안전장치를 없애면 형사 처벌을 받는 조항도 들어갔다."
               },
               {
                 "t": "p",
-                "x": "The amendment also has the Minister of Education consolidate and manage a list of cheaters and notify and share it with each university. Universities must not allow those cheaters to apply for admission or enroll in the year they took the exam or during their suspension period."
-              },
-              {
-                "t": "p",
-                "x": "The amendment takes effect on the day it is promulgated. Provisions on eligibility suspension and on managing and sharing the cheater list apply to cheating caught on or after the 2027 CSAT exam date (November 19 this year). Agreed on by the ruling and opposition parties, the amendment went through the Assembly's Education Committee and Legislation and Judiciary Committee and was put to the plenary session the previous day."
+                "x": "러셋 페리(Russet Perry, D-Loudoun) 주 상원의원은 자기 법안이 AI 생성(AI-generated) 아동 성착취물 제작으로 누구를 기소할 수 있는지 분명히 하고, 법무장관이 이미지당 최대 $1 million 의 민사 제재금을 청구할 수 있게 한다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIカンニング受験制限法\n国会本会議で可決",
-          "body": "AI利用など重大な不正行為者は、修能など大学入試の受験資格を10年間停止される。",
-          "mini_headline": "AIカンニング制限法が可決",
+          "headline": "バージニア州知事、\n危険AI抑える権限求める",
+          "body": "スパンバーガー氏の法案は、緊急事態時に危険なAIモデルの計算資源を制限可能にする。",
+          "mini_headline": "バージニア州、AI緊急権限を検討",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "スマート機器による不正行為の案内文［聯合ニュース資料写真］"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "アビゲイル・スパンバーガー(Abigail Spanberger)知事が2026年12月10日、アレクサンドリアのVirginia Tech先端コンピューティング研究所(Institute for Advanced Computing)で人工知能を規制する法案パッケージを発表する様子。(写真:バージニア州知事室提供)"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験（修能）など大学入試関連の試験で重大な不正行為をした受験生の受験資格を10年間停止する法案が、10日の国会本会議で可決された。国会はこの日午後の本会議で、同内容の高等教育法改正案を在席議員222人中賛成222人で可決した。"
+                "x": "アビゲイル・スパンバーガー知事が提案した法案のもとで、バージニア州は緊急事態の宣言中に危険な人工知能モデルの計算能力を制限し、命令に従わない企業に日額 $1 million の罰金を科すことができるようになる。"
               },
               {
                 "t": "p",
-                "x": "同法案は、最近人工知能（AI）など先端技術を用いた不正行為が社会問題となる中、大学入試の公正性を確保するために設けられた。改正案は、修能や大学別考査などで重大な不正行為をした場合、当該試験を無効とし、翌年から10年間、当該試験の受験資格を停止することを骨子とする。"
+                "x": "民主党の知事は、この措置を法案パッケージの一部として発表した。同パッケージは、企業が個人データを使って賃金を引き下げたり価格を引き上げたりすることを禁じ、欺瞞的なディープフェイクの被害者が提訴できるようにし、ツールが児童性的虐待コンテンツを生成するAI企業に罰則を科す内容も含む。知事室は、提案された緊急権限を国内で初めての種類のものだと説明した。"
               },
               {
                 "t": "p",
-                "x": "AIや電子・通信機器を用いた不正行為、替え玉受験、試験問題の事前流出、流出した試験問題の取得・利用などが重大な不正行為にあたる。通信機能のある持ち込み禁止物品を単に所持していた場合は、当該試験を無効とし、受験資格を1年間停止する。その他の軽微な不正行為は当該試験のみ無効とする。"
+                "x": "スパンバーガー氏によると、フロンティアモデルの開発者には新たな安全性、テスト、インシデント報告の要件が課される。法案はまた、犯罪を容易にする目的でオープンウェイト(open-weight)モデルから安全対策を取り除く行為に刑事罰を設ける。"
               },
               {
                 "t": "p",
-                "x": "改正案には、教育部長官が不正行為者の名簿を統合・管理し、各大学に通知・共有する内容も盛り込まれた。大学は、当該不正行為者が試験を受けた年および受験資格の停止期間中に、入学選考への出願や入学を認めてはならない。"
-              },
-              {
-                "t": "p",
-                "x": "改正案は公布日から施行される。受験資格の停止や不正行為者名簿の管理・共有などに関する規定は、2027学年度修能の実施日（今年11月19日）以降に摘発された不正行為から適用される。改正案は与野党の合意により、国会教育委員会と法制司法委員会を経て、前日に本会議に上程された。"
+                "x": "ラセット・ペリー(Russet Perry、D-Loudoun)州上院議員は、自身の法案が、AI生成(AI-generated)の児童性的虐待コンテンツを制作した場合に誰を起訴できるかを明確にし、司法長官が画像ごとに最大 $1 million の民事制裁金を求められるようにすると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI作弊禁考法案\n获国会全体会议通过",
-          "body": "利用AI等严重作弊者，将被暂停修能等大学入学考试的应考资格10年。",
-          "mini_headline": "AI作弊禁考法案通过",
+          "headline": "弗吉尼亚州长寻求权力\n遏制危险AI模型",
+          "body": "斯潘伯格的法案将允许弗吉尼亚在宣布紧急状态时限制危险AI模型的算力。",
+          "mini_headline": "弗吉尼亚考虑AI紧急权力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "智能设备作弊须知 [韩联社资料照片]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "州长Abigail Spanberger于2026年12月10日在亚历山大市Virginia Tech的高级计算研究所（Institute for Advanced Computing）宣布一揽子人工智能监管法案。（照片由弗吉尼亚州州长办公室提供）"
               },
               {
                 "t": "p",
-                "x": "一项对在大学修学能力考试（修能）等大学入学相关考试中有严重作弊行为的考生暂停应考资格10年的法案，于10日在国会全体会议上获得通过。国会当天下午在全体会议上以在席议员222人中222人赞成，通过了包含上述内容的《高等教育法》修正案。"
+                "x": "根据州长Abigail Spanberger提出的立法，弗吉尼亚州可在宣布紧急状态期间限制危险人工智能模型的算力，并对违抗命令的公司处以每天 $1 million 的罚款。"
               },
               {
                 "t": "p",
-                "x": "近来利用人工智能（AI）等尖端技术作弊成为社会问题，该法案旨在确保大学入学考试的公平性。修正案的核心内容是，在修能和各大学自主考试等中有严重作弊行为者，其该次考试无效，并自次年起10年内暂停其该类考试的应考资格。"
+                "x": "这位民主党州长将该措施作为一揽子立法的一部分公布，这些法案还将禁止企业利用个人数据压低工资或抬高价格，允许欺骗性深度伪造的受害者起诉，并处罚其工具生成儿童性虐待内容的AI公司。州长办公室称，拟议的紧急权力在全国尚属首创。"
               },
               {
                 "t": "p",
-                "x": "利用AI或电子、通信设备作弊，替考，提前泄露试题，以及获取、使用泄露试题等，均属于严重作弊行为。仅携带具有通信功能的违禁物品的，该次考试无效，并暂停应考资格1年。其他轻微作弊行为仅判定该次考试无效。"
+                "x": "Spanberger表示，前沿模型的开发者将面临新的安全、测试和事故报告要求。该立法还将对为便利犯罪而移除开放权重（open-weight）模型安全防护的行为设立刑事处罚。"
               },
               {
                 "t": "p",
-                "x": "修正案还规定，由教育部长官统一管理作弊者名单，并通报、共享给各大学。各大学不得允许相关作弊者在参加考试当年及应考资格暂停期间报考或入学。"
-              },
-              {
-                "t": "p",
-                "x": "修正案自公布之日起施行。有关暂停应考资格以及作弊者名单管理、共享等规定，适用于2027学年度修能实施日（今年11月19日）之后查获的作弊行为。该修正案经朝野协商一致，经国会教育委员会和法制司法委员会审议后，于前一天提交全体会议。"
+                "x": "州参议员Russet Perry（D-Loudoun）表示，她的法案将明确谁可因制作AI生成（AI-generated）的儿童性虐待内容而被起诉，并允许总检察长就每张图像寻求最高 $1 million 的民事罚款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El pleno aprueba vetar exámenes\na quien haga trampa con AI",
-          "body": "Quienes cometan fraudes graves, como usar AI, no podrán presentarse al examen de acceso universitario durante 10 años.",
-          "mini_headline": "Aprobada la ley contra trampas con AI",
+          "headline": "Gobernadora de Virginia pide\npoder para frenar AI peligrosa",
+          "body": "El plan de Spanberger permitiría a Virginia limitar el cómputo de modelos de AI peligrosos en una emergencia declarada.",
+          "mini_headline": "Virginia estudia poderes de emergencia sobre AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "Aviso sobre trampas con dispositivos inteligentes [Foto de archivo de Yonhap News]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "La gobernadora Abigail Spanberger anuncia un paquete de proyectos de ley para regular la inteligencia artificial en el Institute for Advanced Computing de Virginia Tech, en Alexandria, el 10 de diciembre de 2026. (Foto cortesía de la Oficina del Gobernador de Virginia)"
               },
               {
                 "t": "p",
-                "x": "Un proyecto de ley que suspende durante 10 años el derecho a presentarse de los aspirantes que cometan fraudes graves en exámenes de acceso a la universidad, como el Examen de Aptitud Académica Universitaria (Suneung), fue aprobado el día 10 en el pleno de la Asamblea Nacional. En la sesión plenaria de esa tarde, la Asamblea aprobó la reforma de la Ley de Educación Superior con 222 votos a favor de los 222 diputados presentes."
+                "x": "Virginia podría restringir la potencia de cómputo de modelos de inteligencia artificial peligrosos durante un estado de emergencia declarado e imponer multas de $1 million al día a las empresas que desobedezcan una orden, según la legislación propuesta por la gobernadora Abigail Spanberger."
               },
               {
                 "t": "p",
-                "x": "La ley se elaboró para garantizar la equidad de los exámenes de acceso a la universidad, después de que las trampas con tecnologías avanzadas como la inteligencia artificial (AI) se convirtieran recientemente en un problema social. El eje de la reforma es que, ante un fraude grave en el Suneung o en las pruebas propias de cada universidad, se anula el examen y se suspende el derecho a presentarse a esa prueba durante 10 años a partir del año siguiente."
+                "x": "La gobernadora demócrata presentó la medida como parte de un paquete legislativo que también prohibiría a las empresas usar datos personales para bajar salarios o subir precios, permitiría demandar a las víctimas de deepfakes engañosos y sancionaría a las empresas de AI cuyas herramientas generen material de abuso sexual infantil. La oficina de la gobernadora describió los poderes de emergencia propuestos como los primeros de su tipo en el país."
               },
               {
                 "t": "p",
-                "x": "Se consideran fraude grave las trampas con AI o con dispositivos electrónicos y de comunicación, la suplantación en el examen, la filtración previa de preguntas y la obtención o el uso de preguntas filtradas. La simple posesión de objetos prohibidos con función de comunicación anula el examen y suspende el derecho a presentarse durante 1 año. Las demás faltas leves solo anulan el examen correspondiente."
+                "x": "Spanberger dijo que los desarrolladores de modelos de frontera afrontarían nuevos requisitos de seguridad, pruebas y notificación de incidentes. La legislación también establecería sanciones penales por eliminar las salvaguardas de modelos open-weight para facilitar delitos."
               },
               {
                 "t": "p",
-                "x": "La reforma también prevé que el ministro de Educación unifique y gestione la lista de infractores y la notifique y comparta con cada universidad. Las universidades no podrán permitir que esos infractores se presenten a sus procesos de admisión ni se matriculen en el año en que hicieron el examen ni durante el periodo de suspensión."
-              },
-              {
-                "t": "p",
-                "x": "La reforma entra en vigor el día de su promulgación. Las disposiciones sobre la suspensión del derecho a presentarse y la gestión e intercambio de la lista de infractores se aplican a los fraudes detectados a partir del día del Suneung del curso 2027 (19 de noviembre de este año). La reforma, pactada por el oficialismo y la oposición, pasó por la Comisión de Educación y la Comisión de Legislación y Justicia de la Asamblea y se sometió al pleno el día anterior."
+                "x": "La senadora Russet Perry, D-Loudoun, dijo que su proyecto aclararía quién puede ser procesado por producir material de abuso sexual infantil generado por AI (AI-generated), y permitiría al fiscal general pedir una sanción civil de hasta $1 million por imagen."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Law barring AI cheaters from\nexams passes Assembly",
-          "body": "Serious cheaters, including AI users, will be barred from the CSAT and other college entrance exams for 10 years.",
-          "mini_headline": "AI cheating law passes",
+        "ko": {
+          "headline": "버지니아 주지사,\n위험 AI 억제 권한 추진",
+          "body": "스팬버거의 법안 패키지는 비상시 위험 AI 모델의 컴퓨팅을 제한할 수 있게 한다.",
+          "mini_headline": "버지니아, AI 비상 권한 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "A notice on cheating with smart devices [Yonhap News file photo]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "애비게일 스팬버거(Abigail Spanberger) 주지사가 2026년 12월 10일 알렉산드리아의 Virginia Tech 첨단컴퓨팅연구소(Institute for Advanced Computing)에서 인공지능 규제 법안 패키지를 발표하고 있다. (사진 제공: 버지니아 주지사실)"
               },
               {
                 "t": "p",
-                "x": "A bill suspending for 10 years the exam eligibility of test-takers who commit serious cheating on college entrance exams such as the College Scholastic Ability Test (CSAT) passed the National Assembly plenary session on the 10th. At its plenary session that afternoon, the Assembly passed the amendment to the Higher Education Act with 222 of the 222 members present voting in favor."
+                "x": "애비게일 스팬버거 주지사가 제안한 법안에 따르면, 버지니아주는 비상사태가 선포된 기간에 위험한 인공지능 모델의 컴퓨팅 파워를 제한하고, 명령을 거부하는 기업에 하루 $1 million 의 벌금을 부과할 수 있다."
               },
               {
                 "t": "p",
-                "x": "The bill was drafted to secure the fairness of college entrance exams as cheating with cutting-edge technology such as artificial intelligence (AI) has recently emerged as a social problem. At its core, the amendment voids the exam for serious cheating on the CSAT, university-administered exams and similar tests, and suspends eligibility for that exam for 10 years starting the following year."
+                "x": "민주당 소속 주지사는 이 조치를 법안 패키지의 일부로 공개했다. 패키지에는 기업이 개인 데이터를 이용해 임금을 낮추거나 가격을 올리는 행위를 금지하고, 기만적 딥페이크 피해자가 소송을 낼 수 있게 하며, 자사 도구가 아동 성착취물을 생성하는 AI 기업을 처벌하는 내용도 담겼다. 주지사실은 제안된 비상 권한을 국내에서 처음 있는 종류라고 설명했다."
               },
               {
                 "t": "p",
-                "x": "Serious cheating includes cheating with AI or electronic and communication devices, proxy test-taking, leaking exam questions in advance, and obtaining or using leaked questions. Merely carrying a prohibited item with communication functions voids the exam and suspends eligibility for 1 year. Other minor cheating only voids the exam in question."
+                "x": "스팬버거는 프런티어 모델 개발사가 새로운 안전·테스트·사고 보고 요건을 적용받게 된다고 말했다. 법안은 또 범죄를 쉽게 하려고 오픈 웨이트(open-weight) 모델의 안전장치를 제거하는 행위에 형사 처벌을 마련한다."
               },
               {
                 "t": "p",
-                "x": "The amendment also has the Minister of Education consolidate and manage a list of cheaters and notify and share it with each university. Universities must not allow those cheaters to apply for admission or enroll in the year they took the exam or during their suspension period."
-              },
-              {
-                "t": "p",
-                "x": "The amendment takes effect on the day it is promulgated. Provisions on eligibility suspension and on managing and sharing the cheater list apply to cheating caught on or after the 2027 CSAT exam date (November 19 this year). Agreed on by the ruling and opposition parties, the amendment went through the Assembly's Education Committee and Legislation and Judiciary Committee and was put to the plenary session the previous day."
+                "x": "러셋 페리(Russet Perry, D-Loudoun) 주 상원의원은 자신의 법안이 AI 생성(AI-generated) 아동 성착취물 제작으로 누구를 기소할 수 있는지 명확히 하고, 법무장관이 이미지당 최대 $1 million 의 민사 제재금을 청구할 수 있게 한다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIカンニング受験制限法\n国会本会議で可決",
-          "body": "AI利用など重大な不正行為者は、修能など大学入試の受験資格を10年間停止される。",
-          "mini_headline": "AIカンニング制限法が可決",
+          "headline": "バージニア州知事、\n危険AI抑える権限求める",
+          "body": "スパンバーガー氏の法案は、緊急事態時に危険なAIモデルの計算資源を制限可能にする。",
+          "mini_headline": "バージニア州、AI緊急権限を検討",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "スマート機器による不正行為の案内文［聯合ニュース資料写真］"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "アビゲイル・スパンバーガー(Abigail Spanberger)知事が2026年12月10日、アレクサンドリアのVirginia Tech先端コンピューティング研究所(Institute for Advanced Computing)で人工知能を規制する法案パッケージを発表する様子。(写真:バージニア州知事室提供)"
               },
               {
                 "t": "p",
-                "x": "大学修学能力試験（修能）など大学入試関連の試験で重大な不正行為をした受験生の受験資格を10年間停止する法案が、10日の国会本会議で可決された。国会はこの日午後の本会議で、同内容の高等教育法改正案を在席議員222人中賛成222人で可決した。"
+                "x": "アビゲイル・スパンバーガー知事が提案した法案のもとで、バージニア州は緊急事態の宣言中に危険な人工知能モデルの計算能力を制限し、命令に従わない企業に日額 $1 million の罰金を科すことができるようになる。"
               },
               {
                 "t": "p",
-                "x": "同法案は、最近人工知能（AI）など先端技術を用いた不正行為が社会問題となる中、大学入試の公正性を確保するために設けられた。改正案は、修能や大学別考査などで重大な不正行為をした場合、当該試験を無効とし、翌年から10年間、当該試験の受験資格を停止することを骨子とする。"
+                "x": "民主党の知事は、この措置を法案パッケージの一部として発表した。同パッケージは、企業が個人データを使って賃金を引き下げたり価格を引き上げたりすることを禁じ、欺瞞的なディープフェイクの被害者が提訴できるようにし、ツールが児童性的虐待コンテンツを生成するAI企業に罰則を科す内容も含む。知事室は、提案された緊急権限を国内で初めての種類のものだと説明した。"
               },
               {
                 "t": "p",
-                "x": "AIや電子・通信機器を用いた不正行為、替え玉受験、試験問題の事前流出、流出した試験問題の取得・利用などが重大な不正行為にあたる。通信機能のある持ち込み禁止物品を単に所持していた場合は、当該試験を無効とし、受験資格を1年間停止する。その他の軽微な不正行為は当該試験のみ無効とする。"
+                "x": "スパンバーガー氏によると、フロンティアモデルの開発者には新たな安全性、テスト、インシデント報告の要件が課される。法案はまた、犯罪を容易にする目的でオープンウェイト(open-weight)モデルから安全対策を取り除く行為に刑事罰を設ける。"
               },
               {
                 "t": "p",
-                "x": "改正案には、教育部長官が不正行為者の名簿を統合・管理し、各大学に通知・共有する内容も盛り込まれた。大学は、当該不正行為者が試験を受けた年および受験資格の停止期間中に、入学選考への出願や入学を認めてはならない。"
-              },
-              {
-                "t": "p",
-                "x": "改正案は公布日から施行される。受験資格の停止や不正行為者名簿の管理・共有などに関する規定は、2027学年度修能の実施日（今年11月19日）以降に摘発された不正行為から適用される。改正案は与野党の合意により、国会教育委員会と法制司法委員会を経て、前日に本会議に上程された。"
+                "x": "ラセット・ペリー(Russet Perry、D-Loudoun)州上院議員は、自身の法案が、AI生成(AI-generated)の児童性的虐待コンテンツを制作した場合に誰を起訴できるかを明確にし、司法長官が画像ごとに最大 $1 million の民事制裁金を求められるようにすると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI作弊禁考法案\n获国会全体会议通过",
-          "body": "利用AI等严重作弊者，将被暂停修能等大学入学考试的应考资格10年。",
-          "mini_headline": "AI作弊禁考法案通过",
+          "headline": "弗吉尼亚州长寻求权力\n遏制危险AI模型",
+          "body": "斯潘伯格的法案将允许弗吉尼亚在宣布紧急状态时限制危险AI模型的算力。",
+          "mini_headline": "弗吉尼亚考虑AI紧急权力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "智能设备作弊须知 [韩联社资料照片]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "州长Abigail Spanberger于2026年12月10日在亚历山大市Virginia Tech的高级计算研究所（Institute for Advanced Computing）宣布一揽子人工智能监管法案。（照片由弗吉尼亚州州长办公室提供）"
               },
               {
                 "t": "p",
-                "x": "一项对在大学修学能力考试（修能）等大学入学相关考试中有严重作弊行为的考生暂停应考资格10年的法案，于10日在国会全体会议上获得通过。国会当天下午在全体会议上以在席议员222人中222人赞成，通过了包含上述内容的《高等教育法》修正案。"
+                "x": "根据州长Abigail Spanberger提出的立法，弗吉尼亚州可在宣布紧急状态期间限制危险人工智能模型的算力，并对违抗命令的公司处以每天 $1 million 的罚款。"
               },
               {
                 "t": "p",
-                "x": "近来利用人工智能（AI）等尖端技术作弊成为社会问题，该法案旨在确保大学入学考试的公平性。修正案的核心内容是，在修能和各大学自主考试等中有严重作弊行为者，其该次考试无效，并自次年起10年内暂停其该类考试的应考资格。"
+                "x": "这位民主党州长将该措施作为一揽子立法的一部分公布，这些法案还将禁止企业利用个人数据压低工资或抬高价格，允许欺骗性深度伪造的受害者起诉，并处罚其工具生成儿童性虐待内容的AI公司。州长办公室称，拟议的紧急权力在全国尚属首创。"
               },
               {
                 "t": "p",
-                "x": "利用AI或电子、通信设备作弊，替考，提前泄露试题，以及获取、使用泄露试题等，均属于严重作弊行为。仅携带具有通信功能的违禁物品的，该次考试无效，并暂停应考资格1年。其他轻微作弊行为仅判定该次考试无效。"
+                "x": "Spanberger表示，前沿模型的开发者将面临新的安全、测试和事故报告要求。该立法还将对为便利犯罪而移除开放权重（open-weight）模型安全防护的行为设立刑事处罚。"
               },
               {
                 "t": "p",
-                "x": "修正案还规定，由教育部长官统一管理作弊者名单，并通报、共享给各大学。各大学不得允许相关作弊者在参加考试当年及应考资格暂停期间报考或入学。"
-              },
-              {
-                "t": "p",
-                "x": "修正案自公布之日起施行。有关暂停应考资格以及作弊者名单管理、共享等规定，适用于2027学年度修能实施日（今年11月19日）之后查获的作弊行为。该修正案经朝野协商一致，经国会教育委员会和法制司法委员会审议后，于前一天提交全体会议。"
+                "x": "州参议员Russet Perry（D-Loudoun）表示，她的法案将明确谁可因制作AI生成（AI-generated）的儿童性虐待内容而被起诉，并允许总检察长就每张图像寻求最高 $1 million 的民事罚款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El pleno aprueba vetar exámenes\na quien haga trampa con AI",
-          "body": "Quienes cometan fraudes graves, como usar AI, no podrán presentarse al examen de acceso universitario durante 10 años.",
-          "mini_headline": "Aprobada la ley contra trampas con AI",
+          "headline": "Gobernadora de Virginia pide\npoder para frenar AI peligrosa",
+          "body": "El plan de Spanberger permitiría a Virginia limitar el cómputo de modelos de AI peligrosos en una emergencia declarada.",
+          "mini_headline": "Virginia estudia poderes de emergencia sobre AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-                "cap": "Aviso sobre trampas con dispositivos inteligentes [Foto de archivo de Yonhap News]"
+                "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+                "cap": "La gobernadora Abigail Spanberger anuncia un paquete de proyectos de ley para regular la inteligencia artificial en el Institute for Advanced Computing de Virginia Tech, en Alexandria, el 10 de diciembre de 2026. (Foto cortesía de la Oficina del Gobernador de Virginia)"
               },
               {
                 "t": "p",
-                "x": "Un proyecto de ley que suspende durante 10 años el derecho a presentarse de los aspirantes que cometan fraudes graves en exámenes de acceso a la universidad, como el Examen de Aptitud Académica Universitaria (Suneung), fue aprobado el día 10 en el pleno de la Asamblea Nacional. En la sesión plenaria de esa tarde, la Asamblea aprobó la reforma de la Ley de Educación Superior con 222 votos a favor de los 222 diputados presentes."
+                "x": "Virginia podría restringir la potencia de cómputo de modelos de inteligencia artificial peligrosos durante un estado de emergencia declarado e imponer multas de $1 million al día a las empresas que desobedezcan una orden, según la legislación propuesta por la gobernadora Abigail Spanberger."
               },
               {
                 "t": "p",
-                "x": "La ley se elaboró para garantizar la equidad de los exámenes de acceso a la universidad, después de que las trampas con tecnologías avanzadas como la inteligencia artificial (AI) se convirtieran recientemente en un problema social. El eje de la reforma es que, ante un fraude grave en el Suneung o en las pruebas propias de cada universidad, se anula el examen y se suspende el derecho a presentarse a esa prueba durante 10 años a partir del año siguiente."
+                "x": "La gobernadora demócrata presentó la medida como parte de un paquete legislativo que también prohibiría a las empresas usar datos personales para bajar salarios o subir precios, permitiría demandar a las víctimas de deepfakes engañosos y sancionaría a las empresas de AI cuyas herramientas generen material de abuso sexual infantil. La oficina de la gobernadora describió los poderes de emergencia propuestos como los primeros de su tipo en el país."
               },
               {
                 "t": "p",
-                "x": "Se consideran fraude grave las trampas con AI o con dispositivos electrónicos y de comunicación, la suplantación en el examen, la filtración previa de preguntas y la obtención o el uso de preguntas filtradas. La simple posesión de objetos prohibidos con función de comunicación anula el examen y suspende el derecho a presentarse durante 1 año. Las demás faltas leves solo anulan el examen correspondiente."
+                "x": "Spanberger dijo que los desarrolladores de modelos de frontera afrontarían nuevos requisitos de seguridad, pruebas y notificación de incidentes. La legislación también establecería sanciones penales por eliminar las salvaguardas de modelos open-weight para facilitar delitos."
               },
               {
                 "t": "p",
-                "x": "La reforma también prevé que el ministro de Educación unifique y gestione la lista de infractores y la notifique y comparta con cada universidad. Las universidades no podrán permitir que esos infractores se presenten a sus procesos de admisión ni se matriculen en el año en que hicieron el examen ni durante el periodo de suspensión."
-              },
-              {
-                "t": "p",
-                "x": "La reforma entra en vigor el día de su promulgación. Las disposiciones sobre la suspensión del derecho a presentarse y la gestión e intercambio de la lista de infractores se aplican a los fraudes detectados a partir del día del Suneung del curso 2027 (19 de noviembre de este año). La reforma, pactada por el oficialismo y la oposición, pasó por la Comisión de Educación y la Comisión de Legislación y Justicia de la Asamblea y se sometió al pleno el día anterior."
+                "x": "La senadora Russet Perry, D-Loudoun, dijo que su proyecto aclararía quién puede ser procesado por producir material de abuso sexual infantil generado por AI (AI-generated), y permitiría al fiscal general pedir una sanción civil de hasta $1 million por imagen."
               }
             ]
           }

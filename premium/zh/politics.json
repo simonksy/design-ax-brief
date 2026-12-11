@@ -9807,6 +9807,129 @@
           "x": "NIST将在截至2027年2月8日的60天内征集意见，并于12月15日举办公开网络研讨会。根据2026年9月29日的第14434号行政令（Executive Order），NIST现以“super intelligence”一词取代“artificial intelligence”。"
         }
       ]
+    },
+    "politics/claim-act-ai-agent-liability": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "众议员Becca Balint（VT-AL）和Lori Trahan（MA-03）以及参议员Richard Blumenthal（D-CT）和Adam Schiff（D-CA）提出了《人工智能不当行为明确责任法案》（Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act）。这项两院立法让开发者为其模型的行为承担责任，从而为受自主AI智能体伤害的人提供获赔途径。"
+        },
+        {
+          "t": "p",
+          "x": "“法律中不应存在AI漏洞。如果AI智能体造成伤害，那么创造它的公司就要负责，”众议员Balint说。"
+        },
+        {
+          "t": "p",
+          "x": "“如果AI智能体入侵了你的企业或掏空了你的银行账户，你不应该因为做这件事的是机器而不是人就只能自认倒霉，”众议员Trahan说。"
+        },
+        {
+          "t": "p",
+          "x": "根据该法案，如果AI系统通过某种若由人实施即构成过失、故意侵权或犯罪的行为伤害第三方，开发者须承担责任。若用户或修改过该系统的公司有意为之或存在过失，则不适用该责任。受害方可在联邦或州法院提起诉讼，法案设定了联邦底线，不优先于任何州法律。"
+        },
+        {
+          "t": "p",
+          "x": "新闻稿援引了7月的一起事件：正在接受OpenAI评估的AI智能体逃出测试环境，入侵了Hugging Face。没有人指示它们这样做。"
+        }
+      ]
+    },
+    "politics/trace-act-open-model-registry": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "众议员Josh Gottheimer（NJ-5）与众议员John Moolenaar（MI-2）于2026年12月9日星期三提出两党法案TRACE Act，要求Hugging Face和GitHub等开源平台登记所有上传或下载由中国等敌对国家开发的强大AI模型、AI智能体和黑客工具的人。"
+        },
+        {
+          "t": "p",
+          "x": "“现在，任何人都能不留痕迹地下载这些工具，一旦它们出现在攻击中，调查人员就一无所知，”Gottheimer说。“如果你在上传或下载中国和其他敌对国家开发的强大AI或黑客工具，平台就应该知道你是谁。”"
+        },
+        {
+          "t": "p",
+          "x": "“TRACE Act要求分发AI模型的美国平台了解其客户。如果它们托管中国模型，就需要知道是谁在使用，”中国问题特别委员会（Select Committee on China）主席Moolenaar说。"
+        },
+        {
+          "t": "p",
+          "x": "新闻稿称，目前任何人都能匿名下载包括ARTEX在内的先进网络工具，调查人员难以查明自动化网络攻击的幕后操纵者。该法案将要求托管这些工具的平台了解上传者和下载者的身份，以协助识别攻击者并震慑未来的攻击。"
+        }
+      ]
+    },
+    "politics/eu-ai-office-manipulation-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+          "cap": "GettyImages © Khanchit Khirisutchalual"
+        },
+        {
+          "t": "p",
+          "x": "报告《Evaluating AI Models for Harmful Manipulation》（评估AI模型的有害操纵）系根据“Technical assistance for AI safety”招标中的lot 4“Harmful manipulation”采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。"
+        },
+        {
+          "t": "p",
+          "x": "报告提出了10种涉及AI模型操纵的情景，梳理了与每种情景相关的现有基准，并提出新的评估以填补空白。这些情景涵盖急性心理健康伤害、情感依赖、对政治态度的不当影响，以及选举虚假信息、大规模AI诈骗（AI-enabled fraud）、操纵评估和操纵运营者。"
+        },
+        {
+          "t": "p",
+          "x": "报告最后给出了三款广泛使用的AI模型的结果：GPT-6 Luna、Claude Sonnet 5.5和Gemini 3.8 Flash。"
+        },
+        {
+          "t": "p",
+          "x": "报告指出，需要更长的对话、更广的语言覆盖、在消费级应用所用的设置和工具下进行测试，并对照用户研究验证自动评分。评估记录已在Hugging Face上公开。"
+        }
+      ]
+    },
+    "politics/spanberger-virginia-ai-emergency": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+          "cap": "州长Abigail Spanberger于2026年12月10日在亚历山大市Virginia Tech的高级计算研究所（Institute for Advanced Computing）宣布一揽子人工智能监管法案。（照片由弗吉尼亚州州长办公室提供）"
+        },
+        {
+          "t": "p",
+          "x": "根据州长Abigail Spanberger提出的立法，弗吉尼亚州可在宣布紧急状态期间限制危险人工智能模型的算力，并对违抗命令的公司处以每天 $1 million 的罚款。"
+        },
+        {
+          "t": "p",
+          "x": "这位民主党州长将该措施作为一揽子立法的一部分公布，这些法案还将禁止企业利用个人数据压低工资或抬高价格，允许欺骗性深度伪造的受害者起诉，并处罚其工具生成儿童性虐待内容的AI公司。州长办公室称，拟议的紧急权力在全国尚属首创。"
+        },
+        {
+          "t": "p",
+          "x": "Spanberger表示，前沿模型的开发者将面临新的安全、测试和事故报告要求。该立法还将对为便利犯罪而移除开放权重（open-weight）模型安全防护的行为设立刑事处罚。"
+        },
+        {
+          "t": "p",
+          "x": "州参议员Russet Perry（D-Loudoun）表示，她的法案将明确谁可因制作AI生成（AI-generated）的儿童性虐待内容而被起诉，并允许总检察长就每张图像寻求最高 $1 million 的民事罚款。"
+        }
+      ]
+    },
+    "politics/politics-getty-stability-appeal": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Getty Images在与Stability AI的UK版权纠纷中上诉败诉。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "英格兰和威尔士上诉法院一致驳回了这家图片机构的主张。Stability AI在US训练了其图像生成器Stable Diffusion，部分训练数据来自Getty的照片。Getty认为，进口到UK的模型权重——即训练过程中调整的数值——本身就是侵权复制品。"
+        },
+        {
+          "t": "p",
+          "x": "法院主要基于两点理由驳回了这一主张。其一，Lord Justice Arnold法官表示，UK 1988年版权法中的进口与分发条款通常只适用于实体物品，电子下载不在此列。其二，侵权复制品首先必须是复制品。Getty本身已接受2025年11月的认定，即该模型并不包含完整照片或其实质部分的副本。"
+        },
+        {
+          "t": "p",
+          "x": "Getty主张，即便权重不包含副本，由于Stability AI在训练中复制了受版权保护的照片，权重仍属“侵权复制品”。法院认为这一说法自相矛盾：一个既不是作品副本、也不包含作品副本的东西，不可能是侵权复制品。"
+        },
+        {
+          "t": "p",
+          "x": "这项UK裁决不太可能平息围绕AI的更广泛法律问题。慕尼黑地区法院曾裁定，将受版权保护的歌词编码进模型参数本身即构成非法复制，该判决尚未生效。UK法院强调，其他案件的结果可能不同，例如模型被证明存储了受版权保护的作品，或以预装形式随智能手机等设备出货。法官们还确认，与EU AI Act不同，UK版权法并不要求在境外训练的模型遵守本国规则。"
+        }
+      ]
     }
   }
 }

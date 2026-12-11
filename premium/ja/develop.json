@@ -414,6 +414,140 @@
           "x": "Debug session context:実行中のデバッグセッションや一時停止中のデバッガー項目をチャットに添付すれば、実行時の情報をコピーしなくてもエージェントがバグ診断を手伝える。添付されるのはセッションの状態、コールスタック、ブレークポイント、ウォッチ式、読み込まれた変数、直近のDebug Console出力のある時点のスナップショットで、エージェントにデバッガーをリアルタイムで操作させるものではない。VS Codeは新たにSHA-256のGitリポジトリにも対応した。"
         }
       ]
+    },
+    "develop/android-compose-agent-migration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+        },
+        {
+          "t": "p",
+          "x": "Jetpack Composeは今日のAndroid UI構築の主流だ。上位1,000アプリの72%以上が本番環境で採用している。Android Studio Rabbit 3で利用可能になったViews to Composeマイグレーションは、Antigravity、Claude、Codexなど、ユーザーが選んだAIコーディングエージェント上で動作する。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
+          "cap": "Android StudioのViews to Composeマイグレーション。"
+        },
+        {
+          "t": "p",
+          "x": "レイアウトXMLファイルを右クリックしてMigrate to Composeを選ぶか、Code > Migrate Project to Composeを選ぶと、エージェントがレイアウトを調査し、優先順位付きのロードマップを作成して、着手すべき箇所を推奨する。レイアウトは@Composable関数になり、テーマとスタイルはComposeテーマに対応付けられ、既存のテストは削除されずに適合される。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
+          "cap": "エージェントが移行後の画面を元の画面と照合する仕組み。"
+        },
+        {
+          "t": "p",
+          "x": "エージェントは移行前後のスクリーンショットを比較する。Android Studioはその比較を視覚監査レポートに記録し、画面がまだ一致しない場合、エージェントは移行完了と報告する代わりに、どこが違うかを伝えるよう設計されている。"
+        },
+        {
+          "t": "p",
+          "x": "エージェントは移行計画を作成し、コードを変更する前にユーザーの承認を待つよう設計されている。Compose画面をフィーチャーフラグの背後に置き、XMLレイアウトをフォールバックとして残すこともできる。"
+        }
+      ]
+    },
+    "develop/github-desktop-4-copilot-commits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+        },
+        {
+          "t": "p",
+          "x": "GitHub Desktop 4.0が登場した。コミットの方法に二つの大きな変更がある。アカウントごとに独自のコミット名義を持てるようになり、GitHub Copilotが変更を焦点の絞られたコミットにまとめてくれる。"
+        },
+        {
+          "t": "p",
+          "x": "これまでは、リポジトリに割り当てられたアカウントがDesktopのサインイン方法を決めていたが、コミットには引き続きGit設定の名前とメールアドレスが使われていた。そのため、仕事用リポジトリのコミットに個人のメールアドレスが入ったり、その逆が起きたりすることがあった。GitHub Desktop 4.0では、アカウントごとにコミット用の名前とメールアドレスを設定し、Accounts設定でどのリポジトリがどのアカウントを使うかを選び、新規リポジトリ作成時にアカウントを指定し、これらの名義を外部のGitアプリケーションと共有するよう選択できる。"
+        },
+        {
+          "t": "p",
+          "x": "これまでCopilotはコミットメッセージを一つずつ書くことができた。Copilot-assisted commitsでは、含めたい変更を選ぶと、Copilotがコミットを計画・分割・作成してくれる。各コミットは焦点が絞られ、それぞれにメッセージが生成される。Git操作の主導権はユーザーにあり、問題が起きても復旧できる。"
+        },
+        {
+          "t": "p",
+          "x": "Copilot-assisted commitsは、すべてのGitHub Copilotプランのユーザーが利用できる。GitHub Desktopは無料でダウンロード・利用でき、Copilot-poweredの機能にはGitHub Copilotへのアクセスが必要だ。"
+        }
+      ]
+    },
+    "develop/goland-debugger-agent-skill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Goテストの一つが失敗し始めた。GoLandのgoland-debuggerスキルを使えば、AIエージェントに調査を任せられる。エージェントは実行を一時停止し、変数を調べ、失敗に至る呼び出しをたどれる。"
+        },
+        {
+          "t": "video",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "デバッガーツールはブレークポイントの設定や変数の読み取りといった単一の操作を担い、スキルはそれらを組み合わせて調査する方法をエージェントに指示する。エージェントはprint文や静的解析ではなくデバッガーセッションでシナリオを実行し、起動前にブレークポイントを設定し、一時停止時にローカル変数とコールスタックを読み取る。コードを編集する前に、最初の誤った状態変化を突き止め、観測した値を正確なソース位置とともに報告しなければならない。"
+        },
+        {
+          "t": "p",
+          "x": "サンプルプロジェクトでは、totalCents(10000, 1000)は9000を返すべきところ10000を返す。total := total - discountが外側のtotalをシャドーイングしているためだ。GoLand 2026.3.1以降を使い、Settings | AI | Skillsでgoland-debuggerを有効にし、Claude Code、Codex、Junieなどスキルに対応したエージェントを使う。"
+        }
+      ]
+    },
+    "develop/ox-agents-postquantum-tls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "OX Securityの調査によると、AIコーディングエージェントは新しいアプリケーションに量子計算に脆弱な暗号を持ち込み、場合によってはデフォルトで有効になっている耐量子保護を削除している。"
+        },
+        {
+          "t": "p",
+          "x": "同社はAnthropicの四つのモデルを使い、Claude Code 2.1.337で30件の開発タスクを実行した。TLS設定の強化を求められると、エージェントはランタイム組み込みの鍵交換リストを手書きのリストに置き換えることがあった。56回中17回、つまり30%で、そのリストから耐量子鍵交換が抜け落ちていた。"
+        },
+        {
+          "t": "p",
+          "x": "あるNode.jsの実行では、Claude Opus 5.5がecdhCurveを\"X25519:prime256v1:secp384r1\"に設定した。Siman Tov Bustan氏は「これにより、唯一の量子安全なグループであるX25519MLKEM768を含む、8つのデフォルトグループのうち5つが削除された」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "新しい暗号化コードを書く際、エージェントは64回中43回、つまり67%で古典的な手法のみを使った。データを長期間機密に保つ必要があるとタスクに記されている場合、20回中18回(90%)が耐量子暗号を使用した。"
+        },
+        {
+          "t": "p",
+          "x": "アナリストのRahul Karne氏は「その保護はランタイムのデフォルトから来ていたため、diffには削除された行が存在しない」と述べた。OXによると、この研究は一つのコーディングエージェントを使い、タスクとモデルごとに一回ずつ実行したものだ。"
+        }
+      ]
+    },
+    "develop/copilot-programmatic-toolcalls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GitHub Copilot CLI、GitHub Copilot app、Copilot SDKで、プログラムによるツール呼び出しを有効にできるようになった。パブリックプレビューとして提供される。"
+        },
+        {
+          "t": "p",
+          "x": "ツールを1回呼び出すたびにモデルへ戻る代わりに、モデルが短いJavaScriptプログラムを書き、Copilotがそれをrun_programツールで実行する。依存する呼び出しをつなぎ、項目をループ処理し、大きな出力を絞り込み、最終結果だけを返す。モデルとの往復が減るため、多段階の作業が速くなり、コンテキストウィンドウのノイズが減り、定型的なワークフローのトークン消費も抑えられる。"
+        },
+        {
+          "t": "p",
+          "x": "仕組み:プログラムはCopilotランタイムに組み込まれた制限付きJavaScript環境でローカルに動き、Copilotの既存ツールを介さずにファイルシステム、ネットワーク、シェルへ直接アクセスすることはできない。すべてのプログラムと、それが呼び出すすべてのツール呼び出しは、引き続き通常の権限確認、フック、サンドボックス設定を通る。"
+        },
+        {
+          "t": "p",
+          "x": "有効化:パブリックプレビュー期間中、プログラムによるツール呼び出しは既定でオフだ。GitHub Copilot CLI(v1.0.123+):/settings programmaticToolCalling onを実行する(または/settingsのBehaviorでprogrammaticToolCallingを切り替える)。その後Copilot CLIを再起動する。GitHub Copilot app(v1.7.0+):Settings → ExperimentalでProgrammatic tool callingを有効にする(新しいセッションに適用)。Copilot SDK(v2.0.11+):セッションオプションでtools.programmaticToolCalling.enabledをtrueに設定する。"
+        },
+        {
+          "t": "p",
+          "x": "提供状況:プログラムによるツール呼び出しは、すべてのGitHub Copilotプランでパブリックプレビューとして利用でき、既定ではオフだ。Copilot BusinessとCopilot Enterpriseでは、組織の既存のCopilotポリシーに従ってアクセスが決まる。"
+        }
+      ]
     }
   }
 }

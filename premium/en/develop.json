@@ -414,6 +414,140 @@
           "x": "Debug session context: attach a running debug session or paused debugger items to chat so an agent can help diagnose a bug without you copying runtime details. The attachment captures a point-in-time snapshot of the session state, call stack, breakpoints, watch expressions, loaded variables, and recent Debug Console output; it doesn't give the agent live debugger control. VS Code also now supports SHA-256 Git repositories."
         }
       ]
+    },
+    "develop/android-compose-agent-migration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+        },
+        {
+          "t": "p",
+          "x": "Jetpack Compose is how Android UI gets built today. More than 72% of the top 1,000 apps use it in production. Views to Compose migration, now available in Android Studio Rabbit 3, runs on the AI coding agent you choose, such as Antigravity, Claude, or Codex."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
+          "cap": "Views to Compose migration in Android Studio."
+        },
+        {
+          "t": "p",
+          "x": "Right-click a layout XML file and choose Migrate to Compose, or choose Code > Migrate Project to Compose: the agent surveys your layouts, builds a prioritized roadmap, and recommends where to start. Layouts become @Composable functions, themes and styles map to your Compose theme, and existing tests are adapted rather than deleted."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
+          "cap": "How the agent checks a migrated screen against the original."
+        },
+        {
+          "t": "p",
+          "x": "The agent compares screenshots from before and after the migration; Android Studio records the comparison in a visual audit report, and if the screens still don't match, the agent is designed to tell you what differs instead of reporting the migration as done."
+        },
+        {
+          "t": "p",
+          "x": "The agent writes a migration plan and is designed to wait for your approval before it changes your code. You can put the Compose screen behind a feature flag, with your XML layout kept as a fallback."
+        }
+      ]
+    },
+    "develop/github-desktop-4-copilot-commits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+        },
+        {
+          "t": "p",
+          "x": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you."
+        },
+        {
+          "t": "p",
+          "x": "Until now, a repository's assigned account decided how Desktop signed in, but your commits still used the name and email from your Git configuration, so a commit in a work repository could carry your personal email, or the reverse. In GitHub Desktop 4.0, you can set a commit name and email for each account, choose which repositories use an account from Accounts settings, pick an account when you create a new repository, and opt in to sharing these identities with external Git applications."
+        },
+        {
+          "t": "p",
+          "x": "Copilot has been able to write a commit message for one commit at a time. With Copilot-assisted commits, you select the changes you want to include and Copilot plans, splits, and creates the commits for you, each focused and with its own generated message. You stay in control of the Git operations, and you can recover if something goes wrong."
+        },
+        {
+          "t": "p",
+          "x": "Copilot-assisted commits are available to users on all GitHub Copilot plans. GitHub Desktop is free to download and use, and Copilot-powered features require access to GitHub Copilot."
+        }
+      ]
+    },
+    "develop/goland-debugger-agent-skill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+        },
+        {
+          "t": "p",
+          "x": "One of your Go tests has started failing. With GoLand’s goland-debugger skill, you can ask your AI agent to run the investigation. It can pause execution, inspect variables, and follow the calls that lead to the failure."
+        },
+        {
+          "t": "video",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "The debugger tools handle single actions such as setting a breakpoint or reading a variable; the skill instructs the agent how to combine them into an investigation. It runs the scenario in a debugger session instead of print statements or static analysis, sets a breakpoint before launch, and at the pause reads local variables and the call stack. Before editing any code, it must find the first incorrect state change and report the observed values with their exact source locations."
+        },
+        {
+          "t": "p",
+          "x": "In the sample project, totalCents(10000, 1000) should return 9000 but returns 10000: total := total - discount shadows the outer total. Use GoLand 2026.3.1 or later, enable goland-debugger in Settings | AI | Skills, and use an agent that supports skills, such as Claude Code, Codex, or Junie."
+        }
+      ]
+    },
+    "develop/ox-agents-postquantum-tls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "AI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security."
+        },
+        {
+          "t": "p",
+          "x": "The firm ran 30 development tasks through Claude Code 2.1.337 using four Anthropic models. When asked to harden TLS settings, the agents sometimes replaced the runtime's built-in key-exchange list with a hand-written one. In 17 of 56 runs, or 30%, those lists left out post-quantum key exchange."
+        },
+        {
+          "t": "p",
+          "x": "In one Node.js run, Claude Opus 5.5 set ecdhCurve to \"X25519:prime256v1:secp384r1\". \"This removed 5 of the 8 default groups, including X25519MLKEM768, the only quantum-safe one,\" Siman Tov Bustan said."
+        },
+        {
+          "t": "p",
+          "x": "Writing new encryption code, the agents used only classical methods in 43 of 64 runs, or 67%. When a task said data had to stay confidential for a long time, 18 of 20 runs (90%) used post-quantum cryptography."
+        },
+        {
+          "t": "p",
+          "x": "\"There's no deleted line for that protection in the diff because it came from the runtime defaults,\" said analyst Rahul Karne. OX said the study used one coding agent with one run per task and model."
+        }
+      ]
+    },
+    "develop/copilot-programmatic-toolcalls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview."
+        },
+        {
+          "t": "p",
+          "x": "Instead of returning to the model after every individual tool call, the model can write a short JavaScript program that Copilot runs through the run_program tool to chain dependent calls, loop over items, filter large outputs, and return only the final result. Fewer model round trips mean faster multi-step tasks, less noise in your context window, and lower token spend on predictable workflows."
+        },
+        {
+          "t": "p",
+          "x": "How it works: Programs run locally in a restricted JavaScript environment built into the Copilot runtime, with no direct access to your filesystem, network, or shell outside Copilot's existing tools. Every program and every tool call it invokes still goes through your normal permission prompts, hooks, and sandbox settings."
+        },
+        {
+          "t": "p",
+          "x": "Opt in: Programmatic tool calling is off by default during public preview. GitHub Copilot CLI (v1.0.123+): Run /settings programmaticToolCalling on (or toggle programmaticToolCalling under Behavior in /settings), then restart Copilot CLI. GitHub Copilot app (v1.7.0+): Enable Programmatic tool calling under Settings → Experimental (applies to new sessions). Copilot SDK (v2.0.11+): Set tools.programmaticToolCalling.enabled to true in your session options."
+        },
+        {
+          "t": "p",
+          "x": "Availability: Programmatic tool calling is available in public preview for all GitHub Copilot plans, off by default. On Copilot Business and Copilot Enterprise, access follows your organization's existing Copilot policies."
+        }
+      ]
     }
   }
 }

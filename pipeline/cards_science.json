@@ -1,275 +1,173 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "science",
   "cards": [
     {
-      "id": "alphafold-kinome-atlas",
+      "id": "science-brain-ei-lifespan",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AlphaFold가 그린\n세포 신호 배선도",
-      "body": "AlphaFold Kinome이 여섯 종의 키나아제 예측 1억5천만여 건을 내놨다.",
-      "mini_headline": "AlphaFold, 세포 신호를 지도로",
+      "headline": "딥러닝으로 본\n평생의 뇌 균형",
+      "body": "신경망이 적합 속도를 50-100x 높여 12,005명의 흥분-억제 균형을 그렸다.",
+      "mini_headline": "AI로 그린 평생의 뇌 균형",
       "tool": "Science",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Nature (Nature Methods)",
+      "url": "https://www.nature.com/articles/s41592-026-03294-5",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-          },
-          {
             "t": "p",
-            "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측하는 모델이다. EMBL-EBI와 함께 여섯 종에서 나온 키나아제 신호 예측 1억5천만 건 이상을 AlphaFold Database에 올린다."
-          },
-          {
-            "t": "p",
-            "x": "알려진 단백질 인산화 부위의 95% 이상은 어떤 키나아제가 스위치를 켜는지 아직 밝혀지지 않았다. 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 한꺼번에 3D로 다룬다."
-          },
-          {
-            "t": "video",
-            "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-          },
-          {
-            "t": "p",
-            "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험하자 알려진 키나아제가 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝으로는 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누며, Very Low 신뢰 부위에는 판단을 보류하라는 표시가 붙는다."
+            "x": "Nature Methods가 소개한 연구에서 심층 신경망 DELSSOME은 생물물리 뇌 회로 모델에 보통 필요한 반복 수치 적분을 대신한다. 방정식을 일일이 적분하지 않고, 주어진 매개변수 집합이 현실적인 뇌 동역학을 만들어 내는지 곧바로 예측하는 방식이다."
           },
           {
             "t": "img",
-            "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-            "cap": "부위 신뢰 점수가 높을수록 모델 정확도도 오른다."
+            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+            "cap": "Fig. 1: 인간의 생애에 따른 대뇌 피질 E/I 균형."
           },
           {
             "t": "p",
-            "x": "학습에는 인간과 생쥐 데이터만 썼지만 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올려놓았다. Francis Crick Institute의 Sir Paul Nurse 연구실 실험에서는 새로 예측된 Ark1 표적들이 키나아제를 끄고 몇 분 만에 인산 표지를 잃었다."
+            "x": "대규모 회로 모델 세 가지에 적용하자 모델이 현실적인지 판정하는 속도가 1,500-8,000x 빨라졌다. 진화 최적화 전략 안에서는 수치 적분과의 일치를 유지한 채 매개변수 추정이 50-100x 빨라졌다. 개인 단위 적합을 인구 규모로 돌릴 수 있게 된 셈이다."
           },
           {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-            "cap": "AlphaFold Kinome은 효모의 대표 신호 경로를 zero-shot으로 되살렸다."
+            "t": "p",
+            "x": "14개 데이터셋에서 모은 4.5세부터 98.4세까지 12,005명에 이를 적용해 대뇌 피질 흥분/억제 비율의 정상 생애 궤적을 얻었고, 성별 차이와 네트워크별 패턴도 확인했다. 이 내용은 Zeng, T. et al., Nat. Methods (2026)를 요약한 Research Briefing으로 2026년 12월 7일 공개됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AlphaFold Kinome maps\nthe cell's signalling wiring",
-          "body": "AlphaFold Kinome adds over 150 million kinase-substrate predictions across six species to the AlphaFold Database.",
-          "mini_headline": "AlphaFold maps cell signalling",
+          "headline": "Deep learning charts brain\nbalance across the lifespan",
+          "body": "A neural network fits brain-circuit models 50-100x faster, charting excitation-inhibition balance in 12,005 people.",
+          "mini_headline": "AI maps brain balance over life",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind introduced AlphaFold Kinome, a molecular biology model built on AlphaFold 3 that predicts how a cell's signaling enzymes — kinases, collectively the kinome — flip the molecular switches that coordinate its responses. With EMBL-EBI, it is releasing more than 150 million kinase signaling predictions across six species in the AlphaFold Database."
-              },
-              {
-                "t": "p",
-                "x": "For more than 95% of known protein phosphate sites, scientists still do not know which kinase flips the switch. The model treats the kinase, the full-length target protein and essential cofactors together in 3D."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "Tested against all 372 active human serine and threonine kinases, a known kinase typically appears in its top 12 predictions, versus the top 33 for wet-lab peptide screens. A site trust score sorts predictions into five tiers and flags Very Low trust sites for abstention."
+                "x": "Nature Methods highlights a study in which a deep neural network, DELSSOME, replaces the repeated numerical integration that biophysical brain-circuit models normally require. Instead of integrating the equations, it predicts directly whether a given parameter set produces realistic brain dynamics."
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "Model accuracy improves with higher site trust scores."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: Cortical E/I balance across the human lifespan."
               },
               {
                 "t": "p",
-                "x": "Trained only on human and mouse data, it placed the true kinase at a median rank of 4 across 109 fission yeast kinases. In Sir Paul Nurse's lab at the Francis Crick Institute, newly predicted Ark1 targets lost their phosphate tags within minutes of the kinase being switched off."
+                "x": "Across three large-scale circuit models the method reports a 1,500-8,000x speedup in judging model realism, and inside an evolutionary optimization strategy it estimates parameters 50-100x faster without losing agreement with numerical integration. That makes individual-level fitting practical at population scale."
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot."
+                "t": "p",
+                "x": "Applied to 12,005 people aged 4.5 to 98.4 years from 14 datasets, the approach yields normative lifespan trajectories of the cortical excitation/inhibition ratio, revealing sex differences and network-specific patterns. Published 7 December 2026 as a Research Briefing summarizing Zeng, T. et al., Nat. Methods (2026)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AlphaFold가 그린\n세포 신호 배선도",
-          "body": "AlphaFold Kinome이 여섯 종의 키나아제 예측 1억5천만여 건을 내놨다.",
-          "mini_headline": "AlphaFold, 세포 신호를 지도로",
+          "headline": "딥러닝으로 본\n평생의 뇌 균형",
+          "body": "신경망이 적합 속도를 50-100x 높여 12,005명의 흥분-억제 균형을 그렸다.",
+          "mini_headline": "AI로 그린 평생의 뇌 균형",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측하는 모델이다. EMBL-EBI와 함께 여섯 종에서 나온 키나아제 신호 예측 1억5천만 건 이상을 AlphaFold Database에 올린다."
-              },
-              {
-                "t": "p",
-                "x": "알려진 단백질 인산화 부위의 95% 이상은 어떤 키나아제가 스위치를 켜는지 아직 밝혀지지 않았다. 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 한꺼번에 3D로 다룬다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험하자 알려진 키나아제가 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝으로는 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누며, Very Low 신뢰 부위에는 판단을 보류하라는 표시가 붙는다."
+                "x": "Nature Methods가 소개한 연구에서 심층 신경망 DELSSOME은 생물물리 뇌 회로 모델에 보통 필요한 반복 수치 적분을 대신한다. 방정식을 일일이 적분하지 않고, 주어진 매개변수 집합이 현실적인 뇌 동역학을 만들어 내는지 곧바로 예측하는 방식이다."
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "부위 신뢰 점수가 높을수록 모델 정확도도 오른다."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: 인간의 생애에 따른 대뇌 피질 E/I 균형."
               },
               {
                 "t": "p",
-                "x": "학습에는 인간과 생쥐 데이터만 썼지만 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올려놓았다. Francis Crick Institute의 Sir Paul Nurse 연구실 실험에서는 새로 예측된 Ark1 표적들이 키나아제를 끄고 몇 분 만에 인산 표지를 잃었다."
+                "x": "대규모 회로 모델 세 가지에 적용하자 모델이 현실적인지 판정하는 속도가 1,500-8,000x 빨라졌다. 진화 최적화 전략 안에서는 수치 적분과의 일치를 유지한 채 매개변수 추정이 50-100x 빨라졌다. 개인 단위 적합을 인구 규모로 돌릴 수 있게 된 셈이다."
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome은 효모의 대표 신호 경로를 zero-shot으로 되살렸다."
+                "t": "p",
+                "x": "14개 데이터셋에서 모은 4.5세부터 98.4세까지 12,005명에 이를 적용해 대뇌 피질 흥분/억제 비율의 정상 생애 궤적을 얻었고, 성별 차이와 네트워크별 패턴도 확인했다. 이 내용은 Zeng, T. et al., Nat. Methods (2026)를 요약한 Research Briefing으로 2026년 12월 7일 공개됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AlphaFoldが描く\n細胞の信号配線図",
-          "body": "AlphaFold Kinomeが六つの生物種で1億5千万件超のキナーゼ予測を加えた。",
-          "mini_headline": "AlphaFold、細胞シグナルを地図化",
+          "headline": "深層学習が描く\n生涯の脳バランス",
+          "body": "ニューラルネットが50-100x 速く適合し、12,005人の興奮抑制バランスを描いた。",
+          "mini_headline": "AIが生涯の脳バランスを地図化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMindは、AlphaFold 3を基盤とする分子生物学モデルAlphaFold Kinomeを発表した。細胞のシグナル伝達酵素であるキナーゼ(総称kinome)が、細胞の応答を調整する分子スイッチをどう切り替えるかを予測する。EMBL-EBIと共同で、六つの生物種にわたる1億5千万件超のキナーゼシグナル予測をAlphaFold Databaseで公開する。"
-              },
-              {
-                "t": "p",
-                "x": "既知のタンパク質リン酸化部位の95%超について、どのキナーゼがスイッチを入れるのか、科学者はまだ分かっていない。モデルはキナーゼ、全長の標的タンパク質、必須の補因子を3Dでまとめて扱う。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "活性を持つヒトのセリン・スレオニンキナーゼ372種すべてで検証したところ、既知のキナーゼは通常、予測の上位12位以内に現れた。ウェットラボのペプチドスクリーニングでは上位33位だった。部位信頼スコアは予測を五段階に分け、Very Lowの部位には判断保留の印を付ける。"
+                "x": "Nature Methodsは、生物物理的な脳回路モデルが通常必要とする反復的な数値積分を、深層ニューラルネットワークDELSSOMEが置き換える研究を紹介した。方程式を積分する代わりに、与えられたパラメータ集合が現実的な脳のダイナミクスを生むかどうかを直接予測する。"
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "部位信頼スコアが高いほどモデルの精度は上がる。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: ヒトの生涯にわたる皮質のE/Iバランス。"
               },
               {
                 "t": "p",
-                "x": "ヒトとマウスのデータだけで学習したにもかかわらず、分裂酵母のキナーゼ109種で真のキナーゼを中央値4位に置いた。Francis Crick InstituteのSir Paul Nurse研究室では、新たに予測されたArk1の標的が、キナーゼを停止して数分以内にリン酸タグを失った。"
+                "x": "三つの大規模回路モデルで、モデルの現実性を判定する速度は1,500-8,000x 向上し、進化的最適化戦略の内部では数値積分との一致を損なわずにパラメータを50-100x 速く推定した。これにより個人単位の当てはめが集団規模で現実的になる。"
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
+                "t": "p",
+                "x": "14のデータセットから集めた4.5歳から98.4歳までの12,005人に適用し、皮質の興奮/抑制比の標準的な生涯軌跡を得て、性差とネットワークごとの傾向が明らかになった。2026年12月7日、Zeng, T. et al., Nat. Methods (2026)をまとめたResearch Briefingとして公開された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AlphaFold绘出\n细胞信号线路图",
-          "body": "AlphaFold Kinome新增六个物种逾1.5亿条激酶预测。",
-          "mini_headline": "AlphaFold绘制细胞信号图谱",
+          "headline": "深度学习绘出\n一生的脑平衡",
+          "body": "神经网络以50-100x 的速度拟合脑回路模型,绘出12,005人的兴奋-抑制平衡。",
+          "mini_headline": "AI绘制一生的脑平衡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind发布了基于AlphaFold 3的分子生物学模型AlphaFold Kinome,用于预测细胞的信号酶——激酶,统称kinome——如何拨动协调细胞反应的分子开关。它与EMBL-EBI合作,在AlphaFold Database中发布涵盖六个物种、超过1.5亿条的激酶信号预测。"
-              },
-              {
-                "t": "p",
-                "x": "在已知的蛋白质磷酸化位点中,超过95%仍不清楚是哪种激酶拨动了开关。该模型以3D方式同时处理激酶、全长靶蛋白和必需辅因子。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "在全部372种活性人类丝氨酸和苏氨酸激酶上测试时,已知激酶通常出现在其前12位预测中,而湿实验肽筛选为前33位。位点可信度评分将预测分为五档,并将Very Low可信度位点标记为放弃判断。"
+                "x": "Nature Methods介绍了一项研究:深度神经网络DELSSOME取代了生物物理脑回路模型通常所需的反复数值积分。它不再求解方程,而是直接预测给定的参数组合能否产生真实的脑动力学。"
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "位点可信度评分越高,模型准确度越高。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: 人类全生命周期的皮层E/I平衡。"
               },
               {
                 "t": "p",
-                "x": "仅用人类和小鼠数据训练,它在109种裂殖酵母激酶中将真实激酶排在中位数第4位。在Francis Crick Institute的Sir Paul Nurse实验室,新预测的Ark1靶标在该激酶被关闭后几分钟内就失去了磷酸标记。"
+                "x": "在三个大规模回路模型上,该方法把判断模型真实性的速度提高了1,500-8,000x ,在进化优化策略中把参数估计加快50-100x ,而与数值积分的一致性未受影响。个体层面的拟合因此可在人群规模上实现。"
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
+                "t": "p",
+                "x": "将方法应用于来自14个数据集、年龄4.5至98.4岁的12,005人,得到皮层兴奋/抑制比的生命周期常模轨迹,并揭示性别差异与各网络的不同模式。该文于2026年12月7日作为Research Briefing发表,总结了Zeng, T. et al., Nat. Methods (2026)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AlphaFold Kinome traza\nel cableado de la señal celular",
-          "body": "AlphaFold Kinome añade más de 150 millones de predicciones cinasa-sustrato de seis especies a la AlphaFold Database.",
-          "mini_headline": "AlphaFold mapea la señalización celular",
+          "headline": "Aprendizaje profundo traza el\nequilibrio cerebral de por vida",
+          "body": "Una red neuronal ajusta modelos cerebrales 50-100x más rápido y mapea la excitación-inhibición en 12,005 personas.",
+          "mini_headline": "La AI mapea el equilibrio cerebral de por vida",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind presentó AlphaFold Kinome, un modelo de biología molecular basado en AlphaFold 3 que predice cómo las enzimas de señalización de la célula —las cinasas, que en conjunto forman el kinome— accionan los interruptores moleculares que coordinan sus respuestas. Junto con EMBL-EBI, publica en la AlphaFold Database más de 150 millones de predicciones de señalización de cinasas en seis especies."
-              },
-              {
-                "t": "p",
-                "x": "En más del 95% de los sitios de fosfato conocidos en proteínas, los científicos aún no saben qué cinasa acciona el interruptor. El modelo trata en 3D, de forma conjunta, la cinasa, la proteína diana completa y los cofactores esenciales."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "Evaluado con las 372 cinasas humanas de serina y treonina activas, una cinasa conocida suele aparecer entre sus 12 primeras predicciones, frente a las 33 primeras en los cribados de péptidos de laboratorio húmedo. Una puntuación de confianza por sitio clasifica las predicciones en cinco niveles y marca los sitios de confianza Very Low para abstenerse."
+                "x": "Nature Methods destaca un estudio en el que una red neuronal profunda, DELSSOME, sustituye la integración numérica repetida que suelen requerir los modelos biofísicos de circuitos cerebrales. En lugar de integrar las ecuaciones, predice directamente si un conjunto de parámetros produce dinámicas cerebrales realistas."
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "La precisión del modelo mejora cuanto más alta es la puntuación de confianza por sitio."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: equilibrio E/I cortical a lo largo de la vida humana."
               },
               {
                 "t": "p",
-                "x": "Entrenado solo con datos de humanos y ratones, situó la cinasa verdadera en una posición mediana de 4 entre 109 cinasas de levadura de fisión. En el laboratorio de Sir Paul Nurse en el Francis Crick Institute, las dianas de Ark1 recién predichas perdieron sus marcas de fosfato a los pocos minutos de desactivar la cinasa."
+                "x": "En tres modelos de circuitos a gran escala, el método logra una aceleración de 1,500-8,000x al juzgar el realismo del modelo y, dentro de una estrategia de optimización evolutiva, estima parámetros 50-100x más rápido sin perder coincidencia con la integración numérica. Eso hace viable el ajuste individual a escala poblacional."
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
+                "t": "p",
+                "x": "Aplicado a 12,005 personas de 4.5 a 98.4 años procedentes de 14 conjuntos de datos, el enfoque ofrece trayectorias normativas de por vida de la razón excitación/inhibición cortical y revela diferencias por sexo y patrones propios de cada red. Se publicó el 7 de diciembre de 2026 como Research Briefing que resume a Zeng, T. et al., Nat. Methods (2026)."
               }
             ]
           }
@@ -277,177 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AlphaFold가 그린\n세포 신호 배선도",
-          "body": "AlphaFold Kinome이 여섯 종 키나아제 예측 1억5천만여 건을 더했다.",
-          "mini_headline": "AlphaFold, 세포 신호를 지도로",
+          "headline": "딥러닝이 그려낸\n생애 전반 뇌 균형",
+          "body": "신경망이 50-100x 빠른 적합으로 12,005명의 흥분-억제 균형을 그렸다.",
+          "mini_headline": "AI가 그린 평생의 뇌 균형",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포의 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측한다. EMBL-EBI와 함께 여섯 종에 걸친 1억5천만 건 이상의 키나아제 신호 예측을 AlphaFold Database에 공개한다."
-              },
-              {
-                "t": "p",
-                "x": "알려진 단백질 인산화 부위의 95% 이상에서 어떤 키나아제가 스위치를 켜는지 과학자들은 아직 모른다. 이 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 3D로 함께 다룬다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험한 결과, 알려진 키나아제는 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝은 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누고, Very Low 신뢰 부위는 판단을 보류하도록 표시한다."
+                "x": "Nature Methods는 생물물리 뇌 회로 모델이 보통 필요로 하는 반복 수치 적분을 심층 신경망 DELSSOME이 대신하는 연구를 소개했다. 방정식을 적분하는 대신, 주어진 매개변수 집합이 현실적인 뇌 동역학을 만드는지 직접 예측한다."
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "부위 신뢰 점수가 높을수록 모델 정확도가 올라간다."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: 인간 생애에 걸친 대뇌 피질 E/I 균형."
               },
               {
                 "t": "p",
-                "x": "인간과 생쥐 데이터로만 학습했는데도 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올렸다. Francis Crick Institute의 Sir Paul Nurse 연구실에서는 새로 예측된 Ark1 표적들이 키나아제를 끈 지 몇 분 만에 인산 표지를 잃었다."
+                "x": "대규모 회로 모델 세 가지에서 이 방법은 모델의 현실성을 판정하는 속도를 1,500-8,000x 끌어올렸고, 진화 최적화 전략 안에서는 수치 적분과의 일치를 잃지 않으면서 매개변수를 50-100x 빠르게 추정했다. 덕분에 개인 수준의 적합을 인구 규모로 수행할 수 있다."
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome은 효모의 대표적 신호 경로를 zero-shot으로 복원했다."
+                "t": "p",
+                "x": "14개 데이터셋에서 모은 4.5세부터 98.4세까지 12,005명에 적용해 대뇌 피질 흥분/억제 비율의 정상 생애 궤적을 얻었고, 성별 차이와 네트워크별 패턴이 드러났다. 2026년 12월 7일 Zeng, T. et al., Nat. Methods (2026)를 요약한 Research Briefing으로 공개됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AlphaFoldが描く\n細胞の信号配線図",
-          "body": "AlphaFold Kinomeが六つの生物種で1億5千万件超のキナーゼ予測を加えた。",
-          "mini_headline": "AlphaFold、細胞シグナルを地図化",
+          "headline": "深層学習が描く\n生涯の脳バランス",
+          "body": "ニューラルネットが50-100x 速く適合し、12,005人の興奮抑制バランスを描いた。",
+          "mini_headline": "AIが生涯の脳バランスを地図化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMindは、AlphaFold 3を基盤とする分子生物学モデルAlphaFold Kinomeを発表した。細胞のシグナル伝達酵素であるキナーゼ(総称kinome)が、細胞の応答を調整する分子スイッチをどう切り替えるかを予測する。EMBL-EBIと共同で、六つの生物種にわたる1億5千万件超のキナーゼシグナル予測をAlphaFold Databaseで公開する。"
-              },
-              {
-                "t": "p",
-                "x": "既知のタンパク質リン酸化部位の95%超について、どのキナーゼがスイッチを入れるのか、科学者はまだ分かっていない。モデルはキナーゼ、全長の標的タンパク質、必須の補因子を3Dでまとめて扱う。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "活性を持つヒトのセリン・スレオニンキナーゼ372種すべてで検証したところ、既知のキナーゼは通常、予測の上位12位以内に現れた。ウェットラボのペプチドスクリーニングでは上位33位だった。部位信頼スコアは予測を五段階に分け、Very Lowの部位には判断保留の印を付ける。"
+                "x": "Nature Methodsは、生物物理的な脳回路モデルが通常必要とする反復的な数値積分を、深層ニューラルネットワークDELSSOMEが置き換える研究を紹介した。方程式を積分する代わりに、与えられたパラメータ集合が現実的な脳のダイナミクスを生むかどうかを直接予測する。"
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "部位信頼スコアが高いほどモデルの精度は上がる。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: ヒトの生涯にわたる皮質のE/Iバランス。"
               },
               {
                 "t": "p",
-                "x": "ヒトとマウスのデータだけで学習したにもかかわらず、分裂酵母のキナーゼ109種で真のキナーゼを中央値4位に置いた。Francis Crick InstituteのSir Paul Nurse研究室では、新たに予測されたArk1の標的が、キナーゼを停止して数分以内にリン酸タグを失った。"
+                "x": "三つの大規模回路モデルで、モデルの現実性を判定する速度は1,500-8,000x 向上し、進化的最適化戦略の内部では数値積分との一致を損なわずにパラメータを50-100x 速く推定した。これにより個人単位の当てはめが集団規模で現実的になる。"
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
+                "t": "p",
+                "x": "14のデータセットから集めた4.5歳から98.4歳までの12,005人に適用し、皮質の興奮/抑制比の標準的な生涯軌跡を得て、性差とネットワークごとの傾向が明らかになった。2026年12月7日、Zeng, T. et al., Nat. Methods (2026)をまとめたResearch Briefingとして公開された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AlphaFold绘出\n细胞信号线路图",
-          "body": "AlphaFold Kinome新增六个物种逾1.5亿条激酶预测。",
-          "mini_headline": "AlphaFold绘制细胞信号图谱",
+          "headline": "深度学习绘出\n一生的脑平衡",
+          "body": "神经网络以50-100x 的速度拟合脑回路模型,绘出12,005人的兴奋-抑制平衡。",
+          "mini_headline": "AI绘制一生的脑平衡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind发布了基于AlphaFold 3的分子生物学模型AlphaFold Kinome,用于预测细胞的信号酶——激酶,统称kinome——如何拨动协调细胞反应的分子开关。它与EMBL-EBI合作,在AlphaFold Database中发布涵盖六个物种、超过1.5亿条的激酶信号预测。"
-              },
-              {
-                "t": "p",
-                "x": "在已知的蛋白质磷酸化位点中,超过95%仍不清楚是哪种激酶拨动了开关。该模型以3D方式同时处理激酶、全长靶蛋白和必需辅因子。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "在全部372种活性人类丝氨酸和苏氨酸激酶上测试时,已知激酶通常出现在其前12位预测中,而湿实验肽筛选为前33位。位点可信度评分将预测分为五档,并将Very Low可信度位点标记为放弃判断。"
+                "x": "Nature Methods介绍了一项研究:深度神经网络DELSSOME取代了生物物理脑回路模型通常所需的反复数值积分。它不再求解方程,而是直接预测给定的参数组合能否产生真实的脑动力学。"
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "位点可信度评分越高,模型准确度越高。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: 人类全生命周期的皮层E/I平衡。"
               },
               {
                 "t": "p",
-                "x": "仅用人类和小鼠数据训练,它在109种裂殖酵母激酶中将真实激酶排在中位数第4位。在Francis Crick Institute的Sir Paul Nurse实验室,新预测的Ark1靶标在该激酶被关闭后几分钟内就失去了磷酸标记。"
+                "x": "在三个大规模回路模型上,该方法把判断模型真实性的速度提高了1,500-8,000x ,在进化优化策略中把参数估计加快50-100x ,而与数值积分的一致性未受影响。个体层面的拟合因此可在人群规模上实现。"
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
+                "t": "p",
+                "x": "将方法应用于来自14个数据集、年龄4.5至98.4岁的12,005人,得到皮层兴奋/抑制比的生命周期常模轨迹,并揭示性别差异与各网络的不同模式。该文于2026年12月7日作为Research Briefing发表,总结了Zeng, T. et al., Nat. Methods (2026)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AlphaFold Kinome traza\nel cableado de la señal celular",
-          "body": "AlphaFold Kinome añade más de 150 millones de predicciones cinasa-sustrato de seis especies a la AlphaFold Database.",
-          "mini_headline": "AlphaFold mapea la señalización celular",
+          "headline": "Aprendizaje profundo traza el\nequilibrio cerebral de por vida",
+          "body": "Una red neuronal ajusta modelos cerebrales 50-100x más rápido y mapea la excitación-inhibición en 12,005 personas.",
+          "mini_headline": "La AI mapea el equilibrio cerebral de por vida",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
-              },
-              {
                 "t": "p",
-                "x": "Google DeepMind presentó AlphaFold Kinome, un modelo de biología molecular basado en AlphaFold 3 que predice cómo las enzimas de señalización de la célula —las cinasas, que en conjunto forman el kinome— accionan los interruptores moleculares que coordinan sus respuestas. Junto con EMBL-EBI, publica en la AlphaFold Database más de 150 millones de predicciones de señalización de cinasas en seis especies."
-              },
-              {
-                "t": "p",
-                "x": "En más del 95% de los sitios de fosfato conocidos en proteínas, los científicos aún no saben qué cinasa acciona el interruptor. El modelo trata en 3D, de forma conjunta, la cinasa, la proteína diana completa y los cofactores esenciales."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
-              },
-              {
-                "t": "p",
-                "x": "Evaluado con las 372 cinasas humanas de serina y treonina activas, una cinasa conocida suele aparecer entre sus 12 primeras predicciones, frente a las 33 primeras en los cribados de péptidos de laboratorio húmedo. Una puntuación de confianza por sitio clasifica las predicciones en cinco niveles y marca los sitios de confianza Very Low para abstenerse."
+                "x": "Nature Methods destaca un estudio en el que una red neuronal profunda, DELSSOME, sustituye la integración numérica repetida que suelen requerir los modelos biofísicos de circuitos cerebrales. En lugar de integrar las ecuaciones, predice directamente si un conjunto de parámetros produce dinámicas cerebrales realistas."
               },
               {
                 "t": "img",
-                "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
-                "cap": "La precisión del modelo mejora cuanto más alta es la puntuación de confianza por sitio."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+                "cap": "Fig. 1: equilibrio E/I cortical a lo largo de la vida humana."
               },
               {
                 "t": "p",
-                "x": "Entrenado solo con datos de humanos y ratones, situó la cinasa verdadera en una posición mediana de 4 entre 109 cinasas de levadura de fisión. En el laboratorio de Sir Paul Nurse en el Francis Crick Institute, las dianas de Ark1 recién predichas perdieron sus marcas de fosfato a los pocos minutos de desactivar la cinasa."
+                "x": "En tres modelos de circuitos a gran escala, el método logra una aceleración de 1,500-8,000x al juzgar el realismo del modelo y, dentro de una estrategia de optimización evolutiva, estima parámetros 50-100x más rápido sin perder coincidencia con la integración numérica. Eso hace viable el ajuste individual a escala poblacional."
               },
               {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-                "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
+                "t": "p",
+                "x": "Aplicado a 12,005 personas de 4.5 a 98.4 años procedentes de 14 conjuntos de datos, el enfoque ofrece trayectorias normativas de por vida de la razón excitación/inhibición cortical y revela diferencias por sexo y patrones propios de cada red. Se publicó el 7 de diciembre de 2026 como Research Briefing que resume a Zeng, T. et al., Nat. Methods (2026)."
               }
             ]
           }
@@ -455,15 +285,15 @@
       }
     },
     {
-      "id": "google-wmo-flood-pilot",
+      "id": "deepenso-two-year",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google·WMO,\n지역 홍수 예보 시험",
-      "body": "국가 유량 자료를 넣자 Google 모델 KGE가 0.57에서 0.73으로 올랐다.",
-      "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
+      "headline": "El Niño를 두 해\n앞서 본 DeepENSO",
+      "body": "DeepENSO는 3D 해수온에 물리를 얹어 ENSO를 두 해 앞서 내다본다.",
+      "mini_headline": "AI가 El Niño를 두 해 앞서 예보",
       "tool": "Science",
-      "source": "Google Research",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "source": "Science Advances",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aej4669",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -471,185 +301,125 @@
         "blocks": [
           {
             "t": "p",
-            "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam) 국가 기관들과 손잡고 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 검증했다. 파트너들이 하천 관측소 279곳의 과거 유량 기록을 내줬다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-            "cap": "글로벌 모델 학습에 쓴 공개 하천 관측소 약 15,000곳과 WMO 시범 지역 네 곳."
+            "x": "Science Advances에 실린 DeepENSO는 열대 해양의 3차원 수온 분포를 예측하는 딥러닝 모델로, 확장 비선형 재충전 진동자(extended nonlinear recharge oscillator, XRO)의 물리를 함께 담았다. 여러 해 앞을 내다보는 ENSO 예측은 봄 예측 장벽(spring predictability barriers, SPBs)을 여러 번 넘어야 해서 유독 까다로웠다."
           },
           {
             "t": "p",
-            "x": "모델은 전 세계 공개 유역 약 15,000곳으로 학습한 LSTM 신경망이다. 국가 유량 기록을 넣자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 뛰었다. 같은 하천망 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차를 72%(KGE)에서 89%(NSE)까지 메웠다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-            "cap": "파트너 관측소별 0-day KGE 성능 분포."
+            "x": "저자들에 따르면 리드타임 24-26개월에서도 유효한 ENSO 예보가 나왔다. 1982년부터 2025년까지 모든 초기화 계절에서 SPBs를 두 번 넘었고, 상층 해양 수온의 3D 변화도 정확히 재현했다. 해역 간 결합까지 반영해 열대 북대서양 변동(14개월), Atlantic Nino(6개월), Indian Ocean Dipole(8개월)도 길게 내다본다."
           },
           {
             "t": "p",
-            "x": "체코(Czechia)에서는 리드타임 0–1일 구간에서 CHMI의 현지 운영 모델이 Google의 관측소 기반 모델을 앞섰고 7일째에는 둘이 비슷했다. Google은 파트너 의견을 받아들여 수문학 프레임워크를 오픈소스로 풀었다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 함께하는 WMO 후속 시범 사업으로 이어졌다."
+            "x": "2026년 El Nino 상태가 발달하는 과정도 두 해 전에 미리 맞혔다. 논문은 Li, Fedorov, Kim 등, Sci. Adv.(2026년 12월 11일), doi 10.1126/sciadv.aej4669."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google and WMO pilot\nlocal flood forecasts",
-          "body": "Adding national streamflow data to Google's global flood model raised median KGE from 0.57 to 0.73 in four countries.",
-          "mini_headline": "Google, WMO pilot flood forecasts",
+          "headline": "DeepENSO forecasts El Niño\ntwo years in advance",
+          "body": "DeepENSO, a physics-constrained model of 3D ocean temperatures, forecasts ENSO two years ahead past spring barriers.",
+          "mini_headline": "AI forecasts El Niño two years out",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Over the past three years, Google partnered with the World Meteorological Organization and national agencies in Czechia, Nigeria, Uruguay and Viet Nam to evaluate global machine learning flood forecasts in operational settings. The partners shared historical streamflow records from 279 river gauges."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "Roughly 15,000 public river gauges used to train the global model, and the four WMO pilot regions."
+                "x": "Science Advances reports DeepENSO, a deep learning model that predicts three-dimensional temperature fields in the tropical oceans while incorporating the physics of the extended nonlinear recharge oscillator (XRO). Multiyear ENSO prediction has stayed hard mainly because forecasts must cross several spring predictability barriers (SPBs)."
               },
               {
                 "t": "p",
-                "x": "The model is an LSTM neural network trained on roughly 15,000 public watersheds worldwide. Adding national streamflow records raised median Kling-Gupta Efficiency (KGE) from 0.57 to 0.73 and Nash-Sutcliffe Efficiency from 0.51 to 0.64. Training on gauges along the same river networks recovered 72% (KGE) to 89% (NSE) of the skill gap between gauged and ungauged watersheds."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "0-day KGE skill distributions across partner gauges."
+                "x": "The authors report skillful ENSO forecasts at lead times of 24 to 26 months, crossing SPBs twice for every initialization season between 1982 and 2025, and accurate 3D evolution of upper-ocean temperature. By representing interbasin coupling, the model also gives long-lead forecasts of tropical North Atlantic variability (14 months), the Atlantic Nino (6 months) and the Indian Ocean Dipole (8 months)."
               },
               {
                 "t": "p",
-                "x": "In Czechia, CHMI's local operational model outperformed Google's gauged model at lead times of 0–1 days; at day 7 the two were comparable. Partner feedback led Google to open-source its hydrology framework, and the lessons shaped WMO's follow-on pilot with seven modeling centers and 14 national agencies."
+                "x": "It forecast the development of El Nino conditions in 2026 two years in advance. Paper: Li, Fedorov, Kim and colleagues, Sci. Adv. (11 December 2026), doi 10.1126/sciadv.aej4669."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google·WMO,\n지역 홍수 예보 시험",
-          "body": "국가 유량 자료를 넣자 Google 모델 KGE가 0.57에서 0.73으로 올랐다.",
-          "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
+          "headline": "El Niño를 두 해\n앞서 본 DeepENSO",
+          "body": "DeepENSO는 3D 해수온에 물리를 얹어 ENSO를 두 해 앞서 내다본다.",
+          "mini_headline": "AI가 El Niño를 두 해 앞서 예보",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam) 국가 기관들과 손잡고 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 검증했다. 파트너들이 하천 관측소 279곳의 과거 유량 기록을 내줬다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "글로벌 모델 학습에 쓴 공개 하천 관측소 약 15,000곳과 WMO 시범 지역 네 곳."
+                "x": "Science Advances에 실린 DeepENSO는 열대 해양의 3차원 수온 분포를 예측하는 딥러닝 모델로, 확장 비선형 재충전 진동자(extended nonlinear recharge oscillator, XRO)의 물리를 함께 담았다. 여러 해 앞을 내다보는 ENSO 예측은 봄 예측 장벽(spring predictability barriers, SPBs)을 여러 번 넘어야 해서 유독 까다로웠다."
               },
               {
                 "t": "p",
-                "x": "모델은 전 세계 공개 유역 약 15,000곳으로 학습한 LSTM 신경망이다. 국가 유량 기록을 넣자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 뛰었다. 같은 하천망 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차를 72%(KGE)에서 89%(NSE)까지 메웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "파트너 관측소별 0-day KGE 성능 분포."
+                "x": "저자들에 따르면 리드타임 24-26개월에서도 유효한 ENSO 예보가 나왔다. 1982년부터 2025년까지 모든 초기화 계절에서 SPBs를 두 번 넘었고, 상층 해양 수온의 3D 변화도 정확히 재현했다. 해역 간 결합까지 반영해 열대 북대서양 변동(14개월), Atlantic Nino(6개월), Indian Ocean Dipole(8개월)도 길게 내다본다."
               },
               {
                 "t": "p",
-                "x": "체코(Czechia)에서는 리드타임 0–1일 구간에서 CHMI의 현지 운영 모델이 Google의 관측소 기반 모델을 앞섰고 7일째에는 둘이 비슷했다. Google은 파트너 의견을 받아들여 수문학 프레임워크를 오픈소스로 풀었다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 함께하는 WMO 후속 시범 사업으로 이어졌다."
+                "x": "2026년 El Nino 상태가 발달하는 과정도 두 해 전에 미리 맞혔다. 논문은 Li, Fedorov, Kim 등, Sci. Adv.(2026년 12월 11일), doi 10.1126/sciadv.aej4669."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleとWMO、\n地域洪水予報を試行",
-          "body": "国の流量データでGoogleモデルのKGE中央値は0.57から0.73に上がった。",
-          "mini_headline": "GoogleとWMO、洪水予報を試験運用",
+          "headline": "El Niñoを二年\n先に読むDeepENSO",
+          "body": "DeepENSOは3D 海水温の物理モデルでENSOを二年先まで予報する。",
+          "mini_headline": "AIがEl Niñoを二年先に予報",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Googleは過去三年間、世界気象機関(World Meteorological Organization)およびチェコ(Czechia)、ナイジェリア(Nigeria)、ウルグアイ(Uruguay)、ベトナム(Viet Nam)の国家機関と協力し、グローバルな機械学習洪水予報を実運用環境で評価した。パートナーは279か所の河川観測所の過去の流量記録を共有した。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "グローバルモデルの学習に使った約15,000か所の公開河川観測所と、WMOの四つの試行地域。"
+                "x": "Science Advancesは、熱帯の海洋の三次元水温場を予測しつつ、拡張非線形リチャージ振動子(extended nonlinear recharge oscillator, XRO)の物理を取り込んだ深層学習モデルDeepENSOを報告した。複数年のENSO予測が難しいままだった主な理由は、予報が春の予測可能性の壁(spring predictability barriers, SPBs)を何度も越えねばならない点にある。"
               },
               {
                 "t": "p",
-                "x": "モデルは世界の約15,000の公開流域で学習したLSTMニューラルネットワークだ。国の流量記録を加えると、Kling-Gupta Efficiency(KGE)の中央値は0.57から0.73へ、Nash-Sutcliffe Efficiencyは0.51から0.64へ上がった。同じ河川網の観測所で学習すると、観測流域と未観測流域の性能差の72%(KGE)から89%(NSE)を取り戻した。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "パートナー観測所における0-dayのKGEスキル分布。"
+                "x": "著者らはリードタイム24-26か月での有効なENSO予報を報告する。1982年から2025年までのすべての初期化季節でSPBsを二度越え、上層海洋水温の3D 変化も正確だった。海盆間の結合を表現することで、熱帯北大西洋の変動(14か月)、Atlantic Nino(6か月)、Indian Ocean Dipole(8か月)の長期予報も得られる。"
               },
               {
                 "t": "p",
-                "x": "チェコ(Czechia)では、CHMIの現地運用モデルがリードタイム0–1日でGoogleの観測所モデルを上回り、7日目には両者が同程度だった。パートナーの意見を受けてGoogleは水文フレームワークをオープンソース化し、その教訓は七つのモデリングセンターと14の国家機関が参加するWMOの後続試行に生かされた。"
+                "x": "2026年のEl Nino状態の発達を二年前に予測した。論文はLi、Fedorov、Kimら、Sci. Adv.(2026年12月11日)、doi 10.1126/sciadv.aej4669。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google与WMO试点\n本地洪水预报",
-          "body": "四国试点中,加入国家径流数据后,Google洪水模型的KGE中位数从0.57升至0.73。",
-          "mini_headline": "Google与WMO试点洪水预报",
+          "headline": "DeepENSO提前两年\n预报El Niño",
+          "body": "DeepENSO以物理约束的3D 海温模型,将ENSO预报提前两年。",
+          "mini_headline": "AI提前两年预报El Niño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "过去三年,Google与世界气象组织(World Meteorological Organization)以及捷克(Czechia)、尼日利亚(Nigeria)、乌拉圭(Uruguay)和越南(Viet Nam)的国家机构合作,在业务运行环境中评估全球机器学习洪水预报。合作方共享了279个河流水文站的历史径流记录。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "用于训练全球模型的约15,000个公开河流水文站,以及WMO的四个试点地区。"
+                "x": "Science Advances报道了DeepENSO:一个预测热带海洋三维温度场的深度学习模型,同时纳入扩展非线性充放电振子(extended nonlinear recharge oscillator,XRO)的物理。多年期ENSO预测长期困难,主因是预报必须多次跨越春季可预报性障碍(spring predictability barriers,SPBs)。"
               },
               {
                 "t": "p",
-                "x": "该模型是一个LSTM神经网络,基于全球约15,000个公开流域训练。加入国家径流记录后,Kling-Gupta Efficiency(KGE)中位数从0.57升至0.73,Nash-Sutcliffe Efficiency从0.51升至0.64。用同一河网上的水文站训练,可弥补有站流域与无站流域之间技能差距的72%(KGE)至89%(NSE)。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "各合作水文站的0-day KGE技能分布。"
+                "x": "作者报告在24-26个月提前期上仍有技巧的ENSO预报,对1982年至2025年间的每个起报季节都两次跨越SPBs,并能准确给出上层海洋温度的3D 演变。由于刻画了海盆间耦合,该模型还能长提前期预报热带北大西洋变率(14个月)、Atlantic Nino(6个月)和Indian Ocean Dipole(8个月)。"
               },
               {
                 "t": "p",
-                "x": "在捷克(Czechia),CHMI的本地业务模型在0–1天预见期上优于Google的有站模型;到第7天两者相当。合作方的反馈促使Google开源其水文框架,这些经验也塑造了WMO的后续试点,参与者包括七个建模中心和14个国家机构。"
+                "x": "它提前两年预测了2026年El Nino状态的形成。论文:Li、Fedorov、Kim等,Sci. Adv.(2026年12月11日),doi 10.1126/sciadv.aej4669。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google y la WMO prueban\npronósticos locales de crecidas",
-          "body": "Añadir datos fluviales nacionales al modelo de crecidas de Google elevó la KGE mediana de 0.57 a 0.73 en cuatro países.",
-          "mini_headline": "Google y la WMO prueban pronósticos de crecidas",
+          "headline": "DeepENSO pronostica El Niño\ncon dos años de antelación",
+          "body": "DeepENSO, modelo de temperaturas oceánicas en 3D con restricciones físicas, pronostica el ENSO dos años antes.",
+          "mini_headline": "La AI pronostica El Niño con dos años de antelación",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Durante los últimos tres años, Google colaboró con la World Meteorological Organization y con agencias nacionales de Czechia, Nigeria, Uruguay y Viet Nam para evaluar en entornos operativos pronósticos globales de inundaciones basados en aprendizaje automático. Los socios compartieron registros históricos de caudal de 279 estaciones de aforo."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "Unas 15,000 estaciones de aforo públicas usadas para entrenar el modelo global y las cuatro regiones piloto de la WMO."
+                "x": "Science Advances informa sobre DeepENSO, un modelo de aprendizaje profundo que predice campos tridimensionales de temperatura en los océanos tropicales incorporando la física del oscilador de recarga no lineal extendido (extended nonlinear recharge oscillator, XRO). La predicción del ENSO a varios años ha seguido siendo difícil sobre todo porque los pronósticos deben cruzar varias barreras de predictibilidad de primavera (spring predictability barriers, SPBs)."
               },
               {
                 "t": "p",
-                "x": "El modelo es una red neuronal LSTM entrenada con unas 15,000 cuencas públicas de todo el mundo. Añadir los registros nacionales de caudal elevó la mediana de la Kling-Gupta Efficiency (KGE) de 0.57 a 0.73 y la Nash-Sutcliffe Efficiency de 0.51 a 0.64. Entrenar con estaciones de las mismas redes fluviales recuperó entre el 72% (KGE) y el 89% (NSE) de la brecha de rendimiento entre cuencas aforadas y no aforadas."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "Distribuciones de la habilidad KGE a 0-day en las estaciones de los socios."
+                "x": "Los autores informan de pronósticos del ENSO con destreza a plazos de 24 a 26 meses, que cruzan dos veces las SPBs en cada estación de inicialización entre 1982 y 2025, y de una evolución 3D precisa de la temperatura del océano superior. Al representar el acoplamiento entre cuencas, el modelo también ofrece pronósticos de largo plazo de la variabilidad del Atlántico norte tropical (14 meses), el Atlantic Nino (6 meses) y el Indian Ocean Dipole (8 meses)."
               },
               {
                 "t": "p",
-                "x": "En Czechia, el modelo operativo local del CHMI superó al modelo con aforos de Google con plazos de 0–1 días; al día 7 ambos fueron comparables. Los comentarios de los socios llevaron a Google a liberar como código abierto su marco hidrológico, y las lecciones dieron forma al piloto posterior de la WMO con siete centros de modelización y 14 agencias nacionales."
+                "x": "Pronosticó el desarrollo de condiciones de El Nino en 2026 con dos años de antelación. Artículo: Li, Fedorov, Kim y colegas, Sci. Adv. (11 de diciembre de 2026), doi 10.1126/sciadv.aej4669."
               }
             ]
           }
@@ -657,129 +427,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google·WMO,\n지역 홍수 예보 시험",
-          "body": "국가 유량 자료를 더한 Google 모델의 KGE가 0.57에서 0.73이 됐다.",
-          "mini_headline": "Google·WMO, 홍수 예보 시범 운영",
+          "headline": "El Niño를 두 해\n앞서 본 DeepENSO",
+          "body": "DeepENSO가 3D 해수온 물리 모델로 ENSO를 두 해 앞서 예보한다.",
+          "mini_headline": "AI가 El Niño를 두 해 앞서 예보",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google은 지난 세 해 동안 세계기상기구(World Meteorological Organization), 체코(Czechia)·나이지리아(Nigeria)·우루과이(Uruguay)·베트남(Viet Nam)의 국가 기관과 함께 글로벌 머신러닝 홍수 예보를 실제 운영 환경에서 평가했다. 파트너들은 하천 관측소 279곳의 과거 유량 기록을 공유했다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "글로벌 모델 학습에 쓰인 약 15,000곳의 공개 하천 관측소와 WMO 시범 지역 네 곳."
+                "x": "Science Advances는 열대 해양의 3차원 수온 분포를 예측하면서 확장 비선형 재충전 진동자(extended nonlinear recharge oscillator, XRO)의 물리를 함께 담은 딥러닝 모델 DeepENSO를 보고했다. 여러 해 규모의 ENSO 예측은 예보가 봄 예측 장벽(spring predictability barriers, SPBs)을 여러 번 넘어야 해서 특히 어려웠다."
               },
               {
                 "t": "p",
-                "x": "이 모델은 전 세계 약 15,000개 공개 유역으로 학습한 LSTM 신경망이다. 국가 유량 기록을 더하자 Kling-Gupta Efficiency(KGE) 중앙값은 0.57에서 0.73으로, Nash-Sutcliffe Efficiency는 0.51에서 0.64로 올랐다. 같은 하천망의 관측소로 학습하면 관측 유역과 미관측 유역 사이 성능 격차의 72%(KGE)에서 89%(NSE)까지 메웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "파트너 관측소별 0-day KGE 성능 분포."
+                "x": "저자들은 리드타임 24-26개월에서 유효한 ENSO 예보를 보고했다. 1982년부터 2025년까지 모든 초기화 계절에서 SPBs를 두 번 넘었고, 상층 해양 수온의 3D 변화도 정확히 재현했다. 해역 간 결합을 반영해 열대 북대서양 변동(14개월), Atlantic Nino(6개월), Indian Ocean Dipole(8개월)의 장기 예보도 제공한다."
               },
               {
                 "t": "p",
-                "x": "체코(Czechia)에서는 CHMI의 현지 운영 모델이 리드타임 0–1일에서 Google의 관측소 기반 모델을 앞섰고, 7일째에는 둘이 비슷했다. 파트너 의견을 받아 Google은 수문학 프레임워크를 오픈소스로 공개했다. 이 경험은 모델링 센터 일곱 곳과 국가 기관 14곳이 참여하는 WMO 후속 시범 사업에 반영됐다."
+                "x": "2026년 El Nino 상태의 발달을 두 해 앞서 예측했다. 논문은 Li, Fedorov, Kim 등, Sci. Adv.(2026년 12월 11일), doi 10.1126/sciadv.aej4669."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleとWMO、\n地域洪水予報を試行",
-          "body": "国の流量データでGoogleモデルのKGE中央値は0.57から0.73に上がった。",
-          "mini_headline": "GoogleとWMO、洪水予報を試験運用",
+          "headline": "El Niñoを二年\n先に読むDeepENSO",
+          "body": "DeepENSOは3D 海水温の物理モデルでENSOを二年先まで予報する。",
+          "mini_headline": "AIがEl Niñoを二年先に予報",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Googleは過去三年間、世界気象機関(World Meteorological Organization)およびチェコ(Czechia)、ナイジェリア(Nigeria)、ウルグアイ(Uruguay)、ベトナム(Viet Nam)の国家機関と協力し、グローバルな機械学習洪水予報を実運用環境で評価した。パートナーは279か所の河川観測所の過去の流量記録を共有した。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "グローバルモデルの学習に使った約15,000か所の公開河川観測所と、WMOの四つの試行地域。"
+                "x": "Science Advancesは、熱帯の海洋の三次元水温場を予測しつつ、拡張非線形リチャージ振動子(extended nonlinear recharge oscillator, XRO)の物理を取り込んだ深層学習モデルDeepENSOを報告した。複数年のENSO予測が難しいままだった主な理由は、予報が春の予測可能性の壁(spring predictability barriers, SPBs)を何度も越えねばならない点にある。"
               },
               {
                 "t": "p",
-                "x": "モデルは世界の約15,000の公開流域で学習したLSTMニューラルネットワークだ。国の流量記録を加えると、Kling-Gupta Efficiency(KGE)の中央値は0.57から0.73へ、Nash-Sutcliffe Efficiencyは0.51から0.64へ上がった。同じ河川網の観測所で学習すると、観測流域と未観測流域の性能差の72%(KGE)から89%(NSE)を取り戻した。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "パートナー観測所における0-dayのKGEスキル分布。"
+                "x": "著者らはリードタイム24-26か月での有効なENSO予報を報告する。1982年から2025年までのすべての初期化季節でSPBsを二度越え、上層海洋水温の3D 変化も正確だった。海盆間の結合を表現することで、熱帯北大西洋の変動(14か月)、Atlantic Nino(6か月)、Indian Ocean Dipole(8か月)の長期予報も得られる。"
               },
               {
                 "t": "p",
-                "x": "チェコ(Czechia)では、CHMIの現地運用モデルがリードタイム0–1日でGoogleの観測所モデルを上回り、7日目には両者が同程度だった。パートナーの意見を受けてGoogleは水文フレームワークをオープンソース化し、その教訓は七つのモデリングセンターと14の国家機関が参加するWMOの後続試行に生かされた。"
+                "x": "2026年のEl Nino状態の発達を二年前に予測した。論文はLi、Fedorov、Kimら、Sci. Adv.(2026年12月11日)、doi 10.1126/sciadv.aej4669。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google与WMO试点\n本地洪水预报",
-          "body": "四国试点中,加入国家径流数据后,Google洪水模型的KGE中位数从0.57升至0.73。",
-          "mini_headline": "Google与WMO试点洪水预报",
+          "headline": "DeepENSO提前两年\n预报El Niño",
+          "body": "DeepENSO以物理约束的3D 海温模型,将ENSO预报提前两年。",
+          "mini_headline": "AI提前两年预报El Niño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "过去三年,Google与世界气象组织(World Meteorological Organization)以及捷克(Czechia)、尼日利亚(Nigeria)、乌拉圭(Uruguay)和越南(Viet Nam)的国家机构合作,在业务运行环境中评估全球机器学习洪水预报。合作方共享了279个河流水文站的历史径流记录。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "用于训练全球模型的约15,000个公开河流水文站,以及WMO的四个试点地区。"
+                "x": "Science Advances报道了DeepENSO:一个预测热带海洋三维温度场的深度学习模型,同时纳入扩展非线性充放电振子(extended nonlinear recharge oscillator,XRO)的物理。多年期ENSO预测长期困难,主因是预报必须多次跨越春季可预报性障碍(spring predictability barriers,SPBs)。"
               },
               {
                 "t": "p",
-                "x": "该模型是一个LSTM神经网络,基于全球约15,000个公开流域训练。加入国家径流记录后,Kling-Gupta Efficiency(KGE)中位数从0.57升至0.73,Nash-Sutcliffe Efficiency从0.51升至0.64。用同一河网上的水文站训练,可弥补有站流域与无站流域之间技能差距的72%(KGE)至89%(NSE)。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "各合作水文站的0-day KGE技能分布。"
+                "x": "作者报告在24-26个月提前期上仍有技巧的ENSO预报,对1982年至2025年间的每个起报季节都两次跨越SPBs,并能准确给出上层海洋温度的3D 演变。由于刻画了海盆间耦合,该模型还能长提前期预报热带北大西洋变率(14个月)、Atlantic Nino(6个月)和Indian Ocean Dipole(8个月)。"
               },
               {
                 "t": "p",
-                "x": "在捷克(Czechia),CHMI的本地业务模型在0–1天预见期上优于Google的有站模型;到第7天两者相当。合作方的反馈促使Google开源其水文框架,这些经验也塑造了WMO的后续试点,参与者包括七个建模中心和14个国家机构。"
+                "x": "它提前两年预测了2026年El Nino状态的形成。论文:Li、Fedorov、Kim等,Sci. Adv.(2026年12月11日),doi 10.1126/sciadv.aej4669。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google y la WMO prueban\npronósticos locales de crecidas",
-          "body": "Añadir datos fluviales nacionales al modelo de crecidas de Google elevó la KGE mediana de 0.57 a 0.73 en cuatro países.",
-          "mini_headline": "Google y la WMO prueban pronósticos de crecidas",
+          "headline": "DeepENSO pronostica El Niño\ncon dos años de antelación",
+          "body": "DeepENSO, modelo de temperaturas oceánicas en 3D con restricciones físicas, pronostica el ENSO dos años antes.",
+          "mini_headline": "La AI pronostica El Niño con dos años de antelación",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Durante los últimos tres años, Google colaboró con la World Meteorological Organization y con agencias nacionales de Czechia, Nigeria, Uruguay y Viet Nam para evaluar en entornos operativos pronósticos globales de inundaciones basados en aprendizaje automático. Los socios compartieron registros históricos de caudal de 279 estaciones de aforo."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots1_RiverNetwork.width-1250.png",
-                "cap": "Unas 15,000 estaciones de aforo públicas usadas para entrenar el modelo global y las cuatro regiones piloto de la WMO."
+                "x": "Science Advances informa sobre DeepENSO, un modelo de aprendizaje profundo que predice campos tridimensionales de temperatura en los océanos tropicales incorporando la física del oscilador de recarga no lineal extendido (extended nonlinear recharge oscillator, XRO). La predicción del ENSO a varios años ha seguido siendo difícil sobre todo porque los pronósticos deben cruzar varias barreras de predictibilidad de primavera (spring predictability barriers, SPBs)."
               },
               {
                 "t": "p",
-                "x": "El modelo es una red neuronal LSTM entrenada con unas 15,000 cuencas públicas de todo el mundo. Añadir los registros nacionales de caudal elevó la mediana de la Kling-Gupta Efficiency (KGE) de 0.57 a 0.73 y la Nash-Sutcliffe Efficiency de 0.51 a 0.64. Entrenar con estaciones de las mismas redes fluviales recuperó entre el 72% (KGE) y el 89% (NSE) de la brecha de rendimiento entre cuencas aforadas y no aforadas."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/WMOFloodPilots2_MLPerf.width-1250.png",
-                "cap": "Distribuciones de la habilidad KGE a 0-day en las estaciones de los socios."
+                "x": "Los autores informan de pronósticos del ENSO con destreza a plazos de 24 a 26 meses, que cruzan dos veces las SPBs en cada estación de inicialización entre 1982 y 2025, y de una evolución 3D precisa de la temperatura del océano superior. Al representar el acoplamiento entre cuencas, el modelo también ofrece pronósticos de largo plazo de la variabilidad del Atlántico norte tropical (14 meses), el Atlantic Nino (6 meses) y el Indian Ocean Dipole (8 meses)."
               },
               {
                 "t": "p",
-                "x": "En Czechia, el modelo operativo local del CHMI superó al modelo con aforos de Google con plazos de 0–1 días; al día 7 ambos fueron comparables. Los comentarios de los socios llevaron a Google a liberar como código abierto su marco hidrológico, y las lecciones dieron forma al piloto posterior de la WMO con siete centros de modelización y 14 agencias nacionales."
+                "x": "Pronosticó el desarrollo de condiciones de El Nino en 2026 con dos años de antelación. Artículo: Li, Fedorov, Kim y colegas, Sci. Adv. (11 de diciembre de 2026), doi 10.1126/sciadv.aej4669."
               }
             ]
           }
@@ -787,171 +517,195 @@
       }
     },
     {
-      "id": "diii-d-ml-spectroscopy",
+      "id": "pcomole-protein-shrink",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
-      "body": "PPPL이 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
-      "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
+      "headline": "AI가 단백질을 깎아도\n기능은 멀쩡했다",
+      "body": "Penn·Duke의 pCoMole이 GFP를 약 4% 깎아도 세균에서 빛났다.",
+      "mini_headline": "기능 그대로 단백질을 깎는 AI",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
+      "source": "EurekAlert! (Penn Engineering)",
+      "url": "https://www.eurekalert.org/news-releases/1154710",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Penn Engineering이 분자를 쓸모 있게 만드는 성질은 지킨 채 길이만 줄이는 AI 도구 pCoMole(Pareto-Constrained Molecule Editing with Discrete Flows)을 내놨다. 작은 설계를 잔뜩 뽑아 놓고 걸러내는 식이 아니다. 완성된 분자의 성질을 미리 예측해 편집 단계마다 방향을 잡고, 연구실의 PeptiVerse 펩타이드 모델을 끌어다 쓴다."
+          },
+          {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-            "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
+            "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+            "cap": "pCoMole 속 수학을 놓고 의견을 나누는 Pranam Chatterjee와 Tong Chen. Credit: Sylvia Zhang, Penn Engineering"
           },
           {
             "t": "p",
-            "x": "PPPL, General Atomics, Princeton University 연구진이 Main Ion Charge Exchange Recombination(MICER) 진단 장치 데이터로 DIII-D 토카막의 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 몇 시간 걸리던 분석이 몇 초로 줄어든다."
+            "x": "크기가 왜 문제인가. 혈액뇌장벽(blood-brain barrier)이나 세포막 같은 생물학적 장벽은 분자를 크기로도 걸러낸다. Cas9처럼 덩치 큰 단백질이 전달에 애를 먹는 이유다. 책임저자 Pranam Chatterjee는 단백질에서 일부를 떼는 일을 스마트폰 부품 빼기에 비유한다. 대개는 작동이 멈춘다."
           },
           {
             "t": "p",
-            "x": "지금까지 학계는 주로 탄소 불순물을 중수소 대신 분석해 왔다. 새 방식은 연료 온도와 플라스마 회전 속도를 직접 잰다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
+            "x": "박사후연구원 Lin Zhao는 약 4% 짧아진 GFP 변이체 세 가지를 만드는 세균을 설계했다. 둘은 pCoMole이 만들고 하나는 사람이 직접 설계한(hand-designed) 것이다. AI가 설계한 두 가지는 여전히 초록빛을 냈지만, 아미노산 하나가 더 짧은 수동 설계는 끝내 빛나지 않았다. 계산 실험에서 pCoMole은 원본보다 최소 세 배 밝다고 예측되는 더 짧은 GFP를 약 11분 만에 찾아냈다. Raygun과 SCISOR는 한 시간을 써도 여기까지 오지 못했다."
           },
           {
             "t": "p",
-            "x": "연구팀은 진단 장치가 12년여 전 가동된 뒤의 모든 DIII-D 실험은 물론 앞으로의 실험에도 이 시스템을 적용할 계획이다. 연구 결과는 Review of Scientific Instruments에 실렸다."
+            "x": "계산상으로는 Cas9 한 버전을 11% 넘게 줄여도 DNA 인식(DNA-recognition) 능력은 그대로라는 예측이 나왔고, 체내에서 두 배 이상 오래 버틴다고 예측되는 semaglutide 유사(semaglutide-like) 분자도 설계했다. 남은 일은 실험 검증이다. 논문은 NeurIPS 2026에서 발표됐다(기사 날짜 2026년 11월 18일)."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Machine learning unlocks\na decade of fusion data",
-          "body": "PPPL and General Atomics used ML to cut DIII-D spectral fitting from hours to seconds, opening 12+ years of archives.",
-          "mini_headline": "ML opens a decade of fusion data",
+          "headline": "AI trims proteins without\nbreaking what they do",
+          "body": "Penn and Duke's pCoMole shortened GFP by about 4% while it still glowed in bacteria, unlike a hand-designed deletion.",
+          "mini_headline": "AI shrinks proteins that still work",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering announces pCoMole (Pareto-Constrained Molecule Editing with Discrete Flows), an AI tool that shortens molecules without losing the properties that make them useful. Rather than generating many smaller designs and screening them afterwards, it uses predictions about the finished molecule's properties to steer each editing step, drawing on the lab's PeptiVerse peptide model."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "Light from the fusion fuel travels through optical fibers to a custom spectrometer. Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "Pranam Chatterjee and Tong Chen discuss some of the mathematics behind pCoMole. Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "Researchers at PPPL, General Atomics and Princeton University built a machine learning system that analyzes light emitted by fusion fuel in the DIII-D tokamak, using data from the Main Ion Charge Exchange Recombination (MICER) diagnostic. It reduces the time needed to analyze this data from several hours to seconds."
+                "x": "Size matters because biological barriers such as the blood-brain barrier and cell membranes screen molecules partly by size, which is why large proteins like Cas9 are hard to deliver. Senior author Pranam Chatterjee compares stripping parts from a protein to removing smartphone components: it usually stops working."
               },
               {
                 "t": "p",
-                "x": "The community had mostly analyzed carbon impurities as a stand-in for deuterium; the new approach measures the fuel directly — how hot it is and how fast the plasma is spinning. Alessandro Bortolon said the community \"has been looking at the shadow of the quantities that we wanted to know.\""
+                "x": "Postdoc Lin Zhao engineered bacteria to make three GFP variants roughly 4% shorter, two from pCoMole and one designed by hand. Both AI designs still glowed green; the manual version, one amino acid shorter, did not. In computational tests pCoMole found a shorter GFP with predicted brightness at least three times the original in about 11 minutes, which Raygun and SCISOR did not match within an hour."
               },
               {
                 "t": "p",
-                "x": "The team plans to apply it to all DIII-D experiments since the diagnostic began operating more than 12 years ago, and to future experiments. The work appears in Review of Scientific Instruments."
+                "x": "Computationally the team also trimmed one version of Cas9 by more than 11% with its DNA-recognition ability predicted intact, and designed semaglutide-like molecules predicted to last more than twice as long in the body. Experimental validation is next. The paper was presented at NeurIPS 2026 (article date 18 November 2026)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
-          "body": "PPPL이 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
-          "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
+          "headline": "AI가 단백질을 깎아도\n기능은 멀쩡했다",
+          "body": "Penn·Duke의 pCoMole이 GFP를 약 4% 깎아도 세균에서 빛났다.",
+          "mini_headline": "기능 그대로 단백질을 깎는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering이 분자를 쓸모 있게 만드는 성질은 지킨 채 길이만 줄이는 AI 도구 pCoMole(Pareto-Constrained Molecule Editing with Discrete Flows)을 내놨다. 작은 설계를 잔뜩 뽑아 놓고 걸러내는 식이 아니다. 완성된 분자의 성질을 미리 예측해 편집 단계마다 방향을 잡고, 연구실의 PeptiVerse 펩타이드 모델을 끌어다 쓴다."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "pCoMole 속 수학을 놓고 의견을 나누는 Pranam Chatterjee와 Tong Chen. Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL, General Atomics, Princeton University 연구진이 Main Ion Charge Exchange Recombination(MICER) 진단 장치 데이터로 DIII-D 토카막의 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 몇 시간 걸리던 분석이 몇 초로 줄어든다."
+                "x": "크기가 왜 문제인가. 혈액뇌장벽(blood-brain barrier)이나 세포막 같은 생물학적 장벽은 분자를 크기로도 걸러낸다. Cas9처럼 덩치 큰 단백질이 전달에 애를 먹는 이유다. 책임저자 Pranam Chatterjee는 단백질에서 일부를 떼는 일을 스마트폰 부품 빼기에 비유한다. 대개는 작동이 멈춘다."
               },
               {
                 "t": "p",
-                "x": "지금까지 학계는 주로 탄소 불순물을 중수소 대신 분석해 왔다. 새 방식은 연료 온도와 플라스마 회전 속도를 직접 잰다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
+                "x": "박사후연구원 Lin Zhao는 약 4% 짧아진 GFP 변이체 세 가지를 만드는 세균을 설계했다. 둘은 pCoMole이 만들고 하나는 사람이 직접 설계한(hand-designed) 것이다. AI가 설계한 두 가지는 여전히 초록빛을 냈지만, 아미노산 하나가 더 짧은 수동 설계는 끝내 빛나지 않았다. 계산 실험에서 pCoMole은 원본보다 최소 세 배 밝다고 예측되는 더 짧은 GFP를 약 11분 만에 찾아냈다. Raygun과 SCISOR는 한 시간을 써도 여기까지 오지 못했다."
               },
               {
                 "t": "p",
-                "x": "연구팀은 진단 장치가 12년여 전 가동된 뒤의 모든 DIII-D 실험은 물론 앞으로의 실험에도 이 시스템을 적용할 계획이다. 연구 결과는 Review of Scientific Instruments에 실렸다."
+                "x": "계산상으로는 Cas9 한 버전을 11% 넘게 줄여도 DNA 인식(DNA-recognition) 능력은 그대로라는 예측이 나왔고, 체내에서 두 배 이상 오래 버틴다고 예측되는 semaglutide 유사(semaglutide-like) 분자도 설계했다. 남은 일은 실험 검증이다. 논문은 NeurIPS 2026에서 발표됐다(기사 날짜 2026년 11월 18일)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が開く\n核融合データの十年",
-          "body": "PPPLとGeneral AtomicsはMLでDIII-Dの分光解析を数秒に短縮した。",
-          "mini_headline": "MLが開く核融合データの十年",
+          "headline": "AIがタンパク質を\n縮めても機能は保つ",
+          "body": "PennとDukeのpCoMoleはGFPを約4%短縮したが、細菌内でなお光った。",
+          "mini_headline": "機能を保ったままタンパク質を縮めるAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineeringは、分子を有用にしている性質を損なわずに短くするAIツールpCoMole（Pareto-Constrained Molecule Editing with Discrete Flows）を発表した。小さな設計を大量に生成してから選別するのではなく、完成後の分子の性質に関する予測を使って編集の各段階を導き、研究室のPeptiVerseペプチドモデルを活用する。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "核融合燃料からの光は光ファイバーを通って特注の分光器に届く。Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "pCoMoleの背後にある数学について語るPranam ChatterjeeとTong Chen。Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL、General Atomics、Princeton Universityの研究者は、Main Ion Charge Exchange Recombination(MICER)診断のデータを用い、DIII-Dトカマクで核融合燃料が放つ光を解析する機械学習システムを構築した。このデータの解析にかかる時間を数時間から数秒に縮める。"
+                "x": "血液脳関門（blood-brain barrier）や細胞膜といった生物学的な壁は分子を大きさでもふるい分けるため、サイズが重要になる。だからCas9のような大きなタンパク質は届けにくい。責任著者のPranam Chatterjeeは、タンパク質から一部を取り除くことをスマートフォンの部品を外すことに例える。多くの場合は動かなくなるからだ。"
               },
               {
                 "t": "p",
-                "x": "研究者コミュニティはこれまで主に炭素不純物を重水素の代わりとして解析してきた。新手法は燃料を直接測る。燃料がどれほど高温か、プラズマがどれほど速く回転しているかである。Alessandro Bortolonは、コミュニティは「知りたかった量の影を見てきた」と述べた。"
+                "x": "博士研究員のLin Zhaoは、約4%短いGFP変異体を三つ作る細菌を作製した。二つはpCoMole由来、一つは人の手による設計（hand-designed）である。AI設計の二つはいずれも緑に光ったが、アミノ酸が一つ短い手作業版は光らなかった。計算上の試験では、pCoMoleは元の少なくとも三倍の明るさと予測される短いGFPを約11分で見つけ、RaygunとSCISORは一時間以内に同じ水準に届かなかった。"
               },
               {
                 "t": "p",
-                "x": "チームは、この診断が12年以上前に稼働して以来のすべてのDIII-D実験と、今後の実験に適用する計画だ。成果はReview of Scientific Instrumentsに掲載された。"
+                "x": "計算上はCas9の一つのバージョンを11%以上短くしてもDNA認識（DNA-recognition）能力は保たれると予測され、体内で二倍以上長く持続すると予測されるsemaglutide様（semaglutide-like）分子も設計した。次は実験による検証である。論文はNeurIPS 2026で発表された（記事日付は2026年11月18日）。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习解锁\n十年核聚变数据",
-          "body": "PPPL与General Atomics用ML将DIII-D光谱拟合从数小时缩至数秒。",
-          "mini_headline": "ML解锁十年核聚变数据",
+          "headline": "AI为蛋白质瘦身\n功能依旧保留",
+          "body": "Penn与Duke的pCoMole将GFP缩短约4%，在细菌中仍能发光。",
+          "mini_headline": "AI缩短蛋白质而功能不变",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering发布pCoMole（Pareto-Constrained Molecule Editing with Discrete Flows），这是一款在不损失分子有用性质的前提下将其缩短的AI工具。它并非先生成大量更小的设计再逐一筛选，而是用对成品分子性质的预测来引导每一步编辑，并借助实验室的PeptiVerse肽模型。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "核聚变燃料发出的光经光纤传到定制光谱仪。Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "Pranam Chatterjee与Tong Chen讨论pCoMole背后的部分数学。Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL、General Atomics和Princeton University的研究人员利用Main Ion Charge Exchange Recombination(MICER)诊断的数据,构建了一个机器学习系统,用于分析DIII-D托卡马克中核聚变燃料发出的光。它把分析这些数据所需的时间从几个小时缩短到几秒。"
+                "x": "尺寸之所以重要，是因为血脑屏障（blood-brain barrier）和细胞膜等生物屏障会部分按大小筛选分子，这也是Cas9这类大蛋白难以递送的原因。通讯作者Pranam Chatterjee把从蛋白质上拆下部件比作拆掉智能手机的零件：通常就不工作了。"
               },
               {
                 "t": "p",
-                "x": "学界过去主要分析碳杂质,以此代替氘;新方法直接测量燃料本身——它有多热,等离子体旋转得有多快。Alessandro Bortolon表示,学界\"一直在看我们想知道的那些量的影子\"。"
+                "x": "博士后Lin Zhao改造细菌，制造出三种缩短约4%的GFP变体，两种来自pCoMole，一种由人工设计（hand-designed）。两个AI设计仍发出绿光；短了一个氨基酸的人工版本则没有。在计算测试中，pCoMole约11分钟就找到一种预测亮度至少为原来三倍的更短GFP，而Raygun和SCISOR在一小时内都没有做到。"
               },
               {
                 "t": "p",
-                "x": "团队计划将其应用于该诊断12年多前投入运行以来的所有DIII-D实验,以及未来的实验。该研究发表于Review of Scientific Instruments。"
+                "x": "在计算层面，团队还把Cas9的一个版本缩短逾11%，而其DNA识别（DNA-recognition）能力预计保持完好，并设计出预计在体内留存时间延长一倍以上的semaglutide类（semaglutide-like）分子。下一步是实验验证。论文在NeurIPS 2026上发表（文章日期为2026年11月18日）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje automático abre\nuna década de datos de fusión",
-          "body": "Con ML, PPPL y General Atomics bajaron el ajuste espectral de DIII-D de horas a segundos y abrieron 12+ años de datos.",
-          "mini_headline": "El ML abre una década de datos de fusión",
+          "headline": "La IA recorta proteínas\nsin romper su función",
+          "body": "El pCoMole de Penn y Duke acortó la GFP cerca de 4% y siguió brillando en bacterias.",
+          "mini_headline": "AI que reduce proteínas que siguen funcionando",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering presenta pCoMole (Pareto-Constrained Molecule Editing with Discrete Flows), una herramienta de AI que acorta moléculas sin perder las propiedades que las hacen útiles. En lugar de generar muchos diseños más pequeños y cribarlos después, usa predicciones sobre las propiedades de la molécula terminada para guiar cada paso de edición, apoyándose en el modelo de péptidos PeptiVerse del laboratorio."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "La luz del combustible de fusión viaja por fibras ópticas hasta un espectrómetro hecho a medida. Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "Pranam Chatterjee y Tong Chen comentan parte de las matemáticas que hay detrás de pCoMole. Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "Investigadores de PPPL, General Atomics y Princeton University crearon un sistema de aprendizaje automático que analiza la luz emitida por el combustible de fusión en el tokamak DIII-D, con datos del diagnóstico Main Ion Charge Exchange Recombination (MICER). Reduce el tiempo necesario para analizar estos datos de varias horas a segundos."
+                "x": "El tamaño importa porque barreras biológicas como la barrera hematoencefálica (blood-brain barrier) y las membranas celulares filtran las moléculas en parte por su tamaño, y por eso proteínas grandes como Cas9 son difíciles de administrar. El autor principal Pranam Chatterjee compara quitar partes de una proteína con retirar componentes de un teléfono: lo habitual es que deje de funcionar."
               },
               {
                 "t": "p",
-                "x": "La comunidad había analizado sobre todo impurezas de carbono como sustituto del deuterio; el nuevo enfoque mide el combustible directamente: cuánta temperatura alcanza y a qué velocidad gira el plasma. Alessandro Bortolon dijo que la comunidad \"ha estado mirando la sombra de las magnitudes que queríamos conocer\"."
+                "x": "El investigador posdoctoral Lin Zhao modificó bacterias para producir tres variantes de GFP alrededor de 4% más cortas, dos de pCoMole y una diseñada a mano (hand-designed). Ambos diseños de AI siguieron brillando en verde; la versión manual, un aminoácido más corta, no lo hizo. En pruebas computacionales pCoMole encontró una GFP más corta con un brillo previsto de al menos el triple que el original en unos 11 minutos, algo que Raygun y SCISOR no igualaron en una hora."
               },
               {
                 "t": "p",
-                "x": "El equipo planea aplicarlo a todos los experimentos de DIII-D desde que el diagnóstico empezó a funcionar hace más de 12 años, y a experimentos futuros. El trabajo se publica en Review of Scientific Instruments."
+                "x": "En el plano computacional el equipo también recortó una versión de Cas9 en más de 11% con su capacidad de reconocimiento de ADN (DNA-recognition) prevista intacta, y diseñó moléculas similares a la semaglutida (semaglutide-like) que, según las predicciones, duran más del doble en el cuerpo. La validación experimental es el siguiente paso. El artículo se presentó en NeurIPS 2026 (fecha del artículo: 18 de noviembre de 2026)."
               }
             ]
           }
@@ -959,109 +713,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "머신러닝이 열어젖힌\n십 년 치 핵융합 데이터",
-          "body": "PPPL은 ML로 DIII-D 분광 분석을 몇 초로 줄여 12년 치 자료를 열었다.",
-          "mini_headline": "ML이 연 십 년 치 핵융합 데이터",
+          "headline": "AI가 단백질을 줄여도\n기능은 그대로",
+          "body": "Penn·Duke의 pCoMole이 GFP를 약 4% 줄여도 세균에서 빛났다.",
+          "mini_headline": "기능 그대로 단백질을 줄이는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering이 분자를 유용하게 만드는 성질은 유지하면서 길이를 줄이는 AI 도구 pCoMole(Pareto-Constrained Molecule Editing with Discrete Flows)을 공개했다. 더 작은 설계를 많이 생성한 뒤 걸러내는 방식이 아니라, 완성된 분자의 성질에 대한 예측으로 편집 단계마다 방향을 잡으며, 연구실의 PeptiVerse 펩타이드 모델을 활용한다."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "핵융합 연료에서 나온 빛이 광섬유를 거쳐 맞춤형 분광기로 들어간다. Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "pCoMole에 담긴 수학을 두고 이야기하는 Pranam Chatterjee와 Tong Chen. Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL, General Atomics, Princeton University 연구진은 Main Ion Charge Exchange Recombination(MICER) 진단 장치의 데이터를 활용해 DIII-D 토카막에서 핵융합 연료가 내는 빛을 분석하는 머신러닝 시스템을 만들었다. 이 데이터 분석에 드는 시간을 몇 시간에서 몇 초로 줄인다."
+                "x": "혈액뇌장벽(blood-brain barrier)과 세포막 같은 생물학적 장벽은 분자를 크기로도 걸러내기 때문에 크기가 중요하다. 그래서 Cas9처럼 큰 단백질은 전달하기 어렵다. 책임저자 Pranam Chatterjee는 단백질에서 일부를 떼어내는 일을 스마트폰 부품을 빼는 것에 비유한다. 대개 작동이 멈춘다는 것이다."
               },
               {
                 "t": "p",
-                "x": "학계는 그동안 주로 탄소 불순물을 중수소의 대용으로 분석해 왔다. 새 방식은 연료가 얼마나 뜨거운지, 플라스마가 얼마나 빠르게 회전하는지를 직접 측정한다. Alessandro Bortolon은 학계가 \"알고 싶던 양의 그림자만 보고 있었다\"고 말했다."
+                "x": "박사후연구원 Lin Zhao는 약 4% 짧아진 GFP 변이체 세 가지를 만드는 세균을 설계했다. 둘은 pCoMole이 만든 것이고 하나는 사람이 직접 설계한(hand-designed) 것이다. AI 설계 두 가지는 여전히 초록빛을 냈지만, 아미노산 하나가 더 짧은 수동 설계는 그렇지 않았다. 계산 실험에서 pCoMole은 원본의 최소 세 배 밝기로 예측되는 더 짧은 GFP를 약 11분 만에 찾았고, Raygun과 SCISOR는 한 시간 안에 이를 따라오지 못했다."
               },
               {
                 "t": "p",
-                "x": "연구팀은 이 진단 장치가 12년여 전 가동을 시작한 이후의 모든 DIII-D 실험과 앞으로의 실험에 이를 적용할 계획이다. 연구는 Review of Scientific Instruments에 실렸다."
+                "x": "계산상으로는 Cas9 한 버전을 11% 넘게 줄이면서도 DNA 인식(DNA-recognition) 능력은 그대로 유지될 것으로 예측됐고, 체내에서 두 배 이상 오래 지속될 것으로 예측되는 semaglutide 유사(semaglutide-like) 분자도 설계했다. 다음 과제는 실험 검증이다. 논문은 NeurIPS 2026에서 발표됐다(기사 날짜 2026년 11월 18일)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が開く\n核融合データの十年",
-          "body": "PPPLとGeneral AtomicsはMLでDIII-Dの分光解析を数秒に短縮した。",
-          "mini_headline": "MLが開く核融合データの十年",
+          "headline": "AIがタンパク質を\n縮めても機能は保つ",
+          "body": "PennとDukeのpCoMoleはGFPを約4%短縮したが、細菌内でなお光った。",
+          "mini_headline": "機能を保ったままタンパク質を縮めるAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineeringは、分子を有用にしている性質を損なわずに短くするAIツールpCoMole（Pareto-Constrained Molecule Editing with Discrete Flows）を発表した。小さな設計を大量に生成してから選別するのではなく、完成後の分子の性質に関する予測を使って編集の各段階を導き、研究室のPeptiVerseペプチドモデルを活用する。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "核融合燃料からの光は光ファイバーを通って特注の分光器に届く。Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "pCoMoleの背後にある数学について語るPranam ChatterjeeとTong Chen。Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL、General Atomics、Princeton Universityの研究者は、Main Ion Charge Exchange Recombination(MICER)診断のデータを用い、DIII-Dトカマクで核融合燃料が放つ光を解析する機械学習システムを構築した。このデータの解析にかかる時間を数時間から数秒に縮める。"
+                "x": "血液脳関門（blood-brain barrier）や細胞膜といった生物学的な壁は分子を大きさでもふるい分けるため、サイズが重要になる。だからCas9のような大きなタンパク質は届けにくい。責任著者のPranam Chatterjeeは、タンパク質から一部を取り除くことをスマートフォンの部品を外すことに例える。多くの場合は動かなくなるからだ。"
               },
               {
                 "t": "p",
-                "x": "研究者コミュニティはこれまで主に炭素不純物を重水素の代わりとして解析してきた。新手法は燃料を直接測る。燃料がどれほど高温か、プラズマがどれほど速く回転しているかである。Alessandro Bortolonは、コミュニティは「知りたかった量の影を見てきた」と述べた。"
+                "x": "博士研究員のLin Zhaoは、約4%短いGFP変異体を三つ作る細菌を作製した。二つはpCoMole由来、一つは人の手による設計（hand-designed）である。AI設計の二つはいずれも緑に光ったが、アミノ酸が一つ短い手作業版は光らなかった。計算上の試験では、pCoMoleは元の少なくとも三倍の明るさと予測される短いGFPを約11分で見つけ、RaygunとSCISORは一時間以内に同じ水準に届かなかった。"
               },
               {
                 "t": "p",
-                "x": "チームは、この診断が12年以上前に稼働して以来のすべてのDIII-D実験と、今後の実験に適用する計画だ。成果はReview of Scientific Instrumentsに掲載された。"
+                "x": "計算上はCas9の一つのバージョンを11%以上短くしてもDNA認識（DNA-recognition）能力は保たれると予測され、体内で二倍以上長く持続すると予測されるsemaglutide様（semaglutide-like）分子も設計した。次は実験による検証である。論文はNeurIPS 2026で発表された（記事日付は2026年11月18日）。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习解锁\n十年核聚变数据",
-          "body": "PPPL与General Atomics用ML将DIII-D光谱拟合从数小时缩至数秒。",
-          "mini_headline": "ML解锁十年核聚变数据",
+          "headline": "AI为蛋白质瘦身\n功能依旧保留",
+          "body": "Penn与Duke的pCoMole将GFP缩短约4%，在细菌中仍能发光。",
+          "mini_headline": "AI缩短蛋白质而功能不变",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering发布pCoMole（Pareto-Constrained Molecule Editing with Discrete Flows），这是一款在不损失分子有用性质的前提下将其缩短的AI工具。它并非先生成大量更小的设计再逐一筛选，而是用对成品分子性质的预测来引导每一步编辑，并借助实验室的PeptiVerse肽模型。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "核聚变燃料发出的光经光纤传到定制光谱仪。Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "Pranam Chatterjee与Tong Chen讨论pCoMole背后的部分数学。Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "PPPL、General Atomics和Princeton University的研究人员利用Main Ion Charge Exchange Recombination(MICER)诊断的数据,构建了一个机器学习系统,用于分析DIII-D托卡马克中核聚变燃料发出的光。它把分析这些数据所需的时间从几个小时缩短到几秒。"
+                "x": "尺寸之所以重要，是因为血脑屏障（blood-brain barrier）和细胞膜等生物屏障会部分按大小筛选分子，这也是Cas9这类大蛋白难以递送的原因。通讯作者Pranam Chatterjee把从蛋白质上拆下部件比作拆掉智能手机的零件：通常就不工作了。"
               },
               {
                 "t": "p",
-                "x": "学界过去主要分析碳杂质,以此代替氘;新方法直接测量燃料本身——它有多热,等离子体旋转得有多快。Alessandro Bortolon表示,学界\"一直在看我们想知道的那些量的影子\"。"
+                "x": "博士后Lin Zhao改造细菌，制造出三种缩短约4%的GFP变体，两种来自pCoMole，一种由人工设计（hand-designed）。两个AI设计仍发出绿光；短了一个氨基酸的人工版本则没有。在计算测试中，pCoMole约11分钟就找到一种预测亮度至少为原来三倍的更短GFP，而Raygun和SCISOR在一小时内都没有做到。"
               },
               {
                 "t": "p",
-                "x": "团队计划将其应用于该诊断12年多前投入运行以来的所有DIII-D实验,以及未来的实验。该研究发表于Review of Scientific Instruments。"
+                "x": "在计算层面，团队还把Cas9的一个版本缩短逾11%，而其DNA识别（DNA-recognition）能力预计保持完好，并设计出预计在体内留存时间延长一倍以上的semaglutide类（semaglutide-like）分子。下一步是实验验证。论文在NeurIPS 2026上发表（文章日期为2026年11月18日）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje automático abre\nuna década de datos de fusión",
-          "body": "Con ML, PPPL y General Atomics bajaron el ajuste espectral de DIII-D de horas a segundos y abrieron 12+ años de datos.",
-          "mini_headline": "El ML abre una década de datos de fusión",
+          "headline": "La IA recorta proteínas\nsin romper su función",
+          "body": "El pCoMole de Penn y Duke acortó la GFP cerca de 4% y siguió brillando en bacterias.",
+          "mini_headline": "AI que reduce proteínas que siguen funcionando",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Penn Engineering presenta pCoMole (Pareto-Constrained Molecule Editing with Discrete Flows), una herramienta de AI que acorta moléculas sin perder las propiedades que las hacen útiles. En lugar de generar muchos diseños más pequeños y cribarlos después, usa predicciones sobre las propiedades de la molécula terminada para guiar cada paso de edición, apoyándose en el modelo de péptidos PeptiVerse del laboratorio."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/unlocking-a-decade-of.jpg",
-                "cap": "La luz del combustible de fusión viaja por fibras ópticas hasta un espectrómetro hecho a medida. Credit: Shaun Haskey / PPPL"
+                "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+                "cap": "Pranam Chatterjee y Tong Chen comentan parte de las matemáticas que hay detrás de pCoMole. Credit: Sylvia Zhang, Penn Engineering"
               },
               {
                 "t": "p",
-                "x": "Investigadores de PPPL, General Atomics y Princeton University crearon un sistema de aprendizaje automático que analiza la luz emitida por el combustible de fusión en el tokamak DIII-D, con datos del diagnóstico Main Ion Charge Exchange Recombination (MICER). Reduce el tiempo necesario para analizar estos datos de varias horas a segundos."
+                "x": "El tamaño importa porque barreras biológicas como la barrera hematoencefálica (blood-brain barrier) y las membranas celulares filtran las moléculas en parte por su tamaño, y por eso proteínas grandes como Cas9 son difíciles de administrar. El autor principal Pranam Chatterjee compara quitar partes de una proteína con retirar componentes de un teléfono: lo habitual es que deje de funcionar."
               },
               {
                 "t": "p",
-                "x": "La comunidad había analizado sobre todo impurezas de carbono como sustituto del deuterio; el nuevo enfoque mide el combustible directamente: cuánta temperatura alcanza y a qué velocidad gira el plasma. Alessandro Bortolon dijo que la comunidad \"ha estado mirando la sombra de las magnitudes que queríamos conocer\"."
+                "x": "El investigador posdoctoral Lin Zhao modificó bacterias para producir tres variantes de GFP alrededor de 4% más cortas, dos de pCoMole y una diseñada a mano (hand-designed). Ambos diseños de AI siguieron brillando en verde; la versión manual, un aminoácido más corta, no lo hizo. En pruebas computacionales pCoMole encontró una GFP más corta con un brillo previsto de al menos el triple que el original en unos 11 minutos, algo que Raygun y SCISOR no igualaron en una hora."
               },
               {
                 "t": "p",
-                "x": "El equipo planea aplicarlo a todos los experimentos de DIII-D desde que el diagnóstico empezó a funcionar hace más de 12 años, y a experimentos futuros. El trabajo se publica en Review of Scientific Instruments."
+                "x": "En el plano computacional el equipo también recortó una versión de Cas9 en más de 11% con su capacidad de reconocimiento de ADN (DNA-recognition) prevista intacta, y diseñó moléculas similares a la semaglutida (semaglutide-like) que, según las predicciones, duran más del doble en el cuerpo. La validación experimental es el siguiente paso. El artículo se presentó en NeurIPS 2026 (fecha del artículo: 18 de noviembre de 2026)."
               }
             ]
           }
@@ -1069,201 +839,171 @@
       }
     },
     {
-      "id": "kth-quantum-neural-operator",
+      "id": "cornell-orbit-construction",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
-      "body": "KTH 모델이 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
-      "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
+      "headline": "위성 AI가 공사를 찾고\n완공을 예측한다",
+      "body": "Cornell 모델은 신축을 90% 넘는 정밀도로 찾고 완공을 3일 오차로 맞힌다.",
+      "mini_headline": "AI가 궤도에서 공사 현장을 찾는다",
       "tool": "Science",
       "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html",
+      "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-            "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
-          },
-          {
             "t": "p",
-            "x": "KTH Royal Institute of Technology 연구진이 잡음 낀 양자 계산에서 정답을 되살리는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘에 담긴 수학적 구조를 이용해 오류가 없었다면 나왔을 결과를 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습한 모델을 IBM 양자 프로세서 다섯 대에서 돌리자 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+            "x": "Tech Xplore에 따르면 Cornell 연구진은 한 해 간격으로 찍은 위성 영상의 임베딩을 서로 견줘, 지구 어디서든 공사나 다른 변화를 잡아내는 잠재공간 세계 모델을 만들었다. 대상은 난민촌과 야구장부터 데이터센터, 창고까지 넓다."
           },
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-            "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+            "cap": "연구팀의 잠재공간 세계 모델은 변화 사건을 짚어내고 이후 상태와 완공 시점까지 내다본다. Credit: arXiv (2026)"
           },
           {
             "t": "p",
-            "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 본다. 연구는 Algorithms에 실렸다."
+            "x": "21,000곳 넘는 지점에서 64가지 사건 유형을 담은 영상 약 2백만 장으로 학습했고, 변화를 90% 넘는 정밀도로 찾아낸다. 완공일은 최대 아홉 달 앞서 내다보며 중앙값 오차는 사흘 수준이다. 제1저자 Lekha Revankar는 이전 연구는 사람이 앉아 일일이 확인하지 않고는 불가능했다고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "2026년 12월 11일 공개(Tom Fleischman, Cornell University). 프리프린트: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI recovers hidden results\nfrom noisy quantum runs",
-          "body": "KTH's neural operator, run zero-shot on five IBM quantum chips, lifted successes from 35 to 53 of 101 setups.",
-          "mini_headline": "AI recovers hidden quantum results",
+          "headline": "Satellite AI spots construction\nand predicts its finish",
+          "body": "A Cornell model spots new construction from orbit at over 90% precision and dates completion with a 3-day median error.",
+          "mini_headline": "AI spots construction from orbit",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "Noisy measured output, expected noise-free output, and the error-mitigated result."
-              },
-              {
                 "t": "p",
-                "x": "Researchers at KTH Royal Institute of Technology developed a machine-learning method that recovers correct answers from noisy quantum computations, using the mathematical structure of Shor's order-finding algorithm to reconstruct what the results would look like without errors. \"Noise doesn't always erase that pattern completely,\" said co-author Stefano Markidis."
-              },
-              {
-                "t": "p",
-                "x": "In 1,351 simulated test cases, the recovery rate for correct answers rose from a baseline of 19% to 34%. Trained on simulated data and tested on five IBM quantum processors, it increased successful circuit configurations from 35 to 53 out of 101."
+                "x": "Tech Xplore reports that Cornell researchers built a latent-space world model that compares embeddings of satellite images taken a year apart to detect construction and other changes anywhere on Earth, from refugee camps and baseball fields to data centers and warehouses."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "Zero-shot transfer of FNO-based mitigation to IBM quantum hardware."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "The team's latent-space world model detects change events and predicts their future states and completion dates. Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "The authors say the approach could complement conventional quantum error correction. The study appears in Algorithms."
+                "x": "It was trained on about 2 million images covering 64 event types at more than 21,000 locations, and detects change with over 90% precision. It also forecasts completion dates with a median error of about three days, up to nine months ahead. Lead author Lekha Revankar notes earlier work could not have been done without a person sitting there verifying everything."
+              },
+              {
+                "t": "p",
+                "x": "Published 11 December 2026 (Tom Fleischman, Cornell University). Preprint: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
               }
             ]
           }
         },
         "ko": {
-          "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
-          "body": "KTH 모델이 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
-          "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
+          "headline": "위성 AI가 공사를 찾고\n완공을 예측한다",
+          "body": "Cornell 모델은 신축을 90% 넘는 정밀도로 찾고 완공을 3일 오차로 맞힌다.",
+          "mini_headline": "AI가 궤도에서 공사 현장을 찾는다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technology 연구진이 잡음 낀 양자 계산에서 정답을 되살리는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘에 담긴 수학적 구조를 이용해 오류가 없었다면 나왔을 결과를 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습한 모델을 IBM 양자 프로세서 다섯 대에서 돌리자 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+                "x": "Tech Xplore에 따르면 Cornell 연구진은 한 해 간격으로 찍은 위성 영상의 임베딩을 서로 견줘, 지구 어디서든 공사나 다른 변화를 잡아내는 잠재공간 세계 모델을 만들었다. 대상은 난민촌과 야구장부터 데이터센터, 창고까지 넓다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "연구팀의 잠재공간 세계 모델은 변화 사건을 짚어내고 이후 상태와 완공 시점까지 내다본다. Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 본다. 연구는 Algorithms에 실렸다."
+                "x": "21,000곳 넘는 지점에서 64가지 사건 유형을 담은 영상 약 2백만 장으로 학습했고, 변화를 90% 넘는 정밀도로 찾아낸다. 완공일은 최대 아홉 달 앞서 내다보며 중앙값 오차는 사흘 수준이다. 제1저자 Lekha Revankar는 이전 연구는 사람이 앉아 일일이 확인하지 않고는 불가능했다고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "2026년 12월 11일 공개(Tom Fleischman, Cornell University). 프리프린트: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ノイズだらけの量子計算\nAIが隠れた答えを復元",
-          "body": "KTHの手法はIBMの量子チップ五基で、成功を101構成中35から53に増やした。",
-          "mini_headline": "AIが量子計算の隠れた答えを復元",
+          "headline": "衛星AIが工事を見つけ\n完成時期も予測",
+          "body": "Cornellのモデルが90%超の精度で新築工事を検出し、完成日を中央誤差3日で当てる。",
+          "mini_headline": "AIが軌道から工事を見つける",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "ノイズを含む測定出力、ノイズのない期待出力、誤り緩和後の結果。"
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technologyの研究者は、ノイズの多い量子計算から正しい答えを取り戻す機械学習手法を開発した。Shorの位数発見アルゴリズムの数学的構造を使い、誤りがなければ結果がどう見えるかを再構成する。共著者のStefano Markidisは「ノイズがそのパターンを常に完全に消すわけではない」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "1,351件のシミュレーションテストで、正答の復元率は基準の19%から34%に上がった。シミュレーションデータで学習し、IBMの量子プロセッサ五基で試したところ、成功した回路構成は101のうち35から53に増えた。"
+                "x": "Tech Xploreによると、Cornellの研究者は、一年離れて撮影した衛星画像の埋め込みを比較し、地球上のどこでも工事などの変化を検出する潜在空間のワールドモデルを構築した。難民キャンプや野球場からデータセンター、倉庫までが対象になる。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "FNOベースの誤り緩和をIBMの量子ハードウェアへzero-shotで転用した結果。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "研究チームの潜在空間ワールドモデルは変化イベントを検出し、その将来の状態と完成日を予測する。Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "著者らは、この手法が従来の量子誤り訂正を補完しうるとしている。研究はAlgorithmsに掲載された。"
+                "x": "21,000か所を超える地点の64種類のイベントを含む約2百万枚の画像で学習し、90%超の精度で変化を検出する。完成日は最大九か月先まで、中央誤差およそ三日で予測する。筆頭著者のLekha Revankarは、以前の研究は人が座ってすべてを確認しなければ成り立たなかったと述べる。"
+              },
+              {
+                "t": "p",
+                "x": "2026年12月11日公開(Tom Fleischman, Cornell University)。プレプリントはShreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI从含噪量子运算中\n找回隐藏的结果",
-          "body": "KTH的神经算子在五台IBM量子芯片上零样本运行,将101组设置中的成功数从35提至53。",
-          "mini_headline": "AI找回隐藏的量子结果",
+          "headline": "卫星AI发现工地\n并预测完工",
+          "body": "Cornell模型以超过90%的精度从轨道发现新建工地,完工日期中位误差3天。",
+          "mini_headline": "AI从轨道发现工地",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "含噪声的测量输出、预期的无噪声输出,以及误差缓解后的结果。"
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technology的研究人员开发了一种机器学习方法,可从含噪声的量子计算中找回正确答案:利用Shor求阶算法的数学结构,重建结果在无误差时应有的样子。合著者Stefano Markidis说:\"噪声并不总会把那种模式完全抹去。\""
-              },
-              {
-                "t": "p",
-                "x": "在1,351个模拟测试案例中,正确答案的找回率从基线19%升至34%。该方法用模拟数据训练,在五台IBM量子处理器上测试,使成功的电路配置从101个中的35个增至53个。"
+                "x": "Tech Xplore报道,Cornell的研究人员构建了一个潜空间世界模型,通过比较相隔一年拍摄的卫星影像的嵌入,在地球任何地方检测工地建设等变化,从难民营、棒球场到数据中心和仓库。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "基于FNO的误差缓解以zero-shot方式迁移到IBM量子硬件。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "研究团队的潜空间世界模型能检测变化事件,并预测其未来状态与完工日期。Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "作者表示,该方法可补充传统的量子纠错。该研究发表于Algorithms。"
+                "x": "它以约2百万张影像训练,覆盖21,000多个地点的64类事件,检测变化的精度超过90%。它还能提前最多九个月预测完工日期,中位误差约三天。第一作者Lekha Revankar说,过去的工作离不开有人坐在那里逐一核对。"
+              },
+              {
+                "t": "p",
+                "x": "2026年12月11日发布(Tom Fleischman, Cornell University)。预印本:Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI rescata resultados ocultos\nen cómputos cuánticos ruidosos",
-          "body": "El operador neuronal de KTH, aplicado zero-shot en cinco chips de IBM, elevó los aciertos de 35 a 53 de 101 casos.",
-          "mini_headline": "La AI recupera resultados cuánticos ocultos",
+          "headline": "La IA satelital detecta obras\ny predice su finalización",
+          "body": "Un modelo de AI de Cornell detecta obras desde la órbita con más de 90% de precisión y error mediano de 3 días.",
+          "mini_headline": "AI que detecta obras desde la órbita",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "Salida medida con ruido, salida esperada sin ruido y resultado con mitigación de errores."
-              },
-              {
                 "t": "p",
-                "x": "Investigadores del KTH Royal Institute of Technology desarrollaron un método de aprendizaje automático que recupera respuestas correctas de cálculos cuánticos con ruido, usando la estructura matemática del algoritmo de búsqueda de orden de Shor para reconstruir cómo serían los resultados sin errores. \"El ruido no siempre borra ese patrón por completo\", dijo el coautor Stefano Markidis."
-              },
-              {
-                "t": "p",
-                "x": "En 1,351 casos de prueba simulados, la tasa de recuperación de respuestas correctas pasó de una base del 19% al 34%. Entrenado con datos simulados y probado en cinco procesadores cuánticos de IBM, aumentó las configuraciones de circuito exitosas de 35 a 53 de 101."
+                "x": "Tech Xplore informa de que investigadores de Cornell construyeron un modelo del mundo en espacio latente (latent-space) que compara embeddings de imágenes de satélite tomadas con un año de diferencia para detectar obras y otros cambios en cualquier punto de la Tierra, desde campos de refugiados y campos de béisbol hasta centros de datos y almacenes."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "Transferencia zero-shot de la mitigación basada en FNO al hardware cuántico de IBM."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "El modelo del mundo en espacio latente (latent-space) del equipo detecta eventos de cambio y predice sus estados futuros y sus fechas de finalización. Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "Los autores señalan que el enfoque podría complementar la corrección de errores cuánticos convencional. El estudio se publica en Algorithms."
+                "x": "Se entrenó con unos 2 millones de imágenes que abarcan 64 tipos de eventos en más de 21,000 ubicaciones, y detecta cambios con más de 90% de precisión. También prevé fechas de finalización con un error mediano de unos tres días, hasta nueve meses antes. La autora principal Lekha Revankar señala que el trabajo anterior no se habría podido hacer sin una persona sentada allí verificándolo todo."
+              },
+              {
+                "t": "p",
+                "x": "Publicado el 11 de diciembre de 2026 (Tom Fleischman, Cornell University). Preprint: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
               }
             ]
           }
@@ -1271,129 +1011,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "잡음 낀 양자 계산에서\nAI가 숨은 답을 찾다",
-          "body": "KTH 모델은 IBM 양자칩에서 101개 중 성공을 35개에서 53개로 늘렸다.",
-          "mini_headline": "AI, 양자 계산의 숨은 답을 찾다",
+          "headline": "위성 AI가 공사를 찾고\n완공을 예측한다",
+          "body": "Cornell 모델이 신축을 90% 넘는 정밀도로 찾고 완공을 3일 오차로 맞힌다.",
+          "mini_headline": "AI가 궤도에서 공사를 찾아낸다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "잡음 섞인 측정 출력, 잡음 없는 기대 출력, 오류 완화 결과."
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technology 연구진은 잡음 낀 양자 계산에서 정답을 복원하는 머신러닝 기법을 개발했다. Shor의 위수 찾기 알고리즘이 지닌 수학적 구조를 이용해 오류가 없었다면 결과가 어떤 모습일지 재구성한다. 공동 저자 Stefano Markidis는 \"잡음이 그 패턴을 항상 완전히 지우지는 않는다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "시뮬레이션 테스트 1,351건에서 정답 복원율은 기준치 19%에서 34%로 올랐다. 시뮬레이션 데이터로 학습해 IBM 양자 프로세서 다섯 대에서 시험한 결과, 성공한 회로 구성이 101개 중 35개에서 53개로 늘었다."
+                "x": "Tech Xplore는 Cornell 연구진이 한 해 간격으로 찍은 위성 영상의 임베딩을 비교해 지구 어디서든 공사와 다른 변화를 찾아내는 잠재공간 세계 모델을 만들었다고 전했다. 난민촌과 야구장부터 데이터센터와 창고까지가 대상이다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "FNO 기반 오류 완화를 IBM 양자 하드웨어에 zero-shot으로 옮긴 결과."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "연구팀의 잠재공간 세계 모델은 변화 사건을 찾아내고 앞으로의 상태와 완공 시점을 예측한다. Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "저자들은 이 방식이 기존 양자 오류 정정을 보완할 수 있다고 말한다. 연구는 Algorithms에 실렸다."
+                "x": "21,000곳이 넘는 지점의 64가지 사건 유형을 담은 약 2백만 장의 영상으로 학습해, 90%가 넘는 정밀도로 변화를 찾아낸다. 완공일은 최대 아홉 달 앞서 중앙값 오차 사흘 수준으로 예측한다. 제1저자 Lekha Revankar는 이전 연구는 사람이 앉아 모든 것을 확인하지 않고는 불가능했다고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "2026년 12월 11일 공개(Tom Fleischman, Cornell University). 프리프린트: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ノイズだらけの量子計算\nAIが隠れた答えを復元",
-          "body": "KTHの手法はIBMの量子チップ五基で、成功を101構成中35から53に増やした。",
-          "mini_headline": "AIが量子計算の隠れた答えを復元",
+          "headline": "衛星AIが工事を見つけ\n完成時期も予測",
+          "body": "Cornellのモデルが90%超の精度で新築工事を検出し、完成日を中央誤差3日で当てる。",
+          "mini_headline": "AIが軌道から工事を見つける",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "ノイズを含む測定出力、ノイズのない期待出力、誤り緩和後の結果。"
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technologyの研究者は、ノイズの多い量子計算から正しい答えを取り戻す機械学習手法を開発した。Shorの位数発見アルゴリズムの数学的構造を使い、誤りがなければ結果がどう見えるかを再構成する。共著者のStefano Markidisは「ノイズがそのパターンを常に完全に消すわけではない」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "1,351件のシミュレーションテストで、正答の復元率は基準の19%から34%に上がった。シミュレーションデータで学習し、IBMの量子プロセッサ五基で試したところ、成功した回路構成は101のうち35から53に増えた。"
+                "x": "Tech Xploreによると、Cornellの研究者は、一年離れて撮影した衛星画像の埋め込みを比較し、地球上のどこでも工事などの変化を検出する潜在空間のワールドモデルを構築した。難民キャンプや野球場からデータセンター、倉庫までが対象になる。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "FNOベースの誤り緩和をIBMの量子ハードウェアへzero-shotで転用した結果。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "研究チームの潜在空間ワールドモデルは変化イベントを検出し、その将来の状態と完成日を予測する。Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "著者らは、この手法が従来の量子誤り訂正を補完しうるとしている。研究はAlgorithmsに掲載された。"
+                "x": "21,000か所を超える地点の64種類のイベントを含む約2百万枚の画像で学習し、90%超の精度で変化を検出する。完成日は最大九か月先まで、中央誤差およそ三日で予測する。筆頭著者のLekha Revankarは、以前の研究は人が座ってすべてを確認しなければ成り立たなかったと述べる。"
+              },
+              {
+                "t": "p",
+                "x": "2026年12月11日公開(Tom Fleischman, Cornell University)。プレプリントはShreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI从含噪量子运算中\n找回隐藏的结果",
-          "body": "KTH的神经算子在五台IBM量子芯片上零样本运行,将101组设置中的成功数从35提至53。",
-          "mini_headline": "AI找回隐藏的量子结果",
+          "headline": "卫星AI发现工地\n并预测完工",
+          "body": "Cornell模型以超过90%的精度从轨道发现新建工地,完工日期中位误差3天。",
+          "mini_headline": "AI从轨道发现工地",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "含噪声的测量输出、预期的无噪声输出,以及误差缓解后的结果。"
-              },
-              {
                 "t": "p",
-                "x": "KTH Royal Institute of Technology的研究人员开发了一种机器学习方法,可从含噪声的量子计算中找回正确答案:利用Shor求阶算法的数学结构,重建结果在无误差时应有的样子。合著者Stefano Markidis说:\"噪声并不总会把那种模式完全抹去。\""
-              },
-              {
-                "t": "p",
-                "x": "在1,351个模拟测试案例中,正确答案的找回率从基线19%升至34%。该方法用模拟数据训练,在五台IBM量子处理器上测试,使成功的电路配置从101个中的35个增至53个。"
+                "x": "Tech Xplore报道,Cornell的研究人员构建了一个潜空间世界模型,通过比较相隔一年拍摄的卫星影像的嵌入,在地球任何地方检测工地建设等变化,从难民营、棒球场到数据中心和仓库。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "基于FNO的误差缓解以zero-shot方式迁移到IBM量子硬件。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "研究团队的潜空间世界模型能检测变化事件,并预测其未来状态与完工日期。Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "作者表示,该方法可补充传统的量子纠错。该研究发表于Algorithms。"
+                "x": "它以约2百万张影像训练,覆盖21,000多个地点的64类事件,检测变化的精度超过90%。它还能提前最多九个月预测完工日期,中位误差约三天。第一作者Lekha Revankar说,过去的工作离不开有人坐在那里逐一核对。"
+              },
+              {
+                "t": "p",
+                "x": "2026年12月11日发布(Tom Fleischman, Cornell University)。预印本:Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI rescata resultados ocultos\nen cómputos cuánticos ruidosos",
-          "body": "El operador neuronal de KTH, aplicado zero-shot en cinco chips de IBM, elevó los aciertos de 35 a 53 de 101 casos.",
-          "mini_headline": "La AI recupera resultados cuánticos ocultos",
+          "headline": "La IA satelital detecta obras\ny predice su finalización",
+          "body": "Un modelo de AI de Cornell detecta obras desde la órbita con más de 90% de precisión y error mediano de 3 días.",
+          "mini_headline": "AI que detecta obras desde la órbita",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove.jpg",
-                "cap": "Salida medida con ruido, salida esperada sin ruido y resultado con mitigación de errores."
-              },
-              {
                 "t": "p",
-                "x": "Investigadores del KTH Royal Institute of Technology desarrollaron un método de aprendizaje automático que recupera respuestas correctas de cálculos cuánticos con ruido, usando la estructura matemática del algoritmo de búsqueda de orden de Shor para reconstruir cómo serían los resultados sin errores. \"El ruido no siempre borra ese patrón por completo\", dijo el coautor Stefano Markidis."
-              },
-              {
-                "t": "p",
-                "x": "En 1,351 casos de prueba simulados, la tasa de recuperación de respuestas correctas pasó de una base del 19% al 34%. Entrenado con datos simulados y probado en cinco procesadores cuánticos de IBM, aumentó las configuraciones de circuito exitosas de 35 a 53 de 101."
+                "x": "Tech Xplore informa de que investigadores de Cornell construyeron un modelo del mundo en espacio latente (latent-space) que compara embeddings de imágenes de satélite tomadas con un año de diferencia para detectar obras y otros cambios en cualquier punto de la Tierra, desde campos de refugiados y campos de béisbol hasta centros de datos y almacenes."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-method-helps-recove-1.jpg",
-                "cap": "Transferencia zero-shot de la mitigación basada en FNO al hardware cuántico de IBM."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+                "cap": "El modelo del mundo en espacio latente (latent-space) del equipo detecta eventos de cambio y predice sus estados futuros y sus fechas de finalización. Credit: arXiv (2026)"
               },
               {
                 "t": "p",
-                "x": "Los autores señalan que el enfoque podría complementar la corrección de errores cuánticos convencional. El estudio se publica en Algorithms."
+                "x": "Se entrenó con unos 2 millones de imágenes que abarcan 64 tipos de eventos en más de 21,000 ubicaciones, y detecta cambios con más de 90% de precisión. También prevé fechas de finalización con un error mediano de unos tres días, hasta nueve meses antes. La autora principal Lekha Revankar señala que el trabajo anterior no se habría podido hacer sin una persona sentada allí verificándolo todo."
+              },
+              {
+                "t": "p",
+                "x": "Publicado el 11 de diciembre de 2026 (Tom Fleischman, Cornell University). Preprint: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
               }
             ]
           }
@@ -1401,201 +1121,171 @@
       }
     },
     {
-      "id": "baylor-hippocampus-llm-attention",
+      "id": "gatech-mice-social",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
-      "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
-      "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
+      "headline": "라벨 1%만으로\n쥐 사회 행동 읽는 AI",
+      "body": "Georgia Tech의 MICE는 라벨 1%만으로 쥐의 사회 행동을 읽어낸다.",
+      "mini_headline": "쥐의 사회 행동을 읽는 AI",
       "tool": "Science",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-            "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-          },
-          {
             "t": "p",
-            "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진이 뇌전증 환자 10명에게 The Moth Radio Hour 팟캐스트를 약 45분간 들려주며 해마 뉴런을 하나하나 기록했다."
-          },
-          {
-            "t": "p",
-            "x": "뉴런은 단어의 의미와 절 안에서 단어가 놓인 위치를 함께 부호화했다. 한 단어에 뉴런이 보인 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 값이었다. 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
+            "x": "Tech Xplore가 Georgia Tech의 자기지도 모델 MICE(Multi-animal Interaction Context Encoder)를 소개했다. 머리·발·꼬리 같은 자세 추적 데이터를 바탕으로, 한 마리부터 네 마리까지 무리 지은 쥐의 개별 움직임과 사회적 상호작용을 한꺼번에 배운다. 동물을 한 마리씩 떼어 분석하면 전혀 다른 사회적 상황도 거의 똑같아 보일 수 있다."
           },
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-            "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+            "cap": "Credit: Pixabay/CC0 Public Domain"
           },
           {
             "t": "p",
-            "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸지도 모른다고 본다. 연구는 Nature Human Behaviour에 실렸다."
+            "x": "MICE는 쥐 행동 데이터셋 여섯 개로 학습해 기존 방식과 같거나 더 나은 성능을 냈고, 크기는 비교 대상 중 가장 큰 모델보다 약 일곱 배 작다. 실험실이나 집단 크기가 바뀌어도 따로 모델을 만들 필요가 없다. 한 벤치마크에서는 손으로 라벨을 붙인 예시 1%만 쓰고도 기존 자세 기반 모델이 라벨 전체로 낸 성능을 따라잡았다."
+          },
+          {
+            "t": "p",
+            "x": "코드와 학습 설정, 데이터는 공개돼 있다. 책임연구자 Anqi Wu는 MICE가 사회 행동 연구의 일반적인 출발점이 되기를 기대한다. 연구실은 다음 단계로 이 행동 표현을 뇌 활동과 연결할 계획이다. 2026년 12월 11일 공개, 프리프린트는 Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Listening brains weigh words\nmuch like AI models do",
-          "body": "Single neurons in 10 podcast listeners' hippocampi weighted prior words in ways that correlate with LLM attention.",
-          "mini_headline": "Brains weigh words like LLMs",
+          "headline": "AI learns mouse social behavior\nfrom 1% of the labels",
+          "body": "Georgia Tech's MICE model reads social behavior in groups of mice, matching a fully labeled baseline with 1% of labels.",
+          "mini_headline": "AI reads mouse social behavior",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "Recording sites in the hippocampus. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Researchers at Baylor College of Medicine, Rice University and other institutions recorded individual neurons in the hippocampus of 10 people with epilepsy as they listened to about 45 minutes of The Moth Radio Hour podcast."
-              },
-              {
-                "t": "p",
-                "x": "The neurons encoded word meaning and each word's position within a clause. Responses to a word combined its own meaning with weighted contributions from preceding words, and those weights correlated with the attention weights of an LLM processing the same language."
+                "x": "Tech Xplore reports MICE (Multi-animal Interaction Context Encoder), a self-supervised model from Georgia Tech that reads pose tracking data such as head, paws and tail to learn both individual movement and social interaction in groups of one to four mice. Models that analyze each animal separately can make very different social situations look nearly identical."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "How much each prior word influenced \"team\" in the LLM (blue) and the brain data (red)."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "The authors suggest the hippocampus may use computations resembling LLM self-attention. The study appears in Nature Human Behaviour."
+                "x": "Trained on six mouse-behavior datasets, MICE matched or outperformed existing approaches while being about seven times smaller than the largest model it was compared with, and it works across labs and group sizes without a separate model for each. On one benchmark it matched an established pose-based model's full-label performance using only 1% of the hand-labeled examples."
+              },
+              {
+                "t": "p",
+                "x": "The code, training settings and data are public. Lead researcher Anqi Wu hopes MICE can be a general starting point for social behavior research, and her lab plans to link these behavior representations to brain activity. Published 11 December 2026; preprint Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
               }
             ]
           }
         },
         "ko": {
-          "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
-          "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
-          "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
+          "headline": "라벨 1%만으로\n쥐 사회 행동 읽는 AI",
+          "body": "Georgia Tech의 MICE는 라벨 1%만으로 쥐의 사회 행동을 읽어낸다.",
+          "mini_headline": "쥐의 사회 행동을 읽는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진이 뇌전증 환자 10명에게 The Moth Radio Hour 팟캐스트를 약 45분간 들려주며 해마 뉴런을 하나하나 기록했다."
-              },
-              {
-                "t": "p",
-                "x": "뉴런은 단어의 의미와 절 안에서 단어가 놓인 위치를 함께 부호화했다. 한 단어에 뉴런이 보인 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 값이었다. 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
+                "x": "Tech Xplore가 Georgia Tech의 자기지도 모델 MICE(Multi-animal Interaction Context Encoder)를 소개했다. 머리·발·꼬리 같은 자세 추적 데이터를 바탕으로, 한 마리부터 네 마리까지 무리 지은 쥐의 개별 움직임과 사회적 상호작용을 한꺼번에 배운다. 동물을 한 마리씩 떼어 분석하면 전혀 다른 사회적 상황도 거의 똑같아 보일 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸지도 모른다고 본다. 연구는 Nature Human Behaviour에 실렸다."
+                "x": "MICE는 쥐 행동 데이터셋 여섯 개로 학습해 기존 방식과 같거나 더 나은 성능을 냈고, 크기는 비교 대상 중 가장 큰 모델보다 약 일곱 배 작다. 실험실이나 집단 크기가 바뀌어도 따로 모델을 만들 필요가 없다. 한 벤치마크에서는 손으로 라벨을 붙인 예시 1%만 쓰고도 기존 자세 기반 모델이 라벨 전체로 낸 성능을 따라잡았다."
+              },
+              {
+                "t": "p",
+                "x": "코드와 학습 설정, 데이터는 공개돼 있다. 책임연구자 Anqi Wu는 MICE가 사회 행동 연구의 일반적인 출발점이 되기를 기대한다. 연구실은 다음 단계로 이 행동 표현을 뇌 활동과 연결할 계획이다. 2026년 12월 11일 공개, 프리프린트는 Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
               }
             ]
           }
         },
         "ja": {
-          "headline": "聞く脳もAIのように\n言葉に重みを付ける",
-          "body": "ポッドキャスト聴取者10人の海馬ニューロンが、LLMの注意と相関して前の語を重み付けした。",
-          "mini_headline": "脳もLLMsのように言葉を重み付け",
+          "headline": "AIがラベル1%で\nマウスの社会行動を学ぶ",
+          "body": "Georgia TechのMICEは、ラベル1%でマウスの社会行動を読み解く。",
+          "mini_headline": "AIがマウスの社会行動を読む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "海馬における記録部位。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine、Rice Universityなどの研究者は、てんかん患者10人がThe Moth Radio Hourのポッドキャストを約45分聴く間、海馬の個々のニューロンを記録した。"
-              },
-              {
-                "t": "p",
-                "x": "ニューロンは単語の意味と、節の中での各単語の位置を符号化していた。ある単語への応答は、その単語自体の意味に先行する単語からの重み付き寄与を組み合わせたもので、その重みは同じ言語を処理するLLMのアテンション重みと相関していた。"
+                "x": "Tech Xploreは、Georgia TechのMICE(Multi-animal Interaction Context Encoder)を取り上げた。頭、足、尾などの姿勢追跡データを読み、一匹から四匹のマウス集団における個々の動きと社会的相互作用の双方を学ぶ自己教師ありモデルである。動物を個別に解析するモデルでは、まるで違う社会的場面がほぼ同じに見えてしまうことがある。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "LLM(青)と脳データ(赤)で、先行する各単語が「team」にどれだけ影響したか。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "著者らは、海馬がLLMのself-attentionに似た計算を使っている可能性を示唆する。研究はNature Human Behaviourに掲載された。"
+                "x": "六つのマウス行動データセットで学習したMICEは、既存手法と同等かそれ以上の性能を示しつつ、比較対象で最大のモデルより約七倍小さい。研究室や集団サイズが変わっても、個別のモデルを用意せずに機能する。あるベンチマークでは、手作業でラベル付けした例の1%だけで、確立された姿勢ベースのモデルの全ラベル時の性能に並んだ。"
+              },
+              {
+                "t": "p",
+                "x": "コード、学習設定、データは公開されている。研究代表者のAnqi Wuは、MICEが社会行動研究の汎用的な出発点になることを期待し、研究室はこの行動表現を脳活動と結び付ける計画だ。2026年12月11日公開、プレプリントはYen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "倾听的大脑\n像AI模型一样权衡词语",
-          "body": "10名播客听众的海马体单个神经元对前文词语的加权方式与LLM注意力相关。",
-          "mini_headline": "大脑像LLMs一样权衡词语",
+          "headline": "AI用1%标注\n学会小鼠社交行为",
+          "body": "Georgia Tech的MICE仅用1%标注,就读出小鼠群体的社交行为。",
+          "mini_headline": "AI读出小鼠的社交行为",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "海马体中的记录位点。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine、Rice University等机构的研究人员,在10名癫痫患者收听约45分钟The Moth Radio Hour播客时,记录了他们海马体中的单个神经元。"
-              },
-              {
-                "t": "p",
-                "x": "这些神经元编码了词义以及每个词在从句中的位置。对某个词的反应结合了该词本身的含义与前面各词的加权贡献,而这些权重与处理同一语言的LLM的注意力权重相关。"
+                "x": "Tech Xplore报道了Georgia Tech的自监督模型MICE(Multi-animal Interaction Context Encoder)。它读取头部、爪子和尾巴等姿态追踪数据,学习一到四只小鼠群体中的个体运动与社交互动。若逐只分析动物,差别很大的社交情境在模型看来可能几乎相同。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "在LLM(蓝)和大脑数据(红)中,前面每个词对\"team\"的影响程度。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "作者认为,海马体可能使用类似LLM self-attention的计算。该研究发表于Nature Human Behaviour。"
+                "x": "MICE在六个小鼠行为数据集上训练,性能与现有方法相当或更好,体积约为所比较的最大模型的七分之一,并且跨实验室、跨群体规模都适用,无需为每种情况单独建模。在一项基准测试中,它仅用1%的人工标注样本,就达到了成熟姿态模型使用全部标注时的表现。"
+              },
+              {
+                "t": "p",
+                "x": "代码、训练设置与数据均已公开。负责人Anqi Wu希望MICE能成为社会行为研究的通用起点,她的实验室计划把这些行为表征与脑活动联系起来。该成果于2026年12月11日发布,预印本为Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El cerebro que escucha pondera\npalabras como los modelos de AI",
-          "body": "En 10 oyentes de pódcast, neuronas del hipocampo ponderaron las palabras previas en línea con la atención de un LLM.",
-          "mini_headline": "El cerebro pondera palabras como los LLMs",
+          "headline": "La AI aprende la conducta social\nde ratones con 1% de etiquetas",
+          "body": "El modelo MICE de Georgia Tech lee la conducta social de ratones e iguala una base etiquetada con 1% de etiquetas.",
+          "mini_headline": "La AI lee la conducta social de los ratones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "Puntos de registro en el hipocampo. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Investigadores del Baylor College of Medicine, la Rice University y otras instituciones registraron neuronas individuales del hipocampo de 10 personas con epilepsia mientras escuchaban unos 45 minutos del pódcast The Moth Radio Hour."
-              },
-              {
-                "t": "p",
-                "x": "Las neuronas codificaban el significado de las palabras y la posición de cada palabra dentro de una cláusula. La respuesta a una palabra combinaba su propio significado con contribuciones ponderadas de las palabras anteriores, y esos pesos se correlacionaban con los pesos de atención de un LLM que procesaba el mismo lenguaje."
+                "x": "Tech Xplore informa sobre MICE (Multi-animal Interaction Context Encoder), un modelo autosupervisado de Georgia Tech que lee datos de seguimiento de postura —cabeza, patas y cola— para aprender tanto el movimiento individual como la interacción social en grupos de uno a cuatro ratones. Los modelos que analizan a cada animal por separado pueden hacer que situaciones sociales muy distintas parezcan casi idénticas."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "Cuánto influyó cada palabra previa en \"team\" en el LLM (azul) y en los datos cerebrales (rojo)."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "Los autores sugieren que el hipocampo podría usar cálculos parecidos a la self-attention de un LLM. El estudio se publica en Nature Human Behaviour."
+                "x": "Entrenado con seis conjuntos de datos de conducta de ratones, MICE igualó o superó a los enfoques existentes siendo unas siete veces más pequeño que el mayor modelo con el que se comparó, y funciona en distintos laboratorios y tamaños de grupo sin un modelo propio para cada caso. En una prueba de referencia igualó el rendimiento con todas las etiquetas de un modelo establecido basado en postura usando solo 1% de los ejemplos etiquetados a mano."
+              },
+              {
+                "t": "p",
+                "x": "El código, los ajustes de entrenamiento y los datos son públicos. La investigadora principal, Anqi Wu, espera que MICE sirva como punto de partida general para el estudio de la conducta social, y su laboratorio planea vincular estas representaciones con la actividad cerebral. Publicado el 11 de diciembre de 2026; preprint de Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
               }
             ]
           }
@@ -1603,129 +1293,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "듣는 뇌도 AI처럼\n단어에 무게를 둔다",
-          "body": "팟캐스트 청취자 10명의 해마 뉴런은 LLM 어텐션처럼 앞 단어에 가중치를 뒀다.",
-          "mini_headline": "뇌도 LLMs처럼 단어에 무게를 둔다",
+          "headline": "AI가 라벨 1%로\n쥐의 사회 행동 학습",
+          "body": "Georgia Tech의 MICE가 라벨 1%로 쥐의 사회 행동을 읽어낸다.",
+          "mini_headline": "AI가 읽는 쥐의 사회 행동",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "해마 안의 기록 부위. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine, Rice University 등 여러 기관 연구진은 뇌전증 환자 10명이 The Moth Radio Hour 팟캐스트를 약 45분간 듣는 동안 해마의 개별 뉴런을 기록했다."
-              },
-              {
-                "t": "p",
-                "x": "뉴런은 단어의 의미와 절 안에서 각 단어가 놓인 위치를 부호화했다. 한 단어에 대한 반응은 그 단어 자체의 의미에 앞 단어들의 가중 기여를 더한 것이었고, 이 가중치는 같은 언어를 처리하는 LLM의 어텐션 가중치와 상관관계를 보였다."
+                "x": "Tech Xplore는 Georgia Tech가 만든 자기지도 모델 MICE(Multi-animal Interaction Context Encoder)를 소개했다. 머리, 발, 꼬리 같은 자세 추적 데이터를 읽어 한 마리에서 네 마리에 이르는 쥐 집단의 개별 움직임과 사회적 상호작용을 함께 학습한다. 동물을 따로따로 분석하는 모델은 전혀 다른 사회적 상황을 거의 같아 보이게 만들 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "LLM(파란색)과 뇌 데이터(빨간색)에서 앞선 각 단어가 \"team\"에 미친 영향의 크기."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "저자들은 해마가 LLM의 self-attention과 닮은 계산을 쓸 수 있다고 본다. 연구는 Nature Human Behaviour에 실렸다."
+                "x": "쥐 행동 데이터셋 여섯 개로 학습한 MICE는 기존 방식과 같거나 더 나은 성능을 내면서, 비교 대상 가운데 가장 큰 모델보다 약 일곱 배 작았다. 실험실과 집단 크기가 달라도 각각 별도 모델 없이 작동한다. 한 벤치마크에서는 손으로 라벨한 예시의 1%만으로 기존 자세 기반 모델의 전체 라벨 성능에 맞먹었다."
+              },
+              {
+                "t": "p",
+                "x": "코드와 학습 설정, 데이터는 공개돼 있다. 책임연구자 Anqi Wu는 MICE가 사회 행동 연구의 일반적인 출발점이 되기를 기대하며, 연구실은 이 행동 표현을 뇌 활동과 연결할 계획이다. 2026년 12월 11일 공개, 프리프린트는 Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
               }
             ]
           }
         },
         "ja": {
-          "headline": "聞く脳もAIのように\n言葉に重みを付ける",
-          "body": "ポッドキャスト聴取者10人の海馬ニューロンが、LLMの注意と相関して前の語を重み付けした。",
-          "mini_headline": "脳もLLMsのように言葉を重み付け",
+          "headline": "AIがラベル1%で\nマウスの社会行動を学ぶ",
+          "body": "Georgia TechのMICEは、ラベル1%でマウスの社会行動を読み解く。",
+          "mini_headline": "AIがマウスの社会行動を読む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "海馬における記録部位。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine、Rice Universityなどの研究者は、てんかん患者10人がThe Moth Radio Hourのポッドキャストを約45分聴く間、海馬の個々のニューロンを記録した。"
-              },
-              {
-                "t": "p",
-                "x": "ニューロンは単語の意味と、節の中での各単語の位置を符号化していた。ある単語への応答は、その単語自体の意味に先行する単語からの重み付き寄与を組み合わせたもので、その重みは同じ言語を処理するLLMのアテンション重みと相関していた。"
+                "x": "Tech Xploreは、Georgia TechのMICE(Multi-animal Interaction Context Encoder)を取り上げた。頭、足、尾などの姿勢追跡データを読み、一匹から四匹のマウス集団における個々の動きと社会的相互作用の双方を学ぶ自己教師ありモデルである。動物を個別に解析するモデルでは、まるで違う社会的場面がほぼ同じに見えてしまうことがある。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "LLM(青)と脳データ(赤)で、先行する各単語が「team」にどれだけ影響したか。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "著者らは、海馬がLLMのself-attentionに似た計算を使っている可能性を示唆する。研究はNature Human Behaviourに掲載された。"
+                "x": "六つのマウス行動データセットで学習したMICEは、既存手法と同等かそれ以上の性能を示しつつ、比較対象で最大のモデルより約七倍小さい。研究室や集団サイズが変わっても、個別のモデルを用意せずに機能する。あるベンチマークでは、手作業でラベル付けした例の1%だけで、確立された姿勢ベースのモデルの全ラベル時の性能に並んだ。"
+              },
+              {
+                "t": "p",
+                "x": "コード、学習設定、データは公開されている。研究代表者のAnqi Wuは、MICEが社会行動研究の汎用的な出発点になることを期待し、研究室はこの行動表現を脳活動と結び付ける計画だ。2026年12月11日公開、プレプリントはYen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "倾听的大脑\n像AI模型一样权衡词语",
-          "body": "10名播客听众的海马体单个神经元对前文词语的加权方式与LLM注意力相关。",
-          "mini_headline": "大脑像LLMs一样权衡词语",
+          "headline": "AI用1%标注\n学会小鼠社交行为",
+          "body": "Georgia Tech的MICE仅用1%标注,就读出小鼠群体的社交行为。",
+          "mini_headline": "AI读出小鼠的社交行为",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "海马体中的记录位点。Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Baylor College of Medicine、Rice University等机构的研究人员,在10名癫痫患者收听约45分钟The Moth Radio Hour播客时,记录了他们海马体中的单个神经元。"
-              },
-              {
-                "t": "p",
-                "x": "这些神经元编码了词义以及每个词在从句中的位置。对某个词的反应结合了该词本身的含义与前面各词的加权贡献,而这些权重与处理同一语言的LLM的注意力权重相关。"
+                "x": "Tech Xplore报道了Georgia Tech的自监督模型MICE(Multi-animal Interaction Context Encoder)。它读取头部、爪子和尾巴等姿态追踪数据,学习一到四只小鼠群体中的个体运动与社交互动。若逐只分析动物,差别很大的社交情境在模型看来可能几乎相同。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "在LLM(蓝)和大脑数据(红)中,前面每个词对\"team\"的影响程度。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "作者认为,海马体可能使用类似LLM self-attention的计算。该研究发表于Nature Human Behaviour。"
+                "x": "MICE在六个小鼠行为数据集上训练,性能与现有方法相当或更好,体积约为所比较的最大模型的七分之一,并且跨实验室、跨群体规模都适用,无需为每种情况单独建模。在一项基准测试中,它仅用1%的人工标注样本,就达到了成熟姿态模型使用全部标注时的表现。"
+              },
+              {
+                "t": "p",
+                "x": "代码、训练设置与数据均已公开。负责人Anqi Wu希望MICE能成为社会行为研究的通用起点,她的实验室计划把这些行为表征与脑活动联系起来。该成果于2026年12月11日发布,预印本为Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El cerebro que escucha pondera\npalabras como los modelos de AI",
-          "body": "En 10 oyentes de pódcast, neuronas del hipocampo ponderaron las palabras previas en línea con la atención de un LLM.",
-          "mini_headline": "El cerebro pondera palabras como los LLMs",
+          "headline": "La AI aprende la conducta social\nde ratones con 1% de etiquetas",
+          "body": "El modelo MICE de Georgia Tech lee la conducta social de ratones e iguala una base etiquetada con 1% de etiquetas.",
+          "mini_headline": "La AI lee la conducta social de los ratones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br.jpg",
-                "cap": "Puntos de registro en el hipocampo. Credit: Katlowitz et al., Nature Human Behaviour (2026)"
-              },
-              {
                 "t": "p",
-                "x": "Investigadores del Baylor College of Medicine, la Rice University y otras instituciones registraron neuronas individuales del hipocampo de 10 personas con epilepsia mientras escuchaban unos 45 minutos del pódcast The Moth Radio Hour."
-              },
-              {
-                "t": "p",
-                "x": "Las neuronas codificaban el significado de las palabras y la posición de cada palabra dentro de una cláusula. La respuesta a una palabra combinaba su propio significado con contribuciones ponderadas de las palabras anteriores, y esos pesos se correlacionaban con los pesos de atención de un LLM que procesaba el mismo lenguaje."
+                "x": "Tech Xplore informa sobre MICE (Multi-animal Interaction Context Encoder), un modelo autosupervisado de Georgia Tech que lee datos de seguimiento de postura —cabeza, patas y cola— para aprender tanto el movimiento individual como la interacción social en grupos de uno a cuatro ratones. Los modelos que analizan a cada animal por separado pueden hacer que situaciones sociales muy distintas parezcan casi idénticas."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/the-listening-human-br-1.jpg",
-                "cap": "Cuánto influyó cada palabra previa en \"team\" en el LLM (azul) y en los datos cerebrales (rojo)."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+                "cap": "Credit: Pixabay/CC0 Public Domain"
               },
               {
                 "t": "p",
-                "x": "Los autores sugieren que el hipocampo podría usar cálculos parecidos a la self-attention de un LLM. El estudio se publica en Nature Human Behaviour."
+                "x": "Entrenado con seis conjuntos de datos de conducta de ratones, MICE igualó o superó a los enfoques existentes siendo unas siete veces más pequeño que el mayor modelo con el que se comparó, y funciona en distintos laboratorios y tamaños de grupo sin un modelo propio para cada caso. En una prueba de referencia igualó el rendimiento con todas las etiquetas de un modelo establecido basado en postura usando solo 1% de los ejemplos etiquetados a mano."
+              },
+              {
+                "t": "p",
+                "x": "El código, los ajustes de entrenamiento y los datos son públicos. La investigadora principal, Anqi Wu, espera que MICE sirva como punto de partida general para el estudio de la conducta social, y su laboratorio planea vincular estas representaciones con la actividad cerebral. Publicado el 11 de diciembre de 2026; preprint de Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
               }
             ]
           }

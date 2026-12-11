@@ -7465,6 +7465,111 @@
           "x": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). Ablation studies suggested synthetic data provided a useful training signal for long-tail rare diseases. Chinese Clinical Trial Registry identifier: ChiCTR2500115619."
         }
       ]
+    },
+    "medicine/fda-sepsis-ai-classii": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). This order is effective December 9, 2026. The classification was applicable on April 2, 2024."
+        },
+        {
+          "t": "p",
+          "x": "On May 5, 2023, FDA received Prenosis, Inc.'s request for De Novo classification of the Sepsis ImmunoScore device. On April 2, 2024, FDA issued an order to the requester classifying the device into class II. In this final order, FDA is codifying the classification of the device by adding 21 CFR 880.6316."
+        },
+        {
+          "t": "p",
+          "x": "The device type uses advanced algorithms to analyze patient-specific data to aid health care providers in the prediction and/or diagnosis of sepsis. It is intended for adjunctive use and is not intended to be used as the sole determining factor in assessing a patient's sepsis status."
+        },
+        {
+          "t": "p",
+          "x": "Identified risks include algorithm failure, model bias or failure to generalize, overreliance by the end user, and inadequate input data quality. When FDA classifies a device into class I or II via the De Novo process, it can serve as a predicate for future devices of that type, so sponsors can use the less burdensome 510(k) process."
+        }
+      ]
+    },
+    "medicine/aventusoft-hemotag-clearance": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+          "cap": "The U.S. FDA cleared Aventusoft's Hemotag Vitals device and AI analysis for the noninvasive evaluation of cardiac timing intervals in heart failure patients to avoid readmissions."
+        },
+        {
+          "t": "p",
+          "x": "The U.S. Food and Drug Administration (FDA) has granted 510(k) clearance for Aventusoft's Hemotag Vitals device and analysis software that offers a noninvasive way to measure cardiac timing intervals (CTIs), the timing of the heart's mechanical events, when assessing heart failure patients."
+        },
+        {
+          "t": "p",
+          "x": "ECGs do not measure the mechanical rhythm of the heart. When a heart starts failing, Aventusoft said the mechanical rhythm becomes defective; the new technology will allow a doctor to see the decline hours, days, or even weeks before a cardiac event occurs."
+        },
+        {
+          "t": "p",
+          "x": "Hemotag uses a 30-second test to detect cardiac vibrations from three points on the chest along with a single-lead ECG. The smartphone app then calculates valve timings and derived intervals including IVCT, IVRT, LVET and STR. The company said it is utilized across inpatient hospitalization, outpatient clinics, home health visits and home use."
+        },
+        {
+          "t": "p",
+          "x": "In a prospective randomized study at Memorial Healthcare System in Florida, hospital-to-home transition assessments helped reduce early heart failure readmissions compared to the current standard of care."
+        }
+      ]
+    },
+    "medicine/labcorp-chatgpt-results": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
+        },
+        {
+          "t": "p",
+          "x": "Labcorp said Wednesday it has partnered with OpenAI to help consumers access health information and laboratory testing through ChatGPT. The collaboration enables users to share their laboratory results through ChatGPT's Health service and access Labcorp testing and scheduling services via the artificial intelligence platform."
+        },
+        {
+          "t": "p",
+          "x": "Once a user connects Labcorp to ChatGPT, they can ask the AI about recent test results or tell it to prepare questions for their next appointment. OpenAI launched Health in ChatGPT in July; MyLabcorp account holders can view their results alongside other health information they have shared."
+        },
+        {
+          "t": "p",
+          "x": "In March, Quest Diagnostics, Labcorp's main rival, launched a chat feature powered by Google's Gemini AI models. Labcorp and OpenAI use a permission-based system, and OpenAI said it does not use connected medical records or related conversations to train its foundation models or target ads."
+        }
+      ]
+    },
+    "medicine/bpeasy-colonoscopy-ai-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Adequate bowel preparation is essential for colonoscopy. We developed BPEasy, an artificial intelligence (AI)-driven smartphone app that evaluates stool photographs and alerts patients with poor preparation to attend hospital, and assessed its clinical effectiveness and economic impact."
+        },
+        {
+          "t": "p",
+          "x": "In a single-center, randomized controlled trial (registered at the Chinese Clinical Trial Registry, ChiCTR2300071917), 500 outpatients were randomized to control or app groups. In the intention-to-treat population, adequate bowel preparation [Boston Bowel Preparation Scale (BBPS) ≥ 6] was achieved in 90.0% of app-group patients versus 82.4% of controls (P = 0.014), and excellent preparation (BBPS ≥ 8) in 80.0% versus 54.8% (P < 0.001); mean BBPS was also higher in the app group (8.2 ± 0.8 vs. 7.8 ± 1.2). Adenoma detection did not differ."
+        },
+        {
+          "t": "p",
+          "x": "In a partial societal-perspective cost analysis, the app was cost-saving (US$0.63 per patient; projected annual savings US$18,623.33). BPEasy was associated with improved bowel preparation quality and cost savings; multicenter studies are warranted."
+        }
+      ]
+    },
+    "medicine/mfds-ai-virtual-doctor-ad": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Ministry of Food and Drug Safety (Minister Oh Yu-kyoung) said it has revised the Enforcement Rule of the Medical Devices Act, effective December 10, to build a stable supply system for emergency-introduced medical devices and to protect consumers from false advertising that uses artificial intelligence (AI) technology."
+        },
+        {
+          "t": "p",
+          "x": "The revision was pursued to set out details delegated by the Medical Devices Act amended on June 9. Its main points are: ▲streamlined procedures for designating and supplying emergency-introduced medical devices ▲an expanded scope of pre-review for medical devices ▲administrative penalty standards for ads featuring fake experts recommended through artificial intelligence systems (AI)."
+        },
+        {
+          "t": "p",
+          "x": "The Korea Medical Device Safety Information Institute, commissioned by the ministry, will handle demand surveys, supply planning, import and supply, and information services, and patients and medical institutions will be able to receive guidance on designated products through the institute and use them stably. Whether a product qualifies as a medical device and its classification grade were also added to the scope of pre-review."
+        },
+        {
+          "t": "p",
+          "x": "In addition, the ministry banned ads that risk misleading consumers into believing that experts such as doctors or pharmacists generated with AI endorse or recommend a medical device, and set administrative penalty standards for violations. Medical device manufacturers and importers face (1st) a 15-day sales suspension → (2nd) a 1-month sales suspension → (3rd) a 3-month sales suspension → (4th) a 6-month sales suspension."
+        },
+        {
+          "t": "p",
+          "x": "The ministry expects the revision to ensure a stable supply of the medical devices patients need, and plans to keep refining its medical device safety management system with public safety as the top priority."
+        }
+      ]
     }
   }
 }

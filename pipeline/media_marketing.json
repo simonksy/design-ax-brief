@@ -1,7 +1,31 @@
-{"date":"2026-12-11","section":"marketing","media":[
-{"id":"openai-chatgpt-ads-credits","type":"image","src":"pipeline/media/openai-chatgpt-ads-credits.jpg"},
-{"id":"google-aimode-ad-urls","type":"image","src":"pipeline/media/google-aimode-ad-urls.png"},
-{"id":"ucp-youtube-ads-checkout","type":"video","src":"pipeline/media/ucp-youtube-ads-checkout.mp4","poster":"pipeline/media/ucp-youtube-ads-checkout.jpg"},
-{"id":"butlertill-agentic-buying","type":"image","src":"pipeline/media/butlertill-agentic-buying.jpg"},
-{"id":"profound-coding-agent-marketing","type":"image","src":"pipeline/media/profound-coding-agent-marketing.jpg"}
-]}
+{
+  "date": "2026-12-12",
+  "section": "marketing",
+  "media": [
+    {
+      "id": "marketing-gemini-sponsor-disclosure",
+      "type": "image",
+      "src": "pipeline/media/marketing-gemini-sponsor-disclosure.jpg"
+    },
+    {
+      "id": "chatgpt-ads-business-agent-links",
+      "type": "image",
+      "src": "pipeline/media/chatgpt-ads-business-agent-links.jpg"
+    },
+    {
+      "id": "meta-muse-smb-australia",
+      "type": "image",
+      "src": "pipeline/media/meta-muse-smb-australia.jpg"
+    },
+    {
+      "id": "idomoo-samsung-ai-video-ads",
+      "type": "image",
+      "src": "pipeline/media/idomoo-samsung-ai-video-ads.jpg"
+    },
+    {
+      "id": "bundeskartellamt-ai-shopping-agents",
+      "type": "image",
+      "src": "pipeline/media/bundeskartellamt-ai-shopping-agents.jpg"
+    }
+  ]
+}

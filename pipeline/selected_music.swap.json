@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "section": "music",
+  "items": [
+    {
+      "title": "As major labels sign with Suno and ElevenLabs, indie labels fight for their rights",
+      "url": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+      "source": "MusicTech",
+      "published_iso": "2026-12-11T15:49:13Z",
+      "og_image": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+      "excerpt": "Majors have signed AI music licensing deals with Suno and ElevenLabs. When Secretly Publishing offered its roster an ElevenLabs deal, almost nobody took it; indie labels explain how they are negotiating AI licensing on their own terms.",
+      "tool": "Music",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "rationale": "The whole piece is about AI training and licensing deals. It gives the indie-label side of how artists are being offered (and refusing) AI licences, including Secretly Publishing's roster turning down an ElevenLabs deal."
+    }
+  ],
+  "dedup": {
+    "checks": {
+      "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://elevenlabs.io/blog/impact-album": {
+        "verdict": "follow-up",
+        "nearest": "https://elevenlabs.io/blog/impact-nyc-summit",
+        "new_action": "Release of the 'Impact Album, Volume 1' on ElevenMusic (7 artists, Abbey Road Studio Three session). The 11-13 card covered the free voice-restoration programme, not this album."
+      },
+      "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/": {
+        "verdict": "new",
+        "nearest": "https://www.musicbusinessworldwide.com/11m-backed-ai-startup-sonilo-founded-by-tiktok-veterans-inks-licensing-deal-with-symphonic-to-train-its-model-on-opted-in-indie-recordings/",
+        "new_action": ""
+      },
+      "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
+        "new_action": "A magistrate judge ruled on UMG/Sony's motion to compel against Bond Capital: internal opinions are shielded, meeting/call notes with Suno must be produced."
+      },
+      "https://arxiv.org/abs/2612.09442": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2611.29225",
+        "new_action": ""
+      }
+    },
+    "note": "SWAP pass: removed the CMU Music Fights Fraud Alliance pick because the enrichment fetch found AI only incidental (two passing lines). Replaced it with #3, the MusicTech indie-label AI licensing feature, which is about AI licensing throughout. It is not a repeat: the history_match is the 11-19 Sonilo/Symphonic deal, and the 12-11 LANDR Fair Trade AI card is a different deal; this piece is indie-label interviews, including Secretly Publishing's roster declining an ElevenLabs deal. Earlier drops stand: #2 Music Ally Getty/Stability analysis (same appeal ruling carded 12-11 in politics); #6 BBC Australia AI-copyright campaign (running story carded 11-17/11-20/11-23; no new government decision); #14 1010music SDK (AI incidental; repeats the 11-29 MPC SDK angle); #11 SkyAudio (off-list source, no og_image). I did not choose #4 Hypebot fan-remix trend piece (broader trend commentary), #12 TikTok 2027 trends (AI is one of several trends), or #7/#9 arXiv (one research card max; R2Sing is close to the 12-05 Mureka-Synth card). Upstream story_dedup had already removed the CMU Getty item and the sonicLAB SSNN v2 item."
+  }
+}

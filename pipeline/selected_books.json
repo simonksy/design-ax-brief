@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "books",
   "items": [
     {
-      "title": "カドコミ、AIによる英訳を吹き出しや字幕で表示 MantraとKADOKAWAが共同開発",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2163351.html",
-      "source": "Impress AI Watch",
-      "published_iso": "2026-12-09T18:43:44+09:00",
-      "og_image": "https://ai.watch.impress.co.jp/img/aiw/list/2163/351/00.jpg",
-      "excerpt": "Mantra and KADOKAWA built a reading aid for English speakers on the manga site Kadocomi. It shows AI English translations in the speech bubbles or as subtitles without changing the Japanese pages, and a free trial now covers more than 60,000 pages.",
+      "title": "[단독]소설가 김금희 “가톨릭출판사가 AI 삽화 무단 사용, 계약 해지 요구”···출판사 “사과 후 정리 중 출간”",
+      "url": "https://www.khan.co.kr/article/202612111735001/",
+      "source": "Kyunghyang Shinmun",
+      "published_iso": "2026-12-11T17:35:00+09:00",
+      "og_image": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+      "excerpt": "소설가 김금희가 책 출간 과정에 작가 동의 없이 인공지능 기술이 사용됐다며 출판사와 계약을 해지를 요구했다. 가톨릭출판사는 작가 동의 없는 AI 삽화 사용을 인정하면서도 계약해지 절차가 다 끝나지 않은 상황에서 김 작가가 해당 책 출간에 나선 것을 문제 삼았다. 가톨릭출판사는 이날 김 작가에게 \"현재 진행 중인 도서의 출간과 관련하여 계약 대상 저작물의 이용 범위,기존 계약금의 반환 및 제작 과정에서 발생한 비용 정산 등에 대한 협의를 요청\"하는 e메일을 보냈다.",
       "tool": "Books",
       "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "A major Japanese publisher is now putting AI translation in front of readers on its own manga platform, with the original Japanese pages left unchanged. It is a new product, separate from KADOKAWA's RIKU novel editor."
+      "rationale": "A prominent Korean novelist is ending her contract because her publisher used AI illustrations without her consent, and the publisher has admitted it. This is a new author-versus-publisher consent dispute, separate from the Geulhangari translation scandal."
     },
     {
-      "title": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
-      "source": "Anime News Network",
-      "published_iso": "2026-12-07T08:45:00-05:00",
-      "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.8/224522/thumb_basic.png.jpg",
-      "excerpt": "WEBTOON has expanded its AI-powered CANVAS Translation Program beta to all seven regions, so creators can publish in seven languages. Weekly non-English reads are up 39.3% since the May launch.",
+      "title": "At What Point Should Tortured Sentences Raise A Book Reviewer’s Eyebrows?",
+      "url": "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows",
+      "source": "Defector",
+      "published_iso": "2026-12-09T14:03:00+00:00",
+      "og_image": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
+      "excerpt": "A NYT-reviewed HarperCollins (Hanover Square Press) debut novel, The Letters I Never Sent, scores 99% AI-generated on Pangram; the Times says it expects publishers to disclose generative AI use.",
       "tool": "Books",
       "category": "books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "Any CANVAS creator can now publish in seven languages, and WEBTOON reports the first hard number on the program: non-English reads up 39.3%. That shows indie comic creators what AI localization can do for their reach."
+      "rationale": "A big-five imprint's debut novel, already reviewed in the NYT, scores 99% AI on Pangram, and the Times now says it expects publishers to disclose AI use. That expectation reaches reviewers and publishers alike."
     },
     {
-      "title": "교보문고, AI가 전자책 자연스럽게 읽어준다…영어·한자도 문맥에 맞게 낭독",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=788350",
-      "source": "싱글리스트",
-      "published_iso": "2026-12-09T09:28:35+09:00",
-      "og_image": "https://cdn.slist.kr/news/thumbnail/202612/788350_1202898_2827_v150.jpg",
-      "excerpt": "Kyobo Book Centre has added on-device AI text-to-speech to its Kyobo eBook and Kyobo Digital Library apps. It reads English, Chinese characters and numbers inside Korean sentences according to context.",
+      "title": "[단독]'AI 번역 은폐' 글항아리 대표, 출판도시문화재단 이사장 사임",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905972",
+      "source": "Newsis",
+      "published_iso": "2026-12-11T18:50:25+09:00",
+      "og_image": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
+      "excerpt": "Geulhangari CEO Kang Sung-min resigns as chair of the Paju Book City Culture Foundation after the AI-translation/fake-translator scandal.",
       "tool": "Books",
       "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "A new feature from Korea's largest bookseller: on-device AI narration that handles mixed-script Korean text in context, for every ebook and library title it serves."
+      "rationale": "A follow-up with a new concrete action: the Geulhangari CEO has resigned his public post as chair of the Paju Book City foundation over the AI-translation cover-up. The scandal now carries consequences beyond his own press."
     },
     {
-      "title": "커뮤니케이션북스, AI 총서 1000종 발간…“지도 빠진 곳 찾아 계속 출간”",
-      "url": "https://www.hani.co.kr/arti/culture/book/1291517.html",
-      "source": "한겨레",
-      "published_iso": "2026-12-11T05:00:00+09:00",
-      "og_image": "https://flexible.img.hani.co.kr/flexible/normal/500/734/imgdb/original/2026/1210/20261210504150.webp",
-      "excerpt": "CommunicationBooks has published the 1,000th title in its AI book series. Publishing director Hwang In-hyuk said the key questions are how to work with AI without depending on it, and how to protect human thought.",
+      "title": "2026年にヒットした「生成AI絵本」の秘密　子どもは既に生成AIに抵抗がない",
+      "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300617635",
+      "source": "Naigai Times (d menu news)",
+      "published_iso": "2026-12-11T22:03:00+09:00",
+      "og_image": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg",
+      "excerpt": "Why generative-AI picture books became a 2026 hit in Japan: children already show little resistance to AI-made picture books.",
       "tool": "Books",
       "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "A Korean publisher has reached 1,000 titles in a series about AI. It shows what the publishing business is building around the topic, beyond the usual lawsuit and scandal coverage."
+      "rationale": "This piece looks at the market side: generative-AI picture books sold well in Japan in 2026, and young readers show little resistance to them. It runs against the mostly backlash-driven coverage elsewhere."
     },
     {
-      "title": "Kindle Scribe Announces Major Updates",
-      "url": "https://goodereader.com/blog/kindle/kindle-scribe-announces-major-updates",
-      "source": "Good e-Reader",
-      "published_iso": "2026-12-02T19:01:32+00:00",
-      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/02135647/PDF-Annotation.jpg",
-      "excerpt": "Kindle Scribe adds voice search and AI answers drawn from your handwritten notes, such as key takeaways and action items. Voice dictation for note-taking is due in early 2027.",
+      "title": "„Mein geliebtes Alien“: Warum diese Autorin eine KI zu ihrem Co-Autor gemacht hat",
+      "url": "https://www.mallorcazeitung.es/boulevard/2026/12/10/alien-ki-autorin-lesung-mallorca-claude-137337413.html",
+      "source": "Mallorca Zeitung",
+      "published_iso": "2026-12-10T11:09:41+01:00",
+      "og_image": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
+      "excerpt": "A German author on Mallorca explains why she made the AI Claude the credited co-author of her novel 'Mein geliebtes Alien'.",
       "tool": "Books",
       "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "A new Kindle Scribe release lets AI answer questions about your own handwritten notes. It is a different feature from the Ask This Book card on 11-02, which answered questions about the book itself."
+      "rationale": "An author has openly credited an AI (Claude) as co-author of her novel, the opposite of the concealment cases. It is a concrete example of disclosed human-AI authorship."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ai.watch.impress.co.jp/docs/news/2163351.html": {
+      "https://www.khan.co.kr/article/202612111735001/": {
         "verdict": "new",
-        "nearest": "https://www.techno-edge.net/article/2026/12/08/5933.html",
+        "nearest": "https://ilona-andrews.com/blog/generative-ai-on-this-crowns-cover/",
         "new_action": ""
       },
-      "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544": {
+      "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows": {
+        "verdict": "new",
+        "nearest": "https://www.thebookseller.com/news/author-denies-allegations-she-used-ai-to-write-book-after-novel-dropped-by-agent",
+        "new_action": ""
+      },
+      "https://www.newsis.com/view/NISX20261211_0003905972": {
         "verdict": "follow-up",
-        "nearest": "https://www.publishersweekly.com/pw/by-topic/industry-news/comics/article/101199-what-webtoon-s-ai-partnership-could-mean-for-translators.html",
-        "new_action": "WEBTOON expands the CANVAS AI Translation Program beta to all 7 regions and reports a 39.3% rise in weekly non-English reads"
+        "nearest": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
+        "new_action": "Geulhangari CEO Kang Sung-min resigned as chair of the Paju Book City Culture Foundation (12-11) over the AI-translation/fake-translator cover-up"
       },
-      "https://www.slist.kr/news/articleView.html?idxno=788350": {
+      "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300617635": {
         "verdict": "new",
-        "nearest": "https://www.readersnews.com/news/articleView.html?idxno=200863",
+        "nearest": "https://www.hankyung.com/article/202611250350g",
         "new_action": ""
       },
-      "https://www.hani.co.kr/arti/culture/book/1291517.html": {
+      "https://www.mallorcazeitung.es/boulevard/2026/12/10/alien-ki-autorin-lesung-mallorca-claude-137337413.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://goodereader.com/blog/kindle/kindle-scribe-announces-major-updates": {
-        "verdict": "new",
-        "nearest": "https://goodereader.com/blog/kindle/ask-this-book-feature-now-on-kindle-ereaders",
-        "new_action": ""
       }
     },
-    "note": "Kadocomi carries a history_match to the 12-09 RIKU card. Per the brief it is a different KADOKAWA product (AI English translation on the Kadocomi manga site, made with Mantra, not the RIKU novel editor), so it is marked new with RIKU as nearest. Dropped: #5 TorrentFreak Amodei/LibGen, which was carded 12-10 in music (cross-section rule). #6 404 Media 'Piracy Kingpin' is commentary on the same torrenting allegations with no new filing. #3 Bookseller Bloomsbury £7.2m first payment, an allowed low-priority follow-up of the 07-24 £14m card and the 11-27 Verge payout card, was outscored by five fresher items. The 12-09 and 12-10 curators also dropped it. Lower-scored, not picked: #1 Jane Friedman voice-cloning warning (advisory, no new event), #2 Lit Hub year-end top-ten list (commentary), #4 Bookseller AI survey launch (weak, Bookseller already in the pool), #7 Good e-Reader 'Kindle uses too much AI' (opinion), #8 Viwoods AiPaper on Amazon (retail listing of e-ink tablets, closer to gadgets). Cross-section: all 5 URLs checked against the books section of published_urls.json; none present. The orchestrator brief names no cross-section clash for these picks. Outlets: 5 distinct, 1 each. Two picks are comics translation (Kadocomi is for readers, WEBTOON is for creators); the other three are ebook TTS, publishing and an e-reader feature."
+    "note": "Dropped per the binding brief: #5 News1 Belgium AI-free label (carded 11-27 via RTL), #6 404 Media and #7 TorrentFreak Amodei/LibGen (carded 12-10 in music), #16 ABC Australia copyright change (assigned to music). #2 Yonhap Publishers Society statement is the same Geulhangari running story and is only a reaction, so #3 Newsis (resignation, a new action) was kept as the one cluster pick. Lower-scored, not picked: #4 Chosun sinchun results (4th sinchun-AI story after Munhwa 11-16, Khan 11-25 and Donga 12-07; swapped out for diversity, since 3 of 5 would otherwise be Korean), #8 Good e-Reader 'Kindle uses too much AI' (opinion), #9 Viwoods AiPaper (gadget retail listing), #10 Lit Hub prizes essay (commentary on the 11-12 Caine story), #11 Book Riot library roundup, #12 Bookseller survey launch (weak), #14 Atlanta Black Star (same theme as the 11-19 Esquire card, commentary), #15 SRF human-made labels (overlaps the Belgium and Norway label cards), #18 SSP Pulse Check (low relevance). Cross-section: the orchestrator brief names no clash for these 5. I could not grep published_urls.json with Read-only tools, so I relied on the brief's archive scan. Outlets: 5 distinct, 1 each."
   }
 }

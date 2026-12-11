@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "section": "politics",
+  "user_selection": "none (deferred - curator chose)",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
+      "source": "Bar & Bench",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "published_iso": "2026-12-10T13:17:17Z",
+      "og_image": null,
+      "excerpt": "Justice Girish Kathpalia sought sealed-cover comments from an additional sessions judge whose order contained an unfinished template line suggesting AI or software drafting, stayed the trial proceedings and listed the matter for 20 January 2027.",
+      "axis": "policy",
+      "rationale": "A decided court action where AI is the whole story: a High Court stayed a trial and demanded a sealed-cover explanation after an AI prompt surfaced in a judge's order - a concrete accountability step on judicial AI use, and it adds a non-US, judiciary angle next to three US bills and an EU report."
+    }
+  ],
+  "dedup": {
+    "checks": {
+      "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order": {
+        "verdict": "new",
+        "nearest": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
+        "new_action": ""
+      },
+      "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
+        "verdict": "new",
+        "nearest": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+        "new_action": ""
+      },
+      "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models": {
+        "verdict": "new",
+        "nearest": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+        "new_action": ""
+      },
+      "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/": {
+        "verdict": "new",
+        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
+        "new_action": ""
+      }
+    },
+    "note": "SWAP pass: removed #1 BIS quantum/semiconductor interim final rule (enrichment fetch: AI mentioned once in passing in a 50-page quantum/chip rule - AI is not the story); replaced with #11 Delhi High Court order over an AI prompt in a sessions judge's order (decided court action: sealed-cover explanation sought, trial stayed, listed 20 Jan 2027; nearest published Indian-court items are the 12-07 Madras HC Prabhu personality-rights order and the 12-01 OpenAI Indian copyright plea - different courts, different issues). Chosen over #3 Cotton Open Source AI Leadership Act because it would be a third US federal bill and topically overlaps the TRACE Act pick (both on foreign-adversary open models); over #17 Maryland emergency because Yonhap reports AI only as 'appears to have been used'; over #8 EU Grand Challenge (funding call, weaker policy action, and a second digital-strategy.ec.europa.eu card). Outlet count after swap: house.gov 2, Bar & Bench 1, EC digital-strategy 1, Virginia Mercury 1. Earlier drops unchanged: #10 MHRA (medicine-only per orchestrator); #25 Tom's Hardware Anthropic torrenting (carded 12-10 in music); #15 Register datacenter MPs session (likely-repeat of 12-06); #13 Verge Warren speech and #14 Axios 'soft nationalization' (commentary/reporting, no decision); #21 ActuIA EU AI Act proceedings (second-hand report); #4 Slotkin caucus vote (follow-up of 11-23 AP story, reserve). Still-fresh reserves: #3 Cotton, #6 Dingell, #7 AOC/Schiff, #8 EU Grand Challenge, #17 Maryland, #18-#19 Yonhap, #20 copyright-chief rider, #22 NJ liability bill, #24 Tung Tung Sahur ruling."
+  }
+}

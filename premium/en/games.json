@@ -15396,6 +15396,151 @@
           "x": "Nintendo itself has not formally revealed or spoken about this \"NDSR\" tech."
         }
       ]
+    },
+    "games/petit-planet-hanbok-npc": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+          "cap": "Planet life simulation game ‘Petit Planet’ © HoYoverse"
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse's new title 'Petit Planet' has sparked controversy over cultural appropriation after an in-game AI character referred to Hanbok as \"traditional Chinese clothing.\" HoYoverse stated on December 7 that it believes an error occurred while the AI was interpreting the meaning of user questions and is currently working on improvements."
+        },
+        {
+          "t": "p",
+          "x": "When a player asked AI character 'Nalo', \"What is Hanbok?\", Nalo replied, \"I've heard of it before,\" and then added, \"Ah, it's traditional Chinese clothing, right?\" Screenshots spread rapidly across domestic gaming communities."
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse said, \"This issue is presumed to have stemmed from an error as the AI interpreted the linguistic meaning of the user's question, and we are closely investigating the specific root cause.\" It added that it is continuing efforts on multilingual training and enhancements for the AI chat functionality."
+        },
+        {
+          "t": "p",
+          "x": "'Petit Planet' is a life simulation game launched globally by HoYoverse on December 4 across PC, iOS, and Android. According to HoYoverse, global pre-registrations surpassed 10 million players."
+        },
+        {
+          "t": "p",
+          "x": "In 2020, Papergames' 'Shining Nikki' ended Korean service one week after launch following a similar Hanbok dispute."
+        }
+      ]
+    },
+    "games/dream-cubed-minecraft-worlds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Researchers from New York University and Japanese AI lab Sakana AI have built Dream-Cubed, officially described as “a new large-scale dataset and family of generative models for generating Minecraft worlds at block resolution.” It has been trained on billions of cubes and blocks from both player-authored (with permission) and procedurally generated maps."
+        },
+        {
+          "t": "p",
+          "x": "Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes will be presented as a spotlight at NeurIPS2026 in Sydney on Dec 9."
+        },
+        {
+          "t": "p",
+          "x": "The researchers say little attention has been paid to generative AI for interactive 3D environments. Minecraft was chosen because it is the best-selling video game of all time and facilitates user mods and maps. Dream-Cubed can create new Minecraft landscapes, buildings, and maps that look realistic and are fully editable and playable, including winding rivers, snow-capped mountains, cave systems, and structured settlements."
+        },
+        {
+          "t": "p",
+          "x": "It relies on the same transformer architecture behind LLM technology, but predicts cubes instead of words. Its output supports inpainting, outpainting, and user-defined block-conditioned generation as a free byproduct of the training objective."
+        },
+        {
+          "t": "p",
+          "x": "The work could also give gamers and modders better, faster tools to make their own maps and worlds."
+        }
+      ]
+    },
+    "games/gta6-lucia-tga-speech": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Manni L. Perez, the actor behind fan-favorite GTA 6 protagonist Lucia, has just won Best Performer at The Game Awards 2026, and instead of giving a generic speech thanking her friends and family, she took the opportunity to not-so-subtly bash AI's role in game development on the global stage. You know, just Lucia stuff."
+        },
+        {
+          "t": "p",
+          "x": "Taking the stage at the show following her win, Perez said she was originally planning \"a whole speech\" she'd written, but decided at the last-minute to \"wing it ... Sorry, Rockstar,\" she said, before going into a thinly veiled rant against the place of AI in art."
+        },
+        {
+          "t": "p",
+          "x": "\"Seeing how great of this cultural phenomenon GTA's become. I truly believe that it's a testament of what happens when actual artists, real people, real creatives, come together and collaborate on something – not just systems, not just AI, but people,\" said Perez."
+        },
+        {
+          "t": "p",
+          "x": "\"Rockstar has 5,000-plus employees that I've got to work with, the privilege to work with, and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years. So, I want to say thank you to them, because watching their love for video games and passion made me come to work every day.\""
+        },
+        {
+          "t": "p",
+          "x": "In a year where a disproportionate amount of stories I write are about game developers embracing AI in game development to some degree, it's extremely refreshing hearing a prominent video game actor take the time to embrace human creativity and implicitly reject AI as a creative tool. I know Jason would be proud."
+        }
+      ]
+    },
+    "games/jordan-studios-ai-value": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Farah Abandah's team at Golden Lynx had an AI agent write a game design document in minutes, then spent hours fixing it. Maysalward founder and CEO Nour Khrais pays about 10 times more for the routine work his studio now hands to AI. Yet both studios still fully back the technology, they said at PGC Jordan in a panel titled 'The Acceleration of AI: Staying Relevant When Everything Changes'."
+        },
+        {
+          "t": "p",
+          "x": "Abandah judges any tool by return on investment. Her team found the value came from working out which tasks AI could handle, not from buying the most expensive subscription."
+        },
+        {
+          "t": "video",
+          "yt": "crW2e7cfsrg"
+        },
+        {
+          "t": "p",
+          "x": "Maysalward decided a few years ago to move 25% of its operations to AI. The team built its own agents for quality assurance, bug fixing and routine coding. Game design stayed with people. \"Tokens means money,\" Khrais said. \"So use your tokens in a correct way.\""
+        },
+        {
+          "t": "p",
+          "x": "\"You have to have experience first before engineering the right prompt,\" Abandah said. \"If I am using an AI tool right now, I don't think I will be using it tomorrow at all.\""
+        },
+        {
+          "t": "p",
+          "x": "Khrais requires indie developers seeking Maysalward's support to use AI: \"I need to see AI in your workflow. I need to see prototyping through AI.\" But \"Prototyping is not a game,\" he said, and Abandah added: \"There's no way that I can assign a whole game to develop to an AI.\""
+        }
+      ]
+    },
+    "games/unreal-5-9-canvas-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+        },
+        {
+          "t": "p",
+          "x": "Unreal Engine 5.9 brings more of your workflow into the editor. Automate more tasks with expanded Python scripting, work with your preferred AI agent through Unreal Assistant and Unreal MCP, and generate assets alongside your project content and references in Unreal Canvas."
+        },
+        {
+          "t": "p",
+          "x": "Unreal MCP (Experimental) now launches automatically with the editor and keeps agent sessions connected across restarts. Agents can see viewport screenshots and use expanded toolsets to render scenes, profile performance, debug and test gameplay, and build levels."
+        },
+        {
+          "t": "p",
+          "x": "New capabilities in the Unreal Assistant, formerly the Epic Developer Assistant (EDA), enable you to work with Claude Code, Codex, Cursor, or OpenCode directly in the Unreal Editor."
+        },
+        {
+          "t": "p",
+          "x": "Generate concept art, images, 3D meshes, and video directly in the editor with Unreal Canvas (Experimental). Start with text prompts, reference images, or your own scenes, and connect your preferred AI models using your own API keys."
+        },
+        {
+          "t": "p",
+          "x": "The new experimental Guided Animation plugin brings AI-assisted animation generation to Sequencer, with NVIDIA Kimodo as its first pose generator. This release also introduces the web as a target platform, powered by WebAssembly and WebGPU."
+        }
+      ]
     }
   }
 }

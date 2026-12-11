@@ -14329,6 +14329,127 @@
           "x": "“Desde la perspectiva de la química de procesos, cada paso de purificación que se puede evitar se traduce en ahorro de costos”, afirma Stanisław Jastrzębski, de Molecule One. Richmond Sarpong, de UC Berkeley, señala que los rendimientos modestos y la limitada variedad de sustratos siguen siendo obstáculos."
         }
       ]
+    },
+    "science/deepenso-two-year": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Science Advances informa sobre DeepENSO, un modelo de aprendizaje profundo que predice campos tridimensionales de temperatura en los océanos tropicales incorporando la física del oscilador de recarga no lineal extendido (extended nonlinear recharge oscillator, XRO). La predicción del ENSO a varios años ha seguido siendo difícil sobre todo porque los pronósticos deben cruzar varias barreras de predictibilidad de primavera (spring predictability barriers, SPBs)."
+        },
+        {
+          "t": "p",
+          "x": "Los autores informan de pronósticos del ENSO con destreza a plazos de 24 a 26 meses, que cruzan dos veces las SPBs en cada estación de inicialización entre 1982 y 2025, y de una evolución 3D precisa de la temperatura del océano superior. Al representar el acoplamiento entre cuencas, el modelo también ofrece pronósticos de largo plazo de la variabilidad del Atlántico norte tropical (14 meses), el Atlantic Nino (6 meses) y el Indian Ocean Dipole (8 meses)."
+        },
+        {
+          "t": "p",
+          "x": "Pronosticó el desarrollo de condiciones de El Nino en 2026 con dos años de antelación. Artículo: Li, Fedorov, Kim y colegas, Sci. Adv. (11 de diciembre de 2026), doi 10.1126/sciadv.aej4669."
+        }
+      ]
+    },
+    "science/pcomole-protein-shrink": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Penn Engineering presenta pCoMole (Pareto-Constrained Molecule Editing with Discrete Flows), una herramienta de AI que acorta moléculas sin perder las propiedades que las hacen útiles. En lugar de generar muchos diseños más pequeños y cribarlos después, usa predicciones sobre las propiedades de la molécula terminada para guiar cada paso de edición, apoyándose en el modelo de péptidos PeptiVerse del laboratorio."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+          "cap": "Pranam Chatterjee y Tong Chen comentan parte de las matemáticas que hay detrás de pCoMole. Credit: Sylvia Zhang, Penn Engineering"
+        },
+        {
+          "t": "p",
+          "x": "El tamaño importa porque barreras biológicas como la barrera hematoencefálica (blood-brain barrier) y las membranas celulares filtran las moléculas en parte por su tamaño, y por eso proteínas grandes como Cas9 son difíciles de administrar. El autor principal Pranam Chatterjee compara quitar partes de una proteína con retirar componentes de un teléfono: lo habitual es que deje de funcionar."
+        },
+        {
+          "t": "p",
+          "x": "El investigador posdoctoral Lin Zhao modificó bacterias para producir tres variantes de GFP alrededor de 4% más cortas, dos de pCoMole y una diseñada a mano (hand-designed). Ambos diseños de AI siguieron brillando en verde; la versión manual, un aminoácido más corta, no lo hizo. En pruebas computacionales pCoMole encontró una GFP más corta con un brillo previsto de al menos el triple que el original en unos 11 minutos, algo que Raygun y SCISOR no igualaron en una hora."
+        },
+        {
+          "t": "p",
+          "x": "En el plano computacional el equipo también recortó una versión de Cas9 en más de 11% con su capacidad de reconocimiento de ADN (DNA-recognition) prevista intacta, y diseñó moléculas similares a la semaglutida (semaglutide-like) que, según las predicciones, duran más del doble en el cuerpo. La validación experimental es el siguiente paso. El artículo se presentó en NeurIPS 2026 (fecha del artículo: 18 de noviembre de 2026)."
+        }
+      ]
+    },
+    "science/cornell-orbit-construction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore informa de que investigadores de Cornell construyeron un modelo del mundo en espacio latente (latent-space) que compara embeddings de imágenes de satélite tomadas con un año de diferencia para detectar obras y otros cambios en cualquier punto de la Tierra, desde campos de refugiados y campos de béisbol hasta centros de datos y almacenes."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+          "cap": "El modelo del mundo en espacio latente (latent-space) del equipo detecta eventos de cambio y predice sus estados futuros y sus fechas de finalización. Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Se entrenó con unos 2 millones de imágenes que abarcan 64 tipos de eventos en más de 21,000 ubicaciones, y detecta cambios con más de 90% de precisión. También prevé fechas de finalización con un error mediano de unos tres días, hasta nueve meses antes. La autora principal Lekha Revankar señala que el trabajo anterior no se habría podido hacer sin una persona sentada allí verificándolo todo."
+        },
+        {
+          "t": "p",
+          "x": "Publicado el 11 de diciembre de 2026 (Tom Fleischman, Cornell University). Preprint: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
+        }
+      ]
+    },
+    "science/gatech-mice-social": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore informa sobre MICE (Multi-animal Interaction Context Encoder), un modelo autosupervisado de Georgia Tech que lee datos de seguimiento de postura —cabeza, patas y cola— para aprender tanto el movimiento individual como la interacción social en grupos de uno a cuatro ratones. Los modelos que analizan a cada animal por separado pueden hacer que situaciones sociales muy distintas parezcan casi idénticas."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+          "cap": "Credit: Pixabay/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "Entrenado con seis conjuntos de datos de conducta de ratones, MICE igualó o superó a los enfoques existentes siendo unas siete veces más pequeño que el mayor modelo con el que se comparó, y funciona en distintos laboratorios y tamaños de grupo sin un modelo propio para cada caso. En una prueba de referencia igualó el rendimiento con todas las etiquetas de un modelo establecido basado en postura usando solo 1% de los ejemplos etiquetados a mano."
+        },
+        {
+          "t": "p",
+          "x": "El código, los ajustes de entrenamiento y los datos son públicos. La investigadora principal, Anqi Wu, espera que MICE sirva como punto de partida general para el estudio de la conducta social, y su laboratorio planea vincular estas representaciones con la actividad cerebral. Publicado el 11 de diciembre de 2026; preprint de Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
+        }
+      ]
+    },
+    "science/alphafold-kinome-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind presentó AlphaFold Kinome, un modelo de biología molecular basado en AlphaFold 3 que predice cómo las enzimas de señalización de la célula —las cinasas, que en conjunto forman el kinome— accionan los interruptores moleculares que coordinan sus respuestas. Junto con EMBL-EBI, publica en la AlphaFold Database más de 150 millones de predicciones de señalización de cinasas en seis especies."
+        },
+        {
+          "t": "p",
+          "x": "En más del 95% de los sitios de fosfato conocidos en proteínas, los científicos aún no saben qué cinasa acciona el interruptor. El modelo trata en 3D, de forma conjunta, la cinasa, la proteína diana completa y los cofactores esenciales."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+        },
+        {
+          "t": "p",
+          "x": "Evaluado con las 372 cinasas humanas de serina y treonina activas, una cinasa conocida suele aparecer entre sus 12 primeras predicciones, frente a las 33 primeras en los cribados de péptidos de laboratorio húmedo. Una puntuación de confianza por sitio clasifica las predicciones en cinco niveles y marca los sitios de confianza Very Low para abstenerse."
+        },
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+          "cap": "La precisión del modelo mejora cuanto más alta es la puntuación de confianza por sitio."
+        },
+        {
+          "t": "p",
+          "x": "Entrenado solo con datos de humanos y ratones, situó la cinasa verdadera en una posición mediana de 4 entre 109 cinasas de levadura de fisión. En el laboratorio de Sir Paul Nurse en el Francis Crick Institute, las dianas de Ark1 recién predichas perdieron sus marcas de fosfato a los pocos minutos de desactivar la cinasa."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+          "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
+        }
+      ]
     }
   }
 }

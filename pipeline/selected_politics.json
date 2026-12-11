@@ -1,96 +1,112 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "politics",
+  "user_selection": "none (deferred - curator chose)",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
+      "source": "Bar & Bench",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "published_iso": "2026-12-10T13:17:17Z",
+      "og_image": null,
+      "excerpt": "Justice Girish Kathpalia sought sealed-cover comments from an additional sessions judge whose order contained an unfinished template line suggesting AI or software drafting, stayed the trial proceedings and listed the matter for 20 January 2027.",
+      "axis": "policy",
+      "rationale": "A decided court action where AI is the whole story: a High Court stayed a trial and demanded a sealed-cover explanation after an AI prompt surfaced in a judge's order - a concrete accountability step on judicial AI use, and it adds a non-US, judiciary angle next to three US bills and an EU report."
+    },
+    {
+      "rank": 2,
+      "title": "Balint, Trahan, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation",
+      "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
+      "source": "Rep. Becca Balint (house.gov)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "published_iso": "2026-12-09T19:21:14Z",
+      "og_image": "https://balint.house.gov/images/balint-og.jpg",
+      "excerpt": "Reps. Balint and Trahan and Sens. Blumenthal and Schiff introduced the bicameral Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act, giving people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do.",
+      "axis": "policy",
+      "rationale": "Bicameral bill text making developers liable for harm caused by autonomous AI agents - directly changes the legal exposure of anyone building with agents."
+    },
+    {
+      "rank": 3,
+      "title": "Gottheimer, Moolenaar Introduce Bipartisan TRACE Act to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "source": "Rep. Josh Gottheimer (house.gov)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "published_iso": "2026-12-09T17:00:00Z",
+      "og_image": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2021/11/category-press_50-scaled.jpeg",
+      "excerpt": "The TRACE Act would require open-source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, agents and hacking tools developed by foreign adversaries including China. China's foreign ministry responded on 12-10 that countries should not overstretch national security on AI.",
+      "axis": "geopolitics",
+      "rationale": "Bipartisan bill that would impose registration on uploads/downloads of foreign-adversary AI models on Hugging Face/GitHub - a concrete open-model access rule; China's objection attributed to its foreign ministry."
+    },
+    {
+      "rank": 4,
+      "title": "A report evaluates manipulation risks by AI models (EU AI Office)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "source": "European Commission AI Office (digital-strategy)",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "published_iso": "2026-12-09T14:10:54Z",
+      "og_image": null,
+      "excerpt": "Commission-procured report 'Evaluating AI Models for Harmful Manipulation' (CeSIA, Transluce, FAR.AI et al.) sets out 10 manipulation scenarios, maps benchmarks, adds new evaluations and reports results for GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash.",
+      "axis": "public opinion / manipulation",
+      "rationale": "Official EU AI Office release on how frontier models can manipulate people, with named-model results - covers the public-opinion axis and signals how the AI Act's systemic-risk evaluations may be run."
+    },
+    {
+      "rank": 5,
+      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
+      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+      "source": "Virginia Mercury",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "published_iso": "2026-12-10T19:24:59Z",
+      "og_image": null,
+      "excerpt": "Virginia Gov. Spanberger's AI legislative package would let the state restrict compute for dangerous AI models in a declared emergency ($1M/day fines), add frontier-model safety/testing/incident reporting, deepfake suits and AI CSAM penalties.",
+      "axis": "policy",
+      "rationale": "A governor's formal legislative package with an emergency compute-restriction power, frontier-model incident reporting and deepfake remedies - a new state-level model for AI rules, distinct from the UK MPs' report it loosely resembles."
+    }
+  ],
   "dedup": {
     "checks": {
-      "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": {
+      "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order": {
         "verdict": "new",
-        "nearest": "https://www.thestar.com/business/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/article_5e78ecd0-e974-554c-a739-662e0f68b658.html",
+        "nearest": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
         "new_action": ""
       },
-      "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice": {
-        "verdict": "new",
-        "nearest": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
-        "new_action": ""
-      },
-      "https://www.etnews.com/20261209000455": {
+      "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-        "verdict": "follow-up",
-        "nearest": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-        "new_action": "New House Intelligence Committee hearing (12-04 was a Senate hearing) where Huang announced a new Nvidia policy: it will retain ownership of overseas AI cloud systems instead of selling some systems outright"
+      "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
+        "verdict": "new",
+        "nearest": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+        "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261210132900001": {
-        "verdict": "follow-up",
-        "nearest": "https://www.yna.co.kr/view/AKR20261208102851001",
-        "new_action": "National Assembly plenary passage of the Higher Education Act amendment on 12-10 (previous cards covered the subcommittee and Legislation and Judiciary Committee stages)"
+      "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models": {
+        "verdict": "new",
+        "nearest": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+        "new_action": ""
+      },
+      "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/": {
+        "verdict": "new",
+        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
+        "new_action": ""
       }
     },
-    "note": "Dropped: #3 Ars Alice Huang unsealed texts and #4 BBC Huang $1 pay and fines (the Nvidia smuggling cluster allows at most one pick and #2 has the new action; #4 is business noise). Not picked on merit: #7 KAIST organized AI comments (politics-only assignment, but it is a research study and the slate was full; geographic balance), #8 Trump CEO cyber meeting (meeting, no decision), #10 UK Cyber Action Plan (AI incidental), #11/#12 LiveLaw (personality-rights ruling follows the 12-07 Prabhu card pattern; the AI-order inquiry is minor), #13 IAPP California bills (follows the 12-08 Becker bill), #14 IAPP Brussels roundup (roundup, overlaps the 12-01 EU AI-image curbs), #15 Hochul (4 NY cards, a self-claim), #16 Macron Mistral (a statement), #17 Axios NSA (reporting), #18 WIRED Iran malware (security, AI-coded only suspected), #19 방미통위 user choice (discussion only), #20 hiring public deliberation (process), #21 watermark test (analysis). Cross-section: the orchestrator assigned Getty v Stability to politics only. I could not grep published_urls.json (Read-only tools), so I relied on the orchestrator's archive scan in curator_brief.md."
-  },
-  "items": [
-    {
-      "title": "UK Court of Appeal: Stability AI model weights are not an infringing copy — Getty loses UK appeal",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "source": "The Decoder",
-      "tool": "Politics",
-      "accent": "#3b6bff",
-      "motif": "cube",
-      "rationale": "New appellate ruling. The Court of Appeal ruled unanimously that model weights hold no copies of the training images, so the model is not an 'infringing copy'. This is a precedent for UK AI-training copyright law, and it is a different case from the 11-14 and 12-05 OpenAI news-publisher items.",
-      "published_iso": "2026-12-10T19:01:31+00:00",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
-      "excerpt": "Getty Images lost its UK copyright appeal against Stability AI; the Court of Appeal ruled unanimously that model weights contain no copies of the training images, so the model is not an 'infringing copy'."
-    },
-    {
-      "title": "UK AI Security Institute publishes first draft AI safety best-practice documents",
-      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
-      "source": "GOV.UK (AI Security Institute)",
-      "tool": "Politics",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "rationale": "Primary official release. AISI published its first draft best-practice documents for frontier developers. These are concrete draft guidance, not a blog post, so they are distinct from the 12-08 AISI influence-research blog.",
-      "published_iso": "2026-12-10T13:57:32+00:00",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-      "excerpt": "AISI published its first drafts on AI safety best practice for frontier developers, opening a global conversation on how humans stay in control of AI."
-    },
-    {
-      "title": "방미통위, '방송 분야 AI 활용 윤리원칙' 제정 — AI 생성물 표시, 보도·시사 증거자료 AI 생성 금지",
-      "url": "https://www.etnews.com/20261209000455",
-      "source": "전자신문",
-      "tool": "Politics",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "rationale": "New regulator decision on the labelling/provenance axis. The commission's plenary adopted broadcast AI ethics principles that require AI-generated audio and video to be labelled and ban AI-generated evidence in news and current-affairs programmes. Nothing in the history covers it.",
-      "published_iso": "2026-12-09T17:09:52+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.9b6f7b6613e04360bf9713e392ac69a1_P1.jpg",
-      "excerpt": "방송미디어통신위원회가 9일 전체회의에서 방송 AI 윤리원칙을 제정했다. AI 생성 영상·음성은 시청자가 인지하도록 표시하고, 보도·시사 프로그램에서 사실관계 입증 증거자료를 AI로 생성하는 것을 금지한다."
-    },
-    {
-      "title": "Jensen Huang tells House Intelligence hearing Nvidia will 'retain ownership' of AI cloud systems to curb chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "tool": "Politics",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "rationale": "Follow-up on the chip-export axis with a new action. At a separate House Intelligence Committee hearing, Huang testified to a new policy: Nvidia will stop some outright sales and keep ownership of overseas AI cloud deployments. Per Huang, the aim is to curb smuggling.",
-      "published_iso": "2026-12-10T21:28:16+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-      "excerpt": "At a House Intelligence Committee hearing, Huang said Nvidia will stop selling some advanced AI systems outright and keep ownership of overseas AI cloud deployments, conceding reporting 'appears to confirm' smuggling concerns."
-    },
-    {
-      "title": "'AI 커닝시 수능 10년 응시 제한' 고등교육법 개정안 국회 본회의 통과",
-      "url": "https://www.yna.co.kr/view/AKR20261210132900001",
-      "source": "연합뉴스",
-      "tool": "Politics",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "rationale": "Follow-up with a final legislative action. The National Assembly plenary passed the Higher Education Act amendment, which bars test-takers caught in serious misconduct, such as using AI devices, from university entrance exams for up to 10 years, starting with this year's CSAT. The earlier cards covered only the subcommittee (12-01) and Legislation and Judiciary Committee (12-09) stages.",
-      "published_iso": "2026-12-10T17:24:38+09:00",
-      "og_image": "https://img4.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906130006500_P4.jpg",
-      "excerpt": "AI 기기 활용 등 중대 부정행위를 한 수험생의 수능 등 대입 시험 응시 자격을 최대 10년 정지하는 고등교육법 개정안이 10일 국회 본회의를 통과했다(올해 수능부터 적용)."
-    }
-  ]
+    "note": "SWAP pass: removed #1 BIS quantum/semiconductor interim final rule (enrichment fetch: AI mentioned once in passing in a 50-page quantum/chip rule - AI is not the story); replaced with #11 Delhi High Court order over an AI prompt in a sessions judge's order (decided court action: sealed-cover explanation sought, trial stayed, listed 20 Jan 2027; nearest published Indian-court items are the 12-07 Madras HC Prabhu personality-rights order and the 12-01 OpenAI Indian copyright plea - different courts, different issues). Chosen over #3 Cotton Open Source AI Leadership Act because it would be a third US federal bill and topically overlaps the TRACE Act pick (both on foreign-adversary open models); over #17 Maryland emergency because Yonhap reports AI only as 'appears to have been used'; over #8 EU Grand Challenge (funding call, weaker policy action, and a second digital-strategy.ec.europa.eu card). Outlet count after swap: house.gov 2, Bar & Bench 1, EC digital-strategy 1, Virginia Mercury 1. Earlier drops unchanged: #10 MHRA (medicine-only per orchestrator); #25 Tom's Hardware Anthropic torrenting (carded 12-10 in music); #15 Register datacenter MPs session (likely-repeat of 12-06); #13 Verge Warren speech and #14 Axios 'soft nationalization' (commentary/reporting, no decision); #21 ActuIA EU AI Act proceedings (second-hand report); #4 Slotkin caucus vote (follow-up of 11-23 AP story, reserve). Still-fresh reserves: #3 Cotton, #6 Dingell, #7 AOC/Schiff, #8 EU Grand Challenge, #17 Maryland, #18-#19 Yonhap, #20 copyright-chief rider, #22 NJ liability bill, #24 Tung Tung Sahur ruling."
+  }
 }

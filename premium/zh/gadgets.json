@@ -15230,6 +15230,129 @@
           "cap": "Gentle Monster Intelligent Eyewear。"
         }
       ]
+    },
+    "gadgets/chamberlain-myq-optin-reversal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+          "cap": "Chamberlain的一款车库门配件。"
+        },
+        {
+          "t": "p",
+          "x": "车库门配件制造商Chamberlain曾修改服务条款，声称拥有客户数据的所有权，这是一项可用于训练其AI系统或出售数据的永久许可。据The Verge报道，Chamberlain现已彻底收回这一做法。"
+        },
+        {
+          "t": "p",
+          "x": "新条款将于1月6日生效，明确规定Chamberlain Group不拥有你的数据，任何利用这些视频进行的AI训练都将完全采用opt-in（选择加入）方式。更新后的条款写道：“在你与CG之间，你保留对你的内容的全部所有权。”“你可以随时关闭视频搜索、事件描述及其他Video AI Processing Features。”"
+        },
+        {
+          "t": "p",
+          "x": "这仍不完美：选择加入的用户仍会授予Chamberlain对相关内容的“非独占、免版税、全球性的权利”。条款也没有提及不使用视频的AI，例如此前的Anomaly Detection功能，该功能“利用AI和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。"
+        }
+      ]
+    },
+    "gadgets/silent-speech-river-telepath": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+          "cap": "River的无线耳塞利用一组生物传感器，将嘴部动作转换为聊天机器人能理解的文字。© River"
+        },
+        {
+          "t": "p",
+          "x": "多家公司正竞相打造“无声语音”（silent speech）设备，让人无需出声就能与AI助手对话。River的无线耳塞结合了超声波、耳道气压和骨传导传感，通过耳道传感追踪下颌、舌头和嘴唇的动作。"
+        },
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+          "cap": "这是Tacit设想中的唇读无线耳机。© Tacit"
+        },
+        {
+          "t": "p",
+          "x": "Tacit正在开发利用无线电波读取面部和嘴唇动作的无线耳机。Telepath推出了一款用无线电波读取面部的眼镜配件，Subvocal则在制造配备雷达的眼镜。Apple以未披露的金额收购了以光学方式检测无声语音的以色列公司Q.Ai，但该技术尚未出现在任何Apple产品中。"
+        },
+        {
+          "t": "p",
+          "x": "作者质疑无声语音是否会让人感觉自然，以及人们是否会接受面部动作被持续追踪。这些产品目前都还没有广泛上市。"
+        }
+      ]
+    },
+    "gadgets/amazon-bee-eclipse-handson": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "作者带着Amazon Bee Eclipse走到哪儿都不离身，持续了大约四天。这是一款信用卡大小的录音设备，电池续航长达数周，可通过磁力吸附在手机背面。Amazon去年收购了AI可穿戴初创公司Bee；Eclipse和Frontier腕带是其在所谓“ambient AI”（环境AI）品类中的首批产品。"
+        },
+        {
+          "t": "p",
+          "x": "Bee会聆听你的对话，并生成摘要、文字记录、待办清单以及名为“Grow”的洞察。它在设备端处理对话，对文字记录加密，并立即删除音频录音。在一次晨间散步中，它转录了陌生人之间关于育儿的一段对话。"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+        },
+        {
+          "t": "p",
+          "x": "在一次通话中，Bee难以区分两位朋友的声音，把他们合并成了一个人，却捕捉到了一个关于$1,000 Venmo转账的讽刺玩笑。凭借三周的电池续航，作者不禁发问：如果把一台轻薄、不起眼的Bee偷偷放在别人家里，它能在不被察觉的情况下录多久？"
+        }
+      ]
+    },
+    "gadgets/grok-bot-apple-watch-calls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple Watch又迎来一款AI应用。Grok Bot现已登陆Apple Watch（目前促销价$199起），让你在手腕上就能与自己的机器人进行语音通话。"
+        },
+        {
+          "t": "p",
+          "x": "这款手表应用包含通话按钮、设置，以及在对话过程中以文字显示机器人回复的界面。"
+        },
+        {
+          "t": "p",
+          "x": "你还可以直接在手表上将麦克风静音或结束通话。"
+        },
+        {
+          "t": "p",
+          "x": "Grok Bot加入了watchOS上日益壮大的AI应用行列，其中包括Claude和Meta的Muse，我们在近期盘点六款热门Apple Watch新应用的文章中介绍过它们。"
+        },
+        {
+          "t": "p",
+          "x": "将Grok Bot移动应用更新到最新版本即可体验。CarPlay似乎也可能是下一站，为用户再添一个与机器人对话的地方。"
+        }
+      ]
+    },
+    "gadgets/amazon-panay-mobile-ai-2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Amazon设备与服务SVP Panos Panay在Bloomberg的Power On播客中表示，Amazon明年“肯定”会开始进军移动AI设备领域。他没有具体说明设备类型，但表示Amazon计划在未来几年推出“一大批新设备”，并提到“不同的形态”。"
+        },
+        {
+          "t": "p",
+          "x": "“毫无疑问，我们带来的智能体能力，以及正进入家中核心Alexa的更深层推理能力，现在需要延伸到口袋里的更深层推理和智能体能力，”Panay说，“我们的客户在要求，他们想要。”"
+        },
+        {
+          "t": "p",
+          "x": "他没有证实会推出智能手机，但谈到智能眼镜时更为坦率。Amazon自2023年推出第三代Echo Frames后再未发布智能眼镜。他说：“我并不是坐在这里说我们不做眼镜。”Alexa+是基于生成式AI的订阅版Alexa，目前用于Echo设备，但明年似乎将扩展到Echo之外。"
+        },
+        {
+          "t": "p",
+          "x": "Panay称，人们与Alexa+的对话次数多了两到三倍，购物次数是原来的三倍。但移动AI设备市场仍处于起步阶段。在Circana一月份的报告中，35%的US成年人表示对设备内置AI不感兴趣，这使Alexa+移动设备更难打开销路。"
+        }
+      ]
     }
   }
 }

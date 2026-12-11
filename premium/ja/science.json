@@ -14764,6 +14764,127 @@
           "x": "「プロセス化学の観点では、省ける精製工程の一つひとつがコスト削減につながる」とMolecule OneのStanisław Jastrzębskiは語る。UC BerkeleyのRichmond Sarpongは、控えめな収率と限られた基質範囲が依然として課題だと指摘する。"
         }
       ]
+    },
+    "science/deepenso-two-year": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Science Advancesは、熱帯の海洋の三次元水温場を予測しつつ、拡張非線形リチャージ振動子(extended nonlinear recharge oscillator, XRO)の物理を取り込んだ深層学習モデルDeepENSOを報告した。複数年のENSO予測が難しいままだった主な理由は、予報が春の予測可能性の壁(spring predictability barriers, SPBs)を何度も越えねばならない点にある。"
+        },
+        {
+          "t": "p",
+          "x": "著者らはリードタイム24-26か月での有効なENSO予報を報告する。1982年から2025年までのすべての初期化季節でSPBsを二度越え、上層海洋水温の3D 変化も正確だった。海盆間の結合を表現することで、熱帯北大西洋の変動(14か月)、Atlantic Nino(6か月)、Indian Ocean Dipole(8か月)の長期予報も得られる。"
+        },
+        {
+          "t": "p",
+          "x": "2026年のEl Nino状態の発達を二年前に予測した。論文はLi、Fedorov、Kimら、Sci. Adv.(2026年12月11日)、doi 10.1126/sciadv.aej4669。"
+        }
+      ]
+    },
+    "science/pcomole-protein-shrink": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Penn Engineeringは、分子を有用にしている性質を損なわずに短くするAIツールpCoMole（Pareto-Constrained Molecule Editing with Discrete Flows）を発表した。小さな設計を大量に生成してから選別するのではなく、完成後の分子の性質に関する予測を使って編集の各段階を導き、研究室のPeptiVerseペプチドモデルを活用する。"
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+          "cap": "pCoMoleの背後にある数学について語るPranam ChatterjeeとTong Chen。Credit: Sylvia Zhang, Penn Engineering"
+        },
+        {
+          "t": "p",
+          "x": "血液脳関門（blood-brain barrier）や細胞膜といった生物学的な壁は分子を大きさでもふるい分けるため、サイズが重要になる。だからCas9のような大きなタンパク質は届けにくい。責任著者のPranam Chatterjeeは、タンパク質から一部を取り除くことをスマートフォンの部品を外すことに例える。多くの場合は動かなくなるからだ。"
+        },
+        {
+          "t": "p",
+          "x": "博士研究員のLin Zhaoは、約4%短いGFP変異体を三つ作る細菌を作製した。二つはpCoMole由来、一つは人の手による設計（hand-designed）である。AI設計の二つはいずれも緑に光ったが、アミノ酸が一つ短い手作業版は光らなかった。計算上の試験では、pCoMoleは元の少なくとも三倍の明るさと予測される短いGFPを約11分で見つけ、RaygunとSCISORは一時間以内に同じ水準に届かなかった。"
+        },
+        {
+          "t": "p",
+          "x": "計算上はCas9の一つのバージョンを11%以上短くしてもDNA認識（DNA-recognition）能力は保たれると予測され、体内で二倍以上長く持続すると予測されるsemaglutide様（semaglutide-like）分子も設計した。次は実験による検証である。論文はNeurIPS 2026で発表された（記事日付は2026年11月18日）。"
+        }
+      ]
+    },
+    "science/cornell-orbit-construction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xploreによると、Cornellの研究者は、一年離れて撮影した衛星画像の埋め込みを比較し、地球上のどこでも工事などの変化を検出する潜在空間のワールドモデルを構築した。難民キャンプや野球場からデータセンター、倉庫までが対象になる。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+          "cap": "研究チームの潜在空間ワールドモデルは変化イベントを検出し、その将来の状態と完成日を予測する。Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "21,000か所を超える地点の64種類のイベントを含む約2百万枚の画像で学習し、90%超の精度で変化を検出する。完成日は最大九か月先まで、中央誤差およそ三日で予測する。筆頭著者のLekha Revankarは、以前の研究は人が座ってすべてを確認しなければ成り立たなかったと述べる。"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月11日公開(Tom Fleischman, Cornell University)。プレプリントはShreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
+        }
+      ]
+    },
+    "science/gatech-mice-social": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xploreは、Georgia TechのMICE(Multi-animal Interaction Context Encoder)を取り上げた。頭、足、尾などの姿勢追跡データを読み、一匹から四匹のマウス集団における個々の動きと社会的相互作用の双方を学ぶ自己教師ありモデルである。動物を個別に解析するモデルでは、まるで違う社会的場面がほぼ同じに見えてしまうことがある。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+          "cap": "Credit: Pixabay/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "六つのマウス行動データセットで学習したMICEは、既存手法と同等かそれ以上の性能を示しつつ、比較対象で最大のモデルより約七倍小さい。研究室や集団サイズが変わっても、個別のモデルを用意せずに機能する。あるベンチマークでは、手作業でラベル付けした例の1%だけで、確立された姿勢ベースのモデルの全ラベル時の性能に並んだ。"
+        },
+        {
+          "t": "p",
+          "x": "コード、学習設定、データは公開されている。研究代表者のAnqi Wuは、MICEが社会行動研究の汎用的な出発点になることを期待し、研究室はこの行動表現を脳活動と結び付ける計画だ。2026年12月11日公開、プレプリントはYen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
+        }
+      ]
+    },
+    "science/alphafold-kinome-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMindは、AlphaFold 3を基盤とする分子生物学モデルAlphaFold Kinomeを発表した。細胞のシグナル伝達酵素であるキナーゼ(総称kinome)が、細胞の応答を調整する分子スイッチをどう切り替えるかを予測する。EMBL-EBIと共同で、六つの生物種にわたる1億5千万件超のキナーゼシグナル予測をAlphaFold Databaseで公開する。"
+        },
+        {
+          "t": "p",
+          "x": "既知のタンパク質リン酸化部位の95%超について、どのキナーゼがスイッチを入れるのか、科学者はまだ分かっていない。モデルはキナーゼ、全長の標的タンパク質、必須の補因子を3Dでまとめて扱う。"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+        },
+        {
+          "t": "p",
+          "x": "活性を持つヒトのセリン・スレオニンキナーゼ372種すべてで検証したところ、既知のキナーゼは通常、予測の上位12位以内に現れた。ウェットラボのペプチドスクリーニングでは上位33位だった。部位信頼スコアは予測を五段階に分け、Very Lowの部位には判断保留の印を付ける。"
+        },
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+          "cap": "部位信頼スコアが高いほどモデルの精度は上がる。"
+        },
+        {
+          "t": "p",
+          "x": "ヒトとマウスのデータだけで学習したにもかかわらず、分裂酵母のキナーゼ109種で真のキナーゼを中央値4位に置いた。Francis Crick InstituteのSir Paul Nurse研究室では、新たに予測されたArk1の標的が、キナーゼを停止して数分以内にリン酸タグを失った。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+          "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
+        }
+      ]
     }
   }
 }

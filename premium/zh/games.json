@@ -14870,6 +14870,151 @@
           "x": "Nintendo本身尚未正式公布或谈及这项“NDSR”技术。"
         }
       ]
+    },
+    "games/petit-planet-hanbok-npc": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+          "cap": "星球生活模拟游戏《Petit Planet》© HoYoverse"
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse新作《Petit Planet》中的AI角色将韩服（Hanbok）称为“中国传统服饰”，引发文化挪用争议。HoYoverse于12月7日表示，认为是AI在解读用户问题含义时出现了错误，目前正在进行改进。"
+        },
+        {
+          "t": "p",
+          "x": "一名玩家向AI角色“Nalo”提问“韩服是什么？”，Nalo回答“我以前听说过”，随后又补充道“啊，是中国传统服饰吧？”相关截图在国内游戏社区迅速传播。"
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse表示：“推测该问题源于AI在解读用户问题的语言含义时出现错误，我们正在仔细调查具体的根本原因。”公司还称，将继续推进AI聊天功能的多语言训练和优化。"
+        },
+        {
+          "t": "p",
+          "x": "《Petit Planet》是HoYoverse于12月4日在PC、iOS和Android平台全球上线的生活模拟游戏。据HoYoverse介绍，全球预约人数已突破1000万。"
+        },
+        {
+          "t": "p",
+          "x": "2020年，Papergames的《Shining Nikki》也曾因类似的韩服争议，在上线一周后终止了韩国服务。"
+        }
+      ]
+    },
+    "games/dream-cubed-minecraft-worlds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "New York University与日本AI实验室Sakana AI的研究人员打造了Dream-Cubed，官方将其描述为“一个用于以方块分辨率生成Minecraft世界的全新大规模数据集和生成模型系列”。它的训练数据是数十亿个立方体和方块，来自玩家创作的地图（已获许可）和程序化生成的地图。"
+        },
+        {
+          "t": "p",
+          "x": "论文《Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes》将于12月9日在悉尼举行的NeurIPS2026上作为亮点论文进行展示。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员表示，面向交互式3D环境的生成式AI此前很少受到关注。之所以选择Minecraft，是因为它是有史以来最畅销的电子游戏，并且便于用户制作模组和地图。Dream-Cubed可以创建外观逼真、完全可编辑且可游玩的全新Minecraft地形、建筑和地图，包括蜿蜒的河流、白雪覆盖的山峰、洞穴系统和规整的聚落。"
+        },
+        {
+          "t": "p",
+          "x": "它采用与LLM技术相同的Transformer架构，但预测的是方块而非词语。作为训练目标的附带产物，其输出无需额外代价即可支持内补绘制、外扩绘制以及用户自定义的方块条件生成。"
+        },
+        {
+          "t": "p",
+          "x": "这项研究也可能为玩家和模组作者提供更好、更快的工具，用来制作自己的地图和世界。"
+        }
+      ]
+    },
+    "games/gta6-lucia-tga-speech": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在GTA 6中饰演人气主角Lucia的Manni L. Perez刚刚在The Game Awards 2026上获得Best Performer奖。她没有发表感谢亲友的常规感言，而是借着这个全球舞台，毫不掩饰地抨击了AI在游戏开发中的角色。嗯，很有Lucia的风格。"
+        },
+        {
+          "t": "p",
+          "x": "获奖后登台的Perez表示，她原本准备了自己写好的“一整篇演讲”，但在最后一刻决定“即兴发挥……抱歉了，Rockstar”，随后便开始了一段几乎不加掩饰、针对AI在艺术中地位的抨击。"
+        },
+        {
+          "t": "p",
+          "x": "“看到GTA已成为如此伟大的文化现象，我真心相信，这证明了当真正的艺术家、真实的人、真正的创作者聚在一起合作时会发生什么——不只是系统，不只是AI，而是人。”Perez说。"
+        },
+        {
+          "t": "p",
+          "x": "“Rockstar有5,000多名员工，我有幸与他们共事，我看到这些人日复一日不知疲倦地工作，只为确保这款游戏完成。整整八年。所以我想感谢他们，因为看到他们对电子游戏的热爱和激情，让我每天都愿意来上班。”"
+        },
+        {
+          "t": "p",
+          "x": "这一年里，我写的报道中有相当多都在讲游戏开发者在不同程度上拥抱AI，因此听到一位知名游戏演员花时间拥抱人类创造力、含蓄地拒绝把AI当作创作工具，实在令人耳目一新。我相信Jason也会为此骄傲。"
+        }
+      ]
+    },
+    "games/jordan-studios-ai-value": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Golden Lynx的Farah Abandah团队让AI智能体在几分钟内写出一份游戏设计文档，随后却花了数小时修改。Maysalward创始人兼CEO Nour Khrais为工作室如今交给AI的日常工作支付的费用高出约10倍。尽管如此，两家工作室在PGC Jordan一场题为“The Acceleration of AI: Staying Relevant When Everything Changes”的小组讨论中表示，仍全力支持这项技术。"
+        },
+        {
+          "t": "p",
+          "x": "Abandah以投资回报来评判任何工具。她的团队发现，价值并非来自购买最贵的订阅，而是来自弄清AI能胜任哪些任务。"
+        },
+        {
+          "t": "video",
+          "yt": "crW2e7cfsrg"
+        },
+        {
+          "t": "p",
+          "x": "Maysalward几年前决定将25%的业务转交给AI。团队自行开发了用于质量保证、修复漏洞和常规编码的智能体，游戏设计则仍由人来负责。“Token就是钱，”Khrais说，“所以要正确地使用你的Token。”"
+        },
+        {
+          "t": "p",
+          "x": "“在设计出合适的提示词之前，你必须先有经验，”Abandah说，“如果我现在在用某个AI工具，我觉得明天我根本不会再用它。”"
+        },
+        {
+          "t": "p",
+          "x": "Khrais要求寻求Maysalward支持的独立开发者使用AI：“我需要在你们的工作流程中看到AI，我需要看到用AI做原型。”但他也说“原型不等于游戏”，Abandah则补充道：“我绝不可能把整款游戏的开发交给AI。”"
+        }
+      ]
+    },
+    "games/unreal-5-9-canvas-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+        },
+        {
+          "t": "p",
+          "x": "Unreal Engine 5.9把更多工作流程带进编辑器。借助扩展的Python脚本功能可自动化更多任务，通过Unreal Assistant和Unreal MCP与你偏好的AI智能体协作，并在Unreal Canvas中结合项目内容与参考资料生成资产。"
+        },
+        {
+          "t": "p",
+          "x": "Unreal MCP (Experimental)现在会随编辑器自动启动，并在重启后保持智能体会话连接。智能体可以查看视口截图，并利用扩展的工具集渲染场景、分析性能、调试和测试玩法以及搭建关卡。"
+        },
+        {
+          "t": "p",
+          "x": "Unreal Assistant前身为Epic Developer Assistant (EDA)，其新增功能让你可以直接在Unreal Editor中使用Claude Code、Codex、Cursor或OpenCode工作。"
+        },
+        {
+          "t": "p",
+          "x": "借助Unreal Canvas (Experimental)，可直接在编辑器中生成概念图、图像、3D网格和视频。可以从文本提示、参考图像或自己的场景开始，并使用自己的API密钥接入偏好的AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "全新的实验性Guided Animation插件为Sequencer带来AI-assisted动画生成，首个姿势生成器为NVIDIA Kimodo。此版本还基于WebAssembly和WebGPU，新增网页作为目标平台。"
+        }
+      ]
     }
   }
 }

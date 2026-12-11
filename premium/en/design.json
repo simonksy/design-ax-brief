@@ -15885,6 +15885,158 @@
           "x": "For a 2017 Mazda CX-5, four teams of four agents shared designs on a message board; a combined spoiler, rear-corner, nose and wheel design was estimated at 9.3% lower drag. Using the DrivAerML dataset, Astra built a surrogate whose drag error fell to 0.95% with 400 cars, then explored over 1,200 design trials in four hours for a predicted 8% drag reduction."
         }
       ]
+    },
+    "design/qwen-svg-code-scenes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Images, animation, subtitles, and a voice, all in one file that plays in any browser: Alibaba's Qwen team has an AI model writing short cartoon scenes entirely in code. Instead of latent spaces, Qwen-SVG uses code to represent text, images, video, and sound, so each element can be edited directly."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+          "cap": "Qwen-SVG turns a photo into a vector graphic. | Image: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "The model draws objects with paths and basic shapes, using gradients for light, shadows, and materials, and named groups keep objects and their parts together. It draws interiors, street scenes, and still lifes, and converts photos into vector graphics. For motion it uses SVG animations or CSS keyframes."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+          "cap": "Fifteen photos alongside their SVG reconstructions. | Image: Qwen"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+          "cap": "The code specifies the butterfly's movement at only a few points in time. | Image: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "Standard text stays editable in text elements; calligraphy is traced as SVG paths. For sound, the team built CodeAudio, which breaks audio into short, overlapping windows and represents each as a sum of cosine waves using the modified discrete cosine transform (MDCT). A speech clip with just over 73,000 samples takes 107 lines of code."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+          "cap": "CodeAudio stores each window as a line of code. | Image: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "The report covers nine tasks. The team has yet to publish benchmarks or release model weights, and omits details on the base model, training data, and model size."
+        }
+      ]
+    },
+    "design/tango-node-prototyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Adam Presson has released Tango, an open-source design tool for Mac. It treats the cards and buttons placed on screen, tap actions and animations each as a unit called a “patch.” Drawing lines between patches decides which input changes which part of the screen."
+        },
+        {
+          "t": "p",
+          "x": "A card that expands when tapped is one example. The tap is connected to the card’s state, and the changed state is connected to a spring animation. The spring’s output feeds the card’s size, position and corner radius. When a designer adjusts the spring values, they can immediately test, in the viewer open alongside, how fast the card expands and where it stops."
+        },
+        {
+          "t": "p",
+          "x": "The same screen can also be edited together with an AI agent. You request changes in plain words to produce several variations side by side, then pick the one you want and refine it on the canvas. Through MCP, Tango also lets Claude Code and Codex build and test running prototypes."
+        },
+        {
+          "t": "p",
+          "x": "Connecting the iPhone player to a Mac opens the screen being edited on a real device as well. Every edit made on the Mac is reflected on the iPhone. The Mac app and source code are published on the creator’s GitHub, and running the app requires macOS 27."
+        },
+        {
+          "t": "video",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/hp-zbook-fusion-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+          "cap": "HP Z2 Mini G3a and HP ZBook Ultra G3a"
+        },
+        {
+          "t": "p",
+          "x": "HP Z2 Mini G3a and HP ZBook Ultra G3a 14-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device. HP is bringing the AMD Ryzen AI Max PRO 400 series processor to the two new form factors, targeting engineering, architecture and product design firms looking to reduce cloud AI costs while retaining greater control over their data and workflows."
+        },
+        {
+          "t": "p",
+          "x": "The new workstations join the 16-inch HP ZBook Ultra G3a, launched in September, and will offer up to 192 GB of unified memory, with up to 160 GB available to the GPU, up from 128 GB (96 GB to the GPU) on the current G1a models. According to HP, users will be able to run AI models locally with up to 300 billion parameters."
+        },
+        {
+          "t": "p",
+          "x": "Perplexity Computer will come pre-installed, while Autodesk Fusion users will have access to AI-powered workflows through Autodesk’s MCP connector and a set of HP-exclusive Skills. “For experienced professionals, it can take on repetitive tasks like checking components for missing part numbers, materials, or naming errors,” said HP’s Christina Gill."
+        },
+        {
+          "t": "p",
+          "x": "During the press briefing, HP demonstrated Autodesk Fusion, Nemotron 3.5 Bolt 74B LLM and the MCP server running together on a G3a workstation, with workflows ranging from converting 2D sketches into editable 3D models to modifying existing designs through natural-language prompts and generating entirely new 3D models."
+        }
+      ]
+    },
+    "design/zeroheight-breaking-changes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When our team had to ship a breaking change to our color variables, I learned which part of the process of delivering a fix belonged to an LLM and which didn’t. Breaking changes are a double-edged sword: good enhancements, like renaming a property or upgrading to slots, can still break consumers’ workflows and overrides."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+          "cap": "Figma dialogue that shows a publication from a library file."
+        },
+        {
+          "t": "p",
+          "x": "A new brand broke an organic “Light, Mid, Dark” pattern in three accent color variables, producing low contrast. The team hardened the pattern into a rule, which meant shuffling the new brand’s color values — trivial on the system side, but a potential headache for that brand’s designers."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+          "cap": "Figma’s variable dialogue showing three accent colors across three brands."
+        },
+        {
+          "t": "p",
+          "x": "Packard first pitched a skill file for Figma’s in-app AI. The tech lead pointed out the outcome was deterministic: a plugin can produce the exact same results every time it’s run; an LLM can’t. Vibe-coding the plugin itself was a more appropriate use of tokens. Claude produced a JSON color mapping, and about five to 10 back-and-forth inputs with Figma’s AI yielded a serviceable plugin."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+          "cap": "Mockup of the generated Figma plugin that re-maps variable colors."
+        },
+        {
+          "t": "p",
+          "x": "On release day a consumer found it missed text nodes with more than one color; the tech lead fixed it and the plugin was published internally. Figma’s analytics only say it was “used ten times.” Lessons: keep plugin code in GitHub, publish internal plugins, and always ask whether work is actually appropriate for an LLM."
+        }
+      ]
+    },
+    "design/figma-agent-prototyping": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "fGh48uaLH3k"
+        },
+        {
+          "t": "p",
+          "x": "You can now prototype with Figma agent, apply easing and timing variables for prototype transitions, and set autoplay and looping of motion frames and instances."
+        },
+        {
+          "t": "p",
+          "x": "0:00 Intro · 0:16 Motion frame autoplay settings in prototypes · 0:45 Motion playback loop options · 1:16 Easing & timing variables on transitions · 2:14 Swapping modes in the Appearance panel · 2:42 Prototyping with the Figma agent · 2:54 Writing the prompt on the canvas · 3:36 Running the agent · 3:57 Testing the prototype · 4:30 Outro"
+        }
+      ]
     }
   }
 }

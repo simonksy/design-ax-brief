@@ -8281,6 +8281,135 @@
           "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
         }
       ]
+    },
+    "marketing/chatgpt-ads-business-agent-links": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OpenAIはChatGPT Adsの新たなアップデートをまとめてメールで知らせた。Business Agentへのリンクを共有する機能、Business Agent付き広告の新レイアウト、Ads Managerプラグインで商品フィードを設定する方法、そしてMax BidとMax CPCの廃止に関する再告知が含まれる。メールでは、Max BidとMax CPCが2027年1月4日の週に廃止されると広告主に念を押している。"
+        },
+        {
+          "t": "p",
+          "x": "(1) 新レイアウト：Business Agent付き広告のレイアウトが更新された。ChatGPTのユーザーは、広告の下にあるAsk [brand] a questionボタンを押してエージェントと対話するか、広告自体を押してウェブサイトを訪れることができる。この形式を使うには、対象となるコンバージョンキャンペーンでEnable agent chatsをオンにし、公開済みのエージェントを選ぶ。Business Hubでエージェントを公開した場合は、先にBusiness ProfileをAds Managerアカウントに接続する必要がある。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+          "cap": "Business Agent付きのChatGPT広告"
+        },
+        {
+          "t": "p",
+          "x": "(2) 商品フィードの更新：ChatGPTを離れずに商品フィードを設定できるようになった。さらにAds Managerでフィードを設定する際、ChatGPT内のAds Managerプラグインを使ってCSVをアップロードしたり、ホストされたフィードのURLを接続したり、SFTPを設定したりできる。"
+        },
+        {
+          "t": "p",
+          "x": "(3) Business Agentへのリンク：Business Agentへのリンクを共有できるようになった。ChatGPT Business HubでBusiness Profileを登録してエージェントを公開したら、Overviewを開いてShare your businessを選ぶとリンクをコピーできる。リンクはウェブサイトやメール、ソーシャルメディアで共有できる。この機能を使うのに広告キャンペーンを実施している必要はない。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+          "cap": "OpenAIによるChatGPT Adsのアップデートメール"
+        }
+      ]
+    },
+    "marketing/meta-muse-smb-australia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+          "cap": "Muse for Small Businessのコネクター"
+        },
+        {
+          "t": "p",
+          "x": "Metaは本日、オーストラリアでMuse for Small Businessの提供を開始する。事業者がすでに使っているツールで新たな顧客に届き、売り上げを伸ばせるよう支援するものだ。Xero、Hootsuite、HubSpot、Adobe、Gusto、Zendesk向けの新しいビジネスコネクターが、ShopifyやCanvaといった既存のツールに加わる。"
+        },
+        {
+          "t": "p",
+          "x": "Museはアプリを閉じた後も作業を続ける。どのアカウントや情報を共有するかは利用者が選び、Museは利用者に代わって投稿、送信、支出を行う前に承認を求める。Canvaを使えば、Canvaアカウントにあるブランド素材でSNS投稿やチラシを作るようMuseに頼める。"
+        },
+        {
+          "t": "p",
+          "x": "Meta Business Managerを通じて、Instagramのプロアカウント、Facebookページ、Meta広告アカウントを一度に連携することもできる。Museは返信すべきコメントを拾い出して返信の下書きを作り、Facebookのコンテンツを計画し、エンゲージメントを説明し、どの広告が成果を上げていて予算をどこに集中すべきかを示す。"
+        },
+        {
+          "t": "p",
+          "x": "「Museは、何がうまくいっているかを把握し、新しいアイデアを実行に移し、より多くの顧客に届くのを助ける」と、MetaのMid-Market ANZディレクター、Harry Lowes氏は述べた。Museは無料で始められ、機能やコネクターの提供状況は市場やアカウントによって異なる。"
+        }
+      ]
+    },
+    "marketing/idomoo-samsung-ai-video-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "広告主は今や、広告クリエイティブを生成する安価で手軽なAIツールを数多く手にしている。2007年創業の動画広告生成ベンダーIdomooは、Samsungの自動動画生成ツールVisual eXperience Transformation（VXT）のパートナーとなった。狙いは、CTV、DOOH、オンライン動画フィードに広告を出せるブランドを限ってきた高額な動画制作プロセスをなくすことだ。"
+        },
+        {
+          "t": "p",
+          "x": "Idomooは独自のレンダリングエンジンVASCOと、APIやMCP接続で取り込んだデータに基づいて動画レイヤーを変更する動画生成モデルStrata、さらに自律型の動画エージェントLucasを開発した。広告はIdomooの事業の約半分を占める。従業員は70人で、これまでに7000万ドルを調達している。"
+        },
+        {
+          "t": "p",
+          "x": "Lucasは8月からVXTに統合されており、SamsungのDOOHネットワーク全体と、Samsung TV PlusのFASTチャンネルのミッドロール広告向けに動画広告を生成している。ただし、プレミアム枠であるSamsung TVsのホーム画面広告には関与しない。"
+        },
+        {
+          "t": "p",
+          "x": "共同創業者でCTOのDanny Kalish氏によれば、エージェンシーは受賞級のクリエイティブに5万ドルを請求することもあれば、generative-AIによる制作パッケージをその10%の価格で売ることもできる。「今は選択肢がある」"
+        }
+      ]
+    },
+    "marketing/bundeskartellamt-ai-shopping-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+          "cap": "独カルテル庁、AIの買い物エージェントが利用者ではなく運営者のために買い物をする恐れがあると警告"
+        },
+        {
+          "t": "p",
+          "x": "ドイツ連邦カルテル庁（Bundeskartellamt）は2026年12月8日、97ページのワーキングペーパー「Agentic AI and competition: New risks for digital markets?」を公表した。案件の手続きを開始するものでも、違法行為をした企業を名指しするものでも、新たなルールを提案するものでもない。AIエージェントによって今後どこで競争上の問題が生じうるかを整理したものだ。"
+        },
+        {
+          "t": "p",
+          "x": "Amazon、Microsoft、GoogleはAIエージェントの技術スタックのほぼすべての層で事業を展開しており、顧客は「AIエージェント向け技術スタックの非常に大きな部分、あるいはその全体を単一の事業者から」調達できる。AIエージェントへの民間投資は2025年に約80億ドルで、2026年6月にはウェブサイトへのリクエストの約58%を自動化システムが占め、人間は約43%だった。"
+        },
+        {
+          "t": "p",
+          "x": "ペーパーは、流通における自社優遇、個人的なコンテキストによるロックイン、誘導や「ハイパーナッジング（hyper-nudging）」、エージェント同士の共謀といったリスクを挙げる。選択肢を一つか少数しか示さないエージェントは、検索結果ページよりも購買に大きな影響を及ぼしうる。「一部のマーケットプレイスやオンライン小売業者は、ショッピングエージェントのせいで利用者との直接の接点を失うことを懸念している」としつつ、それらを締め出せば「ショッピングエージェントにおける競争とイノベーションを阻害する可能性もある」と指摘している。"
+        },
+        {
+          "t": "p",
+          "x": "同庁は、デジタル市場法（Digital Markets Act）やドイツ競争制限禁止法（German Competition Act）第19a条など既存の手段で、こうした行為の多くはすでにカバーされているとしている。"
+        }
+      ]
+    },
+    "marketing/openai-chatgpt-ads-credits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12月の未消化予算ほどマーケターの意識を集中させるものはなく、OpenAIはそれを見抜いたようだ。規模を問わず新規・既存の広告主に、年末商戦期にChatGPT広告を購入するよう多様なインセンティブを用意している。最も手厚いものはブランドあたり最大$300,000に上る。"
+        },
+        {
+          "t": "p",
+          "x": "主要なホリデープログラムは10月15日から12月31日まで実施され、三つのインセンティブはいずれも最低$100,000の対象支出を条件とする。既存広告主は合意済みのベースラインを超える支出の20%をクレジットとして受け取れ、上限は$300,000だ。新規広告主と、60日以上空けて復帰した広告主は、最初の$100,000の支出に対して10%のクレジットを得られ、上限は$10,000だ。三つ目はConversion Optimizationを試す広告主向けで、対象支出$100,000に10%のクレジットを付与し、こちらも上限は$10,000だ。支出の少ない広告主には£500または$500の広告クレジットがメールで提案されている。"
+        },
+        {
+          "t": "p",
+          "x": "「OpenAIは単に数字を達成したいのだと思う」とある広告幹部は語った。TinuitiのMichelle Merklinによれば、小売企業は四半期を通じてChatGPT広告への支出を増やしており、多くのクライアントはそれを増分予算やテスト予算として扱っている。"
+        },
+        {
+          "t": "p",
+          "x": "CFOのSarah Friarは、広告事業の年換算売上ランレートが$3B 規模に達したと述べた。これは広告販売の一日分、つまりCyber Mondayの実績を年換算した数字だ。The Informationは4月、OpenAIが今年の広告収入で$2.5B を、2030年までに$100B 超を目指していると報じていた。"
+        }
+      ]
     }
   }
 }

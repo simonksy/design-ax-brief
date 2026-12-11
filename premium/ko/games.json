@@ -19690,6 +19690,151 @@
           "x": "Nintendo는 \"NDSR\" 기술을 공식적으로 밝히거나 언급한 적이 없다."
         }
       ]
+    },
+    "games/petit-planet-hanbok-npc": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+          "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하다 오류가 난 것으로 보고 개선 작업을 진행 중이라고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 찍은 스크린숏은 국내 게임 커뮤니티에 금세 퍼졌다."
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. AI 대화 기능의 다국어 학습과 개선도 이어가고 있다고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse 집계로 글로벌 사전 등록자는 1000만 명을 넘었다."
+        },
+        {
+          "t": "p",
+          "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란을 겪고 출시 일주일 만에 한국 서비스를 접었다."
+        }
+      ]
+    },
+    "games/dream-cubed-minecraft-worlds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "New York University와 일본 AI 연구소 Sakana AI 연구진이 Dream-Cubed를 개발했다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 학습에는 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 뽑은 수십억 개의 큐브와 블록을 썼다."
+        },
+        {
+          "t": "p",
+          "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 상호작용형 3D 환경용 생성형 AI가 그동안 별로 주목받지 못했다고 말한다. Minecraft를 고른 건 역대 가장 많이 팔린 비디오 게임인 데다 이용자 모드와 맵 제작이 쉬워서다. Dream-Cubed는 사실적이면서도 완전히 편집하고 플레이할 수 있는 Minecraft 지형, 건물, 맵을 새로 만들어 낸다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지까지 나온다."
+        },
+        {
+          "t": "p",
+          "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰되 단어 대신 큐브를 예측한다. 학습 목표에서 덤으로 따라오는 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "게이머와 모더가 자기만의 맵과 세계를 더 잘, 더 빨리 만드는 도구가 될 수도 있다."
+        }
+      ]
+    },
+    "games/gta6-lucia-tga-speech": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 고마움을 전하는 흔한 소감 대신, 전 세계가 지켜보는 무대를 게임 개발 속 AI의 역할을 대놓고 비판하는 자리로 썼다. 딱 Lucia답다."
+        },
+        {
+          "t": "p",
+          "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤 예술 속 AI의 자리를 겨냥한 사실상의 비판을 이어갔다."
+        },
+        {
+          "t": "p",
+          "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
+        },
+        {
+          "t": "p",
+          "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+        },
+        {
+          "t": "p",
+          "x": "올해 내가 쓴 기사 중 유난히 많은 수가 게임 개발자들이 정도 차이는 있어도 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 일부러 시간을 내 인간의 창의성을 끌어안고 창작 도구로서의 AI를 에둘러 거부하는 말을 들으니 무척 신선하다. Jason도 자랑스러워할 것이다."
+        }
+      ]
+    },
+    "games/jordan-studios-ai-value": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받았지만 고치는 데는 몇 시간이 걸렸다. Maysalward 창업자 겸 CEO Nour Khrais의 스튜디오는 이제 AI에 맡기는 일상 업무에 약 10배를 더 쓴다. 그래도 두 스튜디오는 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Abandah는 어떤 도구든 투자 대비 수익으로 따진다. 그의 팀이 깨달은 건 가치가 가장 비싼 구독을 사는 데서가 아니라 AI가 처리할 수 있는 업무를 가려내는 데서 나온다는 점이다."
+        },
+        {
+          "t": "video",
+          "yt": "crW2e7cfsrg"
+        },
+        {
+          "t": "p",
+          "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 넘기기로 했다. 팀은 품질 보증, 버그 수정, 일상 코딩용 에이전트를 직접 만들었고 게임 디자인은 계속 사람이 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Khrais는 Maysalward의 지원을 받으려는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 다만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
+        }
+      ]
+    },
+    "games/unreal-5-9-canvas-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+        },
+        {
+          "t": "p",
+          "x": "Unreal Engine 5.9는 작업 흐름을 더 많이 에디터 안으로 끌어들였다. 확장된 Python 스크립팅으로 자동화 범위가 넓어졌고, Unreal Assistant와 Unreal MCP로 원하는 AI 에이전트와 함께 일한다. Unreal Canvas에서는 프로젝트 콘텐츠와 레퍼런스를 곁에 둔 채 에셋을 만든다."
+        },
+        {
+          "t": "p",
+          "x": "Unreal MCP (Experimental)는 이제 에디터를 켜면 자동으로 실행되고, 재시작해도 에이전트 세션 연결이 끊기지 않는다. 에이전트는 뷰포트 스크린샷을 보고, 늘어난 도구로 장면 렌더링과 성능 프로파일링, 게임플레이 디버깅·테스트, 레벨 제작까지 맡는다."
+        },
+        {
+          "t": "p",
+          "x": "Epic Developer Assistant (EDA)에서 이름을 바꾼 Unreal Assistant에는 Unreal Editor 안에서 Claude Code, Codex, Cursor, OpenCode와 바로 작업하는 기능이 새로 붙었다."
+        },
+        {
+          "t": "p",
+          "x": "Unreal Canvas (Experimental)는 에디터 안에서 콘셉트 아트, 이미지, 3D 메시, 비디오를 바로 만든다. 텍스트 프롬프트나 레퍼런스 이미지, 직접 만든 장면에서 출발하면 되고, 자신의 API 키로 원하는 AI 모델을 붙일 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "새 실험 기능인 Guided Animation 플러그인은 Sequencer에 AI-assisted 애니메이션 생성을 더하고, 첫 포즈 생성기로 NVIDIA Kimodo를 쓴다. 이번 릴리스부터는 WebAssembly와 WebGPU로 웹도 타깃 플랫폼으로 지원한다."
+        }
+      ]
     }
   }
 }

@@ -7465,6 +7465,111 @@
           "x": "En un ensayo aleatorizado de asistencia a médicos, la ayuda de RaDaR mejoró la precisión diagnóstica de enfermedades raras de los médicos, el criterio principal de valoración, en 21.4 puntos porcentuales frente a la búsqueda en internet sola (P < 0.0001). Los estudios de ablación sugirieron que los datos sintéticos aportan una señal de entrenamiento útil para las enfermedades raras de cola larga. Identificador en el Chinese Clinical Trial Registry: ChiCTR2500115619."
         }
       ]
+    },
+    "medicine/fda-sepsis-ai-classii": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La Administración de Alimentos y Medicamentos (FDA) clasifica en la clase II (controles especiales) el dispositivo de software para ayudar en la predicción o el diagnóstico de la sepsis. Esta orden entra en vigor el 9 de diciembre de 2026. La clasificación era aplicable desde el 2 de abril de 2024."
+        },
+        {
+          "t": "p",
+          "x": "El 5 de mayo de 2023, la FDA recibió la solicitud de Prenosis, Inc. para la clasificación De Novo del dispositivo Sepsis ImmunoScore. El 2 de abril de 2024, la FDA emitió una orden al solicitante que clasificaba el dispositivo en la clase II. En esta orden final, la FDA codifica la clasificación del dispositivo al añadir 21 CFR 880.6316."
+        },
+        {
+          "t": "p",
+          "x": "Este tipo de dispositivo usa algoritmos avanzados para analizar datos específicos del paciente y ayudar a los profesionales sanitarios en la predicción y/o el diagnóstico de la sepsis. Está pensado para un uso complementario y no debe utilizarse como único factor determinante al evaluar el estado de sepsis de un paciente."
+        },
+        {
+          "t": "p",
+          "x": "Entre los riesgos identificados figuran el fallo del algoritmo, el sesgo del modelo o la falta de generalización, la dependencia excesiva del usuario final y la calidad insuficiente de los datos de entrada. Cuando la FDA clasifica un dispositivo en la clase I o II mediante el proceso De Novo, este puede servir como referencia para futuros dispositivos de ese tipo, de modo que los promotores pueden usar el proceso 510(k), menos exigente."
+        }
+      ]
+    },
+    "medicine/aventusoft-hemotag-clearance": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+          "cap": "La FDA de Estados Unidos (U.S.) autorizó el dispositivo Hemotag Vitals de Aventusoft y su análisis con AI para evaluar de forma no invasiva los intervalos de tiempo cardíacos en pacientes con insuficiencia cardíaca y evitar reingresos."
+        },
+        {
+          "t": "p",
+          "x": "La Administración de Alimentos y Medicamentos de Estados Unidos (U.S. FDA) concedió la autorización 510(k) al dispositivo Hemotag Vitals de Aventusoft y a su software de análisis, que ofrece una forma no invasiva de medir los intervalos de tiempo cardíacos (CTIs), es decir, el momento de los eventos mecánicos del corazón, al evaluar a pacientes con insuficiencia cardíaca."
+        },
+        {
+          "t": "p",
+          "x": "Los ECGs no miden el ritmo mecánico del corazón. Según Aventusoft, cuando un corazón empieza a fallar, el ritmo mecánico se vuelve defectuoso; la nueva tecnología permitirá al médico ver el deterioro horas, días o incluso semanas antes de que ocurra un evento cardíaco."
+        },
+        {
+          "t": "p",
+          "x": "Hemotag usa una prueba de 30 segundos para detectar vibraciones cardíacas en tres puntos del pecho junto con un ECG de una sola derivación. Después, la app del smartphone calcula los tiempos valvulares y los intervalos derivados, como IVCT, IVRT, LVET y STR. La empresa afirmó que se utiliza en hospitalización, consultas externas, visitas de atención domiciliaria y uso en el hogar."
+        },
+        {
+          "t": "p",
+          "x": "En un estudio prospectivo y aleatorizado en Memorial Healthcare System, en Florida, las evaluaciones en la transición del hospital al hogar ayudaron a reducir los reingresos tempranos por insuficiencia cardíaca frente al estándar de atención actual."
+        }
+      ]
+    },
+    "medicine/labcorp-chatgpt-results": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
+        },
+        {
+          "t": "p",
+          "x": "Labcorp anunció el miércoles que se ha asociado con OpenAI para ayudar a los consumidores a acceder a información de salud y a pruebas de laboratorio a través de ChatGPT. La colaboración permite a los usuarios compartir sus resultados de laboratorio mediante el servicio Health de ChatGPT y acceder a los servicios de pruebas y citas de Labcorp desde la plataforma de inteligencia artificial."
+        },
+        {
+          "t": "p",
+          "x": "Una vez que el usuario conecta Labcorp con ChatGPT, puede preguntar a la AI por sus resultados recientes o pedirle que prepare preguntas para su próxima cita. OpenAI lanzó Health en ChatGPT en julio; los titulares de una cuenta MyLabcorp pueden ver sus resultados junto con otra información de salud que hayan compartido."
+        },
+        {
+          "t": "p",
+          "x": "En marzo, Quest Diagnostics, principal rival de Labcorp, lanzó una función de chat basada en los modelos Gemini AI de Google. Labcorp y OpenAI usan un sistema basado en permisos, y OpenAI afirmó que no utiliza los historiales médicos conectados ni las conversaciones relacionadas para entrenar sus modelos fundacionales ni para dirigir anuncios."
+        }
+      ]
+    },
+    "medicine/bpeasy-colonoscopy-ai-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Una preparación intestinal adecuada es esencial para la colonoscopia. Desarrollamos BPEasy, una app para smartphone impulsada por inteligencia artificial (AI) que evalúa fotografías de las heces y avisa a los pacientes con mala preparación para que acudan al hospital, y evaluamos su eficacia clínica y su impacto económico."
+        },
+        {
+          "t": "p",
+          "x": "En un ensayo controlado aleatorizado de un solo centro (registrado en el Registro Chino de Ensayos Clínicos, ChiCTR2300071917), 500 pacientes ambulatorios fueron asignados al azar al grupo control o al grupo de la app. En la población por intención de tratar, se logró una preparación intestinal adecuada [Escala de Preparación Intestinal de Boston (BBPS) ≥ 6] en el 90.0% de los pacientes del grupo de la app frente al 82.4% de los controles (P = 0.014), y una preparación excelente (BBPS ≥ 8) en el 80.0% frente al 54.8% (P < 0.001); la BBPS media también fue mayor en el grupo de la app (8.2 ± 0.8 vs. 7.8 ± 1.2). La detección de adenomas no difirió."
+        },
+        {
+          "t": "p",
+          "x": "En un análisis de costos parcial desde la perspectiva social, la app supuso un ahorro (US$0.63 por paciente; ahorro anual proyectado de US$18,623.33). BPEasy se asoció con una mejor calidad de la preparación intestinal y con ahorro de costos; se necesitan estudios multicéntricos."
+        }
+      ]
+    },
+    "medicine/mfds-ai-virtual-doctor-ad": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Ministerio de Seguridad de Alimentos y Medicamentos (ministra Oh Yu-kyoung) anunció que revisó el Reglamento de Aplicación de la Ley de Dispositivos Médicos, en vigor desde el 10 de diciembre, para crear un sistema de suministro estable de dispositivos médicos de introducción urgente y proteger a los consumidores de la publicidad falsa que usa tecnología de inteligencia artificial (AI)."
+        },
+        {
+          "t": "p",
+          "x": "La revisión se impulsó para establecer los detalles delegados por la Ley de Dispositivos Médicos, reformada el 9 de junio. Sus puntos principales son: ▲reorganización de los procedimientos de designación y suministro de dispositivos médicos de introducción urgente ▲ampliación de los casos sujetos a revisión previa de dispositivos médicos ▲criterios de sanción administrativa para anuncios con recomendaciones de falsos expertos creados con sistemas de inteligencia artificial (AI)."
+        },
+        {
+          "t": "p",
+          "x": "El Instituto Coreano de Información sobre la Seguridad de los Dispositivos Médicos, por encargo del ministerio, se ocupará de los estudios de demanda, la planificación del suministro, la importación y el suministro, y la difusión de información; pacientes e instituciones médicas podrán recibir orientación sobre los productos designados a través del instituto y usarlos de forma estable. Además, se añadieron a la revisión previa la determinación de si un producto es dispositivo médico y su clasificación por grados."
+        },
+        {
+          "t": "p",
+          "x": "Asimismo, se prohíben los anuncios que puedan llevar al consumidor a creer que expertos generados con AI, como médicos o farmacéuticos, avalan o recomiendan un dispositivo médico, y se fijaron criterios de sanción administrativa para los infractores. Fabricantes e importadores de dispositivos médicos recibirán (1.ª vez) suspensión de ventas de 15 días → (2.ª) suspensión de ventas de 1 mes → (3.ª) suspensión de ventas de 3 meses → (4.ª) suspensión de ventas de 6 meses."
+        },
+        {
+          "t": "p",
+          "x": "El ministerio espera que la revisión garantice un suministro estable de los dispositivos médicos que necesitan los pacientes y prevé seguir mejorando el sistema de gestión de seguridad de los dispositivos médicos con la seguridad de la población como máxima prioridad."
+        }
+      ]
     }
   }
 }

@@ -13890,6 +13890,127 @@
           "x": "“从工艺化学的角度看，每省去一个纯化步骤都意味着成本节约，”Molecule One的Stanisław Jastrzębski说。UC Berkeley的Richmond Sarpong指出，产率不高、底物范围有限仍是障碍。"
         }
       ]
+    },
+    "science/deepenso-two-year": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Science Advances报道了DeepENSO:一个预测热带海洋三维温度场的深度学习模型,同时纳入扩展非线性充放电振子(extended nonlinear recharge oscillator,XRO)的物理。多年期ENSO预测长期困难,主因是预报必须多次跨越春季可预报性障碍(spring predictability barriers,SPBs)。"
+        },
+        {
+          "t": "p",
+          "x": "作者报告在24-26个月提前期上仍有技巧的ENSO预报,对1982年至2025年间的每个起报季节都两次跨越SPBs,并能准确给出上层海洋温度的3D 演变。由于刻画了海盆间耦合,该模型还能长提前期预报热带北大西洋变率(14个月)、Atlantic Nino(6个月)和Indian Ocean Dipole(8个月)。"
+        },
+        {
+          "t": "p",
+          "x": "它提前两年预测了2026年El Nino状态的形成。论文:Li、Fedorov、Kim等,Sci. Adv.(2026年12月11日),doi 10.1126/sciadv.aej4669。"
+        }
+      ]
+    },
+    "science/pcomole-protein-shrink": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Penn Engineering发布pCoMole（Pareto-Constrained Molecule Editing with Discrete Flows），这是一款在不损失分子有用性质的前提下将其缩短的AI工具。它并非先生成大量更小的设计再逐一筛选，而是用对成品分子性质的预测来引导每一步编辑，并借助实验室的PeptiVerse肽模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+          "cap": "Pranam Chatterjee与Tong Chen讨论pCoMole背后的部分数学。Credit: Sylvia Zhang, Penn Engineering"
+        },
+        {
+          "t": "p",
+          "x": "尺寸之所以重要，是因为血脑屏障（blood-brain barrier）和细胞膜等生物屏障会部分按大小筛选分子，这也是Cas9这类大蛋白难以递送的原因。通讯作者Pranam Chatterjee把从蛋白质上拆下部件比作拆掉智能手机的零件：通常就不工作了。"
+        },
+        {
+          "t": "p",
+          "x": "博士后Lin Zhao改造细菌，制造出三种缩短约4%的GFP变体，两种来自pCoMole，一种由人工设计（hand-designed）。两个AI设计仍发出绿光；短了一个氨基酸的人工版本则没有。在计算测试中，pCoMole约11分钟就找到一种预测亮度至少为原来三倍的更短GFP，而Raygun和SCISOR在一小时内都没有做到。"
+        },
+        {
+          "t": "p",
+          "x": "在计算层面，团队还把Cas9的一个版本缩短逾11%，而其DNA识别（DNA-recognition）能力预计保持完好，并设计出预计在体内留存时间延长一倍以上的semaglutide类（semaglutide-like）分子。下一步是实验验证。论文在NeurIPS 2026上发表（文章日期为2026年11月18日）。"
+        }
+      ]
+    },
+    "science/cornell-orbit-construction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore报道,Cornell的研究人员构建了一个潜空间世界模型,通过比较相隔一年拍摄的卫星影像的嵌入,在地球任何地方检测工地建设等变化,从难民营、棒球场到数据中心和仓库。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+          "cap": "研究团队的潜空间世界模型能检测变化事件,并预测其未来状态与完工日期。Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "它以约2百万张影像训练,覆盖21,000多个地点的64类事件,检测变化的精度超过90%。它还能提前最多九个月预测完工日期,中位误差约三天。第一作者Lekha Revankar说,过去的工作离不开有人坐在那里逐一核对。"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月11日发布(Tom Fleischman, Cornell University)。预印本:Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000。"
+        }
+      ]
+    },
+    "science/gatech-mice-social": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore报道了Georgia Tech的自监督模型MICE(Multi-animal Interaction Context Encoder)。它读取头部、爪子和尾巴等姿态追踪数据,学习一到四只小鼠群体中的个体运动与社交互动。若逐只分析动物,差别很大的社交情境在模型看来可能几乎相同。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+          "cap": "Credit: Pixabay/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "MICE在六个小鼠行为数据集上训练,性能与现有方法相当或更好,体积约为所比较的最大模型的七分之一,并且跨实验室、跨群体规模都适用,无需为每种情况单独建模。在一项基准测试中,它仅用1%的人工标注样本,就达到了成熟姿态模型使用全部标注时的表现。"
+        },
+        {
+          "t": "p",
+          "x": "代码、训练设置与数据均已公开。负责人Anqi Wu希望MICE能成为社会行为研究的通用起点,她的实验室计划把这些行为表征与脑活动联系起来。该成果于2026年12月11日发布,预印本为Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644。"
+        }
+      ]
+    },
+    "science/alphafold-kinome-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind发布了基于AlphaFold 3的分子生物学模型AlphaFold Kinome,用于预测细胞的信号酶——激酶,统称kinome——如何拨动协调细胞反应的分子开关。它与EMBL-EBI合作,在AlphaFold Database中发布涵盖六个物种、超过1.5亿条的激酶信号预测。"
+        },
+        {
+          "t": "p",
+          "x": "在已知的蛋白质磷酸化位点中,超过95%仍不清楚是哪种激酶拨动了开关。该模型以3D方式同时处理激酶、全长靶蛋白和必需辅因子。"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+        },
+        {
+          "t": "p",
+          "x": "在全部372种活性人类丝氨酸和苏氨酸激酶上测试时,已知激酶通常出现在其前12位预测中,而湿实验肽筛选为前33位。位点可信度评分将预测分为五档,并将Very Low可信度位点标记为放弃判断。"
+        },
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+          "cap": "位点可信度评分越高,模型准确度越高。"
+        },
+        {
+          "t": "p",
+          "x": "仅用人类和小鼠数据训练,它在109种裂殖酵母激酶中将真实激酶排在中位数第4位。在Francis Crick Institute的Sir Paul Nurse实验室,新预测的Ark1靶标在该激酶被关闭后几分钟内就失去了磷酸标记。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+          "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
+        }
+      ]
     }
   }
 }

@@ -1,313 +1,323 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "music",
   "cards": [
     {
-      "id": "landr-fairtrade-anydistributor",
+      "id": "dreamtonics-instrumentx-strings2",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LANDR AI 라이선스\n유통사 상관없이 연다",
-      "body": "LANDR가 유통사와 상관없이 AI 학습 라이선스를 열고 곡당 $10을 먼저 준다.",
-      "mini_headline": "LANDR, AI 라이선스 문을 활짝 열다",
+      "headline": "Instrument X에\nDreamtonics 현악",
+      "body": "Instrument X 첫 확장팩에 연주자로 학습한 바이올린·비올라·첼로가 담겼다.",
+      "mini_headline": "Dreamtonics 신경망 솔로 현악",
       "tool": "Music",
-      "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "LANDR는 오늘 Fair Trade AI Access를 출시한다고 밝히고, 옵트인(opt-in) 방식 AI 라이선스 프로그램을 유통사와 상관없이 독립 아티스트에게 열었다. 아티스트는 돈을 내지 않고 이미 발매한 음악을 제출할 수 있다. 음악 소유권은 그대로 지키면서 적격 트랙마다 LANDR에서 $10 선급금을 받는다. 이 선급금은 나중에 AI 라이선스 수익 몫에서 회수된다."
+            "t": "img",
+            "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+            "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
           },
           {
             "t": "p",
-            "x": "Fair Trade AI에 가입한 LANDR 아티스트는 30,000명이 넘는다. 어떤 녹음을 낼지는 아티스트가 직접 고른다. LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거두고, 그중 아티스트 몫을 나눠 준다."
+            "x": "Dreamtonics가 새 오케스트라 악기를 내놓은 지 몇 달 만에 첫 추가 콘텐츠 팩을 선보였다. Instrument X는 회사의 보컬 모델링 소프트웨어 기술을 오케스트라 악기에 옮겨 온 제품이다. 출시 때는 현악·금관·목관 앙상블 컬렉션으로 시작했고, 이번에 솔로 현악기 네 종이 더해졌다."
           },
           {
             "t": "p",
-            "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 나눠 갖는다. 가입은 무료이고 LANDR Distribution 구독도 필요 없다. 지금 쓰는 유통 방식도 그대로 둘 수 있다."
+            "x": "Instrument X: Orchestral Strings Collection 2는 바이올린 두 대와 비올라, 첼로까지 솔로 악기 네 종을 담았다. 모두 같은 신경망 음향 모델링 엔진으로 돌아간다. 실제 연주자에게서 직접 모델을 학습시킨 덕분에 실연의 결을 만드는 프레이징과 보잉의 뉘앙스를 잘 살린다고 한다."
           },
           {
             "t": "p",
-            "x": "대상은 녹음과 그 바탕이 된 작곡을 아티스트가 모두 100% 소유하고 관리하는 트랙뿐이다. 선급금을 받았다면 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록해 둬야 한다."
+            "x": "Dreamtonics는 샘플 기반 라이브러리에서 흔한 위상 상쇄나 기계적으로 들리는 유니즌 파트 문제도 Instrument X는 피해 간다고 말한다. 슬러, 악센트, 스타카토, 테누토는 맥락에 맞게 처리하고 트릴, 트레몰로, 글라이드, 하모닉스, 피치카토는 음표마다 제어한다. con sordino 약음기도 지원한다."
           },
           {
             "t": "p",
-            "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
+            "x": "Instrument X(Windows 11, macOS 11 이상; VST3, AU, AAX)가 있어야 쓸 수 있고, 가격은 지금 $249다. 기존 Orchestral Strings Collection 보유자는 $149에 업그레이드할 수 있으며 개별 악기는 각 $99다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LANDR opens Fair Trade AI\nto artists on any distributor",
-          "body": "LANDR now lets artists on any distributor license tracks for AI training, paying a $10 advance per eligible track.",
-          "mini_headline": "LANDR opens AI licensing to all",
+          "headline": "Dreamtonics adds neural solo\nstrings to Instrument X",
+          "body": "Instrument X's first expansion adds solo violin, viola and cello models trained on live players instead of samples.",
+          "mini_headline": "Dreamtonics neural solo strings",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDR today announced the launch of Fair Trade AI Access, opening its opt-in AI licensing program to independent artists regardless of their distributor. Artists can participate at no cost, submit music they've already released and receive a $10 recoupable advance from LANDR per eligible track against their share of AI licensing revenue, while retaining full ownership of their music."
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "More than 30,000 LANDR artists have signed up for Fair Trade AI. Artists choose which eligible recordings to submit, while LANDR negotiates licensing agreements with AI developers such as ElevenLabs, collects revenue and distributes the artists' share."
+                "x": "A few months on from the launch of their new orchestral instrument, Dreamtonics have introduced the first additional content pack. Instrument X takes the technology behind the company’s vocal-modelling software and puts it to work on recreating orchestral instruments, and while it launched with a collection of string, brass and woodwind ensembles, it’s now gained a collection of four solo string instruments."
               },
               {
                 "t": "p",
-                "x": "Participants collectively share in 25% of net AI licensing revenue received by LANDR, join for free with no LANDR Distribution subscription required, and keep their current distribution unchanged."
+                "x": "Instrument X: Orchestral Strings Collection 2 brings four solo instruments to the table: a pair of violins, a viola and a cello. Each is powered by the same neural acoustics modelling engine, and as the models have been trained directly on live musicians, the collection is said to excel at recreating the phrasing and bowing nuances that define a real performance."
               },
               {
                 "t": "p",
-                "x": "Eligibility is limited to tracks where the artist owns and controls 100% of both the recording and the underlying composition. Artists who accept an advance must keep the recordings enrolled until it is recouped or for up to 24 months, whichever comes first."
+                "x": "Dreamtonics say Instrument X also avoids common problems of sample-based libraries, such as phase cancellation and robotic-sounding unison parts. Features include context-aware execution of slurs, accents, staccato and tenuto, per-note control over trills, tremolo, glides, harmonics and pizzicato, and con sordino mutes."
               },
               {
                 "t": "p",
-                "x": "“We believe independent artists should be significant economic participants in the development of AI,” said Pascal Pilon, Co-Founder and CEO of LANDR."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "LANDR abre Fair Trade AI\na artistas de toda distribuidora",
-          "body": "LANDR deja que artistas de cualquier distribuidora licencien temas para entrenar AI, con $10 de anticipo por tema.",
-          "mini_headline": "LANDR abre las licencias de AI a todos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "LANDR anunció hoy el lanzamiento de Fair Trade AI Access, que abre su programa opt-in de licencias de AI a artistas independientes sin importar su distribuidora. Los artistas pueden participar sin coste, enviar música ya publicada y recibir de LANDR un anticipo recuperable de $10 por cada tema elegible, a cuenta de su parte de los ingresos por licencias de AI, sin perder la plena propiedad de su música."
-              },
-              {
-                "t": "p",
-                "x": "Más de 30,000 artistas de LANDR se han inscrito en Fair Trade AI. Los artistas eligen qué grabaciones elegibles envían, mientras LANDR negocia acuerdos de licencia con desarrolladores de AI como ElevenLabs, cobra los ingresos y reparte la parte que corresponde a los artistas."
-              },
-              {
-                "t": "p",
-                "x": "Los participantes se reparten de forma colectiva el 25% de los ingresos netos por licencias de AI que recibe LANDR, se unen gratis sin necesidad de suscribirse a LANDR Distribution y mantienen su distribución actual sin cambios."
-              },
-              {
-                "t": "p",
-                "x": "Solo son elegibles los temas cuya grabación y composición subyacente sean propiedad del artista y estén controladas por él al 100%. Quienes acepten un anticipo deben mantener las grabaciones inscritas hasta recuperarlo o durante un máximo de 24 meses, lo que ocurra primero."
-              },
-              {
-                "t": "p",
-                "x": "«Creemos que los artistas independientes deben ser participantes económicos relevantes en el desarrollo de la AI», afirmó Pascal Pilon, Co-Founder y CEO de LANDR."
+                "x": "It requires Instrument X (Windows 11, macOS 11 and later; VST3, AU and AAX) and is available now, priced at $249. Owners of the original Orchestral Strings Collection can upgrade for $149, and individual instruments are $99 each."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LANDR AI 라이선스\n유통사 상관없이 연다",
-          "body": "LANDR가 유통사와 상관없이 AI 학습 라이선스를 열고 곡당 $10을 먼저 준다.",
-          "mini_headline": "LANDR, AI 라이선스 문을 활짝 열다",
+          "headline": "Instrument X에\nDreamtonics 현악",
+          "body": "Instrument X 첫 확장팩에 연주자로 학습한 바이올린·비올라·첼로가 담겼다.",
+          "mini_headline": "Dreamtonics 신경망 솔로 현악",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDR는 오늘 Fair Trade AI Access를 출시한다고 밝히고, 옵트인(opt-in) 방식 AI 라이선스 프로그램을 유통사와 상관없이 독립 아티스트에게 열었다. 아티스트는 돈을 내지 않고 이미 발매한 음악을 제출할 수 있다. 음악 소유권은 그대로 지키면서 적격 트랙마다 LANDR에서 $10 선급금을 받는다. 이 선급금은 나중에 AI 라이선스 수익 몫에서 회수된다."
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "Fair Trade AI에 가입한 LANDR 아티스트는 30,000명이 넘는다. 어떤 녹음을 낼지는 아티스트가 직접 고른다. LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거두고, 그중 아티스트 몫을 나눠 준다."
+                "x": "Dreamtonics가 새 오케스트라 악기를 내놓은 지 몇 달 만에 첫 추가 콘텐츠 팩을 선보였다. Instrument X는 회사의 보컬 모델링 소프트웨어 기술을 오케스트라 악기에 옮겨 온 제품이다. 출시 때는 현악·금관·목관 앙상블 컬렉션으로 시작했고, 이번에 솔로 현악기 네 종이 더해졌다."
               },
               {
                 "t": "p",
-                "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 나눠 갖는다. 가입은 무료이고 LANDR Distribution 구독도 필요 없다. 지금 쓰는 유통 방식도 그대로 둘 수 있다."
+                "x": "Instrument X: Orchestral Strings Collection 2는 바이올린 두 대와 비올라, 첼로까지 솔로 악기 네 종을 담았다. 모두 같은 신경망 음향 모델링 엔진으로 돌아간다. 실제 연주자에게서 직접 모델을 학습시킨 덕분에 실연의 결을 만드는 프레이징과 보잉의 뉘앙스를 잘 살린다고 한다."
               },
               {
                 "t": "p",
-                "x": "대상은 녹음과 그 바탕이 된 작곡을 아티스트가 모두 100% 소유하고 관리하는 트랙뿐이다. 선급금을 받았다면 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록해 둬야 한다."
+                "x": "Dreamtonics는 샘플 기반 라이브러리에서 흔한 위상 상쇄나 기계적으로 들리는 유니즌 파트 문제도 Instrument X는 피해 간다고 말한다. 슬러, 악센트, 스타카토, 테누토는 맥락에 맞게 처리하고 트릴, 트레몰로, 글라이드, 하모닉스, 피치카토는 음표마다 제어한다. con sordino 약음기도 지원한다."
               },
               {
                 "t": "p",
-                "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
+                "x": "Instrument X(Windows 11, macOS 11 이상; VST3, AU, AAX)가 있어야 쓸 수 있고, 가격은 지금 $249다. 기존 Orchestral Strings Collection 보유자는 $149에 업그레이드할 수 있으며 개별 악기는 각 $99다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LANDRのAI学習許諾\n配信会社を問わず開放",
-          "body": "LANDRは配信会社を問わずAI学習用ライセンスを開放し、対象曲ごとに$10を前払いする。",
-          "mini_headline": "LANDR、AIライセンスを全面開放",
+          "headline": "Instrument Xに\nDreamtonics弦楽",
+          "body": "Instrument X初の拡張は演奏者から学んだヴァイオリン・ヴィオラ・チェロだ。",
+          "mini_headline": "Dreamtonicsのニューラル独奏弦楽",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDRは本日、Fair Trade AI Accessの開始を発表し、オプトイン（opt-in）型のAIライセンスプログラムを配信会社を問わず独立系アーティストに開放した。アーティストは無料で参加でき、すでにリリースした楽曲を提出できる。楽曲の所有権を完全に保持したまま、対象トラックごとにAIライセンス収益の取り分から回収される$10の前払い金をLANDRから受け取る。"
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "Fair Trade AIには30,000人を超えるLANDRのアーティストが登録している。アーティストは提出する対象録音を選び、LANDRはElevenLabsなどのAI開発企業とライセンス契約を交渉し、収益を回収してアーティストの取り分を分配する。"
+                "x": "新しいオーケストラ音源の発売から数か月、Dreamtonicsが初の追加コンテンツパックを投入した。Instrument Xは同社のボーカルモデリングソフトの技術をオーケストラ楽器の再現に応用したもので、発売時は弦・金管・木管のアンサンブルを収録していたが、今回四つのソロ弦楽器のコレクションが加わった。"
               },
               {
                 "t": "p",
-                "x": "参加者はLANDRが受け取るAIライセンス純収益の25%を共同で分け合う。LANDR Distributionへの加入は不要で無料で参加でき、現在の配信体制もそのまま維持される。"
+                "x": "Instrument X: Orchestral Strings Collection 2は、ヴァイオリン二挺、ヴィオラ、チェロという四つのソロ楽器を収める。いずれも同じニューラル音響モデリングエンジンで動作し、モデルを生身の演奏者から直接学習させたため、実際の演奏を特徴づけるフレージングや運弓のニュアンスの再現に優れるという。"
               },
               {
                 "t": "p",
-                "x": "対象は、アーティストが録音とその基となる作曲の両方を100%所有・管理するトラックに限られる。前払い金を受け取ったアーティストは、前払い金が回収されるまで、または最長24カ月のいずれか早い方まで、録音の登録を続けなければならない。"
+                "x": "Dreamtonicsによれば、Instrument Xは位相の打ち消し合いや機械的に聞こえるユニゾンなど、サンプルベースのライブラリにありがちな問題も避けられる。スラー、アクセント、スタッカート、テヌートを文脈に応じて処理し、トリル、トレモロ、グライド、ハーモニクス、ピチカートを音符単位で制御できるほか、con sordinoの弱音器にも対応する。"
               },
               {
                 "t": "p",
-                "x": "LANDRの共同創業者（co-founder）兼CEOであるPascal Pilonは「独立系アーティストはAIの発展において重要な経済的参加者であるべきだと考えている」と述べた。"
+                "x": "動作にはInstrument X(Windows 11、macOS 11以降。VST3、AU、AAX)が必要で、価格は$249で発売中だ。初代Orchestral Strings Collectionの所有者は$149でアップグレードでき、個別の楽器は各$99である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LANDR的AI授权计划\n向所有发行商的艺人开放",
-          "body": "LANDR向任何发行商旗下艺人开放AI训练授权，每首合格曲目预付$10。",
-          "mini_headline": "LANDR全面开放AI授权",
+          "headline": "Instrument X新增\nDreamtonics弦乐",
+          "body": "Instrument X首个扩展包加入以真人演奏而非采样训练的小提琴、中提琴和大提琴。",
+          "mini_headline": "Dreamtonics神经网络独奏弦乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDR今天宣布推出Fair Trade AI Access，将其自愿加入（opt-in）的AI授权计划向独立艺人开放，不论其使用哪家发行商。艺人可免费参与，提交已发行的音乐，并在完全保留音乐所有权的同时，每首合格曲目从LANDR获得$10预付款，该款项将从其AI授权收入分成中扣回。"
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "已有超过30,000名LANDR艺人加入Fair Trade AI。艺人自行选择提交哪些合格录音，LANDR则与ElevenLabs等AI开发商谈判授权协议、收取收入并分配艺人应得的份额。"
+                "x": "在推出新款管弦乐音源数月后，Dreamtonics发布了首个附加内容包。Instrument X将该公司人声建模软件背后的技术用于再现管弦乐器，发布时附带弦乐、铜管和木管合奏音色集，如今又新增了一套包含四件独奏弦乐器的音色集。"
               },
               {
                 "t": "p",
-                "x": "参与者共同分享LANDR所获AI授权净收入的25%，无需订阅LANDR Distribution即可免费加入，现有发行安排也保持不变。"
+                "x": "Instrument X: Orchestral Strings Collection 2带来四件独奏乐器：两把小提琴、一把中提琴和一把大提琴。它们均由同一神经声学建模引擎驱动，由于模型直接以真人乐手训练，据称尤其擅长再现真实演奏中的乐句处理与运弓细节。"
               },
               {
                 "t": "p",
-                "x": "参与资格仅限艺人对录音及其所依据的词曲作品均拥有并控制100%权利的曲目。接受预付款的艺人须让录音保持登记状态，直至预付款扣回或最长24个月，以先到者为准。"
+                "x": "Dreamtonics表示，Instrument X还避免了采样音源库的常见问题，例如相位抵消和听起来机械的齐奏声部。功能包括根据上下文处理连奏、重音、断奏和保持音，逐音控制颤音、震音、滑音、泛音和拨奏，以及con sordino弱音器。"
               },
               {
                 "t": "p",
-                "x": "LANDR联合创始人（co-founder）兼CEO Pascal Pilon表示：“我们相信，独立艺人应当成为AI发展中重要的经济参与者。”"
+                "x": "使用需要Instrument X（Windows 11、macOS 11及更高版本；VST3、AU和AAX），现已上市，售价$249。原版Orchestral Strings Collection用户可以$149升级，单件乐器每件$99。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Dreamtonics añade a Instrument X\ncuerdas solistas neuronales",
+          "body": "La primera expansión de Instrument X suma violín, viola y chelo solistas entrenados con músicos reales, no muestras.",
+          "mini_headline": "Cuerdas solistas neuronales de Dreamtonics",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
+              },
+              {
+                "t": "p",
+                "x": "Pocos meses después del lanzamiento de su nuevo instrumento orquestal, Dreamtonics ha presentado el primer paquete de contenido adicional. Instrument X aplica la tecnología de su software de modelado vocal a la recreación de instrumentos de orquesta y, aunque se lanzó con una colección de conjuntos de cuerda, metal y madera, ahora suma una colección de cuatro instrumentos de cuerda solistas."
+              },
+              {
+                "t": "p",
+                "x": "Instrument X: Orchestral Strings Collection 2 incorpora cuatro instrumentos solistas: dos violines, una viola y un chelo. Todos funcionan con el mismo motor de modelado acústico neuronal y, como los modelos se entrenaron directamente con músicos en vivo, la colección destaca, según la empresa, al recrear el fraseo y los matices de arco que definen una interpretación real."
+              },
+              {
+                "t": "p",
+                "x": "Dreamtonics afirma que Instrument X también evita problemas habituales de las bibliotecas basadas en muestras, como la cancelación de fase y las partes al unísono de sonido robótico. Entre sus funciones están la ejecución contextual de ligaduras, acentos, staccato y tenuto; el control por nota de trinos, trémolo, glissandos, armónicos y pizzicato; y sordinas (con sordino)."
+              },
+              {
+                "t": "p",
+                "x": "Requiere Instrument X (Windows 11, macOS 11 y posteriores; VST3, AU y AAX) y ya está disponible por $249. Quienes tengan la Orchestral Strings Collection original pueden actualizar por $149, y cada instrumento por separado cuesta $99."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "LANDR abre Fair Trade AI\na artistas de toda distribuidora",
-          "body": "LANDR deja que artistas de cualquier distribuidora licencien temas para entrenar AI, con $10 de anticipo por tema.",
-          "mini_headline": "LANDR abre las licencias de AI a todos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "LANDR anunció hoy el lanzamiento de Fair Trade AI Access, que abre su programa opt-in de licencias de AI a artistas independientes sin importar su distribuidora. Los artistas pueden participar sin coste, enviar música ya publicada y recibir de LANDR un anticipo recuperable de $10 por cada tema elegible, a cuenta de su parte de los ingresos por licencias de AI, sin perder la plena propiedad de su música."
-              },
-              {
-                "t": "p",
-                "x": "Más de 30,000 artistas de LANDR se han inscrito en Fair Trade AI. Los artistas eligen qué grabaciones elegibles envían, mientras LANDR negocia acuerdos de licencia con desarrolladores de AI como ElevenLabs, cobra los ingresos y reparte la parte que corresponde a los artistas."
-              },
-              {
-                "t": "p",
-                "x": "Los participantes se reparten de forma colectiva el 25% de los ingresos netos por licencias de AI que recibe LANDR, se unen gratis sin necesidad de suscribirse a LANDR Distribution y mantienen su distribución actual sin cambios."
-              },
-              {
-                "t": "p",
-                "x": "Solo son elegibles los temas cuya grabación y composición subyacente sean propiedad del artista y estén controladas por él al 100%. Quienes acepten un anticipo deben mantener las grabaciones inscritas hasta recuperarlo o durante un máximo de 24 meses, lo que ocurra primero."
-              },
-              {
-                "t": "p",
-                "x": "«Creemos que los artistas independientes deben ser participantes económicos relevantes en el desarrollo de la AI», afirmó Pascal Pilon, Co-Founder y CEO de LANDR."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "LANDR AI 라이선스\n모든 유통사에 개방",
-          "body": "LANDR는 유통사 무관 AI 학습 라이선스를 열고 곡당 $10을 선지급한다.",
-          "mini_headline": "LANDR, AI 라이선스 전면 개방",
+          "headline": "Instrument X에\nDreamtonics 현악",
+          "body": "Instrument X 첫 확장팩은 연주자로 학습한 바이올린·비올라·첼로다.",
+          "mini_headline": "Dreamtonics 신경망 솔로 현악",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDR는 오늘 Fair Trade AI Access 출시를 발표하고, 옵트인(opt-in) 방식의 AI 라이선스 프로그램을 유통사와 관계없이 독립 아티스트에게 개방했다. 아티스트는 비용 없이 참여해 이미 발매한 음악을 제출할 수 있고, 음악 소유권을 온전히 유지하면서 적격 트랙마다 AI 라이선스 수익 몫에서 회수되는 $10 선급금을 LANDR로부터 받는다."
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "Fair Trade AI에는 30,000명이 넘는 LANDR 아티스트가 가입했다. 아티스트는 제출할 적격 녹음을 직접 고르고, LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거둔 뒤 아티스트 몫을 분배한다."
+                "x": "Dreamtonics가 새 오케스트라 악기를 내놓은 지 몇 달 만에 첫 추가 콘텐츠 팩을 선보였다. Instrument X는 회사의 보컬 모델링 소프트웨어 기술을 오케스트라 악기 재현에 적용한 제품으로, 출시 당시 현악·금관·목관 앙상블 컬렉션을 갖췄고 이번에 솔로 현악기 네 종 컬렉션이 더해졌다."
               },
               {
                 "t": "p",
-                "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 함께 나눈다. LANDR Distribution 구독 없이 무료로 가입할 수 있고, 기존 유통 방식도 그대로 유지된다."
+                "x": "Instrument X: Orchestral Strings Collection 2는 바이올린 두 대, 비올라, 첼로로 이뤄진 솔로 악기 네 종을 담았다. 모두 같은 신경망 음향 모델링 엔진으로 작동하며, 실제 연주자에게서 직접 모델을 학습시켜 실연을 규정하는 프레이징과 보잉의 뉘앙스를 잘 재현한다고 한다."
               },
               {
                 "t": "p",
-                "x": "대상은 아티스트가 녹음과 그 바탕이 되는 작곡을 모두 100% 소유하고 관리하는 트랙으로 한정된다. 선급금을 받은 아티스트는 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록 상태로 유지해야 한다."
+                "x": "Dreamtonics는 Instrument X가 위상 상쇄나 기계적으로 들리는 유니즌 파트 같은 샘플 기반 라이브러리의 흔한 문제도 피한다고 말한다. 슬러, 악센트, 스타카토, 테누토를 맥락에 맞게 처리하고, 트릴, 트레몰로, 글라이드, 하모닉스, 피치카토를 음표별로 제어하며, con sordino 약음기도 지원한다."
               },
               {
                 "t": "p",
-                "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
+                "x": "사용하려면 Instrument X(Windows 11, macOS 11 이상; VST3, AU, AAX)가 필요하며, 지금 $249에 판매한다. 기존 Orchestral Strings Collection 보유자는 $149에 업그레이드할 수 있고, 개별 악기는 각 $99다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LANDRのAI学習許諾\n配信会社を問わず開放",
-          "body": "LANDRは配信会社を問わずAI学習用ライセンスを開放し、対象曲ごとに$10を前払いする。",
-          "mini_headline": "LANDR、AIライセンスを全面開放",
+          "headline": "Instrument Xに\nDreamtonics弦楽",
+          "body": "Instrument X初の拡張は演奏者から学んだヴァイオリン・ヴィオラ・チェロだ。",
+          "mini_headline": "Dreamtonicsのニューラル独奏弦楽",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDRは本日、Fair Trade AI Accessの開始を発表し、オプトイン（opt-in）型のAIライセンスプログラムを配信会社を問わず独立系アーティストに開放した。アーティストは無料で参加でき、すでにリリースした楽曲を提出できる。楽曲の所有権を完全に保持したまま、対象トラックごとにAIライセンス収益の取り分から回収される$10の前払い金をLANDRから受け取る。"
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "Fair Trade AIには30,000人を超えるLANDRのアーティストが登録している。アーティストは提出する対象録音を選び、LANDRはElevenLabsなどのAI開発企業とライセンス契約を交渉し、収益を回収してアーティストの取り分を分配する。"
+                "x": "新しいオーケストラ音源の発売から数か月、Dreamtonicsが初の追加コンテンツパックを投入した。Instrument Xは同社のボーカルモデリングソフトの技術をオーケストラ楽器の再現に応用したもので、発売時は弦・金管・木管のアンサンブルを収録していたが、今回四つのソロ弦楽器のコレクションが加わった。"
               },
               {
                 "t": "p",
-                "x": "参加者はLANDRが受け取るAIライセンス純収益の25%を共同で分け合う。LANDR Distributionへの加入は不要で無料で参加でき、現在の配信体制もそのまま維持される。"
+                "x": "Instrument X: Orchestral Strings Collection 2は、ヴァイオリン二挺、ヴィオラ、チェロという四つのソロ楽器を収める。いずれも同じニューラル音響モデリングエンジンで動作し、モデルを生身の演奏者から直接学習させたため、実際の演奏を特徴づけるフレージングや運弓のニュアンスの再現に優れるという。"
               },
               {
                 "t": "p",
-                "x": "対象は、アーティストが録音とその基となる作曲の両方を100%所有・管理するトラックに限られる。前払い金を受け取ったアーティストは、前払い金が回収されるまで、または最長24カ月のいずれか早い方まで、録音の登録を続けなければならない。"
+                "x": "Dreamtonicsによれば、Instrument Xは位相の打ち消し合いや機械的に聞こえるユニゾンなど、サンプルベースのライブラリにありがちな問題も避けられる。スラー、アクセント、スタッカート、テヌートを文脈に応じて処理し、トリル、トレモロ、グライド、ハーモニクス、ピチカートを音符単位で制御できるほか、con sordinoの弱音器にも対応する。"
               },
               {
                 "t": "p",
-                "x": "LANDRの共同創業者（co-founder）兼CEOであるPascal Pilonは「独立系アーティストはAIの発展において重要な経済的参加者であるべきだと考えている」と述べた。"
+                "x": "動作にはInstrument X(Windows 11、macOS 11以降。VST3、AU、AAX)が必要で、価格は$249で発売中だ。初代Orchestral Strings Collectionの所有者は$149でアップグレードでき、個別の楽器は各$99である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LANDR的AI授权计划\n向所有发行商的艺人开放",
-          "body": "LANDR向任何发行商旗下艺人开放AI训练授权，每首合格曲目预付$10。",
-          "mini_headline": "LANDR全面开放AI授权",
+          "headline": "Instrument X新增\nDreamtonics弦乐",
+          "body": "Instrument X首个扩展包加入以真人演奏而非采样训练的小提琴、中提琴和大提琴。",
+          "mini_headline": "Dreamtonics神经网络独奏弦乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "LANDR今天宣布推出Fair Trade AI Access，将其自愿加入（opt-in）的AI授权计划向独立艺人开放，不论其使用哪家发行商。艺人可免费参与，提交已发行的音乐，并在完全保留音乐所有权的同时，每首合格曲目从LANDR获得$10预付款，该款项将从其AI授权收入分成中扣回。"
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
               },
               {
                 "t": "p",
-                "x": "已有超过30,000名LANDR艺人加入Fair Trade AI。艺人自行选择提交哪些合格录音，LANDR则与ElevenLabs等AI开发商谈判授权协议、收取收入并分配艺人应得的份额。"
+                "x": "在推出新款管弦乐音源数月后，Dreamtonics发布了首个附加内容包。Instrument X将该公司人声建模软件背后的技术用于再现管弦乐器，发布时附带弦乐、铜管和木管合奏音色集，如今又新增了一套包含四件独奏弦乐器的音色集。"
               },
               {
                 "t": "p",
-                "x": "参与者共同分享LANDR所获AI授权净收入的25%，无需订阅LANDR Distribution即可免费加入，现有发行安排也保持不变。"
+                "x": "Instrument X: Orchestral Strings Collection 2带来四件独奏乐器：两把小提琴、一把中提琴和一把大提琴。它们均由同一神经声学建模引擎驱动，由于模型直接以真人乐手训练，据称尤其擅长再现真实演奏中的乐句处理与运弓细节。"
               },
               {
                 "t": "p",
-                "x": "参与资格仅限艺人对录音及其所依据的词曲作品均拥有并控制100%权利的曲目。接受预付款的艺人须让录音保持登记状态，直至预付款扣回或最长24个月，以先到者为准。"
+                "x": "Dreamtonics表示，Instrument X还避免了采样音源库的常见问题，例如相位抵消和听起来机械的齐奏声部。功能包括根据上下文处理连奏、重音、断奏和保持音，逐音控制颤音、震音、滑音、泛音和拨奏，以及con sordino弱音器。"
               },
               {
                 "t": "p",
-                "x": "LANDR联合创始人（co-founder）兼CEO Pascal Pilon表示：“我们相信，独立艺人应当成为AI发展中重要的经济参与者。”"
+                "x": "使用需要Instrument X（Windows 11、macOS 11及更高版本；VST3、AU和AAX），现已上市，售价$249。原版Orchestral Strings Collection用户可以$149升级，单件乐器每件$99。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Dreamtonics añade a Instrument X\ncuerdas solistas neuronales",
+          "body": "La primera expansión de Instrument X suma violín, viola y chelo solistas entrenados con músicos reales, no muestras.",
+          "mini_headline": "Cuerdas solistas neuronales de Dreamtonics",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/d/dreamtonics_instrument_x_orchestral_strings_collection_2-gsFU.rt5UPHCXXLcv57l3.HLjSEGJ2oY.jpg",
+                "cap": "Dreamtonics Instrument X: Orchestral Strings Collection 2"
+              },
+              {
+                "t": "p",
+                "x": "Pocos meses después del lanzamiento de su nuevo instrumento orquestal, Dreamtonics ha presentado el primer paquete de contenido adicional. Instrument X aplica la tecnología de su software de modelado vocal a la recreación de instrumentos de orquesta y, aunque se lanzó con una colección de conjuntos de cuerda, metal y madera, ahora suma una colección de cuatro instrumentos de cuerda solistas."
+              },
+              {
+                "t": "p",
+                "x": "Instrument X: Orchestral Strings Collection 2 incorpora cuatro instrumentos solistas: dos violines, una viola y un chelo. Todos funcionan con el mismo motor de modelado acústico neuronal y, como los modelos se entrenaron directamente con músicos en vivo, la colección destaca, según la empresa, al recrear el fraseo y los matices de arco que definen una interpretación real."
+              },
+              {
+                "t": "p",
+                "x": "Dreamtonics afirma que Instrument X también evita problemas habituales de las bibliotecas basadas en muestras, como la cancelación de fase y las partes al unísono de sonido robótico. Entre sus funciones están la ejecución contextual de ligaduras, acentos, staccato y tenuto; el control por nota de trinos, trémolo, glissandos, armónicos y pizzicato; y sordinas (con sordino)."
+              },
+              {
+                "t": "p",
+                "x": "Requiere Instrument X (Windows 11, macOS 11 y posteriores; VST3, AU y AAX) y ya está disponible por $249. Quienes tengan la Orchestral Strings Collection original pueden actualizar por $149, y cada instrumento por separado cuesta $99."
               }
             ]
           }
@@ -315,213 +325,219 @@
       }
     },
     {
-      "id": "nz-aotearoa-charts-aiban",
+      "id": "elevenlabs-impact-album-vol1",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
-      "body": "뉴질랜드 차트도 ARIA를 따라 12월 14일부터 완전 AI 생성곡을 뺀다.",
-      "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
+      "headline": "ElevenLabs 앨범,\nAI-restored 음성",
+      "body": "목소리를 잃은 일곱 명의 Impact Album, Volume 1이 공개됐다.",
+      "mini_headline": "AI-restored 음성이 부른 앨범",
       "tool": "Music",
-      "source": "Far Out Magazine",
-      "url": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+      "source": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/impact-album",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "video",
+            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+          },
+          {
+            "t": "p",
+            "x": "ElevenLabs가 오늘 새 앨범 “Impact Album, Volume 1”을 발표한다. 목소리를 잃었거나 처음부터 갖지 못한 아티스트들이 만든 앨범으로, 오늘부터 누구나 ElevenMusic에서 들을 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "University College London 언어치료사이자 ElevenLabs Impact Program 헬스케어 부문을 이끄는 Dr. Richard Cave는 최근 한 장면을 곁에서 지켜봤다. 뮤지션 Patrick Darling이 AI-generated 음성으로 Abbey Road의 Studio Three에서 음악을 녹음한 첫 사람이 된 순간이다. Darling은 겨우 29세에 운동신경세포질환(MND) 진단을 받았고, Cave와 동료는 그가 노래하는 방식을 담아 보이스 클론을 만들었다."
+          },
+          {
+            "t": "p",
+            "x": "지난달 New York에서 열린 ElevenLabs Summit에서 팀은 Eleven v4가 말할 때만큼 표현력 있게 노래한다는 걸 보여 줬다. Cave는 “그들 자신의 노래”라며 “녹음의 음정이 완벽하지 않았다면 노래 보이스 클론도 마찬가지”라고 말했다."
+          },
+          {
             "t": "img",
-            "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+            "cap": "Impact Album, Volume 1 앨범 커버."
           },
           {
             "t": "p",
-            "x": "뉴질랜드가 호주에 이어 Official Aotearoa Music Charts에 새 자격 규정을 들이고 AI 음악을 전면 금지한다. 12월 14일 시행되는 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
-          },
-          {
-            "t": "p",
-            "x": "창작 과정에 인공지능 요소를 쓰는 것까지 막지는 않는다. 인간의 창작 요소를 실질적으로 압도하지만 않으면 된다. 출품곡은 관련 법을 지켜야 하고 스트리밍이나 차트 조작 우려도 없어야 한다."
-          },
-          {
-            "t": "p",
-            "x": "자격 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 그러면 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. Aotearoa Music Awards 후보 자격도 잃는다."
-          },
-          {
-            "t": "p",
-            "x": "ARIA는 올해 8월 세계 음반업계가 내세운 원칙에 맞춰 Code of Practice를 고쳤다. Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡에 오른 일도 이 결정에 어느 정도 영향을 줬다."
-          },
-          {
-            "t": "p",
-            "x": "Tidal도 최근 AI 생성(AI-generated) 곡을 금지하고 지금 시스템에 있는 29 million 곡을 모두 지우겠다고 발표했다."
+            "x": "Darling은 이 앨범에 참여한 뮤지션 일곱 명 가운데 하나다. Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova, Masatane Muto(EYE VDJ MASA)와 함께 랩, 블루그래스, 콜롬비아 민속음악(Colombian folk)을 넘나든다. Impact Program은 1 million 개의 목소리를 되살리거나 만들겠다고 약속했다. 영구적으로 목소리를 잃은 사람은 이제 ElevenMusic을 무료로 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "New Zealand follows Australia\nin barring AI music from charts",
-          "body": "New Zealand's official charts will bar fully AI-generated music from December 14, following ARIA's ban in Australia.",
-          "mini_headline": "New Zealand charts bar AI music",
+          "headline": "ElevenLabs releases an album\nsung with AI-restored voices",
+          "body": "Seven artists who lost or never had their voices sing on Impact Album, Volume 1, now out on ElevenMusic.",
+          "mini_headline": "AI-restored voices sing an album",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Today, ElevenLabs is releasing “Impact Album, Volume 1,” a new album created by artists who have lost, or have never had, their voices. It’s available for anyone to listen to today on ElevenMusic."
+              },
+              {
+                "t": "p",
+                "x": "Dr. Richard Cave, a speech language therapist at University College London who runs the healthcare division of ElevenLabs’ Impact Program, recently witnessed musician Patrick Darling become the first person to use an AI-generated voice to record music in Abbey Road’s Studio Three. Darling was diagnosed with motor neuron disease (MND) at only 29; Cave and a peer built a voice clone that captured how he sang."
+              },
+              {
+                "t": "p",
+                "x": "Last month, at the ElevenLabs Summit in New York, the team showed that Eleven v4 can sing as expressively as it speaks. “It’s their own singing,” Cave said. “If their recordings were not perfectly in tune, neither is the singing voice clone.”"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "The album cover for Impact Album, Volume 1."
               },
               {
                 "t": "p",
-                "x": "New Zealand is following in Australia's footsteps and has decided to introduce new eligibility rules for the Official Aotearoa Music Charts, which altogether ban AI music. Under the new rules, which will take effect from December 14th, fully AI-generated recordings will be prevented from appearing on the New Zealand charts."
-              },
-              {
-                "t": "p",
-                "x": "However, artists will still be allowed to incorporate elements of artificial intelligence into their creative process, as long as it doesn't substantially overtake the human element of their craft. Each song entered must also comply with applicable laws and raise no concerns about streaming or chart manipulation."
-              },
-              {
-                "t": "p",
-                "x": "Ineligible recordings may be removed from the Charts prospectively or retrospectively, with chart positions adjusted, accreditations withdrawn and any Number One Award revoked; they are also not eligible for the Aotearoa Music Awards."
-              },
-              {
-                "t": "p",
-                "x": "This August, ARIA updated its Code of Practice to align with principles stated by the global recording industry. The decision was in some way informed by the success of Josh Fawaz's AI-assisted cover of Madonna's 'Like a Prayer', which became the most-played song on Australian radio."
-              },
-              {
-                "t": "p",
-                "x": "Elsewhere, Tidal recently announced plans to ban AI-generated songs, deleting all 29 million currently in the system."
+                "x": "Darling is one of seven musicians on the album, alongside Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova and Masatane Muto (EYE VDJ MASA), spanning rap, bluegrass and Colombian folk. The Impact Program is committed to restoring or building 1 million voices, and people with permanent voice loss can now access ElevenMusic for free."
               }
             ]
           }
         },
         "ko": {
-          "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
-          "body": "뉴질랜드 차트도 ARIA를 따라 12월 14일부터 완전 AI 생성곡을 뺀다.",
-          "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
+          "headline": "ElevenLabs 앨범,\nAI-restored 음성",
+          "body": "목소리를 잃은 일곱 명의 Impact Album, Volume 1이 공개됐다.",
+          "mini_headline": "AI-restored 음성이 부른 앨범",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs가 오늘 새 앨범 “Impact Album, Volume 1”을 발표한다. 목소리를 잃었거나 처음부터 갖지 못한 아티스트들이 만든 앨범으로, 오늘부터 누구나 ElevenMusic에서 들을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "University College London 언어치료사이자 ElevenLabs Impact Program 헬스케어 부문을 이끄는 Dr. Richard Cave는 최근 한 장면을 곁에서 지켜봤다. 뮤지션 Patrick Darling이 AI-generated 음성으로 Abbey Road의 Studio Three에서 음악을 녹음한 첫 사람이 된 순간이다. Darling은 겨우 29세에 운동신경세포질환(MND) 진단을 받았고, Cave와 동료는 그가 노래하는 방식을 담아 보이스 클론을 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "지난달 New York에서 열린 ElevenLabs Summit에서 팀은 Eleven v4가 말할 때만큼 표현력 있게 노래한다는 걸 보여 줬다. Cave는 “그들 자신의 노래”라며 “녹음의 음정이 완벽하지 않았다면 노래 보이스 클론도 마찬가지”라고 말했다."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1 앨범 커버."
               },
               {
                 "t": "p",
-                "x": "뉴질랜드가 호주에 이어 Official Aotearoa Music Charts에 새 자격 규정을 들이고 AI 음악을 전면 금지한다. 12월 14일 시행되는 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
-              },
-              {
-                "t": "p",
-                "x": "창작 과정에 인공지능 요소를 쓰는 것까지 막지는 않는다. 인간의 창작 요소를 실질적으로 압도하지만 않으면 된다. 출품곡은 관련 법을 지켜야 하고 스트리밍이나 차트 조작 우려도 없어야 한다."
-              },
-              {
-                "t": "p",
-                "x": "자격 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 그러면 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. Aotearoa Music Awards 후보 자격도 잃는다."
-              },
-              {
-                "t": "p",
-                "x": "ARIA는 올해 8월 세계 음반업계가 내세운 원칙에 맞춰 Code of Practice를 고쳤다. Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡에 오른 일도 이 결정에 어느 정도 영향을 줬다."
-              },
-              {
-                "t": "p",
-                "x": "Tidal도 최근 AI 생성(AI-generated) 곡을 금지하고 지금 시스템에 있는 29 million 곡을 모두 지우겠다고 발표했다."
+                "x": "Darling은 이 앨범에 참여한 뮤지션 일곱 명 가운데 하나다. Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova, Masatane Muto(EYE VDJ MASA)와 함께 랩, 블루그래스, 콜롬비아 민속음악(Colombian folk)을 넘나든다. Impact Program은 1 million 개의 목소리를 되살리거나 만들겠다고 약속했다. 영구적으로 목소리를 잃은 사람은 이제 ElevenMusic을 무료로 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ニュージーランドも豪州に続く\nAI音楽をチャートから排除",
-          "body": "ニュージーランドの公式チャートは12月14日から完全AI生成曲を除外し、豪州ARIAに続く。",
-          "mini_headline": "ニュージーランドのチャート、AI音楽を排除",
+          "headline": "AI-restored歌声の\nElevenLabsアルバム",
+          "body": "声なき七人のImpact Album, Volume 1がElevenMusicで出た。",
+          "mini_headline": "AI-restored歌声のアルバム",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabsは本日、声を失った、あるいはもともと声を持たないアーティストたちが制作した新作アルバム「Impact Album, Volume 1」をリリースする。ElevenMusicで本日から誰でも聴くことができる。"
+              },
+              {
+                "t": "p",
+                "x": "University College Londonの言語聴覚士で、ElevenLabsのImpact Programでヘルスケア部門を率いるDr. Richard Caveは最近、ミュージシャンのPatrick DarlingがAbbey RoadのStudio Threeで、AI-generatedの声を使って音楽を録音した最初の人物となる場面に立ち会った。Darlingはわずか29歳で運動ニューロン疾患(MND)と診断された。Caveと同僚は、彼の歌い方を捉えたボイスクローンを作った。"
+              },
+              {
+                "t": "p",
+                "x": "先月New Yorkで開かれたElevenLabs Summitで、チームはEleven v4が話すときと同じ表現力で歌えることを示した。「これは彼ら自身の歌声だ」とCaveは言う。「録音の音程が完璧でなければ、歌声のボイスクローンも同じだ」"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1のアルバムカバー。"
               },
               {
                 "t": "p",
-                "x": "ニュージーランドはオーストラリアに続き、Official Aotearoa Music Chartsに新たな資格規定を導入し、AI音楽を全面的に締め出すことを決めた。12月14日から施行される新規定により、完全にAIで生成された（AI-generated）音源はニュージーランドのチャートに登場できなくなる。"
-              },
-              {
-                "t": "p",
-                "x": "ただし、人間による創作の要素を実質的に上回らない限り、アーティストは制作過程に人工知能の要素を取り入れることができる。エントリーする各曲は関連法規を守り、ストリーミングやチャート操作の懸念がないことも求められる。"
-              },
-              {
-                "t": "p",
-                "x": "資格のない音源は将来に向けて、あるいは遡ってチャートから削除される場合があり、その際はチャート順位が修正され、認定が取り消され、Number One Awardも剥奪される。これらの音源はAotearoa Music Awardsの対象にもならない。"
-              },
-              {
-                "t": "p",
-                "x": "今年8月、ARIAは世界の音楽業界が示した原則に沿ってCode of Practiceを改定した。この決定には、Josh FawazによるAI支援（AI-assisted）のMadonna『Like a Prayer』カバーがオーストラリアのラジオで最も多く流れた曲になったことが、ある程度影響している。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Tidalは最近、AI生成（AI-generated）楽曲を禁止し、現在システム内にある29 million 曲をすべて削除する計画を発表した。"
+                "x": "Darlingはこのアルバムに参加した七人のミュージシャンの一人で、Abdi Omar、Greg Kellner、Felipe Rodríguez、Barbara Bergin、Alexis Nova、Masatane Muto(EYE VDJ MASA)とともに、ラップ、ブルーグラス、コロンビア民謡(Colombian folk)までを網羅する。Impact Programは1 million の声の回復または構築を掲げており、声を恒久的に失った人は現在ElevenMusicを無料で利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "新西兰继澳大利亚之后\n禁止AI音乐上榜",
-          "body": "新西兰官方榜单将自12月14日起排除完全由AI生成的音乐，追随澳大利亚ARIA的禁令。",
-          "mini_headline": "新西兰榜单禁止AI音乐",
+          "headline": "ElevenLabs发专辑\n以AI-restored歌声",
+          "body": "七位失声艺人的Impact Album, Volume 1登陆ElevenMusic。",
+          "mini_headline": "AI-restored歌声唱响专辑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，ElevenLabs发布新专辑《Impact Album, Volume 1》，由失去声音或从未拥有声音的艺术家创作。任何人今天即可在ElevenMusic上收听。"
+              },
+              {
+                "t": "p",
+                "x": "University College London言语治疗师Dr. Richard Cave负责ElevenLabs Impact Program的医疗板块。他最近见证音乐人Patrick Darling成为首位在Abbey Road的Studio Three用AI-generated嗓音录制音乐的人。Darling年仅29岁便被诊断患有运动神经元病（MND）；Cave与一位同行打造了捕捉其演唱方式的声音克隆。"
+              },
+              {
+                "t": "p",
+                "x": "上个月，在New York举行的ElevenLabs Summit上，团队展示了Eleven v4唱歌时能像说话一样富有表现力。“这是他们自己的歌声，”Cave说，“如果他们的录音音准不完美，歌唱声音克隆也一样。”"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1的专辑封面。"
               },
               {
                 "t": "p",
-                "x": "新西兰追随澳大利亚的脚步，决定为Official Aotearoa Music Charts引入新的资格规则，全面禁止AI音乐。新规将于12月14日起生效，届时完全由AI生成（AI-generated）的录音将无法登上新西兰榜单。"
-              },
-              {
-                "t": "p",
-                "x": "不过，只要不在实质上压过创作中的人类成分，艺人仍可在创作过程中融入人工智能元素。每首参评歌曲还必须遵守相关法律，且不得引发流媒体或榜单操纵方面的疑虑。"
-              },
-              {
-                "t": "p",
-                "x": "不合格的录音可能被前瞻性或追溯性地从榜单中移除，并相应调整榜单排名、撤销认证、收回任何Number One Award；这些录音也没有资格参评Aotearoa Music Awards。"
-              },
-              {
-                "t": "p",
-                "x": "今年8月，ARIA更新了其Code of Practice，以与全球唱片业提出的原则保持一致。这一决定在一定程度上受到Josh Fawaz借助AI（AI-assisted）翻唱Madonna的'Like a Prayer'走红的影响，这首翻唱成为澳大利亚电台播放最多的歌曲。"
-              },
-              {
-                "t": "p",
-                "x": "另外，Tidal近日宣布计划禁止AI生成（AI-generated）歌曲，并删除系统中现有的全部29 million 首。"
+                "x": "Darling是专辑七位音乐人之一，其余为Abdi Omar、Greg Kellner、Felipe Rodríguez、Barbara Bergin、Alexis Nova和Masatane Muto（EYE VDJ MASA），曲风涵盖说唱、蓝草和哥伦比亚民谣（Colombian folk）。Impact Program承诺恢复或打造1 million 个声音，永久失声者现可免费使用ElevenMusic。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nueva Zelanda sigue a Australia\ny veta la música de AI en listas",
-          "body": "Las listas de Nueva Zelanda excluirán desde el 14 de diciembre la música hecha solo con AI, como ya hizo ARIA.",
-          "mini_headline": "Las listas de Nueva Zelanda vetan la música de AI",
+          "headline": "ElevenLabs lanza un álbum\ncantado con voces AI-restored",
+          "body": "Siete artistas que perdieron la voz o nunca la tuvieron cantan en Impact Album, Volume 1, disponible en ElevenMusic.",
+          "mini_headline": "Voces AI-restored cantan un álbum",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy, ElevenLabs publica “Impact Album, Volume 1”, un nuevo álbum creado por artistas que han perdido la voz o que nunca la tuvieron. Cualquiera puede escucharlo desde hoy en ElevenMusic."
+              },
+              {
+                "t": "p",
+                "x": "El Dr. Richard Cave, logopeda del University College London que dirige la división de salud del Impact Program de ElevenLabs, presenció hace poco cómo el músico Patrick Darling se convertía en la primera persona en usar una voz AI-generated para grabar música en el Studio Three de Abbey Road. Darling recibió el diagnóstico de enfermedad de la motoneurona (MND) con solo 29 años; Cave y un colega crearon un clon de voz que captaba su forma de cantar."
+              },
+              {
+                "t": "p",
+                "x": "El mes pasado, en la ElevenLabs Summit de New York, el equipo mostró que Eleven v4 puede cantar con la misma expresividad con la que habla. “Es su propio canto”, dijo Cave. “Si sus grabaciones no estaban perfectamente afinadas, tampoco lo está el clon de voz cantada”."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "La portada de Impact Album, Volume 1."
               },
               {
                 "t": "p",
-                "x": "Nueva Zelanda sigue los pasos de Australia y ha decidido introducir nuevas reglas de elegibilidad para las Official Aotearoa Music Charts, que prohíben por completo la música de AI. Con las nuevas reglas, que entrarán en vigor el 14 de diciembre, las grabaciones generadas íntegramente por AI (AI-generated) no podrán aparecer en las listas de Nueva Zelanda."
-              },
-              {
-                "t": "p",
-                "x": "No obstante, los artistas podrán seguir incorporando elementos de inteligencia artificial a su proceso creativo, siempre que no superen de forma sustancial el componente humano de su trabajo. Cada canción presentada también deberá cumplir la legislación aplicable y no suscitar sospechas de manipulación del streaming o de las listas."
-              },
-              {
-                "t": "p",
-                "x": "Las grabaciones no elegibles podrán retirarse de las listas de forma prospectiva o retroactiva, con ajuste de posiciones, retirada de certificaciones y revocación de cualquier Number One Award; tampoco podrán optar a los Aotearoa Music Awards."
-              },
-              {
-                "t": "p",
-                "x": "En agosto de este año, ARIA actualizó su Code of Practice para alinearlo con los principios expresados por la industria discográfica mundial. La decisión estuvo motivada en cierta medida por el éxito de la versión de 'Like a Prayer', de Madonna, hecha por Josh Fawaz con ayuda de AI (AI-assisted), que se convirtió en la canción más radiada en Australia."
-              },
-              {
-                "t": "p",
-                "x": "Por otra parte, Tidal anunció recientemente planes para prohibir las canciones generadas por AI (AI-generated) y eliminar los 29 millones que hay actualmente en su sistema."
+                "x": "Darling es uno de los siete músicos del álbum, junto con Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova y Masatane Muto (EYE VDJ MASA), que abarcan rap, bluegrass y folk colombiano (Colombian folk). El Impact Program se ha comprometido a restaurar o crear 1 millón de voces, y las personas con pérdida permanente de la voz ya pueden acceder gratis a ElevenMusic."
               }
             ]
           }
@@ -529,137 +545,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "뉴질랜드도 호주 따라\n차트서 AI 음악 퇴출",
-          "body": "뉴질랜드 차트가 ARIA에 이어 12월 14일부터 완전 AI 생성곡을 막는다.",
-          "mini_headline": "뉴질랜드 차트, AI 음악 퇴출",
+          "headline": "ElevenLabs 앨범,\nAI-restored 음성",
+          "body": "목소리 잃은 일곱 명의 Impact Album, Volume 1이 나왔다.",
+          "mini_headline": "AI-restored 음성이 부른 앨범",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs가 오늘 목소리를 잃었거나 처음부터 갖지 못한 아티스트들이 만든 새 앨범 “Impact Album, Volume 1”을 발표한다. 누구나 오늘부터 ElevenMusic에서 들을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "University College London의 언어치료사로 ElevenLabs Impact Program의 헬스케어 부문을 이끄는 Dr. Richard Cave는 최근 뮤지션 Patrick Darling이 AI-generated 음성으로 Abbey Road의 Studio Three에서 음악을 녹음한 첫 사람이 되는 순간을 지켜봤다. Darling은 불과 29세에 운동신경세포질환(MND) 진단을 받았고, Cave와 동료는 그가 노래하는 방식을 담은 보이스 클론을 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "지난달 New York에서 열린 ElevenLabs Summit에서 팀은 Eleven v4가 말할 때만큼 표현력 있게 노래할 수 있음을 보여 줬다. Cave는 “그들 자신의 노래”라며 “녹음의 음정이 완벽하지 않았다면 노래 보이스 클론도 마찬가지”라고 말했다."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1 앨범 커버."
               },
               {
                 "t": "p",
-                "x": "뉴질랜드가 호주의 뒤를 이어 Official Aotearoa Music Charts에 새 자격 규정을 도입하고 AI 음악을 전면 금지하기로 했다. 12월 14일부터 시행되는 새 규정에 따라 완전히 AI로 만든(AI-generated) 음원은 뉴질랜드 차트에 오를 수 없다."
-              },
-              {
-                "t": "p",
-                "x": "다만 아티스트는 창작 과정에 인공지능 요소를 계속 활용할 수 있다. 인간의 창작 요소를 실질적으로 압도하지 않는 선에서다. 출품곡은 관련 법을 지켜야 하며 스트리밍이나 차트 조작 우려도 없어야 한다."
-              },
-              {
-                "t": "p",
-                "x": "자격이 없는 음원은 앞으로든 소급해서든 차트에서 빠질 수 있다. 이때 차트 순위가 조정되고 인증이 철회되며 Number One Award도 취소된다. 이런 음원은 Aotearoa Music Awards 후보 자격도 없다."
-              },
-              {
-                "t": "p",
-                "x": "올해 8월 ARIA는 세계 음반업계가 밝힌 원칙에 맞춰 Code of Practice를 개정했다. 이 결정에는 Josh Fawaz가 AI의 도움을 받아(AI-assisted) 부른 Madonna의 'Like a Prayer' 커버가 호주 라디오 최다 방송곡이 된 일이 어느 정도 영향을 줬다."
-              },
-              {
-                "t": "p",
-                "x": "한편 Tidal은 최근 AI 생성(AI-generated) 곡을 금지하고 현재 시스템에 있는 29 million 곡을 모두 삭제하겠다고 발표했다."
+                "x": "Darling은 이 앨범에 참여한 뮤지션 일곱 명 중 한 명으로, Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova, Masatane Muto(EYE VDJ MASA)와 함께 랩, 블루그래스, 콜롬비아 민속음악(Colombian folk)을 아우른다. Impact Program은 1 million 개의 목소리를 되살리거나 만들겠다고 약속했으며, 영구적으로 목소리를 잃은 사람은 이제 ElevenMusic을 무료로 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ニュージーランドも豪州に続く\nAI音楽をチャートから排除",
-          "body": "ニュージーランドの公式チャートは12月14日から完全AI生成曲を除外し、豪州ARIAに続く。",
-          "mini_headline": "ニュージーランドのチャート、AI音楽を排除",
+          "headline": "AI-restored歌声の\nElevenLabsアルバム",
+          "body": "声なき七人のImpact Album, Volume 1がElevenMusicで出た。",
+          "mini_headline": "AI-restored歌声のアルバム",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabsは本日、声を失った、あるいはもともと声を持たないアーティストたちが制作した新作アルバム「Impact Album, Volume 1」をリリースする。ElevenMusicで本日から誰でも聴くことができる。"
+              },
+              {
+                "t": "p",
+                "x": "University College Londonの言語聴覚士で、ElevenLabsのImpact Programでヘルスケア部門を率いるDr. Richard Caveは最近、ミュージシャンのPatrick DarlingがAbbey RoadのStudio Threeで、AI-generatedの声を使って音楽を録音した最初の人物となる場面に立ち会った。Darlingはわずか29歳で運動ニューロン疾患(MND)と診断された。Caveと同僚は、彼の歌い方を捉えたボイスクローンを作った。"
+              },
+              {
+                "t": "p",
+                "x": "先月New Yorkで開かれたElevenLabs Summitで、チームはEleven v4が話すときと同じ表現力で歌えることを示した。「これは彼ら自身の歌声だ」とCaveは言う。「録音の音程が完璧でなければ、歌声のボイスクローンも同じだ」"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1のアルバムカバー。"
               },
               {
                 "t": "p",
-                "x": "ニュージーランドはオーストラリアに続き、Official Aotearoa Music Chartsに新たな資格規定を導入し、AI音楽を全面的に締め出すことを決めた。12月14日から施行される新規定により、完全にAIで生成された（AI-generated）音源はニュージーランドのチャートに登場できなくなる。"
-              },
-              {
-                "t": "p",
-                "x": "ただし、人間による創作の要素を実質的に上回らない限り、アーティストは制作過程に人工知能の要素を取り入れることができる。エントリーする各曲は関連法規を守り、ストリーミングやチャート操作の懸念がないことも求められる。"
-              },
-              {
-                "t": "p",
-                "x": "資格のない音源は将来に向けて、あるいは遡ってチャートから削除される場合があり、その際はチャート順位が修正され、認定が取り消され、Number One Awardも剥奪される。これらの音源はAotearoa Music Awardsの対象にもならない。"
-              },
-              {
-                "t": "p",
-                "x": "今年8月、ARIAは世界の音楽業界が示した原則に沿ってCode of Practiceを改定した。この決定には、Josh FawazによるAI支援（AI-assisted）のMadonna『Like a Prayer』カバーがオーストラリアのラジオで最も多く流れた曲になったことが、ある程度影響している。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Tidalは最近、AI生成（AI-generated）楽曲を禁止し、現在システム内にある29 million 曲をすべて削除する計画を発表した。"
+                "x": "Darlingはこのアルバムに参加した七人のミュージシャンの一人で、Abdi Omar、Greg Kellner、Felipe Rodríguez、Barbara Bergin、Alexis Nova、Masatane Muto(EYE VDJ MASA)とともに、ラップ、ブルーグラス、コロンビア民謡(Colombian folk)までを網羅する。Impact Programは1 million の声の回復または構築を掲げており、声を恒久的に失った人は現在ElevenMusicを無料で利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "新西兰继澳大利亚之后\n禁止AI音乐上榜",
-          "body": "新西兰官方榜单将自12月14日起排除完全由AI生成的音乐，追随澳大利亚ARIA的禁令。",
-          "mini_headline": "新西兰榜单禁止AI音乐",
+          "headline": "ElevenLabs发专辑\n以AI-restored歌声",
+          "body": "七位失声艺人的Impact Album, Volume 1登陆ElevenMusic。",
+          "mini_headline": "AI-restored歌声唱响专辑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，ElevenLabs发布新专辑《Impact Album, Volume 1》，由失去声音或从未拥有声音的艺术家创作。任何人今天即可在ElevenMusic上收听。"
+              },
+              {
+                "t": "p",
+                "x": "University College London言语治疗师Dr. Richard Cave负责ElevenLabs Impact Program的医疗板块。他最近见证音乐人Patrick Darling成为首位在Abbey Road的Studio Three用AI-generated嗓音录制音乐的人。Darling年仅29岁便被诊断患有运动神经元病（MND）；Cave与一位同行打造了捕捉其演唱方式的声音克隆。"
+              },
+              {
+                "t": "p",
+                "x": "上个月，在New York举行的ElevenLabs Summit上，团队展示了Eleven v4唱歌时能像说话一样富有表现力。“这是他们自己的歌声，”Cave说，“如果他们的录音音准不完美，歌唱声音克隆也一样。”"
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "Impact Album, Volume 1的专辑封面。"
               },
               {
                 "t": "p",
-                "x": "新西兰追随澳大利亚的脚步，决定为Official Aotearoa Music Charts引入新的资格规则，全面禁止AI音乐。新规将于12月14日起生效，届时完全由AI生成（AI-generated）的录音将无法登上新西兰榜单。"
-              },
-              {
-                "t": "p",
-                "x": "不过，只要不在实质上压过创作中的人类成分，艺人仍可在创作过程中融入人工智能元素。每首参评歌曲还必须遵守相关法律，且不得引发流媒体或榜单操纵方面的疑虑。"
-              },
-              {
-                "t": "p",
-                "x": "不合格的录音可能被前瞻性或追溯性地从榜单中移除，并相应调整榜单排名、撤销认证、收回任何Number One Award；这些录音也没有资格参评Aotearoa Music Awards。"
-              },
-              {
-                "t": "p",
-                "x": "今年8月，ARIA更新了其Code of Practice，以与全球唱片业提出的原则保持一致。这一决定在一定程度上受到Josh Fawaz借助AI（AI-assisted）翻唱Madonna的'Like a Prayer'走红的影响，这首翻唱成为澳大利亚电台播放最多的歌曲。"
-              },
-              {
-                "t": "p",
-                "x": "另外，Tidal近日宣布计划禁止AI生成（AI-generated）歌曲，并删除系统中现有的全部29 million 首。"
+                "x": "Darling是专辑七位音乐人之一，其余为Abdi Omar、Greg Kellner、Felipe Rodríguez、Barbara Bergin、Alexis Nova和Masatane Muto（EYE VDJ MASA），曲风涵盖说唱、蓝草和哥伦比亚民谣（Colombian folk）。Impact Program承诺恢复或打造1 million 个声音，永久失声者现可免费使用ElevenMusic。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nueva Zelanda sigue a Australia\ny veta la música de AI en listas",
-          "body": "Las listas de Nueva Zelanda excluirán desde el 14 de diciembre la música hecha solo con AI, como ya hizo ARIA.",
-          "mini_headline": "Las listas de Nueva Zelanda vetan la música de AI",
+          "headline": "ElevenLabs lanza un álbum\ncantado con voces AI-restored",
+          "body": "Siete artistas que perdieron la voz o nunca la tuvieron cantan en Impact Album, Volume 1, disponible en ElevenMusic.",
+          "mini_headline": "Voces AI-restored cantan un álbum",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy, ElevenLabs publica “Impact Album, Volume 1”, un nuevo álbum creado por artistas que han perdido la voz o que nunca la tuvieron. Cualquiera puede escucharlo desde hoy en ElevenMusic."
+              },
+              {
+                "t": "p",
+                "x": "El Dr. Richard Cave, logopeda del University College London que dirige la división de salud del Impact Program de ElevenLabs, presenció hace poco cómo el músico Patrick Darling se convertía en la primera persona en usar una voz AI-generated para grabar música en el Studio Three de Abbey Road. Darling recibió el diagnóstico de enfermedad de la motoneurona (MND) con solo 29 años; Cave y un colega crearon un clon de voz que captaba su forma de cantar."
+              },
+              {
+                "t": "p",
+                "x": "El mes pasado, en la ElevenLabs Summit de New York, el equipo mostró que Eleven v4 puede cantar con la misma expresividad con la que habla. “Es su propio canto”, dijo Cave. “Si sus grabaciones no estaban perfectamente afinadas, tampoco lo está el clon de voz cantada”."
+              },
+              {
                 "t": "img",
-                "src": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Artificial-Intelligence-AI-Robots-2026-Far-Out-Magazine.jpg"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+                "cap": "La portada de Impact Album, Volume 1."
               },
               {
                 "t": "p",
-                "x": "Nueva Zelanda sigue los pasos de Australia y ha decidido introducir nuevas reglas de elegibilidad para las Official Aotearoa Music Charts, que prohíben por completo la música de AI. Con las nuevas reglas, que entrarán en vigor el 14 de diciembre, las grabaciones generadas íntegramente por AI (AI-generated) no podrán aparecer en las listas de Nueva Zelanda."
-              },
-              {
-                "t": "p",
-                "x": "No obstante, los artistas podrán seguir incorporando elementos de inteligencia artificial a su proceso creativo, siempre que no superen de forma sustancial el componente humano de su trabajo. Cada canción presentada también deberá cumplir la legislación aplicable y no suscitar sospechas de manipulación del streaming o de las listas."
-              },
-              {
-                "t": "p",
-                "x": "Las grabaciones no elegibles podrán retirarse de las listas de forma prospectiva o retroactiva, con ajuste de posiciones, retirada de certificaciones y revocación de cualquier Number One Award; tampoco podrán optar a los Aotearoa Music Awards."
-              },
-              {
-                "t": "p",
-                "x": "En agosto de este año, ARIA actualizó su Code of Practice para alinearlo con los principios expresados por la industria discográfica mundial. La decisión estuvo motivada en cierta medida por el éxito de la versión de 'Like a Prayer', de Madonna, hecha por Josh Fawaz con ayuda de AI (AI-assisted), que se convirtió en la canción más radiada en Australia."
-              },
-              {
-                "t": "p",
-                "x": "Por otra parte, Tidal anunció recientemente planes para prohibir las canciones generadas por AI (AI-generated) y eliminar los 29 millones que hay actualmente en su sistema."
+                "x": "Darling es uno de los siete músicos del álbum, junto con Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova y Masatane Muto (EYE VDJ MASA), que abarcan rap, bluegrass y folk colombiano (Colombian folk). El Impact Program se ha comprometido a restaurar o crear 1 millón de voces, y las personas con pérdida permanente de la voz ya pueden acceder gratis a ElevenMusic."
               }
             ]
           }
@@ -667,15 +687,15 @@
       }
     },
     {
-      "id": "dalessio-voice-clone",
+      "id": "music-indie-labels-ai-licensing",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
-      "body": "Gigi D'Alessio가 녹음한 적 없는 곡에 AI가 그의 목소리를 복제했다.",
-      "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
+      "headline": "인디 레이블,\nAI 음악 라이선스 제동",
+      "body": "메이저가 Suno·ElevenLabs와 손잡자 인디는 따로 AI 협상에 나섰다.",
+      "mini_headline": "인디, AI 라이선스 조건 직접 정해",
       "tool": "Music",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/09/gigi-dalessio-says-ai-cloned-his-voice-for-song-i-never-made_4b3c51f6-1a7b-446e-ba73-b5e34fbde3c4.html",
+      "source": "MusicTech",
+      "url": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -683,197 +703,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+            "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+            "cap": "Credit: iStock Editorial / Getty Images"
           },
           {
             "t": "p",
-            "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio가 수요일, 자신이 만든 적 없는 노래에 인공지능이 자기 목소리를 복제해 넣었다고 밝혔다. 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고도 강조했다."
+            "x": "2026년 하반기 Universal Music Group(UMG)은 ElevenLabs와 라이선스 계약을 맺었고, Suno는 Warner Music Group(WMG), BMG, Believe의 음악으로 학습한 새 AI 모델을 내놓았다. 최근 기업가치는 ElevenLabs가 $22 billion, Suno가 $5.4 billion으로 평가됐다. 이제 남은 질문은 독립 레이블이 생성형 AI에 어떻게 대응하느냐다."
           },
           {
             "t": "p",
-            "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 연 인공지능과 인간 창의성 콘퍼런스에서 이렇게 말했다."
+            "x": "American Association of Independent Music(A2IM)의 CEO Ian Harrison은 600곳 넘는 독립 레이블을 대표한다. MIDiA Research에 따르면 인디는 음악 시장의 38% 이상을 차지한다. A2IM이 지지하는 법안은 NO FAKES Act와 TRAIN Act, 그리고 인디가 AI 기업과 집단으로 교섭할 수 있게 하는 Protect Working Musicians Act다. Harrison은 “그것이 어떤 모습일 수 있는지, 적어도 어떤 모습이어선 안 되는지 그 토대를 놓으려 한다”고 말한다. Merlin은 Udio와 라이선스 계약을 맺었다."
           },
           {
             "t": "p",
-            "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그의 설명이다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
-          },
-          {
-            "t": "p",
-            "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio의 말은 이어졌다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
-          },
-          {
-            "t": "p",
-            "x": "가수 목소리 저작권을 두고는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
+            "x": "ElevenLabs에게서 라이선스 계약을 제안받은 Secretly Publishing CEO Darius Van Arman은 소속된 모두에게 옵트인 기회를 줬다. 수천 곳 가운데 제안을 받아들인 쪽은 레이블 세 곳과 아티스트 일곱 명뿐이었다. Deezer는 매일 90,000개의 AI-generated 트랙이 올라온다고 밝혔고, Tidal은 석 달 동안 업로드의 43%가 AI-generated였다고 보고했다. Van Arman은 “초기 징후를 보면, 아니다, 꼬리가 제 몸을 먹고 있다”고 말한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Gigi D'Alessio says AI cloned\nhis voice on an unrecorded song",
-          "body": "Gigi D'Alessio said AI cloned his voice on a song he never recorded, warning that entertainment is 'in a bad spot'.",
-          "mini_headline": "AI cloned Gigi D'Alessio's voice",
+          "headline": "Indie labels push back\non AI music licensing",
+          "body": "As majors sign with Suno and ElevenLabs, indie labels say they are negotiating AI licensing on their own terms.",
+          "mini_headline": "Indies set AI licensing terms",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "Neapolitan singer-songwiter Gigi D'Alessio said Wednesday that Artificial Intelligence had cloned his voice for a song he never made, stressing that the entertainment world was \"in a bad spot\" because of these developments."
+                "x": "In the latter half of 2026, Universal Music Group (UMG) signed a licensing deal with ElevenLabs, while Suno released a new AI model trained on music by Warner Music Group (WMG), BMG, and Believe. ElevenLabs was recently valued at $22 billion, Suno at $5.4 billion. A key question remains: how will the independent labels navigate generative AI?"
               },
               {
                 "t": "p",
-                "x": "\"Just a few days ago, I noticed a song had been released that features my voice—yet I never recorded it. We're in a bad spot,\" said D'Alessio on the sidelines of a conference on artificial intelligence and human creativity, hosted by the University of Salerno."
+                "x": "Ian Harrison, CEO of the American Association of Independent Music (A2IM), represents over 600 independent labels. According to MIDiA Research, indies make up over 38% of the music market. A2IM is supporting the NO FAKES Act, the TRAIN Act and the Protect Working Musicians Act, which gives indies collective bargaining rights with AI companies. “We’re trying to lay the groundwork on what that could look like, or at the very least, what it can‘t look like,” Harrison says. Merlin has signed a licensing deal with Udio."
               },
               {
                 "t": "p",
-                "x": "\"I asked my record label, Sony, what could be done, and they told me, 'Nothing,'\" he explained. \"That's the worst part. But I'm not worried about myself; I'm worried about the many young people coming up who believe in music and want to pursue this path.\""
-              },
-              {
-                "t": "p",
-                "x": "\"I'm not against artificial intelligence,\" D'Alessio added. \"I'm actually in favor of it—but you have to understand the field; you can't let artificial intelligence become your slave.\""
-              },
-              {
-                "t": "p",
-                "x": "On copyright for singers' voices, he said: \"My own voice is, in effect, copyrighted—it's a recorded voice. In theory, artificial intelligence shouldn't be able to reproduce it. Regardless, they've found a way to create a song using my voice, and they'll be doing the same with others, too.\""
+                "x": "When ElevenLabs approached Darius Van Arman, CEO of Secretly Publishing, with a licensing agreement, he gave everyone signed to the publisher the chance to opt in. Three labels and seven artists accepted the offer out of thousands. Deezer said 90,000 AI-generated tracks are uploaded every day; Tidal reported 43% of uploads over three months were AI-generated. “The early indications are that, no, the tail is eating itself,” Van Arman says."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
-          "body": "Gigi D'Alessio가 녹음한 적 없는 곡에 AI가 그의 목소리를 복제했다.",
-          "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
+          "headline": "인디 레이블,\nAI 음악 라이선스 제동",
+          "body": "메이저가 Suno·ElevenLabs와 손잡자 인디는 따로 AI 협상에 나섰다.",
+          "mini_headline": "인디, AI 라이선스 조건 직접 정해",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio가 수요일, 자신이 만든 적 없는 노래에 인공지능이 자기 목소리를 복제해 넣었다고 밝혔다. 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고도 강조했다."
+                "x": "2026년 하반기 Universal Music Group(UMG)은 ElevenLabs와 라이선스 계약을 맺었고, Suno는 Warner Music Group(WMG), BMG, Believe의 음악으로 학습한 새 AI 모델을 내놓았다. 최근 기업가치는 ElevenLabs가 $22 billion, Suno가 $5.4 billion으로 평가됐다. 이제 남은 질문은 독립 레이블이 생성형 AI에 어떻게 대응하느냐다."
               },
               {
                 "t": "p",
-                "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 연 인공지능과 인간 창의성 콘퍼런스에서 이렇게 말했다."
+                "x": "American Association of Independent Music(A2IM)의 CEO Ian Harrison은 600곳 넘는 독립 레이블을 대표한다. MIDiA Research에 따르면 인디는 음악 시장의 38% 이상을 차지한다. A2IM이 지지하는 법안은 NO FAKES Act와 TRAIN Act, 그리고 인디가 AI 기업과 집단으로 교섭할 수 있게 하는 Protect Working Musicians Act다. Harrison은 “그것이 어떤 모습일 수 있는지, 적어도 어떤 모습이어선 안 되는지 그 토대를 놓으려 한다”고 말한다. Merlin은 Udio와 라이선스 계약을 맺었다."
               },
               {
                 "t": "p",
-                "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그의 설명이다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
-              },
-              {
-                "t": "p",
-                "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio의 말은 이어졌다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
-              },
-              {
-                "t": "p",
-                "x": "가수 목소리 저작권을 두고는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
+                "x": "ElevenLabs에게서 라이선스 계약을 제안받은 Secretly Publishing CEO Darius Van Arman은 소속된 모두에게 옵트인 기회를 줬다. 수천 곳 가운데 제안을 받아들인 쪽은 레이블 세 곳과 아티스트 일곱 명뿐이었다. Deezer는 매일 90,000개의 AI-generated 트랙이 올라온다고 밝혔고, Tidal은 석 달 동안 업로드의 43%가 AI-generated였다고 보고했다. Van Arman은 “초기 징후를 보면, 아니다, 꼬리가 제 몸을 먹고 있다”고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gigi D'Alessio\nAIが未録音曲で声を複製",
-          "body": "Gigi D'Alessioは、録音していない曲でAIに声を複製されたと語った。",
-          "mini_headline": "AIがGigi D'Alessioの声を複製",
+          "headline": "インディーレーベルが\nAI音楽ライセンスに反発",
+          "body": "メジャーがSunoやElevenLabsと組む中、インディーは独自条件でAI交渉に臨む。",
+          "mini_headline": "インディー、AIライセンスに独自条件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "ナポリ出身のシンガーソングライター、Gigi D'Alessioは水曜日、人工知能が自身の作っていない曲で声を複製したと明かし、こうした動きによってエンタメ界は「まずい状況」にあると強調した。"
+                "x": "2026年後半、Universal Music Group(UMG)はElevenLabsとライセンス契約を結び、SunoはWarner Music Group(WMG)、BMG、Believeの楽曲で学習した新たなAIモデルを公開した。ElevenLabsの評価額は最近$22 billion、Sunoは$5.4 billionとされた。残る大きな問いは、独立系レーベルが生成AIにどう向き合うかだ。"
               },
               {
                 "t": "p",
-                "x": "「数日前、私の声が入った曲がリリースされているのに気づいた。だが私はそれを録音していない。まずい状況だ」。D'Alessioは、University of Salerno（サレルノ大学）が主催した人工知能と人間の創造性に関する会議の合間にこう語った。"
+                "x": "American Association of Independent Music(A2IM)のCEO、Ian Harrisonは600以上の独立系レーベルを代表する。MIDiA Researchによれば、インディーは音楽市場の38%超を占める。A2IMはNO FAKES Act、TRAIN Act、そしてインディーにAI企業との団体交渉権を与えるProtect Working Musicians Actを支持している。「それがどんな形になりうるか、少なくともどんな形であってはならないかの土台を作ろうとしている」とHarrisonは言う。MerlinはUdioとライセンス契約を結んだ。"
               },
               {
                 "t": "p",
-                "x": "「レコード会社のSonyに何ができるかと尋ねたら、『何もない』と言われた」と彼は説明した。「それが最悪だ。でも自分のことは心配していない。音楽を信じてこの道に進みたいと願う、これからの多くの若者が心配だ」"
-              },
-              {
-                "t": "p",
-                "x": "「人工知能に反対しているわけではない」とD'Alessioは付け加えた。「むしろ賛成だ。ただ、この分野を理解しなければならない。人工知能を自分の奴隷にさせてはいけない」"
-              },
-              {
-                "t": "p",
-                "x": "歌手の声の著作権について、彼はこう述べた。「私の声は事実上、著作権で守られている。録音された声だからだ。理論上、人工知能はそれを再現できないはずだ。それでも彼らは私の声で曲を作る方法を見つけたし、ほかの人たちにも同じことをするだろう」"
+                "x": "ElevenLabsがSecretly PublishingのCEO、Darius Van Armanにライセンス契約を持ちかけたとき、彼は契約下の全員にオプトインの機会を与えた。数千のうち、提案を受け入れたのは三つのレーベルと七人のアーティストだった。Deezerは毎日90,000曲のAI-generatedトラックがアップロードされると述べ、Tidalは三か月間のアップロードの43%がAI-generatedだったと報告した。「初期の兆候を見る限り、いや、尻尾が自らを食べている」とVan Armanは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gigi D'Alessio\n称AI克隆其声音演唱未录歌曲",
-          "body": "Gigi D'Alessio称AI在他从未录制的歌曲中克隆其声音，警告娱乐业“处境糟糕”。",
-          "mini_headline": "AI克隆Gigi D'Alessio的声音",
+          "headline": "独立厂牌\n在AI音乐授权上回击",
+          "body": "在大厂牌与Suno和ElevenLabs签约之际，独立厂牌称正按自身条件谈判AI授权。",
+          "mini_headline": "独立厂牌自定AI授权条款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "那不勒斯创作歌手Gigi D'Alessio周三表示，人工智能在一首他从未创作的歌曲中克隆了他的声音，并强调娱乐圈因这些发展而“处境糟糕”。"
+                "x": "2026年下半年，Universal Music Group（UMG）与ElevenLabs签署授权协议，Suno则发布了以Warner Music Group（WMG）、BMG和Believe的音乐训练的新AI模型。ElevenLabs近期估值$22 billion，Suno为$5.4 billion。关键问题仍在：独立厂牌将如何应对生成式AI？"
               },
               {
                 "t": "p",
-                "x": "“就在几天前，我发现有一首用了我声音的歌发行了，可我从没录过它。我们的处境很糟糕，”D'Alessio在University of Salerno（萨勒诺大学）主办的人工智能与人类创造力会议间隙说道。"
+                "x": "American Association of Independent Music（A2IM）CEO Ian Harrison代表600多家独立厂牌。据MIDiA Research统计，独立厂牌占音乐市场38%以上。A2IM支持NO FAKES Act、TRAIN Act以及Protect Working Musicians Act，后者赋予独立厂牌与AI公司集体谈判的权利。“我们正努力为它可能的样子打下基础，或者至少明确它不能是什么样子，”Harrison说。Merlin已与Udio签署授权协议。"
               },
               {
                 "t": "p",
-                "x": "“我问我的唱片公司Sony能做些什么，他们告诉我：‘什么也做不了。’”他解释说，“这是最糟糕的。但我不担心自己，我担心的是许多正在成长、相信音乐、想走这条路的年轻人。”"
-              },
-              {
-                "t": "p",
-                "x": "“我并不反对人工智能，”D'Alessio补充道，“我其实支持它——但你必须了解这个领域，不能让人工智能变成你的奴隶。”"
-              },
-              {
-                "t": "p",
-                "x": "谈到歌手声音的版权，他说：“我的声音实际上是受版权保护的——它是录制下来的声音。理论上，人工智能不应该能复制它。但无论如何，他们找到了用我的声音制作歌曲的方法，也会对其他人这么做。”"
+                "x": "当ElevenLabs向Secretly Publishing CEO Darius Van Arman提出授权协议时，他让旗下所有签约者自行选择是否加入。在数千个对象中，有三家厂牌和七位艺人接受了提议。Deezer称每天有90,000首AI-generated曲目上传；Tidal报告称三个月内43%的上传内容为AI-generated。“早期迹象表明，不，这是尾巴在吃自己，”Van Arman说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gigi D'Alessio dice que la AI\nclonó su voz en un tema inédito",
-          "body": "Según Gigi D'Alessio, la AI clonó su voz en una canción que nunca grabó; el sector está «en un mal momento».",
-          "mini_headline": "La AI clonó la voz de Gigi D'Alessio",
+          "headline": "Sellos independientes frenan\nlas licencias musicales de AI",
+          "body": "Mientras las grandes firman con Suno y ElevenLabs, los sellos indie negocian licencias de AI en sus propios términos.",
+          "mini_headline": "Los indies fijan sus términos de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "El cantautor napolitano Gigi D'Alessio afirmó el miércoles que la inteligencia artificial había clonado su voz para una canción que nunca hizo, y subrayó que el mundo del espectáculo está «en un mal momento» por estos avances."
+                "x": "En la segunda mitad de 2026, Universal Music Group (UMG) firmó un acuerdo de licencia con ElevenLabs, mientras Suno lanzó un nuevo modelo de AI entrenado con música de Warner Music Group (WMG), BMG y Believe. ElevenLabs fue valorada recientemente en $22 billion, y Suno en $5.4 billion. Queda una pregunta clave: ¿cómo afrontarán los sellos independientes la AI generativa?"
               },
               {
                 "t": "p",
-                "x": "«Hace apenas unos días noté que se había publicado una canción con mi voz, pero yo nunca la grabé. Estamos en un mal momento», dijo D'Alessio al margen de un congreso sobre inteligencia artificial y creatividad humana organizado por la University of Salerno (Universidad de Salerno)."
+                "x": "Ian Harrison, CEO de la American Association of Independent Music (A2IM), representa a más de 600 sellos independientes. Según MIDiA Research, los indies suman más del 38% del mercado musical. A2IM apoya la NO FAKES Act, la TRAIN Act y la Protect Working Musicians Act, que otorga a los indies derechos de negociación colectiva con las empresas de AI. “Intentamos sentar las bases de cómo podría ser eso o, al menos, de cómo no puede ser”, dice Harrison. Merlin ha firmado un acuerdo de licencia con Udio."
               },
               {
                 "t": "p",
-                "x": "«Le pregunté a mi discográfica, Sony, qué se podía hacer, y me dijeron: 'Nada'», explicó. «Eso es lo peor. Pero no me preocupo por mí; me preocupan los muchos jóvenes que vienen detrás, que creen en la música y quieren seguir este camino»."
-              },
-              {
-                "t": "p",
-                "x": "«No estoy en contra de la inteligencia artificial», añadió D'Alessio. «De hecho, estoy a favor, pero hay que entender el terreno; no puedes dejar que la inteligencia artificial se convierta en tu esclava»."
-              },
-              {
-                "t": "p",
-                "x": "Sobre los derechos de autor de las voces de los cantantes, dijo: «Mi propia voz está, en la práctica, protegida por derechos de autor: es una voz grabada. En teoría, la inteligencia artificial no debería poder reproducirla. Aun así, han encontrado la manera de crear una canción con mi voz, y harán lo mismo con otros»."
+                "x": "Cuando ElevenLabs propuso un acuerdo de licencia a Darius Van Arman, CEO de Secretly Publishing, este dio a todos los firmantes de la editorial la opción de sumarse. De miles, aceptaron la oferta tres sellos y siete artistas. Deezer dijo que cada día se suben 90,000 pistas AI-generated; Tidal informó que el 43% de las subidas en tres meses fue AI-generated. “Los primeros indicios son que, no, la cola se está comiendo a sí misma”, dice Van Arman."
               }
             ]
           }
@@ -881,137 +859,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Gigi D'Alessio\n“AI가 내 목소리 복제”",
-          "body": "Gigi D'Alessio는 AI가 녹음 안 한 곡에 목소리를 복제했다고 밝혔다.",
-          "mini_headline": "AI가 Gigi D'Alessio 목소리 복제",
+          "headline": "인디 레이블,\nAI 음악 라이선스 제동",
+          "body": "메이저가 Suno·ElevenLabs와 손잡자 인디는 독자 AI 협상에 나섰다.",
+          "mini_headline": "인디, AI 라이선스 조건 직접 정해",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "나폴리 출신 싱어송라이터 Gigi D'Alessio는 수요일, 인공지능이 자신이 만든 적 없는 노래에 자기 목소리를 복제했다고 밝혔다. 그는 이런 흐름 탓에 연예계가 “나쁜 상황”에 놓였다고 강조했다."
+                "x": "2026년 하반기 Universal Music Group(UMG)은 ElevenLabs와 라이선스 계약을 맺었고, Suno는 Warner Music Group(WMG), BMG, Believe의 음악으로 학습한 새 AI 모델을 내놓았다. ElevenLabs의 기업가치는 최근 $22 billion, Suno는 $5.4 billion으로 평가됐다. 남은 핵심 질문은 독립 레이블이 생성형 AI에 어떻게 대응하느냐다."
               },
               {
                 "t": "p",
-                "x": "“며칠 전, 내 목소리가 담긴 노래가 발매된 걸 알았다. 그런데 나는 그 노래를 녹음한 적이 없다. 우리는 나쁜 상황에 있다.” D'Alessio는 University of Salerno(살레르노대학교)가 주최한 인공지능과 인간 창의성 콘퍼런스 자리에서 이렇게 말했다."
+                "x": "American Association of Independent Music(A2IM)의 CEO Ian Harrison은 600곳이 넘는 독립 레이블을 대표한다. MIDiA Research에 따르면 인디는 음악 시장의 38% 이상을 차지한다. A2IM은 NO FAKES Act, TRAIN Act, 그리고 인디에 AI 기업과의 집단 교섭권을 주는 Protect Working Musicians Act를 지지한다. Harrison은 “그것이 어떤 모습일 수 있는지, 적어도 어떤 모습이어선 안 되는지 그 토대를 놓으려 한다”고 말한다. Merlin은 Udio와 라이선스 계약을 맺었다."
               },
               {
                 "t": "p",
-                "x": "“음반사인 Sony에 어떻게 할 수 있느냐고 물었더니 '아무것도 없다'고 하더라.” 그는 이렇게 설명했다. “그게 최악이다. 하지만 나 자신은 걱정하지 않는다. 음악을 믿고 이 길을 가려는 수많은 젊은이들이 걱정된다.”"
-              },
-              {
-                "t": "p",
-                "x": "“나는 인공지능에 반대하지 않는다.” D'Alessio는 이렇게 덧붙였다. “오히려 찬성한다. 다만 이 분야를 이해해야 한다. 인공지능이 당신의 노예가 되게 둘 수는 없다.”"
-              },
-              {
-                "t": "p",
-                "x": "가수 목소리의 저작권에 대해 그는 이렇게 말했다. “내 목소리는 사실상 저작권이 있다. 녹음된 목소리이기 때문이다. 이론상 인공지능은 이를 재현할 수 없어야 한다. 그런데도 그들은 내 목소리로 노래를 만드는 방법을 찾아냈고, 다른 사람들에게도 똑같이 할 것이다.”"
+                "x": "ElevenLabs가 Secretly Publishing의 CEO Darius Van Arman에게 라이선스 계약을 제안하자, 그는 소속된 모두에게 옵트인 기회를 줬다. 수천 곳 가운데 레이블 세 곳과 아티스트 일곱 명이 제안을 받아들였다. Deezer는 매일 90,000개의 AI-generated 트랙이 업로드된다고 밝혔고, Tidal은 석 달 동안 업로드의 43%가 AI-generated였다고 보고했다. Van Arman은 “초기 징후를 보면, 아니다, 꼬리가 제 몸을 먹고 있다”고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gigi D'Alessio\nAIが未録音曲で声を複製",
-          "body": "Gigi D'Alessioは、録音していない曲でAIに声を複製されたと語った。",
-          "mini_headline": "AIがGigi D'Alessioの声を複製",
+          "headline": "インディーレーベルが\nAI音楽ライセンスに反発",
+          "body": "メジャーがSunoやElevenLabsと組む中、インディーは独自条件でAI交渉に臨む。",
+          "mini_headline": "インディー、AIライセンスに独自条件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "ナポリ出身のシンガーソングライター、Gigi D'Alessioは水曜日、人工知能が自身の作っていない曲で声を複製したと明かし、こうした動きによってエンタメ界は「まずい状況」にあると強調した。"
+                "x": "2026年後半、Universal Music Group(UMG)はElevenLabsとライセンス契約を結び、SunoはWarner Music Group(WMG)、BMG、Believeの楽曲で学習した新たなAIモデルを公開した。ElevenLabsの評価額は最近$22 billion、Sunoは$5.4 billionとされた。残る大きな問いは、独立系レーベルが生成AIにどう向き合うかだ。"
               },
               {
                 "t": "p",
-                "x": "「数日前、私の声が入った曲がリリースされているのに気づいた。だが私はそれを録音していない。まずい状況だ」。D'Alessioは、University of Salerno（サレルノ大学）が主催した人工知能と人間の創造性に関する会議の合間にこう語った。"
+                "x": "American Association of Independent Music(A2IM)のCEO、Ian Harrisonは600以上の独立系レーベルを代表する。MIDiA Researchによれば、インディーは音楽市場の38%超を占める。A2IMはNO FAKES Act、TRAIN Act、そしてインディーにAI企業との団体交渉権を与えるProtect Working Musicians Actを支持している。「それがどんな形になりうるか、少なくともどんな形であってはならないかの土台を作ろうとしている」とHarrisonは言う。MerlinはUdioとライセンス契約を結んだ。"
               },
               {
                 "t": "p",
-                "x": "「レコード会社のSonyに何ができるかと尋ねたら、『何もない』と言われた」と彼は説明した。「それが最悪だ。でも自分のことは心配していない。音楽を信じてこの道に進みたいと願う、これからの多くの若者が心配だ」"
-              },
-              {
-                "t": "p",
-                "x": "「人工知能に反対しているわけではない」とD'Alessioは付け加えた。「むしろ賛成だ。ただ、この分野を理解しなければならない。人工知能を自分の奴隷にさせてはいけない」"
-              },
-              {
-                "t": "p",
-                "x": "歌手の声の著作権について、彼はこう述べた。「私の声は事実上、著作権で守られている。録音された声だからだ。理論上、人工知能はそれを再現できないはずだ。それでも彼らは私の声で曲を作る方法を見つけたし、ほかの人たちにも同じことをするだろう」"
+                "x": "ElevenLabsがSecretly PublishingのCEO、Darius Van Armanにライセンス契約を持ちかけたとき、彼は契約下の全員にオプトインの機会を与えた。数千のうち、提案を受け入れたのは三つのレーベルと七人のアーティストだった。Deezerは毎日90,000曲のAI-generatedトラックがアップロードされると述べ、Tidalは三か月間のアップロードの43%がAI-generatedだったと報告した。「初期の兆候を見る限り、いや、尻尾が自らを食べている」とVan Armanは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gigi D'Alessio\n称AI克隆其声音演唱未录歌曲",
-          "body": "Gigi D'Alessio称AI在他从未录制的歌曲中克隆其声音，警告娱乐业“处境糟糕”。",
-          "mini_headline": "AI克隆Gigi D'Alessio的声音",
+          "headline": "独立厂牌\n在AI音乐授权上回击",
+          "body": "在大厂牌与Suno和ElevenLabs签约之际，独立厂牌称正按自身条件谈判AI授权。",
+          "mini_headline": "独立厂牌自定AI授权条款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "那不勒斯创作歌手Gigi D'Alessio周三表示，人工智能在一首他从未创作的歌曲中克隆了他的声音，并强调娱乐圈因这些发展而“处境糟糕”。"
+                "x": "2026年下半年，Universal Music Group（UMG）与ElevenLabs签署授权协议，Suno则发布了以Warner Music Group（WMG）、BMG和Believe的音乐训练的新AI模型。ElevenLabs近期估值$22 billion，Suno为$5.4 billion。关键问题仍在：独立厂牌将如何应对生成式AI？"
               },
               {
                 "t": "p",
-                "x": "“就在几天前，我发现有一首用了我声音的歌发行了，可我从没录过它。我们的处境很糟糕，”D'Alessio在University of Salerno（萨勒诺大学）主办的人工智能与人类创造力会议间隙说道。"
+                "x": "American Association of Independent Music（A2IM）CEO Ian Harrison代表600多家独立厂牌。据MIDiA Research统计，独立厂牌占音乐市场38%以上。A2IM支持NO FAKES Act、TRAIN Act以及Protect Working Musicians Act，后者赋予独立厂牌与AI公司集体谈判的权利。“我们正努力为它可能的样子打下基础，或者至少明确它不能是什么样子，”Harrison说。Merlin已与Udio签署授权协议。"
               },
               {
                 "t": "p",
-                "x": "“我问我的唱片公司Sony能做些什么，他们告诉我：‘什么也做不了。’”他解释说，“这是最糟糕的。但我不担心自己，我担心的是许多正在成长、相信音乐、想走这条路的年轻人。”"
-              },
-              {
-                "t": "p",
-                "x": "“我并不反对人工智能，”D'Alessio补充道，“我其实支持它——但你必须了解这个领域，不能让人工智能变成你的奴隶。”"
-              },
-              {
-                "t": "p",
-                "x": "谈到歌手声音的版权，他说：“我的声音实际上是受版权保护的——它是录制下来的声音。理论上，人工智能不应该能复制它。但无论如何，他们找到了用我的声音制作歌曲的方法，也会对其他人这么做。”"
+                "x": "当ElevenLabs向Secretly Publishing CEO Darius Van Arman提出授权协议时，他让旗下所有签约者自行选择是否加入。在数千个对象中，有三家厂牌和七位艺人接受了提议。Deezer称每天有90,000首AI-generated曲目上传；Tidal报告称三个月内43%的上传内容为AI-generated。“早期迹象表明，不，这是尾巴在吃自己，”Van Arman说。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gigi D'Alessio dice que la AI\nclonó su voz en un tema inédito",
-          "body": "Según Gigi D'Alessio, la AI clonó su voz en una canción que nunca grabó; el sector está «en un mal momento».",
-          "mini_headline": "La AI clonó la voz de Gigi D'Alessio",
+          "headline": "Sellos independientes frenan\nlas licencias musicales de AI",
+          "body": "Mientras las grandes firman con Suno y ElevenLabs, los sellos indie negocian licencias de AI en sus propios términos.",
+          "mini_headline": "Los indies fijan sus términos de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ansa.it/webimages/img_1280x720/2026/12/9/4939c44c67b672442ee6b90f9d0f6946.jpg"
+                "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+                "cap": "Credit: iStock Editorial / Getty Images"
               },
               {
                 "t": "p",
-                "x": "El cantautor napolitano Gigi D'Alessio afirmó el miércoles que la inteligencia artificial había clonado su voz para una canción que nunca hizo, y subrayó que el mundo del espectáculo está «en un mal momento» por estos avances."
+                "x": "En la segunda mitad de 2026, Universal Music Group (UMG) firmó un acuerdo de licencia con ElevenLabs, mientras Suno lanzó un nuevo modelo de AI entrenado con música de Warner Music Group (WMG), BMG y Believe. ElevenLabs fue valorada recientemente en $22 billion, y Suno en $5.4 billion. Queda una pregunta clave: ¿cómo afrontarán los sellos independientes la AI generativa?"
               },
               {
                 "t": "p",
-                "x": "«Hace apenas unos días noté que se había publicado una canción con mi voz, pero yo nunca la grabé. Estamos en un mal momento», dijo D'Alessio al margen de un congreso sobre inteligencia artificial y creatividad humana organizado por la University of Salerno (Universidad de Salerno)."
+                "x": "Ian Harrison, CEO de la American Association of Independent Music (A2IM), representa a más de 600 sellos independientes. Según MIDiA Research, los indies suman más del 38% del mercado musical. A2IM apoya la NO FAKES Act, la TRAIN Act y la Protect Working Musicians Act, que otorga a los indies derechos de negociación colectiva con las empresas de AI. “Intentamos sentar las bases de cómo podría ser eso o, al menos, de cómo no puede ser”, dice Harrison. Merlin ha firmado un acuerdo de licencia con Udio."
               },
               {
                 "t": "p",
-                "x": "«Le pregunté a mi discográfica, Sony, qué se podía hacer, y me dijeron: 'Nada'», explicó. «Eso es lo peor. Pero no me preocupo por mí; me preocupan los muchos jóvenes que vienen detrás, que creen en la música y quieren seguir este camino»."
-              },
-              {
-                "t": "p",
-                "x": "«No estoy en contra de la inteligencia artificial», añadió D'Alessio. «De hecho, estoy a favor, pero hay que entender el terreno; no puedes dejar que la inteligencia artificial se convierta en tu esclava»."
-              },
-              {
-                "t": "p",
-                "x": "Sobre los derechos de autor de las voces de los cantantes, dijo: «Mi propia voz está, en la práctica, protegida por derechos de autor: es una voz grabada. En teoría, la inteligencia artificial no debería poder reproducirla. Aun así, han encontrado la manera de crear una canción con mi voz, y harán lo mismo con otros»."
+                "x": "Cuando ElevenLabs propuso un acuerdo de licencia a Darius Van Arman, CEO de Secretly Publishing, este dio a todos los firmantes de la editorial la opción de sumarse. De miles, aceptaron la oferta tres sellos y siete artistas. Deezer dijo que cada día se suben 90,000 pistas AI-generated; Tidal informó que el 43% de las subidas en tres meses fue AI-generated. “Los primeros indicios son que, no, la cola se está comiendo a sí misma”, dice Van Arman."
               }
             ]
           }
@@ -1019,15 +969,15 @@
       }
     },
     {
-      "id": "music-distributors-ai-gating",
+      "id": "suno-bond-capital-subpoena",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "세 유통사, AI 음원\n홍수에 어떻게 맞서나",
-      "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
-      "mini_headline": "유통사 세 곳의 AI 음원 대응",
+      "headline": "Bond Capital,\nUMG v. Suno 선방",
+      "body": "판사는 Bond 내부 의견은 무관하다면서 Suno 회의·통화 기록은 내라고 했다.",
+      "mini_headline": "Bond, Suno 소송서 일부 승리",
       "tool": "Music",
-      "source": "Music Ally",
-      "url": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
+      "source": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1035,255 +985,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+            "cap": "Photo Credit: Wesley Tingey"
           },
           {
             "t": "p",
-            "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스로 산더미처럼 밀려든다. Deezer 집계로는 하루 약 90,000곡이다."
+            "x": "UMG v. Suno 소송에서 소환장 분쟁이 여러 건 진행 중인 가운데, Bond Capital Management는 non-Warner 메이저들의 제출명령 신청을 대부분 막아냈다. 다만 무효화 신청과 제출명령 신청 대부분은 아직 결론이 나지 않았다."
           },
           {
             "t": "p",
-            "x": "음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 놓고 말이 많다. '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 특히 크다. AI 곡이 서비스에 올라가는 통로가 바로 유통사여서다."
+            "x": "MLC는 Udio와 Suno의 DSP-specific 스트리밍 데이터 요구를 승인하라는 치안판사의 late-November 권고에 반발하고 있다. “전례 없는 규모의 요청 데이터”와 여덟 개 스트리밍 플랫폼마다 따로 둬야 하는 저장소를 근거로 들며, 칠 년 보존 기간 전체 비용을 Udio가 미리 대라고 요구한다."
           },
           {
             "t": "p",
-            "x": "Music Ally가 유통사 세 곳에 AI 음악에 어떻게 대응하는지 물었다."
+            "x": "치안판사는 명령에서 “Bond 같은 투자자의 내부 의견은 이 사건의 쟁점과 관련이 없으며”라고 했고, Suno의 사업 모델과 기업가치를 다룬 내부 분석도 같다고 봤다. 그래도 Bond는 “Suno 직원이나 그 밖의 누구와든 Suno에 대한 실제 또는 잠재적 투자를 논의한 회의나 통화를 기록한 메모, 요약, 디브리핑”을 넘겨야 한다."
+          },
+          {
+            "t": "p",
+            "x": "Ex-Menlo 파트너 C.C. Gong은 “개인적으로 음악 감상 대부분을 Suno로 옮겼다”는 트윗 때문에 증언 소환장을 받자, 이를 무효화해 달라며 16-page 분량의 신청서를 냈다. 그 트윗은 Plaintiffs(원고)의 음반 시장 피해를 두고 “아무것도 보여 주지 않는다”는 게 그의 주장이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "How three distributors handle\nthe flood of AI music uploads",
-          "body": "Facing some 90,000 AI tracks a day, Music Ally asked three distributors how they are tackling AI uploads.",
-          "mini_headline": "How distributors tackle AI music",
+          "headline": "Bond Capital scores partial\nwin in UMG v. Suno subpoena",
+          "body": "A judge found Bond's internal opinions irrelevant but ordered notes of its meetings and calls with Suno handed over.",
+          "mini_headline": "Partial win for Bond in Suno case",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
               },
               {
                 "t": "p",
-                "x": "A mountain of AI-generated music is hitting streaming services: around 90,000 tracks a day according to Deezer."
+                "x": "With a number of UMG v. Suno subpoena disputes in full swing, Bond Capital Management has largely beaten the non-Warner majors’ motion to compel, while most of the motions to quash and compel remain unresolved."
               },
               {
                 "t": "p",
-                "x": "That's sparking a lot of conversation within the music industry about What Should Be Done About This, and specifically that Distributors Should Be Doing Something About This – because they're the pipes through which these AI tracks get onto the services."
+                "x": "The MLC is objecting to a magistrate judge’s late-November recommendation to approve Udio’s and Suno’s demand for DSP-specific streaming data, citing “the unprecedented volume of data requested”, separate repositories for each of the eight streaming platforms, and asking Udio to fund the costs for the entire seven-year retention period up front."
               },
               {
                 "t": "p",
-                "x": "Music Ally asked three distributors how they are tackling AI music."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "配信業者三社は\nAI楽曲の洪水にどう対処",
-          "body": "一日約90,000曲のAI楽曲を前に、Music Allyが配信業者三社に対策を聞いた。",
-          "mini_headline": "配信業者のAI音楽対策",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "x": "Per the magistrate judge’s order, “the internal opinions of an investor such as Bond are not relevant to the issues in this case,” nor are internal analyses of Suno’s business model and valuation. But Bond must turn over any “[n]otes, summaries, or debriefs memorializing meetings or calls with Suno personnel or anyone else discussing the actual or potential investments in Suno.”"
               },
               {
                 "t": "p",
-                "x": "AIで生成された（AI-generated）音楽が山のようにストリーミングサービスに押し寄せている。Deezerによれば、一日あたり約90,000曲にのぼる。"
-              },
-              {
-                "t": "p",
-                "x": "これを受けて音楽業界では「どうすべきか（What Should Be Done About This）」をめぐる議論が盛んで、とりわけ「配信業者が何か手を打つべきだ（Distributors Should Be Doing Something About This）」という声が強い。こうしたAIトラックがサービスに載る経路こそ配信業者だからだ。"
-              },
-              {
-                "t": "p",
-                "x": "Music Allyは配信業者三社に、AI音楽にどう取り組んでいるかを尋ねた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "三家发行商如何应对\nAI音乐上传洪流",
-          "body": "面对每天约90,000首AI曲目，Music Ally询问三家发行商如何应对AI上传。",
-          "mini_headline": "发行商如何应对AI音乐",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
-              },
-              {
-                "t": "p",
-                "x": "大量AI生成（AI-generated）音乐正涌入流媒体平台：据Deezer统计，每天约有90,000首。"
-              },
-              {
-                "t": "p",
-                "x": "这在音乐行业内引发了大量讨论，焦点是“该怎么办”（What Should Be Done About This），尤其是“发行商应该有所作为”（Distributors Should Be Doing Something About This）——因为这些AI曲目正是经由发行商这条管道进入各平台的。"
-              },
-              {
-                "t": "p",
-                "x": "Music Ally询问了三家发行商如何应对AI音乐。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tres distribuidoras frente a\nla avalancha de música con AI",
-          "body": "Ante unas 90,000 pistas de AI al día, Music Ally preguntó a tres distribuidoras cómo gestionan las subidas de AI.",
-          "mini_headline": "Cómo afrontan las distribuidoras la música de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Una montaña de música generada por AI (AI-generated) está llegando a los servicios de streaming: unas 90,000 pistas al día, según Deezer."
-              },
-              {
-                "t": "p",
-                "x": "Eso está generando mucho debate en la industria musical sobre qué hacer al respecto (What Should Be Done About This) y, en concreto, sobre la idea de que las distribuidoras deberían hacer algo (Distributors Should Be Doing Something About This), porque son las tuberías por las que estas pistas de AI llegan a los servicios."
-              },
-              {
-                "t": "p",
-                "x": "Music Ally preguntó a tres distribuidoras cómo están abordando la música de AI."
+                "x": "Ex-Menlo principal C.C. Gong filed a 16-page motion to quash a deposition subpoena over her tweet “I’ve personally shifted most of my listening to Suno”, arguing it “shows nothing about” harm to the market for Plaintiffs’ recordings."
               }
             ]
           }
         },
         "ko": {
-          "headline": "세 유통사, AI 음원\n홍수에 어떻게 맞서나",
-          "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
-          "mini_headline": "유통사 세 곳의 AI 음원 대응",
+          "headline": "Bond Capital,\nUMG v. Suno 선방",
+          "body": "판사는 Bond 내부 의견은 무관하다면서 Suno 회의·통화 기록은 내라고 했다.",
+          "mini_headline": "Bond, Suno 소송서 일부 승리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
               },
               {
                 "t": "p",
-                "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스로 산더미처럼 밀려든다. Deezer 집계로는 하루 약 90,000곡이다."
+                "x": "UMG v. Suno 소송에서 소환장 분쟁이 여러 건 진행 중인 가운데, Bond Capital Management는 non-Warner 메이저들의 제출명령 신청을 대부분 막아냈다. 다만 무효화 신청과 제출명령 신청 대부분은 아직 결론이 나지 않았다."
               },
               {
                 "t": "p",
-                "x": "음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 놓고 말이 많다. '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 특히 크다. AI 곡이 서비스에 올라가는 통로가 바로 유통사여서다."
+                "x": "MLC는 Udio와 Suno의 DSP-specific 스트리밍 데이터 요구를 승인하라는 치안판사의 late-November 권고에 반발하고 있다. “전례 없는 규모의 요청 데이터”와 여덟 개 스트리밍 플랫폼마다 따로 둬야 하는 저장소를 근거로 들며, 칠 년 보존 기간 전체 비용을 Udio가 미리 대라고 요구한다."
               },
               {
                 "t": "p",
-                "x": "Music Ally가 유통사 세 곳에 AI 음악에 어떻게 대응하는지 물었다."
+                "x": "치안판사는 명령에서 “Bond 같은 투자자의 내부 의견은 이 사건의 쟁점과 관련이 없으며”라고 했고, Suno의 사업 모델과 기업가치를 다룬 내부 분석도 같다고 봤다. 그래도 Bond는 “Suno 직원이나 그 밖의 누구와든 Suno에 대한 실제 또는 잠재적 투자를 논의한 회의나 통화를 기록한 메모, 요약, 디브리핑”을 넘겨야 한다."
+              },
+              {
+                "t": "p",
+                "x": "Ex-Menlo 파트너 C.C. Gong은 “개인적으로 음악 감상 대부분을 Suno로 옮겼다”는 트윗 때문에 증언 소환장을 받자, 이를 무효화해 달라며 16-page 분량의 신청서를 냈다. 그 트윗은 Plaintiffs(원고)의 음반 시장 피해를 두고 “아무것도 보여 주지 않는다”는 게 그의 주장이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Bond Capitalが\nUMG v. Sunoで善戦",
+          "body": "判事はBondの内部見解を無関係としつつ、Sunoとの会合・通話記録の提出を命じた。",
+          "mini_headline": "Bond、Suno訴訟で一部勝利",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
+              },
+              {
+                "t": "p",
+                "x": "UMG v. Suno訴訟で召喚状をめぐる争いが複数進むなか、Bond Capital Managementはnon-Warnerのメジャー各社による提出命令の申し立てをおおむね退けた。一方、取り消しや提出命令の申し立ての大半はまだ決着していない。"
+              },
+              {
+                "t": "p",
+                "x": "MLCは、UdioとSunoによるDSP-specificなストリーミングデータの要求を認めるとした治安判事のlate-Novemberの勧告に異議を唱えている。MLCは「前例のない量の要求データ」や、八つのストリーミングプラットフォームごとに別々のリポジトリが必要になる点を挙げ、七年間の保存期間全体の費用をUdioが前払いするよう求めている。"
+              },
+              {
+                "t": "p",
+                "x": "治安判事の命令によれば、「Bondのような投資家の内部見解は本件の争点と関係がない」とされ、Sunoのビジネスモデルや評価額に関する内部分析も同様だ。ただしBondは、「Sunoの従業員やその他の者とSunoへの実際または潜在的な投資を協議した会議や通話を記録したメモ、要約、報告」を提出しなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "Ex-MenloのプリンシパルだったC.C. Gongは、「個人的に、音楽を聴く時間の大半をSunoに移した」という自身のツイートをめぐる証言録取の召喚状を取り消すよう求め、16-pageの申し立てを提出した。このツイートはPlaintiffs(原告)の録音物の市場への損害について「何も示していない」と主張している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Bond Capital\n在UMG v. Suno小胜",
+          "body": "法官认定Bond的内部意见无关，但命其交出与Suno会面和通话的记录。",
+          "mini_headline": "Bond在Suno案中部分胜出",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
+              },
+              {
+                "t": "p",
+                "x": "UMG v. Suno案的多起传票纠纷正激烈进行，Bond Capital Management基本挡下了non-Warner各大唱片公司提出的强制披露动议，而多数撤销动议和强制披露动议仍悬而未决。"
+              },
+              {
+                "t": "p",
+                "x": "MLC正在反对治安法官late-November提出的建议，该建议拟批准Udio和Suno索取DSP-specific流媒体数据的要求。MLC援引“所要求数据的空前规模”、八家流媒体平台各需单独的存储库，并要求Udio预先承担整个七年保存期的费用。"
+              },
+              {
+                "t": "p",
+                "x": "根据治安法官的命令，“像Bond这样的投资者的内部意见与本案争议无关”，对Suno商业模式和估值的内部分析亦然。但Bond必须交出任何“记录与Suno员工或其他任何人讨论对Suno实际或潜在投资的会议或通话的笔记、摘要或汇报”。"
+              },
+              {
+                "t": "p",
+                "x": "Ex-Menlo合伙人C.C. Gong提交了一份16-page的动议，要求撤销因其推文“我个人已把大部分收听转到了Suno”而发出的作证传票，称该推文对Plaintiffs（原告）录音制品市场所受损害“毫无说明”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Bond Capital gana en parte\nla citación de UMG v. Suno",
+          "body": "Un juez descartó las opiniones internas de Bond, pero ordenó entregar notas de reuniones y llamadas con Suno.",
+          "mini_headline": "Victoria parcial de Bond en el caso Suno",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
+              },
+              {
+                "t": "p",
+                "x": "Con varias disputas por citaciones en pleno curso en UMG v. Suno, Bond Capital Management ha superado en gran medida la moción para obligar presentada por las majors non-Warner, mientras que la mayoría de las mociones para anular y para obligar siguen sin resolverse."
+              },
+              {
+                "t": "p",
+                "x": "La MLC se opone a la recomendación de finales de noviembre (late-November) de un juez magistrado de aprobar la petición de Udio y Suno de datos de streaming DSP-specific, alegando “el volumen sin precedentes de datos solicitados” y repositorios separados para cada una de las ocho plataformas de streaming, y pide que Udio financie por adelantado los costos de todo el periodo de conservación de siete años."
+              },
+              {
+                "t": "p",
+                "x": "Según la orden del juez magistrado, “las opiniones internas de un inversor como Bond no son relevantes para las cuestiones de este caso”, como tampoco lo son los análisis internos sobre el modelo de negocio y la valoración de Suno. Pero Bond debe entregar cualquier “[n]ota, resumen o informe que deje constancia de reuniones o llamadas con personal de Suno o con cualquier otra persona en las que se hablara de inversiones reales o potenciales en Suno”."
+              },
+              {
+                "t": "p",
+                "x": "C.C. Gong, exprincipal de Menlo (Ex-Menlo), presentó una moción de 16 páginas (16-page) para anular una citación a declarar por su tuit “Personalmente he trasladado a Suno la mayor parte de lo que escucho”, y argumentó que este “no muestra nada sobre” el daño al mercado de las grabaciones de los Plaintiffs (demandantes)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "配信業者三社は\nAI楽曲の洪水にどう対処",
-          "body": "一日約90,000曲のAI楽曲を前に、Music Allyが配信業者三社に対策を聞いた。",
-          "mini_headline": "配信業者のAI音楽対策",
+        "ko": {
+          "headline": "Bond Capital,\nUMG v. Suno 선방",
+          "body": "판사는 Bond 내부 의견은 무관하나 Suno와의 회의·통화 기록은 내라고 했다.",
+          "mini_headline": "Bond, Suno 소송서 일부 승리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
               },
               {
                 "t": "p",
-                "x": "AIで生成された（AI-generated）音楽が山のようにストリーミングサービスに押し寄せている。Deezerによれば、一日あたり約90,000曲にのぼる。"
+                "x": "UMG v. Suno 소송의 소환장 분쟁 여러 건이 한창인 가운데, Bond Capital Management는 non-Warner 메이저들의 제출명령 신청을 대부분 막아냈다. 반면 무효화 신청과 제출명령 신청 대부분은 아직 결론이 나지 않았다."
               },
               {
                 "t": "p",
-                "x": "これを受けて音楽業界では「どうすべきか（What Should Be Done About This）」をめぐる議論が盛んで、とりわけ「配信業者が何か手を打つべきだ（Distributors Should Be Doing Something About This）」という声が強い。こうしたAIトラックがサービスに載る経路こそ配信業者だからだ。"
+                "x": "MLC는 Udio와 Suno의 DSP-specific 스트리밍 데이터 요구를 승인하라는 치안판사의 late-November 권고에 이의를 제기하고 있다. MLC는 “전례 없는 규모의 요청 데이터”와 여덟 개 스트리밍 플랫폼마다 따로 둬야 하는 저장소를 이유로 들며, 칠 년 보존 기간 전체 비용을 Udio가 미리 부담하라고 요구한다."
               },
               {
                 "t": "p",
-                "x": "Music Allyは配信業者三社に、AI音楽にどう取り組んでいるかを尋ねた。"
+                "x": "치안판사의 명령에 따르면 “Bond 같은 투자자의 내부 의견은 이 사건의 쟁점과 관련이 없으며”, Suno의 사업 모델과 기업가치에 대한 내부 분석도 마찬가지다. 그러나 Bond는 “Suno 직원이나 그 밖의 누구와든 Suno에 대한 실제 또는 잠재적 투자를 논의한 회의나 통화를 기록한 메모, 요약, 디브리핑”을 넘겨야 한다."
+              },
+              {
+                "t": "p",
+                "x": "Ex-Menlo 파트너 C.C. Gong은 “개인적으로 음악 감상 대부분을 Suno로 옮겼다”는 자신의 트윗을 이유로 나온 증언 소환장을 무효화해 달라며 16-page 분량의 신청서를 냈다. 그는 이 트윗이 Plaintiffs(원고)의 음반 시장 피해에 대해 “아무것도 보여 주지 않는다”고 주장했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Bond Capitalが\nUMG v. Sunoで善戦",
+          "body": "判事はBondの内部見解を無関係としつつ、Sunoとの会合・通話記録の提出を命じた。",
+          "mini_headline": "Bond、Suno訴訟で一部勝利",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
+              },
+              {
+                "t": "p",
+                "x": "UMG v. Suno訴訟で召喚状をめぐる争いが複数進むなか、Bond Capital Managementはnon-Warnerのメジャー各社による提出命令の申し立てをおおむね退けた。一方、取り消しや提出命令の申し立ての大半はまだ決着していない。"
+              },
+              {
+                "t": "p",
+                "x": "MLCは、UdioとSunoによるDSP-specificなストリーミングデータの要求を認めるとした治安判事のlate-Novemberの勧告に異議を唱えている。MLCは「前例のない量の要求データ」や、八つのストリーミングプラットフォームごとに別々のリポジトリが必要になる点を挙げ、七年間の保存期間全体の費用をUdioが前払いするよう求めている。"
+              },
+              {
+                "t": "p",
+                "x": "治安判事の命令によれば、「Bondのような投資家の内部見解は本件の争点と関係がない」とされ、Sunoのビジネスモデルや評価額に関する内部分析も同様だ。ただしBondは、「Sunoの従業員やその他の者とSunoへの実際または潜在的な投資を協議した会議や通話を記録したメモ、要約、報告」を提出しなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "Ex-MenloのプリンシパルだったC.C. Gongは、「個人的に、音楽を聴く時間の大半をSunoに移した」という自身のツイートをめぐる証言録取の召喚状を取り消すよう求め、16-pageの申し立てを提出した。このツイートはPlaintiffs(原告)の録音物の市場への損害について「何も示していない」と主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "三家发行商如何应对\nAI音乐上传洪流",
-          "body": "面对每天约90,000首AI曲目，Music Ally询问三家发行商如何应对AI上传。",
-          "mini_headline": "发行商如何应对AI音乐",
+          "headline": "Bond Capital\n在UMG v. Suno小胜",
+          "body": "法官认定Bond的内部意见无关，但命其交出与Suno会面和通话的记录。",
+          "mini_headline": "Bond在Suno案中部分胜出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
               },
               {
                 "t": "p",
-                "x": "大量AI生成（AI-generated）音乐正涌入流媒体平台：据Deezer统计，每天约有90,000首。"
+                "x": "UMG v. Suno案的多起传票纠纷正激烈进行，Bond Capital Management基本挡下了non-Warner各大唱片公司提出的强制披露动议，而多数撤销动议和强制披露动议仍悬而未决。"
               },
               {
                 "t": "p",
-                "x": "这在音乐行业内引发了大量讨论，焦点是“该怎么办”（What Should Be Done About This），尤其是“发行商应该有所作为”（Distributors Should Be Doing Something About This）——因为这些AI曲目正是经由发行商这条管道进入各平台的。"
+                "x": "MLC正在反对治安法官late-November提出的建议，该建议拟批准Udio和Suno索取DSP-specific流媒体数据的要求。MLC援引“所要求数据的空前规模”、八家流媒体平台各需单独的存储库，并要求Udio预先承担整个七年保存期的费用。"
               },
               {
                 "t": "p",
-                "x": "Music Ally询问了三家发行商如何应对AI音乐。"
+                "x": "根据治安法官的命令，“像Bond这样的投资者的内部意见与本案争议无关”，对Suno商业模式和估值的内部分析亦然。但Bond必须交出任何“记录与Suno员工或其他任何人讨论对Suno实际或潜在投资的会议或通话的笔记、摘要或汇报”。"
+              },
+              {
+                "t": "p",
+                "x": "Ex-Menlo合伙人C.C. Gong提交了一份16-page的动议，要求撤销因其推文“我个人已把大部分收听转到了Suno”而发出的作证传票，称该推文对Plaintiffs（原告）录音制品市场所受损害“毫无说明”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tres distribuidoras frente a\nla avalancha de música con AI",
-          "body": "Ante unas 90,000 pistas de AI al día, Music Ally preguntó a tres distribuidoras cómo gestionan las subidas de AI.",
-          "mini_headline": "Cómo afrontan las distribuidoras la música de AI",
+          "headline": "Bond Capital gana en parte\nla citación de UMG v. Suno",
+          "body": "Un juez descartó las opiniones internas de Bond, pero ordenó entregar notas de reuniones y llamadas con Suno.",
+          "mini_headline": "Victoria parcial de Bond en el caso Suno",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+                "cap": "Photo Credit: Wesley Tingey"
               },
               {
                 "t": "p",
-                "x": "Una montaña de música generada por AI (AI-generated) está llegando a los servicios de streaming: unas 90,000 pistas al día, según Deezer."
+                "x": "Con varias disputas por citaciones en pleno curso en UMG v. Suno, Bond Capital Management ha superado en gran medida la moción para obligar presentada por las majors non-Warner, mientras que la mayoría de las mociones para anular y para obligar siguen sin resolverse."
               },
               {
                 "t": "p",
-                "x": "Eso está generando mucho debate en la industria musical sobre qué hacer al respecto (What Should Be Done About This) y, en concreto, sobre la idea de que las distribuidoras deberían hacer algo (Distributors Should Be Doing Something About This), porque son las tuberías por las que estas pistas de AI llegan a los servicios."
+                "x": "La MLC se opone a la recomendación de finales de noviembre (late-November) de un juez magistrado de aprobar la petición de Udio y Suno de datos de streaming DSP-specific, alegando “el volumen sin precedentes de datos solicitados” y repositorios separados para cada una de las ocho plataformas de streaming, y pide que Udio financie por adelantado los costos de todo el periodo de conservación de siete años."
               },
               {
                 "t": "p",
-                "x": "Music Ally preguntó a tres distribuidoras cómo están abordando la música de AI."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "세 유통사는 AI 음원\n홍수에 어떻게 대처하나",
-          "body": "AI 곡이 하루 약 90,000개 몰리자 Music Ally가 세 유통사에 물었다.",
-          "mini_headline": "유통사들의 AI 음원 대응법",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://musically.com/wp-content/uploads/2026/12/9cj7qszy62u.jpg"
+                "x": "Según la orden del juez magistrado, “las opiniones internas de un inversor como Bond no son relevantes para las cuestiones de este caso”, como tampoco lo son los análisis internos sobre el modelo de negocio y la valoración de Suno. Pero Bond debe entregar cualquier “[n]ota, resumen o informe que deje constancia de reuniones o llamadas con personal de Suno o con cualquier otra persona en las que se hablara de inversiones reales o potenciales en Suno”."
               },
               {
                 "t": "p",
-                "x": "AI-generated(AI 생성) 음악이 스트리밍 서비스에 산더미처럼 밀려들고 있다. Deezer에 따르면 하루 약 90,000곡에 이른다."
-              },
-              {
-                "t": "p",
-                "x": "이 때문에 음악 업계에서는 '이 문제를 어떻게 해야 하는가(What Should Be Done About This)'를 두고 논의가 활발하고, 특히 '유통사가 이 문제에 뭔가 해야 한다(Distributors Should Be Doing Something About This)'는 목소리가 크다. 이런 AI 곡들이 서비스에 올라가는 통로가 바로 유통사이기 때문이다."
-              },
-              {
-                "t": "p",
-                "x": "Music Ally는 유통사 세 곳에 AI 음악에 어떻게 대응하고 있는지 물었다."
+                "x": "C.C. Gong, exprincipal de Menlo (Ex-Menlo), presentó una moción de 16 páginas (16-page) para anular una citación a declarar por su tuit “Personalmente he trasladado a Suno la mayor parte de lo que escucho”, y argumentó que este “no muestra nada sobre” el daño al mercado de las grabaciones de los Plaintiffs (demandantes)."
               }
             ]
           }
@@ -1291,117 +1291,147 @@
       }
     },
     {
-      "id": "vespa-ensemble-separation",
+      "id": "mnemotif-reaper-melody-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
-      "body": "VESPA는 화성이 크게 겹쳐도 목소리별 음높이를 실마리로 가수를 갈라낸다.",
-      "mini_headline": "VESPA, 합창을 목소리별로 분리",
+      "headline": "곡의 선율 주제를\n기억하는 DAW 에이전트",
+      "body": "REAPER용 Mnemotif는 주제 기억으로 모티프를 재사용·변주·대비한다.",
+      "mini_headline": "선율 주제 기억하는 DAW 에이전트",
       "tool": "Music",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.13907",
+      "url": "https://arxiv.org/abs/2612.09442",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "보컬 앙상블에서 가수를 한 명씩 떼어 내기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹쳐서다. 분리기 대부분은 목소리마다 음높이와 정체를 따지지 않고, 음높이 조건부(pitch-conditioned) 시스템은 보통 외부에서 준 음높이 윤곽이나 고정된 성부 배정이 있어야 돌아간다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 내놓았다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기에서 나온 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 다시 쓴다. VESPA가 예측한 F0 궤적은 하나하나 화성 사전 정보로 바뀌고, 혼합 STFT 위에서 도는 경량 시간 마스크 헤드가 이를 다듬는다. 학습하는 건 3.6 million 파라미터 분리 헤드뿐이지만 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 모두 내놓는다."
+            "x": "사람과 에이전트가 함께 음악을 만들 때 리드 멜로디 전개까지 맡기려면 편집 실행만으로는 부족하고 창작 판단이 필요하다. Mnemotif는 REAPER에 주제 중심 인지 증강(TCCA)을 구현해 인지적 근거와 실행을 나눴다. Creative Reflection은 곡별 주제 기억과 맥락적 음악 기대에서 끌어낸 근거를 공유 선율 후보 중심으로 정리한다. 에이전트는 자율성을 유지한 채 재사용·변주·대비를 해낸다."
+          },
+          {
+            "t": "img",
+            "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+            "cap": "Fig. 1: TCCA는 음악적 근거 질의와 DAW 실행을 분리한다. 에이전트는 분석·후보 구성·프로젝트 편집을 오가며 작업한다."
           },
           {
             "t": "p",
-            "x": "VESPA는 jaCappella 테스트곡에서 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체 성적은 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 격차를 벌린다. 오라클 정보 없이 활성 음원 수도 추정하고, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
+            "x": "45회 실행(다섯 가지 구성, 아홉 개 곡-과제 쌍)에서 이중 자원 구성 두 가지는 모두 기준선이나 어떤 단일 자원 구성보다 평균 주제 커버리지가 높았다. 블라인드 비교에 참여한 청취자 20명은 실행 기능을 갖춘 기준선보다 완전한 TCCA를 더 많이 골랐다. 전체 선택의 72.2%, 주제 전개 선택의 76.7%가 TCCA 쪽이었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "VESPA pulls individual voices\nout of choirs and vocal groups",
-          "body": "VESPA isolates each singer in a vocal ensemble by conditioning on that voice's pitch, despite heavy harmonic overlap.",
-          "mini_headline": "VESPA splits choirs into voices",
+          "headline": "A DAW agent that remembers\na song's melodic themes",
+          "body": "Mnemotif, a REAPER agent, uses a piece's thematic memory to reuse, vary and contrast motifs beyond just executing edits.",
+          "mini_headline": "DAW agent remembers melodic themes",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Separating individual singers from a vocal ensemble is challenging due to their shared timbre and extensive overlap in pitch and harmonics. Most separators are agnostic to the pitch and identity of each voice, while pitch-conditioned systems typically require externally supplied pitch contours or fixed voice assignments. We introduce VESPA, a transcribe-then-separate framework that repurposes the identity-consistent pitch slots of a frozen voice-flexible multi-pitch estimator to guide waveform reconstruction. VESPA converts each predicted F0 trajectory into a harmonic prior and refines it with a lightweight temporal mask head operating on the mixture STFT. The system outputs per-voice pitch, activity, timbre embeddings, and waveforms while training only a 3.6 million parameter separation head."
+                "x": "In human-agent cooperative music production, delegated lead-melody development requires creative judgment beyond edit execution. Mnemotif implements theme-centric cognitive augmentation (TCCA) in REAPER, separating cognitive evidence from execution. Creative Reflection organizes evidence from piece-specific thematic memory and contextual musical expectation around a shared melodic candidate, supporting reuse, variation, and contrast while preserving agent autonomy."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA separates musical evidence queries from DAW execution, enabling the agent to interleave analysis, candidate construction, and project editing."
               },
               {
                 "t": "p",
-                "x": "On the jaCappella test songs, VESPA achieves a mean per-voice SI-SDR of 8.6 dB, comparable to an in-domain TF-GridNet baseline overall while increasingly outperforming it as the number of voices grows. VESPA also estimates the number of active sources without oracle knowledge and is preferred over TF-GridNet in a MUSHRA listening test by 8.5 points on average."
+                "x": "Across 45 runs (five configurations, nine song-task pairs), both dual-resource configurations exhibited higher mean thematic coverage than the baseline and either single-resource configuration. In blind comparisons, 20 listeners favored full TCCA over the execution-capable baseline in 72.2% of overall and 76.7% of thematic-development choices."
               }
             ]
           }
         },
         "ko": {
-          "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
-          "body": "VESPA는 화성이 크게 겹쳐도 목소리별 음높이를 실마리로 가수를 갈라낸다.",
-          "mini_headline": "VESPA, 합창을 목소리별로 분리",
+          "headline": "곡의 선율 주제를\n기억하는 DAW 에이전트",
+          "body": "REAPER용 Mnemotif는 주제 기억으로 모티프를 재사용·변주·대비한다.",
+          "mini_headline": "선율 주제 기억하는 DAW 에이전트",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "보컬 앙상블에서 가수를 한 명씩 떼어 내기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹쳐서다. 분리기 대부분은 목소리마다 음높이와 정체를 따지지 않고, 음높이 조건부(pitch-conditioned) 시스템은 보통 외부에서 준 음높이 윤곽이나 고정된 성부 배정이 있어야 돌아간다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 내놓았다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기에서 나온 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 다시 쓴다. VESPA가 예측한 F0 궤적은 하나하나 화성 사전 정보로 바뀌고, 혼합 STFT 위에서 도는 경량 시간 마스크 헤드가 이를 다듬는다. 학습하는 건 3.6 million 파라미터 분리 헤드뿐이지만 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 모두 내놓는다."
+                "x": "사람과 에이전트가 함께 음악을 만들 때 리드 멜로디 전개까지 맡기려면 편집 실행만으로는 부족하고 창작 판단이 필요하다. Mnemotif는 REAPER에 주제 중심 인지 증강(TCCA)을 구현해 인지적 근거와 실행을 나눴다. Creative Reflection은 곡별 주제 기억과 맥락적 음악 기대에서 끌어낸 근거를 공유 선율 후보 중심으로 정리한다. 에이전트는 자율성을 유지한 채 재사용·변주·대비를 해낸다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA는 음악적 근거 질의와 DAW 실행을 분리한다. 에이전트는 분석·후보 구성·프로젝트 편집을 오가며 작업한다."
               },
               {
                 "t": "p",
-                "x": "VESPA는 jaCappella 테스트곡에서 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체 성적은 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 격차를 벌린다. 오라클 정보 없이 활성 음원 수도 추정하고, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
+                "x": "45회 실행(다섯 가지 구성, 아홉 개 곡-과제 쌍)에서 이중 자원 구성 두 가지는 모두 기준선이나 어떤 단일 자원 구성보다 평균 주제 커버리지가 높았다. 블라인드 비교에 참여한 청취자 20명은 실행 기능을 갖춘 기준선보다 완전한 TCCA를 더 많이 골랐다. 전체 선택의 72.2%, 주제 전개 선택의 76.7%가 TCCA 쪽이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "VESPA、合唱から\n個々の声を分離",
-          "body": "VESPAは倍音が大きく重なっても、各声部のピッチを手がかりに歌い手を個別に分離する。",
-          "mini_headline": "VESPA、合唱を声部ごとに分離",
+          "headline": "曲の旋律テーマを\n覚えるDAWエージェント",
+          "body": "REAPER用エージェントMnemotifは主題記憶でモチーフを再利用・変奏・対比する。",
+          "mini_headline": "旋律テーマを覚えるDAWエージェント",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "ボーカルアンサンブルから個々の歌い手を分離するのは難しい。音色が似ているうえ、ピッチと倍音が大きく重なるためだ。多くの分離手法は各声部のピッチや識別を考慮せず、ピッチ条件付き（pitch-conditioned）のシステムは通常、外部から与えられるピッチ輪郭や固定された声部割り当てを必要とする。本研究では、採譜してから分離する（transcribe-then-separate）フレームワークVESPAを提案する。VESPAは、凍結したvoice-flexibleなmulti-pitch推定器が持つidentity-consistentなピッチスロットを転用し、波形再構成を導く。VESPAは予測した各F0軌跡を倍音事前分布に変換し、混合音のSTFT上で動作する軽量な時間マスクヘッドで精緻化する。システムは3.6 million パラメータの分離ヘッドだけを学習し、声部ごと（per-voice）のピッチ、活動、音色埋め込み、波形を出力する。"
+                "x": "人間とエージェントが協働する音楽制作では、リードメロディーの展開を任せるには編集の実行を超えた創造的判断が必要になる。MnemotifはREAPER上でテーマ中心の認知拡張(TCCA)を実装し、認知的な根拠と実行を切り分ける。Creative Reflectionは、楽曲固有のテーマ記憶と文脈的な音楽的期待から得た根拠を共有のメロディー候補を軸に整理し、エージェントの自律性を保ちつつ再利用、変奏、対比を支える。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCAは音楽的根拠の照会をDAWでの実行から切り離し、エージェントが分析、候補の構築、プロジェクト編集を交互に行えるようにする。"
               },
               {
                 "t": "p",
-                "x": "jaCappellaのテスト曲で、VESPAは声部ごと（per-voice）の平均SI-SDR 8.6 dBを達成した。全体ではin-domainのTF-GridNetベースラインと同等で、声部数が増えるほど差を広げて上回る。VESPAはオラクル知識なしでアクティブな音源数も推定し、MUSHRA聴取テストでは平均8.5ポイント差でTF-GridNetより好まれた。"
+                "x": "45回の実行(五つの構成、九つの曲とタスクの組)で、二つのデュアルリソース構成はいずれもベースラインやどちらのシングルリソース構成よりも平均テーマカバー率が高かった。ブラインド比較では、20人のリスナーが実行機能を持つベースラインより完全なTCCAを、全体の選択の72.2%、テーマ展開の選択の76.7%で選んだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "VESPA从合唱中\n分离出每个人声",
-          "body": "VESPA以各声部的音高为条件，在和声高度重叠时仍能分离出每位歌手。",
-          "mini_headline": "VESPA将合唱拆分为单个人声",
+          "headline": "能记住歌曲旋律主题的\nDAW智能体",
+          "body": "REAPER智能体Mnemotif借助乐曲主题记忆，对动机进行复用、变奏与对比。",
+          "mini_headline": "记住旋律主题的DAW智能体",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "从人声合唱中分离出每位歌手颇具挑战，因为他们音色相近，音高与谐波大量重叠。多数分离器并不关注每个声部的音高与身份，而音高条件化（pitch-conditioned）系统通常需要外部提供的音高轮廓或固定的声部分配。我们提出VESPA，这是一种先转录后分离（transcribe-then-separate）的框架，它将一个冻结的声部灵活（voice-flexible）多音高（multi-pitch）估计器中身份一致（identity-consistent）的音高槽位重新用于引导波形重建。VESPA将每条预测的F0轨迹转换为谐波先验，并通过一个作用于混合STFT的轻量时间掩码头加以细化。该系统输出逐声部（per-voice）的音高、活动、音色嵌入与波形，而只需训练一个3.6 million 参数的分离头。"
+                "x": "在人机协作的音乐制作中，委托智能体发展主旋律需要超越编辑执行的创作判断。Mnemotif在REAPER中实现了以主题为中心的认知增强（TCCA），将认知依据与执行分离。Creative Reflection围绕共享的旋律候选，整理来自乐曲专属主题记忆和语境化音乐预期的依据，在保留智能体自主性的同时支持复用、变奏与对比。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA将音乐依据查询与DAW执行分离，使智能体能够交替进行分析、候选构建和项目编辑。"
               },
               {
                 "t": "p",
-                "x": "在jaCappella测试歌曲上，VESPA实现了8.6 dB的逐声部（per-voice）平均SI-SDR，整体与域内（in-domain）TF-GridNet基线相当，且随着声部数量增加而越来越明显地超越它。VESPA还能在没有oracle信息的情况下估计活跃音源数量，并在MUSHRA听感测试中平均以8.5分的优势比TF-GridNet更受青睐。"
+                "x": "在45次运行（五种配置、九组歌曲-任务对）中，两种双资源配置的平均主题覆盖率均高于基线及任一单资源配置。在盲测比较中，20位听众在72.2%的整体选择和76.7%的主题发展选择中更青睐完整TCCA，而非具备执行能力的基线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "VESPA separa cada voz\nde coros y grupos vocales",
-          "body": "VESPA aísla a cada cantante de un conjunto vocal a partir del tono de su voz, pese al gran solapamiento armónico.",
-          "mini_headline": "VESPA separa los coros en voces",
+          "headline": "Un agente de DAW que recuerda\ntemas melódicos de una canción",
+          "body": "Mnemotif, un agente para REAPER, usa la memoria temática de una pieza para reutilizar, variar y contrastar motivos.",
+          "mini_headline": "Un agente DAW que recuerda temas melódicos",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Separar a cada cantante de un conjunto vocal es difícil porque comparten timbre y se solapan mucho en tono y armónicos. La mayoría de los separadores ignoran el tono y la identidad de cada voz, mientras que los sistemas pitch-conditioned (condicionados por el tono) suelen requerir contornos de tono aportados externamente o asignaciones fijas de voces. Presentamos VESPA, un marco transcribe-then-separate (transcribir y luego separar) que reutiliza los espacios de tono identity-consistent (coherentes con la identidad) de un estimador multi-pitch voice-flexible congelado para guiar la reconstrucción de la forma de onda. VESPA convierte cada trayectoria de F0 predicha en un prior armónico y la refina con un cabezal ligero de máscara temporal que opera sobre la STFT de la mezcla. El sistema produce tono, actividad, embeddings de timbre y formas de onda per-voice (por voz), y solo entrena un cabezal de separación de 3.6 millones de parámetros."
+                "x": "En la producción musical cooperativa entre humanos y agentes, delegar el desarrollo de la melodía principal exige un juicio creativo que va más allá de ejecutar ediciones. Mnemotif implementa en REAPER el aumento cognitivo centrado en el tema (TCCA), que separa la evidencia cognitiva de la ejecución. Creative Reflection organiza la evidencia procedente de la memoria temática específica de cada pieza y de la expectativa musical contextual en torno a un candidato melódico compartido, lo que favorece la reutilización, la variación y el contraste sin quitar autonomía al agente."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA separa las consultas de evidencia musical de la ejecución en el DAW, lo que permite al agente alternar análisis, construcción de candidatos y edición del proyecto."
               },
               {
                 "t": "p",
-                "x": "En las canciones de prueba de jaCappella, VESPA logra un SI-SDR medio per-voice (por voz) de 8.6 dB, comparable en conjunto a una línea base TF-GridNet in-domain y cada vez mejor que ella a medida que crece el número de voces. VESPA también estima el número de fuentes activas sin conocimiento oracle y es preferido frente a TF-GridNet en una prueba de escucha MUSHRA por 8.5 puntos de media."
+                "x": "En 45 ejecuciones (cinco configuraciones, nueve pares canción-tarea), las dos configuraciones de doble recurso mostraron una cobertura temática media mayor que la línea base y que cualquiera de las configuraciones de un solo recurso. En comparaciones a ciegas, 20 oyentes prefirieron el TCCA completo frente a la línea base con capacidad de ejecución en el 72.2% de las elecciones generales y en el 76.7% de las de desarrollo temático."
               }
             ]
           }
@@ -1409,73 +1439,93 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "VESPA, 합창단에서\n목소리 하나씩 분리",
-          "body": "VESPA는 화성이 크게 겹쳐도 각 목소리의 음높이를 조건으로 가수를 분리한다.",
-          "mini_headline": "VESPA, 합창을 목소리별로 분리",
+          "headline": "곡의 선율 주제를\n기억하는 DAW 에이전트",
+          "body": "REAPER용 Mnemotif는 주제 기억으로 모티프를 재사용·변주·대비한다.",
+          "mini_headline": "선율 주제 기억하는 DAW 에이전트",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "보컬 앙상블에서 가수 한 명 한 명을 분리하기는 어렵다. 음색이 비슷하고 음높이와 배음이 크게 겹치기 때문이다. 대부분의 분리기는 각 목소리의 음높이와 정체를 고려하지 않으며, 음높이 조건부(pitch-conditioned) 시스템은 대개 외부에서 주어진 음높이 윤곽이나 고정된 성부 배정을 필요로 한다. 연구진은 전사 후 분리(transcribe-then-separate) 프레임워크 VESPA를 제안한다. VESPA는 동결된 성부 유연형(voice-flexible) 다중 음높이(multi-pitch) 추정기의 정체 일관(identity-consistent) 음높이 슬롯을 파형 복원의 길잡이로 재활용한다. VESPA는 예측한 각 F0 궤적을 화성 사전 정보로 바꾸고, 혼합 STFT 위에서 작동하는 경량 시간 마스크 헤드로 이를 다듬는다. 이 시스템은 3.6 million 파라미터 분리 헤드만 학습하면서 성부별(per-voice) 음높이, 활성도, 음색 임베딩, 파형을 출력한다."
+                "x": "사람과 에이전트가 협업하는 음악 제작에서 리드 멜로디 전개를 맡기려면 편집 실행을 넘어서는 창작 판단이 필요하다. Mnemotif는 REAPER에 주제 중심 인지 증강(TCCA)을 구현해 인지적 근거와 실행을 분리한다. Creative Reflection은 곡별 주제 기억과 맥락적 음악 기대에서 얻은 근거를 공유 선율 후보를 중심으로 정리해, 에이전트의 자율성을 유지하면서 재사용·변주·대비를 돕는다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA는 음악적 근거 질의를 DAW 실행과 분리해, 에이전트가 분석·후보 구성·프로젝트 편집을 번갈아 수행하게 한다."
               },
               {
                 "t": "p",
-                "x": "jaCappella 테스트곡에서 VESPA는 성부별(per-voice) 평균 SI-SDR 8.6 dB를 기록했다. 전체적으로는 도메인 내(in-domain) TF-GridNet 기준 모델과 비슷하지만, 성부 수가 늘수록 점점 더 앞선다. VESPA는 오라클 정보 없이 활성 음원 수도 추정하며, MUSHRA 청취 테스트에서는 평균 8.5점 차로 TF-GridNet보다 선호됐다."
+                "x": "45회 실행(다섯 가지 구성, 아홉 개 곡-과제 쌍)에서 두 이중 자원 구성은 모두 기준선이나 어느 단일 자원 구성보다 평균 주제 커버리지가 높았다. 블라인드 비교에서 청취자 20명은 실행 기능을 갖춘 기준선보다 완전한 TCCA를 전체 선택의 72.2%, 주제 전개 선택의 76.7%에서 선호했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "VESPA、合唱から\n個々の声を分離",
-          "body": "VESPAは倍音が大きく重なっても、各声部のピッチを手がかりに歌い手を個別に分離する。",
-          "mini_headline": "VESPA、合唱を声部ごとに分離",
+          "headline": "曲の旋律テーマを\n覚えるDAWエージェント",
+          "body": "REAPER用エージェントMnemotifは主題記憶でモチーフを再利用・変奏・対比する。",
+          "mini_headline": "旋律テーマを覚えるDAWエージェント",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "ボーカルアンサンブルから個々の歌い手を分離するのは難しい。音色が似ているうえ、ピッチと倍音が大きく重なるためだ。多くの分離手法は各声部のピッチや識別を考慮せず、ピッチ条件付き（pitch-conditioned）のシステムは通常、外部から与えられるピッチ輪郭や固定された声部割り当てを必要とする。本研究では、採譜してから分離する（transcribe-then-separate）フレームワークVESPAを提案する。VESPAは、凍結したvoice-flexibleなmulti-pitch推定器が持つidentity-consistentなピッチスロットを転用し、波形再構成を導く。VESPAは予測した各F0軌跡を倍音事前分布に変換し、混合音のSTFT上で動作する軽量な時間マスクヘッドで精緻化する。システムは3.6 million パラメータの分離ヘッドだけを学習し、声部ごと（per-voice）のピッチ、活動、音色埋め込み、波形を出力する。"
+                "x": "人間とエージェントが協働する音楽制作では、リードメロディーの展開を任せるには編集の実行を超えた創造的判断が必要になる。MnemotifはREAPER上でテーマ中心の認知拡張(TCCA)を実装し、認知的な根拠と実行を切り分ける。Creative Reflectionは、楽曲固有のテーマ記憶と文脈的な音楽的期待から得た根拠を共有のメロディー候補を軸に整理し、エージェントの自律性を保ちつつ再利用、変奏、対比を支える。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCAは音楽的根拠の照会をDAWでの実行から切り離し、エージェントが分析、候補の構築、プロジェクト編集を交互に行えるようにする。"
               },
               {
                 "t": "p",
-                "x": "jaCappellaのテスト曲で、VESPAは声部ごと（per-voice）の平均SI-SDR 8.6 dBを達成した。全体ではin-domainのTF-GridNetベースラインと同等で、声部数が増えるほど差を広げて上回る。VESPAはオラクル知識なしでアクティブな音源数も推定し、MUSHRA聴取テストでは平均8.5ポイント差でTF-GridNetより好まれた。"
+                "x": "45回の実行(五つの構成、九つの曲とタスクの組)で、二つのデュアルリソース構成はいずれもベースラインやどちらのシングルリソース構成よりも平均テーマカバー率が高かった。ブラインド比較では、20人のリスナーが実行機能を持つベースラインより完全なTCCAを、全体の選択の72.2%、テーマ展開の選択の76.7%で選んだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "VESPA从合唱中\n分离出每个人声",
-          "body": "VESPA以各声部的音高为条件，在和声高度重叠时仍能分离出每位歌手。",
-          "mini_headline": "VESPA将合唱拆分为单个人声",
+          "headline": "能记住歌曲旋律主题的\nDAW智能体",
+          "body": "REAPER智能体Mnemotif借助乐曲主题记忆，对动机进行复用、变奏与对比。",
+          "mini_headline": "记住旋律主题的DAW智能体",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "从人声合唱中分离出每位歌手颇具挑战，因为他们音色相近，音高与谐波大量重叠。多数分离器并不关注每个声部的音高与身份，而音高条件化（pitch-conditioned）系统通常需要外部提供的音高轮廓或固定的声部分配。我们提出VESPA，这是一种先转录后分离（transcribe-then-separate）的框架，它将一个冻结的声部灵活（voice-flexible）多音高（multi-pitch）估计器中身份一致（identity-consistent）的音高槽位重新用于引导波形重建。VESPA将每条预测的F0轨迹转换为谐波先验，并通过一个作用于混合STFT的轻量时间掩码头加以细化。该系统输出逐声部（per-voice）的音高、活动、音色嵌入与波形，而只需训练一个3.6 million 参数的分离头。"
+                "x": "在人机协作的音乐制作中，委托智能体发展主旋律需要超越编辑执行的创作判断。Mnemotif在REAPER中实现了以主题为中心的认知增强（TCCA），将认知依据与执行分离。Creative Reflection围绕共享的旋律候选，整理来自乐曲专属主题记忆和语境化音乐预期的依据，在保留智能体自主性的同时支持复用、变奏与对比。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA将音乐依据查询与DAW执行分离，使智能体能够交替进行分析、候选构建和项目编辑。"
               },
               {
                 "t": "p",
-                "x": "在jaCappella测试歌曲上，VESPA实现了8.6 dB的逐声部（per-voice）平均SI-SDR，整体与域内（in-domain）TF-GridNet基线相当，且随着声部数量增加而越来越明显地超越它。VESPA还能在没有oracle信息的情况下估计活跃音源数量，并在MUSHRA听感测试中平均以8.5分的优势比TF-GridNet更受青睐。"
+                "x": "在45次运行（五种配置、九组歌曲-任务对）中，两种双资源配置的平均主题覆盖率均高于基线及任一单资源配置。在盲测比较中，20位听众在72.2%的整体选择和76.7%的主题发展选择中更青睐完整TCCA，而非具备执行能力的基线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "VESPA separa cada voz\nde coros y grupos vocales",
-          "body": "VESPA aísla a cada cantante de un conjunto vocal a partir del tono de su voz, pese al gran solapamiento armónico.",
-          "mini_headline": "VESPA separa los coros en voces",
+          "headline": "Un agente de DAW que recuerda\ntemas melódicos de una canción",
+          "body": "Mnemotif, un agente para REAPER, usa la memoria temática de una pieza para reutilizar, variar y contrastar motivos.",
+          "mini_headline": "Un agente DAW que recuerda temas melódicos",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Separar a cada cantante de un conjunto vocal es difícil porque comparten timbre y se solapan mucho en tono y armónicos. La mayoría de los separadores ignoran el tono y la identidad de cada voz, mientras que los sistemas pitch-conditioned (condicionados por el tono) suelen requerir contornos de tono aportados externamente o asignaciones fijas de voces. Presentamos VESPA, un marco transcribe-then-separate (transcribir y luego separar) que reutiliza los espacios de tono identity-consistent (coherentes con la identidad) de un estimador multi-pitch voice-flexible congelado para guiar la reconstrucción de la forma de onda. VESPA convierte cada trayectoria de F0 predicha en un prior armónico y la refina con un cabezal ligero de máscara temporal que opera sobre la STFT de la mezcla. El sistema produce tono, actividad, embeddings de timbre y formas de onda per-voice (por voz), y solo entrena un cabezal de separación de 3.6 millones de parámetros."
+                "x": "En la producción musical cooperativa entre humanos y agentes, delegar el desarrollo de la melodía principal exige un juicio creativo que va más allá de ejecutar ediciones. Mnemotif implementa en REAPER el aumento cognitivo centrado en el tema (TCCA), que separa la evidencia cognitiva de la ejecución. Creative Reflection organiza la evidencia procedente de la memoria temática específica de cada pieza y de la expectativa musical contextual en torno a un candidato melódico compartido, lo que favorece la reutilización, la variación y el contraste sin quitar autonomía al agente."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+                "cap": "Fig. 1: TCCA separa las consultas de evidencia musical de la ejecución en el DAW, lo que permite al agente alternar análisis, construcción de candidatos y edición del proyecto."
               },
               {
                 "t": "p",
-                "x": "En las canciones de prueba de jaCappella, VESPA logra un SI-SDR medio per-voice (por voz) de 8.6 dB, comparable en conjunto a una línea base TF-GridNet in-domain y cada vez mejor que ella a medida que crece el número de voces. VESPA también estima el número de fuentes activas sin conocimiento oracle y es preferido frente a TF-GridNet en una prueba de escucha MUSHRA por 8.5 puntos de media."
+                "x": "En 45 ejecuciones (cinco configuraciones, nueve pares canción-tarea), las dos configuraciones de doble recurso mostraron una cobertura temática media mayor que la línea base y que cualquiera de las configuraciones de un solo recurso. En comparaciones a ciegas, 20 oyentes prefirieron el TCCA completo frente a la línea base con capacidad de ejecución en el 72.2% de las elecciones generales y en el 76.7% de las de desarrollo temático."
               }
             ]
           }

@@ -13901,6 +13901,141 @@
           "x": "“我希望把同样的协作与社群精神带入新的技术时代，把AI的力量交到真正拍电影的人手中，包括那些贡献常被忽视的below-the-line从业者。Hollywood每年在制作上花费数十亿美元，其中大部分流向人，而不是技术。我相信AI转型应当支持这些人，提升他们在电影制作中的地位。”"
         }
       ]
+    },
+    "movies/renderman28-gpu-ai-denoiser": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "j1RypPwwYoQ"
+        },
+        {
+          "t": "p",
+          "x": "Pixar发布了RenderMan 28.0，这是其面向视效和动画的重量级制作渲染器的最新版本。此次更新提升了RenderMan的CPU/GPU引擎XPU的性能，XPU的CPU模式将取代旧的RIS引擎，成为Windows和Linux上的默认渲染器。据Pixar称，XPU“通常能[带来]2–10x的渲染提速”。"
+        },
+        {
+          "t": "p",
+          "x": "XPU还新增了可扩展到数百万盏灯光的灯光选择系统、从检查点恢复渲染的选项，并支持通过USD和Hydra路径原生渲染Gaussian Splats。"
+        },
+        {
+          "t": "p",
+          "x": "XPU和RIS的共同变化包括：RenderMan 25引入的AI降噪器现已支持GPU加速（GPU-accelerated），可用于交互式降噪。GPU降噪需要Ampere架构或更新的NVIDIA GPU。该降噪器基于ILM、Pixar和Walt Disney Animation Studios的制作数据训练，此次更新还引入了新的训练数据集。原有的OptiX降噪器已被移除。"
+        },
+        {
+          "t": "p",
+          "x": "Stylized Looks新增了添加绘画式涂抹效果的工具，RenderMan现在也可在Apple Silicon上原生运行。新的永久许可和节点锁定浮动许可售价$845，含12个月维护。另有免费的非商业版本。"
+        }
+      ]
+    },
+    "movies/mifa-annecy-ai-thinktank-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Annecy国际动画电影节旗下的市场Mifa发布了首届AI & Animation Think Tank的报告。在6月的工作会议上，来自22个国家的49名专业人士探讨了AI对动画产业意味着什么。这开启了Mifa 360框架下、由EU的Creative Europe MEDIA计划支持的为期三年的系列研讨会，目标是产出一份关于AI与动画的欧洲白皮书。下一次会议定于2027年6月14日。"
+        },
+        {
+          "t": "p",
+          "x": "经济议题小组对“AI会自动降低制作成本”的看法提出了异议。“昂贵的部分是控制，”一位参与者说。AI有助于降低制作中“前85%”的成本，但最后15%仍需大量人力。法国CNC现在要求申请公共资助的制片方披露计划使用哪些生成式AI工具。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+        },
+        {
+          "t": "p",
+          "x": "两极分化在每个小组都被提及，入门级岗位是反复出现的担忧。一家工作室称，在推介AI生成（AI-generated）短片后两周内卖出了四部作品。提案包括标示作品中AI使用程度的标签、来源追溯，以及一个关注动画领域AI的欧洲观察机构。"
+        },
+        {
+          "t": "p",
+          "x": "AWN指出，报告中的所有发言都是匿名的，也没有说明参与者如何遴选、白皮书由谁撰写。"
+        }
+      ]
+    },
+    "movies/indiewire-americans-ai-arts-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+          "cap": "《Artificial》图片由Everett Collection提供"
+        },
+        {
+          "t": "p",
+          "x": "AI生成的电影正在进入影院，David Fincher和Steven Soderbergh正在拥抱这项技术，Skydance的David Ellison等大亨相信，电影制作的未来将由这些新工具定义。然而许多美国人，尤其是年轻人，并不看好AI会给艺术和娱乐产业带来什么。"
+        },
+        {
+          "t": "p",
+          "x": "根据Pew Research Center的一项新调查，两年前，39%的美国人对娱乐领域的AI持负面看法；如今这一比例已升至52%。Pew于10月12-18日调查了全国5,273名成年人。"
+        },
+        {
+          "t": "p",
+          "x": "在18至29岁的美国人中，对AI影响艺术的负面看法从2024年的47%升至2026年的69%。30至49岁人群从41%升至55%，50至64岁从36%升至47%，65岁以上成年人从32%升至40%。"
+        },
+        {
+          "t": "p",
+          "x": "大约十分之四（four-in-10）的美国人认为AI未来会对人类造成重大伤害，高于2024年的35%；近四分之三的成年人认为AI发展过快。认为AI会在未来二十年损害环境的18至29岁人群（18- to 29-year-olds）比例从27%升至74%，增长近三倍。"
+        }
+      ]
+    },
+    "movies/thr-doc-roundtable-ai-truth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+        },
+        {
+          "t": "p",
+          "x": "THR的Documentary Roundtable汇集了David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus和Lance Oppenheim，他们讨论了彼此的共同点、这门手艺中的伦理陷阱（包括AI的使用），以及各自寻找真相的策略。"
+        },
+        {
+          "t": "p",
+          "x": "GREAVES：“如今人们被AI搞得分不清什么是真、什么是假，所以当他们看纪录片、听到有人在讲话时，他们就知道：哦，这是第一手资料。”"
+        },
+        {
+          "t": "p",
+          "x": "DuVernay用AI强化了所谓的Ken Burns效果；Gibney在Musk中用AI工具让Elon Musk的数字化身动了起来。GIBNEY：“谈论AI很棘手，因为它已经变成了一个什么都能往里装的手提箱式词汇。”"
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+          "cap": "Ava DuVernay。摄影：Daniel Prakopcyk"
+        },
+        {
+          "t": "p",
+          "x": "DUVERNAY：“人们质疑这项新技术会带来什么，这并没有错。有恐惧，也有愤怒。”GARBUS：“问题在于你在操纵现实，而观众却看不到。”Greaves用AI在银幕上重现了父亲的笔迹，并配上父亲本人的声音。"
+        }
+      ]
+    },
+    "movies/netshort-black-cat-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+          "cap": "My Boyfriend Is a Black Cat"
+        },
+        {
+          "t": "p",
+          "x": "《My Boyfriend Is a Black Cat》是一部在新加坡构思、借助生成式AI制作的韩语浪漫奇幻喜剧，将于2027年1月在微短剧平台NetShort全球上线。该剧在新加坡Asia TV Forum & Market的AI内容专区AIGCXCHANGE @ ATF亮相。"
+        },
+        {
+          "t": "p",
+          "x": "该剧是专区内公布的五项合作之一。其中最受瞩目的协议由MO2 Media与TVD Asia达成，计划明年为印度尼西亚市场制作多达1,000部AI制作（AI-made）的竖屏剧。"
+        },
+        {
+          "t": "p",
+          "x": "该剧共50多集，每集约90秒至两分钟。August Pictures在电影人Gavin Lim主持的AI故事孵化工作坊中打磨了创意；MO2 Media在其AI平台上负责制作，生成式AI用于视觉开发、角色与场景设计、视频生成以及韩语配音。据制作方介绍，创作决策由人类编剧、导演和剪辑师作出。"
+        },
+        {
+          "t": "p",
+          "x": "NetShort于2024年9月上线，业务覆盖170多个国家；10月，它有54部作品进入Overseas AI Drama Top 100，超过其他任何平台。"
+        },
+        {
+          "t": "p",
+          "x": "“AI不会取代制作电影和电视的人，而是重新调配他们。”YoyWow Space CEO Edmund Ooi说。"
+        }
+      ]
     }
   }
 }

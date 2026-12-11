@@ -8281,6 +8281,135 @@
           "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
         }
       ]
+    },
+    "marketing/chatgpt-ads-business-agent-links": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OpenAI通过电子邮件发布了ChatGPT Ads的一批新更新，包括分享Business Agent链接的功能、带Business Agent的广告新版式、借助Ads Manager插件设置商品信息流的方法，并提醒Max Bid和Max CPC即将停用。邮件提醒广告主，Max Bid和Max CPC将于2027年1月4日当周停用。"
+        },
+        {
+          "t": "p",
+          "x": "(1) 新版式：带Business Agent的广告采用了更新后的版式。ChatGPT用户可以点击广告下方的Ask [brand] a question按钮与你的代理对话，也可以点击广告本身访问你的网站。要使用这一形式，需在符合条件的转化广告系列中开启Enable agent chats，并选择已发布的代理。如果你是在Business Hub中发布的代理，需要先把Business Profile连接到Ads Manager账户。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+          "cap": "带Business Agent的ChatGPT广告"
+        },
+        {
+          "t": "p",
+          "x": "(2) 商品信息流更新：现在无需离开ChatGPT即可设置商品信息流。此外，在Ads Manager中设置信息流时，现在可以使用ChatGPT中的Ads Manager插件上传CSV、连接托管的信息流URL或设置SFTP。"
+        },
+        {
+          "t": "p",
+          "x": "(3) Business Agent链接：现在可以分享你的Business Agent链接。在ChatGPT Business Hub认领Business Profile并发布代理后，打开Overview并选择Share your business即可复制链接。你可以把它分享到网站、电子邮件或社交媒体上。使用这项功能无需投放广告活动。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+          "cap": "OpenAI的ChatGPT Ads更新邮件"
+        }
+      ]
+    },
+    "marketing/meta-muse-smb-australia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+          "cap": "Muse for Small Business连接器"
+        },
+        {
+          "t": "p",
+          "x": "Meta今天在澳大利亚推出Muse for Small Business，帮助企业主借助已在使用的工具触达新客户、提升销售额。面向Xero、Hootsuite、HubSpot、Adobe、Gusto和Zendesk的新业务连接器，将加入Shopify、Canva等现有工具的行列。"
+        },
+        {
+          "t": "p",
+          "x": "关闭应用后，Muse仍会继续工作。由你选择共享哪些账户和信息，Muse在代你发布、发送或花钱之前会先征得你的批准。借助Canva，你可以让Muse用Canva账户中已有的品牌素材制作社交帖子或传单。"
+        },
+        {
+          "t": "p",
+          "x": "你还可以通过Meta Business Manager一步连接Instagram专业账户、Facebook主页和Meta广告账户。Muse能挑出值得回复的评论并起草回复、规划Facebook内容、解读互动情况，并显示哪些广告正在带来效果、预算应集中在哪里。"
+        },
+        {
+          "t": "p",
+          "x": "Meta的Mid-Market ANZ总监Harry Lowes表示：“Muse帮助你看清什么有效，把新想法付诸实践，并触达更多客户。”Muse可免费开始使用；功能和连接器的可用性因市场和账户而异。"
+        }
+      ]
+    },
+    "marketing/idomoo-samsung-ai-video-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "广告主如今有大量廉价易用的AI工具来生成广告创意。成立于2007年的视频广告生成供应商Idomoo，现已成为Samsung自动视频生成工具Visual eXperience Transformation（VXT）的合作伙伴。其目的是消除昂贵的视频制作流程，正是这一流程限制了哪些品牌能在CTV、DOOH和在线视频信息流上投放广告。"
+        },
+        {
+          "t": "p",
+          "x": "Idomoo自建了渲染引擎VASCO、可根据通过API和MCP连接导入的数据修改视频图层的视频生成模型Strata，以及自主视频代理Lucas。广告约占Idomoo业务的一半；公司有70名员工，迄今已融资7000万美元。"
+        },
+        {
+          "t": "p",
+          "x": "Lucas自8月起与VXT集成，为Samsung的DOOH网络以及Samsung TV Plus FAST频道的中插广告生成视频广告，但不会涉及Samsung TVs主屏幕广告这一高端版位。"
+        },
+        {
+          "t": "p",
+          "x": "联合创始人兼CTO Danny Kalish表示，代理商可能为获奖级创意收费5万美元，也可能以该价格的10%出售generative-AI制作套餐。“现在你有了选择。”"
+        }
+      ]
+    },
+    "marketing/bundeskartellamt-ai-shopping-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+          "cap": "德国反垄断机构警告：AI购物代理可能为其所有者而非用户购物"
+        },
+        {
+          "t": "p",
+          "x": "德国联邦卡特尔局（Bundeskartellamt）于2026年12月8日发布了一份97页的工作文件《Agentic AI and competition: New risks for digital markets?》。该文件没有立案，没有点名任何违法企业，也没有提出新规则，而是梳理了AI代理未来可能在哪些方面引发竞争问题。"
+        },
+        {
+          "t": "p",
+          "x": "Amazon、Microsoft和Google几乎活跃于AI代理技术栈的所有层级，使客户能够“从单一供应商处获取AI代理技术栈的很大一部分，甚至全部”。2025年，AI代理领域的私人投资约为80亿美元；2026年6月，约58%的网站请求来自自动化系统，人类约占43%。"
+        },
+        {
+          "t": "p",
+          "x": "文件列出的风险包括分发环节的自我优待、通过个人语境形成的锁定、引导和“超级助推”（hyper-nudging），以及代理之间的合谋。只展示一个或少数几个选项的代理，对购买决定的影响可能大于搜索结果页面。文件指出，“一些市场平台和在线零售商担心因购物代理而失去与用户的直接联系”，但屏蔽购物代理“也可能妨碍购物代理领域的竞争与创新”。"
+        },
+        {
+          "t": "p",
+          "x": "该机构表示，包括《数字市场法》（Digital Markets Act）和《德国反限制竞争法》（German Competition Act）第19a条在内的现有工具，已经覆盖了其中许多做法。"
+        }
+      ]
+    },
+    "marketing/openai-chatgpt-ads-credits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "没有什么比12月还没花完的预算更能让营销人员集中注意力，OpenAI似乎深谙此道。它正向各种规模的新老广告主提供一系列激励，鼓励他们在节日季购买ChatGPT广告。其中最优厚的一项，每个品牌最高可达$300,000。"
+        },
+        {
+          "t": "p",
+          "x": "主要的节日计划从10月15日持续到12月31日，包含三项激励，每项都要求至少$100,000的合格支出。现有广告主的支出超过约定基准后，可获得超出部分20%的抵扣金，上限$300,000。新广告主以及停投至少60天后回归的广告主，首笔$100,000支出可获得10%的抵扣金，上限$10,000。第三项面向测试Conversion Optimization的广告主，对$100,000的合格支出给予10%的抵扣金，上限同样为$10,000。支出较小的广告主则通过邮件收到了£500或$500广告抵扣金的优惠。"
+        },
+        {
+          "t": "p",
+          "x": "“我觉得OpenAI就是想完成他们的数字。”一位广告高管说。据Tinuiti的Michelle Merklin介绍，零售商整个季度都在加大ChatGPT广告投入，多数客户把它当作增量预算或测试预算。"
+        },
+        {
+          "t": "p",
+          "x": "CFO Sarah Friar表示，广告业务的年化收入运行率已达到$3B 规模，这一数字是按一天的广告销售额——Cyber Monday——年化得出的。The Information曾在4月报道，OpenAI的目标是今年实现$2.5B 广告收入，到2030年超过$100B。"
+        }
+      ]
     }
   }
 }

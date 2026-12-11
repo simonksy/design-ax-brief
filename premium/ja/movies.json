@@ -14309,6 +14309,141 @@
           "x": "「その協働とコミュニティの精神を新しい技術の時代に持ち込み、実際に映画を作る人々、とりわけ貢献が見過ごされがちなbelow-the-lineのプロたちの手にAIの力を渡したかった。Hollywoodは毎年、製作に数十億ドルを費やしており、その大半は技術ではなく人に向かう。AIによる変革はこうした人々を支え、映画づくりにおける彼らの役割を高めるものであるべきだと信じている」"
         }
       ]
+    },
+    "movies/renderman28-gpu-ai-denoiser": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "j1RypPwwYoQ"
+        },
+        {
+          "t": "p",
+          "x": "PixarはRenderMan 28.0をリリースした。視覚効果とアニメーション向けの本格的なプロダクションレンダラーの最新版だ。今回のアップデートでは、RenderManのCPU/GPUエンジンであるXPUの性能が向上し、XPUのCPUモードが旧来のRISエンジンに代わってWindowsとLinuxのデフォルトレンダラーとなる。Pixarによれば、XPUは「日常的に2–10x高速なレンダー時間を［実現する］」という。"
+        },
+        {
+          "t": "p",
+          "x": "XPUにはさらに、数百万のライトまでスケールする新しいライト選択システム、チェックポイントからレンダーを再開するオプション、そしてUSDとHydraの経路によるGaussian Splatsのネイティブレンダリング対応が加わった。"
+        },
+        {
+          "t": "p",
+          "x": "XPUとRISに共通する変更として、RenderMan 25で導入されたAIデノイザーがGPUアクセラレーション（GPU-accelerated）に対応し、インタラクティブなデノイズに使えるようになった。GPUデノイズにはAmpere世代以降のNVIDIA GPUが必要だ。デノイザーはILM、Pixar、Walt Disney Animation Studiosの制作データで学習しており、今回のアップデートでは新たな学習データセットも導入された。既存のOptiXデノイザーは削除された。"
+        },
+        {
+          "t": "p",
+          "x": "Stylized Looksには絵画的なにじみを加える新ツールが加わり、RenderManはApple Siliconでネイティブ動作するようになった。新しい永続ライセンスとノードロック型フローティングライセンスは12か月の保守込みで$845だ。無償の非商用版もある。"
+        }
+      ]
+    },
+    "movies/mifa-annecy-ai-thinktank-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Annecy国際アニメーション映画祭のマーケットであるMifaが、初の「AI & Animation Think Tank」の報告書を公表した。6月のワーキングセッションでは、22か国の専門家49人が、アニメーションビジネスにとってAIが何を意味するかを議論した。これはEUのCreative Europe MEDIAプログラムの支援を受けるMifa 360の下での三年サイクルのワークショップの幕開けで、AIとアニメーションに関する欧州白書の作成を目指す。次回のセッションは2027年6月14日だ。"
+        },
+        {
+          "t": "p",
+          "x": "経済のテーブルでは、AIが自動的に制作を安くするという考えに異論が出た。「高くつくのはコントロールだ」とある参加者は語った。AIは制作の「最初の85%」のコスト削減に役立つが、最後の15%には依然として多大な労力がかかる。フランスのCNCは現在、公的資金を求める制作会社に対し、使用予定の生成AIツールの開示を義務づけている。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+        },
+        {
+          "t": "p",
+          "x": "分断はすべてのテーブルで話題となり、エントリーレベルの仕事が繰り返し懸念された。あるスタジオは、AIで生成した（AI-generated）短編をピッチしてから二週間以内に四つの作品を売ったという。提案には、作品にどれだけAIが使われたかを示すラベル、来歴の追跡、アニメーションにおけるAIを扱う欧州の観測機関などが含まれた。"
+        },
+        {
+          "t": "p",
+          "x": "AWNは、報告書の発言がすべて匿名であること、また参加者の選び方や白書の執筆者について何も触れていないことを指摘している。"
+        }
+      ]
+    },
+    "movies/indiewire-americans-ai-arts-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+          "cap": "『Artificial』写真提供：Everett Collection"
+        },
+        {
+          "t": "p",
+          "x": "AIで生成された映画が劇場で公開され、David FincherやSteven Soderberghがこの技術を取り入れ、SkydanceのDavid Ellisonのような大物は、映画製作の未来がこうした新しいツールによって形づくられると考えている。だが多くの米国人、とりわけ若い世代は、AIが芸術やエンターテインメント産業にもたらすものに楽観的ではない。"
+        },
+        {
+          "t": "p",
+          "x": "Pew Research Centerの新しい調査によると、二年前、エンターテインメントにおけるAIに否定的な見方をしていた米国人は39%だった。現在、その数字は52%に上昇した。Pewは10月12-18日に全国の成人5,273人を調査した。"
+        },
+        {
+          "t": "p",
+          "x": "AIが芸術に与える影響への否定的な感情は、18〜29歳の米国人で2024年の47%から2026年には69%に増えた。30〜49歳では41%から55%へ、50〜64歳では36%から47%へ、65歳以上の成人では32%から40%へ上昇した。"
+        },
+        {
+          "t": "p",
+          "x": "米国人のおよそ十人に四人（four-in-10）が、AIは将来人類に大きな害をもたらすと考えており、2024年の35%から増えた。また成人の四分の三近くが、AIの進歩は速すぎると考えている。今後二十年でAIが環境を損なうと考える18〜29歳（18- to 29-year-olds）の割合は、27%から74%へと三倍近くになった。"
+        }
+      ]
+    },
+    "movies/thr-doc-roundtable-ai-truth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+        },
+        {
+          "t": "p",
+          "x": "THRのDocumentary Roundtableには、David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus、Lance Oppenheimが集まり、互いの共通点、自らの仕事に潜む倫理的な落とし穴（AIの使用を含む）、そして真実を見つけるためのそれぞれの戦略について語り合った。"
+        },
+        {
+          "t": "p",
+          "x": "GREAVES：「今では人々はAIのせいで、何が本物で何がそうでないのかひどく混乱している。だからドキュメンタリーを見て誰かが話すのを聞けば、ああ、これは一次資料なんだとわかる」"
+        },
+        {
+          "t": "p",
+          "x": "DuVernayはいわゆるKen Burns効果をAIで強化し、GibneyはMuskでAIツールを使ってElon Muskのデジタルアバターを動かした。GIBNEY：「AIについて話すのは難しい。何でも詰め込めるスーツケースのような言葉になってしまったからだ」"
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+          "cap": "Ava DuVernay。撮影：Daniel Prakopcyk"
+        },
+        {
+          "t": "p",
+          "x": "DUVERNAY：「この新しい技術が何をもたらすのか、人々が疑問を抱くのは間違っていない。恐れもあれば、怒りもある」。GARBUS：「問題は、現実を操作していて、それが観客に見えないときだ」。GreavesはAIを使って父親の手書き文字を画面上に再現し、父親自身の声で読み上げさせた。"
+        }
+      ]
+    },
+    "movies/netshort-black-cat-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+          "cap": "My Boyfriend Is a Black Cat"
+        },
+        {
+          "t": "p",
+          "x": "シンガポールで企画され、生成AIで制作された韓国語のロマンティック・ファンタジー・コメディ『My Boyfriend Is a Black Cat』が、2027年1月にマイクロドラマ配信プラットフォームNetShortで世界に向けて公開される。シンガポールのAsia TV Forum & MarketのAIコンテンツゾーン「AIGCXCHANGE @ ATF」で発表された。"
+        },
+        {
+          "t": "p",
+          "x": "同作は、このゾーンで発表された五つの協業の一つだ。最大の目玉はMO2 MediaとTVD Asiaの提携で、来年インドネシア市場向けにAIで制作した（AI-made）縦型ドラマを最大1,000本制作する計画である。"
+        },
+        {
+          "t": "p",
+          "x": "シリーズは50話を超え、各話は約90秒から二分ほど。August Picturesが映画監督Gavin Limの主導するAIストーリー・インキュベーション・ワークショップで構想を練り、MO2 Mediaが自社のAIプラットフォームで制作を担った。生成AIはビジュアル開発、キャラクターとシーンのデザイン、映像生成、韓国語の音声に使われた。制作側によれば、創作上の判断は人間の脚本家、監督、編集者が下したという。"
+        },
+        {
+          "t": "p",
+          "x": "2024年9月に始まったNetShortは170以上の国で展開している。10月には「Overseas AI Drama Top 100」に54作品が入り、どのプラットフォームよりも多かった。"
+        },
+        {
+          "t": "p",
+          "x": "「AIは映画やテレビを作る人々に取って代わるものではない。彼らを再配置するのだ」と、YoyWow Space CEOのEdmund Ooiは語った。"
+        }
+      ]
     }
   }
 }

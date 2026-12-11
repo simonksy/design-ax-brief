@@ -414,6 +414,140 @@
           "x": "Debug session context：将正在运行的调试会话或已暂停的调试器项目附加到聊天中，智能体即可协助诊断缺陷，无需你手动复制运行时细节。附件会捕获会话状态、调用栈、断点、监视表达式、已加载变量和最近 Debug Console 输出的某一时刻快照，但不会让智能体实时控制调试器。VS Code 现在还支持 SHA-256 Git 仓库。"
         }
       ]
+    },
+    "develop/android-compose-agent-migration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+        },
+        {
+          "t": "p",
+          "x": "Jetpack Compose是当今构建Android UI的方式。排名前1,000的应用中有超过72%在生产环境中使用它。Android Studio Rabbit 3现已提供的Views to Compose迁移功能，运行在你选择的AI编码智能体上，例如Antigravity、Claude或Codex。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
+          "cap": "Android Studio中的Views to Compose迁移。"
+        },
+        {
+          "t": "p",
+          "x": "右键点击布局XML文件并选择Migrate to Compose，或选择Code > Migrate Project to Compose：智能体会梳理你的布局，制定按优先级排序的路线图，并建议从何处入手。布局会变成@Composable函数，主题和样式映射到你的Compose主题，现有测试会被调整而非删除。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
+          "cap": "智能体如何将迁移后的界面与原界面比对。"
+        },
+        {
+          "t": "p",
+          "x": "智能体会比较迁移前后的截图；Android Studio把比较结果记录在可视化审核报告中。如果界面仍不一致，智能体会说明差异所在，而不是报告迁移已完成。"
+        },
+        {
+          "t": "p",
+          "x": "智能体会编写迁移计划，并在修改代码前等待你的批准。你可以把Compose界面置于功能开关之后，同时保留XML布局作为后备。"
+        }
+      ]
+    },
+    "develop/github-desktop-4-copilot-commits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+        },
+        {
+          "t": "p",
+          "x": "GitHub Desktop 4.0正式推出，提交方式迎来两项重大变化：每个账户拥有各自的提交身份，GitHub Copilot会替你把改动归入聚焦的提交。"
+        },
+        {
+          "t": "p",
+          "x": "此前，仓库指定的账户决定Desktop如何登录，但提交仍使用Git配置中的姓名和邮箱，因此工作仓库中的提交可能带上你的个人邮箱，反之亦然。在GitHub Desktop 4.0中，你可以为每个账户设置提交姓名和邮箱，在Accounts设置中选择哪些仓库使用某个账户，在新建仓库时选择账户，并可选择与外部Git应用共享这些身份。"
+        },
+        {
+          "t": "p",
+          "x": "此前Copilot一次只能为一个提交撰写提交信息。借助Copilot-assisted commits，你只需选择要包含的改动，Copilot就会为你规划、拆分并创建提交，每个提交都聚焦明确并附有各自生成的信息。Git操作仍由你掌控，出现问题时也可以恢复。"
+        },
+        {
+          "t": "p",
+          "x": "所有GitHub Copilot方案的用户均可使用Copilot-assisted commits。GitHub Desktop可免费下载和使用，Copilot-powered功能需要GitHub Copilot访问权限。"
+        }
+      ]
+    },
+    "develop/goland-debugger-agent-skill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+        },
+        {
+          "t": "p",
+          "x": "你的某个Go测试开始失败了。借助GoLand的goland-debugger技能，你可以让AI智能体去排查。它可以暂停执行、检查变量，并追踪导致失败的调用。"
+        },
+        {
+          "t": "video",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "调试器工具负责设置断点或读取变量等单个动作；技能则指导智能体如何把这些动作组合成一次排查。它在调试器会话中运行场景，而不是借助print语句或静态分析；它在启动前设置断点，并在暂停时读取局部变量和调用栈。在修改任何代码之前，它必须找到第一个错误的状态变化，并报告观察到的值及其确切的源码位置。"
+        },
+        {
+          "t": "p",
+          "x": "在示例项目中，totalCents(10000, 1000)本应返回9000，却返回了10000：total := total - discount遮蔽了外层的total。请使用GoLand 2026.3.1或更高版本，在Settings | AI | Skills中启用goland-debugger，并使用支持技能的智能体，例如Claude Code、Codex或Junie。"
+        }
+      ]
+    },
+    "develop/ox-agents-postquantum-tls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "OX Security的研究显示，AI编码智能体正在把易受量子攻击的密码学引入新应用，有时还会移除默认已启用的抗量子保护。"
+        },
+        {
+          "t": "p",
+          "x": "该公司使用四个Anthropic模型，通过Claude Code 2.1.337运行了30项开发任务。在被要求加固TLS设置时，智能体有时会用手写列表替换运行时内置的密钥交换列表。在56次运行中有17次，即30%，这些列表遗漏了抗量子密钥交换。"
+        },
+        {
+          "t": "p",
+          "x": "在一次Node.js运行中，Claude Opus 5.5将ecdhCurve设为\"X25519:prime256v1:secp384r1\"。Siman Tov Bustan表示：\"这删除了8个默认组中的5个，其中包括唯一的抗量子组X25519MLKEM768。\""
+        },
+        {
+          "t": "p",
+          "x": "在编写新的加密代码时，智能体在64次运行中有43次，即67%，只使用了经典方法。当任务说明数据需要长期保密时，20次运行中有18次（90%）使用了抗量子密码学。"
+        },
+        {
+          "t": "p",
+          "x": "分析师Rahul Karne表示：\"diff中没有删除那项保护的行，因为它来自运行时默认设置。\"OX表示，该研究只使用了一个编码智能体，每个任务和模型各运行一次。"
+        }
+      ]
+    },
+    "develop/copilot-programmatic-toolcalls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "现在可以在GitHub Copilot CLI、GitHub Copilot app和Copilot SDK中选择开启程序化工具调用，该功能以公开预览形式提供。"
+        },
+        {
+          "t": "p",
+          "x": "模型不必在每次单独调用工具后都回到模型本身，而是可以编写一段简短的JavaScript程序，由Copilot通过run_program工具运行，用来串联相互依赖的调用、遍历条目、过滤大量输出，并只返回最终结果。与模型往返的次数减少，意味着多步骤任务更快、上下文窗口中的干扰更少，可预测工作流的token开销也更低。"
+        },
+        {
+          "t": "p",
+          "x": "工作原理：程序在Copilot运行时内置的受限JavaScript环境中本地运行，在Copilot现有工具之外无法直接访问文件系统、网络或shell。每个程序及其发起的每次工具调用，仍会经过平常的权限提示、钩子和沙箱设置。"
+        },
+        {
+          "t": "p",
+          "x": "如何开启：公开预览期间，程序化工具调用默认关闭。GitHub Copilot CLI（v1.0.123+）：运行/settings programmaticToolCalling on（或在/settings的Behavior下切换programmaticToolCalling），然后重启Copilot CLI。GitHub Copilot app（v1.7.0+）：在Settings → Experimental下启用Programmatic tool calling（适用于新会话）。Copilot SDK（v2.0.11+）：在会话选项中将tools.programmaticToolCalling.enabled设为true。"
+        },
+        {
+          "t": "p",
+          "x": "适用范围：程序化工具调用以公开预览形式面向所有GitHub Copilot方案提供，默认关闭。在Copilot Business和Copilot Enterprise中，访问权限遵循组织现有的Copilot策略。"
+        }
+      ]
     }
   }
 }

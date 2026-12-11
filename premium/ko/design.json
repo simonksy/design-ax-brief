@@ -21847,6 +21847,158 @@
           "x": "2017년형 Mazda CX-5 작업에는 에이전트 넷으로 꾸린 네 팀이 붙어 메시지 보드로 설계를 주고받았다. 스포일러·리어 코너·노즈·휠을 결합한 설계는 항력이 9.3% 낮다는 추정이 나왔다. Astra가 DrivAerML 데이터셋으로 만든 대리 모델은 차량 400대에서 항력 오차가 0.95%까지 낮아졌다. 이 모델로 네 시간 동안 1,200건이 넘는 설계 시도를 훑어 항력 8% 감소를 예측했다."
         }
       ]
+    },
+    "design/qwen-svg-code-scenes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "이미지, 애니메이션, 자막, 목소리가 브라우저 어디서나 재생되는 파일 하나에 다 들어간다. 알리바바(Alibaba) Qwen 팀이 짧은 만화 장면을 통째로 코드로 짜는 AI 모델을 내놨다. Qwen-SVG는 텍스트와 이미지, 영상, 소리를 잠재 공간이 아니라 코드로 표현한다. 그래서 요소 하나하나를 직접 고칠 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+          "cap": "Qwen-SVG가 사진을 벡터 그래픽으로 바꾼 모습. | 이미지: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "모델은 패스와 기본 도형으로 사물을 그린다. 빛과 그림자, 재질은 그라디언트로 나타내고 사물과 그 부분은 이름 붙인 그룹으로 묶는다. 실내와 거리 풍경, 정물을 그리고 사진을 벡터 그래픽으로 바꾼다. 움직임은 SVG 애니메이션이나 CSS 키프레임으로 만든다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+          "cap": "사진 열다섯 장과 그 SVG 재구성 결과. | 이미지: Qwen"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+          "cap": "나비의 움직임은 코드에서 몇몇 시점만 지정한다. | 이미지: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "일반 텍스트는 텍스트 요소에 그대로 남아 편집할 수 있고 서예 글씨는 SVG 패스로 따낸다. 소리는 팀이 따로 만든 CodeAudio가 맡는다. CodeAudio는 오디오를 서로 겹치는 짧은 구간으로 나눈 뒤 변형 이산 코사인 변환(MDCT)으로 구간마다 코사인파의 합을 구한다. 샘플이 73,000개 남짓인 음성 클립도 코드 107줄이면 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+          "cap": "CodeAudio는 각 구간을 코드 한 줄로 저장한다. | 이미지: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "보고서는 아홉 가지 작업을 다룬다. 팀은 아직 벤치마크도, 모델 가중치도 내놓지 않았다. 기반 모델과 학습 데이터, 모델 크기도 밝히지 않았다."
+        }
+      ]
+    },
+    "design/tango-node-prototyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+        },
+        {
+          "t": "p",
+          "x": "애덤 프레슨(Adam Presson)이 맥용 오픈소스 디자인 도구 ‘탱고(Tango)’를 공개했습니다. 화면에 놓은 카드와 버튼, 탭 동작과 애니메이션을 각각 ‘패치’라는 단위로 다룹니다. 패치 사이를 선으로 연결하면 어떤 입력이 화면의 어느 부분을 바꿀지 정할 수 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "카드를 눌렀을 때 펼쳐지는 동작이 한 예입니다. 탭을 카드의 상태에 연결하고 바뀐 상태를 스프링 애니메이션에 연결합니다. 스프링의 출력은 카드의 크기와 위치, 모서리 곡률에 이어집니다. 디자이너가 스프링 값을 조절하면 옆에 열린 뷰어에서 카드가 얼마나 빠르게 펼쳐지고 어디에서 멈추는지 곧바로 시험할 수 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "같은 화면을 AI 에이전트와 나눠 편집할 수도 있습니다. 말로 변경을 요청해 여러 시안을 나란히 만든 뒤 원하는 안을 골라 캔버스에서 손봅니다. 탱고는 MCP를 통해 클로드 코드와 코덱스에서도 실행 중인 프로토타입을 만들고 테스트할 수 있도록 했습니다."
+        },
+        {
+          "t": "p",
+          "x": "아이폰용 플레이어를 맥과 연결하면 편집 중인 화면이 실제 기기에서도 열립니다. 맥에서 수정할 때마다 아이폰에도 변경 사항이 반영됩니다. 맥용 앱과 소스 코드는 제작자의 깃허브에 공개됐으며 앱 실행에는 macOS 27이 필요합니다."
+        },
+        {
+          "t": "video",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/hp-zbook-fusion-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+          "cap": "HP Z2 Mini G3a와 HP ZBook Ultra G3a"
+        },
+        {
+          "t": "p",
+          "x": "HP Z2 Mini G3a와 14인치 HP ZBook Ultra G3a는 GPU에 최대 160 GB를 할당해 CAD와 LLMs, MCP 서버를 한 기기에서 돌린다. HP는 새 폼팩터 두 종에 AMD Ryzen AI Max PRO 400 시리즈 프로세서를 넣었다. 겨냥한 쪽은 클라우드 AI 비용을 줄이고 데이터와 워크플로를 더 직접 쥐려는 엔지니어링·건축·제품 디자인 기업이다."
+        },
+        {
+          "t": "p",
+          "x": "새 워크스테이션은 9월에 나온 16인치 HP ZBook Ultra G3a와 같은 라인업에 들어간다. 통합 메모리는 최대 192 GB이고 그중 최대 160 GB를 GPU에 쓸 수 있다. 현행 G1a 모델의 128 GB(GPU에 96 GB)보다 늘었다. HP에 따르면 최대 3000억 개 파라미터의 AI 모델도 로컬에서 돌릴 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Perplexity Computer가 기본으로 깔려 나온다. Autodesk Fusion 사용자는 Autodesk의 MCP 커넥터와 HP 전용 스킬(HP-exclusive Skills) 세트로 AI 기반(AI-powered) 워크플로를 쓸 수 있다. HP의 크리스티나 길(Christina Gill)은 “숙련된 전문가에게는 부품 번호나 재질 누락, 이름 오류가 있는지 구성 요소를 점검하는 것 같은 반복 작업을 맡길 수 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "보도진 브리핑에서 HP는 G3a 워크스테이션 한 대로 Autodesk Fusion과 Nemotron 3.5 Bolt 74B LLM, MCP 서버를 함께 돌려 보였다. 2D 스케치를 편집 가능한 3D 모델로 바꾸는 작업, 자연어 프롬프트로 기존 설계를 고치는 작업, 완전히 새로운 3D 모델을 만드는 작업까지 차례로 보여줬다."
+        }
+      ]
+    },
+    "design/zeroheight-breaking-changes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "색상 변수에 브레이킹 체인지를 배포해야 했을 때 팀은 수정 사항을 전하는 과정에서 무엇이 LLM의 몫이고 무엇이 아닌지 알게 됐다. 브레이킹 체인지는 양날의 검이다. 속성 이름을 바꾸거나 슬롯으로 업그레이드하는 것처럼 좋은 개선도 사용자의 워크플로와 오버라이드를 깨뜨릴 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+          "cap": "라이브러리 파일의 게시 내용을 보여주는 Figma 대화창."
+        },
+        {
+          "t": "p",
+          "x": "새 브랜드가 세 강조 색상 변수에 자연스럽게 자리 잡았던 “Light, Mid, Dark” 패턴을 깨면서 대비가 낮아졌다. 팀은 이 패턴을 규칙으로 굳혔다. 그러자 새 브랜드의 색상 값을 뒤섞어야 했다. 시스템 쪽에선 사소한 일이어도 그 브랜드 디자이너에겐 골칫거리가 될 수 있었다."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+          "cap": "세 브랜드에 걸친 세 가지 강조 색상을 보여주는 Figma 변수 대화창."
+        },
+        {
+          "t": "p",
+          "x": "패커드(Packard)는 처음에 Figma 앱 내 AI용 스킬 파일을 제안했다. 테크 리드는 결과가 결정론적이라는 점을 짚었다. 플러그인은 실행할 때마다 똑같은 결과를 내지만 LLM은 그렇지 못하다. 토큰을 제대로 쓰려면 플러그인 자체를 바이브 코딩하는 편이 나았다. Claude가 JSON 색상 매핑을 만들었고, Figma의 AI와 다섯 번에서 10번가량 주고받자 쓸 만한 플러그인이 나왔다."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+          "cap": "새로 만든 Figma 플러그인의 목업. 변수 색상을 다시 매핑한다."
+        },
+        {
+          "t": "p",
+          "x": "출시 당일 한 사용자가 색이 두 가지 이상인 텍스트 노드를 플러그인이 놓친다는 걸 찾아냈다. 테크 리드가 이를 고쳤고 플러그인은 사내에 게시됐다. Figma 분석 자료에는 “열 번 사용됨”이라고만 나온다. 얻은 교훈은 이렇다. 플러그인 코드는 GitHub에 두고 사내 플러그인을 게시하며, 그 작업이 정말 LLM에 맞는 일인지 늘 따져 봐야 한다."
+        }
+      ]
+    },
+    "design/figma-agent-prototyping": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "fGh48uaLH3k"
+        },
+        {
+          "t": "p",
+          "x": "이제 Figma 에이전트로 프로토타입을 만들 수 있다. 프로토타입 전환에는 이징과 타이밍 변수를 걸고, 모션 프레임과 인스턴스는 자동 재생과 반복을 설정한다."
+        },
+        {
+          "t": "p",
+          "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
+        }
+      ]
     }
   }
 }

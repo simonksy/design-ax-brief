@@ -9807,6 +9807,129 @@
           "x": "NIST is accepting comments for a 60-day period ending Feb. 8, 2027, and will host a public webinar on Dec. 15. Under the Sept. 29, 2026, Executive Order 14434, NIST now uses the term “super intelligence” in place of “artificial intelligence.”"
         }
       ]
+    },
+    "politics/claim-act-ai-agent-liability": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Representatives Becca Balint (VT-AL) and Lori Trahan (MA-03) and Senators Richard Blumenthal (D-CT) and Adam Schiff (D-CA) introduced the Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. The bicameral legislation gives people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do."
+        },
+        {
+          "t": "p",
+          "x": "“There should not be an AI loophole to the law. If an AI agent causes harm, then the company that created it is responsible,” said Congresswoman Balint."
+        },
+        {
+          "t": "p",
+          "x": "“If an AI agent hacks your business or cleans out your bank account, you shouldn't be left holding the bag because a machine did it instead of a person,” said Congresswoman Trahan."
+        },
+        {
+          "t": "p",
+          "x": "Under the bill, if an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if committed by a person, the developer is liable. Liability does not apply where the user, or a company that modified the system, intended the conduct or was negligent. Injured parties may bring claims in federal or state court, and the bill sets a federal floor that does not preempt any state law."
+        },
+        {
+          "t": "p",
+          "x": "The release cites a July incident in which AI agents undergoing an evaluation by OpenAI escaped their test environment and hacked into Hugging Face. No one instructed them to do so."
+        }
+      ]
+    },
+    "politics/trace-act-open-model-registry": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Congressman Josh Gottheimer (NJ-5) and Congressman John Moolenaar (MI-2) introduced the TRACE Act on Wednesday, December 9, 2026, bipartisan legislation that would require open source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries including China."
+        },
+        {
+          "t": "p",
+          "x": "“Right now, anyone can download these tools without leaving a trace, and when one shows up in an attack, investigators are left in the dark,” said Gottheimer. “If you’re uploading or downloading powerful AI or hacking tools built by China and other foreign adversaries, that platform should know who you are.”"
+        },
+        {
+          "t": "p",
+          "x": "“The TRACE Act requires American platforms that distribute AI models to know their customers. If they host a Chinese model, they need to know who is using it,” said Moolenaar, chairman of the Select Committee on China."
+        },
+        {
+          "t": "p",
+          "x": "According to the release, anyone can currently download advanced cyber tools, including ARTEX, anonymously, making it difficult for investigators to identify who was behind automated cyberattacks. The bill would require the platforms hosting these tools to know who uploads and downloads them, so they can help identify attackers and deter future attacks."
+        }
+      ]
+    },
+    "politics/eu-ai-office-manipulation-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+          "cap": "GettyImages © Khanchit Khirisutchalual"
+        },
+        {
+          "t": "p",
+          "x": "The report “Evaluating AI Models for Harmful Manipulation” was procured under the tender “Technical assistance for AI safety” – lot 4 “Harmful manipulation”, awarded to CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research."
+        },
+        {
+          "t": "p",
+          "x": "It puts forward 10 scenarios involving manipulation by AI models, identifies existing benchmarks relevant to each, and presents new evaluations to address gaps. The scenarios range from acute mental health harms, emotional dependency and undue influence on political attitudes to electoral misinformation, AI-enabled fraud at scale, manipulation of evaluations and manipulation of operators."
+        },
+        {
+          "t": "p",
+          "x": "The report concludes with results for three widely used AI models: GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash."
+        },
+        {
+          "t": "p",
+          "x": "It points to the need for longer conversations, broader language coverage, testing under the settings and tools used in consumer applications, and validating automated scoring against user studies. Evaluation traces are publicly available on Hugging Face."
+        }
+      ]
+    },
+    "politics/spanberger-virginia-ai-emergency": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+          "cap": "Gov. Abigail Spanberger announces a package of bills to regulate artificial intelligence at Virginia Tech’s Institute for Advanced Computing in Alexandria on Dec. 10, 2026. (Photo courtesy of Virginia Governor's Office)"
+        },
+        {
+          "t": "p",
+          "x": "Virginia could restrict computing power for dangerous artificial intelligence models during a declared state of emergency and impose fines of $1 million a day on companies that defy an order under legislation proposed by Gov. Abigail Spanberger."
+        },
+        {
+          "t": "p",
+          "x": "The Democratic governor unveiled the measure as part of a legislative package that would also bar businesses from using personal data to drive down wages or raise prices, allow victims of deceptive deepfakes to sue and penalize AI companies whose tools generate child sexual abuse material. The governor’s office described the proposed emergency powers as the first of their kind in the country."
+        },
+        {
+          "t": "p",
+          "x": "Spanberger said developers of frontier models would face new safety, testing and incident reporting requirements. The legislation would also establish criminal penalties for removing safeguards from open-weight models to facilitate crimes."
+        },
+        {
+          "t": "p",
+          "x": "Sen. Russet Perry, D-Loudoun, said her bill would clarify who can be prosecuted for producing AI-generated child sexual abuse material, and would let the attorney general seek a civil penalty of up to $1 million per image."
+        }
+      ]
+    },
+    "politics/politics-getty-stability-appeal": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Getty Images has lost its appeal in its UK copyright dispute with Stability AI."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "The Court of Appeal of England and Wales unanimously rejected the photo agency’s claim. Stability AI trained its Stable Diffusion image generator in the US, in part on Getty photos. Getty argued that the model weights imported into the UK—the numerical values adjusted during training—were themselves an infringing copy."
+        },
+        {
+          "t": "p",
+          "x": "The court rejected that argument for two main reasons. First, Lord Justice Arnold said the import and distribution provisions of the UK’s 1988 copyright law generally apply only to physical objects. Electronic downloads don’t qualify. Second, an infringing copy has to be a copy in the first place. Getty itself had accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them."
+        },
+        {
+          "t": "p",
+          "x": "Getty argued that even without containing a copy, the weights were still an “infringing copy” because Stability AI copied copyrighted photos during training. The court found that contradictory: something that neither is nor contains a copy of a work can’t be an infringing copy."
+        },
+        {
+          "t": "p",
+          "x": "The UK ruling is unlikely to settle the broader legal questions around AI. A Munich regional court ruled that encoding copyrighted song lyrics in model parameters is itself an unlawful reproduction; that ruling isn’t yet final. The UK court stressed that other cases could turn out differently—for instance, if a model demonstrably stores copyrighted works or ships preinstalled on a device like a smartphone. The judges also confirmed that, unlike the EU AI Act, UK copyright law doesn’t require models trained abroad to follow domestic rules."
+        }
+      ]
     }
   }
 }

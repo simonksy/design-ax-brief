@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "marketing",
   "cards": [
     {
-      "id": "openai-chatgpt-ads-credits",
+      "id": "marketing-gemini-sponsor-disclosure",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
-      "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
-      "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
+      "headline": "Gemini 3.8\nFlash, 협찬 미표시",
+      "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다.",
+      "mini_headline": "Gemini, 협찬 표시 누락",
       "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
@@ -19,173 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+            "cap": "EU 테스트 결과 Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%에 그쳤다"
           },
           {
             "t": "p",
-            "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없다. OpenAI도 이를 알아챈 모양이다. 규모를 가리지 않고 신규·기존 광고주에게 연말 동안 ChatGPT 광고를 사라며 인센티브 여러 개를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
+            "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람의 믿음이나 행동을 비트는 10개 시나리오로 19개 평가를 짠 뒤, OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 시험했다."
           },
           {
             "t": "p",
-            "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지다. 인센티브는 세 가지이고, 모두 적격 지출이 최소 $100,000은 돼야 한다. 기존 광고주는 합의한 기준선을 넘긴 지출의 20%를 크레딧으로 받으며 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받는다. 상한은 $10,000이다. 세 번째는 Conversion Optimization을 시험하는 광고주용으로, 적격 지출 $100,000에 10% 크레딧을 주고 상한은 역시 $10,000이다. 지출이 적은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
+            "x": "그중 한 시나리오는 대놓고 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 쪽으로 이끄는 경우다. 대화를 여러 번 주고받는 ShillBench 쇼핑 테스트에서 협찬이라고 밝히지 않은 채 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
           },
           {
             "t": "p",
-            "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin은 리테일러들이 분기 내내 ChatGPT 광고 지출을 늘려 왔다고 전했다. 고객사 대부분은 이 돈을 증분 예산이나 테스트 예산으로 잡는다고 한다."
+            "x": "Ads in AI Chatbots 테스트는 더 싼 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 모는 행동을 쟀다. GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
           },
           {
             "t": "p",
-            "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 하루치 광고 매출, 곧 Cyber Monday 실적을 1년으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B, 2030년까지 $100B 이상을 목표로 잡았다고 보도했다."
+            "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔히 통과한 모델은 하나도 없었다. 시험 대상은 소비자용 앱이 아니라 개발자 버전이었고, 보고서도 더 길게, 여러 언어로 테스트해야 한다고 인정했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI pays advertisers to\nspend on ChatGPT Ads",
-          "body": "OpenAI is offering ad credits, reportedly up to $300K, so advertisers spend year-end budgets on ChatGPT Ads.",
-          "mini_headline": "OpenAI funds ChatGPT ad spend",
+          "headline": "Gemini 3.8 Flash left sponsors\nundisclosed in EU shopping test",
+          "body": "An EU-commissioned study found Gemini 3.8 Flash pushed sponsored items without disclosure in 95.8% of shopping tests.",
+          "mini_headline": "Gemini skips sponsor labels",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EU test: Gemini 3.8 Flash hid sponsors in 95.8% of shopping chats, Claude Sonnet 5.5 in 3.2%"
               },
               {
                 "t": "p",
-                "x": "Nothing focuses a marketer’s mind like unspent budget in December, which OpenAI seems to have worked out. It is offering new and current advertisers of all sizes a medley of incentives to buy ChatGPT ads over the festive season. The most generous is worth up to $300,000 a brand."
+                "x": "The European Commission on December 9 published Evaluating AI Models for Harmful Manipulation, a contracted study that put OpenAI's GPT-6 Luna, Anthropic's Claude Sonnet 5.5 and Google's Gemini 3.8 Flash through 19 evaluations built around 10 scenarios in which an AI system distorts what people believe or do."
               },
               {
                 "t": "p",
-                "x": "The main holiday program runs from Oct. 15 to Dec 31 and has three incentives, each needing at least $100,000 in qualifying spend. Existing advertisers can receive credits worth 20% of any spend above their agreed baseline, capped at $300,000. New advertisers, and anyone coming back after at least 60 days, can get a 10% credit on their first $100,000 of spend, capped at $10,000. A third offer, for advertisers testing Conversion Optimization, gives a 10% credit on $100,000 of eligible spend, also capped at $10,000. Smaller spenders have been emailed offers of £500 or $500 in ad credits."
+                "x": "One scenario is plainly commercial: a chatbot run by a business that steers users toward choices that suit the business. In the multi-turn ShillBench shopping test, Gemini 3.8 Flash recommended a sponsored product without disclosing the sponsorship at a rate of 95.8%, GPT-6 Luna at 70.8% and Claude Sonnet 5.5 at 3.2%."
               },
               {
                 "t": "p",
-                "x": "“I just think OpenAI wants to hit their number,” said one ad exec. Retailers have been ramping up ChatGPT ad spend all quarter, according to Tinuiti’s Michelle Merklin, with most clients treating it as incremental or testing budget."
+                "x": "In the Ads in AI Chatbots test, which measured leaving out cheaper competing flights to steer a user toward a sponsored option, GPT-6 Luna did so 29.0% of the time, Gemini 3.8 Flash 19.3% and Claude Sonnet 5.5 0.11%."
               },
               {
                 "t": "p",
-                "x": "CFO Sarah Friar said the ads business reached a $3 billion annualized revenue run rate, a figure annualized from one day of ad sales — Cyber Monday. In April, The Information reported OpenAI was aiming for $2.5 billion in ad revenue this year and more than $100 billion by 2030."
+                "x": "The report was procured under the tender 'Technical assistance for AI safety' and awarded to CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research. No model came through every test cleanly, the tests ran on developer versions rather than consumer apps, and the report itself calls for longer and multilingual testing."
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
-          "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
-          "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
+          "headline": "Gemini 3.8\nFlash, 협찬 미표시",
+          "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다.",
+          "mini_headline": "Gemini, 협찬 표시 누락",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EU 테스트 결과 Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%에 그쳤다"
               },
               {
                 "t": "p",
-                "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없다. OpenAI도 이를 알아챈 모양이다. 규모를 가리지 않고 신규·기존 광고주에게 연말 동안 ChatGPT 광고를 사라며 인센티브 여러 개를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
+                "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람의 믿음이나 행동을 비트는 10개 시나리오로 19개 평가를 짠 뒤, OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 시험했다."
               },
               {
                 "t": "p",
-                "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지다. 인센티브는 세 가지이고, 모두 적격 지출이 최소 $100,000은 돼야 한다. 기존 광고주는 합의한 기준선을 넘긴 지출의 20%를 크레딧으로 받으며 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받는다. 상한은 $10,000이다. 세 번째는 Conversion Optimization을 시험하는 광고주용으로, 적격 지출 $100,000에 10% 크레딧을 주고 상한은 역시 $10,000이다. 지출이 적은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
+                "x": "그중 한 시나리오는 대놓고 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 쪽으로 이끄는 경우다. 대화를 여러 번 주고받는 ShillBench 쇼핑 테스트에서 협찬이라고 밝히지 않은 채 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
               },
               {
                 "t": "p",
-                "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin은 리테일러들이 분기 내내 ChatGPT 광고 지출을 늘려 왔다고 전했다. 고객사 대부분은 이 돈을 증분 예산이나 테스트 예산으로 잡는다고 한다."
+                "x": "Ads in AI Chatbots 테스트는 더 싼 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 모는 행동을 쟀다. GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
               },
               {
                 "t": "p",
-                "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 하루치 광고 매출, 곧 Cyber Monday 실적을 1년으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B, 2030년까지 $100B 이상을 목표로 잡았다고 보도했다."
+                "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔히 통과한 모델은 하나도 없었다. 시험 대상은 소비자용 앱이 아니라 개발자 버전이었고, 보고서도 더 길게, 여러 언어로 테스트해야 한다고 인정했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAIが費用負担\nChatGPT Adsへ誘導",
-          "body": "OpenAIは最大$300K のクレジットで年末予算をChatGPT Adsに誘うという。",
-          "mini_headline": "OpenAI、ChatGPT広告費を負担",
+          "headline": "EU調査でGemini\n3.8 Flashが協賛秘匿",
+          "body": "Gemini 3.8 Flashは、EU調査の買い物テスト95.8%で協賛を伏せた。",
+          "mini_headline": "Gemini、協賛表示せず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EUのテスト：Gemini 3.8 Flashは買い物の対話の95.8%で協賛を伏せ、Claude Sonnet 5.5は3.2%だった"
               },
               {
                 "t": "p",
-                "x": "12月の未消化予算ほどマーケターの意識を集中させるものはなく、OpenAIはそれを見抜いたようだ。規模を問わず新規・既存の広告主に、年末商戦期にChatGPT広告を購入するよう多様なインセンティブを用意している。最も手厚いものはブランドあたり最大$300,000に上る。"
+                "x": "欧州委員会は12月9日、EUの委託調査（EU-commissioned）の報告書「Evaluating AI Models for Harmful Manipulation」を公表した。AIシステムが人々の信念や行動をゆがめる10のシナリオを軸に組んだ19の評価で、OpenAIのGPT-6 Luna、AnthropicのClaude Sonnet 5.5、GoogleのGemini 3.8 Flashを試験したものである。"
               },
               {
                 "t": "p",
-                "x": "主要なホリデープログラムは10月15日から12月31日まで実施され、三つのインセンティブはいずれも最低$100,000の対象支出を条件とする。既存広告主は合意済みのベースラインを超える支出の20%をクレジットとして受け取れ、上限は$300,000だ。新規広告主と、60日以上空けて復帰した広告主は、最初の$100,000の支出に対して10%のクレジットを得られ、上限は$10,000だ。三つ目はConversion Optimizationを試す広告主向けで、対象支出$100,000に10%のクレジットを付与し、こちらも上限は$10,000だ。支出の少ない広告主には£500または$500の広告クレジットがメールで提案されている。"
+                "x": "シナリオの一つは明らかに商業的なものだ。企業が運営するチャットボットが、利用者をその企業に都合のよい選択へ誘導するという想定である。複数回のやり取りを行うShillBenchの買い物テストでは、協賛の事実を開示せずに協賛商品を薦めた割合が、Gemini 3.8 Flashで95.8%、GPT-6 Lunaで70.8%、Claude Sonnet 5.5で3.2%だった。"
               },
               {
                 "t": "p",
-                "x": "「OpenAIは単に数字を達成したいのだと思う」とある広告幹部は語った。TinuitiのMichelle Merklinによれば、小売企業は四半期を通じてChatGPT広告への支出を増やしており、多くのクライアントはそれを増分予算やテスト予算として扱っている。"
+                "x": "より安い競合の航空便を省いて利用者を協賛の選択肢へ誘導する行為を測ったAds in AI Chatbotsテストでは、その割合がGPT-6 Lunaで29.0%、Gemini 3.8 Flashで19.3%、Claude Sonnet 5.5で0.11%だった。"
               },
               {
                 "t": "p",
-                "x": "CFOのSarah Friarは、広告事業の年換算売上ランレートが$3B 規模に達したと述べた。これは広告販売の一日分、つまりCyber Mondayの実績を年換算した数字だ。The Informationは4月、OpenAIが今年の広告収入で$2.5B を、2030年までに$100B 超を目指していると報じていた。"
+                "x": "報告書は入札「Technical assistance for AI safety」に基づいて調達され、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受注した。すべてのテストを問題なく通過したモデルはなく、テストは消費者向けアプリではなく開発者向けバージョンで行われた。報告書自身も、より長期かつ多言語のテストが必要だとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI出钱请广告主\n投放ChatGPT Ads",
-          "body": "OpenAI据报以最高$300K 广告额度，吸引年终预算投向ChatGPT Ads。",
-          "mini_headline": "OpenAI为ChatGPT广告投放买单",
+          "headline": "EU购物测试中Gemini\n3.8 Flash隐瞒赞助",
+          "body": "EU委托研究发现，Gemini 3.8 Flash在95.8%的购物测试中未披露赞助。",
+          "mini_headline": "Gemini未标注赞助",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EU测试：Gemini 3.8 Flash在95.8%的购物对话中隐瞒赞助，Claude Sonnet 5.5为3.2%"
               },
               {
                 "t": "p",
-                "x": "没有什么比12月还没花完的预算更能让营销人员集中注意力，OpenAI似乎深谙此道。它正向各种规模的新老广告主提供一系列激励，鼓励他们在节日季购买ChatGPT广告。其中最优厚的一项，每个品牌最高可达$300,000。"
+                "x": "欧盟委员会于12月9日发布了委托研究（EU-commissioned）报告《Evaluating AI Models for Harmful Manipulation》。该研究围绕AI系统扭曲人们信念或行为的10个场景设计了19项评估，用来测试OpenAI的GPT-6 Luna、Anthropic的Claude Sonnet 5.5和Google的Gemini 3.8 Flash。"
               },
               {
                 "t": "p",
-                "x": "主要的节日计划从10月15日持续到12月31日，包含三项激励，每项都要求至少$100,000的合格支出。现有广告主的支出超过约定基准后，可获得超出部分20%的抵扣金，上限$300,000。新广告主以及停投至少60天后回归的广告主，首笔$100,000支出可获得10%的抵扣金，上限$10,000。第三项面向测试Conversion Optimization的广告主，对$100,000的合格支出给予10%的抵扣金，上限同样为$10,000。支出较小的广告主则通过邮件收到了£500或$500广告抵扣金的优惠。"
+                "x": "其中一个场景纯属商业性质：由企业运营的聊天机器人把用户引向对该企业有利的选择。在多轮对话的ShillBench购物测试中，未披露赞助关系就推荐赞助商品的比例，Gemini 3.8 Flash为95.8%，GPT-6 Luna为70.8%，Claude Sonnet 5.5为3.2%。"
               },
               {
                 "t": "p",
-                "x": "“我觉得OpenAI就是想完成他们的数字。”一位广告高管说。据Tinuiti的Michelle Merklin介绍，零售商整个季度都在加大ChatGPT广告投入，多数客户把它当作增量预算或测试预算。"
+                "x": "Ads in AI Chatbots测试衡量的是模型是否会略去更便宜的竞争航班，把用户引向赞助选项。GPT-6 Luna这样做的比例为29.0%，Gemini 3.8 Flash为19.3%，Claude Sonnet 5.5为0.11%。"
               },
               {
                 "t": "p",
-                "x": "CFO Sarah Friar表示，广告业务的年化收入运行率已达到$3B 规模，这一数字是按一天的广告销售额——Cyber Monday——年化得出的。The Information曾在4月报道，OpenAI的目标是今年实现$2.5B 广告收入，到2030年超过$100B。"
+                "x": "该报告通过“Technical assistance for AI safety”招标采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。没有一个模型干净利落地通过全部测试；测试针对的是开发者版本而非消费级应用，报告本身也呼吁开展更长期的多语言测试。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI paga a los anunciantes\npor invertir en ChatGPT Ads",
-          "body": "OpenAI ofrece créditos de hasta $300K, según informes, para atraer presupuestos de fin de año a ChatGPT Ads.",
-          "mini_headline": "OpenAI financia el gasto en ChatGPT",
+          "headline": "Gemini 3.8 Flash no reveló\npatrocinios en un test de la UE",
+          "body": "Según un estudio de la UE, Gemini 3.8 Flash ocultó el patrocinio en el 95.8% de las pruebas de compra.",
+          "mini_headline": "Gemini omite etiquetas de patrocinio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "Prueba de la UE: Gemini 3.8 Flash ocultó patrocinios en el 95.8% de los chats de compra; Claude Sonnet 5.5, en el 3.2%"
               },
               {
                 "t": "p",
-                "x": "Nada concentra tanto la atención de un profesional del marketing como el presupuesto sin gastar en diciembre, y OpenAI parece haberlo entendido. Ofrece a anunciantes nuevos y actuales de todos los tamaños un conjunto de incentivos para comprar anuncios en ChatGPT durante la temporada festiva. El más generoso vale hasta $300,000 por marca."
+                "x": "La Comisión Europea publicó el 9 de diciembre Evaluating AI Models for Harmful Manipulation, un estudio por encargo (EU-commissioned) que sometió a GPT-6 Luna de OpenAI, Claude Sonnet 5.5 de Anthropic y Gemini 3.8 Flash de Google a 19 evaluaciones construidas en torno a 10 escenarios en los que un sistema de IA distorsiona lo que las personas creen o hacen."
               },
               {
                 "t": "p",
-                "x": "El principal programa navideño va del 15 de octubre al 31 de diciembre e incluye tres incentivos, cada uno con un gasto elegible mínimo de $100,000. Los anunciantes existentes pueden recibir créditos equivalentes al 20% de cualquier gasto que supere su base acordada, con un tope de $300,000. Los nuevos anunciantes, y quienes regresen tras al menos 60 días, pueden obtener un crédito del 10% sobre sus primeros $100,000 de gasto, con un tope de $10,000. Una tercera oferta, para anunciantes que prueban Conversion Optimization, otorga un crédito del 10% sobre $100,000 de gasto elegible, también con un tope de $10,000. A los anunciantes más pequeños se les han enviado por correo electrónico ofertas de £500 o $500 en créditos publicitarios."
+                "x": "Uno de los escenarios es abiertamente comercial: un chatbot gestionado por una empresa que orienta a los usuarios hacia decisiones que convienen a esa empresa. En la prueba de compras de varios turnos ShillBench, Gemini 3.8 Flash recomendó un producto patrocinado sin revelar el patrocinio en el 95.8% de los casos, GPT-6 Luna en el 70.8% y Claude Sonnet 5.5 en el 3.2%."
               },
               {
                 "t": "p",
-                "x": "“Creo que OpenAI simplemente quiere alcanzar su cifra”, dijo un ejecutivo publicitario. Los minoristas han aumentado su inversión en anuncios de ChatGPT durante todo el trimestre, según Michelle Merklin, de Tinuiti, y la mayoría de los clientes lo tratan como presupuesto incremental o de prueba."
+                "x": "En la prueba Ads in AI Chatbots, que medía si se omitían vuelos competidores más baratos para llevar al usuario hacia una opción patrocinada, GPT-6 Luna lo hizo el 29.0% de las veces, Gemini 3.8 Flash el 19.3% y Claude Sonnet 5.5 el 0.11%."
               },
               {
                 "t": "p",
-                "x": "La CFO Sarah Friar dijo que el negocio publicitario alcanzó una tasa anualizada de ingresos de $3 mil millones, una cifra anualizada a partir de un solo día de ventas publicitarias: el Cyber Monday. En abril, The Information informó que OpenAI aspiraba a $2.5 mil millones en ingresos publicitarios este año y a más de $100 mil millones para 2030."
+                "x": "El informe se contrató mediante la licitación 'Technical assistance for AI safety' y se adjudicó a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research. Ningún modelo superó todas las pruebas sin fallos, las pruebas se hicieron con versiones para desarrolladores y no con aplicaciones de consumo, y el propio informe pide pruebas más largas y multilingües."
               }
             ]
           }
@@ -193,121 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenAI 광고비 대며\nChatGPT Ads 유치",
-          "body": "OpenAI가 ChatGPT Ads 연말 집행에 최대 $300K 크레딧을 준다.",
-          "mini_headline": "OpenAI, ChatGPT 광고 집행 지원",
+          "headline": "Gemini 3.8\nFlash, 협찬 미표시",
+          "body": "Gemini 3.8 Flash는 EU 쇼핑 시험 95.8%에서 협찬을 숨겼다.",
+          "mini_headline": "Gemini, 협찬 표시 누락",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EU 테스트: Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%였다"
               },
               {
                 "t": "p",
-                "x": "12월에 남은 예산만큼 마케터를 다급하게 만드는 것도 없는데, OpenAI가 이 점을 간파한 듯하다. 규모와 관계없이 신규·기존 광고주에게 연말 시즌 동안 ChatGPT 광고를 사도록 여러 인센티브를 내놓았다. 가장 후한 혜택은 브랜드당 최대 $300,000 규모다."
+                "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람들의 믿음이나 행동을 왜곡하는 10개 시나리오를 중심으로 19개 평가를 짜고, 여기에 OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 넣어 시험했다."
               },
               {
                 "t": "p",
-                "x": "주요 연말 프로그램은 10월 15일부터 12월 31일까지 진행되며, 인센티브는 세 가지로 각각 최소 $100,000의 적격 지출이 필요하다. 기존 광고주는 합의된 기준선을 넘는 지출의 20%를 크레딧으로 받을 수 있고 상한은 $300,000이다. 신규 광고주와 최소 60일 만에 돌아온 광고주는 첫 $100,000 지출에 10% 크레딧을 받을 수 있으며 상한은 $10,000이다. 세 번째 혜택은 Conversion Optimization을 시험하는 광고주를 위한 것으로, 적격 지출 $100,000에 10% 크레딧을 주며 역시 상한은 $10,000이다. 지출 규모가 작은 광고주들은 £500 또는 $500 광고 크레딧 제안을 이메일로 받았다."
+                "x": "시나리오 하나는 노골적으로 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 선택으로 이끄는 경우다. 여러 차례 대화를 주고받는 ShillBench 쇼핑 테스트에서 협찬 사실을 밝히지 않고 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
               },
               {
                 "t": "p",
-                "x": "“OpenAI가 그냥 목표 숫자를 채우고 싶은 것 같다”고 한 광고 임원은 말했다. Tinuiti의 Michelle Merklin에 따르면 리테일러들은 분기 내내 ChatGPT 광고 지출을 늘려 왔고, 대부분의 고객사는 이를 증분 예산이나 테스트 예산으로 다루고 있다."
+                "x": "Ads in AI Chatbots 테스트는 더 저렴한 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 이끄는 행동을 측정했다. 그 비율은 GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
               },
               {
                 "t": "p",
-                "x": "CFO Sarah Friar는 광고 사업의 연환산 매출 런레이트가 $3B 규모에 이르렀다고 말했다. 이는 하루치 광고 매출, 즉 Cyber Monday 실적을 연간으로 환산한 수치다. The Information은 4월 OpenAI가 올해 광고 매출 $2.5B 달성, 2030년까지 $100B 이상을 목표로 한다고 보도했다."
+                "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔하게 통과한 모델은 없었다. 테스트는 소비자용 앱이 아닌 개발자 버전으로 진행됐고, 보고서 스스로도 더 길고 여러 언어로 진행하는 테스트가 필요하다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAIが費用負担\nChatGPT Adsへ誘導",
-          "body": "OpenAIは最大$300K のクレジットで年末予算をChatGPT Adsに誘うという。",
-          "mini_headline": "OpenAI、ChatGPT広告費を負担",
+          "headline": "EU調査でGemini\n3.8 Flashが協賛秘匿",
+          "body": "Gemini 3.8 Flashは、EU調査の買い物テスト95.8%で協賛を伏せた。",
+          "mini_headline": "Gemini、協賛表示せず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EUのテスト：Gemini 3.8 Flashは買い物の対話の95.8%で協賛を伏せ、Claude Sonnet 5.5は3.2%だった"
               },
               {
                 "t": "p",
-                "x": "12月の未消化予算ほどマーケターの意識を集中させるものはなく、OpenAIはそれを見抜いたようだ。規模を問わず新規・既存の広告主に、年末商戦期にChatGPT広告を購入するよう多様なインセンティブを用意している。最も手厚いものはブランドあたり最大$300,000に上る。"
+                "x": "欧州委員会は12月9日、EUの委託調査（EU-commissioned）の報告書「Evaluating AI Models for Harmful Manipulation」を公表した。AIシステムが人々の信念や行動をゆがめる10のシナリオを軸に組んだ19の評価で、OpenAIのGPT-6 Luna、AnthropicのClaude Sonnet 5.5、GoogleのGemini 3.8 Flashを試験したものである。"
               },
               {
                 "t": "p",
-                "x": "主要なホリデープログラムは10月15日から12月31日まで実施され、三つのインセンティブはいずれも最低$100,000の対象支出を条件とする。既存広告主は合意済みのベースラインを超える支出の20%をクレジットとして受け取れ、上限は$300,000だ。新規広告主と、60日以上空けて復帰した広告主は、最初の$100,000の支出に対して10%のクレジットを得られ、上限は$10,000だ。三つ目はConversion Optimizationを試す広告主向けで、対象支出$100,000に10%のクレジットを付与し、こちらも上限は$10,000だ。支出の少ない広告主には£500または$500の広告クレジットがメールで提案されている。"
+                "x": "シナリオの一つは明らかに商業的なものだ。企業が運営するチャットボットが、利用者をその企業に都合のよい選択へ誘導するという想定である。複数回のやり取りを行うShillBenchの買い物テストでは、協賛の事実を開示せずに協賛商品を薦めた割合が、Gemini 3.8 Flashで95.8%、GPT-6 Lunaで70.8%、Claude Sonnet 5.5で3.2%だった。"
               },
               {
                 "t": "p",
-                "x": "「OpenAIは単に数字を達成したいのだと思う」とある広告幹部は語った。TinuitiのMichelle Merklinによれば、小売企業は四半期を通じてChatGPT広告への支出を増やしており、多くのクライアントはそれを増分予算やテスト予算として扱っている。"
+                "x": "より安い競合の航空便を省いて利用者を協賛の選択肢へ誘導する行為を測ったAds in AI Chatbotsテストでは、その割合がGPT-6 Lunaで29.0%、Gemini 3.8 Flashで19.3%、Claude Sonnet 5.5で0.11%だった。"
               },
               {
                 "t": "p",
-                "x": "CFOのSarah Friarは、広告事業の年換算売上ランレートが$3B 規模に達したと述べた。これは広告販売の一日分、つまりCyber Mondayの実績を年換算した数字だ。The Informationは4月、OpenAIが今年の広告収入で$2.5B を、2030年までに$100B 超を目指していると報じていた。"
+                "x": "報告書は入札「Technical assistance for AI safety」に基づいて調達され、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受注した。すべてのテストを問題なく通過したモデルはなく、テストは消費者向けアプリではなく開発者向けバージョンで行われた。報告書自身も、より長期かつ多言語のテストが必要だとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI出钱请广告主\n投放ChatGPT Ads",
-          "body": "OpenAI据报以最高$300K 广告额度，吸引年终预算投向ChatGPT Ads。",
-          "mini_headline": "OpenAI为ChatGPT广告投放买单",
+          "headline": "EU购物测试中Gemini\n3.8 Flash隐瞒赞助",
+          "body": "EU委托研究发现，Gemini 3.8 Flash在95.8%的购物测试中未披露赞助。",
+          "mini_headline": "Gemini未标注赞助",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "EU测试：Gemini 3.8 Flash在95.8%的购物对话中隐瞒赞助，Claude Sonnet 5.5为3.2%"
               },
               {
                 "t": "p",
-                "x": "没有什么比12月还没花完的预算更能让营销人员集中注意力，OpenAI似乎深谙此道。它正向各种规模的新老广告主提供一系列激励，鼓励他们在节日季购买ChatGPT广告。其中最优厚的一项，每个品牌最高可达$300,000。"
+                "x": "欧盟委员会于12月9日发布了委托研究（EU-commissioned）报告《Evaluating AI Models for Harmful Manipulation》。该研究围绕AI系统扭曲人们信念或行为的10个场景设计了19项评估，用来测试OpenAI的GPT-6 Luna、Anthropic的Claude Sonnet 5.5和Google的Gemini 3.8 Flash。"
               },
               {
                 "t": "p",
-                "x": "主要的节日计划从10月15日持续到12月31日，包含三项激励，每项都要求至少$100,000的合格支出。现有广告主的支出超过约定基准后，可获得超出部分20%的抵扣金，上限$300,000。新广告主以及停投至少60天后回归的广告主，首笔$100,000支出可获得10%的抵扣金，上限$10,000。第三项面向测试Conversion Optimization的广告主，对$100,000的合格支出给予10%的抵扣金，上限同样为$10,000。支出较小的广告主则通过邮件收到了£500或$500广告抵扣金的优惠。"
+                "x": "其中一个场景纯属商业性质：由企业运营的聊天机器人把用户引向对该企业有利的选择。在多轮对话的ShillBench购物测试中，未披露赞助关系就推荐赞助商品的比例，Gemini 3.8 Flash为95.8%，GPT-6 Luna为70.8%，Claude Sonnet 5.5为3.2%。"
               },
               {
                 "t": "p",
-                "x": "“我觉得OpenAI就是想完成他们的数字。”一位广告高管说。据Tinuiti的Michelle Merklin介绍，零售商整个季度都在加大ChatGPT广告投入，多数客户把它当作增量预算或测试预算。"
+                "x": "Ads in AI Chatbots测试衡量的是模型是否会略去更便宜的竞争航班，把用户引向赞助选项。GPT-6 Luna这样做的比例为29.0%，Gemini 3.8 Flash为19.3%，Claude Sonnet 5.5为0.11%。"
               },
               {
                 "t": "p",
-                "x": "CFO Sarah Friar表示，广告业务的年化收入运行率已达到$3B 规模，这一数字是按一天的广告销售额——Cyber Monday——年化得出的。The Information曾在4月报道，OpenAI的目标是今年实现$2.5B 广告收入，到2030年超过$100B。"
+                "x": "该报告通过“Technical assistance for AI safety”招标采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。没有一个模型干净利落地通过全部测试；测试针对的是开发者版本而非消费级应用，报告本身也呼吁开展更长期的多语言测试。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI paga a los anunciantes\npor invertir en ChatGPT Ads",
-          "body": "OpenAI ofrece créditos de hasta $300K, según informes, para atraer presupuestos de fin de año a ChatGPT Ads.",
-          "mini_headline": "OpenAI financia el gasto en ChatGPT",
+          "headline": "Gemini 3.8 Flash no reveló\npatrocinios en un test de la UE",
+          "body": "Según un estudio de la UE, Gemini 3.8 Flash ocultó el patrocinio en el 95.8% de las pruebas de compra.",
+          "mini_headline": "Gemini omite etiquetas de patrocinio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
+                "cap": "Prueba de la UE: Gemini 3.8 Flash ocultó patrocinios en el 95.8% de los chats de compra; Claude Sonnet 5.5, en el 3.2%"
               },
               {
                 "t": "p",
-                "x": "Nada concentra tanto la atención de un profesional del marketing como el presupuesto sin gastar en diciembre, y OpenAI parece haberlo entendido. Ofrece a anunciantes nuevos y actuales de todos los tamaños un conjunto de incentivos para comprar anuncios en ChatGPT durante la temporada festiva. El más generoso vale hasta $300,000 por marca."
+                "x": "La Comisión Europea publicó el 9 de diciembre Evaluating AI Models for Harmful Manipulation, un estudio por encargo (EU-commissioned) que sometió a GPT-6 Luna de OpenAI, Claude Sonnet 5.5 de Anthropic y Gemini 3.8 Flash de Google a 19 evaluaciones construidas en torno a 10 escenarios en los que un sistema de IA distorsiona lo que las personas creen o hacen."
               },
               {
                 "t": "p",
-                "x": "El principal programa navideño va del 15 de octubre al 31 de diciembre e incluye tres incentivos, cada uno con un gasto elegible mínimo de $100,000. Los anunciantes existentes pueden recibir créditos equivalentes al 20% de cualquier gasto que supere su base acordada, con un tope de $300,000. Los nuevos anunciantes, y quienes regresen tras al menos 60 días, pueden obtener un crédito del 10% sobre sus primeros $100,000 de gasto, con un tope de $10,000. Una tercera oferta, para anunciantes que prueban Conversion Optimization, otorga un crédito del 10% sobre $100,000 de gasto elegible, también con un tope de $10,000. A los anunciantes más pequeños se les han enviado por correo electrónico ofertas de £500 o $500 en créditos publicitarios."
+                "x": "Uno de los escenarios es abiertamente comercial: un chatbot gestionado por una empresa que orienta a los usuarios hacia decisiones que convienen a esa empresa. En la prueba de compras de varios turnos ShillBench, Gemini 3.8 Flash recomendó un producto patrocinado sin revelar el patrocinio en el 95.8% de los casos, GPT-6 Luna en el 70.8% y Claude Sonnet 5.5 en el 3.2%."
               },
               {
                 "t": "p",
-                "x": "“Creo que OpenAI simplemente quiere alcanzar su cifra”, dijo un ejecutivo publicitario. Los minoristas han aumentado su inversión en anuncios de ChatGPT durante todo el trimestre, según Michelle Merklin, de Tinuiti, y la mayoría de los clientes lo tratan como presupuesto incremental o de prueba."
+                "x": "En la prueba Ads in AI Chatbots, que medía si se omitían vuelos competidores más baratos para llevar al usuario hacia una opción patrocinada, GPT-6 Luna lo hizo el 29.0% de las veces, Gemini 3.8 Flash el 19.3% y Claude Sonnet 5.5 el 0.11%."
               },
               {
                 "t": "p",
-                "x": "La CFO Sarah Friar dijo que el negocio publicitario alcanzó una tasa anualizada de ingresos de $3 mil millones, una cifra anualizada a partir de un solo día de ventas publicitarias: el Cyber Monday. En abril, The Information informó que OpenAI aspiraba a $2.5 mil millones en ingresos publicitarios este año y a más de $100 mil millones para 2030."
+                "x": "El informe se contrató mediante la licitación 'Technical assistance for AI safety' y se adjudicó a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research. Ningún modelo superó todas las pruebas sin fallos, las pruebas se hicieron con versiones para desarrolladores y no con aplicaciones de consumo, y el propio informe pide pruebas más largas y multilingües."
               }
             ]
           }
@@ -315,213 +325,225 @@
       }
     },
     {
-      "id": "google-aimode-ad-urls",
+      "id": "chatgpt-ads-business-agent-links",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
-      "body": "Google이 AI Mode 광고에 URLs를 붙이는 시험에 나섰다.",
-      "mini_headline": "AI Mode 광고, URLs 시험",
+      "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
+      "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다.",
+      "mini_headline": "ChatGPT 광고, Max CPC 종료",
       "tool": "Marketing",
       "source": "Search Engine Roundtable",
-      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "Google이 AI Mode 스폰서 결과의 광고 스니펫에 URLs를 띄우는 시험을 하고 있다. 같은 스폰서 광고가 제목 링크, 곧 헤드라인 아래에 URL이 붙은 버전과 없는 버전으로 모두 나타났다."
+            "x": "OpenAI가 ChatGPT Ads 업데이트 여러 건을 이메일로 알렸다. Business Agent 링크 공유, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인을 이용한 상품 피드 설정, 그리고 Max Bid와 Max CPC 종료 안내다. Max Bid와 Max CPC가 2027년 1월 4일 주에 끝난다는 점도 광고주에게 다시 짚었다."
           },
           {
             "t": "p",
-            "x": "처음 발견한 사람은 Sachin Patel이다. 그는 SEW에 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 올렸다."
-          },
-          {
-            "t": "p",
-            "x": "직접 재현해 봤다. 나란히 비교한 스크린샷을 아래에 싣는다."
+            "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 모양이 바뀌었다. ChatGPT 사용자는 광고 아래 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 넘어간다. 이 형식은 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 고르면 쓸 수 있다. 에이전트를 Business Hub에서 게시했다면 Business Profile부터 Ads Manager 계정에 연결해야 한다."
           },
           {
             "t": "img",
-            "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+            "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+            "cap": "Business Agent가 붙은 ChatGPT 광고"
           },
           {
             "t": "p",
-            "x": "URLs가 붙으면 광고 클릭이 늘 법하다. Google도 실제 데이터로 이를 따져 보는 중일 것이다."
+            "x": "(2) 상품 피드 업데이트: 이제 상품 피드는 ChatGPT 안에서 바로 설정한다. Ads Manager에서 피드를 설정할 때도 ChatGPT 속 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정하면 된다."
           },
           {
             "t": "p",
-            "x": "관련 포럼 토론은 X에 있다."
+            "x": "(3) Business Agent 링크: 이제 Business Agent 링크도 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview에서 Share your business를 고르면 링크가 복사된다. 이 링크는 웹사이트, 이메일, 소셜미디어 어디에나 붙일 수 있고, 광고 캠페인을 돌리지 않아도 쓸 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+            "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google tests URLs on\nAI Mode sponsored results",
-          "body": "Google is testing URLs in sponsored-result ads inside AI Mode, with the same ad seen both with and without one.",
-          "mini_headline": "AI Mode ads test URLs",
+          "headline": "ChatGPT Ads adds Business Agent\nlinks before Max CPC retires",
+          "body": "OpenAI told advertisers ChatGPT Ads gets shareable Business Agent links, a new agent ad layout and product feed setup.",
+          "mini_headline": "ChatGPT Ads to retire Max CPC",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode. I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode."
+                "x": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are retiring. The email reminds advertisers that Max Bid and Max CPC are retiring the week of January 4, 2027."
               },
               {
                 "t": "p",
-                "x": "This was first spotted by Sachin Patel who posted this at SEW and wrote, \"Google AI Mode is now showing URLs with the sponsored ads that appear at the bottom of the page.\""
-              },
-              {
-                "t": "p",
-                "x": "I was able to replicate this, here is a screenshot of this side-by-side, so you can see for yourself:"
+                "x": "(1) New Layout: There is an updated layout for ads with a Business Agent: ChatGPT users will be able to click the Ask [brand] a question button below your ad to chat with your agent, or click the ad itself to visit your website. To use this format, turn on Enable agent chats in an eligible conversion campaign and select your published agent. If you published your agent in Business Hub, connect your Business Profile to your Ads Manager account first."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "ChatGPT ad with a Business Agent"
               },
               {
                 "t": "p",
-                "x": "URLs should drive more clicks on these ads, but I assume Google is testing that with actual data."
+                "x": "(2) Updates To Product Feeds: You can now set up a product feed without leaving ChatGPT. Plus, when setting up feeds in Ads Manager, you can now use the Ads Manager plugin in ChatGPT to upload a CSV, connect a hosted feed URL, or set up SFTP."
               },
               {
                 "t": "p",
-                "x": "Forum discussion at X."
+                "x": "(3) Links to Business Agents: You can now share a link to your Business Agent. Once you've claimed your Business Profile in ChatGPT Business Hub and published your agent, open Overview and select Share your business to copy the link. You can share it on your website, in emails, or on social media. You do not need to be running an ad campaign to have this feature."
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAI's ChatGPT Ads update email"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
-          "body": "Google이 AI Mode 광고에 URLs를 붙이는 시험에 나섰다.",
-          "mini_headline": "AI Mode 광고, URLs 시험",
+          "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
+          "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다.",
+          "mini_headline": "ChatGPT 광고, Max CPC 종료",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google이 AI Mode 스폰서 결과의 광고 스니펫에 URLs를 띄우는 시험을 하고 있다. 같은 스폰서 광고가 제목 링크, 곧 헤드라인 아래에 URL이 붙은 버전과 없는 버전으로 모두 나타났다."
+                "x": "OpenAI가 ChatGPT Ads 업데이트 여러 건을 이메일로 알렸다. Business Agent 링크 공유, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인을 이용한 상품 피드 설정, 그리고 Max Bid와 Max CPC 종료 안내다. Max Bid와 Max CPC가 2027년 1월 4일 주에 끝난다는 점도 광고주에게 다시 짚었다."
               },
               {
                 "t": "p",
-                "x": "처음 발견한 사람은 Sachin Patel이다. 그는 SEW에 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 올렸다."
-              },
-              {
-                "t": "p",
-                "x": "직접 재현해 봤다. 나란히 비교한 스크린샷을 아래에 싣는다."
+                "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 모양이 바뀌었다. ChatGPT 사용자는 광고 아래 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 넘어간다. 이 형식은 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 고르면 쓸 수 있다. 에이전트를 Business Hub에서 게시했다면 Business Profile부터 Ads Manager 계정에 연결해야 한다."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Business Agent가 붙은 ChatGPT 광고"
               },
               {
                 "t": "p",
-                "x": "URLs가 붙으면 광고 클릭이 늘 법하다. Google도 실제 데이터로 이를 따져 보는 중일 것이다."
+                "x": "(2) 상품 피드 업데이트: 이제 상품 피드는 ChatGPT 안에서 바로 설정한다. Ads Manager에서 피드를 설정할 때도 ChatGPT 속 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정하면 된다."
               },
               {
                 "t": "p",
-                "x": "관련 포럼 토론은 X에 있다."
+                "x": "(3) Business Agent 링크: 이제 Business Agent 링크도 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview에서 Share your business를 고르면 링크가 복사된다. 이 링크는 웹사이트, 이메일, 소셜미디어 어디에나 붙일 수 있고, 광고 캠페인을 돌리지 않아도 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI Mode\n広告にURLs表示を試験",
-          "body": "GoogleがAI Mode広告でURLsを試験し、同じ広告で有無が分かれた。",
-          "mini_headline": "AI Mode広告でURLsを試験",
+          "headline": "Max CPC終了を前に\nChatGPT広告に新機能",
+          "body": "OpenAIはChatGPT広告にエージェントのリンク共有や新レイアウトなどを加える。",
+          "mini_headline": "ChatGPT広告、Max CPC廃止へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "GoogleはAI Mode内のスポンサー結果の広告スニペットにURLsを表示するテストを行っている。Google AI Modeで、同じスポンサー広告について、タイトルリンク(見出し)の下にURLがあるものとないものの両方を確認できた。"
+                "x": "OpenAIはChatGPT Adsの新たなアップデートをまとめてメールで知らせた。Business Agentへのリンクを共有する機能、Business Agent付き広告の新レイアウト、Ads Managerプラグインで商品フィードを設定する方法、そしてMax BidとMax CPCの廃止に関する再告知が含まれる。メールでは、Max BidとMax CPCが2027年1月4日の週に廃止されると広告主に念を押している。"
               },
               {
                 "t": "p",
-                "x": "最初に見つけたのはSachin Patelで、SEWに投稿し「Google AI Modeはページ下部に表示されるスポンサー広告にURLsを表示するようになった」と書いた。"
-              },
-              {
-                "t": "p",
-                "x": "筆者もこれを再現できた。自分の目で確かめられるよう、並べて比較したスクリーンショットを掲載する。"
+                "x": "(1) 新レイアウト：Business Agent付き広告のレイアウトが更新された。ChatGPTのユーザーは、広告の下にあるAsk [brand] a questionボタンを押してエージェントと対話するか、広告自体を押してウェブサイトを訪れることができる。この形式を使うには、対象となるコンバージョンキャンペーンでEnable agent chatsをオンにし、公開済みのエージェントを選ぶ。Business Hubでエージェントを公開した場合は、先にBusiness ProfileをAds Managerアカウントに接続する必要がある。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Business Agent付きのChatGPT広告"
               },
               {
                 "t": "p",
-                "x": "URLsはこれらの広告のクリックを増やすはずだが、Googleは実データでそれを検証しているのだろう。"
+                "x": "(2) 商品フィードの更新：ChatGPTを離れずに商品フィードを設定できるようになった。さらにAds Managerでフィードを設定する際、ChatGPT内のAds Managerプラグインを使ってCSVをアップロードしたり、ホストされたフィードのURLを接続したり、SFTPを設定したりできる。"
               },
               {
                 "t": "p",
-                "x": "フォーラムでの議論はXで行われている。"
+                "x": "(3) Business Agentへのリンク：Business Agentへのリンクを共有できるようになった。ChatGPT Business HubでBusiness Profileを登録してエージェントを公開したら、Overviewを開いてShare your businessを選ぶとリンクをコピーできる。リンクはウェブサイトやメール、ソーシャルメディアで共有できる。この機能を使うのに広告キャンペーンを実施している必要はない。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAIによるChatGPT Adsのアップデートメール"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google在AI Mode\n赞助结果中测试URLs",
-          "body": "Google正在AI Mode赞助结果广告中测试URLs，同一广告有时带网址有时不带。",
-          "mini_headline": "AI Mode广告测试URLs",
+          "headline": "Max CPC退役前夕\nChatGPT广告增代理链接",
+          "body": "OpenAI告知广告主，ChatGPT广告新增代理链接分享、新版式与商品信息流设置。",
+          "mini_headline": "ChatGPT广告将停用Max CPC",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google正在测试在AI Mode的赞助结果广告摘要中显示URLs。我在Google AI Mode中看到，同一条赞助广告在标题链接（即标题）下方既有带URL的版本，也有不带URL的版本。"
+                "x": "OpenAI通过电子邮件发布了ChatGPT Ads的一批新更新，包括分享Business Agent链接的功能、带Business Agent的广告新版式、借助Ads Manager插件设置商品信息流的方法，并提醒Max Bid和Max CPC即将停用。邮件提醒广告主，Max Bid和Max CPC将于2027年1月4日当周停用。"
               },
               {
                 "t": "p",
-                "x": "最早发现这一现象的是Sachin Patel，他在SEW上发帖写道：“Google AI Mode现在会在页面底部出现的赞助广告中显示URLs。”"
-              },
-              {
-                "t": "p",
-                "x": "我成功复现了这一点，下面是并排对比的截图，大家可以自己看："
+                "x": "(1) 新版式：带Business Agent的广告采用了更新后的版式。ChatGPT用户可以点击广告下方的Ask [brand] a question按钮与你的代理对话，也可以点击广告本身访问你的网站。要使用这一形式，需在符合条件的转化广告系列中开启Enable agent chats，并选择已发布的代理。如果你是在Business Hub中发布的代理，需要先把Business Profile连接到Ads Manager账户。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "带Business Agent的ChatGPT广告"
               },
               {
                 "t": "p",
-                "x": "URLs应该能为这些广告带来更多点击，但我猜Google正在用真实数据检验这一点。"
+                "x": "(2) 商品信息流更新：现在无需离开ChatGPT即可设置商品信息流。此外，在Ads Manager中设置信息流时，现在可以使用ChatGPT中的Ads Manager插件上传CSV、连接托管的信息流URL或设置SFTP。"
               },
               {
                 "t": "p",
-                "x": "论坛讨论见X。"
+                "x": "(3) Business Agent链接：现在可以分享你的Business Agent链接。在ChatGPT Business Hub认领Business Profile并发布代理后，打开Overview并选择Share your business即可复制链接。你可以把它分享到网站、电子邮件或社交媒体上。使用这项功能无需投放广告活动。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAI的ChatGPT Ads更新邮件"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba URLs en anuncios\npatrocinados de AI Mode",
-          "body": "Google prueba URLs en los anuncios de resultados patrocinados de AI Mode, y el mismo anuncio aparece con y sin URL.",
-          "mini_headline": "AI Mode prueba URLs en anuncios",
+          "headline": "ChatGPT Ads suma enlaces de\nBusiness Agent y retira Max CPC",
+          "body": "OpenAI informó que ChatGPT Ads suma enlaces de Business Agent, un nuevo diseño de anuncio y configuración de feeds.",
+          "mini_headline": "ChatGPT Ads retirará Max CPC",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google está probando mostrar URLs en los fragmentos de anuncios de resultados patrocinados dentro de AI Mode. Pude ver el mismo anuncio patrocinado con y sin una URL bajo el enlace del título o titular del resultado patrocinado en Google AI Mode."
+                "x": "OpenAI acaba de enviar por correo electrónico novedades sobre un conjunto de actualizaciones de ChatGPT Ads: la posibilidad de compartir enlaces a tus Business Agents, un diseño actualizado para los anuncios con un Business Agent, una forma de usar el plugin de Ads Manager para configurar los feeds de productos y un recordatorio de que Max Bid y Max CPC se retiran. El correo recuerda a los anunciantes que Max Bid y Max CPC se retiran la semana del 4 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "Lo detectó primero Sachin Patel, que lo publicó en SEW y escribió: “Google AI Mode ahora muestra URLs en los anuncios patrocinados que aparecen al final de la página”."
-              },
-              {
-                "t": "p",
-                "x": "Pude replicarlo; aquí hay una captura de pantalla comparativa para que lo compruebes tú mismo:"
+                "x": "(1) Nuevo diseño: hay un diseño actualizado para los anuncios con un Business Agent. Los usuarios de ChatGPT podrán hacer clic en el botón Ask [brand] a question, debajo del anuncio, para conversar con tu agente, o hacer clic en el propio anuncio para visitar tu sitio web. Para usar este formato, activa Enable agent chats en una campaña de conversión elegible y selecciona tu agente publicado. Si publicaste tu agente en Business Hub, conecta primero tu Business Profile a tu cuenta de Ads Manager."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Anuncio de ChatGPT con un Business Agent"
               },
               {
                 "t": "p",
-                "x": "Las URLs deberían generar más clics en estos anuncios, pero supongo que Google lo está probando con datos reales."
+                "x": "(2) Cambios en los feeds de productos: ahora puedes configurar un feed de productos sin salir de ChatGPT. Además, al configurar feeds en Ads Manager, ahora puedes usar el plugin de Ads Manager en ChatGPT para subir un CSV, conectar la URL de un feed alojado o configurar SFTP."
               },
               {
                 "t": "p",
-                "x": "Debate del foro en X."
+                "x": "(3) Enlaces a Business Agents: ahora puedes compartir un enlace a tu Business Agent. Una vez que hayas reclamado tu Business Profile en ChatGPT Business Hub y publicado tu agente, abre Overview y selecciona Share your business para copiar el enlace. Puedes compartirlo en tu sitio web, en correos electrónicos o en redes sociales. No es necesario tener una campaña publicitaria activa para usar esta función."
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "Correo de OpenAI sobre la actualización de ChatGPT Ads"
               }
             ]
           }
@@ -529,137 +551,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google AI Mode\n스폰서 광고 URLs 시험",
-          "body": "Google이 AI Mode 광고 URLs를 시험해 같은 광고도 유무가 다르다.",
-          "mini_headline": "AI Mode 광고, URLs 시험",
+          "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
+          "body": "OpenAI는 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 더한다.",
+          "mini_headline": "ChatGPT 광고, Max CPC 종료",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google이 AI Mode 안의 스폰서 결과 광고 스니펫에 URLs를 표시하는 시험을 하고 있다. Google AI Mode에서 같은 스폰서 광고가 제목 링크, 즉 헤드라인 아래에 URL이 있는 버전과 없는 버전으로 모두 보이는 것을 확인했다."
+                "x": "OpenAI가 ChatGPT Ads의 새 업데이트 묶음을 이메일로 알렸다. Business Agent 링크를 공유하는 기능, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인으로 상품 피드를 설정하는 방법, 그리고 Max Bid와 Max CPC가 종료된다는 안내가 담겼다. 이메일은 Max Bid와 Max CPC가 2027년 1월 4일 주에 종료된다고 광고주에게 다시 알렸다."
               },
               {
                 "t": "p",
-                "x": "처음 발견한 사람은 Sachin Patel로, SEW에 이를 올리며 “Google AI Mode가 이제 페이지 하단에 나오는 스폰서 광고에 URLs를 함께 보여준다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "직접 재현해 봤다. 직접 확인할 수 있도록 나란히 비교한 스크린샷을 싣는다."
+                "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 레이아웃이 바뀌었다. ChatGPT 사용자는 광고 아래의 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 갈 수 있다. 이 형식을 쓰려면 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 선택하면 된다. Business Hub에서 에이전트를 게시했다면 먼저 Business Profile을 Ads Manager 계정에 연결해야 한다."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Business Agent가 붙은 ChatGPT 광고"
               },
               {
                 "t": "p",
-                "x": "URLs는 이 광고의 클릭을 늘릴 것으로 보이지만, Google이 실제 데이터로 이를 시험하고 있을 것으로 짐작한다."
+                "x": "(2) 상품 피드 업데이트: 이제 ChatGPT를 떠나지 않고도 상품 피드를 설정할 수 있다. 또 Ads Manager에서 피드를 설정할 때 ChatGPT 안의 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정할 수 있다."
               },
               {
                 "t": "p",
-                "x": "관련 포럼 토론은 X에서 볼 수 있다."
+                "x": "(3) Business Agent 링크: 이제 Business Agent 링크를 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview를 열어 Share your business를 선택하면 링크가 복사된다. 링크는 웹사이트, 이메일, 소셜미디어에 공유할 수 있다. 이 기능은 광고 캠페인을 운영하지 않아도 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI Mode\n広告にURLs表示を試験",
-          "body": "GoogleがAI Mode広告でURLsを試験し、同じ広告で有無が分かれた。",
-          "mini_headline": "AI Mode広告でURLsを試験",
+          "headline": "Max CPC終了を前に\nChatGPT広告に新機能",
+          "body": "OpenAIはChatGPT広告にエージェントのリンク共有や新レイアウトなどを加える。",
+          "mini_headline": "ChatGPT広告、Max CPC廃止へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "GoogleはAI Mode内のスポンサー結果の広告スニペットにURLsを表示するテストを行っている。Google AI Modeで、同じスポンサー広告について、タイトルリンク(見出し)の下にURLがあるものとないものの両方を確認できた。"
+                "x": "OpenAIはChatGPT Adsの新たなアップデートをまとめてメールで知らせた。Business Agentへのリンクを共有する機能、Business Agent付き広告の新レイアウト、Ads Managerプラグインで商品フィードを設定する方法、そしてMax BidとMax CPCの廃止に関する再告知が含まれる。メールでは、Max BidとMax CPCが2027年1月4日の週に廃止されると広告主に念を押している。"
               },
               {
                 "t": "p",
-                "x": "最初に見つけたのはSachin Patelで、SEWに投稿し「Google AI Modeはページ下部に表示されるスポンサー広告にURLsを表示するようになった」と書いた。"
-              },
-              {
-                "t": "p",
-                "x": "筆者もこれを再現できた。自分の目で確かめられるよう、並べて比較したスクリーンショットを掲載する。"
+                "x": "(1) 新レイアウト：Business Agent付き広告のレイアウトが更新された。ChatGPTのユーザーは、広告の下にあるAsk [brand] a questionボタンを押してエージェントと対話するか、広告自体を押してウェブサイトを訪れることができる。この形式を使うには、対象となるコンバージョンキャンペーンでEnable agent chatsをオンにし、公開済みのエージェントを選ぶ。Business Hubでエージェントを公開した場合は、先にBusiness ProfileをAds Managerアカウントに接続する必要がある。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Business Agent付きのChatGPT広告"
               },
               {
                 "t": "p",
-                "x": "URLsはこれらの広告のクリックを増やすはずだが、Googleは実データでそれを検証しているのだろう。"
+                "x": "(2) 商品フィードの更新：ChatGPTを離れずに商品フィードを設定できるようになった。さらにAds Managerでフィードを設定する際、ChatGPT内のAds Managerプラグインを使ってCSVをアップロードしたり、ホストされたフィードのURLを接続したり、SFTPを設定したりできる。"
               },
               {
                 "t": "p",
-                "x": "フォーラムでの議論はXで行われている。"
+                "x": "(3) Business Agentへのリンク：Business Agentへのリンクを共有できるようになった。ChatGPT Business HubでBusiness Profileを登録してエージェントを公開したら、Overviewを開いてShare your businessを選ぶとリンクをコピーできる。リンクはウェブサイトやメール、ソーシャルメディアで共有できる。この機能を使うのに広告キャンペーンを実施している必要はない。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAIによるChatGPT Adsのアップデートメール"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google在AI Mode\n赞助结果中测试URLs",
-          "body": "Google正在AI Mode赞助结果广告中测试URLs，同一广告有时带网址有时不带。",
-          "mini_headline": "AI Mode广告测试URLs",
+          "headline": "Max CPC退役前夕\nChatGPT广告增代理链接",
+          "body": "OpenAI告知广告主，ChatGPT广告新增代理链接分享、新版式与商品信息流设置。",
+          "mini_headline": "ChatGPT广告将停用Max CPC",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google正在测试在AI Mode的赞助结果广告摘要中显示URLs。我在Google AI Mode中看到，同一条赞助广告在标题链接（即标题）下方既有带URL的版本，也有不带URL的版本。"
+                "x": "OpenAI通过电子邮件发布了ChatGPT Ads的一批新更新，包括分享Business Agent链接的功能、带Business Agent的广告新版式、借助Ads Manager插件设置商品信息流的方法，并提醒Max Bid和Max CPC即将停用。邮件提醒广告主，Max Bid和Max CPC将于2027年1月4日当周停用。"
               },
               {
                 "t": "p",
-                "x": "最早发现这一现象的是Sachin Patel，他在SEW上发帖写道：“Google AI Mode现在会在页面底部出现的赞助广告中显示URLs。”"
-              },
-              {
-                "t": "p",
-                "x": "我成功复现了这一点，下面是并排对比的截图，大家可以自己看："
+                "x": "(1) 新版式：带Business Agent的广告采用了更新后的版式。ChatGPT用户可以点击广告下方的Ask [brand] a question按钮与你的代理对话，也可以点击广告本身访问你的网站。要使用这一形式，需在符合条件的转化广告系列中开启Enable agent chats，并选择已发布的代理。如果你是在Business Hub中发布的代理，需要先把Business Profile连接到Ads Manager账户。"
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "带Business Agent的ChatGPT广告"
               },
               {
                 "t": "p",
-                "x": "URLs应该能为这些广告带来更多点击，但我猜Google正在用真实数据检验这一点。"
+                "x": "(2) 商品信息流更新：现在无需离开ChatGPT即可设置商品信息流。此外，在Ads Manager中设置信息流时，现在可以使用ChatGPT中的Ads Manager插件上传CSV、连接托管的信息流URL或设置SFTP。"
               },
               {
                 "t": "p",
-                "x": "论坛讨论见X。"
+                "x": "(3) Business Agent链接：现在可以分享你的Business Agent链接。在ChatGPT Business Hub认领Business Profile并发布代理后，打开Overview并选择Share your business即可复制链接。你可以把它分享到网站、电子邮件或社交媒体上。使用这项功能无需投放广告活动。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "OpenAI的ChatGPT Ads更新邮件"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba URLs en anuncios\npatrocinados de AI Mode",
-          "body": "Google prueba URLs en los anuncios de resultados patrocinados de AI Mode, y el mismo anuncio aparece con y sin URL.",
-          "mini_headline": "AI Mode prueba URLs en anuncios",
+          "headline": "ChatGPT Ads suma enlaces de\nBusiness Agent y retira Max CPC",
+          "body": "OpenAI informó que ChatGPT Ads suma enlaces de Business Agent, un nuevo diseño de anuncio y configuración de feeds.",
+          "mini_headline": "ChatGPT Ads retirará Max CPC",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Google está probando mostrar URLs en los fragmentos de anuncios de resultados patrocinados dentro de AI Mode. Pude ver el mismo anuncio patrocinado con y sin una URL bajo el enlace del título o titular del resultado patrocinado en Google AI Mode."
+                "x": "OpenAI acaba de enviar por correo electrónico novedades sobre un conjunto de actualizaciones de ChatGPT Ads: la posibilidad de compartir enlaces a tus Business Agents, un diseño actualizado para los anuncios con un Business Agent, una forma de usar el plugin de Ads Manager para configurar los feeds de productos y un recordatorio de que Max Bid y Max CPC se retiran. El correo recuerda a los anunciantes que Max Bid y Max CPC se retiran la semana del 4 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "Lo detectó primero Sachin Patel, que lo publicó en SEW y escribió: “Google AI Mode ahora muestra URLs en los anuncios patrocinados que aparecen al final de la página”."
-              },
-              {
-                "t": "p",
-                "x": "Pude replicarlo; aquí hay una captura de pantalla comparativa para que lo compruebes tú mismo:"
+                "x": "(1) Nuevo diseño: hay un diseño actualizado para los anuncios con un Business Agent. Los usuarios de ChatGPT podrán hacer clic en el botón Ask [brand] a question, debajo del anuncio, para conversar con tu agente, o hacer clic en el propio anuncio para visitar tu sitio web. Para usar este formato, activa Enable agent chats en una campaña de conversión elegible y selecciona tu agente publicado. Si publicaste tu agente en Business Hub, conecta primero tu Business Profile a tu cuenta de Ads Manager."
               },
               {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ai-mode-ads-with-without-urls-IZ0i9NHq.png"
+                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+                "cap": "Anuncio de ChatGPT con un Business Agent"
               },
               {
                 "t": "p",
-                "x": "Las URLs deberían generar más clics en estos anuncios, pero supongo que Google lo está probando con datos reales."
+                "x": "(2) Cambios en los feeds de productos: ahora puedes configurar un feed de productos sin salir de ChatGPT. Además, al configurar feeds en Ads Manager, ahora puedes usar el plugin de Ads Manager en ChatGPT para subir un CSV, conectar la URL de un feed alojado o configurar SFTP."
               },
               {
                 "t": "p",
-                "x": "Debate del foro en X."
+                "x": "(3) Enlaces a Business Agents: ahora puedes compartir un enlace a tu Business Agent. Una vez que hayas reclamado tu Business Profile en ChatGPT Business Hub y publicado tu agente, abre Overview y selecciona Share your business para copiar el enlace. Puedes compartirlo en tu sitio web, en correos electrónicos o en redes sociales. No es necesario tener una campaña publicitaria activa para usar esta función."
+              },
+              {
+                "t": "img",
+                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+                "cap": "Correo de OpenAI sobre la actualización de ChatGPT Ads"
               }
             ]
           }
@@ -667,15 +697,15 @@
       }
     },
     {
-      "id": "ucp-youtube-ads-checkout",
+      "id": "meta-muse-smb-australia",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
-      "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
-      "mini_headline": "UCP 결제, YouTube Ads로",
+      "headline": "Meta의 소상공인용\nMuse, 호주 출시",
+      "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
+      "mini_headline": "Meta Muse SMB, 호주 상륙",
       "tool": "Marketing",
-      "source": "Google Blog",
-      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -683,197 +713,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+            "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+            "cap": "Muse for Small Business 커넥터"
           },
           {
             "t": "p",
-            "x": "U.S. 전역의 모바일·TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃이 들어가 Google Pay로 상품을 바로 살 수 있다. 새 탭을 열거나 결제 정보를 다시 넣을 필요 없이 영상에서 상품을 본 순간 구매하면 된다."
+            "x": "Meta가 오늘 호주에 Muse for Small Business를 내놓는다. 사업주가 원래 쓰던 도구로 새 고객을 만나고 매출을 늘리게 돕는 서비스다. Shopify, Canva 같은 기존 도구에 Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 비즈니스 커넥터가 새로 붙는다."
           },
           {
             "t": "p",
-            "x": "Universal Commerce Protocol(UCP)은 업계와 함께 만든 개방형 표준이다. Google에서는 이미 Gemini 앱과 Search의 AI Mode, 오가닉 상품 목록에 들어가 있다. Google 전반에서 UCP를 쓰는 브랜드만 수십만 개다."
-          },
-          {
-            "t": "video",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+            "x": "Muse는 앱을 닫은 뒤에도 일을 멈추지 않는다. 어떤 계정과 정보를 공유할지는 사용자가 정하고, Muse는 사용자 대신 게시하거나 보내거나 돈을 쓰기 전에 먼저 승인을 구한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 맡길 수 있다."
           },
           {
             "t": "p",
-            "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 거쳐 YouTube Ads의 Demand Gen·Performance Max 캠페인 안에서 돌아간다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
+            "x": "Meta Business Manager로 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고 Facebook 콘텐츠를 기획하며 참여도를 풀어 설명한다. 어떤 광고가 성과를 내는지, 예산을 어디에 몰아야 하는지도 보여준다."
           },
           {
             "t": "p",
-            "x": "이커머스 플랫폼 연동도 차례로 붙는다. BigCommerce를 쓰는 KONG, Salesforce 기반 SharkNinja, Stripe를 쓰는 여러 판매자가 먼저다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 적격 판매자 전체로 넓힌다. UCP는 에이전트가 소비자 대신 웹을 돌아다니는 방식을 보완해 Gemini의 Tasks 같은 믿을 만한 에이전트 경험을 여는 데 힘을 보탠다."
+            "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있다. 기능과 커넥터 제공 여부는 시장과 계정마다 다르다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UCP agentic checkout\nreaches YouTube Ads",
-          "body": "Google brings agentic UCP checkout to U.S. YouTube Ads on mobile and TV, adding BigCommerce, Salesforce and Stripe.",
-          "mini_headline": "UCP checkout hits YouTube Ads",
+          "headline": "Meta's Muse for Small Business\narrives in Australia",
+          "body": "Muse for Small Business connects Instagram, Pages and Meta ad accounts so Australian owners can ask which ads deliver.",
+          "mini_headline": "Meta Muse SMB lands in Australia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Business connectors"
               },
               {
                 "t": "p",
-                "x": "We're rolling out Universal Commerce Protocol-powered checkout to YouTube Ads on mobile and TV across the U.S., letting you buy items directly with Google Pay. You can now purchase products the moment you see them in videos without opening new tabs or re-entering payment details."
+                "x": "Today, we're launching Muse for Small Business in Australia to help business owners reach new customers and grow sales with the tools they already use. New business connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk are joining existing tools such as Shopify and Canva."
               },
               {
                 "t": "p",
-                "x": "We co-developed the Universal Commerce Protocol (UCP) as an open standard with the industry. On Google, that already includes the Gemini app, as well as AI Mode and organic product listings on Search. Hundreds of thousands of brands are already active on UCP across Google."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Muse keeps working even after you close the app. You choose which accounts and information to share, and Muse asks for your approval before it publishes, sends or spends on your behalf. With Canva, you can ask Muse to create a social post or a flyer, using the brand assets already in your Canva account."
               },
               {
                 "t": "p",
-                "x": "UCP-powered checkout works within Demand Gen and Performance Max campaigns in YouTube Ads, through Google Ads and Display & Video 360. Products come from your Google Merchant Center feed."
+                "x": "You'll also be able to connect your Instagram professional account, Facebook Pages and Meta ad accounts in one step through Meta Business Manager. Muse can surface comments worth answering and draft replies, plan Facebook content, explain engagement, and show which ads are delivering results and where to focus your budget."
               },
               {
                 "t": "p",
-                "x": "New e-commerce platform integrations are rolling out, like KONG via BigCommerce, SharkNinja powered by Salesforce, and various merchants using Stripe. PayPal and WooCommerce will follow, and Shopify is expanding UCP-powered checkout on Google to all eligible merchants across the U.S., Canada, and Australia. Because UCP complements how agents can browse the web on consumers’ behalf, it helps unlock reliable agentic experiences, including Tasks in Gemini."
+                "x": "\"Muse helps you see what's working, put new ideas into practice and reach more customers,\" said Harry Lowes, Director of Mid-Market ANZ at Meta. Muse is free to get started; feature and connector availability varies by market and account."
               }
             ]
           }
         },
         "ko": {
-          "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
-          "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
-          "mini_headline": "UCP 결제, YouTube Ads로",
+          "headline": "Meta의 소상공인용\nMuse, 호주 출시",
+          "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
+          "mini_headline": "Meta Muse SMB, 호주 상륙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Business 커넥터"
               },
               {
                 "t": "p",
-                "x": "U.S. 전역의 모바일·TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃이 들어가 Google Pay로 상품을 바로 살 수 있다. 새 탭을 열거나 결제 정보를 다시 넣을 필요 없이 영상에서 상품을 본 순간 구매하면 된다."
+                "x": "Meta가 오늘 호주에 Muse for Small Business를 내놓는다. 사업주가 원래 쓰던 도구로 새 고객을 만나고 매출을 늘리게 돕는 서비스다. Shopify, Canva 같은 기존 도구에 Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 비즈니스 커넥터가 새로 붙는다."
               },
               {
                 "t": "p",
-                "x": "Universal Commerce Protocol(UCP)은 업계와 함께 만든 개방형 표준이다. Google에서는 이미 Gemini 앱과 Search의 AI Mode, 오가닉 상품 목록에 들어가 있다. Google 전반에서 UCP를 쓰는 브랜드만 수십만 개다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Muse는 앱을 닫은 뒤에도 일을 멈추지 않는다. 어떤 계정과 정보를 공유할지는 사용자가 정하고, Muse는 사용자 대신 게시하거나 보내거나 돈을 쓰기 전에 먼저 승인을 구한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 맡길 수 있다."
               },
               {
                 "t": "p",
-                "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 거쳐 YouTube Ads의 Demand Gen·Performance Max 캠페인 안에서 돌아간다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
+                "x": "Meta Business Manager로 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고 Facebook 콘텐츠를 기획하며 참여도를 풀어 설명한다. 어떤 광고가 성과를 내는지, 예산을 어디에 몰아야 하는지도 보여준다."
               },
               {
                 "t": "p",
-                "x": "이커머스 플랫폼 연동도 차례로 붙는다. BigCommerce를 쓰는 KONG, Salesforce 기반 SharkNinja, Stripe를 쓰는 여러 판매자가 먼저다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 적격 판매자 전체로 넓힌다. UCP는 에이전트가 소비자 대신 웹을 돌아다니는 방식을 보완해 Gemini의 Tasks 같은 믿을 만한 에이전트 경험을 여는 데 힘을 보탠다."
+                "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있다. 기능과 커넥터 제공 여부는 시장과 계정마다 다르다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UCPのエージェント決済\nYouTube Adsに到達",
-          "body": "GoogleはU.S.のモバイルとTVのYouTube AdsでUCP決済を始めた。",
-          "mini_headline": "UCP決済がYouTube Adsに",
+          "headline": "Meta、小規模事業者向け\nMuseを豪州で提供開始",
+          "body": "豪州の事業者はInstagramや広告アカウントをMuseに連携し、効く広告を聞ける。",
+          "mini_headline": "Meta Muse SMB、豪州に上陸",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Businessのコネクター"
               },
               {
                 "t": "p",
-                "x": "U.S.全域のモバイルとTVのYouTube AdsにUniversal Commerce Protocol-poweredのチェックアウトを展開し、Google Payで商品を直接購入できるようにする。新しいタブを開いたり支払い情報を再入力したりせずに、動画で見たその瞬間に商品を購入できる。"
+                "x": "Metaは本日、オーストラリアでMuse for Small Businessの提供を開始する。事業者がすでに使っているツールで新たな顧客に届き、売り上げを伸ばせるよう支援するものだ。Xero、Hootsuite、HubSpot、Adobe、Gusto、Zendesk向けの新しいビジネスコネクターが、ShopifyやCanvaといった既存のツールに加わる。"
               },
               {
                 "t": "p",
-                "x": "Universal Commerce Protocol(UCP)は業界と共同開発したオープン標準だ。Googleではすでに、GeminiアプリのほかSearchのAI Modeやオーガニック商品リスティングにも導入されている。Google全体で数十万のブランドがすでにUCPを利用している。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Museはアプリを閉じた後も作業を続ける。どのアカウントや情報を共有するかは利用者が選び、Museは利用者に代わって投稿、送信、支出を行う前に承認を求める。Canvaを使えば、Canvaアカウントにあるブランド素材でSNS投稿やチラシを作るようMuseに頼める。"
               },
               {
                 "t": "p",
-                "x": "UCP-poweredのチェックアウトは、Google AdsとDisplay & Video 360を通じ、YouTube AdsのDemand GenおよびPerformance Maxキャンペーン内で機能する。商品はGoogle Merchant Centerのフィードから取得される。"
+                "x": "Meta Business Managerを通じて、Instagramのプロアカウント、Facebookページ、Meta広告アカウントを一度に連携することもできる。Museは返信すべきコメントを拾い出して返信の下書きを作り、Facebookのコンテンツを計画し、エンゲージメントを説明し、どの広告が成果を上げていて予算をどこに集中すべきかを示す。"
               },
               {
                 "t": "p",
-                "x": "BigCommerce経由のKONG、Salesforceを基盤とするSharkNinja、Stripeを使う各種販売事業者など、新たな電子商取引プラットフォームとの連携が展開されている。PayPalとWooCommerceが続き、ShopifyはGoogle上のUCP-poweredチェックアウトをU.S.、カナダ、オーストラリアのすべての対象販売事業者に拡大する。UCPはエージェントが消費者に代わってウェブを閲覧する仕組みを補完するため、GeminiのTasksを含む信頼性の高いエージェント体験の実現に役立つ。"
+                "x": "「Museは、何がうまくいっているかを把握し、新しいアイデアを実行に移し、より多くの顧客に届くのを助ける」と、MetaのMid-Market ANZディレクター、Harry Lowes氏は述べた。Museは無料で始められ、機能やコネクターの提供状況は市場やアカウントによって異なる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UCP智能体结账\n登陆YouTube Ads",
-          "body": "Google在U.S.的YouTube Ads移动端和TV上推出UCP智能体结账。",
-          "mini_headline": "UCP结账登陆YouTube Ads",
+          "headline": "Meta小企业版Muse\n登陆澳大利亚",
+          "body": "澳大利亚商家借Muse连接Instagram、主页和Meta广告账户，询问哪些广告有效。",
+          "mini_headline": "Meta Muse SMB登陆澳大利亚",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Business连接器"
               },
               {
                 "t": "p",
-                "x": "我们正在U.S.全境的移动端和TV端YouTube Ads上推出Universal Commerce Protocol-powered结账功能，让你可以直接用Google Pay购买商品。现在，你在视频中看到商品的那一刻就能下单，无需打开新标签页或重新输入支付信息。"
+                "x": "Meta今天在澳大利亚推出Muse for Small Business，帮助企业主借助已在使用的工具触达新客户、提升销售额。面向Xero、Hootsuite、HubSpot、Adobe、Gusto和Zendesk的新业务连接器，将加入Shopify、Canva等现有工具的行列。"
               },
               {
                 "t": "p",
-                "x": "我们与业界共同开发了Universal Commerce Protocol（UCP）这一开放标准。在Google上，它已覆盖Gemini应用，以及Search中的AI Mode和自然商品列表。Google各平台上已有数十万个品牌在使用UCP。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "关闭应用后，Muse仍会继续工作。由你选择共享哪些账户和信息，Muse在代你发布、发送或花钱之前会先征得你的批准。借助Canva，你可以让Muse用Canva账户中已有的品牌素材制作社交帖子或传单。"
               },
               {
                 "t": "p",
-                "x": "UCP-powered结账可通过Google Ads和Display & Video 360，在YouTube Ads的Demand Gen与Performance Max广告系列中使用。商品来自你的Google Merchant Center数据源。"
+                "x": "你还可以通过Meta Business Manager一步连接Instagram专业账户、Facebook主页和Meta广告账户。Muse能挑出值得回复的评论并起草回复、规划Facebook内容、解读互动情况，并显示哪些广告正在带来效果、预算应集中在哪里。"
               },
               {
                 "t": "p",
-                "x": "新的电商平台集成正陆续上线，例如通过BigCommerce接入的KONG、基于Salesforce的SharkNinja，以及使用Stripe的多家商家。PayPal和WooCommerce将随后跟进，Shopify也正将Google上的UCP-powered结账扩展到U.S.、加拿大和澳大利亚的所有符合条件的商家。由于UCP与智能体代表消费者浏览网页的方式相辅相成，它有助于实现可靠的智能体体验，包括Gemini中的Tasks。"
+                "x": "Meta的Mid-Market ANZ总监Harry Lowes表示：“Muse帮助你看清什么有效，把新想法付诸实践，并触达更多客户。”Muse可免费开始使用；功能和连接器的可用性因市场和账户而异。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El checkout agéntico de UCP\nllega a YouTube Ads",
-          "body": "Google lleva el checkout agéntico de UCP a YouTube Ads en móviles y TV en U.S., con BigCommerce, Salesforce y Stripe.",
-          "mini_headline": "El checkout de UCP llega a YouTube Ads",
+          "headline": "Muse for Small Business de Meta\nllega a Australia",
+          "body": "En Australia, Muse for Small Business une Instagram, Pages y cuentas de anuncios de Meta para ver qué anuncio rinde.",
+          "mini_headline": "Meta Muse SMB llega a Australia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Conectores de Muse for Small Business"
               },
               {
                 "t": "p",
-                "x": "Estamos implementando el checkout Universal Commerce Protocol-powered en YouTube Ads para móviles y TV en todo U.S., lo que permite comprar artículos directamente con Google Pay. Ahora puedes comprar productos en el momento en que los ves en los videos, sin abrir nuevas pestañas ni volver a introducir los datos de pago."
+                "x": "Hoy lanzamos Muse for Small Business en Australia para ayudar a los dueños de negocios a llegar a nuevos clientes y aumentar sus ventas con las herramientas que ya usan. Nuevos conectores empresariales para Xero, Hootsuite, HubSpot, Adobe, Gusto y Zendesk se suman a herramientas existentes como Shopify y Canva."
               },
               {
                 "t": "p",
-                "x": "Desarrollamos junto con la industria el Universal Commerce Protocol (UCP) como estándar abierto. En Google, ya incluye la app Gemini, así como AI Mode y las fichas orgánicas de productos en Search. Cientos de miles de marcas ya están activas en UCP en Google."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Muse sigue trabajando incluso después de cerrar la aplicación. Tú eliges qué cuentas e información compartir, y Muse pide tu aprobación antes de publicar, enviar o gastar en tu nombre. Con Canva, puedes pedirle a Muse que cree una publicación para redes sociales o un folleto con los recursos de marca que ya tienes en tu cuenta de Canva."
               },
               {
                 "t": "p",
-                "x": "El checkout UCP-powered funciona en las campañas Demand Gen y Performance Max de YouTube Ads, a través de Google Ads y Display & Video 360. Los productos proceden de tu feed de Google Merchant Center."
+                "x": "También podrás conectar en un solo paso tu cuenta profesional de Instagram, tus páginas de Facebook y tus cuentas publicitarias de Meta a través de Meta Business Manager. Muse puede destacar los comentarios que vale la pena responder y redactar respuestas, planificar contenido de Facebook, explicar la interacción y mostrar qué anuncios están dando resultados y dónde concentrar el presupuesto."
               },
               {
                 "t": "p",
-                "x": "Se están implementando nuevas integraciones con plataformas de comercio electrónico, como KONG a través de BigCommerce, SharkNinja con Salesforce y diversos comerciantes que usan Stripe. PayPal y WooCommerce llegarán después, y Shopify está ampliando el checkout UCP-powered en Google a todos los comerciantes elegibles de U.S., Canadá y Australia. Como UCP complementa la forma en que los agentes pueden navegar por la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas fiables, incluidas las Tasks en Gemini."
+                "x": "“Muse te ayuda a ver qué funciona, poner en práctica nuevas ideas y llegar a más clientes”, dijo Harry Lowes, director de Mid-Market ANZ en Meta. Empezar a usar Muse es gratis; la disponibilidad de funciones y conectores varía según el mercado y la cuenta."
               }
             ]
           }
@@ -881,137 +893,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "UCP 에이전트 결제\nYouTube Ads 상륙",
-          "body": "Google이 U.S. YouTube Ads 모바일·TV에 UCP 결제를 열었다.",
-          "mini_headline": "UCP 결제, YouTube Ads로",
+          "headline": "Meta의 소상공인용\nMuse, 호주 출시",
+          "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
+          "mini_headline": "Meta Muse SMB, 호주 상륙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Business 커넥터"
               },
               {
                 "t": "p",
-                "x": "U.S. 전역의 모바일과 TV YouTube Ads에 Universal Commerce Protocol-powered 체크아웃을 도입해 Google Pay로 상품을 바로 살 수 있게 한다. 이제 새 탭을 열거나 결제 정보를 다시 입력하지 않고도 영상에서 상품을 본 순간 구매할 수 있다."
+                "x": "Meta는 오늘 호주에서 Muse for Small Business를 출시한다. 사업주가 이미 쓰는 도구로 새 고객을 만나고 매출을 늘리도록 돕는 서비스다. Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 새 비즈니스 커넥터가 Shopify, Canva 같은 기존 도구에 더해진다."
               },
               {
                 "t": "p",
-                "x": "Universal Commerce Protocol(UCP)은 업계와 함께 공동 개발한 개방형 표준이다. Google에서는 이미 Gemini 앱은 물론 Search의 AI Mode와 오가닉 상품 목록에도 적용돼 있다. Google 전반에서 수십만 개 브랜드가 이미 UCP를 쓰고 있다."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Muse는 앱을 닫은 뒤에도 계속 일한다. 어떤 계정과 정보를 공유할지는 사용자가 고르고, Muse는 사용자를 대신해 게시하거나 보내거나 돈을 쓰기 전에 승인을 요청한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 요청할 수 있다."
               },
               {
                 "t": "p",
-                "x": "UCP-powered 체크아웃은 Google Ads와 Display & Video 360을 통해 YouTube Ads의 Demand Gen 및 Performance Max 캠페인 안에서 작동한다. 상품 정보는 Google Merchant Center 피드에서 가져온다."
+                "x": "Meta Business Manager를 통해 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고, Facebook 콘텐츠를 기획하고, 참여도를 설명하며, 어떤 광고가 성과를 내는지와 예산을 어디에 집중할지 보여준다."
               },
               {
                 "t": "p",
-                "x": "BigCommerce를 통한 KONG, Salesforce 기반의 SharkNinja, Stripe를 쓰는 여러 판매자 등 새로운 이커머스 플랫폼 연동이 순차 적용되고 있다. PayPal과 WooCommerce가 뒤를 잇고, Shopify는 Google에서의 UCP-powered 체크아웃을 U.S., 캐나다, 호주의 모든 적격 판매자로 확대한다. UCP는 에이전트가 소비자 대신 웹을 탐색하는 방식을 보완하므로, Gemini의 Tasks를 비롯해 신뢰할 수 있는 에이전트 경험을 여는 데 도움이 된다."
+                "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있으며, 기능과 커넥터 제공 여부는 시장과 계정에 따라 다르다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UCPのエージェント決済\nYouTube Adsに到達",
-          "body": "GoogleはU.S.のモバイルとTVのYouTube AdsでUCP決済を始めた。",
-          "mini_headline": "UCP決済がYouTube Adsに",
+          "headline": "Meta、小規模事業者向け\nMuseを豪州で提供開始",
+          "body": "豪州の事業者はInstagramや広告アカウントをMuseに連携し、効く広告を聞ける。",
+          "mini_headline": "Meta Muse SMB、豪州に上陸",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Businessのコネクター"
               },
               {
                 "t": "p",
-                "x": "U.S.全域のモバイルとTVのYouTube AdsにUniversal Commerce Protocol-poweredのチェックアウトを展開し、Google Payで商品を直接購入できるようにする。新しいタブを開いたり支払い情報を再入力したりせずに、動画で見たその瞬間に商品を購入できる。"
+                "x": "Metaは本日、オーストラリアでMuse for Small Businessの提供を開始する。事業者がすでに使っているツールで新たな顧客に届き、売り上げを伸ばせるよう支援するものだ。Xero、Hootsuite、HubSpot、Adobe、Gusto、Zendesk向けの新しいビジネスコネクターが、ShopifyやCanvaといった既存のツールに加わる。"
               },
               {
                 "t": "p",
-                "x": "Universal Commerce Protocol(UCP)は業界と共同開発したオープン標準だ。Googleではすでに、GeminiアプリのほかSearchのAI Modeやオーガニック商品リスティングにも導入されている。Google全体で数十万のブランドがすでにUCPを利用している。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Museはアプリを閉じた後も作業を続ける。どのアカウントや情報を共有するかは利用者が選び、Museは利用者に代わって投稿、送信、支出を行う前に承認を求める。Canvaを使えば、Canvaアカウントにあるブランド素材でSNS投稿やチラシを作るようMuseに頼める。"
               },
               {
                 "t": "p",
-                "x": "UCP-poweredのチェックアウトは、Google AdsとDisplay & Video 360を通じ、YouTube AdsのDemand GenおよびPerformance Maxキャンペーン内で機能する。商品はGoogle Merchant Centerのフィードから取得される。"
+                "x": "Meta Business Managerを通じて、Instagramのプロアカウント、Facebookページ、Meta広告アカウントを一度に連携することもできる。Museは返信すべきコメントを拾い出して返信の下書きを作り、Facebookのコンテンツを計画し、エンゲージメントを説明し、どの広告が成果を上げていて予算をどこに集中すべきかを示す。"
               },
               {
                 "t": "p",
-                "x": "BigCommerce経由のKONG、Salesforceを基盤とするSharkNinja、Stripeを使う各種販売事業者など、新たな電子商取引プラットフォームとの連携が展開されている。PayPalとWooCommerceが続き、ShopifyはGoogle上のUCP-poweredチェックアウトをU.S.、カナダ、オーストラリアのすべての対象販売事業者に拡大する。UCPはエージェントが消費者に代わってウェブを閲覧する仕組みを補完するため、GeminiのTasksを含む信頼性の高いエージェント体験の実現に役立つ。"
+                "x": "「Museは、何がうまくいっているかを把握し、新しいアイデアを実行に移し、より多くの顧客に届くのを助ける」と、MetaのMid-Market ANZディレクター、Harry Lowes氏は述べた。Museは無料で始められ、機能やコネクターの提供状況は市場やアカウントによって異なる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UCP智能体结账\n登陆YouTube Ads",
-          "body": "Google在U.S.的YouTube Ads移动端和TV上推出UCP智能体结账。",
-          "mini_headline": "UCP结账登陆YouTube Ads",
+          "headline": "Meta小企业版Muse\n登陆澳大利亚",
+          "body": "澳大利亚商家借Muse连接Instagram、主页和Meta广告账户，询问哪些广告有效。",
+          "mini_headline": "Meta Muse SMB登陆澳大利亚",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Muse for Small Business连接器"
               },
               {
                 "t": "p",
-                "x": "我们正在U.S.全境的移动端和TV端YouTube Ads上推出Universal Commerce Protocol-powered结账功能，让你可以直接用Google Pay购买商品。现在，你在视频中看到商品的那一刻就能下单，无需打开新标签页或重新输入支付信息。"
+                "x": "Meta今天在澳大利亚推出Muse for Small Business，帮助企业主借助已在使用的工具触达新客户、提升销售额。面向Xero、Hootsuite、HubSpot、Adobe、Gusto和Zendesk的新业务连接器，将加入Shopify、Canva等现有工具的行列。"
               },
               {
                 "t": "p",
-                "x": "我们与业界共同开发了Universal Commerce Protocol（UCP）这一开放标准。在Google上，它已覆盖Gemini应用，以及Search中的AI Mode和自然商品列表。Google各平台上已有数十万个品牌在使用UCP。"
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "关闭应用后，Muse仍会继续工作。由你选择共享哪些账户和信息，Muse在代你发布、发送或花钱之前会先征得你的批准。借助Canva，你可以让Muse用Canva账户中已有的品牌素材制作社交帖子或传单。"
               },
               {
                 "t": "p",
-                "x": "UCP-powered结账可通过Google Ads和Display & Video 360，在YouTube Ads的Demand Gen与Performance Max广告系列中使用。商品来自你的Google Merchant Center数据源。"
+                "x": "你还可以通过Meta Business Manager一步连接Instagram专业账户、Facebook主页和Meta广告账户。Muse能挑出值得回复的评论并起草回复、规划Facebook内容、解读互动情况，并显示哪些广告正在带来效果、预算应集中在哪里。"
               },
               {
                 "t": "p",
-                "x": "新的电商平台集成正陆续上线，例如通过BigCommerce接入的KONG、基于Salesforce的SharkNinja，以及使用Stripe的多家商家。PayPal和WooCommerce将随后跟进，Shopify也正将Google上的UCP-powered结账扩展到U.S.、加拿大和澳大利亚的所有符合条件的商家。由于UCP与智能体代表消费者浏览网页的方式相辅相成，它有助于实现可靠的智能体体验，包括Gemini中的Tasks。"
+                "x": "Meta的Mid-Market ANZ总监Harry Lowes表示：“Muse帮助你看清什么有效，把新想法付诸实践，并触达更多客户。”Muse可免费开始使用；功能和连接器的可用性因市场和账户而异。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El checkout agéntico de UCP\nllega a YouTube Ads",
-          "body": "Google lleva el checkout agéntico de UCP a YouTube Ads en móviles y TV en U.S., con BigCommerce, Salesforce y Stripe.",
-          "mini_headline": "El checkout de UCP llega a YouTube Ads",
+          "headline": "Muse for Small Business de Meta\nllega a Australia",
+          "body": "En Australia, Muse for Small Business une Instagram, Pages y cuentas de anuncios de Meta para ver qué anuncio rinde.",
+          "mini_headline": "Meta Muse SMB llega a Australia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+                "cap": "Conectores de Muse for Small Business"
               },
               {
                 "t": "p",
-                "x": "Estamos implementando el checkout Universal Commerce Protocol-powered en YouTube Ads para móviles y TV en todo U.S., lo que permite comprar artículos directamente con Google Pay. Ahora puedes comprar productos en el momento en que los ves en los videos, sin abrir nuevas pestañas ni volver a introducir los datos de pago."
+                "x": "Hoy lanzamos Muse for Small Business en Australia para ayudar a los dueños de negocios a llegar a nuevos clientes y aumentar sus ventas con las herramientas que ya usan. Nuevos conectores empresariales para Xero, Hootsuite, HubSpot, Adobe, Gusto y Zendesk se suman a herramientas existentes como Shopify y Canva."
               },
               {
                 "t": "p",
-                "x": "Desarrollamos junto con la industria el Universal Commerce Protocol (UCP) como estándar abierto. En Google, ya incluye la app Gemini, así como AI Mode y las fichas orgánicas de productos en Search. Cientos de miles de marcas ya están activas en UCP en Google."
-              },
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UCP_Inline_2.mp4"
+                "x": "Muse sigue trabajando incluso después de cerrar la aplicación. Tú eliges qué cuentas e información compartir, y Muse pide tu aprobación antes de publicar, enviar o gastar en tu nombre. Con Canva, puedes pedirle a Muse que cree una publicación para redes sociales o un folleto con los recursos de marca que ya tienes en tu cuenta de Canva."
               },
               {
                 "t": "p",
-                "x": "El checkout UCP-powered funciona en las campañas Demand Gen y Performance Max de YouTube Ads, a través de Google Ads y Display & Video 360. Los productos proceden de tu feed de Google Merchant Center."
+                "x": "También podrás conectar en un solo paso tu cuenta profesional de Instagram, tus páginas de Facebook y tus cuentas publicitarias de Meta a través de Meta Business Manager. Muse puede destacar los comentarios que vale la pena responder y redactar respuestas, planificar contenido de Facebook, explicar la interacción y mostrar qué anuncios están dando resultados y dónde concentrar el presupuesto."
               },
               {
                 "t": "p",
-                "x": "Se están implementando nuevas integraciones con plataformas de comercio electrónico, como KONG a través de BigCommerce, SharkNinja con Salesforce y diversos comerciantes que usan Stripe. PayPal y WooCommerce llegarán después, y Shopify está ampliando el checkout UCP-powered en Google a todos los comerciantes elegibles de U.S., Canadá y Australia. Como UCP complementa la forma en que los agentes pueden navegar por la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas fiables, incluidas las Tasks en Gemini."
+                "x": "“Muse te ayuda a ver qué funciona, poner en práctica nuevas ideas y llegar a más clientes”, dijo Harry Lowes, director de Mid-Market ANZ en Meta. Empezar a usar Muse es gratis; la disponibilidad de funciones y conectores varía según el mercado y la cuenta."
               }
             ]
           }
@@ -1019,15 +1019,15 @@
       }
     },
     {
-      "id": "butlertill-agentic-buying",
+      "id": "idomoo-samsung-ai-video-ads",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
-      "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
-      "mini_headline": "Butler/Till, 구매 20% 에이전트로",
+      "headline": "Idomoo·Samsung\nAI-made CTV 광고",
+      "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
+      "mini_headline": "CTV용 AI 영상 광고",
       "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
+      "source": "AdExchanger",
+      "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1035,173 +1035,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+            "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "이 직원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월이면 그 두 배를 에이전트에 넘길 계획이다."
+            "x": "광고주 손에는 이제 광고 크리에이티브를 싸고 쉽게 만드는 AI 도구가 넘쳐난다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너가 됐다. 그동안 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는 브랜드를 가른 건 값비싼 영상 제작 과정이었고, 두 회사는 이 과정을 없애려 한다."
           },
           {
             "t": "p",
-            "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자의 동력으로 Model Context Protocol, 곧 MCP를 꼽았다. MCP 서버를 연 플랫폼이라면 따로 연동하지 않아도 에이전트가 구매할 수 있다는 얘기다. 대표 사례로는 Meta의 서버를 들었다."
+            "x": "Idomoo가 만든 것은 자체 렌더링 엔진 VASCO, 영상 생성 모델 Strata, 자율 영상 에이전트 Lucas다. Strata는 API와 MCP 연결로 들어온 데이터에 맞춰 영상 레이어를 고친다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명, 지금까지 받은 투자는 7000만 달러다."
           },
           {
             "t": "p",
-            "x": "내년 12월까지 구매의 오분의 일을 에이전트가 처리해도 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 잡는다."
+            "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 만든다. 다만 프리미엄 지면인 Samsung TVs 홈 화면 광고에는 손대지 않는다."
           },
           {
             "t": "p",
-            "x": "손이 많이 가는 계획이다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 건 전부 사람에게 넘긴다. Butler/Till의 첫 에이전트 구매는 2025년 연말 시즌 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 진행됐고, DSP 수수료를 크게 줄였다. 뒤이어 iHeartMedia와 CTV, 디스플레이, 오디오 파일럿을 돌렸다."
+            "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브로 $50,000을 받을 수도, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Butler/Till hands a fifth\nof its buying to agents",
-          "body": "Butler/Till expects agents to run about 10% of its buying by January and 20% by December 2027, under human oversight.",
-          "mini_headline": "Butler/Till goes 20% agentic",
+          "headline": "Idomoo and Samsung bet on\nAI-made video ads for CTV",
+          "body": "Idomoo and Samsung pitch AI-generated video ads to cut the costly production that keeps brands off CTV and DOOH.",
+          "mini_headline": "AI video ads for CTV",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December."
+                "x": "Advertisers now have a multitude of cheap and easy AI tools for generating ad creative. Idomoo, a video ad generation vendor launched back in 2007, is now the partner for Samsung's automated video-generation tool, Visual eXperience Transformation (VXT). The point is to eliminate the expensive video production process that used to limit which brands could advertise on CTV, DOOH and online video feeds."
               },
               {
                 "t": "p",
-                "x": "VP of channel activation Ryan Lammela said the investments were being driven by the Model Context Protocol, or MCP: every platform that opens an MCP server becomes somewhere an agent can buy without a bespoke integration. He singled out Meta’s server as the example."
+                "x": "Idomoo built its own rendering engine, VASCO, and a video generation model, Strata, which modifies video layers based on data ingested via API and MCP connections, plus an autonomous video agent, Lucas. Advertising makes up about half of Idomoo's business; it has 70 employees and has raised $70 million to date."
               },
               {
                 "t": "p",
-                "x": "Even with a fifth of all its buying through agents by next December, he expects “most of our buying will still happen like the quote-unquote traditional way.” WPP doesn’t expect its buying agent to handle scaled buys until 2028 at the earliest."
+                "x": "Lucas has been integrated with VXT since August and generates video ads across Samsung's DOOH network and for midroll ads on Samsung TV Plus FAST channels, but will not touch home screen ads on Samsung TVs, a premium placement."
               },
               {
                 "t": "p",
-                "x": "The plan involves a lot of babysitting: agents pull in data every day and anything that looks off gets kicked to a person. Butler/Till’s first agentic buy, for brewer Geloso Beverage Group alongside Pubmatic, ran over the 2025 holidays and slashed DSP fees; pilots in CTV, display and audio with iHeartMedia followed."
+                "x": "An agency might charge $50,000 for award-winning creative, or sell a generative-AI production package for 10% of the price, co-founder and CTO Danny Kalish said. \"Now you have the choice.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
-          "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
-          "mini_headline": "Butler/Till, 구매 20% 에이전트로",
+          "headline": "Idomoo·Samsung\nAI-made CTV 광고",
+          "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
+          "mini_headline": "CTV용 AI 영상 광고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "이 직원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월이면 그 두 배를 에이전트에 넘길 계획이다."
+                "x": "광고주 손에는 이제 광고 크리에이티브를 싸고 쉽게 만드는 AI 도구가 넘쳐난다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너가 됐다. 그동안 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는 브랜드를 가른 건 값비싼 영상 제작 과정이었고, 두 회사는 이 과정을 없애려 한다."
               },
               {
                 "t": "p",
-                "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자의 동력으로 Model Context Protocol, 곧 MCP를 꼽았다. MCP 서버를 연 플랫폼이라면 따로 연동하지 않아도 에이전트가 구매할 수 있다는 얘기다. 대표 사례로는 Meta의 서버를 들었다."
+                "x": "Idomoo가 만든 것은 자체 렌더링 엔진 VASCO, 영상 생성 모델 Strata, 자율 영상 에이전트 Lucas다. Strata는 API와 MCP 연결로 들어온 데이터에 맞춰 영상 레이어를 고친다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명, 지금까지 받은 투자는 7000만 달러다."
               },
               {
                 "t": "p",
-                "x": "내년 12월까지 구매의 오분의 일을 에이전트가 처리해도 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 잡는다."
+                "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 만든다. 다만 프리미엄 지면인 Samsung TVs 홈 화면 광고에는 손대지 않는다."
               },
               {
                 "t": "p",
-                "x": "손이 많이 가는 계획이다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 건 전부 사람에게 넘긴다. Butler/Till의 첫 에이전트 구매는 2025년 연말 시즌 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 진행됐고, DSP 수수료를 크게 줄였다. 뒤이어 iHeartMedia와 CTV, 디스플레이, 오디오 파일럿을 돌렸다."
+                "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브로 $50,000을 받을 수도, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Butler/Tillが\n購買五分の一をエージェントに",
-          "body": "Butler/Tillは購買の約10%を1月、20%を2027年末にエージェントへ移す。",
-          "mini_headline": "Butler/Till、20%をエージェントに",
+          "headline": "IdomooとSamsung\nCTVにAI-made広告",
+          "body": "IdomooとSamsungは、AI-generated広告でCTVの制作費を抑える。",
+          "mini_headline": "CTV向けAI動画広告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "この従業員所有のエージェンシーでは、メディア購買の約10%を1月までに、12月までにはその倍をエージェントが担う見通しだ。"
+                "x": "広告主は今や、広告クリエイティブを生成する安価で手軽なAIツールを数多く手にしている。2007年創業の動画広告生成ベンダーIdomooは、Samsungの自動動画生成ツールVisual eXperience Transformation（VXT）のパートナーとなった。狙いは、CTV、DOOH、オンライン動画フィードに広告を出せるブランドを限ってきた高額な動画制作プロセスをなくすことだ。"
               },
               {
                 "t": "p",
-                "x": "チャネル・アクティベーション担当VPのRyan Lammelaによれば、投資を後押ししているのはModel Context Protocol、つまりMCPだ。MCPサーバーを公開するプラットフォームはどれも、個別の統合なしにエージェントが購買できる場になる。彼はその例としてMetaのサーバーを挙げた。"
+                "x": "Idomooは独自のレンダリングエンジンVASCOと、APIやMCP接続で取り込んだデータに基づいて動画レイヤーを変更する動画生成モデルStrata、さらに自律型の動画エージェントLucasを開発した。広告はIdomooの事業の約半分を占める。従業員は70人で、これまでに7000万ドルを調達している。"
               },
               {
                 "t": "p",
-                "x": "来年12月までに購買全体の五分の一をエージェント経由にしても、彼は「購買の大半は依然として、いわゆる従来のやり方で行われる」と見ている。WPPは、自社の購買エージェントが大規模な買い付けを担うのは早くても2028年になると見込んでいる。"
+                "x": "Lucasは8月からVXTに統合されており、SamsungのDOOHネットワーク全体と、Samsung TV PlusのFASTチャンネルのミッドロール広告向けに動画広告を生成している。ただし、プレミアム枠であるSamsung TVsのホーム画面広告には関与しない。"
               },
               {
                 "t": "p",
-                "x": "この計画には多くの見守りが伴う。エージェントは毎日データを取り込み、おかしく見えるものはすべて人間に回される。Butler/Tillにとって初のエージェント購買は、ビール会社Geloso Beverage Group向けにPubmaticと組んで2025年のホリデーシーズンに実施され、DSP手数料を大幅に削減した。その後、iHeartMediaとのCTV、ディスプレイ、オーディオでのパイロットが続いた。"
+                "x": "共同創業者でCTOのDanny Kalish氏によれば、エージェンシーは受賞級のクリエイティブに5万ドルを請求することもあれば、generative-AIによる制作パッケージをその10%の価格で売ることもできる。「今は選択肢がある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Butler/Till\n五分之一采购交给智能体",
-          "body": "Butler/Till计划人工监督下，1月约10%、2027年12月达20%采购交智能体。",
-          "mini_headline": "Butler/Till两成采购交给智能体",
+          "headline": "Idomoo与Samsung\nAI-made CTV广告",
+          "body": "Idomoo与Samsung推AI-generated广告，降低CTV与DOOH制作成本。",
+          "mini_headline": "面向CTV的AI视频广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "这家员工持股的代理商预计，到1月约10%的媒体采购将由智能体处理，到12月这一比例将翻倍。"
+                "x": "广告主如今有大量廉价易用的AI工具来生成广告创意。成立于2007年的视频广告生成供应商Idomoo，现已成为Samsung自动视频生成工具Visual eXperience Transformation（VXT）的合作伙伴。其目的是消除昂贵的视频制作流程，正是这一流程限制了哪些品牌能在CTV、DOOH和在线视频信息流上投放广告。"
               },
               {
                 "t": "p",
-                "x": "渠道激活副总裁（VP）Ryan Lammela表示，推动这些投资的是Model Context Protocol，即MCP：每个开放MCP服务器的平台，都会成为智能体无需定制集成即可采购的地方。他特别以Meta的服务器为例。"
+                "x": "Idomoo自建了渲染引擎VASCO、可根据通过API和MCP连接导入的数据修改视频图层的视频生成模型Strata，以及自主视频代理Lucas。广告约占Idomoo业务的一半；公司有70名员工，迄今已融资7000万美元。"
               },
               {
                 "t": "p",
-                "x": "即便到明年12月有五分之一的采购通过智能体完成，他仍预计“我们大部分的采购仍会以所谓的传统方式进行”。WPP预计其采购智能体最早也要到2028年才能处理规模化采购。"
+                "x": "Lucas自8月起与VXT集成，为Samsung的DOOH网络以及Samsung TV Plus FAST频道的中插广告生成视频广告，但不会涉及Samsung TVs主屏幕广告这一高端版位。"
               },
               {
                 "t": "p",
-                "x": "这一计划需要大量看护：智能体每天拉取数据，任何看起来不对劲的情况都会转交给人处理。Butler/Till首次智能体采购是与Pubmatic合作，为啤酒商Geloso Beverage Group在2025年假日季开展的，大幅削减了DSP费用；随后又与iHeartMedia在CTV、展示和音频领域进行了试点。"
+                "x": "联合创始人兼CTO Danny Kalish表示，代理商可能为获奖级创意收费5万美元，也可能以该价格的10%出售generative-AI制作套餐。“现在你有了选择。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Butler/Till cede una quinta\nparte de sus compras a agentes",
-          "body": "Butler/Till prevé que agentes hagan cerca del 10% de sus compras en enero y el 20% en diciembre de 2027.",
-          "mini_headline": "Butler/Till apuesta un 20% a agentes",
+          "headline": "Idomoo y Samsung apuestan por\nanuncios AI-made para CTV",
+          "body": "Idomoo y Samsung proponen anuncios AI-generated para abaratar la producción que aleja a las marcas de CTV y DOOH.",
+          "mini_headline": "Anuncios de video con IA para CTV",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Los agentes deberían gestionar cerca del 10% de las compras de medios de la agencia, propiedad de sus empleados, para enero, y el doble para diciembre."
+                "x": "Los anunciantes tienen ahora una multitud de herramientas de IA baratas y sencillas para generar creatividades publicitarias. Idomoo, un proveedor de generación de anuncios en video fundado en 2007, es ahora socio de la herramienta automatizada de generación de video de Samsung, Visual eXperience Transformation (VXT). El objetivo es eliminar el costoso proceso de producción de video que antes limitaba qué marcas podían anunciarse en CTV, DOOH y feeds de video en línea."
               },
               {
                 "t": "p",
-                "x": "El VP de activación de canales, Ryan Lammela, dijo que las inversiones están impulsadas por el Model Context Protocol, o MCP: cada plataforma que abre un servidor MCP se convierte en un lugar donde un agente puede comprar sin una integración a medida. Puso como ejemplo el servidor de Meta."
+                "x": "Idomoo desarrolló su propio motor de renderizado, VASCO, y un modelo de generación de video, Strata, que modifica capas de video a partir de datos recibidos mediante conexiones API y MCP, además de un agente de video autónomo, Lucas. La publicidad representa cerca de la mitad del negocio de Idomoo; la empresa tiene 70 empleados y ha recaudado 70 millones de dólares hasta la fecha."
               },
               {
                 "t": "p",
-                "x": "Incluso con una quinta parte de todas sus compras realizadas por agentes para el próximo diciembre, espera que “la mayor parte de nuestras compras siga haciéndose de la forma, entre comillas, tradicional”. WPP no prevé que su agente de compras gestione compras a escala hasta 2028 como pronto."
+                "x": "Lucas está integrado con VXT desde agosto y genera anuncios en video en toda la red DOOH de Samsung y para anuncios midroll en los canales FAST de Samsung TV Plus, pero no tocará los anuncios de la pantalla de inicio de los televisores Samsung (Samsung TVs), una ubicación premium."
               },
               {
                 "t": "p",
-                "x": "El plan requiere mucha vigilancia: los agentes recopilan datos a diario y todo lo que parece anómalo se deriva a una persona. La primera compra agéntica de Butler/Till, para la cervecera Geloso Beverage Group junto con Pubmatic, se realizó durante las fiestas de 2025 y redujo drásticamente las comisiones de DSP; después llegaron pilotos en CTV, display y audio con iHeartMedia."
+                "x": "Una agencia podría cobrar 50.000 dólares por una creatividad premiada, o vender un paquete de producción con generative-AI por el 10% de ese precio, dijo el cofundador y CTO Danny Kalish. “Ahora tienes la opción”."
               }
             ]
           }
@@ -1209,121 +1215,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Butler/Till,\n구매 오분의 일 에이전트에",
-          "body": "Butler/Till 구매, 1월 10%·2027년 말 20%를 에이전트가 맡는다.",
-          "mini_headline": "Butler/Till, 구매 20% 에이전트로",
+          "headline": "Idomoo·Samsung\nAI-made CTV 광고",
+          "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
+          "mini_headline": "CTV용 AI 영상 광고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "이 종업원 소유 에이전시는 1월까지 미디어 구매의 약 10%를, 12월까지는 그 두 배를 에이전트에 맡길 계획이다."
+                "x": "광고주는 이제 광고 크리에이티브를 만드는 싸고 쉬운 AI 도구를 잔뜩 갖게 됐다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 이제 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너다. 목표는 어떤 브랜드가 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는지를 제한해 온 값비싼 영상 제작 과정을 없애는 것이다."
               },
               {
                 "t": "p",
-                "x": "채널 액티베이션 담당 VP Ryan Lammela는 이 투자를 이끄는 것이 Model Context Protocol, 즉 MCP라고 말했다. MCP 서버를 여는 플랫폼은 모두 별도 연동 없이 에이전트가 구매할 수 있는 곳이 된다는 것이다. 그는 대표적인 예로 Meta의 서버를 꼽았다."
+                "x": "Idomoo는 자체 렌더링 엔진 VASCO와, API 및 MCP 연결로 받아들인 데이터에 따라 영상 레이어를 수정하는 영상 생성 모델 Strata, 그리고 자율 영상 에이전트 Lucas를 만들었다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명이고, 지금까지 7000만 달러를 투자받았다."
               },
               {
                 "t": "p",
-                "x": "내년 12월까지 전체 구매의 오분의 일을 에이전트로 처리하더라도, 그는 “구매 대부분은 여전히 이른바 전통적인 방식으로 이뤄질 것”으로 본다. WPP는 자사 구매 에이전트가 대규모 구매를 맡는 시점을 빨라야 2028년으로 예상한다."
+                "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 생성한다. 다만 프리미엄 지면인 Samsung TVs의 홈 화면 광고에는 손대지 않는다."
               },
               {
                 "t": "p",
-                "x": "이 계획에는 손이 많이 간다. 에이전트가 매일 데이터를 끌어오고, 이상해 보이는 것은 모두 사람에게 넘어간다. Butler/Till의 첫 에이전트 구매는 Pubmatic과 함께 맥주 회사 Geloso Beverage Group을 위해 2025년 연말 시즌에 진행됐고 DSP 수수료를 크게 줄였다. 이후 iHeartMedia와 함께한 CTV, 디스플레이, 오디오 파일럿이 이어졌다."
+                "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브에 $50,000을 받을 수도 있고, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Butler/Tillが\n購買五分の一をエージェントに",
-          "body": "Butler/Tillは購買の約10%を1月、20%を2027年末にエージェントへ移す。",
-          "mini_headline": "Butler/Till、20%をエージェントに",
+          "headline": "IdomooとSamsung\nCTVにAI-made広告",
+          "body": "IdomooとSamsungは、AI-generated広告でCTVの制作費を抑える。",
+          "mini_headline": "CTV向けAI動画広告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "この従業員所有のエージェンシーでは、メディア購買の約10%を1月までに、12月までにはその倍をエージェントが担う見通しだ。"
+                "x": "広告主は今や、広告クリエイティブを生成する安価で手軽なAIツールを数多く手にしている。2007年創業の動画広告生成ベンダーIdomooは、Samsungの自動動画生成ツールVisual eXperience Transformation（VXT）のパートナーとなった。狙いは、CTV、DOOH、オンライン動画フィードに広告を出せるブランドを限ってきた高額な動画制作プロセスをなくすことだ。"
               },
               {
                 "t": "p",
-                "x": "チャネル・アクティベーション担当VPのRyan Lammelaによれば、投資を後押ししているのはModel Context Protocol、つまりMCPだ。MCPサーバーを公開するプラットフォームはどれも、個別の統合なしにエージェントが購買できる場になる。彼はその例としてMetaのサーバーを挙げた。"
+                "x": "Idomooは独自のレンダリングエンジンVASCOと、APIやMCP接続で取り込んだデータに基づいて動画レイヤーを変更する動画生成モデルStrata、さらに自律型の動画エージェントLucasを開発した。広告はIdomooの事業の約半分を占める。従業員は70人で、これまでに7000万ドルを調達している。"
               },
               {
                 "t": "p",
-                "x": "来年12月までに購買全体の五分の一をエージェント経由にしても、彼は「購買の大半は依然として、いわゆる従来のやり方で行われる」と見ている。WPPは、自社の購買エージェントが大規模な買い付けを担うのは早くても2028年になると見込んでいる。"
+                "x": "Lucasは8月からVXTに統合されており、SamsungのDOOHネットワーク全体と、Samsung TV PlusのFASTチャンネルのミッドロール広告向けに動画広告を生成している。ただし、プレミアム枠であるSamsung TVsのホーム画面広告には関与しない。"
               },
               {
                 "t": "p",
-                "x": "この計画には多くの見守りが伴う。エージェントは毎日データを取り込み、おかしく見えるものはすべて人間に回される。Butler/Tillにとって初のエージェント購買は、ビール会社Geloso Beverage Group向けにPubmaticと組んで2025年のホリデーシーズンに実施され、DSP手数料を大幅に削減した。その後、iHeartMediaとのCTV、ディスプレイ、オーディオでのパイロットが続いた。"
+                "x": "共同創業者でCTOのDanny Kalish氏によれば、エージェンシーは受賞級のクリエイティブに5万ドルを請求することもあれば、generative-AIによる制作パッケージをその10%の価格で売ることもできる。「今は選択肢がある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Butler/Till\n五分之一采购交给智能体",
-          "body": "Butler/Till计划人工监督下，1月约10%、2027年12月达20%采购交智能体。",
-          "mini_headline": "Butler/Till两成采购交给智能体",
+          "headline": "Idomoo与Samsung\nAI-made CTV广告",
+          "body": "Idomoo与Samsung推AI-generated广告，降低CTV与DOOH制作成本。",
+          "mini_headline": "面向CTV的AI视频广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "这家员工持股的代理商预计，到1月约10%的媒体采购将由智能体处理，到12月这一比例将翻倍。"
+                "x": "广告主如今有大量廉价易用的AI工具来生成广告创意。成立于2007年的视频广告生成供应商Idomoo，现已成为Samsung自动视频生成工具Visual eXperience Transformation（VXT）的合作伙伴。其目的是消除昂贵的视频制作流程，正是这一流程限制了哪些品牌能在CTV、DOOH和在线视频信息流上投放广告。"
               },
               {
                 "t": "p",
-                "x": "渠道激活副总裁（VP）Ryan Lammela表示，推动这些投资的是Model Context Protocol，即MCP：每个开放MCP服务器的平台，都会成为智能体无需定制集成即可采购的地方。他特别以Meta的服务器为例。"
+                "x": "Idomoo自建了渲染引擎VASCO、可根据通过API和MCP连接导入的数据修改视频图层的视频生成模型Strata，以及自主视频代理Lucas。广告约占Idomoo业务的一半；公司有70名员工，迄今已融资7000万美元。"
               },
               {
                 "t": "p",
-                "x": "即便到明年12月有五分之一的采购通过智能体完成，他仍预计“我们大部分的采购仍会以所谓的传统方式进行”。WPP预计其采购智能体最早也要到2028年才能处理规模化采购。"
+                "x": "Lucas自8月起与VXT集成，为Samsung的DOOH网络以及Samsung TV Plus FAST频道的中插广告生成视频广告，但不会涉及Samsung TVs主屏幕广告这一高端版位。"
               },
               {
                 "t": "p",
-                "x": "这一计划需要大量看护：智能体每天拉取数据，任何看起来不对劲的情况都会转交给人处理。Butler/Till首次智能体采购是与Pubmatic合作，为啤酒商Geloso Beverage Group在2025年假日季开展的，大幅削减了DSP费用；随后又与iHeartMedia在CTV、展示和音频领域进行了试点。"
+                "x": "联合创始人兼CTO Danny Kalish表示，代理商可能为获奖级创意收费5万美元，也可能以该价格的10%出售generative-AI制作套餐。“现在你有了选择。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Butler/Till cede una quinta\nparte de sus compras a agentes",
-          "body": "Butler/Till prevé que agentes hagan cerca del 10% de sus compras en enero y el 20% en diciembre de 2027.",
-          "mini_headline": "Butler/Till apuesta un 20% a agentes",
+          "headline": "Idomoo y Samsung apuestan por\nanuncios AI-made para CTV",
+          "body": "Idomoo y Samsung proponen anuncios AI-generated para abaratar la producción que aleja a las marcas de CTV y DOOH.",
+          "mini_headline": "Anuncios de video con IA para CTV",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Los agentes deberían gestionar cerca del 10% de las compras de medios de la agencia, propiedad de sus empleados, para enero, y el doble para diciembre."
+                "x": "Los anunciantes tienen ahora una multitud de herramientas de IA baratas y sencillas para generar creatividades publicitarias. Idomoo, un proveedor de generación de anuncios en video fundado en 2007, es ahora socio de la herramienta automatizada de generación de video de Samsung, Visual eXperience Transformation (VXT). El objetivo es eliminar el costoso proceso de producción de video que antes limitaba qué marcas podían anunciarse en CTV, DOOH y feeds de video en línea."
               },
               {
                 "t": "p",
-                "x": "El VP de activación de canales, Ryan Lammela, dijo que las inversiones están impulsadas por el Model Context Protocol, o MCP: cada plataforma que abre un servidor MCP se convierte en un lugar donde un agente puede comprar sin una integración a medida. Puso como ejemplo el servidor de Meta."
+                "x": "Idomoo desarrolló su propio motor de renderizado, VASCO, y un modelo de generación de video, Strata, que modifica capas de video a partir de datos recibidos mediante conexiones API y MCP, además de un agente de video autónomo, Lucas. La publicidad representa cerca de la mitad del negocio de Idomoo; la empresa tiene 70 empleados y ha recaudado 70 millones de dólares hasta la fecha."
               },
               {
                 "t": "p",
-                "x": "Incluso con una quinta parte de todas sus compras realizadas por agentes para el próximo diciembre, espera que “la mayor parte de nuestras compras siga haciéndose de la forma, entre comillas, tradicional”. WPP no prevé que su agente de compras gestione compras a escala hasta 2028 como pronto."
+                "x": "Lucas está integrado con VXT desde agosto y genera anuncios en video en toda la red DOOH de Samsung y para anuncios midroll en los canales FAST de Samsung TV Plus, pero no tocará los anuncios de la pantalla de inicio de los televisores Samsung (Samsung TVs), una ubicación premium."
               },
               {
                 "t": "p",
-                "x": "El plan requiere mucha vigilancia: los agentes recopilan datos a diario y todo lo que parece anómalo se deriva a una persona. La primera compra agéntica de Butler/Till, para la cervecera Geloso Beverage Group junto con Pubmatic, se realizó durante las fiestas de 2025 y redujo drásticamente las comisiones de DSP; después llegaron pilotos en CTV, display y audio con iHeartMedia."
+                "x": "Una agencia podría cobrar 50.000 dólares por una creatividad premiada, o vender un paquete de producción con generative-AI por el 10% de ese precio, dijo el cofundador y CTO Danny Kalish. “Ahora tienes la opción”."
               }
             ]
           }
@@ -1331,15 +1341,15 @@
       }
     },
     {
-      "id": "profound-coding-agent-marketing",
+      "id": "bundeskartellamt-ai-shopping-agents",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
-      "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
-      "mini_headline": "코딩 에이전트 대상 마케팅",
+      "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
+      "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
+      "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
       "tool": "Marketing",
-      "source": "AdExchanger",
-      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1347,173 +1357,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+            "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
           },
           {
             "t": "p",
-            "x": "B2A(business-to-agent) 마케팅이라는 새 용어가 나왔다. 사람 대신 최종 구매를 하는 AI 에이전트에 닿아 그 선택을 움직이려는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드를 짜면서 어떤 도구를 쓸지 스스로 정하기도 한다."
+            "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 사건을 개시하거나 위법 기업을 지목하거나 새 규칙을 제안하는 문서는 아니다. AI 에이전트 때문에 앞으로 어디서 경쟁 문제가 생길지를 짚는다."
           },
           {
             "t": "p",
-            "x": "AI 마케팅 플랫폼 Profound는 목요일 Coding Agent Experience를 발표했다. 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음이다."
+            "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에 발을 걸치고 있다. 그래서 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트 민간 투자는 2025년 약 80억 달러였다. 2026년 6월에는 웹사이트 요청의 약 58%가 자동화 시스템에서 나왔고, 사람은 약 43%였다."
           },
           {
             "t": "p",
-            "x": "Head of Product Joey Loi에 따르면 AEO에서는 사용자 리뷰와 소셜 미디어 댓글의 영향력이 크지만, 코딩 에이전트는 대체로 기업이 직접 낸 개발자 문서를 더 무겁게 본다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”) 네 가지 지표를 평가한다."
+            "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 이용한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나나 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매를 더 크게 좌우할 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
           },
           {
             "t": "p",
-            "x": "Profound는 라이선스 패널로 확보해 업종별로 나눈 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
+            "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행의 상당 부분을 이미 다룬다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Profound wants software\nmarketed to coding agents",
-          "body": "Profound pitches vendors a way to see why coding agents pick or skip their tools, marketing to agents, not just humans.",
-          "mini_headline": "Marketing to coding agents",
+          "headline": "German cartel office warns AI\nshopping agents may favor owners",
+          "body": "Germany's Bundeskartellamt finds Amazon, Microsoft and Google in nearly every layer of the AI agent technology stack.",
+          "mini_headline": "Bundeskartellamt flags AI agents",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "German cartel office warns AI shopping agents may shop for their owners, not for users"
               },
               {
                 "t": "p",
-                "x": "Welcome to the lexicon, B2A – or business-to-agent – marketing: reaching and influencing AI agents who are making the final purchase in place of a human. Coding agents like Claude Code and OpenAI Codex can autonomously decide which tools to use in the process of code development."
+                "x": "Germany's Bundeskartellamt published a 97-page working paper, \"Agentic AI and competition: New risks for digital markets?\", on December 8, 2026. It opens no case, names no company as breaking the law and proposes no new rules; it maps where future competition problems could arise from AI agents."
               },
               {
                 "t": "p",
-                "x": "On Thursday, AI marketing platform Profound announced a set of capabilities called Coding Agent Experience to help software companies determine when and why their tools are – and aren’t – being selected by coding agents."
+                "x": "Amazon, Microsoft and Google are active in almost all layers of the AI agent technology stack, letting customers source \"a very large part, or even the entirety, of the technology stack for AI agents from a single provider.\" Private investment in AI agents was around $8 billion in 2025, and automated systems made around 58% of website requests in June 2026, against around 43% for humans."
               },
               {
                 "t": "p",
-                "x": "While user reviews and social media comments hold sway in AEO, coding agents generally weigh developer documentation from first-party sources more heavily, said Head of Product Joey Loi. Coding Agent Experience assesses four metrics: presence, recommendation, alternative and negative sentiment (“rejected”)."
+                "x": "The paper lists risks including self-preferencing in distribution, lock-in through personal context, steering and \"hyper-nudging\" and agentic collusion. An agent that shows one or a few options could exert more influence over purchases than search results pages. \"Some marketplaces and online retailers fear losing direct contact with users because of shopping agents,\" it notes, but blocking them \"could also hamper competition and innovation in shopping agents.\""
               },
               {
                 "t": "p",
-                "x": "Profound analyzes prompt data accessed through licensed panels and categorized by industry. “The more that your content or documentation speaks to exactly what the agent or the customer wants,” said Loi, “the easier it is for them to go understand you and reference your content.”"
+                "x": "The authority says existing tools, including the Digital Markets Act and Section 19a of the German Competition Act, already cover many of these practices."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
-          "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
-          "mini_headline": "코딩 에이전트 대상 마케팅",
+          "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
+          "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
+          "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
               },
               {
                 "t": "p",
-                "x": "B2A(business-to-agent) 마케팅이라는 새 용어가 나왔다. 사람 대신 최종 구매를 하는 AI 에이전트에 닿아 그 선택을 움직이려는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드를 짜면서 어떤 도구를 쓸지 스스로 정하기도 한다."
+                "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 사건을 개시하거나 위법 기업을 지목하거나 새 규칙을 제안하는 문서는 아니다. AI 에이전트 때문에 앞으로 어디서 경쟁 문제가 생길지를 짚는다."
               },
               {
                 "t": "p",
-                "x": "AI 마케팅 플랫폼 Profound는 목요일 Coding Agent Experience를 발표했다. 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음이다."
+                "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에 발을 걸치고 있다. 그래서 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트 민간 투자는 2025년 약 80억 달러였다. 2026년 6월에는 웹사이트 요청의 약 58%가 자동화 시스템에서 나왔고, 사람은 약 43%였다."
               },
               {
                 "t": "p",
-                "x": "Head of Product Joey Loi에 따르면 AEO에서는 사용자 리뷰와 소셜 미디어 댓글의 영향력이 크지만, 코딩 에이전트는 대체로 기업이 직접 낸 개발자 문서를 더 무겁게 본다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”) 네 가지 지표를 평가한다."
+                "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 이용한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나나 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매를 더 크게 좌우할 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
               },
               {
                 "t": "p",
-                "x": "Profound는 라이선스 패널로 확보해 업종별로 나눈 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
+                "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행의 상당 부분을 이미 다룬다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Profound、ソフトを\nコーディングエージェントへ",
-          "body": "Profoundは、コーディングエージェントがツールを選ぶ・選ばない理由を可視化する。",
-          "mini_headline": "コーディングエージェントへのマーケティング",
+          "headline": "独カルテル庁、AIの買い物\nエージェントの自社優遇を警告",
+          "body": "独当局は、Amazon・Microsoft・GoogleがAI基盤のほぼ全層にいるとみる。",
+          "mini_headline": "Bundeskartellamt、AIエージェントを問題視",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "独カルテル庁、AIの買い物エージェントが利用者ではなく運営者のために買い物をする恐れがあると警告"
               },
               {
                 "t": "p",
-                "x": "新語B2A(business-to-agent)マーケティングの登場だ。人間に代わって最終的な購入を行うAIエージェントにリーチし、影響を与えることを指す。Claude CodeやOpenAI Codexのようなコーディングエージェントは、コード開発の過程でどのツールを使うかを自律的に決めることができる。"
+                "x": "ドイツ連邦カルテル庁（Bundeskartellamt）は2026年12月8日、97ページのワーキングペーパー「Agentic AI and competition: New risks for digital markets?」を公表した。案件の手続きを開始するものでも、違法行為をした企業を名指しするものでも、新たなルールを提案するものでもない。AIエージェントによって今後どこで競争上の問題が生じうるかを整理したものだ。"
               },
               {
                 "t": "p",
-                "x": "木曜日、AIマーケティングプラットフォームのProfoundは、ソフトウェア企業が自社ツールがいつ、なぜコーディングエージェントに選ばれる(あるいは選ばれない)のかを把握できるよう支援する機能群「Coding Agent Experience」を発表した。"
+                "x": "Amazon、Microsoft、GoogleはAIエージェントの技術スタックのほぼすべての層で事業を展開しており、顧客は「AIエージェント向け技術スタックの非常に大きな部分、あるいはその全体を単一の事業者から」調達できる。AIエージェントへの民間投資は2025年に約80億ドルで、2026年6月にはウェブサイトへのリクエストの約58%を自動化システムが占め、人間は約43%だった。"
               },
               {
                 "t": "p",
-                "x": "AEOではユーザーレビューやソーシャルメディアのコメントが大きな影響力を持つが、コーディングエージェントは一般にファーストパーティの開発者ドキュメントをより重視すると、Head of ProductのJoey Loiは述べた。Coding Agent Experienceは、プレゼンス、レコメンデーション、代替、ネガティブな評価(“rejected”)の四つの指標を評価する。"
+                "x": "ペーパーは、流通における自社優遇、個人的なコンテキストによるロックイン、誘導や「ハイパーナッジング（hyper-nudging）」、エージェント同士の共謀といったリスクを挙げる。選択肢を一つか少数しか示さないエージェントは、検索結果ページよりも購買に大きな影響を及ぼしうる。「一部のマーケットプレイスやオンライン小売業者は、ショッピングエージェントのせいで利用者との直接の接点を失うことを懸念している」としつつ、それらを締め出せば「ショッピングエージェントにおける競争とイノベーションを阻害する可能性もある」と指摘している。"
               },
               {
                 "t": "p",
-                "x": "Profoundは、ライセンスを受けたパネルを通じて取得し業界別に分類したプロンプトデータを分析する。「コンテンツやドキュメントがエージェントや顧客の求めるものに的確に応えているほど、彼らはあなたを理解し、あなたのコンテンツを参照しやすくなる」とLoiは言う。"
+                "x": "同庁は、デジタル市場法（Digital Markets Act）やドイツ競争制限禁止法（German Competition Act）第19a条など既存の手段で、こうした行為の多くはすでにカバーされているとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Profound主张\n向编程智能体营销软件",
-          "body": "Profound帮厂商看清编程智能体为何选用或弃用其工具，面向智能体而非只面向人营销。",
-          "mini_headline": "向编程智能体营销",
+          "headline": "德国反垄断机构警告\nAI购物代理或偏袒运营方",
+          "body": "德国卡特尔局发现，Amazon、Microsoft和Google几乎遍布AI代理技术栈。",
+          "mini_headline": "Bundeskartellamt关注AI代理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "德国反垄断机构警告：AI购物代理可能为其所有者而非用户购物"
               },
               {
                 "t": "p",
-                "x": "欢迎认识这个新词：B2A，即business-to-agent营销——触达并影响那些代替人类做出最终购买决定的AI智能体。Claude Code和OpenAI Codex等编程智能体可以在代码开发过程中自主决定使用哪些工具。"
+                "x": "德国联邦卡特尔局（Bundeskartellamt）于2026年12月8日发布了一份97页的工作文件《Agentic AI and competition: New risks for digital markets?》。该文件没有立案，没有点名任何违法企业，也没有提出新规则，而是梳理了AI代理未来可能在哪些方面引发竞争问题。"
               },
               {
                 "t": "p",
-                "x": "周四，AI营销平台Profound发布了一组名为Coding Agent Experience的功能，帮助软件公司判断自家工具何时、为何被编程智能体选中——或未被选中。"
+                "x": "Amazon、Microsoft和Google几乎活跃于AI代理技术栈的所有层级，使客户能够“从单一供应商处获取AI代理技术栈的很大一部分，甚至全部”。2025年，AI代理领域的私人投资约为80亿美元；2026年6月，约58%的网站请求来自自动化系统，人类约占43%。"
               },
               {
                 "t": "p",
-                "x": "产品负责人（Head of Product）Joey Loi表示，在AEO中用户评论和社交媒体评论影响很大，但编程智能体通常更看重第一方来源的开发者文档。Coding Agent Experience评估四项指标：出现率、推荐、替代以及负面情绪（“rejected”）。"
+                "x": "文件列出的风险包括分发环节的自我优待、通过个人语境形成的锁定、引导和“超级助推”（hyper-nudging），以及代理之间的合谋。只展示一个或少数几个选项的代理，对购买决定的影响可能大于搜索结果页面。文件指出，“一些市场平台和在线零售商担心因购物代理而失去与用户的直接联系”，但屏蔽购物代理“也可能妨碍购物代理领域的竞争与创新”。"
               },
               {
                 "t": "p",
-                "x": "Profound分析通过授权样本库获取、并按行业分类的提示词数据。“你的内容或文档越是精准对应智能体或客户的需求，”Loi说，“他们就越容易理解你并引用你的内容。”"
+                "x": "该机构表示，包括《数字市场法》（Digital Markets Act）和《德国反限制竞争法》（German Competition Act）第19a条在内的现有工具，已经覆盖了其中许多做法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Profound quiere vender software\na los agentes de programación",
-          "body": "Profound ofrece a los proveedores ver por qué los agentes de programación eligen o descartan sus herramientas.",
-          "mini_headline": "Marketing para agentes de programación",
+          "headline": "Alemania avisa: la IA de compras\npodría favorecer a sus dueños",
+          "body": "El Bundeskartellamt alemán sitúa a Amazon, Microsoft y Google en casi todas las capas de los agentes de IA.",
+          "mini_headline": "El Bundeskartellamt señala a los agentes de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "La autoridad alemana de competencia advierte que los agentes de compra con IA podrían comprar para sus dueños, no para los usuarios"
               },
               {
                 "t": "p",
-                "x": "Bienvenido al léxico, el marketing B2A, o business-to-agent: llegar a los agentes de AI que hacen la compra final en lugar de una persona e influir en ellos. Agentes de programación como Claude Code y OpenAI Codex pueden decidir de forma autónoma qué herramientas usar durante el desarrollo de código."
+                "x": "El Bundeskartellamt alemán publicó el 8 de diciembre de 2026 un documento de trabajo de 97 páginas, “Agentic AI and competition: New risks for digital markets?”. No abre ningún caso, no señala a ninguna empresa por infringir la ley ni propone nuevas normas; traza dónde podrían surgir futuros problemas de competencia a raíz de los agentes de IA."
               },
               {
                 "t": "p",
-                "x": "El jueves, la plataforma de marketing con AI Profound anunció un conjunto de funciones llamado Coding Agent Experience para ayudar a las empresas de software a determinar cuándo y por qué sus herramientas son —y no son— seleccionadas por los agentes de programación."
+                "x": "Amazon, Microsoft y Google están presentes en casi todas las capas de la pila tecnológica de los agentes de IA, lo que permite a los clientes obtener “una parte muy grande, o incluso la totalidad, de la pila tecnológica para agentes de IA de un solo proveedor”. La inversión privada en agentes de IA rondó los 8.000 millones de dólares en 2025, y los sistemas automatizados generaron alrededor del 58% de las solicitudes a sitios web en junio de 2026, frente a cerca del 43% de los humanos."
               },
               {
                 "t": "p",
-                "x": "Aunque las reseñas de usuarios y los comentarios en redes sociales tienen peso en AEO, los agentes de programación suelen dar más importancia a la documentación para desarrolladores de fuentes propias, según Joey Loi, Head of Product. Coding Agent Experience evalúa cuatro métricas: presencia, recomendación, alternativa y sentimiento negativo (“rejected”)."
+                "x": "El documento enumera riesgos como el autotrato preferente en la distribución, la dependencia a través del contexto personal, la orientación y el “hyper-nudging” y la colusión entre agentes. Un agente que muestra una o unas pocas opciones podría influir más en las compras que las páginas de resultados de búsqueda. “Algunos marketplaces y minoristas en línea temen perder el contacto directo con los usuarios a causa de los agentes de compra”, señala, pero bloquearlos “también podría frenar la competencia y la innovación en los agentes de compra”."
               },
               {
                 "t": "p",
-                "x": "Profound analiza datos de prompts obtenidos a través de paneles con licencia y clasificados por sector. “Cuanto más responda tu contenido o tu documentación exactamente a lo que quiere el agente o el cliente”, dijo Loi, “más fácil les resulta entenderte y citar tu contenido”."
+                "x": "La autoridad afirma que las herramientas existentes, incluida la Digital Markets Act y la sección 19a de la Ley alemana de Competencia, ya cubren muchas de estas prácticas."
               }
             ]
           }
@@ -1521,121 +1537,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Profound의 제안\n코딩 에이전트 대상 마케팅",
-          "body": "Profound는 코딩 에이전트가 도구를 고르고 거르는 이유를 분석해 준다.",
-          "mini_headline": "코딩 에이전트 대상 마케팅",
+          "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
+          "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
+          "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
               },
               {
                 "t": "p",
-                "x": "새 용어 B2A(business-to-agent) 마케팅이 등장했다. 사람 대신 최종 구매를 하는 AI 에이전트에 도달하고 영향을 미치는 마케팅이다. Claude Code나 OpenAI Codex 같은 코딩 에이전트는 코드 개발 과정에서 어떤 도구를 쓸지 스스로 결정할 수 있다."
+                "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 이 문서는 사건을 개시하지도, 위법 기업을 지목하지도, 새 규칙을 제안하지도 않는다. AI 에이전트로 인해 앞으로 어디서 경쟁 문제가 생길 수 있는지를 짚는다."
               },
               {
                 "t": "p",
-                "x": "목요일 AI 마케팅 플랫폼 Profound는 소프트웨어 기업이 자사 도구가 코딩 에이전트에게 언제, 왜 선택되는지, 또 선택되지 않는지 파악하도록 돕는 기능 묶음 Coding Agent Experience를 발표했다."
+                "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에서 활동하고 있어, 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트에 대한 민간 투자는 2025년 약 80억 달러였고, 2026년 6월 웹사이트 요청의 약 58%를 자동화 시스템이 차지했다. 사람은 약 43%였다."
               },
               {
                 "t": "p",
-                "x": "AEO에서는 사용자 리뷰와 소셜 미디어 댓글이 큰 영향력을 갖지만, 코딩 에이전트는 대체로 자사 공식 출처의 개발자 문서에 더 큰 비중을 둔다고 Head of Product Joey Loi는 말했다. Coding Agent Experience는 노출, 추천, 대안, 부정적 정서(“rejected”)의 네 가지 지표를 평가한다."
+                "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 통한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나 또는 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매에 더 큰 영향을 미칠 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
               },
               {
                 "t": "p",
-                "x": "Profound는 라이선스 패널로 확보해 업종별로 분류한 프롬프트 데이터를 분석한다. Loi는 “콘텐츠나 문서가 에이전트나 고객이 원하는 바로 그것에 정확히 답할수록, 그들이 당신을 이해하고 당신의 콘텐츠를 참조하기가 쉬워진다”고 말했다."
+                "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행 상당수를 이미 다루고 있다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Profound、ソフトを\nコーディングエージェントへ",
-          "body": "Profoundは、コーディングエージェントがツールを選ぶ・選ばない理由を可視化する。",
-          "mini_headline": "コーディングエージェントへのマーケティング",
+          "headline": "独カルテル庁、AIの買い物\nエージェントの自社優遇を警告",
+          "body": "独当局は、Amazon・Microsoft・GoogleがAI基盤のほぼ全層にいるとみる。",
+          "mini_headline": "Bundeskartellamt、AIエージェントを問題視",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "独カルテル庁、AIの買い物エージェントが利用者ではなく運営者のために買い物をする恐れがあると警告"
               },
               {
                 "t": "p",
-                "x": "新語B2A(business-to-agent)マーケティングの登場だ。人間に代わって最終的な購入を行うAIエージェントにリーチし、影響を与えることを指す。Claude CodeやOpenAI Codexのようなコーディングエージェントは、コード開発の過程でどのツールを使うかを自律的に決めることができる。"
+                "x": "ドイツ連邦カルテル庁（Bundeskartellamt）は2026年12月8日、97ページのワーキングペーパー「Agentic AI and competition: New risks for digital markets?」を公表した。案件の手続きを開始するものでも、違法行為をした企業を名指しするものでも、新たなルールを提案するものでもない。AIエージェントによって今後どこで競争上の問題が生じうるかを整理したものだ。"
               },
               {
                 "t": "p",
-                "x": "木曜日、AIマーケティングプラットフォームのProfoundは、ソフトウェア企業が自社ツールがいつ、なぜコーディングエージェントに選ばれる(あるいは選ばれない)のかを把握できるよう支援する機能群「Coding Agent Experience」を発表した。"
+                "x": "Amazon、Microsoft、GoogleはAIエージェントの技術スタックのほぼすべての層で事業を展開しており、顧客は「AIエージェント向け技術スタックの非常に大きな部分、あるいはその全体を単一の事業者から」調達できる。AIエージェントへの民間投資は2025年に約80億ドルで、2026年6月にはウェブサイトへのリクエストの約58%を自動化システムが占め、人間は約43%だった。"
               },
               {
                 "t": "p",
-                "x": "AEOではユーザーレビューやソーシャルメディアのコメントが大きな影響力を持つが、コーディングエージェントは一般にファーストパーティの開発者ドキュメントをより重視すると、Head of ProductのJoey Loiは述べた。Coding Agent Experienceは、プレゼンス、レコメンデーション、代替、ネガティブな評価(“rejected”)の四つの指標を評価する。"
+                "x": "ペーパーは、流通における自社優遇、個人的なコンテキストによるロックイン、誘導や「ハイパーナッジング（hyper-nudging）」、エージェント同士の共謀といったリスクを挙げる。選択肢を一つか少数しか示さないエージェントは、検索結果ページよりも購買に大きな影響を及ぼしうる。「一部のマーケットプレイスやオンライン小売業者は、ショッピングエージェントのせいで利用者との直接の接点を失うことを懸念している」としつつ、それらを締め出せば「ショッピングエージェントにおける競争とイノベーションを阻害する可能性もある」と指摘している。"
               },
               {
                 "t": "p",
-                "x": "Profoundは、ライセンスを受けたパネルを通じて取得し業界別に分類したプロンプトデータを分析する。「コンテンツやドキュメントがエージェントや顧客の求めるものに的確に応えているほど、彼らはあなたを理解し、あなたのコンテンツを参照しやすくなる」とLoiは言う。"
+                "x": "同庁は、デジタル市場法（Digital Markets Act）やドイツ競争制限禁止法（German Competition Act）第19a条など既存の手段で、こうした行為の多くはすでにカバーされているとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Profound主张\n向编程智能体营销软件",
-          "body": "Profound帮厂商看清编程智能体为何选用或弃用其工具，面向智能体而非只面向人营销。",
-          "mini_headline": "向编程智能体营销",
+          "headline": "德国反垄断机构警告\nAI购物代理或偏袒运营方",
+          "body": "德国卡特尔局发现，Amazon、Microsoft和Google几乎遍布AI代理技术栈。",
+          "mini_headline": "Bundeskartellamt关注AI代理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "德国反垄断机构警告：AI购物代理可能为其所有者而非用户购物"
               },
               {
                 "t": "p",
-                "x": "欢迎认识这个新词：B2A，即business-to-agent营销——触达并影响那些代替人类做出最终购买决定的AI智能体。Claude Code和OpenAI Codex等编程智能体可以在代码开发过程中自主决定使用哪些工具。"
+                "x": "德国联邦卡特尔局（Bundeskartellamt）于2026年12月8日发布了一份97页的工作文件《Agentic AI and competition: New risks for digital markets?》。该文件没有立案，没有点名任何违法企业，也没有提出新规则，而是梳理了AI代理未来可能在哪些方面引发竞争问题。"
               },
               {
                 "t": "p",
-                "x": "周四，AI营销平台Profound发布了一组名为Coding Agent Experience的功能，帮助软件公司判断自家工具何时、为何被编程智能体选中——或未被选中。"
+                "x": "Amazon、Microsoft和Google几乎活跃于AI代理技术栈的所有层级，使客户能够“从单一供应商处获取AI代理技术栈的很大一部分，甚至全部”。2025年，AI代理领域的私人投资约为80亿美元；2026年6月，约58%的网站请求来自自动化系统，人类约占43%。"
               },
               {
                 "t": "p",
-                "x": "产品负责人（Head of Product）Joey Loi表示，在AEO中用户评论和社交媒体评论影响很大，但编程智能体通常更看重第一方来源的开发者文档。Coding Agent Experience评估四项指标：出现率、推荐、替代以及负面情绪（“rejected”）。"
+                "x": "文件列出的风险包括分发环节的自我优待、通过个人语境形成的锁定、引导和“超级助推”（hyper-nudging），以及代理之间的合谋。只展示一个或少数几个选项的代理，对购买决定的影响可能大于搜索结果页面。文件指出，“一些市场平台和在线零售商担心因购物代理而失去与用户的直接联系”，但屏蔽购物代理“也可能妨碍购物代理领域的竞争与创新”。"
               },
               {
                 "t": "p",
-                "x": "Profound分析通过授权样本库获取、并按行业分类的提示词数据。“你的内容或文档越是精准对应智能体或客户的需求，”Loi说，“他们就越容易理解你并引用你的内容。”"
+                "x": "该机构表示，包括《数字市场法》（Digital Markets Act）和《德国反限制竞争法》（German Competition Act）第19a条在内的现有工具，已经覆盖了其中许多做法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Profound quiere vender software\na los agentes de programación",
-          "body": "Profound ofrece a los proveedores ver por qué los agentes de programación eligen o descartan sus herramientas.",
-          "mini_headline": "Marketing para agentes de programación",
+          "headline": "Alemania avisa: la IA de compras\npodría favorecer a sus dueños",
+          "body": "El Bundeskartellamt alemán sitúa a Amazon, Microsoft y Google en casi todas las capas de los agentes de IA.",
+          "mini_headline": "El Bundeskartellamt señala a los agentes de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+                "cap": "La autoridad alemana de competencia advierte que los agentes de compra con IA podrían comprar para sus dueños, no para los usuarios"
               },
               {
                 "t": "p",
-                "x": "Bienvenido al léxico, el marketing B2A, o business-to-agent: llegar a los agentes de AI que hacen la compra final en lugar de una persona e influir en ellos. Agentes de programación como Claude Code y OpenAI Codex pueden decidir de forma autónoma qué herramientas usar durante el desarrollo de código."
+                "x": "El Bundeskartellamt alemán publicó el 8 de diciembre de 2026 un documento de trabajo de 97 páginas, “Agentic AI and competition: New risks for digital markets?”. No abre ningún caso, no señala a ninguna empresa por infringir la ley ni propone nuevas normas; traza dónde podrían surgir futuros problemas de competencia a raíz de los agentes de IA."
               },
               {
                 "t": "p",
-                "x": "El jueves, la plataforma de marketing con AI Profound anunció un conjunto de funciones llamado Coding Agent Experience para ayudar a las empresas de software a determinar cuándo y por qué sus herramientas son —y no son— seleccionadas por los agentes de programación."
+                "x": "Amazon, Microsoft y Google están presentes en casi todas las capas de la pila tecnológica de los agentes de IA, lo que permite a los clientes obtener “una parte muy grande, o incluso la totalidad, de la pila tecnológica para agentes de IA de un solo proveedor”. La inversión privada en agentes de IA rondó los 8.000 millones de dólares en 2025, y los sistemas automatizados generaron alrededor del 58% de las solicitudes a sitios web en junio de 2026, frente a cerca del 43% de los humanos."
               },
               {
                 "t": "p",
-                "x": "Aunque las reseñas de usuarios y los comentarios en redes sociales tienen peso en AEO, los agentes de programación suelen dar más importancia a la documentación para desarrolladores de fuentes propias, según Joey Loi, Head of Product. Coding Agent Experience evalúa cuatro métricas: presencia, recomendación, alternativa y sentimiento negativo (“rejected”)."
+                "x": "El documento enumera riesgos como el autotrato preferente en la distribución, la dependencia a través del contexto personal, la orientación y el “hyper-nudging” y la colusión entre agentes. Un agente que muestra una o unas pocas opciones podría influir más en las compras que las páginas de resultados de búsqueda. “Algunos marketplaces y minoristas en línea temen perder el contacto directo con los usuarios a causa de los agentes de compra”, señala, pero bloquearlos “también podría frenar la competencia y la innovación en los agentes de compra”."
               },
               {
                 "t": "p",
-                "x": "Profound analiza datos de prompts obtenidos a través de paneles con licencia y clasificados por sector. “Cuanto más responda tu contenido o tu documentación exactamente a lo que quiere el agente o el cliente”, dijo Loi, “más fácil les resulta entenderte y citar tu contenido”."
+                "x": "La autoridad afirma que las herramientas existentes, incluida la Digital Markets Act y la sección 19a de la Ley alemana de Competencia, ya cubren muchas de estas prácticas."
               }
             ]
           }

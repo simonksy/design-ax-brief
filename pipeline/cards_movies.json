@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "movies",
   "cards": [
     {
-      "id": "netshort-black-cat-ai",
+      "id": "ranabaali-hybrid-ai-vfx",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
-      "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
-      "mini_headline": "NetShort에 AI 시리즈",
+      "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
+      "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다.",
+      "mini_headline": "Ranabaali의 하이브리드 AI VFX",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+      "source": "Animation World Network",
+      "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,203 +19,227 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-            "cap": "My Boyfriend Is a Black Cat"
+            "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+            "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
           },
           {
             "t": "p",
-            "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존 AIGCXCHANGE @ ATF에서 처음 소개된 작품이다."
+            "x": "Mythri Brahmaand는 Ranabaali에서 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 세우고, 그 항구를 증기선과 탁 트인 바다로 채운 다음 불까지 질러야 했다. 2월에야 문을 연 Mythri Brahmaand의 첫 영화였다. Rahul Sankrityan이 연출한 텔루구어(Telugu-language) 시대 액션 드라마로, 10월 16일 극장에 걸렸고 지금은 Netflix에서 볼 수 있다."
           },
           {
             "t": "p",
-            "x": "이 존에서 발표된 협업 다섯 건 중 하나다. 가장 눈길을 끈 계약은 MO2 Media와 TVD Asia의 협력이다. 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작한다는 계획이다."
+            "x": "스튜디오가 Ranabaali에 넘긴 샷은 800개가 넘는다. 현지에 렌더 팜이 없으니 그 많은 물을 Houdini로 시뮬레이션하기는 무리였다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 팀이 하이브리드 파이프라인을 꾸린 이유다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들었고, AI 영상은 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 바꿨다. 열다섯 샷은 처음부터 끝까지 AI로 만들었다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+          },
+          {
+            "t": "img",
+            "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
           },
           {
             "t": "p",
-            "x": "시리즈는 50편이 넘고 한 편이 약 90초에서 2분 길이다. 아이디어는 August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 다듬었고, 제작은 MO2 Media가 자사 AI 플랫폼으로 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 창작 판단은 사람 작가와 감독, 편집자가 내렸다고 제작진은 밝혔다."
+            "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제하려고 우리 자체 3D와 Unreal 렌더에 묶었다”고 그는 말한다. 조명은 노멀 패스로 다시 입혔고, 초점 흐림은 Unreal 뎁스 패스로 만들었다. 그렇다고 전통적인 작업이 사라지지는 않았다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며 Houdini 시뮬레이션도 수백 번 돌렸다."
           },
           {
             "t": "p",
-            "x": "NetShort는 2024년 9월 출시돼 170개국 이상에서 서비스 중이다. 10월 Overseas AI Drama Top 100에는 54편을 올려 플랫폼 가운데 가장 많았다."
-          },
-          {
-            "t": "p",
-            "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi가 한 말이다."
+            "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그가 건네는 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI series lands on NetShort\nas up to 1,000 more are planned",
-          "body": "An AI romance series heads to NetShort in January 2027, as up to 1,000 AI vertical dramas are planned for Indonesia.",
-          "mini_headline": "AI series lands on NetShort",
+          "headline": "Ranabaali's hybrid AI VFX\nfrom a new Hyderabad studio",
+          "body": "A new Hyderabad studio delivered 800+ shots for the period drama Ranabaali, 15 made fully with generative tools.",
+          "mini_headline": "Ranabaali's hybrid AI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "'Ranabaali' VFX images courtesy of Pavankumar Balagam."
               },
               {
                 "t": "p",
-                "x": "“My Boyfriend Is a Black Cat,” a Korean-language romantic fantasy comedy conceived in Singapore and made with generative AI, will launch worldwide on microdrama platform NetShort in January 2027. It was unveiled at AIGCXCHANGE @ ATF, the AI content zone at Singapore’s Asia TV Forum & Market."
+                "x": "For Ranabaali, Mythri Brahmaand had to build a 19th-century colonial port from partial sets and greenscreen, fill its harbor with steamships and open sea, and then set it on fire. It was the studio's first film, and Mythri Brahmaand had only opened in February. Directed by Rahul Sankrityan, the Telugu-language period action drama opened in theaters October 16 and is now streaming on Netflix."
               },
               {
                 "t": "p",
-                "x": "The title was one of five collaborations announced at the zone. The headline deal pairs MO2 Media with TVD Asia on a plan to produce as many as 1,000 AI-made vertical dramas for the Indonesian market next year."
+                "x": "On Ranabaali, the studio delivered more than 800 shots. With no local render farm, simulating all that water in Houdini wasn't practical; a single sim ran past two terabytes. So the team built a hybrid pipeline, using Unreal Engine for waves matched to the real beach line and AI tools for water and fire, then converting the AI footage from 8-bit to the 10-bit their ACES pipeline required. Fifteen shots were made entirely with AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "The series runs to more than 50 episodes of roughly 90 seconds to two minutes each. August Pictures developed the idea in AI story incubation workshops led by filmmaker Gavin Lim; MO2 Media handled production on its AI platform, with generative AI used for visual development, character and scene design, video generation and the Korean-language voices. Human writers, directors and editors made the creative calls, according to the producers."
+                "x": "Balagam lists ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM and Nano Banana Pro. \"To keep the AI work controllable, we tied it to our own 3D and Unreal renders,\" using normal passes to relight and Unreal depth passes for defocus. The traditional work didn't go away: the team still tracked, prepped and pre-comped every shot and ran hundreds of Houdini simulations."
               },
               {
                 "t": "p",
-                "x": "NetShort, launched in September 2024, operates in more than 170 countries; in October it had 54 titles in the Overseas AI Drama Top 100, more than any other platform."
-              },
-              {
-                "t": "p",
-                "x": "“AI does not replace the people who make film and television. It redeploys them,” said YoyWow Space CEO Edmund Ooi."
+                "x": "\"We showed the AI layers on their own first, completely photoreal, so the filmmakers could judge the quality of the elements before anything was combined.\" His advice: \"Fundamentals still matter: tracking, compositing, lighting and 3D.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
-          "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
-          "mini_headline": "NetShort에 AI 시리즈",
+          "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
+          "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다.",
+          "mini_headline": "Ranabaali의 하이브리드 AI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
               },
               {
                 "t": "p",
-                "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존 AIGCXCHANGE @ ATF에서 처음 소개된 작품이다."
+                "x": "Mythri Brahmaand는 Ranabaali에서 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 세우고, 그 항구를 증기선과 탁 트인 바다로 채운 다음 불까지 질러야 했다. 2월에야 문을 연 Mythri Brahmaand의 첫 영화였다. Rahul Sankrityan이 연출한 텔루구어(Telugu-language) 시대 액션 드라마로, 10월 16일 극장에 걸렸고 지금은 Netflix에서 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "이 존에서 발표된 협업 다섯 건 중 하나다. 가장 눈길을 끈 계약은 MO2 Media와 TVD Asia의 협력이다. 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작한다는 계획이다."
+                "x": "스튜디오가 Ranabaali에 넘긴 샷은 800개가 넘는다. 현지에 렌더 팜이 없으니 그 많은 물을 Houdini로 시뮬레이션하기는 무리였다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 팀이 하이브리드 파이프라인을 꾸린 이유다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들었고, AI 영상은 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 바꿨다. 열다섯 샷은 처음부터 끝까지 AI로 만들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "시리즈는 50편이 넘고 한 편이 약 90초에서 2분 길이다. 아이디어는 August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 다듬었고, 제작은 MO2 Media가 자사 AI 플랫폼으로 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 창작 판단은 사람 작가와 감독, 편집자가 내렸다고 제작진은 밝혔다."
+                "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제하려고 우리 자체 3D와 Unreal 렌더에 묶었다”고 그는 말한다. 조명은 노멀 패스로 다시 입혔고, 초점 흐림은 Unreal 뎁스 패스로 만들었다. 그렇다고 전통적인 작업이 사라지지는 않았다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며 Houdini 시뮬레이션도 수백 번 돌렸다."
               },
               {
                 "t": "p",
-                "x": "NetShort는 2024년 9월 출시돼 170개국 이상에서 서비스 중이다. 10월 Overseas AI Drama Top 100에는 54편을 올려 플랫폼 가운데 가장 많았다."
-              },
-              {
-                "t": "p",
-                "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi가 한 말이다."
+                "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그가 건네는 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "NetShortにAI作品\n最大1,000本も計画",
-          "body": "AI作品が2027年1月にNetShortで配信、インドネシアでは最大1,000本を計画。",
-          "mini_headline": "NetShortにAIシリーズ",
+          "headline": "Hyderabad新興社の\nハイブリッドAI VFX",
+          "body": "時代劇Ranabaaliの800超のショットのうち15は生成ツールだけで作られた。",
+          "mini_headline": "RanabaaliのハイブリッドAI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "『Ranabaali』VFX画像提供：Pavankumar Balagam。"
               },
               {
                 "t": "p",
-                "x": "シンガポールで企画され、生成AIで制作された韓国語のロマンティック・ファンタジー・コメディ『My Boyfriend Is a Black Cat』が、2027年1月にマイクロドラマ配信プラットフォームNetShortで世界に向けて公開される。シンガポールのAsia TV Forum & MarketのAIコンテンツゾーン「AIGCXCHANGE @ ATF」で発表された。"
+                "x": "Ranabaaliのために、Mythri Brahmaandは部分的なセットとグリーンスクリーンから19世紀（19th-century）の植民地の港を築き、港を蒸気船と外洋で埋め、さらに火を放たなければならなかった。同スタジオにとって初の映画で、Mythri Brahmaandは2月に開業したばかりだった。Rahul Sankrityan監督によるこのテルグ語（Telugu-language）の時代アクションドラマは10月16日に劇場公開され、現在はNetflixで配信中だ。"
               },
               {
                 "t": "p",
-                "x": "同作は、このゾーンで発表された五つの協業の一つだ。最大の目玉はMO2 MediaとTVD Asiaの提携で、来年インドネシア市場向けにAIで制作した（AI-made）縦型ドラマを最大1,000本制作する計画である。"
+                "x": "Ranabaaliでスタジオは800を超えるショットを納品した。ローカルのレンダーファームがなく、あれだけの水をHoudiniでシミュレーションするのは現実的ではなかった。一つのシミュレーションが二テラバイトを超えたほどだ。そこでチームはハイブリッドなパイプラインを組んだ。実際の海岸線に合わせた波にはUnreal Engineを、水と炎にはAIツールを使い、AI映像を8-bitからACESパイプラインが求める10-bitへ変換した。十五のショットは完全にAIで作られた。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "シリーズは50話を超え、各話は約90秒から二分ほど。August Picturesが映画監督Gavin Limの主導するAIストーリー・インキュベーション・ワークショップで構想を練り、MO2 Mediaが自社のAIプラットフォームで制作を担った。生成AIはビジュアル開発、キャラクターとシーンのデザイン、映像生成、韓国語の音声に使われた。制作側によれば、創作上の判断は人間の脚本家、監督、編集者が下したという。"
+                "x": "Balagamが挙げるのはComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM、Nano Banana Proだ。「AIの作業を制御可能に保つため、自社の3DとUnrealのレンダーに結びつけた」といい、ノーマルパスでリライティングし、Unrealのデプスパスでデフォーカスをかけた。従来の作業がなくなったわけではない。チームは今もすべてのショットをトラッキングし、プレップし、プリコンプし、Houdiniのシミュレーションを何百回も回した。"
               },
               {
                 "t": "p",
-                "x": "2024年9月に始まったNetShortは170以上の国で展開している。10月には「Overseas AI Drama Top 100」に54作品が入り、どのプラットフォームよりも多かった。"
-              },
-              {
-                "t": "p",
-                "x": "「AIは映画やテレビを作る人々に取って代わるものではない。彼らを再配置するのだ」と、YoyWow Space CEOのEdmund Ooiは語った。"
+                "x": "「まずAIレイヤーだけを、完全なフォトリアルで見せた。そうすれば、何かを合成する前に映画製作者たちが要素の品質を判断できる」。彼の助言は「基礎は今も重要だ。トラッキング、コンポジット、ライティング、そして3Dだ」。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI剧集登陆NetShort\n另有至多1,000部在规划",
-          "body": "AI爱情剧将于2027年1月登陆NetShort，印尼另计划至多1,000部AI竖屏剧。",
-          "mini_headline": "AI剧集登陆NetShort",
+          "headline": "Hyderabad新工作室\n打造混合AI VFX",
+          "body": "时代剧Ranabaali的800多个镜头中，有15个完全由生成式工具制作。",
+          "mini_headline": "Ranabaali的混合AI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "《Ranabaali》VFX图片由Pavankumar Balagam提供。"
               },
               {
                 "t": "p",
-                "x": "《My Boyfriend Is a Black Cat》是一部在新加坡构思、借助生成式AI制作的韩语浪漫奇幻喜剧，将于2027年1月在微短剧平台NetShort全球上线。该剧在新加坡Asia TV Forum & Market的AI内容专区AIGCXCHANGE @ ATF亮相。"
+                "x": "为了Ranabaali，Mythri Brahmaand要用局部布景和绿幕搭出一座19世纪（19th-century）殖民港口，在港湾里填满蒸汽船和开阔海面，再把它点燃。这是该工作室的第一部电影，而Mythri Brahmaand2月才刚成立。这部由Rahul Sankrityan执导的泰卢固语（Telugu-language）时代动作剧于10月16日在影院上映，目前在Netflix上播出。"
               },
               {
                 "t": "p",
-                "x": "该剧是专区内公布的五项合作之一。其中最受瞩目的协议由MO2 Media与TVD Asia达成，计划明年为印度尼西亚市场制作多达1,000部AI制作（AI-made）的竖屏剧。"
+                "x": "在Ranabaali中，工作室交付了800多个镜头。由于本地没有渲染农场，用Houdini模拟那么多水并不现实；单次模拟就超过两太字节。于是团队搭建了混合流程：用Unreal Engine制作与真实海岸线吻合的海浪，用AI工具生成水和火，再把AI素材从8-bit转换为其ACES流程所需的10-bit。有十五个镜头完全由AI制作。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "该剧共50多集，每集约90秒至两分钟。August Pictures在电影人Gavin Lim主持的AI故事孵化工作坊中打磨了创意；MO2 Media在其AI平台上负责制作，生成式AI用于视觉开发、角色与场景设计、视频生成以及韩语配音。据制作方介绍，创作决策由人类编剧、导演和剪辑师作出。"
+                "x": "Balagam列出的工具包括ComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM和Nano Banana Pro。“为了让AI工作可控，我们把它与自己的3D和Unreal渲染绑定在一起。”团队用法线通道重新打光，用Unreal深度通道做虚焦。传统工作并没有消失：团队仍对每个镜头进行跟踪、预处理和预合成，并运行了数百次Houdini模拟。"
               },
               {
                 "t": "p",
-                "x": "NetShort于2024年9月上线，业务覆盖170多个国家；10月，它有54部作品进入Overseas AI Drama Top 100，超过其他任何平台。"
-              },
-              {
-                "t": "p",
-                "x": "“AI不会取代制作电影和电视的人，而是重新调配他们。”YoyWow Space CEO Edmund Ooi说。"
+                "x": "“我们先单独展示AI图层，完全照片级真实，让电影人在任何合成之前就能判断各元素的质量。”他的建议是：“基本功依然重要：跟踪、合成、灯光和3D。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Serie de IA llega a NetShort\ny se planean hasta 1,000 más",
-          "body": "Una serie romántica de IA llega a NetShort en enero de 2027 y se prevén hasta 1,000 dramas verticales para Indonesia.",
-          "mini_headline": "Serie de IA llega a NetShort",
+          "headline": "Los VFX híbridos con IA de\nRanabaali, hechos en Hyderabad",
+          "body": "Un nuevo estudio de Hyderabad entregó 800+ tomas para Ranabaali; 15 se hicieron solo con herramientas generativas.",
+          "mini_headline": "Los VFX híbridos con IA de Ranabaali",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "Imágenes de VFX de 'Ranabaali' cortesía de Pavankumar Balagam."
               },
               {
                 "t": "p",
-                "x": "“My Boyfriend Is a Black Cat”, una comedia romántica de fantasía en coreano concebida en Singapur y realizada con IA generativa, se estrenará en todo el mundo en la plataforma de microdramas NetShort en enero de 2027. Se presentó en AIGCXCHANGE @ ATF, la zona de contenidos de IA del Asia TV Forum & Market de Singapur."
+                "x": "Para Ranabaali, Mythri Brahmaand tuvo que construir un puerto colonial del siglo XIX (19th-century) a partir de decorados parciales y pantalla verde, llenar su bahía de barcos de vapor y mar abierto, y después prenderle fuego. Era la primera película del estudio, y Mythri Brahmaand había abierto apenas en febrero. Dirigido por Rahul Sankrityan, el drama de acción de época en telugu (Telugu-language) se estrenó en cines el 16 de octubre y ahora está disponible en Netflix."
               },
               {
                 "t": "p",
-                "x": "El título fue una de las cinco colaboraciones anunciadas en la zona. El acuerdo principal une a MO2 Media con TVD Asia en un plan para producir hasta 1,000 dramas verticales hechos con IA (AI-made) para el mercado indonesio el próximo año."
+                "x": "En Ranabaali, el estudio entregó más de 800 tomas. Sin una granja de render local, simular toda esa agua en Houdini no era práctico; una sola simulación superó los dos terabytes. Así que el equipo montó un pipeline híbrido: Unreal Engine para olas ajustadas a la línea de playa real y herramientas de IA para el agua y el fuego, y después convirtió el material de IA de 8-bit a los 10-bit que exigía su pipeline ACES. Quince tomas se hicieron por completo con IA."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "La serie tiene más de 50 episodios de entre unos 90 segundos y dos minutos cada uno. August Pictures desarrolló la idea en talleres de incubación de historias con IA dirigidos por el cineasta Gavin Lim; MO2 Media se encargó de la producción en su plataforma de IA, y la IA generativa se usó para el desarrollo visual, el diseño de personajes y escenas, la generación de video y las voces en coreano. Según los productores, las decisiones creativas las tomaron guionistas, directores y editores humanos."
+                "x": "Balagam enumera ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM y Nano Banana Pro. «Para que el trabajo con IA fuera controlable, lo atamos a nuestros propios renders 3D y de Unreal», con pases de normales para reiluminar y pases de profundidad de Unreal para el desenfoque. El trabajo tradicional no desapareció: el equipo siguió haciendo tracking, preparación y precomposición de cada toma, y ejecutó cientos de simulaciones en Houdini."
               },
               {
                 "t": "p",
-                "x": "NetShort, lanzada en septiembre de 2024, opera en más de 170 países; en octubre tenía 54 títulos en el Overseas AI Drama Top 100, más que cualquier otra plataforma."
-              },
-              {
-                "t": "p",
-                "x": "“La IA no reemplaza a las personas que hacen cine y televisión. Las redistribuye”, dijo Edmund Ooi, CEO de YoyWow Space."
+                "x": "«Primero mostramos las capas de IA por separado, completamente fotorrealistas, para que los cineastas pudieran juzgar la calidad de los elementos antes de combinar nada». Su consejo: «Los fundamentos siguen importando: tracking, composición, iluminación y 3D»."
               }
             ]
           }
@@ -223,141 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "NetShort에 AI극\n최대 1,000편 더 계획",
-          "body": "NetShort엔 2027년 1월 AI극이, 인도네시아엔 최대 1,000편이 온다.",
-          "mini_headline": "NetShort에 AI 시리즈",
+          "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
+          "body": "시대극 Ranabaali의 800여 샷 중 15샷은 생성형 도구로만 만들었다.",
+          "mini_headline": "Ranabaali의 하이브리드 AI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
               },
               {
                 "t": "p",
-                "x": "싱가포르에서 기획하고 생성형 AI로 만든 한국어 로맨틱 판타지 코미디 “My Boyfriend Is a Black Cat”이 2027년 1월 마이크로드라마 플랫폼 NetShort에서 전 세계에 공개된다. 작품은 싱가포르 Asia TV Forum & Market의 AI 콘텐츠 존인 AIGCXCHANGE @ ATF에서 처음 소개됐다."
+                "x": "Ranabaali를 위해 Mythri Brahmaand는 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 짓고, 항구를 증기선과 탁 트인 바다로 채운 뒤 불까지 질러야 했다. 이 스튜디오의 첫 영화였고, Mythri Brahmaand는 2월에야 문을 연 참이었다. Rahul Sankrityan이 연출한 이 텔루구어(Telugu-language) 시대 액션 드라마는 10월 16일 극장에서 개봉했고 지금은 Netflix에서 스트리밍 중이다."
               },
               {
                 "t": "p",
-                "x": "이 작품은 이 존에서 발표된 협업 다섯 건 가운데 하나다. 가장 주목받은 계약은 MO2 Media와 TVD Asia의 협력으로, 내년 인도네시아 시장을 겨냥해 AI로 만든(AI-made) 세로형 드라마를 최대 1,000편 제작하는 계획이다."
+                "x": "스튜디오는 Ranabaali에 800개가 넘는 샷을 납품했다. 현지에 렌더 팜이 없어 그 많은 물을 Houdini로 시뮬레이션하기는 현실적이지 않았다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 그래서 팀은 하이브리드 파이프라인을 꾸렸다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들고, AI 영상을 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 변환했다. 열다섯 샷은 전부 AI로 만들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "시리즈는 50편이 넘고, 한 편 길이는 약 90초에서 2분이다. August Pictures가 영화감독 Gavin Lim이 이끈 AI 스토리 인큐베이션 워크숍에서 아이디어를 발전시켰고, MO2 Media가 자사 AI 플랫폼으로 제작을 맡았다. 생성형 AI는 비주얼 개발, 캐릭터·장면 디자인, 영상 생성, 한국어 목소리에 쓰였다. 제작진에 따르면 창작상의 판단은 사람 작가와 감독, 편집자가 내렸다."
+                "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제할 수 있도록 우리 자체 3D와 Unreal 렌더에 묶었다”는 것이다. 노멀 패스로 조명을 다시 입히고, Unreal 뎁스 패스로 초점 흐림을 만들었다. 전통적인 작업이 사라진 것은 아니다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며, Houdini 시뮬레이션도 수백 번 돌렸다."
               },
               {
                 "t": "p",
-                "x": "2024년 9월 출시된 NetShort는 170개국 이상에서 서비스한다. 10월에는 Overseas AI Drama Top 100에 54편을 올려 어느 플랫폼보다 많았다."
-              },
-              {
-                "t": "p",
-                "x": "“AI는 영화와 텔레비전을 만드는 사람을 대체하지 않는다. 그들을 새로 배치할 뿐이다.” YoyWow Space CEO Edmund Ooi의 말이다."
+                "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그의 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "NetShortにAI作品\n最大1,000本も計画",
-          "body": "AI作品が2027年1月にNetShortで配信、インドネシアでは最大1,000本を計画。",
-          "mini_headline": "NetShortにAIシリーズ",
+          "headline": "Hyderabad新興社の\nハイブリッドAI VFX",
+          "body": "時代劇Ranabaaliの800超のショットのうち15は生成ツールだけで作られた。",
+          "mini_headline": "RanabaaliのハイブリッドAI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "『Ranabaali』VFX画像提供：Pavankumar Balagam。"
               },
               {
                 "t": "p",
-                "x": "シンガポールで企画され、生成AIで制作された韓国語のロマンティック・ファンタジー・コメディ『My Boyfriend Is a Black Cat』が、2027年1月にマイクロドラマ配信プラットフォームNetShortで世界に向けて公開される。シンガポールのAsia TV Forum & MarketのAIコンテンツゾーン「AIGCXCHANGE @ ATF」で発表された。"
+                "x": "Ranabaaliのために、Mythri Brahmaandは部分的なセットとグリーンスクリーンから19世紀（19th-century）の植民地の港を築き、港を蒸気船と外洋で埋め、さらに火を放たなければならなかった。同スタジオにとって初の映画で、Mythri Brahmaandは2月に開業したばかりだった。Rahul Sankrityan監督によるこのテルグ語（Telugu-language）の時代アクションドラマは10月16日に劇場公開され、現在はNetflixで配信中だ。"
               },
               {
                 "t": "p",
-                "x": "同作は、このゾーンで発表された五つの協業の一つだ。最大の目玉はMO2 MediaとTVD Asiaの提携で、来年インドネシア市場向けにAIで制作した（AI-made）縦型ドラマを最大1,000本制作する計画である。"
+                "x": "Ranabaaliでスタジオは800を超えるショットを納品した。ローカルのレンダーファームがなく、あれだけの水をHoudiniでシミュレーションするのは現実的ではなかった。一つのシミュレーションが二テラバイトを超えたほどだ。そこでチームはハイブリッドなパイプラインを組んだ。実際の海岸線に合わせた波にはUnreal Engineを、水と炎にはAIツールを使い、AI映像を8-bitからACESパイプラインが求める10-bitへ変換した。十五のショットは完全にAIで作られた。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "シリーズは50話を超え、各話は約90秒から二分ほど。August Picturesが映画監督Gavin Limの主導するAIストーリー・インキュベーション・ワークショップで構想を練り、MO2 Mediaが自社のAIプラットフォームで制作を担った。生成AIはビジュアル開発、キャラクターとシーンのデザイン、映像生成、韓国語の音声に使われた。制作側によれば、創作上の判断は人間の脚本家、監督、編集者が下したという。"
+                "x": "Balagamが挙げるのはComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM、Nano Banana Proだ。「AIの作業を制御可能に保つため、自社の3DとUnrealのレンダーに結びつけた」といい、ノーマルパスでリライティングし、Unrealのデプスパスでデフォーカスをかけた。従来の作業がなくなったわけではない。チームは今もすべてのショットをトラッキングし、プレップし、プリコンプし、Houdiniのシミュレーションを何百回も回した。"
               },
               {
                 "t": "p",
-                "x": "2024年9月に始まったNetShortは170以上の国で展開している。10月には「Overseas AI Drama Top 100」に54作品が入り、どのプラットフォームよりも多かった。"
-              },
-              {
-                "t": "p",
-                "x": "「AIは映画やテレビを作る人々に取って代わるものではない。彼らを再配置するのだ」と、YoyWow Space CEOのEdmund Ooiは語った。"
+                "x": "「まずAIレイヤーだけを、完全なフォトリアルで見せた。そうすれば、何かを合成する前に映画製作者たちが要素の品質を判断できる」。彼の助言は「基礎は今も重要だ。トラッキング、コンポジット、ライティング、そして3Dだ」。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI剧集登陆NetShort\n另有至多1,000部在规划",
-          "body": "AI爱情剧将于2027年1月登陆NetShort，印尼另计划至多1,000部AI竖屏剧。",
-          "mini_headline": "AI剧集登陆NetShort",
+          "headline": "Hyderabad新工作室\n打造混合AI VFX",
+          "body": "时代剧Ranabaali的800多个镜头中，有15个完全由生成式工具制作。",
+          "mini_headline": "Ranabaali的混合AI VFX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "《Ranabaali》VFX图片由Pavankumar Balagam提供。"
               },
               {
                 "t": "p",
-                "x": "《My Boyfriend Is a Black Cat》是一部在新加坡构思、借助生成式AI制作的韩语浪漫奇幻喜剧，将于2027年1月在微短剧平台NetShort全球上线。该剧在新加坡Asia TV Forum & Market的AI内容专区AIGCXCHANGE @ ATF亮相。"
+                "x": "为了Ranabaali，Mythri Brahmaand要用局部布景和绿幕搭出一座19世纪（19th-century）殖民港口，在港湾里填满蒸汽船和开阔海面，再把它点燃。这是该工作室的第一部电影，而Mythri Brahmaand2月才刚成立。这部由Rahul Sankrityan执导的泰卢固语（Telugu-language）时代动作剧于10月16日在影院上映，目前在Netflix上播出。"
               },
               {
                 "t": "p",
-                "x": "该剧是专区内公布的五项合作之一。其中最受瞩目的协议由MO2 Media与TVD Asia达成，计划明年为印度尼西亚市场制作多达1,000部AI制作（AI-made）的竖屏剧。"
+                "x": "在Ranabaali中，工作室交付了800多个镜头。由于本地没有渲染农场，用Houdini模拟那么多水并不现实；单次模拟就超过两太字节。于是团队搭建了混合流程：用Unreal Engine制作与真实海岸线吻合的海浪，用AI工具生成水和火，再把AI素材从8-bit转换为其ACES流程所需的10-bit。有十五个镜头完全由AI制作。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "该剧共50多集，每集约90秒至两分钟。August Pictures在电影人Gavin Lim主持的AI故事孵化工作坊中打磨了创意；MO2 Media在其AI平台上负责制作，生成式AI用于视觉开发、角色与场景设计、视频生成以及韩语配音。据制作方介绍，创作决策由人类编剧、导演和剪辑师作出。"
+                "x": "Balagam列出的工具包括ComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM和Nano Banana Pro。“为了让AI工作可控，我们把它与自己的3D和Unreal渲染绑定在一起。”团队用法线通道重新打光，用Unreal深度通道做虚焦。传统工作并没有消失：团队仍对每个镜头进行跟踪、预处理和预合成，并运行了数百次Houdini模拟。"
               },
               {
                 "t": "p",
-                "x": "NetShort于2024年9月上线，业务覆盖170多个国家；10月，它有54部作品进入Overseas AI Drama Top 100，超过其他任何平台。"
-              },
-              {
-                "t": "p",
-                "x": "“AI不会取代制作电影和电视的人，而是重新调配他们。”YoyWow Space CEO Edmund Ooi说。"
+                "x": "“我们先单独展示AI图层，完全照片级真实，让电影人在任何合成之前就能判断各元素的质量。”他的建议是：“基本功依然重要：跟踪、合成、灯光和3D。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Serie de IA llega a NetShort\ny se planean hasta 1,000 más",
-          "body": "Una serie romántica de IA llega a NetShort en enero de 2027 y se prevén hasta 1,000 dramas verticales para Indonesia.",
-          "mini_headline": "Serie de IA llega a NetShort",
+          "headline": "Los VFX híbridos con IA de\nRanabaali, hechos en Hyderabad",
+          "body": "Un nuevo estudio de Hyderabad entregó 800+ tomas para Ranabaali; 15 se hicieron solo con herramientas generativas.",
+          "mini_headline": "Los VFX híbridos con IA de Ranabaali",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
-                "cap": "My Boyfriend Is a Black Cat"
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
+                "cap": "Imágenes de VFX de 'Ranabaali' cortesía de Pavankumar Balagam."
               },
               {
                 "t": "p",
-                "x": "“My Boyfriend Is a Black Cat”, una comedia romántica de fantasía en coreano concebida en Singapur y realizada con IA generativa, se estrenará en todo el mundo en la plataforma de microdramas NetShort en enero de 2027. Se presentó en AIGCXCHANGE @ ATF, la zona de contenidos de IA del Asia TV Forum & Market de Singapur."
+                "x": "Para Ranabaali, Mythri Brahmaand tuvo que construir un puerto colonial del siglo XIX (19th-century) a partir de decorados parciales y pantalla verde, llenar su bahía de barcos de vapor y mar abierto, y después prenderle fuego. Era la primera película del estudio, y Mythri Brahmaand había abierto apenas en febrero. Dirigido por Rahul Sankrityan, el drama de acción de época en telugu (Telugu-language) se estrenó en cines el 16 de octubre y ahora está disponible en Netflix."
               },
               {
                 "t": "p",
-                "x": "El título fue una de las cinco colaboraciones anunciadas en la zona. El acuerdo principal une a MO2 Media con TVD Asia en un plan para producir hasta 1,000 dramas verticales hechos con IA (AI-made) para el mercado indonesio el próximo año."
+                "x": "En Ranabaali, el estudio entregó más de 800 tomas. Sin una granja de render local, simular toda esa agua en Houdini no era práctico; una sola simulación superó los dos terabytes. Así que el equipo montó un pipeline híbrido: Unreal Engine para olas ajustadas a la línea de playa real y herramientas de IA para el agua y el fuego, y después convirtió el material de IA de 8-bit a los 10-bit que exigía su pipeline ACES. Quince tomas se hicieron por completo con IA."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
               },
               {
                 "t": "p",
-                "x": "La serie tiene más de 50 episodios de entre unos 90 segundos y dos minutos cada uno. August Pictures desarrolló la idea en talleres de incubación de historias con IA dirigidos por el cineasta Gavin Lim; MO2 Media se encargó de la producción en su plataforma de IA, y la IA generativa se usó para el desarrollo visual, el diseño de personajes y escenas, la generación de video y las voces en coreano. Según los productores, las decisiones creativas las tomaron guionistas, directores y editores humanos."
+                "x": "Balagam enumera ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM y Nano Banana Pro. «Para que el trabajo con IA fuera controlable, lo atamos a nuestros propios renders 3D y de Unreal», con pases de normales para reiluminar y pases de profundidad de Unreal para el desenfoque. El trabajo tradicional no desapareció: el equipo siguió haciendo tracking, preparación y precomposición de cada toma, y ejecutó cientos de simulaciones en Houdini."
               },
               {
                 "t": "p",
-                "x": "NetShort, lanzada en septiembre de 2024, opera en más de 170 países; en octubre tenía 54 títulos en el Overseas AI Drama Top 100, más que cualquier otra plataforma."
-              },
-              {
-                "t": "p",
-                "x": "“La IA no reemplaza a las personas que hacen cine y televisión. Las redistribuye”, dijo Edmund Ooi, CEO de YoyWow Space."
+                "x": "«Primero mostramos las capas de IA por separado, completamente fotorrealistas, para que los cineastas pudieran juzgar la calidad de los elementos antes de combinar nada». Su consejo: «Los fundamentos siguen importando: tracking, composición, iluminación y 3D»."
               }
             ]
           }
@@ -365,213 +405,189 @@
       }
     },
     {
-      "id": "equity-fry-personality-rights",
+      "id": "renderman28-gpu-ai-denoiser",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Stephen Fry 나선\nEquity AI 인격권",
-      "body": "Equity가 무단 AI 복제를 막는 인격권을 MPs에 메일로 요구하자고 나섰다.",
-      "mini_headline": "Fry, AI 인격권 운동 앞장",
+      "headline": "RenderMan 28,\nAI 디노이저 GPU로",
+      "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다.",
+      "mini_headline": "RenderMan 28 GPU 디노이저",
       "tool": "Movies",
-      "source": "Equity",
-      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
+      "source": "CG Channel",
+      "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+            "t": "video",
+            "yt": "j1RypPwwYoQ"
           },
           {
             "t": "p",
-            "x": "Sir Stephen Fry가 AI 남용을 막을 법 개정을 정부에 촉구하는 Equity 새 영상에 나왔다. 소셜미디어용 짧은 영상으로, 연기자와 대중을 디지털 복제물에서 지킬 새 '인격권'을 요구하는 우리 캠페인의 하나다."
+            "x": "Pixar가 시각효과·애니메이션용 대형 프로덕션 렌더러 RenderMan의 최신 버전 RenderMan 28.0을 내놓았다. RenderMan의 CPU/GPU 엔진 XPU가 빨라졌고, XPU의 CPU 모드가 기존 RIS 엔진 대신 Windows와 Linux의 기본 렌더러를 맡는다. Pixar는 XPU가 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”고 밝혔다."
           },
           {
             "t": "p",
-            "x": "코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 영상에 함께했다."
+            "x": "XPU에는 조명 수백만 개까지 감당하는 새 라이트 선택 시스템, 체크포인트에서 렌더를 이어 가는 옵션도 들어갔다. USD와 Hydra 경로로 Gaussian Splats를 네이티브 렌더링할 수도 있다."
           },
           {
             "t": "p",
-            "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
+            "x": "XPU와 RIS에 함께 적용된 변화도 있다. RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번에 새 학습 데이터 세트가 더해졌다. 기존 OptiX 디노이저는 빠졌다."
           },
           {
             "t": "p",
-            "x": "정부는 이 문제로 의견을 수렴하겠다고 약속했지만 일정은 아직 정하지 않았다. 초상권이라고도 하는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호한다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리로 이뤄진다."
-          },
-          {
-            "t": "p",
-            "x": "우리는 시민들이 지역구 MP에게 이메일로 인격권 도입 지지를 요청해 주길 바란다."
+            "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 돈다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Stephen Fry fronts Equity call\nfor AI personality rights",
-          "body": "Equity urges the public to email MPs for personality rights against unconsented AI replicas of voice and likeness.",
-          "mini_headline": "Fry fronts AI rights push",
+          "headline": "RenderMan 28 puts its AI\ndenoiser on the GPU",
+          "body": "Pixar's RenderMan 28 runs its AI denoiser, trained on studio production data, interactively on the GPU.",
+          "mini_headline": "RenderMan 28 GPU denoiser",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry features in a new Equity video calling for the government to change the law to clamp down on AI abuses. The social media short is part of our campaign for new 'personality rights' to protect performers and the public from digital replicas."
+                "x": "Pixar has released RenderMan 28.0, the latest version of its heavyweight production renderer for visual effects and animation. The update improves the performance of XPU, RenderMan's CPU/GPU engine, whose CPU mode becomes the default renderer on Windows and Linux, in place of the older RIS engine. According to Pixar, XPU \"routinely [delivers] 2–10x faster render times\"."
               },
               {
                 "t": "p",
-                "x": "Other contributors to the video are comedian Ben Miller; actor and director Freddie Fox; actor Chipo Chung; actor and Equity councillor Roshani Abbey; and actor and Equity president Lynda Rooke."
+                "x": "XPU also gets a new light selection system that scales to millions of lights; the option to resume renders from checkpoints; and support for rendering Gaussian Splats, natively via the USD and Hydra pathway."
               },
               {
                 "t": "p",
-                "x": "It opens with Sir Stephen saying: \"In a world of AI, we must protect ourselves from big tech theft.\" And goes on to say: \"Right now, AI companies can take your voice or likeness to create digital replicas, which they can use in nearly any way they like – without your consent and without paying you.\""
+                "x": "Changes common to both XPU and RIS include the fact that the AI denoiser introduced in RenderMan 25 is now GPU-accelerated, making it possible to use for interactive denoising. GPU denoising requires a NVIDIA GPU from the Ampere generation or newer. The denoiser is trained on production data from ILM, Pixar and Walt Disney Animation Studios, and the update also introduces new training data sets. The existing OptiX denoiser has now been removed."
               },
               {
                 "t": "p",
-                "x": "The government has promised to consult on the issue but has not yet set a timeframe. Personality rights, sometimes called image rights, would protect a person's unique physical appearance, voice, mannerisms and movement: a property right enabling professional performers to license use of their likeness, and personal rights allowing everyone to object to unauthorised digital replicas."
-              },
-              {
-                "t": "p",
-                "x": "We are asking people to email their MP to ask them to back the introduction of personality rights."
+                "x": "Stylized Looks gets new tools for adding painterly smears, and RenderMan now runs natively on Apple Silicon. New perpetual and node-locked floating licenses cost $845, including 12 months' maintenance. There is also a free non-commercial edition."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Stephen Fry 나선\nEquity AI 인격권",
-          "body": "Equity가 무단 AI 복제를 막는 인격권을 MPs에 메일로 요구하자고 나섰다.",
-          "mini_headline": "Fry, AI 인격권 운동 앞장",
+          "headline": "RenderMan 28,\nAI 디노이저 GPU로",
+          "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다.",
+          "mini_headline": "RenderMan 28 GPU 디노이저",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry가 AI 남용을 막을 법 개정을 정부에 촉구하는 Equity 새 영상에 나왔다. 소셜미디어용 짧은 영상으로, 연기자와 대중을 디지털 복제물에서 지킬 새 '인격권'을 요구하는 우리 캠페인의 하나다."
+                "x": "Pixar가 시각효과·애니메이션용 대형 프로덕션 렌더러 RenderMan의 최신 버전 RenderMan 28.0을 내놓았다. RenderMan의 CPU/GPU 엔진 XPU가 빨라졌고, XPU의 CPU 모드가 기존 RIS 엔진 대신 Windows와 Linux의 기본 렌더러를 맡는다. Pixar는 XPU가 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 영상에 함께했다."
+                "x": "XPU에는 조명 수백만 개까지 감당하는 새 라이트 선택 시스템, 체크포인트에서 렌더를 이어 가는 옵션도 들어갔다. USD와 Hydra 경로로 Gaussian Splats를 네이티브 렌더링할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
+                "x": "XPU와 RIS에 함께 적용된 변화도 있다. RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번에 새 학습 데이터 세트가 더해졌다. 기존 OptiX 디노이저는 빠졌다."
               },
               {
                 "t": "p",
-                "x": "정부는 이 문제로 의견을 수렴하겠다고 약속했지만 일정은 아직 정하지 않았다. 초상권이라고도 하는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호한다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리로 이뤄진다."
-              },
-              {
-                "t": "p",
-                "x": "우리는 시민들이 지역구 MP에게 이메일로 인격권 도입 지지를 요청해 주길 바란다."
+                "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 돈다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Stephen Fry起用\nEquityがAI人格権訴え",
-          "body": "Equityは声や容姿の無断AI複製に対抗する人格権を求め、MPsへのメールを呼びかけた。",
-          "mini_headline": "FryがAI人格権を後押し",
+          "headline": "RenderMan 28が\nAIデノイザーをGPUへ",
+          "body": "RenderMan 28は制作データで学習したAIデノイザーをGPUで対話的に動かす。",
+          "mini_headline": "RenderMan 28のGPUデノイザー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fryが、AIの悪用を取り締まるよう政府に法改正を求めるEquityの新しい動画に出演した。このSNS向けショート動画は、デジタルレプリカから俳優と市民を守る新たな「人格権」を求める私たちのキャンペーンの一環だ。"
+                "x": "PixarはRenderMan 28.0をリリースした。視覚効果とアニメーション向けの本格的なプロダクションレンダラーの最新版だ。今回のアップデートでは、RenderManのCPU/GPUエンジンであるXPUの性能が向上し、XPUのCPUモードが旧来のRISエンジンに代わってWindowsとLinuxのデフォルトレンダラーとなる。Pixarによれば、XPUは「日常的に2–10x高速なレンダー時間を［実現する］」という。"
               },
               {
                 "t": "p",
-                "x": "動画にはほかに、コメディアンのBen Miller、俳優・監督のFreddie Fox、俳優のChipo Chung、俳優でEquity評議員のRoshani Abbey、俳優でEquity会長のLynda Rookeも参加している。"
+                "x": "XPUにはさらに、数百万のライトまでスケールする新しいライト選択システム、チェックポイントからレンダーを再開するオプション、そしてUSDとHydraの経路によるGaussian Splatsのネイティブレンダリング対応が加わった。"
               },
               {
                 "t": "p",
-                "x": "動画はSir Stephenの次の言葉で始まる。「AIの世界で、私たちは巨大テックの盗みから身を守らなければならない」。さらにこう続ける。「今、AI企業はあなたの声や容姿を取り込んでデジタルレプリカを作り、ほぼ好きなように使える。あなたの同意もなく、対価も払わずに」"
+                "x": "XPUとRISに共通する変更として、RenderMan 25で導入されたAIデノイザーがGPUアクセラレーション（GPU-accelerated）に対応し、インタラクティブなデノイズに使えるようになった。GPUデノイズにはAmpere世代以降のNVIDIA GPUが必要だ。デノイザーはILM、Pixar、Walt Disney Animation Studiosの制作データで学習しており、今回のアップデートでは新たな学習データセットも導入された。既存のOptiXデノイザーは削除された。"
               },
               {
                 "t": "p",
-                "x": "政府はこの問題について協議を行うと約束したが、時期はまだ決めていない。肖像権とも呼ばれる人格権は、人の固有の外見、声、癖、動きを守るものだ。職業俳優が自らの肖像の使用をライセンスできる財産権と、誰もが無断のデジタルレプリカに異議を唱えられる人格的権利から成る。"
-              },
-              {
-                "t": "p",
-                "x": "私たちは、地元のMPにメールを送り、人格権の導入を支持するよう求めてほしいと呼びかけている。"
+                "x": "Stylized Looksには絵画的なにじみを加える新ツールが加わり、RenderManはApple Siliconでネイティブ動作するようになった。新しい永続ライセンスとノードロック型フローティングライセンスは12か月の保守込みで$845だ。無償の非商用版もある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Stephen Fry助阵\nEquity呼吁AI人格权",
-          "body": "Equity呼吁公众给MPs发邮件，争取人格权以对抗未经同意的AI声音与肖像复制。",
-          "mini_headline": "Fry为AI人格权发声",
+          "headline": "RenderMan 28把\nAI降噪器搬上GPU",
+          "body": "Pixar的RenderMan 28让基于制片数据训练的AI降噪器在GPU上交互运行。",
+          "mini_headline": "RenderMan 28 GPU降噪器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry出演了Equity的一段新视频，呼吁政府修改法律、遏制AI滥用。这部社交媒体短片是我们争取新“人格权”运动的一部分，旨在保护表演者和公众免受数字复制品侵害。"
+                "x": "Pixar发布了RenderMan 28.0，这是其面向视效和动画的重量级制作渲染器的最新版本。此次更新提升了RenderMan的CPU/GPU引擎XPU的性能，XPU的CPU模式将取代旧的RIS引擎，成为Windows和Linux上的默认渲染器。据Pixar称，XPU“通常能[带来]2–10x的渲染提速”。"
               },
               {
                 "t": "p",
-                "x": "参与视频的还有喜剧演员Ben Miller、演员兼导演Freddie Fox、演员Chipo Chung、演员兼Equity理事Roshani Abbey，以及演员兼Equity主席Lynda Rooke。"
+                "x": "XPU还新增了可扩展到数百万盏灯光的灯光选择系统、从检查点恢复渲染的选项，并支持通过USD和Hydra路径原生渲染Gaussian Splats。"
               },
               {
                 "t": "p",
-                "x": "视频开头，Sir Stephen说：“在AI的世界里，我们必须保护自己免遭大型科技公司的窃取。”他接着说：“眼下，AI公司可以拿走你的声音或肖像来制作数字复制品，几乎可以随心所欲地使用——既不经你同意，也不付你报酬。”"
+                "x": "XPU和RIS的共同变化包括：RenderMan 25引入的AI降噪器现已支持GPU加速（GPU-accelerated），可用于交互式降噪。GPU降噪需要Ampere架构或更新的NVIDIA GPU。该降噪器基于ILM、Pixar和Walt Disney Animation Studios的制作数据训练，此次更新还引入了新的训练数据集。原有的OptiX降噪器已被移除。"
               },
               {
                 "t": "p",
-                "x": "政府已承诺就此问题征求意见，但尚未确定时间表。人格权有时也称形象权，将保护一个人独特的外貌、声音、举止和动作：其中的财产权让职业表演者可以授权他人使用自己的形象，人身权利则让每个人都能反对未经授权的数字复制品。"
-              },
-              {
-                "t": "p",
-                "x": "我们呼吁大家给自己选区的MP发邮件，请他们支持引入人格权。"
+                "x": "Stylized Looks新增了添加绘画式涂抹效果的工具，RenderMan现在也可在Apple Silicon上原生运行。新的永久许可和节点锁定浮动许可售价$845，含12个月维护。另有免费的非商业版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Stephen Fry encabeza el llamado\nde Equity: derechos ante la IA",
-          "body": "Equity pide escribir a los MPs por derechos de personalidad ante réplicas de voz e imagen con IA no consentidas.",
-          "mini_headline": "Fry impulsa derechos ante la IA",
+          "headline": "RenderMan 28 lleva su\ndenoiser de IA a la GPU",
+          "body": "RenderMan 28 de Pixar ejecuta en la GPU, de forma interactiva, su denoiser de IA entrenado con datos de producción.",
+          "mini_headline": "El denoiser en GPU de RenderMan 28",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry aparece en un nuevo video de Equity que pide al Gobierno cambiar la ley para frenar los abusos de la inteligencia artificial (AI). El corto para redes sociales forma parte de nuestra campaña por nuevos 'derechos de personalidad' que protejan a los intérpretes y al público de las réplicas digitales."
+                "x": "Pixar ha lanzado RenderMan 28.0, la versión más reciente de su potente renderizador de producción para efectos visuales y animación. La actualización mejora el rendimiento de XPU, el motor CPU/GPU de RenderMan, cuyo modo CPU pasa a ser el renderizador predeterminado en Windows y Linux en lugar del antiguo motor RIS. Según Pixar, XPU «[ofrece] habitualmente tiempos de render 2–10x más rápidos»."
               },
               {
                 "t": "p",
-                "x": "También participan en el video el humorista Ben Miller; el actor y director Freddie Fox; la actriz Chipo Chung; la actriz y consejera de Equity Roshani Abbey; y la actriz y presidenta de Equity Lynda Rooke."
+                "x": "XPU también incorpora un nuevo sistema de selección de luces que escala a millones de luces, la opción de reanudar renders desde puntos de control y soporte para renderizar Gaussian Splats de forma nativa a través de la vía de USD y Hydra."
               },
               {
                 "t": "p",
-                "x": "Comienza con Sir Stephen diciendo: “En un mundo de IA, debemos protegernos del robo de las grandes tecnológicas”. Y continúa: “Ahora mismo, las empresas de IA pueden tomar tu voz o tu imagen para crear réplicas digitales, que pueden usar casi como quieran, sin tu consentimiento y sin pagarte”."
+                "x": "Entre los cambios comunes a XPU y RIS está que el denoiser de IA introducido en RenderMan 25 ahora se acelera por GPU (GPU-accelerated), lo que permite usarlo para eliminar ruido de forma interactiva. El denoising por GPU requiere una GPU de NVIDIA de la generación Ampere o posterior. El denoiser está entrenado con datos de producción de ILM, Pixar y Walt Disney Animation Studios, y la actualización también introduce nuevos conjuntos de datos de entrenamiento. Se ha eliminado el denoiser OptiX existente."
               },
               {
                 "t": "p",
-                "x": "El Gobierno ha prometido abrir una consulta sobre el tema, pero aún no ha fijado un calendario. Los derechos de personalidad, a veces llamados derechos de imagen, protegerían la apariencia física, la voz, los gestos y el movimiento únicos de una persona: un derecho de propiedad que permitiría a los intérpretes profesionales licenciar el uso de su imagen, y derechos personales que permitirían a cualquiera oponerse a réplicas digitales no autorizadas."
-              },
-              {
-                "t": "p",
-                "x": "Pedimos a la gente que escriba un correo a su MP para pedirle que apoye la introducción de los derechos de personalidad."
+                "x": "Stylized Looks recibe nuevas herramientas para añadir manchas pictóricas, y RenderMan ahora funciona de forma nativa en Apple Silicon. Las nuevas licencias perpetuas y flotantes bloqueadas por nodo cuestan $845, con 12 meses de mantenimiento incluidos. También hay una edición gratuita no comercial."
               }
             ]
           }
@@ -579,137 +595,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Stephen Fry 나선\nEquity AI 인격권",
-          "body": "Equity가 무단 AI 복제를 막을 인격권을 MPs에 메일로 요구하자고 했다.",
-          "mini_headline": "Fry, AI 인격권 운동 앞장",
+          "headline": "RenderMan 28,\nAI 디노이저 GPU로",
+          "body": "RenderMan 28이 제작 데이터로 학습한 AI 디노이저를 GPU로 돌린다.",
+          "mini_headline": "RenderMan 28 GPU 디노이저",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry가 AI 남용을 막도록 정부에 법 개정을 촉구하는 Equity의 새 영상에 출연했다. 이 소셜미디어용 짧은 영상은 디지털 복제물로부터 연기자와 대중을 보호할 새 '인격권'을 요구하는 우리 캠페인의 하나다."
+                "x": "Pixar가 시각효과와 애니메이션용 대형 프로덕션 렌더러의 최신 버전인 RenderMan 28.0을 내놓았다. 이번 업데이트는 RenderMan의 CPU/GPU 엔진인 XPU의 성능을 높였고, XPU의 CPU 모드는 기존 RIS 엔진을 대신해 Windows와 Linux의 기본 렌더러가 된다. Pixar에 따르면 XPU는 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”."
               },
               {
                 "t": "p",
-                "x": "영상에는 코미디언 Ben Miller, 배우 겸 감독 Freddie Fox, 배우 Chipo Chung, 배우이자 Equity 평의원인 Roshani Abbey, 배우이자 Equity 회장인 Lynda Rooke도 참여했다."
+                "x": "XPU에는 수백만 개의 조명까지 확장되는 새 라이트 선택 시스템, 체크포인트에서 렌더를 재개하는 옵션, USD와 Hydra 경로를 통한 Gaussian Splats 네이티브 렌더링 지원도 들어갔다."
               },
               {
                 "t": "p",
-                "x": "영상은 Sir Stephen의 이 말로 시작한다. “AI의 세계에서 우리는 빅테크의 도둑질로부터 스스로를 지켜야 한다.” 이어 이렇게 말한다. “지금 AI 기업들은 여러분의 목소리나 외모를 가져다 디지털 복제물을 만들고, 거의 마음대로 쓸 수 있다. 여러분의 동의도 없이, 대가도 치르지 않고 말이다.”"
+                "x": "XPU와 RIS에 공통으로 적용된 변화로는 RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있게 됐다는 점이 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번 업데이트에서 새 학습 데이터 세트도 추가됐다. 기존 OptiX 디노이저는 제거됐다."
               },
               {
                 "t": "p",
-                "x": "정부는 이 문제를 두고 의견 수렴을 약속했지만 아직 일정은 정하지 않았다. 초상권이라고도 불리는 인격권은 한 사람 고유의 외모, 목소리, 버릇, 움직임을 보호하게 된다. 전문 연기자가 자기 모습의 사용을 허락할 수 있는 재산권과, 누구나 무단 디지털 복제물에 이의를 제기할 수 있는 인격적 권리가 그 내용이다."
-              },
-              {
-                "t": "p",
-                "x": "우리는 시민들이 지역구 MP에게 이메일을 보내 인격권 도입을 지지해 달라고 요청하길 바란다."
+                "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 실행된다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Stephen Fry起用\nEquityがAI人格権訴え",
-          "body": "Equityは声や容姿の無断AI複製に対抗する人格権を求め、MPsへのメールを呼びかけた。",
-          "mini_headline": "FryがAI人格権を後押し",
+          "headline": "RenderMan 28が\nAIデノイザーをGPUへ",
+          "body": "RenderMan 28は制作データで学習したAIデノイザーをGPUで対話的に動かす。",
+          "mini_headline": "RenderMan 28のGPUデノイザー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fryが、AIの悪用を取り締まるよう政府に法改正を求めるEquityの新しい動画に出演した。このSNS向けショート動画は、デジタルレプリカから俳優と市民を守る新たな「人格権」を求める私たちのキャンペーンの一環だ。"
+                "x": "PixarはRenderMan 28.0をリリースした。視覚効果とアニメーション向けの本格的なプロダクションレンダラーの最新版だ。今回のアップデートでは、RenderManのCPU/GPUエンジンであるXPUの性能が向上し、XPUのCPUモードが旧来のRISエンジンに代わってWindowsとLinuxのデフォルトレンダラーとなる。Pixarによれば、XPUは「日常的に2–10x高速なレンダー時間を［実現する］」という。"
               },
               {
                 "t": "p",
-                "x": "動画にはほかに、コメディアンのBen Miller、俳優・監督のFreddie Fox、俳優のChipo Chung、俳優でEquity評議員のRoshani Abbey、俳優でEquity会長のLynda Rookeも参加している。"
+                "x": "XPUにはさらに、数百万のライトまでスケールする新しいライト選択システム、チェックポイントからレンダーを再開するオプション、そしてUSDとHydraの経路によるGaussian Splatsのネイティブレンダリング対応が加わった。"
               },
               {
                 "t": "p",
-                "x": "動画はSir Stephenの次の言葉で始まる。「AIの世界で、私たちは巨大テックの盗みから身を守らなければならない」。さらにこう続ける。「今、AI企業はあなたの声や容姿を取り込んでデジタルレプリカを作り、ほぼ好きなように使える。あなたの同意もなく、対価も払わずに」"
+                "x": "XPUとRISに共通する変更として、RenderMan 25で導入されたAIデノイザーがGPUアクセラレーション（GPU-accelerated）に対応し、インタラクティブなデノイズに使えるようになった。GPUデノイズにはAmpere世代以降のNVIDIA GPUが必要だ。デノイザーはILM、Pixar、Walt Disney Animation Studiosの制作データで学習しており、今回のアップデートでは新たな学習データセットも導入された。既存のOptiXデノイザーは削除された。"
               },
               {
                 "t": "p",
-                "x": "政府はこの問題について協議を行うと約束したが、時期はまだ決めていない。肖像権とも呼ばれる人格権は、人の固有の外見、声、癖、動きを守るものだ。職業俳優が自らの肖像の使用をライセンスできる財産権と、誰もが無断のデジタルレプリカに異議を唱えられる人格的権利から成る。"
-              },
-              {
-                "t": "p",
-                "x": "私たちは、地元のMPにメールを送り、人格権の導入を支持するよう求めてほしいと呼びかけている。"
+                "x": "Stylized Looksには絵画的なにじみを加える新ツールが加わり、RenderManはApple Siliconでネイティブ動作するようになった。新しい永続ライセンスとノードロック型フローティングライセンスは12か月の保守込みで$845だ。無償の非商用版もある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Stephen Fry助阵\nEquity呼吁AI人格权",
-          "body": "Equity呼吁公众给MPs发邮件，争取人格权以对抗未经同意的AI声音与肖像复制。",
-          "mini_headline": "Fry为AI人格权发声",
+          "headline": "RenderMan 28把\nAI降噪器搬上GPU",
+          "body": "Pixar的RenderMan 28让基于制片数据训练的AI降噪器在GPU上交互运行。",
+          "mini_headline": "RenderMan 28 GPU降噪器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry出演了Equity的一段新视频，呼吁政府修改法律、遏制AI滥用。这部社交媒体短片是我们争取新“人格权”运动的一部分，旨在保护表演者和公众免受数字复制品侵害。"
+                "x": "Pixar发布了RenderMan 28.0，这是其面向视效和动画的重量级制作渲染器的最新版本。此次更新提升了RenderMan的CPU/GPU引擎XPU的性能，XPU的CPU模式将取代旧的RIS引擎，成为Windows和Linux上的默认渲染器。据Pixar称，XPU“通常能[带来]2–10x的渲染提速”。"
               },
               {
                 "t": "p",
-                "x": "参与视频的还有喜剧演员Ben Miller、演员兼导演Freddie Fox、演员Chipo Chung、演员兼Equity理事Roshani Abbey，以及演员兼Equity主席Lynda Rooke。"
+                "x": "XPU还新增了可扩展到数百万盏灯光的灯光选择系统、从检查点恢复渲染的选项，并支持通过USD和Hydra路径原生渲染Gaussian Splats。"
               },
               {
                 "t": "p",
-                "x": "视频开头，Sir Stephen说：“在AI的世界里，我们必须保护自己免遭大型科技公司的窃取。”他接着说：“眼下，AI公司可以拿走你的声音或肖像来制作数字复制品，几乎可以随心所欲地使用——既不经你同意，也不付你报酬。”"
+                "x": "XPU和RIS的共同变化包括：RenderMan 25引入的AI降噪器现已支持GPU加速（GPU-accelerated），可用于交互式降噪。GPU降噪需要Ampere架构或更新的NVIDIA GPU。该降噪器基于ILM、Pixar和Walt Disney Animation Studios的制作数据训练，此次更新还引入了新的训练数据集。原有的OptiX降噪器已被移除。"
               },
               {
                 "t": "p",
-                "x": "政府已承诺就此问题征求意见，但尚未确定时间表。人格权有时也称形象权，将保护一个人独特的外貌、声音、举止和动作：其中的财产权让职业表演者可以授权他人使用自己的形象，人身权利则让每个人都能反对未经授权的数字复制品。"
-              },
-              {
-                "t": "p",
-                "x": "我们呼吁大家给自己选区的MP发邮件，请他们支持引入人格权。"
+                "x": "Stylized Looks新增了添加绘画式涂抹效果的工具，RenderMan现在也可在Apple Silicon上原生运行。新的永久许可和节点锁定浮动许可售价$845，含12个月维护。另有免费的非商业版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Stephen Fry encabeza el llamado\nde Equity: derechos ante la IA",
-          "body": "Equity pide escribir a los MPs por derechos de personalidad ante réplicas de voz e imagen con IA no consentidas.",
-          "mini_headline": "Fry impulsa derechos ante la IA",
+          "headline": "RenderMan 28 lleva su\ndenoiser de IA a la GPU",
+          "body": "RenderMan 28 de Pixar ejecuta en la GPU, de forma interactiva, su denoiser de IA entrenado con datos de producción.",
+          "mini_headline": "El denoiser en GPU de RenderMan 28",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.equity.org.uk/media/iaykaw0u/personality-rights-report.png?width=1800&format=webp&quality=85"
+                "t": "video",
+                "yt": "j1RypPwwYoQ"
               },
               {
                 "t": "p",
-                "x": "Sir Stephen Fry aparece en un nuevo video de Equity que pide al Gobierno cambiar la ley para frenar los abusos de la inteligencia artificial (AI). El corto para redes sociales forma parte de nuestra campaña por nuevos 'derechos de personalidad' que protejan a los intérpretes y al público de las réplicas digitales."
+                "x": "Pixar ha lanzado RenderMan 28.0, la versión más reciente de su potente renderizador de producción para efectos visuales y animación. La actualización mejora el rendimiento de XPU, el motor CPU/GPU de RenderMan, cuyo modo CPU pasa a ser el renderizador predeterminado en Windows y Linux en lugar del antiguo motor RIS. Según Pixar, XPU «[ofrece] habitualmente tiempos de render 2–10x más rápidos»."
               },
               {
                 "t": "p",
-                "x": "También participan en el video el humorista Ben Miller; el actor y director Freddie Fox; la actriz Chipo Chung; la actriz y consejera de Equity Roshani Abbey; y la actriz y presidenta de Equity Lynda Rooke."
+                "x": "XPU también incorpora un nuevo sistema de selección de luces que escala a millones de luces, la opción de reanudar renders desde puntos de control y soporte para renderizar Gaussian Splats de forma nativa a través de la vía de USD y Hydra."
               },
               {
                 "t": "p",
-                "x": "Comienza con Sir Stephen diciendo: “En un mundo de IA, debemos protegernos del robo de las grandes tecnológicas”. Y continúa: “Ahora mismo, las empresas de IA pueden tomar tu voz o tu imagen para crear réplicas digitales, que pueden usar casi como quieran, sin tu consentimiento y sin pagarte”."
+                "x": "Entre los cambios comunes a XPU y RIS está que el denoiser de IA introducido en RenderMan 25 ahora se acelera por GPU (GPU-accelerated), lo que permite usarlo para eliminar ruido de forma interactiva. El denoising por GPU requiere una GPU de NVIDIA de la generación Ampere o posterior. El denoiser está entrenado con datos de producción de ILM, Pixar y Walt Disney Animation Studios, y la actualización también introduce nuevos conjuntos de datos de entrenamiento. Se ha eliminado el denoiser OptiX existente."
               },
               {
                 "t": "p",
-                "x": "El Gobierno ha prometido abrir una consulta sobre el tema, pero aún no ha fijado un calendario. Los derechos de personalidad, a veces llamados derechos de imagen, protegerían la apariencia física, la voz, los gestos y el movimiento únicos de una persona: un derecho de propiedad que permitiría a los intérpretes profesionales licenciar el uso de su imagen, y derechos personales que permitirían a cualquiera oponerse a réplicas digitales no autorizadas."
-              },
-              {
-                "t": "p",
-                "x": "Pedimos a la gente que escriba un correo a su MP para pedirle que apoye la introducción de los derechos de personalidad."
+                "x": "Stylized Looks recibe nuevas herramientas para añadir manchas pictóricas, y RenderMan ahora funciona de forma nativa en Apple Silicon. Las nuevas licencias perpetuas y flotantes bloqueadas por nodo cuestan $845, con 12 meses de mantenimiento incluidos. También hay una edición gratuita no comercial."
               }
             ]
           }
@@ -717,165 +717,213 @@
       }
     },
     {
-      "id": "fxguide-nichols-gaussian-splats",
+      "id": "mifa-annecy-ai-thinktank-report",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Chris Nichols\n가우시안 스플랫과 VFX",
-      "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫의 실전성을 따졌다.",
-      "mini_headline": "가우시안 스플랫과 VFX",
+      "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
+      "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다.",
+      "mini_headline": "Mifa AI 싱크탱크 보고서",
       "tool": "Movies",
-      "source": "fxguide",
-      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
+      "source": "Animation World Network",
+      "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "WjTeUQDNTuk"
+            "t": "img",
+            "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
           },
           {
             "t": "p",
-            "x": "가우시안 스플랫(Gaussian splats)은 시각효과 분야에서 손꼽히게 흥미로운 기술로 빠르게 떠올랐다. 실제 제작에 쓸 만큼 준비됐을까. 영화 제작자에게는 어떤 기회가 열릴까?"
+            "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에 22개국 전문가 49명이 모여 AI가 애니메이션 비즈니스에 어떤 의미인지 다뤘다. EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서였다. 워크숍은 세 해 동안 이어지며, AI와 애니메이션을 다룬 유럽 백서를 내는 게 목표다. 다음 회의는 2027년 6월 14일이다."
           },
           {
             "t": "p",
-            "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만났다. Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 토대로, 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 쓰는지 짚는다."
+            "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각을 반박했다. 한 참가자는 “비싼 부분은 통제”라고 했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 손이 많이 간다. 프랑스 CNC는 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸지 밝히라고 요구한다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
           },
           {
             "t": "p",
-            "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 이어진다."
+            "x": "양극화는 테이블마다 거론됐고, 초급 일자리 걱정도 거듭 나왔다. 한 스튜디오는 AI로 생성한(AI-generated) 단편으로 피칭해 두 주 만에 작품 네 편을 팔았다고 했다. 작품에 AI가 얼마나 들어갔는지 알려 주는 라벨, 출처 추적, 애니메이션 속 AI를 지켜볼 유럽 관측 기구 같은 제안이 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "AWN은 보고서 속 발언이 모두 익명이고, 참가자 선정 방식이나 백서 집필자는 밝히지 않았다고 짚는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Chris Nichols weighs Gaussian\nsplats for VFX pipelines",
-          "body": "fxguide talks with Chris Nichols about how production-ready 3D Gaussian splats are for visual effects pipelines.",
-          "mini_headline": "Gaussian splats meet VFX",
+          "headline": "Annecy's Mifa maps AI\nin European animation",
+          "body": "Mifa's 49 professionals from 22 countries weighed AI costs and contracts, the first step to a European white paper.",
+          "mini_headline": "Mifa's AI think tank report",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "Gaussian splats have quickly become one of the more intriguing technologies in visual effects, but how production-ready are they, and what opportunities do they present for filmmakers?"
+                "x": "Mifa, the market of the Annecy International Animation Film Festival, has published the report from its first AI & Animation Think Tank. At the June working session, 49 professionals from 22 countries took on what AI means for the animation business. It opens a three-year cycle of workshops under Mifa 360, backed by the EU's Creative Europe MEDIA program, meant to produce a European White Paper on AI and animation. The next session is June 14, 2027."
               },
               {
                 "t": "p",
-                "x": "In this episode of the fxpodcast, Mike Seymour catches up with Chris Nichols, Director of Special Projects at Chaos, to explore the practical application of Gaussian splats in virtual production, drawing on Nichols’ experiences developing his independent Western feature film, June, July."
+                "x": "The economy table pushed back on the idea that AI automatically makes production cheaper. \"The expensive part is control,\" one participant said. AI helps cut the cost of \"the first 85%\" of production, but the last 15% still takes heavy labor. France's CNC now requires producers seeking public funding to disclose which generative AI tools they plan to use."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "Chapters include Gaussian splats in major production, manipulating lighting on Gaussian splats, NeRFs vs Gaussian splats, 4D splats, how AI can play into this, and whether Gaussian splats are production ready."
+                "x": "Polarization came up at every table, and entry-level jobs were a recurring worry. One studio said it sold four productions within two weeks of pitching AI-generated short films. Proposals included labels showing how much AI went into a work, provenance tracking and a European observatory on AI in animation."
+              },
+              {
+                "t": "p",
+                "x": "AWN notes every voice in the report is anonymous, and that it gives no word on how participants were chosen or who will write the White Paper."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Chris Nichols\n가우시안 스플랫과 VFX",
-          "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫의 실전성을 따졌다.",
-          "mini_headline": "가우시안 스플랫과 VFX",
+          "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
+          "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다.",
+          "mini_headline": "Mifa AI 싱크탱크 보고서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "가우시안 스플랫(Gaussian splats)은 시각효과 분야에서 손꼽히게 흥미로운 기술로 빠르게 떠올랐다. 실제 제작에 쓸 만큼 준비됐을까. 영화 제작자에게는 어떤 기회가 열릴까?"
+                "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에 22개국 전문가 49명이 모여 AI가 애니메이션 비즈니스에 어떤 의미인지 다뤘다. EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서였다. 워크숍은 세 해 동안 이어지며, AI와 애니메이션을 다룬 유럽 백서를 내는 게 목표다. 다음 회의는 2027년 6월 14일이다."
               },
               {
                 "t": "p",
-                "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만났다. Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 토대로, 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 쓰는지 짚는다."
+                "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각을 반박했다. 한 참가자는 “비싼 부분은 통제”라고 했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 손이 많이 간다. 프랑스 CNC는 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸지 밝히라고 요구한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 이어진다."
+                "x": "양극화는 테이블마다 거론됐고, 초급 일자리 걱정도 거듭 나왔다. 한 스튜디오는 AI로 생성한(AI-generated) 단편으로 피칭해 두 주 만에 작품 네 편을 팔았다고 했다. 작품에 AI가 얼마나 들어갔는지 알려 주는 라벨, 출처 추적, 애니메이션 속 AI를 지켜볼 유럽 관측 기구 같은 제안이 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "AWN은 보고서 속 발언이 모두 익명이고, 참가자 선정 방식이나 백서 집필자는 밝히지 않았다고 짚는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Chris Nichols、\nVFXとガウシアンスプラット",
-          "body": "fxguideがChris Nicholsに、3Dガウシアンスプラットの実用度を聞いた。",
-          "mini_headline": "ガウシアンスプラットとVFX",
+          "headline": "AnnecyのMifa、\n欧州アニメのAIを俯瞰",
+          "body": "Mifaで22か国の専門家49人がAIのコストと契約を議論し、欧州白書への第一歩とした。",
+          "mini_headline": "MifaのAIシンクタンク報告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "ガウシアンスプラット（Gaussian splats）は、視覚効果の分野で急速に注目度の高い技術の一つになった。だが、実際の制作にどこまで使えるのか。映画制作者にどんな機会をもたらすのか。"
+                "x": "Annecy国際アニメーション映画祭のマーケットであるMifaが、初の「AI & Animation Think Tank」の報告書を公表した。6月のワーキングセッションでは、22か国の専門家49人が、アニメーションビジネスにとってAIが何を意味するかを議論した。これはEUのCreative Europe MEDIAプログラムの支援を受けるMifa 360の下での三年サイクルのワークショップの幕開けで、AIとアニメーションに関する欧州白書の作成を目指す。次回のセッションは2027年6月14日だ。"
               },
               {
                 "t": "p",
-                "x": "今回のfxpodcastでは、Mike SeymourがChaosのスペシャルプロジェクト担当ディレクターChris Nicholsに話を聞き、Nicholsが自主制作の西部劇長編『June, July』を開発した経験をもとに、バーチャルプロダクションにおけるガウシアンスプラットの実践的な活用を探る。"
+                "x": "経済のテーブルでは、AIが自動的に制作を安くするという考えに異論が出た。「高くつくのはコントロールだ」とある参加者は語った。AIは制作の「最初の85%」のコスト削減に役立つが、最後の15%には依然として多大な労力がかかる。フランスのCNCは現在、公的資金を求める制作会社に対し、使用予定の生成AIツールの開示を義務づけている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "チャプターは、大規模制作でのガウシアンスプラット、ガウシアンスプラットのライティング操作、NeRFs対ガウシアンスプラット、4Dスプラット、AIがどう関わりうるか、そしてガウシアンスプラットは制作に使えるのか、で構成される。"
+                "x": "分断はすべてのテーブルで話題となり、エントリーレベルの仕事が繰り返し懸念された。あるスタジオは、AIで生成した（AI-generated）短編をピッチしてから二週間以内に四つの作品を売ったという。提案には、作品にどれだけAIが使われたかを示すラベル、来歴の追跡、アニメーションにおけるAIを扱う欧州の観測機関などが含まれた。"
+              },
+              {
+                "t": "p",
+                "x": "AWNは、報告書の発言がすべて匿名であること、また参加者の選び方や白書の執筆者について何も触れていないことを指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chris Nichols\n谈VFX中的高斯泼溅",
-          "body": "fxguide与Chris Nichols探讨3D高斯泼溅能否用于视觉特效流程的实际制作。",
-          "mini_headline": "高斯泼溅遇上VFX",
+          "headline": "Annecy的Mifa\n梳理欧洲动画中的AI",
+          "body": "Mifa汇集22国的49名专业人士讨论AI成本与合同，迈出欧洲白皮书的第一步。",
+          "mini_headline": "Mifa的AI智库报告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "高斯泼溅（Gaussian splats）已迅速成为视觉特效领域颇为引人关注的技术之一，但它们离投入实际制作还有多远？又能为电影人带来哪些机会？"
+                "x": "Annecy国际动画电影节旗下的市场Mifa发布了首届AI & Animation Think Tank的报告。在6月的工作会议上，来自22个国家的49名专业人士探讨了AI对动画产业意味着什么。这开启了Mifa 360框架下、由EU的Creative Europe MEDIA计划支持的为期三年的系列研讨会，目标是产出一份关于AI与动画的欧洲白皮书。下一次会议定于2027年6月14日。"
               },
               {
                 "t": "p",
-                "x": "在本期fxpodcast中，Mike Seymour与Chaos特别项目总监Chris Nichols对谈，结合Nichols开发其独立西部长片《June, July》的经历，探讨高斯泼溅在虚拟制片中的实际应用。"
+                "x": "经济议题小组对“AI会自动降低制作成本”的看法提出了异议。“昂贵的部分是控制，”一位参与者说。AI有助于降低制作中“前85%”的成本，但最后15%仍需大量人力。法国CNC现在要求申请公共资助的制片方披露计划使用哪些生成式AI工具。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "章节包括：大型制作中的高斯泼溅、在高斯泼溅上调整光照、NeRFs与高斯泼溅之比、4D泼溅、AI可以在其中发挥什么作用，以及高斯泼溅是否已可投入制作。"
+                "x": "两极分化在每个小组都被提及，入门级岗位是反复出现的担忧。一家工作室称，在推介AI生成（AI-generated）短片后两周内卖出了四部作品。提案包括标示作品中AI使用程度的标签、来源追溯，以及一个关注动画领域AI的欧洲观察机构。"
+              },
+              {
+                "t": "p",
+                "x": "AWN指出，报告中的所有发言都是匿名的，也没有说明参与者如何遴选、白皮书由谁撰写。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chris Nichols y los Gaussian\nsplats en los pipelines de VFX",
-          "body": "fxguide habla con Chris Nichols sobre si los Gaussian splats 3D están listos para los pipelines de efectos visuales.",
-          "mini_headline": "Los Gaussian splats llegan a los VFX",
+          "headline": "Mifa, de Annecy, analiza la IA\nen la animación europea",
+          "body": "En Mifa, 49 profesionales de 22 países debatieron costes y contratos de IA, primer paso hacia un libro blanco europeo.",
+          "mini_headline": "El informe del think tank de IA de Mifa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "Los Gaussian splats se han convertido rápidamente en una de las tecnologías más interesantes de los efectos visuales, pero ¿hasta qué punto están listos para la producción y qué oportunidades ofrecen a los cineastas?"
+                "x": "Mifa, el mercado del Festival Internacional de Cine de Animación de Annecy, ha publicado el informe de su primer AI & Animation Think Tank. En la sesión de trabajo de junio, 49 profesionales de 22 países abordaron lo que significa la IA para el negocio de la animación. Con ella arranca un ciclo de talleres de tres años dentro de Mifa 360, respaldado por el programa Creative Europe MEDIA de la Unión Europea (EU), que busca producir un Libro Blanco europeo sobre IA y animación. La próxima sesión será el 14 de junio de 2027."
               },
               {
                 "t": "p",
-                "x": "En este episodio del fxpodcast, Mike Seymour conversa con Chris Nichols, director de Proyectos Especiales en Chaos, para explorar la aplicación práctica de los Gaussian splats en la producción virtual, a partir de la experiencia de Nichols en el desarrollo de su largometraje independiente del Oeste, June, July."
+                "x": "La mesa de economía rebatió la idea de que la IA abarata automáticamente la producción. «Lo caro es el control», dijo un participante. La IA ayuda a recortar el coste del «primer 85%» de la producción, pero el último 15% sigue exigiendo mucho trabajo. El CNC de Francia exige ahora a los productores que solicitan financiación pública que declaren qué herramientas de IA generativa planean usar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "Los capítulos incluyen los Gaussian splats en grandes producciones, la manipulación de la iluminación sobre Gaussian splats, NeRFs frente a Gaussian splats, los 4D splats, cómo puede intervenir la IA (AI) y si los Gaussian splats están listos para la producción."
+                "x": "La polarización surgió en todas las mesas, y los empleos de nivel inicial fueron una preocupación recurrente. Un estudio dijo que vendió cuatro producciones en las dos semanas siguientes a presentar cortometrajes generados con IA (AI-generated). Entre las propuestas figuraban etiquetas que indiquen cuánta IA hay en una obra, el rastreo de la procedencia y un observatorio europeo sobre la IA en la animación."
+              },
+              {
+                "t": "p",
+                "x": "AWN señala que todas las voces del informe son anónimas y que no dice cómo se eligió a los participantes ni quién redactará el Libro Blanco."
               }
             ]
           }
@@ -883,105 +931,821 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Chris Nichols의\n가우시안 스플랫 VFX론",
-          "body": "fxguide가 Chris Nichols와 3D 가우시안 스플랫 실전성을 따졌다.",
-          "mini_headline": "가우시안 스플랫과 VFX",
+          "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
+          "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따지며 유럽 백서의 첫발을 뗐다.",
+          "mini_headline": "Mifa AI 싱크탱크 보고서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "가우시안 스플랫(Gaussian splats)은 빠르게 시각효과 분야에서 손꼽히게 흥미로운 기술이 됐다. 그렇다면 실제 제작에 쓸 만큼 준비됐을까, 그리고 영화 제작자에게 어떤 기회를 줄까?"
+                "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에서 22개국 전문가 49명이 AI가 애니메이션 비즈니스에 갖는 의미를 다뤘다. 이 회의는 EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서로, 워크숍은 세 해에 걸쳐 이어지며 AI와 애니메이션에 관한 유럽 백서를 만드는 것이 목표다. 다음 회의는 2027년 6월 14일이다."
               },
               {
                 "t": "p",
-                "x": "이번 fxpodcast 에피소드에서 Mike Seymour는 Chaos의 스페셜 프로젝트 디렉터 Chris Nichols를 만나, Nichols가 독립 서부극 장편 June, July를 개발하며 얻은 경험을 바탕으로 버추얼 프로덕션에서 가우시안 스플랫을 실제로 어떻게 활용하는지 살핀다."
+                "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각에 반박했다. 한 참가자는 “비싼 부분은 통제”라고 말했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 많은 노동이 든다. 프랑스 CNC는 이제 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸 계획인지 밝히도록 요구한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "챕터는 대형 제작 속 가우시안 스플랫, 가우시안 스플랫의 조명 조작, NeRFs 대 가우시안 스플랫, 4D 스플랫, AI가 여기에 어떻게 관여할 수 있는지, 가우시안 스플랫이 실제 제작에 쓸 만한지로 구성된다."
+                "x": "양극화는 모든 테이블에서 거론됐고, 초급 일자리는 거듭 우려로 떠올랐다. 한 스튜디오는 AI로 생성한(AI-generated) 단편을 피칭하고 두 주 만에 작품 네 편을 팔았다고 말했다. 작품에 AI가 얼마나 들어갔는지 보여 주는 라벨, 출처 추적, 애니메이션 속 AI를 살피는 유럽 관측 기구 등이 제안됐다."
+              },
+              {
+                "t": "p",
+                "x": "AWN은 보고서 속 발언이 모두 익명이며, 참가자를 어떻게 골랐는지나 백서를 누가 쓸지에 대해서는 언급이 없다고 지적한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Chris Nichols、\nVFXとガウシアンスプラット",
-          "body": "fxguideがChris Nicholsに、3Dガウシアンスプラットの実用度を聞いた。",
-          "mini_headline": "ガウシアンスプラットとVFX",
+          "headline": "AnnecyのMifa、\n欧州アニメのAIを俯瞰",
+          "body": "Mifaで22か国の専門家49人がAIのコストと契約を議論し、欧州白書への第一歩とした。",
+          "mini_headline": "MifaのAIシンクタンク報告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "ガウシアンスプラット（Gaussian splats）は、視覚効果の分野で急速に注目度の高い技術の一つになった。だが、実際の制作にどこまで使えるのか。映画制作者にどんな機会をもたらすのか。"
+                "x": "Annecy国際アニメーション映画祭のマーケットであるMifaが、初の「AI & Animation Think Tank」の報告書を公表した。6月のワーキングセッションでは、22か国の専門家49人が、アニメーションビジネスにとってAIが何を意味するかを議論した。これはEUのCreative Europe MEDIAプログラムの支援を受けるMifa 360の下での三年サイクルのワークショップの幕開けで、AIとアニメーションに関する欧州白書の作成を目指す。次回のセッションは2027年6月14日だ。"
               },
               {
                 "t": "p",
-                "x": "今回のfxpodcastでは、Mike SeymourがChaosのスペシャルプロジェクト担当ディレクターChris Nicholsに話を聞き、Nicholsが自主制作の西部劇長編『June, July』を開発した経験をもとに、バーチャルプロダクションにおけるガウシアンスプラットの実践的な活用を探る。"
+                "x": "経済のテーブルでは、AIが自動的に制作を安くするという考えに異論が出た。「高くつくのはコントロールだ」とある参加者は語った。AIは制作の「最初の85%」のコスト削減に役立つが、最後の15%には依然として多大な労力がかかる。フランスのCNCは現在、公的資金を求める制作会社に対し、使用予定の生成AIツールの開示を義務づけている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "チャプターは、大規模制作でのガウシアンスプラット、ガウシアンスプラットのライティング操作、NeRFs対ガウシアンスプラット、4Dスプラット、AIがどう関わりうるか、そしてガウシアンスプラットは制作に使えるのか、で構成される。"
+                "x": "分断はすべてのテーブルで話題となり、エントリーレベルの仕事が繰り返し懸念された。あるスタジオは、AIで生成した（AI-generated）短編をピッチしてから二週間以内に四つの作品を売ったという。提案には、作品にどれだけAIが使われたかを示すラベル、来歴の追跡、アニメーションにおけるAIを扱う欧州の観測機関などが含まれた。"
+              },
+              {
+                "t": "p",
+                "x": "AWNは、報告書の発言がすべて匿名であること、また参加者の選び方や白書の執筆者について何も触れていないことを指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chris Nichols\n谈VFX中的高斯泼溅",
-          "body": "fxguide与Chris Nichols探讨3D高斯泼溅能否用于视觉特效流程的实际制作。",
-          "mini_headline": "高斯泼溅遇上VFX",
+          "headline": "Annecy的Mifa\n梳理欧洲动画中的AI",
+          "body": "Mifa汇集22国的49名专业人士讨论AI成本与合同，迈出欧洲白皮书的第一步。",
+          "mini_headline": "Mifa的AI智库报告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "高斯泼溅（Gaussian splats）已迅速成为视觉特效领域颇为引人关注的技术之一，但它们离投入实际制作还有多远？又能为电影人带来哪些机会？"
+                "x": "Annecy国际动画电影节旗下的市场Mifa发布了首届AI & Animation Think Tank的报告。在6月的工作会议上，来自22个国家的49名专业人士探讨了AI对动画产业意味着什么。这开启了Mifa 360框架下、由EU的Creative Europe MEDIA计划支持的为期三年的系列研讨会，目标是产出一份关于AI与动画的欧洲白皮书。下一次会议定于2027年6月14日。"
               },
               {
                 "t": "p",
-                "x": "在本期fxpodcast中，Mike Seymour与Chaos特别项目总监Chris Nichols对谈，结合Nichols开发其独立西部长片《June, July》的经历，探讨高斯泼溅在虚拟制片中的实际应用。"
+                "x": "经济议题小组对“AI会自动降低制作成本”的看法提出了异议。“昂贵的部分是控制，”一位参与者说。AI有助于降低制作中“前85%”的成本，但最后15%仍需大量人力。法国CNC现在要求申请公共资助的制片方披露计划使用哪些生成式AI工具。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "章节包括：大型制作中的高斯泼溅、在高斯泼溅上调整光照、NeRFs与高斯泼溅之比、4D泼溅、AI可以在其中发挥什么作用，以及高斯泼溅是否已可投入制作。"
+                "x": "两极分化在每个小组都被提及，入门级岗位是反复出现的担忧。一家工作室称，在推介AI生成（AI-generated）短片后两周内卖出了四部作品。提案包括标示作品中AI使用程度的标签、来源追溯，以及一个关注动画领域AI的欧洲观察机构。"
+              },
+              {
+                "t": "p",
+                "x": "AWN指出，报告中的所有发言都是匿名的，也没有说明参与者如何遴选、白皮书由谁撰写。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chris Nichols y los Gaussian\nsplats en los pipelines de VFX",
-          "body": "fxguide habla con Chris Nichols sobre si los Gaussian splats 3D están listos para los pipelines de efectos visuales.",
-          "mini_headline": "Los Gaussian splats llegan a los VFX",
+          "headline": "Mifa, de Annecy, analiza la IA\nen la animación europea",
+          "body": "En Mifa, 49 profesionales de 22 países debatieron costes y contratos de IA, primer paso hacia un libro blanco europeo.",
+          "mini_headline": "El informe del think tank de IA de Mifa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "WjTeUQDNTuk"
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
               },
               {
                 "t": "p",
-                "x": "Los Gaussian splats se han convertido rápidamente en una de las tecnologías más interesantes de los efectos visuales, pero ¿hasta qué punto están listos para la producción y qué oportunidades ofrecen a los cineastas?"
+                "x": "Mifa, el mercado del Festival Internacional de Cine de Animación de Annecy, ha publicado el informe de su primer AI & Animation Think Tank. En la sesión de trabajo de junio, 49 profesionales de 22 países abordaron lo que significa la IA para el negocio de la animación. Con ella arranca un ciclo de talleres de tres años dentro de Mifa 360, respaldado por el programa Creative Europe MEDIA de la Unión Europea (EU), que busca producir un Libro Blanco europeo sobre IA y animación. La próxima sesión será el 14 de junio de 2027."
               },
               {
                 "t": "p",
-                "x": "En este episodio del fxpodcast, Mike Seymour conversa con Chris Nichols, director de Proyectos Especiales en Chaos, para explorar la aplicación práctica de los Gaussian splats en la producción virtual, a partir de la experiencia de Nichols en el desarrollo de su largometraje independiente del Oeste, June, July."
+                "x": "La mesa de economía rebatió la idea de que la IA abarata automáticamente la producción. «Lo caro es el control», dijo un participante. La IA ayuda a recortar el coste del «primer 85%» de la producción, pero el último 15% sigue exigiendo mucho trabajo. El CNC de Francia exige ahora a los productores que solicitan financiación pública que declaren qué herramientas de IA generativa planean usar."
+              },
+              {
+                "t": "img",
+                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
               },
               {
                 "t": "p",
-                "x": "Los capítulos incluyen los Gaussian splats en grandes producciones, la manipulación de la iluminación sobre Gaussian splats, NeRFs frente a Gaussian splats, los 4D splats, cómo puede intervenir la IA (AI) y si los Gaussian splats están listos para la producción."
+                "x": "La polarización surgió en todas las mesas, y los empleos de nivel inicial fueron una preocupación recurrente. Un estudio dijo que vendió cuatro producciones en las dos semanas siguientes a presentar cortometrajes generados con IA (AI-generated). Entre las propuestas figuraban etiquetas que indiquen cuánta IA hay en una obra, el rastreo de la procedencia y un observatorio europeo sobre la IA en la animación."
+              },
+              {
+                "t": "p",
+                "x": "AWN señala que todas las voces del informe son anónimas y que no dice cómo se eligió a los participantes ni quién redactará el Libro Blanco."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "indiewire-americans-ai-arts-survey",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "미국인 과반,\n예술 속 AI에 부정적",
+      "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다.",
+      "mini_headline": "예술 속 AI에 등 돌린 미국인",
+      "tool": "Movies",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+            "cap": "'Artificial' 사진 제공: Everett Collection"
+          },
+          {
+            "t": "p",
+            "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들였다. Skydance의 David Ellison 같은 거물은 이 새 도구들이 영화 제작의 미래를 정의하리라 믿는다. 그런데 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "Pew Research Center의 새 조사를 보면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 52%다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+          },
+          {
+            "t": "p",
+            "x": "AI가 예술에 미치는 영향을 부정적으로 보는 18~29세 미국인은 2024년 47%에서 2026년 69%로 늘었다. 30~49세는 41%에서 55%로, 50~64세는 36%에서 47%로, 65세 이상은 32%에서 40%로 올랐다."
+          },
+          {
+            "t": "p",
+            "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼친다고 본다. 2024년 35%에서 늘었다. 성인 네 명 중 세 명 가까이는 AI 발전이 너무 빠르다고 여긴다. 향후 이십 년 동안 AI가 환경을 해칠 거라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Most Americans view AI\nin the arts negatively",
+          "body": "A survey finds 52% of Americans negative on AI in the arts, while about four in ten fear major harm to humans.",
+          "mini_headline": "Americans sour on AI in arts",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "'Artificial' Courtesy Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "Movies generated by AI are hitting theaters, David Fincher and Steven Soderbergh are embracing the technology, and moguls like Skydance's David Ellison believe that the future of filmmaking will be defined by these new tools. Yet many Americans, particularly younger ones, aren't optimistic about what AI will do to the arts and the entertainment business."
+              },
+              {
+                "t": "p",
+                "x": "According to a new survey by the Pew Research Center, two years ago, 39% of Americans had a negative view about AI in entertainment. Today, that number has climbed to 52%. Pew surveyed 5,273 adults across the country between October 12-18."
+              },
+              {
+                "t": "p",
+                "x": "Negative feelings about AI's impact on the arts increased from 47% in 2024 to 69% in 2026 among Americans between the ages of 18 to 29. Among those aged 30 to 49 they rose from 41% to 55%, among 50 to 64 from 36% to 47%, and among adults over 65 from 32% to 40%."
+              },
+              {
+                "t": "p",
+                "x": "Roughly four-in-10 Americans believe AI will cause major harm to humans in the future, up from 35% in 2024, and nearly three-quarters of adults believe AI is advancing too quickly. The share of 18- to 29-year-olds who believe AI will hurt the environment over the next two decades nearly tripled, from 27% to 74%."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "미국인 과반,\n예술 속 AI에 부정적",
+          "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다.",
+          "mini_headline": "예술 속 AI에 등 돌린 미국인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "'Artificial' 사진 제공: Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들였다. Skydance의 David Ellison 같은 거물은 이 새 도구들이 영화 제작의 미래를 정의하리라 믿는다. 그런데 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Pew Research Center의 새 조사를 보면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 52%다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+              },
+              {
+                "t": "p",
+                "x": "AI가 예술에 미치는 영향을 부정적으로 보는 18~29세 미국인은 2024년 47%에서 2026년 69%로 늘었다. 30~49세는 41%에서 55%로, 50~64세는 36%에서 47%로, 65세 이상은 32%에서 40%로 올랐다."
+              },
+              {
+                "t": "p",
+                "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼친다고 본다. 2024년 35%에서 늘었다. 성인 네 명 중 세 명 가까이는 AI 발전이 너무 빠르다고 여긴다. 향후 이십 년 동안 AI가 환경을 해칠 거라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "米国人の多数が\n芸術のAIに否定的",
+          "body": "調査で米国人の52%が芸術分野のAIに否定的で、約四割は人類への大きな害を懸念する。",
+          "mini_headline": "芸術のAIに冷める米国人",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "『Artificial』写真提供：Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "AIで生成された映画が劇場で公開され、David FincherやSteven Soderberghがこの技術を取り入れ、SkydanceのDavid Ellisonのような大物は、映画製作の未来がこうした新しいツールによって形づくられると考えている。だが多くの米国人、とりわけ若い世代は、AIが芸術やエンターテインメント産業にもたらすものに楽観的ではない。"
+              },
+              {
+                "t": "p",
+                "x": "Pew Research Centerの新しい調査によると、二年前、エンターテインメントにおけるAIに否定的な見方をしていた米国人は39%だった。現在、その数字は52%に上昇した。Pewは10月12-18日に全国の成人5,273人を調査した。"
+              },
+              {
+                "t": "p",
+                "x": "AIが芸術に与える影響への否定的な感情は、18〜29歳の米国人で2024年の47%から2026年には69%に増えた。30〜49歳では41%から55%へ、50〜64歳では36%から47%へ、65歳以上の成人では32%から40%へ上昇した。"
+              },
+              {
+                "t": "p",
+                "x": "米国人のおよそ十人に四人（four-in-10）が、AIは将来人類に大きな害をもたらすと考えており、2024年の35%から増えた。また成人の四分の三近くが、AIの進歩は速すぎると考えている。今後二十年でAIが環境を損なうと考える18〜29歳（18- to 29-year-olds）の割合は、27%から74%へと三倍近くになった。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "多数美国人\n对艺术中的AI持负面看法",
+          "body": "调查显示52%的美国人对艺术领域的AI持负面看法，约四成担心其严重危害人类。",
+          "mini_headline": "美国人对艺术AI转向负面",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "《Artificial》图片由Everett Collection提供"
+              },
+              {
+                "t": "p",
+                "x": "AI生成的电影正在进入影院，David Fincher和Steven Soderbergh正在拥抱这项技术，Skydance的David Ellison等大亨相信，电影制作的未来将由这些新工具定义。然而许多美国人，尤其是年轻人，并不看好AI会给艺术和娱乐产业带来什么。"
+              },
+              {
+                "t": "p",
+                "x": "根据Pew Research Center的一项新调查，两年前，39%的美国人对娱乐领域的AI持负面看法；如今这一比例已升至52%。Pew于10月12-18日调查了全国5,273名成年人。"
+              },
+              {
+                "t": "p",
+                "x": "在18至29岁的美国人中，对AI影响艺术的负面看法从2024年的47%升至2026年的69%。30至49岁人群从41%升至55%，50至64岁从36%升至47%，65岁以上成年人从32%升至40%。"
+              },
+              {
+                "t": "p",
+                "x": "大约十分之四（four-in-10）的美国人认为AI未来会对人类造成重大伤害，高于2024年的35%；近四分之三的成年人认为AI发展过快。认为AI会在未来二十年损害环境的18至29岁人群（18- to 29-year-olds）比例从27%升至74%，增长近三倍。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La mayoría de estadounidenses\nve con malos ojos la IA en arte",
+          "body": "El 52% de los estadounidenses ve mal la IA en las artes y unos cuatro de cada diez temen un gran daño a los humanos.",
+          "mini_headline": "Estadounidenses recelan de la IA en el arte",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "'Artificial' Cortesía de Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "Las películas generadas por IA están llegando a los cines, David Fincher y Steven Soderbergh están adoptando la tecnología, y magnates como David Ellison, de Skydance, creen que el futuro del cine estará definido por estas nuevas herramientas. Sin embargo, muchos estadounidenses, sobre todo los más jóvenes, no son optimistas sobre lo que la IA hará con las artes y el negocio del entretenimiento."
+              },
+              {
+                "t": "p",
+                "x": "Según una nueva encuesta del Pew Research Center, hace dos años el 39% de los estadounidenses tenía una opinión negativa sobre la IA en el entretenimiento. Hoy esa cifra ha subido al 52%. Pew encuestó a 5,273 adultos de todo el país entre el 12 y el 18 de octubre."
+              },
+              {
+                "t": "p",
+                "x": "La percepción negativa sobre el impacto de la IA en las artes pasó del 47% en 2024 al 69% en 2026 entre los estadounidenses de 18 a 29 años. Entre los de 30 a 49 años subió del 41% al 55%; entre los de 50 a 64, del 36% al 47%, y entre los adultos de más de 65, del 32% al 40%."
+              },
+              {
+                "t": "p",
+                "x": "Aproximadamente cuatro de cada 10 (four-in-10) estadounidenses creen que la IA causará un daño grave a los humanos en el futuro, frente al 35% de 2024, y casi tres cuartas partes de los adultos creen que la IA avanza demasiado rápido. La proporción de jóvenes de 18 a 29 años (18- to 29-year-olds) que creen que la IA dañará el medio ambiente en las próximas dos décadas casi se triplicó, del 27% al 74%."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "미국인 과반,\n예술 속 AI에 부정적",
+          "body": "미국인 52%가 예술 AI에 부정적이고, 약 열에 넷은 인류에 큰 해를 우려한다.",
+          "mini_headline": "예술 속 AI에 등 돌린 미국인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "'Artificial' 사진 제공: Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들이며, Skydance의 David Ellison 같은 거물들은 영화 제작의 미래가 이 새로운 도구들로 정의될 것이라고 믿는다. 하지만 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Pew Research Center의 새 조사에 따르면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 그 수치가 52%로 올랐다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+              },
+              {
+                "t": "p",
+                "x": "AI가 예술에 미치는 영향에 대한 부정적 인식은 18~29세 미국인 사이에서 2024년 47%에서 2026년 69%로 늘었다. 30~49세에서는 41%에서 55%로, 50~64세에서는 36%에서 47%로, 65세 이상 성인에서는 32%에서 40%로 올랐다."
+              },
+              {
+                "t": "p",
+                "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼칠 것이라고 보며, 이는 2024년 35%에서 늘어난 수치다. 성인 네 명 중 세 명 가까이는 AI가 너무 빠르게 발전한다고 본다. 향후 이십 년 동안 AI가 환경을 해칠 것이라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "米国人の多数が\n芸術のAIに否定的",
+          "body": "調査で米国人の52%が芸術分野のAIに否定的で、約四割は人類への大きな害を懸念する。",
+          "mini_headline": "芸術のAIに冷める米国人",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "『Artificial』写真提供：Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "AIで生成された映画が劇場で公開され、David FincherやSteven Soderberghがこの技術を取り入れ、SkydanceのDavid Ellisonのような大物は、映画製作の未来がこうした新しいツールによって形づくられると考えている。だが多くの米国人、とりわけ若い世代は、AIが芸術やエンターテインメント産業にもたらすものに楽観的ではない。"
+              },
+              {
+                "t": "p",
+                "x": "Pew Research Centerの新しい調査によると、二年前、エンターテインメントにおけるAIに否定的な見方をしていた米国人は39%だった。現在、その数字は52%に上昇した。Pewは10月12-18日に全国の成人5,273人を調査した。"
+              },
+              {
+                "t": "p",
+                "x": "AIが芸術に与える影響への否定的な感情は、18〜29歳の米国人で2024年の47%から2026年には69%に増えた。30〜49歳では41%から55%へ、50〜64歳では36%から47%へ、65歳以上の成人では32%から40%へ上昇した。"
+              },
+              {
+                "t": "p",
+                "x": "米国人のおよそ十人に四人（four-in-10）が、AIは将来人類に大きな害をもたらすと考えており、2024年の35%から増えた。また成人の四分の三近くが、AIの進歩は速すぎると考えている。今後二十年でAIが環境を損なうと考える18〜29歳（18- to 29-year-olds）の割合は、27%から74%へと三倍近くになった。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "多数美国人\n对艺术中的AI持负面看法",
+          "body": "调查显示52%的美国人对艺术领域的AI持负面看法，约四成担心其严重危害人类。",
+          "mini_headline": "美国人对艺术AI转向负面",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "《Artificial》图片由Everett Collection提供"
+              },
+              {
+                "t": "p",
+                "x": "AI生成的电影正在进入影院，David Fincher和Steven Soderbergh正在拥抱这项技术，Skydance的David Ellison等大亨相信，电影制作的未来将由这些新工具定义。然而许多美国人，尤其是年轻人，并不看好AI会给艺术和娱乐产业带来什么。"
+              },
+              {
+                "t": "p",
+                "x": "根据Pew Research Center的一项新调查，两年前，39%的美国人对娱乐领域的AI持负面看法；如今这一比例已升至52%。Pew于10月12-18日调查了全国5,273名成年人。"
+              },
+              {
+                "t": "p",
+                "x": "在18至29岁的美国人中，对AI影响艺术的负面看法从2024年的47%升至2026年的69%。30至49岁人群从41%升至55%，50至64岁从36%升至47%，65岁以上成年人从32%升至40%。"
+              },
+              {
+                "t": "p",
+                "x": "大约十分之四（four-in-10）的美国人认为AI未来会对人类造成重大伤害，高于2024年的35%；近四分之三的成年人认为AI发展过快。认为AI会在未来二十年损害环境的18至29岁人群（18- to 29-year-olds）比例从27%升至74%，增长近三倍。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La mayoría de estadounidenses\nve con malos ojos la IA en arte",
+          "body": "El 52% de los estadounidenses ve mal la IA en las artes y unos cuatro de cada diez temen un gran daño a los humanos.",
+          "mini_headline": "Estadounidenses recelan de la IA en el arte",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+                "cap": "'Artificial' Cortesía de Everett Collection"
+              },
+              {
+                "t": "p",
+                "x": "Las películas generadas por IA están llegando a los cines, David Fincher y Steven Soderbergh están adoptando la tecnología, y magnates como David Ellison, de Skydance, creen que el futuro del cine estará definido por estas nuevas herramientas. Sin embargo, muchos estadounidenses, sobre todo los más jóvenes, no son optimistas sobre lo que la IA hará con las artes y el negocio del entretenimiento."
+              },
+              {
+                "t": "p",
+                "x": "Según una nueva encuesta del Pew Research Center, hace dos años el 39% de los estadounidenses tenía una opinión negativa sobre la IA en el entretenimiento. Hoy esa cifra ha subido al 52%. Pew encuestó a 5,273 adultos de todo el país entre el 12 y el 18 de octubre."
+              },
+              {
+                "t": "p",
+                "x": "La percepción negativa sobre el impacto de la IA en las artes pasó del 47% en 2024 al 69% en 2026 entre los estadounidenses de 18 a 29 años. Entre los de 30 a 49 años subió del 41% al 55%; entre los de 50 a 64, del 36% al 47%, y entre los adultos de más de 65, del 32% al 40%."
+              },
+              {
+                "t": "p",
+                "x": "Aproximadamente cuatro de cada 10 (four-in-10) estadounidenses creen que la IA causará un daño grave a los humanos en el futuro, frente al 35% de 2024, y casi tres cuartas partes de los adultos creen que la IA avanza demasiado rápido. La proporción de jóvenes de 18 a 29 años (18- to 29-year-olds) que creen que la IA dañará el medio ambiente en las próximas dos décadas casi se triplicó, del 27% al 74%."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "thr-doc-roundtable-ai-truth",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
+      "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
+      "mini_headline": "AI와 진실, 다큐 감독들의 답",
+      "tool": "Movies",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+          },
+          {
+            "t": "p",
+            "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모였다. 이들은 서로의 공통점과 AI 사용을 포함해 작업마다 도사린 윤리적 함정, 진실을 찾는 각자의 전략을 이야기했다."
+          },
+          {
+            "t": "p",
+            "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
+          },
+          {
+            "t": "p",
+            "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
+          },
+          {
+            "t": "img",
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+            "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
+          },
+          {
+            "t": "p",
+            "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 되살리고, 아버지 목소리로 그 글을 읽게 했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Documentary directors weigh\ntruth in the age of AI",
+          "body": "In THR's roundtable, Oppenheim, Gibney, DuVernay and other doc directors debate AI-manipulated imagery in nonfiction.",
+          "mini_headline": "Doc directors on AI and truth",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THR's Documentary Roundtable brings together David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus and Lance Oppenheim, who discussed what they have in common, the ethical pitfalls of their craft (including the use of AI) and their various strategies for finding the truth."
+              },
+              {
+                "t": "p",
+                "x": "GREAVES: \"Now folks are so confused with AI and what's real and what's not real that when they see a documentary and they hear someone speaking, they know that, oh, this is a primary source.\""
+              },
+              {
+                "t": "p",
+                "x": "DuVernay used AI to supercharge the so-called Ken Burns effect; Gibney used AI tools to animate the digital avatar of Elon Musk in Musk. GIBNEY: \"It's tricky to talk about AI because it's become a suitcase term.\""
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay. Photographed by Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY: \"People are not wrong to question what this new technology will bring. There's fear, there's anger about it.\" GARBUS: \"The issue is when you are manipulating reality and it is unseen to the audience.\" Greaves used AI to re-create his father's handwriting onscreen, voiced in his father's own voice."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
+          "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
+          "mini_headline": "AI와 진실, 다큐 감독들의 답",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모였다. 이들은 서로의 공통점과 AI 사용을 포함해 작업마다 도사린 윤리적 함정, 진실을 찾는 각자의 전략을 이야기했다."
+              },
+              {
+                "t": "p",
+                "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
+              },
+              {
+                "t": "p",
+                "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 되살리고, 아버지 목소리로 그 글을 읽게 했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ドキュメンタリー監督が\nAI時代の真実を問う",
+          "body": "THR座談会でDuVernayらがAI操作（AI-manipulated）映像を論じた。",
+          "mini_headline": "AIと真実、ドキュメンタリー監督の視点",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THRのDocumentary Roundtableには、David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus、Lance Oppenheimが集まり、互いの共通点、自らの仕事に潜む倫理的な落とし穴（AIの使用を含む）、そして真実を見つけるためのそれぞれの戦略について語り合った。"
+              },
+              {
+                "t": "p",
+                "x": "GREAVES：「今では人々はAIのせいで、何が本物で何がそうでないのかひどく混乱している。だからドキュメンタリーを見て誰かが話すのを聞けば、ああ、これは一次資料なんだとわかる」"
+              },
+              {
+                "t": "p",
+                "x": "DuVernayはいわゆるKen Burns効果をAIで強化し、GibneyはMuskでAIツールを使ってElon Muskのデジタルアバターを動かした。GIBNEY：「AIについて話すのは難しい。何でも詰め込めるスーツケースのような言葉になってしまったからだ」"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay。撮影：Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY：「この新しい技術が何をもたらすのか、人々が疑問を抱くのは間違っていない。恐れもあれば、怒りもある」。GARBUS：「問題は、現実を操作していて、それが観客に見えないときだ」。GreavesはAIを使って父親の手書き文字を画面上に再現し、父親自身の声で読み上げさせた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "纪录片导演们\n探讨AI时代的真相",
+          "body": "THR圆桌上，DuVernay等导演探讨AI篡改（AI-manipulated）的影像。",
+          "mini_headline": "纪录片导演谈AI与真相",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THR的Documentary Roundtable汇集了David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus和Lance Oppenheim，他们讨论了彼此的共同点、这门手艺中的伦理陷阱（包括AI的使用），以及各自寻找真相的策略。"
+              },
+              {
+                "t": "p",
+                "x": "GREAVES：“如今人们被AI搞得分不清什么是真、什么是假，所以当他们看纪录片、听到有人在讲话时，他们就知道：哦，这是第一手资料。”"
+              },
+              {
+                "t": "p",
+                "x": "DuVernay用AI强化了所谓的Ken Burns效果；Gibney在Musk中用AI工具让Elon Musk的数字化身动了起来。GIBNEY：“谈论AI很棘手，因为它已经变成了一个什么都能往里装的手提箱式词汇。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay。摄影：Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY：“人们质疑这项新技术会带来什么，这并没有错。有恐惧，也有愤怒。”GARBUS：“问题在于你在操纵现实，而观众却看不到。”Greaves用AI在银幕上重现了父亲的笔迹，并配上父亲本人的声音。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Documentalistas sopesan la\nverdad en la era de la IA",
+          "body": "En la mesa redonda de THR, Oppenheim, Gibney y DuVernay debaten las imágenes manipuladas con IA (AI-manipulated).",
+          "mini_headline": "Documentalistas ante la IA y la verdad",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "La Documentary Roundtable de THR reúne a David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus y Lance Oppenheim, que hablaron de lo que tienen en común, de las trampas éticas de su oficio (incluido el uso de la IA) y de sus distintas estrategias para encontrar la verdad."
+              },
+              {
+                "t": "p",
+                "x": "GREAVES: «Ahora la gente está tan confundida con la IA y con qué es real y qué no lo es que, cuando ve un documental y oye hablar a alguien, sabe que, oh, esto es una fuente primaria»."
+              },
+              {
+                "t": "p",
+                "x": "DuVernay usó IA para potenciar el llamado efecto Ken Burns; Gibney usó herramientas de IA para animar el avatar digital de Elon Musk en Musk. GIBNEY: «Es complicado hablar de IA porque se ha convertido en un término maleta»."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay. Fotografía de Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY: «La gente no se equivoca al preguntarse qué traerá esta nueva tecnología. Hay miedo, hay enojo». GARBUS: «El problema es cuando manipulas la realidad y el público no lo ve». Greaves usó IA para recrear en pantalla la letra de su padre, leída con la propia voz de su padre."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
+          "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
+          "mini_headline": "AI와 진실, 다큐 감독들의 답",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모여 서로의 공통점, 자기 작업에 도사린 윤리적 함정(AI 사용 포함), 그리고 진실을 찾는 각자의 전략을 이야기했다."
+              },
+              {
+                "t": "p",
+                "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
+              },
+              {
+                "t": "p",
+                "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 재현하고, 아버지 본인의 목소리로 읽게 했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ドキュメンタリー監督が\nAI時代の真実を問う",
+          "body": "THR座談会でDuVernayらがAI操作（AI-manipulated）映像を論じた。",
+          "mini_headline": "AIと真実、ドキュメンタリー監督の視点",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THRのDocumentary Roundtableには、David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus、Lance Oppenheimが集まり、互いの共通点、自らの仕事に潜む倫理的な落とし穴（AIの使用を含む）、そして真実を見つけるためのそれぞれの戦略について語り合った。"
+              },
+              {
+                "t": "p",
+                "x": "GREAVES：「今では人々はAIのせいで、何が本物で何がそうでないのかひどく混乱している。だからドキュメンタリーを見て誰かが話すのを聞けば、ああ、これは一次資料なんだとわかる」"
+              },
+              {
+                "t": "p",
+                "x": "DuVernayはいわゆるKen Burns効果をAIで強化し、GibneyはMuskでAIツールを使ってElon Muskのデジタルアバターを動かした。GIBNEY：「AIについて話すのは難しい。何でも詰め込めるスーツケースのような言葉になってしまったからだ」"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay。撮影：Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY：「この新しい技術が何をもたらすのか、人々が疑問を抱くのは間違っていない。恐れもあれば、怒りもある」。GARBUS：「問題は、現実を操作していて、それが観客に見えないときだ」。GreavesはAIを使って父親の手書き文字を画面上に再現し、父親自身の声で読み上げさせた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "纪录片导演们\n探讨AI时代的真相",
+          "body": "THR圆桌上，DuVernay等导演探讨AI篡改（AI-manipulated）的影像。",
+          "mini_headline": "纪录片导演谈AI与真相",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "THR的Documentary Roundtable汇集了David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus和Lance Oppenheim，他们讨论了彼此的共同点、这门手艺中的伦理陷阱（包括AI的使用），以及各自寻找真相的策略。"
+              },
+              {
+                "t": "p",
+                "x": "GREAVES：“如今人们被AI搞得分不清什么是真、什么是假，所以当他们看纪录片、听到有人在讲话时，他们就知道：哦，这是第一手资料。”"
+              },
+              {
+                "t": "p",
+                "x": "DuVernay用AI强化了所谓的Ken Burns效果；Gibney在Musk中用AI工具让Elon Musk的数字化身动了起来。GIBNEY：“谈论AI很棘手，因为它已经变成了一个什么都能往里装的手提箱式词汇。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay。摄影：Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY：“人们质疑这项新技术会带来什么，这并没有错。有恐惧，也有愤怒。”GARBUS：“问题在于你在操纵现实，而观众却看不到。”Greaves用AI在银幕上重现了父亲的笔迹，并配上父亲本人的声音。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Documentalistas sopesan la\nverdad en la era de la IA",
+          "body": "En la mesa redonda de THR, Oppenheim, Gibney y DuVernay debaten las imágenes manipuladas con IA (AI-manipulated).",
+          "mini_headline": "Documentalistas ante la IA y la verdad",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+              },
+              {
+                "t": "p",
+                "x": "La Documentary Roundtable de THR reúne a David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus y Lance Oppenheim, que hablaron de lo que tienen en común, de las trampas éticas de su oficio (incluido el uso de la IA) y de sus distintas estrategias para encontrar la verdad."
+              },
+              {
+                "t": "p",
+                "x": "GREAVES: «Ahora la gente está tan confundida con la IA y con qué es real y qué no lo es que, cuando ve un documental y oye hablar a alguien, sabe que, oh, esto es una fuente primaria»."
+              },
+              {
+                "t": "p",
+                "x": "DuVernay usó IA para potenciar el llamado efecto Ken Burns; Gibney usó herramientas de IA para animar el avatar digital de Elon Musk en Musk. GIBNEY: «Es complicado hablar de IA porque se ha convertido en un término maleta»."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+                "cap": "Ava DuVernay. Fotografía de Daniel Prakopcyk"
+              },
+              {
+                "t": "p",
+                "x": "DUVERNAY: «La gente no se equivoca al preguntarse qué traerá esta nueva tecnología. Hay miedo, hay enojo». GARBUS: «El problema es cuando manipulas la realidad y el público no lo ve». Greaves usó IA para recrear en pantalla la letra de su padre, leída con la propia voz de su padre."
               }
             ]
           }

@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "games",
   "items": [
     {
-      "title": "Unreal Engine 5.9 is now available",
-      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
-      "source": "Unreal Engine",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/cmx7o9c969ubh08ohha90vvem",
-      "excerpt": "Unreal Engine 5.9 ships with Unreal Canvas (Experimental) for generating concept art, images, 3D meshes and video inside the editor, Unreal Assistant support for Claude Code, Codex, Cursor and OpenCode, and an auto-launching Unreal MCP with a new FabToolset; date from page (day only).",
+      "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
+      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+      "source": "PocketGamer.biz",
+      "published_iso": "2026-12-10T18:00:00+00:00",
+      "og_image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg",
+      "excerpt": "Tencent's LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and remix games.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Primary-source final release of UE 5.9: in-editor generative Unreal Canvas, Unreal Assistant for Claude Code/Codex/Cursor/OpenCode and auto-launching Unreal MCP + FabToolset; the shipped release is a new action after the 11-11/11-29 preview cards."
+      "rationale": "New product launch from a major vendor (Tencent LightSpeed): an AI game-creation + social play platform, distinct from Unity Spark / Roblox Build / Google Pillowfort cards."
     },
     {
-      "title": "Unity 6.7 LTS is here: the best Unity yet and a bridge to Unity 7",
-      "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
-      "source": "Unity",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-      "excerpt": "Unity 6.7 LTS ships Unity CLI with agent plug-ins for Claude Code, Codex and Grok, Neural Texture Compression and on-device inference via Sentis as the start of Unity Neural, plus a Project Auditor for Unity 7 migration (date from page, day only).",
+      "title": "Is Hanbok Chinese Attire? 'Petit Planet' Responds to AI Answer Controversy: \"Investigating Specific Cause\"",
+      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
+      "source": "Inven Global",
+      "published_iso": "2026-12-07T10:01:35+00:00",
+      "og_image": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+      "excerpt": "HoYoverse's Petit Planet drew backlash after an in-game LLM-driven AI NPC called hanbok 'traditional Chinese clothing'; HoYoverse blamed an AI interpretation error and says it is fixing it.",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Official LTS release that ships the Unity Neural features (neural texture compression, Sentis on-device inference) and coding-agent plug-ins announced at Unite Tokyo (11-22 card) — the production release is the new action. Chosen over the 80 Level write-up of the same release (#5)."
+      "rationale": "Concrete failure of an LLM NPC in a shipped major-publisher game plus HoYoverse's official response and fix — a new incident, not the 11-22 guardrails explainer."
     },
     {
-      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
-      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
-      "source": "Wccftech",
-      "published_iso": "2026-12-10T18:00:00+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg",
-      "excerpt": "Microsoft's DirectX Compute Graph Compiler aims to unlock more AI performance from existing hardware, with an open-source release planned for early 2027.",
+      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution - Dream-Cubed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-09T10:00:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg",
+      "excerpt": "NYU and Sakana AI's Dream-Cubed is a large-scale dataset and set of models trained on billions of cubes that generate editable Minecraft worlds at block resolution.",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New Microsoft announcement — the DirectX Compute Graph Compiler, a distinct tool from the Shader Model 6.10 neural-rendering card (12-03), with an open-source release slated for early 2027; relevant to engine/graphics devs running ML inference in games. Replaces the 80 Level Blaze AutoPose pick (already published 12-10 in design)."
+      "rationale": "New research release (dataset + models) for editable voxel world generation — procedural level-building insight distinct from video world models like Genie 4."
     },
     {
-      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-      "source": "GamesIndustry.biz",
-      "published_iso": "2026-12-10T15:00:00+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "CTO Luis Villegas said \"AI has been the perfect excuse\" for PS to look at optimising pipelines and free up developers to focus on creative tasks",
+      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+      "source": "GamesRadar+",
+      "published_iso": "2026-12-11T01:40:25Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg",
+      "excerpt": "Manni L. Perez, winning Best Performance at The Game Awards 2026 for GTA 6's Lucia, used her speech to thank 'real people... not just systems, not just AI', amid the performer fight over AI.",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "First on-record description from PlayStation's CTO of how Sony's studios use AI in dev pipelines (efficiency, not replacement); a platform-holder stance not previously carded (prior cards cover Xbox, Ubisoft, Pearl Abyss)."
+      "rationale": "Fresh, high-visibility event: the Game Awards Best Performance winner making the human-vs-AI performer case on stage — the industry's biggest night putting the AI labor debate front and centre."
     },
     {
-      "title": "Indie studio says Epic asked to use AI in Fortnite crossover – a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
-      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
-      "source": "GamesRadar+",
-      "published_iso": "2026-12-10T16:19:25Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
-      "excerpt": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
+      "title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
+      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+      "source": "PocketGamer.biz",
+      "published_iso": "2026-12-11T11:10:00+00:00",
+      "og_image": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg",
+      "excerpt": "At PGC Jordan, Golden Lynx's Farah Abandah and Maysalward's Nour Khrais said AI pays off only when experienced people decide which tasks it gets - e.g. GDD drafts in minutes then hours of fixes.",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New disclosure from a partner studio (Kaizen Game Works) that Epic asked it to use AI for its Fortnite crossover assets and it refused — a distinct first-hand event, not the 12-07/12-08 skin-accusation or Sweeney-comment stories. Writer: attribute the claim to the studio."
+      "rationale": "Actionable studio-practice lessons (which tasks to hand AI, real cost of fixing AI-drafted GDDs) from a fresh PGC Jordan panel, a region not previously covered."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available": {
-        "verdict": "follow-up",
-        "nearest": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
-        "new_action": "Final (non-preview) release of Unreal Engine 5.9 shipped 12-10, with Unreal Canvas (Experimental), Unreal Assistant agent support and auto-launching Unreal MCP/FabToolset"
-      },
-      "https://unity.com/blog/unity-6.7-lts-is-now-available": {
-        "verdict": "follow-up",
-        "nearest": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
-        "new_action": "Unity 6.7 LTS production release (12-09) shipping Unity Neural texture compression, Sentis on-device inference, CLI agent plug-ins and Project Auditor"
-      },
-      "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/": {
+      "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/": {
         "verdict": "new",
-        "nearest": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+        "nearest": "https://www.gamesindustry.biz/unity-acquires-3d-asset-creator-synty-studios-artist-created-content-to-be-integrated-into-ai-game-creation-platform-unity-spark",
         "new_action": ""
       },
-      "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people": {
+      "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing": {
+        "verdict": "follow-up",
+        "nearest": "https://www.gamespot.com/articles/how-hoyoverse-is-keeping-petit-planets-ai-npcs-from-harassing-players/",
+        "new_action": "New incident: Petit Planet's LLM NPC called hanbok Chinese clothing; HoYoverse issued an official response attributing it to an AI interpretation error and committing to a fix"
+      },
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it": {
         "verdict": "new",
-        "nearest": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
+        "nearest": "https://deepmind.google/blog/genie-4-is-now-available/",
         "new_action": ""
       },
-      "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/": {
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/": {
         "verdict": "new",
-        "nearest": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+        "nearest": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
+        "new_action": ""
+      },
+      "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/": {
+        "verdict": "new",
+        "nearest": "https://www.gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work",
         "new_action": ""
       }
     },
-    "note": "SWAP: removed #4 80 Level 'This Blender Tool Makes Full-Body Character Posing Easier' (Blaze AutoPose) — same URL already published 2026-12-10 in the design section (cross-section rule). Replacement: #11 Wccftech DirectX Compute Graph Compiler — a new Microsoft tool announcement (open-source early 2027), distinct from the 12-03 Shader Model 6.10 card it history-matches (related band, score 0.191). Still dropped as duplicates/repeats: #5 80 Level Unity 6.7 LTS (same release as #2, cluster c1); #3 Tripo H3.5 (Tripo carded 11-18/11-22 per brief); #9/#12/#13/#14 Paradox AI statements (follow 12-05 CK3 card; commentary, no new release); #8 CDPR internal AI tools (restates CDPR stance, dropped 12-10); #16 Roblox Build backlash (reactions to 12-09 rollout card); #15 GamesBeat GTA VI AI clones (commentary on running GTA6-port story). Not picked (lower score): #10 Assetto Corsa EVO DLSS 5 (incremental 8th title), #17 Petit Planet hanbok AI answer (12-07, related to 11-22 card), #18 Mobidictum explainer. Outlets: Unreal Engine, Unity, Wccftech, GamesIndustry.biz, GamesRadar+ (5 distinct). Cross-section: published_urls.json not grepped (Read/Write-only tools) — orchestrator should confirm the Wccftech DirectX Compute Graph Compiler URL/key term is absent from other sections."
+    "note": "Dropped as duplicates/repeats: #2 Tripo H3.5 (Tripo carded 11-18/11-22, per brief); #3 CDPR internal AI tools (restates CDPR stance; already dropped as repeat in the 12-11 run, close to 12-11 PlayStation efficiency card); #4 Paradox company-wide AI explanation (follow-up commentary on the 12-05 CK3 card, dropped as such 12-11); #7 Cygames tournament reconsideration (12-10 card already reported tournament future in doubt; 'reconsidering' is not a concrete decision). Not picked (lower score): #9 xQc Claude Roblox anecdote, #10 NC AI Varco contest, #11 Unity 3D data-prep how-to (vendor how-to), #12/#14 cluster c11 (Unity 2D-vs-3D explainer / Zorge Ichizo interview). Outlets: PocketGamer.biz x2, Inven Global, Tom's Hardware, GamesRadar+ (4 distinct). Cross-section: published_urls.json not grepped (Read/Write-only tools); orchestrator's binding cross-section scan flagged none of these picks — orchestrator should confirm 'Kubee', 'Dream-Cubed', 'Petit Planet hanbok' absent from other sections (Dream-Cubed is the most plausible science/gadgets overlap)."
   }
 }
