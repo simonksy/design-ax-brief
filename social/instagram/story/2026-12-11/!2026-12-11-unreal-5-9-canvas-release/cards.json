@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "issue": "Unreal Engine 5.9, 에디터 안으로 들어온 생성 AI",
+    "date": "2026.12.10",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "Epic Games 공식 뉴스 'Unreal Engine 5.9 is now available'(unrealengine.com/news, 게재 2026-12-10) 원문 대조. 사이트가 Cloudflare 챌린지로 curl·WebFetch·헤드리스 크롬 모두 403이라 r.jina.ai 리더로 본문·HTML(Published Time 2026-12-10)을 받아 확인하고, Epic 공식 문서 'Unreal Engine 5.9 Release Notes'(dev.epicgames.com)로 교차 확인. 정정: 초안 날짜 2026.12.11(실행일) → 게재일 2026.12.10. 초안 본문 '자신의 API 키로 원하는 AI 모델을 붙인다'는 맞지만 비용 주체를 릴리스 노트로 보강 — 'Epic does not supply or subsidize models and agents, and generation does not route through Epic services, so the cost and the choice of provider rest with the developer'(5장 인용은 이 문장 번역). 확인: Unreal Canvas(Experimental) — 텍스트 프롬프트·레퍼런스 이미지·내 장면에서 콘셉트 아트·이미지·3D 메시·영상 생성, 본인 API 키로 모델 연결. Unreal Assistant(옛 Epic Developer Assistant) — 에디터 안에서 Claude Code·Codex·Cursor·OpenCode와 작업(릴리스 노트: Agent Client Protocol 외부 에이전트, Experimental·기본 꺼짐). Unreal MCP(Experimental) — 에디터와 자동 실행, 뷰포트 스크린샷, 장면 렌더·성능 프로파일링·게임플레이 디버그/테스트·레벨 제작. Guided Animation 플러그인(실험, 릴리스 노트상 GaiA) — 텍스트로 동작 스타일, 스플라인 경로, 키프레임 목표 포즈를 주면 NVIDIA Kimodo가 Sequencer에 애니메이션 생성, 손으로 다듬기 가능. 영상: 초안 pipeline/media/unreal-5-9-canvas-release.mp4는 '5.9' 로고 루프라 버리고, 같은 뉴스 글에 실린 Epic 공식 기능 영상(cms-assets.unrealengine.com)에서 4초씩 잘라 src/에 둠 — canvas-concepts.mp4(Canvas 영상 2~6초), canvas-sketch-edit.mp4(Canvas 영상 21.2초~끝, 마지막 프레임 0.5초 정지), assistant-night.mp4(Unreal Assistant 영상 9.5~13.5초, 뷰포트만 잘라 낮→밤 변경 장면), kimodo-walk.mp4(Guided Animation 영상 9~13초, 뷰포트만). 워터마크·매체 로고 없음. 5장은 quote.",
+    "sources": [
+      "Epic Games(Unreal Engine) — Unreal Engine 5.9 is now available (2026.12.10)",
+      "Epic Games — Unreal Engine 5.9 Release Notes (2026.12.11 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "video": "src/canvas-concepts.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "AI × 게임 · 2026.12.10",
+      "headline": "에디터에 들어온 AI",
+      "body": "에픽게임즈가 Unreal Engine 5.9를 내놨다. 콘셉트 아트 생성, 코딩 에이전트, 애니메이션 생성이 에디터 안으로 들어왔다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "video": "src/canvas-sketch-edit.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "무엇을 만드나",
+      "headline": "그림에서 메시·영상까지",
+      "body": "실험 기능 Unreal Canvas는 프롬프트, 레퍼런스 이미지, 내 장면에서 출발해 콘셉트 아트·3D 메시·영상을 만든다.",
+      "foot": "2026.12.10",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "video": "src/assistant-night.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "누가 손을 대나",
+      "headline": "쓰던 에이전트 그대로",
+      "body": "Unreal Assistant에서 Claude Code·Codex·Cursor·OpenCode를 바로 쓴다. 장면 렌더, 디버깅, 레벨 제작도 맡긴다.",
+      "foot": "2026.12.10",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "video": "src/kimodo-walk.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "애니메이션은",
+      "headline": "걸음걸이도 생성",
+      "body": "경로와 키 포즈, 동작 설명만 주면 NVIDIA Kimodo가 Sequencer에 애니메이션을 만든다. 마무리는 손으로 다듬는다.",
+      "foot": "2026.12.10",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "모델과 에이전트는 Epic이 대지 않는다.\n비용과 선택은 개발자 몫이다.",
+      "quote_by": "Epic Games · UE 5.9 릴리스 노트",
+      "eyebrow": "그래서 지금",
+      "headline": "모델 값은 개발자 몫",
+      "body": "Canvas는 내 API 키로 돌고 생성은 Epic 서버를 거치지 않는다. 새 AI 기능 대부분은 아직 실험 단계다.",
+      "foot": "2026.12.10",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

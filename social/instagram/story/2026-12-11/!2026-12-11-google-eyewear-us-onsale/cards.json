@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "Google Gemini 안경, 미국·한국 매장에 나왔다",
+    "date": "2026.12.10",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "Google 공식 블로그 출시 글(Juston Payne, 2026.12.10 14:00 UTC 게재 — datePublished로 확인) 원문 대조, 가격·무게·배터리·지원 국가는 같은 블로그의 예약 공지(Shahram Izadi, 2026.11.12)로 보강. 확인: 젠틀몬스터·Warby Parker 제품을 온라인과 매장에서 12월 10일부터 판매, Samsung과 협업. 기능 10가지 중 Google 번역 기반 70개 이상 언어 실시간 통역(터치패드 길게 눌러 'start live translation', 메뉴·지하철 노선도·표지판 글씨 번역), 12MP 카메라, Google 지도 길 안내, 한국 사용자는 NAVER 지도·TMap 길 안내, 카카오톡 통화. 각주: Gemini는 18세 이상·미국과 한국에서 이용 가능(12.10 글), 기기 자체도 미국·한국 Google 계정 전용(11.12 글). 시작가 젠틀몬스터 $449(미국·한국 판매 명시), Warby Parker $395, 무게 약 41g, 배터리 최대 9시간(사용 조건에 따라 다름), Pixel·Samsung·iPhone 지원(11.12 글). 촬영 표시등·가리면 촬영 중단은 11.12 글. 인용은 12.10 글 'when technology can see the world around you, it has a responsibility to the people around you, too' 번역. 정정: 초안 제목 '미국(US) 출시' → 미국·한국(원문 각주) / 초안 날짜 2026.12.11 → 게재일 2026.12.10 / 초안 본문의 '써 볼 만한 기능 10가지'는 Google이 고른 사용 팁 10가지라 '기능 수'로 쓰지 않음. 한국 판매 가격(원화)은 어느 글에도 없어 싣지 않음. 영상: 초안 pipeline/media 클립 대신 Google 블로그 원문에 실린 Google 자체 영상 3개(storage.googleapis.com gweb-uniblog-publish-prod)를 잘라 씀 — 공개 영상 19.5s~22.9s(문구 없는 구간), 번역 데모 1.0s~5.0s(하단 자막 잘라냄), 길 안내 데모 7.0s~10.0s(제품 화면의 'Turn right in 500 feet' 안내 UI는 남김).",
+    "sources": [
+      "Google Blog — Intelligent eyewear is here: 10 ways to get the most out of your frames (2026.12.10)",
+      "Google Blog — See our intelligent eyewear lineup and pre-order your pair (2026.11.12)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "video": "src/google-eyewear-reveal.mp4",
+      "start": 0,
+      "dur": 3.4,
+      "eyebrow": "AI × 가젯 · 2026.12.10",
+      "headline": "Gemini 안경,\n매장에 나왔다",
+      "body": "Google이 Samsung과 만든 AI 안경을 12월 10일부터 젠틀몬스터·Warby Parker 매장과 온라인에서 판다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "video": "src/google-eyewear-translate.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "뭘 해 주나",
+      "headline": "귀로 듣는 70개 언어",
+      "body": "터치패드를 길게 누르고 말하면 Google 번역이 상대 말을 귀에 옮긴다. 메뉴판·표지판 글씨도 번역해 준다.",
+      "foot": "2026.12.10",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "$395",
+      "stat_arrow": "Warby Parker부터 젠틀몬스터까지",
+      "stat_bottom": "$449",
+      "stat_strike": false,
+      "eyebrow": "얼마인가",
+      "headline": "시작가 $395부터",
+      "body": "무게는 41g 안팎, 배터리는 최대 9시간이다. Pixel·Galaxy는 물론 iPhone과도 짝지을 수 있다.",
+      "foot": "2026.12.10",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "video": "src/google-eyewear-navigate.mp4",
+      "start": 0,
+      "dur": 3,
+      "eyebrow": "한국에서는",
+      "headline": "길 안내는\n네이버·TMAP",
+      "body": "Gemini는 미국·한국 계정에서 쓴다. 한국에선 네이버 지도·TMAP으로 길을 안내받고, 카카오톡 통화도 된다.",
+      "foot": "2026.12.10",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "기술이 주변 세상을 볼 수 있다면,\n주변 사람들에게도 책임이 있다.",
+      "quote_by": "Google · 출시 블로그",
+      "eyebrow": "그래서 지금",
+      "headline": "보는 안경의 책임",
+      "body": "찍을 땐 표시등이 켜지고, 그걸 가리면 촬영이 멈춘다. 쓸모 있는 기능은 내년에 더 붙는다고 했다.",
+      "foot": "2026.12.10",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
