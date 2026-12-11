@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "AI 그래픽, 모두의 판으로",
+    "date": "2026.12.11",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 4건 대조(Wccftech 12.02·12.07·12.10, PC Gamer 12.04). 카드·타임라인 날짜를 아카이브 날짜에서 원문 게재일로 고침. 수치 확인: Evolve NRC 추론 4~10배, Sony 특허 US 2026/0388001 A1(12.03 공개)·4배 모델 둘=16배, AI 작업 이론 성능의 5~10%, DXCGC 9월부터 비공개 프리뷰·2027년 초 공개·오픈소스. AMD 인용은 Jack Huynh 발언 원문. PS6 사진은 비공식 콘셉트 렌더라 빼고 stat으로. 영상 2장은 원문 기사 영상(Evolve 벤치마크, Huynh 대담) 프레임 확인. NDSR(12.10)은 AI 여부가 섹션 간 엇갈려 제외.",
+    "sources": [
+      "Wccftech — Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10 (2026.12.02)",
+      "PC Gamer — AMD says neural rendering is in the works to match Nvidia (2026.12.04)",
+      "Wccftech — PlayStation 6's 4K 120 FPS Target Gets Help From Sony's Adaptive Super Resolution Patent (2026.12.07)",
+      "Wccftech — Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12 (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 게임 · 12.02~12.10",
+      "thread": [
+        {
+          "d": "12.02",
+          "t": "공통 API",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.04",
+          "t": "AMD 합류",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.07",
+          "t": "PS6 특허",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.10",
+          "t": "AI 컴파일러",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "AI 그래픽이 한 회사 기능에서 모든 GPU의 공통 기반으로 옮겨 간다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "AI 그래픽,\n모두의 판으로",
+      "body": "하나씩 보면 회사별 발표다. 아흐레 사이 Microsoft·AMD·Sony가 NVIDIA가 앞서 간 AI 그래픽에 줄지어 들어섰다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "DirectX에\n벤더 공통 AI 길",
+      "body": "LinAlg Matrix로 GPU마다 따로 짜던 AI 연산을 한 API로 묶었다. Evolve 추론은 4~10배 빨라졌다.",
+      "foot": "2026.12.02",
+      "_src": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "_id": "directx-sm610-neural-rendering",
+      "video": "pipeline/media/directx-sm610-neural-rendering.mp4"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.04",
+      "headline": "AMD도\n뉴럴 렌더링",
+      "body": "NVIDIA는 DLSS 5로 몇 달 앞서 있다. AMD Jack Huynh 수석 부사장은 \"물론 뉴럴 렌더링을 만들고 있다\"고 했다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+      "_id": "amd-neural-rendering-fsr",
+      "video": "pipeline/media/amd-neural-rendering-fsr.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "PS6, 보일 곳만\nAI로 키운다",
+      "body": "Sony 특허는 플레이어가 볼 부분만 골라 AI 초해상을 먼저 건다. 해상도별 모델을 이어 붙여 배율을 고른다.",
+      "foot": "2026.12.07",
+      "_src": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
+      "_id": "ps6-sony-asr-upscale-patent",
+      "stat_top": "4배 모델 × 4배 모델",
+      "stat_arrow": "AI 초해상을 이어 붙이면",
+      "stat_bottom": "최대 16배",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "있는 GPU에서\nAI를 더 짜낸다",
+      "body": "AI 작업은 이론 성능의 5~10%만 낸다. DXCGC는 AMD·NVIDIA·Intel·Qualcomm과 2027년 초 공개가 목표다.",
+      "foot": "2026.12.10",
+      "_src": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
+      "_id": "directx-compute-graph-compiler",
+      "media": "pipeline/media/directx-compute-graph-compiler.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
