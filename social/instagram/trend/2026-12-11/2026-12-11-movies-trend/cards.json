@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "세로 드라마, AI로 갈아탄다",
+    "date": "2026.12.11",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Screen 11.27→11.26, Deadline 12.09→12.08, TheWrap 12.10→12.09, Variety 12.11→12.09). 75%·44만 편·약 10분의 1, Holywater Tech Pictures·외부 의뢰, 실사 약 80% 감소(Holtzer 추산)·10만~25만 대 6만~10만 달러, 2027년 1월 NetShort·최대 1,000편 확인. 사진 세 장 중 MPA 포스터는 stat으로 바꿈.",
+    "sources": [
+      "Screen Daily — Microdrama revenues hit $20bn in 2026, but profits remain elusive outside China (2026.11.26)",
+      "Deadline — Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio (2026.12.08)",
+      "TheWrap — The Microdrama Gold Rush Is Already Over (2026.12.09)",
+      "Variety — AI Microdrama 'My Boyfriend Is a Black Cat' Heads to NetShort (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 11.26~12.09",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "신작 75%",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.08",
+          "t": "스튜디오",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.09",
+          "t": "실사 급감",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.09",
+          "t": "1,000편",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "세로 드라마가 실사 촬영에서 AI 제작으로 갈아탄다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "세로 드라마,\nAI로 갈아탄다",
+      "body": "한 건씩 보면 통계 하나, 회사 하나, 신작 하나다. 2주 사이 숫자·스튜디오·촬영 현장이 같은 쪽을 가리킨다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.26",
+      "headline": "신작 넷 중 셋은 AI",
+      "body": "MPA 집계로 올해 중국 밖 세로 드라마 신작 44만 편의 75%가 AI 제작. 제작비는 LA 실사의 약 10분의 1이다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
+      "_id": "movies-microdrama-mpa-20bn",
+      "stat_top": "중국 밖 신작 44만 편",
+      "stat_arrow": "그중 AI로 만든 비율",
+      "stat_bottom": "75%",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.08",
+      "headline": "Holywater,\nAI 스튜디오 열다",
+      "body": "My Drama 운영사 Holywater가 AI 스튜디오를 열었다. 자사 My Muse 말고 다른 스튜디오 의뢰도 받는다.",
+      "foot": "2026.12.08",
+      "_src": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+      "_id": "holywater-tech-pictures",
+      "media": "pipeline/media/holywater-tech-pictures.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "실사 촬영,\n80% 줄었다",
+      "body": "업계 추산으로 세로 드라마 실사 제작이 1년 새 약 80% 줄었다. 실사 10만~25만 달러짜리를 AI는 6만~10만 달러에 만든다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
+      "_id": "microdrama-ai-shift-reelshort",
+      "video": "pipeline/media/microdrama-ai-shift-reelshort.mp4"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "AI 세로극,\n1,000편 단위로",
+      "body": "싱가포르가 기획한 AI 한국어 세로극이 내년 1월 NetShort에 걸린다. 인도네시아엔 최대 1,000편이 온다.",
+      "foot": "2026.12.09",
+      "_src": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+      "_id": "netshort-black-cat-ai",
+      "media": "pipeline/media/netshort-black-cat-ai.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
