@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "쓰임이 늘자 감독이 따라온다",
+    "date": "2026.12.11",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(STAT 12.07→12.03, Healthcare Dive 12.08→12.07, Nature 12.09→12.08, Endpoints 12.11→12.09; FSMB 초안 공개는 화요일 12.08). STAT·Endpoints는 유료벽이라 공개 리드·카드 요약 범위만 씀. 워싱턴주 시작·3시간마다 고지, MedLog 9개 필드·악천후 성능 저하, FSMB 기능별 전국 등록부·배치마다 책임 면허자 확인. 사진은 2장(STAT)에만 두고 나머지는 stat.",
+    "sources": [
+      "STAT — Hospital use of generative AI explodes, data show (2026.12.03)",
+      "Healthcare Dive — States are writing their own playbook as federal health AI rules remain murky (2026.12.07)",
+      "Nature — A universal log for medical AI (2026.12.08)",
+      "Endpoints News — State medical board group proposes framework for overseeing clinical AI (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 12.03~12.09",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "사용 급증",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.07",
+          "t": "주 규칙",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.08",
+          "t": "기록 표준",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "면허 감독",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "병원 AI 사용이 늘자 누가 어떻게 감독할지 틀이 뒤따라 생긴다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "쓰임이 늘자\n감독이 따라온다",
+      "body": "한 건씩 보면 따로 노는 소식이다. 병원 사용 급증 뒤 주 법, 기록 표준, 면허 기구 감독안이 엿새 사이 이어졌다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "병원 AI, 기록부터 늘었다",
+      "body": "STAT 데이터로 본 병원의 생성형 AI 사용이 폭증했다. 끌어올린 건 진료 기록 스크라이브와 청구 도구다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "_id": "stat-hospital-genai-adoption",
+      "media": "pipeline/media/stat-hospital-genai-adoption.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "규칙은 주마다 따로",
+      "body": "연방 틀이 흐린 사이 주가 먼저 움직였다. 워싱턴주 챗봇은 대화 시작과 세 시간마다 사람이 아님을 밝혀야 한다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "_id": "state-health-ai-rules-patchwork",
+      "stat_top": "워싱턴주 챗봇 고지",
+      "stat_arrow": "대화 시작에 한 번, 그 뒤",
+      "stat_bottom": "3시간마다",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "쓴 기록부터 남긴다",
+      "body": "MedLog는 AI가 쓰일 때마다 아홉 필드로 기록한다. 실제 배치에서 악천후 때 내원 예측 성능 저하를 잡았다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.nature.com/articles/s41586-026-11510-7",
+      "_id": "medlog-protocol-nature",
+      "stat_top": "AI 사용 한 번",
+      "stat_arrow": "MedLog 기록 한 건의 핵심 필드",
+      "stat_bottom": "9개",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "AI도 면허 틀 안으로",
+      "body": "FSMB 초안은 의료 행위를 하는 AI에 같은 보호 장치를 두자고 한다. 배치마다 책임질 면허 보유자를 정한다.",
+      "foot": "2026.12.09",
+      "_src": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+      "_id": "fsmb-clinical-ai-framework",
+      "stat_top": "치료법 고르는 AI",
+      "stat_arrow": "기능별 전국 등록부에, 배치마다",
+      "stat_bottom": "책임 면허자",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
