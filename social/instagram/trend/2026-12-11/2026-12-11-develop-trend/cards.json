@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "issue": "에이전트 비용, 하네스가 정한다",
+    "date": "2026.12.11",
+    "section": "DEVELOP",
+    "accent": "#84cc16",
+    "note": "아카이브 본문·원문 대조(The New Stack은 Cloudflare 차단이라 수집 본문으로 확인). 수치 $2→$4·$10→$20·Flash 1월 1일, 80% 이상·Freehand 49%, $4.13·67%, run_program, 72개 비교·5%p·5.1배·중앙값 1.33배 확인. 원문 게재일: Register·GitHub Blog 12.07, New Stack 12.08, Changelog·AI타임스 12.10 — eyebrow는 카드 날짜. 제네릭 Changelog 이미지와 행사 사진은 stat로.",
+    "sources": [
+      "The Register — Google doubles API prices for Gemini coding models (2026.12.07)",
+      "The New Stack — Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests (2026.12.08)",
+      "The GitHub Blog — Copilot Fusion: #1 among coding agents, at one-third the cost (2026.12.07)",
+      "GitHub Changelog — Programmatic tool calling in GitHub Copilot (2026.12.10)",
+      "AI타임스 — 코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야 (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 개발 · 12.09~12.11",
+      "thread": [
+        {
+          "d": "12.09",
+          "t": "가격 인상",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.09",
+          "t": "지침 축소",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.09",
+          "t": "모델 배분",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.11",
+          "t": "도구 코드",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.11",
+          "t": "하네스세",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        }
+      ],
+      "thread_note": "코딩 에이전트 비용은 모델보다 그걸 감싼 하네스가 가른다",
+      "eyebrow": "흐름 · 개발",
+      "headline": "에이전트 비용,\n하네스가 정한다",
+      "body": "한 건씩 보면 가격표 소식이다. 이어 보면 모델값이 오를 때 비용을 줄인 쪽은 모두 모델을 감싼 실행 구조를 고쳤다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "모델값은 두 배로",
+      "body": "할인 끝난 Gemini 4 Carbon·Argon API 값이 두 배가 됐다. 3.8 Flash도 1월 1일 같은 폭으로 오른다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "_id": "develop-gemini-coding-api-price",
+      "stat_top": "입력 $2",
+      "stat_arrow": "백만 토큰당 · 출력은 $10→$20",
+      "stat_bottom": "$4",
+      "stat_strike": true
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "지침 80% 덜어도\n점수 그대로",
+      "body": "Claude Code는 시스템 프롬프트를 80% 넘게 걷어냈다. 200단어 프롬프트의 Freehand는 비용이 49% 낮았다.",
+      "foot": "2026.12.09",
+      "_src": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "_id": "develop-claude-code-prompt-cut",
+      "stat_top": "시스템 프롬프트",
+      "stat_arrow": "80% 넘게 걷어낸 뒤 코딩 평가",
+      "stat_bottom": "손실 없음",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "턴마다 모델을 고른다",
+      "body": "Copilot Fusion은 턴마다 쓸 모델을 정한다. Max는 작업당 $4.13로 선두, Claude Code보다 67% 싸다.",
+      "foot": "2026.12.09",
+      "_src": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "_id": "develop-copilot-fusion",
+      "media": "pipeline/media/develop-copilot-fusion.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "headline": "도구 호출도\n코드로 묶는다",
+      "body": "Copilot 모델이 짧은 JavaScript를 쓰면 run_program이 도구를 이어 돌리고 결과만 돌려준다. 모델 왕복이 준다.",
+      "foot": "2026.12.11",
+      "_src": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "_id": "copilot-programmatic-toolcalls",
+      "stat_top": "도구마다 모델 왕복",
+      "stat_arrow": "짧은 프로그램 하나로 묶으면",
+      "stat_bottom": "결과만 회수",
+      "stat_strike": true
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "headline": "같은 모델,\n비용은 5.1배",
+      "body": "UC버클리·아레나 연구진이 비교한 72건 중 절반은 성공률 차이가 5%p 이내였지만 비용은 최대 5.1배 벌어졌다.",
+      "foot": "2026.12.11",
+      "_src": "https://www.aitimes.com/news/articleView.html?idxno=218314",
+      "_id": "harnesstax-cost-study",
+      "stat_top": "성공률 차이 5%p 이내",
+      "stat_arrow": "같은 모델, 하네스만 바꾸면 비용",
+      "stat_bottom": "최대 5.1배",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
