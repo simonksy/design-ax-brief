@@ -18772,6 +18772,127 @@
           "x": "Molecule One의 Stanisław Jastrzębski는 “공정 화학 관점에서 피할 수 있는 정제 단계 하나하나가 곧 비용 절감으로 이어진다”고 말한다. 다만 UC Berkeley의 Richmond Sarpong은 수율이 낮고 기질 범위가 좁다는 점을 아직 걸림돌로 꼽는다."
         }
       ]
+    },
+    "science/deepenso-two-year": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Science Advances에 실린 DeepENSO는 열대 해양의 3차원 수온 분포를 예측하는 딥러닝 모델로, 확장 비선형 재충전 진동자(extended nonlinear recharge oscillator, XRO)의 물리를 함께 담았다. 여러 해 앞을 내다보는 ENSO 예측은 봄 예측 장벽(spring predictability barriers, SPBs)을 여러 번 넘어야 해서 유독 까다로웠다."
+        },
+        {
+          "t": "p",
+          "x": "저자들에 따르면 리드타임 24-26개월에서도 유효한 ENSO 예보가 나왔다. 1982년부터 2025년까지 모든 초기화 계절에서 SPBs를 두 번 넘었고, 상층 해양 수온의 3D 변화도 정확히 재현했다. 해역 간 결합까지 반영해 열대 북대서양 변동(14개월), Atlantic Nino(6개월), Indian Ocean Dipole(8개월)도 길게 내다본다."
+        },
+        {
+          "t": "p",
+          "x": "2026년 El Nino 상태가 발달하는 과정도 두 해 전에 미리 맞혔다. 논문은 Li, Fedorov, Kim 등, Sci. Adv.(2026년 12월 11일), doi 10.1126/sciadv.aej4669."
+        }
+      ]
+    },
+    "science/pcomole-protein-shrink": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Penn Engineering이 분자를 쓸모 있게 만드는 성질은 지킨 채 길이만 줄이는 AI 도구 pCoMole(Pareto-Constrained Molecule Editing with Discrete Flows)을 내놨다. 작은 설계를 잔뜩 뽑아 놓고 걸러내는 식이 아니다. 완성된 분자의 성질을 미리 예측해 편집 단계마다 방향을 잡고, 연구실의 PeptiVerse 펩타이드 모델을 끌어다 쓴다."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+          "cap": "pCoMole 속 수학을 놓고 의견을 나누는 Pranam Chatterjee와 Tong Chen. Credit: Sylvia Zhang, Penn Engineering"
+        },
+        {
+          "t": "p",
+          "x": "크기가 왜 문제인가. 혈액뇌장벽(blood-brain barrier)이나 세포막 같은 생물학적 장벽은 분자를 크기로도 걸러낸다. Cas9처럼 덩치 큰 단백질이 전달에 애를 먹는 이유다. 책임저자 Pranam Chatterjee는 단백질에서 일부를 떼는 일을 스마트폰 부품 빼기에 비유한다. 대개는 작동이 멈춘다."
+        },
+        {
+          "t": "p",
+          "x": "박사후연구원 Lin Zhao는 약 4% 짧아진 GFP 변이체 세 가지를 만드는 세균을 설계했다. 둘은 pCoMole이 만들고 하나는 사람이 직접 설계한(hand-designed) 것이다. AI가 설계한 두 가지는 여전히 초록빛을 냈지만, 아미노산 하나가 더 짧은 수동 설계는 끝내 빛나지 않았다. 계산 실험에서 pCoMole은 원본보다 최소 세 배 밝다고 예측되는 더 짧은 GFP를 약 11분 만에 찾아냈다. Raygun과 SCISOR는 한 시간을 써도 여기까지 오지 못했다."
+        },
+        {
+          "t": "p",
+          "x": "계산상으로는 Cas9 한 버전을 11% 넘게 줄여도 DNA 인식(DNA-recognition) 능력은 그대로라는 예측이 나왔고, 체내에서 두 배 이상 오래 버틴다고 예측되는 semaglutide 유사(semaglutide-like) 분자도 설계했다. 남은 일은 실험 검증이다. 논문은 NeurIPS 2026에서 발표됐다(기사 날짜 2026년 11월 18일)."
+        }
+      ]
+    },
+    "science/cornell-orbit-construction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore에 따르면 Cornell 연구진은 한 해 간격으로 찍은 위성 영상의 임베딩을 서로 견줘, 지구 어디서든 공사나 다른 변화를 잡아내는 잠재공간 세계 모델을 만들었다. 대상은 난민촌과 야구장부터 데이터센터, 창고까지 넓다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+          "cap": "연구팀의 잠재공간 세계 모델은 변화 사건을 짚어내고 이후 상태와 완공 시점까지 내다본다. Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "21,000곳 넘는 지점에서 64가지 사건 유형을 담은 영상 약 2백만 장으로 학습했고, 변화를 90% 넘는 정밀도로 찾아낸다. 완공일은 최대 아홉 달 앞서 내다보며 중앙값 오차는 사흘 수준이다. 제1저자 Lekha Revankar는 이전 연구는 사람이 앉아 일일이 확인하지 않고는 불가능했다고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "2026년 12월 11일 공개(Tom Fleischman, Cornell University). 프리프린트: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
+        }
+      ]
+    },
+    "science/gatech-mice-social": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore가 Georgia Tech의 자기지도 모델 MICE(Multi-animal Interaction Context Encoder)를 소개했다. 머리·발·꼬리 같은 자세 추적 데이터를 바탕으로, 한 마리부터 네 마리까지 무리 지은 쥐의 개별 움직임과 사회적 상호작용을 한꺼번에 배운다. 동물을 한 마리씩 떼어 분석하면 전혀 다른 사회적 상황도 거의 똑같아 보일 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+          "cap": "Credit: Pixabay/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "MICE는 쥐 행동 데이터셋 여섯 개로 학습해 기존 방식과 같거나 더 나은 성능을 냈고, 크기는 비교 대상 중 가장 큰 모델보다 약 일곱 배 작다. 실험실이나 집단 크기가 바뀌어도 따로 모델을 만들 필요가 없다. 한 벤치마크에서는 손으로 라벨을 붙인 예시 1%만 쓰고도 기존 자세 기반 모델이 라벨 전체로 낸 성능을 따라잡았다."
+        },
+        {
+          "t": "p",
+          "x": "코드와 학습 설정, 데이터는 공개돼 있다. 책임연구자 Anqi Wu는 MICE가 사회 행동 연구의 일반적인 출발점이 되기를 기대한다. 연구실은 다음 단계로 이 행동 표현을 뇌 활동과 연결할 계획이다. 2026년 12월 11일 공개, 프리프린트는 Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
+        }
+      ]
+    },
+    "science/alphafold-kinome-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind가 AlphaFold 3 기반 분자생물학 모델 AlphaFold Kinome을 공개했다. 세포 신호 효소인 키나아제(통칭 kinome)가 세포 반응을 조율하는 분자 스위치를 어떻게 켜고 끄는지 예측하는 모델이다. EMBL-EBI와 함께 여섯 종에서 나온 키나아제 신호 예측 1억5천만 건 이상을 AlphaFold Database에 올린다."
+        },
+        {
+          "t": "p",
+          "x": "알려진 단백질 인산화 부위의 95% 이상은 어떤 키나아제가 스위치를 켜는지 아직 밝혀지지 않았다. 모델은 키나아제와 전장 표적 단백질, 필수 보조인자를 한꺼번에 3D로 다룬다."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+        },
+        {
+          "t": "p",
+          "x": "활성 인간 세린·트레오닌 키나아제 372개 전체로 시험하자 알려진 키나아제가 대개 상위 12개 예측 안에 들었다. 습식 실험 펩타이드 스크리닝으로는 상위 33개였다. 부위 신뢰 점수는 예측을 다섯 등급으로 나누며, Very Low 신뢰 부위에는 판단을 보류하라는 표시가 붙는다."
+        },
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+          "cap": "부위 신뢰 점수가 높을수록 모델 정확도도 오른다."
+        },
+        {
+          "t": "p",
+          "x": "학습에는 인간과 생쥐 데이터만 썼지만 분열효모 키나아제 109개에서 실제 키나아제를 중앙값 4위에 올려놓았다. Francis Crick Institute의 Sir Paul Nurse 연구실 실험에서는 새로 예측된 Ark1 표적들이 키나아제를 끄고 몇 분 만에 인산 표지를 잃었다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+          "cap": "AlphaFold Kinome은 효모의 대표 신호 경로를 zero-shot으로 되살렸다."
+        }
+      ]
     }
   }
 }

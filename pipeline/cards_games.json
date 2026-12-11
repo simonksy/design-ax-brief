@@ -1,215 +1,287 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "games",
   "cards": [
     {
-      "id": "unreal-5-9-canvas-release",
+      "id": "kubee-lightspeed-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Unreal 5.9 출시\n에디터에 생성형 AI",
-      "body": "Unreal Engine 5.9에 생성 도구 Canvas와 에이전트 지원이 붙었다.",
-      "mini_headline": "Unreal Engine 5.9, Canvas 탑재",
+      "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
+      "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다.",
+      "mini_headline": "LightSpeed, Kubee 출시",
       "tool": "Games",
-      "source": "Unreal Engine",
-      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "video",
-            "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+            "t": "img",
+            "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
           },
           {
             "t": "p",
-            "x": "Unreal Engine 5.9는 작업 흐름을 더 많이 에디터 안으로 끌어들였다. 확장된 Python 스크립팅으로 자동화 범위가 넓어졌고, Unreal Assistant와 Unreal MCP로 원하는 AI 에이전트와 함께 일한다. Unreal Canvas에서는 프로젝트 콘텐츠와 레퍼런스를 곁에 둔 채 에셋을 만든다."
+            "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 여기서 게임을 만들어 배포하고 '리믹스'도 할 수 있다."
           },
           {
             "t": "p",
-            "x": "Unreal MCP (Experimental)는 이제 에디터를 켜면 자동으로 실행되고, 재시작해도 에이전트 세션 연결이 끊기지 않는다. 에이전트는 뷰포트 스크린샷을 보고, 늘어난 도구로 장면 렌더링과 성능 프로파일링, 게임플레이 디버깅·테스트, 레벨 제작까지 맡는다."
+            "x": "지금은 데스크톱 웹에서 전 세계 누구나 쓸 수 있다. iOS와 Android 앱은 나중에 나온다."
           },
           {
             "t": "p",
-            "x": "Epic Developer Assistant (EDA)에서 이름을 바꾼 Unreal Assistant에는 Unreal Editor 안에서 Claude Code, Codex, Cursor, OpenCode와 바로 작업하는 기능이 새로 붙었다."
+            "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 묶었다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸도록 돕는 게 목표라고 밝혔다."
           },
           {
             "t": "p",
-            "x": "Unreal Canvas (Experimental)는 에디터 안에서 콘셉트 아트, 이미지, 3D 메시, 비디오를 바로 만든다. 텍스트 프롬프트나 레퍼런스 이미지, 직접 만든 장면에서 출발하면 되고, 자신의 API 키로 원하는 AI 모델을 붙일 수 있다."
+            "x": "플레이어는 따로 내려받지 않고 게임을 바로 실행한다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾸고 자기 버전으로 공유할 수도 있다."
           },
           {
             "t": "p",
-            "x": "새 실험 기능인 Guided Animation 플러그인은 Sequencer에 AI-assisted 애니메이션 생성을 더하고, 첫 포즈 생성기로 NVIDIA Kimodo를 쓴다. 이번 릴리스부터는 WebAssembly와 WebGPU로 웹도 타깃 플랫폼으로 지원한다."
+            "x": "플랫폼의 중심은 ForgeaX다. AI로 게임 디자인을 이해해 크리에이터가 100개 넘는 장르의 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이다."
+          },
+          {
+            "t": "p",
+            "x": "TypeScript-based 아키텍처라서 코드, 환경, 비주얼 에셋을 계속 고칠 수 있다. 게임을 공개하기 전에는 자동 플레이테스트와 진단 기능이 점검을 맡는다."
+          },
+          {
+            "t": "p",
+            "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이 플러그인으로 게임을 테스트하고 제목과 커버 아트를 만든 다음 클라우드 저장·리더보드 같은 기능을 붙여 Kubee에 바로 올릴 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Kubee는 앞으로 재사용 가능한 크리에이터 툴킷을 늘려 더 복잡한 게임 제작까지 지원할 계획이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Unreal Engine 5.9 ships\nwith in-editor generative AI",
-          "body": "Unreal Engine 5.9 adds Unreal Canvas for in-editor concept art, meshes and video, plus coding-agent support.",
-          "mini_headline": "Unreal Engine 5.9 ships Canvas",
+          "headline": "LightSpeed Studios launches\nAI game platform Kubee",
+          "body": "LightSpeed Studios launched Kubee, an AI platform where users build, publish and remix games.",
+          "mini_headline": "LightSpeed launches Kubee",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9 brings more of your workflow into the editor. Automate more tasks with expanded Python scripting, work with your preferred AI agent through Unreal Assistant and Unreal MCP, and generate assets alongside your project content and references in Unreal Canvas."
+                "x": "LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and 'remix' games."
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental) now launches automatically with the editor and keeps agent sessions connected across restarts. Agents can see viewport screenshots and use expanded toolsets to render scenes, profile performance, debug and test gameplay, and build levels."
+                "x": "The platform is now available globally on desktop web. The iOS and Android apps will roll out at a later date."
               },
               {
                 "t": "p",
-                "x": "New capabilities in the Unreal Assistant, formerly the Epic Developer Assistant (EDA), enable you to work with Claude Code, Codex, Cursor, or OpenCode directly in the Unreal Editor."
+                "x": "Kubee combines its web and mobile apps with ForgeaX, a proprietary game engine, and Kubee Plugin. LightSpeed said the aim is to let creators turn initial ideas into playable games without relying on rigid templates or moving between separate tools."
               },
               {
                 "t": "p",
-                "x": "Generate concept art, images, 3D meshes, and video directly in the editor with Unreal Canvas (Experimental). Start with text prompts, reference images, or your own scenes, and connect your preferred AI models using your own API keys."
+                "x": "On the player side, games can launch without separate downloads. Users can also remix published titles when their creators allow it, changing rules or story branches before sharing their own versions."
               },
               {
                 "t": "p",
-                "x": "The new experimental Guided Animation plugin brings AI-assisted animation generation to Sequencer, with NVIDIA Kimodo as its first pose generator. This release also introduces the web as a target platform, powered by WebAssembly and WebGPU."
+                "x": "At the centre of the platform is ForgeaX, which uses AI to understand game design and help creators build experiences across more than 100 genres. These include action RPGs, racing games, multiplayer arenas and interactive stories."
+              },
+              {
+                "t": "p",
+                "x": "Its TypeScript-based architecture keeps code, environments and visual assets editable. Automated playtesting and diagnostics also check games before they go live."
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin connects with existing AI tools, allowing creators to test games, generate titles and cover art, add features such as cloud saves and leaderboards, and publish their work directly to Kubee."
+              },
+              {
+                "t": "p",
+                "x": "Kubee plans to expand its reusable creator toolkits to support more complex game-making."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Unreal 5.9 출시\n에디터에 생성형 AI",
-          "body": "Unreal Engine 5.9에 생성 도구 Canvas와 에이전트 지원이 붙었다.",
-          "mini_headline": "Unreal Engine 5.9, Canvas 탑재",
+          "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
+          "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다.",
+          "mini_headline": "LightSpeed, Kubee 출시",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9는 작업 흐름을 더 많이 에디터 안으로 끌어들였다. 확장된 Python 스크립팅으로 자동화 범위가 넓어졌고, Unreal Assistant와 Unreal MCP로 원하는 AI 에이전트와 함께 일한다. Unreal Canvas에서는 프로젝트 콘텐츠와 레퍼런스를 곁에 둔 채 에셋을 만든다."
+                "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 여기서 게임을 만들어 배포하고 '리믹스'도 할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)는 이제 에디터를 켜면 자동으로 실행되고, 재시작해도 에이전트 세션 연결이 끊기지 않는다. 에이전트는 뷰포트 스크린샷을 보고, 늘어난 도구로 장면 렌더링과 성능 프로파일링, 게임플레이 디버깅·테스트, 레벨 제작까지 맡는다."
+                "x": "지금은 데스크톱 웹에서 전 세계 누구나 쓸 수 있다. iOS와 Android 앱은 나중에 나온다."
               },
               {
                 "t": "p",
-                "x": "Epic Developer Assistant (EDA)에서 이름을 바꾼 Unreal Assistant에는 Unreal Editor 안에서 Claude Code, Codex, Cursor, OpenCode와 바로 작업하는 기능이 새로 붙었다."
+                "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 묶었다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸도록 돕는 게 목표라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Unreal Canvas (Experimental)는 에디터 안에서 콘셉트 아트, 이미지, 3D 메시, 비디오를 바로 만든다. 텍스트 프롬프트나 레퍼런스 이미지, 직접 만든 장면에서 출발하면 되고, 자신의 API 키로 원하는 AI 모델을 붙일 수 있다."
+                "x": "플레이어는 따로 내려받지 않고 게임을 바로 실행한다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾸고 자기 버전으로 공유할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "새 실험 기능인 Guided Animation 플러그인은 Sequencer에 AI-assisted 애니메이션 생성을 더하고, 첫 포즈 생성기로 NVIDIA Kimodo를 쓴다. 이번 릴리스부터는 WebAssembly와 WebGPU로 웹도 타깃 플랫폼으로 지원한다."
+                "x": "플랫폼의 중심은 ForgeaX다. AI로 게임 디자인을 이해해 크리에이터가 100개 넘는 장르의 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이다."
+              },
+              {
+                "t": "p",
+                "x": "TypeScript-based 아키텍처라서 코드, 환경, 비주얼 에셋을 계속 고칠 수 있다. 게임을 공개하기 전에는 자동 플레이테스트와 진단 기능이 점검을 맡는다."
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이 플러그인으로 게임을 테스트하고 제목과 커버 아트를 만든 다음 클라우드 저장·리더보드 같은 기능을 붙여 Kubee에 바로 올릴 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Kubee는 앞으로 재사용 가능한 크리에이터 툴킷을 늘려 더 복잡한 게임 제작까지 지원할 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unreal 5.9が登場\nエディタに生成AI",
-          "body": "Unreal Engine 5.9が生成ツールCanvasとエージェント対応を加えた。",
-          "mini_headline": "Unreal Engine 5.9がCanvasを搭載",
+          "headline": "LightSpeedがAI\nゲーム基盤Kubee公開",
+          "body": "LightSpeed Studiosが、AIゲーム制作基盤Kubeeを公開した。",
+          "mini_headline": "LightSpeed、Kubeeを公開",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9は、ワークフローのより多くの部分をエディタ内に取り込む。拡張されたPythonスクリプティングでより多くの作業を自動化し、Unreal AssistantとUnreal MCPを通じて好みのAIエージェントと作業し、Unreal Canvasではプロジェクトのコンテンツやリファレンスと並べてアセットを生成できる。"
+                "x": "LightSpeed Studiosは、AI-poweredのゲーム制作・ソーシャルプレイ基盤Kubeeを公開した。ユーザーはゲームを作り、公開し、「リミックス」できる。"
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)はエディタと同時に自動で起動し、再起動をまたいでもエージェントのセッション接続を保つようになった。エージェントはビューポートのスクリーンショットを参照でき、拡張されたツールセットでシーンのレンダリング、パフォーマンスのプロファイリング、ゲームプレイのデバッグとテスト、レベル制作まで行える。"
+                "x": "プラットフォームは現在、デスクトップのウェブ版が世界で利用できる。iOS版とAndroid版のアプリは後日提供される。"
               },
               {
                 "t": "p",
-                "x": "旧称Epic Developer Assistant (EDA)であるUnreal Assistantに加わった新機能により、Unreal Editor内でClaude Code、Codex、Cursor、OpenCodeを直接使って作業できる。"
+                "x": "Kubeeは、ウェブ・モバイルアプリに独自ゲームエンジンForgeaXとKubee Pluginを組み合わせている。LightSpeedによると、硬直的なテンプレートに頼ったり別々のツールを行き来したりせず、クリエイターが最初のアイデアを遊べるゲームに仕上げられるようにすることが狙いだという。"
               },
               {
                 "t": "p",
-                "x": "Unreal Canvas (Experimental)を使えば、コンセプトアート、画像、3Dメッシュ、動画をエディタ内で直接生成できる。テキストプロンプト、参照画像、自分のシーンから始められ、自前のAPIキーで好みのAIモデルを接続できる。"
+                "x": "プレイヤー側では、別途ダウンロードせずにゲームを起動できる。作者が許可すれば、公開済みのタイトルをリミックスし、ルールやストーリー分岐を変えて自分のバージョンとして共有することもできる。"
               },
               {
                 "t": "p",
-                "x": "新たな実験的プラグインGuided Animationは、SequencerにAI-assistedのアニメーション生成をもたらし、最初のポーズ生成器としてNVIDIA Kimodoを採用する。本リリースでは、WebAssemblyとWebGPUによってウェブもターゲットプラットフォームに加わった。"
+                "x": "プラットフォームの中核を担うのがForgeaXだ。AIでゲームデザインを理解し、100を超えるジャンルでのクリエイターの制作を支援する。アクションRPGs、レースゲーム、マルチプレイヤーアリーナ、インタラクティブストーリーなどが含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "TypeScript-basedのアーキテクチャにより、コード、環境、ビジュアルアセットは編集可能なまま保たれる。自動プレイテストと診断機能が公開前にゲームをチェックする。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee Pluginは既存のAIツールと連携し、ゲームのテスト、タイトルやカバーアートの生成、クラウドセーブやリーダーボードなどの機能追加を可能にし、作品をKubeeへ直接公開できるようにする。"
+              },
+              {
+                "t": "p",
+                "x": "Kubeeは今後、より複雑なゲーム制作に対応するため、再利用可能なクリエイター向けツールキットを拡充する計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unreal 5.9发布\n编辑器内置生成式AI",
-          "body": "Unreal Engine 5.9新增生成工具Canvas，并支持编程智能体。",
-          "mini_headline": "Unreal Engine 5.9推出Canvas",
+          "headline": "LightSpeed推出\nAI游戏平台Kubee",
+          "body": "LightSpeed Studios推出AI平台Kubee，用户可制作、发布和改编游戏。",
+          "mini_headline": "LightSpeed推出Kubee",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9把更多工作流程带进编辑器。借助扩展的Python脚本功能可自动化更多任务，通过Unreal Assistant和Unreal MCP与你偏好的AI智能体协作，并在Unreal Canvas中结合项目内容与参考资料生成资产。"
+                "x": "LightSpeed Studios推出了AI-powered游戏创作与社交游玩平台Kubee，用户可以在上面制作、发布和“改编”游戏。"
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)现在会随编辑器自动启动，并在重启后保持智能体会话连接。智能体可以查看视口截图，并利用扩展的工具集渲染场景、分析性能、调试和测试玩法以及搭建关卡。"
+                "x": "该平台现已在全球桌面网页端上线，iOS和Android应用将于稍后推出。"
               },
               {
                 "t": "p",
-                "x": "Unreal Assistant前身为Epic Developer Assistant (EDA)，其新增功能让你可以直接在Unreal Editor中使用Claude Code、Codex、Cursor或OpenCode工作。"
+                "x": "Kubee将网页端和移动端应用与自研游戏引擎ForgeaX以及Kubee Plugin相结合。LightSpeed表示，目标是让创作者无需依赖僵化的模板，也不必在不同工具之间来回切换，就能把最初的想法变成可玩的游戏。"
               },
               {
                 "t": "p",
-                "x": "借助Unreal Canvas (Experimental)，可直接在编辑器中生成概念图、图像、3D网格和视频。可以从文本提示、参考图像或自己的场景开始，并使用自己的API密钥接入偏好的AI模型。"
+                "x": "在玩家端，游戏无需单独下载即可启动。在原作者允许的情况下，用户还可以改编已发布的作品，修改规则或剧情分支后分享自己的版本。"
               },
               {
                 "t": "p",
-                "x": "全新的实验性Guided Animation插件为Sequencer带来AI-assisted动画生成，首个姿势生成器为NVIDIA Kimodo。此版本还基于WebAssembly和WebGPU，新增网页作为目标平台。"
+                "x": "平台的核心是ForgeaX，它利用AI理解游戏设计，帮助创作者打造覆盖100多种类型的体验，包括动作RPGs、竞速游戏、多人竞技场和互动故事等。"
+              },
+              {
+                "t": "p",
+                "x": "其TypeScript-based架构让代码、环境和视觉素材始终可编辑。自动化试玩测试和诊断功能还会在游戏上线前进行检查。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin可与现有AI工具对接，让创作者测试游戏、生成标题和封面图、添加云存档和排行榜等功能，并将作品直接发布到Kubee。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unreal Engine 5.9 llega\ncon AI generativa en el editor",
-          "body": "Unreal Engine 5.9 añade Unreal Canvas para arte conceptual, mallas y vídeo en el editor, además de agentes de código.",
-          "mini_headline": "Unreal Engine 5.9 estrena Canvas",
+          "headline": "LightSpeed Studios lanza\nla plataforma de IA Kubee",
+          "body": "LightSpeed Studios lanzó Kubee, una plataforma de IA donde los usuarios crean, publican y remezclan juegos.",
+          "mini_headline": "LightSpeed lanza Kubee",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9 lleva una parte mayor de tu flujo de trabajo al editor. Automatiza más tareas con el scripting ampliado de Python, trabaja con tu agente de AI preferido a través de Unreal Assistant y Unreal MCP, y genera recursos junto al contenido y las referencias de tu proyecto en Unreal Canvas."
+                "x": "LightSpeed Studios ha lanzado Kubee, una plataforma AI-powered de creación de juegos y juego social que permite a los usuarios crear, publicar y 'remezclar' juegos."
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental) ahora se inicia automáticamente con el editor y mantiene conectadas las sesiones de los agentes entre reinicios. Los agentes pueden ver capturas del viewport y usar conjuntos de herramientas ampliados para renderizar escenas, perfilar el rendimiento, depurar y probar la jugabilidad y construir niveles."
+                "x": "La plataforma ya está disponible en todo el mundo en la web de escritorio. Las aplicaciones para iOS y Android llegarán más adelante."
               },
               {
                 "t": "p",
-                "x": "Las nuevas funciones de Unreal Assistant, antes Epic Developer Assistant (EDA), permiten trabajar con Claude Code, Codex, Cursor u OpenCode directamente en Unreal Editor."
+                "x": "Kubee combina sus aplicaciones web y móvil con ForgeaX, un motor de juego propio, y con Kubee Plugin. LightSpeed explicó que el objetivo es que los creadores conviertan sus ideas iniciales en juegos jugables sin depender de plantillas rígidas ni tener que pasar de una herramienta a otra."
               },
               {
                 "t": "p",
-                "x": "Genera arte conceptual, imágenes, mallas 3D y vídeo directamente en el editor con Unreal Canvas (Experimental). Empieza con prompts de texto, imágenes de referencia o tus propias escenas, y conecta tus modelos de AI preferidos con tus propias claves de API."
+                "x": "Para los jugadores, los juegos se inician sin descargas aparte. Los usuarios también pueden remezclar títulos publicados cuando sus creadores lo permiten, cambiando reglas o ramas de la historia antes de compartir sus propias versiones."
               },
               {
                 "t": "p",
-                "x": "El nuevo plugin experimental Guided Animation lleva la generación de animación AI-assisted a Sequencer, con NVIDIA Kimodo como primer generador de poses. Esta versión también incorpora la web como plataforma de destino, con WebAssembly y WebGPU."
+                "x": "En el centro de la plataforma está ForgeaX, que usa IA para entender el diseño de juegos y ayudar a los creadores a construir experiencias en más de 100 géneros, entre ellos RPGs de acción, juegos de carreras, arenas multijugador e historias interactivas."
+              },
+              {
+                "t": "p",
+                "x": "Su arquitectura TypeScript-based mantiene editables el código, los entornos y los recursos visuales. Además, pruebas de juego y diagnósticos automatizados revisan los juegos antes de su publicación."
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin se conecta con herramientas de IA existentes y permite a los creadores probar juegos, generar títulos y portadas, añadir funciones como el guardado en la nube y las tablas de clasificación, y publicar su trabajo directamente en Kubee."
+              },
+              {
+                "t": "p",
+                "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
               }
             ]
           }
@@ -217,137 +289,185 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Unreal 5.9 출시\n에디터에 생성형 AI",
-          "body": "Unreal Engine 5.9가 생성 도구 Canvas와 에이전트 지원을 더했다.",
-          "mini_headline": "Unreal Engine 5.9, Canvas 탑재",
+          "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
+          "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 출시했다.",
+          "mini_headline": "LightSpeed, Kubee 출시",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9는 작업 흐름의 더 많은 부분을 에디터 안으로 들여온다. 확장된 Python 스크립팅으로 더 많은 작업을 자동화하고, Unreal Assistant와 Unreal MCP를 통해 원하는 AI 에이전트와 함께 일하며, Unreal Canvas에서 프로젝트 콘텐츠와 레퍼런스를 곁에 두고 에셋을 생성할 수 있다."
+                "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 이곳에서 게임을 만들고 배포하고 '리믹스'할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)는 이제 에디터와 함께 자동으로 실행되며, 재시작 후에도 에이전트 세션 연결을 유지한다. 에이전트는 뷰포트 스크린샷을 볼 수 있고, 확장된 도구 세트로 장면 렌더링, 성능 프로파일링, 게임플레이 디버깅과 테스트, 레벨 제작까지 할 수 있다."
+                "x": "플랫폼은 현재 데스크톱 웹으로 전 세계에서 이용할 수 있다. iOS와 Android 앱은 추후 출시된다."
               },
               {
                 "t": "p",
-                "x": "Epic Developer Assistant (EDA)에서 이름을 바꾼 Unreal Assistant의 새 기능으로, Unreal Editor 안에서 Claude Code, Codex, Cursor, OpenCode와 바로 작업할 수 있다."
+                "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 결합했다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸게 하는 것이 목표라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Unreal Canvas (Experimental)로 에디터 안에서 콘셉트 아트, 이미지, 3D 메시, 비디오를 바로 생성할 수 있다. 텍스트 프롬프트나 레퍼런스 이미지, 직접 만든 장면에서 시작할 수 있고, 자신의 API 키로 원하는 AI 모델을 연결할 수 있다."
+                "x": "플레이어는 별도 다운로드 없이 게임을 바로 실행할 수 있다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾼 뒤 자신만의 버전으로 공유할 수도 있다."
               },
               {
                 "t": "p",
-                "x": "새 실험 기능인 Guided Animation 플러그인은 Sequencer에 AI-assisted 애니메이션 생성 기능을 더하며, 첫 포즈 생성기로 NVIDIA Kimodo를 쓴다. 이번 릴리스는 WebAssembly와 WebGPU를 기반으로 웹을 타깃 플랫폼으로 새로 지원한다."
+                "x": "플랫폼의 중심에는 ForgeaX가 있다. AI로 게임 디자인을 이해하고, 크리에이터가 100개가 넘는 장르에서 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이 여기에 포함된다."
+              },
+              {
+                "t": "p",
+                "x": "TypeScript-based 아키텍처 덕분에 코드, 환경, 비주얼 에셋을 계속 편집할 수 있다. 자동 플레이테스트와 진단 기능이 게임 공개 전에 점검도 맡는다."
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이를 통해 게임을 테스트하고, 제목과 커버 아트를 생성하고, 클라우드 저장·리더보드 같은 기능을 더한 뒤 작품을 Kubee에 바로 게시할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Kubee는 더 복잡한 게임 제작을 지원하도록 재사용 가능한 크리에이터 툴킷을 확대할 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unreal 5.9が登場\nエディタに生成AI",
-          "body": "Unreal Engine 5.9が生成ツールCanvasとエージェント対応を加えた。",
-          "mini_headline": "Unreal Engine 5.9がCanvasを搭載",
+          "headline": "LightSpeedがAI\nゲーム基盤Kubee公開",
+          "body": "LightSpeed Studiosが、AIゲーム制作基盤Kubeeを公開した。",
+          "mini_headline": "LightSpeed、Kubeeを公開",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9は、ワークフローのより多くの部分をエディタ内に取り込む。拡張されたPythonスクリプティングでより多くの作業を自動化し、Unreal AssistantとUnreal MCPを通じて好みのAIエージェントと作業し、Unreal Canvasではプロジェクトのコンテンツやリファレンスと並べてアセットを生成できる。"
+                "x": "LightSpeed Studiosは、AI-poweredのゲーム制作・ソーシャルプレイ基盤Kubeeを公開した。ユーザーはゲームを作り、公開し、「リミックス」できる。"
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)はエディタと同時に自動で起動し、再起動をまたいでもエージェントのセッション接続を保つようになった。エージェントはビューポートのスクリーンショットを参照でき、拡張されたツールセットでシーンのレンダリング、パフォーマンスのプロファイリング、ゲームプレイのデバッグとテスト、レベル制作まで行える。"
+                "x": "プラットフォームは現在、デスクトップのウェブ版が世界で利用できる。iOS版とAndroid版のアプリは後日提供される。"
               },
               {
                 "t": "p",
-                "x": "旧称Epic Developer Assistant (EDA)であるUnreal Assistantに加わった新機能により、Unreal Editor内でClaude Code、Codex、Cursor、OpenCodeを直接使って作業できる。"
+                "x": "Kubeeは、ウェブ・モバイルアプリに独自ゲームエンジンForgeaXとKubee Pluginを組み合わせている。LightSpeedによると、硬直的なテンプレートに頼ったり別々のツールを行き来したりせず、クリエイターが最初のアイデアを遊べるゲームに仕上げられるようにすることが狙いだという。"
               },
               {
                 "t": "p",
-                "x": "Unreal Canvas (Experimental)を使えば、コンセプトアート、画像、3Dメッシュ、動画をエディタ内で直接生成できる。テキストプロンプト、参照画像、自分のシーンから始められ、自前のAPIキーで好みのAIモデルを接続できる。"
+                "x": "プレイヤー側では、別途ダウンロードせずにゲームを起動できる。作者が許可すれば、公開済みのタイトルをリミックスし、ルールやストーリー分岐を変えて自分のバージョンとして共有することもできる。"
               },
               {
                 "t": "p",
-                "x": "新たな実験的プラグインGuided Animationは、SequencerにAI-assistedのアニメーション生成をもたらし、最初のポーズ生成器としてNVIDIA Kimodoを採用する。本リリースでは、WebAssemblyとWebGPUによってウェブもターゲットプラットフォームに加わった。"
+                "x": "プラットフォームの中核を担うのがForgeaXだ。AIでゲームデザインを理解し、100を超えるジャンルでのクリエイターの制作を支援する。アクションRPGs、レースゲーム、マルチプレイヤーアリーナ、インタラクティブストーリーなどが含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "TypeScript-basedのアーキテクチャにより、コード、環境、ビジュアルアセットは編集可能なまま保たれる。自動プレイテストと診断機能が公開前にゲームをチェックする。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee Pluginは既存のAIツールと連携し、ゲームのテスト、タイトルやカバーアートの生成、クラウドセーブやリーダーボードなどの機能追加を可能にし、作品をKubeeへ直接公開できるようにする。"
+              },
+              {
+                "t": "p",
+                "x": "Kubeeは今後、より複雑なゲーム制作に対応するため、再利用可能なクリエイター向けツールキットを拡充する計画だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unreal 5.9发布\n编辑器内置生成式AI",
-          "body": "Unreal Engine 5.9新增生成工具Canvas，并支持编程智能体。",
-          "mini_headline": "Unreal Engine 5.9推出Canvas",
+          "headline": "LightSpeed推出\nAI游戏平台Kubee",
+          "body": "LightSpeed Studios推出AI平台Kubee，用户可制作、发布和改编游戏。",
+          "mini_headline": "LightSpeed推出Kubee",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9把更多工作流程带进编辑器。借助扩展的Python脚本功能可自动化更多任务，通过Unreal Assistant和Unreal MCP与你偏好的AI智能体协作，并在Unreal Canvas中结合项目内容与参考资料生成资产。"
+                "x": "LightSpeed Studios推出了AI-powered游戏创作与社交游玩平台Kubee，用户可以在上面制作、发布和“改编”游戏。"
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental)现在会随编辑器自动启动，并在重启后保持智能体会话连接。智能体可以查看视口截图，并利用扩展的工具集渲染场景、分析性能、调试和测试玩法以及搭建关卡。"
+                "x": "该平台现已在全球桌面网页端上线，iOS和Android应用将于稍后推出。"
               },
               {
                 "t": "p",
-                "x": "Unreal Assistant前身为Epic Developer Assistant (EDA)，其新增功能让你可以直接在Unreal Editor中使用Claude Code、Codex、Cursor或OpenCode工作。"
+                "x": "Kubee将网页端和移动端应用与自研游戏引擎ForgeaX以及Kubee Plugin相结合。LightSpeed表示，目标是让创作者无需依赖僵化的模板，也不必在不同工具之间来回切换，就能把最初的想法变成可玩的游戏。"
               },
               {
                 "t": "p",
-                "x": "借助Unreal Canvas (Experimental)，可直接在编辑器中生成概念图、图像、3D网格和视频。可以从文本提示、参考图像或自己的场景开始，并使用自己的API密钥接入偏好的AI模型。"
+                "x": "在玩家端，游戏无需单独下载即可启动。在原作者允许的情况下，用户还可以改编已发布的作品，修改规则或剧情分支后分享自己的版本。"
               },
               {
                 "t": "p",
-                "x": "全新的实验性Guided Animation插件为Sequencer带来AI-assisted动画生成，首个姿势生成器为NVIDIA Kimodo。此版本还基于WebAssembly和WebGPU，新增网页作为目标平台。"
+                "x": "平台的核心是ForgeaX，它利用AI理解游戏设计，帮助创作者打造覆盖100多种类型的体验，包括动作RPGs、竞速游戏、多人竞技场和互动故事等。"
+              },
+              {
+                "t": "p",
+                "x": "其TypeScript-based架构让代码、环境和视觉素材始终可编辑。自动化试玩测试和诊断功能还会在游戏上线前进行检查。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin可与现有AI工具对接，让创作者测试游戏、生成标题和封面图、添加云存档和排行榜等功能，并将作品直接发布到Kubee。"
+              },
+              {
+                "t": "p",
+                "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unreal Engine 5.9 llega\ncon AI generativa en el editor",
-          "body": "Unreal Engine 5.9 añade Unreal Canvas para arte conceptual, mallas y vídeo en el editor, además de agentes de código.",
-          "mini_headline": "Unreal Engine 5.9 estrena Canvas",
+          "headline": "LightSpeed Studios lanza\nla plataforma de IA Kubee",
+          "body": "LightSpeed Studios lanzó Kubee, una plataforma de IA donde los usuarios crean, publican y remezclan juegos.",
+          "mini_headline": "LightSpeed lanza Kubee",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+                "t": "img",
+                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Unreal Engine 5.9 lleva una parte mayor de tu flujo de trabajo al editor. Automatiza más tareas con el scripting ampliado de Python, trabaja con tu agente de AI preferido a través de Unreal Assistant y Unreal MCP, y genera recursos junto al contenido y las referencias de tu proyecto en Unreal Canvas."
+                "x": "LightSpeed Studios ha lanzado Kubee, una plataforma AI-powered de creación de juegos y juego social que permite a los usuarios crear, publicar y 'remezclar' juegos."
               },
               {
                 "t": "p",
-                "x": "Unreal MCP (Experimental) ahora se inicia automáticamente con el editor y mantiene conectadas las sesiones de los agentes entre reinicios. Los agentes pueden ver capturas del viewport y usar conjuntos de herramientas ampliados para renderizar escenas, perfilar el rendimiento, depurar y probar la jugabilidad y construir niveles."
+                "x": "La plataforma ya está disponible en todo el mundo en la web de escritorio. Las aplicaciones para iOS y Android llegarán más adelante."
               },
               {
                 "t": "p",
-                "x": "Las nuevas funciones de Unreal Assistant, antes Epic Developer Assistant (EDA), permiten trabajar con Claude Code, Codex, Cursor u OpenCode directamente en Unreal Editor."
+                "x": "Kubee combina sus aplicaciones web y móvil con ForgeaX, un motor de juego propio, y con Kubee Plugin. LightSpeed explicó que el objetivo es que los creadores conviertan sus ideas iniciales en juegos jugables sin depender de plantillas rígidas ni tener que pasar de una herramienta a otra."
               },
               {
                 "t": "p",
-                "x": "Genera arte conceptual, imágenes, mallas 3D y vídeo directamente en el editor con Unreal Canvas (Experimental). Empieza con prompts de texto, imágenes de referencia o tus propias escenas, y conecta tus modelos de AI preferidos con tus propias claves de API."
+                "x": "Para los jugadores, los juegos se inician sin descargas aparte. Los usuarios también pueden remezclar títulos publicados cuando sus creadores lo permiten, cambiando reglas o ramas de la historia antes de compartir sus propias versiones."
               },
               {
                 "t": "p",
-                "x": "El nuevo plugin experimental Guided Animation lleva la generación de animación AI-assisted a Sequencer, con NVIDIA Kimodo como primer generador de poses. Esta versión también incorpora la web como plataforma de destino, con WebAssembly y WebGPU."
+                "x": "En el centro de la plataforma está ForgeaX, que usa IA para entender el diseño de juegos y ayudar a los creadores a construir experiencias en más de 100 géneros, entre ellos RPGs de acción, juegos de carreras, arenas multijugador e historias interactivas."
+              },
+              {
+                "t": "p",
+                "x": "Su arquitectura TypeScript-based mantiene editables el código, los entornos y los recursos visuales. Además, pruebas de juego y diagnósticos automatizados revisan los juegos antes de su publicación."
+              },
+              {
+                "t": "p",
+                "x": "Kubee Plugin se conecta con herramientas de IA existentes y permite a los creadores probar juegos, generar títulos y portadas, añadir funciones como el guardado en la nube y las tablas de clasificación, y publicar su trabajo directamente en Kubee."
+              },
+              {
+                "t": "p",
+                "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
               }
             ]
           }
@@ -355,15 +475,15 @@
       }
     },
     {
-      "id": "unity-6-7-lts-neural",
+      "id": "petit-planet-hanbok-npc",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Unity 6.7 LTS\n뉴럴 기술·코딩 에이전트",
-      "body": "Unity 6.7 LTS에 에이전트용 Unity CLI와 신경망 압축이 들어갔다.",
-      "mini_headline": "Unity 6.7 LTS의 뉴럴 기술",
+      "headline": "Petit Planet\nNPC “한복은 중국 옷”",
+      "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
+      "mini_headline": "Petit Planet NPC 한복 오류",
       "tool": "Games",
-      "source": "Unity",
-      "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+      "source": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -371,209 +491,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-            "cap": "Unity 6.7 LTS 출시"
+            "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+            "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
           },
           {
             "t": "p",
-            "x": "Unity 6.7 LTS가 Project Auditor, Surface Cache GI, Neural Texture Compression, Unity CLI를 담고 나왔다. Long-Term Support 릴리스인 6.7은 두 해 동안 정기 버그 수정 패치와 핵심 플랫폼 업데이트를 받는다."
+            "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하다 오류가 난 것으로 보고 개선 작업을 진행 중이라고 밝혔다."
           },
           {
             "t": "p",
-            "x": "Unity 6.7에 새로 생긴 Project Auditor 뷰는 프로젝트에서 Mono-specific 동작에 기대는 부분을 찾아낸다. 2027년 초 나올 Unity 7의 CoreCLR 기반으로 옮기기 전에 손볼 곳도 미리 짚어 준다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-            "cap": "새 Atrio 샘플 장면 속 Surface Cache GI 조명 효과"
+            "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 찍은 스크린숏은 국내 게임 커뮤니티에 금세 퍼졌다."
           },
           {
             "t": "p",
-            "x": "Surface Cache GI는 베이킹이나 라이트맵 UV 작업 없이 폭넓은 하드웨어에서 동적 실시간 간접광을 낸다. 네이티브 NTC는 학습된 모델로 텍스처를 기존 포맷보다 훨씬 작게, 거의 무손실로 압축한다. 런타임 메모리와 다운로드 용량이 그만큼 준다."
+            "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. AI 대화 기능의 다국어 학습과 개선도 이어가고 있다고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "Unity 6.7 LTS는 Unity CLI로 작업 흐름을 자동화하고, 이미 쓰는 도구에서 프로젝트를 연다. 빌드를 자동으로 돌리고 반복 작업은 스크립트로 처리하며, 코딩 에이전트가 Unity 프로젝트 안에서 직접 일하게 할 수도 있다."
+            "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse 집계로 글로벌 사전 등록자는 1000만 명을 넘었다."
+          },
+          {
+            "t": "p",
+            "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란을 겪고 출시 일주일 만에 한국 서비스를 접었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Unity 6.7 LTS brings neural\ntools and coding agents",
-          "body": "Unity 6.7 LTS adds a Unity CLI that lets coding agents work in projects, plus Neural Texture Compression.",
-          "mini_headline": "Unity 6.7 LTS goes neural",
+          "headline": "Petit Planet AI NPC calls\nhanbok Chinese clothing",
+          "body": "HoYoverse is fixing a Petit Planet NPC that called hanbok Chinese clothing, citing an AI interpretation error.",
+          "mini_headline": "Petit Planet NPC hanbok error",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS is now available"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "Planet life simulation game ‘Petit Planet’ © HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS is here with Project Auditor, Surface Cache GI, Neural Texture Compression, and Unity CLI. As a Long-Term Support release, 6.7 comes with two years of regular bug-fix patches and critical platform updates."
+                "x": "HoYoverse's new title 'Petit Planet' has sparked controversy over cultural appropriation after an in-game AI character referred to Hanbok as \"traditional Chinese clothing.\" HoYoverse stated on December 7 that it believes an error occurred while the AI was interpreting the meaning of user questions and is currently working on improvements."
               },
               {
                 "t": "p",
-                "x": "New in Unity 6.7 is a Project Auditor view that identifies areas of your project that rely on Mono-specific behavior and flags what to resolve before moving to Unity 7's CoreCLR foundation, arriving in early 2027."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "Surface Cache GI lighting effects in the new Atrio sample scene"
+                "x": "When a player asked AI character 'Nalo', \"What is Hanbok?\", Nalo replied, \"I've heard of it before,\" and then added, \"Ah, it's traditional Chinese clothing, right?\" Screenshots spread rapidly across domestic gaming communities."
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI brings dynamic, real-time indirect lighting to a wide range of hardware with no baking and no lightmap UV authoring. Native NTC uses a trained model to compress textures far beyond traditional formats at near-lossless quality, cutting runtime memory and shrinking download sizes."
+                "x": "HoYoverse said, \"This issue is presumed to have stemmed from an error as the AI interpreted the linguistic meaning of the user's question, and we are closely investigating the specific root cause.\" It added that it is continuing efforts on multilingual training and enhancements for the AI chat functionality."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS utilizes the Unity CLI to automate your workflows and open your project to the tools you already work in. Automate builds, script repetitive tasks, and let coding agents operate directly in your Unity project."
+                "x": "'Petit Planet' is a life simulation game launched globally by HoYoverse on December 4 across PC, iOS, and Android. According to HoYoverse, global pre-registrations surpassed 10 million players."
+              },
+              {
+                "t": "p",
+                "x": "In 2020, Papergames' 'Shining Nikki' ended Korean service one week after launch following a similar Hanbok dispute."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Unity 6.7 LTS\n뉴럴 기술·코딩 에이전트",
-          "body": "Unity 6.7 LTS에 에이전트용 Unity CLI와 신경망 압축이 들어갔다.",
-          "mini_headline": "Unity 6.7 LTS의 뉴럴 기술",
+          "headline": "Petit Planet\nNPC “한복은 중국 옷”",
+          "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
+          "mini_headline": "Petit Planet NPC 한복 오류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS 출시"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS가 Project Auditor, Surface Cache GI, Neural Texture Compression, Unity CLI를 담고 나왔다. Long-Term Support 릴리스인 6.7은 두 해 동안 정기 버그 수정 패치와 핵심 플랫폼 업데이트를 받는다."
+                "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하다 오류가 난 것으로 보고 개선 작업을 진행 중이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7에 새로 생긴 Project Auditor 뷰는 프로젝트에서 Mono-specific 동작에 기대는 부분을 찾아낸다. 2027년 초 나올 Unity 7의 CoreCLR 기반으로 옮기기 전에 손볼 곳도 미리 짚어 준다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "새 Atrio 샘플 장면 속 Surface Cache GI 조명 효과"
+                "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 찍은 스크린숏은 국내 게임 커뮤니티에 금세 퍼졌다."
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI는 베이킹이나 라이트맵 UV 작업 없이 폭넓은 하드웨어에서 동적 실시간 간접광을 낸다. 네이티브 NTC는 학습된 모델로 텍스처를 기존 포맷보다 훨씬 작게, 거의 무손실로 압축한다. 런타임 메모리와 다운로드 용량이 그만큼 준다."
+                "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. AI 대화 기능의 다국어 학습과 개선도 이어가고 있다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS는 Unity CLI로 작업 흐름을 자동화하고, 이미 쓰는 도구에서 프로젝트를 연다. 빌드를 자동으로 돌리고 반복 작업은 스크립트로 처리하며, 코딩 에이전트가 Unity 프로젝트 안에서 직접 일하게 할 수도 있다."
+                "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse 집계로 글로벌 사전 등록자는 1000만 명을 넘었다."
+              },
+              {
+                "t": "p",
+                "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란을 겪고 출시 일주일 만에 한국 서비스를 접었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity 6.7 LTS\nニューラル技術とエージェント",
-          "body": "Unity 6.7 LTSがエージェント向けUnity CLIとニューラル圧縮を加えた。",
-          "mini_headline": "Unity 6.7 LTSがニューラル化",
+          "headline": "Petit Planet\nAI NPC「韓服は中国服」",
+          "body": "HoYoverseは、韓服を中国服と呼んだNPCをAIの解釈ミスとして修正中だ。",
+          "mini_headline": "Petit Planet NPCの韓服誤り",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTSが提供開始"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "惑星ライフシミュレーションゲーム『Petit Planet』© HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTSが、Project Auditor、Surface Cache GI、Neural Texture Compression、Unity CLIを携えて登場した。Long-Term Supportリリースとして、6.7には二年間の定期的なバグ修正パッチと重要なプラットフォーム更新が提供される。"
+                "x": "HoYoverseの新作『Petit Planet』で、ゲーム内のAIキャラクターが韓服(Hanbok)を「中国の伝統衣装」と表現し、文化の盗用をめぐる論争が起きた。HoYoverseは12月7日、AIがユーザーの質問の意味を解釈する過程で誤りが生じたとみており、現在改善に取り組んでいると明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7の新機能であるProject Auditorビューは、プロジェクト内でMono-specificな挙動に依存する箇所を特定し、2027年初頭に登場するUnity 7のCoreCLR基盤へ移行する前に解決すべき点を示す。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "新しいAtrioサンプルシーンでのSurface Cache GIによるライティング効果"
+                "x": "プレイヤーがAIキャラクター「Nalo」に「韓服って何?」と尋ねると、Naloは「聞いたことがある」と答えた後、「ああ、中国の伝統衣装だよね?」と付け加えた。このスクリーンショットは国内のゲームコミュニティで急速に拡散した。"
               },
               {
                 "t": "p",
-                "x": "Surface Cache GIは、ベイクもライトマップUVの作成も不要で、幅広いハードウェアに動的なリアルタイム間接光をもたらす。ネイティブのNTCは学習済みモデルを使い、従来フォーマットをはるかに超える圧縮率でテクスチャをほぼロスレスの品質のまま圧縮し、ランタイムメモリとダウンロードサイズを削減する。"
+                "x": "HoYoverseは「本件は、AIがユーザーの質問の言語的な意味を解釈する際に生じた誤りが原因と推定され、具体的な根本原因を詳しく調査している」と説明した。AIチャット機能の多言語学習と改善にも引き続き取り組むとしている。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTSはUnity CLIを活用してワークフローを自動化し、普段使っているツールにプロジェクトを開く。ビルドの自動化や反復作業のスクリプト化に加え、コーディングエージェントをUnityプロジェクト内で直接動かせる。"
+                "x": "『Petit Planet』は、HoYoverseが12月4日にPC、iOS、Android向けにグローバルリリースしたライフシミュレーションゲームだ。HoYoverseによると、グローバルの事前登録者数は1000万人を超えた。"
+              },
+              {
+                "t": "p",
+                "x": "2020年には、Papergamesの『Shining Nikki』が同様の韓服をめぐる論争を受け、リリースから一週間で韓国でのサービスを終了している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity 6.7 LTS\n引入神经技术与编程智能体",
-          "body": "Unity 6.7 LTS新增供编程智能体使用的Unity CLI，并加入神经纹理压缩。",
-          "mini_headline": "Unity 6.7 LTS走向神经网络",
+          "headline": "Petit Planet\nAI NPC称韩服为中国服饰",
+          "body": "HoYoverse称系AI解读出错，正修复将韩服称为中国服饰的NPC。",
+          "mini_headline": "Petit Planet NPC韩服错误",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS现已推出"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "星球生活模拟游戏《Petit Planet》© HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS正式推出，带来Project Auditor、Surface Cache GI、Neural Texture Compression和Unity CLI。作为Long-Term Support版本，6.7将提供为期两年的定期错误修复补丁和关键平台更新。"
+                "x": "HoYoverse新作《Petit Planet》中的AI角色将韩服（Hanbok）称为“中国传统服饰”，引发文化挪用争议。HoYoverse于12月7日表示，认为是AI在解读用户问题含义时出现了错误，目前正在进行改进。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7新增Project Auditor视图，可找出项目中依赖Mono-specific行为的部分，并标出在迁移到将于2027年初推出的Unity 7 CoreCLR基础之前需要解决的问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "新Atrio示例场景中的Surface Cache GI光照效果"
+                "x": "一名玩家向AI角色“Nalo”提问“韩服是什么？”，Nalo回答“我以前听说过”，随后又补充道“啊，是中国传统服饰吧？”相关截图在国内游戏社区迅速传播。"
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI无需烘焙、无需制作光照贴图UV，即可在多种硬件上实现动态实时间接光照。原生NTC使用训练好的模型压缩纹理，压缩程度远超传统格式，同时保持近乎无损的画质，从而降低运行时内存并缩小下载体积。"
+                "x": "HoYoverse表示：“推测该问题源于AI在解读用户问题的语言含义时出现错误，我们正在仔细调查具体的根本原因。”公司还称，将继续推进AI聊天功能的多语言训练和优化。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS借助Unity CLI自动化工作流程，并让项目对接你已在使用的工具。你可以自动化构建、用脚本处理重复任务，并让编程智能体直接在Unity项目中操作。"
+                "x": "《Petit Planet》是HoYoverse于12月4日在PC、iOS和Android平台全球上线的生活模拟游戏。据HoYoverse介绍，全球预约人数已突破1000万。"
+              },
+              {
+                "t": "p",
+                "x": "2020年，Papergames的《Shining Nikki》也曾因类似的韩服争议，在上线一周后终止了韩国服务。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity 6.7 LTS trae herramientas\nneuronales y agentes de código",
-          "body": "Unity 6.7 LTS añade Unity CLI, que permite a agentes de código trabajar en proyectos, y Neural Texture Compression.",
-          "mini_headline": "Unity 6.7 LTS apuesta por lo neuronal",
+          "headline": "Un NPC con IA de Petit Planet\nllama ropa china al hanbok",
+          "body": "HoYoverse corrige un NPC de Petit Planet que llamó ropa china al hanbok; alega un error de interpretación de la IA.",
+          "mini_headline": "Error del NPC de Petit Planet con el hanbok",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS ya está disponible"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "Juego de simulación de vida planetaria ‘Petit Planet’ © HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Llega Unity 6.7 LTS con Project Auditor, Surface Cache GI, Neural Texture Compression y Unity CLI. Como versión Long-Term Support, 6.7 incluye dos años de parches periódicos de corrección de errores y actualizaciones críticas de plataforma."
+                "x": "El nuevo título de HoYoverse, 'Petit Planet', ha desatado una polémica por apropiación cultural después de que un personaje de IA del juego se refiriera al Hanbok como “ropa tradicional china”. HoYoverse declaró el 7 de diciembre que cree que se produjo un error mientras la IA interpretaba el significado de las preguntas de los usuarios y que ya trabaja en mejoras."
               },
               {
                 "t": "p",
-                "x": "Una novedad de Unity 6.7 es la vista Project Auditor, que identifica las partes del proyecto que dependen de comportamiento Mono-specific y señala qué resolver antes de pasar a la base CoreCLR de Unity 7, que llegará a inicios de 2027."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "Efectos de iluminación de Surface Cache GI en la nueva escena de ejemplo Atrio"
+                "x": "Cuando un jugador preguntó al personaje de IA 'Nalo' “¿Qué es el Hanbok?”, Nalo respondió “He oído hablar de él” y luego añadió: “Ah, es ropa tradicional china, ¿verdad?”. Las capturas de pantalla se difundieron rápidamente en las comunidades de videojuegos del país."
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI ofrece iluminación indirecta dinámica en tiempo real en una amplia gama de hardware, sin bakeado ni creación de UV de lightmaps. NTC nativo usa un modelo entrenado para comprimir texturas mucho más que los formatos tradicionales con una calidad casi sin pérdidas, lo que reduce la memoria en tiempo de ejecución y el tamaño de las descargas."
+                "x": "HoYoverse afirmó: “Se presume que este problema se debió a un error de la IA al interpretar el significado lingüístico de la pregunta del usuario, y estamos investigando a fondo la causa concreta”. Añadió que sigue trabajando en el entrenamiento multilingüe y en mejoras de la función de chat con IA."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS usa Unity CLI para automatizar tus flujos de trabajo y abrir tu proyecto a las herramientas que ya utilizas. Automatiza compilaciones, crea scripts para tareas repetitivas y deja que los agentes de código trabajen directamente en tu proyecto de Unity."
+                "x": "'Petit Planet' es un juego de simulación de vida que HoYoverse lanzó a nivel mundial el 4 de diciembre en PC, iOS y Android. Según HoYoverse, los prerregistros globales superaron los 10 millones de jugadores."
+              },
+              {
+                "t": "p",
+                "x": "En 2020, 'Shining Nikki', de Papergames, cerró su servicio en Corea una semana después de su lanzamiento tras una polémica similar sobre el Hanbok."
               }
             ]
           }
@@ -581,145 +695,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Unity 6.7 LTS\n뉴럴 기술·코딩 에이전트",
-          "body": "Unity 6.7 LTS가 에이전트용 Unity CLI와 신경망 압축을 더했다.",
-          "mini_headline": "Unity 6.7 LTS의 뉴럴 기술",
+          "headline": "Petit Planet\nNPC “한복은 중국 옷”",
+          "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
+          "mini_headline": "Petit Planet NPC 한복 오류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS 출시"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS가 Project Auditor, Surface Cache GI, Neural Texture Compression, Unity CLI와 함께 나왔다. Long-Term Support 릴리스인 6.7은 두 해 동안 정기 버그 수정 패치와 핵심 플랫폼 업데이트를 제공한다."
+                "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하는 과정에서 오류가 생긴 것으로 보고 현재 개선 작업을 진행 중이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7에 새로 들어간 Project Auditor 뷰는 프로젝트에서 Mono-specific 동작에 의존하는 부분을 찾아내고, 2027년 초 도입되는 Unity 7의 CoreCLR 기반으로 옮기기 전에 해결할 점을 짚어 준다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "새 Atrio 샘플 장면 속 Surface Cache GI 조명 효과"
+                "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 담은 스크린숏은 국내 게임 커뮤니티로 빠르게 퍼졌다."
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI는 베이킹이나 라이트맵 UV 작성 없이 폭넓은 하드웨어에서 동적 실시간 간접광을 구현한다. 네이티브 NTC는 학습된 모델로 텍스처를 기존 포맷보다 훨씬 작게, 거의 무손실 품질로 압축해 런타임 메모리와 다운로드 용량을 줄인다."
+                "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. 또 AI 대화 기능의 다국어 학습과 개선 작업을 계속하고 있다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS는 Unity CLI로 작업 흐름을 자동화하고, 이미 쓰는 도구에 프로젝트를 연다. 빌드를 자동화하고 반복 작업을 스크립트로 처리하며, 코딩 에이전트가 Unity 프로젝트 안에서 직접 작업하게 할 수 있다."
+                "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse에 따르면 글로벌 사전 등록자는 1000만 명을 넘었다."
+              },
+              {
+                "t": "p",
+                "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란 끝에 출시 일주일 만에 한국 서비스를 종료했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Unity 6.7 LTS\nニューラル技術とエージェント",
-          "body": "Unity 6.7 LTSがエージェント向けUnity CLIとニューラル圧縮を加えた。",
-          "mini_headline": "Unity 6.7 LTSがニューラル化",
+          "headline": "Petit Planet\nAI NPC「韓服は中国服」",
+          "body": "HoYoverseは、韓服を中国服と呼んだNPCをAIの解釈ミスとして修正中だ。",
+          "mini_headline": "Petit Planet NPCの韓服誤り",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTSが提供開始"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "惑星ライフシミュレーションゲーム『Petit Planet』© HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTSが、Project Auditor、Surface Cache GI、Neural Texture Compression、Unity CLIを携えて登場した。Long-Term Supportリリースとして、6.7には二年間の定期的なバグ修正パッチと重要なプラットフォーム更新が提供される。"
+                "x": "HoYoverseの新作『Petit Planet』で、ゲーム内のAIキャラクターが韓服(Hanbok)を「中国の伝統衣装」と表現し、文化の盗用をめぐる論争が起きた。HoYoverseは12月7日、AIがユーザーの質問の意味を解釈する過程で誤りが生じたとみており、現在改善に取り組んでいると明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7の新機能であるProject Auditorビューは、プロジェクト内でMono-specificな挙動に依存する箇所を特定し、2027年初頭に登場するUnity 7のCoreCLR基盤へ移行する前に解決すべき点を示す。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "新しいAtrioサンプルシーンでのSurface Cache GIによるライティング効果"
+                "x": "プレイヤーがAIキャラクター「Nalo」に「韓服って何?」と尋ねると、Naloは「聞いたことがある」と答えた後、「ああ、中国の伝統衣装だよね?」と付け加えた。このスクリーンショットは国内のゲームコミュニティで急速に拡散した。"
               },
               {
                 "t": "p",
-                "x": "Surface Cache GIは、ベイクもライトマップUVの作成も不要で、幅広いハードウェアに動的なリアルタイム間接光をもたらす。ネイティブのNTCは学習済みモデルを使い、従来フォーマットをはるかに超える圧縮率でテクスチャをほぼロスレスの品質のまま圧縮し、ランタイムメモリとダウンロードサイズを削減する。"
+                "x": "HoYoverseは「本件は、AIがユーザーの質問の言語的な意味を解釈する際に生じた誤りが原因と推定され、具体的な根本原因を詳しく調査している」と説明した。AIチャット機能の多言語学習と改善にも引き続き取り組むとしている。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTSはUnity CLIを活用してワークフローを自動化し、普段使っているツールにプロジェクトを開く。ビルドの自動化や反復作業のスクリプト化に加え、コーディングエージェントをUnityプロジェクト内で直接動かせる。"
+                "x": "『Petit Planet』は、HoYoverseが12月4日にPC、iOS、Android向けにグローバルリリースしたライフシミュレーションゲームだ。HoYoverseによると、グローバルの事前登録者数は1000万人を超えた。"
+              },
+              {
+                "t": "p",
+                "x": "2020年には、Papergamesの『Shining Nikki』が同様の韓服をめぐる論争を受け、リリースから一週間で韓国でのサービスを終了している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Unity 6.7 LTS\n引入神经技术与编程智能体",
-          "body": "Unity 6.7 LTS新增供编程智能体使用的Unity CLI，并加入神经纹理压缩。",
-          "mini_headline": "Unity 6.7 LTS走向神经网络",
+          "headline": "Petit Planet\nAI NPC称韩服为中国服饰",
+          "body": "HoYoverse称系AI解读出错，正修复将韩服称为中国服饰的NPC。",
+          "mini_headline": "Petit Planet NPC韩服错误",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS现已推出"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "星球生活模拟游戏《Petit Planet》© HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS正式推出，带来Project Auditor、Surface Cache GI、Neural Texture Compression和Unity CLI。作为Long-Term Support版本，6.7将提供为期两年的定期错误修复补丁和关键平台更新。"
+                "x": "HoYoverse新作《Petit Planet》中的AI角色将韩服（Hanbok）称为“中国传统服饰”，引发文化挪用争议。HoYoverse于12月7日表示，认为是AI在解读用户问题含义时出现了错误，目前正在进行改进。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7新增Project Auditor视图，可找出项目中依赖Mono-specific行为的部分，并标出在迁移到将于2027年初推出的Unity 7 CoreCLR基础之前需要解决的问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "新Atrio示例场景中的Surface Cache GI光照效果"
+                "x": "一名玩家向AI角色“Nalo”提问“韩服是什么？”，Nalo回答“我以前听说过”，随后又补充道“啊，是中国传统服饰吧？”相关截图在国内游戏社区迅速传播。"
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI无需烘焙、无需制作光照贴图UV，即可在多种硬件上实现动态实时间接光照。原生NTC使用训练好的模型压缩纹理，压缩程度远超传统格式，同时保持近乎无损的画质，从而降低运行时内存并缩小下载体积。"
+                "x": "HoYoverse表示：“推测该问题源于AI在解读用户问题的语言含义时出现错误，我们正在仔细调查具体的根本原因。”公司还称，将继续推进AI聊天功能的多语言训练和优化。"
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS借助Unity CLI自动化工作流程，并让项目对接你已在使用的工具。你可以自动化构建、用脚本处理重复任务，并让编程智能体直接在Unity项目中操作。"
+                "x": "《Petit Planet》是HoYoverse于12月4日在PC、iOS和Android平台全球上线的生活模拟游戏。据HoYoverse介绍，全球预约人数已突破1000万。"
+              },
+              {
+                "t": "p",
+                "x": "2020年，Papergames的《Shining Nikki》也曾因类似的韩服争议，在上线一周后终止了韩国服务。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Unity 6.7 LTS trae herramientas\nneuronales y agentes de código",
-          "body": "Unity 6.7 LTS añade Unity CLI, que permite a agentes de código trabajar en proyectos, y Neural Texture Compression.",
-          "mini_headline": "Unity 6.7 LTS apuesta por lo neuronal",
+          "headline": "Un NPC con IA de Petit Planet\nllama ropa china al hanbok",
+          "body": "HoYoverse corrige un NPC de Petit Planet que llamó ropa china al hanbok; alega un error de interpretación de la IA.",
+          "mini_headline": "Error del NPC de Petit Planet con el hanbok",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
-                "cap": "Unity 6.7 LTS ya está disponible"
+                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+                "cap": "Juego de simulación de vida planetaria ‘Petit Planet’ © HoYoverse"
               },
               {
                 "t": "p",
-                "x": "Llega Unity 6.7 LTS con Project Auditor, Surface Cache GI, Neural Texture Compression y Unity CLI. Como versión Long-Term Support, 6.7 incluye dos años de parches periódicos de corrección de errores y actualizaciones críticas de plataforma."
+                "x": "El nuevo título de HoYoverse, 'Petit Planet', ha desatado una polémica por apropiación cultural después de que un personaje de IA del juego se refiriera al Hanbok como “ropa tradicional china”. HoYoverse declaró el 7 de diciembre que cree que se produjo un error mientras la IA interpretaba el significado de las preguntas de los usuarios y que ya trabaja en mejoras."
               },
               {
                 "t": "p",
-                "x": "Una novedad de Unity 6.7 es la vista Project Auditor, que identifica las partes del proyecto que dependen de comportamiento Mono-specific y señala qué resolver antes de pasar a la base CoreCLR de Unity 7, que llegará a inicios de 2027."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/fuvbjjlp/production/4c9559f0940a7f71ed8b8ea502b73b3174a9fb74-3840x2160.png",
-                "cap": "Efectos de iluminación de Surface Cache GI en la nueva escena de ejemplo Atrio"
+                "x": "Cuando un jugador preguntó al personaje de IA 'Nalo' “¿Qué es el Hanbok?”, Nalo respondió “He oído hablar de él” y luego añadió: “Ah, es ropa tradicional china, ¿verdad?”. Las capturas de pantalla se difundieron rápidamente en las comunidades de videojuegos del país."
               },
               {
                 "t": "p",
-                "x": "Surface Cache GI ofrece iluminación indirecta dinámica en tiempo real en una amplia gama de hardware, sin bakeado ni creación de UV de lightmaps. NTC nativo usa un modelo entrenado para comprimir texturas mucho más que los formatos tradicionales con una calidad casi sin pérdidas, lo que reduce la memoria en tiempo de ejecución y el tamaño de las descargas."
+                "x": "HoYoverse afirmó: “Se presume que este problema se debió a un error de la IA al interpretar el significado lingüístico de la pregunta del usuario, y estamos investigando a fondo la causa concreta”. Añadió que sigue trabajando en el entrenamiento multilingüe y en mejoras de la función de chat con IA."
               },
               {
                 "t": "p",
-                "x": "Unity 6.7 LTS usa Unity CLI para automatizar tus flujos de trabajo y abrir tu proyecto a las herramientas que ya utilizas. Automatiza compilaciones, crea scripts para tareas repetitivas y deja que los agentes de código trabajen directamente en tu proyecto de Unity."
+                "x": "'Petit Planet' es un juego de simulación de vida que HoYoverse lanzó a nivel mundial el 4 de diciembre en PC, iOS y Android. Según HoYoverse, los prerregistros globales superaron los 10 millones de jugadores."
+              },
+              {
+                "t": "p",
+                "x": "En 2020, 'Shining Nikki', de Papergames, cerró su servicio en Corea una semana después de su lanzamiento tras una polémica similar sobre el Hanbok."
               }
             ]
           }
@@ -727,15 +837,15 @@
       }
     },
     {
-      "id": "directx-compute-graph-compiler",
+      "id": "dream-cubed-minecraft-worlds",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DirectX 12로 기존\nGPUs AI 성능 높인다",
-      "body": "Microsoft DXCGC가 2027년 초 오픈소스로 GPUs AI를 가속한다.",
-      "mini_headline": "DirectX, AI 속도 겨냥",
+      "headline": "Dream-Cubed,\nMinecraft 맵 생성",
+      "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
+      "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
@@ -743,209 +853,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+            "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "Microsoft 엔지니어들에 따르면 최신 프로세서에 갈수록 강력한 AI 가속 전용 하드웨어가 실리는데도, AI 워크로드는 기대되는 이론 처리량의 5–10%밖에 못 내는 경우가 많다. 가장 큰 걸림돌 중 하나가 메모리다."
+            "x": "New York University와 일본 AI 연구소 Sakana AI 연구진이 Dream-Cubed를 개발했다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 학습에는 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 뽑은 수십억 개의 큐브와 블록을 썼다."
           },
           {
             "t": "p",
-            "x": "Microsoft는 이 문제를 풀려고 AI 워크로드를 하부 하드웨어에 맞춰 자동 최적화하는 DirectX Compute Graph Compiler (DXCGC)를 개발 중이다. 여러 연산을 하나로 묶어 불필요한 메모리 전송을 줄이는 방식이다. Microsoft는 AMD, NVIDIA, Intel, Qualcomm과 함께 Windows AI 가속의 공통 기반을 다지고 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-            "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 덕을 볼 수 있다. Image credit: Microsoft."
+            "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
           },
           {
             "t": "p",
-            "x": "DXCGC는 2026년 9월부터 일부 게임 파트너와 비공개 프리뷰로 돌아가고 있다. 회사는 공개 프리뷰와 오픈소스 공개를 모두 2027년 초로 잡았다. PC 게이머라면 고급 조명과 이미지 재구성, 그 밖의 뉴럴 렌더링 기법까지 아우르는 더 효율적인 AI-powered 그래픽을 기대할 만하다."
+            "x": "연구진은 상호작용형 3D 환경용 생성형 AI가 그동안 별로 주목받지 못했다고 말한다. Minecraft를 고른 건 역대 가장 많이 팔린 비디오 게임인 데다 이용자 모드와 맵 제작이 쉬워서다. Dream-Cubed는 사실적이면서도 완전히 편집하고 플레이할 수 있는 Minecraft 지형, 건물, 맵을 새로 만들어 낸다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지까지 나온다."
           },
           {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-            "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 혜택을 볼 수 있다. Image credit: Microsoft."
+            "t": "p",
+            "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰되 단어 대신 큐브를 예측한다. 학습 목표에서 덤으로 따라오는 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "게이머와 모더가 자기만의 맵과 세계를 더 잘, 더 빨리 만드는 도구가 될 수도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Microsoft aims DirectX 12\nat more AI from existing GPUs",
-          "body": "Microsoft's DirectX Compute Graph Compiler, due as open source in early 2027, targets more AI speed on existing GPUs.",
-          "mini_headline": "DirectX targets AI speed",
+          "headline": "Dream-Cubed builds Minecraft\nworlds block by block",
+          "body": "NYU and Sakana AI's Dream-Cubed models, trained on billions of cubes, generate editable Minecraft worlds.",
+          "mini_headline": "Dream-Cubed builds Minecraft worlds",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoft's engineers explained that AI workloads can often achieve just 5–10% of their expected theoretical throughput, despite modern processors packing increasingly powerful dedicated AI acceleration hardware. One of the biggest culprits is memory."
+                "x": "Researchers from New York University and Japanese AI lab Sakana AI have built Dream-Cubed, officially described as “a new large-scale dataset and family of generative models for generating Minecraft worlds at block resolution.” It has been trained on billions of cubes and blocks from both player-authored (with permission) and procedurally generated maps."
               },
               {
                 "t": "p",
-                "x": "To address this, Microsoft is developing the DirectX Compute Graph Compiler (DXCGC), a technology designed to automatically optimize AI workloads for the underlying hardware. It can combine multiple calculations to reduce unnecessary memory transfers. Microsoft is working alongside AMD, NVIDIA, Intel, and Qualcomm to establish a common foundation for AI acceleration on Windows."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compiler flow. Image credit: AMD GPUOpen."
+                "x": "Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes will be presented as a spotlight at NeurIPS2026 in Sydney on Dec 9."
               },
               {
                 "t": "p",
-                "x": "DXCGC has been in private preview with select gaming partners since September 2026. The company is now targeting early 2027 for both its public preview and open-source release. For PC gamers, this could translate into more efficient AI-powered graphics, including advanced lighting, image reconstruction, and other neural rendering techniques."
+                "x": "The researchers say little attention has been paid to generative AI for interactive 3D environments. Minecraft was chosen because it is the best-selling video game of all time and facilitates user mods and maps. Dream-Cubed can create new Minecraft landscapes, buildings, and maps that look realistic and are fully editable and playable, including winding rivers, snow-capped mountains, cave systems, and structured settlements."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "Neural denoising, AI-powered upscaling, and even water simulations could benefit. Image credit: Microsoft."
+                "t": "p",
+                "x": "It relies on the same transformer architecture behind LLM technology, but predicts cubes instead of words. Its output supports inpainting, outpainting, and user-defined block-conditioned generation as a free byproduct of the training objective."
+              },
+              {
+                "t": "p",
+                "x": "The work could also give gamers and modders better, faster tools to make their own maps and worlds."
               }
             ]
           }
         },
         "ko": {
-          "headline": "DirectX 12로 기존\nGPUs AI 성능 높인다",
-          "body": "Microsoft DXCGC가 2027년 초 오픈소스로 GPUs AI를 가속한다.",
-          "mini_headline": "DirectX, AI 속도 겨냥",
+          "headline": "Dream-Cubed,\nMinecraft 맵 생성",
+          "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
+          "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoft 엔지니어들에 따르면 최신 프로세서에 갈수록 강력한 AI 가속 전용 하드웨어가 실리는데도, AI 워크로드는 기대되는 이론 처리량의 5–10%밖에 못 내는 경우가 많다. 가장 큰 걸림돌 중 하나가 메모리다."
+                "x": "New York University와 일본 AI 연구소 Sakana AI 연구진이 Dream-Cubed를 개발했다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 학습에는 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 뽑은 수십억 개의 큐브와 블록을 썼다."
               },
               {
                 "t": "p",
-                "x": "Microsoft는 이 문제를 풀려고 AI 워크로드를 하부 하드웨어에 맞춰 자동 최적화하는 DirectX Compute Graph Compiler (DXCGC)를 개발 중이다. 여러 연산을 하나로 묶어 불필요한 메모리 전송을 줄이는 방식이다. Microsoft는 AMD, NVIDIA, Intel, Qualcomm과 함께 Windows AI 가속의 공통 기반을 다지고 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 덕을 볼 수 있다. Image credit: Microsoft."
+                "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
               },
               {
                 "t": "p",
-                "x": "DXCGC는 2026년 9월부터 일부 게임 파트너와 비공개 프리뷰로 돌아가고 있다. 회사는 공개 프리뷰와 오픈소스 공개를 모두 2027년 초로 잡았다. PC 게이머라면 고급 조명과 이미지 재구성, 그 밖의 뉴럴 렌더링 기법까지 아우르는 더 효율적인 AI-powered 그래픽을 기대할 만하다."
+                "x": "연구진은 상호작용형 3D 환경용 생성형 AI가 그동안 별로 주목받지 못했다고 말한다. Minecraft를 고른 건 역대 가장 많이 팔린 비디오 게임인 데다 이용자 모드와 맵 제작이 쉬워서다. Dream-Cubed는 사실적이면서도 완전히 편집하고 플레이할 수 있는 Minecraft 지형, 건물, 맵을 새로 만들어 낸다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지까지 나온다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 혜택을 볼 수 있다. Image credit: Microsoft."
+                "t": "p",
+                "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰되 단어 대신 큐브를 예측한다. 학습 목표에서 덤으로 따라오는 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "게이머와 모더가 자기만의 맵과 세계를 더 잘, 더 빨리 만드는 도구가 될 수도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DirectX 12で既存\nGPUsのAI性能を引き出す",
-          "body": "MicrosoftのDXCGCは2027年初頭に公開予定で、既存GPUsのAIを速める。",
-          "mini_headline": "DirectXがAI高速化を狙う",
+          "headline": "Dream-Cubed、\nMinecraft世界を生成",
+          "body": "NYUとSakana AIのDream-Cubedは、Minecraft世界を生成する。",
+          "mini_headline": "Dream-Cubed、Minecraft世界を生成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoftのエンジニアによれば、最新のプロセッサーがますます強力なAI専用アクセラレーションハードウェアを搭載しているにもかかわらず、AIワークロードは想定される理論スループットの5–10%しか出せないことが多い。最大の原因の一つはメモリだという。"
+                "x": "New York Universityと日本のAI研究所Sakana AIの研究者らが、Dream-Cubedを開発した。公式には「ブロック解像度でMinecraftの世界を生成するための、新たな大規模データセットと生成モデル群」と説明されている。プレイヤーが作成したマップ(許可を得たもの)と手続き的に生成されたマップの両方から、数十億のキューブとブロックで学習した。"
               },
               {
                 "t": "p",
-                "x": "これに対処するため、MicrosoftはAIワークロードを基盤となるハードウェア向けに自動で最適化する技術、DirectX Compute Graph Compiler (DXCGC)を開発している。複数の計算をまとめ、不要なメモリ転送を減らせる。MicrosoftはAMD、NVIDIA、Intel、Qualcommと協力し、Windows上のAIアクセラレーションの共通基盤づくりを進めている。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compilerのフロー。Image credit: AMD GPUOpen."
+                "x": "論文「Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes」は、12月9日にシドニーで開かれるNeurIPS2026でスポットライト発表される。"
               },
               {
                 "t": "p",
-                "x": "DXCGCは2026年9月から一部のゲームパートナー向けにプライベートプレビューとして提供されてきた。同社は現在、パブリックプレビューとオープンソース公開をいずれも2027年初頭に予定している。PCゲーマーにとっては、高度なライティングや画像再構成などのニューラルレンダリング技術を含む、より効率的なAI-poweredグラフィックスにつながる可能性がある。"
+                "x": "研究者らによると、インタラクティブな3D環境向けの生成AIにはこれまであまり注目が集まってこなかった。Minecraftを選んだのは、史上最も売れたビデオゲームであり、ユーザーによるモッドやマップの制作が容易だからだ。Dream-Cubedは、リアルな見た目で完全に編集・プレイ可能な新しいMinecraftの地形、建物、マップを作り出せる。曲がりくねった川、雪をかぶった山、洞窟網、整った集落も含まれる。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "ニューラルデノイズ、AI-poweredアップスケーリング、さらには水のシミュレーションも恩恵を受けうる。Image credit: Microsoft."
+                "t": "p",
+                "x": "LLM技術を支えるのと同じトランスフォーマーアーキテクチャを用いるが、単語ではなくキューブを予測する。学習目標の副産物として、インペインティング、アウトペインティング、ユーザー指定のブロックを条件とした生成も追加コストなしで扱える。"
+              },
+              {
+                "t": "p",
+                "x": "この研究は、ゲーマーやモッダーが独自のマップや世界を作るための、より優れた高速なツールにつながる可能性もある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DirectX 12挖掘\n现有GPUs的AI潜力",
-          "body": "Microsoft的DXCGC将于2027年初开源，旨在提升现有GPUs的AI速度。",
-          "mini_headline": "DirectX瞄准AI速度",
+          "headline": "Dream-Cubed逐块\n构建Minecraft世界",
+          "body": "NYU与Sakana AI的Dream-Cubed可生成可编辑的Minecraft世界。",
+          "mini_headline": "Dream-Cubed构建Minecraft世界",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoft的工程师解释说，尽管现代处理器搭载的专用AI加速硬件越来越强，AI工作负载往往只能达到预期理论吞吐量的5–10%。最大的症结之一是内存。"
+                "x": "New York University与日本AI实验室Sakana AI的研究人员打造了Dream-Cubed，官方将其描述为“一个用于以方块分辨率生成Minecraft世界的全新大规模数据集和生成模型系列”。它的训练数据是数十亿个立方体和方块，来自玩家创作的地图（已获许可）和程序化生成的地图。"
               },
               {
                 "t": "p",
-                "x": "为解决这一问题，Microsoft正在开发DirectX Compute Graph Compiler (DXCGC)，这项技术旨在针对底层硬件自动优化AI工作负载。它可以合并多项计算，减少不必要的内存传输。Microsoft正与AMD、NVIDIA、Intel和Qualcomm合作，为Windows上的AI加速建立共同基础。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compiler流程。Image credit: AMD GPUOpen."
+                "x": "论文《Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes》将于12月9日在悉尼举行的NeurIPS2026上作为亮点论文进行展示。"
               },
               {
                 "t": "p",
-                "x": "自2026年9月起，DXCGC已面向部分游戏合作伙伴开放私有预览。公司目前计划在2027年初同时推出公开预览和开源版本。对PC玩家而言，这可能带来更高效的AI-powered图形，包括高级光照、图像重建以及其他神经渲染技术。"
+                "x": "研究人员表示，面向交互式3D环境的生成式AI此前很少受到关注。之所以选择Minecraft，是因为它是有史以来最畅销的电子游戏，并且便于用户制作模组和地图。Dream-Cubed可以创建外观逼真、完全可编辑且可游玩的全新Minecraft地形、建筑和地图，包括蜿蜒的河流、白雪覆盖的山峰、洞穴系统和规整的聚落。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "神经降噪、AI-powered超分辨率，甚至水体模拟都可能受益。Image credit: Microsoft."
+                "t": "p",
+                "x": "它采用与LLM技术相同的Transformer架构，但预测的是方块而非词语。作为训练目标的附带产物，其输出无需额外代价即可支持内补绘制、外扩绘制以及用户自定义的方块条件生成。"
+              },
+              {
+                "t": "p",
+                "x": "这项研究也可能为玩家和模组作者提供更好、更快的工具，用来制作自己的地图和世界。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Microsoft orienta DirectX 12\na más AI en GPUs existentes",
-          "body": "Microsoft liberará a inicios de 2027 su DirectX Compute Graph Compiler, que busca acelerar la AI en GPUs existentes.",
-          "mini_headline": "DirectX apunta a la velocidad de AI",
+          "headline": "Dream-Cubed construye mundos de\nMinecraft bloque a bloque",
+          "body": "Dream-Cubed, de NYU y Sakana AI, entrenado con miles de millones de cubos, genera mundos editables de Minecraft.",
+          "mini_headline": "Dream-Cubed construye mundos de Minecraft",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Los ingenieros de Microsoft explicaron que las cargas de trabajo de AI a menudo solo alcanzan el 5–10% de su rendimiento teórico esperado, pese a que los procesadores modernos incluyen hardware dedicado de aceleración de AI cada vez más potente. Uno de los mayores culpables es la memoria."
+                "x": "Investigadores de la New York University y del laboratorio japonés de IA Sakana AI han creado Dream-Cubed, descrito oficialmente como “un nuevo conjunto de datos a gran escala y una familia de modelos generativos para generar mundos de Minecraft con resolución de bloque”. Se ha entrenado con miles de millones de cubos y bloques procedentes tanto de mapas creados por jugadores (con permiso) como de mapas generados por procedimientos."
               },
               {
                 "t": "p",
-                "x": "Para resolverlo, Microsoft desarrolla DirectX Compute Graph Compiler (DXCGC), una tecnología diseñada para optimizar automáticamente las cargas de trabajo de AI para el hardware subyacente. Puede combinar varios cálculos para reducir transferencias de memoria innecesarias. Microsoft trabaja junto a AMD, NVIDIA, Intel y Qualcomm para establecer una base común para la aceleración de AI en Windows."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "Flujo de DirectX Compute Graph Compiler. Image credit: AMD GPUOpen."
+                "x": "El trabajo Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes se presentará como spotlight en NeurIPS2026, en Sídney, el 9 de diciembre."
               },
               {
                 "t": "p",
-                "x": "DXCGC está en vista previa privada con socios de videojuegos seleccionados desde septiembre de 2026. La compañía apunta ahora a inicios de 2027 tanto para su vista previa pública como para su lanzamiento en código abierto. Para los jugadores de PC, esto podría traducirse en gráficos AI-powered más eficientes, incluida iluminación avanzada, reconstrucción de imagen y otras técnicas de renderizado neuronal."
+                "x": "Los investigadores señalan que la IA generativa para entornos 3D interactivos ha recibido poca atención. Eligieron Minecraft porque es el videojuego más vendido de todos los tiempos y facilita los mods y mapas de los usuarios. Dream-Cubed puede crear nuevos paisajes, edificios y mapas de Minecraft de aspecto realista y totalmente editables y jugables, con ríos sinuosos, montañas nevadas, sistemas de cuevas y asentamientos estructurados."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "La eliminación de ruido neuronal, el reescalado AI-powered e incluso las simulaciones de agua podrían beneficiarse. Image credit: Microsoft."
+                "t": "p",
+                "x": "Se basa en la misma arquitectura transformer que sustenta la tecnología LLM, pero predice cubos en lugar de palabras. Sus resultados admiten inpainting, outpainting y generación condicionada por bloques definidos por el usuario como un subproducto gratuito del objetivo de entrenamiento."
+              },
+              {
+                "t": "p",
+                "x": "El trabajo también podría ofrecer a jugadores y modders herramientas mejores y más rápidas para crear sus propios mapas y mundos."
               }
             ]
           }
@@ -953,145 +1051,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "DirectX 12로 기존\nGPUs AI 성능 높인다",
-          "body": "Microsoft DXCGC가 2027년 초 오픈소스로 GPUs AI를 가속한다.",
-          "mini_headline": "DirectX, AI 속도 겨냥",
+          "headline": "Dream-Cubed,\nMinecraft 맵 생성",
+          "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
+          "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoft 엔지니어들은 최신 프로세서에 점점 강력한 전용 AI 가속 하드웨어가 실리는데도, AI 워크로드가 기대 이론 처리량의 5–10%밖에 내지 못하는 경우가 많다고 설명했다. 가장 큰 원인 중 하나는 메모리다."
+                "x": "New York University와 일본 AI 연구소 Sakana AI의 연구진이 Dream-Cubed를 만들었다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 나온 수십억 개의 큐브와 블록으로 학습했다."
               },
               {
                 "t": "p",
-                "x": "이를 해결하려고 Microsoft는 AI 워크로드를 하부 하드웨어에 맞게 자동으로 최적화하는 기술인 DirectX Compute Graph Compiler (DXCGC)를 개발하고 있다. 여러 연산을 하나로 묶어 불필요한 메모리 전송을 줄일 수 있다. Microsoft는 AMD, NVIDIA, Intel, Qualcomm과 함께 Windows에서 AI 가속을 위한 공통 기반을 마련하고 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compiler 흐름. Image credit: AMD GPUOpen."
+                "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
               },
               {
                 "t": "p",
-                "x": "DXCGC는 2026년 9월부터 일부 게임 파트너와 비공개 프리뷰로 운영되고 있다. 회사는 이제 공개 프리뷰와 오픈소스 공개를 모두 2027년 초로 잡고 있다. PC 게이머에게는 고급 조명, 이미지 재구성, 기타 뉴럴 렌더링 기법을 포함해 더 효율적인 AI-powered 그래픽으로 이어질 수 있다."
+                "x": "연구진은 상호작용형 3D 환경을 위한 생성형 AI에는 그동안 관심이 적었다고 말한다. Minecraft를 고른 이유는 역대 가장 많이 팔린 비디오 게임이고 이용자 모드와 맵 제작이 쉽기 때문이다. Dream-Cubed는 사실적으로 보이면서도 완전히 편집하고 플레이할 수 있는 새로운 Minecraft 지형, 건물, 맵을 만들 수 있다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지도 여기에 포함된다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "뉴럴 디노이징, AI-powered 업스케일링, 물 시뮬레이션까지 혜택을 볼 수 있다. Image credit: Microsoft."
+                "t": "p",
+                "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰지만, 단어 대신 큐브를 예측한다. 학습 목표의 부산물로 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "이번 연구는 게이머와 모더에게 자신만의 맵과 세계를 더 잘, 더 빨리 만들 수 있는 도구를 줄 수도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DirectX 12で既存\nGPUsのAI性能を引き出す",
-          "body": "MicrosoftのDXCGCは2027年初頭に公開予定で、既存GPUsのAIを速める。",
-          "mini_headline": "DirectXがAI高速化を狙う",
+          "headline": "Dream-Cubed、\nMinecraft世界を生成",
+          "body": "NYUとSakana AIのDream-Cubedは、Minecraft世界を生成する。",
+          "mini_headline": "Dream-Cubed、Minecraft世界を生成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoftのエンジニアによれば、最新のプロセッサーがますます強力なAI専用アクセラレーションハードウェアを搭載しているにもかかわらず、AIワークロードは想定される理論スループットの5–10%しか出せないことが多い。最大の原因の一つはメモリだという。"
+                "x": "New York Universityと日本のAI研究所Sakana AIの研究者らが、Dream-Cubedを開発した。公式には「ブロック解像度でMinecraftの世界を生成するための、新たな大規模データセットと生成モデル群」と説明されている。プレイヤーが作成したマップ(許可を得たもの)と手続き的に生成されたマップの両方から、数十億のキューブとブロックで学習した。"
               },
               {
                 "t": "p",
-                "x": "これに対処するため、MicrosoftはAIワークロードを基盤となるハードウェア向けに自動で最適化する技術、DirectX Compute Graph Compiler (DXCGC)を開発している。複数の計算をまとめ、不要なメモリ転送を減らせる。MicrosoftはAMD、NVIDIA、Intel、Qualcommと協力し、Windows上のAIアクセラレーションの共通基盤づくりを進めている。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compilerのフロー。Image credit: AMD GPUOpen."
+                "x": "論文「Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes」は、12月9日にシドニーで開かれるNeurIPS2026でスポットライト発表される。"
               },
               {
                 "t": "p",
-                "x": "DXCGCは2026年9月から一部のゲームパートナー向けにプライベートプレビューとして提供されてきた。同社は現在、パブリックプレビューとオープンソース公開をいずれも2027年初頭に予定している。PCゲーマーにとっては、高度なライティングや画像再構成などのニューラルレンダリング技術を含む、より効率的なAI-poweredグラフィックスにつながる可能性がある。"
+                "x": "研究者らによると、インタラクティブな3D環境向けの生成AIにはこれまであまり注目が集まってこなかった。Minecraftを選んだのは、史上最も売れたビデオゲームであり、ユーザーによるモッドやマップの制作が容易だからだ。Dream-Cubedは、リアルな見た目で完全に編集・プレイ可能な新しいMinecraftの地形、建物、マップを作り出せる。曲がりくねった川、雪をかぶった山、洞窟網、整った集落も含まれる。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "ニューラルデノイズ、AI-poweredアップスケーリング、さらには水のシミュレーションも恩恵を受けうる。Image credit: Microsoft."
+                "t": "p",
+                "x": "LLM技術を支えるのと同じトランスフォーマーアーキテクチャを用いるが、単語ではなくキューブを予測する。学習目標の副産物として、インペインティング、アウトペインティング、ユーザー指定のブロックを条件とした生成も追加コストなしで扱える。"
+              },
+              {
+                "t": "p",
+                "x": "この研究は、ゲーマーやモッダーが独自のマップや世界を作るための、より優れた高速なツールにつながる可能性もある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DirectX 12挖掘\n现有GPUs的AI潜力",
-          "body": "Microsoft的DXCGC将于2027年初开源，旨在提升现有GPUs的AI速度。",
-          "mini_headline": "DirectX瞄准AI速度",
+          "headline": "Dream-Cubed逐块\n构建Minecraft世界",
+          "body": "NYU与Sakana AI的Dream-Cubed可生成可编辑的Minecraft世界。",
+          "mini_headline": "Dream-Cubed构建Minecraft世界",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Microsoft的工程师解释说，尽管现代处理器搭载的专用AI加速硬件越来越强，AI工作负载往往只能达到预期理论吞吐量的5–10%。最大的症结之一是内存。"
+                "x": "New York University与日本AI实验室Sakana AI的研究人员打造了Dream-Cubed，官方将其描述为“一个用于以方块分辨率生成Minecraft世界的全新大规模数据集和生成模型系列”。它的训练数据是数十亿个立方体和方块，来自玩家创作的地图（已获许可）和程序化生成的地图。"
               },
               {
                 "t": "p",
-                "x": "为解决这一问题，Microsoft正在开发DirectX Compute Graph Compiler (DXCGC)，这项技术旨在针对底层硬件自动优化AI工作负载。它可以合并多项计算，减少不必要的内存传输。Microsoft正与AMD、NVIDIA、Intel和Qualcomm合作，为Windows上的AI加速建立共同基础。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "DirectX Compute Graph Compiler流程。Image credit: AMD GPUOpen."
+                "x": "论文《Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes》将于12月9日在悉尼举行的NeurIPS2026上作为亮点论文进行展示。"
               },
               {
                 "t": "p",
-                "x": "自2026年9月起，DXCGC已面向部分游戏合作伙伴开放私有预览。公司目前计划在2027年初同时推出公开预览和开源版本。对PC玩家而言，这可能带来更高效的AI-powered图形，包括高级光照、图像重建以及其他神经渲染技术。"
+                "x": "研究人员表示，面向交互式3D环境的生成式AI此前很少受到关注。之所以选择Minecraft，是因为它是有史以来最畅销的电子游戏，并且便于用户制作模组和地图。Dream-Cubed可以创建外观逼真、完全可编辑且可游玩的全新Minecraft地形、建筑和地图，包括蜿蜒的河流、白雪覆盖的山峰、洞穴系统和规整的聚落。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "神经降噪、AI-powered超分辨率，甚至水体模拟都可能受益。Image credit: Microsoft."
+                "t": "p",
+                "x": "它采用与LLM技术相同的Transformer架构，但预测的是方块而非词语。作为训练目标的附带产物，其输出无需额外代价即可支持内补绘制、外扩绘制以及用户自定义的方块条件生成。"
+              },
+              {
+                "t": "p",
+                "x": "这项研究也可能为玩家和模组作者提供更好、更快的工具，用来制作自己的地图和世界。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Microsoft orienta DirectX 12\na más AI en GPUs existentes",
-          "body": "Microsoft liberará a inicios de 2027 su DirectX Compute Graph Compiler, que busca acelerar la AI en GPUs existentes.",
-          "mini_headline": "DirectX apunta a la velocidad de AI",
+          "headline": "Dream-Cubed construye mundos de\nMinecraft bloque a bloque",
+          "body": "Dream-Cubed, de NYU y Sakana AI, entrenado con miles de millones de cubos, genera mundos editables de Minecraft.",
+          "mini_headline": "Dream-Cubed construye mundos de Minecraft",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Los ingenieros de Microsoft explicaron que las cargas de trabajo de AI a menudo solo alcanzan el 5–10% de su rendimiento teórico esperado, pese a que los procesadores modernos incluyen hardware dedicado de aceleración de AI cada vez más potente. Uno de los mayores culpables es la memoria."
+                "x": "Investigadores de la New York University y del laboratorio japonés de IA Sakana AI han creado Dream-Cubed, descrito oficialmente como “un nuevo conjunto de datos a gran escala y una familia de modelos generativos para generar mundos de Minecraft con resolución de bloque”. Se ha entrenado con miles de millones de cubos y bloques procedentes tanto de mapas creados por jugadores (con permiso) como de mapas generados por procedimientos."
               },
               {
                 "t": "p",
-                "x": "Para resolverlo, Microsoft desarrolla DirectX Compute Graph Compiler (DXCGC), una tecnología diseñada para optimizar automáticamente las cargas de trabajo de AI para el hardware subyacente. Puede combinar varios cálculos para reducir transferencias de memoria innecesarias. Microsoft trabaja junto a AMD, NVIDIA, Intel y Qualcomm para establecer una base común para la aceleración de AI en Windows."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Compiler-Flow.jpg",
-                "cap": "Flujo de DirectX Compute Graph Compiler. Image credit: AMD GPUOpen."
+                "x": "El trabajo Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes se presentará como spotlight en NeurIPS2026, en Sídney, el 9 de diciembre."
               },
               {
                 "t": "p",
-                "x": "DXCGC está en vista previa privada con socios de videojuegos seleccionados desde septiembre de 2026. La compañía apunta ahora a inicios de 2027 tanto para su vista previa pública como para su lanzamiento en código abierto. Para los jugadores de PC, esto podría traducirse en gráficos AI-powered más eficientes, incluida iluminación avanzada, reconstrucción de imagen y otras técnicas de renderizado neuronal."
+                "x": "Los investigadores señalan que la IA generativa para entornos 3D interactivos ha recibido poca atención. Eligieron Minecraft porque es el videojuego más vendido de todos los tiempos y facilita los mods y mapas de los usuarios. Dream-Cubed puede crear nuevos paisajes, edificios y mapas de Minecraft de aspecto realista y totalmente editables y jugables, con ríos sinuosos, montañas nevadas, sistemas de cuevas y asentamientos estructurados."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DX-Compute-Graph-Compiler.jpg",
-                "cap": "La eliminación de ruido neuronal, el reescalado AI-powered e incluso las simulaciones de agua podrían beneficiarse. Image credit: Microsoft."
+                "t": "p",
+                "x": "Se basa en la misma arquitectura transformer que sustenta la tecnología LLM, pero predice cubos en lugar de palabras. Sus resultados admiten inpainting, outpainting y generación condicionada por bloques definidos por el usuario como un subproducto gratuito del objetivo de entrenamiento."
+              },
+              {
+                "t": "p",
+                "x": "El trabajo también podría ofrecer a jugadores y modders herramientas mejores y más rápidas para crear sus propios mapas y mundos."
               }
             ]
           }
@@ -1099,189 +1189,213 @@
       }
     },
     {
-      "id": "playstation-cto-ai-pipelines",
+      "id": "gta6-lucia-tga-speech",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "PlayStation AI\n인력 대체 아닌 개발 가속",
-      "body": "PlayStation CTO는 AI가 파이프라인을 다듬을 완벽한 구실이라고 말했다.",
-      "mini_headline": "PlayStation AI, 효율이 먼저",
+      "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
+      "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
+      "mini_headline": "GTA 6 배우, 사람을 말하다",
       "tool": "Games",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "PlayStation CTO Luis Villegas는 효율을 높이려고 개발에 AI 도구를 쓰지만 \"사람을 대체하는 도구로서가 아니\"라고 말했다. Villegas는 Globant와의 인터뷰에서 PlayStation이 수십 년 된 워크플로를 손봐 \"창작 처리량을 증폭\"하는 데 AI를 쓴다고 설명했다."
+            "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 고마움을 전하는 흔한 소감 대신, 전 세계가 지켜보는 무대를 게임 개발 속 AI의 역할을 대놓고 비판하는 자리로 썼다. 딱 Lucia답다."
           },
           {
             "t": "p",
-            "x": "\"수십 년 전에 만들어진 워크플로가 있는데, 여러 작품에 걸쳐 안정적으로 돌아갔기 때문에 아무도 들여다보지 않았습니다 [...] 반복 작업 시간 측면에서 더 효율적일 수 있고, AI는 그중 많은 것을 살펴볼 완벽한 구실이 됐습니다.\""
+            "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤 예술 속 AI의 자리를 겨냥한 사실상의 비판을 이어갔다."
           },
           {
             "t": "p",
-            "x": "PlayStation은 올해 초 퍼스트파티 팀들이 Mockingbird 같은 AI 도구를 들여온 과정을 소개했다. Mockingbird는 퍼포먼스 캡처로 얼굴 모델을 만든다. Villegas는 Destiny에서 머신러닝이 수작업 안티치트 업무 수백 시간을 덜어 준 일도 꺼냈다."
+            "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
           },
           {
             "t": "p",
-            "x": "그는 \"$200 million 이상\" 예산에도 경고를 보냈다. \"정말로 200~300시간짜리 게임을 만들어야 할까요? 그게 정말 플레이어가 원하는 걸까요?\""
+            "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+          },
+          {
+            "t": "p",
+            "x": "올해 내가 쓴 기사 중 유난히 많은 수가 게임 개발자들이 정도 차이는 있어도 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 일부러 시간을 내 인간의 창의성을 끌어안고 창작 도구로서의 AI를 에둘러 거부하는 말을 들으니 무척 신선하다. Jason도 자랑스러워할 것이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "PlayStation uses AI to speed\ndevelopment, not replace staff",
-          "body": "PlayStation's CTO calls AI the perfect excuse to streamline pipelines and free developers for creative work.",
-          "mini_headline": "PlayStation's AI: efficiency first",
+          "headline": "GTA 6 actor champions humans\nover AI at The Game Awards",
+          "body": "Manni L. Perez, Best Performance winner for GTA 6's Lucia, thanked real people, not just systems or AI, in her speech.",
+          "mini_headline": "GTA 6 actor champions humans",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Speaking to Globant, Villegas said PlayStation is using AI to \"amplify creative throughput\" by improving decades-old workflows."
+                "x": "Manni L. Perez, the actor behind fan-favorite GTA 6 protagonist Lucia, has just won Best Performer at The Game Awards 2026, and instead of giving a generic speech thanking her friends and family, she took the opportunity to not-so-subtly bash AI's role in game development on the global stage. You know, just Lucia stuff."
               },
               {
                 "t": "p",
-                "x": "\"We have these workflows that were set up decades ago, and nobody has looked at them because they have worked reliably for many releases [...] They could be more efficient in terms of iteration times, and AI has been the perfect excuse to look at many of them.\""
+                "x": "Taking the stage at the show following her win, Perez said she was originally planning \"a whole speech\" she'd written, but decided at the last-minute to \"wing it ... Sorry, Rockstar,\" she said, before going into a thinly veiled rant against the place of AI in art."
               },
               {
                 "t": "p",
-                "x": "Earlier this year, PlayStation explained how its first-party teams adopted AI tools such as Mockingbird to generate facial models from performance capture. Villegas also recalled how machine learning saved hundreds of hours of manual anti-cheat work on Destiny."
+                "x": "\"Seeing how great of this cultural phenomenon GTA's become. I truly believe that it's a testament of what happens when actual artists, real people, real creatives, come together and collaborate on something – not just systems, not just AI, but people,\" said Perez."
               },
               {
                 "t": "p",
-                "x": "He also warned of budgets \"of over $200 million\": \"Do we really need to make 200 to 300 hour games? Is that really what the players want?\""
+                "x": "\"Rockstar has 5,000-plus employees that I've got to work with, the privilege to work with, and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years. So, I want to say thank you to them, because watching their love for video games and passion made me come to work every day.\""
+              },
+              {
+                "t": "p",
+                "x": "In a year where a disproportionate amount of stories I write are about game developers embracing AI in game development to some degree, it's extremely refreshing hearing a prominent video game actor take the time to embrace human creativity and implicitly reject AI as a creative tool. I know Jason would be proud."
               }
             ]
           }
         },
         "ko": {
-          "headline": "PlayStation AI\n인력 대체 아닌 개발 가속",
-          "body": "PlayStation CTO는 AI가 파이프라인을 다듬을 완벽한 구실이라고 말했다.",
-          "mini_headline": "PlayStation AI, 효율이 먼저",
+          "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
+          "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
+          "mini_headline": "GTA 6 배우, 사람을 말하다",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStation CTO Luis Villegas는 효율을 높이려고 개발에 AI 도구를 쓰지만 \"사람을 대체하는 도구로서가 아니\"라고 말했다. Villegas는 Globant와의 인터뷰에서 PlayStation이 수십 년 된 워크플로를 손봐 \"창작 처리량을 증폭\"하는 데 AI를 쓴다고 설명했다."
+                "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 고마움을 전하는 흔한 소감 대신, 전 세계가 지켜보는 무대를 게임 개발 속 AI의 역할을 대놓고 비판하는 자리로 썼다. 딱 Lucia답다."
               },
               {
                 "t": "p",
-                "x": "\"수십 년 전에 만들어진 워크플로가 있는데, 여러 작품에 걸쳐 안정적으로 돌아갔기 때문에 아무도 들여다보지 않았습니다 [...] 반복 작업 시간 측면에서 더 효율적일 수 있고, AI는 그중 많은 것을 살펴볼 완벽한 구실이 됐습니다.\""
+                "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤 예술 속 AI의 자리를 겨냥한 사실상의 비판을 이어갔다."
               },
               {
                 "t": "p",
-                "x": "PlayStation은 올해 초 퍼스트파티 팀들이 Mockingbird 같은 AI 도구를 들여온 과정을 소개했다. Mockingbird는 퍼포먼스 캡처로 얼굴 모델을 만든다. Villegas는 Destiny에서 머신러닝이 수작업 안티치트 업무 수백 시간을 덜어 준 일도 꺼냈다."
+                "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
               },
               {
                 "t": "p",
-                "x": "그는 \"$200 million 이상\" 예산에도 경고를 보냈다. \"정말로 200~300시간짜리 게임을 만들어야 할까요? 그게 정말 플레이어가 원하는 걸까요?\""
+                "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+              },
+              {
+                "t": "p",
+                "x": "올해 내가 쓴 기사 중 유난히 많은 수가 게임 개발자들이 정도 차이는 있어도 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 일부러 시간을 내 인간의 창의성을 끌어안고 창작 도구로서의 AI를 에둘러 거부하는 말을 들으니 무척 신선하다. Jason도 자랑스러워할 것이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PlayStationのAI\n人員削減でなく開発効率化",
-          "body": "PlayStationのCTOは、AIはパイプラインを見直す絶好の口実だと語った。",
-          "mini_headline": "PlayStationのAIは効率優先",
+          "headline": "GTA 6の俳優が受賞\n「AIでなく人」と訴え",
+          "body": "GTA 6でLuciaを演じたManni L. Perezは、AIでなく人に感謝した。",
+          "mini_headline": "GTA 6俳優、人間を称える",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStationのCTO、Luis Villegas氏は、効率向上のために開発でAIツールを活用しているが、「人を置き換えるツールとしてではない」と述べた。Globantの取材に対し、Villegas氏はPlayStationが数十年来のワークフローを改善し、AIで「クリエイティブのスループットを増幅」していると語った。"
+                "x": "ファンに人気のGTA 6主人公Luciaを演じたManni L. Perezが、The Game Awards 2026でBest Performerを受賞した。彼女は友人や家族に感謝するありきたりなスピーチではなく、世界が注目する舞台で、ゲーム開発におけるAIの役割をあからさまに批判する機会に変えた。いかにもLuciaらしい。"
               },
               {
                 "t": "p",
-                "x": "「数十年前に組まれたワークフローがあり、多くのタイトルで安定して機能してきたため、誰も見直してこなかった[...]イテレーション時間の面でもっと効率化できるはずで、AIはその多くを見直す絶好の口実になった」"
+                "x": "受賞後に登壇したPerezは、自分で書いた「スピーチ全文」を用意していたが、土壇場で「アドリブでいくことにした……ごめんね、Rockstar」と語り、芸術におけるAIの位置づけへの、ほとんど隠す気のない批判を始めた。"
               },
               {
                 "t": "p",
-                "x": "PlayStationは今年初め、ファーストパーティのチームがパフォーマンスキャプチャから顔のモデルを生成するMockingbirdなどのAIツールを導入した経緯を説明していた。Villegas氏は、機械学習がDestinyでの手作業によるチート対策を数百時間分削減したことにも触れた。"
+                "x": "「GTAがどれほどの文化現象になったかを見ると、本物のアーティスト、本物の人々、本物のクリエイターが集まって何かを共につくったときに何が起きるかの証だと心から思う。システムだけでも、AIだけでもなく、人なんだ」とPerezは語った。"
               },
               {
                 "t": "p",
-                "x": "同氏は「$200 millionを超える」予算にも警鐘を鳴らした。「本当に200〜300時間のゲームを作る必要があるのか？それが本当にプレイヤーの望むものなのか？」"
+                "x": "「Rockstarには5,000人以上の社員がいて、一緒に働くことができた、一緒に働く光栄に恵まれた。この人たちがこのゲームを完成させるため、来る日も来る日も休みなく働く姿を見てきた。八年だ。だから彼らにありがとうと言いたい。ビデオゲームへの彼らの愛と情熱を見ていたからこそ、毎日仕事に来られたのだから」"
+              },
+              {
+                "t": "p",
+                "x": "私が書く記事の不釣り合いなほど多くが、ゲーム開発者がある程度ゲーム開発にAIを取り入れているという話だった年に、著名なゲーム俳優が時間を割いて人間の創造性を称え、創作ツールとしてのAIを暗に拒んだのを聞くのは実に新鮮だ。Jasonもきっと誇りに思うだろう。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PlayStation用AI\n加速开发而非取代人手",
-          "body": "PlayStation的CTO称，AI是精简开发流程、让开发者专注创作的绝佳理由。",
-          "mini_headline": "PlayStation的AI：效率优先",
+          "headline": "GTA 6演员获奖致辞\n力挺人类而非AI",
+          "body": "GTA 6中Lucia的扮演者Manni L. Perez致辞感谢真人而非AI。",
+          "mini_headline": "GTA 6演员力挺人类",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStation的CTO Luis Villegas表示，公司在开发中使用AI工具是为了提升效率，“而不是作为取代人的工具”。Villegas在接受Globant采访时说，PlayStation正通过改进沿用数十年的工作流程，用AI来“放大创意产出”。"
+                "x": "在GTA 6中饰演人气主角Lucia的Manni L. Perez刚刚在The Game Awards 2026上获得Best Performer奖。她没有发表感谢亲友的常规感言，而是借着这个全球舞台，毫不掩饰地抨击了AI在游戏开发中的角色。嗯，很有Lucia的风格。"
               },
               {
                 "t": "p",
-                "x": "“我们有一些几十年前搭建的工作流程，因为它们在许多作品中一直稳定运行，所以没人去审视过[...]它们在迭代时间上本可以更高效，而AI成了重新审视其中许多流程的绝佳理由。”"
+                "x": "获奖后登台的Perez表示，她原本准备了自己写好的“一整篇演讲”，但在最后一刻决定“即兴发挥……抱歉了，Rockstar”，随后便开始了一段几乎不加掩饰、针对AI在艺术中地位的抨击。"
               },
               {
                 "t": "p",
-                "x": "今年早些时候，PlayStation介绍了旗下第一方团队如何采用Mockingbird等AI工具，从表演捕捉中生成面部模型。Villegas还回忆了机器学习如何在Destiny上节省了数百小时的人工反作弊工作。"
+                "x": "“看到GTA已成为如此伟大的文化现象，我真心相信，这证明了当真正的艺术家、真实的人、真正的创作者聚在一起合作时会发生什么——不只是系统，不只是AI，而是人。”Perez说。"
               },
               {
                 "t": "p",
-                "x": "他还对“超过$200 million”的预算发出警告：“我们真的需要做200到300小时的游戏吗？这真的是玩家想要的吗？”"
+                "x": "“Rockstar有5,000多名员工，我有幸与他们共事，我看到这些人日复一日不知疲倦地工作，只为确保这款游戏完成。整整八年。所以我想感谢他们，因为看到他们对电子游戏的热爱和激情，让我每天都愿意来上班。”"
+              },
+              {
+                "t": "p",
+                "x": "这一年里，我写的报道中有相当多都在讲游戏开发者在不同程度上拥抱AI，因此听到一位知名游戏演员花时间拥抱人类创造力、含蓄地拒绝把AI当作创作工具，实在令人耳目一新。我相信Jason也会为此骄傲。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PlayStation recurre a la AI\npara acelerar, no para sustituir",
-          "body": "El CTO de PlayStation ve la AI como la excusa perfecta para agilizar procesos y liberar a los equipos para crear.",
-          "mini_headline": "La AI de PlayStation: eficiencia primero",
+          "headline": "The Game Awards: actriz de GTA 6\ndefiende lo humano ante la IA",
+          "body": "Manni L. Perez, premiada por su Lucia de GTA 6, agradeció en su discurso a personas reales, no solo a sistemas o IA.",
+          "mini_headline": "Actriz de GTA 6 defiende lo humano",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "El CTO de PlayStation, Luis Villegas, ha dicho que la compañía utiliza herramientas de AI en el desarrollo para mejorar la eficiencia, \"no como una herramienta para reemplazar a las personas\". En declaraciones a Globant, Villegas explicó que PlayStation usa la AI para \"amplificar el rendimiento creativo\" mejorando flujos de trabajo de hace décadas."
+                "x": "Manni L. Perez, la actriz detrás de Lucia, la querida protagonista de GTA 6, acaba de ganar el premio a Best Performer en The Game Awards 2026 y, en lugar de dar un discurso genérico de agradecimiento a amigos y familia, aprovechó la ocasión para criticar sin mucha sutileza el papel de la IA en el desarrollo de juegos ante una audiencia mundial. Cosas de Lucia, ya se sabe."
               },
               {
                 "t": "p",
-                "x": "\"Tenemos flujos de trabajo que se montaron hace décadas y nadie los ha revisado porque han funcionado de forma fiable durante muchos lanzamientos [...] Podrían ser más eficientes en tiempos de iteración, y la AI ha sido la excusa perfecta para revisar muchos de ellos\"."
+                "x": "Al subir al escenario tras su victoria, Perez contó que en un principio tenía preparado “un discurso entero” que había escrito, pero que en el último momento decidió “improvisar... Perdón, Rockstar”, antes de lanzarse a una crítica apenas velada contra el lugar de la IA en el arte."
               },
               {
                 "t": "p",
-                "x": "A principios de este año, PlayStation explicó cómo sus equipos first-party adoptaron herramientas de AI como Mockingbird para generar modelos faciales a partir de captura de interpretación. Villegas también recordó cómo el aprendizaje automático ahorró cientos de horas de trabajo manual antitrampas en Destiny."
+                "x": "“Ver en qué gran fenómeno cultural se ha convertido GTA. Creo de verdad que es una prueba de lo que ocurre cuando artistas de verdad, personas reales, creativos reales, se unen y colaboran en algo: no solo sistemas, no solo IA, sino personas”, dijo Perez."
               },
               {
                 "t": "p",
-                "x": "También advirtió sobre presupuestos \"de más de $200 millones\": \"¿De verdad necesitamos hacer juegos de 200 a 300 horas? ¿Es eso lo que realmente quieren los jugadores?\""
+                "x": "“Rockstar tiene más de 5,000 empleados con los que he podido trabajar, con los que he tenido el privilegio de trabajar, y he visto a estas personas trabajar sin descanso día tras día para que este juego saliera adelante. Ocho años. Así que quiero darles las gracias, porque ver su amor y su pasión por los videojuegos me hacía venir a trabajar cada día.”"
+              },
+              {
+                "t": "p",
+                "x": "En un año en el que una cantidad desproporcionada de las noticias que escribo trata sobre desarrolladores que adoptan en cierta medida la IA en el desarrollo de juegos, resulta muy refrescante oír a una actriz destacada de videojuegos dedicar tiempo a reivindicar la creatividad humana y rechazar implícitamente la IA como herramienta creativa. Sé que Jason estaría orgulloso."
               }
             ]
           }
@@ -1289,121 +1403,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "PlayStation AI\n인력 대체 아닌 개발 가속",
-          "body": "PlayStation CTO는 AI가 파이프라인을 다듬을 완벽한 구실이라고 말했다.",
-          "mini_headline": "PlayStation AI, 효율이 먼저",
+          "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
+          "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
+          "mini_headline": "GTA 6 배우, 사람을 말하다",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStation CTO Luis Villegas는 효율을 높이려고 개발에 AI 도구를 활용하고 있으며 \"사람을 대체하는 도구로서가 아니\"라고 말했다. Globant와의 인터뷰에서 Villegas는 PlayStation이 수십 년 된 워크플로를 개선해 \"창작 처리량을 증폭\"하는 데 AI를 쓰고 있다고 했다."
+                "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 감사하는 평범한 소감 대신, 전 세계가 지켜보는 무대에서 게임 개발 속 AI의 역할을 대놓고 비판하는 기회로 삼았다. 딱 Lucia다운 모습이다."
               },
               {
                 "t": "p",
-                "x": "\"수십 년 전에 만들어진 워크플로가 있는데, 여러 작품에 걸쳐 안정적으로 돌아갔기 때문에 아무도 들여다보지 않았습니다 [...] 반복 작업 시간 측면에서 더 효율적일 수 있고, AI는 그중 많은 것을 살펴볼 완벽한 구실이 됐습니다.\""
+                "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간에 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤, 예술에서 AI가 차지하는 자리를 겨냥한 사실상의 비판을 이어갔다."
               },
               {
                 "t": "p",
-                "x": "올해 초 PlayStation은 퍼스트파티 팀들이 퍼포먼스 캡처에서 얼굴 모델을 생성하는 Mockingbird 같은 AI 도구를 도입한 과정을 설명한 바 있다. Villegas는 머신러닝이 Destiny에서 수작업 안티치트 업무 수백 시간을 아껴 준 일도 떠올렸다."
+                "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
               },
               {
                 "t": "p",
-                "x": "그는 \"$200 million 이상\"의 예산에 대해서도 경고했다. \"정말로 200~300시간짜리 게임을 만들어야 할까요? 그게 정말 플레이어가 원하는 걸까요?\""
+                "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+              },
+              {
+                "t": "p",
+                "x": "올해 내가 쓴 기사 가운데 유난히 많은 수가 게임 개발자들이 어느 정도든 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 시간을 들여 인간의 창의성을 끌어안고 창작 도구로서의 AI를 은연중에 거부하는 말을 듣는 것은 무척 신선하다. Jason도 자랑스러워할 것이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PlayStationのAI\n人員削減でなく開発効率化",
-          "body": "PlayStationのCTOは、AIはパイプラインを見直す絶好の口実だと語った。",
-          "mini_headline": "PlayStationのAIは効率優先",
+          "headline": "GTA 6の俳優が受賞\n「AIでなく人」と訴え",
+          "body": "GTA 6でLuciaを演じたManni L. Perezは、AIでなく人に感謝した。",
+          "mini_headline": "GTA 6俳優、人間を称える",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStationのCTO、Luis Villegas氏は、効率向上のために開発でAIツールを活用しているが、「人を置き換えるツールとしてではない」と述べた。Globantの取材に対し、Villegas氏はPlayStationが数十年来のワークフローを改善し、AIで「クリエイティブのスループットを増幅」していると語った。"
+                "x": "ファンに人気のGTA 6主人公Luciaを演じたManni L. Perezが、The Game Awards 2026でBest Performerを受賞した。彼女は友人や家族に感謝するありきたりなスピーチではなく、世界が注目する舞台で、ゲーム開発におけるAIの役割をあからさまに批判する機会に変えた。いかにもLuciaらしい。"
               },
               {
                 "t": "p",
-                "x": "「数十年前に組まれたワークフローがあり、多くのタイトルで安定して機能してきたため、誰も見直してこなかった[...]イテレーション時間の面でもっと効率化できるはずで、AIはその多くを見直す絶好の口実になった」"
+                "x": "受賞後に登壇したPerezは、自分で書いた「スピーチ全文」を用意していたが、土壇場で「アドリブでいくことにした……ごめんね、Rockstar」と語り、芸術におけるAIの位置づけへの、ほとんど隠す気のない批判を始めた。"
               },
               {
                 "t": "p",
-                "x": "PlayStationは今年初め、ファーストパーティのチームがパフォーマンスキャプチャから顔のモデルを生成するMockingbirdなどのAIツールを導入した経緯を説明していた。Villegas氏は、機械学習がDestinyでの手作業によるチート対策を数百時間分削減したことにも触れた。"
+                "x": "「GTAがどれほどの文化現象になったかを見ると、本物のアーティスト、本物の人々、本物のクリエイターが集まって何かを共につくったときに何が起きるかの証だと心から思う。システムだけでも、AIだけでもなく、人なんだ」とPerezは語った。"
               },
               {
                 "t": "p",
-                "x": "同氏は「$200 millionを超える」予算にも警鐘を鳴らした。「本当に200〜300時間のゲームを作る必要があるのか？それが本当にプレイヤーの望むものなのか？」"
+                "x": "「Rockstarには5,000人以上の社員がいて、一緒に働くことができた、一緒に働く光栄に恵まれた。この人たちがこのゲームを完成させるため、来る日も来る日も休みなく働く姿を見てきた。八年だ。だから彼らにありがとうと言いたい。ビデオゲームへの彼らの愛と情熱を見ていたからこそ、毎日仕事に来られたのだから」"
+              },
+              {
+                "t": "p",
+                "x": "私が書く記事の不釣り合いなほど多くが、ゲーム開発者がある程度ゲーム開発にAIを取り入れているという話だった年に、著名なゲーム俳優が時間を割いて人間の創造性を称え、創作ツールとしてのAIを暗に拒んだのを聞くのは実に新鮮だ。Jasonもきっと誇りに思うだろう。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PlayStation用AI\n加速开发而非取代人手",
-          "body": "PlayStation的CTO称，AI是精简开发流程、让开发者专注创作的绝佳理由。",
-          "mini_headline": "PlayStation的AI：效率优先",
+          "headline": "GTA 6演员获奖致辞\n力挺人类而非AI",
+          "body": "GTA 6中Lucia的扮演者Manni L. Perez致辞感谢真人而非AI。",
+          "mini_headline": "GTA 6演员力挺人类",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "PlayStation的CTO Luis Villegas表示，公司在开发中使用AI工具是为了提升效率，“而不是作为取代人的工具”。Villegas在接受Globant采访时说，PlayStation正通过改进沿用数十年的工作流程，用AI来“放大创意产出”。"
+                "x": "在GTA 6中饰演人气主角Lucia的Manni L. Perez刚刚在The Game Awards 2026上获得Best Performer奖。她没有发表感谢亲友的常规感言，而是借着这个全球舞台，毫不掩饰地抨击了AI在游戏开发中的角色。嗯，很有Lucia的风格。"
               },
               {
                 "t": "p",
-                "x": "“我们有一些几十年前搭建的工作流程，因为它们在许多作品中一直稳定运行，所以没人去审视过[...]它们在迭代时间上本可以更高效，而AI成了重新审视其中许多流程的绝佳理由。”"
+                "x": "获奖后登台的Perez表示，她原本准备了自己写好的“一整篇演讲”，但在最后一刻决定“即兴发挥……抱歉了，Rockstar”，随后便开始了一段几乎不加掩饰、针对AI在艺术中地位的抨击。"
               },
               {
                 "t": "p",
-                "x": "今年早些时候，PlayStation介绍了旗下第一方团队如何采用Mockingbird等AI工具，从表演捕捉中生成面部模型。Villegas还回忆了机器学习如何在Destiny上节省了数百小时的人工反作弊工作。"
+                "x": "“看到GTA已成为如此伟大的文化现象，我真心相信，这证明了当真正的艺术家、真实的人、真正的创作者聚在一起合作时会发生什么——不只是系统，不只是AI，而是人。”Perez说。"
               },
               {
                 "t": "p",
-                "x": "他还对“超过$200 million”的预算发出警告：“我们真的需要做200到300小时的游戏吗？这真的是玩家想要的吗？”"
+                "x": "“Rockstar有5,000多名员工，我有幸与他们共事，我看到这些人日复一日不知疲倦地工作，只为确保这款游戏完成。整整八年。所以我想感谢他们，因为看到他们对电子游戏的热爱和激情，让我每天都愿意来上班。”"
+              },
+              {
+                "t": "p",
+                "x": "这一年里，我写的报道中有相当多都在讲游戏开发者在不同程度上拥抱AI，因此听到一位知名游戏演员花时间拥抱人类创造力、含蓄地拒绝把AI当作创作工具，实在令人耳目一新。我相信Jason也会为此骄傲。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PlayStation recurre a la AI\npara acelerar, no para sustituir",
-          "body": "El CTO de PlayStation ve la AI como la excusa perfecta para agilizar procesos y liberar a los equipos para crear.",
-          "mini_headline": "La AI de PlayStation: eficiencia primero",
+          "headline": "The Game Awards: actriz de GTA 6\ndefiende lo humano ante la IA",
+          "body": "Manni L. Perez, premiada por su Lucia de GTA 6, agradeció en su discurso a personas reales, no solo a sistemas o IA.",
+          "mini_headline": "Actriz de GTA 6 defiende lo humano",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "El CTO de PlayStation, Luis Villegas, ha dicho que la compañía utiliza herramientas de AI en el desarrollo para mejorar la eficiencia, \"no como una herramienta para reemplazar a las personas\". En declaraciones a Globant, Villegas explicó que PlayStation usa la AI para \"amplificar el rendimiento creativo\" mejorando flujos de trabajo de hace décadas."
+                "x": "Manni L. Perez, la actriz detrás de Lucia, la querida protagonista de GTA 6, acaba de ganar el premio a Best Performer en The Game Awards 2026 y, en lugar de dar un discurso genérico de agradecimiento a amigos y familia, aprovechó la ocasión para criticar sin mucha sutileza el papel de la IA en el desarrollo de juegos ante una audiencia mundial. Cosas de Lucia, ya se sabe."
               },
               {
                 "t": "p",
-                "x": "\"Tenemos flujos de trabajo que se montaron hace décadas y nadie los ha revisado porque han funcionado de forma fiable durante muchos lanzamientos [...] Podrían ser más eficientes en tiempos de iteración, y la AI ha sido la excusa perfecta para revisar muchos de ellos\"."
+                "x": "Al subir al escenario tras su victoria, Perez contó que en un principio tenía preparado “un discurso entero” que había escrito, pero que en el último momento decidió “improvisar... Perdón, Rockstar”, antes de lanzarse a una crítica apenas velada contra el lugar de la IA en el arte."
               },
               {
                 "t": "p",
-                "x": "A principios de este año, PlayStation explicó cómo sus equipos first-party adoptaron herramientas de AI como Mockingbird para generar modelos faciales a partir de captura de interpretación. Villegas también recordó cómo el aprendizaje automático ahorró cientos de horas de trabajo manual antitrampas en Destiny."
+                "x": "“Ver en qué gran fenómeno cultural se ha convertido GTA. Creo de verdad que es una prueba de lo que ocurre cuando artistas de verdad, personas reales, creativos reales, se unen y colaboran en algo: no solo sistemas, no solo IA, sino personas”, dijo Perez."
               },
               {
                 "t": "p",
-                "x": "También advirtió sobre presupuestos \"de más de $200 millones\": \"¿De verdad necesitamos hacer juegos de 200 a 300 horas? ¿Es eso lo que realmente quieren los jugadores?\""
+                "x": "“Rockstar tiene más de 5,000 empleados con los que he podido trabajar, con los que he tenido el privilegio de trabajar, y he visto a estas personas trabajar sin descanso día tras día para que este juego saliera adelante. Ocho años. Así que quiero darles las gracias, porque ver su amor y su pasión por los videojuegos me hacía venir a trabajar cada día.”"
+              },
+              {
+                "t": "p",
+                "x": "En un año en el que una cantidad desproporcionada de las noticias que escribo trata sobre desarrolladores que adoptan en cierta medida la IA en el desarrollo de juegos, resulta muy refrescante oír a una actriz destacada de videojuegos dedicar tiempo a reivindicar la creatividad humana y rechazar implícitamente la IA como herramienta creativa. Sé que Jason estaría orgulloso."
               }
             ]
           }
@@ -1411,15 +1541,15 @@
       }
     },
     {
-      "id": "kaizen-fortnite-ai-refusal",
+      "id": "jordan-studios-ai-value",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Epic의 AI 요청,\n인디 스튜디오가 거절",
-      "body": "Kaizen Game Works는 Epic의 Fortnite AI 요청을 거절했다.",
-      "mini_headline": "스튜디오, Epic의 AI 요청 거절",
+      "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
+      "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
+      "mini_headline": "AI가 스튜디오에 돈 되는 곳",
       "tool": "Games",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1427,185 +1557,221 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-            "cap": "Promise Mascot Agency 키 아트 (Image credit: Kaizen Game Works)"
+            "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
           },
           {
             "t": "p",
-            "x": "인디 RPG Promise Mascot Agency가 Fortnite와 협업한다. 이 배틀로얄 게임을 두고 AI 반발이 이어지는 가운데, 개발사 Kaizen Game Works는 Epic이 이번 크로스오버에 AI를 써도 되는지 물어 왔고 이를 거절했다고 밝혔다."
+            "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받았지만 고치는 데는 몇 시간이 걸렸다. Maysalward 창업자 겸 CEO Nour Khrais의 스튜디오는 이제 AI에 맡기는 일상 업무에 약 10배를 더 쓴다. 그래도 두 스튜디오는 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 밝혔다."
           },
           {
             "t": "p",
-            "x": "스튜디오는 Bluesky에 Epic과의 일을 이렇게 적었다. \"그들이 AI를 써도 되는지 물었고, 우리는 안 된다고 했습니다. 그래서 우리 에셋 개발에는 AI가 전혀 쓰이지 않았습니다. 그건 우리에게 아주 중요했습니다.\""
+            "x": "Abandah는 어떤 도구든 투자 대비 수익으로 따진다. 그의 팀이 깨달은 건 가치가 가장 비싼 구독을 사는 데서가 아니라 AI가 처리할 수 있는 업무를 가려내는 데서 나온다는 점이다."
           },
           {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-            "cap": "Fortnite Infinite (Image credit: Epic Games)"
+            "t": "video",
+            "yt": "crW2e7cfsrg"
           },
           {
             "t": "p",
-            "x": "스튜디오는 후속 게시물에서 \"투명하게 말씀드리면, 우리는 Promise Mascot Agency 이후 다음 게임 계약을 따내지 못했습니다. 이번 계약이 스튜디오를 지탱하고 있습니다.\"라고 밝혔다. \"마지막 기회를 붙잡으려 타협하는 건 우리의 펑크 정신 비전 보드에 없었지만, 지금은 생존의 문제입니다.\"라는 말도 덧붙였다."
+            "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 넘기기로 했다. 팀은 품질 보증, 버그 수정, 일상 코딩용 에이전트를 직접 만들었고 게임 디자인은 계속 사람이 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Khrais는 Maysalward의 지원을 받으려는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 다만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Indie studio says it refused\nEpic's AI request for Fortnite",
-          "body": "Kaizen Game Works says Epic asked if it could use AI in a Fortnite crossover, but it said no and used no AI on assets.",
-          "mini_headline": "Studio says no to Epic's AI ask",
+          "headline": "Two Jordanian studios weigh\nwhere AI actually pays off",
+          "body": "At PGC Jordan, Golden Lynx and Maysalward said AI pays off only when experienced people decide which tasks it gets.",
+          "mini_headline": "Where AI pays off for studios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agency key art (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "Indie RPG Promise Mascot Agency is getting a Fortnite collaboration, and in the wake of recent AI backlash aimed at the battle royale, developer Kaizen Game Works clarifies that Epic asked permission to use AI in the crossover – a request it denied."
+                "x": "Farah Abandah's team at Golden Lynx had an AI agent write a game design document in minutes, then spent hours fixing it. Maysalward founder and CEO Nour Khrais pays about 10 times more for the routine work his studio now hands to AI. Yet both studios still fully back the technology, they said at PGC Jordan in a panel titled 'The Acceleration of AI: Staying Relevant When Everything Changes'."
               },
               {
                 "t": "p",
-                "x": "On Bluesky, the studio says on Epic: \"They asked if they were able to use AI on it, we said no. So no AI was used in the development of our assets. That was very important to us.\""
+                "x": "Abandah judges any tool by return on investment. Her team found the value came from working out which tasks AI could handle, not from buying the most expensive subscription."
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "In a follow-up post, the studio says: \"For transparency, we didn't manage to secure a deal for our next game after Promise Mascot Agency. This deal is keeping our studio open.\" It adds: \"Selling out for one last ditch at another chance wasn't on our punk-ethos vision board, but it's survival at this point.\""
+                "x": "Maysalward decided a few years ago to move 25% of its operations to AI. The team built its own agents for quality assurance, bug fixing and routine coding. Game design stayed with people. \"Tokens means money,\" Khrais said. \"So use your tokens in a correct way.\""
+              },
+              {
+                "t": "p",
+                "x": "\"You have to have experience first before engineering the right prompt,\" Abandah said. \"If I am using an AI tool right now, I don't think I will be using it tomorrow at all.\""
+              },
+              {
+                "t": "p",
+                "x": "Khrais requires indie developers seeking Maysalward's support to use AI: \"I need to see AI in your workflow. I need to see prototyping through AI.\" But \"Prototyping is not a game,\" he said, and Abandah added: \"There's no way that I can assign a whole game to develop to an AI.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Epic의 AI 요청,\n인디 스튜디오가 거절",
-          "body": "Kaizen Game Works는 Epic의 Fortnite AI 요청을 거절했다.",
-          "mini_headline": "스튜디오, Epic의 AI 요청 거절",
+          "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
+          "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
+          "mini_headline": "AI가 스튜디오에 돈 되는 곳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agency 키 아트 (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "인디 RPG Promise Mascot Agency가 Fortnite와 협업한다. 이 배틀로얄 게임을 두고 AI 반발이 이어지는 가운데, 개발사 Kaizen Game Works는 Epic이 이번 크로스오버에 AI를 써도 되는지 물어 왔고 이를 거절했다고 밝혔다."
+                "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받았지만 고치는 데는 몇 시간이 걸렸다. Maysalward 창업자 겸 CEO Nour Khrais의 스튜디오는 이제 AI에 맡기는 일상 업무에 약 10배를 더 쓴다. 그래도 두 스튜디오는 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 밝혔다."
               },
               {
                 "t": "p",
-                "x": "스튜디오는 Bluesky에 Epic과의 일을 이렇게 적었다. \"그들이 AI를 써도 되는지 물었고, 우리는 안 된다고 했습니다. 그래서 우리 에셋 개발에는 AI가 전혀 쓰이지 않았습니다. 그건 우리에게 아주 중요했습니다.\""
+                "x": "Abandah는 어떤 도구든 투자 대비 수익으로 따진다. 그의 팀이 깨달은 건 가치가 가장 비싼 구독을 사는 데서가 아니라 AI가 처리할 수 있는 업무를 가려내는 데서 나온다는 점이다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "스튜디오는 후속 게시물에서 \"투명하게 말씀드리면, 우리는 Promise Mascot Agency 이후 다음 게임 계약을 따내지 못했습니다. 이번 계약이 스튜디오를 지탱하고 있습니다.\"라고 밝혔다. \"마지막 기회를 붙잡으려 타협하는 건 우리의 펑크 정신 비전 보드에 없었지만, 지금은 생존의 문제입니다.\"라는 말도 덧붙였다."
+                "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 넘기기로 했다. 팀은 품질 보증, 버그 수정, 일상 코딩용 에이전트를 직접 만들었고 게임 디자인은 계속 사람이 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Khrais는 Maysalward의 지원을 받으려는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 다만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EpicのAI要請を\nインディー開発元が拒否",
-          "body": "Kaizen Game WorksはFortnite協業でのAI使用をEpicに断った。",
-          "mini_headline": "スタジオ、EpicのAI要請を拒否",
+          "headline": "ヨルダンのスタジオ二社\nAIが本当に効く場面は",
+          "body": "PGC Jordanで両スタジオは、AIは経験者が任せる作業を選んでこそ生きると語った。",
+          "mini_headline": "AIがスタジオに報いる場面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agencyのキーアート (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "インディーRPG「Promise Mascot Agency」がFortniteとコラボする。このバトルロイヤルに最近向けられたAIへの反発を受け、開発元のKaizen Game Worksは、Epicがクロスオーバーでの AI使用の許可を求め、それを断ったと明かした。"
+                "x": "Golden LynxのFarah Abandahのチームは、AIエージェントにゲームデザインドキュメントを数分で書かせたが、その修正に何時間も費やした。Maysalwardの創業者兼CEOのNour Khraisは、スタジオが今AIに任せている定型業務に約10倍の費用を払っている。それでも両スタジオはこの技術を全面的に支持していると、PGC Jordanのパネル「The Acceleration of AI: Staying Relevant When Everything Changes」で語った。"
               },
               {
                 "t": "p",
-                "x": "スタジオはBlueskyでEpicについてこう述べた。「AIを使ってもいいかと聞かれたので、ノーと答えた。だから私たちのアセット開発にAIは使われていない。それは私たちにとってとても大事なことだった」"
+                "x": "Abandahはどんなツールも投資対効果で判断する。彼女のチームは、価値は最も高価なサブスクリプションを買うことからではなく、AIがどの作業をこなせるかを見極めることから生まれると気づいた。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "続く投稿でスタジオはこう述べた。「正直に言うと、Promise Mascot Agencyの次の作品の契約は取れなかった。この契約がスタジオを存続させている」。さらに「最後の望みをかけて魂を売るのは、私たちのパンク精神のビジョンボードにはなかったが、今は生き残りの問題だ」と付け加えた。"
+                "x": "Maysalwardは数年前、業務の25%をAIに移すと決めた。チームは品質保証、バグ修正、定型的なコーディング向けのエージェントを自前で構築した。ゲームデザインは人の手に残した。「トークンはお金だ」とKhraisは言う。「だからトークンは正しく使うことだ」"
+              },
+              {
+                "t": "p",
+                "x": "「正しいプロンプトを設計する前に、まず経験が必要だ」とAbandahは語った。「今あるAIツールを使っていても、明日もそれを使っているとはまったく思わない」"
+              },
+              {
+                "t": "p",
+                "x": "KhraisはMaysalwardの支援を求めるインディー開発者にAIの活用を求めている。「ワークフローの中にAIが見たい。AIによるプロトタイピングが見たい」。ただし「プロトタイピングはゲームではない」とも述べ、Abandahも「ゲーム開発をまるごとAIに任せることなど到底できない」と付け加えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "独立工作室称拒绝\nEpic的AI请求",
-          "body": "Kaizen Game Works称拒绝了Epic在Fortnite联动中使用AI的请求。",
-          "mini_headline": "工作室拒绝Epic的AI请求",
+          "headline": "两家约旦工作室\n探讨AI何处真正划算",
+          "body": "在PGC Jordan上，两家工作室称，只有让有经验的人决定AI任务，AI才划算。",
+          "mini_headline": "AI为工作室带来回报的地方",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agency主视觉图 (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "独立RPG《Promise Mascot Agency》将与Fortnite联动。在这款大逃杀游戏近期遭遇AI争议之际，开发商Kaizen Game Works澄清称，Epic曾请求在联动中使用AI，但被其拒绝。"
+                "x": "Golden Lynx的Farah Abandah团队让AI智能体在几分钟内写出一份游戏设计文档，随后却花了数小时修改。Maysalward创始人兼CEO Nour Khrais为工作室如今交给AI的日常工作支付的费用高出约10倍。尽管如此，两家工作室在PGC Jordan一场题为“The Acceleration of AI: Staying Relevant When Everything Changes”的小组讨论中表示，仍全力支持这项技术。"
               },
               {
                 "t": "p",
-                "x": "工作室在Bluesky上谈到Epic时表示：“他们问能否在其中使用AI，我们拒绝了。所以我们的素材开发中没有使用任何AI。这对我们非常重要。”"
+                "x": "Abandah以投资回报来评判任何工具。她的团队发现，价值并非来自购买最贵的订阅，而是来自弄清AI能胜任哪些任务。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "在后续帖子中，工作室表示：“坦白说，在Promise Mascot Agency之后，我们没能为下一款游戏谈成合作。正是这笔合作让工作室得以维持。”并补充说：“为抓住最后一次机会而妥协，并不在我们朋克精神的愿景板上，但眼下这关乎生存。”"
+                "x": "Maysalward几年前决定将25%的业务转交给AI。团队自行开发了用于质量保证、修复漏洞和常规编码的智能体，游戏设计则仍由人来负责。“Token就是钱，”Khrais说，“所以要正确地使用你的Token。”"
+              },
+              {
+                "t": "p",
+                "x": "“在设计出合适的提示词之前，你必须先有经验，”Abandah说，“如果我现在在用某个AI工具，我觉得明天我根本不会再用它。”"
+              },
+              {
+                "t": "p",
+                "x": "Khrais要求寻求Maysalward支持的独立开发者使用AI：“我需要在你们的工作流程中看到AI，我需要看到用AI做原型。”但他也说“原型不等于游戏”，Abandah则补充道：“我绝不可能把整款游戏的开发交给AI。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Estudio indie dice que rechazó\nla AI que Epic pidió en Fortnite",
-          "body": "Kaizen Game Works dice que Epic pidió usar AI en un crossover de Fortnite, pero se negó y no usó AI en los recursos.",
-          "mini_headline": "Un estudio rechaza la AI que pidió Epic",
+          "headline": "Dos estudios jordanos analizan\ndónde rinde de verdad la IA",
+          "body": "En PGC Jordan, Golden Lynx y Maysalward dijeron que la IA solo rinde si gente experta decide qué tareas asume.",
+          "mini_headline": "Dónde rinde la IA para los estudios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Arte principal de Promise Mascot Agency (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "El RPG indie Promise Mascot Agency tendrá una colaboración con Fortnite y, tras la reciente reacción contra la AI dirigida al battle royale, la desarrolladora Kaizen Game Works aclara que Epic pidió permiso para usar AI en el crossover, una petición que rechazó."
+                "x": "El equipo de Farah Abandah en Golden Lynx pidió a un agente de IA que redactara un documento de diseño de juego en minutos y luego pasó horas corrigiéndolo. Nour Khrais, fundador y CEO de Maysalward, paga unas 10 veces más por el trabajo rutinario que su estudio ahora delega en la IA. Aun así, ambos estudios siguen respaldando plenamente la tecnología, según dijeron en PGC Jordan en un panel titulado 'The Acceleration of AI: Staying Relevant When Everything Changes'."
               },
               {
                 "t": "p",
-                "x": "En Bluesky, el estudio dice sobre Epic: \"Preguntaron si podían usar AI en él y dijimos que no. Así que no se usó AI en el desarrollo de nuestros recursos. Eso era muy importante para nosotros\"."
+                "x": "Abandah juzga cualquier herramienta por su retorno de la inversión. Su equipo descubrió que el valor no venía de comprar la suscripción más cara, sino de averiguar qué tareas podía asumir la IA."
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "En una publicación posterior, el estudio dice: \"Por transparencia, no logramos cerrar un acuerdo para nuestro próximo juego después de Promise Mascot Agency. Este acuerdo mantiene abierto nuestro estudio\". Y añade: \"Vendernos por una última oportunidad no estaba en el tablero de visión de nuestra ética punk, pero a estas alturas es supervivencia\"."
+                "x": "Maysalward decidió hace unos años trasladar el 25% de sus operaciones a la IA. El equipo creó sus propios agentes para control de calidad, corrección de errores y programación rutinaria. El diseño de juegos siguió en manos de personas. “Los tokens son dinero”, dijo Khrais. “Así que usa tus tokens de forma correcta”."
+              },
+              {
+                "t": "p",
+                "x": "“Primero hay que tener experiencia antes de diseñar el prompt adecuado”, dijo Abandah. “Si ahora mismo estoy usando una herramienta de IA, no creo que la vaya a usar mañana en absoluto”."
+              },
+              {
+                "t": "p",
+                "x": "Khrais exige a los desarrolladores independientes que buscan el apoyo de Maysalward que usen IA: “Necesito ver IA en su flujo de trabajo. Necesito ver prototipos hechos con IA”. Pero “un prototipo no es un juego”, dijo, y Abandah añadió: “No hay manera de que pueda encargar a una IA el desarrollo de un juego completo”."
               }
             ]
           }
@@ -1613,129 +1779,153 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Epic의 AI 요청,\n인디 스튜디오가 거절",
-          "body": "Kaizen Game Works는 Epic의 Fortnite AI 요청을 거절했다.",
-          "mini_headline": "스튜디오, Epic의 AI 요청 거절",
+          "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
+          "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
+          "mini_headline": "AI가 스튜디오에 돈 되는 곳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agency 키 아트 (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "인디 RPG Promise Mascot Agency가 Fortnite와 협업한다. 최근 이 배틀로얄 게임을 향한 AI 반발이 이어지는 가운데, 개발사 Kaizen Game Works는 Epic이 이번 크로스오버에 AI를 써도 되는지 허락을 구했고 자신들이 이를 거절했다고 밝혔다."
+                "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받아냈지만, 이를 고치는 데 몇 시간을 썼다. Maysalward 창업자 겸 CEO Nour Khrais는 스튜디오가 이제 AI에 맡기는 일상 업무에 약 10배를 더 지불한다. 그런데도 두 스튜디오는 여전히 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 말했다."
               },
               {
                 "t": "p",
-                "x": "스튜디오는 Bluesky에서 Epic에 대해 이렇게 말했다. \"그들이 AI를 써도 되는지 물었고, 우리는 안 된다고 했습니다. 그래서 우리 에셋 개발에는 AI가 전혀 쓰이지 않았습니다. 그건 우리에게 아주 중요했습니다.\""
+                "x": "Abandah는 어떤 도구든 투자 대비 수익으로 판단한다. 그의 팀은 가장 비싼 구독을 사는 데서가 아니라 AI가 어떤 업무를 처리할 수 있는지 가려내는 데서 가치가 나온다는 것을 알게 됐다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "후속 게시물에서 스튜디오는 \"투명하게 말씀드리면, 우리는 Promise Mascot Agency 이후 다음 게임 계약을 따내지 못했습니다. 이번 계약이 스튜디오를 지탱하고 있습니다.\"라고 밝혔다. 이어 \"마지막 기회를 붙잡으려 타협하는 건 우리의 펑크 정신 비전 보드에 없었지만, 지금은 생존의 문제입니다.\"라고 덧붙였다."
+                "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 옮기기로 했다. 팀은 품질 보증, 버그 수정, 일상적인 코딩을 위한 에이전트를 직접 만들었다. 게임 디자인은 사람이 계속 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Khrais는 Maysalward의 지원을 원하는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 하지만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EpicのAI要請を\nインディー開発元が拒否",
-          "body": "Kaizen Game WorksはFortnite協業でのAI使用をEpicに断った。",
-          "mini_headline": "スタジオ、EpicのAI要請を拒否",
+          "headline": "ヨルダンのスタジオ二社\nAIが本当に効く場面は",
+          "body": "PGC Jordanで両スタジオは、AIは経験者が任せる作業を選んでこそ生きると語った。",
+          "mini_headline": "AIがスタジオに報いる場面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agencyのキーアート (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "インディーRPG「Promise Mascot Agency」がFortniteとコラボする。このバトルロイヤルに最近向けられたAIへの反発を受け、開発元のKaizen Game Worksは、Epicがクロスオーバーでの AI使用の許可を求め、それを断ったと明かした。"
+                "x": "Golden LynxのFarah Abandahのチームは、AIエージェントにゲームデザインドキュメントを数分で書かせたが、その修正に何時間も費やした。Maysalwardの創業者兼CEOのNour Khraisは、スタジオが今AIに任せている定型業務に約10倍の費用を払っている。それでも両スタジオはこの技術を全面的に支持していると、PGC Jordanのパネル「The Acceleration of AI: Staying Relevant When Everything Changes」で語った。"
               },
               {
                 "t": "p",
-                "x": "スタジオはBlueskyでEpicについてこう述べた。「AIを使ってもいいかと聞かれたので、ノーと答えた。だから私たちのアセット開発にAIは使われていない。それは私たちにとってとても大事なことだった」"
+                "x": "Abandahはどんなツールも投資対効果で判断する。彼女のチームは、価値は最も高価なサブスクリプションを買うことからではなく、AIがどの作業をこなせるかを見極めることから生まれると気づいた。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "続く投稿でスタジオはこう述べた。「正直に言うと、Promise Mascot Agencyの次の作品の契約は取れなかった。この契約がスタジオを存続させている」。さらに「最後の望みをかけて魂を売るのは、私たちのパンク精神のビジョンボードにはなかったが、今は生き残りの問題だ」と付け加えた。"
+                "x": "Maysalwardは数年前、業務の25%をAIに移すと決めた。チームは品質保証、バグ修正、定型的なコーディング向けのエージェントを自前で構築した。ゲームデザインは人の手に残した。「トークンはお金だ」とKhraisは言う。「だからトークンは正しく使うことだ」"
+              },
+              {
+                "t": "p",
+                "x": "「正しいプロンプトを設計する前に、まず経験が必要だ」とAbandahは語った。「今あるAIツールを使っていても、明日もそれを使っているとはまったく思わない」"
+              },
+              {
+                "t": "p",
+                "x": "KhraisはMaysalwardの支援を求めるインディー開発者にAIの活用を求めている。「ワークフローの中にAIが見たい。AIによるプロトタイピングが見たい」。ただし「プロトタイピングはゲームではない」とも述べ、Abandahも「ゲーム開発をまるごとAIに任せることなど到底できない」と付け加えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "独立工作室称拒绝\nEpic的AI请求",
-          "body": "Kaizen Game Works称拒绝了Epic在Fortnite联动中使用AI的请求。",
-          "mini_headline": "工作室拒绝Epic的AI请求",
+          "headline": "两家约旦工作室\n探讨AI何处真正划算",
+          "body": "在PGC Jordan上，两家工作室称，只有让有经验的人决定AI任务，AI才划算。",
+          "mini_headline": "AI为工作室带来回报的地方",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Promise Mascot Agency主视觉图 (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "独立RPG《Promise Mascot Agency》将与Fortnite联动。在这款大逃杀游戏近期遭遇AI争议之际，开发商Kaizen Game Works澄清称，Epic曾请求在联动中使用AI，但被其拒绝。"
+                "x": "Golden Lynx的Farah Abandah团队让AI智能体在几分钟内写出一份游戏设计文档，随后却花了数小时修改。Maysalward创始人兼CEO Nour Khrais为工作室如今交给AI的日常工作支付的费用高出约10倍。尽管如此，两家工作室在PGC Jordan一场题为“The Acceleration of AI: Staying Relevant When Everything Changes”的小组讨论中表示，仍全力支持这项技术。"
               },
               {
                 "t": "p",
-                "x": "工作室在Bluesky上谈到Epic时表示：“他们问能否在其中使用AI，我们拒绝了。所以我们的素材开发中没有使用任何AI。这对我们非常重要。”"
+                "x": "Abandah以投资回报来评判任何工具。她的团队发现，价值并非来自购买最贵的订阅，而是来自弄清AI能胜任哪些任务。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "在后续帖子中，工作室表示：“坦白说，在Promise Mascot Agency之后，我们没能为下一款游戏谈成合作。正是这笔合作让工作室得以维持。”并补充说：“为抓住最后一次机会而妥协，并不在我们朋克精神的愿景板上，但眼下这关乎生存。”"
+                "x": "Maysalward几年前决定将25%的业务转交给AI。团队自行开发了用于质量保证、修复漏洞和常规编码的智能体，游戏设计则仍由人来负责。“Token就是钱，”Khrais说，“所以要正确地使用你的Token。”"
+              },
+              {
+                "t": "p",
+                "x": "“在设计出合适的提示词之前，你必须先有经验，”Abandah说，“如果我现在在用某个AI工具，我觉得明天我根本不会再用它。”"
+              },
+              {
+                "t": "p",
+                "x": "Khrais要求寻求Maysalward支持的独立开发者使用AI：“我需要在你们的工作流程中看到AI，我需要看到用AI做原型。”但他也说“原型不等于游戏”，Abandah则补充道：“我绝不可能把整款游戏的开发交给AI。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Estudio indie dice que rechazó\nla AI que Epic pidió en Fortnite",
-          "body": "Kaizen Game Works dice que Epic pidió usar AI en un crossover de Fortnite, pero se negó y no usó AI en los recursos.",
-          "mini_headline": "Un estudio rechaza la AI que pidió Epic",
+          "headline": "Dos estudios jordanos analizan\ndónde rinde de verdad la IA",
+          "body": "En PGC Jordan, Golden Lynx y Maysalward dijeron que la IA solo rinde si gente experta decide qué tareas asume.",
+          "mini_headline": "Dónde rinde la IA para los estudios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY.jpg",
-                "cap": "Arte principal de Promise Mascot Agency (Image credit: Kaizen Game Works)"
+                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
               },
               {
                 "t": "p",
-                "x": "El RPG indie Promise Mascot Agency tendrá una colaboración con Fortnite y, tras la reciente reacción contra la AI dirigida al battle royale, la desarrolladora Kaizen Game Works aclara que Epic pidió permiso para usar AI en el crossover, una petición que rechazó."
+                "x": "El equipo de Farah Abandah en Golden Lynx pidió a un agente de IA que redactara un documento de diseño de juego en minutos y luego pasó horas corrigiéndolo. Nour Khrais, fundador y CEO de Maysalward, paga unas 10 veces más por el trabajo rutinario que su estudio ahora delega en la IA. Aun así, ambos estudios siguen respaldando plenamente la tecnología, según dijeron en PGC Jordan en un panel titulado 'The Acceleration of AI: Staying Relevant When Everything Changes'."
               },
               {
                 "t": "p",
-                "x": "En Bluesky, el estudio dice sobre Epic: \"Preguntaron si podían usar AI en él y dijimos que no. Así que no se usó AI en el desarrollo de nuestros recursos. Eso era muy importante para nosotros\"."
+                "x": "Abandah juzga cualquier herramienta por su retorno de la inversión. Su equipo descubrió que el valor no venía de comprar la suscripción más cara, sino de averiguar qué tareas podía asumir la IA."
               },
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe.jpg",
-                "cap": "Fortnite Infinite (Image credit: Epic Games)"
+                "t": "video",
+                "yt": "crW2e7cfsrg"
               },
               {
                 "t": "p",
-                "x": "En una publicación posterior, el estudio dice: \"Por transparencia, no logramos cerrar un acuerdo para nuestro próximo juego después de Promise Mascot Agency. Este acuerdo mantiene abierto nuestro estudio\". Y añade: \"Vendernos por una última oportunidad no estaba en el tablero de visión de nuestra ética punk, pero a estas alturas es supervivencia\"."
+                "x": "Maysalward decidió hace unos años trasladar el 25% de sus operaciones a la IA. El equipo creó sus propios agentes para control de calidad, corrección de errores y programación rutinaria. El diseño de juegos siguió en manos de personas. “Los tokens son dinero”, dijo Khrais. “Así que usa tus tokens de forma correcta”."
+              },
+              {
+                "t": "p",
+                "x": "“Primero hay que tener experiencia antes de diseñar el prompt adecuado”, dijo Abandah. “Si ahora mismo estoy usando una herramienta de IA, no creo que la vaya a usar mañana en absoluto”."
+              },
+              {
+                "t": "p",
+                "x": "Khrais exige a los desarrolladores independientes que buscan el apoyo de Maysalward que usen IA: “Necesito ver IA en su flujo de trabajo. Necesito ver prototipos hechos con IA”. Pero “un prototipo no es un juego”, dijo, y Abandah añadió: “No hay manera de que pueda encargar a una IA el desarrollo de un juego completo”."
               }
             ]
           }

@@ -14579,6 +14579,127 @@
           "x": "“From the perspective of process chemistry, every purification step you can avoid translates into cost savings,” says Stanisław Jastrzębski of Molecule One. UC Berkeley’s Richmond Sarpong notes the modest yields and limited substrate range remain obstacles."
         }
       ]
+    },
+    "science/deepenso-two-year": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Science Advances reports DeepENSO, a deep learning model that predicts three-dimensional temperature fields in the tropical oceans while incorporating the physics of the extended nonlinear recharge oscillator (XRO). Multiyear ENSO prediction has stayed hard mainly because forecasts must cross several spring predictability barriers (SPBs)."
+        },
+        {
+          "t": "p",
+          "x": "The authors report skillful ENSO forecasts at lead times of 24 to 26 months, crossing SPBs twice for every initialization season between 1982 and 2025, and accurate 3D evolution of upper-ocean temperature. By representing interbasin coupling, the model also gives long-lead forecasts of tropical North Atlantic variability (14 months), the Atlantic Nino (6 months) and the Indian Ocean Dipole (8 months)."
+        },
+        {
+          "t": "p",
+          "x": "It forecast the development of El Nino conditions in 2026 two years in advance. Paper: Li, Fedorov, Kim and colleagues, Sci. Adv. (11 December 2026), doi 10.1126/sciadv.aej4669."
+        }
+      ]
+    },
+    "science/pcomole-protein-shrink": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Penn Engineering announces pCoMole (Pareto-Constrained Molecule Editing with Discrete Flows), an AI tool that shortens molecules without losing the properties that make them useful. Rather than generating many smaller designs and screening them afterwards, it uses predictions about the finished molecule's properties to steer each editing step, drawing on the lab's PeptiVerse peptide model."
+        },
+        {
+          "t": "img",
+          "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
+          "cap": "Pranam Chatterjee and Tong Chen discuss some of the mathematics behind pCoMole. Credit: Sylvia Zhang, Penn Engineering"
+        },
+        {
+          "t": "p",
+          "x": "Size matters because biological barriers such as the blood-brain barrier and cell membranes screen molecules partly by size, which is why large proteins like Cas9 are hard to deliver. Senior author Pranam Chatterjee compares stripping parts from a protein to removing smartphone components: it usually stops working."
+        },
+        {
+          "t": "p",
+          "x": "Postdoc Lin Zhao engineered bacteria to make three GFP variants roughly 4% shorter, two from pCoMole and one designed by hand. Both AI designs still glowed green; the manual version, one amino acid shorter, did not. In computational tests pCoMole found a shorter GFP with predicted brightness at least three times the original in about 11 minutes, which Raygun and SCISOR did not match within an hour."
+        },
+        {
+          "t": "p",
+          "x": "Computationally the team also trimmed one version of Cas9 by more than 11% with its DNA-recognition ability predicted intact, and designed semaglutide-like molecules predicted to last more than twice as long in the body. Experimental validation is next. The paper was presented at NeurIPS 2026 (article date 18 November 2026)."
+        }
+      ]
+    },
+    "science/cornell-orbit-construction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore reports that Cornell researchers built a latent-space world model that compares embeddings of satellite images taken a year apart to detect construction and other changes anywhere on Earth, from refugee camps and baseball fields to data centers and warehouses."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
+          "cap": "The team's latent-space world model detects change events and predicts their future states and completion dates. Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "It was trained on about 2 million images covering 64 event types at more than 21,000 locations, and detects change with over 90% precision. It also forecasts completion dates with a median error of about three days, up to nine months ahead. Lead author Lekha Revankar notes earlier work could not have been done without a person sitting there verifying everything."
+        },
+        {
+          "t": "p",
+          "x": "Published 11 December 2026 (Tom Fleischman, Cornell University). Preprint: Shreelekha Revankar et al., 'Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery,' arXiv (2026), doi 10.48550/arxiv.2611.16000."
+        }
+      ]
+    },
+    "science/gatech-mice-social": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tech Xplore reports MICE (Multi-animal Interaction Context Encoder), a self-supervised model from Georgia Tech that reads pose tracking data such as head, paws and tail to learn both individual movement and social interaction in groups of one to four mice. Models that analyze each animal separately can make very different social situations look nearly identical."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
+          "cap": "Credit: Pixabay/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "Trained on six mouse-behavior datasets, MICE matched or outperformed existing approaches while being about seven times smaller than the largest model it was compared with, and it works across labs and group sizes without a separate model for each. On one benchmark it matched an established pose-based model's full-label performance using only 1% of the hand-labeled examples."
+        },
+        {
+          "t": "p",
+          "x": "The code, training settings and data are public. Lead researcher Anqi Wu hopes MICE can be a general starting point for social behavior research, and her lab plans to link these behavior representations to brain activity. Published 11 December 2026; preprint Yen-Shuo Su et al., arXiv (2026), doi 10.48550/arxiv.2611.11644."
+        }
+      ]
+    },
+    "science/alphafold-kinome-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind introduced AlphaFold Kinome, a molecular biology model built on AlphaFold 3 that predicts how a cell's signaling enzymes — kinases, collectively the kinome — flip the molecular switches that coordinate its responses. With EMBL-EBI, it is releasing more than 150 million kinase signaling predictions across six species in the AlphaFold Database."
+        },
+        {
+          "t": "p",
+          "x": "For more than 95% of known protein phosphate sites, scientists still do not know which kinase flips the switch. The model treats the kinase, the full-length target protein and essential cofactors together in 3D."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+        },
+        {
+          "t": "p",
+          "x": "Tested against all 372 active human serine and threonine kinases, a known kinase typically appears in its top 12 predictions, versus the top 33 for wet-lab peptide screens. A site trust score sorts predictions into five tiers and flags Very Low trust sites for abstention."
+        },
+        {
+          "t": "img",
+          "src": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+          "cap": "Model accuracy improves with higher site trust scores."
+        },
+        {
+          "t": "p",
+          "x": "Trained only on human and mouse data, it placed the true kinase at a median rank of 4 across 109 fission yeast kinases. In Sir Paul Nurse's lab at the Francis Crick Institute, newly predicted Ark1 targets lost their phosphate tags within minutes of the kinase being switched off."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+          "cap": "AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot."
+        }
+      ]
     }
   }
 }

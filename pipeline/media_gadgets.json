@@ -1,7 +1,31 @@
-{"date":"2026-12-11","section":"gadgets","media":[
-{"id":"amazon-panay-mobile-ai-2027","type":"image","src":"pipeline/media/amazon-panay-mobile-ai-2027.jpg"},
-{"id":"google-eyewear-us-onsale","type":"video","src":"pipeline/media/google-eyewear-us-onsale.mp4","poster":"pipeline/media/google-eyewear-us-onsale.jpg"},
-{"id":"xiaomi-glasses-pro-launch","type":"image","src":"pipeline/media/xiaomi-glasses-pro-launch.jpg"},
-{"id":"nintendo-ndsr-upscaler","type":"image","src":"pipeline/media/nintendo-ndsr-upscaler.jpg"},
-{"id":"qualcomm-physical-ai-robotics","type":"image","src":"pipeline/media/qualcomm-physical-ai-robotics.jpg"}
-]}
+{
+  "date": "2026-12-12",
+  "section": "gadgets",
+  "media": [
+    {
+      "id": "matic-droid-tidy-robot",
+      "type": "image",
+      "src": "pipeline/media/matic-droid-tidy-robot.png"
+    },
+    {
+      "id": "chamberlain-myq-optin-reversal",
+      "type": "image",
+      "src": "pipeline/media/chamberlain-myq-optin-reversal.jpg"
+    },
+    {
+      "id": "silent-speech-river-telepath",
+      "type": "image",
+      "src": "pipeline/media/silent-speech-river-telepath.jpg"
+    },
+    {
+      "id": "amazon-bee-eclipse-handson",
+      "type": "image",
+      "src": "pipeline/media/amazon-bee-eclipse-handson.jpg"
+    },
+    {
+      "id": "grok-bot-apple-watch-calls",
+      "type": "image",
+      "src": "pipeline/media/grok-bot-apple-watch-calls.jpg"
+    }
+  ]
+}

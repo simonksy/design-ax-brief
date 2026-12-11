@@ -414,6 +414,140 @@
           "x": "Debug session context: permite adjuntar al chat una sesión de depuración en curso o elementos del depurador en pausa para que un agente ayude a diagnosticar un error sin que el usuario tenga que copiar los detalles de ejecución. El adjunto captura una instantánea puntual del estado de la sesión, la pila de llamadas, los puntos de interrupción, las expresiones de inspección, las variables cargadas y la salida reciente de Debug Console; no da al agente control en vivo del depurador. VS Code ahora también admite repositorios Git SHA-256."
         }
       ]
+    },
+    "develop/android-compose-agent-migration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+        },
+        {
+          "t": "p",
+          "x": "Jetpack Compose es la forma en que hoy se construye la UI de Android. Más del 72% de las 1,000 apps principales lo usan en producción. La migración Views to Compose, ya disponible en Android Studio Rabbit 3, funciona con el agente de programación de AI que elijas, como Antigravity, Claude o Codex."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
+          "cap": "Migración Views to Compose en Android Studio."
+        },
+        {
+          "t": "p",
+          "x": "Haz clic derecho en un archivo XML de diseño y elige Migrate to Compose, o elige Code > Migrate Project to Compose: el agente revisa tus diseños, crea una hoja de ruta priorizada y recomienda por dónde empezar. Los diseños se convierten en funciones @Composable, los temas y estilos se asignan a tu tema de Compose, y las pruebas existentes se adaptan en lugar de eliminarse."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
+          "cap": "Cómo el agente compara una pantalla migrada con la original."
+        },
+        {
+          "t": "p",
+          "x": "El agente compara capturas de pantalla de antes y después de la migración; Android Studio registra la comparación en un informe de auditoría visual y, si las pantallas aún no coinciden, el agente está diseñado para indicar qué difiere en lugar de dar la migración por terminada."
+        },
+        {
+          "t": "p",
+          "x": "El agente redacta un plan de migración y está diseñado para esperar tu aprobación antes de cambiar el código. Puedes poner la pantalla de Compose detrás de un feature flag y conservar el diseño XML como respaldo."
+        }
+      ]
+    },
+    "develop/github-desktop-4-copilot-commits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+        },
+        {
+          "t": "p",
+          "x": "Llega GitHub Desktop 4.0, con dos grandes cambios en la forma de hacer commits: cada cuenta tiene su propia identidad de commit y GitHub Copilot agrupa tus cambios en commits enfocados."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora, la cuenta asignada a un repositorio determinaba cómo iniciaba sesión Desktop, pero tus commits seguían usando el nombre y el correo de tu configuración de Git, de modo que un commit en un repositorio de trabajo podía llevar tu correo personal, o al revés. En GitHub Desktop 4.0 puedes definir un nombre y un correo de commit para cada cuenta, elegir qué repositorios usan una cuenta desde la configuración de Accounts, escoger una cuenta al crear un repositorio nuevo y optar por compartir estas identidades con aplicaciones de Git externas."
+        },
+        {
+          "t": "p",
+          "x": "Hasta ahora Copilot podía escribir el mensaje de un commit cada vez. Con Copilot-assisted commits, seleccionas los cambios que quieres incluir y Copilot planifica, divide y crea los commits por ti, cada uno enfocado y con su propio mensaje generado. Tú mantienes el control de las operaciones de Git y puedes recuperarte si algo sale mal."
+        },
+        {
+          "t": "p",
+          "x": "Copilot-assisted commits está disponible para los usuarios de todos los planes de GitHub Copilot. GitHub Desktop se descarga y usa gratis, y las funciones Copilot-powered requieren acceso a GitHub Copilot."
+        }
+      ]
+    },
+    "develop/goland-debugger-agent-skill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Una de tus pruebas de Go ha empezado a fallar. Con el skill goland-debugger de GoLand, puedes pedirle a tu agente de AI que haga la investigación. Puede pausar la ejecución, inspeccionar variables y seguir las llamadas que llevan al fallo."
+        },
+        {
+          "t": "video",
+          "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Las herramientas del depurador se encargan de acciones individuales, como fijar un punto de interrupción o leer una variable; el skill le indica al agente cómo combinarlas en una investigación. Ejecuta el escenario en una sesión de depuración en lugar de usar sentencias print o análisis estático, fija un punto de interrupción antes del arranque y, en la pausa, lee las variables locales y la pila de llamadas. Antes de editar cualquier código, debe encontrar el primer cambio de estado incorrecto e informar de los valores observados con sus ubicaciones exactas en el código fuente."
+        },
+        {
+          "t": "p",
+          "x": "En el proyecto de ejemplo, totalCents(10000, 1000) debería devolver 9000, pero devuelve 10000: total := total - discount oculta el total externo. Usa GoLand 2026.3.1 o posterior, activa goland-debugger en Settings | AI | Skills y utiliza un agente compatible con skills, como Claude Code, Codex o Junie."
+        }
+      ]
+    },
+    "develop/ox-agents-postquantum-tls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Los agentes de programación con AI están introduciendo criptografía vulnerable a la computación cuántica en nuevas aplicaciones y, en algunos casos, eliminando protecciones poscuánticas que ya venían activadas por defecto, según una investigación de OX Security."
+        },
+        {
+          "t": "p",
+          "x": "La firma ejecutó 30 tareas de desarrollo con Claude Code 2.1.337 usando cuatro modelos de Anthropic. Cuando se les pidió reforzar la configuración de TLS, los agentes a veces sustituyeron la lista de intercambio de claves integrada en el runtime por una escrita a mano. En 17 de 56 ejecuciones, es decir, el 30%, esas listas omitieron el intercambio de claves poscuántico."
+        },
+        {
+          "t": "p",
+          "x": "En una ejecución con Node.js, Claude Opus 5.5 configuró ecdhCurve como \"X25519:prime256v1:secp384r1\". \"Esto eliminó 5 de los 8 grupos predeterminados, incluido X25519MLKEM768, el único seguro frente a la computación cuántica\", dijo Siman Tov Bustan."
+        },
+        {
+          "t": "p",
+          "x": "Al escribir código de cifrado nuevo, los agentes usaron solo métodos clásicos en 43 de 64 ejecuciones, es decir, el 67%. Cuando una tarea indicaba que los datos debían permanecer confidenciales durante mucho tiempo, 18 de 20 ejecuciones (90%) usaron criptografía poscuántica."
+        },
+        {
+          "t": "p",
+          "x": "\"No hay ninguna línea eliminada para esa protección en el diff porque venía de los valores predeterminados del runtime\", dijo el analista Rahul Karne. OX señaló que el estudio usó un solo agente de programación, con una ejecución por tarea y modelo."
+        }
+      ]
+    },
+    "develop/copilot-programmatic-toolcalls": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ya es posible activar la llamada programática a herramientas en GitHub Copilot CLI, la GitHub Copilot app y el Copilot SDK, disponible en vista previa pública."
+        },
+        {
+          "t": "p",
+          "x": "En lugar de volver al modelo después de cada llamada a una herramienta, el modelo puede escribir un programa breve en JavaScript que Copilot ejecuta mediante la herramienta run_program para encadenar llamadas dependientes, recorrer elementos, filtrar salidas grandes y devolver solo el resultado final. Menos idas y vueltas con el modelo significan tareas de varios pasos más rápidas, menos ruido en la ventana de contexto y menor gasto de tokens en flujos de trabajo predecibles."
+        },
+        {
+          "t": "p",
+          "x": "Cómo funciona: los programas se ejecutan localmente en un entorno JavaScript restringido integrado en el runtime de Copilot, sin acceso directo al sistema de archivos, la red o la shell fuera de las herramientas existentes de Copilot. Cada programa y cada llamada a herramienta que invoca siguen pasando por las solicitudes de permiso, los hooks y la configuración de sandbox habituales."
+        },
+        {
+          "t": "p",
+          "x": "Activación: la llamada programática a herramientas está desactivada por defecto durante la vista previa pública. GitHub Copilot CLI (v1.0.123+): ejecute /settings programmaticToolCalling on (o active programmaticToolCalling en Behavior dentro de /settings) y reinicie Copilot CLI. GitHub Copilot app (v1.7.0+): active Programmatic tool calling en Settings → Experimental (se aplica a sesiones nuevas). Copilot SDK (v2.0.11+): establezca tools.programmaticToolCalling.enabled en true en las opciones de sesión."
+        },
+        {
+          "t": "p",
+          "x": "Disponibilidad: la llamada programática a herramientas está disponible en vista previa pública para todos los planes de GitHub Copilot, desactivada por defecto. En Copilot Business y Copilot Enterprise, el acceso sigue las políticas de Copilot ya vigentes en la organización."
+        }
+      ]
     }
   }
 }

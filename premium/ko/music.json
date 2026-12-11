@@ -18700,6 +18700,122 @@
           "x": "Anthropic, Amodei, Mann의 답변 기한은 2027년 1월 11일이다."
         }
       ]
+    },
+    "music/elevenlabs-impact-album-vol1": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ElevenLabs가 오늘 새 앨범 “Impact Album, Volume 1”을 발표한다. 목소리를 잃었거나 처음부터 갖지 못한 아티스트들이 만든 앨범으로, 오늘부터 누구나 ElevenMusic에서 들을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "University College London 언어치료사이자 ElevenLabs Impact Program 헬스케어 부문을 이끄는 Dr. Richard Cave는 최근 한 장면을 곁에서 지켜봤다. 뮤지션 Patrick Darling이 AI-generated 음성으로 Abbey Road의 Studio Three에서 음악을 녹음한 첫 사람이 된 순간이다. Darling은 겨우 29세에 운동신경세포질환(MND) 진단을 받았고, Cave와 동료는 그가 노래하는 방식을 담아 보이스 클론을 만들었다."
+        },
+        {
+          "t": "p",
+          "x": "지난달 New York에서 열린 ElevenLabs Summit에서 팀은 Eleven v4가 말할 때만큼 표현력 있게 노래한다는 걸 보여 줬다. Cave는 “그들 자신의 노래”라며 “녹음의 음정이 완벽하지 않았다면 노래 보이스 클론도 마찬가지”라고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+          "cap": "Impact Album, Volume 1 앨범 커버."
+        },
+        {
+          "t": "p",
+          "x": "Darling은 이 앨범에 참여한 뮤지션 일곱 명 가운데 하나다. Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova, Masatane Muto(EYE VDJ MASA)와 함께 랩, 블루그래스, 콜롬비아 민속음악(Colombian folk)을 넘나든다. Impact Program은 1 million 개의 목소리를 되살리거나 만들겠다고 약속했다. 영구적으로 목소리를 잃은 사람은 이제 ElevenMusic을 무료로 쓸 수 있다."
+        }
+      ]
+    },
+    "music/music-indie-labels-ai-licensing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+          "cap": "Credit: iStock Editorial / Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "2026년 하반기 Universal Music Group(UMG)은 ElevenLabs와 라이선스 계약을 맺었고, Suno는 Warner Music Group(WMG), BMG, Believe의 음악으로 학습한 새 AI 모델을 내놓았다. 최근 기업가치는 ElevenLabs가 $22 billion, Suno가 $5.4 billion으로 평가됐다. 이제 남은 질문은 독립 레이블이 생성형 AI에 어떻게 대응하느냐다."
+        },
+        {
+          "t": "p",
+          "x": "American Association of Independent Music(A2IM)의 CEO Ian Harrison은 600곳 넘는 독립 레이블을 대표한다. MIDiA Research에 따르면 인디는 음악 시장의 38% 이상을 차지한다. A2IM이 지지하는 법안은 NO FAKES Act와 TRAIN Act, 그리고 인디가 AI 기업과 집단으로 교섭할 수 있게 하는 Protect Working Musicians Act다. Harrison은 “그것이 어떤 모습일 수 있는지, 적어도 어떤 모습이어선 안 되는지 그 토대를 놓으려 한다”고 말한다. Merlin은 Udio와 라이선스 계약을 맺었다."
+        },
+        {
+          "t": "p",
+          "x": "ElevenLabs에게서 라이선스 계약을 제안받은 Secretly Publishing CEO Darius Van Arman은 소속된 모두에게 옵트인 기회를 줬다. 수천 곳 가운데 제안을 받아들인 쪽은 레이블 세 곳과 아티스트 일곱 명뿐이었다. Deezer는 매일 90,000개의 AI-generated 트랙이 올라온다고 밝혔고, Tidal은 석 달 동안 업로드의 43%가 AI-generated였다고 보고했다. Van Arman은 “초기 징후를 보면, 아니다, 꼬리가 제 몸을 먹고 있다”고 말한다."
+        }
+      ]
+    },
+    "music/suno-bond-capital-subpoena": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+          "cap": "Photo Credit: Wesley Tingey"
+        },
+        {
+          "t": "p",
+          "x": "UMG v. Suno 소송에서 소환장 분쟁이 여러 건 진행 중인 가운데, Bond Capital Management는 non-Warner 메이저들의 제출명령 신청을 대부분 막아냈다. 다만 무효화 신청과 제출명령 신청 대부분은 아직 결론이 나지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "MLC는 Udio와 Suno의 DSP-specific 스트리밍 데이터 요구를 승인하라는 치안판사의 late-November 권고에 반발하고 있다. “전례 없는 규모의 요청 데이터”와 여덟 개 스트리밍 플랫폼마다 따로 둬야 하는 저장소를 근거로 들며, 칠 년 보존 기간 전체 비용을 Udio가 미리 대라고 요구한다."
+        },
+        {
+          "t": "p",
+          "x": "치안판사는 명령에서 “Bond 같은 투자자의 내부 의견은 이 사건의 쟁점과 관련이 없으며”라고 했고, Suno의 사업 모델과 기업가치를 다룬 내부 분석도 같다고 봤다. 그래도 Bond는 “Suno 직원이나 그 밖의 누구와든 Suno에 대한 실제 또는 잠재적 투자를 논의한 회의나 통화를 기록한 메모, 요약, 디브리핑”을 넘겨야 한다."
+        },
+        {
+          "t": "p",
+          "x": "Ex-Menlo 파트너 C.C. Gong은 “개인적으로 음악 감상 대부분을 Suno로 옮겼다”는 트윗 때문에 증언 소환장을 받자, 이를 무효화해 달라며 16-page 분량의 신청서를 냈다. 그 트윗은 Plaintiffs(원고)의 음반 시장 피해를 두고 “아무것도 보여 주지 않는다”는 게 그의 주장이다."
+        }
+      ]
+    },
+    "music/mnemotif-reaper-melody-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "사람과 에이전트가 함께 음악을 만들 때 리드 멜로디 전개까지 맡기려면 편집 실행만으로는 부족하고 창작 판단이 필요하다. Mnemotif는 REAPER에 주제 중심 인지 증강(TCCA)을 구현해 인지적 근거와 실행을 나눴다. Creative Reflection은 곡별 주제 기억과 맥락적 음악 기대에서 끌어낸 근거를 공유 선율 후보 중심으로 정리한다. 에이전트는 자율성을 유지한 채 재사용·변주·대비를 해낸다."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+          "cap": "Fig. 1: TCCA는 음악적 근거 질의와 DAW 실행을 분리한다. 에이전트는 분석·후보 구성·프로젝트 편집을 오가며 작업한다."
+        },
+        {
+          "t": "p",
+          "x": "45회 실행(다섯 가지 구성, 아홉 개 곡-과제 쌍)에서 이중 자원 구성 두 가지는 모두 기준선이나 어떤 단일 자원 구성보다 평균 주제 커버리지가 높았다. 블라인드 비교에 참여한 청취자 20명은 실행 기능을 갖춘 기준선보다 완전한 TCCA를 더 많이 골랐다. 전체 선택의 72.2%, 주제 전개 선택의 76.7%가 TCCA 쪽이었다."
+        }
+      ]
+    },
+    "music/landr-fairtrade-anydistributor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "LANDR는 오늘 Fair Trade AI Access를 출시한다고 밝히고, 옵트인(opt-in) 방식 AI 라이선스 프로그램을 유통사와 상관없이 독립 아티스트에게 열었다. 아티스트는 돈을 내지 않고 이미 발매한 음악을 제출할 수 있다. 음악 소유권은 그대로 지키면서 적격 트랙마다 LANDR에서 $10 선급금을 받는다. 이 선급금은 나중에 AI 라이선스 수익 몫에서 회수된다."
+        },
+        {
+          "t": "p",
+          "x": "Fair Trade AI에 가입한 LANDR 아티스트는 30,000명이 넘는다. 어떤 녹음을 낼지는 아티스트가 직접 고른다. LANDR는 ElevenLabs 같은 AI 개발사와 라이선스 계약을 협상해 수익을 거두고, 그중 아티스트 몫을 나눠 준다."
+        },
+        {
+          "t": "p",
+          "x": "참여자는 LANDR가 받는 AI 라이선스 순수익의 25%를 나눠 갖는다. 가입은 무료이고 LANDR Distribution 구독도 필요 없다. 지금 쓰는 유통 방식도 그대로 둘 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "대상은 녹음과 그 바탕이 된 작곡을 아티스트가 모두 100% 소유하고 관리하는 트랙뿐이다. 선급금을 받았다면 선급금이 회수될 때까지, 또는 최대 24개월 중 먼저 오는 시점까지 녹음을 등록해 둬야 한다."
+        },
+        {
+          "t": "p",
+          "x": "LANDR 공동 창업자(co-founder)이자 CEO인 Pascal Pilon은 “독립 아티스트가 AI 발전에서 의미 있는 경제적 참여자가 돼야 한다고 믿는다”고 말했다."
+        }
+      ]
     }
   }
 }

@@ -1,51 +1,36 @@
 {
   "section": "games",
-  "now_iso": "2026-12-10T22:01:18Z",
+  "now_iso": "2026-12-11T22:00:40Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Unreal Engine 5.9 is now available",
-      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
-      "source": "Unreal Engine",
+      "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
+      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+      "source": "PocketGamer.biz",
       "category": "games",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "excerpt": "Unreal Engine 5.9 ships with Unreal Canvas (Experimental) for generating concept art, images, 3D meshes and video inside the editor, Unreal Assistant support for Claude Code, Codex, Cursor and OpenCode, and an auto-launching Unreal MCP with a new FabToolset; date from page (day only).",
-      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/cmx7o9c969ubh08ohha90vvem",
+      "published_iso": "2026-12-10T18:00:00+00:00",
+      "excerpt": "Tencent's LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and remix games.",
+      "og_image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg",
+      "note": "OFF-LIST domain (pocketgamer.biz); no on-list coverage found. Prompt-to-game is capped but Tencent counts as the 'different major vendor' exception.",
       "history_match": {
-        "score": 0.258,
-        "date": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=OjffwpbcQsQ",
-        "title": "Getting Started with Unreal MCP | Turn AI into Action in UE 5.8",
+        "score": 0.182,
+        "date": "2026-11-18",
+        "url": "https://www.gamesindustry.biz/unity-acquires-3d-asset-creator-synty-studios-artist-created-content-to-be-integrated-into-ai-game-creation-platform-unity-spark",
+        "title": "Unity acquires 3D asset creator Synty Studios; artist-created content to be integrated into AI game-creation platform Unity Spark",
         "band": "related"
       }
     },
     {
-      "title": "Unity 6.7 LTS is here: the best Unity yet and a bridge to Unity 7",
-      "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
-      "source": "Unity",
+      "title": "Tripo AI unveils H3.5, its print-ready, true fidelity, frontier 3D-native foundation model",
+      "url": "https://gamesbeat.com/tripo-ai-unveils-h3-5-its-print-ready-true-fidelity-frontier-3d-native-foundation-model/",
+      "source": "GamesBeat",
       "category": "games",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "excerpt": "Unity 6.7 LTS ships Unity CLI with agent plug-ins for Claude Code, Codex and Grok, Neural Texture Compression and on-device inference via Sentis as the start of Unity Neural, plus a Project Auditor for Unity 7 migration (date from page, day only).",
-      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png",
+      "published_iso": "2026-12-08T14:00:00+00:00",
+      "excerpt": "Tripo AI released H3.5, the next H-series 3D-native foundation model after H3.1, generating high-poly game assets and print-ready meshes up to 5M faces with upgraded texturing, retopology and local regeneration.",
+      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/tripo.jpg",
+      "note": "New model version (passes Tripo cap). Also 80.lv / pocketgamer.biz coverage.",
       "history_match": {
-        "score": 0.393,
-        "date": "2026-11-22",
-        "url": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
-        "title": "Unite Tokyo 2026 Keynote recap: Unity Neural (neural texture compression), official coding-agent plug-ins for Claude/Codex/Antigravity/Grok, AI Asset Library search",
-        "band": "related"
-      },
-      "cluster": "c1"
-    },
-    {
-      "title": "Tripo Introduces H3.5, a New Model Built for Printing and High-Poly Assets",
-      "url": "https://80.lv/articles/tripo-introduces-h3-5-a-new-model-built-for-printing-and-high-poly-assets",
-      "source": "80 Level",
-      "category": "games",
-      "published_iso": "2026-12-10T07:22:00+00:00",
-      "excerpt": "H3.5 is built for 3D printing and high-poly game assets. According to its developers, it turns a reference image into a 3D form while preserving proportions, structure and fine details, and fills in the areas the reference doesn't show.",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51369/images/6b1a534b697d0/contain_1200x630.jpg",
-      "history_match": {
-        "score": 0.167,
+        "score": 0.176,
         "date": "2026-12-10",
         "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
         "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
@@ -53,57 +38,21 @@
       }
     },
     {
-      "title": "This Blender Tool Makes Full-Body Character Posing Easier",
-      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender",
-      "source": "80 Level",
-      "category": "games",
-      "published_iso": "2026-12-09T15:13:00+00:00",
-      "excerpt": "Blaze AutoPose, a Blender add-on that uses an AI-driven approach to full-body character posing (compared to Cascadeur), lets users keyframe results or record a posing session as animation.",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
-    },
-    {
-      "title": "Unity 6.7 LTS is Out Now With Real-Time Bounce Lighting Without Baking",
-      "url": "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking",
-      "source": "80 Level",
-      "category": "games",
-      "published_iso": "2026-12-09T19:11:00+00:00",
-      "excerpt": "Unity 6.7 LTS adds real-time global illumination without light baking, neural texture compression, and a Project Auditor view that flags potential Unity 7 migration issues.",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51384/images/6b19a7e7f0f79/contain_1200x630.jpg",
-      "history_match": {
-        "score": 0.18,
-        "date": "2026-11-22",
-        "url": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
-        "title": "Unite Tokyo 2026 Keynote recap: Unity Neural (neural texture compression), official coding-agent plug-ins for Claude/Codex/Antigravity/Grok, AI Asset Library search",
-        "band": "related"
-      },
-      "cluster": "c1"
-    },
-    {
-      "title": "Indie studio says Epic asked to use AI in Fortnite crossover – a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
-      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-12-10T16:19:25Z",
-      "excerpt": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg"
-    },
-    {
-      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-      "source": "GamesIndustry.biz",
-      "category": "games",
-      "published_iso": "2026-12-10T15:00:00+00:00",
-      "excerpt": "CTO Luis Villegas said \"AI has been the perfect excuse\" for PS to look at optimising pipelines and free up developers to focus on creative tasks",
-      "og_image": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
       "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
       "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
       "source": "GamesIndustry.biz",
       "category": "games",
       "published_iso": "2026-12-09T09:59:40+00:00",
-      "excerpt": "CFO Piotr Nielubowicz clarifies tools will not be used for writing, graphics, animation or music",
-      "og_image": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "excerpt": "CD Projekt CFO Piotr Nielubowicz says the studio is building internal AI-based tools for efficiency, but they will not be used for writing, graphics, animation or music in The Witcher 4 or Cyberpunk 2.",
+      "og_image": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "note": "Archive already has a CDPR co-CEO 'AI only as a supporting tool' card; check overlap. Alt URLs: eurogamer, gamesradar, gamespot.",
+      "history_match": {
+        "score": 0.184,
+        "date": "2026-12-11",
+        "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+        "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+        "band": "related"
+      }
     },
     {
       "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
@@ -111,117 +60,28 @@
       "source": "GamesIndustry.biz",
       "category": "games",
       "published_iso": "2026-12-09T12:09:20+00:00",
-      "excerpt": "\"We have always encouraged our teams to experiment and explore new ways of doing things, and that applies here too (with guardrails)\"",
+      "excerpt": "After the Crusader Kings 3 Silk and Silver backlash, Paradox published a company-wide explanation of how its teams use AI (with guardrails), tighter quality checks and expanded Steam AI disclosure.",
       "og_image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "note": "Follow-up to CK3 director story (published 12-05): this is a formal company-wide statement. Alt: RPS (Stellaris/Victoria 3/Afterworld detail), Aftermath, 80.lv, PC Gamer EU5.",
       "history_match": {
-        "score": 0.179,
+        "score": 0.307,
         "date": "2026-12-05",
         "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
         "title": "Crusader Kings 3 director admits he used AI to help write new scenes that \"did not meet our quality standards,\" and promises rewritten events are coming soon",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Assetto Corsa EVO Quietly Becomes the Eighth Game With Official NVIDIA DLSS 5 Support, and Developers Have Provided Seven Adjustable Settings for Players",
-      "url": "https://wccftech.com/assetto-corsa-evo-official-nvidia-dlss-5-support/",
-      "source": "Wccftech",
-      "category": "games",
-      "published_iso": "2026-12-10T14:00:00+00:00",
-      "excerpt": "Kunos Simulazioni has integrated official NVIDIA DLSS 5 support into Assetto Corsa EVO with the newly released Update 0.10.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DLSS-5-Assetto-Corsa-EVO-1920x1080.jpg"
-    },
-    {
-      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
-      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
-      "source": "Wccftech",
-      "category": "games",
-      "published_iso": "2026-12-10T18:00:00+00:00",
-      "excerpt": "Microsoft's DirectX Compute Graph Compiler aims to unlock more AI performance from existing hardware, with an open-source release planned for early 2027.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-30.jpg",
-      "history_match": {
-        "score": 0.191,
-        "date": "2026-12-03",
-        "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
-        "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Paradox Tries To 'Clarify' Company-Wide AI Usage, Commits Public Self-Own Instead",
-      "url": "https://aftermath.site/paradox-ai-crusader-kings-euv-vic3/",
-      "source": "Aftermath",
-      "category": "games",
-      "published_iso": "2026-12-09T22:37:39.000Z",
-      "excerpt": "Paradox published a company-wide clarification of how its teams use AI across Crusader Kings, Europa Universalis, Victoria and other titles after the CK3 DLC backlash; Aftermath argues the statement backfired.",
-      "og_image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-10-083550.png"
-    },
-    {
-      "title": "Europa Universalis 5's game director says he's trying to save jobs with AI",
-      "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
-      "source": "PC Gamer",
-      "category": "games",
-      "published_iso": "2026-12-09T16:37:11Z",
-      "excerpt": "Paradox's EU5, CK3, Stellaris, Victoria, Afterworld and Age of Wonders teams are all using AI now.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg"
-    },
-    {
-      "title": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
-      "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-      "source": "Rock Paper Shotgun",
-      "category": "games",
-      "published_iso": "2026-12-08T19:11:30+00:00",
-      "excerpt": "After the Crusader Kings 3 AI controversy, developers of Stellaris, Victoria 3 and Afterworld detailed how and why they use AI tools in development.",
-      "og_image": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-12-05",
-        "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-        "title": "Crusader Kings 3 director admits he used AI to help write new scenes that \"did not meet our quality standards,\" and promises rewritten events are coming soon",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
-      "url": "https://gamesbeat.com/ai-powered-gta-vi-clones-underscore-the-urgency-of-rockstars-q1-2027-pc-release-plans/",
-      "source": "GamesBeat",
-      "category": "games",
-      "published_iso": "2026-12-09T17:31:54+00:00",
-      "excerpt": "The rise of AI-powered GTA VI clones highlights why it makes sense for Take-Two Interactive to publish the game's official PC port in Q1 2027.",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/GTAVI-17-1.jpg",
-      "history_match": {
-        "score": 0.278,
-        "date": "2026-12-08",
-        "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-        "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Roblox faces backlash over AI tool that lets players create games with text prompts",
-      "url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
-      "source": "Dexerto",
-      "category": "games",
-      "published_iso": "2026-12-09T13:55:57.000Z",
-      "excerpt": "Roblox plans to expand Build’s capabilities beyond text prompts, allowing users to sketch level layouts and upload reference images.",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/05/24/Roblox-logo.jpg",
-      "history_match": {
-        "score": 0.265,
-        "date": "2026-12-09",
-        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-        "title": "Roblox's AI game-making tool is rolling out in the US",
         "band": "related"
       }
     },
     {
       "title": "Is Hanbok Chinese Attire? 'Petit Planet' Responds to AI Answer Controversy: \"Investigating Specific Cause\"",
-      "url": "https://www.invenglobal.com/articles/29662/is-hanbok-chinese-attire-petit-planet-responds-to-ai-answer-controversy-investigating-specific-cause",
+      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
       "source": "Inven Global",
       "category": "games",
       "published_iso": "2026-12-07T10:01:35+00:00",
-      "excerpt": "HoYoverse's new title 'Petit Planet' has sparked controversy over cultural appropriation after an in-game AI character referred to Hanbok as \"traditional Chinese clothing.\" HoYover...",
+      "excerpt": "HoYoverse's Petit Planet drew backlash after an in-game LLM-driven AI NPC called hanbok 'traditional Chinese clothing'; HoYoverse blamed an AI interpretation error and says it is fixing it.",
       "og_image": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+      "note": "Major-publisher LLM NPC failure in a shipped game. Archive has an earlier Petit Planet AI-NPC guardrails card - this is the follow-up incident.",
       "history_match": {
-        "score": 0.233,
+        "score": 0.273,
         "date": "2026-11-22",
         "url": "https://www.gamespot.com/articles/how-hoyoverse-is-keeping-petit-planets-ai-npcs-from-harassing-players/",
         "title": "How HoYoverse Is Keeping Petit Planet's AI NPCs From Harassing Players",
@@ -229,69 +89,158 @@
       }
     },
     {
-      "title": "Why does AI art keep changing your character, and how are teams fixing it?",
-      "url": "https://mobidictum.com/how-fix-ai-art-keep-changing-your-characters/",
-      "source": "Mobidictum",
+      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+      "source": "GamesRadar+",
       "category": "games",
-      "published_iso": "2026-12-03T10:00:00+03:00",
-      "excerpt": "AI image generators can produce some impressive character illustrations from a single prompt, but creating the same character again in a different pose,",
-      "og_image": "https://mobidictum.com/wp-content/uploads/2026/12/ludo_ai_sprite_generator.jpg"
+      "published_iso": "2026-12-11T01:40:25Z",
+      "excerpt": "Manni L. Perez, winning Best Performance at The Game Awards 2026 for GTA 6's Lucia, used her speech to thank 'real people... not just systems, not just AI', amid the performer fight over AI.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg",
+      "note": "TGA AI-axis moment; no formal studio response - curator to judge against TGA rule."
+    },
+    {
+      "title": "Following AI cheating incident, Cygames to reconsider online tournaments and possibly reduce cash prizes for Shadowverse: Worlds Beyond",
+      "url": "https://automaton-media.com/en/news/following-ai-cheating-incident-cygames-to-reconsider-online-tournaments-and-possibly-reduce-cash-prizes-for-shadowverse-worlds-beyond/",
+      "source": "AUTOMATON WEST",
+      "category": "games",
+      "published_iso": "2026-12-10T03:37:21+00:00",
+      "excerpt": "After a player topped four of seven ranked classes using a self-made card-game AI, Cygames says it is reconsidering online tournaments and may cut cash prizes for Shadowverse: Worlds Beyond.",
+      "og_image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261210-76398-header.jpg",
+      "note": "Follow-up to Shadowverse AI ban (12-10); qualifies only if tournament change counts as formal action.",
+      "history_match": {
+        "score": 0.319,
+        "date": "2026-12-07",
+        "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+        "title": "Shadowverse: Worlds Beyond players top the ladder using an in-development card-game AI; Cygames weighing response",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution - Dream-Cubed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+      "source": "Tom's Hardware",
+      "category": "games",
+      "published_iso": "2026-12-09T10:00:00Z",
+      "excerpt": "NYU and Sakana AI's Dream-Cubed is a large-scale dataset and set of models trained on billions of cubes that generate editable Minecraft worlds at block resolution.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg",
+      "note": "OFF-LIST domain; no on-list coverage found. Procedural/world generation research."
+    },
+    {
+      "title": "xQc is building a Roblox game with Claude and his AI workers already 'took a break' to play it",
+      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+      "source": "Dexerto",
+      "category": "games",
+      "published_iso": "2026-12-11T16:27:14Z",
+      "excerpt": "Streamer xQc put a team of Claude agents to work building his Roblox game, live on stream.",
+      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/xqc-claude-roblox-game.jpg",
+      "note": "Creator/agentic dev anecdote; weak.",
+      "history_match": {
+        "score": 0.19,
+        "date": "2026-12-09",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "title": "Roblox's AI game-making tool is rolling out in the US",
+        "band": "related"
+      }
+    },
+    {
+      "title": "NC AI, K-뉴딜 아카데미 교육생 대상 '바르코 공모전' 개최",
+      "url": "https://www.inews24.com/view/2033979",
+      "source": "아이뉴스24",
+      "category": "games",
+      "published_iso": "2026-12-11T11:49:32+09:00",
+      "excerpt": "NC AI가 KMAC과 함께 K-뉴딜 아카데미 교육생들이 생성형 AI 플랫폼 VARCO로 개발한 게임을 겨루는 공모전을 연다. 슬롯바운드 김민 대표 등 현업 개발자가 본선 심사.",
+      "og_image": "https://image.inews24.com/v1/bc5a4409c4c6c3.jpg",
+      "note": "Contest; weak.",
+      "history_match": {
+        "score": 0.176,
+        "date": "2026-11-16",
+        "url": "https://zdnet.co.kr/view/?no=20261113120913",
+        "title": "NC AI, 게임 제작 AI '바르코' 활용 확대…개발자 커뮤니티 가동",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Automate 3D Data Prep with AI Agents and Pipelines: Four workflows from Unity experts",
+      "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+      "source": "Unity Blog",
+      "category": "games",
+      "published_iso": "2026-12-11T00:00:00Z",
+      "excerpt": "Unity lays out four AI-agent workflows that automate 3D data preparation with Unity Asset Transformer, Asset Manager and Pipeline Automation.",
+      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg",
+      "note": "Page gives date only (2026-12-11); vendor how-to, industry-leaning.",
+      "history_match": {
+        "score": 0.211,
+        "date": "2026-12-10",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
+        "band": "related"
+      }
+    },
+    {
+      "title": "2D vs 3D Games: What to Choose for Your First AI-Built Game",
+      "url": "https://unity.com/blog/2d-vs-3d-games",
+      "source": "Unity Blog",
+      "category": "games",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "excerpt": "Unity guide on how choosing 2D or 3D changes what you describe, what you check and what you can finish when building a game with AI.",
+      "og_image": "https://unity.com/unity-logo-2024.png",
+      "note": "Date only; Unity Spark-adjacent explainer (prompt-to-game capped).",
+      "history_match": {
+        "score": 0.29,
+        "date": "2026-12-10",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
+        "band": "related"
+      },
+      "cluster": "c11"
+    },
+    {
+      "title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
+      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+      "source": "PocketGamer.biz",
+      "category": "games",
+      "published_iso": "2026-12-11T11:10:00+00:00",
+      "excerpt": "At PGC Jordan, Golden Lynx's Farah Abandah and Maysalward's Nour Khrais said AI pays off only when experienced people decide which tasks it gets - e.g. GDD drafts in minutes then hours of fixes.",
+      "og_image": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg",
+      "note": "OFF-LIST domain; studio workflow panel."
+    },
+    {
+      "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く\"AI時代の創作論\"",
+      "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+      "source": "GameBusiness.jp",
+      "category": "games",
+      "published_iso": "2026-12-08T19:30:03+09:00",
+      "excerpt": "元セガのクリエイター、ゾルゲ市蔵（岡野哲）氏が生成AIを全面活用したPC向け2Dラン＆ガンを半年で制作。ディレクション主導の開発体制やAI活用公言への反応を聞いた。",
+      "og_image": "https://www.gamebusiness.jp/imgs/ogp_f/208246.png",
+      "note": "OFF-LIST (sister site of Game*Spark, which syndicated it; gamespark URL unresolved).",
+      "history_match": {
+        "score": 0.292,
+        "date": "2026-12-08",
+        "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
+        "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」",
+        "band": "related"
+      },
+      "cluster": "c11"
     }
   ],
   "dedup": {
-    "dropped": 5,
-    "kept": 19,
+    "dropped": 2,
+    "kept": 14,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
-    "dropped": [
-      {
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
-        "title": "『Slay the Spire 2』のアセンション10で“勝率99.8％”のAI現る、まさかの「防御」強化推し。勝ち方が渋すぎる、鉄壁AIディフェクト",
-        "match": {
-          "score": 0.584,
-          "date": "2026-11-27",
-          "url": "https://automaton-media.com/articles/newsjp/20261126-481134/",
-          "title": "『Slay the Spire 2』の超難関アセンション10を「80％クリアできるAI」が誕生。142億回の決断と“先読み”で、猛者の領域に"
-        }
-      }
-    ],
-    "review": 10,
+    "dropped": [],
+    "review": 11,
     "same_story_pairs": [
       [
-        "https://unity.com/blog/unity-6.7-lts-is-now-available",
-        "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking",
-        0.319
+        "https://unity.com/blog/2d-vs-3d-games",
+        "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+        0.312
       ]
     ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-11",
-      "title": "Unreal Engine 5.9 Preview Is Out & It Was Built With AI",
-      "url": "https://80.lv/articles/unreal-engine-5-9-preview-is-out-it-was-built-with-ai/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "ゲーム日本語化ツール「PCOT」次のアプデで開発終了へ。AIの進化で“セルフ直接日本語化”の未来が見えたため",
-      "url": "https://automaton-media.com/articles/newsjp/20261110-478520/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Claude Fable 5.2 Builds Playable Gears of War: E-Day Clone From Three-Line Prompt",
-      "url": "https://wccftech.com/claude-fable-5-2-builds-playable-gears-of-war-e-day-clone-from-three-line-prompt-but-estimated-cost-reaches-15000/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "House House clarifies use of AI tools in Big Walk's \"final stage of development\"",
-      "url": "https://www.gamesindustry.biz/house-house-clarifies-use-of-ai-tools-in-big-walks-final-stage-of-development"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Educational game dev program cancelled because students were submitting games made entirely with AI",
-      "url": "https://www.pcgamer.com/software/ai/educational-game-dev-program-cancelled-because-students-were-submitting-games-made-entirely-with-ai/"
-    },
     {
       "date": "2026-11-12",
       "title": "Creators Built Playable Worlds, VR Games & Digital Pets for Tripothon",
@@ -1006,6 +955,31 @@
       "date": "2026-12-10",
       "title": "It looks like Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\" - here are the games that use it",
       "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Unity 6.7 LTS is here: the best Unity yet and a bridge to Unity 7",
+      "url": "https://unity.com/blog/unity-6.7-lts-is-now-available"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
+      "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Indie studio says Epic asked to use AI in Fortnite crossover – a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
+      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Unreal Engine 5.9 is now available",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"
     }
   ]
 }

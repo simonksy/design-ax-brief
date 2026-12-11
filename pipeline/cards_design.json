@@ -1,1197 +1,311 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "design",
   "cards": [
     {
-      "id": "figma-agent-prototyping",
+      "id": "flora-ivy-assistant",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Figma, 에이전트로\n프로토타입 만든다",
-      "body": "Figma 에이전트로 프로토타입을 만들고, 전환엔 이징·타이밍 변수를 건다.",
-      "mini_headline": "Figma 에이전트 프로토타입",
-      "tool": "Social",
-      "source": "Figma (YouTube)",
-      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
-      "accent": "#ff2d55",
+      "headline": "FLORA의 Ivy,\n디자인 앱 안에서 작동",
+      "body": "FLORA의 Ivy는 디자인 앱을 직접 열어 작업하고 편집 가능한 파일을 내준다.",
+      "mini_headline": "FLORA, Ivy 출시",
+      "tool": "Figma",
+      "source": "FLORA",
+      "url": "https://flora.ai/blog/introducing-ivy",
+      "accent": "#0070f3",
       "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "video",
-            "yt": "fGh48uaLH3k"
-          },
-          {
-            "t": "p",
-            "x": "이제 Figma 에이전트로 프로토타입을 만들 수 있다. 프로토타입 전환에는 이징과 타이밍 변수를 걸고, 모션 프레임과 인스턴스는 자동 재생과 반복을 설정한다."
-          },
-          {
-            "t": "p",
-            "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Figma brings its agent\nto prototyping",
-          "body": "Figma now lets you prototype with its agent and apply easing and timing variables to prototype transitions.",
-          "mini_headline": "Figma agent prototypes",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "You can now prototype with Figma agent, apply easing and timing variables for prototype transitions, and set autoplay and looping of motion frames and instances."
-              },
-              {
-                "t": "p",
-                "x": "0:00 Intro · 0:16 Motion frame autoplay settings in prototypes · 0:45 Motion playback loop options · 1:16 Easing & timing variables on transitions · 2:14 Swapping modes in the Appearance panel · 2:42 Prototyping with the Figma agent · 2:54 Writing the prompt on the canvas · 3:36 Running the agent · 3:57 Testing the prototype · 4:30 Outro"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Figma, 에이전트로\n프로토타입 만든다",
-          "body": "Figma 에이전트로 프로토타입을 만들고, 전환엔 이징·타이밍 변수를 건다.",
-          "mini_headline": "Figma 에이전트 프로토타입",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "이제 Figma 에이전트로 프로토타입을 만들 수 있다. 프로토타입 전환에는 이징과 타이밍 변수를 걸고, 모션 프레임과 인스턴스는 자동 재생과 반복을 설정한다."
-              },
-              {
-                "t": "p",
-                "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Figmaのエージェントが\nプロトタイプ作成に",
-          "body": "Figmaのエージェントでプロトタイプを作り、遷移にイージングとタイミング変数を使える。",
-          "mini_headline": "Figmaエージェントでプロトタイプ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "Figmaエージェントでプロトタイプを作成し、プロトタイプの遷移にイージングとタイミングの変数を適用し、モーションフレームとインスタンスの自動再生とループを設定できるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma 把智能体\n带进原型设计",
-          "body": "Figma 现可用其智能体制作原型，并为原型过渡应用缓动与时间变量。",
-          "mini_headline": "Figma 智能体做原型",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "现在可以用 Figma 智能体制作原型，为原型过渡应用缓动和时间变量，并设置动效帧和实例的自动播放与循环。"
-              },
-              {
-                "t": "p",
-                "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Figma lleva su agente\nal prototipado",
-          "body": "Figma ya permite crear prototipos con su agente y aplicar variables de easing y tiempo a las transiciones.",
-          "mini_headline": "Prototipos con el agente de Figma",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "Ahora es posible crear prototipos con el agente de Figma, aplicar variables de easing y tiempo a las transiciones de los prototipos, y configurar la reproducción automática y el bucle de los frames de movimiento y las instancias."
-              },
-              {
-                "t": "p",
-                "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Figma, 에이전트로\n프로토타입 만든다",
-          "body": "Figma 에이전트로 프로토타입을 만들고 전환에 이징·타이밍 변수를 적용한다.",
-          "mini_headline": "Figma 에이전트 프로토타입",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "이제 Figma 에이전트로 프로토타입을 만들고, 프로토타입 전환에 이징과 타이밍 변수를 적용하며, 모션 프레임과 인스턴스의 자동 재생과 반복을 설정할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Figmaのエージェントが\nプロトタイプ作成に",
-          "body": "Figmaのエージェントでプロトタイプを作り、遷移にイージングとタイミング変数を使える。",
-          "mini_headline": "Figmaエージェントでプロトタイプ",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "Figmaエージェントでプロトタイプを作成し、プロトタイプの遷移にイージングとタイミングの変数を適用し、モーションフレームとインスタンスの自動再生とループを設定できるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma 把智能体\n带进原型设计",
-          "body": "Figma 现可用其智能体制作原型，并为原型过渡应用缓动与时间变量。",
-          "mini_headline": "Figma 智能体做原型",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "现在可以用 Figma 智能体制作原型，为原型过渡应用缓动和时间变量，并设置动效帧和实例的自动播放与循环。"
-              },
-              {
-                "t": "p",
-                "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Figma lleva su agente\nal prototipado",
-          "body": "Figma ya permite crear prototipos con su agente y aplicar variables de easing y tiempo a las transiciones.",
-          "mini_headline": "Prototipos con el agente de Figma",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "fGh48uaLH3k"
-              },
-              {
-                "t": "p",
-                "x": "Ahora es posible crear prototipos con el agente de Figma, aplicar variables de easing y tiempo a las transiciones de los prototipos, y configurar la reproducción automática y el bucle de los frames de movimiento y las instancias."
-              },
-              {
-                "t": "p",
-                "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "adobe-meta-muse-agent",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
-      "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
-      "mini_headline": "Adobe, Meta Muse 합류",
-      "tool": "AI Workflow",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-            "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
-          },
-          {
-            "t": "p",
-            "x": "Adobe가 Muse용 Adobe 통합을 내놓으며 크리에이티브 제품군 도구 네 가지를 AI 에이전트에 들였다. 출시 시점에 Adobe for Muse가 연동하는 서비스는 Express, Photoshop, Lightroom, Acrobat이다. Adobe 커넥터가 있으면 Adobe 소프트웨어로 옮겨 가지 않고 Muse 안에서 이 기능을 쓰고, 이미지와 PDFs 작업도 에이전트에게 맡긴다. 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 지금은 US 사용자만 쓸 수 있고, 다른 시장은 나중에 추가된다."
-          },
-          {
-            "t": "p",
-            "x": "Adobe는 Meta 플랫폼 연동과 함께 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 에이전틱 AI가 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓰게 된다. Copilot 기업 고객 전용인 비즈니스 계약이지만, 대형 기업용 플랫폼 두 곳이 맞물리면 해당 사용자의 시간을 크게 아낄 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Adobe는 자체 도구 Firefly를 만들면서도 여러 AI 기업과 손잡아 왔다. 올해는 ChatGPT, Claude 커넥터에 기능을 꾸준히 보탰다. 이날 발표에는 Anthropic 챗봇에서 이미지를 더 정밀하고 통제된 방식으로 편집하게 해 주는 Adobe Claude 커넥터 업데이트도 들어 있다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Adobe tools come to\nMeta's Muse agent",
-          "body": "Adobe for Muse lets Meta's agent use Express, Photoshop, Lightroom and Acrobat tools for users in the US.",
-          "mini_headline": "Adobe joins Meta Muse",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "Illustration of a chat window with Meta's Muse tasking the AI agent to work on a PDF. (Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe has launched Adobe integration for Muse, bringing a quartet of tools in its creative suite to the AI agent. At launch, Adobe for Muse can work with the Express, Photoshop, Lightroom and Acrobat services. The Adobe connector means a user can access those capabilities and have their agent execute tasks with images and PDFs all within Muse, taking away the need for switching into the Adobe software. Users can ask their Muse agent to connect with Adobe in the chat window or manually link their accounts in Muse's settings menu. For now, the launch is limited to US users, although more markets will be added later."
-              },
-              {
-                "t": "p",
-                "x": "In addition to the new tie-in with Meta's platform, Adobe also shared that it is launching a connector for Microsoft's Copilot Cowork. This agentic AI option from Microsoft is getting access to a more comprehensive set of Adobe's Creative Cloud software across the Microsoft 365 package. It's a business-focused deal, only available to Copilot enterprise customers, but the link-up between these two major corporate platforms could be a big time-saver for that target audience."
-              },
-              {
-                "t": "p",
-                "x": "Adobe has been casting a wide net for partnerships with AI companies, even as it develops its own tool in Firefly. It has been adding more capabilities to its connectors with ChatGPT and Claude over the course of this year. Today's news included an update to Adobe's Claude connector to offer more precise and controlled image editing in the Anthropic chatbot."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
-          "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
-          "mini_headline": "Adobe, Meta Muse 합류",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe가 Muse용 Adobe 통합을 내놓으며 크리에이티브 제품군 도구 네 가지를 AI 에이전트에 들였다. 출시 시점에 Adobe for Muse가 연동하는 서비스는 Express, Photoshop, Lightroom, Acrobat이다. Adobe 커넥터가 있으면 Adobe 소프트웨어로 옮겨 가지 않고 Muse 안에서 이 기능을 쓰고, 이미지와 PDFs 작업도 에이전트에게 맡긴다. 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 지금은 US 사용자만 쓸 수 있고, 다른 시장은 나중에 추가된다."
-              },
-              {
-                "t": "p",
-                "x": "Adobe는 Meta 플랫폼 연동과 함께 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 에이전틱 AI가 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓰게 된다. Copilot 기업 고객 전용인 비즈니스 계약이지만, 대형 기업용 플랫폼 두 곳이 맞물리면 해당 사용자의 시간을 크게 아낄 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Adobe는 자체 도구 Firefly를 만들면서도 여러 AI 기업과 손잡아 왔다. 올해는 ChatGPT, Claude 커넥터에 기능을 꾸준히 보탰다. 이날 발표에는 Anthropic 챗봇에서 이미지를 더 정밀하고 통제된 방식으로 편집하게 해 주는 Adobe Claude 커넥터 업데이트도 들어 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MetaのMuseに\nAdobeのツールが加わる",
-          "body": "Adobe for MuseでMetaのエージェントがUSでAdobeツールを使える。",
-          "mini_headline": "AdobeがMeta Museに参加",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "MetaのMuseでAIエージェントにPDFの作業を任せるチャット画面のイラスト。(Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "AdobeはMuse向けのAdobe統合を開始し、クリエイティブスイートの四つのツールをAIエージェントに提供した。開始時点でAdobe for MuseはExpress、Photoshop、Lightroom、Acrobatの各サービスに対応する。Adobeコネクターにより、ユーザーはAdobeのソフトウェアに切り替えることなく、Muse内でこれらの機能を使い、画像やPDFsの作業をエージェントに実行させられる。チャット画面でMuseエージェントにAdobeとの接続を頼むか、Museの設定メニューで手動でアカウントを連携すればよい。現時点ではUSのユーザーに限られるが、今後ほかの市場にも広がる予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "Metaのプラットフォームとの新たな連携に加え、AdobeはMicrosoftのCopilot Cowork向けコネクターも提供すると明らかにした。MicrosoftのこのエージェンティックAIは、Microsoft 365パッケージ全体で、AdobeのCreative Cloudソフトウェアのより包括的な機能を使えるようになる。Copilotのエンタープライズ顧客のみが利用できるビジネス向けの取り組みだが、二つの大手企業向けプラットフォームの連携は、対象ユーザーにとって大きな時間の節約になりうる。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは自社ツールFireflyを開発する一方で、AI企業との提携を幅広く進めてきた。今年はChatGPTやClaudeとのコネクターに機能を追加し続けている。今回の発表には、Anthropicのチャットボットでより精密で制御された画像編集を可能にする、AdobeのClaudeコネクターのアップデートも含まれた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Adobe工具\n接入Meta的Muse智能体",
-          "body": "Adobe for Muse让Meta智能体为US用户调用Photoshop等工具。",
-          "mini_headline": "Adobe接入Meta Muse",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "插图：Meta的Muse在聊天窗口中让AI智能体处理一份PDF。(Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe推出了面向Muse的Adobe集成，把其创意套件中的四款工具带给这一AI智能体。上线时，Adobe for Muse可配合Express、Photoshop、Lightroom和Acrobat服务使用。借助Adobe连接器，用户无需切换到Adobe软件，就能在Muse内使用这些功能，并让智能体处理图像和PDFs相关任务。用户可以在聊天窗口中让Muse智能体连接Adobe，也可以在Muse的设置菜单中手动关联账户。目前仅面向US用户推出，之后会增加更多市场。"
-              },
-              {
-                "t": "p",
-                "x": "除了与Meta平台的新合作，Adobe还宣布推出面向Microsoft的Copilot Cowork的连接器。Microsoft的这一智能体AI将能在整个Microsoft 365套件中使用更全面的Adobe Creative Cloud软件。这是一项面向企业的合作，仅向Copilot企业客户开放，但这两大企业平台的联手可能为目标用户节省大量时间。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe一边开发自家工具Firefly，一边广泛寻求与AI公司合作。今年以来，它不断为ChatGPT和Claude的连接器增加功能。今天的消息还包括Adobe Claude连接器的更新，可在Anthropic的聊天机器人中提供更精确、更可控的图像编辑。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Las herramientas de Adobe\nllegan al agente Muse de Meta",
-          "body": "Adobe for Muse permite al agente de Meta usar Express, Photoshop, Lightroom y Acrobat para usuarios en US.",
-          "mini_headline": "Adobe se suma a Meta Muse",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "Ilustración de una ventana de chat en la que Muse de Meta encarga al agente de AI trabajar en un PDF. (Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe lanzó la integración de Adobe para Muse, que lleva cuatro herramientas de su suite creativa al agente de AI. En el lanzamiento, Adobe for Muse funciona con los servicios Express, Photoshop, Lightroom y Acrobat. El conector de Adobe permite acceder a esas funciones y hacer que el agente ejecute tareas con imágenes y PDFs sin salir de Muse, de modo que ya no hace falta cambiar al software de Adobe. Los usuarios pueden pedir a su agente de Muse que se conecte con Adobe en la ventana de chat o vincular sus cuentas manualmente en el menú de configuración de Muse. Por ahora, el lanzamiento se limita a usuarios en US, aunque más adelante se sumarán otros mercados."
-              },
-              {
-                "t": "p",
-                "x": "Además de la nueva integración con la plataforma de Meta, Adobe anunció que lanza un conector para Copilot Cowork de Microsoft. Esta opción de AI agéntica de Microsoft obtiene acceso a un conjunto más completo del software Creative Cloud de Adobe en todo el paquete Microsoft 365. Es un acuerdo orientado a empresas, disponible solo para clientes empresariales de Copilot, pero la unión de estas dos grandes plataformas corporativas podría ahorrar mucho tiempo a ese público."
-              },
-              {
-                "t": "p",
-                "x": "Adobe ha buscado alianzas amplias con empresas de AI, incluso mientras desarrolla su propia herramienta, Firefly. A lo largo de este año ha ido sumando funciones a sus conectores con ChatGPT y Claude. El anuncio de hoy incluye una actualización del conector de Adobe para Claude que ofrece una edición de imágenes más precisa y controlada en el chatbot de Anthropic."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Meta Muse에\nAdobe 도구가 들어왔다",
-          "body": "Adobe for Muse로 Meta 에이전트가 US에서 Adobe 도구를 쓴다.",
-          "mini_headline": "Adobe, Meta Muse 합류",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "Meta의 Muse가 AI 에이전트에게 PDF 작업을 맡기는 채팅 창 일러스트. (Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe가 Muse용 Adobe 통합을 출시해 크리에이티브 제품군의 도구 네 가지를 AI 에이전트에 들여왔다. 출시 시점에 Adobe for Muse는 Express, Photoshop, Lightroom, Acrobat 서비스와 연동된다. Adobe 커넥터 덕분에 사용자는 Adobe 소프트웨어로 옮겨 가지 않고도 Muse 안에서 이 기능을 쓰고, 에이전트에게 이미지와 PDFs 작업을 맡길 수 있다. 사용자는 채팅 창에서 Muse 에이전트에게 Adobe 연결을 요청하거나 Muse 설정 메뉴에서 계정을 직접 연결하면 된다. 현재는 US 사용자에게만 제공되며, 다른 시장은 나중에 추가될 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "Meta 플랫폼과의 새 연동에 더해, Adobe는 Microsoft의 Copilot Cowork용 커넥터도 출시한다고 밝혔다. Microsoft의 이 에이전틱 AI는 Microsoft 365 패키지 전반에서 Adobe Creative Cloud 소프트웨어를 더 폭넓게 쓸 수 있게 된다. Copilot 기업 고객만 이용할 수 있는 비즈니스 중심 계약이지만, 두 대형 기업용 플랫폼의 결합은 대상 사용자의 시간을 크게 아껴 줄 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Adobe는 자체 도구 Firefly를 개발하면서도 AI 기업들과 폭넓게 제휴해 왔다. 올해 들어 ChatGPT, Claude와의 커넥터에 기능을 꾸준히 더했다. 오늘 발표에는 Anthropic 챗봇에서 더 정밀하고 통제된 이미지 편집을 제공하는 Adobe Claude 커넥터 업데이트도 포함됐다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MetaのMuseに\nAdobeのツールが加わる",
-          "body": "Adobe for MuseでMetaのエージェントがUSでAdobeツールを使える。",
-          "mini_headline": "AdobeがMeta Museに参加",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "MetaのMuseでAIエージェントにPDFの作業を任せるチャット画面のイラスト。(Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "AdobeはMuse向けのAdobe統合を開始し、クリエイティブスイートの四つのツールをAIエージェントに提供した。開始時点でAdobe for MuseはExpress、Photoshop、Lightroom、Acrobatの各サービスに対応する。Adobeコネクターにより、ユーザーはAdobeのソフトウェアに切り替えることなく、Muse内でこれらの機能を使い、画像やPDFsの作業をエージェントに実行させられる。チャット画面でMuseエージェントにAdobeとの接続を頼むか、Museの設定メニューで手動でアカウントを連携すればよい。現時点ではUSのユーザーに限られるが、今後ほかの市場にも広がる予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "Metaのプラットフォームとの新たな連携に加え、AdobeはMicrosoftのCopilot Cowork向けコネクターも提供すると明らかにした。MicrosoftのこのエージェンティックAIは、Microsoft 365パッケージ全体で、AdobeのCreative Cloudソフトウェアのより包括的な機能を使えるようになる。Copilotのエンタープライズ顧客のみが利用できるビジネス向けの取り組みだが、二つの大手企業向けプラットフォームの連携は、対象ユーザーにとって大きな時間の節約になりうる。"
-              },
-              {
-                "t": "p",
-                "x": "Adobeは自社ツールFireflyを開発する一方で、AI企業との提携を幅広く進めてきた。今年はChatGPTやClaudeとのコネクターに機能を追加し続けている。今回の発表には、Anthropicのチャットボットでより精密で制御された画像編集を可能にする、AdobeのClaudeコネクターのアップデートも含まれた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Adobe工具\n接入Meta的Muse智能体",
-          "body": "Adobe for Muse让Meta智能体为US用户调用Photoshop等工具。",
-          "mini_headline": "Adobe接入Meta Muse",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "插图：Meta的Muse在聊天窗口中让AI智能体处理一份PDF。(Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe推出了面向Muse的Adobe集成，把其创意套件中的四款工具带给这一AI智能体。上线时，Adobe for Muse可配合Express、Photoshop、Lightroom和Acrobat服务使用。借助Adobe连接器，用户无需切换到Adobe软件，就能在Muse内使用这些功能，并让智能体处理图像和PDFs相关任务。用户可以在聊天窗口中让Muse智能体连接Adobe，也可以在Muse的设置菜单中手动关联账户。目前仅面向US用户推出，之后会增加更多市场。"
-              },
-              {
-                "t": "p",
-                "x": "除了与Meta平台的新合作，Adobe还宣布推出面向Microsoft的Copilot Cowork的连接器。Microsoft的这一智能体AI将能在整个Microsoft 365套件中使用更全面的Adobe Creative Cloud软件。这是一项面向企业的合作，仅向Copilot企业客户开放，但这两大企业平台的联手可能为目标用户节省大量时间。"
-              },
-              {
-                "t": "p",
-                "x": "Adobe一边开发自家工具Firefly，一边广泛寻求与AI公司合作。今年以来，它不断为ChatGPT和Claude的连接器增加功能。今天的消息还包括Adobe Claude连接器的更新，可在Anthropic的聊天机器人中提供更精确、更可控的图像编辑。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Las herramientas de Adobe\nllegan al agente Muse de Meta",
-          "body": "Adobe for Muse permite al agente de Meta usar Express, Photoshop, Lightroom y Acrobat para usuarios en US.",
-          "mini_headline": "Adobe se suma a Meta Muse",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/intro-1796931867.jpg",
-                "cap": "Ilustración de una ventana de chat en la que Muse de Meta encarga al agente de AI trabajar en un PDF. (Adobe)"
-              },
-              {
-                "t": "p",
-                "x": "Adobe lanzó la integración de Adobe para Muse, que lleva cuatro herramientas de su suite creativa al agente de AI. En el lanzamiento, Adobe for Muse funciona con los servicios Express, Photoshop, Lightroom y Acrobat. El conector de Adobe permite acceder a esas funciones y hacer que el agente ejecute tareas con imágenes y PDFs sin salir de Muse, de modo que ya no hace falta cambiar al software de Adobe. Los usuarios pueden pedir a su agente de Muse que se conecte con Adobe en la ventana de chat o vincular sus cuentas manualmente en el menú de configuración de Muse. Por ahora, el lanzamiento se limita a usuarios en US, aunque más adelante se sumarán otros mercados."
-              },
-              {
-                "t": "p",
-                "x": "Además de la nueva integración con la plataforma de Meta, Adobe anunció que lanza un conector para Copilot Cowork de Microsoft. Esta opción de AI agéntica de Microsoft obtiene acceso a un conjunto más completo del software Creative Cloud de Adobe en todo el paquete Microsoft 365. Es un acuerdo orientado a empresas, disponible solo para clientes empresariales de Copilot, pero la unión de estas dos grandes plataformas corporativas podría ahorrar mucho tiempo a ese público."
-              },
-              {
-                "t": "p",
-                "x": "Adobe ha buscado alianzas amplias con empresas de AI, incluso mientras desarrolla su propia herramienta, Firefly. A lo largo de este año ha ido sumando funciones a sus conectores con ChatGPT y Claude. El anuncio de hoy incluye una actualización del conector de Adobe para Claude que ofrece una edición de imágenes más precisa y controlada en el chatbot de Anthropic."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "midjourney-v9-live-preview",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "미드저니 V9, 입력 중\n이미지 실시간 미리보기",
-      "body": "미드저니 V9는 프롬프트를 입력하는 동안 이미지를 실시간으로 보여준다.",
-      "mini_headline": "미드저니 V9 출시",
-      "tool": "KeyShot",
-      "source": "Design Compass (디자인 나침반)",
-      "url": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-          },
-          {
-            "t": "p",
-            "x": "미드저니가 12월 10일 한국 시간으로 이미지 생성 모델 V9를 공개했습니다. 이번 버전에서는 프롬프트를 쓰는 동안 이미지가 미리 보입니다. 한 문장을 끝까지 써서 전송하기 전에도 지금까지 입력한 단어가 어떤 장면으로 이어지는지 볼 수 있습니다."
-          },
-          {
-            "t": "p",
-            "x": "달라진 점은 이미지를 보며 다음 단어를 고를 수 있다는 것입니다. 가령 ‘홍학’이라는 주제를 먼저 적고 배경색과 질감을 차례로 덧붙인다면, 각 표현이 장면에 어떻게 반영되는지 살피며 문장을 다듬을 수 있습니다. 반대로 구도와 색, 화면 안에 들어갈 글자까지 미리 정해 둔 작업에는 길고 복잡한 지시를 처리하는 ‘사고 모드’를 제공합니다."
-          },
-          {
-            "t": "p",
-            "x": "미드저니가 공개한 이미지 네 장에는 V9가 서로 다른 재질과 글자를 표현한 예가 담겼습니다. 첫 번째 이미지에서는 파란 배경 앞의 홍학과 부리 가까이에 놓인 가위를 한 쌍의 사진처럼 배치했습니다. 두 번째는 얼굴 전체와 눈꺼풀을 확대한 장면을 나란히 놓아 검은 피부 위에 칠한 흰 물감의 결을 보여줍니다. 포스터 여섯 장을 모은 이미지에서는 빛바랜 인쇄물의 작은 본문 글씨부터 여러 색으로 굽이치는 굵은 제목 글자까지 살펴볼 수 있습니다."
-          },
-          {
-            "t": "p",
-            "x": "V9에는 생성한 이미지를 수정하는 새 편집 모델과 해상도를 높이는 4K 업스케일러도 포함됐습니다. 미드저니는 과거에 구독했고 현재는 유료 구독을 이용하지 않는 계정에 V9를 체험할 수 있는 이미지 생성 25회분을 제공한다고 밝혔습니다."
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-            "cap": "파란 배경의 홍학과 가위를 확대한 이미지"
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-            "cap": "흰 물감을 칠한 얼굴과 눈꺼풀의 질감"
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-            "cap": "서로 다른 글자체를 사용한 빈티지 포스터 여섯 장"
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "미드저니 V9, 입력 중\n이미지 실시간 미리보기",
-          "body": "미드저니 V9는 프롬프트를 입력하는 동안 이미지를 실시간으로 보여준다.",
-          "mini_headline": "미드저니 V9 출시",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "미드저니가 12월 10일 한국 시간으로 이미지 생성 모델 V9를 공개했습니다. 이번 버전에서는 프롬프트를 쓰는 동안 이미지가 미리 보입니다. 한 문장을 끝까지 써서 전송하기 전에도 지금까지 입력한 단어가 어떤 장면으로 이어지는지 볼 수 있습니다."
-              },
-              {
-                "t": "p",
-                "x": "달라진 점은 이미지를 보며 다음 단어를 고를 수 있다는 것입니다. 가령 ‘홍학’이라는 주제를 먼저 적고 배경색과 질감을 차례로 덧붙인다면, 각 표현이 장면에 어떻게 반영되는지 살피며 문장을 다듬을 수 있습니다. 반대로 구도와 색, 화면 안에 들어갈 글자까지 미리 정해 둔 작업에는 길고 복잡한 지시를 처리하는 ‘사고 모드’를 제공합니다."
-              },
-              {
-                "t": "p",
-                "x": "미드저니가 공개한 이미지 네 장에는 V9가 서로 다른 재질과 글자를 표현한 예가 담겼습니다. 첫 번째 이미지에서는 파란 배경 앞의 홍학과 부리 가까이에 놓인 가위를 한 쌍의 사진처럼 배치했습니다. 두 번째는 얼굴 전체와 눈꺼풀을 확대한 장면을 나란히 놓아 검은 피부 위에 칠한 흰 물감의 결을 보여줍니다. 포스터 여섯 장을 모은 이미지에서는 빛바랜 인쇄물의 작은 본문 글씨부터 여러 색으로 굽이치는 굵은 제목 글자까지 살펴볼 수 있습니다."
-              },
-              {
-                "t": "p",
-                "x": "V9에는 생성한 이미지를 수정하는 새 편집 모델과 해상도를 높이는 4K 업스케일러도 포함됐습니다. 미드저니는 과거에 구독했고 현재는 유료 구독을 이용하지 않는 계정에 V9를 체험할 수 있는 이미지 생성 25회분을 제공한다고 밝혔습니다."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "파란 배경의 홍학과 가위를 확대한 이미지"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "흰 물감을 칠한 얼굴과 눈꺼풀의 질감"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "서로 다른 글자체를 사용한 빈티지 포스터 여섯 장"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Midjourney V9 previews images\nlive as you type",
-          "body": "Midjourney V9 shows images in real time while you are still typing your prompt.",
-          "mini_headline": "Midjourney V9 launches",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney released its image generation model V9 on December 10, Korea time. In this version, images appear as a preview while you write your prompt. Even before you finish a sentence and send it, you can see what kind of scene the words typed so far are leading to."
-              },
-              {
-                "t": "p",
-                "x": "What changes is that you can choose the next word while looking at the image. For example, if you first write the subject ‘flamingo’ and then add a background color and texture in turn, you can refine the sentence while watching how each expression is reflected in the scene. Conversely, for work where the composition, colors and even the text that goes on the image are decided in advance, it offers a ‘thinking mode’ that handles long, complex instructions."
-              },
-              {
-                "t": "p",
-                "x": "The four images Midjourney released show examples of V9 rendering different materials and lettering. The first places a flamingo in front of a blue background and scissors near its beak, arranged like a pair of photographs. The second sets a full face and a close-up of an eyelid side by side, showing the texture of white paint applied to dark skin. An image collecting six posters lets you look at everything from small body text on faded prints to bold, multicolored, winding title lettering."
-              },
-              {
-                "t": "p",
-                "x": "V9 also includes a new editing model for modifying generated images and a 4K upscaler that raises resolution. Midjourney said it is giving accounts that subscribed in the past but do not currently have a paid subscription 25 image generations to try V9."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "A close-up of a flamingo and scissors on a blue background"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "The texture of a face and eyelid painted with white paint"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "Six vintage posters using different typefaces"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Midjourney V9、\n入力中に画像をプレビュー",
-          "body": "Midjourney V9は、プロンプトの入力中に画像をリアルタイムで表示する。",
-          "mini_headline": "Midjourney V9が公開",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourneyは韓国時間12月10日、画像生成モデルV9を公開した。このバージョンでは、プロンプトを書いている間に画像がプレビューされる。一文を最後まで書いて送信する前でも、それまでに入力した言葉がどんな場面につながるかを確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "変わったのは、画像を見ながら次の言葉を選べることだ。たとえば「フラミンゴ」という主題を先に書き、背景色と質感を順に加えていけば、それぞれの表現が場面にどう反映されるかを見ながら文を練り上げられる。逆に、構図や色、画面に入れる文字まで事前に決めてある作業には、長く複雑な指示を処理する「思考モード」を用意している。"
-              },
-              {
-                "t": "p",
-                "x": "Midjourneyが公開した四枚の画像には、V9が異なる素材や文字を表現した例が収められている。一枚目では、青い背景の前のフラミンゴと、くちばしの近くに置かれたハサミを一対の写真のように配置した。二枚目は顔全体とまぶたの拡大を並べ、黒い肌に塗られた白い絵の具の質感を見せる。六枚のポスターを集めた画像では、色あせた印刷物の小さな本文の文字から、多色でうねる太いタイトル文字まで見ることができる。"
-              },
-              {
-                "t": "p",
-                "x": "V9には、生成した画像を修正する新しい編集モデルと、解像度を高める4K アップスケーラーも含まれる。Midjourneyは、過去に購読していて現在は有料購読を利用していないアカウントに、V9を試せる画像生成25回分を提供すると明らかにした。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "青い背景のフラミンゴとハサミの拡大画像"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "白い絵の具を塗った顔とまぶたの質感"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "異なる書体を使ったヴィンテージポスター六枚"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Midjourney V9\n输入时实时预览图像",
-          "body": "Midjourney V9在你输入提示词的同时实时显示图像。",
-          "mini_headline": "Midjourney V9发布",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney于韩国时间12月10日发布图像生成模型V9。在这一版本中，撰写提示词的同时就能预览图像。即使还没把一句话写完并发送，也能看到目前输入的词语会引出怎样的画面。"
-              },
-              {
-                "t": "p",
-                "x": "变化在于可以一边看图像一边选择下一个词。比如先写下“火烈鸟”这一主题，再依次加上背景色和质感，就能一边观察每个表达如何体现在画面中，一边打磨句子。反之，对于构图、颜色乃至画面中的文字都已事先确定的工作，它提供可处理冗长复杂指令的“思考模式”。"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney公开的四张图片展示了V9表现不同材质和文字的示例。第一张把蓝色背景前的火烈鸟与放在其喙旁的剪刀像一组照片那样并置。第二张将整张脸与眼睑特写并排，呈现涂在深色皮肤上的白色颜料的纹理。在汇集六张海报的图片中，从褪色印刷品上的细小正文到多色蜿蜒的粗体标题字都清晰可见。"
-              },
-              {
-                "t": "p",
-                "x": "V9还包含用于修改已生成图像的新编辑模型，以及提升分辨率的4K 放大器。Midjourney表示，将向过去订阅过、目前未使用付费订阅的账户提供25次图像生成额度，用于体验V9。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "蓝色背景上的火烈鸟与剪刀特写"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "涂有白色颜料的脸部与眼睑质感"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "使用不同字体的六张复古海报"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Midjourney V9 muestra imágenes\nen vivo mientras escribes",
-          "body": "Midjourney V9 muestra las imágenes en tiempo real mientras se escribe el prompt.",
-          "mini_headline": "Llega Midjourney V9",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney presentó el 10 de diciembre, hora de Corea, su modelo de generación de imágenes V9. En esta versión, las imágenes se previsualizan mientras se escribe el prompt. Incluso antes de terminar una frase y enviarla, se puede ver a qué escena conducen las palabras escritas hasta ese momento."
-              },
-              {
-                "t": "p",
-                "x": "La diferencia es que se puede elegir la siguiente palabra mientras se mira la imagen. Por ejemplo, si primero se escribe el tema ‘flamenco’ y luego se añaden el color de fondo y la textura, se puede pulir la frase observando cómo cada expresión se refleja en la escena. En cambio, para trabajos en los que la composición, los colores e incluso el texto que irá en la imagen están decididos de antemano, ofrece un ‘modo de razonamiento’ que procesa instrucciones largas y complejas."
-              },
-              {
-                "t": "p",
-                "x": "Las cuatro imágenes publicadas por Midjourney muestran ejemplos de cómo V9 representa distintos materiales y letras. En la primera, un flamenco ante un fondo azul y unas tijeras junto a su pico se disponen como un par de fotografías. La segunda coloca lado a lado un rostro completo y un primer plano del párpado, y muestra la textura de la pintura blanca aplicada sobre piel oscura. En la imagen que reúne seis carteles se aprecia desde el pequeño texto de cuerpo de impresos descoloridos hasta gruesos títulos sinuosos en varios colores."
-              },
-              {
-                "t": "p",
-                "x": "V9 incluye también un nuevo modelo de edición para modificar las imágenes generadas y un escalador 4K que aumenta la resolución. Midjourney indicó que ofrecerá 25 generaciones de imágenes para probar V9 a las cuentas que estuvieron suscritas en el pasado y que actualmente no tienen una suscripción de pago."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "Primer plano de un flamenco y unas tijeras sobre fondo azul"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "Textura de un rostro y un párpado pintados con pintura blanca"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "Seis carteles antiguos con distintos tipos de letra"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Midjourney V9 previews images\nlive as you type",
-          "body": "Midjourney V9 shows images in real time while you are still typing your prompt.",
-          "mini_headline": "Midjourney V9 launches",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney released its image generation model V9 on December 10, Korea time. In this version, images appear as a preview while you write your prompt. Even before you finish a sentence and send it, you can see what kind of scene the words typed so far are leading to."
-              },
-              {
-                "t": "p",
-                "x": "What changes is that you can choose the next word while looking at the image. For example, if you first write the subject ‘flamingo’ and then add a background color and texture in turn, you can refine the sentence while watching how each expression is reflected in the scene. Conversely, for work where the composition, colors and even the text that goes on the image are decided in advance, it offers a ‘thinking mode’ that handles long, complex instructions."
-              },
-              {
-                "t": "p",
-                "x": "The four images Midjourney released show examples of V9 rendering different materials and lettering. The first places a flamingo in front of a blue background and scissors near its beak, arranged like a pair of photographs. The second sets a full face and a close-up of an eyelid side by side, showing the texture of white paint applied to dark skin. An image collecting six posters lets you look at everything from small body text on faded prints to bold, multicolored, winding title lettering."
-              },
-              {
-                "t": "p",
-                "x": "V9 also includes a new editing model for modifying generated images and a 4K upscaler that raises resolution. Midjourney said it is giving accounts that subscribed in the past but do not currently have a paid subscription 25 image generations to try V9."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "A close-up of a flamingo and scissors on a blue background"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "The texture of a face and eyelid painted with white paint"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "Six vintage posters using different typefaces"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Midjourney V9、\n入力中に画像をプレビュー",
-          "body": "Midjourney V9は、プロンプトの入力中に画像をリアルタイムで表示する。",
-          "mini_headline": "Midjourney V9が公開",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourneyは韓国時間12月10日、画像生成モデルV9を公開した。このバージョンでは、プロンプトを書いている間に画像がプレビューされる。一文を最後まで書いて送信する前でも、それまでに入力した言葉がどんな場面につながるかを確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "変わったのは、画像を見ながら次の言葉を選べることだ。たとえば「フラミンゴ」という主題を先に書き、背景色と質感を順に加えていけば、それぞれの表現が場面にどう反映されるかを見ながら文を練り上げられる。逆に、構図や色、画面に入れる文字まで事前に決めてある作業には、長く複雑な指示を処理する「思考モード」を用意している。"
-              },
-              {
-                "t": "p",
-                "x": "Midjourneyが公開した四枚の画像には、V9が異なる素材や文字を表現した例が収められている。一枚目では、青い背景の前のフラミンゴと、くちばしの近くに置かれたハサミを一対の写真のように配置した。二枚目は顔全体とまぶたの拡大を並べ、黒い肌に塗られた白い絵の具の質感を見せる。六枚のポスターを集めた画像では、色あせた印刷物の小さな本文の文字から、多色でうねる太いタイトル文字まで見ることができる。"
-              },
-              {
-                "t": "p",
-                "x": "V9には、生成した画像を修正する新しい編集モデルと、解像度を高める4K アップスケーラーも含まれる。Midjourneyは、過去に購読していて現在は有料購読を利用していないアカウントに、V9を試せる画像生成25回分を提供すると明らかにした。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "青い背景のフラミンゴとハサミの拡大画像"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "白い絵の具を塗った顔とまぶたの質感"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "異なる書体を使ったヴィンテージポスター六枚"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Midjourney V9\n输入时实时预览图像",
-          "body": "Midjourney V9在你输入提示词的同时实时显示图像。",
-          "mini_headline": "Midjourney V9发布",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney于韩国时间12月10日发布图像生成模型V9。在这一版本中，撰写提示词的同时就能预览图像。即使还没把一句话写完并发送，也能看到目前输入的词语会引出怎样的画面。"
-              },
-              {
-                "t": "p",
-                "x": "变化在于可以一边看图像一边选择下一个词。比如先写下“火烈鸟”这一主题，再依次加上背景色和质感，就能一边观察每个表达如何体现在画面中，一边打磨句子。反之，对于构图、颜色乃至画面中的文字都已事先确定的工作，它提供可处理冗长复杂指令的“思考模式”。"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney公开的四张图片展示了V9表现不同材质和文字的示例。第一张把蓝色背景前的火烈鸟与放在其喙旁的剪刀像一组照片那样并置。第二张将整张脸与眼睑特写并排，呈现涂在深色皮肤上的白色颜料的纹理。在汇集六张海报的图片中，从褪色印刷品上的细小正文到多色蜿蜒的粗体标题字都清晰可见。"
-              },
-              {
-                "t": "p",
-                "x": "V9还包含用于修改已生成图像的新编辑模型，以及提升分辨率的4K 放大器。Midjourney表示，将向过去订阅过、目前未使用付费订阅的账户提供25次图像生成额度，用于体验V9。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "蓝色背景上的火烈鸟与剪刀特写"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "涂有白色颜料的脸部与眼睑质感"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "使用不同字体的六张复古海报"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Midjourney V9 muestra imágenes\nen vivo mientras escribes",
-          "body": "Midjourney V9 muestra las imágenes en tiempo real mientras se escribe el prompt.",
-          "mini_headline": "Llega Midjourney V9",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Midjourney presentó el 10 de diciembre, hora de Corea, su modelo de generación de imágenes V9. En esta versión, las imágenes se previsualizan mientras se escribe el prompt. Incluso antes de terminar una frase y enviarla, se puede ver a qué escena conducen las palabras escritas hasta ese momento."
-              },
-              {
-                "t": "p",
-                "x": "La diferencia es que se puede elegir la siguiente palabra mientras se mira la imagen. Por ejemplo, si primero se escribe el tema ‘flamenco’ y luego se añaden el color de fondo y la textura, se puede pulir la frase observando cómo cada expresión se refleja en la escena. En cambio, para trabajos en los que la composición, los colores e incluso el texto que irá en la imagen están decididos de antemano, ofrece un ‘modo de razonamiento’ que procesa instrucciones largas y complejas."
-              },
-              {
-                "t": "p",
-                "x": "Las cuatro imágenes publicadas por Midjourney muestran ejemplos de cómo V9 representa distintos materiales y letras. En la primera, un flamenco ante un fondo azul y unas tijeras junto a su pico se disponen como un par de fotografías. La segunda coloca lado a lado un rostro completo y un primer plano del párpado, y muestra la textura de la pintura blanca aplicada sobre piel oscura. En la imagen que reúne seis carteles se aprecia desde el pequeño texto de cuerpo de impresos descoloridos hasta gruesos títulos sinuosos en varios colores."
-              },
-              {
-                "t": "p",
-                "x": "V9 incluye también un nuevo modelo de edición para modificar las imágenes generadas y un escalador 4K que aumenta la resolución. Midjourney indicó que ofrecerá 25 generaciones de imágenes para probar V9 a las cuentas que estuvieron suscritas en el pasado y que actualmente no tienen una suscripción de pago."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-3-scaled.jpg",
-                "cap": "Primer plano de un flamenco y unas tijeras sobre fondo azul"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-4-scaled.jpg",
-                "cap": "Textura de un rostro y un párpado pintados con pintura blanca"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-5-scaled.jpg",
-                "cap": "Seis carteles antiguos con distintos tipos de letra"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "flux31-video-bfl",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
-      "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
-      "mini_headline": "FLUX 3.1 Video 출시",
-      "tool": "KeyShot",
-      "source": "Black Forest Labs",
-      "url": "https://bfl.ai/blog/flux-3-1-video",
-      "accent": "#3b6bff",
-      "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "video",
-            "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+            "yt": "P5P40dVJKKA"
           },
           {
             "t": "p",
-            "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. 회사는 “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라고 소개한다. 이미지, 클립, 오디오를 한 번의 요청에 묶어 소리 있는 영상을 만들고, 새 샷을 시도해도 캐릭터와 제품의 세부가 유지되도록 학습했다."
-          },
-          {
-            "t": "p",
-            "x": "새로 들어간 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 더 나아진 인물·제품 정체성 유지, 과하게 가공된 티가 없는 결과물, 더 빨라진 생성·참조·편집이다. 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 엔드포인트 하나로 처리한다."
+            "x": "Ivy는 크리에이티브 어시스턴트다. Figma, Photoshop, After Effects, Blender, Premiere처럼 이미 쓰는 도구 안에서 일하고 결과물은 계속 고칠 수 있는 파일로 돌려준다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-            "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+            "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+            "cap": "무드보드부터 브랜드 캠페인 이미지까지 Ivy로 만들었다."
           },
           {
             "t": "p",
-            "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했다. 생성 속도도 평균 모델보다 2.4× 넘게 빠르다(참조 이미지 두 장으로 5-second 720p 영상 하나를 만드는 데 28.1 s)."
+            "x": "무엇을 만들지 Ivy에 알려주고 레퍼런스 몇 개만 공유하면 된다. Ivy는 앱을 열어 작업하면서 변경 사항을 모두 별도 레이어에 남긴다. 사용자는 그대로 두거나 고치거나 되돌리면 된다. 모든 과정은 무한 캔버스 하나에서 지켜볼 수 있고, 결정이 필요한 순간이 오면 Ivy가 작업을 멈추고 묻는다. Ivy는 무료다. 지금은 Mac 앱(Apple silicon)으로 쓸 수 있고 Windows·웹·모바일 버전은 곧 나온다."
           },
           {
             "t": "p",
-            "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 아직 모델이 잘 다루지 못한다. FLUX 3.1 Video는 BFL API로 쓸 수 있고, 빠른 설정과 품질 설정 중에 고를 수 있다."
+            "x": "지원 도구는 Figma, Photoshop, Illustrator, InDesign, Paper와 After Effects, Premiere Pro, DaVinci Resolve, Jitter, Remotion, Blender와 Are.na, Savee, Notion, FLORA 캔버스 모델이다. Unity, Unreal Engine, Slack도 곧 지원한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+            "cap": "웹사이트 스크린샷을 편집 가능한 Figma 화면으로 다시 만든 모습."
+          },
+          {
+            "t": "p",
+            "x": "사례도 여럿이다. Figma에 펼쳐 놓은 로고 방향 스무 가지, 텍스트를 편집 가능한 상태로 둔 채 게재 위치마다 크기를 맞춘 광고 한 편, Premiere에서 자막 달린 세로 클립으로 잘라낸 30분 분량의 화면 녹화, 깔끔한 After Effects 컴프로 바뀐 정적 Figma 레이아웃, Blender 장면으로 옮긴 스토리보드, 다시 촬영할 수 있는 Blender 모델이 된 제품 사진 한 장까지 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+            "cap": "로고를 화면비 네 가지에 맞춘 애니메이션 엔드 카드로 바꿨다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+            "cap": "Blender 프리비즈에서 완성 숏까지."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "FLUX 3.1 Video turns mixed\nreferences into clips",
-          "body": "FLUX 3.1 Video combines image, clip and audio references in one request to generate video with sound.",
-          "mini_headline": "FLUX 3.1 Video launches",
+          "headline": "FLORA's Ivy works inside\nthe apps designers use",
+          "body": "FLORA's Ivy assistant works inside Figma, Photoshop, After Effects, Blender and Premiere and returns editable files.",
+          "mini_headline": "FLORA launches Ivy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs introduced FLUX 3.1 Video, “the #1-ranked and fastest model for high-quality reference-to-video.” It combines images, clips and audio in one request to generate video with sound, and is trained to preserve the details of your characters and products as you try new shots."
-              },
-              {
-                "t": "p",
-                "x": "New: multi-reference generation (several images, video clips and audio in one request, or one video with multiple images), improved people and product identity, natural outputs without the over-processed look, and faster generation, reference and edit. One endpoint also covers virtual try-on, driving video, character sheets, image to video and video editing."
+                "x": "Ivy is your creative assistant. It works in Figma, Photoshop, After Effects, Blender, Premiere and the other tools you already use, and hands the work back in files you can still edit."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arena board: FLUX 3.1 Video is #1 on Multi-Image to Video with 1338 Elo."
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "Mood board to branded campaign imagery, made with Ivy."
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video debuts at #1 on both reference-to-video leaderboards on Design Arena, and generates videos more than 2.4× faster than the average model (28.1 s per 5-second 720p video from two reference images)."
+                "x": "Tell Ivy what you're making and share a few references. Ivy opens the app, does the work and leaves every change on its own layer, so you can keep it, change it or undo it. You watch it all happen on one infinite canvas; when Ivy needs a decision, it stops and asks. Ivy is free to use and available today as a Mac app (Apple silicon), with Windows, web, and mobile coming soon."
               },
               {
                 "t": "p",
-                "x": "Known limitations: very long videos, prompts with many references, and some cinematic or action-heavy scenes are still harder for the model. FLUX 3.1 Video is available through the BFL API, with fast and quality settings."
+                "x": "It works with Figma, Photoshop, Illustrator, InDesign and Paper; After Effects, Premiere Pro, DaVinci Resolve, Jitter and Remotion; Blender; Are.na, Savee and Notion; plus the FLORA canvas models. Unity, Unreal Engine and Slack are coming soon."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "A website screenshot, rebuilt as editable Figma screens."
+              },
+              {
+                "t": "p",
+                "x": "Examples include twenty logo directions laid out in Figma, one ad resized for every placement with the text still editable, a 30-minute screen recording cut into captioned vertical clips in Premiere, a static Figma layout turned into an organized After Effects comp, a storyboard built into a Blender scene, and a single product photo turned into a Blender model you can reshoot."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "A logo turned into an animated end card in four aspect ratios."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "Blender previs to the finished shot."
               }
             ]
           }
         },
         "ko": {
-          "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
-          "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
-          "mini_headline": "FLUX 3.1 Video 출시",
+          "headline": "FLORA의 Ivy,\n디자인 앱 안에서 작동",
+          "body": "FLORA의 Ivy는 디자인 앱을 직접 열어 작업하고 편집 가능한 파일을 내준다.",
+          "mini_headline": "FLORA, Ivy 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. 회사는 “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라고 소개한다. 이미지, 클립, 오디오를 한 번의 요청에 묶어 소리 있는 영상을 만들고, 새 샷을 시도해도 캐릭터와 제품의 세부가 유지되도록 학습했다."
-              },
-              {
-                "t": "p",
-                "x": "새로 들어간 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 더 나아진 인물·제품 정체성 유지, 과하게 가공된 티가 없는 결과물, 더 빨라진 생성·참조·편집이다. 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 엔드포인트 하나로 처리한다."
+                "x": "Ivy는 크리에이티브 어시스턴트다. Figma, Photoshop, After Effects, Blender, Premiere처럼 이미 쓰는 도구 안에서 일하고 결과물은 계속 고칠 수 있는 파일로 돌려준다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "무드보드부터 브랜드 캠페인 이미지까지 Ivy로 만들었다."
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했다. 생성 속도도 평균 모델보다 2.4× 넘게 빠르다(참조 이미지 두 장으로 5-second 720p 영상 하나를 만드는 데 28.1 s)."
+                "x": "무엇을 만들지 Ivy에 알려주고 레퍼런스 몇 개만 공유하면 된다. Ivy는 앱을 열어 작업하면서 변경 사항을 모두 별도 레이어에 남긴다. 사용자는 그대로 두거나 고치거나 되돌리면 된다. 모든 과정은 무한 캔버스 하나에서 지켜볼 수 있고, 결정이 필요한 순간이 오면 Ivy가 작업을 멈추고 묻는다. Ivy는 무료다. 지금은 Mac 앱(Apple silicon)으로 쓸 수 있고 Windows·웹·모바일 버전은 곧 나온다."
               },
               {
                 "t": "p",
-                "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 아직 모델이 잘 다루지 못한다. FLUX 3.1 Video는 BFL API로 쓸 수 있고, 빠른 설정과 품질 설정 중에 고를 수 있다."
+                "x": "지원 도구는 Figma, Photoshop, Illustrator, InDesign, Paper와 After Effects, Premiere Pro, DaVinci Resolve, Jitter, Remotion, Blender와 Are.na, Savee, Notion, FLORA 캔버스 모델이다. Unity, Unreal Engine, Slack도 곧 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "웹사이트 스크린샷을 편집 가능한 Figma 화면으로 다시 만든 모습."
+              },
+              {
+                "t": "p",
+                "x": "사례도 여럿이다. Figma에 펼쳐 놓은 로고 방향 스무 가지, 텍스트를 편집 가능한 상태로 둔 채 게재 위치마다 크기를 맞춘 광고 한 편, Premiere에서 자막 달린 세로 클립으로 잘라낸 30분 분량의 화면 녹화, 깔끔한 After Effects 컴프로 바뀐 정적 Figma 레이아웃, Blender 장면으로 옮긴 스토리보드, 다시 촬영할 수 있는 Blender 모델이 된 제품 사진 한 장까지 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "로고를 화면비 네 가지에 맞춘 애니메이션 엔드 카드로 바꿨다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "Blender 프리비즈에서 완성 숏까지."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FLUX 3.1 Video\n複数参照から動画生成",
-          "body": "FLUX 3.1 Videoは画像・クリップ・音声の参照から音付き動画を作る。",
-          "mini_headline": "FLUX 3.1 Video登場",
+          "headline": "FLORAのIvy、\nデザインアプリ内で動く",
+          "body": "FLORAのIvyはデザイナーが使うアプリ内で作業し、編集可能なファイルを返す。",
+          "mini_headline": "FLORA、Ivyを公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest LabsはFLUX 3.1 Videoを発表した。「高品質なreference-to-videoで#1-rankedかつ最速のモデル」だという。画像、クリップ、音声を一度のリクエストにまとめて音付きの動画を生成し、新しいショットを試しても、キャラクターや製品の細部を保つよう学習されている。"
-              },
-              {
-                "t": "p",
-                "x": "新機能は、マルチリファレンス生成（一度のリクエストで複数の画像、動画クリップ、音声を使う、または一本の動画に複数の画像を組み合わせる）、人物や製品の同一性の向上、加工しすぎた印象のない自然な出力、そして生成・参照・編集の高速化だ。一つのエンドポイントで、バーチャル試着、ドライビングビデオ、キャラクターシート、画像から動画への生成、動画編集にも対応する。"
+                "x": "Ivyはクリエイティブアシスタントだ。Figma、Photoshop、After Effects、Blender、Premiereなど、すでに使っているツールの中で作業し、編集可能なままのファイルで成果物を返す。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arenaのランキング：FLUX 3.1 VideoはMulti-Image to Videoで1338 Eloの#1。"
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "ムードボードからブランドキャンペーン画像へ。Ivyで制作。"
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 VideoはDesign Arenaの二つのreference-to-videoリーダーボードでいずれも#1で登場し、平均的なモデルより2.4×以上速く動画を生成する（参照画像二枚から5-second の720p動画一本あたり28.1 s）。"
+                "x": "作りたいものをIvyに伝え、参考資料をいくつか共有する。Ivyはアプリを開いて作業し、すべての変更を個別のレイヤーに残すため、そのまま残すことも、変更することも、取り消すこともできる。作業の様子は一つの無限キャンバス上で見守ることができ、判断が必要になるとIvyは手を止めて尋ねる。Ivyは無料で使え、現在はMacアプリ(Apple silicon)として提供されている。Windows、Web、モバイル版も近く登場する。"
               },
               {
                 "t": "p",
-                "x": "既知の制約として、非常に長い動画、参照の多いプロンプト、一部の映画的な場面やアクションの多い場面は、依然としてモデルが苦手とする。FLUX 3.1 VideoはBFL API経由で利用でき、高速と高品質の設定がある。"
+                "x": "対応ツールはFigma、Photoshop、Illustrator、InDesign、Paper、After Effects、Premiere Pro、DaVinci Resolve、Jitter、Remotion、Blender、Are.na、Savee、Notion、さらにFLORAのキャンバスモデルだ。Unity、Unreal Engine、Slackにも近く対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "WebサイトのスクリーンショットをFigmaの編集可能な画面として再構築した例。"
+              },
+              {
+                "t": "p",
+                "x": "例としては、Figma上に並べた二十通りのロゴの方向性、テキストを編集可能なまま全掲載枠向けにリサイズした一つの広告、30分の画面録画をPremiereで字幕付きの縦型クリップに切り出したもの、静的なFigmaレイアウトを整理されたAfter Effectsコンポジションに変換したもの、絵コンテをBlenderのシーンとして組み上げたもの、そして一枚の製品写真を撮り直し可能なBlenderモデルにしたものがある。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "ロゴを4種類のアスペクト比のアニメーション付きエンドカードに。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "Blenderのプリビズから完成ショットまで。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FLUX 3.1 Video\n多种参考素材合成视频",
-          "body": "FLUX 3.1 Video在一次请求中结合图像、片段和音频参考，生成带声音的视频。",
-          "mini_headline": "FLUX 3.1 Video发布",
+          "headline": "FLORA的Ivy\n在设计师常用应用中工作",
+          "body": "FLORA的Ivy助手可在设计师常用的应用中工作，并交回可编辑的文件。",
+          "mini_headline": "FLORA推出Ivy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs推出FLUX 3.1 Video，称其为“高质量reference-to-video领域#1-ranked且最快的模型”。它能在一次请求中结合图像、片段和音频，生成带声音的视频，并经过训练，在尝试新镜头时保留角色和产品的细节。"
-              },
-              {
-                "t": "p",
-                "x": "新功能包括：多参考生成（一次请求中使用多张图像、多个视频片段和音频，或一段视频搭配多张图像）、更好的人物与产品一致性、没有过度处理感的自然输出，以及更快的生成、参考与编辑。同一个端点还支持虚拟试穿、驱动视频、角色设定图、图像转视频和视频编辑。"
+                "x": "Ivy是你的创意助手。它能在Figma、Photoshop、After Effects、Blender、Premiere以及你已在使用的其他工具中工作，并以仍可编辑的文件交回成果。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arena榜单：FLUX 3.1 Video以1338 Elo在Multi-Image to Video中排名#1。"
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "从情绪板到品牌宣传图像，由Ivy制作。"
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video在Design Arena的两个reference-to-video排行榜上均以#1首次亮相，生成视频的速度比平均模型快2.4×以上（用两张参考图像生成一段5-second 720p视频需28.1 s）。"
+                "x": "告诉Ivy你要做什么，再分享几张参考图。Ivy会打开应用、完成工作，并把每处改动放在单独的图层上，你可以保留、修改或撤销。整个过程都在一块无限画布上呈现；需要做决定时，Ivy会停下来询问。Ivy可免费使用，现已推出Mac应用（Apple silicon），Windows、网页版和移动版即将推出。"
               },
               {
                 "t": "p",
-                "x": "已知局限：超长视频、包含大量参考的提示词以及部分电影感或动作密集的场景，对该模型来说仍较困难。FLUX 3.1 Video可通过BFL API使用，提供快速和高质量设置。"
+                "x": "它支持Figma、Photoshop、Illustrator、InDesign和Paper；After Effects、Premiere Pro、DaVinci Resolve、Jitter和Remotion；Blender；Are.na、Savee和Notion；以及FLORA画布模型。Unity、Unreal Engine和Slack即将支持。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "把网站截图重建为可编辑的Figma界面。"
+              },
+              {
+                "t": "p",
+                "x": "示例包括：在Figma中排出的二十个标志方向；一则适配所有投放位置、文字仍可编辑的广告；在Premiere中把30分钟录屏剪成带字幕的竖版短片；把静态Figma版式转为结构清晰的After Effects合成；把分镜搭建成Blender场景；以及把一张产品照片变成可重新拍摄的Blender模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "将标志变成四种画幅比例的动画片尾卡。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "从Blender预演到成片镜头。"
               }
             ]
           }
         },
         "es": {
-          "headline": "FLUX 3.1 Video convierte\nreferencias mixtas en clips",
-          "body": "FLUX 3.1 Video combina referencias de imagen, clip y audio en una sola solicitud para generar video con sonido.",
-          "mini_headline": "Llega FLUX 3.1 Video",
+          "headline": "Ivy, de FLORA, trabaja dentro\nde las apps de los diseñadores",
+          "body": "Ivy, de FLORA, trabaja dentro de Figma, Photoshop, After Effects, Blender y Premiere y entrega archivos editables.",
+          "mini_headline": "FLORA lanza Ivy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs presentó FLUX 3.1 Video, “el modelo #1-ranked y más rápido para reference-to-video de alta calidad”. Combina imágenes, clips y audio en una sola solicitud para generar video con sonido, y está entrenado para conservar los detalles de tus personajes y productos mientras pruebas nuevas tomas."
-              },
-              {
-                "t": "p",
-                "x": "Novedades: generación con múltiples referencias (varias imágenes, clips de video y audio en una sola solicitud, o un video con varias imágenes), mejor identidad de personas y productos, resultados naturales sin el aspecto sobreprocesado y generación, referencia y edición más rápidas. Un solo endpoint cubre además la prueba virtual de prendas, el driving video, las hojas de personaje, la conversión de imagen a video y la edición de video."
+                "x": "Ivy es tu asistente creativo. Trabaja en Figma, Photoshop, After Effects, Blender, Premiere y las demás herramientas que ya usas, y te devuelve el trabajo en archivos que sigues pudiendo editar."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Tabla de Design Arena: FLUX 3.1 Video es #1 en Multi-Image to Video con 1338 Elo."
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "De un moodboard a imágenes de campaña de marca, hecho con Ivy."
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video debuta en el #1 de las dos tablas de reference-to-video de Design Arena y genera videos más de 2.4× más rápido que el modelo promedio (28.1 s por video 720p de 5-second a partir de dos imágenes de referencia)."
+                "x": "Dile a Ivy qué estás haciendo y comparte algunas referencias. Ivy abre la aplicación, hace el trabajo y deja cada cambio en su propia capa, para que puedas conservarlo, modificarlo o deshacerlo. Todo ocurre a la vista en un único lienzo infinito; cuando Ivy necesita una decisión, se detiene y pregunta. Ivy es gratuito y ya está disponible como app para Mac (Apple silicon); las versiones para Windows, web y móvil llegarán pronto."
               },
               {
                 "t": "p",
-                "x": "Limitaciones conocidas: los videos muy largos, los prompts con muchas referencias y algunas escenas cinematográficas o con mucha acción siguen siendo más difíciles para el modelo. FLUX 3.1 Video está disponible a través de la BFL API, con modos rápido y de calidad."
+                "x": "Funciona con Figma, Photoshop, Illustrator, InDesign y Paper; After Effects, Premiere Pro, DaVinci Resolve, Jitter y Remotion; Blender; Are.na, Savee y Notion; además de los modelos del lienzo de FLORA. Unity, Unreal Engine y Slack llegarán pronto."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "Una captura de un sitio web, reconstruida como pantallas editables de Figma."
+              },
+              {
+                "t": "p",
+                "x": "Entre los ejemplos hay veinte direcciones de logotipo dispuestas en Figma, un anuncio adaptado a cada ubicación con el texto aún editable, una grabación de pantalla de 30 minutos cortada en clips verticales subtitulados en Premiere, un diseño estático de Figma convertido en una composición ordenada de After Effects, un storyboard construido como escena de Blender y una sola foto de producto convertida en un modelo de Blender que se puede volver a fotografiar."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "Un logotipo convertido en una tarjeta final animada en cuatro relaciones de aspecto."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "De la previsualización en Blender al plano terminado."
               }
             ]
           }
@@ -1199,141 +313,201 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "FLUX 3.1 Video\n여러 참조로 영상 생성",
-          "body": "FLUX 3.1 Video는 이미지·클립·오디오 참조로 소리 있는 영상을 만든다.",
-          "mini_headline": "FLUX 3.1 Video 출시",
+          "headline": "FLORA의 Ivy,\n디자인 앱 안에서 작동",
+          "body": "FLORA의 Ivy는 디자인 앱 안에서 작업해 편집 가능한 파일을 돌려준다.",
+          "mini_headline": "FLORA, Ivy 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs가 FLUX 3.1 Video를 공개했다. “고품질 reference-to-video 분야에서 #1-ranked이자 가장 빠른 모델”이라는 설명이다. 이미지, 클립, 오디오를 한 번의 요청으로 묶어 소리가 있는 영상을 만들고, 새로운 샷을 시도할 때도 캐릭터와 제품의 세부를 유지하도록 학습됐다."
-              },
-              {
-                "t": "p",
-                "x": "새 기능은 멀티 레퍼런스 생성(한 요청에 여러 이미지, 영상 클립, 오디오를 넣거나 영상 하나에 여러 이미지를 함께 쓰는 방식), 인물과 제품의 정체성 유지 개선, 과하게 가공된 느낌 없는 자연스러운 결과물, 더 빨라진 생성·참조·편집이다. 엔드포인트 하나로 가상 착용, 드라이빙 비디오, 캐릭터 시트, 이미지-영상 변환, 영상 편집도 처리한다."
+                "x": "Ivy는 크리에이티브 어시스턴트다. Figma, Photoshop, After Effects, Blender, Premiere 등 이미 쓰고 있는 도구 안에서 작업하고, 결과물을 계속 편집할 수 있는 파일로 돌려준다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arena 순위표: FLUX 3.1 Video가 Multi-Image to Video 부문에서 1338 Elo로 #1이다."
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "무드보드에서 브랜드 캠페인 이미지까지, Ivy로 만들었다."
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video는 Design Arena의 reference-to-video 리더보드 두 곳에서 모두 #1로 데뷔했고, 평균 모델보다 2.4× 넘게 빠르게 영상을 만든다(참조 이미지 두 장으로 5-second 720p 영상 하나에 28.1 s)."
+                "x": "무엇을 만드는지 Ivy에 알려주고 레퍼런스 몇 개를 공유하면 된다. Ivy는 앱을 열어 작업하고 모든 변경 사항을 별도 레이어에 남기므로, 사용자는 그대로 두거나 고치거나 되돌릴 수 있다. 모든 과정은 하나의 무한 캔버스에서 지켜볼 수 있고, 결정이 필요하면 Ivy는 작업을 멈추고 묻는다. Ivy는 무료이며 현재 Mac 앱(Apple silicon)으로 제공되고, Windows·웹·모바일 버전은 곧 나온다."
               },
               {
                 "t": "p",
-                "x": "알려진 한계도 있다. 아주 긴 영상, 참조가 많은 프롬프트, 일부 영화적이거나 액션이 많은 장면은 여전히 모델이 다루기 어렵다. FLUX 3.1 Video는 BFL API로 이용할 수 있으며, 빠른 설정과 품질 설정을 제공한다."
+                "x": "지원 도구는 Figma, Photoshop, Illustrator, InDesign, Paper와 After Effects, Premiere Pro, DaVinci Resolve, Jitter, Remotion, 그리고 Blender와 Are.na, Savee, Notion, FLORA 캔버스 모델이다. Unity, Unreal Engine, Slack도 곧 지원한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "웹사이트 스크린샷을 편집 가능한 Figma 화면으로 다시 만든 모습."
+              },
+              {
+                "t": "p",
+                "x": "예시로는 Figma에 펼쳐 놓은 로고 방향 스무 가지, 텍스트를 편집 가능한 상태로 둔 채 모든 게재 위치에 맞게 크기를 바꾼 광고 한 편, Premiere에서 자막을 넣은 세로 클립으로 잘라낸 30분 분량의 화면 녹화, 정리된 After Effects 컴프로 바뀐 정적 Figma 레이아웃, Blender 장면으로 구현한 스토리보드, 다시 촬영할 수 있는 Blender 모델로 바뀐 제품 사진 한 장이 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "로고를 네 가지 화면비의 애니메이션 엔드 카드로 바꾼 사례."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "Blender 프리비즈에서 완성 숏까지."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FLUX 3.1 Video\n複数参照から動画生成",
-          "body": "FLUX 3.1 Videoは画像・クリップ・音声の参照から音付き動画を作る。",
-          "mini_headline": "FLUX 3.1 Video登場",
+          "headline": "FLORAのIvy、\nデザインアプリ内で動く",
+          "body": "FLORAのIvyはデザイナーが使うアプリ内で作業し、編集可能なファイルを返す。",
+          "mini_headline": "FLORA、Ivyを公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest LabsはFLUX 3.1 Videoを発表した。「高品質なreference-to-videoで#1-rankedかつ最速のモデル」だという。画像、クリップ、音声を一度のリクエストにまとめて音付きの動画を生成し、新しいショットを試しても、キャラクターや製品の細部を保つよう学習されている。"
-              },
-              {
-                "t": "p",
-                "x": "新機能は、マルチリファレンス生成（一度のリクエストで複数の画像、動画クリップ、音声を使う、または一本の動画に複数の画像を組み合わせる）、人物や製品の同一性の向上、加工しすぎた印象のない自然な出力、そして生成・参照・編集の高速化だ。一つのエンドポイントで、バーチャル試着、ドライビングビデオ、キャラクターシート、画像から動画への生成、動画編集にも対応する。"
+                "x": "Ivyはクリエイティブアシスタントだ。Figma、Photoshop、After Effects、Blender、Premiereなど、すでに使っているツールの中で作業し、編集可能なままのファイルで成果物を返す。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arenaのランキング：FLUX 3.1 VideoはMulti-Image to Videoで1338 Eloの#1。"
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "ムードボードからブランドキャンペーン画像へ。Ivyで制作。"
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 VideoはDesign Arenaの二つのreference-to-videoリーダーボードでいずれも#1で登場し、平均的なモデルより2.4×以上速く動画を生成する（参照画像二枚から5-second の720p動画一本あたり28.1 s）。"
+                "x": "作りたいものをIvyに伝え、参考資料をいくつか共有する。Ivyはアプリを開いて作業し、すべての変更を個別のレイヤーに残すため、そのまま残すことも、変更することも、取り消すこともできる。作業の様子は一つの無限キャンバス上で見守ることができ、判断が必要になるとIvyは手を止めて尋ねる。Ivyは無料で使え、現在はMacアプリ(Apple silicon)として提供されている。Windows、Web、モバイル版も近く登場する。"
               },
               {
                 "t": "p",
-                "x": "既知の制約として、非常に長い動画、参照の多いプロンプト、一部の映画的な場面やアクションの多い場面は、依然としてモデルが苦手とする。FLUX 3.1 VideoはBFL API経由で利用でき、高速と高品質の設定がある。"
+                "x": "対応ツールはFigma、Photoshop、Illustrator、InDesign、Paper、After Effects、Premiere Pro、DaVinci Resolve、Jitter、Remotion、Blender、Are.na、Savee、Notion、さらにFLORAのキャンバスモデルだ。Unity、Unreal Engine、Slackにも近く対応する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "WebサイトのスクリーンショットをFigmaの編集可能な画面として再構築した例。"
+              },
+              {
+                "t": "p",
+                "x": "例としては、Figma上に並べた二十通りのロゴの方向性、テキストを編集可能なまま全掲載枠向けにリサイズした一つの広告、30分の画面録画をPremiereで字幕付きの縦型クリップに切り出したもの、静的なFigmaレイアウトを整理されたAfter Effectsコンポジションに変換したもの、絵コンテをBlenderのシーンとして組み上げたもの、そして一枚の製品写真を撮り直し可能なBlenderモデルにしたものがある。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "ロゴを4種類のアスペクト比のアニメーション付きエンドカードに。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "Blenderのプリビズから完成ショットまで。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FLUX 3.1 Video\n多种参考素材合成视频",
-          "body": "FLUX 3.1 Video在一次请求中结合图像、片段和音频参考，生成带声音的视频。",
-          "mini_headline": "FLUX 3.1 Video发布",
+          "headline": "FLORA的Ivy\n在设计师常用应用中工作",
+          "body": "FLORA的Ivy助手可在设计师常用的应用中工作，并交回可编辑的文件。",
+          "mini_headline": "FLORA推出Ivy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs推出FLUX 3.1 Video，称其为“高质量reference-to-video领域#1-ranked且最快的模型”。它能在一次请求中结合图像、片段和音频，生成带声音的视频，并经过训练，在尝试新镜头时保留角色和产品的细节。"
-              },
-              {
-                "t": "p",
-                "x": "新功能包括：多参考生成（一次请求中使用多张图像、多个视频片段和音频，或一段视频搭配多张图像）、更好的人物与产品一致性、没有过度处理感的自然输出，以及更快的生成、参考与编辑。同一个端点还支持虚拟试穿、驱动视频、角色设定图、图像转视频和视频编辑。"
+                "x": "Ivy是你的创意助手。它能在Figma、Photoshop、After Effects、Blender、Premiere以及你已在使用的其他工具中工作，并以仍可编辑的文件交回成果。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Design Arena榜单：FLUX 3.1 Video以1338 Elo在Multi-Image to Video中排名#1。"
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "从情绪板到品牌宣传图像，由Ivy制作。"
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video在Design Arena的两个reference-to-video排行榜上均以#1首次亮相，生成视频的速度比平均模型快2.4×以上（用两张参考图像生成一段5-second 720p视频需28.1 s）。"
+                "x": "告诉Ivy你要做什么，再分享几张参考图。Ivy会打开应用、完成工作，并把每处改动放在单独的图层上，你可以保留、修改或撤销。整个过程都在一块无限画布上呈现；需要做决定时，Ivy会停下来询问。Ivy可免费使用，现已推出Mac应用（Apple silicon），Windows、网页版和移动版即将推出。"
               },
               {
                 "t": "p",
-                "x": "已知局限：超长视频、包含大量参考的提示词以及部分电影感或动作密集的场景，对该模型来说仍较困难。FLUX 3.1 Video可通过BFL API使用，提供快速和高质量设置。"
+                "x": "它支持Figma、Photoshop、Illustrator、InDesign和Paper；After Effects、Premiere Pro、DaVinci Resolve、Jitter和Remotion；Blender；Are.na、Savee和Notion；以及FLORA画布模型。Unity、Unreal Engine和Slack即将支持。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "把网站截图重建为可编辑的Figma界面。"
+              },
+              {
+                "t": "p",
+                "x": "示例包括：在Figma中排出的二十个标志方向；一则适配所有投放位置、文字仍可编辑的广告；在Premiere中把30分钟录屏剪成带字幕的竖版短片；把静态Figma版式转为结构清晰的After Effects合成；把分镜搭建成Blender场景；以及把一张产品照片变成可重新拍摄的Blender模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "将标志变成四种画幅比例的动画片尾卡。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "从Blender预演到成片镜头。"
               }
             ]
           }
         },
         "es": {
-          "headline": "FLUX 3.1 Video convierte\nreferencias mixtas en clips",
-          "body": "FLUX 3.1 Video combina referencias de imagen, clip y audio en una sola solicitud para generar video con sonido.",
-          "mini_headline": "Llega FLUX 3.1 Video",
+          "headline": "Ivy, de FLORA, trabaja dentro\nde las apps de los diseñadores",
+          "body": "Ivy, de FLORA, trabaja dentro de Figma, Photoshop, After Effects, Blender y Premiere y entrega archivos editables.",
+          "mini_headline": "FLORA lanza Ivy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "video",
-                "src": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+                "yt": "P5P40dVJKKA"
               },
               {
                 "t": "p",
-                "x": "Black Forest Labs presentó FLUX 3.1 Video, “el modelo #1-ranked y más rápido para reference-to-video de alta calidad”. Combina imágenes, clips y audio en una sola solicitud para generar video con sonido, y está entrenado para conservar los detalles de tus personajes y productos mientras pruebas nuevas tomas."
-              },
-              {
-                "t": "p",
-                "x": "Novedades: generación con múltiples referencias (varias imágenes, clips de video y audio en una sola solicitud, o un video con varias imágenes), mejor identidad de personas y productos, resultados naturales sin el aspecto sobreprocesado y generación, referencia y edición más rápidas. Un solo endpoint cubre además la prueba virtual de prendas, el driving video, las hojas de personaje, la conversión de imagen a video y la edición de video."
+                "x": "Ivy es tu asistente creativo. Trabaja en Figma, Photoshop, After Effects, Blender, Premiere y las demás herramientas que ya usas, y te devuelve el trabajo en archivos que sigues pudiendo editar."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f293f5e9fd196b4a6c6665a92d68337e2ae49e83-1800x1596.webp",
-                "cap": "Tabla de Design Arena: FLUX 3.1 Video es #1 en Multi-Image to Video con 1338 Elo."
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+                "cap": "De un moodboard a imágenes de campaña de marca, hecho con Ivy."
               },
               {
                 "t": "p",
-                "x": "FLUX 3.1 Video debuta en el #1 de las dos tablas de reference-to-video de Design Arena y genera videos más de 2.4× más rápido que el modelo promedio (28.1 s por video 720p de 5-second a partir de dos imágenes de referencia)."
+                "x": "Dile a Ivy qué estás haciendo y comparte algunas referencias. Ivy abre la aplicación, hace el trabajo y deja cada cambio en su propia capa, para que puedas conservarlo, modificarlo o deshacerlo. Todo ocurre a la vista en un único lienzo infinito; cuando Ivy necesita una decisión, se detiene y pregunta. Ivy es gratuito y ya está disponible como app para Mac (Apple silicon); las versiones para Windows, web y móvil llegarán pronto."
               },
               {
                 "t": "p",
-                "x": "Limitaciones conocidas: los videos muy largos, los prompts con muchas referencias y algunas escenas cinematográficas o con mucha acción siguen siendo más difíciles para el modelo. FLUX 3.1 Video está disponible a través de la BFL API, con modos rápido y de calidad."
+                "x": "Funciona con Figma, Photoshop, Illustrator, InDesign y Paper; After Effects, Premiere Pro, DaVinci Resolve, Jitter y Remotion; Blender; Are.na, Savee y Notion; además de los modelos del lienzo de FLORA. Unity, Unreal Engine y Slack llegarán pronto."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+                "cap": "Una captura de un sitio web, reconstruida como pantallas editables de Figma."
+              },
+              {
+                "t": "p",
+                "x": "Entre los ejemplos hay veinte direcciones de logotipo dispuestas en Figma, un anuncio adaptado a cada ubicación con el texto aún editable, una grabación de pantalla de 30 minutos cortada en clips verticales subtitulados en Premiere, un diseño estático de Figma convertido en una composición ordenada de After Effects, un storyboard construido como escena de Blender y una sola foto de producto convertida en un modelo de Blender que se puede volver a fotografiar."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+                "cap": "Un logotipo convertido en una tarjeta final animada en cuatro relaciones de aspecto."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+                "cap": "De la previsualización en Blender al plano terminado."
               }
             ]
           }
@@ -1341,15 +515,919 @@
       }
     },
     {
-      "id": "leoai-simulation-drawing-agents",
+      "id": "qwen-svg-code-scenes",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
-      "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
-      "mini_headline": "Leo AI의 새 에이전트",
+      "headline": "Qwen-SVG, 장면을\n편집 가능한 코드로",
+      "body": "Qwen-SVG는 만화 장면·애니메이션·자막·소리를 편집 가능한 코드로 짠다.",
+      "mini_headline": "Qwen-SVG, 장면을 코드로",
+      "tool": "KeyShot",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "이미지, 애니메이션, 자막, 목소리가 브라우저 어디서나 재생되는 파일 하나에 다 들어간다. 알리바바(Alibaba) Qwen 팀이 짧은 만화 장면을 통째로 코드로 짜는 AI 모델을 내놨다. Qwen-SVG는 텍스트와 이미지, 영상, 소리를 잠재 공간이 아니라 코드로 표현한다. 그래서 요소 하나하나를 직접 고칠 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+            "cap": "Qwen-SVG가 사진을 벡터 그래픽으로 바꾼 모습. | 이미지: Qwen"
+          },
+          {
+            "t": "p",
+            "x": "모델은 패스와 기본 도형으로 사물을 그린다. 빛과 그림자, 재질은 그라디언트로 나타내고 사물과 그 부분은 이름 붙인 그룹으로 묶는다. 실내와 거리 풍경, 정물을 그리고 사진을 벡터 그래픽으로 바꾼다. 움직임은 SVG 애니메이션이나 CSS 키프레임으로 만든다."
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+            "cap": "사진 열다섯 장과 그 SVG 재구성 결과. | 이미지: Qwen"
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+            "cap": "나비의 움직임은 코드에서 몇몇 시점만 지정한다. | 이미지: Qwen"
+          },
+          {
+            "t": "p",
+            "x": "일반 텍스트는 텍스트 요소에 그대로 남아 편집할 수 있고 서예 글씨는 SVG 패스로 따낸다. 소리는 팀이 따로 만든 CodeAudio가 맡는다. CodeAudio는 오디오를 서로 겹치는 짧은 구간으로 나눈 뒤 변형 이산 코사인 변환(MDCT)으로 구간마다 코사인파의 합을 구한다. 샘플이 73,000개 남짓인 음성 클립도 코드 107줄이면 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+            "cap": "CodeAudio는 각 구간을 코드 한 줄로 저장한다. | 이미지: Qwen"
+          },
+          {
+            "t": "p",
+            "x": "보고서는 아홉 가지 작업을 다룬다. 팀은 아직 벤치마크도, 모델 가중치도 내놓지 않았다. 기반 모델과 학습 데이터, 모델 크기도 밝히지 않았다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Qwen-SVG generates scenes\nentirely as editable code",
+          "body": "Qwen-SVG writes cartoon scenes, animation, subtitles and sound as code, keeping every element editable.",
+          "mini_headline": "Qwen-SVG scenes as code",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Images, animation, subtitles, and a voice, all in one file that plays in any browser: Alibaba's Qwen team has an AI model writing short cartoon scenes entirely in code. Instead of latent spaces, Qwen-SVG uses code to represent text, images, video, and sound, so each element can be edited directly."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG turns a photo into a vector graphic. | Image: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "The model draws objects with paths and basic shapes, using gradients for light, shadows, and materials, and named groups keep objects and their parts together. It draws interiors, street scenes, and still lifes, and converts photos into vector graphics. For motion it uses SVG animations or CSS keyframes."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "Fifteen photos alongside their SVG reconstructions. | Image: Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "The code specifies the butterfly's movement at only a few points in time. | Image: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "Standard text stays editable in text elements; calligraphy is traced as SVG paths. For sound, the team built CodeAudio, which breaks audio into short, overlapping windows and represents each as a sum of cosine waves using the modified discrete cosine transform (MDCT). A speech clip with just over 73,000 samples takes 107 lines of code."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio stores each window as a line of code. | Image: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "The report covers nine tasks. The team has yet to publish benchmarks or release model weights, and omits details on the base model, training data, and model size."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Qwen-SVG, 장면을\n편집 가능한 코드로",
+          "body": "Qwen-SVG는 만화 장면·애니메이션·자막·소리를 편집 가능한 코드로 짠다.",
+          "mini_headline": "Qwen-SVG, 장면을 코드로",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "이미지, 애니메이션, 자막, 목소리가 브라우저 어디서나 재생되는 파일 하나에 다 들어간다. 알리바바(Alibaba) Qwen 팀이 짧은 만화 장면을 통째로 코드로 짜는 AI 모델을 내놨다. Qwen-SVG는 텍스트와 이미지, 영상, 소리를 잠재 공간이 아니라 코드로 표현한다. 그래서 요소 하나하나를 직접 고칠 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG가 사진을 벡터 그래픽으로 바꾼 모습. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "모델은 패스와 기본 도형으로 사물을 그린다. 빛과 그림자, 재질은 그라디언트로 나타내고 사물과 그 부분은 이름 붙인 그룹으로 묶는다. 실내와 거리 풍경, 정물을 그리고 사진을 벡터 그래픽으로 바꾼다. 움직임은 SVG 애니메이션이나 CSS 키프레임으로 만든다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "사진 열다섯 장과 그 SVG 재구성 결과. | 이미지: Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "나비의 움직임은 코드에서 몇몇 시점만 지정한다. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "일반 텍스트는 텍스트 요소에 그대로 남아 편집할 수 있고 서예 글씨는 SVG 패스로 따낸다. 소리는 팀이 따로 만든 CodeAudio가 맡는다. CodeAudio는 오디오를 서로 겹치는 짧은 구간으로 나눈 뒤 변형 이산 코사인 변환(MDCT)으로 구간마다 코사인파의 합을 구한다. 샘플이 73,000개 남짓인 음성 클립도 코드 107줄이면 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio는 각 구간을 코드 한 줄로 저장한다. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "보고서는 아홉 가지 작업을 다룬다. 팀은 아직 벤치마크도, 모델 가중치도 내놓지 않았다. 기반 모델과 학습 데이터, 모델 크기도 밝히지 않았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Qwen-SVG、シーンを\n編集可能なコードで生成",
+          "body": "Qwen-SVGは漫画のシーンやアニメ、字幕、音をコードで書き、全要素を編集可能に保つ。",
+          "mini_headline": "Qwen-SVG、シーンをコードで",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "画像、アニメーション、字幕、音声のすべてを、どのブラウザでも再生できる一つのファイルに収める。AlibabaのQwenチームは、短い漫画のシーンを丸ごとコードで書くAIモデルを手がけた。Qwen-SVGは潜在空間の代わりにコードでテキスト、画像、動画、音を表現するため、各要素を直接編集できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVGが写真をベクターグラフィックに変換した例。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "モデルはパスと基本図形でオブジェクトを描き、光や影、質感はグラデーションで表現し、名前付きグループでオブジェクトとその部品をまとめる。室内、街の風景、静物を描き、写真をベクターグラフィックに変換する。動きにはSVGアニメーションかCSSキーフレームを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "15枚の写真とそのSVG再構成。| 画像:Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "コードは蝶の動きをわずかな時点でのみ指定している。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "通常のテキストはテキスト要素として編集可能なまま残り、書道の文字はSVGパスとしてなぞる。音声のためにチームはCodeAudioを開発した。音声を短く重なり合う窓に分割し、修正離散コサイン変換(MDCT)を用いてそれぞれをコサイン波の和として表す。73,000サンプル強の音声クリップが107行のコードで済む。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudioは各窓を1行のコードとして保存する。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "レポートは9つのタスクを扱う。チームはまだベンチマークを公表しておらず、モデルの重みも公開していない。ベースモデル、学習データ、モデルサイズの詳細も明らかにしていない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Qwen-SVG\n以可编辑代码生成场景",
+          "body": "Qwen-SVG用代码写出卡通场景、动画、字幕和声音，每个元素都可编辑。",
+          "mini_headline": "Qwen-SVG：用代码生成场景",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "图像、动画、字幕和语音，全都装进一个可在任何浏览器中播放的文件：阿里巴巴Qwen团队推出了一个完全用代码编写短篇卡通场景的AI模型。Qwen-SVG不使用潜在空间，而是用代码来表示文本、图像、视频和声音，因此每个元素都能直接编辑。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG将照片转换为矢量图形。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "该模型用路径和基本形状绘制物体，用渐变表现光线、阴影和材质，并用命名分组把物体及其部件归在一起。它能绘制室内、街景和静物，也能把照片转换为矢量图形。动态效果则使用SVG动画或CSS关键帧。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "十五张照片及其SVG重建结果。| 图片：Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "代码只在少数几个时间点指定蝴蝶的动作。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "普通文本保留在文本元素中，仍可编辑；书法字则被描摹为SVG路径。在声音方面，团队开发了CodeAudio，它把音频切成短而相互重叠的窗口，并用改进离散余弦变换（MDCT）将每个窗口表示为余弦波之和。一段略多于73,000个采样点的语音片段只需107行代码。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio将每个窗口存为一行代码。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "报告涵盖九项任务。团队尚未发布基准测试结果或模型权重，也未披露基础模型、训练数据和模型规模等细节。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Qwen-SVG genera escenas\níntegramente en código editable",
+          "body": "Qwen-SVG escribe como código escenas de dibujos animados, animación, subtítulos y sonido, con cada elemento editable.",
+          "mini_headline": "Qwen-SVG: escenas como código",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Imágenes, animación, subtítulos y una voz, todo en un solo archivo que se reproduce en cualquier navegador: el equipo Qwen de Alibaba tiene un modelo de IA que escribe breves escenas de dibujos animados íntegramente en código. En lugar de espacios latentes, Qwen-SVG usa código para representar texto, imágenes, video y sonido, de modo que cada elemento puede editarse directamente."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG convierte una foto en un gráfico vectorial. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El modelo dibuja objetos con trazados y formas básicas, usa degradados para la luz, las sombras y los materiales, y mediante grupos con nombre mantiene juntos los objetos y sus partes. Dibuja interiores, escenas callejeras y bodegones, y convierte fotos en gráficos vectoriales. Para el movimiento utiliza animaciones SVG o fotogramas clave CSS."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "Quince fotos junto a sus reconstrucciones en SVG. | Imagen: Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "El código especifica el movimiento de la mariposa solo en unos pocos instantes. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El texto estándar sigue siendo editable en elementos de texto; la caligrafía se calca como trazados SVG. Para el sonido, el equipo creó CodeAudio, que divide el audio en ventanas cortas y superpuestas y representa cada una como una suma de ondas coseno mediante la transformada de coseno discreta modificada (MDCT). Un clip de voz de algo más de 73.000 muestras ocupa 107 líneas de código."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio guarda cada ventana como una línea de código. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El informe abarca nueve tareas. El equipo aún no ha publicado pruebas de rendimiento ni los pesos del modelo, y omite detalles sobre el modelo base, los datos de entrenamiento y el tamaño del modelo."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Qwen-SVG, 장면을\n편집 가능한 코드로",
+          "body": "Qwen-SVG는 만화 장면·애니메이션·자막·소리를 편집 가능한 코드로 쓴다.",
+          "mini_headline": "Qwen-SVG, 장면을 코드로",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "이미지와 애니메이션, 자막, 목소리까지 모두 어느 브라우저에서나 재생되는 파일 하나에 담긴다. 알리바바(Alibaba) Qwen 팀은 짧은 만화 장면을 전부 코드로 작성하는 AI 모델을 내놨다. Qwen-SVG는 잠재 공간 대신 코드로 텍스트와 이미지, 영상, 소리를 표현하므로 각 요소를 직접 편집할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG가 사진을 벡터 그래픽으로 바꾼 모습. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "모델은 패스와 기본 도형으로 사물을 그리고, 빛과 그림자, 재질은 그라디언트로 표현하며, 이름 붙은 그룹으로 사물과 그 부분을 묶어 둔다. 실내와 거리 풍경, 정물을 그리고 사진을 벡터 그래픽으로 변환한다. 움직임에는 SVG 애니메이션이나 CSS 키프레임을 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "사진 열다섯 장과 그 SVG 재구성 결과. | 이미지: Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "코드는 나비의 움직임을 몇몇 시점에서만 지정한다. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "일반 텍스트는 텍스트 요소 안에서 편집 가능한 상태로 남고, 서예 글씨는 SVG 패스로 따낸다. 소리를 위해 팀은 CodeAudio를 만들었다. CodeAudio는 오디오를 짧고 서로 겹치는 구간으로 나누고, 변형 이산 코사인 변환(MDCT)으로 각 구간을 코사인파의 합으로 표현한다. 샘플이 73,000개 남짓인 음성 클립은 코드 107줄로 충분하다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio는 각 구간을 코드 한 줄로 저장한다. | 이미지: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "보고서는 아홉 가지 작업을 다룬다. 팀은 아직 벤치마크를 발표하거나 모델 가중치를 공개하지 않았고, 기반 모델과 학습 데이터, 모델 크기에 관한 세부 정보도 밝히지 않았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Qwen-SVG、シーンを\n編集可能なコードで生成",
+          "body": "Qwen-SVGは漫画のシーンやアニメ、字幕、音をコードで書き、全要素を編集可能に保つ。",
+          "mini_headline": "Qwen-SVG、シーンをコードで",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "画像、アニメーション、字幕、音声のすべてを、どのブラウザでも再生できる一つのファイルに収める。AlibabaのQwenチームは、短い漫画のシーンを丸ごとコードで書くAIモデルを手がけた。Qwen-SVGは潜在空間の代わりにコードでテキスト、画像、動画、音を表現するため、各要素を直接編集できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVGが写真をベクターグラフィックに変換した例。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "モデルはパスと基本図形でオブジェクトを描き、光や影、質感はグラデーションで表現し、名前付きグループでオブジェクトとその部品をまとめる。室内、街の風景、静物を描き、写真をベクターグラフィックに変換する。動きにはSVGアニメーションかCSSキーフレームを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "15枚の写真とそのSVG再構成。| 画像:Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "コードは蝶の動きをわずかな時点でのみ指定している。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "通常のテキストはテキスト要素として編集可能なまま残り、書道の文字はSVGパスとしてなぞる。音声のためにチームはCodeAudioを開発した。音声を短く重なり合う窓に分割し、修正離散コサイン変換(MDCT)を用いてそれぞれをコサイン波の和として表す。73,000サンプル強の音声クリップが107行のコードで済む。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudioは各窓を1行のコードとして保存する。| 画像:Qwen"
+              },
+              {
+                "t": "p",
+                "x": "レポートは9つのタスクを扱う。チームはまだベンチマークを公表しておらず、モデルの重みも公開していない。ベースモデル、学習データ、モデルサイズの詳細も明らかにしていない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Qwen-SVG\n以可编辑代码生成场景",
+          "body": "Qwen-SVG用代码写出卡通场景、动画、字幕和声音，每个元素都可编辑。",
+          "mini_headline": "Qwen-SVG：用代码生成场景",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "图像、动画、字幕和语音，全都装进一个可在任何浏览器中播放的文件：阿里巴巴Qwen团队推出了一个完全用代码编写短篇卡通场景的AI模型。Qwen-SVG不使用潜在空间，而是用代码来表示文本、图像、视频和声音，因此每个元素都能直接编辑。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG将照片转换为矢量图形。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "该模型用路径和基本形状绘制物体，用渐变表现光线、阴影和材质，并用命名分组把物体及其部件归在一起。它能绘制室内、街景和静物，也能把照片转换为矢量图形。动态效果则使用SVG动画或CSS关键帧。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "十五张照片及其SVG重建结果。| 图片：Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "代码只在少数几个时间点指定蝴蝶的动作。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "普通文本保留在文本元素中，仍可编辑；书法字则被描摹为SVG路径。在声音方面，团队开发了CodeAudio，它把音频切成短而相互重叠的窗口，并用改进离散余弦变换（MDCT）将每个窗口表示为余弦波之和。一段略多于73,000个采样点的语音片段只需107行代码。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio将每个窗口存为一行代码。| 图片：Qwen"
+              },
+              {
+                "t": "p",
+                "x": "报告涵盖九项任务。团队尚未发布基准测试结果或模型权重，也未披露基础模型、训练数据和模型规模等细节。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Qwen-SVG genera escenas\níntegramente en código editable",
+          "body": "Qwen-SVG escribe como código escenas de dibujos animados, animación, subtítulos y sonido, con cada elemento editable.",
+          "mini_headline": "Qwen-SVG: escenas como código",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Imágenes, animación, subtítulos y una voz, todo en un solo archivo que se reproduce en cualquier navegador: el equipo Qwen de Alibaba tiene un modelo de IA que escribe breves escenas de dibujos animados íntegramente en código. En lugar de espacios latentes, Qwen-SVG usa código para representar texto, imágenes, video y sonido, de modo que cada elemento puede editarse directamente."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+                "cap": "Qwen-SVG convierte una foto en un gráfico vectorial. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El modelo dibuja objetos con trazados y formas básicas, usa degradados para la luz, las sombras y los materiales, y mediante grupos con nombre mantiene juntos los objetos y sus partes. Dibuja interiores, escenas callejeras y bodegones, y convierte fotos en gráficos vectoriales. Para el movimiento utiliza animaciones SVG o fotogramas clave CSS."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+                "cap": "Quince fotos junto a sus reconstrucciones en SVG. | Imagen: Qwen"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+                "cap": "El código especifica el movimiento de la mariposa solo en unos pocos instantes. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El texto estándar sigue siendo editable en elementos de texto; la caligrafía se calca como trazados SVG. Para el sonido, el equipo creó CodeAudio, que divide el audio en ventanas cortas y superpuestas y representa cada una como una suma de ondas coseno mediante la transformada de coseno discreta modificada (MDCT). Un clip de voz de algo más de 73.000 muestras ocupa 107 líneas de código."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+                "cap": "CodeAudio guarda cada ventana como una línea de código. | Imagen: Qwen"
+              },
+              {
+                "t": "p",
+                "x": "El informe abarca nueve tareas. El equipo aún no ha publicado pruebas de rendimiento ni los pesos del modelo, y omite detalles sobre el modelo base, los datos de entrenamiento y el tamaño del modelo."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "tango-node-prototyping",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "탱고, 노드로 잇는\n오픈소스 프로토타이핑",
+      "body": "탱고는 노드로 앱 동작을 잇고 AI 에이전트와 함께 편집하는 오픈소스 맥 도구다.",
+      "mini_headline": "탱고, 노드형 프로토타이핑",
+      "tool": "Figma",
+      "source": "디자인 나침반",
+      "url": "https://designcompass.org/2026/12/09/tango-node-based-interface-design/",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+          },
+          {
+            "t": "p",
+            "x": "애덤 프레슨(Adam Presson)이 맥용 오픈소스 디자인 도구 ‘탱고(Tango)’를 공개했습니다. 화면에 놓은 카드와 버튼, 탭 동작과 애니메이션을 각각 ‘패치’라는 단위로 다룹니다. 패치 사이를 선으로 연결하면 어떤 입력이 화면의 어느 부분을 바꿀지 정할 수 있습니다."
+          },
+          {
+            "t": "p",
+            "x": "카드를 눌렀을 때 펼쳐지는 동작이 한 예입니다. 탭을 카드의 상태에 연결하고 바뀐 상태를 스프링 애니메이션에 연결합니다. 스프링의 출력은 카드의 크기와 위치, 모서리 곡률에 이어집니다. 디자이너가 스프링 값을 조절하면 옆에 열린 뷰어에서 카드가 얼마나 빠르게 펼쳐지고 어디에서 멈추는지 곧바로 시험할 수 있습니다."
+          },
+          {
+            "t": "p",
+            "x": "같은 화면을 AI 에이전트와 나눠 편집할 수도 있습니다. 말로 변경을 요청해 여러 시안을 나란히 만든 뒤 원하는 안을 골라 캔버스에서 손봅니다. 탱고는 MCP를 통해 클로드 코드와 코덱스에서도 실행 중인 프로토타입을 만들고 테스트할 수 있도록 했습니다."
+          },
+          {
+            "t": "p",
+            "x": "아이폰용 플레이어를 맥과 연결하면 편집 중인 화면이 실제 기기에서도 열립니다. 맥에서 수정할 때마다 아이폰에도 변경 사항이 반영됩니다. 맥용 앱과 소스 코드는 제작자의 깃허브에 공개됐으며 앱 실행에는 macOS 27이 필요합니다."
+          },
+          {
+            "t": "video",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "탱고, 노드로 잇는\n오픈소스 프로토타이핑",
+          "body": "탱고는 노드로 앱 동작을 잇고 AI 에이전트와 함께 편집하는 오픈소스 맥 도구다.",
+          "mini_headline": "탱고, 노드형 프로토타이핑",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "애덤 프레슨(Adam Presson)이 맥용 오픈소스 디자인 도구 ‘탱고(Tango)’를 공개했습니다. 화면에 놓은 카드와 버튼, 탭 동작과 애니메이션을 각각 ‘패치’라는 단위로 다룹니다. 패치 사이를 선으로 연결하면 어떤 입력이 화면의 어느 부분을 바꿀지 정할 수 있습니다."
+              },
+              {
+                "t": "p",
+                "x": "카드를 눌렀을 때 펼쳐지는 동작이 한 예입니다. 탭을 카드의 상태에 연결하고 바뀐 상태를 스프링 애니메이션에 연결합니다. 스프링의 출력은 카드의 크기와 위치, 모서리 곡률에 이어집니다. 디자이너가 스프링 값을 조절하면 옆에 열린 뷰어에서 카드가 얼마나 빠르게 펼쳐지고 어디에서 멈추는지 곧바로 시험할 수 있습니다."
+              },
+              {
+                "t": "p",
+                "x": "같은 화면을 AI 에이전트와 나눠 편집할 수도 있습니다. 말로 변경을 요청해 여러 시안을 나란히 만든 뒤 원하는 안을 골라 캔버스에서 손봅니다. 탱고는 MCP를 통해 클로드 코드와 코덱스에서도 실행 중인 프로토타입을 만들고 테스트할 수 있도록 했습니다."
+              },
+              {
+                "t": "p",
+                "x": "아이폰용 플레이어를 맥과 연결하면 편집 중인 화면이 실제 기기에서도 열립니다. 맥에서 수정할 때마다 아이폰에도 변경 사항이 반영됩니다. 맥용 앱과 소스 코드는 제작자의 깃허브에 공개됐으며 앱 실행에는 macOS 27이 필요합니다."
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Tango: open-source prototyping\nwired together with nodes",
+          "body": "Tango is an open-source Mac tool that wires app behavior with nodes and lets you edit alongside AI agents.",
+          "mini_headline": "Tango, node-based prototyping",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Adam Presson has released Tango, an open-source design tool for Mac. It treats the cards and buttons placed on screen, tap actions and animations each as a unit called a “patch.” Drawing lines between patches decides which input changes which part of the screen."
+              },
+              {
+                "t": "p",
+                "x": "A card that expands when tapped is one example. The tap is connected to the card’s state, and the changed state is connected to a spring animation. The spring’s output feeds the card’s size, position and corner radius. When a designer adjusts the spring values, they can immediately test, in the viewer open alongside, how fast the card expands and where it stops."
+              },
+              {
+                "t": "p",
+                "x": "The same screen can also be edited together with an AI agent. You request changes in plain words to produce several variations side by side, then pick the one you want and refine it on the canvas. Through MCP, Tango also lets Claude Code and Codex build and test running prototypes."
+              },
+              {
+                "t": "p",
+                "x": "Connecting the iPhone player to a Mac opens the screen being edited on a real device as well. Every edit made on the Mac is reflected on the iPhone. The Mac app and source code are published on the creator’s GitHub, and running the app requires macOS 27."
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Tango、ノードでつなぐ\nオープンソース試作ツール",
+          "body": "Tangoはノードで動作をつなぎ、AIエージェントと編集するMac用オープンソースツールだ。",
+          "mini_headline": "Tango、ノード型プロトタイピング",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "アダム・プレッソン(Adam Presson)が、Mac向けのオープンソースデザインツール「Tango」を公開した。画面に置いたカードやボタン、タップ操作、アニメーションをそれぞれ「パッチ」という単位で扱う。パッチ同士を線でつなぐと、どの入力が画面のどの部分を変えるかを決められる。"
+              },
+              {
+                "t": "p",
+                "x": "カードを押すと展開する動作が一例だ。タップをカードの状態につなぎ、変化した状態をスプリングアニメーションにつなぐ。スプリングの出力はカードのサイズと位置、角の丸みにつながる。デザイナーがスプリングの値を調整すると、横に開いたビューアでカードがどれだけ速く広がり、どこで止まるかをすぐに試せる。"
+              },
+              {
+                "t": "p",
+                "x": "同じ画面をAIエージェントと分担して編集することもできる。言葉で変更を頼んで複数の案を並べて作り、気に入った案を選んでキャンバス上で手直しする。TangoはMCPを通じて、Claude CodeやCodexからも実行中のプロトタイプを作成・テストできるようにした。"
+              },
+              {
+                "t": "p",
+                "x": "iPhone用のプレーヤーをMacと接続すると、編集中の画面が実機でも開く。Macで修正するたびにiPhoneにも変更が反映される。Mac用アプリとソースコードは制作者のGitHubで公開されており、アプリの実行にはmacOS 27が必要だ。"
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Tango：用节点串联的\n开源原型设计工具",
+          "body": "Tango是一款开源Mac工具，用节点串联应用行为，并可与AI智能体协同编辑。",
+          "mini_headline": "Tango：节点式原型设计",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "亚当·普雷森（Adam Presson）发布了Mac开源设计工具“Tango”。它把放在屏幕上的卡片和按钮、点击动作和动画分别作为名为“补丁”的单元来处理。在补丁之间连线，就能决定哪个输入改变屏幕的哪个部分。"
+              },
+              {
+                "t": "p",
+                "x": "按下卡片时展开的动作就是一个例子：把点击连接到卡片的状态，再把变化后的状态连接到弹簧动画。弹簧的输出接到卡片的尺寸、位置和圆角上。设计师调整弹簧参数后，可以立即在旁边打开的查看器中测试卡片展开得多快、停在哪里。"
+              },
+              {
+                "t": "p",
+                "x": "同一个画面也可以与AI智能体分工编辑。用语言提出修改要求，并排生成多个方案，再挑出想要的方案在画布上细调。Tango还通过MCP，让Claude Code和Codex也能创建并测试运行中的原型。"
+              },
+              {
+                "t": "p",
+                "x": "将iPhone版播放器与Mac连接后，正在编辑的画面也会在真机上打开。每次在Mac上修改，变化都会同步到iPhone。Mac应用和源代码已在作者的GitHub上公开，运行该应用需要macOS 27。"
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Tango, prototipado de código\nabierto conectado con nodos",
+          "body": "Tango es una herramienta de código abierto para Mac que une acciones de apps con nodos y se edita con agentes de IA.",
+          "mini_headline": "Tango, prototipado con nodos",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Adam Presson ha presentado Tango, una herramienta de diseño de código abierto para Mac. Trata las tarjetas y botones colocados en pantalla, los toques y las animaciones como unidades llamadas «parches». Al unir los parches con líneas se decide qué entrada cambia qué parte de la pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Un ejemplo es una tarjeta que se despliega al pulsarla. El toque se conecta al estado de la tarjeta y el estado modificado, a una animación de resorte. La salida del resorte se enlaza con el tamaño, la posición y el redondeo de las esquinas de la tarjeta. Cuando el diseñador ajusta los valores del resorte, puede probar al instante en el visor abierto al lado lo rápido que se despliega la tarjeta y dónde se detiene."
+              },
+              {
+                "t": "p",
+                "x": "También es posible editar la misma pantalla junto con un agente de IA. Se piden cambios con palabras para generar varias propuestas en paralelo y luego se elige la preferida y se retoca en el lienzo. Mediante MCP, Tango permite además crear y probar prototipos en ejecución desde Claude Code y Codex."
+              },
+              {
+                "t": "p",
+                "x": "Al conectar el reproductor para iPhone con el Mac, la pantalla que se está editando se abre también en un dispositivo real. Cada cambio hecho en el Mac se refleja en el iPhone. La app para Mac y el código fuente están publicados en el GitHub del creador, y la app requiere macOS 27."
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Tango: open-source prototyping\nwired together with nodes",
+          "body": "Tango is an open-source Mac tool that wires app behavior with nodes and lets you edit alongside AI agents.",
+          "mini_headline": "Tango, node-based prototyping",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Adam Presson has released Tango, an open-source design tool for Mac. It treats the cards and buttons placed on screen, tap actions and animations each as a unit called a “patch.” Drawing lines between patches decides which input changes which part of the screen."
+              },
+              {
+                "t": "p",
+                "x": "A card that expands when tapped is one example. The tap is connected to the card’s state, and the changed state is connected to a spring animation. The spring’s output feeds the card’s size, position and corner radius. When a designer adjusts the spring values, they can immediately test, in the viewer open alongside, how fast the card expands and where it stops."
+              },
+              {
+                "t": "p",
+                "x": "The same screen can also be edited together with an AI agent. You request changes in plain words to produce several variations side by side, then pick the one you want and refine it on the canvas. Through MCP, Tango also lets Claude Code and Codex build and test running prototypes."
+              },
+              {
+                "t": "p",
+                "x": "Connecting the iPhone player to a Mac opens the screen being edited on a real device as well. Every edit made on the Mac is reflected on the iPhone. The Mac app and source code are published on the creator’s GitHub, and running the app requires macOS 27."
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Tango、ノードでつなぐ\nオープンソース試作ツール",
+          "body": "Tangoはノードで動作をつなぎ、AIエージェントと編集するMac用オープンソースツールだ。",
+          "mini_headline": "Tango、ノード型プロトタイピング",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "アダム・プレッソン(Adam Presson)が、Mac向けのオープンソースデザインツール「Tango」を公開した。画面に置いたカードやボタン、タップ操作、アニメーションをそれぞれ「パッチ」という単位で扱う。パッチ同士を線でつなぐと、どの入力が画面のどの部分を変えるかを決められる。"
+              },
+              {
+                "t": "p",
+                "x": "カードを押すと展開する動作が一例だ。タップをカードの状態につなぎ、変化した状態をスプリングアニメーションにつなぐ。スプリングの出力はカードのサイズと位置、角の丸みにつながる。デザイナーがスプリングの値を調整すると、横に開いたビューアでカードがどれだけ速く広がり、どこで止まるかをすぐに試せる。"
+              },
+              {
+                "t": "p",
+                "x": "同じ画面をAIエージェントと分担して編集することもできる。言葉で変更を頼んで複数の案を並べて作り、気に入った案を選んでキャンバス上で手直しする。TangoはMCPを通じて、Claude CodeやCodexからも実行中のプロトタイプを作成・テストできるようにした。"
+              },
+              {
+                "t": "p",
+                "x": "iPhone用のプレーヤーをMacと接続すると、編集中の画面が実機でも開く。Macで修正するたびにiPhoneにも変更が反映される。Mac用アプリとソースコードは制作者のGitHubで公開されており、アプリの実行にはmacOS 27が必要だ。"
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Tango：用节点串联的\n开源原型设计工具",
+          "body": "Tango是一款开源Mac工具，用节点串联应用行为，并可与AI智能体协同编辑。",
+          "mini_headline": "Tango：节点式原型设计",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "亚当·普雷森（Adam Presson）发布了Mac开源设计工具“Tango”。它把放在屏幕上的卡片和按钮、点击动作和动画分别作为名为“补丁”的单元来处理。在补丁之间连线，就能决定哪个输入改变屏幕的哪个部分。"
+              },
+              {
+                "t": "p",
+                "x": "按下卡片时展开的动作就是一个例子：把点击连接到卡片的状态，再把变化后的状态连接到弹簧动画。弹簧的输出接到卡片的尺寸、位置和圆角上。设计师调整弹簧参数后，可以立即在旁边打开的查看器中测试卡片展开得多快、停在哪里。"
+              },
+              {
+                "t": "p",
+                "x": "同一个画面也可以与AI智能体分工编辑。用语言提出修改要求，并排生成多个方案，再挑出想要的方案在画布上细调。Tango还通过MCP，让Claude Code和Codex也能创建并测试运行中的原型。"
+              },
+              {
+                "t": "p",
+                "x": "将iPhone版播放器与Mac连接后，正在编辑的画面也会在真机上打开。每次在Mac上修改，变化都会同步到iPhone。Mac应用和源代码已在作者的GitHub上公开，运行该应用需要macOS 27。"
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Tango, prototipado de código\nabierto conectado con nodos",
+          "body": "Tango es una herramienta de código abierto para Mac que une acciones de apps con nodos y se edita con agentes de IA.",
+          "mini_headline": "Tango, prototipado con nodos",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Adam Presson ha presentado Tango, una herramienta de diseño de código abierto para Mac. Trata las tarjetas y botones colocados en pantalla, los toques y las animaciones como unidades llamadas «parches». Al unir los parches con líneas se decide qué entrada cambia qué parte de la pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Un ejemplo es una tarjeta que se despliega al pulsarla. El toque se conecta al estado de la tarjeta y el estado modificado, a una animación de resorte. La salida del resorte se enlaza con el tamaño, la posición y el redondeo de las esquinas de la tarjeta. Cuando el diseñador ajusta los valores del resorte, puede probar al instante en el visor abierto al lado lo rápido que se despliega la tarjeta y dónde se detiene."
+              },
+              {
+                "t": "p",
+                "x": "También es posible editar la misma pantalla junto con un agente de IA. Se piden cambios con palabras para generar varias propuestas en paralelo y luego se elige la preferida y se retoca en el lienzo. Mediante MCP, Tango permite además crear y probar prototipos en ejecución desde Claude Code y Codex."
+              },
+              {
+                "t": "p",
+                "x": "Al conectar el reproductor para iPhone con el Mac, la pantalla que se está editando se abre también en un dispositivo real. Cada cambio hecho en el Mac se refleja en el iPhone. La app para Mac y el código fuente están publicados en el GitHub del creador, y la app requiere macOS 27."
+              },
+              {
+                "t": "video",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "hp-zbook-fusion-mcp",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "HP, Fusion용\nMCP CAD 스킬 만든다",
+      "body": "HP 신형 G3a는 CAD·로컬 LLMs·MCP 서버를 한 기기에서 돌린다.",
+      "mini_headline": "HP, Fusion용 MCP 스킬",
       "tool": "Text-to-CAD",
-      "source": "Engineering.com",
-      "url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+      "source": "DEVELOP3D",
+      "url": "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -1357,179 +1435,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+            "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+            "cap": "HP Z2 Mini G3a와 HP ZBook Ultra G3a"
           },
           {
             "t": "p",
-            "x": "기계공학 코파일럿 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표한 데 이어 이번에 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent, 2D 도면을 만드는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+            "x": "HP Z2 Mini G3a와 14인치 HP ZBook Ultra G3a는 GPU에 최대 160 GB를 할당해 CAD와 LLMs, MCP 서버를 한 기기에서 돌린다. HP는 새 폼팩터 두 종에 AMD Ryzen AI Max PRO 400 시리즈 프로세서를 넣었다. 겨냥한 쪽은 클라우드 AI 비용을 줄이고 데이터와 워크플로를 더 직접 쥐려는 엔지니어링·건축·제품 디자인 기업이다."
           },
           {
             "t": "p",
-            "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아닌 고전적 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-            "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+            "x": "새 워크스테이션은 9월에 나온 16인치 HP ZBook Ultra G3a와 같은 라인업에 들어간다. 통합 메모리는 최대 192 GB이고 그중 최대 160 GB를 GPU에 쓸 수 있다. 현행 G1a 모델의 128 GB(GPU에 96 GB)보다 늘었다. HP에 따르면 최대 3000억 개 파라미터의 AI 모델도 로컬에서 돌릴 수 있다."
           },
           {
             "t": "p",
-            "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 같은 기존 도구보다 낫다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌린다. 고충실도 엔지니어링 자료와 핸드북의 모범 사례도 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+            "x": "Perplexity Computer가 기본으로 깔려 나온다. Autodesk Fusion 사용자는 Autodesk의 MCP 커넥터와 HP 전용 스킬(HP-exclusive Skills) 세트로 AI 기반(AI-powered) 워크플로를 쓸 수 있다. HP의 크리스티나 길(Christina Gill)은 “숙련된 전문가에게는 부품 번호나 재질 누락, 이름 오류가 있는지 구성 요소를 점검하는 것 같은 반복 작업을 맡길 수 있다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "보도진 브리핑에서 HP는 G3a 워크스테이션 한 대로 Autodesk Fusion과 Nemotron 3.5 Bolt 74B LLM, MCP 서버를 함께 돌려 보였다. 2D 스케치를 편집 가능한 3D 모델로 바꾸는 작업, 자연어 프롬프트로 기존 설계를 고치는 작업, 완전히 새로운 3D 모델을 만드는 작업까지 차례로 보여줬다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Leo AI adds simulation\nand drawing agents",
-          "body": "Leo AI added a Simulation Agent that runs finite element analysis and a Drawing Agent for engineering drawings.",
-          "mini_headline": "Leo AI's new agents",
+          "headline": "HP builds MCP CAD skills\nfor Autodesk Fusion",
+          "body": "HP's new Z2 Mini G3a and ZBook Ultra G3a run CAD, local LLMs and an MCP server on a single device.",
+          "mini_headline": "HP MCP skills for Fusion",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a and HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "Over the summer Leo AI, a startup developing a mechanical engineering copilot, announced Leo Design Agent and Leo Inspection Agent. Now it has announced two more agents: Leo Simulation Agent, which runs FEA analyses, and Leo Drawing Agent, which generates 2D drawings. Altogether, the four agents “correspond with the four main parts of engineering,” according to Leo AI CEO Maor Farid."
+                "x": "HP Z2 Mini G3a and HP ZBook Ultra G3a 14-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device. HP is bringing the AMD Ryzen AI Max PRO 400 series processor to the two new form factors, targeting engineering, architecture and product design firms looking to reduce cloud AI costs while retaining greater control over their data and workflows."
               },
               {
                 "t": "p",
-                "x": "The Simulation Agent does not use AI-based simulation (surrogate modeling) but classic FEA techniques. “We’re not doing AI simulations,” Farid said. “The Leo simulation agents run traditional solvers behind the scenes… Buckling, linear, and nonlinear are being solved rigorously by our agent.”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "The results of a simulation in Leo. (Image: Leo AI.)"
+                "x": "The new workstations join the 16-inch HP ZBook Ultra G3a, launched in September, and will offer up to 192 GB of unified memory, with up to 160 GB available to the GPU, up from 128 GB (96 GB to the GPU) on the current G1a models. According to HP, users will be able to run AI models locally with up to 300 billion parameters."
               },
               {
                 "t": "p",
-                "x": "Farid claims the agent outperforms incumbent tools including Ansys, Abaqus, and Nastran. Leo runs its analyses with open source finite element solvers, which Farid declined to name, armed with best practices from high fidelity engineering sources and handbooks. Leo AI plans benchmark reports against the incumbents, including the standard NAFEMS benchmarks, within a couple of weeks."
+                "x": "Perplexity Computer will come pre-installed, while Autodesk Fusion users will have access to AI-powered workflows through Autodesk’s MCP connector and a set of HP-exclusive Skills. “For experienced professionals, it can take on repetitive tasks like checking components for missing part numbers, materials, or naming errors,” said HP’s Christina Gill."
+              },
+              {
+                "t": "p",
+                "x": "During the press briefing, HP demonstrated Autodesk Fusion, Nemotron 3.5 Bolt 74B LLM and the MCP server running together on a G3a workstation, with workflows ranging from converting 2D sketches into editable 3D models to modifying existing designs through natural-language prompts and generating entirely new 3D models."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
-          "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
-          "mini_headline": "Leo AI의 새 에이전트",
+          "headline": "HP, Fusion용\nMCP CAD 스킬 만든다",
+          "body": "HP 신형 G3a는 CAD·로컬 LLMs·MCP 서버를 한 기기에서 돌린다.",
+          "mini_headline": "HP, Fusion용 MCP 스킬",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a와 HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "기계공학 코파일럿 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표한 데 이어 이번에 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent, 2D 도면을 만드는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+                "x": "HP Z2 Mini G3a와 14인치 HP ZBook Ultra G3a는 GPU에 최대 160 GB를 할당해 CAD와 LLMs, MCP 서버를 한 기기에서 돌린다. HP는 새 폼팩터 두 종에 AMD Ryzen AI Max PRO 400 시리즈 프로세서를 넣었다. 겨냥한 쪽은 클라우드 AI 비용을 줄이고 데이터와 워크플로를 더 직접 쥐려는 엔지니어링·건축·제품 디자인 기업이다."
               },
               {
                 "t": "p",
-                "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아닌 고전적 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+                "x": "새 워크스테이션은 9월에 나온 16인치 HP ZBook Ultra G3a와 같은 라인업에 들어간다. 통합 메모리는 최대 192 GB이고 그중 최대 160 GB를 GPU에 쓸 수 있다. 현행 G1a 모델의 128 GB(GPU에 96 GB)보다 늘었다. HP에 따르면 최대 3000억 개 파라미터의 AI 모델도 로컬에서 돌릴 수 있다."
               },
               {
                 "t": "p",
-                "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 같은 기존 도구보다 낫다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌린다. 고충실도 엔지니어링 자료와 핸드북의 모범 사례도 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+                "x": "Perplexity Computer가 기본으로 깔려 나온다. Autodesk Fusion 사용자는 Autodesk의 MCP 커넥터와 HP 전용 스킬(HP-exclusive Skills) 세트로 AI 기반(AI-powered) 워크플로를 쓸 수 있다. HP의 크리스티나 길(Christina Gill)은 “숙련된 전문가에게는 부품 번호나 재질 누락, 이름 오류가 있는지 구성 요소를 점검하는 것 같은 반복 작업을 맡길 수 있다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "보도진 브리핑에서 HP는 G3a 워크스테이션 한 대로 Autodesk Fusion과 Nemotron 3.5 Bolt 74B LLM, MCP 서버를 함께 돌려 보였다. 2D 스케치를 편집 가능한 3D 모델로 바꾸는 작업, 자연어 프롬프트로 기존 설계를 고치는 작업, 완전히 새로운 3D 모델을 만드는 작업까지 차례로 보여줬다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Leo AIが解析と\n図面のエージェント追加",
-          "body": "Leo AIは有限要素解析を行うエージェントと図面作成エージェントを追加した。",
-          "mini_headline": "Leo AIの新エージェント",
+          "headline": "HP、Fusion向け\nMCP CADスキル開発",
+          "body": "HPの新型G3a 2機種は、CAD、ローカルLLMs、MCPサーバーを1台で動かす。",
+          "mini_headline": "HP、Fusion向けMCPスキル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3aとHP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "機械設計向けコパイロットを開発するスタートアップのLeo AIは、この夏にLeo Design AgentとLeo Inspection Agentを発表した。今回さらに二つのエージェントを発表した。FEA解析を実行するLeo Simulation Agentと、2D 図面を生成するLeo Drawing Agentだ。Leo AIのCEO、Maor Faridによれば、四つのエージェントは合わせて「エンジニアリングの四つの主要な部分に対応する」。"
+                "x": "HP Z2 Mini G3aと14インチのHP ZBook Ultra G3aは、GPUに最大160 GBを割り当て、CAD、LLMs、MCPサーバーを1台で動かせる。HPはAMD Ryzen AI Max PRO 400シリーズのプロセッサーをこの2つの新しいフォームファクターに搭載し、クラウドAIのコストを抑えつつデータとワークフローをより自ら管理したいエンジニアリング、建築、プロダクトデザイン企業を狙う。"
               },
               {
                 "t": "p",
-                "x": "Simulation AgentはAI-basedのシミュレーション（サロゲートモデリング）ではなく、古典的なFEA手法を使う。「AIシミュレーションはしていない」とFaridは言う。「Leoのシミュレーションエージェントは裏で従来型のソルバーを動かしている…座屈、線形、非線形の問題を当社のエージェントが厳密に解いている」"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Leoでのシミュレーション結果。（画像：Leo AI）"
+                "x": "新しいワークステーションは9月に発売された16インチのHP ZBook Ultra G3aに加わり、最大192 GBのユニファイドメモリを搭載、そのうち最大160 GBをGPUに割り当てられる。現行のG1aモデルの128 GB(GPUには96 GB)から増えた。HPによると、ユーザーは最大3000億パラメーターのAIモデルをローカルで実行できる。"
               },
               {
                 "t": "p",
-                "x": "Faridは、このエージェントがAnsys、Abaqus、Nastranなどの既存ツールを上回ると主張する。Leoは、Faridが名前を明かさなかったオープンソースの有限要素ソルバーで解析を行い、高忠実度のエンジニアリング資料やハンドブックに基づくベストプラクティスを備えている。Leo AIは、標準的なNAFEMSベンチマークを含め、既存ツールと比較したベンチマークレポートを数週間以内に公開する予定だ。"
+                "x": "Perplexity Computerがプリインストールされ、Autodesk FusionのユーザーはAutodeskのMCPコネクターとHP独自のスキル群(HP-exclusive Skills)を通じて、AIを活用したワークフロー(AI-powered workflows)を利用できる。HPのクリスティーナ・ギル(Christina Gill)は「経験豊富なプロにとっては、部品番号や素材の欠落、命名ミスがないか部品をチェックするといった反復作業を任せられる」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "記者向け説明会でHPは、G3aワークステーション上でAutodesk Fusion、Nemotron 3.5 Bolt 74B LLM、MCPサーバーを同時に動かすデモを行った。2Dスケッチを編集可能な3Dモデルに変換する作業から、自然言語のプロンプトによる既存設計の修正、まったく新しい3Dモデルの生成まで、さまざまなワークフローを披露した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Leo AI新增仿真\n与制图智能体",
-          "body": "Leo AI新增运行有限元分析的仿真智能体和工程制图智能体。",
-          "mini_headline": "Leo AI的新智能体",
+          "headline": "HP为Fusion打造\nMCP CAD技能",
+          "body": "HP两款新G3a工作站可在单台设备上运行CAD、本地LLMs和MCP服务器。",
+          "mini_headline": "HP为Fusion推出MCP技能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a与HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "开发机械工程副驾驶的初创公司Leo AI在夏季发布了Leo Design Agent和Leo Inspection Agent。如今它又发布了两个智能体：运行FEA分析的Leo Simulation Agent，以及生成2D 图纸的Leo Drawing Agent。Leo AI CEO Maor Farid表示，这四个智能体合在一起“对应工程的四个主要部分”。"
+                "x": "HP Z2 Mini G3a和14英寸HP ZBook Ultra G3a可为GPU分配最多160 GB，在单台设备上运行CAD、LLMs和MCP服务器。HP将AMD Ryzen AI Max PRO 400系列处理器引入这两种新外形，面向希望降低云端AI成本、同时更好掌控自身数据和工作流程的工程、建筑和产品设计公司。"
               },
               {
                 "t": "p",
-                "x": "Simulation Agent并不使用AI-based仿真（代理建模），而是采用经典FEA技术。“我们做的不是AI仿真，”Farid说，“Leo仿真智能体在后台运行传统求解器……屈曲、线性和非线性问题都由我们的智能体严格求解。”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "在Leo中运行的仿真结果。（图片：Leo AI）"
+                "x": "新工作站将加入9月推出的16英寸HP ZBook Ultra G3a的行列，最多提供192 GB统一内存，其中最多160 GB可供GPU使用，高于现有G1a机型的128 GB（GPU可用96 GB）。HP表示，用户将能在本地运行最多3000亿参数的AI模型。"
               },
               {
                 "t": "p",
-                "x": "Farid称，该智能体胜过Ansys、Abaqus和Nastran等现有工具。Leo使用开源有限元求解器进行分析（Farid拒绝透露具体名称），并结合来自高保真工程资料和手册的最佳实践。Leo AI计划在几周内发布与现有工具对比的基准报告，其中包括标准NAFEMS基准测试。"
+                "x": "Perplexity Computer将预装，Autodesk Fusion用户可以通过Autodesk的MCP连接器和一套HP独家技能（HP-exclusive Skills）使用AI驱动的工作流程（AI-powered workflows）。HP的Christina Gill表示：“对于经验丰富的专业人士，它可以承担重复性任务，例如检查组件是否缺少零件编号、材料或存在命名错误。”"
+              },
+              {
+                "t": "p",
+                "x": "在媒体简报会上，HP演示了Autodesk Fusion、Nemotron 3.5 Bolt 74B LLM和MCP服务器在一台G3a工作站上同时运行，工作流程涵盖将2D草图转换为可编辑的3D模型、通过自然语言提示修改现有设计，以及生成全新的3D模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Leo AI suma agentes de\nsimulación y de planos",
-          "body": "Leo AI añadió un Simulation Agent que hace análisis de elementos finitos y un Drawing Agent para planos de ingeniería.",
-          "mini_headline": "Los nuevos agentes de Leo AI",
+          "headline": "HP crea habilidades MCP de CAD\npara Autodesk Fusion",
+          "body": "Los nuevos Z2 Mini G3a y ZBook Ultra G3a de HP ejecutan CAD, LLMs locales y un servidor MCP en un solo equipo.",
+          "mini_headline": "Habilidades MCP de HP para Fusion",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a y HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "Durante el verano, Leo AI, una startup que desarrolla un copiloto de ingeniería mecánica, anunció Leo Design Agent y Leo Inspection Agent. Ahora ha anunciado dos agentes más: Leo Simulation Agent, que ejecuta análisis FEA, y Leo Drawing Agent, que genera planos 2D. En conjunto, los cuatro agentes “se corresponden con las cuatro partes principales de la ingeniería”, según el CEO de Leo AI, Maor Farid."
+                "x": "Los HP Z2 Mini G3a y HP ZBook Ultra G3a de 14 pulgadas ofrecen hasta 160 GB a la GPU para ejecutar CAD, LLMs y un servidor MCP en un solo dispositivo. HP lleva el procesador AMD Ryzen AI Max PRO serie 400 a estos dos nuevos formatos, dirigidos a empresas de ingeniería, arquitectura y diseño de producto que buscan reducir los costos de la IA en la nube y mantener un mayor control sobre sus datos y flujos de trabajo."
               },
               {
                 "t": "p",
-                "x": "El Simulation Agent no usa simulación AI-based (modelado sustituto), sino técnicas clásicas de FEA. “No hacemos simulaciones con AI”, dijo Farid. “Los agentes de simulación de Leo ejecutan solvers tradicionales en segundo plano… Nuestro agente resuelve con rigor el pandeo y los problemas lineales y no lineales.”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Resultados de una simulación en Leo. (Imagen: Leo AI.)"
+                "x": "Las nuevas estaciones de trabajo se suman al HP ZBook Ultra G3a de 16 pulgadas, lanzado en septiembre, y ofrecerán hasta 192 GB de memoria unificada, con hasta 160 GB disponibles para la GPU, frente a los 128 GB (96 GB para la GPU) de los actuales modelos G1a. Según HP, los usuarios podrán ejecutar localmente modelos de IA de hasta 300.000 millones de parámetros."
               },
               {
                 "t": "p",
-                "x": "Farid afirma que el agente supera a herramientas establecidas como Ansys, Abaqus y Nastran. Leo realiza sus análisis con solvers de elementos finitos de código abierto, cuyo nombre Farid no quiso revelar, apoyados en buenas prácticas de fuentes y manuales de ingeniería de alta fidelidad. Leo AI prevé publicar en un par de semanas informes de benchmarks frente a las herramientas establecidas, incluidos los benchmarks estándar de NAFEMS."
+                "x": "Perplexity Computer vendrá preinstalado, mientras que los usuarios de Autodesk Fusion tendrán acceso a flujos de trabajo impulsados por IA (AI-powered) mediante el conector MCP de Autodesk y un conjunto de Skills exclusivas de HP (HP-exclusive). «Para los profesionales con experiencia, puede encargarse de tareas repetitivas como revisar si a los componentes les faltan números de pieza o materiales, o si tienen errores de nombre», dijo Christina Gill, de HP."
+              },
+              {
+                "t": "p",
+                "x": "Durante la sesión informativa para la prensa, HP mostró Autodesk Fusion, el LLM Nemotron 3.5 Bolt 74B y el servidor MCP funcionando juntos en una estación de trabajo G3a, con flujos que iban desde convertir bocetos 2D en modelos 3D editables hasta modificar diseños existentes mediante instrucciones en lenguaje natural y generar modelos 3D completamente nuevos."
               }
             ]
           }
@@ -1537,125 +1615,547 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Leo AI, 시뮬레이션과\n도면 에이전트 추가",
-          "body": "Leo AI가 유한요소해석을 돌리는 에이전트와 도면 에이전트를 더했다.",
-          "mini_headline": "Leo AI의 새 에이전트",
+          "headline": "HP, Fusion용\nMCP CAD 스킬 만든다",
+          "body": "HP 신형 G3a는 CAD·로컬 LLMs·MCP 서버를 한 기기에서 돌린다.",
+          "mini_headline": "HP, Fusion용 MCP 스킬",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a와 HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "기계공학 코파일럿을 개발하는 스타트업 Leo AI는 지난여름 Leo Design Agent와 Leo Inspection Agent를 발표했다. 이번에는 에이전트 두 개를 더 내놓았다. FEA 해석을 돌리는 Leo Simulation Agent와 2D 도면을 생성하는 Leo Drawing Agent다. Leo AI CEO Maor Farid에 따르면 네 에이전트는 합쳐서 “엔지니어링의 네 가지 주요 부분에 대응한다.”"
+                "x": "HP Z2 Mini G3a와 14인치 HP ZBook Ultra G3a는 GPU에 최대 160 GB를 할당해 CAD와 LLMs, MCP 서버를 한 기기에서 돌린다. HP는 AMD Ryzen AI Max PRO 400 시리즈 프로세서를 두 가지 새 폼팩터에 탑재해, 클라우드 AI 비용을 줄이면서 데이터와 워크플로를 더 직접 통제하려는 엔지니어링·건축·제품 디자인 기업을 겨냥한다."
               },
               {
                 "t": "p",
-                "x": "Simulation Agent는 AI-based 시뮬레이션(대리 모델링)이 아니라 고전적인 FEA 기법을 쓴다. Farid는 “우리는 AI 시뮬레이션을 하지 않는다”며 “Leo 시뮬레이션 에이전트는 뒤에서 전통적인 솔버를 돌린다… 좌굴, 선형, 비선형 문제를 우리 에이전트가 엄밀하게 푼다”고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Leo에서 실행한 시뮬레이션 결과. (이미지: Leo AI.)"
+                "x": "새 워크스테이션은 9월에 출시된 16인치 HP ZBook Ultra G3a에 합류하며, 최대 192 GB 통합 메모리를 제공하고 그중 최대 160 GB를 GPU에 쓸 수 있다. 현행 G1a 모델의 128 GB(GPU에 96 GB)보다 늘어난 수치다. HP에 따르면 사용자는 최대 3000억 개 파라미터의 AI 모델을 로컬에서 돌릴 수 있다."
               },
               {
                 "t": "p",
-                "x": "Farid는 이 에이전트가 Ansys, Abaqus, Nastran 등 기존 도구보다 뛰어나다고 주장한다. Leo는 Farid가 이름을 밝히지 않은 오픈소스 유한요소 솔버로 해석을 돌리며, 고충실도 엔지니어링 자료와 핸드북의 모범 사례를 갖췄다. Leo AI는 표준 NAFEMS 벤치마크를 포함해 기존 도구와 비교한 벤치마크 보고서를 몇 주 안에 낼 계획이다."
+                "x": "Perplexity Computer가 사전 설치되며, Autodesk Fusion 사용자는 Autodesk의 MCP 커넥터와 HP 전용 스킬(HP-exclusive Skills) 세트를 통해 AI 기반(AI-powered) 워크플로를 쓸 수 있다. HP의 크리스티나 길(Christina Gill)은 “숙련된 전문가에게는 부품 번호나 재질 누락, 이름 오류가 있는지 구성 요소를 점검하는 것 같은 반복 작업을 맡길 수 있다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "보도진 브리핑에서 HP는 G3a 워크스테이션 한 대에서 Autodesk Fusion과 Nemotron 3.5 Bolt 74B LLM, MCP 서버를 함께 돌리는 모습을 시연했다. 2D 스케치를 편집 가능한 3D 모델로 바꾸는 작업부터 자연어 프롬프트로 기존 설계를 수정하는 작업, 완전히 새로운 3D 모델을 생성하는 작업까지 보여줬다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Leo AIが解析と\n図面のエージェント追加",
-          "body": "Leo AIは有限要素解析を行うエージェントと図面作成エージェントを追加した。",
-          "mini_headline": "Leo AIの新エージェント",
+          "headline": "HP、Fusion向け\nMCP CADスキル開発",
+          "body": "HPの新型G3a 2機種は、CAD、ローカルLLMs、MCPサーバーを1台で動かす。",
+          "mini_headline": "HP、Fusion向けMCPスキル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3aとHP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "機械設計向けコパイロットを開発するスタートアップのLeo AIは、この夏にLeo Design AgentとLeo Inspection Agentを発表した。今回さらに二つのエージェントを発表した。FEA解析を実行するLeo Simulation Agentと、2D 図面を生成するLeo Drawing Agentだ。Leo AIのCEO、Maor Faridによれば、四つのエージェントは合わせて「エンジニアリングの四つの主要な部分に対応する」。"
+                "x": "HP Z2 Mini G3aと14インチのHP ZBook Ultra G3aは、GPUに最大160 GBを割り当て、CAD、LLMs、MCPサーバーを1台で動かせる。HPはAMD Ryzen AI Max PRO 400シリーズのプロセッサーをこの2つの新しいフォームファクターに搭載し、クラウドAIのコストを抑えつつデータとワークフローをより自ら管理したいエンジニアリング、建築、プロダクトデザイン企業を狙う。"
               },
               {
                 "t": "p",
-                "x": "Simulation AgentはAI-basedのシミュレーション（サロゲートモデリング）ではなく、古典的なFEA手法を使う。「AIシミュレーションはしていない」とFaridは言う。「Leoのシミュレーションエージェントは裏で従来型のソルバーを動かしている…座屈、線形、非線形の問題を当社のエージェントが厳密に解いている」"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Leoでのシミュレーション結果。（画像：Leo AI）"
+                "x": "新しいワークステーションは9月に発売された16インチのHP ZBook Ultra G3aに加わり、最大192 GBのユニファイドメモリを搭載、そのうち最大160 GBをGPUに割り当てられる。現行のG1aモデルの128 GB(GPUには96 GB)から増えた。HPによると、ユーザーは最大3000億パラメーターのAIモデルをローカルで実行できる。"
               },
               {
                 "t": "p",
-                "x": "Faridは、このエージェントがAnsys、Abaqus、Nastranなどの既存ツールを上回ると主張する。Leoは、Faridが名前を明かさなかったオープンソースの有限要素ソルバーで解析を行い、高忠実度のエンジニアリング資料やハンドブックに基づくベストプラクティスを備えている。Leo AIは、標準的なNAFEMSベンチマークを含め、既存ツールと比較したベンチマークレポートを数週間以内に公開する予定だ。"
+                "x": "Perplexity Computerがプリインストールされ、Autodesk FusionのユーザーはAutodeskのMCPコネクターとHP独自のスキル群(HP-exclusive Skills)を通じて、AIを活用したワークフロー(AI-powered workflows)を利用できる。HPのクリスティーナ・ギル(Christina Gill)は「経験豊富なプロにとっては、部品番号や素材の欠落、命名ミスがないか部品をチェックするといった反復作業を任せられる」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "記者向け説明会でHPは、G3aワークステーション上でAutodesk Fusion、Nemotron 3.5 Bolt 74B LLM、MCPサーバーを同時に動かすデモを行った。2Dスケッチを編集可能な3Dモデルに変換する作業から、自然言語のプロンプトによる既存設計の修正、まったく新しい3Dモデルの生成まで、さまざまなワークフローを披露した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Leo AI新增仿真\n与制图智能体",
-          "body": "Leo AI新增运行有限元分析的仿真智能体和工程制图智能体。",
-          "mini_headline": "Leo AI的新智能体",
+          "headline": "HP为Fusion打造\nMCP CAD技能",
+          "body": "HP两款新G3a工作站可在单台设备上运行CAD、本地LLMs和MCP服务器。",
+          "mini_headline": "HP为Fusion推出MCP技能",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a与HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "开发机械工程副驾驶的初创公司Leo AI在夏季发布了Leo Design Agent和Leo Inspection Agent。如今它又发布了两个智能体：运行FEA分析的Leo Simulation Agent，以及生成2D 图纸的Leo Drawing Agent。Leo AI CEO Maor Farid表示，这四个智能体合在一起“对应工程的四个主要部分”。"
+                "x": "HP Z2 Mini G3a和14英寸HP ZBook Ultra G3a可为GPU分配最多160 GB，在单台设备上运行CAD、LLMs和MCP服务器。HP将AMD Ryzen AI Max PRO 400系列处理器引入这两种新外形，面向希望降低云端AI成本、同时更好掌控自身数据和工作流程的工程、建筑和产品设计公司。"
               },
               {
                 "t": "p",
-                "x": "Simulation Agent并不使用AI-based仿真（代理建模），而是采用经典FEA技术。“我们做的不是AI仿真，”Farid说，“Leo仿真智能体在后台运行传统求解器……屈曲、线性和非线性问题都由我们的智能体严格求解。”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "在Leo中运行的仿真结果。（图片：Leo AI）"
+                "x": "新工作站将加入9月推出的16英寸HP ZBook Ultra G3a的行列，最多提供192 GB统一内存，其中最多160 GB可供GPU使用，高于现有G1a机型的128 GB（GPU可用96 GB）。HP表示，用户将能在本地运行最多3000亿参数的AI模型。"
               },
               {
                 "t": "p",
-                "x": "Farid称，该智能体胜过Ansys、Abaqus和Nastran等现有工具。Leo使用开源有限元求解器进行分析（Farid拒绝透露具体名称），并结合来自高保真工程资料和手册的最佳实践。Leo AI计划在几周内发布与现有工具对比的基准报告，其中包括标准NAFEMS基准测试。"
+                "x": "Perplexity Computer将预装，Autodesk Fusion用户可以通过Autodesk的MCP连接器和一套HP独家技能（HP-exclusive Skills）使用AI驱动的工作流程（AI-powered workflows）。HP的Christina Gill表示：“对于经验丰富的专业人士，它可以承担重复性任务，例如检查组件是否缺少零件编号、材料或存在命名错误。”"
+              },
+              {
+                "t": "p",
+                "x": "在媒体简报会上，HP演示了Autodesk Fusion、Nemotron 3.5 Bolt 74B LLM和MCP服务器在一台G3a工作站上同时运行，工作流程涵盖将2D草图转换为可编辑的3D模型、通过自然语言提示修改现有设计，以及生成全新的3D模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Leo AI suma agentes de\nsimulación y de planos",
-          "body": "Leo AI añadió un Simulation Agent que hace análisis de elementos finitos y un Drawing Agent para planos de ingeniería.",
-          "mini_headline": "Los nuevos agentes de Leo AI",
+          "headline": "HP crea habilidades MCP de CAD\npara Autodesk Fusion",
+          "body": "Los nuevos Z2 Mini G3a y ZBook Ultra G3a de HP ejecutan CAD, LLMs locales y un servidor MCP en un solo equipo.",
+          "mini_headline": "Habilidades MCP de HP para Fusion",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png"
+                "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+                "cap": "HP Z2 Mini G3a y HP ZBook Ultra G3a"
               },
               {
                 "t": "p",
-                "x": "Durante el verano, Leo AI, una startup que desarrolla un copiloto de ingeniería mecánica, anunció Leo Design Agent y Leo Inspection Agent. Ahora ha anunciado dos agentes más: Leo Simulation Agent, que ejecuta análisis FEA, y Leo Drawing Agent, que genera planos 2D. En conjunto, los cuatro agentes “se corresponden con las cuatro partes principales de la ingeniería”, según el CEO de Leo AI, Maor Farid."
+                "x": "Los HP Z2 Mini G3a y HP ZBook Ultra G3a de 14 pulgadas ofrecen hasta 160 GB a la GPU para ejecutar CAD, LLMs y un servidor MCP en un solo dispositivo. HP lleva el procesador AMD Ryzen AI Max PRO serie 400 a estos dos nuevos formatos, dirigidos a empresas de ingeniería, arquitectura y diseño de producto que buscan reducir los costos de la IA en la nube y mantener un mayor control sobre sus datos y flujos de trabajo."
               },
               {
                 "t": "p",
-                "x": "El Simulation Agent no usa simulación AI-based (modelado sustituto), sino técnicas clásicas de FEA. “No hacemos simulaciones con AI”, dijo Farid. “Los agentes de simulación de Leo ejecutan solvers tradicionales en segundo plano… Nuestro agente resuelve con rigor el pandeo y los problemas lineales y no lineales.”"
+                "x": "Las nuevas estaciones de trabajo se suman al HP ZBook Ultra G3a de 16 pulgadas, lanzado en septiembre, y ofrecerán hasta 192 GB de memoria unificada, con hasta 160 GB disponibles para la GPU, frente a los 128 GB (96 GB para la GPU) de los actuales modelos G1a. Según HP, los usuarios podrán ejecutar localmente modelos de IA de hasta 300.000 millones de parámetros."
+              },
+              {
+                "t": "p",
+                "x": "Perplexity Computer vendrá preinstalado, mientras que los usuarios de Autodesk Fusion tendrán acceso a flujos de trabajo impulsados por IA (AI-powered) mediante el conector MCP de Autodesk y un conjunto de Skills exclusivas de HP (HP-exclusive). «Para los profesionales con experiencia, puede encargarse de tareas repetitivas como revisar si a los componentes les faltan números de pieza o materiales, o si tienen errores de nombre», dijo Christina Gill, de HP."
+              },
+              {
+                "t": "p",
+                "x": "Durante la sesión informativa para la prensa, HP mostró Autodesk Fusion, el LLM Nemotron 3.5 Bolt 74B y el servidor MCP funcionando juntos en una estación de trabajo G3a, con flujos que iban desde convertir bocetos 2D en modelos 3D editables hasta modificar diseños existentes mediante instrucciones en lenguaje natural y generar modelos 3D completamente nuevos."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "zeroheight-breaking-changes",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "브레이킹 체인지엔\nLLM 스킬보다 플러그인",
+      "body": "디자인 시스템 브레이킹 체인지엔 LLM 스킬보다 Figma 플러그인이 나았다.",
+      "mini_headline": "LLM 스킬 파일보다 플러그인",
+      "tool": "Design Tokens",
+      "source": "zeroheight",
+      "url": "https://zeroheight.com/blog/using-ai-to-make-design-system-breaking-changes-less-scary/",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "색상 변수에 브레이킹 체인지를 배포해야 했을 때 팀은 수정 사항을 전하는 과정에서 무엇이 LLM의 몫이고 무엇이 아닌지 알게 됐다. 브레이킹 체인지는 양날의 검이다. 속성 이름을 바꾸거나 슬롯으로 업그레이드하는 것처럼 좋은 개선도 사용자의 워크플로와 오버라이드를 깨뜨릴 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+            "cap": "라이브러리 파일의 게시 내용을 보여주는 Figma 대화창."
+          },
+          {
+            "t": "p",
+            "x": "새 브랜드가 세 강조 색상 변수에 자연스럽게 자리 잡았던 “Light, Mid, Dark” 패턴을 깨면서 대비가 낮아졌다. 팀은 이 패턴을 규칙으로 굳혔다. 그러자 새 브랜드의 색상 값을 뒤섞어야 했다. 시스템 쪽에선 사소한 일이어도 그 브랜드 디자이너에겐 골칫거리가 될 수 있었다."
+          },
+          {
+            "t": "img",
+            "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+            "cap": "세 브랜드에 걸친 세 가지 강조 색상을 보여주는 Figma 변수 대화창."
+          },
+          {
+            "t": "p",
+            "x": "패커드(Packard)는 처음에 Figma 앱 내 AI용 스킬 파일을 제안했다. 테크 리드는 결과가 결정론적이라는 점을 짚었다. 플러그인은 실행할 때마다 똑같은 결과를 내지만 LLM은 그렇지 못하다. 토큰을 제대로 쓰려면 플러그인 자체를 바이브 코딩하는 편이 나았다. Claude가 JSON 색상 매핑을 만들었고, Figma의 AI와 다섯 번에서 10번가량 주고받자 쓸 만한 플러그인이 나왔다."
+          },
+          {
+            "t": "img",
+            "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+            "cap": "새로 만든 Figma 플러그인의 목업. 변수 색상을 다시 매핑한다."
+          },
+          {
+            "t": "p",
+            "x": "출시 당일 한 사용자가 색이 두 가지 이상인 텍스트 노드를 플러그인이 놓친다는 걸 찾아냈다. 테크 리드가 이를 고쳤고 플러그인은 사내에 게시됐다. Figma 분석 자료에는 “열 번 사용됨”이라고만 나온다. 얻은 교훈은 이렇다. 플러그인 코드는 GitHub에 두고 사내 플러그인을 게시하며, 그 작업이 정말 LLM에 맞는 일인지 늘 따져 봐야 한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "A plugin beat an LLM skill\nfor breaking changes",
+          "body": "Alice Packard explains how a Figma plugin handled design-system breaking changes better than an LLM skill file.",
+          "mini_headline": "Plugin beats LLM skill file",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "When our team had to ship a breaking change to our color variables, I learned which part of the process of delivering a fix belonged to an LLM and which didn’t. Breaking changes are a double-edged sword: good enhancements, like renaming a property or upgrading to slots, can still break consumers’ workflows and overrides."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/img_leo_sim1-edited.png",
-                "cap": "Resultados de una simulación en Leo. (Imagen: Leo AI.)"
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "Figma dialogue that shows a publication from a library file."
               },
               {
                 "t": "p",
-                "x": "Farid afirma que el agente supera a herramientas establecidas como Ansys, Abaqus y Nastran. Leo realiza sus análisis con solvers de elementos finitos de código abierto, cuyo nombre Farid no quiso revelar, apoyados en buenas prácticas de fuentes y manuales de ingeniería de alta fidelidad. Leo AI prevé publicar en un par de semanas informes de benchmarks frente a las herramientas establecidas, incluidos los benchmarks estándar de NAFEMS."
+                "x": "A new brand broke an organic “Light, Mid, Dark” pattern in three accent color variables, producing low contrast. The team hardened the pattern into a rule, which meant shuffling the new brand’s color values — trivial on the system side, but a potential headache for that brand’s designers."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "Figma’s variable dialogue showing three accent colors across three brands."
+              },
+              {
+                "t": "p",
+                "x": "Packard first pitched a skill file for Figma’s in-app AI. The tech lead pointed out the outcome was deterministic: a plugin can produce the exact same results every time it’s run; an LLM can’t. Vibe-coding the plugin itself was a more appropriate use of tokens. Claude produced a JSON color mapping, and about five to 10 back-and-forth inputs with Figma’s AI yielded a serviceable plugin."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "Mockup of the generated Figma plugin that re-maps variable colors."
+              },
+              {
+                "t": "p",
+                "x": "On release day a consumer found it missed text nodes with more than one color; the tech lead fixed it and the plugin was published internally. Figma’s analytics only say it was “used ten times.” Lessons: keep plugin code in GitHub, publish internal plugins, and always ask whether work is actually appropriate for an LLM."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "브레이킹 체인지엔\nLLM 스킬보다 플러그인",
+          "body": "디자인 시스템 브레이킹 체인지엔 LLM 스킬보다 Figma 플러그인이 나았다.",
+          "mini_headline": "LLM 스킬 파일보다 플러그인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "색상 변수에 브레이킹 체인지를 배포해야 했을 때 팀은 수정 사항을 전하는 과정에서 무엇이 LLM의 몫이고 무엇이 아닌지 알게 됐다. 브레이킹 체인지는 양날의 검이다. 속성 이름을 바꾸거나 슬롯으로 업그레이드하는 것처럼 좋은 개선도 사용자의 워크플로와 오버라이드를 깨뜨릴 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "라이브러리 파일의 게시 내용을 보여주는 Figma 대화창."
+              },
+              {
+                "t": "p",
+                "x": "새 브랜드가 세 강조 색상 변수에 자연스럽게 자리 잡았던 “Light, Mid, Dark” 패턴을 깨면서 대비가 낮아졌다. 팀은 이 패턴을 규칙으로 굳혔다. 그러자 새 브랜드의 색상 값을 뒤섞어야 했다. 시스템 쪽에선 사소한 일이어도 그 브랜드 디자이너에겐 골칫거리가 될 수 있었다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "세 브랜드에 걸친 세 가지 강조 색상을 보여주는 Figma 변수 대화창."
+              },
+              {
+                "t": "p",
+                "x": "패커드(Packard)는 처음에 Figma 앱 내 AI용 스킬 파일을 제안했다. 테크 리드는 결과가 결정론적이라는 점을 짚었다. 플러그인은 실행할 때마다 똑같은 결과를 내지만 LLM은 그렇지 못하다. 토큰을 제대로 쓰려면 플러그인 자체를 바이브 코딩하는 편이 나았다. Claude가 JSON 색상 매핑을 만들었고, Figma의 AI와 다섯 번에서 10번가량 주고받자 쓸 만한 플러그인이 나왔다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "새로 만든 Figma 플러그인의 목업. 변수 색상을 다시 매핑한다."
+              },
+              {
+                "t": "p",
+                "x": "출시 당일 한 사용자가 색이 두 가지 이상인 텍스트 노드를 플러그인이 놓친다는 걸 찾아냈다. 테크 리드가 이를 고쳤고 플러그인은 사내에 게시됐다. Figma 분석 자료에는 “열 번 사용됨”이라고만 나온다. 얻은 교훈은 이렇다. 플러그인 코드는 GitHub에 두고 사내 플러그인을 게시하며, 그 작업이 정말 LLM에 맞는 일인지 늘 따져 봐야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "破壊的変更では\nLLMスキルよりプラグイン",
+          "body": "デザインシステムの破壊的変更には、LLMスキルよりFigmaプラグインが適していた。",
+          "mini_headline": "LLMスキルよりプラグイン",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "チームでカラー変数に破壊的変更を出す必要が生じたとき、修正を届けるプロセスのどの部分がLLMに向き、どの部分が向かないのかを学んだ。破壊的変更は諸刃の剣だ。プロパティ名の変更やスロットへのアップグレードのような良い改善でも、利用者のワークフローやオーバーライドを壊しうる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "ライブラリファイルからの公開内容を示すFigmaのダイアログ。"
+              },
+              {
+                "t": "p",
+                "x": "新しいブランドが、3つのアクセントカラー変数で自然にできていた「Light, Mid, Dark」のパターンを崩し、コントラストが低くなった。チームはこのパターンをルールとして固め、その結果、新ブランドのカラー値を入れ替えることになった。システム側では些細なことだが、そのブランドのデザイナーにとっては頭痛の種になりかねない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "3つのブランドにまたがる3つのアクセントカラーを示すFigmaの変数ダイアログ。"
+              },
+              {
+                "t": "p",
+                "x": "パッカード(Packard)は当初、Figmaのアプリ内AI向けにスキルファイルを提案した。テックリードは、結果は決定論的だと指摘した。プラグインは実行するたびにまったく同じ結果を出せるが、LLMにはできない。プラグインそのものをバイブコーディングするほうが、トークンの使い道として適切だった。ClaudeがJSONのカラーマッピングを作り、FigmaのAIと5〜10回ほどやり取りすると、実用に足るプラグインができた。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "変数の色を再マッピングする、生成されたFigmaプラグインのモックアップ。"
+              },
+              {
+                "t": "p",
+                "x": "リリース当日、利用者の一人が、複数の色を持つテキストノードをプラグインが見落とすことに気づいた。テックリードが修正し、プラグインは社内で公開された。Figmaの分析には「10回使用」としか表示されない。教訓は、プラグインのコードをGitHubで管理すること、社内プラグインを公開すること、そしてその作業が本当にLLMに適しているのかを常に問うことだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "破坏性变更上\n插件胜过LLM技能",
+          "body": "Packard讲述了Figma插件为何比LLM技能文件更能处理设计系统的破坏性变更。",
+          "mini_headline": "插件胜过LLM技能文件",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "当我们团队需要对颜色变量发布一次破坏性变更时，我弄明白了交付修复的过程中哪些环节适合交给LLM，哪些不适合。破坏性变更是一把双刃剑：重命名属性或升级到插槽这类良好的改进，仍可能破坏使用者的工作流程和覆盖设置。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "显示从库文件发布内容的Figma对话框。"
+              },
+              {
+                "t": "p",
+                "x": "一个新品牌打破了三个强调色变量中自然形成的“Light, Mid, Dark”模式，导致对比度偏低。团队把这一模式固化为规则，这意味着要调换新品牌的颜色值——对系统而言微不足道，对该品牌的设计师来说却可能是个麻烦。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "Figma变量对话框，显示三个品牌的三种强调色。"
+              },
+              {
+                "t": "p",
+                "x": "Packard最初提议为Figma的应用内AI编写一个技能文件。技术负责人指出，结果是确定性的：插件每次运行都能产出完全相同的结果，LLM做不到。用氛围编程直接做出插件，才是对token更合适的用法。Claude生成了一份JSON颜色映射，再与Figma的AI来回交互大约五到10次，就得到了一个可用的插件。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "生成的Figma插件模型图，用于重新映射变量颜色。"
+              },
+              {
+                "t": "p",
+                "x": "发布当天，一位使用者发现插件漏掉了含有多种颜色的文本节点；技术负责人修复了问题，插件随后在内部发布。Figma的分析数据只显示它“被使用了十次”。经验教训：把插件代码放在GitHub上，发布内部插件，并始终追问一项工作是否真的适合交给LLM。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un plugin superó a una skill\nde LLM en cambios incompatibles",
+          "body": "Alice Packard cuenta cómo un plugin de Figma resolvió cambios incompatibles mejor que un archivo de skill de LLM.",
+          "mini_headline": "Un plugin supera al archivo de skill de LLM",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Cuando nuestro equipo tuvo que publicar un cambio incompatible en nuestras variables de color, aprendí qué parte del proceso de entregar una solución correspondía a un LLM y cuál no. Los cambios incompatibles son un arma de doble filo: mejoras positivas, como renombrar una propiedad o pasar a slots, pueden romper igualmente los flujos de trabajo y las anulaciones de quienes usan el sistema."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "Diálogo de Figma que muestra una publicación desde un archivo de biblioteca."
+              },
+              {
+                "t": "p",
+                "x": "Una nueva marca rompió un patrón orgánico “Light, Mid, Dark” en tres variables de color de acento, lo que produjo poco contraste. El equipo convirtió el patrón en una regla, lo que obligó a reordenar los valores de color de la nueva marca: algo trivial del lado del sistema, pero un posible quebradero de cabeza para los diseñadores de esa marca."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "Diálogo de variables de Figma con tres colores de acento en tres marcas."
+              },
+              {
+                "t": "p",
+                "x": "Packard propuso primero un archivo de skill para la IA integrada en Figma. El líder técnico señaló que el resultado era determinista: un plugin puede producir exactamente los mismos resultados cada vez que se ejecuta; un LLM no. Programar el propio plugin con vibe coding era un uso más adecuado de los tokens. Claude generó un mapeo de colores en JSON, y entre cinco y 10 intercambios con la IA de Figma dieron como resultado un plugin funcional."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "Maqueta del plugin de Figma generado que reasigna los colores de las variables."
+              },
+              {
+                "t": "p",
+                "x": "El día del lanzamiento, un usuario descubrió que omitía los nodos de texto con más de un color; el líder técnico lo corrigió y el plugin se publicó internamente. Las analíticas de Figma solo indican que se “usó diez veces”. Lecciones: guardar el código del plugin en GitHub, publicar los plugins internos y preguntarse siempre si el trabajo es realmente adecuado para un LLM."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "브레이킹 체인지엔\nLLM 스킬보다 플러그인",
+          "body": "디자인 시스템 브레이킹 체인지엔 LLM 스킬보다 Figma 플러그인이 나았다.",
+          "mini_headline": "LLM 스킬 파일보다 플러그인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "팀이 색상 변수에 브레이킹 체인지를 배포해야 했을 때, 수정 사항을 전달하는 과정에서 어떤 부분이 LLM의 몫이고 어떤 부분이 아닌지 알게 됐다. 브레이킹 체인지는 양날의 검이다. 속성 이름을 바꾸거나 슬롯으로 업그레이드하는 것 같은 좋은 개선도 사용자의 워크플로와 오버라이드를 깨뜨릴 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "라이브러리 파일의 게시 내용을 보여주는 Figma 대화창."
+              },
+              {
+                "t": "p",
+                "x": "새 브랜드가 세 개의 강조 색상 변수에 자연스럽게 자리 잡은 “Light, Mid, Dark” 패턴을 깨면서 대비가 낮아졌다. 팀은 이 패턴을 규칙으로 굳혔고, 그 결과 새 브랜드의 색상 값을 뒤섞어야 했다. 시스템 쪽에서는 사소한 일이지만 해당 브랜드 디자이너에게는 골칫거리가 될 수 있었다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "세 브랜드에 걸친 세 가지 강조 색상을 보여주는 Figma 변수 대화창."
+              },
+              {
+                "t": "p",
+                "x": "패커드(Packard)는 처음에 Figma 앱 내 AI용 스킬 파일을 제안했다. 테크 리드는 결과가 결정론적이라는 점을 짚었다. 플러그인은 실행할 때마다 똑같은 결과를 내지만 LLM은 그럴 수 없다. 플러그인 자체를 바이브 코딩하는 편이 토큰을 더 적절하게 쓰는 길이었다. Claude가 JSON 색상 매핑을 만들었고, Figma의 AI와 다섯 번에서 10번가량 주고받자 쓸 만한 플러그인이 나왔다."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "변수 색상을 다시 매핑하는 생성된 Figma 플러그인의 목업."
+              },
+              {
+                "t": "p",
+                "x": "출시 당일 한 사용자가 색이 두 가지 이상인 텍스트 노드를 플러그인이 놓친다는 점을 발견했다. 테크 리드가 이를 고쳤고 플러그인은 사내에 게시됐다. Figma 분석 자료에는 “열 번 사용됨”이라고만 나온다. 교훈은 플러그인 코드를 GitHub에 보관하고, 사내 플러그인을 게시하며, 그 작업이 정말 LLM에 맞는지 늘 물어야 한다는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "破壊的変更では\nLLMスキルよりプラグイン",
+          "body": "デザインシステムの破壊的変更には、LLMスキルよりFigmaプラグインが適していた。",
+          "mini_headline": "LLMスキルよりプラグイン",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "チームでカラー変数に破壊的変更を出す必要が生じたとき、修正を届けるプロセスのどの部分がLLMに向き、どの部分が向かないのかを学んだ。破壊的変更は諸刃の剣だ。プロパティ名の変更やスロットへのアップグレードのような良い改善でも、利用者のワークフローやオーバーライドを壊しうる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "ライブラリファイルからの公開内容を示すFigmaのダイアログ。"
+              },
+              {
+                "t": "p",
+                "x": "新しいブランドが、3つのアクセントカラー変数で自然にできていた「Light, Mid, Dark」のパターンを崩し、コントラストが低くなった。チームはこのパターンをルールとして固め、その結果、新ブランドのカラー値を入れ替えることになった。システム側では些細なことだが、そのブランドのデザイナーにとっては頭痛の種になりかねない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "3つのブランドにまたがる3つのアクセントカラーを示すFigmaの変数ダイアログ。"
+              },
+              {
+                "t": "p",
+                "x": "パッカード(Packard)は当初、Figmaのアプリ内AI向けにスキルファイルを提案した。テックリードは、結果は決定論的だと指摘した。プラグインは実行するたびにまったく同じ結果を出せるが、LLMにはできない。プラグインそのものをバイブコーディングするほうが、トークンの使い道として適切だった。ClaudeがJSONのカラーマッピングを作り、FigmaのAIと5〜10回ほどやり取りすると、実用に足るプラグインができた。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "変数の色を再マッピングする、生成されたFigmaプラグインのモックアップ。"
+              },
+              {
+                "t": "p",
+                "x": "リリース当日、利用者の一人が、複数の色を持つテキストノードをプラグインが見落とすことに気づいた。テックリードが修正し、プラグインは社内で公開された。Figmaの分析には「10回使用」としか表示されない。教訓は、プラグインのコードをGitHubで管理すること、社内プラグインを公開すること、そしてその作業が本当にLLMに適しているのかを常に問うことだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "破坏性变更上\n插件胜过LLM技能",
+          "body": "Packard讲述了Figma插件为何比LLM技能文件更能处理设计系统的破坏性变更。",
+          "mini_headline": "插件胜过LLM技能文件",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "当我们团队需要对颜色变量发布一次破坏性变更时，我弄明白了交付修复的过程中哪些环节适合交给LLM，哪些不适合。破坏性变更是一把双刃剑：重命名属性或升级到插槽这类良好的改进，仍可能破坏使用者的工作流程和覆盖设置。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "显示从库文件发布内容的Figma对话框。"
+              },
+              {
+                "t": "p",
+                "x": "一个新品牌打破了三个强调色变量中自然形成的“Light, Mid, Dark”模式，导致对比度偏低。团队把这一模式固化为规则，这意味着要调换新品牌的颜色值——对系统而言微不足道，对该品牌的设计师来说却可能是个麻烦。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "Figma变量对话框，显示三个品牌的三种强调色。"
+              },
+              {
+                "t": "p",
+                "x": "Packard最初提议为Figma的应用内AI编写一个技能文件。技术负责人指出，结果是确定性的：插件每次运行都能产出完全相同的结果，LLM做不到。用氛围编程直接做出插件，才是对token更合适的用法。Claude生成了一份JSON颜色映射，再与Figma的AI来回交互大约五到10次，就得到了一个可用的插件。"
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "生成的Figma插件模型图，用于重新映射变量颜色。"
+              },
+              {
+                "t": "p",
+                "x": "发布当天，一位使用者发现插件漏掉了含有多种颜色的文本节点；技术负责人修复了问题，插件随后在内部发布。Figma的分析数据只显示它“被使用了十次”。经验教训：把插件代码放在GitHub上，发布内部插件，并始终追问一项工作是否真的适合交给LLM。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un plugin superó a una skill\nde LLM en cambios incompatibles",
+          "body": "Alice Packard cuenta cómo un plugin de Figma resolvió cambios incompatibles mejor que un archivo de skill de LLM.",
+          "mini_headline": "Un plugin supera al archivo de skill de LLM",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Cuando nuestro equipo tuvo que publicar un cambio incompatible en nuestras variables de color, aprendí qué parte del proceso de entregar una solución correspondía a un LLM y cuál no. Los cambios incompatibles son un arma de doble filo: mejoras positivas, como renombrar una propiedad o pasar a slots, pueden romper igualmente los flujos de trabajo y las anulaciones de quienes usan el sistema."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+                "cap": "Diálogo de Figma que muestra una publicación desde un archivo de biblioteca."
+              },
+              {
+                "t": "p",
+                "x": "Una nueva marca rompió un patrón orgánico “Light, Mid, Dark” en tres variables de color de acento, lo que produjo poco contraste. El equipo convirtió el patrón en una regla, lo que obligó a reordenar los valores de color de la nueva marca: algo trivial del lado del sistema, pero un posible quebradero de cabeza para los diseñadores de esa marca."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+                "cap": "Diálogo de variables de Figma con tres colores de acento en tres marcas."
+              },
+              {
+                "t": "p",
+                "x": "Packard propuso primero un archivo de skill para la IA integrada en Figma. El líder técnico señaló que el resultado era determinista: un plugin puede producir exactamente los mismos resultados cada vez que se ejecuta; un LLM no. Programar el propio plugin con vibe coding era un uso más adecuado de los tokens. Claude generó un mapeo de colores en JSON, y entre cinco y 10 intercambios con la IA de Figma dieron como resultado un plugin funcional."
+              },
+              {
+                "t": "img",
+                "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+                "cap": "Maqueta del plugin de Figma generado que reasigna los colores de las variables."
+              },
+              {
+                "t": "p",
+                "x": "El día del lanzamiento, un usuario descubrió que omitía los nodos de texto con más de un color; el líder técnico lo corrigió y el plugin se publicó internamente. Las analíticas de Figma solo indican que se “usó diez veces”. Lecciones: guardar el código del plugin en GitHub, publicar los plugins internos y preguntarse siempre si el trabajo es realmente adecuado para un LLM."
               }
             ]
           }

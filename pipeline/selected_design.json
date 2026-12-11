@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "design",
   "items": [
     {
-      "tool": "Social",
-      "category": "social",
-      "accent": "#ff2d55",
+      "tool": "Figma",
+      "category": "figma",
+      "accent": "#0070f3",
       "motif": "frame",
-      "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
-      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
-      "source": "Figma (YouTube)",
-      "published_iso": "2026-12-10T09:00:14-08:00",
-      "og_image": "https://i.ytimg.com/vi/fGh48uaLH3k/maxresdefault.jpg",
-      "excerpt": "Figma's Dec 10 release ('Prototype with more creative control', tagged AI/MCP in release notes): you can now prototype with the Figma agent, apply easing and timing variables to prototype transitions, and set autoplay/looping for motion frames.",
-      "rationale": "First-party Dec 10 release: designers can now prototype through the Figma agent and use variables for transition timing. It changes everyday prototyping right away and has not run before; earlier Figma agent cards covered FigJam/Slides, Specs and ChatGPT."
-    },
-    {
-      "tool": "AI Workflow",
-      "category": "workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "title": "Adobe announces integration with Meta's Muse AI agent (plus Copilot and Claude connector updates)",
-      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-      "source": "Engadget",
-      "published_iso": "2026-12-10T19:45:22+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg",
-      "excerpt": "Adobe for Muse lets Meta's agent use Express, Photoshop, Lightroom and Acrobat tools (US); a unified Creative Cloud connector arrives in Copilot Cowork for enterprises; the Claude connector gains an interactive image editor (saturation, lighting, Pixelate, Halftone).",
-      "rationale": "New Adobe agent integrations announced in one go: Meta Muse, Copilot Cowork, and the Claude connector's new interactive editor. Creative Cloud tools now run inside three more assistants. The orchestrator assigned this story to design only."
+      "title": "Introducing Ivy",
+      "url": "https://flora.ai/blog/introducing-ivy",
+      "source": "FLORA",
+      "published_iso": "2026-12-10T12:00:00.000Z",
+      "og_image": "https://cdn.sanity.io/images/50it156u/marketing-migration/ffafcf6e1384a2707a4303fd64e84fd997d53a69-2400x1350.png",
+      "excerpt": "FLORA launched Ivy, a creative assistant that works inside Figma, Photoshop, After Effects, Blender and Premiere and hands work back as editable files. (Off-list vendor: genuine design-AI launch, no on-list coverage; WIRED covered it 12-10.)",
+      "rationale": "New cross-app creative assistant that works inside the tools designers already use and returns editable files: high actionability, primary source."
     },
     {
       "tool": "KeyShot",
       "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Midjourney V9: images update live while you type the prompt",
-      "url": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/",
-      "source": "Design Compass (디자인 나침반)",
-      "published_iso": "2026-12-10T02:00:00+00:00",
-      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Midjourney-V9-See-It-as-You-Type-1-web-thumbnail.jpg",
-      "excerpt": "Midjourney released V9 as default: live image previews as you type, a 'thinking mode' for long compositional/typographic prompts, a new edit model and a 4K upscaler; lapsed subscribers get 25 trial generations.",
-      "rationale": "Major new Midjourney model with a different way to work: previews that update as you type, a thinking mode for typography and layout, and a 4K upscaler. The 11-27 Niji V8 card was a separate anime model. The enrichment pass must confirm the release in the article body."
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "source": "The Decoder",
+      "published_iso": "2026-12-11T17:47:29+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+      "excerpt": "Qwen-SVG generates cartoon scenes with visuals, animation, subtitles and sound entirely as code (SVG plus a CodeAudio format), so every element stays editable.",
+      "rationale": "New model release whose output is fully editable SVG plus code audio, a concrete step toward generated assets designers can actually edit."
     },
     {
-      "tool": "KeyShot",
-      "category": "render",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "title": "FLUX 3.1 Video: ranked #1 for reference-to-video",
-      "url": "https://bfl.ai/blog/flux-3-1-video",
-      "source": "Black Forest Labs",
-      "published_iso": "2026-12-09T00:00:00Z",
-      "og_image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=90",
-      "excerpt": "BFL launched FLUX 3.1 Video, which combines image, clip and audio references in one request to produce up to 20-second video with synchronized sound; tops both Design Arena reference-to-video leaderboards.",
-      "rationale": "Primary-source launch of a video model: image, clip and audio references go into one request and come back as up to 20s of video with sound. It is a separate release from the 12-05 FLUX 3.1 Image card and from Sand AI's MAGI-2."
+      "tool": "Figma",
+      "category": "figma",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "title": "탱고, 노드로 앱의 동작을 연결하는 프로토타이핑 도구",
+      "url": "https://designcompass.org/2026/12/09/tango-node-based-interface-design/",
+      "source": "디자인 나침반",
+      "published_iso": "2026-12-09T03:00:00+00:00",
+      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg",
+      "excerpt": "Tango is an open-source Mac prototyping tool wiring cards, gestures and animations as nodes; users co-edit with an AI agent, generate variants by voice, and Claude Code/Codex can build and test prototypes via MCP.",
+      "rationale": "Open-source node-based prototyping tool with an AI co-editor and MCP hooks: free, downloadable and usable tomorrow."
     },
     {
       "tool": "Text-to-CAD",
       "category": "cad",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "Leo AI launches simulation and drawing agents",
-      "url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
-      "source": "Engineering.com",
-      "published_iso": "2026-12-10T20:17:56+00:00",
-      "og_image": "https://www.engineering.com/wp-content/uploads/2026/12/img_engpaper_thumb2026-dec8.png",
-      "excerpt": "Leo AI added a Simulation Agent that runs traditional finite element analysis and a Drawing Agent for engineering drawings, extending its mechanical-design copilot.",
-      "rationale": "New agents from a mechanical-design copilot that run FEA and produce engineering drawings, which product engineers can use directly. Leo AI has not appeared in the 30-day history; the related SimScale card was a different vendor."
+      "title": "HP expands AI workstation range and builds out MCP CAD skills with Fusion",
+      "url": "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/",
+      "source": "DEVELOP3D",
+      "published_iso": "2026-12-10T10:23:16+00:00",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+      "excerpt": "HP's new Z2 Mini G3a and ZBook Ultra G3a run CAD, local LLMs and an MCP server on one device, with HP building MCP CAD skills for Autodesk Fusion.",
+      "rationale": "Concrete MCP CAD skills for Autodesk Fusion plus local-LLM workstations: on-whitelist CAD outlet, new product announcement."
+    },
+    {
+      "tool": "Design Tokens",
+      "category": "tokens",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "title": "Using AI to make design system breaking changes less scary",
+      "url": "https://zeroheight.com/blog/using-ai-to-make-design-system-breaking-changes-less-scary/",
+      "source": "zeroheight",
+      "published_iso": "2026-12-11T00:00:00Z",
+      "og_image": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Using_AI_To_Make_Design_System_Breaking_Changes_Less_Scary_V1-2.png",
+      "excerpt": "Alice Packard explains how her team handled design-system breaking changes with a Figma plugin and why it beat an LLM skill file for the fix. (Date from blog index 'Dec 11, 2026'; no time on page.)",
+      "rationale": "Practitioner case on AI for design-system migrations, with a concrete finding that a plugin beat an LLM skill file. Fills the tokens slot from a fifth outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.youtube.com/watch?v=fGh48uaLH3k": {
+      "https://flora.ai/blog/introducing-ivy": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/": {
+      "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/": {
         "verdict": "new",
-        "nearest": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+        "nearest": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "new_action": ""
       },
-      "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/": {
+      "https://designcompass.org/2026/12/09/tango-node-based-interface-design/": {
         "verdict": "new",
-        "nearest": "https://ascii.jp/en/elem/000/004/454/4454596/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://bfl.ai/blog/flux-3-1-video": {
+      "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/": {
         "verdict": "new",
-        "nearest": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "nearest": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
         "new_action": ""
       },
-      "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/": {
+      "https://zeroheight.com/blog/using-ai-to-make-design-system-breaking-changes-less-scary/": {
         "verdict": "new",
-        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-blueprint/",
+        "nearest": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates or because of cross-section assignment: #24 Getty v Stability UK appeal (politics only, per orchestrator); #23 Verge Google AI glasses hands-on (gadgets only); #22 Sans AI font (the same anti-scraper font was carded in books on 2026-08-14 via arstechnica, also dropped on 12-09 and 12-10). Within-pool: #18 Adobe x OpenAI ChatGPT plugin (Adobe-agent story from the same week; kept the Engadget Muse item, which the orchestrator assigned to design; ChatGPT x Figma canvas was carded 12-04). Skipped as weak: #3/#4 DEV Community posts, #6/#7/#8 UX Collective essays, #5 Figma leadership blog, #16 Bentley MCP interview, #21 Penpot listicle, #2 Figma AI-credits admin video (housekeeping). Not chosen on score/diversity: #11 Ideogram 4.6 Dev open weights (strong; the backup if Midjourney V9 fails enrichment verification, since V9 was skipped on 12-10 as Cloudflare-gated/unverified), #12 Hi3D V3.0 Flash, #19 Flora Ivy (WIRED; would make a 2nd workflow card), #20 Tango, #14 Siemens Designcenter (no og_image), #15 HP workstations/MCP (hardware-led). Diversity: 5 distinct outlets (Figma YouTube, Engadget, Design Compass, Black Forest Labs, Engineering.com); categories social, workflow, render x2 (second gets palette #3b6bff), cad. published_urls.json is too large to exact-grep with Read-only tools, so this relied on the orchestrator's cross-section assignments; the orchestrator should confirm 'Midjourney V9', 'FLUX 3.1 Video', 'Leo AI' and 'Figma prototyping agent' are absent from other sections in archive.json."
+    "note": "Dropped per orchestrator brief: #2 Getty v Stability UK appeal (carded 12-11 in politics), #3 GPT-6.3 Astra (develop only), #15 Lovable LovaBench (develop only), #20 Two Minute Papers NVIDIA physics (games-ish). Dropped as cross-section duplicate: #6 Sans AI typeface (design.co.kr); the same anti-scraper font was already carded in books (arstechnica 'new-font-turns-ordinary-webpages-into-nonsense-for-ai-scrapers' 2026-08-14, lithub 'a-new-font-promises-to-hide-your-text-from-ai' 2026-09-04). Not picked on score: #17 Builder Nano Banana 3 vs GPT Image comparison (follows the 12-09 Nano Banana 3 card, no new release), #13 Figma leadership interview, #19 Swan Lake video, #16 Krea serving internals, #11 Supernova (related to the 11-24 LexisNexis patterns card), #18 Illustrator tutorial, #8 Siemens, #10 Hi3D, #14 SynthID, #4 Slop Sans. Qwen-SVG is a new model release, not the Willison commentary piece. HP is a new hardware and MCP-skills announcement, not the Claude MCP spec card. published_urls.json is too large to read in full (5.8k lines), so I could not exact-grep the other four picks across sections. The orchestrator should run its archive scan for 'FLORA Ivy', 'Qwen-SVG', 'Tango' and 'HP ZBook Ultra G3a'."
   }
 }

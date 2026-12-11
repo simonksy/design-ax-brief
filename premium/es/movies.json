@@ -14296,6 +14296,141 @@
           "x": "“Quería llevar ese mismo espíritu de colaboración y comunidad a la nueva era tecnológica y poner el poder de la AI en manos de quienes realmente hacen películas, incluidos los profesionales below-the-line cuyas aportaciones tan a menudo se pasan por alto. Hollywood gasta miles de millones de dólares en producción cada año, y la mayor parte de ese dinero va a las personas, no a la tecnología. Creo que la transformación de la AI debe defender a estas personas y elevar su papel en el cine.”"
         }
       ]
+    },
+    "movies/renderman28-gpu-ai-denoiser": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "j1RypPwwYoQ"
+        },
+        {
+          "t": "p",
+          "x": "Pixar ha lanzado RenderMan 28.0, la versión más reciente de su potente renderizador de producción para efectos visuales y animación. La actualización mejora el rendimiento de XPU, el motor CPU/GPU de RenderMan, cuyo modo CPU pasa a ser el renderizador predeterminado en Windows y Linux en lugar del antiguo motor RIS. Según Pixar, XPU «[ofrece] habitualmente tiempos de render 2–10x más rápidos»."
+        },
+        {
+          "t": "p",
+          "x": "XPU también incorpora un nuevo sistema de selección de luces que escala a millones de luces, la opción de reanudar renders desde puntos de control y soporte para renderizar Gaussian Splats de forma nativa a través de la vía de USD y Hydra."
+        },
+        {
+          "t": "p",
+          "x": "Entre los cambios comunes a XPU y RIS está que el denoiser de IA introducido en RenderMan 25 ahora se acelera por GPU (GPU-accelerated), lo que permite usarlo para eliminar ruido de forma interactiva. El denoising por GPU requiere una GPU de NVIDIA de la generación Ampere o posterior. El denoiser está entrenado con datos de producción de ILM, Pixar y Walt Disney Animation Studios, y la actualización también introduce nuevos conjuntos de datos de entrenamiento. Se ha eliminado el denoiser OptiX existente."
+        },
+        {
+          "t": "p",
+          "x": "Stylized Looks recibe nuevas herramientas para añadir manchas pictóricas, y RenderMan ahora funciona de forma nativa en Apple Silicon. Las nuevas licencias perpetuas y flotantes bloqueadas por nodo cuestan $845, con 12 meses de mantenimiento incluidos. También hay una edición gratuita no comercial."
+        }
+      ]
+    },
+    "movies/mifa-annecy-ai-thinktank-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Mifa, el mercado del Festival Internacional de Cine de Animación de Annecy, ha publicado el informe de su primer AI & Animation Think Tank. En la sesión de trabajo de junio, 49 profesionales de 22 países abordaron lo que significa la IA para el negocio de la animación. Con ella arranca un ciclo de talleres de tres años dentro de Mifa 360, respaldado por el programa Creative Europe MEDIA de la Unión Europea (EU), que busca producir un Libro Blanco europeo sobre IA y animación. La próxima sesión será el 14 de junio de 2027."
+        },
+        {
+          "t": "p",
+          "x": "La mesa de economía rebatió la idea de que la IA abarata automáticamente la producción. «Lo caro es el control», dijo un participante. La IA ayuda a recortar el coste del «primer 85%» de la producción, pero el último 15% sigue exigiendo mucho trabajo. El CNC de Francia exige ahora a los productores que solicitan financiación pública que declaren qué herramientas de IA generativa planean usar."
+        },
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+        },
+        {
+          "t": "p",
+          "x": "La polarización surgió en todas las mesas, y los empleos de nivel inicial fueron una preocupación recurrente. Un estudio dijo que vendió cuatro producciones en las dos semanas siguientes a presentar cortometrajes generados con IA (AI-generated). Entre las propuestas figuraban etiquetas que indiquen cuánta IA hay en una obra, el rastreo de la procedencia y un observatorio europeo sobre la IA en la animación."
+        },
+        {
+          "t": "p",
+          "x": "AWN señala que todas las voces del informe son anónimas y que no dice cómo se eligió a los participantes ni quién redactará el Libro Blanco."
+        }
+      ]
+    },
+    "movies/indiewire-americans-ai-arts-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
+          "cap": "'Artificial' Cortesía de Everett Collection"
+        },
+        {
+          "t": "p",
+          "x": "Las películas generadas por IA están llegando a los cines, David Fincher y Steven Soderbergh están adoptando la tecnología, y magnates como David Ellison, de Skydance, creen que el futuro del cine estará definido por estas nuevas herramientas. Sin embargo, muchos estadounidenses, sobre todo los más jóvenes, no son optimistas sobre lo que la IA hará con las artes y el negocio del entretenimiento."
+        },
+        {
+          "t": "p",
+          "x": "Según una nueva encuesta del Pew Research Center, hace dos años el 39% de los estadounidenses tenía una opinión negativa sobre la IA en el entretenimiento. Hoy esa cifra ha subido al 52%. Pew encuestó a 5,273 adultos de todo el país entre el 12 y el 18 de octubre."
+        },
+        {
+          "t": "p",
+          "x": "La percepción negativa sobre el impacto de la IA en las artes pasó del 47% en 2024 al 69% en 2026 entre los estadounidenses de 18 a 29 años. Entre los de 30 a 49 años subió del 41% al 55%; entre los de 50 a 64, del 36% al 47%, y entre los adultos de más de 65, del 32% al 40%."
+        },
+        {
+          "t": "p",
+          "x": "Aproximadamente cuatro de cada 10 (four-in-10) estadounidenses creen que la IA causará un daño grave a los humanos en el futuro, frente al 35% de 2024, y casi tres cuartas partes de los adultos creen que la IA avanza demasiado rápido. La proporción de jóvenes de 18 a 29 años (18- to 29-year-olds) que creen que la IA dañará el medio ambiente en las próximas dos décadas casi se triplicó, del 27% al 74%."
+        }
+      ]
+    },
+    "movies/thr-doc-roundtable-ai-truth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
+        },
+        {
+          "t": "p",
+          "x": "La Documentary Roundtable de THR reúne a David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus y Lance Oppenheim, que hablaron de lo que tienen en común, de las trampas éticas de su oficio (incluido el uso de la IA) y de sus distintas estrategias para encontrar la verdad."
+        },
+        {
+          "t": "p",
+          "x": "GREAVES: «Ahora la gente está tan confundida con la IA y con qué es real y qué no lo es que, cuando ve un documental y oye hablar a alguien, sabe que, oh, esto es una fuente primaria»."
+        },
+        {
+          "t": "p",
+          "x": "DuVernay usó IA para potenciar el llamado efecto Ken Burns; Gibney usó herramientas de IA para animar el avatar digital de Elon Musk en Musk. GIBNEY: «Es complicado hablar de IA porque se ha convertido en un término maleta»."
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
+          "cap": "Ava DuVernay. Fotografía de Daniel Prakopcyk"
+        },
+        {
+          "t": "p",
+          "x": "DUVERNAY: «La gente no se equivoca al preguntarse qué traerá esta nueva tecnología. Hay miedo, hay enojo». GARBUS: «El problema es cuando manipulas la realidad y el público no lo ve». Greaves usó IA para recrear en pantalla la letra de su padre, leída con la propia voz de su padre."
+        }
+      ]
+    },
+    "movies/netshort-black-cat-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=667&crop=1",
+          "cap": "My Boyfriend Is a Black Cat"
+        },
+        {
+          "t": "p",
+          "x": "“My Boyfriend Is a Black Cat”, una comedia romántica de fantasía en coreano concebida en Singapur y realizada con IA generativa, se estrenará en todo el mundo en la plataforma de microdramas NetShort en enero de 2027. Se presentó en AIGCXCHANGE @ ATF, la zona de contenidos de IA del Asia TV Forum & Market de Singapur."
+        },
+        {
+          "t": "p",
+          "x": "El título fue una de las cinco colaboraciones anunciadas en la zona. El acuerdo principal une a MO2 Media con TVD Asia en un plan para producir hasta 1,000 dramas verticales hechos con IA (AI-made) para el mercado indonesio el próximo año."
+        },
+        {
+          "t": "p",
+          "x": "La serie tiene más de 50 episodios de entre unos 90 segundos y dos minutos cada uno. August Pictures desarrolló la idea en talleres de incubación de historias con IA dirigidos por el cineasta Gavin Lim; MO2 Media se encargó de la producción en su plataforma de IA, y la IA generativa se usó para el desarrollo visual, el diseño de personajes y escenas, la generación de video y las voces en coreano. Según los productores, las decisiones creativas las tomaron guionistas, directores y editores humanos."
+        },
+        {
+          "t": "p",
+          "x": "NetShort, lanzada en septiembre de 2024, opera en más de 170 países; en octubre tenía 54 títulos en el Overseas AI Drama Top 100, más que cualquier otra plataforma."
+        },
+        {
+          "t": "p",
+          "x": "“La IA no reemplaza a las personas que hacen cine y televisión. Las redistribuye”, dijo Edmund Ooi, CEO de YoyWow Space."
+        }
+      ]
     }
   }
 }

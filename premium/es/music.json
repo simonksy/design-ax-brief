@@ -13808,6 +13808,122 @@
           "x": "Anthropic, Amodei y Mann deben responder a más tardar el 11 de enero de 2027."
         }
       ]
+    },
+    "music/elevenlabs-impact-album-vol1": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Hoy, ElevenLabs publica “Impact Album, Volume 1”, un nuevo álbum creado por artistas que han perdido la voz o que nunca la tuvieron. Cualquiera puede escucharlo desde hoy en ElevenMusic."
+        },
+        {
+          "t": "p",
+          "x": "El Dr. Richard Cave, logopeda del University College London que dirige la división de salud del Impact Program de ElevenLabs, presenció hace poco cómo el músico Patrick Darling se convertía en la primera persona en usar una voz AI-generated para grabar música en el Studio Three de Abbey Road. Darling recibió el diagnóstico de enfermedad de la motoneurona (MND) con solo 29 años; Cave y un colega crearon un clon de voz que captaba su forma de cantar."
+        },
+        {
+          "t": "p",
+          "x": "El mes pasado, en la ElevenLabs Summit de New York, el equipo mostró que Eleven v4 puede cantar con la misma expresividad con la que habla. “Es su propio canto”, dijo Cave. “Si sus grabaciones no estaban perfectamente afinadas, tampoco lo está el clon de voz cantada”."
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+          "cap": "La portada de Impact Album, Volume 1."
+        },
+        {
+          "t": "p",
+          "x": "Darling es uno de los siete músicos del álbum, junto con Abdi Omar, Greg Kellner, Felipe Rodríguez, Barbara Bergin, Alexis Nova y Masatane Muto (EYE VDJ MASA), que abarcan rap, bluegrass y folk colombiano (Colombian folk). El Impact Program se ha comprometido a restaurar o crear 1 millón de voces, y las personas con pérdida permanente de la voz ya pueden acceder gratis a ElevenMusic."
+        }
+      ]
+    },
+    "music/music-indie-labels-ai-licensing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+          "cap": "Credit: iStock Editorial / Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "En la segunda mitad de 2026, Universal Music Group (UMG) firmó un acuerdo de licencia con ElevenLabs, mientras Suno lanzó un nuevo modelo de AI entrenado con música de Warner Music Group (WMG), BMG y Believe. ElevenLabs fue valorada recientemente en $22 billion, y Suno en $5.4 billion. Queda una pregunta clave: ¿cómo afrontarán los sellos independientes la AI generativa?"
+        },
+        {
+          "t": "p",
+          "x": "Ian Harrison, CEO de la American Association of Independent Music (A2IM), representa a más de 600 sellos independientes. Según MIDiA Research, los indies suman más del 38% del mercado musical. A2IM apoya la NO FAKES Act, la TRAIN Act y la Protect Working Musicians Act, que otorga a los indies derechos de negociación colectiva con las empresas de AI. “Intentamos sentar las bases de cómo podría ser eso o, al menos, de cómo no puede ser”, dice Harrison. Merlin ha firmado un acuerdo de licencia con Udio."
+        },
+        {
+          "t": "p",
+          "x": "Cuando ElevenLabs propuso un acuerdo de licencia a Darius Van Arman, CEO de Secretly Publishing, este dio a todos los firmantes de la editorial la opción de sumarse. De miles, aceptaron la oferta tres sellos y siete artistas. Deezer dijo que cada día se suben 90,000 pistas AI-generated; Tidal informó que el 43% de las subidas en tres meses fue AI-generated. “Los primeros indicios son que, no, la cola se está comiendo a sí misma”, dice Van Arman."
+        }
+      ]
+    },
+    "music/suno-bond-capital-subpoena": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+          "cap": "Photo Credit: Wesley Tingey"
+        },
+        {
+          "t": "p",
+          "x": "Con varias disputas por citaciones en pleno curso en UMG v. Suno, Bond Capital Management ha superado en gran medida la moción para obligar presentada por las majors non-Warner, mientras que la mayoría de las mociones para anular y para obligar siguen sin resolverse."
+        },
+        {
+          "t": "p",
+          "x": "La MLC se opone a la recomendación de finales de noviembre (late-November) de un juez magistrado de aprobar la petición de Udio y Suno de datos de streaming DSP-specific, alegando “el volumen sin precedentes de datos solicitados” y repositorios separados para cada una de las ocho plataformas de streaming, y pide que Udio financie por adelantado los costos de todo el periodo de conservación de siete años."
+        },
+        {
+          "t": "p",
+          "x": "Según la orden del juez magistrado, “las opiniones internas de un inversor como Bond no son relevantes para las cuestiones de este caso”, como tampoco lo son los análisis internos sobre el modelo de negocio y la valoración de Suno. Pero Bond debe entregar cualquier “[n]ota, resumen o informe que deje constancia de reuniones o llamadas con personal de Suno o con cualquier otra persona en las que se hablara de inversiones reales o potenciales en Suno”."
+        },
+        {
+          "t": "p",
+          "x": "C.C. Gong, exprincipal de Menlo (Ex-Menlo), presentó una moción de 16 páginas (16-page) para anular una citación a declarar por su tuit “Personalmente he trasladado a Suno la mayor parte de lo que escucho”, y argumentó que este “no muestra nada sobre” el daño al mercado de las grabaciones de los Plaintiffs (demandantes)."
+        }
+      ]
+    },
+    "music/mnemotif-reaper-melody-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "En la producción musical cooperativa entre humanos y agentes, delegar el desarrollo de la melodía principal exige un juicio creativo que va más allá de ejecutar ediciones. Mnemotif implementa en REAPER el aumento cognitivo centrado en el tema (TCCA), que separa la evidencia cognitiva de la ejecución. Creative Reflection organiza la evidencia procedente de la memoria temática específica de cada pieza y de la expectativa musical contextual en torno a un candidato melódico compartido, lo que favorece la reutilización, la variación y el contraste sin quitar autonomía al agente."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+          "cap": "Fig. 1: TCCA separa las consultas de evidencia musical de la ejecución en el DAW, lo que permite al agente alternar análisis, construcción de candidatos y edición del proyecto."
+        },
+        {
+          "t": "p",
+          "x": "En 45 ejecuciones (cinco configuraciones, nueve pares canción-tarea), las dos configuraciones de doble recurso mostraron una cobertura temática media mayor que la línea base y que cualquiera de las configuraciones de un solo recurso. En comparaciones a ciegas, 20 oyentes prefirieron el TCCA completo frente a la línea base con capacidad de ejecución en el 72.2% de las elecciones generales y en el 76.7% de las de desarrollo temático."
+        }
+      ]
+    },
+    "music/landr-fairtrade-anydistributor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "LANDR anunció hoy el lanzamiento de Fair Trade AI Access, que abre su programa opt-in de licencias de AI a artistas independientes sin importar su distribuidora. Los artistas pueden participar sin coste, enviar música ya publicada y recibir de LANDR un anticipo recuperable de $10 por cada tema elegible, a cuenta de su parte de los ingresos por licencias de AI, sin perder la plena propiedad de su música."
+        },
+        {
+          "t": "p",
+          "x": "Más de 30,000 artistas de LANDR se han inscrito en Fair Trade AI. Los artistas eligen qué grabaciones elegibles envían, mientras LANDR negocia acuerdos de licencia con desarrolladores de AI como ElevenLabs, cobra los ingresos y reparte la parte que corresponde a los artistas."
+        },
+        {
+          "t": "p",
+          "x": "Los participantes se reparten de forma colectiva el 25% de los ingresos netos por licencias de AI que recibe LANDR, se unen gratis sin necesidad de suscribirse a LANDR Distribution y mantienen su distribución actual sin cambios."
+        },
+        {
+          "t": "p",
+          "x": "Solo son elegibles los temas cuya grabación y composición subyacente sean propiedad del artista y estén controladas por él al 100%. Quienes acepten un anticipo deben mantener las grabaciones inscritas hasta recuperarlo o durante un máximo de 24 meses, lo que ocurra primero."
+        },
+        {
+          "t": "p",
+          "x": "«Creemos que los artistas independientes deben ser participantes económicos relevantes en el desarrollo de la AI», afirmó Pascal Pilon, Co-Founder y CEO de LANDR."
+        }
+      ]
     }
   }
 }

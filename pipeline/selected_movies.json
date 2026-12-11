@@ -1,62 +1,96 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "movies",
   "items": [
     {
-      "title": "AI Microdrama 'My Boyfriend Is a Black Cat' Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia",
-      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
-      "source": "Variety",
-      "published_iso": "2026-12-09T08:53:27+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=563&crop=1",
-      "excerpt": "A Singapore-conceived, Korean-language generative-AI romantic fantasy series launches worldwide on NetShort in January 2027; at ATF's AIGCXCHANGE zone MO2 Media and TVD Asia also announced a plan to produce up to 1,000 AI-made vertical dramas for Indonesia next year.",
+      "title": "Pavankumar Balagam on the Hybrid AI VFX Behind Ranabaali",
+      "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-11T08:55:21-08:00",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082032-035rbr083170v022after-1280-1280.jpg?itok=iA7UpT4N",
+      "excerpt": "A new Hyderabad studio delivered 800+ shots for Rahul Sankrityan's 1870s period drama Ranabaali, including a colonial port and burning harbor, with 15 shots made entirely with generative tools; now streaming on Netflix.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Two concrete deals: a global NetShort release for an AI series and a plan for up to 1,000 AI vertical dramas for Indonesia. This is where AI microdrama production is actually being commissioned."
+      "rationale": "A concrete production breakdown of a feature now on Netflix: 800+ VFX shots, 15 of them fully generative. It shows where hybrid AI VFX actually lands in a period-film pipeline."
     },
     {
-      "title": "Sir Stephen Fry fronts call for new law to curb AI abuse",
-      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
-      "source": "Equity",
-      "published_iso": "2026-12-10T16:02:00+00:00",
-      "og_image": "https://www.equity.org.uk/media/b23dlxg3/equity-commitees-womens-committee.jpg",
-      "excerpt": "UK performers' union Equity launches a campaign video fronted by Stephen Fry (with Ben Miller, Freddie Fox, Lynda Rooke) urging the public to email MPs demanding new 'personality rights' against unconsented AI digital replicas of voice and likeness.",
+      "title": "Pixar releases RenderMan 28",
+      "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+      "source": "CG Channel",
+      "published_iso": "2026-12-09T12:00:00+00:00",
+      "og_image": null,
+      "excerpt": "RenderMan 28 makes its AI denoiser (trained on ILM, Pixar and WDAS production data) GPU-accelerated for interactive denoising, adds new training sets, and adds Gaussian Splat rendering in XPU.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "The union's primary source on a formal new campaign for UK personality rights against AI replicas of voice and likeness. It names what performers are asking Parliament to legislate."
+      "rationale": "A shipping release of a studio-standard renderer. The production-trained AI denoiser now runs interactively on the GPU, which changes lighting and look-dev iteration speed right away."
     },
     {
-      "title": "Chris Nichols on 3D Gaussian splats and more (fxguide)",
-      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
-      "source": "fxguide",
-      "published_iso": "2026-12-09T07:19:09-08:00",
-      "og_image": "https://i.ytimg.com/vi/WjTeUQDNTuk/maxresdefault.jpg",
-      "excerpt": "fxguide talks with Chris Nichols about how production-ready 3D Gaussian splats are for visual effects and the opportunities they open for VFX pipelines.",
+      "title": "Annecy's Mifa AI Think Tank Report: What It Says, What We'd Ask",
+      "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-11T08:45:22-08:00",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082031-11280x720.jpg?itok=k_CKEf8U",
+      "excerpt": "49 animation professionals from 22 countries weighed costs, contracts, training and the social price of AI at Mifa's June session - the first of three years of workshops meant to produce a European White Paper on AI in animation.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "A practitioner's assessment of whether Gaussian splats are ready for VFX production pipelines. It is a craft and pipeline view that is otherwise missing from today's pool."
+      "rationale": "A newly published industry report from Annecy's market, the first step toward a European white paper on AI in animation. It covers contracts, costs and training, the terms studios will be negotiating."
+    },
+    {
+      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
+      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "source": "IndieWire",
+      "published_iso": "2026-12-11T15:43:11+00:00",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=650",
+      "excerpt": "New survey: 52% of Americans have negative views about what AI will do to the arts; roughly four in ten believe AI will cause major harm to humans.",
+      "tool": "Movies",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "rationale": "New audience data (52% negative on AI in the arts) bearing on how studios disclose and market AI use. It comes from a third outlet and adds a mood read to today's craft-heavy picks."
+    },
+    {
+      "title": "Lance Oppenheim, Alex Gibney and More Doc Filmmakers on Seeking the Truth in the Age of AI",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-10T14:55:00+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810",
+      "excerpt": "THR's Documentary Roundtable (Oppenheim, Gibney, Ron Howard, Ava DuVernay, Liz Garbus, David Greaves) debates AI-manipulated imagery and nonfiction truth.",
+      "tool": "Movies",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "rationale": "Leading documentary directors on how they handle AI-manipulated imagery and protect nonfiction credibility. It is the working-practice side of the disclosure rules recently set by the Emmys and IDFA."
     }
   ],
   "dedup": {
     "checks": {
-      "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/": {
+      "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali": {
         "verdict": "new",
-        "nearest": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
+        "nearest": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
         "new_action": ""
       },
-      "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse": {
+      "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/": {
         "verdict": "new",
-        "nearest": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
+        "nearest": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
         "new_action": ""
       },
-      "https://www.youtube.com/watch?v=WjTeUQDNTuk": {
+      "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask": {
         "verdict": "new",
-        "nearest": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+        "nearest": "https://www.screendaily.com/features/doc-filmmakers-talk-using-ai-as-european-plans-for-creating-transparent-ai-tools-revealed/5222628.article",
+        "new_action": ""
+      },
+      "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/": {
+        "verdict": "new",
+        "nearest": "https://www.thewrap.com/industry-news/tech/gen-z-hollywood-ai-opposition-films/",
+        "new_action": ""
+      },
+      "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/": {
+        "verdict": "new",
+        "nearest": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
         "new_action": ""
       }
     },
-    "note": "Only 3 picks: the pool had 7 items and 4 were dropped, so the floor of 3 is met with no padding. Dropped under the binding brief: #1 Variety 'Born of the Tide' (same Kling feature film carded 12-08 via sedaily, history_match related); #2 IndieWire 'Gods Don't Give Gifts' review (likely-repeat of 12-06 THR, and the film was carded 11-24 and 11-30 as well; a review is not a new action); #7 The Decoder Getty v Stability appeal (assigned to politics only). Dropped as a follow-up with no new action: #6 Deadline Screenburn '600 writers' (same product as the 11-14 Broadcast launch card; beta usage stats come ahead of a wider launch, not a new release). Nearest stories: the NetShort/Indonesia deal differs from the 12-10 TheWrap microdrama analysis and the 12-01 JAFF panel. The Fry 'personality rights' campaign differs from the 12-03 Equity-Pact vote and the 12-01 open letter against deepfakes. The fxguide splats interview differs from the 12-01 Vizrt product release. Limitation: the curator has only Read, so published_urls.json was not exact-grepped across sections. The orchestrator should scan for 'Stephen Fry' / 'Equity personality rights' (possible politics overlap), 'NetShort' and 'Black Cat' before roll."
+    "note": "Dropped as duplicates: #1 Variety and #2 THR 'Born of the Tide' (one cluster c0). This is the same Kling Danjia/Tanka feature carded 12-08 via sedaily (history_match related), and the director interviews add no new action. Dropped as weak or repeat: #6 Deadline AI Val Kilmer clip (As Deep As The Grave carded 08-20, 09-14 and 10-26; a clip is not a new action); #11 TechNode Seedance 3.0 (a rumour, not a release; nearest is the 11-14 Seedance 2.5 Flash card); #13 Curious Refuge Project Genie demo (Genie 4 launch carded in games 11-20). Lower-ranked and not needed: #7 Deadline Harry Potter 'no AI' statement (same type as the 12-08 Feige and 11-16 Blue Eye Samurai cards), #10 THR pin-ups analysis and #12 Broadcast opinion column. Outlets: AWN x2, CG Channel, IndieWire, THR (4 distinct). Nearest checks: Ranabaali differs from the 12-08 Vrushakarma VFX row and the 11-25 Young Washington pipeline (different films). RenderMan 28 is a new release with no prior RenderMan card; the splat angle differs from the 12-11 fxguide splats interview and the 12-01 Vizrt release. Mifa's report is distinct from the 11-25 Screen doc-filmmakers/European tools piece. The IndieWire survey is distinct from the 11-22 TheWrap Gen Z analysis. The THR doc roundtable is distinct from the 12-05 Emmys doc AI rules and the 11-19 IDFA disclosure column. Limitation: the curator has only Read, so published_urls.json was not exact-grepped across sections. The orchestrator should scan for 'RenderMan', 'Ranabaali', 'Mifa' and 'Annecy' before roll."
   }
 }

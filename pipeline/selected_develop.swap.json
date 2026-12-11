@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "section": "develop",
+  "items": [
+    {
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "title": "GoLand's Debugger Skill: An AI Agent at the Breakpoint",
+      "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
+      "source": "JetBrains Blog",
+      "published_iso": "2026-12-09T07:27:00+00:00",
+      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png",
+      "excerpt": "GoLand ships a debugger skill that lets an AI agent set breakpoints, step through a failing Go test and inspect state to find where code diverges from what the test expects.",
+      "rationale": "Primary-source new IDE capability (announced 12-09, inside the 72h window): agents can now drive the real debugger instead of guessing from logs - directly changes how Go devs triage failing tests."
+    }
+  ],
+  "dedup": {
+    "checks": {
+      "https://thenewstack.io/openai-gpt-6-3-astra/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/": {
+        "verdict": "new",
+        "nearest": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "new_action": ""
+      },
+      "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/": {
+        "verdict": "new",
+        "nearest": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+        "new_action": ""
+      },
+      "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      }
+    },
+    "note": "SWAP pass: removed InfoQ 'GitLab 19.6 Expands Agentic Development...' - enrichment found the 19.6 release shipped Nov 19, outside the 72h event window despite the fresh article date. Replaced in position 4 with JetBrains Blog 'GoLand's Debugger Skill' (#11, 12-09T07:27Z, within window; distinct from the 12-10 JetBrains Kite Slack-agent card - different product, different capability). Considered and not chosen: #8 VS Code Sweeper (internal backlog-triage practice writeup, less actionable; VS Code already carded 12-10), #12 Rust LLM policy review (commentary on an existing policy, no new action), #2 Cloudflare 500k repos/day (usage stat, closer to business metric). Earlier drops unchanged: #4 The Register GitLab prompt-injection (same running story as 12-11 hada.io card, no new release); #6 InfoQ Anthropic harness-slimming (same story as 12-09 thenewstack anthropic-claude-harness-audit). Outlets: The New Stack, Android Developers Blog, GitHub Changelog, JetBrains Blog, InfoWorld (5 distinct). Orchestrator should confirm cross-section via published_urls.json grep (curator has Read/Write only)."
+  }
+}

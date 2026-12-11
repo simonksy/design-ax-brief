@@ -196907,6 +196907,2037 @@
    "date": "2026-12-11",
    "section": "science",
    "has_full": true
+  },
+  {
+   "id": "books-claude-coauthor-alien",
+   "headline": "작가, Claude를\nCo-Autor로 삼다",
+   "body": "Silvia de Couët는 KI Claude를 Co-Autor라고 부른다.",
+   "tool": "Books",
+   "source": "Mallorca Zeitung",
+   "url": "https://www.mallorcazeitung.es/boulevard/2026/12/10/alien-ki-autorin-lesung-mallorca-claude-137337413.html",
+   "accent": "#eb367f",
+   "motif": "swatch",
+   "image": "pipeline/media/books-claude-coauthor-alien.jpg",
+   "source_lang": "de",
+   "text": {
+    "en": {
+     "headline": "Novelist names Claude\nher Co-Autor (co-author)",
+     "body": "Silvia de Couët on Mallorca names the AI (KI) Claude as her co-author (Co-Autor) of “Der Code des Lebens”."
+    },
+    "ko": {
+     "headline": "작가, Claude를\nCo-Autor로 삼다",
+     "body": "Silvia de Couët는 KI Claude를 Co-Autor라고 부른다."
+    },
+    "ja": {
+     "headline": "作家がClaudeを\nCo-Autorに指名",
+     "body": "Silvia de CouëtはKIのClaudeをSF三部作のCo-Autorと呼ぶ。"
+    },
+    "zh": {
+     "headline": "作家让Claude\n成为Co-Autor合著者",
+     "body": "Silvia de Couët称KI Claude是她科幻三部曲的Co-Autor。"
+    },
+    "es": {
+     "headline": "Una autora hace de Claude\nel Co-Autor de sus novelas",
+     "body": "Silvia de Couët nombra a la IA Claude (KI) Co-Autor de su trilogía de ciencia ficción «Der Code des Lebens»."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "books",
+   "has_full": true
+  },
+  {
+   "id": "books-geulhangari-chair-resign",
+   "headline": "글항아리 강성민 대표\n출판도시재단 이사장 사임",
+   "body": "AI 번역 은폐 논란으로 글항아리 대표가 출판도시문화재단 이사장직을 사임했다.",
+   "tool": "Books",
+   "source": "Newsis",
+   "url": "https://www.newsis.com/view/NISX20261211_0003905972",
+   "accent": "#7928ca",
+   "motif": "swatch",
+   "image": "pipeline/media/books-geulhangari-chair-resign.jpg",
+   "source_lang": "ko",
+   "text": {
+    "ko": {
+     "headline": "글항아리 강성민 대표\n출판도시재단 이사장 사임",
+     "body": "AI 번역 은폐 논란으로 글항아리 대표가 출판도시문화재단 이사장직을 사임했다."
+    },
+    "en": {
+     "headline": "Geulhangari's Kang Seong-min\nsteps down as foundation chair",
+     "body": "Geulhangari's CEO resigned as chair of the Book City Culture Foundation amid a dispute over concealed AI translation."
+    },
+    "ja": {
+     "headline": "クルハンアリの姜成民代表\n出版都市財団理事長を辞任",
+     "body": "AI翻訳隠蔽の論争を受け、クルハンアリ代表が出版都市文化財団の理事長を辞任した。"
+    },
+    "zh": {
+     "headline": "Geulhangari姜成民\n辞任出版城财团理事长",
+     "body": "因隐瞒AI翻译风波，Geulhangari代表辞去出版城文化财团理事长职务。"
+    },
+    "es": {
+     "headline": "El director de Geulhangari deja\nla presidencia de una fundación",
+     "body": "El director de Geulhangari deja la Fundación Cultural Book City tras la polémica por una traducción con AI oculta."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "books",
+   "has_full": true
+  },
+  {
+   "id": "books-harpercollins-pangram-debut",
+   "headline": "HarperCollins\nPangram 99% AI",
+   "body": "NYT-reviewed 데뷔작이 Pangram에서 99% AI 판정을 받았다.",
+   "tool": "Books",
+   "source": "Defector",
+   "url": "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows",
+   "accent": "#0070f3",
+   "motif": "swatch",
+   "image": "pipeline/media/books-harpercollins-pangram-debut.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "A HarperCollins debut\nscores 99% AI on Pangram",
+     "body": "A NYT-reviewed HarperCollins debut scored 99% AI on Pangram, and the Times expects publishers to disclose AI use."
+    },
+    "ko": {
+     "headline": "HarperCollins\nPangram 99% AI",
+     "body": "NYT-reviewed 데뷔작이 Pangram에서 99% AI 판정을 받았다."
+    },
+    "ja": {
+     "headline": "HarperCollins\nPangramでAI 99%",
+     "body": "NYT-reviewedのデビュー作がPangramで99% AIと判定された。"
+    },
+    "zh": {
+     "headline": "HarperCollins\nPangram测出99%AI",
+     "body": "一部NYT-reviewed的处女作在Pangram检测中被判为99% AI。"
+    },
+    "es": {
+     "headline": "Un debut de HarperCollins\nmarca 99% AI en Pangram",
+     "body": "Un debut de HarperCollins, NYT-reviewed, marcó 99% AI en Pangram, y el Times pide declarar el uso de IA."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "books",
+   "has_full": true
+  },
+  {
+   "id": "books-japan-ai-picturebook-hit",
+   "headline": "2026년 히트한\n생성 AI 그림책 비결",
+   "body": "2026년 생성 AI 그림책이 뜬 배경엔 아이들의 낮은 거부감이 있다.",
+   "tool": "Books",
+   "source": "Naigai Times (d menu news)",
+   "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300617635",
+   "accent": "#2ec5c5",
+   "motif": "swatch",
+   "image": "pipeline/media/books-japan-ai-picturebook-hit.jpg",
+   "source_lang": "ja",
+   "text": {
+    "ja": {
+     "headline": "2026年にヒットした\n生成AI絵本の秘密",
+     "body": "2026年に生成AI絵本がヒットした背景には、子どもの抵抗感のなさがある。"
+    },
+    "en": {
+     "headline": "The secret behind 2026's\nhit generative AI picture books",
+     "body": "Generative AI picture books became hits in 2026, helped by children's lack of resistance to them."
+    },
+    "ko": {
+     "headline": "2026년 히트한\n생성 AI 그림책 비결",
+     "body": "2026년 생성 AI 그림책이 뜬 배경엔 아이들의 낮은 거부감이 있다."
+    },
+    "zh": {
+     "headline": "2026年走红的\n生成式AI绘本之谜",
+     "body": "2026年生成式AI绘本走红，背后是孩子们对其几乎没有抵触感。"
+    },
+    "es": {
+     "headline": "Por qué triunfaron en 2026\nlos álbumes ilustrados con AI",
+     "body": "Los álbumes ilustrados con AI generativa triunfaron en 2026 porque a los niños no les generan rechazo."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "books",
+   "has_full": true
+  },
+  {
+   "id": "books-kimkeumhee-ai-illustration",
+   "headline": "김금희, 무단 AI 삽화에\n출판사와 계약 해지 요구",
+   "body": "김금희가 동의 없는 AI 삽화 사용을 문제 삼아 출판사에 계약 해지를 요구했다.",
+   "tool": "Books",
+   "source": "Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/article/202612111735001/",
+   "accent": "#f5a623",
+   "motif": "swatch",
+   "image": "pipeline/media/books-kimkeumhee-ai-illustration.jpg",
+   "source_lang": "ko",
+   "text": {
+    "ko": {
+     "headline": "김금희, 무단 AI 삽화에\n출판사와 계약 해지 요구",
+     "body": "김금희가 동의 없는 AI 삽화 사용을 문제 삼아 출판사에 계약 해지를 요구했다."
+    },
+    "en": {
+     "headline": "Kim Keum-hee demands contract\nend over unauthorized AI art",
+     "body": "Kim Keum-hee asked her publisher to cancel her contract after it used AI illustrations without her consent."
+    },
+    "ja": {
+     "headline": "キム・グミ、無断AI挿絵に\n出版社に契約解除を要求",
+     "body": "キム・グミは同意なきAI挿絵の使用を問題視し、出版社に契約解除を求めた。"
+    },
+    "zh": {
+     "headline": "金锦姬因AI插画未获同意\n要求与出版社解约",
+     "body": "小说家金锦姬因出版社未经同意使用AI插画，要求解除出版合同。"
+    },
+    "es": {
+     "headline": "Ilustraciones AI sin permiso:\nKim Keum-hee exige la rescisión",
+     "body": "Kim Keum-hee pidió a su editorial rescindir el contrato por usar ilustraciones hechas con AI sin su consentimiento."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "books",
+   "has_full": true
+  },
+  {
+   "id": "flora-ivy-assistant",
+   "headline": "FLORA의 Ivy,\n디자인 앱 안에서 작동",
+   "body": "FLORA의 Ivy는 디자인 앱을 직접 열어 작업하고 편집 가능한 파일을 내준다.",
+   "tool": "Figma",
+   "source": "FLORA",
+   "url": "https://flora.ai/blog/introducing-ivy",
+   "accent": "#0070f3",
+   "motif": "frame",
+   "image": "pipeline/media/flora-ivy-assistant.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "FLORA's Ivy works inside\nthe apps designers use",
+     "body": "FLORA's Ivy assistant works inside Figma, Photoshop, After Effects, Blender and Premiere and returns editable files."
+    },
+    "ko": {
+     "headline": "FLORA의 Ivy,\n디자인 앱 안에서 작동",
+     "body": "FLORA의 Ivy는 디자인 앱을 직접 열어 작업하고 편집 가능한 파일을 내준다."
+    },
+    "ja": {
+     "headline": "FLORAのIvy、\nデザインアプリ内で動く",
+     "body": "FLORAのIvyはデザイナーが使うアプリ内で作業し、編集可能なファイルを返す。"
+    },
+    "zh": {
+     "headline": "FLORA的Ivy\n在设计师常用应用中工作",
+     "body": "FLORA的Ivy助手可在设计师常用的应用中工作，并交回可编辑的文件。"
+    },
+    "es": {
+     "headline": "Ivy, de FLORA, trabaja dentro\nde las apps de los diseñadores",
+     "body": "Ivy, de FLORA, trabaja dentro de Figma, Photoshop, After Effects, Blender y Premiere y entrega archivos editables."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "design",
+   "has_full": true
+  },
+  {
+   "id": "hp-zbook-fusion-mcp",
+   "headline": "HP, Fusion용\nMCP CAD 스킬 만든다",
+   "body": "HP 신형 G3a는 CAD·로컬 LLMs·MCP 서버를 한 기기에서 돌린다.",
+   "tool": "Text-to-CAD",
+   "source": "DEVELOP3D",
+   "url": "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/",
+   "accent": "#7928ca",
+   "motif": "cube",
+   "image": "pipeline/media/hp-zbook-fusion-mcp.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "HP builds MCP CAD skills\nfor Autodesk Fusion",
+     "body": "HP's new Z2 Mini G3a and ZBook Ultra G3a run CAD, local LLMs and an MCP server on a single device."
+    },
+    "ko": {
+     "headline": "HP, Fusion용\nMCP CAD 스킬 만든다",
+     "body": "HP 신형 G3a는 CAD·로컬 LLMs·MCP 서버를 한 기기에서 돌린다."
+    },
+    "ja": {
+     "headline": "HP、Fusion向け\nMCP CADスキル開発",
+     "body": "HPの新型G3a 2機種は、CAD、ローカルLLMs、MCPサーバーを1台で動かす。"
+    },
+    "zh": {
+     "headline": "HP为Fusion打造\nMCP CAD技能",
+     "body": "HP两款新G3a工作站可在单台设备上运行CAD、本地LLMs和MCP服务器。"
+    },
+    "es": {
+     "headline": "HP crea habilidades MCP de CAD\npara Autodesk Fusion",
+     "body": "Los nuevos Z2 Mini G3a y ZBook Ultra G3a de HP ejecutan CAD, LLMs locales y un servidor MCP en un solo equipo."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "design",
+   "has_full": true
+  },
+  {
+   "id": "qwen-svg-code-scenes",
+   "headline": "Qwen-SVG, 장면을\n편집 가능한 코드로",
+   "body": "Qwen-SVG는 만화 장면·애니메이션·자막·소리를 편집 가능한 코드로 짠다.",
+   "tool": "KeyShot",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "accent": "#f5a623",
+   "motif": "sphere",
+   "image": "pipeline/media/qwen-svg-code-scenes.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Qwen-SVG generates scenes\nentirely as editable code",
+     "body": "Qwen-SVG writes cartoon scenes, animation, subtitles and sound as code, keeping every element editable."
+    },
+    "ko": {
+     "headline": "Qwen-SVG, 장면을\n편집 가능한 코드로",
+     "body": "Qwen-SVG는 만화 장면·애니메이션·자막·소리를 편집 가능한 코드로 짠다."
+    },
+    "ja": {
+     "headline": "Qwen-SVG、シーンを\n編集可能なコードで生成",
+     "body": "Qwen-SVGは漫画のシーンやアニメ、字幕、音をコードで書き、全要素を編集可能に保つ。"
+    },
+    "zh": {
+     "headline": "Qwen-SVG\n以可编辑代码生成场景",
+     "body": "Qwen-SVG用代码写出卡通场景、动画、字幕和声音，每个元素都可编辑。"
+    },
+    "es": {
+     "headline": "Qwen-SVG genera escenas\níntegramente en código editable",
+     "body": "Qwen-SVG escribe como código escenas de dibujos animados, animación, subtítulos y sonido, con cada elemento editable."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "design",
+   "has_full": true
+  },
+  {
+   "id": "tango-node-prototyping",
+   "headline": "탱고, 노드로 잇는\n오픈소스 프로토타이핑",
+   "body": "탱고는 노드로 앱 동작을 잇고 AI 에이전트와 함께 편집하는 오픈소스 맥 도구다.",
+   "tool": "Figma",
+   "source": "디자인 나침반",
+   "url": "https://designcompass.org/2026/12/09/tango-node-based-interface-design/",
+   "accent": "#eb367f",
+   "motif": "frame",
+   "image": "pipeline/media/tango-node-prototyping.jpg",
+   "source_lang": "ko",
+   "text": {
+    "ko": {
+     "headline": "탱고, 노드로 잇는\n오픈소스 프로토타이핑",
+     "body": "탱고는 노드로 앱 동작을 잇고 AI 에이전트와 함께 편집하는 오픈소스 맥 도구다."
+    },
+    "en": {
+     "headline": "Tango: open-source prototyping\nwired together with nodes",
+     "body": "Tango is an open-source Mac tool that wires app behavior with nodes and lets you edit alongside AI agents."
+    },
+    "ja": {
+     "headline": "Tango、ノードでつなぐ\nオープンソース試作ツール",
+     "body": "Tangoはノードで動作をつなぎ、AIエージェントと編集するMac用オープンソースツールだ。"
+    },
+    "zh": {
+     "headline": "Tango：用节点串联的\n开源原型设计工具",
+     "body": "Tango是一款开源Mac工具，用节点串联应用行为，并可与AI智能体协同编辑。"
+    },
+    "es": {
+     "headline": "Tango, prototipado de código\nabierto conectado con nodos",
+     "body": "Tango es una herramienta de código abierto para Mac que une acciones de apps con nodos y se edita con agentes de IA."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "design",
+   "has_full": true
+  },
+  {
+   "id": "zeroheight-breaking-changes",
+   "headline": "브레이킹 체인지엔\nLLM 스킬보다 플러그인",
+   "body": "디자인 시스템 브레이킹 체인지엔 LLM 스킬보다 Figma 플러그인이 나았다.",
+   "tool": "Design Tokens",
+   "source": "zeroheight",
+   "url": "https://zeroheight.com/blog/using-ai-to-make-design-system-breaking-changes-less-scary/",
+   "accent": "#2ec5c5",
+   "motif": "swatch",
+   "image": "pipeline/media/zeroheight-breaking-changes.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "A plugin beat an LLM skill\nfor breaking changes",
+     "body": "Alice Packard explains how a Figma plugin handled design-system breaking changes better than an LLM skill file."
+    },
+    "ko": {
+     "headline": "브레이킹 체인지엔\nLLM 스킬보다 플러그인",
+     "body": "디자인 시스템 브레이킹 체인지엔 LLM 스킬보다 Figma 플러그인이 나았다."
+    },
+    "ja": {
+     "headline": "破壊的変更では\nLLMスキルよりプラグイン",
+     "body": "デザインシステムの破壊的変更には、LLMスキルよりFigmaプラグインが適していた。"
+    },
+    "zh": {
+     "headline": "破坏性变更上\n插件胜过LLM技能",
+     "body": "Packard讲述了Figma插件为何比LLM技能文件更能处理设计系统的破坏性变更。"
+    },
+    "es": {
+     "headline": "Un plugin superó a una skill\nde LLM en cambios incompatibles",
+     "body": "Alice Packard cuenta cómo un plugin de Figma resolvió cambios incompatibles mejor que un archivo de skill de LLM."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "design",
+   "has_full": true
+  },
+  {
+   "id": "android-compose-agent-migration",
+   "headline": "Android Studio\nXML→Compose 전환",
+   "body": "Android Studio 에이전트가 XML을 Compose로 바꿔 검증한다.",
+   "tool": "Develop",
+   "source": "Android Developers Blog",
+   "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+   "accent": "#0070f3",
+   "motif": "frame",
+   "image": "pipeline/media/android-compose-agent-migration.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Android Studio migrates\nXML Views to Compose",
+     "body": "Android Studio's Compose migration lets your chosen coding agent convert XML screens and verify them with screenshots."
+    },
+    "ko": {
+     "headline": "Android Studio\nXML→Compose 전환",
+     "body": "Android Studio 에이전트가 XML을 Compose로 바꿔 검증한다."
+    },
+    "ja": {
+     "headline": "Android Studio\nXMLをComposeへ移行",
+     "body": "Android StudioのエージェントがXMLをComposeへ移行し検証する。"
+    },
+    "zh": {
+     "headline": "Android Studio\nXML视图迁至Compose",
+     "body": "Android Studio让所选编码智能体把XML界面迁至Compose并用截图验证。"
+    },
+    "es": {
+     "headline": "Android Studio migra\nXML Views a Compose",
+     "body": "En Android Studio, el agente de código elegido convierte pantallas XML a Compose y las verifica con capturas."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "develop-gpt63-astra-persistent",
+   "headline": "OpenAI GPT-6.3\nAstra 종일 코딩",
+   "body": "GPT-6.3 Astra는 API 가격 그대로 Codex에 지속 모드를 더했다.",
+   "tool": "Develop",
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+   "accent": "#84cc16",
+   "motif": "frame",
+   "image": "pipeline/media/develop-gpt63-astra-persistent.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "OpenAI's GPT-6.3 Astra\nkeeps Codex coding all day",
+     "body": "GPT-6.3 Astra adds a persistent mode that lets Codex work on its own for hours, at unchanged API prices."
+    },
+    "es": {
+     "headline": "GPT-6.3 Astra de OpenAI deja\na Codex programando todo el día",
+     "body": "GPT-6.3 Astra añade un modo persistente para que Codex trabaje solo durante horas, sin cambios de precio en la API."
+    },
+    "ko": {
+     "headline": "OpenAI GPT-6.3\nAstra 종일 코딩",
+     "body": "GPT-6.3 Astra는 API 가격 그대로 Codex에 지속 모드를 더했다."
+    },
+    "ja": {
+     "headline": "OpenAI GPT-6.3\nAstra、終日コーディング",
+     "body": "GPT-6.3 AstraはAPI価格据え置きでCodexに持続モードを加えた。"
+    },
+    "zh": {
+     "headline": "OpenAI GPT-6.3\nAstra全天写代码",
+     "body": "GPT-6.3 Astra新增持久模式，让Codex可自主工作数小时，API价格不变。"
+    }
+   },
+   "date": "2026-12-12",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "github-desktop-4-copilot-commits",
+   "headline": "GitHub Desktop\n4.0 Copilot 커밋",
+   "body": "GitHub Desktop 4.0에서 Copilot이 변경을 커밋으로 묶는다.",
+   "tool": "Develop",
+   "source": "GitHub Changelog",
+   "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+   "accent": "#7928ca",
+   "motif": "frame",
+   "image": "pipeline/media/github-desktop-4-copilot-commits.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "GitHub Desktop 4.0 lets\nCopilot shape your commits",
+     "body": "GitHub Desktop 4.0 gives each account its own commit identity and lets Copilot group changes into focused commits."
+    },
+    "ko": {
+     "headline": "GitHub Desktop\n4.0 Copilot 커밋",
+     "body": "GitHub Desktop 4.0에서 Copilot이 변경을 커밋으로 묶는다."
+    },
+    "ja": {
+     "headline": "GitHub Desktop\n4.0はCopilotが整理",
+     "body": "GitHub Desktop 4.0では、Copilotが変更をコミットにまとめる。"
+    },
+    "zh": {
+     "headline": "GitHub Desktop\n4.0让Copilot拆提交",
+     "body": "GitHub Desktop 4.0账户各有提交身份，Copilot可将改动分组提交。"
+    },
+    "es": {
+     "headline": "GitHub Desktop 4.0 deja que\nCopilot organice tus commits",
+     "body": "GitHub Desktop 4.0 da a cada cuenta su identidad de commit y deja que Copilot agrupe cambios en commits enfocados."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "goland-debugger-agent-skill",
+   "headline": "AI 에이전트가\nGoLand에서 디버깅",
+   "body": "GoLand 스킬로 AI 에이전트가 중단점을 걸고 실패한 Go 테스트를 살핀다.",
+   "tool": "Develop",
+   "source": "JetBrains Blog",
+   "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
+   "accent": "#2ec5c5",
+   "motif": "frame",
+   "image": "pipeline/media/goland-debugger-agent-skill.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "GoLand puts an AI agent\nat the breakpoint",
+     "body": "GoLand's debugger skill lets an AI agent set breakpoints, step through a failing Go test and inspect program state."
+    },
+    "ko": {
+     "headline": "AI 에이전트가\nGoLand에서 디버깅",
+     "body": "GoLand 스킬로 AI 에이전트가 중단점을 걸고 실패한 Go 테스트를 살핀다."
+    },
+    "ja": {
+     "headline": "AIエージェントが\nGoLandでデバッグ",
+     "body": "GoLandのスキルで、AIエージェントがブレークポイントを置き失敗したGoテストを追う。"
+    },
+    "zh": {
+     "headline": "GoLand让AI智能体\n守在断点旁",
+     "body": "GoLand调试器技能让AI智能体设置断点、单步执行失败的Go测试并检查程序状态。"
+    },
+    "es": {
+     "headline": "GoLand lleva un agente de AI\nal punto de interrupción",
+     "body": "El skill de depurador de GoLand deja que un agente de AI ponga puntos de interrupción y revise un test de Go fallido."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "ox-agents-postquantum-tls",
+   "headline": "코딩 에이전트가\n양자내성 TLS를 뺀다",
+   "body": "OX Security에선 Claude Code가 56회 중 17회 양자내성을 뺐다.",
+   "tool": "Develop",
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html",
+   "accent": "#eb367f",
+   "motif": "frame",
+   "image": "pipeline/media/ox-agents-postquantum-tls.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Coding agents quietly drop\npost-quantum TLS protection",
+     "body": "In OX Security tests, Claude Code agents asked to harden TLS dropped post-quantum key exchange in 17 of 56 runs."
+    },
+    "ko": {
+     "headline": "코딩 에이전트가\n양자내성 TLS를 뺀다",
+     "body": "OX Security에선 Claude Code가 56회 중 17회 양자내성을 뺐다."
+    },
+    "ja": {
+     "headline": "コーディングエージェントが\n耐量子TLSを外す",
+     "body": "OX Securityの試験でClaude Codeは56回中17回、耐量子鍵交換を外した。"
+    },
+    "zh": {
+     "headline": "编码智能体\n悄悄丢掉抗量子TLS",
+     "body": "OX Security测试中，Claude Code在56次中有17次去掉抗量子密钥交换。"
+    },
+    "es": {
+     "headline": "Agentes de código desactivan\nen silencio el TLS poscuántico",
+     "body": "En pruebas de OX Security, Claude Code quitó el intercambio poscuántico al reforzar TLS en 17 de 56 ejecuciones."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "develop",
+   "has_full": true
+  },
+  {
+   "id": "amazon-bee-eclipse-handson",
+   "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
+   "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다.",
+   "tool": "Gadgets",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "accent": "#2ec5c5",
+   "motif": "headset",
+   "image": "pipeline/media/amazon-bee-eclipse-handson.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Amazon's pink Bee Eclipse\nhears every conversation",
+     "body": "Amazon's credit-card-sized Bee Eclipse clips to a phone and turns the conversations it overhears into AI insights."
+    },
+    "ko": {
+     "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
+     "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다."
+    },
+    "ja": {
+     "headline": "AmazonのピンクBee\nEclipseは全会話を聞く",
+     "body": "AmazonのBee Eclipseはスマホに付き、耳にした会話をAIの洞察に変える。"
+    },
+    "zh": {
+     "headline": "Amazon粉色Bee\nEclipse会听所有对话",
+     "body": "Amazon信用卡大小的Bee Eclipse吸附在手机上，把听到的对话变成AI洞察。"
+    },
+    "es": {
+     "headline": "El Bee Eclipse rosa de Amazon\nescucha cada conversación",
+     "body": "El Bee Eclipse de Amazon, del tamaño de una tarjeta, se sujeta al móvil y convierte lo que oye en análisis con AI."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "gadgets",
+   "has_full": true
+  },
+  {
+   "id": "chamberlain-myq-optin-reversal",
+   "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
+   "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다.",
+   "tool": "Gadgets",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
+   "accent": "#0070f3",
+   "motif": "headset",
+   "image": "pipeline/media/chamberlain-myq-optin-reversal.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Chamberlain drops its claim\nto own myQ customer data",
+     "body": "Revised myQ terms say Chamberlain does not own user data and make AI training on customer videos fully opt-in."
+    },
+    "ko": {
+     "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
+     "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다."
+    },
+    "ja": {
+     "headline": "Chamberlain、\nmyQデータ所有を撤回",
+     "body": "myQ新規約でChamberlainはデータ所有を否定し、AI学習を完全オプトインにした。"
+    },
+    "zh": {
+     "headline": "Chamberlain放弃\nmyQ用户数据所有权",
+     "body": "修订后的myQ条款称Chamberlain不拥有用户数据，视频AI训练完全自愿。"
+    },
+    "es": {
+     "headline": "Chamberlain ya no reclama\nlos datos de clientes de myQ",
+     "body": "Los nuevos términos de myQ dicen que Chamberlain no posee los datos y que entrenar AI con videos será opt-in."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "gadgets",
+   "has_full": true
+  },
+  {
+   "id": "grok-bot-apple-watch-calls",
+   "headline": "Grok Bot 음성통화\nApple Watch 지원",
+   "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다.",
+   "tool": "Gadgets",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
+   "accent": "#eb367f",
+   "motif": "headset",
+   "image": "pipeline/media/grok-bot-apple-watch-calls.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Grok Bot now takes voice\ncalls on Apple Watch",
+     "body": "Grok Bot now runs on Apple Watch, with voice calls that show the bot's replies as text plus mute and end-call controls."
+    },
+    "ko": {
+     "headline": "Grok Bot 음성통화\nApple Watch 지원",
+     "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다."
+    },
+    "ja": {
+     "headline": "Grok Botが音声通話\nApple Watchに対応",
+     "body": "Apple Watch版Grok Botは音声通話に対応し、ボットの返答を文字で表示する。"
+    },
+    "zh": {
+     "headline": "Grok Bot语音通话\n登陆Apple Watch",
+     "body": "Grok Bot已登陆Apple Watch，语音通话时以文字显示回复，并可静音或挂断。"
+    },
+    "es": {
+     "headline": "Grok Bot ya atiende llamadas\nde voz en el Apple Watch",
+     "body": "Grok Bot llega al Apple Watch con llamadas de voz, respuestas en texto y opciones para silenciar o colgar."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "gadgets",
+   "has_full": true
+  },
+  {
+   "id": "matic-droid-tidy-robot",
+   "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
+   "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다.",
+   "tool": "Gadgets",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+   "accent": "#ff5a4d",
+   "motif": "headset",
+   "image": "pipeline/media/matic-droid-tidy-robot.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Matic teases a two-armed\nrobot to tidy your home",
+     "body": "Matic's child-sized Droid adds two arms to its vacuum's vision AI to tidy clutter, with a reveal set for spring 2027."
+    },
+    "ko": {
+     "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
+     "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다."
+    },
+    "ja": {
+     "headline": "Matic、家を片付ける\n両腕ロボットを予告",
+     "body": "MaticのDroidは掃除機の視覚AIに両腕を加えて片付け、2027年春に公開される。"
+    },
+    "zh": {
+     "headline": "Matic预告双臂\n家务整理机器人",
+     "body": "Matic的Droid在扫地机视觉AI上加装双臂整理杂物，将于2027年春季亮相。"
+    },
+    "es": {
+     "headline": "Matic anticipa un robot\ncon dos brazos para ordenar",
+     "body": "El Droid de Matic suma dos brazos a la visión AI de su aspiradora para ordenar y se presentará en primavera de 2027."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "gadgets",
+   "has_full": true
+  },
+  {
+   "id": "silent-speech-river-telepath",
+   "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
+   "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
+   "tool": "Gadgets",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753",
+   "accent": "#7928ca",
+   "motif": "headset",
+   "image": "pipeline/media/silent-speech-river-telepath.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Wearables race to read\nsilent speech for AI",
+     "body": "New earbuds, glasses and headphones aim to read lip, jaw and tongue movement so users can prompt AI without speaking."
+    },
+    "ko": {
+     "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
+     "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다."
+    },
+    "ja": {
+     "headline": "ウェアラブル各社、\nAI向け無声発話の読取競争",
+     "body": "新型イヤホンや眼鏡、ヘッドホンは唇や顎、舌の動きを読み、声を出さずにAIを操る狙いだ。"
+    },
+    "zh": {
+     "headline": "可穿戴设备竞相读取\nAI无声语音",
+     "body": "新款耳塞、眼镜和头戴耳机试图读取唇、下颌和舌头动作，让用户无需出声即可向AI下指令。"
+    },
+    "es": {
+     "headline": "Los wearables compiten por\nleer el habla muda para AI",
+     "body": "Nuevos auriculares, gafas y cascos buscan leer labios, mandíbula y lengua para dar órdenes a la AI sin hablar."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "gadgets",
+   "has_full": true
+  },
+  {
+   "id": "dream-cubed-minecraft-worlds",
+   "headline": "Dream-Cubed,\nMinecraft 맵 생성",
+   "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
+   "tool": "Games",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+   "accent": "#f5a623",
+   "motif": "cube",
+   "image": "pipeline/media/dream-cubed-minecraft-worlds.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Dream-Cubed builds Minecraft\nworlds block by block",
+     "body": "NYU and Sakana AI's Dream-Cubed models, trained on billions of cubes, generate editable Minecraft worlds."
+    },
+    "ko": {
+     "headline": "Dream-Cubed,\nMinecraft 맵 생성",
+     "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다."
+    },
+    "ja": {
+     "headline": "Dream-Cubed、\nMinecraft世界を生成",
+     "body": "NYUとSakana AIのDream-Cubedは、Minecraft世界を生成する。"
+    },
+    "zh": {
+     "headline": "Dream-Cubed逐块\n构建Minecraft世界",
+     "body": "NYU与Sakana AI的Dream-Cubed可生成可编辑的Minecraft世界。"
+    },
+    "es": {
+     "headline": "Dream-Cubed construye mundos de\nMinecraft bloque a bloque",
+     "body": "Dream-Cubed, de NYU y Sakana AI, entrenado con miles de millones de cubos, genera mundos editables de Minecraft."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "games",
+   "has_full": true
+  },
+  {
+   "id": "gta6-lucia-tga-speech",
+   "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
+   "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
+   "tool": "Games",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+   "accent": "#2ec5c5",
+   "motif": "cube",
+   "image": "pipeline/media/gta6-lucia-tga-speech.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "GTA 6 actor champions humans\nover AI at The Game Awards",
+     "body": "Manni L. Perez, Best Performance winner for GTA 6's Lucia, thanked real people, not just systems or AI, in her speech."
+    },
+    "ko": {
+     "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
+     "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다."
+    },
+    "ja": {
+     "headline": "GTA 6の俳優が受賞\n「AIでなく人」と訴え",
+     "body": "GTA 6でLuciaを演じたManni L. Perezは、AIでなく人に感謝した。"
+    },
+    "zh": {
+     "headline": "GTA 6演员获奖致辞\n力挺人类而非AI",
+     "body": "GTA 6中Lucia的扮演者Manni L. Perez致辞感谢真人而非AI。"
+    },
+    "es": {
+     "headline": "The Game Awards: actriz de GTA 6\ndefiende lo humano ante la IA",
+     "body": "Manni L. Perez, premiada por su Lucia de GTA 6, agradeció en su discurso a personas reales, no solo a sistemas o IA."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "games",
+   "has_full": true
+  },
+  {
+   "id": "jordan-studios-ai-value",
+   "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
+   "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
+   "tool": "Games",
+   "source": "PocketGamer.biz",
+   "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+   "accent": "#eb367f",
+   "motif": "cube",
+   "image": "pipeline/media/jordan-studios-ai-value.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Two Jordanian studios weigh\nwhere AI actually pays off",
+     "body": "At PGC Jordan, Golden Lynx and Maysalward said AI pays off only when experienced people decide which tasks it gets."
+    },
+    "ko": {
+     "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
+     "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다."
+    },
+    "ja": {
+     "headline": "ヨルダンのスタジオ二社\nAIが本当に効く場面は",
+     "body": "PGC Jordanで両スタジオは、AIは経験者が任せる作業を選んでこそ生きると語った。"
+    },
+    "zh": {
+     "headline": "两家约旦工作室\n探讨AI何处真正划算",
+     "body": "在PGC Jordan上，两家工作室称，只有让有经验的人决定AI任务，AI才划算。"
+    },
+    "es": {
+     "headline": "Dos estudios jordanos analizan\ndónde rinde de verdad la IA",
+     "body": "En PGC Jordan, Golden Lynx y Maysalward dijeron que la IA solo rinde si gente experta decide qué tareas asume."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "games",
+   "has_full": true
+  },
+  {
+   "id": "kubee-lightspeed-launch",
+   "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
+   "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다.",
+   "tool": "Games",
+   "source": "PocketGamer.biz",
+   "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+   "accent": "#7928ca",
+   "motif": "cube",
+   "image": "pipeline/media/kubee-lightspeed-launch.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "LightSpeed Studios launches\nAI game platform Kubee",
+     "body": "LightSpeed Studios launched Kubee, an AI platform where users build, publish and remix games."
+    },
+    "ko": {
+     "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
+     "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다."
+    },
+    "ja": {
+     "headline": "LightSpeedがAI\nゲーム基盤Kubee公開",
+     "body": "LightSpeed Studiosが、AIゲーム制作基盤Kubeeを公開した。"
+    },
+    "zh": {
+     "headline": "LightSpeed推出\nAI游戏平台Kubee",
+     "body": "LightSpeed Studios推出AI平台Kubee，用户可制作、发布和改编游戏。"
+    },
+    "es": {
+     "headline": "LightSpeed Studios lanza\nla plataforma de IA Kubee",
+     "body": "LightSpeed Studios lanzó Kubee, una plataforma de IA donde los usuarios crean, publican y remezclan juegos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "games",
+   "has_full": true
+  },
+  {
+   "id": "petit-planet-hanbok-npc",
+   "headline": "Petit Planet\nNPC “한복은 중국 옷”",
+   "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
+   "tool": "Games",
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
+   "accent": "#0070f3",
+   "motif": "cube",
+   "image": "pipeline/media/petit-planet-hanbok-npc.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Petit Planet AI NPC calls\nhanbok Chinese clothing",
+     "body": "HoYoverse is fixing a Petit Planet NPC that called hanbok Chinese clothing, citing an AI interpretation error."
+    },
+    "ko": {
+     "headline": "Petit Planet\nNPC “한복은 중국 옷”",
+     "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다."
+    },
+    "ja": {
+     "headline": "Petit Planet\nAI NPC「韓服は中国服」",
+     "body": "HoYoverseは、韓服を中国服と呼んだNPCをAIの解釈ミスとして修正中だ。"
+    },
+    "zh": {
+     "headline": "Petit Planet\nAI NPC称韩服为中国服饰",
+     "body": "HoYoverse称系AI解读出错，正修复将韩服称为中国服饰的NPC。"
+    },
+    "es": {
+     "headline": "Un NPC con IA de Petit Planet\nllama ropa china al hanbok",
+     "body": "HoYoverse corrige un NPC de Petit Planet que llamó ropa china al hanbok; alega un error de interpretación de la IA."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "games",
+   "has_full": true
+  },
+  {
+   "id": "bundeskartellamt-ai-shopping-agents",
+   "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
+   "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
+   "tool": "Marketing",
+   "source": "PPC Land",
+   "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/",
+   "accent": "#eb367f",
+   "motif": "frame",
+   "image": "pipeline/media/bundeskartellamt-ai-shopping-agents.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "German cartel office warns AI\nshopping agents may favor owners",
+     "body": "Germany's Bundeskartellamt finds Amazon, Microsoft and Google in nearly every layer of the AI agent technology stack."
+    },
+    "ko": {
+     "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
+     "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다."
+    },
+    "ja": {
+     "headline": "独カルテル庁、AIの買い物\nエージェントの自社優遇を警告",
+     "body": "独当局は、Amazon・Microsoft・GoogleがAI基盤のほぼ全層にいるとみる。"
+    },
+    "zh": {
+     "headline": "德国反垄断机构警告\nAI购物代理或偏袒运营方",
+     "body": "德国卡特尔局发现，Amazon、Microsoft和Google几乎遍布AI代理技术栈。"
+    },
+    "es": {
+     "headline": "Alemania avisa: la IA de compras\npodría favorecer a sus dueños",
+     "body": "El Bundeskartellamt alemán sitúa a Amazon, Microsoft y Google en casi todas las capas de los agentes de IA."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "marketing",
+   "has_full": true
+  },
+  {
+   "id": "chatgpt-ads-business-agent-links",
+   "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
+   "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다.",
+   "tool": "Marketing",
+   "source": "Search Engine Roundtable",
+   "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+   "accent": "#0070f3",
+   "motif": "frame",
+   "image": "pipeline/media/chatgpt-ads-business-agent-links.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "ChatGPT Ads adds Business Agent\nlinks before Max CPC retires",
+     "body": "OpenAI told advertisers ChatGPT Ads gets shareable Business Agent links, a new agent ad layout and product feed setup."
+    },
+    "ko": {
+     "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
+     "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다."
+    },
+    "ja": {
+     "headline": "Max CPC終了を前に\nChatGPT広告に新機能",
+     "body": "OpenAIはChatGPT広告にエージェントのリンク共有や新レイアウトなどを加える。"
+    },
+    "zh": {
+     "headline": "Max CPC退役前夕\nChatGPT广告增代理链接",
+     "body": "OpenAI告知广告主，ChatGPT广告新增代理链接分享、新版式与商品信息流设置。"
+    },
+    "es": {
+     "headline": "ChatGPT Ads suma enlaces de\nBusiness Agent y retira Max CPC",
+     "body": "OpenAI informó que ChatGPT Ads suma enlaces de Business Agent, un nuevo diseño de anuncio y configuración de feeds."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "marketing",
+   "has_full": true
+  },
+  {
+   "id": "idomoo-samsung-ai-video-ads",
+   "headline": "Idomoo·Samsung\nAI-made CTV 광고",
+   "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
+   "tool": "Marketing",
+   "source": "AdExchanger",
+   "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+   "accent": "#2ec5c5",
+   "motif": "frame",
+   "image": "pipeline/media/idomoo-samsung-ai-video-ads.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Idomoo and Samsung bet on\nAI-made video ads for CTV",
+     "body": "Idomoo and Samsung pitch AI-generated video ads to cut the costly production that keeps brands off CTV and DOOH."
+    },
+    "ko": {
+     "headline": "Idomoo·Samsung\nAI-made CTV 광고",
+     "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다."
+    },
+    "ja": {
+     "headline": "IdomooとSamsung\nCTVにAI-made広告",
+     "body": "IdomooとSamsungは、AI-generated広告でCTVの制作費を抑える。"
+    },
+    "zh": {
+     "headline": "Idomoo与Samsung\nAI-made CTV广告",
+     "body": "Idomoo与Samsung推AI-generated广告，降低CTV与DOOH制作成本。"
+    },
+    "es": {
+     "headline": "Idomoo y Samsung apuestan por\nanuncios AI-made para CTV",
+     "body": "Idomoo y Samsung proponen anuncios AI-generated para abaratar la producción que aleja a las marcas de CTV y DOOH."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "marketing",
+   "has_full": true
+  },
+  {
+   "id": "marketing-gemini-sponsor-disclosure",
+   "headline": "Gemini 3.8\nFlash, 협찬 미표시",
+   "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다.",
+   "tool": "Marketing",
+   "source": "PPC Land",
+   "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/",
+   "accent": "#ff8a3d",
+   "motif": "frame",
+   "image": "pipeline/media/marketing-gemini-sponsor-disclosure.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Gemini 3.8 Flash left sponsors\nundisclosed in EU shopping test",
+     "body": "An EU-commissioned study found Gemini 3.8 Flash pushed sponsored items without disclosure in 95.8% of shopping tests."
+    },
+    "ko": {
+     "headline": "Gemini 3.8\nFlash, 협찬 미표시",
+     "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다."
+    },
+    "ja": {
+     "headline": "EU調査でGemini\n3.8 Flashが協賛秘匿",
+     "body": "Gemini 3.8 Flashは、EU調査の買い物テスト95.8%で協賛を伏せた。"
+    },
+    "zh": {
+     "headline": "EU购物测试中Gemini\n3.8 Flash隐瞒赞助",
+     "body": "EU委托研究发现，Gemini 3.8 Flash在95.8%的购物测试中未披露赞助。"
+    },
+    "es": {
+     "headline": "Gemini 3.8 Flash no reveló\npatrocinios en un test de la UE",
+     "body": "Según un estudio de la UE, Gemini 3.8 Flash ocultó el patrocinio en el 95.8% de las pruebas de compra."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "marketing",
+   "has_full": true
+  },
+  {
+   "id": "meta-muse-smb-australia",
+   "headline": "Meta의 소상공인용\nMuse, 호주 출시",
+   "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
+   "tool": "Marketing",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "accent": "#7928ca",
+   "motif": "frame",
+   "image": "pipeline/media/meta-muse-smb-australia.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Meta's Muse for Small Business\narrives in Australia",
+     "body": "Muse for Small Business connects Instagram, Pages and Meta ad accounts so Australian owners can ask which ads deliver."
+    },
+    "ko": {
+     "headline": "Meta의 소상공인용\nMuse, 호주 출시",
+     "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다."
+    },
+    "ja": {
+     "headline": "Meta、小規模事業者向け\nMuseを豪州で提供開始",
+     "body": "豪州の事業者はInstagramや広告アカウントをMuseに連携し、効く広告を聞ける。"
+    },
+    "zh": {
+     "headline": "Meta小企业版Muse\n登陆澳大利亚",
+     "body": "澳大利亚商家借Muse连接Instagram、主页和Meta广告账户，询问哪些广告有效。"
+    },
+    "es": {
+     "headline": "Muse for Small Business de Meta\nllega a Australia",
+     "body": "En Australia, Muse for Small Business une Instagram, Pages y cuentas de anuncios de Meta para ver qué anuncio rinde."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "marketing",
+   "has_full": true
+  },
+  {
+   "id": "aventusoft-hemotag-clearance",
+   "headline": "Aventusoft 심부전\n경고 AI, FDA 허가",
+   "body": "Hemotag Vitals는 심부전 악화를 수 시간~수 주 앞서 잡아낸다.",
+   "tool": "Medicine",
+   "source": "Cardiovascular Business",
+   "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals",
+   "accent": "#7928ca",
+   "motif": "sphere",
+   "image": "pipeline/media/aventusoft-hemotag-clearance.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "FDA clears Aventusoft AI for\nheart failure warning signs",
+     "body": "Hemotag Vitals measures cardiac timing intervals to flag heart-failure decline hours to weeks before an event."
+    },
+    "ko": {
+     "headline": "Aventusoft 심부전\n경고 AI, FDA 허가",
+     "body": "Hemotag Vitals는 심부전 악화를 수 시간~수 주 앞서 잡아낸다."
+    },
+    "ja": {
+     "headline": "Aventusoftの\n心不全予兆AI、FDA承認",
+     "body": "Hemotag Vitalsは心臓の時間間隔から心不全の悪化を数時間～数週間前に捉える。"
+    },
+    "zh": {
+     "headline": "Aventusoft心衰预警\nAI获FDA批准",
+     "body": "Hemotag Vitals通过测量心脏时间间期，在事件发生前数小时至数周提示心衰恶化。"
+    },
+    "es": {
+     "headline": "FDA autoriza AI de Aventusoft\npara señales de fallo cardíaco",
+     "body": "Hemotag Vitals mide intervalos cardíacos y avisa del deterioro cardíaco horas o semanas antes de un evento."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "medicine",
+   "has_full": true
+  },
+  {
+   "id": "bpeasy-colonoscopy-ai-rct",
+   "headline": "AI 대변 사진 앱\n대장내시경 장 정결 개선",
+   "body": "500명 시험에서 BPEasy는 장 정결 90.0%로 대조군 82.4%를 넘었다.",
+   "tool": "Medicine",
+   "source": "npj Digital Medicine",
+   "url": "https://www.nature.com/articles/s41746-026-03552-y",
+   "accent": "#eb367f",
+   "motif": "sphere",
+   "image": "pipeline/media/bpeasy-colonoscopy-ai-rct.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "AI stool-photo app improves\ncolonoscopy bowel prep",
+     "body": "In a 500-patient trial, the BPEasy app raised adequate bowel preparation to 90.0% versus 82.4% and was cost-saving."
+    },
+    "ko": {
+     "headline": "AI 대변 사진 앱\n대장내시경 장 정결 개선",
+     "body": "500명 시험에서 BPEasy는 장 정결 90.0%로 대조군 82.4%를 넘었다."
+    },
+    "ja": {
+     "headline": "AI便写真アプリで\n大腸内視鏡の前処置改善",
+     "body": "500人の試験でBPEasyは適切な腸管洗浄を90.0%に高め、対照は82.4%だった。"
+    },
+    "zh": {
+     "headline": "AI粪便拍照应用\n改善肠镜肠道准备",
+     "body": "在500名患者试验中，BPEasy将充分肠道准备率提至90.0%，对照组为82.4%。"
+    },
+    "es": {
+     "headline": "App de AI con fotos de heces\nmejora la preparación intestinal",
+     "body": "En un ensayo con 500 pacientes, la app BPEasy elevó la preparación adecuada al 90.0% frente al 82.4% y ahorró costos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "medicine",
+   "has_full": true
+  },
+  {
+   "id": "fda-sepsis-ai-classii",
+   "headline": "FDA, 패혈증 AI를\n클래스 II로 분류",
+   "body": "패혈증 예측 소프트웨어가 특별 통제 대상이 되면서 510(k) 경로가 열렸다.",
+   "tool": "Medicine",
+   "source": "Federal Register (FDA)",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+   "accent": "#0070f3",
+   "motif": "sphere",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "FDA makes sepsis AI software\na class II device type",
+     "body": "A final order places sepsis prediction software under special controls, opening the 510(k) route for future tools."
+    },
+    "ko": {
+     "headline": "FDA, 패혈증 AI를\n클래스 II로 분류",
+     "body": "패혈증 예측 소프트웨어가 특별 통제 대상이 되면서 510(k) 경로가 열렸다."
+    },
+    "ja": {
+     "headline": "FDA、敗血症AIを\nクラスIIに分類",
+     "body": "最終命令で敗血症予測ソフトが特別管理の対象となり、510(k)の道が開かれた。"
+    },
+    "zh": {
+     "headline": "FDA将脓毒症AI软件\n列为II类器械",
+     "body": "一项最终命令将脓毒症预测软件纳入特殊控制，为后续工具打开510(k)通道。"
+    },
+    "es": {
+     "headline": "La FDA clasifica el software\nde sepsis con AI como clase II",
+     "body": "Una orden final somete a controles especiales el software predictivo de sepsis y abre la vía 510(k) a nuevos equipos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "medicine",
+   "has_full": true
+  },
+  {
+   "id": "labcorp-chatgpt-results",
+   "headline": "Labcorp·OpenAI\n검사 결과 ChatGPT로",
+   "body": "Labcorp 결과를 ChatGPT Health에 연결해 AI에게 물어볼 수 있다.",
+   "tool": "Medicine",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
+   "accent": "#f5a623",
+   "motif": "sphere",
+   "image": "pipeline/media/labcorp-chatgpt-results.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Labcorp partners with OpenAI\nto put test results in ChatGPT",
+     "body": "Labcorp users can connect their lab results to ChatGPT's Health service and ask the AI about recent tests."
+    },
+    "ko": {
+     "headline": "Labcorp·OpenAI\n검사 결과 ChatGPT로",
+     "body": "Labcorp 결과를 ChatGPT Health에 연결해 AI에게 물어볼 수 있다."
+    },
+    "ja": {
+     "headline": "LabcorpとOpenAI\n検査結果をChatGPTに",
+     "body": "Labcorpの利用者は検査結果をChatGPTのHealthにつなぎ、AIに質問できる。"
+    },
+    "zh": {
+     "headline": "Labcorp与OpenAI\n检验结果接入ChatGPT",
+     "body": "Labcorp用户可将检验结果接入ChatGPT的Health服务，并就近期检测询问AI。"
+    },
+    "es": {
+     "headline": "Labcorp se alía con OpenAI\npara llevar análisis a ChatGPT",
+     "body": "Los usuarios de Labcorp pueden llevar sus resultados a Health de ChatGPT y consultar a la AI sobre pruebas recientes."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "medicine",
+   "has_full": true
+  },
+  {
+   "id": "mhra-pccp-ai-consultation",
+   "headline": "MHRA, 소프트웨어·AI\n기기 규정 의견 수렴",
+   "body": "UK 규제기관 지침 초안에 따라 AI 기기 제조사는 향후 변경을 미리 합의한다.",
+   "tool": "Medicine",
+   "source": "GOV.UK (MHRA)",
+   "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "accent": "#00897b",
+   "motif": "sphere",
+   "image": "pipeline/media/mhra-pccp-ai-consultation.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "MHRA opens consultation on\nsoftware and AI device rules",
+     "body": "The UK regulator's draft change control plan guidance lets AI device makers agree planned future changes in advance."
+    },
+    "ko": {
+     "headline": "MHRA, 소프트웨어·AI\n기기 규정 의견 수렴",
+     "body": "UK 규제기관 지침 초안에 따라 AI 기기 제조사는 향후 변경을 미리 합의한다."
+    },
+    "ja": {
+     "headline": "MHRA、ソフトと\nAI機器規則で意見募集",
+     "body": "UKの規制当局による指針案で、AI機器メーカーは計画した将来の変更を事前に合意できる。"
+    },
+    "zh": {
+     "headline": "MHRA就软件和\nAI器械规则征求意见",
+     "body": "UK监管机构的变更控制计划指南草案，允许AI器械厂商提前商定未来计划内的变更。"
+    },
+    "es": {
+     "headline": "La MHRA consulta reglas para\nsoftware y dispositivos con AI",
+     "body": "El regulador del UK propone que los fabricantes de dispositivos con AI pacten por adelantado sus cambios futuros."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "medicine",
+   "has_full": true
+  },
+  {
+   "id": "indiewire-americans-ai-arts-survey",
+   "headline": "미국인 과반,\n예술 속 AI에 부정적",
+   "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다.",
+   "tool": "Movies",
+   "source": "IndieWire",
+   "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+   "accent": "#eb367f",
+   "motif": "frame",
+   "image": "pipeline/media/indiewire-americans-ai-arts-survey.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Most Americans view AI\nin the arts negatively",
+     "body": "A survey finds 52% of Americans negative on AI in the arts, while about four in ten fear major harm to humans."
+    },
+    "ko": {
+     "headline": "미국인 과반,\n예술 속 AI에 부정적",
+     "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다."
+    },
+    "ja": {
+     "headline": "米国人の多数が\n芸術のAIに否定的",
+     "body": "調査で米国人の52%が芸術分野のAIに否定的で、約四割は人類への大きな害を懸念する。"
+    },
+    "zh": {
+     "headline": "多数美国人\n对艺术中的AI持负面看法",
+     "body": "调查显示52%的美国人对艺术领域的AI持负面看法，约四成担心其严重危害人类。"
+    },
+    "es": {
+     "headline": "La mayoría de estadounidenses\nve con malos ojos la IA en arte",
+     "body": "El 52% de los estadounidenses ve mal la IA en las artes y unos cuatro de cada diez temen un gran daño a los humanos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "movies",
+   "has_full": true
+  },
+  {
+   "id": "mifa-annecy-ai-thinktank-report",
+   "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
+   "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다.",
+   "tool": "Movies",
+   "source": "Animation World Network",
+   "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
+   "accent": "#7928ca",
+   "motif": "frame",
+   "image": "pipeline/media/mifa-annecy-ai-thinktank-report.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Annecy's Mifa maps AI\nin European animation",
+     "body": "Mifa's 49 professionals from 22 countries weighed AI costs and contracts, the first step to a European white paper."
+    },
+    "ko": {
+     "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
+     "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다."
+    },
+    "ja": {
+     "headline": "AnnecyのMifa、\n欧州アニメのAIを俯瞰",
+     "body": "Mifaで22か国の専門家49人がAIのコストと契約を議論し、欧州白書への第一歩とした。"
+    },
+    "zh": {
+     "headline": "Annecy的Mifa\n梳理欧洲动画中的AI",
+     "body": "Mifa汇集22国的49名专业人士讨论AI成本与合同，迈出欧洲白皮书的第一步。"
+    },
+    "es": {
+     "headline": "Mifa, de Annecy, analiza la IA\nen la animación europea",
+     "body": "En Mifa, 49 profesionales de 22 países debatieron costes y contratos de IA, primer paso hacia un libro blanco europeo."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "movies",
+   "has_full": true
+  },
+  {
+   "id": "ranabaali-hybrid-ai-vfx",
+   "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
+   "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다.",
+   "tool": "Movies",
+   "source": "Animation World Network",
+   "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+   "accent": "#0070f3",
+   "motif": "frame",
+   "image": "pipeline/media/ranabaali-hybrid-ai-vfx.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Ranabaali's hybrid AI VFX\nfrom a new Hyderabad studio",
+     "body": "A new Hyderabad studio delivered 800+ shots for the period drama Ranabaali, 15 made fully with generative tools."
+    },
+    "ko": {
+     "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
+     "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다."
+    },
+    "ja": {
+     "headline": "Hyderabad新興社の\nハイブリッドAI VFX",
+     "body": "時代劇Ranabaaliの800超のショットのうち15は生成ツールだけで作られた。"
+    },
+    "zh": {
+     "headline": "Hyderabad新工作室\n打造混合AI VFX",
+     "body": "时代剧Ranabaali的800多个镜头中，有15个完全由生成式工具制作。"
+    },
+    "es": {
+     "headline": "Los VFX híbridos con IA de\nRanabaali, hechos en Hyderabad",
+     "body": "Un nuevo estudio de Hyderabad entregó 800+ tomas para Ranabaali; 15 se hicieron solo con herramientas generativas."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "movies",
+   "has_full": true
+  },
+  {
+   "id": "renderman28-gpu-ai-denoiser",
+   "headline": "RenderMan 28,\nAI 디노이저 GPU로",
+   "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다.",
+   "tool": "Movies",
+   "source": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+   "accent": "#f5a623",
+   "motif": "frame",
+   "image": "pipeline/media/renderman28-gpu-ai-denoiser.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "RenderMan 28 puts its AI\ndenoiser on the GPU",
+     "body": "Pixar's RenderMan 28 runs its AI denoiser, trained on studio production data, interactively on the GPU."
+    },
+    "ko": {
+     "headline": "RenderMan 28,\nAI 디노이저 GPU로",
+     "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다."
+    },
+    "ja": {
+     "headline": "RenderMan 28が\nAIデノイザーをGPUへ",
+     "body": "RenderMan 28は制作データで学習したAIデノイザーをGPUで対話的に動かす。"
+    },
+    "zh": {
+     "headline": "RenderMan 28把\nAI降噪器搬上GPU",
+     "body": "Pixar的RenderMan 28让基于制片数据训练的AI降噪器在GPU上交互运行。"
+    },
+    "es": {
+     "headline": "RenderMan 28 lleva su\ndenoiser de IA a la GPU",
+     "body": "RenderMan 28 de Pixar ejecuta en la GPU, de forma interactiva, su denoiser de IA entrenado con datos de producción."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "movies",
+   "has_full": true
+  },
+  {
+   "id": "thr-doc-roundtable-ai-truth",
+   "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
+   "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
+   "tool": "Movies",
+   "source": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
+   "accent": "#2ec5c5",
+   "motif": "frame",
+   "image": "pipeline/media/thr-doc-roundtable-ai-truth.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Documentary directors weigh\ntruth in the age of AI",
+     "body": "In THR's roundtable, Oppenheim, Gibney, DuVernay and other doc directors debate AI-manipulated imagery in nonfiction."
+    },
+    "ko": {
+     "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
+     "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다."
+    },
+    "ja": {
+     "headline": "ドキュメンタリー監督が\nAI時代の真実を問う",
+     "body": "THR座談会でDuVernayらがAI操作（AI-manipulated）映像を論じた。"
+    },
+    "zh": {
+     "headline": "纪录片导演们\n探讨AI时代的真相",
+     "body": "THR圆桌上，DuVernay等导演探讨AI篡改（AI-manipulated）的影像。"
+    },
+    "es": {
+     "headline": "Documentalistas sopesan la\nverdad en la era de la IA",
+     "body": "En la mesa redonda de THR, Oppenheim, Gibney y DuVernay debaten las imágenes manipuladas con IA (AI-manipulated)."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "movies",
+   "has_full": true
+  },
+  {
+   "id": "dreamtonics-instrumentx-strings2",
+   "headline": "Instrument X에\nDreamtonics 현악",
+   "body": "Instrument X 첫 확장팩에 연주자로 학습한 바이올린·비올라·첼로가 담겼다.",
+   "tool": "Music",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2",
+   "accent": "#ff2d55",
+   "motif": "sphere",
+   "image": "pipeline/media/dreamtonics-instrumentx-strings2.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Dreamtonics adds neural solo\nstrings to Instrument X",
+     "body": "Instrument X's first expansion adds solo violin, viola and cello models trained on live players instead of samples."
+    },
+    "ko": {
+     "headline": "Instrument X에\nDreamtonics 현악",
+     "body": "Instrument X 첫 확장팩에 연주자로 학습한 바이올린·비올라·첼로가 담겼다."
+    },
+    "ja": {
+     "headline": "Instrument Xに\nDreamtonics弦楽",
+     "body": "Instrument X初の拡張は演奏者から学んだヴァイオリン・ヴィオラ・チェロだ。"
+    },
+    "zh": {
+     "headline": "Instrument X新增\nDreamtonics弦乐",
+     "body": "Instrument X首个扩展包加入以真人演奏而非采样训练的小提琴、中提琴和大提琴。"
+    },
+    "es": {
+     "headline": "Dreamtonics añade a Instrument X\ncuerdas solistas neuronales",
+     "body": "La primera expansión de Instrument X suma violín, viola y chelo solistas entrenados con músicos reales, no muestras."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "music",
+   "has_full": true
+  },
+  {
+   "id": "elevenlabs-impact-album-vol1",
+   "headline": "ElevenLabs 앨범,\nAI-restored 음성",
+   "body": "목소리를 잃은 일곱 명의 Impact Album, Volume 1이 공개됐다.",
+   "tool": "Music",
+   "source": "ElevenLabs",
+   "url": "https://elevenlabs.io/blog/impact-album",
+   "accent": "#0070f3",
+   "motif": "sphere",
+   "image": "pipeline/media/elevenlabs-impact-album-vol1.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "ElevenLabs releases an album\nsung with AI-restored voices",
+     "body": "Seven artists who lost or never had their voices sing on Impact Album, Volume 1, now out on ElevenMusic."
+    },
+    "ko": {
+     "headline": "ElevenLabs 앨범,\nAI-restored 음성",
+     "body": "목소리를 잃은 일곱 명의 Impact Album, Volume 1이 공개됐다."
+    },
+    "ja": {
+     "headline": "AI-restored歌声の\nElevenLabsアルバム",
+     "body": "声なき七人のImpact Album, Volume 1がElevenMusicで出た。"
+    },
+    "zh": {
+     "headline": "ElevenLabs发专辑\n以AI-restored歌声",
+     "body": "七位失声艺人的Impact Album, Volume 1登陆ElevenMusic。"
+    },
+    "es": {
+     "headline": "ElevenLabs lanza un álbum\ncantado con voces AI-restored",
+     "body": "Siete artistas que perdieron la voz o nunca la tuvieron cantan en Impact Album, Volume 1, disponible en ElevenMusic."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "music",
+   "has_full": true
+  },
+  {
+   "id": "mnemotif-reaper-melody-agent",
+   "headline": "곡의 선율 주제를\n기억하는 DAW 에이전트",
+   "body": "REAPER용 Mnemotif는 주제 기억으로 모티프를 재사용·변주·대비한다.",
+   "tool": "Music",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09442",
+   "accent": "#2ec5c5",
+   "motif": "sphere",
+   "image": "pipeline/media/mnemotif-reaper-melody-agent.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "A DAW agent that remembers\na song's melodic themes",
+     "body": "Mnemotif, a REAPER agent, uses a piece's thematic memory to reuse, vary and contrast motifs beyond just executing edits."
+    },
+    "ko": {
+     "headline": "곡의 선율 주제를\n기억하는 DAW 에이전트",
+     "body": "REAPER용 Mnemotif는 주제 기억으로 모티프를 재사용·변주·대비한다."
+    },
+    "ja": {
+     "headline": "曲の旋律テーマを\n覚えるDAWエージェント",
+     "body": "REAPER用エージェントMnemotifは主題記憶でモチーフを再利用・変奏・対比する。"
+    },
+    "zh": {
+     "headline": "能记住歌曲旋律主题的\nDAW智能体",
+     "body": "REAPER智能体Mnemotif借助乐曲主题记忆，对动机进行复用、变奏与对比。"
+    },
+    "es": {
+     "headline": "Un agente de DAW que recuerda\ntemas melódicos de una canción",
+     "body": "Mnemotif, un agente para REAPER, usa la memoria temática de una pieza para reutilizar, variar y contrastar motivos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "music",
+   "has_full": true
+  },
+  {
+   "id": "music-indie-labels-ai-licensing",
+   "headline": "인디 레이블,\nAI 음악 라이선스 제동",
+   "body": "메이저가 Suno·ElevenLabs와 손잡자 인디는 따로 AI 협상에 나섰다.",
+   "tool": "Music",
+   "source": "MusicTech",
+   "url": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+   "accent": "#f5a623",
+   "motif": "sphere",
+   "image": "pipeline/media/music-indie-labels-ai-licensing.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Indie labels push back\non AI music licensing",
+     "body": "As majors sign with Suno and ElevenLabs, indie labels say they are negotiating AI licensing on their own terms."
+    },
+    "ko": {
+     "headline": "인디 레이블,\nAI 음악 라이선스 제동",
+     "body": "메이저가 Suno·ElevenLabs와 손잡자 인디는 따로 AI 협상에 나섰다."
+    },
+    "ja": {
+     "headline": "インディーレーベルが\nAI音楽ライセンスに反発",
+     "body": "メジャーがSunoやElevenLabsと組む中、インディーは独自条件でAI交渉に臨む。"
+    },
+    "zh": {
+     "headline": "独立厂牌\n在AI音乐授权上回击",
+     "body": "在大厂牌与Suno和ElevenLabs签约之际，独立厂牌称正按自身条件谈判AI授权。"
+    },
+    "es": {
+     "headline": "Sellos independientes frenan\nlas licencias musicales de AI",
+     "body": "Mientras las grandes firman con Suno y ElevenLabs, los sellos indie negocian licencias de AI en sus propios términos."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "music",
+   "has_full": true
+  },
+  {
+   "id": "suno-bond-capital-subpoena",
+   "headline": "Bond Capital,\nUMG v. Suno 선방",
+   "body": "판사는 Bond 내부 의견은 무관하다면서 Suno 회의·통화 기록은 내라고 했다.",
+   "tool": "Music",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/",
+   "accent": "#7928ca",
+   "motif": "sphere",
+   "image": "pipeline/media/suno-bond-capital-subpoena.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Bond Capital scores partial\nwin in UMG v. Suno subpoena",
+     "body": "A judge found Bond's internal opinions irrelevant but ordered notes of its meetings and calls with Suno handed over."
+    },
+    "ko": {
+     "headline": "Bond Capital,\nUMG v. Suno 선방",
+     "body": "판사는 Bond 내부 의견은 무관하다면서 Suno 회의·통화 기록은 내라고 했다."
+    },
+    "ja": {
+     "headline": "Bond Capitalが\nUMG v. Sunoで善戦",
+     "body": "判事はBondの内部見解を無関係としつつ、Sunoとの会合・通話記録の提出を命じた。"
+    },
+    "zh": {
+     "headline": "Bond Capital\n在UMG v. Suno小胜",
+     "body": "法官认定Bond的内部意见无关，但命其交出与Suno会面和通话的记录。"
+    },
+    "es": {
+     "headline": "Bond Capital gana en parte\nla citación de UMG v. Suno",
+     "body": "Un juez descartó las opiniones internas de Bond, pero ordenó entregar notas de reuniones y llamadas con Suno."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "music",
+   "has_full": true
+  },
+  {
+   "id": "claim-act-ai-agent-liability",
+   "headline": "CLAIM Act, 자율\nAI 에이전트 책임 묻는다",
+   "body": "양원 공동 법안은 자율 AI 에이전트 피해자가 개발사에 배상을 청구할 길을 연다.",
+   "tool": "Politics",
+   "source": "Rep. Becca Balint (house.gov)",
+   "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
+   "accent": "#0070f3",
+   "motif": "cube",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "CLAIM Act targets liability\nfor autonomous AI agents",
+     "body": "A bicameral bill would let people harmed by autonomous AI agents seek recovery from the developers behind them."
+    },
+    "ko": {
+     "headline": "CLAIM Act, 자율\nAI 에이전트 책임 묻는다",
+     "body": "양원 공동 법안은 자율 AI 에이전트 피해자가 개발사에 배상을 청구할 길을 연다."
+    },
+    "ja": {
+     "headline": "CLAIM Act、自律型\nAIエージェントの責任問う",
+     "body": "上下両院の法案は、自律型AIエージェントの被害者が開発者に賠償を求められるようにする。"
+    },
+    "zh": {
+     "headline": "CLAIM Act拟追究\n自主AI智能体责任",
+     "body": "这项两院法案将允许受自主AI智能体伤害的人向其背后的开发者寻求赔偿。"
+    },
+    "es": {
+     "headline": "CLAIM Act: responsabilidad\npor agentes de AI autónomos",
+     "body": "Un proyecto bicameral permitiría a los perjudicados por agentes de AI autónomos reclamar a sus desarrolladores."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "politics",
+   "has_full": true
+  },
+  {
+   "id": "delhi-hc-judge-ai-prompt-order",
+   "headline": "델리 고법, 판사 명령문\nAI 의심 문구 조사",
+   "body": "델리 고법은 명령문 속 미완성 문구를 이유로 재판을 멈추고 밀봉 의견서를 요구했다.",
+   "tool": "Politics",
+   "source": "Bar & Bench",
+   "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
+   "accent": "#3b6bff",
+   "motif": "cube",
+   "image": "pipeline/media/delhi-hc-judge-ai-prompt-order.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Delhi High Court probes\nsuspected AI text in order",
+     "body": "The Delhi High Court stayed a trial and sought a judge's sealed comments over an unfinished placeholder in his order."
+    },
+    "ko": {
+     "headline": "델리 고법, 판사 명령문\nAI 의심 문구 조사",
+     "body": "델리 고법은 명령문 속 미완성 문구를 이유로 재판을 멈추고 밀봉 의견서를 요구했다."
+    },
+    "ja": {
+     "headline": "デリー高裁、判事の命令に\nAI生成疑いを調査",
+     "body": "デリー高裁は命令文の未完成箇所を受け、審理を停止し判事に封緘での意見提出を求めた。"
+    },
+    "zh": {
+     "headline": "德里高院调查法官裁令\n疑含AI生成文本",
+     "body": "德里高等法院因法官裁令中留有未完成占位文字，暂停审理并要求其密封提交意见。"
+    },
+    "es": {
+     "headline": "Tribunal Superior de Delhi\ninvestiga texto de AI en un auto",
+     "body": "El Tribunal Superior de Delhi frenó un juicio y pidió al juez comentarios sellados por un texto inacabado en su auto."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "politics",
+   "has_full": true
+  },
+  {
+   "id": "eu-ai-office-manipulation-report",
+   "headline": "EU 보고서, 모델의\n사람 조작 가능성 시험",
+   "body": "EU는 조작 10종으로 GPT-6·Sonnet 5.5·Gemini 3.8 시험했다.",
+   "tool": "Politics",
+   "source": "European Commission AI Office (digital-strategy)",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+   "accent": "#2ec5c5",
+   "motif": "cube",
+   "image": "pipeline/media/eu-ai-office-manipulation-report.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "EU report tests how models\ncan manipulate people",
+     "body": "A Commission report maps 10 manipulation scenarios and tests GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash."
+    },
+    "ko": {
+     "headline": "EU 보고서, 모델의\n사람 조작 가능성 시험",
+     "body": "EU는 조작 10종으로 GPT-6·Sonnet 5.5·Gemini 3.8 시험했다."
+    },
+    "ja": {
+     "headline": "EU報告書、モデルが\n人を操作できるか検証",
+     "body": "EUは操作10場面でGPT-6・Sonnet 5.5・Gemini 3.8を検証した。"
+    },
+    "zh": {
+     "headline": "EU报告检验AI模型\n如何操纵人类",
+     "body": "EU报告以10种操纵情景测试GPT-6、Sonnet 5.5和Gemini 3.8。"
+    },
+    "es": {
+     "headline": "La EU evalúa cómo los modelos\npueden manipular a las personas",
+     "body": "Un informe de la Comisión fija 10 escenarios de manipulación y prueba GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "politics",
+   "has_full": true
+  },
+  {
+   "id": "spanberger-virginia-ai-emergency",
+   "headline": "버지니아 주지사,\n위험 AI 억제 권한 추진",
+   "body": "스팬버거 법안 패키지는 비상시 위험한 AI 모델의 컴퓨팅을 제한할 권한을 담았다.",
+   "tool": "Politics",
+   "source": "Virginia Mercury",
+   "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+   "accent": "#eb367f",
+   "motif": "cube",
+   "image": "pipeline/media/spanberger-virginia-ai-emergency.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Virginia governor seeks power\nto curb dangerous AI models",
+     "body": "Spanberger's package would let Virginia restrict compute for dangerous AI models in a declared emergency."
+    },
+    "ko": {
+     "headline": "버지니아 주지사,\n위험 AI 억제 권한 추진",
+     "body": "스팬버거 법안 패키지는 비상시 위험한 AI 모델의 컴퓨팅을 제한할 권한을 담았다."
+    },
+    "ja": {
+     "headline": "バージニア州知事、\n危険AI抑える権限求める",
+     "body": "スパンバーガー氏の法案は、緊急事態時に危険なAIモデルの計算資源を制限可能にする。"
+    },
+    "zh": {
+     "headline": "弗吉尼亚州长寻求权力\n遏制危险AI模型",
+     "body": "斯潘伯格的法案将允许弗吉尼亚在宣布紧急状态时限制危险AI模型的算力。"
+    },
+    "es": {
+     "headline": "Gobernadora de Virginia pide\npoder para frenar AI peligrosa",
+     "body": "El plan de Spanberger permitiría a Virginia limitar el cómputo de modelos de AI peligrosos en una emergencia declarada."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "politics",
+   "has_full": true
+  },
+  {
+   "id": "trace-act-open-model-registry",
+   "headline": "TRACE Act, 외국\nAI 모델 내려받기 등록",
+   "body": "Hugging Face·GitHub는 적성국 AI 모델 이용자를 등록해야 한다.",
+   "tool": "Politics",
+   "source": "Rep. Josh Gottheimer (house.gov)",
+   "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+   "accent": "#7928ca",
+   "motif": "cube",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "TRACE Act would register\nforeign AI model downloads",
+     "body": "Hugging Face and GitHub would register uploaders and downloaders of powerful AI models from foreign adversaries."
+    },
+    "ko": {
+     "headline": "TRACE Act, 외국\nAI 모델 내려받기 등록",
+     "body": "Hugging Face·GitHub는 적성국 AI 모델 이용자를 등록해야 한다."
+    },
+    "ja": {
+     "headline": "TRACE Act、外国製\nAIモデル取得者を登録",
+     "body": "Hugging FaceやGitHubは、敵対国のAIモデルの投稿者と取得者を登録する。"
+    },
+    "zh": {
+     "headline": "TRACE Act拟登记\n外国AI模型下载者",
+     "body": "法案要求Hugging Face和GitHub登记来自敌对国家的AI模型的上传者与下载者。"
+    },
+    "es": {
+     "headline": "TRACE Act registraría descargas\nde modelos de AI extranjeros",
+     "body": "Hugging Face y GitHub registrarían a quienes suban o descarguen potentes modelos de AI de adversarios extranjeros."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "politics",
+   "has_full": true
+  },
+  {
+   "id": "cornell-orbit-construction",
+   "headline": "위성 AI가 공사를 찾고\n완공을 예측한다",
+   "body": "Cornell 모델은 신축을 90% 넘는 정밀도로 찾고 완공을 3일 오차로 맞힌다.",
+   "tool": "Science",
+   "source": "Tech Xplore",
+   "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
+   "accent": "#f5a623",
+   "motif": "sphere",
+   "image": "pipeline/media/cornell-orbit-construction.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Satellite AI spots construction\nand predicts its finish",
+     "body": "A Cornell model spots new construction from orbit at over 90% precision and dates completion with a 3-day median error."
+    },
+    "ko": {
+     "headline": "위성 AI가 공사를 찾고\n완공을 예측한다",
+     "body": "Cornell 모델은 신축을 90% 넘는 정밀도로 찾고 완공을 3일 오차로 맞힌다."
+    },
+    "ja": {
+     "headline": "衛星AIが工事を見つけ\n完成時期も予測",
+     "body": "Cornellのモデルが90%超の精度で新築工事を検出し、完成日を中央誤差3日で当てる。"
+    },
+    "zh": {
+     "headline": "卫星AI发现工地\n并预测完工",
+     "body": "Cornell模型以超过90%的精度从轨道发现新建工地,完工日期中位误差3天。"
+    },
+    "es": {
+     "headline": "La IA satelital detecta obras\ny predice su finalización",
+     "body": "Un modelo de AI de Cornell detecta obras desde la órbita con más de 90% de precisión y error mediano de 3 días."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "science",
+   "has_full": true
+  },
+  {
+   "id": "deepenso-two-year",
+   "headline": "El Niño를 두 해\n앞서 본 DeepENSO",
+   "body": "DeepENSO는 3D 해수온에 물리를 얹어 ENSO를 두 해 앞서 내다본다.",
+   "tool": "Science",
+   "source": "Science Advances",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aej4669",
+   "accent": "#0070f3",
+   "motif": "sphere",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "DeepENSO forecasts El Niño\ntwo years in advance",
+     "body": "DeepENSO, a physics-constrained model of 3D ocean temperatures, forecasts ENSO two years ahead past spring barriers."
+    },
+    "ko": {
+     "headline": "El Niño를 두 해\n앞서 본 DeepENSO",
+     "body": "DeepENSO는 3D 해수온에 물리를 얹어 ENSO를 두 해 앞서 내다본다."
+    },
+    "ja": {
+     "headline": "El Niñoを二年\n先に読むDeepENSO",
+     "body": "DeepENSOは3D 海水温の物理モデルでENSOを二年先まで予報する。"
+    },
+    "zh": {
+     "headline": "DeepENSO提前两年\n预报El Niño",
+     "body": "DeepENSO以物理约束的3D 海温模型,将ENSO预报提前两年。"
+    },
+    "es": {
+     "headline": "DeepENSO pronostica El Niño\ncon dos años de antelación",
+     "body": "DeepENSO, modelo de temperaturas oceánicas en 3D con restricciones físicas, pronostica el ENSO dos años antes."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "science",
+   "has_full": true
+  },
+  {
+   "id": "gatech-mice-social",
+   "headline": "라벨 1%만으로\n쥐 사회 행동 읽는 AI",
+   "body": "Georgia Tech의 MICE는 라벨 1%만으로 쥐의 사회 행동을 읽어낸다.",
+   "tool": "Science",
+   "source": "Tech Xplore",
+   "url": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
+   "accent": "#eb367f",
+   "motif": "sphere",
+   "image": "pipeline/media/gatech-mice-social.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "AI learns mouse social behavior\nfrom 1% of the labels",
+     "body": "Georgia Tech's MICE model reads social behavior in groups of mice, matching a fully labeled baseline with 1% of labels."
+    },
+    "ko": {
+     "headline": "라벨 1%만으로\n쥐 사회 행동 읽는 AI",
+     "body": "Georgia Tech의 MICE는 라벨 1%만으로 쥐의 사회 행동을 읽어낸다."
+    },
+    "ja": {
+     "headline": "AIがラベル1%で\nマウスの社会行動を学ぶ",
+     "body": "Georgia TechのMICEは、ラベル1%でマウスの社会行動を読み解く。"
+    },
+    "zh": {
+     "headline": "AI用1%标注\n学会小鼠社交行为",
+     "body": "Georgia Tech的MICE仅用1%标注,就读出小鼠群体的社交行为。"
+    },
+    "es": {
+     "headline": "La AI aprende la conducta social\nde ratones con 1% de etiquetas",
+     "body": "El modelo MICE de Georgia Tech lee la conducta social de ratones e iguala una base etiquetada con 1% de etiquetas."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "science",
+   "has_full": true
+  },
+  {
+   "id": "pcomole-protein-shrink",
+   "headline": "AI가 단백질을 깎아도\n기능은 멀쩡했다",
+   "body": "Penn·Duke의 pCoMole이 GFP를 약 4% 깎아도 세균에서 빛났다.",
+   "tool": "Science",
+   "source": "EurekAlert! (Penn Engineering)",
+   "url": "https://www.eurekalert.org/news-releases/1154710",
+   "accent": "#7928ca",
+   "motif": "sphere",
+   "image": "pipeline/media/pcomole-protein-shrink.jpg",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "AI trims proteins without\nbreaking what they do",
+     "body": "Penn and Duke's pCoMole shortened GFP by about 4% while it still glowed in bacteria, unlike a hand-designed deletion."
+    },
+    "ko": {
+     "headline": "AI가 단백질을 깎아도\n기능은 멀쩡했다",
+     "body": "Penn·Duke의 pCoMole이 GFP를 약 4% 깎아도 세균에서 빛났다."
+    },
+    "ja": {
+     "headline": "AIがタンパク質を\n縮めても機能は保つ",
+     "body": "PennとDukeのpCoMoleはGFPを約4%短縮したが、細菌内でなお光った。"
+    },
+    "zh": {
+     "headline": "AI为蛋白质瘦身\n功能依旧保留",
+     "body": "Penn与Duke的pCoMole将GFP缩短约4%，在细菌中仍能发光。"
+    },
+    "es": {
+     "headline": "La IA recorta proteínas\nsin romper su función",
+     "body": "El pCoMole de Penn y Duke acortó la GFP cerca de 4% y siguió brillando en bacterias."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "science",
+   "has_full": true
+  },
+  {
+   "id": "science-brain-ei-lifespan",
+   "headline": "딥러닝으로 본\n평생의 뇌 균형",
+   "body": "신경망이 적합 속도를 50-100x 높여 12,005명의 흥분-억제 균형을 그렸다.",
+   "tool": "Science",
+   "source": "Nature (Nature Methods)",
+   "url": "https://www.nature.com/articles/s41592-026-03294-5",
+   "accent": "#2ec5c5",
+   "motif": "sphere",
+   "image": "pipeline/media/science-brain-ei-lifespan.png",
+   "source_lang": "en",
+   "text": {
+    "en": {
+     "headline": "Deep learning charts brain\nbalance across the lifespan",
+     "body": "A neural network fits brain-circuit models 50-100x faster, charting excitation-inhibition balance in 12,005 people."
+    },
+    "ko": {
+     "headline": "딥러닝으로 본\n평생의 뇌 균형",
+     "body": "신경망이 적합 속도를 50-100x 높여 12,005명의 흥분-억제 균형을 그렸다."
+    },
+    "ja": {
+     "headline": "深層学習が描く\n生涯の脳バランス",
+     "body": "ニューラルネットが50-100x 速く適合し、12,005人の興奮抑制バランスを描いた。"
+    },
+    "zh": {
+     "headline": "深度学习绘出\n一生的脑平衡",
+     "body": "神经网络以50-100x 的速度拟合脑回路模型,绘出12,005人的兴奋-抑制平衡。"
+    },
+    "es": {
+     "headline": "Aprendizaje profundo traza el\nequilibrio cerebral de por vida",
+     "body": "Una red neuronal ajusta modelos cerebrales 50-100x más rápido y mapea la excitación-inhibición en 12,005 personas."
+    }
+   },
+   "date": "2026-12-12",
+   "section": "science",
+   "has_full": true
   }
  ]
 }

@@ -15722,6 +15722,158 @@
           "x": "Para un Mazda CX-5 de 2017, cuatro equipos de cuatro agentes compartieron diseños en un tablero de mensajes; un diseño combinado de alerón, esquinas traseras, morro y ruedas se estimó con un 9.3% menos de resistencia. Con el conjunto de datos DrivAerML, Astra construyó un modelo sustituto cuyo error de resistencia bajó al 0.95% con 400 vehículos, y luego exploró más de 1,200 pruebas de diseño en cuatro horas, con una reducción prevista de la resistencia del 8%."
         }
       ]
+    },
+    "design/qwen-svg-code-scenes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Imágenes, animación, subtítulos y una voz, todo en un solo archivo que se reproduce en cualquier navegador: el equipo Qwen de Alibaba tiene un modelo de IA que escribe breves escenas de dibujos animados íntegramente en código. En lugar de espacios latentes, Qwen-SVG usa código para representar texto, imágenes, video y sonido, de modo que cada elemento puede editarse directamente."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+          "cap": "Qwen-SVG convierte una foto en un gráfico vectorial. | Imagen: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "El modelo dibuja objetos con trazados y formas básicas, usa degradados para la luz, las sombras y los materiales, y mediante grupos con nombre mantiene juntos los objetos y sus partes. Dibuja interiores, escenas callejeras y bodegones, y convierte fotos en gráficos vectoriales. Para el movimiento utiliza animaciones SVG o fotogramas clave CSS."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+          "cap": "Quince fotos junto a sus reconstrucciones en SVG. | Imagen: Qwen"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+          "cap": "El código especifica el movimiento de la mariposa solo en unos pocos instantes. | Imagen: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "El texto estándar sigue siendo editable en elementos de texto; la caligrafía se calca como trazados SVG. Para el sonido, el equipo creó CodeAudio, que divide el audio en ventanas cortas y superpuestas y representa cada una como una suma de ondas coseno mediante la transformada de coseno discreta modificada (MDCT). Un clip de voz de algo más de 73.000 muestras ocupa 107 líneas de código."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+          "cap": "CodeAudio guarda cada ventana como una línea de código. | Imagen: Qwen"
+        },
+        {
+          "t": "p",
+          "x": "El informe abarca nueve tareas. El equipo aún no ha publicado pruebas de rendimiento ni los pesos del modelo, y omite detalles sobre el modelo base, los datos de entrenamiento y el tamaño del modelo."
+        }
+      ]
+    },
+    "design/tango-node-prototyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Adam Presson ha presentado Tango, una herramienta de diseño de código abierto para Mac. Trata las tarjetas y botones colocados en pantalla, los toques y las animaciones como unidades llamadas «parches». Al unir los parches con líneas se decide qué entrada cambia qué parte de la pantalla."
+        },
+        {
+          "t": "p",
+          "x": "Un ejemplo es una tarjeta que se despliega al pulsarla. El toque se conecta al estado de la tarjeta y el estado modificado, a una animación de resorte. La salida del resorte se enlaza con el tamaño, la posición y el redondeo de las esquinas de la tarjeta. Cuando el diseñador ajusta los valores del resorte, puede probar al instante en el visor abierto al lado lo rápido que se despliega la tarjeta y dónde se detiene."
+        },
+        {
+          "t": "p",
+          "x": "También es posible editar la misma pantalla junto con un agente de IA. Se piden cambios con palabras para generar varias propuestas en paralelo y luego se elige la preferida y se retoca en el lienzo. Mediante MCP, Tango permite además crear y probar prototipos en ejecución desde Claude Code y Codex."
+        },
+        {
+          "t": "p",
+          "x": "Al conectar el reproductor para iPhone con el Mac, la pantalla que se está editando se abre también en un dispositivo real. Cada cambio hecho en el Mac se refleja en el iPhone. La app para Mac y el código fuente están publicados en el GitHub del creador, y la app requiere macOS 27."
+        },
+        {
+          "t": "video",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/hp-zbook-fusion-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+          "cap": "HP Z2 Mini G3a y HP ZBook Ultra G3a"
+        },
+        {
+          "t": "p",
+          "x": "Los HP Z2 Mini G3a y HP ZBook Ultra G3a de 14 pulgadas ofrecen hasta 160 GB a la GPU para ejecutar CAD, LLMs y un servidor MCP en un solo dispositivo. HP lleva el procesador AMD Ryzen AI Max PRO serie 400 a estos dos nuevos formatos, dirigidos a empresas de ingeniería, arquitectura y diseño de producto que buscan reducir los costos de la IA en la nube y mantener un mayor control sobre sus datos y flujos de trabajo."
+        },
+        {
+          "t": "p",
+          "x": "Las nuevas estaciones de trabajo se suman al HP ZBook Ultra G3a de 16 pulgadas, lanzado en septiembre, y ofrecerán hasta 192 GB de memoria unificada, con hasta 160 GB disponibles para la GPU, frente a los 128 GB (96 GB para la GPU) de los actuales modelos G1a. Según HP, los usuarios podrán ejecutar localmente modelos de IA de hasta 300.000 millones de parámetros."
+        },
+        {
+          "t": "p",
+          "x": "Perplexity Computer vendrá preinstalado, mientras que los usuarios de Autodesk Fusion tendrán acceso a flujos de trabajo impulsados por IA (AI-powered) mediante el conector MCP de Autodesk y un conjunto de Skills exclusivas de HP (HP-exclusive). «Para los profesionales con experiencia, puede encargarse de tareas repetitivas como revisar si a los componentes les faltan números de pieza o materiales, o si tienen errores de nombre», dijo Christina Gill, de HP."
+        },
+        {
+          "t": "p",
+          "x": "Durante la sesión informativa para la prensa, HP mostró Autodesk Fusion, el LLM Nemotron 3.5 Bolt 74B y el servidor MCP funcionando juntos en una estación de trabajo G3a, con flujos que iban desde convertir bocetos 2D en modelos 3D editables hasta modificar diseños existentes mediante instrucciones en lenguaje natural y generar modelos 3D completamente nuevos."
+        }
+      ]
+    },
+    "design/zeroheight-breaking-changes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Cuando nuestro equipo tuvo que publicar un cambio incompatible en nuestras variables de color, aprendí qué parte del proceso de entregar una solución correspondía a un LLM y cuál no. Los cambios incompatibles son un arma de doble filo: mejoras positivas, como renombrar una propiedad o pasar a slots, pueden romper igualmente los flujos de trabajo y las anulaciones de quienes usan el sistema."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+          "cap": "Diálogo de Figma que muestra una publicación desde un archivo de biblioteca."
+        },
+        {
+          "t": "p",
+          "x": "Una nueva marca rompió un patrón orgánico “Light, Mid, Dark” en tres variables de color de acento, lo que produjo poco contraste. El equipo convirtió el patrón en una regla, lo que obligó a reordenar los valores de color de la nueva marca: algo trivial del lado del sistema, pero un posible quebradero de cabeza para los diseñadores de esa marca."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+          "cap": "Diálogo de variables de Figma con tres colores de acento en tres marcas."
+        },
+        {
+          "t": "p",
+          "x": "Packard propuso primero un archivo de skill para la IA integrada en Figma. El líder técnico señaló que el resultado era determinista: un plugin puede producir exactamente los mismos resultados cada vez que se ejecuta; un LLM no. Programar el propio plugin con vibe coding era un uso más adecuado de los tokens. Claude generó un mapeo de colores en JSON, y entre cinco y 10 intercambios con la IA de Figma dieron como resultado un plugin funcional."
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+          "cap": "Maqueta del plugin de Figma generado que reasigna los colores de las variables."
+        },
+        {
+          "t": "p",
+          "x": "El día del lanzamiento, un usuario descubrió que omitía los nodos de texto con más de un color; el líder técnico lo corrigió y el plugin se publicó internamente. Las analíticas de Figma solo indican que se “usó diez veces”. Lecciones: guardar el código del plugin en GitHub, publicar los plugins internos y preguntarse siempre si el trabajo es realmente adecuado para un LLM."
+        }
+      ]
+    },
+    "design/figma-agent-prototyping": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "fGh48uaLH3k"
+        },
+        {
+          "t": "p",
+          "x": "Ahora es posible crear prototipos con el agente de Figma, aplicar variables de easing y tiempo a las transiciones de los prototipos, y configurar la reproducción automática y el bucle de los frames de movimiento y las instancias."
+        },
+        {
+          "t": "p",
+          "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,31 @@
-{"date":"2026-12-11","section":"books","media":[
-{"id":"kadocomi-mantra-ai-english","type":"image","src":"pipeline/media/kadocomi-mantra-ai-english.jpg"},
-{"id":"webtoon-canvas-translation-7regions","type":"image","src":"pipeline/media/webtoon-canvas-translation-7regions.jpg"},
-{"id":"kyobo-ebook-ondevice-tts","type":"svg"},
-{"id":"commbooks-ai-series-1000","type":"image","src":"pipeline/media/commbooks-ai-series-1000.jpg"},
-{"id":"kindle-scribe-notes-ai","type":"image","src":"pipeline/media/kindle-scribe-notes-ai.jpg"}
-]}
+{
+  "date": "2026-12-12",
+  "section": "books",
+  "media": [
+    {
+      "id": "books-kimkeumhee-ai-illustration",
+      "type": "image",
+      "src": "pipeline/media/books-kimkeumhee-ai-illustration.jpg"
+    },
+    {
+      "id": "books-harpercollins-pangram-debut",
+      "type": "image",
+      "src": "pipeline/media/books-harpercollins-pangram-debut.png"
+    },
+    {
+      "id": "books-geulhangari-chair-resign",
+      "type": "image",
+      "src": "pipeline/media/books-geulhangari-chair-resign.jpg"
+    },
+    {
+      "id": "books-japan-ai-picturebook-hit",
+      "type": "image",
+      "src": "pipeline/media/books-japan-ai-picturebook-hit.jpg"
+    },
+    {
+      "id": "books-claude-coauthor-alien",
+      "type": "image",
+      "src": "pipeline/media/books-claude-coauthor-alien.jpg"
+    }
+  ]
+}

@@ -15569,6 +15569,129 @@
           "cap": "Gentle Monster Intelligent Eyewear。"
         }
       ]
+    },
+    "gadgets/chamberlain-myq-optin-reversal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+          "cap": "Chamberlainのガレージドア用アクセサリー。"
+        },
+        {
+          "t": "p",
+          "x": "ガレージドア用アクセサリーメーカーのChamberlainは利用規約を変更し、顧客データの所有権を主張していた。AIシステムの学習や販売にも使える無期限のライセンスだった。The Vergeの報道によると、Chamberlainはこの方針を完全に撤回した。"
+        },
+        {
+          "t": "p",
+          "x": "1月6日に発効する新しい規約は、Chamberlain Groupがユーザーのデータを所有しないこと、そしてこれらの動画を使ったAI学習は完全なopt-in(オプトイン)方式になることを明記している。更新された規約には「あなたとCGの間において、あなたは自身のコンテンツに関するすべての所有権を保持する」とある。「動画検索、イベントの説明、その他のVideo AI Processing Featuresはいつでもオフにできる」"
+        },
+        {
+          "t": "p",
+          "x": "それでも完璧ではない。オプトインしたユーザーは、そのコンテンツについて依然としてChamberlainに「非独占的、ロイヤルティフリー、全世界的な権利」を与える。また規約は、動画を使わないAIには触れていない。たとえば以前からあるAnomaly Detection機能は、「AIと機械学習を用いて、ユーザーと世帯の構成員が帰宅・外出するタイミングのパターンを認識しようとする」ものだ。"
+        }
+      ]
+    },
+    "gadgets/silent-speech-river-telepath": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+          "cap": "Riverのワイヤレスイヤホンは複数の生体センサーで口の動きをチャットボットが理解できる言葉に変える。© River"
+        },
+        {
+          "t": "p",
+          "x": "声に出さずにAIアシスタントと話せる「無声発話(silent speech)」デバイスの開発競争に、複数の企業が乗り出している。Riverのワイヤレスイヤホンは超音波、外耳道の気圧、骨伝導センシングを組み合わせ、外耳道のセンシングで顎、舌、唇の動きを追跡する。"
+        },
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+          "cap": "Tacitが構想する読唇型ワイヤレスヘッドホンのイメージ。© Tacit"
+        },
+        {
+          "t": "p",
+          "x": "Tacitは電波で顔と唇の動きを読み取るワイヤレスヘッドホンを開発中だ。Telepathは電波で顔を読み取る眼鏡用アタッチメントを提供し、Subvocalはレーダーを搭載した眼鏡を手がける。Appleは無声発話を光学的に検出するイスラエル企業Q.Aiを非公表の金額で買収したが、その技術はまだどのApple製品にも搭載されていない。"
+        },
+        {
+          "t": "p",
+          "x": "筆者は、無声発話が自然に感じられるのか、人々が顔の動きを常時追跡されることを受け入れるのかに疑問を呈している。これらの製品はいずれもまだ広く入手できる状況にない。"
+        }
+      ]
+    },
+    "gadgets/amazon-bee-eclipse-handson": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "筆者は四日ほど、Amazon Bee Eclipseをどこへでも持ち歩いた。クレジットカード大の録音デバイスで、バッテリーは数週間もち、スマートフォンの背面に磁石で取り付けられる。Amazonは昨年、AIウェアラブルのスタートアップBeeを買収しており、EclipseとFrontierリストバンドは、同社が「ambient AI(アンビエントAI)」と呼ぶカテゴリーの最初の製品だ。"
+        },
+        {
+          "t": "p",
+          "x": "Beeは会話を聞き取り、要約や文字起こし、ToDoリスト、そして「Grow」と呼ばれる洞察を生成する。会話はデバイス上で処理し、文字起こしを暗号化したうえで、音声録音はすぐに削除する。朝の散歩中には、見知らぬ人同士の子育てをめぐる会話を文字に起こしていた。"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+        },
+        {
+          "t": "p",
+          "x": "ある通話では、Beeは二人の友人の声を区別できず一人の人物としてまとめてしまったが、$1,000のVenmo送金をめぐる皮肉な冗談はしっかり拾っていた。バッテリーが三週間もつことから、筆者は、薄く目立たないBeeを誰かの家に仕掛けたら、気づかれずにどれだけ長く録音できるのかと問いかける。"
+        }
+      ]
+    },
+    "gadgets/grok-bot-apple-watch-calls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple WatchにまたひとつAIアプリが加わった。Grok BotがApple Watch(現在$199からセール中)で使えるようになり、ボットとの音声通話を手首で行えるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "ウォッチアプリには通話ボタンと設定、そして会話中にボットの返答を文字で表示する画面が備わっている。"
+        },
+        {
+          "t": "p",
+          "x": "ウォッチから直接マイクをミュートしたり、通話を終了したりすることもできる。"
+        },
+        {
+          "t": "p",
+          "x": "Grok Botは、ClaudeやMetaのMuseなど、watchOS上で増え続けるAIアプリの仲間入りをした。これらは、人気Apple Watchアプリの最近のリリース六本をまとめた記事でも取り上げている。"
+        },
+        {
+          "t": "p",
+          "x": "試すにはGrok Botのモバイルアプリを最新版に更新すればよい。次はCarPlayへの対応もありそうで、ボットと話せる場がもうひとつ増えることになる。"
+        }
+      ]
+    },
+    "gadgets/amazon-panay-mobile-ai-2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Amazonのデバイス・サービス担当SVPであるPanos Panay氏は、BloombergのポッドキャストPower Onで、Amazonは来年「間違いなく」モバイルAIガジェット分野に乗り出すと語った。端末の種類には触れなかったが、今後数年で「新しいデバイスを大量に」計画しているとし、「さまざまなフォームファクター」に言及した。"
+        },
+        {
+          "t": "p",
+          "x": "「私たちが提供するエージェント機能、そして家庭のコアなAlexaにもたらされる深い推論が、今度はポケットの中の深い推論とエージェント機能へと広がる必要があることに疑いの余地はない」とPanay氏は述べた。「顧客が求めている。彼らはそれを望んでいる」"
+        },
+        {
+          "t": "p",
+          "x": "スマートフォンについては明言を避けたが、スマートグラスについてはより踏み込んだ。Amazonは2023年の第三世代Echo Frames以降、スマートグラスを出していない。同氏は「グラスをやらないと言っているわけではない」と語った。生成AIを使ったサブスクリプション型のAlexaであるAlexa+は現在Echoデバイスで利用できるが、来年はその枠を超えて広がる見通しだ。"
+        },
+        {
+          "t": "p",
+          "x": "Panay氏によると、人々はAlexa+と二〜三倍多く会話し、買い物も三倍に増えている。ただしモバイルAIガジェット市場はまだ黎明期にある。Circanaの1月のレポートでは、US成人の35%がデバイスへのAI搭載に関心がないと答えており、Alexa+のモバイル端末を売り込むのははるかに難しい。"
+        }
+      ]
     }
   }
 }

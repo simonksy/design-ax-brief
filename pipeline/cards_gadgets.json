@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "gadgets",
   "cards": [
     {
-      "id": "amazon-panay-mobile-ai-2027",
+      "id": "matic-droid-tidy-robot",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
-      "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
-      "mini_headline": "Amazon, 2027년 AI 기기",
+      "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
+      "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다.",
+      "mini_headline": "Matic의 두 팔 로봇",
       "tool": "Gadgets",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,173 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
           },
           {
             "t": "p",
-            "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년부터 모바일 AI 기기 시장에 “틀림없이” 뛰어든다고 말했다. 어떤 기기인지는 밝히지 않았다. 다만 Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비 중이라며 “다양한 폼팩터”를 언급했다."
+            "x": "내가 가장 아끼는 로봇청소기를 만든 회사가 이번엔 로봇 가사도우미를 만든다. Matic이 웹사이트와 소셜미디어에 올린 예고 영상에는 납작한 머리에 카메라와 큰 두 눈을 단 작은 흰색 로봇이 “A helping hand.”(도움의 손길)라는 문구와 함께 등장한다. 크기는 어린아이만 하고, 긴 흰색 팔로 장난감과 잡동사니를 치운다. 코드명은 Droid다. 새 이름과 전체 모습은 2027년 봄에 공개된다."
+          },
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+            "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots가 내놓을 새 로봇 가사도우미다."
           },
           {
             "t": "p",
-            "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
+            "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다.” Matic Robots 사장이자 공동창업자 Mehul Nariyawala의 설명이다. X에 올라온 영상 속 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
           },
           {
             "t": "p",
-            "x": "스마트폰 여부는 확인하지 않았지만 스마트 안경 얘기에는 더 적극적이었다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 지금은 Echo 기기에서 쓸 수 있고, 내년에는 다른 기기로 넓어질 전망이다."
-          },
-          {
-            "t": "p",
-            "x": "Panay에 따르면 사람들은 Alexa+와 두세 배 더 많이 대화하고 쇼핑도 세 배 더 한다. 하지만 모바일 AI 기기 시장은 아직 걸음마 단계다. Circana의 1월 보고서에서는 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기는 팔기가 훨씬 어려울 수도 있다."
+            "x": "Roborock과 Dreame도 팔 달린 로봇청소기를 선보였다. 하지만 Nariyawala는 Droid가 로봇청소기도 아니고 Matic을 대체하지도 않는다고 선을 긋는다. 생김새는 오히려 휴머노이드에 가깝고, 키가 커서 커피 테이블은 물론 조리대에도 손이 닿는 듯하다. 데뷔 무대는 다음 달 CES다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Amazon plans mobile Alexa+\ngadgets for 2027",
-          "body": "Devices chief Panos Panay says Amazon will push into mobile AI gadgets in 2027, hinting at smart glasses.",
-          "mini_headline": "Amazon AI gadgets in 2027",
+          "headline": "Matic teases a two-armed\nrobot to tidy your home",
+          "body": "Matic's child-sized Droid adds two arms to its vacuum's vision AI to tidy clutter, with a reveal set for spring 2027.",
+          "mini_headline": "Matic's two-armed robot",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast. He didn’t specify the types of gadgets but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.”"
+                "x": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic’s website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline “A helping hand.” The robot is about the size of a small child, with long white arms that can tidy up toys and other clutter. Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "The Droid is a new robot housekeeper from US-based Matic Robots."
               },
               {
                 "t": "p",
-                "x": "“There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.”"
+                "x": "“Matic already knows how to understand and navigate the home, and now we’re giving it hands. It inherits nine years of Matic intelligence and adds manipulation,” says Mehul Nariyawala, president and co-founder of Matic Robots. A video posted on X shows Droid picking up a shoe with a pincer hand and moving it to another area."
               },
               {
                 "t": "p",
-                "x": "He stopped short of confirming a smartphone but was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023: “I’m not sitting here saying we’re not doing glasses.” Alexa+, the generative AI, subscription-based Alexa, is currently on Echo devices but seems set to expand beyond them next year."
-              },
-              {
-                "t": "p",
-                "x": "Panay said people talk to Alexa+ two to three times more and shop three times as much. But the mobile AI gadget market is still nascent, and in Circana’s January report 35 percent of US adults said they are uninterested in having AI in their devices, making an Alexa+ mobile device a much more difficult sell."
+                "x": "Roborock and Dreame have shown arms attached to robot vacuums, but Nariyawala says Droid isn’t a robot vacuum and doesn’t replace Matic. It is closer to a humanoid in shape, and its height appears to let it reach coffee tables and even counters. Droid is scheduled to debut at CES next month."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
-          "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
-          "mini_headline": "Amazon, 2027년 AI 기기",
+          "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
+          "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다.",
+          "mini_headline": "Matic의 두 팔 로봇",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년부터 모바일 AI 기기 시장에 “틀림없이” 뛰어든다고 말했다. 어떤 기기인지는 밝히지 않았다. 다만 Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비 중이라며 “다양한 폼팩터”를 언급했다."
+                "x": "내가 가장 아끼는 로봇청소기를 만든 회사가 이번엔 로봇 가사도우미를 만든다. Matic이 웹사이트와 소셜미디어에 올린 예고 영상에는 납작한 머리에 카메라와 큰 두 눈을 단 작은 흰색 로봇이 “A helping hand.”(도움의 손길)라는 문구와 함께 등장한다. 크기는 어린아이만 하고, 긴 흰색 팔로 장난감과 잡동사니를 치운다. 코드명은 Droid다. 새 이름과 전체 모습은 2027년 봄에 공개된다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots가 내놓을 새 로봇 가사도우미다."
               },
               {
                 "t": "p",
-                "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
+                "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다.” Matic Robots 사장이자 공동창업자 Mehul Nariyawala의 설명이다. X에 올라온 영상 속 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
               },
               {
                 "t": "p",
-                "x": "스마트폰 여부는 확인하지 않았지만 스마트 안경 얘기에는 더 적극적이었다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 지금은 Echo 기기에서 쓸 수 있고, 내년에는 다른 기기로 넓어질 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "Panay에 따르면 사람들은 Alexa+와 두세 배 더 많이 대화하고 쇼핑도 세 배 더 한다. 하지만 모바일 AI 기기 시장은 아직 걸음마 단계다. Circana의 1월 보고서에서는 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기는 팔기가 훨씬 어려울 수도 있다."
+                "x": "Roborock과 Dreame도 팔 달린 로봇청소기를 선보였다. 하지만 Nariyawala는 Droid가 로봇청소기도 아니고 Matic을 대체하지도 않는다고 선을 긋는다. 생김새는 오히려 휴머노이드에 가깝고, 키가 커서 커피 테이블은 물론 조리대에도 손이 닿는 듯하다. 데뷔 무대는 다음 달 CES다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amazon、2027年に\nモバイルAlexa+端末",
-          "body": "Panos Panay氏はAmazonが2027年にモバイルAI機器へ進出すると述べた。",
-          "mini_headline": "Amazon、2027年にAI端末",
+          "headline": "Matic、家を片付ける\n両腕ロボットを予告",
+          "body": "MaticのDroidは掃除機の視覚AIに両腕を加えて片付け、2027年春に公開される。",
+          "mini_headline": "Maticの両腕ロボット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazonのデバイス・サービス担当SVPであるPanos Panay氏は、BloombergのポッドキャストPower Onで、Amazonは来年「間違いなく」モバイルAIガジェット分野に乗り出すと語った。端末の種類には触れなかったが、今後数年で「新しいデバイスを大量に」計画しているとし、「さまざまなフォームファクター」に言及した。"
+                "x": "筆者が気に入っているロボット掃除機のメーカーが、ロボット家政婦を開発している。Maticのウェブサイトとソーシャルメディアに投稿された動画は、平らな頭とカメラ、大きな二つの目を持つ小さな白いロボットを、「A helping hand.」(助けの手)というキャッチコピーとともに予告している。ロボットは幼い子どもほどの大きさで、長く白い腕でおもちゃなどの散らかった物を片付けられる。コードネームはDroidで、新しい名前とともに全容は2027年春に公開されるという。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droidは米国拠点(US-based)のMatic Robotsが手がける新しいロボット家政婦だ。"
               },
               {
                 "t": "p",
-                "x": "「私たちが提供するエージェント機能、そして家庭のコアなAlexaにもたらされる深い推論が、今度はポケットの中の深い推論とエージェント機能へと広がる必要があることに疑いの余地はない」とPanay氏は述べた。「顧客が求めている。彼らはそれを望んでいる」"
+                "x": "「Maticはすでに家を理解し、家の中を移動する方法を知っている。そして今、私たちはそれに手を与えようとしている。九年にわたるMaticの知能を受け継ぎ、物を操作する能力を加えた」と、Matic Robotsの社長で共同創業者のMehul Nariyawalaは語る。Xに投稿された動画では、Droidがはさみ型の手で靴をつまみ上げ、別の場所へ移している。"
               },
               {
                 "t": "p",
-                "x": "スマートフォンについては明言を避けたが、スマートグラスについてはより踏み込んだ。Amazonは2023年の第三世代Echo Frames以降、スマートグラスを出していない。同氏は「グラスをやらないと言っているわけではない」と語った。生成AIを使ったサブスクリプション型のAlexaであるAlexa+は現在Echoデバイスで利用できるが、来年はその枠を超えて広がる見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Panay氏によると、人々はAlexa+と二〜三倍多く会話し、買い物も三倍に増えている。ただしモバイルAIガジェット市場はまだ黎明期にある。Circanaの1月のレポートでは、US成人の35%がデバイスへのAI搭載に関心がないと答えており、Alexa+のモバイル端末を売り込むのははるかに難しい。"
+                "x": "RoborockやDreameはロボット掃除機に腕を付けた製品を披露しているが、NariyawalaによればDroidはロボット掃除機ではなく、Maticに取って代わるものでもない。形はヒューマノイドに近く、その背丈ならコーヒーテーブルやキッチンカウンターにも手が届くようだ。Droidは来月のCESでデビューする予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon计划2027年\n推出移动Alexa+设备",
-          "body": "Panos Panay称Amazon将于2027年进军移动AI设备，并暗示智能眼镜。",
-          "mini_headline": "Amazon 2027年AI设备",
+          "headline": "Matic预告双臂\n家务整理机器人",
+          "body": "Matic的Droid在扫地机视觉AI上加装双臂整理杂物，将于2027年春季亮相。",
+          "mini_headline": "Matic双臂机器人",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon设备与服务SVP Panos Panay在Bloomberg的Power On播客中表示，Amazon明年“肯定”会开始进军移动AI设备领域。他没有具体说明设备类型，但表示Amazon计划在未来几年推出“一大批新设备”，并提到“不同的形态”。"
+                "x": "我最喜欢的扫地机器人背后的公司正在打造一款机器人管家。Matic在官网和社交媒体上发布的视频预告了一款白色小机器人：扁平的头部、一个摄像头和两只大眼睛，并配有标语“A helping hand.”（援手）。这款机器人大约有小孩子那么大，长长的白色手臂可以收拾玩具和其他杂物。它的代号为Droid，完整亮相连同新名称将于2027年春季揭晓。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid是美国（US-based）公司Matic Robots推出的新款机器人管家。"
               },
               {
                 "t": "p",
-                "x": "“毫无疑问，我们带来的智能体能力，以及正进入家中核心Alexa的更深层推理能力，现在需要延伸到口袋里的更深层推理和智能体能力，”Panay说，“我们的客户在要求，他们想要。”"
+                "x": "“Matic已经懂得理解家庭环境并在其中导航，现在我们要给它装上手。它继承了Matic九年的智能积累，并增加了操作能力。”Matic Robots总裁兼联合创始人Mehul Nariyawala说。X上发布的一段视频显示，Droid用钳状手捡起一只鞋，并把它移到另一处。"
               },
               {
                 "t": "p",
-                "x": "他没有证实会推出智能手机，但谈到智能眼镜时更为坦率。Amazon自2023年推出第三代Echo Frames后再未发布智能眼镜。他说：“我并不是坐在这里说我们不做眼镜。”Alexa+是基于生成式AI的订阅版Alexa，目前用于Echo设备，但明年似乎将扩展到Echo之外。"
-              },
-              {
-                "t": "p",
-                "x": "Panay称，人们与Alexa+的对话次数多了两到三倍，购物次数是原来的三倍。但移动AI设备市场仍处于起步阶段。在Circana一月份的报告中，35%的US成年人表示对设备内置AI不感兴趣，这使Alexa+移动设备更难打开销路。"
+                "x": "Roborock和Dreame都展示过加装机械臂的扫地机器人，但Nariyawala表示，Droid不是扫地机器人，也不会取代Matic。它的外形更接近人形机器人，其高度似乎足以够到茶几甚至台面。Droid计划于下个月在CES上首次亮相。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon prepara gadgets Alexa+\nmóviles para 2027",
-          "body": "Panos Panay dice que Amazon entrará en gadgets móviles de AI en 2027 y apunta a gafas inteligentes.",
-          "mini_headline": "Gadgets AI de Amazon en 2027",
+          "headline": "Matic anticipa un robot\ncon dos brazos para ordenar",
+          "body": "El Droid de Matic suma dos brazos a la visión AI de su aspiradora para ordenar y se presentará en primavera de 2027.",
+          "mini_headline": "El robot de dos brazos de Matic",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon empezará “con toda seguridad” a entrar el próximo año en el terreno de los gadgets móviles de AI, dijo Panos Panay, SVP de dispositivos y servicios, en el podcast Power On de Bloomberg. No precisó qué tipo de dispositivos, pero afirmó que Amazon prepara “toda una serie de nuevos dispositivos” para los próximos años y habló de “distintos formatos”."
+                "x": "La empresa detrás de mi robot aspirador favorito está fabricando un robot doméstico. Un video publicado en el sitio web y las redes sociales de Matic anticipa un pequeño robot blanco con cabeza plana, una cámara y dos ojos grandes, junto al lema “A helping hand.” (Una mano amiga). El robot tiene el tamaño aproximado de un niño pequeño, con largos brazos blancos capaces de recoger juguetes y otros objetos desordenados. Con el nombre en clave Droid, su presentación completa, junto con un nuevo nombre, está prometida para la primavera de 2027."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid es el nuevo robot doméstico de Matic Robots, empresa US-based (con sede en Estados Unidos)."
               },
               {
                 "t": "p",
-                "x": "“No hay duda de que las capacidades agénticas que estamos aportando —y el razonamiento más profundo que llega a Alexa en el hogar— ahora deben trasladarse al razonamiento más profundo y a las capacidades agénticas en el bolsillo”, dijo Panay. “Nuestros clientes lo piden. Lo quieren”."
+                "x": "“Matic ya sabe entender el hogar y moverse por él, y ahora le estamos dando manos. Hereda nueve años de inteligencia de Matic y añade manipulación”, afirma Mehul Nariyawala, presidente y cofundador de Matic Robots. Un video publicado en X muestra a Droid recogiendo un zapato con una mano de pinza y llevándolo a otra zona."
               },
               {
                 "t": "p",
-                "x": "No llegó a confirmar un teléfono inteligente, pero fue más explícito sobre las gafas inteligentes, que Amazon no lanza desde la tercera generación de Echo Frames en 2023: “No estoy aquí diciendo que no vayamos a hacer gafas”. Alexa+, la versión de Alexa por suscripción con AI generativa, está hoy en los dispositivos Echo, pero todo apunta a que se extenderá más allá de ellos el próximo año."
-              },
-              {
-                "t": "p",
-                "x": "Panay dijo que la gente habla con Alexa+ entre dos y tres veces más y compra el triple. Pero el mercado de gadgets móviles de AI aún es incipiente y, en el informe de enero de Circana, el 35 por ciento de los adultos de EE. UU. (US) dijo no tener interés en contar con AI en sus dispositivos, lo que hace mucho más difícil vender un dispositivo móvil con Alexa+."
+                "x": "Roborock y Dreame han mostrado brazos acoplados a robots aspiradores, pero Nariyawala dice que Droid no es un robot aspirador y no sustituye a Matic. Su forma se acerca más a la de un humanoide, y su altura parece permitirle alcanzar mesas de centro e incluso encimeras. Está previsto que Droid debute en el CES el próximo mes."
               }
             ]
           }
@@ -193,121 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Amazon, 2027년\n모바일 Alexa+ 기기",
-          "body": "Panos Panay는 Amazon이 2027년 모바일 AI 기기에 나선다고 했다.",
-          "mini_headline": "Amazon, 2027년 AI 기기",
+          "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
+          "body": "Matic의 Droid는 AI와 두 팔로 집안을 치우며 2027년 봄 공개된다.",
+          "mini_headline": "Matic의 두 팔 로봇",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년 모바일 AI 기기 시장에 “틀림없이” 진출하기 시작할 것이라고 말했다. 그는 기기 종류를 밝히지 않았지만, Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비하고 있다며 “다양한 폼팩터”를 언급했다."
+                "x": "내가 가장 좋아하는 로봇청소기를 만든 회사가 로봇 가사도우미를 만들고 있다. Matic 웹사이트와 소셜미디어에 올라온 영상은 납작한 머리와 카메라, 큰 두 눈을 지닌 작은 흰색 로봇을 “A helping hand.”(도움의 손길)라는 문구와 함께 예고한다. 로봇은 어린아이만 한 크기로, 긴 흰색 팔로 장난감과 잡동사니를 치울 수 있다. 코드명은 Droid이며, 새 이름과 함께 전체 모습은 2027년 봄에 공개될 예정이다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots의 새 로봇 가사도우미다."
               },
               {
                 "t": "p",
-                "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
+                "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다”고 Matic Robots 사장이자 공동창업자인 Mehul Nariyawala는 말한다. X에 올라온 영상에서 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
               },
               {
                 "t": "p",
-                "x": "그는 스마트폰 여부는 확인하지 않았지만 스마트 안경에 대해서는 더 적극적으로 말했다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 현재 Echo 기기에서 쓸 수 있지만 내년에는 그 밖으로 넓어질 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "Panay는 사람들이 Alexa+와 두세 배 더 많이 대화하고 쇼핑은 세 배 더 한다고 말했다. 그러나 모바일 AI 기기 시장은 아직 초기 단계다. Circana의 1월 보고서에서 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기를 팔기는 훨씬 어려울 수 있다."
+                "x": "Roborock과 Dreame도 로봇청소기에 팔을 단 제품을 선보였지만, Nariyawala는 Droid가 로봇청소기가 아니며 Matic을 대체하지도 않는다고 말한다. 생김새는 휴머노이드에 더 가깝고, 키 덕분에 커피 테이블은 물론 조리대에도 손이 닿는 것으로 보인다. Droid는 다음 달 CES에서 데뷔할 예정이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amazon、2027年に\nモバイルAlexa+端末",
-          "body": "Panos Panay氏はAmazonが2027年にモバイルAI機器へ進出すると述べた。",
-          "mini_headline": "Amazon、2027年にAI端末",
+          "headline": "Matic、家を片付ける\n両腕ロボットを予告",
+          "body": "MaticのDroidは掃除機の視覚AIに両腕を加えて片付け、2027年春に公開される。",
+          "mini_headline": "Maticの両腕ロボット",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazonのデバイス・サービス担当SVPであるPanos Panay氏は、BloombergのポッドキャストPower Onで、Amazonは来年「間違いなく」モバイルAIガジェット分野に乗り出すと語った。端末の種類には触れなかったが、今後数年で「新しいデバイスを大量に」計画しているとし、「さまざまなフォームファクター」に言及した。"
+                "x": "筆者が気に入っているロボット掃除機のメーカーが、ロボット家政婦を開発している。Maticのウェブサイトとソーシャルメディアに投稿された動画は、平らな頭とカメラ、大きな二つの目を持つ小さな白いロボットを、「A helping hand.」(助けの手)というキャッチコピーとともに予告している。ロボットは幼い子どもほどの大きさで、長く白い腕でおもちゃなどの散らかった物を片付けられる。コードネームはDroidで、新しい名前とともに全容は2027年春に公開されるという。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droidは米国拠点(US-based)のMatic Robotsが手がける新しいロボット家政婦だ。"
               },
               {
                 "t": "p",
-                "x": "「私たちが提供するエージェント機能、そして家庭のコアなAlexaにもたらされる深い推論が、今度はポケットの中の深い推論とエージェント機能へと広がる必要があることに疑いの余地はない」とPanay氏は述べた。「顧客が求めている。彼らはそれを望んでいる」"
+                "x": "「Maticはすでに家を理解し、家の中を移動する方法を知っている。そして今、私たちはそれに手を与えようとしている。九年にわたるMaticの知能を受け継ぎ、物を操作する能力を加えた」と、Matic Robotsの社長で共同創業者のMehul Nariyawalaは語る。Xに投稿された動画では、Droidがはさみ型の手で靴をつまみ上げ、別の場所へ移している。"
               },
               {
                 "t": "p",
-                "x": "スマートフォンについては明言を避けたが、スマートグラスについてはより踏み込んだ。Amazonは2023年の第三世代Echo Frames以降、スマートグラスを出していない。同氏は「グラスをやらないと言っているわけではない」と語った。生成AIを使ったサブスクリプション型のAlexaであるAlexa+は現在Echoデバイスで利用できるが、来年はその枠を超えて広がる見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "Panay氏によると、人々はAlexa+と二〜三倍多く会話し、買い物も三倍に増えている。ただしモバイルAIガジェット市場はまだ黎明期にある。Circanaの1月のレポートでは、US成人の35%がデバイスへのAI搭載に関心がないと答えており、Alexa+のモバイル端末を売り込むのははるかに難しい。"
+                "x": "RoborockやDreameはロボット掃除機に腕を付けた製品を披露しているが、NariyawalaによればDroidはロボット掃除機ではなく、Maticに取って代わるものでもない。形はヒューマノイドに近く、その背丈ならコーヒーテーブルやキッチンカウンターにも手が届くようだ。Droidは来月のCESでデビューする予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon计划2027年\n推出移动Alexa+设备",
-          "body": "Panos Panay称Amazon将于2027年进军移动AI设备，并暗示智能眼镜。",
-          "mini_headline": "Amazon 2027年AI设备",
+          "headline": "Matic预告双臂\n家务整理机器人",
+          "body": "Matic的Droid在扫地机视觉AI上加装双臂整理杂物，将于2027年春季亮相。",
+          "mini_headline": "Matic双臂机器人",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon设备与服务SVP Panos Panay在Bloomberg的Power On播客中表示，Amazon明年“肯定”会开始进军移动AI设备领域。他没有具体说明设备类型，但表示Amazon计划在未来几年推出“一大批新设备”，并提到“不同的形态”。"
+                "x": "我最喜欢的扫地机器人背后的公司正在打造一款机器人管家。Matic在官网和社交媒体上发布的视频预告了一款白色小机器人：扁平的头部、一个摄像头和两只大眼睛，并配有标语“A helping hand.”（援手）。这款机器人大约有小孩子那么大，长长的白色手臂可以收拾玩具和其他杂物。它的代号为Droid，完整亮相连同新名称将于2027年春季揭晓。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid是美国（US-based）公司Matic Robots推出的新款机器人管家。"
               },
               {
                 "t": "p",
-                "x": "“毫无疑问，我们带来的智能体能力，以及正进入家中核心Alexa的更深层推理能力，现在需要延伸到口袋里的更深层推理和智能体能力，”Panay说，“我们的客户在要求，他们想要。”"
+                "x": "“Matic已经懂得理解家庭环境并在其中导航，现在我们要给它装上手。它继承了Matic九年的智能积累，并增加了操作能力。”Matic Robots总裁兼联合创始人Mehul Nariyawala说。X上发布的一段视频显示，Droid用钳状手捡起一只鞋，并把它移到另一处。"
               },
               {
                 "t": "p",
-                "x": "他没有证实会推出智能手机，但谈到智能眼镜时更为坦率。Amazon自2023年推出第三代Echo Frames后再未发布智能眼镜。他说：“我并不是坐在这里说我们不做眼镜。”Alexa+是基于生成式AI的订阅版Alexa，目前用于Echo设备，但明年似乎将扩展到Echo之外。"
-              },
-              {
-                "t": "p",
-                "x": "Panay称，人们与Alexa+的对话次数多了两到三倍，购物次数是原来的三倍。但移动AI设备市场仍处于起步阶段。在Circana一月份的报告中，35%的US成年人表示对设备内置AI不感兴趣，这使Alexa+移动设备更难打开销路。"
+                "x": "Roborock和Dreame都展示过加装机械臂的扫地机器人，但Nariyawala表示，Droid不是扫地机器人，也不会取代Matic。它的外形更接近人形机器人，其高度似乎足以够到茶几甚至台面。Droid计划于下个月在CES上首次亮相。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon prepara gadgets Alexa+\nmóviles para 2027",
-          "body": "Panos Panay dice que Amazon entrará en gadgets móviles de AI en 2027 y apunta a gafas inteligentes.",
-          "mini_headline": "Gadgets AI de Amazon en 2027",
+          "headline": "Matic anticipa un robot\ncon dos brazos para ordenar",
+          "body": "El Droid de Matic suma dos brazos a la visión AI de su aspiradora para ordenar y se presentará en primavera de 2027.",
+          "mini_headline": "El robot de dos brazos de Matic",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
               },
               {
                 "t": "p",
-                "x": "Amazon empezará “con toda seguridad” a entrar el próximo año en el terreno de los gadgets móviles de AI, dijo Panos Panay, SVP de dispositivos y servicios, en el podcast Power On de Bloomberg. No precisó qué tipo de dispositivos, pero afirmó que Amazon prepara “toda una serie de nuevos dispositivos” para los próximos años y habló de “distintos formatos”."
+                "x": "La empresa detrás de mi robot aspirador favorito está fabricando un robot doméstico. Un video publicado en el sitio web y las redes sociales de Matic anticipa un pequeño robot blanco con cabeza plana, una cámara y dos ojos grandes, junto al lema “A helping hand.” (Una mano amiga). El robot tiene el tamaño aproximado de un niño pequeño, con largos brazos blancos capaces de recoger juguetes y otros objetos desordenados. Con el nombre en clave Droid, su presentación completa, junto con un nuevo nombre, está prometida para la primavera de 2027."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Droid es el nuevo robot doméstico de Matic Robots, empresa US-based (con sede en Estados Unidos)."
               },
               {
                 "t": "p",
-                "x": "“No hay duda de que las capacidades agénticas que estamos aportando —y el razonamiento más profundo que llega a Alexa en el hogar— ahora deben trasladarse al razonamiento más profundo y a las capacidades agénticas en el bolsillo”, dijo Panay. “Nuestros clientes lo piden. Lo quieren”."
+                "x": "“Matic ya sabe entender el hogar y moverse por él, y ahora le estamos dando manos. Hereda nueve años de inteligencia de Matic y añade manipulación”, afirma Mehul Nariyawala, presidente y cofundador de Matic Robots. Un video publicado en X muestra a Droid recogiendo un zapato con una mano de pinza y llevándolo a otra zona."
               },
               {
                 "t": "p",
-                "x": "No llegó a confirmar un teléfono inteligente, pero fue más explícito sobre las gafas inteligentes, que Amazon no lanza desde la tercera generación de Echo Frames en 2023: “No estoy aquí diciendo que no vayamos a hacer gafas”. Alexa+, la versión de Alexa por suscripción con AI generativa, está hoy en los dispositivos Echo, pero todo apunta a que se extenderá más allá de ellos el próximo año."
-              },
-              {
-                "t": "p",
-                "x": "Panay dijo que la gente habla con Alexa+ entre dos y tres veces más y compra el triple. Pero el mercado de gadgets móviles de AI aún es incipiente y, en el informe de enero de Circana, el 35 por ciento de los adultos de EE. UU. (US) dijo no tener interés en contar con AI en sus dispositivos, lo que hace mucho más difícil vender un dispositivo móvil con Alexa+."
+                "x": "Roborock y Dreame han mostrado brazos acoplados a robots aspiradores, pero Nariyawala dice que Droid no es un robot aspirador y no sustituye a Matic. Su forma se acerca más a la de un humanoide, y su altura parece permitirle alcanzar mesas de centro e incluso encimeras. Está previsto que Droid debute en el CES el próximo mes."
               }
             ]
           }
@@ -315,165 +325,171 @@
       }
     },
     {
-      "id": "google-eyewear-us-onsale",
+      "id": "chamberlain-myq-optin-reversal",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
-      "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매에 들어갔다.",
-      "mini_headline": "Gemini 아이웨어 판매 시작",
+      "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
+      "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다.",
+      "mini_headline": "Chamberlain, 데이터 욕심 철회",
       "tool": "Gadgets",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+            "t": "img",
+            "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+            "cap": "Chamberlain의 차고 문 액세서리다."
           },
           {
             "t": "p",
-            "x": "Samsung과 함께 만든 Google의 지능형 아이웨어를 오늘부터 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini가 들어간 이 안경으로 70개 이상 언어 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 이용한다."
+            "x": "차고 문 액세서리 업체 Chamberlain은 앞서 서비스 약관을 바꿔 고객 데이터 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이 방침을 완전히 거둬들였다."
           },
           {
             "t": "p",
-            "x": "써 볼 만한 기능은 10가지다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 튼다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내도 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정하고 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
+            "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며 영상을 쓰는 AI 학습은 전적으로 opt-in 방식이라고 못 박는다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
           },
           {
             "t": "p",
-            "x": "내년에는 쓸모 있는 기능이 더 붙는다. U.S.와 한국에서 쓸 수 있다."
+            "x": "아직 완벽하진 않다. opt-in한 사용자는 여전히 해당 콘텐츠의 “비독점적이고 로열티 없는 전 세계적 권리”를 Chamberlain에 넘긴다. 영상을 쓰지 않는 AI는 약관에서 아예 빠졌다. 앞서 나온 Anomaly Detection 기능이 그렇다. 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google's Gemini eyewear\ngoes on sale in the US",
-          "body": "Intelligent eyewear from Gentle Monster and Warby Parker goes on sale in the US with 10 hands-free Gemini features.",
-          "mini_headline": "Gemini eyewear on sale",
+          "headline": "Chamberlain drops its claim\nto own myQ customer data",
+          "body": "Revised myQ terms say Chamberlain does not own user data and make AI training on customer videos fully opt-in.",
+          "mini_headline": "Chamberlain backs off data grab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "A garage-door accessory by Chamberlain."
               },
               {
                 "t": "p",
-                "x": "Starting today, you can buy our intelligent eyewear online and in retail stores at Gentle Monster and Warby Parker, built in collaboration with Samsung. With Gemini built in, these frames give you hands-free assistance with live translation across more than 70 languages, turn-by-turn directions, and spoken notifications."
+                "x": "Garage door accessory maker Chamberlain had changed its terms of service so that it claimed ownership over customer data, a forever license that could cover training its AI systems or selling it. Now, according to a report by The Verge, Chamberlain has completely backtracked."
               },
               {
                 "t": "p",
-                "x": "Here are 10 things to try: ask Gemini for help with “Hey, Gemini…” or show it what you’re looking at through the built-in camera; get live translation in your ear, powered by Google Translate; play music from YouTube Music, Spotify or Apple Music through open-ear speakers; get answers tailored to you with Personal Intelligence; capture photos with the 12-megapixel camera and record video in 3K or 2K HDR; get Google Maps directions in your ear (NAVER Maps and TMap in South Korea); set reminders and plans; take calls; hear spoken notifications (beta); and connect apps like Audible, Uber and Calm or control the glasses with a Wear OS watch."
+                "x": "The new terms, which go into effect on January 6, clearly state that Chamberlain Group does not own your data, and any AI training on these videos will be fully opt-in. \"As between you and CG, you retain all of your ownership rights in your content,\" the updated terms read. \"You can turn off video search, event descriptions and other Video AI Processing Features at any time.\""
               },
               {
                 "t": "p",
-                "x": "More helpful features are on the way next year. Available in the U.S. and Korea."
+                "x": "It's still not perfect: those who opt in still give Chamberlain a \"non-exclusive, royalty-free, worldwide right\" to that content. The terms also don't mention AI that doesn't use video, such as the earlier Anomaly Detection feature, which \"uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
-          "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매에 들어갔다.",
-          "mini_headline": "Gemini 아이웨어 판매 시작",
+          "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
+          "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다.",
+          "mini_headline": "Chamberlain, 데이터 욕심 철회",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlain의 차고 문 액세서리다."
               },
               {
                 "t": "p",
-                "x": "Samsung과 함께 만든 Google의 지능형 아이웨어를 오늘부터 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini가 들어간 이 안경으로 70개 이상 언어 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 이용한다."
+                "x": "차고 문 액세서리 업체 Chamberlain은 앞서 서비스 약관을 바꿔 고객 데이터 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이 방침을 완전히 거둬들였다."
               },
               {
                 "t": "p",
-                "x": "써 볼 만한 기능은 10가지다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 튼다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내도 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정하고 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
+                "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며 영상을 쓰는 AI 학습은 전적으로 opt-in 방식이라고 못 박는다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
               },
               {
                 "t": "p",
-                "x": "내년에는 쓸모 있는 기능이 더 붙는다. U.S.와 한국에서 쓸 수 있다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Las gafas Gemini de Google\nya se venden en EE. UU. (US)",
-          "body": "Las gafas de Gentle Monster y Warby Parker salen a la venta en EE. UU. (US) con 10 funciones manos libres de Gemini.",
-          "mini_headline": "Gafas Gemini a la venta",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Desde hoy se pueden comprar en línea y en las tiendas de Gentle Monster y Warby Parker nuestras gafas inteligentes, desarrolladas en colaboración con Samsung. Con Gemini integrado, estas monturas ofrecen asistencia manos libres con traducción en vivo en más de 70 idiomas, indicaciones paso a paso y notificaciones habladas."
-              },
-              {
-                "t": "p",
-                "x": "Estas son 10 cosas para probar: pedir ayuda a Gemini con “Hey, Gemini…” o mostrarle lo que se está viendo con la cámara integrada; recibir traducción en vivo al oído, con tecnología de Google Translate; reproducir música de YouTube Music, Spotify o Apple Music a través de altavoces abiertos; obtener respuestas personalizadas con Personal Intelligence; tomar fotos con la cámara de 12 megapíxeles y grabar video en 3K o 2K HDR; recibir indicaciones de Google Maps al oído (NAVER Maps y TMap en Corea del Sur); configurar recordatorios y planes; atender llamadas; escuchar notificaciones habladas (beta); y conectar apps como Audible, Uber y Calm o controlar las gafas con un reloj Wear OS."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año llegarán más funciones útiles. Disponible en EE. UU. (U.S.) y Corea."
+                "x": "아직 완벽하진 않다. opt-in한 사용자는 여전히 해당 콘텐츠의 “비독점적이고 로열티 없는 전 세계적 권리”를 Chamberlain에 넘긴다. 영상을 쓰지 않는 AI는 약관에서 아예 빠졌다. 앞서 나온 Anomaly Detection 기능이 그렇다. 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleのGemini\n眼鏡がUSで発売",
-          "body": "Gentle MonsterとWarby Parkerの10機能付き眼鏡がUSで発売された。",
-          "mini_headline": "Gemini眼鏡が発売",
+          "headline": "Chamberlain、\nmyQデータ所有を撤回",
+          "body": "myQ新規約でChamberlainはデータ所有を否定し、AI学習を完全オプトインにした。",
+          "mini_headline": "Chamberlain、データ囲い込みを撤回",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlainのガレージドア用アクセサリー。"
               },
               {
                 "t": "p",
-                "x": "本日から、Samsungと共同開発したインテリジェント眼鏡を、Gentle MonsterとWarby Parkerのオンラインストアと実店舗で購入できる。Geminiを内蔵したこのフレームは、70以上の言語に対応するライブ翻訳、ターンバイターンの道案内、音声通知をハンズフリーで提供する。"
+                "x": "ガレージドア用アクセサリーメーカーのChamberlainは利用規約を変更し、顧客データの所有権を主張していた。AIシステムの学習や販売にも使える無期限のライセンスだった。The Vergeの報道によると、Chamberlainはこの方針を完全に撤回した。"
               },
               {
                 "t": "p",
-                "x": "試したい10のこと。「Hey, Gemini…」とGeminiに助けを求めるか、内蔵カメラで見ているものを見せる。Google Translateによるライブ翻訳を耳元で聞く。オープンイヤー型スピーカーでYouTube Music、Spotify、Apple Musicの音楽を再生する。Personal Intelligenceで自分に合わせた回答を得る。12メガピクセルのカメラで写真を撮り、3K または 2K HDRで動画を録画する。Google Mapsの道案内を耳元で聞く（韓国ではNAVER MapsとTMap）。リマインダーや予定を設定する。通話する。音声通知を聞く（ベータ版）。Audible、Uber、Calmなどのアプリと連携するか、Wear OSウォッチで眼鏡を操作する。"
+                "x": "1月6日に発効する新しい規約は、Chamberlain Groupがユーザーのデータを所有しないこと、そしてこれらの動画を使ったAI学習は完全なopt-in(オプトイン)方式になることを明記している。更新された規約には「あなたとCGの間において、あなたは自身のコンテンツに関するすべての所有権を保持する」とある。「動画検索、イベントの説明、その他のVideo AI Processing Featuresはいつでもオフにできる」"
               },
               {
                 "t": "p",
-                "x": "来年にはさらに便利な機能が加わる予定だ。U.S.（米国）と韓国で提供される。"
+                "x": "それでも完璧ではない。オプトインしたユーザーは、そのコンテンツについて依然としてChamberlainに「非独占的、ロイヤルティフリー、全世界的な権利」を与える。また規約は、動画を使わないAIには触れていない。たとえば以前からあるAnomaly Detection機能は、「AIと機械学習を用いて、ユーザーと世帯の構成員が帰宅・外出するタイミングのパターンを認識しようとする」ものだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google的Gemini\n眼镜在US开售",
-          "body": "Gentle Monster与Warby Parker眼镜在US开售，具备10项免提功能。",
-          "mini_headline": "Gemini眼镜开售",
+          "headline": "Chamberlain放弃\nmyQ用户数据所有权",
+          "body": "修订后的myQ条款称Chamberlain不拥有用户数据，视频AI训练完全自愿。",
+          "mini_headline": "Chamberlain收回数据攫取",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlain的一款车库门配件。"
               },
               {
                 "t": "p",
-                "x": "即日起，与Samsung合作打造的智能眼镜可在Gentle Monster和Warby Parker的线上及线下门店购买。这些镜框内置Gemini，可免提提供覆盖70多种语言的实时翻译、逐向导航和语音通知。"
+                "x": "车库门配件制造商Chamberlain曾修改服务条款，声称拥有客户数据的所有权，这是一项可用于训练其AI系统或出售数据的永久许可。据The Verge报道，Chamberlain现已彻底收回这一做法。"
               },
               {
                 "t": "p",
-                "x": "可以尝试的10件事：用“Hey, Gemini…”向Gemini求助，或通过内置摄像头让它看到你眼前的事物；在耳边收听由Google Translate驱动的实时翻译；通过开放式扬声器播放YouTube Music、Spotify或Apple Music的音乐；借助Personal Intelligence获得为你量身定制的回答；用12-megapixel 摄像头拍照，并录制3K 或 2K HDR视频；在耳边收听Google Maps导航（在韩国为NAVER Maps和TMap）；设置提醒和计划；接听电话；收听语音通知（测试版）；连接Audible、Uber和Calm等应用，或用Wear OS手表控制眼镜。"
+                "x": "新条款将于1月6日生效，明确规定Chamberlain Group不拥有你的数据，任何利用这些视频进行的AI训练都将完全采用opt-in（选择加入）方式。更新后的条款写道：“在你与CG之间，你保留对你的内容的全部所有权。”“你可以随时关闭视频搜索、事件描述及其他Video AI Processing Features。”"
               },
               {
                 "t": "p",
-                "x": "更多实用功能将于明年推出。目前在U.S.（美国）和韩国提供。"
+                "x": "这仍不完美：选择加入的用户仍会授予Chamberlain对相关内容的“非独占、免版税、全球性的权利”。条款也没有提及不使用视频的AI，例如此前的Anomaly Detection功能，该功能“利用AI和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Chamberlain ya no reclama\nlos datos de clientes de myQ",
+          "body": "Los nuevos términos de myQ dicen que Chamberlain no posee los datos y que entrenar AI con videos será opt-in.",
+          "mini_headline": "Chamberlain renuncia a los datos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Un accesorio para puertas de garaje de Chamberlain."
+              },
+              {
+                "t": "p",
+                "x": "Chamberlain, fabricante de accesorios para puertas de garaje, había cambiado sus términos de servicio para reclamar la propiedad de los datos de los clientes, una licencia perpetua que podía abarcar el entrenamiento de sus sistemas de AI o su venta. Ahora, según un informe de The Verge, Chamberlain ha dado marcha atrás por completo."
+              },
+              {
+                "t": "p",
+                "x": "Los nuevos términos, que entran en vigor el 6 de enero, establecen claramente que Chamberlain Group no es dueña de tus datos y que cualquier entrenamiento de AI con estos videos será totalmente opt-in. “Entre tú y CG, conservas todos tus derechos de propiedad sobre tu contenido”, dicen los términos actualizados. “Puedes desactivar la búsqueda de video, las descripciones de eventos y otras Video AI Processing Features en cualquier momento”."
+              },
+              {
+                "t": "p",
+                "x": "Aún no es perfecto: quienes aceptan siguen otorgando a Chamberlain un “derecho no exclusivo, libre de regalías y mundial” sobre ese contenido. Los términos tampoco mencionan la AI que no usa video, como la anterior función Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”."
               }
             ]
           }
@@ -481,105 +497,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google의 Gemini\n아이웨어 미국(US) 출시",
-          "body": "Gemini 기능 10가지를 담은 스마트 안경이 미국(US)에서 판매를 시작했다.",
-          "mini_headline": "Gemini 아이웨어 판매 시작",
+          "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
+          "body": "Chamberlain은 myQ 데이터 소유를 접고 AI 학습은 선택제로 했다.",
+          "mini_headline": "Chamberlain, 데이터 욕심 철회",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlain의 차고 문 액세서리다."
               },
               {
                 "t": "p",
-                "x": "오늘부터 Samsung과 협업해 만든 Google의 지능형 아이웨어를 온라인과 Gentle Monster, Warby Parker 매장에서 살 수 있다. Gemini를 내장한 이 안경은 70개 이상 언어의 실시간 번역, 턴바이턴 길 안내, 음성 알림을 손을 쓰지 않고 제공한다."
+                "x": "차고 문 액세서리 업체 Chamberlain은 서비스 약관을 바꿔 고객 데이터에 대한 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이제 이 방침을 완전히 철회했다."
               },
               {
                 "t": "p",
-                "x": "써 볼 만한 기능 10가지는 다음과 같다. “Hey, Gemini…”로 Gemini에게 도움을 청하거나 내장 카메라로 지금 보는 것을 보여 준다. Google Translate 기반 실시간 번역을 귀로 듣는다. 오픈형 스피커로 YouTube Music, Spotify, Apple Music의 음악을 재생한다. Personal Intelligence로 나에게 맞춘 답을 받는다. 12메가픽셀 카메라로 사진을 찍고 3K 또는 2K HDR로 영상을 녹화한다. Google Maps 길 안내를 귀로 듣는다(한국에서는 NAVER Maps와 TMap). 리마인더와 일정을 설정한다. 전화를 받는다. 음성 알림을 듣는다(베타). Audible, Uber, Calm 같은 앱을 연결하거나 Wear OS 워치로 안경을 제어한다."
+                "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며, 이 영상들을 활용한 AI 학습은 전적으로 opt-in 방식이 된다고 명시한다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
               },
               {
                 "t": "p",
-                "x": "내년에는 더 유용한 기능이 추가된다. U.S.와 한국에서 이용할 수 있다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Las gafas Gemini de Google\nya se venden en EE. UU. (US)",
-          "body": "Las gafas de Gentle Monster y Warby Parker salen a la venta en EE. UU. (US) con 10 funciones manos libres de Gemini.",
-          "mini_headline": "Gafas Gemini a la venta",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Desde hoy se pueden comprar en línea y en las tiendas de Gentle Monster y Warby Parker nuestras gafas inteligentes, desarrolladas en colaboración con Samsung. Con Gemini integrado, estas monturas ofrecen asistencia manos libres con traducción en vivo en más de 70 idiomas, indicaciones paso a paso y notificaciones habladas."
-              },
-              {
-                "t": "p",
-                "x": "Estas son 10 cosas para probar: pedir ayuda a Gemini con “Hey, Gemini…” o mostrarle lo que se está viendo con la cámara integrada; recibir traducción en vivo al oído, con tecnología de Google Translate; reproducir música de YouTube Music, Spotify o Apple Music a través de altavoces abiertos; obtener respuestas personalizadas con Personal Intelligence; tomar fotos con la cámara de 12 megapíxeles y grabar video en 3K o 2K HDR; recibir indicaciones de Google Maps al oído (NAVER Maps y TMap en Corea del Sur); configurar recordatorios y planes; atender llamadas; escuchar notificaciones habladas (beta); y conectar apps como Audible, Uber y Calm o controlar las gafas con un reloj Wear OS."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año llegarán más funciones útiles. Disponible en EE. UU. (U.S.) y Corea."
+                "x": "아직 완벽하지는 않다. opt-in한 사용자는 여전히 해당 콘텐츠에 대해 Chamberlain에 “비독점적이고 로열티 없는 전 세계적 권리”를 준다. 약관은 영상을 쓰지 않는 AI도 언급하지 않는다. 앞서 나온 Anomaly Detection 기능이 그 예로, 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleのGemini\n眼鏡がUSで発売",
-          "body": "Gentle MonsterとWarby Parkerの10機能付き眼鏡がUSで発売された。",
-          "mini_headline": "Gemini眼鏡が発売",
+          "headline": "Chamberlain、\nmyQデータ所有を撤回",
+          "body": "myQ新規約でChamberlainはデータ所有を否定し、AI学習を完全オプトインにした。",
+          "mini_headline": "Chamberlain、データ囲い込みを撤回",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlainのガレージドア用アクセサリー。"
               },
               {
                 "t": "p",
-                "x": "本日から、Samsungと共同開発したインテリジェント眼鏡を、Gentle MonsterとWarby Parkerのオンラインストアと実店舗で購入できる。Geminiを内蔵したこのフレームは、70以上の言語に対応するライブ翻訳、ターンバイターンの道案内、音声通知をハンズフリーで提供する。"
+                "x": "ガレージドア用アクセサリーメーカーのChamberlainは利用規約を変更し、顧客データの所有権を主張していた。AIシステムの学習や販売にも使える無期限のライセンスだった。The Vergeの報道によると、Chamberlainはこの方針を完全に撤回した。"
               },
               {
                 "t": "p",
-                "x": "試したい10のこと。「Hey, Gemini…」とGeminiに助けを求めるか、内蔵カメラで見ているものを見せる。Google Translateによるライブ翻訳を耳元で聞く。オープンイヤー型スピーカーでYouTube Music、Spotify、Apple Musicの音楽を再生する。Personal Intelligenceで自分に合わせた回答を得る。12メガピクセルのカメラで写真を撮り、3K または 2K HDRで動画を録画する。Google Mapsの道案内を耳元で聞く（韓国ではNAVER MapsとTMap）。リマインダーや予定を設定する。通話する。音声通知を聞く（ベータ版）。Audible、Uber、Calmなどのアプリと連携するか、Wear OSウォッチで眼鏡を操作する。"
+                "x": "1月6日に発効する新しい規約は、Chamberlain Groupがユーザーのデータを所有しないこと、そしてこれらの動画を使ったAI学習は完全なopt-in(オプトイン)方式になることを明記している。更新された規約には「あなたとCGの間において、あなたは自身のコンテンツに関するすべての所有権を保持する」とある。「動画検索、イベントの説明、その他のVideo AI Processing Featuresはいつでもオフにできる」"
               },
               {
                 "t": "p",
-                "x": "来年にはさらに便利な機能が加わる予定だ。U.S.（米国）と韓国で提供される。"
+                "x": "それでも完璧ではない。オプトインしたユーザーは、そのコンテンツについて依然としてChamberlainに「非独占的、ロイヤルティフリー、全世界的な権利」を与える。また規約は、動画を使わないAIには触れていない。たとえば以前からあるAnomaly Detection機能は、「AIと機械学習を用いて、ユーザーと世帯の構成員が帰宅・外出するタイミングのパターンを認識しようとする」ものだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google的Gemini\n眼镜在US开售",
-          "body": "Gentle Monster与Warby Parker眼镜在US开售，具备10项免提功能。",
-          "mini_headline": "Gemini眼镜开售",
+          "headline": "Chamberlain放弃\nmyQ用户数据所有权",
+          "body": "修订后的myQ条款称Chamberlain不拥有用户数据，视频AI训练完全自愿。",
+          "mini_headline": "Chamberlain收回数据攫取",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google_gg_2026_reveal_16x9_edit_10_30fps_v12_1.mp4"
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Chamberlain的一款车库门配件。"
               },
               {
                 "t": "p",
-                "x": "即日起，与Samsung合作打造的智能眼镜可在Gentle Monster和Warby Parker的线上及线下门店购买。这些镜框内置Gemini，可免提提供覆盖70多种语言的实时翻译、逐向导航和语音通知。"
+                "x": "车库门配件制造商Chamberlain曾修改服务条款，声称拥有客户数据的所有权，这是一项可用于训练其AI系统或出售数据的永久许可。据The Verge报道，Chamberlain现已彻底收回这一做法。"
               },
               {
                 "t": "p",
-                "x": "可以尝试的10件事：用“Hey, Gemini…”向Gemini求助，或通过内置摄像头让它看到你眼前的事物；在耳边收听由Google Translate驱动的实时翻译；通过开放式扬声器播放YouTube Music、Spotify或Apple Music的音乐；借助Personal Intelligence获得为你量身定制的回答；用12-megapixel 摄像头拍照，并录制3K 或 2K HDR视频；在耳边收听Google Maps导航（在韩国为NAVER Maps和TMap）；设置提醒和计划；接听电话；收听语音通知（测试版）；连接Audible、Uber和Calm等应用，或用Wear OS手表控制眼镜。"
+                "x": "新条款将于1月6日生效，明确规定Chamberlain Group不拥有你的数据，任何利用这些视频进行的AI训练都将完全采用opt-in（选择加入）方式。更新后的条款写道：“在你与CG之间，你保留对你的内容的全部所有权。”“你可以随时关闭视频搜索、事件描述及其他Video AI Processing Features。”"
               },
               {
                 "t": "p",
-                "x": "更多实用功能将于明年推出。目前在U.S.（美国）和韩国提供。"
+                "x": "这仍不完美：选择加入的用户仍会授予Chamberlain对相关内容的“非独占、免版税、全球性的权利”。条款也没有提及不使用视频的AI，例如此前的Anomaly Detection功能，该功能“利用AI和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Chamberlain ya no reclama\nlos datos de clientes de myQ",
+          "body": "Los nuevos términos de myQ dicen que Chamberlain no posee los datos y que entrenar AI con videos será opt-in.",
+          "mini_headline": "Chamberlain renuncia a los datos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+                "cap": "Un accesorio para puertas de garaje de Chamberlain."
+              },
+              {
+                "t": "p",
+                "x": "Chamberlain, fabricante de accesorios para puertas de garaje, había cambiado sus términos de servicio para reclamar la propiedad de los datos de los clientes, una licencia perpetua que podía abarcar el entrenamiento de sus sistemas de AI o su venta. Ahora, según un informe de The Verge, Chamberlain ha dado marcha atrás por completo."
+              },
+              {
+                "t": "p",
+                "x": "Los nuevos términos, que entran en vigor el 6 de enero, establecen claramente que Chamberlain Group no es dueña de tus datos y que cualquier entrenamiento de AI con estos videos será totalmente opt-in. “Entre tú y CG, conservas todos tus derechos de propiedad sobre tu contenido”, dicen los términos actualizados. “Puedes desactivar la búsqueda de video, las descripciones de eventos y otras Video AI Processing Features en cualquier momento”."
+              },
+              {
+                "t": "p",
+                "x": "Aún no es perfecto: quienes aceptan siguen otorgando a Chamberlain un “derecho no exclusivo, libre de regalías y mundial” sobre ese contenido. Los términos tampoco mencionan la AI que no usa video, como la anterior función Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”."
               }
             ]
           }
@@ -587,273 +607,201 @@
       }
     },
     {
-      "id": "xiaomi-glasses-pro-launch",
+      "id": "silent-speech-river-telepath",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI Glasses Pro\nXiaomi 2,799위안",
-      "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
-      "mini_headline": "Xiaomi AI Glasses Pro",
+      "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
+      "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
+      "mini_headline": "무음 발화 읽는 웨어러블",
       "tool": "Gadgets",
-      "source": "Gizmochina",
-      "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
+            "t": "img",
+            "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+            "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 알아듣는 단어로 바꾼다. © River"
           },
           {
             "t": "p",
-            "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서 덕분에 빛을 69% 더 받아들인다. 4K 영상 외에 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정도 지원한다."
+            "x": "소리 내 말하지 않고도 AI 비서와 대화하는 ‘무음 발화(silent speech)’ 기기를 두고 여러 회사가 경쟁에 뛰어들었다. River의 무선 이어버드는 초음파와 외이도 기압, 골전도 감지를 한데 묶었다. 외이도 감지로는 턱과 혀, 입술 움직임을 추적한다."
           },
           {
             "t": "img",
-            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-            "cap": "Xiaomi AI Glasses Pro 디자인"
+            "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+            "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
           },
           {
             "t": "p",
-            "x": "디자인은 D자형(D-shaped) 사각형과 더 작은 반원형 두 가지다. 둘 다 프레임이 곡면이라 얼굴에 밀착된다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+            "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발 중이다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했다. 다만 이 기술이 들어간 Apple 제품은 아직 없다."
           },
           {
             "t": "p",
-            "x": "시선 추적 장치는 작은 코받침 안에 있다. 적외선 조명과 초소형 고속 카메라로 착용자의 시선을 따라간다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-            "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
-          },
-          {
-            "t": "p",
-            "x": "덕분에 메뉴 번역 같은 기능도 쓸 수 있다. 홍채 결제도 더했는데, Xiaomi는 금융급 보안을 갖췄다고 설명한다. 음성 명령으로 다른 Xiaomi 기기도 제어한다. Dolby 사운드를 지원하고 한 번 충전하면 최대 16시간 간다."
-          },
-          {
-            "t": "p",
-            "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
+            "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임을 늘 추적당하는 걸 받아들일지 묻는다. 이들 제품 중 아직 시중에서 쉽게 구할 수 있는 것은 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Xiaomi AI Glasses Pro\nlaunch at 2,799 yuan",
-          "body": "Xiaomi's AI Glasses Pro launches at 2,799 yuan with 4K recording, eye tracking, iris payments and a 16-hour battery.",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "Wearables race to read\nsilent speech for AI",
+          "body": "New earbuds, glasses and headphones aim to read lip, jaw and tongue movement so users can prompt AI without speaking.",
+          "mini_headline": "Wearables read silent speech",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomi has launched the AI Glasses Pro in China with 4K video recording, eye tracking, and iris-based payments in its smart eyewear lineup."
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "River's wireless earbuds use a suite of biometric sensors to turn your mouth movements into words that a chatbot could understand. © River"
               },
               {
                 "t": "p",
-                "x": "Xiaomi is pitching the glasses as a wearable first-person camera for vlogging. They use a new 1/2.76-inch sensor that captures 69% more light, according to the company. Along with 4K video, the camera supports 120fps slow-motion recording, dynamic photos, time-lapse clips, and AI stabilization."
+                "x": "Several companies are racing to build \"silent speech\" devices that let you talk to AI assistants without speaking aloud. River's wireless earbuds combine ultrasound, ear-canal air pressure and bone-conduction sensing, using ear canal sensing to track the movements in your jaw, tongue, and lips."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Pro Design"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "This is how Tacit envisions its lip-reading wireless headphones. © Tacit"
               },
               {
                 "t": "p",
-                "x": "You can choose between a D-shaped square design and a smaller semi-circular option. Both have curved frames that sit close to the face. The available colors are classic black, piano black, and transparent brown."
+                "x": "Tacit is developing wireless headphones that use radio waves to read facial and lip movements. Telepath offers a glasses attachment that reads the face with radio waves, and Subvocal makes radar-equipped glasses. Apple has acquired Q.Ai, an Israeli company that detects silent speech optically, for an undisclosed sum, though it hasn't appeared in any Apple product yet."
               },
               {
                 "t": "p",
-                "x": "The eye-tracking system is built into the compact nose pad. It combines an infrared light with a tiny high-speed camera to track where the wearer is looking. Xiaomi claims the glasses have a recognition error of less than 1.5 degrees when viewing an object from one meter away."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro Launch Specs Price"
-              },
-              {
-                "t": "p",
-                "x": "This also enables features such as menu translation. Xiaomi has added iris-based payments, which it describes as having financial-grade security. Voice commands can also control other Xiaomi devices. The glasses support Dolby sound and can run for up to 16 hours on a single charge."
-              },
-              {
-                "t": "p",
-                "x": "The Xiaomi AI Glasses Pro retails at 2,799 yuan (around $420) in China. Xiaomi has not announced a global release for the Pro model."
+                "x": "The author questions whether silent speech will feel natural and whether people will accept constant tracking of their facial movements. None of these products are widely available yet."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI Glasses Pro\nXiaomi 2,799위안",
-          "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
+          "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
+          "mini_headline": "무음 발화 읽는 웨어러블",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 알아듣는 단어로 바꾼다. © River"
               },
               {
                 "t": "p",
-                "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서 덕분에 빛을 69% 더 받아들인다. 4K 영상 외에 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정도 지원한다."
+                "x": "소리 내 말하지 않고도 AI 비서와 대화하는 ‘무음 발화(silent speech)’ 기기를 두고 여러 회사가 경쟁에 뛰어들었다. River의 무선 이어버드는 초음파와 외이도 기압, 골전도 감지를 한데 묶었다. 외이도 감지로는 턱과 혀, 입술 움직임을 추적한다."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Pro 디자인"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
               },
               {
                 "t": "p",
-                "x": "디자인은 D자형(D-shaped) 사각형과 더 작은 반원형 두 가지다. 둘 다 프레임이 곡면이라 얼굴에 밀착된다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+                "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발 중이다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했다. 다만 이 기술이 들어간 Apple 제품은 아직 없다."
               },
               {
                 "t": "p",
-                "x": "시선 추적 장치는 작은 코받침 안에 있다. 적외선 조명과 초소형 고속 카메라로 착용자의 시선을 따라간다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
-              },
-              {
-                "t": "p",
-                "x": "덕분에 메뉴 번역 같은 기능도 쓸 수 있다. 홍채 결제도 더했는데, Xiaomi는 금융급 보안을 갖췄다고 설명한다. 음성 명령으로 다른 Xiaomi 기기도 제어한다. Dolby 사운드를 지원하고 한 번 충전하면 최대 16시간 간다."
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Xiaomi lanza AI Glasses Pro\npor 2,799 yuanes",
-          "body": "Xiaomi lanza sus AI Glasses Pro por 2,799 yuanes con 4K, seguimiento ocular, pago por iris y 16 horas de batería.",
-          "mini_headline": "Xiaomi AI Glasses Pro",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Xiaomi ha lanzado en China las AI Glasses Pro, que suman grabación de video 4K, seguimiento ocular y pagos mediante el iris a su línea de gafas inteligentes."
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi presenta las gafas como una cámara en primera persona para hacer vlogs. Según la empresa, usan un nuevo sensor de 1/2.76 pulgadas que capta un 69% más de luz. Además de video 4K, la cámara admite grabación en cámara lenta a 120fps, fotos dinámicas, clips en time-lapse y estabilización por AI."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Diseño de las Xiaomi AI Glasses Pro"
-              },
-              {
-                "t": "p",
-                "x": "Se puede elegir entre un diseño cuadrado en forma de D y una opción semicircular más pequeña. Ambos tienen monturas curvas que se ajustan al rostro. Los colores disponibles son negro clásico, negro piano y marrón transparente."
-              },
-              {
-                "t": "p",
-                "x": "El sistema de seguimiento ocular está integrado en las compactas almohadillas nasales. Combina una luz infrarroja con una diminuta cámara de alta velocidad para seguir hacia dónde mira el usuario. Xiaomi asegura que las gafas tienen un error de reconocimiento inferior a 1.5 grados al mirar un objeto a un metro de distancia."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro: especificaciones y precio de lanzamiento"
-              },
-              {
-                "t": "p",
-                "x": "Esto también permite funciones como la traducción de menús. Xiaomi ha añadido pagos mediante el iris, con una seguridad que describe como de nivel financiero. Los comandos de voz también pueden controlar otros dispositivos Xiaomi. Las gafas admiten sonido Dolby y ofrecen hasta 16 horas de uso con una sola carga."
-              },
-              {
-                "t": "p",
-                "x": "Las Xiaomi AI Glasses Pro cuestan 2,799 yuanes (unos $420) en China. Xiaomi no ha anunciado un lanzamiento global del modelo Pro."
+                "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임을 늘 추적당하는 걸 받아들일지 묻는다. 이들 제품 중 아직 시중에서 쉽게 구할 수 있는 것은 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "XiaomiのAI眼鏡Pro\n2,799元で発売",
-          "body": "Xiaomi AI Glasses Proが2,799元で発売、4K 録画と虹彩決済対応。",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "ウェアラブル各社、\nAI向け無声発話の読取競争",
+          "body": "新型イヤホンや眼鏡、ヘッドホンは唇や顎、舌の動きを読み、声を出さずにAIを操る狙いだ。",
+          "mini_headline": "無声発話を読むウェアラブル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomiは中国でAI Glasses Proを発売した。スマート眼鏡のラインアップに、4K 動画撮影、アイトラッキング、虹彩認証による決済を加えた。"
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "Riverのワイヤレスイヤホンは複数の生体センサーで口の動きをチャットボットが理解できる言葉に変える。© River"
               },
               {
                 "t": "p",
-                "x": "Xiaomiはこの眼鏡を、vlog向けの装着型一人称カメラとして打ち出している。新しい1/2.76インチセンサーを採用し、同社によれば取り込む光の量は69%多い。4K 動画に加え、120fpsのスローモーション撮影、ダイナミックフォト、タイムラプス、AI手ブレ補正に対応する。"
+                "x": "声に出さずにAIアシスタントと話せる「無声発話(silent speech)」デバイスの開発競争に、複数の企業が乗り出している。Riverのワイヤレスイヤホンは超音波、外耳道の気圧、骨伝導センシングを組み合わせ、外耳道のセンシングで顎、舌、唇の動きを追跡する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Proのデザイン"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Tacitが構想する読唇型ワイヤレスヘッドホンのイメージ。© Tacit"
               },
               {
                 "t": "p",
-                "x": "D-shaped（D字型）のスクエアデザインと、より小ぶりな半円形デザインから選べる。いずれも顔に沿う曲面フレームだ。カラーはクラシックブラック、ピアノブラック、トランスペアレントブラウンが用意される。"
+                "x": "Tacitは電波で顔と唇の動きを読み取るワイヤレスヘッドホンを開発中だ。Telepathは電波で顔を読み取る眼鏡用アタッチメントを提供し、Subvocalはレーダーを搭載した眼鏡を手がける。Appleは無声発話を光学的に検出するイスラエル企業Q.Aiを非公表の金額で買収したが、その技術はまだどのApple製品にも搭載されていない。"
               },
               {
                 "t": "p",
-                "x": "アイトラッキング機構はコンパクトなノーズパッドに内蔵されている。赤外線ライトと小型の高速カメラを組み合わせ、装着者の視線の先を追跡する。Xiaomiによれば、一メートル先の物体を見たときの認識誤差は1.5度未満だという。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Proの発売、仕様、価格"
-              },
-              {
-                "t": "p",
-                "x": "これによりメニュー翻訳などの機能も使える。Xiaomiは虹彩認証による決済を追加し、金融グレードのセキュリティを備えるとしている。音声コマンドで他のXiaomiデバイスも操作できる。Dolbyサウンドに対応し、フル充電で最大16時間駆動する。"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi AI Glasses Proの中国での販売価格は2,799元（約$420）だ。XiaomiはProモデルのグローバル発売を発表していない。"
+                "x": "筆者は、無声発話が自然に感じられるのか、人々が顔の動きを常時追跡されることを受け入れるのかに疑問を呈している。これらの製品はいずれもまだ広く入手できる状況にない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xiaomi AI眼镜Pro\n售价2,799元",
-          "body": "Xiaomi AI Glasses Pro售价2,799元，支持4K 录像与虹膜支付。",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "可穿戴设备竞相读取\nAI无声语音",
+          "body": "新款耳塞、眼镜和头戴耳机试图读取唇、下颌和舌头动作，让用户无需出声即可向AI下指令。",
+          "mini_headline": "可穿戴设备读取无声语音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomi在中国发布AI Glasses Pro，为其智能眼镜产品线带来4K 视频录制、眼动追踪和基于虹膜的支付。"
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "River的无线耳塞利用一组生物传感器，将嘴部动作转换为聊天机器人能理解的文字。© River"
               },
               {
                 "t": "p",
-                "x": "Xiaomi将这款眼镜定位为用于vlog的可穿戴第一人称相机。据该公司介绍，它采用新的1/2.76英寸传感器，进光量多出69%。除4K 视频外，相机还支持120fps慢动作录制、动态照片、延时摄影和AI防抖。"
+                "x": "多家公司正竞相打造“无声语音”（silent speech）设备，让人无需出声就能与AI助手对话。River的无线耳塞结合了超声波、耳道气压和骨传导传感，通过耳道传感追踪下颌、舌头和嘴唇的动作。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Pro 设计"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "这是Tacit设想中的唇读无线耳机。© Tacit"
               },
               {
                 "t": "p",
-                "x": "用户可在D-shaped（D形）方形设计和更小巧的半圆形款式之间选择。两者都采用贴合面部的弧形镜框。可选颜色为经典黑、钢琴黑和透明棕。"
+                "x": "Tacit正在开发利用无线电波读取面部和嘴唇动作的无线耳机。Telepath推出了一款用无线电波读取面部的眼镜配件，Subvocal则在制造配备雷达的眼镜。Apple以未披露的金额收购了以光学方式检测无声语音的以色列公司Q.Ai，但该技术尚未出现在任何Apple产品中。"
               },
               {
                 "t": "p",
-                "x": "眼动追踪系统内置于小巧的鼻托中，结合红外光源与微型高速摄像头，追踪佩戴者的视线方向。Xiaomi称，在一米外观看物体时，识别误差小于1.5度。"
+                "x": "作者质疑无声语音是否会让人感觉自然，以及人们是否会接受面部动作被持续追踪。这些产品目前都还没有广泛上市。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los wearables compiten por\nleer el habla muda para AI",
+          "body": "Nuevos auriculares, gafas y cascos buscan leer labios, mandíbula y lengua para dar órdenes a la AI sin hablar.",
+          "mini_headline": "Wearables que leen el habla muda",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "Los auriculares inalámbricos de River usan un conjunto de sensores biométricos para convertir los movimientos de la boca en palabras que un chatbot podría entender. © River"
+              },
+              {
+                "t": "p",
+                "x": "Varias empresas compiten por crear dispositivos de “habla silenciosa” (silent speech) que permiten hablar con asistentes de AI sin decir nada en voz alta. Los auriculares inalámbricos de River combinan ultrasonido, presión de aire en el canal auditivo y detección por conducción ósea, y usan la detección en el canal auditivo para seguir los movimientos de la mandíbula, la lengua y los labios."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro 发布、规格与价格"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Así imagina Tacit sus cascos inalámbricos que leen los labios. © Tacit"
               },
               {
                 "t": "p",
-                "x": "这也让菜单翻译等功能成为可能。Xiaomi加入了基于虹膜的支付，并称其具备金融级安全性。语音指令还可控制其他Xiaomi设备。眼镜支持Dolby音效，充满电后最长可使用16小时。"
+                "x": "Tacit desarrolla cascos inalámbricos que usan ondas de radio para leer los movimientos de la cara y los labios. Telepath ofrece un accesorio para gafas que lee el rostro con ondas de radio, y Subvocal fabrica gafas equipadas con radar. Apple adquirió Q.Ai, una empresa israelí que detecta el habla silenciosa por medios ópticos, por una suma no revelada, aunque todavía no ha aparecido en ningún producto de Apple."
               },
               {
                 "t": "p",
-                "x": "Xiaomi AI Glasses Pro在中国的售价为2,799元（约$420）。Xiaomi尚未宣布Pro型号的全球发布计划。"
+                "x": "El autor se pregunta si el habla silenciosa resultará natural y si la gente aceptará el seguimiento constante de sus movimientos faciales. Ninguno de estos productos está ampliamente disponible todavía."
               }
             ]
           }
@@ -861,177 +809,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI Glasses Pro\nXiaomi 2,799위안",
-          "body": "Xiaomi AI Glasses Pro는 4K·16시간 배터리에 2,799위안이다.",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
+          "body": "새 이어버드·안경·헤드폰은 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
+          "mini_headline": "무음 발화 읽는 웨어러블",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomi가 중국에서 4K 영상 녹화, 시선 추적, 홍채 결제를 갖춘 스마트 안경 AI Glasses Pro를 출시했다."
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 이해할 수 있는 단어로 바꾼다. © River"
               },
               {
                 "t": "p",
-                "x": "Xiaomi는 이 안경을 브이로그용 착용형 일인칭 카메라로 내세운다. 회사에 따르면 새 1/2.76인치 센서를 써서 빛을 69% 더 받아들인다. 4K 영상과 함께 120fps 슬로모션 녹화, 다이내믹 사진, 타임랩스, AI 손떨림 보정을 지원한다."
+                "x": "여러 회사가 소리 내 말하지 않고도 AI 비서와 대화할 수 있는 ‘무음 발화(silent speech)’ 기기 개발 경쟁에 나섰다. River의 무선 이어버드는 초음파, 외이도 기압, 골전도 감지를 결합하고, 외이도 감지로 턱과 혀, 입술의 움직임을 추적한다."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Pro 디자인"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
               },
               {
                 "t": "p",
-                "x": "D자형(D-shaped) 사각 디자인과 더 작은 반원형 디자인 중에서 고를 수 있다. 둘 다 얼굴에 밀착되는 곡면 프레임을 갖췄다. 색상은 클래식 블랙, 피아노 블랙, 투명 브라운이다."
+                "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발하고 있다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했지만, 이 기술은 아직 어떤 Apple 제품에도 등장하지 않았다."
               },
               {
                 "t": "p",
-                "x": "시선 추적 시스템은 작은 코받침에 들어 있다. 적외선 조명과 초소형 고속 카메라를 결합해 착용자가 어디를 보는지 추적한다. Xiaomi는 한 미터 거리의 물체를 볼 때 인식 오차가 1.5도 미만이라고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro 출시 사양·가격"
-              },
-              {
-                "t": "p",
-                "x": "이를 통해 메뉴 번역 같은 기능도 쓸 수 있다. Xiaomi는 금융급 보안을 갖췄다고 설명하는 홍채 결제를 더했다. 음성 명령으로 다른 Xiaomi 기기도 제어할 수 있다. 안경은 Dolby 사운드를 지원하며 한 번 충전으로 최대 16시간 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi AI Glasses Pro의 중국 판매가는 2,799위안(약 $420)이다. Xiaomi는 Pro 모델의 글로벌 출시 계획을 발표하지 않았다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Xiaomi lanza AI Glasses Pro\npor 2,799 yuanes",
-          "body": "Xiaomi lanza sus AI Glasses Pro por 2,799 yuanes con 4K, seguimiento ocular, pago por iris y 16 horas de batería.",
-          "mini_headline": "Xiaomi AI Glasses Pro",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Xiaomi ha lanzado en China las AI Glasses Pro, que suman grabación de video 4K, seguimiento ocular y pagos mediante el iris a su línea de gafas inteligentes."
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi presenta las gafas como una cámara en primera persona para hacer vlogs. Según la empresa, usan un nuevo sensor de 1/2.76 pulgadas que capta un 69% más de luz. Además de video 4K, la cámara admite grabación en cámara lenta a 120fps, fotos dinámicas, clips en time-lapse y estabilización por AI."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Diseño de las Xiaomi AI Glasses Pro"
-              },
-              {
-                "t": "p",
-                "x": "Se puede elegir entre un diseño cuadrado en forma de D y una opción semicircular más pequeña. Ambos tienen monturas curvas que se ajustan al rostro. Los colores disponibles son negro clásico, negro piano y marrón transparente."
-              },
-              {
-                "t": "p",
-                "x": "El sistema de seguimiento ocular está integrado en las compactas almohadillas nasales. Combina una luz infrarroja con una diminuta cámara de alta velocidad para seguir hacia dónde mira el usuario. Xiaomi asegura que las gafas tienen un error de reconocimiento inferior a 1.5 grados al mirar un objeto a un metro de distancia."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro: especificaciones y precio de lanzamiento"
-              },
-              {
-                "t": "p",
-                "x": "Esto también permite funciones como la traducción de menús. Xiaomi ha añadido pagos mediante el iris, con una seguridad que describe como de nivel financiero. Los comandos de voz también pueden controlar otros dispositivos Xiaomi. Las gafas admiten sonido Dolby y ofrecen hasta 16 horas de uso con una sola carga."
-              },
-              {
-                "t": "p",
-                "x": "Las Xiaomi AI Glasses Pro cuestan 2,799 yuanes (unos $420) en China. Xiaomi no ha anunciado un lanzamiento global del modelo Pro."
+                "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임의 상시 추적을 받아들일지 의문을 제기한다. 이들 제품 가운데 아직 널리 구할 수 있는 것은 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "XiaomiのAI眼鏡Pro\n2,799元で発売",
-          "body": "Xiaomi AI Glasses Proが2,799元で発売、4K 録画と虹彩決済対応。",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "ウェアラブル各社、\nAI向け無声発話の読取競争",
+          "body": "新型イヤホンや眼鏡、ヘッドホンは唇や顎、舌の動きを読み、声を出さずにAIを操る狙いだ。",
+          "mini_headline": "無声発話を読むウェアラブル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomiは中国でAI Glasses Proを発売した。スマート眼鏡のラインアップに、4K 動画撮影、アイトラッキング、虹彩認証による決済を加えた。"
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "Riverのワイヤレスイヤホンは複数の生体センサーで口の動きをチャットボットが理解できる言葉に変える。© River"
               },
               {
                 "t": "p",
-                "x": "Xiaomiはこの眼鏡を、vlog向けの装着型一人称カメラとして打ち出している。新しい1/2.76インチセンサーを採用し、同社によれば取り込む光の量は69%多い。4K 動画に加え、120fpsのスローモーション撮影、ダイナミックフォト、タイムラプス、AI手ブレ補正に対応する。"
+                "x": "声に出さずにAIアシスタントと話せる「無声発話(silent speech)」デバイスの開発競争に、複数の企業が乗り出している。Riverのワイヤレスイヤホンは超音波、外耳道の気圧、骨伝導センシングを組み合わせ、外耳道のセンシングで顎、舌、唇の動きを追跡する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Proのデザイン"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Tacitが構想する読唇型ワイヤレスヘッドホンのイメージ。© Tacit"
               },
               {
                 "t": "p",
-                "x": "D-shaped（D字型）のスクエアデザインと、より小ぶりな半円形デザインから選べる。いずれも顔に沿う曲面フレームだ。カラーはクラシックブラック、ピアノブラック、トランスペアレントブラウンが用意される。"
+                "x": "Tacitは電波で顔と唇の動きを読み取るワイヤレスヘッドホンを開発中だ。Telepathは電波で顔を読み取る眼鏡用アタッチメントを提供し、Subvocalはレーダーを搭載した眼鏡を手がける。Appleは無声発話を光学的に検出するイスラエル企業Q.Aiを非公表の金額で買収したが、その技術はまだどのApple製品にも搭載されていない。"
               },
               {
                 "t": "p",
-                "x": "アイトラッキング機構はコンパクトなノーズパッドに内蔵されている。赤外線ライトと小型の高速カメラを組み合わせ、装着者の視線の先を追跡する。Xiaomiによれば、一メートル先の物体を見たときの認識誤差は1.5度未満だという。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Proの発売、仕様、価格"
-              },
-              {
-                "t": "p",
-                "x": "これによりメニュー翻訳などの機能も使える。Xiaomiは虹彩認証による決済を追加し、金融グレードのセキュリティを備えるとしている。音声コマンドで他のXiaomiデバイスも操作できる。Dolbyサウンドに対応し、フル充電で最大16時間駆動する。"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi AI Glasses Proの中国での販売価格は2,799元（約$420）だ。XiaomiはProモデルのグローバル発売を発表していない。"
+                "x": "筆者は、無声発話が自然に感じられるのか、人々が顔の動きを常時追跡されることを受け入れるのかに疑問を呈している。これらの製品はいずれもまだ広く入手できる状況にない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xiaomi AI眼镜Pro\n售价2,799元",
-          "body": "Xiaomi AI Glasses Pro售价2,799元，支持4K 录像与虹膜支付。",
-          "mini_headline": "Xiaomi AI Glasses Pro",
+          "headline": "可穿戴设备竞相读取\nAI无声语音",
+          "body": "新款耳塞、眼镜和头戴耳机试图读取唇、下颌和舌头动作，让用户无需出声即可向AI下指令。",
+          "mini_headline": "可穿戴设备读取无声语音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Xiaomi在中国发布AI Glasses Pro，为其智能眼镜产品线带来4K 视频录制、眼动追踪和基于虹膜的支付。"
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "River的无线耳塞利用一组生物传感器，将嘴部动作转换为聊天机器人能理解的文字。© River"
               },
               {
                 "t": "p",
-                "x": "Xiaomi将这款眼镜定位为用于vlog的可穿戴第一人称相机。据该公司介绍，它采用新的1/2.76英寸传感器，进光量多出69%。除4K 视频外，相机还支持120fps慢动作录制、动态照片、延时摄影和AI防抖。"
+                "x": "多家公司正竞相打造“无声语音”（silent speech）设备，让人无需出声就能与AI助手对话。River的无线耳塞结合了超声波、耳道气压和骨传导传感，通过耳道传感追踪下颌、舌头和嘴唇的动作。"
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Design.jpg",
-                "cap": "Xiaomi AI Glasses Pro 设计"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "这是Tacit设想中的唇读无线耳机。© Tacit"
               },
               {
                 "t": "p",
-                "x": "用户可在D-shaped（D形）方形设计和更小巧的半圆形款式之间选择。两者都采用贴合面部的弧形镜框。可选颜色为经典黑、钢琴黑和透明棕。"
+                "x": "Tacit正在开发利用无线电波读取面部和嘴唇动作的无线耳机。Telepath推出了一款用无线电波读取面部的眼镜配件，Subvocal则在制造配备雷达的眼镜。Apple以未披露的金额收购了以光学方式检测无声语音的以色列公司Q.Ai，但该技术尚未出现在任何Apple产品中。"
               },
               {
                 "t": "p",
-                "x": "眼动追踪系统内置于小巧的鼻托中，结合红外光源与微型高速摄像头，追踪佩戴者的视线方向。Xiaomi称，在一米外观看物体时，识别误差小于1.5度。"
+                "x": "作者质疑无声语音是否会让人感觉自然，以及人们是否会接受面部动作被持续追踪。这些产品目前都还没有广泛上市。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los wearables compiten por\nleer el habla muda para AI",
+          "body": "Nuevos auriculares, gafas y cascos buscan leer labios, mandíbula y lengua para dar órdenes a la AI sin hablar.",
+          "mini_headline": "Wearables que leen el habla muda",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+                "cap": "Los auriculares inalámbricos de River usan un conjunto de sensores biométricos para convertir los movimientos de la boca en palabras que un chatbot podría entender. © River"
+              },
+              {
+                "t": "p",
+                "x": "Varias empresas compiten por crear dispositivos de “habla silenciosa” (silent speech) que permiten hablar con asistentes de AI sin decir nada en voz alta. Los auriculares inalámbricos de River combinan ultrasonido, presión de aire en el canal auditivo y detección por conducción ósea, y usan la detección en el canal auditivo para seguir los movimientos de la mandíbula, la lengua y los labios."
               },
               {
                 "t": "img",
-                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-AI-Glasses-Pro-Launch-Specs-Price.jpg",
-                "cap": "Xiaomi AI Glasses Pro 发布、规格与价格"
+                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+                "cap": "Así imagina Tacit sus cascos inalámbricos que leen los labios. © Tacit"
               },
               {
                 "t": "p",
-                "x": "这也让菜单翻译等功能成为可能。Xiaomi加入了基于虹膜的支付，并称其具备金融级安全性。语音指令还可控制其他Xiaomi设备。眼镜支持Dolby音效，充满电后最长可使用16小时。"
+                "x": "Tacit desarrolla cascos inalámbricos que usan ondas de radio para leer los movimientos de la cara y los labios. Telepath ofrece un accesorio para gafas que lee el rostro con ondas de radio, y Subvocal fabrica gafas equipadas con radar. Apple adquirió Q.Ai, una empresa israelí que detecta el habla silenciosa por medios ópticos, por una suma no revelada, aunque todavía no ha aparecido en ningún producto de Apple."
               },
               {
                 "t": "p",
-                "x": "Xiaomi AI Glasses Pro在中国的售价为2,799元（约$420）。Xiaomi尚未宣布Pro型号的全球发布计划。"
+                "x": "El autor se pregunta si el habla silenciosa resultará natural y si la gente aceptará el seguimiento constante de sus movimientos faciales. Ninguno de estos productos está ampliamente disponible todavía."
               }
             ]
           }
@@ -1039,15 +939,15 @@
       }
     },
     {
-      "id": "nintendo-ndsr-upscaler",
+      "id": "amazon-bee-eclipse-handson",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
-      "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
-      "mini_headline": "Nintendo의 숨은 AI 업스케일러",
+      "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
+      "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다.",
+      "mini_headline": "Amazon Bee Eclipse의 엿듣기",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1055,395 +955,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+            "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
           },
           {
             "t": "p",
-            "x": "2024년 말 이미 AI-powered 이미지 업스케일링을 다룬 Nintendo 특허가 보도됐고, 당시에는 Switch 2가 DLSS를 지원한다는 신호로 읽혔다. 그런데 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰인 것으로 보이지만 공식 발표는 아직 없다."
+            "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 녹음 기기인데, 배터리는 몇 주씩 가고 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 사들였다. Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
           },
           {
             "t": "p",
-            "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했다."
-          },
-          {
-            "t": "p",
-            "x": "DLSS는 시간적 방식을 쓰지만 NDSR은 현재 프레임만 보는 공간적 업스케일링에 기댄다. 다만 DLSS처럼 Nvidia GPU의 Tensor 코어를 쓴다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+            "x": "Bee는 대화를 듣고 요약과 녹취록, 할 일 목록, ‘Grow’라는 인사이트를 만들어 낸다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-            "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-            "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+            "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
           },
           {
             "t": "p",
-            "x": "칩 제조사를 바꿀 때를 대비해 Nintendo가 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있다. 업스케일링에 들이는 연산 능력을 직접 조절하려 한다는 해석도 나온다. Nintendo는 아직 입장을 밝히지 않았다."
+            "x": "한 통화에서는 두 친구 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸다. 그래도 $1,000 Venmo 송금을 두고 한 비꼬는 농담은 놓치지 않았다. 배터리가 세 주나 가다 보니 필자는 묻는다. 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을까."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Switch 2 quietly runs\nNintendo's own AI upscaler",
-          "body": "Since launch, some Switch 2 games have apparently used Nintendo's own AI-based upscaler, NDSR, rather than Nvidia DLSS.",
-          "mini_headline": "Nintendo's hidden AI upscaler",
+          "headline": "Amazon's pink Bee Eclipse\nhears every conversation",
+          "body": "Amazon's credit-card-sized Bee Eclipse clips to a phone and turns the conversations it overhears into AI insights.",
+          "mini_headline": "Amazon's Bee Eclipse listens in",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Back in late 2024, there were already reports of a Nintendo patent for AI-powered image upscaling, interpreted as a hint that the Switch 2 would support DLSS. As it now turns out, Nintendo may have been describing a proprietary solution called NDSR, which has apparently been in use since the Switch 2 launched but has yet to be officially unveiled."
+                "x": "For about four days, the writer carried the Amazon Bee Eclipse everywhere: a credit-card-sized recording device with a weeks-long battery life that magnetically attaches to the back of a phone. Amazon acquired the AI wearables startup Bee last year; the Eclipse and the Frontier wristband are its first products in a category it calls \"ambient AI.\""
               },
               {
                 "t": "p",
-                "x": "According to dataminer OatmealDome, NDSR is used in Mario Kart World, Donkey Kong Bananza and Kirby Air Riders, among others. Digital Foundry had previously assumed Donkey Kong Bananza was using AMD's FSR 1."
-              },
-              {
-                "t": "p",
-                "x": "While DLSS takes a temporal approach, NDSR relies on spatial upscaling, working exclusively with the current frame – using the same Tensor cores on the Nvidia GPU that DLSS uses. It is likely less computationally demanding but falls well short of DLSS in image quality."
+                "x": "Bee listens to your conversations and generates summaries, transcripts, to-do lists, and insights called 'Grow.' It processes conversations on the device, encrypts the transcripts, and immediately deletes the audio recordings. On a morning walk, it transcribed a conversation between strangers about childcare."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "NDSR comparison at 8x magnification. (Pictured: A screenshot from oatmealdome.me.)"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "DLSS comparison at 8x magnification. (Pictured: A screenshot from oatmealdome.me.)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "One theory is that Nintendo wants to avoid relying on proprietary Nvidia technology should it switch chip makers; others believe it wants control over how much processing power goes to upscaling. Nintendo has yet to comment."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Switch 2 usa en silencio\nun reescalador AI de Nintendo",
-          "body": "Algunos juegos de Switch 2 usan al parecer NDSR, un reescalador AI-based de Nintendo, y no Nvidia DLSS.",
-          "mini_headline": "El reescalador AI oculto de Nintendo",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Ya a finales de 2024 se informó de una patente de Nintendo sobre reescalado de imagen AI-powered, interpretada como una señal de que Switch 2 sería compatible con DLSS. Ahora parece que Nintendo podría haber estado describiendo una solución propia llamada NDSR, que al parecer se usa desde el lanzamiento de Switch 2 pero aún no se ha presentado oficialmente."
-              },
-              {
-                "t": "p",
-                "x": "Según el dataminer OatmealDome, NDSR se usa en Mario Kart World, Donkey Kong Bananza y Kirby Air Riders, entre otros. Digital Foundry había supuesto antes que Donkey Kong Bananza usaba FSR 1 de AMD."
-              },
-              {
-                "t": "p",
-                "x": "Mientras DLSS adopta un enfoque temporal, NDSR se basa en un reescalado espacial y trabaja solo con el fotograma actual, usando los mismos núcleos Tensor de la GPU de Nvidia que emplea DLSS. Probablemente exige menos cálculo, pero queda muy por debajo de DLSS en calidad de imagen."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "Comparación de NDSR con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "Comparación de DLSS con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
-              },
-              {
-                "t": "p",
-                "x": "Una teoría es que Nintendo quiere evitar depender de tecnología propietaria de Nvidia por si cambia de fabricante de chips; otros creen que busca controlar cuánta potencia de procesamiento se dedica al reescalado. Nintendo aún no ha hecho comentarios."
+                "x": "On one call, Bee struggled to distinguish between two friends' voices, blending them into one person, yet it caught a sarcastic joke about a $1,000 Venmo payment. With three weeks of battery life, the writer asks how long a thin, discreet Bee could record unnoticed if planted in someone's home."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
-          "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
-          "mini_headline": "Nintendo의 숨은 AI 업스케일러",
+          "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
+          "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다.",
+          "mini_headline": "Amazon Bee Eclipse의 엿듣기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "2024년 말 이미 AI-powered 이미지 업스케일링을 다룬 Nintendo 특허가 보도됐고, 당시에는 Switch 2가 DLSS를 지원한다는 신호로 읽혔다. 그런데 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰인 것으로 보이지만 공식 발표는 아직 없다."
+                "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 녹음 기기인데, 배터리는 몇 주씩 가고 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 사들였다. Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
               },
               {
                 "t": "p",
-                "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했다."
-              },
-              {
-                "t": "p",
-                "x": "DLSS는 시간적 방식을 쓰지만 NDSR은 현재 프레임만 보는 공간적 업스케일링에 기댄다. 다만 DLSS처럼 Nvidia GPU의 Tensor 코어를 쓴다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+                "x": "Bee는 대화를 듣고 요약과 녹취록, 할 일 목록, ‘Grow’라는 인사이트를 만들어 낸다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "칩 제조사를 바꿀 때를 대비해 Nintendo가 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있다. 업스케일링에 들이는 연산 능력을 직접 조절하려 한다는 해석도 나온다. Nintendo는 아직 입장을 밝히지 않았다."
+                "x": "한 통화에서는 두 친구 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸다. 그래도 $1,000 Venmo 송금을 두고 한 비꼬는 농담은 놓치지 않았다. 배터리가 세 주나 가다 보니 필자는 묻는다. 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을까."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Switch 2が密かに使う\nNintendo独自AI",
-          "body": "Switch 2の一部ゲームはDLSSでなくAI-basedのNDSRを使っていたようだ。",
-          "mini_headline": "Nintendoの隠れたAIアップスケーラー",
+          "headline": "AmazonのピンクBee\nEclipseは全会話を聞く",
+          "body": "AmazonのBee Eclipseはスマホに付き、耳にした会話をAIの洞察に変える。",
+          "mini_headline": "AmazonのBee Eclipseが聞いている",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "2024年末には、AI-poweredの画像アップスケーリングに関するNintendoの特許がすでに報じられ、Switch 2がDLSSに対応する兆しと受け止められていた。だが実際には、Nintendoが記していたのはNDSRという独自技術だった可能性がある。NDSRはSwitch 2の発売当初から使われていたとみられるが、まだ正式には発表されていない。"
+                "x": "筆者は四日ほど、Amazon Bee Eclipseをどこへでも持ち歩いた。クレジットカード大の録音デバイスで、バッテリーは数週間もち、スマートフォンの背面に磁石で取り付けられる。Amazonは昨年、AIウェアラブルのスタートアップBeeを買収しており、EclipseとFrontierリストバンドは、同社が「ambient AI(アンビエントAI)」と呼ぶカテゴリーの最初の製品だ。"
               },
               {
                 "t": "p",
-                "x": "データマイナーのOatmealDomeによると、NDSRはMario Kart World、Donkey Kong Bananza、Kirby Air Ridersなどで使われている。Digital Foundryは以前、Donkey Kong BananzaがAMDのFSR 1を使っていると推測していた。"
-              },
-              {
-                "t": "p",
-                "x": "DLSSが時間方向の手法を取るのに対し、NDSRは現在のフレームだけを使う空間的アップスケーリングに頼る。使うのはDLSSと同じNvidia GPUのTensorコアだ。計算負荷はおそらく軽いが、画質ではDLSSに大きく及ばない。"
+                "x": "Beeは会話を聞き取り、要約や文字起こし、ToDoリスト、そして「Grow」と呼ばれる洞察を生成する。会話はデバイス上で処理し、文字起こしを暗号化したうえで、音声録音はすぐに削除する。朝の散歩中には、見知らぬ人同士の子育てをめぐる会話を文字に起こしていた。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 拡大でのNDSR比較。（画像：oatmealdome.meのスクリーンショット）"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 拡大でのDLSS比較。（画像：oatmealdome.meのスクリーンショット）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "Nintendoがチップメーカーを切り替えた場合に備え、Nvidia独自の技術への依存を避けたいのだという説がある。アップスケーリングに回す処理能力を自ら管理したいのだとみる向きもある。Nintendoはまだコメントしていない。"
+                "x": "ある通話では、Beeは二人の友人の声を区別できず一人の人物としてまとめてしまったが、$1,000のVenmo送金をめぐる皮肉な冗談はしっかり拾っていた。バッテリーが三週間もつことから、筆者は、薄く目立たないBeeを誰かの家に仕掛けたら、気づかれずにどれだけ長く録音できるのかと問いかける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Switch 2暗中使用\nNintendo自研AI",
-          "body": "部分Switch 2游戏似乎在用Nintendo的AI-based NDSR，而非DLSS。",
-          "mini_headline": "Nintendo隐藏的AI超分技术",
+          "headline": "Amazon粉色Bee\nEclipse会听所有对话",
+          "body": "Amazon信用卡大小的Bee Eclipse吸附在手机上，把听到的对话变成AI洞察。",
+          "mini_headline": "Amazon的Bee Eclipse在偷听",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "早在2024年底，就有报道称Nintendo拥有一项AI-powered图像超分辨率专利，并被解读为Switch 2将支持DLSS的迹象。如今看来，Nintendo描述的可能是一套名为NDSR的自研方案。它似乎自Switch 2发售以来就在使用，但尚未正式公布。"
+                "x": "作者带着Amazon Bee Eclipse走到哪儿都不离身，持续了大约四天。这是一款信用卡大小的录音设备，电池续航长达数周，可通过磁力吸附在手机背面。Amazon去年收购了AI可穿戴初创公司Bee；Eclipse和Frontier腕带是其在所谓“ambient AI”（环境AI）品类中的首批产品。"
               },
               {
                 "t": "p",
-                "x": "据数据挖掘者OatmealDome称，Mario Kart World、Donkey Kong Bananza和Kirby Air Riders等游戏都使用了NDSR。Digital Foundry此前曾推测Donkey Kong Bananza使用的是AMD的FSR 1。"
-              },
-              {
-                "t": "p",
-                "x": "DLSS采用时间性方法，而NDSR依靠空间超分，只处理当前帧，使用的是与DLSS相同的Nvidia GPU Tensor核心。它的计算开销可能更低，但画质远不及DLSS。"
+                "x": "Bee会聆听你的对话，并生成摘要、文字记录、待办清单以及名为“Grow”的洞察。它在设备端处理对话，对文字记录加密，并立即删除音频录音。在一次晨间散步中，它转录了陌生人之间关于育儿的一段对话。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 放大下的NDSR对比。（图：oatmealdome.me截图）"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 放大下的DLSS对比。（图：oatmealdome.me截图）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "一种说法是，Nintendo希望在更换芯片厂商时不必依赖Nvidia的专有技术；也有人认为它想自行掌控用于超分的算力。Nintendo尚未置评。"
+                "x": "在一次通话中，Bee难以区分两位朋友的声音，把他们合并成了一个人，却捕捉到了一个关于$1,000 Venmo转账的讽刺玩笑。凭借三周的电池续航，作者不禁发问：如果把一台轻薄、不起眼的Bee偷偷放在别人家里，它能在不被察觉的情况下录多久？"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El Bee Eclipse rosa de Amazon\nescucha cada conversación",
+          "body": "El Bee Eclipse de Amazon, del tamaño de una tarjeta, se sujeta al móvil y convierte lo que oye en análisis con AI.",
+          "mini_headline": "El Bee Eclipse de Amazon escucha",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "Durante unos cuatro días, la autora llevó a todas partes el Amazon Bee Eclipse: un dispositivo de grabación del tamaño de una tarjeta de crédito, con una batería que dura semanas y que se fija magnéticamente a la parte trasera del teléfono. Amazon adquirió el año pasado la startup de wearables de AI Bee; el Eclipse y la pulsera Frontier son sus primeros productos en una categoría que llama “ambient AI”."
+              },
+              {
+                "t": "p",
+                "x": "Bee escucha tus conversaciones y genera resúmenes, transcripciones, listas de tareas y análisis llamados ‘Grow’. Procesa las conversaciones en el propio dispositivo, cifra las transcripciones y elimina de inmediato las grabaciones de audio. En un paseo matutino, transcribió una conversación entre desconocidos sobre el cuidado de los hijos."
+              },
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+              },
+              {
+                "t": "p",
+                "x": "En una llamada, Bee tuvo dificultades para distinguir las voces de dos amigos y las fusionó en una sola persona, pero captó una broma sarcástica sobre un pago de $1,000 por Venmo. Con tres semanas de batería, la autora se pregunta cuánto tiempo podría grabar sin ser detectado un Bee delgado y discreto si se dejara escondido en la casa de alguien."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Switch 2 usa en silencio\nun reescalador AI de Nintendo",
-          "body": "Algunos juegos de Switch 2 usan al parecer NDSR, un reescalador AI-based de Nintendo, y no Nvidia DLSS.",
-          "mini_headline": "El reescalador AI oculto de Nintendo",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Ya a finales de 2024 se informó de una patente de Nintendo sobre reescalado de imagen AI-powered, interpretada como una señal de que Switch 2 sería compatible con DLSS. Ahora parece que Nintendo podría haber estado describiendo una solución propia llamada NDSR, que al parecer se usa desde el lanzamiento de Switch 2 pero aún no se ha presentado oficialmente."
-              },
-              {
-                "t": "p",
-                "x": "Según el dataminer OatmealDome, NDSR se usa en Mario Kart World, Donkey Kong Bananza y Kirby Air Riders, entre otros. Digital Foundry había supuesto antes que Donkey Kong Bananza usaba FSR 1 de AMD."
-              },
-              {
-                "t": "p",
-                "x": "Mientras DLSS adopta un enfoque temporal, NDSR se basa en un reescalado espacial y trabaja solo con el fotograma actual, usando los mismos núcleos Tensor de la GPU de Nvidia que emplea DLSS. Probablemente exige menos cálculo, pero queda muy por debajo de DLSS en calidad de imagen."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "Comparación de NDSR con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "Comparación de DLSS con ampliación 8x. (Imagen: captura de oatmealdome.me.)"
-              },
-              {
-                "t": "p",
-                "x": "Una teoría es que Nintendo quiere evitar depender de tecnología propietaria de Nvidia por si cambia de fabricante de chips; otros creen que busca controlar cuánta potencia de procesamiento se dedica al reescalado. Nintendo aún no ha hecho comentarios."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Switch 2 속 숨은\nNintendo 업스케일러",
-          "body": "Switch 2 일부 게임은 DLSS 대신 AI-based NDSR을 써 왔다.",
-          "mini_headline": "Nintendo의 숨은 AI 업스케일러",
+          "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
+          "body": "Amazon Bee Eclipse는 폰에 붙어 엿들은 대화를 AI 통찰로 바꾼다.",
+          "mini_headline": "Amazon Bee Eclipse의 엿듣기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "2024년 말에도 이미 AI-powered 이미지 업스케일링에 관한 Nintendo 특허가 보도됐고, 이는 Switch 2가 DLSS를 지원한다는 신호로 해석됐다. 이제 보니 Nintendo가 설명한 것은 NDSR이라는 자체 기술이었을 수 있다. NDSR은 Switch 2 출시 때부터 쓰여 온 것으로 보이지만 아직 공식 발표되지 않았다."
+                "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 크기의 녹음 기기로, 배터리가 몇 주씩 가며 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 인수했고, Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
               },
               {
                 "t": "p",
-                "x": "데이터마이너 OatmealDome에 따르면 NDSR은 Mario Kart World, Donkey Kong Bananza, Kirby Air Riders 등에 쓰였다. Digital Foundry는 앞서 Donkey Kong Bananza가 AMD의 FSR 1을 쓴다고 추정했었다."
-              },
-              {
-                "t": "p",
-                "x": "DLSS가 시간적 방식을 쓰는 반면, NDSR은 현재 프레임만으로 작동하는 공간적 업스케일링에 의존하며, DLSS와 같은 Nvidia GPU의 Tensor 코어를 사용한다. 연산 부담은 덜하겠지만 화질은 DLSS에 한참 못 미친다."
+                "x": "Bee는 대화를 듣고 요약, 녹취록, 할 일 목록, 그리고 ‘Grow’라 불리는 인사이트를 만든다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 확대한 NDSR 비교. (사진: oatmealdome.me 스크린숏)"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 확대한 DLSS 비교. (사진: oatmealdome.me 스크린숏)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "Nintendo가 칩 제조사를 바꿀 경우에 대비해 Nvidia 자체 기술에 기대지 않으려 한다는 견해가 있고, 업스케일링에 들어가는 연산 능력을 직접 조절하려 한다는 견해도 있다. Nintendo는 아직 입장을 밝히지 않았다."
+                "x": "한 통화에서 Bee는 두 친구의 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸지만, $1,000 Venmo 송금을 두고 한 비꼬는 농담은 잡아냈다. 배터리가 세 주 동안 가는 만큼, 필자는 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을지 묻는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Switch 2が密かに使う\nNintendo独自AI",
-          "body": "Switch 2の一部ゲームはDLSSでなくAI-basedのNDSRを使っていたようだ。",
-          "mini_headline": "Nintendoの隠れたAIアップスケーラー",
+          "headline": "AmazonのピンクBee\nEclipseは全会話を聞く",
+          "body": "AmazonのBee Eclipseはスマホに付き、耳にした会話をAIの洞察に変える。",
+          "mini_headline": "AmazonのBee Eclipseが聞いている",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "2024年末には、AI-poweredの画像アップスケーリングに関するNintendoの特許がすでに報じられ、Switch 2がDLSSに対応する兆しと受け止められていた。だが実際には、Nintendoが記していたのはNDSRという独自技術だった可能性がある。NDSRはSwitch 2の発売当初から使われていたとみられるが、まだ正式には発表されていない。"
+                "x": "筆者は四日ほど、Amazon Bee Eclipseをどこへでも持ち歩いた。クレジットカード大の録音デバイスで、バッテリーは数週間もち、スマートフォンの背面に磁石で取り付けられる。Amazonは昨年、AIウェアラブルのスタートアップBeeを買収しており、EclipseとFrontierリストバンドは、同社が「ambient AI(アンビエントAI)」と呼ぶカテゴリーの最初の製品だ。"
               },
               {
                 "t": "p",
-                "x": "データマイナーのOatmealDomeによると、NDSRはMario Kart World、Donkey Kong Bananza、Kirby Air Ridersなどで使われている。Digital Foundryは以前、Donkey Kong BananzaがAMDのFSR 1を使っていると推測していた。"
-              },
-              {
-                "t": "p",
-                "x": "DLSSが時間方向の手法を取るのに対し、NDSRは現在のフレームだけを使う空間的アップスケーリングに頼る。使うのはDLSSと同じNvidia GPUのTensorコアだ。計算負荷はおそらく軽いが、画質ではDLSSに大きく及ばない。"
+                "x": "Beeは会話を聞き取り、要約や文字起こし、ToDoリスト、そして「Grow」と呼ばれる洞察を生成する。会話はデバイス上で処理し、文字起こしを暗号化したうえで、音声録音はすぐに削除する。朝の散歩中には、見知らぬ人同士の子育てをめぐる会話を文字に起こしていた。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 拡大でのNDSR比較。（画像：oatmealdome.meのスクリーンショット）"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 拡大でのDLSS比較。（画像：oatmealdome.meのスクリーンショット）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "Nintendoがチップメーカーを切り替えた場合に備え、Nvidia独自の技術への依存を避けたいのだという説がある。アップスケーリングに回す処理能力を自ら管理したいのだとみる向きもある。Nintendoはまだコメントしていない。"
+                "x": "ある通話では、Beeは二人の友人の声を区別できず一人の人物としてまとめてしまったが、$1,000のVenmo送金をめぐる皮肉な冗談はしっかり拾っていた。バッテリーが三週間もつことから、筆者は、薄く目立たないBeeを誰かの家に仕掛けたら、気づかれずにどれだけ長く録音できるのかと問いかける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Switch 2暗中使用\nNintendo自研AI",
-          "body": "部分Switch 2游戏似乎在用Nintendo的AI-based NDSR，而非DLSS。",
-          "mini_headline": "Nintendo隐藏的AI超分技术",
+          "headline": "Amazon粉色Bee\nEclipse会听所有对话",
+          "body": "Amazon信用卡大小的Bee Eclipse吸附在手机上，把听到的对话变成AI洞察。",
+          "mini_headline": "Amazon的Bee Eclipse在偷听",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendos-hauseigener-KI-Upscaler-NDSR.jpg"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
               },
               {
                 "t": "p",
-                "x": "早在2024年底，就有报道称Nintendo拥有一项AI-powered图像超分辨率专利，并被解读为Switch 2将支持DLSS的迹象。如今看来，Nintendo描述的可能是一套名为NDSR的自研方案。它似乎自Switch 2发售以来就在使用，但尚未正式公布。"
+                "x": "作者带着Amazon Bee Eclipse走到哪儿都不离身，持续了大约四天。这是一款信用卡大小的录音设备，电池续航长达数周，可通过磁力吸附在手机背面。Amazon去年收购了AI可穿戴初创公司Bee；Eclipse和Frontier腕带是其在所谓“ambient AI”（环境AI）品类中的首批产品。"
               },
               {
                 "t": "p",
-                "x": "据数据挖掘者OatmealDome称，Mario Kart World、Donkey Kong Bananza和Kirby Air Riders等游戏都使用了NDSR。Digital Foundry此前曾推测Donkey Kong Bananza使用的是AMD的FSR 1。"
-              },
-              {
-                "t": "p",
-                "x": "DLSS采用时间性方法，而NDSR依靠空间超分，只处理当前帧，使用的是与DLSS相同的Nvidia GPU Tensor核心。它的计算开销可能更低，但画质远不及DLSS。"
+                "x": "Bee会聆听你的对话，并生成摘要、文字记录、待办清单以及名为“Grow”的洞察。它在设备端处理对话，对文字记录加密，并立即删除音频录音。在一次晨间散步中，它转录了陌生人之间关于育儿的一段对话。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/0/csm_Switch-2-Upscaler-v1_1b0e623e75.png",
-                "cap": "8x 放大下的NDSR对比。（图：oatmealdome.me截图）"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/_processed_/a/c/csm_Switch-2-Upscaler-v2_b631fa10a7.png",
-                "cap": "8x 放大下的DLSS对比。（图：oatmealdome.me截图）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
               },
               {
                 "t": "p",
-                "x": "一种说法是，Nintendo希望在更换芯片厂商时不必依赖Nvidia的专有技术；也有人认为它想自行掌控用于超分的算力。Nintendo尚未置评。"
+                "x": "在一次通话中，Bee难以区分两位朋友的声音，把他们合并成了一个人，却捕捉到了一个关于$1,000 Venmo转账的讽刺玩笑。凭借三周的电池续航，作者不禁发问：如果把一台轻薄、不起眼的Bee偷偷放在别人家里，它能在不被察觉的情况下录多久？"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El Bee Eclipse rosa de Amazon\nescucha cada conversación",
+          "body": "El Bee Eclipse de Amazon, del tamaño de una tarjeta, se sujeta al móvil y convierte lo que oye en análisis con AI.",
+          "mini_headline": "El Bee Eclipse de Amazon escucha",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "Durante unos cuatro días, la autora llevó a todas partes el Amazon Bee Eclipse: un dispositivo de grabación del tamaño de una tarjeta de crédito, con una batería que dura semanas y que se fija magnéticamente a la parte trasera del teléfono. Amazon adquirió el año pasado la startup de wearables de AI Bee; el Eclipse y la pulsera Frontier son sus primeros productos en una categoría que llama “ambient AI”."
+              },
+              {
+                "t": "p",
+                "x": "Bee escucha tus conversaciones y genera resúmenes, transcripciones, listas de tareas y análisis llamados ‘Grow’. Procesa las conversaciones en el propio dispositivo, cifra las transcripciones y elimina de inmediato las grabaciones de audio. En un paseo matutino, transcribió una conversación entre desconocidos sobre el cuidado de los hijos."
+              },
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+              },
+              {
+                "t": "p",
+                "x": "En una llamada, Bee tuvo dificultades para distinguir las voces de dos amigos y las fusionó en una sola persona, pero captó una broma sarcástica sobre un pago de $1,000 por Venmo. Con tres semanas de batería, la autora se pregunta cuánto tiempo podría grabar sin ser detectado un Bee delgado y discreto si se dejara escondido en la casa de alguien."
               }
             ]
           }
@@ -1451,381 +1251,351 @@
       }
     },
     {
-      "id": "qualcomm-physical-ai-robotics",
-      "source_lang": "ko",
+      "id": "grok-bot-apple-watch-calls",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "퀄컴, 피지컬 AI\n로보틱스 생태계 확장",
-      "body": "퀄컴이 피지컬 AI 로보틱스 생태계를 넓히며 국내 기업·스타트업과 협업을 강화한다.",
-      "mini_headline": "퀄컴 피지컬 AI",
+      "headline": "Grok Bot 음성통화\nApple Watch 지원",
+      "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다.",
+      "mini_headline": "Apple Watch의 Grok Bot",
       "tool": "Gadgets",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261210000175",
-      "accent": "#f5a623",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
+      "accent": "#eb367f",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-            "cap": "지난 8월 열린 퀄컴 드래곤윙 IoT데이에서 관람객들이 이족보행 로봇을 보고 있다.(사진=퀄컴)"
+            "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
           },
           {
             "t": "p",
-            "x": "퀄컴이 로보틱스 생태계 확장에 나섰다. 산업·임베디드 사물인터넷(IoT) 플랫폼 경쟁력을 앞세워 기기에서 바로 인공지능(AI) 연산을 수행하는 '피지컬 AI' 시장을 키운다는 전략이다. 로봇 활용도가 높은 국내에도 파트너와의 협업을 강화하며 시장 저변을 넓힌다."
+            "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot이 돌아가, 봇과의 음성 통화도 손목에서 해결된다."
           },
           {
             "t": "p",
-            "x": "현대자동차그룹 로보틱스랩은 퀄컴 드래곤 윙 IQ9 시리즈로 표준 로보틱스 플랫폼을 개발, 다양한 로봇에 확대 적용하는 방안을 추진한다. TYM(옛 동양물산기업)은 드래곤윙 IQ 10으로 자율주행 트랙터와 잔디깎이 카트를, 인티그리트는 드래곤윙 QCS8550 기반 AI 홈 에이전트 로봇 스노캣을 개발한다. 사파이어스트림테크놀로지(SST)도 같은 플랫폼으로 휴머노이드 로봇 플랫폼을 구축했고, 휴리엇 로보틱스는 아두이노의 벤투노 Q로 온디바이스 AI 기반 결함 탐지·품질 검사 솔루션을 개발한다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-            "cap": "퀄컴 드래곤윙 IQ9 시리즈 기반 사족로봇(사진=퀄컴)"
+            "x": "워치 앱에는 통화 버튼과 설정, 대화 중 봇의 답변을 텍스트로 띄우는 화면이 있다."
           },
           {
             "t": "p",
-            "x": "퀄컴은 칩 공급에 그치지 않고 '실리콘에서 스킬까지(Silicon-to-Skills)' 전략으로 로봇이 현장에서 작업을 수행하도록 전주기를 지원한다. 국제로봇연맹(IFR)에 따르면 한국은 제조업 근로자 1만명 당 로봇 1000대를 웃도는 세계 1위 로봇 밀도 국가다. 퀄컴 측은 “피지컬 AI 경쟁의 무게중심은 개별 칩의 성능에서 현장 적용과 생태계 협력으로 옮겨가고 있다”고 말했다."
+            "x": "마이크 음소거나 통화 종료도 워치에서 바로 된다."
           },
           {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-            "cap": "퀄컴 드래곤윙 IQ 시리즈 주요 특징"
+            "t": "p",
+            "x": "이로써 Grok Bot은 Claude, Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 섰다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서도 다뤘다."
+          },
+          {
+            "t": "p",
+            "x": "Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 바로 써 볼 수 있다. 다음 차례는 CarPlay로 보인다. 그러면 봇과 대화할 곳이 하나 더 생긴다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "퀄컴, 피지컬 AI\n로보틱스 생태계 확장",
-          "body": "퀄컴이 피지컬 AI 로보틱스 생태계를 넓히며 국내 기업·스타트업과 협업을 강화한다.",
-          "mini_headline": "퀄컴 피지컬 AI",
+        "en": {
+          "headline": "Grok Bot now takes voice\ncalls on Apple Watch",
+          "body": "Grok Bot now runs on Apple Watch, with voice calls that show the bot's replies as text plus mute and end-call controls.",
+          "mini_headline": "Grok Bot on Apple Watch",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "지난 8월 열린 퀄컴 드래곤윙 IoT데이에서 관람객들이 이족보행 로봇을 보고 있다.(사진=퀄컴)"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "퀄컴이 로보틱스 생태계 확장에 나섰다. 산업·임베디드 사물인터넷(IoT) 플랫폼 경쟁력을 앞세워 기기에서 바로 인공지능(AI) 연산을 수행하는 '피지컬 AI' 시장을 키운다는 전략이다. 로봇 활용도가 높은 국내에도 파트너와의 협업을 강화하며 시장 저변을 넓힌다."
+                "x": "Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch (currently on sale from $199), bringing voice calls with your bot to your wrist."
               },
               {
                 "t": "p",
-                "x": "현대자동차그룹 로보틱스랩은 퀄컴 드래곤 윙 IQ9 시리즈로 표준 로보틱스 플랫폼을 개발, 다양한 로봇에 확대 적용하는 방안을 추진한다. TYM(옛 동양물산기업)은 드래곤윙 IQ 10으로 자율주행 트랙터와 잔디깎이 카트를, 인티그리트는 드래곤윙 QCS8550 기반 AI 홈 에이전트 로봇 스노캣을 개발한다. 사파이어스트림테크놀로지(SST)도 같은 플랫폼으로 휴머노이드 로봇 플랫폼을 구축했고, 휴리엇 로보틱스는 아두이노의 벤투노 Q로 온디바이스 AI 기반 결함 탐지·품질 검사 솔루션을 개발한다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "퀄컴 드래곤윙 IQ9 시리즈 기반 사족로봇(사진=퀄컴)"
+                "x": "The watch app includes a call button, settings, and an interface that displays your bot’s responses as text during a conversation."
               },
               {
                 "t": "p",
-                "x": "퀄컴은 칩 공급에 그치지 않고 '실리콘에서 스킬까지(Silicon-to-Skills)' 전략으로 로봇이 현장에서 작업을 수행하도록 전주기를 지원한다. 국제로봇연맹(IFR)에 따르면 한국은 제조업 근로자 1만명 당 로봇 1000대를 웃도는 세계 1위 로봇 밀도 국가다. 퀄컴 측은 “피지컬 AI 경쟁의 무게중심은 개별 칩의 성능에서 현장 적용과 생태계 협력으로 옮겨가고 있다”고 말했다."
+                "x": "You can also mute the microphone or end the call directly from the watch."
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "퀄컴 드래곤윙 IQ 시리즈 주요 특징"
+                "t": "p",
+                "x": "Grok Bot joins a growing list of AI apps on watchOS, including Claude and Meta’s Muse, which we covered in our recent roundup of six popular Apple Watch app launches."
+              },
+              {
+                "t": "p",
+                "x": "Update to the latest version of Grok Bot’s mobile app to try it. It also sounds like CarPlay could be next, giving users another place to talk to their bots."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Qualcomm expands physical AI\nrobotics ecosystem",
-          "body": "Qualcomm is widening its physical AI robotics ecosystem and deepening work with Korean companies and startups.",
-          "mini_headline": "Qualcomm physical AI",
+        "ko": {
+          "headline": "Grok Bot 음성통화\nApple Watch 지원",
+          "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다.",
+          "mini_headline": "Apple Watch의 Grok Bot",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "Visitors look at a bipedal robot at the Qualcomm Dragonwing IoT Day held in August. (Photo: Qualcomm)"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm is moving to expand its robotics ecosystem. The strategy is to grow the 'physical AI' market, where artificial intelligence (AI) computing runs directly on the device, by leaning on the competitiveness of its industrial and embedded Internet of Things (IoT) platforms. In Korea, where robots are widely used, it is also deepening collaboration with partners to broaden the market base."
+                "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot이 돌아가, 봇과의 음성 통화도 손목에서 해결된다."
               },
               {
                 "t": "p",
-                "x": "Hyundai Motor Group's Robotics Lab is developing a standard robotics platform on the Qualcomm Dragonwing IQ9 Series and plans to extend it to a range of robots. TYM (formerly Tongyang Moolsan) is developing an autonomous tractor and a lawn-mowing cart with Dragonwing IQ 10, and Integrit is developing Snowcat, an AI home agent robot based on Dragonwing QCS8550. Sapphire Stream Technology (SST) has also built a humanoid robot platform on the same platform, and Huriot Robotics is developing an on-device AI defect detection and quality inspection solution with Arduino's Ventuno Q."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "A quadruped robot based on the Qualcomm Dragonwing IQ9 Series (Photo: Qualcomm)"
+                "x": "워치 앱에는 통화 버튼과 설정, 대화 중 봇의 답변을 텍스트로 띄우는 화면이 있다."
               },
               {
                 "t": "p",
-                "x": "Rather than stopping at supplying chips, Qualcomm supports the full cycle so that robots can carry out tasks in the field, under its 'Silicon-to-Skills' strategy. According to the International Federation of Robotics (IFR), Korea ranks No. 1 in the world for robot density, with more than 1000 robots per 1만 (ten thousand) manufacturing workers. Qualcomm said, “The center of gravity in physical AI competition is shifting from the performance of individual chips to field deployment and ecosystem collaboration.”"
+                "x": "마이크 음소거나 통화 종료도 워치에서 바로 된다."
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Key features of the Qualcomm Dragonwing IQ Series"
+                "t": "p",
+                "x": "이로써 Grok Bot은 Claude, Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 섰다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서도 다뤘다."
+              },
+              {
+                "t": "p",
+                "x": "Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 바로 써 볼 수 있다. 다음 차례는 CarPlay로 보인다. 그러면 봇과 대화할 곳이 하나 더 생긴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qualcommが拡大\nフィジカルAIロボット生態系",
-          "body": "QualcommがフィジカルAIロボット生態系を広げ、韓国企業・新興企業と協業を強める。",
-          "mini_headline": "QualcommのフィジカルAI",
+          "headline": "Grok Botが音声通話\nApple Watchに対応",
+          "body": "Apple Watch版Grok Botは音声通話に対応し、ボットの返答を文字で表示する。",
+          "mini_headline": "Apple WatchにGrok Bot",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "8月に開かれたQualcomm Dragonwing IoTデーで、来場者が二足歩行ロボットを見ている（写真=Qualcomm）"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcommがロボティクス生態系の拡大に乗り出した。産業用・組み込みのモノのインターネット（IoT）プラットフォームの競争力を武器に、機器上で直接人工知能（AI）演算を行う「フィジカルAI」市場を育てる戦略だ。ロボットの活用度が高い韓国でもパートナーとの協業を強め、市場の裾野を広げる。"
+                "x": "Apple WatchにまたひとつAIアプリが加わった。Grok BotがApple Watch(現在$199からセール中)で使えるようになり、ボットとの音声通話を手首で行えるようになった。"
               },
               {
                 "t": "p",
-                "x": "現代自動車グループのロボティクスラボは、Qualcomm Dragonwing IQ9シリーズで標準ロボティクスプラットフォームを開発し、さまざまなロボットに広げる方針だ。TYM（旧・東洋物産企業）はDragonwing IQ 10で自動運転トラクターと芝刈りカートを、インティグリットはDragonwing QCS8550ベースのAIホームエージェントロボット「スノーキャット」を開発する。サファイアストリームテクノロジー（SST）も同じプラットフォームでヒューマノイドロボットプラットフォームを構築し、ヒューリエットロボティクスはArduinoのVentuno QでオンデバイスAIベースの欠陥検出・品質検査ソリューションを開発する。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "Qualcomm Dragonwing IQ9シリーズベースの四足ロボット（写真=Qualcomm）"
+                "x": "ウォッチアプリには通話ボタンと設定、そして会話中にボットの返答を文字で表示する画面が備わっている。"
               },
               {
                 "t": "p",
-                "x": "Qualcommはチップ供給にとどまらず、「シリコンからスキルまで（Silicon-to-Skills）」戦略で、ロボットが現場で作業を行えるよう全サイクルを支援する。国際ロボット連盟（IFR）によると、韓国は製造業労働者1万人当たりのロボットが1000台を超え、ロボット密度で世界1位の国だ。Qualcomm側は「フィジカルAI競争の重心は、個々のチップ性能から現場への適用とエコシステム協力へと移りつつある」と述べた。"
+                "x": "ウォッチから直接マイクをミュートしたり、通話を終了したりすることもできる。"
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Qualcomm Dragonwing IQシリーズの主な特徴"
+                "t": "p",
+                "x": "Grok Botは、ClaudeやMetaのMuseなど、watchOS上で増え続けるAIアプリの仲間入りをした。これらは、人気Apple Watchアプリの最近のリリース六本をまとめた記事でも取り上げている。"
+              },
+              {
+                "t": "p",
+                "x": "試すにはGrok Botのモバイルアプリを最新版に更新すればよい。次はCarPlayへの対応もありそうで、ボットと話せる場がもうひとつ増えることになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qualcomm扩展物理AI\n机器人生态系统",
-          "body": "Qualcomm正扩大物理AI机器人生态，并加强与韩国企业及初创公司的合作。",
-          "mini_headline": "Qualcomm物理AI",
+          "headline": "Grok Bot语音通话\n登陆Apple Watch",
+          "body": "Grok Bot已登陆Apple Watch，语音通话时以文字显示回复，并可静音或挂断。",
+          "mini_headline": "Grok Bot登陆Apple Watch",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "在8月举行的Qualcomm Dragonwing IoT日上，观众正在观看双足行走机器人。（图片=Qualcomm）"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm开始扩展机器人生态系统。其战略是凭借工业与嵌入式物联网（IoT）平台的竞争力，培育直接在设备端进行人工智能（AI）运算的“物理AI”市场。在机器人应用率较高的韩国，Qualcomm也在加强与合作伙伴的协作，拓宽市场基础。"
+                "x": "Apple Watch又迎来一款AI应用。Grok Bot现已登陆Apple Watch（目前促销价$199起），让你在手腕上就能与自己的机器人进行语音通话。"
               },
               {
                 "t": "p",
-                "x": "现代汽车集团机器人实验室正基于Qualcomm Dragonwing IQ9系列开发标准机器人平台，并推进将其推广到多种机器人上。TYM（原东洋物产企业）正以Dragonwing IQ 10开发自动驾驶拖拉机和割草车，Integrit则在开发基于Dragonwing QCS8550的AI家庭智能体机器人Snowcat。Sapphire Stream Technology（SST）也用同一平台搭建了人形机器人平台，Huriot Robotics则利用Arduino的Ventuno Q开发基于端侧AI的缺陷检测与质量检查解决方案。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "基于Qualcomm Dragonwing IQ9系列的四足机器人（图片=Qualcomm）"
+                "x": "这款手表应用包含通话按钮、设置，以及在对话过程中以文字显示机器人回复的界面。"
               },
               {
                 "t": "p",
-                "x": "Qualcomm不止于供应芯片，而是以“从芯片到技能（Silicon-to-Skills）”战略支持全周期，让机器人能在现场执行任务。据国际机器人联合会（IFR）数据，韩国每1万名制造业工人拥有超过1000台机器人，机器人密度居世界第1位。Qualcomm方面表示：“物理AI竞争的重心正从单颗芯片的性能转向现场应用与生态合作。”"
+                "x": "你还可以直接在手表上将麦克风静音或结束通话。"
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Qualcomm Dragonwing IQ系列主要特点"
+                "t": "p",
+                "x": "Grok Bot加入了watchOS上日益壮大的AI应用行列，其中包括Claude和Meta的Muse，我们在近期盘点六款热门Apple Watch新应用的文章中介绍过它们。"
+              },
+              {
+                "t": "p",
+                "x": "将Grok Bot移动应用更新到最新版本即可体验。CarPlay似乎也可能是下一站，为用户再添一个与机器人对话的地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qualcomm amplía su ecosistema\nde robótica con AI física",
-          "body": "Qualcomm amplía su ecosistema de robótica con AI física y refuerza la colaboración con empresas y startups coreanas.",
-          "mini_headline": "La AI física de Qualcomm",
+          "headline": "Grok Bot ya atiende llamadas\nde voz en el Apple Watch",
+          "body": "Grok Bot llega al Apple Watch con llamadas de voz, respuestas en texto y opciones para silenciar o colgar.",
+          "mini_headline": "Grok Bot en el Apple Watch",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "Visitantes observan un robot bípedo en el Qualcomm Dragonwing IoT Day celebrado en agosto. (Foto: Qualcomm)"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm se ha propuesto ampliar su ecosistema de robótica. Su estrategia es hacer crecer el mercado de la 'AI física', en el que el cálculo de inteligencia artificial (AI) se ejecuta directamente en el dispositivo, apoyándose en la competitividad de sus plataformas de internet de las cosas (IoT) industriales y embebidas. En Corea, donde el uso de robots es elevado, también refuerza la colaboración con socios para ampliar la base del mercado."
+                "x": "El Apple Watch suma otra app de AI. Grok Bot ya está disponible en el Apple Watch (actualmente en oferta desde $199) y lleva a la muñeca las llamadas de voz con tu bot."
               },
               {
                 "t": "p",
-                "x": "El Robotics Lab de Hyundai Motor Group desarrolla una plataforma robótica estándar con la serie Qualcomm Dragonwing IQ9 y prevé extenderla a diversos robots. TYM (antes Tongyang Moolsan) desarrolla un tractor autónomo y un carro cortacésped con Dragonwing IQ 10, e Integrit desarrolla Snowcat, un robot agente doméstico con AI basado en Dragonwing QCS8550. Sapphire Stream Technology (SST) también ha construido una plataforma de robot humanoide con la misma plataforma, y Huriot Robotics desarrolla con el Ventuno Q de Arduino una solución de detección de defectos e inspección de calidad basada en AI en el dispositivo."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "Robot cuadrúpedo basado en la serie Qualcomm Dragonwing IQ9 (Foto: Qualcomm)"
+                "x": "La app para el reloj incluye un botón de llamada, ajustes y una interfaz que muestra en texto las respuestas del bot durante la conversación."
               },
               {
                 "t": "p",
-                "x": "Qualcomm no se limita a suministrar chips: con su estrategia 'del silicio a las habilidades' (Silicon-to-Skills) apoya todo el ciclo para que los robots puedan realizar tareas sobre el terreno. Según la Federación Internacional de Robótica (IFR), Corea es el país número 1 del mundo en densidad robótica, con más de 1000 robots por cada 1만 (diez mil) trabajadores de la industria manufacturera. Qualcomm afirmó: “El centro de gravedad de la competencia en AI física se está desplazando del rendimiento de cada chip hacia la aplicación sobre el terreno y la colaboración en el ecosistema”."
+                "x": "También puedes silenciar el micrófono o terminar la llamada directamente desde el reloj."
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Principales características de la serie Qualcomm Dragonwing IQ"
+                "t": "p",
+                "x": "Grok Bot se une a una lista creciente de apps de AI en watchOS, entre ellas Claude y Muse de Meta, que incluimos en nuestro reciente resumen de seis lanzamientos populares de apps para Apple Watch."
+              },
+              {
+                "t": "p",
+                "x": "Para probarlo, actualiza la app móvil de Grok Bot a la última versión. También parece que CarPlay podría ser lo siguiente, lo que daría a los usuarios otro lugar para hablar con sus bots."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Qualcomm expands physical AI\nrobotics ecosystem",
-          "body": "Qualcomm is widening its physical AI robotics ecosystem and deepening work with Korean companies and startups.",
-          "mini_headline": "Qualcomm physical AI",
+        "ko": {
+          "headline": "Grok Bot 음성통화\nApple Watch 지원",
+          "body": "Apple Watch용 Grok Bot은 음성 통화 중 답변을 텍스트로 띄운다.",
+          "mini_headline": "Apple Watch의 Grok Bot",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "Visitors look at a bipedal robot at the Qualcomm Dragonwing IoT Day held in August. (Photo: Qualcomm)"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm is moving to expand its robotics ecosystem. The strategy is to grow the 'physical AI' market, where artificial intelligence (AI) computing runs directly on the device, by leaning on the competitiveness of its industrial and embedded Internet of Things (IoT) platforms. In Korea, where robots are widely used, it is also deepening collaboration with partners to broaden the market base."
+                "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot을 쓸 수 있어, 봇과의 음성 통화를 손목에서 할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Hyundai Motor Group's Robotics Lab is developing a standard robotics platform on the Qualcomm Dragonwing IQ9 Series and plans to extend it to a range of robots. TYM (formerly Tongyang Moolsan) is developing an autonomous tractor and a lawn-mowing cart with Dragonwing IQ 10, and Integrit is developing Snowcat, an AI home agent robot based on Dragonwing QCS8550. Sapphire Stream Technology (SST) has also built a humanoid robot platform on the same platform, and Huriot Robotics is developing an on-device AI defect detection and quality inspection solution with Arduino's Ventuno Q."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "A quadruped robot based on the Qualcomm Dragonwing IQ9 Series (Photo: Qualcomm)"
+                "x": "워치 앱에는 통화 버튼과 설정, 그리고 대화 중 봇의 답변을 텍스트로 보여 주는 화면이 들어 있다."
               },
               {
                 "t": "p",
-                "x": "Rather than stopping at supplying chips, Qualcomm supports the full cycle so that robots can carry out tasks in the field, under its 'Silicon-to-Skills' strategy. According to the International Federation of Robotics (IFR), Korea ranks No. 1 in the world for robot density, with more than 1000 robots per 1만 (ten thousand) manufacturing workers. Qualcomm said, “The center of gravity in physical AI competition is shifting from the performance of individual chips to field deployment and ecosystem collaboration.”"
+                "x": "워치에서 바로 마이크를 음소거하거나 통화를 끝낼 수도 있다."
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Key features of the Qualcomm Dragonwing IQ Series"
+                "t": "p",
+                "x": "Grok Bot은 Claude와 Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 합류했다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서 다룬 바 있다."
+              },
+              {
+                "t": "p",
+                "x": "써 보려면 Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 된다. 다음은 CarPlay가 될 것으로 보여, 봇과 대화할 곳이 하나 더 생길 전망이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qualcommが拡大\nフィジカルAIロボット生態系",
-          "body": "QualcommがフィジカルAIロボット生態系を広げ、韓国企業・新興企業と協業を強める。",
-          "mini_headline": "QualcommのフィジカルAI",
+          "headline": "Grok Botが音声通話\nApple Watchに対応",
+          "body": "Apple Watch版Grok Botは音声通話に対応し、ボットの返答を文字で表示する。",
+          "mini_headline": "Apple WatchにGrok Bot",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "8月に開かれたQualcomm Dragonwing IoTデーで、来場者が二足歩行ロボットを見ている（写真=Qualcomm）"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcommがロボティクス生態系の拡大に乗り出した。産業用・組み込みのモノのインターネット（IoT）プラットフォームの競争力を武器に、機器上で直接人工知能（AI）演算を行う「フィジカルAI」市場を育てる戦略だ。ロボットの活用度が高い韓国でもパートナーとの協業を強め、市場の裾野を広げる。"
+                "x": "Apple WatchにまたひとつAIアプリが加わった。Grok BotがApple Watch(現在$199からセール中)で使えるようになり、ボットとの音声通話を手首で行えるようになった。"
               },
               {
                 "t": "p",
-                "x": "現代自動車グループのロボティクスラボは、Qualcomm Dragonwing IQ9シリーズで標準ロボティクスプラットフォームを開発し、さまざまなロボットに広げる方針だ。TYM（旧・東洋物産企業）はDragonwing IQ 10で自動運転トラクターと芝刈りカートを、インティグリットはDragonwing QCS8550ベースのAIホームエージェントロボット「スノーキャット」を開発する。サファイアストリームテクノロジー（SST）も同じプラットフォームでヒューマノイドロボットプラットフォームを構築し、ヒューリエットロボティクスはArduinoのVentuno QでオンデバイスAIベースの欠陥検出・品質検査ソリューションを開発する。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "Qualcomm Dragonwing IQ9シリーズベースの四足ロボット（写真=Qualcomm）"
+                "x": "ウォッチアプリには通話ボタンと設定、そして会話中にボットの返答を文字で表示する画面が備わっている。"
               },
               {
                 "t": "p",
-                "x": "Qualcommはチップ供給にとどまらず、「シリコンからスキルまで（Silicon-to-Skills）」戦略で、ロボットが現場で作業を行えるよう全サイクルを支援する。国際ロボット連盟（IFR）によると、韓国は製造業労働者1万人当たりのロボットが1000台を超え、ロボット密度で世界1位の国だ。Qualcomm側は「フィジカルAI競争の重心は、個々のチップ性能から現場への適用とエコシステム協力へと移りつつある」と述べた。"
+                "x": "ウォッチから直接マイクをミュートしたり、通話を終了したりすることもできる。"
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Qualcomm Dragonwing IQシリーズの主な特徴"
+                "t": "p",
+                "x": "Grok Botは、ClaudeやMetaのMuseなど、watchOS上で増え続けるAIアプリの仲間入りをした。これらは、人気Apple Watchアプリの最近のリリース六本をまとめた記事でも取り上げている。"
+              },
+              {
+                "t": "p",
+                "x": "試すにはGrok Botのモバイルアプリを最新版に更新すればよい。次はCarPlayへの対応もありそうで、ボットと話せる場がもうひとつ増えることになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qualcomm扩展物理AI\n机器人生态系统",
-          "body": "Qualcomm正扩大物理AI机器人生态，并加强与韩国企业及初创公司的合作。",
-          "mini_headline": "Qualcomm物理AI",
+          "headline": "Grok Bot语音通话\n登陆Apple Watch",
+          "body": "Grok Bot已登陆Apple Watch，语音通话时以文字显示回复，并可静音或挂断。",
+          "mini_headline": "Grok Bot登陆Apple Watch",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "在8月举行的Qualcomm Dragonwing IoT日上，观众正在观看双足行走机器人。（图片=Qualcomm）"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm开始扩展机器人生态系统。其战略是凭借工业与嵌入式物联网（IoT）平台的竞争力，培育直接在设备端进行人工智能（AI）运算的“物理AI”市场。在机器人应用率较高的韩国，Qualcomm也在加强与合作伙伴的协作，拓宽市场基础。"
+                "x": "Apple Watch又迎来一款AI应用。Grok Bot现已登陆Apple Watch（目前促销价$199起），让你在手腕上就能与自己的机器人进行语音通话。"
               },
               {
                 "t": "p",
-                "x": "现代汽车集团机器人实验室正基于Qualcomm Dragonwing IQ9系列开发标准机器人平台，并推进将其推广到多种机器人上。TYM（原东洋物产企业）正以Dragonwing IQ 10开发自动驾驶拖拉机和割草车，Integrit则在开发基于Dragonwing QCS8550的AI家庭智能体机器人Snowcat。Sapphire Stream Technology（SST）也用同一平台搭建了人形机器人平台，Huriot Robotics则利用Arduino的Ventuno Q开发基于端侧AI的缺陷检测与质量检查解决方案。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "基于Qualcomm Dragonwing IQ9系列的四足机器人（图片=Qualcomm）"
+                "x": "这款手表应用包含通话按钮、设置，以及在对话过程中以文字显示机器人回复的界面。"
               },
               {
                 "t": "p",
-                "x": "Qualcomm不止于供应芯片，而是以“从芯片到技能（Silicon-to-Skills）”战略支持全周期，让机器人能在现场执行任务。据国际机器人联合会（IFR）数据，韩国每1万名制造业工人拥有超过1000台机器人，机器人密度居世界第1位。Qualcomm方面表示：“物理AI竞争的重心正从单颗芯片的性能转向现场应用与生态合作。”"
+                "x": "你还可以直接在手表上将麦克风静音或结束通话。"
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Qualcomm Dragonwing IQ系列主要特点"
+                "t": "p",
+                "x": "Grok Bot加入了watchOS上日益壮大的AI应用行列，其中包括Claude和Meta的Muse，我们在近期盘点六款热门Apple Watch新应用的文章中介绍过它们。"
+              },
+              {
+                "t": "p",
+                "x": "将Grok Bot移动应用更新到最新版本即可体验。CarPlay似乎也可能是下一站，为用户再添一个与机器人对话的地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qualcomm amplía su ecosistema\nde robótica con AI física",
-          "body": "Qualcomm amplía su ecosistema de robótica con AI física y refuerza la colaboración con empresas y startups coreanas.",
-          "mini_headline": "La AI física de Qualcomm",
+          "headline": "Grok Bot ya atiende llamadas\nde voz en el Apple Watch",
+          "body": "Grok Bot llega al Apple Watch con llamadas de voz, respuestas en texto y opciones para silenciar o colgar.",
+          "mini_headline": "Grok Bot en el Apple Watch",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.2046244528d34138b753fdef2f9fda3e_P1.jpg",
-                "cap": "Visitantes observan un robot bípedo en el Qualcomm Dragonwing IoT Day celebrado en agosto. (Foto: Qualcomm)"
+                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
               },
               {
                 "t": "p",
-                "x": "Qualcomm se ha propuesto ampliar su ecosistema de robótica. Su estrategia es hacer crecer el mercado de la 'AI física', en el que el cálculo de inteligencia artificial (AI) se ejecuta directamente en el dispositivo, apoyándose en la competitividad de sus plataformas de internet de las cosas (IoT) industriales y embebidas. En Corea, donde el uso de robots es elevado, también refuerza la colaboración con socios para ampliar la base del mercado."
+                "x": "El Apple Watch suma otra app de AI. Grok Bot ya está disponible en el Apple Watch (actualmente en oferta desde $199) y lleva a la muñeca las llamadas de voz con tu bot."
               },
               {
                 "t": "p",
-                "x": "El Robotics Lab de Hyundai Motor Group desarrolla una plataforma robótica estándar con la serie Qualcomm Dragonwing IQ9 y prevé extenderla a diversos robots. TYM (antes Tongyang Moolsan) desarrolla un tractor autónomo y un carro cortacésped con Dragonwing IQ 10, e Integrit desarrolla Snowcat, un robot agente doméstico con AI basado en Dragonwing QCS8550. Sapphire Stream Technology (SST) también ha construido una plataforma de robot humanoide con la misma plataforma, y Huriot Robotics desarrolla con el Ventuno Q de Arduino una solución de detección de defectos e inspección de calidad basada en AI en el dispositivo."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.93cf5b57692b44969bf277a2588f4df7_P1.jpg",
-                "cap": "Robot cuadrúpedo basado en la serie Qualcomm Dragonwing IQ9 (Foto: Qualcomm)"
+                "x": "La app para el reloj incluye un botón de llamada, ajustes y una interfaz que muestra en texto las respuestas del bot durante la conversación."
               },
               {
                 "t": "p",
-                "x": "Qualcomm no se limita a suministrar chips: con su estrategia 'del silicio a las habilidades' (Silicon-to-Skills) apoya todo el ciclo para que los robots puedan realizar tareas sobre el terreno. Según la Federación Internacional de Robótica (IFR), Corea es el país número 1 del mundo en densidad robótica, con más de 1000 robots por cada 1만 (diez mil) trabajadores de la industria manufacturera. Qualcomm afirmó: “El centro de gravedad de la competencia en AI física se está desplazando del rendimiento de cada chip hacia la aplicación sobre el terreno y la colaboración en el ecosistema”."
+                "x": "También puedes silenciar el micrófono o terminar la llamada directamente desde el reloj."
               },
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/10/news-t.v1.20261210.51dfe7d80b8e4e089ae0749592f18cb4_P1.png",
-                "cap": "Principales características de la serie Qualcomm Dragonwing IQ"
+                "t": "p",
+                "x": "Grok Bot se une a una lista creciente de apps de AI en watchOS, entre ellas Claude y Muse de Meta, que incluimos en nuestro reciente resumen de seis lanzamientos populares de apps para Apple Watch."
+              },
+              {
+                "t": "p",
+                "x": "Para probarlo, actualiza la app móvil de Grok Bot a la última versión. También parece que CarPlay podría ser lo siguiente, lo que daría a los usuarios otro lugar para hablar con sus bots."
               }
             ]
           }

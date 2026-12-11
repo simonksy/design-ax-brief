@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12",
+  "section": "develop",
+  "cards": [
+    {
+      "id": "goland-debugger-agent-skill",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "GoLand puts an AI agent\nat the breakpoint",
+      "body": "GoLand's debugger skill lets an AI agent set breakpoints, step through a failing Go test and inspect program state.",
+      "mini_headline": "GoLand agent at the breakpoint",
+      "tool": "Develop",
+      "source": "JetBrains Blog",
+      "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+          },
+          {
+            "t": "p",
+            "x": "One of your Go tests has started failing. With GoLand’s goland-debugger skill, you can ask your AI agent to run the investigation. It can pause execution, inspect variables, and follow the calls that lead to the failure."
+          },
+          {
+            "t": "video",
+            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+          },
+          {
+            "t": "p",
+            "x": "The debugger tools handle single actions such as setting a breakpoint or reading a variable; the skill instructs the agent how to combine them into an investigation. It runs the scenario in a debugger session instead of print statements or static analysis, sets a breakpoint before launch, and at the pause reads local variables and the call stack. Before editing any code, it must find the first incorrect state change and report the observed values with their exact source locations."
+          },
+          {
+            "t": "p",
+            "x": "In the sample project, totalCents(10000, 1000) should return 9000 but returns 10000: total := total - discount shadows the outer total. Use GoLand 2026.3.1 or later, enable goland-debugger in Settings | AI | Skills, and use an agent that supports skills, such as Claude Code, Codex, or Junie."
+          }
+        ]
+      }
+    }
+  ]
+}

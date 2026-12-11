@@ -8281,6 +8281,135 @@
           "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
         }
       ]
+    },
+    "marketing/chatgpt-ads-business-agent-links": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are retiring. The email reminds advertisers that Max Bid and Max CPC are retiring the week of January 4, 2027."
+        },
+        {
+          "t": "p",
+          "x": "(1) New Layout: There is an updated layout for ads with a Business Agent: ChatGPT users will be able to click the Ask [brand] a question button below your ad to chat with your agent, or click the ad itself to visit your website. To use this format, turn on Enable agent chats in an eligible conversion campaign and select your published agent. If you published your agent in Business Hub, connect your Business Profile to your Ads Manager account first."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
+          "cap": "ChatGPT ad with a Business Agent"
+        },
+        {
+          "t": "p",
+          "x": "(2) Updates To Product Feeds: You can now set up a product feed without leaving ChatGPT. Plus, when setting up feeds in Ads Manager, you can now use the Ads Manager plugin in ChatGPT to upload a CSV, connect a hosted feed URL, or set up SFTP."
+        },
+        {
+          "t": "p",
+          "x": "(3) Links to Business Agents: You can now share a link to your Business Agent. Once you've claimed your Business Profile in ChatGPT Business Hub and published your agent, open Overview and select Share your business to copy the link. You can share it on your website, in emails, or on social media. You do not need to be running an ad campaign to have this feature."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
+          "cap": "OpenAI's ChatGPT Ads update email"
+        }
+      ]
+    },
+    "marketing/meta-muse-smb-australia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+          "cap": "Muse for Small Business connectors"
+        },
+        {
+          "t": "p",
+          "x": "Today, we're launching Muse for Small Business in Australia to help business owners reach new customers and grow sales with the tools they already use. New business connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk are joining existing tools such as Shopify and Canva."
+        },
+        {
+          "t": "p",
+          "x": "Muse keeps working even after you close the app. You choose which accounts and information to share, and Muse asks for your approval before it publishes, sends or spends on your behalf. With Canva, you can ask Muse to create a social post or a flyer, using the brand assets already in your Canva account."
+        },
+        {
+          "t": "p",
+          "x": "You'll also be able to connect your Instagram professional account, Facebook Pages and Meta ad accounts in one step through Meta Business Manager. Muse can surface comments worth answering and draft replies, plan Facebook content, explain engagement, and show which ads are delivering results and where to focus your budget."
+        },
+        {
+          "t": "p",
+          "x": "\"Muse helps you see what's working, put new ideas into practice and reach more customers,\" said Harry Lowes, Director of Mid-Market ANZ at Meta. Muse is free to get started; feature and connector availability varies by market and account."
+        }
+      ]
+    },
+    "marketing/idomoo-samsung-ai-video-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Advertisers now have a multitude of cheap and easy AI tools for generating ad creative. Idomoo, a video ad generation vendor launched back in 2007, is now the partner for Samsung's automated video-generation tool, Visual eXperience Transformation (VXT). The point is to eliminate the expensive video production process that used to limit which brands could advertise on CTV, DOOH and online video feeds."
+        },
+        {
+          "t": "p",
+          "x": "Idomoo built its own rendering engine, VASCO, and a video generation model, Strata, which modifies video layers based on data ingested via API and MCP connections, plus an autonomous video agent, Lucas. Advertising makes up about half of Idomoo's business; it has 70 employees and has raised $70 million to date."
+        },
+        {
+          "t": "p",
+          "x": "Lucas has been integrated with VXT since August and generates video ads across Samsung's DOOH network and for midroll ads on Samsung TV Plus FAST channels, but will not touch home screen ads on Samsung TVs, a premium placement."
+        },
+        {
+          "t": "p",
+          "x": "An agency might charge $50,000 for award-winning creative, or sell a generative-AI production package for 10% of the price, co-founder and CTO Danny Kalish said. \"Now you have the choice.\""
+        }
+      ]
+    },
+    "marketing/bundeskartellamt-ai-shopping-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
+          "cap": "German cartel office warns AI shopping agents may shop for their owners, not for users"
+        },
+        {
+          "t": "p",
+          "x": "Germany's Bundeskartellamt published a 97-page working paper, \"Agentic AI and competition: New risks for digital markets?\", on December 8, 2026. It opens no case, names no company as breaking the law and proposes no new rules; it maps where future competition problems could arise from AI agents."
+        },
+        {
+          "t": "p",
+          "x": "Amazon, Microsoft and Google are active in almost all layers of the AI agent technology stack, letting customers source \"a very large part, or even the entirety, of the technology stack for AI agents from a single provider.\" Private investment in AI agents was around $8 billion in 2025, and automated systems made around 58% of website requests in June 2026, against around 43% for humans."
+        },
+        {
+          "t": "p",
+          "x": "The paper lists risks including self-preferencing in distribution, lock-in through personal context, steering and \"hyper-nudging\" and agentic collusion. An agent that shows one or a few options could exert more influence over purchases than search results pages. \"Some marketplaces and online retailers fear losing direct contact with users because of shopping agents,\" it notes, but blocking them \"could also hamper competition and innovation in shopping agents.\""
+        },
+        {
+          "t": "p",
+          "x": "The authority says existing tools, including the Digital Markets Act and Section 19a of the German Competition Act, already cover many of these practices."
+        }
+      ]
+    },
+    "marketing/openai-chatgpt-ads-credits": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Nothing focuses a marketer’s mind like unspent budget in December, which OpenAI seems to have worked out. It is offering new and current advertisers of all sizes a medley of incentives to buy ChatGPT ads over the festive season. The most generous is worth up to $300,000 a brand."
+        },
+        {
+          "t": "p",
+          "x": "The main holiday program runs from Oct. 15 to Dec 31 and has three incentives, each needing at least $100,000 in qualifying spend. Existing advertisers can receive credits worth 20% of any spend above their agreed baseline, capped at $300,000. New advertisers, and anyone coming back after at least 60 days, can get a 10% credit on their first $100,000 of spend, capped at $10,000. A third offer, for advertisers testing Conversion Optimization, gives a 10% credit on $100,000 of eligible spend, also capped at $10,000. Smaller spenders have been emailed offers of £500 or $500 in ad credits."
+        },
+        {
+          "t": "p",
+          "x": "“I just think OpenAI wants to hit their number,” said one ad exec. Retailers have been ramping up ChatGPT ad spend all quarter, according to Tinuiti’s Michelle Merklin, with most clients treating it as incremental or testing budget."
+        },
+        {
+          "t": "p",
+          "x": "CFO Sarah Friar said the ads business reached a $3 billion annualized revenue run rate, a figure annualized from one day of ad sales — Cyber Monday. In April, The Information reported OpenAI was aiming for $2.5 billion in ad revenue this year and more than $100 billion by 2030."
+        }
+      ]
     }
   }
 }

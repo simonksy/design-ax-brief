@@ -15974,6 +15974,129 @@
           "cap": "Gentle Monster Intelligent Eyewear."
         }
       ]
+    },
+    "gadgets/chamberlain-myq-optin-reversal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+          "cap": "A garage-door accessory by Chamberlain."
+        },
+        {
+          "t": "p",
+          "x": "Garage door accessory maker Chamberlain had changed its terms of service so that it claimed ownership over customer data, a forever license that could cover training its AI systems or selling it. Now, according to a report by The Verge, Chamberlain has completely backtracked."
+        },
+        {
+          "t": "p",
+          "x": "The new terms, which go into effect on January 6, clearly state that Chamberlain Group does not own your data, and any AI training on these videos will be fully opt-in. \"As between you and CG, you retain all of your ownership rights in your content,\" the updated terms read. \"You can turn off video search, event descriptions and other Video AI Processing Features at any time.\""
+        },
+        {
+          "t": "p",
+          "x": "It's still not perfect: those who opt in still give Chamberlain a \"non-exclusive, royalty-free, worldwide right\" to that content. The terms also don't mention AI that doesn't use video, such as the earlier Anomaly Detection feature, which \"uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.\""
+        }
+      ]
+    },
+    "gadgets/silent-speech-river-telepath": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+          "cap": "River's wireless earbuds use a suite of biometric sensors to turn your mouth movements into words that a chatbot could understand. © River"
+        },
+        {
+          "t": "p",
+          "x": "Several companies are racing to build \"silent speech\" devices that let you talk to AI assistants without speaking aloud. River's wireless earbuds combine ultrasound, ear-canal air pressure and bone-conduction sensing, using ear canal sensing to track the movements in your jaw, tongue, and lips."
+        },
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+          "cap": "This is how Tacit envisions its lip-reading wireless headphones. © Tacit"
+        },
+        {
+          "t": "p",
+          "x": "Tacit is developing wireless headphones that use radio waves to read facial and lip movements. Telepath offers a glasses attachment that reads the face with radio waves, and Subvocal makes radar-equipped glasses. Apple has acquired Q.Ai, an Israeli company that detects silent speech optically, for an undisclosed sum, though it hasn't appeared in any Apple product yet."
+        },
+        {
+          "t": "p",
+          "x": "The author questions whether silent speech will feel natural and whether people will accept constant tracking of their facial movements. None of these products are widely available yet."
+        }
+      ]
+    },
+    "gadgets/amazon-bee-eclipse-handson": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "For about four days, the writer carried the Amazon Bee Eclipse everywhere: a credit-card-sized recording device with a weeks-long battery life that magnetically attaches to the back of a phone. Amazon acquired the AI wearables startup Bee last year; the Eclipse and the Frontier wristband are its first products in a category it calls \"ambient AI.\""
+        },
+        {
+          "t": "p",
+          "x": "Bee listens to your conversations and generates summaries, transcripts, to-do lists, and insights called 'Grow.' It processes conversations on the device, encrypts the transcripts, and immediately deletes the audio recordings. On a morning walk, it transcribed a conversation between strangers about childcare."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+        },
+        {
+          "t": "p",
+          "x": "On one call, Bee struggled to distinguish between two friends' voices, blending them into one person, yet it caught a sarcastic joke about a $1,000 Venmo payment. With three weeks of battery life, the writer asks how long a thin, discreet Bee could record unnoticed if planted in someone's home."
+        }
+      ]
+    },
+    "gadgets/grok-bot-apple-watch-calls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch (currently on sale from $199), bringing voice calls with your bot to your wrist."
+        },
+        {
+          "t": "p",
+          "x": "The watch app includes a call button, settings, and an interface that displays your bot’s responses as text during a conversation."
+        },
+        {
+          "t": "p",
+          "x": "You can also mute the microphone or end the call directly from the watch."
+        },
+        {
+          "t": "p",
+          "x": "Grok Bot joins a growing list of AI apps on watchOS, including Claude and Meta’s Muse, which we covered in our recent roundup of six popular Apple Watch app launches."
+        },
+        {
+          "t": "p",
+          "x": "Update to the latest version of Grok Bot’s mobile app to try it. It also sounds like CarPlay could be next, giving users another place to talk to their bots."
+        }
+      ]
+    },
+    "gadgets/amazon-panay-mobile-ai-2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast. He didn’t specify the types of gadgets but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.”"
+        },
+        {
+          "t": "p",
+          "x": "“There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. They want it.”"
+        },
+        {
+          "t": "p",
+          "x": "He stopped short of confirming a smartphone but was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023: “I’m not sitting here saying we’re not doing glasses.” Alexa+, the generative AI, subscription-based Alexa, is currently on Echo devices but seems set to expand beyond them next year."
+        },
+        {
+          "t": "p",
+          "x": "Panay said people talk to Alexa+ two to three times more and shop three times as much. But the mobile AI gadget market is still nascent, and in Circana’s January report 35 percent of US adults said they are uninterested in having AI in their devices, making an Alexa+ mobile device a much more difficult sell."
+        }
+      ]
     }
   }
 }

@@ -13570,6 +13570,122 @@
           "x": "Anthropic、Amodei和Mann须在2027年1月11日前作出回应。"
         }
       ]
+    },
+    "music/elevenlabs-impact-album-vol1": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b1be1d5779ddf5d27a280b6/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "今天，ElevenLabs发布新专辑《Impact Album, Volume 1》，由失去声音或从未拥有声音的艺术家创作。任何人今天即可在ElevenMusic上收听。"
+        },
+        {
+          "t": "p",
+          "x": "University College London言语治疗师Dr. Richard Cave负责ElevenLabs Impact Program的医疗板块。他最近见证音乐人Patrick Darling成为首位在Abbey Road的Studio Three用AI-generated嗓音录制音乐的人。Darling年仅29岁便被诊断患有运动神经元病（MND）；Cave与一位同行打造了捕捉其演唱方式的声音克隆。"
+        },
+        {
+          "t": "p",
+          "x": "上个月，在New York举行的ElevenLabs Summit上，团队展示了Eleven v4唱歌时能像说话一样富有表现力。“这是他们自己的歌声，”Cave说，“如果他们的录音音准不完美，歌唱声音克隆也一样。”"
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ph2r41bxtng-Impact-Album.webp",
+          "cap": "Impact Album, Volume 1的专辑封面。"
+        },
+        {
+          "t": "p",
+          "x": "Darling是专辑七位音乐人之一，其余为Abdi Omar、Greg Kellner、Felipe Rodríguez、Barbara Bergin、Alexis Nova和Masatane Muto（EYE VDJ MASA），曲风涵盖说唱、蓝草和哥伦比亚民谣（Colombian folk）。Impact Program承诺恢复或打造1 million 个声音，永久失声者现可免费使用ElevenMusic。"
+        }
+      ]
+    },
+    "music/music-indie-labels-ai-licensing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+          "cap": "Credit: iStock Editorial / Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "2026年下半年，Universal Music Group（UMG）与ElevenLabs签署授权协议，Suno则发布了以Warner Music Group（WMG）、BMG和Believe的音乐训练的新AI模型。ElevenLabs近期估值$22 billion，Suno为$5.4 billion。关键问题仍在：独立厂牌将如何应对生成式AI？"
+        },
+        {
+          "t": "p",
+          "x": "American Association of Independent Music（A2IM）CEO Ian Harrison代表600多家独立厂牌。据MIDiA Research统计，独立厂牌占音乐市场38%以上。A2IM支持NO FAKES Act、TRAIN Act以及Protect Working Musicians Act，后者赋予独立厂牌与AI公司集体谈判的权利。“我们正努力为它可能的样子打下基础，或者至少明确它不能是什么样子，”Harrison说。Merlin已与Udio签署授权协议。"
+        },
+        {
+          "t": "p",
+          "x": "当ElevenLabs向Secretly Publishing CEO Darius Van Arman提出授权协议时，他让旗下所有签约者自行选择是否加入。在数千个对象中，有三家厂牌和七位艺人接受了提议。Deezer称每天有90,000首AI-generated曲目上传；Tidal报告称三个月内43%的上传内容为AI-generated。“早期迹象表明，不，这是尾巴在吃自己，”Van Arman说。"
+        }
+      ]
+    },
+    "music/suno-bond-capital-subpoena": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
+          "cap": "Photo Credit: Wesley Tingey"
+        },
+        {
+          "t": "p",
+          "x": "UMG v. Suno案的多起传票纠纷正激烈进行，Bond Capital Management基本挡下了non-Warner各大唱片公司提出的强制披露动议，而多数撤销动议和强制披露动议仍悬而未决。"
+        },
+        {
+          "t": "p",
+          "x": "MLC正在反对治安法官late-November提出的建议，该建议拟批准Udio和Suno索取DSP-specific流媒体数据的要求。MLC援引“所要求数据的空前规模”、八家流媒体平台各需单独的存储库，并要求Udio预先承担整个七年保存期的费用。"
+        },
+        {
+          "t": "p",
+          "x": "根据治安法官的命令，“像Bond这样的投资者的内部意见与本案争议无关”，对Suno商业模式和估值的内部分析亦然。但Bond必须交出任何“记录与Suno员工或其他任何人讨论对Suno实际或潜在投资的会议或通话的笔记、摘要或汇报”。"
+        },
+        {
+          "t": "p",
+          "x": "Ex-Menlo合伙人C.C. Gong提交了一份16-page的动议，要求撤销因其推文“我个人已把大部分收听转到了Suno”而发出的作证传票，称该推文对Plaintiffs（原告）录音制品市场所受损害“毫无说明”。"
+        }
+      ]
+    },
+    "music/mnemotif-reaper-melody-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "在人机协作的音乐制作中，委托智能体发展主旋律需要超越编辑执行的创作判断。Mnemotif在REAPER中实现了以主题为中心的认知增强（TCCA），将认知依据与执行分离。Creative Reflection围绕共享的旋律候选，整理来自乐曲专属主题记忆和语境化音乐预期的依据，在保留智能体自主性的同时支持复用、变奏与对比。"
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.09442v1/framework.svg",
+          "cap": "Fig. 1: TCCA将音乐依据查询与DAW执行分离，使智能体能够交替进行分析、候选构建和项目编辑。"
+        },
+        {
+          "t": "p",
+          "x": "在45次运行（五种配置、九组歌曲-任务对）中，两种双资源配置的平均主题覆盖率均高于基线及任一单资源配置。在盲测比较中，20位听众在72.2%的整体选择和76.7%的主题发展选择中更青睐完整TCCA，而非具备执行能力的基线。"
+        }
+      ]
+    },
+    "music/landr-fairtrade-anydistributor": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "LANDR今天宣布推出Fair Trade AI Access，将其自愿加入（opt-in）的AI授权计划向独立艺人开放，不论其使用哪家发行商。艺人可免费参与，提交已发行的音乐，并在完全保留音乐所有权的同时，每首合格曲目从LANDR获得$10预付款，该款项将从其AI授权收入分成中扣回。"
+        },
+        {
+          "t": "p",
+          "x": "已有超过30,000名LANDR艺人加入Fair Trade AI。艺人自行选择提交哪些合格录音，LANDR则与ElevenLabs等AI开发商谈判授权协议、收取收入并分配艺人应得的份额。"
+        },
+        {
+          "t": "p",
+          "x": "参与者共同分享LANDR所获AI授权净收入的25%，无需订阅LANDR Distribution即可免费加入，现有发行安排也保持不变。"
+        },
+        {
+          "t": "p",
+          "x": "参与资格仅限艺人对录音及其所依据的词曲作品均拥有并控制100%权利的曲目。接受预付款的艺人须让录音保持登记状态，直至预付款扣回或最长24个月，以先到者为准。"
+        },
+        {
+          "t": "p",
+          "x": "LANDR联合创始人（co-founder）兼CEO Pascal Pilon表示：“我们相信，独立艺人应当成为AI发展中重要的经济参与者。”"
+        }
+      ]
     }
   }
 }

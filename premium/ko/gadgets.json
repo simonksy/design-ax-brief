@@ -21239,6 +21239,129 @@
           "cap": "젠틀몬스터 인텔리전트 아이웨어."
         }
       ]
+    },
+    "gadgets/chamberlain-myq-optin-reversal": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
+          "cap": "Chamberlain의 차고 문 액세서리다."
+        },
+        {
+          "t": "p",
+          "x": "차고 문 액세서리 업체 Chamberlain은 앞서 서비스 약관을 바꿔 고객 데이터 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이 방침을 완전히 거둬들였다."
+        },
+        {
+          "t": "p",
+          "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며 영상을 쓰는 AI 학습은 전적으로 opt-in 방식이라고 못 박는다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
+        },
+        {
+          "t": "p",
+          "x": "아직 완벽하진 않다. opt-in한 사용자는 여전히 해당 콘텐츠의 “비독점적이고 로열티 없는 전 세계적 권리”를 Chamberlain에 넘긴다. 영상을 쓰지 않는 AI는 약관에서 아예 빠졌다. 앞서 나온 Anomaly Detection 기능이 그렇다. 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
+        }
+      ]
+    },
+    "gadgets/silent-speech-river-telepath": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
+          "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 알아듣는 단어로 바꾼다. © River"
+        },
+        {
+          "t": "p",
+          "x": "소리 내 말하지 않고도 AI 비서와 대화하는 ‘무음 발화(silent speech)’ 기기를 두고 여러 회사가 경쟁에 뛰어들었다. River의 무선 이어버드는 초음파와 외이도 기압, 골전도 감지를 한데 묶었다. 외이도 감지로는 턱과 혀, 입술 움직임을 추적한다."
+        },
+        {
+          "t": "img",
+          "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
+          "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
+        },
+        {
+          "t": "p",
+          "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발 중이다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했다. 다만 이 기술이 들어간 Apple 제품은 아직 없다."
+        },
+        {
+          "t": "p",
+          "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임을 늘 추적당하는 걸 받아들일지 묻는다. 이들 제품 중 아직 시중에서 쉽게 구할 수 있는 것은 없다."
+        }
+      ]
+    },
+    "gadgets/amazon-bee-eclipse-handson": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 녹음 기기인데, 배터리는 몇 주씩 가고 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 사들였다. Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
+        },
+        {
+          "t": "p",
+          "x": "Bee는 대화를 듣고 요약과 녹취록, 할 일 목록, ‘Grow’라는 인사이트를 만들어 낸다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+        },
+        {
+          "t": "p",
+          "x": "한 통화에서는 두 친구 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸다. 그래도 $1,000 Venmo 송금을 두고 한 비꼬는 농담은 놓치지 않았다. 배터리가 세 주나 가다 보니 필자는 묻는다. 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을까."
+        }
+      ]
+    },
+    "gadgets/grok-bot-apple-watch-calls": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot이 돌아가, 봇과의 음성 통화도 손목에서 해결된다."
+        },
+        {
+          "t": "p",
+          "x": "워치 앱에는 통화 버튼과 설정, 대화 중 봇의 답변을 텍스트로 띄우는 화면이 있다."
+        },
+        {
+          "t": "p",
+          "x": "마이크 음소거나 통화 종료도 워치에서 바로 된다."
+        },
+        {
+          "t": "p",
+          "x": "이로써 Grok Bot은 Claude, Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 섰다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서도 다뤘다."
+        },
+        {
+          "t": "p",
+          "x": "Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 바로 써 볼 수 있다. 다음 차례는 CarPlay로 보인다. 그러면 봇과 대화할 곳이 하나 더 생긴다."
+        }
+      ]
+    },
+    "gadgets/amazon-panay-mobile-ai-2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Amazon 디바이스·서비스 부문 SVP Panos Panay는 Bloomberg의 Power On 팟캐스트에서 Amazon이 내년부터 모바일 AI 기기 시장에 “틀림없이” 뛰어든다고 말했다. 어떤 기기인지는 밝히지 않았다. 다만 Amazon이 앞으로 몇 년간 “새로운 기기를 대거” 준비 중이라며 “다양한 폼팩터”를 언급했다."
+        },
+        {
+          "t": "p",
+          "x": "Panay는 “우리가 선보이는 에이전트 기능, 그리고 집 안의 핵심 Alexa에 더해지는 깊은 추론 능력이 이제 주머니 속의 깊은 추론과 에이전트 기능으로 이어져야 한다는 데 의문의 여지가 없다”며 “고객이 요구하고 있다. 고객이 원한다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "스마트폰 여부는 확인하지 않았지만 스마트 안경 얘기에는 더 적극적이었다. Amazon은 2023년 세 번째 세대 Echo Frames 이후 스마트 안경을 내놓지 않았다. 그는 “안경을 하지 않겠다고 말하는 것은 아니다”라고 했다. 생성형 AI 기반 구독형 Alexa인 Alexa+는 지금은 Echo 기기에서 쓸 수 있고, 내년에는 다른 기기로 넓어질 전망이다."
+        },
+        {
+          "t": "p",
+          "x": "Panay에 따르면 사람들은 Alexa+와 두세 배 더 많이 대화하고 쇼핑도 세 배 더 한다. 하지만 모바일 AI 기기 시장은 아직 걸음마 단계다. Circana의 1월 보고서에서는 US 성인의 35%가 기기에 AI가 들어가는 데 관심이 없다고 답했다. Alexa+ 모바일 기기는 팔기가 훨씬 어려울 수도 있다."
+        }
+      ]
     }
   }
 }

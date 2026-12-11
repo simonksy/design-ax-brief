@@ -1,313 +1,313 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "section": "medicine",
   "cards": [
     {
-      "id": "mfds-ai-virtual-doctor-ad",
-      "source_lang": "ko",
+      "id": "mhra-pccp-ai-consultation",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 가상 의사의\n의료기기 광고 금지",
-      "body": "식약처가 AI 가상 전문가의 의료기기 광고를 금지하고 판매정지 기준을 신설했다.",
-      "mini_headline": "AI 가상 의사 광고 금지",
+      "headline": "MHRA, 소프트웨어·AI\n기기 규정 의견 수렴",
+      "body": "UK 규제기관 지침 초안에 따라 AI 기기 제조사는 향후 변경을 미리 합의한다.",
+      "mini_headline": "MHRA, AI 기기 규정 의견 수렴",
       "tool": "Medicine",
-      "source": "식품의약품안전처",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
+      "source": "GOV.UK (MHRA)",
+      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "식품의약품안전처(처장 오유경)는 긴급도입 의료기기의 안정적인 공급 체계를 구축하고, 인공지능(AI) 기술을 활용한 허위광고로부터 소비자를 보호하기 위한 「의료기기법 시행규칙」을 개정하여 12월 10일부터 시행한다고 밝혔다."
+            "t": "img",
+            "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
           },
           {
             "t": "p",
-            "x": "이번 개정은 지난 6월 9일 개정된 「의료기기법」에서 위임한 세부 사항을 마련하기 위해 추진되었다. 주요 내용은 ▲긴급도입 의료기기 지정·공급 등 절차 정비 ▲의료기기 사전검토 대상 확대 ▲인공지능시스템(AI) 활용 가짜 전문가 추천 광고 행정처분 기준 마련 등이다."
+            "x": "의약품·의료제품규제청(MHRA)이 소프트웨어와 인공지능(AI) 의료기기를 제조사가 더 쉽게 고칠 수 있게 하되 제품 성능과 안전을 지키는 안전장치는 분명히 유지하는 지침 초안을 오늘 공개하고 의견 수렴에 들어갔다."
           },
           {
             "t": "p",
-            "x": "한국의료기기안전정보원은 식약처로부터 위탁을 받아 수요조사, 공급계획 수립, 수입·공급 및 정보 제공 등의 업무를 수행하게 되며, 환자와 의료기관은 정보원을 통해 지정된 제품을 안내받아 안정적으로 사용할 수 있게 된다. 또한 사전검토 대상에 의료기기 해당 여부와 등급분류를 추가했다."
+            "x": "사전 변경관리계획(PCCPs)이 있으면 제조사는 AI-enabled 의료기기의 특정 변경을 미리 계획해 인증 과정에서 승인기관과 합의할 수 있다. 바꿀 때마다 새 규제 절차를 밟지 않아도 된다. 정부가 44개 권고를 모두 받아들인 뒤 '의료 AI 규제에 관한 국가위원회'가 이름을 붙여 내놓은 권고 가운데 처음 이행되는 사례다."
           },
           {
             "t": "p",
-            "x": "아울러, AI를 활용해 생성된 의사·약사 등 전문가가 의료기기를 보증·추천하는 것으로 소비자가 오인하게 할 우려가 있는 광고를 금지하고, 이를 위반할 경우에 대한 행정처분 기준을 마련했다. 의료기기 제조·수입업자는 (1차) 판매정지 15일 → (2차) 판매정지 1개월 → (3차) 판매정지 3개월 → (4차) 판매정지 6개월 처분을 받는다."
+            "x": "제조사는 업데이트를 하나하나 미리 적는 대신 정해진 변경 범위를 제안하면 된다. 무엇을 바꿀지, 변경을 어떻게 적용하고 평가할지, 근거·시험·통제·모니터링은 무엇을 쓸지 밝히는 식이다. 이 범위를 벗어난 변경은 지금처럼 통상의 규제 요건을 충족해야 한다."
           },
           {
             "t": "p",
-            "x": "식약처는 이번 개정으로 환자에게 필요한 의료기기가 안정적으로 공급될 것으로 기대하며, 앞으로도 국민 안전을 최우선으로 하여 의료기기 안전관리 제도를 지속적으로 정비해 나갈 계획이다."
+            "x": "MHRA 최고경영자 Lawrence Tallon은 “AI-enabled 의료기기는 빠르게 개선될 수 있으며, 우리가 제안한 방식은 명확한 범위 안에서 계획된 변경을 허용할 것”이라고 말했다. 지침 초안 의견은 2027년 2월 12일까지 받는다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 가상 의사의\n의료기기 광고 금지",
-          "body": "식약처가 AI 가상 전문가의 의료기기 광고를 금지하고 판매정지 기준을 신설했다.",
-          "mini_headline": "AI 가상 의사 광고 금지",
+        "en": {
+          "headline": "MHRA opens consultation on\nsoftware and AI device rules",
+          "body": "The UK regulator's draft change control plan guidance lets AI device makers agree planned future changes in advance.",
+          "mini_headline": "MHRA consults on AI device rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "식품의약품안전처(처장 오유경)는 긴급도입 의료기기의 안정적인 공급 체계를 구축하고, 인공지능(AI) 기술을 활용한 허위광고로부터 소비자를 보호하기 위한 「의료기기법 시행규칙」을 개정하여 12월 10일부터 시행한다고 밝혔다."
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "이번 개정은 지난 6월 9일 개정된 「의료기기법」에서 위임한 세부 사항을 마련하기 위해 추진되었다. 주요 내용은 ▲긴급도입 의료기기 지정·공급 등 절차 정비 ▲의료기기 사전검토 대상 확대 ▲인공지능시스템(AI) 활용 가짜 전문가 추천 광고 행정처분 기준 마련 등이다."
+                "x": "The Medicines and Healthcare products Regulatory Agency (MHRA) today published draft guidance for public comment that could make it easier for manufacturers to change software and artificial intelligence (AI) medical devices while maintaining clear safeguards for product performance and safety."
               },
               {
                 "t": "p",
-                "x": "한국의료기기안전정보원은 식약처로부터 위탁을 받아 수요조사, 공급계획 수립, 수입·공급 및 정보 제공 등의 업무를 수행하게 되며, 환자와 의료기관은 정보원을 통해 지정된 제품을 안내받아 안정적으로 사용할 수 있게 된다. 또한 사전검토 대상에 의료기기 해당 여부와 등급분류를 추가했다."
+                "x": "Predetermined Change Control Plans (PCCPs) would let manufacturers plan certain changes to an AI-enabled medical device in advance, and agree them during the certification process with approved bodies, instead of going through a new regulatory process each time. It is the first named recommendation of the National Commission into the Regulation of AI in Healthcare being delivered, following the Government's acceptance of all 44 recommendations."
               },
               {
                 "t": "p",
-                "x": "아울러, AI를 활용해 생성된 의사·약사 등 전문가가 의료기기를 보증·추천하는 것으로 소비자가 오인하게 할 우려가 있는 광고를 금지하고, 이를 위반할 경우에 대한 행정처분 기준을 마련했다. 의료기기 제조·수입업자는 (1차) 판매정지 15일 → (2차) 판매정지 1개월 → (3차) 판매정지 3개월 → (4차) 판매정지 6개월 처분을 받는다."
+                "x": "Manufacturers could propose a defined envelope of changes rather than specifying every update in advance, setting out what could change, how changes would be made and assessed, and what evidence, testing, controls and monitoring would apply. Any changes outside those boundaries would still need to meet the usual regulatory requirements."
               },
               {
                 "t": "p",
-                "x": "식약처는 이번 개정으로 환자에게 필요한 의료기기가 안정적으로 공급될 것으로 기대하며, 앞으로도 국민 안전을 최우선으로 하여 의료기기 안전관리 제도를 지속적으로 정비해 나갈 계획이다."
+                "x": "Lawrence Tallon, Chief Executive of the MHRA: “AI-enabled medical devices can improve quickly, and our proposed approach would allow planned changes within clear boundaries.” The draft guidance is open for comment until 12 February 2027."
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI virtual doctors banned\nfrom medical device ads",
-          "body": "Korea's MFDS banned medical device ads featuring AI virtual experts and set new sales suspension rules.",
-          "mini_headline": "AI virtual doctor ads banned",
+        "ko": {
+          "headline": "MHRA, 소프트웨어·AI\n기기 규정 의견 수렴",
+          "body": "UK 규제기관 지침 초안에 따라 AI 기기 제조사는 향후 변경을 미리 합의한다.",
+          "mini_headline": "MHRA, AI 기기 규정 의견 수렴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The Ministry of Food and Drug Safety (Minister Oh Yu-kyoung) said it has revised the Enforcement Rule of the Medical Devices Act, effective December 10, to build a stable supply system for emergency-introduced medical devices and to protect consumers from false advertising that uses artificial intelligence (AI) technology."
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "The revision was pursued to set out details delegated by the Medical Devices Act amended on June 9. Its main points are: ▲streamlined procedures for designating and supplying emergency-introduced medical devices ▲an expanded scope of pre-review for medical devices ▲administrative penalty standards for ads featuring fake experts recommended through artificial intelligence systems (AI)."
+                "x": "의약품·의료제품규제청(MHRA)이 소프트웨어와 인공지능(AI) 의료기기를 제조사가 더 쉽게 고칠 수 있게 하되 제품 성능과 안전을 지키는 안전장치는 분명히 유지하는 지침 초안을 오늘 공개하고 의견 수렴에 들어갔다."
               },
               {
                 "t": "p",
-                "x": "The Korea Medical Device Safety Information Institute, commissioned by the ministry, will handle demand surveys, supply planning, import and supply, and information services, and patients and medical institutions will be able to receive guidance on designated products through the institute and use them stably. Whether a product qualifies as a medical device and its classification grade were also added to the scope of pre-review."
+                "x": "사전 변경관리계획(PCCPs)이 있으면 제조사는 AI-enabled 의료기기의 특정 변경을 미리 계획해 인증 과정에서 승인기관과 합의할 수 있다. 바꿀 때마다 새 규제 절차를 밟지 않아도 된다. 정부가 44개 권고를 모두 받아들인 뒤 '의료 AI 규제에 관한 국가위원회'가 이름을 붙여 내놓은 권고 가운데 처음 이행되는 사례다."
               },
               {
                 "t": "p",
-                "x": "In addition, the ministry banned ads that risk misleading consumers into believing that experts such as doctors or pharmacists generated with AI endorse or recommend a medical device, and set administrative penalty standards for violations. Medical device manufacturers and importers face (1st) a 15-day sales suspension → (2nd) a 1-month sales suspension → (3rd) a 3-month sales suspension → (4th) a 6-month sales suspension."
+                "x": "제조사는 업데이트를 하나하나 미리 적는 대신 정해진 변경 범위를 제안하면 된다. 무엇을 바꿀지, 변경을 어떻게 적용하고 평가할지, 근거·시험·통제·모니터링은 무엇을 쓸지 밝히는 식이다. 이 범위를 벗어난 변경은 지금처럼 통상의 규제 요건을 충족해야 한다."
               },
               {
                 "t": "p",
-                "x": "The ministry expects the revision to ensure a stable supply of the medical devices patients need, and plans to keep refining its medical device safety management system with public safety as the top priority."
+                "x": "MHRA 최고경영자 Lawrence Tallon은 “AI-enabled 의료기기는 빠르게 개선될 수 있으며, 우리가 제안한 방식은 명확한 범위 안에서 계획된 변경을 허용할 것”이라고 말했다. 지침 초안 의견은 2027년 2월 12일까지 받는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI仮想医師による\n医療機器広告を禁止",
-          "body": "食薬処がAI仮想専門家による医療機器広告を禁止し、販売停止基準を新設した。",
-          "mini_headline": "AI仮想医師の広告を禁止",
+          "headline": "MHRA、ソフトと\nAI機器規則で意見募集",
+          "body": "UKの規制当局による指針案で、AI機器メーカーは計画した将来の変更を事前に合意できる。",
+          "mini_headline": "MHRA、AI機器規則で意見募集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "食品医薬品安全処(処長 オ・ユギョン)は、緊急導入医療機器の安定的な供給体制を構築し、人工知能(AI)技術を用いた虚偽広告から消費者を保護するため「医療機器法施行規則」を改正し、12月10日から施行すると明らかにした。"
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "今回の改正は、6月9日に改正された「医療機器法」が委任した細部事項を定めるために進められた。主な内容は▲緊急導入医療機器の指定・供給などの手続き整備 ▲医療機器の事前検討対象の拡大 ▲人工知能システム(AI)を活用した偽専門家推薦広告に対する行政処分基準の策定などである。"
+                "x": "医薬品・医療製品規制庁（MHRA）は本日、ソフトウェアと人工知能（AI）医療機器について、製品の性能と安全性に関する明確な安全策を維持しつつ、製造業者が変更を行いやすくする可能性のある指針案を公表し、意見募集を開始した。"
               },
               {
                 "t": "p",
-                "x": "韓国医療機器安全情報院は食薬処から委託を受け、需要調査、供給計画の策定、輸入・供給および情報提供などの業務を担い、患者と医療機関は情報院を通じて指定製品の案内を受け、安定的に使用できるようになる。また、事前検討の対象に医療機器への該当可否と等級分類を加えた。"
+                "x": "事前変更管理計画（PCCPs）により、製造業者はAI-enabled医療機器に対する一定の変更を事前に計画し、認証プロセスの中で承認機関と合意できるようになる。変更のたびに新たな規制手続きを経る必要はない。政府が44の勧告すべてを受け入れたことを受け、「医療におけるAI規制に関する国家委員会」が名指しした勧告のうち、初めて実行に移されるものとなる。"
               },
               {
                 "t": "p",
-                "x": "あわせて、AIで生成された医師・薬剤師などの専門家が医療機器を保証・推薦していると消費者に誤認させるおそれのある広告を禁止し、違反時の行政処分基準を設けた。医療機器の製造・輸入業者は(1次)販売停止15日 →(2次)販売停止1カ月 →(3次)販売停止3カ月 →(4次)販売停止6カ月の処分を受ける。"
+                "x": "製造業者は、すべての更新を事前に特定するのではなく、定義された変更の範囲を提案できる。何を変更し得るか、変更をどう実施・評価するか、どのような根拠、試験、管理、監視を適用するかを示す。この範囲を超える変更は、引き続き通常の規制要件を満たす必要がある。"
               },
               {
                 "t": "p",
-                "x": "食薬処は今回の改正により、患者に必要な医療機器が安定的に供給されると期待しており、今後も国民の安全を最優先に医療機器の安全管理制度を継続的に整備していく計画だ。"
+                "x": "MHRAの最高経営責任者Lawrence Tallon氏は「AI-enabled医療機器は急速に改善し得る。我々の提案するアプローチは、明確な範囲内で計画された変更を可能にする」と述べた。指針案への意見は2027年2月12日まで受け付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI虚拟医生\n医疗器械广告被禁",
-          "body": "韩国食药处禁止AI虚拟专家代言医疗器械广告，并新设停售处罚标准。",
-          "mini_headline": "AI虚拟医生广告被禁",
+          "headline": "MHRA就软件和\nAI器械规则征求意见",
+          "body": "UK监管机构的变更控制计划指南草案，允许AI器械厂商提前商定未来计划内的变更。",
+          "mini_headline": "MHRA就AI器械规则征求意见",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "韩国食品医药品安全处(处长Oh Yu-kyoung)表示，为构建紧急引进医疗器械的稳定供应体系，并保护消费者免受利用人工智能(AI)技术的虚假广告侵害，已修订《医疗器械法实施细则》，自12月10日起施行。"
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "此次修订旨在落实6月9日修订的《医疗器械法》所委托的具体事项。主要内容包括：▲完善紧急引进医疗器械的指定、供应等程序 ▲扩大医疗器械事前审查对象 ▲制定利用人工智能系统(AI)的虚假专家推荐广告行政处分标准等。"
+                "x": "药品和保健品管理局（MHRA）今天发布指南草案并公开征求意见。该草案可让制造商更容易地变更软件和人工智能（AI）医疗器械，同时对产品性能和安全保持明确的保障措施。"
               },
               {
                 "t": "p",
-                "x": "韩国医疗器械安全信息院受食药处委托，承担需求调查、制定供应计划、进口与供应及信息提供等工作，患者和医疗机构可通过该院获得指定产品的指引并稳定使用。此外，事前审查对象新增了是否属于医疗器械及等级分类。"
+                "x": "预定变更控制计划（PCCPs）将允许制造商预先规划AI-enabled医疗器械的某些变更，并在认证过程中与批准机构达成一致，而无需每次都走新的监管程序。在政府接受全部44项建议之后，这是“医疗AI监管国家委员会”具名建议中首项得到落实的建议。"
               },
               {
                 "t": "p",
-                "x": "同时，对于可能让消费者误以为由AI生成的医生、药剂师等专家在担保或推荐医疗器械的广告予以禁止，并制定了违规时的行政处分标准。医疗器械生产和进口企业将受到(第1次)停售15天 →(第2次)停售1个月 →(第3次)停售3个月 →(第4次)停售6个月的处分。"
+                "x": "制造商可提出一个明确界定的变更范围，而不必事先逐一列明每次更新，说明哪些内容可以变更、变更如何实施和评估，以及适用哪些证据、测试、控制和监测。超出该范围的任何变更仍需满足常规监管要求。"
               },
               {
                 "t": "p",
-                "x": "食药处期待此次修订能让患者所需的医疗器械得到稳定供应，今后也将以国民安全为首要考量，持续完善医疗器械安全管理制度。"
+                "x": "MHRA首席执行官Lawrence Tallon表示：“AI-enabled医疗器械可以快速改进，我们提出的方法将允许在明确边界内进行计划内的变更。”指南草案的征求意见截止日期为2027年2月12日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veto a médicos virtuales de AI\nen anuncios de dispositivos",
-          "body": "La MFDS prohíbe anuncios de dispositivos médicos con expertos virtuales de AI y fija suspensiones de venta.",
-          "mini_headline": "Veto a médicos virtuales de AI",
+          "headline": "La MHRA consulta reglas para\nsoftware y dispositivos con AI",
+          "body": "El regulador del UK propone que los fabricantes de dispositivos con AI pacten por adelantado sus cambios futuros.",
+          "mini_headline": "La MHRA consulta reglas para dispositivos con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Ministerio de Seguridad de Alimentos y Medicamentos (ministra Oh Yu-kyoung) anunció que revisó el Reglamento de Aplicación de la Ley de Dispositivos Médicos, en vigor desde el 10 de diciembre, para crear un sistema de suministro estable de dispositivos médicos de introducción urgente y proteger a los consumidores de la publicidad falsa que usa tecnología de inteligencia artificial (AI)."
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "La revisión se impulsó para establecer los detalles delegados por la Ley de Dispositivos Médicos, reformada el 9 de junio. Sus puntos principales son: ▲reorganización de los procedimientos de designación y suministro de dispositivos médicos de introducción urgente ▲ampliación de los casos sujetos a revisión previa de dispositivos médicos ▲criterios de sanción administrativa para anuncios con recomendaciones de falsos expertos creados con sistemas de inteligencia artificial (AI)."
+                "x": "La Agencia Reguladora de Medicamentos y Productos Sanitarios (MHRA) publicó hoy, para consulta pública, un borrador de guía que podría facilitar a los fabricantes la modificación de software y dispositivos médicos de inteligencia artificial (AI), manteniendo salvaguardas claras para el rendimiento y la seguridad del producto."
               },
               {
                 "t": "p",
-                "x": "El Instituto Coreano de Información sobre la Seguridad de los Dispositivos Médicos, por encargo del ministerio, se ocupará de los estudios de demanda, la planificación del suministro, la importación y el suministro, y la difusión de información; pacientes e instituciones médicas podrán recibir orientación sobre los productos designados a través del instituto y usarlos de forma estable. Además, se añadieron a la revisión previa la determinación de si un producto es dispositivo médico y su clasificación por grados."
+                "x": "Los Planes de Control de Cambios Predeterminados (PCCPs) permitirían a los fabricantes planificar por adelantado ciertos cambios en un dispositivo médico AI-enabled y acordarlos con los organismos aprobados durante el proceso de certificación, en lugar de pasar cada vez por un nuevo proceso regulatorio. Es la primera recomendación nominal de la Comisión Nacional sobre la Regulación de la AI en la Sanidad que se pone en práctica, después de que el Gobierno aceptara las 44 recomendaciones."
               },
               {
                 "t": "p",
-                "x": "Asimismo, se prohíben los anuncios que puedan llevar al consumidor a creer que expertos generados con AI, como médicos o farmacéuticos, avalan o recomiendan un dispositivo médico, y se fijaron criterios de sanción administrativa para los infractores. Fabricantes e importadores de dispositivos médicos recibirán (1.ª vez) suspensión de ventas de 15 días → (2.ª) suspensión de ventas de 1 mes → (3.ª) suspensión de ventas de 3 meses → (4.ª) suspensión de ventas de 6 meses."
+                "x": "Los fabricantes podrían proponer un margen definido de cambios en lugar de especificar cada actualización por adelantado, indicando qué podría cambiar, cómo se harían y evaluarían los cambios y qué evidencia, pruebas, controles y seguimiento se aplicarían. Cualquier cambio fuera de esos límites seguiría teniendo que cumplir los requisitos regulatorios habituales."
               },
               {
                 "t": "p",
-                "x": "El ministerio espera que la revisión garantice un suministro estable de los dispositivos médicos que necesitan los pacientes y prevé seguir mejorando el sistema de gestión de seguridad de los dispositivos médicos con la seguridad de la población como máxima prioridad."
+                "x": "Lawrence Tallon, director ejecutivo de la MHRA: “Los dispositivos médicos AI-enabled pueden mejorar con rapidez, y nuestro enfoque propuesto permitiría cambios planificados dentro de límites claros”. El borrador de la guía está abierto a comentarios hasta el 12 de febrero de 2027."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI virtual doctors banned\nfrom medical device ads",
-          "body": "Korea's MFDS banned medical device ads featuring AI virtual experts and set new sales suspension rules.",
-          "mini_headline": "AI virtual doctor ads banned",
+        "ko": {
+          "headline": "MHRA, 소프트웨어·AI\n기기 규정 의견 수렴",
+          "body": "UK 규제기관 지침 초안은 AI 기기 제조사가 향후 변경을 미리 합의하게 한다.",
+          "mini_headline": "MHRA, AI 기기 규정 의견 수렴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The Ministry of Food and Drug Safety (Minister Oh Yu-kyoung) said it has revised the Enforcement Rule of the Medical Devices Act, effective December 10, to build a stable supply system for emergency-introduced medical devices and to protect consumers from false advertising that uses artificial intelligence (AI) technology."
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "The revision was pursued to set out details delegated by the Medical Devices Act amended on June 9. Its main points are: ▲streamlined procedures for designating and supplying emergency-introduced medical devices ▲an expanded scope of pre-review for medical devices ▲administrative penalty standards for ads featuring fake experts recommended through artificial intelligence systems (AI)."
+                "x": "의약품·의료제품규제청(MHRA)은 오늘 소프트웨어와 인공지능(AI) 의료기기를 제조사가 더 쉽게 변경할 수 있도록 하면서도 제품 성능과 안전에 대한 명확한 안전장치는 유지하는 지침 초안을 공개하고 의견 수렴에 들어갔다."
               },
               {
                 "t": "p",
-                "x": "The Korea Medical Device Safety Information Institute, commissioned by the ministry, will handle demand surveys, supply planning, import and supply, and information services, and patients and medical institutions will be able to receive guidance on designated products through the institute and use them stably. Whether a product qualifies as a medical device and its classification grade were also added to the scope of pre-review."
+                "x": "사전 변경관리계획(PCCPs)은 제조사가 AI-enabled 의료기기의 특정 변경을 미리 계획하고, 인증 과정에서 승인기관과 합의할 수 있게 한다. 매번 새로운 규제 절차를 거칠 필요가 없어진다. 정부가 44개 권고를 모두 수용한 뒤, '의료 AI 규제에 관한 국가위원회'가 이름을 붙여 내놓은 권고 가운데 처음으로 이행되는 사례다."
               },
               {
                 "t": "p",
-                "x": "In addition, the ministry banned ads that risk misleading consumers into believing that experts such as doctors or pharmacists generated with AI endorse or recommend a medical device, and set administrative penalty standards for violations. Medical device manufacturers and importers face (1st) a 15-day sales suspension → (2nd) a 1-month sales suspension → (3rd) a 3-month sales suspension → (4th) a 6-month sales suspension."
+                "x": "제조사는 모든 업데이트를 미리 명시하는 대신 정해진 변경 범위를 제안할 수 있다. 무엇을 바꿀 수 있는지, 변경을 어떻게 적용하고 평가할지, 어떤 근거·시험·통제·모니터링을 적용할지를 밝히는 방식이다. 이 범위를 벗어나는 변경은 여전히 통상의 규제 요건을 충족해야 한다."
               },
               {
                 "t": "p",
-                "x": "The ministry expects the revision to ensure a stable supply of the medical devices patients need, and plans to keep refining its medical device safety management system with public safety as the top priority."
+                "x": "MHRA 최고경영자 Lawrence Tallon은 “AI-enabled 의료기기는 빠르게 개선될 수 있으며, 우리가 제안한 방식은 명확한 범위 안에서 계획된 변경을 허용할 것”이라고 말했다. 지침 초안에 대한 의견은 2027년 2월 12일까지 받는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI仮想医師による\n医療機器広告を禁止",
-          "body": "食薬処がAI仮想専門家による医療機器広告を禁止し、販売停止基準を新設した。",
-          "mini_headline": "AI仮想医師の広告を禁止",
+          "headline": "MHRA、ソフトと\nAI機器規則で意見募集",
+          "body": "UKの規制当局による指針案で、AI機器メーカーは計画した将来の変更を事前に合意できる。",
+          "mini_headline": "MHRA、AI機器規則で意見募集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "食品医薬品安全処(処長 オ・ユギョン)は、緊急導入医療機器の安定的な供給体制を構築し、人工知能(AI)技術を用いた虚偽広告から消費者を保護するため「医療機器法施行規則」を改正し、12月10日から施行すると明らかにした。"
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "今回の改正は、6月9日に改正された「医療機器法」が委任した細部事項を定めるために進められた。主な内容は▲緊急導入医療機器の指定・供給などの手続き整備 ▲医療機器の事前検討対象の拡大 ▲人工知能システム(AI)を活用した偽専門家推薦広告に対する行政処分基準の策定などである。"
+                "x": "医薬品・医療製品規制庁（MHRA）は本日、ソフトウェアと人工知能（AI）医療機器について、製品の性能と安全性に関する明確な安全策を維持しつつ、製造業者が変更を行いやすくする可能性のある指針案を公表し、意見募集を開始した。"
               },
               {
                 "t": "p",
-                "x": "韓国医療機器安全情報院は食薬処から委託を受け、需要調査、供給計画の策定、輸入・供給および情報提供などの業務を担い、患者と医療機関は情報院を通じて指定製品の案内を受け、安定的に使用できるようになる。また、事前検討の対象に医療機器への該当可否と等級分類を加えた。"
+                "x": "事前変更管理計画（PCCPs）により、製造業者はAI-enabled医療機器に対する一定の変更を事前に計画し、認証プロセスの中で承認機関と合意できるようになる。変更のたびに新たな規制手続きを経る必要はない。政府が44の勧告すべてを受け入れたことを受け、「医療におけるAI規制に関する国家委員会」が名指しした勧告のうち、初めて実行に移されるものとなる。"
               },
               {
                 "t": "p",
-                "x": "あわせて、AIで生成された医師・薬剤師などの専門家が医療機器を保証・推薦していると消費者に誤認させるおそれのある広告を禁止し、違反時の行政処分基準を設けた。医療機器の製造・輸入業者は(1次)販売停止15日 →(2次)販売停止1カ月 →(3次)販売停止3カ月 →(4次)販売停止6カ月の処分を受ける。"
+                "x": "製造業者は、すべての更新を事前に特定するのではなく、定義された変更の範囲を提案できる。何を変更し得るか、変更をどう実施・評価するか、どのような根拠、試験、管理、監視を適用するかを示す。この範囲を超える変更は、引き続き通常の規制要件を満たす必要がある。"
               },
               {
                 "t": "p",
-                "x": "食薬処は今回の改正により、患者に必要な医療機器が安定的に供給されると期待しており、今後も国民の安全を最優先に医療機器の安全管理制度を継続的に整備していく計画だ。"
+                "x": "MHRAの最高経営責任者Lawrence Tallon氏は「AI-enabled医療機器は急速に改善し得る。我々の提案するアプローチは、明確な範囲内で計画された変更を可能にする」と述べた。指針案への意見は2027年2月12日まで受け付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI虚拟医生\n医疗器械广告被禁",
-          "body": "韩国食药处禁止AI虚拟专家代言医疗器械广告，并新设停售处罚标准。",
-          "mini_headline": "AI虚拟医生广告被禁",
+          "headline": "MHRA就软件和\nAI器械规则征求意见",
+          "body": "UK监管机构的变更控制计划指南草案，允许AI器械厂商提前商定未来计划内的变更。",
+          "mini_headline": "MHRA就AI器械规则征求意见",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "韩国食品医药品安全处(处长Oh Yu-kyoung)表示，为构建紧急引进医疗器械的稳定供应体系，并保护消费者免受利用人工智能(AI)技术的虚假广告侵害，已修订《医疗器械法实施细则》，自12月10日起施行。"
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "此次修订旨在落实6月9日修订的《医疗器械法》所委托的具体事项。主要内容包括：▲完善紧急引进医疗器械的指定、供应等程序 ▲扩大医疗器械事前审查对象 ▲制定利用人工智能系统(AI)的虚假专家推荐广告行政处分标准等。"
+                "x": "药品和保健品管理局（MHRA）今天发布指南草案并公开征求意见。该草案可让制造商更容易地变更软件和人工智能（AI）医疗器械，同时对产品性能和安全保持明确的保障措施。"
               },
               {
                 "t": "p",
-                "x": "韩国医疗器械安全信息院受食药处委托，承担需求调查、制定供应计划、进口与供应及信息提供等工作，患者和医疗机构可通过该院获得指定产品的指引并稳定使用。此外，事前审查对象新增了是否属于医疗器械及等级分类。"
+                "x": "预定变更控制计划（PCCPs）将允许制造商预先规划AI-enabled医疗器械的某些变更，并在认证过程中与批准机构达成一致，而无需每次都走新的监管程序。在政府接受全部44项建议之后，这是“医疗AI监管国家委员会”具名建议中首项得到落实的建议。"
               },
               {
                 "t": "p",
-                "x": "同时，对于可能让消费者误以为由AI生成的医生、药剂师等专家在担保或推荐医疗器械的广告予以禁止，并制定了违规时的行政处分标准。医疗器械生产和进口企业将受到(第1次)停售15天 →(第2次)停售1个月 →(第3次)停售3个月 →(第4次)停售6个月的处分。"
+                "x": "制造商可提出一个明确界定的变更范围，而不必事先逐一列明每次更新，说明哪些内容可以变更、变更如何实施和评估，以及适用哪些证据、测试、控制和监测。超出该范围的任何变更仍需满足常规监管要求。"
               },
               {
                 "t": "p",
-                "x": "食药处期待此次修订能让患者所需的医疗器械得到稳定供应，今后也将以国民安全为首要考量，持续完善医疗器械安全管理制度。"
+                "x": "MHRA首席执行官Lawrence Tallon表示：“AI-enabled医疗器械可以快速改进，我们提出的方法将允许在明确边界内进行计划内的变更。”指南草案的征求意见截止日期为2027年2月12日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veto a médicos virtuales de AI\nen anuncios de dispositivos",
-          "body": "La MFDS prohíbe anuncios de dispositivos médicos con expertos virtuales de AI y fija suspensiones de venta.",
-          "mini_headline": "Veto a médicos virtuales de AI",
+          "headline": "La MHRA consulta reglas para\nsoftware y dispositivos con AI",
+          "body": "El regulador del UK propone que los fabricantes de dispositivos con AI pacten por adelantado sus cambios futuros.",
+          "mini_headline": "La MHRA consulta reglas para dispositivos con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Ministerio de Seguridad de Alimentos y Medicamentos (ministra Oh Yu-kyoung) anunció que revisó el Reglamento de Aplicación de la Ley de Dispositivos Médicos, en vigor desde el 10 de diciembre, para crear un sistema de suministro estable de dispositivos médicos de introducción urgente y proteger a los consumidores de la publicidad falsa que usa tecnología de inteligencia artificial (AI)."
+                "t": "img",
+                "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
               },
               {
                 "t": "p",
-                "x": "La revisión se impulsó para establecer los detalles delegados por la Ley de Dispositivos Médicos, reformada el 9 de junio. Sus puntos principales son: ▲reorganización de los procedimientos de designación y suministro de dispositivos médicos de introducción urgente ▲ampliación de los casos sujetos a revisión previa de dispositivos médicos ▲criterios de sanción administrativa para anuncios con recomendaciones de falsos expertos creados con sistemas de inteligencia artificial (AI)."
+                "x": "La Agencia Reguladora de Medicamentos y Productos Sanitarios (MHRA) publicó hoy, para consulta pública, un borrador de guía que podría facilitar a los fabricantes la modificación de software y dispositivos médicos de inteligencia artificial (AI), manteniendo salvaguardas claras para el rendimiento y la seguridad del producto."
               },
               {
                 "t": "p",
-                "x": "El Instituto Coreano de Información sobre la Seguridad de los Dispositivos Médicos, por encargo del ministerio, se ocupará de los estudios de demanda, la planificación del suministro, la importación y el suministro, y la difusión de información; pacientes e instituciones médicas podrán recibir orientación sobre los productos designados a través del instituto y usarlos de forma estable. Además, se añadieron a la revisión previa la determinación de si un producto es dispositivo médico y su clasificación por grados."
+                "x": "Los Planes de Control de Cambios Predeterminados (PCCPs) permitirían a los fabricantes planificar por adelantado ciertos cambios en un dispositivo médico AI-enabled y acordarlos con los organismos aprobados durante el proceso de certificación, en lugar de pasar cada vez por un nuevo proceso regulatorio. Es la primera recomendación nominal de la Comisión Nacional sobre la Regulación de la AI en la Sanidad que se pone en práctica, después de que el Gobierno aceptara las 44 recomendaciones."
               },
               {
                 "t": "p",
-                "x": "Asimismo, se prohíben los anuncios que puedan llevar al consumidor a creer que expertos generados con AI, como médicos o farmacéuticos, avalan o recomiendan un dispositivo médico, y se fijaron criterios de sanción administrativa para los infractores. Fabricantes e importadores de dispositivos médicos recibirán (1.ª vez) suspensión de ventas de 15 días → (2.ª) suspensión de ventas de 1 mes → (3.ª) suspensión de ventas de 3 meses → (4.ª) suspensión de ventas de 6 meses."
+                "x": "Los fabricantes podrían proponer un margen definido de cambios en lugar de especificar cada actualización por adelantado, indicando qué podría cambiar, cómo se harían y evaluarían los cambios y qué evidencia, pruebas, controles y seguimiento se aplicarían. Cualquier cambio fuera de esos límites seguiría teniendo que cumplir los requisitos regulatorios habituales."
               },
               {
                 "t": "p",
-                "x": "El ministerio espera que la revisión garantice un suministro estable de los dispositivos médicos que necesitan los pacientes y prevé seguir mejorando el sistema de gestión de seguridad de los dispositivos médicos con la seguridad de la población como máxima prioridad."
+                "x": "Lawrence Tallon, director ejecutivo de la MHRA: “Los dispositivos médicos AI-enabled pueden mejorar con rapidez, y nuestro enfoque propuesto permitiría cambios planificados dentro de límites claros”. El borrador de la guía está abierto a comentarios hasta el 12 de febrero de 2027."
               }
             ]
           }
@@ -315,165 +315,165 @@
       }
     },
     {
-      "id": "fsmb-clinical-ai-framework",
+      "id": "fda-sepsis-ai-classii",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "의료면허 기구가\n임상 AI 감독안 제시",
-      "body": "FSMB가 자율 임상 AI를 의료 행위로 보고 단계 도입과 국가 등록제를 제안했다.",
-      "mini_headline": "FSMB, 임상 AI 감독 틀 제시",
+      "headline": "FDA, 패혈증 AI를\n클래스 II로 분류",
+      "body": "패혈증 예측 소프트웨어가 특별 통제 대상이 되면서 510(k) 경로가 열렸다.",
+      "mini_headline": "패혈증 AI, 클래스 II 지정",
       "tool": "Medicine",
-      "source": "Endpoints News",
-      "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+      "source": "Federal Register (FDA)",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+            "t": "p",
+            "x": "식품의약국(FDA)이 패혈증 예측이나 진단을 돕는 소프트웨어 기기를 클래스 II(특별 통제)로 분류했다. 명령은 2026년 12월 9일 효력이 생기며, 분류 자체는 2024년 4월 2일부터 적용됐다."
           },
           {
             "t": "p",
-            "x": "주의료위원회연맹(Federation of State Medical Boards, FSMB)이 화요일 치료법 선택 같은 특정 의료 기능을 맡는 AI를 감독할 프레임워크 초안을 공개했다."
+            "x": "FDA는 2023년 5월 5일 Prenosis, Inc.에서 Sepsis ImmunoScore 기기의 De Novo 분류 요청을 받았다. FDA는 2024년 4월 2일 요청자에게 이 기기를 클래스 II로 분류하는 명령을 내렸다. 이번 최종 명령에서 FDA는 21 CFR 880.6316을 추가해 해당 기기 분류를 법제화한다."
           },
           {
             "t": "p",
-            "x": "이해관계자 의견을 듣기 위해 나온 보고서 초안은 AI가 통상 의료 행위에 해당하는 일을 한다면 같은 보호 장치를 둬야 한다고 본다. 도구는 해당하면 연방 심사를 받고 감독 아래 배치와 독립 평가를 거친 뒤 특정 임상 기능별로 공유 전국 등록부에 오른다. 배치마다 책임질 면허 보유자도 정한다."
+            "x": "이 유형의 기기는 고도화된 알고리즘으로 환자별 데이터를 분석해 의료진의 패혈증 예측 및/또는 진단을 돕는다. 어디까지나 보조용이며, 환자의 패혈증 상태를 판단하는 유일한 근거로 쓰라고 만든 것은 아니다."
           },
           {
             "t": "p",
-            "x": "배치 권한은 각 주가 그대로 갖고, 민원이 들어오면 위원회가 등록부에서 책임자를 확인한다. FSMB가 채택한 정책은 아직 아니다."
+            "x": "확인된 위험은 알고리즘 오류, 모델 편향이나 일반화 실패, 최종 사용자의 과도한 의존, 부적절한 입력 데이터 품질이다. FDA가 De Novo 절차로 기기를 클래스 I 또는 II로 분류하면 그 기기가 같은 유형 향후 기기의 비교 기준이 될 수 있고, 신청자는 부담이 덜한 510(k) 절차를 밟을 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Medical board group proposes\noversight for clinical AI",
-          "body": "FSMB proposes treating autonomous clinical AI as practicing medicine, with staged deployment and a national registry.",
-          "mini_headline": "FSMB frames clinical AI oversight",
+          "headline": "FDA makes sepsis AI software\na class II device type",
+          "body": "A final order places sepsis prediction software under special controls, opening the 510(k) route for future tools.",
+          "mini_headline": "Sepsis AI becomes class II",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). This order is effective December 9, 2026. The classification was applicable on April 2, 2024."
               },
               {
                 "t": "p",
-                "x": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments."
+                "x": "On May 5, 2023, FDA received Prenosis, Inc.'s request for De Novo classification of the Sepsis ImmunoScore device. On April 2, 2024, FDA issued an order to the requester classifying the device into class II. In this final order, FDA is codifying the classification of the device by adding 21 CFR 880.6316."
               },
               {
                 "t": "p",
-                "x": "The draft report, issued for stakeholder comment, holds that when AI performs a task that would ordinarily be considered the practice of medicine, the same protections should apply. Tools would move through federal review where applicable, supervised deployment and independent evaluation before listing on a shared national registry for each specific clinical function, with an accountable licensee named for every deployment."
+                "x": "The device type uses advanced algorithms to analyze patient-specific data to aid health care providers in the prediction and/or diagnosis of sepsis. It is intended for adjunctive use and is not intended to be used as the sole determining factor in assessing a patient's sepsis status."
               },
               {
                 "t": "p",
-                "x": "States would keep authority over deployment, and boards would use the registry to identify who is accountable when complaints arise. The draft does not yet represent adopted FSMB policy."
+                "x": "Identified risks include algorithm failure, model bias or failure to generalize, overreliance by the end user, and inadequate input data quality. When FDA classifies a device into class I or II via the De Novo process, it can serve as a predicate for future devices of that type, so sponsors can use the less burdensome 510(k) process."
               }
             ]
           }
         },
         "ko": {
-          "headline": "의료면허 기구가\n임상 AI 감독안 제시",
-          "body": "FSMB가 자율 임상 AI를 의료 행위로 보고 단계 도입과 국가 등록제를 제안했다.",
-          "mini_headline": "FSMB, 임상 AI 감독 틀 제시",
+          "headline": "FDA, 패혈증 AI를\n클래스 II로 분류",
+          "body": "패혈증 예측 소프트웨어가 특별 통제 대상이 되면서 510(k) 경로가 열렸다.",
+          "mini_headline": "패혈증 AI, 클래스 II 지정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "식품의약국(FDA)이 패혈증 예측이나 진단을 돕는 소프트웨어 기기를 클래스 II(특별 통제)로 분류했다. 명령은 2026년 12월 9일 효력이 생기며, 분류 자체는 2024년 4월 2일부터 적용됐다."
               },
               {
                 "t": "p",
-                "x": "주의료위원회연맹(Federation of State Medical Boards, FSMB)이 화요일 치료법 선택 같은 특정 의료 기능을 맡는 AI를 감독할 프레임워크 초안을 공개했다."
+                "x": "FDA는 2023년 5월 5일 Prenosis, Inc.에서 Sepsis ImmunoScore 기기의 De Novo 분류 요청을 받았다. FDA는 2024년 4월 2일 요청자에게 이 기기를 클래스 II로 분류하는 명령을 내렸다. 이번 최종 명령에서 FDA는 21 CFR 880.6316을 추가해 해당 기기 분류를 법제화한다."
               },
               {
                 "t": "p",
-                "x": "이해관계자 의견을 듣기 위해 나온 보고서 초안은 AI가 통상 의료 행위에 해당하는 일을 한다면 같은 보호 장치를 둬야 한다고 본다. 도구는 해당하면 연방 심사를 받고 감독 아래 배치와 독립 평가를 거친 뒤 특정 임상 기능별로 공유 전국 등록부에 오른다. 배치마다 책임질 면허 보유자도 정한다."
+                "x": "이 유형의 기기는 고도화된 알고리즘으로 환자별 데이터를 분석해 의료진의 패혈증 예측 및/또는 진단을 돕는다. 어디까지나 보조용이며, 환자의 패혈증 상태를 판단하는 유일한 근거로 쓰라고 만든 것은 아니다."
               },
               {
                 "t": "p",
-                "x": "배치 권한은 각 주가 그대로 갖고, 민원이 들어오면 위원회가 등록부에서 책임자를 확인한다. FSMB가 채택한 정책은 아직 아니다."
+                "x": "확인된 위험은 알고리즘 오류, 모델 편향이나 일반화 실패, 최종 사용자의 과도한 의존, 부적절한 입력 데이터 품질이다. FDA가 De Novo 절차로 기기를 클래스 I 또는 II로 분류하면 그 기기가 같은 유형 향후 기기의 비교 기준이 될 수 있고, 신청자는 부담이 덜한 510(k) 절차를 밟을 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "州医事委員会連盟が\n臨床AIの監督案",
-          "body": "FSMBは自律型臨床AIを医療行為とみなし、段階的導入と全国登録を提案した。",
-          "mini_headline": "FSMBが臨床AI監督の枠組み",
+          "headline": "FDA、敗血症AIを\nクラスIIに分類",
+          "body": "最終命令で敗血症予測ソフトが特別管理の対象となり、510(k)の道が開かれた。",
+          "mini_headline": "敗血症AIがクラスIIに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "食品医薬品局（FDA）は、敗血症の予測または診断を支援するソフトウェア機器をクラスII（特別管理）に分類する。この命令は2026年12月9日に発効する。分類は2024年4月2日から適用されていた。"
               },
               {
                 "t": "p",
-                "x": "州医事委員会連盟(Federation of State Medical Boards、FSMB)は火曜日、治療法の選択など特定の医療機能を担うAIを監督するための枠組み案を公表した。"
+                "x": "FDAは2023年5月5日、Prenosis, Inc.からSepsis ImmunoScore機器のDe Novo分類申請を受けた。2024年4月2日、FDAは申請者に対し同機器をクラスIIに分類する命令を出した。今回の最終命令で、FDAは21 CFR 880.6316を追加して同機器の分類を成文化する。"
               },
               {
                 "t": "p",
-                "x": "利害関係者の意見募集のために出された報告書草案は、通常なら医療行為とみなされる業務をAIが行う場合、同じ保護が適用されるべきだとしている。ツールは該当する場合は連邦の審査を経て、監督下での導入と独立評価を受けたうえで、個々の臨床機能ごとに共有の全国登録簿に掲載され、導入ごとに責任を負う免許保有者が指名される。"
+                "x": "この機器タイプは高度なアルゴリズムで患者固有のデータを解析し、医療従事者による敗血症の予測および/または診断を支援する。補助的な使用を目的としており、患者の敗血症の状態を評価する唯一の決定要因として使うことは意図されていない。"
               },
               {
                 "t": "p",
-                "x": "導入の権限は州が保持し、各委員会は苦情が生じた際に登録簿を使って責任者を特定する。草案はまだFSMBが採択した方針ではない。"
+                "x": "特定されたリスクには、アルゴリズムの不具合、モデルのバイアスや汎化の失敗、エンドユーザーの過度な依存、入力データの品質不足がある。FDAがDe Novoプロセスで機器をクラスIまたはIIに分類すると、その種類の将来の機器の比較対象となり得るため、申請者は負担の少ない510(k)プロセスを利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "州医学委员会联合会\n提出临床AI监管框架",
-          "body": "FSMB提议将自主临床AI视同行医，并实行分阶段部署与全国登记。",
-          "mini_headline": "FSMB提出临床AI监管框架",
+          "headline": "FDA将脓毒症AI软件\n列为II类器械",
+          "body": "一项最终命令将脓毒症预测软件纳入特殊控制，为后续工具打开510(k)通道。",
+          "mini_headline": "脓毒症AI列为II类",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "美国食品药品监督管理局（FDA）将辅助预测或诊断脓毒症的软件器械列为II类（特殊控制）。该命令自2026年12月9日起生效。该分类自2024年4月2日起适用。"
               },
               {
                 "t": "p",
-                "x": "州医学委员会联合会(Federation of State Medical Boards，FSMB)周二发布一项拟议框架，用于监管执行特定医疗功能(如选择治疗方案)的AI。"
+                "x": "2023年5月5日，FDA收到Prenosis, Inc.就Sepsis ImmunoScore器械提出的De Novo分类申请。2024年4月2日，FDA向申请方发布命令，将该器械列为II类。在这项最终命令中，FDA通过增设21 CFR 880.6316将该器械的分类编入法规。"
               },
               {
                 "t": "p",
-                "x": "这份征求利益相关方意见的报告草案认为，当AI执行通常被视为行医的任务时，应适用同样的保护措施。相关工具将视情况接受联邦审查，经过受监督的部署和独立评估后，按具体临床功能列入共享的全国登记库，每次部署都须指定一名负责的持证人。"
+                "x": "该器械类型利用先进算法分析患者特定数据，帮助医疗服务提供者预测和/或诊断脓毒症。它用于辅助用途，不应作为评估患者脓毒症状态的唯一决定因素。"
               },
               {
                 "t": "p",
-                "x": "部署权限仍归各州所有，各委员会在出现投诉时可借助登记库确定责任人。该草案尚不代表FSMB已采纳的政策。"
+                "x": "已识别的风险包括算法失效、模型偏倚或无法泛化、最终用户过度依赖以及输入数据质量不足。当FDA通过De Novo程序将某一器械列为I类或II类时，它可作为同类未来器械的参照器械，使申请方可以采用负担较轻的510(k)程序。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Juntas médicas proponen\nsupervisar la AI clínica",
-          "body": "La FSMB propone tratar la AI clínica autónoma como acto médico, con despliegue gradual y un registro nacional.",
-          "mini_headline": "La FSMB plantea supervisar la AI clínica",
+          "headline": "La FDA clasifica el software\nde sepsis con AI como clase II",
+          "body": "Una orden final somete a controles especiales el software predictivo de sepsis y abre la vía 510(k) a nuevos equipos.",
+          "mini_headline": "La AI de sepsis pasa a clase II",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "La Administración de Alimentos y Medicamentos (FDA) clasifica en la clase II (controles especiales) el dispositivo de software para ayudar en la predicción o el diagnóstico de la sepsis. Esta orden entra en vigor el 9 de diciembre de 2026. La clasificación era aplicable desde el 2 de abril de 2024."
               },
               {
                 "t": "p",
-                "x": "La Federation of State Medical Boards (FSMB) publicó el martes un marco propuesto para supervisar la AI que realiza ciertas funciones sanitarias, como elegir tratamientos."
+                "x": "El 5 de mayo de 2023, la FDA recibió la solicitud de Prenosis, Inc. para la clasificación De Novo del dispositivo Sepsis ImmunoScore. El 2 de abril de 2024, la FDA emitió una orden al solicitante que clasificaba el dispositivo en la clase II. En esta orden final, la FDA codifica la clasificación del dispositivo al añadir 21 CFR 880.6316."
               },
               {
                 "t": "p",
-                "x": "El borrador, abierto a comentarios de las partes interesadas, sostiene que cuando la AI realiza una tarea que normalmente se consideraría ejercicio de la medicina, deben aplicarse las mismas protecciones. Las herramientas pasarían por revisión federal cuando corresponda, despliegue supervisado y evaluación independiente antes de figurar en un registro nacional compartido para cada función clínica concreta, con un profesional licenciado responsable designado para cada despliegue."
+                "x": "Este tipo de dispositivo usa algoritmos avanzados para analizar datos específicos del paciente y ayudar a los profesionales sanitarios en la predicción y/o el diagnóstico de la sepsis. Está pensado para un uso complementario y no debe utilizarse como único factor determinante al evaluar el estado de sepsis de un paciente."
               },
               {
                 "t": "p",
-                "x": "Los estados conservarían la autoridad sobre el despliegue, y las juntas usarían el registro para identificar al responsable cuando surjan quejas. El borrador aún no constituye una política adoptada por la FSMB."
+                "x": "Entre los riesgos identificados figuran el fallo del algoritmo, el sesgo del modelo o la falta de generalización, la dependencia excesiva del usuario final y la calidad insuficiente de los datos de entrada. Cuando la FDA clasifica un dispositivo en la clase I o II mediante el proceso De Novo, este puede servir como referencia para futuros dispositivos de ese tipo, de modo que los promotores pueden usar el proceso 510(k), menos exigente."
               }
             ]
           }
@@ -481,105 +481,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "의료면허 기구가\n임상 AI 감독안 제시",
-          "body": "FSMB가 자율 임상 AI를 의료 행위로 보고 단계 도입·국가 등록제를 제안했다.",
-          "mini_headline": "FSMB, 임상 AI 감독 틀 제시",
+          "headline": "FDA, 패혈증 AI를\n클래스 II로 분류",
+          "body": "패혈증 예측 소프트웨어가 특별 통제 대상이 돼 510(k) 경로가 열렸다.",
+          "mini_headline": "패혈증 AI, 클래스 II 지정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "식품의약국(FDA)은 패혈증 예측 또는 진단을 돕는 소프트웨어 기기를 클래스 II(특별 통제)로 분류한다. 이 명령은 2026년 12월 9일부터 효력을 가진다. 분류는 2024년 4월 2일부터 적용됐다."
               },
               {
                 "t": "p",
-                "x": "주의료위원회연맹(Federation of State Medical Boards, FSMB)이 화요일 치료법 선택 등 특정 의료 기능을 수행하는 AI를 감독하기 위한 프레임워크 초안을 공개했다."
+                "x": "FDA는 2023년 5월 5일 Prenosis, Inc.로부터 Sepsis ImmunoScore 기기에 대한 De Novo 분류 요청을 받았다. 2024년 4월 2일 FDA는 요청자에게 이 기기를 클래스 II로 분류하는 명령을 내렸다. 이번 최종 명령에서 FDA는 21 CFR 880.6316을 추가해 해당 기기의 분류를 법제화한다."
               },
               {
                 "t": "p",
-                "x": "이해관계자 의견 수렴용으로 나온 이 보고서 초안은 AI가 통상 의료 행위로 간주되는 업무를 수행한다면 같은 보호 장치를 적용해야 한다고 본다. 도구는 해당하는 경우 연방 심사를 거치고, 감독하의 배치와 독립 평가를 통과한 뒤 특정 임상 기능별로 공유 전국 등록부에 오르며, 배치마다 책임을 지는 면허 보유자를 지정한다."
+                "x": "이 기기 유형은 고도화된 알고리즘으로 환자별 데이터를 분석해 의료진의 패혈증 예측 및/또는 진단을 돕는다. 보조적 사용을 위한 것으로, 환자의 패혈증 상태를 판단하는 유일한 결정 요인으로 쓰도록 만든 것이 아니다."
               },
               {
                 "t": "p",
-                "x": "배치 권한은 각 주가 유지하고, 위원회는 민원이 생기면 등록부로 책임자를 확인한다. 이 초안은 아직 FSMB가 채택한 정책이 아니다."
+                "x": "확인된 위험으로는 알고리즘 오류, 모델 편향 또는 일반화 실패, 최종 사용자의 과도한 의존, 부적절한 입력 데이터 품질이 있다. FDA가 De Novo 절차로 기기를 클래스 I 또는 II로 분류하면 같은 유형의 향후 기기에 대한 비교 기준이 될 수 있어, 신청자는 부담이 덜한 510(k) 절차를 이용할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "州医事委員会連盟が\n臨床AIの監督案",
-          "body": "FSMBは自律型臨床AIを医療行為とみなし、段階的導入と全国登録を提案した。",
-          "mini_headline": "FSMBが臨床AI監督の枠組み",
+          "headline": "FDA、敗血症AIを\nクラスIIに分類",
+          "body": "最終命令で敗血症予測ソフトが特別管理の対象となり、510(k)の道が開かれた。",
+          "mini_headline": "敗血症AIがクラスIIに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "食品医薬品局（FDA）は、敗血症の予測または診断を支援するソフトウェア機器をクラスII（特別管理）に分類する。この命令は2026年12月9日に発効する。分類は2024年4月2日から適用されていた。"
               },
               {
                 "t": "p",
-                "x": "州医事委員会連盟(Federation of State Medical Boards、FSMB)は火曜日、治療法の選択など特定の医療機能を担うAIを監督するための枠組み案を公表した。"
+                "x": "FDAは2023年5月5日、Prenosis, Inc.からSepsis ImmunoScore機器のDe Novo分類申請を受けた。2024年4月2日、FDAは申請者に対し同機器をクラスIIに分類する命令を出した。今回の最終命令で、FDAは21 CFR 880.6316を追加して同機器の分類を成文化する。"
               },
               {
                 "t": "p",
-                "x": "利害関係者の意見募集のために出された報告書草案は、通常なら医療行為とみなされる業務をAIが行う場合、同じ保護が適用されるべきだとしている。ツールは該当する場合は連邦の審査を経て、監督下での導入と独立評価を受けたうえで、個々の臨床機能ごとに共有の全国登録簿に掲載され、導入ごとに責任を負う免許保有者が指名される。"
+                "x": "この機器タイプは高度なアルゴリズムで患者固有のデータを解析し、医療従事者による敗血症の予測および/または診断を支援する。補助的な使用を目的としており、患者の敗血症の状態を評価する唯一の決定要因として使うことは意図されていない。"
               },
               {
                 "t": "p",
-                "x": "導入の権限は州が保持し、各委員会は苦情が生じた際に登録簿を使って責任者を特定する。草案はまだFSMBが採択した方針ではない。"
+                "x": "特定されたリスクには、アルゴリズムの不具合、モデルのバイアスや汎化の失敗、エンドユーザーの過度な依存、入力データの品質不足がある。FDAがDe Novoプロセスで機器をクラスIまたはIIに分類すると、その種類の将来の機器の比較対象となり得るため、申請者は負担の少ない510(k)プロセスを利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "州医学委员会联合会\n提出临床AI监管框架",
-          "body": "FSMB提议将自主临床AI视同行医，并实行分阶段部署与全国登记。",
-          "mini_headline": "FSMB提出临床AI监管框架",
+          "headline": "FDA将脓毒症AI软件\n列为II类器械",
+          "body": "一项最终命令将脓毒症预测软件纳入特殊控制，为后续工具打开510(k)通道。",
+          "mini_headline": "脓毒症AI列为II类",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "美国食品药品监督管理局（FDA）将辅助预测或诊断脓毒症的软件器械列为II类（特殊控制）。该命令自2026年12月9日起生效。该分类自2024年4月2日起适用。"
               },
               {
                 "t": "p",
-                "x": "州医学委员会联合会(Federation of State Medical Boards，FSMB)周二发布一项拟议框架，用于监管执行特定医疗功能(如选择治疗方案)的AI。"
+                "x": "2023年5月5日，FDA收到Prenosis, Inc.就Sepsis ImmunoScore器械提出的De Novo分类申请。2024年4月2日，FDA向申请方发布命令，将该器械列为II类。在这项最终命令中，FDA通过增设21 CFR 880.6316将该器械的分类编入法规。"
               },
               {
                 "t": "p",
-                "x": "这份征求利益相关方意见的报告草案认为，当AI执行通常被视为行医的任务时，应适用同样的保护措施。相关工具将视情况接受联邦审查，经过受监督的部署和独立评估后，按具体临床功能列入共享的全国登记库，每次部署都须指定一名负责的持证人。"
+                "x": "该器械类型利用先进算法分析患者特定数据，帮助医疗服务提供者预测和/或诊断脓毒症。它用于辅助用途，不应作为评估患者脓毒症状态的唯一决定因素。"
               },
               {
                 "t": "p",
-                "x": "部署权限仍归各州所有，各委员会在出现投诉时可借助登记库确定责任人。该草案尚不代表FSMB已采纳的政策。"
+                "x": "已识别的风险包括算法失效、模型偏倚或无法泛化、最终用户过度依赖以及输入数据质量不足。当FDA通过De Novo程序将某一器械列为I类或II类时，它可作为同类未来器械的参照器械，使申请方可以采用负担较轻的510(k)程序。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Juntas médicas proponen\nsupervisar la AI clínica",
-          "body": "La FSMB propone tratar la AI clínica autónoma como acto médico, con despliegue gradual y un registro nacional.",
-          "mini_headline": "La FSMB plantea supervisar la AI clínica",
+          "headline": "La FDA clasifica el software\nde sepsis con AI como clase II",
+          "body": "Una orden final somete a controles especiales el software predictivo de sepsis y abre la vía 510(k) a nuevos equipos.",
+          "mini_headline": "La AI de sepsis pasa a clase II",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2023/12/digital-health-concept-shutterstock-social.jpg"
+                "t": "p",
+                "x": "La Administración de Alimentos y Medicamentos (FDA) clasifica en la clase II (controles especiales) el dispositivo de software para ayudar en la predicción o el diagnóstico de la sepsis. Esta orden entra en vigor el 9 de diciembre de 2026. La clasificación era aplicable desde el 2 de abril de 2024."
               },
               {
                 "t": "p",
-                "x": "La Federation of State Medical Boards (FSMB) publicó el martes un marco propuesto para supervisar la AI que realiza ciertas funciones sanitarias, como elegir tratamientos."
+                "x": "El 5 de mayo de 2023, la FDA recibió la solicitud de Prenosis, Inc. para la clasificación De Novo del dispositivo Sepsis ImmunoScore. El 2 de abril de 2024, la FDA emitió una orden al solicitante que clasificaba el dispositivo en la clase II. En esta orden final, la FDA codifica la clasificación del dispositivo al añadir 21 CFR 880.6316."
               },
               {
                 "t": "p",
-                "x": "El borrador, abierto a comentarios de las partes interesadas, sostiene que cuando la AI realiza una tarea que normalmente se consideraría ejercicio de la medicina, deben aplicarse las mismas protecciones. Las herramientas pasarían por revisión federal cuando corresponda, despliegue supervisado y evaluación independiente antes de figurar en un registro nacional compartido para cada función clínica concreta, con un profesional licenciado responsable designado para cada despliegue."
+                "x": "Este tipo de dispositivo usa algoritmos avanzados para analizar datos específicos del paciente y ayudar a los profesionales sanitarios en la predicción y/o el diagnóstico de la sepsis. Está pensado para un uso complementario y no debe utilizarse como único factor determinante al evaluar el estado de sepsis de un paciente."
               },
               {
                 "t": "p",
-                "x": "Los estados conservarían la autoridad sobre el despliegue, y las juntas usarían el registro para identificar al responsable cuando surjan quejas. El borrador aún no constituye una política adoptada por la FSMB."
+                "x": "Entre los riesgos identificados figuran el fallo del algoritmo, el sesgo del modelo o la falta de generalización, la dependencia excesiva del usuario final y la calidad insuficiente de los datos de entrada. Cuando la FDA clasifica un dispositivo en la clase I o II mediante el proceso De Novo, este puede servir como referencia para futuros dispositivos de ese tipo, de modo que los promotores pueden usar el proceso 510(k), menos exigente."
               }
             ]
           }
@@ -587,141 +587,195 @@
       }
     },
     {
-      "id": "cescail-capsule-polyp-cade",
+      "id": "aventusoft-hemotag-clearance",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-assisted 판독\n용종 정확도 유지",
-      "body": "간호사 선판독에 AI-assisted 판독을 더해 정확도는 지키고 시간은 줄였다.",
-      "mini_headline": "AI로 캡슐 용종 판독 단축",
+      "headline": "Aventusoft 심부전\n경고 AI, FDA 허가",
+      "body": "Hemotag Vitals는 심부전 악화를 수 시간~수 주 앞서 잡아낸다.",
+      "mini_headline": "FDA, Hemotag 심장 AI 허가",
       "tool": "Medicine",
-      "source": "The Lancet Digital Health",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
+      "source": "Cardiovascular Business",
+      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "대장 캡슐 내시경의 용종 검출에서 컴퓨터 보조 검출 기반 판독과 임상의 판독의 진단 정확도 비교(CESCAIL): 다기관·쌍대·비열등성 진단 정확도 연구."
+            "t": "img",
+            "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+            "cap": "미국(U.S.) FDA가 심부전 환자 재입원을 막으려 심장 타이밍 간격을 비침습적으로 평가하는 Aventusoft의 Hemotag Vitals 기기와 AI 분석을 허가했다."
           },
           {
             "t": "p",
-            "x": "간호사 선판독을 결합한 AI-assisted 판독은 표준 판독만큼 진단 정확도를 지키면서 CCE 검사에서 임상의 판독 시간을 크게 줄인다."
+            "x": "미국(U.S.) 식품의약국(FDA)이 Aventusoft의 Hemotag Vitals 기기와 분석 소프트웨어에 510(k) 허가를 내줬다. 심장의 기계적 활동 시점인 심장 타이밍 간격(CTIs)을 비침습적으로 재서 심부전 환자를 평가하는 제품이다."
           },
           {
             "t": "p",
-            "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL 연구 그룹. The Lancet Digital Health, 2026년 12월 10일 온라인 게재. DOI 10.1016/j.landig.2026.101091."
+            "x": "심전도(ECGs)로는 심장의 기계적 리듬을 잴 수 없다. Aventusoft에 따르면 심장 기능이 떨어지기 시작하면 기계적 리듬에 결함이 생기는데, 새 기술을 쓰면 의사가 심장 사건 수 시간, 수일, 길게는 수 주 전에 그 악화를 알아챌 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Hemotag은 30초 검사 동안 가슴 세 지점에서 심장 진동을 감지하면서 단일 유도 ECG도 함께 기록한다. 판막 타이밍과 IVCT, IVRT, LVET, STR 등 파생 간격은 스마트폰 앱이 계산한다. 회사는 입원 진료와 외래 클리닉, 방문 간호, 가정 사용에 두루 쓰인다고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "플로리다 Memorial Healthcare System의 전향적 무작위 연구에서는 병원에서 가정으로 옮겨가는 시점의 평가가 현행 표준 치료보다 조기 심부전 재입원을 줄이는 데 도움이 됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI-assisted capsule reading\nkeeps polyp accuracy",
-          "body": "AI-assisted reading with nurse pre-reading preserved polyp-detection accuracy while cutting clinician reading time.",
-          "mini_headline": "AI speeds capsule polyp reads",
+          "headline": "FDA clears Aventusoft AI for\nheart failure warning signs",
+          "body": "Hemotag Vitals measures cardiac timing intervals to flag heart-failure decline hours to weeks before an event.",
+          "mini_headline": "FDA clears Hemotag heart AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study."
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "The U.S. FDA cleared Aventusoft's Hemotag Vitals device and AI analysis for the noninvasive evaluation of cardiac timing intervals in heart failure patients to avoid readmissions."
               },
               {
                 "t": "p",
-                "x": "AI-assisted reading with nurse pre-reading preserves diagnostic accuracy while substantially reducing clinician reading time during CCE examination compared with standard reading."
+                "x": "The U.S. Food and Drug Administration (FDA) has granted 510(k) clearance for Aventusoft's Hemotag Vitals device and analysis software that offers a noninvasive way to measure cardiac timing intervals (CTIs), the timing of the heart's mechanical events, when assessing heart failure patients."
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL study group. The Lancet Digital Health, published online December 10, 2026. DOI 10.1016/j.landig.2026.101091."
+                "x": "ECGs do not measure the mechanical rhythm of the heart. When a heart starts failing, Aventusoft said the mechanical rhythm becomes defective; the new technology will allow a doctor to see the decline hours, days, or even weeks before a cardiac event occurs."
+              },
+              {
+                "t": "p",
+                "x": "Hemotag uses a 30-second test to detect cardiac vibrations from three points on the chest along with a single-lead ECG. The smartphone app then calculates valve timings and derived intervals including IVCT, IVRT, LVET and STR. The company said it is utilized across inpatient hospitalization, outpatient clinics, home health visits and home use."
+              },
+              {
+                "t": "p",
+                "x": "In a prospective randomized study at Memorial Healthcare System in Florida, hospital-to-home transition assessments helped reduce early heart failure readmissions compared to the current standard of care."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-assisted 판독\n용종 정확도 유지",
-          "body": "간호사 선판독에 AI-assisted 판독을 더해 정확도는 지키고 시간은 줄였다.",
-          "mini_headline": "AI로 캡슐 용종 판독 단축",
+          "headline": "Aventusoft 심부전\n경고 AI, FDA 허가",
+          "body": "Hemotag Vitals는 심부전 악화를 수 시간~수 주 앞서 잡아낸다.",
+          "mini_headline": "FDA, Hemotag 심장 AI 허가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "대장 캡슐 내시경의 용종 검출에서 컴퓨터 보조 검출 기반 판독과 임상의 판독의 진단 정확도 비교(CESCAIL): 다기관·쌍대·비열등성 진단 정확도 연구."
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "미국(U.S.) FDA가 심부전 환자 재입원을 막으려 심장 타이밍 간격을 비침습적으로 평가하는 Aventusoft의 Hemotag Vitals 기기와 AI 분석을 허가했다."
               },
               {
                 "t": "p",
-                "x": "간호사 선판독을 결합한 AI-assisted 판독은 표준 판독만큼 진단 정확도를 지키면서 CCE 검사에서 임상의 판독 시간을 크게 줄인다."
+                "x": "미국(U.S.) 식품의약국(FDA)이 Aventusoft의 Hemotag Vitals 기기와 분석 소프트웨어에 510(k) 허가를 내줬다. 심장의 기계적 활동 시점인 심장 타이밍 간격(CTIs)을 비침습적으로 재서 심부전 환자를 평가하는 제품이다."
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL 연구 그룹. The Lancet Digital Health, 2026년 12월 10일 온라인 게재. DOI 10.1016/j.landig.2026.101091."
+                "x": "심전도(ECGs)로는 심장의 기계적 리듬을 잴 수 없다. Aventusoft에 따르면 심장 기능이 떨어지기 시작하면 기계적 리듬에 결함이 생기는데, 새 기술을 쓰면 의사가 심장 사건 수 시간, 수일, 길게는 수 주 전에 그 악화를 알아챌 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Hemotag은 30초 검사 동안 가슴 세 지점에서 심장 진동을 감지하면서 단일 유도 ECG도 함께 기록한다. 판막 타이밍과 IVCT, IVRT, LVET, STR 등 파생 간격은 스마트폰 앱이 계산한다. 회사는 입원 진료와 외래 클리닉, 방문 간호, 가정 사용에 두루 쓰인다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "플로리다 Memorial Healthcare System의 전향적 무작위 연구에서는 병원에서 가정으로 옮겨가는 시점의 평가가 현행 표준 치료보다 조기 심부전 재입원을 줄이는 데 도움이 됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-assisted読影\nポリープ精度を維持",
-          "body": "看護師の事前読影とAI-assisted読影で、ポリープ検出精度を保ち読影時間を短縮した。",
-          "mini_headline": "AIでカプセル読影を短縮",
+          "headline": "Aventusoftの\n心不全予兆AI、FDA承認",
+          "body": "Hemotag Vitalsは心臓の時間間隔から心不全の悪化を数時間～数週間前に捉える。",
+          "mini_headline": "FDA、Hemotag心臓AIを承認",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "大腸カプセル内視鏡でのポリープ検出における、コンピュータ支援検出による読影と臨床医読影の診断精度比較(CESCAIL):多施設・ペア・非劣性診断精度研究。"
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "米国（U.S.）FDAは、心不全患者の再入院を防ぐため、心臓の時間間隔を非侵襲的に評価するAventusoftのHemotag Vitals機器とAI解析を承認した。"
               },
               {
                 "t": "p",
-                "x": "看護師の事前読影を組み合わせたAI-assisted読影は、標準読影と比べて診断精度を保ちながら、CCE検査における臨床医の読影時間を大幅に短縮する。"
+                "x": "米国（U.S.）食品医薬品局（FDA）は、AventusoftのHemotag Vitals機器と解析ソフトウェアに510(k)クリアランスを付与した。心不全患者の評価にあたり、心臓の機械的イベントのタイミングである心臓時間間隔（CTIs）を非侵襲的に測定する手段を提供する。"
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究グループ。The Lancet Digital Health、2026年12月10日オンライン掲載。DOI 10.1016/j.landig.2026.101091。"
+                "x": "心電図（ECGs）は心臓の機械的リズムを測定しない。Aventusoftによると、心臓の機能が低下し始めると機械的リズムに異常が生じる。新技術により、医師は心イベントが起きる数時間前、数日前、さらには数週間前に悪化を把握できるという。"
+              },
+              {
+                "t": "p",
+                "x": "Hemotagは30秒間の検査で、単一誘導ECGとともに胸部の三か所から心臓の振動を検出する。その後スマートフォンアプリが弁のタイミングと、IVCT、IVRT、LVET、STRなどの派生間隔を算出する。同社によると、入院診療、外来クリニック、訪問診療、在宅で使われている。"
+              },
+              {
+                "t": "p",
+                "x": "フロリダ州のMemorial Healthcare Systemで行われた前向き無作為化研究では、病院から在宅への移行時の評価が、現行の標準治療と比べて早期の心不全再入院の減少に寄与した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-assisted判读\n息肉检出准确性不减",
-          "body": "护士预读加AI-assisted判读，在保持息肉检出准确性的同时缩短了医生判读时间。",
-          "mini_headline": "AI加快胶囊息肉判读",
+          "headline": "Aventusoft心衰预警\nAI获FDA批准",
+          "body": "Hemotag Vitals通过测量心脏时间间期，在事件发生前数小时至数周提示心衰恶化。",
+          "mini_headline": "FDA批准Hemotag心脏AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "结肠胶囊内镜息肉检出中计算机辅助检测辅助判读与临床医生判读的诊断准确性比较(CESCAIL)：一项多中心、配对、非劣效性诊断准确性研究。"
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "美国（U.S.）FDA批准Aventusoft的Hemotag Vitals设备及AI分析，用于对心衰患者的心脏时间间期进行无创评估，以避免再入院。"
               },
               {
                 "t": "p",
-                "x": "与标准判读相比，结合护士预读的AI-assisted判读在保持诊断准确性的同时，大幅缩短了CCE检查中临床医生的判读时间。"
+                "x": "美国（U.S.）食品药品监督管理局（FDA）已授予Aventusoft的Hemotag Vitals设备及分析软件510(k)许可。在评估心衰患者时，该产品可无创测量心脏时间间期（CTIs），即心脏机械事件发生的时间。"
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究组。The Lancet Digital Health，2026年12月10日在线发表。DOI 10.1016/j.landig.2026.101091。"
+                "x": "心电图（ECGs）无法测量心脏的机械节律。Aventusoft表示，心脏开始衰竭时，机械节律会出现异常；这项新技术可让医生在心脏事件发生前数小时、数天甚至数周发现病情恶化。"
+              },
+              {
+                "t": "p",
+                "x": "Hemotag通过30秒检测，从胸部三个部位探测心脏振动，同时记录单导联ECG。随后智能手机应用计算瓣膜时间及IVCT、IVRT、LVET和STR等衍生间期。公司表示，该产品已用于住院、门诊、家庭访视和居家场景。"
+              },
+              {
+                "t": "p",
+                "x": "在佛罗里达州Memorial Healthcare System开展的一项前瞻性随机研究中，与现行标准治疗相比，从医院到家庭过渡阶段的评估有助于减少心衰早期再入院。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Lectura AI-assisted de cápsula\nmantiene la precisión en pólipos",
-          "body": "La lectura AI-assisted con prelectura de enfermería mantuvo la precisión ante pólipos y acortó la lectura médica.",
-          "mini_headline": "La AI agiliza la lectura de cápsulas",
+          "headline": "FDA autoriza AI de Aventusoft\npara señales de fallo cardíaco",
+          "body": "Hemotag Vitals mide intervalos cardíacos y avisa del deterioro cardíaco horas o semanas antes de un evento.",
+          "mini_headline": "La FDA autoriza la AI cardíaca Hemotag",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Precisión diagnóstica de la lectura asistida por detección asistida por computadora frente a la lectura clínica para la detección de pólipos en la cápsula endoscópica de colon (CESCAIL): estudio multicéntrico, pareado y de no inferioridad de precisión diagnóstica."
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "La FDA de Estados Unidos (U.S.) autorizó el dispositivo Hemotag Vitals de Aventusoft y su análisis con AI para evaluar de forma no invasiva los intervalos de tiempo cardíacos en pacientes con insuficiencia cardíaca y evitar reingresos."
               },
               {
                 "t": "p",
-                "x": "La lectura AI-assisted con prelectura de enfermería preserva la precisión diagnóstica y reduce de forma sustancial el tiempo de lectura del clínico durante el examen de CCE en comparación con la lectura estándar."
+                "x": "La Administración de Alimentos y Medicamentos de Estados Unidos (U.S. FDA) concedió la autorización 510(k) al dispositivo Hemotag Vitals de Aventusoft y a su software de análisis, que ofrece una forma no invasiva de medir los intervalos de tiempo cardíacos (CTIs), es decir, el momento de los eventos mecánicos del corazón, al evaluar a pacientes con insuficiencia cardíaca."
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, grupo de estudio CESCAIL. The Lancet Digital Health, publicado en línea el 10 de diciembre de 2026. DOI 10.1016/j.landig.2026.101091."
+                "x": "Los ECGs no miden el ritmo mecánico del corazón. Según Aventusoft, cuando un corazón empieza a fallar, el ritmo mecánico se vuelve defectuoso; la nueva tecnología permitirá al médico ver el deterioro horas, días o incluso semanas antes de que ocurra un evento cardíaco."
+              },
+              {
+                "t": "p",
+                "x": "Hemotag usa una prueba de 30 segundos para detectar vibraciones cardíacas en tres puntos del pecho junto con un ECG de una sola derivación. Después, la app del smartphone calcula los tiempos valvulares y los intervalos derivados, como IVCT, IVRT, LVET y STR. La empresa afirmó que se utiliza en hospitalización, consultas externas, visitas de atención domiciliaria y uso en el hogar."
+              },
+              {
+                "t": "p",
+                "x": "En un estudio prospectivo y aleatorizado en Memorial Healthcare System, en Florida, las evaluaciones en la transición del hospital al hogar ayudaron a reducir los reingresos tempranos por insuficiencia cardíaca frente al estándar de atención actual."
               }
             ]
           }
@@ -729,89 +783,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI-assisted 판독\n용종 정확도 유지",
-          "body": "간호사 선판독과 AI-assisted 판독이 용종 정확도는 지키고 시간은 줄였다.",
-          "mini_headline": "AI로 캡슐 용종 판독 단축",
+          "headline": "Aventusoft 심부전\n경고 AI, FDA 허가",
+          "body": "Hemotag Vitals가 심부전 악화를 수 시간~수 주 앞서 포착한다.",
+          "mini_headline": "FDA, Hemotag 심장 AI 허가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "대장 캡슐 내시경의 용종 검출에서 컴퓨터 보조 검출 기반 판독과 임상의 판독의 진단 정확도 비교(CESCAIL): 다기관·쌍대·비열등성 진단 정확도 연구."
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "미국(U.S.) FDA는 심부전 환자의 재입원을 막기 위해 심장 타이밍 간격을 비침습적으로 평가하는 Aventusoft의 Hemotag Vitals 기기와 AI 분석을 허가했다."
               },
               {
                 "t": "p",
-                "x": "간호사 선판독을 결합한 AI-assisted 판독은 표준 판독과 비교해 진단 정확도를 유지하면서 CCE 검사 중 임상의 판독 시간을 크게 줄인다."
+                "x": "미국(U.S.) 식품의약국(FDA)이 Aventusoft의 Hemotag Vitals 기기와 분석 소프트웨어에 510(k) 허가를 내줬다. 이 제품은 심부전 환자를 평가할 때 심장의 기계적 활동 시점인 심장 타이밍 간격(CTIs)을 비침습적으로 측정하는 방법을 제공한다."
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL 연구 그룹. The Lancet Digital Health, 2026년 12월 10일 온라인 게재. DOI 10.1016/j.landig.2026.101091."
+                "x": "심전도(ECGs)는 심장의 기계적 리듬을 측정하지 못한다. Aventusoft에 따르면 심장 기능이 떨어지기 시작하면 기계적 리듬에 결함이 생기며, 새 기술로 의사는 심장 사건 발생 수 시간, 수일, 길게는 수 주 전에 그 악화를 확인할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Hemotag은 30초 검사로 가슴 세 지점에서 심장 진동을 감지하고 단일 유도 ECG를 함께 기록한다. 이후 스마트폰 앱이 판막 타이밍과 IVCT, IVRT, LVET, STR 등 파생 간격을 계산한다. 회사는 이 제품이 입원 진료, 외래 클리닉, 방문 간호, 가정 사용 전반에 쓰인다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "플로리다 Memorial Healthcare System에서 진행한 전향적 무작위 연구에서, 병원에서 가정으로 옮겨가는 시점의 평가는 현행 표준 치료에 비해 조기 심부전 재입원을 줄이는 데 도움이 됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-assisted読影\nポリープ精度を維持",
-          "body": "看護師の事前読影とAI-assisted読影で、ポリープ検出精度を保ち読影時間を短縮した。",
-          "mini_headline": "AIでカプセル読影を短縮",
+          "headline": "Aventusoftの\n心不全予兆AI、FDA承認",
+          "body": "Hemotag Vitalsは心臓の時間間隔から心不全の悪化を数時間～数週間前に捉える。",
+          "mini_headline": "FDA、Hemotag心臓AIを承認",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "大腸カプセル内視鏡でのポリープ検出における、コンピュータ支援検出による読影と臨床医読影の診断精度比較(CESCAIL):多施設・ペア・非劣性診断精度研究。"
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "米国（U.S.）FDAは、心不全患者の再入院を防ぐため、心臓の時間間隔を非侵襲的に評価するAventusoftのHemotag Vitals機器とAI解析を承認した。"
               },
               {
                 "t": "p",
-                "x": "看護師の事前読影を組み合わせたAI-assisted読影は、標準読影と比べて診断精度を保ちながら、CCE検査における臨床医の読影時間を大幅に短縮する。"
+                "x": "米国（U.S.）食品医薬品局（FDA）は、AventusoftのHemotag Vitals機器と解析ソフトウェアに510(k)クリアランスを付与した。心不全患者の評価にあたり、心臓の機械的イベントのタイミングである心臓時間間隔（CTIs）を非侵襲的に測定する手段を提供する。"
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究グループ。The Lancet Digital Health、2026年12月10日オンライン掲載。DOI 10.1016/j.landig.2026.101091。"
+                "x": "心電図（ECGs）は心臓の機械的リズムを測定しない。Aventusoftによると、心臓の機能が低下し始めると機械的リズムに異常が生じる。新技術により、医師は心イベントが起きる数時間前、数日前、さらには数週間前に悪化を把握できるという。"
+              },
+              {
+                "t": "p",
+                "x": "Hemotagは30秒間の検査で、単一誘導ECGとともに胸部の三か所から心臓の振動を検出する。その後スマートフォンアプリが弁のタイミングと、IVCT、IVRT、LVET、STRなどの派生間隔を算出する。同社によると、入院診療、外来クリニック、訪問診療、在宅で使われている。"
+              },
+              {
+                "t": "p",
+                "x": "フロリダ州のMemorial Healthcare Systemで行われた前向き無作為化研究では、病院から在宅への移行時の評価が、現行の標準治療と比べて早期の心不全再入院の減少に寄与した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-assisted判读\n息肉检出准确性不减",
-          "body": "护士预读加AI-assisted判读，在保持息肉检出准确性的同时缩短了医生判读时间。",
-          "mini_headline": "AI加快胶囊息肉判读",
+          "headline": "Aventusoft心衰预警\nAI获FDA批准",
+          "body": "Hemotag Vitals通过测量心脏时间间期，在事件发生前数小时至数周提示心衰恶化。",
+          "mini_headline": "FDA批准Hemotag心脏AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "结肠胶囊内镜息肉检出中计算机辅助检测辅助判读与临床医生判读的诊断准确性比较(CESCAIL)：一项多中心、配对、非劣效性诊断准确性研究。"
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "美国（U.S.）FDA批准Aventusoft的Hemotag Vitals设备及AI分析，用于对心衰患者的心脏时间间期进行无创评估，以避免再入院。"
               },
               {
                 "t": "p",
-                "x": "与标准判读相比，结合护士预读的AI-assisted判读在保持诊断准确性的同时，大幅缩短了CCE检查中临床医生的判读时间。"
+                "x": "美国（U.S.）食品药品监督管理局（FDA）已授予Aventusoft的Hemotag Vitals设备及分析软件510(k)许可。在评估心衰患者时，该产品可无创测量心脏时间间期（CTIs），即心脏机械事件发生的时间。"
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, CESCAIL研究组。The Lancet Digital Health，2026年12月10日在线发表。DOI 10.1016/j.landig.2026.101091。"
+                "x": "心电图（ECGs）无法测量心脏的机械节律。Aventusoft表示，心脏开始衰竭时，机械节律会出现异常；这项新技术可让医生在心脏事件发生前数小时、数天甚至数周发现病情恶化。"
+              },
+              {
+                "t": "p",
+                "x": "Hemotag通过30秒检测，从胸部三个部位探测心脏振动，同时记录单导联ECG。随后智能手机应用计算瓣膜时间及IVCT、IVRT、LVET和STR等衍生间期。公司表示，该产品已用于住院、门诊、家庭访视和居家场景。"
+              },
+              {
+                "t": "p",
+                "x": "在佛罗里达州Memorial Healthcare System开展的一项前瞻性随机研究中，与现行标准治疗相比，从医院到家庭过渡阶段的评估有助于减少心衰早期再入院。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Lectura AI-assisted de cápsula\nmantiene la precisión en pólipos",
-          "body": "La lectura AI-assisted con prelectura de enfermería mantuvo la precisión ante pólipos y acortó la lectura médica.",
-          "mini_headline": "La AI agiliza la lectura de cápsulas",
+          "headline": "FDA autoriza AI de Aventusoft\npara señales de fallo cardíaco",
+          "body": "Hemotag Vitals mide intervalos cardíacos y avisa del deterioro cardíaco horas o semanas antes de un evento.",
+          "mini_headline": "La FDA autoriza la AI cardíaca Hemotag",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Precisión diagnóstica de la lectura asistida por detección asistida por computadora frente a la lectura clínica para la detección de pólipos en la cápsula endoscópica de colon (CESCAIL): estudio multicéntrico, pareado y de no inferioridad de precisión diagnóstica."
+                "t": "img",
+                "src": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD",
+                "cap": "La FDA de Estados Unidos (U.S.) autorizó el dispositivo Hemotag Vitals de Aventusoft y su análisis con AI para evaluar de forma no invasiva los intervalos de tiempo cardíacos en pacientes con insuficiencia cardíaca y evitar reingresos."
               },
               {
                 "t": "p",
-                "x": "La lectura AI-assisted con prelectura de enfermería preserva la precisión diagnóstica y reduce de forma sustancial el tiempo de lectura del clínico durante el examen de CCE en comparación con la lectura estándar."
+                "x": "La Administración de Alimentos y Medicamentos de Estados Unidos (U.S. FDA) concedió la autorización 510(k) al dispositivo Hemotag Vitals de Aventusoft y a su software de análisis, que ofrece una forma no invasiva de medir los intervalos de tiempo cardíacos (CTIs), es decir, el momento de los eventos mecánicos del corazón, al evaluar a pacientes con insuficiencia cardíaca."
               },
               {
                 "t": "p",
-                "x": "Ian Io Lei, Nicholas Parsons, Cristiana Huhulea, Hagen Wenzek, Elizabeth White, Pablo Laiz, Charlie Noble, Alexander Robertson, Anastasios Koulaouzidis, Ramesh P Arasaradnam, grupo de estudio CESCAIL. The Lancet Digital Health, publicado en línea el 10 de diciembre de 2026. DOI 10.1016/j.landig.2026.101091."
+                "x": "Los ECGs no miden el ritmo mecánico del corazón. Según Aventusoft, cuando un corazón empieza a fallar, el ritmo mecánico se vuelve defectuoso; la nueva tecnología permitirá al médico ver el deterioro horas, días o incluso semanas antes de que ocurra un evento cardíaco."
+              },
+              {
+                "t": "p",
+                "x": "Hemotag usa una prueba de 30 segundos para detectar vibraciones cardíacas en tres puntos del pecho junto con un ECG de una sola derivación. Después, la app del smartphone calcula los tiempos valvulares y los intervalos derivados, como IVCT, IVRT, LVET y STR. La empresa afirmó que se utiliza en hospitalización, consultas externas, visitas de atención domiciliaria y uso en el hogar."
+              },
+              {
+                "t": "p",
+                "x": "En un estudio prospectivo y aleatorizado en Memorial Healthcare System, en Florida, las evaluaciones en la transición del hospital al hogar ayudaron a reducir los reingresos tempranos por insuficiencia cardíaca frente al estándar de atención actual."
               }
             ]
           }
@@ -819,15 +909,15 @@
       }
     },
     {
-      "id": "medscape-gray-areas-ai",
+      "id": "labcorp-chatgpt-results",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Medscape AI 기능\n불확실한 근거 겨냥",
-      "body": "근거가 모호할 때 쓸 Medscape AI 기능 Gray Areas가 나온다.",
-      "mini_headline": "Medscape AI, 회색지대 겨냥",
+      "headline": "Labcorp·OpenAI\n검사 결과 ChatGPT로",
+      "body": "Labcorp 결과를 ChatGPT Health에 연결해 AI에게 물어볼 수 있다.",
+      "mini_headline": "Labcorp 결과, ChatGPT로",
       "tool": "Medicine",
-      "source": "MedCity News",
-      "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -835,155 +925,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-            "cap": "사진: gece33, Getty Images"
+            "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
           },
           {
             "t": "p",
-            "x": "Medscape가 임상 검색 AI 플랫폼에 Gray Areas를 더한다. 근거가 뚜렷하지 않을 때 의료진이 임상 경로를 찾도록 돕는 기능이다. WebMD 계열사인 이 회사는 이 기능으로 임상의가 “상충하는 근거를 저울질하고, 서로 다른 진료 방식이 왜 적절할 수 있는지 이해하며, 정답이 없는 복잡한 결정을 헤쳐 나갈 수 있다”고 밝혔다."
+            "x": "Labcorp가 수요일 OpenAI와 손잡고 소비자가 ChatGPT에서 건강 정보와 임상검사를 이용하도록 돕겠다고 밝혔다. 이용자는 ChatGPT의 Health 서비스로 검사 결과를 공유하고, 인공지능 플랫폼 안에서 Labcorp의 검사·예약 서비스를 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "질의마다 생성되는 AI 답변에는 “Gray Area” 표시를 단 모듈이 붙는다. 근거가 간단치 않다는 시각 신호다. Medscape 제품 담당 부사장 Brian Kim은 “다른 선택지가 있다고 알려 주는 게 아니라, 선택지의 폭과 지금 나와 있는 의학적 근거에 따라 실시간으로 무엇이 바뀌고 있는지를 보여 주는 것”이라고 말했다."
+            "x": "Labcorp를 ChatGPT에 연결하면 최근 검사 결과를 AI에 묻거나 다음 진료 때 할 질문을 준비해 달라고 할 수 있다. OpenAI는 7월 ChatGPT에 Health를 내놓았고, MyLabcorp 계정 보유자는 직접 공유한 다른 건강 정보와 함께 결과를 볼 수 있다."
           },
           {
             "t": "p",
-            "x": "Medscape는 의학 뉴스·교육에 강화된 임상 AI 검색을 묶고 있다. 문헌상 결론이 나지 않은 질문을 노린 Snow 모델을 앞세운 OpenEvidence 같은 신생 기업과 경쟁이 거세지면서다. Kim은 이 아이디어가 사용자들에게서 나왔다며 플랫폼 사용자가 1400만 명이라고 덧붙였다."
+            "x": "앞서 3월에는 Labcorp의 주요 경쟁사 Quest Diagnostics가 Google의 Gemini AI 모델을 쓴 채팅 기능을 선보였다. Labcorp와 OpenAI는 허가 기반 시스템을 쓰며, OpenAI는 연결된 의료 기록이나 관련 대화를 파운데이션 모델 학습이나 광고 타기팅에 쓰지 않는다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Medscape AI feature targets\nuncertain clinical evidence",
-          "body": "Medscape is launching Gray Areas in its clinical search AI to guide providers when the evidence is not clear-cut.",
-          "mini_headline": "Medscape AI tackles gray areas",
+          "headline": "Labcorp partners with OpenAI\nto put test results in ChatGPT",
+          "body": "Labcorp users can connect their lab results to ChatGPT's Health service and ask the AI about recent tests.",
+          "mini_headline": "Labcorp results in ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "Photo: gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut. Through it, clinicians can “weigh competing evidence, understand why different approaches to care may be appropriate, and navigate complex decisions that don’t have a definitive answer,” the WebMD company said."
+                "x": "Labcorp said Wednesday it has partnered with OpenAI to help consumers access health information and laboratory testing through ChatGPT. The collaboration enables users to share their laboratory results through ChatGPT's Health service and access Labcorp testing and scheduling services via the artificial intelligence platform."
               },
               {
                 "t": "p",
-                "x": "Based on the query, the generated AI answer will have a module with a “Gray Area” callout — a visual clue that the evidence is not simple. “So it’s not telling them here’s a different option, but it’s showing them the breadth of options and what’s changing in real time off of the medical evidence that’s out there right now,” said Brian Kim, Medscape’s vice president of product."
+                "x": "Once a user connects Labcorp to ChatGPT, they can ask the AI about recent test results or tell it to prepare questions for their next appointment. OpenAI launched Health in ChatGPT in July; MyLabcorp account holders can view their results alongside other health information they have shared."
               },
               {
                 "t": "p",
-                "x": "As competition revs up from upstarts like OpenEvidence, whose Snow model targets questions where the literature is unsettled, Medscape is marrying medical news and education with enhanced clinical AI search. Kim said the idea came from users themselves, adding that 14 million users are on the platform."
+                "x": "In March, Quest Diagnostics, Labcorp's main rival, launched a chat feature powered by Google's Gemini AI models. Labcorp and OpenAI use a permission-based system, and OpenAI said it does not use connected medical records or related conversations to train its foundation models or target ads."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Medscape AI 기능\n불확실한 근거 겨냥",
-          "body": "근거가 모호할 때 쓸 Medscape AI 기능 Gray Areas가 나온다.",
-          "mini_headline": "Medscape AI, 회색지대 겨냥",
+          "headline": "Labcorp·OpenAI\n검사 결과 ChatGPT로",
+          "body": "Labcorp 결과를 ChatGPT Health에 연결해 AI에게 물어볼 수 있다.",
+          "mini_headline": "Labcorp 결과, ChatGPT로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "사진: gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape가 임상 검색 AI 플랫폼에 Gray Areas를 더한다. 근거가 뚜렷하지 않을 때 의료진이 임상 경로를 찾도록 돕는 기능이다. WebMD 계열사인 이 회사는 이 기능으로 임상의가 “상충하는 근거를 저울질하고, 서로 다른 진료 방식이 왜 적절할 수 있는지 이해하며, 정답이 없는 복잡한 결정을 헤쳐 나갈 수 있다”고 밝혔다."
+                "x": "Labcorp가 수요일 OpenAI와 손잡고 소비자가 ChatGPT에서 건강 정보와 임상검사를 이용하도록 돕겠다고 밝혔다. 이용자는 ChatGPT의 Health 서비스로 검사 결과를 공유하고, 인공지능 플랫폼 안에서 Labcorp의 검사·예약 서비스를 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "질의마다 생성되는 AI 답변에는 “Gray Area” 표시를 단 모듈이 붙는다. 근거가 간단치 않다는 시각 신호다. Medscape 제품 담당 부사장 Brian Kim은 “다른 선택지가 있다고 알려 주는 게 아니라, 선택지의 폭과 지금 나와 있는 의학적 근거에 따라 실시간으로 무엇이 바뀌고 있는지를 보여 주는 것”이라고 말했다."
+                "x": "Labcorp를 ChatGPT에 연결하면 최근 검사 결과를 AI에 묻거나 다음 진료 때 할 질문을 준비해 달라고 할 수 있다. OpenAI는 7월 ChatGPT에 Health를 내놓았고, MyLabcorp 계정 보유자는 직접 공유한 다른 건강 정보와 함께 결과를 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "Medscape는 의학 뉴스·교육에 강화된 임상 AI 검색을 묶고 있다. 문헌상 결론이 나지 않은 질문을 노린 Snow 모델을 앞세운 OpenEvidence 같은 신생 기업과 경쟁이 거세지면서다. Kim은 이 아이디어가 사용자들에게서 나왔다며 플랫폼 사용자가 1400만 명이라고 덧붙였다."
+                "x": "앞서 3월에는 Labcorp의 주요 경쟁사 Quest Diagnostics가 Google의 Gemini AI 모델을 쓴 채팅 기능을 선보였다. Labcorp와 OpenAI는 허가 기반 시스템을 쓰며, OpenAI는 연결된 의료 기록이나 관련 대화를 파운데이션 모델 학습이나 광고 타기팅에 쓰지 않는다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Medscape AI新機能\n不確かな臨床根拠に対応",
-          "body": "Medscapeは臨床検索AIに根拠が曖昧な場面向けのGray Areasを導入する。",
-          "mini_headline": "Medscape AIがグレーゾーンに対応",
+          "headline": "LabcorpとOpenAI\n検査結果をChatGPTに",
+          "body": "Labcorpの利用者は検査結果をChatGPTのHealthにつなぎ、AIに質問できる。",
+          "mini_headline": "Labcorpの結果をChatGPTで",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "写真:gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscapeは臨床検索AIプラットフォームの一部としてGray Areasを導入する。根拠となるエビデンスが明確でない場合に、医療者が臨床経路を見極められるよう支援する。WebMD傘下の同社によると、臨床医はこれを通じて「相反するエビデンスを比較検討し、異なる治療アプローチがなぜ適切でありうるかを理解し、明確な答えのない複雑な判断を進める」ことができる。"
+                "x": "Labcorpは水曜日、OpenAIと提携し、消費者がChatGPTを通じて健康情報や臨床検査にアクセスできるよう支援すると発表した。この協業により、利用者はChatGPTのHealthサービスで検査結果を共有し、人工知能プラットフォーム上でLabcorpの検査・予約サービスを利用できる。"
               },
               {
                 "t": "p",
-                "x": "クエリに応じて生成されるAIの回答には「Gray Area」の表示が付いたモジュールが含まれ、エビデンスが単純ではないことを視覚的に示す。Medscapeの製品担当副社長Brian Kim氏は「別の選択肢があると伝えるのではなく、選択肢の幅と、今ある医学的エビデンスに基づいてリアルタイムで何が変わっているかを示すものだ」と述べた。"
+                "x": "LabcorpをChatGPTに接続すると、最近の検査結果についてAIに質問したり、次回の受診に向けた質問を準備させたりできる。OpenAIは7月にChatGPTのHealthを開始した。MyLabcorpのアカウント保有者は、共有した他の健康情報と並べて結果を閲覧できる。"
               },
               {
                 "t": "p",
-                "x": "文献上の結論が定まらない問いを対象とするSnowモデルを持つOpenEvidenceなど新興勢との競争が激しくなるなか、Medscapeは医療ニュースや教育と強化した臨床AI検索を組み合わせている。Kim氏はこの発想がユーザー自身から生まれたと述べ、プラットフォームの利用者は1400万人に上ると付け加えた。"
+                "x": "3月には、Labcorpの主要な競合であるQuest Diagnosticsが、GoogleのGemini AIモデルを用いたチャット機能を開始した。LabcorpとOpenAIは許可ベースの仕組みを採用しており、OpenAIは接続された医療記録や関連する会話を基盤モデルの学習や広告ターゲティングに使わないとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Medscape AI新功能\n应对不确定的临床证据",
-          "body": "Medscape在临床搜索AI中推出Gray Areas，帮助医疗人员应对证据不明确的情况。",
-          "mini_headline": "Medscape AI应对灰色地带",
+          "headline": "Labcorp与OpenAI\n检验结果接入ChatGPT",
+          "body": "Labcorp用户可将检验结果接入ChatGPT的Health服务，并就近期检测询问AI。",
+          "mini_headline": "Labcorp结果接入ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "图片：gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape正在其临床搜索AI平台中推出Gray Areas功能，帮助医疗人员在基础证据不明确时把握临床路径。这家WebMD旗下公司表示，临床医生可借此“权衡相互矛盾的证据，理解为何不同的诊疗方式都可能合适，并应对没有确定答案的复杂决策”。"
+                "x": "Labcorp周三表示，已与OpenAI合作，帮助消费者通过ChatGPT获取健康信息和实验室检测服务。此次合作使用户能够通过ChatGPT的Health服务分享实验室检测结果，并经由这一人工智能平台使用Labcorp的检测和预约服务。"
               },
               {
                 "t": "p",
-                "x": "根据查询内容，生成的AI回答会包含一个带有“Gray Area”标注的模块，以直观提示证据并不简单。Medscape产品副总裁Brian Kim表示：“它不是告诉他们这里有另一个选项，而是展示选项的范围，以及根据现有医学证据实时发生的变化。”"
+                "x": "用户将Labcorp连接到ChatGPT后，可以就近期检测结果向AI提问，或让它为下次就诊准备问题。OpenAI于7月在ChatGPT中推出Health；MyLabcorp账户持有人可以将检测结果与自己分享的其他健康信息一并查看。"
               },
               {
                 "t": "p",
-                "x": "随着OpenEvidence等新兴公司的竞争加剧(其Snow模型专门针对文献尚无定论的问题)，Medscape正将医学新闻和教育与增强的临床AI搜索相结合。Kim表示，这一想法来自用户本身，并补充说平台用户达1400万。"
+                "x": "3月，Labcorp的主要竞争对手Quest Diagnostics推出了由Google的Gemini AI模型驱动的聊天功能。Labcorp和OpenAI采用基于授权的机制，OpenAI表示不会使用已连接的医疗记录或相关对话来训练其基础模型或定向投放广告。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una función AI de Medscape\npara evidencia clínica incierta",
-          "body": "Medscape lanza Gray Areas en su AI de búsqueda clínica para orientar a los médicos cuando la evidencia no es clara.",
-          "mini_headline": "La AI de Medscape aborda zonas grises",
+          "headline": "Labcorp se alía con OpenAI\npara llevar análisis a ChatGPT",
+          "body": "Los usuarios de Labcorp pueden llevar sus resultados a Health de ChatGPT y consultar a la AI sobre pruebas recientes.",
+          "mini_headline": "Resultados de Labcorp en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "Foto: gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape lanza Gray Areas como parte de su plataforma de AI de búsqueda clínica para ayudar a los profesionales a orientarse en las vías clínicas cuando la evidencia de base no es clara. Con ella, los clínicos pueden “sopesar evidencia contrapuesta, entender por qué distintos enfoques de atención pueden ser adecuados y abordar decisiones complejas que no tienen una respuesta definitiva”, según la empresa de WebMD."
+                "x": "Labcorp anunció el miércoles que se ha asociado con OpenAI para ayudar a los consumidores a acceder a información de salud y a pruebas de laboratorio a través de ChatGPT. La colaboración permite a los usuarios compartir sus resultados de laboratorio mediante el servicio Health de ChatGPT y acceder a los servicios de pruebas y citas de Labcorp desde la plataforma de inteligencia artificial."
               },
               {
                 "t": "p",
-                "x": "Según la consulta, la respuesta generada por AI incluirá un módulo con un aviso de “Gray Area”, una señal visual de que la evidencia no es sencilla. “No les dice que hay otra opción, sino que les muestra la amplitud de opciones y lo que cambia en tiempo real a partir de la evidencia médica disponible ahora mismo”, dijo Brian Kim, vicepresidente de producto de Medscape."
+                "x": "Una vez que el usuario conecta Labcorp con ChatGPT, puede preguntar a la AI por sus resultados recientes o pedirle que prepare preguntas para su próxima cita. OpenAI lanzó Health en ChatGPT en julio; los titulares de una cuenta MyLabcorp pueden ver sus resultados junto con otra información de salud que hayan compartido."
               },
               {
                 "t": "p",
-                "x": "Ante la creciente competencia de nuevas empresas como OpenEvidence, cuyo modelo Snow apunta a preguntas en las que la literatura no es concluyente, Medscape une noticias y formación médica con una búsqueda clínica con AI mejorada. Kim dijo que la idea surgió de los propios usuarios y añadió que la plataforma tiene 14 millones de usuarios."
+                "x": "En marzo, Quest Diagnostics, principal rival de Labcorp, lanzó una función de chat basada en los modelos Gemini AI de Google. Labcorp y OpenAI usan un sistema basado en permisos, y OpenAI afirmó que no utiliza los historiales médicos conectados ni las conversaciones relacionadas para entrenar sus modelos fundacionales ni para dirigir anuncios."
               }
             ]
           }
@@ -991,109 +1075,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Medscape AI 기능\n불확실한 근거 겨냥",
-          "body": "Medscape가 근거가 모호할 때 쓰는 AI 기능 Gray Areas를 낸다.",
-          "mini_headline": "Medscape AI, 회색지대 겨냥",
+          "headline": "Labcorp·OpenAI\n검사 결과 ChatGPT로",
+          "body": "Labcorp 결과를 ChatGPT Health에 연결해 AI에 물을 수 있다.",
+          "mini_headline": "Labcorp 결과, ChatGPT로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "사진: gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape가 임상 검색 AI 플랫폼의 일부로 Gray Areas를 선보인다. 바탕이 되는 근거가 명확하지 않을 때 의료진이 임상 경로를 찾도록 돕는 기능이다. WebMD 계열사인 이 회사는 이를 통해 임상의가 “상충하는 근거를 저울질하고, 서로 다른 진료 방식이 왜 적절할 수 있는지 이해하며, 정답이 없는 복잡한 결정을 헤쳐 나갈 수 있다”고 밝혔다."
+                "x": "Labcorp는 수요일 OpenAI와 제휴해 소비자가 ChatGPT로 건강 정보와 임상검사에 접근하도록 돕는다고 밝혔다. 이번 협력으로 이용자는 ChatGPT의 Health 서비스로 검사 결과를 공유하고, 인공지능 플랫폼에서 Labcorp의 검사·예약 서비스를 이용할 수 있다."
               },
               {
                 "t": "p",
-                "x": "질의에 따라 생성된 AI 답변에는 “Gray Area” 표시가 붙은 모듈이 들어간다. 근거가 단순하지 않다는 시각적 신호다. Medscape의 제품 담당 부사장 Brian Kim은 “다른 선택지가 있다고 알려 주는 게 아니라, 선택지의 폭과 지금 나와 있는 의학적 근거에 따라 실시간으로 무엇이 바뀌고 있는지를 보여 주는 것”이라고 말했다."
+                "x": "Labcorp를 ChatGPT에 연결하면 최근 검사 결과에 대해 AI에 묻거나 다음 진료 때 할 질문을 준비해 달라고 요청할 수 있다. OpenAI는 7월 ChatGPT에 Health를 출시했으며, MyLabcorp 계정 보유자는 자신이 공유한 다른 건강 정보와 함께 결과를 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "문헌상 결론이 나지 않은 질문을 겨냥한 Snow 모델을 내세운 OpenEvidence 같은 신생 기업과의 경쟁이 거세지는 가운데, Medscape는 의학 뉴스·교육과 강화된 임상 AI 검색을 결합하고 있다. Kim은 이 아이디어가 사용자들에게서 나왔다며 플랫폼 사용자가 1400만 명이라고 덧붙였다."
+                "x": "3월에는 Labcorp의 주요 경쟁사 Quest Diagnostics가 Google의 Gemini AI 모델 기반 채팅 기능을 내놓았다. Labcorp와 OpenAI는 허가 기반 시스템을 쓰며, OpenAI는 연결된 의료 기록이나 관련 대화를 파운데이션 모델 학습이나 광고 타기팅에 쓰지 않는다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Medscape AI新機能\n不確かな臨床根拠に対応",
-          "body": "Medscapeは臨床検索AIに根拠が曖昧な場面向けのGray Areasを導入する。",
-          "mini_headline": "Medscape AIがグレーゾーンに対応",
+          "headline": "LabcorpとOpenAI\n検査結果をChatGPTに",
+          "body": "Labcorpの利用者は検査結果をChatGPTのHealthにつなぎ、AIに質問できる。",
+          "mini_headline": "Labcorpの結果をChatGPTで",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "写真:gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscapeは臨床検索AIプラットフォームの一部としてGray Areasを導入する。根拠となるエビデンスが明確でない場合に、医療者が臨床経路を見極められるよう支援する。WebMD傘下の同社によると、臨床医はこれを通じて「相反するエビデンスを比較検討し、異なる治療アプローチがなぜ適切でありうるかを理解し、明確な答えのない複雑な判断を進める」ことができる。"
+                "x": "Labcorpは水曜日、OpenAIと提携し、消費者がChatGPTを通じて健康情報や臨床検査にアクセスできるよう支援すると発表した。この協業により、利用者はChatGPTのHealthサービスで検査結果を共有し、人工知能プラットフォーム上でLabcorpの検査・予約サービスを利用できる。"
               },
               {
                 "t": "p",
-                "x": "クエリに応じて生成されるAIの回答には「Gray Area」の表示が付いたモジュールが含まれ、エビデンスが単純ではないことを視覚的に示す。Medscapeの製品担当副社長Brian Kim氏は「別の選択肢があると伝えるのではなく、選択肢の幅と、今ある医学的エビデンスに基づいてリアルタイムで何が変わっているかを示すものだ」と述べた。"
+                "x": "LabcorpをChatGPTに接続すると、最近の検査結果についてAIに質問したり、次回の受診に向けた質問を準備させたりできる。OpenAIは7月にChatGPTのHealthを開始した。MyLabcorpのアカウント保有者は、共有した他の健康情報と並べて結果を閲覧できる。"
               },
               {
                 "t": "p",
-                "x": "文献上の結論が定まらない問いを対象とするSnowモデルを持つOpenEvidenceなど新興勢との競争が激しくなるなか、Medscapeは医療ニュースや教育と強化した臨床AI検索を組み合わせている。Kim氏はこの発想がユーザー自身から生まれたと述べ、プラットフォームの利用者は1400万人に上ると付け加えた。"
+                "x": "3月には、Labcorpの主要な競合であるQuest Diagnosticsが、GoogleのGemini AIモデルを用いたチャット機能を開始した。LabcorpとOpenAIは許可ベースの仕組みを採用しており、OpenAIは接続された医療記録や関連する会話を基盤モデルの学習や広告ターゲティングに使わないとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Medscape AI新功能\n应对不确定的临床证据",
-          "body": "Medscape在临床搜索AI中推出Gray Areas，帮助医疗人员应对证据不明确的情况。",
-          "mini_headline": "Medscape AI应对灰色地带",
+          "headline": "Labcorp与OpenAI\n检验结果接入ChatGPT",
+          "body": "Labcorp用户可将检验结果接入ChatGPT的Health服务，并就近期检测询问AI。",
+          "mini_headline": "Labcorp结果接入ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "图片：gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape正在其临床搜索AI平台中推出Gray Areas功能，帮助医疗人员在基础证据不明确时把握临床路径。这家WebMD旗下公司表示，临床医生可借此“权衡相互矛盾的证据，理解为何不同的诊疗方式都可能合适，并应对没有确定答案的复杂决策”。"
+                "x": "Labcorp周三表示，已与OpenAI合作，帮助消费者通过ChatGPT获取健康信息和实验室检测服务。此次合作使用户能够通过ChatGPT的Health服务分享实验室检测结果，并经由这一人工智能平台使用Labcorp的检测和预约服务。"
               },
               {
                 "t": "p",
-                "x": "根据查询内容，生成的AI回答会包含一个带有“Gray Area”标注的模块，以直观提示证据并不简单。Medscape产品副总裁Brian Kim表示：“它不是告诉他们这里有另一个选项，而是展示选项的范围，以及根据现有医学证据实时发生的变化。”"
+                "x": "用户将Labcorp连接到ChatGPT后，可以就近期检测结果向AI提问，或让它为下次就诊准备问题。OpenAI于7月在ChatGPT中推出Health；MyLabcorp账户持有人可以将检测结果与自己分享的其他健康信息一并查看。"
               },
               {
                 "t": "p",
-                "x": "随着OpenEvidence等新兴公司的竞争加剧(其Snow模型专门针对文献尚无定论的问题)，Medscape正将医学新闻和教育与增强的临床AI搜索相结合。Kim表示，这一想法来自用户本身，并补充说平台用户达1400万。"
+                "x": "3月，Labcorp的主要竞争对手Quest Diagnostics推出了由Google的Gemini AI模型驱动的聊天功能。Labcorp和OpenAI采用基于授权的机制，OpenAI表示不会使用已连接的医疗记录或相关对话来训练其基础模型或定向投放广告。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una función AI de Medscape\npara evidencia clínica incierta",
-          "body": "Medscape lanza Gray Areas en su AI de búsqueda clínica para orientar a los médicos cuando la evidencia no es clara.",
-          "mini_headline": "La AI de Medscape aborda zonas grises",
+          "headline": "Labcorp se alía con OpenAI\npara llevar análisis a ChatGPT",
+          "body": "Los usuarios de Labcorp pueden llevar sus resultados a Health de ChatGPT y consultar a la AI sobre pruebas recientes.",
+          "mini_headline": "Resultados de Labcorp en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2026/12/GettyImages-2150057911-1024x683.jpg",
-                "cap": "Foto: gece33, Getty Images"
+                "src": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
               },
               {
                 "t": "p",
-                "x": "Medscape lanza Gray Areas como parte de su plataforma de AI de búsqueda clínica para ayudar a los profesionales a orientarse en las vías clínicas cuando la evidencia de base no es clara. Con ella, los clínicos pueden “sopesar evidencia contrapuesta, entender por qué distintos enfoques de atención pueden ser adecuados y abordar decisiones complejas que no tienen una respuesta definitiva”, según la empresa de WebMD."
+                "x": "Labcorp anunció el miércoles que se ha asociado con OpenAI para ayudar a los consumidores a acceder a información de salud y a pruebas de laboratorio a través de ChatGPT. La colaboración permite a los usuarios compartir sus resultados de laboratorio mediante el servicio Health de ChatGPT y acceder a los servicios de pruebas y citas de Labcorp desde la plataforma de inteligencia artificial."
               },
               {
                 "t": "p",
-                "x": "Según la consulta, la respuesta generada por AI incluirá un módulo con un aviso de “Gray Area”, una señal visual de que la evidencia no es sencilla. “No les dice que hay otra opción, sino que les muestra la amplitud de opciones y lo que cambia en tiempo real a partir de la evidencia médica disponible ahora mismo”, dijo Brian Kim, vicepresidente de producto de Medscape."
+                "x": "Una vez que el usuario conecta Labcorp con ChatGPT, puede preguntar a la AI por sus resultados recientes o pedirle que prepare preguntas para su próxima cita. OpenAI lanzó Health en ChatGPT en julio; los titulares de una cuenta MyLabcorp pueden ver sus resultados junto con otra información de salud que hayan compartido."
               },
               {
                 "t": "p",
-                "x": "Ante la creciente competencia de nuevas empresas como OpenEvidence, cuyo modelo Snow apunta a preguntas en las que la literatura no es concluyente, Medscape une noticias y formación médica con una búsqueda clínica con AI mejorada. Kim dijo que la idea surgió de los propios usuarios y añadió que la plataforma tiene 14 millones de usuarios."
+                "x": "En marzo, Quest Diagnostics, principal rival de Labcorp, lanzó una función de chat basada en los modelos Gemini AI de Google. Labcorp y OpenAI usan un sistema basado en permisos, y OpenAI afirmó que no utiliza los historiales médicos conectados ni las conversaciones relacionadas para entrenar sus modelos fundacionales ni para dirigir anuncios."
               }
             ]
           }
@@ -1101,171 +1181,141 @@
       }
     },
     {
-      "id": "stat-baibys-ivf-sperm-ai",
+      "id": "bpeasy-colonoscopy-ai-rct",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "자동화 AI 시스템이\nIVF 정자를 직접 선별",
-      "body": "AI-and-robotics 기반 BAIBYS가 처음 혼자 IVF 정자를 골랐다.",
-      "mini_headline": "AI가 IVF 정자 선별",
+      "headline": "AI 대변 사진 앱\n대장내시경 장 정결 개선",
+      "body": "500명 시험에서 BPEasy는 장 정결 90.0%로 대조군 82.4%를 넘었다.",
+      "mini_headline": "AI 앱, 대장내시경 장 정결 개선",
       "tool": "Medicine",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03552-y",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-            "cap": "APStock"
+            "t": "p",
+            "x": "대장내시경을 하려면 장 정결이 제대로 돼야 한다. 연구진은 대변 사진을 평가해 정결이 불량한 환자에게 병원 방문을 알리는 인공지능(AI) 스마트폰 앱 BPEasy를 만들고, 임상 효과와 경제적 영향을 따져 봤다."
           },
           {
             "t": "p",
-            "x": "AI가 정자 선별까지 맡기 시작했다. 남성 요인 불임은 상당수 체외수정(in-vitro fertilization)으로 극복할 수 있다. 문제는 난자에 주입할 알맞은 정자를 고르는 일이다. 일반 샘플에서 정자 세포의 최대 96%가 비정상이라 적합한 정자를 찾는 데 시간이 오래 걸리고 손도 많이 간다."
+            "x": "단일 기관 무작위 대조 시험(중국 임상시험등록소 등록, ChiCTR2300071917)에서 외래 환자 500명을 대조군과 앱군에 무작위로 나눴다. 치료 의향 분석 집단에서 적절한 장 정결[보스턴 장 정결 척도(BBPS) ≥ 6]에 이른 비율은 앱군 90.0%, 대조군 82.4%였고(P = 0.014), 우수한 정결(BBPS ≥ 8)은 80.0% 대 54.8%였다(P < 0.001). 평균 BBPS도 앱군이 높았다(8.2 ± 0.8 vs. 7.8 ± 1.2). 선종 발견에는 차이가 없었다."
           },
           {
             "t": "p",
-            "x": "AI와 로보틱스를 결합한 자동화 시스템(BAIBYS)이 전담 배아학자 없이 처음으로 정자를 직접 선별해 분리했다. 시스템의 선택은 인간 전문가가 했을 선택과 95% 일치했다. 7월 Human Reproduction에 처음 발표된 이 과정은 프랑스 파리(Paris, France)의 Hôpital des Diaconesses에서 이뤄졌고 배아 두 개와 임신 한 건으로 이어졌다. 아이는 9월에 태어났다. 연구진은 출산 석 달 뒤 산모와 아이 모두 건강하다고 막 발표했다."
-          },
-          {
-            "t": "p",
-            "x": "생존 가능한 정자를 가려내는 시스템은 전에도 있었다. 하지만 고른 세포를 분류하고 물리적으로 집어 별도의 방울로 분리까지 한 건 이번이 처음이다. IVF 치료의 문턱과 비용을 크게 낮출 수 있는 대목이다. – Annalisa Merelli"
+            "x": "사회적 관점을 일부 적용한 비용 분석에서 앱은 비용을 줄였다(환자당 US$0.63, 연간 예상 절감액 US$18,623.33). BPEasy는 장 정결 품질 개선, 비용 절감과 연관이 있었고, 다기관 연구가 더 필요하다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Automated AI system picks\nsperm for IVF on its own",
-          "body": "For the first time, an AI-and-robotics system called BAIBYS independently chose sperm to inject into eggs for IVF.",
-          "mini_headline": "AI picks sperm for IVF",
+          "headline": "AI stool-photo app improves\ncolonoscopy bowel prep",
+          "body": "In a 500-patient trial, the BPEasy app raised adequate bowel preparation to 90.0% versus 82.4% and was cost-saving.",
+          "mini_headline": "AI app lifts colonoscopy prep",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "Adequate bowel preparation is essential for colonoscopy. We developed BPEasy, an artificial intelligence (AI)-driven smartphone app that evaluates stool photographs and alerts patients with poor preparation to attend hospital, and assessed its clinical effectiveness and economic impact."
               },
               {
                 "t": "p",
-                "x": "AI is coming for your sperm. Many cases of male factor infertility can be overcome through in-vitro fertilization. But picking the right sperm to inject into the egg can be tricky: Up to 96% of sperm cells in a typical sample are abnormal, and the process of finding the right ones can be time consuming and quite finicky."
+                "x": "In a single-center, randomized controlled trial (registered at the Chinese Clinical Trial Registry, ChiCTR2300071917), 500 outpatients were randomized to control or app groups. In the intention-to-treat population, adequate bowel preparation [Boston Bowel Preparation Scale (BBPS) ≥ 6] was achieved in 90.0% of app-group patients versus 82.4% of controls (P = 0.014), and excellent preparation (BBPS ≥ 8) in 80.0% versus 54.8% (P < 0.001); mean BBPS was also higher in the app group (8.2 ± 0.8 vs. 7.8 ± 1.2). Adenoma detection did not differ."
               },
               {
                 "t": "p",
-                "x": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to select and isolate the sperm independently, with no need for a dedicated embryologist. The automated system was in 95% agreement with the selection that a human expert would have made. The process, which was first published in Human Reproduction in July, was done at Hôpital des Diaconesses in Paris, France, and led to two embryos and one pregnancy. The delivery was in September and researchers just announced that three months after the birth, both mother and child are well."
-              },
-              {
-                "t": "p",
-                "x": "Although other systems have been able to identify viable sperm, this is the first to both classify and physically pick up the chosen cells to isolate them in a separate droplet. In doing so, it could greatly expand the availability — and affordability — of IVF treatments. – Annalisa Merelli"
+                "x": "In a partial societal-perspective cost analysis, the app was cost-saving (US$0.63 per patient; projected annual savings US$18,623.33). BPEasy was associated with improved bowel preparation quality and cost savings; multicenter studies are warranted."
               }
             ]
           }
         },
         "ko": {
-          "headline": "자동화 AI 시스템이\nIVF 정자를 직접 선별",
-          "body": "AI-and-robotics 기반 BAIBYS가 처음 혼자 IVF 정자를 골랐다.",
-          "mini_headline": "AI가 IVF 정자 선별",
+          "headline": "AI 대변 사진 앱\n대장내시경 장 정결 개선",
+          "body": "500명 시험에서 BPEasy는 장 정결 90.0%로 대조군 82.4%를 넘었다.",
+          "mini_headline": "AI 앱, 대장내시경 장 정결 개선",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "대장내시경을 하려면 장 정결이 제대로 돼야 한다. 연구진은 대변 사진을 평가해 정결이 불량한 환자에게 병원 방문을 알리는 인공지능(AI) 스마트폰 앱 BPEasy를 만들고, 임상 효과와 경제적 영향을 따져 봤다."
               },
               {
                 "t": "p",
-                "x": "AI가 정자 선별까지 맡기 시작했다. 남성 요인 불임은 상당수 체외수정(in-vitro fertilization)으로 극복할 수 있다. 문제는 난자에 주입할 알맞은 정자를 고르는 일이다. 일반 샘플에서 정자 세포의 최대 96%가 비정상이라 적합한 정자를 찾는 데 시간이 오래 걸리고 손도 많이 간다."
+                "x": "단일 기관 무작위 대조 시험(중국 임상시험등록소 등록, ChiCTR2300071917)에서 외래 환자 500명을 대조군과 앱군에 무작위로 나눴다. 치료 의향 분석 집단에서 적절한 장 정결[보스턴 장 정결 척도(BBPS) ≥ 6]에 이른 비율은 앱군 90.0%, 대조군 82.4%였고(P = 0.014), 우수한 정결(BBPS ≥ 8)은 80.0% 대 54.8%였다(P < 0.001). 평균 BBPS도 앱군이 높았다(8.2 ± 0.8 vs. 7.8 ± 1.2). 선종 발견에는 차이가 없었다."
               },
               {
                 "t": "p",
-                "x": "AI와 로보틱스를 결합한 자동화 시스템(BAIBYS)이 전담 배아학자 없이 처음으로 정자를 직접 선별해 분리했다. 시스템의 선택은 인간 전문가가 했을 선택과 95% 일치했다. 7월 Human Reproduction에 처음 발표된 이 과정은 프랑스 파리(Paris, France)의 Hôpital des Diaconesses에서 이뤄졌고 배아 두 개와 임신 한 건으로 이어졌다. 아이는 9월에 태어났다. 연구진은 출산 석 달 뒤 산모와 아이 모두 건강하다고 막 발표했다."
-              },
-              {
-                "t": "p",
-                "x": "생존 가능한 정자를 가려내는 시스템은 전에도 있었다. 하지만 고른 세포를 분류하고 물리적으로 집어 별도의 방울로 분리까지 한 건 이번이 처음이다. IVF 치료의 문턱과 비용을 크게 낮출 수 있는 대목이다. – Annalisa Merelli"
+                "x": "사회적 관점을 일부 적용한 비용 분석에서 앱은 비용을 줄였다(환자당 US$0.63, 연간 예상 절감액 US$18,623.33). BPEasy는 장 정결 품질 개선, 비용 절감과 연관이 있었고, 다기관 연구가 더 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自動AIシステムが\nIVF用精子を自ら選別",
-          "body": "AI-and-robotics型のBAIBYSが初めて、IVF用の精子を自律的に選んだ。",
-          "mini_headline": "AIがIVF用精子を選別",
+          "headline": "AI便写真アプリで\n大腸内視鏡の前処置改善",
+          "body": "500人の試験でBPEasyは適切な腸管洗浄を90.0%に高め、対照は82.4%だった。",
+          "mini_headline": "AIアプリで大腸内視鏡の前処置改善",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "大腸内視鏡検査には適切な腸管前処置が欠かせない。我々は、便の写真を評価し、前処置が不十分な患者に来院を促す人工知能（AI）駆動のスマートフォンアプリBPEasyを開発し、その臨床的有効性と経済的影響を評価した。"
               },
               {
                 "t": "p",
-                "x": "AIが精子選びにも乗り出した。男性因子による不妊の多くは体外受精(in-vitro fertilization)で克服できる。しかし卵子に注入する適切な精子を選ぶのは難しい。一般的な検体では精子細胞の最大96%が異常で、適切な精子を探す作業は時間がかかり、非常に繊細だ。"
+                "x": "単施設の無作為化比較試験（中国臨床試験登録センターに登録、ChiCTR2300071917）で、外来患者500人を対照群またはアプリ群に無作為に割り付けた。治療企図解析の対象集団では、適切な腸管前処置［ボストン腸管前処置スケール（BBPS）≥ 6］はアプリ群の90.0%、対照群の82.4%で達成され（P = 0.014）、優れた前処置（BBPS ≥ 8）は80.0%対54.8%だった（P < 0.001）。平均BBPSもアプリ群で高かった（8.2 ± 0.8 vs. 7.8 ± 1.2）。腺腫の検出には差がなかった。"
               },
               {
                 "t": "p",
-                "x": "AIとロボティクスを組み合わせた自動システム(BAIBYS)が初めて、専任の胚培養士なしで精子を自律的に選別・分離した。このシステムの選択は人間の専門家が行うであろう選択と95%一致した。7月にHuman Reproductionで初めて発表されたこの手法は、フランス・パリ(Paris, France)のHôpital des Diaconessesで実施され、二つの胚と一件の妊娠につながった。出産は9月で、研究チームは出産から三カ月後、母子ともに健康だと発表したばかりだ。"
-              },
-              {
-                "t": "p",
-                "x": "生存可能な精子を識別できるシステムはこれまでもあったが、選んだ細胞を分類したうえで物理的に拾い上げ、別の液滴に分離するまで行うのはこれが初めてだ。これによりIVF治療の利用しやすさと費用の手頃さが大きく広がる可能性がある。– Annalisa Merelli"
+                "x": "社会的視点に部分的に立った費用分析では、アプリは費用を削減した（患者あたりUS$0.63、年間の節減見込みUS$18,623.33）。BPEasyは腸管前処置の質の向上と費用削減に関連していた。多施設での研究が求められる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "自动化AI系统\n独立为IVF挑选精子",
-          "body": "名为BAIBYS的AI-and-robotics系统首次独立挑选用于IVF注入卵子的精子。",
-          "mini_headline": "AI为IVF挑选精子",
+          "headline": "AI粪便拍照应用\n改善肠镜肠道准备",
+          "body": "在500名患者试验中，BPEasy将充分肠道准备率提至90.0%，对照组为82.4%。",
+          "mini_headline": "AI应用改善肠镜准备",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "充分的肠道准备对结肠镜检查至关重要。我们开发了BPEasy，这是一款人工智能（AI）驱动的智能手机应用，可评估粪便照片，并提醒肠道准备不佳的患者到医院就诊；我们评估了其临床有效性和经济影响。"
               },
               {
                 "t": "p",
-                "x": "AI开始介入精子挑选。许多男性因素不育可通过体外受精(in-vitro fertilization)解决。但挑选合适的精子注入卵子并不容易：一份典型样本中多达96%的精子细胞异常，寻找合适精子的过程既耗时又相当繁琐。"
+                "x": "在一项单中心随机对照试验（于中国临床试验注册中心注册，ChiCTR2300071917）中，500名门诊患者被随机分配至对照组或应用组。在意向治疗人群中，应用组90.0%的患者达到充分肠道准备［波士顿肠道准备量表（BBPS）≥ 6］，对照组为82.4%（P = 0.014）；优良肠道准备（BBPS ≥ 8）的比例为80.0%对54.8%（P < 0.001）；应用组的平均BBPS也更高（8.2 ± 0.8 vs. 7.8 ± 1.2）。腺瘤检出无差异。"
               },
               {
                 "t": "p",
-                "x": "一套结合AI与机器人技术的自动化系统(名为BAIBYS)首次在无需专职胚胎学家的情况下，独立完成了精子的挑选与分离。该系统的选择与人类专家会做出的选择有95%一致。该流程于7月首次发表在Human Reproduction上，在法国巴黎(Paris, France)的Hôpital des Diaconesses完成，产生了两个胚胎和一次妊娠。分娩在9月，研究人员刚刚宣布，出生三个月后母婴均健康。"
-              },
-              {
-                "t": "p",
-                "x": "虽然此前已有系统能识别有活力的精子，但这是首个既能分类、又能物理拾取所选细胞并将其分离到单独液滴中的系统。这有望大幅提高IVF治疗的可及性和可负担性。– Annalisa Merelli"
+                "x": "在部分社会视角的成本分析中，该应用节省了费用（每名患者US$0.63；预计每年节省US$18,623.33）。BPEasy与肠道准备质量改善和费用节省相关；有必要开展多中心研究。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un sistema AI automatizado\nelige solo el esperma para IVF",
-          "body": "Por primera vez, un sistema AI-and-robotics llamado BAIBYS eligió por sí solo esperma para inyectar en óvulos en IVF.",
-          "mini_headline": "La AI elige esperma para IVF",
+          "headline": "App de AI con fotos de heces\nmejora la preparación intestinal",
+          "body": "En un ensayo con 500 pacientes, la app BPEasy elevó la preparación adecuada al 90.0% frente al 82.4% y ahorró costos.",
+          "mini_headline": "Una app de AI mejora la preparación para colonoscopia",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "Una preparación intestinal adecuada es esencial para la colonoscopia. Desarrollamos BPEasy, una app para smartphone impulsada por inteligencia artificial (AI) que evalúa fotografías de las heces y avisa a los pacientes con mala preparación para que acudan al hospital, y evaluamos su eficacia clínica y su impacto económico."
               },
               {
                 "t": "p",
-                "x": "La AI llega al esperma. Muchos casos de infertilidad por factor masculino pueden superarse mediante fecundación in vitro (in-vitro fertilization). Pero elegir el espermatozoide adecuado para inyectar en el óvulo puede ser complicado: hasta el 96% de los espermatozoides de una muestra típica son anómalos, y encontrar los adecuados puede llevar mucho tiempo y ser bastante delicado."
+                "x": "En un ensayo controlado aleatorizado de un solo centro (registrado en el Registro Chino de Ensayos Clínicos, ChiCTR2300071917), 500 pacientes ambulatorios fueron asignados al azar al grupo control o al grupo de la app. En la población por intención de tratar, se logró una preparación intestinal adecuada [Escala de Preparación Intestinal de Boston (BBPS) ≥ 6] en el 90.0% de los pacientes del grupo de la app frente al 82.4% de los controles (P = 0.014), y una preparación excelente (BBPS ≥ 8) en el 80.0% frente al 54.8% (P < 0.001); la BBPS media también fue mayor en el grupo de la app (8.2 ± 0.8 vs. 7.8 ± 1.2). La detección de adenomas no difirió."
               },
               {
                 "t": "p",
-                "x": "Por primera vez, un sistema automatizado (llamado BAIBYS) que combina AI y robótica logró seleccionar y aislar los espermatozoides de forma independiente, sin necesidad de un embriólogo dedicado. El sistema coincidió en un 95% con la selección que habría hecho un experto humano. El procedimiento, publicado por primera vez en Human Reproduction en julio, se realizó en el Hôpital des Diaconesses de París (Paris, France) y dio lugar a dos embriones y un embarazo. El parto fue en septiembre y los investigadores acaban de anunciar que, tres meses después del nacimiento, madre e hijo están bien."
-              },
-              {
-                "t": "p",
-                "x": "Aunque otros sistemas ya podían identificar espermatozoides viables, este es el primero que los clasifica y además recoge físicamente las células elegidas para aislarlas en una gota aparte. Así, podría ampliar en gran medida la disponibilidad —y la asequibilidad— de los tratamientos de IVF. – Annalisa Merelli"
+                "x": "En un análisis de costos parcial desde la perspectiva social, la app supuso un ahorro (US$0.63 por paciente; ahorro anual proyectado de US$18,623.33). BPEasy se asoció con una mejor calidad de la preparación intestinal y con ahorro de costos; se necesitan estudios multicéntricos."
               }
             ]
           }
@@ -1273,109 +1323,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "자동화 AI 시스템이\nIVF 정자를 직접 선별",
-          "body": "AI-and-robotics 기반 BAIBYS가 IVF 정자를 처음 홀로 골랐다.",
-          "mini_headline": "AI가 IVF 정자 선별",
+          "headline": "AI 대변 사진 앱,\n대장내시경 장 정결 개선",
+          "body": "BPEasy는 500명 시험에서 장 정결 90.0%로 대조군 82.4%를 앞섰다.",
+          "mini_headline": "AI 앱, 대장내시경 장 정결 개선",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "대장내시경에는 적절한 장 정결이 필수다. 연구진은 대변 사진을 평가해 정결이 불량한 환자에게 병원 방문을 알리는 인공지능(AI) 기반 스마트폰 앱 BPEasy를 개발하고, 임상적 효과와 경제적 영향을 평가했다."
               },
               {
                 "t": "p",
-                "x": "AI가 정자 선별에도 나섰다. 남성 요인 불임의 상당수는 체외수정(in-vitro fertilization)으로 극복할 수 있다. 하지만 난자에 주입할 알맞은 정자를 고르기는 까다롭다. 일반 샘플에서 정자 세포의 최대 96%가 비정상이고, 적합한 정자를 찾는 과정은 시간이 오래 걸리고 상당히 섬세하다."
+                "x": "단일 기관 무작위 대조 시험(중국 임상시험등록소 등록, ChiCTR2300071917)에서 외래 환자 500명을 대조군 또는 앱군에 무작위 배정했다. 치료 의향 분석 집단에서 적절한 장 정결[보스턴 장 정결 척도(BBPS) ≥ 6]은 앱군의 90.0%, 대조군의 82.4%가 달성했고(P = 0.014), 우수한 정결(BBPS ≥ 8)은 80.0% 대 54.8%였다(P < 0.001). 평균 BBPS도 앱군이 더 높았다(8.2 ± 0.8 vs. 7.8 ± 1.2). 선종 발견에는 차이가 없었다."
               },
               {
                 "t": "p",
-                "x": "AI와 로보틱스를 결합한 자동화 시스템(BAIBYS)이 처음으로 전담 배아학자 없이 정자를 스스로 선별하고 분리했다. 이 시스템의 선택은 인간 전문가가 했을 선택과 95% 일치했다. 7월 Human Reproduction에 처음 발표된 이 과정은 프랑스 파리(Paris, France)의 Hôpital des Diaconesses에서 진행됐고, 배아 두 개와 임신 한 건으로 이어졌다. 출산은 9월이었으며, 연구진은 출산 석 달 뒤 산모와 아이 모두 건강하다고 막 발표했다."
-              },
-              {
-                "t": "p",
-                "x": "생존 가능한 정자를 식별한 시스템은 이전에도 있었지만, 선택한 세포를 분류하고 물리적으로 집어 별도의 방울로 분리까지 한 것은 이번이 처음이다. 이를 통해 IVF 치료의 접근성과 경제성을 크게 넓힐 수 있다. – Annalisa Merelli"
+                "x": "사회적 관점을 부분적으로 적용한 비용 분석에서 앱은 비용을 절감했다(환자당 US$0.63, 연간 예상 절감액 US$18,623.33). BPEasy는 장 정결 품질 개선 및 비용 절감과 연관이 있었으며, 다기관 연구가 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自動AIシステムが\nIVF用精子を自ら選別",
-          "body": "AI-and-robotics型のBAIBYSが初めて、IVF用の精子を自律的に選んだ。",
-          "mini_headline": "AIがIVF用精子を選別",
+          "headline": "AI便写真アプリで\n大腸内視鏡の前処置改善",
+          "body": "500人の試験でBPEasyは適切な腸管洗浄を90.0%に高め、対照は82.4%だった。",
+          "mini_headline": "AIアプリで大腸内視鏡の前処置改善",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "大腸内視鏡検査には適切な腸管前処置が欠かせない。我々は、便の写真を評価し、前処置が不十分な患者に来院を促す人工知能（AI）駆動のスマートフォンアプリBPEasyを開発し、その臨床的有効性と経済的影響を評価した。"
               },
               {
                 "t": "p",
-                "x": "AIが精子選びにも乗り出した。男性因子による不妊の多くは体外受精(in-vitro fertilization)で克服できる。しかし卵子に注入する適切な精子を選ぶのは難しい。一般的な検体では精子細胞の最大96%が異常で、適切な精子を探す作業は時間がかかり、非常に繊細だ。"
+                "x": "単施設の無作為化比較試験（中国臨床試験登録センターに登録、ChiCTR2300071917）で、外来患者500人を対照群またはアプリ群に無作為に割り付けた。治療企図解析の対象集団では、適切な腸管前処置［ボストン腸管前処置スケール（BBPS）≥ 6］はアプリ群の90.0%、対照群の82.4%で達成され（P = 0.014）、優れた前処置（BBPS ≥ 8）は80.0%対54.8%だった（P < 0.001）。平均BBPSもアプリ群で高かった（8.2 ± 0.8 vs. 7.8 ± 1.2）。腺腫の検出には差がなかった。"
               },
               {
                 "t": "p",
-                "x": "AIとロボティクスを組み合わせた自動システム(BAIBYS)が初めて、専任の胚培養士なしで精子を自律的に選別・分離した。このシステムの選択は人間の専門家が行うであろう選択と95%一致した。7月にHuman Reproductionで初めて発表されたこの手法は、フランス・パリ(Paris, France)のHôpital des Diaconessesで実施され、二つの胚と一件の妊娠につながった。出産は9月で、研究チームは出産から三カ月後、母子ともに健康だと発表したばかりだ。"
-              },
-              {
-                "t": "p",
-                "x": "生存可能な精子を識別できるシステムはこれまでもあったが、選んだ細胞を分類したうえで物理的に拾い上げ、別の液滴に分離するまで行うのはこれが初めてだ。これによりIVF治療の利用しやすさと費用の手頃さが大きく広がる可能性がある。– Annalisa Merelli"
+                "x": "社会的視点に部分的に立った費用分析では、アプリは費用を削減した（患者あたりUS$0.63、年間の節減見込みUS$18,623.33）。BPEasyは腸管前処置の質の向上と費用削減に関連していた。多施設での研究が求められる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "自动化AI系统\n独立为IVF挑选精子",
-          "body": "名为BAIBYS的AI-and-robotics系统首次独立挑选用于IVF注入卵子的精子。",
-          "mini_headline": "AI为IVF挑选精子",
+          "headline": "AI粪便拍照应用\n改善肠镜肠道准备",
+          "body": "在500名患者试验中，BPEasy将充分肠道准备率提至90.0%，对照组为82.4%。",
+          "mini_headline": "AI应用改善肠镜准备",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "充分的肠道准备对结肠镜检查至关重要。我们开发了BPEasy，这是一款人工智能（AI）驱动的智能手机应用，可评估粪便照片，并提醒肠道准备不佳的患者到医院就诊；我们评估了其临床有效性和经济影响。"
               },
               {
                 "t": "p",
-                "x": "AI开始介入精子挑选。许多男性因素不育可通过体外受精(in-vitro fertilization)解决。但挑选合适的精子注入卵子并不容易：一份典型样本中多达96%的精子细胞异常，寻找合适精子的过程既耗时又相当繁琐。"
+                "x": "在一项单中心随机对照试验（于中国临床试验注册中心注册，ChiCTR2300071917）中，500名门诊患者被随机分配至对照组或应用组。在意向治疗人群中，应用组90.0%的患者达到充分肠道准备［波士顿肠道准备量表（BBPS）≥ 6］，对照组为82.4%（P = 0.014）；优良肠道准备（BBPS ≥ 8）的比例为80.0%对54.8%（P < 0.001）；应用组的平均BBPS也更高（8.2 ± 0.8 vs. 7.8 ± 1.2）。腺瘤检出无差异。"
               },
               {
                 "t": "p",
-                "x": "一套结合AI与机器人技术的自动化系统(名为BAIBYS)首次在无需专职胚胎学家的情况下，独立完成了精子的挑选与分离。该系统的选择与人类专家会做出的选择有95%一致。该流程于7月首次发表在Human Reproduction上，在法国巴黎(Paris, France)的Hôpital des Diaconesses完成，产生了两个胚胎和一次妊娠。分娩在9月，研究人员刚刚宣布，出生三个月后母婴均健康。"
-              },
-              {
-                "t": "p",
-                "x": "虽然此前已有系统能识别有活力的精子，但这是首个既能分类、又能物理拾取所选细胞并将其分离到单独液滴中的系统。这有望大幅提高IVF治疗的可及性和可负担性。– Annalisa Merelli"
+                "x": "在部分社会视角的成本分析中，该应用节省了费用（每名患者US$0.63；预计每年节省US$18,623.33）。BPEasy与肠道准备质量改善和费用节省相关；有必要开展多中心研究。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un sistema AI automatizado\nelige solo el esperma para IVF",
-          "body": "Por primera vez, un sistema AI-and-robotics llamado BAIBYS eligió por sí solo esperma para inyectar en óvulos en IVF.",
-          "mini_headline": "La AI elige esperma para IVF",
+          "headline": "App de AI con fotos de heces\nmejora la preparación intestinal",
+          "body": "En un ensayo con 500 pacientes, la app BPEasy elevó la preparación adecuada al 90.0% frente al 82.4% y ahorró costos.",
+          "mini_headline": "Una app de AI mejora la preparación para colonoscopia",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-                "cap": "APStock"
+                "t": "p",
+                "x": "Una preparación intestinal adecuada es esencial para la colonoscopia. Desarrollamos BPEasy, una app para smartphone impulsada por inteligencia artificial (AI) que evalúa fotografías de las heces y avisa a los pacientes con mala preparación para que acudan al hospital, y evaluamos su eficacia clínica y su impacto económico."
               },
               {
                 "t": "p",
-                "x": "La AI llega al esperma. Muchos casos de infertilidad por factor masculino pueden superarse mediante fecundación in vitro (in-vitro fertilization). Pero elegir el espermatozoide adecuado para inyectar en el óvulo puede ser complicado: hasta el 96% de los espermatozoides de una muestra típica son anómalos, y encontrar los adecuados puede llevar mucho tiempo y ser bastante delicado."
+                "x": "En un ensayo controlado aleatorizado de un solo centro (registrado en el Registro Chino de Ensayos Clínicos, ChiCTR2300071917), 500 pacientes ambulatorios fueron asignados al azar al grupo control o al grupo de la app. En la población por intención de tratar, se logró una preparación intestinal adecuada [Escala de Preparación Intestinal de Boston (BBPS) ≥ 6] en el 90.0% de los pacientes del grupo de la app frente al 82.4% de los controles (P = 0.014), y una preparación excelente (BBPS ≥ 8) en el 80.0% frente al 54.8% (P < 0.001); la BBPS media también fue mayor en el grupo de la app (8.2 ± 0.8 vs. 7.8 ± 1.2). La detección de adenomas no difirió."
               },
               {
                 "t": "p",
-                "x": "Por primera vez, un sistema automatizado (llamado BAIBYS) que combina AI y robótica logró seleccionar y aislar los espermatozoides de forma independiente, sin necesidad de un embriólogo dedicado. El sistema coincidió en un 95% con la selección que habría hecho un experto humano. El procedimiento, publicado por primera vez en Human Reproduction en julio, se realizó en el Hôpital des Diaconesses de París (Paris, France) y dio lugar a dos embriones y un embarazo. El parto fue en septiembre y los investigadores acaban de anunciar que, tres meses después del nacimiento, madre e hijo están bien."
-              },
-              {
-                "t": "p",
-                "x": "Aunque otros sistemas ya podían identificar espermatozoides viables, este es el primero que los clasifica y además recoge físicamente las células elegidas para aislarlas en una gota aparte. Así, podría ampliar en gran medida la disponibilidad —y la asequibilidad— de los tratamientos de IVF. – Annalisa Merelli"
+                "x": "En un análisis de costos parcial desde la perspectiva social, la app supuso un ahorro (US$0.63 por paciente; ahorro anual proyectado de US$18,623.33). BPEasy se asoció con una mejor calidad de la preparación intestinal y con ahorro de costos; se necesitan estudios multicéntricos."
               }
             ]
           }

@@ -16012,6 +16012,158 @@
           "x": "2017年型Mazda CX-5では、四体のエージェントからなる四つのチームがメッセージボードで設計を共有し、スポイラー、リアコーナー、ノーズ、ホイールを組み合わせた設計で抗力が9.3%下がると推定された。AstraはDrivAerMLデータセットでサロゲートモデルを構築し、400台で抗力誤差は0.95%まで下がった。その後、四時間で1,200件を超える設計試行を探索し、8%の抗力低減を予測した。"
         }
       ]
+    },
+    "design/qwen-svg-code-scenes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "画像、アニメーション、字幕、音声のすべてを、どのブラウザでも再生できる一つのファイルに収める。AlibabaのQwenチームは、短い漫画のシーンを丸ごとコードで書くAIモデルを手がけた。Qwen-SVGは潜在空間の代わりにコードでテキスト、画像、動画、音を表現するため、各要素を直接編集できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg",
+          "cap": "Qwen-SVGが写真をベクターグラフィックに変換した例。| 画像:Qwen"
+        },
+        {
+          "t": "p",
+          "x": "モデルはパスと基本図形でオブジェクトを描き、光や影、質感はグラデーションで表現し、名前付きグループでオブジェクトとその部品をまとめる。室内、街の風景、静物を描き、写真をベクターグラフィックに変換する。動きにはSVGアニメーションかCSSキーフレームを使う。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg",
+          "cap": "15枚の写真とそのSVG再構成。| 画像:Qwen"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg",
+          "cap": "コードは蝶の動きをわずかな時点でのみ指定している。| 画像:Qwen"
+        },
+        {
+          "t": "p",
+          "x": "通常のテキストはテキスト要素として編集可能なまま残り、書道の文字はSVGパスとしてなぞる。音声のためにチームはCodeAudioを開発した。音声を短く重なり合う窓に分割し、修正離散コサイン変換(MDCT)を用いてそれぞれをコサイン波の和として表す。73,000サンプル強の音声クリップが107行のコードで済む。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg",
+          "cap": "CodeAudioは各窓を1行のコードとして保存する。| 画像:Qwen"
+        },
+        {
+          "t": "p",
+          "x": "レポートは9つのタスクを扱う。チームはまだベンチマークを公表しておらず、モデルの重みも公開していない。ベースモデル、学習データ、モデルサイズの詳細も明らかにしていない。"
+        }
+      ]
+    },
+    "design/tango-node-prototyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg"
+        },
+        {
+          "t": "p",
+          "x": "アダム・プレッソン(Adam Presson)が、Mac向けのオープンソースデザインツール「Tango」を公開した。画面に置いたカードやボタン、タップ操作、アニメーションをそれぞれ「パッチ」という単位で扱う。パッチ同士を線でつなぐと、どの入力が画面のどの部分を変えるかを決められる。"
+        },
+        {
+          "t": "p",
+          "x": "カードを押すと展開する動作が一例だ。タップをカードの状態につなぎ、変化した状態をスプリングアニメーションにつなぐ。スプリングの出力はカードのサイズと位置、角の丸みにつながる。デザイナーがスプリングの値を調整すると、横に開いたビューアでカードがどれだけ速く広がり、どこで止まるかをすぐに試せる。"
+        },
+        {
+          "t": "p",
+          "x": "同じ画面をAIエージェントと分担して編集することもできる。言葉で変更を頼んで複数の案を並べて作り、気に入った案を選んでキャンバス上で手直しする。TangoはMCPを通じて、Claude CodeやCodexからも実行中のプロトタイプを作成・テストできるようにした。"
+        },
+        {
+          "t": "p",
+          "x": "iPhone用のプレーヤーをMacと接続すると、編集中の画面が実機でも開く。Macで修正するたびにiPhoneにも変更が反映される。Mac用アプリとソースコードは制作者のGitHubで公開されており、アプリの実行にはmacOS 27が必要だ。"
+        },
+        {
+          "t": "video",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-1.mp4"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/a-Node-Based-App-Prototyping-Tool-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/hp-zbook-fusion-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/HP-Z2-Mini-G3a-and-HP-ZBook-Ultra-G3a-.jpg",
+          "cap": "HP Z2 Mini G3aとHP ZBook Ultra G3a"
+        },
+        {
+          "t": "p",
+          "x": "HP Z2 Mini G3aと14インチのHP ZBook Ultra G3aは、GPUに最大160 GBを割り当て、CAD、LLMs、MCPサーバーを1台で動かせる。HPはAMD Ryzen AI Max PRO 400シリーズのプロセッサーをこの2つの新しいフォームファクターに搭載し、クラウドAIのコストを抑えつつデータとワークフローをより自ら管理したいエンジニアリング、建築、プロダクトデザイン企業を狙う。"
+        },
+        {
+          "t": "p",
+          "x": "新しいワークステーションは9月に発売された16インチのHP ZBook Ultra G3aに加わり、最大192 GBのユニファイドメモリを搭載、そのうち最大160 GBをGPUに割り当てられる。現行のG1aモデルの128 GB(GPUには96 GB)から増えた。HPによると、ユーザーは最大3000億パラメーターのAIモデルをローカルで実行できる。"
+        },
+        {
+          "t": "p",
+          "x": "Perplexity Computerがプリインストールされ、Autodesk FusionのユーザーはAutodeskのMCPコネクターとHP独自のスキル群(HP-exclusive Skills)を通じて、AIを活用したワークフロー(AI-powered workflows)を利用できる。HPのクリスティーナ・ギル(Christina Gill)は「経験豊富なプロにとっては、部品番号や素材の欠落、命名ミスがないか部品をチェックするといった反復作業を任せられる」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "記者向け説明会でHPは、G3aワークステーション上でAutodesk Fusion、Nemotron 3.5 Bolt 74B LLM、MCPサーバーを同時に動かすデモを行った。2Dスケッチを編集可能な3Dモデルに変換する作業から、自然言語のプロンプトによる既存設計の修正、まったく新しい3Dモデルの生成まで、さまざまなワークフローを披露した。"
+        }
+      ]
+    },
+    "design/zeroheight-breaking-changes": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "チームでカラー変数に破壊的変更を出す必要が生じたとき、修正を届けるプロセスのどの部分がLLMに向き、どの部分が向かないのかを学んだ。破壊的変更は諸刃の剣だ。プロパティ名の変更やスロットへのアップグレードのような良い改善でも、利用者のワークフローやオーバーライドを壊しうる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes1.png",
+          "cap": "ライブラリファイルからの公開内容を示すFigmaのダイアログ。"
+        },
+        {
+          "t": "p",
+          "x": "新しいブランドが、3つのアクセントカラー変数で自然にできていた「Light, Mid, Dark」のパターンを崩し、コントラストが低くなった。チームはこのパターンをルールとして固め、その結果、新ブランドのカラー値を入れ替えることになった。システム側では些細なことだが、そのブランドのデザイナーにとっては頭痛の種になりかねない。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes4.png",
+          "cap": "3つのブランドにまたがる3つのアクセントカラーを示すFigmaの変数ダイアログ。"
+        },
+        {
+          "t": "p",
+          "x": "パッカード(Packard)は当初、Figmaのアプリ内AI向けにスキルファイルを提案した。テックリードは、結果は決定論的だと指摘した。プラグインは実行するたびにまったく同じ結果を出せるが、LLMにはできない。プラグインそのものをバイブコーディングするほうが、トークンの使い道として適切だった。ClaudeがJSONのカラーマッピングを作り、FigmaのAIと5〜10回ほどやり取りすると、実用に足るプラグインができた。"
+        },
+        {
+          "t": "img",
+          "src": "https://cmszeroheight.wpenginepowered.com/wp-content/uploads/2026/12/Alice_Packard_Breaking_Changes7.png",
+          "cap": "変数の色を再マッピングする、生成されたFigmaプラグインのモックアップ。"
+        },
+        {
+          "t": "p",
+          "x": "リリース当日、利用者の一人が、複数の色を持つテキストノードをプラグインが見落とすことに気づいた。テックリードが修正し、プラグインは社内で公開された。Figmaの分析には「10回使用」としか表示されない。教訓は、プラグインのコードをGitHubで管理すること、社内プラグインを公開すること、そしてその作業が本当にLLMに適しているのかを常に問うことだ。"
+        }
+      ]
+    },
+    "design/figma-agent-prototyping": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "fGh48uaLH3k"
+        },
+        {
+          "t": "p",
+          "x": "Figmaエージェントでプロトタイプを作成し、プロトタイプの遷移にイージングとタイミングの変数を適用し、モーションフレームとインスタンスの自動再生とループを設定できるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
+        }
+      ]
     }
   }
 }

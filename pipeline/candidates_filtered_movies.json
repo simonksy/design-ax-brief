@@ -1,137 +1,174 @@
 {
   "section": "movies",
-  "now_iso": "2026-12-10T22:01:18Z",
+  "now_iso": "2026-12-11T22:00:40Z",
   "window_hours": 336,
   "items": [
     {
       "title": "How Kling AI Helped Make Chinese Animated Feature 'Born of the Tide' in 19 Months",
       "url": "https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460/",
       "source": "Variety",
-      "category": "movies",
       "published_iso": "2026-12-10T17:15:08+00:00",
-      "excerpt": "Directors Cao Han and Zhang Yumeng explain how Kling AI let them finish the hybrid AI animated feature 'Born of the Tide' in 19 months and reshaped their linear animation workflow. The film hit Chinese streaming platforms Dec. 5.",
+      "excerpt": "Co-directors Cao Han and Zhang Yumeng explain how Kling AI let them finish the Chinese hybrid animated feature about Tanka boat dwellers in 19 months and broke the linear animation pipeline; the film hit Chinese streamers Dec 5.",
       "og_image": "https://variety.com/wp-content/uploads/2026/12/Born-of-the-Tide.jpg?w=1000&h=563&crop=1",
-      "note": "Same film also covered by THR 12-09 (https://www.hollywoodreporter.com/movies/movie-news/born-of-the-tide-filmmakers-ai-film-china-tanka-boat-dwellers-1236771330/) and a second Variety Q&A; 'Kling-on-a-short' angle saturated, but this is a feature-length production workflow.",
+      "category": "movies",
       "history_match": {
-        "score": 0.201,
+        "score": 0.197,
         "date": "2026-12-08",
         "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
         "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
         "band": "related"
-      }
+      },
+      "cluster": "c0"
     },
     {
-      "title": "'Gods Don't Give Gifts' Review: The First Fully AI-Generated Movie Released in U.S. Theaters",
-      "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
-      "source": "IndieWire",
+      "title": "'Born of the Tide' Filmmakers on Making a Hybrid AI Animated Feature About China's Tanka Boat Dwellers",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/born-of-the-tide-filmmakers-ai-film-china-tanka-boat-dwellers-1236771330/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-09T17:00:00+00:00",
+      "excerpt": "THR interview with the co-directors on combining traditional animation with Kling AI generation for a feature that premiered on Chinese streaming platforms Dec 5. Same story as the Variety item - curator should pick one.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/横版剧照20-H-2026.jpg?w=1296&h=730&crop=1",
       "category": "movies",
-      "published_iso": "2026-12-10T15:30:00+00:00",
-      "excerpt": "IndieWire reviews 'Gods Don't Give Gifts', billed as the first theatrically released fully AI-generated film in the U.S., from Gossip Goblin, calling it a boring, dystopic odyssey.",
-      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/GodsDontGiveGiftsReview.jpg.jpg?w=650",
-      "note": "'Gods' covered multiple times (LA run 12-06, Academy response 11-xx); this is a critic review, not box-office actuals/appeal - low priority.",
       "history_match": {
-        "score": 0.448,
-        "date": "2026-12-06",
-        "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
-        "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
-        "band": "likely-repeat"
-      }
+        "score": 0.194,
+        "date": "2026-12-08",
+        "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
+        "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
+        "band": "related"
+      },
+      "cluster": "c0"
     },
     {
-      "title": "AI Microdrama 'My Boyfriend Is a Black Cat' Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia",
-      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
-      "source": "Variety",
-      "category": "movies",
-      "published_iso": "2026-12-09T08:53:27+00:00",
-      "excerpt": "A Singapore-conceived, Korean-language generative-AI romantic fantasy series launches worldwide on NetShort in January 2027; at ATF's AIGCXCHANGE zone MO2 Media and TVD Asia also announced a plan to produce up to 1,000 AI-made vertical dramas for Indonesia next year.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&h=563&crop=1",
-      "note": "Microdrama AI angle saturated (TheWrap 12-10 data story); this is a concrete distribution/production deal."
+      "title": "Pavankumar Balagam on the Hybrid AI VFX Behind Ranabaali",
+      "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-11T08:55:21-08:00",
+      "excerpt": "A new Hyderabad studio delivered 800+ shots for Rahul Sankrityan's 1870s period drama Ranabaali, including a colonial port and burning harbor, with 15 shots made entirely with generative tools; now streaming on Netflix.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082032-035rbr083170v022after-1280-1280.jpg?itok=iA7UpT4N",
+      "category": "movies"
     },
     {
-      "title": "Sir Stephen Fry fronts call for new law to curb AI abuse",
-      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
-      "source": "Equity",
-      "category": "movies",
-      "published_iso": "2026-12-10T16:02:00+00:00",
-      "excerpt": "UK performers' union Equity launches a campaign video fronted by Stephen Fry (with Ben Miller, Freddie Fox, Lynda Rooke) urging the public to email MPs demanding new 'personality rights' against unconsented AI digital replicas of voice and likeness.",
-      "og_image": "https://www.equity.org.uk/media/b23dlxg3/equity-commitees-womens-committee.jpg",
-      "note": "Off-list (equity.org.uk): guild formal AI action, no allowed-domain coverage found. Page gives date only (2026-12-10); time from Google News pubDate. Possible collision with politics (UK personality rights)."
+      "title": "Annecy's Mifa AI Think Tank Report: What It Says, What We'd Ask",
+      "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
+      "source": "Animation World Network",
+      "published_iso": "2026-12-11T08:45:22-08:00",
+      "excerpt": "49 animation professionals from 22 countries weighed costs, contracts, training and the social price of AI at Mifa's June session - the first of three years of workshops meant to produce a European White Paper on AI in animation.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082031-11280x720.jpg?itok=k_CKEf8U",
+      "category": "movies"
     },
     {
-      "title": "Chris Nichols on 3D Gaussian splats and more (fxguide)",
-      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
-      "source": "fxguide",
-      "category": "movies",
-      "published_iso": "2026-12-09T07:19:09-08:00",
-      "excerpt": "fxguide talks with Chris Nichols about how production-ready 3D Gaussian splats are for visual effects and the opportunities they open for VFX pipelines.",
-      "og_image": "https://i.ytimg.com/vi/WjTeUQDNTuk/maxresdefault.jpg",
-      "note": "YouTube uploadDate from watch page. Neural rendering/splats angle (underserved). Interview format; verify concrete production use before carding."
+      "title": "Pixar releases RenderMan 28",
+      "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+      "source": "CG Channel",
+      "published_iso": "2026-12-09T12:00:00+00:00",
+      "excerpt": "RenderMan 28 makes its AI denoiser (trained on ILM, Pixar and WDAS production data) GPU-accelerated for interactive denoising, adds new training sets, and adds Gaussian Splat rendering in XPU. Date from page byline 'Wednesday, December 9th, 2026' (no time; noon UTC assumed).",
+      "og_image": null,
+      "category": "movies"
     },
     {
-      "title": "AI-Enhanced Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch",
-      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+      "title": "AI Val Kilmer: Filmmakers Release Clip Of 'As Deep As The Grave'",
+      "url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
       "source": "Deadline",
+      "published_iso": "2026-12-03T12:09:37+00:00",
+      "excerpt": "Filmmakers released the first clip of 'As Deep As The Grave' featuring a generative-AI recreation of the late Val Kilmer's performance, made with his estate's involvement. NOTE: Kilmer/As Deep As The Grave already carded 08-20, 09-14, 10-26 - only new if the clip itself is the news; low priority.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024",
+      "category": "movies"
+    },
+    {
+      "title": "'Harry Potter' Director Mark Mylod Says No AI Used In HBO Series",
+      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
+      "source": "Deadline",
+      "published_iso": "2026-12-08T12:36:44+00:00",
+      "excerpt": "Director Mark Mylod says the HBO 'Harry Potter' series' creative team has not used generative AI to create anything on the show.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024",
+      "category": "movies"
+    },
+    {
+      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
+      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "source": "IndieWire",
+      "published_iso": "2026-12-11T15:43:11+00:00",
+      "excerpt": "New survey: 52% of Americans have negative views about what AI will do to the arts; roughly four in ten believe AI will cause major harm to humans. (Survey angle is saturated - low priority.)",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=650",
+      "category": "movies"
+    },
+    {
+      "title": "Lance Oppenheim, Alex Gibney and More Doc Filmmakers on Seeking the Truth in the Age of AI",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-10T14:55:00+00:00",
+      "excerpt": "THR's Documentary Roundtable (Oppenheim, Gibney, Ron Howard, Ava DuVernay, Liz Garbus, David Greaves) debates AI-manipulated imagery and nonfiction truth. Roundtable/opinion - low priority.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810",
+      "category": "movies"
+    },
+    {
+      "title": "Why Does AI Keep Turning Women Into Pin-Ups?",
+      "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "excerpt": "Image and video models trained on centuries of male-made images skew depictions of women; Liquid Studios' CEO argues women creators must shape the tools while they are still being built. Analysis - low priority.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+      "category": "movies"
+    },
+    {
+      "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
+      "url": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
+      "source": "TechNode",
+      "published_iso": "2026-12-01T06:54:55+00:00",
+      "excerpt": "ByteDance is reportedly preparing to release Seedance 3.0, the next generation of its AI video model, in late December, per filmmaker and AI creator Junie Lau. Report/rumor, not a release.",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
       "category": "movies",
-      "published_iso": "2026-12-03T12:12:06+00:00",
-      "excerpt": "Over 600 writers and five microdrama studios have used AI-enhanced screenwriting software Screenburn during its beta ahead of a wider launch.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-      "note": "Older (12-03) but uncarded; AI screenwriting keyword deprioritized - backup only.",
       "history_match": {
-        "score": 0.288,
+        "score": 0.222,
         "date": "2026-11-14",
-        "url": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
-        "title": "Screenburn Group launches AI tool to write full microdrama seasons",
+        "url": "https://pandaily.com/bytedance-seedance-2-5-flash-faster-lower-cost-video-model-volcano-ark-api",
+        "title": "ByteDance Releases Seedance 2.5 Flash, a Faster Video Model Priced About 34% Below Seedance 2.5",
         "band": "related"
       }
     },
     {
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "source": "The Decoder",
+      "title": "TV needs to agree basic standards for how AI should be used",
+      "url": "https://www.broadcastnow.co.uk/comment/tv-needs-to-agree-basic-standards-for-how-ai-should-be-used/5223276.article",
+      "source": "Broadcast",
+      "published_iso": "2026-12-10T14:58:00+00:00",
+      "excerpt": "AIMICI founder Ahsan Mallick argues UK TV needs an agreed framework for AI use to protect jobs while allowing innovation. Opinion column - low priority.",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/0/5/1494305_ahsanmallick_167972.jpg",
+      "category": "movies"
+    },
+    {
+      "title": "BUILD VIRTUAL WORLDS WITH PROJECT GENIE",
+      "url": "https://www.youtube.com/watch?v=P6hjbT6pOFo",
+      "source": "Curious Refuge",
+      "published_iso": "2026-11-30T14:42:35-08:00",
+      "excerpt": "61-second Curious Refuge short demoing Google Genie 4: prompt a virtual world and move around inside it, pitched for AI scene generation/previs. Genie 4 launch was carded in games 11-20 - low priority.",
+      "og_image": "https://i.ytimg.com/vi/P6hjbT6pOFo/maxresdefault.jpg",
       "category": "movies",
-      "published_iso": "2026-12-10T19:01:31+00:00",
-      "excerpt": "Getty Images lost its UK Court of Appeal case against Stability AI: the court ruled unanimously that model weights contain no copies of training material, so the model is not an 'infringing copy' - a precedent for rights holders including studios.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
-      "note": "Off-list (the-decoder.com); widely reported 12-10 (Reuters etc.), no allowed-domain trade coverage found. Image-model case, film link indirect; likely politics/design collision - curator discretion."
+      "history_match": {
+        "score": 0.153,
+        "date": "2026-12-01",
+        "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+        "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
-    "dropped": 1,
-    "kept": 7,
+    "dropped": 0,
+    "kept": 13,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 3,
-    "same_story_pairs": []
+    "review": 4,
+    "same_story_pairs": [
+      [
+        "https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460/",
+        "https://www.hollywoodreporter.com/movies/movie-news/born-of-the-tide-filmmakers-ai-film-china-tanka-boat-dwellers-1236771330/",
+        0.487
+      ]
+    ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-11",
-      "title": "AI Account Rips Off Animated Short To Promote Filmmaking Classes",
-      "url": "https://www.cartoonbrew.com/artificial-intelligence/el-empleo-unauthorized-ai-remake-269233.html"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Webby Awards Launches IMDB-Like Credits Platform to Provide Verified Recognition for Creators Amid AI Growth (Exclusive)",
-      "url": "https://www.hollywoodreporter.com/business/digital/webby-awards-credits-registry-creators-ai-1236751631/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Tilly Norwood Creator's New Project? An AI Talking-Dog Movie With the Co-Director of 'The Lion King' (Video)",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/tilly-norwood-ai-dog-movie-minkoff-watch-trailer-1236751596/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Avid's Ready to Play brings AI video generation directly into Media Composer",
-      "url": "https://www.provideocoalition.com/avids-ready-to-play-brings-ai-video-generation-directly-into-media-composer/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Adobe MAX 2026 Premiere updates: Color Mode, MCP",
-      "url": "https://www.redsharknews.com/adobe-max-2026-premiere-color-mode-mcp"
-    },
     {
       "date": "2026-11-12",
       "title": "Introducing SwitchX 3.0",
@@ -836,6 +873,21 @@
       "date": "2026-12-10",
       "title": "The Microdrama Gold Rush Is Already Over | Analysis",
       "url": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "AI Microdrama 'My Boyfriend Is a Black Cat' Heads to NetShort as Plans Unveiled for Up to 1,000 AI Dramas for Indonesia",
+      "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Sir Stephen Fry fronts call for new law to curb AI abuse",
+      "url": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Chris Nichols on 3D Gaussian splats and more (fxguide)",
+      "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk"
     }
   ]
 }

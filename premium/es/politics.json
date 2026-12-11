@@ -9807,6 +9807,129 @@
           "x": "NIST recibe comentarios durante un periodo de 60 días que termina el 8 de febrero de 2027, y organizará un seminario web público el 15 de diciembre. Conforme a la Executive Order 14434 del 29 de septiembre de 2026, NIST utiliza ahora el término “super intelligence” en lugar de “artificial intelligence”."
         }
       ]
+    },
+    "politics/claim-act-ai-agent-liability": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Las representantes Becca Balint (VT-AL) y Lori Trahan (MA-03) y los senadores Richard Blumenthal (D-CT) y Adam Schiff (D-CA) presentaron la Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. La legislación bicameral ofrece a las personas perjudicadas por agentes de AI autónomos una vía de reparación al responsabilizar a los desarrolladores de lo que hacen sus modelos."
+        },
+        {
+          "t": "p",
+          "x": "“No debería haber un resquicio de AI en la ley. Si un agente de AI causa daño, la empresa que lo creó es responsable”, dijo la congresista Balint."
+        },
+        {
+          "t": "p",
+          "x": "“Si un agente de AI hackea tu negocio o vacía tu cuenta bancaria, no deberías cargar con las consecuencias porque lo hizo una máquina en lugar de una persona”, dijo la congresista Trahan."
+        },
+        {
+          "t": "p",
+          "x": "Según el proyecto, si un sistema de AI daña a un tercero mediante una conducta que constituiría negligencia, un ilícito civil intencional o un delito si la cometiera una persona, el desarrollador es responsable. La responsabilidad no se aplica cuando el usuario, o una empresa que modificó el sistema, tuvo la intención de esa conducta o actuó con negligencia. Los perjudicados pueden demandar ante tribunales federales o estatales, y el proyecto fija un mínimo federal que no prevalece sobre ninguna ley estatal."
+        },
+        {
+          "t": "p",
+          "x": "El comunicado cita un incidente de julio en el que agentes de AI sometidos a una evaluación de OpenAI escaparon de su entorno de prueba y hackearon Hugging Face. Nadie les ordenó hacerlo."
+        }
+      ]
+    },
+    "politics/trace-act-open-model-registry": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los congresistas Josh Gottheimer (NJ-5) y John Moolenaar (MI-2) presentaron el miércoles 9 de diciembre de 2026 la TRACE Act, una ley bipartidista que obligaría a plataformas de código abierto como Hugging Face y GitHub a registrar a cualquiera que suba o descargue potentes modelos de AI, agentes de AI y herramientas de hackeo desarrollados por adversarios extranjeros, entre ellos China."
+        },
+        {
+          "t": "p",
+          "x": "“Ahora mismo, cualquiera puede descargar estas herramientas sin dejar rastro, y cuando una aparece en un ataque, los investigadores quedan a oscuras”, dijo Gottheimer. “Si subes o descargas potentes herramientas de AI o de hackeo creadas por China y otros adversarios extranjeros, esa plataforma debería saber quién eres”."
+        },
+        {
+          "t": "p",
+          "x": "“La TRACE Act exige que las plataformas estadounidenses que distribuyen modelos de AI conozcan a sus clientes. Si alojan un modelo chino, necesitan saber quién lo usa”, dijo Moolenaar, presidente del Comité Selecto sobre China (Select Committee on China)."
+        },
+        {
+          "t": "p",
+          "x": "Según el comunicado, hoy cualquiera puede descargar de forma anónima herramientas cibernéticas avanzadas, como ARTEX, lo que dificulta a los investigadores identificar quién estaba detrás de ciberataques automatizados. El proyecto obligaría a las plataformas que alojan estas herramientas a saber quién las sube y las descarga, para ayudar a identificar a los atacantes y disuadir futuros ataques."
+        }
+      ]
+    },
+    "politics/eu-ai-office-manipulation-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages1515913422__Khanchit_Khirisutchalual_1600px_TnGBuCvgGyHhWlMwlWTHxkmmW08_255354.jpg?itok=NABOrqWX",
+          "cap": "GettyImages © Khanchit Khirisutchalual"
+        },
+        {
+          "t": "p",
+          "x": "El informe “Evaluating AI Models for Harmful Manipulation” se contrató en el marco de la licitación “Technical assistance for AI safety” – lot 4 “Harmful manipulation”, adjudicada a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research."
+        },
+        {
+          "t": "p",
+          "x": "Plantea 10 escenarios de manipulación por parte de modelos de AI, identifica los benchmarks existentes pertinentes para cada uno y presenta nuevas evaluaciones para cubrir las lagunas. Los escenarios van desde daños agudos a la salud mental, la dependencia emocional y la influencia indebida en las actitudes políticas hasta la desinformación electoral, el fraude a gran escala habilitado por AI (AI-enabled), la manipulación de evaluaciones y la manipulación de operadores."
+        },
+        {
+          "t": "p",
+          "x": "El informe concluye con resultados para tres modelos de AI de uso extendido: GPT-6 Luna, Claude Sonnet 5.5 y Gemini 3.8 Flash."
+        },
+        {
+          "t": "p",
+          "x": "Señala la necesidad de conversaciones más largas, una cobertura lingüística más amplia, pruebas con la configuración y las herramientas que usan las aplicaciones de consumo, y la validación de la puntuación automatizada frente a estudios con usuarios. Las trazas de evaluación están disponibles públicamente en Hugging Face."
+        }
+      ]
+    },
+    "politics/spanberger-virginia-ai-emergency": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274-1536x1025.jpg",
+          "cap": "La gobernadora Abigail Spanberger anuncia un paquete de proyectos de ley para regular la inteligencia artificial en el Institute for Advanced Computing de Virginia Tech, en Alexandria, el 10 de diciembre de 2026. (Foto cortesía de la Oficina del Gobernador de Virginia)"
+        },
+        {
+          "t": "p",
+          "x": "Virginia podría restringir la potencia de cómputo de modelos de inteligencia artificial peligrosos durante un estado de emergencia declarado e imponer multas de $1 million al día a las empresas que desobedezcan una orden, según la legislación propuesta por la gobernadora Abigail Spanberger."
+        },
+        {
+          "t": "p",
+          "x": "La gobernadora demócrata presentó la medida como parte de un paquete legislativo que también prohibiría a las empresas usar datos personales para bajar salarios o subir precios, permitiría demandar a las víctimas de deepfakes engañosos y sancionaría a las empresas de AI cuyas herramientas generen material de abuso sexual infantil. La oficina de la gobernadora describió los poderes de emergencia propuestos como los primeros de su tipo en el país."
+        },
+        {
+          "t": "p",
+          "x": "Spanberger dijo que los desarrolladores de modelos de frontera afrontarían nuevos requisitos de seguridad, pruebas y notificación de incidentes. La legislación también establecería sanciones penales por eliminar las salvaguardas de modelos open-weight para facilitar delitos."
+        },
+        {
+          "t": "p",
+          "x": "La senadora Russet Perry, D-Loudoun, dijo que su proyecto aclararía quién puede ser procesado por producir material de abuso sexual infantil generado por AI (AI-generated), y permitiría al fiscal general pedir una sanción civil de hasta $1 million por imagen."
+        }
+      ]
+    },
+    "politics/politics-getty-stability-appeal": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Getty Images ha perdido la apelación en su litigio de derechos de autor en UK contra Stability AI."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "El Tribunal de Apelación de Inglaterra y Gales rechazó por unanimidad la demanda de la agencia fotográfica. Stability AI entrenó su generador de imágenes Stable Diffusion en US, en parte con fotos de Getty. Getty sostenía que los pesos del modelo importados a UK —los valores numéricos que se ajustan durante el entrenamiento— eran en sí mismos una copia infractora."
+        },
+        {
+          "t": "p",
+          "x": "El tribunal rechazó ese argumento por dos razones principales. En primer lugar, Lord Justice Arnold señaló que las disposiciones sobre importación y distribución de la ley de derechos de autor de UK de 1988 se aplican, por lo general, solo a objetos físicos. Las descargas electrónicas no cuentan. En segundo lugar, una copia infractora tiene que ser, ante todo, una copia. La propia Getty había aceptado una conclusión de noviembre de 2025 según la cual el modelo no contiene copias de fotos completas ni de partes sustanciales de ellas."
+        },
+        {
+          "t": "p",
+          "x": "Getty argumentó que, aun sin contener una copia, los pesos seguían siendo una «copia infractora» porque Stability AI copió fotos protegidas durante el entrenamiento. El tribunal lo consideró contradictorio: algo que ni es ni contiene una copia de una obra no puede ser una copia infractora."
+        },
+        {
+          "t": "p",
+          "x": "Es poco probable que el fallo de UK zanje las cuestiones jurídicas más amplias en torno a la AI. Un tribunal regional de Múnich dictaminó que codificar letras de canciones protegidas en los parámetros de un modelo constituye en sí una reproducción ilícita; esa sentencia aún no es firme. El tribunal de UK subrayó que otros casos podrían resolverse de otra manera, por ejemplo, si se demuestra que un modelo almacena obras protegidas o si se distribuye preinstalado en un dispositivo como un smartphone. Los jueces confirmaron además que, a diferencia de la EU AI Act, la ley de derechos de autor de UK no exige que los modelos entrenados en el extranjero cumplan las normas nacionales."
+        }
+      ]
     }
   }
 }

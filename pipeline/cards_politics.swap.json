@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "section": "politics",
+  "cards": [
+    {
+      "id": "delhi-hc-judge-ai-prompt-order",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Delhi High Court probes\nsuspected AI text in order",
+      "body": "The Delhi High Court stayed a trial and sought a judge's sealed comments over an unfinished placeholder in his order.",
+      "mini_headline": "Delhi HC probes suspected AI text",
+      "tool": "Politics",
+      "source": "Bar & Bench",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+          },
+          {
+            "t": "p",
+            "x": "The Delhi High Court has sought an explanation from an additional sessions judge (ASJ) whose order appeared to have been aided by artificial intelligence (AI)."
+          },
+          {
+            "t": "p",
+            "x": "Justice Girish Kathpalia noted that the judge’s order contained an unfinished text, “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. The Court observed, “Either some software has dictated the impugned order or it is the stenographer, who wrote the order. Clear picture can emerge only after obtaining comments from the concerned Additional Sessions Judge.”"
+          },
+          {
+            "t": "p",
+            "x": "It directed the trial court judge to submit his comments in a sealed cover in a week. The High Court also stayed the proceedings before the trial court till further orders and listed the matter for hearing on January 20, 2027."
+          },
+          {
+            "t": "img",
+            "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+            "cap": "Justice Girish Kathpalia"
+          },
+          {
+            "t": "p",
+            "x": "Justice Kathpalia was hearing a man’s challenge to the trial court order of November 17, which rejected his application for discharge under Section 250 of the BNSS. The petitioner’s counsel pointed out paragraph 8 containing the unfinished text; Khan argued the placeholder indicated the order had been generated using AI and that the judicial function of deliberation had not been exercised. The State's counsel was also unable to support the order in view of the apparent anomaly."
+          }
+        ]
+      }
+    }
+  ]
+}

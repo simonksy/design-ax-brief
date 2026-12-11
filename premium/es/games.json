@@ -14997,6 +14997,151 @@
           "x": "Nintendo no ha revelado ni comentado oficialmente esta tecnología \"NDSR\"."
         }
       ]
+    },
+    "games/petit-planet-hanbok-npc": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
+          "cap": "Juego de simulación de vida planetaria ‘Petit Planet’ © HoYoverse"
+        },
+        {
+          "t": "p",
+          "x": "El nuevo título de HoYoverse, 'Petit Planet', ha desatado una polémica por apropiación cultural después de que un personaje de IA del juego se refiriera al Hanbok como “ropa tradicional china”. HoYoverse declaró el 7 de diciembre que cree que se produjo un error mientras la IA interpretaba el significado de las preguntas de los usuarios y que ya trabaja en mejoras."
+        },
+        {
+          "t": "p",
+          "x": "Cuando un jugador preguntó al personaje de IA 'Nalo' “¿Qué es el Hanbok?”, Nalo respondió “He oído hablar de él” y luego añadió: “Ah, es ropa tradicional china, ¿verdad?”. Las capturas de pantalla se difundieron rápidamente en las comunidades de videojuegos del país."
+        },
+        {
+          "t": "p",
+          "x": "HoYoverse afirmó: “Se presume que este problema se debió a un error de la IA al interpretar el significado lingüístico de la pregunta del usuario, y estamos investigando a fondo la causa concreta”. Añadió que sigue trabajando en el entrenamiento multilingüe y en mejoras de la función de chat con IA."
+        },
+        {
+          "t": "p",
+          "x": "'Petit Planet' es un juego de simulación de vida que HoYoverse lanzó a nivel mundial el 4 de diciembre en PC, iOS y Android. Según HoYoverse, los prerregistros globales superaron los 10 millones de jugadores."
+        },
+        {
+          "t": "p",
+          "x": "En 2020, 'Shining Nikki', de Papergames, cerró su servicio en Corea una semana después de su lanzamiento tras una polémica similar sobre el Hanbok."
+        }
+      ]
+    },
+    "games/dream-cubed-minecraft-worlds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de la New York University y del laboratorio japonés de IA Sakana AI han creado Dream-Cubed, descrito oficialmente como “un nuevo conjunto de datos a gran escala y una familia de modelos generativos para generar mundos de Minecraft con resolución de bloque”. Se ha entrenado con miles de millones de cubos y bloques procedentes tanto de mapas creados por jugadores (con permiso) como de mapas generados por procedimientos."
+        },
+        {
+          "t": "p",
+          "x": "El trabajo Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes se presentará como spotlight en NeurIPS2026, en Sídney, el 9 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores señalan que la IA generativa para entornos 3D interactivos ha recibido poca atención. Eligieron Minecraft porque es el videojuego más vendido de todos los tiempos y facilita los mods y mapas de los usuarios. Dream-Cubed puede crear nuevos paisajes, edificios y mapas de Minecraft de aspecto realista y totalmente editables y jugables, con ríos sinuosos, montañas nevadas, sistemas de cuevas y asentamientos estructurados."
+        },
+        {
+          "t": "p",
+          "x": "Se basa en la misma arquitectura transformer que sustenta la tecnología LLM, pero predice cubos en lugar de palabras. Sus resultados admiten inpainting, outpainting y generación condicionada por bloques definidos por el usuario como un subproducto gratuito del objetivo de entrenamiento."
+        },
+        {
+          "t": "p",
+          "x": "El trabajo también podría ofrecer a jugadores y modders herramientas mejores y más rápidas para crear sus propios mapas y mundos."
+        }
+      ]
+    },
+    "games/gta6-lucia-tga-speech": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Manni L. Perez, la actriz detrás de Lucia, la querida protagonista de GTA 6, acaba de ganar el premio a Best Performer en The Game Awards 2026 y, en lugar de dar un discurso genérico de agradecimiento a amigos y familia, aprovechó la ocasión para criticar sin mucha sutileza el papel de la IA en el desarrollo de juegos ante una audiencia mundial. Cosas de Lucia, ya se sabe."
+        },
+        {
+          "t": "p",
+          "x": "Al subir al escenario tras su victoria, Perez contó que en un principio tenía preparado “un discurso entero” que había escrito, pero que en el último momento decidió “improvisar... Perdón, Rockstar”, antes de lanzarse a una crítica apenas velada contra el lugar de la IA en el arte."
+        },
+        {
+          "t": "p",
+          "x": "“Ver en qué gran fenómeno cultural se ha convertido GTA. Creo de verdad que es una prueba de lo que ocurre cuando artistas de verdad, personas reales, creativos reales, se unen y colaboran en algo: no solo sistemas, no solo IA, sino personas”, dijo Perez."
+        },
+        {
+          "t": "p",
+          "x": "“Rockstar tiene más de 5,000 empleados con los que he podido trabajar, con los que he tenido el privilegio de trabajar, y he visto a estas personas trabajar sin descanso día tras día para que este juego saliera adelante. Ocho años. Así que quiero darles las gracias, porque ver su amor y su pasión por los videojuegos me hacía venir a trabajar cada día.”"
+        },
+        {
+          "t": "p",
+          "x": "En un año en el que una cantidad desproporcionada de las noticias que escribo trata sobre desarrolladores que adoptan en cierta medida la IA en el desarrollo de juegos, resulta muy refrescante oír a una actriz destacada de videojuegos dedicar tiempo a reivindicar la creatividad humana y rechazar implícitamente la IA como herramienta creativa. Sé que Jason estaría orgulloso."
+        }
+      ]
+    },
+    "games/jordan-studios-ai-value": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El equipo de Farah Abandah en Golden Lynx pidió a un agente de IA que redactara un documento de diseño de juego en minutos y luego pasó horas corrigiéndolo. Nour Khrais, fundador y CEO de Maysalward, paga unas 10 veces más por el trabajo rutinario que su estudio ahora delega en la IA. Aun así, ambos estudios siguen respaldando plenamente la tecnología, según dijeron en PGC Jordan en un panel titulado 'The Acceleration of AI: Staying Relevant When Everything Changes'."
+        },
+        {
+          "t": "p",
+          "x": "Abandah juzga cualquier herramienta por su retorno de la inversión. Su equipo descubrió que el valor no venía de comprar la suscripción más cara, sino de averiguar qué tareas podía asumir la IA."
+        },
+        {
+          "t": "video",
+          "yt": "crW2e7cfsrg"
+        },
+        {
+          "t": "p",
+          "x": "Maysalward decidió hace unos años trasladar el 25% de sus operaciones a la IA. El equipo creó sus propios agentes para control de calidad, corrección de errores y programación rutinaria. El diseño de juegos siguió en manos de personas. “Los tokens son dinero”, dijo Khrais. “Así que usa tus tokens de forma correcta”."
+        },
+        {
+          "t": "p",
+          "x": "“Primero hay que tener experiencia antes de diseñar el prompt adecuado”, dijo Abandah. “Si ahora mismo estoy usando una herramienta de IA, no creo que la vaya a usar mañana en absoluto”."
+        },
+        {
+          "t": "p",
+          "x": "Khrais exige a los desarrolladores independientes que buscan el apoyo de Maysalward que usen IA: “Necesito ver IA en su flujo de trabajo. Necesito ver prototipos hechos con IA”. Pero “un prototipo no es un juego”, dijo, y Abandah añadió: “No hay manera de que pueda encargar a una IA el desarrollo de un juego completo”."
+        }
+      ]
+    },
+    "games/unreal-5-9-canvas-release": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmx7o9c459ub908oh20w1ilyz"
+        },
+        {
+          "t": "p",
+          "x": "Unreal Engine 5.9 lleva una parte mayor de tu flujo de trabajo al editor. Automatiza más tareas con el scripting ampliado de Python, trabaja con tu agente de AI preferido a través de Unreal Assistant y Unreal MCP, y genera recursos junto al contenido y las referencias de tu proyecto en Unreal Canvas."
+        },
+        {
+          "t": "p",
+          "x": "Unreal MCP (Experimental) ahora se inicia automáticamente con el editor y mantiene conectadas las sesiones de los agentes entre reinicios. Los agentes pueden ver capturas del viewport y usar conjuntos de herramientas ampliados para renderizar escenas, perfilar el rendimiento, depurar y probar la jugabilidad y construir niveles."
+        },
+        {
+          "t": "p",
+          "x": "Las nuevas funciones de Unreal Assistant, antes Epic Developer Assistant (EDA), permiten trabajar con Claude Code, Codex, Cursor u OpenCode directamente en Unreal Editor."
+        },
+        {
+          "t": "p",
+          "x": "Genera arte conceptual, imágenes, mallas 3D y vídeo directamente en el editor con Unreal Canvas (Experimental). Empieza con prompts de texto, imágenes de referencia o tus propias escenas, y conecta tus modelos de AI preferidos con tus propias claves de API."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo plugin experimental Guided Animation lleva la generación de animación AI-assisted a Sequencer, con NVIDIA Kimodo como primer generador de poses. Esta versión también incorpora la web como plataforma de destino, con WebAssembly y WebGPU."
+        }
+      ]
     }
   }
 }
