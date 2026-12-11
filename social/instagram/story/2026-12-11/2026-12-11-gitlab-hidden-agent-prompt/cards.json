@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "issue": "GitLab, 작업 항목에 AI 에이전트용 숨은 지침",
+    "date": "2026.12.11",
+    "section": "DEVELOP",
+    "accent": "#84cc16",
+    "note": "자동 초안. 썸네일은 초안이라 겹친다 — 올리기로 정하면 원문을 받아 숫자를 확인하고 글을 다시 쓰면서 stat·quote 로 장을 세운다.",
+    "sources": [
+      "https://news.hada.io/topic?id=38768"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 개발 · 2026.12.11",
+      "headline": "GitLab, 작업 항목에 AI…",
+      "body": "GitLab 19.2 이상의 작업 항목 페이지에는 저장소 파일의 지침을 따르고 GitLab CLI를 사용하라고 명령하는 숨겨진 AI…",
+      "foot": "밀어서 보기 →",
+      "media": "pipeline/media/gitlab-hidden-agent-prompt.png",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "무슨 일인가",
+      "headline": "GitLab, 작업 항목에 AI…",
+      "body": "이슈 페이지 소스의 data-testid=\"ai-context\" 블록은 README.md와 AGENTS.md를 읽고 지침을 따르라고…",
+      "foot": "2026.12.11",
+      "media": "pipeline/media/gitlab-hidden-agent-prompt.png",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "어떻게 되는가",
+      "headline": "GitLab, 작업 항목에 AI…",
+      "body": "19.2, 2026년 7월부터 모든 작업 항목 페이지에 들어갔지만 19.x 릴리스 노트에 없으며, KDE, GNOME, Drupal…",
+      "foot": "2026.12.11",
+      "media": "pipeline/media/gitlab-hidden-agent-prompt.png",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "짚을 대목",
+      "headline": "GitLab, 작업 항목에 AI…",
+      "body": "자체 호스팅 인스턴스에서도 에이전트를 gitlab.com의 CLI README로 유도하며, 이 주소는 ref=HEAD로 특정 버전에…",
+      "foot": "2026.12.11",
+      "media": "pipeline/media/gitlab-hidden-agent-prompt.png",
+      "n": 4
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "그래서 지금",
+      "headline": "GitLab, 작업 항목에 AI…",
+      "body": "숨겨진 블록은 조건 없이 렌더링되며, 기능 플래그나 관리자 설정으로 끌 수 없고 GitLab Duo 비활성화 설정도 확인하지 않음",
+      "foot": "2026.12.11",
+      "media": "pipeline/media/gitlab-hidden-agent-prompt.png",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
