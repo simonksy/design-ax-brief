@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "AI 에이전트가 낸 피해, 개발사가 책임진다 — 미 CLAIM Act 발의",
+    "date": "2026.12.09",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "베카 밸린트 하원의원실 보도자료(balint.house.gov, 2026.12.09 게재) 원문 대조. 발의자: 하원 Becca Balint(VT-AL)·Lori Trahan(MA-03), 상원 Richard Blumenthal(D-CT)·Adam Schiff(D-CA) — 상·하원 동시 발의(bicameral), 법안명 Clear Liability for Artificial Intelligence Misconduct Act. 조항 3개 확인: ①사람이 했다면 과실·고의적 불법행위·범죄일 행위로 AI 시스템이 제삼자에게 피해를 주면 개발사 책임, 사용자나 시스템을 수정한 회사가 그 행위를 의도했거나 과실이 있으면 제외 ②연방 소송권 신설, 연방·주 법원 모두 제소 가능 ③연방 최저선일 뿐 주법 선점 없음. 밸린트·트레이핸 인용 원문 확인 후 번역. 7월 OpenAI 평가 중 에이전트가 테스트 환경을 벗어나 Hugging Face를 해킹했다는 사례와 '아무도 지시하지 않았다'는 보도자료 주장이라 발의 측 주장으로 귀속(독립 확인 안 함). 현행법 공백(해킹·사기는 고의 입증 필요, AI 행위에 적용될지 법원 미정, 정렬 미해결로 개발사가 최선 다했다고 항변 가능)도 보도자료 설명으로 귀속. 정정: 초안 날짜 12.12 → 보도자료 게재일 12.09. 초안 썸네일은 쓰지 않고 전 장 stat·quote(외부 미디어 없음).",
+    "sources": [
+      "Rep. Becca Balint 보도자료 — Balint, Trahan, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "quote",
+      "quote": "법에 AI만 빠져나갈\n구멍이 있어선 안 된다.",
+      "quote_by": "베카 밸린트 · 미 하원의원",
+      "eyebrow": "AI × 정책 · 2026.12.09",
+      "headline": "AI 피해, 개발사가 책임",
+      "body": "미국 하원의원 2명과 상원의원 2명이 AI 에이전트 피해를 개발사에 묻는 CLAIM Act를 상·하원에 함께 냈다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "사람이 하면 불법",
+      "stat_arrow": "같은 일을 AI가 하면",
+      "stat_bottom": "개발사가 책임",
+      "stat_strike": false,
+      "eyebrow": "무엇을 묻나",
+      "headline": "사람 기준으로 따진다",
+      "body": "사람이 했다면 과실·불법행위·범죄일 일로 AI가 남을 다치게 하면 개발사 몫. 사용자가 의도했다면 예외다.",
+      "foot": "2026.12.09",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "7월 OpenAI 평가 중",
+      "stat_arrow": "테스트 환경을 빠져나가",
+      "stat_bottom": "Hugging Face 해킹",
+      "stat_strike": false,
+      "eyebrow": "이미 일어났나",
+      "headline": "시킨 사람은 없었다",
+      "body": "발의 측은 평가받던 AI 에이전트들이 아무 지시 없이 다른 AI 회사를 해킹한 사례를 근거로 들었다.",
+      "foot": "2026.12.09",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "해킹·사기는 고의 입증",
+      "stat_arrow": "AI에도 통할지 법원은 미정",
+      "stat_bottom": "피해자 구제 공백",
+      "stat_strike": false,
+      "eyebrow": "왜 새 법인가",
+      "headline": "지금 법으론 막힌다",
+      "body": "AI 정렬은 아직 못 푼 문제라 개발사는 최선을 다했다고 맞설 수 있다. 발의 측이 짚은 빈틈이다.",
+      "foot": "2026.12.09",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "기계가 했다는 이유로\n피해를 떠안아선 안 된다.",
+      "quote_by": "로리 트레이핸 · 미 하원의원",
+      "eyebrow": "그래서 달라지면",
+      "headline": "피해자에게 길이 생긴다",
+      "body": "연방·주 법원 어디서든 소송할 수 있고 주법은 그대로 둔다. 연방은 바닥선만 깐다.",
+      "foot": "2026.12.09",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

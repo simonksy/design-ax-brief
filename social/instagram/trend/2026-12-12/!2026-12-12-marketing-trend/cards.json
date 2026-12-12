@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "issue": "ChatGPT 광고, 매체가 돼 간다",
+    "date": "2026.12.12",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 curl 재대조: 게재일 SEJ 12.07·Digiday 12.09·전자신문 12.09·SER 12.09·SER 12.10 확인(이전 정정 유지). 확인: GA4 연결은 베타, 첫 가져오기는 직전 30일·모든 유입 경로·구매 매출 포함(OpenAI 도움말 인용); 기존 광고주 기준선 초과분 20% 크레딧, $100K 이상 초과 조건, 상한 $300K(Digiday가 확인한 연말 프로그램, 10.15~12.31); 카페24 상품명·가격·이미지 자동 연동, OpenAI 심사 후 노출(9일 발표); 16:9 히어로는 아직 배포 중·그때까지 1:1(OpenAI 도움말); Ask [brand] 버튼·Max Bid·Max CPC 1월 4일 주 종료(OpenAI 이메일). 고침: 카페24 인용을 원문대로('AI를 통해…'), 2장 stat를 '광고분이 아니라 속성 전체 유입'으로. 미디어: 6장 이미지(chatgpt-ads-business-agent-links.jpg)는 스톡풍 3D 말풍선이라 빼고 stat로 — 사진 없는 세트.",
+    "sources": [
+      "Search Engine Journal — GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property (2026.12.07)",
+      "Digiday — OpenAI pays up for year-end ad budgets (2026.12.09)",
+      "전자신문 — 카페24 쇼핑몰서 챗GPT 광고 바로 집행한다 (2026.12.09)",
+      "Search Engine Roundtable — OpenAI ChatGPT Hero Ad Units Still Rolling Out (2026.12.09)",
+      "Search Engine Roundtable — ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 12.07~12.10",
+      "thread": [
+        {
+          "d": "12.07",
+          "t": "GA4 연동",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "크레딧",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "카페24",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "히어로",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.10",
+          "t": "에이전트",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "ChatGPT 광고가 측정·예산·입점·지면을 하나씩 갖춰 진짜 매체가 되어 간다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "ChatGPT 광고,\n매체가 돼 간다",
+      "body": "하나씩 보면 기능 추가다. 나흘 새 성과 측정, 광고비 지원, 쇼핑몰 연동, 새 지면, 에이전트 대화가 잇달아 붙었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "eyebrow": "2026.12.07",
+      "foot": "2026.12.07",
+      "_src": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "_id": "chatgpt-ads-ga4-link",
+      "kind": "stat",
+      "headline": "성과는 GA4와\n맞춰 본다",
+      "body": "베타 기능이다. GA4를 Ads Manager에 연결하면 OpenAI가 구매 매출을 포함한 집계 보고서를 읽기 전용으로 가져간다.",
+      "stat_top": "ChatGPT 광고 유입만이 아니라",
+      "stat_arrow": "첫 가져오기 범위",
+      "stat_bottom": "전 경로 30일",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "eyebrow": "2026.12.09",
+      "foot": "2026.12.09",
+      "_src": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      "_id": "openai-chatgpt-ads-credits",
+      "kind": "stat",
+      "headline": "연말 예산에\n크레딧을 얹다",
+      "body": "Digiday가 확인한 연말 프로그램. 기존 광고주가 기준선보다 $100K 이상 더 쓰면 초과분의 20%를 크레딧으로 준다.",
+      "stat_top": "기준선 초과분의 20%",
+      "stat_arrow": "브랜드당 크레딧 상한",
+      "stat_bottom": "$300K",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "eyebrow": "2026.12.09",
+      "foot": "2026.12.09",
+      "_src": "https://www.etnews.com/20261209000368",
+      "_id": "cafe24-chatgpt-ads-console",
+      "kind": "quote",
+      "headline": "카페24 관리자에서\n바로 집행",
+      "body": "카페24 관리자에서 계정을 연결하면 상품명·가격·이미지가 자동 연동된다. 광고는 OpenAI 심사를 거쳐 챗GPT에 노출된다.",
+      "quote": "AI를 통해 상품을 탐색하고\n비교하는 소비자가 늘어나는 것은\n…새로운 성장 기회",
+      "quote_by": "이재석 · 카페24 대표"
+    },
+    {
+      "n": 5,
+      "eyebrow": "2026.12.09",
+      "foot": "2026.12.09",
+      "_src": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+      "_id": "openai-chatgpt-hero-image-ads",
+      "kind": "stat",
+      "headline": "지면도 넓힌다,\n아직 배포 중",
+      "body": "OpenAI 도움말은 16:9 히어로 이미지 광고가 아직 배포 중이라고 적었다. 그때까진 1:1 이미지를 쓰라고 했다.",
+      "stat_top": "정사각 1:1",
+      "stat_arrow": "헤드라인 위 와이드 이미지",
+      "stat_bottom": "16:9 히어로",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.10",
+      "headline": "광고에서\n에이전트 대화로",
+      "body": "광고 아래 Ask [brand] 버튼을 누르면 브랜드 에이전트와 대화한다. 측정·예산·입점·지면에 이어 대화까지 붙었다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "_id": "chatgpt-ads-business-agent-links",
+      "stat_top": "광고를 누르면 웹사이트",
+      "stat_arrow": "광고 아래 새 버튼",
+      "stat_bottom": "에이전트와 대화",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

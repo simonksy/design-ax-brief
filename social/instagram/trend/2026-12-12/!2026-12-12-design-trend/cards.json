@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "issue": "CAD 안으로 들어온 에이전트",
+    "date": "2026.12.12",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 4건 curl 대조(Architosh·OpenAI·Engineering.com·DEVELOP3D). 고침: 카드 날짜가 원문 게재일과 어긋나 있었다 — ARES 12.10→12.08, Mazda 12.10→12.09, Leo 12.11→12.10, HP 12.12→12.10, 타임라인도 12.08~12.10으로. 확인: Claude+ARES Commander 2027 MCP 서버로 치수 2D 도면→3D DWG 자전거 약 20분(Graebert 7개 예시 영상), Astra가 Mazda 지침 Codex 스킬로 Siemens NX에서 수십 차례 반복해 시뮬레이션상 흡수 에너지 거의 두 배·더 가볍고 최대 하중 같음, Leo Simulation(전통 FEA 솔버, Farid 'AI 시뮬레이션 아님')·Drawing 에이전트로 넷, HP G3a 한 대에서 Fusion·Nemotron 3.5 Bolt 74B·MCP 서버 시연(2D 스케치→3D). 미디어: Mazda 영상이 크래시캔이 아닌 공력(차체) 클립이라 OpenAI 원문의 크래시캔 Vimeo 클립(OpenAI 공식)으로 교체(src/), Leo 이미지는 engineering.com 로고가 박힌 썸네일이라 원문 속 Leo AI 제공 화면(src/)으로 교체. ARES 영상은 Graebert 공식 YouTube(@ARESCADsoftware), HP는 HP 제품 렌더.",
+    "sources": [
+      "Architosh — ARES CAD: Mind-Blowing DWG AI Workflows with ChatGPT, Claude and Gemini (2026.12.08)",
+      "OpenAI — How Mazda and OpenAI are rethinking automotive design with Astra (2026.12.09)",
+      "Engineering.com — Leo AI launches simulation and drawing agents (2026.12.10)",
+      "DEVELOP3D — HP expands AI workstation range and builds out MCP CAD skills with Fusion (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 디자인 · 12.08~12.10",
+      "thread": [
+        {
+          "d": "12.08",
+          "t": "DWG 편집",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.09",
+          "t": "크래시캔",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.10",
+          "t": "해석·도면",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.10",
+          "t": "로컬 MCP",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "CAD를 사람 대신 에이전트가 직접 돌리기 시작했다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "CAD 안으로\n들어온 에이전트",
+      "body": "하나씩 보면 회사마다 내놓은 데모다. 사흘 새 도면 편집, 충돌 해석, 장비까지 에이전트가 CAD를 직접 돌리는 쪽으로 모였다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.08",
+      "headline": "Claude가 DWG로\n자전거를 만들었다",
+      "body": "Graebert 시연에서 Claude가 ARES Commander 2027의 MCP 서버로 치수 도면을 3D DWG 자전거로 옮겼다. 약 20분.",
+      "foot": "2026.12.08",
+      "_src": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+      "_id": "graebert-ares-dwg-mcp",
+      "video": "pipeline/media/graebert-ares-dwg-mcp.mp4"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "에이전트가 찾은\n더 나은 크래시캔",
+      "body": "Astra가 Mazda 지침대로 Siemens NX에서 형상을 수십 번 고쳤다. 시뮬레이션상 흡수 에너지는 거의 두 배, 무게는 더 가볍다.",
+      "foot": "2026.12.09",
+      "_src": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "_id": "mazda-astra-crashcan",
+      "video": "src/mazda-astra-crashcan-openai.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "해석과 도면도\n에이전트에게",
+      "body": "Leo AI가 해석·도면 에이전트를 더했다. 해석은 AI 추정이 아니라 기존 FEA 솔버를 에이전트가 직접 돌린다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+      "_id": "leoai-simulation-drawing-agents",
+      "media": "src/leoai-simulation-agent.png"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "CAD·LLM·MCP를\n한 대에서",
+      "body": "HP가 G3a 한 대에서 Fusion·로컬 LLM·MCP 서버를 같이 돌려 2D 스케치를 3D로 바꿨다. 에이전트가 책상 위까지 왔다.",
+      "foot": "2026.12.10",
+      "_src": "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/",
+      "_id": "hp-zbook-fusion-mcp",
+      "media": "pipeline/media/hp-zbook-fusion-mcp.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
