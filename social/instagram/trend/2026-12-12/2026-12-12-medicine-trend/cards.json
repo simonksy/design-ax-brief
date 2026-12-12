@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "의료 AI, 심판이 여럿 생겼다",
+    "date": "2026.12.12",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(STAT 12.07→12.03, Healthcare Dive 12.08→12.07, FSMB 발표 12.08(Endpoints 12.09·HDM 대조), FDA 연방관보 12.09). STAT은 유료라 무료 공개분(스크라이브·청구 도구가 도입 견인)만 씀. 일리노이 AI 치료 금지·워싱턴 3시간 고지·Hartley 인용, FSMB 초안(처방 갱신·치료 선택, 등록제, 의견 2027.02.03 마감), FDA 21 CFR 880.6316·Prenosis 2024.04.02 De Novo·510(k)·보조용 확인. FSMB 사진은 로고 박힌 스톡이라 stat로, 주 규칙 카드는 quote로 바꿔 사진은 1장만.",
+    "sources": [
+      "STAT — Hospital use of generative AI explodes, data show (2026.12.03)",
+      "Healthcare Dive — States are writing their own playbook as federal health AI rules remain murky (2026.12.07)",
+      "Endpoints News — State medical board group proposes framework for overseeing clinical AI (2026.12.09)",
+      "Federal Register (FDA) — Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 12.03~12.09",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "병원 도입",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.07",
+          "t": "주 규칙",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.08",
+          "t": "면허 기구",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "FDA 분류",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "병원 AI가 늘자 주·면허 기구·FDA가 일주일 새 각자 감독 선을 그었다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "의료 AI,\n심판이 여럿 생겼다",
+      "body": "한 건씩 보면 주 법 하나, 초안 하나다. 이어 보면 병원 AI가 늘자 주·면허 기구·FDA가 일주일 새 각자 선을 그었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "병원 생성형 AI\n사용 폭증",
+      "body": "STAT 데이터로 본 병원의 생성형 AI 도입은 폭발적이다. 끌어올린 건 진료 기록 스크라이브와 청구 도구다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "_id": "stat-hospital-genai-adoption",
+      "media": "pipeline/media/stat-hospital-genai-adoption.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.07",
+      "headline": "연방이 머뭇대자\n주가 먼저",
+      "body": "일리노이는 AI 치료를 금지했고, 워싱턴은 챗봇이 사람이 아님을 대화 시작과 3시간마다 알리게 한다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "_id": "state-health-ai-rules-patchwork",
+      "quote": "AI에선 주가 연방보다\n빨리 움직이고 있습니다.\n규제 방식도 제각각이죠",
+      "quote_by": "Ali Hartley · SimplePractice 최고법무책임자"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "면허 기구, AI도\n의사처럼 감독",
+      "body": "FSMB 초안은 스스로 처방을 갱신하거나 치료를 고르는 AI에 검증·감독·등록을 요구한다. 의견은 2027년 2월 3일까지.",
+      "foot": "2026.12.08",
+      "_src": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+      "_id": "fsmb-clinical-ai-framework",
+      "stat_top": "처방 갱신·치료 선택",
+      "stat_arrow": "사람 검토 없이 하는 AI는",
+      "stat_bottom": "등록제로",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "FDA, 패혈증 AI에\n510(k) 길",
+      "body": "2024년 Prenosis 허가를 규정으로 옮겨 12월 9일 시행했다. 보조용으로만 쓰는 특별 통제 대상, 클래스 II다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "_id": "fda-sepsis-ai-classii",
+      "stat_top": "De Novo 개별 심사",
+      "stat_arrow": "21 CFR 880.6316 시행",
+      "stat_bottom": "510(k) 경로",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

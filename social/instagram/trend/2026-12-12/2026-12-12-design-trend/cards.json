@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "issue": "CAD 안으로 들어온 에이전트",
+    "date": "2026.12.12",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 4건 대조: ARES 20분 자전거 3D DWG(MCP 서버·Claude), Astra 크래시캔 시뮬레이션상 흡수 에너지 거의 두 배·더 가벼움, Leo Simulation(FEA)·Drawing 에이전트로 넷, HP G3a에서 Fusion·Nemotron LLM·MCP 서버 동시 시연 확인. 원문 게재일 12.08·12.09·12.10·12.10, 눈썹은 카드 날짜.",
+    "sources": [
+      "Architosh — ARES CAD: Mind-Blowing DWG AI Workflows with ChatGPT, Claude and Gemini (2026.12.08)",
+      "OpenAI — How Mazda and OpenAI are rethinking automotive design with Astra (2026.12.09)",
+      "Engineering.com — Leo AI launches simulation and drawing agents (2026.12.10)",
+      "DEVELOP3D — HP expands AI workstation range and builds out MCP CAD skills with Fusion (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 디자인 · 12.10~12.12",
+      "thread": [
+        {
+          "d": "12.10",
+          "t": "DWG 편집",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.10",
+          "t": "크래시캔",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.11",
+          "t": "해석·도면",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.12",
+          "t": "로컬 MCP",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "CAD 작업을 AI 에이전트가 직접 맡기 시작했다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "CAD 안으로\n들어온 에이전트",
+      "body": "한 건씩 보면 각자의 데모다. 사흘 사이 도면·해석·장비까지, 에이전트가 CAD를 직접 돌리는 쪽으로 움직였다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "Claude가 DWG로\n자전거를 그렸다",
+      "body": "ARES Commander 2027의 MCP 서버로 Claude가 2D 도면을 3D DWG 모델로 바꿨다. 약 20분 걸렸다.",
+      "foot": "2026.12.10",
+      "_src": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+      "_id": "graebert-ares-dwg-mcp",
+      "video": "pipeline/media/graebert-ares-dwg-mcp.mp4"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "에이전트가 찾은\n더 나은 크래시캔",
+      "body": "OpenAI Astra가 수십 번 반복해, 시뮬레이션상 흡수 에너지가 거의 두 배이면서 더 가벼운 형상을 찾았다.",
+      "foot": "2026.12.10",
+      "_src": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "_id": "mazda-astra-crashcan",
+      "video": "pipeline/media/mazda-astra-crashcan.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.11",
+      "headline": "해석과 도면도\n에이전트에게",
+      "body": "Leo AI가 FEA를 돌리는 Simulation Agent와 2D 도면을 그리는 Drawing Agent를 더했다.",
+      "foot": "2026.12.11",
+      "_src": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+      "_id": "leoai-simulation-drawing-agents",
+      "media": "pipeline/media/leoai-simulation-drawing-agents.png"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.12",
+      "headline": "CAD·LLM·MCP를\n한 대에서",
+      "body": "HP가 G3a 워크스테이션 한 대에서 Fusion, 로컬 LLM, MCP 서버를 함께 돌려 2D 스케치를 3D로 바꾸는 시연을 했다.",
+      "foot": "2026.12.12",
+      "_src": "https://develop3d.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills-with-fusion/",
+      "_id": "hp-zbook-fusion-mcp",
+      "media": "pipeline/media/hp-zbook-fusion-mcp.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

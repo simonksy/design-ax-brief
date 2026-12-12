@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "책의 AI 여부, 탐지기가 묻는다",
+    "date": "2026.12.12",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Livres Hebdo 12.03, TechCrunch 12.06, ActuaLitté 12.07, Defector 12.09). Lesage 인용·계약 AI 조항, Spero 'errors can happen'·혼합 글·Substack 연동, Pangram 53%·Le Cherche Midi 입장, 99%·NYT 고지 기대 확인. 사진은 5장(책 표지) 하나만 두고 나머지는 quote/stat.",
+    "sources": [
+      "Livres Hebdo — Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence (2026.12.03)",
+      "TechCrunch — Pangram CEO says we should 'not pretend' its AI detector is 'infallible' (2026.12.06)",
+      "ActuaLitté — Anne-Isabelle Tollet : soupçons d'IA et autres doutes sur son voyage en Corée du Nord (2026.12.07)",
+      "Defector — At What Point Should Tortured Sentences Raise A Book Reviewer's Eyebrows? (2026.12.09)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 책 · 12.03~12.09",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "작가 불안",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.06",
+          "t": "오류 인정",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.07",
+          "t": "53%",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.09",
+          "t": "99%",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "책의 AI 여부를 이제 탐지기 점수가 먼저 묻는다",
+      "eyebrow": "흐름 · 책",
+      "headline": "책의 AI 여부,\n탐지기가 묻는다",
+      "body": "한 건씩 보면 개별 스캔들이다. 엿새 사이 퀘벡·파리·뉴욕에서 Pangram 점수가 의혹의 출발점이 됐고, 회사는 오류를 인정했다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.12.03",
+      "headline": "퀘벡, 원고를\n서로 의심하다",
+      "body": "오렐리앵 사건 두 달 뒤 몬트리올 도서전. 출판계는 투명성을 요구하며 계약에 AI 조항을 넣기 시작했다.",
+      "foot": "2026.12.03",
+      "_src": "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec",
+      "_id": "orelien-quebec-transparence",
+      "quote": "편집자는 원고를 AI가\n썼는지 묻고, 작가는\nPangram에 돌려질까 걱정한다",
+      "quote_by": "Émilie Lesage · INRS 연구원"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.06",
+      "headline": "탐지기 회사도\n'틀릴 수 있다'",
+      "body": "Substack도 붙여 쓰는 AI 글 검사기 Pangram. CEO는 AI 초안을 사람이 고친 혼합 글은 아직 개선할 게 많다고 했다.",
+      "foot": "2026.12.06",
+      "_src": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "_id": "pangram-ceo-detector-caveat",
+      "stat_top": "무오류",
+      "stat_arrow": "Pangram CEO Max Spero",
+      "stat_bottom": "오류는 난다",
+      "stat_strike": true
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "르포 책에도\nPangram 53%",
+      "body": "Libération이 Tollet의 북한 마라톤 르포를 Pangram에 넣자 53%에 AI 흔적. 출판사는 문제없다는 입장이다.",
+      "foot": "2026.12.07",
+      "_src": "https://actualitte.com/article/135699/auteurs/anne-isabelle-tollet-soupcons-d-ia-et-autres-doutes-sur-son-voyage-en-coree-du-nord",
+      "_id": "tollet-pangram-coree",
+      "stat_top": "Pangram 판정",
+      "stat_arrow": "Tollet 책 본문 가운데",
+      "stat_bottom": "53% AI 의심",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "NYT 서평 데뷔작,\n99% AI",
+      "body": "HarperCollins 데뷔 소설, Defector가 돌려도 99% AI. NYT는 서평 원고의 AI 사용 고지를 출판사에 기대한다.",
+      "foot": "2026.12.09",
+      "_src": "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows",
+      "_id": "books-harpercollins-pangram-debut",
+      "media": "pipeline/media/books-harpercollins-pangram-debut.png"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

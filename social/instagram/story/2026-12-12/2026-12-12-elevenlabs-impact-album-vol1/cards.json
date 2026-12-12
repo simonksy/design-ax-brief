@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "issue": "ElevenLabs 앨범, AI-restored 음성",
+    "date": "2026.12.12",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "자동 초안. 썸네일은 초안이라 겹친다 — 올리기로 정하면 원문을 받아 숫자를 확인하고 글을 다시 쓰면서 stat·quote 로 장을 세운다.",
+    "sources": [
+      "https://elevenlabs.io/blog/impact-album"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 음악 · 2026.12.12",
+      "headline": "ElevenLabs 앨범…",
+      "body": "ElevenLabs가 오늘 새 앨범 “Impact Album, Volume 1”을 발표한다. 목소리를 잃었거나 처음부터 갖지 못한…",
+      "foot": "밀어서 보기 →",
+      "video": "pipeline/media/elevenlabs-impact-album-vol1.mp4",
+      "dur": 4,
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "무슨 일인가",
+      "headline": "ElevenLabs 앨범…",
+      "body": "University College London 언어치료사이자 ElevenLabs Impact Program 헬스케어 부문을 이끄는…",
+      "foot": "2026.12.12",
+      "video": "pipeline/media/elevenlabs-impact-album-vol1.mp4",
+      "start": 4,
+      "dur": 4,
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "어떻게 되는가",
+      "headline": "ElevenLabs 앨범…",
+      "body": "지난달 New York에서 열린 ElevenLabs Summit에서 팀은 Eleven v4가 말할 때만큼 표현력 있게 노래한다는 걸…",
+      "foot": "2026.12.12",
+      "video": "pipeline/media/elevenlabs-impact-album-vol1.mp4",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "짚을 대목",
+      "headline": "ElevenLabs 앨범…",
+      "body": "Darling은 이 앨범에 참여한 뮤지션 일곱 명 가운데 하나다. Abdi Omar, Greg Kellner, Felipe…",
+      "foot": "2026.12.12",
+      "video": "pipeline/media/elevenlabs-impact-album-vol1.mp4",
+      "n": 4
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "그래서 지금",
+      "headline": "ElevenLabs 앨범…",
+      "body": "목소리를 잃은 일곱 명의 Impact Album, Volume 1이 공개됐다.",
+      "foot": "2026.12.12",
+      "video": "pipeline/media/elevenlabs-impact-album-vol1.mp4",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
