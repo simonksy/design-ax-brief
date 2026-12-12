@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "영국 MHRA, AI 의료기기 '변경 미리 승인' 지침 초안",
+    "date": "2026.12.11",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "gov.uk 보도자료(MHRA, first_published_at 2026-12-11T10:01:47Z, Content API로 확인) 원문 대조. 확인: 사전 변경관리계획(PCCP) 지침 초안을 공개 의견 수렴에 부침, 인증 과정에서 승인기관(approved bodies)과 미리 합의, 업데이트를 하나하나 적는 대신 '변경 범위(envelope)'를 제안, 범위 밖 변경은 기존 규제 요건 적용, 의료 AI 규제 국가위원회 권고 44개를 정부가 모두 수용한 뒤 첫 이행·수용 두 달 만, 의견 마감 2027년 2월 12일(consultations/draft-guidance-on-predetermined-change-control-plans-pccps). Tallon·Frith 인용은 원문 번역. 정정: 초안 날짜 12.12 → 게재일 12.11. 초안의 'UK 규제기관 지침 초안에 따라 제조사는 변경을 미리 합의한다'는 확정된 것처럼 읽혀 '초안·제안'으로 고침. 초안 이미지(pipeline/media/mhra-pccp-ai-consultation.png = gov.uk 리드 이미지 PCCPs_gov.uk.png)는 DNA·회로 일반 일러스트로 스톡 이미지로 보이고 출처 표기가 없어 쓰지 않음 — 전 장 stat·quote(외부 미디어 없음).",
+    "sources": [
+      "GOV.UK (MHRA) — MHRA seeks views on software and AI medical devices improvements (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "업데이트마다 심사",
+      "stat_arrow": "MHRA 지침 초안",
+      "stat_bottom": "미리 합의한 범위 안",
+      "stat_strike": false,
+      "eyebrow": "AI × 의료 · 2026.12.11",
+      "headline": "AI 의료기기, 변경은 미리",
+      "body": "영국 의약품·의료제품규제청(MHRA)이 AI 의료기기 변경을 미리 합의하는 지침 초안을 내고 의견을 받는다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "업데이트 하나하나",
+      "stat_arrow": "PCCP로 바꾸면",
+      "stat_bottom": "바뀔 범위를 통째로",
+      "stat_strike": false,
+      "eyebrow": "무엇이 달라지나",
+      "headline": "건별 대신 범위로",
+      "body": "인증 때 승인기관과 변경 계획(PCCP)을 합의해 두면 업데이트마다 새 규제 절차를 밟지 않아도 된다.",
+      "foot": "2026.12.11",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "무엇을·어떻게 바꿀지",
+      "stat_arrow": "범위를 벗어나면",
+      "stat_bottom": "기존 절차 그대로",
+      "stat_strike": false,
+      "eyebrow": "안전장치는",
+      "headline": "선 밖은 기존 심사",
+      "body": "제조사는 바뀔 대목, 적용·평가 방법, 시험과 감시 계획을 먼저 적는다. 경계 밖 변경은 평소대로 심사받는다.",
+      "foot": "2026.12.11",
+      "n": 3
+    },
+    {
+      "kind": "quote",
+      "quote": "AI 의료기기는 빠르게 나아질 수 있다.\n계획된 변경은 분명한 경계 안에서 허용한다.",
+      "quote_by": "Lawrence Tallon · MHRA 최고경영자",
+      "eyebrow": "왜 지금인가",
+      "headline": "경계 안에서 빠르게",
+      "body": "의료 AI 규제 국가위원회 권고 44개를 정부가 모두 받아들인 지 두 달 만에 나온 첫 이행이다.",
+      "foot": "2026.12.11",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "혁신은 신뢰의 속도로\n받아들여질 것이다.",
+      "quote_by": "James Frith · 영국 보건혁신 담당 장관",
+      "eyebrow": "그래서 지금",
+      "headline": "의견은 2월 12일까지",
+      "body": "아직 초안이다. 제조사·임상의·연구자·환자 의견을 2027년 2월 12일까지 받아 최종안을 정한다.",
+      "foot": "2026.12.11",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
