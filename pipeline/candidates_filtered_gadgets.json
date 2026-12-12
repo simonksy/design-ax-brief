@@ -1,189 +1,45 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Matic is making a robot with arms",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "source": "The Verge",
+      "title": "This is the world's first computational AI camera – and other brands should learn a lot from it",
+      "url": "https://www.digitalcameraworld.com/tech/artificial-intelligence/this-is-the-worlds-first-computational-artificial-intelligence-camera-and-other-manufacturers-should-learn-a-lot-from-its-collaborative-skills",
+      "source": "Digital Camera World",
       "category": "gadgets",
-      "published_iso": "2026-12-11T20:46:00+00:00",
-      "excerpt": "Robot-vacuum maker Matic teased 'Droid', a child-sized two-armed home robot that inherits Matic's vision/navigation AI and adds manipulation to tidy toys and clutter; full reveal and new name promised for spring 2027.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200",
-      "note": "Consumer home robot; teaser, no price yet (spring 2027 reveal).",
-      "cluster": "c0"
+      "published_iso": "2026-12-12T07:15:00Z",
+      "excerpt": "The Caira pairs a small onboard computer with a Micro Four Thirds sensor and interchangeable lens mount, blending camera hardware with smartphone-style AI processing; DCW argues other camera makers should copy its approach. Feature/analysis, not a new launch.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/AZeNn2k3iPFqcSBC8adEJm-2000-80.jpg"
     },
     {
-      "title": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E",
-      "url": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
-      "source": "CNET",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "source": "Tom's Hardware",
       "category": "gadgets",
-      "published_iso": "2026-12-11T16:19:19-05:00",
-      "excerpt": "CNET on Matic's Droid teaser: an autonomous housekeeping robot with arms built on the company's home-mapping AI, positioned as the next step from its camera-guided robot vacuum.",
-      "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/Matic-droid-close-up-crop.png",
-      "note": "Same story as Verge Matic item; alternate outlet.",
-      "cluster": "c0"
+      "published_iso": "2026-12-12T12:35:00Z",
+      "excerpt": "Researcher Xusheng Li used an AI agent to break HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitor models, including Samsung and LG; revoking the keys could cut off owners of those displays.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg"
     },
     {
-      "title": "After outcry, Chamberlain decides it doesn't own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge",
+      "title": "OpenAI's first gadget skips its big reveal this year, with no explanation offered",
+      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
+      "source": "Digital Trends",
       "category": "gadgets",
-      "published_iso": "2026-12-11T09:07:13+00:00",
-      "excerpt": "After backlash, Chamberlain revised its myQ garage camera terms (effective Jan 6): it no longer claims ownership of customer video, and training its AI on videos of your home becomes opt-in.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-      "note": "New action (ToS reversal) on 12-06 Chamberlain myQ story.",
-      "history_match": {
-        "score": 0.318,
-        "date": "2026-12-06",
-        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "band": "related"
-      },
-      "cluster": "c2"
-    },
-    {
-      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
-      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
-      "source": "Engadget",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T16:56:07+00:00",
-      "excerpt": "Chamberlain's updated myQ terms state it does not own user data and that AI training on customer videos will be fully opt-in; Video AI Processing features (video search, event descriptions) can be turned off.",
-      "og_image": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
-      "note": "Same event as Verge Chamberlain item.",
-      "history_match": {
-        "score": 0.355,
-        "date": "2026-12-06",
-        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "band": "related"
-      },
-      "cluster": "c2"
-    },
-    {
-      "title": "Earbuds, Headphones, and Glasses Join the 'Silent Speech' Race",
-      "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753",
-      "source": "Gizmodo",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T16:50:00Z",
-      "excerpt": "A wave of AI wearables reads lip, jaw and tongue movement so users can talk to assistants without speaking: River's sensor-packed earbuds, Telepath's radio-wave glasses attachment, Tacit headphones and Subvocal glasses, with Apple's Q.AI buy in the background.",
-      "og_image": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-      "note": "Trend roundup; Tacit (12-02) and Subvocal (11-06) previously covered - River/Telepath are the new angle. Verified via WebFetch (curl Cloudflare-blocked).",
-      "history_match": {
-        "score": 0.278,
-        "date": "2026-12-02",
-        "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
-        "title": "Tacit Launches the World's First Platform for Silent Speech",
-        "band": "related"
-      }
-    },
-    {
-      "title": "카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용",
-      "url": "https://www.etnews.com/20261211000071",
-      "source": "etnews",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T10:01:20+09:00",
-      "excerpt": "Kakao open-sourced Kanana-2-o-1.3b, an on-device omni-modal model that understands text, images and speech, on Hugging Face with commercial use allowed.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.6a01e14db8b04f7594d18c3ccf8ff18f_P1.png",
-      "note": "Software-only (on-device model) - cap 0 unless curator wants Korean on-device AI."
-    },
-    {
-      "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
-      "url": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
-      "source": "GSMArena",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T10:36:02+01:00",
-      "excerpt": "A report says Xiaomi's 'Leeds' phone will be first to pair Qualcomm's Firewheel (CPN3050) AI coprocessor, with HBM-class co-packaged memory, alongside the Snapdragon 8 Elite Extreme Gen 6; a global version is in the works.",
-      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-qualcomm-ai-chip-rumor/-952x498w6/gsmarena_000.jpg",
-      "note": "Report/leak - rumor cap 0; Qualcomm coprocessor covered 12-05.",
-      "history_match": {
-        "score": 0.159,
-        "date": "2026-12-05",
-        "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
-        "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
-      "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
-      "source": "9to5Mac",
-      "category": "gadgets",
-      "published_iso": "2026-12-10T21:01:33+00:00",
-      "excerpt": "Grok Bot is now on Apple Watch, bringing voice calls with your bot to the wrist with live text transcripts, mute and end-call controls.",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?resize=1200,628",
-      "note": "Software-only (watch app).",
-      "history_match": {
-        "score": 0.184,
-        "date": "2026-11-14",
-        "url": "https://www.androidauthority.com/meta-muse-ai-wear-os-3733785/",
-        "title": "Your Wear OS watch can now run Meta’s Muse AI agent",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Upcoming Galaxy AI feature lets you recompose images to correct crooked angles",
-      "url": "https://www.sammobile.com/news/one-ui-9-5-galaxy-ai-feature-recompose-images-correct-crooked-angles/",
-      "source": "SamMobile",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T12:29:26+00:00",
-      "excerpt": "Samsung's upcoming Galaxy AI Recompose feature for One UI 9.5 and the Galaxy S27 lets you fix crooked photo angles and shift perspective after the shot.",
-      "og_image": "https://www.sammobile.com/wp-content/uploads/2024/01/Galaxy-S24-Ultra-review-AI-photo-editing.jpg",
-      "note": "Software, upcoming.",
-      "history_match": {
-        "score": 0.241,
-        "date": "2026-11-28",
-        "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
-        "title": "Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Meta's Muse Charm is a little too cute",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T13:00:00+00:00",
-      "excerpt": "The Verge reviews Meta's $299 Muse Charm, the keychain-sized AI agent gadget ('heavy on the charm').",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "note": "Review = follow-up to 12-02 launch card.",
-      "history_match": {
-        "score": 0.385,
-        "date": "2026-12-02",
-        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-        "title": "Muse Charm launches this week, and it's going on sale today",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are coming to the smart home hub",
-      "url": "https://www.tomsguide.com/home/smart-home/apple-homeview-gets-a-major-update-chatgpt-claude-gemini-and-more-are-coming-to-the-smart-home-hub",
-      "source": "Tom's Guide",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T12:17:14Z",
-      "excerpt": "The HomeView 27.3 update brings third-party AI assistants (ChatGPT, Claude, Gemini and more) to Apple's smart home hub.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/ERDf4KdJbxmx5Cx9pvv8dH-2560-80.jpg",
-      "note": "Follow-up to 12-08 HomeView AI apps card; software.",
-      "history_match": {
-        "score": 0.371,
-        "date": "2026-12-08",
-        "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
-        "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
-        "band": "related"
-      }
+      "published_iso": "2026-12-11T18:14:22-08:00",
+      "excerpt": "OpenAI confirmed it won't show its first consumer AI device in 2026, and Sam Altman asked reporters not to write about leaks. Digital Trends rounds up what's known about the hardware.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C630&ssl=1"
     },
     {
       "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
-      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses/",
+      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
       "source": "9to5Google",
       "category": "gadgets",
       "published_iso": "2026-12-11T20:29:26+00:00",
-      "excerpt": "Rokid Color are upcoming AI smart glasses with dual color displays, Dolby Audio, a 4K camera and an included gesture ring.",
+      "excerpt": "Rokid is launching a Kickstarter for Rokid Color, AI glasses with color displays in both lenses, Dolby Audio, a 4K camera and a bundled gesture-control smart ring. This is a crowdfunding launch.",
       "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&resize=1200,628",
-      "note": "Smart glasses cap 0 today.",
       "history_match": {
-        "score": 0.219,
+        "score": 0.211,
         "date": "2026-11-27",
         "url": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
         "title": "Ray-Ban and Oakley Meta AI glasses are coming to SA",
@@ -191,16 +47,31 @@
       }
     },
     {
-      "title": "First look: Motorola is working on camera-equipped earbuds",
-      "url": "https://www.androidauthority.com/motorola-camera-equipped-earbuds-3745722/",
+      "title": "Qualcomm's dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+      "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
       "source": "Android Authority",
       "category": "gadgets",
-      "published_iso": "2026-12-11T16:44:56+00:00",
-      "excerpt": "A leaked render shows unannounced Motorola earbuds with built-in cameras; other reports tie the cameras to Moto's AI assistant.",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Motorola-Buds-Camera.jpg",
-      "note": "Leak - rumor cap 0.",
+      "published_iso": "2026-12-11T21:06:05+00:00",
+      "excerpt": "A report says Xiaomi will be first to pair Qualcomm's 'Firewheel' dedicated AI coprocessor with a flagship Snapdragon in a phone (codename Leeds) that will also be sold internationally. Unconfirmed report; GSMArena ran the same story.",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Xiaomi-18-Pro-Max-White-3-of-4.jpg",
       "history_match": {
-        "score": 0.239,
+        "score": 0.155,
+        "date": "2026-12-05",
+        "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
+        "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
+      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+      "source": "GSMArena",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T18:02:02+01:00",
+      "excerpt": "Leaked images show a Moto Buds Loop successor with a camera in each earbud, reportedly so Motorola's Qira AI assistant can see what's in front of the wearer. Leak; nothing official yet.",
+      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg",
+      "history_match": {
+        "score": 0.271,
         "date": "2026-12-01",
         "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
         "title": "Motorola confirms 21 phones that support Qira with Android 17",
@@ -208,71 +79,127 @@
       }
     },
     {
-      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else's too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "source": "TechCrunch",
+      "title": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and it weighs only 888g",
+      "url": "https://www.techradar.com/pro/colorful-launches-lightest-chinese-laptop-ever-with-12gb-ram-core-5-315-cpu-and-yes-it-weighs-only-888g-for-good-luck-of-course",
+      "source": "TechRadar",
       "category": "gadgets",
-      "published_iso": "2026-12-09T14:00:00+00:00",
-      "excerpt": "Hands-on with Amazon's Bee Eclipse, a credit-card-sized always-on AI recorder that clips to a phone and generates 'Grow' insights from the conversations it hears.",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-      "note": "Recorder wearable cap 0; hands-on.",
+      "published_iso": "2026-12-12T07:00:00Z",
+      "excerpt": "Colorful's Epoch Air 14 SE is an 888g laptop with a dedicated NPU for built-in AI features, priced at $759 and open for pre-order. AI coverage in the body is thin.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/WF6Un77A7aeg78umoSbrw6-1035-80.jpg"
+    },
+    {
+      "title": "We're in a Golden Age of Phone Photography but AI Still Looms",
+      "url": "https://www.cnet.com/tech/mobile/were-in-a-golden-age-of-phone-photography-but-ai-still-looms/",
+      "source": "CNET",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T08:00:17-05:00",
+      "excerpt": "CNET's camera tester looks back on every 2026 phone camera, from the iPhone 18 Pro to the Pixel 11 and S26 Ultra, and at how generative AI editing is changing what a phone photo means. Year-end feature.",
+      "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/iphone-18-pro-pixel-11-s26-ultra-lanxon-6.jpg"
+    },
+    {
+      "title": "Google is giving incoming calls a more personal touch with AI-generated Calling Cards and a dash of Nano Banana",
+      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
+      "source": "Digital Trends",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T11:51:46-08:00",
+      "excerpt": "Google is preparing an AI makeover for Calling Cards in its Phone app, using Nano Banana to turn photos into stylized caller cards. Software feature in development.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C630&ssl=1"
+    },
+    {
+      "title": "Gemini Live redesign now lets you talk and type in real time",
+      "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "source": "9to5Google",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T19:14:06+00:00",
+      "excerpt": "Along with a new model and icon, Google is rolling out a Gemini Live redesign in the Gemini app that lets users talk and type in the same live session. Software only.",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-live-4.jpg?quality=82&strip=all&resize=1200,628",
       "history_match": {
-        "score": 0.162,
-        "date": "2026-11-22",
-        "url": "https://gizmodo.com/rayneo-io-smart-glasses-review-2000829940",
-        "title": "RayNeo IO Review: Just so You Know, My Smart Glasses Are Listening",
+        "score": 0.309,
+        "date": "2026-12-03",
+        "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+        "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
         "band": "related"
       }
+    },
+    {
+      "title": "Exclusive: Expert RAW is getting filters, and you'll make them in Galaxy Enhance-X",
+      "url": "https://www.sammobile.com/news/expert-raw-getting-filters-make-them-in-enhance-x/",
+      "source": "SamMobile",
+      "category": "gadgets",
+      "published_iso": "2026-12-11T19:44:21+00:00",
+      "excerpt": "Samsung is building a feature that lets users create custom photo filters in Galaxy Enhance-X and apply them while shooting in Expert RAW on Galaxy phones. Software/camera feature exclusive.",
+      "og_image": "https://www.sammobile.com/wp-content/uploads/2026/11/Samsung-Expert-RAW.jpg",
+      "history_match": {
+        "score": 0.152,
+        "date": "2026-11-14",
+        "url": "https://www.sammobile.com/news/geminis-ai-task-automation-will-work-with-dozens-of-apps-on-galaxy-phones/",
+        "title": "Gemini's AI task automation will work with dozens of apps on Galaxy phones",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
+      "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test",
+      "source": "Tom's Guide",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T05:45:00Z",
+      "excerpt": "Tom's Guide tests Google's new Gemini Transcribe speech-to-text models, which handle up to eight hours of audio. Hands-on with a software model.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/gdMGMnkYBauwB6iWXTSBCi-2000-80.jpg",
+      "history_match": {
+        "score": 0.166,
+        "date": "2026-12-03",
+        "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+        "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+        "band": "related"
+      }
+    },
+    {
+      "title": "CarPlay now has two different Claude apps",
+      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
+      "source": "9to5Mac",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T15:27:06+00:00",
+      "excerpt": "Anthropic now has two iPhone apps that work with Apple CarPlay, now that Claude Duet for iPhone supports in-car use. In-car AI, software only.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&resize=1200,628",
+      "history_match": {
+        "score": 0.211,
+        "date": "2026-12-08",
+        "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+        "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
+        "band": "related"
+      }
+    },
+    {
+      "title": "New AI smart ring records conversations and offers subscription-free transcription",
+      "url": "https://www.notebookcheck.net/New-AI-smart-ring-records-conversations-and-offers-subscription-free-transcription.1475271.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-12-12T11:28:00+01:00",
+      "excerpt": "Bkwat's BK-R02A is a 4g titanium smart ring that records conversations and makes AI transcripts, summaries and translations with no subscription (about $332). This is a recorder-type wearable, which today's keywords cap at 0.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/teaser-with-logo.png"
+    },
+    {
+      "title": "Viture Cyberpunk: Edgerunners 2 XR glasses have 6DoF without the compute puck",
+      "url": "https://9to5google.com/2026/12/10/viture-cyberpunk-edgerunners-2-xr-glasses-have-6dof-without-the-compute-puck/",
+      "source": "9to5Google",
+      "category": "gadgets",
+      "published_iso": "2026-12-10T14:22:26+00:00",
+      "excerpt": "Viture's Luma Cyber Ultra Cyberpunk: Edgerunners 2 edition XR glasses get 6DoF tracking with no compute puck, thanks to cameras and an NPU built into the frames. Limited-edition XR hardware; AI is marginal.",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/viture-luma-cyber-ultra-official-render-hero.jpg?quality=82&strip=all&resize=1200,628"
     }
   ],
   "dedup": {
-    "dropped": 3,
-    "kept": 14,
+    "dropped": 1,
+    "kept": 15,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 11,
-    "same_story_pairs": [
-      [
-        "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-        "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
-        0.344
-      ],
-      [
-        "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-        "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
-        0.387
-      ]
-    ]
+    "review": 7,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "Google Home update fixes Nest 'Live View' issues, improves Nest Hub and Gemini for speakers",
-      "url": "https://9to5google.com/2026/11/11/google-home-update-nest-hub-gemini-cameras/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Blue Phone gives Google's Pixel 10 Pro an AI assistant that goes beyond Gemini",
-      "url": "https://www.androidauthority.com/blue-os-google-pixel-10-pro-3733835/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Google brings the Gemini app to Apple CarPlay",
-      "url": "https://www.engadget.com/2314093/google-brings-the-gemini-app-to-apple-carplay/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Gigabyte takes on Mac Studio with a tiny AI PC powered by Nvidia RTX Spark",
-      "url": "https://www.notebookcheck.net/Gigabyte-takes-on-Mac-Studio-with-a-tiny-AI-PC-powered-by-Nvidia-RTX-Spark.1447215.0.html"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Bizarre AI chip demo uses butter to highlight how new chip runs 40 degrees cooler than the competition",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/deepx-ai-chip-runs-so-cool-that-a-butter-heatsink-doesnt-melt-the-dx-m1-processor-impresses-in-a-bizarre-new-dairy-based-benchmark"
-    },
     {
       "date": "2026-11-13",
       "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
@@ -967,6 +894,31 @@
       "date": "2026-12-11",
       "title": "Nintendo's own AI upscaler has gone unnoticed since the Switch 2 launch",
       "url": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
+      "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Earbuds, Headphones, and Glasses Join the 'Silent Speech' Race",
+      "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else's too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
+      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
     }
   ]
 }

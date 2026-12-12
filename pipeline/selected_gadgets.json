@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "gadgets",
   "items": [
     {
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "title": "Matic is making a robot with arms",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "source": "The Verge",
-      "published_iso": "2026-12-11T20:46:00+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200",
-      "excerpt": "Robot-vacuum maker Matic teased 'Droid', a child-sized two-armed home robot that inherits Matic's vision/navigation AI and adds manipulation to tidy toys and clutter; full reveal and new name promised for spring 2027.",
-      "rationale": "Matic's two-armed home robot extends the vision and navigation AI from its vacuum to picking up clutter, so a consumer floor robot is moving into manipulation. The Verge is the stronger of the two outlets in the cluster."
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-12T12:35:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+      "excerpt": "Researcher Xusheng Li used an AI agent to break HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitor models, including Samsung and LG; revoking the keys could cut off owners of those displays.",
+      "rationale": "An AI agent pulled HDCP 2.x keys out of public monitor firmware, which exposes 303 Samsung and LG display models. Revoking those keys could leave owners with dead displays, so this is a concrete hardware-security consequence of AI-driven reverse engineering."
     },
     {
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
-      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
-      "source": "Engadget",
-      "published_iso": "2026-12-11T16:56:07+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
-      "excerpt": "Chamberlain's updated myQ terms state it does not own user data and that AI training on customer videos will be fully opt-in; Video AI Processing features (video search, event descriptions) can be turned off.",
-      "rationale": "Chamberlain has issued revised myQ terms (effective Jan 6) that drop its claim to own customer video and make AI training opt-in. That is a new concrete action on the 12-06 story. I used Engadget for outlet spread; it also covers the opt-out for the Video AI features."
+      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
+      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "source": "9to5Google",
+      "published_iso": "2026-12-11T20:29:26+00:00",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&resize=1200,628",
+      "excerpt": "Rokid is launching a Kickstarter for Rokid Color, AI glasses with color displays in both lenses, Dolby Audio, a 4K camera and a bundled gesture-control smart ring. This is a crowdfunding launch.",
+      "rationale": "A new product launch: AI glasses with color displays in both lenses and a bundled gesture ring. That is a different display-and-input approach from the Meta, Samsung and Xiaomi glasses already carded."
     },
     {
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "title": "Earbuds, Headphones, and Glasses Join the 'Silent Speech' Race",
-      "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753",
-      "source": "Gizmodo",
-      "published_iso": "2026-12-11T16:50:00Z",
-      "og_image": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-      "excerpt": "A wave of AI wearables reads lip, jaw and tongue movement so users can talk to assistants without speaking: River's sensor-packed earbuds, Telepath's radio-wave glasses attachment, Tacit headphones and Subvocal glasses, with Apple's Q.AI buy in the background.",
-      "rationale": "Silent-speech interfaces are becoming a hardware category: River's earbuds and Telepath's glasses attachment are new entrants, joining the previously covered Tacit and Subvocal. It points to a new way to talk to AI assistants without speaking."
+      "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
+      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+      "source": "GSMArena",
+      "published_iso": "2026-12-12T18:02:02+01:00",
+      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg",
+      "excerpt": "Leaked images show a Moto Buds Loop successor with a camera in each earbud, reportedly so Motorola's Qira AI assistant can see what's in front of the wearer. Leak; nothing official yet.",
+      "rationale": "Leaked images show earbuds with a camera in each bud so the Qira assistant can see what the wearer sees. That is a new form factor for camera-based AI (glasses-style vision without glasses). The story is a leak, and the copy should say so."
     },
     {
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else's too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "source": "TechCrunch",
-      "published_iso": "2026-12-09T14:00:00+00:00",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-      "excerpt": "Hands-on with Amazon's Bee Eclipse, a credit-card-sized always-on AI recorder that clips to a phone and generates 'Grow' insights from the conversations it hears.",
-      "rationale": "A first hands-on with Amazon's Bee Eclipse always-on AI recorder, which raises the bystander-privacy problem of ambient AI wearables. It is a different product from the 12-11 Panay 2027 roadmap card."
+      "title": "OpenAI's first gadget skips its big reveal this year, with no explanation offered",
+      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-11T18:14:22-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "OpenAI confirmed it won't show its first consumer AI device in 2026, and Sam Altman asked reporters not to write about leaks. Digital Trends rounds up what's known about the hardware.",
+      "rationale": "OpenAI has now confirmed that its first consumer device will not be shown in 2026. That changes the timeline for the most-watched AI gadget, and it is new on-record information beyond the 11-20 production-order report."
     },
     {
       "tool": "Gadgets",
       "accent": "#eb367f",
       "motif": "headset",
-      "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
-      "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
-      "source": "9to5Mac",
-      "published_iso": "2026-12-10T21:01:33+00:00",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?resize=1200,628",
-      "excerpt": "Grok Bot is now on Apple Watch, bringing voice calls with your bot to the wrist with live text transcripts, mute and end-call controls.",
-      "rationale": "A shipping release: Grok Bot now runs on Apple Watch as a voice-call assistant with live transcripts. It adds a smartwatch form factor to a lineup that would otherwise be all home and audio devices."
+      "title": "Google is giving incoming calls a more personal touch with AI-generated Calling Cards and a dash of Nano Banana",
+      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-12T11:51:46-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "Google is preparing an AI makeover for Calling Cards in its Phone app, using Nano Banana to turn photos into stylized caller cards. Software feature in development.",
+      "rationale": "Nano Banana image generation is coming to the Phone app's Calling Cards, which puts generative imagery into a core phone surface. It also adds a phone-software angle to a set that is otherwise wearables and hardware."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser": {
+      "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models": {
         "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home/",
+        "nearest": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control",
         "new_action": ""
       },
-      "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/": {
+      "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/": {
+        "verdict": "new",
+        "nearest": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
+        "new_action": ""
+      },
+      "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php": {
+        "verdict": "new",
+        "nearest": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
+        "new_action": ""
+      },
+      "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/": {
         "verdict": "follow-up",
-        "nearest": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "new_action": "Chamberlain issued revised myQ terms of service (Dec 10 revision, effective Jan 6) that no longer claim ownership of customer data and make AI training on home videos opt-in. This reverses the 12-06 license grab."
+        "nearest": "https://www.digitaltrends.com/phones/openai-smartphone-foxconn-assembly-report/",
+        "new_action": "OpenAI officially confirmed that it will not unveil its first consumer AI device in 2026. This is a new on-record timeline statement, beyond the 11-20 report of a Foxconn production order and the 12-01 Apple counterclaim."
       },
-      "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753": {
+      "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/": {
         "verdict": "new",
-        "nearest": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
-        "new_action": ""
-      },
-      "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": {
-        "verdict": "new",
-        "nearest": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-        "new_action": ""
-      },
-      "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/": {
-        "verdict": "new",
-        "nearest": "https://www.androidauthority.com/meta-muse-ai-wear-os-3733785/",
+        "nearest": "https://9to5google.com/2026/11/21/gemini-camera-redesign/",
         "new_action": ""
       }
     },
-    "note": "Cluster c0 (Matic Droid): kept The Verge #1 and dropped #2 CNET as the same story. Cluster c2 (Chamberlain backtrack): kept Engadget #4 as a follow-up with a new ToS action and dropped #3 The Verge as the same event; Engadget also spreads the outlets. Dropped as repeats or follow-ups without a new release: #10 Verge Muse Charm review (review of the 12-02 launch card) and #11 Tom's Guide HomeView (the third-party AI apps were already carded 12-08; the brief rates it low). Not picked, low value: #6 etnews Kakao Kanana on-device model (software-only model release, closer to develop), #7 GSMArena Xiaomi/Qualcomm Firewheel (rumor; the coprocessor was carded 12-05), #9 SamMobile Galaxy Recompose (unreleased; likely within the 11-28 '30+ S27 Galaxy AI features' teardown card), #12 9to5Google Rokid Color (smart glasses saturated in recent days; the brief rates it low), #13 Android Authority Motorola camera earbuds (leak). Diversity: 5 distinct outlets (The Verge, Engadget, Gizmodo, TechCrunch, 9to5Mac). TechCrunch is off the gadgets whitelist but was carded in this section before (12-09). Cross-section: relied on the orchestrator's 12-12 scan in curator_brief.md. published_urls.json (5.8k lines) is too large to exact-grep with the Read tool, so the orchestrator should confirm that Matic Droid, Bee Eclipse, silent speech/River/Telepath and Grok Bot Apple Watch are not in another section."
+    "note": "No candidate URL appears in the 30-day history_digest, and the pool had no cluster ids. Dropped per the brief: #1 DCW Caira (opinion follow-up on the 09-03 card), #10 Gemini Live redesign (follows the 12-03 Gemini 4 Live card), and #13 CarPlay Claude apps (follows the 12-08 HomeView AI apps card; low). Dropped as a weak follow-up: #5 Xiaomi/Qualcomm Firewheel (an unconfirmed rumor on the 12-05 coprocessor card). Dropped because AI is thin or incidental: #7 Colorful laptop, #11 SamMobile Expert RAW filters, and #15 Viture XR glasses. Not picked, lower value: #8 CNET year-end photography feature (evergreen retrospective), #12 Tom's Guide Gemini Transcribe hands-on (a software model test that sits closer to develop/general AI), and #14 Notebookcheck AI recorder ring (recorder wearables are saturated and today's keywords cap them at 0). Diversity: 4 outlets (Tom's Hardware, 9to5Google, GSMArena, Digital Trends x2), within the cap of 2 per outlet. GSMArena is off the gadgets whitelist but has been carded in this section before (12-05). Cross-section: I relied on the orchestrator's 12-13 scan in curator_brief.md, which flagged none of these picks. published_urls.json is too large to exact-grep with the Read tool, so the orchestrator should confirm that HDCP/Xusheng Li, Rokid Color, Motorola camera earbuds, the OpenAI device delay and Google Calling Cards/Nano Banana are not in another section."
   }
 }

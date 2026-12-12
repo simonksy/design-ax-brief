@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "movies",
   "items": [
     {
-      "title": "Pavankumar Balagam on the Hybrid AI VFX Behind Ranabaali",
-      "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
-      "source": "Animation World Network",
-      "published_iso": "2026-12-11T08:55:21-08:00",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082032-035rbr083170v022after-1280-1280.jpg?itok=iA7UpT4N",
-      "excerpt": "A new Hyderabad studio delivered 800+ shots for Rahul Sankrityan's 1870s period drama Ranabaali, including a colonial port and burning harbor, with 15 shots made entirely with generative tools; now streaming on Netflix.",
+      "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+      "source": "Variety",
+      "published_iso": "2026-12-12T07:32:44+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=563&crop=1",
+      "excerpt": "At the 8th Hainan Island International Film Festival the China Film Archive showed in-house AI-assisted restoration software (automated restoration, manual touch-ups, final review) aimed at restoring at a scale beyond human capacity, while the Thai Film Archive warned AI can invent details that contradict a film's historical record.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "A concrete production breakdown of a feature now on Netflix: 800+ VFX shots, 15 of them fully generative. It shows where hybrid AI VFX actually lands in a period-film pipeline."
+      "rationale": "A national film archive is rolling out its own AI restoration pipeline while a peer archive warns about invented detail. It sets out the speed-versus-fidelity trade-off for anyone doing restoration or remastering work."
     },
     {
-      "title": "Pixar releases RenderMan 28",
-      "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
-      "source": "CG Channel",
-      "published_iso": "2026-12-09T12:00:00+00:00",
-      "og_image": null,
-      "excerpt": "RenderMan 28 makes its AI denoiser (trained on ILM, Pixar and WDAS production data) GPU-accelerated for interactive denoising, adds new training sets, and adds Gaussian Splat rendering in XPU.",
+      "title": "Beyond Fest Declares \"We'd Rather Fold\" Than Spotlight AI-Generated Films: \"Creative Theft\"",
+      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+      "source": "Deadline",
+      "published_iso": "2026-12-12T03:58:32+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+      "excerpt": "The Los Angeles genre festival Beyond Fest said on X it would rather fold and never screen another movie than support 'creative theft repackaged as AI filmmaking', taking a stand as Fincher, Soderbergh and Scorsese normalize AI use.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "A shipping release of a studio-standard renderer. The production-trained AI denoiser now runs interactively on the GPU, which changes lighting and look-dev iteration speed right away."
+      "rationale": "A major LA genre festival has taken a public no-AI stance on programming. Filmmakers using generative tools now face one more festival gate when planning submissions."
     },
     {
-      "title": "Annecy's Mifa AI Think Tank Report: What It Says, What We'd Ask",
-      "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
-      "source": "Animation World Network",
-      "published_iso": "2026-12-11T08:45:22-08:00",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082031-11280x720.jpg?itok=k_CKEf8U",
-      "excerpt": "49 animation professionals from 22 countries weighed costs, contracts, training and the social price of AI at Mifa's June session - the first of three years of workshops meant to produce a European White Paper on AI in animation.",
+      "title": "AI fan films have none of their low-budget predecessors' human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "published_iso": "2026-12-12T12:00:00+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
+      "excerpt": "Verge essay on the AI 'Desi Batman' fan film, arguing AI fan films lack the charm of traditionally made low-budget fan films. Commentary; fan films a saturated angle.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "A newly published industry report from Annecy's market, the first step toward a European white paper on AI in animation. It covers contracts, costs and training, the terms studios will be negotiating."
+      "rationale": "Uses the AI 'Desi Batman' fan film to show what fully generated fan work loses compared with scrappy practical fan films. That is a craft lesson for indie filmmakers deciding how much of a project to hand over to generation."
     },
     {
-      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
-      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
-      "source": "IndieWire",
-      "published_iso": "2026-12-11T15:43:11+00:00",
-      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=650",
-      "excerpt": "New survey: 52% of Americans have negative views about what AI will do to the arts; roughly four in ten believe AI will cause major harm to humans.",
-      "tool": "Movies",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "rationale": "New audience data (52% negative on AI in the arts) bearing on how studios disclose and market AI use. It comes from a third outlet and adds a mood read to today's craft-heavy picks."
-    },
-    {
-      "title": "Lance Oppenheim, Alex Gibney and More Doc Filmmakers on Seeking the Truth in the Age of AI",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-10T14:55:00+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810",
-      "excerpt": "THR's Documentary Roundtable (Oppenheim, Gibney, Ron Howard, Ava DuVernay, Liz Garbus, David Greaves) debates AI-manipulated imagery and nonfiction truth.",
+      "title": "'Harry Potter' Director Mark Mylod Says \"Not One Gigabyte\" Of AI Has Been Used In HBO Series",
+      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
+      "source": "Deadline",
+      "published_iso": "2026-12-08T12:36:44+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024",
+      "excerpt": "HBO 'Harry Potter' director Mark Mylod said the creative team has not used generative AI on the series, a no-AI production statement ahead of its Christmas Day launch.",
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "Leading documentary directors on how they handle AI-manipulated imagery and protect nonfiction credibility. It is the working-practice side of the disclosure rules recently set by the Emmys and IDFA."
+      "rationale": "One of the year's biggest series has publicly declared it used no AI, which signals that no-AI provenance is becoming a marketing point for prestige productions."
+    },
+    {
+      "title": "Why Does AI Keep Turning Women Into Pin-Ups?",
+      "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+      "excerpt": "Image models trained on centuries of male-made imagery keep sexualizing women; the CEO of Liquid Studios argues women must take control of the technology while it's still being built. Feature/opinion.",
+      "tool": "Movies",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "rationale": "Looks at a concrete bias in image and video models (sexualized defaults for women) that character and costume designers using generative tools run into and must correct for. It adds a craft-and-bias angle alongside today's policy picks."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali": {
+      "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/": {
         "verdict": "new",
-        "nearest": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
+        "nearest": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
         "new_action": ""
       },
-      "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/": {
+      "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
+        "nearest": "https://www.animationmagazine.net/2026/11/manchester-animation-festival-announces-2026-winners-new-ai-policy/",
         "new_action": ""
       },
-      "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask": {
+      "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
         "verdict": "new",
-        "nearest": "https://www.screendaily.com/features/doc-filmmakers-talk-using-ai-as-european-plans-for-creating-transparent-ai-tools-revealed/5222628.article",
+        "nearest": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
         "new_action": ""
       },
-      "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/": {
+      "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/": {
         "verdict": "new",
-        "nearest": "https://www.thewrap.com/industry-news/tech/gen-z-hollywood-ai-opposition-films/",
+        "nearest": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
         "new_action": ""
       },
-      "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/": {
+      "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/": {
         "verdict": "new",
-        "nearest": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #1 Variety and #2 THR 'Born of the Tide' (one cluster c0). This is the same Kling Danjia/Tanka feature carded 12-08 via sedaily (history_match related), and the director interviews add no new action. Dropped as weak or repeat: #6 Deadline AI Val Kilmer clip (As Deep As The Grave carded 08-20, 09-14 and 10-26; a clip is not a new action); #11 TechNode Seedance 3.0 (a rumour, not a release; nearest is the 11-14 Seedance 2.5 Flash card); #13 Curious Refuge Project Genie demo (Genie 4 launch carded in games 11-20). Lower-ranked and not needed: #7 Deadline Harry Potter 'no AI' statement (same type as the 12-08 Feige and 11-16 Blue Eye Samurai cards), #10 THR pin-ups analysis and #12 Broadcast opinion column. Outlets: AWN x2, CG Channel, IndieWire, THR (4 distinct). Nearest checks: Ranabaali differs from the 12-08 Vrushakarma VFX row and the 11-25 Young Washington pipeline (different films). RenderMan 28 is a new release with no prior RenderMan card; the splat angle differs from the 12-11 fxguide splats interview and the 12-01 Vizrt release. Mifa's report is distinct from the 11-25 Screen doc-filmmakers/European tools piece. The IndieWire survey is distinct from the 11-22 TheWrap Gen Z analysis. The THR doc roundtable is distinct from the 12-05 Emmys doc AI rules and the 11-19 IDFA disclosure column. Limitation: the curator has only Read, so published_urls.json was not exact-grepped across sections. The orchestrator should scan for 'RenderMan', 'Ranabaali', 'Mifa' and 'Annecy' before roll."
+    "note": "SWAP pass: removed World Labs Atlas paper (https://www.worldlabs.ai/blog/atlas-paper). Per the orchestrator, Atlas already ran in games on 2026-11-08 and in movies on 2026-12-06 (The Verge). A technical paper about a product that has already been carded is not a new story, and a story may run in only one section. Replacement in the same slot: #11 The Verge essay on the AI 'Desi Batman' fan film (2026-12-12, freshest left, and it adds a fifth outlet). Its subject has not been carded; the nearest card is the 12-08 AWN Demon Slayer fan film, a different film, so the verdict is new. Rejected for the slot: #3 Born of the Tide (same story as the 12-08 sedaily Kling card); #13 SynthID (assigned to design); #4/#8 Fincher/'Cliff Booth' cluster c3 (commentary and exec remarks only, no new action beyond the 11-22 and 12-01 cards); #9 IndieWire (re-analysis of the carded Feige remarks); #6 THR shorts Q&A ('Dear Upstairs Neighbors' already carded); #10 Engadget Brad Bird (AI only incidental in the interview); #12 Screen Daily Godzilla (Dec 2, older, and the same no-AI statement type as the Harry Potter pick). Outlets: Variety, Deadline x2, The Verge, THR (4 distinct). Orchestrator should grep published_urls.json/archive.json for 'Desi Batman' and 'ai-desi-batman' before roll, since the curator has only Read access."
   }
 }

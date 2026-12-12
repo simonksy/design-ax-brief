@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-12",
-  "section": "books",
-  "media": [
-    {
-      "id": "books-kimkeumhee-ai-illustration",
-      "type": "image",
-      "src": "pipeline/media/books-kimkeumhee-ai-illustration.jpg"
-    },
-    {
-      "id": "books-harpercollins-pangram-debut",
-      "type": "image",
-      "src": "pipeline/media/books-harpercollins-pangram-debut.png"
-    },
-    {
-      "id": "books-geulhangari-chair-resign",
-      "type": "image",
-      "src": "pipeline/media/books-geulhangari-chair-resign.jpg"
-    },
-    {
-      "id": "books-japan-ai-picturebook-hit",
-      "type": "image",
-      "src": "pipeline/media/books-japan-ai-picturebook-hit.jpg"
-    },
-    {
-      "id": "books-claude-coauthor-alien",
-      "type": "image",
-      "src": "pipeline/media/books-claude-coauthor-alien.jpg"
-    }
-  ]
-}
+{"date":"2026-12-13","section":"books","media":[
+{"id":"books-chosun-sinchun-ai-results","type":"image","src":"pipeline/media/books-chosun-sinchun-ai-results.png"},
+{"id":"skyhorse-grok-piracy-lawsuit","type":"image","src":"pipeline/media/skyhorse-grok-piracy-lawsuit.jpg"},
+{"id":"snowflake-arctic-books3-suit","type":"image","src":"pipeline/media/snowflake-arctic-books3-suit.jpg"},
+{"id":"cbc-prize-pangram-flags","type":"image","src":"pipeline/media/cbc-prize-pangram-flags.jpg"},
+{"id":"hasbro-scarlett-elevenreader","type":"svg"}
+]}

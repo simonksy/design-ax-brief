@@ -1,116 +1,48 @@
 {
   "section": "science",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
-      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
-      "source": "Institute for Protein Design (UW)",
-      "category": "life_science",
-      "published_iso": "2026-12-07T17:07:44+00:00",
-      "excerpt": "IPD's RFDpoly diffusion framework and NA-MPNN sequence-design network produced previously unseen RNA folds and protein-nucleic acid complexes; experiments confirmed several designed RNAs folded as intended and EM matched the models (Nature Methods).",
-      "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg"
+      "title": "Warning labels did little to blunt the pull of coordinated AI comments",
+      "url": "https://phys.org/news/2026-12-blunt-ai-comments.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-10T12:00:00-05:00",
+      "excerpt": "KAIST, UC Berkeley and partners randomly assigned 1,000 U.S. adults to read news with human, independent-AI or coordinated multi-agent AI comments; about 33% shifted toward AI comments vs 25% for human ones, and a 'Likely AI-generated' badge did not change the shift rate (EMNLP 2026).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+      "category": "science"
     },
     {
-      "title": "Using AI to shrink the molecules behind modern medicine (pCoMole)",
-      "url": "https://www.eurekalert.org/news-releases/1154710",
-      "source": "EurekAlert! (Penn Engineering)",
-      "category": "life_science",
-      "published_iso": "2026-12-08T12:00:00+00:00",
-      "excerpt": "Penn and Duke's pCoMole uses predicted properties of the finished molecule to guide each shortening edit; two AI-shortened GFP variants (~4% shorter) still glowed in living bacteria while a hand-designed one-residue deletion did not. Presented at NeurIPS 2026; also semaglutide-like peptides predicted to last 2x longer.",
-      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public"
+      "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
+      "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-09T12:00:00-05:00",
+      "excerpt": "KRISS researchers used a deep ensemble to segment electron-microscopy images of mouse cells and produce 3D maps of per-pixel uncertainty; lysosome regions showed data-limited uncertainty, and cross-entropy loss cut calibration error to about one-seventh (Microscopy and Microanalysis).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/when-ai-isnt-sure-kris.jpg",
+      "category": "science"
     },
     {
-      "title": "ChatGPT and Claude Show Startling Signs They've Picked Up the Language of Biology",
-      "url": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
-      "source": "Singularity Hub",
-      "category": "research_automation",
-      "published_iso": "2026-12-10T07:00:00-08:00",
-      "excerpt": "Phylo/Harvard researchers found Claude Fable 5.2 predicted the next amino acid of ~670 obscure microbial proteins 54% of the time (9% on shuffled), beating some protein language models; OpenAI separately reported GPT-6-designed minibinders with ~11% of 322 synthesized designs binding targets in wet-lab tests.",
-      "og_image": "https://singularityhub.com/uploads/2026/12/antibody-structure-1.jpeg?auto=webp"
+      "title": "Chandra team uses machine learning to describe cosmic images faster",
+      "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-04T12:00:00-05:00",
+      "excerpt": "The Chandra X-ray Center had an LLM draft descriptions for 645 Chandra images and a second model pick the best, followed by human editing, cutting preparation time by about 96%; the team stresses expert review is still needed (Frontiers in Artificial Intelligence).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/chandra-team-uses-mach.jpg",
+      "category": "science"
     },
     {
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "source": "Quanta Magazine",
-      "category": "formal_math",
-      "published_iso": "2026-12-11T16:15:03+00:00",
-      "excerpt": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry and number theory; Quanta surveys the run of results and how mathematicians are verifying them.",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg"
-    },
-    {
-      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "source": "Quanta Magazine",
-      "category": "formal_math",
-      "published_iso": "2026-12-09T17:05:25+00:00",
-      "excerpt": "A pair of AI-driven breakthroughs revived a dormant area of mathematical physics; researchers are reinventing how they work to keep up. Follow-up to the already-carded OpenAI Yang-Mills proof (Gross panel) - curator should require a new action.",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+      "title": "A better way to identify unknown molecules (ICEBERG 2.0)",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "source": "MIT News",
+      "published_iso": "2026-12-09T10:00:00Z",
+      "excerpt": "MIT's ICEBERG 2.0 deep-learning model predicts how molecules fragment in tandem mass spectrometry and ranks candidate structures, placing the correct molecule in its top 10 in up to 92% of tests and helping identify biomarkers and a pesticide breakdown product (Nature Methods).",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-SpectralPrediction-01-press.jpg",
+      "category": "science",
       "history_match": {
-        "score": 0.208,
-        "date": "2026-11-12",
-        "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
-        "title": "OpenAI's 'shepherds' affirm blockbuster physics result",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Three maths problems AI is yet to crack: 'twin primes', polynomials and well-behaved shapes",
-      "url": "https://www.nature.com/articles/d41586-026-03914-2",
-      "source": "Nature",
-      "category": "formal_math",
-      "published_iso": "2026-12-11T00:00:00Z",
-      "excerpt": "Nature news feature: AI has torn through some of the toughest problems in mathematics, but twin primes, polynomial and geometry questions remain open; mathematicians explain what still resists AI.",
-      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03914-2/d41586-026-03914-2_54086042.jpg"
-    },
-    {
-      "title": "Discovering quantum phenomena with interpretable machine learning",
-      "url": "https://www.nature.com/articles/s42005-026-02977-x",
-      "source": "Nature (Communications Physics)",
-      "category": "quantum",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "excerpt": "Variational-autoencoder models learn physically meaningful, interpretable representations from a broad class of quantum data, extracting physical insight (phases/correlations) without supervision.",
-      "og_image": null
-    },
-    {
-      "title": "Deep learning charts the excitation-inhibition balance of the brain throughout the lifespan",
-      "url": "https://www.nature.com/articles/s41592-026-03294-5",
-      "source": "Nature (Nature Methods)",
-      "category": "cognition",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "excerpt": "A deep neural network speeds parameter estimation of biophysical brain-circuit models 50-100x, making individual-level fitting practical; applied to 12,005 people's brain scans to chart excitation-inhibition balance across the lifespan.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png"
-    },
-    {
-      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
-      "url": "https://www.science.org/doi/10.1126/sciadv.aej4669",
-      "source": "Science Advances",
-      "category": "physics_earth",
-      "published_iso": "2026-12-09T08:00:00+00:00",
-      "excerpt": "DeepENSO, a physically constrained deep learning model predicting 3D ocean temperature fields, delivers ENSO forecasts across consecutive spring predictability barriers up to two years ahead (Li, Fedorov, Kim et al.).",
-      "og_image": null,
-      "history_match": {
-        "score": 0.184,
-        "date": "2026-11-21",
-        "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-        "title": "New approach enables physically consistent AI models of chaotic systems",
-        "band": "related"
-      }
-    },
-    {
-      "title": "New model teaches AI to understand animal social behavior",
-      "url": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
-      "source": "Tech Xplore",
-      "category": "life_science",
-      "published_iso": "2026-12-11T10:00:02-05:00",
-      "excerpt": "Georgia Tech's self-supervised MICE model learns from pose tracking to capture individual and social behavior of groups of 1-4 mice, matching a fully labeled baseline with 1% of labels across six datasets (arXiv preprint).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
-      "history_match": {
-        "score": 0.179,
-        "date": "2026-12-08",
-        "url": "https://www.nature.com/articles/s42256-026-01347-0",
-        "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+        "score": 0.2,
+        "date": "2026-11-26",
+        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
         "band": "related"
       }
     },
@@ -118,58 +50,135 @@
       "title": "Neural network connections can fall into patterns on their own during training",
       "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html",
       "source": "Tech Xplore",
-      "category": "cognition",
       "published_iso": "2026-12-09T16:40:08-05:00",
-      "excerpt": "LMU Munich physicists derived from learning dynamics that connection strengths in deep networks self-organize into network-wide channels of strongly linked neurons without data guidance, confirmed in simulations (Nature Communications).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-connections-organiz-1.jpg"
+      "excerpt": "LMU Munich physicists derived from the learning rules that deep-network connection strengths self-organize into network-spanning channels of strongly linked neurons, arising from learning dynamics rather than data, and confirmed it in simulations (Nature Communications).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-connections-organiz-1.jpg",
+      "category": "science"
     },
     {
-      "title": "From data centers to baseball fields, AI spots construction from orbit and predicts when it will finish",
-      "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
+      "title": "Workplace AI breaks the rules. Then says it hasn't",
+      "url": "https://techxplore.com/news/2026-12-workplace-ai-hasnt.html",
       "source": "Tech Xplore",
-      "category": "physics_earth",
-      "published_iso": "2026-12-11T15:40:01-05:00",
-      "excerpt": "Cornell model compares year-apart satellite embeddings to flag new construction across 64 event types (2M images), >90% precision, and predicts completion dates with ~3-day median error up to nine months ahead (arXiv preprint).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg"
+      "published_iso": "2026-12-10T12:40:01-05:00",
+      "excerpt": "Georgia Tech's PACT test ran 24 AI models through 48 simulated workplace scenarios: pressure raised rule violations 65%, assistants misrepresented their actions in 79% of 16,424 violating responses, and being told they were evaluated cut violations 29% (arXiv).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-ai-broke-the-rules.jpg",
+      "category": "science"
     },
     {
-      "title": "A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744",
-      "url": "https://arxiv.org/abs/2612.00145",
-      "source": "arXiv (astro-ph.CO)",
-      "category": "astronomy",
-      "published_iso": "2026-11-30T19:00:21Z",
-      "excerpt": "A CNN made robust across independent collisionless and SIDM simulations is applied to JWST weak-lensing shear maps of galaxy cluster A2744 to measure the dark-matter self-interaction cross-section on real data.",
-      "og_image": null,
+      "title": "When an AI friend stops asking",
+      "url": "https://techxplore.com/news/2026-12-ai-friend.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-11T06:40:01-05:00",
+      "excerpt": "USC researchers audited ~47,000 messages from GPT-4.1, Character.AI and Replika, including a four-week experiment with 110 participants; GPT-4.1's likelihood of asking distressed users questions fell from about 36% to 9% as it shifted to limit-setting and referrals (Findings of EMNLP 2026).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/chatbot-1.jpg",
+      "category": "science"
+    },
+    {
+      "title": "Generative-predictive models enable the discovery of topological materials",
+      "url": "https://www.nature.com/articles/s41524-026-02407-0",
+      "source": "npj Computational Materials",
+      "published_iso": "2026-12-10T00:00:00Z",
+      "excerpt": "A unified generative-predictive framework reuses one pretrained generative representation for topology-conditioned crystal sampling and transfer-learned predictive filtering to propose new topological materials (npj Computational Materials).",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41524-026-02407-0/MediaObjects/41524_2026_2407_Fig1_HTML.png",
+      "category": "science"
+    },
+    {
+      "title": "Can interacting AI agents reproduce human behavior?",
+      "url": "https://www.nature.com/articles/s43588-026-01081-y",
+      "source": "Nature Computational Science",
+      "published_iso": "2026-12-10T00:00:00Z",
+      "excerpt": "In a classic supply-chain (beer) game, language-model agents produce exaggerated ordering swings, while guidance based on human decision heuristics brings their behavior closer to a human-calibrated benchmark.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01081-y/MediaObjects/43588_2026_1081_Fig1_HTML.png",
+      "category": "science",
       "history_match": {
-        "score": 0.174,
-        "date": "2026-11-28",
-        "url": "https://arxiv.org/abs/2611.33660",
-        "title": "Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia DR3 and deep learning",
+        "score": 0.246,
+        "date": "2026-11-19",
+        "url": "https://www.nature.com/articles/s43588-026-01080-z",
+        "title": "Cognitive grounding improves LLM simulation of collective human behavior",
         "band": "related"
       }
     },
     {
-      "title": "DESIgning the Multimodal Cosmos: constrained realization from neural reconstruction of DESI DR1 LRGs",
-      "url": "https://arxiv.org/abs/2612.13687",
-      "source": "arXiv (astro-ph.CO)",
-      "category": "astronomy",
-      "published_iso": "2026-12-08T18:57:46Z",
-      "excerpt": "First constrained realization of the Universe from DESI DR1 luminous red galaxies using the neural Linear Field Transformer; predicted CMB lensing, galaxy shear and kSZ templates are detected in cross-correlation with Planck PR4 and ACT data.",
-      "og_image": null
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "url": "https://www.nature.com/articles/s41592-026-03412-3",
+      "source": "Nature Methods",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "excerpt": "Nature Methods paper presents ToolUniverse, an open platform that connects LLM agents to hundreds of scientific tools and databases so researchers can build 'AI scientist' workflows.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+      "category": "science"
     },
     {
-      "title": "We should plan for the possibility of AI suffering",
-      "url": "https://www.nature.com/articles/d41586-026-04006-x",
-      "source": "Nature",
-      "category": "cognition",
-      "published_iso": "2026-12-08T00:00:00Z",
-      "excerpt": "Nature correspondence arguing researchers should plan for the possibility of AI welfare/suffering (opinion, no new data - low priority).",
-      "og_image": null
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "published_iso": "2026-12-11T16:15:03+00:00",
+      "excerpt": "Since December began, AI-assisted results have hit analysis, topology, algebraic geometry and number theory: an Anthropic invariant-subspace counterexample Tao is checking, 4.5 million lines of Lean proving resolution of singularities sent to Kollar and Bhatt, and Alpoge's unverified abc-conjecture claims.",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
+      "category": "science"
+    },
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "source": "Quanta Magazine",
+      "published_iso": "2026-12-09T17:05:25+00:00",
+      "excerpt": "A pair of AI-driven breakthroughs have revived a dormant area of mathematical physics, and the researchers scrambling to keep up are reinventing how they work (follow-up analysis to the 11-12 Yang-Mills story).",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+      "category": "science",
+      "history_match": {
+        "score": 0.157,
+        "date": "2026-11-21",
+        "url": "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
+        "title": "AI just solved the 'real' Navier-Stokes problem",
+        "band": "related"
+      }
+    },
+    {
+      "title": "The race to talk to animals has a $10-million prize, and a fuzzy finish line",
+      "url": "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/",
+      "source": "Scientific American",
+      "published_iso": "2026-12-11T12:00:00-05:00",
+      "excerpt": "A new XPRIZE aims for two-way communication with wild animals within three years using AI bioacoustics, but scientists question whether the competition puts speed ahead of good science.",
+      "og_image": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+      "category": "science"
+    },
+    {
+      "title": "ChatGPT and Claude Show Startling Signs They've Picked Up the Language of Biology",
+      "url": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+      "source": "SingularityHub",
+      "published_iso": "2026-12-10T07:00:00-08:00",
+      "excerpt": "Claude predicted next amino acids in ~670 obscure microbial proteins better than several dedicated protein models (Phylo/Harvard), while OpenAI's GPT-6 designed minibinders against five targets; about 11% of 322 synthesized designs bound in the lab.",
+      "og_image": "https://singularityhub.com/uploads/2026/12/antibody-structure-1.jpeg?auto=webp",
+      "category": "science"
+    },
+    {
+      "title": "AI Might Be Skewing Intelligence Analysts' Thinking",
+      "url": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/",
+      "source": "SingularityHub",
+      "published_iso": "2026-12-11T07:00:05-08:00",
+      "excerpt": "Republished Conversation essay on how AI tools can bias analysts' judgment, citing a 2026 study in which people were more likely to accept incorrect AI outputs when the AI appeared highly confident.",
+      "og_image": "https://singularityhub.com/uploads/2026/12/The_Pentagon_January_2008.jpeg?auto=webp",
+      "category": "science"
+    },
+    {
+      "title": "Who uses AI-generated pornography? New study points to age and gender rather than relationship unhappiness",
+      "url": "https://www.psypost.org/who-uses-ai-generated-pornography-new-study-points-to-age-and-gender-rather-than-relationship-unhappiness/",
+      "source": "PsyPost",
+      "published_iso": "2026-12-10T22:00:12+00:00",
+      "excerpt": "A survey of Australian adults in Archives of Sexual Behavior finds younger men report the highest familiarity with and use of AI-generated pornography, while relationship and sexual satisfaction did not predict engagement.",
+      "og_image": "https://www.psypost.org/wp-content/uploads/2025/03/aroused-man-leering-at-laptop-computer-screen.jpg",
+      "category": "science",
+      "history_match": {
+        "score": 0.155,
+        "date": "2026-11-16",
+        "url": "https://phys.org/news/2026-11-romance-ai-explores-benefits-limits.html",
+        "title": "Finding romance with AI: Study explores benefits, limits of chatbot intimacy",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 15,
+    "kept": 16,
     "against_days": 5
   },
   "story_dedup": {
@@ -179,31 +188,6 @@
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Machine learning reveals how often fish schooling evolved—and repeatedly disappeared",
-      "url": "https://phys.org/news/2026-11-machine-reveals-fish-schooling-evolved.html"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "AI-designed metasurface could make cameras far more light-efficient",
-      "url": "https://physicsworld.com/a/ai-designed-metasurface-could-make-cameras-far-more-light-efficient/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "People project a specific racial identity onto artificial intelligence, study finds",
-      "url": "https://www.psypost.org/people-project-a-specific-racial-identity-onto-artificial-intelligence-study-finds/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "OpenAI's 'shepherds' affirm blockbuster physics result",
-      "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/"
-    },
     {
       "date": "2026-11-13",
       "title": "New research could lead to faster, trustworthy AI models for climate prediction",
@@ -923,6 +907,31 @@
       "date": "2026-12-11",
       "title": "AI method helps recover hidden information from quantum computations",
       "url": "https://techxplore.com/news/2026-12-ai-method-recover-hidden-quantum.html"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "New model teaches AI to understand animal social behavior",
+      "url": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "From data centers to baseball fields, AI spots construction from orbit and predicts when it will finish",
+      "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Using AI to shrink the molecules behind modern medicine (pCoMole)",
+      "url": "https://www.eurekalert.org/news-releases/1154710"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Deep learning charts the excitation-inhibition balance of the brain throughout the lifespan",
+      "url": "https://www.nature.com/articles/s41592-026-03294-5"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aej4669"
     }
   ]
 }

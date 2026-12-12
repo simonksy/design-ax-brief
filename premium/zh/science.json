@@ -14011,6 +14011,140 @@
           "cap": "AlphaFold Kinome以zero-shot方式还原了经典的酵母信号通路。"
         }
       ]
+    },
+    "science/science-kaist-ai-comments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+          "cap": "Credit: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "KAIST、UC Berkeley、成均馆大学（Sungkyunkwan University）和国家安全研究所（National Security Research Institute）的研究人员向1,000名U.S.（美国）成年人展示了新闻文章，文章下的评论分别由人类撰写、由独立运作的AI撰写，或由分配了角色的协同AI智能体撰写。"
+        },
+        {
+          "t": "p",
+          "x": "看到AI撰写评论（AI-written comments）的读者中，约三分之一的人观点向评论立场偏移，而看到人类评论的读者中这一比例约为25%。协同评论只对最初不同意文章观点的读者更具说服力，并使观点多样性降低了约12%。"
+        },
+        {
+          "t": "p",
+          "x": "一半参与者看到了“Likely AI-generated”（可能由AI生成）标识。标签降低了人们对被标注评论的信任，但并未改变观点变化的幅度：无论有无标签，这一比例都约为33%。生成20条评论的API费用约为$0.15。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/warning-labels-did-lit.jpg",
+          "cap": "研究团队：Yongdae Kim教授（KAIST）、Wooyoung Go博士（KAIST）、Yujin Potter博士（UC Berkeley）和Hyoungshick Kim教授（成均馆大学）。Credit: KAIST"
+        },
+        {
+          "t": "p",
+          "x": "研究人员表示，平台需要能够检测和阻止协同操纵活动的工具，而不只是给单条评论贴标签。论文“Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections”已在布达佩斯举行的EMNLP 2026上发表。"
+        }
+      ]
+    },
+    "science/tooluniverse-nature-methods": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+          "cap": "Fig. 1：ToolUniverse平台。"
+        },
+        {
+          "t": "p",
+          "x": "AI科学家是由对话式大语言模型驱动的AI智能体，通过调用科学工具、查询数据集，以及与实验系统、其他智能体和研究人员互动来完成复杂分析。尽管进展迅速，但由于缺乏面向工具和数据的标准化接口，大多数AI科学家都是定制开发的，难以复用。"
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse定义了一套AI–工具交互标准，由每个工具各自实现。截至2026年7月，其目录涵盖454个上游API或服务条目以及167个不同的软件包。每个工具都以自然语言说明其预期用途，并具备带类型的输入/输出模式和与后端无关的调用格式，因此同一次调用可以执行Python库、机器学习模型、数据集端点或实验室仪器。这些工具可通过130多项科学技能调用。"
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse基于Apache License 2.0开源，可通过pip install tooluniverse安装，并在aiscientist.tools/mcp提供Model Context Protocol（MCP）连接器。"
+        }
+      ]
+    },
+    "science/science-quanta-math-avalanche": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Lede-scaled.webp"
+        },
+        {
+          "t": "p",
+          "x": "AI生成（AI-generated）的发现速度如此之快，以至于OpenAI和Anthropic经常悄然用新证明更新其在线代码库。12月初正反映了这种动荡局面。"
+        },
+        {
+          "t": "p",
+          "x": "12月2日，Anthropic找到了一个反例，解决了不变子空间问题。UCLA的Terence Tao称其“出人意料地初等；我仍在钻研这个证明，以求完全理解”。"
+        },
+        {
+          "t": "p",
+          "x": "12月4日，OpenAI否证了四维光滑庞加莱猜想（smooth Poincaré conjecture），同时还获得了Michael Freedman 1981年结果的形式化证明。"
+        },
+        {
+          "t": "p",
+          "x": "12月6日，Princeton的János Kollár和Bhargav Bhatt宣布，一位匿名人士向他们发送了450万行Lean代码（4.5-million-line），在极为一般的情形下证明了奇点消解。"
+        },
+        {
+          "t": "p",
+          "x": "12月7日，Anthropic的Levent Alpöge“大量使用Claude”，宣布了包括abc猜想在内的多项重大数论成果；他公布了41条形式化陈述，但没有公布证明。"
+        },
+        {
+          "t": "p",
+          "x": "University of Washington的Max Lieblich说：“人类正在见证某种真正非凡之物的诞生，在我看来，它就像一个外星神谕。”"
+        }
+      ]
+    },
+    "science/animal-xprize-bioacoustics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+          "cap": "新XPRIZE的参赛者将有三年时间，证明能与野生动物进行可重复、自愿的双向交流。"
+        },
+        {
+          "t": "p",
+          "x": "XPRIZE基金会（XPRIZE Foundation）发起了一项奖金$10-million的挑战赛，目标是实现与野生动物的双向交流。奖项负责人Kev Marriott起初估计研究人员需要五年，但捐助者对借助人工智能科学能加速多少持更乐观的看法，于是期限缩短为三年。"
+        },
+        {
+          "t": "p",
+          "x": "Marriott预计约有300支队伍报名；最多100支队伍将有两年时间实现“握手”，十支决赛队伍再用一年时间，展示利用动物自身的交流系统与野生动物进行自愿、可重复的交流。"
+        },
+        {
+          "t": "p",
+          "x": "AI加快了寻找规律的进程，例如Project CETI对抹香鲸咔嗒声的研究，但UC San Diego的Federico Rossano说，许多进展不过是“有识别而无理解”。"
+        },
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/715ec89a-bec5-436e-9309-b699718083b9/palmer-luckey.jpg?m=1797007290.037&w=900",
+          "cap": "XPRIZE Interspecies Communication的主要出资人Palmer Luckey。"
+        },
+        {
+          "t": "p",
+          "x": "该奖项的主要出资人是Anduril联合创始人Palmer Luckey。Earth Species Project表示不会参赛，理由是Luckey的军方背景，以及担心比赛会“重速度而轻审慎与科学诚信”。Tel Aviv University的Yossi Yovel说：“我认为，大多数人所定义的与动物对话是无法实现的。”"
+        }
+      ]
+    },
+    "science/science-brain-ei-lifespan": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nature Methods介绍了一项研究:深度神经网络DELSSOME取代了生物物理脑回路模型通常所需的反复数值积分。它不再求解方程,而是直接预测给定的参数组合能否产生真实的脑动力学。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+          "cap": "Fig. 1: 人类全生命周期的皮层E/I平衡。"
+        },
+        {
+          "t": "p",
+          "x": "在三个大规模回路模型上,该方法把判断模型真实性的速度提高了1,500-8,000x ,在进化优化策略中把参数估计加快50-100x ,而与数值积分的一致性未受影响。个体层面的拟合因此可在人群规模上实现。"
+        },
+        {
+          "t": "p",
+          "x": "将方法应用于来自14个数据集、年龄4.5至98.4岁的12,005人,得到皮层兴奋/抑制比的生命周期常模轨迹,并揭示性别差异与各网络的不同模式。该文于2026年12月7日作为Research Briefing发表,总结了Zeng, T. et al., Nat. Methods (2026)。"
+        }
+      ]
     }
   }
 }

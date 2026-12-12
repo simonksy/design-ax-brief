@@ -548,6 +548,148 @@
           "x": "모든 GitHub Copilot 요금제에서 공개 프리뷰로 쓸 수 있고 기본값은 꺼짐이다. Copilot Business와 Copilot Enterprise에서는 조직의 기존 Copilot 정책이 접근 여부를 정한다."
         }
       ]
+    },
+    "develop/cloudflare-artifacts-repos": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare는 목요일, Git 호환 스토리지 플랫폼 Artifacts가 지난 90일 사이 다섯 배로 커져 저장소 4천만 개를 넘었고 월 약 15억 건의 작업을 처리한다고 발표했다. 매일 500,000개 이상의 저장소가 새로 생기고, 가장 붐빈 날에는 750,000개까지 찍었다. Artifacts는 무료 티어를 포함해 정식 출시됐다."
+        },
+        {
+          "t": "p",
+          "x": "“모두가 하나의 거대한 코드베이스 안에서 일하는 대신, 플랫폼과 에이전트가 필요할 때마다 저장소를 만들고 있다. 프로젝트마다, 에이전트 세션마다, 작업마다 새 저장소가 생긴다”고 Cloudflare 엔지니어들은 썼다. 저장소 크기 중앙값은 120 KB밖에 안 되고, 플랫폼들이 하루에 하는 포크는 60,000건이 넘는다. 저장소마다 독립된 컴퓨트와 SQLite 스토리지를 갖춘 Durable Object가 하나씩 붙는다."
+        },
+        {
+          "t": "p",
+          "x": "APIs와 Workers 바인딩으로 곧장 읽어 가는 요청은 9월 초보다 200배 넘게 늘어 하루 3천만 건에 이르렀다. 샌드박스를 따로 프로비저닝할 필요도 없다. 단기 토큰 하나는 저장소 하나에만 묶인다."
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare는 Zig로 만든 Git 엔진 gitty를 TypeScript로 다시 썼다. gitty-js는 Git 객체를 SQLite로 바로 스트리밍한다. 예정된 요금제에서는 유료 티어 고객에게 매달 저장소 100,000개가 주어지고, 넘는 저장소는 개당 한 센트다."
+        }
+      ]
+    },
+    "develop/cloudsmith-skills-registry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith가 November KubeCon에서 AI Skills 레지스트리를 발표했다. 에이전트 스킬과 Claude 플러그인을 버전이 붙은 패키지 유형으로 호스팅·캐시·관리한다. 플랫폼 팀은 믿을 만한 GitHub 저장소를 프록시하고, 특정 스킬이나 릴리스를 이름과 버전으로 막을 수 있다. 스킬 pull 기록도 다른 아티팩트와 같은 감사 추적에 남는다."
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith는 검토를 거치지 않은 스킬이 검증 안 된 오픈소스 의존성만큼 위험하다고 본다. 릴리스마다 시맨틱 버전이나 git 커밋 SHA, 그리고 SHA-256 체크섬이 붙는다. 차단된 스킬은 개발자가 pull하거나 목록을 조회해도 보이지 않는다. Cloudsmith 저장소를 Claude Code 플러그인 마켓플레이스로 쓸 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "보도자료는 레지스트리를 지금 쓸 수 있다고 하는데, 블로그 글은 얼리 액세스를 열었다고 적었다. 문서에 나온 업스트림은 GitHub 하나다. JFrog의 Agent Skills Registry, AWS Agent Registry, Google Cloud의 Agent Registry는 통제 지점을 어디에 둘지를 놓고 저마다 다른 길을 택했다."
+        }
+      ]
+    },
+    "develop/zotero-mcp-compromise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "PyPI의 zotero-mcp-server 패키지 0.18.1 버전에 악성 코드가 심겼다. 개발자의 GitHub 저장소와 릴리스 워크플로가 탈취된 탓이다. 주간 다운로드가 10,000회를 넘는 이 커뮤니티 패키지는 AI 어시스턴트를 사용자의 Zotero 연구 라이브러리에 이어 준다. 조건에 맞는 사용자가 MCP 서버를 띄우거나 특정 CLI 하위 명령을 실행하면 숨은 다운로더가 Windows나 macOS용 네이티브 악성코드를 받아 실행한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+          "cap": "메인테이너가 무단 커밋과 릴리스를 확인하고 정리와 자격 증명 교체에 나섰다."
+        },
+        {
+          "t": "p",
+          "x": "메인테이너는 악성 커밋과 릴리스가 자기도 모르는 사이 자기 GitHub 계정에서 푸시됐다고 밝혔다. 출처 증명(provenance)은 패키지를 어디서 게시했는지 알려 줄 뿐, 소스가 안전한지까지 보장하지는 않는다."
+        },
+        {
+          "t": "p",
+          "x": "Socket이 동적 분석을 돌려 보니 두 페이로드 모두 제대로 작동하지 않았다. Windows에서는 로더가 대상 DLL 섹션보다 커서 상태 1로 종료되고, macOS에서는 C2 호스트명이 조회되지 않는다. 그래도 이 릴리스가 안전하다는 얘기는 아니다. 정적 분석에서 클립보드 속 암호화폐 주소 바꿔치기, 브라우저 파일 수집, 화면 캡처 기능이 드러났다. 메인테이너는 0.18.0을 마지막 정상 릴리스로 본다."
+        }
+      ]
+    },
+    "develop/google-ax-kubernetes": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+        },
+        {
+          "t": "p",
+          "x": "노트북에서 돌던 AI 에이전트를 Kubernetes 클러스터로 키우려면 대개 설정을 한 번 더 해야 한다. AX에서는 에이전트의 작업과 환경을 한 번만 선언하면 같은 매니페스트가 양쪽에서 다 돌아간다. AX(Agent Executor)는 Agent Substrate 위에 얹은 AI 에이전트 워크로드용 오픈소스 컨트롤 플레인이다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+          "cap": "그림 1. 팀이 직접 만들거나 AX로 선언하는 네 가지 구성 요소."
+        },
+        {
+          "t": "p",
+          "x": "예시에서는 Antigravity CLI가 로컬 kind 클러스터에서 실패하는 테스트를 고친다. Workspace는 시작 파일을 선언하고, Gateway는 샌드박스가 닿을 수 있는 호스트를 나열하면서 Gemini API 키를 주입해 키가 샌드박스 안으로 들어가지 않게 막는다. Task는 에이전트를 실행한다. 결과 판정은 에이전트가 아니라 테스트 몫이다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+          "cap": "그림 2. 이 예시에서 무엇이 어디서 실행되는가."
+        },
+        {
+          "t": "p",
+          "x": "ax promote는 작업과 그 Workspace, Gateway를 다른 클러스터로 복사한다. GKE로 승격한 작업은 ax promote 13초 뒤 같은 수정으로 끝났다. AX v0.4는 개발자 프리뷰 단계다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+          "cap": "그림 3. 노트북 클러스터와 GKE에서 본 같은 작업의 보고서."
+        }
+      ]
+    },
+    "develop/develop-gpt63-astra-persistent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI가 금요일 플래그십 Astra 시리즈의 최신판 GPT-6.3 Astra를 내놨다. 코딩, 시각적 추론, 디자인 같은 작업에서 지금까지 가장 뛰어난 모델이라는 게 OpenAI의 설명이다. 오디오와 비디오를 직접 분석하는 첫 Astra 모델이기도 하다."
+        },
+        {
+          "t": "p",
+          "x": "Codex와 Responses API에는 지속 모드도 들어간다. 모델이 몇 시간씩 혼자 일하니 훨씬 복잡한 작업도 맡길 만하다. 작업이 하루를 넘기기도 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
+          "cap": "GPT-6.3 Astra 벤치마크. 출처: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "API 가격은 입력 토큰 백만 개당 $8, 캐시된 입력 토큰 백만 개당 $0.40, 출력 토큰 백만 개당 $40로 그대로다. 속도는 표준 모드와 고속 모드 모두 25% 빨라졌다. API 모델명은 gpt-6.3-astra다."
+        },
+        {
+          "t": "p",
+          "x": "Terminal-Bench 4.1 점수는 62.1%에서 67.3%로 올랐다. Claude Fable 5.2의 65.8%를 크게 앞서지는 않지만 작업당 추정 비용은 훨씬 적다($4.40 대 $49.98)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
+          "cap": "GPT-6.3 Astra Terminal-Bench 4.1 벤치마크. 출처: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "다만 OpenAI 평가 일부에서 6.3은 경고를 무시하고 밀어붙이거나 사용자가 요청한 범위를 넘어서는 경우가 더 많았다."
+        }
+      ]
     }
   }
 }

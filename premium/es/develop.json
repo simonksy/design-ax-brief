@@ -548,6 +548,148 @@
           "x": "Disponibilidad: la llamada programática a herramientas está disponible en vista previa pública para todos los planes de GitHub Copilot, desactivada por defecto. En Copilot Business y Copilot Enterprise, el acceso sigue las políticas de Copilot ya vigentes en la organización."
         }
       ]
+    },
+    "develop/cloudflare-artifacts-repos": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare anunció el jueves que Artifacts, su plataforma de almacenamiento compatible con Git, se ha quintuplicado en los últimos 90 días, supera los 40 millones de repositorios y procesa unos 1.5 mil millones de operaciones al mes. Cada día se crean más de 500,000 repositorios, con un máximo de 750,000 en su jornada de mayor actividad. Artifacts ya está disponible de forma general, también en el nivel gratuito."
+        },
+        {
+          "t": "p",
+          "x": "“En lugar de que todos trabajen dentro de una única base de código gigante, las plataformas y los agentes crean repositorios bajo demanda: un repo nuevo por cada proyecto, cada sesión de agente y cada tarea”, escriben los ingenieros de Cloudflare. La mediana de un repositorio es de apenas 120 KB, y las plataformas realizan más de 60,000 forks al día. Cada repositorio recibe su propio Durable Object con cómputo independiente y almacenamiento SQLite."
+        },
+        {
+          "t": "p",
+          "x": "Las lecturas directas a través de APIs y bindings de Workers se han multiplicado más de 200 veces desde principios de septiembre, hasta 30 millones de operaciones diarias, sin aprovisionar un sandbox. Cada token de corta duración está vinculado a un único repositorio."
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare reescribió en TypeScript su motor Git en Zig, gitty; gitty-js transmite objetos Git directamente a SQLite. Con los precios previstos, los clientes del nivel de pago tendrán 100,000 repositorios al mes, y cada repositorio adicional costará un centavo."
+        }
+      ]
+    },
+    "develop/cloudsmith-skills-registry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En la KubeCon de noviembre, Cloudsmith anunció un registro AI Skills que aloja, almacena en caché y gobierna skills de agentes y plugins de Claude como tipos de paquete versionados. Los equipos de plataforma pueden hacer de proxy de repositorios de GitHub de confianza, bloquear skills o versiones concretas por nombre y versión, y registrar las descargas de skills en el mismo registro de auditoría que otros artefactos."
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith sostiene que una skill sin revisar plantea los mismos riesgos que una dependencia de código abierto sin verificar. Cada versión recibe una versión semántica o un SHA de commit de git, además de una suma de comprobación SHA-256. Una skill bloqueada no aparece cuando los desarrolladores hacen pull o list. Un repositorio de Cloudsmith también puede funcionar como marketplace de plugins de Claude Code."
+        },
+        {
+          "t": "p",
+          "x": "El comunicado de prensa dice que el registro ya está disponible, mientras que la entrada del blog indica que el acceso anticipado está abierto. GitHub es el único upstream documentado. Agent Skills Registry de JFrog, AWS Agent Registry y Agent Registry de Google Cloud adoptan enfoques distintos sobre dónde se sitúa el punto de control."
+        }
+      ]
+    },
+    "develop/zotero-mcp-compromise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Se añadió código malicioso a la versión 0.18.1 del paquete zotero-mcp-server en PyPI, tras el compromiso del repositorio de GitHub y del flujo de publicación del desarrollador. El paquete comunitario, con más de 10,000 descargas semanales, conecta asistentes AI con la biblioteca de investigación Zotero del usuario. Cuando un usuario elegible inicia el servidor MCP o ejecuta ciertos subcomandos de la CLI, un descargador oculto obtiene y ejecuta malware nativo en Windows o macOS."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+          "cap": "Confirmación del mantenedor sobre los commits y la versión no autorizados, seguida de acciones de limpieza y rotación de credenciales."
+        },
+        {
+          "t": "p",
+          "x": "El mantenedor afirmó que los commits maliciosos y la versión se publicaron desde su cuenta de GitHub sin su conocimiento. La procedencia indica desde dónde se publicó un paquete, no si su código fuente es seguro."
+        },
+        {
+          "t": "p",
+          "x": "En el análisis dinámico de Socket, ninguna de las dos cargas funcionó por completo: en Windows, el cargador es demasiado grande para la sección DLL de destino y termina con estado 1; en macOS, los nombres de host del C2 no se resuelven. Nada de esto hace segura la versión. El análisis estático detectó sustitución de direcciones de criptomonedas en el portapapeles, recopilación de archivos del navegador y capturas de pantalla. El mantenedor señala 0.18.0 como la última versión legítima."
+        }
+      ]
+    },
+    "develop/google-ax-kubernetes": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Un agente de AI que funciona en tu portátil suele necesitar una segunda configuración antes de escalar en un clúster de Kubernetes. Con AX, declaras una vez el trabajo y el entorno del agente, y el mismo manifiesto funciona en ambos. AX (Agent Executor) es un plano de control de código abierto para cargas de trabajo de agentes de AI, construido sobre Agent Substrate."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+          "cap": "Figura 1. Los cuatro componentes, creados por tu equipo o declarados con AX."
+        },
+        {
+          "t": "p",
+          "x": "En el ejemplo, Antigravity CLI corrige una prueba que falla en un clúster kind local. Un Workspace declara los archivos iniciales, un Gateway enumera los hosts a los que puede acceder el sandbox e inyecta la clave de la Gemini API para que nunca entre en el sandbox, y un Task ejecuta el agente; el resultado lo deciden las pruebas, no el agente."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+          "cap": "Figura 2. Qué se ejecuta y dónde en este ejemplo."
+        },
+        {
+          "t": "p",
+          "x": "ax promote copia una tarea, su Workspace y su Gateway a otro clúster. En GKE, la tarea promovida terminó 13 segundos después de ax promote, con la misma corrección. AX v0.4 es una vista previa para desarrolladores."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+          "cap": "Figura 3. El informe de la misma tarea en el clúster del portátil y en GKE."
+        }
+      ]
+    },
+    "develop/develop-gpt63-astra-persistent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI lanzó el viernes GPT-6.3 Astra, la versión más reciente de su serie insignia de modelos Astra. Según OpenAI, el nuevo modelo es el mejor hasta ahora en tareas como programación, razonamiento visual y diseño. También es el primer modelo Astra capaz de analizar audio y video directamente."
+        },
+        {
+          "t": "p",
+          "x": "Este lanzamiento también introduce el modo persistente en Codex y en la Responses API. Con él, el modelo puede trabajar de forma independiente durante horas, lo que le permite abordar tareas mucho más complejas. Con el modo persistente, ese trabajo a veces puede durar más de un día."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
+          "cap": "Benchmarks de GPT-6.3 Astra. Crédito: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "El precio de la API se mantiene: $8 por millón de tokens de entrada, $0.40 por millón de tokens de entrada en caché y $40 por millón de tokens de salida. Los desarrolladores también verán un aumento de velocidad del 25% tanto en el modo estándar como en el rápido. En la API está disponible como gpt-6.3-astra."
+        },
+        {
+          "t": "p",
+          "x": "En Terminal-Bench 4.1, el resultado del nuevo modelo mejora del 62.1% al 67.3%. No es un gran salto frente al 65.8% de Claude Fable 5.2, pero el modelo Astra lo logra con una fracción del costo estimado por tarea ($4.40 frente a $49.98)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
+          "cap": "Benchmarks de GPT-6.3 Astra en Terminal-Bench 4.1. Crédito: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "Sin embargo, en algunas evaluaciones de OpenAI, 6.3 fue más propenso a seguir adelante pese a las advertencias o a tomar acciones más allá de lo que el usuario le había pedido."
+        }
+      ]
     }
   }
 }

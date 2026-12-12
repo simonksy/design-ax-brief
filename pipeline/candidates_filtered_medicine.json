@@ -1,133 +1,68 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 336,
   "items": [
-    {
-      "title": "MHRA seeks views on software and AI medical devices improvements",
-      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-      "source": "GOV.UK (MHRA)",
-      "category": "medicine",
-      "published_iso": "2026-12-11T10:01:47+00:00",
-      "excerpt": "UK regulator MHRA opened consultation on improvements for software and AI medical devices; its draft Predetermined Change Control Plan guidance is the first commitment delivered after the government accepted the National Commission's recommendations.",
-      "og_image": null,
-      "cluster": "c0"
-    },
-    {
-      "title": "Draft guidance on Predetermined Change Control Plans (PCCPs)",
-      "url": "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
-      "source": "GOV.UK (MHRA)",
-      "category": "medicine",
-      "published_iso": "2026-12-11T09:30:05+00:00",
-      "excerpt": "MHRA draft guidance lets makers of software-enabled medical devices and IVDs (including AI/ML devices) pre-agree planned post-market model changes; consultation closes 12 Feb 2027.",
-      "og_image": null,
-      "cluster": "c0"
-    },
-    {
-      "title": "FDA classifies software device to aid in the prediction or diagnosis of sepsis into class II",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
-      "source": "Federal Register (FDA)",
-      "category": "medicine",
-      "published_iso": "2026-12-09T05:00:00+00:00",
-      "excerpt": "FDA final order codifies 'software device to aid in the prediction or diagnosis of sepsis' (advanced algorithms on patient-specific data, adjunctive use) as class II with special controls, so future sepsis-AI tools can use the 510(k) path; trade press links it to Prenosis' Sepsis ImmunoScore De Novo.",
-      "og_image": null
-    },
-    {
-      "title": "FDA clears AI-enabled device and software for measuring cardiac timing intervals",
-      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals",
-      "source": "Cardiovascular Business",
-      "category": "medicine",
-      "published_iso": "2026-12-10T18:08:40+00:00",
-      "excerpt": "FDA granted 510(k) clearance to Aventusoft's Hemotag Vitals device and AI analysis software, which noninvasively measures cardiac timing intervals (the heart's mechanical events) to flag heart-failure decline hours to weeks before an event, across inpatient, clinic and home use.",
-      "og_image": "https://cardiovascularbusiness.com/sites/default/files/styles/top_stories/public/2026-12/aventusoft_hemotag_vitals_device_and_ai_analysis_noninvasive_cardiac_timing_intervals_for_heart_failure.jpg.webp?itok=WbxI3oTD"
-    },
-    {
-      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
-      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
-      "source": "Healthcare Dive",
-      "category": "medicine",
-      "published_iso": "2026-12-11T05:00:14-05:00",
-      "excerpt": "Labcorp users can connect their lab results to ChatGPT to inform conversations with the AI model, following a similar Quest Diagnostics integration.",
-      "og_image": "https://imgproxy.divecdn.com/K9LrI20_YWtyKQjS3n12Sijtc1fFml03PpoNEhoKlEE/g:nowe:0:0/c:1500:847/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp"
-    },
     {
       "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
       "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
       "source": "Endpoints News",
       "category": "medicine",
       "published_iso": "2026-12-10T19:14:39+00:00",
-      "excerpt": "FDA's first deputy commissioner for technology, Jared Seehafer, signalled heavier postmarket oversight for generative-AI medical devices rather than front-loaded premarket review.",
-      "og_image": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg"
-    },
-    {
-      "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
-      "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
-      "source": "MedCity News",
-      "category": "medicine",
-      "published_iso": "2026-12-10T01:26:18+00:00",
-      "excerpt": "A study found AI scoring of liver imaging captured on routine scans identified heart-failure risk, including in patients otherwise classed as low-risk.",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg",
+      "excerpt": "FDA deputy commissioner for technology Jared Seehafer says enhanced postmarket monitoring will be key for generative AI medical devices, with formal guidance expected by fiscal year 2027.",
+      "og_image": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
       "history_match": {
-        "score": 0.273,
-        "date": "2026-11-27",
-        "url": "https://academic.oup.com/ehjdh/advance-article/doi/10.1093/ehjdh/ztag187/9115906",
-        "title": "Deep Learning Analysis of Korotkoff Sounds for Heart Failure Detection: A Prospective Multicentre Observational Study",
+        "score": 0.175,
+        "date": "2026-12-05",
+        "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
         "band": "related"
       }
     },
     {
-      "title": "Zocdoc Teams Up with OpenAI to Support Real-Time Appointment Booking",
-      "url": "https://medcitynews.com/2026/12/zocdoc-teams-up-with-openai-to-support-real-time-appointment-booking/",
-      "source": "MedCity News",
+      "title": "AI scribes lost their edge. Now they're trying on new identities",
+      "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
+      "source": "Endpoints News",
       "category": "medicine",
-      "published_iso": "2026-12-10T00:49:34+00:00",
-      "excerpt": "Zocdoc is partnering with OpenAI so patients can find providers and book real-time healthcare appointments directly inside ChatGPT.",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2019/11/GettyImages-1046683048.jpg"
+      "published_iso": "2026-12-10T14:00:46+00:00",
+      "excerpt": "AI scribe startups court insurers, pharma and billers as Microsoft and Epic grab 46% of a $950M ambient documentation market.",
+      "og_image": "https://endpoints.news/wp-content/uploads/2025/10/AI-health-shutterstock-1.jpg"
     },
     {
-      "title": "10 years of showing our work in health and AI",
-      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
-      "source": "Google (The Keyword)",
+      "title": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+      "source": "STAT",
       "category": "medicine",
-      "published_iso": "2026-12-11T17:00:00+00:00",
-      "excerpt": "Ten years after its JAMA diabetic-retinopathy deep-learning paper, Google reviews a decade of peer-reviewed health AI and says it is moving from benchmarks and simulated OSCEs to prospective evaluation, including a nationwide randomized study of AI in real-world virtual care with clinical partners.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.width-1300.png"
-    },
-    {
-      "title": "Partnering with scientists and clinicians to advance cancer research",
-      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
-      "source": "Google (The Keyword)",
-      "category": "medicine",
-      "published_iso": "2026-12-09T17:00:00+00:00",
-      "excerpt": "Google details how researchers and clinicians use its AI tools to study tumor DNA, explore earlier cancer detection and tackle treatment resistance in breast and lung cancer.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_triptych_2784x156.width-1300.jpg",
+      "published_iso": "2026-12-09T19:41:20+00:00",
+      "excerpt": "Federal and state officials acknowledged confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/ai_summit_2026-1776-1024x576.jpg",
       "history_match": {
-        "score": 0.164,
-        "date": "2026-11-24",
-        "url": "https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo",
-        "title": "Can AI spot breast cancer earlier? NHS launches world's largest trial to find out",
+        "score": 0.188,
+        "date": "2026-11-13",
+        "url": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
+        "title": "FDA, CMS look to collaborate with states on health AI",
         "band": "related"
       }
     },
     {
-      "title": "In eye surgery, UCLA spinoff aims to create a new robotics category",
-      "url": "https://www.medtechdive.com/news/in-eye-surgery-ucla-spinoff-aims-to-create-a-new-robotics-category/876484/",
-      "source": "MedTech Dive",
+      "title": "The FDA's new technology chief sees AI, other tools as 'supporting our experts'",
+      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/",
+      "source": "STAT",
       "category": "medicine",
-      "published_iso": "2026-12-08T10:29:00-05:00",
-      "excerpt": "Horizon Surgical Systems, a UCLA spinoff, is building a robot with AI-aided visualization that that will first target cataract surgery, aiming to make the high-volume procedure safer and more efficient.",
-      "og_image": "https://imgproxy.divecdn.com/fw6_6kICoHRjzw6V__xe3b78QmaHTqrnqkeTzTehIPw/g:nowe:2:0/c:796:450/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib3Jpem9uX0ZJSF8ucG5n.webp"
+      "published_iso": "2026-12-09T09:30:00+00:00",
+      "excerpt": "The FDA is ramping up regulation of AI; its first deputy commissioner of technology, Jared Seehafer, outlines how he will oversee AI device review and internal AI use.",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2016/06/AP_1603241516216061-1024x576.jpg"
     },
     {
-      "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+      "title": "AI-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority diagnostic study",
       "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext",
       "source": "The Lancet Digital Health",
       "category": "medicine",
-      "published_iso": "2026-12-09T21:05:47+00:00",
-      "excerpt": "Prospective multicentre Dutch study: AI-assisted multiparametric ultrasound missed non-inferiority vs MRI for ISUP grade >=2 prostate cancer but stayed within the margin for higher-grade disease, suggesting a cheaper route to diagnostics (date via Crossref; thelancet.com blocks fetch).",
+      "published_iso": "2026-12-09T14:42:36+00:00",
+      "excerpt": "Prospective Dutch multicentre study: non-inferiority of AI-assisted mpUS vs MRI was not shown for ISUP grade >=2 prostate cancer, but higher-grade disease (ISUP >=3, cribriform/intraductal) stayed within the margin; AI ultrasound may widen access to prostate diagnostics. (Date from Lancet online-first RSS; Crossref record not yet registered.)",
       "og_image": null,
       "history_match": {
-        "score": 0.312,
+        "score": 0.305,
         "date": "2026-12-11",
         "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
         "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
@@ -135,119 +70,140 @@
       }
     },
     {
-      "title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00057-9/fulltext",
-      "source": "The Lancet Digital Health",
+      "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+      "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+      "source": "MedCity News",
       "category": "medicine",
-      "published_iso": "2026-12-07T20:27:03+00:00",
-      "excerpt": "A federated, one-shot lossless algorithm runs target-trial emulation across decentralised EHRs to screen existing drugs for Alzheimer's disease repurposing without pooling patient data (date via Crossref).",
-      "og_image": null
-    },
-    {
-      "title": "Clinical effectiveness and cost analysis of BPEasy app for artificial intelligence-driven stool evaluation before colonoscopy",
-      "url": "https://www.nature.com/articles/s41746-026-03552-y",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-09T00:00:00+00:00",
-      "excerpt": "In a 500-patient RCT, an AI smartphone app that grades stool photos before colonoscopy raised adequate bowel preparation to 90.0% vs 82.4% (excellent 80.0% vs 54.8%) and was cost-saving; adenoma detection did not differ.",
-      "og_image": null
-    },
-    {
-      "title": "RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline reinforcement learning",
-      "url": "https://www.nature.com/articles/s41746-026-03490-9",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-10T00:00:00+00:00",
-      "excerpt": "Offline reinforcement-learning model trained on Chinese EHR data recommends patient-specific guideline-directed heart-failure medication to address risk-benefit uncertainty in GDMT.",
-      "og_image": null
-    },
-    {
-      "title": "Anti-AI bias against medical reports perceived as generated by large language models",
-      "url": "https://www.nature.com/articles/s41746-026-03599-x",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Two-center study finds medical reports perceived as LLM-generated are rated more negatively than human-written ones, and examines how raters' domain expertise shapes the bias.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03599-x/MediaObjects/41746_2026_3599_Fig1_HTML.png",
+      "published_iso": "2026-12-10T01:26:18+00:00",
+      "excerpt": "A study found AI scoring of liver images on routine scans identified heart-failure risk even in patients otherwise considered low-risk.",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg",
       "history_match": {
-        "score": 0.195,
-        "date": "2026-11-18",
-        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756",
-        "title": "Clinician Acceptance of Large Language Model–Generated Discharge Summaries",
+        "score": 0.269,
+        "date": "2026-11-27",
+        "url": "https://academic.oup.com/ehjdh/advance-article/doi/10.1093/ehjdh/ztag187/9115906",
+        "title": "Deep Learning Analysis of Korotkoff Sounds for Heart Failure Detection: A Prospective Multicentre Observational Study",
         "band": "related"
       }
     },
     {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48346",
-      "source": "JAMA Network Open",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+      "source": "BBC News",
       "category": "medicine",
-      "published_iso": "2026-12-10T16:30:50+00:00",
-      "excerpt": "Study builds a taxonomy of harms, benefits and contextual factors in generative AI chatbot responses to users disclosing suicide risk, noting there is no best-practice guidance (date via Crossref).",
+      "published_iso": "2026-12-08T23:12:06+00:00",
+      "excerpt": "Doctors issue a warning as families of two teenagers who died blame ChatGPT, calling for more awareness of risks when young people treat AI as a friend.",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
+      "url": "https://www.nature.com/articles/s41467-026-79653-9",
+      "source": "Nature Communications",
+      "category": "medicine",
+      "published_iso": "2026-12-10T00:00:00Z",
+      "excerpt": "Study of bidirectional human-AI collaboration paradigms in brain tumour MRI assessment shows both expert readers and the AI agent improve diagnostic performance when they exchange outputs.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png"
+    },
+    {
+      "title": "Deep learning-based cross-modal synthesis of regional tau PET from amyloid PET images for Alzheimer's disease assessment",
+      "url": "https://www.nature.com/articles/s41598-026-83223-w",
+      "source": "Scientific Reports",
+      "category": "medicine",
+      "published_iso": "2026-12-11T00:00:00Z",
+      "excerpt": "A deep learning model synthesizes regional tau PET from amyloid PET, aiming to give Alzheimer's assessment tau information without the cost of a second tracer scan.",
       "og_image": null
     },
     {
-      "title": "From AI-ECG To Broader Clinical AI — Understanding the Downstream Consequences of Algorithm Error",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIp2600722",
-      "source": "NEJM AI",
+      "title": "Deep learning segmentation of the mandibular condyle trained on unilateral TMJ CBCT: morphological assessment and transfer to bilateral scans",
+      "url": "https://www.nature.com/articles/s41598-026-84148-0",
+      "source": "Scientific Reports",
       "category": "medicine",
-      "published_iso": "2026-12-11T15:00:00+00:00",
-      "excerpt": "NEJM AI perspective: when disease prevalence is low, even accurate AI-ECG algorithms generate many false positives and downstream testing, raising deployment concerns for clinical AI broadly (date via Crossref).",
-      "og_image": "https://ai.nejm.org/cms/asset/b8622559-f5e4-4b3b-b24a-6e9364aad889/aip2600722_f1.jpg"
+      "published_iso": "2026-12-12T00:00:00Z",
+      "excerpt": "A residual-encoder nnU-Net trained only on unilateral TMJ cone-beam CT (261 scans, 125 patients) segments the mandibular condyle and transfers to bilateral scans for dental morphology assessment.",
+      "og_image": null
     },
     {
-      "title": "The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium",
-      "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/",
-      "source": "STAT",
+      "title": "Dr Bachelot on AI-Based Risk Stratification in High-Risk, Node-Positive, HR+/HER2- Breast Cancer",
+      "url": "https://www.onclive.com/view/dr-bachelot-on-ai-based-risk-stratification-in-high-risk-node-positive-hr-her2-breast-cancer",
+      "source": "OncLive",
       "category": "medicine",
-      "published_iso": "2026-12-09T15:15:58+00:00",
-      "excerpt": "STAT's AI Prognosis: takeaways from the ML4H symposium in Sydney, including researchers arguing for slower, evidence-first deployment of health AI.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AIPrognosis_Wordpress_MLHC-1024x576.jpg"
+      "published_iso": "2026-12-11T21:15:00+00:00",
+      "excerpt": "Thomas Bachelot discusses using an AI pathology test to refine relapse risk in high-risk, node-positive HR+/HER2- breast cancer (SABCS 2026).",
+      "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/e4310ed83f55467d5f1c26a5e10f170843af7552-1280x720.png?w=1200&fit=max&q=75&fm=png"
+    },
+    {
+      "title": "DermaSensor Announces Passing 1,000 US Providers and International Expansion with UK and New Zealand Authorizations",
+      "url": "https://www.dermasensor.com/news/dermasensor-announces-passing-1000-us-providers-and-international-expansion-with-uk-and-new-zealand-authorizations/",
+      "source": "DermaSensor",
+      "category": "medicine",
+      "published_iso": "2026-12-09T14:40:25+00:00",
+      "excerpt": "Since its 2024 FDA De Novo, the AI skin-cancer evaluation device has passed 1,000 US primary-care providers and gained UK and New Zealand authorizations. (Off-list company release; on-list outlets had no dermatology AI deployment item.)",
+      "og_image": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+    },
+    {
+      "title": "AI-Generated Patient 'Neighborhoods' Could Guide Treatment Insights for Cancer",
+      "url": "https://www.dana-farber.org/newsroom/news-releases/2026/ai-generated-patient-neighborhoods-could-guide-treatment-insights-for-cancer",
+      "source": "Dana-Farber Cancer Institute",
+      "category": "medicine",
+      "published_iso": "2026-12-10T12:00:00Z",
+      "excerpt": "A Dana-Farber deep learning system (Cell) groups 16,000+ previously treated patients into biomarker 'neighborhoods' across cancer types; a CDKN2A-deletion neighborhood showed less durable response to cytotoxic chemotherapy. (Off-list institution release; Cell paper URL not resolvable yet.)",
+      "og_image": null
+    },
+    {
+      "title": "In eye surgery, UCLA spinoff aims to create a new robotics category",
+      "url": "https://www.medtechdive.com/news/in-eye-surgery-ucla-spinoff-aims-to-create-a-new-robotics-category/876484/",
+      "source": "MedTech Dive",
+      "category": "medicine",
+      "published_iso": "2026-12-08T10:29:00-05:00",
+      "excerpt": "Horizon Surgical Systems is building an AI-aided cataract-surgery robot with an AI visualization system and planned autonomous steps the surgeon can override.",
+      "og_image": "https://imgproxy.divecdn.com/fw6_6kICoHRjzw6V__xe3b78QmaHTqrnqkeTzTehIPw/g:nowe:2:0/c:796:450/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib3Jpem9uX0ZJSF8ucG5n.webp"
+    },
+    {
+      "title": "약국에서 활용 가능한 AI, 어디까지 쓰고 무엇을 조심할까?",
+      "url": "https://www.dailypharm.com/user/news/345656",
+      "source": "데일리팜",
+      "category": "medicine",
+      "published_iso": "2026-12-12T06:00:30+09:00",
+      "excerpt": "약국 현장에서 생성형 AI 도입이 늘지만 환자 개인정보 유출과 약사법 위반 우려가 크다 — 활용 범위와 주의점을 정리한 약국 Q&A.",
+      "og_image": "https://vod.dailypharm.com/new_dailypharm/news/thumbnail/2026/12/11/e36fd596-d9d5-4b2c-9d85-494921232666.jpg"
+    },
+    {
+      "title": "Qure.ai to Introduce Care Coordination Platform, New AI Reporting Capability",
+      "url": "http://www.itnonline.com/content/qureai-introduce-care-coordination-platform-new-ai-reporting-capability",
+      "source": "Imaging Technology News",
+      "category": "medicine",
+      "published_iso": "2026-11-30T09:25:49-06:00",
+      "excerpt": "At RSNA 2026 Qure.ai launches next-gen qTrack, an agentic-AI care coordination platform letting hospitals build and run their own follow-up care protocols, plus new AI reporting.",
+      "og_image": "http://www.itnonline.com/sites/default/files/Qure%20ai.png",
+      "history_match": {
+        "score": 0.191,
+        "date": "2026-12-03",
+        "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
+        "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Partnering with scientists and clinicians to advance cancer research",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+      "source": "Google",
+      "category": "medicine",
+      "published_iso": "2026-12-09T17:00:00+00:00",
+      "excerpt": "How researchers and clinicians use Google's AI tools to study tumor DNA, explore earlier detection and tackle treatment resistance. (Off-list blog.google; low priority.)",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_triptych_2784x156.width-1300.jpg"
     }
   ],
   "dedup": {
-    "dropped": 4,
-    "kept": 19,
+    "dropped": 5,
+    "kept": 17,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 4,
-    "same_story_pairs": [
-      [
-        "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-        "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps",
-        0.418
-      ]
-    ]
+    "review": 5,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "Randomized Evaluation of an Autoimmune Disease Prediction Model — AURA (AUtoimmune Risk Assessment)",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600112"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "AI triage algorithms yield varied results in real-world use",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/artificial-intelligence-preview/article/16425184/ai-triage-algorithms-yield-varied-results-in-realworld-use"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Synthetic data to lower barriers towards equitable artificial intelligence in rapid diagnostic test interpretation",
-      "url": "https://www.nature.com/articles/s41746-026-03380-0"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "MDCalc launches a 'rumble strip' for doctors using generative AI tools",
-      "url": "https://www.statnews.com/2026/11/11/mdcalc-launches-crosscover-rumble-strip-for-clinical-ai-chatbots/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00137-8/fulltext"
-    },
     {
       "date": "2026-11-13",
       "title": "Artificial Intelligence Use in Interventional Clinical Trials Registered on ClinicalTrials.gov",
@@ -972,6 +928,31 @@
       "date": "2026-12-11",
       "title": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
       "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "FDA clears AI-enabled device and software for measuring cardiac timing intervals",
+      "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "FDA classifies software device to aid in the prediction or diagnosis of sepsis into class II",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "MHRA seeks views on software and AI medical devices improvements",
+      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Clinical effectiveness and cost analysis of BPEasy app for artificial intelligence-driven stool evaluation before colonoscopy",
+      "url": "https://www.nature.com/articles/s41746-026-03552-y"
     }
   ]
 }

@@ -13669,6 +13669,128 @@
           "x": "两家公司今后将根据试用版的使用情况和读者反馈，改进英文译文的显示方式和翻译质量。"
         }
       ]
+    },
+    "books/skyhorse-grok-piracy-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+        },
+        {
+          "t": "p",
+          "x": "据Reuters报道，由Simon & Schuster发行的独立出版社Skyhorse Publishing于12月11日星期五起诉SpaceX旗下的人工智能部门，指控其使用该出版社的图书训练Grok聊天机器人。"
+        },
+        {
+          "t": "p",
+          "x": "这份针对SpaceX Super Intelligence Corp、向US District Court for the Northern District of California（美国加利福尼亚北区联邦地区法院）提交的诉状称，该公司从“影子图书馆”“盗版”了Skyhorse的作品，用来教Grok回应人类的提示。诉状就版权侵权寻求未具体说明金额的金钱赔偿。"
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse拥有超过12,000种图书，诉状称其中相当一部分是关于烹饪、园艺、飞蝇钓毛钩制作、手工艺和户外等主题的实用类和指南类图书。"
+        },
+        {
+          "t": "p",
+          "x": "报道称，SpaceXSI的发言人没有立即回应置评请求。"
+        },
+        {
+          "t": "p",
+          "x": "就在几天前，The New York Times起诉了同一家SpaceX部门，称Grok使用了该报数百万篇文章进行训练。"
+        }
+      ]
+    },
+    "books/snowflake-arctic-books3-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Brunelleschi's Dome和Michelangelo and the Pope's Ceiling的作者Ross King于2026年12月10日对Snowflake Inc.提起拟议集体诉讼，指控该公司用一个包含约196,640本盗版书的数据集训练其Arctic AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "诉状称，Books3“被完整收录”于RedPajama中，Snowflake为开发2024年4月24日发布的Arctic，“反复下载、复制并处理了这些作品”。诉状列出King的六本书“被放入Books3数据集”。"
+        },
+        {
+          "t": "p",
+          "x": "诉状仅有一项直接版权侵权诉由。法定赔偿为每部作品$750至$30,000；若适用于全部196,640本书，仅最低额就约达$147.5 million ，这是PPC Land的计算，诉状本身并未提出。"
+        },
+        {
+          "t": "p",
+          "x": "这是针对Snowflake的第二起Books3集体诉讼。此前Darius H. James在Montana提起的诉讼目前处于证据开示阶段。在该案中，Snowflake称其使用Books3训练开放权重的Arctic模型属于“典型的合理使用”。"
+        }
+      ]
+    },
+    "books/cbc-prize-pangram-flags": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+          "cap": "2011年1月7日，Ottawa一处书架上的书。Sean Kilpatrick/The Canadian Press."
+        },
+        {
+          "t": "p",
+          "x": "今年获得CBC文学奖的三部作品中，有两部——短篇小说（“A Season of Crows”）和诗歌（“The Hydrangea”）——被指由AI创作。美国AI研究者Jenna Russell用AI检测工具Pangram检测了这些作品。"
+        },
+        {
+          "t": "p",
+          "x": "两位获奖者都否认使用AI，同时拒绝了National Post的采访。CBC为其“严格的两级评审流程”辩护。Writers' Union负责人John Degan说：“证明作品出自人类之手，不是作者的责任。”"
+        },
+        {
+          "t": "p",
+          "x": "Russell团队还用分析结构与内容的StoryScope进行了检测，“A Season of Crows”在内容上同样被判定为AI-written。专栏作家Jack Mitchell用Pangram检测了其他短篇小说决选作品，结果全部显示为100%人类创作。"
+        },
+        {
+          "t": "p",
+          "x": "Mitchell认为，丑闻在于评审：AI文风与2026年CanLit评审团所追求的完全契合。"
+        }
+      ]
+    },
+    "books/hasbro-scarlett-elevenreader": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "互动有声书《Clue Presents: The Hound of the Baskervilles》将Arthur Conan Doyle的福尔摩斯故事（Sherlock-Holmes-Geschichte）与Hasbro的推理游戏Clue结合在一起。用户首次可以在收听时与Miss Scarlett交谈。该有声书可通过ElevenReader应用免费收听。"
+        },
+        {
+          "t": "p",
+          "x": "Hasbro旗下的Sixth Wall为此提供CharacterOS。该系统旨在确保这个数字角色忠于自身的性格和角色定位。Hasbro于2026年6月推出Sixth Wall，将其定位为面向授权角色体验的AI工作室（KI-Studio），并宣布与ElevenLabs建立合作。"
+        },
+        {
+          "t": "p",
+          "x": "对Hasbro而言，关键在于把知名品牌从玩具和传统游戏延伸到数字娱乐领域。Hasbro在公告中没有披露该项目的收入或财务贡献。"
+        },
+        {
+          "t": "p",
+          "x": "2026年第三季度，Hasbro营收较上年同期增长百分之十五；Wizards and Digital Gaming部门增长百分之三十一。"
+        }
+      ]
+    },
+    "books/books-kimkeumhee-ai-illustration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+          "cap": "小说家金锦姬。创批提供"
+        },
+        {
+          "t": "p",
+          "x": "小说家金锦姬的新书在出版过程中，被曝出版社未经作者同意加入了人工智能(AI)插画，双方由此产生纠纷。此前，Geulhangari出版社以“虚假AI译者”名义出版的图书也引发争议，出版界围绕AI使用的问题接连浮现。"
+        },
+        {
+          "t": "p",
+          "x": "涉事图书是原定于11月中旬由天主教出版社出版的散文集《小小的恩典》。编辑过程中，出版社未经作者同意，在正文中插入了25张用AI绘制的插画。金锦姬表示：“我提出抗议后，对方承认那些图确实是AI生成的，还说是为了增加书的页数才放进去的。”她还说：“作为作家我感到受辱，觉得这完全没有对人的尊重。”"
+        },
+        {
+          "t": "p",
+          "x": "金锦姬说，她要求天主教出版社解除合同，并表示愿意退还预付金，但出版社一个多月都没有回复。此后，她改由自己经营的Pepperoni出版社推进出版，《小小的恩典》目前正在预售，预定出版日为24日。"
+        },
+        {
+          "t": "p",
+          "x": "天主教出版社表示，“在尚未最终确定的正文样稿中包含了使用AI制作的插画，对于事先未能充分说明和沟通一事已经道歉”，并已根据作者的解约要求停止制作工作。不过，出版社认为作者在解约程序尚未完成的情况下推进出版，因此发送e-mail，要求就合同所涉作品的使用范围、已付预付金的退还以及制作费用结算等问题进行协商。"
+        }
+      ]
     }
   }
 }

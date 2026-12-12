@@ -16164,6 +16164,169 @@
           "x": "0:00 イントロ · 0:16 プロトタイプでのモーションフレーム自動再生設定 · 0:45 モーション再生のループオプション · 1:16 遷移のイージング・タイミング変数 · 2:14 Appearanceパネルでのモード切り替え · 2:42 Figmaエージェントでのプロトタイピング · 2:54 キャンバスにプロンプトを書く · 3:36 エージェントの実行 · 3:57 プロトタイプのテスト · 4:30 アウトロ"
         }
       ]
+    },
+    "design/lovable-lovabench-apps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
+        },
+        {
+          "t": "p",
+          "x": "Lovableは、モデルやプロンプト、チェックポイントの評価に使う社内ベンチマーク「LovaBench」の仕組みを初めて公開した。公開されているコーディングベンチマークのスコアは、Lovable上での性能を確実には予測できなかった。高スコアでもユーザーに好まれないアプリを作るモデルがあったのだ。"
+        },
+        {
+          "t": "p",
+          "x": "LovaBenchは、人々がLovableで作る種類のアプリを再現する。二つのAIエージェントがユーザー役を担う。一方はビルド中の質問に答え、もう一方の審査役は完成したアプリをブラウザでテストし、ワークフローや、さまざまな画面サイズでのデザインとレイアウトを確認する。サンプルごとに独自のルーブリックがあり、0から1の間で基準を定めたスコアを付ける。"
+        },
+        {
+          "t": "p",
+          "x": "アプリは13の主要カテゴリーに分類され、LovaBenchは本番環境より複雑なアプリの割合を意図的に高くしている。Model AはLovaBenchで3.6分、本番環境で2.8分、Model Bは7.6分対4.5分を要した。ユーザーのフィードバックと審査役の所見を比べると、審査役はインタラクションと挙動をより重視する。本番のフィードバックに合わせた審査役の調整は現在も進行中だ。"
+        },
+        {
+          "t": "p",
+          "x": "LovaBenchは現在、新しいモデルの評価、ハーネス構成の改善、有用なreasoning-effort（推論努力）レベルの特定に用いる主要フレームワークだ。次の課題は、この指標を最初のビルドの先、つまりデバッグや連携、度重なる変更にまで広げることである。"
+        }
+      ]
+    },
+    "design/tripo-polipop-sketch-print": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+          "cap": "スクリーンショット: Polipop"
+        },
+        {
+          "t": "p",
+          "x": "「あらゆるアイデアを3Dプリントに変えるAIエージェント」をうたうTripoのPolipopは、プリンターの制約を考慮して設計された、プリンター向けの3MFsを出力する。まず3Dプリンターのブランド、機種、構成を選び、テキストや画像、PDFs、既存の3Dモデルでプロンプトを入力する。"
+        },
+        {
+          "t": "p",
+          "x": "All3DPは、標準的なIKEA家具に取り付ける部品として、ノートに描いたスケッチと半分ほど具体的なテキストプロンプトを与えた。特定のサイズと間隔を持つ二本のペグと、ダボを通す直交した二つの貫通穴である。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+          "cap": "ナプキンに描いたようなスケッチと説明程度のプロンプト（スクリーンショット: Polipop）"
+        },
+        {
+          "t": "p",
+          "x": "PolipopはBambu Lab H3C向けの印刷可能なファイルを生成し、ブラケットに荷重がかかると想定してインフィルと壁の数を増やした。「CADプログラムで自分が作ったであろうものと、ほぼそのままのものが出てきた」という。ただし、誰も頼んでいないフィレットが付いていた。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+          "cap": "指定した特徴はすべてスケッチ通りに正確だ（出典: All3DP）"
+        },
+        {
+          "t": "p",
+          "x": "Tripoによると、このエージェントは同社の有機的な生成モデルとCAD操作を組み合わせている。造形可能性のチェックでは、モデルをスライスソフトにかけ、G-codeに問題がないかを調べる。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+          "cap": "適切に寸法が付けられたモデル（スクリーンショット: Polipop）"
+        },
+        {
+          "t": "p",
+          "x": "最初の生成には19クレジットかかり、新規ユーザーには200クレジットが付与される。有料プランは月額$9.99からで、プリント品を販売するには月額$32.99のProプランが必要だ。"
+        }
+      ]
+    },
+    "design/siemens-designcenter-mcp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
+          "cap": "Designcenter MCP Serverにより、対応するLLMsがDesigncenterと接続できるようになり、組織は設計・エンジニアリングのワークフローへのAIの導入と統合の方法をより細かく管理できる"
+        },
+        {
+          "t": "p",
+          "x": "Siemensは、Designcenterソフトウェアポートフォリオのアップデートを発表した。製品開発ワークフローにエンジニアリング特化のIndustrial AIを加えるもので、オープンなAPI-based（APIベース）のModel Context Protocol（MCP）アーキテクチャ、領域特化型AIエージェント、Copilot機能、自動化ツールが含まれる。DesigncenterはSiemensのエンジニアリングソフトウェアポートフォリオの新名称で、従来NXソフトウェアに関連付けられていた機能をまとめたものだ。"
+        },
+        {
+          "t": "p",
+          "x": "対応するAIアプリケーションやエージェントはDesigncenter MCPサーバーを通じて接続する。Teamcenterで管理されるエンジニアリングデータと組み合わせることで、AIがエンジニアリングの文脈にアクセスできる一方、組織はAIの導入方法を管理できる。領域特化型エージェントとCopilot機能は、エンジニアが不慣れな設計を理解し、自然言語でエンジニアリング知識を検索し、検証チェックを実行し、ドキュメント作成を自動化するのを支援する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
+          "cap": "Digital Thread Explorerは、設計、シミュレーション、製造、品質にわたるエンジニアリング情報の関係を可視化する"
+        },
+        {
+          "t": "p",
+          "x": "ブラウザベースのエンジニアリング環境が拡充され、Designcenter VisualizerはCADデータからのフォトリアルな可視化をより多くの関係者に届ける。Designcenter Solid Edgeには、Design CopilotとAgentic Mode（Early Access Program）が加わり、ファイルのエクスポート、プロパティの確認、図面作成などの作業をこなす。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
+          "cap": "Designcenter Visualizerは、正確なCADデータに基づくフォトリアルな可視化を、より幅広い関係者が利用できるようにする。"
+        }
+      ]
+    },
+    "design/jyp-agent-experience-designer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+        },
+        {
+          "t": "p",
+          "x": "海外でAIエージェントの行動や関係性の体験を設計する人材を独立した職種として採用する動きが続く中、JYPエンターテインメントの技術子会社ブルーガレージが去る8日、「AI Artist / Agent Experience Designer」の採用を開始した。Wantedの求人によると、この職種はAIアーティストの行動原理と相互作用の方法を設計する。従来のUI·UXデザイナーが画面とユーザーフローを扱ってきたとすれば、この職種は画面の向こうで話し、記憶し、反応するAIの動作方法をデザインする。"
+        },
+        {
+          "t": "p",
+          "x": "主な業務は、AIアーティストのペルソナと状況ごとの判断、自律的な行動様式の設計であり、記憶と感情、ユーザーとの関係、状況的文脈を反映した情報構造とインタラクションロジックも構築する。何を覚え何を忘れるか、関係が深まるにつれて行動がどう変わるか、AIが先に話しかけたり会話を終えたりする基準は何かを、一つのシステムとして具体化しなければならない。LLM APIとプロンプトエンジニアリングを活用したプロトタイピングと体験検証、評価基準の策定も含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "Salesforceは2025年に「エージェント体験デザイン」を新たな専門分野として提示し、Microsoftも2026年にエージェントデザインのガイドラインを公開した。人工知能デザイン協会はこれを、エージェント体験デザイナーを明記した国内初の採用事例であり、「AXデザイナーの時代を告げる号砲」と評価した。"
+        }
+      ]
+    },
+    "design/flora-ivy-assistant": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "P5P40dVJKKA"
+        },
+        {
+          "t": "p",
+          "x": "Ivyはクリエイティブアシスタントだ。Figma、Photoshop、After Effects、Blender、Premiereなど、すでに使っているツールの中で作業し、編集可能なままのファイルで成果物を返す。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+          "cap": "ムードボードからブランドキャンペーン画像へ。Ivyで制作。"
+        },
+        {
+          "t": "p",
+          "x": "作りたいものをIvyに伝え、参考資料をいくつか共有する。Ivyはアプリを開いて作業し、すべての変更を個別のレイヤーに残すため、そのまま残すことも、変更することも、取り消すこともできる。作業の様子は一つの無限キャンバス上で見守ることができ、判断が必要になるとIvyは手を止めて尋ねる。Ivyは無料で使え、現在はMacアプリ(Apple silicon)として提供されている。Windows、Web、モバイル版も近く登場する。"
+        },
+        {
+          "t": "p",
+          "x": "対応ツールはFigma、Photoshop、Illustrator、InDesign、Paper、After Effects、Premiere Pro、DaVinci Resolve、Jitter、Remotion、Blender、Are.na、Savee、Notion、さらにFLORAのキャンバスモデルだ。Unity、Unreal Engine、Slackにも近く対応する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+          "cap": "WebサイトのスクリーンショットをFigmaの編集可能な画面として再構築した例。"
+        },
+        {
+          "t": "p",
+          "x": "例としては、Figma上に並べた二十通りのロゴの方向性、テキストを編集可能なまま全掲載枠向けにリサイズした一つの広告、30分の画面録画をPremiereで字幕付きの縦型クリップに切り出したもの、静的なFigmaレイアウトを整理されたAfter Effectsコンポジションに変換したもの、絵コンテをBlenderのシーンとして組み上げたもの、そして一枚の製品写真を撮り直し可能なBlenderモデルにしたものがある。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+          "cap": "ロゴを4種類のアスペクト比のアニメーション付きエンドカードに。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+          "cap": "Blenderのプリビズから完成ショットまで。"
+        }
+      ]
     }
   }
 }

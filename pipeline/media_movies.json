@@ -1,7 +1,32 @@
-{"date":"2026-12-12","section":"movies","media":[
-{"id":"ranabaali-hybrid-ai-vfx","type":"image","src":"pipeline/media/ranabaali-hybrid-ai-vfx.jpg"},
-{"id":"renderman28-gpu-ai-denoiser","type":"video","src":"pipeline/media/renderman28-gpu-ai-denoiser.mp4","poster":"pipeline/media/renderman28-gpu-ai-denoiser.jpg"},
-{"id":"mifa-annecy-ai-thinktank-report","type":"image","src":"pipeline/media/mifa-annecy-ai-thinktank-report.jpg"},
-{"id":"indiewire-americans-ai-arts-survey","type":"image","src":"pipeline/media/indiewire-americans-ai-arts-survey.jpg"},
-{"id":"thr-doc-roundtable-ai-truth","type":"image","src":"pipeline/media/thr-doc-roundtable-ai-truth.jpg"}
-]}
+{
+  "date": "2026-12-13",
+  "section": "movies",
+  "media": [
+    {
+      "id": "china-archive-ai-restoration",
+      "type": "image",
+      "src": "pipeline/media/china-archive-ai-restoration.jpg"
+    },
+    {
+      "id": "beyond-fest-no-ai-stance",
+      "type": "image",
+      "src": "pipeline/media/beyond-fest-no-ai-stance.jpg"
+    },
+    {
+      "id": "verge-desi-batman-fan-film",
+      "type": "video",
+      "src": "pipeline/media/verge-desi-batman-fan-film.mp4",
+      "poster": "pipeline/media/verge-desi-batman-fan-film.jpg"
+    },
+    {
+      "id": "hbo-harry-potter-no-ai",
+      "type": "image",
+      "src": "pipeline/media/hbo-harry-potter-no-ai.jpg"
+    },
+    {
+      "id": "thr-ai-women-pinup-bias",
+      "type": "image",
+      "src": "pipeline/media/thr-ai-women-pinup-bias.jpg"
+    }
+  ]
+}

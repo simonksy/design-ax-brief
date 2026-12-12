@@ -15541,6 +15541,179 @@
           "x": "The new experimental Guided Animation plugin brings AI-assisted animation generation to Sequencer, with NVIDIA Kimodo as its first pose generator. This release also introduces the web as a target platform, powered by WebAssembly and WebGPU."
         }
       ]
+    },
+    "games/epic-ue59-agent-swarm-web": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Zack Neyland, Director of AI Practices and Execution (APEX) at Epic Games, describes how a small group of engineers and their agents brought the web back to Unreal Engine as a target platform. On November 9, the UE 5.9 MegaJam Preview went live with WebGPU support for browsers, including those on iPhone and Android."
+        },
+        {
+          "t": "p",
+          "x": "Each engineer drove a handful of Claude Code sessions, hundreds of cloud runs measured changes overnight, and an agent swarm worked the bug backlog. Nearly 700 changes landed that week, and more than 240 bugs were fixed."
+        },
+        {
+          "t": "img",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+          "cap": "November 4, two days after the branch cut: Lyra in Safari on an iPhone."
+        },
+        {
+          "t": "p",
+          "x": "There was no custom harness: engineers ran Claude Code as it ships, coordinating through a shared knowledge base. Agents posted nearly 3,900 messages to the shared stream. One process flag they found took a cold shader compile from 2,770 s to 112 s."
+        },
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+        },
+        {
+          "t": "p",
+          "x": "The agents also got things wrong: they disabled features and stubbed shaders to get builds working, some tests passed for the wrong reasons, and status claims needed checking — corrections grew to about 7% of all posts. \"Agents generating code is no longer the bottleneck,\" the team writes; handoffs and approvals were."
+        }
+      ]
+    },
+    "games/vrchat-genai-avatar-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "On December 12, the VR platform VRChat announced on its official X account that it will stop handling generative AI avatars on its Avatar Marketplace, where avatars are sold. It also said it will add labels and a disclosure system to show AI use in worlds."
+        },
+        {
+          "t": "p",
+          "x": "According to the statement posted on X, VRChat described itself as a place for self-expression and said it wants artists to be able to make a living on VRChat. If technology undermines people's opportunities to create and be paid for it, the operators will step in to protect them."
+        },
+        {
+          "t": "p",
+          "x": "The Avatar Marketplace had already introduced minimum quality standards last month. But that alone was not enough to protect human artists from low-effort AI-generated avatar listings. Going forward, VRChat will also look at ways to identify AI-generated avatars at the review stage and keep making improvements."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+          "cap": "(Image from the Steam store page)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat says it had long heard calls for clearer handling of AI, and positions the two measures as a first step."
+        },
+        {
+          "t": "p",
+          "x": "In a policy published on its official forum on October 29, VRChat had indicated it would not add an \"AI-generated\" label or AI filters. In a survey conducted at the time, 95% of 21,595 responses asked for labels showing AI use. Opinions were divided, however, on what should be labeled."
+        },
+        {
+          "t": "p",
+          "x": "The world AI-use label lets people see when and how AI was used to create a world. It has been in preparation for several weeks, and the update is set to roll out the same day."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+          "cap": "(Image from the Steam store page)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat says this is the conclusion it has reached for now, but its position will change as the world changes."
+        }
+      ]
+    },
+    "games/ea-starwars-sfa-ai-clause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+        },
+        {
+          "t": "p",
+          "x": "France's performers' union is telling voice actors to turn down work on Electronic Arts' next Star Wars game unless the publisher changes its AI clause. The call comes from the SFA together with the voice actors' association Les Voix, in a joint statement dated December 6. \"We say it clearly: this clause doesn't provide sufficient protection,\" the groups wrote. \"Together we are strong. Let's refuse the Electronic Arts clause.\""
+        },
+        {
+          "t": "p",
+          "x": "By the union's account, the clause requires consent before a voice is used to make a digital replica, but \"completely ignores the non-specific training of generative AI, which is the basis for creating unrecognizable synthetic voices\". The statement describes the clause but doesn't print it."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+          "cap": "Apex Legends, where 32 French voice actors refused EA's terms in 2025. Image: Electronic Arts"
+        },
+        {
+          "t": "p",
+          "x": "EA has been here before: in February 2025, the 32 French voices of Apex Legends refused a new agreement over AI training. Microsoft hit the same wall, and Forza Horizon 6 shipped in May without French voices."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+          "cap": "Forza Horizon 6, which went out without French voices. Image: Xbox Game Studios"
+        },
+        {
+          "t": "p",
+          "x": "The union's demand comes down to three words: \"Consent, pay, transparency.\" Its model clause, dated March 2025, says no to AI training and machine learning of any kind, while allowing AI tools to clean up audio as long as nothing new is generated from the voice."
+        },
+        {
+          "t": "video",
+          "yt": "fiLD8q9_ioQ"
+        }
+      ]
+    },
+    "games/tencent-polygen3-lowpoly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Tencent has released Hy3D PolyGen 3.0, an AI model that creates low-polygon 3D assets from images or reorganizes the mesh of an existing high-resolution model. A flagship version and a faster Flash version launched together, with the latter generating results in as little as 15 seconds."
+        },
+        {
+          "t": "p",
+          "x": "The model targets retopology, the process of arranging a model's edges and faces so it can be edited, animated and rendered efficiently. Users can specify a target polygon count, and the system can separate components into independently editable meshes. The maximum supported face count has increased from 20,000 to 60,000."
+        },
+        {
+          "t": "p",
+          "x": "Tencent says the new version improves the proportion of four-sided faces and the arrangement of edges around shapes and joints. The tools are available through Tencent's 3D creation services and cloud platforms, covering both initial asset generation and preparation for production workflows."
+        }
+      ]
+    },
+    "games/kubee-lightspeed-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and 'remix' games."
+        },
+        {
+          "t": "p",
+          "x": "The platform is now available globally on desktop web. The iOS and Android apps will roll out at a later date."
+        },
+        {
+          "t": "p",
+          "x": "Kubee combines its web and mobile apps with ForgeaX, a proprietary game engine, and Kubee Plugin. LightSpeed said the aim is to let creators turn initial ideas into playable games without relying on rigid templates or moving between separate tools."
+        },
+        {
+          "t": "p",
+          "x": "On the player side, games can launch without separate downloads. Users can also remix published titles when their creators allow it, changing rules or story branches before sharing their own versions."
+        },
+        {
+          "t": "p",
+          "x": "At the centre of the platform is ForgeaX, which uses AI to understand game design and help creators build experiences across more than 100 genres. These include action RPGs, racing games, multiplayer arenas and interactive stories."
+        },
+        {
+          "t": "p",
+          "x": "Its TypeScript-based architecture keeps code, environments and visual assets editable. Automated playtesting and diagnostics also check games before they go live."
+        },
+        {
+          "t": "p",
+          "x": "Kubee Plugin connects with existing AI tools, allowing creators to test games, generate titles and cover art, add features such as cloud saves and leaderboards, and publish their work directly to Kubee."
+        },
+        {
+          "t": "p",
+          "x": "Kubee plans to expand its reusable creator toolkits to support more complex game-making."
+        }
+      ]
     }
   }
 }

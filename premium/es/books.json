@@ -13902,6 +13902,128 @@
           "x": "Las empresas mejorarán los modos de visualización y la calidad de la traducción a partir del uso de la versión de prueba y los comentarios de los lectores."
         }
       ]
+    },
+    "books/skyhorse-grok-piracy-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse Publishing, editorial independiente distribuida por Simon & Schuster, demandó el viernes 11 de diciembre a la unidad de inteligencia artificial de SpaceX, a la que acusa de usar sus libros para entrenar el chatbot Grok, informó Reuters."
+        },
+        {
+          "t": "p",
+          "x": "La demanda, presentada ante el US District Court del Distrito Norte de California contra SpaceX Super Intelligence Corp, sostiene que la compañía «pirateó» obras de Skyhorse de «bibliotecas en la sombra» para enseñar a Grok a responder a instrucciones humanas. Reclama una indemnización de cuantía no especificada por infracción de derechos de autor."
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse tiene más de 12,000 libros, y según la demanda una parte sustancial son títulos prácticos y manuales sobre cocina, jardinería, montaje de moscas, manualidades y actividades al aire libre."
+        },
+        {
+          "t": "p",
+          "x": "Los portavoces de SpaceXSI no respondieron de inmediato a una solicitud de comentarios, según el informe."
+        },
+        {
+          "t": "p",
+          "x": "La demanda llega días después de que The New York Times demandara a la misma unidad de SpaceX, alegando que Grok se entrenó con millones de sus artículos."
+        }
+      ]
+    },
+    "books/snowflake-arctic-books3-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ross King, autor de Brunelleschi's Dome y Michelangelo and the Pope's Ceiling, presentó el 10 de diciembre de 2026 una propuesta de demanda colectiva contra Snowflake Inc., a la que acusa de entrenar sus modelos de AI Arctic con un conjunto de datos que contenía unos 196,640 libros pirateados."
+        },
+        {
+          "t": "p",
+          "x": "La demanda afirma que Books3 «fue incluido en su totalidad» en RedPajama y que Snowflake «descargó, copió y procesó repetidamente estas obras» para desarrollar Arctic, lanzado el 24 de abril de 2024. Señala seis libros de King como «incluidos en el conjunto de datos Books3»."
+        },
+        {
+          "t": "p",
+          "x": "Hay un único cargo por infracción directa de derechos de autor. Los daños legales van de $750 a $30,000 por obra; aplicados a los 196,640 libros, solo el mínimo rondaría los $147.5 millones, un cálculo de PPC Land que la demanda no hace."
+        },
+        {
+          "t": "p",
+          "x": "Es la segunda demanda colectiva por Books3 contra Snowflake, tras un caso presentado por Darius H. James en Montana que ya está en fase de exhibición de pruebas. Allí, Snowflake calificó su uso de Books3 para entrenar el modelo de pesos abiertos Arctic como «un caso paradigmático de uso legítimo»."
+        }
+      ]
+    },
+    "books/cbc-prize-pangram-flags": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+          "cap": "Un libro en una estantería en Ottawa, 7 de enero de 2011. Sean Kilpatrick/The Canadian Press."
+        },
+        {
+          "t": "p",
+          "x": "Dos de las tres obras que este año ganaron los premios literarios de la CBC, un cuento («A Season of Crows») y un poema («The Hydrangea»), habrían sido escritas por AI. Una investigadora estadounidense de AI, Jenna Russell, las pasó por Pangram, el detector de AI."
+        },
+        {
+          "t": "p",
+          "x": "Ambos ganadores rechazaron entrevistas con el National Post, aunque negaron haber usado AI. La CBC defendió «un riguroso proceso de jurado en dos niveles». El presidente de la Writers' Union, John Degan, dijo: «No es responsabilidad de los autores demostrar que sus obras son humanas»."
+        },
+        {
+          "t": "p",
+          "x": "El equipo de Russell también analizó el cuento con StoryScope, que examina estructura y contenido; «A Season of Crows» resultó AI-written también en contenido. El columnista Jack Mitchell pasó por Pangram los demás cuentos finalistas, y todos salieron como 100 por ciento de autoría humana."
+        },
+        {
+          "t": "p",
+          "x": "Mitchell sostiene que el escándalo está en el jurado: el estilo de la AI encaja a la perfección con lo que busca un jurado de CanLit en 2026."
+        }
+      ]
+    },
+    "books/hasbro-scarlett-elevenreader": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El audiolibro interactivo «Clue Presents: The Hound of the Baskervilles» combina la Sherlock-Holmes-Geschichte (historia de Sherlock Holmes) de Arthur Conan Doyle con el juego de misterio Clue de Hasbro. Por primera vez, los usuarios pueden hablar con Miss Scarlett mientras escuchan. Está disponible de forma gratuita en la aplicación ElevenReader."
+        },
+        {
+          "t": "p",
+          "x": "Sixth Wall, de Hasbro, aporta CharacterOS. El sistema busca garantizar que el personaje digital se mantenga fiel a su personalidad y a su papel. Hasbro lanzó Sixth Wall en junio de 2026 como KI-Studio (estudio de IA) para experiencias con personajes licenciados y anunció una alianza con ElevenLabs."
+        },
+        {
+          "t": "p",
+          "x": "Para Hasbro, el objetivo principal es llevar marcas conocidas más allá de los juguetes y los juegos clásicos, hacia el entretenimiento digital. En el anuncio, Hasbro no dio cifras sobre ingresos ni sobre la contribución financiera del proyecto."
+        },
+        {
+          "t": "p",
+          "x": "En el tercer trimestre de 2026, los ingresos de Hasbro subieron un 15 por ciento frente al mismo trimestre del año anterior; la división Wizards and Digital Gaming creció un 31 por ciento."
+        }
+      ]
+    },
+    "books/books-kimkeumhee-ai-illustration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+          "cap": "La novelista Kim Keum-hee. Cortesía de Changbi"
+        },
+        {
+          "t": "p",
+          "x": "Ha estallado un conflicto tras conocerse que una editorial incluyó ilustraciones hechas con inteligencia artificial (AI) en un libro de la novelista Kim Keum-hee sin el consentimiento de la autora. Los problemas en torno al uso de AI se suceden en el sector editorial, como la reciente polémica por un libro que Geulhangari publicó con un 'falso traductor AI'."
+        },
+        {
+          "t": "p",
+          "x": "Se trata del libro de ensayos <Pequeñas gracias>, que la Editorial Católica tenía previsto publicar a mediados de noviembre. Durante la edición, la editorial insertó en el texto 25 ilustraciones dibujadas con AI sin el consentimiento de la autora. \"Cuando protesté, me confirmaron que eran imágenes generadas con AI y me dijeron que las habían puesto para aumentar el número de páginas del libro\", contó Kim. \"Como escritora me sentí humillada y pensé que no había ningún respeto por el ser humano\"."
+        },
+        {
+          "t": "p",
+          "x": "Kim dijo que pidió a la Editorial Católica rescindir el contrato y se ofreció a devolver el anticipo, pero que la editorial no respondió durante más de un mes. Después impulsó la publicación a través de Pepperoni, la editorial que ella dirige: <Pequeñas gracias> está ahora en preventa y su lanzamiento está previsto para el próximo día 24."
+        },
+        {
+          "t": "p",
+          "x": "La Editorial Católica afirmó que \"pidió disculpas porque en un borrador del texto aún no definitivo se incluyeron ilustraciones hechas con AI y porque no hubo suficiente explicación ni comunicación previa\", y que detuvo la producción a raíz de la solicitud de rescisión de la autora. No obstante, alegó que la autora impulsó la publicación sin que se hubiera completado el proceso de rescisión y le envió un e-mail en el que solicitaba negociar el alcance del uso de la obra contratada, la devolución del anticipo ya pagado y la liquidación de los costes de producción."
+        }
+      ]
     }
   }
 }

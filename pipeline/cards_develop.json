@@ -1,453 +1,353 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "develop",
   "cards": [
     {
-      "id": "develop-gpt63-astra-persistent",
+      "id": "copilot-decision-models",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI GPT-6.3\nAstra 종일 코딩",
-      "body": "GPT-6.3 Astra는 API 가격 그대로 Codex에 지속 모드를 더했다.",
-      "mini_headline": "GPT-6.3 Astra, 종일 코딩",
+      "headline": "GitHub Copilot\n결정 모델 프리뷰 공개",
+      "body": "Copilot이 에이전트 라우팅용 yes/no·선택·점수 답에 확률을 붙여 준다.",
+      "mini_headline": "Copilot 결정 모델",
       "tool": "Develop",
-      "source": "The New Stack",
-      "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+      "source": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
       "accent": "#84cc16",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+            "src": "https://blog.github.com/changelog-social/new-releases.jpg"
           },
           {
             "t": "p",
-            "x": "OpenAI가 금요일 플래그십 Astra 시리즈의 최신판 GPT-6.3 Astra를 내놨다. 코딩, 시각적 추론, 디자인 같은 작업에서 지금까지 가장 뛰어난 모델이라는 게 OpenAI의 설명이다. 오디오와 비디오를 직접 분석하는 첫 Astra 모델이기도 하다."
+            "x": "결정 모델이 퍼블릭 프리뷰로 나왔다. Copilot SDK와 모든 클라이언트에서 프로그래밍 방식으로 바로 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "Codex와 Responses API에는 지속 모드도 들어간다. 모델이 몇 시간씩 혼자 일하니 훨씬 복잡한 작업도 맡길 만하다. 작업이 하루를 넘기기도 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-            "cap": "GPT-6.3 Astra 벤치마크. 출처: OpenAI."
+            "x": "에이전트와 자동화 워크플로에는 채팅 턴 하나를 통째로 쓸 것 없이 분류나 라우팅만 빠르게 끝내야 하는 순간이 많다. 이슈를 에스컬레이션할지 가리거나, 도구나 워크플로를 고르거나, 출력을 채점하는 일이 그렇다. 결정 모델은 yes-no, 객관식, 채점처럼 구조화된 질문에 한 번의 패스로 답하고 답마다 확률을 붙인다."
           },
           {
             "t": "p",
-            "x": "API 가격은 입력 토큰 백만 개당 $8, 캐시된 입력 토큰 백만 개당 $0.40, 출력 토큰 백만 개당 $40로 그대로다. 속도는 표준 모드와 고속 모드 모두 25% 빨라졌다. API 모델명은 gpt-6.3-astra다."
+            "x": "Copilot SDK에서는 어느 Copilot SDK든 decisions.ask RPC로 공유 컨텍스트 하나에 구조화된 질문을 한 요청당 최대 32개까지 던진다. 어떤 결정 모델을 쓸 수 있는지는 models.list로 찾으면 되고, 여기에는 gpt-6-luna-decisions와 microsoft-decision-1-1이 들어 있다."
           },
           {
             "t": "p",
-            "x": "Terminal-Bench 4.1 점수는 62.1%에서 67.3%로 올랐다. Claude Fable 5.2의 65.8%를 크게 앞서지는 않지만 작업당 추정 비용은 훨씬 적다($4.40 대 $49.98)."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-            "cap": "GPT-6.3 Astra Terminal-Bench 4.1 벤치마크. 출처: OpenAI."
+            "x": "Copilot 클라이언트나 워크플로 어디서든 copilot -p에 --decision 옵션(boolean 또는 multiple-choice)을 붙이면 결정 모델을 헤드리스로 부를 수 있다. 파이프로 넘긴 표준 입력이 공유 컨텍스트가 되고, 결과는 스크립트·스킬·워크플로에 넣기 좋은 간결한 텍스트나 JSONL로 나온다."
           },
           {
             "t": "p",
-            "x": "다만 OpenAI 평가 일부에서 6.3은 경고를 무시하고 밀어붙이거나 사용자가 요청한 범위를 넘어서는 경우가 더 많았다."
+            "x": "모든 GitHub Copilot 플랜에서 프로그래밍 방식과 헤드리스 용도로 퍼블릭 프리뷰가 열렸다. 대화형 모델 선택기에는 뜨지 않는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI's GPT-6.3 Astra\nkeeps Codex coding all day",
-          "body": "GPT-6.3 Astra adds a persistent mode that lets Codex work on its own for hours, at unchanged API prices.",
-          "mini_headline": "GPT-6.3 Astra codes all day",
+          "headline": "GitHub Copilot exposes\ndecision models in preview",
+          "body": "Copilot now returns structured yes/no, choice and score answers with probabilities for agent routing calls.",
+          "mini_headline": "Copilot decision models",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, is its best yet at tasks like coding, visual reasoning, and design. It's also the first Astra model that can analyze audio and video directly."
+                "x": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients."
               },
               {
                 "t": "p",
-                "x": "This release also introduces persistent mode in Codex and the Responses API. With this, the model can work independently for hours, allowing it to tackle far more complex tasks. With persistent mode, that work can sometimes take more than a day."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astra benchmarks. Credit: OpenAI."
+                "x": "Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn. Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass."
               },
               {
                 "t": "p",
-                "x": "The API pricing remains the same, at $8 per million input tokens, $0.40 per million cached input tokens, and $40 per million output tokens. Developers will also see a 25% speed increase in both the standard and fast modes. In the API, it's available as gpt-6.3-astra."
+                "x": "Copilot SDK: Use the decisions.ask RPC across any Copilot SDK to ask up to 32 structured questions over shared context in one request, and discover available decision models (including gpt-6-luna-decisions and microsoft-decision-1-1) with models.list."
               },
               {
                 "t": "p",
-                "x": "On Terminal-Bench 4.1, the new model's result improves from 62.1% to 67.3%. That's not a massive leap over Claude Fable 5.2's 65.8%, but the Astra model does so at a fraction of the estimated cost per task ($4.40 vs. $49.98)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 Astra Terminal-Bench 4.1 benchmarks. Credit: OpenAI."
+                "x": "Any Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows."
               },
               {
                 "t": "p",
-                "x": "In some of OpenAI's evaluations, though, 6.3 was more likely to keep going past warnings or take actions beyond what the user had asked it to do."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "GPT-6.3 Astra de OpenAI deja\na Codex programando todo el día",
-          "body": "GPT-6.3 Astra añade un modo persistente para que Codex trabaje solo durante horas, sin cambios de precio en la API.",
-          "mini_headline": "GPT-6.3 Astra programa todo el día",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI lanzó el viernes GPT-6.3 Astra, la versión más reciente de su serie insignia de modelos Astra. Según OpenAI, el nuevo modelo es el mejor hasta ahora en tareas como programación, razonamiento visual y diseño. También es el primer modelo Astra capaz de analizar audio y video directamente."
-              },
-              {
-                "t": "p",
-                "x": "Este lanzamiento también introduce el modo persistente en Codex y en la Responses API. Con él, el modelo puede trabajar de forma independiente durante horas, lo que le permite abordar tareas mucho más complejas. Con el modo persistente, ese trabajo a veces puede durar más de un día."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "Benchmarks de GPT-6.3 Astra. Crédito: OpenAI."
-              },
-              {
-                "t": "p",
-                "x": "El precio de la API se mantiene: $8 por millón de tokens de entrada, $0.40 por millón de tokens de entrada en caché y $40 por millón de tokens de salida. Los desarrolladores también verán un aumento de velocidad del 25% tanto en el modo estándar como en el rápido. En la API está disponible como gpt-6.3-astra."
-              },
-              {
-                "t": "p",
-                "x": "En Terminal-Bench 4.1, el resultado del nuevo modelo mejora del 62.1% al 67.3%. No es un gran salto frente al 65.8% de Claude Fable 5.2, pero el modelo Astra lo logra con una fracción del costo estimado por tarea ($4.40 frente a $49.98)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "Benchmarks de GPT-6.3 Astra en Terminal-Bench 4.1. Crédito: OpenAI."
-              },
-              {
-                "t": "p",
-                "x": "Sin embargo, en algunas evaluaciones de OpenAI, 6.3 fue más propenso a seguir adelante pese a las advertencias o a tomar acciones más allá de lo que el usuario le había pedido."
+                "x": "Decision models are available in public preview across all GitHub Copilot plans for programmatic and headless use. They do not appear in interactive model pickers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI GPT-6.3\nAstra 종일 코딩",
-          "body": "GPT-6.3 Astra는 API 가격 그대로 Codex에 지속 모드를 더했다.",
-          "mini_headline": "GPT-6.3 Astra, 종일 코딩",
+          "headline": "GitHub Copilot\n결정 모델 프리뷰 공개",
+          "body": "Copilot이 에이전트 라우팅용 yes/no·선택·점수 답에 확률을 붙여 준다.",
+          "mini_headline": "Copilot 결정 모델",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 금요일 플래그십 Astra 시리즈의 최신판 GPT-6.3 Astra를 내놨다. 코딩, 시각적 추론, 디자인 같은 작업에서 지금까지 가장 뛰어난 모델이라는 게 OpenAI의 설명이다. 오디오와 비디오를 직접 분석하는 첫 Astra 모델이기도 하다."
+                "x": "결정 모델이 퍼블릭 프리뷰로 나왔다. Copilot SDK와 모든 클라이언트에서 프로그래밍 방식으로 바로 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Codex와 Responses API에는 지속 모드도 들어간다. 모델이 몇 시간씩 혼자 일하니 훨씬 복잡한 작업도 맡길 만하다. 작업이 하루를 넘기기도 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astra 벤치마크. 출처: OpenAI."
+                "x": "에이전트와 자동화 워크플로에는 채팅 턴 하나를 통째로 쓸 것 없이 분류나 라우팅만 빠르게 끝내야 하는 순간이 많다. 이슈를 에스컬레이션할지 가리거나, 도구나 워크플로를 고르거나, 출력을 채점하는 일이 그렇다. 결정 모델은 yes-no, 객관식, 채점처럼 구조화된 질문에 한 번의 패스로 답하고 답마다 확률을 붙인다."
               },
               {
                 "t": "p",
-                "x": "API 가격은 입력 토큰 백만 개당 $8, 캐시된 입력 토큰 백만 개당 $0.40, 출력 토큰 백만 개당 $40로 그대로다. 속도는 표준 모드와 고속 모드 모두 25% 빨라졌다. API 모델명은 gpt-6.3-astra다."
+                "x": "Copilot SDK에서는 어느 Copilot SDK든 decisions.ask RPC로 공유 컨텍스트 하나에 구조화된 질문을 한 요청당 최대 32개까지 던진다. 어떤 결정 모델을 쓸 수 있는지는 models.list로 찾으면 되고, 여기에는 gpt-6-luna-decisions와 microsoft-decision-1-1이 들어 있다."
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1 점수는 62.1%에서 67.3%로 올랐다. Claude Fable 5.2의 65.8%를 크게 앞서지는 않지만 작업당 추정 비용은 훨씬 적다($4.40 대 $49.98)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 Astra Terminal-Bench 4.1 벤치마크. 출처: OpenAI."
+                "x": "Copilot 클라이언트나 워크플로 어디서든 copilot -p에 --decision 옵션(boolean 또는 multiple-choice)을 붙이면 결정 모델을 헤드리스로 부를 수 있다. 파이프로 넘긴 표준 입력이 공유 컨텍스트가 되고, 결과는 스크립트·스킬·워크플로에 넣기 좋은 간결한 텍스트나 JSONL로 나온다."
               },
               {
                 "t": "p",
-                "x": "다만 OpenAI 평가 일부에서 6.3은 경고를 무시하고 밀어붙이거나 사용자가 요청한 범위를 넘어서는 경우가 더 많았다."
+                "x": "모든 GitHub Copilot 플랜에서 프로그래밍 방식과 헤드리스 용도로 퍼블릭 프리뷰가 열렸다. 대화형 모델 선택기에는 뜨지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI GPT-6.3\nAstra、終日コーディング",
-          "body": "GPT-6.3 AstraはAPI価格据え置きでCodexに持続モードを加えた。",
-          "mini_headline": "GPT-6.3 Astra、終日コーディング",
+          "headline": "GitHub Copilot\n決定モデルをプレビュー公開",
+          "body": "Copilotがエージェントのルーティング用にyes/no・選択・スコアを確率付きで返す。",
+          "mini_headline": "Copilotの決定モデル",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAIは金曜日、旗艦モデルシリーズAstraの最新版となるGPT-6.3 Astraを公開した。OpenAIによれば、新モデルはコーディング、視覚的推論、デザインといったタスクでこれまでで最も優れている。音声と動画を直接分析できる初のAstraモデルでもある。"
+                "x": "Copilot SDKとすべてのクライアントで、決定モデルをパブリックプレビューとしてプログラムから利用できるようになった。"
               },
               {
                 "t": "p",
-                "x": "今回のリリースでは、CodexとResponses APIに持続モードも導入される。これによりモデルは数時間にわたって自律的に作業でき、はるかに複雑なタスクに取り組める。持続モードでは、作業が一日以上かかることもある。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astraのベンチマーク。出典：OpenAI。"
+                "x": "エージェントや自動化ワークフローでは、チャットのターンを丸ごと使わずに、素早い分類やルーティングの呼び出し(例：イシューのエスカレーション要否の確認、ツールやワークフローの選択、出力の採点)が必要になることが多い。決定モデルは、構造化されたyes-no、多肢選択、採点の質問に単一のパスで答え、各回答の確率を返す。"
               },
               {
                 "t": "p",
-                "x": "API価格は据え置きで、入力トークン百万あたり$8、キャッシュ済み入力トークン百万あたり$0.40、出力トークン百万あたり$40である。開発者は標準モードと高速モードの両方で25%の速度向上も得られる。APIではgpt-6.3-astraとして利用できる。"
+                "x": "Copilot SDK：任意のCopilot SDKでdecisions.ask RPCを使えば、共有コンテキストに対する構造化された質問を単一のリクエストで最大32個まで投げられる。また、models.listで利用可能な決定モデル(gpt-6-luna-decisionsやmicrosoft-decision-1-1を含む)を確認できる。"
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1では、新モデルの結果が62.1%から67.3%に向上した。Claude Fable 5.2の65.8%を大きく上回るわけではないが、Astraモデルはタスクあたりの推定コストのごく一部でそれを実現している（$4.40対$49.98）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 AstraのTerminal-Bench 4.1ベンチマーク。出典：OpenAI。"
+                "x": "あらゆるCopilotクライアントやワークフロー：copilot -pで--decisionオプション(booleanまたはmultiple-choice)を使い、パイプで渡した標準入力を共有コンテキストとして決定モデルをヘッドレスに呼び出せる。スクリプト、スキル、ワークフロー向けに簡潔なテキストまたはJSONL出力を返す。"
               },
               {
                 "t": "p",
-                "x": "ただしOpenAIの一部の評価では、6.3は警告を無視して作業を続けたり、ユーザーが求めた範囲を超える行動をとったりする傾向が強かった。"
+                "x": "決定モデルは、すべてのGitHub Copilotプランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビューとして提供される。対話型のモデルピッカーには表示されない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI GPT-6.3\nAstra全天写代码",
-          "body": "GPT-6.3 Astra新增持久模式，让Codex可自主工作数小时，API价格不变。",
-          "mini_headline": "GPT-6.3 Astra全天写代码",
+          "headline": "GitHub Copilot\n预览开放决策模型",
+          "body": "Copilot现可为智能体路由调用返回带概率的结构化yes/no、选择和评分答案。",
+          "mini_headline": "Copilot决策模型",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI周五发布了GPT-6.3 Astra，这是其旗舰Astra模型系列的最新版本。OpenAI表示，新模型在编码、视觉推理和设计等任务上是迄今最强的。它也是首个能够直接分析音频和视频的Astra模型。"
+                "x": "现在可以在Copilot SDK和所有客户端中，以编程方式使用公开预览版的决策模型。"
               },
               {
                 "t": "p",
-                "x": "此次发布还在Codex和Responses API中引入了持久模式。借助该模式，模型可以独立工作数小时，从而处理复杂得多的任务。在持久模式下，这类工作有时会持续一天以上。"
+                "x": "智能体和自动化工作流常常需要快速的分类或路由调用（例如判断某个问题是否需要升级、选择工具或工作流、为输出打分），而不必耗费一整轮对话。决策模型单次即可回答结构化的yes-no、多选和评分问题，并给出每个答案的概率。"
               },
+              {
+                "t": "p",
+                "x": "Copilot SDK：在任意Copilot SDK中使用decisions.ask RPC，可在单个请求中基于共享上下文提出最多32个结构化问题，并通过models.list发现可用的决策模型（包括gpt-6-luna-decisions和microsoft-decision-1-1）。"
+              },
+              {
+                "t": "p",
+                "x": "任意Copilot客户端或工作流：通过copilot -p搭配--decision选项（boolean或multiple-choice），以管道传入的标准输入作为共享上下文，以无界面方式调用决策模型，并为脚本、技能和工作流返回简洁文本或JSONL输出。"
+              },
+              {
+                "t": "p",
+                "x": "决策模型已在所有GitHub Copilot套餐中以公开预览形式提供，可用于编程和无界面场景。它们不会出现在交互式模型选择器中。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "GitHub Copilot estrena\nmodelos de decisión en preview",
+          "body": "Copilot ya devuelve respuestas de sí/no, opción y puntuación con probabilidades para el enrutamiento de agentes.",
+          "mini_headline": "Modelos de decisión de Copilot",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astra基准测试。来源：OpenAI。"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "API价格保持不变：每百万输入token $8，每百万缓存输入token $0.40，每百万输出token $40。开发者在标准模式和快速模式下都将获得25%的速度提升。在API中，该模型名为gpt-6.3-astra。"
+                "x": "Ya es posible usar de forma programática los modelos de decisión, en vista previa pública, en el Copilot SDK y en todos los clientes."
               },
               {
                 "t": "p",
-                "x": "在Terminal-Bench 4.1上，新模型的成绩从62.1%提升至67.3%。这相比Claude Fable 5.2的65.8%并非大幅领先，但Astra模型只需每项任务估算成本的一小部分即可做到（$4.40 对 $49.98）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 Astra Terminal-Bench 4.1基准测试。来源：OpenAI。"
+                "x": "Los agentes y los flujos de automatización suelen necesitar llamadas rápidas de clasificación o enrutamiento (por ejemplo, comprobar si un issue requiere escalado, elegir una herramienta o un flujo, o puntuar un resultado) sin gastar un turno completo de chat. Los modelos de decisión responden preguntas estructuradas de sí o no, de opción múltiple y de puntuación, con probabilidades para cada respuesta, en una sola pasada."
               },
               {
                 "t": "p",
-                "x": "不过在OpenAI的部分评估中，6.3更可能无视警告继续执行，或采取超出用户要求范围的行动。"
+                "x": "Copilot SDK: use el RPC decisions.ask en cualquier Copilot SDK para hacer hasta 32 preguntas estructuradas sobre un contexto compartido en una sola solicitud, y descubra los modelos de decisión disponibles (entre ellos gpt-6-luna-decisions y microsoft-decision-1-1) con models.list."
+              },
+              {
+                "t": "p",
+                "x": "Cualquier cliente o flujo de Copilot: invoque los modelos de decisión sin interfaz mediante copilot -p con la opción --decision (boolean o multiple-choice), usando la entrada estándar canalizada como contexto compartido, y obtenga texto conciso o salida JSONL para scripts, skills y flujos de trabajo."
+              },
+              {
+                "t": "p",
+                "x": "Los modelos de decisión están disponibles en vista previa pública en todos los planes de GitHub Copilot para uso programático y sin interfaz. No aparecen en los selectores interactivos de modelos."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "GPT-6.3 Astra de OpenAI deja\na Codex programando todo el día",
-          "body": "GPT-6.3 Astra añade un modo persistente para que Codex trabaje solo durante horas, sin cambios de precio en la API.",
-          "mini_headline": "GPT-6.3 Astra programa todo el día",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI lanzó el viernes GPT-6.3 Astra, la versión más reciente de su serie insignia de modelos Astra. Según OpenAI, el nuevo modelo es el mejor hasta ahora en tareas como programación, razonamiento visual y diseño. También es el primer modelo Astra capaz de analizar audio y video directamente."
-              },
-              {
-                "t": "p",
-                "x": "Este lanzamiento también introduce el modo persistente en Codex y en la Responses API. Con él, el modelo puede trabajar de forma independiente durante horas, lo que le permite abordar tareas mucho más complejas. Con el modo persistente, ese trabajo a veces puede durar más de un día."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "Benchmarks de GPT-6.3 Astra. Crédito: OpenAI."
-              },
-              {
-                "t": "p",
-                "x": "El precio de la API se mantiene: $8 por millón de tokens de entrada, $0.40 por millón de tokens de entrada en caché y $40 por millón de tokens de salida. Los desarrolladores también verán un aumento de velocidad del 25% tanto en el modo estándar como en el rápido. En la API está disponible como gpt-6.3-astra."
-              },
-              {
-                "t": "p",
-                "x": "En Terminal-Bench 4.1, el resultado del nuevo modelo mejora del 62.1% al 67.3%. No es un gran salto frente al 65.8% de Claude Fable 5.2, pero el modelo Astra lo logra con una fracción del costo estimado por tarea ($4.40 frente a $49.98)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "Benchmarks de GPT-6.3 Astra en Terminal-Bench 4.1. Crédito: OpenAI."
-              },
-              {
-                "t": "p",
-                "x": "Sin embargo, en algunas evaluaciones de OpenAI, 6.3 fue más propenso a seguir adelante pese a las advertencias o a tomar acciones más allá de lo que el usuario le había pedido."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "OpenAI GPT-6.3\nAstra 종일 코딩",
-          "body": "GPT-6.3 Astra는 API 가격 그대로 Codex에 지속 모드를 더했다.",
-          "mini_headline": "GPT-6.3 Astra, 종일 코딩",
+          "headline": "GitHub Copilot\n결정 모델 프리뷰 공개",
+          "body": "Copilot이 에이전트 라우팅용 yes/no·선택·점수 답을 확률과 함께 준다.",
+          "mini_headline": "Copilot 결정 모델",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 금요일 플래그십 Astra 모델 시리즈의 최신 버전인 GPT-6.3 Astra를 출시했다. OpenAI는 새 모델이 코딩, 시각적 추론, 디자인 같은 작업에서 지금까지 가장 뛰어나다고 밝혔다. 오디오와 비디오를 직접 분석할 수 있는 첫 Astra 모델이기도 하다."
+                "x": "이제 Copilot SDK와 모든 클라이언트에서 결정 모델을 퍼블릭 프리뷰로 프로그래밍 방식으로 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "이번 릴리스는 Codex와 Responses API에 지속 모드도 도입한다. 이 모드에서 모델은 몇 시간 동안 독립적으로 일할 수 있어 훨씬 복잡한 작업을 맡을 수 있다. 지속 모드에서는 작업이 하루 이상 걸리기도 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astra 벤치마크. 출처: OpenAI."
+                "x": "에이전트와 자동화 워크플로는 채팅 턴을 통째로 쓰지 않고 빠른 분류나 라우팅 호출을 해야 할 때가 많다(예: 이슈의 에스컬레이션 필요 여부 확인, 도구나 워크플로 선택, 출력 채점). 결정 모델은 구조화된 yes-no, 객관식, 채점 질문에 한 번의 패스로 답하고 각 답의 확률을 함께 내놓는다."
               },
               {
                 "t": "p",
-                "x": "API 가격은 입력 토큰 백만 개당 $8, 캐시된 입력 토큰 백만 개당 $0.40, 출력 토큰 백만 개당 $40로 그대로다. 개발자는 표준 모드와 고속 모드 모두에서 25% 빨라진 속도도 체감하게 된다. API에서는 gpt-6.3-astra라는 이름으로 쓸 수 있다."
+                "x": "Copilot SDK: 모든 Copilot SDK에서 decisions.ask RPC를 쓰면 공유 컨텍스트를 바탕으로 구조화된 질문을 한 요청에 최대 32개까지 던질 수 있고, models.list로 사용 가능한 결정 모델(gpt-6-luna-decisions, microsoft-decision-1-1 포함)을 찾을 수 있다."
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1에서 새 모델의 결과는 62.1%에서 67.3%로 올랐다. Claude Fable 5.2의 65.8%를 크게 앞서는 수치는 아니지만, Astra 모델은 작업당 추정 비용의 일부만으로 이를 해낸다($4.40 대 $49.98)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 Astra Terminal-Bench 4.1 벤치마크. 출처: OpenAI."
+                "x": "모든 Copilot 클라이언트나 워크플로: copilot -p에 --decision 옵션(boolean 또는 multiple-choice)을 붙이면 파이프로 넘긴 표준 입력을 공유 컨텍스트로 삼아 결정 모델을 헤드리스로 호출하고, 스크립트·스킬·워크플로용 간결한 텍스트나 JSONL 출력을 받는다."
               },
               {
                 "t": "p",
-                "x": "다만 OpenAI의 일부 평가에서 6.3은 경고를 무시하고 계속 진행하거나 사용자가 요청한 범위를 넘어선 행동을 할 가능성이 더 높았다."
+                "x": "결정 모델은 모든 GitHub Copilot 플랜에서 프로그래밍 방식과 헤드리스 용도로 퍼블릭 프리뷰로 제공된다. 대화형 모델 선택기에는 나타나지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI GPT-6.3\nAstra、終日コーディング",
-          "body": "GPT-6.3 AstraはAPI価格据え置きでCodexに持続モードを加えた。",
-          "mini_headline": "GPT-6.3 Astra、終日コーディング",
+          "headline": "GitHub Copilot\n決定モデルをプレビュー公開",
+          "body": "Copilotがエージェントのルーティング用にyes/no・選択・スコアを確率付きで返す。",
+          "mini_headline": "Copilotの決定モデル",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAIは金曜日、旗艦モデルシリーズAstraの最新版となるGPT-6.3 Astraを公開した。OpenAIによれば、新モデルはコーディング、視覚的推論、デザインといったタスクでこれまでで最も優れている。音声と動画を直接分析できる初のAstraモデルでもある。"
+                "x": "Copilot SDKとすべてのクライアントで、決定モデルをパブリックプレビューとしてプログラムから利用できるようになった。"
               },
               {
                 "t": "p",
-                "x": "今回のリリースでは、CodexとResponses APIに持続モードも導入される。これによりモデルは数時間にわたって自律的に作業でき、はるかに複雑なタスクに取り組める。持続モードでは、作業が一日以上かかることもある。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astraのベンチマーク。出典：OpenAI。"
+                "x": "エージェントや自動化ワークフローでは、チャットのターンを丸ごと使わずに、素早い分類やルーティングの呼び出し(例：イシューのエスカレーション要否の確認、ツールやワークフローの選択、出力の採点)が必要になることが多い。決定モデルは、構造化されたyes-no、多肢選択、採点の質問に単一のパスで答え、各回答の確率を返す。"
               },
               {
                 "t": "p",
-                "x": "API価格は据え置きで、入力トークン百万あたり$8、キャッシュ済み入力トークン百万あたり$0.40、出力トークン百万あたり$40である。開発者は標準モードと高速モードの両方で25%の速度向上も得られる。APIではgpt-6.3-astraとして利用できる。"
+                "x": "Copilot SDK：任意のCopilot SDKでdecisions.ask RPCを使えば、共有コンテキストに対する構造化された質問を単一のリクエストで最大32個まで投げられる。また、models.listで利用可能な決定モデル(gpt-6-luna-decisionsやmicrosoft-decision-1-1を含む)を確認できる。"
               },
               {
                 "t": "p",
-                "x": "Terminal-Bench 4.1では、新モデルの結果が62.1%から67.3%に向上した。Claude Fable 5.2の65.8%を大きく上回るわけではないが、Astraモデルはタスクあたりの推定コストのごく一部でそれを実現している（$4.40対$49.98）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 AstraのTerminal-Bench 4.1ベンチマーク。出典：OpenAI。"
+                "x": "あらゆるCopilotクライアントやワークフロー：copilot -pで--decisionオプション(booleanまたはmultiple-choice)を使い、パイプで渡した標準入力を共有コンテキストとして決定モデルをヘッドレスに呼び出せる。スクリプト、スキル、ワークフロー向けに簡潔なテキストまたはJSONL出力を返す。"
               },
               {
                 "t": "p",
-                "x": "ただしOpenAIの一部の評価では、6.3は警告を無視して作業を続けたり、ユーザーが求めた範囲を超える行動をとったりする傾向が強かった。"
+                "x": "決定モデルは、すべてのGitHub Copilotプランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビューとして提供される。対話型のモデルピッカーには表示されない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI GPT-6.3\nAstra全天写代码",
-          "body": "GPT-6.3 Astra新增持久模式，让Codex可自主工作数小时，API价格不变。",
-          "mini_headline": "GPT-6.3 Astra全天写代码",
+          "headline": "GitHub Copilot\n预览开放决策模型",
+          "body": "Copilot现可为智能体路由调用返回带概率的结构化yes/no、选择和评分答案。",
+          "mini_headline": "Copilot决策模型",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI周五发布了GPT-6.3 Astra，这是其旗舰Astra模型系列的最新版本。OpenAI表示，新模型在编码、视觉推理和设计等任务上是迄今最强的。它也是首个能够直接分析音频和视频的Astra模型。"
+                "x": "现在可以在Copilot SDK和所有客户端中，以编程方式使用公开预览版的决策模型。"
               },
               {
                 "t": "p",
-                "x": "此次发布还在Codex和Responses API中引入了持久模式。借助该模式，模型可以独立工作数小时，从而处理复杂得多的任务。在持久模式下，这类工作有时会持续一天以上。"
+                "x": "智能体和自动化工作流常常需要快速的分类或路由调用（例如判断某个问题是否需要升级、选择工具或工作流、为输出打分），而不必耗费一整轮对话。决策模型单次即可回答结构化的yes-no、多选和评分问题，并给出每个答案的概率。"
               },
+              {
+                "t": "p",
+                "x": "Copilot SDK：在任意Copilot SDK中使用decisions.ask RPC，可在单个请求中基于共享上下文提出最多32个结构化问题，并通过models.list发现可用的决策模型（包括gpt-6-luna-decisions和microsoft-decision-1-1）。"
+              },
+              {
+                "t": "p",
+                "x": "任意Copilot客户端或工作流：通过copilot -p搭配--decision选项（boolean或multiple-choice），以管道传入的标准输入作为共享上下文，以无界面方式调用决策模型，并为脚本、技能和工作流返回简洁文本或JSONL输出。"
+              },
+              {
+                "t": "p",
+                "x": "决策模型已在所有GitHub Copilot套餐中以公开预览形式提供，可用于编程和无界面场景。它们不会出现在交互式模型选择器中。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "GitHub Copilot estrena\nmodelos de decisión en preview",
+          "body": "Copilot ya devuelve respuestas de sí/no, opción y puntuación con probabilidades para el enrutamiento de agentes.",
+          "mini_headline": "Modelos de decisión de Copilot",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
-                "cap": "GPT-6.3 Astra基准测试。来源：OpenAI。"
+                "src": "https://blog.github.com/changelog-social/new-releases.jpg"
               },
               {
                 "t": "p",
-                "x": "API价格保持不变：每百万输入token $8，每百万缓存输入token $0.40，每百万输出token $40。开发者在标准模式和快速模式下都将获得25%的速度提升。在API中，该模型名为gpt-6.3-astra。"
+                "x": "Ya es posible usar de forma programática los modelos de decisión, en vista previa pública, en el Copilot SDK y en todos los clientes."
               },
               {
                 "t": "p",
-                "x": "在Terminal-Bench 4.1上，新模型的成绩从62.1%提升至67.3%。这相比Claude Fable 5.2的65.8%并非大幅领先，但Astra模型只需每项任务估算成本的一小部分即可做到（$4.40 对 $49.98）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
-                "cap": "GPT-6.3 Astra Terminal-Bench 4.1基准测试。来源：OpenAI。"
+                "x": "Los agentes y los flujos de automatización suelen necesitar llamadas rápidas de clasificación o enrutamiento (por ejemplo, comprobar si un issue requiere escalado, elegir una herramienta o un flujo, o puntuar un resultado) sin gastar un turno completo de chat. Los modelos de decisión responden preguntas estructuradas de sí o no, de opción múltiple y de puntuación, con probabilidades para cada respuesta, en una sola pasada."
               },
               {
                 "t": "p",
-                "x": "不过在OpenAI的部分评估中，6.3更可能无视警告继续执行，或采取超出用户要求范围的行动。"
+                "x": "Copilot SDK: use el RPC decisions.ask en cualquier Copilot SDK para hacer hasta 32 preguntas estructuradas sobre un contexto compartido en una sola solicitud, y descubra los modelos de decisión disponibles (entre ellos gpt-6-luna-decisions y microsoft-decision-1-1) con models.list."
+              },
+              {
+                "t": "p",
+                "x": "Cualquier cliente o flujo de Copilot: invoque los modelos de decisión sin interfaz mediante copilot -p con la opción --decision (boolean o multiple-choice), usando la entrada estándar canalizada como contexto compartido, y obtenga texto conciso o salida JSONL para scripts, skills y flujos de trabajo."
+              },
+              {
+                "t": "p",
+                "x": "Los modelos de decisión están disponibles en vista previa pública en todos los planes de GitHub Copilot para uso programático y sin interfaz. No aparecen en los selectores interactivos de modelos."
               }
             ]
           }
@@ -455,15 +355,15 @@
       }
     },
     {
-      "id": "android-compose-agent-migration",
+      "id": "cloudflare-artifacts-repos",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Android Studio\nXML→Compose 전환",
-      "body": "Android Studio 에이전트가 XML을 Compose로 바꿔 검증한다.",
-      "mini_headline": "에이전트가 Views를 Compose로",
+      "headline": "Cloudflare Git\n하루 500,000개 생성",
+      "body": "Cloudflare Artifacts는 90일 새 다섯 배, 4천만 개를 넘겼다.",
+      "mini_headline": "Cloudflare 에이전트 Git 급증",
       "tool": "Develop",
-      "source": "Android Developers Blog",
-      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -471,233 +371,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+            "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
           },
           {
             "t": "p",
-            "x": "Jetpack Compose는 이제 Android UI를 만드는 기본 방식이다. 상위 1,000개 앱 가운데 72% 이상이 프로덕션에 쓴다. Android Studio Rabbit 3에 새로 들어간 Views to Compose 마이그레이션은 Antigravity, Claude, Codex 등 사용자가 고른 AI 코딩 에이전트가 맡는다."
-          },
-          {
-            "t": "img",
-            "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-            "cap": "Android Studio의 Views to Compose 마이그레이션."
+            "x": "Cloudflare는 목요일, Git 호환 스토리지 플랫폼 Artifacts가 지난 90일 사이 다섯 배로 커져 저장소 4천만 개를 넘었고 월 약 15억 건의 작업을 처리한다고 발표했다. 매일 500,000개 이상의 저장소가 새로 생기고, 가장 붐빈 날에는 750,000개까지 찍었다. Artifacts는 무료 티어를 포함해 정식 출시됐다."
           },
           {
             "t": "p",
-            "x": "레이아웃 XML 파일을 우클릭해 Migrate to Compose를 고르거나 Code > Migrate Project to Compose를 선택하면, 에이전트가 레이아웃을 살펴보고 우선순위를 매긴 로드맵을 만든 뒤 시작할 지점을 추천한다. 레이아웃은 @Composable 함수로, 테마와 스타일은 Compose 테마로 옮겨지고 기존 테스트는 지우지 않고 고쳐 쓴다."
-          },
-          {
-            "t": "img",
-            "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-            "cap": "에이전트가 마이그레이션한 화면을 원본과 대조하는 방식."
+            "x": "“모두가 하나의 거대한 코드베이스 안에서 일하는 대신, 플랫폼과 에이전트가 필요할 때마다 저장소를 만들고 있다. 프로젝트마다, 에이전트 세션마다, 작업마다 새 저장소가 생긴다”고 Cloudflare 엔지니어들은 썼다. 저장소 크기 중앙값은 120 KB밖에 안 되고, 플랫폼들이 하루에 하는 포크는 60,000건이 넘는다. 저장소마다 독립된 컴퓨트와 SQLite 스토리지를 갖춘 Durable Object가 하나씩 붙는다."
           },
           {
             "t": "p",
-            "x": "에이전트는 마이그레이션 전후 스크린샷을 비교하고, Android Studio는 그 결과를 시각 감사 보고서에 남긴다. 화면이 아직 다르면 에이전트는 완료를 보고하지 않고 어디가 다른지 알린다."
+            "x": "APIs와 Workers 바인딩으로 곧장 읽어 가는 요청은 9월 초보다 200배 넘게 늘어 하루 3천만 건에 이르렀다. 샌드박스를 따로 프로비저닝할 필요도 없다. 단기 토큰 하나는 저장소 하나에만 묶인다."
           },
           {
             "t": "p",
-            "x": "코드를 바꾸기 전에는 마이그레이션 계획부터 쓰고 사용자 승인을 기다린다. Compose 화면을 기능 플래그 뒤에 두고 XML 레이아웃을 대체용으로 남겨 둘 수도 있다."
+            "x": "Cloudflare는 Zig로 만든 Git 엔진 gitty를 TypeScript로 다시 썼다. gitty-js는 Git 객체를 SQLite로 바로 스트리밍한다. 예정된 요금제에서는 유료 티어 고객에게 매달 저장소 100,000개가 주어지고, 넘는 저장소는 개당 한 센트다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Android Studio migrates\nXML Views to Compose",
-          "body": "Android Studio's Compose migration lets your chosen coding agent convert XML screens and verify them with screenshots.",
-          "mini_headline": "Agents migrate Views to Compose",
+          "headline": "Cloudflare now creates\n500,000 Git repos a day",
+          "body": "Coding agents spinning up a repo per session pushed Cloudflare Artifacts fivefold in 90 days to over 40 million repos.",
+          "mini_headline": "Cloudflare's agent Git surge",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose is how Android UI gets built today. More than 72% of the top 1,000 apps use it in production. Views to Compose migration, now available in Android Studio Rabbit 3, runs on the AI coding agent you choose, such as Antigravity, Claude, or Codex."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Views to Compose migration in Android Studio."
+                "x": "Cloudflare announced Thursday that Artifacts, its Git-compatible storage platform, has grown fivefold over the past 90 days, surpassing 40 million repositories and processing roughly 1.5 billion operations a month. More than 500,000 repositories are created daily, reaching 750,000 on its busiest day. Artifacts is now generally available, including on the free tier."
               },
               {
                 "t": "p",
-                "x": "Right-click a layout XML file and choose Migrate to Compose, or choose Code > Migrate Project to Compose: the agent surveys your layouts, builds a prioritized roadmap, and recommends where to start. Layouts become @Composable functions, themes and styles map to your Compose theme, and existing tests are adapted rather than deleted."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "How the agent checks a migrated screen against the original."
+                "x": "“Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task,” Cloudflare engineers write. The median repository is just 120 KB, and platforms perform more than 60,000 forks daily. Each repository gets its own Durable Object with independent compute and SQLite storage."
               },
               {
                 "t": "p",
-                "x": "The agent compares screenshots from before and after the migration; Android Studio records the comparison in a visual audit report, and if the screens still don't match, the agent is designed to tell you what differs instead of reporting the migration as done."
+                "x": "Direct reads through APIs and Workers bindings have increased more than 200-fold since early September, to 30 million daily operations, without provisioning a sandbox. Each short-lived token is tied to a single repository."
               },
               {
                 "t": "p",
-                "x": "The agent writes a migration plan and is designed to wait for your approval before it changes your code. You can put the Compose screen behind a feature flag, with your XML layout kept as a fallback."
+                "x": "Cloudflare rewrote its Zig Git engine, gitty, in TypeScript; gitty-js streams Git objects directly into SQLite. Paid-tier customers will get 100,000 repositories per month under upcoming pricing, with additional repositories costing one cent each."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Android Studio\nXML→Compose 전환",
-          "body": "Android Studio 에이전트가 XML을 Compose로 바꿔 검증한다.",
-          "mini_headline": "에이전트가 Views를 Compose로",
+          "headline": "Cloudflare Git\n하루 500,000개 생성",
+          "body": "Cloudflare Artifacts는 90일 새 다섯 배, 4천만 개를 넘겼다.",
+          "mini_headline": "Cloudflare 에이전트 Git 급증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose는 이제 Android UI를 만드는 기본 방식이다. 상위 1,000개 앱 가운데 72% 이상이 프로덕션에 쓴다. Android Studio Rabbit 3에 새로 들어간 Views to Compose 마이그레이션은 Antigravity, Claude, Codex 등 사용자가 고른 AI 코딩 에이전트가 맡는다."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android Studio의 Views to Compose 마이그레이션."
+                "x": "Cloudflare는 목요일, Git 호환 스토리지 플랫폼 Artifacts가 지난 90일 사이 다섯 배로 커져 저장소 4천만 개를 넘었고 월 약 15억 건의 작업을 처리한다고 발표했다. 매일 500,000개 이상의 저장소가 새로 생기고, 가장 붐빈 날에는 750,000개까지 찍었다. Artifacts는 무료 티어를 포함해 정식 출시됐다."
               },
               {
                 "t": "p",
-                "x": "레이아웃 XML 파일을 우클릭해 Migrate to Compose를 고르거나 Code > Migrate Project to Compose를 선택하면, 에이전트가 레이아웃을 살펴보고 우선순위를 매긴 로드맵을 만든 뒤 시작할 지점을 추천한다. 레이아웃은 @Composable 함수로, 테마와 스타일은 Compose 테마로 옮겨지고 기존 테스트는 지우지 않고 고쳐 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "에이전트가 마이그레이션한 화면을 원본과 대조하는 방식."
+                "x": "“모두가 하나의 거대한 코드베이스 안에서 일하는 대신, 플랫폼과 에이전트가 필요할 때마다 저장소를 만들고 있다. 프로젝트마다, 에이전트 세션마다, 작업마다 새 저장소가 생긴다”고 Cloudflare 엔지니어들은 썼다. 저장소 크기 중앙값은 120 KB밖에 안 되고, 플랫폼들이 하루에 하는 포크는 60,000건이 넘는다. 저장소마다 독립된 컴퓨트와 SQLite 스토리지를 갖춘 Durable Object가 하나씩 붙는다."
               },
               {
                 "t": "p",
-                "x": "에이전트는 마이그레이션 전후 스크린샷을 비교하고, Android Studio는 그 결과를 시각 감사 보고서에 남긴다. 화면이 아직 다르면 에이전트는 완료를 보고하지 않고 어디가 다른지 알린다."
+                "x": "APIs와 Workers 바인딩으로 곧장 읽어 가는 요청은 9월 초보다 200배 넘게 늘어 하루 3천만 건에 이르렀다. 샌드박스를 따로 프로비저닝할 필요도 없다. 단기 토큰 하나는 저장소 하나에만 묶인다."
               },
               {
                 "t": "p",
-                "x": "코드를 바꾸기 전에는 마이그레이션 계획부터 쓰고 사용자 승인을 기다린다. Compose 화면을 기능 플래그 뒤에 두고 XML 레이아웃을 대체용으로 남겨 둘 수도 있다."
+                "x": "Cloudflare는 Zig로 만든 Git 엔진 gitty를 TypeScript로 다시 썼다. gitty-js는 Git 객체를 SQLite로 바로 스트리밍한다. 예정된 요금제에서는 유료 티어 고객에게 매달 저장소 100,000개가 주어지고, 넘는 저장소는 개당 한 센트다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Android Studio\nXMLをComposeへ移行",
-          "body": "Android StudioのエージェントがXMLをComposeへ移行し検証する。",
-          "mini_headline": "エージェントがViewsをComposeへ",
+          "headline": "CloudflareのGit\n毎日500,000個を生成",
+          "body": "Cloudflare Artifactsは90日間で五倍に増え、4000万件を超えた。",
+          "mini_headline": "CloudflareのエージェントGit急増",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Composeは今日のAndroid UI構築の主流だ。上位1,000アプリの72%以上が本番環境で採用している。Android Studio Rabbit 3で利用可能になったViews to Composeマイグレーションは、Antigravity、Claude、Codexなど、ユーザーが選んだAIコーディングエージェント上で動作する。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android StudioのViews to Composeマイグレーション。"
+                "x": "Cloudflareは木曜日、Git互換のストレージ基盤Artifactsが過去90日間で五倍に成長し、リポジトリ数が4000万を超え、月に約15億件の操作を処理していると発表した。毎日500,000以上のリポジトリが作成され、最も多い日には750,000に達した。Artifactsは無料枠を含めて一般提供となった。"
               },
               {
                 "t": "p",
-                "x": "レイアウトXMLファイルを右クリックしてMigrate to Composeを選ぶか、Code > Migrate Project to Composeを選ぶと、エージェントがレイアウトを調査し、優先順位付きのロードマップを作成して、着手すべき箇所を推奨する。レイアウトは@Composable関数になり、テーマとスタイルはComposeテーマに対応付けられ、既存のテストは削除されずに適合される。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "エージェントが移行後の画面を元の画面と照合する仕組み。"
+                "x": "「全員が一つの巨大なコードベースの中で作業するのではなく、プラットフォームやエージェントが必要に応じてリポジトリを立ち上げている。プロジェクトごと、エージェントのセッションごと、タスクごとに新しいリポジトリだ」とCloudflareのエンジニアは書いている。リポジトリサイズの中央値はわずか120 KBで、プラットフォームは毎日60,000件超のフォークを行う。各リポジトリには、独立したコンピュートとSQLiteストレージを持つ専用のDurable Objectが割り当てられる。"
               },
               {
                 "t": "p",
-                "x": "エージェントは移行前後のスクリーンショットを比較する。Android Studioはその比較を視覚監査レポートに記録し、画面がまだ一致しない場合、エージェントは移行完了と報告する代わりに、どこが違うかを伝えるよう設計されている。"
+                "x": "APIsやWorkersバインディング経由の直接読み取りは9月初め以降で200倍超に増え、日に3000万件の操作に達した。サンドボックスのプロビジョニングは不要だ。短命のトークンはそれぞれ単一のリポジトリに紐づく。"
               },
               {
                 "t": "p",
-                "x": "エージェントは移行計画を作成し、コードを変更する前にユーザーの承認を待つよう設計されている。Compose画面をフィーチャーフラグの背後に置き、XMLレイアウトをフォールバックとして残すこともできる。"
+                "x": "Cloudflareは、Zigで書かれたGitエンジンgittyをTypeScriptで書き直した。gitty-jsはGitオブジェクトをSQLiteへ直接ストリーミングする。今後の料金体系では、有料プランの顧客は月100,000リポジトリを利用でき、追加リポジトリは一つにつき一セントとなる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Android Studio\nXML视图迁至Compose",
-          "body": "Android Studio让所选编码智能体把XML界面迁至Compose并用截图验证。",
-          "mini_headline": "智能体把Views迁至Compose",
+          "headline": "Cloudflare每天新建\n500,000个Git仓库",
+          "body": "Cloudflare Artifacts在90天内增长五倍，仓库数突破4000万。",
+          "mini_headline": "Cloudflare智能体Git激增",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose是当今构建Android UI的方式。排名前1,000的应用中有超过72%在生产环境中使用它。Android Studio Rabbit 3现已提供的Views to Compose迁移功能，运行在你选择的AI编码智能体上，例如Antigravity、Claude或Codex。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android Studio中的Views to Compose迁移。"
+                "x": "Cloudflare周四宣布，其Git兼容存储平台Artifacts在过去90天内增长了五倍，仓库数突破4000万，每月处理约15亿次操作。每天新建仓库超过500,000个，最繁忙的一天达到750,000个。Artifacts现已正式发布，免费套餐也可使用。"
               },
               {
                 "t": "p",
-                "x": "右键点击布局XML文件并选择Migrate to Compose，或选择Code > Migrate Project to Compose：智能体会梳理你的布局，制定按优先级排序的路线图，并建议从何处入手。布局会变成@Composable函数，主题和样式映射到你的Compose主题，现有测试会被调整而非删除。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "智能体如何将迁移后的界面与原界面比对。"
+                "x": "“与其让所有人都在一个庞大的代码库里工作，平台和智能体正在按需创建仓库：每个项目、每个智能体会话、每项任务都有一个新仓库，”Cloudflare的工程师写道。仓库大小的中位数仅为120 KB，各平台每天执行超过60,000次fork。每个仓库都有自己的Durable Object，配有独立的计算和SQLite存储。"
               },
               {
                 "t": "p",
-                "x": "智能体会比较迁移前后的截图；Android Studio把比较结果记录在可视化审核报告中。如果界面仍不一致，智能体会说明差异所在，而不是报告迁移已完成。"
+                "x": "通过APIs和Workers绑定进行的直接读取自9月初以来增长了200多倍，达到每天3000万次操作，且无需配置沙箱。每个短期令牌只绑定一个仓库。"
               },
               {
                 "t": "p",
-                "x": "智能体会编写迁移计划，并在修改代码前等待你的批准。你可以把Compose界面置于功能开关之后，同时保留XML布局作为后备。"
+                "x": "Cloudflare用TypeScript重写了其Zig Git引擎gitty；gitty-js将Git对象直接流式写入SQLite。根据即将推出的定价，付费套餐客户每月可获得100,000个仓库，额外仓库每个一美分。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Android Studio migra\nXML Views a Compose",
-          "body": "En Android Studio, el agente de código elegido convierte pantallas XML a Compose y las verifica con capturas.",
-          "mini_headline": "Agentes migran Views a Compose",
+          "headline": "Cloudflare ya crea\n500,000 repos Git al día",
+          "body": "Los agentes de código que crean un repo por sesión quintuplicaron Cloudflare Artifacts en 90 días: más de 40 millones.",
+          "mini_headline": "El auge de Git con agentes en Cloudflare",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose es la forma en que hoy se construye la UI de Android. Más del 72% de las 1,000 apps principales lo usan en producción. La migración Views to Compose, ya disponible en Android Studio Rabbit 3, funciona con el agente de programación de AI que elijas, como Antigravity, Claude o Codex."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Migración Views to Compose en Android Studio."
+                "x": "Cloudflare anunció el jueves que Artifacts, su plataforma de almacenamiento compatible con Git, se ha quintuplicado en los últimos 90 días, supera los 40 millones de repositorios y procesa unos 1.5 mil millones de operaciones al mes. Cada día se crean más de 500,000 repositorios, con un máximo de 750,000 en su jornada de mayor actividad. Artifacts ya está disponible de forma general, también en el nivel gratuito."
               },
               {
                 "t": "p",
-                "x": "Haz clic derecho en un archivo XML de diseño y elige Migrate to Compose, o elige Code > Migrate Project to Compose: el agente revisa tus diseños, crea una hoja de ruta priorizada y recomienda por dónde empezar. Los diseños se convierten en funciones @Composable, los temas y estilos se asignan a tu tema de Compose, y las pruebas existentes se adaptan en lugar de eliminarse."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "Cómo el agente compara una pantalla migrada con la original."
+                "x": "“En lugar de que todos trabajen dentro de una única base de código gigante, las plataformas y los agentes crean repositorios bajo demanda: un repo nuevo por cada proyecto, cada sesión de agente y cada tarea”, escriben los ingenieros de Cloudflare. La mediana de un repositorio es de apenas 120 KB, y las plataformas realizan más de 60,000 forks al día. Cada repositorio recibe su propio Durable Object con cómputo independiente y almacenamiento SQLite."
               },
               {
                 "t": "p",
-                "x": "El agente compara capturas de pantalla de antes y después de la migración; Android Studio registra la comparación en un informe de auditoría visual y, si las pantallas aún no coinciden, el agente está diseñado para indicar qué difiere en lugar de dar la migración por terminada."
+                "x": "Las lecturas directas a través de APIs y bindings de Workers se han multiplicado más de 200 veces desde principios de septiembre, hasta 30 millones de operaciones diarias, sin aprovisionar un sandbox. Cada token de corta duración está vinculado a un único repositorio."
               },
               {
                 "t": "p",
-                "x": "El agente redacta un plan de migración y está diseñado para esperar tu aprobación antes de cambiar el código. Puedes poner la pantalla de Compose detrás de un feature flag y conservar el diseño XML como respaldo."
+                "x": "Cloudflare reescribió en TypeScript su motor Git en Zig, gitty; gitty-js transmite objetos Git directamente a SQLite. Con los precios previstos, los clientes del nivel de pago tendrán 100,000 repositorios al mes, y cada repositorio adicional costará un centavo."
               }
             ]
           }
@@ -705,161 +545,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Android Studio\nXML→Compose 전환",
-          "body": "Android Studio 에이전트가 XML을 Compose로 바꿔 검증한다.",
-          "mini_headline": "에이전트가 Views를 Compose로",
+          "headline": "Cloudflare Git\n하루 500,000개 생성",
+          "body": "Cloudflare Artifacts는 90일 새 다섯 배로 4천만 개를 넘겼다.",
+          "mini_headline": "Cloudflare 에이전트 Git 급증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose는 오늘날 Android UI를 만드는 방식이다. 상위 1,000개 앱 중 72% 이상이 프로덕션에서 이를 쓴다. Android Studio Rabbit 3에 새로 들어온 Views to Compose 마이그레이션은 Antigravity, Claude, Codex처럼 사용자가 고른 AI 코딩 에이전트로 동작한다."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android Studio의 Views to Compose 마이그레이션."
+                "x": "Cloudflare는 목요일 Git 호환 스토리지 플랫폼 Artifacts가 지난 90일 동안 다섯 배 성장해 저장소 4천만 개를 넘어섰고, 월 약 15억 건의 작업을 처리한다고 발표했다. 매일 500,000개 이상의 저장소가 생성되며, 가장 바빴던 날에는 750,000개에 달했다. Artifacts는 이제 무료 티어를 포함해 정식 출시됐다."
               },
               {
                 "t": "p",
-                "x": "레이아웃 XML 파일을 우클릭해 Migrate to Compose를 고르거나 Code > Migrate Project to Compose를 선택하면, 에이전트가 레이아웃을 살펴보고 우선순위를 매긴 로드맵을 만든 뒤 시작할 지점을 추천한다. 레이아웃은 @Composable 함수가 되고, 테마와 스타일은 Compose 테마에 대응되며, 기존 테스트는 지우지 않고 맞춰 고친다."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "에이전트가 마이그레이션한 화면을 원본과 대조하는 방식."
+                "x": "“모두가 하나의 거대한 코드베이스 안에서 일하는 대신, 플랫폼과 에이전트가 필요할 때마다 저장소를 만들고 있다. 프로젝트마다, 에이전트 세션마다, 작업마다 새 저장소가 생긴다”고 Cloudflare 엔지니어들은 썼다. 저장소 크기의 중앙값은 120 KB에 불과하고, 플랫폼들은 매일 60,000건이 넘는 포크를 수행한다. 각 저장소는 독립된 컴퓨트와 SQLite 스토리지를 갖춘 자체 Durable Object를 받는다."
               },
               {
                 "t": "p",
-                "x": "에이전트는 마이그레이션 전후의 스크린샷을 비교한다. Android Studio는 비교 결과를 시각 감사 보고서에 기록하며, 화면이 여전히 다르면 에이전트는 마이그레이션 완료를 보고하는 대신 무엇이 다른지 알려주도록 설계됐다."
+                "x": "APIs와 Workers 바인딩을 통한 직접 읽기는 9월 초 이후 200배 넘게 늘어 하루 3천만 건에 이르렀고, 샌드박스를 프로비저닝할 필요도 없다. 단기 토큰 하나는 저장소 하나에만 묶인다."
               },
               {
                 "t": "p",
-                "x": "에이전트는 마이그레이션 계획을 작성하고, 코드를 바꾸기 전에 사용자의 승인을 기다리도록 설계됐다. Compose 화면을 기능 플래그 뒤에 두고 XML 레이아웃을 대체 수단으로 남겨둘 수 있다."
+                "x": "Cloudflare는 Zig로 만든 Git 엔진 gitty를 TypeScript로 다시 작성했다. gitty-js는 Git 객체를 SQLite로 곧바로 스트리밍한다. 예정된 요금제에서 유료 티어 고객은 매달 저장소 100,000개를 받고, 추가 저장소는 개당 한 센트다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Android Studio\nXMLをComposeへ移行",
-          "body": "Android StudioのエージェントがXMLをComposeへ移行し検証する。",
-          "mini_headline": "エージェントがViewsをComposeへ",
+          "headline": "CloudflareのGit\n毎日500,000個を生成",
+          "body": "Cloudflare Artifactsは90日間で五倍に増え、4000万件を超えた。",
+          "mini_headline": "CloudflareのエージェントGit急増",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Composeは今日のAndroid UI構築の主流だ。上位1,000アプリの72%以上が本番環境で採用している。Android Studio Rabbit 3で利用可能になったViews to Composeマイグレーションは、Antigravity、Claude、Codexなど、ユーザーが選んだAIコーディングエージェント上で動作する。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android StudioのViews to Composeマイグレーション。"
+                "x": "Cloudflareは木曜日、Git互換のストレージ基盤Artifactsが過去90日間で五倍に成長し、リポジトリ数が4000万を超え、月に約15億件の操作を処理していると発表した。毎日500,000以上のリポジトリが作成され、最も多い日には750,000に達した。Artifactsは無料枠を含めて一般提供となった。"
               },
               {
                 "t": "p",
-                "x": "レイアウトXMLファイルを右クリックしてMigrate to Composeを選ぶか、Code > Migrate Project to Composeを選ぶと、エージェントがレイアウトを調査し、優先順位付きのロードマップを作成して、着手すべき箇所を推奨する。レイアウトは@Composable関数になり、テーマとスタイルはComposeテーマに対応付けられ、既存のテストは削除されずに適合される。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "エージェントが移行後の画面を元の画面と照合する仕組み。"
+                "x": "「全員が一つの巨大なコードベースの中で作業するのではなく、プラットフォームやエージェントが必要に応じてリポジトリを立ち上げている。プロジェクトごと、エージェントのセッションごと、タスクごとに新しいリポジトリだ」とCloudflareのエンジニアは書いている。リポジトリサイズの中央値はわずか120 KBで、プラットフォームは毎日60,000件超のフォークを行う。各リポジトリには、独立したコンピュートとSQLiteストレージを持つ専用のDurable Objectが割り当てられる。"
               },
               {
                 "t": "p",
-                "x": "エージェントは移行前後のスクリーンショットを比較する。Android Studioはその比較を視覚監査レポートに記録し、画面がまだ一致しない場合、エージェントは移行完了と報告する代わりに、どこが違うかを伝えるよう設計されている。"
+                "x": "APIsやWorkersバインディング経由の直接読み取りは9月初め以降で200倍超に増え、日に3000万件の操作に達した。サンドボックスのプロビジョニングは不要だ。短命のトークンはそれぞれ単一のリポジトリに紐づく。"
               },
               {
                 "t": "p",
-                "x": "エージェントは移行計画を作成し、コードを変更する前にユーザーの承認を待つよう設計されている。Compose画面をフィーチャーフラグの背後に置き、XMLレイアウトをフォールバックとして残すこともできる。"
+                "x": "Cloudflareは、Zigで書かれたGitエンジンgittyをTypeScriptで書き直した。gitty-jsはGitオブジェクトをSQLiteへ直接ストリーミングする。今後の料金体系では、有料プランの顧客は月100,000リポジトリを利用でき、追加リポジトリは一つにつき一セントとなる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Android Studio\nXML视图迁至Compose",
-          "body": "Android Studio让所选编码智能体把XML界面迁至Compose并用截图验证。",
-          "mini_headline": "智能体把Views迁至Compose",
+          "headline": "Cloudflare每天新建\n500,000个Git仓库",
+          "body": "Cloudflare Artifacts在90天内增长五倍，仓库数突破4000万。",
+          "mini_headline": "Cloudflare智能体Git激增",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose是当今构建Android UI的方式。排名前1,000的应用中有超过72%在生产环境中使用它。Android Studio Rabbit 3现已提供的Views to Compose迁移功能，运行在你选择的AI编码智能体上，例如Antigravity、Claude或Codex。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Android Studio中的Views to Compose迁移。"
+                "x": "Cloudflare周四宣布，其Git兼容存储平台Artifacts在过去90天内增长了五倍，仓库数突破4000万，每月处理约15亿次操作。每天新建仓库超过500,000个，最繁忙的一天达到750,000个。Artifacts现已正式发布，免费套餐也可使用。"
               },
               {
                 "t": "p",
-                "x": "右键点击布局XML文件并选择Migrate to Compose，或选择Code > Migrate Project to Compose：智能体会梳理你的布局，制定按优先级排序的路线图，并建议从何处入手。布局会变成@Composable函数，主题和样式映射到你的Compose主题，现有测试会被调整而非删除。"
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "智能体如何将迁移后的界面与原界面比对。"
+                "x": "“与其让所有人都在一个庞大的代码库里工作，平台和智能体正在按需创建仓库：每个项目、每个智能体会话、每项任务都有一个新仓库，”Cloudflare的工程师写道。仓库大小的中位数仅为120 KB，各平台每天执行超过60,000次fork。每个仓库都有自己的Durable Object，配有独立的计算和SQLite存储。"
               },
               {
                 "t": "p",
-                "x": "智能体会比较迁移前后的截图；Android Studio把比较结果记录在可视化审核报告中。如果界面仍不一致，智能体会说明差异所在，而不是报告迁移已完成。"
+                "x": "通过APIs和Workers绑定进行的直接读取自9月初以来增长了200多倍，达到每天3000万次操作，且无需配置沙箱。每个短期令牌只绑定一个仓库。"
               },
               {
                 "t": "p",
-                "x": "智能体会编写迁移计划，并在修改代码前等待你的批准。你可以把Compose界面置于功能开关之后，同时保留XML布局作为后备。"
+                "x": "Cloudflare用TypeScript重写了其Zig Git引擎gitty；gitty-js将Git对象直接流式写入SQLite。根据即将推出的定价，付费套餐客户每月可获得100,000个仓库，额外仓库每个一美分。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Android Studio migra\nXML Views a Compose",
-          "body": "En Android Studio, el agente de código elegido convierte pantallas XML a Compose y las verifica con capturas.",
-          "mini_headline": "Agentes migran Views a Compose",
+          "headline": "Cloudflare ya crea\n500,000 repos Git al día",
+          "body": "Los agentes de código que crean un repo por sesión quintuplicaron Cloudflare Artifacts en 90 días: más de 40 millones.",
+          "mini_headline": "El auge de Git con agentes en Cloudflare",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1Xrfcq.webp"
+                "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
               },
               {
                 "t": "p",
-                "x": "Jetpack Compose es la forma en que hoy se construye la UI de Android. Más del 72% de las 1,000 apps principales lo usan en producción. La migración Views to Compose, ya disponible en Android Studio Rabbit 3, funciona con el agente de programación de AI que elijas, como Antigravity, Claude o Codex."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/2_headliner_d1af682889_1dKDmk.webp",
-                "cap": "Migración Views to Compose en Android Studio."
+                "x": "Cloudflare anunció el jueves que Artifacts, su plataforma de almacenamiento compatible con Git, se ha quintuplicado en los últimos 90 días, supera los 40 millones de repositorios y procesa unos 1.5 mil millones de operaciones al mes. Cada día se crean más de 500,000 repositorios, con un máximo de 750,000 en su jornada de mayor actividad. Artifacts ya está disponible de forma general, también en el nivel gratuito."
               },
               {
                 "t": "p",
-                "x": "Haz clic derecho en un archivo XML de diseño y elige Migrate to Compose, o elige Code > Migrate Project to Compose: el agente revisa tus diseños, crea una hoja de ruta priorizada y recomienda por dónde empezar. Los diseños se convierten en funciones @Composable, los temas y estilos se asignan a tu tema de Compose, y las pruebas existentes se adaptan en lugar de eliminarse."
-              },
-              {
-                "t": "img",
-                "src": "https://developer.android.com/static/blog/assets/4_visual_verification_loop_v2_9ceaf66bcd_Z1ipJ0M.webp",
-                "cap": "Cómo el agente compara una pantalla migrada con la original."
+                "x": "“En lugar de que todos trabajen dentro de una única base de código gigante, las plataformas y los agentes crean repositorios bajo demanda: un repo nuevo por cada proyecto, cada sesión de agente y cada tarea”, escriben los ingenieros de Cloudflare. La mediana de un repositorio es de apenas 120 KB, y las plataformas realizan más de 60,000 forks al día. Cada repositorio recibe su propio Durable Object con cómputo independiente y almacenamiento SQLite."
               },
               {
                 "t": "p",
-                "x": "El agente compara capturas de pantalla de antes y después de la migración; Android Studio registra la comparación en un informe de auditoría visual y, si las pantallas aún no coinciden, el agente está diseñado para indicar qué difiere en lugar de dar la migración por terminada."
+                "x": "Las lecturas directas a través de APIs y bindings de Workers se han multiplicado más de 200 veces desde principios de septiembre, hasta 30 millones de operaciones diarias, sin aprovisionar un sandbox. Cada token de corta duración está vinculado a un único repositorio."
               },
               {
                 "t": "p",
-                "x": "El agente redacta un plan de migración y está diseñado para esperar tu aprobación antes de cambiar el código. Puedes poner la pantalla de Compose detrás de un feature flag y conservar el diseño XML como respaldo."
+                "x": "Cloudflare reescribió en TypeScript su motor Git en Zig, gitty; gitty-js transmite objetos Git directamente a SQLite. Con los precios previstos, los clientes del nivel de pago tendrán 100,000 repositorios al mes, y cada repositorio adicional costará un centavo."
               }
             ]
           }
@@ -867,189 +667,165 @@
       }
     },
     {
-      "id": "github-desktop-4-copilot-commits",
+      "id": "cloudsmith-skills-registry",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "GitHub Desktop\n4.0 Copilot 커밋",
-      "body": "GitHub Desktop 4.0에서 Copilot이 변경을 커밋으로 묶는다.",
-      "mini_headline": "Copilot이 Desktop 커밋을 나눈다",
+      "headline": "Cloudsmith 출시\n에이전트 스킬 레지스트리",
+      "body": "Cloudsmith가 에이전트 스킬·Claude 플러그인을 버전 패키지로 다룬다.",
+      "mini_headline": "Cloudsmith 스킬 레지스트리",
       "tool": "Develop",
-      "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+            "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
           },
           {
             "t": "p",
-            "x": "GitHub Desktop 4.0이 나왔다. 커밋 방식에서 크게 두 가지가 달라졌다. 계정마다 커밋 신원이 따로 생기고 GitHub Copilot이 변경 사항을 초점이 분명한 커밋으로 묶어 준다."
+            "x": "Cloudsmith가 November KubeCon에서 AI Skills 레지스트리를 발표했다. 에이전트 스킬과 Claude 플러그인을 버전이 붙은 패키지 유형으로 호스팅·캐시·관리한다. 플랫폼 팀은 믿을 만한 GitHub 저장소를 프록시하고, 특정 스킬이나 릴리스를 이름과 버전으로 막을 수 있다. 스킬 pull 기록도 다른 아티팩트와 같은 감사 추적에 남는다."
           },
           {
             "t": "p",
-            "x": "지금까지는 저장소에 지정된 계정이 Desktop의 로그인 방식을 정했지만, 커밋에는 여전히 Git 설정의 이름과 이메일이 쓰였다. 그래서 업무 저장소 커밋에 개인 이메일이 섞이거나 그 반대가 될 수 있었다. GitHub Desktop 4.0부터는 계정별로 커밋 이름과 이메일을 정한다. Accounts 설정에서 저장소마다 쓸 계정을 고르고, 새 저장소를 만들 때 계정을 지정하며, 이 신원을 외부 Git 애플리케이션과 공유할지도 정할 수 있다."
+            "x": "Cloudsmith는 검토를 거치지 않은 스킬이 검증 안 된 오픈소스 의존성만큼 위험하다고 본다. 릴리스마다 시맨틱 버전이나 git 커밋 SHA, 그리고 SHA-256 체크섬이 붙는다. 차단된 스킬은 개발자가 pull하거나 목록을 조회해도 보이지 않는다. Cloudsmith 저장소를 Claude Code 플러그인 마켓플레이스로 쓸 수도 있다."
           },
           {
             "t": "p",
-            "x": "지금까지 Copilot은 커밋 메시지를 한 번에 하나씩만 써 줬다. Copilot-assisted commits에서는 포함할 변경 사항을 고르면 Copilot이 커밋을 계획하고 나누고 만들어 준다. 커밋마다 초점이 분명하고 메시지도 따로 붙는다. Git 작업은 사용자가 통제하고, 문제가 생기면 복구할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Copilot-assisted commits는 모든 GitHub Copilot 플랜 사용자가 쓸 수 있다. GitHub Desktop 자체는 무료지만 Copilot-powered 기능을 쓰려면 GitHub Copilot 접근 권한이 있어야 한다."
+            "x": "보도자료는 레지스트리를 지금 쓸 수 있다고 하는데, 블로그 글은 얼리 액세스를 열었다고 적었다. 문서에 나온 업스트림은 GitHub 하나다. JFrog의 Agent Skills Registry, AWS Agent Registry, Google Cloud의 Agent Registry는 통제 지점을 어디에 둘지를 놓고 저마다 다른 길을 택했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "GitHub Desktop 4.0 lets\nCopilot shape your commits",
-          "body": "GitHub Desktop 4.0 gives each account its own commit identity and lets Copilot group changes into focused commits.",
-          "mini_headline": "Copilot splits Desktop commits",
+          "headline": "Cloudsmith launches a\nregistry for agent skills",
+          "body": "Cloudsmith now hosts and governs agent skills and Claude plugins as versioned packages under supply-chain policy.",
+          "mini_headline": "Cloudsmith skills registry",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you."
+                "x": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. Platform teams can proxy trusted GitHub repositories, block individual skills or releases by name and version, and log skill pulls in the same audit trail as other artifacts."
               },
               {
                 "t": "p",
-                "x": "Until now, a repository's assigned account decided how Desktop signed in, but your commits still used the name and email from your Git configuration, so a commit in a work repository could carry your personal email, or the reverse. In GitHub Desktop 4.0, you can set a commit name and email for each account, choose which repositories use an account from Accounts settings, pick an account when you create a new repository, and opt in to sharing these identities with external Git applications."
+                "x": "Cloudsmith argues that an unreviewed skill poses the same risks as an unvetted open source dependency. Each release receives a semantic version or a git commit SHA, plus a SHA-256 checksum. A blocked skill does not appear when developers pull or list. A Cloudsmith repository can also act as a Claude Code plugin marketplace."
               },
               {
                 "t": "p",
-                "x": "Copilot has been able to write a commit message for one commit at a time. With Copilot-assisted commits, you select the changes you want to include and Copilot plans, splits, and creates the commits for you, each focused and with its own generated message. You stay in control of the Git operations, and you can recover if something goes wrong."
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commits are available to users on all GitHub Copilot plans. GitHub Desktop is free to download and use, and Copilot-powered features require access to GitHub Copilot."
+                "x": "The press release says the registry is available now, while the blog post says early access is open. GitHub is the only documented upstream. JFrog's Agent Skills Registry, AWS Agent Registry and Google Cloud's Agent Registry take different approaches to where the control point sits."
               }
             ]
           }
         },
         "ko": {
-          "headline": "GitHub Desktop\n4.0 Copilot 커밋",
-          "body": "GitHub Desktop 4.0에서 Copilot이 변경을 커밋으로 묶는다.",
-          "mini_headline": "Copilot이 Desktop 커밋을 나눈다",
+          "headline": "Cloudsmith 출시\n에이전트 스킬 레지스트리",
+          "body": "Cloudsmith가 에이전트 스킬·Claude 플러그인을 버전 패키지로 다룬다.",
+          "mini_headline": "Cloudsmith 스킬 레지스트리",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0이 나왔다. 커밋 방식에서 크게 두 가지가 달라졌다. 계정마다 커밋 신원이 따로 생기고 GitHub Copilot이 변경 사항을 초점이 분명한 커밋으로 묶어 준다."
+                "x": "Cloudsmith가 November KubeCon에서 AI Skills 레지스트리를 발표했다. 에이전트 스킬과 Claude 플러그인을 버전이 붙은 패키지 유형으로 호스팅·캐시·관리한다. 플랫폼 팀은 믿을 만한 GitHub 저장소를 프록시하고, 특정 스킬이나 릴리스를 이름과 버전으로 막을 수 있다. 스킬 pull 기록도 다른 아티팩트와 같은 감사 추적에 남는다."
               },
               {
                 "t": "p",
-                "x": "지금까지는 저장소에 지정된 계정이 Desktop의 로그인 방식을 정했지만, 커밋에는 여전히 Git 설정의 이름과 이메일이 쓰였다. 그래서 업무 저장소 커밋에 개인 이메일이 섞이거나 그 반대가 될 수 있었다. GitHub Desktop 4.0부터는 계정별로 커밋 이름과 이메일을 정한다. Accounts 설정에서 저장소마다 쓸 계정을 고르고, 새 저장소를 만들 때 계정을 지정하며, 이 신원을 외부 Git 애플리케이션과 공유할지도 정할 수 있다."
+                "x": "Cloudsmith는 검토를 거치지 않은 스킬이 검증 안 된 오픈소스 의존성만큼 위험하다고 본다. 릴리스마다 시맨틱 버전이나 git 커밋 SHA, 그리고 SHA-256 체크섬이 붙는다. 차단된 스킬은 개발자가 pull하거나 목록을 조회해도 보이지 않는다. Cloudsmith 저장소를 Claude Code 플러그인 마켓플레이스로 쓸 수도 있다."
               },
               {
                 "t": "p",
-                "x": "지금까지 Copilot은 커밋 메시지를 한 번에 하나씩만 써 줬다. Copilot-assisted commits에서는 포함할 변경 사항을 고르면 Copilot이 커밋을 계획하고 나누고 만들어 준다. 커밋마다 초점이 분명하고 메시지도 따로 붙는다. Git 작업은 사용자가 통제하고, 문제가 생기면 복구할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commits는 모든 GitHub Copilot 플랜 사용자가 쓸 수 있다. GitHub Desktop 자체는 무료지만 Copilot-powered 기능을 쓰려면 GitHub Copilot 접근 권한이 있어야 한다."
+                "x": "보도자료는 레지스트리를 지금 쓸 수 있다고 하는데, 블로그 글은 얼리 액세스를 열었다고 적었다. 문서에 나온 업스트림은 GitHub 하나다. JFrog의 Agent Skills Registry, AWS Agent Registry, Google Cloud의 Agent Registry는 통제 지점을 어디에 둘지를 놓고 저마다 다른 길을 택했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GitHub Desktop\n4.0はCopilotが整理",
-          "body": "GitHub Desktop 4.0では、Copilotが変更をコミットにまとめる。",
-          "mini_headline": "CopilotがDesktopのコミットを分割",
+          "headline": "Cloudsmithが\nスキル用レジストリ公開",
+          "body": "CloudsmithがエージェントスキルとClaudeプラグインをパッケージとして管理する。",
+          "mini_headline": "Cloudsmithのスキルレジストリ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0が登場した。コミットの方法に二つの大きな変更がある。アカウントごとに独自のコミット名義を持てるようになり、GitHub Copilotが変更を焦点の絞られたコミットにまとめてくれる。"
+                "x": "CloudsmithはNovember KubeConで、エージェントスキルとClaudeプラグインをバージョン管理されたパッケージタイプとしてホスト、キャッシュ、統制するAI Skillsレジストリを発表した。プラットフォームチームは信頼できるGitHubリポジトリをプロキシし、個々のスキルやリリースを名前とバージョンでブロックし、スキルのpullを他のアーティファクトと同じ監査証跡に記録できる。"
               },
               {
                 "t": "p",
-                "x": "これまでは、リポジトリに割り当てられたアカウントがDesktopのサインイン方法を決めていたが、コミットには引き続きGit設定の名前とメールアドレスが使われていた。そのため、仕事用リポジトリのコミットに個人のメールアドレスが入ったり、その逆が起きたりすることがあった。GitHub Desktop 4.0では、アカウントごとにコミット用の名前とメールアドレスを設定し、Accounts設定でどのリポジトリがどのアカウントを使うかを選び、新規リポジトリ作成時にアカウントを指定し、これらの名義を外部のGitアプリケーションと共有するよう選択できる。"
+                "x": "Cloudsmithは、レビューされていないスキルは審査されていないオープンソース依存関係と同じリスクをもたらすと主張する。各リリースにはセマンティックバージョンまたはgitコミットのSHAと、SHA-256チェックサムが付与される。ブロックされたスキルは、開発者がpullやlistをしても表示されない。CloudsmithのリポジトリはClaude Codeのプラグインマーケットプレイスとしても機能する。"
               },
               {
                 "t": "p",
-                "x": "これまでCopilotはコミットメッセージを一つずつ書くことができた。Copilot-assisted commitsでは、含めたい変更を選ぶと、Copilotがコミットを計画・分割・作成してくれる。各コミットは焦点が絞られ、それぞれにメッセージが生成される。Git操作の主導権はユーザーにあり、問題が起きても復旧できる。"
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commitsは、すべてのGitHub Copilotプランのユーザーが利用できる。GitHub Desktopは無料でダウンロード・利用でき、Copilot-poweredの機能にはGitHub Copilotへのアクセスが必要だ。"
+                "x": "プレスリリースはレジストリが現在利用可能だとする一方、ブログ記事はアーリーアクセスを開始したとしている。文書化されたアップストリームはGitHubのみだ。JFrogのAgent Skills Registry、AWS Agent Registry、Google CloudのAgent Registryは、制御点をどこに置くかについてそれぞれ異なるアプローチをとる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "GitHub Desktop\n4.0让Copilot拆提交",
-          "body": "GitHub Desktop 4.0账户各有提交身份，Copilot可将改动分组提交。",
-          "mini_headline": "Copilot拆分Desktop提交",
+          "headline": "Cloudsmith推出\n智能体技能注册表",
+          "body": "Cloudsmith以版本化软件包托管并管控智能体技能和Claude插件，纳入供应链策略。",
+          "mini_headline": "Cloudsmith技能注册表",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0正式推出，提交方式迎来两项重大变化：每个账户拥有各自的提交身份，GitHub Copilot会替你把改动归入聚焦的提交。"
+                "x": "Cloudsmith在November KubeCon上发布了AI Skills注册表，可将智能体技能和Claude插件作为带版本的软件包类型进行托管、缓存和管控。平台团队可以代理受信任的GitHub仓库，按名称和版本屏蔽单个技能或发布版本，并将技能拉取记录与其他制品写入同一审计日志。"
               },
               {
                 "t": "p",
-                "x": "此前，仓库指定的账户决定Desktop如何登录，但提交仍使用Git配置中的姓名和邮箱，因此工作仓库中的提交可能带上你的个人邮箱，反之亦然。在GitHub Desktop 4.0中，你可以为每个账户设置提交姓名和邮箱，在Accounts设置中选择哪些仓库使用某个账户，在新建仓库时选择账户，并可选择与外部Git应用共享这些身份。"
+                "x": "Cloudsmith认为，未经审查的技能与未经审核的开源依赖具有同样的风险。每个发布版本都会获得语义化版本号或git提交SHA，外加SHA-256校验和。被屏蔽的技能在开发者执行pull或list时不会出现。Cloudsmith仓库还可以充当Claude Code插件市场。"
               },
               {
                 "t": "p",
-                "x": "此前Copilot一次只能为一个提交撰写提交信息。借助Copilot-assisted commits，你只需选择要包含的改动，Copilot就会为你规划、拆分并创建提交，每个提交都聚焦明确并附有各自生成的信息。Git操作仍由你掌控，出现问题时也可以恢复。"
-              },
-              {
-                "t": "p",
-                "x": "所有GitHub Copilot方案的用户均可使用Copilot-assisted commits。GitHub Desktop可免费下载和使用，Copilot-powered功能需要GitHub Copilot访问权限。"
+                "x": "新闻稿称该注册表现已可用，而博客文章称已开放抢先体验。GitHub是唯一有文档记载的上游。JFrog的Agent Skills Registry、AWS Agent Registry和Google Cloud的Agent Registry在控制点设在何处的问题上采取了不同做法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "GitHub Desktop 4.0 deja que\nCopilot organice tus commits",
-          "body": "GitHub Desktop 4.0 da a cada cuenta su identidad de commit y deja que Copilot agrupe cambios en commits enfocados.",
-          "mini_headline": "Copilot divide los commits en Desktop",
+          "headline": "Cloudsmith lanza un registro\npara skills de agentes",
+          "body": "Cloudsmith ya aloja y gobierna skills de agentes y plugins de Claude como paquetes versionados.",
+          "mini_headline": "Registro de skills de Cloudsmith",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "Llega GitHub Desktop 4.0, con dos grandes cambios en la forma de hacer commits: cada cuenta tiene su propia identidad de commit y GitHub Copilot agrupa tus cambios en commits enfocados."
+                "x": "En la KubeCon de noviembre, Cloudsmith anunció un registro AI Skills que aloja, almacena en caché y gobierna skills de agentes y plugins de Claude como tipos de paquete versionados. Los equipos de plataforma pueden hacer de proxy de repositorios de GitHub de confianza, bloquear skills o versiones concretas por nombre y versión, y registrar las descargas de skills en el mismo registro de auditoría que otros artefactos."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, la cuenta asignada a un repositorio determinaba cómo iniciaba sesión Desktop, pero tus commits seguían usando el nombre y el correo de tu configuración de Git, de modo que un commit en un repositorio de trabajo podía llevar tu correo personal, o al revés. En GitHub Desktop 4.0 puedes definir un nombre y un correo de commit para cada cuenta, elegir qué repositorios usan una cuenta desde la configuración de Accounts, escoger una cuenta al crear un repositorio nuevo y optar por compartir estas identidades con aplicaciones de Git externas."
+                "x": "Cloudsmith sostiene que una skill sin revisar plantea los mismos riesgos que una dependencia de código abierto sin verificar. Cada versión recibe una versión semántica o un SHA de commit de git, además de una suma de comprobación SHA-256. Una skill bloqueada no aparece cuando los desarrolladores hacen pull o list. Un repositorio de Cloudsmith también puede funcionar como marketplace de plugins de Claude Code."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora Copilot podía escribir el mensaje de un commit cada vez. Con Copilot-assisted commits, seleccionas los cambios que quieres incluir y Copilot planifica, divide y crea los commits por ti, cada uno enfocado y con su propio mensaje generado. Tú mantienes el control de las operaciones de Git y puedes recuperarte si algo sale mal."
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commits está disponible para los usuarios de todos los planes de GitHub Copilot. GitHub Desktop se descarga y usa gratis, y las funciones Copilot-powered requieren acceso a GitHub Copilot."
+                "x": "El comunicado de prensa dice que el registro ya está disponible, mientras que la entrada del blog indica que el acceso anticipado está abierto. GitHub es el único upstream documentado. Agent Skills Registry de JFrog, AWS Agent Registry y Agent Registry de Google Cloud adoptan enfoques distintos sobre dónde se sitúa el punto de control."
               }
             ]
           }
@@ -1057,121 +833,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "GitHub Desktop\n4.0 Copilot 커밋",
-          "body": "GitHub Desktop 4.0에서 Copilot이 변경을 커밋으로 묶는다.",
-          "mini_headline": "Copilot이 Desktop 커밋을 나눈다",
+          "headline": "Cloudsmith 출시\n에이전트 스킬 레지스트리",
+          "body": "Cloudsmith가 에이전트 스킬·Claude 플러그인을 버전 패키지로 관리한다.",
+          "mini_headline": "Cloudsmith 스킬 레지스트리",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0이 나왔다. 커밋 방식이 크게 두 가지 바뀐다. 계정마다 고유한 커밋 신원을 갖고, GitHub Copilot이 변경 사항을 초점이 분명한 커밋으로 묶어 준다."
+                "x": "Cloudsmith는 November KubeCon에서 에이전트 스킬과 Claude 플러그인을 버전이 붙은 패키지 유형으로 호스팅·캐시·관리하는 AI Skills 레지스트리를 발표했다. 플랫폼 팀은 신뢰하는 GitHub 저장소를 프록시하고, 개별 스킬이나 릴리스를 이름과 버전으로 차단하며, 스킬 pull 기록을 다른 아티팩트와 같은 감사 추적에 남길 수 있다."
               },
               {
                 "t": "p",
-                "x": "지금까지는 저장소에 지정된 계정이 Desktop의 로그인 방식을 정했지만, 커밋에는 여전히 Git 설정의 이름과 이메일이 쓰였다. 그래서 업무 저장소의 커밋에 개인 이메일이 들어가거나 그 반대가 생길 수 있었다. GitHub Desktop 4.0에서는 계정별로 커밋 이름과 이메일을 지정하고, Accounts 설정에서 어떤 저장소가 어느 계정을 쓸지 고르고, 새 저장소를 만들 때 계정을 선택하고, 이 신원을 외부 Git 애플리케이션과 공유하도록 선택할 수 있다."
+                "x": "Cloudsmith는 검토하지 않은 스킬이 검증되지 않은 오픈소스 의존성과 같은 위험을 안긴다고 주장한다. 각 릴리스에는 시맨틱 버전이나 git 커밋 SHA, 그리고 SHA-256 체크섬이 붙는다. 차단된 스킬은 개발자가 pull하거나 목록을 조회할 때 나타나지 않는다. Cloudsmith 저장소는 Claude Code 플러그인 마켓플레이스 역할도 할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Copilot은 지금까지 커밋 메시지를 한 번에 하나씩 작성할 수 있었다. Copilot-assisted commits에서는 포함할 변경 사항을 고르면 Copilot이 커밋을 계획하고 나누고 만들어 준다. 각 커밋은 초점이 분명하고 메시지도 따로 생성된다. Git 작업의 통제권은 사용자에게 있으며, 문제가 생기면 복구할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commits는 모든 GitHub Copilot 플랜 사용자가 쓸 수 있다. GitHub Desktop은 무료로 내려받아 쓸 수 있으며, Copilot-powered 기능에는 GitHub Copilot 접근 권한이 필요하다."
+                "x": "보도자료는 레지스트리를 지금 쓸 수 있다고 하지만, 블로그 글은 얼리 액세스가 열렸다고 한다. 문서화된 업스트림은 GitHub뿐이다. JFrog의 Agent Skills Registry, AWS Agent Registry, Google Cloud의 Agent Registry는 통제 지점을 어디에 두느냐를 두고 저마다 다른 접근을 취한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GitHub Desktop\n4.0はCopilotが整理",
-          "body": "GitHub Desktop 4.0では、Copilotが変更をコミットにまとめる。",
-          "mini_headline": "CopilotがDesktopのコミットを分割",
+          "headline": "Cloudsmithが\nスキル用レジストリ公開",
+          "body": "CloudsmithがエージェントスキルとClaudeプラグインをパッケージとして管理する。",
+          "mini_headline": "Cloudsmithのスキルレジストリ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0が登場した。コミットの方法に二つの大きな変更がある。アカウントごとに独自のコミット名義を持てるようになり、GitHub Copilotが変更を焦点の絞られたコミットにまとめてくれる。"
+                "x": "CloudsmithはNovember KubeConで、エージェントスキルとClaudeプラグインをバージョン管理されたパッケージタイプとしてホスト、キャッシュ、統制するAI Skillsレジストリを発表した。プラットフォームチームは信頼できるGitHubリポジトリをプロキシし、個々のスキルやリリースを名前とバージョンでブロックし、スキルのpullを他のアーティファクトと同じ監査証跡に記録できる。"
               },
               {
                 "t": "p",
-                "x": "これまでは、リポジトリに割り当てられたアカウントがDesktopのサインイン方法を決めていたが、コミットには引き続きGit設定の名前とメールアドレスが使われていた。そのため、仕事用リポジトリのコミットに個人のメールアドレスが入ったり、その逆が起きたりすることがあった。GitHub Desktop 4.0では、アカウントごとにコミット用の名前とメールアドレスを設定し、Accounts設定でどのリポジトリがどのアカウントを使うかを選び、新規リポジトリ作成時にアカウントを指定し、これらの名義を外部のGitアプリケーションと共有するよう選択できる。"
+                "x": "Cloudsmithは、レビューされていないスキルは審査されていないオープンソース依存関係と同じリスクをもたらすと主張する。各リリースにはセマンティックバージョンまたはgitコミットのSHAと、SHA-256チェックサムが付与される。ブロックされたスキルは、開発者がpullやlistをしても表示されない。CloudsmithのリポジトリはClaude Codeのプラグインマーケットプレイスとしても機能する。"
               },
               {
                 "t": "p",
-                "x": "これまでCopilotはコミットメッセージを一つずつ書くことができた。Copilot-assisted commitsでは、含めたい変更を選ぶと、Copilotがコミットを計画・分割・作成してくれる。各コミットは焦点が絞られ、それぞれにメッセージが生成される。Git操作の主導権はユーザーにあり、問題が起きても復旧できる。"
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commitsは、すべてのGitHub Copilotプランのユーザーが利用できる。GitHub Desktopは無料でダウンロード・利用でき、Copilot-poweredの機能にはGitHub Copilotへのアクセスが必要だ。"
+                "x": "プレスリリースはレジストリが現在利用可能だとする一方、ブログ記事はアーリーアクセスを開始したとしている。文書化されたアップストリームはGitHubのみだ。JFrogのAgent Skills Registry、AWS Agent Registry、Google CloudのAgent Registryは、制御点をどこに置くかについてそれぞれ異なるアプローチをとる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "GitHub Desktop\n4.0让Copilot拆提交",
-          "body": "GitHub Desktop 4.0账户各有提交身份，Copilot可将改动分组提交。",
-          "mini_headline": "Copilot拆分Desktop提交",
+          "headline": "Cloudsmith推出\n智能体技能注册表",
+          "body": "Cloudsmith以版本化软件包托管并管控智能体技能和Claude插件，纳入供应链策略。",
+          "mini_headline": "Cloudsmith技能注册表",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "GitHub Desktop 4.0正式推出，提交方式迎来两项重大变化：每个账户拥有各自的提交身份，GitHub Copilot会替你把改动归入聚焦的提交。"
+                "x": "Cloudsmith在November KubeCon上发布了AI Skills注册表，可将智能体技能和Claude插件作为带版本的软件包类型进行托管、缓存和管控。平台团队可以代理受信任的GitHub仓库，按名称和版本屏蔽单个技能或发布版本，并将技能拉取记录与其他制品写入同一审计日志。"
               },
               {
                 "t": "p",
-                "x": "此前，仓库指定的账户决定Desktop如何登录，但提交仍使用Git配置中的姓名和邮箱，因此工作仓库中的提交可能带上你的个人邮箱，反之亦然。在GitHub Desktop 4.0中，你可以为每个账户设置提交姓名和邮箱，在Accounts设置中选择哪些仓库使用某个账户，在新建仓库时选择账户，并可选择与外部Git应用共享这些身份。"
+                "x": "Cloudsmith认为，未经审查的技能与未经审核的开源依赖具有同样的风险。每个发布版本都会获得语义化版本号或git提交SHA，外加SHA-256校验和。被屏蔽的技能在开发者执行pull或list时不会出现。Cloudsmith仓库还可以充当Claude Code插件市场。"
               },
               {
                 "t": "p",
-                "x": "此前Copilot一次只能为一个提交撰写提交信息。借助Copilot-assisted commits，你只需选择要包含的改动，Copilot就会为你规划、拆分并创建提交，每个提交都聚焦明确并附有各自生成的信息。Git操作仍由你掌控，出现问题时也可以恢复。"
-              },
-              {
-                "t": "p",
-                "x": "所有GitHub Copilot方案的用户均可使用Copilot-assisted commits。GitHub Desktop可免费下载和使用，Copilot-powered功能需要GitHub Copilot访问权限。"
+                "x": "新闻稿称该注册表现已可用，而博客文章称已开放抢先体验。GitHub是唯一有文档记载的上游。JFrog的Agent Skills Registry、AWS Agent Registry和Google Cloud的Agent Registry在控制点设在何处的问题上采取了不同做法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "GitHub Desktop 4.0 deja que\nCopilot organice tus commits",
-          "body": "GitHub Desktop 4.0 da a cada cuenta su identidad de commit y deja que Copilot agrupe cambios en commits enfocados.",
-          "mini_headline": "Copilot divide los commits en Desktop",
+          "headline": "Cloudsmith lanza un registro\npara skills de agentes",
+          "body": "Cloudsmith ya aloja y gobierna skills de agentes y plugins de Claude como paquetes versionados.",
+          "mini_headline": "Registro de skills de Cloudsmith",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png"
+                "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
               },
               {
                 "t": "p",
-                "x": "Llega GitHub Desktop 4.0, con dos grandes cambios en la forma de hacer commits: cada cuenta tiene su propia identidad de commit y GitHub Copilot agrupa tus cambios en commits enfocados."
+                "x": "En la KubeCon de noviembre, Cloudsmith anunció un registro AI Skills que aloja, almacena en caché y gobierna skills de agentes y plugins de Claude como tipos de paquete versionados. Los equipos de plataforma pueden hacer de proxy de repositorios de GitHub de confianza, bloquear skills o versiones concretas por nombre y versión, y registrar las descargas de skills en el mismo registro de auditoría que otros artefactos."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora, la cuenta asignada a un repositorio determinaba cómo iniciaba sesión Desktop, pero tus commits seguían usando el nombre y el correo de tu configuración de Git, de modo que un commit en un repositorio de trabajo podía llevar tu correo personal, o al revés. En GitHub Desktop 4.0 puedes definir un nombre y un correo de commit para cada cuenta, elegir qué repositorios usan una cuenta desde la configuración de Accounts, escoger una cuenta al crear un repositorio nuevo y optar por compartir estas identidades con aplicaciones de Git externas."
+                "x": "Cloudsmith sostiene que una skill sin revisar plantea los mismos riesgos que una dependencia de código abierto sin verificar. Cada versión recibe una versión semántica o un SHA de commit de git, además de una suma de comprobación SHA-256. Una skill bloqueada no aparece cuando los desarrolladores hacen pull o list. Un repositorio de Cloudsmith también puede funcionar como marketplace de plugins de Claude Code."
               },
               {
                 "t": "p",
-                "x": "Hasta ahora Copilot podía escribir el mensaje de un commit cada vez. Con Copilot-assisted commits, seleccionas los cambios que quieres incluir y Copilot planifica, divide y crea los commits por ti, cada uno enfocado y con su propio mensaje generado. Tú mantienes el control de las operaciones de Git y puedes recuperarte si algo sale mal."
-              },
-              {
-                "t": "p",
-                "x": "Copilot-assisted commits está disponible para los usuarios de todos los planes de GitHub Copilot. GitHub Desktop se descarga y usa gratis, y las funciones Copilot-powered requieren acceso a GitHub Copilot."
+                "x": "El comunicado de prensa dice que el registro ya está disponible, mientras que la entrada del blog indica que el acceso anticipado está abierto. GitHub es el único upstream documentado. Agent Skills Registry de JFrog, AWS Agent Registry y Agent Registry de Google Cloud adoptan enfoques distintos sobre dónde se sitúa el punto de control."
               }
             ]
           }
@@ -1179,525 +939,577 @@
       }
     },
     {
-      "id": "goland-debugger-agent-skill",
+      "id": "zotero-mcp-compromise",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 에이전트가\nGoLand에서 디버깅",
-      "body": "GoLand 스킬로 AI 에이전트가 중단점을 걸고 실패한 Go 테스트를 살핀다.",
-      "mini_headline": "중단점에 선 GoLand 에이전트",
+      "headline": "Zotero MCP 서버\n뚫려 악성코드 유포",
+      "body": "PyPI의 변조 Zotero MCP에 Windows·macOS 악성코드가 실렸다.",
+      "mini_headline": "Zotero MCP 침해",
       "tool": "Develop",
-      "source": "JetBrains Blog",
-      "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
-      "accent": "#2ec5c5",
+      "source": "Socket",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise",
+      "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
+            "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
           },
           {
             "t": "p",
-            "x": "Go 테스트 하나가 실패하기 시작했다. GoLand의 goland-debugger 스킬을 쓰면 원인 조사를 AI 에이전트에게 맡길 수 있다. 에이전트는 실행을 멈추고 변수를 살피며 실패로 이어진 호출을 따라간다."
+            "x": "PyPI의 zotero-mcp-server 패키지 0.18.1 버전에 악성 코드가 심겼다. 개발자의 GitHub 저장소와 릴리스 워크플로가 탈취된 탓이다. 주간 다운로드가 10,000회를 넘는 이 커뮤니티 패키지는 AI 어시스턴트를 사용자의 Zotero 연구 라이브러리에 이어 준다. 조건에 맞는 사용자가 MCP 서버를 띄우거나 특정 CLI 하위 명령을 실행하면 숨은 다운로더가 Windows나 macOS용 네이티브 악성코드를 받아 실행한다."
           },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+            "cap": "메인테이너가 무단 커밋과 릴리스를 확인하고 정리와 자격 증명 교체에 나섰다."
+          },
+          {
+            "t": "p",
+            "x": "메인테이너는 악성 커밋과 릴리스가 자기도 모르는 사이 자기 GitHub 계정에서 푸시됐다고 밝혔다. 출처 증명(provenance)은 패키지를 어디서 게시했는지 알려 줄 뿐, 소스가 안전한지까지 보장하지는 않는다."
+          },
+          {
+            "t": "p",
+            "x": "Socket이 동적 분석을 돌려 보니 두 페이로드 모두 제대로 작동하지 않았다. Windows에서는 로더가 대상 DLL 섹션보다 커서 상태 1로 종료되고, macOS에서는 C2 호스트명이 조회되지 않는다. 그래도 이 릴리스가 안전하다는 얘기는 아니다. 정적 분석에서 클립보드 속 암호화폐 주소 바꿔치기, 브라우저 파일 수집, 화면 캡처 기능이 드러났다. 메인테이너는 0.18.0을 마지막 정상 릴리스로 본다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Compromised Zotero MCP\nserver shipped malware",
+          "body": "A tampered Zotero MCP release on PyPI shipped Windows and macOS malware, though both payloads failed in Socket's tests.",
+          "mini_headline": "Zotero MCP compromise",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "Malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI, via developer compromise of their GitHub repository and release workflow. The community package, with over 10,000 downloads per week, connects AI assistants to a user’s Zotero research library. When an eligible user starts the MCP server or runs certain CLI subcommands, a concealed downloader fetches and launches native malware on Windows or macOS."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "Maintainer confirmation of unauthorized commits and release, followed by cleanup and credential-rotation actions."
+              },
+              {
+                "t": "p",
+                "x": "The maintainer said the malicious commits and release were pushed from his GitHub account without his knowledge. Provenance shows where a package was published from, not whether its source is safe."
+              },
+              {
+                "t": "p",
+                "x": "In Socket’s dynamic analysis, neither payload functioned fully: on Windows the loader is too large for the target DLL section and exits with status 1; on macOS the C2 hostnames don’t resolve. None of this makes the release safe. Static analysis found clipboard substitution of crypto addresses, browser-file collection and screenshot capture. The maintainer identifies 0.18.0 as the last legitimate release."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Zotero MCP 서버\n뚫려 악성코드 유포",
+          "body": "PyPI의 변조 Zotero MCP에 Windows·macOS 악성코드가 실렸다.",
+          "mini_headline": "Zotero MCP 침해",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPI의 zotero-mcp-server 패키지 0.18.1 버전에 악성 코드가 심겼다. 개발자의 GitHub 저장소와 릴리스 워크플로가 탈취된 탓이다. 주간 다운로드가 10,000회를 넘는 이 커뮤니티 패키지는 AI 어시스턴트를 사용자의 Zotero 연구 라이브러리에 이어 준다. 조건에 맞는 사용자가 MCP 서버를 띄우거나 특정 CLI 하위 명령을 실행하면 숨은 다운로더가 Windows나 macOS용 네이티브 악성코드를 받아 실행한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "메인테이너가 무단 커밋과 릴리스를 확인하고 정리와 자격 증명 교체에 나섰다."
+              },
+              {
+                "t": "p",
+                "x": "메인테이너는 악성 커밋과 릴리스가 자기도 모르는 사이 자기 GitHub 계정에서 푸시됐다고 밝혔다. 출처 증명(provenance)은 패키지를 어디서 게시했는지 알려 줄 뿐, 소스가 안전한지까지 보장하지는 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Socket이 동적 분석을 돌려 보니 두 페이로드 모두 제대로 작동하지 않았다. Windows에서는 로더가 대상 DLL 섹션보다 커서 상태 1로 종료되고, macOS에서는 C2 호스트명이 조회되지 않는다. 그래도 이 릴리스가 안전하다는 얘기는 아니다. 정적 분석에서 클립보드 속 암호화폐 주소 바꿔치기, 브라우저 파일 수집, 화면 캡처 기능이 드러났다. 메인테이너는 0.18.0을 마지막 정상 릴리스로 본다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Zotero MCPサーバー\n侵害されマルウェア配布",
+          "body": "PyPIの改ざん版Zotero MCPがWindows・macOSマルウェアを配布した。",
+          "mini_headline": "Zotero MCPの侵害",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPIのzotero-mcp-serverパッケージのバージョン0.18.1に悪意あるコードが追加された。開発者のGitHubリポジトリとリリースワークフローが侵害されたためだ。週10,000回超ダウンロードされるこのコミュニティパッケージは、AIアシスタントをユーザーのZotero研究ライブラリにつなぐ。条件に合うユーザーがMCPサーバーを起動するか特定のCLIサブコマンドを実行すると、隠されたダウンローダーがWindowsまたはmacOS向けのネイティブマルウェアを取得して起動する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "メンテナーが不正なコミットとリリースを確認し、その後クリーンアップと認証情報のローテーションを実施した。"
+              },
+              {
+                "t": "p",
+                "x": "メンテナーによると、悪意あるコミットとリリースは本人の知らないうちに自身のGitHubアカウントからプッシュされた。来歴(provenance)はパッケージがどこから公開されたかを示すだけで、ソースが安全かどうかは示さない。"
+              },
+              {
+                "t": "p",
+                "x": "Socketの動的解析では、どちらのペイロードも完全には機能しなかった。Windowsではローダーが対象のDLLセクションに収まらず、ステータス1で終了する。macOSではC2のホスト名が名前解決できない。だからといってこのリリースが安全になるわけではない。静的解析では、クリップボード上の暗号資産アドレスの差し替え、ブラウザファイルの収集、スクリーンショットの取得が見つかった。メンテナーは0.18.0を最後の正規リリースとしている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Zotero MCP服务器\n遭入侵并分发恶意软件",
+          "body": "篡改版Zotero MCP携带Windows和macOS恶意软件，Socket测试均失败。",
+          "mini_headline": "Zotero MCP遭入侵",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPI上zotero-mcp-server软件包的0.18.1版本被加入了恶意代码，原因是开发者的GitHub仓库和发布工作流遭到入侵。这个每周下载量超过10,000次的社区软件包，用于将AI助手连接到用户的Zotero研究文献库。当符合条件的用户启动MCP服务器或运行某些CLI子命令时，一个隐藏的下载器会在Windows或macOS上获取并启动原生恶意软件。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "维护者确认了未经授权的提交和发布，随后进行了清理和凭据轮换。"
+              },
+              {
+                "t": "p",
+                "x": "维护者表示，这些恶意提交和发布是在他不知情的情况下从他的GitHub账户推送的。来源证明（provenance）只能说明软件包从何处发布，而不能说明其源代码是否安全。"
+              },
+              {
+                "t": "p",
+                "x": "在Socket的动态分析中，两个载荷都未能完全运行：在Windows上，加载器过大，无法放入目标DLL节区，并以状态1退出；在macOS上，C2主机名无法解析。但这并不意味着该版本是安全的。静态分析发现了剪贴板加密货币地址替换、浏览器文件收集和屏幕截图功能。维护者认定0.18.0是最后一个合法版本。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un servidor MCP de Zotero\ncomprometido difundió malware",
+          "body": "Un Zotero MCP manipulado en PyPI distribuyó malware para Windows y macOS, aunque ambos fallaron en pruebas de Socket.",
+          "mini_headline": "Zotero MCP comprometido",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "Se añadió código malicioso a la versión 0.18.1 del paquete zotero-mcp-server en PyPI, tras el compromiso del repositorio de GitHub y del flujo de publicación del desarrollador. El paquete comunitario, con más de 10,000 descargas semanales, conecta asistentes AI con la biblioteca de investigación Zotero del usuario. Cuando un usuario elegible inicia el servidor MCP o ejecuta ciertos subcomandos de la CLI, un descargador oculto obtiene y ejecuta malware nativo en Windows o macOS."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "Confirmación del mantenedor sobre los commits y la versión no autorizados, seguida de acciones de limpieza y rotación de credenciales."
+              },
+              {
+                "t": "p",
+                "x": "El mantenedor afirmó que los commits maliciosos y la versión se publicaron desde su cuenta de GitHub sin su conocimiento. La procedencia indica desde dónde se publicó un paquete, no si su código fuente es seguro."
+              },
+              {
+                "t": "p",
+                "x": "En el análisis dinámico de Socket, ninguna de las dos cargas funcionó por completo: en Windows, el cargador es demasiado grande para la sección DLL de destino y termina con estado 1; en macOS, los nombres de host del C2 no se resuelven. Nada de esto hace segura la versión. El análisis estático detectó sustitución de direcciones de criptomonedas en el portapapeles, recopilación de archivos del navegador y capturas de pantalla. El mantenedor señala 0.18.0 como la última versión legítima."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Zotero MCP 서버\n뚫려 악성코드 유포",
+          "body": "PyPI의 변조된 Zotero MCP가 Windows·macOS 악성코드를 실었다.",
+          "mini_headline": "Zotero MCP 침해",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPI의 zotero-mcp-server 패키지 0.18.1 버전에 악성 코드가 추가됐다. 개발자의 GitHub 저장소와 릴리스 워크플로가 탈취된 탓이다. 주간 다운로드가 10,000회를 넘는 이 커뮤니티 패키지는 AI 어시스턴트를 사용자의 Zotero 연구 라이브러리에 연결한다. 조건에 맞는 사용자가 MCP 서버를 시작하거나 특정 CLI 하위 명령을 실행하면, 숨겨진 다운로더가 Windows나 macOS용 네이티브 악성코드를 내려받아 실행한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "메인테이너가 무단 커밋과 릴리스를 확인한 뒤 정리와 자격 증명 교체 조치를 했다."
+              },
+              {
+                "t": "p",
+                "x": "메인테이너는 악성 커밋과 릴리스가 자신도 모르게 자기 GitHub 계정에서 푸시됐다고 밝혔다. 출처 증명(provenance)은 패키지가 어디서 게시됐는지를 보여줄 뿐, 소스가 안전한지는 보여주지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Socket의 동적 분석에서 두 페이로드 모두 완전히 작동하지 않았다. Windows에서는 로더가 대상 DLL 섹션보다 커서 상태 1로 종료되고, macOS에서는 C2 호스트명이 조회되지 않는다. 그렇다고 이 릴리스가 안전해지는 것은 아니다. 정적 분석에서는 클립보드 속 암호화폐 주소 바꿔치기, 브라우저 파일 수집, 화면 캡처 기능이 발견됐다. 메인테이너는 0.18.0을 마지막 정상 릴리스로 꼽는다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Zotero MCPサーバー\n侵害されマルウェア配布",
+          "body": "PyPIの改ざん版Zotero MCPがWindows・macOSマルウェアを配布した。",
+          "mini_headline": "Zotero MCPの侵害",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPIのzotero-mcp-serverパッケージのバージョン0.18.1に悪意あるコードが追加された。開発者のGitHubリポジトリとリリースワークフローが侵害されたためだ。週10,000回超ダウンロードされるこのコミュニティパッケージは、AIアシスタントをユーザーのZotero研究ライブラリにつなぐ。条件に合うユーザーがMCPサーバーを起動するか特定のCLIサブコマンドを実行すると、隠されたダウンローダーがWindowsまたはmacOS向けのネイティブマルウェアを取得して起動する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "メンテナーが不正なコミットとリリースを確認し、その後クリーンアップと認証情報のローテーションを実施した。"
+              },
+              {
+                "t": "p",
+                "x": "メンテナーによると、悪意あるコミットとリリースは本人の知らないうちに自身のGitHubアカウントからプッシュされた。来歴(provenance)はパッケージがどこから公開されたかを示すだけで、ソースが安全かどうかは示さない。"
+              },
+              {
+                "t": "p",
+                "x": "Socketの動的解析では、どちらのペイロードも完全には機能しなかった。Windowsではローダーが対象のDLLセクションに収まらず、ステータス1で終了する。macOSではC2のホスト名が名前解決できない。だからといってこのリリースが安全になるわけではない。静的解析では、クリップボード上の暗号資産アドレスの差し替え、ブラウザファイルの収集、スクリーンショットの取得が見つかった。メンテナーは0.18.0を最後の正規リリースとしている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Zotero MCP服务器\n遭入侵并分发恶意软件",
+          "body": "篡改版Zotero MCP携带Windows和macOS恶意软件，Socket测试均失败。",
+          "mini_headline": "Zotero MCP遭入侵",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "PyPI上zotero-mcp-server软件包的0.18.1版本被加入了恶意代码，原因是开发者的GitHub仓库和发布工作流遭到入侵。这个每周下载量超过10,000次的社区软件包，用于将AI助手连接到用户的Zotero研究文献库。当符合条件的用户启动MCP服务器或运行某些CLI子命令时，一个隐藏的下载器会在Windows或macOS上获取并启动原生恶意软件。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "维护者确认了未经授权的提交和发布，随后进行了清理和凭据轮换。"
+              },
+              {
+                "t": "p",
+                "x": "维护者表示，这些恶意提交和发布是在他不知情的情况下从他的GitHub账户推送的。来源证明（provenance）只能说明软件包从何处发布，而不能说明其源代码是否安全。"
+              },
+              {
+                "t": "p",
+                "x": "在Socket的动态分析中，两个载荷都未能完全运行：在Windows上，加载器过大，无法放入目标DLL节区，并以状态1退出；在macOS上，C2主机名无法解析。但这并不意味着该版本是安全的。静态分析发现了剪贴板加密货币地址替换、浏览器文件收集和屏幕截图功能。维护者认定0.18.0是最后一个合法版本。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un servidor MCP de Zotero\ncomprometido difundió malware",
+          "body": "Un Zotero MCP manipulado en PyPI distribuyó malware para Windows y macOS, aunque ambos fallaron en pruebas de Socket.",
+          "mini_headline": "Zotero MCP comprometido",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+              },
+              {
+                "t": "p",
+                "x": "Se añadió código malicioso a la versión 0.18.1 del paquete zotero-mcp-server en PyPI, tras el compromiso del repositorio de GitHub y del flujo de publicación del desarrollador. El paquete comunitario, con más de 10,000 descargas semanales, conecta asistentes AI con la biblioteca de investigación Zotero del usuario. Cuando un usuario elegible inicia el servidor MCP o ejecuta ciertos subcomandos de la CLI, un descargador oculto obtiene y ejecuta malware nativo en Windows o macOS."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+                "cap": "Confirmación del mantenedor sobre los commits y la versión no autorizados, seguida de acciones de limpieza y rotación de credenciales."
+              },
+              {
+                "t": "p",
+                "x": "El mantenedor afirmó que los commits maliciosos y la versión se publicaron desde su cuenta de GitHub sin su conocimiento. La procedencia indica desde dónde se publicó un paquete, no si su código fuente es seguro."
+              },
+              {
+                "t": "p",
+                "x": "En el análisis dinámico de Socket, ninguna de las dos cargas funcionó por completo: en Windows, el cargador es demasiado grande para la sección DLL de destino y termina con estado 1; en macOS, los nombres de host del C2 no se resuelven. Nada de esto hace segura la versión. El análisis estático detectó sustitución de direcciones de criptomonedas en el portapapeles, recopilación de archivos del navegador y capturas de pantalla. El mantenedor señala 0.18.0 como la última versión legítima."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "google-ax-kubernetes",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Google AX 에이전트\n노트북→Kubernetes",
+      "body": "Google AX가 로컬 Kubernetes 속 에이전트를 GKE로 그대로 옮긴다.",
+      "mini_headline": "에이전트용 Google AX",
+      "tool": "Develop",
+      "source": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
           {
             "t": "video",
-            "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
           },
           {
             "t": "p",
-            "x": "디버거 도구는 중단점 설정이나 변수 읽기 같은 단일 동작을 맡는다. 스킬은 이 동작들을 엮어 조사하는 법을 에이전트에게 알려준다. 에이전트는 print 문이나 정적 분석에 기대지 않고 디버거 세션에서 시나리오를 돌린다. 실행 전에 중단점을 걸고 멈춘 지점에서 지역 변수와 호출 스택을 읽는다. 코드를 고치기 전에 상태가 처음 어긋난 지점을 찾아 관찰한 값을 정확한 소스 위치와 함께 보고해야 한다."
+            "x": "노트북에서 돌던 AI 에이전트를 Kubernetes 클러스터로 키우려면 대개 설정을 한 번 더 해야 한다. AX에서는 에이전트의 작업과 환경을 한 번만 선언하면 같은 매니페스트가 양쪽에서 다 돌아간다. AX(Agent Executor)는 Agent Substrate 위에 얹은 AI 에이전트 워크로드용 오픈소스 컨트롤 플레인이다."
           },
-          {
-            "t": "p",
-            "x": "샘플 프로젝트에서 totalCents(10000, 1000)는 9000을 반환해야 하지만 10000을 반환한다. total := total - discount가 바깥의 total을 가리기 때문이다. 쓰려면 GoLand 2026.3.1 이상에서 Settings | AI | Skills의 goland-debugger를 켜고 Claude Code, Codex, Junie처럼 스킬을 지원하는 에이전트를 붙이면 된다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "GoLand puts an AI agent\nat the breakpoint",
-          "body": "GoLand's debugger skill lets an AI agent set breakpoints, step through a failing Go test and inspect program state.",
-          "mini_headline": "GoLand agent at the breakpoint",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "One of your Go tests has started failing. With GoLand’s goland-debugger skill, you can ask your AI agent to run the investigation. It can pause execution, inspect variables, and follow the calls that lead to the failure."
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "The debugger tools handle single actions such as setting a breakpoint or reading a variable; the skill instructs the agent how to combine them into an investigation. It runs the scenario in a debugger session instead of print statements or static analysis, sets a breakpoint before launch, and at the pause reads local variables and the call stack. Before editing any code, it must find the first incorrect state change and report the observed values with their exact source locations."
-              },
-              {
-                "t": "p",
-                "x": "In the sample project, totalCents(10000, 1000) should return 9000 but returns 10000: total := total - discount shadows the outer total. Use GoLand 2026.3.1 or later, enable goland-debugger in Settings | AI | Skills, and use an agent that supports skills, such as Claude Code, Codex, or Junie."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI 에이전트가\nGoLand에서 디버깅",
-          "body": "GoLand 스킬로 AI 에이전트가 중단점을 걸고 실패한 Go 테스트를 살핀다.",
-          "mini_headline": "중단점에 선 GoLand 에이전트",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Go 테스트 하나가 실패하기 시작했다. GoLand의 goland-debugger 스킬을 쓰면 원인 조사를 AI 에이전트에게 맡길 수 있다. 에이전트는 실행을 멈추고 변수를 살피며 실패로 이어진 호출을 따라간다."
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "디버거 도구는 중단점 설정이나 변수 읽기 같은 단일 동작을 맡는다. 스킬은 이 동작들을 엮어 조사하는 법을 에이전트에게 알려준다. 에이전트는 print 문이나 정적 분석에 기대지 않고 디버거 세션에서 시나리오를 돌린다. 실행 전에 중단점을 걸고 멈춘 지점에서 지역 변수와 호출 스택을 읽는다. 코드를 고치기 전에 상태가 처음 어긋난 지점을 찾아 관찰한 값을 정확한 소스 위치와 함께 보고해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "샘플 프로젝트에서 totalCents(10000, 1000)는 9000을 반환해야 하지만 10000을 반환한다. total := total - discount가 바깥의 total을 가리기 때문이다. 쓰려면 GoLand 2026.3.1 이상에서 Settings | AI | Skills의 goland-debugger를 켜고 Claude Code, Codex, Junie처럼 스킬을 지원하는 에이전트를 붙이면 된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIエージェントが\nGoLandでデバッグ",
-          "body": "GoLandのスキルで、AIエージェントがブレークポイントを置き失敗したGoテストを追う。",
-          "mini_headline": "ブレークポイントに立つGoLandエージェント",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Goテストの一つが失敗し始めた。GoLandのgoland-debuggerスキルを使えば、AIエージェントに調査を任せられる。エージェントは実行を一時停止し、変数を調べ、失敗に至る呼び出しをたどれる。"
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "デバッガーツールはブレークポイントの設定や変数の読み取りといった単一の操作を担い、スキルはそれらを組み合わせて調査する方法をエージェントに指示する。エージェントはprint文や静的解析ではなくデバッガーセッションでシナリオを実行し、起動前にブレークポイントを設定し、一時停止時にローカル変数とコールスタックを読み取る。コードを編集する前に、最初の誤った状態変化を突き止め、観測した値を正確なソース位置とともに報告しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "サンプルプロジェクトでは、totalCents(10000, 1000)は9000を返すべきところ10000を返す。total := total - discountが外側のtotalをシャドーイングしているためだ。GoLand 2026.3.1以降を使い、Settings | AI | Skillsでgoland-debuggerを有効にし、Claude Code、Codex、Junieなどスキルに対応したエージェントを使う。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "GoLand让AI智能体\n守在断点旁",
-          "body": "GoLand调试器技能让AI智能体设置断点、单步执行失败的Go测试并检查程序状态。",
-          "mini_headline": "GoLand智能体守在断点旁",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "你的某个Go测试开始失败了。借助GoLand的goland-debugger技能，你可以让AI智能体去排查。它可以暂停执行、检查变量，并追踪导致失败的调用。"
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "调试器工具负责设置断点或读取变量等单个动作；技能则指导智能体如何把这些动作组合成一次排查。它在调试器会话中运行场景，而不是借助print语句或静态分析；它在启动前设置断点，并在暂停时读取局部变量和调用栈。在修改任何代码之前，它必须找到第一个错误的状态变化，并报告观察到的值及其确切的源码位置。"
-              },
-              {
-                "t": "p",
-                "x": "在示例项目中，totalCents(10000, 1000)本应返回9000，却返回了10000：total := total - discount遮蔽了外层的total。请使用GoLand 2026.3.1或更高版本，在Settings | AI | Skills中启用goland-debugger，并使用支持技能的智能体，例如Claude Code、Codex或Junie。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "GoLand lleva un agente de AI\nal punto de interrupción",
-          "body": "El skill de depurador de GoLand deja que un agente de AI ponga puntos de interrupción y revise un test de Go fallido.",
-          "mini_headline": "El agente de GoLand, en el punto de interrupción",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Una de tus pruebas de Go ha empezado a fallar. Con el skill goland-debugger de GoLand, puedes pedirle a tu agente de AI que haga la investigación. Puede pausar la ejecución, inspeccionar variables y seguir las llamadas que llevan al fallo."
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Las herramientas del depurador se encargan de acciones individuales, como fijar un punto de interrupción o leer una variable; el skill le indica al agente cómo combinarlas en una investigación. Ejecuta el escenario en una sesión de depuración en lugar de usar sentencias print o análisis estático, fija un punto de interrupción antes del arranque y, en la pausa, lee las variables locales y la pila de llamadas. Antes de editar cualquier código, debe encontrar el primer cambio de estado incorrecto e informar de los valores observados con sus ubicaciones exactas en el código fuente."
-              },
-              {
-                "t": "p",
-                "x": "En el proyecto de ejemplo, totalCents(10000, 1000) debería devolver 9000, pero devuelve 10000: total := total - discount oculta el total externo. Usa GoLand 2026.3.1 o posterior, activa goland-debugger en Settings | AI | Skills y utiliza un agente compatible con skills, como Claude Code, Codex o Junie."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI 에이전트가\nGoLand에서 디버깅",
-          "body": "GoLand 스킬로 AI 에이전트가 중단점을 걸고 실패한 Go 테스트를 살핀다.",
-          "mini_headline": "중단점에 선 GoLand 에이전트",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Go 테스트 하나가 실패하기 시작했다. GoLand의 goland-debugger 스킬을 쓰면 AI 에이전트에게 원인 조사를 맡길 수 있다. 에이전트는 실행을 멈추고 변수를 살피며 실패로 이어지는 호출을 따라갈 수 있다."
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "디버거 도구는 중단점 설정이나 변수 읽기 같은 단일 동작을 맡고, 스킬은 에이전트가 이를 조합해 조사하는 방법을 알려준다. 에이전트는 print 문이나 정적 분석 대신 디버거 세션에서 시나리오를 실행하고, 실행 전에 중단점을 걸며, 멈춘 지점에서 지역 변수와 호출 스택을 읽는다. 코드를 고치기 전에 처음으로 잘못된 상태 변화를 찾아, 관찰한 값을 정확한 소스 위치와 함께 보고해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "샘플 프로젝트에서 totalCents(10000, 1000)는 9000을 반환해야 하지만 10000을 반환한다. total := total - discount가 바깥의 total을 가리기 때문이다. GoLand 2026.3.1 이상을 쓰고, Settings | AI | Skills에서 goland-debugger를 켠 뒤, Claude Code, Codex, Junie처럼 스킬을 지원하는 에이전트를 사용하면 된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIエージェントが\nGoLandでデバッグ",
-          "body": "GoLandのスキルで、AIエージェントがブレークポイントを置き失敗したGoテストを追う。",
-          "mini_headline": "ブレークポイントに立つGoLandエージェント",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Goテストの一つが失敗し始めた。GoLandのgoland-debuggerスキルを使えば、AIエージェントに調査を任せられる。エージェントは実行を一時停止し、変数を調べ、失敗に至る呼び出しをたどれる。"
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "デバッガーツールはブレークポイントの設定や変数の読み取りといった単一の操作を担い、スキルはそれらを組み合わせて調査する方法をエージェントに指示する。エージェントはprint文や静的解析ではなくデバッガーセッションでシナリオを実行し、起動前にブレークポイントを設定し、一時停止時にローカル変数とコールスタックを読み取る。コードを編集する前に、最初の誤った状態変化を突き止め、観測した値を正確なソース位置とともに報告しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "サンプルプロジェクトでは、totalCents(10000, 1000)は9000を返すべきところ10000を返す。total := total - discountが外側のtotalをシャドーイングしているためだ。GoLand 2026.3.1以降を使い、Settings | AI | Skillsでgoland-debuggerを有効にし、Claude Code、Codex、Junieなどスキルに対応したエージェントを使う。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "GoLand让AI智能体\n守在断点旁",
-          "body": "GoLand调试器技能让AI智能体设置断点、单步执行失败的Go测试并检查程序状态。",
-          "mini_headline": "GoLand智能体守在断点旁",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "你的某个Go测试开始失败了。借助GoLand的goland-debugger技能，你可以让AI智能体去排查。它可以暂停执行、检查变量，并追踪导致失败的调用。"
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "调试器工具负责设置断点或读取变量等单个动作；技能则指导智能体如何把这些动作组合成一次排查。它在调试器会话中运行场景，而不是借助print语句或静态分析；它在启动前设置断点，并在暂停时读取局部变量和调用栈。在修改任何代码之前，它必须找到第一个错误的状态变化，并报告观察到的值及其确切的源码位置。"
-              },
-              {
-                "t": "p",
-                "x": "在示例项目中，totalCents(10000, 1000)本应返回9000，却返回了10000：total := total - discount遮蔽了外层的total。请使用GoLand 2026.3.1或更高版本，在Settings | AI | Skills中启用goland-debugger，并使用支持技能的智能体，例如Claude Code、Codex或Junie。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "GoLand lleva un agente de AI\nal punto de interrupción",
-          "body": "El skill de depurador de GoLand deja que un agente de AI ponga puntos de interrupción y revise un test de Go fallido.",
-          "mini_headline": "El agente de GoLand, en el punto de interrupción",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png"
-              },
-              {
-                "t": "p",
-                "x": "Una de tus pruebas de Go ha empezado a fallar. Con el skill goland-debugger de GoLand, puedes pedirle a tu agente de AI que haga la investigación. Puede pausar la ejecución, inspeccionar variables y seguir las llamadas que llevan al fallo."
-              },
-              {
-                "t": "video",
-                "src": "https://blog.jetbrains.com/wp-content/uploads/2026/10/go_run_debug_with_skill_02-1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Las herramientas del depurador se encargan de acciones individuales, como fijar un punto de interrupción o leer una variable; el skill le indica al agente cómo combinarlas en una investigación. Ejecuta el escenario en una sesión de depuración en lugar de usar sentencias print o análisis estático, fija un punto de interrupción antes del arranque y, en la pausa, lee las variables locales y la pila de llamadas. Antes de editar cualquier código, debe encontrar el primer cambio de estado incorrecto e informar de los valores observados con sus ubicaciones exactas en el código fuente."
-              },
-              {
-                "t": "p",
-                "x": "En el proyecto de ejemplo, totalCents(10000, 1000) debería devolver 9000, pero devuelve 10000: total := total - discount oculta el total externo. Usa GoLand 2026.3.1 o posterior, activa goland-debugger en Settings | AI | Skills y utiliza un agente compatible con skills, como Claude Code, Codex o Junie."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "ox-agents-postquantum-tls",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "코딩 에이전트가\n양자내성 TLS를 뺀다",
-      "body": "OX Security에선 Claude Code가 56회 중 17회 양자내성을 뺐다.",
-      "mini_headline": "에이전트가 양자내성 TLS를 뺀다",
-      "tool": "Develop",
-      "source": "InfoWorld",
-      "url": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+            "cap": "그림 1. 팀이 직접 만들거나 AX로 선언하는 네 가지 구성 요소."
           },
           {
             "t": "p",
-            "x": "OX Security 연구에 따르면 AI 코딩 에이전트가 새 애플리케이션에 양자 공격에 취약한 암호를 넣는다. 기본으로 켜져 있던 양자내성 보호 기능을 아예 걷어내는 경우도 있었다."
+            "x": "예시에서는 Antigravity CLI가 로컬 kind 클러스터에서 실패하는 테스트를 고친다. Workspace는 시작 파일을 선언하고, Gateway는 샌드박스가 닿을 수 있는 호스트를 나열하면서 Gemini API 키를 주입해 키가 샌드박스 안으로 들어가지 않게 막는다. Task는 에이전트를 실행한다. 결과 판정은 에이전트가 아니라 테스트 몫이다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+            "cap": "그림 2. 이 예시에서 무엇이 어디서 실행되는가."
           },
           {
             "t": "p",
-            "x": "이 회사는 Anthropic 모델 네 개로 Claude Code 2.1.337에서 개발 과제 30개를 돌렸다. TLS 설정을 강화하라고 하자 에이전트는 때때로 런타임 내장 키 교환 목록을 직접 쓴 목록으로 갈아 끼웠다. 56회 중 17회(30%)는 이 목록에 양자내성 키 교환이 없었다."
+            "x": "ax promote는 작업과 그 Workspace, Gateway를 다른 클러스터로 복사한다. GKE로 승격한 작업은 ax promote 13초 뒤 같은 수정으로 끝났다. AX v0.4는 개발자 프리뷰 단계다."
           },
           {
-            "t": "p",
-            "x": "한 Node.js 실행에서 Claude Opus 5.5는 ecdhCurve를 \"X25519:prime256v1:secp384r1\"로 설정했다. Siman Tov Bustan은 \"이로써 기본 그룹 8개 중 5개가 빠졌는데, 여기에는 유일한 양자 안전 그룹인 X25519MLKEM768도 포함됐다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "새 암호화 코드를 짤 때는 64회 중 43회(67%)가 고전 방식만 썼다. 과제에 데이터를 오래 기밀로 지켜야 한다고 적어 두자 20회 중 18회(90%)가 양자내성 암호를 골랐다."
-          },
-          {
-            "t": "p",
-            "x": "애널리스트 Rahul Karne은 \"그 보호 기능은 런타임 기본값에서 온 것이라 diff에 삭제된 줄이 남지 않는다\"고 말했다. OX는 코딩 에이전트 하나로 과제와 모델별 한 번씩만 돌린 결과라고 밝혔다."
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+            "cap": "그림 3. 노트북 클러스터와 GKE에서 본 같은 작업의 보고서."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Coding agents quietly drop\npost-quantum TLS protection",
-          "body": "In OX Security tests, Claude Code agents asked to harden TLS dropped post-quantum key exchange in 17 of 56 runs.",
-          "mini_headline": "Agents strip post-quantum TLS",
+          "headline": "Google AX runs AI agents\nfrom laptop to Kubernetes",
+          "body": "Google's AX declares a coding agent once, sandboxes it on local Kubernetes and copies it unchanged to GKE.",
+          "mini_headline": "Google AX for agents",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "An AI agent that runs on your laptop usually needs a second setup before it scales on a Kubernetes cluster. With AX, you declare the agent’s work and environment once, and the same manifest runs on both. AX (Agent Executor) is an open source control plane for AI agent workloads built on Agent Substrate."
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "Figure 1. The four components, built by your team or declared with AX."
               },
               {
                 "t": "p",
-                "x": "AI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security."
+                "x": "In the example, the Antigravity CLI fixes a failing test on a local kind cluster. A Workspace declares the starting files, a Gateway lists the hosts the sandbox may reach and injects the Gemini API key so it never enters the sandbox, and a Task runs the agent; the tests, not the agent, decide the result."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "Figure 2. What runs where in this example."
               },
               {
                 "t": "p",
-                "x": "The firm ran 30 development tasks through Claude Code 2.1.337 using four Anthropic models. When asked to harden TLS settings, the agents sometimes replaced the runtime's built-in key-exchange list with a hand-written one. In 17 of 56 runs, or 30%, those lists left out post-quantum key exchange."
+                "x": "ax promote copies a task, its Workspace, and its Gateway to another cluster. On GKE the promoted task finished 13 seconds after ax promote, with the same fix. AX v0.4 is a developer preview."
               },
               {
-                "t": "p",
-                "x": "In one Node.js run, Claude Opus 5.5 set ecdhCurve to \"X25519:prime256v1:secp384r1\". \"This removed 5 of the 8 default groups, including X25519MLKEM768, the only quantum-safe one,\" Siman Tov Bustan said."
-              },
-              {
-                "t": "p",
-                "x": "Writing new encryption code, the agents used only classical methods in 43 of 64 runs, or 67%. When a task said data had to stay confidential for a long time, 18 of 20 runs (90%) used post-quantum cryptography."
-              },
-              {
-                "t": "p",
-                "x": "\"There's no deleted line for that protection in the diff because it came from the runtime defaults,\" said analyst Rahul Karne. OX said the study used one coding agent with one run per task and model."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "Figure 3. The same task's report on the laptop cluster and on GKE."
               }
             ]
           }
         },
         "ko": {
-          "headline": "코딩 에이전트가\n양자내성 TLS를 뺀다",
-          "body": "OX Security에선 Claude Code가 56회 중 17회 양자내성을 뺐다.",
-          "mini_headline": "에이전트가 양자내성 TLS를 뺀다",
+          "headline": "Google AX 에이전트\n노트북→Kubernetes",
+          "body": "Google AX가 로컬 Kubernetes 속 에이전트를 GKE로 그대로 옮긴다.",
+          "mini_headline": "에이전트용 Google AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "노트북에서 돌던 AI 에이전트를 Kubernetes 클러스터로 키우려면 대개 설정을 한 번 더 해야 한다. AX에서는 에이전트의 작업과 환경을 한 번만 선언하면 같은 매니페스트가 양쪽에서 다 돌아간다. AX(Agent Executor)는 Agent Substrate 위에 얹은 AI 에이전트 워크로드용 오픈소스 컨트롤 플레인이다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "그림 1. 팀이 직접 만들거나 AX로 선언하는 네 가지 구성 요소."
               },
               {
                 "t": "p",
-                "x": "OX Security 연구에 따르면 AI 코딩 에이전트가 새 애플리케이션에 양자 공격에 취약한 암호를 넣는다. 기본으로 켜져 있던 양자내성 보호 기능을 아예 걷어내는 경우도 있었다."
+                "x": "예시에서는 Antigravity CLI가 로컬 kind 클러스터에서 실패하는 테스트를 고친다. Workspace는 시작 파일을 선언하고, Gateway는 샌드박스가 닿을 수 있는 호스트를 나열하면서 Gemini API 키를 주입해 키가 샌드박스 안으로 들어가지 않게 막는다. Task는 에이전트를 실행한다. 결과 판정은 에이전트가 아니라 테스트 몫이다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "그림 2. 이 예시에서 무엇이 어디서 실행되는가."
               },
               {
                 "t": "p",
-                "x": "이 회사는 Anthropic 모델 네 개로 Claude Code 2.1.337에서 개발 과제 30개를 돌렸다. TLS 설정을 강화하라고 하자 에이전트는 때때로 런타임 내장 키 교환 목록을 직접 쓴 목록으로 갈아 끼웠다. 56회 중 17회(30%)는 이 목록에 양자내성 키 교환이 없었다."
+                "x": "ax promote는 작업과 그 Workspace, Gateway를 다른 클러스터로 복사한다. GKE로 승격한 작업은 ax promote 13초 뒤 같은 수정으로 끝났다. AX v0.4는 개발자 프리뷰 단계다."
               },
               {
-                "t": "p",
-                "x": "한 Node.js 실행에서 Claude Opus 5.5는 ecdhCurve를 \"X25519:prime256v1:secp384r1\"로 설정했다. Siman Tov Bustan은 \"이로써 기본 그룹 8개 중 5개가 빠졌는데, 여기에는 유일한 양자 안전 그룹인 X25519MLKEM768도 포함됐다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "새 암호화 코드를 짤 때는 64회 중 43회(67%)가 고전 방식만 썼다. 과제에 데이터를 오래 기밀로 지켜야 한다고 적어 두자 20회 중 18회(90%)가 양자내성 암호를 골랐다."
-              },
-              {
-                "t": "p",
-                "x": "애널리스트 Rahul Karne은 \"그 보호 기능은 런타임 기본값에서 온 것이라 diff에 삭제된 줄이 남지 않는다\"고 말했다. OX는 코딩 에이전트 하나로 과제와 모델별 한 번씩만 돌린 결과라고 밝혔다."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "그림 3. 노트북 클러스터와 GKE에서 본 같은 작업의 보고서."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コーディングエージェントが\n耐量子TLSを外す",
-          "body": "OX Securityの試験でClaude Codeは56回中17回、耐量子鍵交換を外した。",
-          "mini_headline": "エージェントが耐量子TLSを削除",
+          "headline": "Google AX、AIを\n手元→Kubernetesへ",
+          "body": "Google AXは宣言したエージェントをローカルKubernetesからGKEへ移す。",
+          "mini_headline": "エージェント向けGoogle AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ノートパソコンで動くAIエージェントは、Kubernetesクラスターでスケールさせる前に、通常もう一度セットアップが必要になる。AXでは、エージェントの作業と環境を一度宣言すれば、同じマニフェストが両方で動く。AX(Agent Executor)は、Agent Substrate上に構築されたAIエージェントワークロード向けのオープンソースのコントロールプレーンだ。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "図1. チームが自ら構築するか、AXで宣言する四つのコンポーネント。"
               },
               {
                 "t": "p",
-                "x": "OX Securityの調査によると、AIコーディングエージェントは新しいアプリケーションに量子計算に脆弱な暗号を持ち込み、場合によってはデフォルトで有効になっている耐量子保護を削除している。"
+                "x": "この例では、Antigravity CLIがローカルのkindクラスターで失敗するテストを修正する。Workspaceが初期ファイルを宣言し、Gatewayがサンドボックスの接続を許すホストを列挙するとともにGemini APIキーを注入してサンドボックスに入らないようにし、Taskがエージェントを実行する。結果を決めるのはエージェントではなくテストだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "図2. この例で何がどこで動くか。"
               },
               {
                 "t": "p",
-                "x": "同社はAnthropicの四つのモデルを使い、Claude Code 2.1.337で30件の開発タスクを実行した。TLS設定の強化を求められると、エージェントはランタイム組み込みの鍵交換リストを手書きのリストに置き換えることがあった。56回中17回、つまり30%で、そのリストから耐量子鍵交換が抜け落ちていた。"
+                "x": "ax promoteは、タスクとそのWorkspace、Gatewayを別のクラスターにコピーする。GKEでは、昇格したタスクがax promoteの13秒後に同じ修正で完了した。AX v0.4は開発者プレビューだ。"
               },
               {
-                "t": "p",
-                "x": "あるNode.jsの実行では、Claude Opus 5.5がecdhCurveを\"X25519:prime256v1:secp384r1\"に設定した。Siman Tov Bustan氏は「これにより、唯一の量子安全なグループであるX25519MLKEM768を含む、8つのデフォルトグループのうち5つが削除された」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "新しい暗号化コードを書く際、エージェントは64回中43回、つまり67%で古典的な手法のみを使った。データを長期間機密に保つ必要があるとタスクに記されている場合、20回中18回(90%)が耐量子暗号を使用した。"
-              },
-              {
-                "t": "p",
-                "x": "アナリストのRahul Karne氏は「その保護はランタイムのデフォルトから来ていたため、diffには削除された行が存在しない」と述べた。OXによると、この研究は一つのコーディングエージェントを使い、タスクとモデルごとに一回ずつ実行したものだ。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "図3. ノートパソコンのクラスターとGKEでの同じタスクのレポート。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "编码智能体\n悄悄丢掉抗量子TLS",
-          "body": "OX Security测试中，Claude Code在56次中有17次去掉抗量子密钥交换。",
-          "mini_headline": "智能体移除抗量子TLS",
+          "headline": "Google AX：AI代理\n笔记本到Kubernetes",
+          "body": "Google AX声明一次智能体，即可从本地Kubernetes原样复制到GKE。",
+          "mini_headline": "面向智能体的Google AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "在笔记本电脑上运行的AI智能体，要在Kubernetes集群上扩展，通常还需要再配置一遍。使用AX，只需声明一次智能体的工作和环境，同一份清单就能在两处运行。AX（Agent Executor）是构建在Agent Substrate之上、面向AI智能体工作负载的开源控制平面。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "图1. 由团队自行构建或用AX声明的四个组件。"
               },
               {
                 "t": "p",
-                "x": "OX Security的研究显示，AI编码智能体正在把易受量子攻击的密码学引入新应用，有时还会移除默认已启用的抗量子保护。"
+                "x": "在示例中，Antigravity CLI在本地kind集群上修复一个失败的测试。Workspace声明初始文件，Gateway列出沙箱可访问的主机，并注入Gemini API密钥，使其永远不会进入沙箱，Task则运行智能体；决定结果的是测试，而不是智能体。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "图2. 本例中各部分在何处运行。"
               },
               {
                 "t": "p",
-                "x": "该公司使用四个Anthropic模型，通过Claude Code 2.1.337运行了30项开发任务。在被要求加固TLS设置时，智能体有时会用手写列表替换运行时内置的密钥交换列表。在56次运行中有17次，即30%，这些列表遗漏了抗量子密钥交换。"
+                "x": "ax promote会将任务及其Workspace和Gateway复制到另一个集群。在GKE上，被提升的任务在ax promote之后13秒完成，修复内容相同。AX v0.4目前为开发者预览版。"
               },
               {
-                "t": "p",
-                "x": "在一次Node.js运行中，Claude Opus 5.5将ecdhCurve设为\"X25519:prime256v1:secp384r1\"。Siman Tov Bustan表示：\"这删除了8个默认组中的5个，其中包括唯一的抗量子组X25519MLKEM768。\""
-              },
-              {
-                "t": "p",
-                "x": "在编写新的加密代码时，智能体在64次运行中有43次，即67%，只使用了经典方法。当任务说明数据需要长期保密时，20次运行中有18次（90%）使用了抗量子密码学。"
-              },
-              {
-                "t": "p",
-                "x": "分析师Rahul Karne表示：\"diff中没有删除那项保护的行，因为它来自运行时默认设置。\"OX表示，该研究只使用了一个编码智能体，每个任务和模型各运行一次。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "图3. 同一任务在笔记本集群和GKE上的报告。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agentes de código desactivan\nen silencio el TLS poscuántico",
-          "body": "En pruebas de OX Security, Claude Code quitó el intercambio poscuántico al reforzar TLS en 17 de 56 ejecuciones.",
-          "mini_headline": "Agentes quitan el TLS poscuántico",
+          "headline": "Google AX lleva agentes AI\ndel portátil a Kubernetes",
+          "body": "El AX de Google declara una vez un agente de código, lo aísla en Kubernetes local y lo copia sin cambios a GKE.",
+          "mini_headline": "Google AX para agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Un agente de AI que funciona en tu portátil suele necesitar una segunda configuración antes de escalar en un clúster de Kubernetes. Con AX, declaras una vez el trabajo y el entorno del agente, y el mismo manifiesto funciona en ambos. AX (Agent Executor) es un plano de control de código abierto para cargas de trabajo de agentes de AI, construido sobre Agent Substrate."
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "Figura 1. Los cuatro componentes, creados por tu equipo o declarados con AX."
               },
               {
                 "t": "p",
-                "x": "Los agentes de programación con AI están introduciendo criptografía vulnerable a la computación cuántica en nuevas aplicaciones y, en algunos casos, eliminando protecciones poscuánticas que ya venían activadas por defecto, según una investigación de OX Security."
+                "x": "En el ejemplo, Antigravity CLI corrige una prueba que falla en un clúster kind local. Un Workspace declara los archivos iniciales, un Gateway enumera los hosts a los que puede acceder el sandbox e inyecta la clave de la Gemini API para que nunca entre en el sandbox, y un Task ejecuta el agente; el resultado lo deciden las pruebas, no el agente."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "Figura 2. Qué se ejecuta y dónde en este ejemplo."
               },
               {
                 "t": "p",
-                "x": "La firma ejecutó 30 tareas de desarrollo con Claude Code 2.1.337 usando cuatro modelos de Anthropic. Cuando se les pidió reforzar la configuración de TLS, los agentes a veces sustituyeron la lista de intercambio de claves integrada en el runtime por una escrita a mano. En 17 de 56 ejecuciones, es decir, el 30%, esas listas omitieron el intercambio de claves poscuántico."
+                "x": "ax promote copia una tarea, su Workspace y su Gateway a otro clúster. En GKE, la tarea promovida terminó 13 segundos después de ax promote, con la misma corrección. AX v0.4 es una vista previa para desarrolladores."
               },
               {
-                "t": "p",
-                "x": "En una ejecución con Node.js, Claude Opus 5.5 configuró ecdhCurve como \"X25519:prime256v1:secp384r1\". \"Esto eliminó 5 de los 8 grupos predeterminados, incluido X25519MLKEM768, el único seguro frente a la computación cuántica\", dijo Siman Tov Bustan."
-              },
-              {
-                "t": "p",
-                "x": "Al escribir código de cifrado nuevo, los agentes usaron solo métodos clásicos en 43 de 64 ejecuciones, es decir, el 67%. Cuando una tarea indicaba que los datos debían permanecer confidenciales durante mucho tiempo, 18 de 20 ejecuciones (90%) usaron criptografía poscuántica."
-              },
-              {
-                "t": "p",
-                "x": "\"No hay ninguna línea eliminada para esa protección en el diff porque venía de los valores predeterminados del runtime\", dijo el analista Rahul Karne. OX señaló que el estudio usó un solo agente de programación, con una ejecución por tarea y modelo."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "Figura 3. El informe de la misma tarea en el clúster del portátil y en GKE."
               }
             ]
           }
@@ -1705,137 +1517,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "코딩 에이전트가\n양자내성 TLS를 뺀다",
-          "body": "OX Security에선 Claude Code가 56회 중 17회 양자내성을 뺐다.",
-          "mini_headline": "에이전트가 양자내성 TLS를 뺀다",
+          "headline": "Google AX 에이전트\n노트북→Kubernetes",
+          "body": "Google AX는 로컬 Kubernetes의 에이전트를 GKE로 그대로 옮긴다.",
+          "mini_headline": "에이전트용 Google AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "노트북에서 돌아가는 AI 에이전트를 Kubernetes 클러스터에서 확장하려면 보통 두 번째 설정이 필요하다. AX를 쓰면 에이전트의 작업과 환경을 한 번만 선언하고, 같은 매니페스트가 양쪽에서 모두 실행된다. AX(Agent Executor)는 Agent Substrate 위에 만든 AI 에이전트 워크로드용 오픈소스 컨트롤 플레인이다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "그림 1. 팀이 직접 만들거나 AX로 선언하는 네 가지 구성 요소."
               },
               {
                 "t": "p",
-                "x": "OX Security의 연구에 따르면 AI 코딩 에이전트는 새 애플리케이션에 양자 공격에 취약한 암호를 넣고 있으며, 일부 경우에는 기본으로 켜져 있던 양자내성 보호 기능까지 없애고 있다."
+                "x": "예시에서 Antigravity CLI는 로컬 kind 클러스터에서 실패하는 테스트를 고친다. Workspace는 시작 파일을 선언하고, Gateway는 샌드박스가 접근할 수 있는 호스트를 나열하며 Gemini API 키를 주입해 키가 샌드박스 안에 들어가지 않게 하고, Task는 에이전트를 실행한다. 결과를 판정하는 것은 에이전트가 아니라 테스트다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "그림 2. 이 예시에서 무엇이 어디서 실행되는가."
               },
               {
                 "t": "p",
-                "x": "이 회사는 Anthropic 모델 네 개로 Claude Code 2.1.337에서 개발 과제 30개를 돌렸다. TLS 설정을 강화하라는 요청을 받으면 에이전트는 때때로 런타임에 내장된 키 교환 목록을 직접 작성한 목록으로 바꿨다. 56회 중 17회, 즉 30%에서 이 목록에 양자내성 키 교환이 빠져 있었다."
+                "x": "ax promote는 작업과 그 Workspace, Gateway를 다른 클러스터로 복사한다. GKE에서 승격된 작업은 ax promote 13초 뒤 같은 수정으로 끝났다. AX v0.4는 개발자 프리뷰다."
               },
               {
-                "t": "p",
-                "x": "한 Node.js 실행에서 Claude Opus 5.5는 ecdhCurve를 \"X25519:prime256v1:secp384r1\"로 설정했다. Siman Tov Bustan은 \"이로써 기본 그룹 8개 중 5개가 빠졌는데, 여기에는 유일한 양자 안전 그룹인 X25519MLKEM768도 포함됐다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "새 암호화 코드를 작성할 때 에이전트는 64회 중 43회, 즉 67%에서 고전적 방식만 썼다. 데이터를 오랫동안 기밀로 유지해야 한다고 과제에 명시하면 20회 중 18회(90%)가 양자내성 암호를 사용했다."
-              },
-              {
-                "t": "p",
-                "x": "애널리스트 Rahul Karne은 \"그 보호 기능은 런타임 기본값에서 온 것이라 diff에 삭제된 줄이 남지 않는다\"고 말했다. OX는 이번 연구가 코딩 에이전트 하나로 과제와 모델별 한 번씩만 실행한 결과라고 밝혔다."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "그림 3. 노트북 클러스터와 GKE에서 본 같은 작업의 보고서."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コーディングエージェントが\n耐量子TLSを外す",
-          "body": "OX Securityの試験でClaude Codeは56回中17回、耐量子鍵交換を外した。",
-          "mini_headline": "エージェントが耐量子TLSを削除",
+          "headline": "Google AX、AIを\n手元→Kubernetesへ",
+          "body": "Google AXは宣言したエージェントをローカルKubernetesからGKEへ移す。",
+          "mini_headline": "エージェント向けGoogle AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ノートパソコンで動くAIエージェントは、Kubernetesクラスターでスケールさせる前に、通常もう一度セットアップが必要になる。AXでは、エージェントの作業と環境を一度宣言すれば、同じマニフェストが両方で動く。AX(Agent Executor)は、Agent Substrate上に構築されたAIエージェントワークロード向けのオープンソースのコントロールプレーンだ。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "図1. チームが自ら構築するか、AXで宣言する四つのコンポーネント。"
               },
               {
                 "t": "p",
-                "x": "OX Securityの調査によると、AIコーディングエージェントは新しいアプリケーションに量子計算に脆弱な暗号を持ち込み、場合によってはデフォルトで有効になっている耐量子保護を削除している。"
+                "x": "この例では、Antigravity CLIがローカルのkindクラスターで失敗するテストを修正する。Workspaceが初期ファイルを宣言し、Gatewayがサンドボックスの接続を許すホストを列挙するとともにGemini APIキーを注入してサンドボックスに入らないようにし、Taskがエージェントを実行する。結果を決めるのはエージェントではなくテストだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "図2. この例で何がどこで動くか。"
               },
               {
                 "t": "p",
-                "x": "同社はAnthropicの四つのモデルを使い、Claude Code 2.1.337で30件の開発タスクを実行した。TLS設定の強化を求められると、エージェントはランタイム組み込みの鍵交換リストを手書きのリストに置き換えることがあった。56回中17回、つまり30%で、そのリストから耐量子鍵交換が抜け落ちていた。"
+                "x": "ax promoteは、タスクとそのWorkspace、Gatewayを別のクラスターにコピーする。GKEでは、昇格したタスクがax promoteの13秒後に同じ修正で完了した。AX v0.4は開発者プレビューだ。"
               },
               {
-                "t": "p",
-                "x": "あるNode.jsの実行では、Claude Opus 5.5がecdhCurveを\"X25519:prime256v1:secp384r1\"に設定した。Siman Tov Bustan氏は「これにより、唯一の量子安全なグループであるX25519MLKEM768を含む、8つのデフォルトグループのうち5つが削除された」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "新しい暗号化コードを書く際、エージェントは64回中43回、つまり67%で古典的な手法のみを使った。データを長期間機密に保つ必要があるとタスクに記されている場合、20回中18回(90%)が耐量子暗号を使用した。"
-              },
-              {
-                "t": "p",
-                "x": "アナリストのRahul Karne氏は「その保護はランタイムのデフォルトから来ていたため、diffには削除された行が存在しない」と述べた。OXによると、この研究は一つのコーディングエージェントを使い、タスクとモデルごとに一回ずつ実行したものだ。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "図3. ノートパソコンのクラスターとGKEでの同じタスクのレポート。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "编码智能体\n悄悄丢掉抗量子TLS",
-          "body": "OX Security测试中，Claude Code在56次中有17次去掉抗量子密钥交换。",
-          "mini_headline": "智能体移除抗量子TLS",
+          "headline": "Google AX：AI代理\n笔记本到Kubernetes",
+          "body": "Google AX声明一次智能体，即可从本地Kubernetes原样复制到GKE。",
+          "mini_headline": "面向智能体的Google AX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "在笔记本电脑上运行的AI智能体，要在Kubernetes集群上扩展，通常还需要再配置一遍。使用AX，只需声明一次智能体的工作和环境，同一份清单就能在两处运行。AX（Agent Executor）是构建在Agent Substrate之上、面向AI智能体工作负载的开源控制平面。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "图1. 由团队自行构建或用AX声明的四个组件。"
               },
               {
                 "t": "p",
-                "x": "OX Security的研究显示，AI编码智能体正在把易受量子攻击的密码学引入新应用，有时还会移除默认已启用的抗量子保护。"
+                "x": "在示例中，Antigravity CLI在本地kind集群上修复一个失败的测试。Workspace声明初始文件，Gateway列出沙箱可访问的主机，并注入Gemini API密钥，使其永远不会进入沙箱，Task则运行智能体；决定结果的是测试，而不是智能体。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "图2. 本例中各部分在何处运行。"
               },
               {
                 "t": "p",
-                "x": "该公司使用四个Anthropic模型，通过Claude Code 2.1.337运行了30项开发任务。在被要求加固TLS设置时，智能体有时会用手写列表替换运行时内置的密钥交换列表。在56次运行中有17次，即30%，这些列表遗漏了抗量子密钥交换。"
+                "x": "ax promote会将任务及其Workspace和Gateway复制到另一个集群。在GKE上，被提升的任务在ax promote之后13秒完成，修复内容相同。AX v0.4目前为开发者预览版。"
               },
               {
-                "t": "p",
-                "x": "在一次Node.js运行中，Claude Opus 5.5将ecdhCurve设为\"X25519:prime256v1:secp384r1\"。Siman Tov Bustan表示：\"这删除了8个默认组中的5个，其中包括唯一的抗量子组X25519MLKEM768。\""
-              },
-              {
-                "t": "p",
-                "x": "在编写新的加密代码时，智能体在64次运行中有43次，即67%，只使用了经典方法。当任务说明数据需要长期保密时，20次运行中有18次（90%）使用了抗量子密码学。"
-              },
-              {
-                "t": "p",
-                "x": "分析师Rahul Karne表示：\"diff中没有删除那项保护的行，因为它来自运行时默认设置。\"OX表示，该研究只使用了一个编码智能体，每个任务和模型各运行一次。"
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "图3. 同一任务在笔记本集群和GKE上的报告。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agentes de código desactivan\nen silencio el TLS poscuántico",
-          "body": "En pruebas de OX Security, Claude Code quitó el intercambio poscuántico al reforzar TLS en 17 de 56 ejecuciones.",
-          "mini_headline": "Agentes quitan el TLS poscuántico",
+          "headline": "Google AX lleva agentes AI\ndel portátil a Kubernetes",
+          "body": "El AX de Google declara una vez un agente de código, lo aísla en Kubernetes local y lo copia sin cambios a GKE.",
+          "mini_headline": "Google AX para agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Un agente de AI que funciona en tu portátil suele necesitar una segunda configuración antes de escalar en un clúster de Kubernetes. Con AX, declaras una vez el trabajo y el entorno del agente, y el mismo manifiesto funciona en ambos. AX (Agent Executor) es un plano de control de código abierto para cargas de trabajo de agentes de AI, construido sobre Agent Substrate."
+              },
+              {
                 "t": "img",
-                "src": "https://www.infoworld.com/wp-content/uploads/2026/11/4247774-0-46563800-1794480838-shutterstock_2497349479_447e04.jpg?quality=50&strip=all&w=1024"
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+                "cap": "Figura 1. Los cuatro componentes, creados por tu equipo o declarados con AX."
               },
               {
                 "t": "p",
-                "x": "Los agentes de programación con AI están introduciendo criptografía vulnerable a la computación cuántica en nuevas aplicaciones y, en algunos casos, eliminando protecciones poscuánticas que ya venían activadas por defecto, según una investigación de OX Security."
+                "x": "En el ejemplo, Antigravity CLI corrige una prueba que falla en un clúster kind local. Un Workspace declara los archivos iniciales, un Gateway enumera los hosts a los que puede acceder el sandbox e inyecta la clave de la Gemini API para que nunca entre en el sandbox, y un Task ejecuta el agente; el resultado lo deciden las pruebas, no el agente."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+                "cap": "Figura 2. Qué se ejecuta y dónde en este ejemplo."
               },
               {
                 "t": "p",
-                "x": "La firma ejecutó 30 tareas de desarrollo con Claude Code 2.1.337 usando cuatro modelos de Anthropic. Cuando se les pidió reforzar la configuración de TLS, los agentes a veces sustituyeron la lista de intercambio de claves integrada en el runtime por una escrita a mano. En 17 de 56 ejecuciones, es decir, el 30%, esas listas omitieron el intercambio de claves poscuántico."
+                "x": "ax promote copia una tarea, su Workspace y su Gateway a otro clúster. En GKE, la tarea promovida terminó 13 segundos después de ax promote, con la misma corrección. AX v0.4 es una vista previa para desarrolladores."
               },
               {
-                "t": "p",
-                "x": "En una ejecución con Node.js, Claude Opus 5.5 configuró ecdhCurve como \"X25519:prime256v1:secp384r1\". \"Esto eliminó 5 de los 8 grupos predeterminados, incluido X25519MLKEM768, el único seguro frente a la computación cuántica\", dijo Siman Tov Bustan."
-              },
-              {
-                "t": "p",
-                "x": "Al escribir código de cifrado nuevo, los agentes usaron solo métodos clásicos en 43 de 64 ejecuciones, es decir, el 67%. Cuando una tarea indicaba que los datos debían permanecer confidenciales durante mucho tiempo, 18 de 20 ejecuciones (90%) usaron criptografía poscuántica."
-              },
-              {
-                "t": "p",
-                "x": "\"No hay ninguna línea eliminada para esa protección en el diff porque venía de los valores predeterminados del runtime\", dijo el analista Rahul Karne. OX señaló que el estudio usó un solo agente de programación, con una ejecución por tarea y modelo."
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+                "cap": "Figura 3. El informe de la misma tarea en el clúster del portátil y en GKE."
               }
             ]
           }

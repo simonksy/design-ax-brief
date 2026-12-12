@@ -16037,6 +16037,169 @@
           "x": "0:00 Intro · 0:16 Motion frame autoplay settings in prototypes · 0:45 Motion playback loop options · 1:16 Easing & timing variables on transitions · 2:14 Swapping modes in the Appearance panel · 2:42 Prototyping with the Figma agent · 2:54 Writing the prompt on the canvas · 3:36 Running the agent · 3:57 Testing the prototype · 4:30 Outro"
         }
       ]
+    },
+    "design/lovable-lovabench-apps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
+        },
+        {
+          "t": "p",
+          "x": "For the first time, Lovable is sharing how LovaBench works — the internal benchmark it uses to evaluate models, prompts, and checkpoints. Public coding benchmark scores did not reliably predict performance on Lovable: some models scored well but built apps users did not like."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench rebuilds the kinds of apps people make on Lovable. Two AI agents simulate the user’s role: one answers questions during the build, the other — the judge — tests the finished app in a browser, checking workflows and the design and layout at different screen sizes. Every sample has its own rubric, with anchored scores between 0 and 1."
+        },
+        {
+          "t": "p",
+          "x": "Apps are grouped into 13 core categories, and LovaBench deliberately includes a higher share of complex apps than production: Model A took 3.6 minutes on LovaBench versus 2.8 minutes in production; Model B took 7.6 versus 4.5 minutes. Comparing user feedback with judge findings, the judge places greater weight on interactions and behavior; calibrating it against production feedback is ongoing work."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench is now the primary framework for evaluating emerging models, refining harness configurations, and identifying useful reasoning-effort levels. The next challenge is to carry this signal beyond the first build, through debugging, integrations, and repeated changes."
+        }
+      ]
+    },
+    "design/tripo-polipop-sketch-print": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+          "cap": "Screenshot: Polipop"
+        },
+        {
+          "t": "p",
+          "x": "Described as an \"AI agent that turns any idea into a 3D print\", Tripo's Polipop outputs printer-friendly 3MFs, designed with the constraints of the printer in mind. You first pick your 3D printer brand, model and configuration, then prompt with text, images, PDFs or existing 3D models."
+        },
+        {
+          "t": "p",
+          "x": "All3DP gave it a notebook sketch plus a half detailed text prompt for a part meant to fit a standard piece of IKEA furniture: two pegs of a specific size and distance apart, and two perpendicular passthroughs for dowels."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+          "cap": "A prompt that amounted to a napkin sketch and description (Screenshot: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "Polipop produced a printable file for the Bambu Lab H3C, assumed the bracket would hold weight and raised the infill and wall count. \"It gave me pretty much exactly what I would have made in a CAD program,\" albeit with filets nobody asked for."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+          "cap": "All of the specced features are accurate to the sketch (Source: All3DP)"
+        },
+        {
+          "t": "p",
+          "x": "Tripo says the agent combines its organic generative models with CAD operations; the printability check runs the model through slicing software and inspects the G-code for problems."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+          "cap": "The model, dimensioned appropriately (Screenshot: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "The first generation cost 19 credits; new users get 200. Paid plans start at $9.99/month, and selling prints requires the $32.99/month Pro plan."
+        }
+      ]
+    },
+    "design/siemens-designcenter-mcp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
+          "cap": "Designcenter MCP Server enables supported LLMs to connect with Designcenter while providing organizations greater control over how they adopt and integrate AI into their design and engineering workflow"
+        },
+        {
+          "t": "p",
+          "x": "Siemens has announced updates to its Designcenter software portfolio that add engineering-focused Industrial AI to product development workflows, including an open API-based Model Context Protocol (MCP) architecture, domain-scoped AI agents, Copilot functions and automation tools. Designcenter is the new name for Siemens’ engineering software portfolio, bringing together capabilities previously associated with NX software."
+        },
+        {
+          "t": "p",
+          "x": "Supported AI applications and agents connect through the Designcenter MCP server; combined with engineering data managed in Teamcenter, the system gives AI access to engineering context while giving organizations control over how AI is adopted. Domain-scoped agents and Copilot features help engineers understand unfamiliar designs, search engineering knowledge in natural language, run validation checks and automate documentation."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
+          "cap": "Digital Thread Explorer makes relationships between engineering information visible across design, simulation, manufacturing and quality"
+        },
+        {
+          "t": "p",
+          "x": "Browser-based engineering access is expanded, and Designcenter Visualizer brings photorealistic visualization from CAD data to more stakeholders. Designcenter Solid Edge adds Design Copilot and an Agentic Mode (Early Access Program) for tasks such as file export, property inspection and drawing creation."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
+          "cap": "Designcenter Visualizer makes photorealistic visualization from accurate CAD data accessible to a wider range of stakeholders."
+        }
+      ]
+    },
+    "design/jyp-agent-experience-designer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+        },
+        {
+          "t": "p",
+          "x": "As companies overseas continue to hire people who design the behavior and relationship experience of AI agents as a separate role, Blue Garage, the technology subsidiary of JYP Entertainment, began recruiting for an ‘AI Artist / Agent Experience Designer’ on the 8th. According to the posting on Wanted, the role designs the behavioral principles and interaction methods of AI artists. Where existing UI·UX designers dealt with screens and user flows, this role designs how an AI that speaks, remembers and responds beyond the screen works."
+        },
+        {
+          "t": "p",
+          "x": "The main duties are designing the AI artist’s persona, situational judgment and autonomous behavior, and building information structures and interaction logic that reflect memory, emotion, relationships with users and situational context. The role must turn into a single system what the AI remembers and forgets, how its behavior changes as a relationship deepens, and the criteria for when the AI starts a conversation or ends it. It also includes prototyping and experience validation using the LLM API and prompt engineering, and setting evaluation criteria."
+        },
+        {
+          "t": "p",
+          "x": "Salesforce presented ‘agent experience design’ as a new specialty in 2025, and Microsoft also released agent design guidelines in 2026. The Artificial Intelligence Design Association called it the first hiring case in Korea to explicitly name an agent experience designer and ‘a signal flare announcing the era of AX designers.’"
+        }
+      ]
+    },
+    "design/flora-ivy-assistant": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "P5P40dVJKKA"
+        },
+        {
+          "t": "p",
+          "x": "Ivy is your creative assistant. It works in Figma, Photoshop, After Effects, Blender, Premiere and the other tools you already use, and hands the work back in files you can still edit."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+          "cap": "Mood board to branded campaign imagery, made with Ivy."
+        },
+        {
+          "t": "p",
+          "x": "Tell Ivy what you're making and share a few references. Ivy opens the app, does the work and leaves every change on its own layer, so you can keep it, change it or undo it. You watch it all happen on one infinite canvas; when Ivy needs a decision, it stops and asks. Ivy is free to use and available today as a Mac app (Apple silicon), with Windows, web, and mobile coming soon."
+        },
+        {
+          "t": "p",
+          "x": "It works with Figma, Photoshop, Illustrator, InDesign and Paper; After Effects, Premiere Pro, DaVinci Resolve, Jitter and Remotion; Blender; Are.na, Savee and Notion; plus the FLORA canvas models. Unity, Unreal Engine and Slack are coming soon."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+          "cap": "A website screenshot, rebuilt as editable Figma screens."
+        },
+        {
+          "t": "p",
+          "x": "Examples include twenty logo directions laid out in Figma, one ad resized for every placement with the text still editable, a 30-minute screen recording cut into captioned vertical clips in Premiere, a static Figma layout turned into an organized After Effects comp, a storyboard built into a Blender scene, and a single product photo turned into a Blender model you can reshoot."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+          "cap": "A logo turned into an animated end card in four aspect ratios."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+          "cap": "Blender previs to the finished shot."
+        }
+      ]
     }
   }
 }

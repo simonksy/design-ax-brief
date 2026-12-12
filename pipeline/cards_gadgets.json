@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "gadgets",
   "cards": [
     {
-      "id": "matic-droid-tidy-robot",
+      "id": "hdcp-firmware-keys-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
-      "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다.",
-      "mini_headline": "Matic의 두 팔 로봇",
+      "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
+      "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
+      "mini_headline": "AI 에이전트, HDCP 키 뚫다",
       "tool": "Gadgets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,179 +19,257 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+            "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+            "cap": "이미지 출처: Samsung"
           },
           {
             "t": "p",
-            "x": "내가 가장 아끼는 로봇청소기를 만든 회사가 이번엔 로봇 가사도우미를 만든다. Matic이 웹사이트와 소셜미디어에 올린 예고 영상에는 납작한 머리에 카메라와 큰 두 눈을 단 작은 흰색 로봇이 “A helping hand.”(도움의 손길)라는 문구와 함께 등장한다. 크기는 어린아이만 하고, 긴 흰색 팔로 장난감과 잡동사니를 치운다. 코드명은 Droid다. 새 이름과 전체 모습은 2027년 봄에 공개된다."
+            "x": "HDMI 복제 방지 기술 HDCP 2.x가 뚫렸다. Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키 덕분이다. Xusheng Li가 Binary Ninja 블로그에 그 과정을 자세히 적었다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드에 이 키를 넣으면 보호된 영상이 풀린다."
+          },
+          {
+            "t": "p",
+            "x": "Vector 35 소속 Li의 처음 목표는 HDCP가 아니었다. 그는 ChatGPT로 모니터가 스마트 TVs처럼 화면 내용을 밖으로 보고하는지부터 알아봤다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓴다는 사실이 확인됐고, Pixio는 지금 수정에 들어갔다."
+          },
+          {
+            "t": "p",
+            "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이 값을 얻으려고 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
           },
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-            "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots가 내놓을 새 로봇 가사도우미다."
+            "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+            "cap": "이미지 출처: Tom's Hardware"
           },
           {
             "t": "p",
-            "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다.” Matic Robots 사장이자 공동창업자 Mehul Nariyawala의 설명이다. X에 올라온 영상 속 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
+            "x": "다음 단계로 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했다. 24시간 넘게 걸린 작업이다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상까지 캡처했다고 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
           },
           {
             "t": "p",
-            "x": "Roborock과 Dreame도 팔 달린 로봇청소기를 선보였다. 하지만 Nariyawala는 Droid가 로봇청소기도 아니고 Matic을 대체하지도 않는다고 선을 긋는다. 생김새는 오히려 휴머노이드에 가깝고, 키가 커서 커피 테이블은 물론 조리대에도 손이 닿는 듯하다. 데뷔 무대는 다음 달 CES다."
+            "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 12개 키를 막으면 해당 모니터를 정당하게 산 사람들이 합법적인 4K 등 보호 콘텐츠를 못 볼 수도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Matic teases a two-armed\nrobot to tidy your home",
-          "body": "Matic's child-sized Droid adds two arms to its vacuum's vision AI to tidy clutter, with a reveal set for spring 2027.",
-          "mini_headline": "Matic's two-armed robot",
+          "headline": "AI agent pulls HDCP keys\nfrom monitor firmware",
+          "body": "An AI agent helped a researcher extract 12 HDCP 2.x keys from public firmware covering 303 monitor models.",
+          "mini_headline": "AI agent cracks HDCP keys",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "Image credit: Samsung"
               },
               {
                 "t": "p",
-                "x": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic’s website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline “A helping hand.” The robot is about the size of a small child, with long white arms that can tidy up toys and other clutter. Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027."
+                "x": "HDCP 2.x, the copy protection on HDMI links, has been cracked with private keys extracted from Samsung, LG, and Asus monitor firmware, as detailed by Xusheng Li on the Binary Ninja blog. His AI agent went through 814 firmware images for 303 monitor models, discovering 12 private keys that, with a development board posing as a monitor, allow decryption of protected video."
+              },
+              {
+                "t": "p",
+                "x": "Li, of Vector 35, didn't set out to break HDCP: his initial foray with ChatGPT was meant to see if monitors report what's on screen like smart TVs do. Handshake tests confirmed the Pixio PX278 Wave and Samsung U32J590 use exposed keys; Pixio is working on a fix."
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x also needs LC128, a 16-byte secret every device shares. The agent rooted a used OnePlus 7 Pro in about 5.5 hours to help get it."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "The Droid is a new robot housekeeper from US-based Matic Robots."
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "Image credit: Tom's Hardware"
               },
               {
                 "t": "p",
-                "x": "“Matic already knows how to understand and navigate the home, and now we’re giving it hands. It inherits nine years of Matic intelligence and adds manipulation,” says Mehul Nariyawala, president and co-founder of Matic Robots. A video posted on X shows Droid picking up a shoe with a pincer hand and moving it to another area."
+                "x": "Li then had his agent write HDCP into an AMD/Xilinx ZCU104 FPGA board from scratch, which took more than 24 hours. All 12 keys passed the check; Li says it also captured Netflix in 4K in Safari."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
               },
               {
                 "t": "p",
-                "x": "Roborock and Dreame have shown arms attached to robot vacuums, but Nariyawala says Droid isn’t a robot vacuum and doesn’t replace Matic. It is closer to a humanoid in shape, and its height appears to let it reach coffee tables and even counters. Droid is scheduled to debut at CES next month."
+                "x": "No keys have been revoked and DCP declined to answer Li. Blocking these 12 could cut off legitimate owners of these monitors from legal 4K and other protected playback."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
-          "body": "Matic의 Droid는 AI와 두 팔로 집을 치우고 2027년 봄 베일을 벗는다.",
-          "mini_headline": "Matic의 두 팔 로봇",
+          "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
+          "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
+          "mini_headline": "AI 에이전트, HDCP 키 뚫다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "이미지 출처: Samsung"
               },
               {
                 "t": "p",
-                "x": "내가 가장 아끼는 로봇청소기를 만든 회사가 이번엔 로봇 가사도우미를 만든다. Matic이 웹사이트와 소셜미디어에 올린 예고 영상에는 납작한 머리에 카메라와 큰 두 눈을 단 작은 흰색 로봇이 “A helping hand.”(도움의 손길)라는 문구와 함께 등장한다. 크기는 어린아이만 하고, 긴 흰색 팔로 장난감과 잡동사니를 치운다. 코드명은 Droid다. 새 이름과 전체 모습은 2027년 봄에 공개된다."
+                "x": "HDMI 복제 방지 기술 HDCP 2.x가 뚫렸다. Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키 덕분이다. Xusheng Li가 Binary Ninja 블로그에 그 과정을 자세히 적었다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드에 이 키를 넣으면 보호된 영상이 풀린다."
+              },
+              {
+                "t": "p",
+                "x": "Vector 35 소속 Li의 처음 목표는 HDCP가 아니었다. 그는 ChatGPT로 모니터가 스마트 TVs처럼 화면 내용을 밖으로 보고하는지부터 알아봤다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓴다는 사실이 확인됐고, Pixio는 지금 수정에 들어갔다."
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이 값을 얻으려고 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots가 내놓을 새 로봇 가사도우미다."
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "이미지 출처: Tom's Hardware"
               },
               {
                 "t": "p",
-                "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다.” Matic Robots 사장이자 공동창업자 Mehul Nariyawala의 설명이다. X에 올라온 영상 속 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
-              },
-              {
-                "t": "p",
-                "x": "Roborock과 Dreame도 팔 달린 로봇청소기를 선보였다. 하지만 Nariyawala는 Droid가 로봇청소기도 아니고 Matic을 대체하지도 않는다고 선을 긋는다. 생김새는 오히려 휴머노이드에 가깝고, 키가 커서 커피 테이블은 물론 조리대에도 손이 닿는 듯하다. 데뷔 무대는 다음 달 CES다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Matic、家を片付ける\n両腕ロボットを予告",
-          "body": "MaticのDroidは掃除機の視覚AIに両腕を加えて片付け、2027年春に公開される。",
-          "mini_headline": "Maticの両腕ロボット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "筆者が気に入っているロボット掃除機のメーカーが、ロボット家政婦を開発している。Maticのウェブサイトとソーシャルメディアに投稿された動画は、平らな頭とカメラ、大きな二つの目を持つ小さな白いロボットを、「A helping hand.」(助けの手)というキャッチコピーとともに予告している。ロボットは幼い子どもほどの大きさで、長く白い腕でおもちゃなどの散らかった物を片付けられる。コードネームはDroidで、新しい名前とともに全容は2027年春に公開されるという。"
+                "x": "다음 단계로 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했다. 24시간 넘게 걸린 작업이다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상까지 캡처했다고 한다."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droidは米国拠点(US-based)のMatic Robotsが手がける新しいロボット家政婦だ。"
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
               },
               {
                 "t": "p",
-                "x": "「Maticはすでに家を理解し、家の中を移動する方法を知っている。そして今、私たちはそれに手を与えようとしている。九年にわたるMaticの知能を受け継ぎ、物を操作する能力を加えた」と、Matic Robotsの社長で共同創業者のMehul Nariyawalaは語る。Xに投稿された動画では、Droidがはさみ型の手で靴をつまみ上げ、別の場所へ移している。"
-              },
-              {
-                "t": "p",
-                "x": "RoborockやDreameはロボット掃除機に腕を付けた製品を披露しているが、NariyawalaによればDroidはロボット掃除機ではなく、Maticに取って代わるものでもない。形はヒューマノイドに近く、その背丈ならコーヒーテーブルやキッチンカウンターにも手が届くようだ。Droidは来月のCESでデビューする予定だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Matic预告双臂\n家务整理机器人",
-          "body": "Matic的Droid在扫地机视觉AI上加装双臂整理杂物，将于2027年春季亮相。",
-          "mini_headline": "Matic双臂机器人",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "我最喜欢的扫地机器人背后的公司正在打造一款机器人管家。Matic在官网和社交媒体上发布的视频预告了一款白色小机器人：扁平的头部、一个摄像头和两只大眼睛，并配有标语“A helping hand.”（援手）。这款机器人大约有小孩子那么大，长长的白色手臂可以收拾玩具和其他杂物。它的代号为Droid，完整亮相连同新名称将于2027年春季揭晓。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid是美国（US-based）公司Matic Robots推出的新款机器人管家。"
-              },
-              {
-                "t": "p",
-                "x": "“Matic已经懂得理解家庭环境并在其中导航，现在我们要给它装上手。它继承了Matic九年的智能积累，并增加了操作能力。”Matic Robots总裁兼联合创始人Mehul Nariyawala说。X上发布的一段视频显示，Droid用钳状手捡起一只鞋，并把它移到另一处。"
-              },
-              {
-                "t": "p",
-                "x": "Roborock和Dreame都展示过加装机械臂的扫地机器人，但Nariyawala表示，Droid不是扫地机器人，也不会取代Matic。它的外形更接近人形机器人，其高度似乎足以够到茶几甚至台面。Droid计划于下个月在CES上首次亮相。"
+                "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 12개 키를 막으면 해당 모니터를 정당하게 산 사람들이 합법적인 4K 등 보호 콘텐츠를 못 볼 수도 있다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Matic anticipa un robot\ncon dos brazos para ordenar",
-          "body": "El Droid de Matic suma dos brazos a la visión AI de su aspiradora para ordenar y se presentará en primavera de 2027.",
-          "mini_headline": "El robot de dos brazos de Matic",
+          "headline": "Un agente de AI extrae claves\nHDCP del firmware de monitores",
+          "body": "Un agente de AI ayudó a un investigador a extraer 12 claves HDCP 2.x de firmware público de 303 modelos de monitor.",
+          "mini_headline": "Un agente de AI rompe las claves HDCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "Imagen: Samsung"
               },
               {
                 "t": "p",
-                "x": "La empresa detrás de mi robot aspirador favorito está fabricando un robot doméstico. Un video publicado en el sitio web y las redes sociales de Matic anticipa un pequeño robot blanco con cabeza plana, una cámara y dos ojos grandes, junto al lema “A helping hand.” (Una mano amiga). El robot tiene el tamaño aproximado de un niño pequeño, con largos brazos blancos capaces de recoger juguetes y otros objetos desordenados. Con el nombre en clave Droid, su presentación completa, junto con un nuevo nombre, está prometida para la primavera de 2027."
+                "x": "HDCP 2.x, la protección anticopia de las conexiones HDMI, ha sido vulnerada con claves privadas extraídas del firmware de monitores de Samsung, LG y Asus, según detalla Xusheng Li en el blog de Binary Ninja. Su agente de AI revisó 814 imágenes de firmware de 303 modelos de monitor y halló 12 claves privadas que, junto con una placa de desarrollo que se hace pasar por monitor, permiten descifrar vídeo protegido."
+              },
+              {
+                "t": "p",
+                "x": "Li, de Vector 35, no pretendía romper HDCP: su primera prueba con ChatGPT buscaba comprobar si los monitores informan de lo que aparece en pantalla, como hacen las smart TVs. Las pruebas de handshake confirmaron que el Pixio PX278 Wave y el Samsung U32J590 usan claves expuestas; Pixio trabaja en una solución."
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x también requiere LC128, un secreto 16-byte común a todos los dispositivos. Para ayudar a obtenerlo, el agente hizo root a un OnePlus 7 Pro usado en unas 5.5 horas."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid es el nuevo robot doméstico de Matic Robots, empresa US-based (con sede en Estados Unidos)."
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "Imagen: Tom's Hardware"
               },
               {
                 "t": "p",
-                "x": "“Matic ya sabe entender el hogar y moverse por él, y ahora le estamos dando manos. Hereda nueve años de inteligencia de Matic y añade manipulación”, afirma Mehul Nariyawala, presidente y cofundador de Matic Robots. Un video publicado en X muestra a Droid recogiendo un zapato con una mano de pinza y llevándolo a otra zona."
+                "x": "Después, Li hizo que su agente implementara HDCP desde cero en una placa FPGA AMD/Xilinx ZCU104, algo que llevó más de 24 horas. Las 12 claves superaron la verificación; Li afirma que también capturó Netflix en 4K en Safari."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
               },
               {
                 "t": "p",
-                "x": "Roborock y Dreame han mostrado brazos acoplados a robots aspiradores, pero Nariyawala dice que Droid no es un robot aspirador y no sustituye a Matic. Su forma se acerca más a la de un humanoide, y su altura parece permitirle alcanzar mesas de centro e incluso encimeras. Está previsto que Droid debute en el CES el próximo mes."
+                "x": "No se ha revocado ninguna clave y DCP declinó responder a Li. Bloquear estas 12 podría impedir a los propietarios legítimos de estos monitores la reproducción legal en 4K y de otros contenidos protegidos."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIエージェント、モニター\nファームからHDCP鍵抽出",
+          "body": "AIエージェントがモニター303機種の公開ファームからHDCP 2.x鍵12個を抽出した。",
+          "mini_headline": "AIエージェントがHDCP鍵を解読",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "画像提供：Samsung"
+              },
+              {
+                "t": "p",
+                "x": "HDMI接続のコピー保護であるHDCP 2.xが、Samsung、LG、Asusのモニターファームウェアから抽出された秘密鍵によって破られた。Xusheng LiがBinary Ninjaのブログで詳しく説明している。彼のAIエージェントは303のモニター機種向けの814のファームウェアイメージを調べ、12個の秘密鍵を発見した。これらの鍵とモニターを装う開発ボードを組み合わせれば、保護された映像を復号できる。"
+              },
+              {
+                "t": "p",
+                "x": "Vector 35に所属するLiは、HDCPを破るつもりはなかった。ChatGPTを使った最初の試みは、モニターがスマートTVsのように画面の内容を報告しているかを確かめるためだった。ハンドシェイク試験で、Pixio PX278 WaveとSamsung U32J590が流出した鍵を使っていることが確認された。Pixioは修正に取り組んでいる。"
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.xにはLC128も必要だ。これは全デバイスが共有する16バイトの秘密値である。エージェントはその入手のため、中古のOnePlus 7 Proを約5.5時間でルート化した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "画像提供：Tom's Hardware"
+              },
+              {
+                "t": "p",
+                "x": "Liはその後、エージェントにAMD/Xilinx ZCU104 FPGAボードへHDCPをゼロから実装させ、24時間以上を要した。12個の鍵はすべて検証を通過し、LiによればSafariでNetflixを4K で取り込むこともできたという。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+              },
+              {
+                "t": "p",
+                "x": "鍵は一つも失効しておらず、DCPはLiへの回答を拒んだ。この12個を無効化すれば、これらのモニターの正規の所有者が、合法的な4K などの保護された再生をできなくなる可能性がある。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI智能体从显示器固件\n提取HDCP密钥",
+          "body": "AI智能体协助研究人员从覆盖303款显示器的公开固件中提取出12个HDCP 2.x密钥。",
+          "mini_headline": "AI智能体破解HDCP密钥",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "图片来源：Samsung"
+              },
+              {
+                "t": "p",
+                "x": "HDMI连接所用的复制保护HDCP 2.x已被攻破，所用私钥提取自Samsung、LG和Asus显示器固件，Xusheng Li在Binary Ninja博客上详述了这一过程。他的AI智能体检查了303款显示器的814个固件镜像，发现了12个私钥；配合一块伪装成显示器的开发板，即可解密受保护的视频。"
+              },
+              {
+                "t": "p",
+                "x": "就职于Vector 35的Li原本并非想破解HDCP：他最初借助ChatGPT，是想看看显示器是否会像智能TVs那样上报屏幕内容。握手测试证实，Pixio PX278 Wave和Samsung U32J590使用了已泄露的密钥；Pixio正在修复。"
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x还需要LC128，这是所有设备共享的16字节密钥。为获取它，智能体用约5.5小时取得了一部二手OnePlus 7 Pro的最高权限。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "图片来源：Tom's Hardware"
+              },
+              {
+                "t": "p",
+                "x": "随后，Li让智能体在AMD/Xilinx ZCU104 FPGA开发板上从零实现HDCP，耗时超过24小时。全部12个密钥均通过校验；Li称，它还在Safari中录下了4K Netflix画面。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+              },
+              {
+                "t": "p",
+                "x": "目前没有任何密钥被吊销，DCP也拒绝回应Li。若封禁这12个密钥，这些显示器的合法用户可能无法合法播放4K 及其他受保护内容。"
               }
             ]
           }
@@ -199,125 +277,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Matic, 집 치우는\n두 팔 로봇 예고",
-          "body": "Matic의 Droid는 AI와 두 팔로 집안을 치우며 2027년 봄 공개된다.",
-          "mini_headline": "Matic의 두 팔 로봇",
+          "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
+          "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
+          "mini_headline": "AI 에이전트, HDCP 키 뚫다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "이미지 출처: Samsung"
               },
               {
                 "t": "p",
-                "x": "내가 가장 좋아하는 로봇청소기를 만든 회사가 로봇 가사도우미를 만들고 있다. Matic 웹사이트와 소셜미디어에 올라온 영상은 납작한 머리와 카메라, 큰 두 눈을 지닌 작은 흰색 로봇을 “A helping hand.”(도움의 손길)라는 문구와 함께 예고한다. 로봇은 어린아이만 한 크기로, 긴 흰색 팔로 장난감과 잡동사니를 치울 수 있다. 코드명은 Droid이며, 새 이름과 함께 전체 모습은 2027년 봄에 공개될 예정이다."
+                "x": "HDMI 연결의 복제 방지 기술인 HDCP 2.x가 Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키로 뚫렸다. Xusheng Li가 Binary Ninja 블로그에 자세히 밝힌 내용이다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드와 함께 쓰면 이 키로 보호된 영상을 복호화할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Vector 35 소속인 Li가 처음부터 HDCP를 깨려던 것은 아니다. ChatGPT로 처음 시도한 일은 모니터가 스마트 TVs처럼 화면에 뜬 내용을 외부로 보고하는지 알아보는 것이었다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓰는 것으로 확인됐고, Pixio는 수정 작업을 진행하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이를 얻기 위해 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid는 미국 기반(US-based) 기업 Matic Robots의 새 로봇 가사도우미다."
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "이미지 출처: Tom's Hardware"
               },
               {
                 "t": "p",
-                "x": "“Matic은 이미 집을 이해하고 돌아다니는 법을 알고 있고, 이제 우리는 여기에 손을 달아 주고 있다. 아홉 해에 걸친 Matic의 지능을 물려받고 물체 조작 능력을 더했다”고 Matic Robots 사장이자 공동창업자인 Mehul Nariyawala는 말한다. X에 올라온 영상에서 Droid는 집게 손으로 신발을 집어 다른 곳으로 옮긴다."
-              },
-              {
-                "t": "p",
-                "x": "Roborock과 Dreame도 로봇청소기에 팔을 단 제품을 선보였지만, Nariyawala는 Droid가 로봇청소기가 아니며 Matic을 대체하지도 않는다고 말한다. 생김새는 휴머노이드에 더 가깝고, 키 덕분에 커피 테이블은 물론 조리대에도 손이 닿는 것으로 보인다. Droid는 다음 달 CES에서 데뷔할 예정이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Matic、家を片付ける\n両腕ロボットを予告",
-          "body": "MaticのDroidは掃除機の視覚AIに両腕を加えて片付け、2027年春に公開される。",
-          "mini_headline": "Maticの両腕ロボット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "筆者が気に入っているロボット掃除機のメーカーが、ロボット家政婦を開発している。Maticのウェブサイトとソーシャルメディアに投稿された動画は、平らな頭とカメラ、大きな二つの目を持つ小さな白いロボットを、「A helping hand.」(助けの手)というキャッチコピーとともに予告している。ロボットは幼い子どもほどの大きさで、長く白い腕でおもちゃなどの散らかった物を片付けられる。コードネームはDroidで、新しい名前とともに全容は2027年春に公開されるという。"
+                "x": "이어 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했고, 이 작업에는 24시간 넘게 걸렸다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상도 캡처했다고 말한다."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droidは米国拠点(US-based)のMatic Robotsが手がける新しいロボット家政婦だ。"
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
               },
               {
                 "t": "p",
-                "x": "「Maticはすでに家を理解し、家の中を移動する方法を知っている。そして今、私たちはそれに手を与えようとしている。九年にわたるMaticの知能を受け継ぎ、物を操作する能力を加えた」と、Matic Robotsの社長で共同創業者のMehul Nariyawalaは語る。Xに投稿された動画では、Droidがはさみ型の手で靴をつまみ上げ、別の場所へ移している。"
-              },
-              {
-                "t": "p",
-                "x": "RoborockやDreameはロボット掃除機に腕を付けた製品を披露しているが、NariyawalaによればDroidはロボット掃除機ではなく、Maticに取って代わるものでもない。形はヒューマノイドに近く、その背丈ならコーヒーテーブルやキッチンカウンターにも手が届くようだ。Droidは来月のCESでデビューする予定だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Matic预告双臂\n家务整理机器人",
-          "body": "Matic的Droid在扫地机视觉AI上加装双臂整理杂物，将于2027年春季亮相。",
-          "mini_headline": "Matic双臂机器人",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
-              },
-              {
-                "t": "p",
-                "x": "我最喜欢的扫地机器人背后的公司正在打造一款机器人管家。Matic在官网和社交媒体上发布的视频预告了一款白色小机器人：扁平的头部、一个摄像头和两只大眼睛，并配有标语“A helping hand.”（援手）。这款机器人大约有小孩子那么大，长长的白色手臂可以收拾玩具和其他杂物。它的代号为Droid，完整亮相连同新名称将于2027年春季揭晓。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid是美国（US-based）公司Matic Robots推出的新款机器人管家。"
-              },
-              {
-                "t": "p",
-                "x": "“Matic已经懂得理解家庭环境并在其中导航，现在我们要给它装上手。它继承了Matic九年的智能积累，并增加了操作能力。”Matic Robots总裁兼联合创始人Mehul Nariyawala说。X上发布的一段视频显示，Droid用钳状手捡起一只鞋，并把它移到另一处。"
-              },
-              {
-                "t": "p",
-                "x": "Roborock和Dreame都展示过加装机械臂的扫地机器人，但Nariyawala表示，Droid不是扫地机器人，也不会取代Matic。它的外形更接近人形机器人，其高度似乎足以够到茶几甚至台面。Droid计划于下个月在CES上首次亮相。"
+                "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 이 12개 키를 차단하면 해당 모니터의 정당한 소유자들이 합법적인 4K 등 보호 콘텐츠를 재생하지 못하게 될 수 있다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Matic anticipa un robot\ncon dos brazos para ordenar",
-          "body": "El Droid de Matic suma dos brazos a la visión AI de su aspiradora para ordenar y se presentará en primavera de 2027.",
-          "mini_headline": "El robot de dos brazos de Matic",
+          "headline": "Un agente de AI extrae claves\nHDCP del firmware de monitores",
+          "body": "Un agente de AI ayudó a un investigador a extraer 12 claves HDCP 2.x de firmware público de 303 modelos de monitor.",
+          "mini_headline": "Un agente de AI rompe las claves HDCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200"
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "Imagen: Samsung"
               },
               {
                 "t": "p",
-                "x": "La empresa detrás de mi robot aspirador favorito está fabricando un robot doméstico. Un video publicado en el sitio web y las redes sociales de Matic anticipa un pequeño robot blanco con cabeza plana, una cámara y dos ojos grandes, junto al lema “A helping hand.” (Una mano amiga). El robot tiene el tamaño aproximado de un niño pequeño, con largos brazos blancos capaces de recoger juguetes y otros objetos desordenados. Con el nombre en clave Droid, su presentación completa, junto con un nuevo nombre, está prometida para la primavera de 2027."
+                "x": "HDCP 2.x, la protección anticopia de las conexiones HDMI, ha sido vulnerada con claves privadas extraídas del firmware de monitores de Samsung, LG y Asus, según detalla Xusheng Li en el blog de Binary Ninja. Su agente de AI revisó 814 imágenes de firmware de 303 modelos de monitor y halló 12 claves privadas que, junto con una placa de desarrollo que se hace pasar por monitor, permiten descifrar vídeo protegido."
+              },
+              {
+                "t": "p",
+                "x": "Li, de Vector 35, no pretendía romper HDCP: su primera prueba con ChatGPT buscaba comprobar si los monitores informan de lo que aparece en pantalla, como hacen las smart TVs. Las pruebas de handshake confirmaron que el Pixio PX278 Wave y el Samsung U32J590 usan claves expuestas; Pixio trabaja en una solución."
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x también requiere LC128, un secreto 16-byte común a todos los dispositivos. Para ayudar a obtenerlo, el agente hizo root a un OnePlus 7 Pro usado en unas 5.5 horas."
               },
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-                "cap": "Droid es el nuevo robot doméstico de Matic Robots, empresa US-based (con sede en Estados Unidos)."
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "Imagen: Tom's Hardware"
               },
               {
                 "t": "p",
-                "x": "“Matic ya sabe entender el hogar y moverse por él, y ahora le estamos dando manos. Hereda nueve años de inteligencia de Matic y añade manipulación”, afirma Mehul Nariyawala, presidente y cofundador de Matic Robots. Un video publicado en X muestra a Droid recogiendo un zapato con una mano de pinza y llevándolo a otra zona."
+                "x": "Después, Li hizo que su agente implementara HDCP desde cero en una placa FPGA AMD/Xilinx ZCU104, algo que llevó más de 24 horas. Las 12 claves superaron la verificación; Li afirma que también capturó Netflix en 4K en Safari."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
               },
               {
                 "t": "p",
-                "x": "Roborock y Dreame han mostrado brazos acoplados a robots aspiradores, pero Nariyawala dice que Droid no es un robot aspirador y no sustituye a Matic. Su forma se acerca más a la de un humanoide, y su altura parece permitirle alcanzar mesas de centro e incluso encimeras. Está previsto que Droid debute en el CES el próximo mes."
+                "x": "No se ha revocado ninguna clave y DCP declinó responder a Li. Bloquear estas 12 podría impedir a los propietarios legítimos de estos monitores la reproducción legal en 4K y de otros contenidos protegidos."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIエージェント、モニター\nファームからHDCP鍵抽出",
+          "body": "AIエージェントがモニター303機種の公開ファームからHDCP 2.x鍵12個を抽出した。",
+          "mini_headline": "AIエージェントがHDCP鍵を解読",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "画像提供：Samsung"
+              },
+              {
+                "t": "p",
+                "x": "HDMI接続のコピー保護であるHDCP 2.xが、Samsung、LG、Asusのモニターファームウェアから抽出された秘密鍵によって破られた。Xusheng LiがBinary Ninjaのブログで詳しく説明している。彼のAIエージェントは303のモニター機種向けの814のファームウェアイメージを調べ、12個の秘密鍵を発見した。これらの鍵とモニターを装う開発ボードを組み合わせれば、保護された映像を復号できる。"
+              },
+              {
+                "t": "p",
+                "x": "Vector 35に所属するLiは、HDCPを破るつもりはなかった。ChatGPTを使った最初の試みは、モニターがスマートTVsのように画面の内容を報告しているかを確かめるためだった。ハンドシェイク試験で、Pixio PX278 WaveとSamsung U32J590が流出した鍵を使っていることが確認された。Pixioは修正に取り組んでいる。"
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.xにはLC128も必要だ。これは全デバイスが共有する16バイトの秘密値である。エージェントはその入手のため、中古のOnePlus 7 Proを約5.5時間でルート化した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "画像提供：Tom's Hardware"
+              },
+              {
+                "t": "p",
+                "x": "Liはその後、エージェントにAMD/Xilinx ZCU104 FPGAボードへHDCPをゼロから実装させ、24時間以上を要した。12個の鍵はすべて検証を通過し、LiによればSafariでNetflixを4K で取り込むこともできたという。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+              },
+              {
+                "t": "p",
+                "x": "鍵は一つも失効しておらず、DCPはLiへの回答を拒んだ。この12個を無効化すれば、これらのモニターの正規の所有者が、合法的な4K などの保護された再生をできなくなる可能性がある。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI智能体从显示器固件\n提取HDCP密钥",
+          "body": "AI智能体协助研究人员从覆盖303款显示器的公开固件中提取出12个HDCP 2.x密钥。",
+          "mini_headline": "AI智能体破解HDCP密钥",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+                "cap": "图片来源：Samsung"
+              },
+              {
+                "t": "p",
+                "x": "HDMI连接所用的复制保护HDCP 2.x已被攻破，所用私钥提取自Samsung、LG和Asus显示器固件，Xusheng Li在Binary Ninja博客上详述了这一过程。他的AI智能体检查了303款显示器的814个固件镜像，发现了12个私钥；配合一块伪装成显示器的开发板，即可解密受保护的视频。"
+              },
+              {
+                "t": "p",
+                "x": "就职于Vector 35的Li原本并非想破解HDCP：他最初借助ChatGPT，是想看看显示器是否会像智能TVs那样上报屏幕内容。握手测试证实，Pixio PX278 Wave和Samsung U32J590使用了已泄露的密钥；Pixio正在修复。"
+              },
+              {
+                "t": "p",
+                "x": "HDCP 2.x还需要LC128，这是所有设备共享的16字节密钥。为获取它，智能体用约5.5小时取得了一部二手OnePlus 7 Pro的最高权限。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+                "cap": "图片来源：Tom's Hardware"
+              },
+              {
+                "t": "p",
+                "x": "随后，Li让智能体在AMD/Xilinx ZCU104 FPGA开发板上从零实现HDCP，耗时超过24小时。全部12个密钥均通过校验；Li称，它还在Safari中录下了4K Netflix画面。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+              },
+              {
+                "t": "p",
+                "x": "目前没有任何密钥被吊销，DCP也拒绝回应Li。若封禁这12个密钥，这些显示器的合法用户可能无法合法播放4K 及其他受保护内容。"
               }
             ]
           }
@@ -325,15 +455,15 @@
       }
     },
     {
-      "id": "chamberlain-myq-optin-reversal",
+      "id": "rokid-color-glasses",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
-      "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다.",
-      "mini_headline": "Chamberlain, 데이터 욕심 철회",
+      "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
+      "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
+      "mini_headline": "Rokid Color AI 안경",
       "tool": "Gadgets",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -341,155 +471,245 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-            "cap": "Chamberlain의 차고 문 액세서리다."
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
           },
           {
             "t": "p",
-            "x": "차고 문 액세서리 업체 Chamberlain은 앞서 서비스 약관을 바꿔 고객 데이터 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이 방침을 완전히 거둬들였다."
+            "x": "Rokid가 최신 AI 안경 콘셉트 Rokid Color로 곧 새 Kickstarter 캠페인을 연다. 기존 Rokid Glasses (With Display)보다 한 걸음 더 나가 양쪽 렌즈에 컬러 디스플레이를 넣었고, 말하지 않고도 입력하는 제스처 링을 새로 붙였다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
           },
           {
             "t": "p",
-            "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며 영상을 쓰는 AI 학습은 전적으로 opt-in 방식이라고 못 박는다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
+            "x": "Rokid는 새 기능에 맞춰 UI를 전면 개편하면서 기능도 여럿 새로 넣었다. 음성 조작도 여전히 되지만 새 스마트 링 쪽이 훨씬 나아 보이고, Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+          },
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
           },
           {
             "t": "p",
-            "x": "아직 완벽하진 않다. opt-in한 사용자는 여전히 해당 콘텐츠의 “비독점적이고 로열티 없는 전 세계적 권리”를 Chamberlain에 넘긴다. 영상을 쓰지 않는 AI는 약관에서 아예 빠졌다. 앞서 나온 Anomaly Detection 기능이 그렇다. 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
+            "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 하는 방식이라 Meta의 Neural Band와 더 닮았다. 스크롤이나 스와이프는 링을 낀 손가락과 엄지를 맞비벼서 한다. 링을 직접 만질 필요는 없다."
+          },
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+          },
+          {
+            "t": "p",
+            "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상을 찍는 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Chamberlain drops its claim\nto own myQ customer data",
-          "body": "Revised myQ terms say Chamberlain does not own user data and make AI training on customer videos fully opt-in.",
-          "mini_headline": "Chamberlain backs off data grab",
+          "headline": "Rokid Color brings color\ndisplays to both lenses",
+          "body": "Rokid is about to launch AI glasses on Kickstarter with color displays in both lenses and a gesture-control smart ring.",
+          "mini_headline": "Rokid Color AI glasses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "A garage-door accessory by Chamberlain."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Garage door accessory maker Chamberlain had changed its terms of service so that it claimed ownership over customer data, a forever license that could cover training its AI systems or selling it. Now, according to a report by The Verge, Chamberlain has completely backtracked."
+                "x": "Rokid is about to launch a new Kickstarter campaign for its latest AI glasses concept, Rokid Color. These upgrade the existing Rokid Glasses (With Display) experience with color displays in both lenses, as well as a new gesture ring for voice-free input. Existing Rokid Glasses (With Display) sport green monochrome displays in each lens and can only be operated with your voice."
               },
               {
                 "t": "p",
-                "x": "The new terms, which go into effect on January 6, clearly state that Chamberlain Group does not own your data, and any AI training on these videos will be fully opt-in. \"As between you and CG, you retain all of your ownership rights in your content,\" the updated terms read. \"You can turn off video search, event descriptions and other Video AI Processing Features at any time.\""
+                "x": "Because of the new capabilities, Rokid has completely overhauled the UI and added a ton of new features in the process. While you certainly can control things with your voice, the new smart ring seems like a much nicer solution and could be more convenient than the Neural Band that Meta Ray-Ban Display glasses use."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "It's still not perfect: those who opt in still give Chamberlain a \"non-exclusive, royalty-free, worldwide right\" to that content. The terms also don't mention AI that doesn't use video, such as the earlier Anomaly Detection feature, which \"uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.\""
+                "x": "Rokid's smart ring seems to work more like Meta's Neural Band in that you gesture with the finger you're wearing, and actions like scrolling and swiping are done by rubbing the ring finger and thumb together; touching the ring isn't part of the interaction."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Color also sports Dolby Audio speakers for music and hands-free calls, two-way live translation with live captions on the display, turn-by-turn navigation in full color, built-in health features powered by the smart ring's sensors, and a camera capable of 4K photo and video capture. Rokid hasn't announced a price or release date yet."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
-          "body": "Chamberlain이 myQ 데이터 소유를 접고 AI 학습을 선택제로 바꿨다.",
-          "mini_headline": "Chamberlain, 데이터 욕심 철회",
+          "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
+          "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
+          "mini_headline": "Rokid Color AI 안경",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlain의 차고 문 액세서리다."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "차고 문 액세서리 업체 Chamberlain은 앞서 서비스 약관을 바꿔 고객 데이터 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이 방침을 완전히 거둬들였다."
+                "x": "Rokid가 최신 AI 안경 콘셉트 Rokid Color로 곧 새 Kickstarter 캠페인을 연다. 기존 Rokid Glasses (With Display)보다 한 걸음 더 나가 양쪽 렌즈에 컬러 디스플레이를 넣었고, 말하지 않고도 입력하는 제스처 링을 새로 붙였다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
               },
               {
                 "t": "p",
-                "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며 영상을 쓰는 AI 학습은 전적으로 opt-in 방식이라고 못 박는다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
+                "x": "Rokid는 새 기능에 맞춰 UI를 전면 개편하면서 기능도 여럿 새로 넣었다. 음성 조작도 여전히 되지만 새 스마트 링 쪽이 훨씬 나아 보이고, Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
               },
-              {
-                "t": "p",
-                "x": "아직 완벽하진 않다. opt-in한 사용자는 여전히 해당 콘텐츠의 “비독점적이고 로열티 없는 전 세계적 권리”를 Chamberlain에 넘긴다. 영상을 쓰지 않는 AI는 약관에서 아예 빠졌다. 앞서 나온 Anomaly Detection 기능이 그렇다. 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Chamberlain、\nmyQデータ所有を撤回",
-          "body": "myQ新規約でChamberlainはデータ所有を否定し、AI学習を完全オプトインにした。",
-          "mini_headline": "Chamberlain、データ囲い込みを撤回",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlainのガレージドア用アクセサリー。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
               },
-              {
-                "t": "p",
-                "x": "ガレージドア用アクセサリーメーカーのChamberlainは利用規約を変更し、顧客データの所有権を主張していた。AIシステムの学習や販売にも使える無期限のライセンスだった。The Vergeの報道によると、Chamberlainはこの方針を完全に撤回した。"
-              },
-              {
-                "t": "p",
-                "x": "1月6日に発効する新しい規約は、Chamberlain Groupがユーザーのデータを所有しないこと、そしてこれらの動画を使ったAI学習は完全なopt-in(オプトイン)方式になることを明記している。更新された規約には「あなたとCGの間において、あなたは自身のコンテンツに関するすべての所有権を保持する」とある。「動画検索、イベントの説明、その他のVideo AI Processing Featuresはいつでもオフにできる」"
-              },
-              {
-                "t": "p",
-                "x": "それでも完璧ではない。オプトインしたユーザーは、そのコンテンツについて依然としてChamberlainに「非独占的、ロイヤルティフリー、全世界的な権利」を与える。また規約は、動画を使わないAIには触れていない。たとえば以前からあるAnomaly Detection機能は、「AIと機械学習を用いて、ユーザーと世帯の構成員が帰宅・外出するタイミングのパターンを認識しようとする」ものだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Chamberlain放弃\nmyQ用户数据所有权",
-          "body": "修订后的myQ条款称Chamberlain不拥有用户数据，视频AI训练完全自愿。",
-          "mini_headline": "Chamberlain收回数据攫取",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlain的一款车库门配件。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "车库门配件制造商Chamberlain曾修改服务条款，声称拥有客户数据的所有权，这是一项可用于训练其AI系统或出售数据的永久许可。据The Verge报道，Chamberlain现已彻底收回这一做法。"
+                "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 하는 방식이라 Meta의 Neural Band와 더 닮았다. 스크롤이나 스와이프는 링을 낀 손가락과 엄지를 맞비벼서 한다. 링을 직접 만질 필요는 없다."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "新条款将于1月6日生效，明确规定Chamberlain Group不拥有你的数据，任何利用这些视频进行的AI训练都将完全采用opt-in（选择加入）方式。更新后的条款写道：“在你与CG之间，你保留对你的内容的全部所有权。”“你可以随时关闭视频搜索、事件描述及其他Video AI Processing Features。”"
-              },
-              {
-                "t": "p",
-                "x": "这仍不完美：选择加入的用户仍会授予Chamberlain对相关内容的“非独占、免版税、全球性的权利”。条款也没有提及不使用视频的AI，例如此前的Anomaly Detection功能，该功能“利用AI和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。"
+                "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상을 찍는 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Chamberlain ya no reclama\nlos datos de clientes de myQ",
-          "body": "Los nuevos términos de myQ dicen que Chamberlain no posee los datos y que entrenar AI con videos será opt-in.",
-          "mini_headline": "Chamberlain renuncia a los datos",
+          "headline": "Rokid Color lleva pantallas\na color a ambas lentes",
+          "body": "Rokid lanzará pronto en Kickstarter unas gafas de AI con pantallas a color en ambas lentes y un anillo de gestos.",
+          "mini_headline": "Gafas de AI Rokid Color",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Un accesorio para puertas de garaje de Chamberlain."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Chamberlain, fabricante de accesorios para puertas de garaje, había cambiado sus términos de servicio para reclamar la propiedad de los datos de los clientes, una licencia perpetua que podía abarcar el entrenamiento de sus sistemas de AI o su venta. Ahora, según un informe de The Verge, Chamberlain ha dado marcha atrás por completo."
+                "x": "Rokid está a punto de lanzar una nueva campaña en Kickstarter para su último concepto de gafas de AI, Rokid Color. Este modelo mejora la experiencia de las actuales Rokid Glasses (With Display) con pantallas a color en ambas lentes, además de un nuevo anillo de gestos para introducir órdenes sin voz. Las actuales Rokid Glasses (With Display) tienen pantallas monocromas verdes en cada lente y solo se pueden manejar con la voz."
               },
               {
                 "t": "p",
-                "x": "Los nuevos términos, que entran en vigor el 6 de enero, establecen claramente que Chamberlain Group no es dueña de tus datos y que cualquier entrenamiento de AI con estos videos será totalmente opt-in. “Entre tú y CG, conservas todos tus derechos de propiedad sobre tu contenido”, dicen los términos actualizados. “Puedes desactivar la búsqueda de video, las descripciones de eventos y otras Video AI Processing Features en cualquier momento”."
+                "x": "Debido a las nuevas capacidades, Rokid ha rediseñado por completo la UI y ha añadido muchísimas funciones nuevas en el proceso. Aunque sin duda se puede controlar todo con la voz, el nuevo anillo inteligente parece una solución mucho mejor y podría resultar más cómodo que la Neural Band que usan las gafas Meta Ray-Ban Display."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "Aún no es perfecto: quienes aceptan siguen otorgando a Chamberlain un “derecho no exclusivo, libre de regalías y mundial” sobre ese contenido. Los términos tampoco mencionan la AI que no usa video, como la anterior función Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”."
+                "x": "El anillo inteligente de Rokid parece funcionar más bien como la Neural Band de Meta, ya que los gestos se hacen con el dedo en el que se lleva, y acciones como desplazarse o deslizar se realizan frotando ese dedo contra el pulgar; tocar el anillo no forma parte de la interacción."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Color también incluye altavoces Dolby Audio para música y llamadas manos libres, traducción bidireccional en directo con subtítulos en tiempo real en la pantalla, navegación paso a paso a todo color, funciones de salud integradas basadas en los sensores del anillo inteligente y una cámara capaz de capturar fotos y vídeo en 4K. Rokid aún no ha anunciado precio ni fecha de lanzamiento."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Rokid Colorが\n両レンズにカラー表示",
+          "body": "RokidがKickstarterで両眼カラー表示とスマートリング付きAIグラスを出す。",
+          "mini_headline": "Rokid ColorのAIグラス",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "Rokidは最新のAIグラスのコンセプト「Rokid Color」で、新たなKickstarterキャンペーンを間もなく開始する。既存のRokid Glasses (With Display)の体験を進化させ、両レンズにカラーディスプレイを搭載したほか、音声を使わずに入力できる新しいジェスチャーリングを加えた。既存のRokid Glasses (With Display)は各レンズに緑色の単色ディスプレイを備え、音声でしか操作できない。"
+              },
+              {
+                "t": "p",
+                "x": "新たな機能に合わせ、RokidはUIを全面的に刷新し、その過程で数多くの新機能を加えた。もちろん音声でも操作できるが、新しいスマートリングのほうがはるかに優れた解決策に見え、Meta Ray-Ban Displayグラスが使うNeural Bandより便利かもしれない。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokidのスマートリングは、装着した指でジェスチャーをする点でMetaのNeural Bandに近い仕組みのようだ。スクロールやスワイプは、リングを着けた指と親指をこすり合わせて行い、リングに触れる操作はない。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Colorは、音楽やハンズフリー通話向けのDolby Audioスピーカー、ディスプレイ上のライブ字幕付き双方向リアルタイム翻訳、フルカラーのターンバイターン・ナビ、スマートリングのセンサーによる内蔵の健康機能、4K の写真と動画を撮影できるカメラも備える。Rokidは価格と発売日をまだ発表していない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Rokid Color\n双镜片均配彩色显示屏",
+          "body": "Rokid即将在Kickstarter推出双镜片彩色显示、配手势控制智能戒指的AI眼镜。",
+          "mini_headline": "Rokid Color AI眼镜",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "Rokid即将为其最新AI眼镜概念产品Rokid Color发起新的Kickstarter众筹。它在现有Rokid Glasses (With Display)的基础上升级，两片镜片都配备彩色显示屏，并新增一枚无需语音即可输入的手势戒指。现有的Rokid Glasses (With Display)每片镜片配备绿色单色显示屏，只能通过语音操作。"
+              },
+              {
+                "t": "p",
+                "x": "由于新增了这些能力，Rokid彻底重做了UI，并顺带加入了大量新功能。虽然仍可用语音操控，但新的智能戒指看起来是好得多的方案，可能比Meta Ray-Ban Display眼镜所用的Neural Band更方便。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid的智能戒指工作方式似乎更接近Meta的Neural Band：用佩戴戒指的手指做手势，滚动和滑动通过戴戒指的手指与拇指相互摩擦完成；触碰戒指本身并不属于交互方式。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Color还配备用于音乐和免提通话的Dolby Audio扬声器、在显示屏上提供实时字幕的双向实时翻译、全彩逐向导航、由智能戒指传感器支持的内置健康功能，以及可拍摄4K 照片和视频的摄像头。Rokid尚未公布价格和发售日期。"
               }
             ]
           }
@@ -497,109 +717,169 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Chamberlain,\nmyQ 데이터 소유 철회",
-          "body": "Chamberlain은 myQ 데이터 소유를 접고 AI 학습은 선택제로 했다.",
-          "mini_headline": "Chamberlain, 데이터 욕심 철회",
+          "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
+          "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
+          "mini_headline": "Rokid Color AI 안경",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlain의 차고 문 액세서리다."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "차고 문 액세서리 업체 Chamberlain은 서비스 약관을 바꿔 고객 데이터에 대한 소유권을 주장했다. AI 시스템 학습이나 판매에까지 쓸 수 있는 영구 라이선스였다. The Verge 보도에 따르면 Chamberlain은 이제 이 방침을 완전히 철회했다."
+                "x": "Rokid가 최신 AI 안경 콘셉트인 Rokid Color의 새 Kickstarter 캠페인을 곧 시작한다. 기존 Rokid Glasses (With Display)의 경험에서 한 단계 나아가 양쪽 렌즈에 컬러 디스플레이를 넣고, 음성 없이 입력할 수 있는 새 제스처 링을 더했다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
               },
               {
                 "t": "p",
-                "x": "1월 6일부터 시행되는 새 약관은 Chamberlain Group이 사용자 데이터를 소유하지 않으며, 이 영상들을 활용한 AI 학습은 전적으로 opt-in 방식이 된다고 명시한다. 개정 약관에는 “귀하와 CG 사이에서, 귀하는 콘텐츠에 대한 모든 소유권을 보유한다”고 적혀 있다. “영상 검색, 이벤트 설명 및 기타 Video AI Processing Features는 언제든 끌 수 있다.”"
+                "x": "새 기능에 맞춰 Rokid는 UI를 전면 개편하고 그 과정에서 많은 기능을 새로 넣었다. 물론 음성으로도 조작할 수 있지만, 새 스마트 링이 훨씬 나은 해법으로 보이며 Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
               },
-              {
-                "t": "p",
-                "x": "아직 완벽하지는 않다. opt-in한 사용자는 여전히 해당 콘텐츠에 대해 Chamberlain에 “비독점적이고 로열티 없는 전 세계적 권리”를 준다. 약관은 영상을 쓰지 않는 AI도 언급하지 않는다. 앞서 나온 Anomaly Detection 기능이 그 예로, 이 기능은 “AI와 머신러닝으로 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 한다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Chamberlain、\nmyQデータ所有を撤回",
-          "body": "myQ新規約でChamberlainはデータ所有を否定し、AI学習を完全オプトインにした。",
-          "mini_headline": "Chamberlain、データ囲い込みを撤回",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlainのガレージドア用アクセサリー。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
               },
-              {
-                "t": "p",
-                "x": "ガレージドア用アクセサリーメーカーのChamberlainは利用規約を変更し、顧客データの所有権を主張していた。AIシステムの学習や販売にも使える無期限のライセンスだった。The Vergeの報道によると、Chamberlainはこの方針を完全に撤回した。"
-              },
-              {
-                "t": "p",
-                "x": "1月6日に発効する新しい規約は、Chamberlain Groupがユーザーのデータを所有しないこと、そしてこれらの動画を使ったAI学習は完全なopt-in(オプトイン)方式になることを明記している。更新された規約には「あなたとCGの間において、あなたは自身のコンテンツに関するすべての所有権を保持する」とある。「動画検索、イベントの説明、その他のVideo AI Processing Featuresはいつでもオフにできる」"
-              },
-              {
-                "t": "p",
-                "x": "それでも完璧ではない。オプトインしたユーザーは、そのコンテンツについて依然としてChamberlainに「非独占的、ロイヤルティフリー、全世界的な権利」を与える。また規約は、動画を使わないAIには触れていない。たとえば以前からあるAnomaly Detection機能は、「AIと機械学習を用いて、ユーザーと世帯の構成員が帰宅・外出するタイミングのパターンを認識しようとする」ものだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Chamberlain放弃\nmyQ用户数据所有权",
-          "body": "修订后的myQ条款称Chamberlain不拥有用户数据，视频AI训练完全自愿。",
-          "mini_headline": "Chamberlain收回数据攫取",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Chamberlain的一款车库门配件。"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "车库门配件制造商Chamberlain曾修改服务条款，声称拥有客户数据的所有权，这是一项可用于训练其AI系统或出售数据的永久许可。据The Verge报道，Chamberlain现已彻底收回这一做法。"
+                "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 한다는 점에서 Meta의 Neural Band에 더 가깝게 작동하는 것으로 보인다. 스크롤이나 스와이프 같은 동작은 링을 낀 손가락과 엄지를 맞비벼 실행하며, 링을 직접 만지는 방식은 쓰지 않는다."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "新条款将于1月6日生效，明确规定Chamberlain Group不拥有你的数据，任何利用这些视频进行的AI训练都将完全采用opt-in（选择加入）方式。更新后的条款写道：“在你与CG之间，你保留对你的内容的全部所有权。”“你可以随时关闭视频搜索、事件描述及其他Video AI Processing Features。”"
-              },
-              {
-                "t": "p",
-                "x": "这仍不完美：选择加入的用户仍会授予Chamberlain对相关内容的“非独占、免版税、全球性的权利”。条款也没有提及不使用视频的AI，例如此前的Anomaly Detection功能，该功能“利用AI和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。"
+                "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상 촬영이 가능한 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Chamberlain ya no reclama\nlos datos de clientes de myQ",
-          "body": "Los nuevos términos de myQ dicen que Chamberlain no posee los datos y que entrenar AI con videos será opt-in.",
-          "mini_headline": "Chamberlain renuncia a los datos",
+          "headline": "Rokid Color lleva pantallas\na color a ambas lentes",
+          "body": "Rokid lanzará pronto en Kickstarter unas gafas de AI con pantallas a color en ambas lentes y un anillo de gestos.",
+          "mini_headline": "Gafas de AI Rokid Color",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/intro-1797008054.jpg",
-                "cap": "Un accesorio para puertas de garaje de Chamberlain."
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Chamberlain, fabricante de accesorios para puertas de garaje, había cambiado sus términos de servicio para reclamar la propiedad de los datos de los clientes, una licencia perpetua que podía abarcar el entrenamiento de sus sistemas de AI o su venta. Ahora, según un informe de The Verge, Chamberlain ha dado marcha atrás por completo."
+                "x": "Rokid está a punto de lanzar una nueva campaña en Kickstarter para su último concepto de gafas de AI, Rokid Color. Este modelo mejora la experiencia de las actuales Rokid Glasses (With Display) con pantallas a color en ambas lentes, además de un nuevo anillo de gestos para introducir órdenes sin voz. Las actuales Rokid Glasses (With Display) tienen pantallas monocromas verdes en cada lente y solo se pueden manejar con la voz."
               },
               {
                 "t": "p",
-                "x": "Los nuevos términos, que entran en vigor el 6 de enero, establecen claramente que Chamberlain Group no es dueña de tus datos y que cualquier entrenamiento de AI con estos videos será totalmente opt-in. “Entre tú y CG, conservas todos tus derechos de propiedad sobre tu contenido”, dicen los términos actualizados. “Puedes desactivar la búsqueda de video, las descripciones de eventos y otras Video AI Processing Features en cualquier momento”."
+                "x": "Debido a las nuevas capacidades, Rokid ha rediseñado por completo la UI y ha añadido muchísimas funciones nuevas en el proceso. Aunque sin duda se puede controlar todo con la voz, el nuevo anillo inteligente parece una solución mucho mejor y podría resultar más cómodo que la Neural Band que usan las gafas Meta Ray-Ban Display."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
               },
               {
                 "t": "p",
-                "x": "Aún no es perfecto: quienes aceptan siguen otorgando a Chamberlain un “derecho no exclusivo, libre de regalías y mundial” sobre ese contenido. Los términos tampoco mencionan la AI que no usa video, como la anterior función Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”."
+                "x": "El anillo inteligente de Rokid parece funcionar más bien como la Neural Band de Meta, ya que los gestos se hacen con el dedo en el que se lleva, y acciones como desplazarse o deslizar se realizan frotando ese dedo contra el pulgar; tocar el anillo no forma parte de la interacción."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Color también incluye altavoces Dolby Audio para música y llamadas manos libres, traducción bidireccional en directo con subtítulos en tiempo real en la pantalla, navegación paso a paso a todo color, funciones de salud integradas basadas en los sensores del anillo inteligente y una cámara capaz de capturar fotos y vídeo en 4K. Rokid aún no ha anunciado precio ni fecha de lanzamiento."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Rokid Colorが\n両レンズにカラー表示",
+          "body": "RokidがKickstarterで両眼カラー表示とスマートリング付きAIグラスを出す。",
+          "mini_headline": "Rokid ColorのAIグラス",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "Rokidは最新のAIグラスのコンセプト「Rokid Color」で、新たなKickstarterキャンペーンを間もなく開始する。既存のRokid Glasses (With Display)の体験を進化させ、両レンズにカラーディスプレイを搭載したほか、音声を使わずに入力できる新しいジェスチャーリングを加えた。既存のRokid Glasses (With Display)は各レンズに緑色の単色ディスプレイを備え、音声でしか操作できない。"
+              },
+              {
+                "t": "p",
+                "x": "新たな機能に合わせ、RokidはUIを全面的に刷新し、その過程で数多くの新機能を加えた。もちろん音声でも操作できるが、新しいスマートリングのほうがはるかに優れた解決策に見え、Meta Ray-Ban Displayグラスが使うNeural Bandより便利かもしれない。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokidのスマートリングは、装着した指でジェスチャーをする点でMetaのNeural Bandに近い仕組みのようだ。スクロールやスワイプは、リングを着けた指と親指をこすり合わせて行い、リングに触れる操作はない。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Colorは、音楽やハンズフリー通話向けのDolby Audioスピーカー、ディスプレイ上のライブ字幕付き双方向リアルタイム翻訳、フルカラーのターンバイターン・ナビ、スマートリングのセンサーによる内蔵の健康機能、4K の写真と動画を撮影できるカメラも備える。Rokidは価格と発売日をまだ発表していない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Rokid Color\n双镜片均配彩色显示屏",
+          "body": "Rokid即将在Kickstarter推出双镜片彩色显示、配手势控制智能戒指的AI眼镜。",
+          "mini_headline": "Rokid Color AI眼镜",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "Rokid即将为其最新AI眼镜概念产品Rokid Color发起新的Kickstarter众筹。它在现有Rokid Glasses (With Display)的基础上升级，两片镜片都配备彩色显示屏，并新增一枚无需语音即可输入的手势戒指。现有的Rokid Glasses (With Display)每片镜片配备绿色单色显示屏，只能通过语音操作。"
+              },
+              {
+                "t": "p",
+                "x": "由于新增了这些能力，Rokid彻底重做了UI，并顺带加入了大量新功能。虽然仍可用语音操控，但新的智能戒指看起来是好得多的方案，可能比Meta Ray-Ban Display眼镜所用的Neural Band更方便。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid的智能戒指工作方式似乎更接近Meta的Neural Band：用佩戴戒指的手指做手势，滚动和滑动通过戴戒指的手指与拇指相互摩擦完成；触碰戒指本身并不属于交互方式。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+              },
+              {
+                "t": "p",
+                "x": "Rokid Color还配备用于音乐和免提通话的Dolby Audio扬声器、在显示屏上提供实时字幕的双向实时翻译、全彩逐向导航、由智能戒指传感器支持的内置健康功能，以及可拍摄4K 照片和视频的摄像头。Rokid尚未公布价格和发售日期。"
               }
             ]
           }
@@ -607,15 +887,15 @@
       }
     },
     {
-      "id": "silent-speech-river-telepath",
+      "id": "motorola-camera-earbuds",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
-      "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
-      "mini_headline": "무음 발화 읽는 웨어러블",
+      "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
+      "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
+      "mini_headline": "Motorola 카메라 이어버드 유출",
       "tool": "Gadgets",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/silent-speech-earbuds-headphones-glasses-tacit-2000851753",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -623,185 +903,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-            "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 알아듣는 단어로 바꾼다. © River"
+            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
           },
           {
             "t": "p",
-            "x": "소리 내 말하지 않고도 AI 비서와 대화하는 ‘무음 발화(silent speech)’ 기기를 두고 여러 회사가 경쟁에 뛰어들었다. River의 무선 이어버드는 초음파와 외이도 기압, 골전도 감지를 한데 묶었다. 외이도 감지로는 턱과 혀, 입술 움직임을 추적한다."
+            "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 후속작으로 보이는 제품 이미지가 나왔는데, 이어버드마다 카메라가 달렸다. Motorola는 아직 이름을 정하지 않았고, Moto Buds Loop 27이 유력하다."
+          },
+          {
+            "t": "p",
+            "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 그대로 두고 Swarovski 크리스털만 뺐다고 한다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 박혀 있고, 그 아래 작은 불빛은 녹화 표시등으로 보인다."
           },
           {
             "t": "img",
-            "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-            "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
+            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
           },
           {
             "t": "p",
-            "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발 중이다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했다. 다만 이 기술이 들어간 Apple 제품은 아직 없다."
+            "x": "Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과도 맞닿는다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
           },
           {
             "t": "p",
-            "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임을 늘 추적당하는 걸 받아들일지 묻는다. 이들 제품 중 아직 시중에서 쉽게 구할 수 있는 것은 없다."
+            "x": "그 구상이 처음 상품으로 나오는 사례가 이 이어버드일 수 있다. 렌즈가 귀 바깥에서 앞을 보니, 사용자가 스마트 안경을 쓰지 않아도 Qira는 스마트 안경과 거의 같은 시야를 얻는다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Wearables race to read\nsilent speech for AI",
-          "body": "New earbuds, glasses and headphones aim to read lip, jaw and tongue movement so users can prompt AI without speaking.",
-          "mini_headline": "Wearables read silent speech",
+          "headline": "Leaked Motorola earbuds\ncarry a camera in each bud",
+          "body": "A leaked image shows a Moto Buds Loop successor with a camera in each earbud, which could give Qira a forward view.",
+          "mini_headline": "Motorola camera earbuds leak",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "River's wireless earbuds use a suite of biometric sensors to turn your mouth movements into words that a chatbot could understand. © River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "Several companies are racing to build \"silent speech\" devices that let you talk to AI assistants without speaking aloud. River's wireless earbuds combine ultrasound, ear-canal air pressure and bone-conduction sensing, using ear canal sensing to track the movements in your jaw, tongue, and lips."
+                "x": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025. Now, an image of what looks like their successor has surfaced, and this pair reportedly comes with a camera built into each earbud. Motorola hasn't named the new earbuds yet, but they could end up being called the Moto Buds Loop 27."
+              },
+              {
+                "t": "p",
+                "x": "The new earbuds reportedly keep the clip-on, open-ear design of the original, but drop the Swarovski crystals. The big change is on the outer face of each earbud, where there's a camera lens with a small light underneath it, which looks like a recording indicator."
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "This is how Tacit envisions its lip-reading wireless headphones. © Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit is developing wireless headphones that use radio waves to read facial and lip movements. Telepath offers a glasses attachment that reads the face with radio waves, and Subvocal makes radar-equipped glasses. Apple has acquired Q.Ai, an Israeli company that detects silent speech optically, for an undisclosed sum, though it hasn't appeared in any Apple product yet."
+                "x": "The earbuds fit the AI plans that Motorola and its parent, Lenovo, laid out at CES 2026, where the two introduced Qira, their shared AI assistant, alongside Project Maxwell, a pendant prototype with a camera and microphones designed to see what you see and hear what you hear."
               },
               {
                 "t": "p",
-                "x": "The author questions whether silent speech will feel natural and whether people will accept constant tracking of their facial movements. None of these products are widely available yet."
+                "x": "These earbuds could be the first retail version of that idea. Since the lenses sit outside the ear and face forward, Qira would get roughly the same view it would from smart glasses, without you having to wear any. More details are expected at Lenovo Tech World at Sphere in Las Vegas on January 6."
               }
             ]
           }
         },
         "ko": {
-          "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
-          "body": "새 이어버드·안경·헤드폰이 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
-          "mini_headline": "무음 발화 읽는 웨어러블",
+          "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
+          "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
+          "mini_headline": "Motorola 카메라 이어버드 유출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 알아듣는 단어로 바꾼다. © River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "소리 내 말하지 않고도 AI 비서와 대화하는 ‘무음 발화(silent speech)’ 기기를 두고 여러 회사가 경쟁에 뛰어들었다. River의 무선 이어버드는 초음파와 외이도 기압, 골전도 감지를 한데 묶었다. 외이도 감지로는 턱과 혀, 입술 움직임을 추적한다."
+                "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 후속작으로 보이는 제품 이미지가 나왔는데, 이어버드마다 카메라가 달렸다. Motorola는 아직 이름을 정하지 않았고, Moto Buds Loop 27이 유력하다."
+              },
+              {
+                "t": "p",
+                "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 그대로 두고 Swarovski 크리스털만 뺐다고 한다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 박혀 있고, 그 아래 작은 불빛은 녹화 표시등으로 보인다."
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발 중이다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했다. 다만 이 기술이 들어간 Apple 제품은 아직 없다."
+                "x": "Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과도 맞닿는다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
               },
               {
                 "t": "p",
-                "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임을 늘 추적당하는 걸 받아들일지 묻는다. 이들 제품 중 아직 시중에서 쉽게 구할 수 있는 것은 없다."
+                "x": "그 구상이 처음 상품으로 나오는 사례가 이 이어버드일 수 있다. 렌즈가 귀 바깥에서 앞을 보니, 사용자가 스마트 안경을 쓰지 않아도 Qira는 스마트 안경과 거의 같은 시야를 얻는다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ウェアラブル各社、\nAI向け無声発話の読取競争",
-          "body": "新型イヤホンや眼鏡、ヘッドホンは唇や顎、舌の動きを読み、声を出さずにAIを操る狙いだ。",
-          "mini_headline": "無声発話を読むウェアラブル",
+          "headline": "流出したMotorola\nイヤホン、両側にカメラ",
+          "body": "Moto Buds Loop後継機が流出、両耳のカメラでQiraに前方を見せうる。",
+          "mini_headline": "Motorolaのカメラ付きイヤホンが流出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "Riverのワイヤレスイヤホンは複数の生体センサーで口の動きをチャットボットが理解できる言葉に変える。© River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "声に出さずにAIアシスタントと話せる「無声発話(silent speech)」デバイスの開発競争に、複数の企業が乗り出している。Riverのワイヤレスイヤホンは超音波、外耳道の気圧、骨伝導センシングを組み合わせ、外耳道のセンシングで顎、舌、唇の動きを追跡する。"
+                "x": "Motorolaは2025年4月、同社初のオープンイヤー型イヤホン「Moto Buds Loop」を発表した。今回、その後継機とみられる製品の画像が浮上し、左右それぞれのイヤホンにカメラが内蔵されていると伝えられている。Motorolaはまだ新しいイヤホンの名前を明らかにしていないが、Moto Buds Loop 27と呼ばれる可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "新しいイヤホンは初代のクリップ式オープンイヤーデザインを受け継ぐ一方、Swarovskiのクリスタルはなくなるという。最大の変化は各イヤホンの外側の面で、カメラレンズとその下に録画インジケーターとみられる小さなライトがある。"
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Tacitが構想する読唇型ワイヤレスヘッドホンのイメージ。© Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacitは電波で顔と唇の動きを読み取るワイヤレスヘッドホンを開発中だ。Telepathは電波で顔を読み取る眼鏡用アタッチメントを提供し、Subvocalはレーダーを搭載した眼鏡を手がける。Appleは無声発話を光学的に検出するイスラエル企業Q.Aiを非公表の金額で買収したが、その技術はまだどのApple製品にも搭載されていない。"
+                "x": "このイヤホンは、Motorolaとその親会社LenovoがCES 2026で示したAI戦略に合致する。両社はそこで共通のAIアシスタント「Qira」とともに、ユーザーが見るものを見て、聞くものを聞くよう設計された、カメラとマイクを備えるペンダント型の試作機「Project Maxwell」を紹介した。"
               },
               {
                 "t": "p",
-                "x": "筆者は、無声発話が自然に感じられるのか、人々が顔の動きを常時追跡されることを受け入れるのかに疑問を呈している。これらの製品はいずれもまだ広く入手できる状況にない。"
+                "x": "このイヤホンは、その構想を初めて製品化したものになる可能性がある。レンズは耳の外側にあって前を向いているため、Qiraはスマートグラスを着けなくても、スマートグラスとほぼ同じ視界を得られる。詳細は1月6日にLas VegasのSphereで開かれるLenovo Tech Worldで明らかになる見通しだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "可穿戴设备竞相读取\nAI无声语音",
-          "body": "新款耳塞、眼镜和头戴耳机试图读取唇、下颌和舌头动作，让用户无需出声即可向AI下指令。",
-          "mini_headline": "可穿戴设备读取无声语音",
+          "headline": "Motorola耳机曝光\n每只耳塞都带摄像头",
+          "body": "曝光图显示Moto Buds Loop继任者每只耳机带摄像头，可为Qira提供前方视野。",
+          "mini_headline": "Motorola摄像头耳机曝光",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "River的无线耳塞利用一组生物传感器，将嘴部动作转换为聊天机器人能理解的文字。© River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "多家公司正竞相打造“无声语音”（silent speech）设备，让人无需出声就能与AI助手对话。River的无线耳塞结合了超声波、耳道气压和骨传导传感，通过耳道传感追踪下颌、舌头和嘴唇的动作。"
+                "x": "Motorola早在2025年4月就推出了旗下首款开放式耳机Moto Buds Loop。如今，一张疑似其后续机型的图片曝光，据称这款耳机的每只耳塞都内置了摄像头。Motorola尚未为新耳机命名，但它最终可能被称为Moto Buds Loop 27。"
+              },
+              {
+                "t": "p",
+                "x": "据称新耳机保留了初代的耳夹式开放设计，但去掉了Swarovski水晶。最大的变化在每只耳塞的外侧：那里有一枚摄像头镜头，下方还有一个看起来像录制指示灯的小灯。"
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "这是Tacit设想中的唇读无线耳机。© Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit正在开发利用无线电波读取面部和嘴唇动作的无线耳机。Telepath推出了一款用无线电波读取面部的眼镜配件，Subvocal则在制造配备雷达的眼镜。Apple以未披露的金额收购了以光学方式检测无声语音的以色列公司Q.Ai，但该技术尚未出现在任何Apple产品中。"
+                "x": "这款耳机契合Motorola及其母公司Lenovo在CES 2026上公布的AI计划。两家公司当时推出了共享的AI助手Qira，以及Project Maxwell——一款配有摄像头和麦克风的吊坠原型机，旨在看你所看、听你所听。"
               },
               {
                 "t": "p",
-                "x": "作者质疑无声语音是否会让人感觉自然，以及人们是否会接受面部动作被持续追踪。这些产品目前都还没有广泛上市。"
+                "x": "这款耳机可能是这一构想的首个零售版本。由于镜头位于耳外并朝向前方，Qira无需你佩戴智能眼镜，就能获得与智能眼镜大致相同的视野。更多细节预计将于1月6日在Las Vegas的Sphere举行的Lenovo Tech World上公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los wearables compiten por\nleer el habla muda para AI",
-          "body": "Nuevos auriculares, gafas y cascos buscan leer labios, mandíbula y lengua para dar órdenes a la AI sin hablar.",
-          "mini_headline": "Wearables que leen el habla muda",
+          "headline": "Filtran auriculares Motorola\ncon una cámara en cada pieza",
+          "body": "Un sucesor filtrado de los Moto Buds Loop lleva una cámara en cada auricular que daría a Qira visión frontal.",
+          "mini_headline": "Filtran auriculares Motorola con cámara",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "Los auriculares inalámbricos de River usan un conjunto de sensores biométricos para convertir los movimientos de la boca en palabras que un chatbot podría entender. © River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "Varias empresas compiten por crear dispositivos de “habla silenciosa” (silent speech) que permiten hablar con asistentes de AI sin decir nada en voz alta. Los auriculares inalámbricos de River combinan ultrasonido, presión de aire en el canal auditivo y detección por conducción ósea, y usan la detección en el canal auditivo para seguir los movimientos de la mandíbula, la lengua y los labios."
+                "x": "Motorola presentó los Moto Buds Loop, sus primeros auriculares de oído abierto, en abril de 2025. Ahora ha aparecido una imagen de lo que parece ser su sucesor, y este par incluiría una cámara integrada en cada auricular. Motorola aún no ha dado nombre a los nuevos auriculares, pero podrían acabar llamándose Moto Buds Loop 27."
+              },
+              {
+                "t": "p",
+                "x": "Según la información, los nuevos auriculares mantienen el diseño de clip y oído abierto del original, pero prescinden de los cristales Swarovski. El gran cambio está en la cara exterior de cada auricular, donde hay una lente de cámara con una pequeña luz debajo que parece un indicador de grabación."
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Así imagina Tacit sus cascos inalámbricos que leen los labios. © Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit desarrolla cascos inalámbricos que usan ondas de radio para leer los movimientos de la cara y los labios. Telepath ofrece un accesorio para gafas que lee el rostro con ondas de radio, y Subvocal fabrica gafas equipadas con radar. Apple adquirió Q.Ai, una empresa israelí que detecta el habla silenciosa por medios ópticos, por una suma no revelada, aunque todavía no ha aparecido en ningún producto de Apple."
+                "x": "Los auriculares encajan con los planes de AI que Motorola y su matriz, Lenovo, expusieron en el CES 2026, donde ambas presentaron Qira, su asistente de AI compartido, junto con Project Maxwell, un prototipo de colgante con cámara y micrófonos diseñado para ver lo que ves y oír lo que oyes."
               },
               {
                 "t": "p",
-                "x": "El autor se pregunta si el habla silenciosa resultará natural y si la gente aceptará el seguimiento constante de sus movimientos faciales. Ninguno de estos productos está ampliamente disponible todavía."
+                "x": "Estos auriculares podrían ser la primera versión comercial de esa idea. Como las lentes quedan fuera de la oreja y miran hacia delante, Qira obtendría aproximadamente la misma visión que con unas gafas inteligentes, sin necesidad de llevarlas. Se esperan más detalles en Lenovo Tech World, en el Sphere de Las Vegas, el 6 de enero."
               }
             ]
           }
@@ -809,129 +1101,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "웨어러블, AI용\n무음 발화 읽기 경쟁",
-          "body": "새 이어버드·안경·헤드폰은 입술·턱·혀 움직임을 읽어 말없이 AI를 부르려 한다.",
-          "mini_headline": "무음 발화 읽는 웨어러블",
+          "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
+          "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
+          "mini_headline": "Motorola 카메라 이어버드 유출",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "River의 무선 이어버드는 여러 생체 센서로 입 움직임을 챗봇이 이해할 수 있는 단어로 바꾼다. © River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "여러 회사가 소리 내 말하지 않고도 AI 비서와 대화할 수 있는 ‘무음 발화(silent speech)’ 기기 개발 경쟁에 나섰다. River의 무선 이어버드는 초음파, 외이도 기압, 골전도 감지를 결합하고, 외이도 감지로 턱과 혀, 입술의 움직임을 추적한다."
+                "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 그 후속작으로 보이는 제품의 이미지가 나왔는데, 이어버드마다 카메라가 내장된 것으로 알려졌다. Motorola는 아직 새 이어버드의 이름을 정하지 않았지만, Moto Buds Loop 27로 불릴 가능성이 있다."
+              },
+              {
+                "t": "p",
+                "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 유지하되 Swarovski 크리스털은 뺀 것으로 전해진다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 있고 그 아래에 녹화 표시등으로 보이는 작은 불빛이 있다."
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Tacit이 구상하는 입술 읽기 무선 헤드폰은 이런 모습이다. © Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit은 전파로 얼굴과 입술 움직임을 읽는 무선 헤드폰을 개발하고 있다. Telepath는 전파로 얼굴을 읽는 안경 부착형 기기를 내놓았고, Subvocal은 레이더를 단 안경을 만든다. Apple은 무음 발화를 광학적으로 감지하는 이스라엘 기업 Q.Ai를 비공개 금액에 인수했지만, 이 기술은 아직 어떤 Apple 제품에도 등장하지 않았다."
+                "x": "이 이어버드는 Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과 맞닿아 있다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
               },
               {
                 "t": "p",
-                "x": "필자는 무음 발화가 자연스럽게 느껴질지, 사람들이 얼굴 움직임의 상시 추적을 받아들일지 의문을 제기한다. 이들 제품 가운데 아직 널리 구할 수 있는 것은 없다."
+                "x": "이 이어버드는 그 구상을 처음 상용화한 제품이 될 수 있다. 렌즈가 귀 바깥에서 앞을 향하므로, Qira는 사용자가 스마트 안경을 쓰지 않아도 스마트 안경과 거의 같은 시야를 얻게 된다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ウェアラブル各社、\nAI向け無声発話の読取競争",
-          "body": "新型イヤホンや眼鏡、ヘッドホンは唇や顎、舌の動きを読み、声を出さずにAIを操る狙いだ。",
-          "mini_headline": "無声発話を読むウェアラブル",
+          "headline": "流出したMotorola\nイヤホン、両側にカメラ",
+          "body": "Moto Buds Loop後継機が流出、両耳のカメラでQiraに前方を見せうる。",
+          "mini_headline": "Motorolaのカメラ付きイヤホンが流出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "Riverのワイヤレスイヤホンは複数の生体センサーで口の動きをチャットボットが理解できる言葉に変える。© River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "声に出さずにAIアシスタントと話せる「無声発話(silent speech)」デバイスの開発競争に、複数の企業が乗り出している。Riverのワイヤレスイヤホンは超音波、外耳道の気圧、骨伝導センシングを組み合わせ、外耳道のセンシングで顎、舌、唇の動きを追跡する。"
+                "x": "Motorolaは2025年4月、同社初のオープンイヤー型イヤホン「Moto Buds Loop」を発表した。今回、その後継機とみられる製品の画像が浮上し、左右それぞれのイヤホンにカメラが内蔵されていると伝えられている。Motorolaはまだ新しいイヤホンの名前を明らかにしていないが、Moto Buds Loop 27と呼ばれる可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "新しいイヤホンは初代のクリップ式オープンイヤーデザインを受け継ぐ一方、Swarovskiのクリスタルはなくなるという。最大の変化は各イヤホンの外側の面で、カメラレンズとその下に録画インジケーターとみられる小さなライトがある。"
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Tacitが構想する読唇型ワイヤレスヘッドホンのイメージ。© Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacitは電波で顔と唇の動きを読み取るワイヤレスヘッドホンを開発中だ。Telepathは電波で顔を読み取る眼鏡用アタッチメントを提供し、Subvocalはレーダーを搭載した眼鏡を手がける。Appleは無声発話を光学的に検出するイスラエル企業Q.Aiを非公表の金額で買収したが、その技術はまだどのApple製品にも搭載されていない。"
+                "x": "このイヤホンは、Motorolaとその親会社LenovoがCES 2026で示したAI戦略に合致する。両社はそこで共通のAIアシスタント「Qira」とともに、ユーザーが見るものを見て、聞くものを聞くよう設計された、カメラとマイクを備えるペンダント型の試作機「Project Maxwell」を紹介した。"
               },
               {
                 "t": "p",
-                "x": "筆者は、無声発話が自然に感じられるのか、人々が顔の動きを常時追跡されることを受け入れるのかに疑問を呈している。これらの製品はいずれもまだ広く入手できる状況にない。"
+                "x": "このイヤホンは、その構想を初めて製品化したものになる可能性がある。レンズは耳の外側にあって前を向いているため、Qiraはスマートグラスを着けなくても、スマートグラスとほぼ同じ視界を得られる。詳細は1月6日にLas VegasのSphereで開かれるLenovo Tech Worldで明らかになる見通しだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "可穿戴设备竞相读取\nAI无声语音",
-          "body": "新款耳塞、眼镜和头戴耳机试图读取唇、下颌和舌头动作，让用户无需出声即可向AI下指令。",
-          "mini_headline": "可穿戴设备读取无声语音",
+          "headline": "Motorola耳机曝光\n每只耳塞都带摄像头",
+          "body": "曝光图显示Moto Buds Loop继任者每只耳机带摄像头，可为Qira提供前方视野。",
+          "mini_headline": "Motorola摄像头耳机曝光",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "River的无线耳塞利用一组生物传感器，将嘴部动作转换为聊天机器人能理解的文字。© River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "多家公司正竞相打造“无声语音”（silent speech）设备，让人无需出声就能与AI助手对话。River的无线耳塞结合了超声波、耳道气压和骨传导传感，通过耳道传感追踪下颌、舌头和嘴唇的动作。"
+                "x": "Motorola早在2025年4月就推出了旗下首款开放式耳机Moto Buds Loop。如今，一张疑似其后续机型的图片曝光，据称这款耳机的每只耳塞都内置了摄像头。Motorola尚未为新耳机命名，但它最终可能被称为Moto Buds Loop 27。"
+              },
+              {
+                "t": "p",
+                "x": "据称新耳机保留了初代的耳夹式开放设计，但去掉了Swarovski水晶。最大的变化在每只耳塞的外侧：那里有一枚摄像头镜头，下方还有一个看起来像录制指示灯的小灯。"
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "这是Tacit设想中的唇读无线耳机。© Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit正在开发利用无线电波读取面部和嘴唇动作的无线耳机。Telepath推出了一款用无线电波读取面部的眼镜配件，Subvocal则在制造配备雷达的眼镜。Apple以未披露的金额收购了以光学方式检测无声语音的以色列公司Q.Ai，但该技术尚未出现在任何Apple产品中。"
+                "x": "这款耳机契合Motorola及其母公司Lenovo在CES 2026上公布的AI计划。两家公司当时推出了共享的AI助手Qira，以及Project Maxwell——一款配有摄像头和麦克风的吊坠原型机，旨在看你所看、听你所听。"
               },
               {
                 "t": "p",
-                "x": "作者质疑无声语音是否会让人感觉自然，以及人们是否会接受面部动作被持续追踪。这些产品目前都还没有广泛上市。"
+                "x": "这款耳机可能是这一构想的首个零售版本。由于镜头位于耳外并朝向前方，Qira无需你佩戴智能眼镜，就能获得与智能眼镜大致相同的视野。更多细节预计将于1月6日在Las Vegas的Sphere举行的Lenovo Tech World上公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los wearables compiten por\nleer el habla muda para AI",
-          "body": "Nuevos auriculares, gafas y cascos buscan leer labios, mandíbula y lengua para dar órdenes a la AI sin hablar.",
-          "mini_headline": "Wearables que leen el habla muda",
+          "headline": "Filtran auriculares Motorola\ncon una cámara en cada pieza",
+          "body": "Un sucesor filtrado de los Moto Buds Loop lleva una cámara en cada auricular que daría a Qira visión frontal.",
+          "mini_headline": "Filtran auriculares Motorola con cámara",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/river-silent-speech-earbuds.jpg",
-                "cap": "Los auriculares inalámbricos de River usan un conjunto de sensores biométricos para convertir los movimientos de la boca en palabras que un chatbot podría entender. © River"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "Varias empresas compiten por crear dispositivos de “habla silenciosa” (silent speech) que permiten hablar con asistentes de AI sin decir nada en voz alta. Los auriculares inalámbricos de River combinan ultrasonido, presión de aire en el canal auditivo y detección por conducción ósea, y usan la detección en el canal auditivo para seguir los movimientos de la mandíbula, la lengua y los labios."
+                "x": "Motorola presentó los Moto Buds Loop, sus primeros auriculares de oído abierto, en abril de 2025. Ahora ha aparecido una imagen de lo que parece ser su sucesor, y este par incluiría una cámara integrada en cada auricular. Motorola aún no ha dado nombre a los nuevos auriculares, pero podrían acabar llamándose Moto Buds Loop 27."
+              },
+              {
+                "t": "p",
+                "x": "Según la información, los nuevos auriculares mantienen el diseño de clip y oído abierto del original, pero prescinden de los cristales Swarovski. El gran cambio está en la cara exterior de cada auricular, donde hay una lente de cámara con una pequeña luz debajo que parece un indicador de grabación."
               },
               {
                 "t": "img",
-                "src": "https://gizmodo.com/app/uploads/2026/12/tacit-headphones.jpg",
-                "cap": "Así imagina Tacit sus cascos inalámbricos que leen los labios. © Tacit"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
               },
               {
                 "t": "p",
-                "x": "Tacit desarrolla cascos inalámbricos que usan ondas de radio para leer los movimientos de la cara y los labios. Telepath ofrece un accesorio para gafas que lee el rostro con ondas de radio, y Subvocal fabrica gafas equipadas con radar. Apple adquirió Q.Ai, una empresa israelí que detecta el habla silenciosa por medios ópticos, por una suma no revelada, aunque todavía no ha aparecido en ningún producto de Apple."
+                "x": "Los auriculares encajan con los planes de AI que Motorola y su matriz, Lenovo, expusieron en el CES 2026, donde ambas presentaron Qira, su asistente de AI compartido, junto con Project Maxwell, un prototipo de colgante con cámara y micrófonos diseñado para ver lo que ves y oír lo que oyes."
               },
               {
                 "t": "p",
-                "x": "El autor se pregunta si el habla silenciosa resultará natural y si la gente aceptará el seguimiento constante de sus movimientos faciales. Ninguno de estos productos está ampliamente disponible todavía."
+                "x": "Estos auriculares podrían ser la primera versión comercial de esa idea. Como las lentes quedan fuera de la oreja y miran hacia delante, Qira obtendría aproximadamente la misma visión que con unas gafas inteligentes, sin necesidad de llevarlas. Se esperan más detalles en Lenovo Tech World, en el Sphere de Las Vegas, el 6 de enero."
               }
             ]
           }
@@ -939,15 +1239,15 @@
       }
     },
     {
-      "id": "amazon-bee-eclipse-handson",
+      "id": "openai-device-delay-2026",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
-      "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다.",
-      "mini_headline": "Amazon Bee Eclipse의 엿듣기",
+      "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
+      "body": "OpenAI가 첫 AI 기기의 2026년 공개를 접었지만 이유는 밝히지 않았다.",
+      "mini_headline": "OpenAI 기기, 2026년 넘긴다",
       "tool": "Gadgets",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -955,173 +1255,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
           },
           {
             "t": "p",
-            "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 녹음 기기인데, 배터리는 몇 주씩 가고 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 사들였다. Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
+            "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하다가 유출이 나올 수 있다며 기자들에게 기사로 쓰지 말아 달라고 했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기 첫 공개가 계획과 달리 2026년을 넘긴다고도 확인했다."
           },
           {
             "t": "p",
-            "x": "Bee는 대화를 듣고 요약과 녹취록, 할 일 목록, ‘Grow’라는 인사이트를 만들어 낸다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
+            "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작이 예상돼, 늦춰진 건 첫 공개뿐이다. 디자인은 늦어도 7월에 끝났다고 한다."
           },
           {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
           },
           {
             "t": "p",
-            "x": "한 통화에서는 두 친구 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸다. 그래도 $1,000 Venmo 송금을 두고 한 비꼬는 농담은 놓치지 않았다. 배터리가 세 주나 가다 보니 필자는 묻는다. 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을까."
+            "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 원인으로 꼽힌다. 기기가 막대한 컴퓨팅 파워를 먹는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 설계됐다는 점도 걸릴 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+          },
+          {
+            "t": "p",
+            "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기에 화면 없는 스피커라는 말이 돌지만, 세부 사항은 모두 소문 단계다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Amazon's pink Bee Eclipse\nhears every conversation",
-          "body": "Amazon's credit-card-sized Bee Eclipse clips to a phone and turns the conversations it overhears into AI insights.",
-          "mini_headline": "Amazon's Bee Eclipse listens in",
+          "headline": "OpenAI's first gadget\nwon't be shown this year",
+          "body": "OpenAI confirmed it will not show its first consumer AI device in 2026 and gave no explanation.",
+          "mini_headline": "OpenAI device slips past 2026",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "For about four days, the writer carried the Amazon Bee Eclipse everywhere: a credit-card-sized recording device with a weeks-long battery life that magnetically attaches to the back of a phone. Amazon acquired the AI wearables startup Bee last year; the Eclipse and the Frontier wristband are its first products in a category it calls \"ambient AI.\""
+                "x": "While talking about the new GPT-6.3 Astra during a press call, Sam Altman warned that leaks may be coming and asked reporters not to write about them, saying, “Please let us just surprise you.” OpenAI also confirmed to Fortune that the first public look at the device will no longer happen in 2026 as planned."
               },
               {
                 "t": "p",
-                "x": "Bee listens to your conversations and generates summaries, transcripts, to-do lists, and insights called 'Grow.' It processes conversations on the device, encrypts the transcripts, and immediately deletes the audio recordings. On a morning walk, it transcribed a conversation between strangers about childcare."
+                "x": "The device has been developed with Jony Ive, whose firm OpenAI acquired in May 2025. It is expected to go on sale in 2027, so only the first public look has been pushed back, even though the design was reportedly ready at least by July."
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "On one call, Bee struggled to distinguish between two friends' voices, blending them into one person, yet it caught a sarcastic joke about a $1,000 Venmo payment. With three weeks of battery life, the writer asks how long a thin, discreet Bee could record unnoticed if planted in someone's home."
+                "x": "OpenAI did not explain the delay. Its legal battle with Apple could be one issue; another could be that the device is built around Dots, OpenAI's always-on agents, which require a lot of computing power. Pro subscribers are likely to get the device, or certain features of it, first."
+              },
+              {
+                "t": "p",
+                "x": "Meta recently announced its own AI gadget, the $299 Muse Charm. OpenAI's first device is said to be a screenless speaker about the size of a hockey puck, but every detail should be treated as rumor."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
-          "body": "Amazon Bee Eclipse는 폰에 붙어서 엿들은 대화를 AI 통찰로 바꾼다.",
-          "mini_headline": "Amazon Bee Eclipse의 엿듣기",
+          "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
+          "body": "OpenAI가 첫 AI 기기의 2026년 공개를 접었지만 이유는 밝히지 않았다.",
+          "mini_headline": "OpenAI 기기, 2026년 넘긴다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 녹음 기기인데, 배터리는 몇 주씩 가고 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 사들였다. Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
+                "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하다가 유출이 나올 수 있다며 기자들에게 기사로 쓰지 말아 달라고 했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기 첫 공개가 계획과 달리 2026년을 넘긴다고도 확인했다."
               },
               {
                 "t": "p",
-                "x": "Bee는 대화를 듣고 요약과 녹취록, 할 일 목록, ‘Grow’라는 인사이트를 만들어 낸다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
+                "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작이 예상돼, 늦춰진 건 첫 공개뿐이다. 디자인은 늦어도 7월에 끝났다고 한다."
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "한 통화에서는 두 친구 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸다. 그래도 $1,000 Venmo 송금을 두고 한 비꼬는 농담은 놓치지 않았다. 배터리가 세 주나 가다 보니 필자는 묻는다. 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을까."
+                "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 원인으로 꼽힌다. 기기가 막대한 컴퓨팅 파워를 먹는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 설계됐다는 점도 걸릴 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+              },
+              {
+                "t": "p",
+                "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기에 화면 없는 스피커라는 말이 돌지만, 세부 사항은 모두 소문 단계다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AmazonのピンクBee\nEclipseは全会話を聞く",
-          "body": "AmazonのBee Eclipseはスマホに付き、耳にした会話をAIの洞察に変える。",
-          "mini_headline": "AmazonのBee Eclipseが聞いている",
+          "headline": "OpenAI初の端末、\n今年は披露せず",
+          "body": "OpenAIは初の消費者向けAI端末を2026年に披露しないと認め、理由は示さなかった。",
+          "mini_headline": "OpenAI端末、2026年以降に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "筆者は四日ほど、Amazon Bee Eclipseをどこへでも持ち歩いた。クレジットカード大の録音デバイスで、バッテリーは数週間もち、スマートフォンの背面に磁石で取り付けられる。Amazonは昨年、AIウェアラブルのスタートアップBeeを買収しており、EclipseとFrontierリストバンドは、同社が「ambient AI(アンビエントAI)」と呼ぶカテゴリーの最初の製品だ。"
+                "x": "Sam Altmanは記者向け電話会見で新しいGPT-6.3 Astraについて話す中で、リークが出てくるかもしれないと警告し、記者たちにそれを記事にしないよう求めた。“Please let us just surprise you.”(どうか、ただ驚かせてほしい)と語った。OpenAIはまた、端末の初公開が予定していた2026年には行われないことをFortuneに認めた。"
               },
               {
                 "t": "p",
-                "x": "Beeは会話を聞き取り、要約や文字起こし、ToDoリスト、そして「Grow」と呼ばれる洞察を生成する。会話はデバイス上で処理し、文字起こしを暗号化したうえで、音声録音はすぐに削除する。朝の散歩中には、見知らぬ人同士の子育てをめぐる会話を文字に起こしていた。"
+                "x": "この端末はJony Iveとともに開発されてきた。OpenAIは2025年5月にIveの会社を買収している。発売は2027年の見込みで、遅れたのは初公開だけだ。デザインは遅くとも7月には完成していたと報じられている。"
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "ある通話では、Beeは二人の友人の声を区別できず一人の人物としてまとめてしまったが、$1,000のVenmo送金をめぐる皮肉な冗談はしっかり拾っていた。バッテリーが三週間もつことから、筆者は、薄く目立たないBeeを誰かの家に仕掛けたら、気づかれずにどれだけ長く録音できるのかと問いかける。"
+                "x": "OpenAIは延期の理由を説明していない。Appleとの法廷闘争が一因の可能性があり、端末がOpenAIの常時稼働型エージェントDotsを中心に作られていて、大量の計算能力を必要とすることも理由として考えられる。Pro加入者が端末、あるいはその一部機能を最初に手にする可能性が高い。"
+              },
+              {
+                "t": "p",
+                "x": "Metaは最近、独自のAIガジェットである$299のMuse Charmを発表した。OpenAI初の端末はホッケーのパックほどの大きさの画面のないスピーカーとされるが、詳細はすべて噂として扱うべきだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon粉色Bee\nEclipse会听所有对话",
-          "body": "Amazon信用卡大小的Bee Eclipse吸附在手机上，把听到的对话变成AI洞察。",
-          "mini_headline": "Amazon的Bee Eclipse在偷听",
+          "headline": "OpenAI首款硬件\n今年不会亮相",
+          "body": "OpenAI证实其首款消费级AI设备不会在2026年亮相，且未给出任何解释。",
+          "mini_headline": "OpenAI设备推迟至2026年后",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "作者带着Amazon Bee Eclipse走到哪儿都不离身，持续了大约四天。这是一款信用卡大小的录音设备，电池续航长达数周，可通过磁力吸附在手机背面。Amazon去年收购了AI可穿戴初创公司Bee；Eclipse和Frontier腕带是其在所谓“ambient AI”（环境AI）品类中的首批产品。"
+                "x": "Sam Altman在一次媒体电话会上介绍新的GPT-6.3 Astra时提醒，可能会有泄露消息出现，并请记者不要报道，他说：“Please let us just surprise you.”（就让我们给你们一个惊喜吧。）OpenAI还向Fortune证实，该设备原定于2026年的首次公开亮相将不再进行。"
               },
               {
                 "t": "p",
-                "x": "Bee会聆听你的对话，并生成摘要、文字记录、待办清单以及名为“Grow”的洞察。它在设备端处理对话，对文字记录加密，并立即删除音频录音。在一次晨间散步中，它转录了陌生人之间关于育儿的一段对话。"
+                "x": "该设备由OpenAI与Jony Ive合作开发，OpenAI于2025年5月收购了Ive的公司。该设备预计于2027年开售，因此推迟的只是首次公开亮相；据报道，其设计至少在7月就已完成。"
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "在一次通话中，Bee难以区分两位朋友的声音，把他们合并成了一个人，却捕捉到了一个关于$1,000 Venmo转账的讽刺玩笑。凭借三周的电池续航，作者不禁发问：如果把一台轻薄、不起眼的Bee偷偷放在别人家里，它能在不被察觉的情况下录多久？"
+                "x": "OpenAI没有解释推迟原因。与Apple的法律纠纷可能是原因之一；另一个原因可能是该设备围绕Dots打造，这是OpenAI的常驻智能体，需要大量算力。Pro订阅用户很可能最先获得该设备或其部分功能。"
+              },
+              {
+                "t": "p",
+                "x": "Meta近期发布了自家AI设备、售价$299的Muse Charm。据称OpenAI首款设备是一款冰球大小、没有屏幕的音箱，但所有细节都应视为传闻。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Bee Eclipse rosa de Amazon\nescucha cada conversación",
-          "body": "El Bee Eclipse de Amazon, del tamaño de una tarjeta, se sujeta al móvil y convierte lo que oye en análisis con AI.",
-          "mini_headline": "El Bee Eclipse de Amazon escucha",
+          "headline": "El primer dispositivo de OpenAI\nno se mostrará este año",
+          "body": "OpenAI confirmó que no mostrará su primer dispositivo de AI de consumo en 2026 y no dio ninguna explicación.",
+          "mini_headline": "El dispositivo de OpenAI se va más allá de 2026",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Durante unos cuatro días, la autora llevó a todas partes el Amazon Bee Eclipse: un dispositivo de grabación del tamaño de una tarjeta de crédito, con una batería que dura semanas y que se fija magnéticamente a la parte trasera del teléfono. Amazon adquirió el año pasado la startup de wearables de AI Bee; el Eclipse y la pulsera Frontier son sus primeros productos en una categoría que llama “ambient AI”."
+                "x": "Mientras hablaba del nuevo GPT-6.3 Astra durante una rueda de prensa telefónica, Sam Altman advirtió de que podrían llegar filtraciones y pidió a los periodistas que no escribieran sobre ellas: “Please let us just surprise you.” («Por favor, dejen que los sorprendamos»). OpenAI también confirmó a Fortune que la primera presentación pública del dispositivo ya no se producirá en 2026, como estaba previsto."
               },
               {
                 "t": "p",
-                "x": "Bee escucha tus conversaciones y genera resúmenes, transcripciones, listas de tareas y análisis llamados ‘Grow’. Procesa las conversaciones en el propio dispositivo, cifra las transcripciones y elimina de inmediato las grabaciones de audio. En un paseo matutino, transcribió una conversación entre desconocidos sobre el cuidado de los hijos."
+                "x": "El dispositivo se ha desarrollado con Jony Ive, cuya empresa adquirió OpenAI en mayo de 2025. Se espera que salga a la venta en 2027, así que solo se ha retrasado la primera presentación pública, aunque según la información el diseño estaba listo al menos desde julio."
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "En una llamada, Bee tuvo dificultades para distinguir las voces de dos amigos y las fusionó en una sola persona, pero captó una broma sarcástica sobre un pago de $1,000 por Venmo. Con tres semanas de batería, la autora se pregunta cuánto tiempo podría grabar sin ser detectado un Bee delgado y discreto si se dejara escondido en la casa de alguien."
+                "x": "OpenAI no explicó el retraso. Su batalla legal con Apple podría ser un factor; otro podría ser que el dispositivo gira en torno a Dots, los agentes siempre activos de OpenAI, que requieren mucha capacidad de cómputo. Es probable que los suscriptores Pro reciban primero el dispositivo, o algunas de sus funciones."
+              },
+              {
+                "t": "p",
+                "x": "Meta anunció recientemente su propio dispositivo de AI, el Muse Charm de $299. Se dice que el primer dispositivo de OpenAI es un altavoz sin pantalla del tamaño de un disco de hockey, pero todos los detalles deben tratarse como rumores."
               }
             ]
           }
@@ -1129,121 +1453,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Amazon 핑크 Bee\nEclipse는 다 듣는다",
-          "body": "Amazon Bee Eclipse는 폰에 붙어 엿들은 대화를 AI 통찰로 바꾼다.",
-          "mini_headline": "Amazon Bee Eclipse의 엿듣기",
+          "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
+          "body": "OpenAI는 첫 AI 기기의 2026년 공개를 접었고 이유는 밝히지 않았다.",
+          "mini_headline": "OpenAI 기기, 2026년 넘긴다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "필자는 나흘가량 Amazon Bee Eclipse를 어디든 들고 다녔다. 신용카드만 한 크기의 녹음 기기로, 배터리가 몇 주씩 가며 휴대폰 뒷면에 자석으로 붙는다. Amazon은 지난해 AI 웨어러블 스타트업 Bee를 인수했고, Eclipse와 Frontier 손목밴드는 Amazon이 ‘ambient AI(앰비언트 AI)’라 부르는 범주의 첫 제품이다."
+                "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하던 중 유출이 나올 수 있다고 경고하며 기자들에게 이를 기사로 쓰지 말아 달라고 요청했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기의 첫 공개가 계획과 달리 2026년에는 이뤄지지 않는다고도 확인했다."
               },
               {
                 "t": "p",
-                "x": "Bee는 대화를 듣고 요약, 녹취록, 할 일 목록, 그리고 ‘Grow’라 불리는 인사이트를 만든다. 대화는 기기 안에서 처리하고 녹취록은 암호화하며 오디오 녹음은 즉시 삭제한다. 아침 산책길에는 모르는 사람들이 나눈 육아 이야기를 받아 적었다."
+                "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작될 것으로 예상되므로 늦춰진 것은 첫 공개뿐이다. 디자인은 적어도 7월에는 완성된 것으로 알려졌다."
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "한 통화에서 Bee는 두 친구의 목소리를 제대로 구분하지 못해 한 사람으로 합쳐 버렸지만, $1,000 Venmo 송금을 두고 한 비꼬는 농담은 잡아냈다. 배터리가 세 주 동안 가는 만큼, 필자는 얇고 눈에 띄지 않는 Bee를 누군가의 집에 몰래 두면 얼마나 오래 들키지 않고 녹음할 수 있을지 묻는다."
+                "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 가지 원인일 수 있다. 또 다른 원인은 이 기기가 막대한 컴퓨팅 파워를 요구하는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 만들어졌다는 점일 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+              },
+              {
+                "t": "p",
+                "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기의 화면 없는 스피커로 알려졌지만, 모든 세부 사항은 소문으로 봐야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AmazonのピンクBee\nEclipseは全会話を聞く",
-          "body": "AmazonのBee Eclipseはスマホに付き、耳にした会話をAIの洞察に変える。",
-          "mini_headline": "AmazonのBee Eclipseが聞いている",
+          "headline": "OpenAI初の端末、\n今年は披露せず",
+          "body": "OpenAIは初の消費者向けAI端末を2026年に披露しないと認め、理由は示さなかった。",
+          "mini_headline": "OpenAI端末、2026年以降に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "筆者は四日ほど、Amazon Bee Eclipseをどこへでも持ち歩いた。クレジットカード大の録音デバイスで、バッテリーは数週間もち、スマートフォンの背面に磁石で取り付けられる。Amazonは昨年、AIウェアラブルのスタートアップBeeを買収しており、EclipseとFrontierリストバンドは、同社が「ambient AI(アンビエントAI)」と呼ぶカテゴリーの最初の製品だ。"
+                "x": "Sam Altmanは記者向け電話会見で新しいGPT-6.3 Astraについて話す中で、リークが出てくるかもしれないと警告し、記者たちにそれを記事にしないよう求めた。“Please let us just surprise you.”(どうか、ただ驚かせてほしい)と語った。OpenAIはまた、端末の初公開が予定していた2026年には行われないことをFortuneに認めた。"
               },
               {
                 "t": "p",
-                "x": "Beeは会話を聞き取り、要約や文字起こし、ToDoリスト、そして「Grow」と呼ばれる洞察を生成する。会話はデバイス上で処理し、文字起こしを暗号化したうえで、音声録音はすぐに削除する。朝の散歩中には、見知らぬ人同士の子育てをめぐる会話を文字に起こしていた。"
+                "x": "この端末はJony Iveとともに開発されてきた。OpenAIは2025年5月にIveの会社を買収している。発売は2027年の見込みで、遅れたのは初公開だけだ。デザインは遅くとも7月には完成していたと報じられている。"
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "ある通話では、Beeは二人の友人の声を区別できず一人の人物としてまとめてしまったが、$1,000のVenmo送金をめぐる皮肉な冗談はしっかり拾っていた。バッテリーが三週間もつことから、筆者は、薄く目立たないBeeを誰かの家に仕掛けたら、気づかれずにどれだけ長く録音できるのかと問いかける。"
+                "x": "OpenAIは延期の理由を説明していない。Appleとの法廷闘争が一因の可能性があり、端末がOpenAIの常時稼働型エージェントDotsを中心に作られていて、大量の計算能力を必要とすることも理由として考えられる。Pro加入者が端末、あるいはその一部機能を最初に手にする可能性が高い。"
+              },
+              {
+                "t": "p",
+                "x": "Metaは最近、独自のAIガジェットである$299のMuse Charmを発表した。OpenAI初の端末はホッケーのパックほどの大きさの画面のないスピーカーとされるが、詳細はすべて噂として扱うべきだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon粉色Bee\nEclipse会听所有对话",
-          "body": "Amazon信用卡大小的Bee Eclipse吸附在手机上，把听到的对话变成AI洞察。",
-          "mini_headline": "Amazon的Bee Eclipse在偷听",
+          "headline": "OpenAI首款硬件\n今年不会亮相",
+          "body": "OpenAI证实其首款消费级AI设备不会在2026年亮相，且未给出任何解释。",
+          "mini_headline": "OpenAI设备推迟至2026年后",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "作者带着Amazon Bee Eclipse走到哪儿都不离身，持续了大约四天。这是一款信用卡大小的录音设备，电池续航长达数周，可通过磁力吸附在手机背面。Amazon去年收购了AI可穿戴初创公司Bee；Eclipse和Frontier腕带是其在所谓“ambient AI”（环境AI）品类中的首批产品。"
+                "x": "Sam Altman在一次媒体电话会上介绍新的GPT-6.3 Astra时提醒，可能会有泄露消息出现，并请记者不要报道，他说：“Please let us just surprise you.”（就让我们给你们一个惊喜吧。）OpenAI还向Fortune证实，该设备原定于2026年的首次公开亮相将不再进行。"
               },
               {
                 "t": "p",
-                "x": "Bee会聆听你的对话，并生成摘要、文字记录、待办清单以及名为“Grow”的洞察。它在设备端处理对话，对文字记录加密，并立即删除音频录音。在一次晨间散步中，它转录了陌生人之间关于育儿的一段对话。"
+                "x": "该设备由OpenAI与Jony Ive合作开发，OpenAI于2025年5月收购了Ive的公司。该设备预计于2027年开售，因此推迟的只是首次公开亮相；据报道，其设计至少在7月就已完成。"
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "在一次通话中，Bee难以区分两位朋友的声音，把他们合并成了一个人，却捕捉到了一个关于$1,000 Venmo转账的讽刺玩笑。凭借三周的电池续航，作者不禁发问：如果把一台轻薄、不起眼的Bee偷偷放在别人家里，它能在不被察觉的情况下录多久？"
+                "x": "OpenAI没有解释推迟原因。与Apple的法律纠纷可能是原因之一；另一个原因可能是该设备围绕Dots打造，这是OpenAI的常驻智能体，需要大量算力。Pro订阅用户很可能最先获得该设备或其部分功能。"
+              },
+              {
+                "t": "p",
+                "x": "Meta近期发布了自家AI设备、售价$299的Muse Charm。据称OpenAI首款设备是一款冰球大小、没有屏幕的音箱，但所有细节都应视为传闻。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Bee Eclipse rosa de Amazon\nescucha cada conversación",
-          "body": "El Bee Eclipse de Amazon, del tamaño de una tarjeta, se sujeta al móvil y convierte lo que oye en análisis con AI.",
-          "mini_headline": "El Bee Eclipse de Amazon escucha",
+          "headline": "El primer dispositivo de OpenAI\nno se mostrará este año",
+          "body": "OpenAI confirmó que no mostrará su primer dispositivo de AI de consumo en 2026 y no dio ninguna explicación.",
+          "mini_headline": "El dispositivo de OpenAI se va más allá de 2026",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?w=1024"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Durante unos cuatro días, la autora llevó a todas partes el Amazon Bee Eclipse: un dispositivo de grabación del tamaño de una tarjeta de crédito, con una batería que dura semanas y que se fija magnéticamente a la parte trasera del teléfono. Amazon adquirió el año pasado la startup de wearables de AI Bee; el Eclipse y la pulsera Frontier son sus primeros productos en una categoría que llama “ambient AI”."
+                "x": "Mientras hablaba del nuevo GPT-6.3 Astra durante una rueda de prensa telefónica, Sam Altman advirtió de que podrían llegar filtraciones y pidió a los periodistas que no escribieran sobre ellas: “Please let us just surprise you.” («Por favor, dejen que los sorprendamos»). OpenAI también confirmó a Fortune que la primera presentación pública del dispositivo ya no se producirá en 2026, como estaba previsto."
               },
               {
                 "t": "p",
-                "x": "Bee escucha tus conversaciones y genera resúmenes, transcripciones, listas de tareas y análisis llamados ‘Grow’. Procesa las conversaciones en el propio dispositivo, cifra las transcripciones y elimina de inmediato las grabaciones de audio. En un paseo matutino, transcribió una conversación entre desconocidos sobre el cuidado de los hijos."
+                "x": "El dispositivo se ha desarrollado con Jony Ive, cuya empresa adquirió OpenAI en mayo de 2025. Se espera que salga a la venta en 2027, así que solo se ha retrasado la primera presentación pública, aunque según la información el diseño estaba listo al menos desde julio."
               },
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee-texts.jpg?w=680"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "En una llamada, Bee tuvo dificultades para distinguir las voces de dos amigos y las fusionó en una sola persona, pero captó una broma sarcástica sobre un pago de $1,000 por Venmo. Con tres semanas de batería, la autora se pregunta cuánto tiempo podría grabar sin ser detectado un Bee delgado y discreto si se dejara escondido en la casa de alguien."
+                "x": "OpenAI no explicó el retraso. Su batalla legal con Apple podría ser un factor; otro podría ser que el dispositivo gira en torno a Dots, los agentes siempre activos de OpenAI, que requieren mucha capacidad de cómputo. Es probable que los suscriptores Pro reciban primero el dispositivo, o algunas de sus funciones."
+              },
+              {
+                "t": "p",
+                "x": "Meta anunció recientemente su propio dispositivo de AI, el Muse Charm de $299. Se dice que el primer dispositivo de OpenAI es un altavoz sin pantalla del tamaño de un disco de hockey, pero todos los detalles deben tratarse como rumores."
               }
             ]
           }
@@ -1251,351 +1591,391 @@
       }
     },
     {
-      "id": "grok-bot-apple-watch-calls",
+      "id": "google-calling-cards-nanobanana",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Grok Bot 음성통화\nApple Watch 지원",
-      "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다.",
-      "mini_headline": "Apple Watch의 Grok Bot",
+      "headline": "Nano Banana,\nGoogle 통화카드 탑재",
+      "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
+      "mini_headline": "Google의 AI Calling Cards",
       "tool": "Gadgets",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
       "accent": "#eb367f",
       "motif": "headset",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
           },
           {
             "t": "p",
-            "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot이 돌아가, 봇과의 음성 통화도 손목에서 해결된다."
+            "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입힌다. 새 기능을 쓰면 Nano Banana로 프로필 사진을 바꿀 수 있다. Android Authority가 개발 중인 Google Phone 앱 버전에서 찾아냈고, 둘 다 아직 개발 단계다."
           },
           {
             "t": "p",
-            "x": "워치 앱에는 통화 버튼과 설정, 대화 중 봇의 답변을 텍스트로 띄우는 화면이 있다."
+            "x": "내 Calling Card에 새로 생기는 Remix photo 옵션에서 사진을 고르고, 바꾸고 싶은 모습을 텍스트 프롬프트로 적거나 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어 가운데 하나를 고르면 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
           },
           {
             "t": "p",
-            "x": "마이크 음소거나 통화 종료도 워치에서 바로 된다."
+            "x": "결과는 미리 본 뒤 그대로 쓰거나 원본으로 되돌리거나 더 손볼 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리용으로 Google 서버에 올라간다고 적혀 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
           },
           {
             "t": "p",
-            "x": "이로써 Grok Bot은 Claude, Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 섰다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서도 다뤘다."
-          },
-          {
-            "t": "p",
-            "x": "Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 바로 써 볼 수 있다. 다음 차례는 CarPlay로 보인다. 그러면 봇과 대화할 곳이 하나 더 생긴다."
+            "x": "Google은 연락처 이니셜을 네 가지 색상 프리셋 중 하나 위에 띄우는 소형 Calling Card도 시험 중이다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Grok Bot now takes voice\ncalls on Apple Watch",
-          "body": "Grok Bot now runs on Apple Watch, with voice calls that show the bot's replies as text plus mute and end-call controls.",
-          "mini_headline": "Grok Bot on Apple Watch",
+          "headline": "Nano Banana is coming to\nGoogle's Calling Cards",
+          "body": "Google is preparing Nano Banana for its Phone app, turning photos into stylized AI-generated Calling Cards.",
+          "mini_headline": "AI Calling Cards for Google",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch (currently on sale from $199), bringing voice calls with your bot to your wrist."
+                "x": "Google is preparing to give its Phone app's Calling Cards an artificial intelligence makeover, with a new feature that could let users transform their profile photos using Nano Banana. Android Authority spotted the features in a work-in-progress version of the Google Phone app; both remain in development."
               },
               {
                 "t": "p",
-                "x": "The watch app includes a call button, settings, and an interface that displays your bot’s responses as text during a conversation."
+                "x": "A new Remix photo option on a user's own Calling Card would let people select a photo and describe how they want it transformed using a text prompt, or pick suggested ideas such as a custom mini figure, a professional headshot, a monster garden, or a pop-art treatment."
               },
-              {
-                "t": "p",
-                "x": "You can also mute the microphone or end the call directly from the watch."
-              },
-              {
-                "t": "p",
-                "x": "Grok Bot joins a growing list of AI apps on watchOS, including Claude and Meta’s Muse, which we covered in our recent roundup of six popular Apple Watch app launches."
-              },
-              {
-                "t": "p",
-                "x": "Update to the latest version of Grok Bot’s mobile app to try it. It also sounds like CarPlay could be next, giving users another place to talk to their bots."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Grok Bot 음성통화\nApple Watch 지원",
-          "body": "Apple Watch용 Grok Bot이 음성 통화 중 답변을 텍스트로 보여 준다.",
-          "mini_headline": "Apple Watch의 Grok Bot",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot이 돌아가, 봇과의 음성 통화도 손목에서 해결된다."
+                "x": "Users can preview the result, accept it, revert to their original image, or make further changes. The feature's introductory screen says that the original photo and prompts are uploaded to Google servers for processing."
               },
-              {
-                "t": "p",
-                "x": "워치 앱에는 통화 버튼과 설정, 대화 중 봇의 답변을 텍스트로 띄우는 화면이 있다."
-              },
-              {
-                "t": "p",
-                "x": "마이크 음소거나 통화 종료도 워치에서 바로 된다."
-              },
-              {
-                "t": "p",
-                "x": "이로써 Grok Bot은 Claude, Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 섰다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서도 다뤘다."
-              },
-              {
-                "t": "p",
-                "x": "Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 바로 써 볼 수 있다. 다음 차례는 CarPlay로 보인다. 그러면 봇과 대화할 곳이 하나 더 생긴다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Grok Botが音声通話\nApple Watchに対応",
-          "body": "Apple Watch版Grok Botは音声通話に対応し、ボットの返答を文字で表示する。",
-          "mini_headline": "Apple WatchにGrok Bot",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple WatchにまたひとつAIアプリが加わった。Grok BotがApple Watch(現在$199からセール中)で使えるようになり、ボットとの音声通話を手首で行えるようになった。"
-              },
-              {
-                "t": "p",
-                "x": "ウォッチアプリには通話ボタンと設定、そして会話中にボットの返答を文字で表示する画面が備わっている。"
-              },
-              {
-                "t": "p",
-                "x": "ウォッチから直接マイクをミュートしたり、通話を終了したりすることもできる。"
-              },
-              {
-                "t": "p",
-                "x": "Grok Botは、ClaudeやMetaのMuseなど、watchOS上で増え続けるAIアプリの仲間入りをした。これらは、人気Apple Watchアプリの最近のリリース六本をまとめた記事でも取り上げている。"
-              },
-              {
-                "t": "p",
-                "x": "試すにはGrok Botのモバイルアプリを最新版に更新すればよい。次はCarPlayへの対応もありそうで、ボットと話せる場がもうひとつ増えることになる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Grok Bot语音通话\n登陆Apple Watch",
-          "body": "Grok Bot已登陆Apple Watch，语音通话时以文字显示回复，并可静音或挂断。",
-          "mini_headline": "Grok Bot登陆Apple Watch",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
-              },
-              {
-                "t": "p",
-                "x": "Apple Watch又迎来一款AI应用。Grok Bot现已登陆Apple Watch（目前促销价$199起），让你在手腕上就能与自己的机器人进行语音通话。"
-              },
-              {
-                "t": "p",
-                "x": "这款手表应用包含通话按钮、设置，以及在对话过程中以文字显示机器人回复的界面。"
-              },
-              {
-                "t": "p",
-                "x": "你还可以直接在手表上将麦克风静音或结束通话。"
-              },
-              {
-                "t": "p",
-                "x": "Grok Bot加入了watchOS上日益壮大的AI应用行列，其中包括Claude和Meta的Muse，我们在近期盘点六款热门Apple Watch新应用的文章中介绍过它们。"
-              },
-              {
-                "t": "p",
-                "x": "将Grok Bot移动应用更新到最新版本即可体验。CarPlay似乎也可能是下一站，为用户再添一个与机器人对话的地方。"
+                "x": "Google is also testing a compact Calling Card that shows a contact's initial against one of four colour presets. Both features were found in version 249.0.1032220020-publicbeta-pixel2026 of the Google Phone app."
               }
             ]
           }
         },
         "es": {
-          "headline": "Grok Bot ya atiende llamadas\nde voz en el Apple Watch",
-          "body": "Grok Bot llega al Apple Watch con llamadas de voz, respuestas en texto y opciones para silenciar o colgar.",
-          "mini_headline": "Grok Bot en el Apple Watch",
+          "headline": "Nano Banana llegará a las\nCalling Cards de Google",
+          "body": "Google prepara Nano Banana para su app Phone, que convertirá fotos en Calling Cards AI-generated con estilo propio.",
+          "mini_headline": "Calling Cards con AI para Google",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "El Apple Watch suma otra app de AI. Grok Bot ya está disponible en el Apple Watch (actualmente en oferta desde $199) y lleva a la muñeca las llamadas de voz con tu bot."
+                "x": "Google se prepara para dar a las Calling Cards de su app Phone un cambio de imagen con inteligencia artificial, con una nueva función que podría permitir a los usuarios transformar sus fotos de perfil con Nano Banana. Android Authority detectó las funciones en una versión en desarrollo de la app Google Phone; ambas siguen en desarrollo."
               },
               {
                 "t": "p",
-                "x": "La app para el reloj incluye un botón de llamada, ajustes y una interfaz que muestra en texto las respuestas del bot durante la conversación."
+                "x": "Una nueva opción Remix photo en la propia Calling Card del usuario permitiría seleccionar una foto y describir con un prompt de texto cómo se quiere transformar, o elegir ideas sugeridas como una minifigura personalizada, un retrato profesional, un jardín de monstruos o un tratamiento pop-art."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "También puedes silenciar el micrófono o terminar la llamada directamente desde el reloj."
+                "x": "Los usuarios pueden previsualizar el resultado, aceptarlo, volver a la imagen original o hacer más cambios. La pantalla de presentación de la función indica que la foto original y los prompts se suben a los servidores de Google para su procesamiento."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Grok Bot se une a una lista creciente de apps de AI en watchOS, entre ellas Claude y Muse de Meta, que incluimos en nuestro reciente resumen de seis lanzamientos populares de apps para Apple Watch."
+                "x": "Google también está probando una Calling Card compacta que muestra la inicial de un contacto sobre uno de cuatro colores predefinidos. Ambas funciones se encontraron en la versión 249.0.1032220020-publicbeta-pixel2026 de la app Google Phone."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Nano Banana,\nGoogle 통화카드 탑재",
+          "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
+          "mini_headline": "Google의 AI Calling Cards",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Para probarlo, actualiza la app móvil de Grok Bot a la última versión. También parece que CarPlay podría ser lo siguiente, lo que daría a los usuarios otro lugar para hablar con sus bots."
+                "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입힌다. 새 기능을 쓰면 Nano Banana로 프로필 사진을 바꿀 수 있다. Android Authority가 개발 중인 Google Phone 앱 버전에서 찾아냈고, 둘 다 아직 개발 단계다."
+              },
+              {
+                "t": "p",
+                "x": "내 Calling Card에 새로 생기는 Remix photo 옵션에서 사진을 고르고, 바꾸고 싶은 모습을 텍스트 프롬프트로 적거나 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어 가운데 하나를 고르면 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "결과는 미리 본 뒤 그대로 쓰거나 원본으로 되돌리거나 더 손볼 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리용으로 Google 서버에 올라간다고 적혀 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Google은 연락처 이니셜을 네 가지 색상 프리셋 중 하나 위에 띄우는 소형 Calling Card도 시험 중이다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Nano Banana、\nGoogleの通話カードに",
+          "body": "GoogleがNano BananaでAI-generatedの通話カードを準備中だ。",
+          "mini_headline": "GoogleのAI Calling Cards",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "GoogleはPhoneアプリのCalling Cardsを人工知能で刷新する準備を進めている。新機能では、ユーザーがNano Bananaでプロフィール写真を変換できるようになる可能性がある。Android Authorityが開発中のGoogle Phoneアプリでこれらの機能を見つけた。いずれもまだ開発段階にある。"
+              },
+              {
+                "t": "p",
+                "x": "自分のCalling Cardに新たに加わるRemix photoオプションでは、写真を選んでテキストプロンプトで変換内容を指示するか、カスタムのミニフィギュア、プロ仕様のヘッドショット、モンスターガーデン、ポップアート風といった提案から選べる。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーは結果をプレビューし、受け入れるか、元の画像に戻すか、さらに手を加えられる。機能の紹介画面には、元の写真とプロンプトが処理のためGoogleのサーバーにアップロードされると記されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Googleは、連絡先のイニシャルを四つのカラープリセットのいずれかの上に表示するコンパクトなCalling Cardも試している。両機能はGoogle Phoneアプリのバージョン249.0.1032220020-publicbeta-pixel2026で見つかった。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Nano Banana将登陆\nGoogle通话卡片",
+          "body": "Google正借Nano Banana把照片变为AI-generated通话卡片。",
+          "mini_headline": "Google的AI Calling Cards",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Google正准备用人工智能改造其Phone应用的Calling Cards，一项新功能或可让用户借助Nano Banana变换个人资料照片。Android Authority在Google Phone应用的开发中版本里发现了这些功能，两者仍在开发中。"
+              },
+              {
+                "t": "p",
+                "x": "用户自己的Calling Card上将新增Remix photo选项，可选一张照片并用文字提示描述想要的变化，也可选择推荐创意，如定制迷你手办、专业证件照、怪物花园或波普艺术风格。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "用户可预览结果，选择接受、恢复原图或继续修改。该功能的介绍页面称，原始照片和提示词会上传到Google服务器进行处理。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Google还在测试一种紧凑型Calling Card，将联系人姓名首字母显示在四种预设颜色之一的背景上。两项功能均发现于Google Phone应用249.0.1032220020-publicbeta-pixel2026版本中。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Grok Bot 음성통화\nApple Watch 지원",
-          "body": "Apple Watch용 Grok Bot은 음성 통화 중 답변을 텍스트로 띄운다.",
-          "mini_headline": "Apple Watch의 Grok Bot",
+        "es": {
+          "headline": "Nano Banana llegará a las\nCalling Cards de Google",
+          "body": "Google prepara Nano Banana para su app Phone, que convertirá fotos en Calling Cards AI-generated con estilo propio.",
+          "mini_headline": "Calling Cards con AI para Google",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple Watch에 AI 앱이 또 하나 늘었다. 이제 Apple Watch(현재 $199부터 할인 판매 중)에서 Grok Bot을 쓸 수 있어, 봇과의 음성 통화를 손목에서 할 수 있다."
+                "x": "Google se prepara para dar a las Calling Cards de su app Phone un cambio de imagen con inteligencia artificial, con una nueva función que podría permitir a los usuarios transformar sus fotos de perfil con Nano Banana. Android Authority detectó las funciones en una versión en desarrollo de la app Google Phone; ambas siguen en desarrollo."
               },
               {
                 "t": "p",
-                "x": "워치 앱에는 통화 버튼과 설정, 그리고 대화 중 봇의 답변을 텍스트로 보여 주는 화면이 들어 있다."
+                "x": "Una nueva opción Remix photo en la propia Calling Card del usuario permitiría seleccionar una foto y describir con un prompt de texto cómo se quiere transformar, o elegir ideas sugeridas como una minifigura personalizada, un retrato profesional, un jardín de monstruos o un tratamiento pop-art."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "워치에서 바로 마이크를 음소거하거나 통화를 끝낼 수도 있다."
+                "x": "Los usuarios pueden previsualizar el resultado, aceptarlo, volver a la imagen original o hacer más cambios. La pantalla de presentación de la función indica que la foto original y los prompts se suben a los servidores de Google para su procesamiento."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Grok Bot은 Claude와 Meta의 Muse 등 watchOS에서 늘어나는 AI 앱 대열에 합류했다. 이 앱들은 최근 인기 Apple Watch 앱 출시 여섯 건을 정리한 기사에서 다룬 바 있다."
+                "x": "Google también está probando una Calling Card compacta que muestra la inicial de un contacto sobre uno de cuatro colores predefinidos. Ambas funciones se encontraron en la versión 249.0.1032220020-publicbeta-pixel2026 de la app Google Phone."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Nano Banana,\nGoogle 통화카드 탑재",
+          "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
+          "mini_headline": "Google의 AI Calling Cards",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "써 보려면 Grok Bot 모바일 앱을 최신 버전으로 업데이트하면 된다. 다음은 CarPlay가 될 것으로 보여, 봇과 대화할 곳이 하나 더 생길 전망이다."
+                "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입히려 한다. 사용자가 Nano Banana로 프로필 사진을 바꿀 수 있는 새 기능이다. Android Authority가 개발 중인 Google Phone 앱 버전에서 이 기능들을 찾아냈으며, 둘 다 아직 개발 단계다."
+              },
+              {
+                "t": "p",
+                "x": "자신의 Calling Card에 새로 생기는 Remix photo 옵션을 쓰면 사진을 고른 뒤 텍스트 프롬프트로 원하는 변환을 설명하거나, 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어를 고를 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "사용자는 결과를 미리 보고 받아들이거나, 원본 이미지로 되돌리거나, 추가로 고칠 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리를 위해 Google 서버로 올라간다고 적혀 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Google은 연락처의 이니셜을 네 가지 색상 프리셋 중 하나 위에 보여 주는 소형 Calling Card도 시험하고 있다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Grok Botが音声通話\nApple Watchに対応",
-          "body": "Apple Watch版Grok Botは音声通話に対応し、ボットの返答を文字で表示する。",
-          "mini_headline": "Apple WatchにGrok Bot",
+          "headline": "Nano Banana、\nGoogleの通話カードに",
+          "body": "GoogleがNano BananaでAI-generatedの通話カードを準備中だ。",
+          "mini_headline": "GoogleのAI Calling Cards",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple WatchにまたひとつAIアプリが加わった。Grok BotがApple Watch(現在$199からセール中)で使えるようになり、ボットとの音声通話を手首で行えるようになった。"
+                "x": "GoogleはPhoneアプリのCalling Cardsを人工知能で刷新する準備を進めている。新機能では、ユーザーがNano Bananaでプロフィール写真を変換できるようになる可能性がある。Android Authorityが開発中のGoogle Phoneアプリでこれらの機能を見つけた。いずれもまだ開発段階にある。"
               },
               {
                 "t": "p",
-                "x": "ウォッチアプリには通話ボタンと設定、そして会話中にボットの返答を文字で表示する画面が備わっている。"
+                "x": "自分のCalling Cardに新たに加わるRemix photoオプションでは、写真を選んでテキストプロンプトで変換内容を指示するか、カスタムのミニフィギュア、プロ仕様のヘッドショット、モンスターガーデン、ポップアート風といった提案から選べる。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "ウォッチから直接マイクをミュートしたり、通話を終了したりすることもできる。"
+                "x": "ユーザーは結果をプレビューし、受け入れるか、元の画像に戻すか、さらに手を加えられる。機能の紹介画面には、元の写真とプロンプトが処理のためGoogleのサーバーにアップロードされると記されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Grok Botは、ClaudeやMetaのMuseなど、watchOS上で増え続けるAIアプリの仲間入りをした。これらは、人気Apple Watchアプリの最近のリリース六本をまとめた記事でも取り上げている。"
-              },
-              {
-                "t": "p",
-                "x": "試すにはGrok Botのモバイルアプリを最新版に更新すればよい。次はCarPlayへの対応もありそうで、ボットと話せる場がもうひとつ増えることになる。"
+                "x": "Googleは、連絡先のイニシャルを四つのカラープリセットのいずれかの上に表示するコンパクトなCalling Cardも試している。両機能はGoogle Phoneアプリのバージョン249.0.1032220020-publicbeta-pixel2026で見つかった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Grok Bot语音通话\n登陆Apple Watch",
-          "body": "Grok Bot已登陆Apple Watch，语音通话时以文字显示回复，并可静音或挂断。",
-          "mini_headline": "Grok Bot登陆Apple Watch",
+          "headline": "Nano Banana将登陆\nGoogle通话卡片",
+          "body": "Google正借Nano Banana把照片变为AI-generated通话卡片。",
+          "mini_headline": "Google的AI Calling Cards",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Apple Watch又迎来一款AI应用。Grok Bot现已登陆Apple Watch（目前促销价$199起），让你在手腕上就能与自己的机器人进行语音通话。"
+                "x": "Google正准备用人工智能改造其Phone应用的Calling Cards，一项新功能或可让用户借助Nano Banana变换个人资料照片。Android Authority在Google Phone应用的开发中版本里发现了这些功能，两者仍在开发中。"
               },
               {
                 "t": "p",
-                "x": "这款手表应用包含通话按钮、设置，以及在对话过程中以文字显示机器人回复的界面。"
+                "x": "用户自己的Calling Card上将新增Remix photo选项，可选一张照片并用文字提示描述想要的变化，也可选择推荐创意，如定制迷你手办、专业证件照、怪物花园或波普艺术风格。"
               },
-              {
-                "t": "p",
-                "x": "你还可以直接在手表上将麦克风静音或结束通话。"
-              },
-              {
-                "t": "p",
-                "x": "Grok Bot加入了watchOS上日益壮大的AI应用行列，其中包括Claude和Meta的Muse，我们在近期盘点六款热门Apple Watch新应用的文章中介绍过它们。"
-              },
-              {
-                "t": "p",
-                "x": "将Grok Bot移动应用更新到最新版本即可体验。CarPlay似乎也可能是下一站，为用户再添一个与机器人对话的地方。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Grok Bot ya atiende llamadas\nde voz en el Apple Watch",
-          "body": "Grok Bot llega al Apple Watch con llamadas de voz, respuestas en texto y opciones para silenciar o colgar.",
-          "mini_headline": "Grok Bot en el Apple Watch",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "El Apple Watch suma otra app de AI. Grok Bot ya está disponible en el Apple Watch (actualmente en oferta desde $199) y lleva a la muñeca las llamadas de voz con tu bot."
+                "x": "用户可预览结果，选择接受、恢复原图或继续修改。该功能的介绍页面称，原始照片和提示词会上传到Google服务器进行处理。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
               },
               {
                 "t": "p",
-                "x": "La app para el reloj incluye un botón de llamada, ajustes y una interfaz que muestra en texto las respuestas del bot durante la conversación."
-              },
-              {
-                "t": "p",
-                "x": "También puedes silenciar el micrófono o terminar la llamada directamente desde el reloj."
-              },
-              {
-                "t": "p",
-                "x": "Grok Bot se une a una lista creciente de apps de AI en watchOS, entre ellas Claude y Muse de Meta, que incluimos en nuestro reciente resumen de seis lanzamientos populares de apps para Apple Watch."
-              },
-              {
-                "t": "p",
-                "x": "Para probarlo, actualiza la app móvil de Grok Bot a la última versión. También parece que CarPlay podría ser lo siguiente, lo que daría a los usuarios otro lugar para hablar con sus bots."
+                "x": "Google还在测试一种紧凑型Calling Card，将联系人姓名首字母显示在四种预设颜色之一的背景上。两项功能均发现于Google Phone应用249.0.1032220020-publicbeta-pixel2026版本中。"
               }
             ]
           }

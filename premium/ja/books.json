@@ -14143,6 +14143,128 @@
           "x": "両社は今後、試験版の利用状況や読者からのフィードバックをもとに、英訳の表示方法や翻訳品質の改善を進める。"
         }
       ]
+    },
+    "books/skyhorse-grok-piracy-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Simon & Schusterが流通を担う独立系出版社Skyhorse Publishingは12月11日金曜日、SpaceXの人工知能部門を提訴した。自社の書籍をGrokチャットボットの訓練に使ったとしている。Reutersが報じた。"
+        },
+        {
+          "t": "p",
+          "x": "SpaceX Super Intelligence Corpを相手取りUS District Court for the Northern District of California（カリフォルニア州北部地区連邦地方裁判所）に提出された訴状は、同社がGrokに人間のプロンプトへの応答を学ばせるため、Skyhorseの著作物を「シャドーライブラリー」から「海賊行為」で入手したと述べている。著作権侵害について、額を明示しない金銭的損害賠償を求めている。"
+        },
+        {
+          "t": "p",
+          "x": "Skyhorseは12,000冊を超える書籍を持ち、訴状によればその相当部分が料理、園芸、フライタイイング、工芸、アウトドアといったテーマの実用書やハウツー本である。"
+        },
+        {
+          "t": "p",
+          "x": "報道によると、SpaceXSIの広報担当者はコメント要請にすぐには応じなかった。"
+        },
+        {
+          "t": "p",
+          "x": "今回の訴訟は、The New York Timesが同じSpaceX部門を提訴し、Grokが自社の記事数百万本で訓練されたと主張した数日後に起こされた。"
+        }
+      ]
+    },
+    "books/snowflake-arctic-books3-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Brunelleschi's DomeやMichelangelo and the Pope's Ceilingの著者Ross Kingは2026年12月10日、Snowflake Inc.を相手取り集団訴訟を起こした。同社が海賊版書籍約196,640冊を含むデータセットでArctic AIモデルを学習させたと主張している。"
+        },
+        {
+          "t": "p",
+          "x": "訴状は、Books3がRedPajamaに「丸ごと含まれていた」とし、Snowflakeが2024年4月24日に公開したArcticの開発のために「これらの作品を繰り返しダウンロードし、複製し、処理した」と主張する。Kingの著書六冊が「Books3データセットに置かれていた」とも記している。"
+        },
+        {
+          "t": "p",
+          "x": "訴因は直接的な著作権侵害の一件のみだ。法定損害賠償は1作品あたり$750から$30,000で、196,640冊すべてに当てはめると最低額だけで約$147.5 million になる。これは訴状ではなくPPC Landによる試算である。"
+        },
+        {
+          "t": "p",
+          "x": "Snowflakeに対するBooks3関連の集団訴訟はこれが二件目で、先にDarius H. JamesがMontanaで起こした訴訟は現在ディスカバリー段階にある。その訴訟でSnowflakeは、オープンウェイトのArcticモデルの学習にBooks3を使ったことを「典型的なフェアユース」だと主張した。"
+        }
+      ]
+    },
+    "books/cbc-prize-pangram-flags": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+          "cap": "2011年1月7日、Ottawaの本棚に並ぶ本。Sean Kilpatrick/The Canadian Press."
+        },
+        {
+          "t": "p",
+          "x": "今年CBC文学賞を受賞した三作のうち二作、短編小説（「A Season of Crows」）と詩（「The Hydrangea」）がAIによって書かれた疑いが持たれている。米国のAI研究者Jenna Russellが、AI検出ツールPangramでこれらを調べた。"
+        },
+        {
+          "t": "p",
+          "x": "受賞者二人はAI使用を否定しつつ、National Postの取材を断った。CBCは「厳格な二段階の審査プロセス」を擁護した。Writers' UnionのトップJohn Deganは「作品が人間によるものだと証明する責任は作家にはない」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "Russellのチームは構造と内容を分析するStoryScopeでも調べ、「A Season of Crows」は内容面でもAI-writtenと判定された。コラムニストのJack Mitchellがほかの短編小説の最終候補作をPangramにかけたところ、すべて100パーセント人間による執筆と出た。"
+        },
+        {
+          "t": "p",
+          "x": "Mitchellは、問題は審査にあると論じる。AIの文体は、2026年のCanLitの審査員が求めるものに完璧に合致しているというのだ。"
+        }
+      ]
+    },
+    "books/hasbro-scarlett-elevenreader": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "インタラクティブなオーディオブック『Clue Presents: The Hound of the Baskervilles』は、Arthur Conan Doyleのシャーロック・ホームズ物語（Sherlock-Holmes-Geschichte）とHasbroの推理ゲームClueを組み合わせたものだ。利用者は聴きながら初めてMiss Scarlettと会話できる。ElevenReaderアプリで無料で提供される。"
+        },
+        {
+          "t": "p",
+          "x": "HasbroのSixth WallがこのためにCharacterOSを提供する。このシステムは、デジタルキャラクターが自らの性格と役割から外れないようにするためのものだ。Hasbroは2026年6月、ライセンスキャラクター体験のためのAIスタジオ（KI-Studio）としてSixth Wallを立ち上げ、ElevenLabsとの提携を発表していた。"
+        },
+        {
+          "t": "p",
+          "x": "Hasbroにとっての主眼は、よく知られたブランドを玩具や従来のゲームの枠を越えてデジタルエンターテインメントへ広げることにある。Hasbroは発表の中で、このプロジェクトの売上や財務面での貢献については明らかにしなかった。"
+        },
+        {
+          "t": "p",
+          "x": "2026年第3四半期、Hasbroの売上高は前年同期比で15パーセント増え、Wizards and Digital Gaming部門は31パーセント伸びた。"
+        }
+      ]
+    },
+    "books/books-kimkeumhee-ai-illustration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+          "cap": "小説家キム・グミ。チャンビ提供"
+        },
+        {
+          "t": "p",
+          "x": "小説家キム・グミの本の出版過程で、出版社が作家の同意なく人工知能(AI)による挿絵を入れていたことが明らかになり、対立が起きている。最近はクルハンアリが「偽のAI翻訳家」を立てて出版した本が物議を醸すなど、出版界ではAIの使用をめぐる問題が相次いでいる。"
+        },
+        {
+          "t": "p",
+          "x": "問題の本は、カトリック出版社から11月中旬に刊行予定だったエッセイ集『小さな恵みたち』だ。編集の過程で、出版社は著者の同意なくAIで描いた挿絵25枚を本文に挿入した。キム氏は「抗議したところ、AIで生成した絵だと認め、本のページ数を増やすために入れたと言われた」とし、「作家として屈辱を感じ、人間への敬意がまったくないと思った」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "キム氏はカトリック出版社に契約解除を求め、契約金を返還する意向も示したが、出版社はひと月以上回答しなかったという。その後、自身が運営するペパロニ出版社から刊行を進め、『小さな恵みたち』は現在予約販売中で、刊行予定日は24日だ。"
+        },
+        {
+          "t": "p",
+          "x": "カトリック出版社は「最終確定していない本文の試案にAIを活用した挿絵が含まれ、事前に十分な説明と意思疎通がなされなかった点について謝罪した」とし、著者の契約解除の要請を受けて制作作業を中止したと明らかにした。ただし、契約解除の手続きが完了していない状況で著者が刊行を進めたとして、契約対象著作物の利用範囲、既存の契約金の返還、制作費用の精算などについて協議を求めるeメールを送った。"
+        }
+      ]
     }
   }
 }

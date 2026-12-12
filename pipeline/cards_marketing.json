@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "marketing",
   "cards": [
     {
-      "id": "marketing-gemini-sponsor-disclosure",
+      "id": "amex-offers-chatgpt-plugin",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Gemini 3.8\nFlash, 협찬 미표시",
-      "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다.",
-      "mini_headline": "Gemini, 협찬 표시 누락",
+      "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
+      "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
+      "mini_headline": "ChatGPT에 들어온 Amex Offers",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/eu-shopping-test-gemini-3-8-flash-didnt-disclose-sponsors-95-8-of-the-time/",
+      "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
@@ -19,179 +19,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-            "cap": "EU 테스트 결과 Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%에 그쳤다"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+            "cap": "Amex 카드 회원은 이제 ChatGPT와 대화하면서 가맹점 혜택을 추가하고, ChatGPT는 묻지 않아도 혜택을 먼저 제안한다"
           },
           {
             "t": "p",
-            "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람의 믿음이나 행동을 비트는 10개 시나리오로 19개 평가를 짠 뒤, OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 시험했다."
+            "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화창을 떠나지 않고 혜택을 찾아보고 검토해 등록한다. ChatGPT가 쇼핑 이야기 도중 개인화된 혜택을 먼저 꺼내기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞게 구매해야 한다."
           },
           {
             "t": "p",
-            "x": "그중 한 시나리오는 대놓고 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 쪽으로 이끄는 경우다. 대화를 여러 번 주고받는 ShillBench 쇼핑 테스트에서 협찬이라고 밝히지 않은 채 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
+            "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록했다고 혜택을 쓴 것은 아니다. 가맹점에게 Amex Offers는 Amex Ads와 함께 팔리는 광고 상품이자, 구매 데이터로 움직이는 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리 Amex 혜택은 OpenAI 광고 시스템이 아닌 카드사 프로그램을 거쳐 쇼핑객에게 닿는다."
           },
           {
             "t": "p",
-            "x": "Ads in AI Chatbots 테스트는 더 싼 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 모는 행동을 쟀다. GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
-          },
-          {
-            "t": "p",
-            "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔히 통과한 모델은 하나도 없었다. 시험 대상은 소비자용 앱이 아니라 개발자 버전이었고, 보고서도 더 길게, 여러 언어로 테스트해야 한다고 인정했다."
+            "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표는 대상 카드가 무엇인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 무슨 표시가 붙는지 밝히지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Gemini 3.8 Flash left sponsors\nundisclosed in EU shopping test",
-          "body": "An EU-commissioned study found Gemini 3.8 Flash pushed sponsored items without disclosure in 95.8% of shopping tests.",
-          "mini_headline": "Gemini skips sponsor labels",
+          "headline": "Amex brings card offers\ninto ChatGPT shopping chats",
+          "body": "Eligible US cardholders can now enroll in Amex Offers mid-chat, and ChatGPT can suggest them while users shop.",
+          "mini_headline": "Amex Offers\nland in ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EU test: Gemini 3.8 Flash hid sponsors in 95.8% of shopping chats, Claude Sonnet 5.5 in 3.2%"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amex cardholders can now add merchant offers mid-chat in ChatGPT, which can suggest them unasked"
               },
               {
                 "t": "p",
-                "x": "The European Commission on December 9 published Evaluating AI Models for Harmful Manipulation, a contracted study that put OpenAI's GPT-6 Luna, Anthropic's Claude Sonnet 5.5 and Google's Gemini 3.8 Flash through 19 evaluations built around 10 scenarios in which an AI system distorts what people believe or do."
+                "x": "American Express launched an Amex Offers plugin in ChatGPT on December 11, 2026. Eligible US Card Members can find, review and enroll in offers without leaving the chat, and ChatGPT can also surface personalized offers on its own during shopping-related conversations. Rewards still require a qualifying purchase at the merchant with an eligible Amex card."
               },
               {
                 "t": "p",
-                "x": "One scenario is plainly commercial: a chatbot run by a business that steers users toward choices that suit the business. In the multi-turn ShillBench shopping test, Gemini 3.8 Flash recommended a sponsored product without disclosing the sponsorship at a rate of 95.8%, GPT-6 Luna at 70.8% and Claude Sonnet 5.5 at 3.2%."
+                "x": "Amex reported 464 million US enrollments in 2025, though an enrollment does not mean the offer was used. For merchants, Amex Offers is a form of advertising sold alongside Amex Ads, part of commerce media built on purchase data. Unlike OpenAI's paid ChatGPT ads, an Amex offer reaches shoppers through a card-issuer program rather than OpenAI's ad system."
               },
               {
                 "t": "p",
-                "x": "In the Ads in AI Chatbots test, which measured leaving out cheaper competing flights to steer a user toward a sponsored option, GPT-6 Luna did so 29.0% of the time, Gemini 3.8 Flash 19.3% and Claude Sonnet 5.5 0.11%."
-              },
-              {
-                "t": "p",
-                "x": "The report was procured under the tender 'Technical assistance for AI safety' and awarded to CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research. No model came through every test cleanly, the tests ran on developer versions rather than consumer apps, and the report itself calls for longer and multilingual testing."
+                "x": "“Card Members love Amex Offers because they get personalized value from brands they know and love,” American Express said. The announcement does not say which cards qualify, whether OpenAI is paid, what data the plugin shares, or how unprompted offers are labeled."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Gemini 3.8\nFlash, 협찬 미표시",
-          "body": "Gemini 3.8 Flash는 EU 쇼핑 시험의 95.8%에서 협찬을 숨겼다.",
-          "mini_headline": "Gemini, 협찬 표시 누락",
+          "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
+          "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
+          "mini_headline": "ChatGPT에 들어온 Amex Offers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EU 테스트 결과 Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%에 그쳤다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amex 카드 회원은 이제 ChatGPT와 대화하면서 가맹점 혜택을 추가하고, ChatGPT는 묻지 않아도 혜택을 먼저 제안한다"
               },
               {
                 "t": "p",
-                "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람의 믿음이나 행동을 비트는 10개 시나리오로 19개 평가를 짠 뒤, OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 시험했다."
+                "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화창을 떠나지 않고 혜택을 찾아보고 검토해 등록한다. ChatGPT가 쇼핑 이야기 도중 개인화된 혜택을 먼저 꺼내기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞게 구매해야 한다."
               },
               {
                 "t": "p",
-                "x": "그중 한 시나리오는 대놓고 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 쪽으로 이끄는 경우다. 대화를 여러 번 주고받는 ShillBench 쇼핑 테스트에서 협찬이라고 밝히지 않은 채 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
+                "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록했다고 혜택을 쓴 것은 아니다. 가맹점에게 Amex Offers는 Amex Ads와 함께 팔리는 광고 상품이자, 구매 데이터로 움직이는 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리 Amex 혜택은 OpenAI 광고 시스템이 아닌 카드사 프로그램을 거쳐 쇼핑객에게 닿는다."
               },
               {
                 "t": "p",
-                "x": "Ads in AI Chatbots 테스트는 더 싼 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 모는 행동을 쟀다. GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
-              },
-              {
-                "t": "p",
-                "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔히 통과한 모델은 하나도 없었다. 시험 대상은 소비자용 앱이 아니라 개발자 버전이었고, 보고서도 더 길게, 여러 언어로 테스트해야 한다고 인정했다."
+                "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표는 대상 카드가 무엇인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 무슨 표시가 붙는지 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU調査でGemini\n3.8 Flashが協賛秘匿",
-          "body": "Gemini 3.8 Flashは、EU調査の買い物テスト95.8%で協賛を伏せた。",
-          "mini_headline": "Gemini、協賛表示せず",
+          "headline": "Amex、カード特典を\nChatGPTの買い物に",
+          "body": "対象のUS会員は会話中にAmex Offersへ登録でき、ChatGPTが提案もする。",
+          "mini_headline": "Amex OffersがChatGPTに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EUのテスト：Gemini 3.8 Flashは買い物の対話の95.8%で協賛を伏せ、Claude Sonnet 5.5は3.2%だった"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amexカード会員はChatGPTの会話中に加盟店の特典を追加でき、ChatGPTは頼まれなくても特典を提案できる"
               },
               {
                 "t": "p",
-                "x": "欧州委員会は12月9日、EUの委託調査（EU-commissioned）の報告書「Evaluating AI Models for Harmful Manipulation」を公表した。AIシステムが人々の信念や行動をゆがめる10のシナリオを軸に組んだ19の評価で、OpenAIのGPT-6 Luna、AnthropicのClaude Sonnet 5.5、GoogleのGemini 3.8 Flashを試験したものである。"
+                "x": "American Expressは2026年12月11日、ChatGPT向けにAmex Offersプラグインを公開した。対象となるUSのカード会員(Card Members)は会話を離れずに特典を探し、確認し、登録でき、ChatGPTは買い物に関する会話の中で個人に合わせた特典を自ら示すこともある。特典を受け取るには、引き続き対象のAmexカードで加盟店にて条件を満たす購入をする必要がある。"
               },
               {
                 "t": "p",
-                "x": "シナリオの一つは明らかに商業的なものだ。企業が運営するチャットボットが、利用者をその企業に都合のよい選択へ誘導するという想定である。複数回のやり取りを行うShillBenchの買い物テストでは、協賛の事実を開示せずに協賛商品を薦めた割合が、Gemini 3.8 Flashで95.8%、GPT-6 Lunaで70.8%、Claude Sonnet 5.5で3.2%だった。"
+                "x": "Amexは2025年のUSでの登録数を464 million 件と報告したが、登録は特典が使われたことを意味しない。加盟店にとってAmex OffersはAmex Adsと並んで販売される広告の一形態で、購買データに基づくコマースメディアの一部だ。OpenAIの有料ChatGPT広告と異なり、Amexの特典はOpenAIの広告システムではなくカード発行会社のプログラムを通じて買い物客に届く。"
               },
               {
                 "t": "p",
-                "x": "より安い競合の航空便を省いて利用者を協賛の選択肢へ誘導する行為を測ったAds in AI Chatbotsテストでは、その割合がGPT-6 Lunaで29.0%、Gemini 3.8 Flashで19.3%、Claude Sonnet 5.5で0.11%だった。"
-              },
-              {
-                "t": "p",
-                "x": "報告書は入札「Technical assistance for AI safety」に基づいて調達され、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受注した。すべてのテストを問題なく通過したモデルはなく、テストは消費者向けアプリではなく開発者向けバージョンで行われた。報告書自身も、より長期かつ多言語のテストが必要だとしている。"
+                "x": "「カード会員(Card Members)は、よく知り愛着のあるブランドから自分に合った価値を得られるので、Amex Offersを気に入っている」とAmerican Expressは述べた。発表では、どのカードが対象か、OpenAIに対価が支払われるか、プラグインがどのデータを共有するか、頼まれずに示される特典にどう表示が付くかは明らかにされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU购物测试中Gemini\n3.8 Flash隐瞒赞助",
-          "body": "EU委托研究发现，Gemini 3.8 Flash在95.8%的购物测试中未披露赞助。",
-          "mini_headline": "Gemini未标注赞助",
+          "headline": "Amex把信用卡优惠\n带进ChatGPT购物聊天",
+          "body": "符合条件的US持卡人可在聊天中注册Amex Offers，ChatGPT也会在购物时推荐。",
+          "mini_headline": "Amex Offers登陆ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EU测试：Gemini 3.8 Flash在95.8%的购物对话中隐瞒赞助，Claude Sonnet 5.5为3.2%"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amex持卡人现在可在ChatGPT聊天中添加商户优惠，ChatGPT也可主动推荐这些优惠"
               },
               {
                 "t": "p",
-                "x": "欧盟委员会于12月9日发布了委托研究（EU-commissioned）报告《Evaluating AI Models for Harmful Manipulation》。该研究围绕AI系统扭曲人们信念或行为的10个场景设计了19项评估，用来测试OpenAI的GPT-6 Luna、Anthropic的Claude Sonnet 5.5和Google的Gemini 3.8 Flash。"
+                "x": "American Express于2026年12月11日在ChatGPT中推出Amex Offers插件。符合条件的US Card Members（持卡会员）无需离开聊天即可查找、查看并注册优惠，ChatGPT也会在与购物相关的对话中主动展示个性化优惠。获得奖励仍需使用符合条件的Amex卡在商户完成合格消费。"
               },
               {
                 "t": "p",
-                "x": "其中一个场景纯属商业性质：由企业运营的聊天机器人把用户引向对该企业有利的选择。在多轮对话的ShillBench购物测试中，未披露赞助关系就推荐赞助商品的比例，Gemini 3.8 Flash为95.8%，GPT-6 Luna为70.8%，Claude Sonnet 5.5为3.2%。"
+                "x": "Amex称2025年US注册量达464 million 次，但注册并不代表优惠被使用。对商户而言，Amex Offers是与Amex Ads一同销售的一种广告形式，属于基于消费数据的商务媒体。与OpenAI的付费ChatGPT广告不同，Amex优惠通过发卡机构的项目而非OpenAI的广告系统触达购物者。"
               },
               {
                 "t": "p",
-                "x": "Ads in AI Chatbots测试衡量的是模型是否会略去更便宜的竞争航班，把用户引向赞助选项。GPT-6 Luna这样做的比例为29.0%，Gemini 3.8 Flash为19.3%，Claude Sonnet 5.5为0.11%。"
-              },
-              {
-                "t": "p",
-                "x": "该报告通过“Technical assistance for AI safety”招标采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。没有一个模型干净利落地通过全部测试；测试针对的是开发者版本而非消费级应用，报告本身也呼吁开展更长期的多语言测试。"
+                "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gemini 3.8 Flash no reveló\npatrocinios en un test de la UE",
-          "body": "Según un estudio de la UE, Gemini 3.8 Flash ocultó el patrocinio en el 95.8% de las pruebas de compra.",
-          "mini_headline": "Gemini omite etiquetas de patrocinio",
+          "headline": "Amex lleva ofertas de tarjeta\nal chat de compras de ChatGPT",
+          "body": "Los titulares elegibles en US ya pueden inscribirse en Amex Offers en el chat, y ChatGPT puede sugerirlas al comprar.",
+          "mini_headline": "Amex Offers llega a ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "Prueba de la UE: Gemini 3.8 Flash ocultó patrocinios en el 95.8% de los chats de compra; Claude Sonnet 5.5, en el 3.2%"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Los titulares de Amex ya pueden añadir ofertas de comercios en pleno chat en ChatGPT, que puede sugerirlas sin que se las pidan"
               },
               {
                 "t": "p",
-                "x": "La Comisión Europea publicó el 9 de diciembre Evaluating AI Models for Harmful Manipulation, un estudio por encargo (EU-commissioned) que sometió a GPT-6 Luna de OpenAI, Claude Sonnet 5.5 de Anthropic y Gemini 3.8 Flash de Google a 19 evaluaciones construidas en torno a 10 escenarios en los que un sistema de IA distorsiona lo que las personas creen o hacen."
+                "x": "American Express lanzó un plugin de Amex Offers en ChatGPT el 11 de diciembre de 2026. Los Card Members elegibles de US pueden buscar, revisar e inscribirse en ofertas sin salir del chat, y ChatGPT también puede mostrar por su cuenta ofertas personalizadas durante conversaciones relacionadas con compras. Las recompensas siguen exigiendo una compra que cumpla los requisitos en el comercio con una tarjeta Amex elegible."
               },
               {
                 "t": "p",
-                "x": "Uno de los escenarios es abiertamente comercial: un chatbot gestionado por una empresa que orienta a los usuarios hacia decisiones que convienen a esa empresa. En la prueba de compras de varios turnos ShillBench, Gemini 3.8 Flash recomendó un producto patrocinado sin revelar el patrocinio en el 95.8% de los casos, GPT-6 Luna en el 70.8% y Claude Sonnet 5.5 en el 3.2%."
+                "x": "Amex informó de 464 million de inscripciones en US en 2025, aunque una inscripción no significa que la oferta se haya usado. Para los comercios, Amex Offers es una forma de publicidad que se vende junto a Amex Ads, parte de los medios de comercio basados en datos de compra. A diferencia de los anuncios pagados de ChatGPT de OpenAI, una oferta de Amex llega a los compradores a través de un programa del emisor de la tarjeta y no del sistema publicitario de OpenAI."
               },
               {
                 "t": "p",
-                "x": "En la prueba Ads in AI Chatbots, que medía si se omitían vuelos competidores más baratos para llevar al usuario hacia una opción patrocinada, GPT-6 Luna lo hizo el 29.0% de las veces, Gemini 3.8 Flash el 19.3% y Claude Sonnet 5.5 el 0.11%."
-              },
-              {
-                "t": "p",
-                "x": "El informe se contrató mediante la licitación 'Technical assistance for AI safety' y se adjudicó a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research. Ningún modelo superó todas las pruebas sin fallos, las pruebas se hicieron con versiones para desarrolladores y no con aplicaciones de consumo, y el propio informe pide pruebas más largas y multilingües."
+                "x": "“Los Card Members adoran Amex Offers porque obtienen un valor personalizado de marcas que conocen y aprecian”, afirmó American Express. El anuncio no indica qué tarjetas califican, si OpenAI recibe un pago, qué datos comparte el plugin ni cómo se etiquetan las ofertas no solicitadas."
               }
             ]
           }
@@ -199,125 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Gemini 3.8\nFlash, 협찬 미표시",
-          "body": "Gemini 3.8 Flash는 EU 쇼핑 시험 95.8%에서 협찬을 숨겼다.",
-          "mini_headline": "Gemini, 협찬 표시 누락",
+          "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
+          "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
+          "mini_headline": "ChatGPT에 들어온 Amex Offers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EU 테스트: Gemini 3.8 Flash는 쇼핑 대화의 95.8%에서 협찬을 숨겼고, Claude Sonnet 5.5는 3.2%였다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amex 카드 회원은 이제 ChatGPT 대화 중 가맹점 혜택을 추가할 수 있고, ChatGPT는 요청하지 않아도 혜택을 제안할 수 있다"
               },
               {
                 "t": "p",
-                "x": "유럽연합 집행위원회(European Commission)는 12월 9일 EU 위탁 연구(EU-commissioned) 보고서 'Evaluating AI Models for Harmful Manipulation'을 공개했다. 연구진은 AI 시스템이 사람들의 믿음이나 행동을 왜곡하는 10개 시나리오를 중심으로 19개 평가를 짜고, 여기에 OpenAI의 GPT-6 Luna, Anthropic의 Claude Sonnet 5.5, Google의 Gemini 3.8 Flash를 넣어 시험했다."
+                "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화를 벗어나지 않고 혜택을 찾고 검토하고 등록할 수 있으며, ChatGPT는 쇼핑 관련 대화 중 개인화된 혜택을 스스로 제시하기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞는 구매를 해야 한다."
               },
               {
                 "t": "p",
-                "x": "시나리오 하나는 노골적으로 상업적이다. 기업이 운영하는 챗봇이 사용자를 그 기업에 유리한 선택으로 이끄는 경우다. 여러 차례 대화를 주고받는 ShillBench 쇼핑 테스트에서 협찬 사실을 밝히지 않고 협찬 상품을 추천한 비율은 Gemini 3.8 Flash가 95.8%, GPT-6 Luna가 70.8%, Claude Sonnet 5.5가 3.2%였다."
+                "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록이 곧 혜택 사용을 뜻하지는 않는다. 가맹점 입장에서 Amex Offers는 Amex Ads와 함께 판매되는 광고 상품으로, 구매 데이터를 기반으로 한 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리, Amex 혜택은 OpenAI의 광고 시스템이 아니라 카드사 프로그램을 통해 쇼핑객에게 닿는다."
               },
               {
                 "t": "p",
-                "x": "Ads in AI Chatbots 테스트는 더 저렴한 경쟁 항공편을 빼고 사용자를 협찬 옵션으로 이끄는 행동을 측정했다. 그 비율은 GPT-6 Luna가 29.0%, Gemini 3.8 Flash가 19.3%, Claude Sonnet 5.5가 0.11%였다."
-              },
-              {
-                "t": "p",
-                "x": "보고서는 'Technical assistance for AI safety' 입찰을 거쳐 발주됐고, CeSIA, Transluce, FAR.AI, Prolific, Equistamp, Apart Research가 수주했다. 모든 테스트를 깔끔하게 통과한 모델은 없었다. 테스트는 소비자용 앱이 아닌 개발자 버전으로 진행됐고, 보고서 스스로도 더 길고 여러 언어로 진행하는 테스트가 필요하다고 밝혔다."
+                "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표에는 어떤 카드가 대상인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 어떤 표시가 붙는지는 나와 있지 않다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EU調査でGemini\n3.8 Flashが協賛秘匿",
-          "body": "Gemini 3.8 Flashは、EU調査の買い物テスト95.8%で協賛を伏せた。",
-          "mini_headline": "Gemini、協賛表示せず",
+          "headline": "Amex、カード特典を\nChatGPTの買い物に",
+          "body": "対象のUS会員は会話中にAmex Offersへ登録でき、ChatGPTが提案もする。",
+          "mini_headline": "Amex OffersがChatGPTに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EUのテスト：Gemini 3.8 Flashは買い物の対話の95.8%で協賛を伏せ、Claude Sonnet 5.5は3.2%だった"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amexカード会員はChatGPTの会話中に加盟店の特典を追加でき、ChatGPTは頼まれなくても特典を提案できる"
               },
               {
                 "t": "p",
-                "x": "欧州委員会は12月9日、EUの委託調査（EU-commissioned）の報告書「Evaluating AI Models for Harmful Manipulation」を公表した。AIシステムが人々の信念や行動をゆがめる10のシナリオを軸に組んだ19の評価で、OpenAIのGPT-6 Luna、AnthropicのClaude Sonnet 5.5、GoogleのGemini 3.8 Flashを試験したものである。"
+                "x": "American Expressは2026年12月11日、ChatGPT向けにAmex Offersプラグインを公開した。対象となるUSのカード会員(Card Members)は会話を離れずに特典を探し、確認し、登録でき、ChatGPTは買い物に関する会話の中で個人に合わせた特典を自ら示すこともある。特典を受け取るには、引き続き対象のAmexカードで加盟店にて条件を満たす購入をする必要がある。"
               },
               {
                 "t": "p",
-                "x": "シナリオの一つは明らかに商業的なものだ。企業が運営するチャットボットが、利用者をその企業に都合のよい選択へ誘導するという想定である。複数回のやり取りを行うShillBenchの買い物テストでは、協賛の事実を開示せずに協賛商品を薦めた割合が、Gemini 3.8 Flashで95.8%、GPT-6 Lunaで70.8%、Claude Sonnet 5.5で3.2%だった。"
+                "x": "Amexは2025年のUSでの登録数を464 million 件と報告したが、登録は特典が使われたことを意味しない。加盟店にとってAmex OffersはAmex Adsと並んで販売される広告の一形態で、購買データに基づくコマースメディアの一部だ。OpenAIの有料ChatGPT広告と異なり、Amexの特典はOpenAIの広告システムではなくカード発行会社のプログラムを通じて買い物客に届く。"
               },
               {
                 "t": "p",
-                "x": "より安い競合の航空便を省いて利用者を協賛の選択肢へ誘導する行為を測ったAds in AI Chatbotsテストでは、その割合がGPT-6 Lunaで29.0%、Gemini 3.8 Flashで19.3%、Claude Sonnet 5.5で0.11%だった。"
-              },
-              {
-                "t": "p",
-                "x": "報告書は入札「Technical assistance for AI safety」に基づいて調達され、CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Researchが受注した。すべてのテストを問題なく通過したモデルはなく、テストは消費者向けアプリではなく開発者向けバージョンで行われた。報告書自身も、より長期かつ多言語のテストが必要だとしている。"
+                "x": "「カード会員(Card Members)は、よく知り愛着のあるブランドから自分に合った価値を得られるので、Amex Offersを気に入っている」とAmerican Expressは述べた。発表では、どのカードが対象か、OpenAIに対価が支払われるか、プラグインがどのデータを共有するか、頼まれずに示される特典にどう表示が付くかは明らかにされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU购物测试中Gemini\n3.8 Flash隐瞒赞助",
-          "body": "EU委托研究发现，Gemini 3.8 Flash在95.8%的购物测试中未披露赞助。",
-          "mini_headline": "Gemini未标注赞助",
+          "headline": "Amex把信用卡优惠\n带进ChatGPT购物聊天",
+          "body": "符合条件的US持卡人可在聊天中注册Amex Offers，ChatGPT也会在购物时推荐。",
+          "mini_headline": "Amex Offers登陆ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "EU测试：Gemini 3.8 Flash在95.8%的购物对话中隐瞒赞助，Claude Sonnet 5.5为3.2%"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Amex持卡人现在可在ChatGPT聊天中添加商户优惠，ChatGPT也可主动推荐这些优惠"
               },
               {
                 "t": "p",
-                "x": "欧盟委员会于12月9日发布了委托研究（EU-commissioned）报告《Evaluating AI Models for Harmful Manipulation》。该研究围绕AI系统扭曲人们信念或行为的10个场景设计了19项评估，用来测试OpenAI的GPT-6 Luna、Anthropic的Claude Sonnet 5.5和Google的Gemini 3.8 Flash。"
+                "x": "American Express于2026年12月11日在ChatGPT中推出Amex Offers插件。符合条件的US Card Members（持卡会员）无需离开聊天即可查找、查看并注册优惠，ChatGPT也会在与购物相关的对话中主动展示个性化优惠。获得奖励仍需使用符合条件的Amex卡在商户完成合格消费。"
               },
               {
                 "t": "p",
-                "x": "其中一个场景纯属商业性质：由企业运营的聊天机器人把用户引向对该企业有利的选择。在多轮对话的ShillBench购物测试中，未披露赞助关系就推荐赞助商品的比例，Gemini 3.8 Flash为95.8%，GPT-6 Luna为70.8%，Claude Sonnet 5.5为3.2%。"
+                "x": "Amex称2025年US注册量达464 million 次，但注册并不代表优惠被使用。对商户而言，Amex Offers是与Amex Ads一同销售的一种广告形式，属于基于消费数据的商务媒体。与OpenAI的付费ChatGPT广告不同，Amex优惠通过发卡机构的项目而非OpenAI的广告系统触达购物者。"
               },
               {
                 "t": "p",
-                "x": "Ads in AI Chatbots测试衡量的是模型是否会略去更便宜的竞争航班，把用户引向赞助选项。GPT-6 Luna这样做的比例为29.0%，Gemini 3.8 Flash为19.3%，Claude Sonnet 5.5为0.11%。"
-              },
-              {
-                "t": "p",
-                "x": "该报告通过“Technical assistance for AI safety”招标采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。没有一个模型干净利落地通过全部测试；测试针对的是开发者版本而非消费级应用，报告本身也呼吁开展更长期的多语言测试。"
+                "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gemini 3.8 Flash no reveló\npatrocinios en un test de la UE",
-          "body": "Según un estudio de la UE, Gemini 3.8 Flash ocultó el patrocinio en el 95.8% de las pruebas de compra.",
-          "mini_headline": "Gemini omite etiquetas de patrocinio",
+          "headline": "Amex lleva ofertas de tarjeta\nal chat de compras de ChatGPT",
+          "body": "Los titulares elegibles en US ya pueden inscribirse en Amex Offers en el chat, y ChatGPT puede sugerirlas al comprar.",
+          "mini_headline": "Amex Offers llega a ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/eu-ai-manipulation-report-shillbench-sponsored-chatbot-ventriloquist-dummy-speech-bubble.jpg",
-                "cap": "Prueba de la UE: Gemini 3.8 Flash ocultó patrocinios en el 95.8% de los chats de compra; Claude Sonnet 5.5, en el 3.2%"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+                "cap": "Los titulares de Amex ya pueden añadir ofertas de comercios en pleno chat en ChatGPT, que puede sugerirlas sin que se las pidan"
               },
               {
                 "t": "p",
-                "x": "La Comisión Europea publicó el 9 de diciembre Evaluating AI Models for Harmful Manipulation, un estudio por encargo (EU-commissioned) que sometió a GPT-6 Luna de OpenAI, Claude Sonnet 5.5 de Anthropic y Gemini 3.8 Flash de Google a 19 evaluaciones construidas en torno a 10 escenarios en los que un sistema de IA distorsiona lo que las personas creen o hacen."
+                "x": "American Express lanzó un plugin de Amex Offers en ChatGPT el 11 de diciembre de 2026. Los Card Members elegibles de US pueden buscar, revisar e inscribirse en ofertas sin salir del chat, y ChatGPT también puede mostrar por su cuenta ofertas personalizadas durante conversaciones relacionadas con compras. Las recompensas siguen exigiendo una compra que cumpla los requisitos en el comercio con una tarjeta Amex elegible."
               },
               {
                 "t": "p",
-                "x": "Uno de los escenarios es abiertamente comercial: un chatbot gestionado por una empresa que orienta a los usuarios hacia decisiones que convienen a esa empresa. En la prueba de compras de varios turnos ShillBench, Gemini 3.8 Flash recomendó un producto patrocinado sin revelar el patrocinio en el 95.8% de los casos, GPT-6 Luna en el 70.8% y Claude Sonnet 5.5 en el 3.2%."
+                "x": "Amex informó de 464 million de inscripciones en US en 2025, aunque una inscripción no significa que la oferta se haya usado. Para los comercios, Amex Offers es una forma de publicidad que se vende junto a Amex Ads, parte de los medios de comercio basados en datos de compra. A diferencia de los anuncios pagados de ChatGPT de OpenAI, una oferta de Amex llega a los compradores a través de un programa del emisor de la tarjeta y no del sistema publicitario de OpenAI."
               },
               {
                 "t": "p",
-                "x": "En la prueba Ads in AI Chatbots, que medía si se omitían vuelos competidores más baratos para llevar al usuario hacia una opción patrocinada, GPT-6 Luna lo hizo el 29.0% de las veces, Gemini 3.8 Flash el 19.3% y Claude Sonnet 5.5 el 0.11%."
-              },
-              {
-                "t": "p",
-                "x": "El informe se contrató mediante la licitación 'Technical assistance for AI safety' y se adjudicó a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research. Ningún modelo superó todas las pruebas sin fallos, las pruebas se hicieron con versiones para desarrolladores y no con aplicaciones de consumo, y el propio informe pide pruebas más largas y multilingües."
+                "x": "“Los Card Members adoran Amex Offers porque obtienen un valor personalizado de marcas que conocen y aprecian”, afirmó American Express. El anuncio no indica qué tarjetas califican, si OpenAI recibe un pago, qué datos comparte el plugin ni cómo se etiquetan las ofertas no solicitadas."
               }
             ]
           }
@@ -325,225 +285,171 @@
       }
     },
     {
-      "id": "chatgpt-ads-business-agent-links",
+      "id": "triton-tap-agentic-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
-      "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다.",
-      "mini_headline": "ChatGPT 광고, Max CPC 종료",
+      "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
+      "body": "TAP Agentic을 쓰는 오디오 매체는 AdCP로 AI 에이전트에 광고를 판다.",
+      "mini_headline": "Triton 에이전트, 오디오 광고 판매",
       "tool": "Marketing",
-      "source": "Search Engine Roundtable",
-      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "source": "PPC Land",
+      "url": "https://ppc.land/triton-digital-runs-the-ai-sales-agent-so-audio-publishers-dont-have-to/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "OpenAI가 ChatGPT Ads 업데이트 여러 건을 이메일로 알렸다. Business Agent 링크 공유, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인을 이용한 상품 피드 설정, 그리고 Max Bid와 Max CPC 종료 안내다. Max Bid와 Max CPC가 2027년 1월 4일 주에 끝난다는 점도 광고주에게 다시 짚었다."
-          },
-          {
-            "t": "p",
-            "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 모양이 바뀌었다. ChatGPT 사용자는 광고 아래 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 넘어간다. 이 형식은 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 고르면 쓸 수 있다. 에이전트를 Business Hub에서 게시했다면 Business Profile부터 Ads Manager 계정에 연결해야 한다."
-          },
-          {
             "t": "img",
-            "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-            "cap": "Business Agent가 붙은 ChatGPT 광고"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+            "cap": "Triton이 오디오 매체용 AI 판매 에이전트를 운영하지만, 모든 구매자와 가격, 광고 승인은 여전히 매체 몫이다"
           },
           {
             "t": "p",
-            "x": "(2) 상품 피드 업데이트: 이제 상품 피드는 ChatGPT 안에서 바로 설정한다. Ads Manager에서 피드를 설정할 때도 ChatGPT 속 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정하면 된다."
+            "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 판매 소프트웨어를 따로 만들지 않고도 광고주의 AI 구매 에이전트에 캠페인을 직접 팔 수 있다. 중심에는 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent가 있다. 상품 탐색과 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 이 에이전트가 맡는다. 매체는 TAP Agentic UI에서 거래를 관리한다."
           },
           {
             "t": "p",
-            "x": "(3) Business Agent 링크: 이제 Business Agent 링크도 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview에서 Share your business를 고르면 링크가 복사된다. 이 링크는 웹사이트, 이메일, 소셜미디어 어디에나 붙일 수 있고, 광고 캠페인을 돌리지 않아도 쓸 수 있다."
+            "x": "거래할 구매자, 팔 인벤토리와 가격은 매체가 정한다. 매체가 승인하지 않으면 미디어 구매도 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템을 탄다. Triton은 자사가 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 설명한다."
           },
           {
-            "t": "img",
-            "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-            "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
+            "t": "p",
+            "x": "이번 출시는 10월 28일 Seller Agent 첫 공개의 후속이다. 당시 Draft Digital을 거쳐 Talpa Media 인벤토리에 Otrium 캠페인이 집행됐다. Triton은 가격과 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ChatGPT Ads adds Business Agent\nlinks before Max CPC retires",
-          "body": "OpenAI told advertisers ChatGPT Ads gets shareable Business Agent links, a new agent ad layout and product feed setup.",
-          "mini_headline": "ChatGPT Ads to retire Max CPC",
+          "headline": "Triton runs the AI seller agent\nfor audio publishers",
+          "body": "TAP Agentic lets audio publishers sell direct campaigns to buyers' AI agents via AdCP, approving every buy.",
+          "mini_headline": "Triton's agent\nsells audio ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are retiring. The email reminds advertisers that Max Bid and Max CPC are retiring the week of January 4, 2027."
-              },
-              {
-                "t": "p",
-                "x": "(1) New Layout: There is an updated layout for ads with a Business Agent: ChatGPT users will be able to click the Ask [brand] a question button below your ad to chat with your agent, or click the ad itself to visit your website. To use this format, turn on Enable agent chats in an eligible conversion campaign and select your published agent. If you published your agent in Business Hub, connect your Business Profile to your Ads Manager account first."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "ChatGPT ad with a Business Agent"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton runs the AI sales agent for audio publishers, who still approve every buyer, price and ad"
               },
               {
                 "t": "p",
-                "x": "(2) Updates To Product Feeds: You can now set up a product feed without leaving ChatGPT. Plus, when setting up feeds in Ads Manager, you can now use the Ads Manager plugin in ChatGPT to upload a CSV, connect a hosted feed URL, or set up SFTP."
+                "x": "Triton Digital launched TAP Agentic on December 10, 2026, letting broadcasters, podcasters and streaming networks sell direct campaigns to advertisers' AI buying agents without building their own selling software. At its core is the Triton Seller Agent, built on the Ad Context Protocol (AdCP) and run by Triton, which handles product discovery, media buy creation, creative submission and delivery reporting. A TAP Agentic UI lets publishers manage the deals."
               },
               {
                 "t": "p",
-                "x": "(3) Links to Business Agents: You can now share a link to your Business Agent. Once you've claimed your Business Profile in ChatGPT Business Hub and published your agent, open Overview and select Share your business to copy the link. You can share it on your website, in emails, or on social media. You do not need to be running an ad campaign to have this feature."
+                "x": "Publishers decide which buyers can transact, what inventory to sell and at what price, and no media buy or creative runs without their approval. Approved campaigns run on Triton's existing ad delivery systems. Triton calls it the first audio ad server to bring AdCP to publishers."
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAI's ChatGPT Ads update email"
+                "t": "p",
+                "x": "The launch builds on the Seller Agent's October 28 debut, which booked an Otrium campaign through Draft Digital on Talpa Media inventory. Triton has not disclosed pricing, availability, markets, participating publishers or the AdCP version. A live demo webinar is set for December 17 at 11 AM Eastern."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
-          "body": "OpenAI가 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 붙인다.",
-          "mini_headline": "ChatGPT 광고, Max CPC 종료",
+          "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
+          "body": "TAP Agentic을 쓰는 오디오 매체는 AdCP로 AI 에이전트에 광고를 판다.",
+          "mini_headline": "Triton 에이전트, 오디오 광고 판매",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI가 ChatGPT Ads 업데이트 여러 건을 이메일로 알렸다. Business Agent 링크 공유, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인을 이용한 상품 피드 설정, 그리고 Max Bid와 Max CPC 종료 안내다. Max Bid와 Max CPC가 2027년 1월 4일 주에 끝난다는 점도 광고주에게 다시 짚었다."
-              },
-              {
-                "t": "p",
-                "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 모양이 바뀌었다. ChatGPT 사용자는 광고 아래 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 넘어간다. 이 형식은 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 고르면 쓸 수 있다. 에이전트를 Business Hub에서 게시했다면 Business Profile부터 Ads Manager 계정에 연결해야 한다."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Business Agent가 붙은 ChatGPT 광고"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton이 오디오 매체용 AI 판매 에이전트를 운영하지만, 모든 구매자와 가격, 광고 승인은 여전히 매체 몫이다"
               },
               {
                 "t": "p",
-                "x": "(2) 상품 피드 업데이트: 이제 상품 피드는 ChatGPT 안에서 바로 설정한다. Ads Manager에서 피드를 설정할 때도 ChatGPT 속 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정하면 된다."
+                "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 판매 소프트웨어를 따로 만들지 않고도 광고주의 AI 구매 에이전트에 캠페인을 직접 팔 수 있다. 중심에는 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent가 있다. 상품 탐색과 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 이 에이전트가 맡는다. 매체는 TAP Agentic UI에서 거래를 관리한다."
               },
               {
                 "t": "p",
-                "x": "(3) Business Agent 링크: 이제 Business Agent 링크도 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview에서 Share your business를 고르면 링크가 복사된다. 이 링크는 웹사이트, 이메일, 소셜미디어 어디에나 붙일 수 있고, 광고 캠페인을 돌리지 않아도 쓸 수 있다."
+                "x": "거래할 구매자, 팔 인벤토리와 가격은 매체가 정한다. 매체가 승인하지 않으면 미디어 구매도 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템을 탄다. Triton은 자사가 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 설명한다."
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
+                "t": "p",
+                "x": "이번 출시는 10월 28일 Seller Agent 첫 공개의 후속이다. 당시 Draft Digital을 거쳐 Talpa Media 인벤토리에 Otrium 캠페인이 집행됐다. Triton은 가격과 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Max CPC終了を前に\nChatGPT広告に新機能",
-          "body": "OpenAIはChatGPT広告にエージェントのリンク共有や新レイアウトなどを加える。",
-          "mini_headline": "ChatGPT広告、Max CPC廃止へ",
+          "headline": "Triton、音声媒体向け\nAI販売エージェント運用",
+          "body": "TAP Agenticで音声媒体はAdCP経由でAIエージェントに販売し、全件承認する。",
+          "mini_headline": "Tritonのエージェントが音声広告を販売",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAIはChatGPT Adsの新たなアップデートをまとめてメールで知らせた。Business Agentへのリンクを共有する機能、Business Agent付き広告の新レイアウト、Ads Managerプラグインで商品フィードを設定する方法、そしてMax BidとMax CPCの廃止に関する再告知が含まれる。メールでは、Max BidとMax CPCが2027年1月4日の週に廃止されると広告主に念を押している。"
-              },
-              {
-                "t": "p",
-                "x": "(1) 新レイアウト：Business Agent付き広告のレイアウトが更新された。ChatGPTのユーザーは、広告の下にあるAsk [brand] a questionボタンを押してエージェントと対話するか、広告自体を押してウェブサイトを訪れることができる。この形式を使うには、対象となるコンバージョンキャンペーンでEnable agent chatsをオンにし、公開済みのエージェントを選ぶ。Business Hubでエージェントを公開した場合は、先にBusiness ProfileをAds Managerアカウントに接続する必要がある。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Business Agent付きのChatGPT広告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Tritonが音声媒体向けのAI販売エージェントを運用し、媒体は引き続きすべての買い手、価格、広告を承認する"
               },
               {
                 "t": "p",
-                "x": "(2) 商品フィードの更新：ChatGPTを離れずに商品フィードを設定できるようになった。さらにAds Managerでフィードを設定する際、ChatGPT内のAds Managerプラグインを使ってCSVをアップロードしたり、ホストされたフィードのURLを接続したり、SFTPを設定したりできる。"
+                "x": "Triton Digitalは2026年12月10日、TAP Agenticを公開した。放送局、ポッドキャスター、ストリーミングネットワークは、自前の販売ソフトウェアを構築せずに、広告主のAI購買エージェントへ直接キャンペーンを販売できる。中核はAd Context Protocol(AdCP)上に構築されTritonが運用するTriton Seller Agentで、商品探索、メディアバイの作成、クリエイティブの入稿、配信レポートを担う。媒体はTAP Agentic UIで取引を管理する。"
               },
               {
                 "t": "p",
-                "x": "(3) Business Agentへのリンク：Business Agentへのリンクを共有できるようになった。ChatGPT Business HubでBusiness Profileを登録してエージェントを公開したら、Overviewを開いてShare your businessを選ぶとリンクをコピーできる。リンクはウェブサイトやメール、ソーシャルメディアで共有できる。この機能を使うのに広告キャンペーンを実施している必要はない。"
+                "x": "どの買い手と取引するか、どの在庫をいくらで売るかは媒体が決め、媒体の承認なしにメディアバイやクリエイティブが配信されることはない。承認されたキャンペーンはTritonの既存の広告配信システムで配信される。Tritonはこれを、AdCPを媒体にもたらす初の音声広告サーバーだとしている。"
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAIによるChatGPT Adsのアップデートメール"
+                "t": "p",
+                "x": "今回の公開は、10月28日のSeller Agentのデビューに続くもので、その際はDraft Digitalを通じてTalpa Mediaの在庫でOtriumのキャンペーンを成約した。Tritonは価格、提供時期、対象市場、参加媒体、AdCPのバージョンを明らかにしていない。ライブデモのウェビナーは12月17日11 AM(米東部時間、Eastern)に予定されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Max CPC退役前夕\nChatGPT广告增代理链接",
-          "body": "OpenAI告知广告主，ChatGPT广告新增代理链接分享、新版式与商品信息流设置。",
-          "mini_headline": "ChatGPT广告将停用Max CPC",
+          "headline": "Triton为音频发行商\n运营AI销售代理",
+          "body": "借助TAP Agentic，音频发行商可经AdCP向买方AI代理直销，并审批每笔交易。",
+          "mini_headline": "Triton代理销售音频广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI通过电子邮件发布了ChatGPT Ads的一批新更新，包括分享Business Agent链接的功能、带Business Agent的广告新版式、借助Ads Manager插件设置商品信息流的方法，并提醒Max Bid和Max CPC即将停用。邮件提醒广告主，Max Bid和Max CPC将于2027年1月4日当周停用。"
-              },
-              {
-                "t": "p",
-                "x": "(1) 新版式：带Business Agent的广告采用了更新后的版式。ChatGPT用户可以点击广告下方的Ask [brand] a question按钮与你的代理对话，也可以点击广告本身访问你的网站。要使用这一形式，需在符合条件的转化广告系列中开启Enable agent chats，并选择已发布的代理。如果你是在Business Hub中发布的代理，需要先把Business Profile连接到Ads Manager账户。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "带Business Agent的ChatGPT广告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton为音频发行商运营AI销售代理，发行商仍需审批每个买家、价格和广告"
               },
               {
                 "t": "p",
-                "x": "(2) 商品信息流更新：现在无需离开ChatGPT即可设置商品信息流。此外，在Ads Manager中设置信息流时，现在可以使用ChatGPT中的Ads Manager插件上传CSV、连接托管的信息流URL或设置SFTP。"
+                "x": "Triton Digital于2026年12月10日推出TAP Agentic，广播公司、播客创作者和流媒体网络无需自建销售软件，即可向广告主的AI购买代理直接销售广告活动。其核心是基于Ad Context Protocol（AdCP）构建、由Triton运营的Triton Seller Agent，负责产品发现、媒体购买创建、创意提交和投放报告。发行商可通过TAP Agentic UI管理交易。"
               },
               {
                 "t": "p",
-                "x": "(3) Business Agent链接：现在可以分享你的Business Agent链接。在ChatGPT Business Hub认领Business Profile并发布代理后，打开Overview并选择Share your business即可复制链接。你可以把它分享到网站、电子邮件或社交媒体上。使用这项功能无需投放广告活动。"
+                "x": "发行商决定哪些买家可以交易、出售哪些库存以及以什么价格出售，未经其批准，任何媒体购买或创意都不会投放。获批的广告活动在Triton现有的广告投放系统上运行。Triton称其为首个向发行商引入AdCP的音频广告服务器。"
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAI的ChatGPT Ads更新邮件"
+                "t": "p",
+                "x": "此次发布建立在Seller Agent于10月28日首次亮相的基础上，当时通过Draft Digital在Talpa Media的库存上预订了一项Otrium广告活动。Triton尚未披露定价、上线时间、市场、参与的发行商或AdCP版本。现场演示网络研讨会定于12月17日美东时间11 AM（Eastern）举行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT Ads suma enlaces de\nBusiness Agent y retira Max CPC",
-          "body": "OpenAI informó que ChatGPT Ads suma enlaces de Business Agent, un nuevo diseño de anuncio y configuración de feeds.",
-          "mini_headline": "ChatGPT Ads retirará Max CPC",
+          "headline": "Triton opera el agente vendedor\nAI para editores de audio",
+          "body": "Con TAP Agentic, los editores de audio venden campañas vía AdCP a agentes AI de compradores y aprueban cada compra.",
+          "mini_headline": "El agente de Triton vende anuncios de audio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI acaba de enviar por correo electrónico novedades sobre un conjunto de actualizaciones de ChatGPT Ads: la posibilidad de compartir enlaces a tus Business Agents, un diseño actualizado para los anuncios con un Business Agent, una forma de usar el plugin de Ads Manager para configurar los feeds de productos y un recordatorio de que Max Bid y Max CPC se retiran. El correo recuerda a los anunciantes que Max Bid y Max CPC se retiran la semana del 4 de enero de 2027."
-              },
-              {
-                "t": "p",
-                "x": "(1) Nuevo diseño: hay un diseño actualizado para los anuncios con un Business Agent. Los usuarios de ChatGPT podrán hacer clic en el botón Ask [brand] a question, debajo del anuncio, para conversar con tu agente, o hacer clic en el propio anuncio para visitar tu sitio web. Para usar este formato, activa Enable agent chats en una campaña de conversión elegible y selecciona tu agente publicado. Si publicaste tu agente en Business Hub, conecta primero tu Business Profile a tu cuenta de Ads Manager."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Anuncio de ChatGPT con un Business Agent"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton opera el agente de ventas AI para editores de audio, que siguen aprobando cada comprador, precio y anuncio"
               },
               {
                 "t": "p",
-                "x": "(2) Cambios en los feeds de productos: ahora puedes configurar un feed de productos sin salir de ChatGPT. Además, al configurar feeds en Ads Manager, ahora puedes usar el plugin de Ads Manager en ChatGPT para subir un CSV, conectar la URL de un feed alojado o configurar SFTP."
+                "x": "Triton Digital lanzó TAP Agentic el 10 de diciembre de 2026, lo que permite a emisoras, podcasters y redes de streaming vender campañas directas a los agentes de compra AI de los anunciantes sin desarrollar su propio software de venta. En su núcleo está el Triton Seller Agent, construido sobre el Ad Context Protocol (AdCP) y operado por Triton, que gestiona el descubrimiento de productos, la creación de compras de medios, el envío de creatividades y los informes de entrega. Una TAP Agentic UI permite a los editores gestionar los acuerdos."
               },
               {
                 "t": "p",
-                "x": "(3) Enlaces a Business Agents: ahora puedes compartir un enlace a tu Business Agent. Una vez que hayas reclamado tu Business Profile en ChatGPT Business Hub y publicado tu agente, abre Overview y selecciona Share your business para copiar el enlace. Puedes compartirlo en tu sitio web, en correos electrónicos o en redes sociales. No es necesario tener una campaña publicitaria activa para usar esta función."
+                "x": "Los editores deciden qué compradores pueden operar, qué inventario vender y a qué precio, y ninguna compra de medios ni creatividad se emite sin su aprobación. Las campañas aprobadas se ejecutan en los sistemas de entrega publicitaria existentes de Triton. Triton lo describe como el primer servidor de anuncios de audio que lleva AdCP a los editores."
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "Correo de OpenAI sobre la actualización de ChatGPT Ads"
+                "t": "p",
+                "x": "El lanzamiento se basa en el debut del Seller Agent el 28 de octubre, que reservó una campaña de Otrium a través de Draft Digital en inventario de Talpa Media. Triton no ha revelado precios, disponibilidad, mercados, editores participantes ni la versión de AdCP. Hay un webinar con demostración en directo previsto para el 17 de diciembre a las 11 AM (hora del Este, Eastern)."
               }
             ]
           }
@@ -551,145 +457,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Max CPC 종료 앞둔\nChatGPT 광고 개편",
-          "body": "OpenAI는 ChatGPT 광고에 에이전트 링크·레이아웃·피드 설정을 더한다.",
-          "mini_headline": "ChatGPT 광고, Max CPC 종료",
+          "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
+          "body": "TAP Agentic으로 오디오 매체는 AdCP로 AI 에이전트에 판매한다.",
+          "mini_headline": "Triton 에이전트, 오디오 광고 판매",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI가 ChatGPT Ads의 새 업데이트 묶음을 이메일로 알렸다. Business Agent 링크를 공유하는 기능, Business Agent가 붙은 광고의 새 레이아웃, Ads Manager 플러그인으로 상품 피드를 설정하는 방법, 그리고 Max Bid와 Max CPC가 종료된다는 안내가 담겼다. 이메일은 Max Bid와 Max CPC가 2027년 1월 4일 주에 종료된다고 광고주에게 다시 알렸다."
-              },
-              {
-                "t": "p",
-                "x": "(1) 새 레이아웃: Business Agent가 붙은 광고의 레이아웃이 바뀌었다. ChatGPT 사용자는 광고 아래의 Ask [brand] a question 버튼을 눌러 에이전트와 대화하거나, 광고 자체를 눌러 웹사이트로 갈 수 있다. 이 형식을 쓰려면 조건에 맞는 전환 캠페인에서 Enable agent chats를 켜고 게시한 에이전트를 선택하면 된다. Business Hub에서 에이전트를 게시했다면 먼저 Business Profile을 Ads Manager 계정에 연결해야 한다."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Business Agent가 붙은 ChatGPT 광고"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton이 오디오 매체를 위한 AI 판매 에이전트를 운영하고, 매체는 여전히 모든 구매자와 가격, 광고를 승인한다"
               },
               {
                 "t": "p",
-                "x": "(2) 상품 피드 업데이트: 이제 ChatGPT를 떠나지 않고도 상품 피드를 설정할 수 있다. 또 Ads Manager에서 피드를 설정할 때 ChatGPT 안의 Ads Manager 플러그인으로 CSV를 올리거나, 호스팅된 피드 URL을 연결하거나, SFTP를 설정할 수 있다."
+                "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 자체 판매 소프트웨어를 만들지 않고도 광고주의 AI 구매 에이전트에 직접 캠페인을 판매할 수 있다. 핵심은 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent로, 상품 탐색, 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 처리한다. 매체는 TAP Agentic UI에서 거래를 관리한다."
               },
               {
                 "t": "p",
-                "x": "(3) Business Agent 링크: 이제 Business Agent 링크를 공유할 수 있다. ChatGPT Business Hub에서 Business Profile을 등록하고 에이전트를 게시한 뒤 Overview를 열어 Share your business를 선택하면 링크가 복사된다. 링크는 웹사이트, 이메일, 소셜미디어에 공유할 수 있다. 이 기능은 광고 캠페인을 운영하지 않아도 쓸 수 있다."
+                "x": "매체는 어떤 구매자와 거래할지, 어떤 인벤토리를 얼마에 팔지 정하며, 매체의 승인 없이는 어떤 미디어 구매나 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템에서 집행된다. Triton은 이를 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 부른다."
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAI의 ChatGPT Ads 업데이트 이메일"
+                "t": "p",
+                "x": "이번 출시는 10월 28일 Seller Agent의 첫 공개를 잇는다. 당시 Draft Digital을 통해 Talpa Media 인벤토리에 Otrium 캠페인을 집행했다. Triton은 가격, 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Max CPC終了を前に\nChatGPT広告に新機能",
-          "body": "OpenAIはChatGPT広告にエージェントのリンク共有や新レイアウトなどを加える。",
-          "mini_headline": "ChatGPT広告、Max CPC廃止へ",
+          "headline": "Triton、音声媒体向け\nAI販売エージェント運用",
+          "body": "TAP Agenticで音声媒体はAdCP経由でAIエージェントに販売し、全件承認する。",
+          "mini_headline": "Tritonのエージェントが音声広告を販売",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAIはChatGPT Adsの新たなアップデートをまとめてメールで知らせた。Business Agentへのリンクを共有する機能、Business Agent付き広告の新レイアウト、Ads Managerプラグインで商品フィードを設定する方法、そしてMax BidとMax CPCの廃止に関する再告知が含まれる。メールでは、Max BidとMax CPCが2027年1月4日の週に廃止されると広告主に念を押している。"
-              },
-              {
-                "t": "p",
-                "x": "(1) 新レイアウト：Business Agent付き広告のレイアウトが更新された。ChatGPTのユーザーは、広告の下にあるAsk [brand] a questionボタンを押してエージェントと対話するか、広告自体を押してウェブサイトを訪れることができる。この形式を使うには、対象となるコンバージョンキャンペーンでEnable agent chatsをオンにし、公開済みのエージェントを選ぶ。Business Hubでエージェントを公開した場合は、先にBusiness ProfileをAds Managerアカウントに接続する必要がある。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Business Agent付きのChatGPT広告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Tritonが音声媒体向けのAI販売エージェントを運用し、媒体は引き続きすべての買い手、価格、広告を承認する"
               },
               {
                 "t": "p",
-                "x": "(2) 商品フィードの更新：ChatGPTを離れずに商品フィードを設定できるようになった。さらにAds Managerでフィードを設定する際、ChatGPT内のAds Managerプラグインを使ってCSVをアップロードしたり、ホストされたフィードのURLを接続したり、SFTPを設定したりできる。"
+                "x": "Triton Digitalは2026年12月10日、TAP Agenticを公開した。放送局、ポッドキャスター、ストリーミングネットワークは、自前の販売ソフトウェアを構築せずに、広告主のAI購買エージェントへ直接キャンペーンを販売できる。中核はAd Context Protocol(AdCP)上に構築されTritonが運用するTriton Seller Agentで、商品探索、メディアバイの作成、クリエイティブの入稿、配信レポートを担う。媒体はTAP Agentic UIで取引を管理する。"
               },
               {
                 "t": "p",
-                "x": "(3) Business Agentへのリンク：Business Agentへのリンクを共有できるようになった。ChatGPT Business HubでBusiness Profileを登録してエージェントを公開したら、Overviewを開いてShare your businessを選ぶとリンクをコピーできる。リンクはウェブサイトやメール、ソーシャルメディアで共有できる。この機能を使うのに広告キャンペーンを実施している必要はない。"
+                "x": "どの買い手と取引するか、どの在庫をいくらで売るかは媒体が決め、媒体の承認なしにメディアバイやクリエイティブが配信されることはない。承認されたキャンペーンはTritonの既存の広告配信システムで配信される。Tritonはこれを、AdCPを媒体にもたらす初の音声広告サーバーだとしている。"
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAIによるChatGPT Adsのアップデートメール"
+                "t": "p",
+                "x": "今回の公開は、10月28日のSeller Agentのデビューに続くもので、その際はDraft Digitalを通じてTalpa Mediaの在庫でOtriumのキャンペーンを成約した。Tritonは価格、提供時期、対象市場、参加媒体、AdCPのバージョンを明らかにしていない。ライブデモのウェビナーは12月17日11 AM(米東部時間、Eastern)に予定されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Max CPC退役前夕\nChatGPT广告增代理链接",
-          "body": "OpenAI告知广告主，ChatGPT广告新增代理链接分享、新版式与商品信息流设置。",
-          "mini_headline": "ChatGPT广告将停用Max CPC",
+          "headline": "Triton为音频发行商\n运营AI销售代理",
+          "body": "借助TAP Agentic，音频发行商可经AdCP向买方AI代理直销，并审批每笔交易。",
+          "mini_headline": "Triton代理销售音频广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI通过电子邮件发布了ChatGPT Ads的一批新更新，包括分享Business Agent链接的功能、带Business Agent的广告新版式、借助Ads Manager插件设置商品信息流的方法，并提醒Max Bid和Max CPC即将停用。邮件提醒广告主，Max Bid和Max CPC将于2027年1月4日当周停用。"
-              },
-              {
-                "t": "p",
-                "x": "(1) 新版式：带Business Agent的广告采用了更新后的版式。ChatGPT用户可以点击广告下方的Ask [brand] a question按钮与你的代理对话，也可以点击广告本身访问你的网站。要使用这一形式，需在符合条件的转化广告系列中开启Enable agent chats，并选择已发布的代理。如果你是在Business Hub中发布的代理，需要先把Business Profile连接到Ads Manager账户。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "带Business Agent的ChatGPT广告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton为音频发行商运营AI销售代理，发行商仍需审批每个买家、价格和广告"
               },
               {
                 "t": "p",
-                "x": "(2) 商品信息流更新：现在无需离开ChatGPT即可设置商品信息流。此外，在Ads Manager中设置信息流时，现在可以使用ChatGPT中的Ads Manager插件上传CSV、连接托管的信息流URL或设置SFTP。"
+                "x": "Triton Digital于2026年12月10日推出TAP Agentic，广播公司、播客创作者和流媒体网络无需自建销售软件，即可向广告主的AI购买代理直接销售广告活动。其核心是基于Ad Context Protocol（AdCP）构建、由Triton运营的Triton Seller Agent，负责产品发现、媒体购买创建、创意提交和投放报告。发行商可通过TAP Agentic UI管理交易。"
               },
               {
                 "t": "p",
-                "x": "(3) Business Agent链接：现在可以分享你的Business Agent链接。在ChatGPT Business Hub认领Business Profile并发布代理后，打开Overview并选择Share your business即可复制链接。你可以把它分享到网站、电子邮件或社交媒体上。使用这项功能无需投放广告活动。"
+                "x": "发行商决定哪些买家可以交易、出售哪些库存以及以什么价格出售，未经其批准，任何媒体购买或创意都不会投放。获批的广告活动在Triton现有的广告投放系统上运行。Triton称其为首个向发行商引入AdCP的音频广告服务器。"
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "OpenAI的ChatGPT Ads更新邮件"
+                "t": "p",
+                "x": "此次发布建立在Seller Agent于10月28日首次亮相的基础上，当时通过Draft Digital在Talpa Media的库存上预订了一项Otrium广告活动。Triton尚未披露定价、上线时间、市场、参与的发行商或AdCP版本。现场演示网络研讨会定于12月17日美东时间11 AM（Eastern）举行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT Ads suma enlaces de\nBusiness Agent y retira Max CPC",
-          "body": "OpenAI informó que ChatGPT Ads suma enlaces de Business Agent, un nuevo diseño de anuncio y configuración de feeds.",
-          "mini_headline": "ChatGPT Ads retirará Max CPC",
+          "headline": "Triton opera el agente vendedor\nAI para editores de audio",
+          "body": "Con TAP Agentic, los editores de audio venden campañas vía AdCP a agentes AI de compradores y aprueban cada compra.",
+          "mini_headline": "El agente de Triton vende anuncios de audio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "OpenAI acaba de enviar por correo electrónico novedades sobre un conjunto de actualizaciones de ChatGPT Ads: la posibilidad de compartir enlaces a tus Business Agents, un diseño actualizado para los anuncios con un Business Agent, una forma de usar el plugin de Ads Manager para configurar los feeds de productos y un recordatorio de que Max Bid y Max CPC se retiran. El correo recuerda a los anunciantes que Max Bid y Max CPC se retiran la semana del 4 de enero de 2027."
-              },
-              {
-                "t": "p",
-                "x": "(1) Nuevo diseño: hay un diseño actualizado para los anuncios con un Business Agent. Los usuarios de ChatGPT podrán hacer clic en el botón Ask [brand] a question, debajo del anuncio, para conversar con tu agente, o hacer clic en el propio anuncio para visitar tu sitio web. Para usar este formato, activa Enable agent chats en una campaña de conversión elegible y selecciona tu agente publicado. Si publicaste tu agente en Business Hub, conecta primero tu Business Profile a tu cuenta de Ads Manager."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-business-agent-ask-ad-yQ8gYoUe.png",
-                "cap": "Anuncio de ChatGPT con un Business Agent"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
+                "cap": "Triton opera el agente de ventas AI para editores de audio, que siguen aprobando cada comprador, precio y anuncio"
               },
               {
                 "t": "p",
-                "x": "(2) Cambios en los feeds de productos: ahora puedes configurar un feed de productos sin salir de ChatGPT. Además, al configurar feeds en Ads Manager, ahora puedes usar el plugin de Ads Manager en ChatGPT para subir un CSV, conectar la URL de un feed alojado o configurar SFTP."
+                "x": "Triton Digital lanzó TAP Agentic el 10 de diciembre de 2026, lo que permite a emisoras, podcasters y redes de streaming vender campañas directas a los agentes de compra AI de los anunciantes sin desarrollar su propio software de venta. En su núcleo está el Triton Seller Agent, construido sobre el Ad Context Protocol (AdCP) y operado por Triton, que gestiona el descubrimiento de productos, la creación de compras de medios, el envío de creatividades y los informes de entrega. Una TAP Agentic UI permite a los editores gestionar los acuerdos."
               },
               {
                 "t": "p",
-                "x": "(3) Enlaces a Business Agents: ahora puedes compartir un enlace a tu Business Agent. Una vez que hayas reclamado tu Business Profile en ChatGPT Business Hub y publicado tu agente, abre Overview y selecciona Share your business para copiar el enlace. Puedes compartirlo en tu sitio web, en correos electrónicos o en redes sociales. No es necesario tener una campaña publicitaria activa para usar esta función."
+                "x": "Los editores deciden qué compradores pueden operar, qué inventario vender y a qué precio, y ninguna compra de medios ni creatividad se emite sin su aprobación. Las campañas aprobadas se ejecutan en los sistemas de entrega publicitaria existentes de Triton. Triton lo describe como el primer servidor de anuncios de audio que lleva AdCP a los editores."
               },
               {
-                "t": "img",
-                "src": "https://images.seroundtable.com/chatgpt-ads-update-email-IwWIbtP5.png",
-                "cap": "Correo de OpenAI sobre la actualización de ChatGPT Ads"
+                "t": "p",
+                "x": "El lanzamiento se basa en el debut del Seller Agent el 28 de octubre, que reservó una campaña de Otrium a través de Draft Digital en inventario de Talpa Media. Triton no ha revelado precios, disponibilidad, mercados, editores participantes ni la versión de AdCP. Hay un webinar con demostración en directo previsto para el 17 de diciembre a las 11 AM (hora del Este, Eastern)."
               }
             ]
           }
@@ -697,15 +567,287 @@
       }
     },
     {
-      "id": "meta-muse-smb-australia",
+      "id": "marketing-ai-scam-ads-holiday",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Meta의 소상공인용\nMuse, 호주 출시",
-      "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
-      "mini_headline": "Meta Muse SMB, 호주 상륙",
+      "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
+      "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
+      "mini_headline": "AI 사기 광고 급증",
       "tool": "Marketing",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "source": "Digiday",
+      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+          },
+          {
+            "t": "p",
+            "x": "AI 덕분에 사기범은 마케터처럼 생각하고, 클릭률도 끌어올린다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 막았고, 차단 건수도 15% 늘었다. 회사 설명으로는 인공지능이 사기범의 공격 주기 전체에 속도를 붙였다."
+          },
+          {
+            "t": "p",
+            "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa가 확인한 피해자 유입 경로는 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지였다. 그사이 AI는 딥페이크를 만들고 목소리를 흉내 냈다."
+          },
+          {
+            "t": "p",
+            "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균이 $487까지 불어난다. 사기 승인 금액 가운데 반복 거래 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 뛰었다. 쇼핑객이 미끼를 물면 정상 소매업체에는 분쟁 거래와 금 간 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI scam ads and fake storefronts\nsurge this holiday season",
+          "body": "Visa blocked 75% more payment scams by dollar value on Black Friday than last year as AI-generated fakes spread.",
+          "mini_headline": "AI scam ads\nsurge",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AI is helping scammers think like marketers, and it’s increasing their click-through rates. Visa blocked 75% more payment-related scams by dollar value this Black Friday, compared to last year, and the number of scams it blocked increased by 15%. Artificial intelligence has accelerated fraudsters’ full attack cycle, according to the company."
+              },
+              {
+                "t": "p",
+                "x": "“Like any good marketer, [scammers] are always keeping their pulse on popular culture and figuring out the framing that’s going to give them the greatest audience,” said Michael Jabbara, global head of fraud services at Visa. Visa found victims were acquired through paid social advertising, sponsored search, promotional messages, digital storefronts and product-specific landing pages, as AI created deepfakes and impersonated voices."
+              },
+              {
+                "t": "p",
+                "x": "The average scam victim loses about $43, but after 11 transactions that average climbs to $487. Repeated transactions rose from 5% of scam authorization value in Q1 2023 to 59% by Q2 2025. When shoppers take the bait, legitimate retailers are left with disputed transactions and eroded brand trust. “This is very much a team sport,” Jabbara said."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
+          "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
+          "mini_headline": "AI 사기 광고 급증",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AI 덕분에 사기범은 마케터처럼 생각하고, 클릭률도 끌어올린다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 막았고, 차단 건수도 15% 늘었다. 회사 설명으로는 인공지능이 사기범의 공격 주기 전체에 속도를 붙였다."
+              },
+              {
+                "t": "p",
+                "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa가 확인한 피해자 유입 경로는 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지였다. 그사이 AI는 딥페이크를 만들고 목소리를 흉내 냈다."
+              },
+              {
+                "t": "p",
+                "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균이 $487까지 불어난다. 사기 승인 금액 가운데 반복 거래 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 뛰었다. 쇼핑객이 미끼를 물면 정상 소매업체에는 분쟁 거래와 금 간 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI詐欺広告と偽ストア\n年末商戦で急増",
+          "body": "AI-generatedの偽物が広がり、Visaは詐欺を金額で前年比75%多く阻止した。",
+          "mini_headline": "AI詐欺広告が急増",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AIは詐欺師がマーケターのように考える手助けをしており、クリック率も押し上げている。Visaは今年のBlack Fridayに、決済関連の詐欺を金額ベースで前年より75%多く阻止し、阻止した詐欺の件数も15%増えた。同社によると、人工知能は詐欺師の攻撃サイクル全体を加速させている。"
+              },
+              {
+                "t": "p",
+                "x": "「優れたマーケターと同じように、[詐欺師は]常に大衆文化の動向をつかみ、最も多くの人に届く打ち出し方を探っている」と、Visaの不正対策サービスのグローバル責任者であるMichael Jabbara(マイケル・ジャバラ)氏は語った。Visaによると、AIがディープフェイクを作り音声をなりすます中で、被害者は有料のソーシャル広告、スポンサー検索、販促メッセージ、デジタルストア、特定商品のランディングページを通じて取り込まれていた。"
+              },
+              {
+                "t": "p",
+                "x": "詐欺被害者の平均損失は約$43だが、11回の取引を経ると平均は$487に膨らむ。詐欺の承認額に占める反復取引の割合は、Q1 2023の5%からQ2 2025には59%に上昇した。買い物客が餌に食いつくと、正規の小売業者には争議となる取引と損なわれたブランドへの信頼が残される。「これはまさにチームスポーツだ」とJabbara氏は述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI诈骗广告与假网店\n在假日季激增",
+          "body": "随着AI-generated假内容蔓延，Visa在黑色星期五拦截的诈骗金额同比多出75%。",
+          "mini_headline": "AI诈骗广告激增",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AI正在帮助诈骗者像营销人员一样思考，并提高了他们的点击率。与去年相比，Visa在今年Black Friday按金额计拦截的支付相关诈骗多出75%，拦截的诈骗数量也增加了15%。该公司表示，人工智能加快了诈骗者的整个攻击周期。"
+              },
+              {
+                "t": "p",
+                "x": "“像任何优秀的营销人员一样，[诈骗者]总是紧跟流行文化，找出能吸引最多受众的包装方式，”Visa全球反欺诈服务主管Michael Jabbara说。Visa发现，在AI制作深度伪造内容、模仿声音的同时，受害者是通过付费社交广告、搜索推广、促销信息、数字店面和特定产品落地页被吸引的。"
+              },
+              {
+                "t": "p",
+                "x": "诈骗受害者平均损失约$43，但在11笔交易之后，这一平均值攀升至$487。重复交易在诈骗授权金额中的占比从Q1 2023的5%升至Q2 2025的59%。购物者一旦上钩，正规零售商就要面对争议交易和受损的品牌信任。“这在很大程度上是一项团队运动，”Jabbara说。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Estafas con AI y tiendas falsas\nse disparan en estas fiestas",
+          "body": "Visa bloqueó un 75% más en valor de estafas de pago en Black Friday que el año pasado, con más contenido AI-generated.",
+          "mini_headline": "Se disparan los anuncios-estafa con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "La AI ayuda a los estafadores a pensar como profesionales del marketing y está aumentando sus tasas de clics. Visa bloqueó este Black Friday un 75% más de estafas relacionadas con pagos en valor monetario que el año pasado, y el número de estafas bloqueadas aumentó un 15%. Según la compañía, la inteligencia artificial ha acelerado todo el ciclo de ataque de los estafadores."
+              },
+              {
+                "t": "p",
+                "x": "“Como cualquier buen profesional del marketing, [los estafadores] siempre están atentos a la cultura popular y buscan el enfoque que les dé la mayor audiencia”, dijo Michael Jabbara, responsable global de servicios contra el fraude de Visa. Visa constató que las víctimas fueron captadas mediante publicidad social pagada, búsqueda patrocinada, mensajes promocionales, tiendas digitales y páginas de destino de productos concretos, mientras la AI creaba deepfakes y suplantaba voces."
+              },
+              {
+                "t": "p",
+                "x": "La víctima media de una estafa pierde unos $43, pero tras 11 transacciones ese promedio sube a $487. Las transacciones repetidas pasaron del 5% del valor de autorizaciones fraudulentas en el Q1 2023 al 59% en el Q2 2025. Cuando los compradores muerden el anzuelo, los minoristas legítimos se quedan con transacciones disputadas y una confianza de marca erosionada. “Esto es en gran medida un deporte de equipo”, dijo Jabbara."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
+          "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
+          "mini_headline": "AI 사기 광고 급증",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AI는 사기범이 마케터처럼 생각하도록 돕고 있으며, 이들의 클릭률도 높이고 있다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 차단했고, 차단한 사기 건수도 15% 늘었다. 회사에 따르면 인공지능은 사기범의 공격 주기 전체를 가속했다."
+              },
+              {
+                "t": "p",
+                "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa는 AI가 딥페이크를 만들고 목소리를 흉내 내는 가운데, 피해자들이 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지를 통해 유입됐다는 사실을 확인했다."
+              },
+              {
+                "t": "p",
+                "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균은 $487로 늘어난다. 사기 승인 금액에서 반복 거래가 차지하는 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 올랐다. 쇼핑객이 미끼를 물면, 정상 소매업체에는 분쟁 거래와 훼손된 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI詐欺広告と偽ストア\n年末商戦で急増",
+          "body": "AI-generatedの偽物が広がり、Visaは詐欺を金額で前年比75%多く阻止した。",
+          "mini_headline": "AI詐欺広告が急増",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AIは詐欺師がマーケターのように考える手助けをしており、クリック率も押し上げている。Visaは今年のBlack Fridayに、決済関連の詐欺を金額ベースで前年より75%多く阻止し、阻止した詐欺の件数も15%増えた。同社によると、人工知能は詐欺師の攻撃サイクル全体を加速させている。"
+              },
+              {
+                "t": "p",
+                "x": "「優れたマーケターと同じように、[詐欺師は]常に大衆文化の動向をつかみ、最も多くの人に届く打ち出し方を探っている」と、Visaの不正対策サービスのグローバル責任者であるMichael Jabbara(マイケル・ジャバラ)氏は語った。Visaによると、AIがディープフェイクを作り音声をなりすます中で、被害者は有料のソーシャル広告、スポンサー検索、販促メッセージ、デジタルストア、特定商品のランディングページを通じて取り込まれていた。"
+              },
+              {
+                "t": "p",
+                "x": "詐欺被害者の平均損失は約$43だが、11回の取引を経ると平均は$487に膨らむ。詐欺の承認額に占める反復取引の割合は、Q1 2023の5%からQ2 2025には59%に上昇した。買い物客が餌に食いつくと、正規の小売業者には争議となる取引と損なわれたブランドへの信頼が残される。「これはまさにチームスポーツだ」とJabbara氏は述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI诈骗广告与假网店\n在假日季激增",
+          "body": "随着AI-generated假内容蔓延，Visa在黑色星期五拦截的诈骗金额同比多出75%。",
+          "mini_headline": "AI诈骗广告激增",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "AI正在帮助诈骗者像营销人员一样思考，并提高了他们的点击率。与去年相比，Visa在今年Black Friday按金额计拦截的支付相关诈骗多出75%，拦截的诈骗数量也增加了15%。该公司表示，人工智能加快了诈骗者的整个攻击周期。"
+              },
+              {
+                "t": "p",
+                "x": "“像任何优秀的营销人员一样，[诈骗者]总是紧跟流行文化，找出能吸引最多受众的包装方式，”Visa全球反欺诈服务主管Michael Jabbara说。Visa发现，在AI制作深度伪造内容、模仿声音的同时，受害者是通过付费社交广告、搜索推广、促销信息、数字店面和特定产品落地页被吸引的。"
+              },
+              {
+                "t": "p",
+                "x": "诈骗受害者平均损失约$43，但在11笔交易之后，这一平均值攀升至$487。重复交易在诈骗授权金额中的占比从Q1 2023的5%升至Q2 2025的59%。购物者一旦上钩，正规零售商就要面对争议交易和受损的品牌信任。“这在很大程度上是一项团队运动，”Jabbara说。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Estafas con AI y tiendas falsas\nse disparan en estas fiestas",
+          "body": "Visa bloqueó un 75% más en valor de estafas de pago en Black Friday que el año pasado, con más contenido AI-generated.",
+          "mini_headline": "Se disparan los anuncios-estafa con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+              },
+              {
+                "t": "p",
+                "x": "La AI ayuda a los estafadores a pensar como profesionales del marketing y está aumentando sus tasas de clics. Visa bloqueó este Black Friday un 75% más de estafas relacionadas con pagos en valor monetario que el año pasado, y el número de estafas bloqueadas aumentó un 15%. Según la compañía, la inteligencia artificial ha acelerado todo el ciclo de ataque de los estafadores."
+              },
+              {
+                "t": "p",
+                "x": "“Como cualquier buen profesional del marketing, [los estafadores] siempre están atentos a la cultura popular y buscan el enfoque que les dé la mayor audiencia”, dijo Michael Jabbara, responsable global de servicios contra el fraude de Visa. Visa constató que las víctimas fueron captadas mediante publicidad social pagada, búsqueda patrocinada, mensajes promocionales, tiendas digitales y páginas de destino de productos concretos, mientras la AI creaba deepfakes y suplantaba voces."
+              },
+              {
+                "t": "p",
+                "x": "La víctima media de una estafa pierde unos $43, pero tras 11 transacciones ese promedio sube a $487. Las transacciones repetidas pasaron del 5% del valor de autorizaciones fraudulentas en el Q1 2023 al 59% en el Q2 2025. Cuando los compradores muerden el anzuelo, los minoristas legítimos se quedan con transacciones disputadas y una confianza de marca erosionada. “Esto es en gran medida un deporte de equipo”, dijo Jabbara."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "chewy-ai-referrals-ceo",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
+      "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
+      "mini_headline": "Chewy: AI 유입 전환율 더 높아",
+      "tool": "Marketing",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -713,179 +855,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-            "cap": "Muse for Small Business 커넥터"
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
           },
           {
             "t": "p",
-            "x": "Meta가 오늘 호주에 Muse for Small Business를 내놓는다. 사업주가 원래 쓰던 도구로 새 고객을 만나고 매출을 늘리게 돕는 서비스다. Shopify, Canva 같은 기존 도구에 Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 비즈니스 커넥터가 새로 붙는다."
+            "x": "Chewy의 SEO 트래픽이 지난 분기 한 자릿수 중반대로 성장하는 동안, AI-referred(AI 추천 유입) 트래픽은 아주 작은 기반에서 790% 늘었다. 이 반려동물 소매업체의 CEO 수밋 싱(Sumit Singh)이 12월 9일(Dec. 9) 실적 발표 콜에서 밝힌 수치다. 싱이 AI 추천 유입 트래픽을 가리켜 쓴 용어 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 증가했다."
           },
           {
             "t": "p",
-            "x": "Muse는 앱을 닫은 뒤에도 일을 멈추지 않는다. 어떤 계정과 정보를 공유할지는 사용자가 정하고, Muse는 사용자 대신 게시하거나 보내거나 돈을 쓰기 전에 먼저 승인을 구한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 맡길 수 있다."
+            "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했다. 다만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이고 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”면서도, 조사를 마치고 들어오는 고객은 “전환할 준비가 더 돼 있다”고 말했다."
           },
           {
             "t": "p",
-            "x": "Meta Business Manager로 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고 Facebook 콘텐츠를 기획하며 참여도를 풀어 설명한다. 어떤 광고가 성과를 내는지, 예산을 어디에 몰아야 하는지도 보여준다."
-          },
-          {
-            "t": "p",
-            "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있다. 기능과 커넥터 제공 여부는 시장과 계정마다 다르다."
+            "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라는 싱(Singh)은 Chewy가 “에이전틱 커머스의 선두를 지키겠다”고 했다. Ziff Davis의 입장은 달랐다. 이 회사는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것으로 내다봤다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meta's Muse for Small Business\narrives in Australia",
-          "body": "Muse for Small Business connects Instagram, Pages and Meta ad accounts so Australian owners can ask which ads deliver.",
-          "mini_headline": "Meta Muse SMB lands in Australia",
+          "headline": "Chewy says AI referrals\nconvert better than SEO",
+          "body": "Chewy's CEO says AI-referred visitors convert better than organic search so far, though organic traffic still grew.",
+          "mini_headline": "Chewy: AI traffic\nconverts better",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Business connectors"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Today, we're launching Muse for Small Business in Australia to help business owners reach new customers and grow sales with the tools they already use. New business connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk are joining existing tools such as Shopify and Canva."
+                "x": "Chewy’s SEO traffic grew mid-single digits last quarter while AI-referred traffic rose 790% from a very small base, CEO Sumit Singh said on the pet retailer’s Dec. 9 earnings call. Combined traffic from SEO and AEO, the term he used for AI-referred traffic, was up mid-teens in the third quarter; direct traffic was up low to mid-single digits."
               },
               {
                 "t": "p",
-                "x": "Muse keeps working even after you close the app. You choose which accounts and information to share, and Muse asks for your approval before it publishes, sends or spends on your behalf. With Canva, you can ask Muse to create a social post or a flyer, using the brand assets already in your Canva account."
+                "x": "Asked by Evercore analyst Mark Mahaney how the channels convert, Singh said “AEO converts better than SEO,” but declined to “set a baseline differential between the two.” He called it “very early days,” with the channels “very immaterial in the overall traffic mix,” and said customers arriving after finishing their research come “more primed for conversion.”"
               },
               {
                 "t": "p",
-                "x": "You'll also be able to connect your Instagram professional account, Facebook Pages and Meta ad accounts in one step through Meta Business Manager. Muse can surface comments worth answering and draft replies, plan Facebook content, explain engagement, and show which ads are delivering results and where to focus your budget."
-              },
-              {
-                "t": "p",
-                "x": "\"Muse helps you see what's working, put new ideas into practice and reach more customers,\" said Harry Lowes, Director of Mid-Market ANZ at Meta. Muse is free to get started; feature and connector availability varies by market and account."
+                "x": "“Agentic traffic remains a small but growing part of our business,” Singh said, adding that Chewy intends “to remain a leader in agentic commerce.” By contrast, Ziff Davis said it is “not planning on a search recovery,” and Tripadvisor said SEO will still weigh on its growth in 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Meta의 소상공인용\nMuse, 호주 출시",
-          "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
-          "mini_headline": "Meta Muse SMB, 호주 상륙",
+          "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
+          "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
+          "mini_headline": "Chewy: AI 유입 전환율 더 높아",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Business 커넥터"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Meta가 오늘 호주에 Muse for Small Business를 내놓는다. 사업주가 원래 쓰던 도구로 새 고객을 만나고 매출을 늘리게 돕는 서비스다. Shopify, Canva 같은 기존 도구에 Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 비즈니스 커넥터가 새로 붙는다."
+                "x": "Chewy의 SEO 트래픽이 지난 분기 한 자릿수 중반대로 성장하는 동안, AI-referred(AI 추천 유입) 트래픽은 아주 작은 기반에서 790% 늘었다. 이 반려동물 소매업체의 CEO 수밋 싱(Sumit Singh)이 12월 9일(Dec. 9) 실적 발표 콜에서 밝힌 수치다. 싱이 AI 추천 유입 트래픽을 가리켜 쓴 용어 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 증가했다."
               },
               {
                 "t": "p",
-                "x": "Muse는 앱을 닫은 뒤에도 일을 멈추지 않는다. 어떤 계정과 정보를 공유할지는 사용자가 정하고, Muse는 사용자 대신 게시하거나 보내거나 돈을 쓰기 전에 먼저 승인을 구한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 맡길 수 있다."
+                "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했다. 다만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이고 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”면서도, 조사를 마치고 들어오는 고객은 “전환할 준비가 더 돼 있다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "Meta Business Manager로 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고 Facebook 콘텐츠를 기획하며 참여도를 풀어 설명한다. 어떤 광고가 성과를 내는지, 예산을 어디에 몰아야 하는지도 보여준다."
-              },
-              {
-                "t": "p",
-                "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있다. 기능과 커넥터 제공 여부는 시장과 계정마다 다르다."
+                "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라는 싱(Singh)은 Chewy가 “에이전틱 커머스의 선두를 지키겠다”고 했다. Ziff Davis의 입장은 달랐다. 이 회사는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것으로 내다봤다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、小規模事業者向け\nMuseを豪州で提供開始",
-          "body": "豪州の事業者はInstagramや広告アカウントをMuseに連携し、効く広告を聞ける。",
-          "mini_headline": "Meta Muse SMB、豪州に上陸",
+          "headline": "Chewy「AI経由は\nSEOより成約率高い」",
+          "body": "ChewyのCEOは、AI-referredの訪問者は自然検索より成約しやすいと述べた。",
+          "mini_headline": "Chewy:AI流入は成約率が高い",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Businessのコネクター"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Metaは本日、オーストラリアでMuse for Small Businessの提供を開始する。事業者がすでに使っているツールで新たな顧客に届き、売り上げを伸ばせるよう支援するものだ。Xero、Hootsuite、HubSpot、Adobe、Gusto、Zendesk向けの新しいビジネスコネクターが、ShopifyやCanvaといった既存のツールに加わる。"
+                "x": "ChewyのSEOトラフィックは前四半期に一桁台半ばの伸びとなる一方、AI-referred(AI経由)のトラフィックはごく小さな規模から790%増えたと、CEOのSumit Singh(スミット・シン)氏が同ペット小売企業の12月9日(Dec. 9)の決算説明会で述べた。同氏がAI経由トラフィックを指して使ったAEOとSEOを合わせたトラフィックは第三四半期に十数パーセント台半ばの伸びで、直接トラフィックは一桁台前半から半ばの伸びだった。"
               },
               {
                 "t": "p",
-                "x": "Museはアプリを閉じた後も作業を続ける。どのアカウントや情報を共有するかは利用者が選び、Museは利用者に代わって投稿、送信、支出を行う前に承認を求める。Canvaを使えば、Canvaアカウントにあるブランド素材でSNS投稿やチラシを作るようMuseに頼める。"
+                "x": "Evercoreのアナリスト、Mark Mahaney氏に各チャネルの成約状況を問われたSingh氏は「AEOはSEOより成約率が高い」と答えたが、「両者の基準となる差を示す」ことは控えた。同氏は「まだごく初期の段階」で、これらのチャネルは「トラフィック全体の構成の中ではごくわずか」だとし、調べ物を終えてから訪れる顧客は「より成約しやすい状態にある」と話した。"
               },
               {
                 "t": "p",
-                "x": "Meta Business Managerを通じて、Instagramのプロアカウント、Facebookページ、Meta広告アカウントを一度に連携することもできる。Museは返信すべきコメントを拾い出して返信の下書きを作り、Facebookのコンテンツを計画し、エンゲージメントを説明し、どの広告が成果を上げていて予算をどこに集中すべきかを示す。"
-              },
-              {
-                "t": "p",
-                "x": "「Museは、何がうまくいっているかを把握し、新しいアイデアを実行に移し、より多くの顧客に届くのを助ける」と、MetaのMid-Market ANZディレクター、Harry Lowes氏は述べた。Museは無料で始められ、機能やコネクターの提供状況は市場やアカウントによって異なる。"
+                "x": "「エージェント経由のトラフィックは、事業の中でまだ小さいが成長している部分だ」とSingh氏は述べ、Chewyは「エージェンティック・コマースのリーダーであり続ける」つもりだと付け加えた。対照的に、Ziff Davisは「検索の回復を見込んでいない」とし、Tripadvisorは2027年もSEOが成長の重しになると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta小企业版Muse\n登陆澳大利亚",
-          "body": "澳大利亚商家借Muse连接Instagram、主页和Meta广告账户，询问哪些广告有效。",
-          "mini_headline": "Meta Muse SMB登陆澳大利亚",
+          "headline": "Chewy：AI引流\n转化率高于SEO",
+          "body": "Chewy CEO称，AI-referred访客转化率目前高于自然搜索，但自然流量仍增长。",
+          "mini_headline": "Chewy：AI流量转化更好",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Business连接器"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Meta今天在澳大利亚推出Muse for Small Business，帮助企业主借助已在使用的工具触达新客户、提升销售额。面向Xero、Hootsuite、HubSpot、Adobe、Gusto和Zendesk的新业务连接器，将加入Shopify、Canva等现有工具的行列。"
+                "x": "CEO Sumit Singh在这家宠物零售商12月9日（Dec. 9）的财报电话会上表示，上季度Chewy的SEO流量实现中个位数增长，而AI-referred（AI推荐）流量在极小的基数上增长了790%。他用AEO一词指代AI推荐流量，SEO与AEO合计的流量在第三季度增长了十几个百分点的中段水平；直接流量增长了低至中个位数。"
               },
               {
                 "t": "p",
-                "x": "关闭应用后，Muse仍会继续工作。由你选择共享哪些账户和信息，Muse在代你发布、发送或花钱之前会先征得你的批准。借助Canva，你可以让Muse用Canva账户中已有的品牌素材制作社交帖子或传单。"
+                "x": "在被Evercore分析师Mark Mahaney问及各渠道转化情况时，Singh表示“AEO的转化优于SEO”，但拒绝“为两者设定基准差异”。他称目前“还处于非常早期的阶段”，这些渠道“在整体流量构成中微不足道”，并表示完成调研后到来的顾客“更有转化意愿”。"
               },
               {
                 "t": "p",
-                "x": "你还可以通过Meta Business Manager一步连接Instagram专业账户、Facebook主页和Meta广告账户。Muse能挑出值得回复的评论并起草回复、规划Facebook内容、解读互动情况，并显示哪些广告正在带来效果、预算应集中在哪里。"
-              },
-              {
-                "t": "p",
-                "x": "Meta的Mid-Market ANZ总监Harry Lowes表示：“Muse帮助你看清什么有效，把新想法付诸实践，并触达更多客户。”Muse可免费开始使用；功能和连接器的可用性因市场和账户而异。"
+                "x": "“智能体流量仍是我们业务中规模虽小但不断增长的部分，”Singh说，并补充称Chewy打算“继续保持智能体商务领域的领先地位”。相比之下，Ziff Davis表示“不打算指望搜索流量恢复”，Tripadvisor则表示SEO在2027年仍将拖累其增长。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Muse for Small Business de Meta\nllega a Australia",
-          "body": "En Australia, Muse for Small Business une Instagram, Pages y cuentas de anuncios de Meta para ver qué anuncio rinde.",
-          "mini_headline": "Meta Muse SMB llega a Australia",
+          "headline": "Chewy: las visitas desde AI\nconvierten mejor que el SEO",
+          "body": "El CEO de Chewy dice que las visitas AI-referred convierten mejor que la búsqueda orgánica, aunque esta creció.",
+          "mini_headline": "Chewy: el tráfico de AI convierte mejor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Conectores de Muse for Small Business"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Hoy lanzamos Muse for Small Business en Australia para ayudar a los dueños de negocios a llegar a nuevos clientes y aumentar sus ventas con las herramientas que ya usan. Nuevos conectores empresariales para Xero, Hootsuite, HubSpot, Adobe, Gusto y Zendesk se suman a herramientas existentes como Shopify y Canva."
+                "x": "El tráfico SEO de Chewy creció a un ritmo medio de un solo dígito el último trimestre, mientras que el tráfico AI-referred subió un 790% desde una base muy pequeña, dijo el CEO Sumit Singh en la llamada de resultados del minorista de mascotas del 9 de diciembre (Dec. 9). El tráfico combinado de SEO y AEO, el término que usó para el tráfico referido por AI, subió en la franja media de los dos dígitos bajos en el tercer trimestre; el tráfico directo subió entre un dígito bajo y medio."
               },
               {
                 "t": "p",
-                "x": "Muse sigue trabajando incluso después de cerrar la aplicación. Tú eliges qué cuentas e información compartir, y Muse pide tu aprobación antes de publicar, enviar o gastar en tu nombre. Con Canva, puedes pedirle a Muse que cree una publicación para redes sociales o un folleto con los recursos de marca que ya tienes en tu cuenta de Canva."
+                "x": "Cuando el analista de Evercore Mark Mahaney le preguntó cómo convierten los canales, Singh dijo que “AEO convierte mejor que SEO”, pero se negó a “establecer un diferencial de referencia entre ambos”. Lo calificó de “días muy tempranos”, con canales “muy irrelevantes en la mezcla total de tráfico”, y dijo que los clientes que llegan tras terminar su investigación vienen “más preparados para la conversión”."
               },
               {
                 "t": "p",
-                "x": "También podrás conectar en un solo paso tu cuenta profesional de Instagram, tus páginas de Facebook y tus cuentas publicitarias de Meta a través de Meta Business Manager. Muse puede destacar los comentarios que vale la pena responder y redactar respuestas, planificar contenido de Facebook, explicar la interacción y mostrar qué anuncios están dando resultados y dónde concentrar el presupuesto."
-              },
-              {
-                "t": "p",
-                "x": "“Muse te ayuda a ver qué funciona, poner en práctica nuevas ideas y llegar a más clientes”, dijo Harry Lowes, director de Mid-Market ANZ en Meta. Empezar a usar Muse es gratis; la disponibilidad de funciones y conectores varía según el mercado y la cuenta."
+                "x": "“El tráfico agéntico sigue siendo una parte pequeña pero creciente de nuestro negocio”, dijo Singh, y añadió que Chewy pretende “seguir siendo líder en el comercio agéntico”. En cambio, Ziff Davis dijo que “no prevé una recuperación de las búsquedas”, y Tripadvisor afirmó que el SEO seguirá lastrando su crecimiento en 2027."
               }
             ]
           }
@@ -893,125 +1005,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Meta의 소상공인용\nMuse, 호주 출시",
-          "body": "호주 사업주는 Muse에 Instagram과 광고 계정을 이어 성과를 묻는다.",
-          "mini_headline": "Meta Muse SMB, 호주 상륙",
+          "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
+          "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
+          "mini_headline": "Chewy: AI 유입 전환율 더 높아",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Business 커넥터"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Meta는 오늘 호주에서 Muse for Small Business를 출시한다. 사업주가 이미 쓰는 도구로 새 고객을 만나고 매출을 늘리도록 돕는 서비스다. Xero, Hootsuite, HubSpot, Adobe, Gusto, Zendesk용 새 비즈니스 커넥터가 Shopify, Canva 같은 기존 도구에 더해진다."
+                "x": "Chewy의 SEO 트래픽은 지난 분기 한 자릿수 중반대 성장한 반면, AI-referred(AI 추천 유입) 트래픽은 매우 작은 기반에서 790% 늘었다고 CEO 수밋 싱(Sumit Singh)이 이 반려동물 소매업체의 12월 9일(Dec. 9) 실적 발표 콜에서 밝혔다. 그가 AI 추천 유입 트래픽을 가리켜 쓴 용어인 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 늘었다."
               },
               {
                 "t": "p",
-                "x": "Muse는 앱을 닫은 뒤에도 계속 일한다. 어떤 계정과 정보를 공유할지는 사용자가 고르고, Muse는 사용자를 대신해 게시하거나 보내거나 돈을 쓰기 전에 승인을 요청한다. Canva와 함께 쓰면 Canva 계정에 이미 있는 브랜드 자산으로 소셜 게시물이나 전단을 만들어 달라고 Muse에 요청할 수 있다."
+                "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자, 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했지만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이며 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”고 했고, 조사를 마치고 들어오는 고객이 “전환할 준비가 더 돼 있다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "Meta Business Manager를 통해 Instagram 프로페셔널 계정, Facebook 페이지, Meta 광고 계정을 한 번에 연결할 수도 있다. Muse는 답할 만한 댓글을 골라 답글 초안을 쓰고, Facebook 콘텐츠를 기획하고, 참여도를 설명하며, 어떤 광고가 성과를 내는지와 예산을 어디에 집중할지 보여준다."
-              },
-              {
-                "t": "p",
-                "x": "Meta의 Mid-Market ANZ 디렉터 Harry Lowes는 “Muse는 무엇이 효과가 있는지 보여주고, 새 아이디어를 실행에 옮기고, 더 많은 고객에게 닿도록 돕는다”고 말했다. Muse는 무료로 시작할 수 있으며, 기능과 커넥터 제공 여부는 시장과 계정에 따라 다르다."
+                "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라고 싱(Singh)은 말하며, Chewy가 “에이전틱 커머스의 선두를 지키겠다”는 뜻을 밝혔다. 반면 Ziff Davis는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것이라고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、小規模事業者向け\nMuseを豪州で提供開始",
-          "body": "豪州の事業者はInstagramや広告アカウントをMuseに連携し、効く広告を聞ける。",
-          "mini_headline": "Meta Muse SMB、豪州に上陸",
+          "headline": "Chewy「AI経由は\nSEOより成約率高い」",
+          "body": "ChewyのCEOは、AI-referredの訪問者は自然検索より成約しやすいと述べた。",
+          "mini_headline": "Chewy:AI流入は成約率が高い",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Businessのコネクター"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Metaは本日、オーストラリアでMuse for Small Businessの提供を開始する。事業者がすでに使っているツールで新たな顧客に届き、売り上げを伸ばせるよう支援するものだ。Xero、Hootsuite、HubSpot、Adobe、Gusto、Zendesk向けの新しいビジネスコネクターが、ShopifyやCanvaといった既存のツールに加わる。"
+                "x": "ChewyのSEOトラフィックは前四半期に一桁台半ばの伸びとなる一方、AI-referred(AI経由)のトラフィックはごく小さな規模から790%増えたと、CEOのSumit Singh(スミット・シン)氏が同ペット小売企業の12月9日(Dec. 9)の決算説明会で述べた。同氏がAI経由トラフィックを指して使ったAEOとSEOを合わせたトラフィックは第三四半期に十数パーセント台半ばの伸びで、直接トラフィックは一桁台前半から半ばの伸びだった。"
               },
               {
                 "t": "p",
-                "x": "Museはアプリを閉じた後も作業を続ける。どのアカウントや情報を共有するかは利用者が選び、Museは利用者に代わって投稿、送信、支出を行う前に承認を求める。Canvaを使えば、Canvaアカウントにあるブランド素材でSNS投稿やチラシを作るようMuseに頼める。"
+                "x": "Evercoreのアナリスト、Mark Mahaney氏に各チャネルの成約状況を問われたSingh氏は「AEOはSEOより成約率が高い」と答えたが、「両者の基準となる差を示す」ことは控えた。同氏は「まだごく初期の段階」で、これらのチャネルは「トラフィック全体の構成の中ではごくわずか」だとし、調べ物を終えてから訪れる顧客は「より成約しやすい状態にある」と話した。"
               },
               {
                 "t": "p",
-                "x": "Meta Business Managerを通じて、Instagramのプロアカウント、Facebookページ、Meta広告アカウントを一度に連携することもできる。Museは返信すべきコメントを拾い出して返信の下書きを作り、Facebookのコンテンツを計画し、エンゲージメントを説明し、どの広告が成果を上げていて予算をどこに集中すべきかを示す。"
-              },
-              {
-                "t": "p",
-                "x": "「Museは、何がうまくいっているかを把握し、新しいアイデアを実行に移し、より多くの顧客に届くのを助ける」と、MetaのMid-Market ANZディレクター、Harry Lowes氏は述べた。Museは無料で始められ、機能やコネクターの提供状況は市場やアカウントによって異なる。"
+                "x": "「エージェント経由のトラフィックは、事業の中でまだ小さいが成長している部分だ」とSingh氏は述べ、Chewyは「エージェンティック・コマースのリーダーであり続ける」つもりだと付け加えた。対照的に、Ziff Davisは「検索の回復を見込んでいない」とし、Tripadvisorは2027年もSEOが成長の重しになると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta小企业版Muse\n登陆澳大利亚",
-          "body": "澳大利亚商家借Muse连接Instagram、主页和Meta广告账户，询问哪些广告有效。",
-          "mini_headline": "Meta Muse SMB登陆澳大利亚",
+          "headline": "Chewy：AI引流\n转化率高于SEO",
+          "body": "Chewy CEO称，AI-referred访客转化率目前高于自然搜索，但自然流量仍增长。",
+          "mini_headline": "Chewy：AI流量转化更好",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Muse for Small Business连接器"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Meta今天在澳大利亚推出Muse for Small Business，帮助企业主借助已在使用的工具触达新客户、提升销售额。面向Xero、Hootsuite、HubSpot、Adobe、Gusto和Zendesk的新业务连接器，将加入Shopify、Canva等现有工具的行列。"
+                "x": "CEO Sumit Singh在这家宠物零售商12月9日（Dec. 9）的财报电话会上表示，上季度Chewy的SEO流量实现中个位数增长，而AI-referred（AI推荐）流量在极小的基数上增长了790%。他用AEO一词指代AI推荐流量，SEO与AEO合计的流量在第三季度增长了十几个百分点的中段水平；直接流量增长了低至中个位数。"
               },
               {
                 "t": "p",
-                "x": "关闭应用后，Muse仍会继续工作。由你选择共享哪些账户和信息，Muse在代你发布、发送或花钱之前会先征得你的批准。借助Canva，你可以让Muse用Canva账户中已有的品牌素材制作社交帖子或传单。"
+                "x": "在被Evercore分析师Mark Mahaney问及各渠道转化情况时，Singh表示“AEO的转化优于SEO”，但拒绝“为两者设定基准差异”。他称目前“还处于非常早期的阶段”，这些渠道“在整体流量构成中微不足道”，并表示完成调研后到来的顾客“更有转化意愿”。"
               },
               {
                 "t": "p",
-                "x": "你还可以通过Meta Business Manager一步连接Instagram专业账户、Facebook主页和Meta广告账户。Muse能挑出值得回复的评论并起草回复、规划Facebook内容、解读互动情况，并显示哪些广告正在带来效果、预算应集中在哪里。"
-              },
-              {
-                "t": "p",
-                "x": "Meta的Mid-Market ANZ总监Harry Lowes表示：“Muse帮助你看清什么有效，把新想法付诸实践，并触达更多客户。”Muse可免费开始使用；功能和连接器的可用性因市场和账户而异。"
+                "x": "“智能体流量仍是我们业务中规模虽小但不断增长的部分，”Singh说，并补充称Chewy打算“继续保持智能体商务领域的领先地位”。相比之下，Ziff Davis表示“不打算指望搜索流量恢复”，Tripadvisor则表示SEO在2027年仍将拖累其增长。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Muse for Small Business de Meta\nllega a Australia",
-          "body": "En Australia, Muse for Small Business une Instagram, Pages y cuentas de anuncios de Meta para ver qué anuncio rinde.",
-          "mini_headline": "Meta Muse SMB llega a Australia",
+          "headline": "Chewy: las visitas desde AI\nconvierten mejor que el SEO",
+          "body": "El CEO de Chewy dice que las visitas AI-referred convierten mejor que la búsqueda orgánica, aunque esta creció.",
+          "mini_headline": "Chewy: el tráfico de AI convierte mejor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-                "cap": "Conectores de Muse for Small Business"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
               },
               {
                 "t": "p",
-                "x": "Hoy lanzamos Muse for Small Business en Australia para ayudar a los dueños de negocios a llegar a nuevos clientes y aumentar sus ventas con las herramientas que ya usan. Nuevos conectores empresariales para Xero, Hootsuite, HubSpot, Adobe, Gusto y Zendesk se suman a herramientas existentes como Shopify y Canva."
+                "x": "El tráfico SEO de Chewy creció a un ritmo medio de un solo dígito el último trimestre, mientras que el tráfico AI-referred subió un 790% desde una base muy pequeña, dijo el CEO Sumit Singh en la llamada de resultados del minorista de mascotas del 9 de diciembre (Dec. 9). El tráfico combinado de SEO y AEO, el término que usó para el tráfico referido por AI, subió en la franja media de los dos dígitos bajos en el tercer trimestre; el tráfico directo subió entre un dígito bajo y medio."
               },
               {
                 "t": "p",
-                "x": "Muse sigue trabajando incluso después de cerrar la aplicación. Tú eliges qué cuentas e información compartir, y Muse pide tu aprobación antes de publicar, enviar o gastar en tu nombre. Con Canva, puedes pedirle a Muse que cree una publicación para redes sociales o un folleto con los recursos de marca que ya tienes en tu cuenta de Canva."
+                "x": "Cuando el analista de Evercore Mark Mahaney le preguntó cómo convierten los canales, Singh dijo que “AEO convierte mejor que SEO”, pero se negó a “establecer un diferencial de referencia entre ambos”. Lo calificó de “días muy tempranos”, con canales “muy irrelevantes en la mezcla total de tráfico”, y dijo que los clientes que llegan tras terminar su investigación vienen “más preparados para la conversión”."
               },
               {
                 "t": "p",
-                "x": "También podrás conectar en un solo paso tu cuenta profesional de Instagram, tus páginas de Facebook y tus cuentas publicitarias de Meta a través de Meta Business Manager. Muse puede destacar los comentarios que vale la pena responder y redactar respuestas, planificar contenido de Facebook, explicar la interacción y mostrar qué anuncios están dando resultados y dónde concentrar el presupuesto."
-              },
-              {
-                "t": "p",
-                "x": "“Muse te ayuda a ver qué funciona, poner en práctica nuevas ideas y llegar a más clientes”, dijo Harry Lowes, director de Mid-Market ANZ en Meta. Empezar a usar Muse es gratis; la disponibilidad de funciones y conectores varía según el mercado y la cuenta."
+                "x": "“El tráfico agéntico sigue siendo una parte pequeña pero creciente de nuestro negocio”, dijo Singh, y añadió que Chewy pretende “seguir siendo líder en el comercio agéntico”. En cambio, Ziff Davis dijo que “no prevé una recuperación de las búsquedas”, y Tripadvisor afirmó que el SEO seguirá lastrando su crecimiento en 2027."
               }
             ]
           }
@@ -1019,15 +1111,15 @@
       }
     },
     {
-      "id": "idomoo-samsung-ai-video-ads",
-      "source_lang": "en",
+      "id": "coupang-ai-agent-retail-split",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Idomoo·Samsung\nAI-made CTV 광고",
-      "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
-      "mini_headline": "CTV용 AI 영상 광고",
+      "headline": "유통가, AI 비서에\n엇갈린 셈법",
+      "body": "쿠팡은 외부 AI 에이전트를 막고 G마켓·무신사는 메타·오픈AI 채널에 합류했다.",
+      "mini_headline": "AI 비서\n유통가 셈법",
       "tool": "Marketing",
-      "source": "AdExchanger",
-      "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211177300030",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1035,627 +1127,355 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-            "cap": ""
+            "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+            "cap": "AI 에이전트 (PG)"
           },
           {
             "t": "p",
-            "x": "광고주 손에는 이제 광고 크리에이티브를 싸고 쉽게 만드는 AI 도구가 넘쳐난다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너가 됐다. 그동안 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는 브랜드를 가른 건 값비싼 영상 제작 과정이었고, 두 회사는 이 과정을 없애려 한다."
+            "x": "AI가 상품 검색부터 비교, 주문까지 대신 처리하는 '에이전틱 커머스'가 확산하면서 국내 유통업계의 대응 전략이 외부 AI 접근을 제한하는 '폐쇄형', 글로벌 빅테크 AI와 손잡는 '개방형', 자체 AI 인프라나 노출 최적화에 주력하는 '독자형'으로 엇갈리고 있다."
           },
           {
             "t": "p",
-            "x": "Idomoo가 만든 것은 자체 렌더링 엔진 VASCO, 영상 생성 모델 Strata, 자율 영상 에이전트 Lucas다. Strata는 API와 MCP 연결로 들어온 데이터에 맞춰 영상 레이어를 고친다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명, 지금까지 받은 투자는 7000만 달러다."
+            "x": "쿠팡은 지난 4일부터 사전 서면 승인 없는 외부 AI 에이전트의 접근을 제한하는 이용정책을 시행하고 있고, 네이버도 2일부터 AI 쇼핑 에이전트 앱 '피클'을 통한 계정 로그인 연동을 제한했다. 외부 AI가 최저가만 비교해 구매를 처리하면 앱 내 검색 광고 노출 기회와 고객 탐색 데이터가 줄어들기 때문이다."
           },
-          {
-            "t": "p",
-            "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 만든다. 다만 프리미엄 지면인 Samsung TVs 홈 화면 광고에는 손대지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브로 $50,000을 받을 수도, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Idomoo and Samsung bet on\nAI-made video ads for CTV",
-          "body": "Idomoo and Samsung pitch AI-generated video ads to cut the costly production that keeps brands off CTV and DOOH.",
-          "mini_headline": "AI video ads for CTV",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Advertisers now have a multitude of cheap and easy AI tools for generating ad creative. Idomoo, a video ad generation vendor launched back in 2007, is now the partner for Samsung's automated video-generation tool, Visual eXperience Transformation (VXT). The point is to eliminate the expensive video production process that used to limit which brands could advertise on CTV, DOOH and online video feeds."
-              },
-              {
-                "t": "p",
-                "x": "Idomoo built its own rendering engine, VASCO, and a video generation model, Strata, which modifies video layers based on data ingested via API and MCP connections, plus an autonomous video agent, Lucas. Advertising makes up about half of Idomoo's business; it has 70 employees and has raised $70 million to date."
-              },
-              {
-                "t": "p",
-                "x": "Lucas has been integrated with VXT since August and generates video ads across Samsung's DOOH network and for midroll ads on Samsung TV Plus FAST channels, but will not touch home screen ads on Samsung TVs, a premium placement."
-              },
-              {
-                "t": "p",
-                "x": "An agency might charge $50,000 for award-winning creative, or sell a generative-AI production package for 10% of the price, co-founder and CTO Danny Kalish said. \"Now you have the choice.\""
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Idomoo·Samsung\nAI-made CTV 광고",
-          "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
-          "mini_headline": "CTV용 AI 영상 광고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "광고주 손에는 이제 광고 크리에이티브를 싸고 쉽게 만드는 AI 도구가 넘쳐난다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너가 됐다. 그동안 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는 브랜드를 가른 건 값비싼 영상 제작 과정이었고, 두 회사는 이 과정을 없애려 한다."
-              },
-              {
-                "t": "p",
-                "x": "Idomoo가 만든 것은 자체 렌더링 엔진 VASCO, 영상 생성 모델 Strata, 자율 영상 에이전트 Lucas다. Strata는 API와 MCP 연결로 들어온 데이터에 맞춰 영상 레이어를 고친다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명, 지금까지 받은 투자는 7000만 달러다."
-              },
-              {
-                "t": "p",
-                "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 만든다. 다만 프리미엄 지면인 Samsung TVs 홈 화면 광고에는 손대지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브로 $50,000을 받을 수도, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "IdomooとSamsung\nCTVにAI-made広告",
-          "body": "IdomooとSamsungは、AI-generated広告でCTVの制作費を抑える。",
-          "mini_headline": "CTV向けAI動画広告",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "広告主は今や、広告クリエイティブを生成する安価で手軽なAIツールを数多く手にしている。2007年創業の動画広告生成ベンダーIdomooは、Samsungの自動動画生成ツールVisual eXperience Transformation（VXT）のパートナーとなった。狙いは、CTV、DOOH、オンライン動画フィードに広告を出せるブランドを限ってきた高額な動画制作プロセスをなくすことだ。"
-              },
-              {
-                "t": "p",
-                "x": "Idomooは独自のレンダリングエンジンVASCOと、APIやMCP接続で取り込んだデータに基づいて動画レイヤーを変更する動画生成モデルStrata、さらに自律型の動画エージェントLucasを開発した。広告はIdomooの事業の約半分を占める。従業員は70人で、これまでに7000万ドルを調達している。"
-              },
-              {
-                "t": "p",
-                "x": "Lucasは8月からVXTに統合されており、SamsungのDOOHネットワーク全体と、Samsung TV PlusのFASTチャンネルのミッドロール広告向けに動画広告を生成している。ただし、プレミアム枠であるSamsung TVsのホーム画面広告には関与しない。"
-              },
-              {
-                "t": "p",
-                "x": "共同創業者でCTOのDanny Kalish氏によれば、エージェンシーは受賞級のクリエイティブに5万ドルを請求することもあれば、generative-AIによる制作パッケージをその10%の価格で売ることもできる。「今は選択肢がある」"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Idomoo与Samsung\nAI-made CTV广告",
-          "body": "Idomoo与Samsung推AI-generated广告，降低CTV与DOOH制作成本。",
-          "mini_headline": "面向CTV的AI视频广告",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "广告主如今有大量廉价易用的AI工具来生成广告创意。成立于2007年的视频广告生成供应商Idomoo，现已成为Samsung自动视频生成工具Visual eXperience Transformation（VXT）的合作伙伴。其目的是消除昂贵的视频制作流程，正是这一流程限制了哪些品牌能在CTV、DOOH和在线视频信息流上投放广告。"
-              },
-              {
-                "t": "p",
-                "x": "Idomoo自建了渲染引擎VASCO、可根据通过API和MCP连接导入的数据修改视频图层的视频生成模型Strata，以及自主视频代理Lucas。广告约占Idomoo业务的一半；公司有70名员工，迄今已融资7000万美元。"
-              },
-              {
-                "t": "p",
-                "x": "Lucas自8月起与VXT集成，为Samsung的DOOH网络以及Samsung TV Plus FAST频道的中插广告生成视频广告，但不会涉及Samsung TVs主屏幕广告这一高端版位。"
-              },
-              {
-                "t": "p",
-                "x": "联合创始人兼CTO Danny Kalish表示，代理商可能为获奖级创意收费5万美元，也可能以该价格的10%出售generative-AI制作套餐。“现在你有了选择。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Idomoo y Samsung apuestan por\nanuncios AI-made para CTV",
-          "body": "Idomoo y Samsung proponen anuncios AI-generated para abaratar la producción que aleja a las marcas de CTV y DOOH.",
-          "mini_headline": "Anuncios de video con IA para CTV",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Los anunciantes tienen ahora una multitud de herramientas de IA baratas y sencillas para generar creatividades publicitarias. Idomoo, un proveedor de generación de anuncios en video fundado en 2007, es ahora socio de la herramienta automatizada de generación de video de Samsung, Visual eXperience Transformation (VXT). El objetivo es eliminar el costoso proceso de producción de video que antes limitaba qué marcas podían anunciarse en CTV, DOOH y feeds de video en línea."
-              },
-              {
-                "t": "p",
-                "x": "Idomoo desarrolló su propio motor de renderizado, VASCO, y un modelo de generación de video, Strata, que modifica capas de video a partir de datos recibidos mediante conexiones API y MCP, además de un agente de video autónomo, Lucas. La publicidad representa cerca de la mitad del negocio de Idomoo; la empresa tiene 70 empleados y ha recaudado 70 millones de dólares hasta la fecha."
-              },
-              {
-                "t": "p",
-                "x": "Lucas está integrado con VXT desde agosto y genera anuncios en video en toda la red DOOH de Samsung y para anuncios midroll en los canales FAST de Samsung TV Plus, pero no tocará los anuncios de la pantalla de inicio de los televisores Samsung (Samsung TVs), una ubicación premium."
-              },
-              {
-                "t": "p",
-                "x": "Una agencia podría cobrar 50.000 dólares por una creatividad premiada, o vender un paquete de producción con generative-AI por el 10% de ese precio, dijo el cofundador y CTO Danny Kalish. “Ahora tienes la opción”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Idomoo·Samsung\nAI-made CTV 광고",
-          "body": "Idomoo·Samsung은 AI-generated 광고로 CTV 문턱을 낮춘다.",
-          "mini_headline": "CTV용 AI 영상 광고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "광고주는 이제 광고 크리에이티브를 만드는 싸고 쉬운 AI 도구를 잔뜩 갖게 됐다. 2007년 출범한 영상 광고 생성 업체 Idomoo는 이제 Samsung의 자동 영상 생성 도구 Visual eXperience Transformation(VXT)의 파트너다. 목표는 어떤 브랜드가 CTV, DOOH, 온라인 영상 피드에 광고할 수 있는지를 제한해 온 값비싼 영상 제작 과정을 없애는 것이다."
-              },
-              {
-                "t": "p",
-                "x": "Idomoo는 자체 렌더링 엔진 VASCO와, API 및 MCP 연결로 받아들인 데이터에 따라 영상 레이어를 수정하는 영상 생성 모델 Strata, 그리고 자율 영상 에이전트 Lucas를 만들었다. 광고는 Idomoo 사업의 약 절반을 차지한다. 직원은 70명이고, 지금까지 7000만 달러를 투자받았다."
-              },
-              {
-                "t": "p",
-                "x": "Lucas는 8월부터 VXT와 통합돼 Samsung의 DOOH 네트워크 전반과 Samsung TV Plus FAST 채널의 미드롤 광고용 영상 광고를 생성한다. 다만 프리미엄 지면인 Samsung TVs의 홈 화면 광고에는 손대지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "공동창업자이자 CTO인 Danny Kalish는 에이전시가 수상작급 크리에이티브에 $50,000을 받을 수도 있고, generative-AI 제작 패키지를 그 가격의 10%에 팔 수도 있다며 “이제 선택할 수 있다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "IdomooとSamsung\nCTVにAI-made広告",
-          "body": "IdomooとSamsungは、AI-generated広告でCTVの制作費を抑える。",
-          "mini_headline": "CTV向けAI動画広告",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "広告主は今や、広告クリエイティブを生成する安価で手軽なAIツールを数多く手にしている。2007年創業の動画広告生成ベンダーIdomooは、Samsungの自動動画生成ツールVisual eXperience Transformation（VXT）のパートナーとなった。狙いは、CTV、DOOH、オンライン動画フィードに広告を出せるブランドを限ってきた高額な動画制作プロセスをなくすことだ。"
-              },
-              {
-                "t": "p",
-                "x": "Idomooは独自のレンダリングエンジンVASCOと、APIやMCP接続で取り込んだデータに基づいて動画レイヤーを変更する動画生成モデルStrata、さらに自律型の動画エージェントLucasを開発した。広告はIdomooの事業の約半分を占める。従業員は70人で、これまでに7000万ドルを調達している。"
-              },
-              {
-                "t": "p",
-                "x": "Lucasは8月からVXTに統合されており、SamsungのDOOHネットワーク全体と、Samsung TV PlusのFASTチャンネルのミッドロール広告向けに動画広告を生成している。ただし、プレミアム枠であるSamsung TVsのホーム画面広告には関与しない。"
-              },
-              {
-                "t": "p",
-                "x": "共同創業者でCTOのDanny Kalish氏によれば、エージェンシーは受賞級のクリエイティブに5万ドルを請求することもあれば、generative-AIによる制作パッケージをその10%の価格で売ることもできる。「今は選択肢がある」"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Idomoo与Samsung\nAI-made CTV广告",
-          "body": "Idomoo与Samsung推AI-generated广告，降低CTV与DOOH制作成本。",
-          "mini_headline": "面向CTV的AI视频广告",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "广告主如今有大量廉价易用的AI工具来生成广告创意。成立于2007年的视频广告生成供应商Idomoo，现已成为Samsung自动视频生成工具Visual eXperience Transformation（VXT）的合作伙伴。其目的是消除昂贵的视频制作流程，正是这一流程限制了哪些品牌能在CTV、DOOH和在线视频信息流上投放广告。"
-              },
-              {
-                "t": "p",
-                "x": "Idomoo自建了渲染引擎VASCO、可根据通过API和MCP连接导入的数据修改视频图层的视频生成模型Strata，以及自主视频代理Lucas。广告约占Idomoo业务的一半；公司有70名员工，迄今已融资7000万美元。"
-              },
-              {
-                "t": "p",
-                "x": "Lucas自8月起与VXT集成，为Samsung的DOOH网络以及Samsung TV Plus FAST频道的中插广告生成视频广告，但不会涉及Samsung TVs主屏幕广告这一高端版位。"
-              },
-              {
-                "t": "p",
-                "x": "联合创始人兼CTO Danny Kalish表示，代理商可能为获奖级创意收费5万美元，也可能以该价格的10%出售generative-AI制作套餐。“现在你有了选择。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Idomoo y Samsung apuestan por\nanuncios AI-made para CTV",
-          "body": "Idomoo y Samsung proponen anuncios AI-generated para abaratar la producción que aleja a las marcas de CTV y DOOH.",
-          "mini_headline": "Anuncios de video con IA para CTV",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-1024x949.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Los anunciantes tienen ahora una multitud de herramientas de IA baratas y sencillas para generar creatividades publicitarias. Idomoo, un proveedor de generación de anuncios en video fundado en 2007, es ahora socio de la herramienta automatizada de generación de video de Samsung, Visual eXperience Transformation (VXT). El objetivo es eliminar el costoso proceso de producción de video que antes limitaba qué marcas podían anunciarse en CTV, DOOH y feeds de video en línea."
-              },
-              {
-                "t": "p",
-                "x": "Idomoo desarrolló su propio motor de renderizado, VASCO, y un modelo de generación de video, Strata, que modifica capas de video a partir de datos recibidos mediante conexiones API y MCP, además de un agente de video autónomo, Lucas. La publicidad representa cerca de la mitad del negocio de Idomoo; la empresa tiene 70 empleados y ha recaudado 70 millones de dólares hasta la fecha."
-              },
-              {
-                "t": "p",
-                "x": "Lucas está integrado con VXT desde agosto y genera anuncios en video en toda la red DOOH de Samsung y para anuncios midroll en los canales FAST de Samsung TV Plus, pero no tocará los anuncios de la pantalla de inicio de los televisores Samsung (Samsung TVs), una ubicación premium."
-              },
-              {
-                "t": "p",
-                "x": "Una agencia podría cobrar 50.000 dólares por una creatividad premiada, o vender un paquete de producción con generative-AI por el 10% de ese precio, dijo el cofundador y CTO Danny Kalish. “Ahora tienes la opción”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "bundeskartellamt-ai-shopping-agents",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
-      "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
-      "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
-      "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-            "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
+            "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+            "cap": "[그래픽] 개인용 AI 에이전트 출시·개발 현황"
           },
           {
             "t": "p",
-            "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 사건을 개시하거나 위법 기업을 지목하거나 새 규칙을 제안하는 문서는 아니다. AI 에이전트 때문에 앞으로 어디서 경쟁 문제가 생길지를 짚는다."
+            "x": "반면 3일 오픈AI의 '닷츠'에 올리브영, 무신사, G마켓, 컬리 등이 참여한 데 이어, 10일 국내 오픈한 메타의 '뮤즈'에도 G마켓, 11번가, 무신사, CJ온스타일 등이 초기 파트너로 합류했다. 다만 G마켓 등 일부를 제외하면 최종 주문과 결제는 자사 앱·웹으로 연결하고 있다."
           },
           {
             "t": "p",
-            "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에 발을 걸치고 있다. 그래서 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트 민간 투자는 2025년 약 80억 달러였다. 2026년 6월에는 웹사이트 요청의 약 58%가 자동화 시스템에서 나왔고, 사람은 약 43%였다."
-          },
-          {
-            "t": "p",
-            "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 이용한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나나 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매를 더 크게 좌우할 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
-          },
-          {
-            "t": "p",
-            "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행의 상당 부분을 이미 다룬다고 밝혔다."
+            "x": "오린아 LS증권 수석연구원은 \"올해가 숫자 싸움이었다면 내년은 '쇼핑의 입구' 싸움이 될 것\"이라고 진단했다. 미래에셋증권은 국내 AI 에이전트 경유 온라인쇼핑 거래액이 올해 9천억원에서 2030년 35조7천억원 규모로 커질 것으로 전망했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "German cartel office warns AI\nshopping agents may favor owners",
-          "body": "Germany's Bundeskartellamt finds Amazon, Microsoft and Google in nearly every layer of the AI agent technology stack.",
-          "mini_headline": "Bundeskartellamt flags AI agents",
+        "ko": {
+          "headline": "유통가, AI 비서에\n엇갈린 셈법",
+          "body": "쿠팡은 외부 AI 에이전트를 막고 G마켓·무신사는 메타·오픈AI 채널에 합류했다.",
+          "mini_headline": "AI 비서\n유통가 셈법",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "German cartel office warns AI shopping agents may shop for their owners, not for users"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AI 에이전트 (PG)"
               },
               {
                 "t": "p",
-                "x": "Germany's Bundeskartellamt published a 97-page working paper, \"Agentic AI and competition: New risks for digital markets?\", on December 8, 2026. It opens no case, names no company as breaking the law and proposes no new rules; it maps where future competition problems could arise from AI agents."
+                "x": "AI가 상품 검색부터 비교, 주문까지 대신 처리하는 '에이전틱 커머스'가 확산하면서 국내 유통업계의 대응 전략이 외부 AI 접근을 제한하는 '폐쇄형', 글로벌 빅테크 AI와 손잡는 '개방형', 자체 AI 인프라나 노출 최적화에 주력하는 '독자형'으로 엇갈리고 있다."
               },
               {
                 "t": "p",
-                "x": "Amazon, Microsoft and Google are active in almost all layers of the AI agent technology stack, letting customers source \"a very large part, or even the entirety, of the technology stack for AI agents from a single provider.\" Private investment in AI agents was around $8 billion in 2025, and automated systems made around 58% of website requests in June 2026, against around 43% for humans."
+                "x": "쿠팡은 지난 4일부터 사전 서면 승인 없는 외부 AI 에이전트의 접근을 제한하는 이용정책을 시행하고 있고, 네이버도 2일부터 AI 쇼핑 에이전트 앱 '피클'을 통한 계정 로그인 연동을 제한했다. 외부 AI가 최저가만 비교해 구매를 처리하면 앱 내 검색 광고 노출 기회와 고객 탐색 데이터가 줄어들기 때문이다."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[그래픽] 개인용 AI 에이전트 출시·개발 현황"
               },
               {
                 "t": "p",
-                "x": "The paper lists risks including self-preferencing in distribution, lock-in through personal context, steering and \"hyper-nudging\" and agentic collusion. An agent that shows one or a few options could exert more influence over purchases than search results pages. \"Some marketplaces and online retailers fear losing direct contact with users because of shopping agents,\" it notes, but blocking them \"could also hamper competition and innovation in shopping agents.\""
+                "x": "반면 3일 오픈AI의 '닷츠'에 올리브영, 무신사, G마켓, 컬리 등이 참여한 데 이어, 10일 국내 오픈한 메타의 '뮤즈'에도 G마켓, 11번가, 무신사, CJ온스타일 등이 초기 파트너로 합류했다. 다만 G마켓 등 일부를 제외하면 최종 주문과 결제는 자사 앱·웹으로 연결하고 있다."
               },
               {
                 "t": "p",
-                "x": "The authority says existing tools, including the Digital Markets Act and Section 19a of the German Competition Act, already cover many of these practices."
+                "x": "오린아 LS증권 수석연구원은 \"올해가 숫자 싸움이었다면 내년은 '쇼핑의 입구' 싸움이 될 것\"이라고 진단했다. 미래에셋증권은 국내 AI 에이전트 경유 온라인쇼핑 거래액이 올해 9천억원에서 2030년 35조7천억원 규모로 커질 것으로 전망했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
-          "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
-          "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
+        "en": {
+          "headline": "Retailers split on how to\nhandle AI shopping assistants",
+          "body": "Coupang blocked outside AI agents, while Gmarket and Musinsa joined Meta and OpenAI channels.",
+          "mini_headline": "Retailers weigh AI assistants",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AI agents (PG)"
               },
               {
                 "t": "p",
-                "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 사건을 개시하거나 위법 기업을 지목하거나 새 규칙을 제안하는 문서는 아니다. AI 에이전트 때문에 앞으로 어디서 경쟁 문제가 생길지를 짚는다."
+                "x": "As 'agentic commerce,' in which AI handles everything from product search to comparison and ordering, spreads, domestic retailers' strategies are diverging into a 'closed' model that restricts outside AI access, an 'open' model that partners with global big tech AI, and an 'independent' model focused on in-house AI infrastructure or visibility optimization."
               },
               {
                 "t": "p",
-                "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에 발을 걸치고 있다. 그래서 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트 민간 투자는 2025년 약 80억 달러였다. 2026년 6월에는 웹사이트 요청의 약 58%가 자동화 시스템에서 나왔고, 사람은 약 43%였다."
+                "x": "Coupang has enforced a usage policy since the 4th that restricts access by outside AI agents without prior written approval, and Naver has also restricted account login linking through the AI shopping agent app 'Pickle' since the 2nd. When outside AI compares only the lowest prices and processes purchases, in-app search ad exposure and customer browsing data shrink."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[Graphic] Launch and development status of personal AI agents"
               },
               {
                 "t": "p",
-                "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 이용한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나나 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매를 더 크게 좌우할 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
+                "x": "By contrast, after Olive Young, Musinsa, Gmarket, Kurly and others joined OpenAI's 'Dots' on the 3rd, Gmarket, 11st, Musinsa, CJ OnStyle and others signed on as early partners for Meta's 'Muse,' which opened in Korea on the 10th. Except for some, such as Gmarket, however, final orders and payment are routed to the companies' own apps and websites."
               },
               {
                 "t": "p",
-                "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행의 상당 부분을 이미 다룬다고 밝혔다."
+                "x": "Oh Rin-a, senior research fellow at LS Securities, said, \"If this year was a battle of numbers, next year will be a battle for the 'entrance to shopping.'\" Mirae Asset Securities projected that domestic online shopping transactions via AI agents will grow from 9천억원 this year to 35조7천억원 in 2030."
               }
             ]
           }
         },
         "ja": {
-          "headline": "独カルテル庁、AIの買い物\nエージェントの自社優遇を警告",
-          "body": "独当局は、Amazon・Microsoft・GoogleがAI基盤のほぼ全層にいるとみる。",
-          "mini_headline": "Bundeskartellamt、AIエージェントを問題視",
+          "headline": "流通業界、AIアシスタントに\n分かれる思惑",
+          "body": "Coupangは外部AIを遮断し、GマーケットらはMetaとOpenAIに合流した。",
+          "mini_headline": "AIアシスタントと流通業界の思惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "独カルテル庁、AIの買い物エージェントが利用者ではなく運営者のために買い物をする恐れがあると警告"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AIエージェント (PG)"
               },
               {
                 "t": "p",
-                "x": "ドイツ連邦カルテル庁（Bundeskartellamt）は2026年12月8日、97ページのワーキングペーパー「Agentic AI and competition: New risks for digital markets?」を公表した。案件の手続きを開始するものでも、違法行為をした企業を名指しするものでも、新たなルールを提案するものでもない。AIエージェントによって今後どこで競争上の問題が生じうるかを整理したものだ。"
+                "x": "AIが商品検索から比較、注文までを代わりに処理する「エージェンティック・コマース」が広がる中、韓国の流通業界の対応戦略は、外部AIのアクセスを制限する「閉鎖型」、グローバルビッグテックのAIと手を組む「開放型」、自社AIインフラや露出最適化に注力する「独自型」に分かれている。"
               },
               {
                 "t": "p",
-                "x": "Amazon、Microsoft、GoogleはAIエージェントの技術スタックのほぼすべての層で事業を展開しており、顧客は「AIエージェント向け技術スタックの非常に大きな部分、あるいはその全体を単一の事業者から」調達できる。AIエージェントへの民間投資は2025年に約80億ドルで、2026年6月にはウェブサイトへのリクエストの約58%を自動化システムが占め、人間は約43%だった。"
+                "x": "Coupangは4日から、事前の書面承認のない外部AIエージェントのアクセスを制限する利用ポリシーを施行しており、Naverも2日からAIショッピングエージェントアプリ「Pickle」を通じたアカウントのログイン連携を制限した。外部AIが最安値だけを比較して購入を処理すると、アプリ内の検索広告の露出機会と顧客の探索データが減るためだ。"
               },
-              {
-                "t": "p",
-                "x": "ペーパーは、流通における自社優遇、個人的なコンテキストによるロックイン、誘導や「ハイパーナッジング（hyper-nudging）」、エージェント同士の共謀といったリスクを挙げる。選択肢を一つか少数しか示さないエージェントは、検索結果ページよりも購買に大きな影響を及ぼしうる。「一部のマーケットプレイスやオンライン小売業者は、ショッピングエージェントのせいで利用者との直接の接点を失うことを懸念している」としつつ、それらを締め出せば「ショッピングエージェントにおける競争とイノベーションを阻害する可能性もある」と指摘している。"
-              },
-              {
-                "t": "p",
-                "x": "同庁は、デジタル市場法（Digital Markets Act）やドイツ競争制限禁止法（German Competition Act）第19a条など既存の手段で、こうした行為の多くはすでにカバーされているとしている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "德国反垄断机构警告\nAI购物代理或偏袒运营方",
-          "body": "德国卡特尔局发现，Amazon、Microsoft和Google几乎遍布AI代理技术栈。",
-          "mini_headline": "Bundeskartellamt关注AI代理",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "德国反垄断机构警告：AI购物代理可能为其所有者而非用户购物"
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[グラフィック] 個人向けAIエージェントの発売・開発状況"
               },
               {
                 "t": "p",
-                "x": "德国联邦卡特尔局（Bundeskartellamt）于2026年12月8日发布了一份97页的工作文件《Agentic AI and competition: New risks for digital markets?》。该文件没有立案，没有点名任何违法企业，也没有提出新规则，而是梳理了AI代理未来可能在哪些方面引发竞争问题。"
+                "x": "一方、3日にOpenAIの「Dots」にOlive Young、Musinsa、Gマーケット、Kurlyなどが参加したのに続き、10日に韓国で始まったMetaの「Muse」にもGマーケット、11st、Musinsa、CJ OnStyleなどが初期パートナーとして加わった。ただしGマーケットなど一部を除き、最終的な注文と決済は自社アプリ・ウェブにつないでいる。"
               },
               {
                 "t": "p",
-                "x": "Amazon、Microsoft和Google几乎活跃于AI代理技术栈的所有层级，使客户能够“从单一供应商处获取AI代理技术栈的很大一部分，甚至全部”。2025年，AI代理领域的私人投资约为80亿美元；2026年6月，约58%的网站请求来自自动化系统，人类约占43%。"
-              },
-              {
-                "t": "p",
-                "x": "文件列出的风险包括分发环节的自我优待、通过个人语境形成的锁定、引导和“超级助推”（hyper-nudging），以及代理之间的合谋。只展示一个或少数几个选项的代理，对购买决定的影响可能大于搜索结果页面。文件指出，“一些市场平台和在线零售商担心因购物代理而失去与用户的直接联系”，但屏蔽购物代理“也可能妨碍购物代理领域的竞争与创新”。"
-              },
-              {
-                "t": "p",
-                "x": "该机构表示，包括《数字市场法》（Digital Markets Act）和《德国反限制竞争法》（German Competition Act）第19a条在内的现有工具，已经覆盖了其中许多做法。"
+                "x": "LS証券のオ・リナ首席研究員は「今年が数字の戦いだったとすれば、来年は『ショッピングの入口』の戦いになる」と分析した。未来アセット証券は、韓国内のAIエージェント経由のオンラインショッピング取引額が今年の9천억원(9千億ウォン)から2030年には35조7천억원(35兆7千億ウォン)に拡大すると予測した。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Alemania avisa: la IA de compras\npodría favorecer a sus dueños",
-          "body": "El Bundeskartellamt alemán sitúa a Amazon, Microsoft y Google en casi todas las capas de los agentes de IA.",
-          "mini_headline": "El Bundeskartellamt señala a los agentes de IA",
+          "headline": "El comercio minorista, dividido\nante los asistentes de AI",
+          "body": "Coupang bloqueó agentes de AI externos y Gmarket y Musinsa se sumaron a canales de Meta y OpenAI.",
+          "mini_headline": "Los minoristas ante los asistentes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "La autoridad alemana de competencia advierte que los agentes de compra con IA podrían comprar para sus dueños, no para los usuarios"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "Agentes de AI (PG)"
               },
               {
                 "t": "p",
-                "x": "El Bundeskartellamt alemán publicó el 8 de diciembre de 2026 un documento de trabajo de 97 páginas, “Agentic AI and competition: New risks for digital markets?”. No abre ningún caso, no señala a ninguna empresa por infringir la ley ni propone nuevas normas; traza dónde podrían surgir futuros problemas de competencia a raíz de los agentes de IA."
+                "x": "A medida que se extiende el 'comercio agéntico', en el que la AI se encarga de todo, desde la búsqueda de productos hasta la comparación y el pedido, las estrategias del comercio minorista del país se dividen entre un modelo 'cerrado', que restringe el acceso de AI externas, uno 'abierto', que se alía con la AI de las grandes tecnológicas globales, y uno 'propio', centrado en infraestructura de AI propia u optimización de la visibilidad."
               },
               {
                 "t": "p",
-                "x": "Amazon, Microsoft y Google están presentes en casi todas las capas de la pila tecnológica de los agentes de IA, lo que permite a los clientes obtener “una parte muy grande, o incluso la totalidad, de la pila tecnológica para agentes de IA de un solo proveedor”. La inversión privada en agentes de IA rondó los 8.000 millones de dólares en 2025, y los sistemas automatizados generaron alrededor del 58% de las solicitudes a sitios web en junio de 2026, frente a cerca del 43% de los humanos."
+                "x": "Coupang aplica desde el día 4 una política de uso que restringe el acceso de agentes de AI externos sin autorización previa por escrito, y Naver también restringió desde el día 2 la vinculación de inicio de sesión de cuentas a través de la app de agente de compras con AI 'Pickle'. Si una AI externa solo compara precios mínimos y procesa la compra, se reducen las oportunidades de exposición de anuncios de búsqueda dentro de la app y los datos de navegación de los clientes."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[Gráfico] Estado de lanzamiento y desarrollo de agentes de AI personales"
               },
               {
                 "t": "p",
-                "x": "El documento enumera riesgos como el autotrato preferente en la distribución, la dependencia a través del contexto personal, la orientación y el “hyper-nudging” y la colusión entre agentes. Un agente que muestra una o unas pocas opciones podría influir más en las compras que las páginas de resultados de búsqueda. “Algunos marketplaces y minoristas en línea temen perder el contacto directo con los usuarios a causa de los agentes de compra”, señala, pero bloquearlos “también podría frenar la competencia y la innovación en los agentes de compra”."
+                "x": "En cambio, después de que Olive Young, Musinsa, Gmarket, Kurly y otros se sumaran el día 3 a 'Dots' de OpenAI, Gmarket, 11st, Musinsa, CJ OnStyle y otros se incorporaron como socios iniciales a 'Muse' de Meta, lanzado en el país el día 10. Sin embargo, salvo algunos como Gmarket, el pedido final y el pago se derivan a sus propias apps y webs."
               },
               {
                 "t": "p",
-                "x": "La autoridad afirma que las herramientas existentes, incluida la Digital Markets Act y la sección 19a de la Ley alemana de Competencia, ya cubren muchas de estas prácticas."
+                "x": "Oh Rin-a, investigadora sénior de LS Securities, señaló: \"Si este año fue una batalla de números, el próximo será una batalla por la 'entrada a las compras'\". Mirae Asset Securities prevé que el volumen de compras en línea realizadas a través de agentes de AI en el país crezca de 9천억원 este año a 35조7천억원 en 2030."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "零售业面对AI助手\n各打各的算盘",
+          "body": "酷澎封堵外部AI代理，G Market、Musinsa则加入Meta与OpenAI渠道。",
+          "mini_headline": "AI助手\n零售业的算盘",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AI代理 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "随着由AI代为完成商品搜索、比价乃至下单的“代理式电商”不断扩散，韩国国内零售业的应对策略出现分化：限制外部AI访问的“封闭型”、与全球科技巨头AI合作的“开放型”，以及专注于自建AI基础设施或曝光优化的“自主型”。"
+              },
+              {
+                "t": "p",
+                "x": "酷澎自4日起实施新的使用政策，限制未经事先书面许可的外部AI代理访问；NAVER也从2日起限制通过AI购物代理应用“Pickle”进行账户登录关联。原因在于，一旦外部AI只比较最低价并完成购买，应用内搜索广告的曝光机会和顾客浏览数据都会减少。"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[图表] 个人AI代理发布与开发现状"
+              },
+              {
+                "t": "p",
+                "x": "相比之下，3日Olive Young、Musinsa、G Market、Kurly等加入了OpenAI的“Dots”，10日在韩国上线的Meta“Muse”也迎来G Market、11번가、Musinsa、CJ ONSTYLE等首批合作伙伴。不过除G Market等少数平台外，最终下单和支付仍跳转至各自的应用和网站。"
+              },
+              {
+                "t": "p",
+                "x": "LS证券首席研究员吴琳雅判断：“如果说今年是数字之争，明年将是‘购物入口’之争。”未来资产证券预测，韩国经由AI代理的网购交易额将从今年的9천억원增至2030年的35조7천억원规模。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "독일 경쟁당국 경고\n쇼핑 AI의 자사 우대",
-          "body": "Amazon·Microsoft·Google이 AI 에이전트 스택 전반에 포진했다.",
-          "mini_headline": "Bundeskartellamt, AI 에이전트 지적",
+        "en": {
+          "headline": "Retailers split on how to\nhandle AI shopping assistants",
+          "body": "Coupang blocked outside AI agents, while Gmarket and Musinsa joined Meta and OpenAI channels.",
+          "mini_headline": "Retailers weigh AI assistants",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "독일 경쟁당국, AI 쇼핑 에이전트가 사용자가 아닌 운영사를 위해 쇼핑할 수 있다고 경고"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AI agents (PG)"
               },
               {
                 "t": "p",
-                "x": "독일 연방카르텔청(Bundeskartellamt)은 2026년 12월 8일 97쪽 분량의 워킹페이퍼 “Agentic AI and competition: New risks for digital markets?”를 발표했다. 이 문서는 사건을 개시하지도, 위법 기업을 지목하지도, 새 규칙을 제안하지도 않는다. AI 에이전트로 인해 앞으로 어디서 경쟁 문제가 생길 수 있는지를 짚는다."
+                "x": "As 'agentic commerce,' in which AI handles everything from product search to comparison and ordering, spreads, domestic retailers' strategies are diverging into a 'closed' model that restricts outside AI access, an 'open' model that partners with global big tech AI, and an 'independent' model focused on in-house AI infrastructure or visibility optimization."
               },
               {
                 "t": "p",
-                "x": "Amazon, Microsoft, Google은 AI 에이전트 기술 스택의 거의 모든 계층에서 활동하고 있어, 고객은 “AI 에이전트 기술 스택의 매우 큰 부분, 또는 전체를 단일 공급자에게서” 조달할 수 있다. AI 에이전트에 대한 민간 투자는 2025년 약 80억 달러였고, 2026년 6월 웹사이트 요청의 약 58%를 자동화 시스템이 차지했다. 사람은 약 43%였다."
+                "x": "Coupang has enforced a usage policy since the 4th that restricts access by outside AI agents without prior written approval, and Naver has also restricted account login linking through the AI shopping agent app 'Pickle' since the 2nd. When outside AI compares only the lowest prices and processes purchases, in-app search ad exposure and customer browsing data shrink."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[Graphic] Launch and development status of personal AI agents"
               },
               {
                 "t": "p",
-                "x": "문서는 유통 단계의 자사 우대, 개인 맥락을 통한 락인, 유도와 “하이퍼 넛징(hyper-nudging)”, 에이전트 간 담합 등을 위험으로 꼽았다. 선택지를 하나 또는 몇 개만 보여주는 에이전트는 검색 결과 페이지보다 구매에 더 큰 영향을 미칠 수 있다. 문서는 “일부 마켓플레이스와 온라인 소매업체는 쇼핑 에이전트 때문에 사용자와의 직접 접점을 잃을까 우려한다”면서도, 이를 막으면 “쇼핑 에이전트의 경쟁과 혁신도 저해할 수 있다”고 짚었다."
+                "x": "By contrast, after Olive Young, Musinsa, Gmarket, Kurly and others joined OpenAI's 'Dots' on the 3rd, Gmarket, 11st, Musinsa, CJ OnStyle and others signed on as early partners for Meta's 'Muse,' which opened in Korea on the 10th. Except for some, such as Gmarket, however, final orders and payment are routed to the companies' own apps and websites."
               },
               {
                 "t": "p",
-                "x": "당국은 디지털 시장법(Digital Markets Act)과 독일 경쟁제한방지법(German Competition Act) 제19a조 등 기존 수단이 이런 관행 상당수를 이미 다루고 있다고 밝혔다."
+                "x": "Oh Rin-a, senior research fellow at LS Securities, said, \"If this year was a battle of numbers, next year will be a battle for the 'entrance to shopping.'\" Mirae Asset Securities projected that domestic online shopping transactions via AI agents will grow from 9천억원 this year to 35조7천억원 in 2030."
               }
             ]
           }
         },
         "ja": {
-          "headline": "独カルテル庁、AIの買い物\nエージェントの自社優遇を警告",
-          "body": "独当局は、Amazon・Microsoft・GoogleがAI基盤のほぼ全層にいるとみる。",
-          "mini_headline": "Bundeskartellamt、AIエージェントを問題視",
+          "headline": "流通業界、AIアシスタントに\n分かれる思惑",
+          "body": "Coupangは外部AIを遮断し、GマーケットらはMetaとOpenAIに合流した。",
+          "mini_headline": "AIアシスタントと流通業界の思惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "独カルテル庁、AIの買い物エージェントが利用者ではなく運営者のために買い物をする恐れがあると警告"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AIエージェント (PG)"
               },
               {
                 "t": "p",
-                "x": "ドイツ連邦カルテル庁（Bundeskartellamt）は2026年12月8日、97ページのワーキングペーパー「Agentic AI and competition: New risks for digital markets?」を公表した。案件の手続きを開始するものでも、違法行為をした企業を名指しするものでも、新たなルールを提案するものでもない。AIエージェントによって今後どこで競争上の問題が生じうるかを整理したものだ。"
+                "x": "AIが商品検索から比較、注文までを代わりに処理する「エージェンティック・コマース」が広がる中、韓国の流通業界の対応戦略は、外部AIのアクセスを制限する「閉鎖型」、グローバルビッグテックのAIと手を組む「開放型」、自社AIインフラや露出最適化に注力する「独自型」に分かれている。"
               },
               {
                 "t": "p",
-                "x": "Amazon、Microsoft、GoogleはAIエージェントの技術スタックのほぼすべての層で事業を展開しており、顧客は「AIエージェント向け技術スタックの非常に大きな部分、あるいはその全体を単一の事業者から」調達できる。AIエージェントへの民間投資は2025年に約80億ドルで、2026年6月にはウェブサイトへのリクエストの約58%を自動化システムが占め、人間は約43%だった。"
+                "x": "Coupangは4日から、事前の書面承認のない外部AIエージェントのアクセスを制限する利用ポリシーを施行しており、Naverも2日からAIショッピングエージェントアプリ「Pickle」を通じたアカウントのログイン連携を制限した。外部AIが最安値だけを比較して購入を処理すると、アプリ内の検索広告の露出機会と顧客の探索データが減るためだ。"
               },
-              {
-                "t": "p",
-                "x": "ペーパーは、流通における自社優遇、個人的なコンテキストによるロックイン、誘導や「ハイパーナッジング（hyper-nudging）」、エージェント同士の共謀といったリスクを挙げる。選択肢を一つか少数しか示さないエージェントは、検索結果ページよりも購買に大きな影響を及ぼしうる。「一部のマーケットプレイスやオンライン小売業者は、ショッピングエージェントのせいで利用者との直接の接点を失うことを懸念している」としつつ、それらを締め出せば「ショッピングエージェントにおける競争とイノベーションを阻害する可能性もある」と指摘している。"
-              },
-              {
-                "t": "p",
-                "x": "同庁は、デジタル市場法（Digital Markets Act）やドイツ競争制限禁止法（German Competition Act）第19a条など既存の手段で、こうした行為の多くはすでにカバーされているとしている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "德国反垄断机构警告\nAI购物代理或偏袒运营方",
-          "body": "德国卡特尔局发现，Amazon、Microsoft和Google几乎遍布AI代理技术栈。",
-          "mini_headline": "Bundeskartellamt关注AI代理",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "德国反垄断机构警告：AI购物代理可能为其所有者而非用户购物"
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[グラフィック] 個人向けAIエージェントの発売・開発状況"
               },
               {
                 "t": "p",
-                "x": "德国联邦卡特尔局（Bundeskartellamt）于2026年12月8日发布了一份97页的工作文件《Agentic AI and competition: New risks for digital markets?》。该文件没有立案，没有点名任何违法企业，也没有提出新规则，而是梳理了AI代理未来可能在哪些方面引发竞争问题。"
+                "x": "一方、3日にOpenAIの「Dots」にOlive Young、Musinsa、Gマーケット、Kurlyなどが参加したのに続き、10日に韓国で始まったMetaの「Muse」にもGマーケット、11st、Musinsa、CJ OnStyleなどが初期パートナーとして加わった。ただしGマーケットなど一部を除き、最終的な注文と決済は自社アプリ・ウェブにつないでいる。"
               },
               {
                 "t": "p",
-                "x": "Amazon、Microsoft和Google几乎活跃于AI代理技术栈的所有层级，使客户能够“从单一供应商处获取AI代理技术栈的很大一部分，甚至全部”。2025年，AI代理领域的私人投资约为80亿美元；2026年6月，约58%的网站请求来自自动化系统，人类约占43%。"
-              },
-              {
-                "t": "p",
-                "x": "文件列出的风险包括分发环节的自我优待、通过个人语境形成的锁定、引导和“超级助推”（hyper-nudging），以及代理之间的合谋。只展示一个或少数几个选项的代理，对购买决定的影响可能大于搜索结果页面。文件指出，“一些市场平台和在线零售商担心因购物代理而失去与用户的直接联系”，但屏蔽购物代理“也可能妨碍购物代理领域的竞争与创新”。"
-              },
-              {
-                "t": "p",
-                "x": "该机构表示，包括《数字市场法》（Digital Markets Act）和《德国反限制竞争法》（German Competition Act）第19a条在内的现有工具，已经覆盖了其中许多做法。"
+                "x": "LS証券のオ・リナ首席研究員は「今年が数字の戦いだったとすれば、来年は『ショッピングの入口』の戦いになる」と分析した。未来アセット証券は、韓国内のAIエージェント経由のオンラインショッピング取引額が今年の9천억원(9千億ウォン)から2030年には35조7천억원(35兆7千億ウォン)に拡大すると予測した。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Alemania avisa: la IA de compras\npodría favorecer a sus dueños",
-          "body": "El Bundeskartellamt alemán sitúa a Amazon, Microsoft y Google en casi todas las capas de los agentes de IA.",
-          "mini_headline": "El Bundeskartellamt señala a los agentes de IA",
+          "headline": "El comercio minorista, dividido\nante los asistentes de AI",
+          "body": "Coupang bloqueó agentes de AI externos y Gmarket y Musinsa se sumaron a canales de Meta y OpenAI.",
+          "mini_headline": "Los minoristas ante los asistentes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/bundeskartellamt-ai-shopping-agents-self-preferencing-butler-single-option-tray.jpg",
-                "cap": "La autoridad alemana de competencia advierte que los agentes de compra con IA podrían comprar para sus dueños, no para los usuarios"
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "Agentes de AI (PG)"
               },
               {
                 "t": "p",
-                "x": "El Bundeskartellamt alemán publicó el 8 de diciembre de 2026 un documento de trabajo de 97 páginas, “Agentic AI and competition: New risks for digital markets?”. No abre ningún caso, no señala a ninguna empresa por infringir la ley ni propone nuevas normas; traza dónde podrían surgir futuros problemas de competencia a raíz de los agentes de IA."
+                "x": "A medida que se extiende el 'comercio agéntico', en el que la AI se encarga de todo, desde la búsqueda de productos hasta la comparación y el pedido, las estrategias del comercio minorista del país se dividen entre un modelo 'cerrado', que restringe el acceso de AI externas, uno 'abierto', que se alía con la AI de las grandes tecnológicas globales, y uno 'propio', centrado en infraestructura de AI propia u optimización de la visibilidad."
               },
               {
                 "t": "p",
-                "x": "Amazon, Microsoft y Google están presentes en casi todas las capas de la pila tecnológica de los agentes de IA, lo que permite a los clientes obtener “una parte muy grande, o incluso la totalidad, de la pila tecnológica para agentes de IA de un solo proveedor”. La inversión privada en agentes de IA rondó los 8.000 millones de dólares en 2025, y los sistemas automatizados generaron alrededor del 58% de las solicitudes a sitios web en junio de 2026, frente a cerca del 43% de los humanos."
+                "x": "Coupang aplica desde el día 4 una política de uso que restringe el acceso de agentes de AI externos sin autorización previa por escrito, y Naver también restringió desde el día 2 la vinculación de inicio de sesión de cuentas a través de la app de agente de compras con AI 'Pickle'. Si una AI externa solo compara precios mínimos y procesa la compra, se reducen las oportunidades de exposición de anuncios de búsqueda dentro de la app y los datos de navegación de los clientes."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[Gráfico] Estado de lanzamiento y desarrollo de agentes de AI personales"
               },
               {
                 "t": "p",
-                "x": "El documento enumera riesgos como el autotrato preferente en la distribución, la dependencia a través del contexto personal, la orientación y el “hyper-nudging” y la colusión entre agentes. Un agente que muestra una o unas pocas opciones podría influir más en las compras que las páginas de resultados de búsqueda. “Algunos marketplaces y minoristas en línea temen perder el contacto directo con los usuarios a causa de los agentes de compra”, señala, pero bloquearlos “también podría frenar la competencia y la innovación en los agentes de compra”."
+                "x": "En cambio, después de que Olive Young, Musinsa, Gmarket, Kurly y otros se sumaran el día 3 a 'Dots' de OpenAI, Gmarket, 11st, Musinsa, CJ OnStyle y otros se incorporaron como socios iniciales a 'Muse' de Meta, lanzado en el país el día 10. Sin embargo, salvo algunos como Gmarket, el pedido final y el pago se derivan a sus propias apps y webs."
               },
               {
                 "t": "p",
-                "x": "La autoridad afirma que las herramientas existentes, incluida la Digital Markets Act y la sección 19a de la Ley alemana de Competencia, ya cubren muchas de estas prácticas."
+                "x": "Oh Rin-a, investigadora sénior de LS Securities, señaló: \"Si este año fue una batalla de números, el próximo será una batalla por la 'entrada a las compras'\". Mirae Asset Securities prevé que el volumen de compras en línea realizadas a través de agentes de AI en el país crezca de 9천억원 este año a 35조7천억원 en 2030."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "零售业面对AI助手\n各打各的算盘",
+          "body": "酷澎封堵外部AI代理，G Market、Musinsa则加入Meta与OpenAI渠道。",
+          "mini_headline": "AI助手\n零售业的算盘",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
+                "cap": "AI代理 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "随着由AI代为完成商品搜索、比价乃至下单的“代理式电商”不断扩散，韩国国内零售业的应对策略出现分化：限制外部AI访问的“封闭型”、与全球科技巨头AI合作的“开放型”，以及专注于自建AI基础设施或曝光优化的“自主型”。"
+              },
+              {
+                "t": "p",
+                "x": "酷澎自4日起实施新的使用政策，限制未经事先书面许可的外部AI代理访问；NAVER也从2日起限制通过AI购物代理应用“Pickle”进行账户登录关联。原因在于，一旦外部AI只比较最低价并完成购买，应用内搜索广告的曝光机会和顾客浏览数据都会减少。"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
+                "cap": "[图表] 个人AI代理发布与开发现状"
+              },
+              {
+                "t": "p",
+                "x": "相比之下，3日Olive Young、Musinsa、G Market、Kurly等加入了OpenAI的“Dots”，10日在韩国上线的Meta“Muse”也迎来G Market、11번가、Musinsa、CJ ONSTYLE等首批合作伙伴。不过除G Market等少数平台外，最终下单和支付仍跳转至各自的应用和网站。"
+              },
+              {
+                "t": "p",
+                "x": "LS证券首席研究员吴琳雅判断：“如果说今年是数字之争，明年将是‘购物入口’之争。”未来资产证券预测，韩国经由AI代理的网购交易额将从今年的9천억원增至2030年的35조7천억원规模。"
               }
             ]
           }

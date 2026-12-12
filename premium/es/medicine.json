@@ -7570,6 +7570,107 @@
           "x": "El ministerio espera que la revisión garantice un suministro estable de los dispositivos médicos que necesitan los pacientes y prevé seguir mejorando el sistema de gestión de seguridad de los dispositivos médicos con la seguridad de la población como máxima prioridad."
         }
       ]
+    },
+    "medicine/pcavision-ai-ultrasound-prostate": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PCAVISION fue un estudio diagnóstico prospectivo, multicéntrico, pareado y de no inferioridad realizado en los Países Bajos. Hombres sin biopsia previa (Biopsy-naive) con indicación de MRI se sometieron tanto a MRI como a ecografía multiparamétrica AI-assisted (mpUS), y cada prueba identificó de forma independiente lesiones sospechosas para biopsia dirigida. El resultado principal fue la detección de cáncer de próstata clínicamente significativo (ISUP grado ≥2); el margen de no inferioridad fue de -5%."
+        },
+        {
+          "t": "p",
+          "x": "Entre 352 hombres con exploraciones pareadas evaluables, se detectó ISUP grado 2 o superior en 86 (24·4%) participantes con mpUS AI-assisted y en 93 (26·4%) con MRI (diferencia -2·0% [95% CI -6·1 a 2·1]). La detección de ISUP grado 3 o superior fue del 16·8% con mpUS AI-assisted y del 17·1% con MRI (diferencia -0·3%). 94 (20%) participantes inscritos fueron excluidos por problemas mpUS-related (relacionados con la mpUS)."
+        },
+        {
+          "t": "p",
+          "x": "No se demostró la no inferioridad de la mpUS AI-assisted para el cáncer de próstata ISUP grado 2 o superior. Sin embargo, los análisis de enfermedad de mayor grado (ISUP ≥2 con crecimiento cribiforme o carcinoma intraductal e ISUP ≥3) se mantuvieron dentro del margen de no inferioridad. La mpUS AI-assisted muestra potencial para detectar cáncer de próstata de mayor grado y podría favorecer un mejor acceso al diagnóstico del cáncer de próstata."
+        }
+      ]
+    },
+    "medicine/natcomms-brain-tumour-human-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La inteligencia artificial (AI) se evalúa cada vez más por su capacidad para mejorar el rendimiento de expertos humanos, pero el paradigma inverso, un agente de AI apoyado por un experto humano, rara vez se estudia. Aquí investigamos ambas direcciones de la colaboración human-AI en la evaluación de imágenes de tumores cerebrales. Once radiólogos certificados evalúan 564 casos de diez conjuntos de datos y cuatro países en un estudio de lectura prospectivo, multilector, aleatorizado y cruzado, en el que predicen el realce de contraste solo a partir de la resonancia magnética previa al contraste, con y sin apoyo de segmentación por AI."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
+          "cap": "Fig. 1: Impacto del apoyo en el rendimiento del agente."
+        },
+        {
+          "t": "p",
+          "x": "La precisión y la confianza, así como su alineación, mejoran para ambos agentes cuando cada uno apoya al otro. El apoyo de AI eleva la precisión equilibrada de los radiólogos de 0.698 a 0.743 y reduce el tiempo de informe de 45.6 a 30.6 segundos por caso. La aportación de los radiólogos eleva la precisión equilibrada de la AI de 0.824 a 0.842 y su correlación confianza-precisión de −0.078 a 0.272. Surgen ganancias sinérgicas cuando humano y AI se apoyan mutuamente, lo que subraya el valor del aumento bidireccional frente al reemplazo."
+        }
+      ]
+    },
+    "medicine/dermasensor-uk-nz-expansion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Desde su autorización De Novo de la FDA en 2024, la empresa ha superado los 1,000 proveedores en US entre cientos de grupos médicos clientes. El dispositivo también está registrado ahora como dispositivo Class IIb ante la MHRA en UK y ante Medsafe en Nueva Zelanda."
+        },
+        {
+          "t": "p",
+          "x": "Hasta la fecha, la tecnología de DermaSensor ha escaneado más de 60,000 lesiones cutáneas sospechosas a través de más de 1,000 proveedores. Estos hitos se suman al CE Mark Class IIb de la empresa bajo el EU MDR y a su reciente lanzamiento comercial en Alemania."
+        },
+        {
+          "t": "p",
+          "x": "A diferencia de las tecnologías convencionales basadas en imágenes que evalúan las características visuales de las lesiones cutáneas, DermaSensor combina la espectroscopia de dispersión elástica (ESS) patentada con inteligencia artificial para evaluar rasgos a nivel celular de la lesión bajo la superficie de la piel, y ofrece resultados inmediatos de riesgo de cáncer de piel para apoyar la toma de decisiones clínicas."
+        },
+        {
+          "t": "p",
+          "x": "“Nuestra rápida adopción en US, junto con estas autorizaciones regulatorias adicionales en el extranjero, posiciona a DermaSensor para seguir transformando la detección y la atención del cáncer de piel en todo el mundo con su solución líder del sector”, dijo Cody Simmons, Co-Founder y CEO de DermaSensor."
+        }
+      ]
+    },
+    "medicine/danafarber-patient-neighborhoods": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Un nuevo sistema AI-based diseñado por investigadores del Dana-Farber Cancer Institute agrupa a pacientes tratados previamente por cáncer en “vecindarios” de pacientes con biomarcadores genéticos u otros similares –pero no necesariamente con tipos de cáncer similares– y asocia estos grupos con tendencias de respuesta al tratamiento. El sistema, descrito hoy en Cell, está diseñado por ahora solo para investigación."
+        },
+        {
+          "t": "p",
+          "x": "A partir del conjunto de datos del Profile Project, con más de 20,000 pacientes, el equipo usó aprendizaje profundo para analizar la similitud genómica entre pacientes. Un modelo pan-cáncer basado en datos de más de 16,000 pacientes creó 24 vecindarios pan-cáncer; solo cuatro estaban poblados mayoritariamente por un único tipo de cáncer."
+        },
+        {
+          "t": "p",
+          "x": "Se observó una conexión inesperada en un vecindario definido por deleciones del gen CDKN2A. Los pacientes de este grupo tenían menos probabilidades de lograr respuestas duraderas a la quimioterapia citotóxica, en cáncer de pulmón de células no pequeñas, cáncer de páncreas y cánceres de origen desconocido."
+        },
+        {
+          "t": "p",
+          "x": "“La visión que perseguimos es una AI agéntica auténtica, continua y en aprendizaje constante, que pueda desplegarse dentro de un sistema de salud”, afirma el autor principal, Eliezer Van Allen, MD."
+        }
+      ]
+    },
+    "medicine/mhra-pccp-ai-consultation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
+        },
+        {
+          "t": "p",
+          "x": "La Agencia Reguladora de Medicamentos y Productos Sanitarios (MHRA) publicó hoy, para consulta pública, un borrador de guía que podría facilitar a los fabricantes la modificación de software y dispositivos médicos de inteligencia artificial (AI), manteniendo salvaguardas claras para el rendimiento y la seguridad del producto."
+        },
+        {
+          "t": "p",
+          "x": "Los Planes de Control de Cambios Predeterminados (PCCPs) permitirían a los fabricantes planificar por adelantado ciertos cambios en un dispositivo médico AI-enabled y acordarlos con los organismos aprobados durante el proceso de certificación, en lugar de pasar cada vez por un nuevo proceso regulatorio. Es la primera recomendación nominal de la Comisión Nacional sobre la Regulación de la AI en la Sanidad que se pone en práctica, después de que el Gobierno aceptara las 44 recomendaciones."
+        },
+        {
+          "t": "p",
+          "x": "Los fabricantes podrían proponer un margen definido de cambios en lugar de especificar cada actualización por adelantado, indicando qué podría cambiar, cómo se harían y evaluarían los cambios y qué evidencia, pruebas, controles y seguimiento se aplicarían. Cualquier cambio fuera de esos límites seguiría teniendo que cumplir los requisitos regulatorios habituales."
+        },
+        {
+          "t": "p",
+          "x": "Lawrence Tallon, director ejecutivo de la MHRA: “Los dispositivos médicos AI-enabled pueden mejorar con rapidez, y nuestro enfoque propuesto permitiría cambios planificados dentro de límites claros”. El borrador de la guía está abierto a comentarios hasta el 12 de febrero de 2027."
+        }
+      ]
     }
   }
 }

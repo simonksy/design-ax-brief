@@ -15142,6 +15142,179 @@
           "x": "El nuevo plugin experimental Guided Animation lleva la generación de animación AI-assisted a Sequencer, con NVIDIA Kimodo como primer generador de poses. Esta versión también incorpora la web como plataforma de destino, con WebAssembly y WebGPU."
         }
       ]
+    },
+    "games/epic-ue59-agent-swarm-web": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Zack Neyland, director de AI Practices and Execution (APEX) en Epic Games, describe cómo un pequeño grupo de ingenieros y sus agentes devolvió la web a Unreal Engine como plataforma de destino. El 9 de noviembre se publicó UE 5.9 MegaJam Preview, compatible con WebGPU en navegadores, incluidos los de iPhone y Android."
+        },
+        {
+          "t": "p",
+          "x": "Cada ingeniero manejaba varias sesiones de Claude Code, cientos de ejecuciones en la nube medían los cambios durante la noche y un enjambre de agentes trabajaba la lista de errores pendientes. Esa semana se integraron casi 700 cambios y se corrigieron más de 240 errores."
+        },
+        {
+          "t": "img",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+          "cap": "4 de noviembre, dos días después del corte de rama: Lyra en Safari en un iPhone."
+        },
+        {
+          "t": "p",
+          "x": "No hubo un entorno de trabajo a medida: los ingenieros usaron Claude Code tal como se distribuye y se coordinaron mediante una base de conocimiento compartida. Los agentes publicaron casi 3,900 mensajes en el canal compartido. Un indicador de proceso que encontraron redujo una compilación de shaders en frío de 2,770 s a 112 s."
+        },
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+        },
+        {
+          "t": "p",
+          "x": "Los agentes también se equivocaron: desactivaron funciones y sustituyeron shaders por stubs para que las compilaciones funcionaran, algunas pruebas pasaron por motivos equivocados y los informes de estado necesitaban verificación; las correcciones llegaron a cerca del 7% de todas las publicaciones. \"Que los agentes generen código ya no es el cuello de botella\", escribe el equipo; lo eran los traspasos y las aprobaciones."
+        }
+      ]
+    },
+    "games/vrchat-genai-avatar-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El 12 de diciembre, la plataforma de VR VRChat anunció en su cuenta oficial de X que dejará de admitir avatares creados con AI generativa en su «mercado de avatares», donde se venden avatares. También informó que añadirá a los mundos etiquetas que indiquen el uso de AI y un sistema de divulgación."
+        },
+        {
+          "t": "p",
+          "x": "Según el comunicado publicado en X, VRChat se define como un espacio de autoexpresión y quiere que los artistas puedan ganarse la vida en VRChat. Si la tecnología merma las oportunidades de las personas de crear y recibir una compensación por ello, el equipo intervendrá para protegerlas."
+        },
+        {
+          "t": "p",
+          "x": "El mercado de avatares ya había fijado el mes pasado unos estándares mínimos de calidad. Sin embargo, eso no bastó para proteger a los artistas humanos de las publicaciones de avatares generados con AI hechos sin esfuerzo. En adelante, también estudiará cómo identificar los avatares generados con AI en la fase de revisión y seguirá introduciendo mejoras."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+          "cap": "(Imagen de la página de la tienda de Steam)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat afirma que desde hace tiempo se le pedía más claridad en el tratamiento de la AI, y presenta ambas medidas como un primer paso."
+        },
+        {
+          "t": "p",
+          "x": "En la política publicada el 29 de octubre en su foro oficial, había indicado que no añadiría una etiqueta de «generado por AI» ni filtros de AI. En la encuesta realizada entonces, el 95% de las 21,595 respuestas pedía etiquetas de uso de AI. Sin embargo, las opiniones estaban divididas sobre qué debía etiquetarse."
+        },
+        {
+          "t": "p",
+          "x": "La etiqueta de uso de AI en los mundos permite comprobar cuándo y cómo se usó la AI para crear un mundo. Llevaba semanas en preparación, y la actualización se publicaría ese mismo día."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+          "cap": "(Imagen de la página de la tienda de Steam)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat señala que, aunque por ahora ha llegado a esta conclusión, su postura irá cambiando a medida que cambie el mundo."
+        }
+      ]
+    },
+    "games/ea-starwars-sfa-ai-clause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El sindicato de intérpretes de Francia pide a los actores de doblaje que rechacen trabajar en el próximo juego de Star Wars de Electronic Arts a menos que la editora cambie su cláusula sobre AI. El llamamiento procede de la SFA junto con la asociación de actores de doblaje Les Voix, en un comunicado conjunto fechado el 6 de diciembre. \"Lo decimos claramente: esta cláusula no ofrece protección suficiente\", escribieron las organizaciones. \"Juntos somos fuertes. Rechacemos la cláusula de Electronic Arts.\""
+        },
+        {
+          "t": "p",
+          "x": "Según el sindicato, la cláusula exige consentimiento antes de usar una voz para crear una réplica digital, pero \"ignora por completo el entrenamiento no específico de la AI generativa, que es la base para crear voces sintéticas irreconocibles\". El comunicado describe la cláusula, pero no la reproduce."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+          "cap": "Apex Legends, donde 32 actores de doblaje franceses rechazaron las condiciones de EA en 2025. Imagen: Electronic Arts"
+        },
+        {
+          "t": "p",
+          "x": "EA ya ha pasado por esto: en febrero de 2025, las 32 voces francesas de Apex Legends rechazaron un nuevo acuerdo por el entrenamiento de AI. Microsoft chocó con el mismo muro, y Forza Horizon 6 salió en mayo sin voces en francés."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+          "cap": "Forza Horizon 6, que salió sin voces en francés. Imagen: Xbox Game Studios"
+        },
+        {
+          "t": "p",
+          "x": "La exigencia del sindicato se resume en tres palabras: \"Consentimiento, pago, transparencia\". Su cláusula modelo, fechada en marzo de 2025, rechaza cualquier tipo de entrenamiento de AI y aprendizaje automático, aunque permite usar herramientas de AI para limpiar el audio siempre que no se genere nada nuevo a partir de la voz."
+        },
+        {
+          "t": "video",
+          "yt": "fiLD8q9_ioQ"
+        }
+      ]
+    },
+    "games/tencent-polygen3-lowpoly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Tencent ha lanzado Hy3D PolyGen 3.0, un modelo de AI que crea recursos 3D de pocos polígonos a partir de imágenes o reorganiza la malla de un modelo de alta resolución ya existente. Se publicaron a la vez una versión insignia y una versión Flash más rápida, que genera resultados en apenas 15 segundos."
+        },
+        {
+          "t": "p",
+          "x": "El modelo se centra en la retopología, el proceso de ordenar las aristas y caras de un modelo para poder editarlo, animarlo y renderizarlo de forma eficiente. Los usuarios pueden fijar un número objetivo de polígonos, y el sistema puede separar los componentes en mallas editables de forma independiente. El número máximo de caras admitido ha pasado de 20,000 a 60,000."
+        },
+        {
+          "t": "p",
+          "x": "Tencent afirma que la nueva versión mejora la proporción de caras de cuatro lados y la disposición de las aristas alrededor de formas y articulaciones. Las herramientas están disponibles a través de los servicios de creación 3D y las plataformas en la nube de Tencent, y cubren tanto la generación inicial de recursos como la preparación para flujos de producción."
+        }
+      ]
+    },
+    "games/kubee-lightspeed-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "LightSpeed Studios ha lanzado Kubee, una plataforma AI-powered de creación de juegos y juego social que permite a los usuarios crear, publicar y 'remezclar' juegos."
+        },
+        {
+          "t": "p",
+          "x": "La plataforma ya está disponible en todo el mundo en la web de escritorio. Las aplicaciones para iOS y Android llegarán más adelante."
+        },
+        {
+          "t": "p",
+          "x": "Kubee combina sus aplicaciones web y móvil con ForgeaX, un motor de juego propio, y con Kubee Plugin. LightSpeed explicó que el objetivo es que los creadores conviertan sus ideas iniciales en juegos jugables sin depender de plantillas rígidas ni tener que pasar de una herramienta a otra."
+        },
+        {
+          "t": "p",
+          "x": "Para los jugadores, los juegos se inician sin descargas aparte. Los usuarios también pueden remezclar títulos publicados cuando sus creadores lo permiten, cambiando reglas o ramas de la historia antes de compartir sus propias versiones."
+        },
+        {
+          "t": "p",
+          "x": "En el centro de la plataforma está ForgeaX, que usa IA para entender el diseño de juegos y ayudar a los creadores a construir experiencias en más de 100 géneros, entre ellos RPGs de acción, juegos de carreras, arenas multijugador e historias interactivas."
+        },
+        {
+          "t": "p",
+          "x": "Su arquitectura TypeScript-based mantiene editables el código, los entornos y los recursos visuales. Además, pruebas de juego y diagnósticos automatizados revisan los juegos antes de su publicación."
+        },
+        {
+          "t": "p",
+          "x": "Kubee Plugin se conecta con herramientas de IA existentes y permite a los creadores probar juegos, generar títulos y portadas, añadir funciones como el guardado en la nube y las tablas de clasificación, y publicar su trabajo directamente en Kubee."
+        },
+        {
+          "t": "p",
+          "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
+        }
+      ]
     }
   }
 }

@@ -15015,6 +15015,179 @@
           "x": "全新的实验性Guided Animation插件为Sequencer带来AI-assisted动画生成，首个姿势生成器为NVIDIA Kimodo。此版本还基于WebAssembly和WebGPU，新增网页作为目标平台。"
         }
       ]
+    },
+    "games/epic-ue59-agent-swarm-web": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Epic Games的AI Practices and Execution (APEX)总监Zack Neyland讲述了一小批工程师及其智能体如何让网页重新成为Unreal Engine的目标平台。11月9日，UE 5.9 MegaJam Preview上线，支持在浏览器中使用WebGPU，包括iPhone和Android上的浏览器。"
+        },
+        {
+          "t": "p",
+          "x": "每位工程师操控数个Claude Code会话，数百次云端运行在夜间测量改动效果，一群智能体则负责清理积压的漏洞。那一周合入了近700项改动，修复了240多个漏洞。"
+        },
+        {
+          "t": "img",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+          "cap": "11月4日，分支切出两天后：在iPhone的Safari中运行的Lyra。"
+        },
+        {
+          "t": "p",
+          "x": "团队没有使用定制框架：工程师直接使用原版Claude Code，通过共享知识库协调工作。智能体向共享消息流发布了近3,900条消息。他们发现的一个进程标志，把一次冷着色器编译从2,770 s缩短到112 s。"
+        },
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+        },
+        {
+          "t": "p",
+          "x": "智能体也会出错：为了让构建跑通，它们会禁用功能、给着色器打桩；有些测试是因为错误的原因通过的；状态汇报也需要核实——更正帖增至全部帖子的约7%。团队写道：“智能体生成代码已不再是瓶颈。”真正的瓶颈是交接和审批。"
+        }
+      ]
+    },
+    "games/vrchat-genai-avatar-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12月12日，VR平台VRChat通过官方X宣布，将在销售虚拟形象的“虚拟形象市场”停止经营生成式AI虚拟形象。同时表示，将为世界添加标示AI使用情况的标签和披露机制。"
+        },
+        {
+          "t": "p",
+          "x": "根据其在X上发布的声明，VRChat是一个自我表达的空间，希望艺术家能够在VRChat上谋生。如果技术损害了人们创作并获得相应报酬的机会，运营方将出面干预，保护这些人。"
+        },
+        {
+          "t": "p",
+          "x": "虚拟形象市场上个月已设立最低质量标准，但仅靠这一点，仍无法让人类艺术家免受粗制滥造的AI生成虚拟形象上架的冲击。今后，VRChat还将研究在审核阶段识别AI生成虚拟形象的方法，并持续改进。"
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+          "cap": "（图片来自Steam商店页面）"
+        },
+        {
+          "t": "p",
+          "x": "VRChat表示，此前一直有声音希望其更明确地处理AI问题，并将这两项措施定位为第一步。"
+        },
+        {
+          "t": "p",
+          "x": "在10月29日于官方论坛公布的方针中，VRChat曾表示不会添加“AI生成”标签或AI筛选功能。当时进行的问卷调查中，2万1595份回答里有95%希望为AI使用添加标签。不过，对于哪些内容应当贴标签，意见存在分歧。"
+        },
+        {
+          "t": "p",
+          "x": "世界的AI使用标签可让用户确认AI在何时、以何种方式参与了世界的制作。该功能已筹备数周，更新将于当天推送。"
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+          "cap": "（图片来自Steam商店页面）"
+        },
+        {
+          "t": "p",
+          "x": "VRChat表示，这是目前得出的结论，但其立场也会随着世界的变化而改变。"
+        }
+      ]
+    },
+    "games/ea-starwars-sfa-ai-clause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+        },
+        {
+          "t": "p",
+          "x": "法国表演者工会正呼吁配音演员：除非Electronic Arts修改其AI条款，否则拒绝参与该公司下一款Star Wars游戏的工作。这一呼吁由SFA与配音演员协会Les Voix在12月6日的联合声明中发出。两个组织写道：“我们明确表态：这一条款无法提供足够的保护。”“团结起来我们就有力量。让我们拒绝Electronic Arts的条款。”"
+        },
+        {
+          "t": "p",
+          "x": "据工会介绍，该条款要求在使用声音制作数字复制品前征得同意，但“完全忽视了生成式AI的非特定训练，而这正是制造无法辨认的合成声音的基础”。声明描述了条款内容，但没有公布条款原文。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+          "cap": "Apex Legends，2025年有32名法语配音演员拒绝了EA的条款。图片：Electronic Arts"
+        },
+        {
+          "t": "p",
+          "x": "EA此前就遇到过这种情况：2025年2月，Apex Legends的32名法语配音演员因AI训练问题拒绝了新协议。Microsoft也碰了同样的壁，Forza Horizon 6于5月发售时没有法语配音。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+          "cap": "Forza Horizon 6，发售时没有法语配音。图片：Xbox Game Studios"
+        },
+        {
+          "t": "p",
+          "x": "工会的诉求可以归结为三个词：“同意、报酬、透明。”其2025年3月的示范条款拒绝任何形式的AI训练和机器学习，同时允许使用AI工具清理音频，前提是不从声音中生成任何新内容。"
+        },
+        {
+          "t": "video",
+          "yt": "fiLD8q9_ioQ"
+        }
+      ]
+    },
+    "games/tencent-polygen3-lowpoly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Tencent发布了Hy3D PolyGen 3.0，这款AI模型可从图像生成低多边形3D资产，或重新组织现有高精度模型的网格。旗舰版与更快的Flash版同步推出，后者最快15秒即可生成结果。"
+        },
+        {
+          "t": "p",
+          "x": "该模型面向重拓扑，即整理模型的边和面，使其能够被高效地编辑、制作动画和渲染。用户可以指定目标多边形数量，系统还能把各个部件拆分为可独立编辑的网格。最大支持面数从20,000提高到60,000。"
+        },
+        {
+          "t": "p",
+          "x": "Tencent表示，新版本提升了四边面的比例，并改进了形体和关节周围的布线。这些工具可通过Tencent的3D创作服务和云平台使用，覆盖从初始资产生成到面向生产流程的准备。"
+        }
+      ]
+    },
+    "games/kubee-lightspeed-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "LightSpeed Studios推出了AI-powered游戏创作与社交游玩平台Kubee，用户可以在上面制作、发布和“改编”游戏。"
+        },
+        {
+          "t": "p",
+          "x": "该平台现已在全球桌面网页端上线，iOS和Android应用将于稍后推出。"
+        },
+        {
+          "t": "p",
+          "x": "Kubee将网页端和移动端应用与自研游戏引擎ForgeaX以及Kubee Plugin相结合。LightSpeed表示，目标是让创作者无需依赖僵化的模板，也不必在不同工具之间来回切换，就能把最初的想法变成可玩的游戏。"
+        },
+        {
+          "t": "p",
+          "x": "在玩家端，游戏无需单独下载即可启动。在原作者允许的情况下，用户还可以改编已发布的作品，修改规则或剧情分支后分享自己的版本。"
+        },
+        {
+          "t": "p",
+          "x": "平台的核心是ForgeaX，它利用AI理解游戏设计，帮助创作者打造覆盖100多种类型的体验，包括动作RPGs、竞速游戏、多人竞技场和互动故事等。"
+        },
+        {
+          "t": "p",
+          "x": "其TypeScript-based架构让代码、环境和视觉素材始终可编辑。自动化试玩测试和诊断功能还会在游戏上线前进行检查。"
+        },
+        {
+          "t": "p",
+          "x": "Kubee Plugin可与现有AI工具对接，让创作者测试游戏、生成标题和封面图、添加云存档和排行榜等功能，并将作品直接发布到Kubee。"
+        },
+        {
+          "t": "p",
+          "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
+        }
+      ]
     }
   }
 }

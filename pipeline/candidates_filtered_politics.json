@@ -1,161 +1,109 @@
 {
   "section": "politics",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (BIS interim final rule, public inspection)",
-      "url": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "source": "Federal Register (BIS)",
+      "title": "Strengthening American Cybersecurity in the Era of Super Intelligence (NSPM-19)",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The White House",
       "category": "politics",
-      "published_iso": "2026-12-11T19:00:00Z",
-      "excerpt": "BIS interim final rule imposes a worldwide licence requirement on large-scale helium refrigeration, cryogenic ECAD chip-design software, ultra-stable resonator cavities and backside power delivery (BSPD) semiconductor software/technology; four new ECCNs; publishes 12-15, comments 60 days.",
-      "og_image": "https://www.federalregister.gov/assets/open_graph_site_banner.png",
+      "published_iso": "2026-12-11T21:36:10+00:00",
+      "excerpt": "President signs NSPM-19 directing every federal civilian agency to use SI (AI) models and tools to inventory internet-facing IT/OT systems within 30 days and complete risk assessments within 90 days, building on EO 14409's SI cybersecurity clearinghouse.",
+      "og_image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg"
+    },
+    {
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "source": "Office of the Governor of California",
+      "category": "politics",
+      "published_iso": "2026-12-11T16:01:01+00:00",
+      "excerpt": "Newsom's new executive order directs California agencies to prepare for new AI safety standards, independent oversight of powerful models, emergency shutdown authority for dangerous systems and an enforceable cap on recursive self-improvement, ahead of pending legislation.",
+      "og_image": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation.jpg",
       "history_match": {
-        "score": 0.156,
-        "date": "2026-11-24",
-        "url": "https://www.federalregister.gov/public-inspection/2026-23999/additions-to-the-entity-list",
-        "title": "Additions to the Entity List (BIS adds 7 Megaspeed-linked entities in Malaysia, Singapore, Thailand)",
+        "score": 0.319,
+        "date": "2026-11-20",
+        "url": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+        "title": "Governor Newsom's nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight",
         "band": "related"
       }
     },
     {
-      "title": "Gottheimer, Moolenaar Introduce Bipartisan TRACE Act to Stop Cybercriminals from Using Open Source AI Hacking Tools",
-      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "source": "Rep. Josh Gottheimer (house.gov)",
+      "title": "美메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포",
+      "url": "https://www.yna.co.kr/view/AKR20261212010100071",
+      "source": "Yonhap News",
       "category": "politics",
-      "published_iso": "2026-12-09T17:00:00Z",
-      "excerpt": "The TRACE Act would require open-source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, agents and hacking tools developed by foreign adversaries including China. China's foreign ministry responded on 12-10 that countries should not overstretch national security on AI.",
-      "og_image": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2021/11/category-press_50-scaled.jpeg",
-      "history_match": {
-        "score": 0.162,
-        "date": "2026-12-10",
-        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
-        "title": "US defense bill would restrict AI exports to China",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Cotton Introduces Open Source AI Leadership Act to Accelerate American Open AI Model Development",
-      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/",
-      "source": "Sen. Tom Cotton (senate.gov)",
-      "category": "politics",
-      "published_iso": "2026-12-10T18:16:40Z",
-      "excerpt": "Senate companion to H.R. 10152: directs Commerce to support adoption of U.S. open AI models and to identify and publish risks of adopting foreign-adversary (e.g. Chinese) open models.",
-      "og_image": null
-    },
-    {
-      "title": "Slotkin statement: incoming Senate Democratic caucus votes to create a Joint Select Committee on AI",
-      "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
-      "source": "Sen. Elissa Slotkin (senate.gov)",
-      "category": "politics",
-      "published_iso": "2026-12-10T01:10:44Z",
-      "excerpt": "The incoming Senate Democratic caucus voted to create a bipartisan, bicameral Joint Select Committee on AI with legislative power, modelled on the 1946 Atomic Energy Committee; Slotkin seeks GOP and House buy-in by early January.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.158,
-        "date": "2026-11-23",
-        "url": "https://apnews.com/article/artificial-intelligence-congress-schumer-senate-047d0ab21237984701decd9ed5ced403",
-        "title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Balint, Trahan, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation",
-      "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
-      "source": "Rep. Becca Balint (house.gov)",
-      "category": "politics",
-      "published_iso": "2026-12-09T19:21:14Z",
-      "excerpt": "Reps. Balint and Trahan and Sens. Blumenthal and Schiff introduced the bicameral Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act, giving people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do.",
-      "og_image": "https://balint.house.gov/images/balint-og.jpg"
-    },
-    {
-      "title": "Dingell Leads Legislation Prohibiting Distribution of AI-Generated Medical Deepfakes",
-      "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671",
-      "source": "Rep. Debbie Dingell (house.gov)",
-      "category": "politics",
-      "published_iso": "2026-12-10T19:11:42Z",
-      "excerpt": "The Stop Medical Deepfakes Act would prohibit distributing AI-generated content that impersonates doctors and other medical professionals online, with violations enforced by the FTC as unfair or deceptive practices; backed by the AMA.",
-      "og_image": "https://debbiedingell.house.gov/images/dingell-social-mi06.jpg",
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-12-03",
-        "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-        "title": "Consultation on draft guidelines: AI systems generating non-consensual intimate material and CSAM (AI Act prohibited practices)",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Ocasio-Cortez and Schiff introduce resolution against taxpayer bailouts if the AI bubble bursts",
-      "url": "https://ocasio-cortez.house.gov/media/press-releases/representative-ocasio-cortez-and-senator-schiff-introduce-new-measure-protect",
-      "source": "Rep. Alexandria Ocasio-Cortez (house.gov)",
-      "category": "politics",
-      "published_iso": "2026-12-10T13:38:58Z",
-      "excerpt": "Concurrent resolution declaring American taxpayers should not bail out AI companies, executives or investors.",
-      "og_image": null
-    },
-    {
-      "title": "Commission launches EU Grand Challenge on AI-powered cybersecurity",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
-      "source": "European Commission (digital-strategy)",
-      "category": "politics",
-      "published_iso": "2026-12-11T11:01:13Z",
-      "excerpt": "Under the Action Plan on Cybersecurity and AI, a €15M Digital Europe-funded Grand Challenge seeks breakthroughs in AI-assisted vulnerability remediation, organised with ECCC and ENISA.",
-      "og_image": null
-    },
-    {
-      "title": "A report evaluates manipulation risks by AI models (EU AI Office)",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
-      "source": "European Commission AI Office (digital-strategy)",
-      "category": "politics",
-      "published_iso": "2026-12-09T14:10:54Z",
-      "excerpt": "Commission-procured report 'Evaluating AI Models for Harmful Manipulation' (CeSIA, Transluce, FAR.AI et al.) sets out 10 manipulation scenarios, maps benchmarks, adds new evaluations and reports results for GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash.",
-      "og_image": null
+      "published_iso": "2026-12-12T06:17:15+09:00",
+      "excerpt": "Maryland Gov. Wes Moore declared a state of emergency (12-11) after an AI-assisted cyberattack took down the state's unemployment-insurance system, the first U.S. state to do so as AI-driven attacks hit multiple state government sites. Primary: governor.maryland.gov press release 2026-12-11T14:53-05:00.",
+      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg"
     },
     {
       "title": "MHRA seeks views on software and AI medical devices improvements",
       "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
       "source": "GOV.UK (MHRA)",
       "category": "politics",
-      "published_iso": "2026-12-11T10:01:47Z",
-      "excerpt": "UK MHRA consults on draft guidance for Predetermined Change Control Plans so AI/software medical devices can be updated without fresh approval; first commitment after the government response to the National Commission.",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      "published_iso": "2026-12-11T10:01:47+00:00",
+      "excerpt": "UK MHRA opens consultation on draft guidance for Predetermined Change Control Plans that let AI medical-device makers pre-authorise model updates - the first commitment delivered after the government's response to the National Commission's recommendations.",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f7.png"
     },
     {
-      "title": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
-      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
-      "source": "Bar & Bench",
+      "title": "Same claim, different verdicts: How source-handling and query language shape AI chatbots' disinformation susceptibility in the 2026 Armenian elections",
+      "url": "https://misinforeview.hks.harvard.edu/article/same-claim-different-verdicts-how-source-handling-and-query-language-shape-ai-chatbots-disinformation-susceptibility-in-the-2026-armenian-elections/",
+      "source": "HKS Misinformation Review",
       "category": "politics",
-      "published_iso": "2026-12-10T13:17:17Z",
-      "excerpt": "Justice Girish Kathpalia sought sealed-cover comments from an additional sessions judge whose order contained an unfinished template line suggesting AI or software drafting, stayed the trial proceedings and listed the matter for 20 January 2027.",
-      "og_image": null
+      "published_iso": "2026-12-10T07:47:03+00:00",
+      "excerpt": "Peer-reviewed study: two leading AI chatbots gave markedly different answers in Armenian, Russian and English about contested claims circulating before Armenia's 2026 elections, driven by source handling and query language.",
+      "og_image": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2.png"
     },
     {
-      "title": "Macron calls for massive AI military investments to prepare for 'new age of war'",
-      "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/",
-      "source": "POLITICO Europe",
+      "title": "Premier outlines AI power plans",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377",
+      "source": "Taipei Times",
       "category": "politics",
-      "published_iso": "2026-12-10T13:15:28Z",
-      "excerpt": "French President Macron called for massive military AI investment to prepare for a 'new age of war'.",
-      "og_image": null
+      "published_iso": "2026-12-13T00:00:00+08:00",
+      "excerpt": "Taiwan Premier Cho Jung-tai said Taiwan aims to invest US$100 billion over the next decade to build at least 2GW of advanced computing infrastructure and bolster sovereign AI capabilities, a day after President Lai's remarks.",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg"
     },
     {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "title": "Google's SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "source": "The Verge",
       "category": "politics",
-      "published_iso": "2026-12-11T13:00:00Z",
-      "excerpt": "Warren's AI agenda (CFR speech): possible jail time for executives whose models harm people, a new federal AI agency with inspectors, and an excise tax on AI data-center energy use. Speech, no bill text yet.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "published_iso": "2026-12-11T23:13:05+00:00",
+      "excerpt": "Google's SynthID Detector will now check images, video and audio for C2PA Content Credentials indicating AI creation or editing - a provenance/labelling step relevant to synthetic-media rules.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg"
     },
     {
-      "title": "Exclusive: AI's 'soft nationalization' hits security clearance snag",
-      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "source": "Axios",
+      "title": "회계사시험 AI 부정 차단…스마트기기 금지·10년 응시제한 검토",
+      "url": "https://www.yna.co.kr/view/AKR20261212044000002",
+      "source": "Yonhap News",
       "category": "politics",
-      "published_iso": "2026-12-11T10:42:35Z",
-      "excerpt": "U.S. national security officials and frontier AI labs are privately discussing classifying frontier research or tighter federal oversight, but many top researchers could not clear top-secret background checks.",
-      "og_image": "https://images.axios.com/0tpcoqJRaXLD8Dk3Z7BfRjloQUY=/0x0:1920x1080/1920x1080/2025/09/24/1758739445411.jpeg"
+      "published_iso": "2026-12-13T06:33:00+09:00",
+      "excerpt": "금융위원회가 AI를 활용한 시험 부정행위를 막기 위해 내년 2월 공인회계사 1차 시험에서 스마트기기 반입을 금지하고 부정행위자 10년 응시제한을 검토한다 (국무총리 주재 국가시험 공정성 TF 후속).",
+      "og_image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212044000002_06_i_P4.jpg",
+      "history_match": {
+        "score": 0.168,
+        "date": "2026-11-17",
+        "url": "https://www.yna.co.kr/view/AKR20261116029451001",
+        "title": "정부, 수능 스마트기기 반납·공공 와이파이 차단 추진(종합)",
+        "band": "related"
+      }
+    },
+    {
+      "title": "악성 민원인 AI에이전트?…靑 \"연내 전화상담 가이드라인 마련\"",
+      "url": "https://www.yna.co.kr/view/AKR20261211141000001",
+      "source": "Yonhap News",
+      "category": "politics",
+      "published_iso": "2026-12-11T17:10:36+09:00",
+      "excerpt": "AI 에이전트가 대신 거는 전화의 반복 질의·장시간 통화 문제에 대응해 청와대가 범정부 논의를 거쳐 이달 말까지 공공 전화상담 임시 지침(과도한 AI 통화 종료 기준 등)을 마련하기로 했다.",
+      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+      "history_match": {
+        "score": 0.15,
+        "date": "2026-11-25",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790510",
+        "title": "행안부, '공공 AI 서비스 UI/UX 가이드라인' 마련… AI 안내·선택 기준 제시",
+        "band": "related"
+      }
     },
     {
       "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
@@ -163,165 +111,132 @@
       "source": "The Register",
       "category": "politics",
       "published_iso": "2026-12-10T10:34:00Z",
-      "excerpt": "Commons committee evidence session on the National Policy Statement for data centres: industry backs national planning route but says high power costs rule out US-scale AI campuses in Britain.",
+      "excerpt": "Commons committee evidence session on the National Policy Statement for Data Centres: industry backs a national planning route but says high power costs rule out US-scale AI campuses in Britain; MPs press on water, sovereignty and local say.",
       "og_image": "https://image.theregister.com/261440.jpg?imageId=261440&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "history_match": {
-        "score": 0.404,
+        "score": 0.399,
         "date": "2026-12-06",
         "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
         "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-        "band": "likely-repeat"
-      }
-    },
-    {
-      "title": "방미통위, 'AI 서비스 이용자 선택권' 제도 개선 논의",
-      "url": "https://www.etnews.com/20261210000415",
-      "source": "전자신문",
-      "category": "politics",
-      "published_iso": "2026-12-10T15:11:26+09:00",
-      "excerpt": "방송미디어통신위원회가 AI 서비스 확산에 따른 이용자 선택권 보장을 위한 법·제도 개선 방안을 논의했다.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.16,
-        "date": "2026-11-15",
-        "url": "https://zdnet.co.kr/view/?no=20261112160345",
-        "title": "저작권 등록 때 AI 활용 밝히도록…정부, 제도 개선 추진",
         "band": "related"
       }
     },
     {
-      "title": "美메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포",
-      "url": "https://www.yna.co.kr/view/AKR20261212010100071",
-      "source": "연합뉴스",
+      "title": "Macron calls for massive AI military investments to prepare for 'new age of war'",
+      "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/",
+      "source": "POLITICO Europe",
       "category": "politics",
-      "published_iso": "2026-12-12T06:17:15+09:00",
-      "excerpt": "AI가 사용된 것으로 보이는 실업급여 시스템 마비와 관련해 메릴랜드주가 처음으로 비상사태를 선포했다.",
-      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg"
+      "published_iso": "2026-12-10T13:15:28+00:00",
+      "excerpt": "French President Macron called for massive European investment in military AI, urging a push behind Mistral for defence applications, saying 'we are entering a new era'.",
+      "og_image": null
     },
     {
-      "title": "\"버넘, 'AI 연구소에 외부 안전평가자 배치' 트럼프 설득 나서\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211169300085",
-      "source": "연합뉴스",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge",
       "category": "politics",
-      "published_iso": "2026-12-11T18:59:08+09:00",
-      "excerpt": "앤디 버넘 영국 총리가 AI 연구소 내부에 외부 안전 평가자를 배치하도록 트럼프 대통령 설득에 나섰다는 보도.",
-      "og_image": "https://img6.yna.co.kr/photo/etc/af/2026/12/04/PAF20261204213301009_P4.jpg"
+      "published_iso": "2026-12-11T13:00:00+00:00",
+      "excerpt": "Sen. Elizabeth Warren laid out her AI policy priorities in a Council on Foreign Relations speech, saying jail time should be on the table for AI executives.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg"
     },
     {
-      "title": "악성 민원인 AI에이전트?…靑 \"연내 전화상담 가이드라인 마련\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211141000001",
-      "source": "연합뉴스",
+      "title": "State medical boards push for AI oversight",
+      "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+      "source": "Axios",
       "category": "politics",
-      "published_iso": "2026-12-11T17:10:36+09:00",
-      "excerpt": "AI 에이전트의 반복 질의·장시간 통화 문제에 대응해 정부가 연내 공공기관 전화상담 가이드라인을 마련하기로 했다.",
-      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg"
+      "published_iso": "2026-12-11T10:30:03+00:00",
+      "excerpt": "The Federation of State Medical Boards issued a draft report recommending AI clinical tools be evaluated and credentialed like physicians, with a national clearinghouse tracking deployment and harms; final recommendations expected April. (Published time from Axios RSS; article page Cloudflare-blocked.)",
+      "og_image": "https://images.axios.com/fFYuerBH4jEvyOqrGAi5deDvMDI=/1366x768/smart/2021/06/28/171933-1624900773729.jpg"
     },
     {
-      "title": "Senate Advances Bill to Let President Appoint Copyright Chief",
-      "url": "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
-      "source": "Unite.AI (off-list)",
+      "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
+      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "source": "Axios",
       "category": "politics",
-      "published_iso": "2026-12-11T21:47:03Z",
-      "excerpt": "Senate advanced a government funding package that would make the Register of Copyrights a presidential appointee and separate the Copyright Office from the Library of Congress — seen as a potential boon for AI firms in training-data copyright fights.",
-      "og_image": "https://www.unite.ai/wp-content/uploads/2026/12/senate-advances-bill-to-let-president-appoint-copyright-chief.jpg"
+      "published_iso": "2026-12-11T10:42:35+00:00",
+      "excerpt": "U.S. national security officials and top AI companies are privately discussing a modified 'soft nationalization' of frontier AI (classifying research, tighter federal oversight), but many top researchers could not clear top-secret background checks. (Reporting, no document; time from Axios RSS.)",
+      "og_image": "https://images.axios.com/EYLj-T40TNY00km7VNRKPkmCwy8=/0x0:1920x1080/1366x768/2026/12/10/1796939857223.jpeg"
     },
     {
-      "title": "EU prepares AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
-      "url": "https://www.actuia.com/en/news/eu-prepares-ai-act-proceedings-against-openai-and-anthropic-bloomberg-reports/",
-      "source": "ActuIA (off-list, citing Bloomberg)",
+      "title": "Xi puts AI job risks on China's economic agenda for first time",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/",
+      "source": "The Japan Times (Bloomberg)",
       "category": "politics",
-      "published_iso": "2026-12-11T12:43:00Z",
-      "excerpt": "According to Bloomberg, the Commission is preparing AI Act proceedings against OpenAI and Anthropic; the Act lets it demand access to model weights or order a withdrawal. Press report, not yet a formal Commission decision.",
+      "published_iso": "2026-12-12T08:43:00+09:00",
+      "excerpt": "China's top economic policy meeting under Xi Jinping put AI-driven job risks on the economic agenda for the first time, part of a broad reassessment of risks as AI disrupts economies. (Time from Japan Times RSS; page Cloudflare-blocked.)",
+      "og_image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578915.jpg"
+    },
+    {
+      "title": "Slotkin Statement on the Advancement of her Joint Select Committee on AI",
+      "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+      "source": "Office of Sen. Elissa Slotkin",
+      "category": "politics",
+      "published_iso": "2026-12-10T05:00:00+00:00",
+      "excerpt": "The incoming Senate Democratic caucus voted (12-10 evening) to create a bipartisan, bicameral Joint Select Committee on AI with legislative power (draft rules: 18 members, 10D/8R, from the 120th Congress); still needs Senate Republicans and the House. (Page 403 to curl; date from URL path, time set to earliest ET of that day.)",
       "og_image": null,
       "history_match": {
-        "score": 0.167,
-        "date": "2026-12-06",
-        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "score": 0.153,
+        "date": "2026-11-23",
+        "url": "https://apnews.com/article/artificial-intelligence-congress-schumer-senate-047d0ab21237984701decd9ed5ced403",
+        "title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
         "band": "related"
       }
     },
     {
-      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
-      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
-      "source": "Virginia Mercury (off-list)",
+      "title": "US to require export licenses for quantum-related tech amid encryption fears",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869391",
+      "source": "Taipei Times",
       "category": "politics",
-      "published_iso": "2026-12-10T19:24:59Z",
-      "excerpt": "Virginia Gov. Spanberger's AI legislative package would let the state restrict compute for dangerous AI models in a declared emergency ($1M/day fines), add frontier-model safety/testing/incident reporting, deepfake suits and AI CSAM penalties.",
-      "og_image": null,
+      "published_iso": "2026-12-13T00:00:00+08:00",
+      "excerpt": "Commerce imposes a worldwide export-licensing requirement on certain critical quantum and advanced semiconductor commodities, per a Federal Register notice posted Friday, amid concern over technology threatening common encryption. (AI angle weak.)",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/13/p05-261213-new1.jpg",
       "history_match": {
-        "score": 0.189,
-        "date": "2026-11-19",
-        "url": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
-        "title": "UK MPs want AI watchdog with power to pull the plug on dangerous models",
+        "score": 0.155,
+        "date": "2026-12-02",
+        "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "title": "China restricts exports of humanoid robots — and underlying tech",
         "band": "related"
       }
     },
     {
-      "title": "New Jersey bill would fine AI companies up to $5 million for facilitating crimes",
-      "url": "https://jerseyvindicator.org/2026/12/11/new-jersey-bill-would-fine-ai-companies-up-to-5-million-for-facilitating-crimes/",
-      "source": "Jersey Vindicator (off-list)",
+      "title": "Bipartisan AI safeguards jammed by Congress",
+      "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+      "source": "Axios",
       "category": "politics",
-      "published_iso": "2026-12-11T13:14:20Z",
-      "excerpt": "NJ lawmakers substantially expanded and advanced an AI liability bill Thursday, raising penalties, broadening corporate liability and eliminating several legal defenses for AI companies.",
-      "og_image": null
+      "published_iso": "2026-12-11T20:37:21+00:00",
+      "excerpt": "Senate NDAA AI-chip bills (Overwatch Act, Chip Security Act, MATCH Act) stall as the House fails to advance the NDAA; push for extra $2B for NSA cyber/AI. (Status update on carded NDAA story; time from Axios RSS.)",
+      "og_image": "https://images.axios.com/78vUlTwDW7bjqGPbGXbzZrCGum4=/0x0:1920x1080/1366x768/2025/09/24/1758739445411.jpeg",
+      "history_match": {
+        "score": 0.206,
+        "date": "2026-12-10",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+        "title": "US defense bill would restrict AI exports to China",
+        "band": "related"
+      }
     },
     {
-      "title": "'Tung Tung Tung Sahur' Is Free: U.S. Federal Court Dismisses Copyright Claims Over AI-Generated Meme Character",
-      "url": "https://www.yahoo.com/news/us/articles/tung-tung-tung-sahur-free-154422348.html",
-      "source": "Yahoo News (off-list)",
+      "title": "Must Legitimise AI Usage In Legal Profession, Many Petitions & Judgments Are Being Drafted With AI: Justice PS Narasimha",
+      "url": "https://www.livelaw.in/top-stories/must-legitimise-ai-usage-in-legal-profession-many-petitions-judgments-are-being-drafted-with-ai-justice-ps-narasimha-562299",
+      "source": "LiveLaw",
       "category": "politics",
-      "published_iso": "2026-12-10T15:44:22Z",
-      "excerpt": "A federal judge found French company Mementum Labs did not own the AI-generated 'Tung Tung Tung Sahur' character removed from Roblox's 'Steal a Brainrot', dismissing its copyright claims.",
-      "og_image": null
-    },
-    {
-      "title": "Lawsuit claims Anthropic CEO Dario Amodei authorized torrented music for AI training — $107 million sought",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
-      "source": "Tom's Hardware (off-list)",
-      "category": "politics",
-      "published_iso": "2026-12-10T14:20:44Z",
-      "excerpt": "UMPG, Concord and ABKCO filed a third amended complaint naming Anthropic, Dario Amodei and Benjamin Mann, alleging 700+ torrented works and citing Bartz admissions.",
-      "og_image": null
+      "published_iso": "2026-12-12T15:31:02+05:30",
+      "excerpt": "Supreme Court of India Justice PS Narasimha said many petitions and judgments are already drafted with AI and the emphasis must be on regulating rather than shunning its use (speech, no new order).",
+      "og_image": "https://www.livelaw.in/h-upload/2023/11/18/504685-justice-ps-narasimha.jpg"
     }
   ],
+  "notes": "Weekend-thin window. Expansion beyond keyword pool: AI-driven state cyberattack emergencies (Maryland, NSPM-19), California RSI-cap EO, AI medical-device regulation (MHRA, FSMB), AI-agent public phone-line rules, AI exam-cheating rules, Taiwan sovereign compute, joint select committee on AI, military AI (Macron). Rejected: Nvidia/Huang scandal follow-ups (no new document), BBC Australia copyright explainer, Bhuvan Bam decree (order dated 2026-11-30), AISI best-practice decoder piece (dup of 12-11), CLAIM Act S.5886 number (dup), H.R.1520 (AI not central). Cloudflare-blocked: axios, japantimes, rapporteur, senate.gov (times taken from outlet RSS / URL path where noted). yna capped at 3.",
   "dedup": {
-    "dropped": 0,
-    "kept": 25,
+    "dropped": 1,
+    "kept": 19,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 8,
+    "review": 7,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "Piggybacking to the Frontier: US data firms are selling RL environments to Chinese AI labs",
-      "url": "https://www.chinatalk.media/p/the-us-is-selling-rl-environments"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Governor Hochul launches NY AI research center; RAISE Act registration portal opens for large frontier AI developers",
-      "url": "https://www.governor.ny.gov/news/governor-hochul-declares-ny-will-lead-nation-ai-science-and-safety-launches-new-research"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "EU needs a system to respond to AI incidents, Finland and Estonia say",
-      "url": "https://www.politico.eu/article/eu-needs-a-system-to-respond-to-ai-incidents-finland-and-estonia-say/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "태국, 데이터센터 규제기준 마련…소음·온도·물 소비 등 제한",
-      "url": "https://www.yna.co.kr/view/AKR20261111094500084"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "美 재무 \"미중 정상, 내주 회동서 AI 대화 진전시킬 것\"",
-      "url": "https://www.yna.co.kr/view/AKR20261111129300009"
-    },
     {
       "date": "2026-11-13",
       "title": "Advocacy groups sue AI giants to freeze new models, warning of 'catastrophic' risks",
@@ -1046,6 +961,31 @@
       "date": "2026-12-11",
       "title": "'AI 커닝시 수능 10년 응시 제한' 고등교육법 개정안 국회 본회의 통과",
       "url": "https://www.yna.co.kr/view/AKR20261210132900001"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Balint, Trahan, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation",
+      "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "A report evaluates manipulation risks by AI models (EU AI Office)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Gottheimer, Moolenaar Introduce Bipartisan TRACE Act to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
+      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order"
     }
   ]
 }
