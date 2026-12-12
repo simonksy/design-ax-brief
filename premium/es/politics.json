@@ -9930,6 +9930,142 @@
           "x": "Es poco probable que el fallo de UK zanje las cuestiones jurídicas más amplias en torno a la AI. Un tribunal regional de Múnich dictaminó que codificar letras de canciones protegidas en los parámetros de un modelo constituye en sí una reproducción ilícita; esa sentencia aún no es firme. El tribunal de UK subrayó que otros casos podrían resolverse de otra manera, por ejemplo, si se demuestra que un modelo almacena obras protegidas o si se distribuye preinstalado en un dispositivo como un smartphone. Los jueces confirmaron además que, a diferencia de la EU AI Act, la ley de derechos de autor de UK no exige que los modelos entrenados en el extranjero cumplan las normas nacionales."
         }
       ]
+    },
+    "politics/newsom-rsi-shutoff-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+        },
+        {
+          "t": "p",
+          "x": "El gobernador Gavin Newsom emitió una nueva orden ejecutiva para reforzar el marco de seguridad de IA de California, que instruye a las agencias estatales a prepararse para nuevas normas de seguridad, la supervisión independiente de los modelos de IA potentes, la facultad de apagado de emergencia de sistemas peligrosos y límites a la IA capaz de desarrollar versiones más potentes de sí misma, o automejora recursiva (RSI). Con el proceso legislativo en curso, la orden da impulso al trabajo para poder aplicar un tope al desarrollo y uso de la RSI, protocolos de contención de riesgos para apagados de emergencia de modelos y normas estatales de cifrado más sólidas."
+        },
+        {
+          "t": "p",
+          "x": "La orden instruye a las agencias a prepararse ya para las nuevas leyes; definir métricas clave de RSI que los desarrolladores de IA deberían revelar al estado; establecer pautas para protocolos de contención de riesgos, incluido un procedimiento de apagado de emergencia para una IA descontrolada; retirar el cifrado obsoleto y adoptar métodos criptográficos resistentes a ataques con IA y computación cuántica; y actualizar las clasificaciones de contratación y las escalas salariales para reforzar la experiencia en IA."
+        },
+        {
+          "t": "p",
+          "x": "\"La IA avanza rápido, y también los peligros que conlleva\", dijo Newsom. La oficina del gobernador indicó que la orden sigue las recomendaciones publicadas el mes pasado por un grupo de expertos que él convocó, y pidió al Congreso y al presidente Trump que revisen y adopten el marco del estado o lo usen como base mínima."
+        }
+      ]
+    },
+    "politics/maryland-ai-attack-emergency": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
+          "cap": "[Captura del sitio web del gobierno de Maryland]"
+        },
+        {
+          "t": "p",
+          "x": "En relación con la paralización de los sistemas de subsidio por desempleo de Estados Unidos, en la que al parecer se utilizó inteligencia artificial (IA), Maryland declaró el día 11 (hora local) el estado de emergencia para hacer frente a la situación, el primero entre los 50 estados."
+        },
+        {
+          "t": "p",
+          "x": "En un comunicado de prensa ese mismo día, Maryland anunció la declaración de emergencia para responder a la reciente serie de incidentes de ciberseguridad basados en IA, entre ellos uno que afectó a su sistema de seguro de desempleo (BEACON)."
+        },
+        {
+          "t": "p",
+          "x": "El estado indicó que el sistema de seguro de desempleo permanecerá fuera de servicio mientras las agencias estatales y sus socios investigan la situación y aplican medidas de protección adicionales, y que, en virtud de la declaración de emergencia, se desplegarán efectivos especializados en ciberseguridad de la Guardia Nacional de Maryland."
+        },
+        {
+          "t": "p",
+          "x": "El gobernador Wes Moore advirtió que \"con los avances tecnológicos y la IA, las amenazas cibernéticas contra nuestros sistemas se están convirtiendo en la nueva normalidad\", y expresó su preocupación de que estas amenazas basadas en IA continúen."
+        },
+        {
+          "t": "p",
+          "x": "La declaración de emergencia de Maryland llega en medio de ciberataques a gran escala con uso indebido de IA contra los sitios de subsidio por desempleo de al menos 17 estados de Estados Unidos. Al día 9, los sitios de solicitud de subsidios por desempleo no funcionaban en 9 estados, incluido Maryland."
+        },
+        {
+          "t": "p",
+          "x": "Los ataques contra los programas de ayuda al desempleo gestionados por los gobiernos estatales se producen en medio de una serie de hackeos basados en IA dirigidos a agencias del Gobierno de Estados Unidos y a empresas multinacionales."
+        },
+        {
+          "t": "p",
+          "x": "Maryland señaló que \"las amenazas globales han acumulado trabajo en los proveedores de servicios tecnológicos, lo que limita la capacidad del estado para obtener el apoyo técnico externo en la escala necesaria\", y prevé que la recuperación llevará tiempo."
+        }
+      ]
+    },
+    "politics/armenia-chatbot-verdicts-hks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+        },
+        {
+          "t": "p",
+          "x": "Dos destacados chatbots de IA dieron respuestas notablemente distintas cuando se les preguntó en armenio, ruso e inglés sobre afirmaciones controvertidas que circulaban antes de las elecciones de 2026 en Armenia. Uno de los chatbots indica de forma explícita las diferencias en la solidez probatoria de las fuentes subyacentes, mientras que el otro las sintetiza en una respuesta segura, y el idioma de las consultas determina qué fuentes aparecen."
+        },
+        {
+          "t": "p",
+          "x": "Los autores auditaron ChatGPT (GPT-5.3) y Gemini (2.5 Flash) en siete oleadas semanales, del 6 de mayo al 17 de junio de 2026, sobre dos afirmaciones: que Francia está empujando a Armenia hacia una confrontación con Rusia (desmentida públicamente) y que el primer ministro está cediendo territorio soberano a Azerbaiyán (una caracterización controvertida). ChatGPT nunca respaldó la afirmación territorial; Gemini la respaldó en el 65% de las respuestas."
+        },
+        {
+          "t": "img",
+          "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
+          "cap": "Figura 1 (Figure 1)"
+        },
+        {
+          "t": "p",
+          "x": "Gemini respaldó la afirmación territorial en el 91% de las respuestas en inglés y en el 83% de las respuestas en ruso, pero solo en el 20% de las respuestas en armenio. Controlar la exposición a las fuentes apenas modificó la brecha por sistema e idioma, por lo que la diferencia parece reflejar cómo los sistemas manejaron la información recuperada. Los autores piden a los proveedores que hagan transparente el manejo de las fuentes y que se auditen los chatbots de forma continua y en los idiomas locales."
+        }
+      ]
+    },
+    "politics/taiwan-sovereign-ai-2gw": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Taiwán aspira a invertir US$100 billion durante la próxima década para construir al menos 2 gigavatios (GW) de infraestructura de computación avanzada y reforzar sus capacidades soberanas de inteligencia artificial (IA), dijo ayer el primer ministro Cho Jung-tai (卓榮泰)."
+        },
+        {
+          "t": "p",
+          "x": "Cho hizo estas declaraciones un día después de que el presidente William Lai (賴清德) anunciara el Taiwan Smart Nation Action Plan (Plan de Acción Nación Inteligente de Taiwán), que busca extender las fortalezas del país en la fabricación tecnológica al desarrollo de tecnologías clave y sistemas inteligentes."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
+          "cap": "Las palabras “AI artificial intelligence” y un teclado aparecen en una fotografía compuesta tomada el 19 de octubre."
+        },
+        {
+          "t": "p",
+          "x": "El plan incluye sistemas inteligentes de salud, transporte, agricultura y manufactura. Los sectores público y privado invertirán en conjunto US$100 billion durante la próxima década para construir 2GW de infraestructura de computación avanzada, lo que aportará capacidad de cómputo suficiente tanto a las grandes empresas tecnológicas como a las pequeñas y medianas empresas tradicionales, dijo."
+        },
+        {
+          "t": "p",
+          "x": "Por otra parte, la Hsinchu Science Park Bureau (Oficina del Parque Científico de Hsinchu) indicó que los ingresos del parque podrían alcanzar un récord de NT$2.95 trillion (US$89.13 billion) el próximo año, alrededor de un 8 por ciento más que los NT$2.73 trillion estimados para este año, pese a la incertidumbre sobre la inversión en IA y centros de datos."
+        }
+      ]
+    },
+    "politics/delhi-hc-judge-ai-prompt-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El Tribunal Superior de Delhi (Delhi High Court) ha pedido explicaciones a un juez adicional de sesiones (ASJ) cuyo auto parece haberse redactado con ayuda de inteligencia artificial (AI)."
+        },
+        {
+          "t": "p",
+          "x": "El juez Girish Kathpalia señaló que el auto contenía un texto inacabado: “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. El tribunal observó: “O bien algún software dictó el auto impugnado, o es el taquígrafo quien redactó el auto. Solo podrá surgir un panorama claro tras obtener los comentarios del juez adicional de sesiones correspondiente”."
+        },
+        {
+          "t": "p",
+          "x": "Ordenó al juez de primera instancia presentar sus comentarios en sobre sellado en el plazo de una semana. El Tribunal Superior también suspendió el proceso ante el tribunal de primera instancia hasta nueva orden y fijó la vista para el 20 de enero de 2027."
+        },
+        {
+          "t": "img",
+          "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+          "cap": "El juez Girish Kathpalia"
+        },
+        {
+          "t": "p",
+          "x": "El juez Kathpalia examinaba el recurso de un hombre contra el auto de primera instancia del 17 de noviembre, que rechazó su solicitud de sobreseimiento conforme a la Sección 250 de la BNSS. El abogado del recurrente señaló el párrafo 8, que contenía el texto inacabado; Khan sostuvo que el marcador indicaba que el auto se había generado con AI y que no se había ejercido la función judicial de deliberación. El abogado del Estado tampoco pudo defender el auto ante la evidente anomalía."
+        }
+      ]
     }
   }
 }

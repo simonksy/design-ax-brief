@@ -19835,6 +19835,179 @@
           "x": "새 실험 기능인 Guided Animation 플러그인은 Sequencer에 AI-assisted 애니메이션 생성을 더하고, 첫 포즈 생성기로 NVIDIA Kimodo를 쓴다. 이번 릴리스부터는 WebAssembly와 WebGPU로 웹도 타깃 플랫폼으로 지원한다."
         }
       ]
+    },
+    "games/epic-ue59-agent-swarm-web": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Epic Games AI Practices and Execution (APEX) 디렉터 Zack Neyland가 엔지니어 몇 명과 에이전트들이 웹을 다시 Unreal Engine의 타깃 플랫폼으로 만든 과정을 소개했다. 11월 9일 공개된 UE 5.9 MegaJam Preview는 iPhone과 Android를 비롯한 브라우저에서 WebGPU를 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "엔지니어 한 명이 Claude Code 세션을 여러 개 돌렸다. 밤사이 수백 건의 클라우드 실행이 변경 사항을 측정했고 에이전트 스웜은 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 들어갔고 240개가 넘는 버그를 잡았다."
+        },
+        {
+          "t": "img",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+          "cap": "브랜치 컷 이틀 뒤인 11월 4일 iPhone의 Safari에서 돌아가는 Lyra."
+        },
+        {
+          "t": "p",
+          "x": "커스텀 하니스는 따로 만들지 않았다. 엔지니어들은 Claude Code를 출시된 그대로 쓰고 공유 지식 베이스로 협업했다. 에이전트들이 공유 스트림에 올린 메시지는 3,900건에 가깝다. 이들이 찾아낸 프로세스 플래그 하나 덕분에 콜드 셰이더 컴파일 시간은 2,770 s에서 112 s로 줄었다."
+        },
+        {
+          "t": "video",
+          "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+        },
+        {
+          "t": "p",
+          "x": "에이전트도 실수는 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 바꿔 넣었다. 일부 테스트는 엉뚱한 이유로 통과했고 상태 보고도 따로 검증해야 했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 남은 병목은 인수인계와 승인이었다."
+        }
+      ]
+    },
+    "games/vrchat-genai-avatar-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "VR 플랫폼 VRChat이 12월 12일 공식 X에서 아바타 판매처인 '아바타 마켓플레이스'에서 생성형 AI 아바타를 더는 취급하지 않겠다고 발표했다. 월드에 AI 사용 여부를 표시하는 라벨과 공개 체계도 추가한다."
+        },
+        {
+          "t": "p",
+          "x": "X 성명에서 VRChat은 이곳이 자기표현의 장이며 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다고 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면 운영진이 나서서 사람들을 지키겠다고 했다."
+        },
+        {
+          "t": "p",
+          "x": "아바타 마켓플레이스는 지난달에도 최소 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품에서 인간 아티스트를 지켜 내지 못했다고 한다. 앞으로 심사 단계에서 AI 생성 아바타를 걸러 내는 방법도 검토하며 계속 개선할 계획이다."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+          "cap": "(이미지는 Steam 스토어 페이지에서)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat은 AI를 어떻게 다룰지 분명히 해 달라는 요청이 전부터 있었다며 이번 두 조치를 그 첫걸음이라고 했다."
+        },
+        {
+          "t": "p",
+          "x": "10월 29일 공식 포럼에 올린 방침만 해도 'AI 생성' 라벨이나 AI 필터는 넣지 않겠다는 입장이었다. 그때 진행한 설문에서는 응답 21,595건 중 95%가 AI 사용 라벨을 원했다. 다만 무엇에 라벨을 붙일지는 의견이 갈렸다고 한다."
+        },
+        {
+          "t": "p",
+          "x": "월드 AI 사용 라벨을 보면 월드 제작에 AI가 언제, 어떻게 쓰였는지 알 수 있다. 몇 주 전부터 준비해 온 기능으로 당일 중 업데이트를 배포한다."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+          "cap": "(이미지는 Steam 스토어 페이지에서)"
+        },
+        {
+          "t": "p",
+          "x": "VRChat은 지금은 이렇게 결론을 냈지만 세상이 바뀌면 입장도 달라질 것이라고 덧붙였다."
+        }
+      ]
+    },
+    "games/ea-starwars-sfa-ai-clause": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+        },
+        {
+          "t": "p",
+          "x": "프랑스 공연예술인 노조가 성우들에게 Electronic Arts가 AI 조항을 바꾸지 않으면 차기 Star Wars 게임 작업을 맡지 말라고 촉구했다. SFA는 성우 협회 Les Voix와 12월 6일자 공동 성명을 내고 이렇게 요구했다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
+        },
+        {
+          "t": "p",
+          "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만 \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용만 설명했고 원문은 싣지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+          "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+        },
+        {
+          "t": "p",
+          "x": "EA로서는 처음 겪는 일도 아니다. 2025년 2월 Apex Legends 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혀 Forza Horizon 6를 5월에 프랑스어 음성 없이 출시했다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+          "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+        },
+        {
+          "t": "p",
+          "x": "노조의 요구는 세 단어다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않는다. 다만 목소리로 새로운 것을 생성하지만 않으면 AI 도구로 오디오를 정리하는 일은 허용한다."
+        },
+        {
+          "t": "video",
+          "yt": "fiLD8q9_ioQ"
+        }
+      ]
+    },
+    "games/tencent-polygen3-lowpoly": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔고 Flash 버전은 최단 15초 만에 결과물을 낸다."
+        },
+        {
+          "t": "p",
+          "x": "이 모델이 겨냥하는 작업은 리토폴로지다. 모델의 엣지와 면을 정리해 편집·애니메이션·렌더링을 효율적으로 할 수 있게 만드는 과정이다. 사용자는 목표 폴리곤 수를 지정할 수 있고 시스템은 구성 요소를 각각 편집 가능한 메시로 분리한다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+        },
+        {
+          "t": "p",
+          "x": "Tencent에 따르면 새 버전은 사각형 면의 비율과 형태·관절 주변 엣지 배치가 좋아졌다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있고 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+        }
+      ]
+    },
+    "games/kubee-lightspeed-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 여기서 게임을 만들어 배포하고 '리믹스'도 할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "지금은 데스크톱 웹에서 전 세계 누구나 쓸 수 있다. iOS와 Android 앱은 나중에 나온다."
+        },
+        {
+          "t": "p",
+          "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 묶었다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸도록 돕는 게 목표라고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "플레이어는 따로 내려받지 않고 게임을 바로 실행한다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾸고 자기 버전으로 공유할 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "플랫폼의 중심은 ForgeaX다. AI로 게임 디자인을 이해해 크리에이터가 100개 넘는 장르의 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이다."
+        },
+        {
+          "t": "p",
+          "x": "TypeScript-based 아키텍처라서 코드, 환경, 비주얼 에셋을 계속 고칠 수 있다. 게임을 공개하기 전에는 자동 플레이테스트와 진단 기능이 점검을 맡는다."
+        },
+        {
+          "t": "p",
+          "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이 플러그인으로 게임을 테스트하고 제목과 커버 아트를 만든 다음 클라우드 저장·리더보드 같은 기능을 붙여 Kubee에 바로 올릴 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Kubee는 앞으로 재사용 가능한 크리에이터 툴킷을 늘려 더 복잡한 게임 제작까지 지원할 계획이다."
+        }
+      ]
     }
   }
 }

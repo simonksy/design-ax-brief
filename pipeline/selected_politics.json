@@ -1,112 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "politics",
-  "user_selection": "none (deferred - curator chose)",
   "items": [
     {
-      "rank": 1,
-      "title": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
-      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
-      "source": "Bar & Bench",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "published_iso": "2026-12-10T13:17:17Z",
-      "og_image": null,
-      "excerpt": "Justice Girish Kathpalia sought sealed-cover comments from an additional sessions judge whose order contained an unfinished template line suggesting AI or software drafting, stayed the trial proceedings and listed the matter for 20 January 2027.",
-      "axis": "policy",
-      "rationale": "A decided court action where AI is the whole story: a High Court stayed a trial and demanded a sealed-cover explanation after an AI prompt surfaced in a judge's order - a concrete accountability step on judicial AI use, and it adds a non-US, judiciary angle next to three US bills and an EU report."
+      "title": "Strengthening American Cybersecurity in the Era of Super Intelligence (NSPM-19)",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The White House",
+      "published_iso": "2026-12-11T21:36:10+00:00",
+      "og_image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg",
+      "excerpt": "President signs NSPM-19 directing every federal civilian agency to use SI (AI) models and tools to inventory internet-facing IT/OT systems within 30 days and complete risk assessments within 90 days, building on EO 14409's SI cybersecurity clearinghouse.",
+      "rationale": "Primary presidential directive with hard 30/90-day deadlines mandating AI use across federal cyber defence — the most consequential new policy document in the pool."
     },
     {
-      "rank": 2,
-      "title": "Balint, Trahan, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation",
-      "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
-      "source": "Rep. Becca Balint (house.gov)",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "published_iso": "2026-12-09T19:21:14Z",
-      "og_image": "https://balint.house.gov/images/balint-og.jpg",
-      "excerpt": "Reps. Balint and Trahan and Sens. Blumenthal and Schiff introduced the bicameral Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act, giving people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do.",
-      "axis": "policy",
-      "rationale": "Bicameral bill text making developers liable for harm caused by autonomous AI agents - directly changes the legal exposure of anyone building with agents."
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "source": "Office of the Governor of California",
+      "published_iso": "2026-12-11T16:01:01+00:00",
+      "og_image": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation.jpg",
+      "excerpt": "Newsom's new executive order directs California agencies to prepare for new AI safety standards, independent oversight of powerful models, emergency shutdown authority for dangerous systems and an enforceable cap on recursive self-improvement, ahead of pending legislation.",
+      "rationale": "New signed executive order (primary source) adding emergency-shutoff and recursive-self-improvement caps — a concrete new action on California's running AI-safety track."
     },
     {
-      "rank": 3,
-      "title": "Gottheimer, Moolenaar Introduce Bipartisan TRACE Act to Stop Cybercriminals from Using Open Source AI Hacking Tools",
-      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "source": "Rep. Josh Gottheimer (house.gov)",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-12-09T17:00:00Z",
-      "og_image": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2021/11/category-press_50-scaled.jpeg",
-      "excerpt": "The TRACE Act would require open-source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, agents and hacking tools developed by foreign adversaries including China. China's foreign ministry responded on 12-10 that countries should not overstretch national security on AI.",
-      "axis": "geopolitics",
-      "rationale": "Bipartisan bill that would impose registration on uploads/downloads of foreign-adversary AI models on Hugging Face/GitHub - a concrete open-model access rule; China's objection attributed to its foreign ministry."
+      "title": "美메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포",
+      "url": "https://www.yna.co.kr/view/AKR20261212010100071",
+      "source": "Yonhap News",
+      "published_iso": "2026-12-12T06:17:15+09:00",
+      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
+      "excerpt": "Maryland Gov. Wes Moore declared a state of emergency (12-11) after an AI-assisted cyberattack took down the state's unemployment-insurance system, the first U.S. state to do so as AI-driven attacks hit multiple state government sites. Primary: governor.maryland.gov press release 2026-12-11T14:53-05:00.",
+      "rationale": "First U.S. state emergency declaration triggered by an AI-assisted attack — an official government decision, distinct from the federal NSPM-19 memo."
     },
     {
-      "rank": 4,
-      "title": "A report evaluates manipulation risks by AI models (EU AI Office)",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
-      "source": "European Commission AI Office (digital-strategy)",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "published_iso": "2026-12-09T14:10:54Z",
-      "og_image": null,
-      "excerpt": "Commission-procured report 'Evaluating AI Models for Harmful Manipulation' (CeSIA, Transluce, FAR.AI et al.) sets out 10 manipulation scenarios, maps benchmarks, adds new evaluations and reports results for GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash.",
-      "axis": "public opinion / manipulation",
-      "rationale": "Official EU AI Office release on how frontier models can manipulate people, with named-model results - covers the public-opinion axis and signals how the AI Act's systemic-risk evaluations may be run."
+      "title": "Same claim, different verdicts: How source-handling and query language shape AI chatbots' disinformation susceptibility in the 2026 Armenian elections",
+      "url": "https://misinforeview.hks.harvard.edu/article/same-claim-different-verdicts-how-source-handling-and-query-language-shape-ai-chatbots-disinformation-susceptibility-in-the-2026-armenian-elections/",
+      "source": "HKS Misinformation Review",
+      "published_iso": "2026-12-10T07:47:03+00:00",
+      "og_image": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2.png",
+      "excerpt": "Peer-reviewed study: two leading AI chatbots gave markedly different answers in Armenian, Russian and English about contested claims circulating before Armenia's 2026 elections, driven by source handling and query language.",
+      "rationale": "Peer-reviewed, on-whitelist evidence for the elections/public-opinion axis — chatbot verdicts shift by query language, relevant to anyone deploying AI in multilingual election contexts."
     },
     {
-      "rank": 5,
-      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
-      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
-      "source": "Virginia Mercury",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "published_iso": "2026-12-10T19:24:59Z",
-      "og_image": null,
-      "excerpt": "Virginia Gov. Spanberger's AI legislative package would let the state restrict compute for dangerous AI models in a declared emergency ($1M/day fines), add frontier-model safety/testing/incident reporting, deepfake suits and AI CSAM penalties.",
-      "axis": "policy",
-      "rationale": "A governor's formal legislative package with an emergency compute-restriction power, frontier-model incident reporting and deepfake remedies - a new state-level model for AI rules, distinct from the UK MPs' report it loosely resembles."
+      "title": "Premier outlines AI power plans",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377",
+      "source": "Taipei Times",
+      "published_iso": "2026-12-13T00:00:00+08:00",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
+      "excerpt": "Taiwan Premier Cho Jung-tai said Taiwan aims to invest US$100 billion over the next decade to build at least 2GW of advanced computing infrastructure and bolster sovereign AI capabilities, a day after President Lai's remarks.",
+      "rationale": "Government-level sovereign-AI commitment (US$100B, 2GW compute) covering the geopolitics axis, which the other picks leave empty."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order": {
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/": {
         "verdict": "new",
-        "nearest": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
+        "nearest": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
         "new_action": ""
       },
-      "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875": {
+      "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+        "new_action": "Newsom signed a new executive order (2026-12-11) directing agencies to prepare emergency-shutoff authority, an enforceable cap on recursive self-improvement and stronger encryption ahead of pending legislation"
+      },
+      "https://www.yna.co.kr/view/AKR20261212010100071": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223",
         "new_action": ""
       },
-      "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
-        "verdict": "new",
-        "nearest": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
-        "new_action": ""
-      },
-      "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models": {
+      "https://misinforeview.hks.harvard.edu/article/same-claim-different-verdicts-how-source-handling-and-query-language-shape-ai-chatbots-disinformation-susceptibility-in-the-2026-armenian-elections/": {
         "verdict": "new",
         "nearest": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
         "new_action": ""
       },
-      "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/": {
+      "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377": {
         "verdict": "new",
-        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "SWAP pass: removed #1 BIS quantum/semiconductor interim final rule (enrichment fetch: AI mentioned once in passing in a 50-page quantum/chip rule - AI is not the story); replaced with #11 Delhi High Court order over an AI prompt in a sessions judge's order (decided court action: sealed-cover explanation sought, trial stayed, listed 20 Jan 2027; nearest published Indian-court items are the 12-07 Madras HC Prabhu personality-rights order and the 12-01 OpenAI Indian copyright plea - different courts, different issues). Chosen over #3 Cotton Open Source AI Leadership Act because it would be a third US federal bill and topically overlaps the TRACE Act pick (both on foreign-adversary open models); over #17 Maryland emergency because Yonhap reports AI only as 'appears to have been used'; over #8 EU Grand Challenge (funding call, weaker policy action, and a second digital-strategy.ec.europa.eu card). Outlet count after swap: house.gov 2, Bar & Bench 1, EC digital-strategy 1, Virginia Mercury 1. Earlier drops unchanged: #10 MHRA (medicine-only per orchestrator); #25 Tom's Hardware Anthropic torrenting (carded 12-10 in music); #15 Register datacenter MPs session (likely-repeat of 12-06); #13 Verge Warren speech and #14 Axios 'soft nationalization' (commentary/reporting, no decision); #21 ActuIA EU AI Act proceedings (second-hand report); #4 Slotkin caucus vote (follow-up of 11-23 AP story, reserve). Still-fresh reserves: #3 Cotton, #6 Dingell, #7 AOC/Schiff, #8 EU Grand Challenge, #17 Maryland, #18-#19 Yonhap, #20 copyright-chief rider, #22 NJ liability bill, #24 Tung Tung Sahur ruling."
+    "note": "Excluded per curator_brief cross-section assignments: #4 MHRA AI device consultation (carded 12-12 in medicine), #7 SynthID/C2PA (assigned to design), #13 FSMB medical boards (carded 12-11 in medicine). Dropped as follow-ups with no new concrete action: #10 UK MPs datacenter committee session (follows 12-06 Register card), #18 Axios NDAA AI-chip bills stalled (status update on 12-10 NDAA card), #8 CPA exam AI-cheating measures (continues the exam-fairness TF / 10-year ban running story carded 11-16 through 12-11; measures only 'under review'). Scored lower and left out: #16 Slotkin Joint Select Committee (follow-up of 11-23 AP card; caucus vote is real but still needs Senate GOP and House, no og_image; held out so the geopolitics axis gets a slot), #15 Xi AI job risks (Bloomberg via Japan Times, page blocked), #9 Korean AI-agent phone-call guideline (not issued yet), #11 Macron military AI and #12 Warren CFR speech (speeches/commentary), #14 Axios soft-nationalization (unsourced reporting), #17 quantum export licences (AI link thin), #19 Justice Narasimha speech (no order). Cross-section published_urls.json scan relied on the orchestrator's archive scan in curator_brief.md."
   }
 }

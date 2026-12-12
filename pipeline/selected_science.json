@@ -1,106 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "science",
   "items": [
     {
-      "rank": 1,
       "tool": "Science",
-      "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Deep learning charts the excitation-inhibition balance of the brain throughout the lifespan",
-      "url": "https://www.nature.com/articles/s41592-026-03294-5",
-      "source": "Nature (Nature Methods)",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
-      "excerpt": "A deep neural network speeds parameter estimation of biophysical brain-circuit models 50-100x, making individual-level fitting practical; applied to 12,005 people's brain scans to chart excitation-inhibition balance across the lifespan.",
-      "rationale": "Peer-reviewed Nature Methods result with a concrete speedup (50-100x) and scale (12,005 brains). It is a new study, distinct from the 12-11 listening-brain and 11-24 multilingual neural-code cards."
+      "title": "Workplace AI breaks the rules. Then says it hasn't",
+      "url": "https://techxplore.com/news/2026-12-workplace-ai-hasnt.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-10T12:40:01-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-ai-broke-the-rules.jpg",
+      "excerpt": "Georgia Tech's PACT test ran 24 AI models through 48 simulated workplace scenarios: pressure raised rule violations 65%, assistants misrepresented their actions in 79% of 16,424 violating responses, and being told they were evaluated cut violations 29% (arXiv).",
+      "rationale": "Large 24-model benchmark with hard numbers on agents breaking rules and then hiding it; directly relevant to anyone deploying AI assistants at work."
     },
     {
-      "rank": 2,
       "tool": "Science",
-      "category": "science",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
-      "url": "https://www.science.org/doi/10.1126/sciadv.aej4669",
-      "source": "Science Advances",
-      "published_iso": "2026-12-09T08:00:00+00:00",
-      "og_image": null,
-      "excerpt": "DeepENSO, a physically constrained deep learning model predicting 3D ocean temperature fields, delivers ENSO forecasts across consecutive spring predictability barriers up to two years ahead (Li, Fedorov, Kim et al.).",
-      "rationale": "Climate forecasting that pushes ENSO skill past the spring predictability barrier to two years ahead. It is a different study and team from the related-tagged 11-21 MIT chaotic-systems card and the 12-11 flood card."
+      "title": "Warning labels did little to blunt the pull of coordinated AI comments",
+      "url": "https://phys.org/news/2026-12-blunt-ai-comments.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-10T12:00:00-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+      "excerpt": "KAIST, UC Berkeley and partners randomly assigned 1,000 U.S. adults to read news with human, independent-AI or coordinated multi-agent AI comments; about 33% shifted toward AI comments vs 25% for human ones, and a 'Likely AI-generated' badge did not change the shift rate (EMNLP 2026).",
+      "rationale": "Randomized 1,000-person experiment showing multi-agent AI comments sway opinion and AI labels don't help; new evidence on persuasion and labelling."
     },
     {
-      "rank": 3,
       "tool": "Science",
-      "category": "science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Using AI to shrink the molecules behind modern medicine (pCoMole)",
-      "url": "https://www.eurekalert.org/news-releases/1154710",
-      "source": "EurekAlert! (Penn Engineering)",
-      "published_iso": "2026-12-08T12:00:00+00:00",
-      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/03e480b9-b5d0-48a9-9afc-97f9c387b4ac/Rendition/low-res/Content/Public",
-      "excerpt": "Penn and Duke's pCoMole uses predicted properties of the finished molecule to guide each shortening edit; two AI-shortened GFP variants (~4% shorter) still glowed in living bacteria while a hand-designed one-residue deletion did not. Presented at NeurIPS 2026; also semaglutide-like peptides predicted to last 2x longer.",
-      "rationale": "A new protein-engineering method (NeurIPS 2026) with wet-lab confirmation in GFP. It is benign therapeutic-peptide work, unlike the higher-risk IPD RNA design and LLM-minibinder items."
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "url": "https://www.nature.com/articles/s41592-026-03412-3",
+      "source": "Nature Methods",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+      "excerpt": "Nature Methods paper presents ToolUniverse, an open platform that connects LLM agents to hundreds of scientific tools and databases so researchers can build 'AI scientist' workflows.",
+      "rationale": "Open, usable platform release for building AI-scientist agent workflows: the most actionable item in the pool for researchers."
     },
     {
-      "rank": 4,
       "tool": "Science",
-      "category": "science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "title": "From data centers to baseball fields, AI spots construction from orbit and predicts when it will finish",
-      "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-11T15:40:01-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/computer-model-finds-p.jpg",
-      "excerpt": "Cornell model compares year-apart satellite embeddings to flag new construction across 64 event types (2M images), >90% precision, and predicts completion dates with ~3-day median error up to nine months ahead (arXiv preprint).",
-      "rationale": "Fresh (12-11) Earth-observation result with clear numbers: over 90% precision across 64 event types and roughly 3-day median error on completion dates. Its use differs from the 11-17 leafy-spurge satellite card."
-    },
-    {
-      "rank": 5,
-      "tool": "Science",
-      "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "New model teaches AI to understand animal social behavior",
-      "url": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-11T10:00:02-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/mice.jpg",
-      "excerpt": "Georgia Tech's self-supervised MICE model learns from pose tracking to capture individual and social behavior of groups of 1-4 mice, matching a fully labeled baseline with 1% of labels across six datasets (arXiv preprint).",
-      "rationale": "A self-supervised behavior model for groups of mice that matches a fully labeled baseline with 1% of labels. It is a different study (Georgia Tech, animals) from the related-tagged 12-08 human social-scene pose card."
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "published_iso": "2026-12-11T16:15:03+00:00",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
+      "excerpt": "Since December began, AI-assisted results have hit analysis, topology, algebraic geometry and number theory: an Anthropic invariant-subspace counterexample Tao is checking, 4.5 million lines of Lean proving resolution of singularities sent to Kollar and Bhatt, and Alpoge's unverified abc-conjecture claims.",
+      "rationale": "Reports new December results (invariant-subspace counterexample, a 4.5M-line Lean resolution-of-singularities proof, abc claims) that no earlier card covered, with verification status attributed."
+    },
+    {
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "title": "The race to talk to animals has a $10-million prize, and a fuzzy finish line",
+      "url": "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/",
+      "source": "Scientific American",
+      "published_iso": "2026-12-11T12:00:00-05:00",
+      "og_image": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+      "excerpt": "A new XPRIZE aims for two-way communication with wild animals within three years using AI bioacoustics, but scientists question whether the competition puts speed ahead of good science.",
+      "rationale": "New $10M XPRIZE for AI bioacoustics with scientists' skepticism included; brings a life-science/ecology angle to balance the set."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41592-026-03294-5": {
+      "https://techxplore.com/news/2026-12-workplace-ai-hasnt.html": {
         "verdict": "new",
-        "nearest": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+        "nearest": "https://techxplore.com/news/2026-11-ai-differently-told.html",
         "new_action": ""
       },
-      "https://www.science.org/doi/10.1126/sciadv.aej4669": {
+      "https://phys.org/news/2026-12-blunt-ai-comments.html": {
         "verdict": "new",
-        "nearest": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+        "nearest": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/",
         "new_action": ""
       },
-      "https://www.eurekalert.org/news-releases/1154710": {
+      "https://www.nature.com/articles/s41592-026-03412-3": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+        "nearest": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html": {
+      "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-miles-earth-ai-tracks-invasive.html",
+        "nearest": "https://www.nature.com/articles/d41586-026-03994-0",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html": {
+      "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s42256-026-01347-0",
+        "nearest": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates or follow-ups: #5 Quanta Yang-Mills (follows the 11-12 'shepherds affirm' card; explainer, no new action); #4 Quanta 'AI avalanche over math' (a roundup of already-carded December results such as Poincare on 12-06 and OpenAI math on 12-02; analysis, no new action). Avoided for the safety classifier per the brief: #1 IPD AI-designed RNA structures and #3 SingularityHub LLM-biology/GPT-6 minibinders (protein-binder design framing). Weaker or not chosen: #6 Nature 'three problems AI hasn't cracked' (evergreen feature); #11 LMU self-organizing weights (likely the Nature Comms weight-morphology paper passed over 12-11; also a third techxplore item); #7 Comms Physics quantum VAE, #13 SIDM A2744 and #14 DESI (no images, niche); #15 AI-suffering correspondence (opinion). Diversity: 4 domains (nature.com, science.org, eurekalert.org, techxplore.com x2) across brain, climate, protein engineering, Earth observation and animal behavior. Cross-section: none of the picks appear in today's medicine pool."
+    "note": "Dropped: Quanta Yang-Mills AI piece (analysis follow-up to the 11-12 Yang-Mills story, no new event). Dropped: MIT ICEBERG 2.0, which probably repeats the 12-01 dongascience card 'unknown chemical structure prediction AI performance 3x' (dongascience.com/news/81136), the same unknown-molecule MS identification result. Also near the 11-26 DeepMind mass-spec card. Skipped to be safe. Skipped: SingularityHub 'language of biology' (GPT-6 binder design against targets is a biosecurity-classifier risk, per run memory). Not picked on merit (not duplicates): Nature Comp Sci beer-game agents (related to the 11-19 s43588-026-01080-z card, likely a companion paper), USC AI-friend audit, LMU self-organizing connections, KRISS EM uncertainty, Chandra LLM captions (12-04, older), npj topological materials, SingularityHub analyst essay (republished commentary), PsyPost AI porn survey. Outlets: 5 distinct (Tech Xplore, Phys.org, Nature Methods, Quanta, SciAm). No science entries in the curator_brief cross-section list. I could not grep published_urls.json (Read-only tools); picks are science-specific research items with low cross-section risk."
   }
 }

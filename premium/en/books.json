@@ -14136,6 +14136,128 @@
           "x": "Going forward, both companies will improve the display methods and translation quality based on how the trial is used and on reader feedback."
         }
       ]
+    },
+    "books/skyhorse-grok-piracy-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse Publishing, an independent publisher distributed by Simon & Schuster, sued SpaceX's artificial intelligence unit on Friday, Dec. 11, accusing it of using the publisher's books to train the Grok chatbot, Reuters reported."
+        },
+        {
+          "t": "p",
+          "x": "The complaint, filed in the US District Court for the Northern District of California against SpaceX Super Intelligence Corp, says the company \"pirated\" Skyhorse's works from \"shadow libraries\" to teach Grok to respond to human prompts. It seeks an unspecified amount of money damages for copyright infringement."
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse has more than 12,000 books, and the complaint says a substantial share of them are practical and how-to titles on subjects such as cooking, gardening, fly tying, crafts and the outdoors."
+        },
+        {
+          "t": "p",
+          "x": "Spokespeople for SpaceXSI did not immediately respond to a request for comment, according to the report."
+        },
+        {
+          "t": "p",
+          "x": "The suit comes days after The New York Times sued the same SpaceX unit, saying Grok was trained on millions of its articles."
+        }
+      ]
+    },
+    "books/snowflake-arctic-books3-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ross King, the author of Brunelleschi's Dome and Michelangelo and the Pope's Ceiling, filed a proposed class action against Snowflake Inc. on December 10, 2026, accusing the company of training its Arctic AI models on a dataset that contained about 196,640 pirated books."
+        },
+        {
+          "t": "p",
+          "x": "The complaint says Books3 \"was included entirely\" in RedPajama, and that Snowflake \"repeatedly downloaded, copied, and processed these works\" to develop Arctic, which launched on April 24, 2024. It names six of King's books as \"placed on the Books3 dataset.\""
+        },
+        {
+          "t": "p",
+          "x": "There is a single count of direct copyright infringement. Statutory damages run from $750 to $30,000 per work; applied to all 196,640 books, the minimum alone would come to about $147.5 million, a PPC Land calculation the complaint does not make."
+        },
+        {
+          "t": "p",
+          "x": "It is the second Books3 class action against Snowflake, after a case brought by Darius H. James in Montana that is now in discovery. There, Snowflake called its use of Books3 to train the open-weight Arctic model \"a paradigmatic fair use.\""
+        }
+      ]
+    },
+    "books/cbc-prize-pangram-flags": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+          "cap": "A book is seen on a bookshelf in Ottawa, Jan. 7, 2011. Sean Kilpatrick/The Canadian Press."
+        },
+        {
+          "t": "p",
+          "x": "Two out of three works that this year won CBC literary prizes, a short story (\"A Season of Crows\") and a poem (\"The Hydrangea\"), were allegedly authored by AI. An American AI researcher, Jenna Russell, ran them through Pangram, the AI detector."
+        },
+        {
+          "t": "p",
+          "x": "Both winners declined interviews with the National Post while denying AI use. The CBC defended \"a rigorous, two-tiered jury process.\" Writers' Union head John Degan said: \"It is not the responsibility of authors to prove their works are human.\""
+        },
+        {
+          "t": "p",
+          "x": "Russell's team also ran the story through StoryScope, which analyses structure and content; \"A Season of Crows\" tested as AI-written in content too. Columnist Jack Mitchell ran the other short-story finalists through Pangram, and all came up as 100 percent human-authored."
+        },
+        {
+          "t": "p",
+          "x": "Mitchell argues the scandal lies in the judging: the AI style is a perfect fit with what a CanLit jury in 2026 is looking for."
+        }
+      ]
+    },
+    "books/hasbro-scarlett-elevenreader": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The interactive audiobook “Clue Presents: The Hound of the Baskervilles” combines Arthur Conan Doyle's Sherlock-Holmes-Geschichte (Sherlock Holmes story) with Hasbro's mystery game Clue. For the first time, users can talk with Miss Scarlett while listening. It is available for free through the ElevenReader app."
+        },
+        {
+          "t": "p",
+          "x": "Hasbro's Sixth Wall provides CharacterOS for it. The system is meant to ensure that the digital character stays true to her personality and role. Hasbro launched Sixth Wall in June 2026 as a KI-Studio (AI studio) for licensed character experiences and announced a partnership with ElevenLabs."
+        },
+        {
+          "t": "p",
+          "x": "For Hasbro, the main goal is to carry well-known brands beyond toys and classic games into digital entertainment. Hasbro gave no figures on revenue or on the project's financial contribution in the announcement."
+        },
+        {
+          "t": "p",
+          "x": "In the third quarter of 2026, Hasbro's revenue rose 15 percent from the same quarter a year earlier; the Wizards and Digital Gaming segment grew 31 percent."
+        }
+      ]
+    },
+    "books/books-kimkeumhee-ai-illustration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+          "cap": "Novelist Kim Keum-hee. Courtesy of Changbi"
+        },
+        {
+          "t": "p",
+          "x": "A dispute has broken out after it emerged that a publisher inserted artificial intelligence (AI) illustrations into a book by novelist Kim Keum-hee without the author's consent. Problems over AI use keep surfacing in the publishing industry, including the recent controversy over a book Geulhangari published under a 'fake AI translator.'"
+        },
+        {
+          "t": "p",
+          "x": "The book is the essay collection <Small Graces>, which Catholic Publishing House had planned to release in mid-November. During editing, the publisher inserted 25 AI-drawn illustrations into the text without the author's consent. \"When I protested, they confirmed the pictures were AI-generated and said they had put them in to increase the book's page count,\" Kim said. \"As a writer I felt humiliated, and I thought there was no respect for human beings at all.\""
+        },
+        {
+          "t": "p",
+          "x": "Kim said she asked Catholic Publishing House to terminate the contract and offered to return the advance, but the publisher did not respond for more than a month. She then moved to publish the book through Pepperoni, a publishing house she runs; <Small Graces> is now on pre-sale, with release scheduled for the 24th."
+        },
+        {
+          "t": "p",
+          "x": "Catholic Publishing House said it \"apologized that AI-assisted illustrations were included in a draft of the text that had not been finalized, and that sufficient explanation and communication did not take place in advance,\" and that it halted production following the author's request to terminate the contract. However, saying the author had moved to publish before the termination process was complete, it sent an e-mail requesting talks on the scope of use of the contracted work, the return of the existing advance and the settlement of production costs."
+        }
+      ]
     }
   }
 }

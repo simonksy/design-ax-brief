@@ -548,6 +548,148 @@
           "x": "Availability: Programmatic tool calling is available in public preview for all GitHub Copilot plans, off by default. On Copilot Business and Copilot Enterprise, access follows your organization's existing Copilot policies."
         }
       ]
+    },
+    "develop/cloudflare-artifacts-repos": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare announced Thursday that Artifacts, its Git-compatible storage platform, has grown fivefold over the past 90 days, surpassing 40 million repositories and processing roughly 1.5 billion operations a month. More than 500,000 repositories are created daily, reaching 750,000 on its busiest day. Artifacts is now generally available, including on the free tier."
+        },
+        {
+          "t": "p",
+          "x": "“Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task,” Cloudflare engineers write. The median repository is just 120 KB, and platforms perform more than 60,000 forks daily. Each repository gets its own Durable Object with independent compute and SQLite storage."
+        },
+        {
+          "t": "p",
+          "x": "Direct reads through APIs and Workers bindings have increased more than 200-fold since early September, to 30 million daily operations, without provisioning a sandbox. Each short-lived token is tied to a single repository."
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare rewrote its Zig Git engine, gitty, in TypeScript; gitty-js streams Git objects directly into SQLite. Paid-tier customers will get 100,000 repositories per month under upcoming pricing, with additional repositories costing one cent each."
+        }
+      ]
+    },
+    "develop/cloudsmith-skills-registry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+        },
+        {
+          "t": "p",
+          "x": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. Platform teams can proxy trusted GitHub repositories, block individual skills or releases by name and version, and log skill pulls in the same audit trail as other artifacts."
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith argues that an unreviewed skill poses the same risks as an unvetted open source dependency. Each release receives a semantic version or a git commit SHA, plus a SHA-256 checksum. A blocked skill does not appear when developers pull or list. A Cloudsmith repository can also act as a Claude Code plugin marketplace."
+        },
+        {
+          "t": "p",
+          "x": "The press release says the registry is available now, while the blog post says early access is open. GitHub is the only documented upstream. JFrog's Agent Skills Registry, AWS Agent Registry and Google Cloud's Agent Registry take different approaches to where the control point sits."
+        }
+      ]
+    },
+    "develop/zotero-mcp-compromise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI, via developer compromise of their GitHub repository and release workflow. The community package, with over 10,000 downloads per week, connects AI assistants to a user’s Zotero research library. When an eligible user starts the MCP server or runs certain CLI subcommands, a concealed downloader fetches and launches native malware on Windows or macOS."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+          "cap": "Maintainer confirmation of unauthorized commits and release, followed by cleanup and credential-rotation actions."
+        },
+        {
+          "t": "p",
+          "x": "The maintainer said the malicious commits and release were pushed from his GitHub account without his knowledge. Provenance shows where a package was published from, not whether its source is safe."
+        },
+        {
+          "t": "p",
+          "x": "In Socket’s dynamic analysis, neither payload functioned fully: on Windows the loader is too large for the target DLL section and exits with status 1; on macOS the C2 hostnames don’t resolve. None of this makes the release safe. Static analysis found clipboard substitution of crypto addresses, browser-file collection and screenshot capture. The maintainer identifies 0.18.0 as the last legitimate release."
+        }
+      ]
+    },
+    "develop/google-ax-kubernetes": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+        },
+        {
+          "t": "p",
+          "x": "An AI agent that runs on your laptop usually needs a second setup before it scales on a Kubernetes cluster. With AX, you declare the agent’s work and environment once, and the same manifest runs on both. AX (Agent Executor) is an open source control plane for AI agent workloads built on Agent Substrate."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+          "cap": "Figure 1. The four components, built by your team or declared with AX."
+        },
+        {
+          "t": "p",
+          "x": "In the example, the Antigravity CLI fixes a failing test on a local kind cluster. A Workspace declares the starting files, a Gateway lists the hosts the sandbox may reach and injects the Gemini API key so it never enters the sandbox, and a Task runs the agent; the tests, not the agent, decide the result."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+          "cap": "Figure 2. What runs where in this example."
+        },
+        {
+          "t": "p",
+          "x": "ax promote copies a task, its Workspace, and its Gateway to another cluster. On GKE the promoted task finished 13 seconds after ax promote, with the same fix. AX v0.4 is a developer preview."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+          "cap": "Figure 3. The same task's report on the laptop cluster and on GKE."
+        }
+      ]
+    },
+    "develop/develop-gpt63-astra-persistent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, is its best yet at tasks like coding, visual reasoning, and design. It's also the first Astra model that can analyze audio and video directly."
+        },
+        {
+          "t": "p",
+          "x": "This release also introduces persistent mode in Codex and the Responses API. With this, the model can work independently for hours, allowing it to tackle far more complex tasks. With persistent mode, that work can sometimes take more than a day."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
+          "cap": "GPT-6.3 Astra benchmarks. Credit: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "The API pricing remains the same, at $8 per million input tokens, $0.40 per million cached input tokens, and $40 per million output tokens. Developers will also see a 25% speed increase in both the standard and fast modes. In the API, it's available as gpt-6.3-astra."
+        },
+        {
+          "t": "p",
+          "x": "On Terminal-Bench 4.1, the new model's result improves from 62.1% to 67.3%. That's not a massive leap over Claude Fable 5.2's 65.8%, but the Astra model does so at a fraction of the estimated cost per task ($4.40 vs. $49.98)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
+          "cap": "GPT-6.3 Astra Terminal-Bench 4.1 benchmarks. Credit: OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "In some of OpenAI's evaluations, though, 6.3 was more likely to keep going past warnings or take actions beyond what the user had asked it to do."
+        }
+      ]
     }
   }
 }

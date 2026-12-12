@@ -15874,6 +15874,169 @@
           "x": "0:00 Intro · 0:16 Ajustes de reproducción automática de frames de movimiento en prototipos · 0:45 Opciones de bucle en la reproducción de movimiento · 1:16 Variables de easing y tiempo en las transiciones · 2:14 Cambio de modos en el panel Appearance · 2:42 Prototipado con el agente de Figma · 2:54 Escribir el prompt en el lienzo · 3:36 Ejecutar el agente · 3:57 Probar el prototipo · 4:30 Outro"
         }
       ]
+    },
+    "design/lovable-lovabench-apps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
+        },
+        {
+          "t": "p",
+          "x": "Por primera vez, Lovable explica cómo funciona LovaBench, el benchmark interno que usa para evaluar modelos, prompts y checkpoints. Las puntuaciones de los benchmarks públicos de programación no predecían de forma fiable el rendimiento en Lovable: algunos modelos puntuaban bien pero creaban apps que no gustaban a los usuarios."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench reconstruye el tipo de apps que la gente crea en Lovable. Dos agentes de AI simulan el papel del usuario: uno responde preguntas durante la construcción y el otro, el juez, prueba la app terminada en un navegador y revisa los flujos de trabajo, el diseño y la maquetación en distintos tamaños de pantalla. Cada muestra tiene su propia rúbrica, con puntuaciones ancladas entre 0 y 1."
+        },
+        {
+          "t": "p",
+          "x": "Las apps se agrupan en 13 categorías principales, y LovaBench incluye a propósito una proporción de apps complejas mayor que la de producción: Model A tardó 3.6 minutos en LovaBench frente a 2.8 minutos en producción; Model B tardó 7.6 frente a 4.5 minutos. Al comparar la opinión de los usuarios con los hallazgos del juez, este da más peso a las interacciones y al comportamiento; calibrarlo con la opinión de producción es un trabajo en curso."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench es ahora el marco principal para evaluar modelos nuevos, ajustar configuraciones del harness e identificar niveles útiles de reasoning-effort (esfuerzo de razonamiento). El siguiente reto es llevar esta señal más allá de la primera construcción, a la depuración, las integraciones y los cambios repetidos."
+        }
+      ]
+    },
+    "design/tripo-polipop-sketch-print": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+          "cap": "Captura: Polipop"
+        },
+        {
+          "t": "p",
+          "x": "Presentado como un \"agente de AI que convierte cualquier idea en una impresión 3D\", Polipop, de Tripo, genera archivos 3MFs aptos para impresora, diseñados teniendo en cuenta las limitaciones de la máquina. Primero se elige la marca, el modelo y la configuración de la impresora 3D, y luego se escribe el prompt con texto, imágenes, PDFs o modelos 3D existentes."
+        },
+        {
+          "t": "p",
+          "x": "All3DP le dio un boceto de cuaderno y un prompt de texto a medio detallar para una pieza que debía encajar en un mueble estándar de IKEA: dos clavijas de un tamaño y una separación concretos, y dos pasantes perpendiculares para espigas."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+          "cap": "Un prompt que equivalía a un boceto en una servilleta y una descripción (Captura: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "Polipop generó un archivo imprimible para la Bambu Lab H3C, supuso que el soporte tendría que aguantar peso y aumentó el relleno y el número de paredes. \"Me dio prácticamente lo mismo que habría hecho en un programa CAD\", aunque con redondeos que nadie pidió."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+          "cap": "Todas las características especificadas coinciden con el boceto (Fuente: All3DP)"
+        },
+        {
+          "t": "p",
+          "x": "Tripo afirma que el agente combina sus modelos generativos orgánicos con operaciones CAD; la comprobación de imprimibilidad pasa el modelo por un software de laminado y revisa el G-code en busca de problemas."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+          "cap": "El modelo, con las dimensiones adecuadas (Captura: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "La primera generación costó 19 créditos; los usuarios nuevos reciben 200. Los planes de pago empiezan en $9.99/mes, y vender impresiones requiere el plan Pro de $32.99/mes."
+        }
+      ]
+    },
+    "design/siemens-designcenter-mcp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
+          "cap": "Designcenter MCP Server permite que los LLMs compatibles se conecten con Designcenter y da a las organizaciones más control sobre cómo adoptan e integran la AI en sus flujos de diseño e ingeniería"
+        },
+        {
+          "t": "p",
+          "x": "Siemens anunció actualizaciones de su cartera de software Designcenter que incorporan Industrial AI centrada en la ingeniería a los flujos de desarrollo de productos, entre ellas una arquitectura Model Context Protocol (MCP) abierta y API-based (basada en API), agentes de AI acotados por dominio, funciones de Copilot y herramientas de automatización. Designcenter es el nuevo nombre de la cartera de software de ingeniería de Siemens y reúne capacidades antes asociadas al software NX."
+        },
+        {
+          "t": "p",
+          "x": "Las aplicaciones y agentes de AI compatibles se conectan a través del servidor Designcenter MCP; combinado con los datos de ingeniería gestionados en Teamcenter, el sistema da a la AI acceso al contexto de ingeniería y a las organizaciones control sobre cómo se adopta la AI. Los agentes acotados por dominio y las funciones de Copilot ayudan a los ingenieros a entender diseños desconocidos, buscar conocimiento de ingeniería en lenguaje natural, ejecutar comprobaciones de validación y automatizar la documentación."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
+          "cap": "Digital Thread Explorer hace visibles las relaciones entre la información de ingeniería en diseño, simulación, fabricación y calidad"
+        },
+        {
+          "t": "p",
+          "x": "Se amplía el acceso a la ingeniería desde el navegador, y Designcenter Visualizer lleva la visualización fotorrealista a partir de datos CAD a más partes interesadas. Designcenter Solid Edge añade Design Copilot y un Agentic Mode (Early Access Program) para tareas como exportar archivos, inspeccionar propiedades y crear planos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
+          "cap": "Designcenter Visualizer pone la visualización fotorrealista a partir de datos CAD precisos al alcance de un público más amplio de partes interesadas."
+        }
+      ]
+    },
+    "design/jyp-agent-experience-designer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+        },
+        {
+          "t": "p",
+          "x": "Mientras en el extranjero continúa la tendencia de contratar como puesto aparte a profesionales que diseñan el comportamiento y la experiencia relacional de los agentes de AI, Blue Garage, filial tecnológica de JYP Entertainment, abrió el día 8 la contratación para el puesto ‘AI Artist / Agent Experience Designer’. Según la oferta publicada en Wanted, el puesto diseña los principios de comportamiento y las formas de interacción de los artistas de AI. Si los diseñadores de UI·UX se ocupaban de pantallas y flujos de usuario, este puesto diseña cómo funciona una AI que habla, recuerda y reacciona más allá de la pantalla."
+        },
+        {
+          "t": "p",
+          "x": "Las tareas principales son diseñar la persona del artista de AI, su criterio según cada situación y su forma de actuar con autonomía, además de construir estructuras de información y lógica de interacción que reflejen la memoria, las emociones, la relación con el usuario y el contexto situacional. Debe concretar en un único sistema qué recordar y qué olvidar, cómo cambia el comportamiento a medida que se profundiza la relación y con qué criterio la AI inicia o termina una conversación. También incluye prototipado y validación de la experiencia con la LLM API e ingeniería de prompts, así como la definición de criterios de evaluación."
+        },
+        {
+          "t": "p",
+          "x": "Salesforce presentó en 2025 el ‘diseño de experiencia de agentes’ como una nueva especialidad, y Microsoft publicó en 2026 sus pautas de diseño de agentes. La Asociación de Diseño de Inteligencia Artificial lo calificó como el primer caso de contratación en Corea que nombra explícitamente a un diseñador de experiencia de agentes y como ‘la señal que anuncia la era de los diseñadores AX’."
+        }
+      ]
+    },
+    "design/flora-ivy-assistant": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "P5P40dVJKKA"
+        },
+        {
+          "t": "p",
+          "x": "Ivy es tu asistente creativo. Trabaja en Figma, Photoshop, After Effects, Blender, Premiere y las demás herramientas que ya usas, y te devuelve el trabajo en archivos que sigues pudiendo editar."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+          "cap": "De un moodboard a imágenes de campaña de marca, hecho con Ivy."
+        },
+        {
+          "t": "p",
+          "x": "Dile a Ivy qué estás haciendo y comparte algunas referencias. Ivy abre la aplicación, hace el trabajo y deja cada cambio en su propia capa, para que puedas conservarlo, modificarlo o deshacerlo. Todo ocurre a la vista en un único lienzo infinito; cuando Ivy necesita una decisión, se detiene y pregunta. Ivy es gratuito y ya está disponible como app para Mac (Apple silicon); las versiones para Windows, web y móvil llegarán pronto."
+        },
+        {
+          "t": "p",
+          "x": "Funciona con Figma, Photoshop, Illustrator, InDesign y Paper; After Effects, Premiere Pro, DaVinci Resolve, Jitter y Remotion; Blender; Are.na, Savee y Notion; además de los modelos del lienzo de FLORA. Unity, Unreal Engine y Slack llegarán pronto."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+          "cap": "Una captura de un sitio web, reconstruida como pantallas editables de Figma."
+        },
+        {
+          "t": "p",
+          "x": "Entre los ejemplos hay veinte direcciones de logotipo dispuestas en Figma, un anuncio adaptado a cada ubicación con el texto aún editable, una grabación de pantalla de 30 minutos cortada en clips verticales subtitulados en Premiere, un diseño estático de Figma convertido en una composición ordenada de After Effects, un storyboard construido como escena de Blender y una sola foto de producto convertida en un modelo de Blender que se puede volver a fotografiar."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+          "cap": "Un logotipo convertido en una tarjeta final animada en cuatro relaciones de aspecto."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+          "cap": "De la previsualización en Blender al plano terminado."
+        }
+      ]
     }
   }
 }

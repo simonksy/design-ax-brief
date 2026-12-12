@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "games",
   "items": [
     {
-      "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
-      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
-      "source": "PocketGamer.biz",
-      "published_iso": "2026-12-10T18:00:00+00:00",
-      "og_image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg",
-      "excerpt": "Tencent's LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and remix games.",
+      "title": "OpenAI's GPT-6.3 Astra helps build Cyberpunk 2077-like game demo in 12 hours using Unreal Engine 5",
+      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+      "source": "Wccftech",
+      "published_iso": "2026-12-12T16:27:52+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg",
+      "excerpt": "Creator Shikhar built a dense neon-city UE5 demo in about 12 hours with GPT-6.3 Astra, Blender and fal; characters were generated with Tripo AI. The clip drew 1.3M views on X within hours.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New product launch from a major vendor (Tencent LightSpeed): an AI game-creation + social play platform, distinct from Unity Spark / Roblox Build / Google Pillowfort cards."
+      "rationale": "Freshest item in the pool: a concrete, reproducible solo UE5 pipeline (Astra + Blender + fal + Tripo) showing what a single creator can ship in 12 hours with the new model; orchestrator ruled it distinct from the develop Astra launch card."
     },
     {
-      "title": "Is Hanbok Chinese Attire? 'Petit Planet' Responds to AI Answer Controversy: \"Investigating Specific Cause\"",
-      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
-      "source": "Inven Global",
-      "published_iso": "2026-12-07T10:01:35+00:00",
-      "og_image": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-      "excerpt": "HoYoverse's Petit Planet drew backlash after an in-game LLM-driven AI NPC called hanbok 'traditional Chinese clothing'; HoYoverse blamed an AI interpretation error and says it is fixing it.",
+      "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+      "source": "Unreal Engine",
+      "published_iso": "2026-12-09T00:00:00+00:00",
+      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgng8sb60cf07mtnmfgubux",
+      "excerpt": "Epic: seven days from branch cut to launch, a small team of engineers each running a fleet of Claude Code agents brought UE 5.9 to the browser on desktop and iPhone; what worked and what they'd change.",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Concrete failure of an LLM NPC in a shipped major-publisher game plus HoYoverse's official response and fix — a new incident, not the 11-22 guardrails explainer."
+      "rationale": "Primary-source engineering post from Epic on running Claude Code agent fleets to port a major engine to the web in seven days; a distinct story from the 12-11 UE 5.9 release card (how it was built, not what shipped)."
     },
     {
-      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution - Dream-Cubed",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-12-09T10:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg",
-      "excerpt": "NYU and Sakana AI's Dream-Cubed is a large-scale dataset and set of models trained on billions of cubes that generate editable Minecraft worlds at block resolution.",
+      "title": "『VRChat』がアバターマーケットプレイスでの“生成AIアバター”の取り扱いを停止",
+      "url": "https://news.denfaminicogamer.jp/news/261212a",
+      "source": "Denfaminicogamer",
+      "published_iso": "2026-12-11T21:58:45+00:00",
+      "og_image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg",
+      "excerpt": "VRChat formally stopped allowing generative-AI avatars on its Avatar Marketplace to protect human artists, and is shipping AI-use labels/disclosure for worlds; it will explore detecting AI avatars at review. Reverses its Oct 29 no-label stance (95% of 21,595 survey respondents wanted labels).",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New research release (dataset + models) for editable voxel world generation — procedural level-building insight distinct from video world models like Genie 4."
+      "rationale": "Concrete platform policy decision (marketplace ban on gen-AI avatars plus AI-use labels for worlds) that directly changes what 3D/avatar creators can sell; never covered before."
     },
     {
-      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
-      "source": "GamesRadar+",
-      "published_iso": "2026-12-11T01:40:25Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg",
-      "excerpt": "Manni L. Perez, winning Best Performance at The Game Awards 2026 for GTA 6's Lucia, used her speech to thank 'real people... not just systems, not just AI', amid the performer fight over AI.",
+      "title": "French voice actors told to refuse EA's AI clause on next Star Wars game",
+      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
+      "source": "Voice Over Herald",
+      "published_iso": "2026-12-09T17:19:06+00:00",
+      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg",
+      "excerpt": "France's SFA union and Les Voix urged voice actors to refuse EA's AI clause on its upcoming Star Wars game, saying it leaves AI training wide open.",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Fresh, high-visibility event: the Game Awards Best Performance winner making the human-vs-AI performer case on stage — the industry's biggest night putting the AI labor debate front and centre."
+      "rationale": "Formal union action against a specific AI-training contract clause at a major publisher; a new labor event, distinct from the Activision QA contract and Game Awards speech cards."
     },
     {
-      "title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
-      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
-      "source": "PocketGamer.biz",
-      "published_iso": "2026-12-11T11:10:00+00:00",
-      "og_image": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg",
-      "excerpt": "At PGC Jordan, Golden Lynx's Farah Abandah and Maysalward's Nour Khrais said AI pays off only when experienced people decide which tasks it gets - e.g. GDD drafts in minutes then hours of fixes.",
+      "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
+      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+      "source": "TechNode",
+      "published_iso": "2026-12-10T07:09:28+00:00",
+      "og_image": null,
+      "excerpt": "Tencent released Hy3D PolyGen 3.0, an AI model that generates low-poly game-ready 3D assets from images or retopologizes high-res meshes.",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Actionable studio-practice lessons (which tasks to hand AI, real cost of fixing AI-drafted GDDs) from a fresh PGC Jordan panel, a region not previously covered."
+      "rationale": "New model release aimed squarely at artists' asset pipeline (image-to-low-poly and automatic retopology); actionable for 3D artists and distinct from the Kubee platform card and Tripo coverage."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/": {
+      "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/unity-acquires-3d-asset-creator-synty-studios-artist-created-content-to-be-integrated-into-ai-game-creation-platform-unity-spark",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing": {
-        "verdict": "follow-up",
-        "nearest": "https://www.gamespot.com/articles/how-hoyoverse-is-keeping-petit-planets-ai-npcs-from-harassing-players/",
-        "new_action": "New incident: Petit Planet's LLM NPC called hanbok Chinese clothing; HoYoverse issued an official response attributing it to an AI interpretation error and committing to a fix"
-      },
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it": {
+      "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm": {
         "verdict": "new",
-        "nearest": "https://deepmind.google/blog/genie-4-is-now-available/",
+        "nearest": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
         "new_action": ""
       },
-      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/": {
+      "https://news.denfaminicogamer.jp/news/261212a": {
         "verdict": "new",
-        "nearest": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
+        "nearest": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
         "new_action": ""
       },
-      "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/": {
+      "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work",
+        "nearest": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+        "new_action": ""
+      },
+      "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/": {
+        "verdict": "new",
+        "nearest": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/repeats: #2 Tripo H3.5 (Tripo carded 11-18/11-22, per brief); #3 CDPR internal AI tools (restates CDPR stance; already dropped as repeat in the 12-11 run, close to 12-11 PlayStation efficiency card); #4 Paradox company-wide AI explanation (follow-up commentary on the 12-05 CK3 card, dropped as such 12-11); #7 Cygames tournament reconsideration (12-10 card already reported tournament future in doubt; 'reconsidering' is not a concrete decision). Not picked (lower score): #9 xQc Claude Roblox anecdote, #10 NC AI Varco contest, #11 Unity 3D data-prep how-to (vendor how-to), #12/#14 cluster c11 (Unity 2D-vs-3D explainer / Zorge Ichizo interview). Outlets: PocketGamer.biz x2, Inven Global, Tom's Hardware, GamesRadar+ (4 distinct). Cross-section: published_urls.json not grepped (Read/Write-only tools); orchestrator's binding cross-section scan flagged none of these picks — orchestrator should confirm 'Kubee', 'Dream-Cubed', 'Petit Planet hanbok' absent from other sections (Dream-Cubed is the most plausible science/gadgets overlap)."
+    "note": "Dropped as duplicates/repeats: #6 Tripo H3.5 (carded 11-18, per brief); #2 CDPR 'created by people' (restatement of the CFO's 12-09 statement, already dropped as repeat in the 12-11 and 12-12 runs; near the 12-11 PlayStation efficiency card); #7 Paradox company-wide AI explanation (commentary follow-up on the 12-05 CK3 card, no new decision). Not picked (lower score): #13 Syte-80M CS2 bot and #3 Pokemon battle AI (AI-plays-games research, heavily covered recently: Slay the Spire, Cyberpunk, GTA6 agents); #4 xQc Claude Roblox (streamer anecdote; related to 12-09 Roblox card); #5 Unity 3D data-prep and #14 Unity 2D-vs-3D (vendor how-to); #8 KRAFTON NeurIPS oral (corporate PR); #15 NC AI and #16 Com2uS contests (weak). Outlets: 5 distinct (Wccftech, Unreal Engine, Denfaminicogamer, Voice Over Herald, TechNode). Cross-section: published_urls.json not grepped (Read/Write-only tools). Orchestrator should confirm 'PolyGen', 'VRChat', 'agent swarm' UE web build, and 'EA Star Wars voice/SFA' are absent from other sections (develop is the plausible overlap for the UE agent-swarm post; design for PolyGen). #5 PolyGen has og_image null, so ax-media must source an image."
   }
 }

@@ -14885,6 +14885,140 @@
           "cap": "AlphaFold Kinomeは酵母の代表的なシグナル経路をzero-shotで再現した。"
         }
       ]
+    },
+    "science/science-kaist-ai-comments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+          "cap": "Credit: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "KAIST、UC Berkeley、成均館大学(Sungkyunkwan University)、国家保安技術研究所(National Security Research Institute)の研究者らは、米国(U.S.)の成人1,000人にニュース記事を見せた。記事には、人間が書いたコメント、独立して動くAIが書いたコメント、役割を割り振られた組織的なAIエージェントが書いたコメントのいずれかが付いていた。"
+        },
+        {
+          "t": "p",
+          "x": "AIが書いたコメント(AI-written comments)を見た読者の約3分の1がコメントの見解へと意見を変え、人間のコメントでは約25%だった。組織的なコメントがより強い説得力を持ったのは、当初記事に反対していた読者に対してだけで、意見の多様性を約12%低下させた。"
+        },
+        {
+          "t": "p",
+          "x": "参加者の半数には「Likely AI-generated」(AI生成の可能性が高い)というバッジが表示された。ラベルは表示されたコメントへの信頼を下げたが、意見の動きの大きさは変えなかった。ラベルの有無にかかわらず、その割合は約33%だった。コメント20件の生成にかかったAPI料金は約$0.15だった。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/warning-labels-did-lit.jpg",
+          "cap": "研究チーム:Yongdae Kim教授(KAIST)、Wooyoung Go博士(KAIST)、Yujin Potter博士(UC Berkeley)、Hyoungshick Kim教授(成均館大学)。Credit: KAIST"
+        },
+        {
+          "t": "p",
+          "x": "研究者らは、個々のコメントへのラベルだけでなく、組織的なキャンペーンを検出・防止するツールがプラットフォームに必要だと指摘する。論文「Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections」は、ブダペストで開かれたEMNLP 2026で発表された。"
+        }
+      ]
+    },
+    "science/tooluniverse-nature-methods": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+          "cap": "Fig. 1: ToolUniverseプラットフォーム。"
+        },
+        {
+          "t": "p",
+          "x": "AI科学者とは、対話型の大規模言語モデルで動くAIエージェントで、科学ツールの呼び出し、データセットの照会、実験システムや他のエージェント、研究者とのやり取りを通じて複雑な分析を行う。急速な進歩にもかかわらず、その多くは個別仕様で再利用が難しい。ツールとデータの標準化されたインターフェースがないためだ。"
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverseは、各ツールが実装するAI–ツール間連携の標準を定めている。カタログには2026年7月時点で、454件の上流APIまたはサービスのエントリーと、167の異なるソフトウェアパッケージが含まれる。各ツールは自然言語で記した用途、型付きの入力/出力スキーマ、バックエンドに依存しない呼び出し形式を備えており、同じ呼び出しでPythonライブラリ、機械学習モデル、データセットのエンドポイント、実験装置を実行できる。ツールは130を超える科学スキルを通じて利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverseはApache License 2.0のもとでオープンソースとして公開され、pip install tooluniverseでインストールでき、aiscientist.tools/mcpでModel Context Protocol(MCP)コネクターを提供している。"
+        }
+      ]
+    },
+    "science/science-quanta-math-avalanche": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Lede-scaled.webp"
+        },
+        {
+          "t": "p",
+          "x": "AIが生み出す(AI-generated)発見のペースはあまりに速く、OpenAIとAnthropicは新たな証明でオンラインのコードリポジトリを頻繁に、そして静かに更新している。12月初めは、こうした激動の状況をよく映し出した。"
+        },
+        {
+          "t": "p",
+          "x": "12月2日、Anthropicは不変部分空間問題に決着をつける反例を見つけた。UCLAのTerence Taoはこれを「驚くほど初等的だ。完全に理解するため、まだ証明を読み込んでいるところだ」と評した。"
+        },
+        {
+          "t": "p",
+          "x": "12月4日、OpenAIは4次元の滑らかなポアンカレ予想(smooth Poincaré conjecture)を反証し、Michael Freedmanによる1981年の結果の形式的証明も得た。"
+        },
+        {
+          "t": "p",
+          "x": "12月6日、PrincetonのJános KollárとBhargav Bhattは、匿名の人物から、極めて一般的な文脈で特異点解消を証明するLeanコード450万行(4.5-million-line)が送られてきたと発表した。"
+        },
+        {
+          "t": "p",
+          "x": "12月7日、AnthropicのLevent Alpögeは「Claudeを大いに活用して」、abc予想を含む数論の主要な結果を発表した。41の形式的な命題を公開したが、証明は公開していない。"
+        },
+        {
+          "t": "p",
+          "x": "「人類は本当に驚くべきものの誕生を目撃している。私には異星の神託のように感じられるものだ」と、University of WashingtonのMax Lieblichは語った。"
+        }
+      ]
+    },
+    "science/animal-xprize-bioacoustics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+          "cap": "新たなXPRIZEの参加者には、野生動物との反復可能で自発的な双方向コミュニケーションを実証するために3年間が与えられる。"
+        },
+        {
+          "t": "p",
+          "x": "XPRIZE財団(XPRIZE Foundation)は、野生動物との双方向コミュニケーションの実現を目指す$10-millionのチャレンジを立ち上げた。賞のディレクターKev Marriottは当初、研究者には5年が必要だと見ていたが、人工知能によって科学がどれほど速く進歩しうるかについて寄付者がより楽観的だったため、期間は3年に短縮された。"
+        },
+        {
+          "t": "p",
+          "x": "Marriottは約300チームの登録を見込む。最大100チームが2年以内に「握手」を達成し、10チームのファイナリストがさらに1年かけて、動物自身のコミュニケーション体系を使った野生動物との自発的で反復可能なやり取りを示すことになる。"
+        },
+        {
+          "t": "p",
+          "x": "AIはProject CETIによるマッコウクジラのクリック音の研究のように、パターン探索を加速させてきた。だがUC San DiegoのFederico Rossanoは、進歩の多くは「理解なき認識」にとどまると言う。"
+        },
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/715ec89a-bec5-436e-9309-b699718083b9/palmer-luckey.jpg?m=1797007290.037&w=900",
+          "cap": "XPRIZE Interspecies Communicationの主要な出資者、Palmer Luckey。"
+        },
+        {
+          "t": "p",
+          "x": "賞の主要な出資者はAnduril共同創業者のPalmer Luckeyだ。Earth Species Projectは、Luckeyの軍とのつながりと、この競争が「慎重さと科学的誠実さよりもスピードに報いる」ことへの懸念を理由に、参加しないと表明した。「多くの人が動物と話すことと定義するものには到達しないと思う」と、Tel Aviv UniversityのYossi Yovelは言う。"
+        }
+      ]
+    },
+    "science/science-brain-ei-lifespan": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nature Methodsは、生物物理的な脳回路モデルが通常必要とする反復的な数値積分を、深層ニューラルネットワークDELSSOMEが置き換える研究を紹介した。方程式を積分する代わりに、与えられたパラメータ集合が現実的な脳のダイナミクスを生むかどうかを直接予測する。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+          "cap": "Fig. 1: ヒトの生涯にわたる皮質のE/Iバランス。"
+        },
+        {
+          "t": "p",
+          "x": "三つの大規模回路モデルで、モデルの現実性を判定する速度は1,500-8,000x 向上し、進化的最適化戦略の内部では数値積分との一致を損なわずにパラメータを50-100x 速く推定した。これにより個人単位の当てはめが集団規模で現実的になる。"
+        },
+        {
+          "t": "p",
+          "x": "14のデータセットから集めた4.5歳から98.4歳までの12,005人に適用し、皮質の興奮/抑制比の標準的な生涯軌跡を得て、性差とネットワークごとの傾向が明らかになった。2026年12月7日、Zeng, T. et al., Nat. Methods (2026)をまとめたResearch Briefingとして公開された。"
+        }
+      ]
     }
   }
 }

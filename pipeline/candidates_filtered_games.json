@@ -1,36 +1,61 @@
 {
   "section": "games",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
-      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
-      "source": "PocketGamer.biz",
+      "title": "OpenAI's GPT-6.3 Astra helps build Cyberpunk 2077-like game demo in 12 hours using Unreal Engine 5",
+      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+      "source": "Wccftech",
       "category": "games",
-      "published_iso": "2026-12-10T18:00:00+00:00",
-      "excerpt": "Tencent's LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and remix games.",
-      "og_image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg",
-      "note": "OFF-LIST domain (pocketgamer.biz); no on-list coverage found. Prompt-to-game is capped but Tencent counts as the 'different major vendor' exception.",
+      "published_iso": "2026-12-12T16:27:52+00:00",
+      "excerpt": "Creator Shikhar built a dense neon-city UE5 demo in about 12 hours with GPT-6.3 Astra, Blender and fal; characters were generated with Tripo AI. The clip drew 1.3M views on X within hours.",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+    },
+    {
+      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+      "source": "PC Gamer",
+      "category": "games",
+      "published_iso": "2026-12-12T20:41:42Z",
+      "excerpt": "CDPR confirms it is building internal AI-based tools for development efficiency while stating player-facing content (writing, graphics, animation, music) stays human-made. (Original statement via CFO Piotr Nielubowicz, reported by GamesIndustry.biz 12-09.)",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg"
+    },
+    {
+      "title": "『ポケモン』の対戦AIを“予測上手”に改良したら「逆に勝率が落ちた」研究事例",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
+      "source": "AUTOMATON",
+      "category": "games",
+      "published_iso": "2026-12-12T08:37:11+00:00",
+      "excerpt": "A research case on Pokemon battle AI: plugging a machine-learning prediction model that scored better in isolated tests into the battle agent did not raise win rates and in some cases made it much weaker.",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg"
+    },
+    {
+      "title": "xQc is building a Roblox game with Claude and his AI workers already 'took a break' to play it",
+      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+      "source": "Dexerto",
+      "category": "games",
+      "published_iso": "2026-12-11T16:27:14Z",
+      "excerpt": "Streamer xQc put a team of Claude agents to work building his Roblox game on stream, a high-profile example of agentic vibe-coding in UGC game creation.",
+      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/xqc-claude-roblox-game.jpg",
       "history_match": {
-        "score": 0.182,
-        "date": "2026-11-18",
-        "url": "https://www.gamesindustry.biz/unity-acquires-3d-asset-creator-synty-studios-artist-created-content-to-be-integrated-into-ai-game-creation-platform-unity-spark",
-        "title": "Unity acquires 3D asset creator Synty Studios; artist-created content to be integrated into AI game-creation platform Unity Spark",
+        "score": 0.199,
+        "date": "2026-12-09",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "title": "Roblox's AI game-making tool is rolling out in the US",
         "band": "related"
       }
     },
     {
-      "title": "Tripo AI unveils H3.5, its print-ready, true fidelity, frontier 3D-native foundation model",
-      "url": "https://gamesbeat.com/tripo-ai-unveils-h3-5-its-print-ready-true-fidelity-frontier-3d-native-foundation-model/",
-      "source": "GamesBeat",
+      "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+      "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+      "source": "Unity",
       "category": "games",
-      "published_iso": "2026-12-08T14:00:00+00:00",
-      "excerpt": "Tripo AI released H3.5, the next H-series 3D-native foundation model after H3.1, generating high-poly game assets and print-ready meshes up to 5M faces with upgraded texturing, retopology and local regeneration.",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/tripo.jpg",
-      "note": "New model version (passes Tripo cap). Also 80.lv / pocketgamer.biz coverage.",
+      "published_iso": "2026-12-11T00:00:00+00:00",
+      "excerpt": "Unity details four AI-agent workflows that automate 3D data preparation using Unity Asset Transformer, Asset Manager and Pipeline Automation, without a specialist.",
+      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg",
       "history_match": {
-        "score": 0.176,
+        "score": 0.206,
         "date": "2026-12-10",
         "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
         "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
@@ -38,19 +63,18 @@
       }
     },
     {
-      "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
-      "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
-      "source": "GamesIndustry.biz",
+      "title": "Tripo AI launches H3.5 model for high-poly game asset generation",
+      "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+      "source": "PocketGamer.biz",
       "category": "games",
-      "published_iso": "2026-12-09T09:59:40+00:00",
-      "excerpt": "CD Projekt CFO Piotr Nielubowicz says the studio is building internal AI-based tools for efficiency, but they will not be used for writing, graphics, animation or music in The Witcher 4 or Cyberpunk 2.",
-      "og_image": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "note": "Archive already has a CDPR co-CEO 'AI only as a supporting tool' card; check overlap. Alt URLs: eurogamer, gamesradar, gamespot.",
+      "published_iso": "2026-12-09T11:45:00+00:00",
+      "excerpt": "Tripo AI released its H3.5 foundation model aimed at high-poly game asset production and 3D printing (new model version).",
+      "og_image": "https://media.pocketgamer.biz/images/142602/90452/tripo-h35_l1200.jpg",
       "history_match": {
-        "score": 0.184,
-        "date": "2026-12-11",
-        "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-        "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+        "score": 0.233,
+        "date": "2026-11-22",
+        "url": "https://www.invenglobal.com/articles/28886/making-3d-modeling-easy-for-everyone-tripo-ai-expands-reach-to-b2c",
+        "title": "\"Making 3D Modeling Easy for Everyone\": Tripo AI Expands Reach to B2C",
         "band": "related"
       }
     },
@@ -60,11 +84,10 @@
       "source": "GamesIndustry.biz",
       "category": "games",
       "published_iso": "2026-12-09T12:09:20+00:00",
-      "excerpt": "After the Crusader Kings 3 Silk and Silver backlash, Paradox published a company-wide explanation of how its teams use AI (with guardrails), tighter quality checks and expanded Steam AI disclosure.",
+      "excerpt": "Paradox issued a company-wide clarification of how its studios use AI in development 'with guardrails' after the CK3 DLC AI-writing backlash (follow-up to 12-05 CK3 director story).",
       "og_image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "note": "Follow-up to CK3 director story (published 12-05): this is a formal company-wide statement. Alt: RPS (Stellaris/Victoria 3/Afterworld detail), Aftermath, 80.lv, PC Gamer EU5.",
       "history_match": {
-        "score": 0.307,
+        "score": 0.239,
         "date": "2026-12-05",
         "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
         "title": "Crusader Kings 3 director admits he used AI to help write new scenes that \"did not meet our quality standards,\" and promises rewritten events are coming soon",
@@ -72,87 +95,92 @@
       }
     },
     {
-      "title": "Is Hanbok Chinese Attire? 'Petit Planet' Responds to AI Answer Controversy: \"Investigating Specific Cause\"",
-      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
-      "source": "Inven Global",
+      "title": "크래프톤, 세계 3대 AI 학회 'NeurIPS 2026' 구두 발표 논문 선정",
+      "url": "https://www.inews24.com/view/2034419",
+      "source": "inews24",
       "category": "games",
-      "published_iso": "2026-12-07T10:01:35+00:00",
-      "excerpt": "HoYoverse's Petit Planet drew backlash after an in-game LLM-driven AI NPC called hanbok 'traditional Chinese clothing'; HoYoverse blamed an AI interpretation error and says it is fixing it.",
-      "og_image": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-      "note": "Major-publisher LLM NPC failure in a shipped game. Archive has an earlier Petit Planet AI-NPC guardrails card - this is the follow-up incident.",
+      "published_iso": "2026-12-07T09:20:48+09:00",
+      "excerpt": "KRAFTON's paper was selected for an oral at NeurIPS 2026 (112 orals of 30,709 submissions); the technique was applied to training its in-house Raon-1 nano model.",
+      "og_image": "https://image.inews24.com/v1/b1b10526a3fab9.jpg"
+    },
+    {
+      "title": "『VRChat』がアバターマーケットプレイスでの“生成AIアバター”の取り扱いを停止",
+      "url": "https://news.denfaminicogamer.jp/news/261212a",
+      "source": "Denfaminicogamer",
+      "category": "games",
+      "published_iso": "2026-12-11T21:58:45+00:00",
+      "excerpt": "VRChat formally stopped allowing generative-AI avatars on its Avatar Marketplace to protect human artists, and is shipping AI-use labels/disclosure for worlds; it will explore detecting AI avatars at review. Reverses its Oct 29 no-label stance (95% of 21,595 survey respondents wanted labels). Off-list: on-list outlets had no item.",
+      "og_image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+    },
+    {
+      "title": "French voice actors told to refuse EA's AI clause on next Star Wars game",
+      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
+      "source": "Voice Over Herald",
+      "category": "games",
+      "published_iso": "2026-12-09T17:19:06+00:00",
+      "excerpt": "France's SFA union and Les Voix urged voice actors to refuse EA's AI clause on its upcoming Star Wars game, saying it leaves AI training wide open. Formal union action. Off-list: no on-list coverage found.",
+      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+    },
+    {
+      "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
+      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+      "source": "TechNode",
+      "category": "games",
+      "published_iso": "2026-12-10T07:09:28+00:00",
+      "excerpt": "Tencent released Hy3D PolyGen 3.0, an AI model that generates low-poly game-ready 3D assets from images or retopologizes high-res meshes. Off-list: no on-list coverage found.",
+      "og_image": null
+    },
+    {
+      "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+      "source": "Unreal Engine",
+      "category": "games",
+      "published_iso": "2026-12-09T00:00:00+00:00",
+      "excerpt": "Epic: seven days from branch cut to launch, a small team of engineers each running a fleet of Claude Code agents brought UE 5.9 to the browser on desktop and iPhone; what worked and what they'd change. (Page 403s to curl/WebFetch; date and summary from official Epic feed.)",
+      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgng8sb60cf07mtnmfgubux",
       "history_match": {
-        "score": 0.273,
-        "date": "2026-11-22",
-        "url": "https://www.gamespot.com/articles/how-hoyoverse-is-keeping-petit-planets-ai-npcs-from-harassing-players/",
-        "title": "How HoYoverse Is Keeping Petit Planet's AI NPCs From Harassing Players",
+        "score": 0.203,
+        "date": "2026-12-11",
+        "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+        "title": "Unreal Engine 5.9 is now available",
         "band": "related"
       }
     },
     {
-      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
-      "source": "GamesRadar+",
+      "title": "Syte-80M beats Counter-Strike 2's Elite bots 75% of the time without seeing a single pixel",
+      "url": "https://hwbusters.com/news/syte-80m-beats-counter-strike-2s-elite-bots-75-of-the-time-without-seeing-a-single-pixel/",
+      "source": "Hardware Busters",
       "category": "games",
-      "published_iso": "2026-12-11T01:40:25Z",
-      "excerpt": "Manni L. Perez, winning Best Performance at The Game Awards 2026 for GTA 6's Lucia, used her speech to thank 'real people... not just systems, not just AI', amid the performer fight over AI.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg",
-      "note": "TGA AI-axis moment; no formal studio response - curator to judge against TGA rule."
+      "published_iso": "2026-12-09T13:08:54+00:00",
+      "excerpt": "Frisson Labs' 80M-parameter Syte-80M, trained on 2,430 pro CS2 replays then RL against Valve's Elite bots, wins 75.7% of rounds using only human-visible info (~141 ms reactions). Off-list: Tom's Hardware version not retrievable.",
+      "og_image": "https://hwbusters.com/wp-content/uploads/2026/12/syte-80m-cs2-hero.jpg"
     },
     {
-      "title": "Following AI cheating incident, Cygames to reconsider online tournaments and possibly reduce cash prizes for Shadowverse: Worlds Beyond",
-      "url": "https://automaton-media.com/en/news/following-ai-cheating-incident-cygames-to-reconsider-online-tournaments-and-possibly-reduce-cash-prizes-for-shadowverse-worlds-beyond/",
-      "source": "AUTOMATON WEST",
+      "title": "2D vs 3D games: What to choose for your first AI-built game",
+      "url": "https://unity.com/blog/2d-vs-3d-games",
+      "source": "Unity",
       "category": "games",
-      "published_iso": "2026-12-10T03:37:21+00:00",
-      "excerpt": "After a player topped four of seven ranked classes using a self-made card-game AI, Cygames says it is reconsidering online tournaments and may cut cash prizes for Shadowverse: Worlds Beyond.",
-      "og_image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261210-76398-header.jpg",
-      "note": "Follow-up to Shadowverse AI ban (12-10); qualifies only if tournament change counts as formal action.",
+      "published_iso": "2026-12-08T00:00:00+00:00",
+      "excerpt": "Unity guidance for building a first game with AI: how choosing 2D or 3D changes what you describe to the AI, what you check, and what you can finish. (Weak - guide content.)",
+      "og_image": "https://unity.com/unity-logo-2024.png",
       "history_match": {
-        "score": 0.319,
-        "date": "2026-12-07",
-        "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
-        "title": "Shadowverse: Worlds Beyond players top the ladder using an in-development card-game AI; Cygames weighing response",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution - Dream-Cubed",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
-      "source": "Tom's Hardware",
-      "category": "games",
-      "published_iso": "2026-12-09T10:00:00Z",
-      "excerpt": "NYU and Sakana AI's Dream-Cubed is a large-scale dataset and set of models trained on billions of cubes that generate editable Minecraft worlds at block resolution.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg",
-      "note": "OFF-LIST domain; no on-list coverage found. Procedural/world generation research."
-    },
-    {
-      "title": "xQc is building a Roblox game with Claude and his AI workers already 'took a break' to play it",
-      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
-      "source": "Dexerto",
-      "category": "games",
-      "published_iso": "2026-12-11T16:27:14Z",
-      "excerpt": "Streamer xQc put a team of Claude agents to work building his Roblox game, live on stream.",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/xqc-claude-roblox-game.jpg",
-      "note": "Creator/agentic dev anecdote; weak.",
-      "history_match": {
-        "score": 0.19,
-        "date": "2026-12-09",
-        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-        "title": "Roblox's AI game-making tool is rolling out in the US",
+        "score": 0.271,
+        "date": "2026-12-10",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
         "band": "related"
       }
     },
     {
       "title": "NC AI, K-뉴딜 아카데미 교육생 대상 '바르코 공모전' 개최",
       "url": "https://www.inews24.com/view/2033979",
-      "source": "아이뉴스24",
+      "source": "inews24",
       "category": "games",
       "published_iso": "2026-12-11T11:49:32+09:00",
-      "excerpt": "NC AI가 KMAC과 함께 K-뉴딜 아카데미 교육생들이 생성형 AI 플랫폼 VARCO로 개발한 게임을 겨루는 공모전을 연다. 슬롯바운드 김민 대표 등 현업 개발자가 본선 심사.",
+      "excerpt": "NC AI and KMAC launch the first K-New Deal Academy VARCO contest for games trainees built with NC's VARCO generative AI platform; Slotbound CEO among final judges. (Weak - contest.)",
       "og_image": "https://image.inews24.com/v1/bc5a4409c4c6c3.jpg",
-      "note": "Contest; weak.",
       "history_match": {
-        "score": 0.176,
+        "score": 0.181,
         "date": "2026-11-16",
         "url": "https://zdnet.co.kr/view/?no=20261113120913",
         "title": "NC AI, 게임 제작 AI '바르코' 활용 확대…개발자 커뮤니티 가동",
@@ -160,112 +188,27 @@
       }
     },
     {
-      "title": "Automate 3D Data Prep with AI Agents and Pipelines: Four workflows from Unity experts",
-      "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-      "source": "Unity Blog",
+      "title": "컴투스, '제우스: 오만의 신' AI 활용 공모전 개최",
+      "url": "https://www.inews24.com/view/2035892",
+      "source": "inews24",
       "category": "games",
-      "published_iso": "2026-12-11T00:00:00Z",
-      "excerpt": "Unity lays out four AI-agent workflows that automate 3D data preparation with Unity Asset Transformer, Asset Manager and Pipeline Automation.",
-      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg",
-      "note": "Page gives date only (2026-12-11); vendor how-to, industry-leaning.",
-      "history_match": {
-        "score": 0.211,
-        "date": "2026-12-10",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-        "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
-        "band": "related"
-      }
-    },
-    {
-      "title": "2D vs 3D Games: What to Choose for Your First AI-Built Game",
-      "url": "https://unity.com/blog/2d-vs-3d-games",
-      "source": "Unity Blog",
-      "category": "games",
-      "published_iso": "2026-12-08T00:00:00Z",
-      "excerpt": "Unity guide on how choosing 2D or 3D changes what you describe, what you check and what you can finish when building a game with AI.",
-      "og_image": "https://unity.com/unity-logo-2024.png",
-      "note": "Date only; Unity Spark-adjacent explainer (prompt-to-game capped).",
-      "history_match": {
-        "score": 0.29,
-        "date": "2026-12-10",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-        "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
-        "band": "related"
-      },
-      "cluster": "c11"
-    },
-    {
-      "title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
-      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
-      "source": "PocketGamer.biz",
-      "category": "games",
-      "published_iso": "2026-12-11T11:10:00+00:00",
-      "excerpt": "At PGC Jordan, Golden Lynx's Farah Abandah and Maysalward's Nour Khrais said AI pays off only when experienced people decide which tasks it gets - e.g. GDD drafts in minutes then hours of fixes.",
-      "og_image": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg",
-      "note": "OFF-LIST domain; studio workflow panel."
-    },
-    {
-      "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く\"AI時代の創作論\"",
-      "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
-      "source": "GameBusiness.jp",
-      "category": "games",
-      "published_iso": "2026-12-08T19:30:03+09:00",
-      "excerpt": "元セガのクリエイター、ゾルゲ市蔵（岡野哲）氏が生成AIを全面活用したPC向け2Dラン＆ガンを半年で制作。ディレクション主導の開発体制やAI活用公言への反応を聞いた。",
-      "og_image": "https://www.gamebusiness.jp/imgs/ogp_f/208246.png",
-      "note": "OFF-LIST (sister site of Game*Spark, which syndicated it; gamespark URL unresolved).",
-      "history_match": {
-        "score": 0.292,
-        "date": "2026-12-08",
-        "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-        "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」",
-        "band": "related"
-      },
-      "cluster": "c11"
+      "published_iso": "2026-12-10T10:28:43+09:00",
+      "excerpt": "Com2uS runs an 'AI-dea Awards' player contest in MMORPG Zeus: God of Arrogance asking users to create works with AI around its AI mode; KRW 10M prize pool, entries to Dec 31. (Weak - contest.)",
+      "og_image": "https://image.inews24.com/v1/dc0386cab54410.jpg"
     }
   ],
   "dedup": {
     "dropped": 2,
-    "kept": 14,
+    "kept": 16,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 11,
-    "same_story_pairs": [
-      [
-        "https://unity.com/blog/2d-vs-3d-games",
-        "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
-        0.312
-      ]
-    ]
+    "review": 7,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "Creators Built Playable Worlds, VR Games & Digital Pets for Tripothon",
-      "url": "https://80.lv/articles/creators-developed-playable-worlds-vr-games-digital-pets-for-tripo-ai-s-first-3d-world-hackathon"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "The Witcher 3 Devs Explain Using AI To Help With Geralt's Polish Voice In Songs Of The Past",
-      "url": "https://kotaku.com/the-witcher-3-devs-explain-using-ai-to-help-with-geralts-polish-voice-in-songs-of-the-past-this-is-one-of-those-ways-where-you-can-use-ai-ethically-2000756004"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Microsoft Auto SR Exits Preview On ROG XBOX Ally X, New Performance Mode Raises FPS Limit To 120",
-      "url": "https://wccftech.com/microsoft-auto-sr-exits-preview-on-rog-xbox-ally-x-new-performance-mode-raises-fps-limit-to-120/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Nexon Wins Best Paper Award at ICTAI 2026",
-      "url": "https://www.invenglobal.com/articles/28324/nexon-wins-best-paper-award-at-ictai-2026"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "This mod to get DLSS 5 running on AMD RX 9000-series GPUs promises better performance than others",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amdlss5-gets-nvidias-neural-rendering-running-on-amd-graphics-cards-and-claims-64-percent-better-performance-than-other-mods/"
-    },
     {
       "date": "2026-11-13",
       "title": "Chinese Tech Giant Tencent Launches AI Companions For Gamers",
@@ -980,6 +923,31 @@
       "date": "2026-12-11",
       "title": "Unreal Engine 5.9 is now available",
       "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Is Hanbok Chinese Attire? 'Petit Planet' Responds to AI Answer Controversy: \"Investigating Specific Cause\"",
+      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI",
+      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
+      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution - Dream-Cubed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it"
     }
   ]
 }

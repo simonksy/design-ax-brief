@@ -7570,6 +7570,107 @@
           "x": "The ministry expects the revision to ensure a stable supply of the medical devices patients need, and plans to keep refining its medical device safety management system with public safety as the top priority."
         }
       ]
+    },
+    "medicine/pcavision-ai-ultrasound-prostate": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "PCAVISION was a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands. Biopsy-naive men with an indication for MRI underwent both MRI and AI-assisted multiparametric ultrasound (mpUS), each independently identifying suspicious lesions for targeted biopsy. The primary outcome was detection of clinically significant prostate cancer (ISUP grade ≥2); the non-inferiority margin was -5%."
+        },
+        {
+          "t": "p",
+          "x": "Among 352 men with paired evaluable scans, ISUP grade 2 or worse was detected in 86 (24·4%) participants using AI-assisted mpUS and in 93 (26·4%) using MRI (difference -2·0% [95% CI -6·1 to 2·1]). Detection of ISUP grade 3 or worse was 16·8% for AI-assisted mpUS and 17·1% for MRI (difference -0·3%). 94 (20%) enrolled participants were excluded for mpUS-related issues."
+        },
+        {
+          "t": "p",
+          "x": "Non-inferiority of AI-assisted mpUS was not shown for prostate cancer of ISUP grade 2 or worse. However, analyses of higher-grade disease (ISUP ≥2 with cribriform growth or intraductal carcinoma and ISUP ≥3) remained within the non-inferiority margin. AI-assisted mpUS shows potential in detecting higher-grade prostate cancer and may support improved access to prostate cancer diagnostics."
+        }
+      ]
+    },
+    "medicine/natcomms-brain-tumour-human-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
+          "cap": "Fig. 1: Impact of support on agent performance."
+        },
+        {
+          "t": "p",
+          "x": "Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement."
+        }
+      ]
+    },
+    "medicine/dermasensor-uk-nz-expansion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Since its De Novo clearance by FDA in 2024, the company has surpassed 1,000 US providers across hundreds of medical group customers. The device is also now registered as a Class IIb device with MHRA in the UK and with Medsafe in New Zealand."
+        },
+        {
+          "t": "p",
+          "x": "To date, DermaSensor’s technology has scanned more than 60,000 suspicious skin lesions across more than 1,000 providers. These milestones build upon the company’s Class IIb CE Mark under the EU MDR and its recent commercial launch in Germany."
+        },
+        {
+          "t": "p",
+          "x": "Unlike conventional image-based technologies that evaluate visual characteristics of skin lesions, DermaSensor combines patented elastic scattering spectroscopy (ESS) with artificial intelligence to assess cellular-level features of the lesion beneath the skin’s surface, providing immediate skin cancer risk results to support clinical decision-making."
+        },
+        {
+          "t": "p",
+          "x": "“Our fast-growing US adoption, coupled with these additional regulatory authorizations abroad, position DermaSensor to continue transforming skin cancer detection and care around the world with its industry-leading solution.” said Cody Simmons, Co-Founder and CEO of DermaSensor."
+        }
+      ]
+    },
+    "medicine/danafarber-patient-neighborhoods": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A novel AI-based system designed by Dana-Farber Cancer Institute investigators groups patients who were previously treated for cancer into “neighborhoods” of patients with similar genetic or other biomarkers – but not necessarily similar types of cancer – and associates these clusters with treatment response trends. The system, described today in Cell, is currently designed for research only."
+        },
+        {
+          "t": "p",
+          "x": "Using the Profile Project dataset of more than 20,000 patients, the team used deep learning to analyze genomic similarity between patients. A pan-cancer model based on data from more than 16,000 patients created 24 pan-cancer neighborhoods; only four were predominantly populated by a single cancer type."
+        },
+        {
+          "t": "p",
+          "x": "One unexpected connection was observed in a neighborhood defined by CDKN2A gene deletions. Patients in this cluster were less likely to have durable responses to cytotoxic chemotherapy, across non-small cell lung cancer, pancreatic cancer, and cancers of unknown origin."
+        },
+        {
+          "t": "p",
+          "x": "“The vision we’re going for is a true, ongoing, continuously learning agentic AI that would be deployable within a healthcare system,” says senior author Eliezer Van Allen, MD."
+        }
+      ]
+    },
+    "medicine/mhra-pccp-ai-consultation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b1bc87e25203e1d16fc4617/s960_PCCPs_gov.uk.png"
+        },
+        {
+          "t": "p",
+          "x": "The Medicines and Healthcare products Regulatory Agency (MHRA) today published draft guidance for public comment that could make it easier for manufacturers to change software and artificial intelligence (AI) medical devices while maintaining clear safeguards for product performance and safety."
+        },
+        {
+          "t": "p",
+          "x": "Predetermined Change Control Plans (PCCPs) would let manufacturers plan certain changes to an AI-enabled medical device in advance, and agree them during the certification process with approved bodies, instead of going through a new regulatory process each time. It is the first named recommendation of the National Commission into the Regulation of AI in Healthcare being delivered, following the Government's acceptance of all 44 recommendations."
+        },
+        {
+          "t": "p",
+          "x": "Manufacturers could propose a defined envelope of changes rather than specifying every update in advance, setting out what could change, how changes would be made and assessed, and what evidence, testing, controls and monitoring would apply. Any changes outside those boundaries would still need to meet the usual regulatory requirements."
+        },
+        {
+          "t": "p",
+          "x": "Lawrence Tallon, Chief Executive of the MHRA: “AI-enabled medical devices can improve quickly, and our proposed approach would allow planned changes within clear boundaries.” The draft guidance is open for comment until 12 February 2027."
+        }
+      ]
     }
   }
 }

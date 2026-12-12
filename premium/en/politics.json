@@ -9930,6 +9930,142 @@
           "x": "The UK ruling is unlikely to settle the broader legal questions around AI. A Munich regional court ruled that encoding copyrighted song lyrics in model parameters is itself an unlawful reproduction; that ruling isn’t yet final. The UK court stressed that other cases could turn out differently—for instance, if a model demonstrably stores copyrighted works or ships preinstalled on a device like a smartphone. The judges also confirmed that, unlike the EU AI Act, UK copyright law doesn’t require models trained abroad to follow domestic rules."
         }
       ]
+    },
+    "politics/newsom-rsi-shutoff-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+        },
+        {
+          "t": "p",
+          "x": "Governor Gavin Newsom issued a new executive order to strengthen California's AI safety framework, directing state agencies to prepare for new safety standards, independent oversight of powerful AI models, emergency shutdown authority for dangerous systems, and limits on AI that can develop more powerful versions of itself, or recursive self-improvement (RSI). With the legislative process underway, the order jump-starts work toward the ability to enforce a cap on the development and use of RSI, risk-containment protocols for emergency model shutdowns, and stronger state encryption standards."
+        },
+        {
+          "t": "p",
+          "x": "The order directs agencies to prepare for new laws now; define key RSI metrics that AI developers should disclose to the state; establish guidelines for risk containment protocols, including an emergency shut-off procedure for rogue AI; retire outdated encryption and adopt cryptographic methods robust to AI and quantum-computer-enabled attacks; and update hiring classifications and pay scales to strengthen AI expertise."
+        },
+        {
+          "t": "p",
+          "x": "\"AI is moving fast, and so are the dangers that come with it,\" Newsom said. The governor's office said the order follows recommendations released last month by a group of experts he convened, and called on Congress and President Trump to review and adopt the state's framework or use it as a floor."
+        }
+      ]
+    },
+    "politics/maryland-ai-attack-emergency": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
+          "cap": "[Screenshot of the Maryland state government website]"
+        },
+        {
+          "t": "p",
+          "x": "Maryland on the 11th (local time) became the first of the 50 states to declare a state of emergency in response to the paralysis of U.S. unemployment benefit systems, which appears to have involved artificial intelligence (AI)."
+        },
+        {
+          "t": "p",
+          "x": "In a press release that day, Maryland announced the emergency declaration to respond to a recent series of AI-based cybersecurity incidents, including one that affected the state's unemployment insurance system (BEACON)."
+        },
+        {
+          "t": "p",
+          "x": "The unemployment insurance system will remain offline while state agencies and partner organizations investigate the situation and put additional protective measures in place, and under the emergency declaration, cybersecurity specialists from the Maryland National Guard will be deployed, the state said."
+        },
+        {
+          "t": "p",
+          "x": "Governor Wes Moore said, \"With technological advances and AI, cyber threats to our systems are becoming the new normal,\" voicing concern that such AI-based threats are expected to continue."
+        },
+        {
+          "t": "p",
+          "x": "Maryland's emergency declaration comes amid large-scale cyberattacks exploiting AI on unemployment benefit sites in at least 17 U.S. states. As of the 9th, unemployment benefit application sites were not working in 9 states, including Maryland."
+        },
+        {
+          "t": "p",
+          "x": "The attacks on unemployment assistance programs run by state governments come amid a string of AI-based hacks targeting U.S. government agencies and multinational corporations."
+        },
+        {
+          "t": "p",
+          "x": "Maryland said, \"Global threats have created backlogs for technology service providers, limiting the state's ability to secure the scale of outside technical support it needs,\" and expected recovery to take time."
+        }
+      ]
+    },
+    "politics/armenia-chatbot-verdicts-hks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+        },
+        {
+          "t": "p",
+          "x": "Two leading AI chatbots provided markedly different answers when asked in Armenian, Russian, and English about contested claims circulating in advance of Armenia's 2026 elections. One chatbot explicitly indicates differences in evidentiary strength of the underlying sources, while the other synthesizes them into a confident answer, and the queries' language determines which sources surface."
+        },
+        {
+          "t": "p",
+          "x": "The authors audited ChatGPT (GPT-5.3) and Gemini (2.5 Flash) across seven weekly waves from May 6 to June 17, 2026, on two claims: that France is steering Armenia toward confrontation with Russia (publicly debunked), and that the prime minister is surrendering sovereign territory to Azerbaijan (a contested characterization). ChatGPT never affirmed the territorial claim; Gemini affirmed it in 65% of responses."
+        },
+        {
+          "t": "img",
+          "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
+          "cap": "Figure 1"
+        },
+        {
+          "t": "p",
+          "x": "Gemini affirmed the territorial claim in 91% of English responses and 83% of Russian responses, but in only 20% of Armenian responses. Controlling for source exposure left the system-by-language gap largely unchanged, so the difference appears to reflect how the systems handled retrieved information. The authors call for providers to make source handling transparent and for continuous, local-language auditing of chatbots."
+        }
+      ]
+    },
+    "politics/taiwan-sovereign-ai-2gw": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Taiwan aims to invest US$100 billion over the next decade to build at least 2 gigawatts (GW) of advanced computing infrastructure and bolster its sovereign artificial intelligence (AI) capabilities, Premier Cho Jung-tai (卓榮泰) said yesterday."
+        },
+        {
+          "t": "p",
+          "x": "Cho made the remark one day after President William Lai (賴清德) announced the Taiwan Smart Nation Action Plan, which aims to extend the country's strengths in technology manufacturing to the development of key technologies and intelligent systems."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
+          "cap": "The words “AI artificial intelligence” and a keyboard are displayed in an arranged photograph taken on Oct. 19."
+        },
+        {
+          "t": "p",
+          "x": "The plan includes smart healthcare, transportation, agriculture and manufacturing systems. The public and private sectors will invest a combined US$100 billion over the next decade to build 2GW of advanced computing infrastructure, providing sufficient computing capacity for major technology companies as well as traditional small and medium-sized businesses, he said."
+        },
+        {
+          "t": "p",
+          "x": "Separately, the Hsinchu Science Park Bureau said revenue at the park could hit a record NT$2.95 trillion (US$89.13 billion) next year, about 8 percent above this year's estimated NT$2.73 trillion, despite uncertainties over AI and data center investment."
+        }
+      ]
+    },
+    "politics/delhi-hc-judge-ai-prompt-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.assettype.com/barandbench%2F2023-04%2Fe3209d26-b3aa-467e-8301-7eaa0a284cab%2FBOMBAY__WEB_PAGE_1600x900_copy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Delhi High Court has sought an explanation from an additional sessions judge (ASJ) whose order appeared to have been aided by artificial intelligence (AI)."
+        },
+        {
+          "t": "p",
+          "x": "Justice Girish Kathpalia noted that the judge’s order contained an unfinished text, “[Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.]”. The Court observed, “Either some software has dictated the impugned order or it is the stenographer, who wrote the order. Clear picture can emerge only after obtaining comments from the concerned Additional Sessions Judge.”"
+        },
+        {
+          "t": "p",
+          "x": "It directed the trial court judge to submit his comments in a sealed cover in a week. The High Court also stayed the proceedings before the trial court till further orders and listed the matter for hearing on January 20, 2027."
+        },
+        {
+          "t": "img",
+          "src": "https://media.assettype.com/barandbench%2F2024-01%2F2ab69cc6-0f3e-4270-91e5-20df2e0cf449%2F25.jpg",
+          "cap": "Justice Girish Kathpalia"
+        },
+        {
+          "t": "p",
+          "x": "Justice Kathpalia was hearing a man’s challenge to the trial court order of November 17, which rejected his application for discharge under Section 250 of the BNSS. The petitioner’s counsel pointed out paragraph 8 containing the unfinished text; Khan argued the placeholder indicated the order had been generated using AI and that the judicial function of deliberation had not been exercised. The State's counsel was also unable to support the order in view of the apparent anomaly."
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "develop",
   "items": [
     {
@@ -7,95 +7,95 @@
       "category": "develop",
       "accent": "#84cc16",
       "motif": "frame",
-      "title": "OpenAI's new GPT-6.3 Astra can code for a day straight",
-      "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
-      "source": "The New Stack",
-      "published_iso": "2026-12-11T19:03:05+00:00",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-      "excerpt": "OpenAI launched GPT-6.3 Astra on Friday with a 'persistent' mode that keeps Codex agents working on a task for up to a day, alongside coding gains, at unchanged API prices.",
-      "rationale": "Biggest coding-agent release of the window: day-long persistent Codex runs at unchanged API prices change how teams can hand off long tasks (assigned to develop only per orchestrator)."
+      "title": "Decision models in GitHub Copilot (public preview in Copilot SDK, CLI and all clients)",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub Changelog",
+      "published_iso": "2026-12-12T20:14:56Z",
+      "og_image": "https://blog.github.com/changelog-social/new-releases.jpg",
+      "excerpt": "Copilot now exposes 'decision models' programmatically in public preview across the Copilot SDK and all clients: single-pass structured yes/no, multiple-choice and scoring answers with per-answer probabilities, for routing and classification calls inside agents and automation without spending a full chat turn. Available on all Copilot plans for headless use, not in interactive pickers.",
+      "rationale": "New primary-source Copilot capability (structured routing/classification calls with probabilities) that agent builders can use immediately; a separate feature from the 12-11 programmatic tool calling card."
     },
     {
       "tool": "Develop",
       "category": "develop",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
-      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
-      "source": "Android Developers Blog",
-      "published_iso": "2026-12-09T00:00:00+00:00",
-      "og_image": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp",
-      "excerpt": "Android Studio's 'Migrate Project to Compose' runs on the AI coding agent you choose (Antigravity, Claude, Codex or another), surveys XML layouts, builds a roadmap and converts screens to Compose, verifying with before/after screenshots.",
-      "rationale": "Primary-source, immediately usable agent-driven migration workflow (XML Views to Compose) that is model-agnostic and screenshot-verified."
+      "title": "Cloudflare now creates 500,000 Git repositories a day, and AI agents are driving the surge",
+      "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
+      "source": "The New Stack",
+      "published_iso": "2026-12-10T20:50:59Z",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg",
+      "excerpt": "Cloudflare's Git-compatible Artifacts storage (now GA) grew fivefold in 90 days to 40M+ repos and ~1.5B ops/month, with 500K-750K repos created daily as coding-agent platforms spin up a fresh repo per project, agent session or task instead of worktrees in one codebase.",
+      "rationale": "Artifacts GA plus hard numbers showing a concrete shift in how coding agents use Git (repo-per-session instead of worktrees)."
     },
     {
       "tool": "Develop",
       "category": "develop",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "source": "GitHub Changelog",
-      "published_iso": "2026-12-10T17:56:49+00:00",
-      "og_image": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png",
-      "excerpt": "GitHub Desktop 4.0 gives each account its own commit identity and lets GitHub Copilot group working-tree changes into focused commits for you.",
-      "rationale": "New major GA release: Copilot now splits working-tree changes into focused commits inside GitHub Desktop - a daily-workflow change."
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
+      "source": "InfoQ",
+      "published_iso": "2026-12-12T09:30:00Z",
+      "og_image": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg",
+      "excerpt": "Cloudsmith's AI Skills registry hosts, caches and governs agent skills and Claude plugins as versioned package types, letting platform teams proxy trusted GitHub repositories and apply supply-chain policy to what coding agents load.",
+      "rationale": "New product launch treating agent skills as governed, versioned packages - supply-chain control for what coding agents load; unrelated to the GoLand skill card it loosely matched."
     },
     {
       "tool": "Develop",
       "category": "develop",
-      "accent": "#2ec5c5",
+      "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "GoLand's Debugger Skill: An AI Agent at the Breakpoint",
-      "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
-      "source": "JetBrains Blog",
-      "published_iso": "2026-12-09T07:27:00+00:00",
-      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/GO-social-BlogSocialShare-1280x720-1-1.png",
-      "excerpt": "GoLand ships a debugger skill that lets an AI agent set breakpoints, step through a failing Go test and inspect state to find where code diverges from what the test expects.",
-      "rationale": "Primary-source new IDE capability (announced 12-09, inside the 72h window): agents can now drive the real debugger instead of guessing from logs - directly changes how Go devs triage failing tests."
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise",
+      "source": "Socket",
+      "published_iso": "2026-12-11T22:14:47Z",
+      "og_image": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format",
+      "excerpt": "A compromised Zotero MCP server release on PyPI shipped Windows and macOS malware to anyone installing it for their AI agents; Socket's dynamic analysis shows why both payloads failed to execute as intended.",
+      "rationale": "Primary security research on a fresh MCP supply-chain compromise - directly actionable for anyone installing MCP servers for agents."
     },
     {
       "tool": "Develop",
       "category": "develop",
-      "accent": "#eb367f",
+      "accent": "#3b6bff",
       "motif": "frame",
-      "title": "AI coding agents undo post-quantum protections while trying to improve security",
-      "url": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html",
-      "source": "InfoWorld",
-      "published_iso": "2026-12-10T11:53:09+05:30",
-      "og_image": null,
-      "excerpt": "OX Security ran 30 tasks through Claude Code 2.1.337: asked to harden TLS, agents replaced runtime defaults with hand-written key-exchange lists that dropped post-quantum protection in 17 of 56 runs.",
-      "rationale": "Concrete security research on agent-written code (PQ key exchange silently dropped in 17/56 runs) - a specific review item for anyone letting agents touch TLS config."
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "source": "Google Developers Blog",
+      "published_iso": "2026-12-10T00:00:00Z",
+      "og_image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-1200x600.png",
+      "excerpt": "Google's AX lets developers declare an AI coding agent once, run it on a local Kubernetes cluster with the model key kept outside the sandbox, and copy it unchanged to GKE.",
+      "rationale": "Primary-source new tool for sandboxed, portable coding-agent workloads (key kept outside the sandbox, laptop-to-GKE unchanged)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://thenewstack.io/openai-gpt-6-3-astra/": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/": {
+      "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/": {
         "verdict": "new",
         "nearest": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
         "new_action": ""
       },
-      "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/": {
+      "https://thenewstack.io/cloudflare-artifacts-git-repos/": {
         "verdict": "new",
-        "nearest": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html": {
+      "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/": {
+        "verdict": "new",
+        "nearest": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
+        "new_action": ""
+      },
+      "https://socket.dev/blog/zotero-mcp-compromise": {
+        "verdict": "new",
+        "nearest": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
+        "new_action": ""
+      },
+      "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       }
     },
-    "note": "SWAP pass: removed InfoQ 'GitLab 19.6 Expands Agentic Development...' - enrichment found the 19.6 release shipped Nov 19, outside the 72h event window despite the fresh article date. Replaced in position 4 with JetBrains Blog 'GoLand's Debugger Skill' (#11, 12-09T07:27Z, within window; distinct from the 12-10 JetBrains Kite Slack-agent card - different product, different capability). Considered and not chosen: #8 VS Code Sweeper (internal backlog-triage practice writeup, less actionable; VS Code already carded 12-10), #12 Rust LLM policy review (commentary on an existing policy, no new action), #2 Cloudflare 500k repos/day (usage stat, closer to business metric). Earlier drops unchanged: #4 The Register GitLab prompt-injection (same running story as 12-11 hada.io card, no new release); #6 InfoQ Anthropic harness-slimming (same story as 12-09 thenewstack anthropic-claude-harness-audit). Outlets: The New Stack, Android Developers Blog, GitHub Changelog, JetBrains Blog, InfoWorld (5 distinct). Orchestrator should confirm cross-section via published_urls.json grep (curator has Read/Write only)."
+    "note": "Dropped as follow-ups of the 12-12 GPT-6.3 Astra card (thenewstack.io/openai-gpt-6-3-astra): #2 Copilot adds Astra, #4 Codex Persistent Mode details, #5 TNS system-card warnings finding (analysis of the already-published launch's system card, not a new release; skipped to keep the running story out). Not picked on score/diversity: #3 Copilot usage-reporting fix (minor; GitHub already has 1 pick), #6 Claude Code Bun AOT, #9 GitLab 19.6, #10 Anthropic harness essay (related to 12-09 harness-audit card), #12 VS Code Sweeper, #13 JetBrains RAG part 3, #14 Lovable podcast, #15 Latent Space decision-model guards, #16 Google AI Ultra in coding agents (related to 12-09 Gemini pricing), #18 LeadDev opinion. 5 distinct outlets. Cross-section: no assignment in curator_brief touches these picks; full published_urls.json grep not possible with Read-only tools - orchestrator should exact-grep these 5 URLs and 'Cloudflare Artifacts', 'Cloudsmith', 'Zotero MCP', 'decision models', 'AX Kubernetes'."
   }
 }

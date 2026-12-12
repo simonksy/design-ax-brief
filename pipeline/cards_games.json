@@ -1,287 +1,221 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "games",
   "cards": [
     {
-      "id": "kubee-lightspeed-launch",
+      "id": "games-gpt63-neoncity-demo",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
-      "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다.",
-      "mini_headline": "LightSpeed, Kubee 출시",
+      "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
+      "body": "Shikhar는 GPT-6.3 Astra로 약 12시간에 UE5 데모를 완성했다.",
+      "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
       "tool": "Games",
-      "source": "PocketGamer.biz",
-      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
           },
           {
             "t": "p",
-            "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 여기서 게임을 만들어 배포하고 '리믹스'도 할 수 있다."
+            "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발에서 화제다. 크리에이터 Shikhar(@xikhar)가 X에 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 올렸다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal로 단 12시간 만에 만들었다고 한다."
           },
           {
             "t": "p",
-            "x": "지금은 데스크톱 웹에서 전 세계 누구나 쓸 수 있다. iOS와 Android 앱은 나중에 나온다."
+            "x": "영상 속 미래 도시에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찼다. 뒤이어 나온 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤 도시를 보여 준다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+            "cap": "주행 기능과 네온이 빛나는 야간 환경도 데모에 담겼다. 이미지 출처: Shikhar (@xikhar)."
           },
           {
             "t": "p",
-            "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 묶었다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸도록 돕는 게 목표라고 밝혔다."
+            "x": "마켓플레이스 에셋 팩을 썼느냐고 묻자 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링하고 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X 조회수 1.3M 회를 넘겼다. 그는 OpenAI 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "플레이어는 따로 내려받지 않고 게임을 바로 실행한다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾸고 자기 버전으로 공유할 수도 있다."
-          },
-          {
-            "t": "p",
-            "x": "플랫폼의 중심은 ForgeaX다. AI로 게임 디자인을 이해해 크리에이터가 100개 넘는 장르의 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이다."
-          },
-          {
-            "t": "p",
-            "x": "TypeScript-based 아키텍처라서 코드, 환경, 비주얼 에셋을 계속 고칠 수 있다. 게임을 공개하기 전에는 자동 플레이테스트와 진단 기능이 점검을 맡는다."
-          },
-          {
-            "t": "p",
-            "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이 플러그인으로 게임을 테스트하고 제목과 커버 아트를 만든 다음 클라우드 저장·리더보드 같은 기능을 붙여 Kubee에 바로 올릴 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Kubee는 앞으로 재사용 가능한 크리에이터 툴킷을 늘려 더 복잡한 게임 제작까지 지원할 계획이다."
+            "x": "Persistent 모드에서는 AI 에이전트가 오랜 시간 혼자 작업하며 결과물을 테스트하고 다듬는다. 다만 기술 데모일 뿐 완성된 AAA 게임과는 거리가 멀다. 사람이 얼마나 손을 댔는지도 분명하지 않다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LightSpeed Studios launches\nAI game platform Kubee",
-          "body": "LightSpeed Studios launched Kubee, an AI platform where users build, publish and remix games.",
-          "mini_headline": "LightSpeed launches Kubee",
+          "headline": "One creator and GPT-6.3 Astra\nbuild a UE5 city in 12 hours",
+          "body": "Creator Shikhar paired GPT-6.3 Astra with Blender, fal and Tripo AI to build a neon-city UE5 demo in about 12 hours.",
+          "mini_headline": "GPT-6.3 Astra UE5 demo\nin 12 hours",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios has launched Kubee, an AI-powered game creation and social play platform that lets users build, publish and 'remix' games."
+                "x": "OpenAI's newly released GPT-6.3 Astra is already making waves in AI-assisted game development. In a post on X, creator Shikhar (@xikhar) showcased an early preview of a Cyberpunk 2077-like Unreal Engine 5 game demo, reportedly put together in just 12 hours using GPT-6.3 Astra with Unreal Engine 5, Blender and the fal generative AI platform."
               },
               {
                 "t": "p",
-                "x": "The platform is now available globally on desktop web. The iOS and Android apps will roll out at a later date."
+                "x": "The footage shows a densely detailed futuristic city with towering buildings, neon signage, vehicles and a third-person character; a later preview shows the city at night with wet streets and colorful reflections."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "The demo also features driving mechanics and a neon-lit nighttime environment. Image credit: Shikhar (@xikhar)."
               },
               {
                 "t": "p",
-                "x": "Kubee combines its web and mobile apps with ForgeaX, a proprietary game engine, and Kubee Plugin. LightSpeed said the aim is to let creators turn initial ideas into playable games without relying on rigid templates or moving between separate tools."
+                "x": "Asked whether he used marketplace asset packs, Shikhar said the characters were modeled with Tripo, an AI-powered 3D asset generation tool, while the remaining assets were created in Blender. The demo amassed over 1.3 million views on X within hours. On OpenAI's 20x tier, he reported using 20% of the allowance at Extra High reasoning effort, then another 30% in Persistent mode after a reset."
               },
               {
                 "t": "p",
-                "x": "On the player side, games can launch without separate downloads. Users can also remix published titles when their creators allow it, changing rules or story branches before sharing their own versions."
-              },
-              {
-                "t": "p",
-                "x": "At the centre of the platform is ForgeaX, which uses AI to understand game design and help creators build experiences across more than 100 genres. These include action RPGs, racing games, multiplayer arenas and interactive stories."
-              },
-              {
-                "t": "p",
-                "x": "Its TypeScript-based architecture keeps code, environments and visual assets editable. Automated playtesting and diagnostics also check games before they go live."
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin connects with existing AI tools, allowing creators to test games, generate titles and cover art, add features such as cloud saves and leaderboards, and publish their work directly to Kubee."
-              },
-              {
-                "t": "p",
-                "x": "Kubee plans to expand its reusable creator toolkits to support more complex game-making."
+                "x": "Persistent mode lets AI agents work independently for extended periods, testing and refining their output. Still, a tech demo is a far cry from a full AAA game, and the extent of human intervention remains unclear."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
-          "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 내놨다.",
-          "mini_headline": "LightSpeed, Kubee 출시",
+          "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
+          "body": "Shikhar는 GPT-6.3 Astra로 약 12시간에 UE5 데모를 완성했다.",
+          "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 여기서 게임을 만들어 배포하고 '리믹스'도 할 수 있다."
+                "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발에서 화제다. 크리에이터 Shikhar(@xikhar)가 X에 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 올렸다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal로 단 12시간 만에 만들었다고 한다."
               },
               {
                 "t": "p",
-                "x": "지금은 데스크톱 웹에서 전 세계 누구나 쓸 수 있다. iOS와 Android 앱은 나중에 나온다."
+                "x": "영상 속 미래 도시에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찼다. 뒤이어 나온 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤 도시를 보여 준다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "주행 기능과 네온이 빛나는 야간 환경도 데모에 담겼다. 이미지 출처: Shikhar (@xikhar)."
               },
               {
                 "t": "p",
-                "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 묶었다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸도록 돕는 게 목표라고 밝혔다."
+                "x": "마켓플레이스 에셋 팩을 썼느냐고 묻자 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링하고 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X 조회수 1.3M 회를 넘겼다. 그는 OpenAI 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "플레이어는 따로 내려받지 않고 게임을 바로 실행한다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾸고 자기 버전으로 공유할 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "플랫폼의 중심은 ForgeaX다. AI로 게임 디자인을 이해해 크리에이터가 100개 넘는 장르의 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이다."
-              },
-              {
-                "t": "p",
-                "x": "TypeScript-based 아키텍처라서 코드, 환경, 비주얼 에셋을 계속 고칠 수 있다. 게임을 공개하기 전에는 자동 플레이테스트와 진단 기능이 점검을 맡는다."
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이 플러그인으로 게임을 테스트하고 제목과 커버 아트를 만든 다음 클라우드 저장·리더보드 같은 기능을 붙여 Kubee에 바로 올릴 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Kubee는 앞으로 재사용 가능한 크리에이터 툴킷을 늘려 더 복잡한 게임 제작까지 지원할 계획이다."
+                "x": "Persistent 모드에서는 AI 에이전트가 오랜 시간 혼자 작업하며 결과물을 테스트하고 다듬는다. 다만 기술 데모일 뿐 완성된 AAA 게임과는 거리가 멀다. 사람이 얼마나 손을 댔는지도 분명하지 않다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LightSpeedがAI\nゲーム基盤Kubee公開",
-          "body": "LightSpeed Studiosが、AIゲーム制作基盤Kubeeを公開した。",
-          "mini_headline": "LightSpeed、Kubeeを公開",
+          "headline": "GPT-6.3 Astra\n12時間でUE5都市を構築",
+          "body": "ShikharはGPT-6.3 Astraなどを使い、約12時間でUE5デモを作った。",
+          "mini_headline": "GPT-6.3 Astra、12時間でUE5デモ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studiosは、AI-poweredのゲーム制作・ソーシャルプレイ基盤Kubeeを公開した。ユーザーはゲームを作り、公開し、「リミックス」できる。"
+                "x": "OpenAIが新たにリリースしたGPT-6.3 Astraが、早くもAI-assistedなゲーム開発で話題を集めている。クリエイターのShikhar（@xikhar）はXへの投稿で、Cyberpunk 2077-likeなUnreal Engine 5製ゲームデモの初期プレビューを公開した。GPT-6.3 AstraをUnreal Engine 5、Blender、生成AIプラットフォームのfalと組み合わせ、わずか12時間で作り上げたという。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームは現在、デスクトップのウェブ版が世界で利用できる。iOS版とAndroid版のアプリは後日提供される。"
+                "x": "映像には、高層ビル、ネオンサイン、車両、三人称視点のキャラクターが緻密に描き込まれた未来都市が映っている。後に公開されたプレビューでは、濡れた路面に色とりどりの光が反射する夜の街が登場する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "デモには運転操作とネオンに照らされた夜の環境も含まれる。画像提供：Shikhar（@xikhar）。"
               },
               {
                 "t": "p",
-                "x": "Kubeeは、ウェブ・モバイルアプリに独自ゲームエンジンForgeaXとKubee Pluginを組み合わせている。LightSpeedによると、硬直的なテンプレートに頼ったり別々のツールを行き来したりせず、クリエイターが最初のアイデアを遊べるゲームに仕上げられるようにすることが狙いだという。"
+                "x": "マーケットプレイスのアセットパックを使ったのかと問われたShikharは、キャラクターはAI-poweredの3Dアセット生成ツールTripoでモデリングし、残りのアセットはBlenderで作成したと答えた。デモはXで数時間のうちに1.3M 回以上再生された。OpenAIの20xプランでは、Extra Highの推論強度で利用枠の20%を使い、リセット後にPersistentモードでさらに30%を使ったという。"
               },
               {
                 "t": "p",
-                "x": "プレイヤー側では、別途ダウンロードせずにゲームを起動できる。作者が許可すれば、公開済みのタイトルをリミックスし、ルールやストーリー分岐を変えて自分のバージョンとして共有することもできる。"
-              },
-              {
-                "t": "p",
-                "x": "プラットフォームの中核を担うのがForgeaXだ。AIでゲームデザインを理解し、100を超えるジャンルでのクリエイターの制作を支援する。アクションRPGs、レースゲーム、マルチプレイヤーアリーナ、インタラクティブストーリーなどが含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "TypeScript-basedのアーキテクチャにより、コード、環境、ビジュアルアセットは編集可能なまま保たれる。自動プレイテストと診断機能が公開前にゲームをチェックする。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee Pluginは既存のAIツールと連携し、ゲームのテスト、タイトルやカバーアートの生成、クラウドセーブやリーダーボードなどの機能追加を可能にし、作品をKubeeへ直接公開できるようにする。"
-              },
-              {
-                "t": "p",
-                "x": "Kubeeは今後、より複雑なゲーム制作に対応するため、再利用可能なクリエイター向けツールキットを拡充する計画だ。"
+                "x": "Persistentモードでは、AIエージェントが長時間にわたり自律的に作業し、出力のテストと改善を繰り返す。とはいえ技術デモと完成したAAAゲームの間には大きな隔たりがあり、人の手がどこまで入ったのかも明らかではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LightSpeed推出\nAI游戏平台Kubee",
-          "body": "LightSpeed Studios推出AI平台Kubee，用户可制作、发布和改编游戏。",
-          "mini_headline": "LightSpeed推出Kubee",
+          "headline": "GPT-6.3 Astra\n12小时搭出UE5城市",
+          "body": "Shikhar借助GPT-6.3 Astra等工具，约12小时做出UE5霓虹城市演示。",
+          "mini_headline": "GPT-6.3 Astra 12小时做出UE5演示",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios推出了AI-powered游戏创作与社交游玩平台Kubee，用户可以在上面制作、发布和“改编”游戏。"
+                "x": "OpenAI新发布的GPT-6.3 Astra已在AI-assisted游戏开发领域引发关注。创作者Shikhar（@xikhar）在X上发帖，展示了一款Cyberpunk 2077-like风格的Unreal Engine 5游戏演示的早期预览。据称，他将GPT-6.3 Astra与Unreal Engine 5、Blender以及生成式AI平台fal结合使用，仅用12小时就完成了这款演示。"
               },
               {
                 "t": "p",
-                "x": "该平台现已在全球桌面网页端上线，iOS和Android应用将于稍后推出。"
+                "x": "画面中是一座细节密集的未来城市，高楼林立，霓虹招牌、车辆和第三人称角色一应俱全；随后的预览展示了夜晚的城市，街道湿润，倒映着斑斓色彩。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "演示还包含驾驶机制和霓虹闪烁的夜景环境。图片来源：Shikhar（@xikhar）。"
               },
               {
                 "t": "p",
-                "x": "Kubee将网页端和移动端应用与自研游戏引擎ForgeaX以及Kubee Plugin相结合。LightSpeed表示，目标是让创作者无需依赖僵化的模板，也不必在不同工具之间来回切换，就能把最初的想法变成可玩的游戏。"
+                "x": "被问及是否使用了素材商店的资源包时，Shikhar表示，角色是用AI-powered 3D资源生成工具Tripo建模的，其余资源则在Blender中制作。这段演示在数小时内就在X上获得超过1.3M 次观看。他说，在OpenAI的20x档位下，他以Extra High推理强度用掉了20%的额度，重置后又在Persistent模式下用掉30%。"
               },
               {
                 "t": "p",
-                "x": "在玩家端，游戏无需单独下载即可启动。在原作者允许的情况下，用户还可以改编已发布的作品，修改规则或剧情分支后分享自己的版本。"
-              },
-              {
-                "t": "p",
-                "x": "平台的核心是ForgeaX，它利用AI理解游戏设计，帮助创作者打造覆盖100多种类型的体验，包括动作RPGs、竞速游戏、多人竞技场和互动故事等。"
-              },
-              {
-                "t": "p",
-                "x": "其TypeScript-based架构让代码、环境和视觉素材始终可编辑。自动化试玩测试和诊断功能还会在游戏上线前进行检查。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin可与现有AI工具对接，让创作者测试游戏、生成标题和封面图、添加云存档和排行榜等功能，并将作品直接发布到Kubee。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
+                "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "LightSpeed Studios lanza\nla plataforma de IA Kubee",
-          "body": "LightSpeed Studios lanzó Kubee, una plataforma de IA donde los usuarios crean, publican y remezclan juegos.",
-          "mini_headline": "LightSpeed lanza Kubee",
+          "headline": "Con GPT-6.3 Astra, un creador\nhace una ciudad UE5 en 12 horas",
+          "body": "Shikhar combinó GPT-6.3 Astra con Blender, fal y Tripo AI para crear una demo UE5 de ciudad neón en unas 12 horas.",
+          "mini_headline": "Demo UE5 con GPT-6.3 Astra en 12 horas",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios ha lanzado Kubee, una plataforma AI-powered de creación de juegos y juego social que permite a los usuarios crear, publicar y 'remezclar' juegos."
+                "x": "GPT-6.3 Astra, recién lanzado por OpenAI, ya da que hablar en el desarrollo de juegos AI-assisted. En una publicación en X, el creador Shikhar (@xikhar) mostró un avance temprano de una demo de juego en Unreal Engine 5 de estilo Cyberpunk 2077-like, que al parecer armó en solo 12 horas usando GPT-6.3 Astra con Unreal Engine 5, Blender y la plataforma de AI generativa fal."
               },
               {
                 "t": "p",
-                "x": "La plataforma ya está disponible en todo el mundo en la web de escritorio. Las aplicaciones para iOS y Android llegarán más adelante."
+                "x": "Las imágenes muestran una ciudad futurista muy detallada, con edificios altísimos, letreros de neón, vehículos y un personaje en tercera persona; un avance posterior muestra la ciudad de noche, con calles mojadas y reflejos de colores."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "La demo también incluye mecánicas de conducción y un entorno nocturno iluminado con neón. Crédito de la imagen: Shikhar (@xikhar)."
               },
               {
                 "t": "p",
-                "x": "Kubee combina sus aplicaciones web y móvil con ForgeaX, un motor de juego propio, y con Kubee Plugin. LightSpeed explicó que el objetivo es que los creadores conviertan sus ideas iniciales en juegos jugables sin depender de plantillas rígidas ni tener que pasar de una herramienta a otra."
+                "x": "Al preguntarle si usó paquetes de recursos del marketplace, Shikhar explicó que los personajes se modelaron con Tripo, una herramienta AI-powered de generación de recursos 3D, y que el resto de los recursos se crearon en Blender. La demo superó 1.3 millones de visualizaciones en X en cuestión de horas. En el plan 20x de OpenAI, dijo haber usado el 20% de su cuota con el esfuerzo de razonamiento Extra High y otro 30% en el modo Persistent tras un reinicio."
               },
               {
                 "t": "p",
-                "x": "Para los jugadores, los juegos se inician sin descargas aparte. Los usuarios también pueden remezclar títulos publicados cuando sus creadores lo permiten, cambiando reglas o ramas de la historia antes de compartir sus propias versiones."
-              },
-              {
-                "t": "p",
-                "x": "En el centro de la plataforma está ForgeaX, que usa IA para entender el diseño de juegos y ayudar a los creadores a construir experiencias en más de 100 géneros, entre ellos RPGs de acción, juegos de carreras, arenas multijugador e historias interactivas."
-              },
-              {
-                "t": "p",
-                "x": "Su arquitectura TypeScript-based mantiene editables el código, los entornos y los recursos visuales. Además, pruebas de juego y diagnósticos automatizados revisan los juegos antes de su publicación."
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin se conecta con herramientas de IA existentes y permite a los creadores probar juegos, generar títulos y portadas, añadir funciones como el guardado en la nube y las tablas de clasificación, y publicar su trabajo directamente en Kubee."
-              },
-              {
-                "t": "p",
-                "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
+                "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
               }
             ]
           }
@@ -289,185 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LightSpeed, AI\n게임 플랫폼 Kubee",
-          "body": "LightSpeed Studios가 AI 게임 제작 플랫폼 Kubee를 출시했다.",
-          "mini_headline": "LightSpeed, Kubee 출시",
+          "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
+          "body": "Shikhar가 GPT-6.3 Astra로 약 12시간에 UE5 데모를 만들었다.",
+          "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios가 AI-powered 게임 제작·소셜 플레이 플랫폼 Kubee를 출시했다. 이용자는 이곳에서 게임을 만들고 배포하고 '리믹스'할 수 있다."
+                "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발 분야에서 주목받고 있다. 크리에이터 Shikhar(@xikhar)는 X 게시물에서 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 공개했다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal을 써서 단 12시간 만에 만든 것으로 알려졌다."
               },
               {
                 "t": "p",
-                "x": "플랫폼은 현재 데스크톱 웹으로 전 세계에서 이용할 수 있다. iOS와 Android 앱은 추후 출시된다."
+                "x": "영상에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찬 미래 도시가 담겼다. 이후 공개된 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤의 도시를 보여 준다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "데모에는 주행 기능과 네온이 빛나는 야간 환경도 들어 있다. 이미지 출처: Shikhar (@xikhar)."
               },
               {
                 "t": "p",
-                "x": "Kubee는 웹·모바일 앱에 자체 게임 엔진 ForgeaX와 Kubee Plugin을 결합했다. LightSpeed는 크리에이터가 경직된 템플릿에 기대거나 여러 도구를 오가지 않고도 초기 아이디어를 플레이할 수 있는 게임으로 바꾸게 하는 것이 목표라고 밝혔다."
+                "x": "마켓플레이스 에셋 팩을 썼느냐는 질문에 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링했고, 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X에서 1.3M 회가 넘는 조회수를 기록했다. 그는 OpenAI의 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고, 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "플레이어는 별도 다운로드 없이 게임을 바로 실행할 수 있다. 제작자가 허용하면 공개된 게임을 리믹스해 규칙이나 스토리 분기를 바꾼 뒤 자신만의 버전으로 공유할 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "플랫폼의 중심에는 ForgeaX가 있다. AI로 게임 디자인을 이해하고, 크리에이터가 100개가 넘는 장르에서 게임을 만들도록 돕는다. 액션 RPGs, 레이싱 게임, 멀티플레이어 아레나, 인터랙티브 스토리 등이 여기에 포함된다."
-              },
-              {
-                "t": "p",
-                "x": "TypeScript-based 아키텍처 덕분에 코드, 환경, 비주얼 에셋을 계속 편집할 수 있다. 자동 플레이테스트와 진단 기능이 게임 공개 전에 점검도 맡는다."
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin은 기존 AI 도구와 연동된다. 크리에이터는 이를 통해 게임을 테스트하고, 제목과 커버 아트를 생성하고, 클라우드 저장·리더보드 같은 기능을 더한 뒤 작품을 Kubee에 바로 게시할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Kubee는 더 복잡한 게임 제작을 지원하도록 재사용 가능한 크리에이터 툴킷을 확대할 계획이다."
+                "x": "Persistent 모드는 AI 에이전트가 오랜 시간 독립적으로 작업하며 결과물을 테스트하고 다듬게 해 준다. 다만 기술 데모는 완성된 AAA 게임과는 거리가 멀고, 사람이 얼마나 개입했는지도 분명하지 않다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LightSpeedがAI\nゲーム基盤Kubee公開",
-          "body": "LightSpeed Studiosが、AIゲーム制作基盤Kubeeを公開した。",
-          "mini_headline": "LightSpeed、Kubeeを公開",
+          "headline": "GPT-6.3 Astra\n12時間でUE5都市を構築",
+          "body": "ShikharはGPT-6.3 Astraなどを使い、約12時間でUE5デモを作った。",
+          "mini_headline": "GPT-6.3 Astra、12時間でUE5デモ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studiosは、AI-poweredのゲーム制作・ソーシャルプレイ基盤Kubeeを公開した。ユーザーはゲームを作り、公開し、「リミックス」できる。"
+                "x": "OpenAIが新たにリリースしたGPT-6.3 Astraが、早くもAI-assistedなゲーム開発で話題を集めている。クリエイターのShikhar（@xikhar）はXへの投稿で、Cyberpunk 2077-likeなUnreal Engine 5製ゲームデモの初期プレビューを公開した。GPT-6.3 AstraをUnreal Engine 5、Blender、生成AIプラットフォームのfalと組み合わせ、わずか12時間で作り上げたという。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームは現在、デスクトップのウェブ版が世界で利用できる。iOS版とAndroid版のアプリは後日提供される。"
+                "x": "映像には、高層ビル、ネオンサイン、車両、三人称視点のキャラクターが緻密に描き込まれた未来都市が映っている。後に公開されたプレビューでは、濡れた路面に色とりどりの光が反射する夜の街が登場する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "デモには運転操作とネオンに照らされた夜の環境も含まれる。画像提供：Shikhar（@xikhar）。"
               },
               {
                 "t": "p",
-                "x": "Kubeeは、ウェブ・モバイルアプリに独自ゲームエンジンForgeaXとKubee Pluginを組み合わせている。LightSpeedによると、硬直的なテンプレートに頼ったり別々のツールを行き来したりせず、クリエイターが最初のアイデアを遊べるゲームに仕上げられるようにすることが狙いだという。"
+                "x": "マーケットプレイスのアセットパックを使ったのかと問われたShikharは、キャラクターはAI-poweredの3Dアセット生成ツールTripoでモデリングし、残りのアセットはBlenderで作成したと答えた。デモはXで数時間のうちに1.3M 回以上再生された。OpenAIの20xプランでは、Extra Highの推論強度で利用枠の20%を使い、リセット後にPersistentモードでさらに30%を使ったという。"
               },
               {
                 "t": "p",
-                "x": "プレイヤー側では、別途ダウンロードせずにゲームを起動できる。作者が許可すれば、公開済みのタイトルをリミックスし、ルールやストーリー分岐を変えて自分のバージョンとして共有することもできる。"
-              },
-              {
-                "t": "p",
-                "x": "プラットフォームの中核を担うのがForgeaXだ。AIでゲームデザインを理解し、100を超えるジャンルでのクリエイターの制作を支援する。アクションRPGs、レースゲーム、マルチプレイヤーアリーナ、インタラクティブストーリーなどが含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "TypeScript-basedのアーキテクチャにより、コード、環境、ビジュアルアセットは編集可能なまま保たれる。自動プレイテストと診断機能が公開前にゲームをチェックする。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee Pluginは既存のAIツールと連携し、ゲームのテスト、タイトルやカバーアートの生成、クラウドセーブやリーダーボードなどの機能追加を可能にし、作品をKubeeへ直接公開できるようにする。"
-              },
-              {
-                "t": "p",
-                "x": "Kubeeは今後、より複雑なゲーム制作に対応するため、再利用可能なクリエイター向けツールキットを拡充する計画だ。"
+                "x": "Persistentモードでは、AIエージェントが長時間にわたり自律的に作業し、出力のテストと改善を繰り返す。とはいえ技術デモと完成したAAAゲームの間には大きな隔たりがあり、人の手がどこまで入ったのかも明らかではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LightSpeed推出\nAI游戏平台Kubee",
-          "body": "LightSpeed Studios推出AI平台Kubee，用户可制作、发布和改编游戏。",
-          "mini_headline": "LightSpeed推出Kubee",
+          "headline": "GPT-6.3 Astra\n12小时搭出UE5城市",
+          "body": "Shikhar借助GPT-6.3 Astra等工具，约12小时做出UE5霓虹城市演示。",
+          "mini_headline": "GPT-6.3 Astra 12小时做出UE5演示",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios推出了AI-powered游戏创作与社交游玩平台Kubee，用户可以在上面制作、发布和“改编”游戏。"
+                "x": "OpenAI新发布的GPT-6.3 Astra已在AI-assisted游戏开发领域引发关注。创作者Shikhar（@xikhar）在X上发帖，展示了一款Cyberpunk 2077-like风格的Unreal Engine 5游戏演示的早期预览。据称，他将GPT-6.3 Astra与Unreal Engine 5、Blender以及生成式AI平台fal结合使用，仅用12小时就完成了这款演示。"
               },
               {
                 "t": "p",
-                "x": "该平台现已在全球桌面网页端上线，iOS和Android应用将于稍后推出。"
+                "x": "画面中是一座细节密集的未来城市，高楼林立，霓虹招牌、车辆和第三人称角色一应俱全；随后的预览展示了夜晚的城市，街道湿润，倒映着斑斓色彩。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "演示还包含驾驶机制和霓虹闪烁的夜景环境。图片来源：Shikhar（@xikhar）。"
               },
               {
                 "t": "p",
-                "x": "Kubee将网页端和移动端应用与自研游戏引擎ForgeaX以及Kubee Plugin相结合。LightSpeed表示，目标是让创作者无需依赖僵化的模板，也不必在不同工具之间来回切换，就能把最初的想法变成可玩的游戏。"
+                "x": "被问及是否使用了素材商店的资源包时，Shikhar表示，角色是用AI-powered 3D资源生成工具Tripo建模的，其余资源则在Blender中制作。这段演示在数小时内就在X上获得超过1.3M 次观看。他说，在OpenAI的20x档位下，他以Extra High推理强度用掉了20%的额度，重置后又在Persistent模式下用掉30%。"
               },
               {
                 "t": "p",
-                "x": "在玩家端，游戏无需单独下载即可启动。在原作者允许的情况下，用户还可以改编已发布的作品，修改规则或剧情分支后分享自己的版本。"
-              },
-              {
-                "t": "p",
-                "x": "平台的核心是ForgeaX，它利用AI理解游戏设计，帮助创作者打造覆盖100多种类型的体验，包括动作RPGs、竞速游戏、多人竞技场和互动故事等。"
-              },
-              {
-                "t": "p",
-                "x": "其TypeScript-based架构让代码、环境和视觉素材始终可编辑。自动化试玩测试和诊断功能还会在游戏上线前进行检查。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin可与现有AI工具对接，让创作者测试游戏、生成标题和封面图、添加云存档和排行榜等功能，并将作品直接发布到Kubee。"
-              },
-              {
-                "t": "p",
-                "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
+                "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "LightSpeed Studios lanza\nla plataforma de IA Kubee",
-          "body": "LightSpeed Studios lanzó Kubee, una plataforma de IA donde los usuarios crean, publican y remezclan juegos.",
-          "mini_headline": "LightSpeed lanza Kubee",
+          "headline": "Con GPT-6.3 Astra, un creador\nhace una ciudad UE5 en 12 horas",
+          "body": "Shikhar combinó GPT-6.3 Astra con Blender, fal y Tripo AI para crear una demo UE5 de ciudad neón en unas 12 horas.",
+          "mini_headline": "Demo UE5 con GPT-6.3 Astra en 12 horas",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l1200.jpg"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
               },
               {
                 "t": "p",
-                "x": "LightSpeed Studios ha lanzado Kubee, una plataforma AI-powered de creación de juegos y juego social que permite a los usuarios crear, publicar y 'remezclar' juegos."
+                "x": "GPT-6.3 Astra, recién lanzado por OpenAI, ya da que hablar en el desarrollo de juegos AI-assisted. En una publicación en X, el creador Shikhar (@xikhar) mostró un avance temprano de una demo de juego en Unreal Engine 5 de estilo Cyberpunk 2077-like, que al parecer armó en solo 12 horas usando GPT-6.3 Astra con Unreal Engine 5, Blender y la plataforma de AI generativa fal."
               },
               {
                 "t": "p",
-                "x": "La plataforma ya está disponible en todo el mundo en la web de escritorio. Las aplicaciones para iOS y Android llegarán más adelante."
+                "x": "Las imágenes muestran una ciudad futurista muy detallada, con edificios altísimos, letreros de neón, vehículos y un personaje en tercera persona; un avance posterior muestra la ciudad de noche, con calles mojadas y reflejos de colores."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+                "cap": "La demo también incluye mecánicas de conducción y un entorno nocturno iluminado con neón. Crédito de la imagen: Shikhar (@xikhar)."
               },
               {
                 "t": "p",
-                "x": "Kubee combina sus aplicaciones web y móvil con ForgeaX, un motor de juego propio, y con Kubee Plugin. LightSpeed explicó que el objetivo es que los creadores conviertan sus ideas iniciales en juegos jugables sin depender de plantillas rígidas ni tener que pasar de una herramienta a otra."
+                "x": "Al preguntarle si usó paquetes de recursos del marketplace, Shikhar explicó que los personajes se modelaron con Tripo, una herramienta AI-powered de generación de recursos 3D, y que el resto de los recursos se crearon en Blender. La demo superó 1.3 millones de visualizaciones en X en cuestión de horas. En el plan 20x de OpenAI, dijo haber usado el 20% de su cuota con el esfuerzo de razonamiento Extra High y otro 30% en el modo Persistent tras un reinicio."
               },
               {
                 "t": "p",
-                "x": "Para los jugadores, los juegos se inician sin descargas aparte. Los usuarios también pueden remezclar títulos publicados cuando sus creadores lo permiten, cambiando reglas o ramas de la historia antes de compartir sus propias versiones."
-              },
-              {
-                "t": "p",
-                "x": "En el centro de la plataforma está ForgeaX, que usa IA para entender el diseño de juegos y ayudar a los creadores a construir experiencias en más de 100 géneros, entre ellos RPGs de acción, juegos de carreras, arenas multijugador e historias interactivas."
-              },
-              {
-                "t": "p",
-                "x": "Su arquitectura TypeScript-based mantiene editables el código, los entornos y los recursos visuales. Además, pruebas de juego y diagnósticos automatizados revisan los juegos antes de su publicación."
-              },
-              {
-                "t": "p",
-                "x": "Kubee Plugin se conecta con herramientas de IA existentes y permite a los creadores probar juegos, generar títulos y portadas, añadir funciones como el guardado en la nube y las tablas de clasificación, y publicar su trabajo directamente en Kubee."
-              },
-              {
-                "t": "p",
-                "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
+                "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
               }
             ]
           }
@@ -475,219 +365,219 @@
       }
     },
     {
-      "id": "petit-planet-hanbok-npc",
+      "id": "epic-ue59-agent-swarm-web",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Petit Planet\nNPC “한복은 중국 옷”",
-      "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
-      "mini_headline": "Petit Planet NPC 한복 오류",
+      "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
+      "body": "Epic은 Claude Code 에이전트로 일주일 만에 UE 5.9를 웹에 옮겼다.",
+      "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
       "tool": "Games",
-      "source": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/29662/hoyoverses-petit-planet-ai-chat-answers-hanbok-is-traditional-chinese-clothing",
+      "source": "Unreal Engine",
+      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "Epic Games AI Practices and Execution (APEX) 디렉터 Zack Neyland가 엔지니어 몇 명과 에이전트들이 웹을 다시 Unreal Engine의 타깃 플랫폼으로 만든 과정을 소개했다. 11월 9일 공개된 UE 5.9 MegaJam Preview는 iPhone과 Android를 비롯한 브라우저에서 WebGPU를 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "엔지니어 한 명이 Claude Code 세션을 여러 개 돌렸다. 밤사이 수백 건의 클라우드 실행이 변경 사항을 측정했고 에이전트 스웜은 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 들어갔고 240개가 넘는 버그를 잡았다."
+          },
+          {
             "t": "img",
-            "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-            "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
+            "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+            "cap": "브랜치 컷 이틀 뒤인 11월 4일 iPhone의 Safari에서 돌아가는 Lyra."
           },
           {
             "t": "p",
-            "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하다 오류가 난 것으로 보고 개선 작업을 진행 중이라고 밝혔다."
+            "x": "커스텀 하니스는 따로 만들지 않았다. 엔지니어들은 Claude Code를 출시된 그대로 쓰고 공유 지식 베이스로 협업했다. 에이전트들이 공유 스트림에 올린 메시지는 3,900건에 가깝다. 이들이 찾아낸 프로세스 플래그 하나 덕분에 콜드 셰이더 컴파일 시간은 2,770 s에서 112 s로 줄었다."
+          },
+          {
+            "t": "video",
+            "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
           },
           {
             "t": "p",
-            "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 찍은 스크린숏은 국내 게임 커뮤니티에 금세 퍼졌다."
-          },
-          {
-            "t": "p",
-            "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. AI 대화 기능의 다국어 학습과 개선도 이어가고 있다고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse 집계로 글로벌 사전 등록자는 1000만 명을 넘었다."
-          },
-          {
-            "t": "p",
-            "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란을 겪고 출시 일주일 만에 한국 서비스를 접었다."
+            "x": "에이전트도 실수는 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 바꿔 넣었다. 일부 테스트는 엉뚱한 이유로 통과했고 상태 보고도 따로 검증해야 했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 남은 병목은 인수인계와 승인이었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Petit Planet AI NPC calls\nhanbok Chinese clothing",
-          "body": "HoYoverse is fixing a Petit Planet NPC that called hanbok Chinese clothing, citing an AI interpretation error.",
-          "mini_headline": "Petit Planet NPC hanbok error",
+          "headline": "Epic ported UE 5.9 to the web\nwith Claude Code agent fleets",
+          "body": "Each engineer on a small Epic team ran a fleet of Claude Code agents to bring UE 5.9 to browsers in seven days.",
+          "mini_headline": "UE 5.9 for the web,\nbuilt by agent fleets",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Zack Neyland, Director of AI Practices and Execution (APEX) at Epic Games, describes how a small group of engineers and their agents brought the web back to Unreal Engine as a target platform. On November 9, the UE 5.9 MegaJam Preview went live with WebGPU support for browsers, including those on iPhone and Android."
+              },
+              {
+                "t": "p",
+                "x": "Each engineer drove a handful of Claude Code sessions, hundreds of cloud runs measured changes overnight, and an agent swarm worked the bug backlog. Nearly 700 changes landed that week, and more than 240 bugs were fixed."
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "Planet life simulation game ‘Petit Planet’ © HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "November 4, two days after the branch cut: Lyra in Safari on an iPhone."
               },
               {
                 "t": "p",
-                "x": "HoYoverse's new title 'Petit Planet' has sparked controversy over cultural appropriation after an in-game AI character referred to Hanbok as \"traditional Chinese clothing.\" HoYoverse stated on December 7 that it believes an error occurred while the AI was interpreting the meaning of user questions and is currently working on improvements."
+                "x": "There was no custom harness: engineers ran Claude Code as it ships, coordinating through a shared knowledge base. Agents posted nearly 3,900 messages to the shared stream. One process flag they found took a cold shader compile from 2,770 s to 112 s."
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "When a player asked AI character 'Nalo', \"What is Hanbok?\", Nalo replied, \"I've heard of it before,\" and then added, \"Ah, it's traditional Chinese clothing, right?\" Screenshots spread rapidly across domestic gaming communities."
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse said, \"This issue is presumed to have stemmed from an error as the AI interpreted the linguistic meaning of the user's question, and we are closely investigating the specific root cause.\" It added that it is continuing efforts on multilingual training and enhancements for the AI chat functionality."
-              },
-              {
-                "t": "p",
-                "x": "'Petit Planet' is a life simulation game launched globally by HoYoverse on December 4 across PC, iOS, and Android. According to HoYoverse, global pre-registrations surpassed 10 million players."
-              },
-              {
-                "t": "p",
-                "x": "In 2020, Papergames' 'Shining Nikki' ended Korean service one week after launch following a similar Hanbok dispute."
+                "x": "The agents also got things wrong: they disabled features and stubbed shaders to get builds working, some tests passed for the wrong reasons, and status claims needed checking — corrections grew to about 7% of all posts. \"Agents generating code is no longer the bottleneck,\" the team writes; handoffs and approvals were."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Petit Planet\nNPC “한복은 중국 옷”",
-          "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
-          "mini_headline": "Petit Planet NPC 한복 오류",
+          "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
+          "body": "Epic은 Claude Code 에이전트로 일주일 만에 UE 5.9를 웹에 옮겼다.",
+          "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic Games AI Practices and Execution (APEX) 디렉터 Zack Neyland가 엔지니어 몇 명과 에이전트들이 웹을 다시 Unreal Engine의 타깃 플랫폼으로 만든 과정을 소개했다. 11월 9일 공개된 UE 5.9 MegaJam Preview는 iPhone과 Android를 비롯한 브라우저에서 WebGPU를 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "엔지니어 한 명이 Claude Code 세션을 여러 개 돌렸다. 밤사이 수백 건의 클라우드 실행이 변경 사항을 측정했고 에이전트 스웜은 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 들어갔고 240개가 넘는 버그를 잡았다."
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "브랜치 컷 이틀 뒤인 11월 4일 iPhone의 Safari에서 돌아가는 Lyra."
               },
               {
                 "t": "p",
-                "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하다 오류가 난 것으로 보고 개선 작업을 진행 중이라고 밝혔다."
+                "x": "커스텀 하니스는 따로 만들지 않았다. 엔지니어들은 Claude Code를 출시된 그대로 쓰고 공유 지식 베이스로 협업했다. 에이전트들이 공유 스트림에 올린 메시지는 3,900건에 가깝다. 이들이 찾아낸 프로세스 플래그 하나 덕분에 콜드 셰이더 컴파일 시간은 2,770 s에서 112 s로 줄었다."
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 찍은 스크린숏은 국내 게임 커뮤니티에 금세 퍼졌다."
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. AI 대화 기능의 다국어 학습과 개선도 이어가고 있다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse 집계로 글로벌 사전 등록자는 1000만 명을 넘었다."
-              },
-              {
-                "t": "p",
-                "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란을 겪고 출시 일주일 만에 한국 서비스를 접었다."
+                "x": "에이전트도 실수는 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 바꿔 넣었다. 일부 테스트는 엉뚱한 이유로 통과했고 상태 보고도 따로 검증해야 했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 남은 병목은 인수인계와 승인이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Petit Planet\nAI NPC「韓服は中国服」",
-          "body": "HoYoverseは、韓服を中国服と呼んだNPCをAIの解釈ミスとして修正中だ。",
-          "mini_headline": "Petit Planet NPCの韓服誤り",
+          "headline": "EpicがUE 5.9を\nエージェントでWeb対応",
+          "body": "EpicのチームはClaude Code群を率い、七日でUE 5.9をブラウザに移植した。",
+          "mini_headline": "エージェント群が作ったWeb版UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic GamesのAI Practices and Execution (APEX)ディレクター、Zack Neylandが、少人数のエンジニアとそのエージェントがどのようにしてWebをUnreal Engineのターゲットプラットフォームに復活させたかを語っている。11月9日には、iPhoneやAndroidを含むブラウザでのWebGPU対応を備えたUE 5.9 MegaJam Previewが公開された。"
+              },
+              {
+                "t": "p",
+                "x": "各エンジニアは複数のClaude Codeセッションを動かし、数百回のクラウド実行が夜間に変更の効果を測定し、エージェントの群れがバグのバックログを処理した。その週に700件近い変更が取り込まれ、240件を超えるバグが修正された。"
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "惑星ライフシミュレーションゲーム『Petit Planet』© HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "ブランチカットの二日後、11月4日。iPhoneのSafariで動くLyra。"
               },
               {
                 "t": "p",
-                "x": "HoYoverseの新作『Petit Planet』で、ゲーム内のAIキャラクターが韓服(Hanbok)を「中国の伝統衣装」と表現し、文化の盗用をめぐる論争が起きた。HoYoverseは12月7日、AIがユーザーの質問の意味を解釈する過程で誤りが生じたとみており、現在改善に取り組んでいると明らかにした。"
+                "x": "専用のハーネスはなかった。エンジニアはClaude Codeを出荷時のまま使い、共有ナレッジベースを通じて連携した。エージェントは共有ストリームに3,900件近いメッセージを投稿した。彼らが見つけたプロセスフラグひとつで、コールドシェーダーのコンパイルは2,770 sから112 sに短縮された。"
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "プレイヤーがAIキャラクター「Nalo」に「韓服って何?」と尋ねると、Naloは「聞いたことがある」と答えた後、「ああ、中国の伝統衣装だよね?」と付け加えた。このスクリーンショットは国内のゲームコミュニティで急速に拡散した。"
-              },
-              {
-                "t": "p",
-                "x": "HoYoverseは「本件は、AIがユーザーの質問の言語的な意味を解釈する際に生じた誤りが原因と推定され、具体的な根本原因を詳しく調査している」と説明した。AIチャット機能の多言語学習と改善にも引き続き取り組むとしている。"
-              },
-              {
-                "t": "p",
-                "x": "『Petit Planet』は、HoYoverseが12月4日にPC、iOS、Android向けにグローバルリリースしたライフシミュレーションゲームだ。HoYoverseによると、グローバルの事前登録者数は1000万人を超えた。"
-              },
-              {
-                "t": "p",
-                "x": "2020年には、Papergamesの『Shining Nikki』が同様の韓服をめぐる論争を受け、リリースから一週間で韓国でのサービスを終了している。"
+                "x": "エージェントは誤りも犯した。ビルドを通すために機能を無効化したりシェーダーをスタブに置き換えたりし、一部のテストは誤った理由で通過し、状況報告には確認が必要だった。訂正は全投稿の約7%にまで増えた。チームは「エージェントによるコード生成はもはやボトルネックではない」と書く。ボトルネックは引き継ぎと承認だった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Petit Planet\nAI NPC称韩服为中国服饰",
-          "body": "HoYoverse称系AI解读出错，正修复将韩服称为中国服饰的NPC。",
-          "mini_headline": "Petit Planet NPC韩服错误",
+          "headline": "Epic借智能体集群\n把UE 5.9移植到网页",
+          "body": "Epic小团队每人带一组Claude Code智能体，七天把UE 5.9带进浏览器。",
+          "mini_headline": "智能体集群打造网页版UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic Games的AI Practices and Execution (APEX)总监Zack Neyland讲述了一小批工程师及其智能体如何让网页重新成为Unreal Engine的目标平台。11月9日，UE 5.9 MegaJam Preview上线，支持在浏览器中使用WebGPU，包括iPhone和Android上的浏览器。"
+              },
+              {
+                "t": "p",
+                "x": "每位工程师操控数个Claude Code会话，数百次云端运行在夜间测量改动效果，一群智能体则负责清理积压的漏洞。那一周合入了近700项改动，修复了240多个漏洞。"
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "星球生活模拟游戏《Petit Planet》© HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "11月4日，分支切出两天后：在iPhone的Safari中运行的Lyra。"
               },
               {
                 "t": "p",
-                "x": "HoYoverse新作《Petit Planet》中的AI角色将韩服（Hanbok）称为“中国传统服饰”，引发文化挪用争议。HoYoverse于12月7日表示，认为是AI在解读用户问题含义时出现了错误，目前正在进行改进。"
+                "x": "团队没有使用定制框架：工程师直接使用原版Claude Code，通过共享知识库协调工作。智能体向共享消息流发布了近3,900条消息。他们发现的一个进程标志，把一次冷着色器编译从2,770 s缩短到112 s。"
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "一名玩家向AI角色“Nalo”提问“韩服是什么？”，Nalo回答“我以前听说过”，随后又补充道“啊，是中国传统服饰吧？”相关截图在国内游戏社区迅速传播。"
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse表示：“推测该问题源于AI在解读用户问题的语言含义时出现错误，我们正在仔细调查具体的根本原因。”公司还称，将继续推进AI聊天功能的多语言训练和优化。"
-              },
-              {
-                "t": "p",
-                "x": "《Petit Planet》是HoYoverse于12月4日在PC、iOS和Android平台全球上线的生活模拟游戏。据HoYoverse介绍，全球预约人数已突破1000万。"
-              },
-              {
-                "t": "p",
-                "x": "2020年，Papergames的《Shining Nikki》也曾因类似的韩服争议，在上线一周后终止了韩国服务。"
+                "x": "智能体也会出错：为了让构建跑通，它们会禁用功能、给着色器打桩；有些测试是因为错误的原因通过的；状态汇报也需要核实——更正帖增至全部帖子的约7%。团队写道：“智能体生成代码已不再是瓶颈。”真正的瓶颈是交接和审批。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un NPC con IA de Petit Planet\nllama ropa china al hanbok",
-          "body": "HoYoverse corrige un NPC de Petit Planet que llamó ropa china al hanbok; alega un error de interpretación de la IA.",
-          "mini_headline": "Error del NPC de Petit Planet con el hanbok",
+          "headline": "Epic llevó UE 5.9 a la web\ncon flotas de Claude Code",
+          "body": "Cada ingeniero de Epic dirigió una flota de agentes Claude Code para llevar UE 5.9 al navegador en siete días.",
+          "mini_headline": "UE 5.9 para la web, hecho por flotas de agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Zack Neyland, director de AI Practices and Execution (APEX) en Epic Games, describe cómo un pequeño grupo de ingenieros y sus agentes devolvió la web a Unreal Engine como plataforma de destino. El 9 de noviembre se publicó UE 5.9 MegaJam Preview, compatible con WebGPU en navegadores, incluidos los de iPhone y Android."
+              },
+              {
+                "t": "p",
+                "x": "Cada ingeniero manejaba varias sesiones de Claude Code, cientos de ejecuciones en la nube medían los cambios durante la noche y un enjambre de agentes trabajaba la lista de errores pendientes. Esa semana se integraron casi 700 cambios y se corrigieron más de 240 errores."
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "Juego de simulación de vida planetaria ‘Petit Planet’ © HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "4 de noviembre, dos días después del corte de rama: Lyra en Safari en un iPhone."
               },
               {
                 "t": "p",
-                "x": "El nuevo título de HoYoverse, 'Petit Planet', ha desatado una polémica por apropiación cultural después de que un personaje de IA del juego se refiriera al Hanbok como “ropa tradicional china”. HoYoverse declaró el 7 de diciembre que cree que se produjo un error mientras la IA interpretaba el significado de las preguntas de los usuarios y que ya trabaja en mejoras."
+                "x": "No hubo un entorno de trabajo a medida: los ingenieros usaron Claude Code tal como se distribuye y se coordinaron mediante una base de conocimiento compartida. Los agentes publicaron casi 3,900 mensajes en el canal compartido. Un indicador de proceso que encontraron redujo una compilación de shaders en frío de 2,770 s a 112 s."
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "Cuando un jugador preguntó al personaje de IA 'Nalo' “¿Qué es el Hanbok?”, Nalo respondió “He oído hablar de él” y luego añadió: “Ah, es ropa tradicional china, ¿verdad?”. Las capturas de pantalla se difundieron rápidamente en las comunidades de videojuegos del país."
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse afirmó: “Se presume que este problema se debió a un error de la IA al interpretar el significado lingüístico de la pregunta del usuario, y estamos investigando a fondo la causa concreta”. Añadió que sigue trabajando en el entrenamiento multilingüe y en mejoras de la función de chat con IA."
-              },
-              {
-                "t": "p",
-                "x": "'Petit Planet' es un juego de simulación de vida que HoYoverse lanzó a nivel mundial el 4 de diciembre en PC, iOS y Android. Según HoYoverse, los prerregistros globales superaron los 10 millones de jugadores."
-              },
-              {
-                "t": "p",
-                "x": "En 2020, 'Shining Nikki', de Papergames, cerró su servicio en Corea una semana después de su lanzamiento tras una polémica similar sobre el Hanbok."
+                "x": "Los agentes también se equivocaron: desactivaron funciones y sustituyeron shaders por stubs para que las compilaciones funcionaran, algunas pruebas pasaron por motivos equivocados y los informes de estado necesitaban verificación; las correcciones llegaron a cerca del 7% de todas las publicaciones. \"Que los agentes generen código ya no es el cuello de botella\", escribe el equipo; lo eran los traspasos y las aprobaciones."
               }
             ]
           }
@@ -695,141 +585,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Petit Planet\nNPC “한복은 중국 옷”",
-          "body": "HoYoverse는 AI 해석 오류라며 한복을 중국 옷이라 한 NPC를 고친다.",
-          "mini_headline": "Petit Planet NPC 한복 오류",
+          "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
+          "body": "Epic은 Claude Code 에이전트로 일주일에 UE 5.9를 웹에 이식했다.",
+          "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic Games의 AI Practices and Execution (APEX) 디렉터 Zack Neyland는 소수의 엔지니어와 그들의 에이전트가 어떻게 웹을 Unreal Engine의 타깃 플랫폼으로 되살렸는지 설명한다. 11월 9일에는 iPhone과 Android를 포함한 브라우저에서 WebGPU를 지원하는 UE 5.9 MegaJam Preview가 공개됐다."
+              },
+              {
+                "t": "p",
+                "x": "엔지니어마다 Claude Code 세션 여러 개를 운용했고, 수백 건의 클라우드 실행이 밤사이 변경 사항을 측정했으며, 에이전트 스웜이 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 반영됐고 240개가 넘는 버그가 고쳐졌다."
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "행성 생활 시뮬레이션 게임 ‘Petit Planet’ © HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "브랜치 컷 이틀 뒤인 11월 4일, iPhone의 Safari에서 실행되는 Lyra."
               },
               {
                 "t": "p",
-                "x": "HoYoverse의 신작 'Petit Planet'이 게임 속 AI 캐릭터가 한복(Hanbok)을 “중국 전통 의상”이라고 표현하면서 문화 도용 논란에 휩싸였다. HoYoverse는 12월 7일 AI가 이용자 질문의 의미를 해석하는 과정에서 오류가 생긴 것으로 보고 현재 개선 작업을 진행 중이라고 밝혔다."
+                "x": "별도의 커스텀 하니스는 없었다. 엔지니어들은 Claude Code를 출시된 그대로 쓰면서 공유 지식 베이스로 협업했다. 에이전트들은 공유 스트림에 3,900건 가까운 메시지를 올렸다. 이들이 찾아낸 프로세스 플래그 하나로 콜드 셰이더 컴파일 시간이 2,770 s에서 112 s로 줄었다."
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "한 플레이어가 AI 캐릭터 'Nalo'에게 “한복이 뭐야?”라고 묻자 Nalo는 “들어본 적 있어”라고 답한 뒤 “아, 중국 전통 의상 맞지?”라고 덧붙였다. 이 장면을 담은 스크린숏은 국내 게임 커뮤니티로 빠르게 퍼졌다."
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse는 “이번 문제는 AI가 이용자 질문의 언어적 의미를 해석하는 과정에서 생긴 오류로 추정되며, 구체적인 근본 원인을 면밀히 조사하고 있다”고 밝혔다. 또 AI 대화 기능의 다국어 학습과 개선 작업을 계속하고 있다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "'Petit Planet'은 HoYoverse가 12월 4일 PC, iOS, Android로 글로벌 출시한 생활 시뮬레이션 게임이다. HoYoverse에 따르면 글로벌 사전 등록자는 1000만 명을 넘었다."
-              },
-              {
-                "t": "p",
-                "x": "2020년에는 Papergames의 'Shining Nikki'가 비슷한 한복 논란 끝에 출시 일주일 만에 한국 서비스를 종료했다."
+                "x": "에이전트도 실수를 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 대체했고, 일부 테스트는 엉뚱한 이유로 통과했으며, 상태 보고는 검증이 필요했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 병목은 인수인계와 승인이었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Petit Planet\nAI NPC「韓服は中国服」",
-          "body": "HoYoverseは、韓服を中国服と呼んだNPCをAIの解釈ミスとして修正中だ。",
-          "mini_headline": "Petit Planet NPCの韓服誤り",
+          "headline": "EpicがUE 5.9を\nエージェントでWeb対応",
+          "body": "EpicのチームはClaude Code群を率い、七日でUE 5.9をブラウザに移植した。",
+          "mini_headline": "エージェント群が作ったWeb版UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic GamesのAI Practices and Execution (APEX)ディレクター、Zack Neylandが、少人数のエンジニアとそのエージェントがどのようにしてWebをUnreal Engineのターゲットプラットフォームに復活させたかを語っている。11月9日には、iPhoneやAndroidを含むブラウザでのWebGPU対応を備えたUE 5.9 MegaJam Previewが公開された。"
+              },
+              {
+                "t": "p",
+                "x": "各エンジニアは複数のClaude Codeセッションを動かし、数百回のクラウド実行が夜間に変更の効果を測定し、エージェントの群れがバグのバックログを処理した。その週に700件近い変更が取り込まれ、240件を超えるバグが修正された。"
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "惑星ライフシミュレーションゲーム『Petit Planet』© HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "ブランチカットの二日後、11月4日。iPhoneのSafariで動くLyra。"
               },
               {
                 "t": "p",
-                "x": "HoYoverseの新作『Petit Planet』で、ゲーム内のAIキャラクターが韓服(Hanbok)を「中国の伝統衣装」と表現し、文化の盗用をめぐる論争が起きた。HoYoverseは12月7日、AIがユーザーの質問の意味を解釈する過程で誤りが生じたとみており、現在改善に取り組んでいると明らかにした。"
+                "x": "専用のハーネスはなかった。エンジニアはClaude Codeを出荷時のまま使い、共有ナレッジベースを通じて連携した。エージェントは共有ストリームに3,900件近いメッセージを投稿した。彼らが見つけたプロセスフラグひとつで、コールドシェーダーのコンパイルは2,770 sから112 sに短縮された。"
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "プレイヤーがAIキャラクター「Nalo」に「韓服って何?」と尋ねると、Naloは「聞いたことがある」と答えた後、「ああ、中国の伝統衣装だよね?」と付け加えた。このスクリーンショットは国内のゲームコミュニティで急速に拡散した。"
-              },
-              {
-                "t": "p",
-                "x": "HoYoverseは「本件は、AIがユーザーの質問の言語的な意味を解釈する際に生じた誤りが原因と推定され、具体的な根本原因を詳しく調査している」と説明した。AIチャット機能の多言語学習と改善にも引き続き取り組むとしている。"
-              },
-              {
-                "t": "p",
-                "x": "『Petit Planet』は、HoYoverseが12月4日にPC、iOS、Android向けにグローバルリリースしたライフシミュレーションゲームだ。HoYoverseによると、グローバルの事前登録者数は1000万人を超えた。"
-              },
-              {
-                "t": "p",
-                "x": "2020年には、Papergamesの『Shining Nikki』が同様の韓服をめぐる論争を受け、リリースから一週間で韓国でのサービスを終了している。"
+                "x": "エージェントは誤りも犯した。ビルドを通すために機能を無効化したりシェーダーをスタブに置き換えたりし、一部のテストは誤った理由で通過し、状況報告には確認が必要だった。訂正は全投稿の約7%にまで増えた。チームは「エージェントによるコード生成はもはやボトルネックではない」と書く。ボトルネックは引き継ぎと承認だった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Petit Planet\nAI NPC称韩服为中国服饰",
-          "body": "HoYoverse称系AI解读出错，正修复将韩服称为中国服饰的NPC。",
-          "mini_headline": "Petit Planet NPC韩服错误",
+          "headline": "Epic借智能体集群\n把UE 5.9移植到网页",
+          "body": "Epic小团队每人带一组Claude Code智能体，七天把UE 5.9带进浏览器。",
+          "mini_headline": "智能体集群打造网页版UE 5.9",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Epic Games的AI Practices and Execution (APEX)总监Zack Neyland讲述了一小批工程师及其智能体如何让网页重新成为Unreal Engine的目标平台。11月9日，UE 5.9 MegaJam Preview上线，支持在浏览器中使用WebGPU，包括iPhone和Android上的浏览器。"
+              },
+              {
+                "t": "p",
+                "x": "每位工程师操控数个Claude Code会话，数百次云端运行在夜间测量改动效果，一群智能体则负责清理积压的漏洞。那一周合入了近700项改动，修复了240多个漏洞。"
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "星球生活模拟游戏《Petit Planet》© HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "11月4日，分支切出两天后：在iPhone的Safari中运行的Lyra。"
               },
               {
                 "t": "p",
-                "x": "HoYoverse新作《Petit Planet》中的AI角色将韩服（Hanbok）称为“中国传统服饰”，引发文化挪用争议。HoYoverse于12月7日表示，认为是AI在解读用户问题含义时出现了错误，目前正在进行改进。"
+                "x": "团队没有使用定制框架：工程师直接使用原版Claude Code，通过共享知识库协调工作。智能体向共享消息流发布了近3,900条消息。他们发现的一个进程标志，把一次冷着色器编译从2,770 s缩短到112 s。"
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "一名玩家向AI角色“Nalo”提问“韩服是什么？”，Nalo回答“我以前听说过”，随后又补充道“啊，是中国传统服饰吧？”相关截图在国内游戏社区迅速传播。"
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse表示：“推测该问题源于AI在解读用户问题的语言含义时出现错误，我们正在仔细调查具体的根本原因。”公司还称，将继续推进AI聊天功能的多语言训练和优化。"
-              },
-              {
-                "t": "p",
-                "x": "《Petit Planet》是HoYoverse于12月4日在PC、iOS和Android平台全球上线的生活模拟游戏。据HoYoverse介绍，全球预约人数已突破1000万。"
-              },
-              {
-                "t": "p",
-                "x": "2020年，Papergames的《Shining Nikki》也曾因类似的韩服争议，在上线一周后终止了韩国服务。"
+                "x": "智能体也会出错：为了让构建跑通，它们会禁用功能、给着色器打桩；有些测试是因为错误的原因通过的；状态汇报也需要核实——更正帖增至全部帖子的约7%。团队写道：“智能体生成代码已不再是瓶颈。”真正的瓶颈是交接和审批。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un NPC con IA de Petit Planet\nllama ropa china al hanbok",
-          "body": "HoYoverse corrige un NPC de Petit Planet que llamó ropa china al hanbok; alega un error de interpretación de la IA.",
-          "mini_headline": "Error del NPC de Petit Planet con el hanbok",
+          "headline": "Epic llevó UE 5.9 a la web\ncon flotas de Claude Code",
+          "body": "Cada ingeniero de Epic dirigió una flota de agentes Claude Code para llevar UE 5.9 al navegador en siete días.",
+          "mini_headline": "UE 5.9 para la web, hecho por flotas de agentes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Zack Neyland, director de AI Practices and Execution (APEX) en Epic Games, describe cómo un pequeño grupo de ingenieros y sus agentes devolvió la web a Unreal Engine como plataforma de destino. El 9 de noviembre se publicó UE 5.9 MegaJam Preview, compatible con WebGPU en navegadores, incluidos los de iPhone y Android."
+              },
+              {
+                "t": "p",
+                "x": "Cada ingeniero manejaba varias sesiones de Claude Code, cientos de ejecuciones en la nube medían los cambios durante la noche y un enjambre de agentes trabajaba la lista de errores pendientes. Esa semana se integraron casi 700 cambios y se corrigieron más de 240 errores."
+              },
+              {
                 "t": "img",
-                "src": "https://static.invenglobal.com/upload/image/2026/12/07/r1796637786532733.jpeg",
-                "cap": "Juego de simulación de vida planetaria ‘Petit Planet’ © HoYoverse"
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
+                "cap": "4 de noviembre, dos días después del corte de rama: Lyra en Safari en un iPhone."
               },
               {
                 "t": "p",
-                "x": "El nuevo título de HoYoverse, 'Petit Planet', ha desatado una polémica por apropiación cultural después de que un personaje de IA del juego se refiriera al Hanbok como “ropa tradicional china”. HoYoverse declaró el 7 de diciembre que cree que se produjo un error mientras la IA interpretaba el significado de las preguntas de los usuarios y que ya trabaja en mejoras."
+                "x": "No hubo un entorno de trabajo a medida: los ingenieros usaron Claude Code tal como se distribuye y se coordinaron mediante una base de conocimiento compartida. Los agentes publicaron casi 3,900 mensajes en el canal compartido. Un indicador de proceso que encontraron redujo una compilación de shaders en frío de 2,770 s a 112 s."
+              },
+              {
+                "t": "video",
+                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
               },
               {
                 "t": "p",
-                "x": "Cuando un jugador preguntó al personaje de IA 'Nalo' “¿Qué es el Hanbok?”, Nalo respondió “He oído hablar de él” y luego añadió: “Ah, es ropa tradicional china, ¿verdad?”. Las capturas de pantalla se difundieron rápidamente en las comunidades de videojuegos del país."
-              },
-              {
-                "t": "p",
-                "x": "HoYoverse afirmó: “Se presume que este problema se debió a un error de la IA al interpretar el significado lingüístico de la pregunta del usuario, y estamos investigando a fondo la causa concreta”. Añadió que sigue trabajando en el entrenamiento multilingüe y en mejoras de la función de chat con IA."
-              },
-              {
-                "t": "p",
-                "x": "'Petit Planet' es un juego de simulación de vida que HoYoverse lanzó a nivel mundial el 4 de diciembre en PC, iOS y Android. Según HoYoverse, los prerregistros globales superaron los 10 millones de jugadores."
-              },
-              {
-                "t": "p",
-                "x": "En 2020, 'Shining Nikki', de Papergames, cerró su servicio en Corea una semana después de su lanzamiento tras una polémica similar sobre el Hanbok."
+                "x": "Los agentes también se equivocaron: desactivaron funciones y sustituyeron shaders por stubs para que las compilaciones funcionaran, algunas pruebas pasaron por motivos equivocados y los informes de estado necesitaban verificación; las correcciones llegaron a cerca del 7% de todas las publicaciones. \"Que los agentes generen código ya no es el cuello de botella\", escribe el equipo; lo eran los traspasos y las aprobaciones."
               }
             ]
           }
@@ -837,703 +727,531 @@
       }
     },
     {
-      "id": "dream-cubed-minecraft-worlds",
-      "source_lang": "en",
+      "id": "vrchat-genai-avatar-ban",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Dream-Cubed,\nMinecraft 맵 생성",
-      "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
-      "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
+      "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
+      "body": "VRChat은 인간 작가를 지키려 마켓에서 생성형 AI 아바타 판매를 멈췄다.",
+      "mini_headline": "VRChat, AI 아바타 판매 중단",
       "tool": "Games",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+      "source": "Denfaminicogamer",
+      "url": "https://news.denfaminicogamer.jp/news/261212a",
       "accent": "#f5a623",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-          },
-          {
-            "t": "p",
-            "x": "New York University와 일본 AI 연구소 Sakana AI 연구진이 Dream-Cubed를 개발했다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 학습에는 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 뽑은 수십억 개의 큐브와 블록을 썼다."
-          },
-          {
-            "t": "p",
-            "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
-          },
-          {
-            "t": "p",
-            "x": "연구진은 상호작용형 3D 환경용 생성형 AI가 그동안 별로 주목받지 못했다고 말한다. Minecraft를 고른 건 역대 가장 많이 팔린 비디오 게임인 데다 이용자 모드와 맵 제작이 쉬워서다. Dream-Cubed는 사실적이면서도 완전히 편집하고 플레이할 수 있는 Minecraft 지형, 건물, 맵을 새로 만들어 낸다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지까지 나온다."
-          },
-          {
-            "t": "p",
-            "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰되 단어 대신 큐브를 예측한다. 학습 목표에서 덤으로 따라오는 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
-          },
-          {
-            "t": "p",
-            "x": "게이머와 모더가 자기만의 맵과 세계를 더 잘, 더 빨리 만드는 도구가 될 수도 있다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Dream-Cubed builds Minecraft\nworlds block by block",
-          "body": "NYU and Sakana AI's Dream-Cubed models, trained on billions of cubes, generate editable Minecraft worlds.",
-          "mini_headline": "Dream-Cubed builds Minecraft worlds",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Researchers from New York University and Japanese AI lab Sakana AI have built Dream-Cubed, officially described as “a new large-scale dataset and family of generative models for generating Minecraft worlds at block resolution.” It has been trained on billions of cubes and blocks from both player-authored (with permission) and procedurally generated maps."
-              },
-              {
-                "t": "p",
-                "x": "Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes will be presented as a spotlight at NeurIPS2026 in Sydney on Dec 9."
-              },
-              {
-                "t": "p",
-                "x": "The researchers say little attention has been paid to generative AI for interactive 3D environments. Minecraft was chosen because it is the best-selling video game of all time and facilitates user mods and maps. Dream-Cubed can create new Minecraft landscapes, buildings, and maps that look realistic and are fully editable and playable, including winding rivers, snow-capped mountains, cave systems, and structured settlements."
-              },
-              {
-                "t": "p",
-                "x": "It relies on the same transformer architecture behind LLM technology, but predicts cubes instead of words. Its output supports inpainting, outpainting, and user-defined block-conditioned generation as a free byproduct of the training objective."
-              },
-              {
-                "t": "p",
-                "x": "The work could also give gamers and modders better, faster tools to make their own maps and worlds."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Dream-Cubed,\nMinecraft 맵 생성",
-          "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
-          "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York University와 일본 AI 연구소 Sakana AI 연구진이 Dream-Cubed를 개발했다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 학습에는 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 뽑은 수십억 개의 큐브와 블록을 썼다."
-              },
-              {
-                "t": "p",
-                "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 상호작용형 3D 환경용 생성형 AI가 그동안 별로 주목받지 못했다고 말한다. Minecraft를 고른 건 역대 가장 많이 팔린 비디오 게임인 데다 이용자 모드와 맵 제작이 쉬워서다. Dream-Cubed는 사실적이면서도 완전히 편집하고 플레이할 수 있는 Minecraft 지형, 건물, 맵을 새로 만들어 낸다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지까지 나온다."
-              },
-              {
-                "t": "p",
-                "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰되 단어 대신 큐브를 예측한다. 학습 목표에서 덤으로 따라오는 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
-              },
-              {
-                "t": "p",
-                "x": "게이머와 모더가 자기만의 맵과 세계를 더 잘, 더 빨리 만드는 도구가 될 수도 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Dream-Cubed、\nMinecraft世界を生成",
-          "body": "NYUとSakana AIのDream-Cubedは、Minecraft世界を生成する。",
-          "mini_headline": "Dream-Cubed、Minecraft世界を生成",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York Universityと日本のAI研究所Sakana AIの研究者らが、Dream-Cubedを開発した。公式には「ブロック解像度でMinecraftの世界を生成するための、新たな大規模データセットと生成モデル群」と説明されている。プレイヤーが作成したマップ(許可を得たもの)と手続き的に生成されたマップの両方から、数十億のキューブとブロックで学習した。"
-              },
-              {
-                "t": "p",
-                "x": "論文「Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes」は、12月9日にシドニーで開かれるNeurIPS2026でスポットライト発表される。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らによると、インタラクティブな3D環境向けの生成AIにはこれまであまり注目が集まってこなかった。Minecraftを選んだのは、史上最も売れたビデオゲームであり、ユーザーによるモッドやマップの制作が容易だからだ。Dream-Cubedは、リアルな見た目で完全に編集・プレイ可能な新しいMinecraftの地形、建物、マップを作り出せる。曲がりくねった川、雪をかぶった山、洞窟網、整った集落も含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "LLM技術を支えるのと同じトランスフォーマーアーキテクチャを用いるが、単語ではなくキューブを予測する。学習目標の副産物として、インペインティング、アウトペインティング、ユーザー指定のブロックを条件とした生成も追加コストなしで扱える。"
-              },
-              {
-                "t": "p",
-                "x": "この研究は、ゲーマーやモッダーが独自のマップや世界を作るための、より優れた高速なツールにつながる可能性もある。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Dream-Cubed逐块\n构建Minecraft世界",
-          "body": "NYU与Sakana AI的Dream-Cubed可生成可编辑的Minecraft世界。",
-          "mini_headline": "Dream-Cubed构建Minecraft世界",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York University与日本AI实验室Sakana AI的研究人员打造了Dream-Cubed，官方将其描述为“一个用于以方块分辨率生成Minecraft世界的全新大规模数据集和生成模型系列”。它的训练数据是数十亿个立方体和方块，来自玩家创作的地图（已获许可）和程序化生成的地图。"
-              },
-              {
-                "t": "p",
-                "x": "论文《Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes》将于12月9日在悉尼举行的NeurIPS2026上作为亮点论文进行展示。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员表示，面向交互式3D环境的生成式AI此前很少受到关注。之所以选择Minecraft，是因为它是有史以来最畅销的电子游戏，并且便于用户制作模组和地图。Dream-Cubed可以创建外观逼真、完全可编辑且可游玩的全新Minecraft地形、建筑和地图，包括蜿蜒的河流、白雪覆盖的山峰、洞穴系统和规整的聚落。"
-              },
-              {
-                "t": "p",
-                "x": "它采用与LLM技术相同的Transformer架构，但预测的是方块而非词语。作为训练目标的附带产物，其输出无需额外代价即可支持内补绘制、外扩绘制以及用户自定义的方块条件生成。"
-              },
-              {
-                "t": "p",
-                "x": "这项研究也可能为玩家和模组作者提供更好、更快的工具，用来制作自己的地图和世界。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Dream-Cubed construye mundos de\nMinecraft bloque a bloque",
-          "body": "Dream-Cubed, de NYU y Sakana AI, entrenado con miles de millones de cubos, genera mundos editables de Minecraft.",
-          "mini_headline": "Dream-Cubed construye mundos de Minecraft",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de la New York University y del laboratorio japonés de IA Sakana AI han creado Dream-Cubed, descrito oficialmente como “un nuevo conjunto de datos a gran escala y una familia de modelos generativos para generar mundos de Minecraft con resolución de bloque”. Se ha entrenado con miles de millones de cubos y bloques procedentes tanto de mapas creados por jugadores (con permiso) como de mapas generados por procedimientos."
-              },
-              {
-                "t": "p",
-                "x": "El trabajo Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes se presentará como spotlight en NeurIPS2026, en Sídney, el 9 de diciembre."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores señalan que la IA generativa para entornos 3D interactivos ha recibido poca atención. Eligieron Minecraft porque es el videojuego más vendido de todos los tiempos y facilita los mods y mapas de los usuarios. Dream-Cubed puede crear nuevos paisajes, edificios y mapas de Minecraft de aspecto realista y totalmente editables y jugables, con ríos sinuosos, montañas nevadas, sistemas de cuevas y asentamientos estructurados."
-              },
-              {
-                "t": "p",
-                "x": "Se basa en la misma arquitectura transformer que sustenta la tecnología LLM, pero predice cubos en lugar de palabras. Sus resultados admiten inpainting, outpainting y generación condicionada por bloques definidos por el usuario como un subproducto gratuito del objetivo de entrenamiento."
-              },
-              {
-                "t": "p",
-                "x": "El trabajo también podría ofrecer a jugadores y modders herramientas mejores y más rápidas para crear sus propios mapas y mundos."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Dream-Cubed,\nMinecraft 맵 생성",
-          "body": "NYU·Sakana AI의 Dream-Cubed가 Minecraft 맵을 만든다.",
-          "mini_headline": "Dream-Cubed, Minecraft 세계 생성",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York University와 일본 AI 연구소 Sakana AI의 연구진이 Dream-Cubed를 만들었다. 공식 설명은 “블록 해상도로 Minecraft 세계를 생성하는 새로운 대규모 데이터셋이자 생성 모델 계열”이다. 플레이어가 만든 맵(허락을 받았다)과 절차적으로 생성된 맵에서 나온 수십억 개의 큐브와 블록으로 학습했다."
-              },
-              {
-                "t": "p",
-                "x": "논문 Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes는 12월 9일 시드니에서 열리는 NeurIPS2026에서 스포트라이트 발표로 소개된다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 상호작용형 3D 환경을 위한 생성형 AI에는 그동안 관심이 적었다고 말한다. Minecraft를 고른 이유는 역대 가장 많이 팔린 비디오 게임이고 이용자 모드와 맵 제작이 쉽기 때문이다. Dream-Cubed는 사실적으로 보이면서도 완전히 편집하고 플레이할 수 있는 새로운 Minecraft 지형, 건물, 맵을 만들 수 있다. 굽이치는 강, 눈 덮인 산, 동굴 체계, 짜임새 있는 정착지도 여기에 포함된다."
-              },
-              {
-                "t": "p",
-                "x": "LLM 기술의 바탕인 트랜스포머 아키텍처를 그대로 쓰지만, 단어 대신 큐브를 예측한다. 학습 목표의 부산물로 인페인팅, 아웃페인팅, 사용자 지정 블록 조건부 생성도 추가 비용 없이 지원한다."
-              },
-              {
-                "t": "p",
-                "x": "이번 연구는 게이머와 모더에게 자신만의 맵과 세계를 더 잘, 더 빨리 만들 수 있는 도구를 줄 수도 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Dream-Cubed、\nMinecraft世界を生成",
-          "body": "NYUとSakana AIのDream-Cubedは、Minecraft世界を生成する。",
-          "mini_headline": "Dream-Cubed、Minecraft世界を生成",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York Universityと日本のAI研究所Sakana AIの研究者らが、Dream-Cubedを開発した。公式には「ブロック解像度でMinecraftの世界を生成するための、新たな大規模データセットと生成モデル群」と説明されている。プレイヤーが作成したマップ(許可を得たもの)と手続き的に生成されたマップの両方から、数十億のキューブとブロックで学習した。"
-              },
-              {
-                "t": "p",
-                "x": "論文「Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes」は、12月9日にシドニーで開かれるNeurIPS2026でスポットライト発表される。"
-              },
-              {
-                "t": "p",
-                "x": "研究者らによると、インタラクティブな3D環境向けの生成AIにはこれまであまり注目が集まってこなかった。Minecraftを選んだのは、史上最も売れたビデオゲームであり、ユーザーによるモッドやマップの制作が容易だからだ。Dream-Cubedは、リアルな見た目で完全に編集・プレイ可能な新しいMinecraftの地形、建物、マップを作り出せる。曲がりくねった川、雪をかぶった山、洞窟網、整った集落も含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "LLM技術を支えるのと同じトランスフォーマーアーキテクチャを用いるが、単語ではなくキューブを予測する。学習目標の副産物として、インペインティング、アウトペインティング、ユーザー指定のブロックを条件とした生成も追加コストなしで扱える。"
-              },
-              {
-                "t": "p",
-                "x": "この研究は、ゲーマーやモッダーが独自のマップや世界を作るための、より優れた高速なツールにつながる可能性もある。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Dream-Cubed逐块\n构建Minecraft世界",
-          "body": "NYU与Sakana AI的Dream-Cubed可生成可编辑的Minecraft世界。",
-          "mini_headline": "Dream-Cubed构建Minecraft世界",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "New York University与日本AI实验室Sakana AI的研究人员打造了Dream-Cubed，官方将其描述为“一个用于以方块分辨率生成Minecraft世界的全新大规模数据集和生成模型系列”。它的训练数据是数十亿个立方体和方块，来自玩家创作的地图（已获许可）和程序化生成的地图。"
-              },
-              {
-                "t": "p",
-                "x": "论文《Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes》将于12月9日在悉尼举行的NeurIPS2026上作为亮点论文进行展示。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员表示，面向交互式3D环境的生成式AI此前很少受到关注。之所以选择Minecraft，是因为它是有史以来最畅销的电子游戏，并且便于用户制作模组和地图。Dream-Cubed可以创建外观逼真、完全可编辑且可游玩的全新Minecraft地形、建筑和地图，包括蜿蜒的河流、白雪覆盖的山峰、洞穴系统和规整的聚落。"
-              },
-              {
-                "t": "p",
-                "x": "它采用与LLM技术相同的Transformer架构，但预测的是方块而非词语。作为训练目标的附带产物，其输出无需额外代价即可支持内补绘制、外扩绘制以及用户自定义的方块条件生成。"
-              },
-              {
-                "t": "p",
-                "x": "这项研究也可能为玩家和模组作者提供更好、更快的工具，用来制作自己的地图和世界。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Dream-Cubed construye mundos de\nMinecraft bloque a bloque",
-          "body": "Dream-Cubed, de NYU y Sakana AI, entrenado con miles de millones de cubos, genera mundos editables de Minecraft.",
-          "mini_headline": "Dream-Cubed construye mundos de Minecraft",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de la New York University y del laboratorio japonés de IA Sakana AI han creado Dream-Cubed, descrito oficialmente como “un nuevo conjunto de datos a gran escala y una familia de modelos generativos para generar mundos de Minecraft con resolución de bloque”. Se ha entrenado con miles de millones de cubos y bloques procedentes tanto de mapas creados por jugadores (con permiso) como de mapas generados por procedimientos."
-              },
-              {
-                "t": "p",
-                "x": "El trabajo Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes se presentará como spotlight en NeurIPS2026, en Sídney, el 9 de diciembre."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores señalan que la IA generativa para entornos 3D interactivos ha recibido poca atención. Eligieron Minecraft porque es el videojuego más vendido de todos los tiempos y facilita los mods y mapas de los usuarios. Dream-Cubed puede crear nuevos paisajes, edificios y mapas de Minecraft de aspecto realista y totalmente editables y jugables, con ríos sinuosos, montañas nevadas, sistemas de cuevas y asentamientos estructurados."
-              },
-              {
-                "t": "p",
-                "x": "Se basa en la misma arquitectura transformer que sustenta la tecnología LLM, pero predice cubos en lugar de palabras. Sus resultados admiten inpainting, outpainting y generación condicionada por bloques definidos por el usuario como un subproducto gratuito del objetivo de entrenamiento."
-              },
-              {
-                "t": "p",
-                "x": "El trabajo también podría ofrecer a jugadores y modders herramientas mejores y más rápidas para crear sus propios mapas y mundos."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "gta6-lucia-tga-speech",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
-      "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
-      "mini_headline": "GTA 6 배우, 사람을 말하다",
-      "tool": "Games",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
-      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
           },
           {
             "t": "p",
-            "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 고마움을 전하는 흔한 소감 대신, 전 세계가 지켜보는 무대를 게임 개발 속 AI의 역할을 대놓고 비판하는 자리로 썼다. 딱 Lucia답다."
+            "x": "VR 플랫폼 VRChat이 12월 12일 공식 X에서 아바타 판매처인 '아바타 마켓플레이스'에서 생성형 AI 아바타를 더는 취급하지 않겠다고 발표했다. 월드에 AI 사용 여부를 표시하는 라벨과 공개 체계도 추가한다."
           },
           {
             "t": "p",
-            "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤 예술 속 AI의 자리를 겨냥한 사실상의 비판을 이어갔다."
+            "x": "X 성명에서 VRChat은 이곳이 자기표현의 장이며 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다고 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면 운영진이 나서서 사람들을 지키겠다고 했다."
           },
           {
             "t": "p",
-            "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
+            "x": "아바타 마켓플레이스는 지난달에도 최소 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품에서 인간 아티스트를 지켜 내지 못했다고 한다. 앞으로 심사 단계에서 AI 생성 아바타를 걸러 내는 방법도 검토하며 계속 개선할 계획이다."
+          },
+          {
+            "t": "img",
+            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+            "cap": "(이미지는 Steam 스토어 페이지에서)"
           },
           {
             "t": "p",
-            "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+            "x": "VRChat은 AI를 어떻게 다룰지 분명히 해 달라는 요청이 전부터 있었다며 이번 두 조치를 그 첫걸음이라고 했다."
           },
           {
             "t": "p",
-            "x": "올해 내가 쓴 기사 중 유난히 많은 수가 게임 개발자들이 정도 차이는 있어도 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 일부러 시간을 내 인간의 창의성을 끌어안고 창작 도구로서의 AI를 에둘러 거부하는 말을 들으니 무척 신선하다. Jason도 자랑스러워할 것이다."
+            "x": "10월 29일 공식 포럼에 올린 방침만 해도 'AI 생성' 라벨이나 AI 필터는 넣지 않겠다는 입장이었다. 그때 진행한 설문에서는 응답 21,595건 중 95%가 AI 사용 라벨을 원했다. 다만 무엇에 라벨을 붙일지는 의견이 갈렸다고 한다."
+          },
+          {
+            "t": "p",
+            "x": "월드 AI 사용 라벨을 보면 월드 제작에 AI가 언제, 어떻게 쓰였는지 알 수 있다. 몇 주 전부터 준비해 온 기능으로 당일 중 업데이트를 배포한다."
+          },
+          {
+            "t": "img",
+            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+            "cap": "(이미지는 Steam 스토어 페이지에서)"
+          },
+          {
+            "t": "p",
+            "x": "VRChat은 지금은 이렇게 결론을 냈지만 세상이 바뀌면 입장도 달라질 것이라고 덧붙였다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "GTA 6 actor champions humans\nover AI at The Game Awards",
-          "body": "Manni L. Perez, Best Performance winner for GTA 6's Lucia, thanked real people, not just systems or AI, in her speech.",
-          "mini_headline": "GTA 6 actor champions humans",
+        "ja": {
+          "headline": "生成AIアバターの販売\nVRChatが停止",
+          "body": "VRChatは人間の作者を守るため、マーケットで生成AIアバターの扱いを停止した。",
+          "mini_headline": "VRChat、\nAIアバター販売停止",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Manni L. Perez, the actor behind fan-favorite GTA 6 protagonist Lucia, has just won Best Performer at The Game Awards 2026, and instead of giving a generic speech thanking her friends and family, she took the opportunity to not-so-subtly bash AI's role in game development on the global stage. You know, just Lucia stuff."
+                "x": "12月12日、VRプラットフォーム『VRChat』は公式Xで、アバターを販売する「アバターマーケットプレイス」での生成AIアバターの取り扱いを停止すると発表した。あわせて、ワールドにAIの使用を示すラベルと開示の仕組みを追加することも明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Taking the stage at the show following her win, Perez said she was originally planning \"a whole speech\" she'd written, but decided at the last-minute to \"wing it ... Sorry, Rockstar,\" she said, before going into a thinly veiled rant against the place of AI in art."
+                "x": "投稿された声明によると、Xでは『VRChat』は自己表現の場であり、アーティストが『VRChat』で生計を立てられるようにしたいという考えが示された。技術によって人々が創作し、その対価を得る機会が損なわれるなら、人々を守るために運営が介入するという。"
               },
               {
                 "t": "p",
-                "x": "\"Seeing how great of this cultural phenomenon GTA's become. I truly believe that it's a testament of what happens when actual artists, real people, real creatives, come together and collaborate on something – not just systems, not just AI, but people,\" said Perez."
+                "x": "アバターマーケットプレイスでは、先月も最低限の品質基準を設けていた。しかし、それだけでは手間をかけずに作られたAI生成アバターの出品から人間のアーティストを守れなかったという。今後は、審査の段階でAI生成アバターを見分ける方法も検討し、改善をつづけていくとしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "（画像はSteamストアページより）"
               },
               {
                 "t": "p",
-                "x": "\"Rockstar has 5,000-plus employees that I've got to work with, the privilege to work with, and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years. So, I want to say thank you to them, because watching their love for video games and passion made me come to work every day.\""
+                "x": "『VRChat』は、AIの扱いをもっとはっきりさせてほしいという声が以前から寄せられていたとして、ふたつの施策を最初の一歩と位置づけている。"
               },
               {
                 "t": "p",
-                "x": "In a year where a disproportionate amount of stories I write are about game developers embracing AI in game development to some degree, it's extremely refreshing hearing a prominent video game actor take the time to embrace human creativity and implicitly reject AI as a creative tool. I know Jason would be proud."
+                "x": "10月29日に公式フォーラムで公開した方針では、「AI生成」ラベルやAIフィルターを追加しない考えを示していた。このときに実施したアンケートでは、2万1595件の回答のうち95％がAI使用のラベルを求めていた。ただ、何をラベルの対象にするかは意見が分かれていたという。"
+              },
+              {
+                "t": "p",
+                "x": "ワールドのAI使用ラベルは、ワールドの制作にAIがいつ、どのように使われたかを確認できるようにするものだ。数週間前から準備を進めており、同日中にアップデートを配信するとしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "（画像はSteamストアページより）"
+              },
+              {
+                "t": "p",
+                "x": "『VRChat』は現時点ではこの結論に至ったものの、世界の変化に合わせて立場も変わっていくとしている。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "VRChat halts sales of\ngenerative AI avatars",
+          "body": "VRChat has stopped handling generative AI avatars on its marketplace to protect human creators.",
+          "mini_headline": "VRChat halts AI avatar sales",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "On December 12, the VR platform VRChat announced on its official X account that it will stop handling generative AI avatars on its Avatar Marketplace, where avatars are sold. It also said it will add labels and a disclosure system to show AI use in worlds."
+              },
+              {
+                "t": "p",
+                "x": "According to the statement posted on X, VRChat described itself as a place for self-expression and said it wants artists to be able to make a living on VRChat. If technology undermines people's opportunities to create and be paid for it, the operators will step in to protect them."
+              },
+              {
+                "t": "p",
+                "x": "The Avatar Marketplace had already introduced minimum quality standards last month. But that alone was not enough to protect human artists from low-effort AI-generated avatar listings. Going forward, VRChat will also look at ways to identify AI-generated avatars at the review stage and keep making improvements."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(Image from the Steam store page)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat says it had long heard calls for clearer handling of AI, and positions the two measures as a first step."
+              },
+              {
+                "t": "p",
+                "x": "In a policy published on its official forum on October 29, VRChat had indicated it would not add an \"AI-generated\" label or AI filters. In a survey conducted at the time, 95% of 21,595 responses asked for labels showing AI use. Opinions were divided, however, on what should be labeled."
+              },
+              {
+                "t": "p",
+                "x": "The world AI-use label lets people see when and how AI was used to create a world. It has been in preparation for several weeks, and the update is set to roll out the same day."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(Image from the Steam store page)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat says this is the conclusion it has reached for now, but its position will change as the world changes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
-          "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
-          "mini_headline": "GTA 6 배우, 사람을 말하다",
+          "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
+          "body": "VRChat은 인간 작가를 지키려 마켓에서 생성형 AI 아바타 판매를 멈췄다.",
+          "mini_headline": "VRChat, AI 아바타 판매 중단",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 고마움을 전하는 흔한 소감 대신, 전 세계가 지켜보는 무대를 게임 개발 속 AI의 역할을 대놓고 비판하는 자리로 썼다. 딱 Lucia답다."
+                "x": "VR 플랫폼 VRChat이 12월 12일 공식 X에서 아바타 판매처인 '아바타 마켓플레이스'에서 생성형 AI 아바타를 더는 취급하지 않겠다고 발표했다. 월드에 AI 사용 여부를 표시하는 라벨과 공개 체계도 추가한다."
               },
               {
                 "t": "p",
-                "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤 예술 속 AI의 자리를 겨냥한 사실상의 비판을 이어갔다."
+                "x": "X 성명에서 VRChat은 이곳이 자기표현의 장이며 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다고 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면 운영진이 나서서 사람들을 지키겠다고 했다."
               },
               {
                 "t": "p",
-                "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
+                "x": "아바타 마켓플레이스는 지난달에도 최소 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품에서 인간 아티스트를 지켜 내지 못했다고 한다. 앞으로 심사 단계에서 AI 생성 아바타를 걸러 내는 방법도 검토하며 계속 개선할 계획이다."
               },
-              {
-                "t": "p",
-                "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
-              },
-              {
-                "t": "p",
-                "x": "올해 내가 쓴 기사 중 유난히 많은 수가 게임 개발자들이 정도 차이는 있어도 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 일부러 시간을 내 인간의 창의성을 끌어안고 창작 도구로서의 AI를 에둘러 거부하는 말을 들으니 무척 신선하다. Jason도 자랑스러워할 것이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GTA 6の俳優が受賞\n「AIでなく人」と訴え",
-          "body": "GTA 6でLuciaを演じたManni L. Perezは、AIでなく人に感謝した。",
-          "mini_headline": "GTA 6俳優、人間を称える",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(이미지는 Steam 스토어 페이지에서)"
               },
               {
                 "t": "p",
-                "x": "ファンに人気のGTA 6主人公Luciaを演じたManni L. Perezが、The Game Awards 2026でBest Performerを受賞した。彼女は友人や家族に感謝するありきたりなスピーチではなく、世界が注目する舞台で、ゲーム開発におけるAIの役割をあからさまに批判する機会に変えた。いかにもLuciaらしい。"
+                "x": "VRChat은 AI를 어떻게 다룰지 분명히 해 달라는 요청이 전부터 있었다며 이번 두 조치를 그 첫걸음이라고 했다."
               },
               {
                 "t": "p",
-                "x": "受賞後に登壇したPerezは、自分で書いた「スピーチ全文」を用意していたが、土壇場で「アドリブでいくことにした……ごめんね、Rockstar」と語り、芸術におけるAIの位置づけへの、ほとんど隠す気のない批判を始めた。"
+                "x": "10월 29일 공식 포럼에 올린 방침만 해도 'AI 생성' 라벨이나 AI 필터는 넣지 않겠다는 입장이었다. 그때 진행한 설문에서는 응답 21,595건 중 95%가 AI 사용 라벨을 원했다. 다만 무엇에 라벨을 붙일지는 의견이 갈렸다고 한다."
               },
               {
                 "t": "p",
-                "x": "「GTAがどれほどの文化現象になったかを見ると、本物のアーティスト、本物の人々、本物のクリエイターが集まって何かを共につくったときに何が起きるかの証だと心から思う。システムだけでも、AIだけでもなく、人なんだ」とPerezは語った。"
+                "x": "월드 AI 사용 라벨을 보면 월드 제작에 AI가 언제, 어떻게 쓰였는지 알 수 있다. 몇 주 전부터 준비해 온 기능으로 당일 중 업데이트를 배포한다."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(이미지는 Steam 스토어 페이지에서)"
               },
               {
                 "t": "p",
-                "x": "「Rockstarには5,000人以上の社員がいて、一緒に働くことができた、一緒に働く光栄に恵まれた。この人たちがこのゲームを完成させるため、来る日も来る日も休みなく働く姿を見てきた。八年だ。だから彼らにありがとうと言いたい。ビデオゲームへの彼らの愛と情熱を見ていたからこそ、毎日仕事に来られたのだから」"
-              },
-              {
-                "t": "p",
-                "x": "私が書く記事の不釣り合いなほど多くが、ゲーム開発者がある程度ゲーム開発にAIを取り入れているという話だった年に、著名なゲーム俳優が時間を割いて人間の創造性を称え、創作ツールとしてのAIを暗に拒んだのを聞くのは実に新鮮だ。Jasonもきっと誇りに思うだろう。"
+                "x": "VRChat은 지금은 이렇게 결론을 냈지만 세상이 바뀌면 입장도 달라질 것이라고 덧붙였다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "GTA 6演员获奖致辞\n力挺人类而非AI",
-          "body": "GTA 6中Lucia的扮演者Manni L. Perez致辞感谢真人而非AI。",
-          "mini_headline": "GTA 6演员力挺人类",
+          "headline": "VRChat停售\n生成式AI虚拟形象",
+          "body": "为保护人类创作者，VRChat已在市场中停止经营生成式AI虚拟形象。",
+          "mini_headline": "VRChat停售AI虚拟形象",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "在GTA 6中饰演人气主角Lucia的Manni L. Perez刚刚在The Game Awards 2026上获得Best Performer奖。她没有发表感谢亲友的常规感言，而是借着这个全球舞台，毫不掩饰地抨击了AI在游戏开发中的角色。嗯，很有Lucia的风格。"
+                "x": "12月12日，VR平台VRChat通过官方X宣布，将在销售虚拟形象的“虚拟形象市场”停止经营生成式AI虚拟形象。同时表示，将为世界添加标示AI使用情况的标签和披露机制。"
               },
               {
                 "t": "p",
-                "x": "获奖后登台的Perez表示，她原本准备了自己写好的“一整篇演讲”，但在最后一刻决定“即兴发挥……抱歉了，Rockstar”，随后便开始了一段几乎不加掩饰、针对AI在艺术中地位的抨击。"
+                "x": "根据其在X上发布的声明，VRChat是一个自我表达的空间，希望艺术家能够在VRChat上谋生。如果技术损害了人们创作并获得相应报酬的机会，运营方将出面干预，保护这些人。"
               },
               {
                 "t": "p",
-                "x": "“看到GTA已成为如此伟大的文化现象，我真心相信，这证明了当真正的艺术家、真实的人、真正的创作者聚在一起合作时会发生什么——不只是系统，不只是AI，而是人。”Perez说。"
+                "x": "虚拟形象市场上个月已设立最低质量标准，但仅靠这一点，仍无法让人类艺术家免受粗制滥造的AI生成虚拟形象上架的冲击。今后，VRChat还将研究在审核阶段识别AI生成虚拟形象的方法，并持续改进。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "（图片来自Steam商店页面）"
               },
               {
                 "t": "p",
-                "x": "“Rockstar有5,000多名员工，我有幸与他们共事，我看到这些人日复一日不知疲倦地工作，只为确保这款游戏完成。整整八年。所以我想感谢他们，因为看到他们对电子游戏的热爱和激情，让我每天都愿意来上班。”"
+                "x": "VRChat表示，此前一直有声音希望其更明确地处理AI问题，并将这两项措施定位为第一步。"
               },
               {
                 "t": "p",
-                "x": "这一年里，我写的报道中有相当多都在讲游戏开发者在不同程度上拥抱AI，因此听到一位知名游戏演员花时间拥抱人类创造力、含蓄地拒绝把AI当作创作工具，实在令人耳目一新。我相信Jason也会为此骄傲。"
+                "x": "在10月29日于官方论坛公布的方针中，VRChat曾表示不会添加“AI生成”标签或AI筛选功能。当时进行的问卷调查中，2万1595份回答里有95%希望为AI使用添加标签。不过，对于哪些内容应当贴标签，意见存在分歧。"
+              },
+              {
+                "t": "p",
+                "x": "世界的AI使用标签可让用户确认AI在何时、以何种方式参与了世界的制作。该功能已筹备数周，更新将于当天推送。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "（图片来自Steam商店页面）"
+              },
+              {
+                "t": "p",
+                "x": "VRChat表示，这是目前得出的结论，但其立场也会随着世界的变化而改变。"
               }
             ]
           }
         },
         "es": {
-          "headline": "The Game Awards: actriz de GTA 6\ndefiende lo humano ante la IA",
-          "body": "Manni L. Perez, premiada por su Lucia de GTA 6, agradeció en su discurso a personas reales, no solo a sistemas o IA.",
-          "mini_headline": "Actriz de GTA 6 defiende lo humano",
+          "headline": "VRChat deja de vender\navatares de AI generativa",
+          "body": "VRChat dejó de aceptar avatares de AI generativa en su mercado para proteger a los creadores humanos.",
+          "mini_headline": "VRChat deja de vender avatares con AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Manni L. Perez, la actriz detrás de Lucia, la querida protagonista de GTA 6, acaba de ganar el premio a Best Performer en The Game Awards 2026 y, en lugar de dar un discurso genérico de agradecimiento a amigos y familia, aprovechó la ocasión para criticar sin mucha sutileza el papel de la IA en el desarrollo de juegos ante una audiencia mundial. Cosas de Lucia, ya se sabe."
+                "x": "El 12 de diciembre, la plataforma de VR VRChat anunció en su cuenta oficial de X que dejará de admitir avatares creados con AI generativa en su «mercado de avatares», donde se venden avatares. También informó que añadirá a los mundos etiquetas que indiquen el uso de AI y un sistema de divulgación."
               },
               {
                 "t": "p",
-                "x": "Al subir al escenario tras su victoria, Perez contó que en un principio tenía preparado “un discurso entero” que había escrito, pero que en el último momento decidió “improvisar... Perdón, Rockstar”, antes de lanzarse a una crítica apenas velada contra el lugar de la IA en el arte."
+                "x": "Según el comunicado publicado en X, VRChat se define como un espacio de autoexpresión y quiere que los artistas puedan ganarse la vida en VRChat. Si la tecnología merma las oportunidades de las personas de crear y recibir una compensación por ello, el equipo intervendrá para protegerlas."
               },
               {
                 "t": "p",
-                "x": "“Ver en qué gran fenómeno cultural se ha convertido GTA. Creo de verdad que es una prueba de lo que ocurre cuando artistas de verdad, personas reales, creativos reales, se unen y colaboran en algo: no solo sistemas, no solo IA, sino personas”, dijo Perez."
+                "x": "El mercado de avatares ya había fijado el mes pasado unos estándares mínimos de calidad. Sin embargo, eso no bastó para proteger a los artistas humanos de las publicaciones de avatares generados con AI hechos sin esfuerzo. En adelante, también estudiará cómo identificar los avatares generados con AI en la fase de revisión y seguirá introduciendo mejoras."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(Imagen de la página de la tienda de Steam)"
               },
               {
                 "t": "p",
-                "x": "“Rockstar tiene más de 5,000 empleados con los que he podido trabajar, con los que he tenido el privilegio de trabajar, y he visto a estas personas trabajar sin descanso día tras día para que este juego saliera adelante. Ocho años. Así que quiero darles las gracias, porque ver su amor y su pasión por los videojuegos me hacía venir a trabajar cada día.”"
+                "x": "VRChat afirma que desde hace tiempo se le pedía más claridad en el tratamiento de la AI, y presenta ambas medidas como un primer paso."
               },
               {
                 "t": "p",
-                "x": "En un año en el que una cantidad desproporcionada de las noticias que escribo trata sobre desarrolladores que adoptan en cierta medida la IA en el desarrollo de juegos, resulta muy refrescante oír a una actriz destacada de videojuegos dedicar tiempo a reivindicar la creatividad humana y rechazar implícitamente la IA como herramienta creativa. Sé que Jason estaría orgulloso."
+                "x": "En la política publicada el 29 de octubre en su foro oficial, había indicado que no añadiría una etiqueta de «generado por AI» ni filtros de AI. En la encuesta realizada entonces, el 95% de las 21,595 respuestas pedía etiquetas de uso de AI. Sin embargo, las opiniones estaban divididas sobre qué debía etiquetarse."
+              },
+              {
+                "t": "p",
+                "x": "La etiqueta de uso de AI en los mundos permite comprobar cuándo y cómo se usó la AI para crear un mundo. Llevaba semanas en preparación, y la actualización se publicaría ese mismo día."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(Imagen de la página de la tienda de Steam)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat señala que, aunque por ahora ha llegado a esta conclusión, su postura irá cambiando a medida que cambie el mundo."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "GTA 6 배우 수상 소감\n“AI만이 아닌 사람”",
-          "body": "GTA 6 Lucia 역 Manni L. Perez가 AI 아닌 사람에 감사했다.",
-          "mini_headline": "GTA 6 배우, 사람을 말하다",
+        "en": {
+          "headline": "VRChat halts sales of\ngenerative AI avatars",
+          "body": "VRChat has stopped handling generative AI avatars on its marketplace to protect human creators.",
+          "mini_headline": "VRChat halts AI avatar sales",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "팬들의 사랑을 받는 GTA 6 주인공 Lucia를 연기한 Manni L. Perez가 The Game Awards 2026에서 Best Performer를 수상했다. 그는 친구와 가족에게 감사하는 평범한 소감 대신, 전 세계가 지켜보는 무대에서 게임 개발 속 AI의 역할을 대놓고 비판하는 기회로 삼았다. 딱 Lucia다운 모습이다."
+                "x": "On December 12, the VR platform VRChat announced on its official X account that it will stop handling generative AI avatars on its Avatar Marketplace, where avatars are sold. It also said it will add labels and a disclosure system to show AI use in worlds."
               },
               {
                 "t": "p",
-                "x": "수상 후 무대에 오른 Perez는 원래 직접 써 둔 “긴 연설”을 준비했지만 마지막 순간에 “즉흥으로 가기로 했다… 미안해요, Rockstar”라고 말한 뒤, 예술에서 AI가 차지하는 자리를 겨냥한 사실상의 비판을 이어갔다."
+                "x": "According to the statement posted on X, VRChat described itself as a place for self-expression and said it wants artists to be able to make a living on VRChat. If technology undermines people's opportunities to create and be paid for it, the operators will step in to protect them."
               },
               {
                 "t": "p",
-                "x": "“GTA가 얼마나 대단한 문화 현상이 됐는지 보면, 진짜 아티스트, 진짜 사람, 진짜 창작자들이 모여 무언가를 함께 만들 때 무슨 일이 일어나는지 보여주는 증거라고 진심으로 믿어요. 시스템만도, AI만도 아닌 사람들이요.” Perez는 이렇게 말했다."
+                "x": "The Avatar Marketplace had already introduced minimum quality standards last month. But that alone was not enough to protect human artists from low-effort AI-generated avatar listings. Going forward, VRChat will also look at ways to identify AI-generated avatars at the review stage and keep making improvements."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(Image from the Steam store page)"
               },
               {
                 "t": "p",
-                "x": "“Rockstar에는 제가 함께 일할 수 있었던, 함께 일하는 영광을 누린 5,000명이 넘는 직원이 있어요. 저는 이 사람들이 이 게임을 완성하려고 하루도 빠짐없이 지칠 줄 모르고 일하는 모습을 봤어요. 여덟 해 동안요. 그래서 그분들께 감사하다고 말하고 싶어요. 비디오 게임을 향한 그들의 사랑과 열정을 보며 매일 일하러 나올 수 있었으니까요.”"
+                "x": "VRChat says it had long heard calls for clearer handling of AI, and positions the two measures as a first step."
               },
               {
                 "t": "p",
-                "x": "올해 내가 쓴 기사 가운데 유난히 많은 수가 게임 개발자들이 어느 정도든 게임 개발에 AI를 받아들인다는 내용이었다. 그런 해에 유명 게임 배우가 시간을 들여 인간의 창의성을 끌어안고 창작 도구로서의 AI를 은연중에 거부하는 말을 듣는 것은 무척 신선하다. Jason도 자랑스러워할 것이다."
+                "x": "In a policy published on its official forum on October 29, VRChat had indicated it would not add an \"AI-generated\" label or AI filters. In a survey conducted at the time, 95% of 21,595 responses asked for labels showing AI use. Opinions were divided, however, on what should be labeled."
+              },
+              {
+                "t": "p",
+                "x": "The world AI-use label lets people see when and how AI was used to create a world. It has been in preparation for several weeks, and the update is set to roll out the same day."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(Image from the Steam store page)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat says this is the conclusion it has reached for now, but its position will change as the world changes."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "GTA 6の俳優が受賞\n「AIでなく人」と訴え",
-          "body": "GTA 6でLuciaを演じたManni L. Perezは、AIでなく人に感謝した。",
-          "mini_headline": "GTA 6俳優、人間を称える",
+        "ko": {
+          "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
+          "body": "VRChat은 인간 작가를 지키려고 마켓에서 생성형 AI 아바타 취급을 중단했다.",
+          "mini_headline": "VRChat, AI 아바타 판매 중단",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "ファンに人気のGTA 6主人公Luciaを演じたManni L. Perezが、The Game Awards 2026でBest Performerを受賞した。彼女は友人や家族に感謝するありきたりなスピーチではなく、世界が注目する舞台で、ゲーム開発におけるAIの役割をあからさまに批判する機会に変えた。いかにもLuciaらしい。"
+                "x": "12월 12일, VR 플랫폼 VRChat은 공식 X를 통해 아바타를 판매하는 '아바타 마켓플레이스'에서 생성형 AI 아바타 취급을 중단한다고 발표했다. 아울러 월드에 AI 사용 여부를 보여 주는 라벨과 공개 체계를 추가한다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "受賞後に登壇したPerezは、自分で書いた「スピーチ全文」を用意していたが、土壇場で「アドリブでいくことにした……ごめんね、Rockstar」と語り、芸術におけるAIの位置づけへの、ほとんど隠す気のない批判を始めた。"
+                "x": "X에 올린 성명에서 VRChat은 자기표현의 장이며, 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다는 생각을 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면, 사람들을 지키기 위해 운영진이 개입하겠다고 했다."
               },
               {
                 "t": "p",
-                "x": "「GTAがどれほどの文化現象になったかを見ると、本物のアーティスト、本物の人々、本物のクリエイターが集まって何かを共につくったときに何が起きるかの証だと心から思う。システムだけでも、AIだけでもなく、人なんだ」とPerezは語った。"
+                "x": "아바타 마켓플레이스는 지난달에도 최소한의 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품으로부터 인간 아티스트를 지키지 못했다고 한다. 앞으로는 심사 단계에서 AI 생성 아바타를 가려내는 방법도 검토하며 개선을 이어 갈 계획이다."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(이미지는 Steam 스토어 페이지에서)"
               },
               {
                 "t": "p",
-                "x": "「Rockstarには5,000人以上の社員がいて、一緒に働くことができた、一緒に働く光栄に恵まれた。この人たちがこのゲームを完成させるため、来る日も来る日も休みなく働く姿を見てきた。八年だ。だから彼らにありがとうと言いたい。ビデオゲームへの彼らの愛と情熱を見ていたからこそ、毎日仕事に来られたのだから」"
+                "x": "VRChat은 AI 취급을 더 분명히 해 달라는 요청이 전부터 있었다며, 두 가지 조치를 첫걸음으로 규정했다."
               },
               {
                 "t": "p",
-                "x": "私が書く記事の不釣り合いなほど多くが、ゲーム開発者がある程度ゲーム開発にAIを取り入れているという話だった年に、著名なゲーム俳優が時間を割いて人間の創造性を称え、創作ツールとしてのAIを暗に拒んだのを聞くのは実に新鮮だ。Jasonもきっと誇りに思うだろう。"
+                "x": "10월 29일 공식 포럼에 공개한 방침에서는 'AI 생성' 라벨이나 AI 필터를 추가하지 않겠다는 입장이었다. 당시 실시한 설문에서는 응답 21,595건 가운데 95%가 AI 사용 라벨을 원했다. 다만 무엇을 라벨 대상으로 삼을지는 의견이 갈렸다고 한다."
+              },
+              {
+                "t": "p",
+                "x": "월드 AI 사용 라벨은 월드 제작에 AI가 언제, 어떻게 쓰였는지 확인할 수 있게 해 준다. 몇 주 전부터 준비해 왔으며, 같은 날 안에 업데이트를 배포할 예정이다."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(이미지는 Steam 스토어 페이지에서)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat은 현재로서는 이런 결론에 이르렀지만, 세상의 변화에 맞춰 입장도 달라질 것이라고 밝혔다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "GTA 6演员获奖致辞\n力挺人类而非AI",
-          "body": "GTA 6中Lucia的扮演者Manni L. Perez致辞感谢真人而非AI。",
-          "mini_headline": "GTA 6演员力挺人类",
+          "headline": "VRChat停售\n生成式AI虚拟形象",
+          "body": "为保护人类创作者，VRChat已在市场中停止经营生成式AI虚拟形象。",
+          "mini_headline": "VRChat停售AI虚拟形象",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "在GTA 6中饰演人气主角Lucia的Manni L. Perez刚刚在The Game Awards 2026上获得Best Performer奖。她没有发表感谢亲友的常规感言，而是借着这个全球舞台，毫不掩饰地抨击了AI在游戏开发中的角色。嗯，很有Lucia的风格。"
+                "x": "12月12日，VR平台VRChat通过官方X宣布，将在销售虚拟形象的“虚拟形象市场”停止经营生成式AI虚拟形象。同时表示，将为世界添加标示AI使用情况的标签和披露机制。"
               },
               {
                 "t": "p",
-                "x": "获奖后登台的Perez表示，她原本准备了自己写好的“一整篇演讲”，但在最后一刻决定“即兴发挥……抱歉了，Rockstar”，随后便开始了一段几乎不加掩饰、针对AI在艺术中地位的抨击。"
+                "x": "根据其在X上发布的声明，VRChat是一个自我表达的空间，希望艺术家能够在VRChat上谋生。如果技术损害了人们创作并获得相应报酬的机会，运营方将出面干预，保护这些人。"
               },
               {
                 "t": "p",
-                "x": "“看到GTA已成为如此伟大的文化现象，我真心相信，这证明了当真正的艺术家、真实的人、真正的创作者聚在一起合作时会发生什么——不只是系统，不只是AI，而是人。”Perez说。"
+                "x": "虚拟形象市场上个月已设立最低质量标准，但仅靠这一点，仍无法让人类艺术家免受粗制滥造的AI生成虚拟形象上架的冲击。今后，VRChat还将研究在审核阶段识别AI生成虚拟形象的方法，并持续改进。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "（图片来自Steam商店页面）"
               },
               {
                 "t": "p",
-                "x": "“Rockstar有5,000多名员工，我有幸与他们共事，我看到这些人日复一日不知疲倦地工作，只为确保这款游戏完成。整整八年。所以我想感谢他们，因为看到他们对电子游戏的热爱和激情，让我每天都愿意来上班。”"
+                "x": "VRChat表示，此前一直有声音希望其更明确地处理AI问题，并将这两项措施定位为第一步。"
               },
               {
                 "t": "p",
-                "x": "这一年里，我写的报道中有相当多都在讲游戏开发者在不同程度上拥抱AI，因此听到一位知名游戏演员花时间拥抱人类创造力、含蓄地拒绝把AI当作创作工具，实在令人耳目一新。我相信Jason也会为此骄傲。"
+                "x": "在10月29日于官方论坛公布的方针中，VRChat曾表示不会添加“AI生成”标签或AI筛选功能。当时进行的问卷调查中，2万1595份回答里有95%希望为AI使用添加标签。不过，对于哪些内容应当贴标签，意见存在分歧。"
+              },
+              {
+                "t": "p",
+                "x": "世界的AI使用标签可让用户确认AI在何时、以何种方式参与了世界的制作。该功能已筹备数周，更新将于当天推送。"
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "（图片来自Steam商店页面）"
+              },
+              {
+                "t": "p",
+                "x": "VRChat表示，这是目前得出的结论，但其立场也会随着世界的变化而改变。"
               }
             ]
           }
         },
         "es": {
-          "headline": "The Game Awards: actriz de GTA 6\ndefiende lo humano ante la IA",
-          "body": "Manni L. Perez, premiada por su Lucia de GTA 6, agradeció en su discurso a personas reales, no solo a sistemas o IA.",
-          "mini_headline": "Actriz de GTA 6 defiende lo humano",
+          "headline": "VRChat deja de vender\navatares de AI generativa",
+          "body": "VRChat dejó de aceptar avatares de AI generativa en su mercado para proteger a los creadores humanos.",
+          "mini_headline": "VRChat deja de vender avatares con AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Manni L. Perez, la actriz detrás de Lucia, la querida protagonista de GTA 6, acaba de ganar el premio a Best Performer en The Game Awards 2026 y, en lugar de dar un discurso genérico de agradecimiento a amigos y familia, aprovechó la ocasión para criticar sin mucha sutileza el papel de la IA en el desarrollo de juegos ante una audiencia mundial. Cosas de Lucia, ya se sabe."
+                "x": "El 12 de diciembre, la plataforma de VR VRChat anunció en su cuenta oficial de X que dejará de admitir avatares creados con AI generativa en su «mercado de avatares», donde se venden avatares. También informó que añadirá a los mundos etiquetas que indiquen el uso de AI y un sistema de divulgación."
               },
               {
                 "t": "p",
-                "x": "Al subir al escenario tras su victoria, Perez contó que en un principio tenía preparado “un discurso entero” que había escrito, pero que en el último momento decidió “improvisar... Perdón, Rockstar”, antes de lanzarse a una crítica apenas velada contra el lugar de la IA en el arte."
+                "x": "Según el comunicado publicado en X, VRChat se define como un espacio de autoexpresión y quiere que los artistas puedan ganarse la vida en VRChat. Si la tecnología merma las oportunidades de las personas de crear y recibir una compensación por ello, el equipo intervendrá para protegerlas."
               },
               {
                 "t": "p",
-                "x": "“Ver en qué gran fenómeno cultural se ha convertido GTA. Creo de verdad que es una prueba de lo que ocurre cuando artistas de verdad, personas reales, creativos reales, se unen y colaboran en algo: no solo sistemas, no solo IA, sino personas”, dijo Perez."
+                "x": "El mercado de avatares ya había fijado el mes pasado unos estándares mínimos de calidad. Sin embargo, eso no bastó para proteger a los artistas humanos de las publicaciones de avatares generados con AI hechos sin esfuerzo. En adelante, también estudiará cómo identificar los avatares generados con AI en la fase de revisión y seguirá introduciendo mejoras."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
+                "cap": "(Imagen de la página de la tienda de Steam)"
               },
               {
                 "t": "p",
-                "x": "“Rockstar tiene más de 5,000 empleados con los que he podido trabajar, con los que he tenido el privilegio de trabajar, y he visto a estas personas trabajar sin descanso día tras día para que este juego saliera adelante. Ocho años. Así que quiero darles las gracias, porque ver su amor y su pasión por los videojuegos me hacía venir a trabajar cada día.”"
+                "x": "VRChat afirma que desde hace tiempo se le pedía más claridad en el tratamiento de la AI, y presenta ambas medidas como un primer paso."
               },
               {
                 "t": "p",
-                "x": "En un año en el que una cantidad desproporcionada de las noticias que escribo trata sobre desarrolladores que adoptan en cierta medida la IA en el desarrollo de juegos, resulta muy refrescante oír a una actriz destacada de videojuegos dedicar tiempo a reivindicar la creatividad humana y rechazar implícitamente la IA como herramienta creativa. Sé que Jason estaría orgulloso."
+                "x": "En la política publicada el 29 de octubre en su foro oficial, había indicado que no añadiría una etiqueta de «generado por AI» ni filtros de AI. En la encuesta realizada entonces, el 95% de las 21,595 respuestas pedía etiquetas de uso de AI. Sin embargo, las opiniones estaban divididas sobre qué debía etiquetarse."
+              },
+              {
+                "t": "p",
+                "x": "La etiqueta de uso de AI en los mundos permite comprobar cuándo y cómo se usó la AI para crear un mundo. Llevaba semanas en preparación, y la actualización se publicaría ese mismo día."
+              },
+              {
+                "t": "img",
+                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
+                "cap": "(Imagen de la página de la tienda de Steam)"
+              },
+              {
+                "t": "p",
+                "x": "VRChat señala que, aunque por ahora ha llegado a esta conclusión, su postura irá cambiando a medida que cambie el mundo."
               }
             ]
           }
@@ -1541,237 +1259,273 @@
       }
     },
     {
-      "id": "jordan-studios-ai-value",
+      "id": "ea-starwars-sfa-ai-clause",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
-      "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
-      "mini_headline": "AI가 스튜디오에 돈 되는 곳",
+      "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
+      "body": "SFA와 Les Voix가 EA Star Wars AI 조항을 거부하자고 촉구했다.",
+      "mini_headline": "프랑스 성우 vs EA AI 조항",
       "tool": "Games",
-      "source": "PocketGamer.biz",
-      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
-      "accent": "#eb367f",
+      "source": "Voice Over Herald",
+      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
           },
           {
             "t": "p",
-            "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받았지만 고치는 데는 몇 시간이 걸렸다. Maysalward 창업자 겸 CEO Nour Khrais의 스튜디오는 이제 AI에 맡기는 일상 업무에 약 10배를 더 쓴다. 그래도 두 스튜디오는 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 밝혔다."
+            "x": "프랑스 공연예술인 노조가 성우들에게 Electronic Arts가 AI 조항을 바꾸지 않으면 차기 Star Wars 게임 작업을 맡지 말라고 촉구했다. SFA는 성우 협회 Les Voix와 12월 6일자 공동 성명을 내고 이렇게 요구했다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
           },
           {
             "t": "p",
-            "x": "Abandah는 어떤 도구든 투자 대비 수익으로 따진다. 그의 팀이 깨달은 건 가치가 가장 비싼 구독을 사는 데서가 아니라 AI가 처리할 수 있는 업무를 가려내는 데서 나온다는 점이다."
+            "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만 \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용만 설명했고 원문은 싣지 않았다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+            "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+          },
+          {
+            "t": "p",
+            "x": "EA로서는 처음 겪는 일도 아니다. 2025년 2월 Apex Legends 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혀 Forza Horizon 6를 5월에 프랑스어 음성 없이 출시했다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+            "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+          },
+          {
+            "t": "p",
+            "x": "노조의 요구는 세 단어다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않는다. 다만 목소리로 새로운 것을 생성하지만 않으면 AI 도구로 오디오를 정리하는 일은 허용한다."
           },
           {
             "t": "video",
-            "yt": "crW2e7cfsrg"
-          },
-          {
-            "t": "p",
-            "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 넘기기로 했다. 팀은 품질 보증, 버그 수정, 일상 코딩용 에이전트를 직접 만들었고 게임 디자인은 계속 사람이 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Khrais는 Maysalward의 지원을 받으려는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 다만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
+            "yt": "fiLD8q9_ioQ"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Two Jordanian studios weigh\nwhere AI actually pays off",
-          "body": "At PGC Jordan, Golden Lynx and Maysalward said AI pays off only when experienced people decide which tasks it gets.",
-          "mini_headline": "Where AI pays off for studios",
+          "headline": "French voice actors urged\nto refuse EA's AI clause",
+          "body": "France's SFA and Les Voix told voice actors to refuse EA's Star Wars AI clause, saying it leaves AI training wide open.",
+          "mini_headline": "French actors vs\nEA's AI clause",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Farah Abandah's team at Golden Lynx had an AI agent write a game design document in minutes, then spent hours fixing it. Maysalward founder and CEO Nour Khrais pays about 10 times more for the routine work his studio now hands to AI. Yet both studios still fully back the technology, they said at PGC Jordan in a panel titled 'The Acceleration of AI: Staying Relevant When Everything Changes'."
+                "x": "France's performers' union is telling voice actors to turn down work on Electronic Arts' next Star Wars game unless the publisher changes its AI clause. The call comes from the SFA together with the voice actors' association Les Voix, in a joint statement dated December 6. \"We say it clearly: this clause doesn't provide sufficient protection,\" the groups wrote. \"Together we are strong. Let's refuse the Electronic Arts clause.\""
               },
               {
                 "t": "p",
-                "x": "Abandah judges any tool by return on investment. Her team found the value came from working out which tasks AI could handle, not from buying the most expensive subscription."
+                "x": "By the union's account, the clause requires consent before a voice is used to make a digital replica, but \"completely ignores the non-specific training of generative AI, which is the basis for creating unrecognizable synthetic voices\". The statement describes the clause but doesn't print it."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "Apex Legends, where 32 French voice actors refused EA's terms in 2025. Image: Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA has been here before: in February 2025, the 32 French voices of Apex Legends refused a new agreement over AI training. Microsoft hit the same wall, and Forza Horizon 6 shipped in May without French voices."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "Forza Horizon 6, which went out without French voices. Image: Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "The union's demand comes down to three words: \"Consent, pay, transparency.\" Its model clause, dated March 2025, says no to AI training and machine learning of any kind, while allowing AI tools to clean up audio as long as nothing new is generated from the voice."
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward decided a few years ago to move 25% of its operations to AI. The team built its own agents for quality assurance, bug fixing and routine coding. Game design stayed with people. \"Tokens means money,\" Khrais said. \"So use your tokens in a correct way.\""
-              },
-              {
-                "t": "p",
-                "x": "\"You have to have experience first before engineering the right prompt,\" Abandah said. \"If I am using an AI tool right now, I don't think I will be using it tomorrow at all.\""
-              },
-              {
-                "t": "p",
-                "x": "Khrais requires indie developers seeking Maysalward's support to use AI: \"I need to see AI in your workflow. I need to see prototyping through AI.\" But \"Prototyping is not a game,\" he said, and Abandah added: \"There's no way that I can assign a whole game to develop to an AI.\""
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "ko": {
-          "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
-          "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
-          "mini_headline": "AI가 스튜디오에 돈 되는 곳",
+          "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
+          "body": "SFA와 Les Voix가 EA Star Wars AI 조항을 거부하자고 촉구했다.",
+          "mini_headline": "프랑스 성우 vs EA AI 조항",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받았지만 고치는 데는 몇 시간이 걸렸다. Maysalward 창업자 겸 CEO Nour Khrais의 스튜디오는 이제 AI에 맡기는 일상 업무에 약 10배를 더 쓴다. 그래도 두 스튜디오는 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 밝혔다."
+                "x": "프랑스 공연예술인 노조가 성우들에게 Electronic Arts가 AI 조항을 바꾸지 않으면 차기 Star Wars 게임 작업을 맡지 말라고 촉구했다. SFA는 성우 협회 Les Voix와 12월 6일자 공동 성명을 내고 이렇게 요구했다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
               },
               {
                 "t": "p",
-                "x": "Abandah는 어떤 도구든 투자 대비 수익으로 따진다. 그의 팀이 깨달은 건 가치가 가장 비싼 구독을 사는 데서가 아니라 AI가 처리할 수 있는 업무를 가려내는 데서 나온다는 점이다."
+                "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만 \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용만 설명했고 원문은 싣지 않았다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA로서는 처음 겪는 일도 아니다. 2025년 2월 Apex Legends 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혀 Forza Horizon 6를 5월에 프랑스어 음성 없이 출시했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "노조의 요구는 세 단어다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않는다. 다만 목소리로 새로운 것을 생성하지만 않으면 AI 도구로 오디오를 정리하는 일은 허용한다."
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 넘기기로 했다. 팀은 품질 보증, 버그 수정, 일상 코딩용 에이전트를 직접 만들었고 게임 디자인은 계속 사람이 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Khrais는 Maysalward의 지원을 받으려는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 다만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ヨルダンのスタジオ二社\nAIが本当に効く場面は",
-          "body": "PGC Jordanで両スタジオは、AIは経験者が任せる作業を選んでこそ生きると語った。",
-          "mini_headline": "AIがスタジオに報いる場面",
+          "headline": "仏声優団体、EAの\nAI条項拒否を呼びかけ",
+          "body": "SFAとLes Voixは、EAのStar WarsのAI条項を拒むよう声優に求めた。",
+          "mini_headline": "仏声優、EAのAI条項に反発",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden LynxのFarah Abandahのチームは、AIエージェントにゲームデザインドキュメントを数分で書かせたが、その修正に何時間も費やした。Maysalwardの創業者兼CEOのNour Khraisは、スタジオが今AIに任せている定型業務に約10倍の費用を払っている。それでも両スタジオはこの技術を全面的に支持していると、PGC Jordanのパネル「The Acceleration of AI: Staying Relevant When Everything Changes」で語った。"
+                "x": "フランスの実演家労組が声優に対し、Electronic ArtsがAI条項を変更しない限り、同社の次期Star Warsゲームの仕事を断るよう呼びかけている。この呼びかけはSFAが声優団体Les Voixと共同で、12月6日付の共同声明で行ったものだ。両団体は「はっきり言う。この条項は十分な保護を提供していない」と記した。「団結すれば私たちは強い。Electronic Artsの条項を拒否しよう」"
               },
               {
                 "t": "p",
-                "x": "Abandahはどんなツールも投資対効果で判断する。彼女のチームは、価値は最も高価なサブスクリプションを買うことからではなく、AIがどの作業をこなせるかを見極めることから生まれると気づいた。"
+                "x": "労組の説明によれば、この条項は声をデジタルレプリカの作成に使う前に同意を求めるが、「識別できない合成音声を生み出す基盤である、生成AIの非特定的な学習を完全に無視している」。声明は条項の内容を説明しているものの、条文そのものは掲載していない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "2025年にフランス語版の声優32人がEAの条件を拒否したApex Legends。画像：Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EAにとっては初めてのことではない。2025年2月には、Apex Legendsのフランス語版声優32人がAI学習をめぐって新たな契約を拒否した。Microsoftも同じ壁に突き当たり、Forza Horizon 6は5月にフランス語音声なしで発売された。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "フランス語音声なしで発売されたForza Horizon 6。画像：Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "労組の要求は三つの言葉に集約される。「同意、報酬、透明性」。2025年3月付のモデル条項は、いかなる種類のAI学習や機械学習も認めない一方、声から新たなものを生成しない限り、AIツールによる音声のクリーンアップは認めている。"
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalwardは数年前、業務の25%をAIに移すと決めた。チームは品質保証、バグ修正、定型的なコーディング向けのエージェントを自前で構築した。ゲームデザインは人の手に残した。「トークンはお金だ」とKhraisは言う。「だからトークンは正しく使うことだ」"
-              },
-              {
-                "t": "p",
-                "x": "「正しいプロンプトを設計する前に、まず経験が必要だ」とAbandahは語った。「今あるAIツールを使っていても、明日もそれを使っているとはまったく思わない」"
-              },
-              {
-                "t": "p",
-                "x": "KhraisはMaysalwardの支援を求めるインディー開発者にAIの活用を求めている。「ワークフローの中にAIが見たい。AIによるプロトタイピングが見たい」。ただし「プロトタイピングはゲームではない」とも述べ、Abandahも「ゲーム開発をまるごとAIに任せることなど到底できない」と付け加えた。"
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "两家约旦工作室\n探讨AI何处真正划算",
-          "body": "在PGC Jordan上，两家工作室称，只有让有经验的人决定AI任务，AI才划算。",
-          "mini_headline": "AI为工作室带来回报的地方",
+          "headline": "法国工会呼吁配音演员\n拒绝EA的AI条款",
+          "body": "法国SFA与Les Voix呼吁配音演员拒绝EA《Star Wars》AI条款。",
+          "mini_headline": "法国配音演员对抗EA的AI条款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden Lynx的Farah Abandah团队让AI智能体在几分钟内写出一份游戏设计文档，随后却花了数小时修改。Maysalward创始人兼CEO Nour Khrais为工作室如今交给AI的日常工作支付的费用高出约10倍。尽管如此，两家工作室在PGC Jordan一场题为“The Acceleration of AI: Staying Relevant When Everything Changes”的小组讨论中表示，仍全力支持这项技术。"
+                "x": "法国表演者工会正呼吁配音演员：除非Electronic Arts修改其AI条款，否则拒绝参与该公司下一款Star Wars游戏的工作。这一呼吁由SFA与配音演员协会Les Voix在12月6日的联合声明中发出。两个组织写道：“我们明确表态：这一条款无法提供足够的保护。”“团结起来我们就有力量。让我们拒绝Electronic Arts的条款。”"
               },
               {
                 "t": "p",
-                "x": "Abandah以投资回报来评判任何工具。她的团队发现，价值并非来自购买最贵的订阅，而是来自弄清AI能胜任哪些任务。"
+                "x": "据工会介绍，该条款要求在使用声音制作数字复制品前征得同意，但“完全忽视了生成式AI的非特定训练，而这正是制造无法辨认的合成声音的基础”。声明描述了条款内容，但没有公布条款原文。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "Apex Legends，2025年有32名法语配音演员拒绝了EA的条款。图片：Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA此前就遇到过这种情况：2025年2月，Apex Legends的32名法语配音演员因AI训练问题拒绝了新协议。Microsoft也碰了同样的壁，Forza Horizon 6于5月发售时没有法语配音。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "Forza Horizon 6，发售时没有法语配音。图片：Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "工会的诉求可以归结为三个词：“同意、报酬、透明。”其2025年3月的示范条款拒绝任何形式的AI训练和机器学习，同时允许使用AI工具清理音频，前提是不从声音中生成任何新内容。"
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward几年前决定将25%的业务转交给AI。团队自行开发了用于质量保证、修复漏洞和常规编码的智能体，游戏设计则仍由人来负责。“Token就是钱，”Khrais说，“所以要正确地使用你的Token。”"
-              },
-              {
-                "t": "p",
-                "x": "“在设计出合适的提示词之前，你必须先有经验，”Abandah说，“如果我现在在用某个AI工具，我觉得明天我根本不会再用它。”"
-              },
-              {
-                "t": "p",
-                "x": "Khrais要求寻求Maysalward支持的独立开发者使用AI：“我需要在你们的工作流程中看到AI，我需要看到用AI做原型。”但他也说“原型不等于游戏”，Abandah则补充道：“我绝不可能把整款游戏的开发交给AI。”"
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dos estudios jordanos analizan\ndónde rinde de verdad la IA",
-          "body": "En PGC Jordan, Golden Lynx y Maysalward dijeron que la IA solo rinde si gente experta decide qué tareas asume.",
-          "mini_headline": "Dónde rinde la IA para los estudios",
+          "headline": "Piden a dobladores franceses\nrechazar la cláusula AI de EA",
+          "body": "La SFA francesa y Les Voix pidieron a los actores de doblaje rechazar la cláusula de AI de EA para Star Wars.",
+          "mini_headline": "Actores franceses frente a la cláusula de AI de EA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "El equipo de Farah Abandah en Golden Lynx pidió a un agente de IA que redactara un documento de diseño de juego en minutos y luego pasó horas corrigiéndolo. Nour Khrais, fundador y CEO de Maysalward, paga unas 10 veces más por el trabajo rutinario que su estudio ahora delega en la IA. Aun así, ambos estudios siguen respaldando plenamente la tecnología, según dijeron en PGC Jordan en un panel titulado 'The Acceleration of AI: Staying Relevant When Everything Changes'."
+                "x": "El sindicato de intérpretes de Francia pide a los actores de doblaje que rechacen trabajar en el próximo juego de Star Wars de Electronic Arts a menos que la editora cambie su cláusula sobre AI. El llamamiento procede de la SFA junto con la asociación de actores de doblaje Les Voix, en un comunicado conjunto fechado el 6 de diciembre. \"Lo decimos claramente: esta cláusula no ofrece protección suficiente\", escribieron las organizaciones. \"Juntos somos fuertes. Rechacemos la cláusula de Electronic Arts.\""
               },
               {
                 "t": "p",
-                "x": "Abandah juzga cualquier herramienta por su retorno de la inversión. Su equipo descubrió que el valor no venía de comprar la suscripción más cara, sino de averiguar qué tareas podía asumir la IA."
+                "x": "Según el sindicato, la cláusula exige consentimiento antes de usar una voz para crear una réplica digital, pero \"ignora por completo el entrenamiento no específico de la AI generativa, que es la base para crear voces sintéticas irreconocibles\". El comunicado describe la cláusula, pero no la reproduce."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "Apex Legends, donde 32 actores de doblaje franceses rechazaron las condiciones de EA en 2025. Imagen: Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA ya ha pasado por esto: en febrero de 2025, las 32 voces francesas de Apex Legends rechazaron un nuevo acuerdo por el entrenamiento de AI. Microsoft chocó con el mismo muro, y Forza Horizon 6 salió en mayo sin voces en francés."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "Forza Horizon 6, que salió sin voces en francés. Imagen: Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "La exigencia del sindicato se resume en tres palabras: \"Consentimiento, pago, transparencia\". Su cláusula modelo, fechada en marzo de 2025, rechaza cualquier tipo de entrenamiento de AI y aprendizaje automático, aunque permite usar herramientas de AI para limpiar el audio siempre que no se genere nada nuevo a partir de la voz."
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward decidió hace unos años trasladar el 25% de sus operaciones a la IA. El equipo creó sus propios agentes para control de calidad, corrección de errores y programación rutinaria. El diseño de juegos siguió en manos de personas. “Los tokens son dinero”, dijo Khrais. “Así que usa tus tokens de forma correcta”."
-              },
-              {
-                "t": "p",
-                "x": "“Primero hay que tener experiencia antes de diseñar el prompt adecuado”, dijo Abandah. “Si ahora mismo estoy usando una herramienta de IA, no creo que la vaya a usar mañana en absoluto”."
-              },
-              {
-                "t": "p",
-                "x": "Khrais exige a los desarrolladores independientes que buscan el apoyo de Maysalward que usen IA: “Necesito ver IA en su flujo de trabajo. Necesito ver prototipos hechos con IA”. Pero “un prototipo no es un juego”, dijo, y Abandah añadió: “No hay manera de que pueda encargar a una IA el desarrollo de un juego completo”."
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
@@ -1779,153 +1533,449 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "요르단 스튜디오 두 곳\nAI가 돈 되는 지점은",
-          "body": "PGC Jordan에서 두 스튜디오는 AI 성과가 경험자 판단에 달렸다고 했다.",
-          "mini_headline": "AI가 스튜디오에 돈 되는 곳",
+          "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
+          "body": "SFA와 Les Voix는 EA Star Wars AI 조항 거부를 촉구했다.",
+          "mini_headline": "프랑스 성우 vs EA AI 조항",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden Lynx의 Farah Abandah 팀은 AI 에이전트에게 게임 디자인 문서를 맡겨 몇 분 만에 받아냈지만, 이를 고치는 데 몇 시간을 썼다. Maysalward 창업자 겸 CEO Nour Khrais는 스튜디오가 이제 AI에 맡기는 일상 업무에 약 10배를 더 지불한다. 그런데도 두 스튜디오는 여전히 이 기술을 전적으로 지지한다고 PGC Jordan의 'The Acceleration of AI: Staying Relevant When Everything Changes' 패널에서 말했다."
+                "x": "프랑스 공연예술인 노조가 Electronic Arts가 AI 조항을 바꾸지 않는 한 차기 Star Wars 게임 작업을 거절하라고 성우들에게 촉구하고 있다. 이 요구는 SFA가 성우 협회 Les Voix와 함께 12월 6일자 공동 성명으로 냈다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
               },
               {
                 "t": "p",
-                "x": "Abandah는 어떤 도구든 투자 대비 수익으로 판단한다. 그의 팀은 가장 비싼 구독을 사는 데서가 아니라 AI가 어떤 업무를 처리할 수 있는지 가려내는 데서 가치가 나온다는 것을 알게 됐다."
+                "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만, \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용을 설명할 뿐 원문을 싣지는 않았다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA가 이런 일을 겪은 것은 처음이 아니다. 2025년 2월, Apex Legends의 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혔고, Forza Horizon 6는 프랑스어 음성 없이 5월에 출시됐다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "노조의 요구는 세 단어로 요약된다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않되, 목소리로 새로운 것을 생성하지 않는 한 AI 도구로 오디오를 정리하는 것은 허용한다."
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward는 몇 년 전 운영의 25%를 AI로 옮기기로 했다. 팀은 품질 보증, 버그 수정, 일상적인 코딩을 위한 에이전트를 직접 만들었다. 게임 디자인은 사람이 계속 맡았다. Khrais는 “토큰은 곧 돈”이라며 “그러니 토큰을 올바르게 써야 한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Abandah는 “올바른 프롬프트를 설계하려면 먼저 경험이 있어야 한다”며 “지금 어떤 AI 도구를 쓰고 있더라도 내일은 전혀 쓰지 않을 것 같다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Khrais는 Maysalward의 지원을 원하는 인디 개발자에게 AI 사용을 요구한다. “워크플로에서 AI를 보고 싶다. AI로 프로토타이핑하는 모습을 보고 싶다.” 하지만 그는 “프로토타이핑은 게임이 아니다”라고 했고, Abandah도 “게임 전체 개발을 AI에 맡길 수는 절대 없다”고 덧붙였다."
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ヨルダンのスタジオ二社\nAIが本当に効く場面は",
-          "body": "PGC Jordanで両スタジオは、AIは経験者が任せる作業を選んでこそ生きると語った。",
-          "mini_headline": "AIがスタジオに報いる場面",
+          "headline": "仏声優団体、EAの\nAI条項拒否を呼びかけ",
+          "body": "SFAとLes Voixは、EAのStar WarsのAI条項を拒むよう声優に求めた。",
+          "mini_headline": "仏声優、EAのAI条項に反発",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden LynxのFarah Abandahのチームは、AIエージェントにゲームデザインドキュメントを数分で書かせたが、その修正に何時間も費やした。Maysalwardの創業者兼CEOのNour Khraisは、スタジオが今AIに任せている定型業務に約10倍の費用を払っている。それでも両スタジオはこの技術を全面的に支持していると、PGC Jordanのパネル「The Acceleration of AI: Staying Relevant When Everything Changes」で語った。"
+                "x": "フランスの実演家労組が声優に対し、Electronic ArtsがAI条項を変更しない限り、同社の次期Star Warsゲームの仕事を断るよう呼びかけている。この呼びかけはSFAが声優団体Les Voixと共同で、12月6日付の共同声明で行ったものだ。両団体は「はっきり言う。この条項は十分な保護を提供していない」と記した。「団結すれば私たちは強い。Electronic Artsの条項を拒否しよう」"
               },
               {
                 "t": "p",
-                "x": "Abandahはどんなツールも投資対効果で判断する。彼女のチームは、価値は最も高価なサブスクリプションを買うことからではなく、AIがどの作業をこなせるかを見極めることから生まれると気づいた。"
+                "x": "労組の説明によれば、この条項は声をデジタルレプリカの作成に使う前に同意を求めるが、「識別できない合成音声を生み出す基盤である、生成AIの非特定的な学習を完全に無視している」。声明は条項の内容を説明しているものの、条文そのものは掲載していない。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "2025年にフランス語版の声優32人がEAの条件を拒否したApex Legends。画像：Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EAにとっては初めてのことではない。2025年2月には、Apex Legendsのフランス語版声優32人がAI学習をめぐって新たな契約を拒否した。Microsoftも同じ壁に突き当たり、Forza Horizon 6は5月にフランス語音声なしで発売された。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "フランス語音声なしで発売されたForza Horizon 6。画像：Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "労組の要求は三つの言葉に集約される。「同意、報酬、透明性」。2025年3月付のモデル条項は、いかなる種類のAI学習や機械学習も認めない一方、声から新たなものを生成しない限り、AIツールによる音声のクリーンアップは認めている。"
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalwardは数年前、業務の25%をAIに移すと決めた。チームは品質保証、バグ修正、定型的なコーディング向けのエージェントを自前で構築した。ゲームデザインは人の手に残した。「トークンはお金だ」とKhraisは言う。「だからトークンは正しく使うことだ」"
-              },
-              {
-                "t": "p",
-                "x": "「正しいプロンプトを設計する前に、まず経験が必要だ」とAbandahは語った。「今あるAIツールを使っていても、明日もそれを使っているとはまったく思わない」"
-              },
-              {
-                "t": "p",
-                "x": "KhraisはMaysalwardの支援を求めるインディー開発者にAIの活用を求めている。「ワークフローの中にAIが見たい。AIによるプロトタイピングが見たい」。ただし「プロトタイピングはゲームではない」とも述べ、Abandahも「ゲーム開発をまるごとAIに任せることなど到底できない」と付け加えた。"
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "两家约旦工作室\n探讨AI何处真正划算",
-          "body": "在PGC Jordan上，两家工作室称，只有让有经验的人决定AI任务，AI才划算。",
-          "mini_headline": "AI为工作室带来回报的地方",
+          "headline": "法国工会呼吁配音演员\n拒绝EA的AI条款",
+          "body": "法国SFA与Les Voix呼吁配音演员拒绝EA《Star Wars》AI条款。",
+          "mini_headline": "法国配音演员对抗EA的AI条款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "Golden Lynx的Farah Abandah团队让AI智能体在几分钟内写出一份游戏设计文档，随后却花了数小时修改。Maysalward创始人兼CEO Nour Khrais为工作室如今交给AI的日常工作支付的费用高出约10倍。尽管如此，两家工作室在PGC Jordan一场题为“The Acceleration of AI: Staying Relevant When Everything Changes”的小组讨论中表示，仍全力支持这项技术。"
+                "x": "法国表演者工会正呼吁配音演员：除非Electronic Arts修改其AI条款，否则拒绝参与该公司下一款Star Wars游戏的工作。这一呼吁由SFA与配音演员协会Les Voix在12月6日的联合声明中发出。两个组织写道：“我们明确表态：这一条款无法提供足够的保护。”“团结起来我们就有力量。让我们拒绝Electronic Arts的条款。”"
               },
               {
                 "t": "p",
-                "x": "Abandah以投资回报来评判任何工具。她的团队发现，价值并非来自购买最贵的订阅，而是来自弄清AI能胜任哪些任务。"
+                "x": "据工会介绍，该条款要求在使用声音制作数字复制品前征得同意，但“完全忽视了生成式AI的非特定训练，而这正是制造无法辨认的合成声音的基础”。声明描述了条款内容，但没有公布条款原文。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "Apex Legends，2025年有32名法语配音演员拒绝了EA的条款。图片：Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA此前就遇到过这种情况：2025年2月，Apex Legends的32名法语配音演员因AI训练问题拒绝了新协议。Microsoft也碰了同样的壁，Forza Horizon 6于5月发售时没有法语配音。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "Forza Horizon 6，发售时没有法语配音。图片：Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "工会的诉求可以归结为三个词：“同意、报酬、透明。”其2025年3月的示范条款拒绝任何形式的AI训练和机器学习，同时允许使用AI工具清理音频，前提是不从声音中生成任何新内容。"
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
-              },
-              {
-                "t": "p",
-                "x": "Maysalward几年前决定将25%的业务转交给AI。团队自行开发了用于质量保证、修复漏洞和常规编码的智能体，游戏设计则仍由人来负责。“Token就是钱，”Khrais说，“所以要正确地使用你的Token。”"
-              },
-              {
-                "t": "p",
-                "x": "“在设计出合适的提示词之前，你必须先有经验，”Abandah说，“如果我现在在用某个AI工具，我觉得明天我根本不会再用它。”"
-              },
-              {
-                "t": "p",
-                "x": "Khrais要求寻求Maysalward支持的独立开发者使用AI：“我需要在你们的工作流程中看到AI，我需要看到用AI做原型。”但他也说“原型不等于游戏”，Abandah则补充道：“我绝不可能把整款游戏的开发交给AI。”"
+                "yt": "fiLD8q9_ioQ"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dos estudios jordanos analizan\ndónde rinde de verdad la IA",
-          "body": "En PGC Jordan, Golden Lynx y Maysalward dijeron que la IA solo rinde si gente experta decide qué tareas asume.",
-          "mini_headline": "Dónde rinde la IA para los estudios",
+          "headline": "Piden a dobladores franceses\nrechazar la cláusula AI de EA",
+          "body": "La SFA francesa y Les Voix pidieron a los actores de doblaje rechazar la cláusula de AI de EA para Star Wars.",
+          "mini_headline": "Actores franceses frente a la cláusula de AI de EA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.pocketgamer.biz/images/142645/90466/aijordanpanel_l1200.jpg"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
               },
               {
                 "t": "p",
-                "x": "El equipo de Farah Abandah en Golden Lynx pidió a un agente de IA que redactara un documento de diseño de juego en minutos y luego pasó horas corrigiéndolo. Nour Khrais, fundador y CEO de Maysalward, paga unas 10 veces más por el trabajo rutinario que su estudio ahora delega en la IA. Aun así, ambos estudios siguen respaldando plenamente la tecnología, según dijeron en PGC Jordan en un panel titulado 'The Acceleration of AI: Staying Relevant When Everything Changes'."
+                "x": "El sindicato de intérpretes de Francia pide a los actores de doblaje que rechacen trabajar en el próximo juego de Star Wars de Electronic Arts a menos que la editora cambie su cláusula sobre AI. El llamamiento procede de la SFA junto con la asociación de actores de doblaje Les Voix, en un comunicado conjunto fechado el 6 de diciembre. \"Lo decimos claramente: esta cláusula no ofrece protección suficiente\", escribieron las organizaciones. \"Juntos somos fuertes. Rechacemos la cláusula de Electronic Arts.\""
               },
               {
                 "t": "p",
-                "x": "Abandah juzga cualquier herramienta por su retorno de la inversión. Su equipo descubrió que el valor no venía de comprar la suscripción más cara, sino de averiguar qué tareas podía asumir la IA."
+                "x": "Según el sindicato, la cláusula exige consentimiento antes de usar una voz para crear una réplica digital, pero \"ignora por completo el entrenamiento no específico de la AI generativa, que es la base para crear voces sintéticas irreconocibles\". El comunicado describe la cláusula, pero no la reproduce."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
+                "cap": "Apex Legends, donde 32 actores de doblaje franceses rechazaron las condiciones de EA en 2025. Imagen: Electronic Arts"
+              },
+              {
+                "t": "p",
+                "x": "EA ya ha pasado por esto: en febrero de 2025, las 32 voces francesas de Apex Legends rechazaron un nuevo acuerdo por el entrenamiento de AI. Microsoft chocó con el mismo muro, y Forza Horizon 6 salió en mayo sin voces en francés."
+              },
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
+                "cap": "Forza Horizon 6, que salió sin voces en francés. Imagen: Xbox Game Studios"
+              },
+              {
+                "t": "p",
+                "x": "La exigencia del sindicato se resume en tres palabras: \"Consentimiento, pago, transparencia\". Su cláusula modelo, fechada en marzo de 2025, rechaza cualquier tipo de entrenamiento de AI y aprendizaje automático, aunque permite usar herramientas de AI para limpiar el audio siempre que no se genere nada nuevo a partir de la voz."
               },
               {
                 "t": "video",
-                "yt": "crW2e7cfsrg"
+                "yt": "fiLD8q9_ioQ"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "tencent-polygen3-lowpoly",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
+      "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 뽑는다.",
+      "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
+      "tool": "Games",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+          },
+          {
+            "t": "p",
+            "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔고 Flash 버전은 최단 15초 만에 결과물을 낸다."
+          },
+          {
+            "t": "p",
+            "x": "이 모델이 겨냥하는 작업은 리토폴로지다. 모델의 엣지와 면을 정리해 편집·애니메이션·렌더링을 효율적으로 할 수 있게 만드는 과정이다. 사용자는 목표 폴리곤 수를 지정할 수 있고 시스템은 구성 요소를 각각 편집 가능한 메시로 분리한다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+          },
+          {
+            "t": "p",
+            "x": "Tencent에 따르면 새 버전은 사각형 면의 비율과 형태·관절 주변 엣지 배치가 좋아졌다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있고 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Tencent PolyGen 3.0 turns\nimages into game assets",
+          "body": "Tencent's Hy3D PolyGen 3.0 generates low-poly 3D assets from images and can retopologize high-res meshes.",
+          "mini_headline": "PolyGen 3.0 makes\nlow-poly assets",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Maysalward decidió hace unos años trasladar el 25% de sus operaciones a la IA. El equipo creó sus propios agentes para control de calidad, corrección de errores y programación rutinaria. El diseño de juegos siguió en manos de personas. “Los tokens son dinero”, dijo Khrais. “Así que usa tus tokens de forma correcta”."
+                "x": "Tencent has released Hy3D PolyGen 3.0, an AI model that creates low-polygon 3D assets from images or reorganizes the mesh of an existing high-resolution model. A flagship version and a faster Flash version launched together, with the latter generating results in as little as 15 seconds."
               },
               {
                 "t": "p",
-                "x": "“Primero hay que tener experiencia antes de diseñar el prompt adecuado”, dijo Abandah. “Si ahora mismo estoy usando una herramienta de IA, no creo que la vaya a usar mañana en absoluto”."
+                "x": "The model targets retopology, the process of arranging a model's edges and faces so it can be edited, animated and rendered efficiently. Users can specify a target polygon count, and the system can separate components into independently editable meshes. The maximum supported face count has increased from 20,000 to 60,000."
               },
               {
                 "t": "p",
-                "x": "Khrais exige a los desarrolladores independientes que buscan el apoyo de Maysalward que usen IA: “Necesito ver IA en su flujo de trabajo. Necesito ver prototipos hechos con IA”. Pero “un prototipo no es un juego”, dijo, y Abandah añadió: “No hay manera de que pueda encargar a una IA el desarrollo de un juego completo”."
+                "x": "Tencent says the new version improves the proportion of four-sided faces and the arrangement of edges around shapes and joints. The tools are available through Tencent's 3D creation services and cloud platforms, covering both initial asset generation and preparation for production workflows."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
+          "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 뽑는다.",
+          "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔고 Flash 버전은 최단 15초 만에 결과물을 낸다."
+              },
+              {
+                "t": "p",
+                "x": "이 모델이 겨냥하는 작업은 리토폴로지다. 모델의 엣지와 면을 정리해 편집·애니메이션·렌더링을 효율적으로 할 수 있게 만드는 과정이다. 사용자는 목표 폴리곤 수를 지정할 수 있고 시스템은 구성 요소를 각각 편집 가능한 메시로 분리한다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+              },
+              {
+                "t": "p",
+                "x": "Tencent에 따르면 새 버전은 사각형 면의 비율과 형태·관절 주변 엣지 배치가 좋아졌다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있고 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "PolyGen 3.0が\n画像をゲーム素材に",
+          "body": "TencentのHy3D PolyGen 3.0は画像からローポリ3Dアセットを生成する。",
+          "mini_headline": "PolyGen 3.0、ローポリ素材を生成",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencentは、画像からローポリゴンの3Dアセットを作成したり、既存の高解像度モデルのメッシュを再構成したりするAIモデル「Hy3D PolyGen 3.0」をリリースした。フラッグシップ版と高速なFlash版が同時に公開され、Flash版は最短15秒で結果を生成する。"
+              },
+              {
+                "t": "p",
+                "x": "このモデルが狙うのはリトポロジー、つまりモデルのエッジと面を整え、効率よく編集・アニメーション・レンダリングできるようにする工程だ。ユーザーは目標ポリゴン数を指定でき、システムはパーツを個別に編集可能なメッシュに分離できる。対応する最大面数は20,000から60,000に増えた。"
+              },
+              {
+                "t": "p",
+                "x": "Tencentによると、新バージョンでは四角形ポリゴンの比率と、形状や関節まわりのエッジの配置が改善された。ツールはTencentの3D制作サービスとクラウドプラットフォームで利用でき、初期のアセット生成から制作ワークフローに向けた準備までをカバーする。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "PolyGen 3.0\n把图像变成游戏资产",
+          "body": "Tencent的Hy3D PolyGen 3.0可从图像生成低多边形3D资产，也能重拓扑。",
+          "mini_headline": "PolyGen 3.0生成低多边形资产",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent发布了Hy3D PolyGen 3.0，这款AI模型可从图像生成低多边形3D资产，或重新组织现有高精度模型的网格。旗舰版与更快的Flash版同步推出，后者最快15秒即可生成结果。"
+              },
+              {
+                "t": "p",
+                "x": "该模型面向重拓扑，即整理模型的边和面，使其能够被高效地编辑、制作动画和渲染。用户可以指定目标多边形数量，系统还能把各个部件拆分为可独立编辑的网格。最大支持面数从20,000提高到60,000。"
+              },
+              {
+                "t": "p",
+                "x": "Tencent表示，新版本提升了四边面的比例，并改进了形体和关节周围的布线。这些工具可通过Tencent的3D创作服务和云平台使用，覆盖从初始资产生成到面向生产流程的准备。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Tencent PolyGen 3.0 convierte\nimágenes en recursos de juego",
+          "body": "Hy3D PolyGen 3.0 de Tencent genera recursos 3D low-poly a partir de imágenes y puede retopologizar mallas detalladas.",
+          "mini_headline": "PolyGen 3.0 crea recursos low-poly",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent ha lanzado Hy3D PolyGen 3.0, un modelo de AI que crea recursos 3D de pocos polígonos a partir de imágenes o reorganiza la malla de un modelo de alta resolución ya existente. Se publicaron a la vez una versión insignia y una versión Flash más rápida, que genera resultados en apenas 15 segundos."
+              },
+              {
+                "t": "p",
+                "x": "El modelo se centra en la retopología, el proceso de ordenar las aristas y caras de un modelo para poder editarlo, animarlo y renderizarlo de forma eficiente. Los usuarios pueden fijar un número objetivo de polígonos, y el sistema puede separar los componentes en mallas editables de forma independiente. El número máximo de caras admitido ha pasado de 20,000 a 60,000."
+              },
+              {
+                "t": "p",
+                "x": "Tencent afirma que la nueva versión mejora la proporción de caras de cuatro lados y la disposición de las aristas alrededor de formas y articulaciones. Las herramientas están disponibles a través de los servicios de creación 3D y las plataformas en la nube de Tencent, y cubren tanto la generación inicial de recursos como la preparación para flujos de producción."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
+          "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 만든다.",
+          "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔으며, Flash 버전은 최단 15초 만에 결과물을 생성한다."
+              },
+              {
+                "t": "p",
+                "x": "이 모델은 리토폴로지, 즉 모델의 엣지와 면을 정리해 효율적으로 편집·애니메이션·렌더링할 수 있게 하는 작업을 겨냥한다. 사용자는 목표 폴리곤 수를 지정할 수 있고, 시스템은 구성 요소를 독립적으로 편집 가능한 메시로 분리할 수 있다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+              },
+              {
+                "t": "p",
+                "x": "Tencent는 새 버전이 사각형 면의 비율과 형태·관절 주변의 엣지 배치를 개선했다고 설명한다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있으며, 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "PolyGen 3.0が\n画像をゲーム素材に",
+          "body": "TencentのHy3D PolyGen 3.0は画像からローポリ3Dアセットを生成する。",
+          "mini_headline": "PolyGen 3.0、ローポリ素材を生成",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencentは、画像からローポリゴンの3Dアセットを作成したり、既存の高解像度モデルのメッシュを再構成したりするAIモデル「Hy3D PolyGen 3.0」をリリースした。フラッグシップ版と高速なFlash版が同時に公開され、Flash版は最短15秒で結果を生成する。"
+              },
+              {
+                "t": "p",
+                "x": "このモデルが狙うのはリトポロジー、つまりモデルのエッジと面を整え、効率よく編集・アニメーション・レンダリングできるようにする工程だ。ユーザーは目標ポリゴン数を指定でき、システムはパーツを個別に編集可能なメッシュに分離できる。対応する最大面数は20,000から60,000に増えた。"
+              },
+              {
+                "t": "p",
+                "x": "Tencentによると、新バージョンでは四角形ポリゴンの比率と、形状や関節まわりのエッジの配置が改善された。ツールはTencentの3D制作サービスとクラウドプラットフォームで利用でき、初期のアセット生成から制作ワークフローに向けた準備までをカバーする。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "PolyGen 3.0\n把图像变成游戏资产",
+          "body": "Tencent的Hy3D PolyGen 3.0可从图像生成低多边形3D资产，也能重拓扑。",
+          "mini_headline": "PolyGen 3.0生成低多边形资产",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent发布了Hy3D PolyGen 3.0，这款AI模型可从图像生成低多边形3D资产，或重新组织现有高精度模型的网格。旗舰版与更快的Flash版同步推出，后者最快15秒即可生成结果。"
+              },
+              {
+                "t": "p",
+                "x": "该模型面向重拓扑，即整理模型的边和面，使其能够被高效地编辑、制作动画和渲染。用户可以指定目标多边形数量，系统还能把各个部件拆分为可独立编辑的网格。最大支持面数从20,000提高到60,000。"
+              },
+              {
+                "t": "p",
+                "x": "Tencent表示，新版本提升了四边面的比例，并改进了形体和关节周围的布线。这些工具可通过Tencent的3D创作服务和云平台使用，覆盖从初始资产生成到面向生产流程的准备。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Tencent PolyGen 3.0 convierte\nimágenes en recursos de juego",
+          "body": "Hy3D PolyGen 3.0 de Tencent genera recursos 3D low-poly a partir de imágenes y puede retopologizar mallas detalladas.",
+          "mini_headline": "PolyGen 3.0 crea recursos low-poly",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+              },
+              {
+                "t": "p",
+                "x": "Tencent ha lanzado Hy3D PolyGen 3.0, un modelo de AI que crea recursos 3D de pocos polígonos a partir de imágenes o reorganiza la malla de un modelo de alta resolución ya existente. Se publicaron a la vez una versión insignia y una versión Flash más rápida, que genera resultados en apenas 15 segundos."
+              },
+              {
+                "t": "p",
+                "x": "El modelo se centra en la retopología, el proceso de ordenar las aristas y caras de un modelo para poder editarlo, animarlo y renderizarlo de forma eficiente. Los usuarios pueden fijar un número objetivo de polígonos, y el sistema puede separar los componentes en mallas editables de forma independiente. El número máximo de caras admitido ha pasado de 20,000 a 60,000."
+              },
+              {
+                "t": "p",
+                "x": "Tencent afirma que la nueva versión mejora la proporción de caras de cuatro lados y la disposición de las aristas alrededor de formas y articulaciones. Las herramientas están disponibles a través de los servicios de creación 3D y las plataformas en la nube de Tencent, y cubren tanto la generación inicial de recursos como la preparación para flujos de producción."
               }
             ]
           }

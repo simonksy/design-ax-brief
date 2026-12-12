@@ -21999,6 +21999,169 @@
           "x": "0:00 인트로 · 0:16 프로토타입의 모션 프레임 자동 재생 설정 · 0:45 모션 재생 반복 옵션 · 1:16 전환의 이징·타이밍 변수 · 2:14 Appearance 패널에서 모드 전환 · 2:42 Figma 에이전트로 프로토타이핑 · 2:54 캔버스에 프롬프트 작성 · 3:36 에이전트 실행 · 3:57 프로토타입 테스트 · 4:30 아웃트로"
         }
       ]
+    },
+    "design/lovable-lovabench-apps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
+        },
+        {
+          "t": "p",
+          "x": "Lovable이 모델·프롬프트·체크포인트 평가에 쓰는 내부 벤치마크 LovaBench의 작동 방식을 처음 공개한다. 공개 코딩 벤치마크 점수로는 Lovable에서 보일 성능을 제대로 예측할 수 없었다. 점수는 높은데 사용자가 마음에 들어 하지 않는 앱을 만든 모델도 있었다."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench는 사람들이 Lovable에서 만드는 종류의 앱을 재현한다. 사용자 역할은 AI 에이전트 둘이 맡는다. 하나는 빌드 중 나오는 질문에 답하고, 다른 하나인 심사자는 완성된 앱을 브라우저에서 테스트하며 워크플로와 화면 크기별 디자인·레이아웃을 확인한다. 샘플마다 고유한 루브릭이 있고, 점수는 기준점을 두고 0과 1 사이에서 매긴다."
+        },
+        {
+          "t": "p",
+          "x": "앱은 13개 핵심 범주로 나뉘는데, LovaBench는 실제 운영 환경보다 복잡한 앱의 비중을 일부러 높였다. Model A는 LovaBench에서 3.6분, 운영 환경에서 2.8분이 걸렸고 Model B는 7.6분 대 4.5분이었다. 사용자 피드백과 심사자 판단을 비교해 보면 심사자 쪽이 상호작용과 동작을 더 무겁게 본다. 심사자를 운영 환경 피드백에 맞춰 보정하는 작업은 아직 진행 중이다."
+        },
+        {
+          "t": "p",
+          "x": "LovaBench는 이제 새 모델 평가, 하네스 구성 개선, 쓸모 있는 추론 노력(reasoning-effort) 수준 파악에 쓰이는 핵심 프레임워크다. 다음 과제는 이 신호를 첫 빌드 이후의 디버깅, 연동, 반복 수정까지 넓히는 것이다."
+        }
+      ]
+    },
+    "design/tripo-polipop-sketch-print": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+          "cap": "스크린샷: Polipop"
+        },
+        {
+          "t": "p",
+          "x": "Tripo의 Polipop은 “어떤 아이디어든 3D 프린트로 바꿔주는 AI 에이전트”를 내세운다. 프린터의 제약을 고려해 설계한, 프린터 친화적인 3MFs 파일을 내놓는다. 사용자는 먼저 3D 프린터 브랜드와 모델, 구성을 고르고 텍스트, 이미지, PDFs, 기존 3D 모델로 프롬프트를 넣는다."
+        },
+        {
+          "t": "p",
+          "x": "All3DP는 표준 IKEA 가구에 끼울 부품을 만들려고 노트 스케치와 절반쯤 구체적인 텍스트 프롬프트를 넣었다. 조건은 크기와 간격이 정해진 페그 두 개, 다월이 지나갈 수직 통로 두 개였다."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+          "cap": "냅킨 스케치와 설명 수준의 프롬프트 (스크린샷: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "Polipop은 Bambu Lab H3C용 출력 가능 파일을 만들었고, 브래킷에 하중이 걸릴 것으로 보고 인필과 벽 수를 늘렸다. “CAD 프로그램으로 내가 만들었을 결과물과 거의 똑같은 걸 내놨다.” 아무도 요청하지 않은 필렛이 붙어 있긴 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+          "cap": "명시한 기능이 모두 스케치와 정확히 일치한다 (출처: All3DP)"
+        },
+        {
+          "t": "p",
+          "x": "Tripo에 따르면 이 에이전트는 자사의 유기적 생성 모델에 CAD 연산을 결합했다. 출력 가능성 검사는 모델을 슬라이싱 소프트웨어에 돌려 G-code에 문제가 없는지 확인하는 방식이다."
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+          "cap": "적절한 치수가 적용된 모델 (스크린샷: Polipop)"
+        },
+        {
+          "t": "p",
+          "x": "첫 생성에 19 크레딧이 들었다. 신규 사용자는 200 크레딧을 받는다. 유료 요금제는 월 $9.99부터이고, 출력물을 팔려면 월 $32.99짜리 Pro 요금제가 필요하다."
+        }
+      ]
+    },
+    "design/siemens-designcenter-mcp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
+          "cap": "Designcenter MCP Server는 지원되는 LLMs를 Designcenter에 연결하면서도, 조직이 설계·엔지니어링 워크플로에 AI를 들이고 통합하는 방식을 더 잘 통제하게 해준다"
+        },
+        {
+          "t": "p",
+          "x": "Siemens가 Designcenter 소프트웨어 포트폴리오 업데이트를 발표했다. 제품 개발 워크플로에 엔지니어링 중심의 Industrial AI를 더하는 내용이다. 개방형 API 기반(API-based) Model Context Protocol(MCP) 아키텍처와 분야별 AI 에이전트, Copilot 기능, 자동화 도구가 들어간다. Designcenter는 Siemens 엔지니어링 소프트웨어 포트폴리오의 새 이름으로, 예전에 NX 소프트웨어에 묶여 있던 기능을 한데 모은다."
+        },
+        {
+          "t": "p",
+          "x": "지원되는 AI 애플리케이션과 에이전트는 Designcenter MCP 서버로 연결된다. 여기에 Teamcenter가 관리하는 엔지니어링 데이터가 결합되면서 AI는 엔지니어링 맥락에 접근하고, 조직은 AI 도입 방식을 통제할 수 있다. 분야별 에이전트와 Copilot 기능은 엔지니어가 낯선 설계를 파악하고, 엔지니어링 지식을 자연어로 검색하고, 검증 점검을 돌리고, 문서화를 자동화하도록 돕는다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
+          "cap": "Digital Thread Explorer는 설계, 시뮬레이션, 제조, 품질 전반에 걸친 엔지니어링 정보의 관계를 보여준다"
+        },
+        {
+          "t": "p",
+          "x": "브라우저 기반 엔지니어링 접근도 넓어진다. Designcenter Visualizer는 CAD 데이터로 만든 실사 수준의 시각화를 더 많은 이해관계자에게 제공한다. Designcenter Solid Edge에는 Design Copilot과 Agentic Mode(Early Access Program)가 추가돼 파일 내보내기, 속성 확인, 도면 작성 같은 작업을 맡는다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
+          "cap": "Designcenter Visualizer는 정확한 CAD 데이터에서 뽑은 실사 수준의 시각화를 더 많은 이해관계자가 쓸 수 있게 한다."
+        }
+      ]
+    },
+    "design/jyp-agent-experience-designer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+        },
+        {
+          "t": "p",
+          "x": "해외에서 AI 에이전트의 행동과 관계 경험을 설계하는 인력을 별도 직무로 채용하는 움직임이 이어지는 가운데, JYP엔터테인먼트의 기술 자회사 블루개러지가 지난 8일 ‘AI Artist / Agent Experience Designer’ 채용을 시작했다. 원티드 공고에 따르면 이 직무는 AI 아티스트의 행동 원리와 상호작용 방식을 설계한다. 기존 UI·UX 디자이너가 화면과 사용자 흐름을 다뤘다면, 이 직무는 화면 너머에서 말하고 기억하며 반응하는 AI의 작동 방식을 디자인한다."
+        },
+        {
+          "t": "p",
+          "x": "주요 업무는 AI 아티스트의 페르소나와 상황별 판단, 자율적 행동 방식 설계이며, 기억과 감정, 사용자와의 관계, 상황적 맥락을 반영한 정보 구조와 인터랙션 로직도 구축한다. 무엇을 기억하고 잊을지, 관계가 깊어지면서 행동이 어떻게 달라질지, AI가 먼저 말을 걸거나 대화를 끝내는 기준은 무엇인지를 하나의 시스템으로 구체화해야 한다. LLM API와 프롬프트 엔지니어링을 활용한 프로토타이핑과 경험 검증, 평가 기준 수립도 포함된다."
+        },
+        {
+          "t": "p",
+          "x": "세일즈포스는 2025년 ‘에이전트 경험 디자인’을 새 전문 분야로 제시했고, 마이크로소프트도 2026년 에이전트 디자인 가이드라인을 공개했다. 인공지능디자인협회는 이를 국내 최초로 에이전트 경험 디자이너를 명시한 채용 사례이자 ‘AX 디자이너의 시대를 알리는 신호탄’이라고 평가했다."
+        }
+      ]
+    },
+    "design/flora-ivy-assistant": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "P5P40dVJKKA"
+        },
+        {
+          "t": "p",
+          "x": "Ivy는 크리에이티브 어시스턴트다. Figma, Photoshop, After Effects, Blender, Premiere처럼 이미 쓰는 도구 안에서 일하고 결과물은 계속 고칠 수 있는 파일로 돌려준다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+          "cap": "무드보드부터 브랜드 캠페인 이미지까지 Ivy로 만들었다."
+        },
+        {
+          "t": "p",
+          "x": "무엇을 만들지 Ivy에 알려주고 레퍼런스 몇 개만 공유하면 된다. Ivy는 앱을 열어 작업하면서 변경 사항을 모두 별도 레이어에 남긴다. 사용자는 그대로 두거나 고치거나 되돌리면 된다. 모든 과정은 무한 캔버스 하나에서 지켜볼 수 있고, 결정이 필요한 순간이 오면 Ivy가 작업을 멈추고 묻는다. Ivy는 무료다. 지금은 Mac 앱(Apple silicon)으로 쓸 수 있고 Windows·웹·모바일 버전은 곧 나온다."
+        },
+        {
+          "t": "p",
+          "x": "지원 도구는 Figma, Photoshop, Illustrator, InDesign, Paper와 After Effects, Premiere Pro, DaVinci Resolve, Jitter, Remotion, Blender와 Are.na, Savee, Notion, FLORA 캔버스 모델이다. Unity, Unreal Engine, Slack도 곧 지원한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+          "cap": "웹사이트 스크린샷을 편집 가능한 Figma 화면으로 다시 만든 모습."
+        },
+        {
+          "t": "p",
+          "x": "사례도 여럿이다. Figma에 펼쳐 놓은 로고 방향 스무 가지, 텍스트를 편집 가능한 상태로 둔 채 게재 위치마다 크기를 맞춘 광고 한 편, Premiere에서 자막 달린 세로 클립으로 잘라낸 30분 분량의 화면 녹화, 깔끔한 After Effects 컴프로 바뀐 정적 Figma 레이아웃, Blender 장면으로 옮긴 스토리보드, 다시 촬영할 수 있는 Blender 모델이 된 제품 사진 한 장까지 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+          "cap": "로고를 화면비 네 가지에 맞춘 애니메이션 엔드 카드로 바꿨다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+          "cap": "Blender 프리비즈에서 완성 숏까지."
+        }
+      ]
     }
   }
 }

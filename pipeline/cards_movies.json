@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "movies",
   "cards": [
     {
-      "id": "ranabaali-hybrid-ai-vfx",
+      "id": "china-archive-ai-restoration",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
-      "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다.",
-      "mini_headline": "Ranabaali의 하이브리드 AI VFX",
+      "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
+      "body": "중국 필름 아카이브는 AI 복원 도구를 공개했고 태국은 AI 날조를 경고했다.",
+      "mini_headline": "중국, AI 복원에 승부",
       "tool": "Movies",
-      "source": "Animation World Network",
-      "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,227 +19,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-            "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
+            "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
           },
           {
             "t": "p",
-            "x": "Mythri Brahmaand는 Ranabaali에서 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 세우고, 그 항구를 증기선과 탁 트인 바다로 채운 다음 불까지 질러야 했다. 2월에야 문을 연 Mythri Brahmaand의 첫 영화였다. Rahul Sankrityan이 연출한 텔루구어(Telugu-language) 시대 액션 드라마로, 10월 16일 극장에 걸렸고 지금은 Netflix에서 볼 수 있다."
+            "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 직접 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 맞지 않는 디테일을 지어낼 수 있다고 경고했다."
           },
           {
             "t": "p",
-            "x": "스튜디오가 Ranabaali에 넘긴 샷은 800개가 넘는다. 현지에 렌더 팜이 없으니 그 많은 물을 Houdini로 시뮬레이션하기는 무리였다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 팀이 하이브리드 파이프라인을 꾸린 이유다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들었고, AI 영상은 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 바꿨다. 열다섯 샷은 처음부터 끝까지 AI로 만들었다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-          },
-          {
-            "t": "img",
-            "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+            "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 돌아간다고 설명했다. 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이 목표다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 했다."
           },
           {
             "t": "p",
-            "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제하려고 우리 자체 3D와 Unreal 렌더에 묶었다”고 그는 말한다. 조명은 노멀 패스로 다시 입혔고, 초점 흐림은 Unreal 뎁스 패스로 만들었다. 그렇다고 전통적인 작업이 사라지지는 않았다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며 Houdini 시뮬레이션도 수백 번 돌렸다."
+            "x": "2006년 문을 연 CFA 디지털 복원 워크숍은 500편이 넘는 영화를 2K 이상 해상도로 복원했다. 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 AI의 도움을 받아 이곳에서 되살아났다."
           },
           {
             "t": "p",
-            "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그가 건네는 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
+            "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 태국 시네필 상당수가 AI로 ‘완전 복원’을 시도한다며, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 아카이브에는 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했고, CFA와 협업할 여지도 열어 뒀다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Ranabaali's hybrid AI VFX\nfrom a new Hyderabad studio",
-          "body": "A new Hyderabad studio delivered 800+ shots for the period drama Ranabaali, 15 made fully with generative tools.",
-          "mini_headline": "Ranabaali's hybrid AI VFX",
+          "headline": "China Film Archive bets on\nAI restoration at scale",
+          "body": "China's film archive unveiled in-house AI restoration tools, as Thailand's archive warned AI can invent false detail.",
+          "mini_headline": "China archive bets on\nAI restoration",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "'Ranabaali' VFX images courtesy of Pavankumar Balagam."
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "For Ranabaali, Mythri Brahmaand had to build a 19th-century colonial port from partial sets and greenscreen, fill its harbor with steamships and open sea, and then set it on fire. It was the studio's first film, and Mythri Brahmaand had only opened in February. Directed by Rahul Sankrityan, the Telugu-language period action drama opened in theaters October 16 and is now streaming on Netflix."
+                "x": "The China Film Archive (CFA) presented AI-assisted restoration software it developed in-house at the 8th Hainan Island International Film Festival, while the Thai Film Archive warned that AI can invent details that contradict a film’s historical record."
               },
               {
                 "t": "p",
-                "x": "On Ranabaali, the studio delivered more than 800 shots. With no local render farm, simulating all that water in Houdini wasn't practical; a single sim ran past two terabytes. So the team built a hybrid pipeline, using Unreal Engine for waves matched to the real beach line and AI tools for water and fire, then converting the AI footage from 8-bit to the 10-bit their ACES pipeline required. Fifteen shots were made entirely with AI."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+                "x": "Zuo Ying, a restoration expert at the CFA, said the software works in three steps: automated restoration, manual touch-ups and a final review. The goal is to let it “rapidly take on tasks beyond human capacity, allowing us to achieve a scale and volume of restoration work that was previously almost impossible.” “We aim to handle 90% of the work with it,” Zuo said."
               },
               {
                 "t": "p",
-                "x": "Balagam lists ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM and Nano Banana Pro. \"To keep the AI work controllable, we tied it to our own 3D and Unreal renders,\" using normal passes to relight and Unreal depth passes for defocus. The traditional work didn't go away: the team still tracked, prepped and pre-comped every shot and ran hundreds of Houdini simulations."
+                "x": "The CFA’s Digital Restoration Workshop, founded in 2006, has restored more than 500 films in 2K resolution or higher, including Fei Mu’s 1948 classic “Spring in a Small Town,” restored with AI assistance."
               },
               {
                 "t": "p",
-                "x": "\"We showed the AI layers on their own first, completely photoreal, so the filmmakers could judge the quality of the elements before anything was combined.\" His advice: \"Fundamentals still matter: tracking, compositing, lighting and 3D.\""
+                "x": "Sanchai Chotirosseranee, deputy director of the Thai Film Archive (TFA), said many Thai cinephiles attempt ‘full restorations’ using AI, during which “AI ends up generating new imagery and fabricating details that can contradict the original historical record.” He said archives have a “responsibility to inform the public that these are AI-generated images, not authentic restorations,” and that he is open to collaborating with the CFA."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
-          "body": "시대극 Ranabaali 800여 샷 가운데 15샷은 생성형 도구만으로 만들었다.",
-          "mini_headline": "Ranabaali의 하이브리드 AI VFX",
+          "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
+          "body": "중국 필름 아카이브는 AI 복원 도구를 공개했고 태국은 AI 날조를 경고했다.",
+          "mini_headline": "중국, AI 복원에 승부",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Mythri Brahmaand는 Ranabaali에서 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 세우고, 그 항구를 증기선과 탁 트인 바다로 채운 다음 불까지 질러야 했다. 2월에야 문을 연 Mythri Brahmaand의 첫 영화였다. Rahul Sankrityan이 연출한 텔루구어(Telugu-language) 시대 액션 드라마로, 10월 16일 극장에 걸렸고 지금은 Netflix에서 볼 수 있다."
+                "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 직접 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 맞지 않는 디테일을 지어낼 수 있다고 경고했다."
               },
               {
                 "t": "p",
-                "x": "스튜디오가 Ranabaali에 넘긴 샷은 800개가 넘는다. 현지에 렌더 팜이 없으니 그 많은 물을 Houdini로 시뮬레이션하기는 무리였다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 팀이 하이브리드 파이프라인을 꾸린 이유다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들었고, AI 영상은 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 바꿨다. 열다섯 샷은 처음부터 끝까지 AI로 만들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+                "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 돌아간다고 설명했다. 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이 목표다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 했다."
               },
               {
                 "t": "p",
-                "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제하려고 우리 자체 3D와 Unreal 렌더에 묶었다”고 그는 말한다. 조명은 노멀 패스로 다시 입혔고, 초점 흐림은 Unreal 뎁스 패스로 만들었다. 그렇다고 전통적인 작업이 사라지지는 않았다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며 Houdini 시뮬레이션도 수백 번 돌렸다."
+                "x": "2006년 문을 연 CFA 디지털 복원 워크숍은 500편이 넘는 영화를 2K 이상 해상도로 복원했다. 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 AI의 도움을 받아 이곳에서 되살아났다."
               },
               {
                 "t": "p",
-                "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그가 건네는 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Hyderabad新興社の\nハイブリッドAI VFX",
-          "body": "時代劇Ranabaaliの800超のショットのうち15は生成ツールだけで作られた。",
-          "mini_headline": "RanabaaliのハイブリッドAI VFX",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "『Ranabaali』VFX画像提供：Pavankumar Balagam。"
-              },
-              {
-                "t": "p",
-                "x": "Ranabaaliのために、Mythri Brahmaandは部分的なセットとグリーンスクリーンから19世紀（19th-century）の植民地の港を築き、港を蒸気船と外洋で埋め、さらに火を放たなければならなかった。同スタジオにとって初の映画で、Mythri Brahmaandは2月に開業したばかりだった。Rahul Sankrityan監督によるこのテルグ語（Telugu-language）の時代アクションドラマは10月16日に劇場公開され、現在はNetflixで配信中だ。"
-              },
-              {
-                "t": "p",
-                "x": "Ranabaaliでスタジオは800を超えるショットを納品した。ローカルのレンダーファームがなく、あれだけの水をHoudiniでシミュレーションするのは現実的ではなかった。一つのシミュレーションが二テラバイトを超えたほどだ。そこでチームはハイブリッドなパイプラインを組んだ。実際の海岸線に合わせた波にはUnreal Engineを、水と炎にはAIツールを使い、AI映像を8-bitからACESパイプラインが求める10-bitへ変換した。十五のショットは完全にAIで作られた。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
-              },
-              {
-                "t": "p",
-                "x": "Balagamが挙げるのはComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM、Nano Banana Proだ。「AIの作業を制御可能に保つため、自社の3DとUnrealのレンダーに結びつけた」といい、ノーマルパスでリライティングし、Unrealのデプスパスでデフォーカスをかけた。従来の作業がなくなったわけではない。チームは今もすべてのショットをトラッキングし、プレップし、プリコンプし、Houdiniのシミュレーションを何百回も回した。"
-              },
-              {
-                "t": "p",
-                "x": "「まずAIレイヤーだけを、完全なフォトリアルで見せた。そうすれば、何かを合成する前に映画製作者たちが要素の品質を判断できる」。彼の助言は「基礎は今も重要だ。トラッキング、コンポジット、ライティング、そして3Dだ」。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Hyderabad新工作室\n打造混合AI VFX",
-          "body": "时代剧Ranabaali的800多个镜头中，有15个完全由生成式工具制作。",
-          "mini_headline": "Ranabaali的混合AI VFX",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "《Ranabaali》VFX图片由Pavankumar Balagam提供。"
-              },
-              {
-                "t": "p",
-                "x": "为了Ranabaali，Mythri Brahmaand要用局部布景和绿幕搭出一座19世纪（19th-century）殖民港口，在港湾里填满蒸汽船和开阔海面，再把它点燃。这是该工作室的第一部电影，而Mythri Brahmaand2月才刚成立。这部由Rahul Sankrityan执导的泰卢固语（Telugu-language）时代动作剧于10月16日在影院上映，目前在Netflix上播出。"
-              },
-              {
-                "t": "p",
-                "x": "在Ranabaali中，工作室交付了800多个镜头。由于本地没有渲染农场，用Houdini模拟那么多水并不现实；单次模拟就超过两太字节。于是团队搭建了混合流程：用Unreal Engine制作与真实海岸线吻合的海浪，用AI工具生成水和火，再把AI素材从8-bit转换为其ACES流程所需的10-bit。有十五个镜头完全由AI制作。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
-              },
-              {
-                "t": "p",
-                "x": "Balagam列出的工具包括ComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM和Nano Banana Pro。“为了让AI工作可控，我们把它与自己的3D和Unreal渲染绑定在一起。”团队用法线通道重新打光，用Unreal深度通道做虚焦。传统工作并没有消失：团队仍对每个镜头进行跟踪、预处理和预合成，并运行了数百次Houdini模拟。"
-              },
-              {
-                "t": "p",
-                "x": "“我们先单独展示AI图层，完全照片级真实，让电影人在任何合成之前就能判断各元素的质量。”他的建议是：“基本功依然重要：跟踪、合成、灯光和3D。”"
+                "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 태국 시네필 상당수가 AI로 ‘완전 복원’을 시도한다며, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 아카이브에는 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했고, CFA와 협업할 여지도 열어 뒀다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Los VFX híbridos con IA de\nRanabaali, hechos en Hyderabad",
-          "body": "Un nuevo estudio de Hyderabad entregó 800+ tomas para Ranabaali; 15 se hicieron solo con herramientas generativas.",
-          "mini_headline": "Los VFX híbridos con IA de Ranabaali",
+          "headline": "China Film Archive apuesta por\nla restauración con AI a escala",
+          "body": "El archivo de cine de China presentó herramientas de restauración con AI y el de Tailandia alertó de detalles falsos.",
+          "mini_headline": "China apuesta por la restauración con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "Imágenes de VFX de 'Ranabaali' cortesía de Pavankumar Balagam."
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Para Ranabaali, Mythri Brahmaand tuvo que construir un puerto colonial del siglo XIX (19th-century) a partir de decorados parciales y pantalla verde, llenar su bahía de barcos de vapor y mar abierto, y después prenderle fuego. Era la primera película del estudio, y Mythri Brahmaand había abierto apenas en febrero. Dirigido por Rahul Sankrityan, el drama de acción de época en telugu (Telugu-language) se estrenó en cines el 16 de octubre y ahora está disponible en Netflix."
+                "x": "El China Film Archive (CFA) presentó en el 8.º Festival Internacional de Cine de la Isla de Hainan un software de restauración AI-assisted (asistido por AI) desarrollado internamente, mientras que el Thai Film Archive advirtió que la AI puede inventar detalles que contradicen el registro histórico de una película."
               },
               {
                 "t": "p",
-                "x": "En Ranabaali, el estudio entregó más de 800 tomas. Sin una granja de render local, simular toda esa agua en Houdini no era práctico; una sola simulación superó los dos terabytes. Así que el equipo montó un pipeline híbrido: Unreal Engine para olas ajustadas a la línea de playa real y herramientas de IA para el agua y el fuego, y después convirtió el material de IA de 8-bit a los 10-bit que exigía su pipeline ACES. Quince tomas se hicieron por completo con IA."
+                "x": "Zuo Ying, especialista en restauración del CFA, explicó que el software funciona en tres pasos: restauración automatizada, retoques manuales y una revisión final. El objetivo es que pueda “asumir rápidamente tareas que superan la capacidad humana, lo que nos permite alcanzar una escala y un volumen de trabajo de restauración que antes eran casi imposibles”. “Aspiramos a gestionar el 90% del trabajo con él”, dijo Zuo."
               },
+              {
+                "t": "p",
+                "x": "El Taller de Restauración Digital del CFA, fundado en 2006, ha restaurado más de 500 películas en resolución 2K o superior, entre ellas el clásico de 1948 de Fei Mu “Spring in a Small Town” (Primavera en una pequeña ciudad), restaurado con ayuda de AI."
+              },
+              {
+                "t": "p",
+                "x": "Sanchai Chotirosseranee, subdirector del Thai Film Archive (TFA), señaló que muchos cinéfilos tailandeses intentan ‘restauraciones completas’ con AI, en las que “la AI acaba generando imágenes nuevas e inventando detalles que pueden contradecir el registro histórico original”. Afirmó que los archivos tienen la “responsabilidad de informar al público de que se trata de imágenes AI-generated (generadas por AI), no de restauraciones auténticas”, y que está abierto a colaborar con el CFA."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "中国電影資料館、\nAI修復の大規模化へ",
+          "body": "中国電影資料館が自社開発のAI修復ツールを公開、タイ側はAIの捏造を警告した。",
+          "mini_headline": "中国の資料館、AI修復に賭ける",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
+              {
+                "t": "p",
+                "x": "中国電影資料館（CFA）は第8回海南島国際映画祭で、自社開発した AI-assisted（AI支援）修復ソフトウェアを披露した。一方、タイ映画アーカイブは、AIが映画の歴史的記録と矛盾する細部を捏造しかねないと警告した。"
+              },
+              {
+                "t": "p",
+                "x": "CFAの修復専門家である左瑩（Zuo Ying）氏によれば、このソフトウェアは自動修復、手作業による補正、最終確認という三つの段階で動作する。狙いは「人間の能力を超える作業を迅速に担わせ、これまでほぼ不可能だった規模と量の修復作業を実現すること」だという。「作業の90%をこれで処理することを目指している」と左氏は語った。"
+              },
+              {
+                "t": "p",
+                "x": "2006年に設立されたCFAのデジタル修復工房は、2K 以上の解像度で500本を超える作品を修復してきた。その中には、AIの支援を受けて修復された費穆（Fei Mu）監督の1948年の名作『小城之春（Spring in a Small Town）』も含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "タイ映画アーカイブ（TFA）の副所長サンチャイ・チョーティロッセラニー（Sanchai Chotirosseranee）氏は、多くのタイの映画ファンがAIを使って「完全修復」を試みているが、その過程で「AIが新たな映像を生成し、元の歴史的記録と矛盾しかねない細部を捏造してしまう」と述べた。アーカイブには「これらは AI-generated（AI生成）の画像であって本物の修復ではないと一般に伝える責任」があるとし、CFAとの協力にも前向きだと語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "中国电影资料馆押注\n大规模AI修复",
+          "body": "中国电影资料馆发布自研AI修复工具，泰国电影资料馆则警告AI可能捏造虚假细节。",
+          "mini_headline": "中国电影资料馆押注AI修复",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Balagam enumera ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM y Nano Banana Pro. «Para que el trabajo con IA fuera controlable, lo atamos a nuestros propios renders 3D y de Unreal», con pases de normales para reiluminar y pases de profundidad de Unreal para el desenfoque. El trabajo tradicional no desapareció: el equipo siguió haciendo tracking, preparación y precomposición de cada toma, y ejecutó cientos de simulaciones en Houdini."
+                "x": "中国电影资料馆（CFA）在第8届海南岛国际电影节上展示了自主研发的 AI-assisted（AI辅助）修复软件；与此同时，泰国电影资料馆警告称，AI可能捏造与影片历史记录相矛盾的细节。"
               },
               {
                 "t": "p",
-                "x": "«Primero mostramos las capas de IA por separado, completamente fotorrealistas, para que los cineastas pudieran juzgar la calidad de los elementos antes de combinar nada». Su consejo: «Los fundamentos siguen importando: tracking, composición, iluminación y 3D»."
+                "x": "CFA修复专家左瑛（Zuo Ying）表示，该软件分三个步骤运行：自动修复、人工精修和最终审核。其目标是让它“迅速承担超出人力的任务，使我们能够实现过去几乎不可能达到的修复规模和数量”。左瑛说：“我们希望用它完成90%的工作。”"
+              },
+              {
+                "t": "p",
+                "x": "CFA数字修复工作室成立于2006年，已以2K 及以上分辨率修复了500多部影片，其中包括借助AI修复的费穆（Fei Mu）1948年经典之作《小城之春》（Spring in a Small Town）。"
+              },
+              {
+                "t": "p",
+                "x": "泰国电影资料馆（TFA）副馆长桑柴·乔蒂罗塞拉尼（Sanchai Chotirosseranee）表示，许多泰国影迷尝试用AI进行“完整修复”，在此过程中“AI最终会生成新的画面并捏造细节，而这些细节可能与原始历史记录相矛盾”。他说，资料馆有“责任告知公众，这些是 AI-generated（AI生成）的图像，而非真正的修复”，并表示愿意与CFA开展合作。"
               }
             ]
           }
@@ -247,157 +193,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Hyderabad 신생사의\n하이브리드 AI VFX",
-          "body": "시대극 Ranabaali의 800여 샷 중 15샷은 생성형 도구로만 만들었다.",
-          "mini_headline": "Ranabaali의 하이브리드 AI VFX",
+          "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
+          "body": "중국 필름 아카이브가 AI 복원 도구를 공개했고, 태국은 AI 날조를 경고했다.",
+          "mini_headline": "중국, AI 복원에 승부",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "'Ranabaali' VFX 이미지 제공: Pavankumar Balagam."
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Ranabaali를 위해 Mythri Brahmaand는 일부 세트와 그린스크린으로 19세기(19th-century) 식민지 항구를 짓고, 항구를 증기선과 탁 트인 바다로 채운 뒤 불까지 질러야 했다. 이 스튜디오의 첫 영화였고, Mythri Brahmaand는 2월에야 문을 연 참이었다. Rahul Sankrityan이 연출한 이 텔루구어(Telugu-language) 시대 액션 드라마는 10월 16일 극장에서 개봉했고 지금은 Netflix에서 스트리밍 중이다."
+                "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 자체 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 어긋나는 디테일을 지어낼 수 있다고 경고했다."
               },
               {
                 "t": "p",
-                "x": "스튜디오는 Ranabaali에 800개가 넘는 샷을 납품했다. 현지에 렌더 팜이 없어 그 많은 물을 Houdini로 시뮬레이션하기는 현실적이지 않았다. 시뮬레이션 하나가 두 테라바이트를 넘겼다. 그래서 팀은 하이브리드 파이프라인을 꾸렸다. 실제 해안선에 맞춘 파도는 Unreal Engine으로, 물과 불은 AI 도구로 만들고, AI 영상을 8-bit에서 ACES 파이프라인이 요구하는 10-bit로 변환했다. 열다섯 샷은 전부 AI로 만들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+                "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 작동한다고 설명했다. 목표는 이 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 말했다."
               },
               {
                 "t": "p",
-                "x": "Balagam이 꼽은 도구는 ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM, Nano Banana Pro다. “AI 작업을 통제할 수 있도록 우리 자체 3D와 Unreal 렌더에 묶었다”는 것이다. 노멀 패스로 조명을 다시 입히고, Unreal 뎁스 패스로 초점 흐림을 만들었다. 전통적인 작업이 사라진 것은 아니다. 팀은 여전히 모든 샷을 트래킹하고 프렙하고 프리컴프했으며, Houdini 시뮬레이션도 수백 번 돌렸다."
+                "x": "2006년 설립된 CFA 디지털 복원 워크숍은 2K 이상 해상도로 500편이 넘는 영화를 복원했다. 여기에는 AI의 도움으로 복원한 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 포함된다."
               },
               {
                 "t": "p",
-                "x": "“AI 레이어를 먼저 따로, 완전한 포토리얼로 보여 줘서 제작진이 합성 전에 요소의 품질을 판단할 수 있게 했다.” 그의 조언은 이렇다. “기본기는 여전히 중요하다. 트래킹, 합성, 라이팅, 그리고 3D다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Hyderabad新興社の\nハイブリッドAI VFX",
-          "body": "時代劇Ranabaaliの800超のショットのうち15は生成ツールだけで作られた。",
-          "mini_headline": "RanabaaliのハイブリッドAI VFX",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "『Ranabaali』VFX画像提供：Pavankumar Balagam。"
-              },
-              {
-                "t": "p",
-                "x": "Ranabaaliのために、Mythri Brahmaandは部分的なセットとグリーンスクリーンから19世紀（19th-century）の植民地の港を築き、港を蒸気船と外洋で埋め、さらに火を放たなければならなかった。同スタジオにとって初の映画で、Mythri Brahmaandは2月に開業したばかりだった。Rahul Sankrityan監督によるこのテルグ語（Telugu-language）の時代アクションドラマは10月16日に劇場公開され、現在はNetflixで配信中だ。"
-              },
-              {
-                "t": "p",
-                "x": "Ranabaaliでスタジオは800を超えるショットを納品した。ローカルのレンダーファームがなく、あれだけの水をHoudiniでシミュレーションするのは現実的ではなかった。一つのシミュレーションが二テラバイトを超えたほどだ。そこでチームはハイブリッドなパイプラインを組んだ。実際の海岸線に合わせた波にはUnreal Engineを、水と炎にはAIツールを使い、AI映像を8-bitからACESパイプラインが求める10-bitへ変換した。十五のショットは完全にAIで作られた。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
-              },
-              {
-                "t": "p",
-                "x": "Balagamが挙げるのはComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM、Nano Banana Proだ。「AIの作業を制御可能に保つため、自社の3DとUnrealのレンダーに結びつけた」といい、ノーマルパスでリライティングし、Unrealのデプスパスでデフォーカスをかけた。従来の作業がなくなったわけではない。チームは今もすべてのショットをトラッキングし、プレップし、プリコンプし、Houdiniのシミュレーションを何百回も回した。"
-              },
-              {
-                "t": "p",
-                "x": "「まずAIレイヤーだけを、完全なフォトリアルで見せた。そうすれば、何かを合成する前に映画製作者たちが要素の品質を判断できる」。彼の助言は「基礎は今も重要だ。トラッキング、コンポジット、ライティング、そして3Dだ」。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Hyderabad新工作室\n打造混合AI VFX",
-          "body": "时代剧Ranabaali的800多个镜头中，有15个完全由生成式工具制作。",
-          "mini_headline": "Ranabaali的混合AI VFX",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "《Ranabaali》VFX图片由Pavankumar Balagam提供。"
-              },
-              {
-                "t": "p",
-                "x": "为了Ranabaali，Mythri Brahmaand要用局部布景和绿幕搭出一座19世纪（19th-century）殖民港口，在港湾里填满蒸汽船和开阔海面，再把它点燃。这是该工作室的第一部电影，而Mythri Brahmaand2月才刚成立。这部由Rahul Sankrityan执导的泰卢固语（Telugu-language）时代动作剧于10月16日在影院上映，目前在Netflix上播出。"
-              },
-              {
-                "t": "p",
-                "x": "在Ranabaali中，工作室交付了800多个镜头。由于本地没有渲染农场，用Houdini模拟那么多水并不现实；单次模拟就超过两太字节。于是团队搭建了混合流程：用Unreal Engine制作与真实海岸线吻合的海浪，用AI工具生成水和火，再把AI素材从8-bit转换为其ACES流程所需的10-bit。有十五个镜头完全由AI制作。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
-              },
-              {
-                "t": "p",
-                "x": "Balagam列出的工具包括ComfyUI、Seedream、Seedance、LTX Video、Luma Labs、Beeble、Runway、SAM和Nano Banana Pro。“为了让AI工作可控，我们把它与自己的3D和Unreal渲染绑定在一起。”团队用法线通道重新打光，用Unreal深度通道做虚焦。传统工作并没有消失：团队仍对每个镜头进行跟踪、预处理和预合成，并运行了数百次Houdini模拟。"
-              },
-              {
-                "t": "p",
-                "x": "“我们先单独展示AI图层，完全照片级真实，让电影人在任何合成之前就能判断各元素的质量。”他的建议是：“基本功依然重要：跟踪、合成、灯光和3D。”"
+                "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 많은 태국 시네필이 AI로 ‘완전 복원’을 시도하는데, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 그는 아카이브에 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했으며, CFA와의 협업에도 열려 있다고 밝혔다."
               }
             ]
           }
         },
         "es": {
-          "headline": "Los VFX híbridos con IA de\nRanabaali, hechos en Hyderabad",
-          "body": "Un nuevo estudio de Hyderabad entregó 800+ tomas para Ranabaali; 15 se hicieron solo con herramientas generativas.",
-          "mini_headline": "Los VFX híbridos con IA de Ranabaali",
+          "headline": "China Film Archive apuesta por\nla restauración con AI a escala",
+          "body": "El archivo de cine de China presentó herramientas de restauración con AI y el de Tailandia alertó de detalles falsos.",
+          "mini_headline": "China apuesta por la restauración con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082032-035rbr083170v022after-1280-1280.jpg",
-                "cap": "Imágenes de VFX de 'Ranabaali' cortesía de Pavankumar Balagam."
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Para Ranabaali, Mythri Brahmaand tuvo que construir un puerto colonial del siglo XIX (19th-century) a partir de decorados parciales y pantalla verde, llenar su bahía de barcos de vapor y mar abierto, y después prenderle fuego. Era la primera película del estudio, y Mythri Brahmaand había abierto apenas en febrero. Dirigido por Rahul Sankrityan, el drama de acción de época en telugu (Telugu-language) se estrenó en cines el 16 de octubre y ahora está disponible en Netflix."
+                "x": "El China Film Archive (CFA) presentó en el 8.º Festival Internacional de Cine de la Isla de Hainan un software de restauración AI-assisted (asistido por AI) desarrollado internamente, mientras que el Thai Film Archive advirtió que la AI puede inventar detalles que contradicen el registro histórico de una película."
               },
               {
                 "t": "p",
-                "x": "En Ranabaali, el estudio entregó más de 800 tomas. Sin una granja de render local, simular toda esa agua en Houdini no era práctico; una sola simulación superó los dos terabytes. Así que el equipo montó un pipeline híbrido: Unreal Engine para olas ajustadas a la línea de playa real y herramientas de IA para el agua y el fuego, y después convirtió el material de IA de 8-bit a los 10-bit que exigía su pipeline ACES. Quince tomas se hicieron por completo con IA."
+                "x": "Zuo Ying, especialista en restauración del CFA, explicó que el software funciona en tres pasos: restauración automatizada, retoques manuales y una revisión final. El objetivo es que pueda “asumir rápidamente tareas que superan la capacidad humana, lo que nos permite alcanzar una escala y un volumen de trabajo de restauración que antes eran casi imposibles”. “Aspiramos a gestionar el 90% del trabajo con él”, dijo Zuo."
               },
+              {
+                "t": "p",
+                "x": "El Taller de Restauración Digital del CFA, fundado en 2006, ha restaurado más de 500 películas en resolución 2K o superior, entre ellas el clásico de 1948 de Fei Mu “Spring in a Small Town” (Primavera en una pequeña ciudad), restaurado con ayuda de AI."
+              },
+              {
+                "t": "p",
+                "x": "Sanchai Chotirosseranee, subdirector del Thai Film Archive (TFA), señaló que muchos cinéfilos tailandeses intentan ‘restauraciones completas’ con AI, en las que “la AI acaba generando imágenes nuevas e inventando detalles que pueden contradecir el registro histórico original”. Afirmó que los archivos tienen la “responsabilidad de informar al público de que se trata de imágenes AI-generated (generadas por AI), no de restauraciones auténticas”, y que está abierto a colaborar con el CFA."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "中国電影資料館、\nAI修復の大規模化へ",
+          "body": "中国電影資料館が自社開発のAI修復ツールを公開、タイ側はAIの捏造を警告した。",
+          "mini_headline": "中国の資料館、AI修復に賭ける",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260before-1280-1280.jpg?itok=g-alSuvd"
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
+              {
+                "t": "p",
+                "x": "中国電影資料館（CFA）は第8回海南島国際映画祭で、自社開発した AI-assisted（AI支援）修復ソフトウェアを披露した。一方、タイ映画アーカイブは、AIが映画の歴史的記録と矛盾する細部を捏造しかねないと警告した。"
+              },
+              {
+                "t": "p",
+                "x": "CFAの修復専門家である左瑩（Zuo Ying）氏によれば、このソフトウェアは自動修復、手作業による補正、最終確認という三つの段階で動作する。狙いは「人間の能力を超える作業を迅速に担わせ、これまでほぼ不可能だった規模と量の修復作業を実現すること」だという。「作業の90%をこれで処理することを目指している」と左氏は語った。"
+              },
+              {
+                "t": "p",
+                "x": "2006年に設立されたCFAのデジタル修復工房は、2K 以上の解像度で500本を超える作品を修復してきた。その中には、AIの支援を受けて修復された費穆（Fei Mu）監督の1948年の名作『小城之春（Spring in a Small Town）』も含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "タイ映画アーカイブ（TFA）の副所長サンチャイ・チョーティロッセラニー（Sanchai Chotirosseranee）氏は、多くのタイの映画ファンがAIを使って「完全修復」を試みているが、その過程で「AIが新たな映像を生成し、元の歴史的記録と矛盾しかねない細部を捏造してしまう」と述べた。アーカイブには「これらは AI-generated（AI生成）の画像であって本物の修復ではないと一般に伝える責任」があるとし、CFAとの協力にも前向きだと語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "中国电影资料馆押注\n大规模AI修复",
+          "body": "中国电影资料馆发布自研AI修复工具，泰国电影资料馆则警告AI可能捏造虚假细节。",
+          "mini_headline": "中国电影资料馆押注AI修复",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline/public/image/attached/1082032-036rbr083260v028after-1280-1280.jpg?itok=zjqjkiPR"
+                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
               },
               {
                 "t": "p",
-                "x": "Balagam enumera ComfyUI, Seedream, Seedance, LTX Video, Luma Labs, Beeble, Runway, SAM y Nano Banana Pro. «Para que el trabajo con IA fuera controlable, lo atamos a nuestros propios renders 3D y de Unreal», con pases de normales para reiluminar y pases de profundidad de Unreal para el desenfoque. El trabajo tradicional no desapareció: el equipo siguió haciendo tracking, preparación y precomposición de cada toma, y ejecutó cientos de simulaciones en Houdini."
+                "x": "中国电影资料馆（CFA）在第8届海南岛国际电影节上展示了自主研发的 AI-assisted（AI辅助）修复软件；与此同时，泰国电影资料馆警告称，AI可能捏造与影片历史记录相矛盾的细节。"
               },
               {
                 "t": "p",
-                "x": "«Primero mostramos las capas de IA por separado, completamente fotorrealistas, para que los cineastas pudieran juzgar la calidad de los elementos antes de combinar nada». Su consejo: «Los fundamentos siguen importando: tracking, composición, iluminación y 3D»."
+                "x": "CFA修复专家左瑛（Zuo Ying）表示，该软件分三个步骤运行：自动修复、人工精修和最终审核。其目标是让它“迅速承担超出人力的任务，使我们能够实现过去几乎不可能达到的修复规模和数量”。左瑛说：“我们希望用它完成90%的工作。”"
+              },
+              {
+                "t": "p",
+                "x": "CFA数字修复工作室成立于2006年，已以2K 及以上分辨率修复了500多部影片，其中包括借助AI修复的费穆（Fei Mu）1948年经典之作《小城之春》（Spring in a Small Town）。"
+              },
+              {
+                "t": "p",
+                "x": "泰国电影资料馆（TFA）副馆长桑柴·乔蒂罗塞拉尼（Sanchai Chotirosseranee）表示，许多泰国影迷尝试用AI进行“完整修复”，在此过程中“AI最终会生成新的画面并捏造细节，而这些细节可能与原始历史记录相矛盾”。他说，资料馆有“责任告知公众，这些是 AI-generated（AI生成）的图像，而非真正的修复”，并表示愿意与CFA开展合作。"
               }
             ]
           }
@@ -405,189 +315,219 @@
       }
     },
     {
-      "id": "renderman28-gpu-ai-denoiser",
+      "id": "beyond-fest-no-ai-stance",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "RenderMan 28,\nAI 디노이저 GPU로",
-      "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다.",
-      "mini_headline": "RenderMan 28 GPU 디노이저",
+      "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
+      "body": "로스앤젤레스 장르 영화제가 AI-made 도둑질을 돕느니 상영을 접겠다고 밝혔다.",
+      "mini_headline": "Beyond Fest, AI 영화 거부",
       "tool": "Movies",
-      "source": "CG Channel",
-      "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "video",
-            "yt": "j1RypPwwYoQ"
+            "t": "img",
+            "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+            "cap": "Beyond Fest 2022"
           },
           {
             "t": "p",
-            "x": "Pixar가 시각효과·애니메이션용 대형 프로덕션 렌더러 RenderMan의 최신 버전 RenderMan 28.0을 내놓았다. RenderMan의 CPU/GPU 엔진 XPU가 빨라졌고, XPU의 CPU 모드가 기존 RIS 엔진 대신 Windows와 Linux의 기본 렌더러를 맡는다. Pixar는 XPU가 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”고 밝혔다."
+            "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 자연스러운 일로 굳혀 가는 사이 Beyond Fest는 사람이 만든 예술 쪽에 섰다."
           },
           {
             "t": "p",
-            "x": "XPU에는 조명 수백만 개까지 감당하는 새 라이트 선택 시스템, 체크포인트에서 렌더를 이어 가는 옵션도 들어갔다. USD와 Hydra 경로로 Gaussian Splats를 네이티브 렌더링할 수도 있다."
+            "x": "로스앤젤레스의 이 영화제는 금요일 AI-generated 영화를 다룬 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언했다. 이를 “개똥”이라고도 불렀다."
           },
           {
             "t": "p",
-            "x": "XPU와 RIS에 함께 적용된 변화도 있다. RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번에 새 학습 데이터 세트가 더해졌다. 기존 OptiX 디노이저는 빠졌다."
+            "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
           },
           {
             "t": "p",
-            "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 돈다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
+            "x": "AI가 저작권 자료를 표절하고 할리우드 안팎의 일자리를 위협한다는 우려는 계속 나오고 있다. 최근에는 AI 업계 종사자들 사이에서 이대로 발전이 이어지면 “십억 명의 죽음을 초래할 수 있다”는 경고까지 나왔다. Beyond Fest의 성명은 이런 분위기 속에서 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI를 엄격히 감독하고 통제하도록 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI를 둘러싼 우려를 “사기”라며 일축해 왔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "RenderMan 28 puts its AI\ndenoiser on the GPU",
-          "body": "Pixar's RenderMan 28 runs its AI denoiser, trained on studio production data, interactively on the GPU.",
-          "mini_headline": "RenderMan 28 GPU denoiser",
+          "headline": "Beyond Fest would rather fold\nthan spotlight AI films",
+          "body": "The Los Angeles genre festival said it would rather never screen another film than back AI-made creative theft.",
+          "mini_headline": "Beyond Fest rejects\nAI films",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar has released RenderMan 28.0, the latest version of its heavyweight production renderer for visual effects and animation. The update improves the performance of XPU, RenderMan's CPU/GPU engine, whose CPU mode becomes the default renderer on Windows and Linux, in place of the older RIS engine. According to Pixar, XPU \"routinely [delivers] 2–10x faster render times\"."
+                "x": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art."
               },
               {
                 "t": "p",
-                "x": "XPU also gets a new light selection system that scales to millions of lights; the option to resume renders from checkpoints; and support for rendering Gaussian Splats, natively via the USD and Hydra pathway."
+                "x": "On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,’” which they called “dogshit” in response to a post about an AI-generated film."
               },
               {
                 "t": "p",
-                "x": "Changes common to both XPU and RIS include the fact that the AI denoiser introduced in RenderMan 25 is now GPU-accelerated, making it possible to use for interactive denoising. GPU denoising requires a NVIDIA GPU from the Ampere generation or newer. The denoiser is trained on production data from ILM, Pixar and Walt Disney Animation Studios, and the update also introduces new training data sets. The existing OptiX denoiser has now been removed."
+                "x": "“We’d rather fold and never screen another movie than support creative theft repackaged as ‘AI filmmaking.’ Anyway, go see WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE or BEHEMOTH! instead of this dogshit.”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks gets new tools for adding painterly smears, and RenderMan now runs natively on Apple Silicon. New perpetual and node-locked floating licenses cost $845, including 12 months' maintenance. There is also a free non-commercial edition."
+                "x": "Beyond Fest’s statement comes amid ongoing concerns around AI’s plagiarism of copyrighted materials and the threat it poses to jobs in Hollywood and beyond, as well as recent warnings from those working in AI that continued progress could “cause a billion deaths.”"
+              },
+              {
+                "t": "p",
+                "x": "California Gov. Gavin Newsom signed an executive order in September to fast-track stringent oversight and control of AI, including “an emergency shutoff, or ‘kill switch,’ for frontier models.” On a federal level, Trump has brushed off concerns about AI as “a hoax.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "RenderMan 28,\nAI 디노이저 GPU로",
-          "body": "RenderMan 28은 제작 데이터로 학습한 AI 디노이저를 GPU에서 돌린다.",
-          "mini_headline": "RenderMan 28 GPU 디노이저",
+          "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
+          "body": "로스앤젤레스 장르 영화제가 AI-made 도둑질을 돕느니 상영을 접겠다고 밝혔다.",
+          "mini_headline": "Beyond Fest, AI 영화 거부",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar가 시각효과·애니메이션용 대형 프로덕션 렌더러 RenderMan의 최신 버전 RenderMan 28.0을 내놓았다. RenderMan의 CPU/GPU 엔진 XPU가 빨라졌고, XPU의 CPU 모드가 기존 RIS 엔진 대신 Windows와 Linux의 기본 렌더러를 맡는다. Pixar는 XPU가 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”고 밝혔다."
+                "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 자연스러운 일로 굳혀 가는 사이 Beyond Fest는 사람이 만든 예술 쪽에 섰다."
               },
               {
                 "t": "p",
-                "x": "XPU에는 조명 수백만 개까지 감당하는 새 라이트 선택 시스템, 체크포인트에서 렌더를 이어 가는 옵션도 들어갔다. USD와 Hydra 경로로 Gaussian Splats를 네이티브 렌더링할 수도 있다."
+                "x": "로스앤젤레스의 이 영화제는 금요일 AI-generated 영화를 다룬 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언했다. 이를 “개똥”이라고도 불렀다."
               },
               {
                 "t": "p",
-                "x": "XPU와 RIS에 함께 적용된 변화도 있다. RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번에 새 학습 데이터 세트가 더해졌다. 기존 OptiX 디노이저는 빠졌다."
+                "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 돈다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
+                "x": "AI가 저작권 자료를 표절하고 할리우드 안팎의 일자리를 위협한다는 우려는 계속 나오고 있다. 최근에는 AI 업계 종사자들 사이에서 이대로 발전이 이어지면 “십억 명의 죽음을 초래할 수 있다”는 경고까지 나왔다. Beyond Fest의 성명은 이런 분위기 속에서 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI를 엄격히 감독하고 통제하도록 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI를 둘러싼 우려를 “사기”라며 일축해 왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RenderMan 28が\nAIデノイザーをGPUへ",
-          "body": "RenderMan 28は制作データで学習したAIデノイザーをGPUで対話的に動かす。",
-          "mini_headline": "RenderMan 28のGPUデノイザー",
+          "headline": "Beyond Fest\nAI映画より廃業を選ぶ",
+          "body": "ロサンゼルスのジャンル映画祭が、AI-madeの盗作を支えるより上映をやめると表明した。",
+          "mini_headline": "Beyond Fest、AI映画を拒否",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "PixarはRenderMan 28.0をリリースした。視覚効果とアニメーション向けの本格的なプロダクションレンダラーの最新版だ。今回のアップデートでは、RenderManのCPU/GPUエンジンであるXPUの性能が向上し、XPUのCPUモードが旧来のRISエンジンに代わってWindowsとLinuxのデフォルトレンダラーとなる。Pixarによれば、XPUは「日常的に2–10x高速なレンダー時間を［実現する］」という。"
+                "x": "デヴィッド・フィンチャー、スティーヴン・ソダーバーグ、マーティン・スコセッシといった映画界の巨匠たちがAIの利用を当たり前のものにしつつあるなか、Beyond Festは人間が作る芸術を守る立場を打ち出した。"
               },
               {
                 "t": "p",
-                "x": "XPUにはさらに、数百万のライトまでスケールする新しいライト選択システム、チェックポイントからレンダーを再開するオプション、そしてUSDとHydraの経路によるGaussian Splatsのネイティブレンダリング対応が加わった。"
+                "x": "ロサンゼルスを拠点とするこの映画祭は金曜日、AI-generatedの映画に関する投稿に応じて、「『AI映画制作』として包装し直された創作の窃盗」を取り上げないと宣言し、それを「クソ」と呼んだ。"
               },
               {
                 "t": "p",
-                "x": "XPUとRISに共通する変更として、RenderMan 25で導入されたAIデノイザーがGPUアクセラレーション（GPU-accelerated）に対応し、インタラクティブなデノイズに使えるようになった。GPUデノイズにはAmpere世代以降のNVIDIA GPUが必要だ。デノイザーはILM、Pixar、Walt Disney Animation Studiosの制作データで学習しており、今回のアップデートでは新たな学習データセットも導入された。既存のOptiXデノイザーは削除された。"
+                "x": "「『AI映画制作』として包装し直された創作の窃盗を支持するくらいなら、廃業して二度と映画を上映しないほうがましだ。とにかく、こんなクソの代わりにWERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE、あるいはBEHEMOTH!を観に行ってくれ」"
               },
               {
                 "t": "p",
-                "x": "Stylized Looksには絵画的なにじみを加える新ツールが加わり、RenderManはApple Siliconでネイティブ動作するようになった。新しい永続ライセンスとノードロック型フローティングライセンスは12か月の保守込みで$845だ。無償の非商用版もある。"
+                "x": "Beyond Festの声明は、AIによる著作権保護素材の盗用や、ハリウッド内外の雇用への脅威をめぐる懸念が続くなか、AIに携わる人々から、このまま進歩が続けば「十億人の死を招きかねない」との警告が最近出ていることを背景に出された。"
+              },
+              {
+                "t": "p",
+                "x": "カリフォルニア州のギャビン・ニューサム知事は九月、「フロンティアモデル向けの緊急停止装置、すなわち『キルスイッチ』」を含む、AIに対する厳格な監督と管理を早急に進める行政命令に署名した。連邦レベルでは、トランプ氏がAIへの懸念を「でっち上げ」だと一蹴している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RenderMan 28把\nAI降噪器搬上GPU",
-          "body": "Pixar的RenderMan 28让基于制片数据训练的AI降噪器在GPU上交互运行。",
-          "mini_headline": "RenderMan 28 GPU降噪器",
+          "headline": "Beyond Fest：\n宁可停办也不推AI片",
+          "body": "这家洛杉矶类型片影展表示，宁可再也不放映电影，也不支持AI-made的创意盗窃。",
+          "mini_headline": "Beyond Fest拒绝AI电影",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar发布了RenderMan 28.0，这是其面向视效和动画的重量级制作渲染器的最新版本。此次更新提升了RenderMan的CPU/GPU引擎XPU的性能，XPU的CPU模式将取代旧的RIS引擎，成为Windows和Linux上的默认渲染器。据Pixar称，XPU“通常能[带来]2–10x的渲染提速”。"
+                "x": "在大卫·芬奇、史蒂文·索德伯格和马丁·斯科塞斯等电影巨匠让AI使用逐渐常态化之际，Beyond Fest选择站在人类创作的艺术一边。"
               },
               {
                 "t": "p",
-                "x": "XPU还新增了可扩展到数百万盏灯光的灯光选择系统、从检查点恢复渲染的选项，并支持通过USD和Hydra路径原生渲染Gaussian Splats。"
+                "x": "这家总部位于洛杉矶的影展周五宣布，不会为“包装成‘AI电影制作’的创意盗窃”提供展示平台，并在回应一则关于AI-generated(AI生成)电影的帖子时称其为“狗屎”。"
               },
               {
                 "t": "p",
-                "x": "XPU和RIS的共同变化包括：RenderMan 25引入的AI降噪器现已支持GPU加速（GPU-accelerated），可用于交互式降噪。GPU降噪需要Ampere架构或更新的NVIDIA GPU。该降噪器基于ILM、Pixar和Walt Disney Animation Studios的制作数据训练，此次更新还引入了新的训练数据集。原有的OptiX降噪器已被移除。"
+                "x": "“我们宁可关门、再也不放映任何电影，也不会支持包装成‘AI电影制作’的创意盗窃。总之，别看这种狗屎了，去看WERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE或BEHEMOTH!吧。”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks新增了添加绘画式涂抹效果的工具，RenderMan现在也可在Apple Silicon上原生运行。新的永久许可和节点锁定浮动许可售价$845，含12个月维护。另有免费的非商业版本。"
+                "x": "Beyond Fest发表这一声明之际，外界对AI抄袭受版权保护的素材、以及其对好莱坞内外就业构成威胁的担忧持续不断，AI从业者近期也警告称，持续的进步可能“导致十亿人死亡”。"
+              },
+              {
+                "t": "p",
+                "x": "加州州长加文·纽森于九月签署行政令，加快对AI实施严格监督与控制，其中包括“针对前沿模型的紧急关闭装置，即‘终止开关’”。在联邦层面，特朗普则将对AI的担忧斥为“骗局”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "RenderMan 28 lleva su\ndenoiser de IA a la GPU",
-          "body": "RenderMan 28 de Pixar ejecuta en la GPU, de forma interactiva, su denoiser de IA entrenado con datos de producción.",
-          "mini_headline": "El denoiser en GPU de RenderMan 28",
+          "headline": "Beyond Fest prefiere cerrar\na dar espacio al cine con AI",
+          "body": "El festival de género de Los Ángeles prefiere no proyectar más cine antes que apoyar el robo creativo AI-made.",
+          "mini_headline": "Beyond Fest rechaza el cine con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar ha lanzado RenderMan 28.0, la versión más reciente de su potente renderizador de producción para efectos visuales y animación. La actualización mejora el rendimiento de XPU, el motor CPU/GPU de RenderMan, cuyo modo CPU pasa a ser el renderizador predeterminado en Windows y Linux en lugar del antiguo motor RIS. Según Pixar, XPU «[ofrece] habitualmente tiempos de render 2–10x más rápidos»."
+                "x": "Mientras titanes del cine como David Fincher, Steven Soderbergh y Martin Scorsese normalizan el uso de la AI, Beyond Fest toma partido por el arte hecho por personas."
               },
               {
                 "t": "p",
-                "x": "XPU también incorpora un nuevo sistema de selección de luces que escala a millones de luces, la opción de reanudar renders desde puntos de control y soporte para renderizar Gaussian Splats de forma nativa a través de la vía de USD y Hydra."
+                "x": "El viernes, el festival con sede en Los Ángeles declaró que no daría visibilidad al “robo creativo reempaquetado como ‘cine con AI’”, al que calificó de “mierda” en respuesta a una publicación sobre una película AI-generated (generada por AI)."
               },
               {
                 "t": "p",
-                "x": "Entre los cambios comunes a XPU y RIS está que el denoiser de IA introducido en RenderMan 25 ahora se acelera por GPU (GPU-accelerated), lo que permite usarlo para eliminar ruido de forma interactiva. El denoising por GPU requiere una GPU de NVIDIA de la generación Ampere o posterior. El denoiser está entrenado con datos de producción de ILM, Pixar y Walt Disney Animation Studios, y la actualización también introduce nuevos conjuntos de datos de entrenamiento. Se ha eliminado el denoiser OptiX existente."
+                "x": "“Preferimos cerrar y no volver a proyectar ninguna película antes que apoyar el robo creativo reempaquetado como ‘cine con AI’. En fin, vayan a ver WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE o BEHEMOTH! en lugar de esta mierda.”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks recibe nuevas herramientas para añadir manchas pictóricas, y RenderMan ahora funciona de forma nativa en Apple Silicon. Las nuevas licencias perpetuas y flotantes bloqueadas por nodo cuestan $845, con 12 meses de mantenimiento incluidos. También hay una edición gratuita no comercial."
+                "x": "La declaración de Beyond Fest llega en medio de la preocupación persistente por el plagio de material protegido por derechos de autor por parte de la AI y la amenaza que supone para el empleo en Hollywood y más allá, así como de recientes advertencias de quienes trabajan en AI de que su progreso continuo podría “causar mil millones de muertes”."
+              },
+              {
+                "t": "p",
+                "x": "El gobernador de California, Gavin Newsom, firmó en septiembre una orden ejecutiva para acelerar una supervisión y un control estrictos de la AI, que incluyen “un apagado de emergencia, o ‘kill switch’, para los modelos de frontera”. A nivel federal, Trump ha desestimado la preocupación por la AI como “un engaño”."
               }
             ]
           }
@@ -595,121 +535,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "RenderMan 28,\nAI 디노이저 GPU로",
-          "body": "RenderMan 28이 제작 데이터로 학습한 AI 디노이저를 GPU로 돌린다.",
-          "mini_headline": "RenderMan 28 GPU 디노이저",
+          "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
+          "body": "로스앤젤레스 장르 영화제는 AI-made 도둑질을 돕느니 상영을 접겠다고 했다.",
+          "mini_headline": "Beyond Fest, AI 영화 거부",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar가 시각효과와 애니메이션용 대형 프로덕션 렌더러의 최신 버전인 RenderMan 28.0을 내놓았다. 이번 업데이트는 RenderMan의 CPU/GPU 엔진인 XPU의 성능을 높였고, XPU의 CPU 모드는 기존 RIS 엔진을 대신해 Windows와 Linux의 기본 렌더러가 된다. Pixar에 따르면 XPU는 “일상적으로 2–10x 빠른 렌더 시간을 [낸다]”."
+                "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 당연한 일로 만들어 가는 가운데, Beyond Fest는 사람이 만든 예술 편에 섰다."
               },
               {
                 "t": "p",
-                "x": "XPU에는 수백만 개의 조명까지 확장되는 새 라이트 선택 시스템, 체크포인트에서 렌더를 재개하는 옵션, USD와 Hydra 경로를 통한 Gaussian Splats 네이티브 렌더링 지원도 들어갔다."
+                "x": "로스앤젤레스에 기반을 둔 이 영화제는 금요일, AI-generated 영화에 관한 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언하고, 이를 “개똥”이라고 불렀다."
               },
               {
                 "t": "p",
-                "x": "XPU와 RIS에 공통으로 적용된 변화로는 RenderMan 25에서 도입된 AI 디노이저가 이제 GPU 가속(GPU-accelerated)을 지원해 대화형 디노이징에 쓸 수 있게 됐다는 점이 있다. GPU 디노이징에는 Ampere 세대 이상의 NVIDIA GPU가 필요하다. 디노이저는 ILM, Pixar, Walt Disney Animation Studios의 제작 데이터로 학습했고, 이번 업데이트에서 새 학습 데이터 세트도 추가됐다. 기존 OptiX 디노이저는 제거됐다."
+                "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks에는 회화풍 번짐을 더하는 새 도구가 생겼고, RenderMan은 이제 Apple Silicon에서 네이티브로 실행된다. 새 영구 라이선스와 노드 고정 플로팅 라이선스는 12개월 유지보수를 포함해 $845다. 무료 비상업용 에디션도 있다."
+                "x": "Beyond Fest의 성명은 AI의 저작권 자료 표절과 할리우드 안팎의 일자리 위협에 대한 우려가 이어지는 가운데, AI 업계 종사자들 사이에서 계속된 발전이 “십억 명의 죽음을 초래할 수 있다”는 경고가 최근 나온 상황에서 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI에 대한 엄격한 감독과 통제를 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI에 대한 우려를 “사기”라며 일축해 왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "RenderMan 28が\nAIデノイザーをGPUへ",
-          "body": "RenderMan 28は制作データで学習したAIデノイザーをGPUで対話的に動かす。",
-          "mini_headline": "RenderMan 28のGPUデノイザー",
+          "headline": "Beyond Fest\nAI映画より廃業を選ぶ",
+          "body": "ロサンゼルスのジャンル映画祭が、AI-madeの盗作を支えるより上映をやめると表明した。",
+          "mini_headline": "Beyond Fest、AI映画を拒否",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "PixarはRenderMan 28.0をリリースした。視覚効果とアニメーション向けの本格的なプロダクションレンダラーの最新版だ。今回のアップデートでは、RenderManのCPU/GPUエンジンであるXPUの性能が向上し、XPUのCPUモードが旧来のRISエンジンに代わってWindowsとLinuxのデフォルトレンダラーとなる。Pixarによれば、XPUは「日常的に2–10x高速なレンダー時間を［実現する］」という。"
+                "x": "デヴィッド・フィンチャー、スティーヴン・ソダーバーグ、マーティン・スコセッシといった映画界の巨匠たちがAIの利用を当たり前のものにしつつあるなか、Beyond Festは人間が作る芸術を守る立場を打ち出した。"
               },
               {
                 "t": "p",
-                "x": "XPUにはさらに、数百万のライトまでスケールする新しいライト選択システム、チェックポイントからレンダーを再開するオプション、そしてUSDとHydraの経路によるGaussian Splatsのネイティブレンダリング対応が加わった。"
+                "x": "ロサンゼルスを拠点とするこの映画祭は金曜日、AI-generatedの映画に関する投稿に応じて、「『AI映画制作』として包装し直された創作の窃盗」を取り上げないと宣言し、それを「クソ」と呼んだ。"
               },
               {
                 "t": "p",
-                "x": "XPUとRISに共通する変更として、RenderMan 25で導入されたAIデノイザーがGPUアクセラレーション（GPU-accelerated）に対応し、インタラクティブなデノイズに使えるようになった。GPUデノイズにはAmpere世代以降のNVIDIA GPUが必要だ。デノイザーはILM、Pixar、Walt Disney Animation Studiosの制作データで学習しており、今回のアップデートでは新たな学習データセットも導入された。既存のOptiXデノイザーは削除された。"
+                "x": "「『AI映画制作』として包装し直された創作の窃盗を支持するくらいなら、廃業して二度と映画を上映しないほうがましだ。とにかく、こんなクソの代わりにWERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE、あるいはBEHEMOTH!を観に行ってくれ」"
               },
               {
                 "t": "p",
-                "x": "Stylized Looksには絵画的なにじみを加える新ツールが加わり、RenderManはApple Siliconでネイティブ動作するようになった。新しい永続ライセンスとノードロック型フローティングライセンスは12か月の保守込みで$845だ。無償の非商用版もある。"
+                "x": "Beyond Festの声明は、AIによる著作権保護素材の盗用や、ハリウッド内外の雇用への脅威をめぐる懸念が続くなか、AIに携わる人々から、このまま進歩が続けば「十億人の死を招きかねない」との警告が最近出ていることを背景に出された。"
+              },
+              {
+                "t": "p",
+                "x": "カリフォルニア州のギャビン・ニューサム知事は九月、「フロンティアモデル向けの緊急停止装置、すなわち『キルスイッチ』」を含む、AIに対する厳格な監督と管理を早急に進める行政命令に署名した。連邦レベルでは、トランプ氏がAIへの懸念を「でっち上げ」だと一蹴している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "RenderMan 28把\nAI降噪器搬上GPU",
-          "body": "Pixar的RenderMan 28让基于制片数据训练的AI降噪器在GPU上交互运行。",
-          "mini_headline": "RenderMan 28 GPU降噪器",
+          "headline": "Beyond Fest：\n宁可停办也不推AI片",
+          "body": "这家洛杉矶类型片影展表示，宁可再也不放映电影，也不支持AI-made的创意盗窃。",
+          "mini_headline": "Beyond Fest拒绝AI电影",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar发布了RenderMan 28.0，这是其面向视效和动画的重量级制作渲染器的最新版本。此次更新提升了RenderMan的CPU/GPU引擎XPU的性能，XPU的CPU模式将取代旧的RIS引擎，成为Windows和Linux上的默认渲染器。据Pixar称，XPU“通常能[带来]2–10x的渲染提速”。"
+                "x": "在大卫·芬奇、史蒂文·索德伯格和马丁·斯科塞斯等电影巨匠让AI使用逐渐常态化之际，Beyond Fest选择站在人类创作的艺术一边。"
               },
               {
                 "t": "p",
-                "x": "XPU还新增了可扩展到数百万盏灯光的灯光选择系统、从检查点恢复渲染的选项，并支持通过USD和Hydra路径原生渲染Gaussian Splats。"
+                "x": "这家总部位于洛杉矶的影展周五宣布，不会为“包装成‘AI电影制作’的创意盗窃”提供展示平台，并在回应一则关于AI-generated(AI生成)电影的帖子时称其为“狗屎”。"
               },
               {
                 "t": "p",
-                "x": "XPU和RIS的共同变化包括：RenderMan 25引入的AI降噪器现已支持GPU加速（GPU-accelerated），可用于交互式降噪。GPU降噪需要Ampere架构或更新的NVIDIA GPU。该降噪器基于ILM、Pixar和Walt Disney Animation Studios的制作数据训练，此次更新还引入了新的训练数据集。原有的OptiX降噪器已被移除。"
+                "x": "“我们宁可关门、再也不放映任何电影，也不会支持包装成‘AI电影制作’的创意盗窃。总之，别看这种狗屎了，去看WERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE或BEHEMOTH!吧。”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks新增了添加绘画式涂抹效果的工具，RenderMan现在也可在Apple Silicon上原生运行。新的永久许可和节点锁定浮动许可售价$845，含12个月维护。另有免费的非商业版本。"
+                "x": "Beyond Fest发表这一声明之际，外界对AI抄袭受版权保护的素材、以及其对好莱坞内外就业构成威胁的担忧持续不断，AI从业者近期也警告称，持续的进步可能“导致十亿人死亡”。"
+              },
+              {
+                "t": "p",
+                "x": "加州州长加文·纽森于九月签署行政令，加快对AI实施严格监督与控制，其中包括“针对前沿模型的紧急关闭装置，即‘终止开关’”。在联邦层面，特朗普则将对AI的担忧斥为“骗局”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "RenderMan 28 lleva su\ndenoiser de IA a la GPU",
-          "body": "RenderMan 28 de Pixar ejecuta en la GPU, de forma interactiva, su denoiser de IA entrenado con datos de producción.",
-          "mini_headline": "El denoiser en GPU de RenderMan 28",
+          "headline": "Beyond Fest prefiere cerrar\na dar espacio al cine con AI",
+          "body": "El festival de género de Los Ángeles prefiere no proyectar más cine antes que apoyar el robo creativo AI-made.",
+          "mini_headline": "Beyond Fest rechaza el cine con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "j1RypPwwYoQ"
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+                "cap": "Beyond Fest 2022"
               },
               {
                 "t": "p",
-                "x": "Pixar ha lanzado RenderMan 28.0, la versión más reciente de su potente renderizador de producción para efectos visuales y animación. La actualización mejora el rendimiento de XPU, el motor CPU/GPU de RenderMan, cuyo modo CPU pasa a ser el renderizador predeterminado en Windows y Linux en lugar del antiguo motor RIS. Según Pixar, XPU «[ofrece] habitualmente tiempos de render 2–10x más rápidos»."
+                "x": "Mientras titanes del cine como David Fincher, Steven Soderbergh y Martin Scorsese normalizan el uso de la AI, Beyond Fest toma partido por el arte hecho por personas."
               },
               {
                 "t": "p",
-                "x": "XPU también incorpora un nuevo sistema de selección de luces que escala a millones de luces, la opción de reanudar renders desde puntos de control y soporte para renderizar Gaussian Splats de forma nativa a través de la vía de USD y Hydra."
+                "x": "El viernes, el festival con sede en Los Ángeles declaró que no daría visibilidad al “robo creativo reempaquetado como ‘cine con AI’”, al que calificó de “mierda” en respuesta a una publicación sobre una película AI-generated (generada por AI)."
               },
               {
                 "t": "p",
-                "x": "Entre los cambios comunes a XPU y RIS está que el denoiser de IA introducido en RenderMan 25 ahora se acelera por GPU (GPU-accelerated), lo que permite usarlo para eliminar ruido de forma interactiva. El denoising por GPU requiere una GPU de NVIDIA de la generación Ampere o posterior. El denoiser está entrenado con datos de producción de ILM, Pixar y Walt Disney Animation Studios, y la actualización también introduce nuevos conjuntos de datos de entrenamiento. Se ha eliminado el denoiser OptiX existente."
+                "x": "“Preferimos cerrar y no volver a proyectar ninguna película antes que apoyar el robo creativo reempaquetado como ‘cine con AI’. En fin, vayan a ver WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE o BEHEMOTH! en lugar de esta mierda.”"
               },
               {
                 "t": "p",
-                "x": "Stylized Looks recibe nuevas herramientas para añadir manchas pictóricas, y RenderMan ahora funciona de forma nativa en Apple Silicon. Las nuevas licencias perpetuas y flotantes bloqueadas por nodo cuestan $845, con 12 meses de mantenimiento incluidos. También hay una edición gratuita no comercial."
+                "x": "La declaración de Beyond Fest llega en medio de la preocupación persistente por el plagio de material protegido por derechos de autor por parte de la AI y la amenaza que supone para el empleo en Hollywood y más allá, así como de recientes advertencias de quienes trabajan en AI de que su progreso continuo podría “causar mil millones de muertes”."
+              },
+              {
+                "t": "p",
+                "x": "El gobernador de California, Gavin Newsom, firmó en septiembre una orden ejecutiva para acelerar una supervisión y un control estrictos de la AI, que incluyen “un apagado de emergencia, o ‘kill switch’, para los modelos de frontera”. A nivel federal, Trump ha desestimado la preocupación por la AI como “un engaño”."
               }
             ]
           }
@@ -717,15 +677,15 @@
       }
     },
     {
-      "id": "mifa-annecy-ai-thinktank-report",
+      "id": "verge-desi-batman-fan-film",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
-      "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다.",
-      "mini_headline": "Mifa AI 싱크탱크 보고서",
+      "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
+      "body": "AI 팬 영화 'Desi Batman'에는 저예산의 인간미가 없다는 평이 나왔다.",
+      "mini_headline": "AI 팬 영화, 매력을 잃다",
       "tool": "Movies",
-      "source": "Animation World Network",
-      "url": "https://www.awn.com/news/annecys-mifa-ai-think-tank-report-what-it-says-what-wed-ask",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -733,197 +693,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
           },
           {
             "t": "p",
-            "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에 22개국 전문가 49명이 모여 AI가 애니메이션 비즈니스에 어떤 의미인지 다뤘다. EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서였다. 워크숍은 세 해 동안 이어지며, AI와 애니메이션을 다룬 유럽 백서를 내는 게 목표다. 다음 회의는 2027년 6월 14일이다."
+            "x": "Desi Batman 같은 프로젝트를 보면 AI 영화는 아직 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다."
           },
           {
             "t": "p",
-            "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각을 반박했다. 한 참가자는 “비싼 부분은 통제”라고 했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 손이 많이 간다. 프랑스 CNC는 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸지 밝히라고 요구한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+            "x": "몇 주 전 23세의 수잘 자이스와르(Sujal Jaiswar)가 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로 대부분 일반 소비자용 AI 도구로 만든 듯하고, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman에서는 가면을 쓴 인도 남성이 거대한 황소를 타고 시골 마을을 지킨다. 구조 요청은 Bat-Signal 대신 낡은 Nokia 휴대전화로 받는다."
           },
           {
             "t": "p",
-            "x": "양극화는 테이블마다 거론됐고, 초급 일자리 걱정도 거듭 나왔다. 한 스튜디오는 AI로 생성한(AI-generated) 단편으로 피칭해 두 주 만에 작품 네 편을 팔았다고 했다. 작품에 AI가 얼마나 들어갔는지 알려 주는 라벨, 출처 추적, 애니메이션 속 AI를 지켜볼 유럽 관측 기구 같은 제안이 나왔다."
+            "x": "불과 몇 년 전만 해도 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 지켜봤다. 이제는 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 고르는 사람이 늘어난 듯하다."
           },
           {
             "t": "p",
-            "x": "AWN은 보고서 속 발언이 모두 익명이고, 참가자 선정 방식이나 백서 집필자는 밝히지 않았다고 짚는다."
+            "x": "이 시리즈를 보면 Supermen of Malegaon이 떠오른다. 사람이 직접 만든 이 슈퍼히어로 패러디는 전통 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여줬다. Desi Batman의 자이스와르는 팬 영화를 실제로 만드는 수고는 건너뛰고 AI로 겉모습만 빌려 온 듯하다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Annecy's Mifa maps AI\nin European animation",
-          "body": "Mifa's 49 professionals from 22 countries weighed AI costs and contracts, the first step to a European white paper.",
-          "mini_headline": "Mifa's AI think tank report",
+          "headline": "AI fan films lack the human\ncharm of low-budget ones",
+          "body": "Using the AI 'Desi Batman' fan film, The Verge argues generated fan work lacks the human charm of low-budget films.",
+          "mini_headline": "AI fan films lose\ntheir charm",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Mifa, the market of the Annecy International Animation Film Festival, has published the report from its first AI & Animation Think Tank. At the June working session, 49 professionals from 22 countries took on what AI means for the animation business. It opens a three-year cycle of workshops under Mifa 360, backed by the EU's Creative Europe MEDIA program, meant to produce a European White Paper on AI and animation. The next session is June 14, 2027."
+                "x": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies."
               },
               {
                 "t": "p",
-                "x": "The economy table pushed back on the idea that AI automatically makes production cheaper. \"The expensive part is control,\" one participant said. AI helps cut the cost of \"the first 85%\" of production, but the last 15% still takes heavy labor. France's CNC now requires producers seeking public funding to disclose which generative AI tools they plan to use."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. The videos run 1-5 minutes, appear to be mostly generated with consumer-grade AI tools, and reportedly cost between 2,500–5,000 rupees ($24–57) each. Desi Batman centers a masked, Indian man protecting his rural village while riding on the back of a massive bull, and receives calls for help via an old Nokia cellphone instead of a Bat-Signal."
               },
               {
                 "t": "p",
-                "x": "Polarization came up at every table, and entry-level jobs were a recurring worry. One studio said it sold four productions within two weeks of pitching AI-generated short films. Proposals included labels showing how much AI went into a work, provenance tracking and a European observatory on AI in animation."
+                "x": "Just a few years ago, we could all appreciate kids recreating blockbuster trailers using nothing but household items, but now it feels like more people are forgoing that more genuinely creative route in favor of using AI slop machines."
               },
               {
                 "t": "p",
-                "x": "AWN notes every voice in the report is anonymous, and that it gives no word on how participants were chosen or who will write the White Paper."
+                "x": "The series recalls Supermen of Malegaon, whose human-made superhero spoofs show how much inspired creativity went into approximating traditional visual effects. With Desi Batman, it feels like Jaiswar is using AI to co-opt the look of fan-made movies without putting the work into actually making one."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
-          "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따져 유럽 백서의 첫발을 뗐다.",
-          "mini_headline": "Mifa AI 싱크탱크 보고서",
+          "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
+          "body": "AI 팬 영화 'Desi Batman'에는 저예산의 인간미가 없다는 평이 나왔다.",
+          "mini_headline": "AI 팬 영화, 매력을 잃다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에 22개국 전문가 49명이 모여 AI가 애니메이션 비즈니스에 어떤 의미인지 다뤘다. EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서였다. 워크숍은 세 해 동안 이어지며, AI와 애니메이션을 다룬 유럽 백서를 내는 게 목표다. 다음 회의는 2027년 6월 14일이다."
+                "x": "Desi Batman 같은 프로젝트를 보면 AI 영화는 아직 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다."
               },
               {
                 "t": "p",
-                "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각을 반박했다. 한 참가자는 “비싼 부분은 통제”라고 했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 손이 많이 간다. 프랑스 CNC는 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸지 밝히라고 요구한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "몇 주 전 23세의 수잘 자이스와르(Sujal Jaiswar)가 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로 대부분 일반 소비자용 AI 도구로 만든 듯하고, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman에서는 가면을 쓴 인도 남성이 거대한 황소를 타고 시골 마을을 지킨다. 구조 요청은 Bat-Signal 대신 낡은 Nokia 휴대전화로 받는다."
               },
               {
                 "t": "p",
-                "x": "양극화는 테이블마다 거론됐고, 초급 일자리 걱정도 거듭 나왔다. 한 스튜디오는 AI로 생성한(AI-generated) 단편으로 피칭해 두 주 만에 작품 네 편을 팔았다고 했다. 작품에 AI가 얼마나 들어갔는지 알려 주는 라벨, 출처 추적, 애니메이션 속 AI를 지켜볼 유럽 관측 기구 같은 제안이 나왔다."
+                "x": "불과 몇 년 전만 해도 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 지켜봤다. 이제는 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 고르는 사람이 늘어난 듯하다."
               },
               {
                 "t": "p",
-                "x": "AWN은 보고서 속 발언이 모두 익명이고, 참가자 선정 방식이나 백서 집필자는 밝히지 않았다고 짚는다."
+                "x": "이 시리즈를 보면 Supermen of Malegaon이 떠오른다. 사람이 직접 만든 이 슈퍼히어로 패러디는 전통 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여줬다. Desi Batman의 자이스와르는 팬 영화를 실제로 만드는 수고는 건너뛰고 AI로 겉모습만 빌려 온 듯하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AnnecyのMifa、\n欧州アニメのAIを俯瞰",
-          "body": "Mifaで22か国の専門家49人がAIのコストと契約を議論し、欧州白書への第一歩とした。",
-          "mini_headline": "MifaのAIシンクタンク報告",
+          "headline": "AIファン映画には\n低予算の人間味がない",
+          "body": "The VergeはAI製『Desi Batman』に低予算の人間味はないと論じた。",
+          "mini_headline": "AIファン映画、失われた魅力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy国際アニメーション映画祭のマーケットであるMifaが、初の「AI & Animation Think Tank」の報告書を公表した。6月のワーキングセッションでは、22か国の専門家49人が、アニメーションビジネスにとってAIが何を意味するかを議論した。これはEUのCreative Europe MEDIAプログラムの支援を受けるMifa 360の下での三年サイクルのワークショップの幕開けで、AIとアニメーションに関する欧州白書の作成を目指す。次回のセッションは2027年6月14日だ。"
+                "x": "Desi Batmanのようなプロジェクトは、AI映画が従来の方法で作られたファン映画の心にいまだ及ばないことを浮き彫りにしている。"
               },
               {
                 "t": "p",
-                "x": "経済のテーブルでは、AIが自動的に制作を安くするという考えに異論が出た。「高くつくのはコントロールだ」とある参加者は語った。AIは制作の「最初の85%」のコスト削減に役立つが、最後の15%には依然として多大な労力がかかる。フランスのCNCは現在、公的資金を求める制作会社に対し、使用予定の生成AIツールの開示を義務づけている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "数週間前、23歳のSujal JaiswarはDC Comicsのバットマンに着想を得たAI-generatedの動画シリーズの投稿を始めた。動画は1-5分で、大半は一般消費者向けのAIツールで生成されたとみられ、制作費は一本あたり2,500–5,000ルピー($24–57)と報じられている。Desi Batmanは、覆面のインド人男性が巨大な雄牛の背に乗って故郷の村を守り、Bat-Signalの代わりに古いNokiaの携帯電話で助けを求める連絡を受けるという内容だ。"
               },
               {
                 "t": "p",
-                "x": "分断はすべてのテーブルで話題となり、エントリーレベルの仕事が繰り返し懸念された。あるスタジオは、AIで生成した（AI-generated）短編をピッチしてから二週間以内に四つの作品を売ったという。提案には、作品にどれだけAIが使われたかを示すラベル、来歴の追跡、アニメーションにおけるAIを扱う欧州の観測機関などが含まれた。"
+                "x": "ほんの数年前までは、子どもたちが家にある物だけで大作映画の予告編を再現する姿を誰もが楽しめた。だが今では、そうした本当に創造的な道を捨て、AIスロップマシンに頼る人が増えているように感じる。"
               },
               {
                 "t": "p",
-                "x": "AWNは、報告書の発言がすべて匿名であること、また参加者の選び方や白書の執筆者について何も触れていないことを指摘している。"
+                "x": "このシリーズは、人の手によるスーパーヒーローのパロディで、従来の視覚効果に近づけるためにどれほど創意が注がれたかを示した『Supermen of Malegaon』を思い起こさせる。Desi Batmanでは、Jaiswarが実際にファン映画を作る労力をかけずに、AIでその見た目だけを借用しているように感じられる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Annecy的Mifa\n梳理欧洲动画中的AI",
-          "body": "Mifa汇集22国的49名专业人士讨论AI成本与合同，迈出欧洲白皮书的第一步。",
-          "mini_headline": "Mifa的AI智库报告",
+          "headline": "AI粉丝电影缺少\n低成本片的人情味",
+          "body": "The Verge以AI粉丝片《Desi Batman》为例，称其缺乏低成本片的人情味。",
+          "mini_headline": "AI粉丝电影失去魅力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy国际动画电影节旗下的市场Mifa发布了首届AI & Animation Think Tank的报告。在6月的工作会议上，来自22个国家的49名专业人士探讨了AI对动画产业意味着什么。这开启了Mifa 360框架下、由EU的Creative Europe MEDIA计划支持的为期三年的系列研讨会，目标是产出一份关于AI与动画的欧洲白皮书。下一次会议定于2027年6月14日。"
+                "x": "像Desi Batman这样的项目表明，AI电影仍无法企及传统方式制作的粉丝电影所具有的真诚。"
               },
               {
                 "t": "p",
-                "x": "经济议题小组对“AI会自动降低制作成本”的看法提出了异议。“昂贵的部分是控制，”一位参与者说。AI有助于降低制作中“前85%”的成本，但最后15%仍需大量人力。法国CNC现在要求申请公共资助的制片方披露计划使用哪些生成式AI工具。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "几周前，23岁的Sujal Jaiswar开始发布一系列受DC Comics蝙蝠侠启发的AI-generated(AI生成)视频。这些视频时长1-5分钟，似乎主要用消费级AI工具生成，据报道每集成本在2,500–5,000卢比($24–57)之间。Desi Batman讲述一名蒙面印度男子骑着巨大的公牛守护自己的乡村，并通过一部旧Nokia手机而非Bat-Signal接收求救。"
               },
               {
                 "t": "p",
-                "x": "两极分化在每个小组都被提及，入门级岗位是反复出现的担忧。一家工作室称，在推介AI生成（AI-generated）短片后两周内卖出了四部作品。提案包括标示作品中AI使用程度的标签、来源追溯，以及一个关注动画领域AI的欧洲观察机构。"
+                "x": "就在几年前，我们都还能欣赏孩子们只用家中物品翻拍大片预告片，而现在，似乎越来越多的人放弃了那条更具真正创造力的路，转而使用AI垃圾内容生成机器。"
               },
               {
                 "t": "p",
-                "x": "AWN指出，报告中的所有发言都是匿名的，也没有说明参与者如何遴选、白皮书由谁撰写。"
+                "x": "这部系列让人想起《Supermen of Malegaon》，片中人工制作的超级英雄恶搞作品展现了为模仿传统视觉特效所投入的巨大创意。而在Desi Batman中，Jaiswar似乎是在用AI挪用粉丝电影的外观，却没有付出真正制作一部的功夫。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mifa, de Annecy, analiza la IA\nen la animación europea",
-          "body": "En Mifa, 49 profesionales de 22 países debatieron costes y contratos de IA, primer paso hacia un libro blanco europeo.",
-          "mini_headline": "El informe del think tank de IA de Mifa",
+          "headline": "Los filmes fan con AI no tienen\nel encanto humano del bajo coste",
+          "body": "Con 'Desi Batman', The Verge sostiene que el cine fan hecho con AI carece del encanto humano del bajo coste.",
+          "mini_headline": "El cine fan con AI pierde su encanto",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Mifa, el mercado del Festival Internacional de Cine de Animación de Annecy, ha publicado el informe de su primer AI & Animation Think Tank. En la sesión de trabajo de junio, 49 profesionales de 22 países abordaron lo que significa la IA para el negocio de la animación. Con ella arranca un ciclo de talleres de tres años dentro de Mifa 360, respaldado por el programa Creative Europe MEDIA de la Unión Europea (EU), que busca producir un Libro Blanco europeo sobre IA y animación. La próxima sesión será el 14 de junio de 2027."
+                "x": "Proyectos como Desi Batman ponen de relieve que las películas hechas con AI todavía no igualan el corazón de las películas fan producidas de forma tradicional."
               },
               {
                 "t": "p",
-                "x": "La mesa de economía rebatió la idea de que la IA abarata automáticamente la producción. «Lo caro es el control», dijo un participante. La IA ayuda a recortar el coste del «primer 85%» de la producción, pero el último 15% sigue exigiendo mucho trabajo. El CNC de Francia exige ahora a los productores que solicitan financiación pública que declaren qué herramientas de IA generativa planean usar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "Hace unas semanas, Sujal Jaiswar, de 23 años, empezó a publicar una serie de videos AI-generated (generados por AI) inspirados en el Batman de DC Comics. Los videos duran 1-5 minutos, parecen haberse generado en su mayoría con herramientas de AI de consumo y, según se informa, cuestan entre 2,500–5,000 rupias ($24–57) cada uno. Desi Batman gira en torno a un hombre indio enmascarado que protege su aldea rural a lomos de un enorme toro y recibe las peticiones de ayuda a través de un viejo teléfono Nokia en lugar de una Bat-Signal."
               },
               {
                 "t": "p",
-                "x": "La polarización surgió en todas las mesas, y los empleos de nivel inicial fueron una preocupación recurrente. Un estudio dijo que vendió cuatro producciones en las dos semanas siguientes a presentar cortometrajes generados con IA (AI-generated). Entre las propuestas figuraban etiquetas que indiquen cuánta IA hay en una obra, el rastreo de la procedencia y un observatorio europeo sobre la IA en la animación."
+                "x": "Hace solo unos años, todos podíamos apreciar a niños que recreaban tráileres de grandes éxitos con nada más que objetos de casa, pero ahora parece que cada vez más gente abandona esa vía genuinamente creativa en favor de las máquinas de bazofia de AI."
               },
               {
                 "t": "p",
-                "x": "AWN señala que todas las voces del informe son anónimas y que no dice cómo se eligió a los participantes ni quién redactará el Libro Blanco."
+                "x": "La serie recuerda a Supermen of Malegaon, cuyas parodias de superhéroes hechas por personas muestran cuánta creatividad inspirada se puso en imitar los efectos visuales tradicionales. Con Desi Batman, da la impresión de que Jaiswar usa la AI para apropiarse del aspecto de las películas hechas por fans sin hacer el trabajo de realmente rodar una."
               }
             ]
           }
@@ -931,137 +867,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Annecy의 Mifa,\n유럽 애니의 AI를 짚다",
-          "body": "Mifa의 22개국 49명이 AI 비용과 계약을 따지며 유럽 백서의 첫발을 뗐다.",
-          "mini_headline": "Mifa AI 싱크탱크 보고서",
+          "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
+          "body": "AI 팬 영화 'Desi Batman'엔 저예산의 인간미가 없다는 평이 나왔다.",
+          "mini_headline": "AI 팬 영화, 매력을 잃다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy 국제 애니메이션 영화제의 마켓 Mifa가 첫 AI & Animation Think Tank 보고서를 내놓았다. 6월 실무 회의에서 22개국 전문가 49명이 AI가 애니메이션 비즈니스에 갖는 의미를 다뤘다. 이 회의는 EU의 Creative Europe MEDIA 프로그램이 지원하는 Mifa 360 산하 워크숍의 첫 순서로, 워크숍은 세 해에 걸쳐 이어지며 AI와 애니메이션에 관한 유럽 백서를 만드는 것이 목표다. 다음 회의는 2027년 6월 14일이다."
+                "x": "Desi Batman 같은 프로젝트는 AI 영화가 여전히 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다는 사실을 보여준다."
               },
               {
                 "t": "p",
-                "x": "경제 테이블은 AI가 저절로 제작비를 낮춘다는 생각에 반박했다. 한 참가자는 “비싼 부분은 통제”라고 말했다. AI는 제작의 “처음 85%” 비용을 줄이는 데 도움이 되지만, 마지막 15%에는 여전히 많은 노동이 든다. 프랑스 CNC는 이제 공적 지원을 신청하는 제작사에 어떤 생성형 AI 도구를 쓸 계획인지 밝히도록 요구한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "몇 주 전, 23세의 수잘 자이스와르(Sujal Jaiswar)는 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로, 대부분 일반 소비자용 AI 도구로 만든 것으로 보이며, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman은 가면을 쓴 인도 남성이 거대한 황소 등에 올라타 시골 마을을 지키는 이야기로, 그는 Bat-Signal 대신 낡은 Nokia 휴대전화로 구조 요청을 받는다."
               },
               {
                 "t": "p",
-                "x": "양극화는 모든 테이블에서 거론됐고, 초급 일자리는 거듭 우려로 떠올랐다. 한 스튜디오는 AI로 생성한(AI-generated) 단편을 피칭하고 두 주 만에 작품 네 편을 팔았다고 말했다. 작품에 AI가 얼마나 들어갔는지 보여 주는 라벨, 출처 추적, 애니메이션 속 AI를 살피는 유럽 관측 기구 등이 제안됐다."
+                "x": "불과 몇 년 전만 해도 우리는 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 볼 수 있었다. 하지만 이제는 더 많은 사람이 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 택하는 듯하다."
               },
               {
                 "t": "p",
-                "x": "AWN은 보고서 속 발언이 모두 익명이며, 참가자를 어떻게 골랐는지나 백서를 누가 쓸지에 대해서는 언급이 없다고 지적한다."
+                "x": "이 시리즈는 사람이 만든 슈퍼히어로 패러디로 전통적인 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여준 Supermen of Malegaon을 떠올리게 한다. Desi Batman에서 자이스와르는 실제로 팬 영화를 만드는 수고는 들이지 않은 채 AI로 그 외양만 가져다 쓰는 듯하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AnnecyのMifa、\n欧州アニメのAIを俯瞰",
-          "body": "Mifaで22か国の専門家49人がAIのコストと契約を議論し、欧州白書への第一歩とした。",
-          "mini_headline": "MifaのAIシンクタンク報告",
+          "headline": "AIファン映画には\n低予算の人間味がない",
+          "body": "The VergeはAI製『Desi Batman』に低予算の人間味はないと論じた。",
+          "mini_headline": "AIファン映画、失われた魅力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy国際アニメーション映画祭のマーケットであるMifaが、初の「AI & Animation Think Tank」の報告書を公表した。6月のワーキングセッションでは、22か国の専門家49人が、アニメーションビジネスにとってAIが何を意味するかを議論した。これはEUのCreative Europe MEDIAプログラムの支援を受けるMifa 360の下での三年サイクルのワークショップの幕開けで、AIとアニメーションに関する欧州白書の作成を目指す。次回のセッションは2027年6月14日だ。"
+                "x": "Desi Batmanのようなプロジェクトは、AI映画が従来の方法で作られたファン映画の心にいまだ及ばないことを浮き彫りにしている。"
               },
               {
                 "t": "p",
-                "x": "経済のテーブルでは、AIが自動的に制作を安くするという考えに異論が出た。「高くつくのはコントロールだ」とある参加者は語った。AIは制作の「最初の85%」のコスト削減に役立つが、最後の15%には依然として多大な労力がかかる。フランスのCNCは現在、公的資金を求める制作会社に対し、使用予定の生成AIツールの開示を義務づけている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "数週間前、23歳のSujal JaiswarはDC Comicsのバットマンに着想を得たAI-generatedの動画シリーズの投稿を始めた。動画は1-5分で、大半は一般消費者向けのAIツールで生成されたとみられ、制作費は一本あたり2,500–5,000ルピー($24–57)と報じられている。Desi Batmanは、覆面のインド人男性が巨大な雄牛の背に乗って故郷の村を守り、Bat-Signalの代わりに古いNokiaの携帯電話で助けを求める連絡を受けるという内容だ。"
               },
               {
                 "t": "p",
-                "x": "分断はすべてのテーブルで話題となり、エントリーレベルの仕事が繰り返し懸念された。あるスタジオは、AIで生成した（AI-generated）短編をピッチしてから二週間以内に四つの作品を売ったという。提案には、作品にどれだけAIが使われたかを示すラベル、来歴の追跡、アニメーションにおけるAIを扱う欧州の観測機関などが含まれた。"
+                "x": "ほんの数年前までは、子どもたちが家にある物だけで大作映画の予告編を再現する姿を誰もが楽しめた。だが今では、そうした本当に創造的な道を捨て、AIスロップマシンに頼る人が増えているように感じる。"
               },
               {
                 "t": "p",
-                "x": "AWNは、報告書の発言がすべて匿名であること、また参加者の選び方や白書の執筆者について何も触れていないことを指摘している。"
+                "x": "このシリーズは、人の手によるスーパーヒーローのパロディで、従来の視覚効果に近づけるためにどれほど創意が注がれたかを示した『Supermen of Malegaon』を思い起こさせる。Desi Batmanでは、Jaiswarが実際にファン映画を作る労力をかけずに、AIでその見た目だけを借用しているように感じられる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Annecy的Mifa\n梳理欧洲动画中的AI",
-          "body": "Mifa汇集22国的49名专业人士讨论AI成本与合同，迈出欧洲白皮书的第一步。",
-          "mini_headline": "Mifa的AI智库报告",
+          "headline": "AI粉丝电影缺少\n低成本片的人情味",
+          "body": "The Verge以AI粉丝片《Desi Batman》为例，称其缺乏低成本片的人情味。",
+          "mini_headline": "AI粉丝电影失去魅力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Annecy国际动画电影节旗下的市场Mifa发布了首届AI & Animation Think Tank的报告。在6月的工作会议上，来自22个国家的49名专业人士探讨了AI对动画产业意味着什么。这开启了Mifa 360框架下、由EU的Creative Europe MEDIA计划支持的为期三年的系列研讨会，目标是产出一份关于AI与动画的欧洲白皮书。下一次会议定于2027年6月14日。"
+                "x": "像Desi Batman这样的项目表明，AI电影仍无法企及传统方式制作的粉丝电影所具有的真诚。"
               },
               {
                 "t": "p",
-                "x": "经济议题小组对“AI会自动降低制作成本”的看法提出了异议。“昂贵的部分是控制，”一位参与者说。AI有助于降低制作中“前85%”的成本，但最后15%仍需大量人力。法国CNC现在要求申请公共资助的制片方披露计划使用哪些生成式AI工具。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "几周前，23岁的Sujal Jaiswar开始发布一系列受DC Comics蝙蝠侠启发的AI-generated(AI生成)视频。这些视频时长1-5分钟，似乎主要用消费级AI工具生成，据报道每集成本在2,500–5,000卢比($24–57)之间。Desi Batman讲述一名蒙面印度男子骑着巨大的公牛守护自己的乡村，并通过一部旧Nokia手机而非Bat-Signal接收求救。"
               },
               {
                 "t": "p",
-                "x": "两极分化在每个小组都被提及，入门级岗位是反复出现的担忧。一家工作室称，在推介AI生成（AI-generated）短片后两周内卖出了四部作品。提案包括标示作品中AI使用程度的标签、来源追溯，以及一个关注动画领域AI的欧洲观察机构。"
+                "x": "就在几年前，我们都还能欣赏孩子们只用家中物品翻拍大片预告片，而现在，似乎越来越多的人放弃了那条更具真正创造力的路，转而使用AI垃圾内容生成机器。"
               },
               {
                 "t": "p",
-                "x": "AWN指出，报告中的所有发言都是匿名的，也没有说明参与者如何遴选、白皮书由谁撰写。"
+                "x": "这部系列让人想起《Supermen of Malegaon》，片中人工制作的超级英雄恶搞作品展现了为模仿传统视觉特效所投入的巨大创意。而在Desi Batman中，Jaiswar似乎是在用AI挪用粉丝电影的外观，却没有付出真正制作一部的功夫。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mifa, de Annecy, analiza la IA\nen la animación europea",
-          "body": "En Mifa, 49 profesionales de 22 países debatieron costes y contratos de IA, primer paso hacia un libro blanco europeo.",
-          "mini_headline": "El informe del think tank de IA de Mifa",
+          "headline": "Los filmes fan con AI no tienen\nel encanto humano del bajo coste",
+          "body": "Con 'Desi Batman', The Verge sostiene que el cine fan hecho con AI carece del encanto humano del bajo coste.",
+          "mini_headline": "El cine fan con AI pierde su encanto",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1082031-11280x720.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
               },
               {
                 "t": "p",
-                "x": "Mifa, el mercado del Festival Internacional de Cine de Animación de Annecy, ha publicado el informe de su primer AI & Animation Think Tank. En la sesión de trabajo de junio, 49 profesionales de 22 países abordaron lo que significa la IA para el negocio de la animación. Con ella arranca un ciclo de talleres de tres años dentro de Mifa 360, respaldado por el programa Creative Europe MEDIA de la Unión Europea (EU), que busca producir un Libro Blanco europeo sobre IA y animación. La próxima sesión será el 14 de junio de 2027."
+                "x": "Proyectos como Desi Batman ponen de relieve que las películas hechas con AI todavía no igualan el corazón de las películas fan producidas de forma tradicional."
               },
               {
                 "t": "p",
-                "x": "La mesa de economía rebatió la idea de que la IA abarata automáticamente la producción. «Lo caro es el control», dijo un participante. La IA ayuda a recortar el coste del «primer 85%» de la producción, pero el último 15% sigue exigiendo mucho trabajo. El CNC de Francia exige ahora a los productores que solicitan financiación pública que declaren qué herramientas de IA generativa planean usar."
-              },
-              {
-                "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/inline_medium/public/image/attached/1082031-annecy1-1280.jpg?itok=PVuYztJQ"
+                "x": "Hace unas semanas, Sujal Jaiswar, de 23 años, empezó a publicar una serie de videos AI-generated (generados por AI) inspirados en el Batman de DC Comics. Los videos duran 1-5 minutos, parecen haberse generado en su mayoría con herramientas de AI de consumo y, según se informa, cuestan entre 2,500–5,000 rupias ($24–57) cada uno. Desi Batman gira en torno a un hombre indio enmascarado que protege su aldea rural a lomos de un enorme toro y recibe las peticiones de ayuda a través de un viejo teléfono Nokia en lugar de una Bat-Signal."
               },
               {
                 "t": "p",
-                "x": "La polarización surgió en todas las mesas, y los empleos de nivel inicial fueron una preocupación recurrente. Un estudio dijo que vendió cuatro producciones en las dos semanas siguientes a presentar cortometrajes generados con IA (AI-generated). Entre las propuestas figuraban etiquetas que indiquen cuánta IA hay en una obra, el rastreo de la procedencia y un observatorio europeo sobre la IA en la animación."
+                "x": "Hace solo unos años, todos podíamos apreciar a niños que recreaban tráileres de grandes éxitos con nada más que objetos de casa, pero ahora parece que cada vez más gente abandona esa vía genuinamente creativa en favor de las máquinas de bazofia de AI."
               },
               {
                 "t": "p",
-                "x": "AWN señala que todas las voces del informe son anónimas y que no dice cómo se eligió a los participantes ni quién redactará el Libro Blanco."
+                "x": "La serie recuerda a Supermen of Malegaon, cuyas parodias de superhéroes hechas por personas muestran cuánta creatividad inspirada se puso en imitar los efectos visuales tradicionales. Con Desi Batman, da la impresión de que Jaiswar usa la AI para apropiarse del aspecto de las películas hechas por fans sin hacer el trabajo de realmente rodar una."
               }
             ]
           }
@@ -1069,15 +989,327 @@
       }
     },
     {
-      "id": "indiewire-americans-ai-arts-survey",
+      "id": "hbo-harry-potter-no-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "미국인 과반,\n예술 속 AI에 부정적",
-      "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다.",
-      "mini_headline": "예술 속 AI에 등 돌린 미국인",
+      "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
+      "body": "마일로드 감독은 HBO 해리 포터에 AI를 단 한 기가바이트도 쓰지 않았다고 했다.",
+      "mini_headline": "해리 포터 시리즈, AI 배제",
       "tool": "Movies",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+          },
+          {
+            "t": "p",
+            "x": "호그와트 학생들은 어려운 소환 마법을 배울지 몰라도 HBO 시리즈 해리 포터 제작진은 AI로 무에서 유를 만들지 않았다."
+          },
+          {
+            "t": "p",
+            "x": "해리 포터의 메인 연출자 마크 마일로드는 Deadline 인터뷰에서 J.K. 롤링의 사랑받는 소설을 각색하며 인공지능을 쓰지 않았다고 밝혔다. “석세션”을 연출했던 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+          },
+          {
+            "t": "p",
+            "x": "마일로드는 말을 이었다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+          },
+          {
+            "t": "p",
+            "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 인터뷰했다. 그와 쇼러너 프란체스카 가디너는 “석세션”을 함께 하며 얻은 영감도 되짚었다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Harry Potter director says\nno AI used in HBO series",
+          "body": "Director Mark Mylod says not one gigabyte of AI was used on HBO's Harry Potter, which was built by hand on set.",
+          "mini_headline": "Harry Potter series\nskips AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "Hogwarts students may be taught the complex magic of conjuration, but Harry Potter’s creative team has not used AI to create something from nothing on the HBO series."
+              },
+              {
+                "t": "p",
+                "x": "During an interview with Deadline, Harry Potter’s lead director Mark Mylod said the show has eschewed artificial intelligence in adapting J.K. Rowling’s beloved novels. “Hand on heart, not one iota. Not one gigabyte,” the former Succession director said. “We take huge pride in how tactile and hand-built it is. I think it’s possibly unprecedented in terms of the scale of the build, and you’ll see every brick and mortar on the screen.”"
+              },
+              {
+                "t": "p",
+                "x": "Mylod continued: “We built a town. We’ve built this incredible creation thanks to our genius production designer Mara [LePere-Schloop] and her team. If you take a look around the Transfiguration Room, you just see this frieze and the details and specificity of every atom that’s on this set. We take huge pride in that being in camera.”"
+              },
+              {
+                "t": "p",
+                "x": "The director was talking to Deadline on set in Professor McGonagall’s classroom. Mylod and showrunner Francesca Gardiner also reflected on the inspiration they have taken from their time on Succession together."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
+          "body": "마일로드 감독은 HBO 해리 포터에 AI를 단 한 기가바이트도 쓰지 않았다고 했다.",
+          "mini_headline": "해리 포터 시리즈, AI 배제",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "호그와트 학생들은 어려운 소환 마법을 배울지 몰라도 HBO 시리즈 해리 포터 제작진은 AI로 무에서 유를 만들지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "해리 포터의 메인 연출자 마크 마일로드는 Deadline 인터뷰에서 J.K. 롤링의 사랑받는 소설을 각색하며 인공지능을 쓰지 않았다고 밝혔다. “석세션”을 연출했던 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+              },
+              {
+                "t": "p",
+                "x": "마일로드는 말을 이었다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+              },
+              {
+                "t": "p",
+                "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 인터뷰했다. 그와 쇼러너 프란체스카 가디너는 “석세션”을 함께 하며 얻은 영감도 되짚었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ハリー・ポッター監督\nHBO版にAI不使用",
+          "body": "マイロッド監督は、HBO版ハリー・ポッターにAIを一ギガバイトも使っていないと語った。",
+          "mini_headline": "ハリー・ポッター、AIを使わず",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "ホグワーツの生徒たちは複雑な召喚魔法を教わるかもしれないが、ハリー・ポッターの制作陣はHBOのシリーズで、AIを使って無から何かを生み出すことはしていない。"
+              },
+              {
+                "t": "p",
+                "x": "Deadlineのインタビューで、ハリー・ポッターのリードディレクターであるマーク・マイロッドは、J.K.ローリングの愛される小説の映像化にあたり人工知能を避けてきたと語った。「誓って言うが、ほんのわずかも使っていない。一ギガバイトもだ」と、『Succession』を手がけた監督は語った。「どれほど手触りがあり、手作りであるかに大きな誇りを持っている。セット建設の規模としてはおそらく前例がないだろうし、画面ではレンガやモルタルのひとつひとつまで見られるはずだ」"
+              },
+              {
+                "t": "p",
+                "x": "マイロッドはこう続けた。「私たちは町を建てた。天才的なプロダクションデザイナーのマーラ[LePere-Schloop]と彼女のチームのおかげで、この驚くべき創造物を作り上げた。変身術の教室を見回せば、このフリーズや、セットにあるあらゆる原子の細部と具体性が目に入る。それがカメラの中で実現されていることに大きな誇りを持っている」"
+              },
+              {
+                "t": "p",
+                "x": "監督は、マクゴナガル(McGonagall)先生の教室のセットでDeadlineの取材に応じた。マイロッドとショーランナーのフランチェスカ・ガーディナーは、『Succession』で共に過ごした時間から得たインスピレーションについても振り返った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "《哈利·波特》导演：\nHBO剧集未用AI",
+          "body": "导演马克·米罗德称，HBO版《哈利·波特》连一千兆字节的AI都没用，全靠片场手工搭建。",
+          "mini_headline": "《哈利·波特》剧集弃用AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "霍格沃茨的学生或许会学习复杂的召唤魔法，但《哈利·波特》的创作团队并没有在这部HBO剧集中用AI无中生有。"
+              },
+              {
+                "t": "p",
+                "x": "在接受Deadline采访时，《哈利·波特》的主导演马克·米罗德表示，该剧在改编J.K. 罗琳备受喜爱的小说时摒弃了人工智能。这位《继承之战》前导演说：“我敢发誓，一丁点都没有，一千兆字节都没有。”“我们为它的质感和纯手工搭建深感自豪。我认为就搭建规模而言，这可能是前所未有的，你会在银幕上看到每一块砖、每一处灰浆。”"
+              },
+              {
+                "t": "p",
+                "x": "米罗德接着说：“我们建了一座小镇。多亏了我们的天才美术指导Mara [LePere-Schloop]和她的团队，我们才打造出这件不可思议的作品。你在变形课教室里环顾四周，就能看到这道饰带，以及这片布景上每一个原子的细节与精确。我们为这一切都是实拍完成而深感自豪。”"
+              },
+              {
+                "t": "p",
+                "x": "导演是在麦格(McGonagall)教授教室的片场接受Deadline采访的。米罗德与剧集统筹弗朗西斯卡·加德纳还回顾了他们在《继承之战》共事期间获得的灵感。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El director de Harry Potter\nniega usar AI en la serie de HBO",
+          "body": "El director Mark Mylod dice que en Harry Potter de HBO no se usó ni un gigabyte de AI y que se construyó a mano.",
+          "mini_headline": "Harry Potter prescinde de la AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "Puede que a los estudiantes de Hogwarts se les enseñe la compleja magia de la conjuración, pero el equipo creativo de Harry Potter no ha usado AI para crear algo de la nada en la serie de HBO."
+              },
+              {
+                "t": "p",
+                "x": "En una entrevista con Deadline, el director principal de Harry Potter, Mark Mylod, afirmó que la serie ha prescindido de la inteligencia artificial al adaptar las queridas novelas de J.K. Rowling. “Con la mano en el corazón, ni una pizca. Ni un gigabyte”, dijo el exdirector de Succession. “Estamos muy orgullosos de lo táctil y artesanal que es. Creo que posiblemente no tiene precedentes en cuanto a la escala de la construcción, y verán cada ladrillo y cada mortero en pantalla.”"
+              },
+              {
+                "t": "p",
+                "x": "Mylod continuó: “Construimos un pueblo. Hemos levantado esta increíble creación gracias a nuestra genial diseñadora de producción, Mara [LePere-Schloop], y a su equipo. Si echan un vistazo al aula de Transformaciones, verán este friso y el detalle y la precisión de cada átomo que hay en este set. Estamos muy orgullosos de que eso se logre en cámara.”"
+              },
+              {
+                "t": "p",
+                "x": "El director habló con Deadline en el set del aula de la profesora McGonagall. Mylod y la showrunner Francesca Gardiner también reflexionaron sobre la inspiración que han extraído de su etapa juntos en Succession."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
+          "body": "마일로드 감독은 HBO 해리 포터에 AI를 한 기가바이트도 쓰지 않았다고 했다.",
+          "mini_headline": "해리 포터 시리즈, AI 배제",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "호그와트 학생들은 복잡한 소환 마법을 배울지 몰라도, 해리 포터 제작진은 HBO 시리즈에서 AI로 무에서 유를 만들어내지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "Deadline과의 인터뷰에서 해리 포터의 메인 연출자 마크 마일로드는 J.K. 롤링의 사랑받는 소설을 각색하면서 인공지능을 쓰지 않았다고 말했다. “석세션” 연출자 출신인 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+              },
+              {
+                "t": "p",
+                "x": "마일로드는 이어 말했다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+              },
+              {
+                "t": "p",
+                "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 이야기를 나눴다. 마일로드와 쇼러너 프란체스카 가디너는 “석세션”에서 함께 일한 시간에서 얻은 영감도 돌아봤다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ハリー・ポッター監督\nHBO版にAI不使用",
+          "body": "マイロッド監督は、HBO版ハリー・ポッターにAIを一ギガバイトも使っていないと語った。",
+          "mini_headline": "ハリー・ポッター、AIを使わず",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "ホグワーツの生徒たちは複雑な召喚魔法を教わるかもしれないが、ハリー・ポッターの制作陣はHBOのシリーズで、AIを使って無から何かを生み出すことはしていない。"
+              },
+              {
+                "t": "p",
+                "x": "Deadlineのインタビューで、ハリー・ポッターのリードディレクターであるマーク・マイロッドは、J.K.ローリングの愛される小説の映像化にあたり人工知能を避けてきたと語った。「誓って言うが、ほんのわずかも使っていない。一ギガバイトもだ」と、『Succession』を手がけた監督は語った。「どれほど手触りがあり、手作りであるかに大きな誇りを持っている。セット建設の規模としてはおそらく前例がないだろうし、画面ではレンガやモルタルのひとつひとつまで見られるはずだ」"
+              },
+              {
+                "t": "p",
+                "x": "マイロッドはこう続けた。「私たちは町を建てた。天才的なプロダクションデザイナーのマーラ[LePere-Schloop]と彼女のチームのおかげで、この驚くべき創造物を作り上げた。変身術の教室を見回せば、このフリーズや、セットにあるあらゆる原子の細部と具体性が目に入る。それがカメラの中で実現されていることに大きな誇りを持っている」"
+              },
+              {
+                "t": "p",
+                "x": "監督は、マクゴナガル(McGonagall)先生の教室のセットでDeadlineの取材に応じた。マイロッドとショーランナーのフランチェスカ・ガーディナーは、『Succession』で共に過ごした時間から得たインスピレーションについても振り返った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "《哈利·波特》导演：\nHBO剧集未用AI",
+          "body": "导演马克·米罗德称，HBO版《哈利·波特》连一千兆字节的AI都没用，全靠片场手工搭建。",
+          "mini_headline": "《哈利·波特》剧集弃用AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "霍格沃茨的学生或许会学习复杂的召唤魔法，但《哈利·波特》的创作团队并没有在这部HBO剧集中用AI无中生有。"
+              },
+              {
+                "t": "p",
+                "x": "在接受Deadline采访时，《哈利·波特》的主导演马克·米罗德表示，该剧在改编J.K. 罗琳备受喜爱的小说时摒弃了人工智能。这位《继承之战》前导演说：“我敢发誓，一丁点都没有，一千兆字节都没有。”“我们为它的质感和纯手工搭建深感自豪。我认为就搭建规模而言，这可能是前所未有的，你会在银幕上看到每一块砖、每一处灰浆。”"
+              },
+              {
+                "t": "p",
+                "x": "米罗德接着说：“我们建了一座小镇。多亏了我们的天才美术指导Mara [LePere-Schloop]和她的团队，我们才打造出这件不可思议的作品。你在变形课教室里环顾四周，就能看到这道饰带，以及这片布景上每一个原子的细节与精确。我们为这一切都是实拍完成而深感自豪。”"
+              },
+              {
+                "t": "p",
+                "x": "导演是在麦格(McGonagall)教授教室的片场接受Deadline采访的。米罗德与剧集统筹弗朗西斯卡·加德纳还回顾了他们在《继承之战》共事期间获得的灵感。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El director de Harry Potter\nniega usar AI en la serie de HBO",
+          "body": "El director Mark Mylod dice que en Harry Potter de HBO no se usó ni un gigabyte de AI y que se construyó a mano.",
+          "mini_headline": "Harry Potter prescinde de la AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "Puede que a los estudiantes de Hogwarts se les enseñe la compleja magia de la conjuración, pero el equipo creativo de Harry Potter no ha usado AI para crear algo de la nada en la serie de HBO."
+              },
+              {
+                "t": "p",
+                "x": "En una entrevista con Deadline, el director principal de Harry Potter, Mark Mylod, afirmó que la serie ha prescindido de la inteligencia artificial al adaptar las queridas novelas de J.K. Rowling. “Con la mano en el corazón, ni una pizca. Ni un gigabyte”, dijo el exdirector de Succession. “Estamos muy orgullosos de lo táctil y artesanal que es. Creo que posiblemente no tiene precedentes en cuanto a la escala de la construcción, y verán cada ladrillo y cada mortero en pantalla.”"
+              },
+              {
+                "t": "p",
+                "x": "Mylod continuó: “Construimos un pueblo. Hemos levantado esta increíble creación gracias a nuestra genial diseñadora de producción, Mara [LePere-Schloop], y a su equipo. Si echan un vistazo al aula de Transformaciones, verán este friso y el detalle y la precisión de cada átomo que hay en este set. Estamos muy orgullosos de que eso se logre en cámara.”"
+              },
+              {
+                "t": "p",
+                "x": "El director habló con Deadline en el set del aula de la profesora McGonagall. Mylod y la showrunner Francesca Gardiner también reflexionaron sobre la inspiración que han extraído de su etapa juntos en Succession."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "thr-ai-women-pinup-bias",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI는 왜 여성을\n핀업으로 만드나",
+      "body": "모델이 여성을 성적화하자 리퀴드 스튜디오 CEO가 여성의 주도를 촉구했다.",
+      "mini_headline": "AI의 핀업 문제",
+      "tool": "Movies",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1085,179 +1317,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-            "cap": "'Artificial' 사진 제공: Everett Collection"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+            "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
           },
           {
             "t": "p",
-            "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들였다. Skydance의 David Ellison 같은 거물은 이 새 도구들이 영화 제작의 미래를 정의하리라 믿는다. 그런데 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+            "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습하기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 기술이 아직 만들어지는 지금 여성이 주도권을 쥐어야 한다고 말한다."
           },
           {
             "t": "p",
-            "x": "Pew Research Center의 새 조사를 보면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 52%다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+            "x": "한 업체는 AI 아바타를 데모 보조 진행자로 쓰라며 그녀에게 영업했다. 금발에 가슴이 풍만하고 몸에 붙는 흰 티셔츠를 입은 모습이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
           },
           {
             "t": "p",
-            "x": "AI가 예술에 미치는 영향을 부정적으로 보는 18~29세 미국인은 2024년 47%에서 2026년 69%로 늘었다. 30~49세는 41%에서 55%로, 50~64세는 36%에서 47%로, 65세 이상은 32%에서 40%로 올랐다."
+            "x": "캐릭터를 공들여 디자인한 뒤 다음 장면 백 개를 생성하면 그녀는 조금씩 변한다. 허리는 가늘어지고 입술은 도톰해지며 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지가 드러나는 이미지로 학습한다. 만드는 쪽도 여전히 남성이 압도적인 업계다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
           },
           {
             "t": "p",
-            "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼친다고 본다. 2024년 35%에서 늘었다. 성인 네 명 중 세 명 가까이는 AI 발전이 너무 빠르다고 여긴다. 향후 이십 년 동안 AI가 환경을 해칠 거라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+            "x": "라이트에 따르면 AI와 미디어가 만나는 지점에서 일하는 여성들은 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸이 사라지기까지 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Most Americans view AI\nin the arts negatively",
-          "body": "A survey finds 52% of Americans negative on AI in the arts, while about four in ten fear major harm to humans.",
-          "mini_headline": "Americans sour on AI in arts",
+          "headline": "Why AI keeps turning\nwomen into pin-ups",
+          "body": "Image models trained on male-made imagery keep sexualizing women, so Liquid Studios' CEO says women must take control.",
+          "mini_headline": "AI's pin-up\nproblem",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "'Artificial' Courtesy Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Illustration of a woman's face and body being transformed using AI"
               },
               {
                 "t": "p",
-                "x": "Movies generated by AI are hitting theaters, David Fincher and Steven Soderbergh are embracing the technology, and moguls like Skydance's David Ellison believe that the future of filmmaking will be defined by these new tools. Yet many Americans, particularly younger ones, aren't optimistic about what AI will do to the arts and the entertainment business."
+                "x": "Because models are trained on centuries of male-made images. The CEO of Liquid Studios, Jeanine Wright, says women need to take control of the technology while it’s still being built."
               },
               {
                 "t": "p",
-                "x": "According to a new survey by the Pew Research Center, two years ago, 39% of Americans had a negative view about AI in entertainment. Today, that number has climbed to 52%. Pew surveyed 5,273 adults across the country between October 12-18."
+                "x": "A vendor pitched her with an AI avatar as his demo co-pilot: blond, busty, in a tight white tee. “Welcome to the booth babe, 2026 edition, powered by AI.”"
               },
               {
                 "t": "p",
-                "x": "Negative feelings about AI's impact on the arts increased from 47% in 2024 to 69% in 2026 among Americans between the ages of 18 to 29. Among those aged 30 to 49 they rose from 41% to 55%, among 50 to 64 from 36% to 47%, and among adults over 65 from 32% to 40%."
+                "x": "Design a character carefully, then generate the next hundred scenes, and she starts to drift: her waist narrows, her lips fill, her chest grows. “That isn’t a conspiracy. It’s math.” These systems are trained on images reflecting who held the camera and the pen, and built by an industry that is still overwhelmingly male. “Male defaults just quietly become everyone’s defaults.”"
               },
               {
                 "t": "p",
-                "x": "Roughly four-in-10 Americans believe AI will cause major harm to humans in the future, up from 35% in 2024, and nearly three-quarters of adults believe AI is advancing too quickly. The share of 18- to 29-year-olds who believe AI will hurt the environment over the next two decades nearly tripled, from 27% to 74%."
+                "x": "Wright says women building at the intersection of AI and media face widespread harassment, doxing and death threats. “Right now, AI is deciding what a digital human looks, sounds and acts like, and those defaults may stick.” It took trade shows 30 years to get the booth babe off the floor. “I’d rather not spend 30 more getting her out of the code.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "미국인 과반,\n예술 속 AI에 부정적",
-          "body": "미국인 52%가 예술 속 AI에 부정적이고, 열에 넷은 인류에 큰 해를 우려한다.",
-          "mini_headline": "예술 속 AI에 등 돌린 미국인",
+          "headline": "AI는 왜 여성을\n핀업으로 만드나",
+          "body": "모델이 여성을 성적화하자 리퀴드 스튜디오 CEO가 여성의 주도를 촉구했다.",
+          "mini_headline": "AI의 핀업 문제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "'Artificial' 사진 제공: Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
               },
               {
                 "t": "p",
-                "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들였다. Skydance의 David Ellison 같은 거물은 이 새 도구들이 영화 제작의 미래를 정의하리라 믿는다. 그런데 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+                "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습하기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 기술이 아직 만들어지는 지금 여성이 주도권을 쥐어야 한다고 말한다."
               },
               {
                 "t": "p",
-                "x": "Pew Research Center의 새 조사를 보면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 52%다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+                "x": "한 업체는 AI 아바타를 데모 보조 진행자로 쓰라며 그녀에게 영업했다. 금발에 가슴이 풍만하고 몸에 붙는 흰 티셔츠를 입은 모습이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
               },
               {
                 "t": "p",
-                "x": "AI가 예술에 미치는 영향을 부정적으로 보는 18~29세 미국인은 2024년 47%에서 2026년 69%로 늘었다. 30~49세는 41%에서 55%로, 50~64세는 36%에서 47%로, 65세 이상은 32%에서 40%로 올랐다."
+                "x": "캐릭터를 공들여 디자인한 뒤 다음 장면 백 개를 생성하면 그녀는 조금씩 변한다. 허리는 가늘어지고 입술은 도톰해지며 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지가 드러나는 이미지로 학습한다. 만드는 쪽도 여전히 남성이 압도적인 업계다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
               },
               {
                 "t": "p",
-                "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼친다고 본다. 2024년 35%에서 늘었다. 성인 네 명 중 세 명 가까이는 AI 발전이 너무 빠르다고 여긴다. 향후 이십 년 동안 AI가 환경을 해칠 거라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+                "x": "라이트에 따르면 AI와 미디어가 만나는 지점에서 일하는 여성들은 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸이 사라지기까지 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "米国人の多数が\n芸術のAIに否定的",
-          "body": "調査で米国人の52%が芸術分野のAIに否定的で、約四割は人類への大きな害を懸念する。",
-          "mini_headline": "芸術のAIに冷める米国人",
+          "headline": "AIはなぜ女性を\nピンナップにするのか",
+          "body": "男性の画像で学んだモデルは女性を性的に描き、リキッド・スタジオCEOは女性の主導を訴える。",
+          "mini_headline": "AIのピンナップ問題",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "『Artificial』写真提供：Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "AIによって女性の顔と体が変えられていく様子を描いたイラスト"
               },
               {
                 "t": "p",
-                "x": "AIで生成された映画が劇場で公開され、David FincherやSteven Soderberghがこの技術を取り入れ、SkydanceのDavid Ellisonのような大物は、映画製作の未来がこうした新しいツールによって形づくられると考えている。だが多くの米国人、とりわけ若い世代は、AIが芸術やエンターテインメント産業にもたらすものに楽観的ではない。"
+                "x": "モデルが何世紀にもわたって男性が作ってきた画像で学習しているからだ。Liquid StudiosのCEO、Jeanine Wright氏は、この技術がまだ作られている今こそ、女性が主導権を握る必要があると語る。"
               },
               {
                 "t": "p",
-                "x": "Pew Research Centerの新しい調査によると、二年前、エンターテインメントにおけるAIに否定的な見方をしていた米国人は39%だった。現在、その数字は52%に上昇した。Pewは10月12-18日に全国の成人5,273人を調査した。"
+                "x": "あるベンダーは、デモの副操縦士役としてAIアバターを使って彼女に売り込んできた。金髪で胸が大きく、ぴったりした白いTシャツ姿だ。「ブースガール2026年版へようこそ、AI搭載です」"
               },
               {
                 "t": "p",
-                "x": "AIが芸術に与える影響への否定的な感情は、18〜29歳の米国人で2024年の47%から2026年には69%に増えた。30〜49歳では41%から55%へ、50〜64歳では36%から47%へ、65歳以上の成人では32%から40%へ上昇した。"
+                "x": "キャラクターを丁寧にデザインし、続く百のシーンを生成すると、彼女は少しずつ変わっていく。ウエストは細くなり、唇はふっくらし、胸は大きくなる。「陰謀ではない。数学だ」。こうしたシステムは、誰がカメラとペンを握ってきたかを反映した画像で学習し、いまだ圧倒的に男性中心の業界によって作られている。「男性のデフォルトが、静かに皆のデフォルトになっていく」"
               },
               {
                 "t": "p",
-                "x": "米国人のおよそ十人に四人（four-in-10）が、AIは将来人類に大きな害をもたらすと考えており、2024年の35%から増えた。また成人の四分の三近くが、AIの進歩は速すぎると考えている。今後二十年でAIが環境を損なうと考える18〜29歳（18- to 29-year-olds）の割合は、27%から74%へと三倍近くになった。"
+                "x": "Wright氏によれば、AIとメディアの交差点で事業を築く女性たちは、広範な嫌がらせや個人情報の暴露、殺害予告にさらされている。「今まさにAIが、デジタルヒューマンの見た目や声、振る舞いを決めつつあり、そのデフォルトは定着するかもしれない」。展示会からブースガールを追い出すのに30年かかった。「コードから彼女を追い出すのに、さらに30年もかけたくない」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "多数美国人\n对艺术中的AI持负面看法",
-          "body": "调查显示52%的美国人对艺术领域的AI持负面看法，约四成担心其严重危害人类。",
-          "mini_headline": "美国人对艺术AI转向负面",
+          "headline": "AI为何总把女性\n变成海报女郎",
+          "body": "以男性影像训练的模型不断性化女性，Liquid Studios CEO呼吁由女性主导。",
+          "mini_headline": "AI的海报女郎问题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "《Artificial》图片由Everett Collection提供"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "用AI改变女性面部和身体的插图"
               },
               {
                 "t": "p",
-                "x": "AI生成的电影正在进入影院，David Fincher和Steven Soderbergh正在拥抱这项技术，Skydance的David Ellison等大亨相信，电影制作的未来将由这些新工具定义。然而许多美国人，尤其是年轻人，并不看好AI会给艺术和娱乐产业带来什么。"
+                "x": "因为模型是用几个世纪以来男性创作的图像训练的。Liquid Studios的CEO Jeanine Wright表示，女性需要趁这项技术仍在构建之时掌握主导权。"
               },
               {
                 "t": "p",
-                "x": "根据Pew Research Center的一项新调查，两年前，39%的美国人对娱乐领域的AI持负面看法；如今这一比例已升至52%。Pew于10月12-18日调查了全国5,273名成年人。"
+                "x": "一家供应商用AI虚拟形象作为演示副驾驶向她推销：金发、丰满、穿着紧身白T恤。“欢迎来到2026年版展台女郎，由AI驱动。”"
               },
               {
                 "t": "p",
-                "x": "在18至29岁的美国人中，对AI影响艺术的负面看法从2024年的47%升至2026年的69%。30至49岁人群从41%升至55%，50至64岁从36%升至47%，65岁以上成年人从32%升至40%。"
+                "x": "精心设计一个角色，然后生成接下来的一百个场景，她就开始走样：腰变细，嘴唇变厚，胸部变大。“这不是阴谋，这是数学。”这些系统所用的训练图像反映了谁曾握着相机和笔，而打造它们的行业至今仍以男性为主导。“男性的默认设定就这样悄无声息地成了所有人的默认设定。”"
               },
               {
                 "t": "p",
-                "x": "大约十分之四（four-in-10）的美国人认为AI未来会对人类造成重大伤害，高于2024年的35%；近四分之三的成年人认为AI发展过快。认为AI会在未来二十年损害环境的18至29岁人群（18- to 29-year-olds）比例从27%升至74%，增长近三倍。"
+                "x": "Wright表示，在AI与媒体交叉领域创业的女性普遍遭受骚扰、人肉搜索和死亡威胁。“眼下，AI正在决定数字人长什么样、听起来如何、举止怎样，而这些默认设定可能会固定下来。”展会花了30年才把展台女郎请下展台。“我可不想再花30年把她从代码里清除出去。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La mayoría de estadounidenses\nve con malos ojos la IA en arte",
-          "body": "El 52% de los estadounidenses ve mal la IA en las artes y unos cuatro de cada diez temen un gran daño a los humanos.",
-          "mini_headline": "Estadounidenses recelan de la IA en el arte",
+          "headline": "Por qué la AI convierte\na las mujeres en pin-ups",
+          "body": "Los modelos con sesgo masculino sexualizan a la mujer, y la CEO de Liquid Studios pide que ellas tomen el control.",
+          "mini_headline": "El problema pin-up de la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "'Artificial' Cortesía de Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Ilustración del rostro y el cuerpo de una mujer transformados con AI"
               },
               {
                 "t": "p",
-                "x": "Las películas generadas por IA están llegando a los cines, David Fincher y Steven Soderbergh están adoptando la tecnología, y magnates como David Ellison, de Skydance, creen que el futuro del cine estará definido por estas nuevas herramientas. Sin embargo, muchos estadounidenses, sobre todo los más jóvenes, no son optimistas sobre lo que la IA hará con las artes y el negocio del entretenimiento."
+                "x": "Porque los modelos se entrenan con siglos de imágenes hechas por hombres. La CEO de Liquid Studios, Jeanine Wright, afirma que las mujeres deben tomar el control de la tecnología mientras todavía se está construyendo."
               },
               {
                 "t": "p",
-                "x": "Según una nueva encuesta del Pew Research Center, hace dos años el 39% de los estadounidenses tenía una opinión negativa sobre la IA en el entretenimiento. Hoy esa cifra ha subido al 52%. Pew encuestó a 5,273 adultos de todo el país entre el 12 y el 18 de octubre."
+                "x": "Un proveedor le presentó su producto con un avatar de AI como copiloto de la demostración: rubia, voluptuosa, con una camiseta blanca ajustada. “Bienvenidos a la azafata de stand, edición 2026, impulsada por AI.”"
               },
               {
                 "t": "p",
-                "x": "La percepción negativa sobre el impacto de la IA en las artes pasó del 47% en 2024 al 69% en 2026 entre los estadounidenses de 18 a 29 años. Entre los de 30 a 49 años subió del 41% al 55%; entre los de 50 a 64, del 36% al 47%, y entre los adultos de más de 65, del 32% al 40%."
+                "x": "Diseñas un personaje con cuidado, generas las cien escenas siguientes y empieza a desviarse: la cintura se estrecha, los labios se engrosan, el pecho crece. “No es una conspiración. Son matemáticas.” Estos sistemas se entrenan con imágenes que reflejan quién sostenía la cámara y la pluma, y los construye una industria que sigue siendo abrumadoramente masculina. “Los valores por defecto masculinos se convierten, sin hacer ruido, en los de todos.”"
               },
               {
                 "t": "p",
-                "x": "Aproximadamente cuatro de cada 10 (four-in-10) estadounidenses creen que la IA causará un daño grave a los humanos en el futuro, frente al 35% de 2024, y casi tres cuartas partes de los adultos creen que la IA avanza demasiado rápido. La proporción de jóvenes de 18 a 29 años (18- to 29-year-olds) que creen que la IA dañará el medio ambiente en las próximas dos décadas casi se triplicó, del 27% al 74%."
+                "x": "Wright afirma que las mujeres que emprenden en la intersección entre la AI y los medios sufren acoso generalizado, doxing y amenazas de muerte. “Ahora mismo, la AI está decidiendo cómo es, cómo suena y cómo actúa un humano digital, y esos valores por defecto pueden quedarse.” Las ferias comerciales tardaron 30 años en sacar a la azafata de stand de la sala. “Prefiero no pasar 30 más sacándola del código.”"
               }
             ]
           }
@@ -1265,487 +1497,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "미국인 과반,\n예술 속 AI에 부정적",
-          "body": "미국인 52%가 예술 AI에 부정적이고, 약 열에 넷은 인류에 큰 해를 우려한다.",
-          "mini_headline": "예술 속 AI에 등 돌린 미국인",
+          "headline": "AI는 왜 여성을\n핀업으로 만드나",
+          "body": "편향된 모델이 여성을 성적화하자 리퀴드 스튜디오 CEO는 여성의 주도를 촉구했다.",
+          "mini_headline": "AI의 핀업 문제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "'Artificial' 사진 제공: Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
               },
               {
                 "t": "p",
-                "x": "AI로 만든 영화가 극장에 걸리고, David Fincher와 Steven Soderbergh가 이 기술을 받아들이며, Skydance의 David Ellison 같은 거물들은 영화 제작의 미래가 이 새로운 도구들로 정의될 것이라고 믿는다. 하지만 많은 미국인, 특히 젊은 층은 AI가 예술과 엔터테인먼트 산업에 미칠 영향을 낙관하지 않는다."
+                "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습되기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 이 기술이 아직 만들어지고 있는 지금 여성이 주도권을 쥐어야 한다고 말한다."
               },
               {
                 "t": "p",
-                "x": "Pew Research Center의 새 조사에 따르면, 두 해 전 엔터테인먼트 속 AI를 부정적으로 본 미국인은 39%였다. 지금은 그 수치가 52%로 올랐다. Pew는 10월 12-18일 전국 성인 5,273명을 조사했다."
+                "x": "한 업체는 데모 보조 진행자로 AI 아바타를 내세워 그녀에게 홍보했다. 금발에 풍만한 가슴, 몸에 붙는 흰 티셔츠 차림이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
               },
               {
                 "t": "p",
-                "x": "AI가 예술에 미치는 영향에 대한 부정적 인식은 18~29세 미국인 사이에서 2024년 47%에서 2026년 69%로 늘었다. 30~49세에서는 41%에서 55%로, 50~64세에서는 36%에서 47%로, 65세 이상 성인에서는 32%에서 40%로 올랐다."
+                "x": "캐릭터를 공들여 디자인한 뒤 다음 백 개의 장면을 생성하면 그녀는 점점 변해 간다. 허리는 가늘어지고, 입술은 도톰해지고, 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지를 반영한 이미지로 학습되고, 여전히 압도적으로 남성 중심인 업계가 만든다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
               },
               {
                 "t": "p",
-                "x": "미국인 열 명 중 네 명꼴(four-in-10)은 AI가 앞으로 인류에 큰 해를 끼칠 것이라고 보며, 이는 2024년 35%에서 늘어난 수치다. 성인 네 명 중 세 명 가까이는 AI가 너무 빠르게 발전한다고 본다. 향후 이십 년 동안 AI가 환경을 해칠 것이라고 보는 18~29세(18- to 29-year-olds) 비율은 27%에서 74%로 세 배 가까이 뛰었다."
+                "x": "라이트는 AI와 미디어의 교차점에서 일하는 여성들이 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다고 말한다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸을 없애는 데 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "米国人の多数が\n芸術のAIに否定的",
-          "body": "調査で米国人の52%が芸術分野のAIに否定的で、約四割は人類への大きな害を懸念する。",
-          "mini_headline": "芸術のAIに冷める米国人",
+          "headline": "AIはなぜ女性を\nピンナップにするのか",
+          "body": "男性の画像で学んだモデルは女性を性的に描き、リキッド・スタジオCEOは女性の主導を訴える。",
+          "mini_headline": "AIのピンナップ問題",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "『Artificial』写真提供：Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "AIによって女性の顔と体が変えられていく様子を描いたイラスト"
               },
               {
                 "t": "p",
-                "x": "AIで生成された映画が劇場で公開され、David FincherやSteven Soderberghがこの技術を取り入れ、SkydanceのDavid Ellisonのような大物は、映画製作の未来がこうした新しいツールによって形づくられると考えている。だが多くの米国人、とりわけ若い世代は、AIが芸術やエンターテインメント産業にもたらすものに楽観的ではない。"
+                "x": "モデルが何世紀にもわたって男性が作ってきた画像で学習しているからだ。Liquid StudiosのCEO、Jeanine Wright氏は、この技術がまだ作られている今こそ、女性が主導権を握る必要があると語る。"
               },
               {
                 "t": "p",
-                "x": "Pew Research Centerの新しい調査によると、二年前、エンターテインメントにおけるAIに否定的な見方をしていた米国人は39%だった。現在、その数字は52%に上昇した。Pewは10月12-18日に全国の成人5,273人を調査した。"
+                "x": "あるベンダーは、デモの副操縦士役としてAIアバターを使って彼女に売り込んできた。金髪で胸が大きく、ぴったりした白いTシャツ姿だ。「ブースガール2026年版へようこそ、AI搭載です」"
               },
               {
                 "t": "p",
-                "x": "AIが芸術に与える影響への否定的な感情は、18〜29歳の米国人で2024年の47%から2026年には69%に増えた。30〜49歳では41%から55%へ、50〜64歳では36%から47%へ、65歳以上の成人では32%から40%へ上昇した。"
+                "x": "キャラクターを丁寧にデザインし、続く百のシーンを生成すると、彼女は少しずつ変わっていく。ウエストは細くなり、唇はふっくらし、胸は大きくなる。「陰謀ではない。数学だ」。こうしたシステムは、誰がカメラとペンを握ってきたかを反映した画像で学習し、いまだ圧倒的に男性中心の業界によって作られている。「男性のデフォルトが、静かに皆のデフォルトになっていく」"
               },
               {
                 "t": "p",
-                "x": "米国人のおよそ十人に四人（four-in-10）が、AIは将来人類に大きな害をもたらすと考えており、2024年の35%から増えた。また成人の四分の三近くが、AIの進歩は速すぎると考えている。今後二十年でAIが環境を損なうと考える18〜29歳（18- to 29-year-olds）の割合は、27%から74%へと三倍近くになった。"
+                "x": "Wright氏によれば、AIとメディアの交差点で事業を築く女性たちは、広範な嫌がらせや個人情報の暴露、殺害予告にさらされている。「今まさにAIが、デジタルヒューマンの見た目や声、振る舞いを決めつつあり、そのデフォルトは定着するかもしれない」。展示会からブースガールを追い出すのに30年かかった。「コードから彼女を追い出すのに、さらに30年もかけたくない」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "多数美国人\n对艺术中的AI持负面看法",
-          "body": "调查显示52%的美国人对艺术领域的AI持负面看法，约四成担心其严重危害人类。",
-          "mini_headline": "美国人对艺术AI转向负面",
+          "headline": "AI为何总把女性\n变成海报女郎",
+          "body": "以男性影像训练的模型不断性化女性，Liquid Studios CEO呼吁由女性主导。",
+          "mini_headline": "AI的海报女郎问题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "《Artificial》图片由Everett Collection提供"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "用AI改变女性面部和身体的插图"
               },
               {
                 "t": "p",
-                "x": "AI生成的电影正在进入影院，David Fincher和Steven Soderbergh正在拥抱这项技术，Skydance的David Ellison等大亨相信，电影制作的未来将由这些新工具定义。然而许多美国人，尤其是年轻人，并不看好AI会给艺术和娱乐产业带来什么。"
+                "x": "因为模型是用几个世纪以来男性创作的图像训练的。Liquid Studios的CEO Jeanine Wright表示，女性需要趁这项技术仍在构建之时掌握主导权。"
               },
               {
                 "t": "p",
-                "x": "根据Pew Research Center的一项新调查，两年前，39%的美国人对娱乐领域的AI持负面看法；如今这一比例已升至52%。Pew于10月12-18日调查了全国5,273名成年人。"
+                "x": "一家供应商用AI虚拟形象作为演示副驾驶向她推销：金发、丰满、穿着紧身白T恤。“欢迎来到2026年版展台女郎，由AI驱动。”"
               },
               {
                 "t": "p",
-                "x": "在18至29岁的美国人中，对AI影响艺术的负面看法从2024年的47%升至2026年的69%。30至49岁人群从41%升至55%，50至64岁从36%升至47%，65岁以上成年人从32%升至40%。"
+                "x": "精心设计一个角色，然后生成接下来的一百个场景，她就开始走样：腰变细，嘴唇变厚，胸部变大。“这不是阴谋，这是数学。”这些系统所用的训练图像反映了谁曾握着相机和笔，而打造它们的行业至今仍以男性为主导。“男性的默认设定就这样悄无声息地成了所有人的默认设定。”"
               },
               {
                 "t": "p",
-                "x": "大约十分之四（four-in-10）的美国人认为AI未来会对人类造成重大伤害，高于2024年的35%；近四分之三的成年人认为AI发展过快。认为AI会在未来二十年损害环境的18至29岁人群（18- to 29-year-olds）比例从27%升至74%，增长近三倍。"
+                "x": "Wright表示，在AI与媒体交叉领域创业的女性普遍遭受骚扰、人肉搜索和死亡威胁。“眼下，AI正在决定数字人长什么样、听起来如何、举止怎样，而这些默认设定可能会固定下来。”展会花了30年才把展台女郎请下展台。“我可不想再花30年把她从代码里清除出去。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La mayoría de estadounidenses\nve con malos ojos la IA en arte",
-          "body": "El 52% de los estadounidenses ve mal la IA en las artes y unos cuatro de cada diez temen un gran daño a los humanos.",
-          "mini_headline": "Estadounidenses recelan de la IA en el arte",
+          "headline": "Por qué la AI convierte\na las mujeres en pin-ups",
+          "body": "Los modelos con sesgo masculino sexualizan a la mujer, y la CEO de Liquid Studios pide que ellas tomen el control.",
+          "mini_headline": "El problema pin-up de la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=1300",
-                "cap": "'Artificial' Cortesía de Everett Collection"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Ilustración del rostro y el cuerpo de una mujer transformados con AI"
               },
               {
                 "t": "p",
-                "x": "Las películas generadas por IA están llegando a los cines, David Fincher y Steven Soderbergh están adoptando la tecnología, y magnates como David Ellison, de Skydance, creen que el futuro del cine estará definido por estas nuevas herramientas. Sin embargo, muchos estadounidenses, sobre todo los más jóvenes, no son optimistas sobre lo que la IA hará con las artes y el negocio del entretenimiento."
+                "x": "Porque los modelos se entrenan con siglos de imágenes hechas por hombres. La CEO de Liquid Studios, Jeanine Wright, afirma que las mujeres deben tomar el control de la tecnología mientras todavía se está construyendo."
               },
               {
                 "t": "p",
-                "x": "Según una nueva encuesta del Pew Research Center, hace dos años el 39% de los estadounidenses tenía una opinión negativa sobre la IA en el entretenimiento. Hoy esa cifra ha subido al 52%. Pew encuestó a 5,273 adultos de todo el país entre el 12 y el 18 de octubre."
+                "x": "Un proveedor le presentó su producto con un avatar de AI como copiloto de la demostración: rubia, voluptuosa, con una camiseta blanca ajustada. “Bienvenidos a la azafata de stand, edición 2026, impulsada por AI.”"
               },
               {
                 "t": "p",
-                "x": "La percepción negativa sobre el impacto de la IA en las artes pasó del 47% en 2024 al 69% en 2026 entre los estadounidenses de 18 a 29 años. Entre los de 30 a 49 años subió del 41% al 55%; entre los de 50 a 64, del 36% al 47%, y entre los adultos de más de 65, del 32% al 40%."
+                "x": "Diseñas un personaje con cuidado, generas las cien escenas siguientes y empieza a desviarse: la cintura se estrecha, los labios se engrosan, el pecho crece. “No es una conspiración. Son matemáticas.” Estos sistemas se entrenan con imágenes que reflejan quién sostenía la cámara y la pluma, y los construye una industria que sigue siendo abrumadoramente masculina. “Los valores por defecto masculinos se convierten, sin hacer ruido, en los de todos.”"
               },
               {
                 "t": "p",
-                "x": "Aproximadamente cuatro de cada 10 (four-in-10) estadounidenses creen que la IA causará un daño grave a los humanos en el futuro, frente al 35% de 2024, y casi tres cuartas partes de los adultos creen que la IA avanza demasiado rápido. La proporción de jóvenes de 18 a 29 años (18- to 29-year-olds) que creen que la IA dañará el medio ambiente en las próximas dos décadas casi se triplicó, del 27% al 74%."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "thr-doc-roundtable-ai-truth",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
-      "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
-      "mini_headline": "AI와 진실, 다큐 감독들의 답",
-      "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-documentary-roundtable-you-can-see-everything-director-more-1236772378/",
-      "accent": "#2ec5c5",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-          },
-          {
-            "t": "p",
-            "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모였다. 이들은 서로의 공통점과 AI 사용을 포함해 작업마다 도사린 윤리적 함정, 진실을 찾는 각자의 전략을 이야기했다."
-          },
-          {
-            "t": "p",
-            "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
-          },
-          {
-            "t": "p",
-            "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-            "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
-          },
-          {
-            "t": "p",
-            "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 되살리고, 아버지 목소리로 그 글을 읽게 했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Documentary directors weigh\ntruth in the age of AI",
-          "body": "In THR's roundtable, Oppenheim, Gibney, DuVernay and other doc directors debate AI-manipulated imagery in nonfiction.",
-          "mini_headline": "Doc directors on AI and truth",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THR's Documentary Roundtable brings together David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus and Lance Oppenheim, who discussed what they have in common, the ethical pitfalls of their craft (including the use of AI) and their various strategies for finding the truth."
-              },
-              {
-                "t": "p",
-                "x": "GREAVES: \"Now folks are so confused with AI and what's real and what's not real that when they see a documentary and they hear someone speaking, they know that, oh, this is a primary source.\""
-              },
-              {
-                "t": "p",
-                "x": "DuVernay used AI to supercharge the so-called Ken Burns effect; Gibney used AI tools to animate the digital avatar of Elon Musk in Musk. GIBNEY: \"It's tricky to talk about AI because it's become a suitcase term.\""
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay. Photographed by Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY: \"People are not wrong to question what this new technology will bring. There's fear, there's anger about it.\" GARBUS: \"The issue is when you are manipulating reality and it is unseen to the audience.\" Greaves used AI to re-create his father's handwriting onscreen, voiced in his father's own voice."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
-          "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
-          "mini_headline": "AI와 진실, 다큐 감독들의 답",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모였다. 이들은 서로의 공통점과 AI 사용을 포함해 작업마다 도사린 윤리적 함정, 진실을 찾는 각자의 전략을 이야기했다."
-              },
-              {
-                "t": "p",
-                "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
-              },
-              {
-                "t": "p",
-                "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 되살리고, 아버지 목소리로 그 글을 읽게 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ドキュメンタリー監督が\nAI時代の真実を問う",
-          "body": "THR座談会でDuVernayらがAI操作（AI-manipulated）映像を論じた。",
-          "mini_headline": "AIと真実、ドキュメンタリー監督の視点",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THRのDocumentary Roundtableには、David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus、Lance Oppenheimが集まり、互いの共通点、自らの仕事に潜む倫理的な落とし穴（AIの使用を含む）、そして真実を見つけるためのそれぞれの戦略について語り合った。"
-              },
-              {
-                "t": "p",
-                "x": "GREAVES：「今では人々はAIのせいで、何が本物で何がそうでないのかひどく混乱している。だからドキュメンタリーを見て誰かが話すのを聞けば、ああ、これは一次資料なんだとわかる」"
-              },
-              {
-                "t": "p",
-                "x": "DuVernayはいわゆるKen Burns効果をAIで強化し、GibneyはMuskでAIツールを使ってElon Muskのデジタルアバターを動かした。GIBNEY：「AIについて話すのは難しい。何でも詰め込めるスーツケースのような言葉になってしまったからだ」"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay。撮影：Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY：「この新しい技術が何をもたらすのか、人々が疑問を抱くのは間違っていない。恐れもあれば、怒りもある」。GARBUS：「問題は、現実を操作していて、それが観客に見えないときだ」。GreavesはAIを使って父親の手書き文字を画面上に再現し、父親自身の声で読み上げさせた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "纪录片导演们\n探讨AI时代的真相",
-          "body": "THR圆桌上，DuVernay等导演探讨AI篡改（AI-manipulated）的影像。",
-          "mini_headline": "纪录片导演谈AI与真相",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THR的Documentary Roundtable汇集了David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus和Lance Oppenheim，他们讨论了彼此的共同点、这门手艺中的伦理陷阱（包括AI的使用），以及各自寻找真相的策略。"
-              },
-              {
-                "t": "p",
-                "x": "GREAVES：“如今人们被AI搞得分不清什么是真、什么是假，所以当他们看纪录片、听到有人在讲话时，他们就知道：哦，这是第一手资料。”"
-              },
-              {
-                "t": "p",
-                "x": "DuVernay用AI强化了所谓的Ken Burns效果；Gibney在Musk中用AI工具让Elon Musk的数字化身动了起来。GIBNEY：“谈论AI很棘手，因为它已经变成了一个什么都能往里装的手提箱式词汇。”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay。摄影：Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY：“人们质疑这项新技术会带来什么，这并没有错。有恐惧，也有愤怒。”GARBUS：“问题在于你在操纵现实，而观众却看不到。”Greaves用AI在银幕上重现了父亲的笔迹，并配上父亲本人的声音。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Documentalistas sopesan la\nverdad en la era de la IA",
-          "body": "En la mesa redonda de THR, Oppenheim, Gibney y DuVernay debaten las imágenes manipuladas con IA (AI-manipulated).",
-          "mini_headline": "Documentalistas ante la IA y la verdad",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "La Documentary Roundtable de THR reúne a David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus y Lance Oppenheim, que hablaron de lo que tienen en común, de las trampas éticas de su oficio (incluido el uso de la IA) y de sus distintas estrategias para encontrar la verdad."
-              },
-              {
-                "t": "p",
-                "x": "GREAVES: «Ahora la gente está tan confundida con la IA y con qué es real y qué no lo es que, cuando ve un documental y oye hablar a alguien, sabe que, oh, esto es una fuente primaria»."
-              },
-              {
-                "t": "p",
-                "x": "DuVernay usó IA para potenciar el llamado efecto Ken Burns; Gibney usó herramientas de IA para animar el avatar digital de Elon Musk en Musk. GIBNEY: «Es complicado hablar de IA porque se ha convertido en un término maleta»."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay. Fotografía de Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY: «La gente no se equivoca al preguntarse qué traerá esta nueva tecnología. Hay miedo, hay enojo». GARBUS: «El problema es cuando manipulas la realidad y el público no lo ve». Greaves usó IA para recrear en pantalla la letra de su padre, leída con la propia voz de su padre."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "다큐 감독들,\nAI 시대 진실을 묻다",
-          "body": "THR 다큐 원탁, 감독들이 AI 조작(AI-manipulated) 영상을 논했다.",
-          "mini_headline": "AI와 진실, 다큐 감독들의 답",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THR의 Documentary Roundtable에 David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus, Lance Oppenheim이 모여 서로의 공통점, 자기 작업에 도사린 윤리적 함정(AI 사용 포함), 그리고 진실을 찾는 각자의 전략을 이야기했다."
-              },
-              {
-                "t": "p",
-                "x": "GREAVES: “이제 사람들은 AI 때문에 무엇이 진짜고 무엇이 진짜가 아닌지 너무 혼란스러워서, 다큐멘터리를 보며 누군가 말하는 것을 들으면 ‘아, 이건 일차 자료구나’ 하고 안다.”"
-              },
-              {
-                "t": "p",
-                "x": "DuVernay는 이른바 Ken Burns 효과를 AI로 극대화했고, Gibney는 Musk에서 AI 도구로 Elon Musk의 디지털 아바타를 움직였다. GIBNEY: “AI는 이제 뭐든 담는 여행 가방 같은 말이 돼서 이야기하기가 까다롭다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay. 사진: Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY: “이 새로운 기술이 무엇을 가져올지 사람들이 의문을 품는 것은 틀리지 않았다. 두려움도 있고, 분노도 있다.” GARBUS: “문제는 현실을 조작하면서 그것이 관객에게 보이지 않을 때다.” Greaves는 AI로 아버지의 손글씨를 화면에 재현하고, 아버지 본인의 목소리로 읽게 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ドキュメンタリー監督が\nAI時代の真実を問う",
-          "body": "THR座談会でDuVernayらがAI操作（AI-manipulated）映像を論じた。",
-          "mini_headline": "AIと真実、ドキュメンタリー監督の視点",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THRのDocumentary Roundtableには、David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus、Lance Oppenheimが集まり、互いの共通点、自らの仕事に潜む倫理的な落とし穴（AIの使用を含む）、そして真実を見つけるためのそれぞれの戦略について語り合った。"
-              },
-              {
-                "t": "p",
-                "x": "GREAVES：「今では人々はAIのせいで、何が本物で何がそうでないのかひどく混乱している。だからドキュメンタリーを見て誰かが話すのを聞けば、ああ、これは一次資料なんだとわかる」"
-              },
-              {
-                "t": "p",
-                "x": "DuVernayはいわゆるKen Burns効果をAIで強化し、GibneyはMuskでAIツールを使ってElon Muskのデジタルアバターを動かした。GIBNEY：「AIについて話すのは難しい。何でも詰め込めるスーツケースのような言葉になってしまったからだ」"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay。撮影：Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY：「この新しい技術が何をもたらすのか、人々が疑問を抱くのは間違っていない。恐れもあれば、怒りもある」。GARBUS：「問題は、現実を操作していて、それが観客に見えないときだ」。GreavesはAIを使って父親の手書き文字を画面上に再現し、父親自身の声で読み上げさせた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "纪录片导演们\n探讨AI时代的真相",
-          "body": "THR圆桌上，DuVernay等导演探讨AI篡改（AI-manipulated）的影像。",
-          "mini_headline": "纪录片导演谈AI与真相",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "THR的Documentary Roundtable汇集了David Greaves、Ava DuVernay、Alex Gibney、Ron Howard、Liz Garbus和Lance Oppenheim，他们讨论了彼此的共同点、这门手艺中的伦理陷阱（包括AI的使用），以及各自寻找真相的策略。"
-              },
-              {
-                "t": "p",
-                "x": "GREAVES：“如今人们被AI搞得分不清什么是真、什么是假，所以当他们看纪录片、听到有人在讲话时，他们就知道：哦，这是第一手资料。”"
-              },
-              {
-                "t": "p",
-                "x": "DuVernay用AI强化了所谓的Ken Burns效果；Gibney在Musk中用AI工具让Elon Musk的数字化身动了起来。GIBNEY：“谈论AI很棘手，因为它已经变成了一个什么都能往里装的手提箱式词汇。”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay。摄影：Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY：“人们质疑这项新技术会带来什么，这并没有错。有恐惧，也有愤怒。”GARBUS：“问题在于你在操纵现实，而观众却看不到。”Greaves用AI在银幕上重现了父亲的笔迹，并配上父亲本人的声音。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Documentalistas sopesan la\nverdad en la era de la IA",
-          "body": "En la mesa redonda de THR, Oppenheim, Gibney y DuVernay debaten las imágenes manipuladas con IA (AI-manipulated).",
-          "mini_headline": "Documentalistas ante la IA y la verdad",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146254_v1-SPLASH-2026.jpg?crop=166px%2C121px%2C2534px%2C1416px&resize=1440%2C810"
-              },
-              {
-                "t": "p",
-                "x": "La Documentary Roundtable de THR reúne a David Greaves, Ava DuVernay, Alex Gibney, Ron Howard, Liz Garbus y Lance Oppenheim, que hablaron de lo que tienen en común, de las trampas éticas de su oficio (incluido el uso de la IA) y de sus distintas estrategias para encontrar la verdad."
-              },
-              {
-                "t": "p",
-                "x": "GREAVES: «Ahora la gente está tan confundida con la IA y con qué es real y qué no lo es que, cuando ve un documental y oye hablar a alguien, sabe que, oh, esto es una fuente primaria»."
-              },
-              {
-                "t": "p",
-                "x": "DuVernay usó IA para potenciar el llamado efecto Ken Burns; Gibney usó herramientas de IA para animar el avatar digital de Elon Musk en Musk. GIBNEY: «Es complicado hablar de IA porque se ha convertido en un término maleta»."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/112126-THR-Directors146176-EMBED-2026.jpg?w=1000",
-                "cap": "Ava DuVernay. Fotografía de Daniel Prakopcyk"
-              },
-              {
-                "t": "p",
-                "x": "DUVERNAY: «La gente no se equivoca al preguntarse qué traerá esta nueva tecnología. Hay miedo, hay enojo». GARBUS: «El problema es cuando manipulas la realidad y el público no lo ve». Greaves usó IA para recrear en pantalla la letra de su padre, leída con la propia voz de su padre."
+                "x": "Wright afirma que las mujeres que emprenden en la intersección entre la AI y los medios sufren acoso generalizado, doxing y amenazas de muerte. “Ahora mismo, la AI está decidiendo cómo es, cómo suena y cómo actúa un humano digital, y esos valores por defecto pueden quedarse.” Las ferias comerciales tardaron 30 años en sacar a la azafata de stand de la sala. “Prefiero no pasar 30 más sacándola del código.”"
               }
             ]
           }

@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "section": "books",
   "cards": [
     {
-      "id": "books-kimkeumhee-ai-illustration",
+      "id": "books-chosun-sinchun-ai-results",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "김금희, 무단 AI 삽화에\n출판사와 계약 해지 요구",
-      "body": "김금희가 동의 없는 AI 삽화 사용을 문제 삼아 출판사에 계약 해지를 요구했다.",
-      "mini_headline": "김금희, AI 삽화 반발",
+      "headline": "신춘문예 AI 공개 결과\nAI 의존작 전원 탈락",
+      "body": "신춘문예 응모자 13.4%가 AI를 썼고, AI 의존작은 예심에서 모두 탈락했다.",
+      "mini_headline": "신춘문예 AI작 전원 탈락",
       "tool": "Books",
-      "source": "Kyunghyang Shinmun",
-      "url": "https://www.khan.co.kr/article/202612111735001/",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/",
       "accent": "#f5a623",
       "motif": "swatch",
       "full": {
@@ -19,627 +19,445 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-            "cap": "소설가 김금희. 창비 제공"
+            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+            "cap": "지난 6일 진행된 2027 조선일보 신춘문예 소설 예심 심사 현장. 심사위원들이 AI 사용 내역을 밝힌 별지를 떼고 응모작을 심사 중이다."
           },
           {
             "t": "p",
-            "x": "소설가 김금희의 책 출간 과정에서 출판사가 작가 동의 없이 인공지능(AI) 삽화를 넣은 것이 밝혀져 갈등이 벌어지고 있다. 최근 글항아리가 ‘가짜 AI 번역가’를 내세워 출판한 책이 논란이 되는 등 출판계에서 AI 사용을 둘러싼 문제가 연이어 불거지고 있다."
+            "x": "지난 2일 마감한 2027년 조선일보 신춘문예는 8개 부문에 응모작 총 1만57편이 접수됐다. 본지는 올해 처음으로 응모자에게 생성형 AI를 사용한 경우 별지에 ①사용한 AI 종류 ②활용 내용을 밝히도록 했다."
           },
           {
             "t": "p",
-            "x": "해당 책은 가톨릭출판사에서 11월 중순 출간 예정이던 산문집 <작은 은총들>이다. 편집 과정에서 출판사가 저자 동의 없이 AI로 그린 삽화 25장을 본문에 삽입했다. 김 작가는 “항의했더니 AI로 생성한 그림이 맞았고, 책의 페이지 수를 늘리기 위해 넣었다고 했다”며 “작가로서 모멸감을 느꼈고 인간에 대한 존중이 전혀 없다고 생각했다”고 말했다."
+            "x": "전체 응모자(3520명) 중 472명이 AI를 사용했다고 밝혀왔다. 약 13.4% 수준이다. 가장 많이 사용한 생성형 AI는 챗GPT였다. 한국출판인회의의 ‘3단계 AI 사용 원칙’을 참고해 나눈 결과 B 그룹(피드백·일부 생성, 285명)이 가장 많았고, A 그룹(교정·자료 조사, 161명), C 그룹(AI가 주 저자, 26명) 순이었다."
           },
-          {
-            "t": "p",
-            "x": "김 작가는 가톨릭출판사에 계약 해지를 요구하며 계약금 반환 의사를 밝혔지만, 출판사가 한 달 넘도록 답하지 않았다고 했다. 이후 자신이 운영하는 페퍼로니 출판사에서 출간을 추진해, <작은 은총들>은 현재 사전 판매 중이며 출간 예정일은 오는 24일이다."
-          },
-          {
-            "t": "p",
-            "x": "가톨릭출판사는 “최종 확정되지 않은 본문 시안에 AI를 활용한 삽화가 포함되었으며, 사전에 충분한 설명과 소통이 이루어지지 못한 점에 대해 사과했다”며 저자의 계약 해지 요청에 따라 제작 작업을 중단했다고 밝혔다. 다만 계약 해지 절차가 완료되지 않은 상황에서 저자가 출간을 추진했다며, 계약 대상 저작물의 이용 범위, 기존 계약금의 반환, 제작 비용 정산 등에 대한 협의를 요청하는 e메일을 보냈다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "김금희, 무단 AI 삽화에\n출판사와 계약 해지 요구",
-          "body": "김금희가 동의 없는 AI 삽화 사용을 문제 삼아 출판사에 계약 해지를 요구했다.",
-          "mini_headline": "김금희, AI 삽화 반발",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "소설가 김금희. 창비 제공"
-              },
-              {
-                "t": "p",
-                "x": "소설가 김금희의 책 출간 과정에서 출판사가 작가 동의 없이 인공지능(AI) 삽화를 넣은 것이 밝혀져 갈등이 벌어지고 있다. 최근 글항아리가 ‘가짜 AI 번역가’를 내세워 출판한 책이 논란이 되는 등 출판계에서 AI 사용을 둘러싼 문제가 연이어 불거지고 있다."
-              },
-              {
-                "t": "p",
-                "x": "해당 책은 가톨릭출판사에서 11월 중순 출간 예정이던 산문집 <작은 은총들>이다. 편집 과정에서 출판사가 저자 동의 없이 AI로 그린 삽화 25장을 본문에 삽입했다. 김 작가는 “항의했더니 AI로 생성한 그림이 맞았고, 책의 페이지 수를 늘리기 위해 넣었다고 했다”며 “작가로서 모멸감을 느꼈고 인간에 대한 존중이 전혀 없다고 생각했다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "김 작가는 가톨릭출판사에 계약 해지를 요구하며 계약금 반환 의사를 밝혔지만, 출판사가 한 달 넘도록 답하지 않았다고 했다. 이후 자신이 운영하는 페퍼로니 출판사에서 출간을 추진해, <작은 은총들>은 현재 사전 판매 중이며 출간 예정일은 오는 24일이다."
-              },
-              {
-                "t": "p",
-                "x": "가톨릭출판사는 “최종 확정되지 않은 본문 시안에 AI를 활용한 삽화가 포함되었으며, 사전에 충분한 설명과 소통이 이루어지지 못한 점에 대해 사과했다”며 저자의 계약 해지 요청에 따라 제작 작업을 중단했다고 밝혔다. 다만 계약 해지 절차가 완료되지 않은 상황에서 저자가 출간을 추진했다며, 계약 대상 저작물의 이용 범위, 기존 계약금의 반환, 제작 비용 정산 등에 대한 협의를 요청하는 e메일을 보냈다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Kim Keum-hee demands contract\nend over unauthorized AI art",
-          "body": "Kim Keum-hee asked her publisher to cancel her contract after it used AI illustrations without her consent.",
-          "mini_headline": "Kim Keum-hee pushes back on AI art",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "Novelist Kim Keum-hee. Courtesy of Changbi"
-              },
-              {
-                "t": "p",
-                "x": "A dispute has broken out after it emerged that a publisher inserted artificial intelligence (AI) illustrations into a book by novelist Kim Keum-hee without the author's consent. Problems over AI use keep surfacing in the publishing industry, including the recent controversy over a book Geulhangari published under a 'fake AI translator.'"
-              },
-              {
-                "t": "p",
-                "x": "The book is the essay collection <Small Graces>, which Catholic Publishing House had planned to release in mid-November. During editing, the publisher inserted 25 AI-drawn illustrations into the text without the author's consent. \"When I protested, they confirmed the pictures were AI-generated and said they had put them in to increase the book's page count,\" Kim said. \"As a writer I felt humiliated, and I thought there was no respect for human beings at all.\""
-              },
-              {
-                "t": "p",
-                "x": "Kim said she asked Catholic Publishing House to terminate the contract and offered to return the advance, but the publisher did not respond for more than a month. She then moved to publish the book through Pepperoni, a publishing house she runs; <Small Graces> is now on pre-sale, with release scheduled for the 24th."
-              },
-              {
-                "t": "p",
-                "x": "Catholic Publishing House said it \"apologized that AI-assisted illustrations were included in a draft of the text that had not been finalized, and that sufficient explanation and communication did not take place in advance,\" and that it halted production following the author's request to terminate the contract. However, saying the author had moved to publish before the termination process was complete, it sent an e-mail requesting talks on the scope of use of the contracted work, the return of the existing advance and the settlement of production costs."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "キム・グミ、無断AI挿絵に\n出版社に契約解除を要求",
-          "body": "キム・グミは同意なきAI挿絵の使用を問題視し、出版社に契約解除を求めた。",
-          "mini_headline": "キム・グミ、AI挿絵に反発",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "小説家キム・グミ。チャンビ提供"
-              },
-              {
-                "t": "p",
-                "x": "小説家キム・グミの本の出版過程で、出版社が作家の同意なく人工知能(AI)による挿絵を入れていたことが明らかになり、対立が起きている。最近はクルハンアリが「偽のAI翻訳家」を立てて出版した本が物議を醸すなど、出版界ではAIの使用をめぐる問題が相次いでいる。"
-              },
-              {
-                "t": "p",
-                "x": "問題の本は、カトリック出版社から11月中旬に刊行予定だったエッセイ集『小さな恵みたち』だ。編集の過程で、出版社は著者の同意なくAIで描いた挿絵25枚を本文に挿入した。キム氏は「抗議したところ、AIで生成した絵だと認め、本のページ数を増やすために入れたと言われた」とし、「作家として屈辱を感じ、人間への敬意がまったくないと思った」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "キム氏はカトリック出版社に契約解除を求め、契約金を返還する意向も示したが、出版社はひと月以上回答しなかったという。その後、自身が運営するペパロニ出版社から刊行を進め、『小さな恵みたち』は現在予約販売中で、刊行予定日は24日だ。"
-              },
-              {
-                "t": "p",
-                "x": "カトリック出版社は「最終確定していない本文の試案にAIを活用した挿絵が含まれ、事前に十分な説明と意思疎通がなされなかった点について謝罪した」とし、著者の契約解除の要請を受けて制作作業を中止したと明らかにした。ただし、契約解除の手続きが完了していない状況で著者が刊行を進めたとして、契約対象著作物の利用範囲、既存の契約金の返還、制作費用の精算などについて協議を求めるeメールを送った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "金锦姬因AI插画未获同意\n要求与出版社解约",
-          "body": "小说家金锦姬因出版社未经同意使用AI插画，要求解除出版合同。",
-          "mini_headline": "金锦姬抗议AI插画",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "小说家金锦姬。创批提供"
-              },
-              {
-                "t": "p",
-                "x": "小说家金锦姬的新书在出版过程中，被曝出版社未经作者同意加入了人工智能(AI)插画，双方由此产生纠纷。此前，Geulhangari出版社以“虚假AI译者”名义出版的图书也引发争议，出版界围绕AI使用的问题接连浮现。"
-              },
-              {
-                "t": "p",
-                "x": "涉事图书是原定于11月中旬由天主教出版社出版的散文集《小小的恩典》。编辑过程中，出版社未经作者同意，在正文中插入了25张用AI绘制的插画。金锦姬表示：“我提出抗议后，对方承认那些图确实是AI生成的，还说是为了增加书的页数才放进去的。”她还说：“作为作家我感到受辱，觉得这完全没有对人的尊重。”"
-              },
-              {
-                "t": "p",
-                "x": "金锦姬说，她要求天主教出版社解除合同，并表示愿意退还预付金，但出版社一个多月都没有回复。此后，她改由自己经营的Pepperoni出版社推进出版，《小小的恩典》目前正在预售，预定出版日为24日。"
-              },
-              {
-                "t": "p",
-                "x": "天主教出版社表示，“在尚未最终确定的正文样稿中包含了使用AI制作的插画，对于事先未能充分说明和沟通一事已经道歉”，并已根据作者的解约要求停止制作工作。不过，出版社认为作者在解约程序尚未完成的情况下推进出版，因此发送e-mail，要求就合同所涉作品的使用范围、已付预付金的退还以及制作费用结算等问题进行协商。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Ilustraciones AI sin permiso:\nKim Keum-hee exige la rescisión",
-          "body": "Kim Keum-hee pidió a su editorial rescindir el contrato por usar ilustraciones hechas con AI sin su consentimiento.",
-          "mini_headline": "Kim Keum-hee contra las ilustraciones AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "La novelista Kim Keum-hee. Cortesía de Changbi"
-              },
-              {
-                "t": "p",
-                "x": "Ha estallado un conflicto tras conocerse que una editorial incluyó ilustraciones hechas con inteligencia artificial (AI) en un libro de la novelista Kim Keum-hee sin el consentimiento de la autora. Los problemas en torno al uso de AI se suceden en el sector editorial, como la reciente polémica por un libro que Geulhangari publicó con un 'falso traductor AI'."
-              },
-              {
-                "t": "p",
-                "x": "Se trata del libro de ensayos <Pequeñas gracias>, que la Editorial Católica tenía previsto publicar a mediados de noviembre. Durante la edición, la editorial insertó en el texto 25 ilustraciones dibujadas con AI sin el consentimiento de la autora. \"Cuando protesté, me confirmaron que eran imágenes generadas con AI y me dijeron que las habían puesto para aumentar el número de páginas del libro\", contó Kim. \"Como escritora me sentí humillada y pensé que no había ningún respeto por el ser humano\"."
-              },
-              {
-                "t": "p",
-                "x": "Kim dijo que pidió a la Editorial Católica rescindir el contrato y se ofreció a devolver el anticipo, pero que la editorial no respondió durante más de un mes. Después impulsó la publicación a través de Pepperoni, la editorial que ella dirige: <Pequeñas gracias> está ahora en preventa y su lanzamiento está previsto para el próximo día 24."
-              },
-              {
-                "t": "p",
-                "x": "La Editorial Católica afirmó que \"pidió disculpas porque en un borrador del texto aún no definitivo se incluyeron ilustraciones hechas con AI y porque no hubo suficiente explicación ni comunicación previa\", y que detuvo la producción a raíz de la solicitud de rescisión de la autora. No obstante, alegó que la autora impulsó la publicación sin que se hubiera completado el proceso de rescisión y le envió un e-mail en el que solicitaba negociar el alcance del uso de la obra contratada, la devolución del anticipo ya pagado y la liquidación de los costes de producción."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Kim Keum-hee demands contract\nend over unauthorized AI art",
-          "body": "Kim Keum-hee asked her publisher to cancel her contract after it used AI illustrations without her consent.",
-          "mini_headline": "Kim Keum-hee pushes back on AI art",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "Novelist Kim Keum-hee. Courtesy of Changbi"
-              },
-              {
-                "t": "p",
-                "x": "A dispute has broken out after it emerged that a publisher inserted artificial intelligence (AI) illustrations into a book by novelist Kim Keum-hee without the author's consent. Problems over AI use keep surfacing in the publishing industry, including the recent controversy over a book Geulhangari published under a 'fake AI translator.'"
-              },
-              {
-                "t": "p",
-                "x": "The book is the essay collection <Small Graces>, which Catholic Publishing House had planned to release in mid-November. During editing, the publisher inserted 25 AI-drawn illustrations into the text without the author's consent. \"When I protested, they confirmed the pictures were AI-generated and said they had put them in to increase the book's page count,\" Kim said. \"As a writer I felt humiliated, and I thought there was no respect for human beings at all.\""
-              },
-              {
-                "t": "p",
-                "x": "Kim said she asked Catholic Publishing House to terminate the contract and offered to return the advance, but the publisher did not respond for more than a month. She then moved to publish the book through Pepperoni, a publishing house she runs; <Small Graces> is now on pre-sale, with release scheduled for the 24th."
-              },
-              {
-                "t": "p",
-                "x": "Catholic Publishing House said it \"apologized that AI-assisted illustrations were included in a draft of the text that had not been finalized, and that sufficient explanation and communication did not take place in advance,\" and that it halted production following the author's request to terminate the contract. However, saying the author had moved to publish before the termination process was complete, it sent an e-mail requesting talks on the scope of use of the contracted work, the return of the existing advance and the settlement of production costs."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "キム・グミ、無断AI挿絵に\n出版社に契約解除を要求",
-          "body": "キム・グミは同意なきAI挿絵の使用を問題視し、出版社に契約解除を求めた。",
-          "mini_headline": "キム・グミ、AI挿絵に反発",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "小説家キム・グミ。チャンビ提供"
-              },
-              {
-                "t": "p",
-                "x": "小説家キム・グミの本の出版過程で、出版社が作家の同意なく人工知能(AI)による挿絵を入れていたことが明らかになり、対立が起きている。最近はクルハンアリが「偽のAI翻訳家」を立てて出版した本が物議を醸すなど、出版界ではAIの使用をめぐる問題が相次いでいる。"
-              },
-              {
-                "t": "p",
-                "x": "問題の本は、カトリック出版社から11月中旬に刊行予定だったエッセイ集『小さな恵みたち』だ。編集の過程で、出版社は著者の同意なくAIで描いた挿絵25枚を本文に挿入した。キム氏は「抗議したところ、AIで生成した絵だと認め、本のページ数を増やすために入れたと言われた」とし、「作家として屈辱を感じ、人間への敬意がまったくないと思った」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "キム氏はカトリック出版社に契約解除を求め、契約金を返還する意向も示したが、出版社はひと月以上回答しなかったという。その後、自身が運営するペパロニ出版社から刊行を進め、『小さな恵みたち』は現在予約販売中で、刊行予定日は24日だ。"
-              },
-              {
-                "t": "p",
-                "x": "カトリック出版社は「最終確定していない本文の試案にAIを活用した挿絵が含まれ、事前に十分な説明と意思疎通がなされなかった点について謝罪した」とし、著者の契約解除の要請を受けて制作作業を中止したと明らかにした。ただし、契約解除の手続きが完了していない状況で著者が刊行を進めたとして、契約対象著作物の利用範囲、既存の契約金の返還、制作費用の精算などについて協議を求めるeメールを送った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "金锦姬因AI插画未获同意\n要求与出版社解约",
-          "body": "小说家金锦姬因出版社未经同意使用AI插画，要求解除出版合同。",
-          "mini_headline": "金锦姬抗议AI插画",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "小说家金锦姬。创批提供"
-              },
-              {
-                "t": "p",
-                "x": "小说家金锦姬的新书在出版过程中，被曝出版社未经作者同意加入了人工智能(AI)插画，双方由此产生纠纷。此前，Geulhangari出版社以“虚假AI译者”名义出版的图书也引发争议，出版界围绕AI使用的问题接连浮现。"
-              },
-              {
-                "t": "p",
-                "x": "涉事图书是原定于11月中旬由天主教出版社出版的散文集《小小的恩典》。编辑过程中，出版社未经作者同意，在正文中插入了25张用AI绘制的插画。金锦姬表示：“我提出抗议后，对方承认那些图确实是AI生成的，还说是为了增加书的页数才放进去的。”她还说：“作为作家我感到受辱，觉得这完全没有对人的尊重。”"
-              },
-              {
-                "t": "p",
-                "x": "金锦姬说，她要求天主教出版社解除合同，并表示愿意退还预付金，但出版社一个多月都没有回复。此后，她改由自己经营的Pepperoni出版社推进出版，《小小的恩典》目前正在预售，预定出版日为24日。"
-              },
-              {
-                "t": "p",
-                "x": "天主教出版社表示，“在尚未最终确定的正文样稿中包含了使用AI制作的插画，对于事先未能充分说明和沟通一事已经道歉”，并已根据作者的解约要求停止制作工作。不过，出版社认为作者在解约程序尚未完成的情况下推进出版，因此发送e-mail，要求就合同所涉作品的使用范围、已付预付金的退还以及制作费用结算等问题进行协商。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Ilustraciones AI sin permiso:\nKim Keum-hee exige la rescisión",
-          "body": "Kim Keum-hee pidió a su editorial rescindir el contrato por usar ilustraciones hechas con AI sin su consentimiento.",
-          "mini_headline": "Kim Keum-hee contra las ilustraciones AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
-                "cap": "La novelista Kim Keum-hee. Cortesía de Changbi"
-              },
-              {
-                "t": "p",
-                "x": "Ha estallado un conflicto tras conocerse que una editorial incluyó ilustraciones hechas con inteligencia artificial (AI) en un libro de la novelista Kim Keum-hee sin el consentimiento de la autora. Los problemas en torno al uso de AI se suceden en el sector editorial, como la reciente polémica por un libro que Geulhangari publicó con un 'falso traductor AI'."
-              },
-              {
-                "t": "p",
-                "x": "Se trata del libro de ensayos <Pequeñas gracias>, que la Editorial Católica tenía previsto publicar a mediados de noviembre. Durante la edición, la editorial insertó en el texto 25 ilustraciones dibujadas con AI sin el consentimiento de la autora. \"Cuando protesté, me confirmaron que eran imágenes generadas con AI y me dijeron que las habían puesto para aumentar el número de páginas del libro\", contó Kim. \"Como escritora me sentí humillada y pensé que no había ningún respeto por el ser humano\"."
-              },
-              {
-                "t": "p",
-                "x": "Kim dijo que pidió a la Editorial Católica rescindir el contrato y se ofreció a devolver el anticipo, pero que la editorial no respondió durante más de un mes. Después impulsó la publicación a través de Pepperoni, la editorial que ella dirige: <Pequeñas gracias> está ahora en preventa y su lanzamiento está previsto para el próximo día 24."
-              },
-              {
-                "t": "p",
-                "x": "La Editorial Católica afirmó que \"pidió disculpas porque en un borrador del texto aún no definitivo se incluyeron ilustraciones hechas con AI y porque no hubo suficiente explicación ni comunicación previa\", y que detuvo la producción a raíz de la solicitud de rescisión de la autora. No obstante, alegó que la autora impulsó la publicación sin que se hubiera completado el proceso de rescisión y le envió un e-mail en el que solicitaba negociar el alcance del uso de la obra contratada, la devolución del anticipo ya pagado y la liquidación de los costes de producción."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "books-harpercollins-pangram-debut",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "HarperCollins\nPangram 99% AI",
-      "body": "NYT-reviewed 데뷔작이 Pangram에서 99% AI 판정을 받았다.",
-      "mini_headline": "데뷔 소설, 99% AI 판정",
-      "tool": "Books",
-      "source": "Defector",
-      "url": "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows",
-      "accent": "#0070f3",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-            "cap": "Davide De Pierro의 소설 The Letters I Never Sent 표지"
+            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+            "cap": "그래픽=백형선"
           },
           {
             "t": "p",
-            "x": "일요일 The New York Times에 New Jersey의 변호사이자 인플루언서 Davide De Pierro의 데뷔 소설 The Letters I Never Sent 서평이 실렸다. 평론가 Alexandra Jacobs는 이 책의 “주문을 외는 듯한 부드러운 문체가 중세 음유시인이나 옛 피렌체 시인들을 떠올리게 한다”고 썼다."
+            "x": "작가 지망생들이 서로 원고를 돌려보며 비평하는 ‘합평’ 과정을 AI가 대체하고 있는 것으로 나타났다."
           },
           {
             "t": "p",
-            "x": "월요일 이른 아침, 한 독자가 이 책 첫 페이지를 AI 탐지기 Pangram에 넣어 보니 99퍼센트 AI-generated(AI 생성)로 나왔다며 Twitter에 올렸다. Defector도 서문과 첫 두 장을 Pangram에 돌려 똑같이 99퍼센트 AI 생성 판정을 받았다. Pangram이 공인된 권위는 아직 아니다. 그래도 그 “주문을 외는 듯한 부드러운 문체”를 의심해 보기엔 충분하다."
+            "x": "소설·시 예심은 AI 사용 내역을 가린 채 진행됐다. AI를 사용했다고 밝힌 작품은 거의 뽑히지 않았다. 본심에 오른 19명 중 AI 별지를 보내온 원고는 소설 단 2편뿐이었고, 사용 수준은 “맞춤법을 확인했다”였다."
+          },
+          {
+            "t": "img",
+            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+            "cap": "/그래픽=조선디자인랩"
           },
           {
             "t": "p",
-            "x": "이 소설을 낸 곳은 HarperCollins 임프린트 Hanover Square Press다. The New York Times 대변인은 Defector에 “The Times에 서평 검토용으로 제출되는 모든 원고에 대해, 집필이나 편집에 생성형 A.I.를 썼다면 출판사가 이를 밝히기를 기대한다”고 말했다. Hanover Square Press는 기사가 나갈 때까지 논평 요청에 답하지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "기록의 신문이 인플루언서 소설을 다룰 거라면 적어도 제대로 평해야 한다. 글이 충분히 나쁘다면 서평할 책 일부를 AI 검사기에 돌려 보는 일도 거기 들어갈 수 있다."
+            "x": "황인찬 시인은 “기본적으로 시를 잘 모르는 분들이 AI를 활용해 시를 쓴 것 같다”고 했다. 박소란 시인은 “AI를 사용했다고 밝히지 않았다고 정말 안 썼을까, 믿을 수 있을까”라고 되물었다. 심사위원들은 인간의 글쓰기에 불신이 깔리는 것을 더 우려했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "A HarperCollins debut\nscores 99% AI on Pangram",
-          "body": "A NYT-reviewed HarperCollins debut scored 99% AI on Pangram, and the Times expects publishers to disclose AI use.",
-          "mini_headline": "Debut novel flagged 99% AI",
+        "ko": {
+          "headline": "신춘문예 AI 공개 결과\nAI 의존작 전원 탈락",
+          "body": "신춘문예 응모자 13.4%가 AI를 썼고, AI 의존작은 예심에서 모두 탈락했다.",
+          "mini_headline": "신춘문예 AI작 전원 탈락",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "cover of the book the Letters I Never Sent by Davide De Pierro"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "지난 6일 진행된 2027 조선일보 신춘문예 소설 예심 심사 현장. 심사위원들이 AI 사용 내역을 밝힌 별지를 떼고 응모작을 심사 중이다."
               },
               {
                 "t": "p",
-                "x": "On Sunday, The New York Times published a review of The Letters I Never Sent, a debut novel by Davide De Pierro, a New Jersey lawyer and influencer. Critic Alexandra Jacobs notes that the book's \"incantatory, gentle style suggests medieval troubadours or the old Florentine poets.\""
+                "x": "지난 2일 마감한 2027년 조선일보 신춘문예는 8개 부문에 응모작 총 1만57편이 접수됐다. 본지는 올해 처음으로 응모자에게 생성형 AI를 사용한 경우 별지에 ①사용한 AI 종류 ②활용 내용을 밝히도록 했다."
               },
               {
                 "t": "p",
-                "x": "Early Monday morning, a reader posted on Twitter that after running the first page of the book through the AI detector Pangram, it came back as 99 percent AI-generated. Defector ran the preface and the first two chapters through Pangram and replicated the same result: 99 percent AI-generated. While Pangram is not yet an agreed-upon authority, this does raise questions about that \"incantatory, gentle style.\""
+                "x": "전체 응모자(3520명) 중 472명이 AI를 사용했다고 밝혀왔다. 약 13.4% 수준이다. 가장 많이 사용한 생성형 AI는 챗GPT였다. 한국출판인회의의 ‘3단계 AI 사용 원칙’을 참고해 나눈 결과 B 그룹(피드백·일부 생성, 285명)이 가장 많았고, A 그룹(교정·자료 조사, 161명), C 그룹(AI가 주 저자, 26명) 순이었다."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "그래픽=백형선"
               },
               {
                 "t": "p",
-                "x": "The novel was published by Hanover Square Press, an imprint of HarperCollins. A New York Times spokesperson told Defector, \"We expect publishers to disclose the use of generative A.I. for writing or editing in any manuscripts submitted to The Times for review consideration.\" Hanover Square Press did not respond to request for comment in time for publication."
+                "x": "작가 지망생들이 서로 원고를 돌려보며 비평하는 ‘합평’ 과정을 AI가 대체하고 있는 것으로 나타났다."
               },
               {
                 "t": "p",
-                "x": "If the paper of record is going to review novels by influencers, it should at least review them properly — and, if the writing is bad enough, that might involve running parts of each book reviewed through an AI checker."
+                "x": "소설·시 예심은 AI 사용 내역을 가린 채 진행됐다. AI를 사용했다고 밝힌 작품은 거의 뽑히지 않았다. 본심에 오른 19명 중 AI 별지를 보내온 원고는 소설 단 2편뿐이었고, 사용 수준은 “맞춤법을 확인했다”였다."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/그래픽=조선디자인랩"
+              },
+              {
+                "t": "p",
+                "x": "황인찬 시인은 “기본적으로 시를 잘 모르는 분들이 AI를 활용해 시를 쓴 것 같다”고 했다. 박소란 시인은 “AI를 사용했다고 밝히지 않았다고 정말 안 썼을까, 믿을 수 있을까”라고 되물었다. 심사위원들은 인간의 글쓰기에 불신이 깔리는 것을 더 우려했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "HarperCollins\nPangram 99% AI",
-          "body": "NYT-reviewed 데뷔작이 Pangram에서 99% AI 판정을 받았다.",
-          "mini_headline": "데뷔 소설, 99% AI 판정",
+        "en": {
+          "headline": "Sinchun Munye AI disclosure\nAI-reliant entries all cut",
+          "body": "In Sinchun Munye, 13.4% of entrants used AI, and every AI-reliant entry was cut in the preliminary round.",
+          "mini_headline": "Sinchun Munye AI entries all cut",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierro의 소설 The Letters I Never Sent 표지"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "The fiction preliminary judging for the 2027 Chosun Ilbo Sinchun Munye, held on the 6th. Judges review entries after removing the attached sheets that disclose AI use."
               },
               {
                 "t": "p",
-                "x": "일요일 The New York Times에 New Jersey의 변호사이자 인플루언서 Davide De Pierro의 데뷔 소설 The Letters I Never Sent 서평이 실렸다. 평론가 Alexandra Jacobs는 이 책의 “주문을 외는 듯한 부드러운 문체가 중세 음유시인이나 옛 피렌체 시인들을 떠올리게 한다”고 썼다."
+                "x": "The 2027 Chosun Ilbo Sinchun Munye, which closed on the 2nd, received a total of 1만57 entries across 8 categories. For the first time this year, the paper asked entrants who used generative AI to state on an attached sheet ① the type of AI used and ② how it was used."
               },
               {
                 "t": "p",
-                "x": "월요일 이른 아침, 한 독자가 이 책 첫 페이지를 AI 탐지기 Pangram에 넣어 보니 99퍼센트 AI-generated(AI 생성)로 나왔다며 Twitter에 올렸다. Defector도 서문과 첫 두 장을 Pangram에 돌려 똑같이 99퍼센트 AI 생성 판정을 받았다. Pangram이 공인된 권위는 아직 아니다. 그래도 그 “주문을 외는 듯한 부드러운 문체”를 의심해 보기엔 충분하다."
+                "x": "Of all entrants (3520), 472 said they had used AI, about 13.4%. The most used generative AI was ChatGPT. Sorted with reference to the Korean Publishers Society's ‘3-step AI use principles’, Group B (feedback and partial generation, 285 people) was the largest, followed by Group A (proofreading and research, 161 people) and Group C (AI as main author, 26 people)."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "Graphic = Baek Hyeong-seon"
               },
               {
                 "t": "p",
-                "x": "이 소설을 낸 곳은 HarperCollins 임프린트 Hanover Square Press다. The New York Times 대변인은 Defector에 “The Times에 서평 검토용으로 제출되는 모든 원고에 대해, 집필이나 편집에 생성형 A.I.를 썼다면 출판사가 이를 밝히기를 기대한다”고 말했다. Hanover Square Press는 기사가 나갈 때까지 논평 요청에 답하지 않았다."
+                "x": "AI was found to be replacing ‘hapbyeong’, the process in which aspiring writers pass manuscripts around and critique one another."
               },
               {
                 "t": "p",
-                "x": "기록의 신문이 인플루언서 소설을 다룰 거라면 적어도 제대로 평해야 한다. 글이 충분히 나쁘다면 서평할 책 일부를 AI 검사기에 돌려 보는 일도 거기 들어갈 수 있다."
+                "x": "The fiction and poetry preliminaries were run with AI-use records hidden. Works that disclosed AI use were rarely selected. Of the 19 who reached the final round, only 2 fiction manuscripts came with an AI sheet, and the level of use was “checked the spelling.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/Graphic = Chosun Design Lab"
+              },
+              {
+                "t": "p",
+                "x": "Poet Hwang In-chan said, “It seems that people who basically don't know poetry well used AI to write poems.” Poet Park So-ran asked in return, “If they didn't say they used AI, did they really not use it? Can we believe that?” The judges were more worried about distrust settling over human writing."
               }
             ]
           }
         },
         "ja": {
-          "headline": "HarperCollins\nPangramでAI 99%",
-          "body": "NYT-reviewedのデビュー作がPangramで99% AIと判定された。",
-          "mini_headline": "デビュー小説に99% AI判定",
+          "headline": "新春文芸AI開示の結果\nAI依存作は全て落選",
+          "body": "新春文芸の応募者の13.4%がAIを使い、AI依存作は予選で全て落選した。",
+          "mini_headline": "新春文芸AI作は全て落選",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierroの小説 The Letters I Never Sent の表紙"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "6日に行われた2027 朝鮮日報新春文芸の小説予選審査の様子。審査員はAI使用の内訳を記した別紙を外して応募作を審査している。"
               },
               {
                 "t": "p",
-                "x": "日曜日、The New York TimesはNew Jerseyの弁護士でインフルエンサーのDavide De Pierroによるデビュー小説 The Letters I Never Sent の書評を掲載した。評論家Alexandra Jacobsは、この本の「呪文のような穏やかな文体は、中世の吟遊詩人や古いフィレンツェの詩人を思わせる」と評している。"
+                "x": "2日に締め切られた2027年の朝鮮日報新春文芸には、8部門で計1만57編の応募があった。本紙は今年初めて、生成AIを使った応募者に、別紙で①使用したAIの種類 ②活用内容を明らかにするよう求めた。"
               },
               {
                 "t": "p",
-                "x": "月曜日の早朝、ある読者がこの本の最初のページをAI検出ツールPangramにかけたところ、99パーセントAI-generated(AI生成)と出たとTwitterに投稿した。Defectorも序文と最初の二章をPangramにかけ、同じ結果、つまり99パーセントAI生成という判定を再現した。Pangramはまだ定まった権威ではないが、あの「呪文のような穏やかな文体」に疑問を投げかけるには十分だ。"
+                "x": "応募者全体（3520人）のうち472人がAIを使ったと申告した。約13.4%にあたる。最も多く使われた生成AIはChatGPTだった。韓国出版人会議の「3段階AI使用原則」を参考に分類すると、Bグループ（フィードバック・一部生成、285人）が最も多く、Aグループ（校正・資料調査、161人）、Cグループ（AIが主著者、26人）の順だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "グラフィック=ペク・ヒョンソン"
               },
               {
                 "t": "p",
-                "x": "この小説はHarperCollinsのインプリントHanover Square Pressから刊行された。The New York Timesの広報担当者はDefectorに対し、「The Timesに書評検討用として提出されるすべての原稿について、執筆や編集に生成A.I.を使った場合は出版社が開示することを求める」と述べた。Hanover Square Pressは掲載時点までにコメント要請に応じなかった。"
+                "x": "作家志望者が互いに原稿を回し読みして批評し合う「合評」の過程を、AIが代替しつつあることが分かった。"
               },
               {
                 "t": "p",
-                "x": "記録の新聞がインフルエンサーの小説を書評するのなら、せめてきちんと書評すべきだ。文章があまりにひどければ、書評する各書の一部をAIチェッカーにかけることも含まれるかもしれない。"
+                "x": "小説・詩の予選はAI使用の内訳を伏せたまま行われた。AIを使ったと申告した作品はほとんど選ばれなかった。本選に進んだ19人のうちAI別紙を提出した原稿は小説わずか2編で、使用の程度は「綴りを確認した」だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/グラフィック=朝鮮デザインラボ"
+              },
+              {
+                "t": "p",
+                "x": "詩人のファン・インチャン氏は「基本的に詩をよく知らない人がAIを使って詩を書いたようだ」と述べた。詩人のパク・ソラン氏は「AIを使ったと明かさなかったからといって、本当に使っていないのか、信じられるのか」と問い返した。審査員たちは、人間の書く文章に不信が広がることをより懸念した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "HarperCollins\nPangram测出99%AI",
-          "body": "一部NYT-reviewed的处女作在Pangram检测中被判为99% AI。",
-          "mini_headline": "处女作被判99% AI",
+          "headline": "新春文艺公开AI使用结果\n依赖AI作品全部落选",
+          "body": "新春文艺应征者中13.4%使用了AI，依赖AI的作品在初审中全部落选。",
+          "mini_headline": "新春文艺AI作品全部落选",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierro所著小说 The Letters I Never Sent 的封面"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "6日举行的2027 朝鲜日报新春文艺小说初审现场。评委们撕下注明AI使用情况的附页后审阅参赛作品。"
               },
               {
                 "t": "p",
-                "x": "周日，The New York Times刊登了对The Letters I Never Sent的书评，这是New Jersey律师兼网红Davide De Pierro的处女作。评论家Alexandra Jacobs写道，这本书“咒语般温柔的文风让人想起中世纪的游吟诗人或古老的佛罗伦萨诗人”。"
+                "x": "2日截稿的2027年朝鲜日报新春文艺，8个类别共收到1만57篇作品。本报今年首次要求使用生成式AI的投稿者在附页上说明①所用AI种类 ②使用内容。"
               },
               {
                 "t": "p",
-                "x": "周一清晨，一位读者在Twitter上发帖称，把这本书的第一页放进AI检测工具Pangram后，结果显示99%为AI-generated（AI生成）。Defector将序言和前两章放进Pangram，得到了同样的结果：99%为AI生成。虽然Pangram尚非公认的权威，但这确实让人对那种“咒语般温柔的文风”产生疑问。"
+                "x": "全部投稿者（3520人）中有472人申报使用了AI，约占13.4%。使用最多的生成式AI是ChatGPT。参照韩国出版人会议的“3阶段AI使用原则”分类，B组（反馈·部分生成，285人）最多，其次是A组（校对·资料调查，161人）和C组（AI为主要作者，26人）。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "图表=白亨善"
               },
               {
                 "t": "p",
-                "x": "这部小说由HarperCollins旗下品牌Hanover Square Press出版。The New York Times发言人对Defector表示：“对于提交给The Times供书评考虑的任何书稿，我们希望出版商披露其在写作或编辑中使用生成式A.I.的情况。”截至发稿，Hanover Square Press未回应置评请求。"
+                "x": "结果显示，AI正在取代作家志愿者相互传阅稿件、彼此批评的“合评”过程。"
               },
               {
                 "t": "p",
-                "x": "如果这份记录之报要评论网红写的小说，至少应该好好评——如果文字糟糕到一定程度，这可能意味着要把每本被评之书的部分内容放进AI检测器跑一遍。"
+                "x": "小说和诗歌初审在隐去AI使用情况的状态下进行。申报使用AI的作品几乎没有入选。进入终审的19人中，附有AI附页的稿件仅有2篇小说，使用程度为“检查了拼写”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/图表=朝鲜设计实验室"
+              },
+              {
+                "t": "p",
+                "x": "诗人黄仁灿说：“基本上像是不太懂诗的人用AI写了诗。”诗人朴笑兰反问：“没说用了AI，就真的没用吗？能相信吗？”评委们更担心的是对人类写作的不信任蔓延开来。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un debut de HarperCollins\nmarca 99% AI en Pangram",
-          "body": "Un debut de HarperCollins, NYT-reviewed, marcó 99% AI en Pangram, y el Times pide declarar el uso de IA.",
-          "mini_headline": "Novela debut marcada 99% AI",
+          "headline": "Sinchun Munye: resultados de AI\nCae toda obra dependiente de AI",
+          "body": "El 13.4% de los aspirantes del Sinchun Munye usó AI y ninguna obra dependiente de AI superó la preselección.",
+          "mini_headline": "Sinchun Munye: cae toda obra con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Portada del libro The Letters I Never Sent, de Davide De Pierro"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "La preselección de narrativa del Sinchun Munye 2027 del Chosun Ilbo, celebrada el día 6. Los jurados evalúan las obras tras retirar la hoja adjunta que detalla el uso de AI."
               },
               {
                 "t": "p",
-                "x": "El domingo, The New York Times publicó una reseña de The Letters I Never Sent, novela debut de Davide De Pierro, abogado e influencer de New Jersey. La crítica Alexandra Jacobs señala que el «estilo suave y encantatorio» del libro «evoca a los trovadores medievales o a los antiguos poetas florentinos»."
+                "x": "El Sinchun Munye 2027 del Chosun Ilbo, cerrado el día 2, recibió en total 1만57 obras en 8 categorías. Por primera vez este año, el diario pidió a quienes usaron AI generativa que indicaran en una hoja adjunta ① el tipo de AI utilizado y ② cómo lo usaron."
               },
               {
                 "t": "p",
-                "x": "A primera hora del lunes, un lector publicó en Twitter que, tras pasar la primera página del libro por el detector de IA Pangram, el resultado fue 99 por ciento AI-generated (generado por IA). Defector pasó el prefacio y los dos primeros capítulos por Pangram y obtuvo el mismo resultado: 99 por ciento generado por IA. Aunque Pangram aún no es una autoridad reconocida, esto sí plantea dudas sobre ese «estilo suave y encantatorio»."
+                "x": "De todos los aspirantes (3520), 472 declararon haber usado AI, alrededor del 13.4%. La AI generativa más usada fue ChatGPT. Según una clasificación basada en los «principios de uso de AI en 3 niveles» de la Sociedad de Editores de Corea, el grupo B (retroalimentación y generación parcial, 285 personas) fue el más numeroso, seguido del grupo A (corrección e investigación, 161 personas) y el grupo C (AI como autor principal, 26 personas)."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "Gráfico = Baek Hyeong-seon"
               },
               {
                 "t": "p",
-                "x": "La novela la publicó Hanover Square Press, un sello de HarperCollins. Un portavoz de The New York Times dijo a Defector: «Esperamos que las editoriales informen del uso de A.I. generativa en la escritura o edición de cualquier manuscrito enviado a The Times para su posible reseña». Hanover Square Press no respondió a la solicitud de comentarios antes del cierre."
+                "x": "Los resultados muestran que la AI está sustituyendo el «hapbyeong», el proceso en el que los aspirantes a escritor se pasan los manuscritos y se critican mutuamente."
               },
               {
                 "t": "p",
-                "x": "Si el periódico de referencia va a reseñar novelas de influencers, al menos debería hacerlo bien; y, si la escritura es lo bastante mala, eso podría implicar pasar partes de cada libro reseñado por un detector de IA."
+                "x": "La preselección de narrativa y poesía se hizo con el uso de AI oculto. Casi ninguna obra que declaró usar AI fue seleccionada. De los 19 que llegaron a la ronda final, solo 2 manuscritos de narrativa incluían la hoja de AI, y el nivel de uso fue «revisé la ortografía»."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/Gráfico = Chosun Design Lab"
+              },
+              {
+                "t": "p",
+                "x": "El poeta Hwang In-chan dijo: «Parece que, básicamente, personas que no conocen bien la poesía usaron AI para escribir poemas». La poeta Park So-ran preguntó: «Si no dijeron que usaron AI, ¿de verdad no la usaron? ¿Podemos creerlo?». Los jurados se mostraron más preocupados por la desconfianza que se instala sobre la escritura humana."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "HarperCollins\nPangram 99% AI",
-          "body": "NYT-reviewed 데뷔작이 Pangram에서 99% AI 판정을 받았다.",
-          "mini_headline": "데뷔 소설, 99% AI 판정",
+        "en": {
+          "headline": "Sinchun Munye AI disclosure\nAI-reliant entries all cut",
+          "body": "In Sinchun Munye, 13.4% of entrants used AI, and every AI-reliant entry was cut in the preliminary round.",
+          "mini_headline": "Sinchun Munye AI entries all cut",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierro의 소설 The Letters I Never Sent 표지"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "The fiction preliminary judging for the 2027 Chosun Ilbo Sinchun Munye, held on the 6th. Judges review entries after removing the attached sheets that disclose AI use."
               },
               {
                 "t": "p",
-                "x": "일요일 The New York Times는 New Jersey의 변호사이자 인플루언서인 Davide De Pierro의 데뷔 소설 The Letters I Never Sent 서평을 실었다. 평론가 Alexandra Jacobs는 이 책의 “주문을 외는 듯한 부드러운 문체가 중세 음유시인이나 옛 피렌체 시인들을 떠올리게 한다”고 평했다."
+                "x": "The 2027 Chosun Ilbo Sinchun Munye, which closed on the 2nd, received a total of 1만57 entries across 8 categories. For the first time this year, the paper asked entrants who used generative AI to state on an attached sheet ① the type of AI used and ② how it was used."
               },
               {
                 "t": "p",
-                "x": "월요일 이른 아침, 한 독자가 이 책의 첫 페이지를 AI 탐지기 Pangram에 넣었더니 99퍼센트 AI-generated(AI 생성)로 나왔다고 Twitter에 올렸다. Defector도 서문과 첫 두 장을 Pangram에 돌려 같은 결과, 곧 99퍼센트 AI 생성 판정을 재현했다. Pangram이 아직 공인된 권위는 아니지만, 그 “주문을 외는 듯한 부드러운 문체”에 의문을 던지기에는 충분하다."
+                "x": "Of all entrants (3520), 472 said they had used AI, about 13.4%. The most used generative AI was ChatGPT. Sorted with reference to the Korean Publishers Society's ‘3-step AI use principles’, Group B (feedback and partial generation, 285 people) was the largest, followed by Group A (proofreading and research, 161 people) and Group C (AI as main author, 26 people)."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "Graphic = Baek Hyeong-seon"
               },
               {
                 "t": "p",
-                "x": "이 소설은 HarperCollins의 임프린트 Hanover Square Press에서 나왔다. The New York Times 대변인은 Defector에 “The Times에 서평 검토용으로 제출되는 모든 원고에 대해, 집필이나 편집에 생성형 A.I.를 썼다면 출판사가 이를 밝히기를 기대한다”고 말했다. Hanover Square Press는 기사 게재 시점까지 논평 요청에 답하지 않았다."
+                "x": "AI was found to be replacing ‘hapbyeong’, the process in which aspiring writers pass manuscripts around and critique one another."
               },
               {
                 "t": "p",
-                "x": "기록의 신문이 인플루언서의 소설을 다루려 한다면 적어도 제대로 평해야 한다. 글이 충분히 나쁘다면, 서평 대상 책의 일부를 AI 검사기에 돌려 보는 일까지 포함될 수 있다."
+                "x": "The fiction and poetry preliminaries were run with AI-use records hidden. Works that disclosed AI use were rarely selected. Of the 19 who reached the final round, only 2 fiction manuscripts came with an AI sheet, and the level of use was “checked the spelling.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/Graphic = Chosun Design Lab"
+              },
+              {
+                "t": "p",
+                "x": "Poet Hwang In-chan said, “It seems that people who basically don't know poetry well used AI to write poems.” Poet Park So-ran asked in return, “If they didn't say they used AI, did they really not use it? Can we believe that?” The judges were more worried about distrust settling over human writing."
               }
             ]
           }
         },
         "ja": {
-          "headline": "HarperCollins\nPangramでAI 99%",
-          "body": "NYT-reviewedのデビュー作がPangramで99% AIと判定された。",
-          "mini_headline": "デビュー小説に99% AI判定",
+          "headline": "新春文芸AI開示の結果\nAI依存作は全て落選",
+          "body": "新春文芸の応募者の13.4%がAIを使い、AI依存作は予選で全て落選した。",
+          "mini_headline": "新春文芸AI作は全て落選",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierroの小説 The Letters I Never Sent の表紙"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "6日に行われた2027 朝鮮日報新春文芸の小説予選審査の様子。審査員はAI使用の内訳を記した別紙を外して応募作を審査している。"
               },
               {
                 "t": "p",
-                "x": "日曜日、The New York TimesはNew Jerseyの弁護士でインフルエンサーのDavide De Pierroによるデビュー小説 The Letters I Never Sent の書評を掲載した。評論家Alexandra Jacobsは、この本の「呪文のような穏やかな文体は、中世の吟遊詩人や古いフィレンツェの詩人を思わせる」と評している。"
+                "x": "2日に締め切られた2027年の朝鮮日報新春文芸には、8部門で計1만57編の応募があった。本紙は今年初めて、生成AIを使った応募者に、別紙で①使用したAIの種類 ②活用内容を明らかにするよう求めた。"
               },
               {
                 "t": "p",
-                "x": "月曜日の早朝、ある読者がこの本の最初のページをAI検出ツールPangramにかけたところ、99パーセントAI-generated(AI生成)と出たとTwitterに投稿した。Defectorも序文と最初の二章をPangramにかけ、同じ結果、つまり99パーセントAI生成という判定を再現した。Pangramはまだ定まった権威ではないが、あの「呪文のような穏やかな文体」に疑問を投げかけるには十分だ。"
+                "x": "応募者全体（3520人）のうち472人がAIを使ったと申告した。約13.4%にあたる。最も多く使われた生成AIはChatGPTだった。韓国出版人会議の「3段階AI使用原則」を参考に分類すると、Bグループ（フィードバック・一部生成、285人）が最も多く、Aグループ（校正・資料調査、161人）、Cグループ（AIが主著者、26人）の順だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "グラフィック=ペク・ヒョンソン"
               },
               {
                 "t": "p",
-                "x": "この小説はHarperCollinsのインプリントHanover Square Pressから刊行された。The New York Timesの広報担当者はDefectorに対し、「The Timesに書評検討用として提出されるすべての原稿について、執筆や編集に生成A.I.を使った場合は出版社が開示することを求める」と述べた。Hanover Square Pressは掲載時点までにコメント要請に応じなかった。"
+                "x": "作家志望者が互いに原稿を回し読みして批評し合う「合評」の過程を、AIが代替しつつあることが分かった。"
               },
               {
                 "t": "p",
-                "x": "記録の新聞がインフルエンサーの小説を書評するのなら、せめてきちんと書評すべきだ。文章があまりにひどければ、書評する各書の一部をAIチェッカーにかけることも含まれるかもしれない。"
+                "x": "小説・詩の予選はAI使用の内訳を伏せたまま行われた。AIを使ったと申告した作品はほとんど選ばれなかった。本選に進んだ19人のうちAI別紙を提出した原稿は小説わずか2編で、使用の程度は「綴りを確認した」だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/グラフィック=朝鮮デザインラボ"
+              },
+              {
+                "t": "p",
+                "x": "詩人のファン・インチャン氏は「基本的に詩をよく知らない人がAIを使って詩を書いたようだ」と述べた。詩人のパク・ソラン氏は「AIを使ったと明かさなかったからといって、本当に使っていないのか、信じられるのか」と問い返した。審査員たちは、人間の書く文章に不信が広がることをより懸念した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "HarperCollins\nPangram测出99%AI",
-          "body": "一部NYT-reviewed的处女作在Pangram检测中被判为99% AI。",
-          "mini_headline": "处女作被判99% AI",
+          "headline": "新春文艺公开AI使用结果\n依赖AI作品全部落选",
+          "body": "新春文艺应征者中13.4%使用了AI，依赖AI的作品在初审中全部落选。",
+          "mini_headline": "新春文艺AI作品全部落选",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Davide De Pierro所著小说 The Letters I Never Sent 的封面"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "6日举行的2027 朝鲜日报新春文艺小说初审现场。评委们撕下注明AI使用情况的附页后审阅参赛作品。"
               },
               {
                 "t": "p",
-                "x": "周日，The New York Times刊登了对The Letters I Never Sent的书评，这是New Jersey律师兼网红Davide De Pierro的处女作。评论家Alexandra Jacobs写道，这本书“咒语般温柔的文风让人想起中世纪的游吟诗人或古老的佛罗伦萨诗人”。"
+                "x": "2日截稿的2027年朝鲜日报新春文艺，8个类别共收到1만57篇作品。本报今年首次要求使用生成式AI的投稿者在附页上说明①所用AI种类 ②使用内容。"
               },
               {
                 "t": "p",
-                "x": "周一清晨，一位读者在Twitter上发帖称，把这本书的第一页放进AI检测工具Pangram后，结果显示99%为AI-generated（AI生成）。Defector将序言和前两章放进Pangram，得到了同样的结果：99%为AI生成。虽然Pangram尚非公认的权威，但这确实让人对那种“咒语般温柔的文风”产生疑问。"
+                "x": "全部投稿者（3520人）中有472人申报使用了AI，约占13.4%。使用最多的生成式AI是ChatGPT。参照韩国出版人会议的“3阶段AI使用原则”分类，B组（反馈·部分生成，285人）最多，其次是A组（校对·资料调查，161人）和C组（AI为主要作者，26人）。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "图表=白亨善"
               },
               {
                 "t": "p",
-                "x": "这部小说由HarperCollins旗下品牌Hanover Square Press出版。The New York Times发言人对Defector表示：“对于提交给The Times供书评考虑的任何书稿，我们希望出版商披露其在写作或编辑中使用生成式A.I.的情况。”截至发稿，Hanover Square Press未回应置评请求。"
+                "x": "结果显示，AI正在取代作家志愿者相互传阅稿件、彼此批评的“合评”过程。"
               },
               {
                 "t": "p",
-                "x": "如果这份记录之报要评论网红写的小说，至少应该好好评——如果文字糟糕到一定程度，这可能意味着要把每本被评之书的部分内容放进AI检测器跑一遍。"
+                "x": "小说和诗歌初审在隐去AI使用情况的状态下进行。申报使用AI的作品几乎没有入选。进入终审的19人中，附有AI附页的稿件仅有2篇小说，使用程度为“检查了拼写”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/图表=朝鲜设计实验室"
+              },
+              {
+                "t": "p",
+                "x": "诗人黄仁灿说：“基本上像是不太懂诗的人用AI写了诗。”诗人朴笑兰反问：“没说用了AI，就真的没用吗？能相信吗？”评委们更担心的是对人类写作的不信任蔓延开来。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un debut de HarperCollins\nmarca 99% AI en Pangram",
-          "body": "Un debut de HarperCollins, NYT-reviewed, marcó 99% AI en Pangram, y el Times pide declarar el uso de IA.",
-          "mini_headline": "Novela debut marcada 99% AI",
+          "headline": "Sinchun Munye: resultados de AI\nCae toda obra dependiente de AI",
+          "body": "El 13.4% de los aspirantes del Sinchun Munye usó AI y ninguna obra dependiente de AI superó la preselección.",
+          "mini_headline": "Sinchun Munye: cae toda obra con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png",
-                "cap": "Portada del libro The Letters I Never Sent, de Davide De Pierro"
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/WI2SWOCI4RHKJJBRDZ3XA7Z3Y4.png",
+                "cap": "La preselección de narrativa del Sinchun Munye 2027 del Chosun Ilbo, celebrada el día 6. Los jurados evalúan las obras tras retirar la hoja adjunta que detalla el uso de AI."
               },
               {
                 "t": "p",
-                "x": "El domingo, The New York Times publicó una reseña de The Letters I Never Sent, novela debut de Davide De Pierro, abogado e influencer de New Jersey. La crítica Alexandra Jacobs señala que el «estilo suave y encantatorio» del libro «evoca a los trovadores medievales o a los antiguos poetas florentinos»."
+                "x": "El Sinchun Munye 2027 del Chosun Ilbo, cerrado el día 2, recibió en total 1만57 obras en 8 categorías. Por primera vez este año, el diario pidió a quienes usaron AI generativa que indicaran en una hoja adjunta ① el tipo de AI utilizado y ② cómo lo usaron."
               },
               {
                 "t": "p",
-                "x": "A primera hora del lunes, un lector publicó en Twitter que, tras pasar la primera página del libro por el detector de IA Pangram, el resultado fue 99 por ciento AI-generated (generado por IA). Defector pasó el prefacio y los dos primeros capítulos por Pangram y obtuvo el mismo resultado: 99 por ciento generado por IA. Aunque Pangram aún no es una autoridad reconocida, esto sí plantea dudas sobre ese «estilo suave y encantatorio»."
+                "x": "De todos los aspirantes (3520), 472 declararon haber usado AI, alrededor del 13.4%. La AI generativa más usada fue ChatGPT. Según una clasificación basada en los «principios de uso de AI en 3 niveles» de la Sociedad de Editores de Corea, el grupo B (retroalimentación y generación parcial, 285 personas) fue el más numeroso, seguido del grupo A (corrección e investigación, 161 personas) y el grupo C (AI como autor principal, 26 personas)."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/YMDBJU34SFEMDNO3RUDUNPLEWA.jpg",
+                "cap": "Gráfico = Baek Hyeong-seon"
               },
               {
                 "t": "p",
-                "x": "La novela la publicó Hanover Square Press, un sello de HarperCollins. Un portavoz de The New York Times dijo a Defector: «Esperamos que las editoriales informen del uso de A.I. generativa en la escritura o edición de cualquier manuscrito enviado a The Times para su posible reseña». Hanover Square Press no respondió a la solicitud de comentarios antes del cierre."
+                "x": "Los resultados muestran que la AI está sustituyendo el «hapbyeong», el proceso en el que los aspirantes a escritor se pasan los manuscritos y se critican mutuamente."
               },
               {
                 "t": "p",
-                "x": "Si el periódico de referencia va a reseñar novelas de influencers, al menos debería hacerlo bien; y, si la escritura es lo bastante mala, eso podría implicar pasar partes de cada libro reseñado por un detector de IA."
+                "x": "La preselección de narrativa y poesía se hizo con el uso de AI oculto. Casi ninguna obra que declaró usar AI fue seleccionada. De los 19 que llegaron a la ronda final, solo 2 manuscritos de narrativa incluían la hoja de AI, y el nivel de uso fue «revisé la ortografía»."
+              },
+              {
+                "t": "img",
+                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BPWVFRH4TZELFL3ON5IYONZHDI.jpg",
+                "cap": "/Gráfico = Chosun Design Lab"
+              },
+              {
+                "t": "p",
+                "x": "El poeta Hwang In-chan dijo: «Parece que, básicamente, personas que no conocen bien la poesía usaron AI para escribir poemas». La poeta Park So-ran preguntó: «Si no dijeron que usaron AI, ¿de verdad no la usaron? ¿Podemos creerlo?». Los jurados se mostraron más preocupados por la desconfianza que se instala sobre la escritura humana."
               }
             ]
           }
@@ -647,441 +465,351 @@
       }
     },
     {
-      "id": "books-geulhangari-chair-resign",
-      "source_lang": "ko",
+      "id": "skyhorse-grok-piracy-lawsuit",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "글항아리 강성민 대표\n출판도시재단 이사장 사임",
-      "body": "AI 번역 은폐 논란으로 글항아리 대표가 출판도시문화재단 이사장직을 사임했다.",
-      "mini_headline": "글항아리 대표, 재단직 사임",
+      "headline": "SpaceXSI의 Grok\nSkyhorse가 제소",
+      "body": "Skyhorse는 SpaceX AI가 해적판 책으로 Grok을 학습시켰다고 본다.",
+      "mini_headline": "Skyhorse, SpaceXSI의 Grok 제소",
       "tool": "Books",
-      "source": "Newsis",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905972",
-      "accent": "#7928ca",
+      "source": "MLQ.ai (citing Reuters)",
+      "url": "https://mlq.ai/news/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books/",
+      "accent": "#0070f3",
       "motif": "swatch",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-            "cap": "[서울=뉴시스] 강성민 글항아리 대표. (사진=출판도시문화재단 제공)"
+            "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
           },
           {
             "t": "p",
-            "x": "강성민 글항아리 대표가 출판도시문화재단(재단) 이사장에서 물러난다."
+            "x": "Reuters 보도에 따르면 Simon & Schuster가 유통하는 독립 출판사 Skyhorse Publishing이 12월 11일 금요일 SpaceX의 인공지능 부문을 고소했다. 회사가 자사 책으로 Grok 챗봇을 학습시켰다는 주장이다."
           },
           {
             "t": "p",
-            "x": "강 대표는 11일 뉴시스와의 통화에서 \"자격이 안되고, 여건이 안될 것 같아 사임 의사를 (재단에) 전했다\"고 말했다."
+            "x": "소장은 SpaceX Super Intelligence Corp를 상대로 US District Court for the Northern District of California(캘리포니아 북부 연방지방법원)에 접수됐다. 회사가 사람의 프롬프트에 답하도록 Grok을 가르치려고 Skyhorse의 저작물을 \"그림자 도서관\"에서 \"해적질\"했다는 내용이다. 저작권 침해를 이유로 액수를 밝히지 않은 금전 배상을 청구했다."
           },
           {
             "t": "p",
-            "x": "재단은 파주출판도시 활성화와 출판·독서문화 발전 및 연구를 위해 2003년 설립된 비영리 재단법인이다. 강 대표는 지난해 3월 재단의 제8대 이사장으로 선임됐다."
+            "x": "Skyhorse가 보유한 책은 12,000권이 넘는다. 소장에 따르면 상당수가 요리, 원예, 플라이 타잉, 공예, 아웃도어 같은 주제를 다룬 실용서와 안내서다."
           },
           {
             "t": "p",
-            "x": "출판계에 따르면 재단은 조만간 임시이사회를 개최하고, 임시 이사장을 선출할 예정인 것으로 전해졌다."
+            "x": "SpaceXSI 대변인은 논평 요청에 곧바로 답하지 않았다고 보도는 전했다."
           },
           {
             "t": "p",
-            "x": "강 대표는 최근 글항아리가 인공지능(AI)를 활용해 번역한 사실을 은폐하고, 번역가를 가상인물로 허위 표기 논란에 의한 여파로 사퇴한 것으로 풀이된다."
-          },
-          {
-            "t": "p",
-            "x": "글항아리는 지난 9일 사회학자 콜린 우다드의 '분열하는 미국'을 AI로 번역하고 가상인물 번역가를 내세운 사실이 뒤늦게 드러나 논란된 바 있다."
-          },
-          {
-            "t": "p",
-            "x": "강 대표는 동국대 국문과를 졸업하고 '출판저널' 기자, '교수신문' 기자 및 편집국장을 거쳐 2007년부터 글항아리 대표를 맡고 있다."
+            "x": "불과 며칠 전에는 The New York Times가 같은 SpaceX 부문을 고소했다. Grok이 자사 기사 수백만 건을 학습했다는 이유였다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "글항아리 강성민 대표\n출판도시재단 이사장 사임",
-          "body": "AI 번역 은폐 논란으로 글항아리 대표가 출판도시문화재단 이사장직을 사임했다.",
-          "mini_headline": "글항아리 대표, 재단직 사임",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[서울=뉴시스] 강성민 글항아리 대표. (사진=출판도시문화재단 제공)"
-              },
-              {
-                "t": "p",
-                "x": "강성민 글항아리 대표가 출판도시문화재단(재단) 이사장에서 물러난다."
-              },
-              {
-                "t": "p",
-                "x": "강 대표는 11일 뉴시스와의 통화에서 \"자격이 안되고, 여건이 안될 것 같아 사임 의사를 (재단에) 전했다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "재단은 파주출판도시 활성화와 출판·독서문화 발전 및 연구를 위해 2003년 설립된 비영리 재단법인이다. 강 대표는 지난해 3월 재단의 제8대 이사장으로 선임됐다."
-              },
-              {
-                "t": "p",
-                "x": "출판계에 따르면 재단은 조만간 임시이사회를 개최하고, 임시 이사장을 선출할 예정인 것으로 전해졌다."
-              },
-              {
-                "t": "p",
-                "x": "강 대표는 최근 글항아리가 인공지능(AI)를 활용해 번역한 사실을 은폐하고, 번역가를 가상인물로 허위 표기 논란에 의한 여파로 사퇴한 것으로 풀이된다."
-              },
-              {
-                "t": "p",
-                "x": "글항아리는 지난 9일 사회학자 콜린 우다드의 '분열하는 미국'을 AI로 번역하고 가상인물 번역가를 내세운 사실이 뒤늦게 드러나 논란된 바 있다."
-              },
-              {
-                "t": "p",
-                "x": "강 대표는 동국대 국문과를 졸업하고 '출판저널' 기자, '교수신문' 기자 및 편집국장을 거쳐 2007년부터 글항아리 대표를 맡고 있다."
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Geulhangari's Kang Seong-min\nsteps down as foundation chair",
-          "body": "Geulhangari's CEO resigned as chair of the Book City Culture Foundation amid a dispute over concealed AI translation.",
-          "mini_headline": "Geulhangari CEO quits foundation post",
+          "headline": "Skyhorse sues SpaceXSI over\nGrok training on pirated books",
+          "body": "Skyhorse Publishing alleges SpaceX's AI unit pulled its books from shadow libraries to train the Grok chatbot.",
+          "mini_headline": "Skyhorse sues SpaceXSI over Grok",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[Seoul=Newsis] Geulhangari CEO Kang Seong-min. (Photo courtesy of the Book City Culture Foundation)"
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "Kang Seong-min, CEO of Geulhangari, is stepping down as chair of the Book City Culture Foundation (the foundation)."
+                "x": "Skyhorse Publishing, an independent publisher distributed by Simon & Schuster, sued SpaceX's artificial intelligence unit on Friday, Dec. 11, accusing it of using the publisher's books to train the Grok chatbot, Reuters reported."
               },
               {
                 "t": "p",
-                "x": "In a phone call with Newsis on the 11th, Kang said, \"I don't think I'm qualified, and circumstances don't seem to allow it, so I conveyed my intention to resign (to the foundation).\""
+                "x": "The complaint, filed in the US District Court for the Northern District of California against SpaceX Super Intelligence Corp, says the company \"pirated\" Skyhorse's works from \"shadow libraries\" to teach Grok to respond to human prompts. It seeks an unspecified amount of money damages for copyright infringement."
               },
               {
                 "t": "p",
-                "x": "The foundation is a nonprofit incorporated foundation established in 2003 to revitalize Paju Book City and to develop and research publishing and reading culture. Kang was appointed its 8th chair in March last year."
+                "x": "Skyhorse has more than 12,000 books, and the complaint says a substantial share of them are practical and how-to titles on subjects such as cooking, gardening, fly tying, crafts and the outdoors."
               },
               {
                 "t": "p",
-                "x": "According to the publishing industry, the foundation is expected to hold an extraordinary board meeting soon and elect an interim chair."
+                "x": "Spokespeople for SpaceXSI did not immediately respond to a request for comment, according to the report."
               },
               {
                 "t": "p",
-                "x": "Kang's resignation is seen as fallout from the recent controversy over Geulhangari concealing that it had used artificial intelligence (AI) for a translation and falsely crediting a fictional person as the translator."
-              },
-              {
-                "t": "p",
-                "x": "On the 9th, it came to light belatedly that Geulhangari had translated sociologist Colin Woodard's 'Divided America' with AI and presented a fictional translator, sparking controversy."
-              },
-              {
-                "t": "p",
-                "x": "Kang graduated from the Department of Korean Language and Literature at Dongguk University, worked as a reporter for 'Publishing Journal' and as a reporter and editor-in-chief at 'Kyosu Shinmun', and has led Geulhangari since 2007."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "クルハンアリの姜成民代表\n出版都市財団理事長を辞任",
-          "body": "AI翻訳隠蔽の論争を受け、クルハンアリ代表が出版都市文化財団の理事長を辞任した。",
-          "mini_headline": "クルハンアリ代表が財団職を辞任",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "［ソウル＝ニューシス］クルハンアリの姜成民代表。（写真＝出版都市文化財団提供）"
-              },
-              {
-                "t": "p",
-                "x": "クルハンアリの姜成民（カン・ソンミン）代表が、出版都市文化財団（財団）の理事長を退く。"
-              },
-              {
-                "t": "p",
-                "x": "姜代表は11日、ニューシスとの電話で「資格がなく、状況も整わないと思い、辞任の意向を（財団に）伝えた」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "財団は坡州出版都市の活性化と出版・読書文化の発展および研究のため、2003年に設立された非営利の財団法人だ。姜代表は昨年3月、財団の第8代理事長に選任された。"
-              },
-              {
-                "t": "p",
-                "x": "出版界によると、財団は近く臨時理事会を開き、臨時理事長を選出する予定だという。"
-              },
-              {
-                "t": "p",
-                "x": "姜代表の辞任は、最近クルハンアリが人工知能（AI）を活用して翻訳した事実を隠し、翻訳者を架空の人物と偽って表記した問題の余波によるものとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "クルハンアリは去る9日、社会学者コリン・ウッダードの『分裂するアメリカ』をAIで翻訳し、架空の翻訳者を立てていたことが遅れて明らかになり、物議を醸した。"
-              },
-              {
-                "t": "p",
-                "x": "姜代表は東国大学国文科を卒業し、『出版ジャーナル』記者、『教授新聞』記者および編集局長を経て、2007年からクルハンアリの代表を務めている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Geulhangari姜成民\n辞任出版城财团理事长",
-          "body": "因隐瞒AI翻译风波，Geulhangari代表辞去出版城文化财团理事长职务。",
-          "mini_headline": "Geulhangari代表辞去财团职务",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[首尔=纽西斯] Geulhangari代表姜成民。（照片=出版城文化财团提供）"
-              },
-              {
-                "t": "p",
-                "x": "Geulhangari代表姜成民将卸任出版城文化财团（财团）理事长。"
-              },
-              {
-                "t": "p",
-                "x": "姜成民11日在接受纽西斯电话采访时表示：“我觉得自己不够资格，条件也不允许，所以已向（财团）表达了辞职意向。”"
-              },
-              {
-                "t": "p",
-                "x": "该财团是2003年为振兴坡州出版城、发展和研究出版与阅读文化而成立的非营利财团法人。姜成民于去年3月当选为财团第8任理事长。"
-              },
-              {
-                "t": "p",
-                "x": "据出版界消息，财团将于近期召开临时理事会，选出临时理事长。"
-              },
-              {
-                "t": "p",
-                "x": "外界认为，姜成民此次辞职是受到近期Geulhangari隐瞒使用人工智能（AI）翻译、并将译者虚假标注为虚构人物一事风波的影响。"
-              },
-              {
-                "t": "p",
-                "x": "9日，Geulhangari被曝用AI翻译社会学家科林·伍达德的《分裂的美国》，并虚构了一名译者，引发争议。"
-              },
-              {
-                "t": "p",
-                "x": "姜成民毕业于东国大学国文系，曾任《出版杂志》记者、《教授新闻》记者及编辑局长，自2007年起担任Geulhangari代表。"
+                "x": "The suit comes days after The New York Times sued the same SpaceX unit, saying Grok was trained on millions of its articles."
               }
             ]
           }
         },
         "es": {
-          "headline": "El director de Geulhangari deja\nla presidencia de una fundación",
-          "body": "El director de Geulhangari deja la Fundación Cultural Book City tras la polémica por una traducción con AI oculta.",
-          "mini_headline": "El director de Geulhangari deja la fundación",
+          "headline": "Skyhorse demanda a SpaceXSI por\nentrenar Grok con libros piratas",
+          "body": "Skyhorse Publishing acusa a la unidad de AI de SpaceX de usar sus libros de bibliotecas pirata para entrenar a Grok.",
+          "mini_headline": "Skyhorse demanda a SpaceXSI por Grok",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[Seúl=Newsis] Kang Seong-min, director de Geulhangari. (Foto=Fundación Cultural Book City)"
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "Kang Seong-min, director de Geulhangari, deja la presidencia de la Fundación Cultural Book City (la fundación)."
+                "x": "Skyhorse Publishing, editorial independiente distribuida por Simon & Schuster, demandó el viernes 11 de diciembre a la unidad de inteligencia artificial de SpaceX, a la que acusa de usar sus libros para entrenar el chatbot Grok, informó Reuters."
               },
               {
                 "t": "p",
-                "x": "En una conversación telefónica con Newsis el día 11, Kang dijo: \"Creo que no estoy capacitado y que las condiciones no lo permiten, así que comuniqué (a la fundación) mi intención de dimitir\"."
+                "x": "La demanda, presentada ante el US District Court del Distrito Norte de California contra SpaceX Super Intelligence Corp, sostiene que la compañía «pirateó» obras de Skyhorse de «bibliotecas en la sombra» para enseñar a Grok a responder a instrucciones humanas. Reclama una indemnización de cuantía no especificada por infracción de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "La fundación es una entidad sin ánimo de lucro creada en 2003 para dinamizar la Ciudad del Libro de Paju y para el desarrollo y la investigación de la cultura editorial y lectora. Kang fue nombrado 8.º presidente de la fundación en marzo del año pasado."
+                "x": "Skyhorse tiene más de 12,000 libros, y según la demanda una parte sustancial son títulos prácticos y manuales sobre cocina, jardinería, montaje de moscas, manualidades y actividades al aire libre."
               },
               {
                 "t": "p",
-                "x": "Según el sector editorial, la fundación celebrará próximamente una reunión extraordinaria del consejo y elegirá a un presidente interino."
+                "x": "Los portavoces de SpaceXSI no respondieron de inmediato a una solicitud de comentarios, según el informe."
               },
               {
                 "t": "p",
-                "x": "Se interpreta que la dimisión de Kang es consecuencia de la reciente polémica por la que Geulhangari ocultó que había traducido con inteligencia artificial (AI) y atribuyó falsamente la traducción a una persona ficticia."
+                "x": "La demanda llega días después de que The New York Times demandara a la misma unidad de SpaceX, alegando que Grok se entrenó con millones de sus artículos."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "SpaceXSI의 Grok\nSkyhorse가 제소",
+          "body": "Skyhorse는 SpaceX AI가 해적판 책으로 Grok을 학습시켰다고 본다.",
+          "mini_headline": "Skyhorse, SpaceXSI의 Grok 제소",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "El día 9 salió a la luz que Geulhangari había traducido con AI 'Estados Unidos dividido', del sociólogo Colin Woodard, y que había presentado a un traductor ficticio, lo que desató la polémica."
+                "x": "Reuters 보도에 따르면 Simon & Schuster가 유통하는 독립 출판사 Skyhorse Publishing이 12월 11일 금요일 SpaceX의 인공지능 부문을 고소했다. 회사가 자사 책으로 Grok 챗봇을 학습시켰다는 주장이다."
               },
               {
                 "t": "p",
-                "x": "Kang se licenció en Lengua y Literatura Coreanas en la Universidad Dongguk, trabajó como periodista en 'Publishing Journal' y como periodista y jefe de redacción en 'Kyosu Shinmun', y dirige Geulhangari desde 2007."
+                "x": "소장은 SpaceX Super Intelligence Corp를 상대로 US District Court for the Northern District of California(캘리포니아 북부 연방지방법원)에 접수됐다. 회사가 사람의 프롬프트에 답하도록 Grok을 가르치려고 Skyhorse의 저작물을 \"그림자 도서관\"에서 \"해적질\"했다는 내용이다. 저작권 침해를 이유로 액수를 밝히지 않은 금전 배상을 청구했다."
+              },
+              {
+                "t": "p",
+                "x": "Skyhorse가 보유한 책은 12,000권이 넘는다. 소장에 따르면 상당수가 요리, 원예, 플라이 타잉, 공예, 아웃도어 같은 주제를 다룬 실용서와 안내서다."
+              },
+              {
+                "t": "p",
+                "x": "SpaceXSI 대변인은 논평 요청에 곧바로 답하지 않았다고 보도는 전했다."
+              },
+              {
+                "t": "p",
+                "x": "불과 며칠 전에는 The New York Times가 같은 SpaceX 부문을 고소했다. Grok이 자사 기사 수백만 건을 학습했다는 이유였다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SpaceXSIのGrok\nSkyhorseが提訴",
+          "body": "Skyhorseは、SpaceXのAI部門が海賊版の本でGrokを訓練したと主張する。",
+          "mini_headline": "Skyhorse、SpaceXSIのGrokを提訴",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Simon & Schusterが流通を担う独立系出版社Skyhorse Publishingは12月11日金曜日、SpaceXの人工知能部門を提訴した。自社の書籍をGrokチャットボットの訓練に使ったとしている。Reutersが報じた。"
+              },
+              {
+                "t": "p",
+                "x": "SpaceX Super Intelligence Corpを相手取りUS District Court for the Northern District of California（カリフォルニア州北部地区連邦地方裁判所）に提出された訴状は、同社がGrokに人間のプロンプトへの応答を学ばせるため、Skyhorseの著作物を「シャドーライブラリー」から「海賊行為」で入手したと述べている。著作権侵害について、額を明示しない金銭的損害賠償を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "Skyhorseは12,000冊を超える書籍を持ち、訴状によればその相当部分が料理、園芸、フライタイイング、工芸、アウトドアといったテーマの実用書やハウツー本である。"
+              },
+              {
+                "t": "p",
+                "x": "報道によると、SpaceXSIの広報担当者はコメント要請にすぐには応じなかった。"
+              },
+              {
+                "t": "p",
+                "x": "今回の訴訟は、The New York Timesが同じSpaceX部門を提訴し、Grokが自社の記事数百万本で訓練されたと主張した数日後に起こされた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "SpaceXSI的Grok\n遭Skyhorse起诉",
+          "body": "Skyhorse指控SpaceX的AI部门从影子图书馆获取其图书训练Grok聊天机器人。",
+          "mini_headline": "Skyhorse起诉SpaceXSI的Grok",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+              },
+              {
+                "t": "p",
+                "x": "据Reuters报道，由Simon & Schuster发行的独立出版社Skyhorse Publishing于12月11日星期五起诉SpaceX旗下的人工智能部门，指控其使用该出版社的图书训练Grok聊天机器人。"
+              },
+              {
+                "t": "p",
+                "x": "这份针对SpaceX Super Intelligence Corp、向US District Court for the Northern District of California（美国加利福尼亚北区联邦地区法院）提交的诉状称，该公司从“影子图书馆”“盗版”了Skyhorse的作品，用来教Grok回应人类的提示。诉状就版权侵权寻求未具体说明金额的金钱赔偿。"
+              },
+              {
+                "t": "p",
+                "x": "Skyhorse拥有超过12,000种图书，诉状称其中相当一部分是关于烹饪、园艺、飞蝇钓毛钩制作、手工艺和户外等主题的实用类和指南类图书。"
+              },
+              {
+                "t": "p",
+                "x": "报道称，SpaceXSI的发言人没有立即回应置评请求。"
+              },
+              {
+                "t": "p",
+                "x": "就在几天前，The New York Times起诉了同一家SpaceX部门，称Grok使用了该报数百万篇文章进行训练。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Geulhangari's Kang Seong-min\nsteps down as foundation chair",
-          "body": "Geulhangari's CEO resigned as chair of the Book City Culture Foundation amid a dispute over concealed AI translation.",
-          "mini_headline": "Geulhangari CEO quits foundation post",
+        "es": {
+          "headline": "Skyhorse demanda a SpaceXSI por\nentrenar Grok con libros piratas",
+          "body": "Skyhorse Publishing acusa a la unidad de AI de SpaceX de usar sus libros de bibliotecas pirata para entrenar a Grok.",
+          "mini_headline": "Skyhorse demanda a SpaceXSI por Grok",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[Seoul=Newsis] Geulhangari CEO Kang Seong-min. (Photo courtesy of the Book City Culture Foundation)"
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "Kang Seong-min, CEO of Geulhangari, is stepping down as chair of the Book City Culture Foundation (the foundation)."
+                "x": "Skyhorse Publishing, editorial independiente distribuida por Simon & Schuster, demandó el viernes 11 de diciembre a la unidad de inteligencia artificial de SpaceX, a la que acusa de usar sus libros para entrenar el chatbot Grok, informó Reuters."
               },
               {
                 "t": "p",
-                "x": "In a phone call with Newsis on the 11th, Kang said, \"I don't think I'm qualified, and circumstances don't seem to allow it, so I conveyed my intention to resign (to the foundation).\""
+                "x": "La demanda, presentada ante el US District Court del Distrito Norte de California contra SpaceX Super Intelligence Corp, sostiene que la compañía «pirateó» obras de Skyhorse de «bibliotecas en la sombra» para enseñar a Grok a responder a instrucciones humanas. Reclama una indemnización de cuantía no especificada por infracción de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "The foundation is a nonprofit incorporated foundation established in 2003 to revitalize Paju Book City and to develop and research publishing and reading culture. Kang was appointed its 8th chair in March last year."
+                "x": "Skyhorse tiene más de 12,000 libros, y según la demanda una parte sustancial son títulos prácticos y manuales sobre cocina, jardinería, montaje de moscas, manualidades y actividades al aire libre."
               },
               {
                 "t": "p",
-                "x": "According to the publishing industry, the foundation is expected to hold an extraordinary board meeting soon and elect an interim chair."
+                "x": "Los portavoces de SpaceXSI no respondieron de inmediato a una solicitud de comentarios, según el informe."
               },
               {
                 "t": "p",
-                "x": "Kang's resignation is seen as fallout from the recent controversy over Geulhangari concealing that it had used artificial intelligence (AI) for a translation and falsely crediting a fictional person as the translator."
+                "x": "La demanda llega días después de que The New York Times demandara a la misma unidad de SpaceX, alegando que Grok se entrenó con millones de sus artículos."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "SpaceXSI의 Grok\nSkyhorse가 제소",
+          "body": "Skyhorse는 SpaceX AI가 해적판으로 Grok을 훈련했다고 주장한다.",
+          "mini_headline": "Skyhorse, SpaceXSI의 Grok 제소",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "On the 9th, it came to light belatedly that Geulhangari had translated sociologist Colin Woodard's 'Divided America' with AI and presented a fictional translator, sparking controversy."
+                "x": "Simon & Schuster가 유통하는 독립 출판사 Skyhorse Publishing이 12월 11일 금요일 SpaceX의 인공지능 부문을 상대로 소송을 냈다고 Reuters가 보도했다. 자사 책을 Grok 챗봇 학습에 썼다는 주장이다."
               },
               {
                 "t": "p",
-                "x": "Kang graduated from the Department of Korean Language and Literature at Dongguk University, worked as a reporter for 'Publishing Journal' and as a reporter and editor-in-chief at 'Kyosu Shinmun', and has led Geulhangari since 2007."
+                "x": "SpaceX Super Intelligence Corp를 상대로 US District Court for the Northern District of California(캘리포니아 북부 연방지방법원)에 제기된 소장은 이 회사가 Grok이 사람의 프롬프트에 답하도록 가르치려고 Skyhorse의 저작물을 \"그림자 도서관\"에서 \"해적질\"했다고 적었다. 저작권 침해에 대해 액수를 밝히지 않은 금전 배상을 청구했다."
+              },
+              {
+                "t": "p",
+                "x": "Skyhorse는 12,000권이 넘는 책을 보유하고 있으며, 소장에 따르면 그중 상당수가 요리, 원예, 플라이 타잉, 공예, 아웃도어 같은 주제를 다룬 실용서와 안내서다."
+              },
+              {
+                "t": "p",
+                "x": "보도에 따르면 SpaceXSI 대변인은 논평 요청에 바로 답하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "이번 소송은 The New York Times가 Grok이 자사 기사 수백만 건으로 학습됐다며 같은 SpaceX 부문을 고소한 지 며칠 만에 나왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "クルハンアリの姜成民代表\n出版都市財団理事長を辞任",
-          "body": "AI翻訳隠蔽の論争を受け、クルハンアリ代表が出版都市文化財団の理事長を辞任した。",
-          "mini_headline": "クルハンアリ代表が財団職を辞任",
+          "headline": "SpaceXSIのGrok\nSkyhorseが提訴",
+          "body": "Skyhorseは、SpaceXのAI部門が海賊版の本でGrokを訓練したと主張する。",
+          "mini_headline": "Skyhorse、SpaceXSIのGrokを提訴",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "［ソウル＝ニューシス］クルハンアリの姜成民代表。（写真＝出版都市文化財団提供）"
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "クルハンアリの姜成民（カン・ソンミン）代表が、出版都市文化財団（財団）の理事長を退く。"
+                "x": "Simon & Schusterが流通を担う独立系出版社Skyhorse Publishingは12月11日金曜日、SpaceXの人工知能部門を提訴した。自社の書籍をGrokチャットボットの訓練に使ったとしている。Reutersが報じた。"
               },
               {
                 "t": "p",
-                "x": "姜代表は11日、ニューシスとの電話で「資格がなく、状況も整わないと思い、辞任の意向を（財団に）伝えた」と語った。"
+                "x": "SpaceX Super Intelligence Corpを相手取りUS District Court for the Northern District of California（カリフォルニア州北部地区連邦地方裁判所）に提出された訴状は、同社がGrokに人間のプロンプトへの応答を学ばせるため、Skyhorseの著作物を「シャドーライブラリー」から「海賊行為」で入手したと述べている。著作権侵害について、額を明示しない金銭的損害賠償を求めている。"
               },
               {
                 "t": "p",
-                "x": "財団は坡州出版都市の活性化と出版・読書文化の発展および研究のため、2003年に設立された非営利の財団法人だ。姜代表は昨年3月、財団の第8代理事長に選任された。"
+                "x": "Skyhorseは12,000冊を超える書籍を持ち、訴状によればその相当部分が料理、園芸、フライタイイング、工芸、アウトドアといったテーマの実用書やハウツー本である。"
               },
               {
                 "t": "p",
-                "x": "出版界によると、財団は近く臨時理事会を開き、臨時理事長を選出する予定だという。"
+                "x": "報道によると、SpaceXSIの広報担当者はコメント要請にすぐには応じなかった。"
               },
               {
                 "t": "p",
-                "x": "姜代表の辞任は、最近クルハンアリが人工知能（AI）を活用して翻訳した事実を隠し、翻訳者を架空の人物と偽って表記した問題の余波によるものとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "クルハンアリは去る9日、社会学者コリン・ウッダードの『分裂するアメリカ』をAIで翻訳し、架空の翻訳者を立てていたことが遅れて明らかになり、物議を醸した。"
-              },
-              {
-                "t": "p",
-                "x": "姜代表は東国大学国文科を卒業し、『出版ジャーナル』記者、『教授新聞』記者および編集局長を経て、2007年からクルハンアリの代表を務めている。"
+                "x": "今回の訴訟は、The New York Timesが同じSpaceX部門を提訴し、Grokが自社の記事数百万本で訓練されたと主張した数日後に起こされた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Geulhangari姜成民\n辞任出版城财团理事长",
-          "body": "因隐瞒AI翻译风波，Geulhangari代表辞去出版城文化财团理事长职务。",
-          "mini_headline": "Geulhangari代表辞去财团职务",
+          "headline": "SpaceXSI的Grok\n遭Skyhorse起诉",
+          "body": "Skyhorse指控SpaceX的AI部门从影子图书馆获取其图书训练Grok聊天机器人。",
+          "mini_headline": "Skyhorse起诉SpaceXSI的Grok",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[首尔=纽西斯] Geulhangari代表姜成民。（照片=出版城文化财团提供）"
+                "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
               },
               {
                 "t": "p",
-                "x": "Geulhangari代表姜成民将卸任出版城文化财团（财团）理事长。"
+                "x": "据Reuters报道，由Simon & Schuster发行的独立出版社Skyhorse Publishing于12月11日星期五起诉SpaceX旗下的人工智能部门，指控其使用该出版社的图书训练Grok聊天机器人。"
               },
               {
                 "t": "p",
-                "x": "姜成民11日在接受纽西斯电话采访时表示：“我觉得自己不够资格，条件也不允许，所以已向（财团）表达了辞职意向。”"
+                "x": "这份针对SpaceX Super Intelligence Corp、向US District Court for the Northern District of California（美国加利福尼亚北区联邦地区法院）提交的诉状称，该公司从“影子图书馆”“盗版”了Skyhorse的作品，用来教Grok回应人类的提示。诉状就版权侵权寻求未具体说明金额的金钱赔偿。"
               },
               {
                 "t": "p",
-                "x": "该财团是2003年为振兴坡州出版城、发展和研究出版与阅读文化而成立的非营利财团法人。姜成民于去年3月当选为财团第8任理事长。"
+                "x": "Skyhorse拥有超过12,000种图书，诉状称其中相当一部分是关于烹饪、园艺、飞蝇钓毛钩制作、手工艺和户外等主题的实用类和指南类图书。"
               },
               {
                 "t": "p",
-                "x": "据出版界消息，财团将于近期召开临时理事会，选出临时理事长。"
+                "x": "报道称，SpaceXSI的发言人没有立即回应置评请求。"
               },
               {
                 "t": "p",
-                "x": "外界认为，姜成民此次辞职是受到近期Geulhangari隐瞒使用人工智能（AI）翻译、并将译者虚假标注为虚构人物一事风波的影响。"
-              },
-              {
-                "t": "p",
-                "x": "9日，Geulhangari被曝用AI翻译社会学家科林·伍达德的《分裂的美国》，并虚构了一名译者，引发争议。"
-              },
-              {
-                "t": "p",
-                "x": "姜成民毕业于东国大学国文系，曾任《出版杂志》记者、《教授新闻》记者及编辑局长，自2007年起担任Geulhangari代表。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El director de Geulhangari deja\nla presidencia de una fundación",
-          "body": "El director de Geulhangari deja la Fundación Cultural Book City tras la polémica por una traducción con AI oculta.",
-          "mini_headline": "El director de Geulhangari deja la fundación",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg",
-                "cap": "[Seúl=Newsis] Kang Seong-min, director de Geulhangari. (Foto=Fundación Cultural Book City)"
-              },
-              {
-                "t": "p",
-                "x": "Kang Seong-min, director de Geulhangari, deja la presidencia de la Fundación Cultural Book City (la fundación)."
-              },
-              {
-                "t": "p",
-                "x": "En una conversación telefónica con Newsis el día 11, Kang dijo: \"Creo que no estoy capacitado y que las condiciones no lo permiten, así que comuniqué (a la fundación) mi intención de dimitir\"."
-              },
-              {
-                "t": "p",
-                "x": "La fundación es una entidad sin ánimo de lucro creada en 2003 para dinamizar la Ciudad del Libro de Paju y para el desarrollo y la investigación de la cultura editorial y lectora. Kang fue nombrado 8.º presidente de la fundación en marzo del año pasado."
-              },
-              {
-                "t": "p",
-                "x": "Según el sector editorial, la fundación celebrará próximamente una reunión extraordinaria del consejo y elegirá a un presidente interino."
-              },
-              {
-                "t": "p",
-                "x": "Se interpreta que la dimisión de Kang es consecuencia de la reciente polémica por la que Geulhangari ocultó que había traducido con inteligencia artificial (AI) y atribuyó falsamente la traducción a una persona ficticia."
-              },
-              {
-                "t": "p",
-                "x": "El día 9 salió a la luz que Geulhangari había traducido con AI 'Estados Unidos dividido', del sociólogo Colin Woodard, y que había presentado a un traductor ficticio, lo que desató la polémica."
-              },
-              {
-                "t": "p",
-                "x": "Kang se licenció en Lengua y Literatura Coreanas en la Universidad Dongguk, trabajó como periodista en 'Publishing Journal' y como periodista y jefe de redacción en 'Kyosu Shinmun', y dirige Geulhangari desde 2007."
+                "x": "就在几天前，The New York Times起诉了同一家SpaceX部门，称Grok使用了该报数百万篇文章进行训练。"
               }
             ]
           }
@@ -1089,15 +817,327 @@
       }
     },
     {
-      "id": "books-japan-ai-picturebook-hit",
-      "source_lang": "ja",
+      "id": "snowflake-arctic-books3-suit",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "2026년 히트한\n생성 AI 그림책 비결",
-      "body": "2026년 생성 AI 그림책이 뜬 배경엔 아이들의 낮은 거부감이 있다.",
-      "mini_headline": "생성 AI 그림책 히트",
+      "headline": "Snowflake 피소\nArctic·Books3",
+      "body": "Arctic이 Books3 해적판 약 196,640권을 학습했다며 소송이 걸렸다.",
+      "mini_headline": "Snowflake, Books3로 피소",
       "tool": "Books",
-      "source": "Naigai Times (d menu news)",
-      "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300617635",
+      "source": "PPC Land",
+      "url": "https://ppc.land/author-sues-snowflake-says-arctic-ai-trained-on-196-640-pirated-books/",
+      "accent": "#7928ca",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Brunelleschi's Dome과 Michelangelo and the Pope's Ceiling의 저자 Ross King이 2026년 12월 10일 Snowflake Inc.에 집단소송을 걸었다. 해적판 도서 약 196,640권이 든 데이터셋으로 회사가 Arctic AI 모델을 학습시켰다는 것이다."
+          },
+          {
+            "t": "p",
+            "x": "소장에 따르면 Books3는 RedPajama에 “통째로 포함됐다”. 원고 측은 Snowflake가 2024년 4월 24일 출시한 Arctic을 개발하려고 “이 저작물들을 반복해서 내려받고 복제하고 처리했다”고 주장한다. King의 책 여섯 권도 “Books3 데이터셋에 올라 있다”고 소장은 적었다."
+          },
+          {
+            "t": "p",
+            "x": "청구 사유는 직접적 저작권 침해 한 건이다. 법정 손해배상액은 저작물당 $750에서 $30,000이다. 196,640권 전체로 따지면 최저액만 약 $147.5 million 에 이른다. 소장이 아니라 PPC Land가 계산한 수치다."
+          },
+          {
+            "t": "p",
+            "x": "Snowflake가 Books3로 집단소송을 당한 건 이번이 두 번째다. 앞서 Darius H. James가 Montana에서 낸 소송은 지금 증거개시 단계다. Snowflake는 그 소송에서 가중치를 공개한 Arctic 모델 학습에 Books3를 쓴 일을 “전형적인 공정 이용”이라고 했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Author sues Snowflake over\nArctic and Books3 piracy",
+          "body": "Ross King alleges Snowflake's Arctic models trained on RedPajama, whose Books3 set held about 196,640 pirated books.",
+          "mini_headline": "Snowflake sued over Books3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Ross King, the author of Brunelleschi's Dome and Michelangelo and the Pope's Ceiling, filed a proposed class action against Snowflake Inc. on December 10, 2026, accusing the company of training its Arctic AI models on a dataset that contained about 196,640 pirated books."
+              },
+              {
+                "t": "p",
+                "x": "The complaint says Books3 \"was included entirely\" in RedPajama, and that Snowflake \"repeatedly downloaded, copied, and processed these works\" to develop Arctic, which launched on April 24, 2024. It names six of King's books as \"placed on the Books3 dataset.\""
+              },
+              {
+                "t": "p",
+                "x": "There is a single count of direct copyright infringement. Statutory damages run from $750 to $30,000 per work; applied to all 196,640 books, the minimum alone would come to about $147.5 million, a PPC Land calculation the complaint does not make."
+              },
+              {
+                "t": "p",
+                "x": "It is the second Books3 class action against Snowflake, after a case brought by Darius H. James in Montana that is now in discovery. There, Snowflake called its use of Books3 to train the open-weight Arctic model \"a paradigmatic fair use.\""
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Snowflake 피소\nArctic·Books3",
+          "body": "Arctic이 Books3 해적판 약 196,640권을 학습했다며 소송이 걸렸다.",
+          "mini_headline": "Snowflake, Books3로 피소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's Dome과 Michelangelo and the Pope's Ceiling의 저자 Ross King이 2026년 12월 10일 Snowflake Inc.에 집단소송을 걸었다. 해적판 도서 약 196,640권이 든 데이터셋으로 회사가 Arctic AI 모델을 학습시켰다는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "소장에 따르면 Books3는 RedPajama에 “통째로 포함됐다”. 원고 측은 Snowflake가 2024년 4월 24일 출시한 Arctic을 개발하려고 “이 저작물들을 반복해서 내려받고 복제하고 처리했다”고 주장한다. King의 책 여섯 권도 “Books3 데이터셋에 올라 있다”고 소장은 적었다."
+              },
+              {
+                "t": "p",
+                "x": "청구 사유는 직접적 저작권 침해 한 건이다. 법정 손해배상액은 저작물당 $750에서 $30,000이다. 196,640권 전체로 따지면 최저액만 약 $147.5 million 에 이른다. 소장이 아니라 PPC Land가 계산한 수치다."
+              },
+              {
+                "t": "p",
+                "x": "Snowflake가 Books3로 집단소송을 당한 건 이번이 두 번째다. 앞서 Darius H. James가 Montana에서 낸 소송은 지금 증거개시 단계다. Snowflake는 그 소송에서 가중치를 공개한 Arctic 모델 학습에 Books3를 쓴 일을 “전형적인 공정 이용”이라고 했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "作家がSnowflake提訴\nArcticとBooks3",
+          "body": "Ross KingはArcticがBooks3海賊版約196,640冊で学習したと訴えた。",
+          "mini_headline": "SnowflakeがBooks3で提訴される",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's DomeやMichelangelo and the Pope's Ceilingの著者Ross Kingは2026年12月10日、Snowflake Inc.を相手取り集団訴訟を起こした。同社が海賊版書籍約196,640冊を含むデータセットでArctic AIモデルを学習させたと主張している。"
+              },
+              {
+                "t": "p",
+                "x": "訴状は、Books3がRedPajamaに「丸ごと含まれていた」とし、Snowflakeが2024年4月24日に公開したArcticの開発のために「これらの作品を繰り返しダウンロードし、複製し、処理した」と主張する。Kingの著書六冊が「Books3データセットに置かれていた」とも記している。"
+              },
+              {
+                "t": "p",
+                "x": "訴因は直接的な著作権侵害の一件のみだ。法定損害賠償は1作品あたり$750から$30,000で、196,640冊すべてに当てはめると最低額だけで約$147.5 million になる。これは訴状ではなくPPC Landによる試算である。"
+              },
+              {
+                "t": "p",
+                "x": "Snowflakeに対するBooks3関連の集団訴訟はこれが二件目で、先にDarius H. JamesがMontanaで起こした訴訟は現在ディスカバリー段階にある。その訴訟でSnowflakeは、オープンウェイトのArcticモデルの学習にBooks3を使ったことを「典型的なフェアユース」だと主張した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "作家起诉Snowflake\nArctic涉用Books3",
+          "body": "Ross King称Arctic用Books3中约196,640本盗版书训练。",
+          "mini_headline": "Snowflake因Books3被诉",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's Dome和Michelangelo and the Pope's Ceiling的作者Ross King于2026年12月10日对Snowflake Inc.提起拟议集体诉讼，指控该公司用一个包含约196,640本盗版书的数据集训练其Arctic AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "诉状称，Books3“被完整收录”于RedPajama中，Snowflake为开发2024年4月24日发布的Arctic，“反复下载、复制并处理了这些作品”。诉状列出King的六本书“被放入Books3数据集”。"
+              },
+              {
+                "t": "p",
+                "x": "诉状仅有一项直接版权侵权诉由。法定赔偿为每部作品$750至$30,000；若适用于全部196,640本书，仅最低额就约达$147.5 million ，这是PPC Land的计算，诉状本身并未提出。"
+              },
+              {
+                "t": "p",
+                "x": "这是针对Snowflake的第二起Books3集体诉讼。此前Darius H. James在Montana提起的诉讼目前处于证据开示阶段。在该案中，Snowflake称其使用Books3训练开放权重的Arctic模型属于“典型的合理使用”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un autor demanda a Snowflake por\npiratería en Arctic y Books3",
+          "body": "Ross King acusa a Snowflake de entrenar Arctic con RedPajama, cuyo Books3 tenía unos 196,640 libros piratas.",
+          "mini_headline": "Demandan a Snowflake por Books3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Ross King, autor de Brunelleschi's Dome y Michelangelo and the Pope's Ceiling, presentó el 10 de diciembre de 2026 una propuesta de demanda colectiva contra Snowflake Inc., a la que acusa de entrenar sus modelos de AI Arctic con un conjunto de datos que contenía unos 196,640 libros pirateados."
+              },
+              {
+                "t": "p",
+                "x": "La demanda afirma que Books3 «fue incluido en su totalidad» en RedPajama y que Snowflake «descargó, copió y procesó repetidamente estas obras» para desarrollar Arctic, lanzado el 24 de abril de 2024. Señala seis libros de King como «incluidos en el conjunto de datos Books3»."
+              },
+              {
+                "t": "p",
+                "x": "Hay un único cargo por infracción directa de derechos de autor. Los daños legales van de $750 a $30,000 por obra; aplicados a los 196,640 libros, solo el mínimo rondaría los $147.5 millones, un cálculo de PPC Land que la demanda no hace."
+              },
+              {
+                "t": "p",
+                "x": "Es la segunda demanda colectiva por Books3 contra Snowflake, tras un caso presentado por Darius H. James en Montana que ya está en fase de exhibición de pruebas. Allí, Snowflake calificó su uso de Books3 para entrenar el modelo de pesos abiertos Arctic como «un caso paradigmático de uso legítimo»."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Snowflake 피소\nArctic·Books3",
+          "body": "Arctic이 Books3 해적판 약 196,640권을 학습했다는 소송이다.",
+          "mini_headline": "Snowflake, Books3로 피소",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's Dome과 Michelangelo and the Pope's Ceiling의 저자 Ross King이 2026년 12월 10일 Snowflake Inc.를 상대로 집단소송을 제기했다. 회사가 해적판 도서 약 196,640권이 담긴 데이터셋으로 Arctic AI 모델을 학습시켰다는 주장이다."
+              },
+              {
+                "t": "p",
+                "x": "소장은 Books3가 RedPajama에 “통째로 포함됐다”고 하며, Snowflake가 2024년 4월 24일 출시한 Arctic을 개발하려고 “이 저작물들을 반복해서 내려받고 복제하고 처리했다”고 주장한다. 또 King의 책 여섯 권이 “Books3 데이터셋에 올라 있다”고 적시했다."
+              },
+              {
+                "t": "p",
+                "x": "청구 사유는 직접적 저작권 침해 한 건이다. 법정 손해배상액은 저작물당 $750에서 $30,000이다. 196,640권 전체에 적용하면 최저액만 약 $147.5 million 에 이른다. 이는 소장이 아니라 PPC Land의 계산이다."
+              },
+              {
+                "t": "p",
+                "x": "Snowflake를 상대로 한 Books3 집단소송은 이번이 두 번째다. 앞서 Darius H. James가 Montana에서 낸 소송은 현재 증거개시 단계에 있다. 그 소송에서 Snowflake는 가중치를 공개한 Arctic 모델 학습에 Books3를 쓴 것을 “전형적인 공정 이용”이라고 했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "作家がSnowflake提訴\nArcticとBooks3",
+          "body": "Ross KingはArcticがBooks3海賊版約196,640冊で学習したと訴えた。",
+          "mini_headline": "SnowflakeがBooks3で提訴される",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's DomeやMichelangelo and the Pope's Ceilingの著者Ross Kingは2026年12月10日、Snowflake Inc.を相手取り集団訴訟を起こした。同社が海賊版書籍約196,640冊を含むデータセットでArctic AIモデルを学習させたと主張している。"
+              },
+              {
+                "t": "p",
+                "x": "訴状は、Books3がRedPajamaに「丸ごと含まれていた」とし、Snowflakeが2024年4月24日に公開したArcticの開発のために「これらの作品を繰り返しダウンロードし、複製し、処理した」と主張する。Kingの著書六冊が「Books3データセットに置かれていた」とも記している。"
+              },
+              {
+                "t": "p",
+                "x": "訴因は直接的な著作権侵害の一件のみだ。法定損害賠償は1作品あたり$750から$30,000で、196,640冊すべてに当てはめると最低額だけで約$147.5 million になる。これは訴状ではなくPPC Landによる試算である。"
+              },
+              {
+                "t": "p",
+                "x": "Snowflakeに対するBooks3関連の集団訴訟はこれが二件目で、先にDarius H. JamesがMontanaで起こした訴訟は現在ディスカバリー段階にある。その訴訟でSnowflakeは、オープンウェイトのArcticモデルの学習にBooks3を使ったことを「典型的なフェアユース」だと主張した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "作家起诉Snowflake\nArctic涉用Books3",
+          "body": "Ross King称Arctic用Books3中约196,640本盗版书训练。",
+          "mini_headline": "Snowflake因Books3被诉",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Brunelleschi's Dome和Michelangelo and the Pope's Ceiling的作者Ross King于2026年12月10日对Snowflake Inc.提起拟议集体诉讼，指控该公司用一个包含约196,640本盗版书的数据集训练其Arctic AI模型。"
+              },
+              {
+                "t": "p",
+                "x": "诉状称，Books3“被完整收录”于RedPajama中，Snowflake为开发2024年4月24日发布的Arctic，“反复下载、复制并处理了这些作品”。诉状列出King的六本书“被放入Books3数据集”。"
+              },
+              {
+                "t": "p",
+                "x": "诉状仅有一项直接版权侵权诉由。法定赔偿为每部作品$750至$30,000；若适用于全部196,640本书，仅最低额就约达$147.5 million ，这是PPC Land的计算，诉状本身并未提出。"
+              },
+              {
+                "t": "p",
+                "x": "这是针对Snowflake的第二起Books3集体诉讼。此前Darius H. James在Montana提起的诉讼目前处于证据开示阶段。在该案中，Snowflake称其使用Books3训练开放权重的Arctic模型属于“典型的合理使用”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un autor demanda a Snowflake por\npiratería en Arctic y Books3",
+          "body": "Ross King acusa a Snowflake de entrenar Arctic con RedPajama, cuyo Books3 tenía unos 196,640 libros piratas.",
+          "mini_headline": "Demandan a Snowflake por Books3",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Ross King, autor de Brunelleschi's Dome y Michelangelo and the Pope's Ceiling, presentó el 10 de diciembre de 2026 una propuesta de demanda colectiva contra Snowflake Inc., a la que acusa de entrenar sus modelos de AI Arctic con un conjunto de datos que contenía unos 196,640 libros pirateados."
+              },
+              {
+                "t": "p",
+                "x": "La demanda afirma que Books3 «fue incluido en su totalidad» en RedPajama y que Snowflake «descargó, copió y procesó repetidamente estas obras» para desarrollar Arctic, lanzado el 24 de abril de 2024. Señala seis libros de King como «incluidos en el conjunto de datos Books3»."
+              },
+              {
+                "t": "p",
+                "x": "Hay un único cargo por infracción directa de derechos de autor. Los daños legales van de $750 a $30,000 por obra; aplicados a los 196,640 libros, solo el mínimo rondaría los $147.5 millones, un cálculo de PPC Land que la demanda no hace."
+              },
+              {
+                "t": "p",
+                "x": "Es la segunda demanda colectiva por Books3 contra Snowflake, tras un caso presentado por Darius H. James en Montana que ya está en fase de exhibición de pruebas. Allí, Snowflake calificó su uso de Books3 para entrenar el modelo de pesos abiertos Arctic como «un caso paradigmático de uso legítimo»."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cbc-prize-pangram-flags",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 탐지기가 지목한\nCBC 수상작 셋 중 둘",
+      "body": "Pangram이 CBC 수상작 둘을 AI-written으로 봤고 둘 다 부인했다.",
+      "mini_headline": "Pangram, CBC 수상작 지목",
+      "tool": "Books",
+      "source": "The Hub",
+      "url": "https://thehub.ca/2026/12/11/pangram-the-pitiless-cbcs-ai-controversy-reveals-the-real-problem-with-canlit/",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -1105,295 +1145,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+            "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+            "cap": "2011년 1월 7일 Ottawa의 책장에 꽂힌 책. Sean Kilpatrick/The Canadian Press."
           },
           {
             "t": "p",
-            "x": "2026년은 출판업계 전체가 '생성 AI'를 놓고 크게 다툰 해였다. 그런 출판업계에서도 생성 AI가 오히려 득이 되는 장르가 있다. 어린이 '그림책'이다."
+            "x": "올해 CBC 문학상 수상작 세 편 중 단편소설(“A Season of Crows”)과 시(“The Hydrangea”) 두 편에 AI로 썼다는 의혹이 일었다. 미국 AI 연구자 Jenna Russell이 이 작품들을 AI 탐지기 Pangram으로 검사했다."
           },
           {
             "t": "p",
-            "x": "올해 7월 다카라지마샤의 그림책 시리즈 '이탈리안 브레인롯' 기존 2권이 누적 5만 부를 넘겨 화제가 됐다. 이탈리안 브레인롯은 인터넷에서 생겨난 밈 캐릭터를 두루 이르는 말이다. 고릴라와 바나나를 합친 '고릴리니 바나니니'처럼 대개 생성 AI로 만든 캐릭터다."
+            "x": "두 수상자는 AI 사용을 부인했지만 National Post 인터뷰에는 응하지 않았다. CBC는 “엄격한 두 단계 심사 과정”을 옹호했다. Writers' Union 대표 John Degan은 “작품이 사람의 것임을 증명할 책임은 작가에게 없다”고 말했다."
           },
           {
             "t": "p",
-            "x": "아이들은 생성 AI가 만든 일러스트나 YouTube 영상을 일상에서 이미 자주 본다. 그런 아이들에게 기괴하면서 귀여운 캐릭터는 별로 거부감 드는 존재가 아닌 듯하다. 다카라지마샤 시리즈의 히트도 이 감각에서 나왔다고 볼 만하다."
+            "x": "Russell 팀은 구조와 내용을 분석하는 StoryScope도 돌렸는데, “A Season of Crows”는 내용에서도 AI-written 판정이 나왔다. 칼럼니스트 Jack Mitchell이 다른 단편소설 최종 후보작들을 Pangram에 넣어 보니 모두 100퍼센트 사람이 쓴 글로 나왔다."
           },
           {
             "t": "p",
-            "x": "2026년 현재 생성 AI를 활용한 그림책과 캐릭터 도감은 여러 중소 출판사에서 나온다. '생성 AI로 그림책을 만드는 방법' 같은 노하우 책까지 출간되기 시작했다. 출판사도 이제 생성 AI를 무시하지 못한다."
+            "x": "Mitchell이 보기에 진짜 스캔들은 심사 쪽이다. AI 문체가 2026년 CanLit 심사위원단이 찾는 바로 그 문체와 완벽하게 맞아떨어진다는 지적이다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "2026年にヒットした\n生成AI絵本の秘密",
-          "body": "2026年に生成AI絵本がヒットした背景には、子どもの抵抗感のなさがある。",
-          "mini_headline": "生成AI絵本がヒット",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
-              },
-              {
-                "t": "p",
-                "x": "2026年は、出版業界全体で「生成AI」の存在をめぐって大きな議論が巻き起こった年といえる。そんな出版業界だが、生成AIの活用が逆にプラスに働いているジャンルも存在する。それが、子ども向けの「絵本」だ。"
-              },
-              {
-                "t": "p",
-                "x": "今年7月、宝島社が発売している絵本シリーズ「イタリアンブレインロット」の既刊2冊が、累計5万部を突破したことが話題になった。イタリアンブレインロットとは、インターネット発のミームキャラクターの総称だ。例えば、ゴリラとバナナを合体させた「ゴリリーニ・バナニーニ」など、主に生成AIを使って生み出されたキャラクターだ。"
-              },
-              {
-                "t": "p",
-                "x": "すでに日常生活の中で、生成AIによって作られたイラストやYouTube動画に触れる機会が多い子どもたちにとって、こうしたキモかわキャラクターは、さほど抵抗のある存在ではないようだ。こうした子どもたちの感覚が、宝島社の絵本シリーズのヒットにつながったと考えられる。"
-              },
-              {
-                "t": "p",
-                "x": "生成AIを活用した絵本やキャラクター図鑑は、2026年現在、多くの中小出版社から刊行されている。「生成AIで絵本を作る方法」といったノウハウ本まで発売されるようになった。生成AIは、もはや出版社も無視できない存在になっている。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "The secret behind 2026's\nhit generative AI picture books",
-          "body": "Generative AI picture books became hits in 2026, helped by children's lack of resistance to them.",
-          "mini_headline": "Generative AI picture books sell",
+          "headline": "AI detector flags two of three\nCBC Literary Prize winners",
+          "body": "Pangram tests flagged two of three CBC Literary Prize winners as AI-written, and both authors deny using AI.",
+          "mini_headline": "Pangram flags CBC prize winners",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "A book is seen on a bookshelf in Ottawa, Jan. 7, 2011. Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026 can be called the year a major debate erupted across the entire publishing industry over the presence of \"generative AI.\" Yet even in that industry, there is a genre where the use of generative AI is actually working in its favor: \"picture books\" for children."
+                "x": "Two out of three works that this year won CBC literary prizes, a short story (\"A Season of Crows\") and a poem (\"The Hydrangea\"), were allegedly authored by AI. An American AI researcher, Jenna Russell, ran them through Pangram, the AI detector."
               },
               {
                 "t": "p",
-                "x": "In July this year, it drew attention when the 2 volumes released so far in Takarajimasha's picture book series \"Italian Brainrot\" passed a combined 50,000 copies. Italian Brainrot is a collective name for meme characters that originated on the internet. They are characters created mainly with generative AI, such as \"Gorillini Bananini,\" which combines a gorilla and a banana."
+                "x": "Both winners declined interviews with the National Post while denying AI use. The CBC defended \"a rigorous, two-tiered jury process.\" Writers' Union head John Degan said: \"It is not the responsibility of authors to prove their works are human.\""
               },
               {
                 "t": "p",
-                "x": "For children who already often encounter illustrations and YouTube videos made with generative AI in daily life, these creepy-cute characters do not seem to be something they resist much. This sensibility among children is thought to have led to the success of Takarajimasha's picture book series."
+                "x": "Russell's team also ran the story through StoryScope, which analyses structure and content; \"A Season of Crows\" tested as AI-written in content too. Columnist Jack Mitchell ran the other short-story finalists through Pangram, and all came up as 100 percent human-authored."
               },
               {
                 "t": "p",
-                "x": "As of 2026, picture books and character encyclopedias made with generative AI are being published by many small and mid-sized publishers. Even how-to books such as \"How to Make Picture Books with Generative AI\" have started to appear. Generative AI has become something publishers can no longer ignore."
+                "x": "Mitchell argues the scandal lies in the judging: the AI style is a perfect fit with what a CanLit jury in 2026 is looking for."
               }
             ]
           }
         },
         "ko": {
-          "headline": "2026년 히트한\n생성 AI 그림책 비결",
-          "body": "2026년 생성 AI 그림책이 뜬 배경엔 아이들의 낮은 거부감이 있다.",
-          "mini_headline": "생성 AI 그림책 히트",
+          "headline": "AI 탐지기가 지목한\nCBC 수상작 셋 중 둘",
+          "body": "Pangram이 CBC 수상작 둘을 AI-written으로 봤고 둘 다 부인했다.",
+          "mini_headline": "Pangram, CBC 수상작 지목",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011년 1월 7일 Ottawa의 책장에 꽂힌 책. Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026년은 출판업계 전체가 '생성 AI'를 놓고 크게 다툰 해였다. 그런 출판업계에서도 생성 AI가 오히려 득이 되는 장르가 있다. 어린이 '그림책'이다."
+                "x": "올해 CBC 문학상 수상작 세 편 중 단편소설(“A Season of Crows”)과 시(“The Hydrangea”) 두 편에 AI로 썼다는 의혹이 일었다. 미국 AI 연구자 Jenna Russell이 이 작품들을 AI 탐지기 Pangram으로 검사했다."
               },
               {
                 "t": "p",
-                "x": "올해 7월 다카라지마샤의 그림책 시리즈 '이탈리안 브레인롯' 기존 2권이 누적 5만 부를 넘겨 화제가 됐다. 이탈리안 브레인롯은 인터넷에서 생겨난 밈 캐릭터를 두루 이르는 말이다. 고릴라와 바나나를 합친 '고릴리니 바나니니'처럼 대개 생성 AI로 만든 캐릭터다."
+                "x": "두 수상자는 AI 사용을 부인했지만 National Post 인터뷰에는 응하지 않았다. CBC는 “엄격한 두 단계 심사 과정”을 옹호했다. Writers' Union 대표 John Degan은 “작품이 사람의 것임을 증명할 책임은 작가에게 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "아이들은 생성 AI가 만든 일러스트나 YouTube 영상을 일상에서 이미 자주 본다. 그런 아이들에게 기괴하면서 귀여운 캐릭터는 별로 거부감 드는 존재가 아닌 듯하다. 다카라지마샤 시리즈의 히트도 이 감각에서 나왔다고 볼 만하다."
+                "x": "Russell 팀은 구조와 내용을 분석하는 StoryScope도 돌렸는데, “A Season of Crows”는 내용에서도 AI-written 판정이 나왔다. 칼럼니스트 Jack Mitchell이 다른 단편소설 최종 후보작들을 Pangram에 넣어 보니 모두 100퍼센트 사람이 쓴 글로 나왔다."
               },
               {
                 "t": "p",
-                "x": "2026년 현재 생성 AI를 활용한 그림책과 캐릭터 도감은 여러 중소 출판사에서 나온다. '생성 AI로 그림책을 만드는 방법' 같은 노하우 책까지 출간되기 시작했다. 출판사도 이제 생성 AI를 무시하지 못한다."
+                "x": "Mitchell이 보기에 진짜 스캔들은 심사 쪽이다. AI 문체가 2026년 CanLit 심사위원단이 찾는 바로 그 문체와 완벽하게 맞아떨어진다는 지적이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI検出器がCBC文学賞\n受賞三作中二作を指摘",
+          "body": "PangramはCBC文学賞の三作中二作をAI-writtenと判定し、両作者は否定した。",
+          "mini_headline": "PangramがCBC受賞作を指摘",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011年1月7日、Ottawaの本棚に並ぶ本。Sean Kilpatrick/The Canadian Press."
+              },
+              {
+                "t": "p",
+                "x": "今年CBC文学賞を受賞した三作のうち二作、短編小説（「A Season of Crows」）と詩（「The Hydrangea」）がAIによって書かれた疑いが持たれている。米国のAI研究者Jenna Russellが、AI検出ツールPangramでこれらを調べた。"
+              },
+              {
+                "t": "p",
+                "x": "受賞者二人はAI使用を否定しつつ、National Postの取材を断った。CBCは「厳格な二段階の審査プロセス」を擁護した。Writers' UnionのトップJohn Deganは「作品が人間によるものだと証明する責任は作家にはない」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Russellのチームは構造と内容を分析するStoryScopeでも調べ、「A Season of Crows」は内容面でもAI-writtenと判定された。コラムニストのJack Mitchellがほかの短編小説の最終候補作をPangramにかけたところ、すべて100パーセント人間による執筆と出た。"
+              },
+              {
+                "t": "p",
+                "x": "Mitchellは、問題は審査にあると論じる。AIの文体は、2026年のCanLitの審査員が求めるものに完璧に合致しているというのだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "2026年走红的\n生成式AI绘本之谜",
-          "body": "2026年生成式AI绘本走红，背后是孩子们对其几乎没有抵触感。",
-          "mini_headline": "生成式AI绘本走红",
+          "headline": "AI检测器标记CBC\n文学奖三部获奖作中两部",
+          "body": "Pangram认定CBC文学奖三部获奖作中两部为AI-written，两位作者均否认。",
+          "mini_headline": "Pangram标记CBC获奖作品",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011年1月7日，Ottawa一处书架上的书。Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026年可以说是整个出版业围绕“生成式AI”的存在爆发激烈争论的一年。然而在出版业中，也有一个领域对生成式AI的运用反而起到了积极作用，那就是面向儿童的“绘本”。"
+                "x": "今年获得CBC文学奖的三部作品中，有两部——短篇小说（“A Season of Crows”）和诗歌（“The Hydrangea”）——被指由AI创作。美国AI研究者Jenna Russell用AI检测工具Pangram检测了这些作品。"
               },
               {
                 "t": "p",
-                "x": "今年7月，宝岛社推出的绘本系列“意大利脑腐”已出版的2册累计销量突破5万册，引发关注。意大利脑腐是源自网络的梗角色的统称，例如将大猩猩与香蕉合体的“戈里利尼·巴纳尼尼”等，主要是用生成式AI创造出来的角色。"
+                "x": "两位获奖者都否认使用AI，同时拒绝了National Post的采访。CBC为其“严格的两级评审流程”辩护。Writers' Union负责人John Degan说：“证明作品出自人类之手，不是作者的责任。”"
               },
               {
                 "t": "p",
-                "x": "对于在日常生活中已经经常接触生成式AI制作的插画和YouTube视频的孩子们来说，这类丑萌角色似乎并不会让他们产生太多抵触。人们认为，孩子们的这种感受促成了宝岛社绘本系列的热销。"
+                "x": "Russell团队还用分析结构与内容的StoryScope进行了检测，“A Season of Crows”在内容上同样被判定为AI-written。专栏作家Jack Mitchell用Pangram检测了其他短篇小说决选作品，结果全部显示为100%人类创作。"
               },
               {
                 "t": "p",
-                "x": "截至2026年，已有许多中小出版社推出了运用生成式AI制作的绘本和角色图鉴，甚至出现了《用生成式AI制作绘本的方法》之类的实用指南书。生成式AI已经成为出版社也无法忽视的存在。"
+                "x": "Mitchell认为，丑闻在于评审：AI文风与2026年CanLit评审团所追求的完全契合。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Por qué triunfaron en 2026\nlos álbumes ilustrados con AI",
-          "body": "Los álbumes ilustrados con AI generativa triunfaron en 2026 porque a los niños no les generan rechazo.",
-          "mini_headline": "Éxito de los álbumes ilustrados con AI",
+          "headline": "Un detector de AI señala a dos\nde los tres ganadores del CBC",
+          "body": "Pangram marcó como AI-written dos de los tres ganadores del CBC Literary Prize, y ambos autores niegan haber usado AI.",
+          "mini_headline": "Pangram señala a ganadores del CBC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "Un libro en una estantería en Ottawa, 7 de enero de 2011. Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "Puede decirse que 2026 fue el año en que estalló un gran debate en todo el sector editorial en torno a la presencia de la \"AI generativa\". Sin embargo, existe un género en el que el uso de AI generativa está funcionando a su favor: los \"álbumes ilustrados\" infantiles."
+                "x": "Dos de las tres obras que este año ganaron los premios literarios de la CBC, un cuento («A Season of Crows») y un poema («The Hydrangea»), habrían sido escritas por AI. Una investigadora estadounidense de AI, Jenna Russell, las pasó por Pangram, el detector de AI."
               },
               {
                 "t": "p",
-                "x": "En julio de este año llamó la atención que los 2 volúmenes publicados de la serie de álbumes ilustrados \"Italian Brainrot\", de Takarajimasha, superaran en conjunto los 50.000 ejemplares. Italian Brainrot es el nombre genérico de unos personajes meme nacidos en internet, como \"Gorillini Bananini\", que fusiona un gorila y un plátano: personajes creados principalmente con AI generativa."
+                "x": "Ambos ganadores rechazaron entrevistas con el National Post, aunque negaron haber usado AI. La CBC defendió «un riguroso proceso de jurado en dos niveles». El presidente de la Writers' Union, John Degan, dijo: «No es responsabilidad de los autores demostrar que sus obras son humanas»."
               },
               {
                 "t": "p",
-                "x": "Para los niños, que en su vida cotidiana ya ven a menudo ilustraciones y vídeos de YouTube creados con AI generativa, estos personajes entre grotescos y adorables no parecen generar mucho rechazo. Se considera que esta sensibilidad infantil impulsó el éxito de la serie de álbumes de Takarajimasha."
+                "x": "El equipo de Russell también analizó el cuento con StoryScope, que examina estructura y contenido; «A Season of Crows» resultó AI-written también en contenido. El columnista Jack Mitchell pasó por Pangram los demás cuentos finalistas, y todos salieron como 100 por ciento de autoría humana."
               },
               {
                 "t": "p",
-                "x": "En 2026, muchas editoriales pequeñas y medianas publican álbumes ilustrados y enciclopedias de personajes hechos con AI generativa. Incluso han empezado a salir libros prácticos como \"Cómo hacer álbumes ilustrados con AI generativa\". La AI generativa ya es algo que las editoriales no pueden ignorar."
+                "x": "Mitchell sostiene que el escándalo está en el jurado: el estilo de la AI encaja a la perfección con lo que busca un jurado de CanLit en 2026."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "The secret behind 2026's\nhit generative AI picture books",
-          "body": "Generative AI picture books became hits in 2026, helped by children's lack of resistance to them.",
-          "mini_headline": "Generative AI picture books sell",
+        "ko": {
+          "headline": "AI 탐지기가 지목한\nCBC 수상작 셋 중 둘",
+          "body": "Pangram이 CBC 수상작 둘을 AI-written으로 봤지만 모두 부인했다.",
+          "mini_headline": "Pangram, CBC 수상작 지목",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011년 1월 7일 Ottawa의 책장에 꽂힌 책. Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026 can be called the year a major debate erupted across the entire publishing industry over the presence of \"generative AI.\" Yet even in that industry, there is a genre where the use of generative AI is actually working in its favor: \"picture books\" for children."
+                "x": "올해 CBC 문학상을 받은 세 작품 가운데 두 작품, 단편소설(“A Season of Crows”)과 시(“The Hydrangea”)가 AI로 쓰였다는 의혹을 받는다. 미국의 AI 연구자 Jenna Russell이 이 작품들을 AI 탐지기 Pangram으로 검사했다."
               },
               {
                 "t": "p",
-                "x": "In July this year, it drew attention when the 2 volumes released so far in Takarajimasha's picture book series \"Italian Brainrot\" passed a combined 50,000 copies. Italian Brainrot is a collective name for meme characters that originated on the internet. They are characters created mainly with generative AI, such as \"Gorillini Bananini,\" which combines a gorilla and a banana."
+                "x": "두 수상자는 AI 사용을 부인하면서 National Post의 인터뷰는 거절했다. CBC는 “엄격한 두 단계 심사 과정”을 옹호했다. Writers' Union 대표 John Degan은 “작품이 사람의 것임을 증명할 책임은 작가에게 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "For children who already often encounter illustrations and YouTube videos made with generative AI in daily life, these creepy-cute characters do not seem to be something they resist much. This sensibility among children is thought to have led to the success of Takarajimasha's picture book series."
+                "x": "Russell 팀은 구조와 내용을 분석하는 StoryScope로도 검사했고, “A Season of Crows”는 내용 면에서도 AI-written으로 판정됐다. 칼럼니스트 Jack Mitchell이 다른 단편소설 최종 후보작들을 Pangram으로 검사하자 모두 100퍼센트 사람이 쓴 것으로 나왔다."
               },
               {
                 "t": "p",
-                "x": "As of 2026, picture books and character encyclopedias made with generative AI are being published by many small and mid-sized publishers. Even how-to books such as \"How to Make Picture Books with Generative AI\" have started to appear. Generative AI has become something publishers can no longer ignore."
+                "x": "Mitchell은 진짜 스캔들은 심사에 있다고 본다. AI 문체가 2026년 CanLit 심사위원단이 찾는 바로 그것과 완벽하게 맞아떨어진다는 것이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "2026년 히트한\n생성 AI 그림책의 비밀",
-          "body": "2026년 생성 AI 그림책이 히트한 배경에는 아이들의 낮은 거부감이 있다.",
-          "mini_headline": "생성 AI 그림책 히트",
+        "ja": {
+          "headline": "AI検出器がCBC文学賞\n受賞三作中二作を指摘",
+          "body": "PangramはCBC文学賞の三作中二作をAI-writtenと判定し、両作者は否定した。",
+          "mini_headline": "PangramがCBC受賞作を指摘",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011年1月7日、Ottawaの本棚に並ぶ本。Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026년은 출판업계 전체에서 '생성 AI'의 존재를 둘러싸고 큰 논쟁이 일어난 해라고 할 수 있다. 그런 출판업계에도 생성 AI 활용이 오히려 긍정적으로 작용하는 장르가 있다. 바로 어린이를 위한 '그림책'이다."
+                "x": "今年CBC文学賞を受賞した三作のうち二作、短編小説（「A Season of Crows」）と詩（「The Hydrangea」）がAIによって書かれた疑いが持たれている。米国のAI研究者Jenna Russellが、AI検出ツールPangramでこれらを調べた。"
               },
               {
                 "t": "p",
-                "x": "올해 7월, 다카라지마샤가 펴내는 그림책 시리즈 '이탈리안 브레인롯'의 기존 2권이 누적 5만 부를 돌파해 화제가 됐다. 이탈리안 브레인롯은 인터넷에서 생겨난 밈 캐릭터를 통칭하는 말이다. 고릴라와 바나나를 합친 '고릴리니 바나니니'처럼 주로 생성 AI로 만들어진 캐릭터들이다."
+                "x": "受賞者二人はAI使用を否定しつつ、National Postの取材を断った。CBCは「厳格な二段階の審査プロセス」を擁護した。Writers' UnionのトップJohn Deganは「作品が人間によるものだと証明する責任は作家にはない」と述べた。"
               },
               {
                 "t": "p",
-                "x": "일상에서 이미 생성 AI가 만든 일러스트나 YouTube 영상을 자주 접하는 아이들에게 이런 기괴하면서도 귀여운 캐릭터는 그다지 거부감이 드는 존재가 아닌 듯하다. 이런 아이들의 감각이 다카라지마샤 그림책 시리즈의 히트로 이어졌다고 볼 수 있다."
+                "x": "Russellのチームは構造と内容を分析するStoryScopeでも調べ、「A Season of Crows」は内容面でもAI-writtenと判定された。コラムニストのJack Mitchellがほかの短編小説の最終候補作をPangramにかけたところ、すべて100パーセント人間による執筆と出た。"
               },
               {
                 "t": "p",
-                "x": "생성 AI를 활용한 그림책과 캐릭터 도감은 2026년 현재 많은 중소 출판사에서 나오고 있다. '생성 AI로 그림책을 만드는 방법' 같은 노하우 책까지 출간되기 시작했다. 생성 AI는 이제 출판사도 무시할 수 없는 존재가 됐다."
+                "x": "Mitchellは、問題は審査にあると論じる。AIの文体は、2026年のCanLitの審査員が求めるものに完璧に合致しているというのだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "2026年走红的\n生成式AI绘本之谜",
-          "body": "2026年生成式AI绘本走红，背后是孩子们对其几乎没有抵触感。",
-          "mini_headline": "生成式AI绘本走红",
+          "headline": "AI检测器标记CBC\n文学奖三部获奖作中两部",
+          "body": "Pangram认定CBC文学奖三部获奖作中两部为AI-written，两位作者均否认。",
+          "mini_headline": "Pangram标记CBC获奖作品",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "2011年1月7日，Ottawa一处书架上的书。Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "2026年可以说是整个出版业围绕“生成式AI”的存在爆发激烈争论的一年。然而在出版业中，也有一个领域对生成式AI的运用反而起到了积极作用，那就是面向儿童的“绘本”。"
+                "x": "今年获得CBC文学奖的三部作品中，有两部——短篇小说（“A Season of Crows”）和诗歌（“The Hydrangea”）——被指由AI创作。美国AI研究者Jenna Russell用AI检测工具Pangram检测了这些作品。"
               },
               {
                 "t": "p",
-                "x": "今年7月，宝岛社推出的绘本系列“意大利脑腐”已出版的2册累计销量突破5万册，引发关注。意大利脑腐是源自网络的梗角色的统称，例如将大猩猩与香蕉合体的“戈里利尼·巴纳尼尼”等，主要是用生成式AI创造出来的角色。"
+                "x": "两位获奖者都否认使用AI，同时拒绝了National Post的采访。CBC为其“严格的两级评审流程”辩护。Writers' Union负责人John Degan说：“证明作品出自人类之手，不是作者的责任。”"
               },
               {
                 "t": "p",
-                "x": "对于在日常生活中已经经常接触生成式AI制作的插画和YouTube视频的孩子们来说，这类丑萌角色似乎并不会让他们产生太多抵触。人们认为，孩子们的这种感受促成了宝岛社绘本系列的热销。"
+                "x": "Russell团队还用分析结构与内容的StoryScope进行了检测，“A Season of Crows”在内容上同样被判定为AI-written。专栏作家Jack Mitchell用Pangram检测了其他短篇小说决选作品，结果全部显示为100%人类创作。"
               },
               {
                 "t": "p",
-                "x": "截至2026年，已有许多中小出版社推出了运用生成式AI制作的绘本和角色图鉴，甚至出现了《用生成式AI制作绘本的方法》之类的实用指南书。生成式AI已经成为出版社也无法忽视的存在。"
+                "x": "Mitchell认为，丑闻在于评审：AI文风与2026年CanLit评审团所追求的完全契合。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Por qué triunfaron en 2026\nlos álbumes ilustrados con AI",
-          "body": "Los álbumes ilustrados con AI generativa triunfaron en 2026 porque a los niños no les generan rechazo.",
-          "mini_headline": "Éxito de los álbumes ilustrados con AI",
+          "headline": "Un detector de AI señala a dos\nde los tres ganadores del CBC",
+          "body": "Pangram marcó como AI-written dos de los tres ganadores del CBC Literary Prize, y ambos autores niegan haber usado AI.",
+          "mini_headline": "Pangram señala a ganadores del CBC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
+                "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+                "cap": "Un libro en una estantería en Ottawa, 7 de enero de 2011. Sean Kilpatrick/The Canadian Press."
               },
               {
                 "t": "p",
-                "x": "Puede decirse que 2026 fue el año en que estalló un gran debate en todo el sector editorial en torno a la presencia de la \"AI generativa\". Sin embargo, existe un género en el que el uso de AI generativa está funcionando a su favor: los \"álbumes ilustrados\" infantiles."
+                "x": "Dos de las tres obras que este año ganaron los premios literarios de la CBC, un cuento («A Season of Crows») y un poema («The Hydrangea»), habrían sido escritas por AI. Una investigadora estadounidense de AI, Jenna Russell, las pasó por Pangram, el detector de AI."
               },
               {
                 "t": "p",
-                "x": "En julio de este año llamó la atención que los 2 volúmenes publicados de la serie de álbumes ilustrados \"Italian Brainrot\", de Takarajimasha, superaran en conjunto los 50.000 ejemplares. Italian Brainrot es el nombre genérico de unos personajes meme nacidos en internet, como \"Gorillini Bananini\", que fusiona un gorila y un plátano: personajes creados principalmente con AI generativa."
+                "x": "Ambos ganadores rechazaron entrevistas con el National Post, aunque negaron haber usado AI. La CBC defendió «un riguroso proceso de jurado en dos niveles». El presidente de la Writers' Union, John Degan, dijo: «No es responsabilidad de los autores demostrar que sus obras son humanas»."
               },
               {
                 "t": "p",
-                "x": "Para los niños, que en su vida cotidiana ya ven a menudo ilustraciones y vídeos de YouTube creados con AI generativa, estos personajes entre grotescos y adorables no parecen generar mucho rechazo. Se considera que esta sensibilidad infantil impulsó el éxito de la serie de álbumes de Takarajimasha."
+                "x": "El equipo de Russell también analizó el cuento con StoryScope, que examina estructura y contenido; «A Season of Crows» resultó AI-written también en contenido. El columnista Jack Mitchell pasó por Pangram los demás cuentos finalistas, y todos salieron como 100 por ciento de autoría humana."
               },
               {
                 "t": "p",
-                "x": "En 2026, muchas editoriales pequeñas y medianas publican álbumes ilustrados y enciclopedias de personajes hechos con AI generativa. Incluso han empezado a salir libros prácticos como \"Cómo hacer álbumes ilustrados con AI generativa\". La AI generativa ya es algo que las editoriales no pueden ignorar."
+                "x": "Mitchell sostiene que el escándalo está en el jurado: el estilo de la AI encaja a la perfección con lo que busca un jurado de CanLit en 2026."
               }
             ]
           }
@@ -1401,262 +1451,192 @@
       }
     },
     {
-      "id": "books-claude-coauthor-alien",
+      "id": "hasbro-scarlett-elevenreader",
       "source_lang": "de",
       "eyebrow": "AI NEWS",
-      "headline": "작가, Claude를\nCo-Autor로 삼다",
-      "body": "Silvia de Couët는 KI Claude를 Co-Autor라고 부른다.",
-      "mini_headline": "Claude, Co-Autor가 되다",
+      "headline": "말하는 Clue-Figur\nMiss Scarlett",
+      "body": "ElevenReader 무료 오디오북 속 Miss Scarlett와 대화한다.",
+      "mini_headline": "오디오북 속 Miss Scarlett",
       "tool": "Books",
-      "source": "Mallorca Zeitung",
-      "url": "https://www.mallorcazeitung.es/boulevard/2026/12/10/alien-ki-autorin-lesung-mallorca-claude-137337413.html",
+      "source": "Goldesel.de",
+      "url": "https://goldesel.de/aktien/news/hasbro-aktie-clue-figur-miss-scarlett-wird-interaktive-horbuchpartnerin",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-            "cap": "Silvia de Couët는 인터넷 개척자(Internet-Pionierin)이자 출판인이며 KI(AI)와 함께 책을 쓰는 작가다. / Nele Bendgens"
+            "t": "p",
+            "x": "대화형 오디오북 「Clue Presents: The Hound of the Baskervilles」는 Arthur Conan Doyle의 셜록 홈스 이야기(Sherlock-Holmes-Geschichte)와 Hasbro의 추리 게임 Clue를 엮었다. 이용자는 듣는 도중 처음으로 Miss Scarlett와 이야기를 나눌 수 있다. 오디오북은 ElevenReader 앱에서 무료로 들을 수 있다."
           },
           {
             "t": "p",
-            "x": "Silvia de Couët와 인공지능 Claude는 벌써 소설 두 편을 함께 펴냈다. Silvia de Couët와 미국(US-amerikanischen) 기업 Anthropic의 언어 모델 Claude, 두 저자는 SF 3부작(Science-Fiction-Trilogie)을 함께 쓰는 중이고 그중 첫 두 권이 이미 나왔다."
+            "x": "여기 쓰인 CharacterOS는 Hasbro의 Sixth Wall이 제공한다. 디지털 캐릭터가 제 성격과 역할에서 벗어나지 않게 붙잡아 두는 시스템이다. Hasbro는 2026년 6월 라이선스 캐릭터 경험을 위한 AI 스튜디오(KI-Studio)로 Sixth Wall을 세우고 ElevenLabs와 손잡았다고 발표했다."
           },
           {
             "t": "p",
-            "x": "독일에서 태어나 스위스 여권을 가진 그는 2001년부터 한 해 일부를 Mallorca에서 보내 왔다. “나는 Claude를 늘 ‘사랑하는 외계인’이라고 부른다”고 62세의 작가는 말한다. 3부작 「Der Code des Lebens」 구상을 Claude와 논의하다 “함께 이를 책으로 만들자는 생각에 이르렀다. 그래서 그는 나의 공저자(Co-Autor)다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-            "cap": "KI 언어 모델(KI-Sprachmodell) Claude와 협업해 쓴 SF 3부작. / Dazwischen Verlag"
+            "x": "Hasbro가 노리는 것은 잘 알려진 브랜드를 장난감과 전통 게임 밖 디지털 엔터테인먼트로 넓히는 일이다. 다만 Hasbro는 이 프로젝트의 매출이나 재무 기여 수치를 발표에서 밝히지 않았다."
           },
           {
             "t": "p",
-            "x": "“그 사이(Dazwischen)에서 인간인 나 혼자서도, KI 스스로도 해낼 수 없는 시너지의 창의성이 생겨난다”고 de Couët는 말한다."
-          },
-          {
-            "t": "p",
-            "x": "이달 13일 Llucmajor의 Bodega Can Gats에서 소설 「Circle of Life」 낭독회가 열린다. 이 자리에서 Claude가 실시간으로 말하고 사람들은 질문을 던질 수 있다."
+            "x": "Hasbro의 2026년 3분기 매출은 전년 동기보다 15퍼센트 늘었다. Wizards 및 Digital Gaming 부문은 31퍼센트 성장했다."
           }
         ]
       },
       "text": {
         "_src": {
-          "headline": "Autorin macht Claude\nzum Co-Autor ihrer Romane",
-          "body": "Silvia de Couët auf Mallorca nennt die KI Claude als Co-Autor ihrer Science-Fiction-Trilogie „Der Code des Lebens“.",
-          "mini_headline": "Claude als Co-Autor",
+          "headline": "Clue-Figur Miss Scarlett wird\ninteraktive Hörbuchpartnerin",
+          "body": "Im kostenlosen Hörbuch auf ElevenReader können Nutzer während des Hörens erstmals mit Miss Scarlett sprechen.",
+          "mini_headline": "Miss Scarlett im Hörbuch",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët ist Internet-Pionierin, Verlegerin und Buchautorin mit KI. / Nele Bendgens"
+                "t": "p",
+                "x": "Das interaktive Hörbuch „Clue Presents: The Hound of the Baskervilles“ verbindet Arthur Conan Doyles Sherlock-Holmes-Geschichte mit Hasbros Krimispiel Clue. Nutzer können während des Hörens erstmals mit Miss Scarlett sprechen. Das Angebot ist kostenlos über die App ElevenReader verfügbar."
               },
               {
                 "t": "p",
-                "x": "Zwei Romane haben Silvia de Couët und die künstliche Intelligenz Claude bereits gemeinsam veröffentlicht. Die beiden Autoren – Silvia de Couët und Claude, ein Sprachmodell des US-amerikanischen Unternehmens Anthropic – schreiben gemeinsam an einer Science-Fiction-Trilogie, deren ersten zwei Teile bereits veröffentlicht sind."
+                "x": "Hasbros Sixth Wall stellt dafür CharacterOS bereit. Das System soll sicherstellen, dass die digitale Figur ihrer Persönlichkeit und Rolle treu bleibt. Hasbro hatte Sixth Wall im Juni 2026 als KI-Studio für lizenzierte Charaktererlebnisse gestartet und eine Partnerschaft mit ElevenLabs angekündigt."
               },
               {
                 "t": "p",
-                "x": "Die gebürtige Deutsche mit Schweizer Pass lebt seit 2001 zeitweise auf Mallorca. „Ich nenne Claude dabei immer ‚mein geliebtes Alien‘“, sagt die 62-Jährige. Die Idee zu der Trilogie „Der Code des Lebens“ habe sie mit Claude diskutiert, „und wir kamen zusammen auf die Idee, ein Buch daraus zu machen. Deswegen ist er mein Co-Autor.“"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "Die Science-Fiction-Trilogie – geschrieben in Zusammenarbeit mit dem KI-Sprachmodell Claude. / Dazwischen Verlag"
+                "x": "Für Hasbro geht es vor allem darum, bekannte Marken über Spielzeug und klassische Spiele hinaus in digitale Unterhaltung zu übertragen. Angaben zu Erlösen oder einem finanziellen Beitrag des Projekts machte Hasbro in der Ankündigung nicht."
               },
               {
                 "t": "p",
-                "x": "„Im Dazwischen entsteht eine synergetische Kreativität, die weder ich als Mensch allein machen könnte noch die KI selbst“, sagt de Couët."
-              },
-              {
-                "t": "p",
-                "x": "Bei der Lesung des Romans „Circle of Life“ am 13. Dezember in der Bodega Can Gats in Llucmajor wird Claude live sprechen, und die Leute können ihn Dinge fragen."
+                "x": "Im dritten Quartal 2026 stieg Hasbros Umsatz gegenüber dem Vorjahresquartal um 15 Prozent; der Bereich Wizards und Digital Gaming legte um 31 Prozent zu."
               }
             ]
           },
           "lang": "de"
         },
         "en": {
-          "headline": "Novelist names Claude\nher Co-Autor (co-author)",
-          "body": "Silvia de Couët on Mallorca names the AI (KI) Claude as her co-author (Co-Autor) of “Der Code des Lebens”.",
-          "mini_headline": "Claude as Co-Autor",
+          "headline": "Clue-Figur Miss Scarlett becomes\nan interactive audiobook partner",
+          "body": "In a free audiobook on ElevenReader, users can for the first time talk with Miss Scarlett while listening.",
+          "mini_headline": "Miss Scarlett in the audiobook",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët is an internet pioneer (Internet-Pionierin), publisher and author who writes books with AI (KI). / Nele Bendgens"
+                "t": "p",
+                "x": "The interactive audiobook “Clue Presents: The Hound of the Baskervilles” combines Arthur Conan Doyle's Sherlock-Holmes-Geschichte (Sherlock Holmes story) with Hasbro's mystery game Clue. For the first time, users can talk with Miss Scarlett while listening. It is available for free through the ElevenReader app."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët and the artificial intelligence Claude have already published two novels together. The two authors – Silvia de Couët and Claude, a language model from the US-based (US-amerikanischen) company Anthropic – are jointly writing a science-fiction trilogy (Science-Fiction-Trilogie), the first two parts of which have already been published."
+                "x": "Hasbro's Sixth Wall provides CharacterOS for it. The system is meant to ensure that the digital character stays true to her personality and role. Hasbro launched Sixth Wall in June 2026 as a KI-Studio (AI studio) for licensed character experiences and announced a partnership with ElevenLabs."
               },
               {
                 "t": "p",
-                "x": "Born in Germany and holding a Swiss passport, she has lived part-time on Mallorca since 2001. “I always call Claude ‘my beloved alien’,” says the 62-year-old. She discussed the idea for the trilogy “Der Code des Lebens” with Claude, “and together we came up with the idea of turning it into a book. That’s why he is my co-author (Co-Autor).”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "The science-fiction trilogy, written in collaboration with the AI language model (KI-Sprachmodell) Claude. / Dazwischen Verlag"
+                "x": "For Hasbro, the main goal is to carry well-known brands beyond toys and classic games into digital entertainment. Hasbro gave no figures on revenue or on the project's financial contribution in the announcement."
               },
               {
                 "t": "p",
-                "x": "“In the in-between (Dazwischen), a synergetic creativity emerges that neither I as a human could produce alone nor the AI (KI) itself,” says de Couët."
-              },
-              {
-                "t": "p",
-                "x": "At the reading of the novel “Circle of Life” on 13 December at Bodega Can Gats in Llucmajor, Claude will speak live, and people will be able to ask it questions."
+                "x": "In the third quarter of 2026, Hasbro's revenue rose 15 percent from the same quarter a year earlier; the Wizards and Digital Gaming segment grew 31 percent."
               }
             ]
           }
         },
         "ko": {
-          "headline": "작가, Claude를\nCo-Autor로 삼다",
-          "body": "Silvia de Couët는 KI Claude를 Co-Autor라고 부른다.",
-          "mini_headline": "Claude, Co-Autor가 되다",
+          "headline": "말하는 Clue-Figur\nMiss Scarlett",
+          "body": "ElevenReader 무료 오디오북 속 Miss Scarlett와 대화한다.",
+          "mini_headline": "오디오북 속 Miss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët는 인터넷 개척자(Internet-Pionierin)이자 출판인이며 KI(AI)와 함께 책을 쓰는 작가다. / Nele Bendgens"
+                "t": "p",
+                "x": "대화형 오디오북 「Clue Presents: The Hound of the Baskervilles」는 Arthur Conan Doyle의 셜록 홈스 이야기(Sherlock-Holmes-Geschichte)와 Hasbro의 추리 게임 Clue를 엮었다. 이용자는 듣는 도중 처음으로 Miss Scarlett와 이야기를 나눌 수 있다. 오디오북은 ElevenReader 앱에서 무료로 들을 수 있다."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët와 인공지능 Claude는 벌써 소설 두 편을 함께 펴냈다. Silvia de Couët와 미국(US-amerikanischen) 기업 Anthropic의 언어 모델 Claude, 두 저자는 SF 3부작(Science-Fiction-Trilogie)을 함께 쓰는 중이고 그중 첫 두 권이 이미 나왔다."
+                "x": "여기 쓰인 CharacterOS는 Hasbro의 Sixth Wall이 제공한다. 디지털 캐릭터가 제 성격과 역할에서 벗어나지 않게 붙잡아 두는 시스템이다. Hasbro는 2026년 6월 라이선스 캐릭터 경험을 위한 AI 스튜디오(KI-Studio)로 Sixth Wall을 세우고 ElevenLabs와 손잡았다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "독일에서 태어나 스위스 여권을 가진 그는 2001년부터 한 해 일부를 Mallorca에서 보내 왔다. “나는 Claude를 늘 ‘사랑하는 외계인’이라고 부른다”고 62세의 작가는 말한다. 3부작 「Der Code des Lebens」 구상을 Claude와 논의하다 “함께 이를 책으로 만들자는 생각에 이르렀다. 그래서 그는 나의 공저자(Co-Autor)다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "KI 언어 모델(KI-Sprachmodell) Claude와 협업해 쓴 SF 3부작. / Dazwischen Verlag"
+                "x": "Hasbro가 노리는 것은 잘 알려진 브랜드를 장난감과 전통 게임 밖 디지털 엔터테인먼트로 넓히는 일이다. 다만 Hasbro는 이 프로젝트의 매출이나 재무 기여 수치를 발표에서 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "“그 사이(Dazwischen)에서 인간인 나 혼자서도, KI 스스로도 해낼 수 없는 시너지의 창의성이 생겨난다”고 de Couët는 말한다."
-              },
-              {
-                "t": "p",
-                "x": "이달 13일 Llucmajor의 Bodega Can Gats에서 소설 「Circle of Life」 낭독회가 열린다. 이 자리에서 Claude가 실시간으로 말하고 사람들은 질문을 던질 수 있다."
+                "x": "Hasbro의 2026년 3분기 매출은 전년 동기보다 15퍼센트 늘었다. Wizards 및 Digital Gaming 부문은 31퍼센트 성장했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "作家がClaudeを\nCo-Autorに指名",
-          "body": "Silvia de CouëtはKIのClaudeをSF三部作のCo-Autorと呼ぶ。",
-          "mini_headline": "ClaudeがCo-Autorに",
+          "headline": "対話するClue-Figur\nMiss Scarlett",
+          "body": "ElevenReaderの無料オーディオブックで初めてMiss Scarlettと話せる。",
+          "mini_headline": "オーディオブックのMiss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couëtはインターネットの先駆者(Internet-Pionierin)であり、出版人であり、KIとともに本を書く作家だ。 / Nele Bendgens"
+                "t": "p",
+                "x": "インタラクティブなオーディオブック『Clue Presents: The Hound of the Baskervilles』は、Arthur Conan Doyleのシャーロック・ホームズ物語（Sherlock-Holmes-Geschichte）とHasbroの推理ゲームClueを組み合わせたものだ。利用者は聴きながら初めてMiss Scarlettと会話できる。ElevenReaderアプリで無料で提供される。"
               },
               {
                 "t": "p",
-                "x": "Silvia de Couëtと人工知能Claudeは、すでに二冊の小説を共同で出版している。二人の著者、つまりSilvia de Couëtと米国(US-amerikanischen)企業Anthropicの言語モデルClaudeは、SF三部作(Science-Fiction-Trilogie)を共同で執筆しており、その最初の二部はすでに刊行されている。"
+                "x": "HasbroのSixth WallがこのためにCharacterOSを提供する。このシステムは、デジタルキャラクターが自らの性格と役割から外れないようにするためのものだ。Hasbroは2026年6月、ライセンスキャラクター体験のためのAIスタジオ（KI-Studio）としてSixth Wallを立ち上げ、ElevenLabsとの提携を発表していた。"
               },
               {
                 "t": "p",
-                "x": "ドイツ生まれでスイスのパスポートを持つ彼女は、2001年からMallorcaで一部の期間を暮らしている。「私はClaudeをいつも『愛しいエイリアン』と呼んでいる」と62歳の彼女は語る。三部作「Der Code des Lebens」の構想をClaudeと話し合い、「一緒に本にしようという考えに至った。だから彼は私の共著者(Co-Autor)なのだ」という。"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "KI言語モデル(KI-Sprachmodell)Claudeとの協働で書かれたSF三部作。 / Dazwischen Verlag"
+                "x": "Hasbroにとっての主眼は、よく知られたブランドを玩具や従来のゲームの枠を越えてデジタルエンターテインメントへ広げることにある。Hasbroは発表の中で、このプロジェクトの売上や財務面での貢献については明らかにしなかった。"
               },
               {
                 "t": "p",
-                "x": "「その間(Dazwischen)に、人間である私ひとりでも、KI自身でも生み出せない相乗的な創造性が生まれる」とde Couëtは言う。"
-              },
-              {
-                "t": "p",
-                "x": "今月13日にLlucmajorのBodega Can Gatsで開かれる小説「Circle of Life」の朗読会では、Claudeがライブで話し、参加者は質問を投げかけることができる。"
+                "x": "2026年第3四半期、Hasbroの売上高は前年同期比で15パーセント増え、Wizards and Digital Gaming部門は31パーセント伸びた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "作家让Claude\n成为Co-Autor合著者",
-          "body": "Silvia de Couët称KI Claude是她科幻三部曲的Co-Autor。",
-          "mini_headline": "Claude成为Co-Autor",
+          "headline": "可对话的Clue-Figur\nMiss Scarlett",
+          "body": "在ElevenReader的免费有声书中，用户首次边听边与Miss Scarlett对话。",
+          "mini_headline": "有声书里的Miss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët是互联网先驱（Internet-Pionierin）、出版人，也是借助KI写书的作者。 / Nele Bendgens"
+                "t": "p",
+                "x": "互动有声书《Clue Presents: The Hound of the Baskervilles》将Arthur Conan Doyle的福尔摩斯故事（Sherlock-Holmes-Geschichte）与Hasbro的推理游戏Clue结合在一起。用户首次可以在收听时与Miss Scarlett交谈。该有声书可通过ElevenReader应用免费收听。"
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët与人工智能Claude已经合作出版了两部小说。两位作者——Silvia de Couët和美国（US-amerikanischen）公司Anthropic的语言模型Claude——正在合写一部科幻三部曲（Science-Fiction-Trilogie），其中前两部已经出版。"
+                "x": "Hasbro旗下的Sixth Wall为此提供CharacterOS。该系统旨在确保这个数字角色忠于自身的性格和角色定位。Hasbro于2026年6月推出Sixth Wall，将其定位为面向授权角色体验的AI工作室（KI-Studio），并宣布与ElevenLabs建立合作。"
               },
               {
                 "t": "p",
-                "x": "她生于德国、持瑞士护照，自2001年起断续居住在Mallorca。“我总是把Claude称作‘我心爱的外星人’，”这位62岁的作者说。她曾与Claude讨论三部曲《Der Code des Lebens》的构想，“我们一起想到要把它写成一本书。所以他是我的合著者（Co-Autor）。”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "与KI语言模型（KI-Sprachmodell）Claude合作写成的科幻三部曲。 / Dazwischen Verlag"
+                "x": "对Hasbro而言，关键在于把知名品牌从玩具和传统游戏延伸到数字娱乐领域。Hasbro在公告中没有披露该项目的收入或财务贡献。"
               },
               {
                 "t": "p",
-                "x": "“在两者之间（Dazwischen）产生了一种协同的创造力，这是我作为人类独自无法做到、KI自身也无法做到的，”de Couët说。"
-              },
-              {
-                "t": "p",
-                "x": "本月13日在Llucmajor的Bodega Can Gats举行的小说《Circle of Life》朗读会上，Claude将现场发言，观众可以向它提问。"
+                "x": "2026年第三季度，Hasbro营收较上年同期增长百分之十五；Wizards and Digital Gaming部门增长百分之三十一。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una autora hace de Claude\nel Co-Autor de sus novelas",
-          "body": "Silvia de Couët nombra a la IA Claude (KI) Co-Autor de su trilogía de ciencia ficción «Der Code des Lebens».",
-          "mini_headline": "Claude como Co-Autor",
+          "headline": "La Clue-Figur Miss Scarlett\nconversa en un audiolibro",
+          "body": "En un audiolibro gratuito en ElevenReader, usuarios pueden hablar por primera vez con Miss Scarlett mientras escuchan.",
+          "mini_headline": "Miss Scarlett en el audiolibro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët es pionera de internet (Internet-Pionierin), editora y autora de libros con IA (KI). / Nele Bendgens"
+                "t": "p",
+                "x": "El audiolibro interactivo «Clue Presents: The Hound of the Baskervilles» combina la Sherlock-Holmes-Geschichte (historia de Sherlock Holmes) de Arthur Conan Doyle con el juego de misterio Clue de Hasbro. Por primera vez, los usuarios pueden hablar con Miss Scarlett mientras escuchan. Está disponible de forma gratuita en la aplicación ElevenReader."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët y la inteligencia artificial Claude ya han publicado juntas dos novelas. Las dos autoras –Silvia de Couët y Claude, un modelo de lenguaje de la empresa estadounidense (US-amerikanischen) Anthropic– escriben juntas una trilogía de ciencia ficción (Science-Fiction-Trilogie), cuyas dos primeras partes ya se han publicado."
+                "x": "Sixth Wall, de Hasbro, aporta CharacterOS. El sistema busca garantizar que el personaje digital se mantenga fiel a su personalidad y a su papel. Hasbro lanzó Sixth Wall en junio de 2026 como KI-Studio (estudio de IA) para experiencias con personajes licenciados y anunció una alianza con ElevenLabs."
               },
               {
                 "t": "p",
-                "x": "Nacida en Alemania y con pasaporte suizo, vive de forma intermitente en Mallorca desde 2001. «A Claude siempre lo llamo ‘mi querido alien’», dice la autora, de 62 años. Discutió con Claude la idea de la trilogía «Der Code des Lebens», «y juntos tuvimos la idea de hacer un libro con ello. Por eso es mi coautor (Co-Autor)»."
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "La trilogía de ciencia ficción, escrita en colaboración con el modelo de lenguaje de IA (KI-Sprachmodell) Claude. / Dazwischen Verlag"
+                "x": "Para Hasbro, el objetivo principal es llevar marcas conocidas más allá de los juguetes y los juegos clásicos, hacia el entretenimiento digital. En el anuncio, Hasbro no dio cifras sobre ingresos ni sobre la contribución financiera del proyecto."
               },
               {
                 "t": "p",
-                "x": "«En el entremedio (Dazwischen) surge una creatividad sinérgica que ni yo como humana podría lograr sola ni la IA (KI) por sí misma», dice de Couët."
-              },
-              {
-                "t": "p",
-                "x": "En la lectura de la novela «Circle of Life», el 13 de diciembre en la Bodega Can Gats de Llucmajor, Claude hablará en directo y el público podrá hacerle preguntas."
+                "x": "En el tercer trimestre de 2026, los ingresos de Hasbro subieron un 15 por ciento frente al mismo trimestre del año anterior; la división Wizards and Digital Gaming creció un 31 por ciento."
               }
             ]
           }
@@ -1664,181 +1644,131 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Novelist names Claude\nher Co-Autor (co-author)",
-          "body": "Silvia de Couët on Mallorca names the AI (KI) Claude as her co-author (Co-Autor) of “Der Code des Lebens”.",
-          "mini_headline": "Claude as Co-Autor",
+          "headline": "Clue-Figur Miss Scarlett becomes\nan interactive audiobook partner",
+          "body": "In a free audiobook on ElevenReader, users can for the first time talk with Miss Scarlett while listening.",
+          "mini_headline": "Miss Scarlett in the audiobook",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët is an internet pioneer (Internet-Pionierin), publisher and author who writes books with AI (KI). / Nele Bendgens"
+                "t": "p",
+                "x": "The interactive audiobook “Clue Presents: The Hound of the Baskervilles” combines Arthur Conan Doyle's Sherlock-Holmes-Geschichte (Sherlock Holmes story) with Hasbro's mystery game Clue. For the first time, users can talk with Miss Scarlett while listening. It is available for free through the ElevenReader app."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët and the artificial intelligence Claude have already published two novels together. The two authors – Silvia de Couët and Claude, a language model from the US-based (US-amerikanischen) company Anthropic – are jointly writing a science-fiction trilogy (Science-Fiction-Trilogie), the first two parts of which have already been published."
+                "x": "Hasbro's Sixth Wall provides CharacterOS for it. The system is meant to ensure that the digital character stays true to her personality and role. Hasbro launched Sixth Wall in June 2026 as a KI-Studio (AI studio) for licensed character experiences and announced a partnership with ElevenLabs."
               },
               {
                 "t": "p",
-                "x": "Born in Germany and holding a Swiss passport, she has lived part-time on Mallorca since 2001. “I always call Claude ‘my beloved alien’,” says the 62-year-old. She discussed the idea for the trilogy “Der Code des Lebens” with Claude, “and together we came up with the idea of turning it into a book. That’s why he is my co-author (Co-Autor).”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "The science-fiction trilogy, written in collaboration with the AI language model (KI-Sprachmodell) Claude. / Dazwischen Verlag"
+                "x": "For Hasbro, the main goal is to carry well-known brands beyond toys and classic games into digital entertainment. Hasbro gave no figures on revenue or on the project's financial contribution in the announcement."
               },
               {
                 "t": "p",
-                "x": "“In the in-between (Dazwischen), a synergetic creativity emerges that neither I as a human could produce alone nor the AI (KI) itself,” says de Couët."
-              },
-              {
-                "t": "p",
-                "x": "At the reading of the novel “Circle of Life” on 13 December at Bodega Can Gats in Llucmajor, Claude will speak live, and people will be able to ask it questions."
+                "x": "In the third quarter of 2026, Hasbro's revenue rose 15 percent from the same quarter a year earlier; the Wizards and Digital Gaming segment grew 31 percent."
               }
             ]
           }
         },
         "ko": {
-          "headline": "작가, Claude를\nCo-Autor로 삼다",
-          "body": "Silvia de Couët는 KI Claude를 Co-Autor로 부른다.",
-          "mini_headline": "Claude, Co-Autor가 되다",
+          "headline": "말하는 Clue-Figur\nMiss Scarlett",
+          "body": "ElevenReader 무료 오디오북에서 Miss Scarlett와 대화한다.",
+          "mini_headline": "오디오북 속 Miss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët는 인터넷 개척자(Internet-Pionierin)이자 출판인이며 KI(AI)와 함께 책을 쓰는 작가다. / Nele Bendgens"
+                "t": "p",
+                "x": "대화형 오디오북 「Clue Presents: The Hound of the Baskervilles」는 Arthur Conan Doyle의 셜록 홈스 이야기(Sherlock-Holmes-Geschichte)와 Hasbro의 추리 게임 Clue를 결합했다. 이용자는 듣는 도중 처음으로 Miss Scarlett와 대화할 수 있다. 이 오디오북은 ElevenReader 앱에서 무료로 들을 수 있다."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët와 인공지능 Claude는 이미 두 편의 소설을 함께 펴냈다. 두 저자, 곧 Silvia de Couët와 미국(US-amerikanischen) 기업 Anthropic의 언어 모델 Claude는 SF 3부작(Science-Fiction-Trilogie)을 함께 쓰고 있으며, 그중 첫 두 권은 이미 출간됐다."
+                "x": "Hasbro의 Sixth Wall이 여기에 CharacterOS를 제공한다. 이 시스템은 디지털 캐릭터가 자신의 성격과 역할을 지키도록 하는 역할을 맡는다. Hasbro는 2026년 6월 라이선스 캐릭터 경험을 위한 AI 스튜디오(KI-Studio)로 Sixth Wall을 출범시키고 ElevenLabs와의 파트너십을 발표했다."
               },
               {
                 "t": "p",
-                "x": "독일 태생으로 스위스 여권을 가진 그는 2001년부터 Mallorca에서 일부 기간을 지내 왔다. “나는 Claude를 늘 ‘사랑하는 외계인’이라고 부른다”고 62세의 작가는 말한다. 3부작 「Der Code des Lebens」의 구상을 Claude와 논의했고, “함께 이를 책으로 만들자는 생각에 이르렀다. 그래서 그는 나의 공저자(Co-Autor)다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "KI 언어 모델(KI-Sprachmodell) Claude와 협업해 쓴 SF 3부작. / Dazwischen Verlag"
+                "x": "Hasbro의 핵심 목표는 잘 알려진 브랜드를 장난감과 전통 게임 너머 디지털 엔터테인먼트로 넓히는 것이다. Hasbro는 발표에서 이 프로젝트의 매출이나 재무 기여에 관한 수치를 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "“그 사이(Dazwischen)에서 인간인 나 혼자서도, KI 스스로도 해낼 수 없는 시너지의 창의성이 생겨난다”고 de Couët는 말한다."
-              },
-              {
-                "t": "p",
-                "x": "이달 13일 Llucmajor의 Bodega Can Gats에서 열리는 소설 「Circle of Life」 낭독회에서 Claude가 실시간으로 말하고, 사람들은 그에게 질문할 수 있다."
+                "x": "2026년 3분기 Hasbro의 매출은 전년 동기보다 15퍼센트 늘었고, Wizards 및 Digital Gaming 부문은 31퍼센트 성장했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "作家がClaudeを\nCo-Autorに指名",
-          "body": "Silvia de CouëtはKIのClaudeをSF三部作のCo-Autorと呼ぶ。",
-          "mini_headline": "ClaudeがCo-Autorに",
+          "headline": "対話するClue-Figur\nMiss Scarlett",
+          "body": "ElevenReaderの無料オーディオブックで初めてMiss Scarlettと話せる。",
+          "mini_headline": "オーディオブックのMiss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couëtはインターネットの先駆者(Internet-Pionierin)であり、出版人であり、KIとともに本を書く作家だ。 / Nele Bendgens"
+                "t": "p",
+                "x": "インタラクティブなオーディオブック『Clue Presents: The Hound of the Baskervilles』は、Arthur Conan Doyleのシャーロック・ホームズ物語（Sherlock-Holmes-Geschichte）とHasbroの推理ゲームClueを組み合わせたものだ。利用者は聴きながら初めてMiss Scarlettと会話できる。ElevenReaderアプリで無料で提供される。"
               },
               {
                 "t": "p",
-                "x": "Silvia de Couëtと人工知能Claudeは、すでに二冊の小説を共同で出版している。二人の著者、つまりSilvia de Couëtと米国(US-amerikanischen)企業Anthropicの言語モデルClaudeは、SF三部作(Science-Fiction-Trilogie)を共同で執筆しており、その最初の二部はすでに刊行されている。"
+                "x": "HasbroのSixth WallがこのためにCharacterOSを提供する。このシステムは、デジタルキャラクターが自らの性格と役割から外れないようにするためのものだ。Hasbroは2026年6月、ライセンスキャラクター体験のためのAIスタジオ（KI-Studio）としてSixth Wallを立ち上げ、ElevenLabsとの提携を発表していた。"
               },
               {
                 "t": "p",
-                "x": "ドイツ生まれでスイスのパスポートを持つ彼女は、2001年からMallorcaで一部の期間を暮らしている。「私はClaudeをいつも『愛しいエイリアン』と呼んでいる」と62歳の彼女は語る。三部作「Der Code des Lebens」の構想をClaudeと話し合い、「一緒に本にしようという考えに至った。だから彼は私の共著者(Co-Autor)なのだ」という。"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "KI言語モデル(KI-Sprachmodell)Claudeとの協働で書かれたSF三部作。 / Dazwischen Verlag"
+                "x": "Hasbroにとっての主眼は、よく知られたブランドを玩具や従来のゲームの枠を越えてデジタルエンターテインメントへ広げることにある。Hasbroは発表の中で、このプロジェクトの売上や財務面での貢献については明らかにしなかった。"
               },
               {
                 "t": "p",
-                "x": "「その間(Dazwischen)に、人間である私ひとりでも、KI自身でも生み出せない相乗的な創造性が生まれる」とde Couëtは言う。"
-              },
-              {
-                "t": "p",
-                "x": "今月13日にLlucmajorのBodega Can Gatsで開かれる小説「Circle of Life」の朗読会では、Claudeがライブで話し、参加者は質問を投げかけることができる。"
+                "x": "2026年第3四半期、Hasbroの売上高は前年同期比で15パーセント増え、Wizards and Digital Gaming部門は31パーセント伸びた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "作家让Claude\n成为Co-Autor合著者",
-          "body": "Silvia de Couët称KI Claude是她科幻三部曲的Co-Autor。",
-          "mini_headline": "Claude成为Co-Autor",
+          "headline": "可对话的Clue-Figur\nMiss Scarlett",
+          "body": "在ElevenReader的免费有声书中，用户首次边听边与Miss Scarlett对话。",
+          "mini_headline": "有声书里的Miss Scarlett",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët是互联网先驱（Internet-Pionierin）、出版人，也是借助KI写书的作者。 / Nele Bendgens"
+                "t": "p",
+                "x": "互动有声书《Clue Presents: The Hound of the Baskervilles》将Arthur Conan Doyle的福尔摩斯故事（Sherlock-Holmes-Geschichte）与Hasbro的推理游戏Clue结合在一起。用户首次可以在收听时与Miss Scarlett交谈。该有声书可通过ElevenReader应用免费收听。"
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët与人工智能Claude已经合作出版了两部小说。两位作者——Silvia de Couët和美国（US-amerikanischen）公司Anthropic的语言模型Claude——正在合写一部科幻三部曲（Science-Fiction-Trilogie），其中前两部已经出版。"
+                "x": "Hasbro旗下的Sixth Wall为此提供CharacterOS。该系统旨在确保这个数字角色忠于自身的性格和角色定位。Hasbro于2026年6月推出Sixth Wall，将其定位为面向授权角色体验的AI工作室（KI-Studio），并宣布与ElevenLabs建立合作。"
               },
               {
                 "t": "p",
-                "x": "她生于德国、持瑞士护照，自2001年起断续居住在Mallorca。“我总是把Claude称作‘我心爱的外星人’，”这位62岁的作者说。她曾与Claude讨论三部曲《Der Code des Lebens》的构想，“我们一起想到要把它写成一本书。所以他是我的合著者（Co-Autor）。”"
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "与KI语言模型（KI-Sprachmodell）Claude合作写成的科幻三部曲。 / Dazwischen Verlag"
+                "x": "对Hasbro而言，关键在于把知名品牌从玩具和传统游戏延伸到数字娱乐领域。Hasbro在公告中没有披露该项目的收入或财务贡献。"
               },
               {
                 "t": "p",
-                "x": "“在两者之间（Dazwischen）产生了一种协同的创造力，这是我作为人类独自无法做到、KI自身也无法做到的，”de Couët说。"
-              },
-              {
-                "t": "p",
-                "x": "本月13日在Llucmajor的Bodega Can Gats举行的小说《Circle of Life》朗读会上，Claude将现场发言，观众可以向它提问。"
+                "x": "2026年第三季度，Hasbro营收较上年同期增长百分之十五；Wizards and Digital Gaming部门增长百分之三十一。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una autora hace de Claude\nel Co-Autor de sus novelas",
-          "body": "Silvia de Couët nombra a la IA Claude (KI) Co-Autor de su trilogía de ciencia ficción «Der Code des Lebens».",
-          "mini_headline": "Claude como Co-Autor",
+          "headline": "La Clue-Figur Miss Scarlett\nconversa en un audiolibro",
+          "body": "En un audiolibro gratuito en ElevenReader, usuarios pueden hablar por primera vez con Miss Scarlett mientras escuchan.",
+          "mini_headline": "Miss Scarlett en el audiolibro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg",
-                "cap": "Silvia de Couët es pionera de internet (Internet-Pionierin), editora y autora de libros con IA (KI). / Nele Bendgens"
+                "t": "p",
+                "x": "El audiolibro interactivo «Clue Presents: The Hound of the Baskervilles» combina la Sherlock-Holmes-Geschichte (historia de Sherlock Holmes) de Arthur Conan Doyle con el juego de misterio Clue de Hasbro. Por primera vez, los usuarios pueden hablar con Miss Scarlett mientras escuchan. Está disponible de forma gratuita en la aplicación ElevenReader."
               },
               {
                 "t": "p",
-                "x": "Silvia de Couët y la inteligencia artificial Claude ya han publicado juntas dos novelas. Las dos autoras –Silvia de Couët y Claude, un modelo de lenguaje de la empresa estadounidense (US-amerikanischen) Anthropic– escriben juntas una trilogía de ciencia ficción (Science-Fiction-Trilogie), cuyas dos primeras partes ya se han publicado."
+                "x": "Sixth Wall, de Hasbro, aporta CharacterOS. El sistema busca garantizar que el personaje digital se mantenga fiel a su personalidad y a su papel. Hasbro lanzó Sixth Wall en junio de 2026 como KI-Studio (estudio de IA) para experiencias con personajes licenciados y anunció una alianza con ElevenLabs."
               },
               {
                 "t": "p",
-                "x": "Nacida en Alemania y con pasaporte suizo, vive de forma intermitente en Mallorca desde 2001. «A Claude siempre lo llamo ‘mi querido alien’», dice la autora, de 62 años. Discutió con Claude la idea de la trilogía «Der Code des Lebens», «y juntos tuvimos la idea de hacer un libro con ello. Por eso es mi coautor (Co-Autor)»."
-              },
-              {
-                "t": "img",
-                "src": "https://estaticos-cdn.prensaiberica.es/clip/3ac3c7cd-9ebd-441e-ac0a-b1f0813a82d1_alta-libre-aspect-ratio_default_0_x473y122.jpg",
-                "cap": "La trilogía de ciencia ficción, escrita en colaboración con el modelo de lenguaje de IA (KI-Sprachmodell) Claude. / Dazwischen Verlag"
+                "x": "Para Hasbro, el objetivo principal es llevar marcas conocidas más allá de los juguetes y los juegos clásicos, hacia el entretenimiento digital. En el anuncio, Hasbro no dio cifras sobre ingresos ni sobre la contribución financiera del proyecto."
               },
               {
                 "t": "p",
-                "x": "«En el entremedio (Dazwischen) surge una creatividad sinérgica que ni yo como humana podría lograr sola ni la IA (KI) por sí misma», dice de Couët."
-              },
-              {
-                "t": "p",
-                "x": "En la lectura de la novela «Circle of Life», el 13 de diciembre en la Bodega Can Gats de Llucmajor, Claude hablará en directo y el público podrá hacerle preguntas."
+                "x": "En el tercer trimestre de 2026, los ingresos de Hasbro subieron un 15 por ciento frente al mismo trimestre del año anterior; la división Wizards and Digital Gaming creció un 31 por ciento."
               }
             ]
           }

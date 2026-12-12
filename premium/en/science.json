@@ -14700,6 +14700,140 @@
           "cap": "AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot."
         }
       ]
+    },
+    "science/science-kaist-ai-comments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+          "cap": "Credit: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "Researchers at KAIST, UC Berkeley, Sungkyunkwan University and the National Security Research Institute showed 1,000 U.S. adults news articles with comments written by humans, by AI working independently, or by coordinated AI agents with assigned roles."
+        },
+        {
+          "t": "p",
+          "x": "About one-third of the readers who saw AI-written comments shifted their opinions toward the comments' view, compared with about 25% for human comments. Coordinated comments were more persuasive only among readers who initially disagreed with the article, and they reduced opinion diversity by about 12%."
+        },
+        {
+          "t": "p",
+          "x": "Half of participants saw a \"Likely AI-generated\" badge. The labels lowered trust in the labeled comments, but the badges did not change how much opinions moved: the rate was about 33% with and without labels. Generating 20 comments cost about $0.15 in API fees."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/warning-labels-did-lit.jpg",
+          "cap": "The research team: Prof. Yongdae Kim (KAIST), Dr. Wooyoung Go (KAIST), Dr. Yujin Potter (UC Berkeley) and Prof. Hyoungshick Kim (Sungkyunkwan University). Credit: KAIST"
+        },
+        {
+          "t": "p",
+          "x": "The researchers say platforms need tools to detect and prevent coordinated campaigns, not just labels on individual comments. The paper, \"Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections,\" was presented at EMNLP 2026 in Budapest."
+        }
+      ]
+    },
+    "science/tooluniverse-nature-methods": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+          "cap": "Fig. 1: ToolUniverse platform."
+        },
+        {
+          "t": "p",
+          "x": "AI scientists are AI agents powered by conversational large language models that carry out complex analyses by calling scientific tools, querying datasets, and interacting with experimental systems, other agents and researchers. Despite rapid progress, most are bespoke and difficult to reuse because they lack standardized interfaces for tools and data."
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse defines a standard for AI–tool interaction that each tool implements. Its catalog represents 454 upstream API or service entries and 167 distinct software packages as of July 2026. Each tool specifies its intended use in natural language, a typed input/output schema, and a back-end-agnostic invocation format, so the same call can execute a Python library, machine learning model, dataset endpoint or laboratory instrument. Tools are accessible through over 130 scientific skills."
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse is open source under Apache License 2.0, installable with pip install tooluniverse, and offers a Model Context Protocol (MCP) connector at aiscientist.tools/mcp."
+        }
+      ]
+    },
+    "science/science-quanta-math-avalanche": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Lede-scaled.webp"
+        },
+        {
+          "t": "p",
+          "x": "The pace of AI-generated discovery is so rapid that OpenAI and Anthropic frequently and quietly update online code repositories with new proofs. The start of December has reflected this tumultuous state of affairs."
+        },
+        {
+          "t": "p",
+          "x": "On December 2, Anthropic found a counterexample that settled the invariant subspace problem. Terence Tao of UCLA called it \"surprisingly elementary; I'm still digging through the proof to fully understand it.\""
+        },
+        {
+          "t": "p",
+          "x": "On December 4, OpenAI disproved the smooth Poincaré conjecture in four dimensions, also obtaining a formal proof of Michael Freedman's 1981 result."
+        },
+        {
+          "t": "p",
+          "x": "On December 6, János Kollár and Bhargav Bhatt of Princeton announced that an anonymous person had sent them 4.5 million lines of Lean code proving the resolution of singularities in an enormously general context."
+        },
+        {
+          "t": "p",
+          "x": "On December 7, Levent Alpöge of Anthropic, \"heavily using Claude,\" announced major number theory results including the abc conjecture; he has released 41 formal statements but not the proofs."
+        },
+        {
+          "t": "p",
+          "x": "\"Humanity is witnessing the birth of something truly remarkable, something that feels to me like an alien oracle,\" said Max Lieblich of the University of Washington."
+        }
+      ]
+    },
+    "science/animal-xprize-bioacoustics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+          "cap": "Competitors for a new XPRIZE will have three years to demonstrate repeatable, voluntary, two-way communication with wild animals."
+        },
+        {
+          "t": "p",
+          "x": "The XPRIZE Foundation launched a $10-million challenge to achieve two-way communication with wild animals. Prize director Kev Marriott first figured researchers would need five years, but donors had a sunnier view of how much faster the science could progress with artificial intelligence, so the timeline shrank to three years."
+        },
+        {
+          "t": "p",
+          "x": "Marriott expects around 300 teams to register; up to 100 will have two years to achieve a \"handshake,\" and ten finalists another year to show voluntary, repeatable exchanges with wild animals using the animal's own communication system."
+        },
+        {
+          "t": "p",
+          "x": "AI has accelerated the search for patterns, such as Project CETI's work on sperm whale clicks, but much of the progress amounts to \"recognition without comprehension,\" says Federico Rossano of UC San Diego."
+        },
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/715ec89a-bec5-436e-9309-b699718083b9/palmer-luckey.jpg?m=1797007290.037&w=900",
+          "cap": "Palmer Luckey, primary funder of XPRIZE Interspecies Communication."
+        },
+        {
+          "t": "p",
+          "x": "The prize's primary funder is Anduril co-founder Palmer Luckey. The Earth Species Project said it would not participate, citing Luckey's military ties and concern the competition would \"reward speed over care and scientific integrity.\" \"I think what most people define as talking to animals will not be reached,\" says Yossi Yovel of Tel Aviv University."
+        }
+      ]
+    },
+    "science/science-brain-ei-lifespan": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nature Methods highlights a study in which a deep neural network, DELSSOME, replaces the repeated numerical integration that biophysical brain-circuit models normally require. Instead of integrating the equations, it predicts directly whether a given parameter set produces realistic brain dynamics."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+          "cap": "Fig. 1: Cortical E/I balance across the human lifespan."
+        },
+        {
+          "t": "p",
+          "x": "Across three large-scale circuit models the method reports a 1,500-8,000x speedup in judging model realism, and inside an evolutionary optimization strategy it estimates parameters 50-100x faster without losing agreement with numerical integration. That makes individual-level fitting practical at population scale."
+        },
+        {
+          "t": "p",
+          "x": "Applied to 12,005 people aged 4.5 to 98.4 years from 14 datasets, the approach yields normative lifespan trajectories of the cortical excitation/inhibition ratio, revealing sex differences and network-specific patterns. Published 7 December 2026 as a Research Briefing summarizing Zeng, T. et al., Nat. Methods (2026)."
+        }
+      ]
     }
   }
 }

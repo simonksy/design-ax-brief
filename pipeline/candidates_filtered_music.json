@@ -1,244 +1,270 @@
 {
   "section": "music",
-  "now_iso": "2026-12-11T22:00:40Z",
+  "now_iso": "2026-12-12T22:00:42Z",
   "window_hours": 336,
+  "generated_by": "librarian",
+  "notes": "Sunday thin day: RSS sweep of ~45 allowed-domain feeds + Google News RSS + 4 WebSearch. Dropped as saturated/already carded: Neutune MixAudio MAMAMOO/OMG launch (RBW deal 12-10), Carl Craig in Suno class action (11-24 amended complaint), SSNN 2 (carded 11-24), LANDR, YouTube demonetisation, Suno label. No Seoul Phil post-show report found. Dropped no-verified-time: Japan Times Howie B (403). Dropped no-AI-in-body: Zplane Peel Stems 2.1, Vibseek, ChordPlug, MeldaProduction 18.",
   "items": [
     {
-      "title": "ElevenLabs releases 'Impact Album, Volume 1', sung by artists using AI-restored voices",
-      "url": "https://elevenlabs.io/blog/impact-album",
-      "source": "ElevenLabs",
+      "title": "ACE Music V1 Flash: open-weight text-to-song model that runs locally on ~8GB VRAM",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "ACE Music (GitHub)",
+      "published_iso": "2026-12-11T05:20:58Z",
+      "excerpt": "ACE Music released V1 Flash, the local-inference edition of ACE Music v1: a looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++ that streams whole songs (up to ~10 min, 48kHz stereo, 30 languages) faster than playback on ~8GB VRAM; Apache-2.0 code, community-licensed weights (v0.1.0 release 12-11, v0.1.1 12-12).",
+      "og_image": "https://opengraph.githubassets.com/2bbf505e4ed066fa1f324c4289f8af42644b6cb3143120067088c1545dc884a2/ACE-Music/ACE-Music-V1-Flash",
+      "note": "Off-list official source (no allowed-domain coverage found). ACE Music v1 was carded 11-12; Flash is a new local/open-weight edition. Secondary write-up: explainx.ai blog 12-11.",
       "category": "music",
-      "published_iso": "2026-12-11T12:00:00Z",
-      "excerpt": "ElevenLabs released Impact Album, Volume 1 on ElevenMusic: seven artists who have lost, or never had, their voices sing with voices restored or created by AI. Musician Patrick Darling became the first person to record music with an AI-generated voice in Abbey Road's Studio Three.",
-      "og_image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/c1r275f9u3e-impact-album-square.webp",
       "history_match": {
-        "score": 0.191,
-        "date": "2026-11-13",
-        "url": "https://elevenlabs.io/blog/impact-nyc-summit",
-        "title": "ElevenLabs brings free voice restoration to veterans, songwriters, and more patients",
+        "score": 0.17,
+        "date": "2026-12-09",
+        "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+        "title": "Magenta RealTime 3: A Full-Duplex Live Accompaniment Model",
         "band": "related"
       }
+    },
+    {
+      "title": "Bitwig Studio 6.2 enters beta with event modulators and built-in stem separation",
+      "url": "https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/",
+      "source": "MusicTech",
+      "published_iso": "2026-12-08T15:59:33Z",
+      "excerpt": "Bitwig's first public beta of Studio 6.2 adds native stem separation (zplane-based, up to six stems, processed locally per Monthly Mixing) alongside Event Modulators and ARA 2 support; full release due early 2027.",
+      "og_image": "https://musictech.com/wp-content/uploads/2026/12/bitwig-62@2000x1500-1068x801.jpg",
+      "note": "AI stem separation in a DAW; body does not say 'AI' explicitly (ML separation implied). Also SOS 12-09, MusicRadar 12-08, mixing.co.kr/en/45213 12-12.",
+      "category": "music",
+      "history_match": {
+        "score": 0.151,
+        "date": "2026-11-25",
+        "url": "https://www.kvraudio.com/news/n-track-studio-11-released-with-ai-assistant-vocaltune-2-0-and-more-70122",
+        "title": "n-Track Studio 11 released with AI Assistant, VocalTune 2.0 and more",
+        "band": "related"
+      }
+    },
+    {
+      "title": "FL Studio 2026.2 adds PitchHiker real-time pitch correction and 6-stem separation",
+      "url": "https://weraveyou.com/2026/12/fl-studio-2026-2-pitchhiker-pressure/",
+      "source": "We Rave You",
+      "published_iso": "2026-12-10T09:30:28Z",
+      "excerpt": "Image-Line's free FL Studio 2026.2 update lets All Plugins Edition owners split tracks into six stems (vocals, drums, bass, guitar, piano, instruments, up from four) with a faster, more reliable separation engine, plus the PitchHiker real-time pitch-correction plugin and Pressure compressor.",
+      "og_image": "https://weraveyou.com/wp-content/uploads/2026/07/fl-studio-26.jpg",
+      "note": "Off-list: no allowed-domain coverage found. Same release also patched a code-execution flaw (BleepingComputer 12-11).",
+      "category": "music",
+      "history_match": {
+        "score": 0.184,
+        "date": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.13907",
+        "title": "VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis (arXiv 2612.13907)",
+        "band": "related"
+      }
+    },
+    {
+      "title": "MasterDAW, a mastering-only DAW with built-in MCP for AI assistants, releases alpha",
+      "url": "https://mixing.co.kr/en/45196",
+      "source": "Monthly Mixing (월간 믹싱)",
+      "published_iso": "2026-12-10T17:31:30+09:00",
+      "excerpt": "Developer 3VEE released the alpha of MasterDAW, a DAW built specifically for mastering by a 25-year engineer, with DDP 2.00 export, VST3/ARA/CLAP/AU hosting and a built-in MCP feature for connecting AI assistants.",
+      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp",
+      "note": "Matches 'MCP / AI-assistant control in DAWs' expansion; AI is one feature, not the headline.",
+      "category": "music",
+      "history_match": {
+        "score": 0.15,
+        "date": "2026-11-25",
+        "url": "https://www.kvraudio.com/news/n-track-studio-11-released-with-ai-assistant-vocaltune-2-0-and-more-70122",
+        "title": "n-Track Studio 11 released with AI Assistant, VocalTune 2.0 and more",
+        "band": "related"
+      }
+    },
+    {
+      "title": "New data suggests Christian music charts are being dominated by AI-generated artists",
+      "url": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
+      "source": "VICE",
+      "published_iso": "2026-12-12T17:09:22Z",
+      "excerpt": "Research compiled by a Christian singer-songwriter claims AI-generated acts have taken over Christian music charts; Whiskey Riff (12-11) reported 9 of the top 10 songs on the iTunes Christian chart were AI-generated.",
+      "og_image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
+      "note": "Off-list (vice.com). Same story: whiskeyriff.com 2026-12-11T23:12:56Z. New data on fake/AI artists — matches 'weekend investigation with new data' expansion.",
+      "category": "music",
+      "history_match": {
+        "score": 0.164,
+        "date": "2026-12-11",
+        "url": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+        "title": "New Zealand follows Australia to ban AI music from charts",
+        "band": "related"
+      }
+    },
+    {
+      "title": "BBC chart show refuses to play AI-generated protest song 'Touched By The BBC'",
+      "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
+      "source": "Deadline",
+      "published_iso": "2026-12-11T14:07:38Z",
+      "excerpt": "The BBC's Official Chart show will not play 'Touched By The BBC', an AI-generated Crewkerne Gazette song lampooning the 'Netflix tax' that entered the UK top 40, calling it tasteless — a broadcaster-level stance on an AI track charting.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024",
+      "note": "Off-list (deadline.com); wide UK coverage (Telegraph, GB News). Political-satire angle — AI is substantive (AI-generated chart entry).",
+      "category": "music",
+      "history_match": {
+        "score": 0.159,
+        "date": "2026-12-11",
+        "url": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+        "title": "New Zealand follows Australia to ban AI music from charts",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Denmark's DR criticised for allowing AI-assisted songs in Dansk Melodi Grand Prix",
+      "url": "https://eurovoix.com/2026/12/11/denmark-dr-criticised-over-ai-dansk-melodi-grand-prix/",
+      "source": "Eurovoix",
+      "published_iso": "2026-12-11T14:26:29Z",
+      "excerpt": "DMGP rules let songs created at least partially with AI compete if they 'appear as an original, human-made work'; Danish songwriters' body Autor and the Danish Musicians Association criticised DR's approach on DR P1.",
+      "og_image": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg",
+      "note": "Off-list. Contest/award AI policy from a body other than ARIA/NZ/Ivors — matches expansion.",
+      "category": "music"
     },
     {
       "title": "What does the Getty Images / Stability AI ruling mean for music?",
       "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
       "source": "Music Ally",
-      "category": "music",
       "published_iso": "2026-12-11T13:00:00Z",
-      "excerpt": "Music Ally analyses what the UK Court of Appeal's ruling for Stability AI over Getty Images means for music rightsholders pursuing AI firms, after a previous High Court ruling also went Stability's way.",
+      "excerpt": "The UK Court of Appeal sided with Stability AI against Getty Images; Music Ally unpacks what the ruling — that training done outside the UK escapes UK copyright liability — means for music rightsholders' AI cases.",
       "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/08/news-stories-images-4x3-2026-08-18T115552.857.png?fit=2000%2C1500&ssl=1",
+      "note": "CROSS-SECTION DUP RISK: politics carded the same ruling 12-11 (politics-getty-stability-appeal, the-decoder). Only usable with a distinct music angle. Also CMU 12-10, DMN 12-10.",
+      "category": "music",
       "history_match": {
-        "score": 0.395,
+        "score": 0.426,
         "date": "2026-11-14",
         "url": "https://completemusicupdate.com/getty-v-stability-ruling-could-allow-ai-companies-to-offshore-training-to-circumvent-uk-copyright-law-says-bpi/",
         "title": "Getty v Stability ruling could allow AI companies to 'offshore' training to circumvent UK copyright law, says BPI",
-        "band": "related"
+        "band": "likely-repeat"
       }
-    },
-    {
-      "title": "As major labels sign with Suno and ElevenLabs, indie labels fight for their rights",
-      "url": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
-      "source": "MusicTech",
-      "category": "music",
-      "published_iso": "2026-12-11T15:49:13Z",
-      "excerpt": "Majors have signed AI music licensing deals with Suno and ElevenLabs. When Secretly Publishing offered its roster an ElevenLabs deal, almost nobody took it; indie labels explain how they are negotiating AI licensing on their own terms.",
-      "og_image": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
-      "history_match": {
-        "score": 0.206,
-        "date": "2026-11-19",
-        "url": "https://www.musicbusinessworldwide.com/11m-backed-ai-startup-sonilo-founded-by-tiktok-veterans-inks-licensing-deal-with-symphonic-to-train-its-model-on-opted-in-indie-recordings/",
-        "title": "$11M-backed AI startup Sonilo, founded by TikTok veterans, inks licensing deal with Symphonic to train its model on opted-in indie recordings",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Everyone is building fan remixing. Are fans actually asking for it?",
-      "url": "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/",
-      "source": "Hypebot",
-      "category": "music",
-      "published_iso": "2026-12-11T19:38:53Z",
-      "excerpt": "Spotify, Deezer, Suno, Udio, KLAY and others are all shipping AI-powered fan remixing features. Hypebot breaks down the implications of what it calls 2027's biggest upcoming music-tech trend.",
-      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/Screenshot-2026-12-11-at-2.29.16---PM.png"
-    },
-    {
-      "title": "Bond Capital scores partial win in UMG v. Suno subpoena battle",
-      "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/",
-      "source": "Digital Music News",
-      "category": "music",
-      "published_iso": "2026-12-10T21:20:00-05:00",
-      "excerpt": "A magistrate judge largely sided with investor Bond Capital against UMG and Sony's motion to compel in the Suno case: Bond's internal opinions on Suno are not relevant, but it must hand over notes of meetings and calls with Suno staff. The MLC is also resisting Udio's request for DSP-level streaming data.",
-      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Suno-Subpoena-2-1-1024x546.jpg",
-      "history_match": {
-        "score": 0.193,
-        "date": "2026-12-06",
-        "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
-        "title": "Universal Music Fires Back Against Nvidia's Subpoena Opposition While Kicking Off the DistroKid Document Requests",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI firms want Australia to change copyright laws, and artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-      "source": "BBC News",
-      "category": "music",
-      "published_iso": "2026-12-10T19:28:58Z",
-      "excerpt": "Elton John, Jimmy Barnes, Paul Kelly and others are campaigning against reported Australian government proposals, lobbied for by OpenAI and Anthropic, that would make it far easier to train AI models on artists' work without permission.",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
-      "history_match": {
-        "score": 0.199,
-        "date": "2026-11-17",
-        "url": "https://www.ausleisure.com.au/news/australian-creative-sector-launches-campaign-against-unauthorised-ai-use-of-copyright-material",
-        "title": "ARIA and PPCA launch 'Not AI's to Take' campaign for permission-first AI copyright rules in Australia",
-        "band": "related"
-      }
-    },
-    {
-      "title": "One Voice, Unlimited Singing: zero-shot speech-based singing voice cloning (R2Sing)",
-      "url": "https://arxiv.org/abs/2612.10275",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-12-07T03:42:50Z",
-      "excerpt": "R2Sing is a training-free framework that makes an unseen speaker 'sing' from just a short speech recording, with no singing data from the target and no explicit score, pitch or F0 conditioning.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.322,
-        "date": "2026-12-05",
-        "url": "https://arxiv.org/abs/2612.01613",
-        "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Mnemotif: theme-centric cognitive augmentation for agentic melody development in DAWs",
-      "url": "https://arxiv.org/abs/2612.09442",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-12-06T06:26:32Z",
-      "excerpt": "Mnemotif is a REAPER-based agent for human-agent co-production that develops lead melodies using piece-specific thematic memory and musical expectation, so it reuses, varies and contrasts motifs instead of just executing edits.",
-      "og_image": null
-    },
-    {
-      "title": "MultiCover: cross-cultural and cross-instrumental music cover generation",
-      "url": "https://arxiv.org/abs/2612.13366",
-      "source": "arXiv",
-      "category": "music",
-      "published_iso": "2026-12-08T15:29:31Z",
-      "excerpt": "MultiCover extends Pop2Piano into Greek2Piano (fine-tuned on a new Greek music dataset) and Pop2Guitar, and adds an evaluation method for AI-generated covers across musical traditions and instruments.",
-      "og_image": null
-    },
-    {
-      "title": "Dreamtonics releases Instrument X: Orchestral Strings Collection 2",
-      "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2",
-      "source": "Sound On Sound",
-      "category": "music",
-      "published_iso": "2026-12-10T19:01:00Z",
-      "excerpt": "The first expansion for Dreamtonics' Instrument X adds solo violins, viola and cello, all powered by the neural acoustic-modelling engine behind Synthesizer V. The models are trained on live players to reproduce phrasing and bowing without samples.",
-      "og_image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/dreamtonics-bpb.jpg"
-    },
-    {
-      "title": "Skywork AI launches SkyAudio for speech, music and sound generation and editing",
-      "url": "https://www.ai-market-watch.com/news/skywork-ai-launches-skyaudio-for-speech-music-and-sound-generation-and-editing-d9494y",
-      "source": "AI Market Watch",
-      "category": "music",
-      "published_iso": "2026-12-09T13:18:02Z",
-      "excerpt": "Kunlun Tech's Skywork AI (maker of Mureka) launched SkyAudio, a single model that understands, generates and edits speech, music, sound effects and ambience, with 74 editing functions. The API is in private beta and the SkyAudio-EditBench benchmark has been published.",
-      "og_image": null,
-      "note": "Off-list source: no allowed-domain coverage found."
     },
     {
       "title": "TikTok trends for 2027: lore, appointment drops and anti-slop AI",
       "url": "https://musically.com/2026/12/11/tiktok-trends-for-2027-lore-appointment-drops-and-anti-slop-ai/",
       "source": "Music Ally",
-      "category": "music",
       "published_iso": "2026-12-11T13:30:00Z",
-      "excerpt": "TikTok's 'Next 2027' trend report predicts an anti-slop backlash against low-effort AI content. Music Ally pulls out what this means for artists and their teams.",
-      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-11T130712.761.png?fit=2000%2C1500&ssl=1"
+      "excerpt": "TikTok's 'Next 2027' trend report flags an 'anti-slop' backlash against low-effort AI content among its predictions; Music Ally pulls out what it means for artists and their teams.",
+      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-11T130712.761.png?fit=2000%2C1500&ssl=1",
+      "note": "Weak: trend-report commentary; AI one of three themes.",
+      "category": "music"
     },
     {
-      "title": "Music Fights Fraud Alliance sets nine anti-fraud recommendations as a membership standard",
-      "url": "https://completemusicupdate.com/music-industrys-anti-fraud-alliance-announces-nine-recommendations-that-will-become-an-operating-standard-for-membership/",
-      "source": "Complete Music Update",
+      "title": "Op-Ed: AI remixing tools will soon let you mess with masters — Spotify tool expected early next year",
+      "url": "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
+      "source": "Billboard",
+      "published_iso": "2026-12-11T17:00:58Z",
+      "excerpt": "Sources tell Billboard Spotify plans to launch an AI remixing tool early next year, with Udio, Suno and Klay building similar products; Kristin Robinson examines what endless AI mutations of master recordings mean for artists.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/ai-pov-cr-petra-peterffy-billboard-2026-bb14-1800.jpg?w=1024",
+      "note": "Opinion/analysis; Spotify remix tool 'in prep' already carded 10-23..11-23.",
       "category": "music",
-      "published_iso": "2026-12-09T17:40:01Z",
-      "excerpt": "The alliance, whose members include DistroKid, issued nine rules covering know-your-customer checks, content provenance and metadata. It says AI has made streaming fraud and AI voice-clone impersonation uploads worse.",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/The-Music-Fights-Fraud-Alliance.png",
       "history_match": {
-        "score": 0.159,
-        "date": "2026-11-15",
-        "url": "https://musically.com/2026/11/13/suno-boss-talks-streaming-fraud-ai-music-is-not-a-crime/",
-        "title": "Suno boss talks streaming fraud: 'AI music is not a crime'",
+        "score": 0.151,
+        "date": "2026-11-18",
+        "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
+        "title": "Spotify's new tool aims to stop deepfakes from being attributed to real artists",
         "band": "related"
       }
     },
     {
-      "title": "1010music announces Plugin SDK for Bento and Blackbox 2, aimed partly at AI-assisted 'vibe coders'",
-      "url": "https://rekkerd.org/1010music-announces-new-plugin-sdk-get-new-features-and-stability/",
-      "source": "Rekkerd",
+      "title": "AI method separates main melodies from complex music recordings",
+      "url": "https://phys.org/news/2026-12-ai-method-main-melodies-complex.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-11",
+      "excerpt": "A melody-extraction model fusing pitch (CQT), harmonic (HCQT) and timbre (MFCC) features with a multiscale dilated CNN, spatiotemporal attention and a Bi-LSTM beat the strongest prior model on MedleyDB by several points (Int. J. Reasoning-based Intelligent Systems, DOI 10.1504/ijris.2026.158007).",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/music-recording.jpg",
+      "note": "Off-list. Date from body (Dec 11, no time). Minor journal research.",
       "category": "music",
-      "published_iso": "2026-12-08T13:50:41Z",
-      "excerpt": "1010music's beta Plugin SDK lets users build track and XY performance effects for Bento and Blackbox 2. The company says it is designed for professional developers and for the new wave of AI-assisted vibe coders.",
-      "og_image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/1010music-blackbox-2.jpg",
-      "note": "This is similar to the saturated Akai MPC SDK story."
+      "history_match": {
+        "score": 0.157,
+        "date": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.00553",
+        "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+        "band": "related"
+      }
+    },
+    {
+      "title": "규현, 가요계 AI 실태 고백 \"요즘 데모곡 내 AI 목소리로 온다\"",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906478",
+      "source": "뉴시스 (Newsis)",
+      "published_iso": "2026-12-12T18:26:56+09:00",
+      "excerpt": "슈퍼주니어 규현이 유튜브 영상에서 요즘 받는 데모곡에 자신의 목소리를 AI로 흉내 낸 가이드 보컬이 담겨 온다며 가요계 작업 현장까지 AI 음성이 들어온 실태를 전했다.",
+      "og_image": "https://img1.newsis.com/2026/12/12/NISI20261212_0002318013_web.jpg",
+      "note": "Celebrity remark about AI voice-cloned guide vocals in K-pop demos; weak (anecdote, no product/ruling).",
+      "category": "music"
+    },
+    {
+      "title": "Independent artists demand consent before their music is used to train AI",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6053028-e1/independent-artists-demand-consent-before-their-music-is-used-to-train-ai",
+      "source": "NPR",
+      "published_iso": "2026-12-12T07:40:37-05:00",
+      "excerpt": "Weekend Edition Saturday segment on independent musicians pressing for consent before their songs are used to train AI, following NPR's 12-07 report on indie artists' lawsuit hopes.",
+      "og_image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "note": "Off-list. Broadcast version of 12-07 article; overlaps saturated indie-licensing commentary.",
+      "category": "music"
+    },
+    {
+      "title": "Ladysmith release debut album openly built with AI tools alongside real instruments",
+      "url": "https://sleazeroxx.com/ladysmith-unveil-debut-self-titled-album-which-features-their-tracks-enhanced-by-ai/",
+      "source": "Sleaze Roxx",
+      "published_iso": "2026-12-11T12:13:40Z",
+      "excerpt": "Rock band Ladysmith released its self-titled debut via Cherry Lips Records on 12-11, differentiating itself by openly using AI tools together with real instruments on its songs.",
+      "og_image": "https://sleazeroxx.com/wp-content/uploads/Ladysmith-single-cover-e1796991159556.jpeg",
+      "note": "Off-list, weak.",
+      "category": "music"
+    },
+    {
+      "title": "Artists can't see what AI learns from their work. EU wants to change that",
+      "url": "https://euperspectives.eu/2026/12/eu-ai-copyright-protection-artists-fair-pay/",
+      "source": "EU Perspectives",
+      "published_iso": "2026-12-11T10:28:12Z",
+      "excerpt": "The European Commission is stepping up scrutiny of AI companies over copyright and training-data transparency as European lawmakers push for stronger protection and fair pay for artists, musicians included.",
+      "og_image": "https://euperspectives.eu/app/uploads/2026/12/jonathan-borba-rthwerpzu-u-unsplash-scaled.jpg",
+      "note": "Off-list; cross-creative policy piece, not music-specific.",
+      "category": "music",
+      "history_match": {
+        "score": 0.287,
+        "date": "2026-12-02",
+        "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+        "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Rap Genie launches: AI platform to write and perform rap songs in your own voice",
+      "url": "https://blacknews.com/news/nnamdi-arinze-black-founder-launches-rap-genie-platform-create-rap-songs-own-voice/",
+      "source": "BlackNews.com",
+      "published_iso": "2026-12-11T07:14:17Z",
+      "excerpt": "Atlanta founder Nnamdi Arinze launched Rap Genie, an AI rap-development platform that helps users write bars, build flow and hear finished rap songs performed in their own voice across many regional rap styles.",
+      "og_image": "https://blacknews.com/wp-content/uploads/nnamdi_arinze_founder_rap_genie.jpg",
+      "note": "Off-list; press-release-style launch.",
+      "category": "music"
+    },
+    {
+      "title": "Why artists are worried about proposed AI copyright changes in Australia",
+      "url": "https://www.bbc.com/news/articles/cq9vwjr4mrgko",
+      "source": "BBC",
+      "published_iso": "2026-12-10T19:28:58Z",
+      "excerpt": "AI firms want Australia to loosen copyright for training; artists including Elton John (via the ARIA Awards) warn the change would make the country 'a kind of pariah'.",
+      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+      "note": "Explainer; Guardian Australia copyright op-ed carded 11-09. No new decision.",
+      "category": "music",
+      "history_match": {
+        "score": 0.197,
+        "date": "2026-11-17",
+        "url": "https://www.ausleisure.com.au/news/australian-creative-sector-launches-campaign-against-unauthorised-ai-use-of-copyright-material",
+        "title": "ARIA and PPCA launch 'Not AI's to Take' campaign for permission-first AI copyright rules in Australia",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 16,
+    "kept": 17,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
-    "dropped": [
-      {
-        "url": "https://completemusicupdate.com/ai-companies-can-circumvent-uk-copyright-rules-by-offshoring-training-says-court-of-appeal-judgement-in-stability-vs-getty-battle/",
-        "title": "AI companies can circumvent UK copyright rules by 'offshoring' training, says Court of Appeal judgement in Stability vs Getty",
-        "match": {
-          "score": 0.591,
-          "date": "2026-11-14",
-          "url": "https://completemusicupdate.com/getty-v-stability-ruling-could-allow-ai-companies-to-offshore-training-to-circumvent-uk-copyright-law-says-bpi/",
-          "title": "Getty v Stability ruling could allow AI companies to 'offshore' training to circumvent UK copyright law, says BPI"
-        }
-      },
-      {
-        "url": "https://rekkerd.org/soniclab-updates-ssnn-spiking-neural-network-synthesizer-to-v2/",
-        "title": "sonicLAB updates SSNN spiking neural network synthesizer to v2",
-        "match": {
-          "score": 0.65,
-          "date": "2026-11-24",
-          "url": "https://www.synthtopia.com/content/2026/11/23/soniclab-updates-ssnn-with-neural-buffer-fm-expanded-network-controls/",
-          "title": "sonicLAB Updates SSNN With Neural Buffer FM, Expanded Network Controls"
-        }
-      }
-    ],
-    "review": 7,
+    "dropped": [],
+    "review": 11,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-12",
-      "title": "MusicFlux: Flexible Conditioning for Text-Guided Music Generation and Editing",
-      "url": "https://arxiv.org/abs/2611.13834"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "We Distributed Cloned AI Music From a Fake Nigerian Artist",
-      "url": "https://culturecustodian.com/distributed-cloned-ai-music-fake-nigerian-artist/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "This New AI Music Model Is Already Better Than Suno—We Put ACE to the Test",
-      "url": "https://decrypt.co/383070/new-ai-music-model-already-better-than-suno-ace-review"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Idol’s Labelcamp and startup MyPart explore AI connections",
-      "url": "https://musically.com/2026/11/11/idols-labelcamp-and-startup-mypart-explore-ai-connections/"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Nvidia Moves to Quash Burdensome UMG v. Suno Subpoena",
-      "url": "https://www.digitalmusicnews.com/2026/11/11/nvidia-suno-umg-subpoena-quash-motion/"
-    },
     {
       "date": "2026-11-13",
       "title": "ElevenLabs brings free voice restoration to veterans, songwriters, and more patients",
@@ -953,6 +979,31 @@
       "date": "2026-12-11",
       "title": "LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances",
       "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Mnemotif: theme-centric cognitive augmentation for agentic melody development in DAWs",
+      "url": "https://arxiv.org/abs/2612.09442"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "ElevenLabs releases 'Impact Album, Volume 1', sung by artists using AI-restored voices",
+      "url": "https://elevenlabs.io/blog/impact-album"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "As major labels sign with Suno and ElevenLabs, indie labels fight for their rights",
+      "url": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Bond Capital scores partial win in UMG v. Suno subpoena battle",
+      "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Dreamtonics releases Instrument X: Orchestral Strings Collection 2",
+      "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2"
     }
   ]
 }

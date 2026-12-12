@@ -1,7 +1,31 @@
-{"date":"2026-12-12","section":"design","media":[
-{"id":"flora-ivy-assistant","type":"video","src":"pipeline/media/flora-ivy-assistant.mp4","poster":"pipeline/media/flora-ivy-assistant.jpg"},
-{"id":"qwen-svg-code-scenes","type":"image","src":"pipeline/media/qwen-svg-code-scenes.jpg"},
-{"id":"tango-node-prototyping","type":"video","src":"pipeline/media/tango-node-prototyping.mp4","poster":"pipeline/media/tango-node-prototyping.jpg"},
-{"id":"hp-zbook-fusion-mcp","type":"image","src":"pipeline/media/hp-zbook-fusion-mcp.jpg"},
-{"id":"zeroheight-breaking-changes","type":"image","src":"pipeline/media/zeroheight-breaking-changes.png"}
-]}
+{
+ "date": "2026-12-13",
+ "section": "design",
+ "media": [
+  {
+   "id": "google-synthid-c2pa-detector",
+   "type": "image",
+   "src": "pipeline/media/google-synthid-c2pa-detector.jpg"
+  },
+  {
+   "id": "lovable-lovabench-apps",
+   "type": "image",
+   "src": "pipeline/media/lovable-lovabench-apps.png"
+  },
+  {
+   "id": "tripo-polipop-sketch-print",
+   "type": "image",
+   "src": "pipeline/media/tripo-polipop-sketch-print.jpg"
+  },
+  {
+   "id": "siemens-designcenter-mcp-agents",
+   "type": "image",
+   "src": "pipeline/media/siemens-designcenter-mcp-agents.jpg"
+  },
+  {
+   "id": "jyp-agent-experience-designer",
+   "type": "image",
+   "src": "pipeline/media/jyp-agent-experience-designer.jpg"
+  }
+ ]
+}

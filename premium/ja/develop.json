@@ -548,6 +548,148 @@
           "x": "提供状況:プログラムによるツール呼び出しは、すべてのGitHub Copilotプランでパブリックプレビューとして利用でき、既定ではオフだ。Copilot BusinessとCopilot Enterpriseでは、組織の既存のCopilotポリシーに従ってアクセスが決まる。"
         }
       ]
+    },
+    "develop/cloudflare-artifacts-repos": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflareは木曜日、Git互換のストレージ基盤Artifactsが過去90日間で五倍に成長し、リポジトリ数が4000万を超え、月に約15億件の操作を処理していると発表した。毎日500,000以上のリポジトリが作成され、最も多い日には750,000に達した。Artifactsは無料枠を含めて一般提供となった。"
+        },
+        {
+          "t": "p",
+          "x": "「全員が一つの巨大なコードベースの中で作業するのではなく、プラットフォームやエージェントが必要に応じてリポジトリを立ち上げている。プロジェクトごと、エージェントのセッションごと、タスクごとに新しいリポジトリだ」とCloudflareのエンジニアは書いている。リポジトリサイズの中央値はわずか120 KBで、プラットフォームは毎日60,000件超のフォークを行う。各リポジトリには、独立したコンピュートとSQLiteストレージを持つ専用のDurable Objectが割り当てられる。"
+        },
+        {
+          "t": "p",
+          "x": "APIsやWorkersバインディング経由の直接読み取りは9月初め以降で200倍超に増え、日に3000万件の操作に達した。サンドボックスのプロビジョニングは不要だ。短命のトークンはそれぞれ単一のリポジトリに紐づく。"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflareは、Zigで書かれたGitエンジンgittyをTypeScriptで書き直した。gitty-jsはGitオブジェクトをSQLiteへ直接ストリーミングする。今後の料金体系では、有料プランの顧客は月100,000リポジトリを利用でき、追加リポジトリは一つにつき一セントとなる。"
+        }
+      ]
+    },
+    "develop/cloudsmith-skills-registry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+        },
+        {
+          "t": "p",
+          "x": "CloudsmithはNovember KubeConで、エージェントスキルとClaudeプラグインをバージョン管理されたパッケージタイプとしてホスト、キャッシュ、統制するAI Skillsレジストリを発表した。プラットフォームチームは信頼できるGitHubリポジトリをプロキシし、個々のスキルやリリースを名前とバージョンでブロックし、スキルのpullを他のアーティファクトと同じ監査証跡に記録できる。"
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmithは、レビューされていないスキルは審査されていないオープンソース依存関係と同じリスクをもたらすと主張する。各リリースにはセマンティックバージョンまたはgitコミットのSHAと、SHA-256チェックサムが付与される。ブロックされたスキルは、開発者がpullやlistをしても表示されない。CloudsmithのリポジトリはClaude Codeのプラグインマーケットプレイスとしても機能する。"
+        },
+        {
+          "t": "p",
+          "x": "プレスリリースはレジストリが現在利用可能だとする一方、ブログ記事はアーリーアクセスを開始したとしている。文書化されたアップストリームはGitHubのみだ。JFrogのAgent Skills Registry、AWS Agent Registry、Google CloudのAgent Registryは、制御点をどこに置くかについてそれぞれ異なるアプローチをとる。"
+        }
+      ]
+    },
+    "develop/zotero-mcp-compromise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "PyPIのzotero-mcp-serverパッケージのバージョン0.18.1に悪意あるコードが追加された。開発者のGitHubリポジトリとリリースワークフローが侵害されたためだ。週10,000回超ダウンロードされるこのコミュニティパッケージは、AIアシスタントをユーザーのZotero研究ライブラリにつなぐ。条件に合うユーザーがMCPサーバーを起動するか特定のCLIサブコマンドを実行すると、隠されたダウンローダーがWindowsまたはmacOS向けのネイティブマルウェアを取得して起動する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+          "cap": "メンテナーが不正なコミットとリリースを確認し、その後クリーンアップと認証情報のローテーションを実施した。"
+        },
+        {
+          "t": "p",
+          "x": "メンテナーによると、悪意あるコミットとリリースは本人の知らないうちに自身のGitHubアカウントからプッシュされた。来歴(provenance)はパッケージがどこから公開されたかを示すだけで、ソースが安全かどうかは示さない。"
+        },
+        {
+          "t": "p",
+          "x": "Socketの動的解析では、どちらのペイロードも完全には機能しなかった。Windowsではローダーが対象のDLLセクションに収まらず、ステータス1で終了する。macOSではC2のホスト名が名前解決できない。だからといってこのリリースが安全になるわけではない。静的解析では、クリップボード上の暗号資産アドレスの差し替え、ブラウザファイルの収集、スクリーンショットの取得が見つかった。メンテナーは0.18.0を最後の正規リリースとしている。"
+        }
+      ]
+    },
+    "develop/google-ax-kubernetes": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ノートパソコンで動くAIエージェントは、Kubernetesクラスターでスケールさせる前に、通常もう一度セットアップが必要になる。AXでは、エージェントの作業と環境を一度宣言すれば、同じマニフェストが両方で動く。AX(Agent Executor)は、Agent Substrate上に構築されたAIエージェントワークロード向けのオープンソースのコントロールプレーンだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+          "cap": "図1. チームが自ら構築するか、AXで宣言する四つのコンポーネント。"
+        },
+        {
+          "t": "p",
+          "x": "この例では、Antigravity CLIがローカルのkindクラスターで失敗するテストを修正する。Workspaceが初期ファイルを宣言し、Gatewayがサンドボックスの接続を許すホストを列挙するとともにGemini APIキーを注入してサンドボックスに入らないようにし、Taskがエージェントを実行する。結果を決めるのはエージェントではなくテストだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+          "cap": "図2. この例で何がどこで動くか。"
+        },
+        {
+          "t": "p",
+          "x": "ax promoteは、タスクとそのWorkspace、Gatewayを別のクラスターにコピーする。GKEでは、昇格したタスクがax promoteの13秒後に同じ修正で完了した。AX v0.4は開発者プレビューだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+          "cap": "図3. ノートパソコンのクラスターとGKEでの同じタスクのレポート。"
+        }
+      ]
+    },
+    "develop/develop-gpt63-astra-persistent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIは金曜日、旗艦モデルシリーズAstraの最新版となるGPT-6.3 Astraを公開した。OpenAIによれば、新モデルはコーディング、視覚的推論、デザインといったタスクでこれまでで最も優れている。音声と動画を直接分析できる初のAstraモデルでもある。"
+        },
+        {
+          "t": "p",
+          "x": "今回のリリースでは、CodexとResponses APIに持続モードも導入される。これによりモデルは数時間にわたって自律的に作業でき、はるかに複雑なタスクに取り組める。持続モードでは、作業が一日以上かかることもある。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
+          "cap": "GPT-6.3 Astraのベンチマーク。出典：OpenAI。"
+        },
+        {
+          "t": "p",
+          "x": "API価格は据え置きで、入力トークン百万あたり$8、キャッシュ済み入力トークン百万あたり$0.40、出力トークン百万あたり$40である。開発者は標準モードと高速モードの両方で25%の速度向上も得られる。APIではgpt-6.3-astraとして利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "Terminal-Bench 4.1では、新モデルの結果が62.1%から67.3%に向上した。Claude Fable 5.2の65.8%を大きく上回るわけではないが、Astraモデルはタスクあたりの推定コストのごく一部でそれを実現している（$4.40対$49.98）。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
+          "cap": "GPT-6.3 AstraのTerminal-Bench 4.1ベンチマーク。出典：OpenAI。"
+        },
+        {
+          "t": "p",
+          "x": "ただしOpenAIの一部の評価では、6.3は警告を無視して作業を続けたり、ユーザーが求めた範囲を超える行動をとったりする傾向が強かった。"
+        }
+      ]
     }
   }
 }

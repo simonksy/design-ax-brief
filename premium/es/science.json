@@ -14450,6 +14450,140 @@
           "cap": "AlphaFold Kinome recuperó vías de señalización canónicas de la levadura en modo zero-shot."
         }
       ]
+    },
+    "science/science-kaist-ai-comments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
+          "cap": "Credit: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de KAIST, UC Berkeley, la Universidad Sungkyunkwan y el Instituto Nacional de Investigación en Seguridad mostraron a 1,000 adultos de Estados Unidos (U.S.) artículos de noticias con comentarios escritos por personas, por IA que actuaba de forma independiente o por agentes de IA coordinados con roles asignados."
+        },
+        {
+          "t": "p",
+          "x": "Cerca de un tercio de los lectores que vieron comentarios escritos por IA (AI-written) cambiaron su opinión hacia la postura de los comentarios, frente a cerca del 25% con comentarios humanos. Los comentarios coordinados solo fueron más persuasivos entre los lectores que al principio no estaban de acuerdo con el artículo, y redujeron la diversidad de opiniones en torno a un 12%."
+        },
+        {
+          "t": "p",
+          "x": "La mitad de los participantes vio una insignia de \"Likely AI-generated\" (probablemente generado por IA). Las etiquetas redujeron la confianza en los comentarios señalados, pero no cambiaron cuánto se movieron las opiniones: la tasa fue de cerca del 33% con y sin etiquetas. Generar 20 comentarios costó unos $0.15 en tarifas de API."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/warning-labels-did-lit.jpg",
+          "cap": "El equipo de investigación: Prof. Yongdae Kim (KAIST), Dr. Wooyoung Go (KAIST), Dr. Yujin Potter (UC Berkeley) y Prof. Hyoungshick Kim (Universidad Sungkyunkwan). Credit: KAIST"
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores afirman que las plataformas necesitan herramientas para detectar y prevenir campañas coordinadas, no solo etiquetas en comentarios individuales. El artículo, \"Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections\", se presentó en EMNLP 2026 en Budapest."
+        }
+      ]
+    },
+    "science/tooluniverse-nature-methods": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
+          "cap": "Fig. 1: plataforma ToolUniverse."
+        },
+        {
+          "t": "p",
+          "x": "Los científicos de IA son agentes de IA impulsados por grandes modelos de lenguaje conversacionales que realizan análisis complejos llamando a herramientas científicas, consultando conjuntos de datos e interactuando con sistemas experimentales, otros agentes e investigadores. Pese al rápido avance, la mayoría están hechos a medida y son difíciles de reutilizar porque carecen de interfaces estandarizadas para herramientas y datos."
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse define un estándar de interacción entre IA y herramientas que cada herramienta implementa. A julio de 2026, su catálogo reúne 454 entradas de API o servicios de origen y 167 paquetes de software distintos. Cada herramienta especifica en lenguaje natural su uso previsto, un esquema tipado de entrada/salida y un formato de invocación independiente del back-end, de modo que la misma llamada puede ejecutar una biblioteca de Python, un modelo de aprendizaje automático, un endpoint de datos o un instrumento de laboratorio. Las herramientas son accesibles mediante más de 130 habilidades científicas."
+        },
+        {
+          "t": "p",
+          "x": "ToolUniverse es de código abierto bajo Apache License 2.0, se instala con pip install tooluniverse y ofrece un conector de Model Context Protocol (MCP) en aiscientist.tools/mcp."
+        }
+      ]
+    },
+    "science/science-quanta-math-avalanche": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Lede-scaled.webp"
+        },
+        {
+          "t": "p",
+          "x": "El ritmo de los descubrimientos generados por IA (AI-generated) es tan rápido que OpenAI y Anthropic actualizan con frecuencia, y sin anunciarlo, repositorios de código en línea con nuevas pruebas. El inicio de diciembre ha reflejado este tumultuoso estado de cosas."
+        },
+        {
+          "t": "p",
+          "x": "El 2 de diciembre, Anthropic encontró un contraejemplo que resolvió el problema del subespacio invariante. Terence Tao, de UCLA, lo calificó de \"sorprendentemente elemental; todavía estoy estudiando a fondo la prueba para entenderla por completo\"."
+        },
+        {
+          "t": "p",
+          "x": "El 4 de diciembre, OpenAI refutó la conjetura suave de Poincaré en cuatro dimensiones y obtuvo además una prueba formal del resultado de Michael Freedman de 1981."
+        },
+        {
+          "t": "p",
+          "x": "El 6 de diciembre, János Kollár y Bhargav Bhatt, de Princeton, anunciaron que una persona anónima les había enviado 4.5 millones de líneas de código Lean (4.5-million-line) que demuestran la resolución de singularidades en un contexto enormemente general."
+        },
+        {
+          "t": "p",
+          "x": "El 7 de diciembre, Levent Alpöge, de Anthropic, \"usando intensamente Claude\", anunció importantes resultados de teoría de números, entre ellos la conjetura abc; ha publicado 41 enunciados formales, pero no las pruebas."
+        },
+        {
+          "t": "p",
+          "x": "\"La humanidad está presenciando el nacimiento de algo verdaderamente extraordinario, algo que a mí me parece un oráculo alienígena\", dijo Max Lieblich, de la Universidad de Washington."
+        }
+      ]
+    },
+    "science/animal-xprize-bioacoustics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
+          "cap": "Los participantes de un nuevo XPRIZE tendrán tres años para demostrar una comunicación bidireccional, voluntaria y repetible con animales salvajes."
+        },
+        {
+          "t": "p",
+          "x": "La XPRIZE Foundation lanzó un desafío de $10-million para lograr la comunicación bidireccional con animales salvajes. El director del premio, Kev Marriott, calculó al principio que los investigadores necesitarían cinco años, pero los donantes tenían una visión más optimista de cuánto más rápido podría avanzar la ciencia con la inteligencia artificial, así que el plazo se redujo a tres años."
+        },
+        {
+          "t": "p",
+          "x": "Marriott prevé que se inscriban unos 300 equipos; hasta 100 tendrán dos años para lograr un \"apretón de manos\", y diez finalistas, un año más para mostrar intercambios voluntarios y repetibles con animales salvajes usando el propio sistema de comunicación del animal."
+        },
+        {
+          "t": "p",
+          "x": "La IA ha acelerado la búsqueda de patrones, como el trabajo de Project CETI sobre los chasquidos de los cachalotes, pero gran parte del avance equivale a \"reconocimiento sin comprensión\", dice Federico Rossano, de UC San Diego."
+        },
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/715ec89a-bec5-436e-9309-b699718083b9/palmer-luckey.jpg?m=1797007290.037&w=900",
+          "cap": "Palmer Luckey, principal financiador de XPRIZE Interspecies Communication."
+        },
+        {
+          "t": "p",
+          "x": "El principal financiador del premio es Palmer Luckey, cofundador de Anduril. El Earth Species Project dijo que no participará, citando los vínculos militares de Luckey y la preocupación de que la competición \"premie la rapidez por encima del cuidado y la integridad científica\". \"Creo que no se alcanzará lo que la mayoría de la gente define como hablar con animales\", dice Yossi Yovel, de la Universidad de Tel Aviv."
+        }
+      ]
+    },
+    "science/science-brain-ei-lifespan": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nature Methods destaca un estudio en el que una red neuronal profunda, DELSSOME, sustituye la integración numérica repetida que suelen requerir los modelos biofísicos de circuitos cerebrales. En lugar de integrar las ecuaciones, predice directamente si un conjunto de parámetros produce dinámicas cerebrales realistas."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03294-5/MediaObjects/41592_2026_3294_Fig1_HTML.png",
+          "cap": "Fig. 1: equilibrio E/I cortical a lo largo de la vida humana."
+        },
+        {
+          "t": "p",
+          "x": "En tres modelos de circuitos a gran escala, el método logra una aceleración de 1,500-8,000x al juzgar el realismo del modelo y, dentro de una estrategia de optimización evolutiva, estima parámetros 50-100x más rápido sin perder coincidencia con la integración numérica. Eso hace viable el ajuste individual a escala poblacional."
+        },
+        {
+          "t": "p",
+          "x": "Aplicado a 12,005 personas de 4.5 a 98.4 años procedentes de 14 conjuntos de datos, el enfoque ofrece trayectorias normativas de por vida de la razón excitación/inhibición cortical y revela diferencias por sexo y patrones propios de cada red. Se publicó el 7 de diciembre de 2026 como Research Briefing que resume a Zeng, T. et al., Nat. Methods (2026)."
+        }
+      ]
     }
   }
 }

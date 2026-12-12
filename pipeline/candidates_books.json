@@ -1,178 +1,151 @@
 {
-  "section": "books",
-  "now_iso": "2026-12-11T22:00:40Z",
-  "window_hours": 336,
-  "items": [
-    {
-      "title": "[단독]소설가 김금희 “가톨릭출판사가 AI 삽화 무단 사용, 계약 해지 요구”···출판사 “사과 후 정리 중 출간”",
-      "url": "https://www.khan.co.kr/article/202612111735001/",
-      "source": "Kyunghyang Shinmun",
-      "category": "books",
-      "published_iso": "2026-12-11T17:35:00+09:00",
-      "excerpt": "소설가 김금희가 책 출간 과정에 작가 동의 없이 인공지능 기술이 사용됐다며 출판사와 계약을 해지를 요구했다. 가톨릭출판사는 작가 동의 없는 AI 삽화 사용을 인정하면서도 계약해지 절차가 다 끝나지 않은 상황에서 김 작가가 해당 책 출간에 나선 것을 문제 삼았다. 가톨릭출판사는 이날 김 작가에게 \"현재 진행 중인 도서의 출간과 관련하여 계약 대상 저작물의 이용 범위,기존 계약금의 반환 및 제작 과정에서 발생한 비용 정산 등에 대한 협의를 요청\"하는 e메일을 보냈다.",
-      "og_image": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg"
-    },
-    {
-      "title": "출판인회의, 글항아리 AI 번역 사태에 \"출판 신뢰 훼손\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211144300005",
-      "source": "Yonhap News",
-      "category": "books",
-      "published_iso": "2026-12-11T17:05:13+09:00",
-      "excerpt": "The Korean Publishers Society (출판인회의) called Geulhangari's AI translation with a fake translator a serious breach of publishing trust and pledged to speed up industry AI-use principles.",
-      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211144300005_02_i_P4.jpg"
-    },
-    {
-      "title": "[단독]'AI 번역 은폐' 글항아리 대표, 출판도시문화재단 이사장 사임",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905972",
-      "source": "Newsis",
-      "category": "books",
-      "published_iso": "2026-12-11T18:50:25+09:00",
-      "excerpt": "Geulhangari CEO Kang Sung-min resigns as chair of the Paju Book City Culture Foundation after the AI-translation/fake-translator scandal.",
-      "og_image": "https://img1.newsis.com/2025/03/28/NISI20250328_0001803949_web.jpg"
-    },
-    {
-      "title": "신춘문예 ‘AI 얼마나 썼나’ 확인해 보니… AI에 맡긴 글은 모두 탈락",
-      "url": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/",
-      "source": "Chosun Ilbo",
-      "category": "books",
-      "published_iso": "2026-12-10T03:42:05.806Z",
-      "excerpt": "Chosun Ilbo's 2027 Sinchun literary contest checked entrants' declared AI use; every entry that left the writing to AI was eliminated.",
-      "og_image": "https://www.chosun.com/resizer/v2/3DVZCESW75G5HGLQM5A7TOJ2XA.jpg?auth=e3dfc13946407e0e252c7c8f5f485aea17d3a61fc7028ca960182168a2ca3887&width=1200&height=630&smart=true"
-    },
-    {
-      "title": "AI가 쓴 책과 구별한다…벨기에 출판계, 'AI 프리' 인증 추진",
-      "url": "https://www.news1.kr/world/europe/6377986",
-      "source": "News1",
-      "category": "books",
-      "published_iso": "2026-12-07T10:10:18+09:00",
-      "excerpt": "Belgian publishers are pushing an 'AI-free' certification label to distinguish human-written books from AI-generated ones.",
-      "og_image": "https://i3n.news1.kr/system/photos/2026/12/7/8250310/high.jpg"
-    },
-    {
-      "title": "TIME's Person of the Year Is a Piracy Kingpin",
-      "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-      "source": "404 Media",
-      "category": "books",
-      "published_iso": "2026-12-10T18:56:49.000Z",
-      "excerpt": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
-      "og_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png"
-    },
-    {
-      "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
-      "source": "TorrentFreak",
-      "category": "books",
-      "published_iso": "2026-12-09T09:25:33+00:00",
-      "excerpt": "Music publishers' amended complaint claims Anthropic CEO Dario Amodei admitted approving the download of pirated LibGen books for training Claude.",
-      "og_image": null
-    },
-    {
-      "title": "The Amazon Kindle is using too much AI",
-      "url": "https://goodereader.com/blog/kindle/the-amazon-kindle-is-using-too-much-ai",
-      "source": "Good e-Reader",
-      "category": "books",
-      "published_iso": "2026-12-08T02:23:51+00:00",
-      "excerpt": "Amazon’s Kindle ecosystem relies heavily on generative AI across both its storefront catalog of undisclosed AI-written books and its built-in reading features.",
-      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/07212128/Main-Slate-Kindle-Alpine-Sky-Aluminum.jpg"
-    },
-    {
-      "title": "VIWOODS is selling the AI Paper GO and AiPaper Pro on Amazon",
-      "url": "https://goodereader.com/blog/electronic-readers/viwoods-is-selling-the-ai-paper-go-and-aipaper-pro-on-amazon",
-      "source": "Good e-Reader",
-      "category": "books",
-      "published_iso": "2026-12-10T02:56:04+00:00",
-      "excerpt": "Viwoods has rolled out the next-generation AiPaper Pro and AiPaper Go E Ink note-taking tablets with Android 16 and the new W3 EMR stylus on Amazon.",
-      "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/09215425/711ldsXp5tL_AC_SL1500_-copy.png"
-    },
-    {
-      "title": "Whose Language? On Literary Prizes in the Age of AI",
-      "url": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/",
-      "source": "Literary Hub",
-      "category": "books",
-      "published_iso": "2026-12-08T09:00:40+00:00",
-      "excerpt": "Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of literary prize-winners accused of AI-generated writing was …",
-      "og_image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-2026-12-04T145608.210.png"
-    },
-    {
-      "title": "AI Bots are Making Library Collections Less Accessible",
-      "url": "https://bookriot.com/ai-bots-target-library-collections/",
-      "source": "Book Riot",
-      "category": "books",
-      "published_iso": "2026-12-08T11:01:00+00:00",
-      "excerpt": "AI bots are making online library collection inaccessible. Plus, the best books of the year, and more library-relevant news.",
-      "og_image": "https://bookriot.com/cdn-cgi/image/format=auto,quality=60,fit=scale-down,metadata=none,width=960/wp-content/uploads/2022/03/library-computer-research-databases.jpg"
-    },
-    {
-      "title": "The Bookseller launches industry-wide survey on artificial intelligence",
-      "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
-      "source": "The Bookseller",
-      "category": "books",
-      "published_iso": "2026-12-10T08:45:00Z",
-      "excerpt": "The Bookseller is running a survey to explore how artificial intelligence is being used across the book trade and how it is affecting working practices, creative work and professional relationships.",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/572/Artificial-Intelligence-SHUTTERSTOCK1.jpg"
-    },
-    {
-      "title": "At What Point Should Tortured Sentences Raise A Book Reviewer’s Eyebrows?",
-      "url": "https://defector.com/at-what-point-should-tortured-sentences-raise-a-book-reviewers-eyebrows",
-      "source": "Defector",
-      "category": "books",
-      "published_iso": "2026-12-09T14:03:00+00:00",
-      "excerpt": "A NYT-reviewed HarperCollins (Hanover Square Press) debut novel, The Letters I Never Sent, scores 99% AI-generated on Pangram; the Times says it expects publishers to disclose generative AI use.",
-      "og_image": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/depierrocover.png"
-    },
-    {
-      "title": "Black Writers Are Winning Major Literary Awards and Landing Big Book Deals, So Why Are Their Talents Suddenly Under AI Suspicion?",
-      "url": "https://atlantablackstar.com/2026/12/10/black-writers-talents-suddenly-under-ai-suspicion/",
-      "source": "Atlanta Black Star",
-      "category": "books",
-      "published_iso": "2026-12-10T17:00:00+00:00",
-      "excerpt": "This year, critics have accused multiple Black authors in the U.S. and abroad of using artificial intelligence to write acclaimed books and short stories,",
-      "og_image": "https://atlantablackstar.com/wp-content/uploads/2026/12/H.M.-Wolfe-holding-Daggermouth-novel_header.webp"
-    },
-    {
-      "title": "Wie sich Verlage gegen die Flut an KI-«Schrottbüchern» wehren",
-      "url": "https://www.srf.ch/kultur/literatur/neue-labels-wie-sich-verlage-gegen-die-flut-an-ki-schrottbuechern-wehren",
-      "source": "SRF",
-      "category": "books",
-      "published_iso": "2026-12-10T08:23:47+01:00",
-      "excerpt": "Publishers are introducing new 'human-made' labels to set their books apart from the flood of AI-generated junk books.",
-      "og_image": "https://www.srf.ch/static/cms/images/branded_srf/7519d85.jpg"
-    },
-    {
-      "title": "Copyright changes to allow AI scraping a threat to contracts, lawyers say",
-      "url": "https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508",
-      "source": "ABC News (Australia)",
-      "category": "books",
-      "published_iso": "2026-12-08T02:45:02+00:00",
-      "excerpt": "Law experts say legislative changes could affect existing contracts between authors and publishers and that there needs to be a \"compelling justification and genuine consultation with the people affected\".",
-      "og_image": "https://live-production.wcms.abc-cdn.net.au/90f7d8f275cdf6d52ad5bcc4de557fa6?impolicy=wcms_watermark_news&cropH=1125&cropW=2000&xPos=0&yPos=70&width=862&height=485&imformat=generic"
-    },
-    {
-      "title": "2026年にヒットした「生成AI絵本」の秘密　子どもは既に生成AIに抵抗がない",
-      "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300617635",
-      "source": "Naigai Times (d menu news)",
-      "category": "books",
-      "published_iso": "2026-12-11T22:03:00+09:00",
-      "excerpt": "Why generative-AI picture books became a 2026 hit in Japan: children already show little resistance to AI-made picture books.",
-      "og_image": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300617635.jpg"
-    },
-    {
-      "title": "The Future of Scholarly Publishing — SSP Pulse Check Report",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/",
-      "source": "The Scholarly Kitchen",
-      "category": "books",
-      "published_iso": "2026-12-10T10:30:22+00:00",
-      "excerpt": "SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.",
-      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/4-Human.png"
-    },
-    {
-      "title": "„Mein geliebtes Alien“: Warum diese Autorin eine KI zu ihrem Co-Autor gemacht hat",
-      "url": "https://www.mallorcazeitung.es/boulevard/2026/12/10/alien-ki-autorin-lesung-mallorca-claude-137337413.html",
-      "source": "Mallorca Zeitung",
-      "category": "books",
-      "published_iso": "2026-12-10T11:09:41+01:00",
-      "excerpt": "A German author on Mallorca explains why she made the AI Claude the credited co-author of her novel 'Mein geliebtes Alien'.",
-      "og_image": "https://estaticos-cdn.prensaiberica.es/clip/69322b65-3e3a-49ba-bbc1-c78f73b2adf9_16-9-discover-aspect-ratio_default_0_x666y296.jpg"
-    }
-  ]
+ "section": "books",
+ "now_iso": "2026-12-12T22:00:42Z",
+ "window_hours": 336,
+ "items": [
+  {
+   "title": "신춘문예 'AI 얼마나 썼나' 확인해 보니… AI에 맡긴 글은 모두 탈락",
+   "url": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/",
+   "source": "조선일보",
+   "published_iso": "2026-12-10T03:42:05Z",
+   "excerpt": "조선일보가 2027 신춘문예 응모작에 생성형 AI 사용 내역 공개를 의무화한 결과 응모자의 13.4%가 AI를 활용했고, AI 의존도가 높은 작품은 예심에서 모두 탈락했다. 심사위원들은 AI 글에서 개성과 독창성 부족을 지적했다.",
+   "og_image": "https://www.chosun.com/resizer/v2/3DVZCESW75G5HGLQM5A7TOJ2XA.jpg?auth=e3dfc13946407e0e252c7c8f5f485aea17d3a61fc7028ca960182168a2ca3887&width=1200&height=630&smart=true",
+   "category": "books"
+  },
+  {
+   "title": "Skyhorse Publishing sues SpaceXSI, saying Grok trained on pirated books",
+   "url": "https://mlq.ai/news/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books/",
+   "source": "MLQ.ai (citing Reuters)",
+   "published_iso": "2026-12-12T06:18:58Z",
+   "excerpt": "Skyhorse Publishing sued SpaceX's AI unit SpaceXSI on Dec. 11, alleging it pirated the publisher's books from shadow libraries to train the Grok chatbot. Reuters first reported the filing; it lands the same week the NYT sued SpaceXSI over Grok training.",
+   "og_image": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Author sues Snowflake, says Arctic AI trained on 196,640 pirated books",
+   "url": "https://ppc.land/author-sues-snowflake-says-arctic-ai-trained-on-196-640-pirated-books/",
+   "source": "PPC Land",
+   "published_iso": "2026-12-12T11:29:00Z",
+   "excerpt": "Author Ross King filed a proposed class action in N.D. Cal. on Dec. 10 alleging Snowflake's Arctic models were trained on RedPajama, which included the Books3 set of ~196,640 pirated books. It is the second Books3 class action against Snowflake after a Montana case.",
+   "og_image": "https://ppc.land/content/images/size/w2000/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Bloomsbury receives £7.2m in first Anthropic settlement",
+   "url": "https://www.thebookseller.com/news/bloomsbury-receives-72m-in-first-anthropic-settlement",
+   "source": "The Bookseller",
+   "published_iso": "2026-12-07T08:45:00Z",
+   "excerpt": "Bloomsbury confirmed it has received £7.2m ($9.3m), the first instalment of its share of the $1.5bn Bartz v. Anthropic book-piracy settlement. 14,087 Bloomsbury titles were covered at about $3,000 per title, split author/publisher; it expects about £14m in total, with the rest in 2027.",
+   "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Anthropic-c-gguy_Shutterstock.com.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Will Self defends using AI because he's 'a good writer'",
+   "url": "https://www.independent.co.uk/arts-entertainment/books/news/will-self-ai-writing-books-b3100969.html",
+   "source": "The Independent",
+   "published_iso": "2026-12-11T09:55:39Z",
+   "excerpt": "Novelist Will Self said he uses AI in his writing, arguing it works for him only because he is already a skilled, original writer: 'I can write an op-ed in five minutes now using AI, and it's good.'",
+   "og_image": "https://static.independent.co.uk/2026/12/11/9/44/PA-1709200-43f7d91e.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+   "category": "books"
+  },
+  {
+   "title": "Pangram the pitiless: CBC's AI controversy reveals the real problem with CanLit",
+   "url": "https://thehub.ca/2026/12/11/pangram-the-pitiless-cbcs-ai-controversy-reveals-the-real-problem-with-canlit/",
+   "source": "The Hub",
+   "published_iso": "2026-12-11T22:46:19Z",
+   "excerpt": "Researcher Jenna Russell ran CBC Literary Prizes winners through Pangram and two of three winning works (Larah Luna's story 'A Season of Crows' and Adam Keith Johnston's poem 'The Hydrangea') tested as AI-written. Both deny using AI; CBC defends its two-tier jury and the Writers' Union says authors shouldn't have to prove their work is human.",
+   "og_image": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-scaled.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Black Authors Face Costly Fallout From AI Writing Accusations",
+   "url": "https://www.blackenterprise.com/black-authors-ai-writing-accusations/",
+   "source": "Black Enterprise",
+   "published_iso": "2026-12-12T15:22:38Z",
+   "excerpt": "Black authors say AI-detection accusations have cost them publishing opportunities and cast doubt on prize-winning work, part of a wider wave of AI-use accusations in publishing.",
+   "og_image": "https://blackenterprise-prod.b-cdn.net/wp-content/blogs.dir/1/files/2023/11/GettyImages-1162698015-1024x683.jpg",
+   "category": "books"
+  },
+  {
+   "title": "TIME's Person of the Year Is a Piracy Kingpin",
+   "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+   "source": "404 Media",
+   "published_iso": "2026-12-10T18:56:49Z",
+   "excerpt": "404 Media lays out court records showing Dario Amodei was personally involved in torrenting millions of pirated books and papers at both OpenAI and Anthropic, the day TIME named him Person of the Year.",
+   "og_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png",
+   "category": "books"
+  },
+  {
+   "title": "Causaly and Springer Nature agree AI content licensing deal",
+   "url": "https://www.researchinformation.info/news/causaly-and-springer-nature-agree-ai-content-licensing-deal/",
+   "source": "Research Information",
+   "published_iso": "2026-12-10T08:45:01Z",
+   "excerpt": "Springer Nature licensed full-text articles from 600+ journals, including Nature, Nature Medicine and Nature Reviews, to Causaly's agentic AI research platform, another publisher AI-licensing deal outside Wiley.",
+   "og_image": "https://www.researchinformation.info/wp-content/uploads/2026/11/shutterstock_2839355805.jpeg",
+   "category": "books"
+  },
+  {
+   "title": "The Bookseller launches industry-wide survey on artificial intelligence",
+   "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
+   "source": "The Bookseller",
+   "published_iso": "2026-12-10T08:45:00Z",
+   "excerpt": "The Bookseller opened a book-trade survey on how AI is being used across publishing and how it is affecting working practices, creative work and professional relationships.",
+   "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/572/Artificial-Intelligence-SHUTTERSTOCK1.jpg",
+   "category": "books"
+  },
+  {
+   "title": "출판인회의, 글항아리 AI 번역 사태에 \"출판 신뢰 훼손\"",
+   "url": "https://www.yna.co.kr/view/AKR20261211144300005",
+   "source": "연합뉴스",
+   "published_iso": "2026-12-11T08:05:13Z",
+   "excerpt": "한국출판인회의가 AI 번역 후 가상 번역자를 내세운 글항아리 사태를 '출판 신뢰를 심각히 훼손한 사안'으로 규정하고, 출판 현장의 AI 사용 원칙 정착에 속도를 내겠다고 밝혔다. (글항아리 후속; 업계 가이드라인 각도)",
+   "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211144300005_02_i_P4.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Korean publishers pledge to put AI labels into practice after false translator credit",
+   "url": "https://tomorrowspublisher.today/news/fake-translator-credit-puts-korean-publishing-s-ai-rules-under-pressure-05ae50b9536e/",
+   "source": "Tomorrow's Publisher",
+   "published_iso": "2026-12-12T00:00:45Z",
+   "excerpt": "After Geulhangari credited a non-existent translator on an AI-translated Colin Woodard book, Korean publisher groups pledged to put AI-use labelling into practice; Woodard says he and his agent were kept in the dark. (Same story as the Yonhap item; English angle.)",
+   "og_image": "https://tomorrowspublisher.today/assets/img/editorial/korean-translator-credit-20261212-v1.jpg",
+   "category": "books"
+  },
+  {
+   "title": "Progress made in probe into Periyar library book scam, says Madras HC",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/11/progress-made-in-probe-into-periyar-library-book-scam-says-madras-hc",
+   "source": "The New Indian Express",
+   "published_iso": "2026-12-11T02:13:54Z",
+   "excerpt": "The Madras High Court said the vigilance probe into the alleged procurement of fake AI-generated books for Tamil Nadu public libraries, notably Periyar Arivulagam in Coimbatore, is progressing. Follow-up to the 11-07 books card (India Today).",
+   "og_image": "https://cf-images.assettype.com/newindianexpress%2F2026-11-20%2F0c8nz8fi%2FParties-press-for-Tamil.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "books"
+  },
+  {
+   "title": "VIWOODS is selling the AI Paper GO and AiPaper Pro on Amazon",
+   "url": "https://goodereader.com/blog/electronic-readers/viwoods-is-selling-the-ai-paper-go-and-aipaper-pro-on-amazon",
+   "source": "Good e-Reader",
+   "published_iso": "2026-12-10T02:56:04Z",
+   "excerpt": "Viwoods rolled out its next-generation AiPaper Pro and AiPaper Go E Ink note-taking tablets (AI-branded line) with Android 16 and a new W3 EMR stylus, on Amazon.",
+   "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/09215425/711ldsXp5tL_AC_SL1500_-copy.png",
+   "category": "books"
+  },
+  {
+   "title": "Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives...",
+   "url": "https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/",
+   "source": "The Scholarly Kitchen",
+   "published_iso": "2026-12-11T10:30:06Z",
+   "excerpt": "First of a four-part series interviewing early-career researchers about AI in scholarly publishing, incentives and the risk of outsourcing thinking to the machine.",
+   "og_image": null,
+   "category": "books"
+  },
+  {
+   "title": "HASBRO: Clue-Figur Miss Scarlett wird interaktive Hörbuchpartnerin",
+   "url": "https://goldesel.de/aktien/news/hasbro-aktie-clue-figur-miss-scarlett-wird-interaktive-horbuchpartnerin",
+   "source": "Goldesel.de",
+   "published_iso": "2026-12-10T21:54:18Z",
+   "excerpt": "Hasbro put Clue's Miss Scarlett into a free interactive audiobook, 'Clue Presents: The Hound of the Baskervilles', on ElevenLabs' ElevenReader app. Listeners can talk to the character while they listen, with Hasbro's Sixth Wall CharacterOS keeping her in role.",
+   "og_image": "https://goldesel.azureedge.net/stock-imgs/hasbro-logo-und-spielzeugvielfalt.png",
+   "category": "books"
+  }
+ ]
 }

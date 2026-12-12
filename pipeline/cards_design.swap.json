@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "section": "design",
+  "cards": [
+    {
+      "id": "tripo-polipop-sketch-print",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Tripo's Polipop turns sketches\ninto print-ready parts",
+      "body": "Tripo's Polipop agent turned All3DP's rough hand-drawn sketch into a dimensionally accurate, print-ready part.",
+      "mini_headline": "Polipop: sketch to printable part",
+      "tool": "Text-to-CAD",
+      "source": "All3DP",
+      "url": "https://all3dp.com/4/tripo-launches-polipop-an-ai-agent-that-promises-print-ready-parts-for-your-printer/",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+            "cap": "Screenshot: Polipop"
+          },
+          {
+            "t": "p",
+            "x": "Described as an \"AI agent that turns any idea into a 3D print\", Tripo's Polipop outputs printer-friendly 3MFs, designed with the constraints of the printer in mind. You first pick your 3D printer brand, model and configuration, then prompt with text, images, PDFs or existing 3D models."
+          },
+          {
+            "t": "p",
+            "x": "All3DP gave it a notebook sketch plus a half detailed text prompt for a part meant to fit a standard piece of IKEA furniture: two pegs of a specific size and distance apart, and two perpendicular passthroughs for dowels."
+          },
+          {
+            "t": "img",
+            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+            "cap": "A prompt that amounted to a napkin sketch and description (Screenshot: Polipop)"
+          },
+          {
+            "t": "p",
+            "x": "Polipop produced a printable file for the Bambu Lab H3C, assumed the bracket would hold weight and raised the infill and wall count. \"It gave me pretty much exactly what I would have made in a CAD program,\" albeit with filets nobody asked for."
+          },
+          {
+            "t": "img",
+            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+            "cap": "All of the specced features are accurate to the sketch (Source: All3DP)"
+          },
+          {
+            "t": "p",
+            "x": "Tripo says the agent combines its organic generative models with CAD operations; the printability check runs the model through slicing software and inspects the G-code for problems."
+          },
+          {
+            "t": "img",
+            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+            "cap": "The model, dimensioned appropriately (Screenshot: Polipop)"
+          },
+          {
+            "t": "p",
+            "x": "The first generation cost 19 credits; new users get 200. Paid plans start at $9.99/month, and selling prints requires the $32.99/month Pro plan."
+          }
+        ]
+      }
+    }
+  ]
+}

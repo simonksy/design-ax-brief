@@ -17577,6 +17577,128 @@
           "x": "두 회사는 시험판 이용 현황과 독자 의견을 보며 영어 번역 표시 방식과 번역 품질을 손볼 계획이다."
         }
       ]
+    },
+    "books/skyhorse-grok-piracy-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mlq.ai/media/news_images/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Reuters 보도에 따르면 Simon & Schuster가 유통하는 독립 출판사 Skyhorse Publishing이 12월 11일 금요일 SpaceX의 인공지능 부문을 고소했다. 회사가 자사 책으로 Grok 챗봇을 학습시켰다는 주장이다."
+        },
+        {
+          "t": "p",
+          "x": "소장은 SpaceX Super Intelligence Corp를 상대로 US District Court for the Northern District of California(캘리포니아 북부 연방지방법원)에 접수됐다. 회사가 사람의 프롬프트에 답하도록 Grok을 가르치려고 Skyhorse의 저작물을 \"그림자 도서관\"에서 \"해적질\"했다는 내용이다. 저작권 침해를 이유로 액수를 밝히지 않은 금전 배상을 청구했다."
+        },
+        {
+          "t": "p",
+          "x": "Skyhorse가 보유한 책은 12,000권이 넘는다. 소장에 따르면 상당수가 요리, 원예, 플라이 타잉, 공예, 아웃도어 같은 주제를 다룬 실용서와 안내서다."
+        },
+        {
+          "t": "p",
+          "x": "SpaceXSI 대변인은 논평 요청에 곧바로 답하지 않았다고 보도는 전했다."
+        },
+        {
+          "t": "p",
+          "x": "불과 며칠 전에는 The New York Times가 같은 SpaceX 부문을 고소했다. Grok이 자사 기사 수백만 건을 학습했다는 이유였다."
+        }
+      ]
+    },
+    "books/snowflake-arctic-books3-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/snowflake-arctic-ai-books3-ross-king-lawsuit-196640-pirated-books-book-snowman-eyepatch.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Brunelleschi's Dome과 Michelangelo and the Pope's Ceiling의 저자 Ross King이 2026년 12월 10일 Snowflake Inc.에 집단소송을 걸었다. 해적판 도서 약 196,640권이 든 데이터셋으로 회사가 Arctic AI 모델을 학습시켰다는 것이다."
+        },
+        {
+          "t": "p",
+          "x": "소장에 따르면 Books3는 RedPajama에 “통째로 포함됐다”. 원고 측은 Snowflake가 2024년 4월 24일 출시한 Arctic을 개발하려고 “이 저작물들을 반복해서 내려받고 복제하고 처리했다”고 주장한다. King의 책 여섯 권도 “Books3 데이터셋에 올라 있다”고 소장은 적었다."
+        },
+        {
+          "t": "p",
+          "x": "청구 사유는 직접적 저작권 침해 한 건이다. 법정 손해배상액은 저작물당 $750에서 $30,000이다. 196,640권 전체로 따지면 최저액만 약 $147.5 million 에 이른다. 소장이 아니라 PPC Land가 계산한 수치다."
+        },
+        {
+          "t": "p",
+          "x": "Snowflake가 Books3로 집단소송을 당한 건 이번이 두 번째다. 앞서 Darius H. James가 Montana에서 낸 소송은 지금 증거개시 단계다. Snowflake는 그 소송에서 가중치를 공개한 Arctic 모델 학습에 Books3를 쓴 일을 “전형적인 공정 이용”이라고 했다."
+        }
+      ]
+    },
+    "books/cbc-prize-pangram-flags": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehub.ca/wp-content/uploads/2026/12/CP2603242-2048x1467.jpg",
+          "cap": "2011년 1월 7일 Ottawa의 책장에 꽂힌 책. Sean Kilpatrick/The Canadian Press."
+        },
+        {
+          "t": "p",
+          "x": "올해 CBC 문학상 수상작 세 편 중 단편소설(“A Season of Crows”)과 시(“The Hydrangea”) 두 편에 AI로 썼다는 의혹이 일었다. 미국 AI 연구자 Jenna Russell이 이 작품들을 AI 탐지기 Pangram으로 검사했다."
+        },
+        {
+          "t": "p",
+          "x": "두 수상자는 AI 사용을 부인했지만 National Post 인터뷰에는 응하지 않았다. CBC는 “엄격한 두 단계 심사 과정”을 옹호했다. Writers' Union 대표 John Degan은 “작품이 사람의 것임을 증명할 책임은 작가에게 없다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Russell 팀은 구조와 내용을 분석하는 StoryScope도 돌렸는데, “A Season of Crows”는 내용에서도 AI-written 판정이 나왔다. 칼럼니스트 Jack Mitchell이 다른 단편소설 최종 후보작들을 Pangram에 넣어 보니 모두 100퍼센트 사람이 쓴 글로 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "Mitchell이 보기에 진짜 스캔들은 심사 쪽이다. AI 문체가 2026년 CanLit 심사위원단이 찾는 바로 그 문체와 완벽하게 맞아떨어진다는 지적이다."
+        }
+      ]
+    },
+    "books/hasbro-scarlett-elevenreader": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "대화형 오디오북 「Clue Presents: The Hound of the Baskervilles」는 Arthur Conan Doyle의 셜록 홈스 이야기(Sherlock-Holmes-Geschichte)와 Hasbro의 추리 게임 Clue를 엮었다. 이용자는 듣는 도중 처음으로 Miss Scarlett와 이야기를 나눌 수 있다. 오디오북은 ElevenReader 앱에서 무료로 들을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "여기 쓰인 CharacterOS는 Hasbro의 Sixth Wall이 제공한다. 디지털 캐릭터가 제 성격과 역할에서 벗어나지 않게 붙잡아 두는 시스템이다. Hasbro는 2026년 6월 라이선스 캐릭터 경험을 위한 AI 스튜디오(KI-Studio)로 Sixth Wall을 세우고 ElevenLabs와 손잡았다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "Hasbro가 노리는 것은 잘 알려진 브랜드를 장난감과 전통 게임 밖 디지털 엔터테인먼트로 넓히는 일이다. 다만 Hasbro는 이 프로젝트의 매출이나 재무 기여 수치를 발표에서 밝히지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Hasbro의 2026년 3분기 매출은 전년 동기보다 15퍼센트 늘었다. Wizards 및 Digital Gaming 부문은 31퍼센트 성장했다."
+        }
+      ]
+    },
+    "books/books-kimkeumhee-ai-illustration": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20250930.271c9f3e07df4083b2b1a311ed4a52d9_P2.jpg",
+          "cap": "소설가 김금희. 창비 제공"
+        },
+        {
+          "t": "p",
+          "x": "소설가 김금희의 책 출간 과정에서 출판사가 작가 동의 없이 인공지능(AI) 삽화를 넣은 것이 밝혀져 갈등이 벌어지고 있다. 최근 글항아리가 ‘가짜 AI 번역가’를 내세워 출판한 책이 논란이 되는 등 출판계에서 AI 사용을 둘러싼 문제가 연이어 불거지고 있다."
+        },
+        {
+          "t": "p",
+          "x": "해당 책은 가톨릭출판사에서 11월 중순 출간 예정이던 산문집 <작은 은총들>이다. 편집 과정에서 출판사가 저자 동의 없이 AI로 그린 삽화 25장을 본문에 삽입했다. 김 작가는 “항의했더니 AI로 생성한 그림이 맞았고, 책의 페이지 수를 늘리기 위해 넣었다고 했다”며 “작가로서 모멸감을 느꼈고 인간에 대한 존중이 전혀 없다고 생각했다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "김 작가는 가톨릭출판사에 계약 해지를 요구하며 계약금 반환 의사를 밝혔지만, 출판사가 한 달 넘도록 답하지 않았다고 했다. 이후 자신이 운영하는 페퍼로니 출판사에서 출간을 추진해, <작은 은총들>은 현재 사전 판매 중이며 출간 예정일은 오는 24일이다."
+        },
+        {
+          "t": "p",
+          "x": "가톨릭출판사는 “최종 확정되지 않은 본문 시안에 AI를 활용한 삽화가 포함되었으며, 사전에 충분한 설명과 소통이 이루어지지 못한 점에 대해 사과했다”며 저자의 계약 해지 요청에 따라 제작 작업을 중단했다고 밝혔다. 다만 계약 해지 절차가 완료되지 않은 상황에서 저자가 출간을 추진했다며, 계약 대상 저작물의 이용 범위, 기존 계약금의 반환, 제작 비용 정산 등에 대한 협의를 요청하는 e메일을 보냈다."
+        }
+      ]
     }
   }
 }

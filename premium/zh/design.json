@@ -15778,6 +15778,169 @@
           "x": "0:00 开场 · 0:16 原型中的动效帧自动播放设置 · 0:45 动效播放循环选项 · 1:16 过渡的缓动与时间变量 · 2:14 在 Appearance 面板中切换模式 · 2:42 用 Figma 智能体做原型 · 2:54 在画布上编写提示词 · 3:36 运行智能体 · 3:57 测试原型 · 4:30 结尾"
         }
       ]
+    },
+    "design/lovable-lovabench-apps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
+        },
+        {
+          "t": "p",
+          "x": "Lovable首次公开LovaBench的工作方式——这是它用来评估模型、提示词和检查点的内部基准测试。公开编程基准的分数并不能可靠预测模型在Lovable上的表现：有些模型得分很高，构建出的应用却不受用户喜欢。"
+        },
+        {
+          "t": "p",
+          "x": "LovaBench重建人们在Lovable上制作的各类应用。两个AI智能体模拟用户角色：一个在构建过程中回答问题，另一个作为评审在浏览器中测试完成的应用，检查工作流程以及不同屏幕尺寸下的设计与布局。每个样本都有各自的评分细则，锚定分数介于0到1之间。"
+        },
+        {
+          "t": "p",
+          "x": "应用被分为13个核心类别，LovaBench有意纳入比生产环境更高比例的复杂应用：Model A在LovaBench上耗时3.6分钟，在生产环境中为2.8分钟；Model B为7.6分钟对4.5分钟。对比用户反馈与评审结论可以发现，评审更看重交互与行为；依据生产反馈校准评审的工作仍在进行。"
+        },
+        {
+          "t": "p",
+          "x": "LovaBench如今是评估新模型、优化harness配置以及确定合适reasoning-effort（推理强度）级别的主要框架。下一个挑战是把这一信号延伸到首次构建之后，覆盖调试、集成和反复修改。"
+        }
+      ]
+    },
+    "design/tripo-polipop-sketch-print": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
+          "cap": "截图：Polipop"
+        },
+        {
+          "t": "p",
+          "x": "Tripo的Polipop被描述为“能把任何想法变成3D打印件的AI智能体”，它输出适合打印机的3MFs文件，设计时就考虑了打印机的限制。用户先选择3D打印机品牌、型号和配置，再用文本、图片、PDFs或现有3D模型输入提示。"
+        },
+        {
+          "t": "p",
+          "x": "All3DP给了它一张笔记本草图和一段半详细的文本提示，要求做一个与标准IKEA家具配合的零件：两根尺寸和间距特定的销钉，以及两个供木榫穿过的垂直通孔。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
+          "cap": "相当于一张餐巾纸草图加一段描述的提示（截图：Polipop）"
+        },
+        {
+          "t": "p",
+          "x": "Polipop为Bambu Lab H3C生成了可打印文件，并假定支架需要承重，因而提高了填充率和壁数。“它给出的几乎就是我会在CAD程序里做出的东西”，只是多了没人要求的圆角。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
+          "cap": "所有指定特征都与草图一致（来源：All3DP）"
+        },
+        {
+          "t": "p",
+          "x": "Tripo表示，该智能体将其有机生成模型与CAD操作相结合；可打印性检查会让模型经过切片软件处理，并检查G-code是否存在问题。"
+        },
+        {
+          "t": "img",
+          "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
+          "cap": "尺寸标注得当的模型（截图：Polipop）"
+        },
+        {
+          "t": "p",
+          "x": "首次生成消耗19个积分；新用户可获得200个积分。付费方案起价为每月$9.99，若要出售打印件，则需每月$32.99的Pro方案。"
+        }
+      ]
+    },
+    "design/siemens-designcenter-mcp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
+          "cap": "Designcenter MCP Server让受支持的LLMs能够连接Designcenter，同时让企业更好地掌控如何在设计与工程工作流中采用和集成AI"
+        },
+        {
+          "t": "p",
+          "x": "Siemens宣布更新其Designcenter软件组合，为产品开发工作流加入面向工程的Industrial AI，包括基于开放API（API-based）的Model Context Protocol（MCP）架构、限定领域的AI智能体、Copilot功能和自动化工具。Designcenter是Siemens工程软件组合的新名称，整合了此前与NX软件相关的功能。"
+        },
+        {
+          "t": "p",
+          "x": "受支持的AI应用和智能体通过Designcenter MCP服务器接入；结合Teamcenter中管理的工程数据，该系统让AI能够获取工程上下文，同时让企业掌控AI的采用方式。限定领域的智能体和Copilot功能帮助工程师理解不熟悉的设计、用自然语言检索工程知识、运行验证检查并自动生成文档。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
+          "cap": "Digital Thread Explorer让设计、仿真、制造和质量各环节的工程信息关系一目了然"
+        },
+        {
+          "t": "p",
+          "x": "基于浏览器的工程访问得到扩展，Designcenter Visualizer将基于CAD数据的照片级可视化带给更多相关方。Designcenter Solid Edge新增Design Copilot和Agentic Mode（Early Access Program），可执行文件导出、属性检查和图纸创建等任务。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
+          "cap": "Designcenter Visualizer让更多相关方能够使用基于精确CAD数据的照片级可视化。"
+        }
+      ]
+    },
+    "design/jyp-agent-experience-designer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+        },
+        {
+          "t": "p",
+          "x": "在海外持续出现将设计AI智能体行为与关系体验的人才作为独立岗位招聘的趋势之际，JYP娱乐旗下技术子公司Blue Garage于8日开始招聘“AI Artist / Agent Experience Designer”。根据Wanted上的招聘公告，该岗位负责设计AI艺人的行为原则和互动方式。如果说以往的UI·UX设计师处理的是界面和用户流程，那么这一岗位设计的是在屏幕之外说话、记忆并作出反应的AI如何运作。"
+        },
+        {
+          "t": "p",
+          "x": "主要工作是设计AI艺人的人设、分情境的判断和自主行为方式，并构建反映记忆与情感、与用户的关系以及情境脉络的信息结构和交互逻辑。需要把记住什么、忘记什么，关系加深后行为如何变化，AI主动搭话或结束对话的标准是什么，具体化为一个系统。工作还包括利用LLM API和提示词工程进行原型设计与体验验证，以及制定评估标准。"
+        },
+        {
+          "t": "p",
+          "x": "Salesforce在2025年将“智能体体验设计”提出为新的专业领域，Microsoft也在2026年发布了智能体设计指南。人工智能设计协会评价称，这是韩国国内首个明确列出智能体体验设计师的招聘案例，也是“宣告AX设计师时代到来的信号弹”。"
+        }
+      ]
+    },
+    "design/flora-ivy-assistant": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "P5P40dVJKKA"
+        },
+        {
+          "t": "p",
+          "x": "Ivy是你的创意助手。它能在Figma、Photoshop、After Effects、Blender、Premiere以及你已在使用的其他工具中工作，并以仍可编辑的文件交回成果。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/52c5a9cb51d34b61351ea88dd7ff11e125e32d7d-2400x1800.png",
+          "cap": "从情绪板到品牌宣传图像，由Ivy制作。"
+        },
+        {
+          "t": "p",
+          "x": "告诉Ivy你要做什么，再分享几张参考图。Ivy会打开应用、完成工作，并把每处改动放在单独的图层上，你可以保留、修改或撤销。整个过程都在一块无限画布上呈现；需要做决定时，Ivy会停下来询问。Ivy可免费使用，现已推出Mac应用（Apple silicon），Windows、网页版和移动版即将推出。"
+        },
+        {
+          "t": "p",
+          "x": "它支持Figma、Photoshop、Illustrator、InDesign和Paper；After Effects、Premiere Pro、DaVinci Resolve、Jitter和Remotion；Blender；Are.na、Savee和Notion；以及FLORA画布模型。Unity、Unreal Engine和Slack即将支持。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/18dceb17afd58adfb5aaf1e6464ac56d0fb959ec-1600x900.png",
+          "cap": "把网站截图重建为可编辑的Figma界面。"
+        },
+        {
+          "t": "p",
+          "x": "示例包括：在Figma中排出的二十个标志方向；一则适配所有投放位置、文字仍可编辑的广告；在Premiere中把30分钟录屏剪成带字幕的竖版短片；把静态Figma版式转为结构清晰的After Effects合成；把分镜搭建成Blender场景；以及把一张产品照片变成可重新拍摄的Blender模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/7d9d714384ab7faa904203221756010ad4d8f2a7-1600x900.png",
+          "cap": "将标志变成四种画幅比例的动画片尾卡。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/50it156u/marketing-migration/3d2247845539d504b8fdf947f1114c46afda2be8-1500x1204.png",
+          "cap": "从Blender预演到成片镜头。"
+        }
+      ]
     }
   }
 }

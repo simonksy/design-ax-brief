@@ -548,6 +548,148 @@
           "x": "适用范围：程序化工具调用以公开预览形式面向所有GitHub Copilot方案提供，默认关闭。在Copilot Business和Copilot Enterprise中，访问权限遵循组织现有的Copilot策略。"
         }
       ]
+    },
+    "develop/cloudflare-artifacts-repos": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare周四宣布，其Git兼容存储平台Artifacts在过去90天内增长了五倍，仓库数突破4000万，每月处理约15亿次操作。每天新建仓库超过500,000个，最繁忙的一天达到750,000个。Artifacts现已正式发布，免费套餐也可使用。"
+        },
+        {
+          "t": "p",
+          "x": "“与其让所有人都在一个庞大的代码库里工作，平台和智能体正在按需创建仓库：每个项目、每个智能体会话、每项任务都有一个新仓库，”Cloudflare的工程师写道。仓库大小的中位数仅为120 KB，各平台每天执行超过60,000次fork。每个仓库都有自己的Durable Object，配有独立的计算和SQLite存储。"
+        },
+        {
+          "t": "p",
+          "x": "通过APIs和Workers绑定进行的直接读取自9月初以来增长了200多倍，达到每天3000万次操作，且无需配置沙箱。每个短期令牌只绑定一个仓库。"
+        },
+        {
+          "t": "p",
+          "x": "Cloudflare用TypeScript重写了其Zig Git引擎gitty；gitty-js将Git对象直接流式写入SQLite。根据即将推出的定价，付费套餐客户每月可获得100,000个仓库，额外仓库每个一美分。"
+        }
+      ]
+    },
+    "develop/cloudsmith-skills-registry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith在November KubeCon上发布了AI Skills注册表，可将智能体技能和Claude插件作为带版本的软件包类型进行托管、缓存和管控。平台团队可以代理受信任的GitHub仓库，按名称和版本屏蔽单个技能或发布版本，并将技能拉取记录与其他制品写入同一审计日志。"
+        },
+        {
+          "t": "p",
+          "x": "Cloudsmith认为，未经审查的技能与未经审核的开源依赖具有同样的风险。每个发布版本都会获得语义化版本号或git提交SHA，外加SHA-256校验和。被屏蔽的技能在开发者执行pull或list时不会出现。Cloudsmith仓库还可以充当Claude Code插件市场。"
+        },
+        {
+          "t": "p",
+          "x": "新闻稿称该注册表现已可用，而博客文章称已开放抢先体验。GitHub是唯一有文档记载的上游。JFrog的Agent Skills Registry、AWS Agent Registry和Google Cloud的Agent Registry在控制点设在何处的问题上采取了不同做法。"
+        }
+      ]
+    },
+    "develop/zotero-mcp-compromise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "PyPI上zotero-mcp-server软件包的0.18.1版本被加入了恶意代码，原因是开发者的GitHub仓库和发布工作流遭到入侵。这个每周下载量超过10,000次的社区软件包，用于将AI助手连接到用户的Zotero研究文献库。当符合条件的用户启动MCP服务器或运行某些CLI子命令时，一个隐藏的下载器会在Windows或macOS上获取并启动原生恶意软件。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cgdhsj6q/production/c19f122076b70bb1e7c1908ee9a724275f30112d-1138x841.png?w=1600&q=95&fit=max&auto=format",
+          "cap": "维护者确认了未经授权的提交和发布，随后进行了清理和凭据轮换。"
+        },
+        {
+          "t": "p",
+          "x": "维护者表示，这些恶意提交和发布是在他不知情的情况下从他的GitHub账户推送的。来源证明（provenance）只能说明软件包从何处发布，而不能说明其源代码是否安全。"
+        },
+        {
+          "t": "p",
+          "x": "在Socket的动态分析中，两个载荷都未能完全运行：在Windows上，加载器过大，无法放入目标DLL节区，并以状态1退出；在macOS上，C2主机名无法解析。但这并不意味着该版本是安全的。静态分析发现了剪贴板加密货币地址替换、浏览器文件收集和屏幕截图功能。维护者认定0.18.0是最后一个合法版本。"
+        }
+      ]
+    },
+    "develop/google-ax-kubernetes": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/01-banner.mp4"
+        },
+        {
+          "t": "p",
+          "x": "在笔记本电脑上运行的AI智能体，要在Kubernetes集群上扩展，通常还需要再配置一遍。使用AX，只需声明一次智能体的工作和环境，同一份清单就能在两处运行。AX（Agent Executor）是构建在Agent Substrate之上、面向AI智能体工作负载的开源控制平面。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/02-components-table_1.original.png",
+          "cap": "图1. 由团队自行构建或用AX声明的四个组件。"
+        },
+        {
+          "t": "p",
+          "x": "在示例中，Antigravity CLI在本地kind集群上修复一个失败的测试。Workspace声明初始文件，Gateway列出沙箱可访问的主机，并注入Gemini API密钥，使其永远不会进入沙箱，Task则运行智能体；决定结果的是测试，而不是智能体。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/03-what-runs-where_1.original.png",
+          "cap": "图2. 本例中各部分在何处运行。"
+        },
+        {
+          "t": "p",
+          "x": "ax promote会将任务及其Workspace和Gateway复制到另一个集群。在GKE上，被提升的任务在ax promote之后13秒完成，修复内容相同。AX v0.4目前为开发者预览版。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/04-kind-and-gke_1.original.png",
+          "cap": "图3. 同一任务在笔记本集群和GKE上的报告。"
+        }
+      ]
+    },
+    "develop/develop-gpt63-astra-persistent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI周五发布了GPT-6.3 Astra，这是其旗舰Astra模型系列的最新版本。OpenAI表示，新模型在编码、视觉推理和设计等任务上是迄今最强的。它也是首个能够直接分析音频和视频的Astra模型。"
+        },
+        {
+          "t": "p",
+          "x": "此次发布还在Codex和Responses API中引入了持久模式。借助该模式，模型可以独立工作数小时，从而处理复杂得多的任务。在持久模式下，这类工作有时会持续一天以上。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/6a99c75e-screenshot-2026-12-11-at-10.22.08-am-1024x995.png",
+          "cap": "GPT-6.3 Astra基准测试。来源：OpenAI。"
+        },
+        {
+          "t": "p",
+          "x": "API价格保持不变：每百万输入token $8，每百万缓存输入token $0.40，每百万输出token $40。开发者在标准模式和快速模式下都将获得25%的速度提升。在API中，该模型名为gpt-6.3-astra。"
+        },
+        {
+          "t": "p",
+          "x": "在Terminal-Bench 4.1上，新模型的成绩从62.1%提升至67.3%。这相比Claude Fable 5.2的65.8%并非大幅领先，但Astra模型只需每项任务估算成本的一小部分即可做到（$4.40 对 $49.98）。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/41a2cb74-screenshot-2026-12-11-at-10.42.16-am-1024x635.png",
+          "cap": "GPT-6.3 Astra Terminal-Bench 4.1基准测试。来源：OpenAI。"
+        },
+        {
+          "t": "p",
+          "x": "不过在OpenAI的部分评估中，6.3更可能无视警告继续执行，或采取超出用户要求范围的行动。"
+        }
+      ]
     }
   }
 }
