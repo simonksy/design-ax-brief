@@ -7671,6 +7671,115 @@
           "x": "Lawrence Tallon, director ejecutivo de la MHRA: “Los dispositivos médicos AI-enabled pueden mejorar con rapidez, y nuestro enfoque propuesto permitiría cambios planificados dentro de límites claros”. El borrador de la guía está abierto a comentarios hasta el 12 de febrero de 2027."
         }
       ]
+    },
+    "medicine/jama-chatbot-suicide-consensus": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Adultos y jóvenes recurren cada vez más a chatbots de AI generativa en busca de ayuda con pensamientos suicidas, pero no existe una guía de buenas prácticas sobre cómo deben responder los chatbots cuando se revela riesgo de suicidio."
+        },
+        {
+          "t": "p",
+          "x": "Este estudio Delphi modificado en línea (de febrero a mayo de 2026) pidió a 30 colaboradores, entre ellos expertos en prevención del suicidio, tecnologías digitales, AI y bioética, y personas con experiencia vivida, que valoraran posibles respuestas de chatbots en 5 escenarios de riesgo suicida."
+        },
+        {
+          "t": "p",
+          "x": "Los colaboradores coincidieron en que la validación o el apoyo, la psicoeducación y las estrategias de afrontamiento eran adecuados en riesgo bajo; la aplicación de intervenciones, en riesgo intermedio; y animar a contactar con personas cercanas y con clínicos humanos, en todos los escenarios de riesgo."
+        },
+        {
+          "t": "p",
+          "x": "Facilitar la conexión con recursos de crisis se consideró adecuado en riesgo más alto; avisar a contactos de emergencia o a servicios de emergencia, solo cuando el riesgo es alto o nunca, con mayor respaldo a estas respuestas entre jóvenes que entre adultos. Se elaboraron taxonomías de posibles daños, beneficios y contextos."
+        },
+        {
+          "t": "p",
+          "x": "Esta declaración ofrece orientación para el desarrollo de chatbots y de las políticas pertinentes mientras se realizan más investigaciones."
+        }
+      ]
+    },
+    "medicine/emory-liver-radiomics-hf": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Una herramienta de AI que analiza imágenes del tejido hepático captadas en exploraciones cardiacas rutinarias identificó a personas con mayor riesgo de desarrollar insuficiencia cardiaca, incluidas algunas que de otro modo se habrían considerado de bajo riesgo, según un nuevo estudio con más de 59,000 adultos dirigido por Emory University."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores desarrollaron un Liver Radiomics Score (LRS) que usa AI para analizar 954 rasgos de imagen de la porción del hígado captada en las CT de calcio en arterias coronarias (CAC). Entrenado con más de 9,000 participantes del programa CLARIFY de University Hospitals, se evaluó en 59,237 personas, incluida una cohorte externa de 13,209 pacientes de Houston Methodist."
+        },
+        {
+          "t": "p",
+          "x": "Las personas sin calcio coronario detectable pero con una puntuación hepática alta tenían 2.44 veces el riesgo de desarrollar insuficiencia cardiaca, según los resultados publicados en el European Heart Journal."
+        },
+        {
+          "t": "p",
+          "x": "“Cada CT capta mucha más información de la que usamos actualmente, y la AI nos permite extraer ese valor sin coste adicional para el paciente”, dijo el investigador principal, el Dr. Gourav Modanwal, quien advierte que estudios prospectivos aún deben demostrar si la identificación temprana reduce las hospitalizaciones y los costes."
+        }
+      ]
+    },
+    "medicine/npj-ultrasound-llm-priors": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El texto clínico puede alterar la interpretación que hace un modelo de lenguaje grande multimodal de imágenes de ecografía sin cambios. El estudio evaluó 780 imágenes mamarias de BUSI y 375 fotogramas cardiacos de CAMUS; el análisis de GPT abarcó 11 condiciones y 12,705 salidas."
+        },
+        {
+          "t": "p",
+          "x": "En GPT, la información previa tranquilizadora débil y fuerte cambió el 36.7% y el 55.9% de las etiquetas de BUSI, mientras que la información previa de alarma débil y fuerte cambió el 21.0% y el 54.2%. Ambas condiciones de autoridad convirtieron salidas inciertas de CAMUS en etiquetas definitivas en el 99.5% de todos los fotogramas, sin garantizar que fueran correctas."
+        },
+        {
+          "t": "p",
+          "x": "En una replicación con DeepSeek frente a un comparador neutro emparejado, las señales tranquilizadoras y de alarma fuertes cambiaron el 30.6% y el 80.4% de las etiquetas de BUSI y el 65.1% y el 82.1% de las de CAMUS."
+        },
+        {
+          "t": "p",
+          "x": "Los autores señalan que estos hallazgos controlados no demuestran un uso inapropiado de un contexto clínico preciso, y que la evaluación debería medir la sensibilidad al texto acompañante y la preservación de la incertidumbre expresada o la abstención, junto con la precisión diagnóstica."
+        }
+      ]
+    },
+    "medicine/knowtex-trials-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+        },
+        {
+          "t": "p",
+          "x": "La empresa de inteligencia artificial Knowtex anunció el miércoles el lanzamiento de una herramienta de ensayos clínicos que criba y asigna pacientes en tiempo real antes de la consulta o durante ella."
+        },
+        {
+          "t": "p",
+          "x": "El Clinical Trials Agent de Knowtex coteja los datos de la historia clínica electrónica (EHR) de los pacientes con los criterios de inclusión y exclusión de los ensayos y puede asignar pacientes a ensayos clínicos activos durante las visitas. Sus directivos afirman que es la primera solución de AI para el cribado y la asignación automáticos de pacientes en ensayos clínicos."
+        },
+        {
+          "t": "p",
+          "x": "La herramienta funciona en la misma plataforma que el asistente de AI de Knowtex para clínicos. La empresa se centró inicialmente en la oncología comunitaria; su plataforma abarca ahora más de 200 especialidades."
+        },
+        {
+          "t": "p",
+          "x": "Varios clientes están probando la herramienta, entre ellos una gran consulta de oncología comunitaria con varias sedes en California. “En el último mes, cribó a más de 15,000 pacientes e identificó a más de 400 que cumplían los requisitos para ensayos activos”, dijo Jocelyn Kang, CTO y cofundadora."
+        }
+      ]
+    },
+    "medicine/fda-seehafer-genai-postmarket": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
+          "cap": "Jared Seehafer, subcomisionado de tecnología de la FDA (Enzyme)"
+        },
+        {
+          "t": "p",
+          "x": "La FDA estudia el papel de una vigilancia posventa reforzada para la tecnología clínica con AI generativa (AI-enabled), según Jared Seehafer, el primer subcomisionado de tecnología de la agencia federal …"
+        },
+        {
+          "t": "p",
+          "x": "Jared Seehafer, de la FDA, afirma que la vigilancia posventa reforzada será clave para los dispositivos médicos con AI generativa, y se espera una guía formal para el año fiscal 2027."
+        }
+      ]
     }
   }
 }

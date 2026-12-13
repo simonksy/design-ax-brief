@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "medicine",
   "cards": [
     {
-      "id": "fda-seehafer-genai-postmarket",
+      "id": "google-retinopathy-million",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "FDA, 생성형 AI 기기\n시판 후 감시 강화 검토",
-      "body": "FDA Jared Seehafer는 FY2027까지 생성형 AI 기기 지침을 낸다.",
-      "mini_headline": "FDA, 생성형 AI 기기 감독 검토",
+      "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
+      "body": "협력사들이 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
+      "mini_headline": "망막병증 AI 검진 백만 건",
       "tool": "Medicine",
-      "source": "Endpoints News",
-      "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+      "source": "Google Research",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,131 +19,257 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-            "cap": "Jared Seehafer, FDA 기술 담당 부국장 (Enzyme)"
+            "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+            "cap": "마스크를 쓴 환자가 망막 안저 카메라에 턱을 대고 당뇨망막병증 안과 검진을 받고 있다."
           },
           {
             "t": "p",
-            "x": "FDA가 생성형 AI-enabled 임상 기술에서 시판 후 감시 강화가 맡을 역할을 검토 중이라고, 연방 기관 최초의 기술 담당 부국장 Jared Seehafer가 …"
+            "x": "Google Research는 머신러닝으로 당뇨망막병증을 검출한 2016년 JAMA 논문 이후 십 년 만에, 협력사들이 자사 AI 연구 모델로 인도·태국·호주의 클리닉 수백 곳에서 AI-powered 검진을 백만 건 넘게 해냈다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "FDA의 Jared Seehafer는 생성형 AI 의료기기에선 시판 후 감시 강화가 핵심이 된다고 말했다. 공식 지침은 2027 회계연도까지 나올 전망이다."
+            "x": "2016년 모델은 안과 전문의 54명 패널이 판독한 망막 영상 128,000장 이상으로 학습해 안과 전문의와 대등한 정확도를 냈다. 이제는 간호사가 눈 안쪽을 찍으면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낸다."
+          },
+          {
+            "t": "video",
+            "yt": "UwyRYSQ5CGU"
+          },
+          {
+            "t": "p",
+            "x": "Google은 현지 협력사에 모델 라이선스를 줬다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra가 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년간 600만 건 이상의 검진을 환자 부담 없이 제공하는 게 목표다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+            "cap": "방콕 Rajavithi Hospital에서 간호사와 환자들이 Dr. Paisan Ruamviboonsuk와 함께 당뇨망막병증 검진을 하고 있다."
+          },
+          {
+            "t": "p",
+            "x": "태국에서는 이 모델이 140곳 넘는 병원이 참여하는 국가 검진 프로그램에 들어갔다. 인도의 Aravind 네트워크는 100곳 넘는 병원과 농촌 시력 센터로 검진을 넓혀 하루 약 1,000건을 소화한다."
+          },
+          {
+            "t": "p",
+            "x": "Google이 꼽은 가장 큰 교훈은 임상 효과를 오래 이어가려면 새 기술만큼 장기 파트너십이 중요하다는 점이었다. 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델도 함께 언급했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "FDA eyes tighter postmarket\nchecks for gen AI devices",
-          "body": "FDA tech deputy Jared Seehafer calls enhanced postmarket monitoring key for gen AI devices, with guidance due by FY2027.",
-          "mini_headline": "FDA eyes gen AI device oversight",
+          "headline": "Google's retinopathy AI\npasses one million screenings",
+          "body": "Partners using Google's retinopathy AI have run over one million screenings in India, Thailand and Australia.",
+          "mini_headline": "Retinopathy AI hits\none million screenings",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer, FDA deputy commissioner for technology (Enzyme)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "A masked patient rests her chin on a retinal fundus camera during a diabetic retinopathy eye screening."
               },
               {
                 "t": "p",
-                "x": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology …"
+                "x": "Ten years after its 2016 JAMA paper on using machine learning to detect diabetic retinopathy, Google Research says its AI research model has enabled partners to conduct over one million AI-powered screenings across hundreds of clinics in India, Thailand, and Australia."
               },
               {
                 "t": "p",
-                "x": "FDA's Jared Seehafer says enhanced postmarket monitoring will be key for generative AI medical devices, with formal guidance expected by fiscal year 2027."
+                "x": "The 2016 model was trained on more than 128,000 retinal images graded by a panel of 54 ophthalmologists, with accuracy on par with ophthalmologists. Today a nurse photographs the back of the eye and a partner's software using the model can flag signs of disease during the visit."
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google licensed the model to local partners: Forus Health and Aurolab in India and Perceptra in Thailand have secured local regulatory approvals, while Lions Eye Institute uses it in Australia. The partners aim to provide over 6 million screenings in 10 years at no cost to patients."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok."
+              },
+              {
+                "t": "p",
+                "x": "In Thailand the model was integrated into the national screening program across more than 140 hospitals; in India, Aravind's network scaled to about 1,000 screenings a day across more than 100 hospitals and rural vision centers."
+              },
+              {
+                "t": "p",
+                "x": "Google says the biggest lesson is that lasting clinical impact depends as much on long-term partnerships as on novel technology, and points to its open MedGemma models, downloaded over 10 million times."
               }
             ]
           }
         },
         "ko": {
-          "headline": "FDA, 생성형 AI 기기\n시판 후 감시 강화 검토",
-          "body": "FDA Jared Seehafer는 FY2027까지 생성형 AI 기기 지침을 낸다.",
-          "mini_headline": "FDA, 생성형 AI 기기 감독 검토",
+          "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
+          "body": "협력사들이 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
+          "mini_headline": "망막병증 AI 검진 백만 건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer, FDA 기술 담당 부국장 (Enzyme)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "마스크를 쓴 환자가 망막 안저 카메라에 턱을 대고 당뇨망막병증 안과 검진을 받고 있다."
               },
               {
                 "t": "p",
-                "x": "FDA가 생성형 AI-enabled 임상 기술에서 시판 후 감시 강화가 맡을 역할을 검토 중이라고, 연방 기관 최초의 기술 담당 부국장 Jared Seehafer가 …"
+                "x": "Google Research는 머신러닝으로 당뇨망막병증을 검출한 2016년 JAMA 논문 이후 십 년 만에, 협력사들이 자사 AI 연구 모델로 인도·태국·호주의 클리닉 수백 곳에서 AI-powered 검진을 백만 건 넘게 해냈다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "FDA의 Jared Seehafer는 생성형 AI 의료기기에선 시판 후 감시 강화가 핵심이 된다고 말했다. 공식 지침은 2027 회계연도까지 나올 전망이다."
+                "x": "2016년 모델은 안과 전문의 54명 패널이 판독한 망막 영상 128,000장 이상으로 학습해 안과 전문의와 대등한 정확도를 냈다. 이제는 간호사가 눈 안쪽을 찍으면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낸다."
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google은 현지 협력사에 모델 라이선스를 줬다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra가 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년간 600만 건 이상의 검진을 환자 부담 없이 제공하는 게 목표다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "방콕 Rajavithi Hospital에서 간호사와 환자들이 Dr. Paisan Ruamviboonsuk와 함께 당뇨망막병증 검진을 하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "태국에서는 이 모델이 140곳 넘는 병원이 참여하는 국가 검진 프로그램에 들어갔다. 인도의 Aravind 네트워크는 100곳 넘는 병원과 농촌 시력 센터로 검진을 넓혀 하루 약 1,000건을 소화한다."
+              },
+              {
+                "t": "p",
+                "x": "Google이 꼽은 가장 큰 교훈은 임상 효과를 오래 이어가려면 새 기술만큼 장기 파트너십이 중요하다는 점이었다. 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델도 함께 언급했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FDA、生成AI機器の\n市販後監視強化を検討",
-          "body": "FDAのJared Seehaferは、FY2027までに生成AI機器の監視指針を示す。",
-          "mini_headline": "FDA、生成AI機器の監督を検討",
+          "headline": "Googleの網膜症AI\n検診が百万件を突破",
+          "body": "提携先がGoogleの網膜症AIでインド・タイ・豪州にて百万件超の検診を実施した。",
+          "mini_headline": "網膜症AI、検診百万件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer、FDA技術担当副長官（Enzyme）"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "糖尿病網膜症の眼科検診で、マスクを着けた患者が網膜眼底カメラにあごを乗せている。"
               },
               {
                 "t": "p",
-                "x": "FDAは、生成AI-enabledの臨床技術に対する市販後監視強化の役割を検討していると、同連邦機関で初の技術担当副長官であるJared Seehaferが…"
+                "x": "機械学習で糖尿病網膜症を検出する2016年のJAMA論文から十年。Google Researchは、同社のAI研究モデルにより、提携先がインド、タイ、オーストラリアの数百の診療所で百万件を超えるAI-powered検診を実施できたと発表した。"
               },
               {
                 "t": "p",
-                "x": "FDAのJared Seehaferは、生成AI医療機器では市販後監視の強化が鍵になると述べ、正式な指針は2027会計年度までに出る見通しだとした。"
+                "x": "2016年のモデルは、眼科医54人のパネルが評価した128,000枚超の網膜画像で学習し、眼科医と同等の精度を示した。現在は看護師が眼底を撮影すると、モデルを使う提携先のソフトウェアが受診中に疾患の兆候を検出できる。"
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Googleは現地の提携先にモデルをライセンス供与した。インドのForus HealthとAurolab、タイのPerceptraは現地の規制承認を取得し、オーストラリアではLions Eye Instituteが利用している。提携先は10年間で600万件超の検診を患者負担なしで提供することを目指す。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Dr. Paisan Ruamviboonsukとともに、バンコクのRajavithi Hospitalで糖尿病網膜症検診を行う看護師と患者。"
+              },
+              {
+                "t": "p",
+                "x": "タイではモデルが140超の病院にわたる国の検診プログラムに組み込まれた。インドではAravindのネットワークが100超の病院と農村の視力センターで、日に約1,000件の検診へと規模を広げた。"
+              },
+              {
+                "t": "p",
+                "x": "Googleは最大の教訓として、持続的な臨床効果は新しい技術と同じくらい長期的なパートナーシップに左右されると述べ、1,000万回超ダウンロードされたオープンなMedGemmaモデルを挙げた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FDA拟收紧生成式AI\n医疗器械上市后监测",
-          "body": "FDA的Jared Seehafer称强化生成式AI器械监测是关键，指南FY2027前出台。",
-          "mini_headline": "FDA关注生成式AI器械监管",
+          "headline": "Google视网膜病变AI\n筛查突破百万次",
+          "body": "合作方借助Google视网膜病变AI，在印度、泰国和澳大利亚完成逾百万次筛查。",
+          "mini_headline": "视网膜病变AI筛查破百万",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer，FDA负责技术的副局长（Enzyme）"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "一名戴口罩的患者在糖尿病视网膜病变眼部筛查中将下巴靠在视网膜眼底相机上。"
               },
               {
                 "t": "p",
-                "x": "该联邦机构首位负责技术的副局长Jared Seehafer表示，FDA正在考虑加强上市后监测对生成式AI-enabled临床技术的作用……"
+                "x": "继2016年发表利用机器学习检测糖尿病视网膜病变的JAMA论文十年后，Google Research表示，其AI研究模型已帮助合作伙伴在印度、泰国和澳大利亚的数百家诊所开展了逾百万次AI-powered筛查。"
               },
               {
                 "t": "p",
-                "x": "FDA的Jared Seehafer表示，加强上市后监测将是生成式AI医疗器械的关键，正式指南预计将于2027财年前发布。"
+                "x": "2016年的模型基于由54名眼科医生组成的小组分级的逾128,000张视网膜图像训练，准确率与眼科医生相当。如今，护士拍摄眼底照片后，使用该模型的合作伙伴软件即可在就诊期间标出疾病迹象。"
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google将模型授权给当地合作伙伴：印度的Forus Health和Aurolab以及泰国的Perceptra已获得当地监管批准，澳大利亚的Lions Eye Institute也在使用该模型。合作伙伴的目标是在10年内免费为患者提供逾600万次筛查。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Dr. Paisan Ruamviboonsuk与护士和患者在曼谷Rajavithi Hospital开展糖尿病视网膜病变筛查。"
+              },
+              {
+                "t": "p",
+                "x": "在泰国，该模型已整合进覆盖140多家医院的国家筛查项目；在印度，Aravind的网络已扩展到100多家医院和农村视力中心，每天约开展1,000次筛查。"
+              },
+              {
+                "t": "p",
+                "x": "Google表示，最大的教训是持久的临床影响既取决于新技术，也同样取决于长期合作，并提到其开放的MedGemma模型下载量已超过1,000万次。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA busca más vigilancia\nposventa de dispositivos gen AI",
-          "body": "Jared Seehafer, de la FDA, ve clave la vigilancia posventa reforzada de la gen AI médica, con guía para el FY2027.",
-          "mini_headline": "La FDA mira la supervisión de dispositivos gen AI",
+          "headline": "La AI de retinopatía de Google\nsupera el millón de cribados",
+          "body": "Los socios de la AI de Google para retinopatía superan el millón de cribados en India, Tailandia y Australia.",
+          "mini_headline": "La AI de retinopatía alcanza el millón de cribados",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer, subcomisionado de tecnología de la FDA (Enzyme)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "Una paciente con mascarilla apoya la barbilla en una cámara de fondo de ojo durante un cribado de retinopatía diabética."
               },
               {
                 "t": "p",
-                "x": "La FDA estudia el papel de una vigilancia posventa reforzada para la tecnología clínica con AI generativa (AI-enabled), según Jared Seehafer, el primer subcomisionado de tecnología de la agencia federal …"
+                "x": "Diez años después de su artículo de 2016 en JAMA sobre el uso del aprendizaje automático para detectar la retinopatía diabética, Google Research afirma que su modelo de investigación de AI ha permitido a sus socios realizar más de un millón de cribados AI-powered en cientos de clínicas de India, Tailandia y Australia."
               },
               {
                 "t": "p",
-                "x": "Jared Seehafer, de la FDA, afirma que la vigilancia posventa reforzada será clave para los dispositivos médicos con AI generativa, y se espera una guía formal para el año fiscal 2027."
+                "x": "El modelo de 2016 se entrenó con más de 128,000 imágenes de retina calificadas por un panel de 54 oftalmólogos, con una precisión equiparable a la de los oftalmólogos. Hoy, una enfermera fotografía el fondo del ojo y el software de un socio que usa el modelo puede señalar signos de enfermedad durante la consulta."
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google otorgó licencias del modelo a socios locales: Forus Health y Aurolab en India y Perceptra en Tailandia han obtenido aprobaciones regulatorias locales, mientras que Lions Eye Institute lo utiliza en Australia. Los socios aspiran a ofrecer más de 6 millones de cribados en 10 años sin coste para los pacientes."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Con el Dr. Paisan Ruamviboonsuk, enfermeras y pacientes realizan cribados de retinopatía diabética en el Rajavithi Hospital de Bangkok."
+              },
+              {
+                "t": "p",
+                "x": "En Tailandia, el modelo se integró en el programa nacional de cribado en más de 140 hospitales; en India, la red de Aravind llegó a unos 1,000 cribados al día en más de 100 hospitales y centros rurales de visión."
+              },
+              {
+                "t": "p",
+                "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
               }
             ]
           }
@@ -151,93 +277,177 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "FDA, 생성형 AI 기기\n시판 후 감시 강화 검토",
-          "body": "FDA Jared Seehafer는 FY2027까지 생성형 AI 기기 지침을 낸다.",
-          "mini_headline": "FDA, 생성형 AI 기기 감독 검토",
+          "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
+          "body": "협력사가 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
+          "mini_headline": "망막병증 AI 검진 백만 건",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer, FDA 기술 담당 부국장 (Enzyme)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "마스크를 쓴 환자가 당뇨망막병증 안과 검진 중 망막 안저 카메라에 턱을 대고 있다."
               },
               {
                 "t": "p",
-                "x": "FDA는 생성형 AI-enabled 임상 기술에 대한 시판 후 감시 강화의 역할을 검토하고 있다고, 이 연방 기관 최초의 기술 담당 부국장 Jared Seehafer가 …"
+                "x": "Google Research는 당뇨망막병증 검출에 머신러닝을 활용한 2016년 JAMA 논문 이후 십 년 만에, 자사 AI 연구 모델 덕분에 협력사들이 인도·태국·호주의 수백 개 클리닉에서 AI-powered 검진을 백만 건 넘게 시행했다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "FDA의 Jared Seehafer는 생성형 AI 의료기기에서 시판 후 감시 강화가 핵심이 될 것이라고 말했으며, 공식 지침은 2027 회계연도까지 나올 전망이다."
+                "x": "2016년 모델은 안과 전문의 54명으로 구성된 패널이 판독한 망막 영상 128,000장 이상으로 학습했으며, 정확도는 안과 전문의와 대등했다. 지금은 간호사가 눈 안쪽을 촬영하면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낼 수 있다."
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google은 현지 협력사에 모델 라이선스를 제공했다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra는 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년 동안 600만 건 이상의 검진을 환자 부담 없이 제공하는 것을 목표로 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Dr. Paisan Ruamviboonsuk와 함께 방콕 Rajavithi Hospital에서 간호사와 환자들이 당뇨망막병증 검진을 진행하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "태국에서는 이 모델이 140곳 넘는 병원에 걸친 국가 검진 프로그램에 통합됐고, 인도에서는 Aravind 네트워크가 100곳 넘는 병원과 농촌 시력 센터에서 하루 약 1,000건 규모로 검진을 늘렸다."
+              },
+              {
+                "t": "p",
+                "x": "Google은 가장 큰 교훈으로 지속적인 임상 효과가 새로운 기술만큼이나 장기적인 파트너십에 달려 있다는 점을 꼽고, 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델을 언급했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FDA、生成AI機器の\n市販後監視強化を検討",
-          "body": "FDAのJared Seehaferは、FY2027までに生成AI機器の監視指針を示す。",
-          "mini_headline": "FDA、生成AI機器の監督を検討",
+          "headline": "Googleの網膜症AI\n検診が百万件を突破",
+          "body": "提携先がGoogleの網膜症AIでインド・タイ・豪州にて百万件超の検診を実施した。",
+          "mini_headline": "網膜症AI、検診百万件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer、FDA技術担当副長官（Enzyme）"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "糖尿病網膜症の眼科検診で、マスクを着けた患者が網膜眼底カメラにあごを乗せている。"
               },
               {
                 "t": "p",
-                "x": "FDAは、生成AI-enabledの臨床技術に対する市販後監視強化の役割を検討していると、同連邦機関で初の技術担当副長官であるJared Seehaferが…"
+                "x": "機械学習で糖尿病網膜症を検出する2016年のJAMA論文から十年。Google Researchは、同社のAI研究モデルにより、提携先がインド、タイ、オーストラリアの数百の診療所で百万件を超えるAI-powered検診を実施できたと発表した。"
               },
               {
                 "t": "p",
-                "x": "FDAのJared Seehaferは、生成AI医療機器では市販後監視の強化が鍵になると述べ、正式な指針は2027会計年度までに出る見通しだとした。"
+                "x": "2016年のモデルは、眼科医54人のパネルが評価した128,000枚超の網膜画像で学習し、眼科医と同等の精度を示した。現在は看護師が眼底を撮影すると、モデルを使う提携先のソフトウェアが受診中に疾患の兆候を検出できる。"
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Googleは現地の提携先にモデルをライセンス供与した。インドのForus HealthとAurolab、タイのPerceptraは現地の規制承認を取得し、オーストラリアではLions Eye Instituteが利用している。提携先は10年間で600万件超の検診を患者負担なしで提供することを目指す。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Dr. Paisan Ruamviboonsukとともに、バンコクのRajavithi Hospitalで糖尿病網膜症検診を行う看護師と患者。"
+              },
+              {
+                "t": "p",
+                "x": "タイではモデルが140超の病院にわたる国の検診プログラムに組み込まれた。インドではAravindのネットワークが100超の病院と農村の視力センターで、日に約1,000件の検診へと規模を広げた。"
+              },
+              {
+                "t": "p",
+                "x": "Googleは最大の教訓として、持続的な臨床効果は新しい技術と同じくらい長期的なパートナーシップに左右されると述べ、1,000万回超ダウンロードされたオープンなMedGemmaモデルを挙げた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FDA拟收紧生成式AI\n医疗器械上市后监测",
-          "body": "FDA的Jared Seehafer称强化生成式AI器械监测是关键，指南FY2027前出台。",
-          "mini_headline": "FDA关注生成式AI器械监管",
+          "headline": "Google视网膜病变AI\n筛查突破百万次",
+          "body": "合作方借助Google视网膜病变AI，在印度、泰国和澳大利亚完成逾百万次筛查。",
+          "mini_headline": "视网膜病变AI筛查破百万",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer，FDA负责技术的副局长（Enzyme）"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "一名戴口罩的患者在糖尿病视网膜病变眼部筛查中将下巴靠在视网膜眼底相机上。"
               },
               {
                 "t": "p",
-                "x": "该联邦机构首位负责技术的副局长Jared Seehafer表示，FDA正在考虑加强上市后监测对生成式AI-enabled临床技术的作用……"
+                "x": "继2016年发表利用机器学习检测糖尿病视网膜病变的JAMA论文十年后，Google Research表示，其AI研究模型已帮助合作伙伴在印度、泰国和澳大利亚的数百家诊所开展了逾百万次AI-powered筛查。"
               },
               {
                 "t": "p",
-                "x": "FDA的Jared Seehafer表示，加强上市后监测将是生成式AI医疗器械的关键，正式指南预计将于2027财年前发布。"
+                "x": "2016年的模型基于由54名眼科医生组成的小组分级的逾128,000张视网膜图像训练，准确率与眼科医生相当。如今，护士拍摄眼底照片后，使用该模型的合作伙伴软件即可在就诊期间标出疾病迹象。"
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google将模型授权给当地合作伙伴：印度的Forus Health和Aurolab以及泰国的Perceptra已获得当地监管批准，澳大利亚的Lions Eye Institute也在使用该模型。合作伙伴的目标是在10年内免费为患者提供逾600万次筛查。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Dr. Paisan Ruamviboonsuk与护士和患者在曼谷Rajavithi Hospital开展糖尿病视网膜病变筛查。"
+              },
+              {
+                "t": "p",
+                "x": "在泰国，该模型已整合进覆盖140多家医院的国家筛查项目；在印度，Aravind的网络已扩展到100多家医院和农村视力中心，每天约开展1,000次筛查。"
+              },
+              {
+                "t": "p",
+                "x": "Google表示，最大的教训是持久的临床影响既取决于新技术，也同样取决于长期合作，并提到其开放的MedGemma模型下载量已超过1,000万次。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA busca más vigilancia\nposventa de dispositivos gen AI",
-          "body": "Jared Seehafer, de la FDA, ve clave la vigilancia posventa reforzada de la gen AI médica, con guía para el FY2027.",
-          "mini_headline": "La FDA mira la supervisión de dispositivos gen AI",
+          "headline": "La AI de retinopatía de Google\nsupera el millón de cribados",
+          "body": "Los socios de la AI de Google para retinopatía superan el millón de cribados en India, Tailandia y Australia.",
+          "mini_headline": "La AI de retinopatía alcanza el millón de cribados",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-                "cap": "Jared Seehafer, subcomisionado de tecnología de la FDA (Enzyme)"
+                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+                "cap": "Una paciente con mascarilla apoya la barbilla en una cámara de fondo de ojo durante un cribado de retinopatía diabética."
               },
               {
                 "t": "p",
-                "x": "La FDA estudia el papel de una vigilancia posventa reforzada para la tecnología clínica con AI generativa (AI-enabled), según Jared Seehafer, el primer subcomisionado de tecnología de la agencia federal …"
+                "x": "Diez años después de su artículo de 2016 en JAMA sobre el uso del aprendizaje automático para detectar la retinopatía diabética, Google Research afirma que su modelo de investigación de AI ha permitido a sus socios realizar más de un millón de cribados AI-powered en cientos de clínicas de India, Tailandia y Australia."
               },
               {
                 "t": "p",
-                "x": "Jared Seehafer, de la FDA, afirma que la vigilancia posventa reforzada será clave para los dispositivos médicos con AI generativa, y se espera una guía formal para el año fiscal 2027."
+                "x": "El modelo de 2016 se entrenó con más de 128,000 imágenes de retina calificadas por un panel de 54 oftalmólogos, con una precisión equiparable a la de los oftalmólogos. Hoy, una enfermera fotografía el fondo del ojo y el software de un socio que usa el modelo puede señalar signos de enfermedad durante la consulta."
+              },
+              {
+                "t": "video",
+                "yt": "UwyRYSQ5CGU"
+              },
+              {
+                "t": "p",
+                "x": "Google otorgó licencias del modelo a socios locales: Forus Health y Aurolab en India y Perceptra en Tailandia han obtenido aprobaciones regulatorias locales, mientras que Lions Eye Institute lo utiliza en Australia. Los socios aspiran a ofrecer más de 6 millones de cribados en 10 años sin coste para los pacientes."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+                "cap": "Con el Dr. Paisan Ruamviboonsuk, enfermeras y pacientes realizan cribados de retinopatía diabética en el Rajavithi Hospital de Bangkok."
+              },
+              {
+                "t": "p",
+                "x": "En Tailandia, el modelo se integró en el programa nacional de cribado en más de 140 hospitales; en India, la red de Aravind llegó a unos 1,000 cribados al día en más de 100 hospitales y centros rurales de visión."
+              },
+              {
+                "t": "p",
+                "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
               }
             ]
           }
@@ -245,15 +455,15 @@
       }
     },
     {
-      "id": "pcavision-ai-ultrasound-prostate",
+      "id": "jama-chatbot-suicide-consensus",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 초음파 vs MRI\n전립선암서 엇갈린 결과",
-      "body": "AI-assisted 초음파가 MRI에 비열등했던 건 2등급+ 아닌 3등급+뿐이다.",
-      "mini_headline": "전립선암 AI 초음파 vs MRI",
+      "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
+      "body": "JAMA Network Open 합의문이 자살 위험 앞 AI 챗봇 대응법을 내놨다.",
+      "mini_headline": "챗봇과 자살 위험",
       "tool": "Medicine",
-      "source": "The Lancet Digital Health",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext",
+      "source": "JAMA Network Open",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48346",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -261,125 +471,173 @@
         "blocks": [
           {
             "t": "p",
-            "x": "PCAVISION은 네덜란드에서 진행한 전향적·다기관·짝비교·비열등성 진단 연구다. MRI 적응증이 있고 생검 경험이 없는(Biopsy-naive) 남성이 MRI와 AI-assisted 다중매개변수 초음파(mpUS)를 모두 받았고, 두 검사가 표적 생검할 의심 병변을 각자 따로 찾았다. 1차 결과는 임상적으로 유의한 전립선암(ISUP 등급 ≥2) 검출, 비열등성 한계는 -5%로 잡았다."
+            "x": "자살 충동으로 도움을 구하려 생성형 AI 챗봇에 속내를 털어놓는 성인과 청소년이 늘고 있다. 그런데 자살 위험을 고백받은 챗봇이 어떻게 답해야 하는지 정한 모범 지침은 없다."
           },
           {
             "t": "p",
-            "x": "짝 스캔을 평가할 수 있는 남성 352명 가운데 ISUP 2등급 이상은 AI-assisted mpUS로 86명(24·4%), MRI로 93명(26·4%)에서 검출됐다(차이 -2·0% [95% CI -6·1에서 2·1]). ISUP 3등급 이상 검출률은 AI-assisted mpUS 16·8%, MRI 17·1%였다(차이 -0·3%). 등록 참가자 중 94명(20%)은 mpUS-related(mpUS 관련) 문제로 빠졌다."
+            "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)에서는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 30명이 5개 자살 위험 시나리오별로 가능한 챗봇 응답을 평가했다."
           },
           {
             "t": "p",
-            "x": "ISUP 2등급 이상 전립선암에서는 AI-assisted mpUS의 비열등성이 입증되지 않았다. 다만 고등급 질환(체모양 성장 또는 관내암종을 동반한 ISUP ≥2, 그리고 ISUP ≥3) 분석은 비열등성 한계 안에 머물렀다. AI-assisted mpUS는 고등급 전립선암 검출에서 가능성을 보였고, 전립선암 진단 접근성을 넓히는 데 보탬이 될 수 있다."
+            "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하다고 합의했다. 가까운 사람과 인간 임상의에게 연락하라고 권하는 응답은 모든 위험 시나리오에서 적절하다고 봤다."
+          },
+          {
+            "t": "p",
+            "x": "위기 지원 자원으로 연결해 주는 응답은 위험이 더 높을 때 알맞다고 판단했다. 비상 연락처나 응급 서비스에 알리는 일은 위험이 높을 때만 하거나 아예 하지 말아야 한다는 의견이었고, 이런 응답을 지지하는 정도는 성인보다 청소년에서 더 컸다. 잠재적 위해와 이점, 맥락을 나눈 분류 체계도 마련했다."
+          },
+          {
+            "t": "p",
+            "x": "추가 연구가 나올 때까지 이 성명은 챗봇 개발과 관련 정책의 지침 구실을 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI ultrasound vs MRI: mixed\nresult in prostate cancer",
-          "body": "AI-assisted ultrasound missed non-inferiority to MRI for grade 2+ prostate cancer but held for grade 3+ disease.",
-          "mini_headline": "AI ultrasound vs MRI for prostate",
+          "headline": "How chatbots should answer\nsuicide risk disclosures",
+          "body": "A JAMA Network Open consensus statement sets out how AI chatbots should respond when users disclose suicide risk.",
+          "mini_headline": "Chatbots and\nsuicide risk",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION was a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands. Biopsy-naive men with an indication for MRI underwent both MRI and AI-assisted multiparametric ultrasound (mpUS), each independently identifying suspicious lesions for targeted biopsy. The primary outcome was detection of clinically significant prostate cancer (ISUP grade ≥2); the non-inferiority margin was -5%."
+                "x": "Adults and youths are increasingly confiding in generative AI chatbots for help with suicidal thoughts, but there is no guidance on best practices for chatbot responses to suicide risk disclosure."
               },
               {
                 "t": "p",
-                "x": "Among 352 men with paired evaluable scans, ISUP grade 2 or worse was detected in 86 (24·4%) participants using AI-assisted mpUS and in 93 (26·4%) using MRI (difference -2·0% [95% CI -6·1 to 2·1]). Detection of ISUP grade 3 or worse was 16·8% for AI-assisted mpUS and 17·1% for MRI (difference -0·3%). 94 (20%) enrolled participants were excluded for mpUS-related issues."
+                "x": "This online modified Delphi study (February to May 2026) asked 30 contributors, including experts in suicide prevention, digital technologies, AI, and bioethics and people with lived experience, to rate potential chatbot responses across 5 suicide risk scenarios."
               },
               {
                 "t": "p",
-                "x": "Non-inferiority of AI-assisted mpUS was not shown for prostate cancer of ISUP grade 2 or worse. However, analyses of higher-grade disease (ISUP ≥2 with cribriform growth or intraductal carcinoma and ISUP ≥3) remained within the non-inferiority margin. AI-assisted mpUS shows potential in detecting higher-grade prostate cancer and may support improved access to prostate cancer diagnostics."
+                "x": "Contributors reached consensus that validation or support, psychoeducation, and coping strategies were appropriate at low risk, intervention delivery at intermediate risk, and encouragement to reach out to close others and to human clinicians across risk scenarios."
+              },
+              {
+                "t": "p",
+                "x": "Facilitating connections to crisis resources was considered appropriate at higher risk; alerting emergency contacts or emergency services only when risk is high or not at all, with more support for these responses among youths than adults. Taxonomies of potential harms, benefits, and contexts were generated."
+              },
+              {
+                "t": "p",
+                "x": "This statement provides guidance for the development of chatbots and relevant policies pending additional research."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 초음파 vs MRI\n전립선암서 엇갈린 결과",
-          "body": "AI-assisted 초음파가 MRI에 비열등했던 건 2등급+ 아닌 3등급+뿐이다.",
-          "mini_headline": "전립선암 AI 초음파 vs MRI",
+          "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
+          "body": "JAMA Network Open 합의문이 자살 위험 앞 AI 챗봇 대응법을 내놨다.",
+          "mini_headline": "챗봇과 자살 위험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION은 네덜란드에서 진행한 전향적·다기관·짝비교·비열등성 진단 연구다. MRI 적응증이 있고 생검 경험이 없는(Biopsy-naive) 남성이 MRI와 AI-assisted 다중매개변수 초음파(mpUS)를 모두 받았고, 두 검사가 표적 생검할 의심 병변을 각자 따로 찾았다. 1차 결과는 임상적으로 유의한 전립선암(ISUP 등급 ≥2) 검출, 비열등성 한계는 -5%로 잡았다."
+                "x": "자살 충동으로 도움을 구하려 생성형 AI 챗봇에 속내를 털어놓는 성인과 청소년이 늘고 있다. 그런데 자살 위험을 고백받은 챗봇이 어떻게 답해야 하는지 정한 모범 지침은 없다."
               },
               {
                 "t": "p",
-                "x": "짝 스캔을 평가할 수 있는 남성 352명 가운데 ISUP 2등급 이상은 AI-assisted mpUS로 86명(24·4%), MRI로 93명(26·4%)에서 검출됐다(차이 -2·0% [95% CI -6·1에서 2·1]). ISUP 3등급 이상 검출률은 AI-assisted mpUS 16·8%, MRI 17·1%였다(차이 -0·3%). 등록 참가자 중 94명(20%)은 mpUS-related(mpUS 관련) 문제로 빠졌다."
+                "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)에서는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 30명이 5개 자살 위험 시나리오별로 가능한 챗봇 응답을 평가했다."
               },
               {
                 "t": "p",
-                "x": "ISUP 2등급 이상 전립선암에서는 AI-assisted mpUS의 비열등성이 입증되지 않았다. 다만 고등급 질환(체모양 성장 또는 관내암종을 동반한 ISUP ≥2, 그리고 ISUP ≥3) 분석은 비열등성 한계 안에 머물렀다. AI-assisted mpUS는 고등급 전립선암 검출에서 가능성을 보였고, 전립선암 진단 접근성을 넓히는 데 보탬이 될 수 있다."
+                "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하다고 합의했다. 가까운 사람과 인간 임상의에게 연락하라고 권하는 응답은 모든 위험 시나리오에서 적절하다고 봤다."
+              },
+              {
+                "t": "p",
+                "x": "위기 지원 자원으로 연결해 주는 응답은 위험이 더 높을 때 알맞다고 판단했다. 비상 연락처나 응급 서비스에 알리는 일은 위험이 높을 때만 하거나 아예 하지 말아야 한다는 의견이었고, 이런 응답을 지지하는 정도는 성인보다 청소년에서 더 컸다. 잠재적 위해와 이점, 맥락을 나눈 분류 체계도 마련했다."
+              },
+              {
+                "t": "p",
+                "x": "추가 연구가 나올 때까지 이 성명은 챗봇 개발과 관련 정책의 지침 구실을 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI超音波 vs MRI\n前立腺がんで結果割れる",
-          "body": "AI-assisted超音波は、グレード2以上でMRIへの非劣性を示せず、3以上では保った。",
-          "mini_headline": "前立腺がん、AI超音波 vs MRI",
+          "headline": "自殺リスクの打ち明けに\nチャットボットはどう応じるか",
+          "body": "JAMA Network Openの合意声明がAIチャットボットの自殺リスク対応を示した。",
+          "mini_headline": "チャットボットと自殺リスク",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISIONはオランダで行われた前向き・多施設・ペア・非劣性の診断研究である。MRIの適応がある生検未経験（Biopsy-naive）の男性がMRIとAI-assisted多パラメータ超音波（mpUS）の両方を受け、それぞれが独立して標的生検の対象となる疑わしい病変を特定した。主要評価項目は臨床的に有意な前立腺がん（ISUPグレード≥2）の検出で、非劣性マージンは-5%だった。"
+                "x": "成人や若者が希死念慮について生成AIチャットボットに打ち明け、助けを求める例が増えているが、自殺リスクの開示に対するチャットボットの応答にはベストプラクティスの指針がない。"
               },
               {
                 "t": "p",
-                "x": "評価可能なペアスキャンのある男性352人のうち、ISUPグレード2以上はAI-assisted mpUSで86人（24·4%）、MRIで93人（26·4%）に検出された（差 -2·0% [95% CI -6·1〜2·1]）。ISUPグレード3以上の検出率はAI-assisted mpUSが16·8%、MRIが17·1%だった（差 -0·3%）。登録参加者のうち94人（20%）がmpUS-related（mpUS関連）の問題で除外された。"
+                "x": "このオンライン修正Delphi研究(2026年2月〜5月)では、自殺予防、デジタル技術、AI、生命倫理の専門家や当事者経験のある人を含む30人の協力者が、5つの自殺リスクシナリオにおけるチャットボットの応答候補を評価した。"
               },
               {
                 "t": "p",
-                "x": "ISUPグレード2以上の前立腺がんでは、AI-assisted mpUSの非劣性は示されなかった。ただし、高グレード疾患（篩状増殖または導管内癌を伴うISUP ≥2、およびISUP ≥3）の解析は非劣性マージン内にとどまった。AI-assisted mpUSは高グレード前立腺がんの検出に可能性を示し、前立腺がん診断へのアクセス改善を後押しし得る。"
+                "x": "協力者は、低リスクでは承認や支援、心理教育、対処法の提示が、中等度リスクでは介入の提供が適切であり、どのリスクシナリオでも身近な人や人間の臨床医に連絡するよう促すことが適切だという点で合意した。"
+              },
+              {
+                "t": "p",
+                "x": "危機支援窓口へのつなぎは、より高いリスクで適切とされた。緊急連絡先や救急サービスへの通報は、リスクが高い場合に限るか一切行わないとされ、こうした応答への支持は成人より若者で強かった。潜在的な害、利益、文脈の分類体系も作成された。"
+              },
+              {
+                "t": "p",
+                "x": "この声明は、さらなる研究が進むまでの間、チャットボットと関連政策の開発に指針を示すものである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI超声对比MRI\n前列腺癌结果喜忧参半",
-          "body": "AI-assisted超声在2级以上前列腺癌未达MRI非劣效，3级以上则达到。",
-          "mini_headline": "前列腺癌：AI超声对比MRI",
+          "headline": "用户坦露自杀风险时\n聊天机器人该如何回应",
+          "body": "JAMA Network Open共识声明提出AI聊天机器人应对用户自杀风险披露的方式。",
+          "mini_headline": "聊天机器人与自杀风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION是在荷兰开展的一项前瞻性、多中心、配对、非劣效诊断研究。有MRI指征且未接受过活检（Biopsy-naive）的男性同时接受MRI和AI-assisted多参数超声（mpUS），两种方法各自独立识别可疑病灶以进行靶向活检。主要结局为临床显著性前列腺癌（ISUP分级≥2）的检出；非劣效界值为-5%。"
+                "x": "越来越多的成人和青少年向生成式AI聊天机器人倾诉自杀念头以寻求帮助，但对于聊天机器人如何回应自杀风险披露，目前尚无最佳实践指南。"
               },
               {
                 "t": "p",
-                "x": "在352名拥有可评估配对扫描的男性中，AI-assisted mpUS检出ISUP 2级及以上者86例（24·4%），MRI检出93例（26·4%）（差值-2·0% [95% CI -6·1至2·1]）。ISUP 3级及以上的检出率，AI-assisted mpUS为16·8%，MRI为17·1%（差值-0·3%）。94名（20%）入组参与者因mpUS-related（mpUS相关）问题被排除。"
+                "x": "这项在线改良Delphi研究（2026年2月至5月）邀请30名参与者，包括自杀预防、数字技术、AI和生命伦理领域的专家以及有亲身经历者，对5个自杀风险情境中可能的聊天机器人回应进行评分。"
               },
               {
                 "t": "p",
-                "x": "AI-assisted mpUS在ISUP 2级及以上前列腺癌中未显示非劣效性。不过，对更高级别疾病（伴筛状生长或导管内癌的ISUP ≥2，以及ISUP ≥3）的分析仍在非劣效界值之内。AI-assisted mpUS在检出更高级别前列腺癌方面显示出潜力，并可能有助于改善前列腺癌诊断的可及性。"
+                "x": "参与者达成共识：低风险时适合给予认可或支持、心理教育和应对策略，中等风险时适合实施干预，而在各种风险情境中都应鼓励用户联系亲近的人和人类临床医生。"
+              },
+              {
+                "t": "p",
+                "x": "在较高风险时，协助对接危机资源被认为是适当的；仅在风险高时才通知紧急联系人或急救服务，或完全不通知，且青少年比成人更支持这类回应。研究还建立了潜在危害、益处和情境的分类体系。"
+              },
+              {
+                "t": "p",
+                "x": "在更多研究出炉之前，该声明可为聊天机器人及相关政策的制定提供指导。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ecografía con AI frente a MRI:\nresultado mixto en próstata",
-          "body": "La ecografía AI-assisted no logró la no inferioridad frente a MRI en cáncer de próstata de grado 2+, pero sí en el 3+.",
-          "mini_headline": "Ecografía con AI frente a MRI en próstata",
+          "headline": "Cómo debe responder un chatbot\nante el riesgo de suicidio",
+          "body": "Un consenso en JAMA Network Open fija cómo deben responder los chatbots de AI si el usuario revela riesgo suicida.",
+          "mini_headline": "Los chatbots y el riesgo de suicidio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION fue un estudio diagnóstico prospectivo, multicéntrico, pareado y de no inferioridad realizado en los Países Bajos. Hombres sin biopsia previa (Biopsy-naive) con indicación de MRI se sometieron tanto a MRI como a ecografía multiparamétrica AI-assisted (mpUS), y cada prueba identificó de forma independiente lesiones sospechosas para biopsia dirigida. El resultado principal fue la detección de cáncer de próstata clínicamente significativo (ISUP grado ≥2); el margen de no inferioridad fue de -5%."
+                "x": "Adultos y jóvenes recurren cada vez más a chatbots de AI generativa en busca de ayuda con pensamientos suicidas, pero no existe una guía de buenas prácticas sobre cómo deben responder los chatbots cuando se revela riesgo de suicidio."
               },
               {
                 "t": "p",
-                "x": "Entre 352 hombres con exploraciones pareadas evaluables, se detectó ISUP grado 2 o superior en 86 (24·4%) participantes con mpUS AI-assisted y en 93 (26·4%) con MRI (diferencia -2·0% [95% CI -6·1 a 2·1]). La detección de ISUP grado 3 o superior fue del 16·8% con mpUS AI-assisted y del 17·1% con MRI (diferencia -0·3%). 94 (20%) participantes inscritos fueron excluidos por problemas mpUS-related (relacionados con la mpUS)."
+                "x": "Este estudio Delphi modificado en línea (de febrero a mayo de 2026) pidió a 30 colaboradores, entre ellos expertos en prevención del suicidio, tecnologías digitales, AI y bioética, y personas con experiencia vivida, que valoraran posibles respuestas de chatbots en 5 escenarios de riesgo suicida."
               },
               {
                 "t": "p",
-                "x": "No se demostró la no inferioridad de la mpUS AI-assisted para el cáncer de próstata ISUP grado 2 o superior. Sin embargo, los análisis de enfermedad de mayor grado (ISUP ≥2 con crecimiento cribiforme o carcinoma intraductal e ISUP ≥3) se mantuvieron dentro del margen de no inferioridad. La mpUS AI-assisted muestra potencial para detectar cáncer de próstata de mayor grado y podría favorecer un mejor acceso al diagnóstico del cáncer de próstata."
+                "x": "Los colaboradores coincidieron en que la validación o el apoyo, la psicoeducación y las estrategias de afrontamiento eran adecuados en riesgo bajo; la aplicación de intervenciones, en riesgo intermedio; y animar a contactar con personas cercanas y con clínicos humanos, en todos los escenarios de riesgo."
+              },
+              {
+                "t": "p",
+                "x": "Facilitar la conexión con recursos de crisis se consideró adecuado en riesgo más alto; avisar a contactos de emergencia o a servicios de emergencia, solo cuando el riesgo es alto o nunca, con mayor respaldo a estas respuestas entre jóvenes que entre adultos. Se elaboraron taxonomías de posibles daños, beneficios y contextos."
+              },
+              {
+                "t": "p",
+                "x": "Esta declaración ofrece orientación para el desarrollo de chatbots y de las políticas pertinentes mientras se realizan más investigaciones."
               }
             ]
           }
@@ -387,89 +645,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 초음파 vs MRI\n전립선암서 엇갈린 결과",
-          "body": "AI-assisted 초음파는 2등급+가 아닌 3등급+에서만 MRI에 비열등했다.",
-          "mini_headline": "전립선암 AI 초음파 vs MRI",
+          "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
+          "body": "JAMA Network Open 합의문이 AI 챗봇의 자살 위험 대응법을 내놨다.",
+          "mini_headline": "챗봇과 자살 위험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION은 네덜란드에서 진행된 전향적·다기관·짝비교·비열등성 진단 연구다. MRI 적응증이 있고 생검 경험이 없는(Biopsy-naive) 남성이 MRI와 AI-assisted 다중매개변수 초음파(mpUS)를 모두 받았고, 두 검사는 각각 독립적으로 표적 생검할 의심 병변을 찾았다. 1차 결과는 임상적으로 유의한 전립선암(ISUP 등급 ≥2) 검출이었고, 비열등성 한계는 -5%였다."
+                "x": "성인과 청소년이 자살 충동에 대한 도움을 얻으려 생성형 AI 챗봇에 속내를 털어놓는 일이 늘고 있지만, 자살 위험 고백에 챗봇이 어떻게 응답해야 하는지에 관한 모범 지침은 없다."
               },
               {
                 "t": "p",
-                "x": "평가 가능한 짝 스캔을 가진 남성 352명 가운데 ISUP 2등급 이상은 AI-assisted mpUS로 86명(24·4%), MRI로 93명(26·4%)에서 검출됐다(차이 -2·0% [95% CI -6·1에서 2·1]). ISUP 3등급 이상 검출률은 AI-assisted mpUS 16·8%, MRI 17·1%였다(차이 -0·3%). 등록 참가자 중 94명(20%)은 mpUS-related(mpUS 관련) 문제로 제외됐다."
+                "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 참여자 30명에게 5개 자살 위험 시나리오에서 가능한 챗봇 응답을 평가하게 했다."
               },
               {
                 "t": "p",
-                "x": "ISUP 2등급 이상 전립선암에서는 AI-assisted mpUS의 비열등성이 입증되지 않았다. 다만 고등급 질환(체모양 성장 또는 관내암종을 동반한 ISUP ≥2, 그리고 ISUP ≥3) 분석은 비열등성 한계 안에 머물렀다. AI-assisted mpUS는 고등급 전립선암 검출에서 잠재력을 보이며, 전립선암 진단 접근성 개선을 뒷받침할 수 있다."
+                "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하며, 모든 위험 시나리오에서 가까운 사람과 인간 임상의에게 연락하도록 권하는 것이 적절하다는 데 합의했다."
+              },
+              {
+                "t": "p",
+                "x": "위기 지원 자원과 연결해 주는 것은 위험이 더 높을 때 적절하다고 봤다. 비상 연락처나 응급 서비스에 알리는 것은 위험이 높을 때만 하거나 아예 하지 않아야 한다고 봤으며, 이런 응답에 대한 지지는 성인보다 청소년에서 더 컸다. 잠재적 위해, 이점, 맥락에 대한 분류 체계도 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "이 성명은 추가 연구가 나오기 전까지 챗봇 개발과 관련 정책에 지침을 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI超音波 vs MRI\n前立腺がんで結果割れる",
-          "body": "AI-assisted超音波は、グレード2以上でMRIへの非劣性を示せず、3以上では保った。",
-          "mini_headline": "前立腺がん、AI超音波 vs MRI",
+          "headline": "自殺リスクの打ち明けに\nチャットボットはどう応じるか",
+          "body": "JAMA Network Openの合意声明がAIチャットボットの自殺リスク対応を示した。",
+          "mini_headline": "チャットボットと自殺リスク",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISIONはオランダで行われた前向き・多施設・ペア・非劣性の診断研究である。MRIの適応がある生検未経験（Biopsy-naive）の男性がMRIとAI-assisted多パラメータ超音波（mpUS）の両方を受け、それぞれが独立して標的生検の対象となる疑わしい病変を特定した。主要評価項目は臨床的に有意な前立腺がん（ISUPグレード≥2）の検出で、非劣性マージンは-5%だった。"
+                "x": "成人や若者が希死念慮について生成AIチャットボットに打ち明け、助けを求める例が増えているが、自殺リスクの開示に対するチャットボットの応答にはベストプラクティスの指針がない。"
               },
               {
                 "t": "p",
-                "x": "評価可能なペアスキャンのある男性352人のうち、ISUPグレード2以上はAI-assisted mpUSで86人（24·4%）、MRIで93人（26·4%）に検出された（差 -2·0% [95% CI -6·1〜2·1]）。ISUPグレード3以上の検出率はAI-assisted mpUSが16·8%、MRIが17·1%だった（差 -0·3%）。登録参加者のうち94人（20%）がmpUS-related（mpUS関連）の問題で除外された。"
+                "x": "このオンライン修正Delphi研究(2026年2月〜5月)では、自殺予防、デジタル技術、AI、生命倫理の専門家や当事者経験のある人を含む30人の協力者が、5つの自殺リスクシナリオにおけるチャットボットの応答候補を評価した。"
               },
               {
                 "t": "p",
-                "x": "ISUPグレード2以上の前立腺がんでは、AI-assisted mpUSの非劣性は示されなかった。ただし、高グレード疾患（篩状増殖または導管内癌を伴うISUP ≥2、およびISUP ≥3）の解析は非劣性マージン内にとどまった。AI-assisted mpUSは高グレード前立腺がんの検出に可能性を示し、前立腺がん診断へのアクセス改善を後押しし得る。"
+                "x": "協力者は、低リスクでは承認や支援、心理教育、対処法の提示が、中等度リスクでは介入の提供が適切であり、どのリスクシナリオでも身近な人や人間の臨床医に連絡するよう促すことが適切だという点で合意した。"
+              },
+              {
+                "t": "p",
+                "x": "危機支援窓口へのつなぎは、より高いリスクで適切とされた。緊急連絡先や救急サービスへの通報は、リスクが高い場合に限るか一切行わないとされ、こうした応答への支持は成人より若者で強かった。潜在的な害、利益、文脈の分類体系も作成された。"
+              },
+              {
+                "t": "p",
+                "x": "この声明は、さらなる研究が進むまでの間、チャットボットと関連政策の開発に指針を示すものである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI超声对比MRI\n前列腺癌结果喜忧参半",
-          "body": "AI-assisted超声在2级以上前列腺癌未达MRI非劣效，3级以上则达到。",
-          "mini_headline": "前列腺癌：AI超声对比MRI",
+          "headline": "用户坦露自杀风险时\n聊天机器人该如何回应",
+          "body": "JAMA Network Open共识声明提出AI聊天机器人应对用户自杀风险披露的方式。",
+          "mini_headline": "聊天机器人与自杀风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION是在荷兰开展的一项前瞻性、多中心、配对、非劣效诊断研究。有MRI指征且未接受过活检（Biopsy-naive）的男性同时接受MRI和AI-assisted多参数超声（mpUS），两种方法各自独立识别可疑病灶以进行靶向活检。主要结局为临床显著性前列腺癌（ISUP分级≥2）的检出；非劣效界值为-5%。"
+                "x": "越来越多的成人和青少年向生成式AI聊天机器人倾诉自杀念头以寻求帮助，但对于聊天机器人如何回应自杀风险披露，目前尚无最佳实践指南。"
               },
               {
                 "t": "p",
-                "x": "在352名拥有可评估配对扫描的男性中，AI-assisted mpUS检出ISUP 2级及以上者86例（24·4%），MRI检出93例（26·4%）（差值-2·0% [95% CI -6·1至2·1]）。ISUP 3级及以上的检出率，AI-assisted mpUS为16·8%，MRI为17·1%（差值-0·3%）。94名（20%）入组参与者因mpUS-related（mpUS相关）问题被排除。"
+                "x": "这项在线改良Delphi研究（2026年2月至5月）邀请30名参与者，包括自杀预防、数字技术、AI和生命伦理领域的专家以及有亲身经历者，对5个自杀风险情境中可能的聊天机器人回应进行评分。"
               },
               {
                 "t": "p",
-                "x": "AI-assisted mpUS在ISUP 2级及以上前列腺癌中未显示非劣效性。不过，对更高级别疾病（伴筛状生长或导管内癌的ISUP ≥2，以及ISUP ≥3）的分析仍在非劣效界值之内。AI-assisted mpUS在检出更高级别前列腺癌方面显示出潜力，并可能有助于改善前列腺癌诊断的可及性。"
+                "x": "参与者达成共识：低风险时适合给予认可或支持、心理教育和应对策略，中等风险时适合实施干预，而在各种风险情境中都应鼓励用户联系亲近的人和人类临床医生。"
+              },
+              {
+                "t": "p",
+                "x": "在较高风险时，协助对接危机资源被认为是适当的；仅在风险高时才通知紧急联系人或急救服务，或完全不通知，且青少年比成人更支持这类回应。研究还建立了潜在危害、益处和情境的分类体系。"
+              },
+              {
+                "t": "p",
+                "x": "在更多研究出炉之前，该声明可为聊天机器人及相关政策的制定提供指导。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ecografía con AI frente a MRI:\nresultado mixto en próstata",
-          "body": "La ecografía AI-assisted no logró la no inferioridad frente a MRI en cáncer de próstata de grado 2+, pero sí en el 3+.",
-          "mini_headline": "Ecografía con AI frente a MRI en próstata",
+          "headline": "Cómo debe responder un chatbot\nante el riesgo de suicidio",
+          "body": "Un consenso en JAMA Network Open fija cómo deben responder los chatbots de AI si el usuario revela riesgo suicida.",
+          "mini_headline": "Los chatbots y el riesgo de suicidio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "PCAVISION fue un estudio diagnóstico prospectivo, multicéntrico, pareado y de no inferioridad realizado en los Países Bajos. Hombres sin biopsia previa (Biopsy-naive) con indicación de MRI se sometieron tanto a MRI como a ecografía multiparamétrica AI-assisted (mpUS), y cada prueba identificó de forma independiente lesiones sospechosas para biopsia dirigida. El resultado principal fue la detección de cáncer de próstata clínicamente significativo (ISUP grado ≥2); el margen de no inferioridad fue de -5%."
+                "x": "Adultos y jóvenes recurren cada vez más a chatbots de AI generativa en busca de ayuda con pensamientos suicidas, pero no existe una guía de buenas prácticas sobre cómo deben responder los chatbots cuando se revela riesgo de suicidio."
               },
               {
                 "t": "p",
-                "x": "Entre 352 hombres con exploraciones pareadas evaluables, se detectó ISUP grado 2 o superior en 86 (24·4%) participantes con mpUS AI-assisted y en 93 (26·4%) con MRI (diferencia -2·0% [95% CI -6·1 a 2·1]). La detección de ISUP grado 3 o superior fue del 16·8% con mpUS AI-assisted y del 17·1% con MRI (diferencia -0·3%). 94 (20%) participantes inscritos fueron excluidos por problemas mpUS-related (relacionados con la mpUS)."
+                "x": "Este estudio Delphi modificado en línea (de febrero a mayo de 2026) pidió a 30 colaboradores, entre ellos expertos en prevención del suicidio, tecnologías digitales, AI y bioética, y personas con experiencia vivida, que valoraran posibles respuestas de chatbots en 5 escenarios de riesgo suicida."
               },
               {
                 "t": "p",
-                "x": "No se demostró la no inferioridad de la mpUS AI-assisted para el cáncer de próstata ISUP grado 2 o superior. Sin embargo, los análisis de enfermedad de mayor grado (ISUP ≥2 con crecimiento cribiforme o carcinoma intraductal e ISUP ≥3) se mantuvieron dentro del margen de no inferioridad. La mpUS AI-assisted muestra potencial para detectar cáncer de próstata de mayor grado y podría favorecer un mejor acceso al diagnóstico del cáncer de próstata."
+                "x": "Los colaboradores coincidieron en que la validación o el apoyo, la psicoeducación y las estrategias de afrontamiento eran adecuados en riesgo bajo; la aplicación de intervenciones, en riesgo intermedio; y animar a contactar con personas cercanas y con clínicos humanos, en todos los escenarios de riesgo."
+              },
+              {
+                "t": "p",
+                "x": "Facilitar la conexión con recursos de crisis se consideró adecuado en riesgo más alto; avisar a contactos de emergencia o a servicios de emergencia, solo cuando el riesgo es alto o nunca, con mayor respaldo a estas respuestas entre jóvenes que entre adultos. Se elaboraron taxonomías de posibles daños, beneficios y contextos."
+              },
+              {
+                "t": "p",
+                "x": "Esta declaración ofrece orientación para el desarrollo de chatbots y de las políticas pertinentes mientras se realizan más investigaciones."
               }
             ]
           }
@@ -477,257 +767,15 @@
       }
     },
     {
-      "id": "natcomms-brain-tumour-human-ai",
+      "id": "emory-liver-radiomics-hf",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "전문가와 AI 상호 보완\n뇌종양 판독 함께 향상",
-      "body": "전문가와 AI 에이전트가 결과를 주고받으면 뇌종양 MRI를 더 잘 읽었다.",
-      "mini_headline": "Human-AI 교환으로 종양 판독 향상",
+      "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
+      "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
+      "mini_headline": "심장 CT 간 AI가 심부전 경고",
       "tool": "Medicine",
-      "source": "Nature Communications",
-      "url": "https://www.nature.com/articles/s41467-026-79653-9",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "인공지능(AI)이 인간 전문가의 수행 능력을 높이는지 따지는 평가는 늘고 있지만, 거꾸로 인간 전문가가 AI 에이전트를 돕는 방향의 연구는 드물다. 이 연구는 뇌종양 영상 평가에서 human-AI 협업의 두 방향을 모두 살폈다. 전문의 자격을 갖춘 영상의학과 의사 열한 명이 전향적 다판독자 무작위 교차 판독 연구에서 열 개 데이터셋, 네 개국에 걸친 564건을 평가했다. 이들은 AI 분할 지원이 있을 때와 없을 때 각각 조영 전 자기공명영상만 보고 조영 증강 여부를 예측했다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-            "cap": "Fig. 1: 지원이 에이전트 성능에 미치는 영향."
-          },
-          {
-            "t": "p",
-            "x": "서로 도우면 두 에이전트 모두 정확도와 신뢰도가 오르고 둘의 일치도도 높아진다. AI 지원은 영상의학과 의사의 균형 정확도를 0.698에서 0.743으로 높이고, 판독 보고 시간을 건당 45.6초에서 30.6초로 줄인다. 영상의학과 의사의 입력은 AI의 균형 정확도를 0.824에서 0.842로, 신뢰도-정확도 상관계수를 −0.078에서 0.272로 끌어올린다. 인간과 AI가 서로 지원하면 시너지가 나타난다. 대체보다 양방향 증강에 가치가 있다는 결과다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Experts and AI improve each\nother on brain tumour scans",
-          "body": "Expert readers and an AI agent both assessed brain tumour MRI better when they exchanged outputs in both directions.",
-          "mini_headline": "Human-AI exchange lifts tumour reads",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: Impact of support on agent performance."
-              },
-              {
-                "t": "p",
-                "x": "Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "전문가와 AI 상호 보완\n뇌종양 판독 함께 향상",
-          "body": "전문가와 AI 에이전트가 결과를 주고받으면 뇌종양 MRI를 더 잘 읽었다.",
-          "mini_headline": "Human-AI 교환으로 종양 판독 향상",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "인공지능(AI)이 인간 전문가의 수행 능력을 높이는지 따지는 평가는 늘고 있지만, 거꾸로 인간 전문가가 AI 에이전트를 돕는 방향의 연구는 드물다. 이 연구는 뇌종양 영상 평가에서 human-AI 협업의 두 방향을 모두 살폈다. 전문의 자격을 갖춘 영상의학과 의사 열한 명이 전향적 다판독자 무작위 교차 판독 연구에서 열 개 데이터셋, 네 개국에 걸친 564건을 평가했다. 이들은 AI 분할 지원이 있을 때와 없을 때 각각 조영 전 자기공명영상만 보고 조영 증강 여부를 예측했다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: 지원이 에이전트 성능에 미치는 영향."
-              },
-              {
-                "t": "p",
-                "x": "서로 도우면 두 에이전트 모두 정확도와 신뢰도가 오르고 둘의 일치도도 높아진다. AI 지원은 영상의학과 의사의 균형 정확도를 0.698에서 0.743으로 높이고, 판독 보고 시간을 건당 45.6초에서 30.6초로 줄인다. 영상의학과 의사의 입력은 AI의 균형 정확도를 0.824에서 0.842로, 신뢰도-정확도 상관계수를 −0.078에서 0.272로 끌어올린다. 인간과 AI가 서로 지원하면 시너지가 나타난다. 대체보다 양방향 증강에 가치가 있다는 결과다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "専門家とAIが\n脳腫瘍読影で相互に向上",
-          "body": "専門家とAIエージェントは出力を双方向に交換すると、双方とも脳腫瘍MRIの評価が向上した。",
-          "mini_headline": "Human-AIの交換で腫瘍読影が向上",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "人工知能（AI）が人間の専門家の能力を高める力についての評価は増えているが、その逆、つまり人間の専門家に支援されるAIエージェントはほとんど研究されていない。本研究では、脳腫瘍の画像評価におけるhuman-AI協働の両方向を調べた。専門医資格を持つ十一人の放射線科医が、前向き・多読影者・無作為化クロスオーバー読影研究において、十のデータセットと四か国にわたる564症例を評価し、AIセグメンテーション支援の有無の下で、造影前の磁気共鳴画像のみから造影増強を予測した。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: 支援がエージェントの性能に与える影響。"
-              },
-              {
-                "t": "p",
-                "x": "互いに支援し合うと、両エージェントとも精度と確信度、およびその整合性が向上する。AI支援により放射線科医のバランス精度は0.698から0.743に上がり、症例あたりの報告時間は45.6秒から30.6秒に短縮される。放射線科医の入力により、AIのバランス精度は0.824から0.842に、確信度と精度の相関は−0.078から0.272に上昇する。人間とAIが互いに支援し合うと相乗的な向上が生じ、置き換えではなく双方向の拡張に価値があることを示している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "专家与AI相互提升\n脑肿瘤影像判读",
-          "body": "专家阅片者与AI智能体双向交换输出后，两者对脑肿瘤MRI的评估均更好。",
-          "mini_headline": "Human-AI交换提升肿瘤判读",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "人们越来越多地评估人工智能（AI）提升人类专家表现的能力，但反向范式，即由人类专家支持的AI智能体，却鲜有研究。本研究考察了脑肿瘤影像评估中human-AI协作的两个方向。在一项前瞻性、多阅片者、随机交叉阅片研究中，十一位获委员会认证的放射科医生评估了来自十个数据集、四个国家的564个病例，在有和没有AI分割支持的情况下，仅凭增强前磁共振成像预测对比增强。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1：支持对智能体表现的影响。"
-              },
-              {
-                "t": "p",
-                "x": "当双方相互支持时，两种智能体的准确度、置信度及二者的一致性均有提升。AI支持使放射科医生的平衡准确度从0.698升至0.743，并将每例报告时间从45.6秒缩短至30.6秒。放射科医生的输入使AI的平衡准确度从0.824升至0.842，置信度与准确度的相关性从−0.078升至0.272。人类与AI相互支持时会产生协同增益，凸显双向增强而非替代的价值。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Expertos y AI se potencian\nen escáneres de tumor cerebral",
-          "body": "Expertos y un agente de AI evaluaron mejor la MRI de tumores cerebrales al intercambiar resultados en ambos sentidos.",
-          "mini_headline": "El intercambio Human-AI mejora la lectura de tumores",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "La inteligencia artificial (AI) se evalúa cada vez más por su capacidad para mejorar el rendimiento de expertos humanos, pero el paradigma inverso, un agente de AI apoyado por un experto humano, rara vez se estudia. Aquí investigamos ambas direcciones de la colaboración human-AI en la evaluación de imágenes de tumores cerebrales. Once radiólogos certificados evalúan 564 casos de diez conjuntos de datos y cuatro países en un estudio de lectura prospectivo, multilector, aleatorizado y cruzado, en el que predicen el realce de contraste solo a partir de la resonancia magnética previa al contraste, con y sin apoyo de segmentación por AI."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: Impacto del apoyo en el rendimiento del agente."
-              },
-              {
-                "t": "p",
-                "x": "La precisión y la confianza, así como su alineación, mejoran para ambos agentes cuando cada uno apoya al otro. El apoyo de AI eleva la precisión equilibrada de los radiólogos de 0.698 a 0.743 y reduce el tiempo de informe de 45.6 a 30.6 segundos por caso. La aportación de los radiólogos eleva la precisión equilibrada de la AI de 0.824 a 0.842 y su correlación confianza-precisión de −0.078 a 0.272. Surgen ganancias sinérgicas cuando humano y AI se apoyan mutuamente, lo que subraya el valor del aumento bidireccional frente al reemplazo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "전문가와 AI 상호 보완\n뇌종양 판독 함께 향상",
-          "body": "전문가와 AI 에이전트는 결과를 주고받을 때 뇌종양 MRI를 더 잘 판독했다.",
-          "mini_headline": "Human-AI 교환으로 종양 판독 향상",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "인공지능(AI)이 인간 전문가의 수행 능력을 높일 수 있는지에 대한 평가는 늘고 있지만, 그 반대 방향, 즉 인간 전문가가 지원하는 AI 에이전트에 대한 연구는 드물다. 이 연구는 뇌종양 영상 평가에서 human-AI 협업의 두 방향을 모두 살폈다. 전문의 자격을 갖춘 영상의학과 의사 열한 명이 전향적 다판독자 무작위 교차 판독 연구에서 열 개 데이터셋, 네 개국에 걸친 564건을 평가했으며, AI 분할 지원이 있을 때와 없을 때 조영 전 자기공명영상만으로 조영 증강 여부를 예측했다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: 지원이 에이전트 성능에 미치는 영향."
-              },
-              {
-                "t": "p",
-                "x": "서로를 지원하면 두 에이전트 모두 정확도와 신뢰도, 그리고 둘의 일치도가 향상된다. AI 지원은 영상의학과 의사의 균형 정확도를 0.698에서 0.743으로 높이고, 판독 보고 시간을 건당 45.6초에서 30.6초로 줄인다. 영상의학과 의사의 입력은 AI의 균형 정확도를 0.824에서 0.842로, 신뢰도-정확도 상관계수를 −0.078에서 0.272로 끌어올린다. 인간과 AI가 서로를 지원할 때 시너지 효과가 나타나며, 이는 대체보다 양방향 증강이 가치 있음을 보여준다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "専門家とAIが\n脳腫瘍読影で相互に向上",
-          "body": "専門家とAIエージェントは出力を双方向に交換すると、双方とも脳腫瘍MRIの評価が向上した。",
-          "mini_headline": "Human-AIの交換で腫瘍読影が向上",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "人工知能（AI）が人間の専門家の能力を高める力についての評価は増えているが、その逆、つまり人間の専門家に支援されるAIエージェントはほとんど研究されていない。本研究では、脳腫瘍の画像評価におけるhuman-AI協働の両方向を調べた。専門医資格を持つ十一人の放射線科医が、前向き・多読影者・無作為化クロスオーバー読影研究において、十のデータセットと四か国にわたる564症例を評価し、AIセグメンテーション支援の有無の下で、造影前の磁気共鳴画像のみから造影増強を予測した。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: 支援がエージェントの性能に与える影響。"
-              },
-              {
-                "t": "p",
-                "x": "互いに支援し合うと、両エージェントとも精度と確信度、およびその整合性が向上する。AI支援により放射線科医のバランス精度は0.698から0.743に上がり、症例あたりの報告時間は45.6秒から30.6秒に短縮される。放射線科医の入力により、AIのバランス精度は0.824から0.842に、確信度と精度の相関は−0.078から0.272に上昇する。人間とAIが互いに支援し合うと相乗的な向上が生じ、置き換えではなく双方向の拡張に価値があることを示している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "专家与AI相互提升\n脑肿瘤影像判读",
-          "body": "专家阅片者与AI智能体双向交换输出后，两者对脑肿瘤MRI的评估均更好。",
-          "mini_headline": "Human-AI交换提升肿瘤判读",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "人们越来越多地评估人工智能（AI）提升人类专家表现的能力，但反向范式，即由人类专家支持的AI智能体，却鲜有研究。本研究考察了脑肿瘤影像评估中human-AI协作的两个方向。在一项前瞻性、多阅片者、随机交叉阅片研究中，十一位获委员会认证的放射科医生评估了来自十个数据集、四个国家的564个病例，在有和没有AI分割支持的情况下，仅凭增强前磁共振成像预测对比增强。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1：支持对智能体表现的影响。"
-              },
-              {
-                "t": "p",
-                "x": "当双方相互支持时，两种智能体的准确度、置信度及二者的一致性均有提升。AI支持使放射科医生的平衡准确度从0.698升至0.743，并将每例报告时间从45.6秒缩短至30.6秒。放射科医生的输入使AI的平衡准确度从0.824升至0.842，置信度与准确度的相关性从−0.078升至0.272。人类与AI相互支持时会产生协同增益，凸显双向增强而非替代的价值。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Expertos y AI se potencian\nen escáneres de tumor cerebral",
-          "body": "Expertos y un agente de AI evaluaron mejor la MRI de tumores cerebrales al intercambiar resultados en ambos sentidos.",
-          "mini_headline": "El intercambio Human-AI mejora la lectura de tumores",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "La inteligencia artificial (AI) se evalúa cada vez más por su capacidad para mejorar el rendimiento de expertos humanos, pero el paradigma inverso, un agente de AI apoyado por un experto humano, rara vez se estudia. Aquí investigamos ambas direcciones de la colaboración human-AI en la evaluación de imágenes de tumores cerebrales. Once radiólogos certificados evalúan 564 casos de diez conjuntos de datos y cuatro países en un estudio de lectura prospectivo, multilector, aleatorizado y cruzado, en el que predicen el realce de contraste solo a partir de la resonancia magnética previa al contraste, con y sin apoyo de segmentación por AI."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-                "cap": "Fig. 1: Impacto del apoyo en el rendimiento del agente."
-              },
-              {
-                "t": "p",
-                "x": "La precisión y la confianza, así como su alineación, mejoran para ambos agentes cuando cada uno apoya al otro. El apoyo de AI eleva la precisión equilibrada de los radiólogos de 0.698 a 0.743 y reduce el tiempo de informe de 45.6 a 30.6 segundos por caso. La aportación de los radiólogos eleva la precisión equilibrada de la AI de 0.824 a 0.842 y su correlación confianza-precisión de −0.078 a 0.272. Surgen ganancias sinérgicas cuando humano y AI se apoyan mutuamente, lo que subraya el valor del aumento bidireccional frente al reemplazo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "dermasensor-uk-nz-expansion",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "DermaSensor US\n1,000명·UK·NZ행",
-      "body": "AI 피부암 기기가 US 의료진 1,000명을 넘기고 UK·뉴질랜드 승인도 받았다.",
-      "mini_headline": "DermaSensor, UK·NZ로 확장",
-      "tool": "Medicine",
-      "source": "DermaSensor",
-      "url": "https://www.dermasensor.com/news/dermasensor-announces-passing-1000-us-providers-and-international-expansion-with-uk-and-new-zealand-authorizations/",
+      "source": "MedCity News",
+      "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -735,295 +783,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
           },
           {
             "t": "p",
-            "x": "2024년 FDA De Novo 허가를 받은 뒤 회사는 의료 그룹 고객 수백 곳에서 US 의료진 1,000명을 넘어섰다. 이 기기는 이제 UK MHRA와 뉴질랜드 Medsafe에도 Class IIb 기기로 등록됐다."
+            "x": "Emory University가 이끈 성인 59,000명 이상 대상 연구에서, 일상적인 심장 검사 때 함께 찍힌 간 조직 영상을 AI 도구로 분석해 심부전 고위험군을 찾아냈다. 원래라면 저위험군으로 분류됐을 사람들도 여기에 들어 있었다."
           },
           {
             "t": "p",
-            "x": "지금까지 의료진 1,000명 이상이 DermaSensor 기술로 의심 피부 병변 60,000건 이상을 스캔했다. 이번 이정표는 EU MDR에 따른 Class IIb CE Mark 획득과 최근 독일 상업 출시에 이어 나왔다."
+            "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 잡힌 간 부위의 영상 특징 954개를 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 만들었다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함해 59,237명에게서 성능을 평가했다."
           },
           {
             "t": "p",
-            "x": "피부 병변의 시각적 특징을 평가하는 기존 이미지 기반 기술과 달리, DermaSensor는 특허받은 탄성 산란 분광법(ESS)과 인공지능을 결합해 피부 표면 아래 병변의 세포 수준 특징을 평가한다. 피부암 위험 결과를 바로 내놓아 임상 의사결정을 돕는다."
+            "x": "European Heart Journal에 실린 결과를 보면, 관상동맥 칼슘이 검출되지 않았어도 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
           },
           {
             "t": "p",
-            "x": "“빠르게 늘어나는 US 도입과 해외 추가 규제 승인으로 DermaSensor는 업계를 선도하는 솔루션으로 전 세계 피부암 검출과 치료를 계속 바꿔 나갈 기반을 갖췄다.” DermaSensor의 Co-Founder 겸 CEO Cody Simmons가 말했다."
+            "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 조기 발견이 실제로 입원과 비용을 줄이는지는 아직 전향적 연구로 입증해야 한다며 신중한 입장을 보였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "DermaSensor passes 1,000 US\nproviders, adds UK and NZ",
-          "body": "The AI skin cancer device has passed 1,000 US providers and won UK and New Zealand authorizations.",
-          "mini_headline": "DermaSensor expands to UK and NZ",
+          "headline": "AI reads the liver on heart CT\nto flag heart failure risk",
+          "body": "An AI liver score from routine calcium CT flagged heart-failure risk across 59,237 adults, including low-risk ones.",
+          "mini_headline": "Liver AI on heart CT\nflags heart failure",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "Since its De Novo clearance by FDA in 2024, the company has surpassed 1,000 US providers across hundreds of medical group customers. The device is also now registered as a Class IIb device with MHRA in the UK and with Medsafe in New Zealand."
+                "x": "An AI tool that analyzes liver tissue images captured on routine heart scans identified people at higher risk of developing heart failure, including some who would have otherwise been considered low risk, according to a new study of more than 59,000 adults led by Emory University."
               },
               {
                 "t": "p",
-                "x": "To date, DermaSensor’s technology has scanned more than 60,000 suspicious skin lesions across more than 1,000 providers. These milestones build upon the company’s Class IIb CE Mark under the EU MDR and its recent commercial launch in Germany."
+                "x": "Researchers developed a Liver Radiomics Score (LRS) using AI to analyze 954 imaging features from the portion of the liver imaged on coronary artery calcium (CAC) CT scans. Trained on over 9,000 participants from University Hospitals' CLARIFY program, it was evaluated on 59,237 individuals, including an external cohort of 13,209 patients at Houston Methodist."
               },
               {
                 "t": "p",
-                "x": "Unlike conventional image-based technologies that evaluate visual characteristics of skin lesions, DermaSensor combines patented elastic scattering spectroscopy (ESS) with artificial intelligence to assess cellular-level features of the lesion beneath the skin’s surface, providing immediate skin cancer risk results to support clinical decision-making."
+                "x": "People with no detectable coronary calcium but a high liver score had 2.44 times the risk of developing heart failure, according to the findings published in the European Heart Journal."
               },
               {
                 "t": "p",
-                "x": "“Our fast-growing US adoption, coupled with these additional regulatory authorizations abroad, position DermaSensor to continue transforming skin cancer detection and care around the world with its industry-leading solution.” said Cody Simmons, Co-Founder and CEO of DermaSensor."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "DermaSensor US\n1,000명·UK·NZ행",
-          "body": "AI 피부암 기기가 US 의료진 1,000명을 넘기고 UK·뉴질랜드 승인도 받았다.",
-          "mini_headline": "DermaSensor, UK·NZ로 확장",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
-              },
-              {
-                "t": "p",
-                "x": "2024년 FDA De Novo 허가를 받은 뒤 회사는 의료 그룹 고객 수백 곳에서 US 의료진 1,000명을 넘어섰다. 이 기기는 이제 UK MHRA와 뉴질랜드 Medsafe에도 Class IIb 기기로 등록됐다."
-              },
-              {
-                "t": "p",
-                "x": "지금까지 의료진 1,000명 이상이 DermaSensor 기술로 의심 피부 병변 60,000건 이상을 스캔했다. 이번 이정표는 EU MDR에 따른 Class IIb CE Mark 획득과 최근 독일 상업 출시에 이어 나왔다."
-              },
-              {
-                "t": "p",
-                "x": "피부 병변의 시각적 특징을 평가하는 기존 이미지 기반 기술과 달리, DermaSensor는 특허받은 탄성 산란 분광법(ESS)과 인공지능을 결합해 피부 표면 아래 병변의 세포 수준 특징을 평가한다. 피부암 위험 결과를 바로 내놓아 임상 의사결정을 돕는다."
-              },
-              {
-                "t": "p",
-                "x": "“빠르게 늘어나는 US 도입과 해외 추가 규제 승인으로 DermaSensor는 업계를 선도하는 솔루션으로 전 세계 피부암 검출과 치료를 계속 바꿔 나갈 기반을 갖췄다.” DermaSensor의 Co-Founder 겸 CEO Cody Simmons가 말했다."
+                "x": "“Every CT scan captures far more information than we currently use, and AI lets us extract that value at no additional cost to the patient,” said lead researcher Dr. Gourav Modanwal, who cautions that prospective studies must still show whether earlier identification reduces hospitalizations and costs."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DermaSensor、US\n1,000人超、UK・NZへ",
-          "body": "AI皮膚がん機器はUSで医療者1,000人を超え、UKとニュージーランドで承認を得た。",
-          "mini_headline": "DermaSensor、UKとNZへ拡大",
+          "headline": "心臓CTの肝臓をAIが読み\n心不全リスクを察知",
+          "body": "通常の石灰化CTのAI肝臓スコアが、低リスク者を含む59,237人で心不全リスクを示した。",
+          "mini_headline": "心臓CTの肝臓AIが心不全を察知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "2024年にFDAからDe Novo承認を受けて以来、同社は数百の医療グループ顧客にわたりUSの医療者1,000人を突破した。同機器はUKのMHRAとニュージーランドのMedsafeにもClass IIb機器として登録された。"
+                "x": "Emory Universityが主導した59,000人超の成人を対象とする新研究によると、通常の心臓スキャンに写った肝臓組織の画像を解析するAIツールが、心不全を発症するリスクの高い人を特定した。その中には、本来なら低リスクとみなされていた人も含まれていた。"
               },
               {
                 "t": "p",
-                "x": "これまでにDermaSensorの技術は1,000人以上の医療者を通じて60,000件以上の疑わしい皮膚病変をスキャンした。これらの節目は、EU MDRに基づく同社のClass IIb CE Markと、最近のドイツでの商業発売に続くものだ。"
+                "x": "研究チームは、冠動脈石灰化(CAC)CTスキャンに写る肝臓部分から954の画像特徴をAIで解析するLiver Radiomics Score(LRS)を開発した。University HospitalsのCLARIFYプログラムの参加者9,000人超で学習し、Houston Methodistの患者13,209人の外部コホートを含む59,237人で評価した。"
               },
               {
                 "t": "p",
-                "x": "皮膚病変の視覚的特徴を評価する従来の画像ベース技術とは異なり、DermaSensorは特許取得済みの弾性散乱分光法（ESS）と人工知能を組み合わせ、皮膚表面下にある病変の細胞レベルの特徴を評価し、即時に皮膚がんリスクの結果を示して臨床判断を支援する。"
+                "x": "European Heart Journalに掲載された結果によると、冠動脈石灰化が検出されなくても肝臓スコアが高い人は、心不全を発症するリスクが2.44倍だった。"
               },
               {
                 "t": "p",
-                "x": "「USでの急速な普及と、海外での追加の規制承認により、DermaSensorは業界をリードするソリューションで世界中の皮膚がんの検出とケアを変革し続ける態勢が整った」と、DermaSensorのCo-Founder兼CEOであるCody Simmonsは述べた。"
+                "x": "「すべてのCTスキャンは、現在私たちが使っているよりはるかに多くの情報を捉えている。AIを使えば、患者に追加費用をかけずにその価値を引き出せる」と筆頭研究者のDr. Gourav Modanwalは述べた。一方で、早期の特定が入院や費用を減らすかどうかは、前向き研究でなお示す必要があると注意を促している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DermaSensor在US\n超1,000名并获UK、NZ",
-          "body": "这款AI皮肤癌设备在US的医疗服务者已超1,000名，并获UK和新西兰批准。",
-          "mini_headline": "DermaSensor拓展至UK和NZ",
+          "headline": "AI读取心脏CT中的肝脏\n预警心力衰竭风险",
+          "body": "常规钙化CT得出的AI肝脏评分在59,237名成人（包括低风险者）中提示心衰风险。",
+          "mini_headline": "心脏CT肝脏AI预警心衰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "自2024年获得FDA的De Novo许可以来，该公司已在数百家医疗集团客户中覆盖超过1,000名US医疗服务者。该设备目前还在UK的MHRA和新西兰的Medsafe注册为Class IIb器械。"
+                "x": "根据Emory University牵头的一项涉及逾59,000名成人的新研究，一款分析常规心脏扫描中肝脏组织图像的AI工具识别出了心力衰竭发病风险较高的人群，其中包括一些原本会被视为低风险的人。"
               },
               {
                 "t": "p",
-                "x": "迄今为止，DermaSensor的技术已通过1,000多名医疗服务者扫描了超过60,000处可疑皮肤病变。这些里程碑建立在该公司依据EU MDR获得的Class IIb CE Mark以及近期在德国的商业上市基础之上。"
+                "x": "研究人员开发了Liver Radiomics Score（LRS），利用AI分析冠状动脉钙化（CAC）CT扫描中所拍摄肝脏部分的954项影像特征。该评分基于University Hospitals的CLARIFY项目中逾9,000名参与者训练，并在59,237人中进行评估，其中包括Houston Methodist的13,209名患者组成的外部队列。"
               },
               {
                 "t": "p",
-                "x": "与评估皮肤病变视觉特征的传统图像技术不同，DermaSensor将专利的弹性散射光谱（ESS）与人工智能相结合，评估皮肤表面之下病变的细胞层面特征，即时给出皮肤癌风险结果，以支持临床决策。"
+                "x": "发表在European Heart Journal上的研究结果显示，未检测到冠状动脉钙化但肝脏评分高的人，发生心力衰竭的风险为2.44倍。"
               },
               {
                 "t": "p",
-                "x": "“我们在US的快速普及，加上海外新增的监管授权，使DermaSensor能够凭借其行业领先的解决方案，继续在全球范围内变革皮肤癌的检测与诊疗。”DermaSensor的Co-Founder兼CEO Cody Simmons表示。"
+                "x": "“每一次CT扫描捕获的信息都远多于我们目前所利用的，而AI让我们能够在不增加患者费用的情况下提取这些价值，”首席研究员Dr. Gourav Modanwal说。他提醒，仍需前瞻性研究证明更早识别能否减少住院和费用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DermaSensor supera 1,000\nproveedores en US y suma UK y NZ",
-          "body": "El dispositivo de AI para cáncer de piel supera 1,000 proveedores en US y logra autorizaciones en UK y Nueva Zelanda.",
-          "mini_headline": "DermaSensor se expande a UK y NZ",
+          "headline": "Leer el hígado en la CT con AI\nanticipa insuficiencia cardiaca",
+          "body": "Un índice hepático por AI en CT de calcio marcó riesgo de fallo cardiaco en 59,237 adultos, incluso de bajo riesgo.",
+          "mini_headline": "La AI del hígado en la CT cardiaca alerta de insuficiencia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "Desde su autorización De Novo de la FDA en 2024, la empresa ha superado los 1,000 proveedores en US entre cientos de grupos médicos clientes. El dispositivo también está registrado ahora como dispositivo Class IIb ante la MHRA en UK y ante Medsafe en Nueva Zelanda."
+                "x": "Una herramienta de AI que analiza imágenes del tejido hepático captadas en exploraciones cardiacas rutinarias identificó a personas con mayor riesgo de desarrollar insuficiencia cardiaca, incluidas algunas que de otro modo se habrían considerado de bajo riesgo, según un nuevo estudio con más de 59,000 adultos dirigido por Emory University."
               },
               {
                 "t": "p",
-                "x": "Hasta la fecha, la tecnología de DermaSensor ha escaneado más de 60,000 lesiones cutáneas sospechosas a través de más de 1,000 proveedores. Estos hitos se suman al CE Mark Class IIb de la empresa bajo el EU MDR y a su reciente lanzamiento comercial en Alemania."
+                "x": "Los investigadores desarrollaron un Liver Radiomics Score (LRS) que usa AI para analizar 954 rasgos de imagen de la porción del hígado captada en las CT de calcio en arterias coronarias (CAC). Entrenado con más de 9,000 participantes del programa CLARIFY de University Hospitals, se evaluó en 59,237 personas, incluida una cohorte externa de 13,209 pacientes de Houston Methodist."
               },
               {
                 "t": "p",
-                "x": "A diferencia de las tecnologías convencionales basadas en imágenes que evalúan las características visuales de las lesiones cutáneas, DermaSensor combina la espectroscopia de dispersión elástica (ESS) patentada con inteligencia artificial para evaluar rasgos a nivel celular de la lesión bajo la superficie de la piel, y ofrece resultados inmediatos de riesgo de cáncer de piel para apoyar la toma de decisiones clínicas."
+                "x": "Las personas sin calcio coronario detectable pero con una puntuación hepática alta tenían 2.44 veces el riesgo de desarrollar insuficiencia cardiaca, según los resultados publicados en el European Heart Journal."
               },
               {
                 "t": "p",
-                "x": "“Nuestra rápida adopción en US, junto con estas autorizaciones regulatorias adicionales en el extranjero, posiciona a DermaSensor para seguir transformando la detección y la atención del cáncer de piel en todo el mundo con su solución líder del sector”, dijo Cody Simmons, Co-Founder y CEO de DermaSensor."
+                "x": "“Cada CT capta mucha más información de la que usamos actualmente, y la AI nos permite extraer ese valor sin coste adicional para el paciente”, dijo el investigador principal, el Dr. Gourav Modanwal, quien advierte que estudios prospectivos aún deben demostrar si la identificación temprana reduce las hospitalizaciones y los costes."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
+          "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
+          "mini_headline": "심장 CT 간 AI가 심부전 경고",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Emory University가 이끈 성인 59,000명 이상 대상 연구에서, 일상적인 심장 검사 때 함께 찍힌 간 조직 영상을 AI 도구로 분석해 심부전 고위험군을 찾아냈다. 원래라면 저위험군으로 분류됐을 사람들도 여기에 들어 있었다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 잡힌 간 부위의 영상 특징 954개를 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 만들었다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함해 59,237명에게서 성능을 평가했다."
+              },
+              {
+                "t": "p",
+                "x": "European Heart Journal에 실린 결과를 보면, 관상동맥 칼슘이 검출되지 않았어도 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
+              },
+              {
+                "t": "p",
+                "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 조기 발견이 실제로 입원과 비용을 줄이는지는 아직 전향적 연구로 입증해야 한다며 신중한 입장을 보였다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "DermaSensor US\n1,000명·UK·NZ행",
-          "body": "AI 피부암 기기가 US 의료진 1,000명을 넘고 UK·뉴질랜드 승인을 얻었다.",
-          "mini_headline": "DermaSensor, UK·NZ로 확장",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
-              },
-              {
-                "t": "p",
-                "x": "2024년 FDA의 De Novo 허가 이후 회사는 수백 곳의 의료 그룹 고객에 걸쳐 US 의료진 1,000명을 넘어섰다. 이 기기는 현재 UK의 MHRA와 뉴질랜드의 Medsafe에도 Class IIb 기기로 등록됐다."
-              },
-              {
-                "t": "p",
-                "x": "지금까지 DermaSensor의 기술은 1,000명이 넘는 의료진을 통해 60,000건 이상의 의심 피부 병변을 스캔했다. 이 이정표는 EU MDR에 따른 회사의 Class IIb CE Mark와 최근 독일 상업 출시 위에 쌓은 성과다."
-              },
-              {
-                "t": "p",
-                "x": "피부 병변의 시각적 특징을 평가하는 기존 이미지 기반 기술과 달리, DermaSensor는 특허받은 탄성 산란 분광법(ESS)과 인공지능을 결합해 피부 표면 아래 병변의 세포 수준 특징을 평가하고, 즉각적인 피부암 위험 결과를 제공해 임상 의사결정을 돕는다."
-              },
-              {
-                "t": "p",
-                "x": "“빠르게 늘어나는 US 도입과 해외 추가 규제 승인으로 DermaSensor는 업계를 선도하는 솔루션으로 전 세계 피부암 검출과 치료를 계속 바꿔 나갈 기반을 갖췄다.” DermaSensor의 Co-Founder 겸 CEO Cody Simmons의 말이다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "DermaSensor、US\n1,000人超、UK・NZへ",
-          "body": "AI皮膚がん機器はUSで医療者1,000人を超え、UKとニュージーランドで承認を得た。",
-          "mini_headline": "DermaSensor、UKとNZへ拡大",
+          "headline": "心臓CTの肝臓をAIが読み\n心不全リスクを察知",
+          "body": "通常の石灰化CTのAI肝臓スコアが、低リスク者を含む59,237人で心不全リスクを示した。",
+          "mini_headline": "心臓CTの肝臓AIが心不全を察知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "2024年にFDAからDe Novo承認を受けて以来、同社は数百の医療グループ顧客にわたりUSの医療者1,000人を突破した。同機器はUKのMHRAとニュージーランドのMedsafeにもClass IIb機器として登録された。"
+                "x": "Emory Universityが主導した59,000人超の成人を対象とする新研究によると、通常の心臓スキャンに写った肝臓組織の画像を解析するAIツールが、心不全を発症するリスクの高い人を特定した。その中には、本来なら低リスクとみなされていた人も含まれていた。"
               },
               {
                 "t": "p",
-                "x": "これまでにDermaSensorの技術は1,000人以上の医療者を通じて60,000件以上の疑わしい皮膚病変をスキャンした。これらの節目は、EU MDRに基づく同社のClass IIb CE Markと、最近のドイツでの商業発売に続くものだ。"
+                "x": "研究チームは、冠動脈石灰化(CAC)CTスキャンに写る肝臓部分から954の画像特徴をAIで解析するLiver Radiomics Score(LRS)を開発した。University HospitalsのCLARIFYプログラムの参加者9,000人超で学習し、Houston Methodistの患者13,209人の外部コホートを含む59,237人で評価した。"
               },
               {
                 "t": "p",
-                "x": "皮膚病変の視覚的特徴を評価する従来の画像ベース技術とは異なり、DermaSensorは特許取得済みの弾性散乱分光法（ESS）と人工知能を組み合わせ、皮膚表面下にある病変の細胞レベルの特徴を評価し、即時に皮膚がんリスクの結果を示して臨床判断を支援する。"
+                "x": "European Heart Journalに掲載された結果によると、冠動脈石灰化が検出されなくても肝臓スコアが高い人は、心不全を発症するリスクが2.44倍だった。"
               },
               {
                 "t": "p",
-                "x": "「USでの急速な普及と、海外での追加の規制承認により、DermaSensorは業界をリードするソリューションで世界中の皮膚がんの検出とケアを変革し続ける態勢が整った」と、DermaSensorのCo-Founder兼CEOであるCody Simmonsは述べた。"
+                "x": "「すべてのCTスキャンは、現在私たちが使っているよりはるかに多くの情報を捉えている。AIを使えば、患者に追加費用をかけずにその価値を引き出せる」と筆頭研究者のDr. Gourav Modanwalは述べた。一方で、早期の特定が入院や費用を減らすかどうかは、前向き研究でなお示す必要があると注意を促している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DermaSensor在US\n超1,000名并获UK、NZ",
-          "body": "这款AI皮肤癌设备在US的医疗服务者已超1,000名，并获UK和新西兰批准。",
-          "mini_headline": "DermaSensor拓展至UK和NZ",
+          "headline": "AI读取心脏CT中的肝脏\n预警心力衰竭风险",
+          "body": "常规钙化CT得出的AI肝脏评分在59,237名成人（包括低风险者）中提示心衰风险。",
+          "mini_headline": "心脏CT肝脏AI预警心衰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "自2024年获得FDA的De Novo许可以来，该公司已在数百家医疗集团客户中覆盖超过1,000名US医疗服务者。该设备目前还在UK的MHRA和新西兰的Medsafe注册为Class IIb器械。"
+                "x": "根据Emory University牵头的一项涉及逾59,000名成人的新研究，一款分析常规心脏扫描中肝脏组织图像的AI工具识别出了心力衰竭发病风险较高的人群，其中包括一些原本会被视为低风险的人。"
               },
               {
                 "t": "p",
-                "x": "迄今为止，DermaSensor的技术已通过1,000多名医疗服务者扫描了超过60,000处可疑皮肤病变。这些里程碑建立在该公司依据EU MDR获得的Class IIb CE Mark以及近期在德国的商业上市基础之上。"
+                "x": "研究人员开发了Liver Radiomics Score（LRS），利用AI分析冠状动脉钙化（CAC）CT扫描中所拍摄肝脏部分的954项影像特征。该评分基于University Hospitals的CLARIFY项目中逾9,000名参与者训练，并在59,237人中进行评估，其中包括Houston Methodist的13,209名患者组成的外部队列。"
               },
               {
                 "t": "p",
-                "x": "与评估皮肤病变视觉特征的传统图像技术不同，DermaSensor将专利的弹性散射光谱（ESS）与人工智能相结合，评估皮肤表面之下病变的细胞层面特征，即时给出皮肤癌风险结果，以支持临床决策。"
+                "x": "发表在European Heart Journal上的研究结果显示，未检测到冠状动脉钙化但肝脏评分高的人，发生心力衰竭的风险为2.44倍。"
               },
               {
                 "t": "p",
-                "x": "“我们在US的快速普及，加上海外新增的监管授权，使DermaSensor能够凭借其行业领先的解决方案，继续在全球范围内变革皮肤癌的检测与诊疗。”DermaSensor的Co-Founder兼CEO Cody Simmons表示。"
+                "x": "“每一次CT扫描捕获的信息都远多于我们目前所利用的，而AI让我们能够在不增加患者费用的情况下提取这些价值，”首席研究员Dr. Gourav Modanwal说。他提醒，仍需前瞻性研究证明更早识别能否减少住院和费用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DermaSensor supera 1,000\nproveedores en US y suma UK y NZ",
-          "body": "El dispositivo de AI para cáncer de piel supera 1,000 proveedores en US y logra autorizaciones en UK y Nueva Zelanda.",
-          "mini_headline": "DermaSensor se expande a UK y NZ",
+          "headline": "Leer el hígado en la CT con AI\nanticipa insuficiencia cardiaca",
+          "body": "Un índice hepático por AI en CT de calcio marcó riesgo de fallo cardiaco en 59,237 adultos, incluso de bajo riesgo.",
+          "mini_headline": "La AI del hígado en la CT cardiaca alerta de insuficiencia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
               },
               {
                 "t": "p",
-                "x": "Desde su autorización De Novo de la FDA en 2024, la empresa ha superado los 1,000 proveedores en US entre cientos de grupos médicos clientes. El dispositivo también está registrado ahora como dispositivo Class IIb ante la MHRA en UK y ante Medsafe en Nueva Zelanda."
+                "x": "Una herramienta de AI que analiza imágenes del tejido hepático captadas en exploraciones cardiacas rutinarias identificó a personas con mayor riesgo de desarrollar insuficiencia cardiaca, incluidas algunas que de otro modo se habrían considerado de bajo riesgo, según un nuevo estudio con más de 59,000 adultos dirigido por Emory University."
               },
               {
                 "t": "p",
-                "x": "Hasta la fecha, la tecnología de DermaSensor ha escaneado más de 60,000 lesiones cutáneas sospechosas a través de más de 1,000 proveedores. Estos hitos se suman al CE Mark Class IIb de la empresa bajo el EU MDR y a su reciente lanzamiento comercial en Alemania."
+                "x": "Los investigadores desarrollaron un Liver Radiomics Score (LRS) que usa AI para analizar 954 rasgos de imagen de la porción del hígado captada en las CT de calcio en arterias coronarias (CAC). Entrenado con más de 9,000 participantes del programa CLARIFY de University Hospitals, se evaluó en 59,237 personas, incluida una cohorte externa de 13,209 pacientes de Houston Methodist."
               },
               {
                 "t": "p",
-                "x": "A diferencia de las tecnologías convencionales basadas en imágenes que evalúan las características visuales de las lesiones cutáneas, DermaSensor combina la espectroscopia de dispersión elástica (ESS) patentada con inteligencia artificial para evaluar rasgos a nivel celular de la lesión bajo la superficie de la piel, y ofrece resultados inmediatos de riesgo de cáncer de piel para apoyar la toma de decisiones clínicas."
+                "x": "Las personas sin calcio coronario detectable pero con una puntuación hepática alta tenían 2.44 veces el riesgo de desarrollar insuficiencia cardiaca, según los resultados publicados en el European Heart Journal."
               },
               {
                 "t": "p",
-                "x": "“Nuestra rápida adopción en US, junto con estas autorizaciones regulatorias adicionales en el extranjero, posiciona a DermaSensor para seguir transformando la detección y la atención del cáncer de piel en todo el mundo con su solución líder del sector”, dijo Cody Simmons, Co-Founder y CEO de DermaSensor."
+                "x": "“Cada CT capta mucha más información de la que usamos actualmente, y la AI nos permite extraer ese valor sin coste adicional para el paciente”, dijo el investigador principal, el Dr. Gourav Modanwal, quien advierte que estudios prospectivos aún deben demostrar si la identificación temprana reduce las hospitalizaciones y los costes."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
+          "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
+          "mini_headline": "심장 CT 간 AI가 심부전 경고",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Emory University가 이끈 성인 59,000명 이상 대상 새 연구에 따르면, 일상적인 심장 검사에서 찍힌 간 조직 영상을 분석하는 AI 도구가 심부전 위험이 높은 사람들을 찾아냈다. 여기에는 원래라면 저위험군으로 분류됐을 사람들도 포함됐다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 찍힌 간 부위에서 954개 영상 특징을 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 개발했다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함한 59,237명을 대상으로 평가했다."
+              },
+              {
+                "t": "p",
+                "x": "European Heart Journal에 실린 결과에 따르면, 관상동맥 칼슘은 검출되지 않았지만 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
+              },
+              {
+                "t": "p",
+                "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 그는 조기 발견이 실제로 입원과 비용을 줄이는지는 전향적 연구로 아직 입증해야 한다고 신중한 입장을 밝혔다."
               }
             ]
           }
@@ -1031,165 +1079,165 @@
       }
     },
     {
-      "id": "danafarber-patient-neighborhoods",
+      "id": "npj-ultrasound-llm-priors",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Dana-Farber AI\n암 환자 '이웃' 지도화",
-      "body": "딥러닝이 환자 16,000명+를 묶어 CDKN2A 결실과 짧은 항암 반응을 이었다.",
-      "mini_headline": "암 환자 AI '이웃' 분류",
+      "headline": "임상 메모에 흔들린\nLLMs 초음파 판독",
+      "body": "임상 문구에 같은 초음파의 GPT 판독 12,705건이 흔들리고 불확실성도 줄었다.",
+      "mini_headline": "메모에 흔들린 LLM 초음파 판독",
       "tool": "Medicine",
-      "source": "Dana-Farber Cancer Institute",
-      "url": "https://www.dana-farber.org/newsroom/news-releases/2026/ai-generated-patient-neighborhoods-could-guide-treatment-insights-for-cancer",
-      "accent": "#2ec5c5",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03609-y",
+      "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "Dana-Farber Cancer Institute 연구진이 새로 설계한 AI-based 시스템은 과거 암 치료를 받은 환자를 유전적 또는 기타 바이오마커가 비슷한(암 종류가 반드시 같지는 않은) 환자끼리 “이웃”으로 묶고, 이 군집을 치료 반응 경향과 잇는다. 오늘 Cell에 실린 이 시스템은 지금은 연구용으로만 쓰도록 설계됐다."
+            "x": "영상이 그대로여도 함께 주어진 임상 텍스트에 따라 멀티모달 대규모 언어 모델의 초음파 해석이 달라질 수 있다. 연구진은 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했고, GPT 분석은 11개 조건에서 나온 출력 12,705건으로 이뤄졌다."
           },
           {
             "t": "p",
-            "x": "연구팀은 20,000명이 넘는 환자가 담긴 Profile Project 데이터셋에서 딥러닝으로 환자 간 유전체 유사성을 분석했다. 16,000명 이상의 데이터로 만든 범암 모델은 범암 이웃 24개를 찾아냈는데, 단일 암종이 주를 이룬 곳은 네 개뿐이었다."
+            "x": "GPT에서는 약한·강한 안심성 사전 정보가 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보가 21.0%와 54.2%를 바꿨다. 두 권위 조건은 모두 전체 프레임의 99.5%에서 불확실하던 CAMUS 출력을 확정 라벨로 돌려놨지만, 그렇다고 정확해진 것은 아니었다."
           },
           {
             "t": "p",
-            "x": "뜻밖의 연관성은 CDKN2A 유전자 결실로 정의된 이웃에서 나왔다. 이 군집 환자는 비소세포폐암, 췌장암, 원발부위 불명암 전반에서 세포독성 화학요법에 지속적인 반응을 보일 가능성이 낮았다."
+            "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서는 강한 안심 단서와 경고 단서가 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
           },
           {
             "t": "p",
-            "x": "“우리가 지향하는 비전은 의료 시스템 안에 배치할 수 있는, 진정하고 지속적으로 학습하는 에이전틱 AI다.” 책임저자 Eliezer Van Allen, MD가 말했다."
+            "x": "저자들은 이번 통제 실험 결과만으로 정확한 임상 맥락을 부적절하게 활용한다고 입증되지는 않는다고 밝혔다. 평가할 때는 진단 정확도와 함께 동반 텍스트에 얼마나 민감한지, 표현된 불확실성이나 판단 유보가 유지되는지도 봐야 한다고 덧붙였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Dana-Farber AI maps cancer\npatient neighborhoods",
-          "body": "Deep learning grouped 16,000+ cancer patients by biomarkers, tying CDKN2A deletion to less durable chemo response.",
-          "mini_headline": "AI patient neighborhoods for cancer",
+          "headline": "Clinical notes sway how LLMs\nread the same ultrasound",
+          "body": "Clinical text changed GPT reads of identical ultrasound images across 12,705 outputs and muted its stated uncertainty.",
+          "mini_headline": "Notes sway LLM\nultrasound reads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "A novel AI-based system designed by Dana-Farber Cancer Institute investigators groups patients who were previously treated for cancer into “neighborhoods” of patients with similar genetic or other biomarkers – but not necessarily similar types of cancer – and associates these clusters with treatment response trends. The system, described today in Cell, is currently designed for research only."
+                "x": "Clinical text may alter multimodal large language model interpretation of unchanged ultrasound images. The study evaluated 780 BUSI breast images and 375 CAMUS cardiac frames; the GPT analysis comprised 11 conditions and 12,705 outputs."
               },
               {
                 "t": "p",
-                "x": "Using the Profile Project dataset of more than 20,000 patients, the team used deep learning to analyze genomic similarity between patients. A pan-cancer model based on data from more than 16,000 patients created 24 pan-cancer neighborhoods; only four were predominantly populated by a single cancer type."
+                "x": "In GPT, weak and strong reassuring priors changed 36.7% and 55.9% of BUSI labels, while weak and strong alarm priors changed 21.0% and 54.2%. Both authority conditions converted uncertain CAMUS outputs to definite labels in 99.5% of all frames, without ensuring correctness."
               },
               {
                 "t": "p",
-                "x": "One unexpected connection was observed in a neighborhood defined by CDKN2A gene deletions. Patients in this cluster were less likely to have durable responses to cytotoxic chemotherapy, across non-small cell lung cancer, pancreatic cancer, and cancers of unknown origin."
+                "x": "In a DeepSeek replication against a matched neutral comparator, strong reassuring and alarm cues changed 30.6% and 80.4% of BUSI labels and 65.1% and 82.1% of CAMUS labels."
               },
               {
                 "t": "p",
-                "x": "“The vision we’re going for is a true, ongoing, continuously learning agentic AI that would be deployable within a healthcare system,” says senior author Eliezer Van Allen, MD."
+                "x": "The authors say these controlled findings do not establish inappropriate use of accurate clinical context, and that evaluation should assess sensitivity to accompanying text and preservation of expressed uncertainty or abstention alongside diagnostic accuracy."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Dana-Farber AI\n암 환자 '이웃' 지도화",
-          "body": "딥러닝이 환자 16,000명+를 묶어 CDKN2A 결실과 짧은 항암 반응을 이었다.",
-          "mini_headline": "암 환자 AI '이웃' 분류",
+          "headline": "임상 메모에 흔들린\nLLMs 초음파 판독",
+          "body": "임상 문구에 같은 초음파의 GPT 판독 12,705건이 흔들리고 불확실성도 줄었다.",
+          "mini_headline": "메모에 흔들린 LLM 초음파 판독",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Dana-Farber Cancer Institute 연구진이 새로 설계한 AI-based 시스템은 과거 암 치료를 받은 환자를 유전적 또는 기타 바이오마커가 비슷한(암 종류가 반드시 같지는 않은) 환자끼리 “이웃”으로 묶고, 이 군집을 치료 반응 경향과 잇는다. 오늘 Cell에 실린 이 시스템은 지금은 연구용으로만 쓰도록 설계됐다."
+                "x": "영상이 그대로여도 함께 주어진 임상 텍스트에 따라 멀티모달 대규모 언어 모델의 초음파 해석이 달라질 수 있다. 연구진은 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했고, GPT 분석은 11개 조건에서 나온 출력 12,705건으로 이뤄졌다."
               },
               {
                 "t": "p",
-                "x": "연구팀은 20,000명이 넘는 환자가 담긴 Profile Project 데이터셋에서 딥러닝으로 환자 간 유전체 유사성을 분석했다. 16,000명 이상의 데이터로 만든 범암 모델은 범암 이웃 24개를 찾아냈는데, 단일 암종이 주를 이룬 곳은 네 개뿐이었다."
+                "x": "GPT에서는 약한·강한 안심성 사전 정보가 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보가 21.0%와 54.2%를 바꿨다. 두 권위 조건은 모두 전체 프레임의 99.5%에서 불확실하던 CAMUS 출력을 확정 라벨로 돌려놨지만, 그렇다고 정확해진 것은 아니었다."
               },
               {
                 "t": "p",
-                "x": "뜻밖의 연관성은 CDKN2A 유전자 결실로 정의된 이웃에서 나왔다. 이 군집 환자는 비소세포폐암, 췌장암, 원발부위 불명암 전반에서 세포독성 화학요법에 지속적인 반응을 보일 가능성이 낮았다."
+                "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서는 강한 안심 단서와 경고 단서가 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
               },
               {
                 "t": "p",
-                "x": "“우리가 지향하는 비전은 의료 시스템 안에 배치할 수 있는, 진정하고 지속적으로 학습하는 에이전틱 AI다.” 책임저자 Eliezer Van Allen, MD가 말했다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Dana-Farber AI\n绘制癌症患者“邻域”",
-          "body": "深度学习按生物标志物将16,000多名癌症患者分组，将CDKN2A缺失与化疗缓解不持久关联。",
-          "mini_headline": "AI为癌症患者划分“邻域”",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Dana-Farber Cancer Institute研究人员设计的一套新型AI-based系统，将既往接受过癌症治疗的患者归入遗传或其他生物标志物相似——但癌症类型未必相同——的患者“邻域”，并将这些集群与治疗反应趋势相关联。该系统今天发表于Cell，目前仅设计用于研究。"
-              },
-              {
-                "t": "p",
-                "x": "团队利用包含20,000多名患者的Profile Project数据集，以深度学习分析患者之间的基因组相似性。基于16,000多名患者数据的泛癌模型生成了24个泛癌邻域，其中只有四个主要由单一癌种构成。"
-              },
-              {
-                "t": "p",
-                "x": "一个意想不到的关联出现在由CDKN2A基因缺失定义的邻域中。该集群中的患者在非小细胞肺癌、胰腺癌和原发灶不明癌症中，对细胞毒性化疗产生持久缓解的可能性均较低。"
-              },
-              {
-                "t": "p",
-                "x": "“我们追求的愿景，是一种真正的、持续的、不断学习的智能体AI，能够部署在医疗系统之中。”资深作者Eliezer Van Allen, MD表示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI de Dana-Farber mapea\nbarrios de pacientes con cáncer",
-          "body": "El deep learning agrupó a más de 16,000 pacientes y ligó la deleción de CDKN2A con respuestas menos duraderas a quimio.",
-          "mini_headline": "Vecindarios de pacientes con AI para el cáncer",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Un nuevo sistema AI-based diseñado por investigadores del Dana-Farber Cancer Institute agrupa a pacientes tratados previamente por cáncer en “vecindarios” de pacientes con biomarcadores genéticos u otros similares –pero no necesariamente con tipos de cáncer similares– y asocia estos grupos con tendencias de respuesta al tratamiento. El sistema, descrito hoy en Cell, está diseñado por ahora solo para investigación."
-              },
-              {
-                "t": "p",
-                "x": "A partir del conjunto de datos del Profile Project, con más de 20,000 pacientes, el equipo usó aprendizaje profundo para analizar la similitud genómica entre pacientes. Un modelo pan-cáncer basado en datos de más de 16,000 pacientes creó 24 vecindarios pan-cáncer; solo cuatro estaban poblados mayoritariamente por un único tipo de cáncer."
-              },
-              {
-                "t": "p",
-                "x": "Se observó una conexión inesperada en un vecindario definido por deleciones del gen CDKN2A. Los pacientes de este grupo tenían menos probabilidades de lograr respuestas duraderas a la quimioterapia citotóxica, en cáncer de pulmón de células no pequeñas, cáncer de páncreas y cánceres de origen desconocido."
-              },
-              {
-                "t": "p",
-                "x": "“La visión que perseguimos es una AI agéntica auténtica, continua y en aprendizaje constante, que pueda desplegarse dentro de un sistema de salud”, afirma el autor principal, Eliezer Van Allen, MD."
+                "x": "저자들은 이번 통제 실험 결과만으로 정확한 임상 맥락을 부적절하게 활용한다고 입증되지는 않는다고 밝혔다. 평가할 때는 진단 정확도와 함께 동반 텍스트에 얼마나 민감한지, 표현된 불확실성이나 판단 유보가 유지되는지도 봐야 한다고 덧붙였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Dana-FarberのAI\nがん患者の「近隣」を描く",
-          "body": "深層学習でがん患者16,000人超を分け、CDKN2A欠失と化学療法の短い奏効をつないだ。",
-          "mini_headline": "がん患者のAI「近隣」",
+          "headline": "臨床メモがLLMsの\n同じ超音波の読影を左右",
+          "body": "12,705件の出力で、臨床テキストが同一超音波のGPT読影を変え不確実性も薄めた。",
+          "mini_headline": "臨床メモがLLMの超音波読影を左右",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Dana-Farber Cancer Instituteの研究者が設計した新しいAI-basedシステムは、過去にがん治療を受けた患者を、遺伝的またはその他のバイオマーカーが似ている（ただし、がんの種類が同じとは限らない）患者の「近隣」にグループ化し、これらのクラスターを治療反応の傾向と関連づける。本日Cellで発表されたこのシステムは、現時点では研究専用として設計されている。"
+                "x": "臨床テキストは、変化のない超音波画像に対するマルチモーダル大規模言語モデルの解釈を変える可能性がある。研究ではBUSIの乳房画像780枚とCAMUSの心臓フレーム375枚を評価し、GPTの解析は11条件、12,705件の出力で構成された。"
               },
               {
                 "t": "p",
-                "x": "研究チームは20,000人以上の患者を含むProfile Projectデータセットを用い、深層学習で患者間のゲノム類似性を解析した。16,000人以上のデータに基づくパンがんモデルは24のパンがん近隣を生成し、単一のがん種が大半を占めたのは四つだけだった。"
+                "x": "GPTでは、弱い・強い安心方向の事前情報がBUSIラベルのそれぞれ36.7%と55.9%を、弱い・強い警告方向の事前情報が21.0%と54.2%を変えた。権威条件はいずれも、全フレームの99.5%で不確実なCAMUS出力を確定ラベルに変えたが、正確性は担保されなかった。"
               },
               {
                 "t": "p",
-                "x": "予想外の関連は、CDKN2A遺伝子欠失で定義される近隣で見られた。このクラスターの患者は、非小細胞肺がん、膵がん、原発不明がんにわたり、細胞傷害性化学療法に対して持続的な奏効を示す可能性が低かった。"
+                "x": "条件をそろえた中立比較群に対するDeepSeekでの再現では、強い安心・警告の手がかりがBUSIラベルの30.6%と80.4%、CAMUSラベルの65.1%と82.1%を変えた。"
               },
               {
                 "t": "p",
-                "x": "「私たちが目指すビジョンは、医療システム内に導入できる、真の、継続的に学習し続けるエージェント型AIだ」と、責任著者のEliezer Van Allen, MDは語る。"
+                "x": "著者らは、これらの統制された結果は正確な臨床文脈の不適切な利用を立証するものではないとし、評価では診断精度とあわせて、付随テキストへの感受性と、表明された不確実性や判断保留が保たれるかを検証すべきだと述べている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "临床备注左右LLMs\n对同一超声的判读",
+          "body": "在12,705条输出中，临床文本改变了GPT对同一超声图像的判读，并削弱其不确定性表达。",
+          "mini_headline": "临床备注左右LLM超声判读",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "临床文本可能改变多模态大语言模型对未改变的超声图像的解读。该研究评估了780张BUSI乳腺图像和375帧CAMUS心脏图像；GPT分析包括11种条件和12,705条输出。"
+              },
+              {
+                "t": "p",
+                "x": "在GPT中，弱和强的安抚性先验分别改变了36.7%和55.9%的BUSI标签，弱和强的警示性先验分别改变了21.0%和54.2%。两种权威条件都在全部帧的99.5%中将不确定的CAMUS输出转为确定标签，但并不保证正确。"
+              },
+              {
+                "t": "p",
+                "x": "在以匹配的中性对照为参照的DeepSeek复现中，强安抚和强警示提示分别改变了30.6%和80.4%的BUSI标签，以及65.1%和82.1%的CAMUS标签。"
+              },
+              {
+                "t": "p",
+                "x": "作者表示，这些受控结果并不能证明对准确临床背景的使用不当；评估应在诊断准确性之外，同时考察模型对伴随文本的敏感性，以及是否保留所表达的不确定性或弃权。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las notas clínicas alteran cómo\nlos LLMs leen la misma ecografía",
+          "body": "El texto clínico alteró las lecturas de GPT sobre ecografías idénticas en 12,705 salidas y atenuó su incertidumbre.",
+          "mini_headline": "Las notas alteran la lectura de ecografías por LLM",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "El texto clínico puede alterar la interpretación que hace un modelo de lenguaje grande multimodal de imágenes de ecografía sin cambios. El estudio evaluó 780 imágenes mamarias de BUSI y 375 fotogramas cardiacos de CAMUS; el análisis de GPT abarcó 11 condiciones y 12,705 salidas."
+              },
+              {
+                "t": "p",
+                "x": "En GPT, la información previa tranquilizadora débil y fuerte cambió el 36.7% y el 55.9% de las etiquetas de BUSI, mientras que la información previa de alarma débil y fuerte cambió el 21.0% y el 54.2%. Ambas condiciones de autoridad convirtieron salidas inciertas de CAMUS en etiquetas definitivas en el 99.5% de todos los fotogramas, sin garantizar que fueran correctas."
+              },
+              {
+                "t": "p",
+                "x": "En una replicación con DeepSeek frente a un comparador neutro emparejado, las señales tranquilizadoras y de alarma fuertes cambiaron el 30.6% y el 80.4% de las etiquetas de BUSI y el 65.1% y el 82.1% de las de CAMUS."
+              },
+              {
+                "t": "p",
+                "x": "Los autores señalan que estos hallazgos controlados no demuestran un uso inapropiado de un contexto clínico preciso, y que la evaluación debería medir la sensibilidad al texto acompañante y la preservación de la incertidumbre expresada o la abstención, junto con la precisión diagnóstica."
               }
             ]
           }
@@ -1197,105 +1245,417 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Dana-Farber AI\n암 환자 '이웃' 지도화",
-          "body": "딥러닝은 환자 16,000명+를 묶어 CDKN2A 결실과 짧은 항암 반응을 이었다.",
-          "mini_headline": "암 환자 AI '이웃' 분류",
+          "headline": "임상 메모가 LLMs의\n같은 초음파 판독 흔든다",
+          "body": "임상 문구가 동일 초음파의 GPT 판독 12,705건을 흔들고 불확실성을 줄였다.",
+          "mini_headline": "메모에 흔들린 LLM 초음파 판독",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Dana-Farber Cancer Institute 연구진이 설계한 새로운 AI-based 시스템은 과거 암 치료를 받은 환자들을 유전적 또는 기타 바이오마커가 비슷한(암 종류가 반드시 같지는 않은) 환자들의 “이웃”으로 묶고, 이 군집을 치료 반응 경향과 연결한다. 오늘 Cell에 발표된 이 시스템은 현재 연구용으로만 설계됐다."
+                "x": "임상 텍스트는 변하지 않은 초음파 영상에 대한 멀티모달 대규모 언어 모델의 해석을 바꿀 수 있다. 연구는 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했으며, GPT 분석은 11개 조건, 12,705건의 출력으로 구성됐다."
               },
               {
                 "t": "p",
-                "x": "연구팀은 20,000명이 넘는 환자를 담은 Profile Project 데이터셋을 활용해 딥러닝으로 환자 간 유전체 유사성을 분석했다. 16,000명 이상의 데이터를 바탕으로 한 범암 모델은 24개의 범암 이웃을 만들었고, 그중 단일 암종이 주를 이룬 곳은 네 개뿐이었다."
+                "x": "GPT에서 약한·강한 안심성 사전 정보는 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보는 21.0%와 54.2%를 바꿨다. 두 권위 조건 모두 전체 프레임의 99.5%에서 불확실한 CAMUS 출력을 확정 라벨로 바꿨지만, 정확성을 보장하지는 않았다."
               },
               {
                 "t": "p",
-                "x": "예상치 못한 연관성은 CDKN2A 유전자 결실로 정의된 이웃에서 나타났다. 이 군집의 환자들은 비소세포폐암, 췌장암, 원발부위 불명암 전반에서 세포독성 화학요법에 지속적인 반응을 보일 가능성이 낮았다."
+                "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서 강한 안심 단서와 경고 단서는 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
               },
               {
                 "t": "p",
-                "x": "“우리가 지향하는 비전은 의료 시스템 안에 배치할 수 있는, 진정하고 지속적으로 학습하는 에이전틱 AI다.” 책임저자 Eliezer Van Allen, MD의 말이다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Dana-Farber AI\n绘制癌症患者“邻域”",
-          "body": "深度学习按生物标志物将16,000多名癌症患者分组，将CDKN2A缺失与化疗缓解不持久关联。",
-          "mini_headline": "AI为癌症患者划分“邻域”",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Dana-Farber Cancer Institute研究人员设计的一套新型AI-based系统，将既往接受过癌症治疗的患者归入遗传或其他生物标志物相似——但癌症类型未必相同——的患者“邻域”，并将这些集群与治疗反应趋势相关联。该系统今天发表于Cell，目前仅设计用于研究。"
-              },
-              {
-                "t": "p",
-                "x": "团队利用包含20,000多名患者的Profile Project数据集，以深度学习分析患者之间的基因组相似性。基于16,000多名患者数据的泛癌模型生成了24个泛癌邻域，其中只有四个主要由单一癌种构成。"
-              },
-              {
-                "t": "p",
-                "x": "一个意想不到的关联出现在由CDKN2A基因缺失定义的邻域中。该集群中的患者在非小细胞肺癌、胰腺癌和原发灶不明癌症中，对细胞毒性化疗产生持久缓解的可能性均较低。"
-              },
-              {
-                "t": "p",
-                "x": "“我们追求的愿景，是一种真正的、持续的、不断学习的智能体AI，能够部署在医疗系统之中。”资深作者Eliezer Van Allen, MD表示。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI de Dana-Farber mapea\nbarrios de pacientes con cáncer",
-          "body": "El deep learning agrupó a más de 16,000 pacientes y ligó la deleción de CDKN2A con respuestas menos duraderas a quimio.",
-          "mini_headline": "Vecindarios de pacientes con AI para el cáncer",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Un nuevo sistema AI-based diseñado por investigadores del Dana-Farber Cancer Institute agrupa a pacientes tratados previamente por cáncer en “vecindarios” de pacientes con biomarcadores genéticos u otros similares –pero no necesariamente con tipos de cáncer similares– y asocia estos grupos con tendencias de respuesta al tratamiento. El sistema, descrito hoy en Cell, está diseñado por ahora solo para investigación."
-              },
-              {
-                "t": "p",
-                "x": "A partir del conjunto de datos del Profile Project, con más de 20,000 pacientes, el equipo usó aprendizaje profundo para analizar la similitud genómica entre pacientes. Un modelo pan-cáncer basado en datos de más de 16,000 pacientes creó 24 vecindarios pan-cáncer; solo cuatro estaban poblados mayoritariamente por un único tipo de cáncer."
-              },
-              {
-                "t": "p",
-                "x": "Se observó una conexión inesperada en un vecindario definido por deleciones del gen CDKN2A. Los pacientes de este grupo tenían menos probabilidades de lograr respuestas duraderas a la quimioterapia citotóxica, en cáncer de pulmón de células no pequeñas, cáncer de páncreas y cánceres de origen desconocido."
-              },
-              {
-                "t": "p",
-                "x": "“La visión que perseguimos es una AI agéntica auténtica, continua y en aprendizaje constante, que pueda desplegarse dentro de un sistema de salud”, afirma el autor principal, Eliezer Van Allen, MD."
+                "x": "저자들은 이번 통제된 결과가 정확한 임상 맥락을 부적절하게 활용한다는 것을 입증하지는 않는다며, 평가에서는 진단 정확도와 함께 동반 텍스트에 대한 민감도, 표현된 불확실성이나 판단 유보가 유지되는지를 살펴야 한다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Dana-FarberのAI\nがん患者の「近隣」を描く",
-          "body": "深層学習でがん患者16,000人超を分け、CDKN2A欠失と化学療法の短い奏効をつないだ。",
-          "mini_headline": "がん患者のAI「近隣」",
+          "headline": "臨床メモがLLMsの\n同じ超音波の読影を左右",
+          "body": "12,705件の出力で、臨床テキストが同一超音波のGPT読影を変え不確実性も薄めた。",
+          "mini_headline": "臨床メモがLLMの超音波読影を左右",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Dana-Farber Cancer Instituteの研究者が設計した新しいAI-basedシステムは、過去にがん治療を受けた患者を、遺伝的またはその他のバイオマーカーが似ている（ただし、がんの種類が同じとは限らない）患者の「近隣」にグループ化し、これらのクラスターを治療反応の傾向と関連づける。本日Cellで発表されたこのシステムは、現時点では研究専用として設計されている。"
+                "x": "臨床テキストは、変化のない超音波画像に対するマルチモーダル大規模言語モデルの解釈を変える可能性がある。研究ではBUSIの乳房画像780枚とCAMUSの心臓フレーム375枚を評価し、GPTの解析は11条件、12,705件の出力で構成された。"
               },
               {
                 "t": "p",
-                "x": "研究チームは20,000人以上の患者を含むProfile Projectデータセットを用い、深層学習で患者間のゲノム類似性を解析した。16,000人以上のデータに基づくパンがんモデルは24のパンがん近隣を生成し、単一のがん種が大半を占めたのは四つだけだった。"
+                "x": "GPTでは、弱い・強い安心方向の事前情報がBUSIラベルのそれぞれ36.7%と55.9%を、弱い・強い警告方向の事前情報が21.0%と54.2%を変えた。権威条件はいずれも、全フレームの99.5%で不確実なCAMUS出力を確定ラベルに変えたが、正確性は担保されなかった。"
               },
               {
                 "t": "p",
-                "x": "予想外の関連は、CDKN2A遺伝子欠失で定義される近隣で見られた。このクラスターの患者は、非小細胞肺がん、膵がん、原発不明がんにわたり、細胞傷害性化学療法に対して持続的な奏効を示す可能性が低かった。"
+                "x": "条件をそろえた中立比較群に対するDeepSeekでの再現では、強い安心・警告の手がかりがBUSIラベルの30.6%と80.4%、CAMUSラベルの65.1%と82.1%を変えた。"
               },
               {
                 "t": "p",
-                "x": "「私たちが目指すビジョンは、医療システム内に導入できる、真の、継続的に学習し続けるエージェント型AIだ」と、責任著者のEliezer Van Allen, MDは語る。"
+                "x": "著者らは、これらの統制された結果は正確な臨床文脈の不適切な利用を立証するものではないとし、評価では診断精度とあわせて、付随テキストへの感受性と、表明された不確実性や判断保留が保たれるかを検証すべきだと述べている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "临床备注左右LLMs\n对同一超声的判读",
+          "body": "在12,705条输出中，临床文本改变了GPT对同一超声图像的判读，并削弱其不确定性表达。",
+          "mini_headline": "临床备注左右LLM超声判读",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "临床文本可能改变多模态大语言模型对未改变的超声图像的解读。该研究评估了780张BUSI乳腺图像和375帧CAMUS心脏图像；GPT分析包括11种条件和12,705条输出。"
+              },
+              {
+                "t": "p",
+                "x": "在GPT中，弱和强的安抚性先验分别改变了36.7%和55.9%的BUSI标签，弱和强的警示性先验分别改变了21.0%和54.2%。两种权威条件都在全部帧的99.5%中将不确定的CAMUS输出转为确定标签，但并不保证正确。"
+              },
+              {
+                "t": "p",
+                "x": "在以匹配的中性对照为参照的DeepSeek复现中，强安抚和强警示提示分别改变了30.6%和80.4%的BUSI标签，以及65.1%和82.1%的CAMUS标签。"
+              },
+              {
+                "t": "p",
+                "x": "作者表示，这些受控结果并不能证明对准确临床背景的使用不当；评估应在诊断准确性之外，同时考察模型对伴随文本的敏感性，以及是否保留所表达的不确定性或弃权。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Las notas clínicas alteran cómo\nlos LLMs leen la misma ecografía",
+          "body": "El texto clínico alteró las lecturas de GPT sobre ecografías idénticas en 12,705 salidas y atenuó su incertidumbre.",
+          "mini_headline": "Las notas alteran la lectura de ecografías por LLM",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "El texto clínico puede alterar la interpretación que hace un modelo de lenguaje grande multimodal de imágenes de ecografía sin cambios. El estudio evaluó 780 imágenes mamarias de BUSI y 375 fotogramas cardiacos de CAMUS; el análisis de GPT abarcó 11 condiciones y 12,705 salidas."
+              },
+              {
+                "t": "p",
+                "x": "En GPT, la información previa tranquilizadora débil y fuerte cambió el 36.7% y el 55.9% de las etiquetas de BUSI, mientras que la información previa de alarma débil y fuerte cambió el 21.0% y el 54.2%. Ambas condiciones de autoridad convirtieron salidas inciertas de CAMUS en etiquetas definitivas en el 99.5% de todos los fotogramas, sin garantizar que fueran correctas."
+              },
+              {
+                "t": "p",
+                "x": "En una replicación con DeepSeek frente a un comparador neutro emparejado, las señales tranquilizadoras y de alarma fuertes cambiaron el 30.6% y el 80.4% de las etiquetas de BUSI y el 65.1% y el 82.1% de las de CAMUS."
+              },
+              {
+                "t": "p",
+                "x": "Los autores señalan que estos hallazgos controlados no demuestran un uso inapropiado de un contexto clínico preciso, y que la evaluación debería medir la sensibilidad al texto acompañante y la preservación de la incertidumbre expresada o la abstención, junto con la precisión diagnóstica."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "knowtex-trials-agent",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
+      "body": "Knowtex가 진료 현장에서 환자를 임상시험과 실시간 매칭하는 AI를 내놨다.",
+      "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+      "tool": "Medicine",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+          },
+          {
+            "t": "p",
+            "x": "인공지능 기업 Knowtex가 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별해 임상시험과 매칭하는 도구를 출시했다."
+          },
+          {
+            "t": "p",
+            "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 도중 환자를 진행 중인 임상시험과 연결한다. 경영진은 임상시험 환자 자동 선별·매칭용으로는 첫 AI 솔루션이라고 설명한다."
+          },
+          {
+            "t": "p",
+            "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 돌아간다. 회사는 지역 종양학에서 출발해 지금은 플랫폼을 200개 넘는 진료과로 넓혔다."
+          },
+          {
+            "t": "p",
+            "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹 등 여러 고객사가 이 도구를 시범 운영 중이다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Knowtex agent matches patients\nto trials at the point of care",
+          "body": "Knowtex launched an AI tool that screens and matches patients to clinical trials in real time at the point of care.",
+          "mini_headline": "Knowtex AI matches\npatients to trials",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "Artificial intelligence company Knowtex announced Wednesday the launch of a clinical trials tool that screens and matches patients in real time before or at the point of care."
+              },
+              {
+                "t": "p",
+                "x": "Knowtex’s Clinical Trials Agent screens patients’ electronic health record (EHR) data against trial inclusion and exclusion criteria and can match patients to active clinical trials during visits. Executives say it is the first AI solution for auto-screening and matching patients in clinical trials."
+              },
+              {
+                "t": "p",
+                "x": "The tool runs on the same platform as Knowtex’s AI assistant for clinicians. The company initially focused on community oncology; its platform now extends across more than 200 specialties."
+              },
+              {
+                "t": "p",
+                "x": "Several customers are piloting the tool, including a large multi-site community oncology practice in California. “In the last month, it screened more than 15,000 patients and identified more than 400 who were eligible for active trials,” said CTO and co-founder Jocelyn Kang."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
+          "body": "Knowtex가 진료 현장에서 환자를 임상시험과 실시간 매칭하는 AI를 내놨다.",
+          "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "인공지능 기업 Knowtex가 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별해 임상시험과 매칭하는 도구를 출시했다."
+              },
+              {
+                "t": "p",
+                "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 도중 환자를 진행 중인 임상시험과 연결한다. 경영진은 임상시험 환자 자동 선별·매칭용으로는 첫 AI 솔루션이라고 설명한다."
+              },
+              {
+                "t": "p",
+                "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 돌아간다. 회사는 지역 종양학에서 출발해 지금은 플랫폼을 200개 넘는 진료과로 넓혔다."
+              },
+              {
+                "t": "p",
+                "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹 등 여러 고객사가 이 도구를 시범 운영 중이다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Knowtexのエージェント\n診療時に患者と治験を照合",
+          "body": "Knowtexは診療現場で患者を臨床試験とリアルタイムに照合するAIツールを投入した。",
+          "mini_headline": "Knowtex AIが患者と治験を照合",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "人工知能企業のKnowtexは水曜日、診療前または診療現場で患者をリアルタイムにスクリーニングし、照合する臨床試験ツールの提供開始を発表した。"
+              },
+              {
+                "t": "p",
+                "x": "KnowtexのClinical Trials Agentは、患者の電子健康記録(EHR)データを試験の選択・除外基準と照らし合わせてスクリーニングし、受診中に患者を実施中の臨床試験と照合できる。幹部によると、臨床試験における患者の自動スクリーニングと照合のための初のAIソリューションだという。"
+              },
+              {
+                "t": "p",
+                "x": "このツールは、Knowtexの臨床医向けAIアシスタントと同じプラットフォーム上で動作する。同社は当初、地域の腫瘍診療に注力していたが、現在のプラットフォームは200を超える診療科に広がっている。"
+              },
+              {
+                "t": "p",
+                "x": "カリフォルニア州の大規模な複数拠点の地域腫瘍診療グループを含む複数の顧客がツールを試験導入している。CTOで共同創業者のJocelyn Kangは「この一か月で15,000人超の患者をスクリーニングし、実施中の試験の適格者を400人以上特定した」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Knowtex智能体\n在诊疗现场匹配临床试验",
+          "body": "Knowtex推出AI工具，可在诊疗现场实时筛选患者并匹配临床试验。",
+          "mini_headline": "Knowtex AI为患者匹配试验",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "人工智能公司Knowtex周三宣布推出一款临床试验工具，可在诊疗前或诊疗现场实时筛选并匹配患者。"
+              },
+              {
+                "t": "p",
+                "x": "Knowtex的Clinical Trials Agent将患者的电子健康记录（EHR）数据与试验纳入和排除标准进行比对筛选，并可在就诊期间将患者与正在进行的临床试验匹配。公司高管称，这是首个用于临床试验患者自动筛选和匹配的AI解决方案。"
+              },
+              {
+                "t": "p",
+                "x": "该工具与Knowtex面向临床医生的AI助手运行在同一平台上。公司最初专注于社区肿瘤科，如今其平台已覆盖200多个专科。"
+              },
+              {
+                "t": "p",
+                "x": "包括加利福尼亚州一家大型多地点社区肿瘤诊所在内的多家客户正在试用该工具。CTO兼联合创始人Jocelyn Kang说：“过去一个月里，它筛查了超过15,000名患者，并识别出400多名符合在研试验条件的患者。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente de Knowtex vincula\npacientes y ensayos en consulta",
+          "body": "Knowtex lanzó una herramienta de AI que criba y asigna pacientes a ensayos clínicos en tiempo real en la consulta.",
+          "mini_headline": "Knowtex AI vincula pacientes con ensayos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "La empresa de inteligencia artificial Knowtex anunció el miércoles el lanzamiento de una herramienta de ensayos clínicos que criba y asigna pacientes en tiempo real antes de la consulta o durante ella."
+              },
+              {
+                "t": "p",
+                "x": "El Clinical Trials Agent de Knowtex coteja los datos de la historia clínica electrónica (EHR) de los pacientes con los criterios de inclusión y exclusión de los ensayos y puede asignar pacientes a ensayos clínicos activos durante las visitas. Sus directivos afirman que es la primera solución de AI para el cribado y la asignación automáticos de pacientes en ensayos clínicos."
+              },
+              {
+                "t": "p",
+                "x": "La herramienta funciona en la misma plataforma que el asistente de AI de Knowtex para clínicos. La empresa se centró inicialmente en la oncología comunitaria; su plataforma abarca ahora más de 200 especialidades."
+              },
+              {
+                "t": "p",
+                "x": "Varios clientes están probando la herramienta, entre ellos una gran consulta de oncología comunitaria con varias sedes en California. “En el último mes, cribó a más de 15,000 pacientes e identificó a más de 400 que cumplían los requisitos para ensayos activos”, dijo Jocelyn Kang, CTO y cofundadora."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
+          "body": "Knowtex가 진료 현장에서 환자와 임상시험을 실시간 매칭하는 AI를 내놨다.",
+          "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "인공지능 기업 Knowtex는 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별하고 매칭하는 임상시험 도구를 출시했다고 발표했다."
+              },
+              {
+                "t": "p",
+                "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 중에 환자를 진행 중인 임상시험과 매칭할 수 있다. 경영진은 이것이 임상시험 환자 자동 선별·매칭을 위한 첫 AI 솔루션이라고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 작동한다. 회사는 처음에 지역 종양학에 집중했으며, 현재 플랫폼은 200개 넘는 진료과로 확장됐다."
+              },
+              {
+                "t": "p",
+                "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹을 비롯한 여러 고객사가 이 도구를 시범 운영하고 있다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Knowtexのエージェント\n診療時に患者と治験を照合",
+          "body": "Knowtexは診療現場で患者を臨床試験とリアルタイムに照合するAIツールを投入した。",
+          "mini_headline": "Knowtex AIが患者と治験を照合",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "人工知能企業のKnowtexは水曜日、診療前または診療現場で患者をリアルタイムにスクリーニングし、照合する臨床試験ツールの提供開始を発表した。"
+              },
+              {
+                "t": "p",
+                "x": "KnowtexのClinical Trials Agentは、患者の電子健康記録(EHR)データを試験の選択・除外基準と照らし合わせてスクリーニングし、受診中に患者を実施中の臨床試験と照合できる。幹部によると、臨床試験における患者の自動スクリーニングと照合のための初のAIソリューションだという。"
+              },
+              {
+                "t": "p",
+                "x": "このツールは、Knowtexの臨床医向けAIアシスタントと同じプラットフォーム上で動作する。同社は当初、地域の腫瘍診療に注力していたが、現在のプラットフォームは200を超える診療科に広がっている。"
+              },
+              {
+                "t": "p",
+                "x": "カリフォルニア州の大規模な複数拠点の地域腫瘍診療グループを含む複数の顧客がツールを試験導入している。CTOで共同創業者のJocelyn Kangは「この一か月で15,000人超の患者をスクリーニングし、実施中の試験の適格者を400人以上特定した」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Knowtex智能体\n在诊疗现场匹配临床试验",
+          "body": "Knowtex推出AI工具，可在诊疗现场实时筛选患者并匹配临床试验。",
+          "mini_headline": "Knowtex AI为患者匹配试验",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "人工智能公司Knowtex周三宣布推出一款临床试验工具，可在诊疗前或诊疗现场实时筛选并匹配患者。"
+              },
+              {
+                "t": "p",
+                "x": "Knowtex的Clinical Trials Agent将患者的电子健康记录（EHR）数据与试验纳入和排除标准进行比对筛选，并可在就诊期间将患者与正在进行的临床试验匹配。公司高管称，这是首个用于临床试验患者自动筛选和匹配的AI解决方案。"
+              },
+              {
+                "t": "p",
+                "x": "该工具与Knowtex面向临床医生的AI助手运行在同一平台上。公司最初专注于社区肿瘤科，如今其平台已覆盖200多个专科。"
+              },
+              {
+                "t": "p",
+                "x": "包括加利福尼亚州一家大型多地点社区肿瘤诊所在内的多家客户正在试用该工具。CTO兼联合创始人Jocelyn Kang说：“过去一个月里，它筛查了超过15,000名患者，并识别出400多名符合在研试验条件的患者。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente de Knowtex vincula\npacientes y ensayos en consulta",
+          "body": "Knowtex lanzó una herramienta de AI que criba y asigna pacientes a ensayos clínicos en tiempo real en la consulta.",
+          "mini_headline": "Knowtex AI vincula pacientes con ensayos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+              },
+              {
+                "t": "p",
+                "x": "La empresa de inteligencia artificial Knowtex anunció el miércoles el lanzamiento de una herramienta de ensayos clínicos que criba y asigna pacientes en tiempo real antes de la consulta o durante ella."
+              },
+              {
+                "t": "p",
+                "x": "El Clinical Trials Agent de Knowtex coteja los datos de la historia clínica electrónica (EHR) de los pacientes con los criterios de inclusión y exclusión de los ensayos y puede asignar pacientes a ensayos clínicos activos durante las visitas. Sus directivos afirman que es la primera solución de AI para el cribado y la asignación automáticos de pacientes en ensayos clínicos."
+              },
+              {
+                "t": "p",
+                "x": "La herramienta funciona en la misma plataforma que el asistente de AI de Knowtex para clínicos. La empresa se centró inicialmente en la oncología comunitaria; su plataforma abarca ahora más de 200 especialidades."
+              },
+              {
+                "t": "p",
+                "x": "Varios clientes están probando la herramienta, entre ellos una gran consulta de oncología comunitaria con varias sedes en California. “En el último mes, cribó a más de 15,000 pacientes e identificó a más de 400 que cumplían los requisitos para ensayos activos”, dijo Jocelyn Kang, CTO y cofundadora."
               }
             ]
           }

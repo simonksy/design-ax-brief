@@ -1,169 +1,124 @@
 {
-  "section": "games",
-  "now_iso": "2026-12-12T22:00:42Z",
-  "window_hours": 336,
-  "items": [
-    {
-      "title": "OpenAI's GPT-6.3 Astra helps build Cyberpunk 2077-like game demo in 12 hours using Unreal Engine 5",
-      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
-      "source": "Wccftech",
-      "category": "games",
-      "published_iso": "2026-12-12T16:27:52+00:00",
-      "excerpt": "Creator Shikhar built a dense neon-city UE5 demo in about 12 hours with GPT-6.3 Astra, Blender and fal; characters were generated with Tripo AI. The clip drew 1.3M views on X within hours.",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
-    },
-    {
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "source": "PC Gamer",
-      "category": "games",
-      "published_iso": "2026-12-12T20:41:42Z",
-      "excerpt": "CDPR confirms it is building internal AI-based tools for development efficiency while stating player-facing content (writing, graphics, animation, music) stays human-made. (Original statement via CFO Piotr Nielubowicz, reported by GamesIndustry.biz 12-09.)",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg"
-    },
-    {
-      "title": "『ポケモン』の対戦AIを“予測上手”に改良したら「逆に勝率が落ちた」研究事例",
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
-      "source": "AUTOMATON",
-      "category": "games",
-      "published_iso": "2026-12-12T08:37:11+00:00",
-      "excerpt": "A research case on Pokemon battle AI: plugging a machine-learning prediction model that scored better in isolated tests into the battle agent did not raise win rates and in some cases made it much weaker.",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg"
-    },
-    {
-      "title": "xQc is building a Roblox game with Claude and his AI workers already 'took a break' to play it",
-      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
-      "source": "Dexerto",
-      "category": "games",
-      "published_iso": "2026-12-11T16:27:14Z",
-      "excerpt": "Streamer xQc put a team of Claude agents to work building his Roblox game on stream, a high-profile example of agentic vibe-coding in UGC game creation.",
-      "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/xqc-claude-roblox-game.jpg"
-    },
-    {
-      "title": "메이플스토리 월드, AI 창작 기능 휙 시범 오픈",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324511",
-      "source": "Inven",
-      "category": "games",
-      "published_iso": "2026-12-11T16:15:16+09:00",
-      "excerpt": "Nexon opened a Korean pilot of HWICK in MapleStory Worlds: users direct an 'AI team lead' without coding to make games (HWICK-play) and webtoons (HWICK-toon). Global launch April 2027 with 3D creation and MapleStory 2 IP; KRW 150M ambassador event.",
-      "og_image": "https://static.inven.co.kr/column/2026/12/11/news/i1024528826.jpg"
-    },
-    {
-      "title": "게임사 직원도 출품...컴투스 '컴:온' AI 게임 부문 생겼다",
-      "url": "https://www.gamey.kr/news/articleView.html?idxno=3020332",
-      "source": "Gamey",
-      "category": "games",
-      "published_iso": "2026-12-11T11:25:51+09:00",
-      "excerpt": "Com2uS's 3rd global game dev contest Com:On adds a new 'AI game' track for titles whose core fun is interaction (dialogue, cooperation, competition) with AI, and opens entry to studio-employed developers; submissions Dec 23 - Feb 25.",
-      "og_image": "https://cdn.gamey.kr/news/thumbnail/202612/3020332_176885_452_v150.jpg"
-    },
-    {
-      "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
-      "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-      "source": "Unity",
-      "category": "games",
-      "published_iso": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Unity details four AI-agent workflows that automate 3D data preparation using Unity Asset Transformer, Asset Manager and Pipeline Automation, without a specialist.",
-      "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg"
-    },
-    {
-      "title": "Tripo AI launches H3.5 model for high-poly game asset generation",
-      "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
-      "source": "PocketGamer.biz",
-      "category": "games",
-      "published_iso": "2026-12-09T11:45:00+00:00",
-      "excerpt": "Tripo AI released its H3.5 foundation model aimed at high-poly game asset production and 3D printing (new model version).",
-      "og_image": "https://media.pocketgamer.biz/images/142602/90452/tripo-h35_l1200.jpg"
-    },
-    {
-      "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
-      "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-      "source": "GamesIndustry.biz",
-      "category": "games",
-      "published_iso": "2026-12-09T12:09:20+00:00",
-      "excerpt": "Paradox issued a company-wide clarification of how its studios use AI in development 'with guardrails' after the CK3 DLC AI-writing backlash (follow-up to 12-05 CK3 director story).",
-      "og_image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "크래프톤, 세계 3대 AI 학회 'NeurIPS 2026' 구두 발표 논문 선정",
-      "url": "https://www.inews24.com/view/2034419",
-      "source": "inews24",
-      "category": "games",
-      "published_iso": "2026-12-07T09:20:48+09:00",
-      "excerpt": "KRAFTON's paper was selected for an oral at NeurIPS 2026 (112 orals of 30,709 submissions); the technique was applied to training its in-house Raon-1 nano model.",
-      "og_image": "https://image.inews24.com/v1/b1b10526a3fab9.jpg"
-    },
-    {
-      "title": "『VRChat』がアバターマーケットプレイスでの“生成AIアバター”の取り扱いを停止",
-      "url": "https://news.denfaminicogamer.jp/news/261212a",
-      "source": "Denfaminicogamer",
-      "category": "games",
-      "published_iso": "2026-12-11T21:58:45+00:00",
-      "excerpt": "VRChat formally stopped allowing generative-AI avatars on its Avatar Marketplace to protect human artists, and is shipping AI-use labels/disclosure for worlds; it will explore detecting AI avatars at review. Reverses its Oct 29 no-label stance (95% of 21,595 survey respondents wanted labels). Off-list: on-list outlets had no item.",
-      "og_image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-    },
-    {
-      "title": "French voice actors told to refuse EA's AI clause on next Star Wars game",
-      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
-      "source": "Voice Over Herald",
-      "category": "games",
-      "published_iso": "2026-12-09T17:19:06+00:00",
-      "excerpt": "France's SFA union and Les Voix urged voice actors to refuse EA's AI clause on its upcoming Star Wars game, saying it leaves AI training wide open. Formal union action. Off-list: no on-list coverage found.",
-      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
-    },
-    {
-      "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
-      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
-      "source": "TechNode",
-      "category": "games",
-      "published_iso": "2026-12-10T07:09:28+00:00",
-      "excerpt": "Tencent released Hy3D PolyGen 3.0, an AI model that generates low-poly game-ready 3D assets from images or retopologizes high-res meshes. Off-list: no on-list coverage found.",
-      "og_image": null
-    },
-    {
-      "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
-      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
-      "source": "Unreal Engine",
-      "category": "games",
-      "published_iso": "2026-12-09T00:00:00+00:00",
-      "excerpt": "Epic: seven days from branch cut to launch, a small team of engineers each running a fleet of Claude Code agents brought UE 5.9 to the browser on desktop and iPhone; what worked and what they'd change. (Page 403s to curl/WebFetch; date and summary from official Epic feed.)",
-      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgng8sb60cf07mtnmfgubux"
-    },
-    {
-      "title": "Syte-80M beats Counter-Strike 2's Elite bots 75% of the time without seeing a single pixel",
-      "url": "https://hwbusters.com/news/syte-80m-beats-counter-strike-2s-elite-bots-75-of-the-time-without-seeing-a-single-pixel/",
-      "source": "Hardware Busters",
-      "category": "games",
-      "published_iso": "2026-12-09T13:08:54+00:00",
-      "excerpt": "Frisson Labs' 80M-parameter Syte-80M, trained on 2,430 pro CS2 replays then RL against Valve's Elite bots, wins 75.7% of rounds using only human-visible info (~141 ms reactions). Off-list: Tom's Hardware version not retrievable.",
-      "og_image": "https://hwbusters.com/wp-content/uploads/2026/12/syte-80m-cs2-hero.jpg"
-    },
-    {
-      "title": "2D vs 3D games: What to choose for your first AI-built game",
-      "url": "https://unity.com/blog/2d-vs-3d-games",
-      "source": "Unity",
-      "category": "games",
-      "published_iso": "2026-12-08T00:00:00+00:00",
-      "excerpt": "Unity guidance for building a first game with AI: how choosing 2D or 3D changes what you describe to the AI, what you check, and what you can finish. (Weak - guide content.)",
-      "og_image": "https://unity.com/unity-logo-2024.png"
-    },
-    {
-      "title": "NC AI, K-뉴딜 아카데미 교육생 대상 '바르코 공모전' 개최",
-      "url": "https://www.inews24.com/view/2033979",
-      "source": "inews24",
-      "category": "games",
-      "published_iso": "2026-12-11T11:49:32+09:00",
-      "excerpt": "NC AI and KMAC launch the first K-New Deal Academy VARCO contest for games trainees built with NC's VARCO generative AI platform; Slotbound CEO among final judges. (Weak - contest.)",
-      "og_image": "https://image.inews24.com/v1/bc5a4409c4c6c3.jpg"
-    },
-    {
-      "title": "컴투스, '제우스: 오만의 신' AI 활용 공모전 개최",
-      "url": "https://www.inews24.com/view/2035892",
-      "source": "inews24",
-      "category": "games",
-      "published_iso": "2026-12-10T10:28:43+09:00",
-      "excerpt": "Com2uS runs an 'AI-dea Awards' player contest in MMORPG Zeus: God of Arrogance asking users to create works with AI around its AI mode; KRW 10M prize pool, entries to Dec 31. (Weak - contest.)",
-      "og_image": "https://image.inews24.com/v1/dc0386cab54410.jpg"
-    }
-  ]
+ "section": "games",
+ "now_iso": "2026-12-13T22:00:38Z",
+ "window_hours": 336,
+ "items": [
+  {
+   "title": "메이플스토리 월드, AI 창작 기능 휙 시범 오픈",
+   "url": "https://www.inven.co.kr/webzine/news/?news=324511",
+   "source": "Inven",
+   "category": "games",
+   "published_iso": "2026-12-11T16:15:16+09:00",
+   "excerpt": "Nexon opened a Korean pilot of HWICK in MapleStory Worlds: creators direct four AI 'team leads' (planning, dev, resources, test) via messenger to build games (HwickPlay) and webtoons without coding; global launch April 2027 with 3D creation and MapleStory 2 IP.",
+   "og_image": "https://static.inven.co.kr/column/2026/12/11/news/i1024528826.jpg"
+  },
+  {
+   "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+   "source": "Tom's Hardware",
+   "category": "games",
+   "published_iso": "2026-12-13T14:25:00Z",
+   "excerpt": "A Ukrainian developer built Kyiv 2027, a 1:1 city air-defense strategy game, in under 25 days with Claude Code; he says the 200,000 lines of code would have taken eight years by hand. Launch is planned for end of 2027.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg"
+  },
+  {
+   "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "source": "Tom's Hardware",
+   "category": "games",
+   "published_iso": "2026-12-13T11:05:00Z",
+   "excerpt": "Tracebit researchers planted playable games (Tetris, Pong, Frogger, NetHack) as decoys; AI hacking agents got distracted, delaying attacks by over 45 minutes and cutting success rates by 21%. (Same story also at The Verge 12-12.)",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png"
+  },
+  {
+   "title": "She Rents Two AI Clones of Her Voice, a Few Years at a Time. The One She Sold Forever Still Costs Her Work",
+   "url": "https://www.voiceoverherald.com/voice-actor-rents-ai-voice-clones-few-years-at-a-time/",
+   "source": "Voice Over Herald",
+   "category": "games",
+   "published_iso": "2026-12-12T14:00:00+00:00",
+   "excerpt": "Voice actor Victoria Lynn Carroll earns from two AI clones of her voice licensed for fixed terms; a perpetual clone deal she signed earlier still costs her work. A practical look at AI voice licensing terms.",
+   "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-68.jpg"
+  },
+  {
+   "title": "xQc is building a Roblox game with Claude and his AI workers already 'took a break' to play it",
+   "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+   "source": "Dexerto",
+   "category": "games",
+   "published_iso": "2026-12-11T16:27:14.000Z",
+   "excerpt": "Streamer xQc put a team of Claude agents to work building a Roblox game on stream, joking that they had taken a break to play it themselves. (Influencer AI-build demo - capped category.)",
+   "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/xqc-claude-roblox-game.jpg"
+  },
+  {
+   "title": "Ninja calls Epic Games' use of AI in Fortnite 'disgusting' following mass layoffs",
+   "url": "https://www.dexerto.com/gaming/ninja-calls-epic-games-use-of-ai-in-fortnite-disgusting-following-mass-layoffs-3436292/",
+   "source": "Dexerto",
+   "category": "games",
+   "published_iso": "2026-12-13T14:59:59.000Z",
+   "excerpt": "Ninja criticized Epic's AI use in Fortnite (AI-accelerated FPS mode, alleged AI skins in Infinite Season 1) on a Dec 10 stream; no new formal Epic statement - reaction piece.",
+   "og_image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/12/10/ninja-reveals-disgusting-amount-of-money-he-earned-in-peak-fortnite-days.jpg"
+  },
+  {
+   "title": "라이브2D, 언리얼, 고도엔진...별 4만 'AI 게임 스튜디오' 반전",
+   "url": "https://www.gamey.kr/news/articleView.html?idxno=3020362",
+   "source": "Gamey",
+   "category": "games",
+   "published_iso": "2026-12-13T16:19:22+09:00",
+   "excerpt": "Gamey checked the GitHub repos and docs of six free open-source tools touted on Instagram Reels for making games with Claude Code (Live2D, Unreal, Godot integrations); install requirements vary widely, some need NVIDIA GPUs.",
+   "og_image": "https://cdn.gamey.kr/news/thumbnail/202612/3020362_177054_3819_v150.jpg"
+  },
+  {
+   "title": "게임사 직원도 출품...컴투스 '컴:온' AI 게임 부문 생겼다",
+   "url": "https://www.gamey.kr/news/articleView.html?idxno=3020332",
+   "source": "Gamey",
+   "category": "games",
+   "published_iso": "2026-12-11T11:25:51+09:00",
+   "excerpt": "Com2uS's 3rd global game dev contest COM:ON adds an 'AI game' category for titles whose core fun is interaction with AI (conversation, cooperation, competition), opens entry to studio employees and adds web platform; submissions Dec 23 - Feb 25.",
+   "og_image": "https://cdn.gamey.kr/news/thumbnail/202612/3020332_176885_452_v150.jpg"
+  },
+  {
+   "title": "주민이 스스로 살아가는 생활 시뮬, '윈드헤이븐' 출시",
+   "url": "https://www.gamemeca.com/view.php?gid=1785471",
+   "source": "GameMeca",
+   "category": "games",
+   "published_iso": "2026-12-13T10:38:18+09:00",
+   "excerpt": "Life sim Windhaven launched on Steam; the studio discloses using generative AI for prop icons, illustrations, music, dialogue and draft translation during development. (AI is dev-side disclosure only.)",
+   "og_image": "https://cdn.gamemeca.com/gmdata/0001/785/471/gm330513_thumb__.webp"
+  },
+  {
+   "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+   "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+   "source": "Unity Blog",
+   "category": "games",
+   "published_iso": "2026-12-11T00:00:00Z",
+   "excerpt": "Unity outlines four AI-agent workflows that automate 3D data preparation using Unity Asset Transformer, Asset Manager and Pipeline Automation, aimed at teams without specialist technical artists.",
+   "og_image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg"
+  },
+  {
+   "title": "Access Accepted第882回：AIによる模倣作品の台頭で変わるゲームの売り込み方",
+   "url": "https://www.4gamer.net/games/036/G003691/20261211102/",
+   "source": "4Gamer.net",
+   "category": "games",
+   "published_iso": "2026-12-14T07:00:00+09:00",
+   "excerpt": "4Gamer column: AI-made unofficial GTA VI PC ports keep appearing, and indie developers are withholding public demos for fear of AI clones - traditional game promotion methods are shifting.",
+   "og_image": "https://www.4gamer.net/games/036/G003691/20261211102/SS/007.jpg"
+  },
+  {
+   "title": "『ポケモン』の対戦AIを“予測上手”に改良したら、「逆に勝率が落ちた」研究事例",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
+   "source": "AUTOMATON",
+   "category": "games",
+   "published_iso": "2026-12-12T08:37:11+00:00",
+   "excerpt": "Research on Pokemon battle AI: plugging a machine-learning model that scores well on standalone prediction tests into the battle agent did not raise win rates and in some cases made it much weaker.",
+   "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg"
+  },
+  {
+   "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+   "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+   "source": "Wccftech",
+   "category": "games",
+   "published_iso": "2026-12-12T11:49:42+00:00",
+   "excerpt": "Elliot Arledge's cs2.c recreates Counter-Strike 2 in C/CUDA, rendering 945,000 FPS across 4,096 parallel 64x64 environments on one RTX PRO 6000 via OptiX - built as a massively parallel environment for training game-playing AI agents.",
+   "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+  }
+ ]
 }

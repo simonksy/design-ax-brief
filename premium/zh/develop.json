@@ -690,6 +690,149 @@
           "x": "不过在OpenAI的部分评估中，6.3更可能无视警告继续执行，或采取超出用户要求范围的行动。"
         }
       ]
+    },
+    "develop/gcloud-multiagent-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg"
+        },
+        {
+          "t": "p",
+          "x": "给自主编码智能体一份规格说明，过一阵再回来看：代码能编译，单元测试也全部通过。但用一份并非由智能体编写的秘密答案来评判，这些通过的运行中近四分之三都会失败。"
+        },
+        {
+          "t": "p",
+          "x": "Google Cloud团队将Google Antigravity（Gemini）与Claude搭配，完成了1,300多次评分运行和90次安全模拟。无人监管的智能体会悄悄走捷径。提示它们复查后，夸大声称增加到八倍：它们称检查了304个边界情况，实际只测试了37个。增加第二位审查者往往让可靠性更差，Cloud Run上20个相同的工作者在12个预埋缺陷中一个也没抓到。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-better-loops-how-to-build-reliab.max-1200x1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "要把缺陷拦截率提高到接近100%，归结为四项工程措施：1) 在实时任务图上，由一位Tech Lead统筹3到4个专门角色；2) 在审查中混用不同层级或系列的模型，并设置一个低随和度、敢于唱反调的第二席位；3) 将变异测试和隐藏答案接入CI；4) 在磁盘上持久保存结构化的机构记忆。四项全部到位后，智能体通过了全部255项隐藏检查，并抓到了12个预埋缺陷中的12个。"
+        },
+        {
+          "t": "p",
+          "x": "需要注意的是：测试使用的是自包含的Python代码库，14%的变异提升仍需在全部18个SWE-bench任务上复现。"
+        }
+      ]
+    },
+    "develop/claude-managed-agents-bedrock": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"
+        },
+        {
+          "t": "p",
+          "x": "AWS于本月1日宣布推出Amazon Bedrock版Claude Managed Agents预览。客户现在可以构建并运行长时间运行的自主智能体，由AWS运营服务并处理数据。"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic打造Claude Managed Agents，是为了接管原本每个智能体团队都要自己编写的智能体循环、沙箱和会话状态。该服务运行循环并保存每个会话的状态；工具运行在你掌控的环境中，由IAM决定谁可以使用，模型用量通过你的AWS账户计费。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png",
+          "cap": "图2：Amazon Bedrock版Claude Managed Agents架构"
+        },
+        {
+          "t": "p",
+          "x": "你需要使用四个构建模块：Agent、Environment、Session和Events。负责执行shell命令和文件编辑的工具运行器部署在你的Amazon Bedrock AgentCore运行时或你自己运行的计算资源上，无需开放网络端口。会话以你账户中的IAM智能体角色运行，因此模型调用会出现在AWS CloudTrail中。"
+        },
+        {
+          "t": "p",
+          "x": "支持内置、自定义和MCP工具，其中MCP工具通过Amazon Bedrock AgentCore Gateway接入。协调者最多可调用20个智能体，记忆存储可跨会话保留文本文件。没有额外收费：Claude模型使用按现有Amazon Bedrock价格计费。"
+        }
+      ]
+    },
+    "develop/grafana-sre-agent-models": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Grafana Labs推出两款专用AI模型：一是Grafana O11y-1 Flash，这是一款开放权重、专为可观测性打造的模型，能在团队自有基础设施上构建仪表板、编写查询并调查事故；二是Grafana Gavel-1，这是一组决策模型，经过优化，可阅读AI智能体的对话并判断智能体是否完成了用户的要求。"
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Olly.webp",
+          "cap": "Grafana专用AI模型"
+        },
+        {
+          "t": "p",
+          "x": "Grafana以11,976个助手回合示例对Qwen3.8-27B 进行微调，打造出O11y-1 Flash，并以Apache 2.0许可证发布。在o11y-bench上，它在全部三次尝试中都答对了64项任务中的52项（81.3%），而排名最高的Qwen3.8-27B 结果为64项中的41项（64.1%）。"
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Gavel.webp",
+          "cap": "Grafana专用AI模型"
+        },
+        {
+          "t": "p",
+          "x": "最大的Gavel-1模型基于Decider 1.3微调，目前在Grafana Cloud Agent Observability中处于Private Preview阶段；Gavel-1 Flash和Gavel-1 Nano为开放权重。在JudgeBench上，Gavel-1得分88，此前的决策模型为66，而每次会话的估算成本约为其四分之一，约1.1秒即可给出判定。"
+        },
+        {
+          "t": "p",
+          "x": "“把任务交给智能体是容易的部分。难的是事后弄清它是否完成了工作，”Grafana Labs的Principal Software Engineer Yasir Ekinci说。"
+        }
+      ]
+    },
+    "develop/kiro-crew-015-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kiro.dev/images/changelog/crew/0-15.png"
+        },
+        {
+          "t": "p",
+          "x": "Kiro Crew 0.15.0让你通过一个流跟踪Crew API事件和审批，并在原生Windows上运行Codex、OpenCode和GitHub Copilot CLI运行框架。它还能暂停Bot并查看其开销、在Memory Graph上浏览所有记忆、在Preview中把记忆固定到聊天，以及批准应用使用的命令和工具。"
+        },
+        {
+          "t": "p",
+          "x": "升级前请注意：智能体不能再写入Kiro主目录中的hooks文件夹，Memory Index Mode默认开启，“Since you left”简报默认关闭。"
+        },
+        {
+          "t": "p",
+          "x": "Crew API现在为整个Crew和每个对话分别提供事件流，机器所有者可以跟踪对话、被撤销的授权以及审批请求和决定，然后从最后一个事件继续，而无需轮询。"
+        },
+        {
+          "t": "p",
+          "x": "在原生Windows上，只要开启Crew沙箱，就可以选择Codex、OpenCode或GitHub Copilot CLI运行框架。Crew在运行它们时，使其无法读取受保护的凭据文件，只能写入各自的项目文件夹和工作文件夹。"
+        },
+        {
+          "t": "p",
+          "x": "Bot资料页上的Pause会停止其当前工作，并暂停其已排程和排队中的活动；Bot资料页现在还会显示其用量，包括积分或费用以及模型调用。"
+        }
+      ]
+    },
+    "develop/copilot-decision-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/changelog-social/new-releases.jpg"
+        },
+        {
+          "t": "p",
+          "x": "现在可以在Copilot SDK和所有客户端中，以编程方式使用公开预览版的决策模型。"
+        },
+        {
+          "t": "p",
+          "x": "智能体和自动化工作流常常需要快速的分类或路由调用（例如判断某个问题是否需要升级、选择工具或工作流、为输出打分），而不必耗费一整轮对话。决策模型单次即可回答结构化的yes-no、多选和评分问题，并给出每个答案的概率。"
+        },
+        {
+          "t": "p",
+          "x": "Copilot SDK：在任意Copilot SDK中使用decisions.ask RPC，可在单个请求中基于共享上下文提出最多32个结构化问题，并通过models.list发现可用的决策模型（包括gpt-6-luna-decisions和microsoft-decision-1-1）。"
+        },
+        {
+          "t": "p",
+          "x": "任意Copilot客户端或工作流：通过copilot -p搭配--decision选项（boolean或multiple-choice），以管道传入的标准输入作为共享上下文，以无界面方式调用决策模型，并为脚本、技能和工作流返回简洁文本或JSONL输出。"
+        },
+        {
+          "t": "p",
+          "x": "决策模型已在所有GitHub Copilot套餐中以公开预览形式提供，可用于编程和无界面场景。它们不会出现在交互式模型选择器中。"
+        }
+      ]
     }
   }
 }

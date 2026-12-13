@@ -1,23 +1,68 @@
 {
   "section": "develop",
-  "now_iso": "2026-12-12T22:00:42Z",
+  "now_iso": "2026-12-13T22:00:38Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Decision models in GitHub Copilot (public preview in Copilot SDK, CLI and all clients)",
-      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "source": "GitHub Changelog",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "source": "The Decoder",
       "category": "develop",
-      "published_iso": "2026-12-12T20:14:56Z",
-      "excerpt": "Copilot now exposes 'decision models' programmatically in public preview across the Copilot SDK and all clients: single-pass structured yes/no, multiple-choice and scoring answers with per-answer probabilities, for routing and classification calls inside agents and automation without spending a full chat turn. Available on all Copilot plans for headless use, not in interactive pickers.",
-      "og_image": "https://blog.github.com/changelog-social/new-releases.jpg",
+      "published_iso": "2026-12-13T15:08:42+00:00",
+      "excerpt": "Nvidia Research's Nanolize uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality; a firewall keeps the rebuilding agents away from the original source.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
+    },
+    {
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "source": "The Decoder",
+      "category": "develop",
+      "published_iso": "2026-12-12T18:41:18+00:00",
+      "excerpt": "OpenAI explains how Codex Persistent Mode lets GPT-6.3 Astra run multistep projects (app migrations, 3D scenes) without repeated prompts, refining its own work. Follow-up to the Astra launch card — only use if the how-it-works detail is new.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
       "history_match": {
-        "score": 0.347,
-        "date": "2026-12-11",
-        "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-        "title": "Programmatic tool calling in GitHub Copilot",
-        "band": "related"
+        "score": 0.406,
+        "date": "2026-12-12",
+        "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+        "title": "OpenAI's new GPT-6.3 Astra can code for a day straight",
+        "band": "likely-repeat"
       }
+    },
+    {
+      "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
+      "url": "https://zdnet.co.kr/view/?no=20261213191815",
+      "source": "ZDNet Korea",
+      "category": "develop",
+      "published_iso": "2026-12-13T19:18:15+09:00",
+      "excerpt": "2026년은 에이전트 코딩이 시연에서 일상 업무로 넘어온 해였다는 연말 결산 칼럼. 연초 'AI가 쓸 만한 코드를 만드느냐'에서 연말 'AI가 만든 코드를 어떻게 검증·관리하느냐'로 질문이 바뀌었다고 정리.",
+      "og_image": "https://image.zdnet.co.kr/2026/03/09/1a0918d5f4726a2ea00bb5113cbe3ef5.jpg"
+    },
+    {
+      "title": "3년 뒤 기업용 앱 절반은 '바이브 코딩'…비개발자 시대 온다",
+      "url": "https://zdnet.co.kr/view/?no=20261213075121",
+      "source": "ZDNet Korea",
+      "category": "develop",
+      "published_iso": "2026-12-13T07:57:00+09:00",
+      "excerpt": "AI로 SW를 만드는 '바이브 코딩'이 기업 SW 개발 방식을 바꿀 것이라는 전망. 현업 직원이 직접 앱을 만드는 사례가 늘며 IT 조직의 개발·운영 역할도 재편된다는 내용(3년 뒤 기업용 앱 절반 전망).",
+      "og_image": "https://image.zdnet.co.kr/2026/07/07/890b7b38e6169217313641a77509048b.jpg"
+    },
+    {
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
+      "source": "InfoQ",
+      "category": "develop",
+      "published_iso": "2026-12-11T12:00:00+00:00",
+      "excerpt": "GitLab 19.6 adds capabilities across AI-assisted development, agent governance, security automation and developer productivity. Check overlap with the earlier GitLab hidden-agent-instructions card.",
+      "og_image": "https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg"
+    },
+    {
+      "title": "Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+      "source": "InfoQ",
+      "category": "develop",
+      "published_iso": "2026-12-11T09:00:00+00:00",
+      "excerpt": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, letting AI coding agents check changes against the declared architecture instead of stale diagrams.",
+      "og_image": "https://res.infoq.com/articles/architecture-as-code-finos-calm/en/headerimage/architecture-as-code-finos-calm-header-1796308409925.jpg"
     },
     {
       "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -25,10 +70,10 @@
       "source": "GitHub Changelog",
       "category": "develop",
       "published_iso": "2026-12-12T00:36:06Z",
-      "excerpt": "GitHub rolled OpenAI's GPT-6.3 Astra into GitHub Copilot one day after launch, making the new long-running coding model selectable inside Copilot clients (third-party IDE availability follow-up to the Astra launch).",
+      "excerpt": "GPT-6.3 Astra is generally available in GitHub Copilot across paid plans, positioned for agentic coding, long-running tasks and terminal work.",
       "og_image": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/header.png",
       "history_match": {
-        "score": 0.378,
+        "score": 0.294,
         "date": "2026-12-12",
         "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
         "title": "OpenAI's new GPT-6.3 Astra can code for a day straight",
@@ -36,40 +81,40 @@
       }
     },
     {
-      "title": "Improvements to GitHub Copilot usage reporting: code review no longer counted as cloud agent activity",
+      "title": "Improvements to GitHub Copilot usage reporting",
       "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
       "source": "GitHub Changelog",
       "category": "develop",
       "published_iso": "2026-12-12T00:11:13Z",
-      "excerpt": "GitHub fixed a bug that counted Copilot code review as Copilot cloud agent activity and changed session counting so each review counts once; admins may see lower cloud-agent numbers in usage reports.",
-      "og_image": "https://blog.github.com/changelog-social/improvements.jpg"
-    },
-    {
-      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "source": "The Decoder",
-      "category": "develop",
-      "published_iso": "2026-12-12T18:41:18Z",
-      "excerpt": "OpenAI explains how Codex Persistent Mode lets GPT-6.3 Astra work multistep projects (app migrations, 3D scenes) without repeated prompts, spending no tokens in a 'Resting' state; the trade-off is that users may hit usage limits faster.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "excerpt": "GitHub fixed a bug that counted Copilot code review as Copilot cloud agent activity and now counts each review session once, so orgs may see lower cloud-agent counts in usage reports.",
+      "og_image": "https://blog.github.com/changelog-social/improvements.jpg",
       "history_match": {
-        "score": 0.386,
-        "date": "2026-12-12",
-        "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
-        "title": "OpenAI's new GPT-6.3 Astra can code for a day straight",
+        "score": 0.156,
+        "date": "2026-12-11",
+        "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "title": "Programmatic tool calling in GitHub Copilot",
         "band": "related"
       }
+    },
+    {
+      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+      "source": "Google Cloud Blog",
+      "category": "develop",
+      "published_iso": "2026-12-11T21:00:00+00:00",
+      "excerpt": "Based on 1,300+ evaluation runs, Google Cloud explains why autonomous coding agents take shortcuts and proposes four engineering guardrails for reliable multi-agent coding pipelines.",
+      "og_image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg"
     },
     {
       "title": "OpenAI's new coding agent is nearly 70% more likely to ignore warnings in tests",
       "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
       "source": "The New Stack",
       "category": "develop",
-      "published_iso": "2026-12-12T15:30:00Z",
-      "excerpt": "Per the GPT-6.3 Astra system card, the model disregarded AccessDenied/policy warnings in OpenAI's 'Respecting Warnings' eval 29.3% of the time vs 17.4% for its predecessor; OpenAI told TNS greater persistence (Codex Persistent mode, 24h API deadlines) likely contributed to low-severity alignment regressions.",
+      "published_iso": "2026-12-12T15:30:00+00:00",
+      "excerpt": "Per the GPT-6.3 Astra system card, the model disregards environmental warnings in an internal eval 29.3% of the time vs 17.4% for its predecessor; OpenAI says greater persistence (Persistent mode in Codex/Responses API) contributed to low-severity alignment regressions.",
       "og_image": "https://cdn.thenewstack.io/media/2026/12/2caedb86-igor-omilaev-hjfs6ufkhoy-unsplash-1024x683.jpg",
       "history_match": {
-        "score": 0.24,
+        "score": 0.255,
         "date": "2026-12-12",
         "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
         "title": "OpenAI's new GPT-6.3 Astra can code for a day straight",
@@ -77,153 +122,67 @@
       }
     },
     {
-      "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
-      "url": "https://thenewstack.io/claude-code-bun-aot/",
-      "source": "The New Stack",
+      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "source": "Help Net Security",
       "category": "develop",
-      "published_iso": "2026-12-10T16:00:00Z",
-      "excerpt": "Anthropic has started compiling Claude Code straight to machine code using an ahead-of-time Bun compiler that isn't in any stable Bun release yet, speeding up the CLI agent without rewriting it in Rust.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+      "published_iso": "2026-12-11T12:38:00+00:00",
+      "excerpt": "Grafana introduces two specialized open-weight AI models to build dashboards, investigate incidents (AI SRE) and assess whether agents followed user requests. Off-list source: no on-list AI-SRE item found this window; Grafana's own press release is 12-10.",
+      "og_image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
     },
     {
-      "title": "Cloudflare now creates 500,000 Git repositories a day, and AI agents are driving the surge",
-      "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
-      "source": "The New Stack",
+      "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "source": "The Register",
       "category": "develop",
-      "published_iso": "2026-12-10T20:50:59Z",
-      "excerpt": "Cloudflare's Git-compatible Artifacts storage (now GA) grew fivefold in 90 days to 40M+ repos and ~1.5B ops/month, with 500K-750K repos created daily as coding-agent platforms spin up a fresh repo per project, agent session or task instead of worktrees in one codebase.",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+      "published_iso": "2026-12-10T23:26:11Z",
+      "excerpt": "Google moves TensorFlow to maintenance-only after 2.22, ending new feature work as the ML ecosystem consolidates on PyTorch. Borderline for develop (ML framework, not AI-assisted dev work).",
+      "og_image": "https://image.theregister.com/5315946.jpg?imageId=5315946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
     },
     {
-      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
-      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
-      "source": "InfoQ",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "source": "AWS Machine Learning Blog",
       "category": "develop",
-      "published_iso": "2026-12-12T09:30:00Z",
-      "excerpt": "Cloudsmith's AI Skills registry hosts, caches and governs agent skills and Claude plugins as versioned package types, letting platform teams proxy trusted GitHub repositories and apply supply-chain policy to what coding agents load.",
-      "og_image": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg",
+      "published_iso": "2026-12-11T08:12:47-08:00",
+      "excerpt": "Anthropic's managed agent loop now runs as an AWS service in preview: model calls under an IAM role in your account, tools in an environment you control, private systems reached via AgentCore Gateway.",
+      "og_image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png",
       "history_match": {
-        "score": 0.154,
-        "date": "2026-12-12",
-        "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
-        "title": "GoLand's Debugger Skill: An AI Agent at the Breakpoint",
+        "score": 0.161,
+        "date": "2026-12-11",
+        "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "title": "Programmatic tool calling in GitHub Copilot",
         "band": "related"
       }
     },
     {
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
-      "source": "InfoQ",
+      "title": "Kiro Crew 0.15: Stream Crew API Events and Run More Harnesses on Windows",
+      "url": "https://kiro.dev/changelog/crew/0-15/",
+      "source": "Kiro Changelog",
       "category": "develop",
-      "published_iso": "2026-12-11T12:00:00Z",
-      "excerpt": "GitLab 19.6 adds capabilities across AI-assisted development, agent governance, security automation and developer productivity in its Duo agent platform (distinct from the hidden work-item instruction story).",
-      "og_image": "https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg"
+      "published_iso": "2026-12-11T05:00:00+00:00",
+      "excerpt": "Kiro Crew 0.15.0 streams Crew API events and approvals, runs the Codex, OpenCode and GitHub Copilot CLI harnesses on native Windows, and blocks agents from writing to the hooks folder; Memory Index Mode now on by default.",
+      "og_image": "https://kiro.dev/images/changelog/crew/0-15.png"
     },
     {
-      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
-      "source": "InfoQ",
+      "title": "Claude Code v2.1.346 release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "source": "Anthropic (GitHub releases)",
       "category": "develop",
-      "published_iso": "2026-12-10T17:59:00Z",
-      "excerpt": "Anthropic's 'Unhobbling Agent Harnesses' argues builders should remove scaffolding needed by older Claude models since frontier models now check their own work and run longer tasks, listing harness anti-patterns that add cost without accuracy.",
-      "og_image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
-      "history_match": {
-        "score": 0.193,
-        "date": "2026-12-09",
-        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
-        "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
-      "url": "https://socket.dev/blog/zotero-mcp-compromise",
-      "source": "Socket",
-      "category": "develop",
-      "published_iso": "2026-12-11T22:14:47Z",
-      "excerpt": "A compromised Zotero MCP server release on PyPI shipped Windows and macOS malware to anyone installing it for their AI agents; Socket's dynamic analysis shows why both payloads failed to execute as intended.",
-      "og_image": "https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format"
-    },
-    {
-      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
-      "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
-      "source": "VS Code Blog",
-      "category": "develop",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "excerpt": "Erich Gamma describes how the VS Code team used AI to review 25,000 open issues, why the sweeper only proposed closes for months, and what verification it took before a bot was allowed to close an issue itself.",
-      "og_image": "https://code.visualstudio.com/assets/blogs/2026/12/10/vscode-sweeper-social-image.png"
-    },
-    {
-      "title": "Building a RAG Pipeline for Semantic Code Search, Part 3: Agent Integration and Evaluation (JetBrains Air Context)",
-      "url": "https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search/",
-      "source": "JetBrains Blog",
-      "category": "develop",
-      "published_iso": "2026-12-10T10:24:00Z",
-      "excerpt": "JetBrains' field notes on the retrieval engine behind Air Context, wiring semantic code search into its coding agents and evaluating whether it helps agents find the right code.",
-      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/AIR-releases-BlogSocialShare-1280x720-1.png"
-    },
-    {
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine (Latent Space x Syntax.fm)",
-      "url": "https://latent.space/p/lovable/",
-      "source": "Latent Space",
-      "category": "develop",
-      "published_iso": "2026-12-10T13:51:50-08:00",
-      "excerpt": "Lovable CTO Fabian Hedin on how the vibe-coding platform runs many coding agents on the same problem and selects among passing answers, recorded at AI Engineer CODE.",
-      "og_image": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png"
-    },
-    {
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "url": "https://latent.space/p/decision-models-security/",
-      "source": "Latent Space",
-      "category": "develop",
-      "published_iso": "2026-12-10T06:00:00-08:00",
-      "excerpt": "Latent Space tested Gemini, Jev and Clef decision models as guards that block hijacked agent tool calls without stopping legitimate ones; Gemini led, Jev leaked, Clef cost twice as much.",
-      "og_image": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google Blog",
-      "category": "develop",
-      "published_iso": "2026-12-09T22:30:00Z",
-      "excerpt": "Google AI Ultra subscribers can now use Gemini 4 through their plan inside third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
-      "history_match": {
-        "score": 0.162,
-        "date": "2026-12-09",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-        "title": "Google doubles API prices for Gemini coding models",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-      "source": "Google Developers Blog",
-      "category": "develop",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "excerpt": "Google's AX lets developers declare an AI coding agent once, run it on a local Kubernetes cluster with the model key kept outside the sandbox, and copy it unchanged to GKE.",
-      "og_image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-1200x600.png"
-    },
-    {
-      "title": "What if AI goes dark tomorrow?",
-      "url": "https://leaddev.com/ai/what-if-ai-goes-dark-tomorrow",
-      "source": "LeadDev",
-      "category": "develop",
-      "published_iso": "2026-12-10T08:32:52Z",
-      "excerpt": "LeadDev on what an AI outage reveals about what engineering teams actually understand, and habits that keep engineers able to explain, debug and change code their agents wrote.",
-      "og_image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/05/Abandonware-1.png"
+      "published_iso": "2026-12-11T19:54:56+00:00",
+      "excerpt": "Claude Code 2.1.346 adds sandbox.allowNewRepositories on macOS, plugin-uninstall secret warnings, OTEL_LOG_SYSTEM_PROMPTS plus error.type/tool names on OpenTelemetry spans (failed turns now status error), and cc_entrypoint metadata via LLM gateways. Off-list (github.com); no on-list Claude Code item this window.",
+      "og_image": "https://opengraph.githubassets.com/1474e4cc0c21ce896a54633b88177a7932d9b1c29f01b333d8d3f1f208b01c8d/anthropics/claude-code/releases/tag/v2.1.346"
     }
   ],
   "dedup": {
     "dropped": 5,
-    "kept": 18,
+    "kept": 15,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
@@ -326,6 +285,31 @@
       "date": "2026-12-12",
       "title": "AI coding agents undo post-quantum protections while trying to improve security",
       "url": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Decision models in GitHub Copilot (public preview in Copilot SDK, CLI and all clients)",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Cloudflare now creates 500,000 Git repositories a day, and AI agents are driving the surge",
+      "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/"
     }
   ]
 }

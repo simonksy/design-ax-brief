@@ -1,1339 +1,221 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "design",
   "cards": [
     {
-      "id": "google-synthid-c2pa-detector",
+      "id": "chaos-finch-enscape",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google SynthID\nC2PA 인증도 읽는다",
-      "body": "Google SynthID가 C2PA 인증도 읽어 AI 이미지·영상 출처를 가린다.",
-      "mini_headline": "SynthID, C2PA 확인",
-      "tool": "AI Workflow",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-            "cap": "이미지: Google"
-          },
-          {
-            "t": "p",
-            "x": "Google SynthID Detector가 이제 C2PA 콘텐츠 자격 증명까지 식별한다. AI-generated(AI 생성)·AI-edited(AI 편집) 미디어를 더 많이 잡아내고, 어떻게 만들어졌는지 배경 정보도 함께 보여준다."
-          },
-          {
-            "t": "p",
-            "x": "SynthID는 Google이 개발한(Google-developed) 워터마킹 방식으로, 업로드한 파일이 AI로 만들어졌거나 편집됐는지 알려준다. 다만 지금 지원하는 곳은 OpenAI, Nvidia, Kakao, Apple 등 소수 기업뿐이다. C2PA 콘텐츠 자격 증명은 지원 범위가 훨씬 넓어 Adobe Photoshop은 물론 Canon, Nikon, Sony 같은 기업의 카메라도 이를 쓴다. 자격 증명에는 파일을 만든 사람, 생성·편집에 쓴 앱이나 도구, 이미지에 들어간 에셋, 파일 변경 이력 타임라인 같은 세부 정보가 담길 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Google은 블로그 게시물에서 AI 영상·아바타 플랫폼 HeyGen도 SynthID를 쓰기 시작한다고 밝혔다. Google Cloud는 목요일부터 이미지용 Verify AI API를 정식 출시한다. Verify AI는 이미지 픽셀에서 생성형 AI 특징을 살피고, “암호화 디지털 서명, 인증된 서명 주체, 모델명, 기록된 편집 이력”을 담은 C2PA 메타데이터도 점검한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Google's SynthID Detector\nnow reads C2PA credentials",
-          "body": "Google's SynthID Detector now also reads C2PA Content Credentials for more provenance on AI images and video.",
-          "mini_headline": "SynthID checks C2PA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "Image: Google"
-              },
-              {
-                "t": "p",
-                "x": "Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made."
-              },
-              {
-                "t": "p",
-                "x": "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets used in the image, and a timeline of changes to the file."
-              },
-              {
-                "t": "p",
-                "x": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Google SynthID\nC2PA 인증도 읽는다",
-          "body": "Google SynthID가 C2PA 인증도 읽어 AI 이미지·영상 출처를 가린다.",
-          "mini_headline": "SynthID, C2PA 확인",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "이미지: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google SynthID Detector가 이제 C2PA 콘텐츠 자격 증명까지 식별한다. AI-generated(AI 생성)·AI-edited(AI 편집) 미디어를 더 많이 잡아내고, 어떻게 만들어졌는지 배경 정보도 함께 보여준다."
-              },
-              {
-                "t": "p",
-                "x": "SynthID는 Google이 개발한(Google-developed) 워터마킹 방식으로, 업로드한 파일이 AI로 만들어졌거나 편집됐는지 알려준다. 다만 지금 지원하는 곳은 OpenAI, Nvidia, Kakao, Apple 등 소수 기업뿐이다. C2PA 콘텐츠 자격 증명은 지원 범위가 훨씬 넓어 Adobe Photoshop은 물론 Canon, Nikon, Sony 같은 기업의 카메라도 이를 쓴다. 자격 증명에는 파일을 만든 사람, 생성·편집에 쓴 앱이나 도구, 이미지에 들어간 에셋, 파일 변경 이력 타임라인 같은 세부 정보가 담길 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 블로그 게시물에서 AI 영상·아바타 플랫폼 HeyGen도 SynthID를 쓰기 시작한다고 밝혔다. Google Cloud는 목요일부터 이미지용 Verify AI API를 정식 출시한다. Verify AI는 이미지 픽셀에서 생성형 AI 특징을 살피고, “암호화 디지털 서명, 인증된 서명 주체, 모델명, 기록된 편집 이력”을 담은 C2PA 메타데이터도 점검한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Google SynthID\nC2PA認証情報も読む",
-          "body": "Google SynthIDがC2PA認証情報も読み取り、AI画像・動画の来歴を示す。",
-          "mini_headline": "SynthIDがC2PAを確認",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "画像: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google SynthID DetectorはC2PAコンテンツ認証情報も検出できるようになり、AI-generated（AI生成）やAI-edited（AI編集）のメディアをより多く識別し、その制作経緯に関する背景情報も示す。"
-              },
-              {
-                "t": "p",
-                "x": "SynthIDはGoogle-developed（Googleが開発した）電子透かし技術で、アップロードされたファイルがAIで作成・編集されたかを示せるが、現在対応しているのはOpenAI、Nvidia、Kakao、Appleなど一部の企業に限られる。C2PAコンテンツ認証情報は、Adobe PhotoshopやCanon、Nikon、Sonyなどのカメラを含む、より幅広いツールが対応している。ファイルの作成者、作成・編集に使ったアプリやツール、画像に使われた素材、ファイルの変更履歴のタイムラインといった詳細を提供できる。"
-              },
-              {
-                "t": "p",
-                "x": "Googleはブログ投稿で、AI動画・アバタープラットフォームのHeyGenがSynthIDの利用を始めると明らかにした。さらにGoogle Cloudは木曜日から、画像向けのVerify AI APIを一般提供する。Verify AIは画像のピクセルに生成AIの特徴がないかを調べ、「暗号化デジタル署名、認証された署名主体、モデル名、記録された編集履歴」を含むC2PAメタデータを確認する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google SynthID\n可读取C2PA凭证",
-          "body": "Google SynthID检测器可读取C2PA内容凭证，为AI图像和视频提供更多溯源。",
-          "mini_headline": "SynthID检测C2PA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "图片：Google"
-              },
-              {
-                "t": "p",
-                "x": "Google SynthID Detector现在也能识别C2PA内容凭证，从而标记更多AI-generated（AI生成）或AI-edited（AI编辑）的媒体，并提供其制作过程的背景信息。"
-              },
-              {
-                "t": "p",
-                "x": "SynthID是一种Google-developed（由Google开发）的水印技术，可表明上传内容是否由AI生成或编辑，但目前只有少数公司支持，包括OpenAI、Nvidia、Kakao和Apple。C2PA内容凭证则获得更多工具支持，包括Adobe Photoshop以及Canon、Nikon和Sony等公司的相机。它们可提供文件由谁制作、创建和编辑所用的具体应用或工具、图像中使用的素材，以及文件修改的时间线等细节。"
-              },
-              {
-                "t": "p",
-                "x": "Google还在博客文章中表示，AI视频与虚拟形象平台HeyGen将开始使用SynthID。此外，Google Cloud将从周四起面向图像全面推出Verify AI API。Verify AI会检查图像像素中的生成式AI特征，并检查C2PA元数据，包括“加密数字签名、认证签名实体、模型名称和记录的编辑历史”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El SynthID Detector de Google\nya lee credenciales C2PA",
-          "body": "El SynthID Detector de Google ya lee las Content Credentials de C2PA para conocer el origen de imágenes y video de AI.",
-          "mini_headline": "SynthID verifica C2PA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "Imagen: Google"
-              },
-              {
-                "t": "p",
-                "x": "Ahora el SynthID Detector de Google también puede detectar las content credentials de C2PA, para señalar más casos de medios AI-generated (generados con AI) o AI-edited (editados con AI) y ofrecer contexto sobre cómo se crearon."
-              },
-              {
-                "t": "p",
-                "x": "SynthID es un método de marca de agua Google-developed (desarrollado por Google) que puede indicar si un archivo subido se creó o editó con AI, pero por ahora solo lo admiten unas pocas empresas, entre ellas OpenAI, Nvidia, Kakao y Apple. Las content credentials de C2PA cuentan con el apoyo de una lista más amplia de herramientas, como Adobe Photoshop y cámaras de empresas como Canon, Nikon y Sony. Pueden aportar datos como quién produjo el archivo, las apps o herramientas concretas usadas para crearlo y editarlo, los recursos usados en la imagen y una cronología de los cambios del archivo."
-              },
-              {
-                "t": "p",
-                "x": "Google también dijo en la entrada de blog que HeyGen, plataforma de video y avatares con AI, empezará a usar SynthID. Además, Google Cloud ofrecerá de forma general su Verify AI API para imágenes a partir del jueves. Verify AI examina los píxeles de la imagen en busca de rasgos de AI generativa y comprueba los metadatos C2PA, incluidas “firmas digitales criptográficas, entidad firmante certificada, nombre del modelo e historial de ediciones registrado”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Google SynthID\nC2PA 인증도 읽는다",
-          "body": "Google SynthID가 C2PA 인증도 읽어 AI 이미지·영상 출처를 밝힌다.",
-          "mini_headline": "SynthID, C2PA 확인",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "이미지: Google"
-              },
-              {
-                "t": "p",
-                "x": "이제 Google SynthID Detector는 C2PA 콘텐츠 자격 증명까지 식별해 AI-generated(AI 생성) 또는 AI-edited(AI 편집) 미디어를 더 많이 가려내고, 어떻게 만들어졌는지에 관한 배경 정보도 알려준다."
-              },
-              {
-                "t": "p",
-                "x": "SynthID는 Google이 개발한(Google-developed) 워터마킹 방식으로, 업로드된 파일이 AI로 만들어지거나 편집됐는지 알려줄 수 있다. 다만 현재는 OpenAI, Nvidia, Kakao, Apple 등 소수 기업만 지원한다. C2PA 콘텐츠 자격 증명은 Adobe Photoshop을 비롯해 Canon, Nikon, Sony 같은 기업의 카메라 등 더 폭넓은 도구가 지원한다. 여기에는 파일을 누가 만들었는지, 생성·편집에 어떤 앱이나 도구를 썼는지, 이미지에 쓰인 에셋, 파일 변경 이력의 타임라인 같은 세부 정보가 담길 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 블로그 게시물에서 AI 영상·아바타 플랫폼 HeyGen도 SynthID를 쓰기 시작한다고 밝혔다. 또 Google Cloud는 목요일부터 이미지용 Verify AI API를 정식 출시한다. Verify AI는 이미지 픽셀에서 생성형 AI 특징을 확인하고, “암호화 디지털 서명, 인증된 서명 주체, 모델명, 기록된 편집 이력”을 포함한 C2PA 메타데이터를 점검한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Google SynthID\nC2PA認証情報も読む",
-          "body": "Google SynthIDがC2PA認証情報も読み取り、AI画像・動画の来歴を示す。",
-          "mini_headline": "SynthIDがC2PAを確認",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "画像: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google SynthID DetectorはC2PAコンテンツ認証情報も検出できるようになり、AI-generated（AI生成）やAI-edited（AI編集）のメディアをより多く識別し、その制作経緯に関する背景情報も示す。"
-              },
-              {
-                "t": "p",
-                "x": "SynthIDはGoogle-developed（Googleが開発した）電子透かし技術で、アップロードされたファイルがAIで作成・編集されたかを示せるが、現在対応しているのはOpenAI、Nvidia、Kakao、Appleなど一部の企業に限られる。C2PAコンテンツ認証情報は、Adobe PhotoshopやCanon、Nikon、Sonyなどのカメラを含む、より幅広いツールが対応している。ファイルの作成者、作成・編集に使ったアプリやツール、画像に使われた素材、ファイルの変更履歴のタイムラインといった詳細を提供できる。"
-              },
-              {
-                "t": "p",
-                "x": "Googleはブログ投稿で、AI動画・アバタープラットフォームのHeyGenがSynthIDの利用を始めると明らかにした。さらにGoogle Cloudは木曜日から、画像向けのVerify AI APIを一般提供する。Verify AIは画像のピクセルに生成AIの特徴がないかを調べ、「暗号化デジタル署名、認証された署名主体、モデル名、記録された編集履歴」を含むC2PAメタデータを確認する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google SynthID\n可读取C2PA凭证",
-          "body": "Google SynthID检测器可读取C2PA内容凭证，为AI图像和视频提供更多溯源。",
-          "mini_headline": "SynthID检测C2PA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "图片：Google"
-              },
-              {
-                "t": "p",
-                "x": "Google SynthID Detector现在也能识别C2PA内容凭证，从而标记更多AI-generated（AI生成）或AI-edited（AI编辑）的媒体，并提供其制作过程的背景信息。"
-              },
-              {
-                "t": "p",
-                "x": "SynthID是一种Google-developed（由Google开发）的水印技术，可表明上传内容是否由AI生成或编辑，但目前只有少数公司支持，包括OpenAI、Nvidia、Kakao和Apple。C2PA内容凭证则获得更多工具支持，包括Adobe Photoshop以及Canon、Nikon和Sony等公司的相机。它们可提供文件由谁制作、创建和编辑所用的具体应用或工具、图像中使用的素材，以及文件修改的时间线等细节。"
-              },
-              {
-                "t": "p",
-                "x": "Google还在博客文章中表示，AI视频与虚拟形象平台HeyGen将开始使用SynthID。此外，Google Cloud将从周四起面向图像全面推出Verify AI API。Verify AI会检查图像像素中的生成式AI特征，并检查C2PA元数据，包括“加密数字签名、认证签名实体、模型名称和记录的编辑历史”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El SynthID Detector de Google\nya lee credenciales C2PA",
-          "body": "El SynthID Detector de Google ya lee las Content Credentials de C2PA para conocer el origen de imágenes y video de AI.",
-          "mini_headline": "SynthID verifica C2PA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
-                "cap": "Imagen: Google"
-              },
-              {
-                "t": "p",
-                "x": "Ahora el SynthID Detector de Google también puede detectar las content credentials de C2PA, para señalar más casos de medios AI-generated (generados con AI) o AI-edited (editados con AI) y ofrecer contexto sobre cómo se crearon."
-              },
-              {
-                "t": "p",
-                "x": "SynthID es un método de marca de agua Google-developed (desarrollado por Google) que puede indicar si un archivo subido se creó o editó con AI, pero por ahora solo lo admiten unas pocas empresas, entre ellas OpenAI, Nvidia, Kakao y Apple. Las content credentials de C2PA cuentan con el apoyo de una lista más amplia de herramientas, como Adobe Photoshop y cámaras de empresas como Canon, Nikon y Sony. Pueden aportar datos como quién produjo el archivo, las apps o herramientas concretas usadas para crearlo y editarlo, los recursos usados en la imagen y una cronología de los cambios del archivo."
-              },
-              {
-                "t": "p",
-                "x": "Google también dijo en la entrada de blog que HeyGen, plataforma de video y avatares con AI, empezará a usar SynthID. Además, Google Cloud ofrecerá de forma general su Verify AI API para imágenes a partir del jueves. Verify AI examina los píxeles de la imagen en busca de rasgos de AI generativa y comprueba los metadatos C2PA, incluidas “firmas digitales criptográficas, entidad firmante certificada, nombre del modelo e historial de ediciones registrado”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "lovable-lovabench-apps",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Lovable, 앱 만드는\n에이전트로 모델 고른다",
-      "body": "LovaBench는 에이전트가 만든 앱을 브라우저에서 시험해 사용자 평가와 견준다.",
-      "mini_headline": "Lovable의 앱 벤치마크",
-      "tool": "Figma",
-      "source": "Lovable",
-      "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-          },
-          {
-            "t": "p",
-            "x": "Lovable이 모델·프롬프트·체크포인트 평가에 쓰는 내부 벤치마크 LovaBench의 작동 방식을 처음 공개한다. 공개 코딩 벤치마크 점수로는 Lovable에서 보일 성능을 제대로 예측할 수 없었다. 점수는 높은데 사용자가 마음에 들어 하지 않는 앱을 만든 모델도 있었다."
-          },
-          {
-            "t": "p",
-            "x": "LovaBench는 사람들이 Lovable에서 만드는 종류의 앱을 재현한다. 사용자 역할은 AI 에이전트 둘이 맡는다. 하나는 빌드 중 나오는 질문에 답하고, 다른 하나인 심사자는 완성된 앱을 브라우저에서 테스트하며 워크플로와 화면 크기별 디자인·레이아웃을 확인한다. 샘플마다 고유한 루브릭이 있고, 점수는 기준점을 두고 0과 1 사이에서 매긴다."
-          },
-          {
-            "t": "p",
-            "x": "앱은 13개 핵심 범주로 나뉘는데, LovaBench는 실제 운영 환경보다 복잡한 앱의 비중을 일부러 높였다. Model A는 LovaBench에서 3.6분, 운영 환경에서 2.8분이 걸렸고 Model B는 7.6분 대 4.5분이었다. 사용자 피드백과 심사자 판단을 비교해 보면 심사자 쪽이 상호작용과 동작을 더 무겁게 본다. 심사자를 운영 환경 피드백에 맞춰 보정하는 작업은 아직 진행 중이다."
-          },
-          {
-            "t": "p",
-            "x": "LovaBench는 이제 새 모델 평가, 하네스 구성 개선, 쓸모 있는 추론 노력(reasoning-effort) 수준 파악에 쓰이는 핵심 프레임워크다. 다음 과제는 이 신호를 첫 빌드 이후의 디버깅, 연동, 반복 수정까지 넓히는 것이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Lovable picks its models\nby having agents build apps",
-          "body": "Lovable's LovaBench has agents build full apps, test them in a real browser, and compare scores with user feedback.",
-          "mini_headline": "Lovable's app benchmark",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "For the first time, Lovable is sharing how LovaBench works — the internal benchmark it uses to evaluate models, prompts, and checkpoints. Public coding benchmark scores did not reliably predict performance on Lovable: some models scored well but built apps users did not like."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench rebuilds the kinds of apps people make on Lovable. Two AI agents simulate the user’s role: one answers questions during the build, the other — the judge — tests the finished app in a browser, checking workflows and the design and layout at different screen sizes. Every sample has its own rubric, with anchored scores between 0 and 1."
-              },
-              {
-                "t": "p",
-                "x": "Apps are grouped into 13 core categories, and LovaBench deliberately includes a higher share of complex apps than production: Model A took 3.6 minutes on LovaBench versus 2.8 minutes in production; Model B took 7.6 versus 4.5 minutes. Comparing user feedback with judge findings, the judge places greater weight on interactions and behavior; calibrating it against production feedback is ongoing work."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench is now the primary framework for evaluating emerging models, refining harness configurations, and identifying useful reasoning-effort levels. The next challenge is to carry this signal beyond the first build, through debugging, integrations, and repeated changes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Lovable, 앱 만드는\n에이전트로 모델 고른다",
-          "body": "LovaBench는 에이전트가 만든 앱을 브라우저에서 시험해 사용자 평가와 견준다.",
-          "mini_headline": "Lovable의 앱 벤치마크",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovable이 모델·프롬프트·체크포인트 평가에 쓰는 내부 벤치마크 LovaBench의 작동 방식을 처음 공개한다. 공개 코딩 벤치마크 점수로는 Lovable에서 보일 성능을 제대로 예측할 수 없었다. 점수는 높은데 사용자가 마음에 들어 하지 않는 앱을 만든 모델도 있었다."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench는 사람들이 Lovable에서 만드는 종류의 앱을 재현한다. 사용자 역할은 AI 에이전트 둘이 맡는다. 하나는 빌드 중 나오는 질문에 답하고, 다른 하나인 심사자는 완성된 앱을 브라우저에서 테스트하며 워크플로와 화면 크기별 디자인·레이아웃을 확인한다. 샘플마다 고유한 루브릭이 있고, 점수는 기준점을 두고 0과 1 사이에서 매긴다."
-              },
-              {
-                "t": "p",
-                "x": "앱은 13개 핵심 범주로 나뉘는데, LovaBench는 실제 운영 환경보다 복잡한 앱의 비중을 일부러 높였다. Model A는 LovaBench에서 3.6분, 운영 환경에서 2.8분이 걸렸고 Model B는 7.6분 대 4.5분이었다. 사용자 피드백과 심사자 판단을 비교해 보면 심사자 쪽이 상호작용과 동작을 더 무겁게 본다. 심사자를 운영 환경 피드백에 맞춰 보정하는 작업은 아직 진행 중이다."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench는 이제 새 모델 평가, 하네스 구성 개선, 쓸모 있는 추론 노력(reasoning-effort) 수준 파악에 쓰이는 핵심 프레임워크다. 다음 과제는 이 신호를 첫 빌드 이후의 디버깅, 연동, 반복 수정까지 넓히는 것이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Lovable、アプリを作る\nエージェントでモデル選定",
-          "body": "LovaBenchは、エージェントが作ったアプリを実ブラウザで試し、ユーザー評価と比べる。",
-          "mini_headline": "Lovableのアプリ型ベンチマーク",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovableは、モデルやプロンプト、チェックポイントの評価に使う社内ベンチマーク「LovaBench」の仕組みを初めて公開した。公開されているコーディングベンチマークのスコアは、Lovable上での性能を確実には予測できなかった。高スコアでもユーザーに好まれないアプリを作るモデルがあったのだ。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBenchは、人々がLovableで作る種類のアプリを再現する。二つのAIエージェントがユーザー役を担う。一方はビルド中の質問に答え、もう一方の審査役は完成したアプリをブラウザでテストし、ワークフローや、さまざまな画面サイズでのデザインとレイアウトを確認する。サンプルごとに独自のルーブリックがあり、0から1の間で基準を定めたスコアを付ける。"
-              },
-              {
-                "t": "p",
-                "x": "アプリは13の主要カテゴリーに分類され、LovaBenchは本番環境より複雑なアプリの割合を意図的に高くしている。Model AはLovaBenchで3.6分、本番環境で2.8分、Model Bは7.6分対4.5分を要した。ユーザーのフィードバックと審査役の所見を比べると、審査役はインタラクションと挙動をより重視する。本番のフィードバックに合わせた審査役の調整は現在も進行中だ。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBenchは現在、新しいモデルの評価、ハーネス構成の改善、有用なreasoning-effort（推論努力）レベルの特定に用いる主要フレームワークだ。次の課題は、この指標を最初のビルドの先、つまりデバッグや連携、度重なる変更にまで広げることである。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Lovable让智能体建应用\n以此挑选模型",
-          "body": "Lovable的LovaBench让智能体构建应用，在真实浏览器中测试，并与用户反馈对比。",
-          "mini_headline": "Lovable的应用基准测试",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovable首次公开LovaBench的工作方式——这是它用来评估模型、提示词和检查点的内部基准测试。公开编程基准的分数并不能可靠预测模型在Lovable上的表现：有些模型得分很高，构建出的应用却不受用户喜欢。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBench重建人们在Lovable上制作的各类应用。两个AI智能体模拟用户角色：一个在构建过程中回答问题，另一个作为评审在浏览器中测试完成的应用，检查工作流程以及不同屏幕尺寸下的设计与布局。每个样本都有各自的评分细则，锚定分数介于0到1之间。"
-              },
-              {
-                "t": "p",
-                "x": "应用被分为13个核心类别，LovaBench有意纳入比生产环境更高比例的复杂应用：Model A在LovaBench上耗时3.6分钟，在生产环境中为2.8分钟；Model B为7.6分钟对4.5分钟。对比用户反馈与评审结论可以发现，评审更看重交互与行为；依据生产反馈校准评审的工作仍在进行。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBench如今是评估新模型、优化harness配置以及确定合适reasoning-effort（推理强度）级别的主要框架。下一个挑战是把这一信号延伸到首次构建之后，覆盖调试、集成和反复修改。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Lovable elige sus modelos\ncon agentes que crean apps",
-          "body": "LovaBench pone a agentes a crear apps, probarlas en un navegador real y cotejar notas con la opinión de usuarios.",
-          "mini_headline": "El benchmark de apps de Lovable",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Por primera vez, Lovable explica cómo funciona LovaBench, el benchmark interno que usa para evaluar modelos, prompts y checkpoints. Las puntuaciones de los benchmarks públicos de programación no predecían de forma fiable el rendimiento en Lovable: algunos modelos puntuaban bien pero creaban apps que no gustaban a los usuarios."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench reconstruye el tipo de apps que la gente crea en Lovable. Dos agentes de AI simulan el papel del usuario: uno responde preguntas durante la construcción y el otro, el juez, prueba la app terminada en un navegador y revisa los flujos de trabajo, el diseño y la maquetación en distintos tamaños de pantalla. Cada muestra tiene su propia rúbrica, con puntuaciones ancladas entre 0 y 1."
-              },
-              {
-                "t": "p",
-                "x": "Las apps se agrupan en 13 categorías principales, y LovaBench incluye a propósito una proporción de apps complejas mayor que la de producción: Model A tardó 3.6 minutos en LovaBench frente a 2.8 minutos en producción; Model B tardó 7.6 frente a 4.5 minutos. Al comparar la opinión de los usuarios con los hallazgos del juez, este da más peso a las interacciones y al comportamiento; calibrarlo con la opinión de producción es un trabajo en curso."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench es ahora el marco principal para evaluar modelos nuevos, ajustar configuraciones del harness e identificar niveles útiles de reasoning-effort (esfuerzo de razonamiento). El siguiente reto es llevar esta señal más allá de la primera construcción, a la depuración, las integraciones y los cambios repetidos."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Lovable, 앱 만드는\n에이전트로 모델 고른다",
-          "body": "LovaBench는 에이전트가 만든 앱을 브라우저로 시험해 사용자 평가와 견준다.",
-          "mini_headline": "Lovable의 앱 벤치마크",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovable이 모델, 프롬프트, 체크포인트를 평가하는 데 쓰는 내부 벤치마크 LovaBench의 작동 방식을 처음으로 공개한다. 공개 코딩 벤치마크 점수는 Lovable에서의 성능을 제대로 예측하지 못했다. 점수는 높지만 사용자가 마음에 들어 하지 않는 앱을 만든 모델도 있었다."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench는 사람들이 Lovable에서 만드는 종류의 앱을 다시 만든다. 두 AI 에이전트가 사용자 역할을 맡는다. 하나는 빌드 중 질문에 답하고, 다른 하나인 심사자는 완성된 앱을 브라우저에서 테스트하며 워크플로와 여러 화면 크기에서의 디자인·레이아웃을 확인한다. 샘플마다 고유한 루브릭이 있으며, 점수는 0과 1 사이에서 기준점을 두고 매긴다."
-              },
-              {
-                "t": "p",
-                "x": "앱은 13개 핵심 범주로 나뉘며, LovaBench는 실제 운영 환경보다 복잡한 앱의 비중을 의도적으로 높였다. Model A는 LovaBench에서 3.6분, 운영 환경에서 2.8분이 걸렸고, Model B는 7.6분 대 4.5분이었다. 사용자 피드백과 심사자의 판단을 비교하면 심사자는 상호작용과 동작에 더 큰 비중을 둔다. 운영 환경 피드백에 맞춰 심사자를 보정하는 작업은 진행 중이다."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench는 이제 새 모델 평가, 하네스 구성 개선, 유용한 추론 노력(reasoning-effort) 수준 파악에 쓰는 핵심 프레임워크다. 다음 과제는 이 신호를 첫 빌드 이후의 디버깅, 연동, 반복 수정까지 이어가는 것이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Lovable、アプリを作る\nエージェントでモデル選定",
-          "body": "LovaBenchは、エージェントが作ったアプリを実ブラウザで試し、ユーザー評価と比べる。",
-          "mini_headline": "Lovableのアプリ型ベンチマーク",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovableは、モデルやプロンプト、チェックポイントの評価に使う社内ベンチマーク「LovaBench」の仕組みを初めて公開した。公開されているコーディングベンチマークのスコアは、Lovable上での性能を確実には予測できなかった。高スコアでもユーザーに好まれないアプリを作るモデルがあったのだ。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBenchは、人々がLovableで作る種類のアプリを再現する。二つのAIエージェントがユーザー役を担う。一方はビルド中の質問に答え、もう一方の審査役は完成したアプリをブラウザでテストし、ワークフローや、さまざまな画面サイズでのデザインとレイアウトを確認する。サンプルごとに独自のルーブリックがあり、0から1の間で基準を定めたスコアを付ける。"
-              },
-              {
-                "t": "p",
-                "x": "アプリは13の主要カテゴリーに分類され、LovaBenchは本番環境より複雑なアプリの割合を意図的に高くしている。Model AはLovaBenchで3.6分、本番環境で2.8分、Model Bは7.6分対4.5分を要した。ユーザーのフィードバックと審査役の所見を比べると、審査役はインタラクションと挙動をより重視する。本番のフィードバックに合わせた審査役の調整は現在も進行中だ。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBenchは現在、新しいモデルの評価、ハーネス構成の改善、有用なreasoning-effort（推論努力）レベルの特定に用いる主要フレームワークだ。次の課題は、この指標を最初のビルドの先、つまりデバッグや連携、度重なる変更にまで広げることである。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Lovable让智能体建应用\n以此挑选模型",
-          "body": "Lovable的LovaBench让智能体构建应用，在真实浏览器中测试，并与用户反馈对比。",
-          "mini_headline": "Lovable的应用基准测试",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Lovable首次公开LovaBench的工作方式——这是它用来评估模型、提示词和检查点的内部基准测试。公开编程基准的分数并不能可靠预测模型在Lovable上的表现：有些模型得分很高，构建出的应用却不受用户喜欢。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBench重建人们在Lovable上制作的各类应用。两个AI智能体模拟用户角色：一个在构建过程中回答问题，另一个作为评审在浏览器中测试完成的应用，检查工作流程以及不同屏幕尺寸下的设计与布局。每个样本都有各自的评分细则，锚定分数介于0到1之间。"
-              },
-              {
-                "t": "p",
-                "x": "应用被分为13个核心类别，LovaBench有意纳入比生产环境更高比例的复杂应用：Model A在LovaBench上耗时3.6分钟，在生产环境中为2.8分钟；Model B为7.6分钟对4.5分钟。对比用户反馈与评审结论可以发现，评审更看重交互与行为；依据生产反馈校准评审的工作仍在进行。"
-              },
-              {
-                "t": "p",
-                "x": "LovaBench如今是评估新模型、优化harness配置以及确定合适reasoning-effort（推理强度）级别的主要框架。下一个挑战是把这一信号延伸到首次构建之后，覆盖调试、集成和反复修改。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Lovable elige sus modelos\ncon agentes que crean apps",
-          "body": "LovaBench pone a agentes a crear apps, probarlas en un navegador real y cotejar notas con la opinión de usuarios.",
-          "mini_headline": "El benchmark de apps de Lovable",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-              },
-              {
-                "t": "p",
-                "x": "Por primera vez, Lovable explica cómo funciona LovaBench, el benchmark interno que usa para evaluar modelos, prompts y checkpoints. Las puntuaciones de los benchmarks públicos de programación no predecían de forma fiable el rendimiento en Lovable: algunos modelos puntuaban bien pero creaban apps que no gustaban a los usuarios."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench reconstruye el tipo de apps que la gente crea en Lovable. Dos agentes de AI simulan el papel del usuario: uno responde preguntas durante la construcción y el otro, el juez, prueba la app terminada en un navegador y revisa los flujos de trabajo, el diseño y la maquetación en distintos tamaños de pantalla. Cada muestra tiene su propia rúbrica, con puntuaciones ancladas entre 0 y 1."
-              },
-              {
-                "t": "p",
-                "x": "Las apps se agrupan en 13 categorías principales, y LovaBench incluye a propósito una proporción de apps complejas mayor que la de producción: Model A tardó 3.6 minutos en LovaBench frente a 2.8 minutos en producción; Model B tardó 7.6 frente a 4.5 minutos. Al comparar la opinión de los usuarios con los hallazgos del juez, este da más peso a las interacciones y al comportamiento; calibrarlo con la opinión de producción es un trabajo en curso."
-              },
-              {
-                "t": "p",
-                "x": "LovaBench es ahora el marco principal para evaluar modelos nuevos, ajustar configuraciones del harness e identificar niveles útiles de reasoning-effort (esfuerzo de razonamiento). El siguiente reto es llevar esta señal más allá de la primera construcción, a la depuración, las integraciones y los cambios repetidos."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "tripo-polipop-sketch-print",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Tripo Polipop,\n스케치를 출력용 부품으로",
-      "body": "Polipop이 All3DP의 손 스케치를 치수까지 정확한 출력용 부품으로 바꿨다.",
-      "mini_headline": "Polipop, 스케치를 출력 부품으로",
+      "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
+      "body": "Chaos가 AI 설계 도구 Finch를 사들여 Enscape에 붙인다.",
+      "mini_headline": "Chaos, Enscape 위해 Finch 인수",
       "tool": "Text-to-CAD",
-      "source": "All3DP",
-      "url": "https://all3dp.com/4/tripo-launches-polipop-an-ai-agent-that-promises-print-ready-parts-for-your-printer/",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-            "cap": "스크린샷: Polipop"
-          },
-          {
-            "t": "p",
-            "x": "Tripo의 Polipop은 “어떤 아이디어든 3D 프린트로 바꿔주는 AI 에이전트”를 내세운다. 프린터의 제약을 고려해 설계한, 프린터 친화적인 3MFs 파일을 내놓는다. 사용자는 먼저 3D 프린터 브랜드와 모델, 구성을 고르고 텍스트, 이미지, PDFs, 기존 3D 모델로 프롬프트를 넣는다."
-          },
-          {
-            "t": "p",
-            "x": "All3DP는 표준 IKEA 가구에 끼울 부품을 만들려고 노트 스케치와 절반쯤 구체적인 텍스트 프롬프트를 넣었다. 조건은 크기와 간격이 정해진 페그 두 개, 다월이 지나갈 수직 통로 두 개였다."
-          },
-          {
-            "t": "img",
-            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-            "cap": "냅킨 스케치와 설명 수준의 프롬프트 (스크린샷: Polipop)"
-          },
-          {
-            "t": "p",
-            "x": "Polipop은 Bambu Lab H3C용 출력 가능 파일을 만들었고, 브래킷에 하중이 걸릴 것으로 보고 인필과 벽 수를 늘렸다. “CAD 프로그램으로 내가 만들었을 결과물과 거의 똑같은 걸 내놨다.” 아무도 요청하지 않은 필렛이 붙어 있긴 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-            "cap": "명시한 기능이 모두 스케치와 정확히 일치한다 (출처: All3DP)"
-          },
-          {
-            "t": "p",
-            "x": "Tripo에 따르면 이 에이전트는 자사의 유기적 생성 모델에 CAD 연산을 결합했다. 출력 가능성 검사는 모델을 슬라이싱 소프트웨어에 돌려 G-code에 문제가 없는지 확인하는 방식이다."
-          },
-          {
-            "t": "img",
-            "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-            "cap": "적절한 치수가 적용된 모델 (스크린샷: Polipop)"
-          },
-          {
-            "t": "p",
-            "x": "첫 생성에 19 크레딧이 들었다. 신규 사용자는 200 크레딧을 받는다. 유료 요금제는 월 $9.99부터이고, 출력물을 팔려면 월 $32.99짜리 Pro 요금제가 필요하다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Tripo's Polipop turns sketches\ninto print-ready parts",
-          "body": "Tripo's Polipop agent turned All3DP's rough hand-drawn sketch into a dimensionally accurate, print-ready part.",
-          "mini_headline": "Polipop: sketch to printable part",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "Screenshot: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Described as an \"AI agent that turns any idea into a 3D print\", Tripo's Polipop outputs printer-friendly 3MFs, designed with the constraints of the printer in mind. You first pick your 3D printer brand, model and configuration, then prompt with text, images, PDFs or existing 3D models."
-              },
-              {
-                "t": "p",
-                "x": "All3DP gave it a notebook sketch plus a half detailed text prompt for a part meant to fit a standard piece of IKEA furniture: two pegs of a specific size and distance apart, and two perpendicular passthroughs for dowels."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "A prompt that amounted to a napkin sketch and description (Screenshot: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "Polipop produced a printable file for the Bambu Lab H3C, assumed the bracket would hold weight and raised the infill and wall count. \"It gave me pretty much exactly what I would have made in a CAD program,\" albeit with filets nobody asked for."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "All of the specced features are accurate to the sketch (Source: All3DP)"
-              },
-              {
-                "t": "p",
-                "x": "Tripo says the agent combines its organic generative models with CAD operations; the printability check runs the model through slicing software and inspects the G-code for problems."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "The model, dimensioned appropriately (Screenshot: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "The first generation cost 19 credits; new users get 200. Paid plans start at $9.99/month, and selling prints requires the $32.99/month Pro plan."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Tripo Polipop,\n스케치를 출력용 부품으로",
-          "body": "Polipop이 All3DP의 손 스케치를 치수까지 정확한 출력용 부품으로 바꿨다.",
-          "mini_headline": "Polipop, 스케치를 출력 부품으로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "스크린샷: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Tripo의 Polipop은 “어떤 아이디어든 3D 프린트로 바꿔주는 AI 에이전트”를 내세운다. 프린터의 제약을 고려해 설계한, 프린터 친화적인 3MFs 파일을 내놓는다. 사용자는 먼저 3D 프린터 브랜드와 모델, 구성을 고르고 텍스트, 이미지, PDFs, 기존 3D 모델로 프롬프트를 넣는다."
-              },
-              {
-                "t": "p",
-                "x": "All3DP는 표준 IKEA 가구에 끼울 부품을 만들려고 노트 스케치와 절반쯤 구체적인 텍스트 프롬프트를 넣었다. 조건은 크기와 간격이 정해진 페그 두 개, 다월이 지나갈 수직 통로 두 개였다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "냅킨 스케치와 설명 수준의 프롬프트 (스크린샷: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "Polipop은 Bambu Lab H3C용 출력 가능 파일을 만들었고, 브래킷에 하중이 걸릴 것으로 보고 인필과 벽 수를 늘렸다. “CAD 프로그램으로 내가 만들었을 결과물과 거의 똑같은 걸 내놨다.” 아무도 요청하지 않은 필렛이 붙어 있긴 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "명시한 기능이 모두 스케치와 정확히 일치한다 (출처: All3DP)"
-              },
-              {
-                "t": "p",
-                "x": "Tripo에 따르면 이 에이전트는 자사의 유기적 생성 모델에 CAD 연산을 결합했다. 출력 가능성 검사는 모델을 슬라이싱 소프트웨어에 돌려 G-code에 문제가 없는지 확인하는 방식이다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "적절한 치수가 적용된 모델 (스크린샷: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "첫 생성에 19 크레딧이 들었다. 신규 사용자는 200 크레딧을 받는다. 유료 요금제는 월 $9.99부터이고, 출력물을 팔려면 월 $32.99짜리 Pro 요금제가 필요하다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Tripo Polipop、\nスケッチを印刷用パーツに",
-          "body": "TripoのPolipopがAll3DPの手描きスケッチを寸法の正確な印刷用パーツにした。",
-          "mini_headline": "Polipop：スケッチから造形可能な部品へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "スクリーンショット: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "「あらゆるアイデアを3Dプリントに変えるAIエージェント」をうたうTripoのPolipopは、プリンターの制約を考慮して設計された、プリンター向けの3MFsを出力する。まず3Dプリンターのブランド、機種、構成を選び、テキストや画像、PDFs、既存の3Dモデルでプロンプトを入力する。"
-              },
-              {
-                "t": "p",
-                "x": "All3DPは、標準的なIKEA家具に取り付ける部品として、ノートに描いたスケッチと半分ほど具体的なテキストプロンプトを与えた。特定のサイズと間隔を持つ二本のペグと、ダボを通す直交した二つの貫通穴である。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "ナプキンに描いたようなスケッチと説明程度のプロンプト（スクリーンショット: Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "PolipopはBambu Lab H3C向けの印刷可能なファイルを生成し、ブラケットに荷重がかかると想定してインフィルと壁の数を増やした。「CADプログラムで自分が作ったであろうものと、ほぼそのままのものが出てきた」という。ただし、誰も頼んでいないフィレットが付いていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "指定した特徴はすべてスケッチ通りに正確だ（出典: All3DP）"
-              },
-              {
-                "t": "p",
-                "x": "Tripoによると、このエージェントは同社の有機的な生成モデルとCAD操作を組み合わせている。造形可能性のチェックでは、モデルをスライスソフトにかけ、G-codeに問題がないかを調べる。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "適切に寸法が付けられたモデル（スクリーンショット: Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "最初の生成には19クレジットかかり、新規ユーザーには200クレジットが付与される。有料プランは月額$9.99からで、プリント品を販売するには月額$32.99のProプランが必要だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tripo Polipop\n把草图变成可打印零件",
-          "body": "Tripo的Polipop智能体把All3DP的粗略手绘草图变成尺寸精确、可打印的零件。",
-          "mini_headline": "Polipop：从草图到可打印零件",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "截图：Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Tripo的Polipop被描述为“能把任何想法变成3D打印件的AI智能体”，它输出适合打印机的3MFs文件，设计时就考虑了打印机的限制。用户先选择3D打印机品牌、型号和配置，再用文本、图片、PDFs或现有3D模型输入提示。"
-              },
-              {
-                "t": "p",
-                "x": "All3DP给了它一张笔记本草图和一段半详细的文本提示，要求做一个与标准IKEA家具配合的零件：两根尺寸和间距特定的销钉，以及两个供木榫穿过的垂直通孔。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "相当于一张餐巾纸草图加一段描述的提示（截图：Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "Polipop为Bambu Lab H3C生成了可打印文件，并假定支架需要承重，因而提高了填充率和壁数。“它给出的几乎就是我会在CAD程序里做出的东西”，只是多了没人要求的圆角。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "所有指定特征都与草图一致（来源：All3DP）"
-              },
-              {
-                "t": "p",
-                "x": "Tripo表示，该智能体将其有机生成模型与CAD操作相结合；可打印性检查会让模型经过切片软件处理，并检查G-code是否存在问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "尺寸标注得当的模型（截图：Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "首次生成消耗19个积分；新用户可获得200个积分。付费方案起价为每月$9.99，若要出售打印件，则需每月$32.99的Pro方案。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Polipop, de Tripo, convierte\nbocetos en piezas imprimibles",
-          "body": "El agente Polipop de Tripo convirtió un tosco boceto a mano de All3DP en una pieza imprimible con medidas exactas.",
-          "mini_headline": "Polipop: del boceto a la pieza imprimible",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "Captura: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Presentado como un \"agente de AI que convierte cualquier idea en una impresión 3D\", Polipop, de Tripo, genera archivos 3MFs aptos para impresora, diseñados teniendo en cuenta las limitaciones de la máquina. Primero se elige la marca, el modelo y la configuración de la impresora 3D, y luego se escribe el prompt con texto, imágenes, PDFs o modelos 3D existentes."
-              },
-              {
-                "t": "p",
-                "x": "All3DP le dio un boceto de cuaderno y un prompt de texto a medio detallar para una pieza que debía encajar en un mueble estándar de IKEA: dos clavijas de un tamaño y una separación concretos, y dos pasantes perpendiculares para espigas."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "Un prompt que equivalía a un boceto en una servilleta y una descripción (Captura: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "Polipop generó un archivo imprimible para la Bambu Lab H3C, supuso que el soporte tendría que aguantar peso y aumentó el relleno y el número de paredes. \"Me dio prácticamente lo mismo que habría hecho en un programa CAD\", aunque con redondeos que nadie pidió."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "Todas las características especificadas coinciden con el boceto (Fuente: All3DP)"
-              },
-              {
-                "t": "p",
-                "x": "Tripo afirma que el agente combina sus modelos generativos orgánicos con operaciones CAD; la comprobación de imprimibilidad pasa el modelo por un software de laminado y revisa el G-code en busca de problemas."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "El modelo, con las dimensiones adecuadas (Captura: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "La primera generación costó 19 créditos; los usuarios nuevos reciben 200. Los planes de pago empiezan en $9.99/mes, y vender impresiones requiere el plan Pro de $32.99/mes."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Tripo Polipop,\n스케치를 출력용 부품으로",
-          "body": "Polipop이 All3DP의 손 스케치를 치수가 정확한 출력용 부품으로 바꿨다.",
-          "mini_headline": "Polipop: 스케치에서 출력 부품까지",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "스크린샷: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "“어떤 아이디어든 3D 프린트로 바꿔주는 AI 에이전트”를 표방하는 Tripo의 Polipop은 프린터의 제약을 고려해 설계한 프린터 친화적 3MFs 파일을 내놓는다. 먼저 3D 프린터 브랜드와 모델, 구성을 고른 뒤 텍스트, 이미지, PDFs, 기존 3D 모델로 프롬프트를 입력한다."
-              },
-              {
-                "t": "p",
-                "x": "All3DP는 표준 IKEA 가구에 맞물릴 부품을 위해 노트 스케치와 절반쯤 구체적인 텍스트 프롬프트를 넣었다. 특정 크기와 간격을 지닌 페그 두 개, 그리고 다월이 지나갈 수직 통로 두 개가 조건이었다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "냅킨 스케치와 설명 수준의 프롬프트 (스크린샷: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "Polipop은 Bambu Lab H3C용 출력 가능 파일을 만들었고, 브래킷이 하중을 받을 것으로 보고 인필과 벽 수를 늘렸다. “CAD 프로그램으로 내가 만들었을 결과물과 거의 똑같은 걸 내놨다.” 다만 아무도 요청하지 않은 필렛이 붙어 있었다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "명시한 기능이 모두 스케치와 정확히 일치한다 (출처: All3DP)"
-              },
-              {
-                "t": "p",
-                "x": "Tripo에 따르면 이 에이전트는 자사의 유기적 생성 모델과 CAD 연산을 결합한다. 출력 가능성 검사는 모델을 슬라이싱 소프트웨어에 돌린 뒤 G-code에 문제가 없는지 살핀다."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "적절한 치수가 적용된 모델 (스크린샷: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "첫 생성에는 19 크레딧이 들었고, 신규 사용자는 200 크레딧을 받는다. 유료 요금제는 월 $9.99부터이며, 출력물을 판매하려면 월 $32.99의 Pro 요금제가 필요하다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Tripo Polipop、\nスケッチを印刷用パーツに",
-          "body": "TripoのPolipopがAll3DPの手描きスケッチを寸法の正確な印刷用パーツにした。",
-          "mini_headline": "Polipop：スケッチから造形可能な部品へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "スクリーンショット: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "「あらゆるアイデアを3Dプリントに変えるAIエージェント」をうたうTripoのPolipopは、プリンターの制約を考慮して設計された、プリンター向けの3MFsを出力する。まず3Dプリンターのブランド、機種、構成を選び、テキストや画像、PDFs、既存の3Dモデルでプロンプトを入力する。"
-              },
-              {
-                "t": "p",
-                "x": "All3DPは、標準的なIKEA家具に取り付ける部品として、ノートに描いたスケッチと半分ほど具体的なテキストプロンプトを与えた。特定のサイズと間隔を持つ二本のペグと、ダボを通す直交した二つの貫通穴である。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "ナプキンに描いたようなスケッチと説明程度のプロンプト（スクリーンショット: Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "PolipopはBambu Lab H3C向けの印刷可能なファイルを生成し、ブラケットに荷重がかかると想定してインフィルと壁の数を増やした。「CADプログラムで自分が作ったであろうものと、ほぼそのままのものが出てきた」という。ただし、誰も頼んでいないフィレットが付いていた。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "指定した特徴はすべてスケッチ通りに正確だ（出典: All3DP）"
-              },
-              {
-                "t": "p",
-                "x": "Tripoによると、このエージェントは同社の有機的な生成モデルとCAD操作を組み合わせている。造形可能性のチェックでは、モデルをスライスソフトにかけ、G-codeに問題がないかを調べる。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "適切に寸法が付けられたモデル（スクリーンショット: Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "最初の生成には19クレジットかかり、新規ユーザーには200クレジットが付与される。有料プランは月額$9.99からで、プリント品を販売するには月額$32.99のProプランが必要だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tripo Polipop\n把草图变成可打印零件",
-          "body": "Tripo的Polipop智能体把All3DP的粗略手绘草图变成尺寸精确、可打印的零件。",
-          "mini_headline": "Polipop：从草图到可打印零件",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "截图：Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Tripo的Polipop被描述为“能把任何想法变成3D打印件的AI智能体”，它输出适合打印机的3MFs文件，设计时就考虑了打印机的限制。用户先选择3D打印机品牌、型号和配置，再用文本、图片、PDFs或现有3D模型输入提示。"
-              },
-              {
-                "t": "p",
-                "x": "All3DP给了它一张笔记本草图和一段半详细的文本提示，要求做一个与标准IKEA家具配合的零件：两根尺寸和间距特定的销钉，以及两个供木榫穿过的垂直通孔。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "相当于一张餐巾纸草图加一段描述的提示（截图：Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "Polipop为Bambu Lab H3C生成了可打印文件，并假定支架需要承重，因而提高了填充率和壁数。“它给出的几乎就是我会在CAD程序里做出的东西”，只是多了没人要求的圆角。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "所有指定特征都与草图一致（来源：All3DP）"
-              },
-              {
-                "t": "p",
-                "x": "Tripo表示，该智能体将其有机生成模型与CAD操作相结合；可打印性检查会让模型经过切片软件处理，并检查G-code是否存在问题。"
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "尺寸标注得当的模型（截图：Polipop）"
-              },
-              {
-                "t": "p",
-                "x": "首次生成消耗19个积分；新用户可获得200个积分。付费方案起价为每月$9.99，若要出售打印件，则需每月$32.99的Pro方案。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Polipop, de Tripo, convierte\nbocetos en piezas imprimibles",
-          "body": "El agente Polipop de Tripo convirtió un tosco boceto a mano de All3DP en una pieza imprimible con medidas exactas.",
-          "mini_headline": "Polipop: del boceto a la pieza imprimible",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-                "cap": "Captura: Polipop"
-              },
-              {
-                "t": "p",
-                "x": "Presentado como un \"agente de AI que convierte cualquier idea en una impresión 3D\", Polipop, de Tripo, genera archivos 3MFs aptos para impresora, diseñados teniendo en cuenta las limitaciones de la máquina. Primero se elige la marca, el modelo y la configuración de la impresora 3D, y luego se escribe el prompt con texto, imágenes, PDFs o modelos 3D existentes."
-              },
-              {
-                "t": "p",
-                "x": "All3DP le dio un boceto de cuaderno y un prompt de texto a medio detallar para una pieza que debía encajar en un mueble estándar de IKEA: dos clavijas de un tamaño y una separación concretos, y dos pasantes perpendiculares para espigas."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151656/polipop-prompt-scaled.jpg",
-                "cap": "Un prompt que equivalía a un boceto en una servilleta y una descripción (Captura: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "Polipop generó un archivo imprimible para la Bambu Lab H3C, supuso que el soporte tendría que aguantar peso y aumentó el relleno y el número de paredes. \"Me dio prácticamente lo mismo que habría hecho en un programa CAD\", aunque con redondeos que nadie pidió."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/11114238/polipop-printed.jpg",
-                "cap": "Todas las características especificadas coinciden con el boceto (Fuente: All3DP)"
-              },
-              {
-                "t": "p",
-                "x": "Tripo afirma que el agente combina sus modelos generativos orgánicos con operaciones CAD; la comprobación de imprimibilidad pasa el modelo por un software de laminado y revisa el G-code en busca de problemas."
-              },
-              {
-                "t": "img",
-                "src": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151651/polipop-output-results-scaled.jpg",
-                "cap": "El modelo, con las dimensiones adecuadas (Captura: Polipop)"
-              },
-              {
-                "t": "p",
-                "x": "La primera generación costó 19 créditos; los usuarios nuevos reciben 200. Los planes de pago empiezan en $9.99/mes, y vender impresiones requiere el plan Pro de $32.99/mes."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "siemens-designcenter-mcp-agents",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Designcenter에\nAI 에이전트·MCP 연결",
-      "body": "Siemens Designcenter에 AI 에이전트와 MCP 연결이 추가된다.",
-      "mini_headline": "Designcenter에 AI 에이전트",
-      "tool": "Text-to-CAD",
-      "source": "Engineering.com",
-      "url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/",
+      "source": "Architosh",
+      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-            "cap": "Designcenter MCP Server는 지원되는 LLMs를 Designcenter에 연결하면서도, 조직이 설계·엔지니어링 워크플로에 AI를 들이고 통합하는 방식을 더 잘 통제하게 해준다"
+            "t": "p",
+            "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 밝히지 않았다. Chaos는 올가을에도 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals를 인수한 바 있다."
           },
           {
             "t": "p",
-            "x": "Siemens가 Designcenter 소프트웨어 포트폴리오 업데이트를 발표했다. 제품 개발 워크플로에 엔지니어링 중심의 Industrial AI를 더하는 내용이다. 개방형 API 기반(API-based) Model Context Protocol(MCP) 아키텍처와 분야별 AI 에이전트, Copilot 기능, 자동화 도구가 들어간다. Designcenter는 Siemens 엔지니어링 소프트웨어 포트폴리오의 새 이름으로, 예전에 NX 소프트웨어에 묶여 있던 기능을 한데 모은다."
-          },
-          {
-            "t": "p",
-            "x": "지원되는 AI 애플리케이션과 에이전트는 Designcenter MCP 서버로 연결된다. 여기에 Teamcenter가 관리하는 엔지니어링 데이터가 결합되면서 AI는 엔지니어링 맥락에 접근하고, 조직은 AI 도입 방식을 통제할 수 있다. 분야별 에이전트와 Copilot 기능은 엔지니어가 낯선 설계를 파악하고, 엔지니어링 지식을 자연어로 검색하고, 검증 점검을 돌리고, 문서화를 자동화하도록 돕는다."
+            "x": "지금의 Finch는 고객 브리프와 설계사무소가 쌓아 온 도면·표준을 받아 건축 설계안을 만든다. 이렇게 나온 안은 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 대조된다."
           },
           {
             "t": "img",
-            "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-            "cap": "Digital Thread Explorer는 설계, 시뮬레이션, 제조, 품질 전반에 걸친 엔지니어링 정보의 관계를 보여준다"
+            "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
           },
           {
             "t": "p",
-            "x": "브라우저 기반 엔지니어링 접근도 넓어진다. Designcenter Visualizer는 CAD 데이터로 만든 실사 수준의 시각화를 더 많은 이해관계자에게 제공한다. Designcenter Solid Edge에는 Design Copilot과 Agentic Mode(Early Access Program)가 추가돼 파일 내보내기, 속성 확인, 도면 작성 같은 작업을 맡는다."
+            "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Chaos는 Enscape를 중심으로 검토·시각화·납품 도구를 갖춰 왔고, Finch는 그 앞에 첫 단계인 건물의 형태 잡기를 더한다."
           },
           {
             "t": "img",
-            "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-            "cap": "Designcenter Visualizer는 정확한 CAD 데이터에서 뽑은 실사 수준의 시각화를 더 많은 이해관계자가 쓸 수 있게 한다."
+            "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+            "cap": "타워 프로젝트의 세대 구성을 3D 모델로 보여주는 Finch 화면."
+          },
+          {
+            "t": "p",
+            "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Siemens adds AI agents and\nMCP links to Designcenter",
-          "body": "Siemens' Designcenter update adds MCP connectivity, domain-scoped AI agents and browser-based engineering access.",
-          "mini_headline": "Designcenter gets AI agents",
+          "headline": "Chaos buys Finch to bring\nAI building design to Enscape",
+          "body": "Chaos acquired Finch, whose AI turns client briefs into building design options, and plans to pair it with Enscape.",
+          "mini_headline": "Chaos buys Finch\nfor Enscape",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server enables supported LLMs to connect with Designcenter while providing organizations greater control over how they adopt and integrate AI into their design and engineering workflow"
+                "t": "p",
+                "x": "Chaos has acquired ArchFinch AB, maker of Finch, an AI-powered building design software, for undisclosed terms. Earlier this fall Chaos also acquired Vyssuals, a real-time BIM data-visualization and QA platform."
               },
               {
                 "t": "p",
-                "x": "Siemens has announced updates to its Designcenter software portfolio that add engineering-focused Industrial AI to product development workflows, including an open API-based Model Context Protocol (MCP) architecture, domain-scoped AI agents, Copilot functions and automation tools. Designcenter is the new name for Siemens’ engineering software portfolio, bringing together capabilities previously associated with NX software."
-              },
-              {
-                "t": "p",
-                "x": "Supported AI applications and agents connect through the Designcenter MCP server; combined with engineering data managed in Teamcenter, the system gives AI access to engineering context while giving organizations control over how AI is adopted. Domain-scoped agents and Copilot features help engineers understand unfamiliar designs, search engineering knowledge in natural language, run validation checks and automate documentation."
+                "x": "The current version of Finch turns a client’s brief and a firm’s own plans and standards into building design options, compared in real time against the brief’s room data sheets, unit mix and pro forma targets."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer makes relationships between engineering information visible across design, simulation, manufacturing and quality"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "Browser-based engineering access is expanded, and Designcenter Visualizer brings photorealistic visualization from CAD data to more stakeholders. Designcenter Solid Edge adds Design Copilot and an Agentic Mode (Early Access Program) for tasks such as file export, property inspection and drawing creation."
+                "x": "“With Finch, we extend these possibilities to the earliest stages of architectural design,” said Chaos CEO Iveta Cabajova. Finch adds the first step—shaping the building—to the testing, visualization and delivery tools Chaos has built around Enscape."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer makes photorealistic visualization from accurate CAD data accessible to a wider range of stakeholders."
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "A view of Finch showing a unit-mix 3D model for a tower project."
+              },
+              {
+                "t": "p",
+                "x": "Users work alongside Archie, Finch’s AI agent, which handles precision work such as door placements and compliance checks. Finch works with Rhino, Grasshopper, Revit, Autodesk Forma and Archicad. Chaos and Finch will hold live webinars on 17 December 2026 and 14 January 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Designcenter에\nAI 에이전트·MCP 연결",
-          "body": "Siemens Designcenter에 AI 에이전트와 MCP 연결이 추가된다.",
-          "mini_headline": "Designcenter에 AI 에이전트",
+          "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
+          "body": "Chaos가 AI 설계 도구 Finch를 사들여 Enscape에 붙인다.",
+          "mini_headline": "Chaos, Enscape 위해 Finch 인수",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server는 지원되는 LLMs를 Designcenter에 연결하면서도, 조직이 설계·엔지니어링 워크플로에 AI를 들이고 통합하는 방식을 더 잘 통제하게 해준다"
+                "t": "p",
+                "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 밝히지 않았다. Chaos는 올가을에도 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals를 인수한 바 있다."
               },
               {
                 "t": "p",
-                "x": "Siemens가 Designcenter 소프트웨어 포트폴리오 업데이트를 발표했다. 제품 개발 워크플로에 엔지니어링 중심의 Industrial AI를 더하는 내용이다. 개방형 API 기반(API-based) Model Context Protocol(MCP) 아키텍처와 분야별 AI 에이전트, Copilot 기능, 자동화 도구가 들어간다. Designcenter는 Siemens 엔지니어링 소프트웨어 포트폴리오의 새 이름으로, 예전에 NX 소프트웨어에 묶여 있던 기능을 한데 모은다."
-              },
-              {
-                "t": "p",
-                "x": "지원되는 AI 애플리케이션과 에이전트는 Designcenter MCP 서버로 연결된다. 여기에 Teamcenter가 관리하는 엔지니어링 데이터가 결합되면서 AI는 엔지니어링 맥락에 접근하고, 조직은 AI 도입 방식을 통제할 수 있다. 분야별 에이전트와 Copilot 기능은 엔지니어가 낯선 설계를 파악하고, 엔지니어링 지식을 자연어로 검색하고, 검증 점검을 돌리고, 문서화를 자동화하도록 돕는다."
+                "x": "지금의 Finch는 고객 브리프와 설계사무소가 쌓아 온 도면·표준을 받아 건축 설계안을 만든다. 이렇게 나온 안은 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 대조된다."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer는 설계, 시뮬레이션, 제조, 품질 전반에 걸친 엔지니어링 정보의 관계를 보여준다"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "브라우저 기반 엔지니어링 접근도 넓어진다. Designcenter Visualizer는 CAD 데이터로 만든 실사 수준의 시각화를 더 많은 이해관계자에게 제공한다. Designcenter Solid Edge에는 Design Copilot과 Agentic Mode(Early Access Program)가 추가돼 파일 내보내기, 속성 확인, 도면 작성 같은 작업을 맡는다."
+                "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Chaos는 Enscape를 중심으로 검토·시각화·납품 도구를 갖춰 왔고, Finch는 그 앞에 첫 단계인 건물의 형태 잡기를 더한다."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer는 정확한 CAD 데이터에서 뽑은 실사 수준의 시각화를 더 많은 이해관계자가 쓸 수 있게 한다."
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "타워 프로젝트의 세대 구성을 3D 모델로 보여주는 Finch 화면."
+              },
+              {
+                "t": "p",
+                "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Designcenterに\nAIエージェントとMCP",
-          "body": "SiemensのDesigncenterにMCP連携と領域特化型AIエージェントが加わる。",
-          "mini_headline": "DesigncenterにAIエージェント",
+          "headline": "ChaosがFinch買収\nEnscapeにAI設計",
+          "body": "Chaosは要件を設計案に変えるAIのFinchを買収し、Enscapeと組み合わせる。",
+          "mini_headline": "Chaos、Enscape向けにFinch買収",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Serverにより、対応するLLMsがDesigncenterと接続できるようになり、組織は設計・エンジニアリングのワークフローへのAIの導入と統合の方法をより細かく管理できる"
+                "t": "p",
+                "x": "Chaosは、AI-powered（AI搭載）の建築設計ソフトウェアFinchを手がけるArchFinch ABを買収した。条件は公表していない。Chaosはこの秋、リアルタイムのBIMデータ可視化・QAプラットフォームVyssualsも買収している。"
               },
               {
                 "t": "p",
-                "x": "Siemensは、Designcenterソフトウェアポートフォリオのアップデートを発表した。製品開発ワークフローにエンジニアリング特化のIndustrial AIを加えるもので、オープンなAPI-based（APIベース）のModel Context Protocol（MCP）アーキテクチャ、領域特化型AIエージェント、Copilot機能、自動化ツールが含まれる。DesigncenterはSiemensのエンジニアリングソフトウェアポートフォリオの新名称で、従来NXソフトウェアに関連付けられていた機能をまとめたものだ。"
-              },
-              {
-                "t": "p",
-                "x": "対応するAIアプリケーションやエージェントはDesigncenter MCPサーバーを通じて接続する。Teamcenterで管理されるエンジニアリングデータと組み合わせることで、AIがエンジニアリングの文脈にアクセスできる一方、組織はAIの導入方法を管理できる。領域特化型エージェントとCopilot機能は、エンジニアが不慣れな設計を理解し、自然言語でエンジニアリング知識を検索し、検証チェックを実行し、ドキュメント作成を自動化するのを支援する。"
+                "x": "現行版のFinchは、施主のブリーフと設計事務所独自の図面や基準を建築設計案に変換し、ブリーフの室データシート、住戸構成、事業収支（pro forma）の目標とリアルタイムで照合する。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorerは、設計、シミュレーション、製造、品質にわたるエンジニアリング情報の関係を可視化する"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "ブラウザベースのエンジニアリング環境が拡充され、Designcenter VisualizerはCADデータからのフォトリアルな可視化をより多くの関係者に届ける。Designcenter Solid Edgeには、Design CopilotとAgentic Mode（Early Access Program）が加わり、ファイルのエクスポート、プロパティの確認、図面作成などの作業をこなす。"
+                "x": "「Finchによって、こうした可能性を建築設計の最も初期の段階にまで広げる」とChaosのCEO、Iveta Cabajovaは述べた。Finchは、ChaosがEnscapeを軸に築いてきた検証・可視化・納品のツール群に、建物の形を決めるという最初の段階を加える。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizerは、正確なCADデータに基づくフォトリアルな可視化を、より幅広い関係者が利用できるようにする。"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "タワープロジェクトの住戸構成3Dモデルを表示したFinchの画面。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Designcenter新增\nAI智能体与MCP连接",
-          "body": "Siemens Designcenter加入MCP连接、领域AI智能体和浏览器端工程访问。",
-          "mini_headline": "Designcenter引入AI智能体",
+          "headline": "Chaos收购Finch\n为Enscape引入AI设计",
+          "body": "Chaos收购了能将客户需求转为设计方案的AI工具Finch，并计划与Enscape结合。",
+          "mini_headline": "Chaos为Enscape收购Finch",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server让受支持的LLMs能够连接Designcenter，同时让企业更好地掌控如何在设计与工程工作流中采用和集成AI"
+                "t": "p",
+                "x": "Chaos已收购AI-powered（AI驱动）建筑设计软件Finch的开发商ArchFinch AB，交易条款未披露。今年秋天早些时候，Chaos还收购了实时BIM数据可视化与QA平台Vyssuals。"
               },
               {
                 "t": "p",
-                "x": "Siemens宣布更新其Designcenter软件组合，为产品开发工作流加入面向工程的Industrial AI，包括基于开放API（API-based）的Model Context Protocol（MCP）架构、限定领域的AI智能体、Copilot功能和自动化工具。Designcenter是Siemens工程软件组合的新名称，整合了此前与NX软件相关的功能。"
-              },
-              {
-                "t": "p",
-                "x": "受支持的AI应用和智能体通过Designcenter MCP服务器接入；结合Teamcenter中管理的工程数据，该系统让AI能够获取工程上下文，同时让企业掌控AI的采用方式。限定领域的智能体和Copilot功能帮助工程师理解不熟悉的设计、用自然语言检索工程知识、运行验证检查并自动生成文档。"
+                "x": "当前版本的Finch可将客户的设计任务书以及事务所自身的图纸和标准转化为建筑设计方案，并实时对照任务书中的房间数据表、户型配比和财务测算（pro forma）目标进行比较。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer让设计、仿真、制造和质量各环节的工程信息关系一目了然"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "基于浏览器的工程访问得到扩展，Designcenter Visualizer将基于CAD数据的照片级可视化带给更多相关方。Designcenter Solid Edge新增Design Copilot和Agentic Mode（Early Access Program），可执行文件导出、属性检查和图纸创建等任务。"
+                "x": "“借助Finch，我们将这些可能性延伸到建筑设计的最早阶段。”Chaos首席执行官（CEO）Iveta Cabajova表示。Chaos围绕Enscape打造了测试、可视化和交付工具，Finch为其补上了第一步——塑造建筑形体。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer让更多相关方能够使用基于精确CAD数据的照片级可视化。"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "Finch界面，展示某塔楼项目的户型配比3D模型。"
+              },
+              {
+                "t": "p",
+                "x": "用户与Finch的AI智能体Archie协同工作，Archie负责门的布置和合规检查等精细工作。Finch可与Rhino、Grasshopper、Revit、Autodesk Forma和Archicad配合使用。Chaos与Finch将于2026年12月17日和2027年1月14日举办线上直播研讨会。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Siemens suma agentes de AI\ny enlaces MCP a Designcenter",
-          "body": "Siemens actualiza Designcenter con conexión MCP, agentes de AI por dominio y acceso de ingeniería desde el navegador.",
-          "mini_headline": "Designcenter incorpora agentes de AI",
+          "headline": "Chaos compra Finch para llevar\ndiseño con IA a Enscape",
+          "body": "Chaos adquirió Finch, cuya IA convierte encargos en opciones de diseño de edificios, y planea unirla a Enscape.",
+          "mini_headline": "Chaos compra Finch para Enscape",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server permite que los LLMs compatibles se conecten con Designcenter y da a las organizaciones más control sobre cómo adoptan e integran la AI en sus flujos de diseño e ingeniería"
+                "t": "p",
+                "x": "Chaos ha adquirido ArchFinch AB, creadora de Finch, un software de diseño arquitectónico AI-powered (impulsado por IA), en condiciones no reveladas. A principios de este otoño, Chaos también adquirió Vyssuals, una plataforma de visualización de datos BIM y QA en tiempo real."
               },
               {
                 "t": "p",
-                "x": "Siemens anunció actualizaciones de su cartera de software Designcenter que incorporan Industrial AI centrada en la ingeniería a los flujos de desarrollo de productos, entre ellas una arquitectura Model Context Protocol (MCP) abierta y API-based (basada en API), agentes de AI acotados por dominio, funciones de Copilot y herramientas de automatización. Designcenter es el nuevo nombre de la cartera de software de ingeniería de Siemens y reúne capacidades antes asociadas al software NX."
-              },
-              {
-                "t": "p",
-                "x": "Las aplicaciones y agentes de AI compatibles se conectan a través del servidor Designcenter MCP; combinado con los datos de ingeniería gestionados en Teamcenter, el sistema da a la AI acceso al contexto de ingeniería y a las organizaciones control sobre cómo se adopta la AI. Los agentes acotados por dominio y las funciones de Copilot ayudan a los ingenieros a entender diseños desconocidos, buscar conocimiento de ingeniería en lenguaje natural, ejecutar comprobaciones de validación y automatizar la documentación."
+                "x": "La versión actual de Finch convierte el programa del cliente y los planos y estándares propios del estudio en opciones de diseño de edificios, que se comparan en tiempo real con las fichas de datos de espacios, la combinación de unidades y los objetivos pro forma del programa."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer hace visibles las relaciones entre la información de ingeniería en diseño, simulación, fabricación y calidad"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "Se amplía el acceso a la ingeniería desde el navegador, y Designcenter Visualizer lleva la visualización fotorrealista a partir de datos CAD a más partes interesadas. Designcenter Solid Edge añade Design Copilot y un Agentic Mode (Early Access Program) para tareas como exportar archivos, inspeccionar propiedades y crear planos."
+                "x": "“Con Finch, extendemos estas posibilidades a las primeras etapas del diseño arquitectónico”, dijo la CEO de Chaos, Iveta Cabajova. Finch añade el primer paso —dar forma al edificio— a las herramientas de prueba, visualización y entrega que Chaos ha construido en torno a Enscape."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer pone la visualización fotorrealista a partir de datos CAD precisos al alcance de un público más amplio de partes interesadas."
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "Una vista de Finch con un modelo 3D de combinación de unidades para un proyecto de torre."
+              },
+              {
+                "t": "p",
+                "x": "Los usuarios trabajan junto a Archie, el agente de IA de Finch, que se encarga de tareas de precisión como la colocación de puertas y las comprobaciones de cumplimiento normativo. Finch funciona con Rhino, Grasshopper, Revit, Autodesk Forma y Archicad. Chaos y Finch celebrarán seminarios web en directo el 17 de diciembre de 2026 y el 14 de enero de 2027."
               }
             ]
           }
@@ -1341,149 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Designcenter에\nAI 에이전트·MCP 연결",
-          "body": "Siemens Designcenter에 MCP 연결과 AI 에이전트가 들어간다.",
-          "mini_headline": "Designcenter에 AI 에이전트",
+          "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
+          "body": "Chaos가 AI 설계 도구 Finch를 인수해 Enscape와 결합한다.",
+          "mini_headline": "Chaos, Enscape 위해 Finch 인수",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server는 지원되는 LLMs가 Designcenter와 연결되도록 하면서, 조직이 설계·엔지니어링 워크플로에 AI를 도입하고 통합하는 방식을 더 잘 통제할 수 있게 한다"
+                "t": "p",
+                "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 공개하지 않았다. Chaos는 올가을 앞서 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals도 인수했다."
               },
               {
                 "t": "p",
-                "x": "Siemens가 Designcenter 소프트웨어 포트폴리오 업데이트를 발표했다. 제품 개발 워크플로에 엔지니어링 중심의 Industrial AI를 더하는 내용으로, 개방형 API 기반(API-based) Model Context Protocol(MCP) 아키텍처, 분야별 AI 에이전트, Copilot 기능, 자동화 도구가 포함된다. Designcenter는 Siemens 엔지니어링 소프트웨어 포트폴리오의 새 이름으로, 이전에 NX 소프트웨어와 연관됐던 기능을 한데 모은다."
-              },
-              {
-                "t": "p",
-                "x": "지원되는 AI 애플리케이션과 에이전트는 Designcenter MCP 서버를 통해 연결된다. Teamcenter에서 관리하는 엔지니어링 데이터와 결합해, AI가 엔지니어링 맥락에 접근하는 동시에 조직은 AI 도입 방식을 통제할 수 있다. 분야별 에이전트와 Copilot 기능은 엔지니어가 낯선 설계를 이해하고, 자연어로 엔지니어링 지식을 검색하고, 검증 점검을 실행하고, 문서화를 자동화하도록 돕는다."
+                "x": "현재 버전의 Finch는 고객의 브리프와 설계사무소 자체의 도면·표준을 건축 설계안으로 바꾸고, 이를 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 비교한다."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer는 설계, 시뮬레이션, 제조, 품질 전반에 걸친 엔지니어링 정보 간의 관계를 보여준다"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "브라우저 기반 엔지니어링 접근이 확대되고, Designcenter Visualizer는 CAD 데이터에서 만든 실사 수준의 시각화를 더 많은 이해관계자에게 제공한다. Designcenter Solid Edge에는 Design Copilot과 Agentic Mode(Early Access Program)가 추가돼 파일 내보내기, 속성 확인, 도면 작성 같은 작업을 맡는다."
+                "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Finch는 Chaos가 Enscape를 중심으로 구축한 검토·시각화·납품 도구에 첫 단계, 곧 건물의 형태를 잡는 일을 더한다."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer는 정확한 CAD 데이터에서 나온 실사 수준의 시각화를 더 폭넓은 이해관계자가 활용할 수 있게 한다."
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "타워 프로젝트의 세대 구성 3D 모델을 보여주는 Finch 화면."
+              },
+              {
+                "t": "p",
+                "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 작업하며, Archie는 문 배치나 규정 준수 검토 같은 정밀 작업을 맡는다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Designcenterに\nAIエージェントとMCP",
-          "body": "SiemensのDesigncenterにMCP連携と領域特化型AIエージェントが加わる。",
-          "mini_headline": "DesigncenterにAIエージェント",
+          "headline": "ChaosがFinch買収\nEnscapeにAI設計",
+          "body": "Chaosは要件を設計案に変えるAIのFinchを買収し、Enscapeと組み合わせる。",
+          "mini_headline": "Chaos、Enscape向けにFinch買収",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Serverにより、対応するLLMsがDesigncenterと接続できるようになり、組織は設計・エンジニアリングのワークフローへのAIの導入と統合の方法をより細かく管理できる"
+                "t": "p",
+                "x": "Chaosは、AI-powered（AI搭載）の建築設計ソフトウェアFinchを手がけるArchFinch ABを買収した。条件は公表していない。Chaosはこの秋、リアルタイムのBIMデータ可視化・QAプラットフォームVyssualsも買収している。"
               },
               {
                 "t": "p",
-                "x": "Siemensは、Designcenterソフトウェアポートフォリオのアップデートを発表した。製品開発ワークフローにエンジニアリング特化のIndustrial AIを加えるもので、オープンなAPI-based（APIベース）のModel Context Protocol（MCP）アーキテクチャ、領域特化型AIエージェント、Copilot機能、自動化ツールが含まれる。DesigncenterはSiemensのエンジニアリングソフトウェアポートフォリオの新名称で、従来NXソフトウェアに関連付けられていた機能をまとめたものだ。"
-              },
-              {
-                "t": "p",
-                "x": "対応するAIアプリケーションやエージェントはDesigncenter MCPサーバーを通じて接続する。Teamcenterで管理されるエンジニアリングデータと組み合わせることで、AIがエンジニアリングの文脈にアクセスできる一方、組織はAIの導入方法を管理できる。領域特化型エージェントとCopilot機能は、エンジニアが不慣れな設計を理解し、自然言語でエンジニアリング知識を検索し、検証チェックを実行し、ドキュメント作成を自動化するのを支援する。"
+                "x": "現行版のFinchは、施主のブリーフと設計事務所独自の図面や基準を建築設計案に変換し、ブリーフの室データシート、住戸構成、事業収支（pro forma）の目標とリアルタイムで照合する。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorerは、設計、シミュレーション、製造、品質にわたるエンジニアリング情報の関係を可視化する"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "ブラウザベースのエンジニアリング環境が拡充され、Designcenter VisualizerはCADデータからのフォトリアルな可視化をより多くの関係者に届ける。Designcenter Solid Edgeには、Design CopilotとAgentic Mode（Early Access Program）が加わり、ファイルのエクスポート、プロパティの確認、図面作成などの作業をこなす。"
+                "x": "「Finchによって、こうした可能性を建築設計の最も初期の段階にまで広げる」とChaosのCEO、Iveta Cabajovaは述べた。Finchは、ChaosがEnscapeを軸に築いてきた検証・可視化・納品のツール群に、建物の形を決めるという最初の段階を加える。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizerは、正確なCADデータに基づくフォトリアルな可視化を、より幅広い関係者が利用できるようにする。"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "タワープロジェクトの住戸構成3Dモデルを表示したFinchの画面。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Designcenter新增\nAI智能体与MCP连接",
-          "body": "Siemens Designcenter加入MCP连接、领域AI智能体和浏览器端工程访问。",
-          "mini_headline": "Designcenter引入AI智能体",
+          "headline": "Chaos收购Finch\n为Enscape引入AI设计",
+          "body": "Chaos收购了能将客户需求转为设计方案的AI工具Finch，并计划与Enscape结合。",
+          "mini_headline": "Chaos为Enscape收购Finch",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server让受支持的LLMs能够连接Designcenter，同时让企业更好地掌控如何在设计与工程工作流中采用和集成AI"
+                "t": "p",
+                "x": "Chaos已收购AI-powered（AI驱动）建筑设计软件Finch的开发商ArchFinch AB，交易条款未披露。今年秋天早些时候，Chaos还收购了实时BIM数据可视化与QA平台Vyssuals。"
               },
               {
                 "t": "p",
-                "x": "Siemens宣布更新其Designcenter软件组合，为产品开发工作流加入面向工程的Industrial AI，包括基于开放API（API-based）的Model Context Protocol（MCP）架构、限定领域的AI智能体、Copilot功能和自动化工具。Designcenter是Siemens工程软件组合的新名称，整合了此前与NX软件相关的功能。"
-              },
-              {
-                "t": "p",
-                "x": "受支持的AI应用和智能体通过Designcenter MCP服务器接入；结合Teamcenter中管理的工程数据，该系统让AI能够获取工程上下文，同时让企业掌控AI的采用方式。限定领域的智能体和Copilot功能帮助工程师理解不熟悉的设计、用自然语言检索工程知识、运行验证检查并自动生成文档。"
+                "x": "当前版本的Finch可将客户的设计任务书以及事务所自身的图纸和标准转化为建筑设计方案，并实时对照任务书中的房间数据表、户型配比和财务测算（pro forma）目标进行比较。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer让设计、仿真、制造和质量各环节的工程信息关系一目了然"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "基于浏览器的工程访问得到扩展，Designcenter Visualizer将基于CAD数据的照片级可视化带给更多相关方。Designcenter Solid Edge新增Design Copilot和Agentic Mode（Early Access Program），可执行文件导出、属性检查和图纸创建等任务。"
+                "x": "“借助Finch，我们将这些可能性延伸到建筑设计的最早阶段。”Chaos首席执行官（CEO）Iveta Cabajova表示。Chaos围绕Enscape打造了测试、可视化和交付工具，Finch为其补上了第一步——塑造建筑形体。"
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer让更多相关方能够使用基于精确CAD数据的照片级可视化。"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "Finch界面，展示某塔楼项目的户型配比3D模型。"
+              },
+              {
+                "t": "p",
+                "x": "用户与Finch的AI智能体Archie协同工作，Archie负责门的布置和合规检查等精细工作。Finch可与Rhino、Grasshopper、Revit、Autodesk Forma和Archicad配合使用。Chaos与Finch将于2026年12月17日和2027年1月14日举办线上直播研讨会。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Siemens suma agentes de AI\ny enlaces MCP a Designcenter",
-          "body": "Siemens actualiza Designcenter con conexión MCP, agentes de AI por dominio y acceso de ingeniería desde el navegador.",
-          "mini_headline": "Designcenter incorpora agentes de AI",
+          "headline": "Chaos compra Finch para llevar\ndiseño con IA a Enscape",
+          "body": "Chaos adquirió Finch, cuya IA convierte encargos en opciones de diseño de edificios, y planea unirla a Enscape.",
+          "mini_headline": "Chaos compra Finch para Enscape",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-MCP-Server.avif",
-                "cap": "Designcenter MCP Server permite que los LLMs compatibles se conecten con Designcenter y da a las organizaciones más control sobre cómo adoptan e integran la AI en sus flujos de diseño e ingeniería"
+                "t": "p",
+                "x": "Chaos ha adquirido ArchFinch AB, creadora de Finch, un software de diseño arquitectónico AI-powered (impulsado por IA), en condiciones no reveladas. A principios de este otoño, Chaos también adquirió Vyssuals, una plataforma de visualización de datos BIM y QA en tiempo real."
               },
               {
                 "t": "p",
-                "x": "Siemens anunció actualizaciones de su cartera de software Designcenter que incorporan Industrial AI centrada en la ingeniería a los flujos de desarrollo de productos, entre ellas una arquitectura Model Context Protocol (MCP) abierta y API-based (basada en API), agentes de AI acotados por dominio, funciones de Copilot y herramientas de automatización. Designcenter es el nuevo nombre de la cartera de software de ingeniería de Siemens y reúne capacidades antes asociadas al software NX."
-              },
-              {
-                "t": "p",
-                "x": "Las aplicaciones y agentes de AI compatibles se conectan a través del servidor Designcenter MCP; combinado con los datos de ingeniería gestionados en Teamcenter, el sistema da a la AI acceso al contexto de ingeniería y a las organizaciones control sobre cómo se adopta la AI. Los agentes acotados por dominio y las funciones de Copilot ayudan a los ingenieros a entender diseños desconocidos, buscar conocimiento de ingeniería en lenguaje natural, ejecutar comprobaciones de validación y automatizar la documentación."
+                "x": "La versión actual de Finch convierte el programa del cliente y los planos y estándares propios del estudio en opciones de diseño de edificios, que se comparan en tiempo real con las fichas de datos de espacios, la combinación de unidades y los objetivos pro forma del programa."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Digital-Thread-Explorer.avif",
-                "cap": "Digital Thread Explorer hace visibles las relaciones entre la información de ingeniería en diseño, simulación, fabricación y calidad"
+                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
               },
               {
                 "t": "p",
-                "x": "Se amplía el acceso a la ingeniería desde el navegador, y Designcenter Visualizer lleva la visualización fotorrealista a partir de datos CAD a más partes interesadas. Designcenter Solid Edge añade Design Copilot y un Agentic Mode (Early Access Program) para tareas como exportar archivos, inspeccionar propiedades y crear planos."
+                "x": "“Con Finch, extendemos estas posibilidades a las primeras etapas del diseño arquitectónico”, dijo la CEO de Chaos, Iveta Cabajova. Finch añade el primer paso —dar forma al edificio— a las herramientas de prueba, visualización y entrega que Chaos ha construido en torno a Enscape."
               },
               {
                 "t": "img",
-                "src": "https://www.engineering.com/wp-content/uploads/2026/12/Designcenter-Visualizer.avif",
-                "cap": "Designcenter Visualizer pone la visualización fotorrealista a partir de datos CAD precisos al alcance de un público más amplio de partes interesadas."
+                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+                "cap": "Una vista de Finch con un modelo 3D de combinación de unidades para un proyecto de torre."
+              },
+              {
+                "t": "p",
+                "x": "Los usuarios trabajan junto a Archie, el agente de IA de Finch, que se encarga de tareas de precisión como la colocación de puertas y las comprobaciones de cumplimiento normativo. Finch funciona con Rhino, Grasshopper, Revit, Autodesk Forma y Archicad. Chaos y Finch celebrarán seminarios web en directo el 17 de diciembre de 2026 y el 14 de enero de 2027."
               }
             ]
           }
@@ -1491,165 +365,573 @@
       }
     },
     {
-      "id": "jyp-agent-experience-designer",
-      "source_lang": "ko",
+      "id": "sitepeel-designmd-mcp",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "JYP 블루개러지가 뽑는\n에이전트 경험 디자이너",
-      "body": "JYP 자회사 블루개러지가 AI 에이전트의 행동과 관계를 설계할 디자이너를 뽑는다.",
-      "mini_headline": "에이전트 경험 디자이너",
-      "tool": "AI Workflow",
-      "source": "디지털 인사이트",
-      "url": "https://ditoday.com/%ec%83%88-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%a7%81%ea%b5%b0-%ec%83%9d%ea%b8%b0%eb%82%98-jyp-%ec%9e%90%ed%9a%8c%ec%82%ac-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b2%bd%ed%97%98-%eb%94%94/",
-      "accent": "#3b6bff",
-      "motif": "frame",
+      "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
+      "body": "Sitepeel은 페이지를 재서 DESIGN.md를 만들고 MCP 서버도 연다.",
+      "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
+      "tool": "Design Tokens",
+      "source": "DEV Community",
+      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+            "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
           },
           {
             "t": "p",
-            "x": "해외에서 AI 에이전트의 행동과 관계 경험을 설계하는 인력을 별도 직무로 채용하는 움직임이 이어지는 가운데, JYP엔터테인먼트의 기술 자회사 블루개러지가 지난 8일 ‘AI Artist / Agent Experience Designer’ 채용을 시작했다. 원티드 공고에 따르면 이 직무는 AI 아티스트의 행동 원리와 상호작용 방식을 설계한다. 기존 UI·UX 디자이너가 화면과 사용자 흐름을 다뤘다면, 이 직무는 화면 너머에서 말하고 기억하며 반응하는 AI의 작동 방식을 디자인한다."
+            "x": "DESIGN.md는 Google이 Stitch와 함께 내놓은 형식으로, 디자인 시스템을 Markdown 파일에 적어 둔다. 이 파일이 있으면 AI 코딩 에이전트는 막연한 느낌(vibe) 대신 명세를 따라 화면을 만든다. 2026년 12월 13일 Product Hunt에 오른 Sitepeel은 실제 웹사이트를 측정해 이 파일을 뽑아 준다."
           },
           {
             "t": "p",
-            "x": "주요 업무는 AI 아티스트의 페르소나와 상황별 판단, 자율적 행동 방식 설계이며, 기억과 감정, 사용자와의 관계, 상황적 맥락을 반영한 정보 구조와 인터랙션 로직도 구축한다. 무엇을 기억하고 잊을지, 관계가 깊어지면서 행동이 어떻게 달라질지, AI가 먼저 말을 걸거나 대화를 끝내는 기준은 무엇인지를 하나의 시스템으로 구체화해야 한다. LLM API와 프롬프트 엔지니어링을 활용한 프로토타이핑과 경험 검증, 평가 기준 수립도 포함된다."
+            "x": "sitepeel.dev 무료 생성기에 링크를 붙여 넣으면 실제 렌더링된 값을 잰다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태까지 본다. 결과로 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md가 나온다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 올라 있다."
           },
           {
             "t": "p",
-            "x": "세일즈포스는 2025년 ‘에이전트 경험 디자인’을 새 전문 분야로 제시했고, 마이크로소프트도 2026년 에이전트 디자인 가이드라인을 공개했다. 인공지능디자인협회는 이를 국내 최초로 에이전트 경험 디자이너를 명시한 채용 사례이자 ‘AX 디자이너의 시대를 알리는 신호탄’이라고 평가했다."
+            "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지까지 포함해 어느 페이지에서나 도구 15개를 한 도크에 모아 보여 준다. 무료 MCP 서버도 있어서 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 바로 가져온다."
+          },
+          {
+            "t": "p",
+            "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독자적으로 잰 결과일 뿐 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입용이지, 다른 브랜드를 베낀 제품을 내놓는 용도는 아니라는 설명이다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "JYP 블루개러지가 뽑는\n에이전트 경험 디자이너",
-          "body": "JYP 자회사 블루개러지가 AI 에이전트의 행동과 관계를 설계할 디자이너를 뽑는다.",
-          "mini_headline": "에이전트 경험 디자이너",
+        "en": {
+          "headline": "Sitepeel turns any website\ninto a DESIGN.md for agents",
+          "body": "Sitepeel measures a live page's tokens into a free DESIGN.md, with an MCP server so coding agents follow it.",
+          "mini_headline": "Sitepeel makes\nDESIGN.md files",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
               },
               {
                 "t": "p",
-                "x": "해외에서 AI 에이전트의 행동과 관계 경험을 설계하는 인력을 별도 직무로 채용하는 움직임이 이어지는 가운데, JYP엔터테인먼트의 기술 자회사 블루개러지가 지난 8일 ‘AI Artist / Agent Experience Designer’ 채용을 시작했다. 원티드 공고에 따르면 이 직무는 AI 아티스트의 행동 원리와 상호작용 방식을 설계한다. 기존 UI·UX 디자이너가 화면과 사용자 흐름을 다뤘다면, 이 직무는 화면 너머에서 말하고 기억하며 반응하는 AI의 작동 방식을 디자인한다."
+                "x": "DESIGN.md is a Markdown file that describes a design system in a format Google published with Stitch, so an AI coding agent builds to a spec instead of a vibe. Sitepeel, which surfaced on Product Hunt on December 13, 2026, generates that file by measuring a real website."
               },
               {
                 "t": "p",
-                "x": "주요 업무는 AI 아티스트의 페르소나와 상황별 판단, 자율적 행동 방식 설계이며, 기억과 감정, 사용자와의 관계, 상황적 맥락을 반영한 정보 구조와 인터랙션 로직도 구축한다. 무엇을 기억하고 잊을지, 관계가 깊어지면서 행동이 어떻게 달라질지, AI가 먼저 말을 걸거나 대화를 끝내는 기준은 무엇인지를 하나의 시스템으로 구체화해야 한다. LLM API와 프롬프트 엔지니어링을 활용한 프로토타이핑과 경험 검증, 평가 기준 수립도 포함된다."
+                "x": "Paste a link into the free generator at sitepeel.dev and it measures what is actually rendered: computed colours, the type scale, spacing, corner radii, shadows and hover states. You get a visual style guide plus a DESIGN.md that passes the official linter. The library holds 409 ready-made brand files."
               },
               {
                 "t": "p",
-                "x": "세일즈포스는 2025년 ‘에이전트 경험 디자인’을 새 전문 분야로 제시했고, 마이크로소프트도 2026년 에이전트 디자인 가이드라인을 공개했다. 인공지능디자인협회는 이를 국내 최초로 에이전트 경험 디자이너를 명시한 채용 사례이자 ‘AX 디자이너의 시대를 알리는 신호탄’이라고 평가했다."
+                "x": "A free Chrome extension puts 15 tools in one dock on any page, including pages behind a login. There is also a free MCP server, so your coding agent can fetch a public site’s DESIGN.md, clone prompt, fonts, colours and tech stack itself."
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel says a generated DESIGN.md is an independent measurement of a public page, not the site’s official design system. Use it to learn and to prototype, not to ship a clone of someone else’s brand."
               }
             ]
           }
         },
-        "en": {
-          "headline": "JYP's Blue Garage is hiring\nan agent experience designer",
-          "body": "JYP subsidiary Blue Garage is hiring a designer to design the behavior and relationships of AI agents.",
-          "mini_headline": "Agent experience designer",
+        "ko": {
+          "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
+          "body": "Sitepeel은 페이지를 재서 DESIGN.md를 만들고 MCP 서버도 연다.",
+          "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
               },
               {
                 "t": "p",
-                "x": "As companies overseas continue to hire people who design the behavior and relationship experience of AI agents as a separate role, Blue Garage, the technology subsidiary of JYP Entertainment, began recruiting for an ‘AI Artist / Agent Experience Designer’ on the 8th. According to the posting on Wanted, the role designs the behavioral principles and interaction methods of AI artists. Where existing UI·UX designers dealt with screens and user flows, this role designs how an AI that speaks, remembers and responds beyond the screen works."
+                "x": "DESIGN.md는 Google이 Stitch와 함께 내놓은 형식으로, 디자인 시스템을 Markdown 파일에 적어 둔다. 이 파일이 있으면 AI 코딩 에이전트는 막연한 느낌(vibe) 대신 명세를 따라 화면을 만든다. 2026년 12월 13일 Product Hunt에 오른 Sitepeel은 실제 웹사이트를 측정해 이 파일을 뽑아 준다."
               },
               {
                 "t": "p",
-                "x": "The main duties are designing the AI artist’s persona, situational judgment and autonomous behavior, and building information structures and interaction logic that reflect memory, emotion, relationships with users and situational context. The role must turn into a single system what the AI remembers and forgets, how its behavior changes as a relationship deepens, and the criteria for when the AI starts a conversation or ends it. It also includes prototyping and experience validation using the LLM API and prompt engineering, and setting evaluation criteria."
+                "x": "sitepeel.dev 무료 생성기에 링크를 붙여 넣으면 실제 렌더링된 값을 잰다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태까지 본다. 결과로 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md가 나온다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 올라 있다."
               },
               {
                 "t": "p",
-                "x": "Salesforce presented ‘agent experience design’ as a new specialty in 2025, and Microsoft also released agent design guidelines in 2026. The Artificial Intelligence Design Association called it the first hiring case in Korea to explicitly name an agent experience designer and ‘a signal flare announcing the era of AX designers.’"
+                "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지까지 포함해 어느 페이지에서나 도구 15개를 한 도크에 모아 보여 준다. 무료 MCP 서버도 있어서 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 바로 가져온다."
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독자적으로 잰 결과일 뿐 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입용이지, 다른 브랜드를 베낀 제품을 내놓는 용도는 아니라는 설명이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "JYPブルーガレージが募集\nエージェント体験デザイナー",
-          "body": "JYP子会社ブルーガレージがAIエージェントの行動と関係を設計するデザイナーを募集する。",
-          "mini_headline": "エージェント体験デザイナー",
+          "headline": "Sitepeel、サイトを\nDESIGN.mdに変換",
+          "body": "Sitepeelはページを計測して無料のDESIGN.mdを作り、MCPサーバーも備える。",
+          "mini_headline": "SitepeelがDESIGN.mdを生成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
               },
               {
                 "t": "p",
-                "x": "海外でAIエージェントの行動や関係性の体験を設計する人材を独立した職種として採用する動きが続く中、JYPエンターテインメントの技術子会社ブルーガレージが去る8日、「AI Artist / Agent Experience Designer」の採用を開始した。Wantedの求人によると、この職種はAIアーティストの行動原理と相互作用の方法を設計する。従来のUI·UXデザイナーが画面とユーザーフローを扱ってきたとすれば、この職種は画面の向こうで話し、記憶し、反応するAIの動作方法をデザインする。"
+                "x": "DESIGN.mdは、GoogleがStitchとともに公開した形式でデザインシステムを記述するMarkdownファイルだ。これによりAIコーディングエージェントは雰囲気(vibe)ではなく仕様に沿って画面を組み立てる。2026年12月13日にProduct Huntに登場したSitepeelは、実際のウェブサイトを計測してこのファイルを生成する。"
               },
               {
                 "t": "p",
-                "x": "主な業務は、AIアーティストのペルソナと状況ごとの判断、自律的な行動様式の設計であり、記憶と感情、ユーザーとの関係、状況的文脈を反映した情報構造とインタラクションロジックも構築する。何を覚え何を忘れるか、関係が深まるにつれて行動がどう変わるか、AIが先に話しかけたり会話を終えたりする基準は何かを、一つのシステムとして具体化しなければならない。LLM APIとプロンプトエンジニアリングを活用したプロトタイピングと体験検証、評価基準の策定も含まれる。"
+                "x": "sitepeel.devの無料ジェネレーターにリンクを貼り付けると、実際にレンダリングされた値を計測する。対象は計算後の色、タイプスケール、余白、角丸の半径、影、ホバー状態だ。ビジュアルスタイルガイドに加え、公式リンターを通過するDESIGN.mdが得られる。ライブラリには既製のブランドファイルが409件そろう。"
               },
               {
                 "t": "p",
-                "x": "Salesforceは2025年に「エージェント体験デザイン」を新たな専門分野として提示し、Microsoftも2026年にエージェントデザインのガイドラインを公開した。人工知能デザイン協会はこれを、エージェント体験デザイナーを明記した国内初の採用事例であり、「AXデザイナーの時代を告げる号砲」と評価した。"
+                "x": "無料のChrome拡張機能は、ログインが必要なページも含め、あらゆるページで15のツールを一つのドックにまとめる。無料のMCPサーバーもあり、コーディングエージェントが公開サイトのDESIGN.md、クローン用プロンプト、フォント、色、技術スタックを自ら取得できる。"
+              },
+              {
+                "t": "p",
+                "x": "Sitepeelによると、生成されたDESIGN.mdは公開ページを独自に計測したものであり、そのサイトの公式デザインシステムではない。学習やプロトタイプに使うべきで、他社ブランドの複製を公開するために使うものではない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "JYP子公司招聘\n智能体体验设计师",
-          "body": "JYP子公司Blue Garage招聘设计师，负责设计AI智能体的行为与关系。",
-          "mini_headline": "智能体体验设计师",
+          "headline": "Sitepeel把任意网站\n转成DESIGN.md",
+          "body": "Sitepeel测量网页的设计令牌，生成免费DESIGN.md，并提供MCP服务器。",
+          "mini_headline": "Sitepeel生成DESIGN.md文件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
               },
               {
                 "t": "p",
-                "x": "在海外持续出现将设计AI智能体行为与关系体验的人才作为独立岗位招聘的趋势之际，JYP娱乐旗下技术子公司Blue Garage于8日开始招聘“AI Artist / Agent Experience Designer”。根据Wanted上的招聘公告，该岗位负责设计AI艺人的行为原则和互动方式。如果说以往的UI·UX设计师处理的是界面和用户流程，那么这一岗位设计的是在屏幕之外说话、记忆并作出反应的AI如何运作。"
+                "x": "DESIGN.md是一种Markdown文件，采用Google随Stitch发布的格式来描述设计系统，让AI编程智能体依照规范而非感觉（vibe）进行构建。2026年12月13日在Product Hunt上亮相的Sitepeel，通过测量真实网站来生成这一文件。"
               },
               {
                 "t": "p",
-                "x": "主要工作是设计AI艺人的人设、分情境的判断和自主行为方式，并构建反映记忆与情感、与用户的关系以及情境脉络的信息结构和交互逻辑。需要把记住什么、忘记什么，关系加深后行为如何变化，AI主动搭话或结束对话的标准是什么，具体化为一个系统。工作还包括利用LLM API和提示词工程进行原型设计与体验验证，以及制定评估标准。"
+                "x": "在sitepeel.dev的免费生成器中粘贴链接，它就会测量实际渲染出的内容：计算后的颜色、字号层级、间距、圆角半径、阴影和悬停状态。你会得到一份可视化风格指南，以及一份能通过官方linter检查的DESIGN.md。其资料库收录了409个现成的品牌文件。"
               },
               {
                 "t": "p",
-                "x": "Salesforce在2025年将“智能体体验设计”提出为新的专业领域，Microsoft也在2026年发布了智能体设计指南。人工智能设计协会评价称，这是韩国国内首个明确列出智能体体验设计师的招聘案例，也是“宣告AX设计师时代到来的信号弹”。"
+                "x": "免费的Chrome扩展可在任何页面（包括需要登录的页面）把15个工具集中到一个停靠栏中。此外还有免费的MCP服务器，让你的编程智能体能自行获取公开网站的DESIGN.md、克隆提示词、字体、颜色和技术栈。"
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel表示，生成的DESIGN.md是对公开页面的独立测量结果，并非该网站的官方设计系统。它适合用于学习和原型制作，而不应用来发布他人品牌的仿制品。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Blue Garage, de JYP, busca\nun diseñador de agentes",
-          "body": "Blue Garage, filial de JYP, busca un diseñador que defina el comportamiento y las relaciones de los agentes de AI.",
-          "mini_headline": "Diseñador de experiencia de agentes",
+          "headline": "Sitepeel convierte cualquier web\nen un DESIGN.md para agentes",
+          "body": "Sitepeel mide los tokens de una página real y crea un DESIGN.md gratis, con un servidor MCP para agentes de código.",
+          "mini_headline": "Sitepeel crea archivos DESIGN.md",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
               },
               {
                 "t": "p",
-                "x": "Mientras en el extranjero continúa la tendencia de contratar como puesto aparte a profesionales que diseñan el comportamiento y la experiencia relacional de los agentes de AI, Blue Garage, filial tecnológica de JYP Entertainment, abrió el día 8 la contratación para el puesto ‘AI Artist / Agent Experience Designer’. Según la oferta publicada en Wanted, el puesto diseña los principios de comportamiento y las formas de interacción de los artistas de AI. Si los diseñadores de UI·UX se ocupaban de pantallas y flujos de usuario, este puesto diseña cómo funciona una AI que habla, recuerda y reacciona más allá de la pantalla."
+                "x": "DESIGN.md es un archivo Markdown que describe un sistema de diseño en un formato que Google publicó con Stitch, para que un agente de programación con AI construya según una especificación y no por intuición. Sitepeel, que apareció en Product Hunt el 13 de diciembre de 2026, genera ese archivo midiendo un sitio web real."
               },
               {
                 "t": "p",
-                "x": "Las tareas principales son diseñar la persona del artista de AI, su criterio según cada situación y su forma de actuar con autonomía, además de construir estructuras de información y lógica de interacción que reflejen la memoria, las emociones, la relación con el usuario y el contexto situacional. Debe concretar en un único sistema qué recordar y qué olvidar, cómo cambia el comportamiento a medida que se profundiza la relación y con qué criterio la AI inicia o termina una conversación. También incluye prototipado y validación de la experiencia con la LLM API e ingeniería de prompts, así como la definición de criterios de evaluación."
+                "x": "Basta con pegar un enlace en el generador gratuito de sitepeel.dev para que mida lo que realmente se renderiza: colores calculados, escala tipográfica, espaciado, radios de esquina, sombras y estados hover. El resultado es una guía de estilo visual y un DESIGN.md que supera el linter oficial. La biblioteca reúne 409 archivos de marca listos para usar."
               },
               {
                 "t": "p",
-                "x": "Salesforce presentó en 2025 el ‘diseño de experiencia de agentes’ como una nueva especialidad, y Microsoft publicó en 2026 sus pautas de diseño de agentes. La Asociación de Diseño de Inteligencia Artificial lo calificó como el primer caso de contratación en Corea que nombra explícitamente a un diseñador de experiencia de agentes y como ‘la señal que anuncia la era de los diseñadores AX’."
+                "x": "Una extensión gratuita de Chrome reúne 15 herramientas en un solo panel en cualquier página, incluidas las que requieren inicio de sesión. También hay un servidor MCP gratuito, para que tu agente de programación obtenga por sí mismo el DESIGN.md, el prompt de clonación, las fuentes, los colores y el stack tecnológico de un sitio público."
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel aclara que un DESIGN.md generado es una medición independiente de una página pública, no el sistema de diseño oficial del sitio. Sirve para aprender y crear prototipos, no para lanzar un clon de la marca de otros."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
+          "body": "Sitepeel은 페이지를 측정해 DESIGN.md를 만들고 MCP 서버도 연다.",
+          "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+              },
+              {
+                "t": "p",
+                "x": "DESIGN.md는 Google이 Stitch와 함께 공개한 형식으로 디자인 시스템을 설명하는 Markdown 파일이다. 덕분에 AI 코딩 에이전트는 막연한 느낌(vibe)이 아니라 명세에 맞춰 화면을 만든다. 2026년 12월 13일 Product Hunt에 등장한 Sitepeel은 실제 웹사이트를 측정해 이 파일을 만든다."
+              },
+              {
+                "t": "p",
+                "x": "sitepeel.dev의 무료 생성기에 링크를 붙여 넣으면 실제로 렌더링된 값을 측정한다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태가 대상이다. 결과물은 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 있다."
+              },
+              {
+                "t": "p",
+                "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지를 포함해 어떤 페이지에서든 도구 15개를 한 도크에 모아 준다. 무료 MCP 서버도 있어 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 직접 가져올 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독립적으로 측정한 결과일 뿐, 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입에 쓰고, 다른 브랜드의 복제품을 내놓는 데 쓰지는 말아야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Sitepeel、サイトを\nDESIGN.mdに変換",
+          "body": "Sitepeelはページを計測して無料のDESIGN.mdを作り、MCPサーバーも備える。",
+          "mini_headline": "SitepeelがDESIGN.mdを生成",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+              },
+              {
+                "t": "p",
+                "x": "DESIGN.mdは、GoogleがStitchとともに公開した形式でデザインシステムを記述するMarkdownファイルだ。これによりAIコーディングエージェントは雰囲気(vibe)ではなく仕様に沿って画面を組み立てる。2026年12月13日にProduct Huntに登場したSitepeelは、実際のウェブサイトを計測してこのファイルを生成する。"
+              },
+              {
+                "t": "p",
+                "x": "sitepeel.devの無料ジェネレーターにリンクを貼り付けると、実際にレンダリングされた値を計測する。対象は計算後の色、タイプスケール、余白、角丸の半径、影、ホバー状態だ。ビジュアルスタイルガイドに加え、公式リンターを通過するDESIGN.mdが得られる。ライブラリには既製のブランドファイルが409件そろう。"
+              },
+              {
+                "t": "p",
+                "x": "無料のChrome拡張機能は、ログインが必要なページも含め、あらゆるページで15のツールを一つのドックにまとめる。無料のMCPサーバーもあり、コーディングエージェントが公開サイトのDESIGN.md、クローン用プロンプト、フォント、色、技術スタックを自ら取得できる。"
+              },
+              {
+                "t": "p",
+                "x": "Sitepeelによると、生成されたDESIGN.mdは公開ページを独自に計測したものであり、そのサイトの公式デザインシステムではない。学習やプロトタイプに使うべきで、他社ブランドの複製を公開するために使うものではない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Sitepeel把任意网站\n转成DESIGN.md",
+          "body": "Sitepeel测量网页的设计令牌，生成免费DESIGN.md，并提供MCP服务器。",
+          "mini_headline": "Sitepeel生成DESIGN.md文件",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+              },
+              {
+                "t": "p",
+                "x": "DESIGN.md是一种Markdown文件，采用Google随Stitch发布的格式来描述设计系统，让AI编程智能体依照规范而非感觉（vibe）进行构建。2026年12月13日在Product Hunt上亮相的Sitepeel，通过测量真实网站来生成这一文件。"
+              },
+              {
+                "t": "p",
+                "x": "在sitepeel.dev的免费生成器中粘贴链接，它就会测量实际渲染出的内容：计算后的颜色、字号层级、间距、圆角半径、阴影和悬停状态。你会得到一份可视化风格指南，以及一份能通过官方linter检查的DESIGN.md。其资料库收录了409个现成的品牌文件。"
+              },
+              {
+                "t": "p",
+                "x": "免费的Chrome扩展可在任何页面（包括需要登录的页面）把15个工具集中到一个停靠栏中。此外还有免费的MCP服务器，让你的编程智能体能自行获取公开网站的DESIGN.md、克隆提示词、字体、颜色和技术栈。"
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel表示，生成的DESIGN.md是对公开页面的独立测量结果，并非该网站的官方设计系统。它适合用于学习和原型制作，而不应用来发布他人品牌的仿制品。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Sitepeel convierte cualquier web\nen un DESIGN.md para agentes",
+          "body": "Sitepeel mide los tokens de una página real y crea un DESIGN.md gratis, con un servidor MCP para agentes de código.",
+          "mini_headline": "Sitepeel crea archivos DESIGN.md",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+              },
+              {
+                "t": "p",
+                "x": "DESIGN.md es un archivo Markdown que describe un sistema de diseño en un formato que Google publicó con Stitch, para que un agente de programación con AI construya según una especificación y no por intuición. Sitepeel, que apareció en Product Hunt el 13 de diciembre de 2026, genera ese archivo midiendo un sitio web real."
+              },
+              {
+                "t": "p",
+                "x": "Basta con pegar un enlace en el generador gratuito de sitepeel.dev para que mida lo que realmente se renderiza: colores calculados, escala tipográfica, espaciado, radios de esquina, sombras y estados hover. El resultado es una guía de estilo visual y un DESIGN.md que supera el linter oficial. La biblioteca reúne 409 archivos de marca listos para usar."
+              },
+              {
+                "t": "p",
+                "x": "Una extensión gratuita de Chrome reúne 15 herramientas en un solo panel en cualquier página, incluidas las que requieren inicio de sesión. También hay un servidor MCP gratuito, para que tu agente de programación obtenga por sí mismo el DESIGN.md, el prompt de clonación, las fuentes, los colores y el stack tecnológico de un sitio público."
+              },
+              {
+                "t": "p",
+                "x": "Sitepeel aclara que un DESIGN.md generado es una medición independiente de una página pública, no el sistema de diseño oficial del sitio. Sirve para aprender y crear prototipos, no para lanzar un clon de la marca de otros."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mixfont-slop-sans",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "믹스폰트 '슬롭 산스'\nAI풍 글자를 서체로",
+      "body": "믹스폰트는 AI 포스터 특유의 비뚤어진 글자를 손으로 그려 서체로 만들었다.",
+      "mini_headline": "AI풍 글자, 서체가 되다",
+      "tool": "KeyShot",
+      "source": "Design Compass",
+      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+          },
+          {
+            "t": "p",
+            "x": "믹스폰트(Mixfont)가 AI로 만든 포스터에서 볼 법한 글자를 손으로 그려 서체 ‘슬롭 산스(Slop Sans)’를 만들었습니다. 믹스폰트는 이 서체를 “AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다”는 농담으로 소개합니다. 글자마다 조금씩 어긋난 비례와 거친 인상을 살리기 위해 제작자가 한 글자씩 직접 설계하고 검토했습니다."
+          },
+          {
+            "t": "p",
+            "x": "서체의 성격은 견본에 쓰인 문장에서도 드러납니다. 기본 굵기에는 “목표에 따라 다릅니다”라는 답변을, 굵은 글씨에는 “저는 대규모 언어 모델입니다”라는 자기소개를 넣었습니다. 기울임꼴 견본은 “예시를 하나 더 드릴까요?”라는 질문으로 끝납니다. 글자 모양은 이미지 생성 AI에서, 그 글자로 읽는 문장은 챗봇의 말투에서 가져왔습니다."
+          },
+          {
+            "t": "p",
+            "x": "슬롭 산스는 포스터에 박힌 글자를 편집할 수 있는 텍스트로 옮겼습니다. 디자이너는 원하는 문구를 입력한 뒤 굵기를 200에서 700까지 조절하고 기울임 정도도 바꿀 수 있습니다. 영문 대소문자와 숫자, 악센트가 붙은 라틴 문자 등을 포함해 총 322자를 담았습니다. 한글은 지원 범위에서 빠져 있습니다."
+          },
+          {
+            "t": "p",
+            "x": "공식 페이지에서는 같은 문장의 크기와 자간을 바꾸거나 문자표에서 글자 하나를 골라 크게 볼 수 있습니다. 믹스폰트는 슬롭 산스를 SIL 오픈 폰트 라이선스로 무료 배포합니다."
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+          },
+          {
+            "t": "img",
+            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "믹스폰트 '슬롭 산스'\nAI풍 글자를 서체로",
+          "body": "믹스폰트는 AI 포스터 특유의 비뚤어진 글자를 손으로 그려 서체로 만들었다.",
+          "mini_headline": "AI풍 글자, 서체가 되다",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "믹스폰트(Mixfont)가 AI로 만든 포스터에서 볼 법한 글자를 손으로 그려 서체 ‘슬롭 산스(Slop Sans)’를 만들었습니다. 믹스폰트는 이 서체를 “AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다”는 농담으로 소개합니다. 글자마다 조금씩 어긋난 비례와 거친 인상을 살리기 위해 제작자가 한 글자씩 직접 설계하고 검토했습니다."
+              },
+              {
+                "t": "p",
+                "x": "서체의 성격은 견본에 쓰인 문장에서도 드러납니다. 기본 굵기에는 “목표에 따라 다릅니다”라는 답변을, 굵은 글씨에는 “저는 대규모 언어 모델입니다”라는 자기소개를 넣었습니다. 기울임꼴 견본은 “예시를 하나 더 드릴까요?”라는 질문으로 끝납니다. 글자 모양은 이미지 생성 AI에서, 그 글자로 읽는 문장은 챗봇의 말투에서 가져왔습니다."
+              },
+              {
+                "t": "p",
+                "x": "슬롭 산스는 포스터에 박힌 글자를 편집할 수 있는 텍스트로 옮겼습니다. 디자이너는 원하는 문구를 입력한 뒤 굵기를 200에서 700까지 조절하고 기울임 정도도 바꿀 수 있습니다. 영문 대소문자와 숫자, 악센트가 붙은 라틴 문자 등을 포함해 총 322자를 담았습니다. 한글은 지원 범위에서 빠져 있습니다."
+              },
+              {
+                "t": "p",
+                "x": "공식 페이지에서는 같은 문장의 크기와 자간을 바꾸거나 문자표에서 글자 하나를 골라 크게 볼 수 있습니다. 믹스폰트는 슬롭 산스를 SIL 오픈 폰트 라이선스로 무료 배포합니다."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Mixfont's 'Slop Sans' makes\nAI poster lettering a font",
+          "body": "Mixfont hand-drew the warped lettering typical of AI posters and turned it into a typeface.",
+          "mini_headline": "AI lettering becomes a typeface",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Mixfont hand-drew lettering of the kind seen on posters made with AI to create the typeface ‘Slop Sans.’ Mixfont introduces it with a joke: “Now people can use the font AI likes best, too.” To keep the slightly off proportions and rough feel of each letter, the maker designed and reviewed every character by hand."
+              },
+              {
+                "t": "p",
+                "x": "The typeface’s character also shows in its specimen text. The regular weight carries the answer “It depends on your goals,” and the bold weight the self-introduction “I am a large language model.” The italic specimen ends with the question “Would you like another example?” The letterforms come from image-generating AI, and the sentences set in them borrow a chatbot’s tone."
+              },
+              {
+                "t": "p",
+                "x": "Slop Sans moves the lettering stuck in posters into editable text. Designers can type any phrase, then adjust the weight from 200 to 700 and change the slant. It contains 322 characters in total, including upper- and lowercase Latin letters, numerals and accented Latin characters. Hangul is not supported."
+              },
+              {
+                "t": "p",
+                "x": "On the official page, visitors can change the size and letter spacing of the same sentence, or pick a single glyph from the character map to view it large. Mixfont distributes Slop Sans for free under the SIL Open Font License."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Mixfontの新書体\nAI風の文字をフォントに",
+          "body": "MixfontはAIポスター特有のゆがんだ文字を手描きし、書体にした。",
+          "mini_headline": "AI風の文字が書体に",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Mixfontが、AIで作ったポスターで見かけるような文字を手で描き、書体「Slop Sans」を制作した。Mixfontはこの書体を「AIがいちばん好きなフォントを、これからは人間も使える」という冗談で紹介している。文字ごとに少しずつずれた比率と粗い印象を生かすため、制作者は一文字ずつ自ら設計し、検証した。"
+              },
+              {
+                "t": "p",
+                "x": "書体の性格は見本の文章にも表れている。標準のウェイトには「目標によって異なります」という回答を、太字には「私は大規模言語モデルです」という自己紹介を入れた。イタリックの見本は「例をもう一つお見せしましょうか?」という問いで終わる。文字の形は画像生成AIから、その文字で読む文章はチャットボットの口調から取っている。"
+              },
+              {
+                "t": "p",
+                "x": "Slop Sansは、ポスターに焼き付いた文字を編集できるテキストに移し替えた。デザイナーは好きな文言を入力し、ウェイトを200から700まで調整でき、傾きの度合いも変えられる。英字の大文字・小文字と数字、アクセント付きのラテン文字などを含め、計322字を収める。ハングルは対象外だ。"
+              },
+              {
+                "t": "p",
+                "x": "公式ページでは、同じ文章のサイズや字間を変えたり、文字表から一文字を選んで拡大表示したりできる。MixfontはSlop SansをSIL Open Font Licenseで無料配布している。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mixfont新字体\n把AI风文字做成字体",
+          "body": "Mixfont将AI海报特有的歪斜字形逐一手绘，做成了一款字体。",
+          "mini_headline": "AI风文字变成字体",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Mixfont手绘了AI生成海报中常见的那种字母，制作出字体“Slop Sans”。Mixfont用一句玩笑介绍它：“AI最喜欢的字体，现在人类也能用了。”为了保留每个字母略显错位的比例和粗糙的观感，设计者逐字亲自设计并检查。"
+              },
+              {
+                "t": "p",
+                "x": "这款字体的个性也体现在样张文字里。常规字重放的是“这取决于你的目标”这句回答，粗体放的是“我是一个大型语言模型”这句自我介绍，斜体样张则以“要不要我再举一个例子？”这个问题收尾。字形取自图像生成AI，用这些字形排出的句子则借用了聊天机器人的口吻。"
+              },
+              {
+                "t": "p",
+                "x": "Slop Sans把印在海报上的字母变成了可编辑的文本。设计师输入任意文字后，可以在200到700之间调节字重，也能改变倾斜程度。字体共收录322个字符，包括英文大小写字母、数字和带重音符号的拉丁字母等，但不支持韩文。"
+              },
+              {
+                "t": "p",
+                "x": "在官方页面上，可以改变同一句子的字号和字距，或从字符表中挑出单个字形放大查看。Mixfont以SIL Open Font License免费发布Slop Sans。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Mixfont convierte en fuente\nlas letras típicas de la AI",
+          "body": "Mixfont dibujó a mano las letras torcidas típicas de los carteles de AI y las convirtió en una tipografía.",
+          "mini_headline": "Letras de AI hechas tipografía",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Mixfont dibujó a mano letras como las que se ven en carteles hechos con AI y creó con ellas la tipografía ‘Slop Sans’. Mixfont la presenta con una broma: “Ahora las personas también pueden usar la fuente favorita de la AI”. Para conservar las proporciones algo desajustadas y el aspecto tosco de cada letra, su autor diseñó y revisó cada carácter uno por uno."
+              },
+              {
+                "t": "p",
+                "x": "El carácter de la tipografía se nota también en las frases de sus muestras. El peso normal lleva la respuesta “Depende de tus objetivos”, y la negrita, la presentación “Soy un modelo de lenguaje grande”. La muestra en cursiva termina con la pregunta “¿Quieres que te dé otro ejemplo?”. La forma de las letras viene de la AI generadora de imágenes, y las frases que se leen con ellas, del tono de un chatbot."
+              },
+              {
+                "t": "p",
+                "x": "Slop Sans traslada las letras fijadas en los carteles a texto editable. Los diseñadores pueden escribir cualquier frase y ajustar el peso de 200 a 700, además de cambiar la inclinación. Incluye 322 caracteres en total, entre ellos mayúsculas y minúsculas latinas, números y letras latinas con acento. El hangul no está incluido."
+              },
+              {
+                "t": "p",
+                "x": "En la página oficial se puede cambiar el tamaño y el espaciado de una misma frase, o elegir un carácter en el mapa de caracteres para verlo en grande. Mixfont distribuye Slop Sans gratis con la licencia SIL Open Font License."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
               }
             ]
           }
@@ -1657,105 +939,1053 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "JYP's Blue Garage is hiring\nan agent experience designer",
-          "body": "JYP subsidiary Blue Garage is hiring a designer to design the behavior and relationships of AI agents.",
-          "mini_headline": "Agent experience designer",
+          "headline": "Mixfont's 'Slop Sans' makes\nAI poster lettering a font",
+          "body": "Mixfont hand-drew the warped lettering typical of AI posters and turned it into a typeface.",
+          "mini_headline": "AI lettering becomes a typeface",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "As companies overseas continue to hire people who design the behavior and relationship experience of AI agents as a separate role, Blue Garage, the technology subsidiary of JYP Entertainment, began recruiting for an ‘AI Artist / Agent Experience Designer’ on the 8th. According to the posting on Wanted, the role designs the behavioral principles and interaction methods of AI artists. Where existing UI·UX designers dealt with screens and user flows, this role designs how an AI that speaks, remembers and responds beyond the screen works."
+                "x": "Mixfont hand-drew lettering of the kind seen on posters made with AI to create the typeface ‘Slop Sans.’ Mixfont introduces it with a joke: “Now people can use the font AI likes best, too.” To keep the slightly off proportions and rough feel of each letter, the maker designed and reviewed every character by hand."
               },
               {
                 "t": "p",
-                "x": "The main duties are designing the AI artist’s persona, situational judgment and autonomous behavior, and building information structures and interaction logic that reflect memory, emotion, relationships with users and situational context. The role must turn into a single system what the AI remembers and forgets, how its behavior changes as a relationship deepens, and the criteria for when the AI starts a conversation or ends it. It also includes prototyping and experience validation using the LLM API and prompt engineering, and setting evaluation criteria."
+                "x": "The typeface’s character also shows in its specimen text. The regular weight carries the answer “It depends on your goals,” and the bold weight the self-introduction “I am a large language model.” The italic specimen ends with the question “Would you like another example?” The letterforms come from image-generating AI, and the sentences set in them borrow a chatbot’s tone."
               },
               {
                 "t": "p",
-                "x": "Salesforce presented ‘agent experience design’ as a new specialty in 2025, and Microsoft also released agent design guidelines in 2026. The Artificial Intelligence Design Association called it the first hiring case in Korea to explicitly name an agent experience designer and ‘a signal flare announcing the era of AX designers.’"
+                "x": "Slop Sans moves the lettering stuck in posters into editable text. Designers can type any phrase, then adjust the weight from 200 to 700 and change the slant. It contains 322 characters in total, including upper- and lowercase Latin letters, numerals and accented Latin characters. Hangul is not supported."
+              },
+              {
+                "t": "p",
+                "x": "On the official page, visitors can change the size and letter spacing of the same sentence, or pick a single glyph from the character map to view it large. Mixfont distributes Slop Sans for free under the SIL Open Font License."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
               }
             ]
           }
         },
         "ja": {
-          "headline": "JYPブルーガレージが募集\nエージェント体験デザイナー",
-          "body": "JYP子会社ブルーガレージがAIエージェントの行動と関係を設計するデザイナーを募集する。",
-          "mini_headline": "エージェント体験デザイナー",
+          "headline": "Mixfontの新書体\nAI風の文字をフォントに",
+          "body": "MixfontはAIポスター特有のゆがんだ文字を手描きし、書体にした。",
+          "mini_headline": "AI風の文字が書体に",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "海外でAIエージェントの行動や関係性の体験を設計する人材を独立した職種として採用する動きが続く中、JYPエンターテインメントの技術子会社ブルーガレージが去る8日、「AI Artist / Agent Experience Designer」の採用を開始した。Wantedの求人によると、この職種はAIアーティストの行動原理と相互作用の方法を設計する。従来のUI·UXデザイナーが画面とユーザーフローを扱ってきたとすれば、この職種は画面の向こうで話し、記憶し、反応するAIの動作方法をデザインする。"
+                "x": "Mixfontが、AIで作ったポスターで見かけるような文字を手で描き、書体「Slop Sans」を制作した。Mixfontはこの書体を「AIがいちばん好きなフォントを、これからは人間も使える」という冗談で紹介している。文字ごとに少しずつずれた比率と粗い印象を生かすため、制作者は一文字ずつ自ら設計し、検証した。"
               },
               {
                 "t": "p",
-                "x": "主な業務は、AIアーティストのペルソナと状況ごとの判断、自律的な行動様式の設計であり、記憶と感情、ユーザーとの関係、状況的文脈を反映した情報構造とインタラクションロジックも構築する。何を覚え何を忘れるか、関係が深まるにつれて行動がどう変わるか、AIが先に話しかけたり会話を終えたりする基準は何かを、一つのシステムとして具体化しなければならない。LLM APIとプロンプトエンジニアリングを活用したプロトタイピングと体験検証、評価基準の策定も含まれる。"
+                "x": "書体の性格は見本の文章にも表れている。標準のウェイトには「目標によって異なります」という回答を、太字には「私は大規模言語モデルです」という自己紹介を入れた。イタリックの見本は「例をもう一つお見せしましょうか?」という問いで終わる。文字の形は画像生成AIから、その文字で読む文章はチャットボットの口調から取っている。"
               },
               {
                 "t": "p",
-                "x": "Salesforceは2025年に「エージェント体験デザイン」を新たな専門分野として提示し、Microsoftも2026年にエージェントデザインのガイドラインを公開した。人工知能デザイン協会はこれを、エージェント体験デザイナーを明記した国内初の採用事例であり、「AXデザイナーの時代を告げる号砲」と評価した。"
+                "x": "Slop Sansは、ポスターに焼き付いた文字を編集できるテキストに移し替えた。デザイナーは好きな文言を入力し、ウェイトを200から700まで調整でき、傾きの度合いも変えられる。英字の大文字・小文字と数字、アクセント付きのラテン文字などを含め、計322字を収める。ハングルは対象外だ。"
+              },
+              {
+                "t": "p",
+                "x": "公式ページでは、同じ文章のサイズや字間を変えたり、文字表から一文字を選んで拡大表示したりできる。MixfontはSlop SansをSIL Open Font Licenseで無料配布している。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
               }
             ]
           }
         },
         "zh": {
-          "headline": "JYP子公司招聘\n智能体体验设计师",
-          "body": "JYP子公司Blue Garage招聘设计师，负责设计AI智能体的行为与关系。",
-          "mini_headline": "智能体体验设计师",
+          "headline": "Mixfont新字体\n把AI风文字做成字体",
+          "body": "Mixfont将AI海报特有的歪斜字形逐一手绘，做成了一款字体。",
+          "mini_headline": "AI风文字变成字体",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
               },
               {
                 "t": "p",
-                "x": "在海外持续出现将设计AI智能体行为与关系体验的人才作为独立岗位招聘的趋势之际，JYP娱乐旗下技术子公司Blue Garage于8日开始招聘“AI Artist / Agent Experience Designer”。根据Wanted上的招聘公告，该岗位负责设计AI艺人的行为原则和互动方式。如果说以往的UI·UX设计师处理的是界面和用户流程，那么这一岗位设计的是在屏幕之外说话、记忆并作出反应的AI如何运作。"
+                "x": "Mixfont手绘了AI生成海报中常见的那种字母，制作出字体“Slop Sans”。Mixfont用一句玩笑介绍它：“AI最喜欢的字体，现在人类也能用了。”为了保留每个字母略显错位的比例和粗糙的观感，设计者逐字亲自设计并检查。"
               },
               {
                 "t": "p",
-                "x": "主要工作是设计AI艺人的人设、分情境的判断和自主行为方式，并构建反映记忆与情感、与用户的关系以及情境脉络的信息结构和交互逻辑。需要把记住什么、忘记什么，关系加深后行为如何变化，AI主动搭话或结束对话的标准是什么，具体化为一个系统。工作还包括利用LLM API和提示词工程进行原型设计与体验验证，以及制定评估标准。"
+                "x": "这款字体的个性也体现在样张文字里。常规字重放的是“这取决于你的目标”这句回答，粗体放的是“我是一个大型语言模型”这句自我介绍，斜体样张则以“要不要我再举一个例子？”这个问题收尾。字形取自图像生成AI，用这些字形排出的句子则借用了聊天机器人的口吻。"
               },
               {
                 "t": "p",
-                "x": "Salesforce在2025年将“智能体体验设计”提出为新的专业领域，Microsoft也在2026年发布了智能体设计指南。人工智能设计协会评价称，这是韩国国内首个明确列出智能体体验设计师的招聘案例，也是“宣告AX设计师时代到来的信号弹”。"
+                "x": "Slop Sans把印在海报上的字母变成了可编辑的文本。设计师输入任意文字后，可以在200到700之间调节字重，也能改变倾斜程度。字体共收录322个字符，包括英文大小写字母、数字和带重音符号的拉丁字母等，但不支持韩文。"
+              },
+              {
+                "t": "p",
+                "x": "在官方页面上，可以改变同一句子的字号和字距，或从字符表中挑出单个字形放大查看。Mixfont以SIL Open Font License免费发布Slop Sans。"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
               }
             ]
           }
         },
         "es": {
-          "headline": "Blue Garage, de JYP, busca\nun diseñador de agentes",
-          "body": "Blue Garage, filial de JYP, busca un diseñador que defina el comportamiento y las relaciones de los agentes de AI.",
-          "mini_headline": "Diseñador de experiencia de agentes",
+          "headline": "Mixfont convierte en fuente\nlas letras típicas de la AI",
+          "body": "Mixfont dibujó a mano las letras torcidas típicas de los carteles de AI y las convirtió en una tipografía.",
+          "mini_headline": "Letras de AI hechas tipografía",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Mixfont dibujó a mano letras como las que se ven en carteles hechos con AI y creó con ellas la tipografía ‘Slop Sans’. Mixfont la presenta con una broma: “Ahora las personas también pueden usar la fuente favorita de la AI”. Para conservar las proporciones algo desajustadas y el aspecto tosco de cada letra, su autor diseñó y revisó cada carácter uno por uno."
+              },
+              {
+                "t": "p",
+                "x": "El carácter de la tipografía se nota también en las frases de sus muestras. El peso normal lleva la respuesta “Depende de tus objetivos”, y la negrita, la presentación “Soy un modelo de lenguaje grande”. La muestra en cursiva termina con la pregunta “¿Quieres que te dé otro ejemplo?”. La forma de las letras viene de la AI generadora de imágenes, y las frases que se leen con ellas, del tono de un chatbot."
+              },
+              {
+                "t": "p",
+                "x": "Slop Sans traslada las letras fijadas en los carteles a texto editable. Los diseñadores pueden escribir cualquier frase y ajustar el peso de 200 a 700, además de cambiar la inclinación. Incluye 322 caracteres en total, entre ellos mayúsculas y minúsculas latinas, números y letras latinas con acento. El hangul no está incluido."
+              },
+              {
+                "t": "p",
+                "x": "En la página oficial se puede cambiar el tamaño y el espaciado de una misma frase, o elegir un carácter en el mapa de caracteres para verlo en grande. Mixfont distribuye Slop Sans gratis con la licencia SIL Open Font License."
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+              },
+              {
+                "t": "img",
+                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "sans-ai-rmit-typeface",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 스크래퍼 막는\n서체 '산스 AI'",
+      "body": "산스 AI는 글자를 무작위 유니코드로 바꿔 스크래퍼에겐 무의미한 문자열만 남긴다.",
+      "mini_headline": "AI 막는 서체 산스 AI",
+      "tool": "AI Workflow",
+      "source": "Design+ (디자인플러스)",
+      "url": "https://design.co.kr/article/184776/",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "‘Sans AI’는 보이는 글자 모양과 뒷단 코드를 분리해 AI의 무단 데이터 수집을 차단하는 타이포그래피 기반 보안 도구다. 호주 RMIT 대학교 미디어·커뮤니케이션 학부와 핀란드 헬싱키의 타입 디자인 스튜디오 ‘퍼블릭 레터스(Public Letters)’가 호주작가조합(AWG), TBWA멜버른과 협력해 선보였다."
+          },
+          {
+            "t": "video",
+            "yt": "Zg4Y4iAKcc4"
+          },
+          {
+            "t": "p",
+            "x": "에이노 코르칼라(Eino Korkala)와 다니엘 쿨(Daniel Coull)이 설계한 Sans AI는 화면에 보이는 글리프와 유니코드를 서로 다르게 연결했다. 크롬 확장 프로그램이나 전용 변환기로 보호 처리하면 각 글자에 무작위 코드를 할당하고 해당 문서만을 위한 복제 웹 폰트를 생성한다. 사람은 글자를 자연스럽게 읽지만, 코드값으로 문장을 수집하는 AI 봇은 외계어만 긁어가게 된다."
+          },
+          {
+            "t": "img",
+            "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+            "cap": "Sans AI를 적용한 문장이 AI 크롤링 봇에게 해독 불가능한 외계어로 수집되는 모습을 시각화한 그래픽. 출처 RMIT University"
+          },
+          {
+            "t": "p",
+            "x": "조형 면에서는 1960년대 IBM ‘셀렉트릭’ 타자기용 고정폭 서체를 복각해 쿠리어(Courier)와 규격이 일치한다. 4가지 스타일, 호주 원주민 언어 특수 문자를 포함한 395개 문자 세트로 구성되며, 모든 변환은 외부 서버 없이 사용자 컴퓨터 안에서만 작동한다."
+          },
+          {
+            "t": "img",
+            "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+            "cap": "보호할 문장을 드래그해 마우스 우클릭으로 글자 코드를 뒤섞어 가리는 단계. 출처 RMIT University"
+          },
+          {
+            "t": "p",
+            "x": "화면 캡처 방식까지 막을 수는 없고, 스크린 리더 같은 접근성 기능과 충돌하는 점은 숙제다. RMIT 측은 스크린 리더 호환성 개선 작업을 진행 중이며, 그전까지 교내 학생용 학습 자료에는 이 서체를 쓰지 않도록 권고하고 있다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "AI 스크래퍼 막는\n서체 '산스 AI'",
+          "body": "산스 AI는 글자를 무작위 유니코드로 바꿔 스크래퍼에겐 무의미한 문자열만 남긴다.",
+          "mini_headline": "AI 막는 서체 산스 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "‘Sans AI’는 보이는 글자 모양과 뒷단 코드를 분리해 AI의 무단 데이터 수집을 차단하는 타이포그래피 기반 보안 도구다. 호주 RMIT 대학교 미디어·커뮤니케이션 학부와 핀란드 헬싱키의 타입 디자인 스튜디오 ‘퍼블릭 레터스(Public Letters)’가 호주작가조합(AWG), TBWA멜버른과 협력해 선보였다."
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "에이노 코르칼라(Eino Korkala)와 다니엘 쿨(Daniel Coull)이 설계한 Sans AI는 화면에 보이는 글리프와 유니코드를 서로 다르게 연결했다. 크롬 확장 프로그램이나 전용 변환기로 보호 처리하면 각 글자에 무작위 코드를 할당하고 해당 문서만을 위한 복제 웹 폰트를 생성한다. 사람은 글자를 자연스럽게 읽지만, 코드값으로 문장을 수집하는 AI 봇은 외계어만 긁어가게 된다."
+              },
+              {
                 "t": "img",
-                "src": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "Sans AI를 적용한 문장이 AI 크롤링 봇에게 해독 불가능한 외계어로 수집되는 모습을 시각화한 그래픽. 출처 RMIT University"
               },
               {
                 "t": "p",
-                "x": "Mientras en el extranjero continúa la tendencia de contratar como puesto aparte a profesionales que diseñan el comportamiento y la experiencia relacional de los agentes de AI, Blue Garage, filial tecnológica de JYP Entertainment, abrió el día 8 la contratación para el puesto ‘AI Artist / Agent Experience Designer’. Según la oferta publicada en Wanted, el puesto diseña los principios de comportamiento y las formas de interacción de los artistas de AI. Si los diseñadores de UI·UX se ocupaban de pantallas y flujos de usuario, este puesto diseña cómo funciona una AI que habla, recuerda y reacciona más allá de la pantalla."
+                "x": "조형 면에서는 1960년대 IBM ‘셀렉트릭’ 타자기용 고정폭 서체를 복각해 쿠리어(Courier)와 규격이 일치한다. 4가지 스타일, 호주 원주민 언어 특수 문자를 포함한 395개 문자 세트로 구성되며, 모든 변환은 외부 서버 없이 사용자 컴퓨터 안에서만 작동한다."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "보호할 문장을 드래그해 마우스 우클릭으로 글자 코드를 뒤섞어 가리는 단계. 출처 RMIT University"
               },
               {
                 "t": "p",
-                "x": "Las tareas principales son diseñar la persona del artista de AI, su criterio según cada situación y su forma de actuar con autonomía, además de construir estructuras de información y lógica de interacción que reflejen la memoria, las emociones, la relación con el usuario y el contexto situacional. Debe concretar en un único sistema qué recordar y qué olvidar, cómo cambia el comportamiento a medida que se profundiza la relación y con qué criterio la AI inicia o termina una conversación. También incluye prototipado y validación de la experiencia con la LLM API e ingeniería de prompts, así como la definición de criterios de evaluación."
+                "x": "화면 캡처 방식까지 막을 수는 없고, 스크린 리더 같은 접근성 기능과 충돌하는 점은 숙제다. RMIT 측은 스크린 리더 호환성 개선 작업을 진행 중이며, 그전까지 교내 학생용 학습 자료에는 이 서체를 쓰지 않도록 권고하고 있다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Sans AI, a typeface built\nto block AI scrapers",
+          "body": "Sans AI swaps letters for random Unicode, leaving scrapers with nothing but meaningless strings.",
+          "mini_headline": "Sans AI, the typeface that blocks AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "‘Sans AI’ is a typography-based security tool that separates the visible letterforms from the code behind them to block unauthorized AI data collection. It was launched by the School of Media and Communication at RMIT University in Australia and ‘Public Letters,’ a type design studio in Helsinki, Finland, in collaboration with the Australian Writers’ Guild (AWG) and TBWA Melbourne."
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
               },
               {
                 "t": "p",
-                "x": "Salesforce presentó en 2025 el ‘diseño de experiencia de agentes’ como una nueva especialidad, y Microsoft publicó en 2026 sus pautas de diseño de agentes. La Asociación de Diseño de Inteligencia Artificial lo calificó como el primer caso de contratación en Corea que nombra explícitamente a un diseñador de experiencia de agentes y como ‘la señal que anuncia la era de los diseñadores AX’."
+                "x": "Designed by Eino Korkala and Daniel Coull, Sans AI maps the glyphs shown on screen to different Unicode values. When text is protected with the Chrome extension or a dedicated converter, each character is assigned a random code and a cloned web font is generated for that document alone. People read the letters normally, but AI bots that collect sentences by code value scrape only gibberish."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "A graphic visualizing how text set in Sans AI is collected by AI crawling bots as undecipherable gibberish. Source: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "In form, it revives a 1960s monospaced typeface for the IBM ‘Selectric’ typewriter and matches the metrics of Courier. It comes in 4 styles with a set of 395 characters that includes special characters for Australian Aboriginal languages, and all conversion runs only on the user’s computer, with no external server."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "The step of dragging over the text to protect and right-clicking to scramble and hide its character codes. Source: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "It cannot stop screen captures, and its conflict with accessibility features such as screen readers remains an open problem. RMIT is working to improve screen reader compatibility and, until then, recommends that the typeface not be used in learning materials for its students."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIスクレイパーを防ぐ\n書体「Sans AI」",
+          "body": "Sans AIは文字を無作為なUnicodeに変え、スクレイパーに無意味な文字列だけ残す。",
+          "mini_headline": "AIを防ぐ書体Sans AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "「Sans AI」は、見た目の字形と裏側のコードを切り離し、AIによる無断のデータ収集を防ぐタイポグラフィベースのセキュリティツールだ。オーストラリアのRMIT大学メディア・コミュニケーション学部と、フィンランド・ヘルシンキのタイプデザインスタジオ「Public Letters」が、オーストラリア作家組合(AWG)、TBWAメルボルンと協力して発表した。"
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Eino KorkalaとDaniel Coullが設計したSans AIは、画面に表示されるグリフとUnicodeを異なる形で対応させた。Chrome拡張機能や専用の変換ツールで保護処理を行うと、各文字にランダムなコードが割り当てられ、その文書専用の複製Webフォントが生成される。人は文字を自然に読めるが、コード値で文章を収集するAIボットは意味不明な文字列しか取得できない。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "Sans AIを適用した文章が、AIクローリングボットには解読不能な文字列として収集される様子を視覚化したグラフィック。出典 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "造形面では、1960年代のIBM「Selectric」タイプライター用の等幅書体を復刻しており、Courierと寸法が一致する。4つのスタイルと、オーストラリア先住民の言語の特殊文字を含む395字の文字セットで構成され、すべての変換は外部サーバーを使わずユーザーのコンピューター内だけで行われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "保護したい文章をドラッグし、右クリックで文字コードをかき混ぜて隠す段階。出典 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "画面キャプチャーまでは防げず、スクリーンリーダーなどのアクセシビリティ機能と衝突する点は課題だ。RMITはスクリーンリーダーとの互換性の改善を進めており、それまでは学内の学生向け学習資料にこの書体を使わないよう勧めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "阻挡AI爬虫的\n字体Sans AI",
+          "body": "Sans AI把字符换成随机Unicode，爬虫只能抓到毫无意义的字符串。",
+          "mini_headline": "防AI字体Sans AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "“Sans AI”是一款基于字体排印的安全工具，它把可见的字形与背后的代码分离，以阻止AI未经授权收集数据。该工具由澳大利亚RMIT大学媒体与传播学院和芬兰赫尔辛基的字体设计工作室“Public Letters”联合推出，合作方还有澳大利亚作家协会（AWG）和TBWA墨尔本。"
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Sans AI由Eino Korkala和Daniel Coull设计，让屏幕上显示的字形与Unicode编码错位对应。用户通过Chrome扩展或专用转换器进行保护处理后，每个字符都会被分配一个随机编码，并生成仅供该文档使用的复制网页字体。人能正常阅读这些文字，但按编码值抓取句子的AI机器人只能抓到一堆乱码。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "示意图：使用Sans AI的文字被AI爬虫机器人抓取后成为无法解读的乱码。来源 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "在造型上，它复刻了1960年代IBM“Selectric”打字机所用的等宽字体，规格与Courier一致。字体包含4种样式和395个字符，其中有澳大利亚原住民语言的特殊字符；所有转换都只在用户电脑本地进行，不经过外部服务器。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "选中要保护的文字，单击鼠标右键打乱并隐藏字符编码的步骤。来源 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "它无法阻止截屏，与屏幕阅读器等无障碍功能存在冲突也是待解决的问题。RMIT正在改进与屏幕阅读器的兼容性，在此之前建议校内面向学生的学习资料不要使用这款字体。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Sans AI, la tipografía que\nfrena a los scrapers de AI",
+          "body": "Sans AI cambia las letras por Unicode aleatorio y a los scrapers solo les deja cadenas sin sentido.",
+          "mini_headline": "Sans AI, la tipografía que frena a la AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "‘Sans AI’ es una herramienta de seguridad basada en la tipografía que separa la forma visible de las letras del código que hay detrás para bloquear la recopilación no autorizada de datos por parte de la AI. La presentaron la Escuela de Medios y Comunicación de la universidad australiana RMIT y el estudio de diseño tipográfico ‘Public Letters’, de Helsinki (Finlandia), en colaboración con el Gremio de Escritores de Australia (AWG) y TBWA Melbourne."
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Diseñada por Eino Korkala y Daniel Coull, Sans AI vincula de forma distinta los glifos que se ven en pantalla y sus valores Unicode. Al proteger un texto con la extensión de Chrome o con un conversor propio, se asigna un código aleatorio a cada letra y se genera una fuente web clonada exclusiva para ese documento. Las personas leen el texto con normalidad, pero los bots de AI que recopilan frases por su valor de código solo se llevan galimatías."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "Gráfico que muestra cómo un texto con Sans AI llega a los bots de rastreo de AI como un galimatías indescifrable. Fuente: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "En lo formal, recupera una tipografía monoespaciada de la década de 1960 para la máquina de escribir ‘Selectric’ de IBM y coincide en métricas con Courier. Consta de 4 estilos y un juego de 395 caracteres que incluye caracteres especiales de lenguas aborígenes australianas, y toda la conversión se hace solo en el ordenador del usuario, sin servidores externos."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "Paso en el que se arrastra el texto que se quiere proteger y, con un clic derecho, se mezclan y ocultan los códigos de sus caracteres. Fuente: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "No puede impedir las capturas de pantalla, y el conflicto con funciones de accesibilidad como los lectores de pantalla sigue pendiente. RMIT trabaja en mejorar la compatibilidad con lectores de pantalla y, mientras tanto, recomienda no usar la tipografía en materiales de estudio para sus estudiantes."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Sans AI, a typeface built\nto block AI scrapers",
+          "body": "Sans AI swaps letters for random Unicode, leaving scrapers with nothing but meaningless strings.",
+          "mini_headline": "Sans AI, the typeface that blocks AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "‘Sans AI’ is a typography-based security tool that separates the visible letterforms from the code behind them to block unauthorized AI data collection. It was launched by the School of Media and Communication at RMIT University in Australia and ‘Public Letters,’ a type design studio in Helsinki, Finland, in collaboration with the Australian Writers’ Guild (AWG) and TBWA Melbourne."
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Designed by Eino Korkala and Daniel Coull, Sans AI maps the glyphs shown on screen to different Unicode values. When text is protected with the Chrome extension or a dedicated converter, each character is assigned a random code and a cloned web font is generated for that document alone. People read the letters normally, but AI bots that collect sentences by code value scrape only gibberish."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "A graphic visualizing how text set in Sans AI is collected by AI crawling bots as undecipherable gibberish. Source: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "In form, it revives a 1960s monospaced typeface for the IBM ‘Selectric’ typewriter and matches the metrics of Courier. It comes in 4 styles with a set of 395 characters that includes special characters for Australian Aboriginal languages, and all conversion runs only on the user’s computer, with no external server."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "The step of dragging over the text to protect and right-clicking to scramble and hide its character codes. Source: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "It cannot stop screen captures, and its conflict with accessibility features such as screen readers remains an open problem. RMIT is working to improve screen reader compatibility and, until then, recommends that the typeface not be used in learning materials for its students."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIスクレイパーを防ぐ\n書体「Sans AI」",
+          "body": "Sans AIは文字を無作為なUnicodeに変え、スクレイパーに無意味な文字列だけ残す。",
+          "mini_headline": "AIを防ぐ書体Sans AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "「Sans AI」は、見た目の字形と裏側のコードを切り離し、AIによる無断のデータ収集を防ぐタイポグラフィベースのセキュリティツールだ。オーストラリアのRMIT大学メディア・コミュニケーション学部と、フィンランド・ヘルシンキのタイプデザインスタジオ「Public Letters」が、オーストラリア作家組合(AWG)、TBWAメルボルンと協力して発表した。"
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Eino KorkalaとDaniel Coullが設計したSans AIは、画面に表示されるグリフとUnicodeを異なる形で対応させた。Chrome拡張機能や専用の変換ツールで保護処理を行うと、各文字にランダムなコードが割り当てられ、その文書専用の複製Webフォントが生成される。人は文字を自然に読めるが、コード値で文章を収集するAIボットは意味不明な文字列しか取得できない。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "Sans AIを適用した文章が、AIクローリングボットには解読不能な文字列として収集される様子を視覚化したグラフィック。出典 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "造形面では、1960年代のIBM「Selectric」タイプライター用の等幅書体を復刻しており、Courierと寸法が一致する。4つのスタイルと、オーストラリア先住民の言語の特殊文字を含む395字の文字セットで構成され、すべての変換は外部サーバーを使わずユーザーのコンピューター内だけで行われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "保護したい文章をドラッグし、右クリックで文字コードをかき混ぜて隠す段階。出典 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "画面キャプチャーまでは防げず、スクリーンリーダーなどのアクセシビリティ機能と衝突する点は課題だ。RMITはスクリーンリーダーとの互換性の改善を進めており、それまでは学内の学生向け学習資料にこの書体を使わないよう勧めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "阻挡AI爬虫的\n字体Sans AI",
+          "body": "Sans AI把字符换成随机Unicode，爬虫只能抓到毫无意义的字符串。",
+          "mini_headline": "防AI字体Sans AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "“Sans AI”是一款基于字体排印的安全工具，它把可见的字形与背后的代码分离，以阻止AI未经授权收集数据。该工具由澳大利亚RMIT大学媒体与传播学院和芬兰赫尔辛基的字体设计工作室“Public Letters”联合推出，合作方还有澳大利亚作家协会（AWG）和TBWA墨尔本。"
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Sans AI由Eino Korkala和Daniel Coull设计，让屏幕上显示的字形与Unicode编码错位对应。用户通过Chrome扩展或专用转换器进行保护处理后，每个字符都会被分配一个随机编码，并生成仅供该文档使用的复制网页字体。人能正常阅读这些文字，但按编码值抓取句子的AI机器人只能抓到一堆乱码。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "示意图：使用Sans AI的文字被AI爬虫机器人抓取后成为无法解读的乱码。来源 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "在造型上，它复刻了1960年代IBM“Selectric”打字机所用的等宽字体，规格与Courier一致。字体包含4种样式和395个字符，其中有澳大利亚原住民语言的特殊字符；所有转换都只在用户电脑本地进行，不经过外部服务器。"
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "选中要保护的文字，单击鼠标右键打乱并隐藏字符编码的步骤。来源 RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "它无法阻止截屏，与屏幕阅读器等无障碍功能存在冲突也是待解决的问题。RMIT正在改进与屏幕阅读器的兼容性，在此之前建议校内面向学生的学习资料不要使用这款字体。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Sans AI, la tipografía que\nfrena a los scrapers de AI",
+          "body": "Sans AI cambia las letras por Unicode aleatorio y a los scrapers solo les deja cadenas sin sentido.",
+          "mini_headline": "Sans AI, la tipografía que frena a la AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "‘Sans AI’ es una herramienta de seguridad basada en la tipografía que separa la forma visible de las letras del código que hay detrás para bloquear la recopilación no autorizada de datos por parte de la AI. La presentaron la Escuela de Medios y Comunicación de la universidad australiana RMIT y el estudio de diseño tipográfico ‘Public Letters’, de Helsinki (Finlandia), en colaboración con el Gremio de Escritores de Australia (AWG) y TBWA Melbourne."
+              },
+              {
+                "t": "video",
+                "yt": "Zg4Y4iAKcc4"
+              },
+              {
+                "t": "p",
+                "x": "Diseñada por Eino Korkala y Daniel Coull, Sans AI vincula de forma distinta los glifos que se ven en pantalla y sus valores Unicode. Al proteger un texto con la extensión de Chrome o con un conversor propio, se asigna un código aleatorio a cada letra y se genera una fuente web clonada exclusiva para ese documento. Las personas leen el texto con normalidad, pero los bots de AI que recopilan frases por su valor de código solo se llevan galimatías."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+                "cap": "Gráfico que muestra cómo un texto con Sans AI llega a los bots de rastreo de AI como un galimatías indescifrable. Fuente: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "En lo formal, recupera una tipografía monoespaciada de la década de 1960 para la máquina de escribir ‘Selectric’ de IBM y coincide en métricas con Courier. Consta de 4 estilos y un juego de 395 caracteres que incluye caracteres especiales de lenguas aborígenes australianas, y toda la conversión se hace solo en el ordenador del usuario, sin servidores externos."
+              },
+              {
+                "t": "img",
+                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+                "cap": "Paso en el que se arrastra el texto que se quiere proteger y, con un clic derecho, se mezclan y ocultan los códigos de sus caracteres. Fuente: RMIT University"
+              },
+              {
+                "t": "p",
+                "x": "No puede impedir las capturas de pantalla, y el conflicto con funciones de accesibilidad como los lectores de pantalla sigue pendiente. RMIT trabaja en mejorar la compatibilidad con lectores de pantalla y, mientras tanto, recomienda no usar la tipografía en materiales de estudio para sus estudiantes."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cintoo-ai-studio-mcp",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
+      "body": "Cintoo AI Studio와 MCP가 P&ID 도면과 3D 스캔을 잇는다.",
+      "mini_headline": "Cintoo, 도면과 스캔 연결",
+      "tool": "Text-to-CAD",
+      "source": "Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+          },
+          {
+            "t": "p",
+            "x": "Cintoo가 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다. 산업 현장 팀이 엔지니어링 도면과 시설 3D 스캔을 연결하도록 돕는 도구다."
+          },
+          {
+            "t": "p",
+            "x": "커넥터를 쓰면 이미 쓰던 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 붙이고, 자연어로 물어 자산을 찾고, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "팀은 AI Studio에서 Cintoo 안에 맞춤형 애플리케이션을 만들어 호스팅하고, 기존 권한을 그대로 둔 채 동료와 협력업체에 공유한다."
+          },
+          {
+            "t": "p",
+            "x": "첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설을 겨냥했다. 배관 계장도를 읽고 3D 스캔에서 설비를 찾아낸 뒤 도면 태그를 실제 자산과 잇는다."
+          },
+          {
+            "t": "p",
+            "x": "엔지니어가 도면에서 밸브를 고르면 스캔된 시설 안의 위치가 관련 문서와 함께 뜬다. 팀은 단계마다 결과를 검토하고 고칠 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Cintoo는 AI Studio로 만든 애플리케이션이 실행할 때마다 대규모 언어 모델 토큰을 쓰지 않아도 되고, 프로젝트 데이터는 자사 플랫폼 밖으로 나가지 않는다고 설명한다."
+          },
+          {
+            "t": "p",
+            "x": "회사는 고객의 초기 프로젝트를 돕기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 석유·가스 기업 여러 곳이 이미 얼리 액세스에 들어왔다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Cintoo AI Studio links\ndrawings to 3D scans",
+          "body": "Cintoo's AI Studio and MCP connector link P&ID drawings to 3D scans so teams can query both through AI assistants.",
+          "mini_headline": "Cintoo links\ndrawings to scans",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo has introduced AI Studio and a Model Context Protocol (MCP) connector to help industrial teams connect engineering drawings with 3D scans of their facilities."
+              },
+              {
+                "t": "p",
+                "x": "The connector allows users to connect existing AI assistants to reality capture and BIM/CAD data, find assets using natural-language queries and automate quality control and asset management workflows."
+              },
+              {
+                "t": "p",
+                "x": "AI Studio enables teams to build and host custom applications within Cintoo, sharing them with colleagues and contractors under their existing permissions."
+              },
+              {
+                "t": "p",
+                "x": "The company’s initial contextualization applications are designed for oil and gas facilities. They read piping and instrumentation diagrams, identify equipment in 3D scans and link drawing tags to physical assets."
+              },
+              {
+                "t": "p",
+                "x": "Engineers can select a valve on a drawing and view its location in the scanned facility alongside related documentation. Teams can review and correct the results at each stage."
+              },
+              {
+                "t": "p",
+                "x": "Dominique Pouliquen, CEO of Cintoo: “Our customers already have AI assistants that they use and trust but these lack an accurate picture of their sites.”"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo says applications built in AI Studio can operate without consuming large language model tokens each time they are used, while project data remains within its platform."
+              },
+              {
+                "t": "p",
+                "x": "The company has established an AI Solutions Team in Europe and the US to support customers with their initial projects. Several oil and gas companies have already participated in early access, according to Cintoo."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
+          "body": "Cintoo AI Studio와 MCP가 P&ID 도면과 3D 스캔을 잇는다.",
+          "mini_headline": "Cintoo, 도면과 스캔 연결",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo가 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다. 산업 현장 팀이 엔지니어링 도면과 시설 3D 스캔을 연결하도록 돕는 도구다."
+              },
+              {
+                "t": "p",
+                "x": "커넥터를 쓰면 이미 쓰던 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 붙이고, 자연어로 물어 자산을 찾고, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "팀은 AI Studio에서 Cintoo 안에 맞춤형 애플리케이션을 만들어 호스팅하고, 기존 권한을 그대로 둔 채 동료와 협력업체에 공유한다."
+              },
+              {
+                "t": "p",
+                "x": "첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설을 겨냥했다. 배관 계장도를 읽고 3D 스캔에서 설비를 찾아낸 뒤 도면 태그를 실제 자산과 잇는다."
+              },
+              {
+                "t": "p",
+                "x": "엔지니어가 도면에서 밸브를 고르면 스캔된 시설 안의 위치가 관련 문서와 함께 뜬다. 팀은 단계마다 결과를 검토하고 고칠 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo는 AI Studio로 만든 애플리케이션이 실행할 때마다 대규모 언어 모델 토큰을 쓰지 않아도 되고, 프로젝트 데이터는 자사 플랫폼 밖으로 나가지 않는다고 설명한다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 고객의 초기 프로젝트를 돕기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 석유·가스 기업 여러 곳이 이미 얼리 액세스에 들어왔다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Cintoo、図面と3D\nAI Studioで連結",
+          "body": "CintooのAI StudioとMCPコネクタがP&ID図面を3Dスキャンと結ぶ。",
+          "mini_headline": "Cintoo、図面とスキャンを連結",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintooは、産業分野のチームがエンジニアリング図面と施設の3Dスキャンを結び付けられるよう、AI StudioとModel Context Protocol(MCP)コネクタを発表した。"
+              },
+              {
+                "t": "p",
+                "x": "このコネクタにより、ユーザーは既存のAIアシスタントをリアリティキャプチャやBIM/CADのデータに接続し、自然言語の問い合わせで資産を検索し、品質管理や資産管理のワークフローを自動化できる。"
+              },
+              {
+                "t": "p",
+                "x": "AI Studioでは、チームがCintoo内でカスタムアプリケーションを構築・ホストし、既存の権限のまま同僚や協力会社と共有できる。"
+              },
+              {
+                "t": "p",
+                "x": "同社の最初のコンテキスト化アプリケーションは石油・ガス施設向けに設計されている。配管計装図を読み取り、3Dスキャン内の機器を特定し、図面上のタグを実際の資産に結び付ける。"
+              },
+              {
+                "t": "p",
+                "x": "エンジニアは図面上のバルブを選択し、スキャンされた施設内での位置を関連文書とともに確認できる。チームは各段階で結果を確認し、修正できる。"
+              },
+              {
+                "t": "p",
+                "x": "CintooのCEO、Dominique Pouliquenは「顧客はすでに日常的に使い、信頼しているAIアシスタントを持っているが、それらは現場の正確な姿を把握していない」と語る。"
+              },
+              {
+                "t": "p",
+                "x": "Cintooによると、AI Studioで構築したアプリケーションは使うたびに大規模言語モデルのトークンを消費することなく動作し、プロジェクトデータは同社のプラットフォーム内にとどまる。"
+              },
+              {
+                "t": "p",
+                "x": "同社は顧客の初期プロジェクトを支援するため、欧州とUS(米国)にAI Solutions Teamを設置した。Cintooによれば、すでに複数の石油・ガス企業がアーリーアクセスに参加している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Cintoo把图纸与3D\n扫描连进AI Studio",
+          "body": "Cintoo的AI Studio与MCP连接器把P&ID图纸和3D扫描连在一起。",
+          "mini_headline": "Cintoo连接图纸与扫描",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo推出了AI Studio和Model Context Protocol（MCP）连接器，帮助工业团队把工程图纸与设施的3D扫描关联起来。"
+              },
+              {
+                "t": "p",
+                "x": "借助该连接器，用户可以把现有的AI助手接入实景采集数据和BIM/CAD数据，用自然语言查询查找资产，并让质量控制和资产管理工作流自动化。"
+              },
+              {
+                "t": "p",
+                "x": "AI Studio让团队能在Cintoo内构建和托管定制应用，并按现有权限与同事和承包商共享。"
+              },
+              {
+                "t": "p",
+                "x": "该公司首批情境化应用面向油气设施设计，能读取管道及仪表流程图，在3D扫描中识别设备，并把图纸标签与实物资产关联。"
+              },
+              {
+                "t": "p",
+                "x": "工程师可以在图纸上选中一个阀门，查看它在扫描设施中的位置以及相关文档。团队可以在每个阶段审核并修正结果。"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo CEO Dominique Pouliquen表示：“我们的客户已经有了自己在用、也信任的AI助手，但这些助手缺乏对其现场的准确认识。”"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo称，在AI Studio中构建的应用每次使用时无需消耗大语言模型token即可运行，项目数据也始终留在其平台内。"
+              },
+              {
+                "t": "p",
+                "x": "该公司已在欧洲和美国（US）组建AI Solutions Team，支持客户开展首批项目。据Cintoo介绍，已有多家油气公司参与了早期试用。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cintoo AI Studio enlaza\nplanos con escaneos 3D",
+          "body": "AI Studio y el conector MCP de Cintoo enlazan planos P&ID con escaneos 3D para consultarlos con asistentes de AI.",
+          "mini_headline": "Cintoo enlaza planos y escaneos",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo ha presentado AI Studio y un conector Model Context Protocol (MCP) para ayudar a los equipos industriales a vincular los planos de ingeniería con los escaneos 3D de sus instalaciones."
+              },
+              {
+                "t": "p",
+                "x": "El conector permite conectar los asistentes de AI existentes con datos de captura de la realidad y de BIM/CAD, localizar activos mediante consultas en lenguaje natural y automatizar flujos de control de calidad y gestión de activos."
+              },
+              {
+                "t": "p",
+                "x": "AI Studio permite a los equipos crear y alojar aplicaciones personalizadas dentro de Cintoo y compartirlas con colegas y contratistas según sus permisos actuales."
+              },
+              {
+                "t": "p",
+                "x": "Las primeras aplicaciones de contextualización de la empresa están pensadas para instalaciones de petróleo y gas. Leen diagramas de tuberías e instrumentación, identifican equipos en los escaneos 3D y vinculan las etiquetas de los planos con los activos físicos."
+              },
+              {
+                "t": "p",
+                "x": "Los ingenieros pueden seleccionar una válvula en un plano y ver su ubicación en la instalación escaneada junto con la documentación relacionada. Los equipos pueden revisar y corregir los resultados en cada etapa."
+              },
+              {
+                "t": "p",
+                "x": "Dominique Pouliquen, CEO de Cintoo: “Nuestros clientes ya tienen asistentes de AI que usan y en los que confían, pero a estos les falta una imagen precisa de sus emplazamientos”."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo afirma que las aplicaciones creadas en AI Studio pueden funcionar sin consumir tokens de modelos de lenguaje grandes cada vez que se usan, y que los datos del proyecto permanecen dentro de su plataforma."
+              },
+              {
+                "t": "p",
+                "x": "La empresa ha creado un AI Solutions Team en Europa y Estados Unidos (US) para apoyar a los clientes en sus primeros proyectos. Según Cintoo, varias empresas de petróleo y gas ya han participado en el acceso anticipado."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
+          "body": "Cintoo AI Studio와 MCP가 P&ID 도면을 3D 스캔과 잇는다.",
+          "mini_headline": "Cintoo, 도면과 스캔 연결",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo가 산업 현장 팀이 엔지니어링 도면과 시설의 3D 스캔을 연결하도록 돕는 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다."
+              },
+              {
+                "t": "p",
+                "x": "이 커넥터로 사용자는 기존 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 연결하고, 자연어 질의로 자산을 찾으며, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "AI Studio에서는 팀이 Cintoo 안에서 맞춤형 애플리케이션을 만들고 호스팅하며, 기존 권한 그대로 동료와 협력업체에 공유할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "회사의 첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설용으로 설계됐다. 배관 계장도를 읽고, 3D 스캔에서 설비를 식별해 도면 태그를 실제 자산과 연결한다."
+              },
+              {
+                "t": "p",
+                "x": "엔지니어는 도면에서 밸브를 선택해 스캔된 시설 안의 위치를 관련 문서와 함께 볼 수 있다. 팀은 단계마다 결과를 검토하고 바로잡을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo는 AI Studio로 만든 애플리케이션이 쓸 때마다 대규모 언어 모델 토큰을 소모하지 않고도 작동하며, 프로젝트 데이터는 자사 플랫폼 안에 머문다고 설명한다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 고객의 초기 프로젝트를 지원하기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 이미 여러 석유·가스 기업이 얼리 액세스에 참여했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Cintoo、図面と3D\nAI Studioで連結",
+          "body": "CintooのAI StudioとMCPコネクタがP&ID図面を3Dスキャンと結ぶ。",
+          "mini_headline": "Cintoo、図面とスキャンを連結",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintooは、産業分野のチームがエンジニアリング図面と施設の3Dスキャンを結び付けられるよう、AI StudioとModel Context Protocol(MCP)コネクタを発表した。"
+              },
+              {
+                "t": "p",
+                "x": "このコネクタにより、ユーザーは既存のAIアシスタントをリアリティキャプチャやBIM/CADのデータに接続し、自然言語の問い合わせで資産を検索し、品質管理や資産管理のワークフローを自動化できる。"
+              },
+              {
+                "t": "p",
+                "x": "AI Studioでは、チームがCintoo内でカスタムアプリケーションを構築・ホストし、既存の権限のまま同僚や協力会社と共有できる。"
+              },
+              {
+                "t": "p",
+                "x": "同社の最初のコンテキスト化アプリケーションは石油・ガス施設向けに設計されている。配管計装図を読み取り、3Dスキャン内の機器を特定し、図面上のタグを実際の資産に結び付ける。"
+              },
+              {
+                "t": "p",
+                "x": "エンジニアは図面上のバルブを選択し、スキャンされた施設内での位置を関連文書とともに確認できる。チームは各段階で結果を確認し、修正できる。"
+              },
+              {
+                "t": "p",
+                "x": "CintooのCEO、Dominique Pouliquenは「顧客はすでに日常的に使い、信頼しているAIアシスタントを持っているが、それらは現場の正確な姿を把握していない」と語る。"
+              },
+              {
+                "t": "p",
+                "x": "Cintooによると、AI Studioで構築したアプリケーションは使うたびに大規模言語モデルのトークンを消費することなく動作し、プロジェクトデータは同社のプラットフォーム内にとどまる。"
+              },
+              {
+                "t": "p",
+                "x": "同社は顧客の初期プロジェクトを支援するため、欧州とUS(米国)にAI Solutions Teamを設置した。Cintooによれば、すでに複数の石油・ガス企業がアーリーアクセスに参加している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Cintoo把图纸与3D\n扫描连进AI Studio",
+          "body": "Cintoo的AI Studio与MCP连接器把P&ID图纸和3D扫描连在一起。",
+          "mini_headline": "Cintoo连接图纸与扫描",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo推出了AI Studio和Model Context Protocol（MCP）连接器，帮助工业团队把工程图纸与设施的3D扫描关联起来。"
+              },
+              {
+                "t": "p",
+                "x": "借助该连接器，用户可以把现有的AI助手接入实景采集数据和BIM/CAD数据，用自然语言查询查找资产，并让质量控制和资产管理工作流自动化。"
+              },
+              {
+                "t": "p",
+                "x": "AI Studio让团队能在Cintoo内构建和托管定制应用，并按现有权限与同事和承包商共享。"
+              },
+              {
+                "t": "p",
+                "x": "该公司首批情境化应用面向油气设施设计，能读取管道及仪表流程图，在3D扫描中识别设备，并把图纸标签与实物资产关联。"
+              },
+              {
+                "t": "p",
+                "x": "工程师可以在图纸上选中一个阀门，查看它在扫描设施中的位置以及相关文档。团队可以在每个阶段审核并修正结果。"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo CEO Dominique Pouliquen表示：“我们的客户已经有了自己在用、也信任的AI助手，但这些助手缺乏对其现场的准确认识。”"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo称，在AI Studio中构建的应用每次使用时无需消耗大语言模型token即可运行，项目数据也始终留在其平台内。"
+              },
+              {
+                "t": "p",
+                "x": "该公司已在欧洲和美国（US）组建AI Solutions Team，支持客户开展首批项目。据Cintoo介绍，已有多家油气公司参与了早期试用。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cintoo AI Studio enlaza\nplanos con escaneos 3D",
+          "body": "AI Studio y el conector MCP de Cintoo enlazan planos P&ID con escaneos 3D para consultarlos con asistentes de AI.",
+          "mini_headline": "Cintoo enlaza planos y escaneos",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+              },
+              {
+                "t": "p",
+                "x": "Cintoo ha presentado AI Studio y un conector Model Context Protocol (MCP) para ayudar a los equipos industriales a vincular los planos de ingeniería con los escaneos 3D de sus instalaciones."
+              },
+              {
+                "t": "p",
+                "x": "El conector permite conectar los asistentes de AI existentes con datos de captura de la realidad y de BIM/CAD, localizar activos mediante consultas en lenguaje natural y automatizar flujos de control de calidad y gestión de activos."
+              },
+              {
+                "t": "p",
+                "x": "AI Studio permite a los equipos crear y alojar aplicaciones personalizadas dentro de Cintoo y compartirlas con colegas y contratistas según sus permisos actuales."
+              },
+              {
+                "t": "p",
+                "x": "Las primeras aplicaciones de contextualización de la empresa están pensadas para instalaciones de petróleo y gas. Leen diagramas de tuberías e instrumentación, identifican equipos en los escaneos 3D y vinculan las etiquetas de los planos con los activos físicos."
+              },
+              {
+                "t": "p",
+                "x": "Los ingenieros pueden seleccionar una válvula en un plano y ver su ubicación en la instalación escaneada junto con la documentación relacionada. Los equipos pueden revisar y corregir los resultados en cada etapa."
+              },
+              {
+                "t": "p",
+                "x": "Dominique Pouliquen, CEO de Cintoo: “Nuestros clientes ya tienen asistentes de AI que usan y en los que confían, pero a estos les falta una imagen precisa de sus emplazamientos”."
+              },
+              {
+                "t": "p",
+                "x": "Cintoo afirma que las aplicaciones creadas en AI Studio pueden funcionar sin consumir tokens de modelos de lenguaje grandes cada vez que se usan, y que los datos del proyecto permanecen dentro de su plataforma."
+              },
+              {
+                "t": "p",
+                "x": "La empresa ha creado un AI Solutions Team en Europa y Estados Unidos (US) para apoyar a los clientes en sus primeros proyectos. Según Cintoo, varias empresas de petróleo y gas ya han participado en el acceso anticipado."
               }
             ]
           }

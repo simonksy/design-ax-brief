@@ -8526,6 +8526,138 @@
           "x": "The report was procured under the tender 'Technical assistance for AI safety' and awarded to CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research. No model came through every test cleanly, the tests ran on developer versions rather than consumer apps, and the report itself calls for longer and multilingual testing."
         }
       ]
+    },
+    "marketing/iab-content-taxonomy-32-draft": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+          "cap": "IAB Tech Lab proposes 47 new content categories in Taxonomy 3.2, with GumGum rules for AI tagging"
+        },
+        {
+          "t": "p",
+          "x": "IAB Tech Lab on December 7 opened a draft update of the category list that advertising systems use to describe web pages, videos and podcasts for public comment, adding 47 categories and a separate rulebook written to be read by AI models as well as by people."
+        },
+        {
+          "t": "p",
+          "x": "Content Taxonomy 3.2 grows from 704 to 751 rows, keeps every existing category ID and the 37 top-level categories, and fills three empty branches: Crime (6), Disasters (5) and Law (10). Row 381 is renamed \"Accidents, Tragedies, and Disasters.\""
+        },
+        {
+          "t": "p",
+          "x": "The roughly 12,000-word descriptions document, contributed by GumGum, adds inclusion and exclusion rules and 185 example passages; IAB Tech Lab says it \"works as prompt context or as material for evaluation and fine-tuning.\" Most automated contextual targeting and brand suitability tools start from this taxonomy."
+        },
+        {
+          "t": "p",
+          "x": "The article flags inconsistent parent IDs in the Law rows, overlap between Crime and Law guidance, and a removed reference to GARM's brand-safety guidelines. Comments are open until January 8, 2027, via GitHub issue 80 or support@iabtechlab.com."
+        }
+      ]
+    },
+    "marketing/11st-ai-ad-grand-sale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+          "cap": "E-commerce companies are expanding AI (artificial intelligence) use across marketing, from ad production to placement. The photo is a generative AI image related to the article. [Photo=ChatGPT, each company]"
+        },
+        {
+          "t": "p",
+          "x": "E-commerce companies are expanding their use of generative AI beyond product recommendations and search into marketing as a whole, including ad production and placement."
+        },
+        {
+          "t": "p",
+          "x": "In May, 11st used generative AI in its 'Grand 11 Day You Can't Take Your Eyes Off' ad to stage a premise in which Newton, Galileo and Archimedes get absorbed in Grand 11 Day even at their moments of discovery. The budget fell 32% from the previous year, yet video views rose 111% to 19 million, VTR was 2 times higher and SNS CTR 3 times higher."
+        },
+        {
+          "t": "p",
+          "x": "In August, Gmarket launched 'AI Product Ads', in which AI analyzes sales data and purchase tendencies to serve ads and automatically adjust bids. It runs in three modes: integrated, focused and self-managed."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+          "cap": "11st said on the 9th that it won the grand prize in the 'AI Creative' category at the '2026 Korea Digital Advertising Awards.' [Photo=11st]"
+        },
+        {
+          "t": "p",
+          "x": "On the 9th, Cafe24 launched a service that lets online store operators run ChatGPT ads directly from their own store's admin screen. They can also check results such as impressions, clicks, purchase revenue and ROAS."
+        },
+        {
+          "t": "p",
+          "x": "Some observers say it remains to be seen whether these efforts will lead to higher purchase conversion rates and better profitability across the industry."
+        }
+      ]
+    },
+    "marketing/modoo-ai-mileage-ads": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The government is pushing to add a user reward model to 'Everyone's AI', a free AI service for all citizens that officially launches on the 15th. It is an incentive meant to reduce reliance on foreign AI and get people to choose domestic AI."
+        },
+        {
+          "t": "p",
+          "x": "According to the Ministry of Science and ICT and the IT industry, the government is considering giving users mileage, usable like cash, based on how much they use AI or whether they provide data. Data provision and token usage are among the criteria under discussion, and letting users spend accumulated mileage at outside retailers such as shopping malls has also been floated."
+        },
+        {
+          "t": "p",
+          "x": "At a Cabinet meeting on the 1st, President Lee Jae-myung said, \"How about paying a data dividend? It means giving more economic benefits to those who use it more.\""
+        },
+        {
+          "t": "p",
+          "x": "Next year's program budget of 2500억원 was finalized at a National Assembly plenary session on the 2nd. The government believes that renting about 2000 Nvidia GPU B200 chips will let it handle 10 million users a day, but token usage could balloon hundreds of times over when AI agents exchange requests with one another."
+        },
+        {
+          "t": "p",
+          "x": "Although the government has allowed ads and paid premium features, it has not yet disclosed standards for where and how many ads will appear or whether user data can be used for advertising."
+        }
+      ]
+    },
+    "marketing/wpp-cto-agentic-buying-commercial": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+        },
+        {
+          "t": "p",
+          "x": "WPP's buying agent is ready to start trading. The market it's meant to trade with still needs developing, and CTO Stephan Pretorius puts what's left down to the publishers, platforms and processes on the other side of the deal."
+        },
+        {
+          "t": "p",
+          "x": "\"I think it's more commercial work than it is technical work at this point,\" he said. \"The stuff works right? I mean, it works now.\""
+        },
+        {
+          "t": "p",
+          "x": "A significant number of publishers will be using the agent by the middle of 2027, he said, with full coverage in the U.S., the U.K. and Germany, and agentic media buying taking off from 2028. For now the agent is still a test; WPP will share what it has learned early next year."
+        },
+        {
+          "t": "p",
+          "x": "Agents \"do the to and fro that people would've have done over several weeks in a couple of minutes,\" Pretorius said. He expects agentic buying to take off faster in direct IO deals than in programmatic, where decisions take \"like four milliseconds.\""
+        },
+        {
+          "t": "p",
+          "x": "Emarketer expects agentic media transactions to top $5 billion in 2027 and open agent-to-agent buying to exceed $9 billion by 2028."
+        }
+      ]
+    },
+    "marketing/amex-offers-chatgpt-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+          "cap": "Amex cardholders can now add merchant offers mid-chat in ChatGPT, which can suggest them unasked"
+        },
+        {
+          "t": "p",
+          "x": "American Express launched an Amex Offers plugin in ChatGPT on December 11, 2026. Eligible US Card Members can find, review and enroll in offers without leaving the chat, and ChatGPT can also surface personalized offers on its own during shopping-related conversations. Rewards still require a qualifying purchase at the merchant with an eligible Amex card."
+        },
+        {
+          "t": "p",
+          "x": "Amex reported 464 million US enrollments in 2025, though an enrollment does not mean the offer was used. For merchants, Amex Offers is a form of advertising sold alongside Amex Ads, part of commerce media built on purchase data. Unlike OpenAI's paid ChatGPT ads, an Amex offer reaches shoppers through a card-issuer program rather than OpenAI's ad system."
+        },
+        {
+          "t": "p",
+          "x": "“Card Members love Amex Offers because they get personalized value from brands they know and love,” American Express said. The announcement does not say which cards qualify, whether OpenAI is paid, what data the plugin shares, or how unprompted offers are labeled."
+        }
+      ]
     }
   }
 }

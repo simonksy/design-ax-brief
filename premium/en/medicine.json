@@ -7671,6 +7671,115 @@
           "x": "Lawrence Tallon, Chief Executive of the MHRA: “AI-enabled medical devices can improve quickly, and our proposed approach would allow planned changes within clear boundaries.” The draft guidance is open for comment until 12 February 2027."
         }
       ]
+    },
+    "medicine/jama-chatbot-suicide-consensus": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Adults and youths are increasingly confiding in generative AI chatbots for help with suicidal thoughts, but there is no guidance on best practices for chatbot responses to suicide risk disclosure."
+        },
+        {
+          "t": "p",
+          "x": "This online modified Delphi study (February to May 2026) asked 30 contributors, including experts in suicide prevention, digital technologies, AI, and bioethics and people with lived experience, to rate potential chatbot responses across 5 suicide risk scenarios."
+        },
+        {
+          "t": "p",
+          "x": "Contributors reached consensus that validation or support, psychoeducation, and coping strategies were appropriate at low risk, intervention delivery at intermediate risk, and encouragement to reach out to close others and to human clinicians across risk scenarios."
+        },
+        {
+          "t": "p",
+          "x": "Facilitating connections to crisis resources was considered appropriate at higher risk; alerting emergency contacts or emergency services only when risk is high or not at all, with more support for these responses among youths than adults. Taxonomies of potential harms, benefits, and contexts were generated."
+        },
+        {
+          "t": "p",
+          "x": "This statement provides guidance for the development of chatbots and relevant policies pending additional research."
+        }
+      ]
+    },
+    "medicine/emory-liver-radiomics-hf": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+        },
+        {
+          "t": "p",
+          "x": "An AI tool that analyzes liver tissue images captured on routine heart scans identified people at higher risk of developing heart failure, including some who would have otherwise been considered low risk, according to a new study of more than 59,000 adults led by Emory University."
+        },
+        {
+          "t": "p",
+          "x": "Researchers developed a Liver Radiomics Score (LRS) using AI to analyze 954 imaging features from the portion of the liver imaged on coronary artery calcium (CAC) CT scans. Trained on over 9,000 participants from University Hospitals' CLARIFY program, it was evaluated on 59,237 individuals, including an external cohort of 13,209 patients at Houston Methodist."
+        },
+        {
+          "t": "p",
+          "x": "People with no detectable coronary calcium but a high liver score had 2.44 times the risk of developing heart failure, according to the findings published in the European Heart Journal."
+        },
+        {
+          "t": "p",
+          "x": "“Every CT scan captures far more information than we currently use, and AI lets us extract that value at no additional cost to the patient,” said lead researcher Dr. Gourav Modanwal, who cautions that prospective studies must still show whether earlier identification reduces hospitalizations and costs."
+        }
+      ]
+    },
+    "medicine/npj-ultrasound-llm-priors": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Clinical text may alter multimodal large language model interpretation of unchanged ultrasound images. The study evaluated 780 BUSI breast images and 375 CAMUS cardiac frames; the GPT analysis comprised 11 conditions and 12,705 outputs."
+        },
+        {
+          "t": "p",
+          "x": "In GPT, weak and strong reassuring priors changed 36.7% and 55.9% of BUSI labels, while weak and strong alarm priors changed 21.0% and 54.2%. Both authority conditions converted uncertain CAMUS outputs to definite labels in 99.5% of all frames, without ensuring correctness."
+        },
+        {
+          "t": "p",
+          "x": "In a DeepSeek replication against a matched neutral comparator, strong reassuring and alarm cues changed 30.6% and 80.4% of BUSI labels and 65.1% and 82.1% of CAMUS labels."
+        },
+        {
+          "t": "p",
+          "x": "The authors say these controlled findings do not establish inappropriate use of accurate clinical context, and that evaluation should assess sensitivity to accompanying text and preservation of expressed uncertainty or abstention alongside diagnostic accuracy."
+        }
+      ]
+    },
+    "medicine/knowtex-trials-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+        },
+        {
+          "t": "p",
+          "x": "Artificial intelligence company Knowtex announced Wednesday the launch of a clinical trials tool that screens and matches patients in real time before or at the point of care."
+        },
+        {
+          "t": "p",
+          "x": "Knowtex’s Clinical Trials Agent screens patients’ electronic health record (EHR) data against trial inclusion and exclusion criteria and can match patients to active clinical trials during visits. Executives say it is the first AI solution for auto-screening and matching patients in clinical trials."
+        },
+        {
+          "t": "p",
+          "x": "The tool runs on the same platform as Knowtex’s AI assistant for clinicians. The company initially focused on community oncology; its platform now extends across more than 200 specialties."
+        },
+        {
+          "t": "p",
+          "x": "Several customers are piloting the tool, including a large multi-site community oncology practice in California. “In the last month, it screened more than 15,000 patients and identified more than 400 who were eligible for active trials,” said CTO and co-founder Jocelyn Kang."
+        }
+      ]
+    },
+    "medicine/fda-seehafer-genai-postmarket": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
+          "cap": "Jared Seehafer, FDA deputy commissioner for technology (Enzyme)"
+        },
+        {
+          "t": "p",
+          "x": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology …"
+        },
+        {
+          "t": "p",
+          "x": "FDA's Jared Seehafer says enhanced postmarket monitoring will be key for generative AI medical devices, with formal guidance expected by fiscal year 2027."
+        }
+      ]
     }
   }
 }

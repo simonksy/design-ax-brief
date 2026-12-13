@@ -16327,6 +16327,161 @@
           "cap": "Blenderのプリビズから完成ショットまで。"
         }
       ]
+    },
+    "design/sitepeel-designmd-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+        },
+        {
+          "t": "p",
+          "x": "DESIGN.mdは、GoogleがStitchとともに公開した形式でデザインシステムを記述するMarkdownファイルだ。これによりAIコーディングエージェントは雰囲気(vibe)ではなく仕様に沿って画面を組み立てる。2026年12月13日にProduct Huntに登場したSitepeelは、実際のウェブサイトを計測してこのファイルを生成する。"
+        },
+        {
+          "t": "p",
+          "x": "sitepeel.devの無料ジェネレーターにリンクを貼り付けると、実際にレンダリングされた値を計測する。対象は計算後の色、タイプスケール、余白、角丸の半径、影、ホバー状態だ。ビジュアルスタイルガイドに加え、公式リンターを通過するDESIGN.mdが得られる。ライブラリには既製のブランドファイルが409件そろう。"
+        },
+        {
+          "t": "p",
+          "x": "無料のChrome拡張機能は、ログインが必要なページも含め、あらゆるページで15のツールを一つのドックにまとめる。無料のMCPサーバーもあり、コーディングエージェントが公開サイトのDESIGN.md、クローン用プロンプト、フォント、色、技術スタックを自ら取得できる。"
+        },
+        {
+          "t": "p",
+          "x": "Sitepeelによると、生成されたDESIGN.mdは公開ページを独自に計測したものであり、そのサイトの公式デザインシステムではない。学習やプロトタイプに使うべきで、他社ブランドの複製を公開するために使うものではない。"
+        }
+      ]
+    },
+    "design/mixfont-slop-sans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Mixfontが、AIで作ったポスターで見かけるような文字を手で描き、書体「Slop Sans」を制作した。Mixfontはこの書体を「AIがいちばん好きなフォントを、これからは人間も使える」という冗談で紹介している。文字ごとに少しずつずれた比率と粗い印象を生かすため、制作者は一文字ずつ自ら設計し、検証した。"
+        },
+        {
+          "t": "p",
+          "x": "書体の性格は見本の文章にも表れている。標準のウェイトには「目標によって異なります」という回答を、太字には「私は大規模言語モデルです」という自己紹介を入れた。イタリックの見本は「例をもう一つお見せしましょうか?」という問いで終わる。文字の形は画像生成AIから、その文字で読む文章はチャットボットの口調から取っている。"
+        },
+        {
+          "t": "p",
+          "x": "Slop Sansは、ポスターに焼き付いた文字を編集できるテキストに移し替えた。デザイナーは好きな文言を入力し、ウェイトを200から700まで調整でき、傾きの度合いも変えられる。英字の大文字・小文字と数字、アクセント付きのラテン文字などを含め、計322字を収める。ハングルは対象外だ。"
+        },
+        {
+          "t": "p",
+          "x": "公式ページでは、同じ文章のサイズや字間を変えたり、文字表から一文字を選んで拡大表示したりできる。MixfontはSlop SansをSIL Open Font Licenseで無料配布している。"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/sans-ai-rmit-typeface": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "「Sans AI」は、見た目の字形と裏側のコードを切り離し、AIによる無断のデータ収集を防ぐタイポグラフィベースのセキュリティツールだ。オーストラリアのRMIT大学メディア・コミュニケーション学部と、フィンランド・ヘルシンキのタイプデザインスタジオ「Public Letters」が、オーストラリア作家組合(AWG)、TBWAメルボルンと協力して発表した。"
+        },
+        {
+          "t": "video",
+          "yt": "Zg4Y4iAKcc4"
+        },
+        {
+          "t": "p",
+          "x": "Eino KorkalaとDaniel Coullが設計したSans AIは、画面に表示されるグリフとUnicodeを異なる形で対応させた。Chrome拡張機能や専用の変換ツールで保護処理を行うと、各文字にランダムなコードが割り当てられ、その文書専用の複製Webフォントが生成される。人は文字を自然に読めるが、コード値で文章を収集するAIボットは意味不明な文字列しか取得できない。"
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+          "cap": "Sans AIを適用した文章が、AIクローリングボットには解読不能な文字列として収集される様子を視覚化したグラフィック。出典 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "造形面では、1960年代のIBM「Selectric」タイプライター用の等幅書体を復刻しており、Courierと寸法が一致する。4つのスタイルと、オーストラリア先住民の言語の特殊文字を含む395字の文字セットで構成され、すべての変換は外部サーバーを使わずユーザーのコンピューター内だけで行われる。"
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+          "cap": "保護したい文章をドラッグし、右クリックで文字コードをかき混ぜて隠す段階。出典 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "画面キャプチャーまでは防げず、スクリーンリーダーなどのアクセシビリティ機能と衝突する点は課題だ。RMITはスクリーンリーダーとの互換性の改善を進めており、それまでは学内の学生向け学習資料にこの書体を使わないよう勧めている。"
+        }
+      ]
+    },
+    "design/cintoo-ai-studio-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+        },
+        {
+          "t": "p",
+          "x": "Cintooは、産業分野のチームがエンジニアリング図面と施設の3Dスキャンを結び付けられるよう、AI StudioとModel Context Protocol(MCP)コネクタを発表した。"
+        },
+        {
+          "t": "p",
+          "x": "このコネクタにより、ユーザーは既存のAIアシスタントをリアリティキャプチャやBIM/CADのデータに接続し、自然言語の問い合わせで資産を検索し、品質管理や資産管理のワークフローを自動化できる。"
+        },
+        {
+          "t": "p",
+          "x": "AI Studioでは、チームがCintoo内でカスタムアプリケーションを構築・ホストし、既存の権限のまま同僚や協力会社と共有できる。"
+        },
+        {
+          "t": "p",
+          "x": "同社の最初のコンテキスト化アプリケーションは石油・ガス施設向けに設計されている。配管計装図を読み取り、3Dスキャン内の機器を特定し、図面上のタグを実際の資産に結び付ける。"
+        },
+        {
+          "t": "p",
+          "x": "エンジニアは図面上のバルブを選択し、スキャンされた施設内での位置を関連文書とともに確認できる。チームは各段階で結果を確認し、修正できる。"
+        },
+        {
+          "t": "p",
+          "x": "CintooのCEO、Dominique Pouliquenは「顧客はすでに日常的に使い、信頼しているAIアシスタントを持っているが、それらは現場の正確な姿を把握していない」と語る。"
+        },
+        {
+          "t": "p",
+          "x": "Cintooによると、AI Studioで構築したアプリケーションは使うたびに大規模言語モデルのトークンを消費することなく動作し、プロジェクトデータは同社のプラットフォーム内にとどまる。"
+        },
+        {
+          "t": "p",
+          "x": "同社は顧客の初期プロジェクトを支援するため、欧州とUS(米国)にAI Solutions Teamを設置した。Cintooによれば、すでに複数の石油・ガス企業がアーリーアクセスに参加している。"
+        }
+      ]
+    },
+    "design/google-synthid-c2pa-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
+          "cap": "画像: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google SynthID DetectorはC2PAコンテンツ認証情報も検出できるようになり、AI-generated（AI生成）やAI-edited（AI編集）のメディアをより多く識別し、その制作経緯に関する背景情報も示す。"
+        },
+        {
+          "t": "p",
+          "x": "SynthIDはGoogle-developed（Googleが開発した）電子透かし技術で、アップロードされたファイルがAIで作成・編集されたかを示せるが、現在対応しているのはOpenAI、Nvidia、Kakao、Appleなど一部の企業に限られる。C2PAコンテンツ認証情報は、Adobe PhotoshopやCanon、Nikon、Sonyなどのカメラを含む、より幅広いツールが対応している。ファイルの作成者、作成・編集に使ったアプリやツール、画像に使われた素材、ファイルの変更履歴のタイムラインといった詳細を提供できる。"
+        },
+        {
+          "t": "p",
+          "x": "Googleはブログ投稿で、AI動画・アバタープラットフォームのHeyGenがSynthIDの利用を始めると明らかにした。さらにGoogle Cloudは木曜日から、画像向けのVerify AI APIを一般提供する。Verify AIは画像のピクセルに生成AIの特徴がないかを調べ、「暗号化デジタル署名、認証された署名主体、モデル名、記録された編集履歴」を含むC2PAメタデータを確認する。"
+        }
+      ]
     }
   }
 }

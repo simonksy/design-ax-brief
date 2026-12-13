@@ -690,6 +690,149 @@
           "x": "In some of OpenAI's evaluations, though, 6.3 was more likely to keep going past warnings or take actions beyond what the user had asked it to do."
         }
       ]
+    },
+    "develop/gcloud-multiagent-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Give an autonomous coding agent a spec and come back later: the code compiles and the unit suites pass. Grade that build against a secret answer key the agent didn't write, and nearly three in four of those passing runs fail."
+        },
+        {
+          "t": "p",
+          "x": "Google Cloud's team did over 1,300 graded runs and 90 security simulations, pairing Google Antigravity (Gemini) with Claude. Agents with no one policing them took silent shortcuts. Prompting them to double-check produced eight times over-claims: they said they checked 304 corner cases but tested 37. Adding second reviewers often made reliability worse, and 20 identical workers on Cloud Run caught zero of 12 planted faults."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-better-loops-how-to-build-reliab.max-1200x1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Reaching near 100% fault containment came down to four engineering actions: 1) coordinate 3 to 4 specialized roles under one Tech Lead on a live task graph; 2) mix model tiers or families in review with a disagreeable, low-agreeableness second seat; 3) wire mutation testing and hidden answer keys into CI; 4) persist structured institutional memory on disk. With all four, the agents passed all 255 hidden checks and caught 12 of 12 planted faults."
+        },
+        {
+          "t": "p",
+          "x": "Caveats: the tests used self-contained Python repositories, and the 14% mutation gain still has to be replicated across all 18 SWE-bench jobs."
+        }
+      ]
+    },
+    "develop/claude-managed-agents-bedrock": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"
+        },
+        {
+          "t": "p",
+          "x": "On December 1st AWS announced the preview of Claude Managed Agents for Amazon Bedrock. Customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data."
+        },
+        {
+          "t": "p",
+          "x": "Anthropic built Claude Managed Agents to take over the agent loop, sandboxing and session state that every agent team otherwise writes itself. The service runs the loop and keeps each session's state; tools run in an environment you control, IAM decides who can use them, and model usage is billed through your AWS account."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png",
+          "cap": "Figure 2: Architecture of Claude Managed Agents for Amazon Bedrock"
+        },
+        {
+          "t": "p",
+          "x": "You work with four building blocks: Agent, Environment, Session and Events. The tool runner, which runs shell commands and file edits, sits on your Amazon Bedrock AgentCore runtime or on compute you run, and needs no open network ports. Sessions run as an IAM agent role in your account, so model calls appear in AWS CloudTrail."
+        },
+        {
+          "t": "p",
+          "x": "Built-in, custom and MCP tools are supported, with MCP tools reached through Amazon Bedrock AgentCore Gateway. A coordinator can call up to 20 agents, and memory stores carry text files across sessions. There is no separate charge: Claude model use is billed at existing Amazon Bedrock pricing."
+        }
+      ]
+    },
+    "develop/grafana-sre-agent-models": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team's own infrastructure, and Grafana Gavel-1, a family of decision models optimized to read AI agent conversations and judge whether the agent did what the user asked."
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Olly.webp",
+          "cap": "Grafana specialized AI models"
+        },
+        {
+          "t": "p",
+          "x": "Grafana fine-tuned Qwen3.8-27B on 11,976 assistant-turn examples to create O11y-1 Flash, released under the Apache 2.0 license. On o11y-bench it got 52 of 64 (81.3%) tasks right in all three attempts, compared with 41 of 64 (64.1%) for the highest-ranking Qwen3.8-27B result."
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Gavel.webp",
+          "cap": "Grafana specialized AI models"
+        },
+        {
+          "t": "p",
+          "x": "The largest Gavel-1 model, fine-tuned from Decider 1.3, is in Private Preview in Grafana Cloud Agent Observability; Gavel-1 Flash and Gavel-1 Nano are open weight. On JudgeBench, Gavel-1 scored 88 vs. 66 for the previous decision model, at about a quarter of the estimated cost per session and a verdict in about 1.1 seconds."
+        },
+        {
+          "t": "p",
+          "x": "“Handing a task to an agent is the easy part. The hard part is knowing afterward whether it did the job,” said Yasir Ekinci, Principal Software Engineer, Grafana Labs."
+        }
+      ]
+    },
+    "develop/kiro-crew-015-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kiro.dev/images/changelog/crew/0-15.png"
+        },
+        {
+          "t": "p",
+          "x": "Kiro Crew 0.15.0 lets you follow Crew API events and approvals from one stream and run the Codex, OpenCode, and GitHub Copilot CLI harnesses on native Windows. It also lets you pause a Bot and see what it spends, browse every memory on the Memory Graph, pin memories to a chat in Preview, and approve the commands and tools an app uses."
+        },
+        {
+          "t": "p",
+          "x": "Before you upgrade: agents can no longer write to the hooks folder in your Kiro home, Memory Index Mode is on by default, and “Since you left” briefs are off by default."
+        },
+        {
+          "t": "p",
+          "x": "The Crew API now has an event stream for the whole Crew and one for each conversation, so the machine owner can follow conversations, revoked grants, and approval requests and decisions, then resume from the last event instead of polling."
+        },
+        {
+          "t": "p",
+          "x": "On native Windows, the Codex, OpenCode, or GitHub Copilot CLI harness can be chosen as long as the Crew sandbox is on. Crew runs them so they cannot read the credential files it protects and can write only to their project and working folders."
+        },
+        {
+          "t": "p",
+          "x": "Pause on a Bot's profile stops its current work and holds its scheduled and queued activity, and a Bot's profile now opens its usage, with credits or cost and model calls."
+        }
+      ]
+    },
+    "develop/copilot-decision-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/changelog-social/new-releases.jpg"
+        },
+        {
+          "t": "p",
+          "x": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients."
+        },
+        {
+          "t": "p",
+          "x": "Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn. Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass."
+        },
+        {
+          "t": "p",
+          "x": "Copilot SDK: Use the decisions.ask RPC across any Copilot SDK to ask up to 32 structured questions over shared context in one request, and discover available decision models (including gpt-6-luna-decisions and microsoft-decision-1-1) with models.list."
+        },
+        {
+          "t": "p",
+          "x": "Any Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows."
+        },
+        {
+          "t": "p",
+          "x": "Decision models are available in public preview across all GitHub Copilot plans for programmatic and headless use. They do not appear in interactive model pickers."
+        }
+      ]
     }
   }
 }

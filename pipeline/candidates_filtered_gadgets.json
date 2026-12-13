@@ -1,230 +1,103 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-12T22:00:42Z",
+  "now_iso": "2026-12-13T22:00:38Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "This is the world's first computational AI camera – and other brands should learn a lot from it",
-      "url": "https://www.digitalcameraworld.com/tech/artificial-intelligence/this-is-the-worlds-first-computational-artificial-intelligence-camera-and-other-manufacturers-should-learn-a-lot-from-its-collaborative-skills",
-      "source": "Digital Camera World",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T07:15:00Z",
-      "excerpt": "The Caira pairs a small onboard computer with a Micro Four Thirds sensor and interchangeable lens mount, blending camera hardware with smartphone-style AI processing; DCW argues other camera makers should copy its approach. Feature/analysis, not a new launch.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/AZeNn2k3iPFqcSBC8adEJm-2000-80.jpg"
-    },
-    {
-      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "source": "Tom's Hardware",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T12:35:00Z",
-      "excerpt": "Researcher Xusheng Li used an AI agent to break HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitor models, including Samsung and LG; revoking the keys could cut off owners of those displays.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg"
-    },
-    {
-      "title": "OpenAI's first gadget skips its big reveal this year, with no explanation offered",
-      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
+      "title": "LG’s 2027 TVs may get even more AI, whether you asked for it or not",
+      "url": "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/",
       "source": "Digital Trends",
       "category": "gadgets",
-      "published_iso": "2026-12-11T18:14:22-08:00",
-      "excerpt": "OpenAI confirmed it won't show its first consumer AI device in 2026, and Sam Altman asked reporters not to write about leaks. Digital Trends rounds up what's known about the hardware.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C630&ssl=1"
+      "published_iso": "2026-12-06T23:25:25-08:00",
+      "excerpt": "LG says agentic AI is the main theme for its 2027 TVs, to be shown at The Preview during CES 2027 (Jan 4-8). LG hasn't said which models get it, prices, or whether the AI can be switched off.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C630&ssl=1",
+      "history_match": {
+        "score": 0.151,
+        "date": "2026-12-07",
+        "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+        "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
+        "band": "related"
+      }
     },
     {
-      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
-      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+      "url": "https://www.etnews.com/20261213000103",
+      "source": "전자신문",
+      "category": "gadgets",
+      "published_iso": "2026-12-13T16:37:35+09:00",
+      "excerpt": "EU 개정 제조물책임지침(PLD)을 반영한 독일 새 제조물책임법이 12월 9일 발효돼 OS·펌웨어·앱·AI 자체가 제조물로 명시됐다. 스마트TV·가전 제조사는 출시 후 SW 업데이트와 AI의 지속 학습에 따른 기능 변화까지 결함 책임을 진다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg"
+    },
+    {
+      "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "source": "Samsung Newsroom",
+      "category": "gadgets",
+      "published_iso": "2026-12-03T08:00:00+09:00",
+      "excerpt": "Samsung's First Look event at Wynn/Encore Las Vegas on Jan. 4, 2027 will unveil its 2027 lineup; the invitation's 'i' motif hints at new features of Samsung's upcoming AI-powered TVs. (Librarian note: teaser/invitation, thin on specifics.)",
+      "og_image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/02174817/Samsung-Corporate-CES-2027-The-First-Look_Thumb932-1000x563.jpg"
+    },
+    {
+      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
+      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
       "source": "9to5Google",
       "category": "gadgets",
-      "published_iso": "2026-12-11T20:29:26+00:00",
-      "excerpt": "Rokid is launching a Kickstarter for Rokid Color, AI glasses with color displays in both lenses, Dolby Audio, a 4K camera and a bundled gesture-control smart ring. This is a crowdfunding launch.",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&resize=1200,628",
+      "published_iso": "2026-12-10T00:35:26+00:00",
+      "excerpt": "Best Buy is adding dedicated in-store 'Gemini Lab' spaces showcasing Gemini-powered hardware including Pixel phones, Samsung Galaxy devices and Googlebooks. (Librarian note: retail rollout, weak.)",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
       "history_match": {
-        "score": 0.211,
-        "date": "2026-11-27",
-        "url": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
-        "title": "Ray-Ban and Oakley Meta AI glasses are coming to SA",
+        "score": 0.151,
+        "date": "2026-12-07",
+        "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+        "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
         "band": "related"
       }
     },
     {
-      "title": "Qualcomm's dedicated AI chip could debut in a Xiaomi phone destined for global markets",
-      "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
-      "source": "Android Authority",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T21:06:05+00:00",
-      "excerpt": "A report says Xiaomi will be first to pair Qualcomm's 'Firewheel' dedicated AI coprocessor with a flagship Snapdragon in a phone (codename Leeds) that will also be sold internationally. Unconfirmed report; GSMArena ran the same story.",
-      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Xiaomi-18-Pro-Max-White-3-of-4.jpg",
-      "history_match": {
-        "score": 0.155,
-        "date": "2026-12-05",
-        "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
-        "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
-      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
-      "source": "GSMArena",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T18:02:02+01:00",
-      "excerpt": "Leaked images show a Moto Buds Loop successor with a camera in each earbud, reportedly so Motorola's Qira AI assistant can see what's in front of the wearer. Leak; nothing official yet.",
-      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg",
-      "history_match": {
-        "score": 0.271,
-        "date": "2026-12-01",
-        "url": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
-        "title": "Motorola confirms 21 phones that support Qira with Android 17",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Colorful launches lightest Chinese laptop ever with 12GB RAM, Core 5 315 CPU and it weighs only 888g",
-      "url": "https://www.techradar.com/pro/colorful-launches-lightest-chinese-laptop-ever-with-12gb-ram-core-5-315-cpu-and-yes-it-weighs-only-888g-for-good-luck-of-course",
-      "source": "TechRadar",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T07:00:00Z",
-      "excerpt": "Colorful's Epoch Air 14 SE is an 888g laptop with a dedicated NPU for built-in AI features, priced at $759 and open for pre-order. AI coverage in the body is thin.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/WF6Un77A7aeg78umoSbrw6-1035-80.jpg"
-    },
-    {
-      "title": "We're in a Golden Age of Phone Photography but AI Still Looms",
-      "url": "https://www.cnet.com/tech/mobile/were-in-a-golden-age-of-phone-photography-but-ai-still-looms/",
-      "source": "CNET",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T08:00:17-05:00",
-      "excerpt": "CNET's camera tester looks back on every 2026 phone camera, from the iPhone 18 Pro to the Pixel 11 and S26 Ultra, and at how generative AI editing is changing what a phone photo means. Year-end feature.",
-      "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/iphone-18-pro-pixel-11-s26-ultra-lanxon-6.jpg"
-    },
-    {
-      "title": "Google is giving incoming calls a more personal touch with AI-generated Calling Cards and a dash of Nano Banana",
-      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
-      "source": "Digital Trends",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T11:51:46-08:00",
-      "excerpt": "Google is preparing an AI makeover for Calling Cards in its Phone app, using Nano Banana to turn photos into stylized caller cards. Software feature in development.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C630&ssl=1"
-    },
-    {
-      "title": "Gemini Live redesign now lets you talk and type in real time",
-      "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
-      "source": "9to5Google",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T19:14:06+00:00",
-      "excerpt": "Along with a new model and icon, Google is rolling out a Gemini Live redesign in the Gemini app that lets users talk and type in the same live session. Software only.",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-live-4.jpg?quality=82&strip=all&resize=1200,628",
-      "history_match": {
-        "score": 0.309,
-        "date": "2026-12-03",
-        "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
-        "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Exclusive: Expert RAW is getting filters, and you'll make them in Galaxy Enhance-X",
-      "url": "https://www.sammobile.com/news/expert-raw-getting-filters-make-them-in-enhance-x/",
-      "source": "SamMobile",
-      "category": "gadgets",
-      "published_iso": "2026-12-11T19:44:21+00:00",
-      "excerpt": "Samsung is building a feature that lets users create custom photo filters in Galaxy Enhance-X and apply them while shooting in Expert RAW on Galaxy phones. Software/camera feature exclusive.",
-      "og_image": "https://www.sammobile.com/wp-content/uploads/2026/11/Samsung-Expert-RAW.jpg",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-14",
-        "url": "https://www.sammobile.com/news/geminis-ai-task-automation-will-work-with-dozens-of-apps-on-galaxy-phones/",
-        "title": "Gemini's AI task automation will work with dozens of apps on Galaxy phones",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
-      "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test",
-      "source": "Tom's Guide",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T05:45:00Z",
-      "excerpt": "Tom's Guide tests Google's new Gemini Transcribe speech-to-text models, which handle up to eight hours of audio. Hands-on with a software model.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/gdMGMnkYBauwB6iWXTSBCi-2000-80.jpg",
-      "history_match": {
-        "score": 0.166,
-        "date": "2026-12-03",
-        "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
-        "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
-        "band": "related"
-      }
-    },
-    {
-      "title": "CarPlay now has two different Claude apps",
-      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
-      "source": "9to5Mac",
-      "category": "gadgets",
-      "published_iso": "2026-12-12T15:27:06+00:00",
-      "excerpt": "Anthropic now has two iPhone apps that work with Apple CarPlay, now that Claude Duet for iPhone supports in-car use. In-car AI, software only.",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&resize=1200,628",
-      "history_match": {
-        "score": 0.211,
-        "date": "2026-12-08",
-        "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
-        "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
-        "band": "related"
-      }
-    },
-    {
-      "title": "New AI smart ring records conversations and offers subscription-free transcription",
-      "url": "https://www.notebookcheck.net/New-AI-smart-ring-records-conversations-and-offers-subscription-free-transcription.1475271.0.html",
+      "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
+      "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
       "source": "Notebookcheck",
       "category": "gadgets",
-      "published_iso": "2026-12-12T11:28:00+01:00",
-      "excerpt": "Bkwat's BK-R02A is a 4g titanium smart ring that records conversations and makes AI transcripts, summaries and translations with no subscription (about $332). This is a recorder-type wearable, which today's keywords cap at 0.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/teaser-with-logo.png"
+      "published_iso": "2026-12-10T15:20:00+01:00",
+      "excerpt": "Alongside the new EliteBook X G3i, HP disclosed the NPU performance of Intel's upcoming Nova Lake mobile platform, about 40 percent faster than the current generation. (Librarian note: HP-adjacent; HP Amplify ran 12-10.)",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+      "history_match": {
+        "score": 0.198,
+        "date": "2026-12-02",
+        "url": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
+        "title": "Lenovo reveals pricing for new 14-inch Wildcat Lake laptop with 2.5K 120 Hz display and 1 TB SSD",
+        "band": "related"
+      }
     },
     {
-      "title": "Viture Cyberpunk: Edgerunners 2 XR glasses have 6DoF without the compute puck",
-      "url": "https://9to5google.com/2026/12/10/viture-cyberpunk-edgerunners-2-xr-glasses-have-6dof-without-the-compute-puck/",
-      "source": "9to5Google",
+      "title": "192 GB RAM and USB4 V2 in a compact chassis: New mini workstation arrives with an integrated display",
+      "url": "https://www.notebookcheck.net/192-GB-RAM-and-USB4-V2-in-a-compact-chassis-New-mini-workstation-arrives-with-an-integrated-display.1477269.0.html",
+      "source": "Notebookcheck",
       "category": "gadgets",
-      "published_iso": "2026-12-10T14:22:26+00:00",
-      "excerpt": "Viture's Luma Cyber Ultra Cyberpunk: Edgerunners 2 edition XR glasses get 6DoF tracking with no compute puck, thanks to cameras and an NPU built into the frames. Limited-edition XR hardware; AI is marginal.",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/viture-luma-cyber-ultra-official-render-hero.jpg?quality=82&strip=all&resize=1200,628"
+      "published_iso": "2026-12-13T13:17:00+01:00",
+      "excerpt": "Minix's ER949 mini workstation pairs AMD's Ryzen AI Max+ Pro 495 with 192 GB of LPDDR5X memory and an integrated display, pitched for local AI workloads. (Librarian note: AI angle is the chip/local-AI pitch; borderline.)",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/MINIX-ER949-AI-ULTRA.jpg",
+      "history_match": {
+        "score": 0.15,
+        "date": "2026-11-16",
+        "url": "https://www.techradar.com/pro/your-next-desktop-pc-for-the-price-of-a-ferrari-hp-zgx-fury-packs-in-748gb-ram-and-nvidia-gb300-but-starts-at-usd132-000",
+        "title": "HP ZGX Fury packs in 748GB RAM and Nvidia GB300 — but prices start at $132,000",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
-    "dropped": 1,
-    "kept": 15,
+    "dropped": 2,
+    "kept": 6,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-13",
-      "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
-      "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "MSI’s Compact AI Desktop Packs Up to 128GB of Unified Memory | MSI EdgeMesa N AI",
-      "url": "https://the-gadgeteer.com/2026/11/11/msi-edgemesa-n-ai-desktop/"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Anker’s tiny AI recorder gets voice dictation support with Typeless",
-      "url": "https://www.digitaltrends.com/computing/anker-soundcore-work-typeless-ai-dictation/"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Apple Says HomeView Software Update Coming Next Month With Siri Fix",
-      "url": "https://www.macrumors.com/2026/11/12/apple-plans-homeview-update-with-siri-fix/"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Windows 11 Photos is getting Adobe's generative AI tools in December",
-      "url": "https://www.notebookcheck.net/Windows-11-Photos-is-getting-Adobe-s-generative-AI-tools-in-December.1447789.0.html"
-    },
     {
       "date": "2026-11-14",
       "title": "Your Wear OS watch can now run Meta’s Muse AI agent",
@@ -919,6 +792,31 @@
       "date": "2026-12-12",
       "title": "Matic is making a robot with arms",
       "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
+      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "OpenAI's first gadget skips its big reveal this year, with no explanation offered",
+      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Google is giving incoming calls a more personal touch with AI-generated Calling Cards and a dash of Nano Banana",
+      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
+      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
     }
   ]
 }

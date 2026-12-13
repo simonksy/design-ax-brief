@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "marketing",
   "cards": [
     {
-      "id": "amex-offers-chatgpt-plugin",
+      "id": "amazon-ads-mcp-audiences-delete",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
-      "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
-      "mini_headline": "ChatGPT에 들어온 Amex Offers",
+      "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
+      "body": "Amazon Ads MCP 서버에서 AI 에이전트가 오디언스를 만들고 지운다.",
+      "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
+      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
@@ -19,155 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-            "cap": "Amex 카드 회원은 이제 ChatGPT와 대화하면서 가맹점 혜택을 추가하고, ChatGPT는 묻지 않아도 혜택을 먼저 제안한다"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+            "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 지우게 했다. 지운 오디언스는 영구히 사라진다"
           },
           {
             "t": "p",
-            "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화창을 떠나지 않고 혜택을 찾아보고 검토해 등록한다. ChatGPT가 쇼핑 이야기 도중 개인화된 혜택을 먼저 꺼내기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞게 구매해야 한다."
+            "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가됐다. 이제 AI 어시스턴트는 오디언스를 읽기만 하지 않고 직접 고친다."
           },
           {
             "t": "p",
-            "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록했다고 혜택을 쓴 것은 아니다. 가맹점에게 Amex Offers는 Amex Ads와 함께 팔리는 광고 상품이자, 구매 데이터로 움직이는 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리 Amex 혜택은 OpenAI 광고 시스템이 아닌 카드사 프로그램을 거쳐 쇼핑객에게 닿는다."
+            "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓴다. 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP에서만 된다."
           },
           {
             "t": "p",
-            "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표는 대상 카드가 무엇인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 무슨 표시가 붙는지 밝히지 않았다."
+            "x": "릴리스 노트는 CreateAudience를 \"Sponsored Ads 및 Amazon DSP 광고주\"용 기능으로 소개했다. 그런데 Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주에게만 준다."
+          },
+          {
+            "t": "p",
+            "x": "기능은 모두 베타 딱지를 달았다. 새 오디언스는 PROCESSING 상태로 출발하며 ACTIVE가 될 때까지 타기팅이 안 된다. 국가 코드는 오디언스마다 하나씩 정하는데 만든 뒤에는 못 바꾼다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Amex brings card offers\ninto ChatGPT shopping chats",
-          "body": "Eligible US cardholders can now enroll in Amex Offers mid-chat, and ChatGPT can suggest them while users shop.",
-          "mini_headline": "Amex Offers\nland in ChatGPT",
+          "headline": "Amazon lets AI agents\nbuild and delete audiences",
+          "body": "Amazon's Ads MCP server now lets AI agents create, update and permanently delete targeting audiences, in beta.",
+          "mini_headline": "Amazon AI agents manage audiences",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amex cardholders can now add merchant offers mid-chat in ChatGPT, which can suggest them unasked"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon lets AI agents create and delete ad audiences, and a deleted audience is gone for good"
               },
               {
                 "t": "p",
-                "x": "American Express launched an Amex Offers plugin in ChatGPT on December 11, 2026. Eligible US Card Members can find, review and enroll in offers without leaving the chat, and ChatGPT can also surface personalized offers on its own during shopping-related conversations. Rewards still require a qualifying purchase at the merchant with an eligible Amex card."
+                "x": "On December 10, 2026, Amazon made six Amazon Ads API v1 audience operations \"available to all Amazon Ads API developers\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience and DeleteAudience. Three tools were added to the Amazon Ads MCP server: create_audience, update_audience and delete_audience, so AI assistants can now change audiences as well as read them."
               },
               {
                 "t": "p",
-                "x": "Amex reported 464 million US enrollments in 2025, though an enrollment does not mean the offer was used. For merchants, Amex Offers is a form of advertising sold alongside Amex Ads, part of commerce media built on purchase data. Unlike OpenAI's paid ChatGPT ads, an Amex offer reaches shoppers through a card-issuer program rather than OpenAI's ad system."
+                "x": "Creation accepts batches of 1 to 10; retrieval, updates and deletion accept 1 to 100. Query and lookalike audiences work across Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television and Amazon DSP; dataset, behavioral, combined and event-based audiences are Amazon DSP only."
               },
               {
                 "t": "p",
-                "x": "“Card Members love Amex Offers because they get personalized value from brands they know and love,” American Express said. The announcement does not say which cards qualify, whether OpenAI is paid, what data the plugin shares, or how unprompted offers are labeled."
+                "x": "The release note says CreateAudience serves \"Sponsored Ads and Amazon DSP advertisers,\" while the Get started guide limits creation to Amazon DSP advertisers with edit permission."
+              },
+              {
+                "t": "p",
+                "x": "The operations are labelled beta. A new audience starts in PROCESSING and cannot be targeted until it is ACTIVE; each audience takes one country code that cannot change after creation. Deletion is permanent: \"Not all audience types can be deleted, so check the deletable field first.\" Amazon has not published rate limits, minimum audience sizes or a general availability date."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
-          "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
-          "mini_headline": "ChatGPT에 들어온 Amex Offers",
+          "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
+          "body": "Amazon Ads MCP 서버에서 AI 에이전트가 오디언스를 만들고 지운다.",
+          "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amex 카드 회원은 이제 ChatGPT와 대화하면서 가맹점 혜택을 추가하고, ChatGPT는 묻지 않아도 혜택을 먼저 제안한다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 지우게 했다. 지운 오디언스는 영구히 사라진다"
               },
               {
                 "t": "p",
-                "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화창을 떠나지 않고 혜택을 찾아보고 검토해 등록한다. ChatGPT가 쇼핑 이야기 도중 개인화된 혜택을 먼저 꺼내기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞게 구매해야 한다."
+                "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가됐다. 이제 AI 어시스턴트는 오디언스를 읽기만 하지 않고 직접 고친다."
               },
               {
                 "t": "p",
-                "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록했다고 혜택을 쓴 것은 아니다. 가맹점에게 Amex Offers는 Amex Ads와 함께 팔리는 광고 상품이자, 구매 데이터로 움직이는 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리 Amex 혜택은 OpenAI 광고 시스템이 아닌 카드사 프로그램을 거쳐 쇼핑객에게 닿는다."
+                "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓴다. 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP에서만 된다."
               },
               {
                 "t": "p",
-                "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표는 대상 카드가 무엇인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 무슨 표시가 붙는지 밝히지 않았다."
+                "x": "릴리스 노트는 CreateAudience를 \"Sponsored Ads 및 Amazon DSP 광고주\"용 기능으로 소개했다. 그런데 Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주에게만 준다."
+              },
+              {
+                "t": "p",
+                "x": "기능은 모두 베타 딱지를 달았다. 새 오디언스는 PROCESSING 상태로 출발하며 ACTIVE가 될 때까지 타기팅이 안 된다. 국가 코드는 오디언스마다 하나씩 정하는데 만든 뒤에는 못 바꾼다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amex、カード特典を\nChatGPTの買い物に",
-          "body": "対象のUS会員は会話中にAmex Offersへ登録でき、ChatGPTが提案もする。",
-          "mini_headline": "Amex OffersがChatGPTに",
+          "headline": "AmazonのAIが\nオーディエンスを作成・削除",
+          "body": "Amazon Ads MCPサーバーでAIエージェントがオーディエンスを作成・削除できる。",
+          "mini_headline": "AmazonのAIがオーディエンス管理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amexカード会員はChatGPTの会話中に加盟店の特典を追加でき、ChatGPTは頼まれなくても特典を提案できる"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "AmazonはAIエージェントによる広告オーディエンスの作成と削除を可能にした。削除したオーディエンスは元に戻らない"
               },
               {
                 "t": "p",
-                "x": "American Expressは2026年12月11日、ChatGPT向けにAmex Offersプラグインを公開した。対象となるUSのカード会員(Card Members)は会話を離れずに特典を探し、確認し、登録でき、ChatGPTは買い物に関する会話の中で個人に合わせた特典を自ら示すこともある。特典を受け取るには、引き続き対象のAmexカードで加盟店にて条件を満たす購入をする必要がある。"
+                "x": "Amazonは2026年12月10日、六つのAmazon Ads API v1オーディエンス操作を「すべてのAmazon Ads API開発者が利用可能」にした。QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience、DeleteAudienceである。Amazon Ads MCPサーバーにはcreate_audience、update_audience、delete_audienceの三つのツールが追加され、AIアシスタントはオーディエンスを読み取るだけでなく変更もできるようになった。"
               },
               {
                 "t": "p",
-                "x": "Amexは2025年のUSでの登録数を464 million 件と報告したが、登録は特典が使われたことを意味しない。加盟店にとってAmex OffersはAmex Adsと並んで販売される広告の一形態で、購買データに基づくコマースメディアの一部だ。OpenAIの有料ChatGPT広告と異なり、Amexの特典はOpenAIの広告システムではなくカード発行会社のプログラムを通じて買い物客に届く。"
+                "x": "作成は一度に1〜10件、取得・更新・削除は1〜100件まで扱える。Queryオーディエンスと類似(lookalike)オーディエンスはSponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television、Amazon DSPで使え、データセット、行動、組み合わせ、イベントベースのオーディエンスはAmazon DSP限定である。"
               },
               {
                 "t": "p",
-                "x": "「カード会員(Card Members)は、よく知り愛着のあるブランドから自分に合った価値を得られるので、Amex Offersを気に入っている」とAmerican Expressは述べた。発表では、どのカードが対象か、OpenAIに対価が支払われるか、プラグインがどのデータを共有するか、頼まれずに示される特典にどう表示が付くかは明らかにされていない。"
+                "x": "リリースノートはCreateAudienceが「Sponsored AdsおよびAmazon DSPの広告主」向けだとするが、Get startedガイドは作成を編集権限を持つAmazon DSP広告主に限っている。"
+              },
+              {
+                "t": "p",
+                "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amex把信用卡优惠\n带进ChatGPT购物聊天",
-          "body": "符合条件的US持卡人可在聊天中注册Amex Offers，ChatGPT也会在购物时推荐。",
-          "mini_headline": "Amex Offers登陆ChatGPT",
+          "headline": "Amazon让AI代理\n创建和删除受众",
+          "body": "Amazon Ads MCP服务器现以测试版让AI代理创建、更新并永久删除受众。",
+          "mini_headline": "Amazon AI代理管理受众",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amex持卡人现在可在ChatGPT聊天中添加商户优惠，ChatGPT也可主动推荐这些优惠"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon让AI代理创建和删除广告受众，受众一经删除便永久消失"
               },
               {
                 "t": "p",
-                "x": "American Express于2026年12月11日在ChatGPT中推出Amex Offers插件。符合条件的US Card Members（持卡会员）无需离开聊天即可查找、查看并注册优惠，ChatGPT也会在与购物相关的对话中主动展示个性化优惠。获得奖励仍需使用符合条件的Amex卡在商户完成合格消费。"
+                "x": "2026年12月10日，Amazon将六项Amazon Ads API v1受众操作开放给“所有Amazon Ads API开发者”：QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience和DeleteAudience。Amazon Ads MCP服务器新增三个工具：create_audience、update_audience和delete_audience，AI助手现在不仅能读取受众，也能修改受众。"
               },
               {
                 "t": "p",
-                "x": "Amex称2025年US注册量达464 million 次，但注册并不代表优惠被使用。对商户而言，Amex Offers是与Amex Ads一同销售的一种广告形式，属于基于消费数据的商务媒体。与OpenAI的付费ChatGPT广告不同，Amex优惠通过发卡机构的项目而非OpenAI的广告系统触达购物者。"
+                "x": "创建操作每批支持1至10个，检索、更新和删除每批支持1至100个。Query受众和相似（lookalike）受众适用于Sponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television和Amazon DSP；数据集、行为、组合和基于事件的受众仅限Amazon DSP。"
               },
               {
                 "t": "p",
-                "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
+                "x": "发布说明称CreateAudience面向“Sponsored Ads和Amazon DSP广告主”，而Get started指南则把创建权限限定为拥有编辑权限的Amazon DSP广告主。"
+              },
+              {
+                "t": "p",
+                "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amex lleva ofertas de tarjeta\nal chat de compras de ChatGPT",
-          "body": "Los titulares elegibles en US ya pueden inscribirse en Amex Offers en el chat, y ChatGPT puede sugerirlas al comprar.",
-          "mini_headline": "Amex Offers llega a ChatGPT",
+          "headline": "Amazon deja que agentes AI\ncreen y borren audiencias",
+          "body": "El servidor Ads MCP de Amazon ya permite a agentes AI crear, actualizar y borrar para siempre audiencias, en beta.",
+          "mini_headline": "Agentes AI de Amazon gestionan audiencias",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Los titulares de Amex ya pueden añadir ofertas de comercios en pleno chat en ChatGPT, que puede sugerirlas sin que se las pidan"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon permite que agentes de AI creen y eliminen audiencias publicitarias, y una audiencia eliminada desaparece para siempre"
               },
               {
                 "t": "p",
-                "x": "American Express lanzó un plugin de Amex Offers en ChatGPT el 11 de diciembre de 2026. Los Card Members elegibles de US pueden buscar, revisar e inscribirse en ofertas sin salir del chat, y ChatGPT también puede mostrar por su cuenta ofertas personalizadas durante conversaciones relacionadas con compras. Las recompensas siguen exigiendo una compra que cumpla los requisitos en el comercio con una tarjeta Amex elegible."
+                "x": "El 10 de diciembre de 2026, Amazon puso seis operaciones de audiencias de Amazon Ads API v1 \"a disposición de todos los desarrolladores de Amazon Ads API\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience y DeleteAudience. Se añadieron tres herramientas al servidor Amazon Ads MCP: create_audience, update_audience y delete_audience, de modo que los asistentes de AI ahora pueden modificar audiencias además de leerlas."
               },
               {
                 "t": "p",
-                "x": "Amex informó de 464 million de inscripciones en US en 2025, aunque una inscripción no significa que la oferta se haya usado. Para los comercios, Amex Offers es una forma de publicidad que se vende junto a Amex Ads, parte de los medios de comercio basados en datos de compra. A diferencia de los anuncios pagados de ChatGPT de OpenAI, una oferta de Amex llega a los compradores a través de un programa del emisor de la tarjeta y no del sistema publicitario de OpenAI."
+                "x": "La creación admite lotes de 1 a 10; la recuperación, las actualizaciones y la eliminación admiten de 1 a 100. Las audiencias Query y las similares (lookalike) funcionan en Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television y Amazon DSP; las audiencias de conjuntos de datos, de comportamiento, combinadas y basadas en eventos son exclusivas de Amazon DSP."
               },
               {
                 "t": "p",
-                "x": "“Los Card Members adoran Amex Offers porque obtienen un valor personalizado de marcas que conocen y aprecian”, afirmó American Express. El anuncio no indica qué tarjetas califican, si OpenAI recibe un pago, qué datos comparte el plugin ni cómo se etiquetan las ofertas no solicitadas."
+                "x": "La nota de la versión dice que CreateAudience sirve a \"anunciantes de Sponsored Ads y Amazon DSP\", mientras que la guía Get started limita la creación a anunciantes de Amazon DSP con permiso de edición."
+              },
+              {
+                "t": "p",
+                "x": "Las operaciones están etiquetadas como beta. Una audiencia nueva empieza en PROCESSING y no puede segmentarse hasta que está ACTIVE; cada audiencia lleva un código de país que no puede cambiarse después de crearla. La eliminación es permanente: \"No todos los tipos de audiencia pueden eliminarse, así que compruebe primero el campo deletable\". Amazon no ha publicado límites de tasa, tamaños mínimos de audiencia ni una fecha de disponibilidad general."
               }
             ]
           }
@@ -175,109 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Amex 카드 혜택\nChatGPT 쇼핑 대화로",
-          "body": "US 회원은 대화 중 Amex Offers에 등록하고 ChatGPT 추천도 받는다.",
-          "mini_headline": "ChatGPT에 들어온 Amex Offers",
+          "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
+          "body": "Amazon Ads MCP 서버로 AI 에이전트가 오디언스를 생성·삭제한다.",
+          "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amex 카드 회원은 이제 ChatGPT 대화 중 가맹점 혜택을 추가할 수 있고, ChatGPT는 요청하지 않아도 혜택을 제안할 수 있다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 삭제할 수 있게 했으며, 삭제한 오디언스는 영구히 사라진다"
               },
               {
                 "t": "p",
-                "x": "American Express는 2026년 12월 11일 ChatGPT에 Amex Offers 플러그인을 출시했다. 대상 US 카드 회원(Card Members)은 대화를 벗어나지 않고 혜택을 찾고 검토하고 등록할 수 있으며, ChatGPT는 쇼핑 관련 대화 중 개인화된 혜택을 스스로 제시하기도 한다. 리워드를 받으려면 여전히 대상 Amex 카드로 해당 가맹점에서 조건에 맞는 구매를 해야 한다."
+                "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가돼, AI 어시스턴트가 오디언스를 읽는 데 그치지 않고 변경까지 할 수 있게 됐다."
               },
               {
                 "t": "p",
-                "x": "Amex는 2025년 US 등록이 464 million 건이었다고 밝혔지만, 등록이 곧 혜택 사용을 뜻하지는 않는다. 가맹점 입장에서 Amex Offers는 Amex Ads와 함께 판매되는 광고 상품으로, 구매 데이터를 기반으로 한 커머스 미디어의 일부다. OpenAI의 유료 ChatGPT 광고와 달리, Amex 혜택은 OpenAI의 광고 시스템이 아니라 카드사 프로그램을 통해 쇼핑객에게 닿는다."
+                "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓸 수 있고, 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP 전용이다."
               },
               {
                 "t": "p",
-                "x": "“카드 회원(Card Members)은 자신이 알고 좋아하는 브랜드에서 개인화된 가치를 얻기 때문에 Amex Offers를 좋아한다”고 American Express는 밝혔다. 발표에는 어떤 카드가 대상인지, OpenAI가 대가를 받는지, 플러그인이 어떤 데이터를 공유하는지, 요청하지 않은 혜택에 어떤 표시가 붙는지는 나와 있지 않다."
+                "x": "릴리스 노트는 CreateAudience가 \"Sponsored Ads 및 Amazon DSP 광고주\"를 위한 기능이라고 밝혔지만, Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주로 한정한다."
+              },
+              {
+                "t": "p",
+                "x": "이 기능들은 베타로 표시돼 있다. 새 오디언스는 PROCESSING 상태로 시작해 ACTIVE가 되기 전까지는 타기팅할 수 없고, 오디언스마다 국가 코드 하나를 지정하며 생성 후에는 바꿀 수 없다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Amex、カード特典を\nChatGPTの買い物に",
-          "body": "対象のUS会員は会話中にAmex Offersへ登録でき、ChatGPTが提案もする。",
-          "mini_headline": "Amex OffersがChatGPTに",
+          "headline": "AmazonのAIが\nオーディエンスを作成・削除",
+          "body": "Amazon Ads MCPサーバーでAIエージェントがオーディエンスを作成・削除できる。",
+          "mini_headline": "AmazonのAIがオーディエンス管理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amexカード会員はChatGPTの会話中に加盟店の特典を追加でき、ChatGPTは頼まれなくても特典を提案できる"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "AmazonはAIエージェントによる広告オーディエンスの作成と削除を可能にした。削除したオーディエンスは元に戻らない"
               },
               {
                 "t": "p",
-                "x": "American Expressは2026年12月11日、ChatGPT向けにAmex Offersプラグインを公開した。対象となるUSのカード会員(Card Members)は会話を離れずに特典を探し、確認し、登録でき、ChatGPTは買い物に関する会話の中で個人に合わせた特典を自ら示すこともある。特典を受け取るには、引き続き対象のAmexカードで加盟店にて条件を満たす購入をする必要がある。"
+                "x": "Amazonは2026年12月10日、六つのAmazon Ads API v1オーディエンス操作を「すべてのAmazon Ads API開発者が利用可能」にした。QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience、DeleteAudienceである。Amazon Ads MCPサーバーにはcreate_audience、update_audience、delete_audienceの三つのツールが追加され、AIアシスタントはオーディエンスを読み取るだけでなく変更もできるようになった。"
               },
               {
                 "t": "p",
-                "x": "Amexは2025年のUSでの登録数を464 million 件と報告したが、登録は特典が使われたことを意味しない。加盟店にとってAmex OffersはAmex Adsと並んで販売される広告の一形態で、購買データに基づくコマースメディアの一部だ。OpenAIの有料ChatGPT広告と異なり、Amexの特典はOpenAIの広告システムではなくカード発行会社のプログラムを通じて買い物客に届く。"
+                "x": "作成は一度に1〜10件、取得・更新・削除は1〜100件まで扱える。Queryオーディエンスと類似(lookalike)オーディエンスはSponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television、Amazon DSPで使え、データセット、行動、組み合わせ、イベントベースのオーディエンスはAmazon DSP限定である。"
               },
               {
                 "t": "p",
-                "x": "「カード会員(Card Members)は、よく知り愛着のあるブランドから自分に合った価値を得られるので、Amex Offersを気に入っている」とAmerican Expressは述べた。発表では、どのカードが対象か、OpenAIに対価が支払われるか、プラグインがどのデータを共有するか、頼まれずに示される特典にどう表示が付くかは明らかにされていない。"
+                "x": "リリースノートはCreateAudienceが「Sponsored AdsおよびAmazon DSPの広告主」向けだとするが、Get startedガイドは作成を編集権限を持つAmazon DSP広告主に限っている。"
+              },
+              {
+                "t": "p",
+                "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amex把信用卡优惠\n带进ChatGPT购物聊天",
-          "body": "符合条件的US持卡人可在聊天中注册Amex Offers，ChatGPT也会在购物时推荐。",
-          "mini_headline": "Amex Offers登陆ChatGPT",
+          "headline": "Amazon让AI代理\n创建和删除受众",
+          "body": "Amazon Ads MCP服务器现以测试版让AI代理创建、更新并永久删除受众。",
+          "mini_headline": "Amazon AI代理管理受众",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Amex持卡人现在可在ChatGPT聊天中添加商户优惠，ChatGPT也可主动推荐这些优惠"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon让AI代理创建和删除广告受众，受众一经删除便永久消失"
               },
               {
                 "t": "p",
-                "x": "American Express于2026年12月11日在ChatGPT中推出Amex Offers插件。符合条件的US Card Members（持卡会员）无需离开聊天即可查找、查看并注册优惠，ChatGPT也会在与购物相关的对话中主动展示个性化优惠。获得奖励仍需使用符合条件的Amex卡在商户完成合格消费。"
+                "x": "2026年12月10日，Amazon将六项Amazon Ads API v1受众操作开放给“所有Amazon Ads API开发者”：QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience和DeleteAudience。Amazon Ads MCP服务器新增三个工具：create_audience、update_audience和delete_audience，AI助手现在不仅能读取受众，也能修改受众。"
               },
               {
                 "t": "p",
-                "x": "Amex称2025年US注册量达464 million 次，但注册并不代表优惠被使用。对商户而言，Amex Offers是与Amex Ads一同销售的一种广告形式，属于基于消费数据的商务媒体。与OpenAI的付费ChatGPT广告不同，Amex优惠通过发卡机构的项目而非OpenAI的广告系统触达购物者。"
+                "x": "创建操作每批支持1至10个，检索、更新和删除每批支持1至100个。Query受众和相似（lookalike）受众适用于Sponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television和Amazon DSP；数据集、行为、组合和基于事件的受众仅限Amazon DSP。"
               },
               {
                 "t": "p",
-                "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
+                "x": "发布说明称CreateAudience面向“Sponsored Ads和Amazon DSP广告主”，而Get started指南则把创建权限限定为拥有编辑权限的Amazon DSP广告主。"
+              },
+              {
+                "t": "p",
+                "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amex lleva ofertas de tarjeta\nal chat de compras de ChatGPT",
-          "body": "Los titulares elegibles en US ya pueden inscribirse en Amex Offers en el chat, y ChatGPT puede sugerirlas al comprar.",
-          "mini_headline": "Amex Offers llega a ChatGPT",
+          "headline": "Amazon deja que agentes AI\ncreen y borren audiencias",
+          "body": "El servidor Ads MCP de Amazon ya permite a agentes AI crear, actualizar y borrar para siempre audiencias, en beta.",
+          "mini_headline": "Agentes AI de Amazon gestionan audiencias",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-                "cap": "Los titulares de Amex ya pueden añadir ofertas de comercios en pleno chat en ChatGPT, que puede sugerirlas sin que se las pidan"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+                "cap": "Amazon permite que agentes de AI creen y eliminen audiencias publicitarias, y una audiencia eliminada desaparece para siempre"
               },
               {
                 "t": "p",
-                "x": "American Express lanzó un plugin de Amex Offers en ChatGPT el 11 de diciembre de 2026. Los Card Members elegibles de US pueden buscar, revisar e inscribirse en ofertas sin salir del chat, y ChatGPT también puede mostrar por su cuenta ofertas personalizadas durante conversaciones relacionadas con compras. Las recompensas siguen exigiendo una compra que cumpla los requisitos en el comercio con una tarjeta Amex elegible."
+                "x": "El 10 de diciembre de 2026, Amazon puso seis operaciones de audiencias de Amazon Ads API v1 \"a disposición de todos los desarrolladores de Amazon Ads API\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience y DeleteAudience. Se añadieron tres herramientas al servidor Amazon Ads MCP: create_audience, update_audience y delete_audience, de modo que los asistentes de AI ahora pueden modificar audiencias además de leerlas."
               },
               {
                 "t": "p",
-                "x": "Amex informó de 464 million de inscripciones en US en 2025, aunque una inscripción no significa que la oferta se haya usado. Para los comercios, Amex Offers es una forma de publicidad que se vende junto a Amex Ads, parte de los medios de comercio basados en datos de compra. A diferencia de los anuncios pagados de ChatGPT de OpenAI, una oferta de Amex llega a los compradores a través de un programa del emisor de la tarjeta y no del sistema publicitario de OpenAI."
+                "x": "La creación admite lotes de 1 a 10; la recuperación, las actualizaciones y la eliminación admiten de 1 a 100. Las audiencias Query y las similares (lookalike) funcionan en Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television y Amazon DSP; las audiencias de conjuntos de datos, de comportamiento, combinadas y basadas en eventos son exclusivas de Amazon DSP."
               },
               {
                 "t": "p",
-                "x": "“Los Card Members adoran Amex Offers porque obtienen un valor personalizado de marcas que conocen y aprecian”, afirmó American Express. El anuncio no indica qué tarjetas califican, si OpenAI recibe un pago, qué datos comparte el plugin ni cómo se etiquetan las ofertas no solicitadas."
+                "x": "La nota de la versión dice que CreateAudience sirve a \"anunciantes de Sponsored Ads y Amazon DSP\", mientras que la guía Get started limita la creación a anunciantes de Amazon DSP con permiso de edición."
+              },
+              {
+                "t": "p",
+                "x": "Las operaciones están etiquetadas como beta. Una audiencia nueva empieza en PROCESSING y no puede segmentarse hasta que está ACTIVE; cada audiencia lleva un código de país que no puede cambiarse después de crearla. La eliminación es permanente: \"No todos los tipos de audiencia pueden eliminarse, así que compruebe primero el campo deletable\". Amazon no ha publicado límites de tasa, tamaños mínimos de audiencia ni una fecha de disponibilidad general."
               }
             ]
           }
@@ -285,15 +325,15 @@
       }
     },
     {
-      "id": "triton-tap-agentic-launch",
+      "id": "iab-content-taxonomy-32-draft",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
-      "body": "TAP Agentic을 쓰는 오디오 매체는 AdCP로 AI 에이전트에 광고를 판다.",
-      "mini_headline": "Triton 에이전트, 오디오 광고 판매",
+      "headline": "IAB Tech Lab\n47개 신규 분류 제안",
+      "body": "IAB Tech Lab 초안에 47개 범주와 LLMs용 적합성 규칙이 담겼다.",
+      "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/triton-digital-runs-the-ai-sales-agent-so-audio-publishers-dont-have-to/",
+      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -301,155 +341,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-            "cap": "Triton이 오디오 매체용 AI 판매 에이전트를 운영하지만, 모든 구매자와 가격, 광고 승인은 여전히 매체 몫이다"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+            "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
           },
           {
             "t": "p",
-            "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 판매 소프트웨어를 따로 만들지 않고도 광고주의 AI 구매 에이전트에 캠페인을 직접 팔 수 있다. 중심에는 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent가 있다. 상품 탐색과 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 이 에이전트가 맡는다. 매체는 TAP Agentic UI에서 거래를 관리한다."
+            "x": "IAB Tech Lab이 12월 7일 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 내놓고 의견을 받기 시작했다. 범주 47개가 새로 들어갔다. 사람만이 아니라 AI 모델도 읽게끔 쓴 규칙서도 따로 붙였다."
           },
           {
             "t": "p",
-            "x": "거래할 구매자, 팔 인벤토리와 가격은 매체가 정한다. 매체가 승인하지 않으면 미디어 구매도 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템을 탄다. Triton은 자사가 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 설명한다."
+            "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 손대지 않았다. 대신 비어 있던 세 갈래 Crime(6), Disasters(5), Law(10)를 채웠다. 381행 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
           },
           {
             "t": "p",
-            "x": "이번 출시는 10월 28일 Seller Agent 첫 공개의 후속이다. 당시 Draft Digital을 거쳐 Talpa Media 인벤토리에 Otrium 캠페인이 집행됐다. Triton은 가격과 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
+            "x": "GumGum이 기여한 설명 문서는 약 12,000단어 분량이며 포함·제외 규칙과 예시 문단 185개를 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동 문맥 타기팅이나 브랜드 적합성 도구는 대부분 이 분류 체계를 출발점으로 삼는다."
+          },
+          {
+            "t": "p",
+            "x": "기사는 Law 행의 상위 IDs가 들쭉날쭉한 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 짚었다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Triton runs the AI seller agent\nfor audio publishers",
-          "body": "TAP Agentic lets audio publishers sell direct campaigns to buyers' AI agents via AdCP, approving every buy.",
-          "mini_headline": "Triton's agent\nsells audio ads",
+          "headline": "IAB Tech Lab proposes\n47 new content labels",
+          "body": "IAB Tech Lab's draft taxonomy adds 47 categories, with rules meant to help LLMs classify pages for brand suitability.",
+          "mini_headline": "IAB drafts 47 content labels",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton runs the AI sales agent for audio publishers, who still approve every buyer, price and ad"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab proposes 47 new content categories in Taxonomy 3.2, with GumGum rules for AI tagging"
               },
               {
                 "t": "p",
-                "x": "Triton Digital launched TAP Agentic on December 10, 2026, letting broadcasters, podcasters and streaming networks sell direct campaigns to advertisers' AI buying agents without building their own selling software. At its core is the Triton Seller Agent, built on the Ad Context Protocol (AdCP) and run by Triton, which handles product discovery, media buy creation, creative submission and delivery reporting. A TAP Agentic UI lets publishers manage the deals."
+                "x": "IAB Tech Lab on December 7 opened a draft update of the category list that advertising systems use to describe web pages, videos and podcasts for public comment, adding 47 categories and a separate rulebook written to be read by AI models as well as by people."
               },
               {
                 "t": "p",
-                "x": "Publishers decide which buyers can transact, what inventory to sell and at what price, and no media buy or creative runs without their approval. Approved campaigns run on Triton's existing ad delivery systems. Triton calls it the first audio ad server to bring AdCP to publishers."
+                "x": "Content Taxonomy 3.2 grows from 704 to 751 rows, keeps every existing category ID and the 37 top-level categories, and fills three empty branches: Crime (6), Disasters (5) and Law (10). Row 381 is renamed \"Accidents, Tragedies, and Disasters.\""
               },
               {
                 "t": "p",
-                "x": "The launch builds on the Seller Agent's October 28 debut, which booked an Otrium campaign through Draft Digital on Talpa Media inventory. Triton has not disclosed pricing, availability, markets, participating publishers or the AdCP version. A live demo webinar is set for December 17 at 11 AM Eastern."
+                "x": "The roughly 12,000-word descriptions document, contributed by GumGum, adds inclusion and exclusion rules and 185 example passages; IAB Tech Lab says it \"works as prompt context or as material for evaluation and fine-tuning.\" Most automated contextual targeting and brand suitability tools start from this taxonomy."
+              },
+              {
+                "t": "p",
+                "x": "The article flags inconsistent parent IDs in the Law rows, overlap between Crime and Law guidance, and a removed reference to GARM's brand-safety guidelines. Comments are open until January 8, 2027, via GitHub issue 80 or support@iabtechlab.com."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
-          "body": "TAP Agentic을 쓰는 오디오 매체는 AdCP로 AI 에이전트에 광고를 판다.",
-          "mini_headline": "Triton 에이전트, 오디오 광고 판매",
+          "headline": "IAB Tech Lab\n47개 신규 분류 제안",
+          "body": "IAB Tech Lab 초안에 47개 범주와 LLMs용 적합성 규칙이 담겼다.",
+          "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton이 오디오 매체용 AI 판매 에이전트를 운영하지만, 모든 구매자와 가격, 광고 승인은 여전히 매체 몫이다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
               },
               {
                 "t": "p",
-                "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 판매 소프트웨어를 따로 만들지 않고도 광고주의 AI 구매 에이전트에 캠페인을 직접 팔 수 있다. 중심에는 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent가 있다. 상품 탐색과 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 이 에이전트가 맡는다. 매체는 TAP Agentic UI에서 거래를 관리한다."
+                "x": "IAB Tech Lab이 12월 7일 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 내놓고 의견을 받기 시작했다. 범주 47개가 새로 들어갔다. 사람만이 아니라 AI 모델도 읽게끔 쓴 규칙서도 따로 붙였다."
               },
               {
                 "t": "p",
-                "x": "거래할 구매자, 팔 인벤토리와 가격은 매체가 정한다. 매체가 승인하지 않으면 미디어 구매도 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템을 탄다. Triton은 자사가 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 설명한다."
+                "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 손대지 않았다. 대신 비어 있던 세 갈래 Crime(6), Disasters(5), Law(10)를 채웠다. 381행 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
               },
               {
                 "t": "p",
-                "x": "이번 출시는 10월 28일 Seller Agent 첫 공개의 후속이다. 당시 Draft Digital을 거쳐 Talpa Media 인벤토리에 Otrium 캠페인이 집행됐다. Triton은 가격과 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
+                "x": "GumGum이 기여한 설명 문서는 약 12,000단어 분량이며 포함·제외 규칙과 예시 문단 185개를 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동 문맥 타기팅이나 브랜드 적합성 도구는 대부분 이 분류 체계를 출발점으로 삼는다."
+              },
+              {
+                "t": "p",
+                "x": "기사는 Law 행의 상위 IDs가 들쭉날쭉한 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 짚었다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Triton、音声媒体向け\nAI販売エージェント運用",
-          "body": "TAP Agenticで音声媒体はAdCP経由でAIエージェントに販売し、全件承認する。",
-          "mini_headline": "Tritonのエージェントが音声広告を販売",
+          "headline": "IAB Tech Lab\n47の新分類を提案",
+          "body": "IAB Tech Lab草案は47分類を加え、LLMsの適合性判定規則も示す。",
+          "mini_headline": "IAB、47のコンテンツ分類案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Tritonが音声媒体向けのAI販売エージェントを運用し、媒体は引き続きすべての買い手、価格、広告を承認する"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech LabはTaxonomy 3.2で47の新コンテンツカテゴリーと、AIタグ付け向けのGumGumの規則を提案した"
               },
               {
                 "t": "p",
-                "x": "Triton Digitalは2026年12月10日、TAP Agenticを公開した。放送局、ポッドキャスター、ストリーミングネットワークは、自前の販売ソフトウェアを構築せずに、広告主のAI購買エージェントへ直接キャンペーンを販売できる。中核はAd Context Protocol(AdCP)上に構築されTritonが運用するTriton Seller Agentで、商品探索、メディアバイの作成、クリエイティブの入稿、配信レポートを担う。媒体はTAP Agentic UIで取引を管理する。"
+                "x": "IAB Tech Labは12月7日、広告システムがウェブページや動画、ポッドキャストを記述する際に使うカテゴリー一覧の改訂草案を公開し、意見募集を始めた。47のカテゴリーを追加し、人だけでなくAIモデルも読めるよう書かれた別冊のルールブックを添えた。"
               },
               {
                 "t": "p",
-                "x": "どの買い手と取引するか、どの在庫をいくらで売るかは媒体が決め、媒体の承認なしにメディアバイやクリエイティブが配信されることはない。承認されたキャンペーンはTritonの既存の広告配信システムで配信される。Tritonはこれを、AdCPを媒体にもたらす初の音声広告サーバーだとしている。"
+                "x": "Content Taxonomy 3.2は704行から751行に増える。既存のカテゴリーIDと37の最上位カテゴリーはすべて維持し、空だった三つの枝、Crime(6)、Disasters(5)、Law(10)を埋めた。381行目の名称は\"Accidents, Tragedies, and Disasters.\"に改められた。"
               },
               {
                 "t": "p",
-                "x": "今回の公開は、10月28日のSeller Agentのデビューに続くもので、その際はDraft Digitalを通じてTalpa Mediaの在庫でOtriumのキャンペーンを成約した。Tritonは価格、提供時期、対象市場、参加媒体、AdCPのバージョンを明らかにしていない。ライブデモのウェビナーは12月17日11 AM(米東部時間、Eastern)に予定されている。"
+                "x": "GumGumが提供した約12,000語の説明文書は、包含・除外の規則と185の例文を加えている。IAB Tech Labは、この文書が「プロンプトの文脈として、あるいは評価やファインチューニングの素材として機能する」としている。自動化された文脈ターゲティングやブランド適合性ツールの多くは、この分類体系を出発点とする。"
+              },
+              {
+                "t": "p",
+                "x": "記事は、Law行の親IDsに不整合があること、CrimeとLawの指針が重なること、GARMのブランドセーフティ指針への言及が削除されたことを指摘している。意見は2027年1月8日まで、GitHub issue 80またはsupport@iabtechlab.comで受け付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Triton为音频发行商\n运营AI销售代理",
-          "body": "借助TAP Agentic，音频发行商可经AdCP向买方AI代理直销，并审批每笔交易。",
-          "mini_headline": "Triton代理销售音频广告",
+          "headline": "IAB Tech Lab\n拟新增47个内容类别",
+          "body": "IAB Tech Lab草案新增47个类别，并为LLMs制定品牌适宜性分类规则。",
+          "mini_headline": "IAB起草47个内容标签",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton为音频发行商运营AI销售代理，发行商仍需审批每个买家、价格和广告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab在Taxonomy 3.2中提议新增47个内容类别，并附上用于AI标注的GumGum规则"
               },
               {
                 "t": "p",
-                "x": "Triton Digital于2026年12月10日推出TAP Agentic，广播公司、播客创作者和流媒体网络无需自建销售软件，即可向广告主的AI购买代理直接销售广告活动。其核心是基于Ad Context Protocol（AdCP）构建、由Triton运营的Triton Seller Agent，负责产品发现、媒体购买创建、创意提交和投放报告。发行商可通过TAP Agentic UI管理交易。"
+                "x": "IAB Tech Lab于12月7日公开了广告系统用来描述网页、视频和播客的类别清单修订草案，征求公众意见。草案新增47个类别，并附有一份既供人阅读、也供AI模型读取的独立规则手册。"
               },
               {
                 "t": "p",
-                "x": "发行商决定哪些买家可以交易、出售哪些库存以及以什么价格出售，未经其批准，任何媒体购买或创意都不会投放。获批的广告活动在Triton现有的广告投放系统上运行。Triton称其为首个向发行商引入AdCP的音频广告服务器。"
+                "x": "Content Taxonomy 3.2从704行增至751行，保留所有现有类别ID和37个顶级类别，并填补了三个空缺分支：Crime（6）、Disasters（5）和Law（10）。第381行更名为\"Accidents, Tragedies, and Disasters.\""
               },
               {
                 "t": "p",
-                "x": "此次发布建立在Seller Agent于10月28日首次亮相的基础上，当时通过Draft Digital在Talpa Media的库存上预订了一项Otrium广告活动。Triton尚未披露定价、上线时间、市场、参与的发行商或AdCP版本。现场演示网络研讨会定于12月17日美东时间11 AM（Eastern）举行。"
+                "x": "由GumGum贡献的描述文档约12,000词，增加了纳入与排除规则以及185段示例文字；IAB Tech Lab表示，它\"可用作提示上下文，或作为评估和微调的材料\"。大多数自动化情境定向与品牌适宜性工具都以这一分类体系为起点。"
+              },
+              {
+                "t": "p",
+                "x": "文章指出，Law各行的父级IDs不一致，Crime与Law的指引存在重叠，且删除了对GARM品牌安全准则的引用。意见征集截至2027年1月8日，可通过GitHub issue 80或support@iabtechlab.com提交。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Triton opera el agente vendedor\nAI para editores de audio",
-          "body": "Con TAP Agentic, los editores de audio venden campañas vía AdCP a agentes AI de compradores y aprueban cada compra.",
-          "mini_headline": "El agente de Triton vende anuncios de audio",
+          "headline": "IAB Tech Lab propone 47\nnuevas etiquetas de contenido",
+          "body": "El borrador de IAB Tech Lab suma 47 categorías y reglas para que los LLMs clasifiquen páginas por idoneidad de marca.",
+          "mini_headline": "IAB plantea 47 etiquetas de contenido",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton opera el agente de ventas AI para editores de audio, que siguen aprobando cada comprador, precio y anuncio"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab propone 47 nuevas categorías de contenido en Taxonomy 3.2, con reglas de GumGum para el etiquetado con AI"
               },
               {
                 "t": "p",
-                "x": "Triton Digital lanzó TAP Agentic el 10 de diciembre de 2026, lo que permite a emisoras, podcasters y redes de streaming vender campañas directas a los agentes de compra AI de los anunciantes sin desarrollar su propio software de venta. En su núcleo está el Triton Seller Agent, construido sobre el Ad Context Protocol (AdCP) y operado por Triton, que gestiona el descubrimiento de productos, la creación de compras de medios, el envío de creatividades y los informes de entrega. Una TAP Agentic UI permite a los editores gestionar los acuerdos."
+                "x": "IAB Tech Lab abrió a comentarios públicos el 7 de diciembre un borrador de actualización de la lista de categorías que los sistemas publicitarios usan para describir páginas web, videos y pódcasts. Añade 47 categorías y un reglamento aparte, redactado para que lo lean tanto personas como modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Los editores deciden qué compradores pueden operar, qué inventario vender y a qué precio, y ninguna compra de medios ni creatividad se emite sin su aprobación. Las campañas aprobadas se ejecutan en los sistemas de entrega publicitaria existentes de Triton. Triton lo describe como el primer servidor de anuncios de audio que lleva AdCP a los editores."
+                "x": "Content Taxonomy 3.2 pasa de 704 a 751 filas, conserva cada ID de categoría existente y las 37 categorías de primer nivel, y completa tres ramas vacías: Crime (6), Disasters (5) y Law (10). La fila 381 pasa a llamarse \"Accidents, Tragedies, and Disasters.\""
               },
               {
                 "t": "p",
-                "x": "El lanzamiento se basa en el debut del Seller Agent el 28 de octubre, que reservó una campaña de Otrium a través de Draft Digital en inventario de Talpa Media. Triton no ha revelado precios, disponibilidad, mercados, editores participantes ni la versión de AdCP. Hay un webinar con demostración en directo previsto para el 17 de diciembre a las 11 AM (hora del Este, Eastern)."
+                "x": "El documento de descripciones, de unas 12,000 palabras y aportado por GumGum, suma reglas de inclusión y exclusión y 185 pasajes de ejemplo; IAB Tech Lab afirma que \"funciona como contexto de prompt o como material para evaluación y ajuste fino\". La mayoría de las herramientas automatizadas de segmentación contextual e idoneidad de marca parten de esta taxonomía."
+              },
+              {
+                "t": "p",
+                "x": "El artículo señala IDs de nivel superior incoherentes en las filas de Law, solapamientos entre las pautas de Crime y Law, y la eliminación de una referencia a las directrices de seguridad de marca de GARM. Los comentarios están abiertos hasta el 8 de enero de 2027 a través de GitHub issue 80 o support@iabtechlab.com."
               }
             ]
           }
@@ -457,109 +521,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Triton 오디오 매체용\nAI 판매 에이전트 운영",
-          "body": "TAP Agentic으로 오디오 매체는 AdCP로 AI 에이전트에 판매한다.",
-          "mini_headline": "Triton 에이전트, 오디오 광고 판매",
+          "headline": "IAB Tech Lab\n47개 신규 분류 제안",
+          "body": "IAB Tech Lab 초안은 47개 범주와 LLMs용 적합성 규칙을 담았다.",
+          "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton이 오디오 매체를 위한 AI 판매 에이전트를 운영하고, 매체는 여전히 모든 구매자와 가격, 광고를 승인한다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
               },
               {
                 "t": "p",
-                "x": "Triton Digital은 2026년 12월 10일 TAP Agentic을 출시했다. 방송사, 팟캐스터, 스트리밍 네트워크는 자체 판매 소프트웨어를 만들지 않고도 광고주의 AI 구매 에이전트에 직접 캠페인을 판매할 수 있다. 핵심은 Ad Context Protocol(AdCP) 기반으로 Triton이 운영하는 Triton Seller Agent로, 상품 탐색, 미디어 구매 생성, 크리에이티브 제출, 집행 리포팅을 처리한다. 매체는 TAP Agentic UI에서 거래를 관리한다."
+                "x": "IAB Tech Lab은 12월 7일, 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 공개하고 의견 수렴에 들어갔다. 47개 범주를 더했고, 사람뿐 아니라 AI 모델도 읽도록 쓴 별도 규칙서를 함께 냈다."
               },
               {
                 "t": "p",
-                "x": "매체는 어떤 구매자와 거래할지, 어떤 인벤토리를 얼마에 팔지 정하며, 매체의 승인 없이는 어떤 미디어 구매나 크리에이티브도 집행되지 않는다. 승인된 캠페인은 Triton의 기존 광고 송출 시스템에서 집행된다. Triton은 이를 AdCP를 매체에 도입한 첫 오디오 광고 서버라고 부른다."
+                "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 모두 그대로 두고, 비어 있던 세 갈래인 Crime(6), Disasters(5), Law(10)를 채웠다. 381행의 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
               },
               {
                 "t": "p",
-                "x": "이번 출시는 10월 28일 Seller Agent의 첫 공개를 잇는다. 당시 Draft Digital을 통해 Talpa Media 인벤토리에 Otrium 캠페인을 집행했다. Triton은 가격, 출시 시점, 시장, 참여 매체, AdCP 버전을 공개하지 않았다. 라이브 데모 웨비나는 12월 17일 11 AM(미 동부 시간, Eastern)에 열린다."
+                "x": "GumGum이 기여한 약 12,000단어 분량의 설명 문서는 포함·제외 규칙과 185개 예시 문단을 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동화된 문맥 타기팅과 브랜드 적합성 도구 대부분이 이 분류 체계에서 출발한다."
+              },
+              {
+                "t": "p",
+                "x": "기사는 Law 행의 상위 IDs가 일관되지 않은 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 지적했다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Triton、音声媒体向け\nAI販売エージェント運用",
-          "body": "TAP Agenticで音声媒体はAdCP経由でAIエージェントに販売し、全件承認する。",
-          "mini_headline": "Tritonのエージェントが音声広告を販売",
+          "headline": "IAB Tech Lab\n47の新分類を提案",
+          "body": "IAB Tech Lab草案は47分類を加え、LLMsの適合性判定規則も示す。",
+          "mini_headline": "IAB、47のコンテンツ分類案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Tritonが音声媒体向けのAI販売エージェントを運用し、媒体は引き続きすべての買い手、価格、広告を承認する"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech LabはTaxonomy 3.2で47の新コンテンツカテゴリーと、AIタグ付け向けのGumGumの規則を提案した"
               },
               {
                 "t": "p",
-                "x": "Triton Digitalは2026年12月10日、TAP Agenticを公開した。放送局、ポッドキャスター、ストリーミングネットワークは、自前の販売ソフトウェアを構築せずに、広告主のAI購買エージェントへ直接キャンペーンを販売できる。中核はAd Context Protocol(AdCP)上に構築されTritonが運用するTriton Seller Agentで、商品探索、メディアバイの作成、クリエイティブの入稿、配信レポートを担う。媒体はTAP Agentic UIで取引を管理する。"
+                "x": "IAB Tech Labは12月7日、広告システムがウェブページや動画、ポッドキャストを記述する際に使うカテゴリー一覧の改訂草案を公開し、意見募集を始めた。47のカテゴリーを追加し、人だけでなくAIモデルも読めるよう書かれた別冊のルールブックを添えた。"
               },
               {
                 "t": "p",
-                "x": "どの買い手と取引するか、どの在庫をいくらで売るかは媒体が決め、媒体の承認なしにメディアバイやクリエイティブが配信されることはない。承認されたキャンペーンはTritonの既存の広告配信システムで配信される。Tritonはこれを、AdCPを媒体にもたらす初の音声広告サーバーだとしている。"
+                "x": "Content Taxonomy 3.2は704行から751行に増える。既存のカテゴリーIDと37の最上位カテゴリーはすべて維持し、空だった三つの枝、Crime(6)、Disasters(5)、Law(10)を埋めた。381行目の名称は\"Accidents, Tragedies, and Disasters.\"に改められた。"
               },
               {
                 "t": "p",
-                "x": "今回の公開は、10月28日のSeller Agentのデビューに続くもので、その際はDraft Digitalを通じてTalpa Mediaの在庫でOtriumのキャンペーンを成約した。Tritonは価格、提供時期、対象市場、参加媒体、AdCPのバージョンを明らかにしていない。ライブデモのウェビナーは12月17日11 AM(米東部時間、Eastern)に予定されている。"
+                "x": "GumGumが提供した約12,000語の説明文書は、包含・除外の規則と185の例文を加えている。IAB Tech Labは、この文書が「プロンプトの文脈として、あるいは評価やファインチューニングの素材として機能する」としている。自動化された文脈ターゲティングやブランド適合性ツールの多くは、この分類体系を出発点とする。"
+              },
+              {
+                "t": "p",
+                "x": "記事は、Law行の親IDsに不整合があること、CrimeとLawの指針が重なること、GARMのブランドセーフティ指針への言及が削除されたことを指摘している。意見は2027年1月8日まで、GitHub issue 80またはsupport@iabtechlab.comで受け付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Triton为音频发行商\n运营AI销售代理",
-          "body": "借助TAP Agentic，音频发行商可经AdCP向买方AI代理直销，并审批每笔交易。",
-          "mini_headline": "Triton代理销售音频广告",
+          "headline": "IAB Tech Lab\n拟新增47个内容类别",
+          "body": "IAB Tech Lab草案新增47个类别，并为LLMs制定品牌适宜性分类规则。",
+          "mini_headline": "IAB起草47个内容标签",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton为音频发行商运营AI销售代理，发行商仍需审批每个买家、价格和广告"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab在Taxonomy 3.2中提议新增47个内容类别，并附上用于AI标注的GumGum规则"
               },
               {
                 "t": "p",
-                "x": "Triton Digital于2026年12月10日推出TAP Agentic，广播公司、播客创作者和流媒体网络无需自建销售软件，即可向广告主的AI购买代理直接销售广告活动。其核心是基于Ad Context Protocol（AdCP）构建、由Triton运营的Triton Seller Agent，负责产品发现、媒体购买创建、创意提交和投放报告。发行商可通过TAP Agentic UI管理交易。"
+                "x": "IAB Tech Lab于12月7日公开了广告系统用来描述网页、视频和播客的类别清单修订草案，征求公众意见。草案新增47个类别，并附有一份既供人阅读、也供AI模型读取的独立规则手册。"
               },
               {
                 "t": "p",
-                "x": "发行商决定哪些买家可以交易、出售哪些库存以及以什么价格出售，未经其批准，任何媒体购买或创意都不会投放。获批的广告活动在Triton现有的广告投放系统上运行。Triton称其为首个向发行商引入AdCP的音频广告服务器。"
+                "x": "Content Taxonomy 3.2从704行增至751行，保留所有现有类别ID和37个顶级类别，并填补了三个空缺分支：Crime（6）、Disasters（5）和Law（10）。第381行更名为\"Accidents, Tragedies, and Disasters.\""
               },
               {
                 "t": "p",
-                "x": "此次发布建立在Seller Agent于10月28日首次亮相的基础上，当时通过Draft Digital在Talpa Media的库存上预订了一项Otrium广告活动。Triton尚未披露定价、上线时间、市场、参与的发行商或AdCP版本。现场演示网络研讨会定于12月17日美东时间11 AM（Eastern）举行。"
+                "x": "由GumGum贡献的描述文档约12,000词，增加了纳入与排除规则以及185段示例文字；IAB Tech Lab表示，它\"可用作提示上下文，或作为评估和微调的材料\"。大多数自动化情境定向与品牌适宜性工具都以这一分类体系为起点。"
+              },
+              {
+                "t": "p",
+                "x": "文章指出，Law各行的父级IDs不一致，Crime与Law的指引存在重叠，且删除了对GARM品牌安全准则的引用。意见征集截至2027年1月8日，可通过GitHub issue 80或support@iabtechlab.com提交。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Triton opera el agente vendedor\nAI para editores de audio",
-          "body": "Con TAP Agentic, los editores de audio venden campañas vía AdCP a agentes AI de compradores y aprueban cada compra.",
-          "mini_headline": "El agente de Triton vende anuncios de audio",
+          "headline": "IAB Tech Lab propone 47\nnuevas etiquetas de contenido",
+          "body": "El borrador de IAB Tech Lab suma 47 categorías y reglas para que los LLMs clasifiquen páginas por idoneidad de marca.",
+          "mini_headline": "IAB plantea 47 etiquetas de contenido",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-                "cap": "Triton opera el agente de ventas AI para editores de audio, que siguen aprobando cada comprador, precio y anuncio"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+                "cap": "IAB Tech Lab propone 47 nuevas categorías de contenido en Taxonomy 3.2, con reglas de GumGum para el etiquetado con AI"
               },
               {
                 "t": "p",
-                "x": "Triton Digital lanzó TAP Agentic el 10 de diciembre de 2026, lo que permite a emisoras, podcasters y redes de streaming vender campañas directas a los agentes de compra AI de los anunciantes sin desarrollar su propio software de venta. En su núcleo está el Triton Seller Agent, construido sobre el Ad Context Protocol (AdCP) y operado por Triton, que gestiona el descubrimiento de productos, la creación de compras de medios, el envío de creatividades y los informes de entrega. Una TAP Agentic UI permite a los editores gestionar los acuerdos."
+                "x": "IAB Tech Lab abrió a comentarios públicos el 7 de diciembre un borrador de actualización de la lista de categorías que los sistemas publicitarios usan para describir páginas web, videos y pódcasts. Añade 47 categorías y un reglamento aparte, redactado para que lo lean tanto personas como modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Los editores deciden qué compradores pueden operar, qué inventario vender y a qué precio, y ninguna compra de medios ni creatividad se emite sin su aprobación. Las campañas aprobadas se ejecutan en los sistemas de entrega publicitaria existentes de Triton. Triton lo describe como el primer servidor de anuncios de audio que lleva AdCP a los editores."
+                "x": "Content Taxonomy 3.2 pasa de 704 a 751 filas, conserva cada ID de categoría existente y las 37 categorías de primer nivel, y completa tres ramas vacías: Crime (6), Disasters (5) y Law (10). La fila 381 pasa a llamarse \"Accidents, Tragedies, and Disasters.\""
               },
               {
                 "t": "p",
-                "x": "El lanzamiento se basa en el debut del Seller Agent el 28 de octubre, que reservó una campaña de Otrium a través de Draft Digital en inventario de Talpa Media. Triton no ha revelado precios, disponibilidad, mercados, editores participantes ni la versión de AdCP. Hay un webinar con demostración en directo previsto para el 17 de diciembre a las 11 AM (hora del Este, Eastern)."
+                "x": "El documento de descripciones, de unas 12,000 palabras y aportado por GumGum, suma reglas de inclusión y exclusión y 185 pasajes de ejemplo; IAB Tech Lab afirma que \"funciona como contexto de prompt o como material para evaluación y ajuste fino\". La mayoría de las herramientas automatizadas de segmentación contextual e idoneidad de marca parten de esta taxonomía."
+              },
+              {
+                "t": "p",
+                "x": "El artículo señala IDs de nivel superior incoherentes en las filas de Law, solapamientos entre las pautas de Crime y Law, y la eliminación de una referencia a las directrices de seguridad de marca de GARM. Los comentarios están abiertos hasta el 8 de enero de 2027 a través de GitHub issue 80 o support@iabtechlab.com."
               }
             ]
           }
@@ -567,15 +647,15 @@
       }
     },
     {
-      "id": "marketing-ai-scam-ads-holiday",
-      "source_lang": "en",
+      "id": "11st-ai-ad-grand-sale",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
-      "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
-      "mini_headline": "AI 사기 광고 급증",
+      "headline": "11번가 AI 광고\n예산 줄고 조회 늘어",
+      "body": "11번가는 생성형 AI 광고로 예산을 32% 줄이고도 조회수를 111% 늘렸다.",
+      "mini_headline": "11번가 AI 광고 성과",
       "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+      "source": "아이뉴스24",
+      "url": "https://www.inews24.com/view/2036600",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -583,255 +663,395 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+            "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+            "cap": "이커머스 업계가 광고 제작·집행 등 마케팅 전반에 AI(인공지능) 활용을 확대하고 있다. 사진은 기사 관련 생성형 AI 이미지. [사진=ChatGPT, 각 사]"
           },
           {
             "t": "p",
-            "x": "AI 덕분에 사기범은 마케터처럼 생각하고, 클릭률도 끌어올린다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 막았고, 차단 건수도 15% 늘었다. 회사 설명으로는 인공지능이 사기범의 공격 주기 전체에 속도를 붙였다."
+            "x": "이커머스 업계가 상품 추천과 검색을 넘어 광고 제작과 집행 등 마케팅 전반에 생성형 AI 활용을 확대하는 모습이다."
           },
           {
             "t": "p",
-            "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa가 확인한 피해자 유입 경로는 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지였다. 그사이 AI는 딥페이크를 만들고 목소리를 흉내 냈다."
+            "x": "11번가는 지난 5월 '눈을 뗄 수 없는 그랜드십일절' 광고에서 뉴턴과 갈릴레오, 아르키메데스 등이 발견의 순간에도 그랜드십일절에 빠진다는 설정을 생성형 AI로 구현했다. 집행 예산은 전년 대비 32% 줄었지만 영상 조회수는 1900만회로 111% 증가했고, VTR은 2배, SNS CTR은 3배 높아졌다."
           },
           {
             "t": "p",
-            "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균이 $487까지 불어난다. 사기 승인 금액 가운데 반복 거래 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 뛰었다. 쇼핑객이 미끼를 물면 정상 소매업체에는 분쟁 거래와 금 간 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+            "x": "G마켓은 지난 8월 AI가 판매 데이터와 구매 성향을 분석해 광고를 노출하고 입찰가를 자동 조정하는 'AI Product Ads'를 출시했다. 통합 운영형·집중 운영형·직접 운영형 세 가지 방식으로 운영된다."
+          },
+          {
+            "t": "img",
+            "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+            "cap": "11번가가 '2026 대한민국 디지털 광고 대상'에서 'AI크리에이티브' 부문 대상을 수상했다고 9일 밝혔다. [사진=11번가]"
+          },
+          {
+            "t": "p",
+            "x": "카페24는 지난 9일 쇼핑몰 사업자가 자사몰 관리자 화면에서 챗GPT 광고를 직접 운영할 수 있는 서비스를 선보였다. 노출·클릭 수, 구매 매출, ROAS 등 성과도 확인할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "다만 이런 시도가 업계 전반의 구매 전환율 상승과 수익성 개선으로 이어질지는 지켜봐야 한다는 평가도 나온다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI scam ads and fake storefronts\nsurge this holiday season",
-          "body": "Visa blocked 75% more payment scams by dollar value on Black Friday than last year as AI-generated fakes spread.",
-          "mini_headline": "AI scam ads\nsurge",
+        "ko": {
+          "headline": "11번가 AI 광고\n예산 줄고 조회 늘어",
+          "body": "11번가는 생성형 AI 광고로 예산을 32% 줄이고도 조회수를 111% 늘렸다.",
+          "mini_headline": "11번가 AI 광고 성과",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "이커머스 업계가 광고 제작·집행 등 마케팅 전반에 AI(인공지능) 활용을 확대하고 있다. 사진은 기사 관련 생성형 AI 이미지. [사진=ChatGPT, 각 사]"
               },
               {
                 "t": "p",
-                "x": "AI is helping scammers think like marketers, and it’s increasing their click-through rates. Visa blocked 75% more payment-related scams by dollar value this Black Friday, compared to last year, and the number of scams it blocked increased by 15%. Artificial intelligence has accelerated fraudsters’ full attack cycle, according to the company."
+                "x": "이커머스 업계가 상품 추천과 검색을 넘어 광고 제작과 집행 등 마케팅 전반에 생성형 AI 활용을 확대하는 모습이다."
               },
               {
                 "t": "p",
-                "x": "“Like any good marketer, [scammers] are always keeping their pulse on popular culture and figuring out the framing that’s going to give them the greatest audience,” said Michael Jabbara, global head of fraud services at Visa. Visa found victims were acquired through paid social advertising, sponsored search, promotional messages, digital storefronts and product-specific landing pages, as AI created deepfakes and impersonated voices."
+                "x": "11번가는 지난 5월 '눈을 뗄 수 없는 그랜드십일절' 광고에서 뉴턴과 갈릴레오, 아르키메데스 등이 발견의 순간에도 그랜드십일절에 빠진다는 설정을 생성형 AI로 구현했다. 집행 예산은 전년 대비 32% 줄었지만 영상 조회수는 1900만회로 111% 증가했고, VTR은 2배, SNS CTR은 3배 높아졌다."
               },
               {
                 "t": "p",
-                "x": "The average scam victim loses about $43, but after 11 transactions that average climbs to $487. Repeated transactions rose from 5% of scam authorization value in Q1 2023 to 59% by Q2 2025. When shoppers take the bait, legitimate retailers are left with disputed transactions and eroded brand trust. “This is very much a team sport,” Jabbara said."
+                "x": "G마켓은 지난 8월 AI가 판매 데이터와 구매 성향을 분석해 광고를 노출하고 입찰가를 자동 조정하는 'AI Product Ads'를 출시했다. 통합 운영형·집중 운영형·직접 운영형 세 가지 방식으로 운영된다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11번가가 '2026 대한민국 디지털 광고 대상'에서 'AI크리에이티브' 부문 대상을 수상했다고 9일 밝혔다. [사진=11번가]"
+              },
+              {
+                "t": "p",
+                "x": "카페24는 지난 9일 쇼핑몰 사업자가 자사몰 관리자 화면에서 챗GPT 광고를 직접 운영할 수 있는 서비스를 선보였다. 노출·클릭 수, 구매 매출, ROAS 등 성과도 확인할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "다만 이런 시도가 업계 전반의 구매 전환율 상승과 수익성 개선으로 이어질지는 지켜봐야 한다는 평가도 나온다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
-          "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
-          "mini_headline": "AI 사기 광고 급증",
+        "en": {
+          "headline": "11st's AI ad cut its budget\nand still drew more views",
+          "body": "11st cut its budget 32% with a generative AI ad and still raised video views 111%.",
+          "mini_headline": "11st AI ad results",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "E-commerce companies are expanding AI (artificial intelligence) use across marketing, from ad production to placement. The photo is a generative AI image related to the article. [Photo=ChatGPT, each company]"
               },
               {
                 "t": "p",
-                "x": "AI 덕분에 사기범은 마케터처럼 생각하고, 클릭률도 끌어올린다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 막았고, 차단 건수도 15% 늘었다. 회사 설명으로는 인공지능이 사기범의 공격 주기 전체에 속도를 붙였다."
+                "x": "E-commerce companies are expanding their use of generative AI beyond product recommendations and search into marketing as a whole, including ad production and placement."
               },
               {
                 "t": "p",
-                "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa가 확인한 피해자 유입 경로는 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지였다. 그사이 AI는 딥페이크를 만들고 목소리를 흉내 냈다."
+                "x": "In May, 11st used generative AI in its 'Grand 11 Day You Can't Take Your Eyes Off' ad to stage a premise in which Newton, Galileo and Archimedes get absorbed in Grand 11 Day even at their moments of discovery. The budget fell 32% from the previous year, yet video views rose 111% to 19 million, VTR was 2 times higher and SNS CTR 3 times higher."
               },
               {
                 "t": "p",
-                "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균이 $487까지 불어난다. 사기 승인 금액 가운데 반복 거래 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 뛰었다. 쇼핑객이 미끼를 물면 정상 소매업체에는 분쟁 거래와 금 간 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+                "x": "In August, Gmarket launched 'AI Product Ads', in which AI analyzes sales data and purchase tendencies to serve ads and automatically adjust bids. It runs in three modes: integrated, focused and self-managed."
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11st said on the 9th that it won the grand prize in the 'AI Creative' category at the '2026 Korea Digital Advertising Awards.' [Photo=11st]"
+              },
+              {
+                "t": "p",
+                "x": "On the 9th, Cafe24 launched a service that lets online store operators run ChatGPT ads directly from their own store's admin screen. They can also check results such as impressions, clicks, purchase revenue and ROAS."
+              },
+              {
+                "t": "p",
+                "x": "Some observers say it remains to be seen whether these efforts will lead to higher purchase conversion rates and better profitability across the industry."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI詐欺広告と偽ストア\n年末商戦で急増",
-          "body": "AI-generatedの偽物が広がり、Visaは詐欺を金額で前年比75%多く阻止した。",
-          "mini_headline": "AI詐欺広告が急増",
+          "headline": "11番街のAI広告\n予算減でも再生増",
+          "body": "11番街は生成AI広告で予算を32%減らしながら、再生回数を111%伸ばした。",
+          "mini_headline": "11番街のAI広告の成果",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "EC業界は広告制作・運用などマーケティング全般でAI(人工知能)の活用を広げている。写真は記事に関連する生成AI画像。[写真=ChatGPT、各社]"
               },
               {
                 "t": "p",
-                "x": "AIは詐欺師がマーケターのように考える手助けをしており、クリック率も押し上げている。Visaは今年のBlack Fridayに、決済関連の詐欺を金額ベースで前年より75%多く阻止し、阻止した詐欺の件数も15%増えた。同社によると、人工知能は詐欺師の攻撃サイクル全体を加速させている。"
+                "x": "EC業界は商品推薦や検索にとどまらず、広告の制作や運用などマーケティング全般に生成AIの活用を広げている。"
               },
               {
                 "t": "p",
-                "x": "「優れたマーケターと同じように、[詐欺師は]常に大衆文化の動向をつかみ、最も多くの人に届く打ち出し方を探っている」と、Visaの不正対策サービスのグローバル責任者であるMichael Jabbara(マイケル・ジャバラ)氏は語った。Visaによると、AIがディープフェイクを作り音声をなりすます中で、被害者は有料のソーシャル広告、スポンサー検索、販促メッセージ、デジタルストア、特定商品のランディングページを通じて取り込まれていた。"
+                "x": "11番街は5月の「目が離せないグランド十一節」広告で、ニュートンやガリレオ、アルキメデスらが発見の瞬間にもグランド十一節に夢中になるという設定を生成AIで表現した。運用予算は前年比32%減ったが、動画再生回数は1900万回と111%増え、VTRは2倍、SNS CTRは3倍に高まった。"
               },
               {
                 "t": "p",
-                "x": "詐欺被害者の平均損失は約$43だが、11回の取引を経ると平均は$487に膨らむ。詐欺の承認額に占める反復取引の割合は、Q1 2023の5%からQ2 2025には59%に上昇した。買い物客が餌に食いつくと、正規の小売業者には争議となる取引と損なわれたブランドへの信頼が残される。「これはまさにチームスポーツだ」とJabbara氏は述べた。"
+                "x": "Gマーケットは8月、AIが販売データと購買傾向を分析して広告を表示し、入札価格を自動調整する「AI Product Ads」を発売した。統合運用型・集中運用型・直接運用型の三つの方式で運用される。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11番街は「2026大韓民国デジタル広告大賞」で「AIクリエイティブ」部門の大賞を受賞したと9日に明らかにした。[写真=11番街]"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24は9日、ショッピングモール事業者が自社モールの管理画面からChatGPT広告を直接運用できるサービスを発表した。表示・クリック数、購入売上、ROASなどの成果も確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "ただし、こうした取り組みが業界全体の購入転換率の上昇や収益性の改善につながるかは見守る必要があるとの評価も出ている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI诈骗广告与假网店\n在假日季激增",
-          "body": "随着AI-generated假内容蔓延，Visa在黑色星期五拦截的诈骗金额同比多出75%。",
-          "mini_headline": "AI诈骗广告激增",
+          "headline": "11街AI广告\n预算降而播放升",
+          "body": "11街借助生成式AI广告，在预算减少32%的同时将播放量提高了111%。",
+          "mini_headline": "11街AI广告成效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "电商行业正在把AI（人工智能）的应用扩展到广告制作与投放等整个营销环节。图为与报道相关的生成式AI图片。[图片=ChatGPT，各公司]"
               },
               {
                 "t": "p",
-                "x": "AI正在帮助诈骗者像营销人员一样思考，并提高了他们的点击率。与去年相比，Visa在今年Black Friday按金额计拦截的支付相关诈骗多出75%，拦截的诈骗数量也增加了15%。该公司表示，人工智能加快了诈骗者的整个攻击周期。"
+                "x": "电商行业正把生成式AI的应用从商品推荐和搜索扩展到广告制作与投放等整个营销领域。"
               },
               {
                 "t": "p",
-                "x": "“像任何优秀的营销人员一样，[诈骗者]总是紧跟流行文化，找出能吸引最多受众的包装方式，”Visa全球反欺诈服务主管Michael Jabbara说。Visa发现，在AI制作深度伪造内容、模仿声音的同时，受害者是通过付费社交广告、搜索推广、促销信息、数字店面和特定产品落地页被吸引的。"
+                "x": "11街在5月的“让人移不开眼的盛大十一节”广告中，用生成式AI呈现了牛顿、伽利略、阿基米德等人在发现的瞬间也沉迷于盛大十一节的设定。投放预算同比减少32%，但视频播放量达到1900万次，增长111%，VTR提高到2倍，SNS CTR提高到3倍。"
               },
               {
                 "t": "p",
-                "x": "诈骗受害者平均损失约$43，但在11笔交易之后，这一平均值攀升至$487。重复交易在诈骗授权金额中的占比从Q1 2023的5%升至Q2 2025的59%。购物者一旦上钩，正规零售商就要面对争议交易和受损的品牌信任。“这在很大程度上是一项团队运动，”Jabbara说。"
+                "x": "Gmarket于8月推出“AI Product Ads”，由AI分析销售数据和购买倾向来投放广告并自动调整出价，分为综合运营型、集中运营型和直接运营型三种方式。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11街于9日表示，其在“2026大韩民国数字广告大奖”中获得“AI创意”类别大奖。[图片=11街]"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24于9日推出一项服务，让购物网站经营者可以在自家网站后台直接投放ChatGPT广告，并查看曝光与点击数、购买销售额、ROAS等成效。"
+              },
+              {
+                "t": "p",
+                "x": "不过也有评价认为，这些尝试能否带动全行业购买转化率上升和盈利能力改善，仍有待观察。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Estafas con AI y tiendas falsas\nse disparan en estas fiestas",
-          "body": "Visa bloqueó un 75% más en valor de estafas de pago en Black Friday que el año pasado, con más contenido AI-generated.",
-          "mini_headline": "Se disparan los anuncios-estafa con AI",
+          "headline": "El anuncio con AI de 11st\ngastó menos y sumó vistas",
+          "body": "11st redujo un 32% su presupuesto con un anuncio de AI generativa y aun así aumentó un 111% sus reproducciones.",
+          "mini_headline": "Resultados del anuncio con AI de 11st",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "El comercio electrónico amplía el uso de AI (inteligencia artificial) en todo el marketing, desde la producción hasta la difusión de anuncios. La foto es una imagen de AI generativa relacionada con el artículo. [Foto=ChatGPT, cada empresa]"
               },
               {
                 "t": "p",
-                "x": "La AI ayuda a los estafadores a pensar como profesionales del marketing y está aumentando sus tasas de clics. Visa bloqueó este Black Friday un 75% más de estafas relacionadas con pagos en valor monetario que el año pasado, y el número de estafas bloqueadas aumentó un 15%. Según la compañía, la inteligencia artificial ha acelerado todo el ciclo de ataque de los estafadores."
+                "x": "El sector del comercio electrónico está ampliando el uso de la AI generativa más allá de la recomendación de productos y la búsqueda, hacia todo el marketing, incluidas la producción y la difusión de anuncios."
               },
               {
                 "t": "p",
-                "x": "“Como cualquier buen profesional del marketing, [los estafadores] siempre están atentos a la cultura popular y buscan el enfoque que les dé la mayor audiencia”, dijo Michael Jabbara, responsable global de servicios contra el fraude de Visa. Visa constató que las víctimas fueron captadas mediante publicidad social pagada, búsqueda patrocinada, mensajes promocionales, tiendas digitales y páginas de destino de productos concretos, mientras la AI creaba deepfakes y suplantaba voces."
+                "x": "En mayo, 11st recreó con AI generativa, en su anuncio 'El Grand 11 Day del que no puedes apartar la vista', una premisa en la que Newton, Galileo y Arquímedes se quedan absortos en el Grand 11 Day incluso en el momento de sus descubrimientos. El presupuesto se redujo un 32% frente al año anterior, pero las reproducciones del video subieron un 111%, hasta 19 millones; el VTR fue 2 veces mayor y el CTR en SNS, 3 veces mayor."
               },
               {
                 "t": "p",
-                "x": "La víctima media de una estafa pierde unos $43, pero tras 11 transacciones ese promedio sube a $487. Las transacciones repetidas pasaron del 5% del valor de autorizaciones fraudulentas en el Q1 2023 al 59% en el Q2 2025. Cuando los compradores muerden el anzuelo, los minoristas legítimos se quedan con transacciones disputadas y una confianza de marca erosionada. “Esto es en gran medida un deporte de equipo”, dijo Jabbara."
+                "x": "En agosto, Gmarket lanzó 'AI Product Ads', con el que la AI analiza datos de ventas y hábitos de compra para mostrar anuncios y ajustar automáticamente las pujas. Funciona en tres modalidades: integrada, concentrada y directa."
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11st anunció el día 9 que ganó el gran premio en la categoría 'Creatividad AI' de los 'Premios de Publicidad Digital de Corea 2026'. [Foto=11st]"
+              },
+              {
+                "t": "p",
+                "x": "El día 9, Cafe24 presentó un servicio que permite a los operadores de tiendas en línea gestionar anuncios de ChatGPT directamente desde el panel de administración de su propia tienda. También pueden consultar resultados como impresiones, clics, ingresos por compras y ROAS."
+              },
+              {
+                "t": "p",
+                "x": "Aun así, algunos señalan que queda por ver si estos intentos se traducirán en mayores tasas de conversión de compra y en una mejor rentabilidad en todo el sector."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 사기 광고·가짜 매장\n연말 시즌 급증",
-          "body": "AI-generated 가짜가 퍼지자 Visa는 사기 금액을 75% 더 막았다.",
-          "mini_headline": "AI 사기 광고 급증",
+        "en": {
+          "headline": "11st's AI ad cut its budget\nand still drew more views",
+          "body": "11st cut its budget 32% with a generative AI ad and still raised video views 111%.",
+          "mini_headline": "11st AI ad results",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "E-commerce companies are expanding AI (artificial intelligence) use across marketing, from ad production to placement. The photo is a generative AI image related to the article. [Photo=ChatGPT, each company]"
               },
               {
                 "t": "p",
-                "x": "AI는 사기범이 마케터처럼 생각하도록 돕고 있으며, 이들의 클릭률도 높이고 있다. Visa는 올해 Black Friday에 결제 관련 사기를 금액 기준으로 지난해보다 75% 더 차단했고, 차단한 사기 건수도 15% 늘었다. 회사에 따르면 인공지능은 사기범의 공격 주기 전체를 가속했다."
+                "x": "E-commerce companies are expanding their use of generative AI beyond product recommendations and search into marketing as a whole, including ad production and placement."
               },
               {
                 "t": "p",
-                "x": "“여느 유능한 마케터처럼 [사기범들은] 늘 대중문화의 흐름을 살피고, 가장 많은 사람에게 닿을 프레임을 찾아낸다”고 Visa의 글로벌 사기 대응 서비스 총괄 마이클 자바라(Michael Jabbara)는 말했다. Visa는 AI가 딥페이크를 만들고 목소리를 흉내 내는 가운데, 피해자들이 유료 소셜 광고, 스폰서 검색, 프로모션 메시지, 디지털 매장, 특정 상품 랜딩 페이지를 통해 유입됐다는 사실을 확인했다."
+                "x": "In May, 11st used generative AI in its 'Grand 11 Day You Can't Take Your Eyes Off' ad to stage a premise in which Newton, Galileo and Archimedes get absorbed in Grand 11 Day even at their moments of discovery. The budget fell 32% from the previous year, yet video views rose 111% to 19 million, VTR was 2 times higher and SNS CTR 3 times higher."
               },
               {
                 "t": "p",
-                "x": "사기 피해자의 평균 손실은 약 $43이지만, 거래가 11건 쌓이면 평균은 $487로 늘어난다. 사기 승인 금액에서 반복 거래가 차지하는 비중은 Q1 2023의 5%에서 Q2 2025에는 59%로 올랐다. 쇼핑객이 미끼를 물면, 정상 소매업체에는 분쟁 거래와 훼손된 브랜드 신뢰가 남는다. “이것은 철저히 팀 스포츠다”라고 자바라(Jabbara)는 말했다."
+                "x": "In August, Gmarket launched 'AI Product Ads', in which AI analyzes sales data and purchase tendencies to serve ads and automatically adjust bids. It runs in three modes: integrated, focused and self-managed."
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11st said on the 9th that it won the grand prize in the 'AI Creative' category at the '2026 Korea Digital Advertising Awards.' [Photo=11st]"
+              },
+              {
+                "t": "p",
+                "x": "On the 9th, Cafe24 launched a service that lets online store operators run ChatGPT ads directly from their own store's admin screen. They can also check results such as impressions, clicks, purchase revenue and ROAS."
+              },
+              {
+                "t": "p",
+                "x": "Some observers say it remains to be seen whether these efforts will lead to higher purchase conversion rates and better profitability across the industry."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI詐欺広告と偽ストア\n年末商戦で急増",
-          "body": "AI-generatedの偽物が広がり、Visaは詐欺を金額で前年比75%多く阻止した。",
-          "mini_headline": "AI詐欺広告が急増",
+          "headline": "11番街のAI広告\n予算減でも再生増",
+          "body": "11番街は生成AI広告で予算を32%減らしながら、再生回数を111%伸ばした。",
+          "mini_headline": "11番街のAI広告の成果",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "EC業界は広告制作・運用などマーケティング全般でAI(人工知能)の活用を広げている。写真は記事に関連する生成AI画像。[写真=ChatGPT、各社]"
               },
               {
                 "t": "p",
-                "x": "AIは詐欺師がマーケターのように考える手助けをしており、クリック率も押し上げている。Visaは今年のBlack Fridayに、決済関連の詐欺を金額ベースで前年より75%多く阻止し、阻止した詐欺の件数も15%増えた。同社によると、人工知能は詐欺師の攻撃サイクル全体を加速させている。"
+                "x": "EC業界は商品推薦や検索にとどまらず、広告の制作や運用などマーケティング全般に生成AIの活用を広げている。"
               },
               {
                 "t": "p",
-                "x": "「優れたマーケターと同じように、[詐欺師は]常に大衆文化の動向をつかみ、最も多くの人に届く打ち出し方を探っている」と、Visaの不正対策サービスのグローバル責任者であるMichael Jabbara(マイケル・ジャバラ)氏は語った。Visaによると、AIがディープフェイクを作り音声をなりすます中で、被害者は有料のソーシャル広告、スポンサー検索、販促メッセージ、デジタルストア、特定商品のランディングページを通じて取り込まれていた。"
+                "x": "11番街は5月の「目が離せないグランド十一節」広告で、ニュートンやガリレオ、アルキメデスらが発見の瞬間にもグランド十一節に夢中になるという設定を生成AIで表現した。運用予算は前年比32%減ったが、動画再生回数は1900万回と111%増え、VTRは2倍、SNS CTRは3倍に高まった。"
               },
               {
                 "t": "p",
-                "x": "詐欺被害者の平均損失は約$43だが、11回の取引を経ると平均は$487に膨らむ。詐欺の承認額に占める反復取引の割合は、Q1 2023の5%からQ2 2025には59%に上昇した。買い物客が餌に食いつくと、正規の小売業者には争議となる取引と損なわれたブランドへの信頼が残される。「これはまさにチームスポーツだ」とJabbara氏は述べた。"
+                "x": "Gマーケットは8月、AIが販売データと購買傾向を分析して広告を表示し、入札価格を自動調整する「AI Product Ads」を発売した。統合運用型・集中運用型・直接運用型の三つの方式で運用される。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11番街は「2026大韓民国デジタル広告大賞」で「AIクリエイティブ」部門の大賞を受賞したと9日に明らかにした。[写真=11番街]"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24は9日、ショッピングモール事業者が自社モールの管理画面からChatGPT広告を直接運用できるサービスを発表した。表示・クリック数、購入売上、ROASなどの成果も確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "ただし、こうした取り組みが業界全体の購入転換率の上昇や収益性の改善につながるかは見守る必要があるとの評価も出ている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI诈骗广告与假网店\n在假日季激增",
-          "body": "随着AI-generated假内容蔓延，Visa在黑色星期五拦截的诈骗金额同比多出75%。",
-          "mini_headline": "AI诈骗广告激增",
+          "headline": "11街AI广告\n预算降而播放升",
+          "body": "11街借助生成式AI广告，在预算减少32%的同时将播放量提高了111%。",
+          "mini_headline": "11街AI广告成效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "电商行业正在把AI（人工智能）的应用扩展到广告制作与投放等整个营销环节。图为与报道相关的生成式AI图片。[图片=ChatGPT，各公司]"
               },
               {
                 "t": "p",
-                "x": "AI正在帮助诈骗者像营销人员一样思考，并提高了他们的点击率。与去年相比，Visa在今年Black Friday按金额计拦截的支付相关诈骗多出75%，拦截的诈骗数量也增加了15%。该公司表示，人工智能加快了诈骗者的整个攻击周期。"
+                "x": "电商行业正把生成式AI的应用从商品推荐和搜索扩展到广告制作与投放等整个营销领域。"
               },
               {
                 "t": "p",
-                "x": "“像任何优秀的营销人员一样，[诈骗者]总是紧跟流行文化，找出能吸引最多受众的包装方式，”Visa全球反欺诈服务主管Michael Jabbara说。Visa发现，在AI制作深度伪造内容、模仿声音的同时，受害者是通过付费社交广告、搜索推广、促销信息、数字店面和特定产品落地页被吸引的。"
+                "x": "11街在5月的“让人移不开眼的盛大十一节”广告中，用生成式AI呈现了牛顿、伽利略、阿基米德等人在发现的瞬间也沉迷于盛大十一节的设定。投放预算同比减少32%，但视频播放量达到1900万次，增长111%，VTR提高到2倍，SNS CTR提高到3倍。"
               },
               {
                 "t": "p",
-                "x": "诈骗受害者平均损失约$43，但在11笔交易之后，这一平均值攀升至$487。重复交易在诈骗授权金额中的占比从Q1 2023的5%升至Q2 2025的59%。购物者一旦上钩，正规零售商就要面对争议交易和受损的品牌信任。“这在很大程度上是一项团队运动，”Jabbara说。"
+                "x": "Gmarket于8月推出“AI Product Ads”，由AI分析销售数据和购买倾向来投放广告并自动调整出价，分为综合运营型、集中运营型和直接运营型三种方式。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11街于9日表示，其在“2026大韩民国数字广告大奖”中获得“AI创意”类别大奖。[图片=11街]"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24于9日推出一项服务，让购物网站经营者可以在自家网站后台直接投放ChatGPT广告，并查看曝光与点击数、购买销售额、ROAS等成效。"
+              },
+              {
+                "t": "p",
+                "x": "不过也有评价认为，这些尝试能否带动全行业购买转化率上升和盈利能力改善，仍有待观察。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Estafas con AI y tiendas falsas\nse disparan en estas fiestas",
-          "body": "Visa bloqueó un 75% más en valor de estafas de pago en Black Friday que el año pasado, con más contenido AI-generated.",
-          "mini_headline": "Se disparan los anuncios-estafa con AI",
+          "headline": "El anuncio con AI de 11st\ngastó menos y sumó vistas",
+          "body": "11st redujo un 32% su presupuesto con un anuncio de AI generativa y aun así aumentó un 111% sus reproducciones.",
+          "mini_headline": "Resultados del anuncio con AI de 11st",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+                "cap": "El comercio electrónico amplía el uso de AI (inteligencia artificial) en todo el marketing, desde la producción hasta la difusión de anuncios. La foto es una imagen de AI generativa relacionada con el artículo. [Foto=ChatGPT, cada empresa]"
               },
               {
                 "t": "p",
-                "x": "La AI ayuda a los estafadores a pensar como profesionales del marketing y está aumentando sus tasas de clics. Visa bloqueó este Black Friday un 75% más de estafas relacionadas con pagos en valor monetario que el año pasado, y el número de estafas bloqueadas aumentó un 15%. Según la compañía, la inteligencia artificial ha acelerado todo el ciclo de ataque de los estafadores."
+                "x": "El sector del comercio electrónico está ampliando el uso de la AI generativa más allá de la recomendación de productos y la búsqueda, hacia todo el marketing, incluidas la producción y la difusión de anuncios."
               },
               {
                 "t": "p",
-                "x": "“Como cualquier buen profesional del marketing, [los estafadores] siempre están atentos a la cultura popular y buscan el enfoque que les dé la mayor audiencia”, dijo Michael Jabbara, responsable global de servicios contra el fraude de Visa. Visa constató que las víctimas fueron captadas mediante publicidad social pagada, búsqueda patrocinada, mensajes promocionales, tiendas digitales y páginas de destino de productos concretos, mientras la AI creaba deepfakes y suplantaba voces."
+                "x": "En mayo, 11st recreó con AI generativa, en su anuncio 'El Grand 11 Day del que no puedes apartar la vista', una premisa en la que Newton, Galileo y Arquímedes se quedan absortos en el Grand 11 Day incluso en el momento de sus descubrimientos. El presupuesto se redujo un 32% frente al año anterior, pero las reproducciones del video subieron un 111%, hasta 19 millones; el VTR fue 2 veces mayor y el CTR en SNS, 3 veces mayor."
               },
               {
                 "t": "p",
-                "x": "La víctima media de una estafa pierde unos $43, pero tras 11 transacciones ese promedio sube a $487. Las transacciones repetidas pasaron del 5% del valor de autorizaciones fraudulentas en el Q1 2023 al 59% en el Q2 2025. Cuando los compradores muerden el anzuelo, los minoristas legítimos se quedan con transacciones disputadas y una confianza de marca erosionada. “Esto es en gran medida un deporte de equipo”, dijo Jabbara."
+                "x": "En agosto, Gmarket lanzó 'AI Product Ads', con el que la AI analiza datos de ventas y hábitos de compra para mostrar anuncios y ajustar automáticamente las pujas. Funciona en tres modalidades: integrada, concentrada y directa."
+              },
+              {
+                "t": "img",
+                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+                "cap": "11st anunció el día 9 que ganó el gran premio en la categoría 'Creatividad AI' de los 'Premios de Publicidad Digital de Corea 2026'. [Foto=11st]"
+              },
+              {
+                "t": "p",
+                "x": "El día 9, Cafe24 presentó un servicio que permite a los operadores de tiendas en línea gestionar anuncios de ChatGPT directamente desde el panel de administración de su propia tienda. También pueden consultar resultados como impresiones, clics, ingresos por compras y ROAS."
+              },
+              {
+                "t": "p",
+                "x": "Aun así, algunos señalan que queda por ver si estos intentos se traducirán en mayores tasas de conversión de compra y en una mejor rentabilidad en todo el sector."
               }
             ]
           }
@@ -839,271 +1059,311 @@
       }
     },
     {
-      "id": "chewy-ai-referrals-ceo",
-      "source_lang": "en",
+      "id": "modoo-ai-mileage-ads",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
-      "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
-      "mini_headline": "Chewy: AI 유입 전환율 더 높아",
+      "headline": "정부 '모두의 AI'\n마일리지 보상 검토",
+      "body": "'모두의 AI'는 광고를 허용했지만 광고 위치와 데이터 활용 기준은 공개 전이다.",
+      "mini_headline": "모두의 AI 마일리지 보상",
       "tool": "Marketing",
-      "source": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/it/12233047",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+            "t": "p",
+            "x": "정부가 15일 정식 출시하는 전 국민 무료 AI 서비스 '모두의 AI'에 이용자 보상 모델을 접목하는 방안을 추진한다. 외산 AI 의존도를 낮추고 국민이 국산 AI를 고르게 하려는 유인책이다."
           },
           {
             "t": "p",
-            "x": "Chewy의 SEO 트래픽이 지난 분기 한 자릿수 중반대로 성장하는 동안, AI-referred(AI 추천 유입) 트래픽은 아주 작은 기반에서 790% 늘었다. 이 반려동물 소매업체의 CEO 수밋 싱(Sumit Singh)이 12월 9일(Dec. 9) 실적 발표 콜에서 밝힌 수치다. 싱이 AI 추천 유입 트래픽을 가리켜 쓴 용어 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 증가했다."
+            "x": "과학기술정보통신부와 IT 업계에 따르면 정부는 AI 사용량이나 데이터 제공 여부에 따라 현금처럼 쓸 수 있는 마일리지 등을 쌓아주는 방안을 검토하고 있다. 적립 기준으로는 데이터 제공과 토큰 사용량 등이 거론되며, 쌓인 마일리지를 쇼핑몰 등 외부 판매처에서 쓰게 하는 방안도 거론된다."
           },
           {
             "t": "p",
-            "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했다. 다만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이고 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”면서도, 조사를 마치고 들어오는 고객은 “전환할 준비가 더 돼 있다”고 말했다."
+            "x": "이재명 대통령은 지난 1일 국무회의에서 \"데이터 배당을 해주는 게 어떨까. 많이 쓰면 경제적 혜택을 더 드리는 것\"이라고 말했다."
           },
           {
             "t": "p",
-            "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라는 싱(Singh)은 Chewy가 “에이전틱 커머스의 선두를 지키겠다”고 했다. Ziff Davis의 입장은 달랐다. 이 회사는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것으로 내다봤다."
+            "x": "내년 사업 예산 2500억원은 지난 2일 국회 본회의에서 확정됐다. 정부는 엔비디아 GPU B200 약 2000장을 빌려 하루 이용자 1000만명을 감당할 수 있다고 보지만, AI 에이전트끼리 요청을 주고받으면 토큰 사용량이 수백 배로 불어날 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "정부가 광고와 고도화 기능 유료화를 허용했지만, 광고를 어디에 얼마나 붙일지와 이용자 데이터를 광고에 쓸 수 있는지에 대한 기준은 아직 공개되지 않았다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Chewy says AI referrals\nconvert better than SEO",
-          "body": "Chewy's CEO says AI-referred visitors convert better than organic search so far, though organic traffic still grew.",
-          "mini_headline": "Chewy: AI traffic\nconverts better",
+        "ko": {
+          "headline": "정부 '모두의 AI'\n마일리지 보상 검토",
+          "body": "'모두의 AI'는 광고를 허용했지만 광고 위치와 데이터 활용 기준은 공개 전이다.",
+          "mini_headline": "모두의 AI 마일리지 보상",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "정부가 15일 정식 출시하는 전 국민 무료 AI 서비스 '모두의 AI'에 이용자 보상 모델을 접목하는 방안을 추진한다. 외산 AI 의존도를 낮추고 국민이 국산 AI를 고르게 하려는 유인책이다."
               },
               {
                 "t": "p",
-                "x": "Chewy’s SEO traffic grew mid-single digits last quarter while AI-referred traffic rose 790% from a very small base, CEO Sumit Singh said on the pet retailer’s Dec. 9 earnings call. Combined traffic from SEO and AEO, the term he used for AI-referred traffic, was up mid-teens in the third quarter; direct traffic was up low to mid-single digits."
+                "x": "과학기술정보통신부와 IT 업계에 따르면 정부는 AI 사용량이나 데이터 제공 여부에 따라 현금처럼 쓸 수 있는 마일리지 등을 쌓아주는 방안을 검토하고 있다. 적립 기준으로는 데이터 제공과 토큰 사용량 등이 거론되며, 쌓인 마일리지를 쇼핑몰 등 외부 판매처에서 쓰게 하는 방안도 거론된다."
               },
               {
                 "t": "p",
-                "x": "Asked by Evercore analyst Mark Mahaney how the channels convert, Singh said “AEO converts better than SEO,” but declined to “set a baseline differential between the two.” He called it “very early days,” with the channels “very immaterial in the overall traffic mix,” and said customers arriving after finishing their research come “more primed for conversion.”"
+                "x": "이재명 대통령은 지난 1일 국무회의에서 \"데이터 배당을 해주는 게 어떨까. 많이 쓰면 경제적 혜택을 더 드리는 것\"이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "“Agentic traffic remains a small but growing part of our business,” Singh said, adding that Chewy intends “to remain a leader in agentic commerce.” By contrast, Ziff Davis said it is “not planning on a search recovery,” and Tripadvisor said SEO will still weigh on its growth in 2027."
+                "x": "내년 사업 예산 2500억원은 지난 2일 국회 본회의에서 확정됐다. 정부는 엔비디아 GPU B200 약 2000장을 빌려 하루 이용자 1000만명을 감당할 수 있다고 보지만, AI 에이전트끼리 요청을 주고받으면 토큰 사용량이 수백 배로 불어날 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "정부가 광고와 고도화 기능 유료화를 허용했지만, 광고를 어디에 얼마나 붙일지와 이용자 데이터를 광고에 쓸 수 있는지에 대한 기준은 아직 공개되지 않았다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
-          "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
-          "mini_headline": "Chewy: AI 유입 전환율 더 높아",
+        "en": {
+          "headline": "Government weighs mileage\nrewards for 'Everyone's AI'",
+          "body": "'Everyone's AI' allows ads, but rules on ad placement and use of user data have not yet been made public.",
+          "mini_headline": "'Everyone's AI' mileage rewards",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "The government is pushing to add a user reward model to 'Everyone's AI', a free AI service for all citizens that officially launches on the 15th. It is an incentive meant to reduce reliance on foreign AI and get people to choose domestic AI."
               },
               {
                 "t": "p",
-                "x": "Chewy의 SEO 트래픽이 지난 분기 한 자릿수 중반대로 성장하는 동안, AI-referred(AI 추천 유입) 트래픽은 아주 작은 기반에서 790% 늘었다. 이 반려동물 소매업체의 CEO 수밋 싱(Sumit Singh)이 12월 9일(Dec. 9) 실적 발표 콜에서 밝힌 수치다. 싱이 AI 추천 유입 트래픽을 가리켜 쓴 용어 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 증가했다."
+                "x": "According to the Ministry of Science and ICT and the IT industry, the government is considering giving users mileage, usable like cash, based on how much they use AI or whether they provide data. Data provision and token usage are among the criteria under discussion, and letting users spend accumulated mileage at outside retailers such as shopping malls has also been floated."
               },
               {
                 "t": "p",
-                "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했다. 다만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이고 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”면서도, 조사를 마치고 들어오는 고객은 “전환할 준비가 더 돼 있다”고 말했다."
+                "x": "At a Cabinet meeting on the 1st, President Lee Jae-myung said, \"How about paying a data dividend? It means giving more economic benefits to those who use it more.\""
               },
               {
                 "t": "p",
-                "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라는 싱(Singh)은 Chewy가 “에이전틱 커머스의 선두를 지키겠다”고 했다. Ziff Davis의 입장은 달랐다. 이 회사는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것으로 내다봤다."
+                "x": "Next year's program budget of 2500억원 was finalized at a National Assembly plenary session on the 2nd. The government believes that renting about 2000 Nvidia GPU B200 chips will let it handle 10 million users a day, but token usage could balloon hundreds of times over when AI agents exchange requests with one another."
+              },
+              {
+                "t": "p",
+                "x": "Although the government has allowed ads and paid premium features, it has not yet disclosed standards for where and how many ads will appear or whether user data can be used for advertising."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Chewy「AI経由は\nSEOより成約率高い」",
-          "body": "ChewyのCEOは、AI-referredの訪問者は自然検索より成約しやすいと述べた。",
-          "mini_headline": "Chewy:AI流入は成約率が高い",
+          "headline": "政府「みんなのAI」\nマイレージ還元を検討",
+          "body": "「みんなのAI」は広告を認めたが、掲載位置やデータ活用の基準は未公開だ。",
+          "mini_headline": "「みんなのAI」マイレージ還元",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "政府は15日に正式公開する全国民向け無料AIサービス「みんなのAI」に、利用者への還元モデルを組み込む案を進めている。外国製AIへの依存を減らし、国民に国産AIを選んでもらうための誘因策だ。"
               },
               {
                 "t": "p",
-                "x": "ChewyのSEOトラフィックは前四半期に一桁台半ばの伸びとなる一方、AI-referred(AI経由)のトラフィックはごく小さな規模から790%増えたと、CEOのSumit Singh(スミット・シン)氏が同ペット小売企業の12月9日(Dec. 9)の決算説明会で述べた。同氏がAI経由トラフィックを指して使ったAEOとSEOを合わせたトラフィックは第三四半期に十数パーセント台半ばの伸びで、直接トラフィックは一桁台前半から半ばの伸びだった。"
+                "x": "科学技術情報通信部とIT業界によると、政府はAIの使用量やデータ提供の有無に応じて、現金のように使えるマイレージなどを貯める案を検討している。積立基準としてはデータ提供やトークン使用量などが挙がっており、貯まったマイレージをショッピングモールなど外部の販売先で使えるようにする案も取り沙汰されている。"
               },
               {
                 "t": "p",
-                "x": "Evercoreのアナリスト、Mark Mahaney氏に各チャネルの成約状況を問われたSingh氏は「AEOはSEOより成約率が高い」と答えたが、「両者の基準となる差を示す」ことは控えた。同氏は「まだごく初期の段階」で、これらのチャネルは「トラフィック全体の構成の中ではごくわずか」だとし、調べ物を終えてから訪れる顧客は「より成約しやすい状態にある」と話した。"
+                "x": "李在明大統領は1日の国務会議で「データ配当をしてはどうか。たくさん使えば経済的な恩恵をより多く差し上げるということだ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "「エージェント経由のトラフィックは、事業の中でまだ小さいが成長している部分だ」とSingh氏は述べ、Chewyは「エージェンティック・コマースのリーダーであり続ける」つもりだと付け加えた。対照的に、Ziff Davisは「検索の回復を見込んでいない」とし、Tripadvisorは2027年もSEOが成長の重しになると述べた。"
+                "x": "来年の事業予算2500억원は2日の国会本会議で確定した。政府はNVIDIAのGPU B200を約2000枚借りれば一日に1000万人の利用者に対応できるとみているが、AIエージェント同士がリクエストをやり取りすると、トークン使用量は数百倍に膨らみうる。"
+              },
+              {
+                "t": "p",
+                "x": "政府は広告や高度な機能の有料化を認めたが、広告をどこにどれだけ載せるのか、利用者データを広告に使えるのかについての基準はまだ公表されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chewy：AI引流\n转化率高于SEO",
-          "body": "Chewy CEO称，AI-referred访客转化率目前高于自然搜索，但自然流量仍增长。",
-          "mini_headline": "Chewy：AI流量转化更好",
+          "headline": "政府“全民AI”\n研究里程积分奖励",
+          "body": "“全民AI”已允许投放广告，但广告位置和数据使用标准尚未公布。",
+          "mini_headline": "“全民AI”里程积分奖励",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "政府正推动在15日正式上线的全民免费AI服务“全民AI”中引入用户奖励模式。这是一项旨在降低对外国AI的依赖、引导国民选择国产AI的激励措施。"
               },
               {
                 "t": "p",
-                "x": "CEO Sumit Singh在这家宠物零售商12月9日（Dec. 9）的财报电话会上表示，上季度Chewy的SEO流量实现中个位数增长，而AI-referred（AI推荐）流量在极小的基数上增长了790%。他用AEO一词指代AI推荐流量，SEO与AEO合计的流量在第三季度增长了十几个百分点的中段水平；直接流量增长了低至中个位数。"
+                "x": "据科学技术信息通信部和IT业界消息，政府正在研究根据AI使用量或是否提供数据，为用户累积可像现金一样使用的里程积分等。积分标准包括数据提供和令牌使用量等，另有方案提出让用户在购物网站等外部商家使用累积的积分。"
               },
               {
                 "t": "p",
-                "x": "在被Evercore分析师Mark Mahaney问及各渠道转化情况时，Singh表示“AEO的转化优于SEO”，但拒绝“为两者设定基准差异”。他称目前“还处于非常早期的阶段”，这些渠道“在整体流量构成中微不足道”，并表示完成调研后到来的顾客“更有转化意愿”。"
+                "x": "李在明总统1日在国务会议上表示：“给大家发数据红利怎么样？用得多就多给些经济上的好处。”"
               },
               {
                 "t": "p",
-                "x": "“智能体流量仍是我们业务中规模虽小但不断增长的部分，”Singh说，并补充称Chewy打算“继续保持智能体商务领域的领先地位”。相比之下，Ziff Davis表示“不打算指望搜索流量恢复”，Tripadvisor则表示SEO在2027年仍将拖累其增长。"
+                "x": "明年项目预算2500억원已于2日在国会全体会议上确定。政府认为租用约2000张英伟达GPU B200即可承载每天1000万名用户，但AI代理之间相互收发请求时，令牌使用量可能膨胀数百倍。"
+              },
+              {
+                "t": "p",
+                "x": "政府虽已允许投放广告并对高级功能收费，但广告放在哪里、放多少，以及用户数据能否用于广告，相关标准仍未公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chewy: las visitas desde AI\nconvierten mejor que el SEO",
-          "body": "El CEO de Chewy dice que las visitas AI-referred convierten mejor que la búsqueda orgánica, aunque esta creció.",
-          "mini_headline": "Chewy: el tráfico de AI convierte mejor",
+          "headline": "Gobierno estudia recompensas\ncon puntos para 'AI de Todos'",
+          "body": "'AI de Todos' admite publicidad, pero aún no se han publicado los criterios sobre su ubicación y el uso de datos.",
+          "mini_headline": "Recompensas en puntos de 'AI de Todos'",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "El Gobierno impulsa un plan para incorporar un modelo de recompensas para usuarios a 'AI de Todos', el servicio gratuito de AI para toda la población que se lanza oficialmente el día 15. Es un incentivo para reducir la dependencia de la AI extranjera y lograr que los ciudadanos elijan AI nacional."
               },
               {
                 "t": "p",
-                "x": "El tráfico SEO de Chewy creció a un ritmo medio de un solo dígito el último trimestre, mientras que el tráfico AI-referred subió un 790% desde una base muy pequeña, dijo el CEO Sumit Singh en la llamada de resultados del minorista de mascotas del 9 de diciembre (Dec. 9). El tráfico combinado de SEO y AEO, el término que usó para el tráfico referido por AI, subió en la franja media de los dos dígitos bajos en el tercer trimestre; el tráfico directo subió entre un dígito bajo y medio."
+                "x": "Según el Ministerio de Ciencia y TIC y el sector IT, el Gobierno estudia otorgar puntos canjeables como dinero en efectivo según el uso de AI o la cesión de datos. Entre los criterios de acumulación se mencionan la aportación de datos y el consumo de tokens, y también se plantea que los puntos acumulados puedan usarse en comercios externos, como tiendas en línea."
               },
               {
                 "t": "p",
-                "x": "Cuando el analista de Evercore Mark Mahaney le preguntó cómo convierten los canales, Singh dijo que “AEO convierte mejor que SEO”, pero se negó a “establecer un diferencial de referencia entre ambos”. Lo calificó de “días muy tempranos”, con canales “muy irrelevantes en la mezcla total de tráfico”, y dijo que los clientes que llegan tras terminar su investigación vienen “más preparados para la conversión”."
+                "x": "El presidente Lee Jae-myung dijo en la reunión del Consejo de Ministros del día 1: \"¿Qué tal si damos un dividendo de datos? Se trata de dar más beneficios económicos a quien más lo use\"."
               },
               {
                 "t": "p",
-                "x": "“El tráfico agéntico sigue siendo una parte pequeña pero creciente de nuestro negocio”, dijo Singh, y añadió que Chewy pretende “seguir siendo líder en el comercio agéntico”. En cambio, Ziff Davis dijo que “no prevé una recuperación de las búsquedas”, y Tripadvisor afirmó que el SEO seguirá lastrando su crecimiento en 2027."
+                "x": "El presupuesto del programa para el próximo año, de 2500억원, se aprobó el día 2 en el pleno de la Asamblea Nacional. El Gobierno calcula que, alquilando unas 2000 GPU B200 de Nvidia, podrá atender a 10 millones de usuarios diarios, pero el consumo de tokens podría multiplicarse por cientos si los agentes de AI se intercambian solicitudes."
+              },
+              {
+                "t": "p",
+                "x": "Aunque el Gobierno ha permitido la publicidad y el cobro por funciones avanzadas, aún no se han publicado los criterios sobre dónde y cuántos anuncios se mostrarán ni sobre si los datos de los usuarios podrán usarse con fines publicitarios."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Chewy “AI 유입,\nSEO보다 전환 잘돼”",
-          "body": "Chewy CEO는 AI-referred 방문 전환율이 검색보다 높다고 했다.",
-          "mini_headline": "Chewy: AI 유입 전환율 더 높아",
+        "en": {
+          "headline": "Government weighs mileage\nrewards for 'Everyone's AI'",
+          "body": "'Everyone's AI' allows ads, but rules on ad placement and use of user data have not yet been made public.",
+          "mini_headline": "'Everyone's AI' mileage rewards",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "The government is pushing to add a user reward model to 'Everyone's AI', a free AI service for all citizens that officially launches on the 15th. It is an incentive meant to reduce reliance on foreign AI and get people to choose domestic AI."
               },
               {
                 "t": "p",
-                "x": "Chewy의 SEO 트래픽은 지난 분기 한 자릿수 중반대 성장한 반면, AI-referred(AI 추천 유입) 트래픽은 매우 작은 기반에서 790% 늘었다고 CEO 수밋 싱(Sumit Singh)이 이 반려동물 소매업체의 12월 9일(Dec. 9) 실적 발표 콜에서 밝혔다. 그가 AI 추천 유입 트래픽을 가리켜 쓴 용어인 AEO와 SEO를 합친 트래픽은 셋째 분기에 십 퍼센트대 중반 늘었고, 직접 트래픽은 한 자릿수 초중반 늘었다."
+                "x": "According to the Ministry of Science and ICT and the IT industry, the government is considering giving users mileage, usable like cash, based on how much they use AI or whether they provide data. Data provision and token usage are among the criteria under discussion, and letting users spend accumulated mileage at outside retailers such as shopping malls has also been floated."
               },
               {
                 "t": "p",
-                "x": "Evercore 애널리스트 마크 머해니(Mark Mahaney)가 채널별 전환을 묻자, 싱(Singh)은 “AEO가 SEO보다 전환이 잘된다”고 답했지만 “둘 사이의 기준 격차를 정하는 것”은 피했다. 그는 “아주 초기 단계”이며 이 채널들이 “전체 트래픽 구성에서 매우 미미하다”고 했고, 조사를 마치고 들어오는 고객이 “전환할 준비가 더 돼 있다”고 말했다."
+                "x": "At a Cabinet meeting on the 1st, President Lee Jae-myung said, \"How about paying a data dividend? It means giving more economic benefits to those who use it more.\""
               },
               {
                 "t": "p",
-                "x": "“에이전틱 트래픽은 여전히 작지만 성장하는 사업 영역”이라고 싱(Singh)은 말하며, Chewy가 “에이전틱 커머스의 선두를 지키겠다”는 뜻을 밝혔다. 반면 Ziff Davis는 “검색 회복을 기대하지 않는다”고 했고, Tripadvisor는 2027년에도 SEO가 성장에 부담이 될 것이라고 밝혔다."
+                "x": "Next year's program budget of 2500억원 was finalized at a National Assembly plenary session on the 2nd. The government believes that renting about 2000 Nvidia GPU B200 chips will let it handle 10 million users a day, but token usage could balloon hundreds of times over when AI agents exchange requests with one another."
+              },
+              {
+                "t": "p",
+                "x": "Although the government has allowed ads and paid premium features, it has not yet disclosed standards for where and how many ads will appear or whether user data can be used for advertising."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Chewy「AI経由は\nSEOより成約率高い」",
-          "body": "ChewyのCEOは、AI-referredの訪問者は自然検索より成約しやすいと述べた。",
-          "mini_headline": "Chewy:AI流入は成約率が高い",
+          "headline": "政府「みんなのAI」\nマイレージ還元を検討",
+          "body": "「みんなのAI」は広告を認めたが、掲載位置やデータ活用の基準は未公開だ。",
+          "mini_headline": "「みんなのAI」マイレージ還元",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "政府は15日に正式公開する全国民向け無料AIサービス「みんなのAI」に、利用者への還元モデルを組み込む案を進めている。外国製AIへの依存を減らし、国民に国産AIを選んでもらうための誘因策だ。"
               },
               {
                 "t": "p",
-                "x": "ChewyのSEOトラフィックは前四半期に一桁台半ばの伸びとなる一方、AI-referred(AI経由)のトラフィックはごく小さな規模から790%増えたと、CEOのSumit Singh(スミット・シン)氏が同ペット小売企業の12月9日(Dec. 9)の決算説明会で述べた。同氏がAI経由トラフィックを指して使ったAEOとSEOを合わせたトラフィックは第三四半期に十数パーセント台半ばの伸びで、直接トラフィックは一桁台前半から半ばの伸びだった。"
+                "x": "科学技術情報通信部とIT業界によると、政府はAIの使用量やデータ提供の有無に応じて、現金のように使えるマイレージなどを貯める案を検討している。積立基準としてはデータ提供やトークン使用量などが挙がっており、貯まったマイレージをショッピングモールなど外部の販売先で使えるようにする案も取り沙汰されている。"
               },
               {
                 "t": "p",
-                "x": "Evercoreのアナリスト、Mark Mahaney氏に各チャネルの成約状況を問われたSingh氏は「AEOはSEOより成約率が高い」と答えたが、「両者の基準となる差を示す」ことは控えた。同氏は「まだごく初期の段階」で、これらのチャネルは「トラフィック全体の構成の中ではごくわずか」だとし、調べ物を終えてから訪れる顧客は「より成約しやすい状態にある」と話した。"
+                "x": "李在明大統領は1日の国務会議で「データ配当をしてはどうか。たくさん使えば経済的な恩恵をより多く差し上げるということだ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "「エージェント経由のトラフィックは、事業の中でまだ小さいが成長している部分だ」とSingh氏は述べ、Chewyは「エージェンティック・コマースのリーダーであり続ける」つもりだと付け加えた。対照的に、Ziff Davisは「検索の回復を見込んでいない」とし、Tripadvisorは2027年もSEOが成長の重しになると述べた。"
+                "x": "来年の事業予算2500억원は2日の国会本会議で確定した。政府はNVIDIAのGPU B200を約2000枚借りれば一日に1000万人の利用者に対応できるとみているが、AIエージェント同士がリクエストをやり取りすると、トークン使用量は数百倍に膨らみうる。"
+              },
+              {
+                "t": "p",
+                "x": "政府は広告や高度な機能の有料化を認めたが、広告をどこにどれだけ載せるのか、利用者データを広告に使えるのかについての基準はまだ公表されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chewy：AI引流\n转化率高于SEO",
-          "body": "Chewy CEO称，AI-referred访客转化率目前高于自然搜索，但自然流量仍增长。",
-          "mini_headline": "Chewy：AI流量转化更好",
+          "headline": "政府“全民AI”\n研究里程积分奖励",
+          "body": "“全民AI”已允许投放广告，但广告位置和数据使用标准尚未公布。",
+          "mini_headline": "“全民AI”里程积分奖励",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "政府正推动在15日正式上线的全民免费AI服务“全民AI”中引入用户奖励模式。这是一项旨在降低对外国AI的依赖、引导国民选择国产AI的激励措施。"
               },
               {
                 "t": "p",
-                "x": "CEO Sumit Singh在这家宠物零售商12月9日（Dec. 9）的财报电话会上表示，上季度Chewy的SEO流量实现中个位数增长，而AI-referred（AI推荐）流量在极小的基数上增长了790%。他用AEO一词指代AI推荐流量，SEO与AEO合计的流量在第三季度增长了十几个百分点的中段水平；直接流量增长了低至中个位数。"
+                "x": "据科学技术信息通信部和IT业界消息，政府正在研究根据AI使用量或是否提供数据，为用户累积可像现金一样使用的里程积分等。积分标准包括数据提供和令牌使用量等，另有方案提出让用户在购物网站等外部商家使用累积的积分。"
               },
               {
                 "t": "p",
-                "x": "在被Evercore分析师Mark Mahaney问及各渠道转化情况时，Singh表示“AEO的转化优于SEO”，但拒绝“为两者设定基准差异”。他称目前“还处于非常早期的阶段”，这些渠道“在整体流量构成中微不足道”，并表示完成调研后到来的顾客“更有转化意愿”。"
+                "x": "李在明总统1日在国务会议上表示：“给大家发数据红利怎么样？用得多就多给些经济上的好处。”"
               },
               {
                 "t": "p",
-                "x": "“智能体流量仍是我们业务中规模虽小但不断增长的部分，”Singh说，并补充称Chewy打算“继续保持智能体商务领域的领先地位”。相比之下，Ziff Davis表示“不打算指望搜索流量恢复”，Tripadvisor则表示SEO在2027年仍将拖累其增长。"
+                "x": "明年项目预算2500억원已于2日在国会全体会议上确定。政府认为租用约2000张英伟达GPU B200即可承载每天1000万名用户，但AI代理之间相互收发请求时，令牌使用量可能膨胀数百倍。"
+              },
+              {
+                "t": "p",
+                "x": "政府虽已允许投放广告并对高级功能收费，但广告放在哪里、放多少，以及用户数据能否用于广告，相关标准仍未公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chewy: las visitas desde AI\nconvierten mejor que el SEO",
-          "body": "El CEO de Chewy dice que las visitas AI-referred convierten mejor que la búsqueda orgánica, aunque esta creció.",
-          "mini_headline": "Chewy: el tráfico de AI convierte mejor",
+          "headline": "Gobierno estudia recompensas\ncon puntos para 'AI de Todos'",
+          "body": "'AI de Todos' admite publicidad, pero aún no se han publicado los criterios sobre su ubicación y el uso de datos.",
+          "mini_headline": "Recompensas en puntos de 'AI de Todos'",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg"
+                "t": "p",
+                "x": "El Gobierno impulsa un plan para incorporar un modelo de recompensas para usuarios a 'AI de Todos', el servicio gratuito de AI para toda la población que se lanza oficialmente el día 15. Es un incentivo para reducir la dependencia de la AI extranjera y lograr que los ciudadanos elijan AI nacional."
               },
               {
                 "t": "p",
-                "x": "El tráfico SEO de Chewy creció a un ritmo medio de un solo dígito el último trimestre, mientras que el tráfico AI-referred subió un 790% desde una base muy pequeña, dijo el CEO Sumit Singh en la llamada de resultados del minorista de mascotas del 9 de diciembre (Dec. 9). El tráfico combinado de SEO y AEO, el término que usó para el tráfico referido por AI, subió en la franja media de los dos dígitos bajos en el tercer trimestre; el tráfico directo subió entre un dígito bajo y medio."
+                "x": "Según el Ministerio de Ciencia y TIC y el sector IT, el Gobierno estudia otorgar puntos canjeables como dinero en efectivo según el uso de AI o la cesión de datos. Entre los criterios de acumulación se mencionan la aportación de datos y el consumo de tokens, y también se plantea que los puntos acumulados puedan usarse en comercios externos, como tiendas en línea."
               },
               {
                 "t": "p",
-                "x": "Cuando el analista de Evercore Mark Mahaney le preguntó cómo convierten los canales, Singh dijo que “AEO convierte mejor que SEO”, pero se negó a “establecer un diferencial de referencia entre ambos”. Lo calificó de “días muy tempranos”, con canales “muy irrelevantes en la mezcla total de tráfico”, y dijo que los clientes que llegan tras terminar su investigación vienen “más preparados para la conversión”."
+                "x": "El presidente Lee Jae-myung dijo en la reunión del Consejo de Ministros del día 1: \"¿Qué tal si damos un dividendo de datos? Se trata de dar más beneficios económicos a quien más lo use\"."
               },
               {
                 "t": "p",
-                "x": "“El tráfico agéntico sigue siendo una parte pequeña pero creciente de nuestro negocio”, dijo Singh, y añadió que Chewy pretende “seguir siendo líder en el comercio agéntico”. En cambio, Ziff Davis dijo que “no prevé una recuperación de las búsquedas”, y Tripadvisor afirmó que el SEO seguirá lastrando su crecimiento en 2027."
+                "x": "El presupuesto del programa para el próximo año, de 2500억원, se aprobó el día 2 en el pleno de la Asamblea Nacional. El Gobierno calcula que, alquilando unas 2000 GPU B200 de Nvidia, podrá atender a 10 millones de usuarios diarios, pero el consumo de tokens podría multiplicarse por cientos si los agentes de AI se intercambian solicitudes."
+              },
+              {
+                "t": "p",
+                "x": "Aunque el Gobierno ha permitido la publicidad y el cobro por funciones avanzadas, aún no se han publicado los criterios sobre dónde y cuántos anuncios se mostrarán ni sobre si los datos de los usuarios podrán usarse con fines publicitarios."
               }
             ]
           }
@@ -1111,15 +1371,15 @@
       }
     },
     {
-      "id": "coupang-ai-agent-retail-split",
-      "source_lang": "ko",
+      "id": "wpp-cto-agentic-buying-commercial",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "유통가, AI 비서에\n엇갈린 셈법",
-      "body": "쿠팡은 외부 AI 에이전트를 막고 G마켓·무신사는 메타·오픈AI 채널에 합류했다.",
-      "mini_headline": "AI 비서\n유통가 셈법",
+      "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
+      "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장은 아직 덜 여물었다고 봤다.",
+      "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
       "tool": "Marketing",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211177300030",
+      "source": "Digiday",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1127,355 +1387,335 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-            "cap": "AI 에이전트 (PG)"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
           },
           {
             "t": "p",
-            "x": "AI가 상품 검색부터 비교, 주문까지 대신 처리하는 '에이전틱 커머스'가 확산하면서 국내 유통업계의 대응 전략이 외부 AI 접근을 제한하는 '폐쇄형', 글로벌 빅테크 AI와 손잡는 '개방형', 자체 AI 인프라나 노출 최적화에 주력하는 '독자형'으로 엇갈리고 있다."
+            "x": "WPP의 구매 에이전트는 거래를 시작할 채비를 마쳤다. 문제는 상대할 시장이 아직 덜 자랐다는 점이다. CTO Stephan Pretorius는 남은 숙제가 거래 반대편의 퍼블리셔, 플랫폼, 프로세스에 있다고 본다."
           },
           {
             "t": "p",
-            "x": "쿠팡은 지난 4일부터 사전 서면 승인 없는 외부 AI 에이전트의 접근을 제한하는 이용정책을 시행하고 있고, 네이버도 2일부터 AI 쇼핑 에이전트 앱 '피클'을 통한 계정 로그인 연동을 제한했다. 외부 AI가 최저가만 비교해 구매를 처리하면 앱 내 검색 광고 노출 기회와 고객 탐색 데이터가 줄어들기 때문이다."
-          },
-          {
-            "t": "img",
-            "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-            "cap": "[그래픽] 개인용 AI 에이전트 출시·개발 현황"
+            "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "반면 3일 오픈AI의 '닷츠'에 올리브영, 무신사, G마켓, 컬리 등이 참여한 데 이어, 10일 국내 오픈한 메타의 '뮤즈'에도 G마켓, 11번가, 무신사, CJ온스타일 등이 초기 파트너로 합류했다. 다만 G마켓 등 일부를 제외하면 최종 주문과 결제는 자사 앱·웹으로 연결하고 있다."
+            "x": "그는 2027년 중반이면 U.S.(미국), U.K.(영국), 독일에 걸쳐 상당수 퍼블리셔가 이 에이전트를 쓰고 2028년부터 에이전트 기반 미디어 구매가 본격화한다고 내다봤다. 에이전트는 아직 테스트 단계다. WPP는 내년 초 그간 얻은 교훈을 공유한다."
           },
           {
             "t": "p",
-            "x": "오린아 LS증권 수석연구원은 \"올해가 숫자 싸움이었다면 내년은 '쇼핑의 입구' 싸움이 될 것\"이라고 진단했다. 미래에셋증권은 국내 AI 에이전트 경유 온라인쇼핑 거래액이 올해 9천억원에서 2030년 35조7천억원 규모로 커질 것으로 전망했다."
+            "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 에이전트 구매는 결정이 \"네 밀리초 정도\"에 끝나는 프로그래매틱보다 직접 IO 거래에서 더 빨리 퍼질 것이라는 게 그의 전망이다."
+          },
+          {
+            "t": "p",
+            "x": "Emarketer 전망으로는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고 개방형 agent-to-agent 구매는 2028년까지 $9 billion 규모를 넘어선다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "유통가, AI 비서에\n엇갈린 셈법",
-          "body": "쿠팡은 외부 AI 에이전트를 막고 G마켓·무신사는 메타·오픈AI 채널에 합류했다.",
-          "mini_headline": "AI 비서\n유통가 셈법",
+        "en": {
+          "headline": "WPP says agentic buying\nis now a commercial problem",
+          "body": "WPP's CTO says its buying agent is ready to trade, but the market it's meant to trade with still needs developing.",
+          "mini_headline": "WPP: agentic buying is commercial",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AI 에이전트 (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "AI가 상품 검색부터 비교, 주문까지 대신 처리하는 '에이전틱 커머스'가 확산하면서 국내 유통업계의 대응 전략이 외부 AI 접근을 제한하는 '폐쇄형', 글로벌 빅테크 AI와 손잡는 '개방형', 자체 AI 인프라나 노출 최적화에 주력하는 '독자형'으로 엇갈리고 있다."
+                "x": "WPP's buying agent is ready to start trading. The market it's meant to trade with still needs developing, and CTO Stephan Pretorius puts what's left down to the publishers, platforms and processes on the other side of the deal."
               },
               {
                 "t": "p",
-                "x": "쿠팡은 지난 4일부터 사전 서면 승인 없는 외부 AI 에이전트의 접근을 제한하는 이용정책을 시행하고 있고, 네이버도 2일부터 AI 쇼핑 에이전트 앱 '피클'을 통한 계정 로그인 연동을 제한했다. 외부 AI가 최저가만 비교해 구매를 처리하면 앱 내 검색 광고 노출 기회와 고객 탐색 데이터가 줄어들기 때문이다."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[그래픽] 개인용 AI 에이전트 출시·개발 현황"
+                "x": "\"I think it's more commercial work than it is technical work at this point,\" he said. \"The stuff works right? I mean, it works now.\""
               },
               {
                 "t": "p",
-                "x": "반면 3일 오픈AI의 '닷츠'에 올리브영, 무신사, G마켓, 컬리 등이 참여한 데 이어, 10일 국내 오픈한 메타의 '뮤즈'에도 G마켓, 11번가, 무신사, CJ온스타일 등이 초기 파트너로 합류했다. 다만 G마켓 등 일부를 제외하면 최종 주문과 결제는 자사 앱·웹으로 연결하고 있다."
+                "x": "A significant number of publishers will be using the agent by the middle of 2027, he said, with full coverage in the U.S., the U.K. and Germany, and agentic media buying taking off from 2028. For now the agent is still a test; WPP will share what it has learned early next year."
               },
               {
                 "t": "p",
-                "x": "오린아 LS증권 수석연구원은 \"올해가 숫자 싸움이었다면 내년은 '쇼핑의 입구' 싸움이 될 것\"이라고 진단했다. 미래에셋증권은 국내 AI 에이전트 경유 온라인쇼핑 거래액이 올해 9천억원에서 2030년 35조7천억원 규모로 커질 것으로 전망했다."
+                "x": "Agents \"do the to and fro that people would've have done over several weeks in a couple of minutes,\" Pretorius said. He expects agentic buying to take off faster in direct IO deals than in programmatic, where decisions take \"like four milliseconds.\""
+              },
+              {
+                "t": "p",
+                "x": "Emarketer expects agentic media transactions to top $5 billion in 2027 and open agent-to-agent buying to exceed $9 billion by 2028."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Retailers split on how to\nhandle AI shopping assistants",
-          "body": "Coupang blocked outside AI agents, while Gmarket and Musinsa joined Meta and OpenAI channels.",
-          "mini_headline": "Retailers weigh AI assistants",
+        "ko": {
+          "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
+          "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장은 아직 덜 여물었다고 봤다.",
+          "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AI agents (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "As 'agentic commerce,' in which AI handles everything from product search to comparison and ordering, spreads, domestic retailers' strategies are diverging into a 'closed' model that restricts outside AI access, an 'open' model that partners with global big tech AI, and an 'independent' model focused on in-house AI infrastructure or visibility optimization."
+                "x": "WPP의 구매 에이전트는 거래를 시작할 채비를 마쳤다. 문제는 상대할 시장이 아직 덜 자랐다는 점이다. CTO Stephan Pretorius는 남은 숙제가 거래 반대편의 퍼블리셔, 플랫폼, 프로세스에 있다고 본다."
               },
               {
                 "t": "p",
-                "x": "Coupang has enforced a usage policy since the 4th that restricts access by outside AI agents without prior written approval, and Naver has also restricted account login linking through the AI shopping agent app 'Pickle' since the 2nd. When outside AI compares only the lowest prices and processes purchases, in-app search ad exposure and customer browsing data shrink."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[Graphic] Launch and development status of personal AI agents"
+                "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "By contrast, after Olive Young, Musinsa, Gmarket, Kurly and others joined OpenAI's 'Dots' on the 3rd, Gmarket, 11st, Musinsa, CJ OnStyle and others signed on as early partners for Meta's 'Muse,' which opened in Korea on the 10th. Except for some, such as Gmarket, however, final orders and payment are routed to the companies' own apps and websites."
+                "x": "그는 2027년 중반이면 U.S.(미국), U.K.(영국), 독일에 걸쳐 상당수 퍼블리셔가 이 에이전트를 쓰고 2028년부터 에이전트 기반 미디어 구매가 본격화한다고 내다봤다. 에이전트는 아직 테스트 단계다. WPP는 내년 초 그간 얻은 교훈을 공유한다."
               },
               {
                 "t": "p",
-                "x": "Oh Rin-a, senior research fellow at LS Securities, said, \"If this year was a battle of numbers, next year will be a battle for the 'entrance to shopping.'\" Mirae Asset Securities projected that domestic online shopping transactions via AI agents will grow from 9천억원 this year to 35조7천억원 in 2030."
+                "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 에이전트 구매는 결정이 \"네 밀리초 정도\"에 끝나는 프로그래매틱보다 직접 IO 거래에서 더 빨리 퍼질 것이라는 게 그의 전망이다."
+              },
+              {
+                "t": "p",
+                "x": "Emarketer 전망으로는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고 개방형 agent-to-agent 구매는 2028년까지 $9 billion 규모를 넘어선다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "流通業界、AIアシスタントに\n分かれる思惑",
-          "body": "Coupangは外部AIを遮断し、GマーケットらはMetaとOpenAIに合流した。",
-          "mini_headline": "AIアシスタントと流通業界の思惑",
+          "headline": "WPP、エージェント購買は\n今や商業上の課題",
+          "body": "WPPのCTOは、購買エージェントは準備済みだが取引相手の市場はまだ未成熟だと語った。",
+          "mini_headline": "WPP「エージェント購買は商業課題」",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AIエージェント (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "AIが商品検索から比較、注文までを代わりに処理する「エージェンティック・コマース」が広がる中、韓国の流通業界の対応戦略は、外部AIのアクセスを制限する「閉鎖型」、グローバルビッグテックのAIと手を組む「開放型」、自社AIインフラや露出最適化に注力する「独自型」に分かれている。"
+                "x": "WPPの購買エージェントは取引を始める準備ができている。だが取引相手となる市場はまだ発展途上で、CTOのStephan Pretoriusは、残る課題は取引の反対側にいるパブリッシャー、プラットフォーム、プロセスにあるとみている。"
               },
               {
                 "t": "p",
-                "x": "Coupangは4日から、事前の書面承認のない外部AIエージェントのアクセスを制限する利用ポリシーを施行しており、Naverも2日からAIショッピングエージェントアプリ「Pickle」を通じたアカウントのログイン連携を制限した。外部AIが最安値だけを比較して購入を処理すると、アプリ内の検索広告の露出機会と顧客の探索データが減るためだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[グラフィック] 個人向けAIエージェントの発売・開発状況"
+                "x": "「現時点では、技術的な作業よりも商業的な作業のほうが多いと思う」と彼は語った。「技術は動くよね? つまり、もう動いている」"
               },
               {
                 "t": "p",
-                "x": "一方、3日にOpenAIの「Dots」にOlive Young、Musinsa、Gマーケット、Kurlyなどが参加したのに続き、10日に韓国で始まったMetaの「Muse」にもGマーケット、11st、Musinsa、CJ OnStyleなどが初期パートナーとして加わった。ただしGマーケットなど一部を除き、最終的な注文と決済は自社アプリ・ウェブにつないでいる。"
+                "x": "彼によれば、2027年半ばまでにかなりの数のパブリッシャーがこのエージェントを使うようになり、U.S.、U.K.、ドイツを完全にカバーし、エージェントによるメディア購買は2028年から本格化する。現時点でエージェントはまだテスト段階で、WPPは来年初めに得られた知見を共有する予定だ。"
               },
               {
                 "t": "p",
-                "x": "LS証券のオ・リナ首席研究員は「今年が数字の戦いだったとすれば、来年は『ショッピングの入口』の戦いになる」と分析した。未来アセット証券は、韓国内のAIエージェント経由のオンラインショッピング取引額が今年の9천억원(9千億ウォン)から2030年には35조7천억원(35兆7千億ウォン)に拡大すると予測した。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El comercio minorista, dividido\nante los asistentes de AI",
-          "body": "Coupang bloqueó agentes de AI externos y Gmarket y Musinsa se sumaron a canales de Meta y OpenAI.",
-          "mini_headline": "Los minoristas ante los asistentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "Agentes de AI (PG)"
+                "x": "エージェントは「人が数週間かけて行っていたやり取りを数分でこなす」とPretoriusは言う。彼は、判断に「四ミリ秒ほど」しかかからないプログラマティックよりも、直接のIO取引でエージェント購買が早く広がるとみている。"
               },
               {
                 "t": "p",
-                "x": "A medida que se extiende el 'comercio agéntico', en el que la AI se encarga de todo, desde la búsqueda de productos hasta la comparación y el pedido, las estrategias del comercio minorista del país se dividen entre un modelo 'cerrado', que restringe el acceso de AI externas, uno 'abierto', que se alía con la AI de las grandes tecnológicas globales, y uno 'propio', centrado en infraestructura de AI propia u optimización de la visibilidad."
-              },
-              {
-                "t": "p",
-                "x": "Coupang aplica desde el día 4 una política de uso que restringe el acceso de agentes de AI externos sin autorización previa por escrito, y Naver también restringió desde el día 2 la vinculación de inicio de sesión de cuentas a través de la app de agente de compras con AI 'Pickle'. Si una AI externa solo compara precios mínimos y procesa la compra, se reducen las oportunidades de exposición de anuncios de búsqueda dentro de la app y los datos de navegación de los clientes."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[Gráfico] Estado de lanzamiento y desarrollo de agentes de AI personales"
-              },
-              {
-                "t": "p",
-                "x": "En cambio, después de que Olive Young, Musinsa, Gmarket, Kurly y otros se sumaran el día 3 a 'Dots' de OpenAI, Gmarket, 11st, Musinsa, CJ OnStyle y otros se incorporaron como socios iniciales a 'Muse' de Meta, lanzado en el país el día 10. Sin embargo, salvo algunos como Gmarket, el pedido final y el pago se derivan a sus propias apps y webs."
-              },
-              {
-                "t": "p",
-                "x": "Oh Rin-a, investigadora sénior de LS Securities, señaló: \"Si este año fue una batalla de números, el próximo será una batalla por la 'entrada a las compras'\". Mirae Asset Securities prevé que el volumen de compras en línea realizadas a través de agentes de AI en el país crezca de 9천억원 este año a 35조7천억원 en 2030."
+                "x": "Emarketerは、エージェントによるメディア取引が2027年に$5 billion を超え、オープンなagent-to-agent購買が2028年までに$9 billion を上回ると予測している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "零售业面对AI助手\n各打各的算盘",
-          "body": "酷澎封堵外部AI代理，G Market、Musinsa则加入Meta与OpenAI渠道。",
-          "mini_headline": "AI助手\n零售业的算盘",
+          "headline": "WPP：代理式采购\n已成商业问题",
+          "body": "WPP的CTO称其采购代理已可开始交易，但相应市场仍有待发展。",
+          "mini_headline": "WPP：代理式采购是商业问题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AI代理 (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "随着由AI代为完成商品搜索、比价乃至下单的“代理式电商”不断扩散，韩国国内零售业的应对策略出现分化：限制外部AI访问的“封闭型”、与全球科技巨头AI合作的“开放型”，以及专注于自建AI基础设施或曝光优化的“自主型”。"
+                "x": "WPP的采购代理已准备好开始交易。但它要对接的市场仍有待发展，CTO Stephan Pretorius认为，剩下的问题在于交易另一端的发布商、平台和流程。"
               },
               {
                 "t": "p",
-                "x": "酷澎自4日起实施新的使用政策，限制未经事先书面许可的外部AI代理访问；NAVER也从2日起限制通过AI购物代理应用“Pickle”进行账户登录关联。原因在于，一旦外部AI只比较最低价并完成购买，应用内搜索广告的曝光机会和顾客浏览数据都会减少。"
+                "x": "他说：“我认为现阶段商业层面的工作比技术层面的工作更多。技术是可行的，对吧？我是说，现在已经可行了。”"
               },
+              {
+                "t": "p",
+                "x": "他表示，到2027年年中将有相当数量的发布商使用该代理，并全面覆盖U.S.、U.K.和德国，代理式媒体购买将从2028年起迅速发展。目前该代理仍处于测试阶段，WPP将在明年初分享其经验。"
+              },
+              {
+                "t": "p",
+                "x": "Pretorius说，代理能“在几分钟内完成人们原本要花几周时间来回沟通的事情”。他预计，代理式采购在直接IO交易中的普及速度将快于程序化交易，因为后者的决策只需“大约四毫秒”。"
+              },
+              {
+                "t": "p",
+                "x": "Emarketer预计，代理式媒体交易额将在2027年超过 $5 billion ，开放的agent-to-agent采购到2028年将超过 $9 billion 。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "WPP: la compra con agentes\nya es un problema comercial",
+          "body": "El CTO de WPP dice que su agente de compra ya puede operar, pero el mercado con el que negociará aún no está maduro.",
+          "mini_headline": "WPP: la compra con agentes es comercial",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[图表] 个人AI代理发布与开发现状"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "相比之下，3日Olive Young、Musinsa、G Market、Kurly等加入了OpenAI的“Dots”，10日在韩国上线的Meta“Muse”也迎来G Market、11번가、Musinsa、CJ ONSTYLE等首批合作伙伴。不过除G Market等少数平台外，最终下单和支付仍跳转至各自的应用和网站。"
+                "x": "El agente de compra de WPP está listo para empezar a operar. El mercado con el que debe negociar aún tiene que desarrollarse, y el CTO Stephan Pretorius atribuye lo que falta a los editores, plataformas y procesos del otro lado de la operación."
               },
               {
                 "t": "p",
-                "x": "LS证券首席研究员吴琳雅判断：“如果说今年是数字之争，明年将是‘购物入口’之争。”未来资产证券预测，韩国经由AI代理的网购交易额将从今年的9천억원增至2030年的35조7천억원规模。"
+                "x": "\"Creo que en este punto es más trabajo comercial que técnico\", dijo. \"La tecnología funciona, ¿no? Quiero decir, ya funciona\"."
+              },
+              {
+                "t": "p",
+                "x": "Según él, un número considerable de editores usará el agente a mediados de 2027, con cobertura total en U.S., U.K. y Alemania, y la compra de medios con agentes despegará a partir de 2028. Por ahora el agente sigue en pruebas; WPP compartirá lo aprendido a principios del próximo año."
+              },
+              {
+                "t": "p",
+                "x": "Los agentes \"hacen en un par de minutos el ir y venir que a las personas les habría llevado varias semanas\", dijo Pretorius. Prevé que la compra con agentes despegue más rápido en los acuerdos IO directos que en la programática, donde las decisiones tardan \"unos cuatro milisegundos\"."
+              },
+              {
+                "t": "p",
+                "x": "Emarketer prevé que las transacciones de medios con agentes superen los 5 mil millones de dólares en 2027 y que la compra abierta agent-to-agent supere los 9 mil millones de dólares para 2028."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Retailers split on how to\nhandle AI shopping assistants",
-          "body": "Coupang blocked outside AI agents, while Gmarket and Musinsa joined Meta and OpenAI channels.",
-          "mini_headline": "Retailers weigh AI assistants",
+        "ko": {
+          "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
+          "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장이 아직 미성숙하다고 했다.",
+          "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AI agents (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "As 'agentic commerce,' in which AI handles everything from product search to comparison and ordering, spreads, domestic retailers' strategies are diverging into a 'closed' model that restricts outside AI access, an 'open' model that partners with global big tech AI, and an 'independent' model focused on in-house AI infrastructure or visibility optimization."
+                "x": "WPP의 구매 에이전트는 거래를 시작할 준비가 됐다. 다만 거래 상대가 될 시장은 아직 더 발전해야 하며, CTO Stephan Pretorius는 남은 과제를 거래 반대편에 있는 퍼블리셔, 플랫폼, 프로세스의 몫으로 본다."
               },
               {
                 "t": "p",
-                "x": "Coupang has enforced a usage policy since the 4th that restricts access by outside AI agents without prior written approval, and Naver has also restricted account login linking through the AI shopping agent app 'Pickle' since the 2nd. When outside AI compares only the lowest prices and processes purchases, in-app search ad exposure and customer browsing data shrink."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[Graphic] Launch and development status of personal AI agents"
+                "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "By contrast, after Olive Young, Musinsa, Gmarket, Kurly and others joined OpenAI's 'Dots' on the 3rd, Gmarket, 11st, Musinsa, CJ OnStyle and others signed on as early partners for Meta's 'Muse,' which opened in Korea on the 10th. Except for some, such as Gmarket, however, final orders and payment are routed to the companies' own apps and websites."
+                "x": "그는 2027년 중반까지 상당수 퍼블리셔가 이 에이전트를 쓰게 되고, U.S.(미국), U.K.(영국), 독일을 모두 아우르며, 2028년부터 에이전트 기반 미디어 구매가 본격화할 것이라고 했다. 에이전트는 아직 테스트 단계이며, WPP는 내년 초 그동안 얻은 교훈을 공유할 예정이다."
               },
               {
                 "t": "p",
-                "x": "Oh Rin-a, senior research fellow at LS Securities, said, \"If this year was a battle of numbers, next year will be a battle for the 'entrance to shopping.'\" Mirae Asset Securities projected that domestic online shopping transactions via AI agents will grow from 9천억원 this year to 35조7천억원 in 2030."
+                "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 그는 결정이 \"네 밀리초 정도\"에 이뤄지는 프로그래매틱보다 직접 IO 거래에서 에이전트 구매가 더 빨리 확산할 것으로 본다."
+              },
+              {
+                "t": "p",
+                "x": "Emarketer는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고, 개방형 agent-to-agent 구매가 2028년까지 $9 billion 규모를 넘어설 것으로 전망한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "流通業界、AIアシスタントに\n分かれる思惑",
-          "body": "Coupangは外部AIを遮断し、GマーケットらはMetaとOpenAIに合流した。",
-          "mini_headline": "AIアシスタントと流通業界の思惑",
+          "headline": "WPP、エージェント購買は\n今や商業上の課題",
+          "body": "WPPのCTOは、購買エージェントは準備済みだが取引相手の市場はまだ未成熟だと語った。",
+          "mini_headline": "WPP「エージェント購買は商業課題」",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AIエージェント (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "AIが商品検索から比較、注文までを代わりに処理する「エージェンティック・コマース」が広がる中、韓国の流通業界の対応戦略は、外部AIのアクセスを制限する「閉鎖型」、グローバルビッグテックのAIと手を組む「開放型」、自社AIインフラや露出最適化に注力する「独自型」に分かれている。"
+                "x": "WPPの購買エージェントは取引を始める準備ができている。だが取引相手となる市場はまだ発展途上で、CTOのStephan Pretoriusは、残る課題は取引の反対側にいるパブリッシャー、プラットフォーム、プロセスにあるとみている。"
               },
               {
                 "t": "p",
-                "x": "Coupangは4日から、事前の書面承認のない外部AIエージェントのアクセスを制限する利用ポリシーを施行しており、Naverも2日からAIショッピングエージェントアプリ「Pickle」を通じたアカウントのログイン連携を制限した。外部AIが最安値だけを比較して購入を処理すると、アプリ内の検索広告の露出機会と顧客の探索データが減るためだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[グラフィック] 個人向けAIエージェントの発売・開発状況"
+                "x": "「現時点では、技術的な作業よりも商業的な作業のほうが多いと思う」と彼は語った。「技術は動くよね? つまり、もう動いている」"
               },
               {
                 "t": "p",
-                "x": "一方、3日にOpenAIの「Dots」にOlive Young、Musinsa、Gマーケット、Kurlyなどが参加したのに続き、10日に韓国で始まったMetaの「Muse」にもGマーケット、11st、Musinsa、CJ OnStyleなどが初期パートナーとして加わった。ただしGマーケットなど一部を除き、最終的な注文と決済は自社アプリ・ウェブにつないでいる。"
+                "x": "彼によれば、2027年半ばまでにかなりの数のパブリッシャーがこのエージェントを使うようになり、U.S.、U.K.、ドイツを完全にカバーし、エージェントによるメディア購買は2028年から本格化する。現時点でエージェントはまだテスト段階で、WPPは来年初めに得られた知見を共有する予定だ。"
               },
               {
                 "t": "p",
-                "x": "LS証券のオ・リナ首席研究員は「今年が数字の戦いだったとすれば、来年は『ショッピングの入口』の戦いになる」と分析した。未来アセット証券は、韓国内のAIエージェント経由のオンラインショッピング取引額が今年の9천억원(9千億ウォン)から2030年には35조7천억원(35兆7千億ウォン)に拡大すると予測した。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El comercio minorista, dividido\nante los asistentes de AI",
-          "body": "Coupang bloqueó agentes de AI externos y Gmarket y Musinsa se sumaron a canales de Meta y OpenAI.",
-          "mini_headline": "Los minoristas ante los asistentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "Agentes de AI (PG)"
+                "x": "エージェントは「人が数週間かけて行っていたやり取りを数分でこなす」とPretoriusは言う。彼は、判断に「四ミリ秒ほど」しかかからないプログラマティックよりも、直接のIO取引でエージェント購買が早く広がるとみている。"
               },
               {
                 "t": "p",
-                "x": "A medida que se extiende el 'comercio agéntico', en el que la AI se encarga de todo, desde la búsqueda de productos hasta la comparación y el pedido, las estrategias del comercio minorista del país se dividen entre un modelo 'cerrado', que restringe el acceso de AI externas, uno 'abierto', que se alía con la AI de las grandes tecnológicas globales, y uno 'propio', centrado en infraestructura de AI propia u optimización de la visibilidad."
-              },
-              {
-                "t": "p",
-                "x": "Coupang aplica desde el día 4 una política de uso que restringe el acceso de agentes de AI externos sin autorización previa por escrito, y Naver también restringió desde el día 2 la vinculación de inicio de sesión de cuentas a través de la app de agente de compras con AI 'Pickle'. Si una AI externa solo compara precios mínimos y procesa la compra, se reducen las oportunidades de exposición de anuncios de búsqueda dentro de la app y los datos de navegación de los clientes."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[Gráfico] Estado de lanzamiento y desarrollo de agentes de AI personales"
-              },
-              {
-                "t": "p",
-                "x": "En cambio, después de que Olive Young, Musinsa, Gmarket, Kurly y otros se sumaran el día 3 a 'Dots' de OpenAI, Gmarket, 11st, Musinsa, CJ OnStyle y otros se incorporaron como socios iniciales a 'Muse' de Meta, lanzado en el país el día 10. Sin embargo, salvo algunos como Gmarket, el pedido final y el pago se derivan a sus propias apps y webs."
-              },
-              {
-                "t": "p",
-                "x": "Oh Rin-a, investigadora sénior de LS Securities, señaló: \"Si este año fue una batalla de números, el próximo será una batalla por la 'entrada a las compras'\". Mirae Asset Securities prevé que el volumen de compras en línea realizadas a través de agentes de AI en el país crezca de 9천억원 este año a 35조7천억원 en 2030."
+                "x": "Emarketerは、エージェントによるメディア取引が2027年に$5 billion を超え、オープンなagent-to-agent購買が2028年までに$9 billion を上回ると予測している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "零售业面对AI助手\n各打各的算盘",
-          "body": "酷澎封堵外部AI代理，G Market、Musinsa则加入Meta与OpenAI渠道。",
-          "mini_headline": "AI助手\n零售业的算盘",
+          "headline": "WPP：代理式采购\n已成商业问题",
+          "body": "WPP的CTO称其采购代理已可开始交易，但相应市场仍有待发展。",
+          "mini_headline": "WPP：代理式采购是商业问题",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-                "cap": "AI代理 (PG)"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "随着由AI代为完成商品搜索、比价乃至下单的“代理式电商”不断扩散，韩国国内零售业的应对策略出现分化：限制外部AI访问的“封闭型”、与全球科技巨头AI合作的“开放型”，以及专注于自建AI基础设施或曝光优化的“自主型”。"
+                "x": "WPP的采购代理已准备好开始交易。但它要对接的市场仍有待发展，CTO Stephan Pretorius认为，剩下的问题在于交易另一端的发布商、平台和流程。"
               },
               {
                 "t": "p",
-                "x": "酷澎自4日起实施新的使用政策，限制未经事先书面许可的外部AI代理访问；NAVER也从2日起限制通过AI购物代理应用“Pickle”进行账户登录关联。原因在于，一旦外部AI只比较最低价并完成购买，应用内搜索广告的曝光机会和顾客浏览数据都会减少。"
+                "x": "他说：“我认为现阶段商业层面的工作比技术层面的工作更多。技术是可行的，对吧？我是说，现在已经可行了。”"
               },
+              {
+                "t": "p",
+                "x": "他表示，到2027年年中将有相当数量的发布商使用该代理，并全面覆盖U.S.、U.K.和德国，代理式媒体购买将从2028年起迅速发展。目前该代理仍处于测试阶段，WPP将在明年初分享其经验。"
+              },
+              {
+                "t": "p",
+                "x": "Pretorius说，代理能“在几分钟内完成人们原本要花几周时间来回沟通的事情”。他预计，代理式采购在直接IO交易中的普及速度将快于程序化交易，因为后者的决策只需“大约四毫秒”。"
+              },
+              {
+                "t": "p",
+                "x": "Emarketer预计，代理式媒体交易额将在2027年超过 $5 billion ，开放的agent-to-agent采购到2028年将超过 $9 billion 。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "WPP: la compra con agentes\nya es un problema comercial",
+          "body": "El CTO de WPP dice que su agente de compra ya puede operar, pero el mercado con el que negociará aún no está maduro.",
+          "mini_headline": "WPP: la compra con agentes es comercial",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img3.yna.co.kr/etc/graphic/YH/2026/12/08/GYH2026120800020004400_P1.jpg",
-                "cap": "[图表] 个人AI代理发布与开发现状"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
               },
               {
                 "t": "p",
-                "x": "相比之下，3日Olive Young、Musinsa、G Market、Kurly等加入了OpenAI的“Dots”，10日在韩国上线的Meta“Muse”也迎来G Market、11번가、Musinsa、CJ ONSTYLE等首批合作伙伴。不过除G Market等少数平台外，最终下单和支付仍跳转至各自的应用和网站。"
+                "x": "El agente de compra de WPP está listo para empezar a operar. El mercado con el que debe negociar aún tiene que desarrollarse, y el CTO Stephan Pretorius atribuye lo que falta a los editores, plataformas y procesos del otro lado de la operación."
               },
               {
                 "t": "p",
-                "x": "LS证券首席研究员吴琳雅判断：“如果说今年是数字之争，明年将是‘购物入口’之争。”未来资产证券预测，韩国经由AI代理的网购交易额将从今年的9천억원增至2030年的35조7천억원规模。"
+                "x": "\"Creo que en este punto es más trabajo comercial que técnico\", dijo. \"La tecnología funciona, ¿no? Quiero decir, ya funciona\"."
+              },
+              {
+                "t": "p",
+                "x": "Según él, un número considerable de editores usará el agente a mediados de 2027, con cobertura total en U.S., U.K. y Alemania, y la compra de medios con agentes despegará a partir de 2028. Por ahora el agente sigue en pruebas; WPP compartirá lo aprendido a principios del próximo año."
+              },
+              {
+                "t": "p",
+                "x": "Los agentes \"hacen en un par de minutos el ir y venir que a las personas les habría llevado varias semanas\", dijo Pretorius. Prevé que la compra con agentes despegue más rápido en los acuerdos IO directos que en la programática, donde las decisiones tardan \"unos cuatro milisegundos\"."
+              },
+              {
+                "t": "p",
+                "x": "Emarketer prevé que las transacciones de medios con agentes superen los 5 mil millones de dólares en 2027 y que la compra abierta agent-to-agent supere los 9 mil millones de dólares para 2028."
               }
             ]
           }

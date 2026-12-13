@@ -1,142 +1,88 @@
 {
- "section": "movies",
- "now_iso": "2026-12-12T22:00:42Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
-   "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-12T07:32:44+00:00",
-   "excerpt": "At the 8th Hainan Island International Film Festival the China Film Archive showed in-house AI-assisted restoration software (automated restoration, manual touch-ups, final review) aimed at restoring at a scale beyond human capacity, while the Thai Film Archive warned AI can invent details that contradict a film's historical record.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "Beyond Fest Declares \"We'd Rather Fold\" Than Spotlight AI-Generated Films: \"Creative Theft\"",
-   "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-   "source": "Deadline",
-   "category": "movies",
-   "published_iso": "2026-12-12T03:58:32+00:00",
-   "excerpt": "The Los Angeles genre festival Beyond Fest said on X it would rather fold and never screen another movie than support 'creative theft repackaged as AI filmmaking', taking a stand as Fincher, Soderbergh and Scorsese normalize AI use.",
-   "og_image": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024"
-  },
-  {
-   "title": "How Kling AI Helped Make Chinese Animated Feature 'Born of the Tide' in 19 Months",
-   "url": "https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-10T17:15:08+00:00",
-   "excerpt": "The 105-minute Chinese animated feature about the Tanka boat people was made with Kling AI 3.0/4.0 as exclusive tech partner in 19 months (vs 3-5 years) with a 30-40 person core crew; VFX shots that took 4-6 weeks were generated within a week, and the directors describe a web-like rather than linear workflow. Streaming in China since Dec. 5, Singapore premiere Dec. 7.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/12/Born-of-the-Tide.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "David Fincher Has Become the AI Whipping Boy. But Is 'Cliff Booth' Just a Scapegoat for People's Fears?",
-   "url": "https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-12T20:16:39+00:00",
-   "excerpt": "Variety column (opinion) arguing the backlash over Fincher's AI use in 'The Further Misadventures of Cliff Booth' channels broader fears about AI in filmmaking. Commentary; Fincher digital doubles already carded.",
-   "og_image": "https://variety.com/wp-content/uploads/2023/09/GettyImages-1657363318.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "'Harry Potter' Director Mark Mylod Says \"Not One Gigabyte\" Of AI Has Been Used In HBO Series",
-   "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
-   "source": "Deadline",
-   "category": "movies",
-   "published_iso": "2026-12-08T12:36:44+00:00",
-   "excerpt": "HBO 'Harry Potter' director Mark Mylod said the creative team has not used generative AI on the series, a no-AI production statement ahead of its Christmas Day launch.",
-   "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
-  },
-  {
-   "title": "'THR Presents' 2026 Short Film Showcase: A Q&A on Arab Futurism, Animation and Generative AI",
-   "url": "https://www.hollywoodreporter.com/movies/movie-features/thr-presents-2026-short-film-showcase-1236761584/",
-   "source": "The Hollywood Reporter",
-   "category": "movies",
-   "published_iso": "2026-12-07T22:06:55+00:00",
-   "excerpt": "Directors of 'Dear Upstairs Neighbors' (Google DeepMind Veo short, already carded), 'Karayr', 'Optimus Prime: Awakening' and 'Fangio' discuss making their shorts, including generative AI workflows.",
-   "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Screenshot-2026-12-07-at-10.31.38-AM.png?w=1440&h=810&crop=1"
-  },
-  {
-   "title": "Why Does AI Keep Turning Women Into Pin-Ups?",
-   "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
-   "source": "The Hollywood Reporter",
-   "category": "movies",
-   "published_iso": "2026-12-08T17:00:00+00:00",
-   "excerpt": "Image models trained on centuries of male-made imagery keep sexualizing women; the CEO of Liquid Studios argues women must take control of the technology while it's still being built. Feature/opinion.",
-   "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1"
-  },
-  {
-   "title": "Ted Sarandos Says AI Made David Fincher's 'Cliff Booth' Possible, Not Just Cheaper",
-   "url": "https://www.thewrap.com/creative-content/movies/ted-sarandos-ai-made-david-fincher-cliff-booth-possible/",
-   "source": "TheWrap",
-   "category": "movies",
-   "published_iso": "2026-12-07T20:52:26+00:00",
-   "excerpt": "Netflix co-CEO Ted Sarandos said AI de-aging/digital-double work made Fincher's 'Cliff Booth' possible, not merely cheaper. Executive remarks; Fincher digital doubles previously carded.",
-   "og_image": "https://www.thewrap.com/wp-content/uploads/2026/12/Image-82.jpg"
-  },
-  {
-   "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
-   "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
-   "source": "IndieWire",
-   "category": "movies",
-   "published_iso": "2026-12-09T19:39:11+00:00",
-   "excerpt": "Analysis of the week's diverging AI positions from Skydance's David Ellison, Marvel's Kevin Feige and Netflix's Ted Sarandos. Analysis of exec remarks (Feige already carded).",
-   "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=650"
-  },
-  {
-   "title": "Director Brad Bird on Ray Gunn, AI and his advice to new animators",
-   "url": "https://www.engadget.com/2344029/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/",
-   "source": "Engadget",
-   "category": "movies",
-   "published_iso": "2026-12-12T15:09:00+00:00",
-   "excerpt": "Interview with Brad Bird ahead of the Dec. 18 Netflix premiere of 'Ray Gunn', covering his views on AI in animation. AI is a minor part of the interview.",
-   "og_image": "https://www.engadget.com/img/gallery/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/l-intro-1797022681.jpg"
-  },
-  {
-   "title": "AI fan films have none of their low-budget predecessors' human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "source": "The Verge",
-   "category": "movies",
-   "published_iso": "2026-12-12T12:00:00+00:00",
-   "excerpt": "Verge essay on the AI 'Desi Batman' fan film, arguing AI fan films lack the charm of traditionally made low-budget fan films. Commentary; fan films a saturated angle.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200"
-  },
-  {
-   "title": "'Godzilla Minus Zero' set for black-and-white re-release as team talk sequel challenges and rejecting AI",
-   "url": "https://www.screendaily.com/news/godzilla-minus-zero-set-for-black-and-white-re-release-as-team-talk-sequel-challenges-and-rejecting-ai/5223004.article",
-   "source": "Screen Daily",
-   "category": "movies",
-   "published_iso": "2026-12-02T15:26:00+00:00",
-   "excerpt": "Producer Kazuaki Kishida said the Shirogumi/Toho team rejects AI ('why would we let AI do the thing that we enjoy?'), as the film gets a monochrome re-release.",
-   "og_image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/6/4/9/1493649_godzillaminuszerominuscolor_35403.jpg"
-  },
-  {
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google Blog",
-   "category": "movies",
-   "published_iso": "2026-12-10T00:00:00+00:00",
-   "excerpt": "Google's SynthID Detector now checks C2PA Content Credentials and Google launched a Verify AI API for checking whether media is AI-generated. Provenance tooling relevant to AI-generated video; check design cross-section.",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
-  },
-  {
-   "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
-   "url": "https://www.worldlabs.ai/blog/atlas-paper",
-   "source": "World Labs",
-   "category": "movies",
-   "published_iso": "2026-12-08T00:00:00+00:00",
-   "excerpt": "World Labs published the technical paper behind Atlas, an autoregressive diffusion model unifying 3D scene reconstruction and generation through view synthesis. Follow-up to Atlas realtime (already carded).",
-   "og_image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg"
-  },
-  {
-   "title": "[인터뷰] 끝없이 다시 만들 수 있는 세계에서 - AI 장편영화 <라파엘> 양익준, 문신우, 정주원 감독",
-   "url": "https://cine21.com/news/view/?mag_id=111406",
-   "source": "Cine21",
-   "category": "movies",
-   "published_iso": "2026-12-04T18:05:00+09:00",
-   "excerpt": "Cine21 interview with the directors of Korean AI feature 'Raphael' (Yang Ik-june, Moon Shin-woo, Jung Ju-won) on its 14-month production, lip-sync, color grading and iterative regeneration. 'Raphael' release already carded; production-process detail is new.",
-   "og_image": "https://image.cine21.com/resize/cine21/article/2026/1202/111406_6b0fa9f14e89b[S1000,1000].jpg"
-  }
- ]
+  "section": "movies",
+  "now_iso": "2026-12-13T22:00:38Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "Joe Carnahan Called AI \"Invaluable\" To Writing 'Bad Boys 5'",
+      "url": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-13T00:18:58+00:00",
+      "excerpt": "Joe Carnahan, co-writer of 'Bad Boys for Life', says he is writing 'Bad Boys 5' and that AI (Claude, used as a research assistant) 'has been invaluable', helping him finish a draft in about three and a half weeks, while acknowledging 'the danger' of AI. Also covered by Variety (12-12). AI-screenwriting angle on a major studio franchise; underserved topic.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024"
+    },
+    {
+      "title": "David Fincher Has Become the AI Whipping Boy. But Is 'Cliff Booth' Just a Scapegoat for People's Fears?",
+      "url": "https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-12T20:16:39+00:00",
+      "excerpt": "Variety column arguing that the backlash against Fincher's AI use on Netflix's 'The Further Mis-Adventures of Cliff Booth' is displaced anxiety about AI as a whole. Commentary; Fincher's AI-added Pitt was carded 12-01, so it's weak unless framed as new.",
+      "og_image": "https://variety.com/wp-content/uploads/2023/09/GettyImages-1657363318.jpg?w=1000&h=563&crop=1"
+    },
+    {
+      "title": "How Kling AI Helped Make Chinese Animated Feature 'Born of the Tide' in 19 Months",
+      "url": "https://variety.com/2026/film/news/born-of-the-tide-directors-kling-ai-1236971460/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-10T17:15:08+00:00",
+      "excerpt": "The directors of the Chinese hybrid-AI animated feature 'Born of the Tide', about Tanka boat dwellers, explain how Kling AI let them finish it in 19 months and broke up the linear animation pipeline so they could rewrite late. Possible repeat: SEDaily 12-08 (Kling cuts animation effects work to under a week) / 'Danjia Fengyun' look like the same film, so check before picking.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/Born-of-the-Tide.jpg?w=1000&h=563&crop=1"
+    },
+    {
+      "title": "Gen Z Is Least Comfortable With Hollywood Writers Using AI, Study Shows",
+      "url": "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-09T20:07:01+00:00",
+      "excerpt": "An NRG study finds Americans are broadly OK with AI being used in filmmaking but reject AI-written scripts, and Gen Z is the least comfortable of all. Audience-poll angle (saturated: a 52% US poll was carded 12-12).",
+      "og_image": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1"
+    },
+    {
+      "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
+      "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
+      "source": "IndieWire",
+      "category": "movies",
+      "published_iso": "2026-12-09T19:39:11+00:00",
+      "excerpt": "IndieWire analysis comparing what David Ellison (Skydance), Kevin Feige (Marvel) and Ted Sarandos (Netflix) each said about AI the same week, and the different company agendas behind their remarks. Executive-remarks analysis; Feige's remark was carded 12-08.",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=650"
+    },
+    {
+      "title": "Does the U.K. Need a Tax Credit for Commercials in the Age of AI?",
+      "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
+      "source": "The Hollywood Reporter",
+      "category": "movies",
+      "published_iso": "2026-12-11T11:30:03+00:00",
+      "excerpt": "At Focus 2026 in London, BFI and university experts argued that UK commercials production needs its own tax credit as global competition grows and generative AI eats into live-action ad shoots. Policy/industry discussion; marginal for film craft.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1"
+    },
+    {
+      "title": "AI Val Kilmer: Filmmakers Release Clip Of 'As Deep As The Grave'",
+      "url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-03T12:09:37+00:00",
+      "excerpt": "Producers Coerte and John Voorhees, working with Kilmer's family and estate, released a clip of 'As Deep As The Grave' showing an AI-generated Val Kilmer as Father Fintan; the film is said to be nearly ready for theaters. Follow-up: the footage was carded 08-20, the TIFF market 09-14 and the Guardian piece 10-26.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024"
+    },
+    {
+      "title": "AI-Enhanced Screenwriting Tool Screenburn Draws 600 Writers",
+      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-03T12:12:06+00:00",
+      "excerpt": "More than 600 writers and five microdrama studios used the Screenburn AI screenwriting software during its beta; founders Katharina Gellein Viken and Charles Kriel are opening it up widely and expect larger studios and production companies to join. Follow-up to the 11-14 Broadcast card about Screenburn's microdrama-season tool.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024"
+    },
+    {
+      "title": "BUILD VIRTUAL WORLDS WITH PROJECT GENIE",
+      "url": "https://www.youtube.com/watch?v=P6hjbT6pOFo",
+      "source": "Curious Refuge",
+      "category": "movies",
+      "published_iso": "2026-11-30T14:42:35-08:00",
+      "excerpt": "Curious Refuge video on building virtual worlds with Google DeepMind's Project Genie world model for filmmakers (AI scene generation / world models). Likely a tutorial-style walkthrough rather than news; upload date checked on the watch page.",
+      "og_image": "https://i.ytimg.com/vi/P6hjbT6pOFo/maxresdefault.jpg"
+    }
+  ]
 }

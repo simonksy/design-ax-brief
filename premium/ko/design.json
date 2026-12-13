@@ -22162,6 +22162,161 @@
           "cap": "Blender 프리비즈에서 완성 숏까지."
         }
       ]
+    },
+    "design/sitepeel-designmd-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+        },
+        {
+          "t": "p",
+          "x": "DESIGN.md는 Google이 Stitch와 함께 내놓은 형식으로, 디자인 시스템을 Markdown 파일에 적어 둔다. 이 파일이 있으면 AI 코딩 에이전트는 막연한 느낌(vibe) 대신 명세를 따라 화면을 만든다. 2026년 12월 13일 Product Hunt에 오른 Sitepeel은 실제 웹사이트를 측정해 이 파일을 뽑아 준다."
+        },
+        {
+          "t": "p",
+          "x": "sitepeel.dev 무료 생성기에 링크를 붙여 넣으면 실제 렌더링된 값을 잰다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태까지 본다. 결과로 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md가 나온다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 올라 있다."
+        },
+        {
+          "t": "p",
+          "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지까지 포함해 어느 페이지에서나 도구 15개를 한 도크에 모아 보여 준다. 무료 MCP 서버도 있어서 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 바로 가져온다."
+        },
+        {
+          "t": "p",
+          "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독자적으로 잰 결과일 뿐 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입용이지, 다른 브랜드를 베낀 제품을 내놓는 용도는 아니라는 설명이다."
+        }
+      ]
+    },
+    "design/mixfont-slop-sans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "믹스폰트(Mixfont)가 AI로 만든 포스터에서 볼 법한 글자를 손으로 그려 서체 ‘슬롭 산스(Slop Sans)’를 만들었습니다. 믹스폰트는 이 서체를 “AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다”는 농담으로 소개합니다. 글자마다 조금씩 어긋난 비례와 거친 인상을 살리기 위해 제작자가 한 글자씩 직접 설계하고 검토했습니다."
+        },
+        {
+          "t": "p",
+          "x": "서체의 성격은 견본에 쓰인 문장에서도 드러납니다. 기본 굵기에는 “목표에 따라 다릅니다”라는 답변을, 굵은 글씨에는 “저는 대규모 언어 모델입니다”라는 자기소개를 넣었습니다. 기울임꼴 견본은 “예시를 하나 더 드릴까요?”라는 질문으로 끝납니다. 글자 모양은 이미지 생성 AI에서, 그 글자로 읽는 문장은 챗봇의 말투에서 가져왔습니다."
+        },
+        {
+          "t": "p",
+          "x": "슬롭 산스는 포스터에 박힌 글자를 편집할 수 있는 텍스트로 옮겼습니다. 디자이너는 원하는 문구를 입력한 뒤 굵기를 200에서 700까지 조절하고 기울임 정도도 바꿀 수 있습니다. 영문 대소문자와 숫자, 악센트가 붙은 라틴 문자 등을 포함해 총 322자를 담았습니다. 한글은 지원 범위에서 빠져 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "공식 페이지에서는 같은 문장의 크기와 자간을 바꾸거나 문자표에서 글자 하나를 골라 크게 볼 수 있습니다. 믹스폰트는 슬롭 산스를 SIL 오픈 폰트 라이선스로 무료 배포합니다."
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/sans-ai-rmit-typeface": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "‘Sans AI’는 보이는 글자 모양과 뒷단 코드를 분리해 AI의 무단 데이터 수집을 차단하는 타이포그래피 기반 보안 도구다. 호주 RMIT 대학교 미디어·커뮤니케이션 학부와 핀란드 헬싱키의 타입 디자인 스튜디오 ‘퍼블릭 레터스(Public Letters)’가 호주작가조합(AWG), TBWA멜버른과 협력해 선보였다."
+        },
+        {
+          "t": "video",
+          "yt": "Zg4Y4iAKcc4"
+        },
+        {
+          "t": "p",
+          "x": "에이노 코르칼라(Eino Korkala)와 다니엘 쿨(Daniel Coull)이 설계한 Sans AI는 화면에 보이는 글리프와 유니코드를 서로 다르게 연결했다. 크롬 확장 프로그램이나 전용 변환기로 보호 처리하면 각 글자에 무작위 코드를 할당하고 해당 문서만을 위한 복제 웹 폰트를 생성한다. 사람은 글자를 자연스럽게 읽지만, 코드값으로 문장을 수집하는 AI 봇은 외계어만 긁어가게 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+          "cap": "Sans AI를 적용한 문장이 AI 크롤링 봇에게 해독 불가능한 외계어로 수집되는 모습을 시각화한 그래픽. 출처 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "조형 면에서는 1960년대 IBM ‘셀렉트릭’ 타자기용 고정폭 서체를 복각해 쿠리어(Courier)와 규격이 일치한다. 4가지 스타일, 호주 원주민 언어 특수 문자를 포함한 395개 문자 세트로 구성되며, 모든 변환은 외부 서버 없이 사용자 컴퓨터 안에서만 작동한다."
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+          "cap": "보호할 문장을 드래그해 마우스 우클릭으로 글자 코드를 뒤섞어 가리는 단계. 출처 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "화면 캡처 방식까지 막을 수는 없고, 스크린 리더 같은 접근성 기능과 충돌하는 점은 숙제다. RMIT 측은 스크린 리더 호환성 개선 작업을 진행 중이며, 그전까지 교내 학생용 학습 자료에는 이 서체를 쓰지 않도록 권고하고 있다."
+        }
+      ]
+    },
+    "design/cintoo-ai-studio-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo가 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다. 산업 현장 팀이 엔지니어링 도면과 시설 3D 스캔을 연결하도록 돕는 도구다."
+        },
+        {
+          "t": "p",
+          "x": "커넥터를 쓰면 이미 쓰던 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 붙이고, 자연어로 물어 자산을 찾고, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "팀은 AI Studio에서 Cintoo 안에 맞춤형 애플리케이션을 만들어 호스팅하고, 기존 권한을 그대로 둔 채 동료와 협력업체에 공유한다."
+        },
+        {
+          "t": "p",
+          "x": "첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설을 겨냥했다. 배관 계장도를 읽고 3D 스캔에서 설비를 찾아낸 뒤 도면 태그를 실제 자산과 잇는다."
+        },
+        {
+          "t": "p",
+          "x": "엔지니어가 도면에서 밸브를 고르면 스캔된 시설 안의 위치가 관련 문서와 함께 뜬다. 팀은 단계마다 결과를 검토하고 고칠 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Cintoo는 AI Studio로 만든 애플리케이션이 실행할 때마다 대규모 언어 모델 토큰을 쓰지 않아도 되고, 프로젝트 데이터는 자사 플랫폼 밖으로 나가지 않는다고 설명한다."
+        },
+        {
+          "t": "p",
+          "x": "회사는 고객의 초기 프로젝트를 돕기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 석유·가스 기업 여러 곳이 이미 얼리 액세스에 들어왔다."
+        }
+      ]
+    },
+    "design/google-synthid-c2pa-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
+          "cap": "이미지: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google SynthID Detector가 이제 C2PA 콘텐츠 자격 증명까지 식별한다. AI-generated(AI 생성)·AI-edited(AI 편집) 미디어를 더 많이 잡아내고, 어떻게 만들어졌는지 배경 정보도 함께 보여준다."
+        },
+        {
+          "t": "p",
+          "x": "SynthID는 Google이 개발한(Google-developed) 워터마킹 방식으로, 업로드한 파일이 AI로 만들어졌거나 편집됐는지 알려준다. 다만 지금 지원하는 곳은 OpenAI, Nvidia, Kakao, Apple 등 소수 기업뿐이다. C2PA 콘텐츠 자격 증명은 지원 범위가 훨씬 넓어 Adobe Photoshop은 물론 Canon, Nikon, Sony 같은 기업의 카메라도 이를 쓴다. 자격 증명에는 파일을 만든 사람, 생성·편집에 쓴 앱이나 도구, 이미지에 들어간 에셋, 파일 변경 이력 타임라인 같은 세부 정보가 담길 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 블로그 게시물에서 AI 영상·아바타 플랫폼 HeyGen도 SynthID를 쓰기 시작한다고 밝혔다. Google Cloud는 목요일부터 이미지용 Verify AI API를 정식 출시한다. Verify AI는 이미지 픽셀에서 생성형 AI 특징을 살피고, “암호화 디지털 서명, 인증된 서명 주체, 모델명, 기록된 편집 이력”을 담은 C2PA 메타데이터도 점검한다."
+        }
+      ]
     }
   }
 }

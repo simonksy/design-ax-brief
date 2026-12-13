@@ -1,227 +1,215 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "music",
   "cards": [
     {
-      "id": "ace-music-v1-flash-local",
+      "id": "vaelis-tensorpunk-resampler",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ACE Music V1\nFlash 8GB GPU로",
-      "body": "ACE Music V1 Flash는 8GB VRAM으로 곡을 재생보다 빨리 만든다.",
-      "mini_headline": "ACE Music V1 Flash, 로컬 AI 작곡",
+      "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
+      "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
+      "mini_headline": "VAELIS 잠재공간 리샘플러",
       "tool": "Music",
-      "source": "ACE Music (GitHub)",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "ACE Music v1 Flash는 ACE Music v1을 로컬 추론용으로 따로 학습시킨 버전이다. ACE Music v1은 Artificial Analysis 보컬 리더보드 최상위에 올라 있다. Qwen3.5 2B 모델을 루프 트랜스포머로 바꿔 만들었고, 사용자 기기에서 곡 전체를 재생 속도보다 빠르게 스트리밍한다. 오픈 소스에 무료, 로컬 우선이다."
-          },
-          {
-            "t": "img",
-            "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-            "cap": "열한 개 시스템의 첫 오디오 도달 시간과 WildSongBench 종합 지수"
+            "t": "video",
+            "yt": "8AIZyMvI7rg"
           },
           {
             "t": "p",
-            "x": "프롬프트 하나면 곡 전체가 나온다. 길이는 최대 10분, 음질은 48 kHz 스테레오이며 30개 언어 보컬이나 연주곡을 고를 수 있다. 첫 오디오는 RTX 5090에서 4.4초, M5 Max에서 10.7초 만에 나오고 3분 40초짜리 곡은 55초면 완성된다. Apple silicon, NVIDIA, AMD, Vulkan, CPU를 모두 지원하며 8 GB 노트북 GPU에서도 돌아간다."
-          },
-          {
-            "t": "img",
-            "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-            "cap": "로컬에서 실행 중인 acemusic 페이지"
+            "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새 소리로 바꿔 주는 뉴럴 리샘플러 VAELIS를 내놨다."
           },
           {
             "t": "p",
-            "x": "WildSongBench에서 Flash는 SongBench 점수 6.582로 오픈 웨이트 모델 중 가장 높았고 YuE2(6.494)를 앞섰다. Q3O 프롬프트 준수도는 4.791이다. 루프 언어 모델, DSpark 드래프트 모델, 컨볼루션 디코더를 갖춘 2B DiT까지 세 모델이 이어서 돈다."
+            "x": "VAELIS는 기존 이펙트에 기대는 대신 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 그 안에서 LatentFX, 텍스트 프롬프트 같은 컨트롤로 소리를 다듬고 다시 오디오로 렌더링한다."
           },
           {
             "t": "p",
-            "x": "소스 코드는 Apache License 2.0, 모델 가중치는 ACE Music v1 Flash Community License Agreement로 공개됐다. v0.1.0은 12월 11일, v0.1.1은 12월 12일에 나왔다."
+            "x": "샘플은 최대 네 개까지 불러올 수 있다. 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑하고, Refine 컨트롤로 결과물이 원본에서 얼마나 멀어질지 정한다. Directions 시스템은 따뜻함, 펀치감, 공기감 쪽으로 소리를 밀어 주는데, 자기 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+          },
+          {
+            "t": "p",
+            "x": "Pitch 모드에서는 생성한 사운드를 건반 악기처럼 연주할 수 있고, 내장 웨이브테이블 신스를 샘플 위에 겹쳐 쓸 수도 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리한다. 원래 오디오는 밑에 깔아 둔 채 박자에 맞춰 변화를 준다."
+          },
+          {
+            "t": "p",
+            "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자 컴퓨터에서 로컬로 돈다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149, 2027년 1월 1일부터는 $199다. 14일 무료 체험도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ACE Music V1 Flash puts\nfull-song AI on an 8GB GPU",
-          "body": "ACE Music's open-weight V1 Flash streams songs up to ten minutes long faster than playback on about 8GB of VRAM.",
-          "mini_headline": "ACE Music V1 Flash goes local",
+          "headline": "Tensorpunk VAELIS resamples\naudio in latent space",
+          "body": "VAELIS encodes audio into Stable Audio 3.0's latent space so producers can reshape samples and full tracks locally.",
+          "mini_headline": "VAELIS latent resampler",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on the Artificial Analysis vocal leaderboard. It is built on Qwen3.5 2B modified into a looped transformer, and it streams whole songs on your own machine faster than they play. Open source, free, local first."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "WildSongBench overall index against time to first audio for eleven systems"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "A whole song from one prompt: up to 10 minutes of 48 kHz stereo, sung in 30 languages or instrumental. First audio arrives after 4.4 s on an RTX 5090 and 10.7 s on an M5 Max; a 3 min 40 s song is finished in 55 s. It runs on Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "The acemusic page running locally"
+                "x": "Tensorpunk has released VAELIS, a neural resampler that uses diffusion models to transform samples and full tracks into new sounds."
               },
               {
                 "t": "p",
-                "x": "On WildSongBench, Flash has the highest SongBench score of the open-weight models, 6.582, ahead of YuE2 at 6.494, and 4.791 on Q3O prompt adherence. Three models run in a chain: the looped language model, the DSpark draft model, and a 2B DiT with a convolutional decoder."
+                "x": "Rather than relying only on conventional effects, VAELIS encodes audio into the latent space of Stable Audio 3.0 models, where users can reshape it with LatentFX, text prompts and other controls before rendering it back to audio."
               },
               {
                 "t": "p",
-                "x": "The source code is licensed under Apache License 2.0; the model weights are released under the ACE Music v1 Flash Community License Agreement. v0.1.0 was published on December 11 and v0.1.1 on December 12."
+                "x": "Users can load up to four samples and morph between them with a crossfader or X/Y pad. A Refine control adjusts how far the result moves from its source, while the Directions system lets users push sounds toward qualities such as warmth, punch or air, and train custom directions from their own sample collections."
+              },
+              {
+                "t": "p",
+                "x": "Pitch mode turns generated sounds into playable keyboard instruments, and an integrated wavetable synth can be layered with samples. DJ mode processes full tracks across two decks, applying changes in time with the music while keeping the original audio underneath."
+              },
+              {
+                "t": "p",
+                "x": "Processing runs locally on the user’s computer rather than through a cloud rendering service. VAELIS is available for $99 through December 20, then $149 through December 31 and $199 from January 1, 2027. A 14-day free trial is also available."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ACE Music V1\nFlash 8GB GPU로",
-          "body": "ACE Music V1 Flash는 8GB VRAM으로 곡을 재생보다 빨리 만든다.",
-          "mini_headline": "ACE Music V1 Flash, 로컬 AI 작곡",
+          "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
+          "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
+          "mini_headline": "VAELIS 잠재공간 리샘플러",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash는 ACE Music v1을 로컬 추론용으로 따로 학습시킨 버전이다. ACE Music v1은 Artificial Analysis 보컬 리더보드 최상위에 올라 있다. Qwen3.5 2B 모델을 루프 트랜스포머로 바꿔 만들었고, 사용자 기기에서 곡 전체를 재생 속도보다 빠르게 스트리밍한다. 오픈 소스에 무료, 로컬 우선이다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "열한 개 시스템의 첫 오디오 도달 시간과 WildSongBench 종합 지수"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "프롬프트 하나면 곡 전체가 나온다. 길이는 최대 10분, 음질은 48 kHz 스테레오이며 30개 언어 보컬이나 연주곡을 고를 수 있다. 첫 오디오는 RTX 5090에서 4.4초, M5 Max에서 10.7초 만에 나오고 3분 40초짜리 곡은 55초면 완성된다. Apple silicon, NVIDIA, AMD, Vulkan, CPU를 모두 지원하며 8 GB 노트북 GPU에서도 돌아간다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "로컬에서 실행 중인 acemusic 페이지"
+                "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새 소리로 바꿔 주는 뉴럴 리샘플러 VAELIS를 내놨다."
               },
               {
                 "t": "p",
-                "x": "WildSongBench에서 Flash는 SongBench 점수 6.582로 오픈 웨이트 모델 중 가장 높았고 YuE2(6.494)를 앞섰다. Q3O 프롬프트 준수도는 4.791이다. 루프 언어 모델, DSpark 드래프트 모델, 컨볼루션 디코더를 갖춘 2B DiT까지 세 모델이 이어서 돈다."
+                "x": "VAELIS는 기존 이펙트에 기대는 대신 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 그 안에서 LatentFX, 텍스트 프롬프트 같은 컨트롤로 소리를 다듬고 다시 오디오로 렌더링한다."
               },
               {
                 "t": "p",
-                "x": "소스 코드는 Apache License 2.0, 모델 가중치는 ACE Music v1 Flash Community License Agreement로 공개됐다. v0.1.0은 12월 11일, v0.1.1은 12월 12일에 나왔다."
+                "x": "샘플은 최대 네 개까지 불러올 수 있다. 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑하고, Refine 컨트롤로 결과물이 원본에서 얼마나 멀어질지 정한다. Directions 시스템은 따뜻함, 펀치감, 공기감 쪽으로 소리를 밀어 주는데, 자기 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+              },
+              {
+                "t": "p",
+                "x": "Pitch 모드에서는 생성한 사운드를 건반 악기처럼 연주할 수 있고, 내장 웨이브테이블 신스를 샘플 위에 겹쳐 쓸 수도 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리한다. 원래 오디오는 밑에 깔아 둔 채 박자에 맞춰 변화를 준다."
+              },
+              {
+                "t": "p",
+                "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자 컴퓨터에서 로컬로 돈다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149, 2027년 1월 1일부터는 $199다. 14일 무료 체험도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ACE Music V1\nFlashは8GB GPUで",
-          "body": "ACE Music V1 Flashは約8GB VRAMで最長十分の曲を再生より速く流す。",
-          "mini_headline": "ACE Music V1 Flash、ローカルAIへ",
+          "headline": "Tensorpunkの新作\nVAELIS、潜在空間で加工",
+          "body": "VAELISはStable Audio 3.0の潜在空間で音源をローカル加工する。",
+          "mini_headline": "VAELIS 潜在空間リサンプラー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flashは、ACE Music v1をローカル推論向けに専用学習させた版である。ACE Music v1はArtificial Analysisのボーカルリーダーボードで首位に立つ。Qwen3.5 2B をループ型トランスフォーマーに改造して構築されており、手元のマシンで曲全体を再生速度より速くストリーミングする。オープンソースで無料、ローカルファーストだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "十一のシステムにおける最初の音声までの時間とWildSongBench総合指数"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "一つのプロンプトから一曲全体を生成する。最長10分、48 kHzステレオで、30言語での歌唱かインストゥルメンタルに対応する。最初の音声はRTX 5090で4.4秒、M5 Maxで10.7秒後に届き、3分40秒の曲は55秒で完成する。Apple silicon、NVIDIA、AMD、Vulkan、CPUで動作し、8 GB のノートPC用GPUでも動く。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "ローカルで動作するacemusicのページ"
+                "x": "Tensorpunkは、拡散モデルを使ってサンプルや楽曲全体を新しいサウンドに変えるニューラル・リサンプラー「VAELIS」をリリースした。"
               },
               {
                 "t": "p",
-                "x": "WildSongBenchでFlashはオープンウェイトモデル中で最高のSongBenchスコア6.582を記録し、6.494のYuE2を上回った。Q3Oのプロンプト順守では4.791だった。ループ型言語モデル、DSparkドラフトモデル、畳み込みデコーダーを備えた2B DiTの三つのモデルが連鎖して動く。"
+                "x": "VAELISは従来のエフェクトだけに頼らず、オーディオをStable Audio 3.0モデルの潜在空間にエンコードする。ユーザーはそこでLatentFXやテキストプロンプトなどのコントロールを使って音を作り変え、再びオーディオとしてレンダリングする。"
               },
               {
                 "t": "p",
-                "x": "ソースコードはApache License 2.0、モデルの重みはACE Music v1 Flash Community License Agreementの下で公開されている。v0.1.0は12月11日、v0.1.1は12月12日に公開された。"
+                "x": "サンプルは最大四つまで読み込め、クロスフェーダーやX/Yパッドでそれらの間をモーフィングできる。Refineコントロールは結果が元の音からどれだけ離れるかを調整し、Directionsシステムでは温かみ、パンチ、空気感といった方向へ音を押し出せる。手持ちのサンプル集から独自の方向を学習させることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "Pitchモードは生成した音を演奏可能な鍵盤楽器に変え、内蔵のウェーブテーブル・シンセをサンプルと重ねられる。DJモードは二つのデッキで楽曲全体を処理し、元の音を下に残したまま音楽のタイミングに合わせて変化を加える。"
+              },
+              {
+                "t": "p",
+                "x": "処理はクラウドのレンダリングサービスではなく、ユーザーのコンピューター上でローカルに行われる。VAELISの価格は12月20日まで$99、12月31日まで$149、2027年1月1日以降は$199となる。14日間の無料トライアルも用意されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ACE Music V1\nFlash跑在8GB GPU",
-          "body": "ACE Music V1 Flash用约8GB VRAM即可快于播放地生成长达十分钟的歌曲。",
-          "mini_headline": "ACE Music V1 Flash走向本地AI",
+          "headline": "Tensorpunk推出\nVAELIS潜空间重采样",
+          "body": "VAELIS将音频编码进Stable Audio 3.0的潜空间，可在本地重塑采样与整曲。",
+          "mini_headline": "VAELIS潜空间重采样器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash是ACE Music v1专为本地推理训练的版本；ACE Music v1在Artificial Analysis人声排行榜上位列第一。它基于Qwen3.5 2B 改造成的循环transformer构建，能在用户自己的机器上以快于播放的速度流式生成整首歌曲。开源、免费、本地优先。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "十一个系统的WildSongBench综合指数与首段音频生成时间对比"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "一条提示词即可生成整首歌曲：最长10分钟、48 kHz立体声，可用30种语言演唱或生成纯音乐。首段音频在RTX 5090上4.4秒后输出，在M5 Max上为10.7秒；一首3分40秒的歌曲55秒即可完成。它可在Apple silicon、NVIDIA、AMD、Vulkan或CPU上运行，最低支持8 GB笔记本GPU。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "在本地运行的acemusic页面"
+                "x": "Tensorpunk发布了VAELIS，这是一款利用扩散模型将采样和整首曲目转化为全新声音的神经重采样器。"
               },
               {
                 "t": "p",
-                "x": "在WildSongBench上，Flash的SongBench得分为6.582，在开放权重模型中最高，领先得分6.494的YuE2；Q3O提示遵循得分为4.791。三个模型串联运行：循环语言模型、DSpark草稿模型，以及带卷积解码器的2B DiT。"
+                "x": "VAELIS并不只依赖传统效果器，而是将音频编码进Stable Audio 3.0模型的潜空间，用户可在其中借助LatentFX、文本提示词等控制项重塑声音，再渲染回音频。"
               },
               {
                 "t": "p",
-                "x": "源代码采用Apache License 2.0许可；模型权重依据ACE Music v1 Flash Community License Agreement发布。v0.1.0于12月11日发布，v0.1.1于12月12日发布。"
+                "x": "用户最多可载入四个采样，并通过交叉推子或X/Y板在它们之间变形过渡。Refine控制项用于调节结果偏离原声的程度，Directions系统则可把声音推向温暖、冲击力或空气感等特质，还能用自己的采样库训练自定义方向。"
+              },
+              {
+                "t": "p",
+                "x": "Pitch模式可将生成的声音变成可演奏的键盘乐器，内置的波表合成器也能与采样叠加。DJ模式可在两个碟台上处理整首曲目，在保留底层原始音频的同时，随音乐节拍施加变化。"
+              },
+              {
+                "t": "p",
+                "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ACE Music V1 Flash lleva la AI\nde canciones a una GPU de 8GB",
-          "body": "V1 Flash de ACE Music crea canciones de hasta diez minutos más rápido que su duración con unos 8GB de VRAM.",
-          "mini_headline": "ACE Music V1 Flash: AI musical en local",
+          "headline": "Tensorpunk VAELIS remuestrea\naudio en el espacio latente",
+          "body": "VAELIS lleva el audio al espacio latente de Stable Audio 3.0 para remodelar muestras y temas completos en local.",
+          "mini_headline": "VAELIS, remuestreador latente",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash es la edición de ACE Music v1 entrenada específicamente para inferencia local; ACE Music v1 ocupa el primer puesto en la tabla de voces de Artificial Analysis. Está construido sobre Qwen3.5 2B, modificado como un transformer en bucle, y transmite canciones completas en tu propio equipo más rápido de lo que duran. Código abierto, gratuito y local primero."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "Índice general de WildSongBench frente al tiempo hasta el primer audio en once sistemas"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "Una canción completa a partir de una sola instrucción: hasta 10 minutos de estéreo a 48 kHz, cantada en 30 idiomas o instrumental. El primer audio llega a los 4.4 s en una RTX 5090 y a los 10.7 s en un M5 Max; una canción de 3 min 40 s queda terminada en 55 s. Funciona en Apple silicon, NVIDIA, AMD, Vulkan o CPU, hasta en una GPU de portátil de 8 GB."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "La página de acemusic ejecutándose en local"
+                "x": "Tensorpunk ha lanzado VAELIS, un remuestreador neuronal que usa modelos de difusión para transformar muestras y pistas completas en sonidos nuevos."
               },
               {
                 "t": "p",
-                "x": "En WildSongBench, Flash obtiene la puntuación SongBench más alta entre los modelos de pesos abiertos, 6.582, por delante de YuE2 con 6.494, y 4.791 en adherencia a instrucciones de Q3O. Tres modelos funcionan en cadena: el modelo de lenguaje en bucle, el modelo borrador DSpark y un DiT de 2B con decodificador convolucional."
+                "x": "En lugar de depender solo de efectos convencionales, VAELIS codifica el audio en el espacio latente de los modelos Stable Audio 3.0, donde los usuarios pueden remodelarlo con LatentFX, instrucciones de texto y otros controles antes de devolverlo a audio."
               },
               {
                 "t": "p",
-                "x": "El código fuente usa la Apache License 2.0; los pesos del modelo se publican bajo el ACE Music v1 Flash Community License Agreement. La v0.1.0 se publicó el 11 de diciembre y la v0.1.1, el 12 de diciembre."
+                "x": "Los usuarios pueden cargar hasta cuatro muestras y transformar una en otra con un crossfader o un pad X/Y. El control Refine ajusta cuánto se aleja el resultado de su origen, mientras que el sistema Directions permite llevar los sonidos hacia cualidades como calidez, pegada o aire, y entrenar direcciones propias a partir de sus colecciones de muestras."
+              },
+              {
+                "t": "p",
+                "x": "El modo Pitch convierte los sonidos generados en instrumentos de teclado tocables, y un sintetizador de tablas de ondas integrado puede superponerse a las muestras. El modo DJ procesa pistas completas en dos platos y aplica los cambios a tiempo con la música, manteniendo debajo el audio original."
+              },
+              {
+                "t": "p",
+                "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
               }
             ]
           }
@@ -229,145 +217,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ACE Music V1\nFlash 8GB GPU로",
-          "body": "ACE Music V1 Flash는 8GB VRAM으로 곡을 재생보다 빨리 만든다.",
-          "mini_headline": "ACE Music V1 Flash, 로컬 AI 작곡",
+          "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
+          "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
+          "mini_headline": "VAELIS 잠재공간 리샘플러",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash는 ACE Music v1을 로컬 추론용으로 따로 학습시킨 버전이다. ACE Music v1은 Artificial Analysis 보컬 리더보드에서 가장 높은 순위에 올라 있다. Qwen3.5 2B 모델을 루프 트랜스포머로 바꿔 만들었으며, 사용자 기기에서 곡 전체를 재생 속도보다 빠르게 스트리밍한다. 오픈 소스이고 무료이며 로컬 우선이다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "열한 개 시스템의 첫 오디오까지 걸린 시간 대비 WildSongBench 종합 지수"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "프롬프트 하나로 곡 전체를 만든다. 최대 10분 길이의 48 kHz 스테레오로, 30개 언어로 노래하거나 연주곡으로 만들 수 있다. 첫 오디오는 RTX 5090에서 4.4초, M5 Max에서 10.7초 뒤에 나오며, 3분 40초짜리 곡은 55초 만에 완성된다. Apple silicon, NVIDIA, AMD, Vulkan, CPU에서 돌아가며 8 GB 노트북 GPU에서도 구동된다."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "로컬에서 실행 중인 acemusic 페이지"
+                "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새로운 사운드로 바꾸는 뉴럴 리샘플러 VAELIS를 공개했다."
               },
               {
                 "t": "p",
-                "x": "WildSongBench에서 Flash는 오픈 웨이트 모델 가운데 가장 높은 SongBench 점수 6.582를 기록해 6.494의 YuE2를 앞섰고, Q3O 프롬프트 준수도에서는 4.791을 받았다. 루프 언어 모델, DSpark 드래프트 모델, 컨볼루션 디코더를 갖춘 2B DiT 등 세 모델이 연쇄로 돌아간다."
+                "x": "VAELIS는 기존 이펙트에만 기대지 않고 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 이 공간에서 LatentFX, 텍스트 프롬프트 등 여러 컨트롤로 소리를 다듬은 뒤 다시 오디오로 렌더링한다."
               },
               {
                 "t": "p",
-                "x": "소스 코드는 Apache License 2.0으로, 모델 가중치는 ACE Music v1 Flash Community License Agreement로 공개됐다. v0.1.0은 12월 11일, v0.1.1은 12월 12일에 나왔다."
+                "x": "샘플은 최대 네 개까지 불러올 수 있고, 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑한다. Refine 컨트롤은 결과물이 원본에서 얼마나 멀어질지 조절하고, Directions 시스템은 따뜻함, 펀치감, 공기감 같은 방향으로 소리를 밀어 준다. 자신의 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+              },
+              {
+                "t": "p",
+                "x": "Pitch 모드는 생성한 사운드를 연주 가능한 건반 악기로 바꾸고, 내장 웨이브테이블 신스를 샘플과 겹쳐 쓸 수 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리하며, 원래 오디오를 밑에 유지한 채 음악 박자에 맞춰 변화를 적용한다."
+              },
+              {
+                "t": "p",
+                "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자의 컴퓨터에서 로컬로 이뤄진다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149이며 2027년 1월 1일부터 $199다. 14일 무료 체험도 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ACE Music V1\nFlashは8GB GPUで",
-          "body": "ACE Music V1 Flashは約8GB VRAMで最長十分の曲を再生より速く流す。",
-          "mini_headline": "ACE Music V1 Flash、ローカルAIへ",
+          "headline": "Tensorpunkの新作\nVAELIS、潜在空間で加工",
+          "body": "VAELISはStable Audio 3.0の潜在空間で音源をローカル加工する。",
+          "mini_headline": "VAELIS 潜在空間リサンプラー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flashは、ACE Music v1をローカル推論向けに専用学習させた版である。ACE Music v1はArtificial Analysisのボーカルリーダーボードで首位に立つ。Qwen3.5 2B をループ型トランスフォーマーに改造して構築されており、手元のマシンで曲全体を再生速度より速くストリーミングする。オープンソースで無料、ローカルファーストだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "十一のシステムにおける最初の音声までの時間とWildSongBench総合指数"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "一つのプロンプトから一曲全体を生成する。最長10分、48 kHzステレオで、30言語での歌唱かインストゥルメンタルに対応する。最初の音声はRTX 5090で4.4秒、M5 Maxで10.7秒後に届き、3分40秒の曲は55秒で完成する。Apple silicon、NVIDIA、AMD、Vulkan、CPUで動作し、8 GB のノートPC用GPUでも動く。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "ローカルで動作するacemusicのページ"
+                "x": "Tensorpunkは、拡散モデルを使ってサンプルや楽曲全体を新しいサウンドに変えるニューラル・リサンプラー「VAELIS」をリリースした。"
               },
               {
                 "t": "p",
-                "x": "WildSongBenchでFlashはオープンウェイトモデル中で最高のSongBenchスコア6.582を記録し、6.494のYuE2を上回った。Q3Oのプロンプト順守では4.791だった。ループ型言語モデル、DSparkドラフトモデル、畳み込みデコーダーを備えた2B DiTの三つのモデルが連鎖して動く。"
+                "x": "VAELISは従来のエフェクトだけに頼らず、オーディオをStable Audio 3.0モデルの潜在空間にエンコードする。ユーザーはそこでLatentFXやテキストプロンプトなどのコントロールを使って音を作り変え、再びオーディオとしてレンダリングする。"
               },
               {
                 "t": "p",
-                "x": "ソースコードはApache License 2.0、モデルの重みはACE Music v1 Flash Community License Agreementの下で公開されている。v0.1.0は12月11日、v0.1.1は12月12日に公開された。"
+                "x": "サンプルは最大四つまで読み込め、クロスフェーダーやX/Yパッドでそれらの間をモーフィングできる。Refineコントロールは結果が元の音からどれだけ離れるかを調整し、Directionsシステムでは温かみ、パンチ、空気感といった方向へ音を押し出せる。手持ちのサンプル集から独自の方向を学習させることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "Pitchモードは生成した音を演奏可能な鍵盤楽器に変え、内蔵のウェーブテーブル・シンセをサンプルと重ねられる。DJモードは二つのデッキで楽曲全体を処理し、元の音を下に残したまま音楽のタイミングに合わせて変化を加える。"
+              },
+              {
+                "t": "p",
+                "x": "処理はクラウドのレンダリングサービスではなく、ユーザーのコンピューター上でローカルに行われる。VAELISの価格は12月20日まで$99、12月31日まで$149、2027年1月1日以降は$199となる。14日間の無料トライアルも用意されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ACE Music V1\nFlash跑在8GB GPU",
-          "body": "ACE Music V1 Flash用约8GB VRAM即可快于播放地生成长达十分钟的歌曲。",
-          "mini_headline": "ACE Music V1 Flash走向本地AI",
+          "headline": "Tensorpunk推出\nVAELIS潜空间重采样",
+          "body": "VAELIS将音频编码进Stable Audio 3.0的潜空间，可在本地重塑采样与整曲。",
+          "mini_headline": "VAELIS潜空间重采样器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash是ACE Music v1专为本地推理训练的版本；ACE Music v1在Artificial Analysis人声排行榜上位列第一。它基于Qwen3.5 2B 改造成的循环transformer构建，能在用户自己的机器上以快于播放的速度流式生成整首歌曲。开源、免费、本地优先。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "十一个系统的WildSongBench综合指数与首段音频生成时间对比"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "一条提示词即可生成整首歌曲：最长10分钟、48 kHz立体声，可用30种语言演唱或生成纯音乐。首段音频在RTX 5090上4.4秒后输出，在M5 Max上为10.7秒；一首3分40秒的歌曲55秒即可完成。它可在Apple silicon、NVIDIA、AMD、Vulkan或CPU上运行，最低支持8 GB笔记本GPU。"
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "在本地运行的acemusic页面"
+                "x": "Tensorpunk发布了VAELIS，这是一款利用扩散模型将采样和整首曲目转化为全新声音的神经重采样器。"
               },
               {
                 "t": "p",
-                "x": "在WildSongBench上，Flash的SongBench得分为6.582，在开放权重模型中最高，领先得分6.494的YuE2；Q3O提示遵循得分为4.791。三个模型串联运行：循环语言模型、DSpark草稿模型，以及带卷积解码器的2B DiT。"
+                "x": "VAELIS并不只依赖传统效果器，而是将音频编码进Stable Audio 3.0模型的潜空间，用户可在其中借助LatentFX、文本提示词等控制项重塑声音，再渲染回音频。"
               },
               {
                 "t": "p",
-                "x": "源代码采用Apache License 2.0许可；模型权重依据ACE Music v1 Flash Community License Agreement发布。v0.1.0于12月11日发布，v0.1.1于12月12日发布。"
+                "x": "用户最多可载入四个采样，并通过交叉推子或X/Y板在它们之间变形过渡。Refine控制项用于调节结果偏离原声的程度，Directions系统则可把声音推向温暖、冲击力或空气感等特质，还能用自己的采样库训练自定义方向。"
+              },
+              {
+                "t": "p",
+                "x": "Pitch模式可将生成的声音变成可演奏的键盘乐器，内置的波表合成器也能与采样叠加。DJ模式可在两个碟台上处理整首曲目，在保留底层原始音频的同时，随音乐节拍施加变化。"
+              },
+              {
+                "t": "p",
+                "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ACE Music V1 Flash lleva la AI\nde canciones a una GPU de 8GB",
-          "body": "V1 Flash de ACE Music crea canciones de hasta diez minutos más rápido que su duración con unos 8GB de VRAM.",
-          "mini_headline": "ACE Music V1 Flash: AI musical en local",
+          "headline": "Tensorpunk VAELIS remuestrea\naudio en el espacio latente",
+          "body": "VAELIS lleva el audio al espacio latente de Stable Audio 3.0 para remodelar muestras y temas completos en local.",
+          "mini_headline": "VAELIS, remuestreador latente",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ACE Music v1 Flash es la edición de ACE Music v1 entrenada específicamente para inferencia local; ACE Music v1 ocupa el primer puesto en la tabla de voces de Artificial Analysis. Está construido sobre Qwen3.5 2B, modificado como un transformer en bucle, y transmite canciones completas en tu propio equipo más rápido de lo que duran. Código abierto, gratuito y local primero."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-                "cap": "Índice general de WildSongBench frente al tiempo hasta el primer audio en once sistemas"
+                "t": "video",
+                "yt": "8AIZyMvI7rg"
               },
               {
                 "t": "p",
-                "x": "Una canción completa a partir de una sola instrucción: hasta 10 minutos de estéreo a 48 kHz, cantada en 30 idiomas o instrumental. El primer audio llega a los 4.4 s en una RTX 5090 y a los 10.7 s en un M5 Max; una canción de 3 min 40 s queda terminada en 55 s. Funciona en Apple silicon, NVIDIA, AMD, Vulkan o CPU, hasta en una GPU de portátil de 8 GB."
-              },
-              {
-                "t": "img",
-                "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-                "cap": "La página de acemusic ejecutándose en local"
+                "x": "Tensorpunk ha lanzado VAELIS, un remuestreador neuronal que usa modelos de difusión para transformar muestras y pistas completas en sonidos nuevos."
               },
               {
                 "t": "p",
-                "x": "En WildSongBench, Flash obtiene la puntuación SongBench más alta entre los modelos de pesos abiertos, 6.582, por delante de YuE2 con 6.494, y 4.791 en adherencia a instrucciones de Q3O. Tres modelos funcionan en cadena: el modelo de lenguaje en bucle, el modelo borrador DSpark y un DiT de 2B con decodificador convolucional."
+                "x": "En lugar de depender solo de efectos convencionales, VAELIS codifica el audio en el espacio latente de los modelos Stable Audio 3.0, donde los usuarios pueden remodelarlo con LatentFX, instrucciones de texto y otros controles antes de devolverlo a audio."
               },
               {
                 "t": "p",
-                "x": "El código fuente usa la Apache License 2.0; los pesos del modelo se publican bajo el ACE Music v1 Flash Community License Agreement. La v0.1.0 se publicó el 11 de diciembre y la v0.1.1, el 12 de diciembre."
+                "x": "Los usuarios pueden cargar hasta cuatro muestras y transformar una en otra con un crossfader o un pad X/Y. El control Refine ajusta cuánto se aleja el resultado de su origen, mientras que el sistema Directions permite llevar los sonidos hacia cualidades como calidez, pegada o aire, y entrenar direcciones propias a partir de sus colecciones de muestras."
+              },
+              {
+                "t": "p",
+                "x": "El modo Pitch convierte los sonidos generados en instrumentos de teclado tocables, y un sintetizador de tablas de ondas integrado puede superponerse a las muestras. El modo DJ procesa pistas completas en dos platos y aplica los cambios a tiempo con la música, manteniendo debajo el audio original."
+              },
+              {
+                "t": "p",
+                "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
               }
             ]
           }
@@ -375,261 +355,493 @@
       }
     },
     {
-      "id": "masterdaw-mcp-alpha",
+      "id": "music-ai-viking-slop-video",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MasterDAW 알파,\nAI 비서와 마스터링",
-      "body": "3VEE의 마스터링 DAW MasterDAW 알파에 AI용 MCP가 들어갔다.",
-      "mini_headline": "MasterDAW, AI에 마스터링을 열다",
+      "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
+      "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
+      "mini_headline": "AI 바이킹 영상 화제",
       "tool": "Music",
-      "source": "Monthly Mixing (월간 믹싱)",
-      "url": "https://mixing.co.kr/en/45196",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
       "accent": "#0070f3",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+          },
+          {
+            "t": "p",
+            "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 날을 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+          },
+          {
+            "t": "p",
+            "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에서는 AI “가족”이 Tel Aviv에서 함께 노래하고, Ivar가 엇박으로 손뼉을 치는 사이 Knut가 브레이크댄스를 춘다."
+          },
+          {
+            "t": "p",
+            "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+          },
+          {
+            "t": "p",
+            "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 있는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 쉽게 되풀이한다는 얘기다."
+          },
+          {
+            "t": "p",
+            "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에 AI 슬롭이 넘쳐나자 최근 Meta와 YouTube는 단속 계획을 내놨다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "An AI slop Viking video\nwins over the internet",
+          "body": "Iron Peak Records' AI-generated Viking video drew millions of views, monetizing even the critics who mock it.",
+          "mini_headline": "AI Viking video goes viral",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking, an AI-generated music video in which a Norseman sings to his son about his future as a fearless warrior, has been viewed millions of times across platforms including YouTube, TikTok and Facebook since its release just over a month ago."
+              },
+              {
+                "t": "p",
+                "x": "Spin-off videos from Iron Peak Records, the creator of One Day, Little Viking, feature the AI “family” singing together in Tel Aviv, and Knut breakdancing while Ivar claps offbeat."
+              },
+              {
+                "t": "p",
+                "x": "“AI slop monetizes even its critics,” said Paramveer Dhillon, an associate professor at the University of Michigan who studies LLMs and creativity. “You don’t have to like it to participate in its economy. You just have to engage with it.”"
+              },
+              {
+                "t": "p",
+                "x": "Scholars of Norse history note that the video’s braids and undercuts “come from the [Netflix] TV show Vikings,” and that AI-generated work, which feeds off content already in existence, is highly susceptible to recreating such stereotypes and inaccuracies."
+              },
+              {
+                "t": "p",
+                "x": "“The lipsyncing is bad, the kid’s dancing but his feet are also floating off the ground, and the singing sounds like butt rock or gas-station metal,” said rock critic Martin Popoff. On Facebook and YouTube, AI slop runs rampant, so much so Meta and YouTube recently announced plans to crack down on it."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
+          "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
+          "mini_headline": "AI 바이킹 영상 화제",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 날을 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에서는 AI “가족”이 Tel Aviv에서 함께 노래하고, Ivar가 엇박으로 손뼉을 치는 사이 Knut가 브레이크댄스를 춘다."
+              },
+              {
+                "t": "p",
+                "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+              },
+              {
+                "t": "p",
+                "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 있는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 쉽게 되풀이한다는 얘기다."
+              },
+              {
+                "t": "p",
+                "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에 AI 슬롭이 넘쳐나자 최근 Meta와 YouTube는 단속 계획을 내놨다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIスロップのバイキング動画\nネットを魅了",
+          "body": "Iron Peak RecordsのAIバイキング動画は数百万回再生、批判さえ収益化した。",
+          "mini_headline": "AIバイキング動画が拡散",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "北欧の男が息子に、恐れを知らない戦士としての未来を歌って聞かせるAI生成（AI-generated）のミュージックビデオ「One Day, Little Viking」は、公開からひと月余りでYouTube、TikTok、Facebookなどのプラットフォームで数百万回視聴された。"
+              },
+              {
+                "t": "p",
+                "x": "「One Day, Little Viking」を制作したIron Peak Recordsのスピンオフ動画では、AIの「家族」がTel Avivでそろって歌ったり、Ivarが裏拍で手をたたく中Knutがブレイクダンスを披露したりしている。"
+              },
+              {
+                "t": "p",
+                "x": "「AIスロップは批判する人さえ収益化する」と、LLMsと創造性を研究するUniversity of Michigan准教授のParamveer Dhillonは言う。「その経済に参加するのに、好きである必要はない。ただ反応すればいいのだ」"
+              },
+              {
+                "t": "p",
+                "x": "北欧史の研究者らは、動画の三つ編みやアンダーカットは「[Netflix]のTVドラマ『Vikings』から来たもの」だと指摘する。既存のコンテンツを糧にするAI生成（AI-generated）作品は、こうしたステレオタイプや不正確さを再生産しやすいという。"
+              },
+              {
+                "t": "p",
+                "x": "「リップシンクはひどく、子どもは踊っているが足は地面から浮いていて、歌はバットロックかガソリンスタンド・メタルのようだ」とロック評論家のMartin Popoffは語る。FacebookやYouTubeではAIスロップがあふれ、MetaとYouTubeが最近、取り締まり計画を発表したほどだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI粗制维京视频\n俘获全网",
+          "body": "Iron Peak Records的AI维京视频播放量达数百万，连嘲讽者也被变现。",
+          "mini_headline": "AI维京视频走红",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "AI生成（AI-generated）音乐视频《One Day, Little Viking》讲述一位北欧男子向儿子歌唱他将成为无畏战士的未来，自一个多月前发布以来，已在YouTube、TikTok、Facebook等平台累计获得数百万次观看。"
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking的创作者Iron Peak Records还推出了衍生视频，内容包括AI“一家人”在Tel Aviv齐声歌唱，以及Knut跳霹雳舞、Ivar在一旁拍错节拍。"
+              },
+              {
+                "t": "p",
+                "x": "“AI垃圾内容连批评者都能变现，”研究LLMs与创造力的University of Michigan副教授Paramveer Dhillon说，“你不必喜欢它，也能参与它的经济。你只需要与它互动。”"
+              },
+              {
+                "t": "p",
+                "x": "北欧历史学者指出，视频中的发辫和削边发型“来自[Netflix] TV剧Vikings”，而依赖既有内容生成的AI生成（AI-generated）作品，极易复制此类刻板印象与错误。"
+              },
+              {
+                "t": "p",
+                "x": "“对口型很差，孩子在跳舞，脚却离地飘着，歌声听起来像烂俗摇滚或加油站金属，”摇滚乐评人Martin Popoff说。AI垃圾内容在Facebook和YouTube上泛滥成灾，以至于Meta和YouTube最近宣布将予以打击。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un video vikingo de AI slop\nconquista internet",
+          "body": "El video vikingo hecho con AI de Iron Peak Records suma millones de vistas y monetiza hasta a sus críticos burlones.",
+          "mini_headline": "Un video vikingo de AI se viraliza",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking, un videoclip generado con AI (AI-generated) en el que un nórdico le canta a su hijo sobre su futuro como guerrero intrépido, acumula millones de reproducciones en plataformas como YouTube, TikTok y Facebook desde su estreno hace poco más de un mes."
+              },
+              {
+                "t": "p",
+                "x": "Los videos derivados de Iron Peak Records, creador de One Day, Little Viking, muestran a la “familia” AI cantando junta en Tel Aviv, y a Knut bailando breakdance mientras Ivar aplaude a destiempo."
+              },
+              {
+                "t": "p",
+                "x": "“El AI slop monetiza incluso a sus críticos”, dijo Paramveer Dhillon, profesor asociado de la University of Michigan que estudia los LLMs y la creatividad. “No tiene que gustarte para participar en su economía. Solo tienes que interactuar con él”."
+              },
+              {
+                "t": "p",
+                "x": "Los especialistas en historia nórdica señalan que las trenzas y los undercuts del video “vienen de la serie de TV [Netflix] Vikings”, y que el trabajo generado con AI (AI-generated), que se alimenta de contenido ya existente, es muy propenso a recrear estereotipos e inexactitudes como esos."
+              },
+              {
+                "t": "p",
+                "x": "“El lipsync es malo, el niño baila pero sus pies también flotan sobre el suelo, y el canto suena a butt rock o a metal de gasolinera”, dijo el crítico de rock Martin Popoff. En Facebook y YouTube el AI slop prolifera tanto que Meta y YouTube anunciaron hace poco planes para frenarlo."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
+          "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
+          "mini_headline": "AI 바이킹 영상 화제",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 미래를 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개된 지 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에는 AI “가족”이 Tel Aviv에서 함께 노래하는 장면, Ivar가 엇박으로 손뼉을 치는 동안 Knut가 브레이크댄스를 추는 장면이 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+              },
+              {
+                "t": "p",
+                "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 존재하는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 되풀이하기 매우 쉽다는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에는 AI 슬롭이 넘쳐나, 최근 Meta와 YouTube가 단속 계획을 발표하기에 이르렀다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIスロップのバイキング動画\nネットを魅了",
+          "body": "Iron Peak RecordsのAIバイキング動画は数百万回再生、批判さえ収益化した。",
+          "mini_headline": "AIバイキング動画が拡散",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "北欧の男が息子に、恐れを知らない戦士としての未来を歌って聞かせるAI生成（AI-generated）のミュージックビデオ「One Day, Little Viking」は、公開からひと月余りでYouTube、TikTok、Facebookなどのプラットフォームで数百万回視聴された。"
+              },
+              {
+                "t": "p",
+                "x": "「One Day, Little Viking」を制作したIron Peak Recordsのスピンオフ動画では、AIの「家族」がTel Avivでそろって歌ったり、Ivarが裏拍で手をたたく中Knutがブレイクダンスを披露したりしている。"
+              },
+              {
+                "t": "p",
+                "x": "「AIスロップは批判する人さえ収益化する」と、LLMsと創造性を研究するUniversity of Michigan准教授のParamveer Dhillonは言う。「その経済に参加するのに、好きである必要はない。ただ反応すればいいのだ」"
+              },
+              {
+                "t": "p",
+                "x": "北欧史の研究者らは、動画の三つ編みやアンダーカットは「[Netflix]のTVドラマ『Vikings』から来たもの」だと指摘する。既存のコンテンツを糧にするAI生成（AI-generated）作品は、こうしたステレオタイプや不正確さを再生産しやすいという。"
+              },
+              {
+                "t": "p",
+                "x": "「リップシンクはひどく、子どもは踊っているが足は地面から浮いていて、歌はバットロックかガソリンスタンド・メタルのようだ」とロック評論家のMartin Popoffは語る。FacebookやYouTubeではAIスロップがあふれ、MetaとYouTubeが最近、取り締まり計画を発表したほどだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI粗制维京视频\n俘获全网",
+          "body": "Iron Peak Records的AI维京视频播放量达数百万，连嘲讽者也被变现。",
+          "mini_headline": "AI维京视频走红",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "AI生成（AI-generated）音乐视频《One Day, Little Viking》讲述一位北欧男子向儿子歌唱他将成为无畏战士的未来，自一个多月前发布以来，已在YouTube、TikTok、Facebook等平台累计获得数百万次观看。"
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking的创作者Iron Peak Records还推出了衍生视频，内容包括AI“一家人”在Tel Aviv齐声歌唱，以及Knut跳霹雳舞、Ivar在一旁拍错节拍。"
+              },
+              {
+                "t": "p",
+                "x": "“AI垃圾内容连批评者都能变现，”研究LLMs与创造力的University of Michigan副教授Paramveer Dhillon说，“你不必喜欢它，也能参与它的经济。你只需要与它互动。”"
+              },
+              {
+                "t": "p",
+                "x": "北欧历史学者指出，视频中的发辫和削边发型“来自[Netflix] TV剧Vikings”，而依赖既有内容生成的AI生成（AI-generated）作品，极易复制此类刻板印象与错误。"
+              },
+              {
+                "t": "p",
+                "x": "“对口型很差，孩子在跳舞，脚却离地飘着，歌声听起来像烂俗摇滚或加油站金属，”摇滚乐评人Martin Popoff说。AI垃圾内容在Facebook和YouTube上泛滥成灾，以至于Meta和YouTube最近宣布将予以打击。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un video vikingo de AI slop\nconquista internet",
+          "body": "El video vikingo hecho con AI de Iron Peak Records suma millones de vistas y monetiza hasta a sus críticos burlones.",
+          "mini_headline": "Un video vikingo de AI se viraliza",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+              },
+              {
+                "t": "p",
+                "x": "One Day, Little Viking, un videoclip generado con AI (AI-generated) en el que un nórdico le canta a su hijo sobre su futuro como guerrero intrépido, acumula millones de reproducciones en plataformas como YouTube, TikTok y Facebook desde su estreno hace poco más de un mes."
+              },
+              {
+                "t": "p",
+                "x": "Los videos derivados de Iron Peak Records, creador de One Day, Little Viking, muestran a la “familia” AI cantando junta en Tel Aviv, y a Knut bailando breakdance mientras Ivar aplaude a destiempo."
+              },
+              {
+                "t": "p",
+                "x": "“El AI slop monetiza incluso a sus críticos”, dijo Paramveer Dhillon, profesor asociado de la University of Michigan que estudia los LLMs y la creatividad. “No tiene que gustarte para participar en su economía. Solo tienes que interactuar con él”."
+              },
+              {
+                "t": "p",
+                "x": "Los especialistas en historia nórdica señalan que las trenzas y los undercuts del video “vienen de la serie de TV [Netflix] Vikings”, y que el trabajo generado con AI (AI-generated), que se alimenta de contenido ya existente, es muy propenso a recrear estereotipos e inexactitudes como esos."
+              },
+              {
+                "t": "p",
+                "x": "“El lipsync es malo, el niño baila pero sus pies también flotan sobre el suelo, y el canto suena a butt rock o a metal de gasolinera”, dijo el crítico de rock Martin Popoff. En Facebook y YouTube el AI slop prolifera tanto que Meta y YouTube anunciaron hace poco planes para frenarlo."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "music-multicover-crosscultural",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "MultiCover로\n문화·악기 넘는 커버",
+      "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
+      "mini_headline": "MultiCover 문화 교차 커버",
+      "tool": "Music",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.13366",
+      "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+            "t": "p",
+            "x": "연구진이 문화권과 악기를 가리지 않고 음악 커버를 생성하는 프레임워크 MultiCover를 내놨다. 서로 다른 음악 전통과 악기 편성 양식을 잇는 편곡 시스템의 토대 역할을 한다."
           },
           {
             "t": "p",
-            "x": "개발사 3VEE가 마스터링 전용 DAW \"MasterDAW\"의 알파 버전을 공개했다."
+            "x": "출발점은 최근 나온 피아노 커버 생성 모델 Pop2Piano다. 연구진은 세 가지 핵심 방향으로 그 역량을 넓혔다. (1) 새로 만든 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리용 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델로 품질을 객관적으로 평가하는 방법론을 도입했다."
           },
           {
             "t": "p",
-            "x": "주 대상은 전문 마스터링 엔지니어다. 개발사는 25년 넘게 쌓은 마스터링 경험을 녹여 만들었다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "MasterDAW는 마스터링 작업에 맞춘 기능을 갖췄다. 오브젝트 기반 이펙트와 중첩 세션을 지원하고 믹스를 바꿔 가며 비교하는 도구와 라우드니스 미터도 들어 있다."
-          },
-          {
-            "t": "video",
-            "yt": "RpUjySYmevU"
-          },
-          {
-            "t": "p",
-            "x": "납품 단계에서는 DDP 2.00 내보내기와 WAV·MP3 멀티 포맷 출력을 쓸 수 있다. AI 비서와 연결하는 MCP 기능도 내장했다."
-          },
-          {
-            "t": "p",
-            "x": "VST3(ARA 포함), CLAP, VST2 플러그인과 Mac의 AU를 지원한다. 지원 환경은 Windows 10과 11, Apple silicon 기반 macOS 14 이상, Ubuntu 24.04에 준하는 Linux다. Windows에서는 아직 ASIO를 지원하지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "알파 빌드는 빌드마다 한 달간 작동한다. 정식 출시는 2027년 초 예정이다. 자세한 내용은 공식 웹사이트에 나와 있다."
+            "x": "실험에서 MultiCover는 새 문화·악기 영역으로 무리 없이 일반화됐고, Greek2Guitar로 영역 간 적응 가능성도 확인했다. 정량 평가 결과 생성된 커버는 목표 양식의 관습을 따르면서도 원곡의 핵심 음악적 특성을 지켰다. 기준 모델보다 나았고, 차이는 선율 충실도에서 가장 컸다. 데이터셋은 모두 공개돼 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MasterDAW alpha lets AI\nassistants into mastering",
-          "body": "3VEE's MasterDAW alpha, a DAW built only for mastering, ships with built-in MCP so AI assistants can connect to it.",
-          "mini_headline": "MasterDAW opens mastering to AI",
+          "headline": "MultiCover makes covers across\ncultures and instruments",
+          "body": "MultiCover extends Pop2Piano-style cover generation to render songs across cultural traditions and instruments.",
+          "mini_headline": "MultiCover cross-cultural covers",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "We present MultiCover, a framework for generating music covers across both cultural domains and instruments. Our framework provides a foundation for music arrangement systems that can bridge diverse musical traditions and instrumentation styles."
               },
               {
                 "t": "p",
-                "x": "Developer 3VEE has released the alpha version of \"MasterDAW,\" a DAW built specifically for mastering."
+                "x": "Building on the recent Pop2Piano model for piano cover generation, we extend its capabilities in three key directions: (1) developing Greek2Piano through fine-tuning on our new Greek music dataset to adapt to Greek repertoire; (2) creating Pop2Guitar by adapting the model using a guitar covers dataset; and (3) introducing an evaluation methodology that leverages pre-trained cover identification and acoustic music understanding models for objective quality assessment."
               },
               {
                 "t": "p",
-                "x": "The DAW is aimed mainly at professional mastering engineers, and the developer says it was built on more than 25 years of mastering experience."
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW includes features for the mastering workflow. It supports object-based effects and nested sessions. It also offers tools for swapping and comparing mixes, along with a loudness meter."
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "For the delivery stage, DDP 2.00 export and multi-format output in WAV and MP3 are available. A built-in MCP feature is included for connecting AI assistants."
-              },
-              {
-                "t": "p",
-                "x": "It supports VST3 (including ARA), CLAP, and VST2 plugins, as well as AU on Mac. Supported environments are Windows 10 and 11, macOS 14 or later on Apple silicon, and Linux comparable to Ubuntu 24.04. ASIO is not yet supported on Windows."
-              },
-              {
-                "t": "p",
-                "x": "Each alpha build works for one month. The full release is planned for early 2027. For more details, visit the official website."
+                "x": "Our experiments demonstrate that MultiCover successfully generalizes to new cultural and instrumental domains, with Greek2Guitar suggesting cross-domain adaptability. Quantitative evaluation indicates that generated covers maintain essential musical characteristics of the original pieces while adapting to target stylistic conventions, improving over baselines, most clearly in melodic fidelity. All datasets are made publicly available."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MasterDAW 알파,\nAI 비서와 마스터링",
-          "body": "3VEE의 마스터링 DAW MasterDAW 알파에 AI용 MCP가 들어갔다.",
-          "mini_headline": "MasterDAW, AI에 마스터링을 열다",
+          "headline": "MultiCover로\n문화·악기 넘는 커버",
+          "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
+          "mini_headline": "MultiCover 문화 교차 커버",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "연구진이 문화권과 악기를 가리지 않고 음악 커버를 생성하는 프레임워크 MultiCover를 내놨다. 서로 다른 음악 전통과 악기 편성 양식을 잇는 편곡 시스템의 토대 역할을 한다."
               },
               {
                 "t": "p",
-                "x": "개발사 3VEE가 마스터링 전용 DAW \"MasterDAW\"의 알파 버전을 공개했다."
+                "x": "출발점은 최근 나온 피아노 커버 생성 모델 Pop2Piano다. 연구진은 세 가지 핵심 방향으로 그 역량을 넓혔다. (1) 새로 만든 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리용 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델로 품질을 객관적으로 평가하는 방법론을 도입했다."
               },
               {
                 "t": "p",
-                "x": "주 대상은 전문 마스터링 엔지니어다. 개발사는 25년 넘게 쌓은 마스터링 경험을 녹여 만들었다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW는 마스터링 작업에 맞춘 기능을 갖췄다. 오브젝트 기반 이펙트와 중첩 세션을 지원하고 믹스를 바꿔 가며 비교하는 도구와 라우드니스 미터도 들어 있다."
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "납품 단계에서는 DDP 2.00 내보내기와 WAV·MP3 멀티 포맷 출력을 쓸 수 있다. AI 비서와 연결하는 MCP 기능도 내장했다."
-              },
-              {
-                "t": "p",
-                "x": "VST3(ARA 포함), CLAP, VST2 플러그인과 Mac의 AU를 지원한다. 지원 환경은 Windows 10과 11, Apple silicon 기반 macOS 14 이상, Ubuntu 24.04에 준하는 Linux다. Windows에서는 아직 ASIO를 지원하지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "알파 빌드는 빌드마다 한 달간 작동한다. 정식 출시는 2027년 초 예정이다. 자세한 내용은 공식 웹사이트에 나와 있다."
+                "x": "실험에서 MultiCover는 새 문화·악기 영역으로 무리 없이 일반화됐고, Greek2Guitar로 영역 간 적응 가능성도 확인했다. 정량 평가 결과 생성된 커버는 목표 양식의 관습을 따르면서도 원곡의 핵심 음악적 특성을 지켰다. 기준 모델보다 나았고, 차이는 선율 충실도에서 가장 컸다. 데이터셋은 모두 공개돼 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MasterDAWアルファ\nAIアシスタントに対応",
-          "body": "3VEEのマスタリング専用DAW MasterDAWアルファ版はAI接続用MCPを内蔵する。",
-          "mini_headline": "MasterDAW、マスタリングをAIに開く",
+          "headline": "MultiCover、文化と\n楽器を越えるカバー生成",
+          "body": "MultiCoverはPop2Piano-style のカバー生成を文化と楽器へ広げる。",
+          "mini_headline": "MultiCoverの異文化カバー",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "我々は、文化領域と楽器の両方にまたがって音楽カバーを生成するフレームワーク、MultiCoverを提示する。このフレームワークは、多様な音楽伝統と楽器編成のスタイルを橋渡しする音楽アレンジシステムの基盤となる。"
               },
               {
                 "t": "p",
-                "x": "開発元の3VEEが、マスタリング専用に作られたDAW「MasterDAW」のアルファ版を公開した。"
+                "x": "ピアノカバー生成の最近のモデルであるPop2Pianoを土台に、その能力を三つの主要な方向へ拡張した。(1) 新たなギリシャ音楽データセットでファインチューニングし、ギリシャのレパートリーに適応させたGreek2Pianoを開発した。(2) ギターカバーのデータセットでモデルを適応させ、Pop2Guitarを作成した。(3) 事前学習済みのカバー識別モデルと音響的音楽理解モデルを活用し、品質を客観的に評価する手法を導入した。"
               },
               {
                 "t": "p",
-                "x": "このDAWは主にプロのマスタリングエンジニアを対象としており、開発元によれば25年以上のマスタリング経験をもとに作られたという。"
-              },
-              {
-                "t": "p",
-                "x": "MasterDAWはマスタリングのワークフロー向けの機能を備える。オブジェクトベースのエフェクトとネストされたセッションに対応する。ミックスを差し替えて比較するツールやラウドネスメーターも用意している。"
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "納品段階ではDDP 2.00の書き出しと、WAVおよびMP3でのマルチフォーマット出力が使える。AIアシスタントと接続するためのMCP機能も内蔵する。"
-              },
-              {
-                "t": "p",
-                "x": "VST3（ARAを含む）、CLAP、VST2プラグインのほか、MacではAUにも対応する。動作環境はWindows 10および11、Apple silicon搭載のmacOS 14以降、Ubuntu 24.04相当のLinuxである。WindowsではASIOにまだ対応していない。"
-              },
-              {
-                "t": "p",
-                "x": "各アルファビルドはひと月間動作する。正式リリースは2027年初頭の予定だ。詳細は公式サイトで確認できる。"
+                "x": "実験により、MultiCoverは新たな文化・楽器領域へうまく汎化し、Greek2Guitarは領域をまたぐ適応性を示唆した。定量評価では、生成されたカバーは目標とするスタイルの慣習に適応しつつ原曲の本質的な音楽的特徴を保ち、ベースラインを上回った。その差は旋律の忠実度で最も明確だった。すべてのデータセットは公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MasterDAW测试版\n让AI助手参与母带处理",
-          "body": "3VEE推出母带处理专用DAW MasterDAW测试版，内置MCP供AI助手连接。",
-          "mini_headline": "MasterDAW向AI开放母带处理",
+          "headline": "MultiCover：跨文化\n跨乐器生成音乐翻唱",
+          "body": "MultiCover将Pop2Piano-style 翻弹生成扩展到不同文化传统与乐器。",
+          "mini_headline": "MultiCover跨文化翻唱",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "我们提出 MultiCover，一个跨越文化领域与乐器生成音乐翻唱的框架。该框架为能够连接多元音乐传统与配器风格的音乐编曲系统奠定了基础。"
               },
               {
                 "t": "p",
-                "x": "开发商3VEE发布了专为母带处理打造的DAW“MasterDAW”的alpha版本。"
+                "x": "我们以近期用于钢琴翻弹生成的 Pop2Piano 模型为基础，从三个关键方向扩展其能力：(1) 在我们新建的希腊音乐数据集上微调，开发出适配希腊曲目的 Greek2Piano；(2) 利用吉他翻弹数据集调整模型，构建 Pop2Guitar；(3) 引入一套评估方法，借助预训练的翻唱识别模型和声学音乐理解模型进行客观质量评估。"
               },
               {
                 "t": "p",
-                "x": "这款DAW主要面向专业母带工程师，开发商称其基于25年以上的母带处理经验打造。"
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW具备面向母带工作流程的功能，支持基于对象的效果器和嵌套会话，还提供切换与对比混音的工具以及响度表。"
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "交付阶段可使用DDP 2.00导出以及WAV和MP3多格式输出。软件内置MCP功能，用于连接AI助手。"
-              },
-              {
-                "t": "p",
-                "x": "支持VST3（含ARA）、CLAP和VST2插件，Mac上还支持AU。支持的环境为Windows 10和11、Apple silicon上的macOS 14或更高版本，以及相当于Ubuntu 24.04的Linux。Windows上暂不支持ASIO。"
-              },
-              {
-                "t": "p",
-                "x": "每个alpha构建可使用一个月。正式版计划于2027年初发布。详情请访问官方网站。"
+                "x": "实验表明，MultiCover 能成功泛化到新的文化与乐器领域，Greek2Guitar 也显示出跨领域的适应能力。定量评估显示，生成的翻唱在适应目标风格惯例的同时保留了原曲的核心音乐特征，并优于基线，在旋律保真度上最为明显。所有数据集均已公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La alfa de MasterDAW abre la\nmasterización a asistentes de AI",
-          "body": "La alfa de MasterDAW, un DAW de 3VEE solo para masterización, incluye MCP integrado para conectar asistentes de AI.",
-          "mini_headline": "MasterDAW abre la masterización a la AI",
+          "headline": "MultiCover crea versiones entre\nculturas e instrumentos",
+          "body": "MultiCover extiende la generación de versiones Pop2Piano-style a distintas tradiciones culturales e instrumentos.",
+          "mini_headline": "MultiCover: versiones interculturales",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "Presentamos MultiCover, un marco para generar versiones musicales que abarcan tanto dominios culturales como instrumentos. Nuestro marco sienta las bases de sistemas de arreglo musical capaces de tender puentes entre tradiciones musicales y estilos de instrumentación diversos."
               },
               {
                 "t": "p",
-                "x": "La desarrolladora 3VEE ha lanzado la versión alfa de \"MasterDAW\", un DAW creado específicamente para masterización."
+                "x": "A partir del reciente modelo Pop2Piano para la generación de versiones para piano, ampliamos sus capacidades en tres direcciones clave: (1) desarrollamos Greek2Piano mediante un ajuste fino con nuestro nuevo conjunto de datos de música griega para adaptarlo al repertorio griego; (2) creamos Pop2Guitar adaptando el modelo con un conjunto de datos de versiones para guitarra; y (3) introdujimos una metodología de evaluación que aprovecha modelos preentrenados de identificación de versiones y de comprensión acústica de la música para una valoración objetiva de la calidad."
               },
               {
                 "t": "p",
-                "x": "El DAW está dirigido principalmente a ingenieros de masterización profesionales, y la desarrolladora afirma que se creó a partir de más de 25 años de experiencia en masterización."
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW incluye funciones para el flujo de trabajo de masterización. Admite efectos basados en objetos y sesiones anidadas. También ofrece herramientas para intercambiar y comparar mezclas, junto con un medidor de sonoridad."
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "Para la fase de entrega hay exportación DDP 2.00 y salida multiformato en WAV y MP3. Incluye una función MCP integrada para conectar asistentes de AI."
-              },
-              {
-                "t": "p",
-                "x": "Admite plugins VST3 (incluido ARA), CLAP y VST2, además de AU en Mac. Los entornos compatibles son Windows 10 y 11, macOS 14 o posterior en Apple silicon y Linux equivalente a Ubuntu 24.04. ASIO aún no es compatible en Windows."
-              },
-              {
-                "t": "p",
-                "x": "Cada compilación alfa funciona durante un mes. El lanzamiento completo está previsto para principios de 2027. Para más detalles, visite el sitio web oficial."
+                "x": "Nuestros experimentos demuestran que MultiCover generaliza con éxito a nuevos dominios culturales e instrumentales, y Greek2Guitar sugiere una adaptabilidad entre dominios. La evaluación cuantitativa indica que las versiones generadas conservan las características musicales esenciales de las piezas originales mientras se adaptan a las convenciones estilísticas de destino, y superan a los modelos de referencia, sobre todo en fidelidad melódica. Todos los conjuntos de datos están disponibles públicamente."
               }
             ]
           }
@@ -637,169 +849,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MasterDAW 알파,\nAI 비서와 마스터링",
-          "body": "3VEE의 마스터링용 DAW인 MasterDAW 알파는 AI용 MCP를 내장했다.",
-          "mini_headline": "MasterDAW, AI에 마스터링을 열다",
+          "headline": "MultiCover로\n문화·악기 넘는 커버",
+          "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
+          "mini_headline": "MultiCover 문화 교차 커버",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "연구진은 문화 영역과 악기를 모두 아우르며 음악 커버를 생성하는 프레임워크 MultiCover를 제시한다. 이 프레임워크는 다양한 음악 전통과 악기 편성 양식을 잇는 음악 편곡 시스템의 토대가 된다."
               },
               {
                 "t": "p",
-                "x": "개발사 3VEE가 마스터링 전용 DAW \"MasterDAW\"의 알파 버전을 공개했다."
+                "x": "피아노 커버 생성 모델인 최근의 Pop2Piano를 바탕으로, 연구진은 그 역량을 세 가지 핵심 방향으로 넓혔다. (1) 새로 구축한 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리에 맞춘 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델을 활용해 품질을 객관적으로 평가하는 방법론을 도입했다."
               },
               {
                 "t": "p",
-                "x": "이 DAW는 주로 전문 마스터링 엔지니어를 겨냥하며, 개발사는 25년 넘는 마스터링 경험을 바탕으로 만들었다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW는 마스터링 작업 흐름을 위한 기능을 갖췄다. 오브젝트 기반 이펙트와 중첩 세션을 지원한다. 믹스를 바꿔 가며 비교하는 도구와 라우드니스 미터도 제공한다."
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "납품 단계에서는 DDP 2.00 내보내기와 WAV·MP3 멀티 포맷 출력을 쓸 수 있다. AI 비서 연결을 위한 MCP 기능도 내장했다."
-              },
-              {
-                "t": "p",
-                "x": "VST3(ARA 포함), CLAP, VST2 플러그인과 Mac의 AU를 지원한다. 지원 환경은 Windows 10과 11, Apple silicon 기반 macOS 14 이상, Ubuntu 24.04에 준하는 Linux다. Windows에서는 아직 ASIO를 지원하지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "알파 빌드는 각각 한 달 동안 작동한다. 정식 출시는 2027년 초로 예정돼 있다. 자세한 내용은 공식 웹사이트에서 확인할 수 있다."
+                "x": "실험 결과 MultiCover는 새로운 문화·악기 영역으로 성공적으로 일반화되었고, Greek2Guitar는 영역 간 적응 가능성을 보여 주었다. 정량 평가에 따르면 생성된 커버는 목표 양식 관습에 맞추면서도 원곡의 핵심 음악적 특성을 유지했으며, 기준 모델보다 나았고 그 차이는 선율 충실도에서 가장 뚜렷했다. 모든 데이터셋은 공개되어 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MasterDAWアルファ\nAIアシスタントに対応",
-          "body": "3VEEのマスタリング専用DAW MasterDAWアルファ版はAI接続用MCPを内蔵する。",
-          "mini_headline": "MasterDAW、マスタリングをAIに開く",
+          "headline": "MultiCover、文化と\n楽器を越えるカバー生成",
+          "body": "MultiCoverはPop2Piano-style のカバー生成を文化と楽器へ広げる。",
+          "mini_headline": "MultiCoverの異文化カバー",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "我々は、文化領域と楽器の両方にまたがって音楽カバーを生成するフレームワーク、MultiCoverを提示する。このフレームワークは、多様な音楽伝統と楽器編成のスタイルを橋渡しする音楽アレンジシステムの基盤となる。"
               },
               {
                 "t": "p",
-                "x": "開発元の3VEEが、マスタリング専用に作られたDAW「MasterDAW」のアルファ版を公開した。"
+                "x": "ピアノカバー生成の最近のモデルであるPop2Pianoを土台に、その能力を三つの主要な方向へ拡張した。(1) 新たなギリシャ音楽データセットでファインチューニングし、ギリシャのレパートリーに適応させたGreek2Pianoを開発した。(2) ギターカバーのデータセットでモデルを適応させ、Pop2Guitarを作成した。(3) 事前学習済みのカバー識別モデルと音響的音楽理解モデルを活用し、品質を客観的に評価する手法を導入した。"
               },
               {
                 "t": "p",
-                "x": "このDAWは主にプロのマスタリングエンジニアを対象としており、開発元によれば25年以上のマスタリング経験をもとに作られたという。"
-              },
-              {
-                "t": "p",
-                "x": "MasterDAWはマスタリングのワークフロー向けの機能を備える。オブジェクトベースのエフェクトとネストされたセッションに対応する。ミックスを差し替えて比較するツールやラウドネスメーターも用意している。"
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "納品段階ではDDP 2.00の書き出しと、WAVおよびMP3でのマルチフォーマット出力が使える。AIアシスタントと接続するためのMCP機能も内蔵する。"
-              },
-              {
-                "t": "p",
-                "x": "VST3（ARAを含む）、CLAP、VST2プラグインのほか、MacではAUにも対応する。動作環境はWindows 10および11、Apple silicon搭載のmacOS 14以降、Ubuntu 24.04相当のLinuxである。WindowsではASIOにまだ対応していない。"
-              },
-              {
-                "t": "p",
-                "x": "各アルファビルドはひと月間動作する。正式リリースは2027年初頭の予定だ。詳細は公式サイトで確認できる。"
+                "x": "実験により、MultiCoverは新たな文化・楽器領域へうまく汎化し、Greek2Guitarは領域をまたぐ適応性を示唆した。定量評価では、生成されたカバーは目標とするスタイルの慣習に適応しつつ原曲の本質的な音楽的特徴を保ち、ベースラインを上回った。その差は旋律の忠実度で最も明確だった。すべてのデータセットは公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MasterDAW测试版\n让AI助手参与母带处理",
-          "body": "3VEE推出母带处理专用DAW MasterDAW测试版，内置MCP供AI助手连接。",
-          "mini_headline": "MasterDAW向AI开放母带处理",
+          "headline": "MultiCover：跨文化\n跨乐器生成音乐翻唱",
+          "body": "MultiCover将Pop2Piano-style 翻弹生成扩展到不同文化传统与乐器。",
+          "mini_headline": "MultiCover跨文化翻唱",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "我们提出 MultiCover，一个跨越文化领域与乐器生成音乐翻唱的框架。该框架为能够连接多元音乐传统与配器风格的音乐编曲系统奠定了基础。"
               },
               {
                 "t": "p",
-                "x": "开发商3VEE发布了专为母带处理打造的DAW“MasterDAW”的alpha版本。"
+                "x": "我们以近期用于钢琴翻弹生成的 Pop2Piano 模型为基础，从三个关键方向扩展其能力：(1) 在我们新建的希腊音乐数据集上微调，开发出适配希腊曲目的 Greek2Piano；(2) 利用吉他翻弹数据集调整模型，构建 Pop2Guitar；(3) 引入一套评估方法，借助预训练的翻唱识别模型和声学音乐理解模型进行客观质量评估。"
               },
               {
                 "t": "p",
-                "x": "这款DAW主要面向专业母带工程师，开发商称其基于25年以上的母带处理经验打造。"
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW具备面向母带工作流程的功能，支持基于对象的效果器和嵌套会话，还提供切换与对比混音的工具以及响度表。"
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "交付阶段可使用DDP 2.00导出以及WAV和MP3多格式输出。软件内置MCP功能，用于连接AI助手。"
-              },
-              {
-                "t": "p",
-                "x": "支持VST3（含ARA）、CLAP和VST2插件，Mac上还支持AU。支持的环境为Windows 10和11、Apple silicon上的macOS 14或更高版本，以及相当于Ubuntu 24.04的Linux。Windows上暂不支持ASIO。"
-              },
-              {
-                "t": "p",
-                "x": "每个alpha构建可使用一个月。正式版计划于2027年初发布。详情请访问官方网站。"
+                "x": "实验表明，MultiCover 能成功泛化到新的文化与乐器领域，Greek2Guitar 也显示出跨领域的适应能力。定量评估显示，生成的翻唱在适应目标风格惯例的同时保留了原曲的核心音乐特征，并优于基线，在旋律保真度上最为明显。所有数据集均已公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La alfa de MasterDAW abre la\nmasterización a asistentes de AI",
-          "body": "La alfa de MasterDAW, un DAW de 3VEE solo para masterización, incluye MCP integrado para conectar asistentes de AI.",
-          "mini_headline": "MasterDAW abre la masterización a la AI",
+          "headline": "MultiCover crea versiones entre\nculturas e instrumentos",
+          "body": "MultiCover extiende la generación de versiones Pop2Piano-style a distintas tradiciones culturales e instrumentos.",
+          "mini_headline": "MultiCover: versiones interculturales",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp"
+                "t": "p",
+                "x": "Presentamos MultiCover, un marco para generar versiones musicales que abarcan tanto dominios culturales como instrumentos. Nuestro marco sienta las bases de sistemas de arreglo musical capaces de tender puentes entre tradiciones musicales y estilos de instrumentación diversos."
               },
               {
                 "t": "p",
-                "x": "La desarrolladora 3VEE ha lanzado la versión alfa de \"MasterDAW\", un DAW creado específicamente para masterización."
+                "x": "A partir del reciente modelo Pop2Piano para la generación de versiones para piano, ampliamos sus capacidades en tres direcciones clave: (1) desarrollamos Greek2Piano mediante un ajuste fino con nuestro nuevo conjunto de datos de música griega para adaptarlo al repertorio griego; (2) creamos Pop2Guitar adaptando el modelo con un conjunto de datos de versiones para guitarra; y (3) introdujimos una metodología de evaluación que aprovecha modelos preentrenados de identificación de versiones y de comprensión acústica de la música para una valoración objetiva de la calidad."
               },
               {
                 "t": "p",
-                "x": "El DAW está dirigido principalmente a ingenieros de masterización profesionales, y la desarrolladora afirma que se creó a partir de más de 25 años de experiencia en masterización."
-              },
-              {
-                "t": "p",
-                "x": "MasterDAW incluye funciones para el flujo de trabajo de masterización. Admite efectos basados en objetos y sesiones anidadas. También ofrece herramientas para intercambiar y comparar mezclas, junto con un medidor de sonoridad."
-              },
-              {
-                "t": "video",
-                "yt": "RpUjySYmevU"
-              },
-              {
-                "t": "p",
-                "x": "Para la fase de entrega hay exportación DDP 2.00 y salida multiformato en WAV y MP3. Incluye una función MCP integrada para conectar asistentes de AI."
-              },
-              {
-                "t": "p",
-                "x": "Admite plugins VST3 (incluido ARA), CLAP y VST2, además de AU en Mac. Los entornos compatibles son Windows 10 y 11, macOS 14 o posterior en Apple silicon y Linux equivalente a Ubuntu 24.04. ASIO aún no es compatible en Windows."
-              },
-              {
-                "t": "p",
-                "x": "Cada compilación alfa funciona durante un mes. El lanzamiento completo está previsto para principios de 2027. Para más detalles, visite el sitio web oficial."
+                "x": "Nuestros experimentos demuestran que MultiCover generaliza con éxito a nuevos dominios culturales e instrumentales, y Greek2Guitar sugiere una adaptabilidad entre dominios. La evaluación cuantitativa indica que las versiones generadas conservan las características musicales esenciales de las piezas originales mientras se adaptan a las convenciones estilísticas de destino, y superan a los modelos de referencia, sobre todo en fidelidad melódica. Todos los conjuntos de datos están disponibles públicamente."
               }
             ]
           }
@@ -807,195 +939,219 @@
       }
     },
     {
-      "id": "vice-christian-chart-ai-acts",
+      "id": "music-fan-remixing-demand",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-made 아티스트,\n기독교 차트 가득 메워",
-      "body": "Alan Cox는 iTunes 워십 톱 10 중 아홉이 AI-generated다.",
-      "mini_headline": "기독교 차트 정상의 AI 가수들",
+      "headline": "팬 리믹스 열풍,\n팬들은 원할까",
+      "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
+      "mini_headline": "AI 리믹스, 팬은 원할까",
       "tool": "Music",
-      "source": "VICE",
-      "url": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
+      "source": "Hypebot",
+      "url": "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "2026년 내내 AI 생성(AI-generated) 팬 리믹스 헤드라인이 쏟아졌고, 이 기능들은 2027년 초 가까운 스트리밍 서비스에도 들어온다. 보도에 따르면 Spotify 팬 리믹스는 2027년 2월 Grammys 무렵 나올 예정이다. Premium 구독자가 월 $4-5를 더 내면 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "선발 주자 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 손본 것이라고 말한다. MIDiA 조사에서는 Q1 2026 기준 16~19세의 80%가 어떤 식으로든 오디오 변형에 관심을 보였다. 다만 이걸 AI로 하고 싶어 하는지는 다른 문제다. Gallup 조사에서 AI 전반에 희망을 느낀다는 Gen Z는 18%뿐이다."
+          },
+          {
+            "t": "p",
+            "x": "Udio는 Starstruck을 시연했고 ElevenLabs는 ElevenMusic을 내놨다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 열어 줄 수 있게 할 계획이고, KLAY는 세 메이저 음반사와 모두 계약했다."
+          },
+          {
             "t": "img",
-            "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-            "cap": "(사진: wwing/Getty Images)"
+            "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+            "cap": "팬은 Deezer의 Remix Lab에서 스타일을 고르고 개별 요소를 조정한 뒤 자기 버전을 원곡과 비교해 볼 수 있다. Image: Deezer."
           },
           {
             "t": "p",
-            "x": "음악계의 AI 불안은 사상 최고조다. Suno 같은 기업은 실제 아티스트의 음악과 목소리로 모델을 학습시켰다며 잇따라 소송을 당하고 있다. 그중에서도 현대 기독교 음악만큼 사정이 나쁜 장르는 없을지 모른다."
+            "x": "팬 리믹스에 참여할지는 비즈니스 결정이지만, 리믹스를 승인하는 건 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 뺄 수 있는지 공개적으로 밝힌 플랫폼은 아직 없다. Spotify는 요율도 배분 비율도 공개하지 않았다."
           },
           {
             "t": "p",
-            "x": "기독교 싱어송라이터 Alan Cox는 직접 조사해 보니 iTunes 워십곡 톱 10 중 아홉 곡이 인공지능으로 만든 곡이었다고 게시물에 썼다. 검색하면 이들이 실제 아티스트가 아닌 AI 페르소나로 표시되기도 한다. 팬들이 실제 아티스트 대신 AI-generated 기독교 음악을 적극적으로 사고 있다는 얘기다."
-          },
-          {
-            "t": "p",
-            "x": "그는 인공지능에게는 기도하고 예배할 진짜 영혼이 없고 신학을 제대로 전달하는 일은 더더욱 불가능하다고 주장했다. 글은 \"여러분 주변의 창작자들을 격려하라. 주님께 아름다운 노래를 쓰는 수많은 REAL 아티스트와 작가의 음악을 듣고 지지하라. 예배를 흉내 내려는 컴퓨터 프로그램의 편리함에 안주하지 말라\"고 맺었다."
-          },
-          {
-            "t": "p",
-            "x": "Elvis 유산 관리 측도 Suno가 \"Can't Help Falling In Love\"를 포함해 300곡 가까이를 훔쳤다고 주장했다. 이들은 \"다음 Elvis는 기타를 집어 들지 않을 것\"이라고 썼다."
+            "x": "팬 리믹스는 연속 재생과 정반대 행동을 요구한다. 알고리즘에 맡기지 않고 멈춰서 도구를 열고 뭔가를 만들어야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI-made acts crowd the\nChristian music charts",
-          "body": "Christian singer-songwriter Alan Cox found that nine of the top 10 worship songs on iTunes are AI-generated.",
-          "mini_headline": "AI acts top Christian charts",
+          "headline": "Fan remixing is everywhere,\nbut do fans want it",
+          "body": "Spotify, Deezer, Suno, Udio and KLAY are all building AI fan-remix features, yet it is unclear fans are asking for it.",
+          "mini_headline": "Do fans want AI remixing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Headlines about AI-generated fan remixes were hard to escape in 2026, and these new features are set to reach a streaming service near you in early 2027. Spotify’s upcoming fan-remixing feature is reportedly scheduled to launch around the February 2027 Grammys; Premium subscribers will be able to pay an extra $4-5 per month to make covers and remixes of songs by participating artists."
+              },
+              {
+                "t": "p",
+                "x": "Deezer, the first mover, points to the fact that 30% of tracks shared on TikTok are already modified by users. MIDiA found that 80% of 16 to 19-year-olds were interested in some form of audio modification in Q1 2026. Whether they want to do it with AI is a separate question: only 18% of Gen Z feel hopeful about AI in general, according to Gallup."
+              },
+              {
+                "t": "p",
+                "x": "Udio has demoed Starstruck, ElevenLabs launched ElevenMusic, Suno will let artists opt their catalogs into fan remixing, and KLAY has signed agreements with all three majors."
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "(Photo by wwing/Getty Images)"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "Inside Deezer’s Remix Lab fans can choose a style, adjust individual elements, and compare their version with the original. Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "Paranoia over the use of AI in music is at an all-time high. Companies like Suno are constantly being sued for training their models with the music and voices of real artists. Perhaps no genre has it worse than modern Christian music."
+                "x": "Opting in to fan remixing is a business decision. However, approving a remix is an artistic one. So far no platform has said publicly whether an artist can set limits, reject a specific remix, or pull a song out later, and Spotify hasn’t disclosed the rates or the split."
               },
               {
                 "t": "p",
-                "x": "In a post from Christian singer/songwriter Alan Cox, he shared that, through his findings, nine of the top 10 worship songs on iTunes are generated by artificial intelligence. When searching them up, they're even flagged as AI personas rather than real artists. It suggests that fans are actively purchasing AI-generated Christian music rather than engaging with real artists."
-              },
-              {
-                "t": "p",
-                "x": "His argument hinged on the fact that artificial intelligence doesn't have a real soul in order to pray and worship, let alone effectively communicate theology. \"Encourage the creatives in your life. Listen to and support the many REAL artists and writers who are writing beautiful songs to the Lord. Don't settle for the convenience of a computer program's attempt at imitating worship,\" he concluded."
-              },
-              {
-                "t": "p",
-                "x": "Meanwhile, the Elvis estate alleged that Suno stole nearly 300 songs, including \"Can't Help Falling In Love\". \"The next Elvis won't pick up a guitar,\" they wrote."
+                "x": "Fan remixing also asks for the opposite of continuous play: instead of letting the algorithm take over, you have to stop, open a tool, and start making something."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-made 아티스트,\n기독교 차트 가득 메워",
-          "body": "Alan Cox는 iTunes 워십 톱 10 중 아홉이 AI-generated다.",
-          "mini_headline": "기독교 차트 정상의 AI 가수들",
+          "headline": "팬 리믹스 열풍,\n팬들은 원할까",
+          "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
+          "mini_headline": "AI 리믹스, 팬은 원할까",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026년 내내 AI 생성(AI-generated) 팬 리믹스 헤드라인이 쏟아졌고, 이 기능들은 2027년 초 가까운 스트리밍 서비스에도 들어온다. 보도에 따르면 Spotify 팬 리믹스는 2027년 2월 Grammys 무렵 나올 예정이다. Premium 구독자가 월 $4-5를 더 내면 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "선발 주자 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 손본 것이라고 말한다. MIDiA 조사에서는 Q1 2026 기준 16~19세의 80%가 어떤 식으로든 오디오 변형에 관심을 보였다. 다만 이걸 AI로 하고 싶어 하는지는 다른 문제다. Gallup 조사에서 AI 전반에 희망을 느낀다는 Gen Z는 18%뿐이다."
+              },
+              {
+                "t": "p",
+                "x": "Udio는 Starstruck을 시연했고 ElevenLabs는 ElevenMusic을 내놨다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 열어 줄 수 있게 할 계획이고, KLAY는 세 메이저 음반사와 모두 계약했다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "(사진: wwing/Getty Images)"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "팬은 Deezer의 Remix Lab에서 스타일을 고르고 개별 요소를 조정한 뒤 자기 버전을 원곡과 비교해 볼 수 있다. Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "음악계의 AI 불안은 사상 최고조다. Suno 같은 기업은 실제 아티스트의 음악과 목소리로 모델을 학습시켰다며 잇따라 소송을 당하고 있다. 그중에서도 현대 기독교 음악만큼 사정이 나쁜 장르는 없을지 모른다."
+                "x": "팬 리믹스에 참여할지는 비즈니스 결정이지만, 리믹스를 승인하는 건 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 뺄 수 있는지 공개적으로 밝힌 플랫폼은 아직 없다. Spotify는 요율도 배분 비율도 공개하지 않았다."
               },
               {
                 "t": "p",
-                "x": "기독교 싱어송라이터 Alan Cox는 직접 조사해 보니 iTunes 워십곡 톱 10 중 아홉 곡이 인공지능으로 만든 곡이었다고 게시물에 썼다. 검색하면 이들이 실제 아티스트가 아닌 AI 페르소나로 표시되기도 한다. 팬들이 실제 아티스트 대신 AI-generated 기독교 음악을 적극적으로 사고 있다는 얘기다."
-              },
-              {
-                "t": "p",
-                "x": "그는 인공지능에게는 기도하고 예배할 진짜 영혼이 없고 신학을 제대로 전달하는 일은 더더욱 불가능하다고 주장했다. 글은 \"여러분 주변의 창작자들을 격려하라. 주님께 아름다운 노래를 쓰는 수많은 REAL 아티스트와 작가의 음악을 듣고 지지하라. 예배를 흉내 내려는 컴퓨터 프로그램의 편리함에 안주하지 말라\"고 맺었다."
-              },
-              {
-                "t": "p",
-                "x": "Elvis 유산 관리 측도 Suno가 \"Can't Help Falling In Love\"를 포함해 300곡 가까이를 훔쳤다고 주장했다. 이들은 \"다음 Elvis는 기타를 집어 들지 않을 것\"이라고 썼다."
+                "x": "팬 리믹스는 연속 재생과 정반대 행동을 요구한다. 알고리즘에 맡기지 않고 멈춰서 도구를 열고 뭔가를 만들어야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-madeの歌手が\nキリスト教チャートを埋める",
-          "body": "Alan CoxはiTunes礼拝曲トップ10の九曲がAI-generatedだと述べた。",
-          "mini_headline": "キリスト教チャート上位にAI歌手",
+          "headline": "ファンリミックス花盛り\nだがファンは望むか",
+          "body": "Spotify・Deezer・Suno・Udio・KLAYのAIリミックス、需要は不透明だ。",
+          "mini_headline": "ファンはAIリミックスを望むか",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年はAI生成（AI-generated）のファンリミックスをめぐる見出しを避けて通れなかったが、こうした新機能は2027年初めに身近なストリーミングサービスにも届く見通しだ。報道によれば、Spotifyのファンリミックス機能は2027年2月のGrammys前後に開始される予定で、Premium会員は月$4-5を追加で払えば、参加アーティストの楽曲をカバーやリミックスできるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "先行するDeezerは、TikTokで共有されるトラックの30%がすでにユーザーによって改変されている点を挙げる。MIDiAの調査では、Q1 2026に16〜19歳の80%が何らかの音声改変に関心を示した。それをAIでやりたいかは別問題だ。Gallupによれば、AI全般に希望を感じるGen Zは18%にとどまる。"
+              },
+              {
+                "t": "p",
+                "x": "UdioはStarstruckをデモ公開し、ElevenLabsはElevenMusicを発表した。Sunoはアーティストが自分のカタログをファンリミックスに開放できるようにする予定で、KLAYは三大メジャーすべてと契約を結んだ。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "（写真：wwing/Getty Images）"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "DeezerのRemix Labでは、ファンがスタイルを選び、個々の要素を調整し、自分のバージョンを原曲と比べられる。Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "音楽におけるAI利用への警戒心はかつてないほど高まっている。Sunoのような企業は、実在のアーティストの音楽や声でモデルを学習させたとして絶えず訴えられている。現代のキリスト教音楽ほど深刻な状況にあるジャンルはないかもしれない。"
+                "x": "ファンリミックスへの参加はビジネス上の判断だ。しかし、リミックスの承認は芸術上の判断である。アーティストが制限を設けたり、特定のリミックスを拒否したり、後から楽曲を引き上げたりできるかを公に明らかにしたプラットフォームはまだなく、Spotifyも料率や配分を開示していない。"
               },
               {
                 "t": "p",
-                "x": "キリスト教系シンガーソングライターのAlan Coxは投稿で、自身の調べではiTunesの礼拝曲トップ10のうち九曲が人工知能で生成されたものだと明かした。検索すると、それらは実在のアーティストではなくAIペルソナとして表示されることさえある。ファンが実在のアーティストではなく、AI-generatedのキリスト教音楽を積極的に購入していることがうかがえる。"
-              },
-              {
-                "t": "p",
-                "x": "彼の主張の根拠は、人工知能には祈り礼拝するための本物の魂がなく、ましてや神学を効果的に伝えることなどできないという点にある。「身近なクリエイターを励ましてほしい。主に向けて美しい歌を書いている多くのREALなアーティストや作家の曲を聴き、支えてほしい。礼拝を模倣しようとするコンピュータープログラムの手軽さで妥協しないでほしい」と彼は締めくくった。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Elvisの遺産管理団体は、Sunoが「Can't Help Falling In Love」を含む300曲近くを盗んだと主張した。「次のElvisはギターを手に取らないだろう」と同団体は記した。"
+                "x": "ファンリミックスは連続再生とは正反対のことも求める。アルゴリズムに任せるのではなく、手を止め、ツールを開き、何かを作り始めなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-made歌手\n挤满基督教音乐榜",
-          "body": "基督教歌手Alan Cox发现，iTunes敬拜榜前10名中九首是AI-generated。",
-          "mini_headline": "AI歌手登上基督教音乐榜前列",
+          "headline": "粉丝混音遍地开花，\n粉丝真的想要吗",
+          "body": "Spotify、Deezer、Suno、Udio和KLAY竞相推出AI粉丝混音，需求存疑。",
+          "mini_headline": "粉丝想要AI混音吗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年，关于AI生成（AI-generated）粉丝混音的新闻标题几乎无处不在，而这些新功能预计将在2027年初登陆你身边的流媒体服务。据报道，Spotify即将推出的粉丝混音功能计划在2027年2月Grammys前后上线；Premium订阅用户每月额外支付$4-5，即可对参与艺人的歌曲进行翻唱和混音。"
+              },
+              {
+                "t": "p",
+                "x": "先行者Deezer指出，TikTok上分享的曲目中已有30%经过用户改动。MIDiA发现，在Q1 2026，16至19岁人群中有80%对某种形式的音频改编感兴趣。他们是否想用AI来做则是另一个问题：据Gallup调查，只有18%的Gen Z对AI整体抱有希望。"
+              },
+              {
+                "t": "p",
+                "x": "Udio演示了Starstruck，ElevenLabs推出了ElevenMusic，Suno将允许艺人把自己的曲库开放给粉丝混音，KLAY则已与三大唱片公司全部签约。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "（图片：wwing/Getty Images）"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "在Deezer的Remix Lab中，粉丝可以选择风格、调整单个元素，并将自己的版本与原曲对比。Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "围绕音乐中使用AI的焦虑已达到历史最高点。Suno等公司因使用真实艺人的音乐和声音训练模型而不断遭到起诉。或许没有哪个音乐类型比当代基督教音乐的处境更糟。"
+                "x": "选择加入粉丝混音是商业决定，而批准一首混音则是艺术决定。目前还没有平台公开说明艺人能否设定限制、拒绝某个混音或日后撤回歌曲，Spotify也未披露费率和分成比例。"
               },
               {
                 "t": "p",
-                "x": "基督教创作歌手Alan Cox在一篇帖子中表示，据他调查，iTunes敬拜歌曲前10名中有九首由人工智能生成。搜索这些歌曲时，它们甚至被标注为AI虚拟形象，而非真实艺人。这表明歌迷正在主动购买AI-generated基督教音乐，而不是支持真实艺人。"
-              },
-              {
-                "t": "p",
-                "x": "他的论点在于，人工智能没有可以祷告和敬拜的真正灵魂，更谈不上有效传达神学。他最后说：“鼓励你身边的创作者。去聆听并支持众多为主创作美好歌曲的REAL艺人和词曲作者。不要满足于电脑程序模仿敬拜的便利。”"
-              },
-              {
-                "t": "p",
-                "x": "与此同时，Elvis遗产管理方指控Suno窃取了近300首歌曲，其中包括《Can't Help Falling In Love》。他们写道：“下一个Elvis不会拿起吉他。”"
+                "x": "粉丝混音还要求与连续播放截然相反的行为：不是让算法接管，而是要停下来、打开工具、动手创作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Artistas AI-made llenan las\nlistas de música cristiana",
-          "body": "Alan Cox, cantautor cristiano, halló que nueve del top 10 de adoración en iTunes son AI-generated.",
-          "mini_headline": "Artistas de AI encabezan listas cristianas",
+          "headline": "Remezclas de fans por doquier,\npero ¿las quieren los fans?",
+          "body": "Spotify, Deezer, Suno, Udio y KLAY desarrollan remezclas de fans con AI, pero no está claro que los fans las pidan.",
+          "mini_headline": "¿Quieren los fans remezclas con AI?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Los titulares sobre remezclas de fans generadas con AI (AI-generated) fueron difíciles de evitar en 2026, y estas nuevas funciones llegarán a un servicio de streaming cercano a principios de 2027. Según informes, la función de remezclas de fans de Spotify se lanzará en torno a los Grammys de febrero de 2027; los suscriptores Premium podrán pagar $4-5 extra al mes para hacer versiones y remezclas de canciones de los artistas participantes."
+              },
+              {
+                "t": "p",
+                "x": "Deezer, pionera en este terreno, señala que el 30% de las pistas compartidas en TikTok ya están modificadas por los usuarios. MIDiA halló que el 80% de los jóvenes de 16 a 19 años estaba interesado en alguna forma de modificación de audio en el Q1 2026. Otra cuestión es si quieren hacerlo con AI: según Gallup, solo el 18% de la Gen Z se siente esperanzado ante la AI en general."
+              },
+              {
+                "t": "p",
+                "x": "Udio ha mostrado Starstruck, ElevenLabs lanzó ElevenMusic, Suno permitirá a los artistas incluir sus catálogos en la remezcla de fans y KLAY ha firmado acuerdos con las tres grandes discográficas."
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "(Foto: wwing/Getty Images)"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "En Remix Lab de Deezer, los fans pueden elegir un estilo, ajustar elementos individuales y comparar su versión con la original. Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "La paranoia por el uso de la AI en la música está en su punto más alto. Empresas como Suno reciben demandas constantemente por entrenar sus modelos con la música y las voces de artistas reales. Quizá ningún género lo tenga peor que la música cristiana moderna."
+                "x": "Sumarse a la remezcla de fans es una decisión de negocio. Aprobar una remezcla, en cambio, es una decisión artística. Hasta ahora ninguna plataforma ha dicho públicamente si un artista puede fijar límites, rechazar una remezcla concreta o retirar una canción más adelante, y Spotify no ha revelado las tarifas ni el reparto."
               },
               {
                 "t": "p",
-                "x": "En una publicación, el cantautor cristiano Alan Cox contó que, según sus averiguaciones, nueve de las 10 principales canciones de adoración en iTunes están generadas por inteligencia artificial. Al buscarlas, incluso aparecen señaladas como personajes de AI y no como artistas reales. Esto sugiere que los fans compran activamente música cristiana AI-generated en lugar de apoyar a artistas reales."
-              },
-              {
-                "t": "p",
-                "x": "Su argumento se basaba en que la inteligencia artificial no tiene un alma real para orar y adorar, y mucho menos para comunicar la teología con eficacia. \"Animen a los creativos de su vida. Escuchen y apoyen a los muchos artistas y compositores de verdad, REAL, que escriben canciones hermosas al Señor. No se conformen con la comodidad del intento de un programa informático de imitar la adoración\", concluyó."
-              },
-              {
-                "t": "p",
-                "x": "Mientras tanto, los herederos de Elvis acusaron a Suno de robar cerca de 300 canciones, entre ellas \"Can't Help Falling In Love\". \"El próximo Elvis no tomará una guitarra\", escribieron."
+                "x": "La remezcla de fans también pide lo contrario de la reproducción continua: en vez de dejar que el algoritmo tome el control, hay que parar, abrir una herramienta y empezar a crear algo."
               }
             ]
           }
@@ -1003,125 +1159,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI-made 아티스트,\n기독교 차트 가득 메워",
-          "body": "Alan Cox는 iTunes 워십 톱 10 중 아홉이 AI-generated다.",
-          "mini_headline": "기독교 차트 정상의 AI 가수들",
+          "headline": "팬 리믹스 열풍,\n팬들은 원할까",
+          "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
+          "mini_headline": "AI 리믹스, 팬은 원할까",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026년에는 AI 생성(AI-generated) 팬 리믹스에 관한 헤드라인을 피하기 어려웠고, 이 새 기능들은 2027년 초 가까운 스트리밍 서비스에 찾아올 예정이다. 보도에 따르면 Spotify의 팬 리믹스 기능은 2027년 2월 Grammys 무렵 출시될 예정이며, Premium 구독자는 월 $4-5를 추가로 내고 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "선발 주자인 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 변형한 것이라고 짚는다. MIDiA 조사에서는 Q1 2026에 16~19세의 80%가 어떤 형태로든 오디오 변형에 관심을 보였다. 이를 AI로 하고 싶어 하는지는 별개 문제다. Gallup에 따르면 AI 전반에 희망을 느끼는 Gen Z는 18%에 그친다."
+              },
+              {
+                "t": "p",
+                "x": "Udio는 Starstruck을 시연했고, ElevenLabs는 ElevenMusic을 출시했다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 허용할 수 있게 할 예정이고, KLAY는 세 메이저 음반사 모두와 계약을 맺었다."
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "(사진: wwing/Getty Images)"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "Deezer의 Remix Lab에서 팬들은 스타일을 고르고 개별 요소를 조정한 뒤 자신의 버전을 원곡과 비교할 수 있다. Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "음악에서 AI 사용을 둘러싼 불안은 사상 최고조에 이르렀다. Suno 같은 기업은 실제 아티스트의 음악과 목소리로 모델을 학습시켰다는 이유로 끊임없이 소송을 당하고 있다. 현대 기독교 음악만큼 사정이 나쁜 장르는 없을지도 모른다."
+                "x": "팬 리믹스 참여는 비즈니스 결정이다. 그러나 리믹스 승인은 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 빼낼 수 있는지 공개적으로 밝힌 플랫폼은 아직 없고, Spotify는 요율도 배분 비율도 공개하지 않았다."
               },
               {
                 "t": "p",
-                "x": "기독교 싱어송라이터 Alan Cox는 게시물에서 자신이 조사한 결과 iTunes 워십곡 톱 10 중 아홉 곡이 인공지능으로 만들어졌다고 전했다. 검색해 보면 이들은 실제 아티스트가 아닌 AI 페르소나로 표시되기까지 한다. 이는 팬들이 실제 아티스트 대신 AI-generated 기독교 음악을 적극적으로 사고 있음을 시사한다."
-              },
-              {
-                "t": "p",
-                "x": "그의 주장은 인공지능에게는 기도하고 예배할 진짜 영혼이 없으며, 신학을 제대로 전달하는 일은 더더욱 불가능하다는 점에 근거한다. 그는 \"여러분 주변의 창작자들을 격려하라. 주님께 아름다운 노래를 쓰는 수많은 REAL 아티스트와 작가의 음악을 듣고 지지하라. 예배를 흉내 내려는 컴퓨터 프로그램의 편리함에 안주하지 말라\"고 맺었다."
-              },
-              {
-                "t": "p",
-                "x": "한편 Elvis 유산 관리 측은 Suno가 \"Can't Help Falling In Love\"를 포함해 300곡 가까이를 훔쳤다고 주장했다. 이들은 \"다음 Elvis는 기타를 집어 들지 않을 것\"이라고 썼다."
+                "x": "팬 리믹스는 연속 재생과 정반대의 행동도 요구한다. 알고리즘에 맡기는 대신 멈추고, 도구를 열고, 무언가를 만들기 시작해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-madeの歌手が\nキリスト教チャートを埋める",
-          "body": "Alan CoxはiTunes礼拝曲トップ10の九曲がAI-generatedだと述べた。",
-          "mini_headline": "キリスト教チャート上位にAI歌手",
+          "headline": "ファンリミックス花盛り\nだがファンは望むか",
+          "body": "Spotify・Deezer・Suno・Udio・KLAYのAIリミックス、需要は不透明だ。",
+          "mini_headline": "ファンはAIリミックスを望むか",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年はAI生成（AI-generated）のファンリミックスをめぐる見出しを避けて通れなかったが、こうした新機能は2027年初めに身近なストリーミングサービスにも届く見通しだ。報道によれば、Spotifyのファンリミックス機能は2027年2月のGrammys前後に開始される予定で、Premium会員は月$4-5を追加で払えば、参加アーティストの楽曲をカバーやリミックスできるようになる。"
+              },
+              {
+                "t": "p",
+                "x": "先行するDeezerは、TikTokで共有されるトラックの30%がすでにユーザーによって改変されている点を挙げる。MIDiAの調査では、Q1 2026に16〜19歳の80%が何らかの音声改変に関心を示した。それをAIでやりたいかは別問題だ。Gallupによれば、AI全般に希望を感じるGen Zは18%にとどまる。"
+              },
+              {
+                "t": "p",
+                "x": "UdioはStarstruckをデモ公開し、ElevenLabsはElevenMusicを発表した。Sunoはアーティストが自分のカタログをファンリミックスに開放できるようにする予定で、KLAYは三大メジャーすべてと契約を結んだ。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "（写真：wwing/Getty Images）"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "DeezerのRemix Labでは、ファンがスタイルを選び、個々の要素を調整し、自分のバージョンを原曲と比べられる。Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "音楽におけるAI利用への警戒心はかつてないほど高まっている。Sunoのような企業は、実在のアーティストの音楽や声でモデルを学習させたとして絶えず訴えられている。現代のキリスト教音楽ほど深刻な状況にあるジャンルはないかもしれない。"
+                "x": "ファンリミックスへの参加はビジネス上の判断だ。しかし、リミックスの承認は芸術上の判断である。アーティストが制限を設けたり、特定のリミックスを拒否したり、後から楽曲を引き上げたりできるかを公に明らかにしたプラットフォームはまだなく、Spotifyも料率や配分を開示していない。"
               },
               {
                 "t": "p",
-                "x": "キリスト教系シンガーソングライターのAlan Coxは投稿で、自身の調べではiTunesの礼拝曲トップ10のうち九曲が人工知能で生成されたものだと明かした。検索すると、それらは実在のアーティストではなくAIペルソナとして表示されることさえある。ファンが実在のアーティストではなく、AI-generatedのキリスト教音楽を積極的に購入していることがうかがえる。"
-              },
-              {
-                "t": "p",
-                "x": "彼の主張の根拠は、人工知能には祈り礼拝するための本物の魂がなく、ましてや神学を効果的に伝えることなどできないという点にある。「身近なクリエイターを励ましてほしい。主に向けて美しい歌を書いている多くのREALなアーティストや作家の曲を聴き、支えてほしい。礼拝を模倣しようとするコンピュータープログラムの手軽さで妥協しないでほしい」と彼は締めくくった。"
-              },
-              {
-                "t": "p",
-                "x": "一方、Elvisの遺産管理団体は、Sunoが「Can't Help Falling In Love」を含む300曲近くを盗んだと主張した。「次のElvisはギターを手に取らないだろう」と同団体は記した。"
+                "x": "ファンリミックスは連続再生とは正反対のことも求める。アルゴリズムに任せるのではなく、手を止め、ツールを開き、何かを作り始めなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-made歌手\n挤满基督教音乐榜",
-          "body": "基督教歌手Alan Cox发现，iTunes敬拜榜前10名中九首是AI-generated。",
-          "mini_headline": "AI歌手登上基督教音乐榜前列",
+          "headline": "粉丝混音遍地开花，\n粉丝真的想要吗",
+          "body": "Spotify、Deezer、Suno、Udio和KLAY竞相推出AI粉丝混音，需求存疑。",
+          "mini_headline": "粉丝想要AI混音吗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "2026年，关于AI生成（AI-generated）粉丝混音的新闻标题几乎无处不在，而这些新功能预计将在2027年初登陆你身边的流媒体服务。据报道，Spotify即将推出的粉丝混音功能计划在2027年2月Grammys前后上线；Premium订阅用户每月额外支付$4-5，即可对参与艺人的歌曲进行翻唱和混音。"
+              },
+              {
+                "t": "p",
+                "x": "先行者Deezer指出，TikTok上分享的曲目中已有30%经过用户改动。MIDiA发现，在Q1 2026，16至19岁人群中有80%对某种形式的音频改编感兴趣。他们是否想用AI来做则是另一个问题：据Gallup调查，只有18%的Gen Z对AI整体抱有希望。"
+              },
+              {
+                "t": "p",
+                "x": "Udio演示了Starstruck，ElevenLabs推出了ElevenMusic，Suno将允许艺人把自己的曲库开放给粉丝混音，KLAY则已与三大唱片公司全部签约。"
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "（图片：wwing/Getty Images）"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "在Deezer的Remix Lab中，粉丝可以选择风格、调整单个元素，并将自己的版本与原曲对比。Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "围绕音乐中使用AI的焦虑已达到历史最高点。Suno等公司因使用真实艺人的音乐和声音训练模型而不断遭到起诉。或许没有哪个音乐类型比当代基督教音乐的处境更糟。"
+                "x": "选择加入粉丝混音是商业决定，而批准一首混音则是艺术决定。目前还没有平台公开说明艺人能否设定限制、拒绝某个混音或日后撤回歌曲，Spotify也未披露费率和分成比例。"
               },
               {
                 "t": "p",
-                "x": "基督教创作歌手Alan Cox在一篇帖子中表示，据他调查，iTunes敬拜歌曲前10名中有九首由人工智能生成。搜索这些歌曲时，它们甚至被标注为AI虚拟形象，而非真实艺人。这表明歌迷正在主动购买AI-generated基督教音乐，而不是支持真实艺人。"
-              },
-              {
-                "t": "p",
-                "x": "他的论点在于，人工智能没有可以祷告和敬拜的真正灵魂，更谈不上有效传达神学。他最后说：“鼓励你身边的创作者。去聆听并支持众多为主创作美好歌曲的REAL艺人和词曲作者。不要满足于电脑程序模仿敬拜的便利。”"
-              },
-              {
-                "t": "p",
-                "x": "与此同时，Elvis遗产管理方指控Suno窃取了近300首歌曲，其中包括《Can't Help Falling In Love》。他们写道：“下一个Elvis不会拿起吉他。”"
+                "x": "粉丝混音还要求与连续播放截然相反的行为：不是让算法接管，而是要停下来、打开工具、动手创作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Artistas AI-made llenan las\nlistas de música cristiana",
-          "body": "Alan Cox, cantautor cristiano, halló que nueve del top 10 de adoración en iTunes son AI-generated.",
-          "mini_headline": "Artistas de AI encabezan listas cristianas",
+          "headline": "Remezclas de fans por doquier,\npero ¿las quieren los fans?",
+          "body": "Spotify, Deezer, Suno, Udio y KLAY desarrollan remezclas de fans con AI, pero no está claro que los fans las pidan.",
+          "mini_headline": "¿Quieren los fans remezclas con AI?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Los titulares sobre remezclas de fans generadas con AI (AI-generated) fueron difíciles de evitar en 2026, y estas nuevas funciones llegarán a un servicio de streaming cercano a principios de 2027. Según informes, la función de remezclas de fans de Spotify se lanzará en torno a los Grammys de febrero de 2027; los suscriptores Premium podrán pagar $4-5 extra al mes para hacer versiones y remezclas de canciones de los artistas participantes."
+              },
+              {
+                "t": "p",
+                "x": "Deezer, pionera en este terreno, señala que el 30% de las pistas compartidas en TikTok ya están modificadas por los usuarios. MIDiA halló que el 80% de los jóvenes de 16 a 19 años estaba interesado en alguna forma de modificación de audio en el Q1 2026. Otra cuestión es si quieren hacerlo con AI: según Gallup, solo el 18% de la Gen Z se siente esperanzado ante la AI en general."
+              },
+              {
+                "t": "p",
+                "x": "Udio ha mostrado Starstruck, ElevenLabs lanzó ElevenMusic, Suno permitirá a los artistas incluir sus catálogos en la remezcla de fans y KLAY ha firmado acuerdos con las tres grandes discográficas."
+              },
+              {
                 "t": "img",
-                "src": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-                "cap": "(Foto: wwing/Getty Images)"
+                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+                "cap": "En Remix Lab de Deezer, los fans pueden elegir un estilo, ajustar elementos individuales y comparar su versión con la original. Image: Deezer."
               },
               {
                 "t": "p",
-                "x": "La paranoia por el uso de la AI en la música está en su punto más alto. Empresas como Suno reciben demandas constantemente por entrenar sus modelos con la música y las voces de artistas reales. Quizá ningún género lo tenga peor que la música cristiana moderna."
+                "x": "Sumarse a la remezcla de fans es una decisión de negocio. Aprobar una remezcla, en cambio, es una decisión artística. Hasta ahora ninguna plataforma ha dicho públicamente si un artista puede fijar límites, rechazar una remezcla concreta o retirar una canción más adelante, y Spotify no ha revelado las tarifas ni el reparto."
               },
               {
                 "t": "p",
-                "x": "En una publicación, el cantautor cristiano Alan Cox contó que, según sus averiguaciones, nueve de las 10 principales canciones de adoración en iTunes están generadas por inteligencia artificial. Al buscarlas, incluso aparecen señaladas como personajes de AI y no como artistas reales. Esto sugiere que los fans compran activamente música cristiana AI-generated en lugar de apoyar a artistas reales."
-              },
-              {
-                "t": "p",
-                "x": "Su argumento se basaba en que la inteligencia artificial no tiene un alma real para orar y adorar, y mucho menos para comunicar la teología con eficacia. \"Animen a los creativos de su vida. Escuchen y apoyen a los muchos artistas y compositores de verdad, REAL, que escriben canciones hermosas al Señor. No se conformen con la comodidad del intento de un programa informático de imitar la adoración\", concluyó."
-              },
-              {
-                "t": "p",
-                "x": "Mientras tanto, los herederos de Elvis acusaron a Suno de robar cerca de 300 canciones, entre ellas \"Can't Help Falling In Love\". \"El próximo Elvis no tomará una guitarra\", escribieron."
+                "x": "La remezcla de fans también pide lo contrario de la reproducción continua: en vez de dejar que el algoritmo tome el control, hay que parar, abrir una herramienta y empezar a crear algo."
               }
             ]
           }
@@ -1129,501 +1301,141 @@
       }
     },
     {
-      "id": "bbc-chart-touched-ai-song",
+      "id": "music-oneclass-fake-detection",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "BBC 외면한 iTunes\n1위 AI-made 곡",
-      "body": "BBC 차트 쇼가 UK iTunes 1위 AI 풍자곡을 방송하지 않는다.",
-      "mini_headline": "BBC, 차트 오른 AI 곡 방송 제외",
+      "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
+      "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
+      "mini_headline": "가짜로 찾는 AI 음악",
       "tool": "Music",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-          },
-          {
-            "t": "p",
-            "x": "BBC 공식 음악 차트 쇼가 수신료를 상업 스트리밍 서비스까지 넓히려는 계획, 이른바 \"Netflix tax\"를 비꼰 AI-generated 곡을 틀지 않기로 했다. BBC Radio 1의 The Official Chart 쇼는 top 40 플레이리스트에서 \"Touched by the BBC\"를 빼고 내보낸다."
-          },
-          {
-            "t": "p",
-            "x": "바이럴이 된 이 곡은 딥페이크 AI 영상으로 정치를 풍자하는 온라인 크리에이터 The Crewkerne Gazette의 작품이다. 실제 인물은 Joshua Bonehill-Paine이다. 온라인에 반유대주의 게시물을 올려 수감된 적이 있는 전 neo-Nazi(신나치) 활동가로, 이후 자신의 행동을 \"혐오스러운(abhorrent)\" 일이었다며 부인했다."
-          },
-          {
-            "t": "p",
-            "x": "\"Touched by the BBC\"는 온라인 조회수 수백만 회를 기록하며 UK iTunes 차트 정상에 올랐다. 공식 차트에서는 20위 진입이 예상된다. BBC는 곡의 AI-generated 영상에도 난색을 표했다. 영상에서는 전 BBC 진행자 Russell Brand와 Huw Edwards 등 성범죄자들이 노래를 부른다."
-          },
-          {
-            "t": "p",
-            "x": "BBC 대변인은 \"이 AI-generated 곡은 분노와 불쾌감을 일으키려고 기획된 저속한 캠페인의 일부로, 학대 피해자나 어린 청중에게 미칠 영향은 전혀 고려하지 않았다\"고 말했다. Bonehill-Paine은 \"'Touched by the BBC'의 운명은 사람들이 결정할 것\"이라고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "BBC chart show won't play\nan AI-made iTunes No. 1",
-          "body": "The BBC's Official Chart show won't air 'Touched by the BBC', an AI-generated satire that topped the UK iTunes chart.",
-          "mini_headline": "BBC skips a charting AI song",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "The BBC's official music chart show will not play an AI-generated song lampooning plans to extend the licence fee to commercial streaming services, dubbed the \"Netflix tax.\" BBC Radio 1's The Official Chart show will omit \"Touched by the BBC\" from its top 40 playlist."
-              },
-              {
-                "t": "p",
-                "x": "The viral song was produced by The Crewkerne Gazette, an online creator who uses deepfake AI videos to satirize politics. Its real identity is Joshua Bonehill-Paine, a former neo-Nazi activist who was jailed for posting antisemitic material online; he has since disavowed his actions as \"abhorrent\"."
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\" has generated millions of views online and has topped the UK iTunes chart. It is expected to reach number 20 in the official charts. The corporation also balked at the track's AI-generated video, in which the song is performed by sex offenders, including former BBC presenters Russell Brand and Huw Edwards."
-              },
-              {
-                "t": "p",
-                "x": "A BBC spokesperson said: \"This AI-generated track is part of a tasteless campaign designed to outrage and offend, with no thought given to the impact it could have on victims of abuse or young audiences.\" Bonehill-Paine said: \"The fate of 'Touched by the BBC' will be decided by the people.\""
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "BBC 외면한 iTunes\n1위 AI-made 곡",
-          "body": "BBC 차트 쇼가 UK iTunes 1위 AI 풍자곡을 방송하지 않는다.",
-          "mini_headline": "BBC, 차트 오른 AI 곡 방송 제외",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBC 공식 음악 차트 쇼가 수신료를 상업 스트리밍 서비스까지 넓히려는 계획, 이른바 \"Netflix tax\"를 비꼰 AI-generated 곡을 틀지 않기로 했다. BBC Radio 1의 The Official Chart 쇼는 top 40 플레이리스트에서 \"Touched by the BBC\"를 빼고 내보낸다."
-              },
-              {
-                "t": "p",
-                "x": "바이럴이 된 이 곡은 딥페이크 AI 영상으로 정치를 풍자하는 온라인 크리에이터 The Crewkerne Gazette의 작품이다. 실제 인물은 Joshua Bonehill-Paine이다. 온라인에 반유대주의 게시물을 올려 수감된 적이 있는 전 neo-Nazi(신나치) 활동가로, 이후 자신의 행동을 \"혐오스러운(abhorrent)\" 일이었다며 부인했다."
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\"는 온라인 조회수 수백만 회를 기록하며 UK iTunes 차트 정상에 올랐다. 공식 차트에서는 20위 진입이 예상된다. BBC는 곡의 AI-generated 영상에도 난색을 표했다. 영상에서는 전 BBC 진행자 Russell Brand와 Huw Edwards 등 성범죄자들이 노래를 부른다."
-              },
-              {
-                "t": "p",
-                "x": "BBC 대변인은 \"이 AI-generated 곡은 분노와 불쾌감을 일으키려고 기획된 저속한 캠페인의 일부로, 학대 피해자나 어린 청중에게 미칠 영향은 전혀 고려하지 않았다\"고 말했다. Bonehill-Paine은 \"'Touched by the BBC'의 운명은 사람들이 결정할 것\"이라고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "BBC番組がiTunes\n1位のAI-made曲を拒否",
-          "body": "BBCのチャート番組は、UK iTunesで1位のAI風刺曲を放送しない。",
-          "mini_headline": "BBC、チャート入りのAI曲を見送り",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBCの公式音楽チャート番組は、受信料を商用ストリーミングサービスに広げる計画、いわゆる「Netflix tax」を風刺したAI-generatedの楽曲を流さない。BBC Radio 1のThe Official Chart番組は、top 40のプレイリストから「Touched by the BBC」を外す。"
-              },
-              {
-                "t": "p",
-                "x": "このバイラル曲を制作したのは、ディープフェイクのAI動画で政治を風刺するオンラインクリエイターThe Crewkerne Gazetteだ。その正体はJoshua Bonehill-Paineで、反ユダヤ主義的な投稿をネットに載せて投獄された元neo-Nazi(ネオナチ)活動家である。彼はその後、自らの行為を「abhorrent(忌まわしい)」として否定している。"
-              },
-              {
-                "t": "p",
-                "x": "「Touched by the BBC」はオンラインで数百万回再生され、UK iTunesチャートで首位を獲得した。公式チャートでは20位に入る見込みだ。BBCは楽曲のAI-generated動画にも難色を示した。動画では、元BBC司会者のRussell BrandやHuw Edwardsを含む性犯罪者たちが歌っている。"
-              },
-              {
-                "t": "p",
-                "x": "BBCの広報担当者は「このAI-generatedの楽曲は、怒りと不快感をあおるために仕組まれた悪趣味なキャンペーンの一部であり、虐待の被害者や若い視聴者への影響はまったく考慮されていない」と述べた。Bonehill-Paineは「『Touched by the BBC』の運命は人々が決める」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BBC排行榜拒播iTunes\n第1名AI-made歌曲",
-          "body": "BBC官方排行榜节目不会播放登上UK iTunes榜首的AI讽刺歌曲。",
-          "mini_headline": "BBC拒播上榜AI歌曲",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBC官方音乐排行榜节目将不会播放一首AI-generated歌曲。这首歌讽刺了将电视许可费扩展至商业流媒体服务的计划，即所谓的\"Netflix tax\"。BBC Radio 1的The Official Chart节目将把\"Touched by the BBC\"从其top 40播放列表中略去。"
-              },
-              {
-                "t": "p",
-                "x": "这首走红的歌曲由The Crewkerne Gazette制作，这是一位利用深度伪造AI视频讽刺政治的网络创作者。其真实身份是Joshua Bonehill-Paine，一名前neo-Nazi（新纳粹）活动人士，曾因在网上发布反犹内容而入狱；他此后已否定自己的行为，称其\"abhorrent\"（令人憎恶）。"
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\"在网上获得数百万次观看，并登上UK iTunes排行榜榜首，预计将在官方排行榜上排到第20名。BBC还对这首歌的AI-generated视频表示不满：视频中演唱者是一群性犯罪者，其中包括前BBC主持人Russell Brand和Huw Edwards。"
-              },
-              {
-                "t": "p",
-                "x": "BBC发言人表示：\"这首AI-generated歌曲是一场低俗宣传的一部分，意在激怒和冒犯他人，丝毫没有考虑它可能对虐待受害者或年轻受众造成的影响。\"Bonehill-Paine表示：\"'Touched by the BBC'的命运将由人们决定。\""
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La BBC no emitirá un No. 1\nde iTunes AI-made (hecho con IA)",
-          "body": "El programa Official Chart de la BBC no emitirá 'Touched by the BBC', sátira hecha con IA que lideró iTunes en UK.",
-          "mini_headline": "La BBC omite una canción de IA en listas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "El programa oficial de listas musicales de la BBC no emitirá una canción AI-generated que ridiculiza los planes de extender el canon de licencia a los servicios comerciales de streaming, el llamado \"Netflix tax\". The Official Chart de BBC Radio 1 omitirá \"Touched by the BBC\" de su lista del top 40."
-              },
-              {
-                "t": "p",
-                "x": "La canción viral la produjo The Crewkerne Gazette, un creador en línea que usa videos deepfake de IA para satirizar la política. Su identidad real es Joshua Bonehill-Paine, un exactivista neo-Nazi (neonazi) que fue encarcelado por publicar material antisemita en internet; desde entonces ha repudiado sus actos como \"abhorrent\" (aborrecibles)."
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\" ha acumulado millones de visualizaciones en internet y encabezó la lista de iTunes de UK. Se espera que alcance el número 20 en las listas oficiales. La corporación también rechazó el video AI-generated del tema, en el que la canción la interpretan delincuentes sexuales, entre ellos los expresentadores de la BBC Russell Brand y Huw Edwards."
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de la BBC dijo: \"Este tema AI-generated forma parte de una campaña de mal gusto diseñada para indignar y ofender, sin pensar en el impacto que podría tener en las víctimas de abusos o en el público joven\". Bonehill-Paine dijo: \"El destino de 'Touched by the BBC' lo decidirá la gente\"."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "BBC 외면한 iTunes\n1위 AI-made 곡",
-          "body": "BBC 차트 쇼가 UK iTunes 1위 AI 풍자곡을 방송하지 않는다.",
-          "mini_headline": "BBC, 차트 오른 AI 곡 방송 제외",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBC의 공식 음악 차트 쇼가 수신료를 상업 스트리밍 서비스로 확대하려는 계획, 이른바 \"Netflix tax\"를 풍자한 AI-generated 곡을 틀지 않기로 했다. BBC Radio 1의 The Official Chart 쇼는 top 40 플레이리스트에서 \"Touched by the BBC\"를 빼고 방송한다."
-              },
-              {
-                "t": "p",
-                "x": "이 바이럴 곡은 딥페이크 AI 영상으로 정치를 풍자하는 온라인 크리에이터 The Crewkerne Gazette가 만들었다. 그 실제 인물은 Joshua Bonehill-Paine으로, 온라인에 반유대주의 게시물을 올려 수감된 전력이 있는 전 neo-Nazi(신나치) 활동가다. 그는 이후 자신의 행동을 \"혐오스러운(abhorrent)\" 일이었다며 부인했다."
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\"는 온라인에서 수백만 조회수를 기록했고 UK iTunes 차트 정상에 올랐다. 공식 차트에서는 20위에 오를 것으로 예상된다. BBC는 이 곡의 AI-generated 영상에도 난색을 보였다. 영상에서는 전 BBC 진행자 Russell Brand와 Huw Edwards를 포함한 성범죄자들이 노래를 부른다."
-              },
-              {
-                "t": "p",
-                "x": "BBC 대변인은 \"이 AI-generated 곡은 분노와 불쾌감을 일으키려고 기획된 저속한 캠페인의 일부로, 학대 피해자나 어린 청중에게 미칠 영향은 전혀 고려하지 않았다\"고 말했다. Bonehill-Paine은 \"'Touched by the BBC'의 운명은 사람들이 결정할 것\"이라고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "BBC番組がiTunes\n1位のAI-made曲を拒否",
-          "body": "BBCのチャート番組は、UK iTunesで1位のAI風刺曲を放送しない。",
-          "mini_headline": "BBC、チャート入りのAI曲を見送り",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBCの公式音楽チャート番組は、受信料を商用ストリーミングサービスに広げる計画、いわゆる「Netflix tax」を風刺したAI-generatedの楽曲を流さない。BBC Radio 1のThe Official Chart番組は、top 40のプレイリストから「Touched by the BBC」を外す。"
-              },
-              {
-                "t": "p",
-                "x": "このバイラル曲を制作したのは、ディープフェイクのAI動画で政治を風刺するオンラインクリエイターThe Crewkerne Gazetteだ。その正体はJoshua Bonehill-Paineで、反ユダヤ主義的な投稿をネットに載せて投獄された元neo-Nazi(ネオナチ)活動家である。彼はその後、自らの行為を「abhorrent(忌まわしい)」として否定している。"
-              },
-              {
-                "t": "p",
-                "x": "「Touched by the BBC」はオンラインで数百万回再生され、UK iTunesチャートで首位を獲得した。公式チャートでは20位に入る見込みだ。BBCは楽曲のAI-generated動画にも難色を示した。動画では、元BBC司会者のRussell BrandやHuw Edwardsを含む性犯罪者たちが歌っている。"
-              },
-              {
-                "t": "p",
-                "x": "BBCの広報担当者は「このAI-generatedの楽曲は、怒りと不快感をあおるために仕組まれた悪趣味なキャンペーンの一部であり、虐待の被害者や若い視聴者への影響はまったく考慮されていない」と述べた。Bonehill-Paineは「『Touched by the BBC』の運命は人々が決める」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "BBC排行榜拒播iTunes\n第1名AI-made歌曲",
-          "body": "BBC官方排行榜节目不会播放登上UK iTunes榜首的AI讽刺歌曲。",
-          "mini_headline": "BBC拒播上榜AI歌曲",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "BBC官方音乐排行榜节目将不会播放一首AI-generated歌曲。这首歌讽刺了将电视许可费扩展至商业流媒体服务的计划，即所谓的\"Netflix tax\"。BBC Radio 1的The Official Chart节目将把\"Touched by the BBC\"从其top 40播放列表中略去。"
-              },
-              {
-                "t": "p",
-                "x": "这首走红的歌曲由The Crewkerne Gazette制作，这是一位利用深度伪造AI视频讽刺政治的网络创作者。其真实身份是Joshua Bonehill-Paine，一名前neo-Nazi（新纳粹）活动人士，曾因在网上发布反犹内容而入狱；他此后已否定自己的行为，称其\"abhorrent\"（令人憎恶）。"
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\"在网上获得数百万次观看，并登上UK iTunes排行榜榜首，预计将在官方排行榜上排到第20名。BBC还对这首歌的AI-generated视频表示不满：视频中演唱者是一群性犯罪者，其中包括前BBC主持人Russell Brand和Huw Edwards。"
-              },
-              {
-                "t": "p",
-                "x": "BBC发言人表示：\"这首AI-generated歌曲是一场低俗宣传的一部分，意在激怒和冒犯他人，丝毫没有考虑它可能对虐待受害者或年轻受众造成的影响。\"Bonehill-Paine表示：\"'Touched by the BBC'的命运将由人们决定。\""
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La BBC no emitirá un No. 1\nde iTunes AI-made (hecho con IA)",
-          "body": "El programa Official Chart de la BBC no emitirá 'Touched by the BBC', sátira hecha con IA que lideró iTunes en UK.",
-          "mini_headline": "La BBC omite una canción de IA en listas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "El programa oficial de listas musicales de la BBC no emitirá una canción AI-generated que ridiculiza los planes de extender el canon de licencia a los servicios comerciales de streaming, el llamado \"Netflix tax\". The Official Chart de BBC Radio 1 omitirá \"Touched by the BBC\" de su lista del top 40."
-              },
-              {
-                "t": "p",
-                "x": "La canción viral la produjo The Crewkerne Gazette, un creador en línea que usa videos deepfake de IA para satirizar la política. Su identidad real es Joshua Bonehill-Paine, un exactivista neo-Nazi (neonazi) que fue encarcelado por publicar material antisemita en internet; desde entonces ha repudiado sus actos como \"abhorrent\" (aborrecibles)."
-              },
-              {
-                "t": "p",
-                "x": "\"Touched by the BBC\" ha acumulado millones de visualizaciones en internet y encabezó la lista de iTunes de UK. Se espera que alcance el número 20 en las listas oficiales. La corporación también rechazó el video AI-generated del tema, en el que la canción la interpretan delincuentes sexuales, entre ellos los expresentadores de la BBC Russell Brand y Huw Edwards."
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de la BBC dijo: \"Este tema AI-generated forma parte de una campaña de mal gusto diseñada para indignar y ofender, sin pensar en el impacto que podría tener en las víctimas de abusos o en el público joven\". Bonehill-Paine dijo: \"El destino de 'Touched by the BBC' lo decidirá la gente\"."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "dr-melodi-grand-prix-ai-rule",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "덴마크 노래 경연,\n일부 AI-made 허용",
-      "body": "DR이 일부 AI-made 곡에도 경연 문을 열자 덴마크 음악 단체들이 반발했다.",
-      "mini_headline": "덴마크 경연, AI 곡 허용",
-      "tool": "Music",
-      "source": "Eurovoix",
-      "url": "https://eurovoix.com/2026/12/11/denmark-dr-criticised-over-ai-dansk-melodi-grand-prix/",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.14491",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+            "t": "p",
+            "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션에 쓸 믿을 만한 탐지 기술이 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 거기서 벗어난 것을 걸러낸다. 연구진은 반대로 생성 음악의 분포를 직접 모델링해도 똑같이 통하는지 물었다. MusicDET의 정규화 흐름 프레임워크 위에서 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional) 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
           },
           {
             "t": "p",
-            "x": "덴마크 공영방송 DR이 인공지능(AI)으로 만든 곡도 Dansk Melodi Grand Prix에 나갈 수 있게 해 비판을 받고 있다. 현행 규정상 적어도 일부를 AI로 만든 곡이라도 \"곡 전체가 여전히 사람이 만든 독창적인 작품으로 보인다\"면 출품할 수 있다."
+            "x": "핵심 결과는 SONICS에서 가짜 분포 모델링이 분포 내 전략으로 유효하다는 것이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 위양성률 0.14%를 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델에 견줄 만했다. 특히 fake-only 모델링은 실제 음악의 밀도 추정이 전혀 필요 없고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다."
           },
           {
             "t": "p",
-            "x": "DR P1의 K-Live에 나온 Autor, 덴마크 작사가·작곡가 협회, 덴마크 음악가 협회는 DR의 방식을 비판하며 명확한 규정을 요구했다. Autor의 Lasse Matthiessen은 \"연주되는 것과 창작되는 것을 사람이 만든다는 점이 무척 중요하다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "DR의 수석 음악 에디터 Gustav Lützhöft는 이번 논쟁이 \"지나치게 부풀려졌다\"며 현행 방침을 그대로 유지하겠다고 밝혔다. 그는 \"어느 시점에든 컴퓨터를 참고했다면 그 곡을 버려야 하는 식으로 규정을 짜지 않도록 조심해야 한다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "RTSH(알바니아), Rai(이탈리아), NRK(노르웨이)는 Eurovision 선발전에서 어떤 형태로든 AI를 쓴 출품작을 금지했다. Dansk Melodi Grand Prix 2027은 2월 13일 Kolding의 Sydbank Arena에서 열린다."
+            "x": "연구진은 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계도 기록했다. 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않았다. 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이에 세 갈래 트레이드오프가 있다는 뜻이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Denmark's song contest lets\nin partly AI-made entries",
-          "body": "DR admits partly AI-made songs to Dansk Melodi Grand Prix if they appear human-made, and Danish music unions object.",
-          "mini_headline": "Danish contest admits AI songs",
+          "headline": "AI music detection that models\nthe fake, not the real",
+          "body": "Rather than model real music, this one-class detector learns the distribution of AI-generated tracks to flag them.",
+          "mini_headline": "Detecting AI music by the fake",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI-generated music (AIGM) is flooding streaming platforms, necessitating reliable detection for tagging and moderation. Existing likelihood-based detectors model the distribution of real music and flag deviations from it; we ask whether the inverse is equally viable--modeling the distribution of generated music directly. Building on the normalizing-flow framework of MusicDET, we compare three distribution-modeling directions--real-only, fake-only (our inversion), and class-conditional--to a discriminative transformer baseline (SpecTTTra)."
               },
               {
                 "t": "p",
-                "x": "DR, the Danish national broadcaster, has come under criticism for allowing songs that were created with artificial intelligence (AI) in Dansk Melodi Grand Prix. Under the current rules, songs created at least partially with AI can be submitted if \"the song still appears as an original, human-made work in its entirety.\""
+                "x": "Our central result is that modeling the fake distribution is a viable in-distribution strategy on SONICS: a one-class flow trained only on AI music attains 0.71% EER and a 0.14% false-positive rate at 95% recall, competitive with the class-conditional (0.23% EER) and discriminative (0.55% EER) models. Importantly, our fake-only modeling approach requires no density estimate of real music and, unlike real-only modeling, produces scores that actually separate real from AI music."
               },
               {
                 "t": "p",
-                "x": "During K-Live on DR P1, Autor, the Danish Songwriters and Composers Association, and the Danish Musicians Association criticised DR's approach and said DR should have clear rules. \"It is incredibly important that what is played and what is created is created by people,\" said Lasse Matthiessen of Autor."
-              },
-              {
-                "t": "p",
-                "x": "Gustav Lützhöft, senior music editor at DR, said the debate had been \"blown out of proportion\" and that DR stands by its current policy. \"We must be careful not to set it up in such a way that if at any point you have consulted a computer, the song must be discarded.\""
-              },
-              {
-                "t": "p",
-                "x": "RTSH (Albania), Rai (Italy) and NRK (Norway) have banned submissions that use AI in any form in their Eurovision selections. Dansk Melodi Grand Prix 2027 will be held on February 13 in the Sydbank Arena in Kolding."
+                "x": "We additionally quantify false-positive rates--rarely reported in prior work--document reproducibility limitations, and show that no modeling direction transfers to unseen generators, exposing a three-way trade-off between in-distribution accuracy, cross-generator generalization, and low FPR."
               }
             ]
           }
         },
         "ko": {
-          "headline": "덴마크 노래 경연,\n일부 AI-made 허용",
-          "body": "DR이 일부 AI-made 곡에도 경연 문을 열자 덴마크 음악 단체들이 반발했다.",
-          "mini_headline": "덴마크 경연, AI 곡 허용",
+          "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
+          "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
+          "mini_headline": "가짜로 찾는 AI 음악",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션에 쓸 믿을 만한 탐지 기술이 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 거기서 벗어난 것을 걸러낸다. 연구진은 반대로 생성 음악의 분포를 직접 모델링해도 똑같이 통하는지 물었다. MusicDET의 정규화 흐름 프레임워크 위에서 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional) 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
               },
               {
                 "t": "p",
-                "x": "덴마크 공영방송 DR이 인공지능(AI)으로 만든 곡도 Dansk Melodi Grand Prix에 나갈 수 있게 해 비판을 받고 있다. 현행 규정상 적어도 일부를 AI로 만든 곡이라도 \"곡 전체가 여전히 사람이 만든 독창적인 작품으로 보인다\"면 출품할 수 있다."
+                "x": "핵심 결과는 SONICS에서 가짜 분포 모델링이 분포 내 전략으로 유효하다는 것이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 위양성률 0.14%를 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델에 견줄 만했다. 특히 fake-only 모델링은 실제 음악의 밀도 추정이 전혀 필요 없고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다."
               },
               {
                 "t": "p",
-                "x": "DR P1의 K-Live에 나온 Autor, 덴마크 작사가·작곡가 협회, 덴마크 음악가 협회는 DR의 방식을 비판하며 명확한 규정을 요구했다. Autor의 Lasse Matthiessen은 \"연주되는 것과 창작되는 것을 사람이 만든다는 점이 무척 중요하다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "DR의 수석 음악 에디터 Gustav Lützhöft는 이번 논쟁이 \"지나치게 부풀려졌다\"며 현행 방침을 그대로 유지하겠다고 밝혔다. 그는 \"어느 시점에든 컴퓨터를 참고했다면 그 곡을 버려야 하는 식으로 규정을 짜지 않도록 조심해야 한다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "RTSH(알바니아), Rai(이탈리아), NRK(노르웨이)는 Eurovision 선발전에서 어떤 형태로든 AI를 쓴 출품작을 금지했다. Dansk Melodi Grand Prix 2027은 2월 13일 Kolding의 Sydbank Arena에서 열린다."
+                "x": "연구진은 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계도 기록했다. 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않았다. 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이에 세 갈래 트레이드오프가 있다는 뜻이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "デンマークの歌謡祭\n一部AI-made曲を容認",
-          "body": "DRは人間が作ったように見えれば一部AI-madeの曲も認め、音楽団体が反発した。",
-          "mini_headline": "デンマークの歌謡祭、AI曲を容認",
+          "headline": "本物でなく偽物を\nモデル化するAI音楽検出",
+          "body": "本物の音楽ではなくAI生成曲の分布を学習し、それを見分けるワンクラス検出器だ。",
+          "mini_headline": "偽物側から見抜くAI音楽",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI生成音楽（AI-generated music、AIGM）がストリーミングプラットフォームにあふれ、タグ付けやモデレーションのための信頼できる検出が求められている。既存の尤度ベースの検出器は本物の音楽の分布をモデル化し、そこからの逸脱を検出する。本研究はその逆、すなわち生成音楽の分布を直接モデル化する方法も同様に有効かを問う。MusicDETの正規化フローの枠組みを土台に、real-only、fake-only（本研究の反転）、class-conditionalという三つの分布モデリングの方向性を、識別型Transformerのベースライン（SpecTTTra）と比較した。"
               },
               {
                 "t": "p",
-                "x": "デンマーク公共放送DRが、人工知能（AI）で作られた曲のDansk Melodi Grand Prix参加を認めているとして批判を受けている。現行ルールでは、少なくとも一部をAIで作った曲でも「全体として依然として人間が作ったオリジナル作品に見える」場合は応募できる。"
+                "x": "中心的な結果は、偽物の分布をモデル化することがSONICSにおいて有効な分布内戦略だという点だ。AI音楽のみで学習したワンクラスのフローは、EER 0.71%、再現率95%時の偽陽性率0.14%を達成し、class-conditional（EER 0.23%）や識別型（EER 0.55%）のモデルに匹敵した。重要なのは、このfake-onlyモデリングが本物の音楽の密度推定を一切必要とせず、real-onlyモデリングと違って本物とAI音楽を実際に分離するスコアを出す点である。"
               },
               {
                 "t": "p",
-                "x": "DR P1のK-Liveで、Autor、デンマーク作詞家・作曲家協会、デンマーク音楽家協会はDRの姿勢を批判し、DRは明確なルールを設けるべきだと述べた。AutorのLasse Matthiessenは「演奏されるもの、創作されるものが人間によって作られることは非常に重要だ」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "DRのシニア音楽エディター、Gustav Lützhöftは議論が「誇張されすぎている」とし、DRは現行方針を維持すると述べた。「どこかの時点でコンピューターに相談したら曲を破棄しなければならない、というような仕組みにしないよう注意すべきだ」"
-              },
-              {
-                "t": "p",
-                "x": "RTSH（アルバニア）、Rai（イタリア）、NRK（ノルウェー）は、Eurovision代表選考でいかなる形であれAIを使った応募を禁じている。Dansk Melodi Grand Prix 2027は2月13日にKoldingのSydbank Arenaで開催される。"
+                "x": "さらに、先行研究ではほとんど報告されてこなかった偽陽性率を定量化し、再現性の限界を記録したうえで、どのモデリング方向も未知の生成器には転移しないことを示した。これにより、分布内の精度、生成器をまたぐ汎化、低いFPRの三者間のトレードオフが浮き彫りになった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "丹麦歌曲大赛\n接纳部分AI-made作品",
-          "body": "DR允许看似人类创作的部分AI-made歌曲参赛，遭丹麦音乐工会反对。",
-          "mini_headline": "丹麦歌赛接纳AI歌曲",
+          "headline": "AI音乐检测改为\n建模伪造而非真实",
+          "body": "这种单类检测器不建模真实音乐，而是学习AI生成曲目的分布来识别它们。",
+          "mini_headline": "以假识假的AI音乐检测",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI生成音乐（AI-generated music，AIGM）正大量涌入流媒体平台，标注和审核亟需可靠的检测手段。现有基于似然的检测器对真实音乐的分布建模，并标记偏离该分布的样本；我们提出的问题是，反过来直接对生成音乐的分布建模是否同样可行。我们在MusicDET的归一化流框架基础上，将三种分布建模方向——仅真实（real-only）、仅伪造（fake-only，即我们的反转方案）和类别条件（class-conditional）——与判别式Transformer基线（SpecTTTra）进行比较。"
               },
               {
                 "t": "p",
-                "x": "丹麦国家广播公司DR因允许使用人工智能（AI）创作的歌曲参加Dansk Melodi Grand Prix而受到批评。根据现行规则，至少部分由AI创作的歌曲，只要“整首歌仍呈现为一部原创的人类作品”，即可报名参赛。"
+                "x": "我们的核心结论是，在SONICS上，对伪造分布建模是一种可行的分布内策略：仅用AI音乐训练的单类流模型取得0.71%的EER，在95%召回率下误报率为0.14%，与类别条件模型（0.23% EER）和判别式模型（0.55% EER）相当。重要的是，我们的fake-only建模方法无需对真实音乐进行密度估计，而且不同于real-only建模，它给出的分数确实能区分真实音乐与AI音乐。"
               },
               {
                 "t": "p",
-                "x": "在DR P1的K-Live节目中，Autor、丹麦词曲作者协会和丹麦音乐家协会批评了DR的做法，称DR应制定明确规则。Autor的Lasse Matthiessen表示：“演奏的和创作的东西都由人来创作，这一点极其重要。”"
-              },
-              {
-                "t": "p",
-                "x": "DR高级音乐编辑Gustav Lützhöft表示，这场争论被“过度夸大”，DR坚持现行政策。“我们必须小心，不能把规则定成只要在任何时候参考过电脑，这首歌就必须被淘汰。”"
-              },
-              {
-                "t": "p",
-                "x": "RTSH（阿尔巴尼亚）、Rai（意大利）和NRK（挪威）已在各自的Eurovision选拔中禁止以任何形式使用AI的作品。Dansk Melodi Grand Prix 2027将于2月13日在Kolding的Sydbank Arena举行。"
+                "x": "我们还量化了以往研究中鲜有报告的误报率，记录了可复现性方面的局限，并表明没有任何一种建模方向能迁移到未见过的生成器，由此揭示了分布内准确率、跨生成器泛化与低FPR三者之间的权衡。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Concurso danés de canciones\nadmite temas en parte AI-made",
-          "body": "DR admite en el Dansk Melodi Grand Prix temas en parte AI-made si parecen obra humana, y sindicatos daneses protestan.",
-          "mini_headline": "Concurso danés admite canciones con AI",
+          "headline": "Detectar música hecha con AI\nmodelando lo falso, no lo real",
+          "body": "En vez de modelar la música real, este detector de una clase aprende la distribución de las pistas hechas con AI.",
+          "mini_headline": "Detectar música AI por lo falso",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "La música generada con AI (AI-generated music, AIGM) inunda las plataformas de streaming, lo que exige una detección fiable para el etiquetado y la moderación. Los detectores existentes basados en verosimilitud modelan la distribución de la música real y señalan las desviaciones respecto a ella; nosotros nos preguntamos si lo inverso es igual de viable: modelar directamente la distribución de la música generada. Partiendo del marco de flujos normalizadores de MusicDET, comparamos tres direcciones de modelado de distribuciones —solo real (real-only), solo falsa (fake-only, nuestra inversión) y condicionada a la clase (class-conditional)— con una línea base de transformer discriminativo (SpecTTTra)."
               },
               {
                 "t": "p",
-                "x": "DR, la radiotelevisión pública danesa, ha recibido críticas por permitir canciones creadas con inteligencia artificial (AI) en el Dansk Melodi Grand Prix. Según las normas actuales, pueden presentarse canciones creadas al menos en parte con AI si \"la canción sigue pareciendo, en su conjunto, una obra original hecha por humanos\"."
+                "x": "Nuestro resultado central es que modelar la distribución falsa es una estrategia viable dentro de la distribución en SONICS: un flujo de una clase entrenado solo con música AI alcanza un 0.71% de EER y una tasa de falsos positivos del 0.14% con un 95% de recall, competitivo con los modelos condicionado a la clase (0.23% EER) y discriminativo (0.55% EER). Es importante que nuestro enfoque fake-only no requiere ninguna estimación de densidad de la música real y, a diferencia del modelado real-only, produce puntuaciones que realmente separan la música real de la música AI."
               },
               {
                 "t": "p",
-                "x": "Durante K-Live en DR P1, Autor, la asociación danesa de letristas y compositores y la asociación danesa de músicos criticaron el enfoque de DR y dijeron que DR debería tener normas claras. \"Es increíblemente importante que lo que se toca y lo que se crea esté creado por personas\", dijo Lasse Matthiessen, de Autor."
-              },
-              {
-                "t": "p",
-                "x": "Gustav Lützhöft, editor musical sénior de DR, dijo que el debate se había \"exagerado\" y que DR mantiene su política actual. \"Debemos tener cuidado de no plantearlo de manera que, si en algún momento se ha consultado un ordenador, la canción deba descartarse\"."
-              },
-              {
-                "t": "p",
-                "x": "RTSH (Albania), Rai (Italia) y NRK (Noruega) han prohibido en sus selecciones para Eurovision las candidaturas que usen AI de cualquier forma. El Dansk Melodi Grand Prix 2027 se celebrará el 13 de febrero en el Sydbank Arena de Kolding."
+                "x": "Además, cuantificamos las tasas de falsos positivos —rara vez reportadas en trabajos previos—, documentamos limitaciones de reproducibilidad y mostramos que ninguna dirección de modelado se transfiere a generadores no vistos, lo que revela un equilibrio a tres bandas entre la precisión dentro de la distribución, la generalización entre generadores y una FPR baja."
               }
             ]
           }
@@ -1631,121 +1443,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "덴마크 노래 경연,\n일부 AI-made 허용",
-          "body": "DR은 일부 AI-made 곡도 경연에 허용해 덴마크 음악 단체의 반발을 샀다.",
-          "mini_headline": "덴마크 경연, AI 곡 허용",
+          "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
+          "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
+          "mini_headline": "가짜로 찾는 AI 음악",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션을 위한 신뢰할 만한 탐지가 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 그 분포에서 벗어난 것을 걸러낸다. 연구진은 그 반대, 즉 생성 음악의 분포를 직접 모델링하는 방식도 똑같이 유효한지 묻는다. MusicDET의 정규화 흐름 프레임워크를 바탕으로 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional)라는 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
               },
               {
                 "t": "p",
-                "x": "덴마크 공영방송 DR이 인공지능(AI)으로 만든 곡의 Dansk Melodi Grand Prix 출전을 허용해 비판을 받고 있다. 현행 규정에 따르면 적어도 일부를 AI로 만든 곡이라도 \"곡 전체가 여전히 사람이 만든 독창적인 작품으로 보인다\"면 출품할 수 있다."
+                "x": "핵심 결과는 가짜 분포를 모델링하는 것이 SONICS에서 유효한 분포 내 전략이라는 점이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 0.14% 위양성률을 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델과 견줄 만했다. 중요한 점은 fake-only 모델링 방식이 실제 음악의 밀도 추정을 전혀 필요로 하지 않고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다는 것이다."
               },
               {
                 "t": "p",
-                "x": "DR P1의 K-Live에서 Autor, 덴마크 작사가·작곡가 협회, 덴마크 음악가 협회는 DR의 방식을 비판하며 DR이 명확한 규정을 마련해야 한다고 말했다. Autor의 Lasse Matthiessen은 \"연주되는 것과 창작되는 것을 사람이 만든다는 점이 무척 중요하다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "DR의 수석 음악 에디터 Gustav Lützhöft는 이번 논쟁이 \"지나치게 부풀려졌다\"며 DR은 현행 방침을 유지한다고 밝혔다. 그는 \"어느 시점에든 컴퓨터를 참고했다면 그 곡을 버려야 하는 식으로 규정을 짜지 않도록 조심해야 한다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "RTSH(알바니아), Rai(이탈리아), NRK(노르웨이)는 Eurovision 선발전에서 어떤 형태로든 AI를 쓴 출품작을 금지했다. Dansk Melodi Grand Prix 2027은 2월 13일 Kolding의 Sydbank Arena에서 열린다."
+                "x": "연구진은 또 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계를 기록했으며, 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않음을 보였다. 이는 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이의 세 갈래 트레이드오프를 드러낸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "デンマークの歌謡祭\n一部AI-made曲を容認",
-          "body": "DRは人間が作ったように見えれば一部AI-madeの曲も認め、音楽団体が反発した。",
-          "mini_headline": "デンマークの歌謡祭、AI曲を容認",
+          "headline": "本物でなく偽物を\nモデル化するAI音楽検出",
+          "body": "本物の音楽ではなくAI生成曲の分布を学習し、それを見分けるワンクラス検出器だ。",
+          "mini_headline": "偽物側から見抜くAI音楽",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI生成音楽（AI-generated music、AIGM）がストリーミングプラットフォームにあふれ、タグ付けやモデレーションのための信頼できる検出が求められている。既存の尤度ベースの検出器は本物の音楽の分布をモデル化し、そこからの逸脱を検出する。本研究はその逆、すなわち生成音楽の分布を直接モデル化する方法も同様に有効かを問う。MusicDETの正規化フローの枠組みを土台に、real-only、fake-only（本研究の反転）、class-conditionalという三つの分布モデリングの方向性を、識別型Transformerのベースライン（SpecTTTra）と比較した。"
               },
               {
                 "t": "p",
-                "x": "デンマーク公共放送DRが、人工知能（AI）で作られた曲のDansk Melodi Grand Prix参加を認めているとして批判を受けている。現行ルールでは、少なくとも一部をAIで作った曲でも「全体として依然として人間が作ったオリジナル作品に見える」場合は応募できる。"
+                "x": "中心的な結果は、偽物の分布をモデル化することがSONICSにおいて有効な分布内戦略だという点だ。AI音楽のみで学習したワンクラスのフローは、EER 0.71%、再現率95%時の偽陽性率0.14%を達成し、class-conditional（EER 0.23%）や識別型（EER 0.55%）のモデルに匹敵した。重要なのは、このfake-onlyモデリングが本物の音楽の密度推定を一切必要とせず、real-onlyモデリングと違って本物とAI音楽を実際に分離するスコアを出す点である。"
               },
               {
                 "t": "p",
-                "x": "DR P1のK-Liveで、Autor、デンマーク作詞家・作曲家協会、デンマーク音楽家協会はDRの姿勢を批判し、DRは明確なルールを設けるべきだと述べた。AutorのLasse Matthiessenは「演奏されるもの、創作されるものが人間によって作られることは非常に重要だ」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "DRのシニア音楽エディター、Gustav Lützhöftは議論が「誇張されすぎている」とし、DRは現行方針を維持すると述べた。「どこかの時点でコンピューターに相談したら曲を破棄しなければならない、というような仕組みにしないよう注意すべきだ」"
-              },
-              {
-                "t": "p",
-                "x": "RTSH（アルバニア）、Rai（イタリア）、NRK（ノルウェー）は、Eurovision代表選考でいかなる形であれAIを使った応募を禁じている。Dansk Melodi Grand Prix 2027は2月13日にKoldingのSydbank Arenaで開催される。"
+                "x": "さらに、先行研究ではほとんど報告されてこなかった偽陽性率を定量化し、再現性の限界を記録したうえで、どのモデリング方向も未知の生成器には転移しないことを示した。これにより、分布内の精度、生成器をまたぐ汎化、低いFPRの三者間のトレードオフが浮き彫りになった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "丹麦歌曲大赛\n接纳部分AI-made作品",
-          "body": "DR允许看似人类创作的部分AI-made歌曲参赛，遭丹麦音乐工会反对。",
-          "mini_headline": "丹麦歌赛接纳AI歌曲",
+          "headline": "AI音乐检测改为\n建模伪造而非真实",
+          "body": "这种单类检测器不建模真实音乐，而是学习AI生成曲目的分布来识别它们。",
+          "mini_headline": "以假识假的AI音乐检测",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "AI生成音乐（AI-generated music，AIGM）正大量涌入流媒体平台，标注和审核亟需可靠的检测手段。现有基于似然的检测器对真实音乐的分布建模，并标记偏离该分布的样本；我们提出的问题是，反过来直接对生成音乐的分布建模是否同样可行。我们在MusicDET的归一化流框架基础上，将三种分布建模方向——仅真实（real-only）、仅伪造（fake-only，即我们的反转方案）和类别条件（class-conditional）——与判别式Transformer基线（SpecTTTra）进行比较。"
               },
               {
                 "t": "p",
-                "x": "丹麦国家广播公司DR因允许使用人工智能（AI）创作的歌曲参加Dansk Melodi Grand Prix而受到批评。根据现行规则，至少部分由AI创作的歌曲，只要“整首歌仍呈现为一部原创的人类作品”，即可报名参赛。"
+                "x": "我们的核心结论是，在SONICS上，对伪造分布建模是一种可行的分布内策略：仅用AI音乐训练的单类流模型取得0.71%的EER，在95%召回率下误报率为0.14%，与类别条件模型（0.23% EER）和判别式模型（0.55% EER）相当。重要的是，我们的fake-only建模方法无需对真实音乐进行密度估计，而且不同于real-only建模，它给出的分数确实能区分真实音乐与AI音乐。"
               },
               {
                 "t": "p",
-                "x": "在DR P1的K-Live节目中，Autor、丹麦词曲作者协会和丹麦音乐家协会批评了DR的做法，称DR应制定明确规则。Autor的Lasse Matthiessen表示：“演奏的和创作的东西都由人来创作，这一点极其重要。”"
-              },
-              {
-                "t": "p",
-                "x": "DR高级音乐编辑Gustav Lützhöft表示，这场争论被“过度夸大”，DR坚持现行政策。“我们必须小心，不能把规则定成只要在任何时候参考过电脑，这首歌就必须被淘汰。”"
-              },
-              {
-                "t": "p",
-                "x": "RTSH（阿尔巴尼亚）、Rai（意大利）和NRK（挪威）已在各自的Eurovision选拔中禁止以任何形式使用AI的作品。Dansk Melodi Grand Prix 2027将于2月13日在Kolding的Sydbank Arena举行。"
+                "x": "我们还量化了以往研究中鲜有报告的误报率，记录了可复现性方面的局限，并表明没有任何一种建模方向能迁移到未见过的生成器，由此揭示了分布内准确率、跨生成器泛化与低FPR三者之间的权衡。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Concurso danés de canciones\nadmite temas en parte AI-made",
-          "body": "DR admite en el Dansk Melodi Grand Prix temas en parte AI-made si parecen obra humana, y sindicatos daneses protestan.",
-          "mini_headline": "Concurso danés admite canciones con AI",
+          "headline": "Detectar música hecha con AI\nmodelando lo falso, no lo real",
+          "body": "En vez de modelar la música real, este detector de una clase aprende la distribución de las pistas hechas con AI.",
+          "mini_headline": "Detectar música AI por lo falso",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg"
+                "t": "p",
+                "x": "La música generada con AI (AI-generated music, AIGM) inunda las plataformas de streaming, lo que exige una detección fiable para el etiquetado y la moderación. Los detectores existentes basados en verosimilitud modelan la distribución de la música real y señalan las desviaciones respecto a ella; nosotros nos preguntamos si lo inverso es igual de viable: modelar directamente la distribución de la música generada. Partiendo del marco de flujos normalizadores de MusicDET, comparamos tres direcciones de modelado de distribuciones —solo real (real-only), solo falsa (fake-only, nuestra inversión) y condicionada a la clase (class-conditional)— con una línea base de transformer discriminativo (SpecTTTra)."
               },
               {
                 "t": "p",
-                "x": "DR, la radiotelevisión pública danesa, ha recibido críticas por permitir canciones creadas con inteligencia artificial (AI) en el Dansk Melodi Grand Prix. Según las normas actuales, pueden presentarse canciones creadas al menos en parte con AI si \"la canción sigue pareciendo, en su conjunto, una obra original hecha por humanos\"."
+                "x": "Nuestro resultado central es que modelar la distribución falsa es una estrategia viable dentro de la distribución en SONICS: un flujo de una clase entrenado solo con música AI alcanza un 0.71% de EER y una tasa de falsos positivos del 0.14% con un 95% de recall, competitivo con los modelos condicionado a la clase (0.23% EER) y discriminativo (0.55% EER). Es importante que nuestro enfoque fake-only no requiere ninguna estimación de densidad de la música real y, a diferencia del modelado real-only, produce puntuaciones que realmente separan la música real de la música AI."
               },
               {
                 "t": "p",
-                "x": "Durante K-Live en DR P1, Autor, la asociación danesa de letristas y compositores y la asociación danesa de músicos criticaron el enfoque de DR y dijeron que DR debería tener normas claras. \"Es increíblemente importante que lo que se toca y lo que se crea esté creado por personas\", dijo Lasse Matthiessen, de Autor."
-              },
-              {
-                "t": "p",
-                "x": "Gustav Lützhöft, editor musical sénior de DR, dijo que el debate se había \"exagerado\" y que DR mantiene su política actual. \"Debemos tener cuidado de no plantearlo de manera que, si en algún momento se ha consultado un ordenador, la canción deba descartarse\"."
-              },
-              {
-                "t": "p",
-                "x": "RTSH (Albania), Rai (Italia) y NRK (Noruega) han prohibido en sus selecciones para Eurovision las candidaturas que usen AI de cualquier forma. El Dansk Melodi Grand Prix 2027 se celebrará el 13 de febrero en el Sydbank Arena de Kolding."
+                "x": "Además, cuantificamos las tasas de falsos positivos —rara vez reportadas en trabajos previos—, documentamos limitaciones de reproducibilidad y mostramos que ninguna dirección de modelado se transfiere a generadores no vistos, lo que revela un equilibrio a tres bandas entre la precisión dentro de la distribución, la generalización entre generadores y una FPR baja."
               }
             ]
           }

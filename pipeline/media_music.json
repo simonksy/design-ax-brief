@@ -1,32 +1,7 @@
-{
- "date": "2026-12-13",
- "section": "music",
- "media": [
-  {
-   "id": "ace-music-v1-flash-local",
-   "type": "image",
-   "src": "pipeline/media/ace-music-v1-flash-local.png"
-  },
-  {
-   "id": "masterdaw-mcp-alpha",
-   "type": "video",
-   "src": "pipeline/media/masterdaw-mcp-alpha.mp4",
-   "poster": "pipeline/media/masterdaw-mcp-alpha.jpg"
-  },
-  {
-   "id": "vice-christian-chart-ai-acts",
-   "type": "image",
-   "src": "pipeline/media/vice-christian-chart-ai-acts.jpg"
-  },
-  {
-   "id": "bbc-chart-touched-ai-song",
-   "type": "image",
-   "src": "pipeline/media/bbc-chart-touched-ai-song.jpg"
-  },
-  {
-   "id": "dr-melodi-grand-prix-ai-rule",
-   "type": "image",
-   "src": "pipeline/media/dr-melodi-grand-prix-ai-rule.jpg"
-  }
- ]
-}
+{"date":"2026-12-14","section":"music","media":[
+{"id":"vaelis-tensorpunk-resampler","type":"video","src":"pipeline/media/vaelis-tensorpunk-resampler.mp4","poster":"pipeline/media/vaelis-tensorpunk-resampler.jpg"},
+{"id":"music-ai-viking-slop-video","type":"video","src":"pipeline/media/music-ai-viking-slop-video.mp4","poster":"pipeline/media/music-ai-viking-slop-video.jpg"},
+{"id":"music-multicover-crosscultural","type":"svg"},
+{"id":"music-fan-remixing-demand","type":"image","src":"pipeline/media/music-fan-remixing-demand.jpg"},
+{"id":"music-oneclass-fake-detection","type":"svg"}
+]}

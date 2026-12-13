@@ -1,7 +1,32 @@
-{"date":"2026-12-13","section":"science","media":[
-{"id":"science-pact-workplace-agents","type":"image","src":"pipeline/media/science-pact-workplace-agents.jpg"},
-{"id":"science-kaist-ai-comments","type":"image","src":"pipeline/media/science-kaist-ai-comments.jpg"},
-{"id":"tooluniverse-nature-methods","type":"image","src":"pipeline/media/tooluniverse-nature-methods.png"},
-{"id":"science-quanta-math-avalanche","type":"image","src":"pipeline/media/science-quanta-math-avalanche.jpg"},
-{"id":"animal-xprize-bioacoustics","type":"image","src":"pipeline/media/animal-xprize-bioacoustics.jpg"}
-]}
+{
+ "date": "2026-12-14",
+ "section": "science",
+ "media": [
+  {
+   "id": "casp17-snu-seok-baek",
+   "type": "image",
+   "src": "pipeline/media/casp17-snu-seok-baek.jpg"
+  },
+  {
+   "id": "ipd-rfdpoly-rna-design",
+   "type": "image",
+   "src": "pipeline/media/ipd-rfdpoly-rna-design.jpg"
+  },
+  {
+   "id": "science-lmu-network-channels",
+   "type": "video",
+   "src": "pipeline/media/science-lmu-network-channels.mp4",
+   "poster": "pipeline/media/science-lmu-network-channels.jpg"
+  },
+  {
+   "id": "usc-companion-chatbot-audit",
+   "type": "image",
+   "src": "pipeline/media/usc-companion-chatbot-audit.jpg"
+  },
+  {
+   "id": "chandra-llm-image-captions",
+   "type": "image",
+   "src": "pipeline/media/chandra-llm-image-captions.jpg"
+  }
+ ]
+}

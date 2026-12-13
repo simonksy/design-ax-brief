@@ -14058,6 +14058,125 @@
           "x": "Requiere Instrument X (Windows 11, macOS 11 y posteriores; VST3, AU y AAX) y ya está disponible por $249. Quienes tengan la Orchestral Strings Collection original pueden actualizar por $149, y cada instrumento por separado cuesta $99."
         }
       ]
+    },
+    "music/music-ai-viking-slop-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+        },
+        {
+          "t": "p",
+          "x": "One Day, Little Viking, un videoclip generado con AI (AI-generated) en el que un nórdico le canta a su hijo sobre su futuro como guerrero intrépido, acumula millones de reproducciones en plataformas como YouTube, TikTok y Facebook desde su estreno hace poco más de un mes."
+        },
+        {
+          "t": "p",
+          "x": "Los videos derivados de Iron Peak Records, creador de One Day, Little Viking, muestran a la “familia” AI cantando junta en Tel Aviv, y a Knut bailando breakdance mientras Ivar aplaude a destiempo."
+        },
+        {
+          "t": "p",
+          "x": "“El AI slop monetiza incluso a sus críticos”, dijo Paramveer Dhillon, profesor asociado de la University of Michigan que estudia los LLMs y la creatividad. “No tiene que gustarte para participar en su economía. Solo tienes que interactuar con él”."
+        },
+        {
+          "t": "p",
+          "x": "Los especialistas en historia nórdica señalan que las trenzas y los undercuts del video “vienen de la serie de TV [Netflix] Vikings”, y que el trabajo generado con AI (AI-generated), que se alimenta de contenido ya existente, es muy propenso a recrear estereotipos e inexactitudes como esos."
+        },
+        {
+          "t": "p",
+          "x": "“El lipsync es malo, el niño baila pero sus pies también flotan sobre el suelo, y el canto suena a butt rock o a metal de gasolinera”, dijo el crítico de rock Martin Popoff. En Facebook y YouTube el AI slop prolifera tanto que Meta y YouTube anunciaron hace poco planes para frenarlo."
+        }
+      ]
+    },
+    "music/music-multicover-crosscultural": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Presentamos MultiCover, un marco para generar versiones musicales que abarcan tanto dominios culturales como instrumentos. Nuestro marco sienta las bases de sistemas de arreglo musical capaces de tender puentes entre tradiciones musicales y estilos de instrumentación diversos."
+        },
+        {
+          "t": "p",
+          "x": "A partir del reciente modelo Pop2Piano para la generación de versiones para piano, ampliamos sus capacidades en tres direcciones clave: (1) desarrollamos Greek2Piano mediante un ajuste fino con nuestro nuevo conjunto de datos de música griega para adaptarlo al repertorio griego; (2) creamos Pop2Guitar adaptando el modelo con un conjunto de datos de versiones para guitarra; y (3) introdujimos una metodología de evaluación que aprovecha modelos preentrenados de identificación de versiones y de comprensión acústica de la música para una valoración objetiva de la calidad."
+        },
+        {
+          "t": "p",
+          "x": "Nuestros experimentos demuestran que MultiCover generaliza con éxito a nuevos dominios culturales e instrumentales, y Greek2Guitar sugiere una adaptabilidad entre dominios. La evaluación cuantitativa indica que las versiones generadas conservan las características musicales esenciales de las piezas originales mientras se adaptan a las convenciones estilísticas de destino, y superan a los modelos de referencia, sobre todo en fidelidad melódica. Todos los conjuntos de datos están disponibles públicamente."
+        }
+      ]
+    },
+    "music/music-fan-remixing-demand": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los titulares sobre remezclas de fans generadas con AI (AI-generated) fueron difíciles de evitar en 2026, y estas nuevas funciones llegarán a un servicio de streaming cercano a principios de 2027. Según informes, la función de remezclas de fans de Spotify se lanzará en torno a los Grammys de febrero de 2027; los suscriptores Premium podrán pagar $4-5 extra al mes para hacer versiones y remezclas de canciones de los artistas participantes."
+        },
+        {
+          "t": "p",
+          "x": "Deezer, pionera en este terreno, señala que el 30% de las pistas compartidas en TikTok ya están modificadas por los usuarios. MIDiA halló que el 80% de los jóvenes de 16 a 19 años estaba interesado en alguna forma de modificación de audio en el Q1 2026. Otra cuestión es si quieren hacerlo con AI: según Gallup, solo el 18% de la Gen Z se siente esperanzado ante la AI en general."
+        },
+        {
+          "t": "p",
+          "x": "Udio ha mostrado Starstruck, ElevenLabs lanzó ElevenMusic, Suno permitirá a los artistas incluir sus catálogos en la remezcla de fans y KLAY ha firmado acuerdos con las tres grandes discográficas."
+        },
+        {
+          "t": "img",
+          "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+          "cap": "En Remix Lab de Deezer, los fans pueden elegir un estilo, ajustar elementos individuales y comparar su versión con la original. Image: Deezer."
+        },
+        {
+          "t": "p",
+          "x": "Sumarse a la remezcla de fans es una decisión de negocio. Aprobar una remezcla, en cambio, es una decisión artística. Hasta ahora ninguna plataforma ha dicho públicamente si un artista puede fijar límites, rechazar una remezcla concreta o retirar una canción más adelante, y Spotify no ha revelado las tarifas ni el reparto."
+        },
+        {
+          "t": "p",
+          "x": "La remezcla de fans también pide lo contrario de la reproducción continua: en vez de dejar que el algoritmo tome el control, hay que parar, abrir una herramienta y empezar a crear algo."
+        }
+      ]
+    },
+    "music/music-oneclass-fake-detection": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La música generada con AI (AI-generated music, AIGM) inunda las plataformas de streaming, lo que exige una detección fiable para el etiquetado y la moderación. Los detectores existentes basados en verosimilitud modelan la distribución de la música real y señalan las desviaciones respecto a ella; nosotros nos preguntamos si lo inverso es igual de viable: modelar directamente la distribución de la música generada. Partiendo del marco de flujos normalizadores de MusicDET, comparamos tres direcciones de modelado de distribuciones —solo real (real-only), solo falsa (fake-only, nuestra inversión) y condicionada a la clase (class-conditional)— con una línea base de transformer discriminativo (SpecTTTra)."
+        },
+        {
+          "t": "p",
+          "x": "Nuestro resultado central es que modelar la distribución falsa es una estrategia viable dentro de la distribución en SONICS: un flujo de una clase entrenado solo con música AI alcanza un 0.71% de EER y una tasa de falsos positivos del 0.14% con un 95% de recall, competitivo con los modelos condicionado a la clase (0.23% EER) y discriminativo (0.55% EER). Es importante que nuestro enfoque fake-only no requiere ninguna estimación de densidad de la música real y, a diferencia del modelado real-only, produce puntuaciones que realmente separan la música real de la música AI."
+        },
+        {
+          "t": "p",
+          "x": "Además, cuantificamos las tasas de falsos positivos —rara vez reportadas en trabajos previos—, documentamos limitaciones de reproducibilidad y mostramos que ninguna dirección de modelado se transfiere a generadores no vistos, lo que revela un equilibrio a tres bandas entre la precisión dentro de la distribución, la generalización entre generadores y una FPR baja."
+        }
+      ]
+    },
+    "music/ace-music-v1-flash-local": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ACE Music v1 Flash es la edición de ACE Music v1 entrenada específicamente para inferencia local; ACE Music v1 ocupa el primer puesto en la tabla de voces de Artificial Analysis. Está construido sobre Qwen3.5 2B, modificado como un transformer en bucle, y transmite canciones completas en tu propio equipo más rápido de lo que duran. Código abierto, gratuito y local primero."
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
+          "cap": "Índice general de WildSongBench frente al tiempo hasta el primer audio en once sistemas"
+        },
+        {
+          "t": "p",
+          "x": "Una canción completa a partir de una sola instrucción: hasta 10 minutos de estéreo a 48 kHz, cantada en 30 idiomas o instrumental. El primer audio llega a los 4.4 s en una RTX 5090 y a los 10.7 s en un M5 Max; una canción de 3 min 40 s queda terminada en 55 s. Funciona en Apple silicon, NVIDIA, AMD, Vulkan o CPU, hasta en una GPU de portátil de 8 GB."
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
+          "cap": "La página de acemusic ejecutándose en local"
+        },
+        {
+          "t": "p",
+          "x": "En WildSongBench, Flash obtiene la puntuación SongBench más alta entre los modelos de pesos abiertos, 6.582, por delante de YuE2 con 6.494, y 4.791 en adherencia a instrucciones de Q3O. Tres modelos funcionan en cadena: el modelo de lenguaje en bucle, el modelo borrador DSpark y un DiT de 2B con decodificador convolucional."
+        },
+        {
+          "t": "p",
+          "x": "El código fuente usa la Apache License 2.0; los pesos del modelo se publican bajo el ACE Music v1 Flash Community License Agreement. La v0.1.0 se publicó el 11 de diciembre y la v0.1.1, el 12 de diciembre."
+        }
+      ]
     }
   }
 }

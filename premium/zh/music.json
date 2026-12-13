@@ -13820,6 +13820,125 @@
           "x": "使用需要Instrument X（Windows 11、macOS 11及更高版本；VST3、AU和AAX），现已上市，售价$249。原版Orchestral Strings Collection用户可以$149升级，单件乐器每件$99。"
         }
       ]
+    },
+    "music/music-ai-viking-slop-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+        },
+        {
+          "t": "p",
+          "x": "AI生成（AI-generated）音乐视频《One Day, Little Viking》讲述一位北欧男子向儿子歌唱他将成为无畏战士的未来，自一个多月前发布以来，已在YouTube、TikTok、Facebook等平台累计获得数百万次观看。"
+        },
+        {
+          "t": "p",
+          "x": "One Day, Little Viking的创作者Iron Peak Records还推出了衍生视频，内容包括AI“一家人”在Tel Aviv齐声歌唱，以及Knut跳霹雳舞、Ivar在一旁拍错节拍。"
+        },
+        {
+          "t": "p",
+          "x": "“AI垃圾内容连批评者都能变现，”研究LLMs与创造力的University of Michigan副教授Paramveer Dhillon说，“你不必喜欢它，也能参与它的经济。你只需要与它互动。”"
+        },
+        {
+          "t": "p",
+          "x": "北欧历史学者指出，视频中的发辫和削边发型“来自[Netflix] TV剧Vikings”，而依赖既有内容生成的AI生成（AI-generated）作品，极易复制此类刻板印象与错误。"
+        },
+        {
+          "t": "p",
+          "x": "“对口型很差，孩子在跳舞，脚却离地飘着，歌声听起来像烂俗摇滚或加油站金属，”摇滚乐评人Martin Popoff说。AI垃圾内容在Facebook和YouTube上泛滥成灾，以至于Meta和YouTube最近宣布将予以打击。"
+        }
+      ]
+    },
+    "music/music-multicover-crosscultural": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "我们提出 MultiCover，一个跨越文化领域与乐器生成音乐翻唱的框架。该框架为能够连接多元音乐传统与配器风格的音乐编曲系统奠定了基础。"
+        },
+        {
+          "t": "p",
+          "x": "我们以近期用于钢琴翻弹生成的 Pop2Piano 模型为基础，从三个关键方向扩展其能力：(1) 在我们新建的希腊音乐数据集上微调，开发出适配希腊曲目的 Greek2Piano；(2) 利用吉他翻弹数据集调整模型，构建 Pop2Guitar；(3) 引入一套评估方法，借助预训练的翻唱识别模型和声学音乐理解模型进行客观质量评估。"
+        },
+        {
+          "t": "p",
+          "x": "实验表明，MultiCover 能成功泛化到新的文化与乐器领域，Greek2Guitar 也显示出跨领域的适应能力。定量评估显示，生成的翻唱在适应目标风格惯例的同时保留了原曲的核心音乐特征，并优于基线，在旋律保真度上最为明显。所有数据集均已公开。"
+        }
+      ]
+    },
+    "music/music-fan-remixing-demand": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年，关于AI生成（AI-generated）粉丝混音的新闻标题几乎无处不在，而这些新功能预计将在2027年初登陆你身边的流媒体服务。据报道，Spotify即将推出的粉丝混音功能计划在2027年2月Grammys前后上线；Premium订阅用户每月额外支付$4-5，即可对参与艺人的歌曲进行翻唱和混音。"
+        },
+        {
+          "t": "p",
+          "x": "先行者Deezer指出，TikTok上分享的曲目中已有30%经过用户改动。MIDiA发现，在Q1 2026，16至19岁人群中有80%对某种形式的音频改编感兴趣。他们是否想用AI来做则是另一个问题：据Gallup调查，只有18%的Gen Z对AI整体抱有希望。"
+        },
+        {
+          "t": "p",
+          "x": "Udio演示了Starstruck，ElevenLabs推出了ElevenMusic，Suno将允许艺人把自己的曲库开放给粉丝混音，KLAY则已与三大唱片公司全部签约。"
+        },
+        {
+          "t": "img",
+          "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+          "cap": "在Deezer的Remix Lab中，粉丝可以选择风格、调整单个元素，并将自己的版本与原曲对比。Image: Deezer."
+        },
+        {
+          "t": "p",
+          "x": "选择加入粉丝混音是商业决定，而批准一首混音则是艺术决定。目前还没有平台公开说明艺人能否设定限制、拒绝某个混音或日后撤回歌曲，Spotify也未披露费率和分成比例。"
+        },
+        {
+          "t": "p",
+          "x": "粉丝混音还要求与连续播放截然相反的行为：不是让算法接管，而是要停下来、打开工具、动手创作。"
+        }
+      ]
+    },
+    "music/music-oneclass-fake-detection": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AI生成音乐（AI-generated music，AIGM）正大量涌入流媒体平台，标注和审核亟需可靠的检测手段。现有基于似然的检测器对真实音乐的分布建模，并标记偏离该分布的样本；我们提出的问题是，反过来直接对生成音乐的分布建模是否同样可行。我们在MusicDET的归一化流框架基础上，将三种分布建模方向——仅真实（real-only）、仅伪造（fake-only，即我们的反转方案）和类别条件（class-conditional）——与判别式Transformer基线（SpecTTTra）进行比较。"
+        },
+        {
+          "t": "p",
+          "x": "我们的核心结论是，在SONICS上，对伪造分布建模是一种可行的分布内策略：仅用AI音乐训练的单类流模型取得0.71%的EER，在95%召回率下误报率为0.14%，与类别条件模型（0.23% EER）和判别式模型（0.55% EER）相当。重要的是，我们的fake-only建模方法无需对真实音乐进行密度估计，而且不同于real-only建模，它给出的分数确实能区分真实音乐与AI音乐。"
+        },
+        {
+          "t": "p",
+          "x": "我们还量化了以往研究中鲜有报告的误报率，记录了可复现性方面的局限，并表明没有任何一种建模方向能迁移到未见过的生成器，由此揭示了分布内准确率、跨生成器泛化与低FPR三者之间的权衡。"
+        }
+      ]
+    },
+    "music/ace-music-v1-flash-local": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ACE Music v1 Flash是ACE Music v1专为本地推理训练的版本；ACE Music v1在Artificial Analysis人声排行榜上位列第一。它基于Qwen3.5 2B 改造成的循环transformer构建，能在用户自己的机器上以快于播放的速度流式生成整首歌曲。开源、免费、本地优先。"
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
+          "cap": "十一个系统的WildSongBench综合指数与首段音频生成时间对比"
+        },
+        {
+          "t": "p",
+          "x": "一条提示词即可生成整首歌曲：最长10分钟、48 kHz立体声，可用30种语言演唱或生成纯音乐。首段音频在RTX 5090上4.4秒后输出，在M5 Max上为10.7秒；一首3分40秒的歌曲55秒即可完成。它可在Apple silicon、NVIDIA、AMD、Vulkan或CPU上运行，最低支持8 GB笔记本GPU。"
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
+          "cap": "在本地运行的acemusic页面"
+        },
+        {
+          "t": "p",
+          "x": "在WildSongBench上，Flash的SongBench得分为6.582，在开放权重模型中最高，领先得分6.494的YuE2；Q3O提示遵循得分为4.791。三个模型串联运行：循环语言模型、DSpark草稿模型，以及带卷积解码器的2B DiT。"
+        },
+        {
+          "t": "p",
+          "x": "源代码采用Apache License 2.0许可；模型权重依据ACE Music v1 Flash Community License Agreement发布。v0.1.0于12月11日发布，v0.1.1于12月12日发布。"
+        }
+      ]
     }
   }
 }

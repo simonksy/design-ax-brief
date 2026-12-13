@@ -16200,6 +16200,161 @@
           "cap": "Blender previs to the finished shot."
         }
       ]
+    },
+    "design/sitepeel-designmd-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+        },
+        {
+          "t": "p",
+          "x": "DESIGN.md is a Markdown file that describes a design system in a format Google published with Stitch, so an AI coding agent builds to a spec instead of a vibe. Sitepeel, which surfaced on Product Hunt on December 13, 2026, generates that file by measuring a real website."
+        },
+        {
+          "t": "p",
+          "x": "Paste a link into the free generator at sitepeel.dev and it measures what is actually rendered: computed colours, the type scale, spacing, corner radii, shadows and hover states. You get a visual style guide plus a DESIGN.md that passes the official linter. The library holds 409 ready-made brand files."
+        },
+        {
+          "t": "p",
+          "x": "A free Chrome extension puts 15 tools in one dock on any page, including pages behind a login. There is also a free MCP server, so your coding agent can fetch a public site’s DESIGN.md, clone prompt, fonts, colours and tech stack itself."
+        },
+        {
+          "t": "p",
+          "x": "Sitepeel says a generated DESIGN.md is an independent measurement of a public page, not the site’s official design system. Use it to learn and to prototype, not to ship a clone of someone else’s brand."
+        }
+      ]
+    },
+    "design/mixfont-slop-sans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Mixfont hand-drew lettering of the kind seen on posters made with AI to create the typeface ‘Slop Sans.’ Mixfont introduces it with a joke: “Now people can use the font AI likes best, too.” To keep the slightly off proportions and rough feel of each letter, the maker designed and reviewed every character by hand."
+        },
+        {
+          "t": "p",
+          "x": "The typeface’s character also shows in its specimen text. The regular weight carries the answer “It depends on your goals,” and the bold weight the self-introduction “I am a large language model.” The italic specimen ends with the question “Would you like another example?” The letterforms come from image-generating AI, and the sentences set in them borrow a chatbot’s tone."
+        },
+        {
+          "t": "p",
+          "x": "Slop Sans moves the lettering stuck in posters into editable text. Designers can type any phrase, then adjust the weight from 200 to 700 and change the slant. It contains 322 characters in total, including upper- and lowercase Latin letters, numerals and accented Latin characters. Hangul is not supported."
+        },
+        {
+          "t": "p",
+          "x": "On the official page, visitors can change the size and letter spacing of the same sentence, or pick a single glyph from the character map to view it large. Mixfont distributes Slop Sans for free under the SIL Open Font License."
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/sans-ai-rmit-typeface": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "‘Sans AI’ is a typography-based security tool that separates the visible letterforms from the code behind them to block unauthorized AI data collection. It was launched by the School of Media and Communication at RMIT University in Australia and ‘Public Letters,’ a type design studio in Helsinki, Finland, in collaboration with the Australian Writers’ Guild (AWG) and TBWA Melbourne."
+        },
+        {
+          "t": "video",
+          "yt": "Zg4Y4iAKcc4"
+        },
+        {
+          "t": "p",
+          "x": "Designed by Eino Korkala and Daniel Coull, Sans AI maps the glyphs shown on screen to different Unicode values. When text is protected with the Chrome extension or a dedicated converter, each character is assigned a random code and a cloned web font is generated for that document alone. People read the letters normally, but AI bots that collect sentences by code value scrape only gibberish."
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+          "cap": "A graphic visualizing how text set in Sans AI is collected by AI crawling bots as undecipherable gibberish. Source: RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "In form, it revives a 1960s monospaced typeface for the IBM ‘Selectric’ typewriter and matches the metrics of Courier. It comes in 4 styles with a set of 395 characters that includes special characters for Australian Aboriginal languages, and all conversion runs only on the user’s computer, with no external server."
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+          "cap": "The step of dragging over the text to protect and right-clicking to scramble and hide its character codes. Source: RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "It cannot stop screen captures, and its conflict with accessibility features such as screen readers remains an open problem. RMIT is working to improve screen reader compatibility and, until then, recommends that the typeface not be used in learning materials for its students."
+        }
+      ]
+    },
+    "design/cintoo-ai-studio-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo has introduced AI Studio and a Model Context Protocol (MCP) connector to help industrial teams connect engineering drawings with 3D scans of their facilities."
+        },
+        {
+          "t": "p",
+          "x": "The connector allows users to connect existing AI assistants to reality capture and BIM/CAD data, find assets using natural-language queries and automate quality control and asset management workflows."
+        },
+        {
+          "t": "p",
+          "x": "AI Studio enables teams to build and host custom applications within Cintoo, sharing them with colleagues and contractors under their existing permissions."
+        },
+        {
+          "t": "p",
+          "x": "The company’s initial contextualization applications are designed for oil and gas facilities. They read piping and instrumentation diagrams, identify equipment in 3D scans and link drawing tags to physical assets."
+        },
+        {
+          "t": "p",
+          "x": "Engineers can select a valve on a drawing and view its location in the scanned facility alongside related documentation. Teams can review and correct the results at each stage."
+        },
+        {
+          "t": "p",
+          "x": "Dominique Pouliquen, CEO of Cintoo: “Our customers already have AI assistants that they use and trust but these lack an accurate picture of their sites.”"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo says applications built in AI Studio can operate without consuming large language model tokens each time they are used, while project data remains within its platform."
+        },
+        {
+          "t": "p",
+          "x": "The company has established an AI Solutions Team in Europe and the US to support customers with their initial projects. Several oil and gas companies have already participated in early access, according to Cintoo."
+        }
+      ]
+    },
+    "design/google-synthid-c2pa-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
+          "cap": "Image: Google"
+        },
+        {
+          "t": "p",
+          "x": "Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made."
+        },
+        {
+          "t": "p",
+          "x": "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets used in the image, and a timeline of changes to the file."
+        },
+        {
+          "t": "p",
+          "x": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”"
+        }
+      ]
     }
   }
 }

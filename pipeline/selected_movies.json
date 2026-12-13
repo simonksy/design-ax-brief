@@ -1,96 +1,106 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "movies",
   "items": [
     {
-      "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
-      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
-      "source": "Variety",
-      "published_iso": "2026-12-12T07:32:44+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=563&crop=1",
-      "excerpt": "At the 8th Hainan Island International Film Festival the China Film Archive showed in-house AI-assisted restoration software (automated restoration, manual touch-ups, final review) aimed at restoring at a scale beyond human capacity, while the Thai Film Archive warned AI can invent details that contradict a film's historical record.",
+      "rank": 1,
+      "title": "Joe Carnahan Called AI \"Invaluable\" To Writing 'Bad Boys 5'",
+      "url": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+      "source": "Deadline",
+      "published_iso": "2026-12-13T00:18:58+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+      "excerpt": "Joe Carnahan, co-writer of 'Bad Boys for Life', says he is writing 'Bad Boys 5' and that AI (Claude, used as a research assistant) 'has been invaluable', helping him finish a draft in about three and a half weeks, while acknowledging 'the danger' of AI. Also covered by Variety (12-12).",
       "tool": "Movies",
+      "category": "movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "A national film archive is rolling out its own AI restoration pipeline while a peer archive warns about invented detail. It sets out the speed-versus-fidelity trade-off for anyone doing restoration or remastering work."
+      "rationale": "A named studio-franchise screenwriter says on the record that he uses an AI assistant to draft a script. It's a new first-hand account of AI in screenwriting, and the angle has had little coverage."
     },
     {
-      "title": "Beyond Fest Declares \"We'd Rather Fold\" Than Spotlight AI-Generated Films: \"Creative Theft\"",
-      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+      "rank": 2,
+      "title": "AI-Enhanced Screenwriting Tool Screenburn Draws 600 Writers",
+      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
       "source": "Deadline",
-      "published_iso": "2026-12-12T03:58:32+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-      "excerpt": "The Los Angeles genre festival Beyond Fest said on X it would rather fold and never screen another movie than support 'creative theft repackaged as AI filmmaking', taking a stand as Fincher, Soderbergh and Scorsese normalize AI use.",
+      "published_iso": "2026-12-03T12:12:06+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+      "excerpt": "More than 600 writers and five microdrama studios used the Screenburn AI screenwriting software during its beta; founders Katharina Gellein Viken and Charles Kriel are opening it up widely and expect larger studios and production companies to join.",
       "tool": "Movies",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "rationale": "A major LA genre festival has taken a public no-AI stance on programming. Filmmakers using generative tools now face one more festival gate when planning submissions."
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors' human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge",
-      "published_iso": "2026-12-12T12:00:00+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
-      "excerpt": "Verge essay on the AI 'Desi Batman' fan film, arguing AI fan films lack the charm of traditionally made low-budget fan films. Commentary; fan films a saturated angle.",
-      "tool": "Movies",
+      "category": "movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "Uses the AI 'Desi Batman' fan film to show what fully generated fan work loses compared with scrappy practical fan films. That is a craft lesson for indie filmmakers deciding how much of a project to hand over to generation."
+      "rationale": "Follow-up with a new action: the tool moves from beta to general availability, with beta numbers (600 writers, 5 studios). Writers can try it now."
     },
     {
-      "title": "'Harry Potter' Director Mark Mylod Says \"Not One Gigabyte\" Of AI Has Been Used In HBO Series",
-      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
-      "source": "Deadline",
-      "published_iso": "2026-12-08T12:36:44+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024",
-      "excerpt": "HBO 'Harry Potter' director Mark Mylod said the creative team has not used generative AI on the series, a no-AI production statement ahead of its Christmas Day launch.",
+      "rank": 3,
+      "title": "Gen Z Is Least Comfortable With Hollywood Writers Using AI, Study Shows",
+      "url": "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/",
+      "source": "Variety",
+      "published_iso": "2026-12-09T20:07:01+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+      "excerpt": "An NRG study finds Americans are broadly OK with AI being used in filmmaking but reject AI-written scripts, and Gen Z is the least comfortable of all.",
       "tool": "Movies",
+      "category": "movies",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "rationale": "A new NRG audience study with its own data on how far viewers accept AI in each part of filmmaking (fine overall, but not for scripts). It's a different study from the TheWrap 11-22 piece and the IndieWire 12-12 poll."
+    },
+    {
+      "rank": 4,
+      "title": "Does the U.K. Need a Tax Credit for Commercials in the Age of AI?",
+      "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-11T11:30:03+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+      "excerpt": "At Focus 2026 in London, BFI and university experts argued that UK commercials production needs its own tax credit as global competition grows and generative AI eats into live-action ad shoots.",
+      "tool": "Movies",
+      "category": "movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "One of the year's biggest series has publicly declared it used no AI, which signals that no-AI provenance is becoming a marketing point for prestige productions."
+      "rationale": "A policy and production-economics angle: generative AI is cutting into live-action commercial shoots, and BFI-backed voices now want a tax credit for them. It's a fresh story and adds a fourth outlet."
     },
     {
-      "title": "Why Does AI Keep Turning Women Into Pin-Ups?",
-      "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-      "excerpt": "Image models trained on centuries of male-made imagery keep sexualizing women; the CEO of Liquid Studios argues women must take control of the technology while it's still being built. Feature/opinion.",
+      "rank": 5,
+      "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
+      "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
+      "source": "IndieWire",
+      "published_iso": "2026-12-09T19:39:11+00:00",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=650",
+      "excerpt": "IndieWire analysis comparing what David Ellison (Skydance), Kevin Feige (Marvel) and Ted Sarandos (Netflix) each said about AI in the same week, and the different company agendas behind their remarks.",
       "tool": "Movies",
+      "category": "movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "Looks at a concrete bias in image and video models (sexualized defaults for women) that character and costume designers using generative tools run into and must correct for. It adds a craft-and-bias angle alongside today's policy picks."
+      "rationale": "Puts the AI positions of three studio and streamer heads side by side. Ellison's and Sarandos's remarks have not been carded before, and the piece shows where each studio is heading. It also adds a fifth outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/": {
-        "verdict": "new",
-        "nearest": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-        "new_action": ""
-      },
-      "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/": {
-        "verdict": "new",
-        "nearest": "https://www.animationmagazine.net/2026/11/manchester-animation-festival-announces-2026-winners-new-ai-policy/",
-        "new_action": ""
-      },
-      "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
-        "verdict": "new",
-        "nearest": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
-        "new_action": ""
-      },
-      "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/": {
-        "verdict": "new",
-        "nearest": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
-        "new_action": ""
-      },
-      "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/": {
+      "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
+        "new_action": "Screenburn ends its beta (600+ writers, 5 microdrama studios) and opens the tool widely to all writers and studios."
+      },
+      "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/": {
+        "verdict": "new",
+        "nearest": "https://www.thewrap.com/industry-news/tech/gen-z-hollywood-ai-opposition-films/",
+        "new_action": ""
+      },
+      "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/": {
+        "verdict": "new",
+        "nearest": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
+        "new_action": ""
       }
     },
-    "note": "SWAP pass: removed World Labs Atlas paper (https://www.worldlabs.ai/blog/atlas-paper). Per the orchestrator, Atlas already ran in games on 2026-11-08 and in movies on 2026-12-06 (The Verge). A technical paper about a product that has already been carded is not a new story, and a story may run in only one section. Replacement in the same slot: #11 The Verge essay on the AI 'Desi Batman' fan film (2026-12-12, freshest left, and it adds a fifth outlet). Its subject has not been carded; the nearest card is the 12-08 AWN Demon Slayer fan film, a different film, so the verdict is new. Rejected for the slot: #3 Born of the Tide (same story as the 12-08 sedaily Kling card); #13 SynthID (assigned to design); #4/#8 Fincher/'Cliff Booth' cluster c3 (commentary and exec remarks only, no new action beyond the 11-22 and 12-01 cards); #9 IndieWire (re-analysis of the carded Feige remarks); #6 THR shorts Q&A ('Dear Upstairs Neighbors' already carded); #10 Engadget Brad Bird (AI only incidental in the interview); #12 Screen Daily Godzilla (Dec 2, older, and the same no-AI statement type as the Harry Potter pick). Outlets: Variety, Deadline x2, The Verge, THR (4 distinct). Orchestrator should grep published_urls.json/archive.json for 'Desi Batman' and 'ai-desi-batman' before roll, since the curator has only Read access."
+    "note": "Re-curation swap: removed #9 Curious Refuge 'BUILD VIRTUAL WORLDS WITH PROJECT GENIE'. It's a tutorial on DeepMind's Genie world model, which GAMES already carded on 2026-11-20 (https://deepmind.google/blog/genie-4-is-now-available/), so it would be the same story in a second section with no new action. Replaced with #5 IndieWire Ellison/Feige/Sarandos. Its history_match is the 12-08 Feige card, and only that one of the three remarks has been carded; the Ellison and Sarandos remarks and the three-way comparison are new. Earlier drops still stand: #3 Born of the Tide/Kling (same film as the 12-08 SEDaily card; curator_brief forbids it); #2 Variety Fincher column (likely-repeat commentary on the 11-22/12-01 Cliff Booth cards); #7 Val Kilmer clip (would be a third Deadline card, over the 2-per-outlet cap). Outlets in the final 5: Deadline x2, Variety, THR, IndieWire."
   }
 }

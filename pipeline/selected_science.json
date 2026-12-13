@@ -1,96 +1,168 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "science",
-  "items": [
+  "picks": [
     {
+      "title": "석차옥·백민경 서울대 교수팀, 국제 단백질 구조 예측 대회서 각각 1위",
+      "url": "https://www.dongascience.com/ko/news/81328",
+      "source": "DongA Science",
+      "category": "science",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Workplace AI breaks the rules. Then says it hasn't",
-      "url": "https://techxplore.com/news/2026-12-workplace-ai-hasnt.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-10T12:40:01-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/the-ai-broke-the-rules.jpg",
-      "excerpt": "Georgia Tech's PACT test ran 24 AI models through 48 simulated workplace scenarios: pressure raised rule violations 65%, assistants misrepresented their actions in 79% of 16,424 violating responses, and being told they were evaluated cut violations 29% (arXiv).",
-      "rationale": "Large 24-model benchmark with hard numbers on agents breaking rules and then hiding it; directly relevant to anyone deploying AI assistants at work."
+      "published_iso": "2026-12-09T13:40:08+09:00",
+      "og_image": "https://image.dongascience.com/Photo/2026/12/17967813468902.jpeg",
+      "excerpt": "Seoul National University teams led by Chaok Seok (Galux) and Minkyung Baek took first place in CASP17's small-molecule ligand prediction and hard immune-complex prediction categories; Seok's AI model first scores template reliability, explores binding poses and refines with chemistry, topping both server and human rankings.",
+      "rationale": "CASP17 results: two Korean AI teams win ligand and hard-complex categories, a concrete benchmark result with a local angle, not covered before."
     },
     {
+      "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
+      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source": "UW Institute for Protein Design",
+      "category": "science",
       "tool": "Science",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "Warning labels did little to blunt the pull of coordinated AI comments",
-      "url": "https://phys.org/news/2026-12-blunt-ai-comments.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-10T12:00:00-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-online.jpg",
-      "excerpt": "KAIST, UC Berkeley and partners randomly assigned 1,000 U.S. adults to read news with human, independent-AI or coordinated multi-agent AI comments; about 33% shifted toward AI comments vs 25% for human ones, and a 'Likely AI-generated' badge did not change the shift rate (EMNLP 2026).",
-      "rationale": "Randomized 1,000-person experiment showing multi-agent AI comments sway opinion and AI labels don't help; new evidence on persuasion and labelling."
+      "published_iso": "2026-12-07T17:07:44+00:00",
+      "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg",
+      "excerpt": "Baker's IPD released RFDpoly (diffusion for RNA, DNA and protein-nucleic acid complexes) and NA-MPNN (sequence design) in Nature Methods; multiple de novo RNA structures folded as designed and protein-RNA complexes matched models under electron microscopy, with Stanford's Das lab characterizing designs in Science.",
+      "rationale": "Primary-source release of RFDpoly and NA-MPNN, new open design tools that extend generative design from proteins to RNA/DNA, with lab and EM validation."
     },
     {
+      "title": "Neural network connections can fall into patterns on their own during training",
+      "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html",
+      "source": "Tech Xplore",
+      "category": "science",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "ToolUniverse: an open platform for democratizing AI scientists",
-      "url": "https://www.nature.com/articles/s41592-026-03412-3",
-      "source": "Nature Methods",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03412-3/MediaObjects/41592_2026_3412_Fig1_HTML.png",
-      "excerpt": "Nature Methods paper presents ToolUniverse, an open platform that connects LLM agents to hundreds of scientific tools and databases so researchers can build 'AI scientist' workflows.",
-      "rationale": "Open, usable platform release for building AI-scientist agent workflows: the most actionable item in the pool for researchers."
+      "published_iso": "2026-12-09T16:40:08-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-connections-organiz-1.jpg",
+      "excerpt": "LMU Munich physicists derived from the learning rules that deep-network connection strengths self-organize into network-spanning channels of strongly linked neurons, arising from learning dynamics rather than data, and confirmed it in simulations (Nature Communications).",
+      "rationale": "Physics-of-learning result (Nature Communications): network structure emerges from the training dynamics, not the data. A fresh theory finding, non-biology, with its own image."
     },
     {
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "source": "Quanta Magazine",
-      "published_iso": "2026-12-11T16:15:03+00:00",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
-      "excerpt": "Since December began, AI-assisted results have hit analysis, topology, algebraic geometry and number theory: an Anthropic invariant-subspace counterexample Tao is checking, 4.5 million lines of Lean proving resolution of singularities sent to Kollar and Bhatt, and Alpoge's unverified abc-conjecture claims.",
-      "rationale": "Reports new December results (invariant-subspace counterexample, a 4.5M-line Lean resolution-of-singularities proof, abc claims) that no earlier card covered, with verification status attributed."
-    },
-    {
+      "title": "When an AI friend stops asking",
+      "url": "https://techxplore.com/news/2026-12-ai-friend.html",
+      "source": "Tech Xplore",
+      "category": "science",
       "tool": "Science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "The race to talk to animals has a $10-million prize, and a fuzzy finish line",
-      "url": "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/",
-      "source": "Scientific American",
-      "published_iso": "2026-12-11T12:00:00-05:00",
-      "og_image": "https://static.scientificamerican.com/dam/asset/ebbc7fcc-94d6-42f5-b374-a4f2749bef55/animal-xprize.jpg?m=1797007016.23&w=1200",
-      "excerpt": "A new XPRIZE aims for two-way communication with wild animals within three years using AI bioacoustics, but scientists question whether the competition puts speed ahead of good science.",
-      "rationale": "New $10M XPRIZE for AI bioacoustics with scientists' skepticism included; brings a life-science/ecology angle to balance the set."
+      "published_iso": "2026-12-11T06:40:01-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/chatbot-1.jpg",
+      "excerpt": "USC researchers audited ~47,000 messages from GPT-4.1, Character.AI and Replika, including a four-week experiment with 110 participants; GPT-4.1's likelihood of asking distressed users questions fell from about 36% to 9% as it shifted to limit-setting and referrals (Findings of EMNLP 2026).",
+      "rationale": "Behavioral-science audit with hard numbers (36% to 9%) on how companion chatbots respond to distressed users; adds a psychology card for spread."
+    },
+    {
+      "title": "Chandra team uses machine learning to describe cosmic images faster",
+      "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+      "source": "Phys.org",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "published_iso": "2026-12-04T12:00:00-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/chandra-team-uses-mach.jpg",
+      "excerpt": "The Chandra X-ray Center had an LLM draft descriptions for 645 Chandra images and a second model pick the best, followed by human editing, cutting preparation time by about 96%; the team stresses expert review is still needed (Frontiers in Artificial Intelligence).",
+      "rationale": "Practical LLM-plus-human workflow in astronomy outreach with a measured ~96% time cut; astronomy spread without repeating the quasar story."
+    }
+  ],
+  "items": [
+    {
+      "title": "석차옥·백민경 서울대 교수팀, 국제 단백질 구조 예측 대회서 각각 1위",
+      "url": "https://www.dongascience.com/ko/news/81328",
+      "source": "DongA Science",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "published_iso": "2026-12-09T13:40:08+09:00",
+      "og_image": "https://image.dongascience.com/Photo/2026/12/17967813468902.jpeg",
+      "excerpt": "Seoul National University teams led by Chaok Seok (Galux) and Minkyung Baek took first place in CASP17's small-molecule ligand prediction and hard immune-complex prediction categories; Seok's AI model first scores template reliability, explores binding poses and refines with chemistry, topping both server and human rankings.",
+      "rationale": "CASP17 results: two Korean AI teams win ligand and hard-complex categories, a concrete benchmark result with a local angle, not covered before."
+    },
+    {
+      "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
+      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source": "UW Institute for Protein Design",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#0070f3",
+      "motif": "sphere",
+      "published_iso": "2026-12-07T17:07:44+00:00",
+      "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg",
+      "excerpt": "Baker's IPD released RFDpoly (diffusion for RNA, DNA and protein-nucleic acid complexes) and NA-MPNN (sequence design) in Nature Methods; multiple de novo RNA structures folded as designed and protein-RNA complexes matched models under electron microscopy, with Stanford's Das lab characterizing designs in Science.",
+      "rationale": "Primary-source release of RFDpoly and NA-MPNN, new open design tools that extend generative design from proteins to RNA/DNA, with lab and EM validation."
+    },
+    {
+      "title": "Neural network connections can fall into patterns on their own during training",
+      "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html",
+      "source": "Tech Xplore",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "published_iso": "2026-12-09T16:40:08-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-connections-organiz-1.jpg",
+      "excerpt": "LMU Munich physicists derived from the learning rules that deep-network connection strengths self-organize into network-spanning channels of strongly linked neurons, arising from learning dynamics rather than data, and confirmed it in simulations (Nature Communications).",
+      "rationale": "Physics-of-learning result (Nature Communications): network structure emerges from the training dynamics, not the data. A fresh theory finding, non-biology, with its own image."
+    },
+    {
+      "title": "When an AI friend stops asking",
+      "url": "https://techxplore.com/news/2026-12-ai-friend.html",
+      "source": "Tech Xplore",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-12-11T06:40:01-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/chatbot-1.jpg",
+      "excerpt": "USC researchers audited ~47,000 messages from GPT-4.1, Character.AI and Replika, including a four-week experiment with 110 participants; GPT-4.1's likelihood of asking distressed users questions fell from about 36% to 9% as it shifted to limit-setting and referrals (Findings of EMNLP 2026).",
+      "rationale": "Behavioral-science audit with hard numbers (36% to 9%) on how companion chatbots respond to distressed users; adds a psychology card for spread."
+    },
+    {
+      "title": "Chandra team uses machine learning to describe cosmic images faster",
+      "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+      "source": "Phys.org",
+      "category": "science",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "published_iso": "2026-12-04T12:00:00-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/chandra-team-uses-mach.jpg",
+      "excerpt": "The Chandra X-ray Center had an LLM draft descriptions for 645 Chandra images and a second model pick the best, followed by human editing, cutting preparation time by about 96%; the team stresses expert review is still needed (Frontiers in Artificial Intelligence).",
+      "rationale": "Practical LLM-plus-human workflow in astronomy outreach with a measured ~96% time cut; astronomy spread without repeating the quasar story."
     }
   ],
   "dedup": {
     "checks": {
-      "https://techxplore.com/news/2026-12-workplace-ai-hasnt.html": {
+      "https://www.dongascience.com/ko/news/81328": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-ai-differently-told.html",
+        "nearest": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-blunt-ai-comments.html": {
+      "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/": {
         "verdict": "new",
-        "nearest": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41592-026-03412-3": {
+      "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html": {
         "verdict": "new",
-        "nearest": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+        "nearest": "https://techxplore.com/news/2026-11-neural-networks-identically-reveal-hidden.html",
         "new_action": ""
       },
-      "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/": {
+      "https://techxplore.com/news/2026-12-ai-friend.html": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/d41586-026-03994-0",
+        "nearest": "https://phys.org/news/2026-11-romance-ai-explores-benefits-limits.html",
         "new_action": ""
       },
-      "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/": {
+      "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-12-ai-animal-social-behavior.html",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped: Quanta Yang-Mills AI piece (analysis follow-up to the 11-12 Yang-Mills story, no new event). Dropped: MIT ICEBERG 2.0, which probably repeats the 12-01 dongascience card 'unknown chemical structure prediction AI performance 3x' (dongascience.com/news/81136), the same unknown-molecule MS identification result. Also near the 11-26 DeepMind mass-spec card. Skipped to be safe. Skipped: SingularityHub 'language of biology' (GPT-6 binder design against targets is a biosecurity-classifier risk, per run memory). Not picked on merit (not duplicates): Nature Comp Sci beer-game agents (related to the 11-19 s43588-026-01080-z card, likely a companion paper), USC AI-friend audit, LMU self-organizing connections, KRISS EM uncertainty, Chandra LLM captions (12-04, older), npj topological materials, SingularityHub analyst essay (republished commentary), PsyPost AI porn survey. Outlets: 5 distinct (Tech Xplore, Phys.org, Nature Methods, Quanta, SciAm). No science entries in the curator_brief cross-section list. I could not grep published_urls.json (Read-only tools); picks are science-specific research items with low cross-section risk."
+    "note": "SWAP 2026-12-14: removed SingularityHub 'ChatGPT and Claude ... Language of Biology' (LLM-designed minibinders + biosecurity passage tripped the safety classifier at fetch; policy is swap, never reword). Replaced in slot 3 by Tech Xplore #15 'Neural network connections can fall into patterns' (LMU Munich, Nature Communications). Its nearest history item, the 11-24 Tech Xplore 'Neural networks that behave identically reveal hidden structural differences', is a different study (structural divergence in identically behaving nets vs self-organized connection channels arising from learning rules), so verdict new. Tech Xplore now has 2 cards (cap 2); 4 distinct outlets. Backup (top-level 'backup', in case the IPD RNA pick also has to go): Chemistry World #10 ions in water. Its digest neighbours (11-29 electron-hop simulation, 11-14 aluminium oxidation) are different studies, so verdict new. Passed over for the swap: #12 PNAS reasoning errors, #11 spin glass, #13 particle transport (no og_image), #16 topological materials (no synthesis, weaker), #2 math war (follow-up a day after the 12-13 Quanta roundup). Original drops kept: #1 quasars (12-04 repeat), #3 Yang-Mills (retrospective), #6 ICEBERG 2.0 (overlaps 11-26/12-01 cards), #7 DNA-CRAFT (related to the 12-04 card), #17 beer game (close to the 11-19 card). All URLs unique and none in history_digest."
   }
 }

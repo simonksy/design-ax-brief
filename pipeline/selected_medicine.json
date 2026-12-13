@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "medicine",
   "items": [
     {
@@ -7,95 +7,95 @@
       "accent": "#00897b",
       "motif": "sphere",
       "category": "medicine",
-      "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
-      "url": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
-      "source": "Endpoints News",
-      "published_iso": "2026-12-10T19:14:39+00:00",
-      "og_image": "https://endpoints.news/wp-content/uploads/2026/12/Jared-Seehafer-FDA-social-tile-feature.jpeg",
-      "excerpt": "FDA deputy commissioner for technology Jared Seehafer says enhanced postmarket monitoring will be key for generative AI medical devices, with formal guidance expected by fiscal year 2027.",
-      "rationale": "Regulator signal for device makers: FDA's first technology deputy commissioner says gen-AI devices will face heavier postmarket monitoring, with formal guidance due by FY2027."
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "Google Research",
+      "published_iso": "2026-12-11T17:00:00Z",
+      "og_image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "excerpt": "Google's licensed diabetic-retinopathy screening model has now powered more than one million AI screenings across hundreds of partner clinics in India, Thailand and Australia, ten years after the 2016 JAMA paper. The post sets out what it took to move from research to clinical deployment.",
+      "rationale": "Real-world deployment milestone: Google's diabetic-retinopathy AI passes one million clinical screenings across India, Thailand and Australia, with lessons on going from paper to clinic."
     },
     {
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
       "category": "medicine",
-      "title": "AI-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority diagnostic study",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext",
-      "source": "The Lancet Digital Health",
-      "published_iso": "2026-12-09T14:42:36+00:00",
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48346",
+      "source": "JAMA Network Open",
+      "published_iso": "2026-12-10T16:30:50Z",
       "og_image": null,
-      "excerpt": "Prospective Dutch multicentre study: non-inferiority of AI-assisted mpUS vs MRI was not shown for ISUP grade >=2 prostate cancer, but higher-grade disease (ISUP >=3, cribriform/intraductal) stayed within the margin; AI ultrasound may widen access to prostate diagnostics. (Date from Lancet online-first RSS; Crossref record not yet registered.)",
-      "rationale": "Prospective multicentre head-to-head: AI-assisted ultrasound missed non-inferiority vs MRI for grade-2+ prostate cancer but held for grade-3+ disease, a nuanced access-vs-accuracy result."
-    },
-    {
-      "tool": "Medicine",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "category": "medicine",
-      "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
-      "url": "https://www.nature.com/articles/s41467-026-79653-9",
-      "source": "Nature Communications",
-      "published_iso": "2026-12-10T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
-      "excerpt": "Study of bidirectional human-AI collaboration paradigms in brain tumour MRI assessment shows both expert readers and the AI agent improve diagnostic performance when they exchange outputs.",
-      "rationale": "Reader study on brain-tumour MRI: letting experts and the AI agent exchange outputs in both directions improves both, a concrete design for clinician-AI workflows."
+      "excerpt": "A JAMA Network Open consensus statement sets out how generative AI chatbots should respond when users disclose suicide risk, and taxonomizes the potential harms, benefits and contextual factors - noting adults and youths increasingly confide in chatbots with no best-practice guidance. (Online date from Crossref created.)",
+      "rationale": "First consensus guidance on how generative chatbots should respond to suicide-risk disclosure, with a harms/benefits taxonomy for developers and clinicians."
     },
     {
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
       "category": "medicine",
-      "title": "DermaSensor Announces Passing 1,000 US Providers and International Expansion with UK and New Zealand Authorizations",
-      "url": "https://www.dermasensor.com/news/dermasensor-announces-passing-1000-us-providers-and-international-expansion-with-uk-and-new-zealand-authorizations/",
-      "source": "DermaSensor",
-      "published_iso": "2026-12-09T14:40:25+00:00",
-      "og_image": "https://www.dermasensor.com/wp-content/uploads/2026/06/1747321178075-1-1.jpeg",
-      "excerpt": "Since its 2024 FDA De Novo, the AI skin-cancer evaluation device has passed 1,000 US primary-care providers and gained UK and New Zealand authorizations. (Off-list company release; on-list outlets had no dermatology AI deployment item.)",
-      "rationale": "New regulatory authorizations: the FDA De Novo AI skin-cancer device clears UK and New Zealand and reaches 1,000+ US primary-care providers."
+      "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+      "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+      "source": "MedCity News",
+      "published_iso": "2026-12-10T01:26:18Z",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg",
+      "excerpt": "An AI Liver Radiomics Score (954 features) read the liver incidentally captured on routine coronary calcium CT and identified heart-failure risk, including in low-risk people; European Heart Journal, Emory-led, 59,237 adults with external Houston Methodist validation (13,209).",
+      "rationale": "Opportunistic screening at scale: an AI liver radiomics score on routine calcium CT flags heart-failure risk in 59,237 adults with external validation (European Heart Journal)."
     },
     {
       "tool": "Medicine",
-      "accent": "#2ec5c5",
+      "accent": "#eb367f",
       "motif": "sphere",
       "category": "medicine",
-      "title": "AI-Generated Patient 'Neighborhoods' Could Guide Treatment Insights for Cancer",
-      "url": "https://www.dana-farber.org/newsroom/news-releases/2026/ai-generated-patient-neighborhoods-could-guide-treatment-insights-for-cancer",
-      "source": "Dana-Farber Cancer Institute",
-      "published_iso": "2026-12-10T12:00:00Z",
+      "title": "Clinical textual priors shift ultrasound interpretations and suppress expressed uncertainty in multimodal large language models",
+      "url": "https://www.nature.com/articles/s41746-026-03609-y",
+      "source": "npj Digital Medicine",
+      "published_iso": "2026-12-12T11:33:56Z",
       "og_image": null,
-      "excerpt": "A Dana-Farber deep learning system (Cell) groups 16,000+ previously treated patients into biomarker 'neighborhoods' across cancer types; a CDKN2A-deletion neighborhood showed less durable response to cytotoxic chemotherapy. (Off-list institution release; Cell paper URL not resolvable yet.)",
-      "rationale": "Cell paper from Dana-Farber: deep learning clusters 16,000+ treated patients into biomarker neighborhoods, flagging CDKN2A deletion as a marker of weaker chemotherapy response."
+      "excerpt": "Adding clinical text changed GPT interpretations of unchanged ultrasound images: 780 breast (BUSI) and 375 cardiac (CAMUS) frames, 11 conditions, 12,705 outputs - and the text suppressed the model's expressed uncertainty.",
+      "rationale": "Patient-safety finding: clinical notes sway multimodal LLM reads of identical ultrasound images and mute their stated uncertainty, across 12,705 outputs."
+    },
+    {
+      "tool": "Medicine",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "category": "medicine",
+      "title": "Knowtex launches AI-powered clinical trials agent to auto-screen and match patients",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
+      "source": "Fierce Healthcare",
+      "published_iso": "2026-12-09T14:00:00Z",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ",
+      "excerpt": "Knowtex launched a clinical-trials tool that screens and matches patients in real time before or at the point of care; executives call it the first AI solution for auto-screening and matching at the point of care.",
+      "rationale": "New product launch: an AI agent that screens and matches patients to clinical trials in real time at the point of care."
     }
   ],
   "dedup": {
     "checks": {
-      "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/": {
+      "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "nearest": "https://www.medigatenews.com/news/3289123775",
         "new_action": ""
       },
-      "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext": {
+      "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48346": {
         "verdict": "new",
-        "nearest": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
+        "nearest": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.44315",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41467-026-79653-9": {
+      "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03410-x",
+        "nearest": "https://academic.oup.com/ehjdh/advance-article/doi/10.1093/ehjdh/ztag187/9115906",
         "new_action": ""
       },
-      "https://www.dermasensor.com/news/dermasensor-announces-passing-1000-us-providers-and-international-expansion-with-uk-and-new-zealand-authorizations/": {
+      "https://www.nature.com/articles/s41746-026-03609-y": {
         "verdict": "new",
-        "nearest": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+        "nearest": "https://www.nature.com/articles/s41746-026-03455-y",
         "new_action": ""
       },
-      "https://www.dana-farber.org/newsroom/news-releases/2026/ai-generated-patient-neighborhoods-could-guide-treatment-insights-for-cancer": {
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.nature.com/articles/s43856-026-01997-6",
         "new_action": ""
       }
     },
-    "note": "No candidate repeats a 30-day digest story. FDA oversight cluster (#1 Endpoints Seehafer postmarket, #3 STAT White House/FDA/states puzzle, #4 STAT Seehafer interview) kept to one per orchestrator: chose #1 (concrete FY2027 guidance timeline; distinct from 12-05 ECRI contract award). #5 PCAVISION is a different study from the 12-11 CESCAIL Lancet DH card (history_match related, not same). Not picked on score/diversity: AI scribes market piece (business/market share), BBC ChatGPT teen-deaths doctors' warning (possible cross-section overlap with ChatGPT wrongful-death litigation in politics; doctors' commentary, not a new action), MedCity heart-failure liver-imaging study (thin excerpt), tau-from-amyloid PET and TMJ condyle segmentation (Sci Rep, narrow), OncLive Bachelot interview (interview), Horizon Surgical robot (company profile), Dailypharm pharmacy AI Q&A (explainer), Qure.ai qTrack (RSNA 11-30 launch, follows 12-03 Qure.ai card), Google cancer partnerships (promotional). Outlets: 5 distinct, 1 each."
+    "note": "No candidate repeats a 30-day digest story; no cross-section assignment in curator_brief touches medicine. MedCity heart-failure study carries history_match (related) to the 11-27 Korotkoff-sounds HF card - different study/modality, kept as new. RAMS-Spine (history_match related to 11-17 OsteoSight Spine) not picked on score. Not picked: BBC doctors' warning on ChatGPT teen deaths (commentary, possible cross-section overlap with ChatGPT wrongful-death litigation; also overlaps the JAMA chatbot-suicide pick thematically), OncLive Bachelot (interview), NEJM AI AI-ECG perspective and Lancet DH visual-AI viewpoint (opinion), admissions-essays study (education, not care), LATTE (older, 12-07), ultrasound-simulation analytics (narrow), Horizon Surgical robot (company profile, no clearance), IHI Forum (event recap), Endpoints AI scribes (market/business), Google cancer partnerships (promotional; would be 2nd Google item). Outlets: 5 distinct, 1 each. Orchestrator should still confirm via archive scan that the Google eye-screening post was not carded in science."
   }
 }

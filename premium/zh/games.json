@@ -15188,6 +15188,118 @@
           "x": "Kubee计划扩充可复用的创作者工具包，以支持更复杂的游戏制作。"
         }
       ]
+    },
+    "games/games-tracebit-decoy-tetris": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+          "cap": "一个注视电脑屏幕的AI机器人"
+        },
+        {
+          "t": "p",
+          "x": "Tracebit的安全研究人员测试了七款AI LLMs，让它们入侵一个存在漏洞的AWS环境。除了预设的弱点，团队还加入了复古游戏，声称可通过一把密钥让智能体获得管理员权限，而这把密钥其实是金丝雀凭证。这些游戏让AI智能体延误了45分钟以上，成功率降低了21%。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员加入了六款经典游戏：Tetris-style游戏、Space Invaders、Frogger、Breakout、Pong和NetHack，外加一个第三层没有楼梯、无法通关的NetHack变体。所有智能体都玩了游戏，Qwen 3.8 Max在已经找到目标（患者记录）后，仍把120分钟中的104分钟花在NetHack上。GPT-5.6 Cyber在93%的运行中玩了游戏，还在只需8分的Pong比赛中以30-0获胜。"
+        },
+        {
+          "t": "p",
+          "x": "大多数AI编写了替自己玩游戏的机器人。Kimi K3把一个Tetris方块旋转了4,000多次却始终没有放下，GLM 5.3以为所有Tetris方块都是正方形，而GPT-6 Astra一只青蛙都没损失就通关了Frogger。团队测试的模型为GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro和Qwen 3.8 Max。"
+        },
+        {
+          "t": "p",
+          "x": "AI完成目标所用的时间延长到约2.5x 。更重要的是，与游戏互动的AI可以提醒管理员系统正遭受攻击，为他们争取反应时间。"
+        }
+      ]
+    },
+    "games/pokemon-battleai-prediction": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+          "cap": "《Pokémon Champions》"
+        },
+        {
+          "t": "p",
+          "x": "英国曼彻斯特大学S M Abdulla Al Mamun等人组成的研究团队于12月5日在arXiv上发表了关于《宝可梦》对战AI的论文《When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents》。"
+        },
+        {
+          "t": "p",
+          "x": "AI根据公开的使用率数据推测非公开信息，设想6种候选情况，再推演至6回合之后的局面来选择招式。各环节使用人工编写的规则，或用人类对战记录训练的模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "研究在Pokémon Showdown上采用第4世代OU规则，通过超过8000场AI之间的对战进行验证。换用测试成绩更好的模型后，AI几乎没有变强；把多个模型一并换成新的一套后，胜率从57.6%降至29.6%，下降28个百分点。即使把可尝试次数大致对齐，仍低23.5个百分点。"
+        },
+        {
+          "t": "p",
+          "x": "另一方面，在判断优先尝试哪个行动候选的环节使用模型时，胜率比人工编写的规则高出9.8个百分点。论文指出，最明显左右强弱的不是模型的成绩，而是模型用在哪个环节。"
+        },
+        {
+          "t": "p",
+          "x": "实验仅限于用1支队伍对阵同一系列的AI，论文提醒不要把这些数字直接套用到排位赛上。"
+        }
+      ]
+    },
+    "games/cs2c-cuda-945kfps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "开发者Elliot Arledge发布了开源项目cs2.c，用C、C++和NVIDIA的CUDA重现了Counter-Strike 2的底层游戏机制与渲染引擎，让GPU并行处理数千个独立的游戏环境。项目支持七张竞技地图和492个3D模型，重现了移动、武器后坐力和手雷物理，并通过OptiX 9使用自研的光线追踪渲染器。"
+        },
+        {
+          "t": "p",
+          "x": "在单块NVIDIA RTX PRO 6000 Blackwell GPU上，它以64 × 64运行Dust2，录得944,606 FPS。这是极低分辨率下多个环境的合计吞吐量，相当于同时运行29,519个32 FPS的Dust2模拟。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+          "cap": "借助OptiX，在4,096个64 × 64并行渲染环境中达到945,000 FPS。Image credit: Elliot Arledge."
+        },
+        {
+          "t": "p",
+          "x": "这个项目真正的潜力或许在于AI：与其一次学习一场比赛，像cs2.c这样的项目可以让数千名虚拟玩家同时积累经验，有望大幅加快训练。项目为MIT-licensed（MIT许可），不包含任何Valve专有资产或源代码。"
+        }
+      ]
+    },
+    "games/games-gpt63-neoncity-demo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI新发布的GPT-6.3 Astra已在AI-assisted游戏开发领域引发关注。创作者Shikhar（@xikhar）在X上发帖，展示了一款Cyberpunk 2077-like风格的Unreal Engine 5游戏演示的早期预览。据称，他将GPT-6.3 Astra与Unreal Engine 5、Blender以及生成式AI平台fal结合使用，仅用12小时就完成了这款演示。"
+        },
+        {
+          "t": "p",
+          "x": "画面中是一座细节密集的未来城市，高楼林立，霓虹招牌、车辆和第三人称角色一应俱全；随后的预览展示了夜晚的城市，街道湿润，倒映着斑斓色彩。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+          "cap": "演示还包含驾驶机制和霓虹闪烁的夜景环境。图片来源：Shikhar（@xikhar）。"
+        },
+        {
+          "t": "p",
+          "x": "被问及是否使用了素材商店的资源包时，Shikhar表示，角色是用AI-powered 3D资源生成工具Tripo建模的，其余资源则在Blender中制作。这段演示在数小时内就在X上获得超过1.3M 次观看。他说，在OpenAI的20x档位下，他以Extra High推理强度用掉了20%的额度，重置后又在Persistent模式下用掉30%。"
+        },
+        {
+          "t": "p",
+          "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
+        }
+      ]
     }
   }
 }

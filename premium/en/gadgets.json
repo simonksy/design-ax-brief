@@ -16246,6 +16246,140 @@
           "x": "Roborock and Dreame have shown arms attached to robot vacuums, but Nariyawala says Droid isn’t a robot vacuum and doesn’t replace Matic. It is closer to a humanoid in shape, and its height appears to let it reach coffee tables and even counters. Droid is scheduled to debut at CES next month."
         }
       ]
+    },
+    "gadgets/lg-2027-agentic-tvs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+          "cap": "LG G5 OLED TV"
+        },
+        {
+          "t": "p",
+          "x": "LG is betting big on TV AI again, even though some owners may not want more of it. LG says agentic AI is the main theme for its 2027 TVs, which it will show at The Preview in Las Vegas from January 4 to 8. LG says the AI can anticipate your next need and offer help unprompted. It hasn’t named a model, spec, or price yet, or said whether you can turn the AI off."
+        },
+        {
+          "t": "p",
+          "x": "LG’s 2026 TVs already stack several AI tools, and its CES 2026 release says they integrate both Microsoft Copilot and Google Gemini."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "LG Preview 2027"
+        },
+        {
+          "t": "p",
+          "x": "The Copilot episode is the obvious warning sign: in December 2025, a webOS update added a Copilot shortcut that owners couldn’t delete. A January Circana survey found 35% of U.S. adults who know about AI in devices aren’t interested in it."
+        },
+        {
+          "t": "p",
+          "x": "LG says its layered LG Shield security setup keeps the whole experience safe and dependable, but doesn’t explain where the AI processes your data. Texas also sued LG over viewing-data collection, and LG’s U.S. arm settled in May; the deal requires a pop-up about its viewing-data agreement during setup on 2027 and later models."
+        },
+        {
+          "t": "p",
+          "x": "For now, LG hasn’t said which 2027 TVs get agentic AI, what they cost, or whether you can turn the AI off."
+        }
+      ]
+    },
+    "gadgets/nova-lake-npu-hp-elitebook": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+          "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
+        },
+        {
+          "t": "p",
+          "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
+        },
+        {
+          "t": "p",
+          "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+        },
+        {
+          "t": "p",
+          "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
+        },
+        {
+          "t": "p",
+          "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+          "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
+        }
+      ]
+    },
+    "gadgets/gemini-lab-bestbuy-stores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. This “team up” with Google builds on existing spaces for Google Nest and Chromebooks, with the latter now serving as Googlebook desks."
+        },
+        {
+          "t": "p",
+          "x": "The Gemini Lab is intended to give shoppers “another way to explore how Gemini can help them plan, create, play and get things done across the devices they use every day.” Design-wise, we see the same wooden aesthetic found in Google Stores."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Demos include planning a trip or event across a Pixel phone or Googlebook, using Gemini on a Googlebook to turn ideas into games, transforming photos with natural-language prompts and Nano Banana, and Google Health experiences built with Gemini."
+        },
+        {
+          "t": "p",
+          "x": "Featured devices include the “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV and Googlebooks from HP, Dell and Lenovo.”"
+        },
+        {
+          "t": "p",
+          "x": "The first Gemini Labs are “open at select Best Buy stores, including Los Angeles, Chicago and Miami, with additional locations coming by the end of the year.”"
+        }
+      ]
+    },
+    "gadgets/hdcp-firmware-keys-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+          "cap": "Image credit: Samsung"
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.x, the copy protection on HDMI links, has been cracked with private keys extracted from Samsung, LG, and Asus monitor firmware, as detailed by Xusheng Li on the Binary Ninja blog. His AI agent went through 814 firmware images for 303 monitor models, discovering 12 private keys that, with a development board posing as a monitor, allow decryption of protected video."
+        },
+        {
+          "t": "p",
+          "x": "Li, of Vector 35, didn't set out to break HDCP: his initial foray with ChatGPT was meant to see if monitors report what's on screen like smart TVs do. Handshake tests confirmed the Pixio PX278 Wave and Samsung U32J590 use exposed keys; Pixio is working on a fix."
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.x also needs LC128, a 16-byte secret every device shares. The agent rooted a used OnePlus 7 Pro in about 5.5 hours to help get it."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+          "cap": "Image credit: Tom's Hardware"
+        },
+        {
+          "t": "p",
+          "x": "Li then had his agent write HDCP into an AMD/Xilinx ZCU104 FPGA board from scratch, which took more than 24 hours. All 12 keys passed the check; Li says it also captured Netflix in 4K in Safari."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+        },
+        {
+          "t": "p",
+          "x": "No keys have been revoked and DCP declined to answer Li. Blocking these 12 could cut off legitimate owners of these monitors from legal 4K and other protected playback."
+        }
+      ]
     }
   }
 }
