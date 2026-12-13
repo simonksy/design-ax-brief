@@ -1,6 +1,31 @@
-{"date":"2026-12-13","section":"politics","media":[
-{"id":"nspm19-si-cyber-memo","type":"svg"},
-{"id":"newsom-rsi-shutoff-order","type":"image","src":"pipeline/media/newsom-rsi-shutoff-order.png"},
-{"id":"maryland-ai-attack-emergency","type":"image","src":"pipeline/media/maryland-ai-attack-emergency.jpg"},
-{"id":"armenia-chatbot-verdicts-hks","type":"image","src":"pipeline/media/armenia-chatbot-verdicts-hks.jpg"},
-{"id":"taiwan-sovereign-ai-2gw","type":"image","src":"pipeline/media/taiwan-sovereign-ai-2gw.jpg"}]}
+{
+  "date": "2026-12-14",
+  "section": "politics",
+  "media": [
+    {
+      "id": "politics-copyright-office-hr1520",
+      "type": "image",
+      "src": "pipeline/media/politics-copyright-office-hr1520.jpg"
+    },
+    {
+      "id": "meity-ai-framework-draft",
+      "type": "image",
+      "src": "pipeline/media/meity-ai-framework-draft.jpg"
+    },
+    {
+      "id": "nj-ai-crime-liability-bill",
+      "type": "image",
+      "src": "pipeline/media/nj-ai-crime-liability-bill.jpg"
+    },
+    {
+      "id": "polybuzz-google-child-suit",
+      "type": "image",
+      "src": "pipeline/media/polybuzz-google-child-suit.jpg"
+    },
+    {
+      "id": "cheongwadae-ai-call-guideline",
+      "type": "image",
+      "src": "pipeline/media/cheongwadae-ai-call-guideline.jpg"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "marketing",
   "items": [
     {
@@ -7,95 +7,95 @@
       "category": "marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "title": "American Express plugs its offers into ChatGPT's shopping conversations",
-      "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
+      "title": "Amazon lets AI agents create and delete advertising audiences",
+      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
       "source": "PPC Land",
-      "published_iso": "2026-12-12T17:44:28+01:00",
-      "og_image": "https://ppc.land/content/images/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
-      "excerpt": "American Express launched an Amex Offers plugin in ChatGPT (announced Dec 11) that lets eligible US cardholders find and enroll in card-linked merchant offers mid-chat; once connected, ChatGPT can proactively suggest personalized offers while users research purchases.",
-      "rationale": "New launch: card-linked merchant promotions surfaced proactively inside AI shopping chats — a new promo channel merchants funding Amex Offers now reach."
+      "published_iso": "2026-12-13T19:16:12Z",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+      "excerpt": "On Dec 10 Amazon opened six Audiences operations in Amazon Ads API v1 to all developers and added create/update/delete audience tools to its Amazon Ads MCP server, so AI agents can build and remove targeting audiences. Query and lookalike audiences work across sponsored ads and Amazon DSP; dataset, behavioral and event-based audiences are DSP-only; beta, deletions permanent.",
+      "rationale": "Follow-up to the 11-26 Amazon Ads MCP upgrade card: the Dec 10 release adds new audience create/update/delete tools, so AI agents can now build and permanently delete targeting audiences. That changes how retail-media targeting gets run."
     },
     {
       "tool": "Marketing",
       "category": "marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Triton Digital runs the AI sales agent so audio publishers don't have to",
-      "url": "https://ppc.land/triton-digital-runs-the-ai-sales-agent-so-audio-publishers-dont-have-to/",
+      "title": "IAB Tech Lab proposes 47 new labels for the content ads run beside",
+      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
       "source": "PPC Land",
-      "published_iso": "2026-12-12T17:58:05+01:00",
-      "og_image": "https://ppc.land/content/images/2026/12/triton-digital-tap-agentic-adcp-audio-seller-agent-microphone-approval-stamp.jpg",
-      "excerpt": "Triton Digital's TAP Agentic (launched Dec 10) lets broadcasters and podcasters sell direct campaigns to advertisers' AI buying agents through a Triton-run Seller Agent built on the Ad Context Protocol, handling discovery, media-buy creation, creative submission and reporting, with publishers approving every buy and creative.",
-      "rationale": "Concrete sell-side agentic-buying product for audio/podcast inventory on AdCP — buyers' agents can now transact direct audio buys."
+      "published_iso": "2026-12-13T20:28:29Z",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+      "excerpt": "IAB Tech Lab's draft Content Taxonomy 3.2 adds 47 categories (Crime, Disasters, Law) plus GumGum-written inclusion/exclusion rules designed as prompt context and fine-tuning material so LLMs classify pages consistently for brand-suitability ad placement; comments open until Jan 8, 2027.",
+      "rationale": "Industry-standard draft written for LLMs to classify pages for brand suitability, with a comment deadline (Jan 8, 2027) that ad-tech and brand-safety teams can act on."
     },
     {
       "tool": "Marketing",
       "category": "marketing",
       "accent": "#f5a623",
       "motif": "frame",
-      "title": "The rise of AI scam marketing",
-      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
-      "source": "Digiday",
-      "published_iso": "2026-12-11T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp",
-      "excerpt": "AI-generated scam ads and fake storefronts surged this holiday season; Visa blocked 75% more payment-related scams by dollar value on Black Friday versus last year.",
-      "rationale": "Brand-safety/ad-fraud angle with fresh holiday data (Visa +75%) on AI-generated scam ads and storefronts impersonating brands."
+      "title": "\"뉴턴도 쇼핑에 빠뜨렸다\"…이커머스 광고판 흔드는 AI",
+      "url": "https://www.inews24.com/view/2036600",
+      "source": "아이뉴스24",
+      "published_iso": "2026-12-14T06:00:00+09:00",
+      "og_image": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+      "excerpt": "11번가는 생성형 AI로 만든 그랜드십일절 광고로 집행 예산을 전년 대비 32% 줄이고도 조회수 1900만회(+111%), VTR 2배, SNS CTR 3배를 기록했다. G마켓은 AI가 노출·입찰가를 자동 조정하는 'AI Product Ads'를, 카페24는 자사몰 관리자에서 챗GPT 광고 운영을 붙였다.",
+      "rationale": "Hard Korean numbers on an AI-made ad campaign (11번가: 32% less budget, +111% views, 3x CTR) and G마켓's new AI-bidding ad product."
     },
     {
       "tool": "Marketing",
       "category": "marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "Chewy's AI Referrals Convert Better Than SEO So Far, CEO Says",
-      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
-      "source": "Search Engine Journal",
-      "published_iso": "2026-12-11T06:30:40+00:00",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg",
-      "excerpt": "Chewy's CEO says AI-referred traffic is converting better than organic search so far, even as organic traffic still grew last quarter and AI referrals rose quickly from a small base.",
-      "rationale": "Named-retailer conversion data comparing AI-assistant referrals with organic search — evidence for shifting acquisition budget toward AI surfaces."
+      "title": "AI 쓸수록 마일리지 쌓여 쇼핑몰 등서 활용할수도",
+      "url": "https://www.mk.co.kr/news/it/12233047",
+      "source": "매일경제",
+      "published_iso": "2026-12-13T17:30:05+09:00",
+      "og_image": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "excerpt": "정부가 15일 정식 출시하는 무료 국민 AI 서비스 '모두의 AI'에 사용량·데이터 제공에 따라 쇼핑몰 등에서 쓰는 마일리지 보상을 검토 중이다. 광고와 고도화 기능 유료화는 허용했지만 광고를 어디에 얼마나 붙일지, 이용자 데이터를 광고에 쓸 수 있는지 기준은 아직 공개되지 않았다.",
+      "rationale": "Korea's state-backed free AI service launches Dec 15 with ads permitted and shopping-mileage rewards under review — a new AI-assistant ad surface for Korean advertisers, though its ad and data rules are still undisclosed."
     },
     {
       "tool": "Marketing",
       "category": "marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "title": "'집토끼 지켜라' vs '올라타자'…유통가, AI 비서에 엇갈린 셈법",
-      "url": "https://www.yna.co.kr/view/AKR20261211177300030",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-13T06:03:01+09:00",
-      "og_image": "https://img6.yna.co.kr/photo/cms/2026/12/11/36/PCM20261211000036990_P4.jpg",
-      "excerpt": "에이전틱 커머스 확산 속 쿠팡은 외부 AI 에이전트 접근을 막고(앱 내 검색광고 노출 감소 우려), G마켓·11번가·무신사·CJ온스타일은 메타 뮤즈·오픈AI 닷츠에 판매 채널로 합류하는 등 국내 유통가 전략이 폐쇄형·개방형·독자형으로 갈렸다.",
-      "rationale": "Korean retail split on AI agents (Coupang blocks to protect in-app search ads; G마켓/11번가/무신사/CJ온스타일 join Muse/Dots) — local retail-media angle."
+      "title": "'The stuff works': WPP's CTO says agentic buying is now a commercial problem, not a tech one",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+      "source": "Digiday",
+      "published_iso": "2026-12-11T05:01:00+00:00",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
+      "excerpt": "WPP's buying agent is ready to start trading, its CTO says, but the market of seller agents it is meant to trade with still needs developing - the bottleneck for agentic media buying is now commercial terms, not technology.",
+      "rationale": "The largest holding company says its buying agent is ready to trade and that commercial terms with seller agents, not technology, are now the bottleneck. This is the weakest of the five picks."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/": {
-        "verdict": "new",
-        "nearest": "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/",
-        "new_action": ""
-      },
-      "https://ppc.land/triton-digital-runs-the-ai-sales-agent-so-audio-publishers-dont-have-to/": {
+      "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/": {
         "verdict": "follow-up",
-        "nearest": "https://ppc.land/triton-digitals-seller-agent-books-otrium-audio-campaign-in-minutes/",
-        "new_action": "Dec 10 general launch of TAP Agentic: Triton now runs the Seller Agent on AdCP as a product open to any broadcaster/podcaster publisher (discovery, media-buy creation, creative submission, reporting, publisher approval of every buy), beyond the single Otrium/Talpa pilot booking carded 10-30."
+        "nearest": "https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/",
+        "new_action": "Dec 10 release: Amazon opened six Audiences operations in Amazon Ads API v1 to all developers and added new create/update/delete audience tools to the Amazon Ads MCP server (beta, deletions permanent). The 11-26 card only announced the optional Dec 8 MCP version upgrade."
       },
-      "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/": {
+      "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-fake-websites",
+        "nearest": "https://ppc.land/iab-europe-gives-publishers-a-90-day-plan-for-ai-bots-deals-and-ads/",
         "new_action": ""
       },
-      "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/": {
+      "https://www.inews24.com/view/2036600": {
         "verdict": "new",
-        "nearest": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+        "nearest": "https://www.etnews.com/20261209000368",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261211177300030": {
+      "https://www.mk.co.kr/news/it/12233047": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261130000307",
+        "nearest": "https://www.etnews.com/20261205000099",
+        "new_action": ""
+      },
+      "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/": {
+        "verdict": "new",
+        "nearest": "https://digiday.com/media-buying/ai-is-turning-ad-tech-into-a-fight-for-the-brain-behind-the-buy/",
         "new_action": ""
       }
     },
-    "note": "No candidate was a repeat of a published story. Re-check: the orchestrator's archive scan found the 10-30 Triton Seller Agent / Otrium pilot card. Today's Triton pick is kept as a follow-up, because TAP Agentic's Dec 10 general product launch for all audio publishers is a new release beyond that one pilot booking. Skipped: #9 Smart Bidding help-doc update (follows the 12-07 Smart Bidding card; curator brief says skip). #10 ChatGPT Business Hub opened to more businesses (follows the 11-22 card; organic listing with no paid placement, so out of marketing scope). #3 Microsoft Ads Dec newsletter (related to the 11-24 Pinterest x Microsoft card; would also be a third PPC Land pick). #4 Meta Muse paid-acquisition / stalled growth (Sensor Tower data, but Muse has been carded many times and the piece is business analysis). #5 and #6 Digiday agentic-buying commentary/interview (no new release; the theme was covered by the 12-11 Butler/Till and 11-16 Digiday cards). #8 Veylan (vendor pitch profile). #12 SharkNinja and #13 Rent the Runway (weaker company case studies; Rent the Runway comes from an earnings report). Outlets: PPC Land x2, Digiday, SEJ, Yonhap. Cross-section: no marketing pick appears in the orchestrator's 12-13 cross-section list. The curator could not grep published_urls.json (Read/Write tools only), so the orchestrator's post-curation archive scan should confirm."
+    "note": "Re-judged after the orchestrator's archive scan: the Amazon audiences pick is about the same Amazon Ads MCP server as the 11-26 card, which only announced the optional Dec 8 version upgrade. The new article reports a separate Dec 10 release: Audiences operations in Ads API v1 opened to all developers, and audience create/update/delete tools added to the MCP server. It is kept as a follow-up with nearest set to the 11-26 card. No candidate was a near-verbatim repeat. The inews24 roundup mentions Cafe24's ChatGPT ads (carded 12-10), but its main news is new: 11번가's AI-made campaign results and G마켓's AI Product Ads. It is about ads, unlike the 12-13 Yonhap story on retailers joining Muse/Dots. The WPP CTO interview is history_match 'related' to the 11-16 Digiday card and on the theme of the 12-11 Butler/Till card, but it reports WPP's own agent status, so it is kept as new and is the weakest pick. Skipped: #8 Smart Bidding help-doc update (follows the 12-07 card; brief says skip). #6 Meta Muse ad spend / stalled growth (Muse carded 12-07/12-08/12-11/12-12; this is business analysis of Meta promoting its own app, so AI is incidental to the marketing angle). #2 Amazon change-log audit gap (would be a 3rd PPC Land pick, over the ≤2 cap). #5 Digiday agencies/programmatic analysis (commentary, overlaps the WPP pick and the 12-06 AdCP card). #7 Ulta CMO interview (evergreen interview). Outlets: PPC Land x2, Digiday, 아이뉴스24, 매일경제. 모두의 AI could also be read as policy; check that politics did not pick the same mk.co.kr/모두의 AI story."
   }
 }

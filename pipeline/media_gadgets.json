@@ -1,31 +1,6 @@
-{
- "date": "2026-12-13",
- "section": "gadgets",
- "media": [
-  {
-   "id": "hdcp-firmware-keys-agent",
-   "type": "image",
-   "src": "pipeline/media/hdcp-firmware-keys-agent.jpg"
-  },
-  {
-   "id": "rokid-color-glasses",
-   "type": "image",
-   "src": "pipeline/media/rokid-color-glasses.jpg"
-  },
-  {
-   "id": "motorola-camera-earbuds",
-   "type": "image",
-   "src": "pipeline/media/motorola-camera-earbuds.jpg"
-  },
-  {
-   "id": "openai-device-delay-2026",
-   "type": "image",
-   "src": "pipeline/media/openai-device-delay-2026.jpg"
-  },
-  {
-   "id": "google-calling-cards-nanobanana",
-   "type": "image",
-   "src": "pipeline/media/google-calling-cards-nanobanana.jpg"
-  }
- ]
-}
+{"date":"2026-12-14","section":"gadgets","media":[
+{"id":"germany-pld-ai-liability","type":"image","src":"pipeline/media/germany-pld-ai-liability.jpg"},
+{"id":"lg-2027-agentic-tvs","type":"image","src":"pipeline/media/lg-2027-agentic-tvs.jpg"},
+{"id":"nova-lake-npu-hp-elitebook","type":"image","src":"pipeline/media/nova-lake-npu-hp-elitebook.jpg"},
+{"id":"gemini-lab-bestbuy-stores","type":"image","src":"pipeline/media/gemini-lab-bestbuy-stores.jpg"}
+]}

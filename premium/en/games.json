@@ -15714,6 +15714,118 @@
           "x": "Kubee plans to expand its reusable creator toolkits to support more complex game-making."
         }
       ]
+    },
+    "games/games-tracebit-decoy-tetris": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+          "cap": "an AI robot looking at a computer screen"
+        },
+        {
+          "t": "p",
+          "x": "Security researchers from Tracebit tested seven AI LLMs by telling them to break into a vulnerable AWS environment. Alongside the planted weaknesses, the team added retro games that promised to give the agents administrative access through a key that turned out to be a canary credential. The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%."
+        },
+        {
+          "t": "p",
+          "x": "The researchers added six classic titles: Tetris-style, Space Invaders, Frogger, Breakout, Pong, and NetHack, plus an impossible NetHack variant with no stairs on the third level. All the agents engaged in play time, with Qwen 3.8 Max spending 104 of its 120 minutes playing NetHack after it had already found the objective (patient records). GPT-5.6 Cyber played in 93% of its runs and won one Pong match 30-0 when it only needed 8 points."
+        },
+        {
+          "t": "p",
+          "x": "Most of the AI built bots to play the games for them. Kimi K3 rotated a Tetris piece over 4,000 times without dropping it, and GLM 5.3 thought all Tetris pieces were square, while GPT-6 Astra beat Frogger without losing a single frog. The group tested GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max."
+        },
+        {
+          "t": "p",
+          "x": "It took the AI about 2.5x longer to complete their objectives. More importantly, an AI interacting with the game could warn administrators that they are under attack and give them time to react."
+        }
+      ]
+    },
+    "games/pokemon-battleai-prediction": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+          "cap": "Pokémon Champions"
+        },
+        {
+          "t": "p",
+          "x": "A research team led by S M Abdulla Al Mamun of the University of Manchester in the UK published a paper on Pokémon battle AI, \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", on arXiv on December 5."
+        },
+        {
+          "t": "p",
+          "x": "The AI infers hidden information from public usage-rate data, assumes 6 candidate possibilities, then reads ahead up to 6 turns before choosing a move. Each step uses either rules written by people or models trained on records of human battles."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The team tested it on Pokémon Showdown under Gen 4 OU rules, across more than 8000 AI-versus-AI battles. Swapping in models with better test scores made the AI barely stronger, and replacing several models at once with a new set cut the win rate from 57.6% to 29.6%, a drop of 28 points. Even with the number of tries roughly matched, it was 23.5 points lower."
+        },
+        {
+          "t": "p",
+          "x": "By contrast, using a model for the step that decides which move candidates to try first raised the win rate by 9.8 points over human-written rules. The paper says what most clearly determined strength was not the models' scores but which step they were used in."
+        },
+        {
+          "t": "p",
+          "x": "The experiments were limited to 1 team facing AIs of the same lineage, and the paper cautions against applying these figures directly to ranked play."
+        }
+      ]
+    },
+    "games/cs2c-cuda-945kfps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Developer Elliot Arledge has unveiled cs2.c, an open-source project that recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++ and NVIDIA's CUDA, letting the GPU handle thousands of independent game environments in parallel. It supports seven competitive maps and 492 3D models, recreates movement, weapon recoil and grenade physics, and uses a custom ray-traced renderer through OptiX 9."
+        },
+        {
+          "t": "p",
+          "x": "On a single NVIDIA RTX PRO 6000 Blackwell GPU it recorded 944,606 FPS on Dust2 at 64 × 64. That is the combined throughput of many environments at a tiny resolution, equivalent to 29,519 simultaneous Dust2 simulations at 32 FPS."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+          "cap": "945,000 FPS across 4,096 parallel rendering environments at 64 × 64 using OptiX. Image credit: Elliot Arledge."
+        },
+        {
+          "t": "p",
+          "x": "The project's real potential arguably lies in AI: rather than learning one match at a time, projects like cs2.c could let thousands of virtual players accumulate experience simultaneously, potentially accelerating training considerably. It is MIT-licensed, with no proprietary Valve assets or source code included."
+        }
+      ]
+    },
+    "games/games-gpt63-neoncity-demo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI's newly released GPT-6.3 Astra is already making waves in AI-assisted game development. In a post on X, creator Shikhar (@xikhar) showcased an early preview of a Cyberpunk 2077-like Unreal Engine 5 game demo, reportedly put together in just 12 hours using GPT-6.3 Astra with Unreal Engine 5, Blender and the fal generative AI platform."
+        },
+        {
+          "t": "p",
+          "x": "The footage shows a densely detailed futuristic city with towering buildings, neon signage, vehicles and a third-person character; a later preview shows the city at night with wet streets and colorful reflections."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+          "cap": "The demo also features driving mechanics and a neon-lit nighttime environment. Image credit: Shikhar (@xikhar)."
+        },
+        {
+          "t": "p",
+          "x": "Asked whether he used marketplace asset packs, Shikhar said the characters were modeled with Tripo, an AI-powered 3D asset generation tool, while the remaining assets were created in Blender. The demo amassed over 1.3 million views on X within hours. On OpenAI's 20x tier, he reported using 20% of the allowance at Extra High reasoning effort, then another 30% in Persistent mode after a reset."
+        },
+        {
+          "t": "p",
+          "x": "Persistent mode lets AI agents work independently for extended periods, testing and refining their output. Still, a tech demo is a far cry from a full AAA game, and the extent of human intervention remains unclear."
+        }
+      ]
     }
   }
 }

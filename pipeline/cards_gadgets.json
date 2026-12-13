@@ -1,453 +1,573 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "gadgets",
   "cards": [
     {
-      "id": "hdcp-firmware-keys-agent",
-      "source_lang": "en",
+      "id": "germany-pld-ai-liability",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
-      "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
-      "mini_headline": "AI 에이전트, HDCP 키 뚫다",
+      "headline": "AI도 제조물로 본다\n독일 새 책임법 발효",
+      "body": "독일 새 제조물책임법이 발효돼 가전의 펌웨어·앱·AI도 결함 책임 대상이 됐다.",
+      "mini_headline": "AI도 제조물 책임",
       "tool": "Gadgets",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261213000103",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-            "cap": "이미지 출처: Samsung"
+            "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+            "cap": "EU 제조물책임지침(PLD) 주요 개편 내용"
           },
           {
             "t": "p",
-            "x": "HDMI 복제 방지 기술 HDCP 2.x가 뚫렸다. Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키 덕분이다. Xusheng Li가 Binary Ninja 블로그에 그 과정을 자세히 적었다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드에 이 키를 넣으면 보호된 영상이 풀린다."
+            "x": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업 영역을 확장하는 가운데 제품 판매 이후 품질관리 부담도 커질 전망이다."
           },
           {
             "t": "p",
-            "x": "Vector 35 소속 Li의 처음 목표는 HDCP가 아니었다. 그는 ChatGPT로 모니터가 스마트 TVs처럼 화면 내용을 밖으로 보고하는지부터 알아봤다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓴다는 사실이 확인됐고, Pixio는 지금 수정에 들어갔다."
+            "x": "13일 독일 연방정부 등에 따르면 유럽연합(EU)의 개정 제조물책임지침(PLD)을 반영한 독일의 새 제조물책임법이 9일 발효됐다. 이탈리아와 네덜란드도 같은 날 새 규정 시행에 들어갔다."
           },
           {
             "t": "p",
-            "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이 값을 얻으려고 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
+            "x": "EU가 1985년 도입한 제조물책임제도를 41년 만에 전면 개편한 데 따른 조치다. 9일부터 시장에 출시되는 제품이 적용 대상이다. 프랑스와 스페인 등 다른 EU 회원국뿐만 아니라 영국도 관련 법 개정을 추진하고 있다."
+          },
+          {
+            "t": "p",
+            "x": "이번 법 개정에 따라 EU에서는 제조물 범위가 물리적 제품에서 디지털 영역으로 확장된다. EU는 운영체제(OS)와 펌웨어, 앱, AI 등 SW 자체를 제조물로 명시했다. 제품 기능을 구현하는 데 필요한 디지털 서비스도 제조사 통제 범위에 있다면 제품 구성요소로 간주한다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-            "cap": "이미지 출처: Tom's Hardware"
+            "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+            "cap": "EU 제조물책임지침(PLD)의 회원국 국내법 전환 현황 (12월 9일 기준) - 자료:법무법인 페이그레 드링커(Faegre Drinker)"
           },
           {
             "t": "p",
-            "x": "다음 단계로 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했다. 24시간 넘게 걸린 작업이다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상까지 캡처했다고 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+            "x": "EU는 스마트TV를 대표 사례로 제시했다. TV제조사가 특정 동영상 앱을 제품 기능으로 광고했다면 소비자가 구매 이후 외부 사업자 홈페이지에서 앱을 내려받더라도 해당 앱 결함으로 발생한 피해에 대해 제조사와 앱 개발사 모두 배상책임을 질 수 있다. 스마트냉장고 온도를 원격으로 제어하는 서비스나 음성으로 가전을 조작하는 서비스도 제조물책임 적용 대상에 포함될 수 있다."
           },
           {
             "t": "p",
-            "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 12개 키를 막으면 해당 모니터를 정당하게 산 사람들이 합법적인 4K 등 보호 콘텐츠를 못 볼 수도 있다."
+            "x": "제품 판매 이후 발생한 결함에 대한 제조사 책임도 강화했다. 제조사가 제공하거나 승인한 SW 업데이트와 업그레이드, AI의 지속적인 학습에 따른 기능 변화 등이 결함 판단에 반영된다. 제품 안전성 유지에 필요한 보안 업데이트를 제공하지 않아 피해가 발생한 경우에도 책임을 피하기 어려워졌다."
+          },
+          {
+            "t": "p",
+            "x": "가전업계 플랫폼 사업 확대와 맞물려 파급력이 클 것으로 예상된다. EU 규제 강화로 플랫폼은 물론 SW까지 배상 범위가 확대된 만큼 플랫폼 개방에 따른 법적 책임과 외부 사업자 관리 부담도 커지게 됐다."
+          },
+          {
+            "t": "p",
+            "x": "실제 삼성전자는 지난달 스마트싱스 응용프로그램인터페이스(API)에 유료화 정책을 도입했다. 이달 15일부터는 유료 요금제에 가입하지 않은 외부 앱의 API 연동을 중단한다."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자 관계자는 “수익화 목적보다는 외부 사업자의 상업적 API 활용과 규제 강화에 대응하기 위한 차원”이라고 설명했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI agent pulls HDCP keys\nfrom monitor firmware",
-          "body": "An AI agent helped a researcher extract 12 HDCP 2.x keys from public firmware covering 303 monitor models.",
-          "mini_headline": "AI agent cracks HDCP keys",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "Image credit: Samsung"
-              },
-              {
-                "t": "p",
-                "x": "HDCP 2.x, the copy protection on HDMI links, has been cracked with private keys extracted from Samsung, LG, and Asus monitor firmware, as detailed by Xusheng Li on the Binary Ninja blog. His AI agent went through 814 firmware images for 303 monitor models, discovering 12 private keys that, with a development board posing as a monitor, allow decryption of protected video."
-              },
-              {
-                "t": "p",
-                "x": "Li, of Vector 35, didn't set out to break HDCP: his initial foray with ChatGPT was meant to see if monitors report what's on screen like smart TVs do. Handshake tests confirmed the Pixio PX278 Wave and Samsung U32J590 use exposed keys; Pixio is working on a fix."
-              },
-              {
-                "t": "p",
-                "x": "HDCP 2.x also needs LC128, a 16-byte secret every device shares. The agent rooted a used OnePlus 7 Pro in about 5.5 hours to help get it."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "Image credit: Tom's Hardware"
-              },
-              {
-                "t": "p",
-                "x": "Li then had his agent write HDCP into an AMD/Xilinx ZCU104 FPGA board from scratch, which took more than 24 hours. All 12 keys passed the check; Li says it also captured Netflix in 4K in Safari."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
-              },
-              {
-                "t": "p",
-                "x": "No keys have been revoked and DCP declined to answer Li. Blocking these 12 could cut off legitimate owners of these monitors from legal 4K and other protected playback."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
-          "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
-          "mini_headline": "AI 에이전트, HDCP 키 뚫다",
+          "headline": "AI도 제조물로 본다\n독일 새 책임법 발효",
+          "body": "독일 새 제조물책임법이 발효돼 가전의 펌웨어·앱·AI도 결함 책임 대상이 됐다.",
+          "mini_headline": "AI도 제조물 책임",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "이미지 출처: Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "EU 제조물책임지침(PLD) 주요 개편 내용"
               },
               {
                 "t": "p",
-                "x": "HDMI 복제 방지 기술 HDCP 2.x가 뚫렸다. Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키 덕분이다. Xusheng Li가 Binary Ninja 블로그에 그 과정을 자세히 적었다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드에 이 키를 넣으면 보호된 영상이 풀린다."
+                "x": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업 영역을 확장하는 가운데 제품 판매 이후 품질관리 부담도 커질 전망이다."
               },
               {
                 "t": "p",
-                "x": "Vector 35 소속 Li의 처음 목표는 HDCP가 아니었다. 그는 ChatGPT로 모니터가 스마트 TVs처럼 화면 내용을 밖으로 보고하는지부터 알아봤다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓴다는 사실이 확인됐고, Pixio는 지금 수정에 들어갔다."
+                "x": "13일 독일 연방정부 등에 따르면 유럽연합(EU)의 개정 제조물책임지침(PLD)을 반영한 독일의 새 제조물책임법이 9일 발효됐다. 이탈리아와 네덜란드도 같은 날 새 규정 시행에 들어갔다."
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이 값을 얻으려고 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
+                "x": "EU가 1985년 도입한 제조물책임제도를 41년 만에 전면 개편한 데 따른 조치다. 9일부터 시장에 출시되는 제품이 적용 대상이다. 프랑스와 스페인 등 다른 EU 회원국뿐만 아니라 영국도 관련 법 개정을 추진하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번 법 개정에 따라 EU에서는 제조물 범위가 물리적 제품에서 디지털 영역으로 확장된다. EU는 운영체제(OS)와 펌웨어, 앱, AI 등 SW 자체를 제조물로 명시했다. 제품 기능을 구현하는 데 필요한 디지털 서비스도 제조사 통제 범위에 있다면 제품 구성요소로 간주한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "이미지 출처: Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "EU 제조물책임지침(PLD)의 회원국 국내법 전환 현황 (12월 9일 기준) - 자료:법무법인 페이그레 드링커(Faegre Drinker)"
               },
               {
                 "t": "p",
-                "x": "다음 단계로 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했다. 24시간 넘게 걸린 작업이다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상까지 캡처했다고 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "x": "EU는 스마트TV를 대표 사례로 제시했다. TV제조사가 특정 동영상 앱을 제품 기능으로 광고했다면 소비자가 구매 이후 외부 사업자 홈페이지에서 앱을 내려받더라도 해당 앱 결함으로 발생한 피해에 대해 제조사와 앱 개발사 모두 배상책임을 질 수 있다. 스마트냉장고 온도를 원격으로 제어하는 서비스나 음성으로 가전을 조작하는 서비스도 제조물책임 적용 대상에 포함될 수 있다."
               },
               {
                 "t": "p",
-                "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 12개 키를 막으면 해당 모니터를 정당하게 산 사람들이 합법적인 4K 등 보호 콘텐츠를 못 볼 수도 있다."
+                "x": "제품 판매 이후 발생한 결함에 대한 제조사 책임도 강화했다. 제조사가 제공하거나 승인한 SW 업데이트와 업그레이드, AI의 지속적인 학습에 따른 기능 변화 등이 결함 판단에 반영된다. 제품 안전성 유지에 필요한 보안 업데이트를 제공하지 않아 피해가 발생한 경우에도 책임을 피하기 어려워졌다."
+              },
+              {
+                "t": "p",
+                "x": "가전업계 플랫폼 사업 확대와 맞물려 파급력이 클 것으로 예상된다. EU 규제 강화로 플랫폼은 물론 SW까지 배상 범위가 확대된 만큼 플랫폼 개방에 따른 법적 책임과 외부 사업자 관리 부담도 커지게 됐다."
+              },
+              {
+                "t": "p",
+                "x": "실제 삼성전자는 지난달 스마트싱스 응용프로그램인터페이스(API)에 유료화 정책을 도입했다. 이달 15일부터는 유료 요금제에 가입하지 않은 외부 앱의 API 연동을 중단한다."
+              },
+              {
+                "t": "p",
+                "x": "삼성전자 관계자는 “수익화 목적보다는 외부 사업자의 상업적 API 활용과 규제 강화에 대응하기 위한 차원”이라고 설명했다."
               }
             ]
           }
         },
-        "es": {
-          "headline": "Un agente de AI extrae claves\nHDCP del firmware de monitores",
-          "body": "Un agente de AI ayudó a un investigador a extraer 12 claves HDCP 2.x de firmware público de 303 modelos de monitor.",
-          "mini_headline": "Un agente de AI rompe las claves HDCP",
+        "en": {
+          "headline": "AI now counts as a product\nGermany's new liability law",
+          "body": "Germany's new product liability law is in force, making appliance firmware, apps and AI subject to defect liability.",
+          "mini_headline": "AI as a product",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "Imagen: Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "Key changes in the revised EU Product Liability Directive (PLD)"
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x, la protección anticopia de las conexiones HDMI, ha sido vulnerada con claves privadas extraídas del firmware de monitores de Samsung, LG y Asus, según detalla Xusheng Li en el blog de Binary Ninja. Su agente de AI revisó 814 imágenes de firmware de 303 modelos de monitor y halló 12 claves privadas que, junto con una placa de desarrollo que se hace pasar por monitor, permiten descifrar vídeo protegido."
+                "x": "Going forward, if consumers in Europe suffer harm from defects in software (SW) or applications (apps) delivered through smart TV sets and other devices, appliance makers will also be liable for damages. As Samsung Electronics, LG Electronics and other appliance makers expand into SW- and service-centered businesses, their quality-management burden after products are sold is expected to grow."
               },
               {
                 "t": "p",
-                "x": "Li, de Vector 35, no pretendía romper HDCP: su primera prueba con ChatGPT buscaba comprobar si los monitores informan de lo que aparece en pantalla, como hacen las smart TVs. Las pruebas de handshake confirmaron que el Pixio PX278 Wave y el Samsung U32J590 usan claves expuestas; Pixio trabaja en una solución."
+                "x": "According to the German federal government and others on the 13th, Germany's new product liability law, which reflects the European Union's (EU) revised Product Liability Directive (PLD), took effect on the 9th. Italy and the Netherlands also began applying their new rules on the same day."
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x también requiere LC128, un secreto 16-byte común a todos los dispositivos. Para ayudar a obtenerlo, el agente hizo root a un OnePlus 7 Pro usado en unas 5.5 horas."
+                "x": "The move follows the EU's complete overhaul, after 41 years, of the product liability regime it introduced in 1985. Products placed on the market from the 9th are covered. Besides other EU member states such as France and Spain, Britain is also pursuing changes to its law."
+              },
+              {
+                "t": "p",
+                "x": "With this revision, the scope of what counts as a product in the EU expands from physical goods to the digital realm. The EU explicitly defines SW itself, including operating systems (OS), firmware, apps and AI, as products. Digital services needed to deliver a product's functions are also treated as product components if they fall within the manufacturer's control."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "Imagen: Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "Status of member states' transposition of the EU Product Liability Directive (PLD) into national law (as of December 9) - Source: law firm Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "Después, Li hizo que su agente implementara HDCP desde cero en una placa FPGA AMD/Xilinx ZCU104, algo que llevó más de 24 horas. Las 12 claves superaron la verificación; Li afirma que también capturó Netflix en 4K en Safari."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "x": "The EU presented the smart TV as a representative case. If a TV maker advertised a particular video app as a product feature, both the maker and the app developer could be liable for damages caused by defects in that app, even if the consumer downloaded the app from a third party's website after purchase. Services that remotely control a smart refrigerator's temperature or operate appliances by voice could also fall under product liability."
               },
               {
                 "t": "p",
-                "x": "No se ha revocado ninguna clave y DCP declinó responder a Li. Bloquear estas 12 podría impedir a los propietarios legítimos de estos monitores la reproducción legal en 4K y de otros contenidos protegidos."
+                "x": "Manufacturers' liability for defects arising after a product is sold has also been strengthened. SW updates and upgrades provided or approved by the manufacturer, as well as changes in functionality from AI's continuous learning, will be factored into defect assessments. Manufacturers will also find it hard to avoid liability when harm results from failing to provide security updates needed to keep a product safe."
+              },
+              {
+                "t": "p",
+                "x": "The impact is expected to be significant given appliance makers' expanding platform businesses. With tighter EU rules extending liability to platforms and even SW, the legal liability that comes with opening platforms and the burden of managing third-party providers have both grown."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics, in fact, introduced a paid policy for its SmartThings application programming interface (API) last month. From the 15th of this month, it will cut off API integration for third-party apps that have not signed up for a paid plan."
+              },
+              {
+                "t": "p",
+                "x": "A Samsung Electronics official explained, “It is less about monetization and more about responding to third parties' commercial use of the API and to tighter regulation.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント、モニター\nファームからHDCP鍵抽出",
-          "body": "AIエージェントがモニター303機種の公開ファームからHDCP 2.x鍵12個を抽出した。",
-          "mini_headline": "AIエージェントがHDCP鍵を解読",
+          "headline": "AIも製造物に\nドイツ新責任法が発効",
+          "body": "ドイツ新製造物責任法が発効し、家電のファームウェアやアプリ、AIも欠陥責任の対象になった。",
+          "mini_headline": "AIも製造物責任",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "画像提供：Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "EU製造物責任指令(PLD)の主な改正内容"
               },
               {
                 "t": "p",
-                "x": "HDMI接続のコピー保護であるHDCP 2.xが、Samsung、LG、Asusのモニターファームウェアから抽出された秘密鍵によって破られた。Xusheng LiがBinary Ninjaのブログで詳しく説明している。彼のAIエージェントは303のモニター機種向けの814のファームウェアイメージを調べ、12個の秘密鍵を発見した。これらの鍵とモニターを装う開発ボードを組み合わせれば、保護された映像を復号できる。"
+                "x": "今後、欧州でスマートTVなどを通じて提供されるソフトウェア(SW)やアプリケーション(アプリ)の欠陥で消費者に被害が生じれば、家電メーカーも賠償責任を負うことになる。サムスン電子やLG電子など家電業界がSW・サービス中心に事業領域を広げる中、製品販売後の品質管理の負担も大きくなる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "Vector 35に所属するLiは、HDCPを破るつもりはなかった。ChatGPTを使った最初の試みは、モニターがスマートTVsのように画面の内容を報告しているかを確かめるためだった。ハンドシェイク試験で、Pixio PX278 WaveとSamsung U32J590が流出した鍵を使っていることが確認された。Pixioは修正に取り組んでいる。"
+                "x": "13日、ドイツ連邦政府などによると、欧州連合(EU)の改正製造物責任指令(PLD)を反映したドイツの新製造物責任法が9日に発効した。イタリアとオランダも同日、新たな規定の施行に入った。"
               },
               {
                 "t": "p",
-                "x": "HDCP 2.xにはLC128も必要だ。これは全デバイスが共有する16バイトの秘密値である。エージェントはその入手のため、中古のOnePlus 7 Proを約5.5時間でルート化した。"
+                "x": "EUが1985年に導入した製造物責任制度を41年ぶりに全面改正したことに伴う措置だ。9日以降に市場に投入される製品が適用対象となる。フランスやスペインなど他のEU加盟国だけでなく、英国も関連法の改正を進めている。"
+              },
+              {
+                "t": "p",
+                "x": "今回の法改正により、EUでは製造物の範囲が物理的な製品からデジタル領域へと広がる。EUはオペレーティングシステム(OS)やファームウェア、アプリ、AIなどSWそのものを製造物と明記した。製品の機能を実現するのに必要なデジタルサービスも、メーカーの管理範囲にあれば製品の構成要素とみなす。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "画像提供：Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "EU製造物責任指令(PLD)の加盟国における国内法化の状況(12月9日時点) - 出典:法律事務所Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "Liはその後、エージェントにAMD/Xilinx ZCU104 FPGAボードへHDCPをゼロから実装させ、24時間以上を要した。12個の鍵はすべて検証を通過し、LiによればSafariでNetflixを4K で取り込むこともできたという。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "x": "EUはスマートTVを代表例に挙げた。TVメーカーが特定の動画アプリを製品機能として宣伝していた場合、消費者が購入後に外部事業者のウェブサイトからそのアプリをダウンロードしたとしても、アプリの欠陥による被害についてメーカーとアプリ開発者の双方が賠償責任を負い得る。スマート冷蔵庫の温度を遠隔で制御するサービスや、音声で家電を操作するサービスも製造物責任の対象に含まれる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "鍵は一つも失効しておらず、DCPはLiへの回答を拒んだ。この12個を無効化すれば、これらのモニターの正規の所有者が、合法的な4K などの保護された再生をできなくなる可能性がある。"
+                "x": "製品販売後に生じた欠陥に対するメーカーの責任も強化した。メーカーが提供または承認したSWのアップデートやアップグレード、AIの継続的な学習による機能の変化なども欠陥の判断に反映される。製品の安全性維持に必要なセキュリティアップデートを提供せずに被害が生じた場合も、責任を免れるのは難しくなった。"
+              },
+              {
+                "t": "p",
+                "x": "家電業界のプラットフォーム事業拡大と相まって、影響は大きいとみられる。EUの規制強化でプラットフォームはもちろんSWにまで賠償範囲が広がったため、プラットフォーム開放に伴う法的責任や外部事業者の管理負担も大きくなった。"
+              },
+              {
+                "t": "p",
+                "x": "実際、サムスン電子は先月、SmartThingsのアプリケーションプログラミングインターフェース(API)に有料化方針を導入した。今月15日からは、有料プランに加入していない外部アプリのAPI連携を停止する。"
+              },
+              {
+                "t": "p",
+                "x": "サムスン電子の関係者は「収益化が目的というよりも、外部事業者による商業的なAPI利用と規制強化に対応するためだ」と説明した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体从显示器固件\n提取HDCP密钥",
-          "body": "AI智能体协助研究人员从覆盖303款显示器的公开固件中提取出12个HDCP 2.x密钥。",
-          "mini_headline": "AI智能体破解HDCP密钥",
+          "headline": "AI也算产品\n德国新责任法生效",
+          "body": "德国新产品责任法生效，家电的固件、应用和AI也被纳入缺陷责任范围。",
+          "mini_headline": "AI也负产品责任",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "图片来源：Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "EU产品责任指令(PLD)主要修订内容"
               },
               {
                 "t": "p",
-                "x": "HDMI连接所用的复制保护HDCP 2.x已被攻破，所用私钥提取自Samsung、LG和Asus显示器固件，Xusheng Li在Binary Ninja博客上详述了这一过程。他的AI智能体检查了303款显示器的814个固件镜像，发现了12个私钥；配合一块伪装成显示器的开发板，即可解密受保护的视频。"
+                "x": "今后在欧洲，如果通过智能TV等提供的软件(SW)或应用程序(应用)存在缺陷并给消费者造成损害，家电制造商也将承担赔偿责任。在三星电子、LG电子等家电企业以SW和服务为中心拓展业务的背景下，产品售后的质量管理负担预计也将加重。"
               },
               {
                 "t": "p",
-                "x": "就职于Vector 35的Li原本并非想破解HDCP：他最初借助ChatGPT，是想看看显示器是否会像智能TVs那样上报屏幕内容。握手测试证实，Pixio PX278 Wave和Samsung U32J590使用了已泄露的密钥；Pixio正在修复。"
+                "x": "据德国联邦政府等方面13日消息，反映欧盟(EU)修订版产品责任指令(PLD)的德国新产品责任法已于9日生效。意大利和荷兰也于同日开始施行新规。"
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x还需要LC128，这是所有设备共享的16字节密钥。为获取它，智能体用约5.5小时取得了一部二手OnePlus 7 Pro的最高权限。"
+                "x": "此举源于EU对其1985年引入的产品责任制度进行了41年来的首次全面改革。9日起投放市场的产品适用新规。除法国、西班牙等其他EU成员国外，英国也在推进相关法律的修订。"
+              },
+              {
+                "t": "p",
+                "x": "根据此次修法，EU的产品范围从实体产品扩展到数字领域。EU明确将操作系统(OS)、固件、应用、AI等SW本身列为产品。实现产品功能所需的数字服务，若处于制造商控制范围内，也被视为产品组成部分。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "图片来源：Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "EU产品责任指令(PLD)在各成员国转化为国内法的情况(截至12月9日) - 资料：Faegre Drinker律师事务所"
               },
               {
                 "t": "p",
-                "x": "随后，Li让智能体在AMD/Xilinx ZCU104 FPGA开发板上从零实现HDCP，耗时超过24小时。全部12个密钥均通过校验；Li称，它还在Safari中录下了4K Netflix画面。"
+                "x": "EU以智能TV作为典型案例。如果TV制造商将某款视频应用作为产品功能进行宣传，即使消费者在购买后从第三方网站下载该应用，对于该应用缺陷造成的损害，制造商和应用开发商都可能承担赔偿责任。远程控制智能冰箱温度的服务、以语音操控家电的服务也可能被纳入产品责任适用范围。"
+              },
+              {
+                "t": "p",
+                "x": "制造商对产品售出后出现的缺陷所负的责任也得到加强。制造商提供或批准的SW更新与升级、AI持续学习带来的功能变化等，都将纳入缺陷认定。因未提供维持产品安全所需的安全更新而造成损害的，制造商也难以免责。"
+              },
+              {
+                "t": "p",
+                "x": "结合家电企业扩大平台业务的趋势，预计影响将相当大。随着EU加强监管，赔偿范围从平台延伸至SW，开放平台带来的法律责任和第三方管理负担也随之加重。"
+              },
+              {
+                "t": "p",
+                "x": "事实上，三星电子上个月对SmartThings应用程序接口(API)推出了收费政策。从本月15日起，将停止未订阅付费套餐的第三方应用的API对接。"
+              },
+              {
+                "t": "p",
+                "x": "三星电子相关人士解释称：“这与其说是为了盈利，不如说是为了应对第三方对API的商业化使用以及监管加强。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La AI también es un producto\nNueva ley alemana en vigor",
+          "body": "La nueva ley alemana de responsabilidad del producto, ya vigente, cubre firmware, apps y AI de electrodomésticos.",
+          "mini_headline": "La AI, como producto",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "Principales cambios de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU"
+              },
+              {
+                "t": "p",
+                "x": "En adelante, si los consumidores en Europa sufren daños por defectos en software (SW) o aplicaciones (apps) ofrecidos a través de la smart TV y otros dispositivos, los fabricantes de electrodomésticos también deberán responder por los daños. A medida que Samsung Electronics, LG Electronics y otras empresas del sector amplían su negocio hacia el SW y los servicios, se prevé que aumente también la carga de control de calidad tras la venta de los productos."
+              },
+              {
+                "t": "p",
+                "x": "Según el Gobierno federal alemán y otras fuentes el día 13, la nueva ley alemana de responsabilidad por productos, que incorpora la Directiva de responsabilidad por productos defectuosos (PLD) revisada de la Unión Europea (EU), entró en vigor el día 9. Italia y los Países Bajos también comenzaron a aplicar sus nuevas normas ese mismo día."
+              },
+              {
+                "t": "p",
+                "x": "La medida responde a la reforma integral, 41 años después, del régimen de responsabilidad por productos que la EU introdujo en 1985. Se aplica a los productos comercializados a partir del día 9. Además de otros Estados miembros de la EU, como Francia y España, el Reino Unido también impulsa cambios en su legislación."
+              },
+              {
+                "t": "p",
+                "x": "Con esta reforma, el concepto de producto en la EU se amplía de los bienes físicos al ámbito digital. La EU establece expresamente que el SW en sí, incluidos los sistemas operativos (OS), el firmware, las apps y la AI, es un producto. Los servicios digitales necesarios para que un producto funcione también se consideran componentes del producto si están bajo el control del fabricante."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "Estado de la transposición de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU a las legislaciones nacionales (a 9 de diciembre) - Fuente: bufete Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "目前没有任何密钥被吊销，DCP也拒绝回应Li。若封禁这12个密钥，这些显示器的合法用户可能无法合法播放4K 及其他受保护内容。"
+                "x": "La EU presentó la smart TV como caso representativo. Si un fabricante de TV anunció una app de video concreta como función del producto, tanto el fabricante como el desarrollador de la app podrían responder por los daños causados por defectos de esa app, aunque el consumidor la haya descargado después de la compra desde el sitio web de un tercero. Los servicios que controlan a distancia la temperatura de un refrigerador inteligente o que permiten manejar electrodomésticos por voz también podrían quedar sujetos a la responsabilidad por productos."
+              },
+              {
+                "t": "p",
+                "x": "También se refuerza la responsabilidad del fabricante por defectos surgidos después de la venta. Las actualizaciones y mejoras de SW suministradas o aprobadas por el fabricante, así como los cambios de funcionamiento derivados del aprendizaje continuo de la AI, se tendrán en cuenta al evaluar un defecto. Tampoco será fácil eludir la responsabilidad cuando se produzcan daños por no ofrecer las actualizaciones de seguridad necesarias para mantener la seguridad del producto."
+              },
+              {
+                "t": "p",
+                "x": "Se espera un impacto considerable, dada la expansión del negocio de plataformas en el sector de electrodomésticos. Como el endurecimiento de las normas de la EU amplía la responsabilidad a las plataformas e incluso al SW, crecen también la responsabilidad legal derivada de abrir las plataformas y la carga de gestionar a terceros."
+              },
+              {
+                "t": "p",
+                "x": "De hecho, Samsung Electronics introdujo el mes pasado una política de pago para la interfaz de programación de aplicaciones (API) de SmartThings. A partir del día 15 de este mes, cortará la integración por API de las apps de terceros que no se hayan suscrito a un plan de pago."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Samsung Electronics explicó: “Más que con fines de monetización, se trata de responder al uso comercial de la API por parte de terceros y al endurecimiento de la regulación”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "AI 에이전트, 모니터\n펌웨어 HDCP 키 추출",
-          "body": "AI 에이전트가 모니터 303종 펌웨어에서 HDCP 2.x 키 12개를 뽑았다.",
-          "mini_headline": "AI 에이전트, HDCP 키 뚫다",
+        "en": {
+          "headline": "AI now counts as a product\nGermany's new liability law",
+          "body": "Germany's new product liability law is in force, making appliance firmware, apps and AI subject to defect liability.",
+          "mini_headline": "AI as a product",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "이미지 출처: Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "Key changes in the revised EU Product Liability Directive (PLD)"
               },
               {
                 "t": "p",
-                "x": "HDMI 연결의 복제 방지 기술인 HDCP 2.x가 Samsung, LG, Asus 모니터 펌웨어에서 뽑아낸 개인 키로 뚫렸다. Xusheng Li가 Binary Ninja 블로그에 자세히 밝힌 내용이다. 그의 AI 에이전트는 모니터 303개 모델의 펌웨어 이미지 814개를 살펴 개인 키 12개를 찾아냈다. 모니터로 위장한 개발 보드와 함께 쓰면 이 키로 보호된 영상을 복호화할 수 있다."
+                "x": "Going forward, if consumers in Europe suffer harm from defects in software (SW) or applications (apps) delivered through smart TV sets and other devices, appliance makers will also be liable for damages. As Samsung Electronics, LG Electronics and other appliance makers expand into SW- and service-centered businesses, their quality-management burden after products are sold is expected to grow."
               },
               {
                 "t": "p",
-                "x": "Vector 35 소속인 Li가 처음부터 HDCP를 깨려던 것은 아니다. ChatGPT로 처음 시도한 일은 모니터가 스마트 TVs처럼 화면에 뜬 내용을 외부로 보고하는지 알아보는 것이었다. 핸드셰이크 테스트 결과 Pixio PX278 Wave와 Samsung U32J590이 노출된 키를 쓰는 것으로 확인됐고, Pixio는 수정 작업을 진행하고 있다."
+                "x": "According to the German federal government and others on the 13th, Germany's new product liability law, which reflects the European Union's (EU) revised Product Liability Directive (PLD), took effect on the 9th. Italy and the Netherlands also began applying their new rules on the same day."
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x에는 모든 기기가 공유하는 16-byte 비밀값인 LC128도 필요하다. 에이전트는 이를 얻기 위해 중고 OnePlus 7 Pro를 약 5.5시간 만에 루팅했다."
+                "x": "The move follows the EU's complete overhaul, after 41 years, of the product liability regime it introduced in 1985. Products placed on the market from the 9th are covered. Besides other EU member states such as France and Spain, Britain is also pursuing changes to its law."
+              },
+              {
+                "t": "p",
+                "x": "With this revision, the scope of what counts as a product in the EU expands from physical goods to the digital realm. The EU explicitly defines SW itself, including operating systems (OS), firmware, apps and AI, as products. Digital services needed to deliver a product's functions are also treated as product components if they fall within the manufacturer's control."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "이미지 출처: Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "Status of member states' transposition of the EU Product Liability Directive (PLD) into national law (as of December 9) - Source: law firm Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "이어 Li는 에이전트에게 AMD/Xilinx ZCU104 FPGA 보드에 HDCP를 처음부터 구현하게 했고, 이 작업에는 24시간 넘게 걸렸다. 키 12개가 모두 검증을 통과했으며, Li는 이 보드로 Safari에서 Netflix 4K 영상도 캡처했다고 말한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "x": "The EU presented the smart TV as a representative case. If a TV maker advertised a particular video app as a product feature, both the maker and the app developer could be liable for damages caused by defects in that app, even if the consumer downloaded the app from a third party's website after purchase. Services that remotely control a smart refrigerator's temperature or operate appliances by voice could also fall under product liability."
               },
               {
                 "t": "p",
-                "x": "폐기된 키는 아직 없고, DCP는 Li의 질의에 답하지 않았다. 이 12개 키를 차단하면 해당 모니터의 정당한 소유자들이 합법적인 4K 등 보호 콘텐츠를 재생하지 못하게 될 수 있다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un agente de AI extrae claves\nHDCP del firmware de monitores",
-          "body": "Un agente de AI ayudó a un investigador a extraer 12 claves HDCP 2.x de firmware público de 303 modelos de monitor.",
-          "mini_headline": "Un agente de AI rompe las claves HDCP",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "Imagen: Samsung"
+                "x": "Manufacturers' liability for defects arising after a product is sold has also been strengthened. SW updates and upgrades provided or approved by the manufacturer, as well as changes in functionality from AI's continuous learning, will be factored into defect assessments. Manufacturers will also find it hard to avoid liability when harm results from failing to provide security updates needed to keep a product safe."
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x, la protección anticopia de las conexiones HDMI, ha sido vulnerada con claves privadas extraídas del firmware de monitores de Samsung, LG y Asus, según detalla Xusheng Li en el blog de Binary Ninja. Su agente de AI revisó 814 imágenes de firmware de 303 modelos de monitor y halló 12 claves privadas que, junto con una placa de desarrollo que se hace pasar por monitor, permiten descifrar vídeo protegido."
+                "x": "The impact is expected to be significant given appliance makers' expanding platform businesses. With tighter EU rules extending liability to platforms and even SW, the legal liability that comes with opening platforms and the burden of managing third-party providers have both grown."
               },
               {
                 "t": "p",
-                "x": "Li, de Vector 35, no pretendía romper HDCP: su primera prueba con ChatGPT buscaba comprobar si los monitores informan de lo que aparece en pantalla, como hacen las smart TVs. Las pruebas de handshake confirmaron que el Pixio PX278 Wave y el Samsung U32J590 usan claves expuestas; Pixio trabaja en una solución."
+                "x": "Samsung Electronics, in fact, introduced a paid policy for its SmartThings application programming interface (API) last month. From the 15th of this month, it will cut off API integration for third-party apps that have not signed up for a paid plan."
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x también requiere LC128, un secreto 16-byte común a todos los dispositivos. Para ayudar a obtenerlo, el agente hizo root a un OnePlus 7 Pro usado en unas 5.5 horas."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "Imagen: Tom's Hardware"
-              },
-              {
-                "t": "p",
-                "x": "Después, Li hizo que su agente implementara HDCP desde cero en una placa FPGA AMD/Xilinx ZCU104, algo que llevó más de 24 horas. Las 12 claves superaron la verificación; Li afirma que también capturó Netflix en 4K en Safari."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
-              },
-              {
-                "t": "p",
-                "x": "No se ha revocado ninguna clave y DCP declinó responder a Li. Bloquear estas 12 podría impedir a los propietarios legítimos de estos monitores la reproducción legal en 4K y de otros contenidos protegidos."
+                "x": "A Samsung Electronics official explained, “It is less about monetization and more about responding to third parties' commercial use of the API and to tighter regulation.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント、モニター\nファームからHDCP鍵抽出",
-          "body": "AIエージェントがモニター303機種の公開ファームからHDCP 2.x鍵12個を抽出した。",
-          "mini_headline": "AIエージェントがHDCP鍵を解読",
+          "headline": "AIも製造物に\nドイツ新責任法が発効",
+          "body": "ドイツ新製造物責任法が発効し、家電のファームウェアやアプリ、AIも欠陥責任の対象になった。",
+          "mini_headline": "AIも製造物責任",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "画像提供：Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "EU製造物責任指令(PLD)の主な改正内容"
               },
               {
                 "t": "p",
-                "x": "HDMI接続のコピー保護であるHDCP 2.xが、Samsung、LG、Asusのモニターファームウェアから抽出された秘密鍵によって破られた。Xusheng LiがBinary Ninjaのブログで詳しく説明している。彼のAIエージェントは303のモニター機種向けの814のファームウェアイメージを調べ、12個の秘密鍵を発見した。これらの鍵とモニターを装う開発ボードを組み合わせれば、保護された映像を復号できる。"
+                "x": "今後、欧州でスマートTVなどを通じて提供されるソフトウェア(SW)やアプリケーション(アプリ)の欠陥で消費者に被害が生じれば、家電メーカーも賠償責任を負うことになる。サムスン電子やLG電子など家電業界がSW・サービス中心に事業領域を広げる中、製品販売後の品質管理の負担も大きくなる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "Vector 35に所属するLiは、HDCPを破るつもりはなかった。ChatGPTを使った最初の試みは、モニターがスマートTVsのように画面の内容を報告しているかを確かめるためだった。ハンドシェイク試験で、Pixio PX278 WaveとSamsung U32J590が流出した鍵を使っていることが確認された。Pixioは修正に取り組んでいる。"
+                "x": "13日、ドイツ連邦政府などによると、欧州連合(EU)の改正製造物責任指令(PLD)を反映したドイツの新製造物責任法が9日に発効した。イタリアとオランダも同日、新たな規定の施行に入った。"
               },
               {
                 "t": "p",
-                "x": "HDCP 2.xにはLC128も必要だ。これは全デバイスが共有する16バイトの秘密値である。エージェントはその入手のため、中古のOnePlus 7 Proを約5.5時間でルート化した。"
+                "x": "EUが1985年に導入した製造物責任制度を41年ぶりに全面改正したことに伴う措置だ。9日以降に市場に投入される製品が適用対象となる。フランスやスペインなど他のEU加盟国だけでなく、英国も関連法の改正を進めている。"
+              },
+              {
+                "t": "p",
+                "x": "今回の法改正により、EUでは製造物の範囲が物理的な製品からデジタル領域へと広がる。EUはオペレーティングシステム(OS)やファームウェア、アプリ、AIなどSWそのものを製造物と明記した。製品の機能を実現するのに必要なデジタルサービスも、メーカーの管理範囲にあれば製品の構成要素とみなす。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "画像提供：Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "EU製造物責任指令(PLD)の加盟国における国内法化の状況(12月9日時点) - 出典:法律事務所Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "Liはその後、エージェントにAMD/Xilinx ZCU104 FPGAボードへHDCPをゼロから実装させ、24時間以上を要した。12個の鍵はすべて検証を通過し、LiによればSafariでNetflixを4K で取り込むこともできたという。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "x": "EUはスマートTVを代表例に挙げた。TVメーカーが特定の動画アプリを製品機能として宣伝していた場合、消費者が購入後に外部事業者のウェブサイトからそのアプリをダウンロードしたとしても、アプリの欠陥による被害についてメーカーとアプリ開発者の双方が賠償責任を負い得る。スマート冷蔵庫の温度を遠隔で制御するサービスや、音声で家電を操作するサービスも製造物責任の対象に含まれる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "鍵は一つも失効しておらず、DCPはLiへの回答を拒んだ。この12個を無効化すれば、これらのモニターの正規の所有者が、合法的な4K などの保護された再生をできなくなる可能性がある。"
+                "x": "製品販売後に生じた欠陥に対するメーカーの責任も強化した。メーカーが提供または承認したSWのアップデートやアップグレード、AIの継続的な学習による機能の変化なども欠陥の判断に反映される。製品の安全性維持に必要なセキュリティアップデートを提供せずに被害が生じた場合も、責任を免れるのは難しくなった。"
+              },
+              {
+                "t": "p",
+                "x": "家電業界のプラットフォーム事業拡大と相まって、影響は大きいとみられる。EUの規制強化でプラットフォームはもちろんSWにまで賠償範囲が広がったため、プラットフォーム開放に伴う法的責任や外部事業者の管理負担も大きくなった。"
+              },
+              {
+                "t": "p",
+                "x": "実際、サムスン電子は先月、SmartThingsのアプリケーションプログラミングインターフェース(API)に有料化方針を導入した。今月15日からは、有料プランに加入していない外部アプリのAPI連携を停止する。"
+              },
+              {
+                "t": "p",
+                "x": "サムスン電子の関係者は「収益化が目的というよりも、外部事業者による商業的なAPI利用と規制強化に対応するためだ」と説明した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体从显示器固件\n提取HDCP密钥",
-          "body": "AI智能体协助研究人员从覆盖303款显示器的公开固件中提取出12个HDCP 2.x密钥。",
-          "mini_headline": "AI智能体破解HDCP密钥",
+          "headline": "AI也算产品\n德国新责任法生效",
+          "body": "德国新产品责任法生效，家电的固件、应用和AI也被纳入缺陷责任范围。",
+          "mini_headline": "AI也负产品责任",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
-                "cap": "图片来源：Samsung"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "EU产品责任指令(PLD)主要修订内容"
               },
               {
                 "t": "p",
-                "x": "HDMI连接所用的复制保护HDCP 2.x已被攻破，所用私钥提取自Samsung、LG和Asus显示器固件，Xusheng Li在Binary Ninja博客上详述了这一过程。他的AI智能体检查了303款显示器的814个固件镜像，发现了12个私钥；配合一块伪装成显示器的开发板，即可解密受保护的视频。"
+                "x": "今后在欧洲，如果通过智能TV等提供的软件(SW)或应用程序(应用)存在缺陷并给消费者造成损害，家电制造商也将承担赔偿责任。在三星电子、LG电子等家电企业以SW和服务为中心拓展业务的背景下，产品售后的质量管理负担预计也将加重。"
               },
               {
                 "t": "p",
-                "x": "就职于Vector 35的Li原本并非想破解HDCP：他最初借助ChatGPT，是想看看显示器是否会像智能TVs那样上报屏幕内容。握手测试证实，Pixio PX278 Wave和Samsung U32J590使用了已泄露的密钥；Pixio正在修复。"
+                "x": "据德国联邦政府等方面13日消息，反映欧盟(EU)修订版产品责任指令(PLD)的德国新产品责任法已于9日生效。意大利和荷兰也于同日开始施行新规。"
               },
               {
                 "t": "p",
-                "x": "HDCP 2.x还需要LC128，这是所有设备共享的16字节密钥。为获取它，智能体用约5.5小时取得了一部二手OnePlus 7 Pro的最高权限。"
+                "x": "此举源于EU对其1985年引入的产品责任制度进行了41年来的首次全面改革。9日起投放市场的产品适用新规。除法国、西班牙等其他EU成员国外，英国也在推进相关法律的修订。"
+              },
+              {
+                "t": "p",
+                "x": "根据此次修法，EU的产品范围从实体产品扩展到数字领域。EU明确将操作系统(OS)、固件、应用、AI等SW本身列为产品。实现产品功能所需的数字服务，若处于制造商控制范围内，也被视为产品组成部分。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
-                "cap": "图片来源：Tom's Hardware"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "EU产品责任指令(PLD)在各成员国转化为国内法的情况(截至12月9日) - 资料：Faegre Drinker律师事务所"
               },
               {
                 "t": "p",
-                "x": "随后，Li让智能体在AMD/Xilinx ZCU104 FPGA开发板上从零实现HDCP，耗时超过24小时。全部12个密钥均通过校验；Li称，它还在Safari中录下了4K Netflix画面。"
+                "x": "EU以智能TV作为典型案例。如果TV制造商将某款视频应用作为产品功能进行宣传，即使消费者在购买后从第三方网站下载该应用，对于该应用缺陷造成的损害，制造商和应用开发商都可能承担赔偿责任。远程控制智能冰箱温度的服务、以语音操控家电的服务也可能被纳入产品责任适用范围。"
+              },
+              {
+                "t": "p",
+                "x": "制造商对产品售出后出现的缺陷所负的责任也得到加强。制造商提供或批准的SW更新与升级、AI持续学习带来的功能变化等，都将纳入缺陷认定。因未提供维持产品安全所需的安全更新而造成损害的，制造商也难以免责。"
+              },
+              {
+                "t": "p",
+                "x": "结合家电企业扩大平台业务的趋势，预计影响将相当大。随着EU加强监管，赔偿范围从平台延伸至SW，开放平台带来的法律责任和第三方管理负担也随之加重。"
+              },
+              {
+                "t": "p",
+                "x": "事实上，三星电子上个月对SmartThings应用程序接口(API)推出了收费政策。从本月15日起，将停止未订阅付费套餐的第三方应用的API对接。"
+              },
+              {
+                "t": "p",
+                "x": "三星电子相关人士解释称：“这与其说是为了盈利，不如说是为了应对第三方对API的商业化使用以及监管加强。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La AI también es un producto\nNueva ley alemana en vigor",
+          "body": "La nueva ley alemana de responsabilidad del producto, ya vigente, cubre firmware, apps y AI de electrodomésticos.",
+          "mini_headline": "La AI, como producto",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+                "cap": "Principales cambios de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU"
+              },
+              {
+                "t": "p",
+                "x": "En adelante, si los consumidores en Europa sufren daños por defectos en software (SW) o aplicaciones (apps) ofrecidos a través de la smart TV y otros dispositivos, los fabricantes de electrodomésticos también deberán responder por los daños. A medida que Samsung Electronics, LG Electronics y otras empresas del sector amplían su negocio hacia el SW y los servicios, se prevé que aumente también la carga de control de calidad tras la venta de los productos."
+              },
+              {
+                "t": "p",
+                "x": "Según el Gobierno federal alemán y otras fuentes el día 13, la nueva ley alemana de responsabilidad por productos, que incorpora la Directiva de responsabilidad por productos defectuosos (PLD) revisada de la Unión Europea (EU), entró en vigor el día 9. Italia y los Países Bajos también comenzaron a aplicar sus nuevas normas ese mismo día."
+              },
+              {
+                "t": "p",
+                "x": "La medida responde a la reforma integral, 41 años después, del régimen de responsabilidad por productos que la EU introdujo en 1985. Se aplica a los productos comercializados a partir del día 9. Además de otros Estados miembros de la EU, como Francia y España, el Reino Unido también impulsa cambios en su legislación."
+              },
+              {
+                "t": "p",
+                "x": "Con esta reforma, el concepto de producto en la EU se amplía de los bienes físicos al ámbito digital. La EU establece expresamente que el SW en sí, incluidos los sistemas operativos (OS), el firmware, las apps y la AI, es un producto. Los servicios digitales necesarios para que un producto funcione también se consideran componentes del producto si están bajo el control del fabricante."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
+                "cap": "Estado de la transposición de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU a las legislaciones nacionales (a 9 de diciembre) - Fuente: bufete Faegre Drinker"
               },
               {
                 "t": "p",
-                "x": "目前没有任何密钥被吊销，DCP也拒绝回应Li。若封禁这12个密钥，这些显示器的合法用户可能无法合法播放4K 及其他受保护内容。"
+                "x": "La EU presentó la smart TV como caso representativo. Si un fabricante de TV anunció una app de video concreta como función del producto, tanto el fabricante como el desarrollador de la app podrían responder por los daños causados por defectos de esa app, aunque el consumidor la haya descargado después de la compra desde el sitio web de un tercero. Los servicios que controlan a distancia la temperatura de un refrigerador inteligente o que permiten manejar electrodomésticos por voz también podrían quedar sujetos a la responsabilidad por productos."
+              },
+              {
+                "t": "p",
+                "x": "También se refuerza la responsabilidad del fabricante por defectos surgidos después de la venta. Las actualizaciones y mejoras de SW suministradas o aprobadas por el fabricante, así como los cambios de funcionamiento derivados del aprendizaje continuo de la AI, se tendrán en cuenta al evaluar un defecto. Tampoco será fácil eludir la responsabilidad cuando se produzcan daños por no ofrecer las actualizaciones de seguridad necesarias para mantener la seguridad del producto."
+              },
+              {
+                "t": "p",
+                "x": "Se espera un impacto considerable, dada la expansión del negocio de plataformas en el sector de electrodomésticos. Como el endurecimiento de las normas de la EU amplía la responsabilidad a las plataformas e incluso al SW, crecen también la responsabilidad legal derivada de abrir las plataformas y la carga de gestionar a terceros."
+              },
+              {
+                "t": "p",
+                "x": "De hecho, Samsung Electronics introdujo el mes pasado una política de pago para la interfaz de programación de aplicaciones (API) de SmartThings. A partir del día 15 de este mes, cortará la integración por API de las apps de terceros que no se hayan suscrito a un plan de pago."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Samsung Electronics explicó: “Más que con fines de monetización, se trata de responder al uso comercial de la API por parte de terceros y al endurecimiento de la regulación”."
               }
             ]
           }
@@ -455,15 +575,15 @@
       }
     },
     {
-      "id": "rokid-color-glasses",
+      "id": "lg-2027-agentic-tvs",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
-      "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
-      "mini_headline": "Rokid Color AI 안경",
+      "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
+      "body": "LG가 CES 2027에서 2027 TVs의 핵심으로 에이전틱 AI를 내세운다.",
+      "mini_headline": "LG 에이전틱 AI TVs",
       "tool": "Gadgets",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -471,245 +591,233 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+            "cap": "LG G5 OLED TV"
           },
           {
             "t": "p",
-            "x": "Rokid가 최신 AI 안경 콘셉트 Rokid Color로 곧 새 Kickstarter 캠페인을 연다. 기존 Rokid Glasses (With Display)보다 한 걸음 더 나가 양쪽 렌즈에 컬러 디스플레이를 넣었고, 말하지 않고도 입력하는 제스처 링을 새로 붙였다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
+            "x": "AI가 더 늘어나길 바라지 않는 소유자도 있겠지만, LG는 또다시 TV AI에 크게 건다. LG는 1월 4일부터 8일까지 라스베이거스에서 여는 The Preview에서 2027 TVs의 핵심 주제인 에이전틱 AI를 선보인다고 밝혔다. 이 AI가 사용자의 다음 필요를 미리 읽고 요청하지 않아도 먼저 도움을 제안한다는 게 LG의 설명이다. 모델과 사양, 가격은 물론 AI를 끌 수 있는지도 아직 밝히지 않았다."
           },
           {
             "t": "p",
-            "x": "Rokid는 새 기능에 맞춰 UI를 전면 개편하면서 기능도 여럿 새로 넣었다. 음성 조작도 여전히 되지만 새 스마트 링 쪽이 훨씬 나아 보이고, Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
+            "x": "LG의 2026 TVs에는 이미 AI 도구가 여럿 들어가 있다. CES 2026 보도자료를 보면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
           },
           {
             "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-          },
-          {
-            "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+            "cap": "LG Preview 2027"
           },
           {
             "t": "p",
-            "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 하는 방식이라 Meta의 Neural Band와 더 닮았다. 스크롤이나 스와이프는 링을 낀 손가락과 엄지를 맞비벼서 한다. 링을 직접 만질 필요는 없다."
-          },
-          {
-            "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+            "x": "Copilot 사례가 분명한 경고 신호다. 2025년 12월 webOS 업데이트 때 소유자가 지울 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 관심이 없다고 답했다."
           },
           {
             "t": "p",
-            "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상을 찍는 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
+            "x": "LG는 여러 겹의 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지킨다고 말한다. 다만 AI가 사용자 데이터를 어디서 처리하는지는 설명이 없다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월에 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관 팝업을 띄워야 한다."
+          },
+          {
+            "t": "p",
+            "x": "LG는 아직 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격이 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Rokid Color brings color\ndisplays to both lenses",
-          "body": "Rokid is about to launch AI glasses on Kickstarter with color displays in both lenses and a gesture-control smart ring.",
-          "mini_headline": "Rokid Color AI glasses",
+          "headline": "LG makes agentic AI\nthe theme of its 2027 TVs",
+          "body": "LG says agentic AI headlines its 2027 TVs at CES 2027, but has not named models, prices or an off switch.",
+          "mini_headline": "LG's agentic AI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokid is about to launch a new Kickstarter campaign for its latest AI glasses concept, Rokid Color. These upgrade the existing Rokid Glasses (With Display) experience with color displays in both lenses, as well as a new gesture ring for voice-free input. Existing Rokid Glasses (With Display) sport green monochrome displays in each lens and can only be operated with your voice."
+                "x": "LG is betting big on TV AI again, even though some owners may not want more of it. LG says agentic AI is the main theme for its 2027 TVs, which it will show at The Preview in Las Vegas from January 4 to 8. LG says the AI can anticipate your next need and offer help unprompted. It hasn’t named a model, spec, or price yet, or said whether you can turn the AI off."
               },
               {
                 "t": "p",
-                "x": "Because of the new capabilities, Rokid has completely overhauled the UI and added a ton of new features in the process. While you certainly can control things with your voice, the new smart ring seems like a much nicer solution and could be more convenient than the Neural Band that Meta Ray-Ban Display glasses use."
+                "x": "LG’s 2026 TVs already stack several AI tools, and its CES 2026 release says they integrate both Microsoft Copilot and Google Gemini."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokid's smart ring seems to work more like Meta's Neural Band in that you gesture with the finger you're wearing, and actions like scrolling and swiping are done by rubbing the ring finger and thumb together; touching the ring isn't part of the interaction."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "The Copilot episode is the obvious warning sign: in December 2025, a webOS update added a Copilot shortcut that owners couldn’t delete. A January Circana survey found 35% of U.S. adults who know about AI in devices aren’t interested in it."
               },
               {
                 "t": "p",
-                "x": "Rokid Color also sports Dolby Audio speakers for music and hands-free calls, two-way live translation with live captions on the display, turn-by-turn navigation in full color, built-in health features powered by the smart ring's sensors, and a camera capable of 4K photo and video capture. Rokid hasn't announced a price or release date yet."
+                "x": "LG says its layered LG Shield security setup keeps the whole experience safe and dependable, but doesn’t explain where the AI processes your data. Texas also sued LG over viewing-data collection, and LG’s U.S. arm settled in May; the deal requires a pop-up about its viewing-data agreement during setup on 2027 and later models."
+              },
+              {
+                "t": "p",
+                "x": "For now, LG hasn’t said which 2027 TVs get agentic AI, what they cost, or whether you can turn the AI off."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
-          "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
-          "mini_headline": "Rokid Color AI 안경",
+          "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
+          "body": "LG가 CES 2027에서 2027 TVs의 핵심으로 에이전틱 AI를 내세운다.",
+          "mini_headline": "LG 에이전틱 AI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokid가 최신 AI 안경 콘셉트 Rokid Color로 곧 새 Kickstarter 캠페인을 연다. 기존 Rokid Glasses (With Display)보다 한 걸음 더 나가 양쪽 렌즈에 컬러 디스플레이를 넣었고, 말하지 않고도 입력하는 제스처 링을 새로 붙였다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
+                "x": "AI가 더 늘어나길 바라지 않는 소유자도 있겠지만, LG는 또다시 TV AI에 크게 건다. LG는 1월 4일부터 8일까지 라스베이거스에서 여는 The Preview에서 2027 TVs의 핵심 주제인 에이전틱 AI를 선보인다고 밝혔다. 이 AI가 사용자의 다음 필요를 미리 읽고 요청하지 않아도 먼저 도움을 제안한다는 게 LG의 설명이다. 모델과 사양, 가격은 물론 AI를 끌 수 있는지도 아직 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "Rokid는 새 기능에 맞춰 UI를 전면 개편하면서 기능도 여럿 새로 넣었다. 음성 조작도 여전히 되지만 새 스마트 링 쪽이 훨씬 나아 보이고, Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
+                "x": "LG의 2026 TVs에는 이미 AI 도구가 여럿 들어가 있다. CES 2026 보도자료를 보면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 하는 방식이라 Meta의 Neural Band와 더 닮았다. 스크롤이나 스와이프는 링을 낀 손가락과 엄지를 맞비벼서 한다. 링을 직접 만질 필요는 없다."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilot 사례가 분명한 경고 신호다. 2025년 12월 webOS 업데이트 때 소유자가 지울 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 관심이 없다고 답했다."
               },
               {
                 "t": "p",
-                "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상을 찍는 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Rokid Color lleva pantallas\na color a ambas lentes",
-          "body": "Rokid lanzará pronto en Kickstarter unas gafas de AI con pantallas a color en ambas lentes y un anillo de gestos.",
-          "mini_headline": "Gafas de AI Rokid Color",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "x": "LG는 여러 겹의 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지킨다고 말한다. 다만 AI가 사용자 데이터를 어디서 처리하는지는 설명이 없다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월에 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관 팝업을 띄워야 한다."
               },
               {
                 "t": "p",
-                "x": "Rokid está a punto de lanzar una nueva campaña en Kickstarter para su último concepto de gafas de AI, Rokid Color. Este modelo mejora la experiencia de las actuales Rokid Glasses (With Display) con pantallas a color en ambas lentes, además de un nuevo anillo de gestos para introducir órdenes sin voz. Las actuales Rokid Glasses (With Display) tienen pantallas monocromas verdes en cada lente y solo se pueden manejar con la voz."
-              },
-              {
-                "t": "p",
-                "x": "Debido a las nuevas capacidades, Rokid ha rediseñado por completo la UI y ha añadido muchísimas funciones nuevas en el proceso. Aunque sin duda se puede controlar todo con la voz, el nuevo anillo inteligente parece una solución mucho mejor y podría resultar más cómodo que la Neural Band que usan las gafas Meta Ray-Ban Display."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "p",
-                "x": "El anillo inteligente de Rokid parece funcionar más bien como la Neural Band de Meta, ya que los gestos se hacen con el dedo en el que se lleva, y acciones como desplazarse o deslizar se realizan frotando ese dedo contra el pulgar; tocar el anillo no forma parte de la interacción."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "p",
-                "x": "Rokid Color también incluye altavoces Dolby Audio para música y llamadas manos libres, traducción bidireccional en directo con subtítulos en tiempo real en la pantalla, navegación paso a paso a todo color, funciones de salud integradas basadas en los sensores del anillo inteligente y una cámara capaz de capturar fotos y vídeo en 4K. Rokid aún no ha anunciado precio ni fecha de lanzamiento."
+                "x": "LG는 아직 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격이 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Rokid Colorが\n両レンズにカラー表示",
-          "body": "RokidがKickstarterで両眼カラー表示とスマートリング付きAIグラスを出す。",
-          "mini_headline": "Rokid ColorのAIグラス",
+          "headline": "LG 2027 TVs\n主役はエージェントAI",
+          "body": "LGはCES 2027で、2027 TVsの柱にエージェントAIを据えると発表した。",
+          "mini_headline": "LGのエージェントAI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokidは最新のAIグラスのコンセプト「Rokid Color」で、新たなKickstarterキャンペーンを間もなく開始する。既存のRokid Glasses (With Display)の体験を進化させ、両レンズにカラーディスプレイを搭載したほか、音声を使わずに入力できる新しいジェスチャーリングを加えた。既存のRokid Glasses (With Display)は各レンズに緑色の単色ディスプレイを備え、音声でしか操作できない。"
+                "x": "AIがこれ以上増えることを望まない所有者もいるかもしれないが、LGは再びTV AIに大きく賭けている。LGによると、エージェントAIは2027 TVsの中心テーマであり、1月4日から8日までラスベガスで開くThe Previewで披露する。LGは、このAIが利用者の次の必要を先読みし、求められなくても手助けを提案できると説明する。ただし、モデル名や仕様、価格はまだ明らかにしておらず、AIをオフにできるかどうかも語っていない。"
               },
               {
                 "t": "p",
-                "x": "新たな機能に合わせ、RokidはUIを全面的に刷新し、その過程で数多くの新機能を加えた。もちろん音声でも操作できるが、新しいスマートリングのほうがはるかに優れた解決策に見え、Meta Ray-Ban Displayグラスが使うNeural Bandより便利かもしれない。"
+                "x": "LGの2026 TVsはすでに複数のAIツールを積み重ねており、CES 2026の発表資料によれば、Microsoft CopilotとGoogle Geminiの両方を統合している。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokidのスマートリングは、装着した指でジェスチャーをする点でMetaのNeural Bandに近い仕組みのようだ。スクロールやスワイプは、リングを着けた指と親指をこすり合わせて行い、リングに触れる操作はない。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilotの件は明らかな警告サインだ。2025年12月、webOSのアップデートで、所有者が削除できないCopilotのショートカットが追加された。1月のCircanaの調査では、デバイスに搭載されたAIを知っているU.S.の成人の35%が、それに関心がないと答えた。"
               },
               {
                 "t": "p",
-                "x": "Rokid Colorは、音楽やハンズフリー通話向けのDolby Audioスピーカー、ディスプレイ上のライブ字幕付き双方向リアルタイム翻訳、フルカラーのターンバイターン・ナビ、スマートリングのセンサーによる内蔵の健康機能、4K の写真と動画を撮影できるカメラも備える。Rokidは価格と発売日をまだ発表していない。"
+                "x": "LGは、多層構造のLG Shieldセキュリティ体制が体験全体を安全で信頼できるものにすると言うが、AIがどこでデータを処理するのかは説明していない。テキサス州も視聴データの収集をめぐってLGを提訴し、LGのU.S.法人は5月に和解した。和解により、2027年以降のモデルではセットアップ時に視聴データ契約に関するポップアップを表示することが求められる。"
+              },
+              {
+                "t": "p",
+                "x": "現時点でLGは、どの2027 TVsにエージェントAIが搭載されるのか、価格はいくらか、AIをオフにできるのかを明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Rokid Color\n双镜片均配彩色显示屏",
-          "body": "Rokid即将在Kickstarter推出双镜片彩色显示、配手势控制智能戒指的AI眼镜。",
-          "mini_headline": "Rokid Color AI眼镜",
+          "headline": "LG 2027 TVs\n主打智能体AI",
+          "body": "LG称在CES 2027以智能体AI主打2027 TVs，但未公布型号、价格或关闭选项。",
+          "mini_headline": "LG智能体AI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokid即将为其最新AI眼镜概念产品Rokid Color发起新的Kickstarter众筹。它在现有Rokid Glasses (With Display)的基础上升级，两片镜片都配备彩色显示屏，并新增一枚无需语音即可输入的手势戒指。现有的Rokid Glasses (With Display)每片镜片配备绿色单色显示屏，只能通过语音操作。"
+                "x": "尽管部分用户可能并不想要更多AI，LG再次在TV AI上押下重注。LG表示，智能体AI是其2027 TVs的核心主题，将于1月4日至8日在拉斯维加斯举办的The Preview上亮相。LG称，这一AI能够预判用户的下一步需求，并主动提供帮助。LG尚未公布具体型号、规格或价格，也未说明能否关闭AI。"
               },
               {
                 "t": "p",
-                "x": "由于新增了这些能力，Rokid彻底重做了UI，并顺带加入了大量新功能。虽然仍可用语音操控，但新的智能戒指看起来是好得多的方案，可能比Meta Ray-Ban Display眼镜所用的Neural Band更方便。"
+                "x": "LG的2026 TVs已经叠加了多种AI工具，其CES 2026新闻稿称，这些电视同时集成了Microsoft Copilot和Google Gemini。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokid的智能戒指工作方式似乎更接近Meta的Neural Band：用佩戴戒指的手指做手势，滚动和滑动通过戴戒指的手指与拇指相互摩擦完成；触碰戒指本身并不属于交互方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilot事件是一个明显的警示：2025年12月，一次webOS更新加入了用户无法删除的Copilot快捷方式。Circana在1月进行的一项调查发现，在知道设备内置AI的U.S.成年人中，有35%对此不感兴趣。"
               },
               {
                 "t": "p",
-                "x": "Rokid Color还配备用于音乐和免提通话的Dolby Audio扬声器、在显示屏上提供实时字幕的双向实时翻译、全彩逐向导航、由智能戒指传感器支持的内置健康功能，以及可拍摄4K 照片和视频的摄像头。Rokid尚未公布价格和发售日期。"
+                "x": "LG表示，其多层LG Shield安全体系可确保整体体验安全可靠，但没有说明AI在哪里处理用户数据。德克萨斯州还曾就收视数据收集起诉LG，LG的U.S.子公司已于5月达成和解；和解协议要求2027年及以后的机型在设置过程中弹出有关收视数据协议的提示。"
+              },
+              {
+                "t": "p",
+                "x": "目前，LG尚未说明哪些2027 TVs将搭载智能体AI、售价多少，以及能否关闭AI。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "LG hace de la AI agéntica\nel eje de sus TVs de 2027",
+          "body": "LG centra sus TVs de 2027 en la AI agéntica en CES 2027, pero no ha dado modelos, precios ni forma de apagarla.",
+          "mini_headline": "Los TVs con AI agéntica de LG",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
+              },
+              {
+                "t": "p",
+                "x": "LG vuelve a apostar fuerte por la AI en TV, aunque algunos propietarios quizá no quieran más de ella. LG afirma que la AI agéntica es el tema principal de sus TVs de 2027, que mostrará en The Preview, en Las Vegas, del 4 al 8 de enero. Según LG, la AI puede anticipar tu próxima necesidad y ofrecer ayuda sin que se la pidas. Aún no ha dado a conocer ningún modelo, especificación ni precio, ni ha dicho si se podrá desactivar la AI."
+              },
+              {
+                "t": "p",
+                "x": "Los TVs de 2026 de LG ya acumulan varias herramientas de AI, y su comunicado de CES 2026 indica que integran tanto Microsoft Copilot como Google Gemini."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
+              },
+              {
+                "t": "p",
+                "x": "El episodio de Copilot es la señal de alarma evidente: en diciembre de 2025, una actualización de webOS añadió un acceso directo a Copilot que los propietarios no podían eliminar. Una encuesta de Circana de enero halló que el 35% de los adultos de U.S. que conocen la AI en los dispositivos no tienen interés en ella."
+              },
+              {
+                "t": "p",
+                "x": "LG asegura que su sistema de seguridad por capas LG Shield mantiene toda la experiencia segura y fiable, pero no explica dónde procesa la AI tus datos. Texas también demandó a LG por la recopilación de datos de visualización, y la filial de LG en U.S. llegó a un acuerdo en mayo; el pacto exige mostrar, durante la configuración de los modelos de 2027 y posteriores, una ventana emergente sobre su acuerdo de datos de visualización."
+              },
+              {
+                "t": "p",
+                "x": "Por ahora, LG no ha dicho qué TVs de 2027 tendrán AI agéntica, cuánto costarán ni si se podrá desactivar la AI."
               }
             ]
           }
@@ -717,169 +825,161 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Rokid Color\n양쪽 렌즈에 컬러 화면",
-          "body": "Rokid가 두 렌즈 모두 컬러인 AI 안경을 곧 Kickstarter에 올린다.",
-          "mini_headline": "Rokid Color AI 안경",
+          "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
+          "body": "LG는 CES 2027에서 에이전틱 AI를 2027 TVs 핵심으로 내세운다.",
+          "mini_headline": "LG 에이전틱 AI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokid가 최신 AI 안경 콘셉트인 Rokid Color의 새 Kickstarter 캠페인을 곧 시작한다. 기존 Rokid Glasses (With Display)의 경험에서 한 단계 나아가 양쪽 렌즈에 컬러 디스플레이를 넣고, 음성 없이 입력할 수 있는 새 제스처 링을 더했다. 기존 Rokid Glasses (With Display)는 렌즈마다 초록색 단색 디스플레이를 달았고 음성으로만 조작할 수 있다."
+                "x": "일부 소유자는 AI가 더 늘어나길 원하지 않을 수도 있지만, LG는 다시 TV AI에 크게 베팅한다. LG는 에이전틱 AI가 2027 TVs의 핵심 주제이며, 1월 4일부터 8일까지 라스베이거스에서 열리는 The Preview에서 선보인다고 밝혔다. LG는 이 AI가 사용자의 다음 필요를 예측해 요청하지 않아도 도움을 제안할 수 있다고 설명한다. 아직 모델, 사양, 가격은 물론 AI를 끌 수 있는지도 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "새 기능에 맞춰 Rokid는 UI를 전면 개편하고 그 과정에서 많은 기능을 새로 넣었다. 물론 음성으로도 조작할 수 있지만, 새 스마트 링이 훨씬 나은 해법으로 보이며 Meta Ray-Ban Display 안경이 쓰는 Neural Band보다 편리할 수도 있다."
+                "x": "LG의 2026 TVs에는 이미 여러 AI 도구가 들어가 있으며, CES 2026 보도자료에 따르면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokid의 스마트 링은 링을 낀 손가락으로 제스처를 한다는 점에서 Meta의 Neural Band에 더 가깝게 작동하는 것으로 보인다. 스크롤이나 스와이프 같은 동작은 링을 낀 손가락과 엄지를 맞비벼 실행하며, 링을 직접 만지는 방식은 쓰지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilot 사례는 분명한 경고 신호다. 2025년 12월 webOS 업데이트로 소유자가 삭제할 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 이에 관심이 없다고 답했다."
               },
               {
                 "t": "p",
-                "x": "Rokid Color에는 음악 감상과 핸즈프리 통화를 위한 Dolby Audio 스피커, 디스플레이에 실시간 자막을 띄우는 양방향 실시간 번역, 풀컬러 턴바이턴 내비게이션, 스마트 링 센서 기반의 건강 기능, 4K 사진·영상 촬영이 가능한 카메라도 들어간다. Rokid는 아직 가격과 출시일을 발표하지 않았다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Rokid Color lleva pantallas\na color a ambas lentes",
-          "body": "Rokid lanzará pronto en Kickstarter unas gafas de AI con pantallas a color en ambas lentes y un anillo de gestos.",
-          "mini_headline": "Gafas de AI Rokid Color",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "x": "LG는 여러 겹으로 된 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지켜 준다고 하지만, AI가 사용자 데이터를 어디서 처리하는지는 설명하지 않는다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관에 관한 팝업을 띄워야 한다."
               },
               {
                 "t": "p",
-                "x": "Rokid está a punto de lanzar una nueva campaña en Kickstarter para su último concepto de gafas de AI, Rokid Color. Este modelo mejora la experiencia de las actuales Rokid Glasses (With Display) con pantallas a color en ambas lentes, además de un nuevo anillo de gestos para introducir órdenes sin voz. Las actuales Rokid Glasses (With Display) tienen pantallas monocromas verdes en cada lente y solo se pueden manejar con la voz."
-              },
-              {
-                "t": "p",
-                "x": "Debido a las nuevas capacidades, Rokid ha rediseñado por completo la UI y ha añadido muchísimas funciones nuevas en el proceso. Aunque sin duda se puede controlar todo con la voz, el nuevo anillo inteligente parece una solución mucho mejor y podría resultar más cómodo que la Neural Band que usan las gafas Meta Ray-Ban Display."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "p",
-                "x": "El anillo inteligente de Rokid parece funcionar más bien como la Neural Band de Meta, ya que los gestos se hacen con el dedo en el que se lleva, y acciones como desplazarse o deslizar se realizan frotando ese dedo contra el pulgar; tocar el anillo no forma parte de la interacción."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "p",
-                "x": "Rokid Color también incluye altavoces Dolby Audio para música y llamadas manos libres, traducción bidireccional en directo con subtítulos en tiempo real en la pantalla, navegación paso a paso a todo color, funciones de salud integradas basadas en los sensores del anillo inteligente y una cámara capaz de capturar fotos y vídeo en 4K. Rokid aún no ha anunciado precio ni fecha de lanzamiento."
+                "x": "현재로서는 LG가 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격은 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Rokid Colorが\n両レンズにカラー表示",
-          "body": "RokidがKickstarterで両眼カラー表示とスマートリング付きAIグラスを出す。",
-          "mini_headline": "Rokid ColorのAIグラス",
+          "headline": "LG 2027 TVs\n主役はエージェントAI",
+          "body": "LGはCES 2027で、2027 TVsの柱にエージェントAIを据えると発表した。",
+          "mini_headline": "LGのエージェントAI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokidは最新のAIグラスのコンセプト「Rokid Color」で、新たなKickstarterキャンペーンを間もなく開始する。既存のRokid Glasses (With Display)の体験を進化させ、両レンズにカラーディスプレイを搭載したほか、音声を使わずに入力できる新しいジェスチャーリングを加えた。既存のRokid Glasses (With Display)は各レンズに緑色の単色ディスプレイを備え、音声でしか操作できない。"
+                "x": "AIがこれ以上増えることを望まない所有者もいるかもしれないが、LGは再びTV AIに大きく賭けている。LGによると、エージェントAIは2027 TVsの中心テーマであり、1月4日から8日までラスベガスで開くThe Previewで披露する。LGは、このAIが利用者の次の必要を先読みし、求められなくても手助けを提案できると説明する。ただし、モデル名や仕様、価格はまだ明らかにしておらず、AIをオフにできるかどうかも語っていない。"
               },
               {
                 "t": "p",
-                "x": "新たな機能に合わせ、RokidはUIを全面的に刷新し、その過程で数多くの新機能を加えた。もちろん音声でも操作できるが、新しいスマートリングのほうがはるかに優れた解決策に見え、Meta Ray-Ban Displayグラスが使うNeural Bandより便利かもしれない。"
+                "x": "LGの2026 TVsはすでに複数のAIツールを積み重ねており、CES 2026の発表資料によれば、Microsoft CopilotとGoogle Geminiの両方を統合している。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokidのスマートリングは、装着した指でジェスチャーをする点でMetaのNeural Bandに近い仕組みのようだ。スクロールやスワイプは、リングを着けた指と親指をこすり合わせて行い、リングに触れる操作はない。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilotの件は明らかな警告サインだ。2025年12月、webOSのアップデートで、所有者が削除できないCopilotのショートカットが追加された。1月のCircanaの調査では、デバイスに搭載されたAIを知っているU.S.の成人の35%が、それに関心がないと答えた。"
               },
               {
                 "t": "p",
-                "x": "Rokid Colorは、音楽やハンズフリー通話向けのDolby Audioスピーカー、ディスプレイ上のライブ字幕付き双方向リアルタイム翻訳、フルカラーのターンバイターン・ナビ、スマートリングのセンサーによる内蔵の健康機能、4K の写真と動画を撮影できるカメラも備える。Rokidは価格と発売日をまだ発表していない。"
+                "x": "LGは、多層構造のLG Shieldセキュリティ体制が体験全体を安全で信頼できるものにすると言うが、AIがどこでデータを処理するのかは説明していない。テキサス州も視聴データの収集をめぐってLGを提訴し、LGのU.S.法人は5月に和解した。和解により、2027年以降のモデルではセットアップ時に視聴データ契約に関するポップアップを表示することが求められる。"
+              },
+              {
+                "t": "p",
+                "x": "現時点でLGは、どの2027 TVsにエージェントAIが搭載されるのか、価格はいくらか、AIをオフにできるのかを明らかにしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Rokid Color\n双镜片均配彩色显示屏",
-          "body": "Rokid即将在Kickstarter推出双镜片彩色显示、配手势控制智能戒指的AI眼镜。",
-          "mini_headline": "Rokid Color AI眼镜",
+          "headline": "LG 2027 TVs\n主打智能体AI",
+          "body": "LG称在CES 2027以智能体AI主打2027 TVs，但未公布型号、价格或关闭选项。",
+          "mini_headline": "LG智能体AI TVs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&w=1600"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
               },
               {
                 "t": "p",
-                "x": "Rokid即将为其最新AI眼镜概念产品Rokid Color发起新的Kickstarter众筹。它在现有Rokid Glasses (With Display)的基础上升级，两片镜片都配备彩色显示屏，并新增一枚无需语音即可输入的手势戒指。现有的Rokid Glasses (With Display)每片镜片配备绿色单色显示屏，只能通过语音操作。"
+                "x": "尽管部分用户可能并不想要更多AI，LG再次在TV AI上押下重注。LG表示，智能体AI是其2027 TVs的核心主题，将于1月4日至8日在拉斯维加斯举办的The Preview上亮相。LG称，这一AI能够预判用户的下一步需求，并主动提供帮助。LG尚未公布具体型号、规格或价格，也未说明能否关闭AI。"
               },
               {
                 "t": "p",
-                "x": "由于新增了这些能力，Rokid彻底重做了UI，并顺带加入了大量新功能。虽然仍可用语音操控，但新的智能戒指看起来是好得多的方案，可能比Meta Ray-Ban Display眼镜所用的Neural Band更方便。"
+                "x": "LG的2026 TVs已经叠加了多种AI工具，其CES 2026新闻稿称，这些电视同时集成了Microsoft Copilot和Google Gemini。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-ring.jpg?quality=82&strip=all&w=800"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-maps.jpg?quality=82&strip=all&w=800"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
               },
               {
                 "t": "p",
-                "x": "Rokid的智能戒指工作方式似乎更接近Meta的Neural Band：用佩戴戒指的手指做手势，滚动和滑动通过戴戒指的手指与拇指相互摩擦完成；触碰戒指本身并不属于交互方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-camera.jpg?quality=82&strip=all&w=800"
+                "x": "Copilot事件是一个明显的警示：2025年12月，一次webOS更新加入了用户无法删除的Copilot快捷方式。Circana在1月进行的一项调查发现，在知道设备内置AI的U.S.成年人中，有35%对此不感兴趣。"
               },
               {
                 "t": "p",
-                "x": "Rokid Color还配备用于音乐和免提通话的Dolby Audio扬声器、在显示屏上提供实时字幕的双向实时翻译、全彩逐向导航、由智能戒指传感器支持的内置健康功能，以及可拍摄4K 照片和视频的摄像头。Rokid尚未公布价格和发售日期。"
+                "x": "LG表示，其多层LG Shield安全体系可确保整体体验安全可靠，但没有说明AI在哪里处理用户数据。德克萨斯州还曾就收视数据收集起诉LG，LG的U.S.子公司已于5月达成和解；和解协议要求2027年及以后的机型在设置过程中弹出有关收视数据协议的提示。"
+              },
+              {
+                "t": "p",
+                "x": "目前，LG尚未说明哪些2027 TVs将搭载智能体AI、售价多少，以及能否关闭AI。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "LG hace de la AI agéntica\nel eje de sus TVs de 2027",
+          "body": "LG centra sus TVs de 2027 en la AI agéntica en CES 2027, pero no ha dado modelos, precios ni forma de apagarla.",
+          "mini_headline": "Los TVs con AI agéntica de LG",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+                "cap": "LG G5 OLED TV"
+              },
+              {
+                "t": "p",
+                "x": "LG vuelve a apostar fuerte por la AI en TV, aunque algunos propietarios quizá no quieran más de ella. LG afirma que la AI agéntica es el tema principal de sus TVs de 2027, que mostrará en The Preview, en Las Vegas, del 4 al 8 de enero. Según LG, la AI puede anticipar tu próxima necesidad y ofrecer ayuda sin que se la pidas. Aún no ha dado a conocer ningún modelo, especificación ni precio, ni ha dicho si se podrá desactivar la AI."
+              },
+              {
+                "t": "p",
+                "x": "Los TVs de 2026 de LG ya acumulan varias herramientas de AI, y su comunicado de CES 2026 indica que integran tanto Microsoft Copilot como Google Gemini."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "LG Preview 2027"
+              },
+              {
+                "t": "p",
+                "x": "El episodio de Copilot es la señal de alarma evidente: en diciembre de 2025, una actualización de webOS añadió un acceso directo a Copilot que los propietarios no podían eliminar. Una encuesta de Circana de enero halló que el 35% de los adultos de U.S. que conocen la AI en los dispositivos no tienen interés en ella."
+              },
+              {
+                "t": "p",
+                "x": "LG asegura que su sistema de seguridad por capas LG Shield mantiene toda la experiencia segura y fiable, pero no explica dónde procesa la AI tus datos. Texas también demandó a LG por la recopilación de datos de visualización, y la filial de LG en U.S. llegó a un acuerdo en mayo; el pacto exige mostrar, durante la configuración de los modelos de 2027 y posteriores, una ventana emergente sobre su acuerdo de datos de visualización."
+              },
+              {
+                "t": "p",
+                "x": "Por ahora, LG no ha dicho qué TVs de 2027 tendrán AI agéntica, cuánto costarán ni si se podrá desactivar la AI."
               }
             ]
           }
@@ -887,367 +987,176 @@
       }
     },
     {
-      "id": "motorola-camera-earbuds",
+      "id": "nova-lake-npu-hp-elitebook",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
-      "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
-      "mini_headline": "Motorola 카메라 이어버드 유출",
+      "headline": "HP reveals Nova Lake NPU\nabout 40 percent faster",
+      "body": "HP disclosed that Intel's Nova Lake mobile NPU is about 40 percent faster than the current generation.",
+      "mini_headline": "Nova Lake NPU 40% faster",
       "tool": "Gadgets",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+            "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
           },
           {
             "t": "p",
-            "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 후속작으로 보이는 제품 이미지가 나왔는데, 이어버드마다 카메라가 달렸다. Motorola는 아직 이름을 정하지 않았고, Moto Buds Loop 27이 유력하다."
+            "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
           },
           {
             "t": "p",
-            "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 그대로 두고 Swarovski 크리스털만 뺐다고 한다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 박혀 있고, 그 아래 작은 불빛은 녹화 표시등으로 보인다."
+            "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+          },
+          {
+            "t": "p",
+            "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
+          },
+          {
+            "t": "p",
+            "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
           },
           {
             "t": "img",
-            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과도 맞닿는다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
-          },
-          {
-            "t": "p",
-            "x": "그 구상이 처음 상품으로 나오는 사례가 이 이어버드일 수 있다. 렌즈가 귀 바깥에서 앞을 보니, 사용자가 스마트 안경을 쓰지 않아도 Qira는 스마트 안경과 거의 같은 시야를 얻는다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+            "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Leaked Motorola earbuds\ncarry a camera in each bud",
-          "body": "A leaked image shows a Moto Buds Loop successor with a camera in each earbud, which could give Qira a forward view.",
-          "mini_headline": "Motorola camera earbuds leak",
+          "headline": "HP reveals Nova Lake NPU\nabout 40 percent faster",
+          "body": "HP disclosed that Intel's Nova Lake mobile NPU is about 40 percent faster than the current generation.",
+          "mini_headline": "Nova Lake NPU 40% faster",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+                "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
               },
               {
                 "t": "p",
-                "x": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025. Now, an image of what looks like their successor has surfaced, and this pair reportedly comes with a camera built into each earbud. Motorola hasn't named the new earbuds yet, but they could end up being called the Moto Buds Loop 27."
+                "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
               },
               {
                 "t": "p",
-                "x": "The new earbuds reportedly keep the clip-on, open-ear design of the original, but drop the Swarovski crystals. The big change is on the outer face of each earbud, where there's a camera lens with a small light underneath it, which looks like a recording indicator."
+                "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+              },
+              {
+                "t": "p",
+                "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
+              },
+              {
+                "t": "p",
+                "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The earbuds fit the AI plans that Motorola and its parent, Lenovo, laid out at CES 2026, where the two introduced Qira, their shared AI assistant, alongside Project Maxwell, a pendant prototype with a camera and microphones designed to see what you see and hear what you hear."
-              },
-              {
-                "t": "p",
-                "x": "These earbuds could be the first retail version of that idea. Since the lenses sit outside the ear and face forward, Qira would get roughly the same view it would from smart glasses, without you having to wear any. More details are expected at Lenovo Tech World at Sphere in Las Vegas on January 6."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
-          "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
-          "mini_headline": "Motorola 카메라 이어버드 유출",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 후속작으로 보이는 제품 이미지가 나왔는데, 이어버드마다 카메라가 달렸다. Motorola는 아직 이름을 정하지 않았고, Moto Buds Loop 27이 유력하다."
-              },
-              {
-                "t": "p",
-                "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 그대로 두고 Swarovski 크리스털만 뺐다고 한다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 박혀 있고, 그 아래 작은 불빛은 녹화 표시등으로 보인다."
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과도 맞닿는다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
-              },
-              {
-                "t": "p",
-                "x": "그 구상이 처음 상품으로 나오는 사례가 이 이어버드일 수 있다. 렌즈가 귀 바깥에서 앞을 보니, 사용자가 스마트 안경을 쓰지 않아도 Qira는 스마트 안경과 거의 같은 시야를 얻는다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "流出したMotorola\nイヤホン、両側にカメラ",
-          "body": "Moto Buds Loop後継機が流出、両耳のカメラでQiraに前方を見せうる。",
-          "mini_headline": "Motorolaのカメラ付きイヤホンが流出",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorolaは2025年4月、同社初のオープンイヤー型イヤホン「Moto Buds Loop」を発表した。今回、その後継機とみられる製品の画像が浮上し、左右それぞれのイヤホンにカメラが内蔵されていると伝えられている。Motorolaはまだ新しいイヤホンの名前を明らかにしていないが、Moto Buds Loop 27と呼ばれる可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "新しいイヤホンは初代のクリップ式オープンイヤーデザインを受け継ぐ一方、Swarovskiのクリスタルはなくなるという。最大の変化は各イヤホンの外側の面で、カメラレンズとその下に録画インジケーターとみられる小さなライトがある。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "このイヤホンは、Motorolaとその親会社LenovoがCES 2026で示したAI戦略に合致する。両社はそこで共通のAIアシスタント「Qira」とともに、ユーザーが見るものを見て、聞くものを聞くよう設計された、カメラとマイクを備えるペンダント型の試作機「Project Maxwell」を紹介した。"
-              },
-              {
-                "t": "p",
-                "x": "このイヤホンは、その構想を初めて製品化したものになる可能性がある。レンズは耳の外側にあって前を向いているため、Qiraはスマートグラスを着けなくても、スマートグラスとほぼ同じ視界を得られる。詳細は1月6日にLas VegasのSphereで開かれるLenovo Tech Worldで明らかになる見通しだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Motorola耳机曝光\n每只耳塞都带摄像头",
-          "body": "曝光图显示Moto Buds Loop继任者每只耳机带摄像头，可为Qira提供前方视野。",
-          "mini_headline": "Motorola摄像头耳机曝光",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorola早在2025年4月就推出了旗下首款开放式耳机Moto Buds Loop。如今，一张疑似其后续机型的图片曝光，据称这款耳机的每只耳塞都内置了摄像头。Motorola尚未为新耳机命名，但它最终可能被称为Moto Buds Loop 27。"
-              },
-              {
-                "t": "p",
-                "x": "据称新耳机保留了初代的耳夹式开放设计，但去掉了Swarovski水晶。最大的变化在每只耳塞的外侧：那里有一枚摄像头镜头，下方还有一个看起来像录制指示灯的小灯。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "这款耳机契合Motorola及其母公司Lenovo在CES 2026上公布的AI计划。两家公司当时推出了共享的AI助手Qira，以及Project Maxwell——一款配有摄像头和麦克风的吊坠原型机，旨在看你所看、听你所听。"
-              },
-              {
-                "t": "p",
-                "x": "这款耳机可能是这一构想的首个零售版本。由于镜头位于耳外并朝向前方，Qira无需你佩戴智能眼镜，就能获得与智能眼镜大致相同的视野。更多细节预计将于1月6日在Las Vegas的Sphere举行的Lenovo Tech World上公布。"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+                "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
               }
             ]
           }
         },
         "es": {
-          "headline": "Filtran auriculares Motorola\ncon una cámara en cada pieza",
-          "body": "Un sucesor filtrado de los Moto Buds Loop lleva una cámara en cada auricular que daría a Qira visión frontal.",
-          "mini_headline": "Filtran auriculares Motorola con cámara",
+          "headline": "HP revela que la NPU Nova Lake\nes cerca de un 40% más rápida",
+          "body": "HP reveló que la NPU móvil Nova Lake de Intel es cerca de un 40 por ciento más rápida que la generación actual.",
+          "mini_headline": "NPU Nova Lake, un 40% más rápida",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+                "cap": "El HP EliteBook X G3i es uno de los primeros portátiles con Intel Nova Lake."
               },
               {
                 "t": "p",
-                "x": "Motorola presentó los Moto Buds Loop, sus primeros auriculares de oído abierto, en abril de 2025. Ahora ha aparecido una imagen de lo que parece ser su sucesor, y este par incluiría una cámara integrada en cada auricular. Motorola aún no ha dado nombre a los nuevos auriculares, pero podrían acabar llamándose Moto Buds Loop 27."
+                "x": "CPU, GPU...and NPU. Casi todas las CPUs modernas incluyen la Neural Processing Unit, una parte especial de su SoC pensada para acelerar de forma eficiente las aplicaciones de AI. Intel introdujo por primera vez una NPU en sus procesadores con la serie Intel Meteor Lake, también conocida como Core Ultra Series 1, en 2023."
               },
               {
                 "t": "p",
-                "x": "Según la información, los nuevos auriculares mantienen el diseño de clip y oído abierto del original, pero prescinden de los cristales Swarovski. El gran cambio está en la cara exterior de cada auricular, donde hay una lente de cámara con una pequeña luz debajo que parece un indicador de grabación."
+                "x": "Aunque esa primera NPU era bastante débil, también nos presentó una nueva especificación de rendimiento: los NPU TOPS (Tera Operations Per Second). Con 11 TOPS en la NPU, Intel Meteor Lake no destacaba en este apartado. Aun así, fue suficiente para que Intel proclamara la llegada del AI PC."
+              },
+              {
+                "t": "p",
+                "x": "Unos años después, Intel ha mejorado la NPU dos veces, lo que coincidió además con el lanzamiento de la malograda marca Copilot+ de Microsoft, que fijó un requisito estricto de 40 TOPS. Primero con las CPUs Intel Lunar Lake y Panther Lake, que incluían NPUs de hasta 48 TOPS y 50 TOPS respectivamente, y pronto con los nuevos procesadores Intel Nova Lake, la Core Ultra Series 4 de Intel. Hasta ahora no conocíamos la velocidad exacta en TOPS de la nueva NPU."
+              },
+              {
+                "t": "p",
+                "x": "Con el anuncio del HP EliteBook X G3i 14, el primer portátil con Intel Nova Lake anunciado, HP también reveló los TOPS de la nueva NPU en su ficha técnica. Según la información oficial, la NPU de Nova Lake ofrecerá hasta 70 TOPS, un aumento del 40 por ciento respecto a Panther Lake. Y, por supuesto, frente a los modestos comienzos de Meteor Lake, esto sitúa el rendimiento de la NPU en otro nivel."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Los auriculares encajan con los planes de AI que Motorola y su matriz, Lenovo, expusieron en el CES 2026, donde ambas presentaron Qira, su asistente de AI compartido, junto con Project Maxwell, un prototipo de colgante con cámara y micrófonos diseñado para ver lo que ves y oír lo que oyes."
-              },
-              {
-                "t": "p",
-                "x": "Estos auriculares podrían ser la primera versión comercial de esa idea. Como las lentes quedan fuera de la oreja y miran hacia delante, Qira obtendría aproximadamente la misma visión que con unas gafas inteligentes, sin necesidad de llevarlas. Se esperan más detalles en Lenovo Tech World, en el Sphere de Las Vegas, el 6 de enero."
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+                "cap": "Especificaciones del HP EliteBook X G3i 14 con los TOPS de la NPU Intel Nova Lake"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "유출된 Motorola\n이어버드, 양쪽에 카메라",
-          "body": "Moto Buds Loop 후속작은 양쪽 카메라로 Qira에 앞을 보여줄 듯하다.",
-          "mini_headline": "Motorola 카메라 이어버드 유출",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorola는 2025년 4월 첫 오픈형 이어버드인 Moto Buds Loop를 선보였다. 이번에 그 후속작으로 보이는 제품의 이미지가 나왔는데, 이어버드마다 카메라가 내장된 것으로 알려졌다. Motorola는 아직 새 이어버드의 이름을 정하지 않았지만, Moto Buds Loop 27로 불릴 가능성이 있다."
-              },
-              {
-                "t": "p",
-                "x": "새 이어버드는 원작의 클립형 오픈형 디자인을 유지하되 Swarovski 크리스털은 뺀 것으로 전해진다. 가장 큰 변화는 이어버드 바깥면이다. 카메라 렌즈가 있고 그 아래에 녹화 표시등으로 보이는 작은 불빛이 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "이 이어버드는 Motorola와 모회사 Lenovo가 CES 2026에서 밝힌 AI 계획과 맞닿아 있다. 두 회사는 당시 공동 AI 비서 Qira와 함께, 사용자가 보는 것을 보고 듣는 것을 듣도록 설계된 카메라·마이크 탑재 펜던트 시제품 Project Maxwell을 소개했다."
-              },
-              {
-                "t": "p",
-                "x": "이 이어버드는 그 구상을 처음 상용화한 제품이 될 수 있다. 렌즈가 귀 바깥에서 앞을 향하므로, Qira는 사용자가 스마트 안경을 쓰지 않아도 스마트 안경과 거의 같은 시야를 얻게 된다. 자세한 내용은 1월 6일 Las Vegas의 Sphere에서 열리는 Lenovo Tech World에서 공개될 전망이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "流出したMotorola\nイヤホン、両側にカメラ",
-          "body": "Moto Buds Loop後継機が流出、両耳のカメラでQiraに前方を見せうる。",
-          "mini_headline": "Motorolaのカメラ付きイヤホンが流出",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorolaは2025年4月、同社初のオープンイヤー型イヤホン「Moto Buds Loop」を発表した。今回、その後継機とみられる製品の画像が浮上し、左右それぞれのイヤホンにカメラが内蔵されていると伝えられている。Motorolaはまだ新しいイヤホンの名前を明らかにしていないが、Moto Buds Loop 27と呼ばれる可能性がある。"
-              },
-              {
-                "t": "p",
-                "x": "新しいイヤホンは初代のクリップ式オープンイヤーデザインを受け継ぐ一方、Swarovskiのクリスタルはなくなるという。最大の変化は各イヤホンの外側の面で、カメラレンズとその下に録画インジケーターとみられる小さなライトがある。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "このイヤホンは、Motorolaとその親会社LenovoがCES 2026で示したAI戦略に合致する。両社はそこで共通のAIアシスタント「Qira」とともに、ユーザーが見るものを見て、聞くものを聞くよう設計された、カメラとマイクを備えるペンダント型の試作機「Project Maxwell」を紹介した。"
-              },
-              {
-                "t": "p",
-                "x": "このイヤホンは、その構想を初めて製品化したものになる可能性がある。レンズは耳の外側にあって前を向いているため、Qiraはスマートグラスを着けなくても、スマートグラスとほぼ同じ視界を得られる。詳細は1月6日にLas VegasのSphereで開かれるLenovo Tech Worldで明らかになる見通しだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Motorola耳机曝光\n每只耳塞都带摄像头",
-          "body": "曝光图显示Moto Buds Loop继任者每只耳机带摄像头，可为Qira提供前方视野。",
-          "mini_headline": "Motorola摄像头耳机曝光",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Motorola早在2025年4月就推出了旗下首款开放式耳机Moto Buds Loop。如今，一张疑似其后续机型的图片曝光，据称这款耳机的每只耳塞都内置了摄像头。Motorola尚未为新耳机命名，但它最终可能被称为Moto Buds Loop 27。"
-              },
-              {
-                "t": "p",
-                "x": "据称新耳机保留了初代的耳夹式开放设计，但去掉了Swarovski水晶。最大的变化在每只耳塞的外侧：那里有一枚摄像头镜头，下方还有一个看起来像录制指示灯的小灯。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "这款耳机契合Motorola及其母公司Lenovo在CES 2026上公布的AI计划。两家公司当时推出了共享的AI助手Qira，以及Project Maxwell——一款配有摄像头和麦克风的吊坠原型机，旨在看你所看、听你所听。"
-              },
-              {
-                "t": "p",
-                "x": "这款耳机可能是这一构想的首个零售版本。由于镜头位于耳外并朝向前方，Qira无需你佩戴智能眼镜，就能获得与智能眼镜大致相同的视野。更多细节预计将于1月6日在Las Vegas的Sphere举行的Lenovo Tech World上公布。"
-              }
-            ]
-          }
-        },
         "es": {
-          "headline": "Filtran auriculares Motorola\ncon una cámara en cada pieza",
-          "body": "Un sucesor filtrado de los Moto Buds Loop lleva una cámara en cada auricular que daría a Qira visión frontal.",
-          "mini_headline": "Filtran auriculares Motorola con cámara",
+          "headline": "HP revela que la NPU Nova Lake\nes cerca de un 40% más rápida",
+          "body": "HP reveló que la NPU móvil Nova Lake de Intel es cerca de un 40 por ciento más rápida que la generación actual.",
+          "mini_headline": "NPU Nova Lake, un 40% más rápida",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+                "cap": "El HP EliteBook X G3i es uno de los primeros portátiles con Intel Nova Lake."
               },
               {
                 "t": "p",
-                "x": "Motorola presentó los Moto Buds Loop, sus primeros auriculares de oído abierto, en abril de 2025. Ahora ha aparecido una imagen de lo que parece ser su sucesor, y este par incluiría una cámara integrada en cada auricular. Motorola aún no ha dado nombre a los nuevos auriculares, pero podrían acabar llamándose Moto Buds Loop 27."
+                "x": "CPU, GPU...and NPU. Casi todas las CPUs modernas incluyen la Neural Processing Unit, una parte especial de su SoC pensada para acelerar de forma eficiente las aplicaciones de AI. Intel introdujo por primera vez una NPU en sus procesadores con la serie Intel Meteor Lake, también conocida como Core Ultra Series 1, en 2023."
               },
               {
                 "t": "p",
-                "x": "Según la información, los nuevos auriculares mantienen el diseño de clip y oído abierto del original, pero prescinden de los cristales Swarovski. El gran cambio está en la cara exterior de cada auricular, donde hay una lente de cámara con una pequeña luz debajo que parece un indicador de grabación."
+                "x": "Aunque esa primera NPU era bastante débil, también nos presentó una nueva especificación de rendimiento: los NPU TOPS (Tera Operations Per Second). Con 11 TOPS en la NPU, Intel Meteor Lake no destacaba en este apartado. Aun así, fue suficiente para que Intel proclamara la llegada del AI PC."
+              },
+              {
+                "t": "p",
+                "x": "Unos años después, Intel ha mejorado la NPU dos veces, lo que coincidió además con el lanzamiento de la malograda marca Copilot+ de Microsoft, que fijó un requisito estricto de 40 TOPS. Primero con las CPUs Intel Lunar Lake y Panther Lake, que incluían NPUs de hasta 48 TOPS y 50 TOPS respectivamente, y pronto con los nuevos procesadores Intel Nova Lake, la Core Ultra Series 4 de Intel. Hasta ahora no conocíamos la velocidad exacta en TOPS de la nueva NPU."
+              },
+              {
+                "t": "p",
+                "x": "Con el anuncio del HP EliteBook X G3i 14, el primer portátil con Intel Nova Lake anunciado, HP también reveló los TOPS de la nueva NPU en su ficha técnica. Según la información oficial, la NPU de Nova Lake ofrecerá hasta 70 TOPS, un aumento del 40 por ciento respecto a Panther Lake. Y, por supuesto, frente a los modestos comienzos de Meteor Lake, esto sitúa el rendimiento de la NPU en otro nivel."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/inline/-1200/gsmarena_001.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Los auriculares encajan con los planes de AI que Motorola y su matriz, Lenovo, expusieron en el CES 2026, donde ambas presentaron Qira, su asistente de AI compartido, junto con Project Maxwell, un prototipo de colgante con cámara y micrófonos diseñado para ver lo que ves y oír lo que oyes."
-              },
-              {
-                "t": "p",
-                "x": "Estos auriculares podrían ser la primera versión comercial de esa idea. Como las lentes quedan fuera de la oreja y miran hacia delante, Qira obtendría aproximadamente la misma visión que con unas gafas inteligentes, sin necesidad de llevarlas. Se esperan más detalles en Lenovo Tech World, en el Sphere de Las Vegas, el 6 de enero."
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+                "cap": "Especificaciones del HP EliteBook X G3i 14 con los TOPS de la NPU Intel Nova Lake"
               }
             ]
           }
         }
+      },
+      "i18n_status": {
+        "ko": "fallback",
+        "ja": "fallback",
+        "zh": "fallback"
       }
     },
     {
-      "id": "openai-device-delay-2026",
+      "id": "gemini-lab-bestbuy-stores",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
-      "body": "OpenAI가 첫 AI 기기의 2026년 공개를 접었지만 이유는 밝히지 않았다.",
-      "mini_headline": "OpenAI 기기, 2026년 넘긴다",
+      "headline": "Best Buy 매장에\nGemini Lab 신설",
+      "body": "Best Buy가 Pixel·Galaxy 체험 공간인 Gemini Lab을 연다.",
+      "mini_headline": "Best Buy에 Gemini Lab",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1255,197 +1164,221 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
           },
           {
             "t": "p",
-            "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하다가 유출이 나올 수 있다며 기자들에게 기사로 쓰지 말아 달라고 했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기 첫 공개가 계획과 달리 2026년을 넘긴다고도 확인했다."
+            "x": "Best Buy는 어제 Google Gemini 탑재 하드웨어를 위한 “매장 내 전용 공간”을 새로 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 토대로 하며, Chromebooks 공간은 이제 Googlebook 데스크로 쓰인다."
           },
           {
             "t": "p",
-            "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작이 예상돼, 늦춰진 건 첫 공개뿐이다. 디자인은 늦어도 7월에 끝났다고 한다."
+            "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 주려는 공간이다. 디자인은 Google Stores에서 보던 목재 느낌 그대로다."
           },
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
           },
           {
             "t": "p",
-            "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 원인으로 꼽힌다. 기기가 막대한 컴퓨팅 파워를 먹는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 설계됐다는 점도 걸릴 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+            "x": "데모는 Pixel 휴대폰이나 Googlebook으로 여행·행사 계획 짜기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 바꾸기, Gemini로 만든 Google Health 체험 등으로 꾸렸다."
           },
           {
             "t": "p",
-            "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기에 화면 없는 스피커라는 말이 돌지만, 세부 사항은 모두 소문 단계다."
+            "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
+          },
+          {
+            "t": "p",
+            "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI's first gadget\nwon't be shown this year",
-          "body": "OpenAI confirmed it will not show its first consumer AI device in 2026 and gave no explanation.",
-          "mini_headline": "OpenAI device slips past 2026",
+          "headline": "Best Buy adds in-store\nGemini Lab showcases",
+          "body": "Best Buy is adding in-store Gemini Lab spaces for Gemini-powered Pixel phones, Galaxy devices and Googlebooks.",
+          "mini_headline": "Gemini Lab at Best Buy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "While talking about the new GPT-6.3 Astra during a press call, Sam Altman warned that leaks may be coming and asked reporters not to write about them, saying, “Please let us just surprise you.” OpenAI also confirmed to Fortune that the first public look at the device will no longer happen in 2026 as planned."
+                "x": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. This “team up” with Google builds on existing spaces for Google Nest and Chromebooks, with the latter now serving as Googlebook desks."
               },
               {
                 "t": "p",
-                "x": "The device has been developed with Jony Ive, whose firm OpenAI acquired in May 2025. It is expected to go on sale in 2027, so only the first public look has been pushed back, even though the design was reportedly ready at least by July."
+                "x": "The Gemini Lab is intended to give shoppers “another way to explore how Gemini can help them plan, create, play and get things done across the devices they use every day.” Design-wise, we see the same wooden aesthetic found in Google Stores."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI did not explain the delay. Its legal battle with Apple could be one issue; another could be that the device is built around Dots, OpenAI's always-on agents, which require a lot of computing power. Pro subscribers are likely to get the device, or certain features of it, first."
+                "x": "Demos include planning a trip or event across a Pixel phone or Googlebook, using Gemini on a Googlebook to turn ideas into games, transforming photos with natural-language prompts and Nano Banana, and Google Health experiences built with Gemini."
               },
               {
                 "t": "p",
-                "x": "Meta recently announced its own AI gadget, the $299 Muse Charm. OpenAI's first device is said to be a screenless speaker about the size of a hockey puck, but every detail should be treated as rumor."
+                "x": "Featured devices include the “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV and Googlebooks from HP, Dell and Lenovo.”"
+              },
+              {
+                "t": "p",
+                "x": "The first Gemini Labs are “open at select Best Buy stores, including Los Angeles, Chicago and Miami, with additional locations coming by the end of the year.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
-          "body": "OpenAI가 첫 AI 기기의 2026년 공개를 접었지만 이유는 밝히지 않았다.",
-          "mini_headline": "OpenAI 기기, 2026년 넘긴다",
+          "headline": "Best Buy 매장에\nGemini Lab 신설",
+          "body": "Best Buy가 Pixel·Galaxy 체험 공간인 Gemini Lab을 연다.",
+          "mini_headline": "Best Buy에 Gemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하다가 유출이 나올 수 있다며 기자들에게 기사로 쓰지 말아 달라고 했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기 첫 공개가 계획과 달리 2026년을 넘긴다고도 확인했다."
+                "x": "Best Buy는 어제 Google Gemini 탑재 하드웨어를 위한 “매장 내 전용 공간”을 새로 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 토대로 하며, Chromebooks 공간은 이제 Googlebook 데스크로 쓰인다."
               },
               {
                 "t": "p",
-                "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작이 예상돼, 늦춰진 건 첫 공개뿐이다. 디자인은 늦어도 7월에 끝났다고 한다."
+                "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 주려는 공간이다. 디자인은 Google Stores에서 보던 목재 느낌 그대로다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 원인으로 꼽힌다. 기기가 막대한 컴퓨팅 파워를 먹는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 설계됐다는 점도 걸릴 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+                "x": "데모는 Pixel 휴대폰이나 Googlebook으로 여행·행사 계획 짜기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 바꾸기, Gemini로 만든 Google Health 체험 등으로 꾸렸다."
               },
               {
                 "t": "p",
-                "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기에 화면 없는 스피커라는 말이 돌지만, 세부 사항은 모두 소문 단계다."
+                "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
+              },
+              {
+                "t": "p",
+                "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI初の端末、\n今年は披露せず",
-          "body": "OpenAIは初の消費者向けAI端末を2026年に披露しないと認め、理由は示さなかった。",
-          "mini_headline": "OpenAI端末、2026年以降に",
+          "headline": "Best Buy店頭に\nGemini Labを新設",
+          "body": "Best Buyは店内にPixelやGalaxyを試せるGemini Labを設ける。",
+          "mini_headline": "Best BuyにGemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altmanは記者向け電話会見で新しいGPT-6.3 Astraについて話す中で、リークが出てくるかもしれないと警告し、記者たちにそれを記事にしないよう求めた。“Please let us just surprise you.”(どうか、ただ驚かせてほしい)と語った。OpenAIはまた、端末の初公開が予定していた2026年には行われないことをFortuneに認めた。"
+                "x": "Best Buyは昨日、Google Geminiを搭載したハードウェア向けの新たな「店内専用スペース」を設けると発表した。Googleとのこの「提携」は、Google NestとChromebooksの既存スペースを土台とするもので、後者は現在Googlebookのデスクとして使われている。"
               },
               {
                 "t": "p",
-                "x": "この端末はJony Iveとともに開発されてきた。OpenAIは2025年5月にIveの会社を買収している。発売は2027年の見込みで、遅れたのは初公開だけだ。デザインは遅くとも7月には完成していたと報じられている。"
+                "x": "Gemini Labは、買い物客に「毎日使うデバイス全体で、Geminiが計画、創作、遊び、作業の完了にどう役立つかを探る、もうひとつの方法」を提供することを目指す。デザイン面では、Google Storesと同じ木目調の雰囲気が見られる。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAIは延期の理由を説明していない。Appleとの法廷闘争が一因の可能性があり、端末がOpenAIの常時稼働型エージェントDotsを中心に作られていて、大量の計算能力を必要とすることも理由として考えられる。Pro加入者が端末、あるいはその一部機能を最初に手にする可能性が高い。"
+                "x": "デモには、PixelスマートフォンやGooglebookをまたいだ旅行やイベントの計画、GooglebookのGeminiを使ってアイデアをゲームにすること、自然言語のプロンプトとNano Bananaによる写真の変換、Geminiで構築したGoogle Healthの体験などがある。"
               },
               {
                 "t": "p",
-                "x": "Metaは最近、独自のAIガジェットである$299のMuse Charmを発表した。OpenAI初の端末はホッケーのパックほどの大きさの画面のないスピーカーとされるが、詳細はすべて噂として扱うべきだ。"
+                "x": "展示デバイスは「Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV、そしてHP、Dell、LenovoのGooglebooks」だ。"
+              },
+              {
+                "t": "p",
+                "x": "最初のGemini Labsは「ロサンゼルス、シカゴ、マイアミを含む一部のBest Buy店舗でオープンしており、年末までにさらに店舗が追加される」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI首款硬件\n今年不会亮相",
-          "body": "OpenAI证实其首款消费级AI设备不会在2026年亮相，且未给出任何解释。",
-          "mini_headline": "OpenAI设备推迟至2026年后",
+          "headline": "Best Buy门店\n新设Gemini Lab",
+          "body": "Best Buy在门店设Gemini Lab，展示Pixel、Galaxy等设备。",
+          "mini_headline": "Best Buy开设Gemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altman在一次媒体电话会上介绍新的GPT-6.3 Astra时提醒，可能会有泄露消息出现，并请记者不要报道，他说：“Please let us just surprise you.”（就让我们给你们一个惊喜吧。）OpenAI还向Fortune证实，该设备原定于2026年的首次公开亮相将不再进行。"
+                "x": "Best Buy昨天宣布，将为搭载Google Gemini的硬件新增“店内专属空间”。与Google的这次“合作”建立在现有的Google Nest和Chromebooks专区基础上，后者现已改作Googlebook展台。"
               },
               {
                 "t": "p",
-                "x": "该设备由OpenAI与Jony Ive合作开发，OpenAI于2025年5月收购了Ive的公司。该设备预计于2027年开售，因此推迟的只是首次公开亮相；据报道，其设计至少在7月就已完成。"
+                "x": "Gemini Lab旨在为购物者提供“另一种方式，去探索Gemini如何在他们日常使用的各类设备上帮助他们规划、创作、娱乐和完成任务”。设计上，可以看到与Google Stores相同的木质风格。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI没有解释推迟原因。与Apple的法律纠纷可能是原因之一；另一个原因可能是该设备围绕Dots打造，这是OpenAI的常驻智能体，需要大量算力。Pro订阅用户很可能最先获得该设备或其部分功能。"
+                "x": "演示内容包括：在Pixel手机或Googlebook上规划旅行或活动，在Googlebook上用Gemini把创意变成游戏，借助自然语言提示和Nano Banana改造照片，以及基于Gemini打造的Google Health体验。"
               },
               {
                 "t": "p",
-                "x": "Meta近期发布了自家AI设备、售价$299的Muse Charm。据称OpenAI首款设备是一款冰球大小、没有屏幕的音箱，但所有细节都应视为传闻。"
+                "x": "展示设备包括“Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV，以及HP、Dell和Lenovo的Googlebooks”。"
+              },
+              {
+                "t": "p",
+                "x": "首批Gemini Labs“已在洛杉矶、芝加哥和迈阿密等地的部分Best Buy门店开放，年底前还将有更多门店加入”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El primer dispositivo de OpenAI\nno se mostrará este año",
-          "body": "OpenAI confirmó que no mostrará su primer dispositivo de AI de consumo en 2026 y no dio ninguna explicación.",
-          "mini_headline": "El dispositivo de OpenAI se va más allá de 2026",
+          "headline": "Best Buy abre en sus tiendas\nespacios Gemini Lab",
+          "body": "Best Buy suma espacios Gemini Lab en tienda para teléfonos Pixel, dispositivos Galaxy y Googlebooks con Gemini.",
+          "mini_headline": "Gemini Lab en Best Buy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Mientras hablaba del nuevo GPT-6.3 Astra durante una rueda de prensa telefónica, Sam Altman advirtió de que podrían llegar filtraciones y pidió a los periodistas que no escribieran sobre ellas: “Please let us just surprise you.” («Por favor, dejen que los sorprendamos»). OpenAI también confirmó a Fortune que la primera presentación pública del dispositivo ya no se producirá en 2026, como estaba previsto."
+                "x": "Best Buy anunció ayer que añadirá nuevos “espacios dedicados en tienda” para hardware con Google Gemini. Esta “alianza” con Google amplía los espacios ya existentes para Google Nest y Chromebooks, y estos últimos funcionan ahora como mostradores de Googlebook."
               },
               {
                 "t": "p",
-                "x": "El dispositivo se ha desarrollado con Jony Ive, cuya empresa adquirió OpenAI en mayo de 2025. Se espera que salga a la venta en 2027, así que solo se ha retrasado la primera presentación pública, aunque según la información el diseño estaba listo al menos desde julio."
+                "x": "El Gemini Lab pretende ofrecer a los compradores “otra forma de explorar cómo Gemini puede ayudarles a planificar, crear, jugar y completar tareas en los dispositivos que usan a diario”. En cuanto al diseño, se aprecia la misma estética de madera de las Google Stores."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI no explicó el retraso. Su batalla legal con Apple podría ser un factor; otro podría ser que el dispositivo gira en torno a Dots, los agentes siempre activos de OpenAI, que requieren mucha capacidad de cómputo. Es probable que los suscriptores Pro reciban primero el dispositivo, o algunas de sus funciones."
+                "x": "Las demostraciones incluyen planificar un viaje o un evento entre un teléfono Pixel y un Googlebook, usar Gemini en un Googlebook para convertir ideas en juegos, transformar fotos con instrucciones en lenguaje natural y Nano Banana, y experiencias de Google Health creadas con Gemini."
               },
               {
                 "t": "p",
-                "x": "Meta anunció recientemente su propio dispositivo de AI, el Muse Charm de $299. Se dice que el primer dispositivo de OpenAI es un altavoz sin pantalla del tamaño de un disco de hockey, pero todos los detalles deben tratarse como rumores."
+                "x": "Entre los dispositivos destacados figuran el “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV y Googlebooks de HP, Dell y Lenovo”."
+              },
+              {
+                "t": "p",
+                "x": "Los primeros Gemini Labs “están abiertos en algunas tiendas de Best Buy, como las de Los Ángeles, Chicago y Miami, y habrá más ubicaciones antes de fin de año”."
               }
             ]
           }
@@ -1453,529 +1386,153 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenAI 첫 기기,\n올해는 공개 안 한다",
-          "body": "OpenAI는 첫 AI 기기의 2026년 공개를 접었고 이유는 밝히지 않았다.",
-          "mini_headline": "OpenAI 기기, 2026년 넘긴다",
+          "headline": "Best Buy 매장에\nGemini Lab 신설",
+          "body": "Best Buy가 Pixel·Galaxy를 체험할 Gemini Lab을 연다.",
+          "mini_headline": "Best Buy에 Gemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altman은 기자 간담회에서 새 GPT-6.3 Astra를 소개하던 중 유출이 나올 수 있다고 경고하며 기자들에게 이를 기사로 쓰지 말아 달라고 요청했다. 그는 “Please let us just surprise you.”(그냥 우리가 여러분을 놀라게 하도록 해 달라)라고 말했다. OpenAI는 Fortune에 기기의 첫 공개가 계획과 달리 2026년에는 이뤄지지 않는다고도 확인했다."
+                "x": "Best Buy는 어제 Google Gemini를 탑재한 하드웨어를 위한 새 “매장 내 전용 공간”을 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 바탕으로 하며, Chromebooks 공간은 이제 Googlebook 데스크 역할을 한다."
               },
               {
                 "t": "p",
-                "x": "이 기기는 Jony Ive와 함께 개발해 왔다. OpenAI는 2025년 5월 Ive의 회사를 인수했다. 판매는 2027년 시작될 것으로 예상되므로 늦춰진 것은 첫 공개뿐이다. 디자인은 적어도 7월에는 완성된 것으로 알려졌다."
+                "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 제공하려는 공간이다. 디자인은 Google Stores에서 볼 수 있는 것과 같은 목재 느낌이다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI는 지연 이유를 설명하지 않았다. Apple과의 법적 분쟁이 한 가지 원인일 수 있다. 또 다른 원인은 이 기기가 막대한 컴퓨팅 파워를 요구하는 OpenAI의 상시 작동 에이전트 Dots를 중심으로 만들어졌다는 점일 수 있다. Pro 구독자가 기기나 일부 기능을 가장 먼저 받을 가능성이 크다."
+                "x": "데모로는 Pixel 휴대폰이나 Googlebook에서 여행이나 행사 계획하기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 변환하기, Gemini로 만든 Google Health 체험 등이 있다."
               },
               {
                 "t": "p",
-                "x": "Meta는 최근 자체 AI 기기 $299 Muse Charm을 발표했다. OpenAI의 첫 기기는 하키 퍽 크기의 화면 없는 스피커로 알려졌지만, 모든 세부 사항은 소문으로 봐야 한다."
+                "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
+              },
+              {
+                "t": "p",
+                "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI初の端末、\n今年は披露せず",
-          "body": "OpenAIは初の消費者向けAI端末を2026年に披露しないと認め、理由は示さなかった。",
-          "mini_headline": "OpenAI端末、2026年以降に",
+          "headline": "Best Buy店頭に\nGemini Labを新設",
+          "body": "Best Buyは店内にPixelやGalaxyを試せるGemini Labを設ける。",
+          "mini_headline": "Best BuyにGemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altmanは記者向け電話会見で新しいGPT-6.3 Astraについて話す中で、リークが出てくるかもしれないと警告し、記者たちにそれを記事にしないよう求めた。“Please let us just surprise you.”(どうか、ただ驚かせてほしい)と語った。OpenAIはまた、端末の初公開が予定していた2026年には行われないことをFortuneに認めた。"
+                "x": "Best Buyは昨日、Google Geminiを搭載したハードウェア向けの新たな「店内専用スペース」を設けると発表した。Googleとのこの「提携」は、Google NestとChromebooksの既存スペースを土台とするもので、後者は現在Googlebookのデスクとして使われている。"
               },
               {
                 "t": "p",
-                "x": "この端末はJony Iveとともに開発されてきた。OpenAIは2025年5月にIveの会社を買収している。発売は2027年の見込みで、遅れたのは初公開だけだ。デザインは遅くとも7月には完成していたと報じられている。"
+                "x": "Gemini Labは、買い物客に「毎日使うデバイス全体で、Geminiが計画、創作、遊び、作業の完了にどう役立つかを探る、もうひとつの方法」を提供することを目指す。デザイン面では、Google Storesと同じ木目調の雰囲気が見られる。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAIは延期の理由を説明していない。Appleとの法廷闘争が一因の可能性があり、端末がOpenAIの常時稼働型エージェントDotsを中心に作られていて、大量の計算能力を必要とすることも理由として考えられる。Pro加入者が端末、あるいはその一部機能を最初に手にする可能性が高い。"
+                "x": "デモには、PixelスマートフォンやGooglebookをまたいだ旅行やイベントの計画、GooglebookのGeminiを使ってアイデアをゲームにすること、自然言語のプロンプトとNano Bananaによる写真の変換、Geminiで構築したGoogle Healthの体験などがある。"
               },
               {
                 "t": "p",
-                "x": "Metaは最近、独自のAIガジェットである$299のMuse Charmを発表した。OpenAI初の端末はホッケーのパックほどの大きさの画面のないスピーカーとされるが、詳細はすべて噂として扱うべきだ。"
+                "x": "展示デバイスは「Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV、そしてHP、Dell、LenovoのGooglebooks」だ。"
+              },
+              {
+                "t": "p",
+                "x": "最初のGemini Labsは「ロサンゼルス、シカゴ、マイアミを含む一部のBest Buy店舗でオープンしており、年末までにさらに店舗が追加される」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI首款硬件\n今年不会亮相",
-          "body": "OpenAI证实其首款消费级AI设备不会在2026年亮相，且未给出任何解释。",
-          "mini_headline": "OpenAI设备推迟至2026年后",
+          "headline": "Best Buy门店\n新设Gemini Lab",
+          "body": "Best Buy在门店设Gemini Lab，展示Pixel、Galaxy等设备。",
+          "mini_headline": "Best Buy开设Gemini Lab",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Sam Altman在一次媒体电话会上介绍新的GPT-6.3 Astra时提醒，可能会有泄露消息出现，并请记者不要报道，他说：“Please let us just surprise you.”（就让我们给你们一个惊喜吧。）OpenAI还向Fortune证实，该设备原定于2026年的首次公开亮相将不再进行。"
+                "x": "Best Buy昨天宣布，将为搭载Google Gemini的硬件新增“店内专属空间”。与Google的这次“合作”建立在现有的Google Nest和Chromebooks专区基础上，后者现已改作Googlebook展台。"
               },
               {
                 "t": "p",
-                "x": "该设备由OpenAI与Jony Ive合作开发，OpenAI于2025年5月收购了Ive的公司。该设备预计于2027年开售，因此推迟的只是首次公开亮相；据报道，其设计至少在7月就已完成。"
+                "x": "Gemini Lab旨在为购物者提供“另一种方式，去探索Gemini如何在他们日常使用的各类设备上帮助他们规划、创作、娱乐和完成任务”。设计上，可以看到与Google Stores相同的木质风格。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI没有解释推迟原因。与Apple的法律纠纷可能是原因之一；另一个原因可能是该设备围绕Dots打造，这是OpenAI的常驻智能体，需要大量算力。Pro订阅用户很可能最先获得该设备或其部分功能。"
+                "x": "演示内容包括：在Pixel手机或Googlebook上规划旅行或活动，在Googlebook上用Gemini把创意变成游戏，借助自然语言提示和Nano Banana改造照片，以及基于Gemini打造的Google Health体验。"
               },
               {
                 "t": "p",
-                "x": "Meta近期发布了自家AI设备、售价$299的Muse Charm。据称OpenAI首款设备是一款冰球大小、没有屏幕的音箱，但所有细节都应视为传闻。"
+                "x": "展示设备包括“Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV，以及HP、Dell和Lenovo的Googlebooks”。"
+              },
+              {
+                "t": "p",
+                "x": "首批Gemini Labs“已在洛杉矶、芝加哥和迈阿密等地的部分Best Buy门店开放，年底前还将有更多门店加入”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El primer dispositivo de OpenAI\nno se mostrará este año",
-          "body": "OpenAI confirmó que no mostrará su primer dispositivo de AI de consumo en 2026 y no dio ninguna explicación.",
-          "mini_headline": "El dispositivo de OpenAI se va más allá de 2026",
+          "headline": "Best Buy abre en sus tiendas\nespacios Gemini Lab",
+          "body": "Best Buy suma espacios Gemini Lab en tienda para teléfonos Pixel, dispositivos Galaxy y Googlebooks con Gemini.",
+          "mini_headline": "Gemini Lab en Best Buy",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
               },
               {
                 "t": "p",
-                "x": "Mientras hablaba del nuevo GPT-6.3 Astra durante una rueda de prensa telefónica, Sam Altman advirtió de que podrían llegar filtraciones y pidió a los periodistas que no escribieran sobre ellas: “Please let us just surprise you.” («Por favor, dejen que los sorprendamos»). OpenAI también confirmó a Fortune que la primera presentación pública del dispositivo ya no se producirá en 2026, como estaba previsto."
+                "x": "Best Buy anunció ayer que añadirá nuevos “espacios dedicados en tienda” para hardware con Google Gemini. Esta “alianza” con Google amplía los espacios ya existentes para Google Nest y Chromebooks, y estos últimos funcionan ahora como mostradores de Googlebook."
               },
               {
                 "t": "p",
-                "x": "El dispositivo se ha desarrollado con Jony Ive, cuya empresa adquirió OpenAI en mayo de 2025. Se espera que salga a la venta en 2027, así que solo se ha retrasado la primera presentación pública, aunque según la información el diseño estaba listo al menos desde julio."
+                "x": "El Gemini Lab pretende ofrecer a los compradores “otra forma de explorar cómo Gemini puede ayudarles a planificar, crear, jugar y completar tareas en los dispositivos que usan a diario”. En cuanto al diseño, se aprecia la misma estética de madera de las Google Stores."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/OpenAI-Sam-Altman-and-John-Ive.jpg?resize=2000%2C1200&ssl=1"
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
               },
               {
                 "t": "p",
-                "x": "OpenAI no explicó el retraso. Su batalla legal con Apple podría ser un factor; otro podría ser que el dispositivo gira en torno a Dots, los agentes siempre activos de OpenAI, que requieren mucha capacidad de cómputo. Es probable que los suscriptores Pro reciban primero el dispositivo, o algunas de sus funciones."
+                "x": "Las demostraciones incluyen planificar un viaje o un evento entre un teléfono Pixel y un Googlebook, usar Gemini en un Googlebook para convertir ideas en juegos, transformar fotos con instrucciones en lenguaje natural y Nano Banana, y experiencias de Google Health creadas con Gemini."
               },
               {
                 "t": "p",
-                "x": "Meta anunció recientemente su propio dispositivo de AI, el Muse Charm de $299. Se dice que el primer dispositivo de OpenAI es un altavoz sin pantalla del tamaño de un disco de hockey, pero todos los detalles deben tratarse como rumores."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "google-calling-cards-nanobanana",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Nano Banana,\nGoogle 통화카드 탑재",
-      "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
-      "mini_headline": "Google의 AI Calling Cards",
-      "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-          },
-          {
-            "t": "p",
-            "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입힌다. 새 기능을 쓰면 Nano Banana로 프로필 사진을 바꿀 수 있다. Android Authority가 개발 중인 Google Phone 앱 버전에서 찾아냈고, 둘 다 아직 개발 단계다."
-          },
-          {
-            "t": "p",
-            "x": "내 Calling Card에 새로 생기는 Remix photo 옵션에서 사진을 고르고, 바꾸고 싶은 모습을 텍스트 프롬프트로 적거나 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어 가운데 하나를 고르면 된다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-          },
-          {
-            "t": "p",
-            "x": "결과는 미리 본 뒤 그대로 쓰거나 원본으로 되돌리거나 더 손볼 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리용으로 Google 서버에 올라간다고 적혀 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-          },
-          {
-            "t": "p",
-            "x": "Google은 연락처 이니셜을 네 가지 색상 프리셋 중 하나 위에 띄우는 소형 Calling Card도 시험 중이다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Nano Banana is coming to\nGoogle's Calling Cards",
-          "body": "Google is preparing Nano Banana for its Phone app, turning photos into stylized AI-generated Calling Cards.",
-          "mini_headline": "AI Calling Cards for Google",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
+                "x": "Entre los dispositivos destacados figuran el “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV y Googlebooks de HP, Dell y Lenovo”."
               },
               {
                 "t": "p",
-                "x": "Google is preparing to give its Phone app's Calling Cards an artificial intelligence makeover, with a new feature that could let users transform their profile photos using Nano Banana. Android Authority spotted the features in a work-in-progress version of the Google Phone app; both remain in development."
-              },
-              {
-                "t": "p",
-                "x": "A new Remix photo option on a user's own Calling Card would let people select a photo and describe how they want it transformed using a text prompt, or pick suggested ideas such as a custom mini figure, a professional headshot, a monster garden, or a pop-art treatment."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Users can preview the result, accept it, revert to their original image, or make further changes. The feature's introductory screen says that the original photo and prompts are uploaded to Google servers for processing."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google is also testing a compact Calling Card that shows a contact's initial against one of four colour presets. Both features were found in version 249.0.1032220020-publicbeta-pixel2026 of the Google Phone app."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Nano Banana llegará a las\nCalling Cards de Google",
-          "body": "Google prepara Nano Banana para su app Phone, que convertirá fotos en Calling Cards AI-generated con estilo propio.",
-          "mini_headline": "Calling Cards con AI para Google",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google se prepara para dar a las Calling Cards de su app Phone un cambio de imagen con inteligencia artificial, con una nueva función que podría permitir a los usuarios transformar sus fotos de perfil con Nano Banana. Android Authority detectó las funciones en una versión en desarrollo de la app Google Phone; ambas siguen en desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "Una nueva opción Remix photo en la propia Calling Card del usuario permitiría seleccionar una foto y describir con un prompt de texto cómo se quiere transformar, o elegir ideas sugeridas como una minifigura personalizada, un retrato profesional, un jardín de monstruos o un tratamiento pop-art."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden previsualizar el resultado, aceptarlo, volver a la imagen original o hacer más cambios. La pantalla de presentación de la función indica que la foto original y los prompts se suben a los servidores de Google para su procesamiento."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google también está probando una Calling Card compacta que muestra la inicial de un contacto sobre uno de cuatro colores predefinidos. Ambas funciones se encontraron en la versión 249.0.1032220020-publicbeta-pixel2026 de la app Google Phone."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Nano Banana,\nGoogle 통화카드 탑재",
-          "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
-          "mini_headline": "Google의 AI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입힌다. 새 기능을 쓰면 Nano Banana로 프로필 사진을 바꿀 수 있다. Android Authority가 개발 중인 Google Phone 앱 버전에서 찾아냈고, 둘 다 아직 개발 단계다."
-              },
-              {
-                "t": "p",
-                "x": "내 Calling Card에 새로 생기는 Remix photo 옵션에서 사진을 고르고, 바꾸고 싶은 모습을 텍스트 프롬프트로 적거나 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어 가운데 하나를 고르면 된다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "결과는 미리 본 뒤 그대로 쓰거나 원본으로 되돌리거나 더 손볼 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리용으로 Google 서버에 올라간다고 적혀 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google은 연락처 이니셜을 네 가지 색상 프리셋 중 하나 위에 띄우는 소형 Calling Card도 시험 중이다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Nano Banana、\nGoogleの通話カードに",
-          "body": "GoogleがNano BananaでAI-generatedの通話カードを準備中だ。",
-          "mini_headline": "GoogleのAI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "GoogleはPhoneアプリのCalling Cardsを人工知能で刷新する準備を進めている。新機能では、ユーザーがNano Bananaでプロフィール写真を変換できるようになる可能性がある。Android Authorityが開発中のGoogle Phoneアプリでこれらの機能を見つけた。いずれもまだ開発段階にある。"
-              },
-              {
-                "t": "p",
-                "x": "自分のCalling Cardに新たに加わるRemix photoオプションでは、写真を選んでテキストプロンプトで変換内容を指示するか、カスタムのミニフィギュア、プロ仕様のヘッドショット、モンスターガーデン、ポップアート風といった提案から選べる。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーは結果をプレビューし、受け入れるか、元の画像に戻すか、さらに手を加えられる。機能の紹介画面には、元の写真とプロンプトが処理のためGoogleのサーバーにアップロードされると記されている。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Googleは、連絡先のイニシャルを四つのカラープリセットのいずれかの上に表示するコンパクトなCalling Cardも試している。両機能はGoogle Phoneアプリのバージョン249.0.1032220020-publicbeta-pixel2026で見つかった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Nano Banana将登陆\nGoogle通话卡片",
-          "body": "Google正借Nano Banana把照片变为AI-generated通话卡片。",
-          "mini_headline": "Google的AI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google正准备用人工智能改造其Phone应用的Calling Cards，一项新功能或可让用户借助Nano Banana变换个人资料照片。Android Authority在Google Phone应用的开发中版本里发现了这些功能，两者仍在开发中。"
-              },
-              {
-                "t": "p",
-                "x": "用户自己的Calling Card上将新增Remix photo选项，可选一张照片并用文字提示描述想要的变化，也可选择推荐创意，如定制迷你手办、专业证件照、怪物花园或波普艺术风格。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "用户可预览结果，选择接受、恢复原图或继续修改。该功能的介绍页面称，原始照片和提示词会上传到Google服务器进行处理。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google还在测试一种紧凑型Calling Card，将联系人姓名首字母显示在四种预设颜色之一的背景上。两项功能均发现于Google Phone应用249.0.1032220020-publicbeta-pixel2026版本中。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "es": {
-          "headline": "Nano Banana llegará a las\nCalling Cards de Google",
-          "body": "Google prepara Nano Banana para su app Phone, que convertirá fotos en Calling Cards AI-generated con estilo propio.",
-          "mini_headline": "Calling Cards con AI para Google",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google se prepara para dar a las Calling Cards de su app Phone un cambio de imagen con inteligencia artificial, con una nueva función que podría permitir a los usuarios transformar sus fotos de perfil con Nano Banana. Android Authority detectó las funciones en una versión en desarrollo de la app Google Phone; ambas siguen en desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "Una nueva opción Remix photo en la propia Calling Card del usuario permitiría seleccionar una foto y describir con un prompt de texto cómo se quiere transformar, o elegir ideas sugeridas como una minifigura personalizada, un retrato profesional, un jardín de monstruos o un tratamiento pop-art."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden previsualizar el resultado, aceptarlo, volver a la imagen original o hacer más cambios. La pantalla de presentación de la función indica que la foto original y los prompts se suben a los servidores de Google para su procesamiento."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google también está probando una Calling Card compacta que muestra la inicial de un contacto sobre uno de cuatro colores predefinidos. Ambas funciones se encontraron en la versión 249.0.1032220020-publicbeta-pixel2026 de la app Google Phone."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Nano Banana,\nGoogle 통화카드 탑재",
-          "body": "Google이 Nano Banana로 AI-generated 통화카드를 만든다.",
-          "mini_headline": "Google의 AI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google이 Phone 앱의 Calling Cards에 인공지능을 입히려 한다. 사용자가 Nano Banana로 프로필 사진을 바꿀 수 있는 새 기능이다. Android Authority가 개발 중인 Google Phone 앱 버전에서 이 기능들을 찾아냈으며, 둘 다 아직 개발 단계다."
-              },
-              {
-                "t": "p",
-                "x": "자신의 Calling Card에 새로 생기는 Remix photo 옵션을 쓰면 사진을 고른 뒤 텍스트 프롬프트로 원하는 변환을 설명하거나, 맞춤형 미니 피규어, 전문가용 헤드샷, 몬스터 정원, 팝아트 같은 추천 아이디어를 고를 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "사용자는 결과를 미리 보고 받아들이거나, 원본 이미지로 되돌리거나, 추가로 고칠 수 있다. 기능 소개 화면에는 원본 사진과 프롬프트가 처리를 위해 Google 서버로 올라간다고 적혀 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google은 연락처의 이니셜을 네 가지 색상 프리셋 중 하나 위에 보여 주는 소형 Calling Card도 시험하고 있다. 두 기능 모두 Google Phone 앱 249.0.1032220020-publicbeta-pixel2026 버전에서 발견됐다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Nano Banana、\nGoogleの通話カードに",
-          "body": "GoogleがNano BananaでAI-generatedの通話カードを準備中だ。",
-          "mini_headline": "GoogleのAI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "GoogleはPhoneアプリのCalling Cardsを人工知能で刷新する準備を進めている。新機能では、ユーザーがNano Bananaでプロフィール写真を変換できるようになる可能性がある。Android Authorityが開発中のGoogle Phoneアプリでこれらの機能を見つけた。いずれもまだ開発段階にある。"
-              },
-              {
-                "t": "p",
-                "x": "自分のCalling Cardに新たに加わるRemix photoオプションでは、写真を選んでテキストプロンプトで変換内容を指示するか、カスタムのミニフィギュア、プロ仕様のヘッドショット、モンスターガーデン、ポップアート風といった提案から選べる。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーは結果をプレビューし、受け入れるか、元の画像に戻すか、さらに手を加えられる。機能の紹介画面には、元の写真とプロンプトが処理のためGoogleのサーバーにアップロードされると記されている。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Googleは、連絡先のイニシャルを四つのカラープリセットのいずれかの上に表示するコンパクトなCalling Cardも試している。両機能はGoogle Phoneアプリのバージョン249.0.1032220020-publicbeta-pixel2026で見つかった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Nano Banana将登陆\nGoogle通话卡片",
-          "body": "Google正借Nano Banana把照片变为AI-generated通话卡片。",
-          "mini_headline": "Google的AI Calling Cards",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google正准备用人工智能改造其Phone应用的Calling Cards，一项新功能或可让用户借助Nano Banana变换个人资料照片。Android Authority在Google Phone应用的开发中版本里发现了这些功能，两者仍在开发中。"
-              },
-              {
-                "t": "p",
-                "x": "用户自己的Calling Card上将新增Remix photo选项，可选一张照片并用文字提示描述想要的变化，也可选择推荐创意，如定制迷你手办、专业证件照、怪物花园或波普艺术风格。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "用户可预览结果，选择接受、恢复原图或继续修改。该功能的介绍页面称，原始照片和提示词会上传到Google服务器进行处理。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T005358.243.jpg?resize=2000%2C1200&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Google还在测试一种紧凑型Calling Card，将联系人姓名首字母显示在四种预设颜色之一的背景上。两项功能均发现于Google Phone应用249.0.1032220020-publicbeta-pixel2026版本中。"
+                "x": "Los primeros Gemini Labs “están abiertos en algunas tiendas de Best Buy, como las de Los Ángeles, Chicago y Miami, y habrá más ubicaciones antes de fin de año”."
               }
             ]
           }

@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "movies",
   "cards": [
     {
-      "id": "china-archive-ai-restoration",
+      "id": "movies-carnahan-badboys5-claude",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
-      "body": "중국 필름 아카이브는 AI 복원 도구를 공개했고 태국은 AI 날조를 경고했다.",
-      "mini_headline": "중국, AI 복원에 승부",
+      "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
+      "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
+      "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,173 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+            "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+            "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
           },
           {
             "t": "p",
-            "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 직접 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 맞지 않는 디테일을 지어낼 수 있다고 경고했다."
+            "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan이 The Bulwark Goes to Hollywood 팟캐스트에 나와 Bad Boys 5를 쓰는 중이라며 각본 작업에 AI가 “매우 귀중했다”고 말했다. Claude는 그의 가상 “집필 조수”다."
           },
           {
             "t": "p",
-            "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 돌아간다고 설명했다. 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이 목표다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 했다."
+            "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
           },
           {
             "t": "p",
-            "x": "2006년 문을 연 CFA 디지털 복원 워크숍은 500편이 넘는 영화를 2K 이상 해상도로 복원했다. 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 AI의 도움을 받아 이곳에서 되살아났다."
+            "x": "AI 탓에 촬영 현장 일 상당수가 “쓸모없어졌다”는 점도 그는 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
           },
           {
             "t": "p",
-            "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 태국 시네필 상당수가 AI로 ‘완전 복원’을 시도한다며, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 아카이브에는 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했고, CFA와 협업할 여지도 열어 뒀다."
+            "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "China Film Archive bets on\nAI restoration at scale",
-          "body": "China's film archive unveiled in-house AI restoration tools, as Thailand's archive warned AI can invent false detail.",
-          "mini_headline": "China archive bets on\nAI restoration",
+          "headline": "Joe Carnahan Leans on AI\nto Draft Bad Boys 5",
+          "body": "Carnahan says Claude, used as a research assistant, helped him draft Bad Boys 5 in about three and a half weeks.",
+          "mini_headline": "Carnahan Drafts Bad Boys 5 With AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "Will Smith and Martin Lawrence in 'Bad Boys: Ride or Die' (2024)"
               },
               {
                 "t": "p",
-                "x": "The China Film Archive (CFA) presented AI-assisted restoration software it developed in-house at the 8th Hainan Island International Film Festival, while the Thai Film Archive warned that AI can invent details that contradict a film’s historical record."
+                "x": "Joe Carnahan, who co-wrote the 2020 third installment Bad Boys for Life, revealed on The Bulwark Goes to Hollywood podcast that he’s penning Bad Boys 5 and that AI “has been invaluable” in writing the script, using Claude as a virtual “writing assistant.”"
               },
               {
                 "t": "p",
-                "x": "Zuo Ying, a restoration expert at the CFA, said the software works in three steps: automated restoration, manual touch-ups and a final review. The goal is to let it “rapidly take on tasks beyond human capacity, allowing us to achieve a scale and volume of restoration work that was previously almost impossible.” “We aim to handle 90% of the work with it,” Zuo said."
+                "x": "“I just wrote a version of Bad Boys 5. And I wrote that in three and a half weeks, in large part because I could turn to Claude and go, ‘Give me a gun that a billionaire obnoxious douchebag may own.’ … As a research assistant, dude, it’s extraordinary. My rules are, you don’t write anything, you don’t comment unless I ask you,” he said."
               },
               {
                 "t": "p",
-                "x": "The CFA’s Digital Restoration Workshop, founded in 2006, has restored more than 500 films in 2K resolution or higher, including Fei Mu’s 1948 classic “Spring in a Small Town,” restored with AI assistance."
+                "x": "He acknowledged AI has made many jobs “obsolete” on set: “I’m watching these guys do stuff on the VFX side that would have taken them three months, they’re doing it in three weeks… But at the same time, I think it’s certainly causing this compression and collapse inside the studio system… and that’s the danger.”"
               },
               {
                 "t": "p",
-                "x": "Sanchai Chotirosseranee, deputy director of the Thai Film Archive (TFA), said many Thai cinephiles attempt ‘full restorations’ using AI, during which “AI ends up generating new imagery and fabricating details that can contradict the original historical record.” He said archives have a “responsibility to inform the public that these are AI-generated images, not authentic restorations,” and that he is open to collaborating with the CFA."
+                "x": "“That thing went in, it got greenlit,” Carnahan added. “It’s going to cost people their livelihoods in certain respects. But I also think it’s incumbent on all of us, how do we make it work for us… Because it’s not going to change, the genie is completely out of the bottle.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
-          "body": "중국 필름 아카이브는 AI 복원 도구를 공개했고 태국은 AI 날조를 경고했다.",
-          "mini_headline": "중국, AI 복원에 승부",
+          "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
+          "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
+          "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
               },
               {
                 "t": "p",
-                "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 직접 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 맞지 않는 디테일을 지어낼 수 있다고 경고했다."
+                "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan이 The Bulwark Goes to Hollywood 팟캐스트에 나와 Bad Boys 5를 쓰는 중이라며 각본 작업에 AI가 “매우 귀중했다”고 말했다. Claude는 그의 가상 “집필 조수”다."
               },
               {
                 "t": "p",
-                "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 돌아간다고 설명했다. 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이 목표다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 했다."
+                "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
               },
               {
                 "t": "p",
-                "x": "2006년 문을 연 CFA 디지털 복원 워크숍은 500편이 넘는 영화를 2K 이상 해상도로 복원했다. 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 AI의 도움을 받아 이곳에서 되살아났다."
+                "x": "AI 탓에 촬영 현장 일 상당수가 “쓸모없어졌다”는 점도 그는 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
               },
               {
                 "t": "p",
-                "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 태국 시네필 상당수가 AI로 ‘완전 복원’을 시도한다며, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 아카이브에는 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했고, CFA와 협업할 여지도 열어 뒀다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "China Film Archive apuesta por\nla restauración con AI a escala",
-          "body": "El archivo de cine de China presentó herramientas de restauración con AI y el de Tailandia alertó de detalles falsos.",
-          "mini_headline": "China apuesta por la restauración con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "El China Film Archive (CFA) presentó en el 8.º Festival Internacional de Cine de la Isla de Hainan un software de restauración AI-assisted (asistido por AI) desarrollado internamente, mientras que el Thai Film Archive advirtió que la AI puede inventar detalles que contradicen el registro histórico de una película."
-              },
-              {
-                "t": "p",
-                "x": "Zuo Ying, especialista en restauración del CFA, explicó que el software funciona en tres pasos: restauración automatizada, retoques manuales y una revisión final. El objetivo es que pueda “asumir rápidamente tareas que superan la capacidad humana, lo que nos permite alcanzar una escala y un volumen de trabajo de restauración que antes eran casi imposibles”. “Aspiramos a gestionar el 90% del trabajo con él”, dijo Zuo."
-              },
-              {
-                "t": "p",
-                "x": "El Taller de Restauración Digital del CFA, fundado en 2006, ha restaurado más de 500 películas en resolución 2K o superior, entre ellas el clásico de 1948 de Fei Mu “Spring in a Small Town” (Primavera en una pequeña ciudad), restaurado con ayuda de AI."
-              },
-              {
-                "t": "p",
-                "x": "Sanchai Chotirosseranee, subdirector del Thai Film Archive (TFA), señaló que muchos cinéfilos tailandeses intentan ‘restauraciones completas’ con AI, en las que “la AI acaba generando imágenes nuevas e inventando detalles que pueden contradecir el registro histórico original”. Afirmó que los archivos tienen la “responsabilidad de informar al público de que se trata de imágenes AI-generated (generadas por AI), no de restauraciones auténticas”, y que está abierto a colaborar con el CFA."
+                "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国電影資料館、\nAI修復の大規模化へ",
-          "body": "中国電影資料館が自社開発のAI修復ツールを公開、タイ側はAIの捏造を警告した。",
-          "mini_headline": "中国の資料館、AI修復に賭ける",
+          "headline": "Joe Carnahan、\nAIで Bad Boys 5",
+          "body": "CarnahanはClaudeを調査助手に、Bad Boys 5を約三週間半で書いた。",
+          "mini_headline": "Carnahan、AIでBad Boys 5を執筆",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "『Bad Boys: Ride or Die』(2024)のWill SmithとMartin Lawrence"
               },
               {
                 "t": "p",
-                "x": "中国電影資料館（CFA）は第8回海南島国際映画祭で、自社開発した AI-assisted（AI支援）修復ソフトウェアを披露した。一方、タイ映画アーカイブは、AIが映画の歴史的記録と矛盾する細部を捏造しかねないと警告した。"
+                "x": "2020年のシリーズ第三作Bad Boys for Lifeを共同執筆したJoe Carnahanは、ポッドキャストThe Bulwark Goes to HollywoodでBad Boys 5を執筆中だと明かし、脚本づくりにAIが「計り知れないほど役立っている」と語った。Claudeを仮想の「執筆アシスタント」として使っているという。"
               },
               {
                 "t": "p",
-                "x": "CFAの修復専門家である左瑩（Zuo Ying）氏によれば、このソフトウェアは自動修復、手作業による補正、最終確認という三つの段階で動作する。狙いは「人間の能力を超える作業を迅速に担わせ、これまでほぼ不可能だった規模と量の修復作業を実現すること」だという。「作業の90%をこれで処理することを目指している」と左氏は語った。"
+                "x": "「Bad Boys 5のあるバージョンを書き上げたばかりだ。三週間半で書けたのは、Claudeに『嫌味な億万長者のクソ野郎が持っていそうな銃を挙げてくれ』と頼めたことが大きい。…リサーチアシスタントとしては、本当に驚異的だ。私のルールは、何も書くな、頼まない限り口を出すな、だ」と彼は語った。"
               },
               {
                 "t": "p",
-                "x": "2006年に設立されたCFAのデジタル修復工房は、2K 以上の解像度で500本を超える作品を修復してきた。その中には、AIの支援を受けて修復された費穆（Fei Mu）監督の1948年の名作『小城之春（Spring in a Small Town）』も含まれる。"
+                "x": "彼は、AIによって撮影現場の多くの仕事が「時代遅れ」になったことを認めた。「VFXの連中が、三カ月かかっていたはずの作業を三週間でこなしているのを目にしている…だが同時に、スタジオシステムの内部で圧縮と崩壊を確実に引き起こしていると思う…そこが危ういところだ」"
               },
               {
                 "t": "p",
-                "x": "タイ映画アーカイブ（TFA）の副所長サンチャイ・チョーティロッセラニー（Sanchai Chotirosseranee）氏は、多くのタイの映画ファンがAIを使って「完全修復」を試みているが、その過程で「AIが新たな映像を生成し、元の歴史的記録と矛盾しかねない細部を捏造してしまう」と述べた。アーカイブには「これらは AI-generated（AI生成）の画像であって本物の修復ではないと一般に伝える責任」があるとし、CFAとの協力にも前向きだと語った。"
+                "x": "「あの脚本は提出されて、ゴーサインが出た」とCarnahanは付け加えた。「ある面では人々の生計を奪うことになる。だが、どうすれば自分たちの味方にできるかを考えるのは私たち全員の責任でもあると思う…状況は変わらない。魔神は完全に瓶の外に出てしまったのだから」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国电影资料馆押注\n大规模AI修复",
-          "body": "中国电影资料馆发布自研AI修复工具，泰国电影资料馆则警告AI可能捏造虚假细节。",
-          "mini_headline": "中国电影资料馆押注AI修复",
+          "headline": "Joe Carnahan\n借AI写Bad Boys 5",
+          "body": "Carnahan称，他把Claude当研究助理，约三周半就写出了Bad Boys 5初稿。",
+          "mini_headline": "Carnahan借AI写Bad Boys 5",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "《Bad Boys: Ride or Die》（2024）中的Will Smith与Martin Lawrence"
               },
               {
                 "t": "p",
-                "x": "中国电影资料馆（CFA）在第8届海南岛国际电影节上展示了自主研发的 AI-assisted（AI辅助）修复软件；与此同时，泰国电影资料馆警告称，AI可能捏造与影片历史记录相矛盾的细节。"
+                "x": "曾联合编剧2020年系列第三部Bad Boys for Life的Joe Carnahan在播客The Bulwark Goes to Hollywood中透露，他正在创作Bad Boys 5，AI在剧本写作中“极其宝贵”，他把Claude当作虚拟的“写作助手”。"
               },
               {
                 "t": "p",
-                "x": "CFA修复专家左瑛（Zuo Ying）表示，该软件分三个步骤运行：自动修复、人工精修和最终审核。其目标是让它“迅速承担超出人力的任务，使我们能够实现过去几乎不可能达到的修复规模和数量”。左瑛说：“我们希望用它完成90%的工作。”"
+                "x": "“我刚写完一版Bad Boys 5，只用了三周半，很大程度上是因为我可以转头问Claude：‘给我一把讨人厌的亿万富翁混蛋可能拥有的枪。’……作为研究助理，老兄，它太出色了。我的规矩是：你什么都别写，我不问你就别评论。”他说。"
               },
               {
                 "t": "p",
-                "x": "CFA数字修复工作室成立于2006年，已以2K 及以上分辨率修复了500多部影片，其中包括借助AI修复的费穆（Fei Mu）1948年经典之作《小城之春》（Spring in a Small Town）。"
+                "x": "他承认AI已让片场的许多工作“过时”：“我看着VFX那边的人把原本要花三个月的活儿三周就做完……但与此同时，我认为它肯定在制片厂体系内部造成这种压缩和崩塌……这就是危险所在。”"
               },
               {
                 "t": "p",
-                "x": "泰国电影资料馆（TFA）副馆长桑柴·乔蒂罗塞拉尼（Sanchai Chotirosseranee）表示，许多泰国影迷尝试用AI进行“完整修复”，在此过程中“AI最终会生成新的画面并捏造细节，而这些细节可能与原始历史记录相矛盾”。他说，资料馆有“责任告知公众，这些是 AI-generated（AI生成）的图像，而非真正的修复”，并表示愿意与CFA开展合作。"
+                "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Joe Carnahan recurre a la AI\npara escribir Bad Boys 5",
+          "body": "Carnahan dice que, con Claude como asistente de investigación, escribió Bad Boys 5 en unas tres semanas y media.",
+          "mini_headline": "Carnahan escribe Bad Boys 5 con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "Will Smith y Martin Lawrence en 'Bad Boys: Ride or Die' (2024)"
+              },
+              {
+                "t": "p",
+                "x": "Joe Carnahan, coguionista de Bad Boys for Life, la tercera entrega de 2020, reveló en el pódcast The Bulwark Goes to Hollywood que está escribiendo Bad Boys 5 y que la AI “ha sido invaluable” para el guion, pues usa Claude como “asistente de escritura” virtual."
+              },
+              {
+                "t": "p",
+                "x": "“Acabo de escribir una versión de Bad Boys 5. Y la escribí en tres semanas y media, en gran parte porque podía recurrir a Claude y decirle: ‘Dame un arma que podría tener un multimillonario odioso e imbécil’. … Como asistente de investigación, amigo, es extraordinario. Mis reglas son: tú no escribes nada, no comentas a menos que te lo pida”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Reconoció que la AI ha vuelto “obsoletos” muchos trabajos en el set: “Veo a estos tipos hacer en el área de VFX cosas que les habrían llevado tres meses, y las hacen en tres semanas… Pero al mismo tiempo, creo que sin duda está causando esta compresión y este colapso dentro del sistema de estudios… y ese es el peligro”."
+              },
+              {
+                "t": "p",
+                "x": "“Eso se entregó y recibió luz verde”, añadió Carnahan. “En ciertos aspectos va a costarle a la gente su sustento. Pero también creo que nos corresponde a todos ver cómo hacer que funcione a nuestro favor… Porque esto no va a cambiar: el genio ya salió por completo de la botella”."
               }
             ]
           }
@@ -193,121 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "중국 필름 아카이브,\nAI 대량 복원에 승부",
-          "body": "중국 필름 아카이브가 AI 복원 도구를 공개했고, 태국은 AI 날조를 경고했다.",
-          "mini_headline": "중국, AI 복원에 승부",
+          "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
+          "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
+          "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
               },
               {
                 "t": "p",
-                "x": "중국 필름 아카이브(CFA)가 제8회 하이난섬 국제영화제에서 자체 개발한 AI-assisted(AI 보조) 복원 소프트웨어를 선보였다. 같은 자리에서 태국 필름 아카이브는 AI가 영화의 역사적 기록과 어긋나는 디테일을 지어낼 수 있다고 경고했다."
+                "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan은 The Bulwark Goes to Hollywood 팟캐스트에서 Bad Boys 5를 쓰고 있으며 각본 작업에 AI가 “매우 귀중했다”고 밝혔다. 그는 Claude를 가상의 “집필 조수”로 쓴다."
               },
               {
                 "t": "p",
-                "x": "CFA의 복원 전문가 쭤잉(Zuo Ying)은 이 소프트웨어가 자동 복원, 수작업 보정, 최종 검수의 세 단계로 작동한다고 설명했다. 목표는 이 도구가 “인간의 능력을 넘어서는 작업을 빠르게 맡아, 이전에는 거의 불가능했던 규모와 양의 복원 작업을 해낼 수 있게 하는 것”이다. 쭤잉은 “작업의 90%를 이 도구로 처리하는 것이 목표”라고 말했다."
+                "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
               },
               {
                 "t": "p",
-                "x": "2006년 설립된 CFA 디지털 복원 워크숍은 2K 이상 해상도로 500편이 넘는 영화를 복원했다. 여기에는 AI의 도움으로 복원한 페이무(Fei Mu) 감독의 1948년 고전 “작은 마을의 봄(Spring in a Small Town)”도 포함된다."
+                "x": "그는 AI 때문에 촬영 현장의 많은 일이 “쓸모없어졌다”고 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
               },
               {
                 "t": "p",
-                "x": "태국 필름 아카이브(TFA)의 산차이 초티로세라니(Sanchai Chotirosseranee) 부관장은 많은 태국 시네필이 AI로 ‘완전 복원’을 시도하는데, 이 과정에서 “AI가 결국 새로운 이미지를 만들어내고 원래의 역사적 기록과 어긋날 수 있는 디테일을 날조한다”고 말했다. 그는 아카이브에 “이것이 진짜 복원이 아니라 AI-generated 이미지(AI 생성 이미지)라는 사실을 대중에게 알릴 책임”이 있다고 했으며, CFA와의 협업에도 열려 있다고 밝혔다."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "China Film Archive apuesta por\nla restauración con AI a escala",
-          "body": "El archivo de cine de China presentó herramientas de restauración con AI y el de Tailandia alertó de detalles falsos.",
-          "mini_headline": "China apuesta por la restauración con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "El China Film Archive (CFA) presentó en el 8.º Festival Internacional de Cine de la Isla de Hainan un software de restauración AI-assisted (asistido por AI) desarrollado internamente, mientras que el Thai Film Archive advirtió que la AI puede inventar detalles que contradicen el registro histórico de una película."
-              },
-              {
-                "t": "p",
-                "x": "Zuo Ying, especialista en restauración del CFA, explicó que el software funciona en tres pasos: restauración automatizada, retoques manuales y una revisión final. El objetivo es que pueda “asumir rápidamente tareas que superan la capacidad humana, lo que nos permite alcanzar una escala y un volumen de trabajo de restauración que antes eran casi imposibles”. “Aspiramos a gestionar el 90% del trabajo con él”, dijo Zuo."
-              },
-              {
-                "t": "p",
-                "x": "El Taller de Restauración Digital del CFA, fundado en 2006, ha restaurado más de 500 películas en resolución 2K o superior, entre ellas el clásico de 1948 de Fei Mu “Spring in a Small Town” (Primavera en una pequeña ciudad), restaurado con ayuda de AI."
-              },
-              {
-                "t": "p",
-                "x": "Sanchai Chotirosseranee, subdirector del Thai Film Archive (TFA), señaló que muchos cinéfilos tailandeses intentan ‘restauraciones completas’ con AI, en las que “la AI acaba generando imágenes nuevas e inventando detalles que pueden contradecir el registro histórico original”. Afirmó que los archivos tienen la “responsabilidad de informar al público de que se trata de imágenes AI-generated (generadas por AI), no de restauraciones auténticas”, y que está abierto a colaborar con el CFA."
+                "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国電影資料館、\nAI修復の大規模化へ",
-          "body": "中国電影資料館が自社開発のAI修復ツールを公開、タイ側はAIの捏造を警告した。",
-          "mini_headline": "中国の資料館、AI修復に賭ける",
+          "headline": "Joe Carnahan、\nAIで Bad Boys 5",
+          "body": "CarnahanはClaudeを調査助手に、Bad Boys 5を約三週間半で書いた。",
+          "mini_headline": "Carnahan、AIでBad Boys 5を執筆",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "『Bad Boys: Ride or Die』(2024)のWill SmithとMartin Lawrence"
               },
               {
                 "t": "p",
-                "x": "中国電影資料館（CFA）は第8回海南島国際映画祭で、自社開発した AI-assisted（AI支援）修復ソフトウェアを披露した。一方、タイ映画アーカイブは、AIが映画の歴史的記録と矛盾する細部を捏造しかねないと警告した。"
+                "x": "2020年のシリーズ第三作Bad Boys for Lifeを共同執筆したJoe Carnahanは、ポッドキャストThe Bulwark Goes to HollywoodでBad Boys 5を執筆中だと明かし、脚本づくりにAIが「計り知れないほど役立っている」と語った。Claudeを仮想の「執筆アシスタント」として使っているという。"
               },
               {
                 "t": "p",
-                "x": "CFAの修復専門家である左瑩（Zuo Ying）氏によれば、このソフトウェアは自動修復、手作業による補正、最終確認という三つの段階で動作する。狙いは「人間の能力を超える作業を迅速に担わせ、これまでほぼ不可能だった規模と量の修復作業を実現すること」だという。「作業の90%をこれで処理することを目指している」と左氏は語った。"
+                "x": "「Bad Boys 5のあるバージョンを書き上げたばかりだ。三週間半で書けたのは、Claudeに『嫌味な億万長者のクソ野郎が持っていそうな銃を挙げてくれ』と頼めたことが大きい。…リサーチアシスタントとしては、本当に驚異的だ。私のルールは、何も書くな、頼まない限り口を出すな、だ」と彼は語った。"
               },
               {
                 "t": "p",
-                "x": "2006年に設立されたCFAのデジタル修復工房は、2K 以上の解像度で500本を超える作品を修復してきた。その中には、AIの支援を受けて修復された費穆（Fei Mu）監督の1948年の名作『小城之春（Spring in a Small Town）』も含まれる。"
+                "x": "彼は、AIによって撮影現場の多くの仕事が「時代遅れ」になったことを認めた。「VFXの連中が、三カ月かかっていたはずの作業を三週間でこなしているのを目にしている…だが同時に、スタジオシステムの内部で圧縮と崩壊を確実に引き起こしていると思う…そこが危ういところだ」"
               },
               {
                 "t": "p",
-                "x": "タイ映画アーカイブ（TFA）の副所長サンチャイ・チョーティロッセラニー（Sanchai Chotirosseranee）氏は、多くのタイの映画ファンがAIを使って「完全修復」を試みているが、その過程で「AIが新たな映像を生成し、元の歴史的記録と矛盾しかねない細部を捏造してしまう」と述べた。アーカイブには「これらは AI-generated（AI生成）の画像であって本物の修復ではないと一般に伝える責任」があるとし、CFAとの協力にも前向きだと語った。"
+                "x": "「あの脚本は提出されて、ゴーサインが出た」とCarnahanは付け加えた。「ある面では人々の生計を奪うことになる。だが、どうすれば自分たちの味方にできるかを考えるのは私たち全員の責任でもあると思う…状況は変わらない。魔神は完全に瓶の外に出てしまったのだから」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国电影资料馆押注\n大规模AI修复",
-          "body": "中国电影资料馆发布自研AI修复工具，泰国电影资料馆则警告AI可能捏造虚假细节。",
-          "mini_headline": "中国电影资料馆押注AI修复",
+          "headline": "Joe Carnahan\n借AI写Bad Boys 5",
+          "body": "Carnahan称，他把Claude当研究助理，约三周半就写出了Bad Boys 5初稿。",
+          "mini_headline": "Carnahan借AI写Bad Boys 5",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?w=1000&h=667&crop=1"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "《Bad Boys: Ride or Die》（2024）中的Will Smith与Martin Lawrence"
               },
               {
                 "t": "p",
-                "x": "中国电影资料馆（CFA）在第8届海南岛国际电影节上展示了自主研发的 AI-assisted（AI辅助）修复软件；与此同时，泰国电影资料馆警告称，AI可能捏造与影片历史记录相矛盾的细节。"
+                "x": "曾联合编剧2020年系列第三部Bad Boys for Life的Joe Carnahan在播客The Bulwark Goes to Hollywood中透露，他正在创作Bad Boys 5，AI在剧本写作中“极其宝贵”，他把Claude当作虚拟的“写作助手”。"
               },
               {
                 "t": "p",
-                "x": "CFA修复专家左瑛（Zuo Ying）表示，该软件分三个步骤运行：自动修复、人工精修和最终审核。其目标是让它“迅速承担超出人力的任务，使我们能够实现过去几乎不可能达到的修复规模和数量”。左瑛说：“我们希望用它完成90%的工作。”"
+                "x": "“我刚写完一版Bad Boys 5，只用了三周半，很大程度上是因为我可以转头问Claude：‘给我一把讨人厌的亿万富翁混蛋可能拥有的枪。’……作为研究助理，老兄，它太出色了。我的规矩是：你什么都别写，我不问你就别评论。”他说。"
               },
               {
                 "t": "p",
-                "x": "CFA数字修复工作室成立于2006年，已以2K 及以上分辨率修复了500多部影片，其中包括借助AI修复的费穆（Fei Mu）1948年经典之作《小城之春》（Spring in a Small Town）。"
+                "x": "他承认AI已让片场的许多工作“过时”：“我看着VFX那边的人把原本要花三个月的活儿三周就做完……但与此同时，我认为它肯定在制片厂体系内部造成这种压缩和崩塌……这就是危险所在。”"
               },
               {
                 "t": "p",
-                "x": "泰国电影资料馆（TFA）副馆长桑柴·乔蒂罗塞拉尼（Sanchai Chotirosseranee）表示，许多泰国影迷尝试用AI进行“完整修复”，在此过程中“AI最终会生成新的画面并捏造细节，而这些细节可能与原始历史记录相矛盾”。他说，资料馆有“责任告知公众，这些是 AI-generated（AI生成）的图像，而非真正的修复”，并表示愿意与CFA开展合作。"
+                "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Joe Carnahan recurre a la AI\npara escribir Bad Boys 5",
+          "body": "Carnahan dice que, con Claude como asistente de investigación, escribió Bad Boys 5 en unas tres semanas y media.",
+          "mini_headline": "Carnahan escribe Bad Boys 5 con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+                "cap": "Will Smith y Martin Lawrence en 'Bad Boys: Ride or Die' (2024)"
+              },
+              {
+                "t": "p",
+                "x": "Joe Carnahan, coguionista de Bad Boys for Life, la tercera entrega de 2020, reveló en el pódcast The Bulwark Goes to Hollywood que está escribiendo Bad Boys 5 y que la AI “ha sido invaluable” para el guion, pues usa Claude como “asistente de escritura” virtual."
+              },
+              {
+                "t": "p",
+                "x": "“Acabo de escribir una versión de Bad Boys 5. Y la escribí en tres semanas y media, en gran parte porque podía recurrir a Claude y decirle: ‘Dame un arma que podría tener un multimillonario odioso e imbécil’. … Como asistente de investigación, amigo, es extraordinario. Mis reglas son: tú no escribes nada, no comentas a menos que te lo pida”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Reconoció que la AI ha vuelto “obsoletos” muchos trabajos en el set: “Veo a estos tipos hacer en el área de VFX cosas que les habrían llevado tres meses, y las hacen en tres semanas… Pero al mismo tiempo, creo que sin duda está causando esta compresión y este colapso dentro del sistema de estudios… y ese es el peligro”."
+              },
+              {
+                "t": "p",
+                "x": "“Eso se entregó y recibió luz verde”, añadió Carnahan. “En ciertos aspectos va a costarle a la gente su sustento. Pero también creo que nos corresponde a todos ver cómo hacer que funcione a nuestro favor… Porque esto no va a cambiar: el genio ya salió por completo de la botella”."
               }
             ]
           }
@@ -315,377 +325,15 @@
       }
     },
     {
-      "id": "beyond-fest-no-ai-stance",
+      "id": "movies-screenburn-wide-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
-      "body": "로스앤젤레스 장르 영화제가 AI-made 도둑질을 돕느니 상영을 접겠다고 밝혔다.",
-      "mini_headline": "Beyond Fest, AI 영화 거부",
+      "headline": "Screenburn, AI\n각본 툴 전면 개방",
+      "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
+      "mini_headline": "Screenburn, 모든 작가에 개방",
       "tool": "Movies",
       "source": "Deadline",
-      "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-            "cap": "Beyond Fest 2022"
-          },
-          {
-            "t": "p",
-            "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 자연스러운 일로 굳혀 가는 사이 Beyond Fest는 사람이 만든 예술 쪽에 섰다."
-          },
-          {
-            "t": "p",
-            "x": "로스앤젤레스의 이 영화제는 금요일 AI-generated 영화를 다룬 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언했다. 이를 “개똥”이라고도 불렀다."
-          },
-          {
-            "t": "p",
-            "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
-          },
-          {
-            "t": "p",
-            "x": "AI가 저작권 자료를 표절하고 할리우드 안팎의 일자리를 위협한다는 우려는 계속 나오고 있다. 최근에는 AI 업계 종사자들 사이에서 이대로 발전이 이어지면 “십억 명의 죽음을 초래할 수 있다”는 경고까지 나왔다. Beyond Fest의 성명은 이런 분위기 속에서 나왔다."
-          },
-          {
-            "t": "p",
-            "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI를 엄격히 감독하고 통제하도록 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI를 둘러싼 우려를 “사기”라며 일축해 왔다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Beyond Fest would rather fold\nthan spotlight AI films",
-          "body": "The Los Angeles genre festival said it would rather never screen another film than back AI-made creative theft.",
-          "mini_headline": "Beyond Fest rejects\nAI films",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art."
-              },
-              {
-                "t": "p",
-                "x": "On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,’” which they called “dogshit” in response to a post about an AI-generated film."
-              },
-              {
-                "t": "p",
-                "x": "“We’d rather fold and never screen another movie than support creative theft repackaged as ‘AI filmmaking.’ Anyway, go see WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE or BEHEMOTH! instead of this dogshit.”"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Fest’s statement comes amid ongoing concerns around AI’s plagiarism of copyrighted materials and the threat it poses to jobs in Hollywood and beyond, as well as recent warnings from those working in AI that continued progress could “cause a billion deaths.”"
-              },
-              {
-                "t": "p",
-                "x": "California Gov. Gavin Newsom signed an executive order in September to fast-track stringent oversight and control of AI, including “an emergency shutoff, or ‘kill switch,’ for frontier models.” On a federal level, Trump has brushed off concerns about AI as “a hoax.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
-          "body": "로스앤젤레스 장르 영화제가 AI-made 도둑질을 돕느니 상영을 접겠다고 밝혔다.",
-          "mini_headline": "Beyond Fest, AI 영화 거부",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 자연스러운 일로 굳혀 가는 사이 Beyond Fest는 사람이 만든 예술 쪽에 섰다."
-              },
-              {
-                "t": "p",
-                "x": "로스앤젤레스의 이 영화제는 금요일 AI-generated 영화를 다룬 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언했다. 이를 “개똥”이라고도 불렀다."
-              },
-              {
-                "t": "p",
-                "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
-              },
-              {
-                "t": "p",
-                "x": "AI가 저작권 자료를 표절하고 할리우드 안팎의 일자리를 위협한다는 우려는 계속 나오고 있다. 최근에는 AI 업계 종사자들 사이에서 이대로 발전이 이어지면 “십억 명의 죽음을 초래할 수 있다”는 경고까지 나왔다. Beyond Fest의 성명은 이런 분위기 속에서 나왔다."
-              },
-              {
-                "t": "p",
-                "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI를 엄격히 감독하고 통제하도록 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI를 둘러싼 우려를 “사기”라며 일축해 왔다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Beyond Fest\nAI映画より廃業を選ぶ",
-          "body": "ロサンゼルスのジャンル映画祭が、AI-madeの盗作を支えるより上映をやめると表明した。",
-          "mini_headline": "Beyond Fest、AI映画を拒否",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "デヴィッド・フィンチャー、スティーヴン・ソダーバーグ、マーティン・スコセッシといった映画界の巨匠たちがAIの利用を当たり前のものにしつつあるなか、Beyond Festは人間が作る芸術を守る立場を打ち出した。"
-              },
-              {
-                "t": "p",
-                "x": "ロサンゼルスを拠点とするこの映画祭は金曜日、AI-generatedの映画に関する投稿に応じて、「『AI映画制作』として包装し直された創作の窃盗」を取り上げないと宣言し、それを「クソ」と呼んだ。"
-              },
-              {
-                "t": "p",
-                "x": "「『AI映画制作』として包装し直された創作の窃盗を支持するくらいなら、廃業して二度と映画を上映しないほうがましだ。とにかく、こんなクソの代わりにWERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE、あるいはBEHEMOTH!を観に行ってくれ」"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Festの声明は、AIによる著作権保護素材の盗用や、ハリウッド内外の雇用への脅威をめぐる懸念が続くなか、AIに携わる人々から、このまま進歩が続けば「十億人の死を招きかねない」との警告が最近出ていることを背景に出された。"
-              },
-              {
-                "t": "p",
-                "x": "カリフォルニア州のギャビン・ニューサム知事は九月、「フロンティアモデル向けの緊急停止装置、すなわち『キルスイッチ』」を含む、AIに対する厳格な監督と管理を早急に進める行政命令に署名した。連邦レベルでは、トランプ氏がAIへの懸念を「でっち上げ」だと一蹴している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Beyond Fest：\n宁可停办也不推AI片",
-          "body": "这家洛杉矶类型片影展表示，宁可再也不放映电影，也不支持AI-made的创意盗窃。",
-          "mini_headline": "Beyond Fest拒绝AI电影",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "在大卫·芬奇、史蒂文·索德伯格和马丁·斯科塞斯等电影巨匠让AI使用逐渐常态化之际，Beyond Fest选择站在人类创作的艺术一边。"
-              },
-              {
-                "t": "p",
-                "x": "这家总部位于洛杉矶的影展周五宣布，不会为“包装成‘AI电影制作’的创意盗窃”提供展示平台，并在回应一则关于AI-generated(AI生成)电影的帖子时称其为“狗屎”。"
-              },
-              {
-                "t": "p",
-                "x": "“我们宁可关门、再也不放映任何电影，也不会支持包装成‘AI电影制作’的创意盗窃。总之，别看这种狗屎了，去看WERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE或BEHEMOTH!吧。”"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Fest发表这一声明之际，外界对AI抄袭受版权保护的素材、以及其对好莱坞内外就业构成威胁的担忧持续不断，AI从业者近期也警告称，持续的进步可能“导致十亿人死亡”。"
-              },
-              {
-                "t": "p",
-                "x": "加州州长加文·纽森于九月签署行政令，加快对AI实施严格监督与控制，其中包括“针对前沿模型的紧急关闭装置，即‘终止开关’”。在联邦层面，特朗普则将对AI的担忧斥为“骗局”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Beyond Fest prefiere cerrar\na dar espacio al cine con AI",
-          "body": "El festival de género de Los Ángeles prefiere no proyectar más cine antes que apoyar el robo creativo AI-made.",
-          "mini_headline": "Beyond Fest rechaza el cine con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "Mientras titanes del cine como David Fincher, Steven Soderbergh y Martin Scorsese normalizan el uso de la AI, Beyond Fest toma partido por el arte hecho por personas."
-              },
-              {
-                "t": "p",
-                "x": "El viernes, el festival con sede en Los Ángeles declaró que no daría visibilidad al “robo creativo reempaquetado como ‘cine con AI’”, al que calificó de “mierda” en respuesta a una publicación sobre una película AI-generated (generada por AI)."
-              },
-              {
-                "t": "p",
-                "x": "“Preferimos cerrar y no volver a proyectar ninguna película antes que apoyar el robo creativo reempaquetado como ‘cine con AI’. En fin, vayan a ver WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE o BEHEMOTH! en lugar de esta mierda.”"
-              },
-              {
-                "t": "p",
-                "x": "La declaración de Beyond Fest llega en medio de la preocupación persistente por el plagio de material protegido por derechos de autor por parte de la AI y la amenaza que supone para el empleo en Hollywood y más allá, así como de recientes advertencias de quienes trabajan en AI de que su progreso continuo podría “causar mil millones de muertes”."
-              },
-              {
-                "t": "p",
-                "x": "El gobernador de California, Gavin Newsom, firmó en septiembre una orden ejecutiva para acelerar una supervisión y un control estrictos de la AI, que incluyen “un apagado de emergencia, o ‘kill switch’, para los modelos de frontera”. A nivel federal, Trump ha desestimado la preocupación por la AI como “un engaño”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Beyond Fest,\n문 닫을지언정 AI 거부",
-          "body": "로스앤젤레스 장르 영화제는 AI-made 도둑질을 돕느니 상영을 접겠다고 했다.",
-          "mini_headline": "Beyond Fest, AI 영화 거부",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "데이비드 핀처, 스티븐 소더버그, 마틴 스코세이지 같은 거장들이 AI 사용을 당연한 일로 만들어 가는 가운데, Beyond Fest는 사람이 만든 예술 편에 섰다."
-              },
-              {
-                "t": "p",
-                "x": "로스앤젤레스에 기반을 둔 이 영화제는 금요일, AI-generated 영화에 관한 게시물에 답하며 “‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질”을 조명하지 않겠다고 선언하고, 이를 “개똥”이라고 불렀다."
-              },
-              {
-                "t": "p",
-                "x": "“‘AI 영화 제작’으로 포장만 바꾼 창작 도둑질을 지지하느니 차라리 문을 닫고 다시는 영화를 상영하지 않겠다. 아무튼 이런 개똥 대신 WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE, BEHEMOTH!를 보러 가라.”"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Fest의 성명은 AI의 저작권 자료 표절과 할리우드 안팎의 일자리 위협에 대한 우려가 이어지는 가운데, AI 업계 종사자들 사이에서 계속된 발전이 “십억 명의 죽음을 초래할 수 있다”는 경고가 최근 나온 상황에서 나왔다."
-              },
-              {
-                "t": "p",
-                "x": "개빈 뉴섬 캘리포니아 주지사는 구월 “프런티어 모델을 위한 비상 차단 장치, 즉 ‘킬 스위치’”를 포함해 AI에 대한 엄격한 감독과 통제를 서두르는 행정명령에 서명했다. 연방 차원에서 트럼프는 AI에 대한 우려를 “사기”라며 일축해 왔다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Beyond Fest\nAI映画より廃業を選ぶ",
-          "body": "ロサンゼルスのジャンル映画祭が、AI-madeの盗作を支えるより上映をやめると表明した。",
-          "mini_headline": "Beyond Fest、AI映画を拒否",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "デヴィッド・フィンチャー、スティーヴン・ソダーバーグ、マーティン・スコセッシといった映画界の巨匠たちがAIの利用を当たり前のものにしつつあるなか、Beyond Festは人間が作る芸術を守る立場を打ち出した。"
-              },
-              {
-                "t": "p",
-                "x": "ロサンゼルスを拠点とするこの映画祭は金曜日、AI-generatedの映画に関する投稿に応じて、「『AI映画制作』として包装し直された創作の窃盗」を取り上げないと宣言し、それを「クソ」と呼んだ。"
-              },
-              {
-                "t": "p",
-                "x": "「『AI映画制作』として包装し直された創作の窃盗を支持するくらいなら、廃業して二度と映画を上映しないほうがましだ。とにかく、こんなクソの代わりにWERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE、あるいはBEHEMOTH!を観に行ってくれ」"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Festの声明は、AIによる著作権保護素材の盗用や、ハリウッド内外の雇用への脅威をめぐる懸念が続くなか、AIに携わる人々から、このまま進歩が続けば「十億人の死を招きかねない」との警告が最近出ていることを背景に出された。"
-              },
-              {
-                "t": "p",
-                "x": "カリフォルニア州のギャビン・ニューサム知事は九月、「フロンティアモデル向けの緊急停止装置、すなわち『キルスイッチ』」を含む、AIに対する厳格な監督と管理を早急に進める行政命令に署名した。連邦レベルでは、トランプ氏がAIへの懸念を「でっち上げ」だと一蹴している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Beyond Fest：\n宁可停办也不推AI片",
-          "body": "这家洛杉矶类型片影展表示，宁可再也不放映电影，也不支持AI-made的创意盗窃。",
-          "mini_headline": "Beyond Fest拒绝AI电影",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "在大卫·芬奇、史蒂文·索德伯格和马丁·斯科塞斯等电影巨匠让AI使用逐渐常态化之际，Beyond Fest选择站在人类创作的艺术一边。"
-              },
-              {
-                "t": "p",
-                "x": "这家总部位于洛杉矶的影展周五宣布，不会为“包装成‘AI电影制作’的创意盗窃”提供展示平台，并在回应一则关于AI-generated(AI生成)电影的帖子时称其为“狗屎”。"
-              },
-              {
-                "t": "p",
-                "x": "“我们宁可关门、再也不放映任何电影，也不会支持包装成‘AI电影制作’的创意盗窃。总之，别看这种狗屎了，去看WERWULF、CLUB KID、THE DEBUT、ELSINORE、JOSEPHINE、TENDER LOVING CARE或BEHEMOTH!吧。”"
-              },
-              {
-                "t": "p",
-                "x": "Beyond Fest发表这一声明之际，外界对AI抄袭受版权保护的素材、以及其对好莱坞内外就业构成威胁的担忧持续不断，AI从业者近期也警告称，持续的进步可能“导致十亿人死亡”。"
-              },
-              {
-                "t": "p",
-                "x": "加州州长加文·纽森于九月签署行政令，加快对AI实施严格监督与控制，其中包括“针对前沿模型的紧急关闭装置，即‘终止开关’”。在联邦层面，特朗普则将对AI的担忧斥为“骗局”。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Beyond Fest prefiere cerrar\na dar espacio al cine con AI",
-          "body": "El festival de género de Los Ángeles prefiere no proyectar más cine antes que apoyar el robo creativo AI-made.",
-          "mini_headline": "Beyond Fest rechaza el cine con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
-                "cap": "Beyond Fest 2022"
-              },
-              {
-                "t": "p",
-                "x": "Mientras titanes del cine como David Fincher, Steven Soderbergh y Martin Scorsese normalizan el uso de la AI, Beyond Fest toma partido por el arte hecho por personas."
-              },
-              {
-                "t": "p",
-                "x": "El viernes, el festival con sede en Los Ángeles declaró que no daría visibilidad al “robo creativo reempaquetado como ‘cine con AI’”, al que calificó de “mierda” en respuesta a una publicación sobre una película AI-generated (generada por AI)."
-              },
-              {
-                "t": "p",
-                "x": "“Preferimos cerrar y no volver a proyectar ninguna película antes que apoyar el robo creativo reempaquetado como ‘cine con AI’. En fin, vayan a ver WERWULF, CLUB KID, THE DEBUT, ELSINORE, JOSEPHINE, TENDER LOVING CARE o BEHEMOTH! en lugar de esta mierda.”"
-              },
-              {
-                "t": "p",
-                "x": "La declaración de Beyond Fest llega en medio de la preocupación persistente por el plagio de material protegido por derechos de autor por parte de la AI y la amenaza que supone para el empleo en Hollywood y más allá, así como de recientes advertencias de quienes trabajan en AI de que su progreso continuo podría “causar mil millones de muertes”."
-              },
-              {
-                "t": "p",
-                "x": "El gobernador de California, Gavin Newsom, firmó en septiembre una orden ejecutiva para acelerar una supervisión y un control estrictos de la AI, que incluyen “un apagado de emergencia, o ‘kill switch’, para los modelos de frontera”. A nivel federal, Trump ha desestimado la preocupación por la AI como “un engaño”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "verge-desi-batman-fan-film",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
-      "body": "AI 팬 영화 'Desi Batman'에는 저예산의 인간미가 없다는 평이 나왔다.",
-      "mini_headline": "AI 팬 영화, 매력을 잃다",
-      "tool": "Movies",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -693,173 +341,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+            "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+            "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
           },
           {
             "t": "p",
-            "x": "Desi Batman 같은 프로젝트를 보면 AI 영화는 아직 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다."
+            "x": "베타 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 정식으로 문을 열면 본격적인 스튜디오와 제작사도 들어올 것으로 본다."
           },
           {
             "t": "p",
-            "x": "몇 주 전 23세의 수잘 자이스와르(Sujal Jaiswar)가 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로 대부분 일반 소비자용 AI 도구로 만든 듯하고, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman에서는 가면을 쓴 인도 남성이 거대한 황소를 타고 시골 마을을 지킨다. 구조 요청은 Bat-Signal 대신 낡은 Nokia 휴대전화로 받는다."
+            "x": "Screenburn은 캐릭터와 이야기, 목표 포맷을 묻는 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 원하면 대본을 써 주는 AI 자동 초안 기능을 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며 시스템에 올린 작업물은 AI 모델 학습에 절대 쓰이지 않는다고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "불과 몇 년 전만 해도 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 지켜봤다. 이제는 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 고르는 사람이 늘어난 듯하다."
+            "x": "자동 초안 기능은 마이크로드라마 제작사들이 반길 만하다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본 어느 대목에서 시청자를 붙잡고 놓칠지 점수를 매기는 리텐션 엔진도 있다."
           },
           {
             "t": "p",
-            "x": "이 시리즈를 보면 Supermen of Malegaon이 떠오른다. 사람이 직접 만든 이 슈퍼히어로 패러디는 전통 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여줬다. Desi Batman의 자이스와르는 팬 영화를 실제로 만드는 수고는 건너뛰고 AI로 겉모습만 빌려 온 듯하다."
+            "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터 쪽에서 나온다고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI fan films lack the human\ncharm of low-budget ones",
-          "body": "Using the AI 'Desi Batman' fan film, The Verge argues generated fan work lacks the human charm of low-budget films.",
-          "mini_headline": "AI fan films lose\ntheir charm",
+          "headline": "Screenburn Opens Its AI\nScreenwriting Tool to All",
+          "body": "After a beta with 600-plus writers and five microdrama studios, Screenburn is opening its AI script tool widely.",
+          "mini_headline": "Screenburn Opens to All Writers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburn co-founders Katharina Gellein Viken & Charles Kriel"
               },
               {
                 "t": "p",
-                "x": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies."
+                "x": "Over 600 writers and five microdrama studios have started using the Screenburn screenwriting software during a beta test, and its founders expect full-fledged studios and prodcos to sign up as they open the gates and launch widely."
               },
               {
                 "t": "p",
-                "x": "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. The videos run 1-5 minutes, appear to be mostly generated with consumer-grade AI tools, and reportedly cost between 2,500–5,000 rupees ($24–57) each. Desi Batman centers a masked, Indian man protecting his rural village while riding on the back of a massive bull, and receives calls for help via an old Nokia cellphone instead of a Bat-Signal."
+                "x": "Screenburn is a suite of writing tools that takes writers through questions about character, story and intended format, then lays out a story arc. Users can also activate an optional AI auto-drafting tool that will create a script. “At any stage in Screenburn, you have to say yes to the AI reading any part of your script,” said Viken, adding that work put into the system will never be used to train AI models."
               },
               {
                 "t": "p",
-                "x": "Just a few years ago, we could all appreciate kids recreating blockbuster trailers using nothing but household items, but now it feels like more people are forgoing that more genuinely creative route in favor of using AI slop machines."
+                "x": "Microdrama producers are expected to embrace auto-drafting. “Vertical producers are the ones who need a draft tomorrow, not in six weeks or six months,” Viken said. Screenburn also has a retention engine that scores where a script is likely to keep or lose eyeballs."
               },
               {
                 "t": "p",
-                "x": "The series recalls Supermen of Malegaon, whose human-made superhero spoofs show how much inspired creativity went into approximating traditional visual effects. With Desi Batman, it feels like Jaiswar is using AI to co-opt the look of fan-made movies without putting the work into actually making one."
+                "x": "Viken said big studios are interested but “concerned with PR blowback… They just can’t have the headline, that their studio uses AI.” Kriel said resistance comes mainly from individual writers and creatives."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
-          "body": "AI 팬 영화 'Desi Batman'에는 저예산의 인간미가 없다는 평이 나왔다.",
-          "mini_headline": "AI 팬 영화, 매력을 잃다",
+          "headline": "Screenburn, AI\n각본 툴 전면 개방",
+          "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
+          "mini_headline": "Screenburn, 모든 작가에 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
               },
               {
                 "t": "p",
-                "x": "Desi Batman 같은 프로젝트를 보면 AI 영화는 아직 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다."
+                "x": "베타 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 정식으로 문을 열면 본격적인 스튜디오와 제작사도 들어올 것으로 본다."
               },
               {
                 "t": "p",
-                "x": "몇 주 전 23세의 수잘 자이스와르(Sujal Jaiswar)가 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로 대부분 일반 소비자용 AI 도구로 만든 듯하고, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman에서는 가면을 쓴 인도 남성이 거대한 황소를 타고 시골 마을을 지킨다. 구조 요청은 Bat-Signal 대신 낡은 Nokia 휴대전화로 받는다."
+                "x": "Screenburn은 캐릭터와 이야기, 목표 포맷을 묻는 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 원하면 대본을 써 주는 AI 자동 초안 기능을 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며 시스템에 올린 작업물은 AI 모델 학습에 절대 쓰이지 않는다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "불과 몇 년 전만 해도 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 지켜봤다. 이제는 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 고르는 사람이 늘어난 듯하다."
+                "x": "자동 초안 기능은 마이크로드라마 제작사들이 반길 만하다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본 어느 대목에서 시청자를 붙잡고 놓칠지 점수를 매기는 리텐션 엔진도 있다."
               },
               {
                 "t": "p",
-                "x": "이 시리즈를 보면 Supermen of Malegaon이 떠오른다. 사람이 직접 만든 이 슈퍼히어로 패러디는 전통 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여줬다. Desi Batman의 자이스와르는 팬 영화를 실제로 만드는 수고는 건너뛰고 AI로 겉모습만 빌려 온 듯하다."
+                "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터 쪽에서 나온다고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIファン映画には\n低予算の人間味がない",
-          "body": "The VergeはAI製『Desi Batman』に低予算の人間味はないと論じた。",
-          "mini_headline": "AIファン映画、失われた魅力",
+          "headline": "Screenburn、\nAI脚本ツール全面開放",
+          "body": "作家600人超とスタジオ五社のベータを経て、ScreenburnがAIツールを公開する。",
+          "mini_headline": "Screenburn、全作家に開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburnの共同創業者Katharina Gellein VikenとCharles Kriel"
               },
               {
                 "t": "p",
-                "x": "Desi Batmanのようなプロジェクトは、AI映画が従来の方法で作られたファン映画の心にいまだ及ばないことを浮き彫りにしている。"
+                "x": "ベータテスト期間中に600人を超える脚本家と五つのマイクロドラマスタジオがScreenburnの脚本ソフトを使い始めた。創業者らは、門戸を開いて本格展開すれば大手スタジオや制作会社も登録すると見込んでいる。"
               },
               {
                 "t": "p",
-                "x": "数週間前、23歳のSujal JaiswarはDC Comicsのバットマンに着想を得たAI-generatedの動画シリーズの投稿を始めた。動画は1-5分で、大半は一般消費者向けのAIツールで生成されたとみられ、制作費は一本あたり2,500–5,000ルピー($24–57)と報じられている。Desi Batmanは、覆面のインド人男性が巨大な雄牛の背に乗って故郷の村を守り、Bat-Signalの代わりに古いNokiaの携帯電話で助けを求める連絡を受けるという内容だ。"
+                "x": "Screenburnは、キャラクター、ストーリー、想定フォーマットに関する質問に沿って書き手を導き、ストーリーアークを組み立てる執筆ツール群だ。脚本を生成するAI自動下書き機能を任意で有効にすることもできる。「Screenburnでは、どの段階でも、AIに脚本のどの部分を読ませるにも同意が必要だ」とVikenは述べ、システムに入力した作品がAIモデルの学習に使われることは決してないと付け加えた。"
               },
               {
                 "t": "p",
-                "x": "ほんの数年前までは、子どもたちが家にある物だけで大作映画の予告編を再現する姿を誰もが楽しめた。だが今では、そうした本当に創造的な道を捨て、AIスロップマシンに頼る人が増えているように感じる。"
+                "x": "マイクロドラマの制作会社は自動下書き機能を歓迎するとみられる。「縦型の制作者こそ、六週間後や六カ月後ではなく明日には下書きが必要な人たちだ」とVikenは言う。Screenburnには、脚本のどこで視聴者を引きつけ、どこで離すかを採点するリテンションエンジンもある。"
               },
               {
                 "t": "p",
-                "x": "このシリーズは、人の手によるスーパーヒーローのパロディで、従来の視覚効果に近づけるためにどれほど創意が注がれたかを示した『Supermen of Malegaon』を思い起こさせる。Desi Batmanでは、Jaiswarが実際にファン映画を作る労力をかけずに、AIでその見た目だけを借用しているように感じられる。"
+                "x": "Vikenによれば、大手スタジオは関心を示しているものの「PRの反発を懸念している…自社スタジオがAIを使っているという見出しだけは出せないのだ」。Krielは、抵抗は主に個々の脚本家やクリエイターから来ていると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI粉丝电影缺少\n低成本片的人情味",
-          "body": "The Verge以AI粉丝片《Desi Batman》为例，称其缺乏低成本片的人情味。",
-          "mini_headline": "AI粉丝电影失去魅力",
+          "headline": "Screenburn向所有人\n开放AI编剧工具",
+          "body": "经过600多名编剧和五家微短剧公司的测试，Screenburn正全面开放其AI剧本工具。",
+          "mini_headline": "Screenburn向所有编剧开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburn联合创始人Katharina Gellein Viken与Charles Kriel"
               },
               {
                 "t": "p",
-                "x": "像Desi Batman这样的项目表明，AI电影仍无法企及传统方式制作的粉丝电影所具有的真诚。"
+                "x": "测试期间，已有600多名编剧和五家微短剧公司开始使用Screenburn编剧软件。创始人预计，随着全面开放和正式上线，成熟的制片公司和制作公司也会加入。"
               },
               {
                 "t": "p",
-                "x": "几周前，23岁的Sujal Jaiswar开始发布一系列受DC Comics蝙蝠侠启发的AI-generated(AI生成)视频。这些视频时长1-5分钟，似乎主要用消费级AI工具生成，据报道每集成本在2,500–5,000卢比($24–57)之间。Desi Batman讲述一名蒙面印度男子骑着巨大的公牛守护自己的乡村，并通过一部旧Nokia手机而非Bat-Signal接收求救。"
+                "x": "Screenburn是一套写作工具，先引导编剧回答有关角色、故事和预期形式的问题，再梳理出故事弧线。用户还可启用可选的AI自动草稿工具来生成剧本。Viken说：“在Screenburn的任何阶段，AI读取你剧本的任何部分都必须经你同意。”她还表示，输入系统的作品绝不会用于训练AI模型。"
               },
               {
                 "t": "p",
-                "x": "就在几年前，我们都还能欣赏孩子们只用家中物品翻拍大片预告片，而现在，似乎越来越多的人放弃了那条更具真正创造力的路，转而使用AI垃圾内容生成机器。"
+                "x": "微短剧制作方预计会欢迎自动草稿功能。Viken说：“竖屏内容制作方需要的是明天就拿到草稿，而不是六周或六个月后。”Screenburn还有一个留存引擎，可为剧本中可能留住或流失观众的地方打分。"
               },
               {
                 "t": "p",
-                "x": "这部系列让人想起《Supermen of Malegaon》，片中人工制作的超级英雄恶搞作品展现了为模仿传统视觉特效所投入的巨大创意。而在Desi Batman中，Jaiswar似乎是在用AI挪用粉丝电影的外观，却没有付出真正制作一部的功夫。"
+                "x": "Viken说，大型制片厂虽感兴趣，却“担心PR反弹……他们就是不能让‘自家制片厂使用AI’登上头条”。Kriel表示，阻力主要来自个人编剧和创作者。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los filmes fan con AI no tienen\nel encanto humano del bajo coste",
-          "body": "Con 'Desi Batman', The Verge sostiene que el cine fan hecho con AI carece del encanto humano del bajo coste.",
-          "mini_headline": "El cine fan con AI pierde su encanto",
+          "headline": "Screenburn abre a todos su\nherramienta de guion con AI",
+          "body": "Tras una beta con más de 600 guionistas y cinco estudios de microdramas, Screenburn abre su herramienta de AI.",
+          "mini_headline": "Screenburn se abre a todos los guionistas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Katharina Gellein Viken y Charles Kriel, cofundadores de Screenburn"
               },
               {
                 "t": "p",
-                "x": "Proyectos como Desi Batman ponen de relieve que las películas hechas con AI todavía no igualan el corazón de las películas fan producidas de forma tradicional."
+                "x": "Más de 600 guionistas y cinco estudios de microdramas comenzaron a usar el software de guion Screenburn durante una prueba beta, y sus fundadores esperan que estudios y productoras consolidados se sumen ahora que abren las puertas y lo lanzan de forma amplia."
               },
               {
                 "t": "p",
-                "x": "Hace unas semanas, Sujal Jaiswar, de 23 años, empezó a publicar una serie de videos AI-generated (generados por AI) inspirados en el Batman de DC Comics. Los videos duran 1-5 minutos, parecen haberse generado en su mayoría con herramientas de AI de consumo y, según se informa, cuestan entre 2,500–5,000 rupias ($24–57) cada uno. Desi Batman gira en torno a un hombre indio enmascarado que protege su aldea rural a lomos de un enorme toro y recibe las peticiones de ayuda a través de un viejo teléfono Nokia en lugar de una Bat-Signal."
+                "x": "Screenburn es un conjunto de herramientas de escritura que guía a los autores con preguntas sobre personajes, historia y formato previsto, y luego traza un arco narrativo. Los usuarios también pueden activar una herramienta opcional de borrador automático con AI que genera un guion. “En cualquier etapa de Screenburn, tienes que dar tu consentimiento para que la AI lea cualquier parte de tu guion”, dijo Viken, quien añadió que el trabajo introducido en el sistema nunca se usará para entrenar modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Hace solo unos años, todos podíamos apreciar a niños que recreaban tráileres de grandes éxitos con nada más que objetos de casa, pero ahora parece que cada vez más gente abandona esa vía genuinamente creativa en favor de las máquinas de bazofia de AI."
+                "x": "Se espera que los productores de microdramas adopten el borrador automático. “Los productores de formato vertical son los que necesitan un borrador para mañana, no en seis semanas ni en seis meses”, dijo Viken. Screenburn también cuenta con un motor de retención que puntúa en qué partes un guion probablemente retendrá o perderá la atención del público."
               },
               {
                 "t": "p",
-                "x": "La serie recuerda a Supermen of Malegaon, cuyas parodias de superhéroes hechas por personas muestran cuánta creatividad inspirada se puso en imitar los efectos visuales tradicionales. Con Desi Batman, da la impresión de que Jaiswar usa la AI para apropiarse del aspecto de las películas hechas por fans sin hacer el trabajo de realmente rodar una."
+                "x": "Viken dijo que los grandes estudios están interesados, pero “preocupados por la reacción negativa de PR… Simplemente no pueden permitirse el titular de que su estudio usa AI”. Kriel señaló que la resistencia proviene sobre todo de guionistas y creativos individuales."
               }
             ]
           }
@@ -867,121 +521,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 팬 영화엔 없는\n저예산의 인간미",
-          "body": "AI 팬 영화 'Desi Batman'엔 저예산의 인간미가 없다는 평이 나왔다.",
-          "mini_headline": "AI 팬 영화, 매력을 잃다",
+          "headline": "Screenburn, AI\n각본 툴 전면 개방",
+          "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
+          "mini_headline": "Screenburn, 모든 작가에 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
               },
               {
                 "t": "p",
-                "x": "Desi Batman 같은 프로젝트는 AI 영화가 여전히 전통 방식으로 만든 팬 영화의 진심을 따라가지 못한다는 사실을 보여준다."
+                "x": "베타 테스트 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 문을 열고 정식 출시하면 본격적인 스튜디오와 제작사도 가입할 것으로 기대한다."
               },
               {
                 "t": "p",
-                "x": "몇 주 전, 23세의 수잘 자이스와르(Sujal Jaiswar)는 DC Comics의 배트맨에서 영감을 받은 AI-generated(AI 생성) 영상 시리즈를 올리기 시작했다. 영상은 1-5분 길이로, 대부분 일반 소비자용 AI 도구로 만든 것으로 보이며, 편당 제작비는 2,500–5,000 루피($24–57)로 알려졌다. Desi Batman은 가면을 쓴 인도 남성이 거대한 황소 등에 올라타 시골 마을을 지키는 이야기로, 그는 Bat-Signal 대신 낡은 Nokia 휴대전화로 구조 요청을 받는다."
+                "x": "Screenburn은 캐릭터, 이야기, 목표 포맷에 관한 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 사용자는 대본을 만들어 주는 AI 자동 초안 기능을 선택해 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며, 시스템에 넣은 작업물은 결코 AI 모델 학습에 쓰이지 않는다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "불과 몇 년 전만 해도 우리는 아이들이 집 안 물건만으로 블록버스터 예고편을 재현하는 모습을 즐겁게 볼 수 있었다. 하지만 이제는 더 많은 사람이 그 진정으로 창의적인 길을 버리고 AI 슬롭 기계를 택하는 듯하다."
+                "x": "마이크로드라마 제작사들은 자동 초안 기능을 반길 것으로 보인다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본의 어느 대목에서 시청자를 붙잡거나 놓칠지 점수를 매기는 리텐션 엔진도 있다."
               },
               {
                 "t": "p",
-                "x": "이 시리즈는 사람이 만든 슈퍼히어로 패러디로 전통적인 시각효과를 흉내 내는 데 얼마나 많은 영감 어린 창의성이 들어갔는지 보여준 Supermen of Malegaon을 떠올리게 한다. Desi Batman에서 자이스와르는 실제로 팬 영화를 만드는 수고는 들이지 않은 채 AI로 그 외양만 가져다 쓰는 듯하다."
+                "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터에게서 나온다고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIファン映画には\n低予算の人間味がない",
-          "body": "The VergeはAI製『Desi Batman』に低予算の人間味はないと論じた。",
-          "mini_headline": "AIファン映画、失われた魅力",
+          "headline": "Screenburn、\nAI脚本ツール全面開放",
+          "body": "作家600人超とスタジオ五社のベータを経て、ScreenburnがAIツールを公開する。",
+          "mini_headline": "Screenburn、全作家に開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburnの共同創業者Katharina Gellein VikenとCharles Kriel"
               },
               {
                 "t": "p",
-                "x": "Desi Batmanのようなプロジェクトは、AI映画が従来の方法で作られたファン映画の心にいまだ及ばないことを浮き彫りにしている。"
+                "x": "ベータテスト期間中に600人を超える脚本家と五つのマイクロドラマスタジオがScreenburnの脚本ソフトを使い始めた。創業者らは、門戸を開いて本格展開すれば大手スタジオや制作会社も登録すると見込んでいる。"
               },
               {
                 "t": "p",
-                "x": "数週間前、23歳のSujal JaiswarはDC Comicsのバットマンに着想を得たAI-generatedの動画シリーズの投稿を始めた。動画は1-5分で、大半は一般消費者向けのAIツールで生成されたとみられ、制作費は一本あたり2,500–5,000ルピー($24–57)と報じられている。Desi Batmanは、覆面のインド人男性が巨大な雄牛の背に乗って故郷の村を守り、Bat-Signalの代わりに古いNokiaの携帯電話で助けを求める連絡を受けるという内容だ。"
+                "x": "Screenburnは、キャラクター、ストーリー、想定フォーマットに関する質問に沿って書き手を導き、ストーリーアークを組み立てる執筆ツール群だ。脚本を生成するAI自動下書き機能を任意で有効にすることもできる。「Screenburnでは、どの段階でも、AIに脚本のどの部分を読ませるにも同意が必要だ」とVikenは述べ、システムに入力した作品がAIモデルの学習に使われることは決してないと付け加えた。"
               },
               {
                 "t": "p",
-                "x": "ほんの数年前までは、子どもたちが家にある物だけで大作映画の予告編を再現する姿を誰もが楽しめた。だが今では、そうした本当に創造的な道を捨て、AIスロップマシンに頼る人が増えているように感じる。"
+                "x": "マイクロドラマの制作会社は自動下書き機能を歓迎するとみられる。「縦型の制作者こそ、六週間後や六カ月後ではなく明日には下書きが必要な人たちだ」とVikenは言う。Screenburnには、脚本のどこで視聴者を引きつけ、どこで離すかを採点するリテンションエンジンもある。"
               },
               {
                 "t": "p",
-                "x": "このシリーズは、人の手によるスーパーヒーローのパロディで、従来の視覚効果に近づけるためにどれほど創意が注がれたかを示した『Supermen of Malegaon』を思い起こさせる。Desi Batmanでは、Jaiswarが実際にファン映画を作る労力をかけずに、AIでその見た目だけを借用しているように感じられる。"
+                "x": "Vikenによれば、大手スタジオは関心を示しているものの「PRの反発を懸念している…自社スタジオがAIを使っているという見出しだけは出せないのだ」。Krielは、抵抗は主に個々の脚本家やクリエイターから来ていると述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI粉丝电影缺少\n低成本片的人情味",
-          "body": "The Verge以AI粉丝片《Desi Batman》为例，称其缺乏低成本片的人情味。",
-          "mini_headline": "AI粉丝电影失去魅力",
+          "headline": "Screenburn向所有人\n开放AI编剧工具",
+          "body": "经过600多名编剧和五家微短剧公司的测试，Screenburn正全面开放其AI剧本工具。",
+          "mini_headline": "Screenburn向所有编剧开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Screenburn联合创始人Katharina Gellein Viken与Charles Kriel"
               },
               {
                 "t": "p",
-                "x": "像Desi Batman这样的项目表明，AI电影仍无法企及传统方式制作的粉丝电影所具有的真诚。"
+                "x": "测试期间，已有600多名编剧和五家微短剧公司开始使用Screenburn编剧软件。创始人预计，随着全面开放和正式上线，成熟的制片公司和制作公司也会加入。"
               },
               {
                 "t": "p",
-                "x": "几周前，23岁的Sujal Jaiswar开始发布一系列受DC Comics蝙蝠侠启发的AI-generated(AI生成)视频。这些视频时长1-5分钟，似乎主要用消费级AI工具生成，据报道每集成本在2,500–5,000卢比($24–57)之间。Desi Batman讲述一名蒙面印度男子骑着巨大的公牛守护自己的乡村，并通过一部旧Nokia手机而非Bat-Signal接收求救。"
+                "x": "Screenburn是一套写作工具，先引导编剧回答有关角色、故事和预期形式的问题，再梳理出故事弧线。用户还可启用可选的AI自动草稿工具来生成剧本。Viken说：“在Screenburn的任何阶段，AI读取你剧本的任何部分都必须经你同意。”她还表示，输入系统的作品绝不会用于训练AI模型。"
               },
               {
                 "t": "p",
-                "x": "就在几年前，我们都还能欣赏孩子们只用家中物品翻拍大片预告片，而现在，似乎越来越多的人放弃了那条更具真正创造力的路，转而使用AI垃圾内容生成机器。"
+                "x": "微短剧制作方预计会欢迎自动草稿功能。Viken说：“竖屏内容制作方需要的是明天就拿到草稿，而不是六周或六个月后。”Screenburn还有一个留存引擎，可为剧本中可能留住或流失观众的地方打分。"
               },
               {
                 "t": "p",
-                "x": "这部系列让人想起《Supermen of Malegaon》，片中人工制作的超级英雄恶搞作品展现了为模仿传统视觉特效所投入的巨大创意。而在Desi Batman中，Jaiswar似乎是在用AI挪用粉丝电影的外观，却没有付出真正制作一部的功夫。"
+                "x": "Viken说，大型制片厂虽感兴趣，却“担心PR反弹……他们就是不能让‘自家制片厂使用AI’登上头条”。Kriel表示，阻力主要来自个人编剧和创作者。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los filmes fan con AI no tienen\nel encanto humano del bajo coste",
-          "body": "Con 'Desi Batman', The Verge sostiene que el cine fan hecho con AI carece del encanto humano del bajo coste.",
-          "mini_headline": "El cine fan con AI pierde su encanto",
+          "headline": "Screenburn abre a todos su\nherramienta de guion con AI",
+          "body": "Tras una beta con más de 600 guionistas y cinco estudios de microdramas, Screenburn abre su herramienta de AI.",
+          "mini_headline": "Screenburn se abre a todos los guionistas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=1.2480033412619%2C0%2C89.97024087607%2C94.906056078174&w=2400"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+                "cap": "Katharina Gellein Viken y Charles Kriel, cofundadores de Screenburn"
               },
               {
                 "t": "p",
-                "x": "Proyectos como Desi Batman ponen de relieve que las películas hechas con AI todavía no igualan el corazón de las películas fan producidas de forma tradicional."
+                "x": "Más de 600 guionistas y cinco estudios de microdramas comenzaron a usar el software de guion Screenburn durante una prueba beta, y sus fundadores esperan que estudios y productoras consolidados se sumen ahora que abren las puertas y lo lanzan de forma amplia."
               },
               {
                 "t": "p",
-                "x": "Hace unas semanas, Sujal Jaiswar, de 23 años, empezó a publicar una serie de videos AI-generated (generados por AI) inspirados en el Batman de DC Comics. Los videos duran 1-5 minutos, parecen haberse generado en su mayoría con herramientas de AI de consumo y, según se informa, cuestan entre 2,500–5,000 rupias ($24–57) cada uno. Desi Batman gira en torno a un hombre indio enmascarado que protege su aldea rural a lomos de un enorme toro y recibe las peticiones de ayuda a través de un viejo teléfono Nokia en lugar de una Bat-Signal."
+                "x": "Screenburn es un conjunto de herramientas de escritura que guía a los autores con preguntas sobre personajes, historia y formato previsto, y luego traza un arco narrativo. Los usuarios también pueden activar una herramienta opcional de borrador automático con AI que genera un guion. “En cualquier etapa de Screenburn, tienes que dar tu consentimiento para que la AI lea cualquier parte de tu guion”, dijo Viken, quien añadió que el trabajo introducido en el sistema nunca se usará para entrenar modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Hace solo unos años, todos podíamos apreciar a niños que recreaban tráileres de grandes éxitos con nada más que objetos de casa, pero ahora parece que cada vez más gente abandona esa vía genuinamente creativa en favor de las máquinas de bazofia de AI."
+                "x": "Se espera que los productores de microdramas adopten el borrador automático. “Los productores de formato vertical son los que necesitan un borrador para mañana, no en seis semanas ni en seis meses”, dijo Viken. Screenburn también cuenta con un motor de retención que puntúa en qué partes un guion probablemente retendrá o perderá la atención del público."
               },
               {
                 "t": "p",
-                "x": "La serie recuerda a Supermen of Malegaon, cuyas parodias de superhéroes hechas por personas muestran cuánta creatividad inspirada se puso en imitar los efectos visuales tradicionales. Con Desi Batman, da la impresión de que Jaiswar usa la AI para apropiarse del aspecto de las películas hechas por fans sin hacer el trabajo de realmente rodar una."
+                "x": "Viken dijo que los grandes estudios están interesados, pero “preocupados por la reacción negativa de PR… Simplemente no pueden permitirse el titular de que su estudio usa AI”. Kriel señaló que la resistencia proviene sobre todo de guionistas y creativos individuales."
               }
             ]
           }
@@ -989,189 +647,195 @@
       }
     },
     {
-      "id": "hbo-harry-potter-no-ai",
+      "id": "movies-nrg-genz-ai-scripts",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
-      "body": "마일로드 감독은 HBO 해리 포터에 AI를 단 한 기가바이트도 쓰지 않았다고 했다.",
-      "mini_headline": "해리 포터 시리즈, AI 배제",
+      "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
+      "body": "NRG 조사에서 AI-written 각본은 거부감이 컸고 Gen Z가 특히 꺼렸다.",
+      "mini_headline": "Gen Z, AI 각본 경계",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
-      "accent": "#2ec5c5",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/",
+      "accent": "#f5a623",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+            "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+            "cap": "“Her”"
           },
           {
             "t": "p",
-            "x": "호그와트 학생들은 어려운 소환 마법을 배울지 몰라도 HBO 시리즈 해리 포터 제작진은 AI로 무에서 유를 만들지 않았다."
+            "x": "National Research Group의 AI Observatory가 새로 한 조사를 보면 미국인 대부분은 AI가 창작 과정 일부를 돕는 건 기꺼이 받아들이지만 AI가 글을 쓰는 데는 선을 긋는다."
           },
           {
             "t": "p",
-            "x": "해리 포터의 메인 연출자 마크 마일로드는 Deadline 인터뷰에서 J.K. 롤링의 사랑받는 소설을 각색하며 인공지능을 쓰지 않았다고 밝혔다. “석세션”을 연출했던 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+            "x": "영화·TV 제작에 AI를 쓰는 14가지 용도 중 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았던 건 완전히 AI-generated 각본 하나뿐이었다. 11월 조사 대상은 18~64세 미국인 1,009명이다."
           },
           {
             "t": "p",
-            "x": "마일로드는 말을 이었다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+            "x": "응답자 60%에서 67%는 특수효과·애니메이션·편집·음향효과·배경 인물·마케팅 자료에 AI를 써도 괜찮다고 봤다. 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 데도 55%에서 58%가 동의했다. 가장 불편해한 층은 18~24세로, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다는 응답이 44%에서 45%에 그쳤다."
           },
           {
             "t": "p",
-            "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 인터뷰했다. 그와 쇼러너 프란체스카 가디너는 “석세션”을 함께 하며 얻은 영감도 되짚었다."
+            "x": "응답자들이 가장 보고 싶어 한 이야기는 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향이었다. 62%는 “Her”를 몰랐고 77%는 “The AI Doc”을 들어 본 적이 없었다. “Terminator” 영화를 한 편 이상 본 사람은 62%였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Harry Potter director says\nno AI used in HBO series",
-          "body": "Director Mark Mylod says not one gigabyte of AI was used on HBO's Harry Potter, which was built by hand on set.",
-          "mini_headline": "Harry Potter series\nskips AI",
+          "headline": "Gen Z Is Least at Ease With\nAI-Written Hollywood Scripts",
+          "body": "An NRG study finds Americans accept AI in filmmaking but not AI-written scripts, and Gen Z is the least comfortable.",
+          "mini_headline": "Gen Z Wary of AI Scripts",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "Hogwarts students may be taught the complex magic of conjuration, but Harry Potter’s creative team has not used AI to create something from nothing on the HBO series."
+                "x": "Most Americans are happy to let AI aid certain aspects of the creative process, according to a new survey from National Research Group’s AI Observatory — but they draw the line at letting AI do the writing."
               },
               {
                 "t": "p",
-                "x": "During an interview with Deadline, Harry Potter’s lead director Mark Mylod said the show has eschewed artificial intelligence in adapting J.K. Rowling’s beloved novels. “Hand on heart, not one iota. Not one gigabyte,” the former Succession director said. “We take huge pride in how tactile and hand-built it is. I think it’s possibly unprecedented in terms of the scale of the build, and you’ll see every brick and mortar on the screen.”"
+                "x": "Of 14 uses of AI in film and TV production, fully AI-generated scripts were the only one more respondents found unacceptable (49%) than acceptable (38%). The November study surveyed 1,009 Americans aged 18 to 64."
               },
               {
                 "t": "p",
-                "x": "Mylod continued: “We built a town. We’ve built this incredible creation thanks to our genius production designer Mara [LePere-Schloop] and her team. If you take a look around the Transfiguration Room, you just see this frieze and the details and specificity of every atom that’s on this set. We take huge pride in that being in camera.”"
+                "x": "Between 60% and 67% deemed AI for special effects, animation, editing, sound effects, background characters and marketing materials acceptable, and 55% to 58% accepted writers using AI to brainstorm or develop a script. Those aged 18 to 24 expressed the least comfort, with only 44% to 45% calling AI-assisted brainstorming or script development acceptable."
               },
               {
                 "t": "p",
-                "x": "The director was talking to Deadline on set in Professor McGonagall’s classroom. Mylod and showrunner Francesca Gardiner also reflected on the inspiration they have taken from their time on Succession together."
+                "x": "Respondents most wanted more whistleblowers’ accounts, documentaries about AI and stories about AI’s impact on jobs. “Her” was unfamiliar to 62%, 77% had not heard of “The AI Doc,” and 62% had seen at least one “Terminator” film."
               }
             ]
           }
         },
         "ko": {
-          "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
-          "body": "마일로드 감독은 HBO 해리 포터에 AI를 단 한 기가바이트도 쓰지 않았다고 했다.",
-          "mini_headline": "해리 포터 시리즈, AI 배제",
+          "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
+          "body": "NRG 조사에서 AI-written 각본은 거부감이 컸고 Gen Z가 특히 꺼렸다.",
+          "mini_headline": "Gen Z, AI 각본 경계",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "호그와트 학생들은 어려운 소환 마법을 배울지 몰라도 HBO 시리즈 해리 포터 제작진은 AI로 무에서 유를 만들지 않았다."
+                "x": "National Research Group의 AI Observatory가 새로 한 조사를 보면 미국인 대부분은 AI가 창작 과정 일부를 돕는 건 기꺼이 받아들이지만 AI가 글을 쓰는 데는 선을 긋는다."
               },
               {
                 "t": "p",
-                "x": "해리 포터의 메인 연출자 마크 마일로드는 Deadline 인터뷰에서 J.K. 롤링의 사랑받는 소설을 각색하며 인공지능을 쓰지 않았다고 밝혔다. “석세션”을 연출했던 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+                "x": "영화·TV 제작에 AI를 쓰는 14가지 용도 중 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았던 건 완전히 AI-generated 각본 하나뿐이었다. 11월 조사 대상은 18~64세 미국인 1,009명이다."
               },
               {
                 "t": "p",
-                "x": "마일로드는 말을 이었다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+                "x": "응답자 60%에서 67%는 특수효과·애니메이션·편집·음향효과·배경 인물·마케팅 자료에 AI를 써도 괜찮다고 봤다. 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 데도 55%에서 58%가 동의했다. 가장 불편해한 층은 18~24세로, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다는 응답이 44%에서 45%에 그쳤다."
               },
               {
                 "t": "p",
-                "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 인터뷰했다. 그와 쇼러너 프란체스카 가디너는 “석세션”을 함께 하며 얻은 영감도 되짚었다."
+                "x": "응답자들이 가장 보고 싶어 한 이야기는 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향이었다. 62%는 “Her”를 몰랐고 77%는 “The AI Doc”을 들어 본 적이 없었다. “Terminator” 영화를 한 편 이상 본 사람은 62%였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ハリー・ポッター監督\nHBO版にAI不使用",
-          "body": "マイロッド監督は、HBO版ハリー・ポッターにAIを一ギガバイトも使っていないと語った。",
-          "mini_headline": "ハリー・ポッター、AIを使わず",
+          "headline": "Gen Zが最も警戒する\nAI-Written脚本",
+          "body": "NRG調査ではAI-written脚本への抵抗が強く、Gen Zが最も否定的だ。",
+          "mini_headline": "Gen Z、AI脚本を警戒",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "「Her」"
               },
               {
                 "t": "p",
-                "x": "ホグワーツの生徒たちは複雑な召喚魔法を教わるかもしれないが、ハリー・ポッターの制作陣はHBOのシリーズで、AIを使って無から何かを生み出すことはしていない。"
+                "x": "National Research GroupのAI Observatoryによる新たな調査によると、米国人の大半は創作プロセスの一部をAIが手伝うことには前向きだが、AIに執筆させることには一線を引いている。"
               },
               {
                 "t": "p",
-                "x": "Deadlineのインタビューで、ハリー・ポッターのリードディレクターであるマーク・マイロッドは、J.K.ローリングの愛される小説の映像化にあたり人工知能を避けてきたと語った。「誓って言うが、ほんのわずかも使っていない。一ギガバイトもだ」と、『Succession』を手がけた監督は語った。「どれほど手触りがあり、手作りであるかに大きな誇りを持っている。セット建設の規模としてはおそらく前例がないだろうし、画面ではレンガやモルタルのひとつひとつまで見られるはずだ」"
+                "x": "映画・TV制作におけるAIの14の用途のうち、「受け入れられない」(49%)が「受け入れられる」(38%)を上回ったのは、完全にAI-generatedな脚本だけだった。11月の調査は18〜64歳の米国人1,009人を対象に行われた。"
               },
               {
                 "t": "p",
-                "x": "マイロッドはこう続けた。「私たちは町を建てた。天才的なプロダクションデザイナーのマーラ[LePere-Schloop]と彼女のチームのおかげで、この驚くべき創造物を作り上げた。変身術の教室を見回せば、このフリーズや、セットにあるあらゆる原子の細部と具体性が目に入る。それがカメラの中で実現されていることに大きな誇りを持っている」"
+                "x": "特殊効果、アニメーション、編集、効果音、背景キャラクター、マーケティング素材へのAI利用は60%〜67%が許容できるとし、脚本家がブレインストーミングや脚本開発にAIを使うことは55%〜58%が受け入れた。最も抵抗感を示したのは18〜24歳で、AI-assistedのブレインストーミングや脚本開発を許容できるとしたのは44%〜45%にとどまった。"
               },
               {
                 "t": "p",
-                "x": "監督は、マクゴナガル(McGonagall)先生の教室のセットでDeadlineの取材に応じた。マイロッドとショーランナーのフランチェスカ・ガーディナーは、『Succession』で共に過ごした時間から得たインスピレーションについても振り返った。"
+                "x": "回答者が最も求めたのは、内部告発者の証言、AIに関するドキュメンタリー、AIが雇用に与える影響を描く物語だった。62%が「Her」を知らず、77%が「The AI Doc」を聞いたことがなく、62%は「Terminator」の映画を少なくとも一本は観ていた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《哈利·波特》导演：\nHBO剧集未用AI",
-          "body": "导演马克·米罗德称，HBO版《哈利·波特》连一千兆字节的AI都没用，全靠片场手工搭建。",
-          "mini_headline": "《哈利·波特》剧集弃用AI",
+          "headline": "Gen Z最不接受\nAI-Written剧本",
+          "body": "NRG调查显示美国人接受AI拍片，却不接受AI-written剧本，Gen Z最排斥。",
+          "mini_headline": "Gen Z警惕AI剧本",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "霍格沃茨的学生或许会学习复杂的召唤魔法，但《哈利·波特》的创作团队并没有在这部HBO剧集中用AI无中生有。"
+                "x": "National Research Group旗下AI Observatory的一项新调查显示，大多数美国人乐于让AI协助创作过程中的某些环节，但不愿让AI执笔写作。"
               },
               {
                 "t": "p",
-                "x": "在接受Deadline采访时，《哈利·波特》的主导演马克·米罗德表示，该剧在改编J.K. 罗琳备受喜爱的小说时摒弃了人工智能。这位《继承之战》前导演说：“我敢发誓，一丁点都没有，一千兆字节都没有。”“我们为它的质感和纯手工搭建深感自豪。我认为就搭建规模而言，这可能是前所未有的，你会在银幕上看到每一块砖、每一处灰浆。”"
+                "x": "在电影和TV制作的14种AI用途中，只有完全AI-generated的剧本，认为不可接受的受访者（49%）多于认为可接受的（38%）。这项11月的调查访问了1,009名18至64岁的美国人。"
               },
               {
                 "t": "p",
-                "x": "米罗德接着说：“我们建了一座小镇。多亏了我们的天才美术指导Mara [LePere-Schloop]和她的团队，我们才打造出这件不可思议的作品。你在变形课教室里环顾四周，就能看到这道饰带，以及这片布景上每一个原子的细节与精确。我们为这一切都是实拍完成而深感自豪。”"
+                "x": "60%至67%的受访者认为将AI用于特效、动画、剪辑、音效、背景角色和营销物料可以接受，55%至58%接受编剧用AI进行头脑风暴或开发剧本。18至24岁人群最不自在，仅44%至45%认为AI-assisted的头脑风暴或剧本开发可以接受。"
               },
               {
                 "t": "p",
-                "x": "导演是在麦格(McGonagall)教授教室的片场接受Deadline采访的。米罗德与剧集统筹弗朗西斯卡·加德纳还回顾了他们在《继承之战》共事期间获得的灵感。"
+                "x": "受访者最希望看到更多吹哨人的讲述、关于AI的纪录片以及AI对就业影响的故事。62%的人不熟悉“Her”，77%没听说过“The AI Doc”，62%看过至少一部“Terminator”电影。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El director de Harry Potter\nniega usar AI en la serie de HBO",
-          "body": "El director Mark Mylod dice que en Harry Potter de HBO no se usó ni un gigabyte de AI y que se construyó a mano.",
-          "mini_headline": "Harry Potter prescinde de la AI",
+          "headline": "La Gen Z recela más de los\nguiones AI-Written de Hollywood",
+          "body": "Según NRG, los estadounidenses aceptan la AI en el cine pero no los guiones AI-written, y la Gen Z es la más reacia.",
+          "mini_headline": "La Gen Z recela de los guiones con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "Puede que a los estudiantes de Hogwarts se les enseñe la compleja magia de la conjuración, pero el equipo creativo de Harry Potter no ha usado AI para crear algo de la nada en la serie de HBO."
+                "x": "La mayoría de los estadounidenses acepta de buen grado que la AI ayude en ciertos aspectos del proceso creativo, según una nueva encuesta del AI Observatory de National Research Group, pero pone el límite en dejar que la AI escriba."
               },
               {
                 "t": "p",
-                "x": "En una entrevista con Deadline, el director principal de Harry Potter, Mark Mylod, afirmó que la serie ha prescindido de la inteligencia artificial al adaptar las queridas novelas de J.K. Rowling. “Con la mano en el corazón, ni una pizca. Ni un gigabyte”, dijo el exdirector de Succession. “Estamos muy orgullosos de lo táctil y artesanal que es. Creo que posiblemente no tiene precedentes en cuanto a la escala de la construcción, y verán cada ladrillo y cada mortero en pantalla.”"
+                "x": "De 14 usos de la AI en la producción de cine y TV, los guiones totalmente AI-generated fueron el único que más encuestados consideraron inaceptable (49%) que aceptable (38%). El estudio de noviembre encuestó a 1,009 estadounidenses de 18 a 64 años."
               },
               {
                 "t": "p",
-                "x": "Mylod continuó: “Construimos un pueblo. Hemos levantado esta increíble creación gracias a nuestra genial diseñadora de producción, Mara [LePere-Schloop], y a su equipo. Si echan un vistazo al aula de Transformaciones, verán este friso y el detalle y la precisión de cada átomo que hay en este set. Estamos muy orgullosos de que eso se logre en cámara.”"
+                "x": "Entre el 60% y el 67% consideró aceptable la AI para efectos especiales, animación, edición, efectos de sonido, personajes de fondo y materiales de marketing, y entre el 55% y el 58% aceptó que los guionistas usen AI para generar ideas o desarrollar un guion. Los de 18 a 24 años mostraron la menor comodidad: solo entre el 44% y el 45% consideró aceptable la lluvia de ideas o el desarrollo de guiones AI-assisted."
               },
               {
                 "t": "p",
-                "x": "El director habló con Deadline en el set del aula de la profesora McGonagall. Mylod y la showrunner Francesca Gardiner también reflexionaron sobre la inspiración que han extraído de su etapa juntos en Succession."
+                "x": "Los encuestados querían sobre todo más testimonios de denunciantes, documentales sobre la AI e historias sobre el impacto de la AI en el empleo. “Her” era desconocida para el 62%, el 77% no había oído hablar de “The AI Doc” y el 62% había visto al menos una película de “Terminator”."
               }
             ]
           }
@@ -1179,121 +843,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "해리 포터 감독 “HBO\n시리즈에 AI 안 썼다”",
-          "body": "마일로드 감독은 HBO 해리 포터에 AI를 한 기가바이트도 쓰지 않았다고 했다.",
-          "mini_headline": "해리 포터 시리즈, AI 배제",
+          "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
+          "body": "NRG 조사서 AI-written 각본엔 거부감이 컸고 Gen Z가 가장 꺼렸다.",
+          "mini_headline": "Gen Z, AI 각본 경계",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "호그와트 학생들은 복잡한 소환 마법을 배울지 몰라도, 해리 포터 제작진은 HBO 시리즈에서 AI로 무에서 유를 만들어내지 않았다."
+                "x": "National Research Group의 AI Observatory가 새로 실시한 조사에 따르면 대부분의 미국인은 창작 과정의 일부에 AI가 도움을 주는 것은 기꺼이 받아들이지만, AI가 글을 쓰는 것에는 선을 긋는다."
               },
               {
                 "t": "p",
-                "x": "Deadline과의 인터뷰에서 해리 포터의 메인 연출자 마크 마일로드는 J.K. 롤링의 사랑받는 소설을 각색하면서 인공지능을 쓰지 않았다고 말했다. “석세션” 연출자 출신인 그는 “맹세컨대, 단 한 톨도 쓰지 않았다. 단 한 기가바이트도”라고 말했다. “우리는 이 작품이 얼마나 촉감이 살아 있고 손으로 지어졌는지에 큰 자부심을 느낀다. 세트 제작 규모로 보면 전례가 없을지도 모르고, 화면에서 벽돌과 회반죽 하나하나를 보게 될 것이다.”"
+                "x": "영화·TV 제작에서 AI를 쓰는 14가지 용도 가운데, 완전히 AI-generated 각본만이 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았다. 11월 조사는 18~64세 미국인 1,009명을 대상으로 했다."
               },
               {
                 "t": "p",
-                "x": "마일로드는 이어 말했다. “우리는 마을 하나를 지었다. 천재 프로덕션 디자이너 마라[LePere-Schloop]와 그 팀 덕분에 이 놀라운 창조물을 만들었다. 변신술 교실을 둘러보면 이 프리즈와 세트 위 모든 원자의 디테일과 구체성이 눈에 들어온다. 우리는 그것이 카메라 안에서 구현된다는 데 큰 자부심을 느낀다.”"
+                "x": "응답자의 60%에서 67%는 특수효과, 애니메이션, 편집, 음향효과, 배경 인물, 마케팅 자료에 AI를 쓰는 것을 받아들일 만하다고 봤고, 55%에서 58%는 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 것을 수용했다. 18~24세가 가장 불편해했으며, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다고 답한 비율은 44%에서 45%에 그쳤다."
               },
               {
                 "t": "p",
-                "x": "마일로드 감독은 맥고나걸(McGonagall) 교수의 교실 세트에서 Deadline과 이야기를 나눴다. 마일로드와 쇼러너 프란체스카 가디너는 “석세션”에서 함께 일한 시간에서 얻은 영감도 돌아봤다."
+                "x": "응답자들은 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향을 다룬 이야기를 가장 원했다. 62%는 “Her”를 몰랐고, 77%는 “The AI Doc”을 들어 본 적이 없었으며, 62%는 “Terminator” 영화를 한 편 이상 봤다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ハリー・ポッター監督\nHBO版にAI不使用",
-          "body": "マイロッド監督は、HBO版ハリー・ポッターにAIを一ギガバイトも使っていないと語った。",
-          "mini_headline": "ハリー・ポッター、AIを使わず",
+          "headline": "Gen Zが最も警戒する\nAI-Written脚本",
+          "body": "NRG調査ではAI-written脚本への抵抗が強く、Gen Zが最も否定的だ。",
+          "mini_headline": "Gen Z、AI脚本を警戒",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "「Her」"
               },
               {
                 "t": "p",
-                "x": "ホグワーツの生徒たちは複雑な召喚魔法を教わるかもしれないが、ハリー・ポッターの制作陣はHBOのシリーズで、AIを使って無から何かを生み出すことはしていない。"
+                "x": "National Research GroupのAI Observatoryによる新たな調査によると、米国人の大半は創作プロセスの一部をAIが手伝うことには前向きだが、AIに執筆させることには一線を引いている。"
               },
               {
                 "t": "p",
-                "x": "Deadlineのインタビューで、ハリー・ポッターのリードディレクターであるマーク・マイロッドは、J.K.ローリングの愛される小説の映像化にあたり人工知能を避けてきたと語った。「誓って言うが、ほんのわずかも使っていない。一ギガバイトもだ」と、『Succession』を手がけた監督は語った。「どれほど手触りがあり、手作りであるかに大きな誇りを持っている。セット建設の規模としてはおそらく前例がないだろうし、画面ではレンガやモルタルのひとつひとつまで見られるはずだ」"
+                "x": "映画・TV制作におけるAIの14の用途のうち、「受け入れられない」(49%)が「受け入れられる」(38%)を上回ったのは、完全にAI-generatedな脚本だけだった。11月の調査は18〜64歳の米国人1,009人を対象に行われた。"
               },
               {
                 "t": "p",
-                "x": "マイロッドはこう続けた。「私たちは町を建てた。天才的なプロダクションデザイナーのマーラ[LePere-Schloop]と彼女のチームのおかげで、この驚くべき創造物を作り上げた。変身術の教室を見回せば、このフリーズや、セットにあるあらゆる原子の細部と具体性が目に入る。それがカメラの中で実現されていることに大きな誇りを持っている」"
+                "x": "特殊効果、アニメーション、編集、効果音、背景キャラクター、マーケティング素材へのAI利用は60%〜67%が許容できるとし、脚本家がブレインストーミングや脚本開発にAIを使うことは55%〜58%が受け入れた。最も抵抗感を示したのは18〜24歳で、AI-assistedのブレインストーミングや脚本開発を許容できるとしたのは44%〜45%にとどまった。"
               },
               {
                 "t": "p",
-                "x": "監督は、マクゴナガル(McGonagall)先生の教室のセットでDeadlineの取材に応じた。マイロッドとショーランナーのフランチェスカ・ガーディナーは、『Succession』で共に過ごした時間から得たインスピレーションについても振り返った。"
+                "x": "回答者が最も求めたのは、内部告発者の証言、AIに関するドキュメンタリー、AIが雇用に与える影響を描く物語だった。62%が「Her」を知らず、77%が「The AI Doc」を聞いたことがなく、62%は「Terminator」の映画を少なくとも一本は観ていた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《哈利·波特》导演：\nHBO剧集未用AI",
-          "body": "导演马克·米罗德称，HBO版《哈利·波特》连一千兆字节的AI都没用，全靠片场手工搭建。",
-          "mini_headline": "《哈利·波特》剧集弃用AI",
+          "headline": "Gen Z最不接受\nAI-Written剧本",
+          "body": "NRG调查显示美国人接受AI拍片，却不接受AI-written剧本，Gen Z最排斥。",
+          "mini_headline": "Gen Z警惕AI剧本",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "霍格沃茨的学生或许会学习复杂的召唤魔法，但《哈利·波特》的创作团队并没有在这部HBO剧集中用AI无中生有。"
+                "x": "National Research Group旗下AI Observatory的一项新调查显示，大多数美国人乐于让AI协助创作过程中的某些环节，但不愿让AI执笔写作。"
               },
               {
                 "t": "p",
-                "x": "在接受Deadline采访时，《哈利·波特》的主导演马克·米罗德表示，该剧在改编J.K. 罗琳备受喜爱的小说时摒弃了人工智能。这位《继承之战》前导演说：“我敢发誓，一丁点都没有，一千兆字节都没有。”“我们为它的质感和纯手工搭建深感自豪。我认为就搭建规模而言，这可能是前所未有的，你会在银幕上看到每一块砖、每一处灰浆。”"
+                "x": "在电影和TV制作的14种AI用途中，只有完全AI-generated的剧本，认为不可接受的受访者（49%）多于认为可接受的（38%）。这项11月的调查访问了1,009名18至64岁的美国人。"
               },
               {
                 "t": "p",
-                "x": "米罗德接着说：“我们建了一座小镇。多亏了我们的天才美术指导Mara [LePere-Schloop]和她的团队，我们才打造出这件不可思议的作品。你在变形课教室里环顾四周，就能看到这道饰带，以及这片布景上每一个原子的细节与精确。我们为这一切都是实拍完成而深感自豪。”"
+                "x": "60%至67%的受访者认为将AI用于特效、动画、剪辑、音效、背景角色和营销物料可以接受，55%至58%接受编剧用AI进行头脑风暴或开发剧本。18至24岁人群最不自在，仅44%至45%认为AI-assisted的头脑风暴或剧本开发可以接受。"
               },
               {
                 "t": "p",
-                "x": "导演是在麦格(McGonagall)教授教室的片场接受Deadline采访的。米罗德与剧集统筹弗朗西斯卡·加德纳还回顾了他们在《继承之战》共事期间获得的灵感。"
+                "x": "受访者最希望看到更多吹哨人的讲述、关于AI的纪录片以及AI对就业影响的故事。62%的人不熟悉“Her”，77%没听说过“The AI Doc”，62%看过至少一部“Terminator”电影。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El director de Harry Potter\nniega usar AI en la serie de HBO",
-          "body": "El director Mark Mylod dice que en Harry Potter de HBO no se usó ni un gigabyte de AI y que se construyó a mano.",
-          "mini_headline": "Harry Potter prescinde de la AI",
+          "headline": "La Gen Z recela más de los\nguiones AI-Written de Hollywood",
+          "body": "Según NRG, los estadounidenses aceptan la AI en el cine pero no los guiones AI-written, y la Gen Z es la más reacia.",
+          "mini_headline": "La Gen Z recela de los guiones con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
+                "cap": "“Her”"
               },
               {
                 "t": "p",
-                "x": "Puede que a los estudiantes de Hogwarts se les enseñe la compleja magia de la conjuración, pero el equipo creativo de Harry Potter no ha usado AI para crear algo de la nada en la serie de HBO."
+                "x": "La mayoría de los estadounidenses acepta de buen grado que la AI ayude en ciertos aspectos del proceso creativo, según una nueva encuesta del AI Observatory de National Research Group, pero pone el límite en dejar que la AI escriba."
               },
               {
                 "t": "p",
-                "x": "En una entrevista con Deadline, el director principal de Harry Potter, Mark Mylod, afirmó que la serie ha prescindido de la inteligencia artificial al adaptar las queridas novelas de J.K. Rowling. “Con la mano en el corazón, ni una pizca. Ni un gigabyte”, dijo el exdirector de Succession. “Estamos muy orgullosos de lo táctil y artesanal que es. Creo que posiblemente no tiene precedentes en cuanto a la escala de la construcción, y verán cada ladrillo y cada mortero en pantalla.”"
+                "x": "De 14 usos de la AI en la producción de cine y TV, los guiones totalmente AI-generated fueron el único que más encuestados consideraron inaceptable (49%) que aceptable (38%). El estudio de noviembre encuestó a 1,009 estadounidenses de 18 a 64 años."
               },
               {
                 "t": "p",
-                "x": "Mylod continuó: “Construimos un pueblo. Hemos levantado esta increíble creación gracias a nuestra genial diseñadora de producción, Mara [LePere-Schloop], y a su equipo. Si echan un vistazo al aula de Transformaciones, verán este friso y el detalle y la precisión de cada átomo que hay en este set. Estamos muy orgullosos de que eso se logre en cámara.”"
+                "x": "Entre el 60% y el 67% consideró aceptable la AI para efectos especiales, animación, edición, efectos de sonido, personajes de fondo y materiales de marketing, y entre el 55% y el 58% aceptó que los guionistas usen AI para generar ideas o desarrollar un guion. Los de 18 a 24 años mostraron la menor comodidad: solo entre el 44% y el 45% consideró aceptable la lluvia de ideas o el desarrollo de guiones AI-assisted."
               },
               {
                 "t": "p",
-                "x": "El director habló con Deadline en el set del aula de la profesora McGonagall. Mylod y la showrunner Francesca Gardiner también reflexionaron sobre la inspiración que han extraído de su etapa juntos en Succession."
+                "x": "Los encuestados querían sobre todo más testimonios de denunciantes, documentales sobre la AI e historias sobre el impacto de la AI en el empleo. “Her” era desconocida para el 62%, el 77% no había oído hablar de “The AI Doc” y el 62% había visto al menos una película de “Terminator”."
               }
             ]
           }
@@ -1301,15 +969,347 @@
       }
     },
     {
-      "id": "thr-ai-women-pinup-bias",
+      "id": "movies-uk-commercials-tax-credit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI는 왜 여성을\n핀업으로 만드나",
-      "body": "모델이 여성을 성적화하자 리퀴드 스튜디오 CEO가 여성의 주도를 촉구했다.",
-      "mini_headline": "AI의 핀업 문제",
+      "headline": "AI 압박 속\nU.K. 광고 세액공제론",
+      "body": "BFI와 학계가 Focus 2026에서 AI 시대 U.K. 광고 세액공제를 논했다.",
+      "mini_headline": "U.K. 광고계, 세액공제 요구",
       "tool": "Movies",
       "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/business/digital/why-ai-women-pin-ups-1236766419/",
+      "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+            "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+          },
+          {
+            "t": "p",
+            "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화·TV·애니메이션·게임에는 세액공제를 주면서 왜 광고만 빼놓는지 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 든다며 제작 유치를 둘러싼 세계 경쟁과 인공지능의 부상을 재정 지원이 필요한 핵심 이유로 꼽았다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+            "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+          },
+          {
+            "t": "p",
+            "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 했다. 아부다비와 세르비아는 광고 제작에 인센티브를 준다."
+          },
+          {
+            "t": "p",
+            "x": "Caston은 정부의 2025년 산업 전략이 광고를 프런티어 분야로 지정했지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI Pressure Prompts Call for\nU.K. Commercials Tax Credit",
+          "body": "At Focus 2026, a BFI director and an academic weighed a U.K. commercials tax credit as AI hits brand advertising.",
+          "mini_headline": "U.K. Ads Seek a Tax Credit",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus positions itself as “the meeting place for the international production community.”"
+              },
+              {
+                "t": "p",
+                "x": "At Focus 2026 in London, a session examined why the U.K. offers tax credits for film, TV, animation and games but none for commercials. Emily Caston of the University of West London and Anna Mansi of the British Film Institute (BFI) argued ad productions need the same skills as film and TV, citing global competition for productions and the rise of artificial intelligence as key arguments for financial support."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Emily Caston, Anna Mansi and Stevie Davies during a Focus panel."
+              },
+              {
+                "t": "p",
+                "x": "“I think it’s worth looking at or discussing what you would need to make the case for it,” Mansi said, noting the need to demonstrate market failure and competition; Abu Dhabi and Serbia offer commercial incentives."
+              },
+              {
+                "t": "p",
+                "x": "Caston said advertising was named a frontier sector in the government’s 2025 industrial strategy, but warned of “serious market failures.” “You need big brand creative advertising… And that sector is shrinking. It’s being hit by AI,” she said. “A tax credit for the production of commercials of big brand creative advertising really would make a difference.”"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI 압박 속\nU.K. 광고 세액공제론",
+          "body": "BFI와 학계가 Focus 2026에서 AI 시대 U.K. 광고 세액공제를 논했다.",
+          "mini_headline": "U.K. 광고계, 세액공제 요구",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+              },
+              {
+                "t": "p",
+                "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화·TV·애니메이션·게임에는 세액공제를 주면서 왜 광고만 빼놓는지 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 든다며 제작 유치를 둘러싼 세계 경쟁과 인공지능의 부상을 재정 지원이 필요한 핵심 이유로 꼽았다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+              },
+              {
+                "t": "p",
+                "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 했다. 아부다비와 세르비아는 광고 제작에 인센티브를 준다."
+              },
+              {
+                "t": "p",
+                "x": "Caston은 정부의 2025년 산업 전략이 광고를 프런티어 분야로 지정했지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI圧力でU.K.に\n広告税額控除を求める声",
+          "body": "Focus 2026でBFI幹部と研究者がAIに揺れるU.K.広告の税額控除を論じた。",
+          "mini_headline": "U.K.広告界、税額控除を要求",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focusは自らを「国際的な制作コミュニティの集いの場」と位置づけている。"
+              },
+              {
+                "t": "p",
+                "x": "ロンドンで開かれたFocus 2026のセッションでは、U.K.が映画、TV、アニメーション、ゲームには税額控除を設けながら、広告には設けていない理由が検討された。University of West LondonのEmily CastonとBritish Film Institute(BFI)のAnna Mansiは、広告制作にも映画やTVと同じ技能が必要だと主張し、制作誘致をめぐる世界的な競争と人工知能の台頭を財政支援の主な論拠に挙げた。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Focusのパネルに登壇したEmily Caston、Anna Mansi、Stevie Davies。"
+              },
+              {
+                "t": "p",
+                "x": "「その必要性を訴えるために何が求められるかを検討、あるいは議論する価値はあると思う」とMansiは述べ、市場の失敗と競争を示す必要があると指摘した。アブダビとセルビアは広告制作向けの優遇措置を設けている。"
+              },
+              {
+                "t": "p",
+                "x": "Castonは、政府の2025年産業戦略で広告がフロンティア分野に位置づけられた一方、「深刻な市場の失敗」があると警告した。「大手ブランドのクリエイティブ広告が必要だ…そしてその分野は縮小している。AIの打撃を受けているのだ」と彼女は語った。「大手ブランドのクリエイティブ広告の制作に対する税額控除は、本当に大きな違いを生むだろう」"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI压力下，U.K.\n广告业呼吁税收抵免",
+          "body": "Focus 2026上，BFI总监与学者探讨在AI冲击下为U.K.广告设税收抵免。",
+          "mini_headline": "U.K.广告业寻求税收抵免",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus将自己定位为“国际制作界的聚会之地”。"
+              },
+              {
+                "t": "p",
+                "x": "在伦敦举行的Focus 2026上，一场讨论会探讨了为何U.K.为电影、TV、动画和游戏提供税收抵免，却唯独不惠及广告片。University of West London的Emily Caston与British Film Institute（BFI）的Anna Mansi认为，广告制作需要与影视相同的技能，并将全球制作项目竞争和人工智能的兴起列为争取财政支持的关键理由。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Emily Caston、Anna Mansi与Stevie Davies在Focus的一场座谈中。"
+              },
+              {
+                "t": "p",
+                "x": "“我认为值得研究或讨论一下，要论证这件事需要什么。”Mansi说，并指出需要证明存在市场失灵和竞争；阿布扎比和塞尔维亚都提供广告片激励。"
+              },
+              {
+                "t": "p",
+                "x": "Caston表示，广告在政府2025年产业战略中被列为前沿行业，但她警告存在“严重的市场失灵”。“你需要大品牌创意广告……而这个行业正在萎缩。它正受到AI的冲击，”她说，“为大品牌创意广告的广告片制作提供税收抵免，真的会带来改变。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ante la AI, piden un crédito\nfiscal a la publicidad del U.K.",
+          "body": "Ante la AI, una directiva del BFI y una académica debatieron en Focus 2026 un crédito fiscal a la publicidad del U.K.",
+          "mini_headline": "La publicidad del U.K. pide un crédito fiscal",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus se presenta como “el punto de encuentro de la comunidad internacional de producción”."
+              },
+              {
+                "t": "p",
+                "x": "En Focus 2026, en Londres, una sesión analizó por qué el U.K. ofrece créditos fiscales para cine, TV, animación y videojuegos, pero ninguno para publicidad. Emily Caston, de la University of West London, y Anna Mansi, del British Film Institute (BFI), sostuvieron que las producciones publicitarias requieren las mismas habilidades que el cine y la TV, y citaron la competencia global por las producciones y el auge de la inteligencia artificial como argumentos clave para el apoyo financiero."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Emily Caston, Anna Mansi y Stevie Davies durante un panel de Focus."
+              },
+              {
+                "t": "p",
+                "x": "“Creo que vale la pena examinar o debatir qué se necesitaría para defenderlo”, dijo Mansi, quien señaló la necesidad de demostrar una falla de mercado y la competencia; Abu Dhabi y Serbia ofrecen incentivos para publicidad."
+              },
+              {
+                "t": "p",
+                "x": "Caston dijo que la publicidad fue nombrada sector de frontera en la estrategia industrial de 2025 del gobierno, pero advirtió de “graves fallas de mercado”. “Se necesita publicidad creativa de grandes marcas… Y ese sector se está reduciendo. Está siendo golpeado por la AI”, dijo. “Un crédito fiscal para la producción de comerciales de publicidad creativa de grandes marcas realmente marcaría la diferencia”."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI 압박 속\nU.K. 광고 세액공제론",
+          "body": "AI 탓에 BFI와 학계가 Focus 2026서 U.K.의 광고 세액공제를 논했다.",
+          "mini_headline": "U.K. 광고계, 세액공제 요구",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+              },
+              {
+                "t": "p",
+                "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화, TV, 애니메이션, 게임에는 세액공제를 주면서 광고에는 왜 주지 않는지를 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 필요하다며, 제작 유치를 둘러싼 세계적 경쟁과 인공지능의 부상을 재정 지원의 핵심 근거로 들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+              },
+              {
+                "t": "p",
+                "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 짚었다. 아부다비와 세르비아는 광고 제작 인센티브를 제공한다."
+              },
+              {
+                "t": "p",
+                "x": "Caston은 정부의 2025년 산업 전략에서 광고가 프런티어 분야로 지정됐지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI圧力でU.K.に\n広告税額控除を求める声",
+          "body": "Focus 2026でBFI幹部と研究者がAIに揺れるU.K.広告の税額控除を論じた。",
+          "mini_headline": "U.K.広告界、税額控除を要求",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focusは自らを「国際的な制作コミュニティの集いの場」と位置づけている。"
+              },
+              {
+                "t": "p",
+                "x": "ロンドンで開かれたFocus 2026のセッションでは、U.K.が映画、TV、アニメーション、ゲームには税額控除を設けながら、広告には設けていない理由が検討された。University of West LondonのEmily CastonとBritish Film Institute(BFI)のAnna Mansiは、広告制作にも映画やTVと同じ技能が必要だと主張し、制作誘致をめぐる世界的な競争と人工知能の台頭を財政支援の主な論拠に挙げた。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Focusのパネルに登壇したEmily Caston、Anna Mansi、Stevie Davies。"
+              },
+              {
+                "t": "p",
+                "x": "「その必要性を訴えるために何が求められるかを検討、あるいは議論する価値はあると思う」とMansiは述べ、市場の失敗と競争を示す必要があると指摘した。アブダビとセルビアは広告制作向けの優遇措置を設けている。"
+              },
+              {
+                "t": "p",
+                "x": "Castonは、政府の2025年産業戦略で広告がフロンティア分野に位置づけられた一方、「深刻な市場の失敗」があると警告した。「大手ブランドのクリエイティブ広告が必要だ…そしてその分野は縮小している。AIの打撃を受けているのだ」と彼女は語った。「大手ブランドのクリエイティブ広告の制作に対する税額控除は、本当に大きな違いを生むだろう」"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI压力下，U.K.\n广告业呼吁税收抵免",
+          "body": "Focus 2026上，BFI总监与学者探讨在AI冲击下为U.K.广告设税收抵免。",
+          "mini_headline": "U.K.广告业寻求税收抵免",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus将自己定位为“国际制作界的聚会之地”。"
+              },
+              {
+                "t": "p",
+                "x": "在伦敦举行的Focus 2026上，一场讨论会探讨了为何U.K.为电影、TV、动画和游戏提供税收抵免，却唯独不惠及广告片。University of West London的Emily Caston与British Film Institute（BFI）的Anna Mansi认为，广告制作需要与影视相同的技能，并将全球制作项目竞争和人工智能的兴起列为争取财政支持的关键理由。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Emily Caston、Anna Mansi与Stevie Davies在Focus的一场座谈中。"
+              },
+              {
+                "t": "p",
+                "x": "“我认为值得研究或讨论一下，要论证这件事需要什么。”Mansi说，并指出需要证明存在市场失灵和竞争；阿布扎比和塞尔维亚都提供广告片激励。"
+              },
+              {
+                "t": "p",
+                "x": "Caston表示，广告在政府2025年产业战略中被列为前沿行业，但她警告存在“严重的市场失灵”。“你需要大品牌创意广告……而这个行业正在萎缩。它正受到AI的冲击，”她说，“为大品牌创意广告的广告片制作提供税收抵免，真的会带来改变。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ante la AI, piden un crédito\nfiscal a la publicidad del U.K.",
+          "body": "Ante la AI, una directiva del BFI y una académica debatieron en Focus 2026 un crédito fiscal a la publicidad del U.K.",
+          "mini_headline": "La publicidad del U.K. pide un crédito fiscal",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
+                "cap": "Focus se presenta como “el punto de encuentro de la comunidad internacional de producción”."
+              },
+              {
+                "t": "p",
+                "x": "En Focus 2026, en Londres, una sesión analizó por qué el U.K. ofrece créditos fiscales para cine, TV, animación y videojuegos, pero ninguno para publicidad. Emily Caston, de la University of West London, y Anna Mansi, del British Film Institute (BFI), sostuvieron que las producciones publicitarias requieren las mismas habilidades que el cine y la TV, y citaron la competencia global por las producciones y el auge de la inteligencia artificial como argumentos clave para el apoyo financiero."
+              },
+              {
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
+                "cap": "Emily Caston, Anna Mansi y Stevie Davies durante un panel de Focus."
+              },
+              {
+                "t": "p",
+                "x": "“Creo que vale la pena examinar o debatir qué se necesitaría para defenderlo”, dijo Mansi, quien señaló la necesidad de demostrar una falla de mercado y la competencia; Abu Dhabi y Serbia ofrecen incentivos para publicidad."
+              },
+              {
+                "t": "p",
+                "x": "Caston dijo que la publicidad fue nombrada sector de frontera en la estrategia industrial de 2025 del gobierno, pero advirtió de “graves fallas de mercado”. “Se necesita publicidad creativa de grandes marcas… Y ese sector se está reduciendo. Está siendo golpeado por la AI”, dijo. “Un crédito fiscal para la producción de comerciales de publicidad creativa de grandes marcas realmente marcaría la diferencia”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "movies-ellison-feige-sarandos-ai",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
+      "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
+      "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
+      "tool": "Movies",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1317,179 +1317,239 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-            "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
+            "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+            "cap": "David Ellison, Kevin Feige, Ted Sarandos"
           },
           {
             "t": "p",
-            "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습하기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 기술이 아직 만들어지는 지금 여성이 주도권을 쥐어야 한다고 말한다."
+            "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체 인터뷰에서 AI 얘기를 꺼냈다. 저마다 속셈이 달라 목소리도 달랐다."
           },
           {
             "t": "p",
-            "x": "한 업체는 AI 아바타를 데모 보조 진행자로 쓰라며 그녀에게 영업했다. 금발에 가슴이 풍만하고 몸에 붙는 흰 티셔츠를 입은 모습이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
+            "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+            "cap": "‘Avengers: Doomsday’"
           },
           {
             "t": "p",
-            "x": "캐릭터를 공들여 디자인한 뒤 다음 장면 백 개를 생성하면 그녀는 조금씩 변한다. 허리는 가늘어지고 입술은 도톰해지며 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지가 드러나는 이미지로 학습한다. 만드는 쪽도 여전히 남성이 압도적인 업계다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
+            "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며 배우 주변을 모두 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 월가에 비용을 줄이겠다는 신호를 보낸 것으로 읽는다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+            "cap": "‘The Further Mis-Adventures of Cliff Booth’"
           },
           {
             "t": "p",
-            "x": "라이트에 따르면 AI와 미디어가 만나는 지점에서 일하는 여성들은 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸이 사라지기까지 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
+            "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 적 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 일어나지 않는다며 “Cliff Booth”에 배우와 스태프 700명이 참여했다고 짚었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Why AI keeps turning\nwomen into pin-ups",
-          "body": "Image models trained on male-made imagery keep sexualizing women, so Liquid Studios' CEO says women must take control.",
-          "mini_headline": "AI's pin-up\nproblem",
+          "headline": "Three Hollywood Chiefs Sing\nDifferent Tunes on AI",
+          "body": "IndieWire compares what Ellison, Feige and Sarandos said about AI in one week and the agendas behind each view.",
+          "mini_headline": "Studio Chiefs Split on AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "Illustration of a woman's face and body being transformed using AI"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "Because models are trained on centuries of male-made images. The CEO of Liquid Studios, Jeanine Wright, says women need to take control of the technology while it’s still being built."
+                "x": "This week Skydance CEO David Ellison and Netflix co-CEO Ted Sarandos, both at the UBS Conference, and Marvel Studios chief Kevin Feige, speaking to a Korean outlet, all addressed AI — and sang different tunes, each with their own agenda."
               },
               {
                 "t": "p",
-                "x": "A vendor pitched her with an AI avatar as his demo co-pilot: blond, busty, in a tight white tee. “Welcome to the booth babe, 2026 edition, powered by AI.”"
+                "x": "Feige told YTN that “we have not used AI yet in Marvel films… We have no interest in AI-generated script or story or performance.”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "‘Avengers: Doomsday’"
               },
               {
                 "t": "p",
-                "x": "Design a character carefully, then generate the next hundred scenes, and she starts to drift: her waist narrows, her lips fill, her chest grows. “That isn’t a conspiracy. It’s math.” These systems are trained on images reflecting who held the camera and the pen, and built by an industry that is still overwhelmingly male. “Male defaults just quietly become everyone’s defaults.”"
+                "x": "Ellison called AI “one of the greatest unlocks for creativity in modern history,” describing “gray box theater” where everything around the actors “could be painted in by the model” — a way, IndieWire argues, to signal cost discipline to Wall Street."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
               },
               {
                 "t": "p",
-                "x": "Wright says women building at the intersection of AI and media face widespread harassment, doxing and death threats. “Right now, AI is deciding what a digital human looks, sounds and acts like, and those defaults may stick.” It took trade shows 30 years to get the booth babe off the floor. “I’d rather not spend 30 more getting her out of the code.”"
+                "x": "Sarandos, who has admitted several hundred Netflix titles used AI, said “someone’s going to type in some prompts and spit out a movie” is not happening, noting “Cliff Booth” had a cast and crew of 700 people."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI는 왜 여성을\n핀업으로 만드나",
-          "body": "모델이 여성을 성적화하자 리퀴드 스튜디오 CEO가 여성의 주도를 촉구했다.",
-          "mini_headline": "AI의 핀업 문제",
+          "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
+          "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
+          "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습하기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 기술이 아직 만들어지는 지금 여성이 주도권을 쥐어야 한다고 말한다."
+                "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체 인터뷰에서 AI 얘기를 꺼냈다. 저마다 속셈이 달라 목소리도 달랐다."
               },
               {
                 "t": "p",
-                "x": "한 업체는 AI 아바타를 데모 보조 진행자로 쓰라며 그녀에게 영업했다. 금발에 가슴이 풍만하고 몸에 붙는 흰 티셔츠를 입은 모습이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
+                "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "‘Avengers: Doomsday’"
               },
               {
                 "t": "p",
-                "x": "캐릭터를 공들여 디자인한 뒤 다음 장면 백 개를 생성하면 그녀는 조금씩 변한다. 허리는 가늘어지고 입술은 도톰해지며 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지가 드러나는 이미지로 학습한다. 만드는 쪽도 여전히 남성이 압도적인 업계다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
+                "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며 배우 주변을 모두 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 월가에 비용을 줄이겠다는 신호를 보낸 것으로 읽는다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
               },
               {
                 "t": "p",
-                "x": "라이트에 따르면 AI와 미디어가 만나는 지점에서 일하는 여성들은 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸이 사라지기까지 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
+                "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 적 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 일어나지 않는다며 “Cliff Booth”에 배우와 스태프 700명이 참여했다고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIはなぜ女性を\nピンナップにするのか",
-          "body": "男性の画像で学んだモデルは女性を性的に描き、リキッド・スタジオCEOは女性の主導を訴える。",
-          "mini_headline": "AIのピンナップ問題",
+          "headline": "ハリウッド首脳三人、\nAIで食い違う発言",
+          "body": "IndieWireはEllison、Feige、SarandosのAI発言と思惑を比べた。",
+          "mini_headline": "スタジオ首脳、AIで割れる",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "AIによって女性の顔と体が変えられていく様子を描いたイラスト"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "モデルが何世紀にもわたって男性が作ってきた画像で学習しているからだ。Liquid StudiosのCEO、Jeanine Wright氏は、この技術がまだ作られている今こそ、女性が主導権を握る必要があると語る。"
+                "x": "今週、Skydance CEOのDavid EllisonとNetflix co-CEOのTed SarandosはともにUBS Conferenceで、Marvel Studiosを率いるKevin Feigeは韓国メディアの取材で、それぞれAIに言及した。だが論調はばらばらで、各自の思惑がにじむ発言だった。"
               },
               {
                 "t": "p",
-                "x": "あるベンダーは、デモの副操縦士役としてAIアバターを使って彼女に売り込んできた。金髪で胸が大きく、ぴったりした白いTシャツ姿だ。「ブースガール2026年版へようこそ、AI搭載です」"
+                "x": "FeigeはYTNに「Marvel作品ではまだAIを使っていない…AI-generatedの脚本やストーリー、演技には関心がない」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "『Avengers: Doomsday』"
               },
               {
                 "t": "p",
-                "x": "キャラクターを丁寧にデザインし、続く百のシーンを生成すると、彼女は少しずつ変わっていく。ウエストは細くなり、唇はふっくらし、胸は大きくなる。「陰謀ではない。数学だ」。こうしたシステムは、誰がカメラとペンを握ってきたかを反映した画像で学習し、いまだ圧倒的に男性中心の業界によって作られている。「男性のデフォルトが、静かに皆のデフォルトになっていく」"
+                "x": "EllisonはAIを「近代史上、創造性を最も大きく解き放つものの一つ」と呼び、俳優の周囲のすべてを「モデルが描き込める」という「グレーボックス・シアター」を説明した。IndieWireは、これはウォール街にコスト規律を示すためのものだと論じている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "『The Further Mis-Adventures of Cliff Booth』"
               },
               {
                 "t": "p",
-                "x": "Wright氏によれば、AIとメディアの交差点で事業を築く女性たちは、広範な嫌がらせや個人情報の暴露、殺害予告にさらされている。「今まさにAIが、デジタルヒューマンの見た目や声、振る舞いを決めつつあり、そのデフォルトは定着するかもしれない」。展示会からブースガールを追い出すのに30年かかった。「コードから彼女を追い出すのに、さらに30年もかけたくない」"
+                "x": "Netflix作品の数百本でAIが使われたと認めているSarandosは、「誰かがプロンプトを打ち込めば映画が吐き出される」ような事態は起きていないと述べ、「Cliff Booth」にはキャストとスタッフ700人が関わったと指摘した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI为何总把女性\n变成海报女郎",
-          "body": "以男性影像训练的模型不断性化女性，Liquid Studios CEO呼吁由女性主导。",
-          "mini_headline": "AI的海报女郎问题",
+          "headline": "好莱坞三巨头\n对AI各唱各的调",
+          "body": "IndieWire比较Ellison、Feige和Sarandos一周内的AI言论与盘算。",
+          "mini_headline": "制片厂掌门对AI意见分歧",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "用AI改变女性面部和身体的插图"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "因为模型是用几个世纪以来男性创作的图像训练的。Liquid Studios的CEO Jeanine Wright表示，女性需要趁这项技术仍在构建之时掌握主导权。"
+                "x": "本周，Skydance CEO David Ellison和Netflix co-CEO Ted Sarandos在UBS Conference上，Marvel Studios掌门Kevin Feige在接受一家韩国媒体采访时，都谈到了AI——却各唱各的调，各有各的盘算。"
               },
               {
                 "t": "p",
-                "x": "一家供应商用AI虚拟形象作为演示副驾驶向她推销：金发、丰满、穿着紧身白T恤。“欢迎来到2026年版展台女郎，由AI驱动。”"
+                "x": "Feige对YTN表示：“我们还没有在Marvel电影中使用AI……我们对AI-generated的剧本、故事或表演毫无兴趣。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "《Avengers: Doomsday》"
               },
               {
                 "t": "p",
-                "x": "精心设计一个角色，然后生成接下来的一百个场景，她就开始走样：腰变细，嘴唇变厚，胸部变大。“这不是阴谋，这是数学。”这些系统所用的训练图像反映了谁曾握着相机和笔，而打造它们的行业至今仍以男性为主导。“男性的默认设定就这样悄无声息地成了所有人的默认设定。”"
+                "x": "Ellison称AI是“现代史上对创造力最伟大的解放之一”，并描述了一种“灰盒剧场”，演员周围的一切都“可以由模型绘制填充”——IndieWire认为，这是在向华尔街释放控制成本的信号。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "《The Further Mis-Adventures of Cliff Booth》"
               },
               {
                 "t": "p",
-                "x": "Wright表示，在AI与媒体交叉领域创业的女性普遍遭受骚扰、人肉搜索和死亡威胁。“眼下，AI正在决定数字人长什么样、听起来如何、举止怎样，而这些默认设定可能会固定下来。”展会花了30年才把展台女郎请下展台。“我可不想再花30年把她从代码里清除出去。”"
+                "x": "曾承认Netflix数百部作品使用过AI的Sarandos表示，“有人输入几条提示词就吐出一部电影”的情况并未发生，并指出“Cliff Booth”的演职人员多达700人。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Por qué la AI convierte\na las mujeres en pin-ups",
-          "body": "Los modelos con sesgo masculino sexualizan a la mujer, y la CEO de Liquid Studios pide que ellas tomen el control.",
-          "mini_headline": "El problema pin-up de la AI",
+          "headline": "Tres jefes de Hollywood\nchocan en su visión de la AI",
+          "body": "IndieWire compara lo que Ellison, Feige y Sarandos dijeron sobre la AI en una semana y los intereses de cada uno.",
+          "mini_headline": "Los jefes de estudio, divididos ante la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "Ilustración del rostro y el cuerpo de una mujer transformados con AI"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "Porque los modelos se entrenan con siglos de imágenes hechas por hombres. La CEO de Liquid Studios, Jeanine Wright, afirma que las mujeres deben tomar el control de la tecnología mientras todavía se está construyendo."
+                "x": "Esta semana, el CEO de Skydance, David Ellison, y el co-CEO de Netflix, Ted Sarandos, ambos en la UBS Conference, y el jefe de Marvel Studios, Kevin Feige, en declaraciones a un medio coreano, hablaron de la AI, cada uno con un discurso distinto y su propia agenda."
               },
               {
                 "t": "p",
-                "x": "Un proveedor le presentó su producto con un avatar de AI como copiloto de la demostración: rubia, voluptuosa, con una camiseta blanca ajustada. “Bienvenidos a la azafata de stand, edición 2026, impulsada por AI.”"
+                "x": "Feige dijo a YTN que “todavía no hemos usado AI en las películas de Marvel… No nos interesa un guion, una historia o una actuación AI-generated”."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "‘Avengers: Doomsday’"
               },
               {
                 "t": "p",
-                "x": "Diseñas un personaje con cuidado, generas las cien escenas siguientes y empieza a desviarse: la cintura se estrecha, los labios se engrosan, el pecho crece. “No es una conspiración. Son matemáticas.” Estos sistemas se entrenan con imágenes que reflejan quién sostenía la cámara y la pluma, y los construye una industria que sigue siendo abrumadoramente masculina. “Los valores por defecto masculinos se convierten, sin hacer ruido, en los de todos.”"
+                "x": "Ellison calificó la AI como “uno de los mayores impulsos a la creatividad de la historia moderna” y describió un “teatro de caja gris” en el que todo lo que rodea a los actores “podría ser pintado por el modelo”, una forma, según IndieWire, de transmitir disciplina de costos a Wall Street."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
               },
               {
                 "t": "p",
-                "x": "Wright afirma que las mujeres que emprenden en la intersección entre la AI y los medios sufren acoso generalizado, doxing y amenazas de muerte. “Ahora mismo, la AI está decidiendo cómo es, cómo suena y cómo actúa un humano digital, y esos valores por defecto pueden quedarse.” Las ferias comerciales tardaron 30 años en sacar a la azafata de stand de la sala. “Prefiero no pasar 30 más sacándola del código.”"
+                "x": "Sarandos, que ha admitido que varios cientos de títulos de Netflix usaron AI, dijo que no está ocurriendo eso de que “alguien va a teclear unos prompts y escupir una película”, y señaló que “Cliff Booth” tuvo un elenco y un equipo de 700 personas."
               }
             ]
           }
@@ -1497,125 +1557,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI는 왜 여성을\n핀업으로 만드나",
-          "body": "편향된 모델이 여성을 성적화하자 리퀴드 스튜디오 CEO는 여성의 주도를 촉구했다.",
-          "mini_headline": "AI의 핀업 문제",
+          "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
+          "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
+          "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "AI로 여성의 얼굴과 몸이 변형되는 모습을 담은 일러스트"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "모델이 수 세기 동안 남성이 만든 이미지로 학습되기 때문이다. Liquid Studios의 CEO 지닌 라이트(Jeanine Wright)는 이 기술이 아직 만들어지고 있는 지금 여성이 주도권을 쥐어야 한다고 말한다."
+                "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 나란히 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체와의 인터뷰에서 AI를 언급했다. 셋은 저마다의 속셈에 따라 서로 다른 목소리를 냈다."
               },
               {
                 "t": "p",
-                "x": "한 업체는 데모 보조 진행자로 AI 아바타를 내세워 그녀에게 홍보했다. 금발에 풍만한 가슴, 몸에 붙는 흰 티셔츠 차림이었다. “부스 걸 2026년판에 오신 것을 환영합니다. AI로 구동됩니다.”"
+                "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "‘Avengers: Doomsday’"
               },
               {
                 "t": "p",
-                "x": "캐릭터를 공들여 디자인한 뒤 다음 백 개의 장면을 생성하면 그녀는 점점 변해 간다. 허리는 가늘어지고, 입술은 도톰해지고, 가슴은 커진다. “음모가 아니다. 수학이다.” 이런 시스템은 누가 카메라와 펜을 쥐었는지를 반영한 이미지로 학습되고, 여전히 압도적으로 남성 중심인 업계가 만든다. “남성의 기본값이 조용히 모두의 기본값이 된다.”"
+                "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며, 배우 주변의 모든 것을 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 이를 월가에 비용 절감 의지를 알리는 방식으로 본다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
               },
               {
                 "t": "p",
-                "x": "라이트는 AI와 미디어의 교차점에서 일하는 여성들이 광범위한 괴롭힘과 신상 털기, 살해 위협에 시달린다고 말한다. “지금 AI는 디지털 인간이 어떻게 생기고, 어떤 목소리를 내고, 어떻게 행동하는지를 정하고 있으며, 그 기본값은 굳어질 수 있다.” 박람회에서 부스 걸을 없애는 데 30년이 걸렸다. “코드에서 그녀를 빼내는 데 또 30년을 쓰고 싶지는 않다.”"
+                "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 바 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 벌어지지 않는다며, “Cliff Booth”에는 배우와 스태프 700명이 참여했다고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIはなぜ女性を\nピンナップにするのか",
-          "body": "男性の画像で学んだモデルは女性を性的に描き、リキッド・スタジオCEOは女性の主導を訴える。",
-          "mini_headline": "AIのピンナップ問題",
+          "headline": "ハリウッド首脳三人、\nAIで食い違う発言",
+          "body": "IndieWireはEllison、Feige、SarandosのAI発言と思惑を比べた。",
+          "mini_headline": "スタジオ首脳、AIで割れる",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "AIによって女性の顔と体が変えられていく様子を描いたイラスト"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "モデルが何世紀にもわたって男性が作ってきた画像で学習しているからだ。Liquid StudiosのCEO、Jeanine Wright氏は、この技術がまだ作られている今こそ、女性が主導権を握る必要があると語る。"
+                "x": "今週、Skydance CEOのDavid EllisonとNetflix co-CEOのTed SarandosはともにUBS Conferenceで、Marvel Studiosを率いるKevin Feigeは韓国メディアの取材で、それぞれAIに言及した。だが論調はばらばらで、各自の思惑がにじむ発言だった。"
               },
               {
                 "t": "p",
-                "x": "あるベンダーは、デモの副操縦士役としてAIアバターを使って彼女に売り込んできた。金髪で胸が大きく、ぴったりした白いTシャツ姿だ。「ブースガール2026年版へようこそ、AI搭載です」"
+                "x": "FeigeはYTNに「Marvel作品ではまだAIを使っていない…AI-generatedの脚本やストーリー、演技には関心がない」と語った。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "『Avengers: Doomsday』"
               },
               {
                 "t": "p",
-                "x": "キャラクターを丁寧にデザインし、続く百のシーンを生成すると、彼女は少しずつ変わっていく。ウエストは細くなり、唇はふっくらし、胸は大きくなる。「陰謀ではない。数学だ」。こうしたシステムは、誰がカメラとペンを握ってきたかを反映した画像で学習し、いまだ圧倒的に男性中心の業界によって作られている。「男性のデフォルトが、静かに皆のデフォルトになっていく」"
+                "x": "EllisonはAIを「近代史上、創造性を最も大きく解き放つものの一つ」と呼び、俳優の周囲のすべてを「モデルが描き込める」という「グレーボックス・シアター」を説明した。IndieWireは、これはウォール街にコスト規律を示すためのものだと論じている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "『The Further Mis-Adventures of Cliff Booth』"
               },
               {
                 "t": "p",
-                "x": "Wright氏によれば、AIとメディアの交差点で事業を築く女性たちは、広範な嫌がらせや個人情報の暴露、殺害予告にさらされている。「今まさにAIが、デジタルヒューマンの見た目や声、振る舞いを決めつつあり、そのデフォルトは定着するかもしれない」。展示会からブースガールを追い出すのに30年かかった。「コードから彼女を追い出すのに、さらに30年もかけたくない」"
+                "x": "Netflix作品の数百本でAIが使われたと認めているSarandosは、「誰かがプロンプトを打ち込めば映画が吐き出される」ような事態は起きていないと述べ、「Cliff Booth」にはキャストとスタッフ700人が関わったと指摘した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI为何总把女性\n变成海报女郎",
-          "body": "以男性影像训练的模型不断性化女性，Liquid Studios CEO呼吁由女性主导。",
-          "mini_headline": "AI的海报女郎问题",
+          "headline": "好莱坞三巨头\n对AI各唱各的调",
+          "body": "IndieWire比较Ellison、Feige和Sarandos一周内的AI言论与盘算。",
+          "mini_headline": "制片厂掌门对AI意见分歧",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "用AI改变女性面部和身体的插图"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "因为模型是用几个世纪以来男性创作的图像训练的。Liquid Studios的CEO Jeanine Wright表示，女性需要趁这项技术仍在构建之时掌握主导权。"
+                "x": "本周，Skydance CEO David Ellison和Netflix co-CEO Ted Sarandos在UBS Conference上，Marvel Studios掌门Kevin Feige在接受一家韩国媒体采访时，都谈到了AI——却各唱各的调，各有各的盘算。"
               },
               {
                 "t": "p",
-                "x": "一家供应商用AI虚拟形象作为演示副驾驶向她推销：金发、丰满、穿着紧身白T恤。“欢迎来到2026年版展台女郎，由AI驱动。”"
+                "x": "Feige对YTN表示：“我们还没有在Marvel电影中使用AI……我们对AI-generated的剧本、故事或表演毫无兴趣。”"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "《Avengers: Doomsday》"
               },
               {
                 "t": "p",
-                "x": "精心设计一个角色，然后生成接下来的一百个场景，她就开始走样：腰变细，嘴唇变厚，胸部变大。“这不是阴谋，这是数学。”这些系统所用的训练图像反映了谁曾握着相机和笔，而打造它们的行业至今仍以男性为主导。“男性的默认设定就这样悄无声息地成了所有人的默认设定。”"
+                "x": "Ellison称AI是“现代史上对创造力最伟大的解放之一”，并描述了一种“灰盒剧场”，演员周围的一切都“可以由模型绘制填充”——IndieWire认为，这是在向华尔街释放控制成本的信号。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "《The Further Mis-Adventures of Cliff Booth》"
               },
               {
                 "t": "p",
-                "x": "Wright表示，在AI与媒体交叉领域创业的女性普遍遭受骚扰、人肉搜索和死亡威胁。“眼下，AI正在决定数字人长什么样、听起来如何、举止怎样，而这些默认设定可能会固定下来。”展会花了30年才把展台女郎请下展台。“我可不想再花30年把她从代码里清除出去。”"
+                "x": "曾承认Netflix数百部作品使用过AI的Sarandos表示，“有人输入几条提示词就吐出一部电影”的情况并未发生，并指出“Cliff Booth”的演职人员多达700人。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Por qué la AI convierte\na las mujeres en pin-ups",
-          "body": "Los modelos con sesgo masculino sexualizan a la mujer, y la CEO de Liquid Studios pide que ellas tomen el control.",
-          "mini_headline": "El problema pin-up de la AI",
+          "headline": "Tres jefes de Hollywood\nchocan en su visión de la AI",
+          "body": "IndieWire compara lo que Ellison, Feige y Sarandos dijeron sobre la AI en una semana y los intereses de cada uno.",
+          "mini_headline": "Los jefes de estudio, divididos ante la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22shesaid_ai-H-2026.jpg?w=1296&h=730&crop=1",
-                "cap": "Ilustración del rostro y el cuerpo de una mujer transformados con AI"
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
+                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
               },
               {
                 "t": "p",
-                "x": "Porque los modelos se entrenan con siglos de imágenes hechas por hombres. La CEO de Liquid Studios, Jeanine Wright, afirma que las mujeres deben tomar el control de la tecnología mientras todavía se está construyendo."
+                "x": "Esta semana, el CEO de Skydance, David Ellison, y el co-CEO de Netflix, Ted Sarandos, ambos en la UBS Conference, y el jefe de Marvel Studios, Kevin Feige, en declaraciones a un medio coreano, hablaron de la AI, cada uno con un discurso distinto y su propia agenda."
               },
               {
                 "t": "p",
-                "x": "Un proveedor le presentó su producto con un avatar de AI como copiloto de la demostración: rubia, voluptuosa, con una camiseta blanca ajustada. “Bienvenidos a la azafata de stand, edición 2026, impulsada por AI.”"
+                "x": "Feige dijo a YTN que “todavía no hemos usado AI en las películas de Marvel… No nos interesa un guion, una historia o una actuación AI-generated”."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
+                "cap": "‘Avengers: Doomsday’"
               },
               {
                 "t": "p",
-                "x": "Diseñas un personaje con cuidado, generas las cien escenas siguientes y empieza a desviarse: la cintura se estrecha, los labios se engrosan, el pecho crece. “No es una conspiración. Son matemáticas.” Estos sistemas se entrenan con imágenes que reflejan quién sostenía la cámara y la pluma, y los construye una industria que sigue siendo abrumadoramente masculina. “Los valores por defecto masculinos se convierten, sin hacer ruido, en los de todos.”"
+                "x": "Ellison calificó la AI como “uno de los mayores impulsos a la creatividad de la historia moderna” y describió un “teatro de caja gris” en el que todo lo que rodea a los actores “podría ser pintado por el modelo”, una forma, según IndieWire, de transmitir disciplina de costos a Wall Street."
+              },
+              {
+                "t": "img",
+                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
+                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
               },
               {
                 "t": "p",
-                "x": "Wright afirma que las mujeres que emprenden en la intersección entre la AI y los medios sufren acoso generalizado, doxing y amenazas de muerte. “Ahora mismo, la AI está decidiendo cómo es, cómo suena y cómo actúa un humano digital, y esos valores por defecto pueden quedarse.” Las ferias comerciales tardaron 30 años en sacar a la azafata de stand de la sala. “Prefiero no pasar 30 más sacándola del código.”"
+                "x": "Sarandos, que ha admitido que varios cientos de títulos de Netflix usaron AI, dijo que no está ocurriendo eso de que “alguien va a teclear unos prompts y escupir una película”, y señaló que “Cliff Booth” tuvo un elenco y un equipo de 700 personas."
               }
             ]
           }

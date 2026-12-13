@@ -15941,6 +15941,161 @@
           "cap": "从Blender预演到成片镜头。"
         }
       ]
+    },
+    "design/sitepeel-designmd-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+        },
+        {
+          "t": "p",
+          "x": "DESIGN.md是一种Markdown文件，采用Google随Stitch发布的格式来描述设计系统，让AI编程智能体依照规范而非感觉（vibe）进行构建。2026年12月13日在Product Hunt上亮相的Sitepeel，通过测量真实网站来生成这一文件。"
+        },
+        {
+          "t": "p",
+          "x": "在sitepeel.dev的免费生成器中粘贴链接，它就会测量实际渲染出的内容：计算后的颜色、字号层级、间距、圆角半径、阴影和悬停状态。你会得到一份可视化风格指南，以及一份能通过官方linter检查的DESIGN.md。其资料库收录了409个现成的品牌文件。"
+        },
+        {
+          "t": "p",
+          "x": "免费的Chrome扩展可在任何页面（包括需要登录的页面）把15个工具集中到一个停靠栏中。此外还有免费的MCP服务器，让你的编程智能体能自行获取公开网站的DESIGN.md、克隆提示词、字体、颜色和技术栈。"
+        },
+        {
+          "t": "p",
+          "x": "Sitepeel表示，生成的DESIGN.md是对公开页面的独立测量结果，并非该网站的官方设计系统。它适合用于学习和原型制作，而不应用来发布他人品牌的仿制品。"
+        }
+      ]
+    },
+    "design/mixfont-slop-sans": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Mixfont手绘了AI生成海报中常见的那种字母，制作出字体“Slop Sans”。Mixfont用一句玩笑介绍它：“AI最喜欢的字体，现在人类也能用了。”为了保留每个字母略显错位的比例和粗糙的观感，设计者逐字亲自设计并检查。"
+        },
+        {
+          "t": "p",
+          "x": "这款字体的个性也体现在样张文字里。常规字重放的是“这取决于你的目标”这句回答，粗体放的是“我是一个大型语言模型”这句自我介绍，斜体样张则以“要不要我再举一个例子？”这个问题收尾。字形取自图像生成AI，用这些字形排出的句子则借用了聊天机器人的口吻。"
+        },
+        {
+          "t": "p",
+          "x": "Slop Sans把印在海报上的字母变成了可编辑的文本。设计师输入任意文字后，可以在200到700之间调节字重，也能改变倾斜程度。字体共收录322个字符，包括英文大小写字母、数字和带重音符号的拉丁字母等，但不支持韩文。"
+        },
+        {
+          "t": "p",
+          "x": "在官方页面上，可以改变同一句子的字号和字距，或从字符表中挑出单个字形放大查看。Mixfont以SIL Open Font License免费发布Slop Sans。"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+        }
+      ]
+    },
+    "design/sans-ai-rmit-typeface": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "“Sans AI”是一款基于字体排印的安全工具，它把可见的字形与背后的代码分离，以阻止AI未经授权收集数据。该工具由澳大利亚RMIT大学媒体与传播学院和芬兰赫尔辛基的字体设计工作室“Public Letters”联合推出，合作方还有澳大利亚作家协会（AWG）和TBWA墨尔本。"
+        },
+        {
+          "t": "video",
+          "yt": "Zg4Y4iAKcc4"
+        },
+        {
+          "t": "p",
+          "x": "Sans AI由Eino Korkala和Daniel Coull设计，让屏幕上显示的字形与Unicode编码错位对应。用户通过Chrome扩展或专用转换器进行保护处理后，每个字符都会被分配一个随机编码，并生成仅供该文档使用的复制网页字体。人能正常阅读这些文字，但按编码值抓取句子的AI机器人只能抓到一堆乱码。"
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
+          "cap": "示意图：使用Sans AI的文字被AI爬虫机器人抓取后成为无法解读的乱码。来源 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "在造型上，它复刻了1960年代IBM“Selectric”打字机所用的等宽字体，规格与Courier一致。字体包含4种样式和395个字符，其中有澳大利亚原住民语言的特殊字符；所有转换都只在用户电脑本地进行，不经过外部服务器。"
+        },
+        {
+          "t": "img",
+          "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
+          "cap": "选中要保护的文字，单击鼠标右键打乱并隐藏字符编码的步骤。来源 RMIT University"
+        },
+        {
+          "t": "p",
+          "x": "它无法阻止截屏，与屏幕阅读器等无障碍功能存在冲突也是待解决的问题。RMIT正在改进与屏幕阅读器的兼容性，在此之前建议校内面向学生的学习资料不要使用这款字体。"
+        }
+      ]
+    },
+    "design/cintoo-ai-studio-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo推出了AI Studio和Model Context Protocol（MCP）连接器，帮助工业团队把工程图纸与设施的3D扫描关联起来。"
+        },
+        {
+          "t": "p",
+          "x": "借助该连接器，用户可以把现有的AI助手接入实景采集数据和BIM/CAD数据，用自然语言查询查找资产，并让质量控制和资产管理工作流自动化。"
+        },
+        {
+          "t": "p",
+          "x": "AI Studio让团队能在Cintoo内构建和托管定制应用，并按现有权限与同事和承包商共享。"
+        },
+        {
+          "t": "p",
+          "x": "该公司首批情境化应用面向油气设施设计，能读取管道及仪表流程图，在3D扫描中识别设备，并把图纸标签与实物资产关联。"
+        },
+        {
+          "t": "p",
+          "x": "工程师可以在图纸上选中一个阀门，查看它在扫描设施中的位置以及相关文档。团队可以在每个阶段审核并修正结果。"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo CEO Dominique Pouliquen表示：“我们的客户已经有了自己在用、也信任的AI助手，但这些助手缺乏对其现场的准确认识。”"
+        },
+        {
+          "t": "p",
+          "x": "Cintoo称，在AI Studio中构建的应用每次使用时无需消耗大语言模型token即可运行，项目数据也始终留在其平台内。"
+        },
+        {
+          "t": "p",
+          "x": "该公司已在欧洲和美国（US）组建AI Solutions Team，支持客户开展首批项目。据Cintoo介绍，已有多家油气公司参与了早期试用。"
+        }
+      ]
+    },
+    "design/google-synthid-c2pa-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602,15.469156959248,86.228123474121,73.518077575083&w=1200",
+          "cap": "图片：Google"
+        },
+        {
+          "t": "p",
+          "x": "Google SynthID Detector现在也能识别C2PA内容凭证，从而标记更多AI-generated（AI生成）或AI-edited（AI编辑）的媒体，并提供其制作过程的背景信息。"
+        },
+        {
+          "t": "p",
+          "x": "SynthID是一种Google-developed（由Google开发）的水印技术，可表明上传内容是否由AI生成或编辑，但目前只有少数公司支持，包括OpenAI、Nvidia、Kakao和Apple。C2PA内容凭证则获得更多工具支持，包括Adobe Photoshop以及Canon、Nikon和Sony等公司的相机。它们可提供文件由谁制作、创建和编辑所用的具体应用或工具、图像中使用的素材，以及文件修改的时间线等细节。"
+        },
+        {
+          "t": "p",
+          "x": "Google还在博客文章中表示，AI视频与虚拟形象平台HeyGen将开始使用SynthID。此外，Google Cloud将从周四起面向图像全面推出Verify AI API。Verify AI会检查图像像素中的生成式AI特征，并检查C2PA元数据，包括“加密数字签名、认证签名实体、模型名称和记录的编辑历史”。"
+        }
+      ]
     }
   }
 }

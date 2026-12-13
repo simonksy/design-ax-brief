@@ -1,96 +1,79 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "games",
   "items": [
     {
-      "title": "OpenAI's GPT-6.3 Astra helps build Cyberpunk 2077-like game demo in 12 hours using Unreal Engine 5",
-      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
-      "source": "Wccftech",
-      "published_iso": "2026-12-12T16:27:52+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg",
-      "excerpt": "Creator Shikhar built a dense neon-city UE5 demo in about 12 hours with GPT-6.3 Astra, Blender and fal; characters were generated with Tripo AI. The clip drew 1.3M views on X within hours.",
+      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-13T14:25:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg",
+      "excerpt": "A Ukrainian developer built Kyiv 2027, a 1:1 city air-defense strategy game, in under 25 days with Claude Code; he says the 200,000 lines of code would have taken eight years by hand. Launch is planned for end of 2027.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Freshest item in the pool: a concrete, reproducible solo UE5 pipeline (Astra + Blender + fal + Tripo) showing what a single creator can ship in 12 hours with the new model; orchestrator ruled it distinct from the develop Astra launch card."
+      "rationale": "Concrete solo-dev case: 200k lines in 25 days with a coding agent on a full-scale city sim — a fresh, specific data point on AI-accelerated game production."
     },
     {
-      "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
-      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
-      "source": "Unreal Engine",
-      "published_iso": "2026-12-09T00:00:00+00:00",
-      "og_image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgng8sb60cf07mtnmfgubux",
-      "excerpt": "Epic: seven days from branch cut to launch, a small team of engineers each running a fleet of Claude Code agents brought UE 5.9 to the browser on desktop and iPhone; what worked and what they'd change.",
-      "tool": "Games",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "rationale": "Primary-source engineering post from Epic on running Claude Code agent fleets to port a major engine to the web in seven days; a distinct story from the 12-11 UE 5.9 release card (how it was built, not what shipped)."
-    },
-    {
-      "title": "『VRChat』がアバターマーケットプレイスでの“生成AIアバター”の取り扱いを停止",
-      "url": "https://news.denfaminicogamer.jp/news/261212a",
-      "source": "Denfaminicogamer",
-      "published_iso": "2026-12-11T21:58:45+00:00",
-      "og_image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg",
-      "excerpt": "VRChat formally stopped allowing generative-AI avatars on its Avatar Marketplace to protect human artists, and is shipping AI-use labels/disclosure for worlds; it will explore detecting AI avatars at review. Reverses its Oct 29 no-label stance (95% of 21,595 survey respondents wanted labels).",
-      "tool": "Games",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "rationale": "Concrete platform policy decision (marketplace ban on gen-AI avatars plus AI-use labels for worlds) that directly changes what 3D/avatar creators can sell; never covered before."
-    },
-    {
-      "title": "French voice actors told to refuse EA's AI clause on next Star Wars game",
-      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
-      "source": "Voice Over Herald",
-      "published_iso": "2026-12-09T17:19:06+00:00",
-      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg",
-      "excerpt": "France's SFA union and Les Voix urged voice actors to refuse EA's AI clause on its upcoming Star Wars game, saying it leaves AI training wide open.",
-      "tool": "Games",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "rationale": "Formal union action against a specific AI-training contract clause at a major publisher; a new labor event, distinct from the Activision QA contract and Game Awards speech cards."
-    },
-    {
-      "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
-      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
-      "source": "TechNode",
-      "published_iso": "2026-12-10T07:09:28+00:00",
-      "og_image": null,
-      "excerpt": "Tencent released Hy3D PolyGen 3.0, an AI model that generates low-poly game-ready 3D assets from images or retopologizes high-res meshes.",
+      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-13T11:05:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+      "excerpt": "Tracebit researchers planted playable games (Tetris, Pong, Frogger, NetHack) as decoys; AI hacking agents got distracted, delaying attacks by over 45 minutes and cutting success rates by 21%.",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New model release aimed squarely at artists' asset pipeline (image-to-low-poly and automatic retopology); actionable for 3D artists and distinct from the Kubee platform card and Tripo coverage."
+      "rationale": "New research where classic video games are the mechanism: AI agents compulsively play planted games, with concrete numbers (45+ min delay, 21% lower success)."
+    },
+    {
+      "title": "『ポケモン』の対戦AIを“予測上手”に改良したら、「逆に勝率が落ちた」研究事例",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
+      "source": "AUTOMATON",
+      "published_iso": "2026-12-12T08:37:11+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+      "excerpt": "Research on Pokemon battle AI: plugging a machine-learning model that scores well on standalone prediction tests into the battle agent did not raise win rates and in some cases made it much weaker.",
+      "tool": "Games",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "rationale": "Counter-intuitive game-AI research finding (better prediction, lower win rate) useful for anyone building opponent AI."
+    },
+    {
+      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+      "source": "Wccftech",
+      "published_iso": "2026-12-12T11:49:42+00:00",
+      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
+      "excerpt": "Elliot Arledge's cs2.c recreates Counter-Strike 2 in C/CUDA, rendering 945,000 FPS across 4,096 parallel 64x64 environments on one RTX PRO 6000 via OptiX - built as a massively parallel environment for training game-playing AI agents.",
+      "tool": "Games",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "New open project: a massively parallel CS2 re-implementation purpose-built as an AI agent training environment, with a striking concrete number."
     }
   ],
   "dedup": {
     "checks": {
-      "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/": {
+      "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually": {
+        "verdict": "new",
+        "nearest": "http://www.gamespark.jp/article/2026/11/23/175187.html",
+        "new_action": ""
+      },
+      "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm": {
+      "https://automaton-media.com/articles/newsjp/20261211-484499/": {
         "verdict": "new",
-        "nearest": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+        "nearest": "https://automaton-media.com/articles/newsjp/20261126-481134/",
         "new_action": ""
       },
-      "https://news.denfaminicogamer.jp/news/261212a": {
+      "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/": {
         "verdict": "new",
-        "nearest": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
-        "new_action": ""
-      },
-      "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/": {
-        "verdict": "new",
-        "nearest": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-        "new_action": ""
-      },
-      "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/": {
-        "verdict": "new",
-        "nearest": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/repeats: #6 Tripo H3.5 (carded 11-18, per brief); #2 CDPR 'created by people' (restatement of the CFO's 12-09 statement, already dropped as repeat in the 12-11 and 12-12 runs; near the 12-11 PlayStation efficiency card); #7 Paradox company-wide AI explanation (commentary follow-up on the 12-05 CK3 card, no new decision). Not picked (lower score): #13 Syte-80M CS2 bot and #3 Pokemon battle AI (AI-plays-games research, heavily covered recently: Slay the Spire, Cyberpunk, GTA6 agents); #4 xQc Claude Roblox (streamer anecdote; related to 12-09 Roblox card); #5 Unity 3D data-prep and #14 Unity 2D-vs-3D (vendor how-to); #8 KRAFTON NeurIPS oral (corporate PR); #15 NC AI and #16 Com2uS contests (weak). Outlets: 5 distinct (Wccftech, Unreal Engine, Denfaminicogamer, Voice Over Herald, TechNode). Cross-section: published_urls.json not grepped (Read/Write-only tools). Orchestrator should confirm 'PolyGen', 'VRChat', 'agent swarm' UE web build, and 'EA Star Wars voice/SFA' are absent from other sections (develop is the plausible overlap for the UE agent-swarm post; design for PolyGen). #5 PolyGen has og_image null, so ax-media must source an image."
+    "note": "Re-judge after fetch pass: DROPPED Voice Over Herald voice-clone rental (no games angle - clones used for AI apps/IVR) and Unity Blog 3D data prep (industrial CAD/HMI marketing, not game dev). Replaced slot 2 with Tom's Hardware Tracebit decoy-games story (no match in 30-day games digest; same story also ran at The Verge 12-12 - orchestrator should confirm it is not published in another section). Unity slot left empty, shipping 4: 4Gamer Access Accepted #882 is a column/analysis on the AI-clone/demo theme already carded 11-14, 11-24, 11-25, 12-08, 12-10 with no new concrete event, so it fails the follow-up test; Dexerto xQc Roblox Claude stream is a low-value influencer demo (related to 12-09 Roblox card). Earlier drop stands: Dexerto Ninja/Epic Fortnite reaction (follow-up of 12-07/12-08 cards, no new action). Outlets: Tom's Hardware x2, AUTOMATON, Wccftech - 3 outlets, no repeated URL."
   }
 }

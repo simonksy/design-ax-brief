@@ -16290,6 +16290,140 @@
           "x": "Roborock y Dreame han mostrado brazos acoplados a robots aspiradores, pero Nariyawala dice que Droid no es un robot aspirador y no sustituye a Matic. Su forma se acerca más a la de un humanoide, y su altura parece permitirle alcanzar mesas de centro e incluso encimeras. Está previsto que Droid debute en el CES el próximo mes."
         }
       ]
+    },
+    "gadgets/lg-2027-agentic-tvs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+          "cap": "LG G5 OLED TV"
+        },
+        {
+          "t": "p",
+          "x": "LG vuelve a apostar fuerte por la AI en TV, aunque algunos propietarios quizá no quieran más de ella. LG afirma que la AI agéntica es el tema principal de sus TVs de 2027, que mostrará en The Preview, en Las Vegas, del 4 al 8 de enero. Según LG, la AI puede anticipar tu próxima necesidad y ofrecer ayuda sin que se la pidas. Aún no ha dado a conocer ningún modelo, especificación ni precio, ni ha dicho si se podrá desactivar la AI."
+        },
+        {
+          "t": "p",
+          "x": "Los TVs de 2026 de LG ya acumulan varias herramientas de AI, y su comunicado de CES 2026 indica que integran tanto Microsoft Copilot como Google Gemini."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "LG Preview 2027"
+        },
+        {
+          "t": "p",
+          "x": "El episodio de Copilot es la señal de alarma evidente: en diciembre de 2025, una actualización de webOS añadió un acceso directo a Copilot que los propietarios no podían eliminar. Una encuesta de Circana de enero halló que el 35% de los adultos de U.S. que conocen la AI en los dispositivos no tienen interés en ella."
+        },
+        {
+          "t": "p",
+          "x": "LG asegura que su sistema de seguridad por capas LG Shield mantiene toda la experiencia segura y fiable, pero no explica dónde procesa la AI tus datos. Texas también demandó a LG por la recopilación de datos de visualización, y la filial de LG en U.S. llegó a un acuerdo en mayo; el pacto exige mostrar, durante la configuración de los modelos de 2027 y posteriores, una ventana emergente sobre su acuerdo de datos de visualización."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora, LG no ha dicho qué TVs de 2027 tendrán AI agéntica, cuánto costarán ni si se podrá desactivar la AI."
+        }
+      ]
+    },
+    "gadgets/nova-lake-npu-hp-elitebook": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+          "cap": "El HP EliteBook X G3i es uno de los primeros portátiles con Intel Nova Lake."
+        },
+        {
+          "t": "p",
+          "x": "CPU, GPU...and NPU. Casi todas las CPUs modernas incluyen la Neural Processing Unit, una parte especial de su SoC pensada para acelerar de forma eficiente las aplicaciones de AI. Intel introdujo por primera vez una NPU en sus procesadores con la serie Intel Meteor Lake, también conocida como Core Ultra Series 1, en 2023."
+        },
+        {
+          "t": "p",
+          "x": "Aunque esa primera NPU era bastante débil, también nos presentó una nueva especificación de rendimiento: los NPU TOPS (Tera Operations Per Second). Con 11 TOPS en la NPU, Intel Meteor Lake no destacaba en este apartado. Aun así, fue suficiente para que Intel proclamara la llegada del AI PC."
+        },
+        {
+          "t": "p",
+          "x": "Unos años después, Intel ha mejorado la NPU dos veces, lo que coincidió además con el lanzamiento de la malograda marca Copilot+ de Microsoft, que fijó un requisito estricto de 40 TOPS. Primero con las CPUs Intel Lunar Lake y Panther Lake, que incluían NPUs de hasta 48 TOPS y 50 TOPS respectivamente, y pronto con los nuevos procesadores Intel Nova Lake, la Core Ultra Series 4 de Intel. Hasta ahora no conocíamos la velocidad exacta en TOPS de la nueva NPU."
+        },
+        {
+          "t": "p",
+          "x": "Con el anuncio del HP EliteBook X G3i 14, el primer portátil con Intel Nova Lake anunciado, HP también reveló los TOPS de la nueva NPU en su ficha técnica. Según la información oficial, la NPU de Nova Lake ofrecerá hasta 70 TOPS, un aumento del 40 por ciento respecto a Panther Lake. Y, por supuesto, frente a los modestos comienzos de Meteor Lake, esto sitúa el rendimiento de la NPU en otro nivel."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+          "cap": "Especificaciones del HP EliteBook X G3i 14 con los TOPS de la NPU Intel Nova Lake"
+        }
+      ]
+    },
+    "gadgets/gemini-lab-bestbuy-stores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Best Buy anunció ayer que añadirá nuevos “espacios dedicados en tienda” para hardware con Google Gemini. Esta “alianza” con Google amplía los espacios ya existentes para Google Nest y Chromebooks, y estos últimos funcionan ahora como mostradores de Googlebook."
+        },
+        {
+          "t": "p",
+          "x": "El Gemini Lab pretende ofrecer a los compradores “otra forma de explorar cómo Gemini puede ayudarles a planificar, crear, jugar y completar tareas en los dispositivos que usan a diario”. En cuanto al diseño, se aprecia la misma estética de madera de las Google Stores."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Las demostraciones incluyen planificar un viaje o un evento entre un teléfono Pixel y un Googlebook, usar Gemini en un Googlebook para convertir ideas en juegos, transformar fotos con instrucciones en lenguaje natural y Nano Banana, y experiencias de Google Health creadas con Gemini."
+        },
+        {
+          "t": "p",
+          "x": "Entre los dispositivos destacados figuran el “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV y Googlebooks de HP, Dell y Lenovo”."
+        },
+        {
+          "t": "p",
+          "x": "Los primeros Gemini Labs “están abiertos en algunas tiendas de Best Buy, como las de Los Ángeles, Chicago y Miami, y habrá más ubicaciones antes de fin de año”."
+        }
+      ]
+    },
+    "gadgets/hdcp-firmware-keys-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+          "cap": "Imagen: Samsung"
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.x, la protección anticopia de las conexiones HDMI, ha sido vulnerada con claves privadas extraídas del firmware de monitores de Samsung, LG y Asus, según detalla Xusheng Li en el blog de Binary Ninja. Su agente de AI revisó 814 imágenes de firmware de 303 modelos de monitor y halló 12 claves privadas que, junto con una placa de desarrollo que se hace pasar por monitor, permiten descifrar vídeo protegido."
+        },
+        {
+          "t": "p",
+          "x": "Li, de Vector 35, no pretendía romper HDCP: su primera prueba con ChatGPT buscaba comprobar si los monitores informan de lo que aparece en pantalla, como hacen las smart TVs. Las pruebas de handshake confirmaron que el Pixio PX278 Wave y el Samsung U32J590 usan claves expuestas; Pixio trabaja en una solución."
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.x también requiere LC128, un secreto 16-byte común a todos los dispositivos. Para ayudar a obtenerlo, el agente hizo root a un OnePlus 7 Pro usado en unas 5.5 horas."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+          "cap": "Imagen: Tom's Hardware"
+        },
+        {
+          "t": "p",
+          "x": "Después, Li hizo que su agente implementara HDCP desde cero en una placa FPGA AMD/Xilinx ZCU104, algo que llevó más de 24 horas. Las 12 claves superaron la verificación; Li afirma que también capturó Netflix en 4K en Safari."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+        },
+        {
+          "t": "p",
+          "x": "No se ha revocado ninguna clave y DCP declinó responder a Li. Bloquear estas 12 podría impedir a los propietarios legítimos de estos monitores la reproducción legal en 4K y de otros contenidos protegidos."
+        }
+      ]
     }
   }
 }

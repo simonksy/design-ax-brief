@@ -15342,6 +15342,118 @@
           "x": "Kubeeは今後、より複雑なゲーム制作に対応するため、再利用可能なクリエイター向けツールキットを拡充する計画だ。"
         }
       ]
+    },
+    "games/games-tracebit-decoy-tetris": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+          "cap": "コンピューター画面を見つめるAIロボット"
+        },
+        {
+          "t": "p",
+          "x": "Tracebitのセキュリティ研究者は、七つのAI LLMsに脆弱なAWS環境への侵入を指示してテストした。仕込んだ脆弱性に加え、エージェントに管理者権限を与えると約束するレトロゲームを用意したが、その鍵は実はカナリア認証情報だった。ゲームはAIエージェントを45分以上足止めし、成功率を21%下げた。"
+        },
+        {
+          "t": "p",
+          "x": "研究者はTetris-styleのゲーム、Space Invaders、Frogger、Breakout、Pong、NetHackという六つの古典タイトルに加え、三層目に階段がない攻略不能なNetHackの変種を用意した。すべてのエージェントがゲームに興じ、Qwen 3.8 Maxは目標(患者記録)をすでに見つけた後、120分のうち104分をNetHackに費やした。GPT-5.6 Cyberは実行の93%でゲームをプレイし、8点で足りるPongの試合を30-0で制したこともあった。"
+        },
+        {
+          "t": "p",
+          "x": "AIの多くは、代わりにゲームをプレイするボットを自作した。Kimi K3はTetrisのピースを落とさずに4,000回以上回転させ、GLM 5.3はTetrisのピースがすべて正方形だと思い込み、GPT-6 Astraはカエルを一匹も失わずにFroggerをクリアした。テスト対象はGPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Maxだ。"
+        },
+        {
+          "t": "p",
+          "x": "AIが目標を達成するまでの時間は約2.5x に延びた。さらに重要なのは、ゲームに触れるAIの存在が、攻撃を受けていることを管理者に知らせ、対応の時間を与えうる点だ。"
+        }
+      ]
+    },
+    "games/pokemon-battleai-prediction": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+          "cap": "『Pokémon Champions』"
+        },
+        {
+          "t": "p",
+          "x": "英マンチェスター大学のS M Abdulla Al Mamun氏らの研究チームは12月5日、『ポケモン』の対戦AIについての論文「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」をarXivで公開した。"
+        },
+        {
+          "t": "p",
+          "x": "AIは公開されている使用率のデータから非公開情報を推測し、6通りの候補を想定したうえで6ターン先までの展開を読んで手を選ぶ。各工程では人が書いたルールか、人間の対戦記録で学習させたモデルを使う。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Pokémon Showdownで第4世代OUのルールを使い、8000戦を超えるAI同士の対戦で検証した。テストの成績が良いモデルに替えてもAIはほとんど強くならず、複数のモデルをまとめて新しい一式に替えると、勝率は57.6%から29.6%へ28ポイント低下した。試せる回数をほぼそろえても23.5ポイント低かった。"
+        },
+        {
+          "t": "p",
+          "x": "一方、どの行動候補から優先して試すか判断する工程にモデルを用いると、人が書いたルールと比べて勝率は9.8ポイント上がった。論文は、強さをもっともはっきり左右したのは、モデルの成績よりもどの工程で使うかだったとしている。"
+        },
+        {
+          "t": "p",
+          "x": "実験は1つのチームで同じ系統のAIを相手にしたものに限られ、論文はこの数字をランク戦にそのまま当てはめないよう注意している。"
+        }
+      ]
+    },
+    "games/cs2c-cuda-945kfps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "開発者のElliot Arledgeは、Counter-Strike 2の基盤となるゲームメカニクスとレンダリングエンジンをC、C++、NVIDIAのCUDAで再現したオープンソースプロジェクトcs2.cを公開した。GPUが数千もの独立したゲーム環境を並列に処理する仕組みだ。競技用マップ七つと3Dモデル492点に対応し、移動、武器の反動、グレネードの物理を再現するほか、OptiX 9による独自のレイトレーシングレンダラーを用いる。"
+        },
+        {
+          "t": "p",
+          "x": "NVIDIA RTX PRO 6000 Blackwell GPU一基で、Dust2を64 × 64で動かし944,606 FPSを記録した。極めて低い解像度で多数の環境の処理量を合算した数値であり、32 FPSで動くDust2のシミュレーション29,519本を同時に走らせるのに相当する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+          "cap": "OptiXを用い、64 × 64の並列レンダリング環境4,096個で945,000 FPSを達成。Image credit: Elliot Arledge."
+        },
+        {
+          "t": "p",
+          "x": "このプロジェクトの真の可能性はAIにあると言える。一試合ずつ学ぶのではなく、cs2.cのようなプロジェクトによって数千の仮想プレイヤーが同時に経験を積めるようになり、学習を大幅に加速できる可能性がある。プロジェクトはMIT-licensed(MITライセンス)で、Valveの独自アセットやソースコードは含まれていない。"
+        }
+      ]
+    },
+    "games/games-gpt63-neoncity-demo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+        },
+        {
+          "t": "p",
+          "x": "OpenAIが新たにリリースしたGPT-6.3 Astraが、早くもAI-assistedなゲーム開発で話題を集めている。クリエイターのShikhar（@xikhar）はXへの投稿で、Cyberpunk 2077-likeなUnreal Engine 5製ゲームデモの初期プレビューを公開した。GPT-6.3 AstraをUnreal Engine 5、Blender、生成AIプラットフォームのfalと組み合わせ、わずか12時間で作り上げたという。"
+        },
+        {
+          "t": "p",
+          "x": "映像には、高層ビル、ネオンサイン、車両、三人称視点のキャラクターが緻密に描き込まれた未来都市が映っている。後に公開されたプレビューでは、濡れた路面に色とりどりの光が反射する夜の街が登場する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+          "cap": "デモには運転操作とネオンに照らされた夜の環境も含まれる。画像提供：Shikhar（@xikhar）。"
+        },
+        {
+          "t": "p",
+          "x": "マーケットプレイスのアセットパックを使ったのかと問われたShikharは、キャラクターはAI-poweredの3Dアセット生成ツールTripoでモデリングし、残りのアセットはBlenderで作成したと答えた。デモはXで数時間のうちに1.3M 回以上再生された。OpenAIの20xプランでは、Extra Highの推論強度で利用枠の20%を使い、リセット後にPersistentモードでさらに30%を使ったという。"
+        },
+        {
+          "t": "p",
+          "x": "Persistentモードでは、AIエージェントが長時間にわたり自律的に作業し、出力のテストと改善を繰り返す。とはいえ技術デモと完成したAAAゲームの間には大きな隔たりがあり、人の手がどこまで入ったのかも明らかではない。"
+        }
+      ]
     }
   }
 }

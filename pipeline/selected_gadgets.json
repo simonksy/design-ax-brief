@@ -1,96 +1,79 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "gadgets",
   "items": [
     {
+      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+      "url": "https://www.etnews.com/20261213000103",
+      "source": "전자신문",
+      "published_iso": "2026-12-13T16:37:35+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
+      "excerpt": "EU 개정 제조물책임지침(PLD)을 반영한 독일 새 제조물책임법이 12월 9일 발효돼 OS·펌웨어·앱·AI 자체가 제조물로 명시됐다. 스마트TV·가전 제조사는 출시 후 SW 업데이트와 AI의 지속 학습에 따른 기능 변화까지 결함 책임을 진다.",
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-12-12T12:35:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
-      "excerpt": "Researcher Xusheng Li used an AI agent to break HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitor models, including Samsung and LG; revoking the keys could cut off owners of those displays.",
-      "rationale": "An AI agent pulled HDCP 2.x keys out of public monitor firmware, which exposes 303 Samsung and LG display models. Revoking those keys could leave owners with dead displays, so this is a concrete hardware-security consequence of AI-driven reverse engineering."
+      "rationale": "Concrete legal change in force (Dec 9): AI and firmware in smart devices now count as the product for defect liability, which changes how device makers ship AI updates; assigned to gadgets by the orchestrator."
     },
     {
+      "title": "LG’s 2027 TVs may get even more AI, whether you asked for it or not",
+      "url": "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-06T23:25:25-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "LG says agentic AI is the main theme for its 2027 TVs, to be shown at The Preview during CES 2027 (Jan 4-8). LG hasn't said which models get it, prices, or whether the AI can be switched off.",
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
-      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
-      "source": "9to5Google",
-      "published_iso": "2026-12-11T20:29:26+00:00",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&resize=1200,628",
-      "excerpt": "Rokid is launching a Kickstarter for Rokid Color, AI glasses with color displays in both lenses, Dolby Audio, a 4K camera and a bundled gesture-control smart ring. This is a crowdfunding launch.",
-      "rationale": "A new product launch: AI glasses with color displays in both lenses and a bundled gesture ring. That is a different display-and-input approach from the Meta, Samsung and Xiaomi glasses already carded."
+      "rationale": "LG names agentic AI as the theme of its 2027 TV line ahead of CES; a separate story from the 12-07 LG Cloid robot card."
     },
     {
+      "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
+      "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-10T15:20:00+01:00",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+      "excerpt": "Alongside the new EliteBook X G3i, HP disclosed the NPU performance of Intel's upcoming Nova Lake mobile platform, about 40 percent faster than the current generation.",
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
-      "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
-      "source": "GSMArena",
-      "published_iso": "2026-12-12T18:02:02+01:00",
-      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-camera-buds-rumor/-952x498w6/gsmarena_000.jpg",
-      "excerpt": "Leaked images show a Moto Buds Loop successor with a camera in each earbud, reportedly so Motorola's Qira AI assistant can see what's in front of the wearer. Leak; nothing official yet.",
-      "rationale": "Leaked images show earbuds with a camera in each bud so the Qira assistant can see what the wearer sees. That is a new form factor for camera-based AI (glasses-style vision without glasses). The story is a leak, and the copy should say so."
+      "rationale": "First disclosed figure for Nova Lake's on-device AI engine (about 40% more NPU TOPS), via HP's EliteBook X G3i; a different product from the 12-10 ElitePad card."
     },
     {
+      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
+      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
+      "source": "9to5Google",
+      "published_iso": "2026-12-10T00:35:26+00:00",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
+      "excerpt": "Best Buy is adding dedicated in-store 'Gemini Lab' spaces showcasing Gemini-powered hardware including Pixel phones, Samsung Galaxy devices and Googlebooks.",
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "title": "OpenAI's first gadget skips its big reveal this year, with no explanation offered",
-      "url": "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/",
-      "source": "Digital Trends",
-      "published_iso": "2026-12-11T18:14:22-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "OpenAI confirmed it won't show its first consumer AI device in 2026, and Sam Altman asked reporters not to write about leaks. Digital Trends rounds up what's known about the hardware.",
-      "rationale": "OpenAI has now confirmed that its first consumer device will not be shown in 2026. That changes the timeline for the most-watched AI gadget, and it is new on-record information beyond the 11-20 production-order report."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "title": "Google is giving incoming calls a more personal touch with AI-generated Calling Cards and a dash of Nano Banana",
-      "url": "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/",
-      "source": "Digital Trends",
-      "published_iso": "2026-12-12T11:51:46-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-13T012100.703.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "Google is preparing an AI makeover for Calling Cards in its Phone app, using Nano Banana to turn photos into stylized caller cards. Software feature in development.",
-      "rationale": "Nano Banana image generation is coming to the Phone app's Calling Cards, which puts generative imagery into a core phone surface. It also adds a phone-software angle to a set that is otherwise wearables and hardware."
+      "rationale": "Google is opening in-store areas at Best Buy built around Gemini hardware across Pixel, Galaxy and Googlebook; a lighter pick, but new and fourth distinct outlet."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models": {
+      "https://www.etnews.com/20261213000103": {
         "verdict": "new",
-        "nearest": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control",
+        "nearest": "",
         "new_action": ""
       },
-      "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/": {
+      "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/": {
         "verdict": "new",
-        "nearest": "https://www.bizcommunity.com/article/ray-ban-and-oakley-meta-ai-glasses-are-coming-to-south-africa-295107a",
+        "nearest": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
         "new_action": ""
       },
-      "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php": {
+      "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html": {
         "verdict": "new",
-        "nearest": "https://www.androidauthority.com/motorola-qira-supported-phones-3741178/",
+        "nearest": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
         "new_action": ""
       },
-      "https://www.digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.digitaltrends.com/phones/openai-smartphone-foxconn-assembly-report/",
-        "new_action": "OpenAI officially confirmed that it will not unveil its first consumer AI device in 2026. This is a new on-record timeline statement, beyond the 11-20 report of a Foxconn production order and the 12-01 Apple counterclaim."
-      },
-      "https://www.digitaltrends.com/phones/google-is-giving-incoming-calls-a-more-personal-touch-with-ai-generated-calling-cards-and-a-dash-of-nano-banana/": {
+      "https://9to5google.com/2026/12/09/gemini-lab-best-buy/": {
         "verdict": "new",
-        "nearest": "https://9to5google.com/2026/11/21/gemini-camera-redesign/",
+        "nearest": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
         "new_action": ""
       }
     },
-    "note": "No candidate URL appears in the 30-day history_digest, and the pool had no cluster ids. Dropped per the brief: #1 DCW Caira (opinion follow-up on the 09-03 card), #10 Gemini Live redesign (follows the 12-03 Gemini 4 Live card), and #13 CarPlay Claude apps (follows the 12-08 HomeView AI apps card; low). Dropped as a weak follow-up: #5 Xiaomi/Qualcomm Firewheel (an unconfirmed rumor on the 12-05 coprocessor card). Dropped because AI is thin or incidental: #7 Colorful laptop, #11 SamMobile Expert RAW filters, and #15 Viture XR glasses. Not picked, lower value: #8 CNET year-end photography feature (evergreen retrospective), #12 Tom's Guide Gemini Transcribe hands-on (a software model test that sits closer to develop/general AI), and #14 Notebookcheck AI recorder ring (recorder wearables are saturated and today's keywords cap them at 0). Diversity: 4 outlets (Tom's Hardware, 9to5Google, GSMArena, Digital Trends x2), within the cap of 2 per outlet. GSMArena is off the gadgets whitelist but has been carded in this section before (12-05). Cross-section: I relied on the orchestrator's 12-13 scan in curator_brief.md, which flagged none of these picks. published_urls.json is too large to exact-grep with the Read tool, so the orchestrator should confirm that HDCP/Xusheng Li, Rokid Color, Motorola camera earbuds, the OpenAI device delay and Google Calling Cards/Nano Banana are not in another section."
+    "note": "Pool of 6; none matched published history (all history_match bands 'related' at ~0.15-0.2, judged different stories: LG TVs vs LG Cloid robot, Nova Lake NPU vs Lenovo Wildcat Lake laptop / HP ElitePad 12-10, Gemini Lab retail vs Pixel Watch update). Not picked (weak, not duplicates): #3 Samsung 'The First Look' invitation is a teaser with no AI specifics; #6 Minix ER949 is a spec-sheet mini PC where AI is only the chip branding and local-AI pitch. Per the curator brief, shipping 4 instead of padding. etnews #2 is assigned to gadgets only (politics must not pick it). Cross-section check relies on the orchestrator's archive scan (curator has Read-only tools, no grep)."
   }
 }

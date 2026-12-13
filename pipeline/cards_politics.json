@@ -1,143 +1,167 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "politics",
   "cards": [
     {
-      "id": "nspm19-si-cyber-memo",
+      "id": "politics-copyright-office-hr1520",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "백악관, 연방 사이버\n시스템 AI 점검 지시",
-      "body": "NSPM-19는 연방 민간기관이 30일 안에 AI로 외부 노출 시스템을 찾게 했다.",
-      "mini_headline": "백악관, AI 사이버 점검 지시",
+      "headline": "셧다운 법안, 트럼프에\nUS 저작권청 넘겨",
+      "body": "AI 저작권 분쟁 와중에 금요일 통과한 임시예산으로 대통령이 저작권청장을 임명한다.",
+      "mini_headline": "트럼프, 저작권청 장악",
       "tool": "Politics",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "NSPM-19 「초지능 시대 미국 사이버보안 강화(Strengthening American Cybersecurity in the Era of Super Intelligence)」는 초지능(Super Intelligence, SI)을 \"미국이 발명한 변혁적 기술\"로 규정한다. 다만 연방정부 기관과 민간 부문이 시스템을 효율적으로 적응시키지 못하면 사이버보안 위험도 생길 수 있다고 짚었다. 각서의 토대는 2026년 6월 2일자 행정명령 14409호(Executive Order 14409)다. 이 행정명령은 CISA에 SI 기반(SI-enabled) 사이버 방어를 가속하라고 지시하고 SI 사이버보안 정보교환소를 세웠다."
+            "t": "img",
+            "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
           },
           {
             "t": "p",
-            "x": "연방 민간기관은 승인되고 적절하며 효과적인 범위에서 SI 모델과 SI 기반(SI-enabled) 도구를 써서 30일 안에 인터넷에 노출된 IT·OT 시스템 목록을 만들고 계속 갱신해야 한다. 90일 안에는 시스템마다 위험을 종합 평가해 취약점을 고치거나 불필요한 인터넷 노출을 없애야 한다. 낡았거나 지원이 끝난 시스템은 각서 발표 후 늦어도 12개월 안에 바꿔야 한다. 고영향 시스템은 60일 안에 식별하고, 취약점 분석은 180일 안에 다른 시스템까지 넓힌다."
+            "x": "정부 셧다운을 막는 초당적 법안이 금요일 늦게 통과되면서 미국 저작권청(U.S. Copyright Office)은 의회도서관을 떠나 트럼프 대통령의 통제 아래 들어가게 됐다. 대통령에게 저작권청장 임명권을 주는 공화당 주도 결의안이 임시예산안(CR)에 끼워 넣어진 결과다. 대통령이 법안에 서명하면 저작권청장 후보를 지명해 상원 인준을 받을 수 있고, 저작권청 직원은 이렇게 임명된 청장이 뽑는다."
           },
           {
             "t": "p",
-            "x": "각서는 미국 주요 SI·사이버보안 기업과의 자발적 협력 보고서도 요구했다. 핵심 기반시설용 안전한 SI 시험 환경을 알리는 홍보 캠페인, 대통령 정책지침 41호(Presidential Policy Directive 41) 검토, SI 기반(SI-enabled) 위협을 반영한 사고 대응 플레이북 갱신도 지시 목록에 올랐다. 취약점과 사고를 선의로 자발 신고하면 집행 재량을 써서 규제상 불이익을 줄이라는 내용도 들어갔다."
+            "x": "민주당과 언론사들은 이 조항이 AI 기업에 지식재산을 모델에 쓰도록 흡수할 더 넓은 권한을 트럼프 대통령이 줄 수 있게 한다고 우려해 왔다. 트럼프 대통령은 시라 펄머터(Shira Perlmutter) 저작권청장도 해임했지만, 해임을 둘러싼 소송이 한 해 넘게 이어지면서 펄머터는 지금도 자리를 지키고 있다. 법안은 저작권청장의 거취를 대통령에게 맡기는 대신 의회도서관장에 대한 대통령 권한은 없애 입법부로 넘긴다."
+          },
+          {
+            "t": "p",
+            "x": "AI 모델의 지식재산 이용을 둘러싼 싸움에도 곧바로 영향이 갈 수 있다. 뉴욕타임스(The New York Times)와 시카고트리뷴(Chicago Tribune) 등 여러 언론사가 기술 기업을 상대로 소송을 냈다. 트럼프 행정부는 이미 법정에서 기술 기업 편에 서서 AI 모델의 자료 사용을 막는 것은 “문제가 있다(problematic)”고 주장했다. 양당 의원들도 AI 저작권 법안을 내놓았는데, 마리아 캔트웰(Maria Cantwell, D-Wash.) 상원의원과 조시 홀리(Josh Hawley, R-Mo.) 상원의원의 법안이 대표적이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "White House orders AI scans\nof federal cyber systems",
-          "body": "NSPM-19 directs every federal civilian agency to use AI tools to inventory internet-facing systems within 30 days.",
-          "mini_headline": "White House orders\nAI cyber scans",
+          "headline": "Shutdown bill hands Trump\nthe US Copyright Office",
+          "body": "A stopgap bill passed Friday lets the president appoint the Register of Copyrights amid AI copyright fights.",
+          "mini_headline": "Trump gains Copyright Office",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19, \"Strengthening American Cybersecurity in the Era of Super Intelligence,\" states that Super Intelligence (SI) \"is a transformative technology invented by the United States\" that can also create cybersecurity risks when Federal Government entities and the private sector fail to efficiently adapt their systems. It builds on Executive Order 14409 of June 2, 2026, which directed CISA to accelerate SI-enabled cyber defense and established an SI cybersecurity clearinghouse."
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "Each Federal civilian agency, using SI models and SI-enabled tools as authorized, appropriate, and effective, must within 30 days create a dynamically maintained inventory of internet-facing IT and OT systems; within 90 days conduct a comprehensive risk assessment of each system and remediate vulnerabilities or remove unnecessary internet exposure; and replace outdated or end-of-life systems no later than 12 months from the memorandum. High-impact systems must be identified within 60 days, with vulnerability analysis extended to other systems within 180 days."
+                "x": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress. A Republican-backed resolution to allow the president to appoint the register of copyright was tucked into a continuing resolution (CR). Once the president signs the legislation, he will have the power to nominate the register of copyrights — who then appoints the office’s employees — for Senate approval."
               },
               {
                 "t": "p",
-                "x": "The memorandum also orders a report on voluntary collaboration with leading American SI and cybersecurity companies, an outreach campaign promoting secure SI test environments for critical infrastructure, a review of Presidential Policy Directive 41, updated incident playbooks addressing SI-enabled threats, and enforcement discretion to limit regulatory consequences for good-faith voluntary reporting of vulnerabilities and incidents."
+                "x": "The provision comes amid fears from Democrats and news organizations that Trump could grant additional authority to AI companies to ingest intellectual property for use in models. Trump also fired Shira Perlmutter, the head of the Copyright Office; her firing has been tied up in court for more than a year, and she currently remains in the job. The bill places the fate of the Copyright Office head in the hands of the president but removes his authority over the librarian of Congress and gives it to the legislative branch."
+              },
+              {
+                "t": "p",
+                "x": "The latest changes could directly impact the battle over AI models’ use of intellectual property. Multiple news organizations, including The New York Times and the Chicago Tribune, have taken tech companies to court, and the Trump administration has already defended tech firms in court, arguing it would be “problematic” to prevent AI models from using the material. Members of both parties have introduced AI copyright legislation, including bills from Sen. Maria Cantwell (D-Wash.) and Sen. Josh Hawley (R-Mo.)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "백악관, 연방 사이버\n시스템 AI 점검 지시",
-          "body": "NSPM-19는 연방 민간기관이 30일 안에 AI로 외부 노출 시스템을 찾게 했다.",
-          "mini_headline": "백악관, AI 사이버 점검 지시",
+          "headline": "셧다운 법안, 트럼프에\nUS 저작권청 넘겨",
+          "body": "AI 저작권 분쟁 와중에 금요일 통과한 임시예산으로 대통령이 저작권청장을 임명한다.",
+          "mini_headline": "트럼프, 저작권청 장악",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19 「초지능 시대 미국 사이버보안 강화(Strengthening American Cybersecurity in the Era of Super Intelligence)」는 초지능(Super Intelligence, SI)을 \"미국이 발명한 변혁적 기술\"로 규정한다. 다만 연방정부 기관과 민간 부문이 시스템을 효율적으로 적응시키지 못하면 사이버보안 위험도 생길 수 있다고 짚었다. 각서의 토대는 2026년 6월 2일자 행정명령 14409호(Executive Order 14409)다. 이 행정명령은 CISA에 SI 기반(SI-enabled) 사이버 방어를 가속하라고 지시하고 SI 사이버보안 정보교환소를 세웠다."
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "연방 민간기관은 승인되고 적절하며 효과적인 범위에서 SI 모델과 SI 기반(SI-enabled) 도구를 써서 30일 안에 인터넷에 노출된 IT·OT 시스템 목록을 만들고 계속 갱신해야 한다. 90일 안에는 시스템마다 위험을 종합 평가해 취약점을 고치거나 불필요한 인터넷 노출을 없애야 한다. 낡았거나 지원이 끝난 시스템은 각서 발표 후 늦어도 12개월 안에 바꿔야 한다. 고영향 시스템은 60일 안에 식별하고, 취약점 분석은 180일 안에 다른 시스템까지 넓힌다."
+                "x": "정부 셧다운을 막는 초당적 법안이 금요일 늦게 통과되면서 미국 저작권청(U.S. Copyright Office)은 의회도서관을 떠나 트럼프 대통령의 통제 아래 들어가게 됐다. 대통령에게 저작권청장 임명권을 주는 공화당 주도 결의안이 임시예산안(CR)에 끼워 넣어진 결과다. 대통령이 법안에 서명하면 저작권청장 후보를 지명해 상원 인준을 받을 수 있고, 저작권청 직원은 이렇게 임명된 청장이 뽑는다."
               },
               {
                 "t": "p",
-                "x": "각서는 미국 주요 SI·사이버보안 기업과의 자발적 협력 보고서도 요구했다. 핵심 기반시설용 안전한 SI 시험 환경을 알리는 홍보 캠페인, 대통령 정책지침 41호(Presidential Policy Directive 41) 검토, SI 기반(SI-enabled) 위협을 반영한 사고 대응 플레이북 갱신도 지시 목록에 올랐다. 취약점과 사고를 선의로 자발 신고하면 집행 재량을 써서 규제상 불이익을 줄이라는 내용도 들어갔다."
+                "x": "민주당과 언론사들은 이 조항이 AI 기업에 지식재산을 모델에 쓰도록 흡수할 더 넓은 권한을 트럼프 대통령이 줄 수 있게 한다고 우려해 왔다. 트럼프 대통령은 시라 펄머터(Shira Perlmutter) 저작권청장도 해임했지만, 해임을 둘러싼 소송이 한 해 넘게 이어지면서 펄머터는 지금도 자리를 지키고 있다. 법안은 저작권청장의 거취를 대통령에게 맡기는 대신 의회도서관장에 대한 대통령 권한은 없애 입법부로 넘긴다."
+              },
+              {
+                "t": "p",
+                "x": "AI 모델의 지식재산 이용을 둘러싼 싸움에도 곧바로 영향이 갈 수 있다. 뉴욕타임스(The New York Times)와 시카고트리뷴(Chicago Tribune) 등 여러 언론사가 기술 기업을 상대로 소송을 냈다. 트럼프 행정부는 이미 법정에서 기술 기업 편에 서서 AI 모델의 자료 사용을 막는 것은 “문제가 있다(problematic)”고 주장했다. 양당 의원들도 AI 저작권 법안을 내놓았는데, 마리아 캔트웰(Maria Cantwell, D-Wash.) 상원의원과 조시 홀리(Josh Hawley, R-Mo.) 상원의원의 법안이 대표적이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ホワイトハウスが指示\n連邦網をAIで点検",
-          "body": "NSPM-19は全連邦民間機関に30日以内にAIで外部公開システムを棚卸しするよう求めた。",
-          "mini_headline": "ホワイトハウス、AIサイバー点検を指示",
+          "headline": "閉鎖回避法案でトランプ氏\nUS 著作権局を掌握",
+          "body": "金曜に可決したつなぎ予算で、AI著作権争いの中、大統領が著作権局長を任命できるようになる。",
+          "mini_headline": "トランプ氏、著作権局を掌握",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19「超知能時代における米国のサイバーセキュリティ強化(Strengthening American Cybersecurity in the Era of Super Intelligence)」は、超知能(Super Intelligence、SI)を「米国が発明した変革的技術」と位置づける一方、連邦政府機関や民間部門がシステムを効率的に適応させなければ、サイバーセキュリティ上のリスクも生じ得るとしている。同覚書は2026年6月2日付の大統領令14409号(Executive Order 14409)を土台とする。この大統領令はCISAにSIを活用した(SI-enabled)サイバー防御の加速を指示し、SIサイバーセキュリティ情報交換拠点を設けた。"
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "各連邦民間機関は、承認され、適切かつ有効な範囲でSIモデルとSI対応(SI-enabled)ツールを用い、30日以内にインターネットに公開されたIT・OTシステムの目録を作成し、継続的に更新しなければならない。90日以内には各システムの包括的なリスク評価を行い、脆弱性を是正するか不要なインターネット露出を取り除く。旧式またはサポート終了のシステムは、覚書から12カ月以内に置き換える必要がある。影響の大きいシステムは60日以内に特定し、脆弱性分析は180日以内にその他のシステムへ広げる。"
+                "x": "政府閉鎖を回避するための超党派法案が金曜深夜に可決され、米著作権局（U.S. Copyright Office）の管轄が行政府に移り、同局は議会図書館ではなくトランプ大統領の手に委ねられることになった。大統領が著作権局長を任命できるようにする共和党主導の決議が、継続予算決議（CR）に盛り込まれた。大統領が法案に署名すれば、著作権局長を指名して上院の承認を求める権限を持つ。著作権局長はその後、局の職員を任命する。"
               },
               {
                 "t": "p",
-                "x": "覚書はさらに、米国の主要なSI企業やサイバーセキュリティ企業との自発的な協力に関する報告、重要インフラ向けの安全なSI試験環境を広める啓発キャンペーン、大統領政策指令41号(Presidential Policy Directive 41)の見直し、SIを使った(SI-enabled)脅威に対応するインシデント対応手順書の更新を命じた。脆弱性やインシデントを善意で自主報告した場合に規制上の不利益を抑えるよう、執行裁量を行使することも求めている。"
+                "x": "この条項をめぐっては、トランプ氏がAI企業に対し、知的財産をモデルに取り込む権限をさらに与えかねないとの懸念が民主党や報道機関から出ていた。トランプ氏は著作権局トップのシラ・パールマター（Shira Perlmutter）氏も解任したが、解任は一年以上にわたり法廷で争われており、同氏は現在も職にとどまっている。法案は著作権局長の命運を大統領に委ねる一方、議会図書館長に対する大統領の権限を外し、立法府に移す。"
+              },
+              {
+                "t": "p",
+                "x": "今回の変更は、AIモデルによる知的財産の利用をめぐる争いに直接影響し得る。ニューヨーク・タイムズ（The New York Times）やシカゴ・トリビューン（Chicago Tribune）など複数の報道機関がテック企業を提訴しており、トランプ政権はすでに法廷でテック企業を擁護し、AIモデルによる素材の利用を妨げるのは「問題がある（problematic）」と主張している。両党の議員がAI著作権法案を提出しており、マリア・キャントウェル（Maria Cantwell、D-Wash.）上院議員やジョシュ・ホーリー（Josh Hawley、R-Mo.）上院議員の法案も含まれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "白宫下令用AI扫描\n联邦网络安全系统",
-          "body": "NSPM-19要求所有联邦民事机构在30天内用AI工具清点面向互联网的系统。",
-          "mini_headline": "白宫下令AI网络扫描",
+          "headline": "防停摆法案把 US 版权局\n交到特朗普手中",
+          "body": "周五通过的临时拨款法案让总统在AI版权之争中获得版权局局长任命权。",
+          "mini_headline": "特朗普掌控版权局",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19《超级智能时代加强美国网络安全》(Strengthening American Cybersecurity in the Era of Super Intelligence)指出,超级智能(Super Intelligence,SI)\"是美国发明的变革性技术\",但若联邦政府机构和私营部门未能有效调整其系统,它也可能带来网络安全风险。该备忘录以2026年6月2日的第14409号行政令(Executive Order 14409)为基础,该行政令要求CISA加快SI赋能(SI-enabled)的网络防御,并设立了SI网络安全信息交换中心。"
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "各联邦民事机构须在获授权、适当且有效的前提下使用SI模型和SI赋能(SI-enabled)工具:30天内建立并动态维护面向互联网的IT和OT系统清单;90天内对每个系统开展全面风险评估,修复漏洞或消除不必要的互联网暴露;并在备忘录发布后12个月内替换过时或已停止支持的系统。高影响系统须在60天内识别,漏洞分析则在180天内扩展至其他系统。"
+                "x": "一项旨在避免政府停摆的两党法案于周五深夜获得通过，将美国版权局（U.S. Copyright Office）的控制权移交行政部门，使该机构由特朗普总统而非国会图书馆掌管。一项允许总统任命版权局局长的共和党支持决议被塞进了持续拨款决议（CR）。总统签署该法案后，将有权提名版权局局长（再由局长任命该局员工），并交参议院批准。"
               },
               {
                 "t": "p",
-                "x": "备忘录还要求:就与美国领先SI和网络安全企业的自愿合作提交报告;开展推广活动,宣传面向关键基础设施的安全SI测试环境;审查第41号总统政策指令(Presidential Policy Directive 41);更新应对SI赋能(SI-enabled)威胁的事件处置手册;并运用执法裁量权,减轻对善意自愿报告漏洞和事件者的监管后果。"
+                "x": "民主党和新闻机构担心，特朗普可能赋予AI公司更多权限，允许其摄取知识产权用于模型，这一条款正是在此背景下出台。特朗普还解雇了版权局负责人希拉·珀尔马特（Shira Perlmutter）；她的解雇案已在法院拖了一年多，她目前仍在任。该法案把版权局负责人的去留交给总统，但取消了总统对国会图书馆馆长的权力，将其交给立法部门。"
+              },
+              {
+                "t": "p",
+                "x": "最新变化可能直接影响围绕AI模型使用知识产权的争夺。包括《纽约时报》（The New York Times）和《芝加哥论坛报》（Chicago Tribune）在内的多家新闻机构已将科技公司告上法庭，特朗普政府也已在法庭上为科技公司辩护，称阻止AI模型使用这些材料将是“有问题的”（problematic）。两党议员都提出了AI版权立法，包括参议员玛丽亚·坎特韦尔（Maria Cantwell，D-Wash.）和参议员乔希·霍利（Josh Hawley，R-Mo.）的法案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La Casa Blanca ordena escanear\ncon IA los sistemas federales",
-          "body": "El NSPM-19 ordena a cada agencia civil federal usar IA para inventariar en 30 días sus sistemas expuestos a internet.",
-          "mini_headline": "La Casa Blanca ordena escaneos cibernéticos con IA",
+          "headline": "La ley anticierre da a Trump\nla US Copyright Office",
+          "body": "Una ley puente aprobada el viernes permite al presidente nombrar al registrador de copyright en plena pugna por la AI.",
+          "mini_headline": "Trump controla la Copyright Office",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El NSPM-19, \"Fortalecer la ciberseguridad estadounidense en la era de la Superinteligencia\" (Strengthening American Cybersecurity in the Era of Super Intelligence), afirma que la Superinteligencia (Super Intelligence, SI) \"es una tecnología transformadora inventada por Estados Unidos\" que también puede generar riesgos de ciberseguridad cuando las entidades del Gobierno federal y el sector privado no adaptan sus sistemas con eficacia. Se basa en la Orden Ejecutiva 14409 (Executive Order 14409) del 2 de junio de 2026, que encargó a la CISA acelerar la ciberdefensa habilitada por SI (SI-enabled) y creó un centro de intercambio de información sobre ciberseguridad de SI."
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "Cada agencia civil federal, usando modelos de SI y herramientas habilitadas por SI (SI-enabled) en la medida en que estén autorizados y sean apropiados y eficaces, debe crear en 30 días un inventario actualizado de forma dinámica de sus sistemas de IT y OT expuestos a internet; realizar en 90 días una evaluación integral de riesgos de cada sistema y corregir vulnerabilidades o eliminar la exposición innecesaria a internet; y sustituir los sistemas obsoletos o al final de su vida útil a más tardar 12 meses después del memorando. Los sistemas de alto impacto deben identificarse en 60 días, y el análisis de vulnerabilidades se extenderá a otros sistemas en 180 días."
+                "x": "Un proyecto bipartidista para evitar el cierre del gobierno, aprobado el viernes por la noche, transfirió el control de la U.S. Copyright Office (Oficina de Derechos de Autor) al poder ejecutivo, dejando el organismo en manos del presidente Trump y no de la Biblioteca del Congreso. Una resolución respaldada por los republicanos para permitir que el presidente nombre al registrador de derechos de autor se incluyó en una resolución de continuidad (CR). Una vez que el presidente firme la ley, tendrá la facultad de nominar al registrador de derechos de autor —quien luego designa a los empleados de la oficina— para su aprobación en el Senado."
               },
               {
                 "t": "p",
-                "x": "El memorando también ordena un informe sobre la colaboración voluntaria con las principales empresas estadounidenses de SI y ciberseguridad, una campaña de divulgación que promueva entornos de prueba de SI seguros para la infraestructura crítica, una revisión de la Directiva de Política Presidencial 41 (Presidential Policy Directive 41), manuales de respuesta a incidentes actualizados frente a amenazas habilitadas por SI (SI-enabled) y el uso de la discrecionalidad en la aplicación de la ley para limitar las consecuencias regulatorias de la notificación voluntaria y de buena fe de vulnerabilidades e incidentes."
+                "x": "La disposición llega en medio de temores de demócratas y medios de comunicación de que Trump pueda otorgar más autoridad a las empresas de AI para absorber propiedad intelectual y usarla en modelos. Trump también despidió a Shira Perlmutter, jefa de la Copyright Office; su despido lleva más de un año en los tribunales y ella sigue en el cargo. La ley deja el destino de la jefatura de la Copyright Office en manos del presidente, pero le retira su autoridad sobre el bibliotecario del Congreso y la traslada al poder legislativo."
+              },
+              {
+                "t": "p",
+                "x": "Los últimos cambios podrían influir directamente en la batalla por el uso de propiedad intelectual en los modelos de AI. Varios medios, entre ellos The New York Times y el Chicago Tribune, han demandado a empresas tecnológicas, y la administración Trump ya ha defendido a esas empresas en los tribunales, argumentando que sería “problemático” impedir que los modelos de AI usen ese material. Legisladores de ambos partidos han presentado proyectos sobre copyright y AI, entre ellos los de la senadora Maria Cantwell (D-Wash.) y el senador Josh Hawley (R-Mo.)."
               }
             ]
           }
@@ -145,89 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "백악관, 연방 사이버\n시스템 AI 점검 지시",
-          "body": "NSPM-19는 연방 민간기관에 30일 내 AI로 외부 노출 시스템 파악을 명했다.",
-          "mini_headline": "백악관, AI 사이버 점검 지시",
+          "headline": "셧다운 법안, 트럼프에\nUS 저작권청 넘겨",
+          "body": "금요일 통과한 임시예산으로 대통령이 AI 저작권 분쟁 속 저작권청장을 임명한다.",
+          "mini_headline": "트럼프, 저작권청 장악",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19 「초지능 시대 미국 사이버보안 강화(Strengthening American Cybersecurity in the Era of Super Intelligence)」는 초지능(Super Intelligence, SI)을 \"미국이 발명한 변혁적 기술\"로 규정하면서, 연방정부 기관과 민간 부문이 시스템을 효율적으로 적응시키지 못하면 사이버보안 위험도 생길 수 있다고 밝힌다. 이 각서는 2026년 6월 2일자 행정명령 14409호(Executive Order 14409)를 토대로 한다. 해당 행정명령은 CISA에 SI 기반(SI-enabled) 사이버 방어를 가속하라고 지시하고 SI 사이버보안 정보교환소를 설립했다."
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "각 연방 민간기관은 승인되고 적절하며 효과적인 범위에서 SI 모델과 SI 기반(SI-enabled) 도구를 활용해 30일 안에 인터넷에 노출된 IT·OT 시스템 목록을 만들고 이를 계속 갱신해야 한다. 90일 안에는 각 시스템의 위험을 종합 평가해 취약점을 고치거나 불필요한 인터넷 노출을 없애야 하고, 낡았거나 지원이 끝난 시스템은 각서 발표 후 늦어도 12개월 안에 교체해야 한다. 고영향 시스템은 60일 안에 식별하고, 취약점 분석은 180일 안에 다른 시스템으로 넓힌다."
+                "x": "정부 셧다운을 막기 위한 초당적 법안이 금요일 늦게 통과되면서 미국 저작권청(U.S. Copyright Office)의 통제권이 행정부로 넘어갔고, 저작권청은 의회도서관이 아닌 트럼프 대통령의 손에 들어가게 됐다. 대통령이 저작권청장을 임명할 수 있게 하는 공화당 주도 결의안이 임시예산안(CR)에 끼워 넣어졌다. 대통령이 법안에 서명하면 저작권청장 후보를 지명해 상원 인준을 받을 권한을 갖게 되며, 저작권청장은 이후 저작권청 직원을 임명한다."
               },
               {
                 "t": "p",
-                "x": "각서는 또 미국 주요 SI·사이버보안 기업과의 자발적 협력에 관한 보고서, 핵심 기반시설을 위한 안전한 SI 시험 환경을 알리는 홍보 캠페인, 대통령 정책지침 41호(Presidential Policy Directive 41) 검토, SI 기반(SI-enabled) 위협을 반영한 사고 대응 플레이북 갱신을 지시했다. 취약점과 사고를 선의로 자발 신고한 경우 규제상 불이익을 줄이도록 집행 재량을 쓰라는 내용도 담겼다."
+                "x": "이 조항은 트럼프 대통령이 AI 기업에 지식재산을 모델에 쓰도록 흡수할 권한을 더 넓게 줄 수 있다는 민주당과 언론사들의 우려 속에 나왔다. 트럼프 대통령은 저작권청장 시라 펄머터(Shira Perlmutter)도 해임했는데, 해임을 둘러싼 소송이 한 해 넘게 이어지면서 그는 지금도 자리를 지키고 있다. 법안은 저작권청장의 거취를 대통령 손에 맡기는 대신, 의회도서관장에 대한 대통령의 권한은 없애고 이를 입법부에 넘긴다."
+              },
+              {
+                "t": "p",
+                "x": "이번 변화는 AI 모델의 지식재산 이용을 둘러싼 싸움에 직접 영향을 줄 수 있다. 뉴욕타임스(The New York Times)와 시카고트리뷴(Chicago Tribune) 등 여러 언론사가 기술 기업을 상대로 소송을 냈고, 트럼프 행정부는 이미 법정에서 기술 기업을 옹호하며 AI 모델의 자료 사용을 막는 것은 “문제가 있다(problematic)”고 주장했다. 양당 의원들도 AI 저작권 법안을 발의했으며, 여기에는 마리아 캔트웰(Maria Cantwell, D-Wash.) 상원의원과 조시 홀리(Josh Hawley, R-Mo.) 상원의원의 법안이 포함된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ホワイトハウスが指示\n連邦網をAIで点検",
-          "body": "NSPM-19は全連邦民間機関に30日以内にAIで外部公開システムを棚卸しするよう求めた。",
-          "mini_headline": "ホワイトハウス、AIサイバー点検を指示",
+          "headline": "閉鎖回避法案でトランプ氏\nUS 著作権局を掌握",
+          "body": "金曜に可決したつなぎ予算で、AI著作権争いの中、大統領が著作権局長を任命できるようになる。",
+          "mini_headline": "トランプ氏、著作権局を掌握",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19「超知能時代における米国のサイバーセキュリティ強化(Strengthening American Cybersecurity in the Era of Super Intelligence)」は、超知能(Super Intelligence、SI)を「米国が発明した変革的技術」と位置づける一方、連邦政府機関や民間部門がシステムを効率的に適応させなければ、サイバーセキュリティ上のリスクも生じ得るとしている。同覚書は2026年6月2日付の大統領令14409号(Executive Order 14409)を土台とする。この大統領令はCISAにSIを活用した(SI-enabled)サイバー防御の加速を指示し、SIサイバーセキュリティ情報交換拠点を設けた。"
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "各連邦民間機関は、承認され、適切かつ有効な範囲でSIモデルとSI対応(SI-enabled)ツールを用い、30日以内にインターネットに公開されたIT・OTシステムの目録を作成し、継続的に更新しなければならない。90日以内には各システムの包括的なリスク評価を行い、脆弱性を是正するか不要なインターネット露出を取り除く。旧式またはサポート終了のシステムは、覚書から12カ月以内に置き換える必要がある。影響の大きいシステムは60日以内に特定し、脆弱性分析は180日以内にその他のシステムへ広げる。"
+                "x": "政府閉鎖を回避するための超党派法案が金曜深夜に可決され、米著作権局（U.S. Copyright Office）の管轄が行政府に移り、同局は議会図書館ではなくトランプ大統領の手に委ねられることになった。大統領が著作権局長を任命できるようにする共和党主導の決議が、継続予算決議（CR）に盛り込まれた。大統領が法案に署名すれば、著作権局長を指名して上院の承認を求める権限を持つ。著作権局長はその後、局の職員を任命する。"
               },
               {
                 "t": "p",
-                "x": "覚書はさらに、米国の主要なSI企業やサイバーセキュリティ企業との自発的な協力に関する報告、重要インフラ向けの安全なSI試験環境を広める啓発キャンペーン、大統領政策指令41号(Presidential Policy Directive 41)の見直し、SIを使った(SI-enabled)脅威に対応するインシデント対応手順書の更新を命じた。脆弱性やインシデントを善意で自主報告した場合に規制上の不利益を抑えるよう、執行裁量を行使することも求めている。"
+                "x": "この条項をめぐっては、トランプ氏がAI企業に対し、知的財産をモデルに取り込む権限をさらに与えかねないとの懸念が民主党や報道機関から出ていた。トランプ氏は著作権局トップのシラ・パールマター（Shira Perlmutter）氏も解任したが、解任は一年以上にわたり法廷で争われており、同氏は現在も職にとどまっている。法案は著作権局長の命運を大統領に委ねる一方、議会図書館長に対する大統領の権限を外し、立法府に移す。"
+              },
+              {
+                "t": "p",
+                "x": "今回の変更は、AIモデルによる知的財産の利用をめぐる争いに直接影響し得る。ニューヨーク・タイムズ（The New York Times）やシカゴ・トリビューン（Chicago Tribune）など複数の報道機関がテック企業を提訴しており、トランプ政権はすでに法廷でテック企業を擁護し、AIモデルによる素材の利用を妨げるのは「問題がある（problematic）」と主張している。両党の議員がAI著作権法案を提出しており、マリア・キャントウェル（Maria Cantwell、D-Wash.）上院議員やジョシュ・ホーリー（Josh Hawley、R-Mo.）上院議員の法案も含まれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "白宫下令用AI扫描\n联邦网络安全系统",
-          "body": "NSPM-19要求所有联邦民事机构在30天内用AI工具清点面向互联网的系统。",
-          "mini_headline": "白宫下令AI网络扫描",
+          "headline": "防停摆法案把 US 版权局\n交到特朗普手中",
+          "body": "周五通过的临时拨款法案让总统在AI版权之争中获得版权局局长任命权。",
+          "mini_headline": "特朗普掌控版权局",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "NSPM-19《超级智能时代加强美国网络安全》(Strengthening American Cybersecurity in the Era of Super Intelligence)指出,超级智能(Super Intelligence,SI)\"是美国发明的变革性技术\",但若联邦政府机构和私营部门未能有效调整其系统,它也可能带来网络安全风险。该备忘录以2026年6月2日的第14409号行政令(Executive Order 14409)为基础,该行政令要求CISA加快SI赋能(SI-enabled)的网络防御,并设立了SI网络安全信息交换中心。"
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "各联邦民事机构须在获授权、适当且有效的前提下使用SI模型和SI赋能(SI-enabled)工具:30天内建立并动态维护面向互联网的IT和OT系统清单;90天内对每个系统开展全面风险评估,修复漏洞或消除不必要的互联网暴露;并在备忘录发布后12个月内替换过时或已停止支持的系统。高影响系统须在60天内识别,漏洞分析则在180天内扩展至其他系统。"
+                "x": "一项旨在避免政府停摆的两党法案于周五深夜获得通过，将美国版权局（U.S. Copyright Office）的控制权移交行政部门，使该机构由特朗普总统而非国会图书馆掌管。一项允许总统任命版权局局长的共和党支持决议被塞进了持续拨款决议（CR）。总统签署该法案后，将有权提名版权局局长（再由局长任命该局员工），并交参议院批准。"
               },
               {
                 "t": "p",
-                "x": "备忘录还要求:就与美国领先SI和网络安全企业的自愿合作提交报告;开展推广活动,宣传面向关键基础设施的安全SI测试环境;审查第41号总统政策指令(Presidential Policy Directive 41);更新应对SI赋能(SI-enabled)威胁的事件处置手册;并运用执法裁量权,减轻对善意自愿报告漏洞和事件者的监管后果。"
+                "x": "民主党和新闻机构担心，特朗普可能赋予AI公司更多权限，允许其摄取知识产权用于模型，这一条款正是在此背景下出台。特朗普还解雇了版权局负责人希拉·珀尔马特（Shira Perlmutter）；她的解雇案已在法院拖了一年多，她目前仍在任。该法案把版权局负责人的去留交给总统，但取消了总统对国会图书馆馆长的权力，将其交给立法部门。"
+              },
+              {
+                "t": "p",
+                "x": "最新变化可能直接影响围绕AI模型使用知识产权的争夺。包括《纽约时报》（The New York Times）和《芝加哥论坛报》（Chicago Tribune）在内的多家新闻机构已将科技公司告上法庭，特朗普政府也已在法庭上为科技公司辩护，称阻止AI模型使用这些材料将是“有问题的”（problematic）。两党议员都提出了AI版权立法，包括参议员玛丽亚·坎特韦尔（Maria Cantwell，D-Wash.）和参议员乔希·霍利（Josh Hawley，R-Mo.）的法案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La Casa Blanca ordena escanear\ncon IA los sistemas federales",
-          "body": "El NSPM-19 ordena a cada agencia civil federal usar IA para inventariar en 30 días sus sistemas expuestos a internet.",
-          "mini_headline": "La Casa Blanca ordena escaneos cibernéticos con IA",
+          "headline": "La ley anticierre da a Trump\nla US Copyright Office",
+          "body": "Una ley puente aprobada el viernes permite al presidente nombrar al registrador de copyright en plena pugna por la AI.",
+          "mini_headline": "Trump controla la Copyright Office",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El NSPM-19, \"Fortalecer la ciberseguridad estadounidense en la era de la Superinteligencia\" (Strengthening American Cybersecurity in the Era of Super Intelligence), afirma que la Superinteligencia (Super Intelligence, SI) \"es una tecnología transformadora inventada por Estados Unidos\" que también puede generar riesgos de ciberseguridad cuando las entidades del Gobierno federal y el sector privado no adaptan sus sistemas con eficacia. Se basa en la Orden Ejecutiva 14409 (Executive Order 14409) del 2 de junio de 2026, que encargó a la CISA acelerar la ciberdefensa habilitada por SI (SI-enabled) y creó un centro de intercambio de información sobre ciberseguridad de SI."
+                "t": "img",
+                "src": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280"
               },
               {
                 "t": "p",
-                "x": "Cada agencia civil federal, usando modelos de SI y herramientas habilitadas por SI (SI-enabled) en la medida en que estén autorizados y sean apropiados y eficaces, debe crear en 30 días un inventario actualizado de forma dinámica de sus sistemas de IT y OT expuestos a internet; realizar en 90 días una evaluación integral de riesgos de cada sistema y corregir vulnerabilidades o eliminar la exposición innecesaria a internet; y sustituir los sistemas obsoletos o al final de su vida útil a más tardar 12 meses después del memorando. Los sistemas de alto impacto deben identificarse en 60 días, y el análisis de vulnerabilidades se extenderá a otros sistemas en 180 días."
+                "x": "Un proyecto bipartidista para evitar el cierre del gobierno, aprobado el viernes por la noche, transfirió el control de la U.S. Copyright Office (Oficina de Derechos de Autor) al poder ejecutivo, dejando el organismo en manos del presidente Trump y no de la Biblioteca del Congreso. Una resolución respaldada por los republicanos para permitir que el presidente nombre al registrador de derechos de autor se incluyó en una resolución de continuidad (CR). Una vez que el presidente firme la ley, tendrá la facultad de nominar al registrador de derechos de autor —quien luego designa a los empleados de la oficina— para su aprobación en el Senado."
               },
               {
                 "t": "p",
-                "x": "El memorando también ordena un informe sobre la colaboración voluntaria con las principales empresas estadounidenses de SI y ciberseguridad, una campaña de divulgación que promueva entornos de prueba de SI seguros para la infraestructura crítica, una revisión de la Directiva de Política Presidencial 41 (Presidential Policy Directive 41), manuales de respuesta a incidentes actualizados frente a amenazas habilitadas por SI (SI-enabled) y el uso de la discrecionalidad en la aplicación de la ley para limitar las consecuencias regulatorias de la notificación voluntaria y de buena fe de vulnerabilidades e incidentes."
+                "x": "La disposición llega en medio de temores de demócratas y medios de comunicación de que Trump pueda otorgar más autoridad a las empresas de AI para absorber propiedad intelectual y usarla en modelos. Trump también despidió a Shira Perlmutter, jefa de la Copyright Office; su despido lleva más de un año en los tribunales y ella sigue en el cargo. La ley deja el destino de la jefatura de la Copyright Office en manos del presidente, pero le retira su autoridad sobre el bibliotecario del Congreso y la traslada al poder legislativo."
+              },
+              {
+                "t": "p",
+                "x": "Los últimos cambios podrían influir directamente en la batalla por el uso de propiedad intelectual en los modelos de AI. Varios medios, entre ellos The New York Times y el Chicago Tribune, han demandado a empresas tecnológicas, y la administración Trump ya ha defendido a esas empresas en los tribunales, argumentando que sería “problemático” impedir que los modelos de AI usen ese material. Legisladores de ambos partidos han presentado proyectos sobre copyright y AI, entre ellos los de la senadora Maria Cantwell (D-Wash.) y el senador Josh Hawley (R-Mo.)."
               }
             ]
           }
@@ -235,15 +275,15 @@
       }
     },
     {
-      "id": "newsom-rsi-shutoff-order",
+      "id": "meity-ai-framework-draft",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "뉴섬 행정명령, AI\n비상차단·자기개선 겨냥",
-      "body": "뉴섬이 캘리포니아 기관에 비상 차단권과 재귀적 자기개선 상한을 준비하라고 했다.",
-      "mini_headline": "뉴섬, AI 차단 준비 명령",
+      "headline": "인도 AI 규칙 초안\n‘확률적’ 면책 불가",
+      "body": "MeitY 초안은 AI 법 15대 원칙을 담고 확률적 출력을 앞세운 면책을 막는다.",
+      "mini_headline": "인도 AI 규칙 초안",
       "tool": "Politics",
-      "source": "Office of the Governor of California",
-      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "source": "ThePrint",
+      "url": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -251,149 +291,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+            "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
           },
           {
             "t": "p",
-            "x": "개빈 뉴섬(Gavin Newsom) 주지사가 캘리포니아의 AI 안전 체계를 강화하는 새 행정명령을 내렸다. 주 기관들은 새 안전 기준과 강력한 AI 모델에 대한 독립 감독, 위험한 시스템의 비상 차단 권한을 준비해야 한다. 스스로 더 강력한 버전을 개발할 수 있는 AI, 곧 재귀적 자기개선(RSI)을 제한하는 방안도 들어갔다. 입법 절차가 진행되는 사이 이번 명령은 RSI의 개발·사용 상한을 집행할 역량, 비상 모델 차단을 위한 위험 봉쇄 절차, 더 강력한 주 암호화 표준 작업에 먼저 시동을 건다."
+            "x": "ThePrint가 입수한 정부의 인공지능 규제 협의 문서 초안을 보면, IT 부처 산하 기술 기구는 AI 위협 정보를 모으고 AI 시스템과 그 로그에 실시간 접근을 요구하며 고위험 모델을 배포해도 되는지 지시할 권한까지 받을 수 있다."
           },
           {
             "t": "p",
-            "x": "기관들은 지금부터 새 법에 대비해야 한다. AI 개발사가 주에 공개해야 할 핵심 RSI 지표를 정하고, 통제를 벗어난 AI의 비상 차단 절차를 비롯한 위험 봉쇄 지침도 마련해야 한다. 낡은 암호화는 폐기하고 AI와 양자컴퓨터를 이용한 공격에 견디는 암호 방식을 도입하며, AI 전문성을 키우도록 채용 분류와 급여 체계도 손보라는 지시가 함께 내려졌다."
+            "x": "초안은 기업이 AI 출력의 “확률적 특성(probabilistic nature)”을 내세워 피해 책임을 빠져나가지 못하게 하자고 제안한다. 고위험 AI 시스템을 운영하는 기업은 책임질 고위 임원을 따로 지정해야 할 수도 있다. MeitY의 26쪽짜리 초안 ‘인도 인공지능 규제 프레임워크(Regulatory Framework for Artificial Intelligence in India)’에는 향후 AI 법의 15개 원칙과 이해관계자에게 던지는 34개 질문이 담겼다. S. 크리슈난(S. Krishnan) MeitY 사무차관은 AI와 암호학을 다루는 장을 새로 넣어 초안을 다시 손보는 중이라고 말했다."
           },
           {
             "t": "p",
-            "x": "뉴섬은 \"AI는 빠르게 움직이고 있고, 그에 따르는 위험도 마찬가지\"라고 말했다. 주지사실에 따르면 이번 명령은 그가 소집한 전문가 그룹이 지난달 내놓은 권고를 따른 것이다. 주지사실은 의회와 트럼프(Trump) 대통령에게도 주의 체계를 검토해 채택하거나 최소 기준으로 삼으라고 촉구했다."
+            "x": "의무는 단계를 나눠 매긴다. 모든 AI 주체에는 “기본 의무”, 사칭·아동 착취·사기·불법 합성 콘텐츠에는 “피해 유형별 조항”, “생명, 안전, 권리, 생계 또는 필수 서비스 접근”에 영향을 주는 시스템에는 “강화된 의무”가 붙는다. 컴패니언 챗봇은 AI라는 사실을 밝혀야 한다. 문서는 오픈웨이트(open-weight) 모델에 별도 의무를 지울지 묻는 한편, 이번 협의가 “새로운 수평적 AI 법이나 특정 규제 모델이 필요하다고 전제하지 않는다”고 밝힌다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Newsom order targets AI\nshutoff and self-improvement",
-          "body": "Newsom's order has California agencies prepare emergency shutdown powers and a cap on recursive self-improvement.",
-          "mini_headline": "Newsom orders\nAI shutoff prep",
+          "headline": "India's draft AI rules: no\n'probabilistic' defence",
+          "body": "MeitY's draft sets 15 principles for a future AI law and would rule out probabilistic outputs as a liability defence.",
+          "mini_headline": "India's draft AI rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "Governor Gavin Newsom issued a new executive order to strengthen California's AI safety framework, directing state agencies to prepare for new safety standards, independent oversight of powerful AI models, emergency shutdown authority for dangerous systems, and limits on AI that can develop more powerful versions of itself, or recursive self-improvement (RSI). With the legislative process underway, the order jump-starts work toward the ability to enforce a cap on the development and use of RSI, risk-containment protocols for emergency model shutdowns, and stronger state encryption standards."
+                "x": "A technical body housed in the IT ministry could be empowered to gather intelligence on AI threats, seek real-time access to AI systems and their logs, and issue directions on whether high-risk models can be deployed, according to the government’s draft consultation paper on regulating artificial intelligence, accessed by ThePrint."
               },
               {
                 "t": "p",
-                "x": "The order directs agencies to prepare for new laws now; define key RSI metrics that AI developers should disclose to the state; establish guidelines for risk containment protocols, including an emergency shut-off procedure for rogue AI; retire outdated encryption and adopt cryptographic methods robust to AI and quantum-computer-enabled attacks; and update hiring classifications and pay scales to strengthen AI expertise."
+                "x": "The draft also proposes that companies should not be able to cite the “probabilistic nature” of AI outputs to escape liability for harm. Firms running high-risk AI systems may have to name a senior official accountable for them. The 26-page MeitY draft, ‘Regulatory Framework for Artificial Intelligence in India’, sets out 15 principles for a future AI law and 34 questions for stakeholders. MeitY Secretary S. Krishnan said it was being reworked with a new chapter on AI and cryptography."
               },
               {
                 "t": "p",
-                "x": "\"AI is moving fast, and so are the dangers that come with it,\" Newsom said. The governor's office said the order follows recommendations released last month by a group of experts he convened, and called on Congress and President Trump to review and adopt the state's framework or use it as a floor."
+                "x": "Obligations would be graded: “baseline obligations” for all AI actors, “harm-specific provisions” for impersonation, child exploitation, fraud and unlawful synthetic content, and “enhanced obligations” for systems affecting “life, safety, rights, livelihood or access to essential services”. Companion chatbots would have to disclose they are AI. The paper asks whether open-weight models should carry separate obligations, and says the consultation “does not presume that a new horizontal AI law or a particular regulatory model is required”."
               }
             ]
           }
         },
         "ko": {
-          "headline": "뉴섬 행정명령, AI\n비상차단·자기개선 겨냥",
-          "body": "뉴섬이 캘리포니아 기관에 비상 차단권과 재귀적 자기개선 상한을 준비하라고 했다.",
-          "mini_headline": "뉴섬, AI 차단 준비 명령",
+          "headline": "인도 AI 규칙 초안\n‘확률적’ 면책 불가",
+          "body": "MeitY 초안은 AI 법 15대 원칙을 담고 확률적 출력을 앞세운 면책을 막는다.",
+          "mini_headline": "인도 AI 규칙 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "개빈 뉴섬(Gavin Newsom) 주지사가 캘리포니아의 AI 안전 체계를 강화하는 새 행정명령을 내렸다. 주 기관들은 새 안전 기준과 강력한 AI 모델에 대한 독립 감독, 위험한 시스템의 비상 차단 권한을 준비해야 한다. 스스로 더 강력한 버전을 개발할 수 있는 AI, 곧 재귀적 자기개선(RSI)을 제한하는 방안도 들어갔다. 입법 절차가 진행되는 사이 이번 명령은 RSI의 개발·사용 상한을 집행할 역량, 비상 모델 차단을 위한 위험 봉쇄 절차, 더 강력한 주 암호화 표준 작업에 먼저 시동을 건다."
+                "x": "ThePrint가 입수한 정부의 인공지능 규제 협의 문서 초안을 보면, IT 부처 산하 기술 기구는 AI 위협 정보를 모으고 AI 시스템과 그 로그에 실시간 접근을 요구하며 고위험 모델을 배포해도 되는지 지시할 권한까지 받을 수 있다."
               },
               {
                 "t": "p",
-                "x": "기관들은 지금부터 새 법에 대비해야 한다. AI 개발사가 주에 공개해야 할 핵심 RSI 지표를 정하고, 통제를 벗어난 AI의 비상 차단 절차를 비롯한 위험 봉쇄 지침도 마련해야 한다. 낡은 암호화는 폐기하고 AI와 양자컴퓨터를 이용한 공격에 견디는 암호 방식을 도입하며, AI 전문성을 키우도록 채용 분류와 급여 체계도 손보라는 지시가 함께 내려졌다."
+                "x": "초안은 기업이 AI 출력의 “확률적 특성(probabilistic nature)”을 내세워 피해 책임을 빠져나가지 못하게 하자고 제안한다. 고위험 AI 시스템을 운영하는 기업은 책임질 고위 임원을 따로 지정해야 할 수도 있다. MeitY의 26쪽짜리 초안 ‘인도 인공지능 규제 프레임워크(Regulatory Framework for Artificial Intelligence in India)’에는 향후 AI 법의 15개 원칙과 이해관계자에게 던지는 34개 질문이 담겼다. S. 크리슈난(S. Krishnan) MeitY 사무차관은 AI와 암호학을 다루는 장을 새로 넣어 초안을 다시 손보는 중이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "뉴섬은 \"AI는 빠르게 움직이고 있고, 그에 따르는 위험도 마찬가지\"라고 말했다. 주지사실에 따르면 이번 명령은 그가 소집한 전문가 그룹이 지난달 내놓은 권고를 따른 것이다. 주지사실은 의회와 트럼프(Trump) 대통령에게도 주의 체계를 검토해 채택하거나 최소 기준으로 삼으라고 촉구했다."
+                "x": "의무는 단계를 나눠 매긴다. 모든 AI 주체에는 “기본 의무”, 사칭·아동 착취·사기·불법 합성 콘텐츠에는 “피해 유형별 조항”, “생명, 안전, 권리, 생계 또는 필수 서비스 접근”에 영향을 주는 시스템에는 “강화된 의무”가 붙는다. 컴패니언 챗봇은 AI라는 사실을 밝혀야 한다. 문서는 오픈웨이트(open-weight) 모델에 별도 의무를 지울지 묻는 한편, 이번 협의가 “새로운 수평적 AI 법이나 특정 규제 모델이 필요하다고 전제하지 않는다”고 밝힌다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ニューサム知事令、AI\n緊急停止と自己改良に照準",
-          "body": "ニューサム氏の命令は、加州機関に緊急停止権限と再帰的自己改良の上限の準備を求める。",
-          "mini_headline": "ニューサム知事、AI停止の準備を指示",
+          "headline": "インドのAI規則案\n「確率的」の抗弁認めず",
+          "body": "MeitY案は将来のAI法の15原則を示し、確率的出力を責任逃れの理由として認めない。",
+          "mini_headline": "インドのAI規則案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "ギャビン・ニューサム(Gavin Newsom)知事は、カリフォルニア州のAI安全枠組みを強化する新たな行政命令を出した。州機関に対し、新たな安全基準、強力なAIモデルへの独立した監督、危険なシステムに対する緊急停止権限、そして自らより強力なバージョンを開発できるAI、すなわち再帰的自己改良(RSI)への制限に備えるよう指示した。立法手続きが進むなか、この命令はRSIの開発と利用に上限を課す執行能力、モデルの緊急停止に向けたリスク封じ込め手順、州の暗号化基準の強化に向けた作業を先行して始動させる。"
+                "x": "ThePrintが入手した人工知能規制に関する政府の協議文書案によると、IT省内に置かれる技術機関に、AIの脅威に関する情報収集、AIシステムとそのログへのリアルタイムアクセスの要求、高リスクモデルの展開可否に関する指示の発出といった権限が与えられる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "命令は各機関に対し、今から新法に備えること、AI開発者が州に開示すべき主要なRSI指標を定めること、暴走したAIの緊急停止手順を含むリスク封じ込め手順の指針を策定すること、旧式の暗号を廃止してAIや量子コンピューターを使った攻撃に耐える暗号方式を採用すること、AIの専門性を高めるため採用区分と給与体系を見直すことを指示している。"
+                "x": "案はまた、企業がAI出力の「確率的性質（probabilistic nature）」を理由に損害の責任を免れることができないようにすべきだと提案している。高リスクAIシステムを運用する企業は、責任を負う上級幹部の指名を求められる可能性がある。26ページのMeitY案『インドにおける人工知能の規制枠組み（Regulatory Framework for Artificial Intelligence in India）』は、将来のAI法に向けた15の原則と、関係者への34の質問を示している。MeitYのS・クリシュナン（S. Krishnan）次官は、AIと暗号に関する新たな章を加えて改訂中だと述べた。"
               },
               {
                 "t": "p",
-                "x": "ニューサム氏は「AIは急速に進んでおり、それに伴う危険も同じだ」と述べた。知事室によると、命令は知事が招集した専門家グループが先月公表した提言を受けたもので、連邦議会とトランプ(Trump)大統領に対し、州の枠組みを検討して採用するか、最低基準として用いるよう求めた。"
+                "x": "義務は段階的に設定される。すべてのAI事業者には「基本的義務」、なりすまし、児童搾取、詐欺、違法な合成コンテンツには「被害別の規定」、「生命、安全、権利、生計、または不可欠なサービスへのアクセス」に影響するシステムには「強化された義務」が課される。コンパニオン型チャットボットはAIであることを開示しなければならない。文書はオープンウェイト（open-weight）モデルに別個の義務を課すべきかを問い、今回の協議は「新たな横断的AI法や特定の規制モデルが必要だと前提とするものではない」としている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "纽森行政令瞄准AI\n紧急关停与自我改进",
-          "body": "纽森的命令要求加州各机构筹备紧急关停权力和递归自我改进上限。",
-          "mini_headline": "纽森下令筹备AI关停",
+          "headline": "印度AI规则草案\n排除“概率性”抗辩",
+          "body": "MeitY草案为未来AI法定下15项原则，并排除以概率性输出作为免责理由。",
+          "mini_headline": "印度AI规则草案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "州长加文·纽森(Gavin Newsom)发布新行政令,加强加州的AI安全框架,指示州机构为新的安全标准、对强大AI模型的独立监督、针对危险系统的紧急关停权,以及对能够开发出更强版本自身的AI——即递归自我改进(RSI)——的限制做好准备。在立法程序推进之际,该命令率先启动相关工作,以便具备对RSI的开发和使用实施上限的能力,制定紧急关停模型的风险遏制规程,并强化州加密标准。"
+                "x": "据ThePrint获得的政府人工智能监管咨询文件草案，设在IT部内的一个技术机构可能获权收集AI威胁情报、要求实时访问AI系统及其日志，并就高风险模型能否部署发布指令。"
               },
               {
                 "t": "p",
-                "x": "命令指示各机构:现在就为新法律做准备;界定AI开发者应向州披露的关键RSI指标;制定风险遏制规程指南,包括针对失控AI的紧急关停程序;淘汰过时加密方式,采用能抵御AI及量子计算机攻击的密码方法;并更新招聘分类和薪酬等级,以加强AI专业能力。"
+                "x": "草案还提议，企业不得以AI输出的“概率性特征”（probabilistic nature）为由逃避损害责任。运营高风险AI系统的企业可能须指定一名负责的高级管理人员。这份26页的MeitY草案《印度人工智能监管框架》（Regulatory Framework for Artificial Intelligence in India）为未来的AI法列出15项原则，并向利益相关方提出34个问题。MeitY秘书S. Krishnan表示，草案正在修订，将新增一章关于AI与密码学的内容。"
               },
               {
                 "t": "p",
-                "x": "纽森表示:\"AI发展迅速,随之而来的危险也是如此。\"州长办公室称,该命令依据的是他召集的专家小组上月发布的建议,并呼吁国会和特朗普(Trump)总统审议并采纳该州框架,或将其作为最低标准。"
+                "x": "义务将分级设定：所有AI参与者承担“基本义务”；针对冒充、儿童剥削、欺诈和非法合成内容设有“特定危害条款”；影响“生命、安全、权利、生计或获取基本服务”的系统则须履行“强化义务”。陪伴型聊天机器人须披露自己是AI。文件还询问开放权重（open-weight）模型是否应承担单独义务，并表示此次咨询“并不预设需要一部新的横向AI法或某种特定监管模式”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Orden de Newsom: apagado de IA\ny límites a la automejora",
-          "body": "La orden de Newsom prepara en California poderes de apagado de emergencia y un tope a la automejora recursiva.",
-          "mini_headline": "Newsom ordena preparar el apagado de IA",
+          "headline": "India: borrador de reglas de AI\nsin defensa 'probabilística'",
+          "body": "El borrador de MeitY fija 15 principios para una futura ley de AI y excluye las salidas probabilísticas como defensa.",
+          "mini_headline": "Borrador de reglas de AI en India",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "El gobernador Gavin Newsom emitió una nueva orden ejecutiva para reforzar el marco de seguridad de IA de California, que instruye a las agencias estatales a prepararse para nuevas normas de seguridad, la supervisión independiente de los modelos de IA potentes, la facultad de apagado de emergencia de sistemas peligrosos y límites a la IA capaz de desarrollar versiones más potentes de sí misma, o automejora recursiva (RSI). Con el proceso legislativo en curso, la orden da impulso al trabajo para poder aplicar un tope al desarrollo y uso de la RSI, protocolos de contención de riesgos para apagados de emergencia de modelos y normas estatales de cifrado más sólidas."
+                "x": "Un organismo técnico adscrito al ministerio de IT podría recibir facultades para recabar inteligencia sobre amenazas de AI, solicitar acceso en tiempo real a los sistemas de AI y sus registros, y dictar instrucciones sobre si pueden desplegarse modelos de alto riesgo, según el borrador del documento de consulta del gobierno sobre la regulación de la inteligencia artificial al que tuvo acceso ThePrint."
               },
               {
                 "t": "p",
-                "x": "La orden instruye a las agencias a prepararse ya para las nuevas leyes; definir métricas clave de RSI que los desarrolladores de IA deberían revelar al estado; establecer pautas para protocolos de contención de riesgos, incluido un procedimiento de apagado de emergencia para una IA descontrolada; retirar el cifrado obsoleto y adoptar métodos criptográficos resistentes a ataques con IA y computación cuántica; y actualizar las clasificaciones de contratación y las escalas salariales para reforzar la experiencia en IA."
+                "x": "El borrador también propone que las empresas no puedan alegar la “naturaleza probabilística” de los resultados de la AI para eludir su responsabilidad por daños. Las firmas que operen sistemas de AI de alto riesgo podrían tener que designar a un alto directivo responsable de ellos. El borrador de MeitY de 26 páginas, ‘Regulatory Framework for Artificial Intelligence in India’, establece 15 principios para una futura ley de AI y 34 preguntas para las partes interesadas. El secretario de MeitY, S. Krishnan, dijo que se está reelaborando con un nuevo capítulo sobre AI y criptografía."
               },
               {
                 "t": "p",
-                "x": "\"La IA avanza rápido, y también los peligros que conlleva\", dijo Newsom. La oficina del gobernador indicó que la orden sigue las recomendaciones publicadas el mes pasado por un grupo de expertos que él convocó, y pidió al Congreso y al presidente Trump que revisen y adopten el marco del estado o lo usen como base mínima."
+                "x": "Las obligaciones serían graduales: “obligaciones básicas” para todos los actores de AI, “disposiciones específicas por daño” para suplantación de identidad, explotación infantil, fraude y contenido sintético ilícito, y “obligaciones reforzadas” para sistemas que afecten “la vida, la seguridad, los derechos, los medios de vida o el acceso a servicios esenciales”. Los chatbots de compañía tendrían que revelar que son AI. El documento pregunta si los modelos open-weight deberían tener obligaciones separadas y afirma que la consulta “no presupone que se requiera una nueva ley horizontal de AI ni un modelo regulatorio concreto”."
               }
             ]
           }
@@ -401,105 +441,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "뉴섬 행정명령, AI\n비상차단·자기개선 겨냥",
-          "body": "뉴섬은 캘리포니아 기관에 비상 차단권과 재귀적 자기개선 상한 준비를 명했다.",
-          "mini_headline": "뉴섬, AI 차단 준비 명령",
+          "headline": "인도 AI 규칙 초안\n‘확률적’ 면책 불가",
+          "body": "MeitY 초안은 향후 AI 법 15대 원칙을 담고 확률적 출력 면책을 막는다.",
+          "mini_headline": "인도 AI 규칙 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "개빈 뉴섬(Gavin Newsom) 주지사가 캘리포니아의 AI 안전 체계를 강화하는 새 행정명령을 내렸다. 주 기관들에 새 안전 기준, 강력한 AI 모델에 대한 독립적 감독, 위험한 시스템에 대한 비상 차단 권한, 그리고 스스로 더 강력한 버전을 개발할 수 있는 AI, 즉 재귀적 자기개선(RSI)에 대한 제한을 준비하라고 지시했다. 입법 절차가 진행되는 가운데 이번 명령은 RSI의 개발·사용 상한을 집행할 역량, 비상 모델 차단을 위한 위험 봉쇄 절차, 더 강력한 주 암호화 표준을 향한 작업에 먼저 시동을 건다."
+                "x": "ThePrint가 입수한 정부의 인공지능 규제 협의 문서 초안에 따르면, IT 부처 산하 기술 기구가 AI 위협에 관한 정보를 수집하고, AI 시스템과 그 로그에 실시간 접근을 요구하며, 고위험 모델의 배포 가능 여부에 대한 지시를 내릴 권한을 받을 수 있다."
               },
               {
                 "t": "p",
-                "x": "명령은 기관들에 지금부터 새 법에 대비하고, AI 개발사가 주에 공개해야 할 핵심 RSI 지표를 정하고, 통제를 벗어난 AI를 위한 비상 차단 절차를 포함한 위험 봉쇄 절차 지침을 마련하라고 지시했다. 또 낡은 암호화를 폐기하고 AI와 양자컴퓨터를 이용한 공격에 견디는 암호 방식을 도입하며, AI 전문성을 강화하도록 채용 분류와 급여 체계를 개편하라고 했다."
+                "x": "초안은 또 기업이 AI 출력의 “확률적 특성(probabilistic nature)”을 내세워 피해 책임을 피할 수 없도록 하자고 제안한다. 고위험 AI 시스템을 운영하는 기업은 책임질 고위 임원을 지정해야 할 수도 있다. 26쪽 분량의 MeitY 초안 ‘인도 인공지능 규제 프레임워크(Regulatory Framework for Artificial Intelligence in India)’는 향후 AI 법을 위한 15개 원칙과 이해관계자에게 묻는 34개 질문을 담았다. S. 크리슈난(S. Krishnan) MeitY 사무차관은 AI와 암호학에 관한 새 장을 넣어 초안을 다시 손보고 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "뉴섬은 \"AI는 빠르게 움직이고 있고, 그에 따르는 위험도 마찬가지\"라고 말했다. 주지사실은 이번 명령이 그가 소집한 전문가 그룹이 지난달 발표한 권고에 따른 것이라고 밝혔다. 또 의회와 트럼프(Trump) 대통령에게 주의 체계를 검토해 채택하거나 최소 기준으로 삼으라고 촉구했다."
+                "x": "의무는 단계별로 나뉜다. 모든 AI 주체에는 “기본 의무”를, 사칭·아동 착취·사기·불법 합성 콘텐츠에는 “피해 유형별 조항”을, “생명, 안전, 권리, 생계 또는 필수 서비스 접근”에 영향을 주는 시스템에는 “강화된 의무”를 부과한다. 컴패니언 챗봇은 자신이 AI임을 밝혀야 한다. 문서는 오픈웨이트(open-weight) 모델에 별도 의무를 지워야 하는지 묻고, 이번 협의가 “새로운 수평적 AI 법이나 특정 규제 모델이 필요하다고 전제하지 않는다”고 밝힌다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ニューサム知事令、AI\n緊急停止と自己改良に照準",
-          "body": "ニューサム氏の命令は、加州機関に緊急停止権限と再帰的自己改良の上限の準備を求める。",
-          "mini_headline": "ニューサム知事、AI停止の準備を指示",
+          "headline": "インドのAI規則案\n「確率的」の抗弁認めず",
+          "body": "MeitY案は将来のAI法の15原則を示し、確率的出力を責任逃れの理由として認めない。",
+          "mini_headline": "インドのAI規則案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "ギャビン・ニューサム(Gavin Newsom)知事は、カリフォルニア州のAI安全枠組みを強化する新たな行政命令を出した。州機関に対し、新たな安全基準、強力なAIモデルへの独立した監督、危険なシステムに対する緊急停止権限、そして自らより強力なバージョンを開発できるAI、すなわち再帰的自己改良(RSI)への制限に備えるよう指示した。立法手続きが進むなか、この命令はRSIの開発と利用に上限を課す執行能力、モデルの緊急停止に向けたリスク封じ込め手順、州の暗号化基準の強化に向けた作業を先行して始動させる。"
+                "x": "ThePrintが入手した人工知能規制に関する政府の協議文書案によると、IT省内に置かれる技術機関に、AIの脅威に関する情報収集、AIシステムとそのログへのリアルタイムアクセスの要求、高リスクモデルの展開可否に関する指示の発出といった権限が与えられる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "命令は各機関に対し、今から新法に備えること、AI開発者が州に開示すべき主要なRSI指標を定めること、暴走したAIの緊急停止手順を含むリスク封じ込め手順の指針を策定すること、旧式の暗号を廃止してAIや量子コンピューターを使った攻撃に耐える暗号方式を採用すること、AIの専門性を高めるため採用区分と給与体系を見直すことを指示している。"
+                "x": "案はまた、企業がAI出力の「確率的性質（probabilistic nature）」を理由に損害の責任を免れることができないようにすべきだと提案している。高リスクAIシステムを運用する企業は、責任を負う上級幹部の指名を求められる可能性がある。26ページのMeitY案『インドにおける人工知能の規制枠組み（Regulatory Framework for Artificial Intelligence in India）』は、将来のAI法に向けた15の原則と、関係者への34の質問を示している。MeitYのS・クリシュナン（S. Krishnan）次官は、AIと暗号に関する新たな章を加えて改訂中だと述べた。"
               },
               {
                 "t": "p",
-                "x": "ニューサム氏は「AIは急速に進んでおり、それに伴う危険も同じだ」と述べた。知事室によると、命令は知事が招集した専門家グループが先月公表した提言を受けたもので、連邦議会とトランプ(Trump)大統領に対し、州の枠組みを検討して採用するか、最低基準として用いるよう求めた。"
+                "x": "義務は段階的に設定される。すべてのAI事業者には「基本的義務」、なりすまし、児童搾取、詐欺、違法な合成コンテンツには「被害別の規定」、「生命、安全、権利、生計、または不可欠なサービスへのアクセス」に影響するシステムには「強化された義務」が課される。コンパニオン型チャットボットはAIであることを開示しなければならない。文書はオープンウェイト（open-weight）モデルに別個の義務を課すべきかを問い、今回の協議は「新たな横断的AI法や特定の規制モデルが必要だと前提とするものではない」としている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "纽森行政令瞄准AI\n紧急关停与自我改进",
-          "body": "纽森的命令要求加州各机构筹备紧急关停权力和递归自我改进上限。",
-          "mini_headline": "纽森下令筹备AI关停",
+          "headline": "印度AI规则草案\n排除“概率性”抗辩",
+          "body": "MeitY草案为未来AI法定下15项原则，并排除以概率性输出作为免责理由。",
+          "mini_headline": "印度AI规则草案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "州长加文·纽森(Gavin Newsom)发布新行政令,加强加州的AI安全框架,指示州机构为新的安全标准、对强大AI模型的独立监督、针对危险系统的紧急关停权,以及对能够开发出更强版本自身的AI——即递归自我改进(RSI)——的限制做好准备。在立法程序推进之际,该命令率先启动相关工作,以便具备对RSI的开发和使用实施上限的能力,制定紧急关停模型的风险遏制规程,并强化州加密标准。"
+                "x": "据ThePrint获得的政府人工智能监管咨询文件草案，设在IT部内的一个技术机构可能获权收集AI威胁情报、要求实时访问AI系统及其日志，并就高风险模型能否部署发布指令。"
               },
               {
                 "t": "p",
-                "x": "命令指示各机构:现在就为新法律做准备;界定AI开发者应向州披露的关键RSI指标;制定风险遏制规程指南,包括针对失控AI的紧急关停程序;淘汰过时加密方式,采用能抵御AI及量子计算机攻击的密码方法;并更新招聘分类和薪酬等级,以加强AI专业能力。"
+                "x": "草案还提议，企业不得以AI输出的“概率性特征”（probabilistic nature）为由逃避损害责任。运营高风险AI系统的企业可能须指定一名负责的高级管理人员。这份26页的MeitY草案《印度人工智能监管框架》（Regulatory Framework for Artificial Intelligence in India）为未来的AI法列出15项原则，并向利益相关方提出34个问题。MeitY秘书S. Krishnan表示，草案正在修订，将新增一章关于AI与密码学的内容。"
               },
               {
                 "t": "p",
-                "x": "纽森表示:\"AI发展迅速,随之而来的危险也是如此。\"州长办公室称,该命令依据的是他召集的专家小组上月发布的建议,并呼吁国会和特朗普(Trump)总统审议并采纳该州框架,或将其作为最低标准。"
+                "x": "义务将分级设定：所有AI参与者承担“基本义务”；针对冒充、儿童剥削、欺诈和非法合成内容设有“特定危害条款”；影响“生命、安全、权利、生计或获取基本服务”的系统则须履行“强化义务”。陪伴型聊天机器人须披露自己是AI。文件还询问开放权重（open-weight）模型是否应承担单独义务，并表示此次咨询“并不预设需要一部新的横向AI法或某种特定监管模式”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Orden de Newsom: apagado de IA\ny límites a la automejora",
-          "body": "La orden de Newsom prepara en California poderes de apagado de emergencia y un tope a la automejora recursiva.",
-          "mini_headline": "Newsom ordena preparar el apagado de IA",
+          "headline": "India: borrador de reglas de AI\nsin defensa 'probabilística'",
+          "body": "El borrador de MeitY fija 15 principios para una futura ley de AI y excluye las salidas probabilísticas como defensa.",
+          "mini_headline": "Borrador de reglas de AI en India",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+                "src": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy.jpg"
               },
               {
                 "t": "p",
-                "x": "El gobernador Gavin Newsom emitió una nueva orden ejecutiva para reforzar el marco de seguridad de IA de California, que instruye a las agencias estatales a prepararse para nuevas normas de seguridad, la supervisión independiente de los modelos de IA potentes, la facultad de apagado de emergencia de sistemas peligrosos y límites a la IA capaz de desarrollar versiones más potentes de sí misma, o automejora recursiva (RSI). Con el proceso legislativo en curso, la orden da impulso al trabajo para poder aplicar un tope al desarrollo y uso de la RSI, protocolos de contención de riesgos para apagados de emergencia de modelos y normas estatales de cifrado más sólidas."
+                "x": "Un organismo técnico adscrito al ministerio de IT podría recibir facultades para recabar inteligencia sobre amenazas de AI, solicitar acceso en tiempo real a los sistemas de AI y sus registros, y dictar instrucciones sobre si pueden desplegarse modelos de alto riesgo, según el borrador del documento de consulta del gobierno sobre la regulación de la inteligencia artificial al que tuvo acceso ThePrint."
               },
               {
                 "t": "p",
-                "x": "La orden instruye a las agencias a prepararse ya para las nuevas leyes; definir métricas clave de RSI que los desarrolladores de IA deberían revelar al estado; establecer pautas para protocolos de contención de riesgos, incluido un procedimiento de apagado de emergencia para una IA descontrolada; retirar el cifrado obsoleto y adoptar métodos criptográficos resistentes a ataques con IA y computación cuántica; y actualizar las clasificaciones de contratación y las escalas salariales para reforzar la experiencia en IA."
+                "x": "El borrador también propone que las empresas no puedan alegar la “naturaleza probabilística” de los resultados de la AI para eludir su responsabilidad por daños. Las firmas que operen sistemas de AI de alto riesgo podrían tener que designar a un alto directivo responsable de ellos. El borrador de MeitY de 26 páginas, ‘Regulatory Framework for Artificial Intelligence in India’, establece 15 principios para una futura ley de AI y 34 preguntas para las partes interesadas. El secretario de MeitY, S. Krishnan, dijo que se está reelaborando con un nuevo capítulo sobre AI y criptografía."
               },
               {
                 "t": "p",
-                "x": "\"La IA avanza rápido, y también los peligros que conlleva\", dijo Newsom. La oficina del gobernador indicó que la orden sigue las recomendaciones publicadas el mes pasado por un grupo de expertos que él convocó, y pidió al Congreso y al presidente Trump que revisen y adopten el marco del estado o lo usen como base mínima."
+                "x": "Las obligaciones serían graduales: “obligaciones básicas” para todos los actores de AI, “disposiciones específicas por daño” para suplantación de identidad, explotación infantil, fraude y contenido sintético ilícito, y “obligaciones reforzadas” para sistemas que afecten “la vida, la seguridad, los derechos, los medios de vida o el acceso a servicios esenciales”. Los chatbots de compañía tendrían que revelar que son AI. El documento pregunta si los modelos open-weight deberían tener obligaciones separadas y afirma que la consulta “no presupone que se requiera una nueva ley horizontal de AI ni un modelo regulatorio concreto”."
               }
             ]
           }
@@ -507,637 +547,165 @@
       }
     },
     {
-      "id": "maryland-ai-attack-emergency",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "메릴랜드, AI 공격에\n첫 비상사태 선포",
-      "body": "AI 활용 추정 해킹에 실업급여 시스템이 마비되자 미국 주 첫 비상사태가 선포됐다.",
-      "mini_headline": "메릴랜드\n첫 AI 비상사태",
-      "tool": "Politics",
-      "source": "Yonhap News",
-      "url": "https://www.yna.co.kr/view/AKR20261212010100071",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-            "cap": "[메릴랜드 주정부 홈페이지 캡처]"
-          },
-          {
-            "t": "p",
-            "x": "인공지능(AI)이 사용된 것으로 보이는 미국의 실업급여 시스템 마비와 관련, 메릴랜드주가 사태 대응을 위해 50개주(州) 가운데 처음으로 11일(현지시간) 비상사태를 선포했다."
-          },
-          {
-            "t": "p",
-            "x": "메릴랜드주는 이날 보도자료에서 주의 실업보험 시스템(BEACON)에 영향을 미친 사건을 포함해 최근 잇따라 발생한 AI 기반 사이버보안 사건에 대응하기 위해 비상사태 선포를 발표했다."
-          },
-          {
-            "t": "p",
-            "x": "주정부 기관들과 협력기관들이 상황을 조사하고 추가적인 보호 조치를 시행하는 동안 실업보험 시스템은 운영이 중단되며, 비상사태 선포에 따라 메릴랜드 주방위군의 사이버보안 분야 전문 병력이 투입된다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "웨스 무어 주지사는 \"기술 발전과 AI로 인해 우리 시스템에 대한 사이버 위협이 새로운 일상이 되고 있다\"며 이러한 AI 기반 위협은 계속될 것으로 예상된다고 우려했다."
-          },
-          {
-            "t": "p",
-            "x": "메릴랜드주의 비상사태 선포는 미국 내 최소 17개 주의 실업급여 사이트에 AI를 악용한 대규모 사이버 공격이 가해진 가운데 나온 것이다. 9일 기준으로 메릴랜드를 포함한 9개 주에서 실업급여 신청 사이트가 작동하지 않고 있다."
-          },
-          {
-            "t": "p",
-            "x": "주 정부들이 운영하는 실업 지원 프로그램을 대상으로 한 이번 공격은 미국 정부 기관과 다국적 기업들을 겨냥한 AI 기반 해킹이 잇따르는 가운데 발생했다."
-          },
-          {
-            "t": "p",
-            "x": "메릴랜드주는 \"전 세계적 위협으로 인해 기술 서비스 공급업체들의 업무가 밀려 있어 주정부가 필요한 규모의 외부 기술 지원을 확보하는 능력이 제한되고 있다\"며 복구에 시간이 걸릴 것으로 예상했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "메릴랜드, AI 공격에\n첫 비상사태 선포",
-          "body": "AI 활용 추정 해킹에 실업급여 시스템이 마비되자 미국 주 첫 비상사태가 선포됐다.",
-          "mini_headline": "메릴랜드\n첫 AI 비상사태",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[메릴랜드 주정부 홈페이지 캡처]"
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)이 사용된 것으로 보이는 미국의 실업급여 시스템 마비와 관련, 메릴랜드주가 사태 대응을 위해 50개주(州) 가운데 처음으로 11일(현지시간) 비상사태를 선포했다."
-              },
-              {
-                "t": "p",
-                "x": "메릴랜드주는 이날 보도자료에서 주의 실업보험 시스템(BEACON)에 영향을 미친 사건을 포함해 최근 잇따라 발생한 AI 기반 사이버보안 사건에 대응하기 위해 비상사태 선포를 발표했다."
-              },
-              {
-                "t": "p",
-                "x": "주정부 기관들과 협력기관들이 상황을 조사하고 추가적인 보호 조치를 시행하는 동안 실업보험 시스템은 운영이 중단되며, 비상사태 선포에 따라 메릴랜드 주방위군의 사이버보안 분야 전문 병력이 투입된다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "웨스 무어 주지사는 \"기술 발전과 AI로 인해 우리 시스템에 대한 사이버 위협이 새로운 일상이 되고 있다\"며 이러한 AI 기반 위협은 계속될 것으로 예상된다고 우려했다."
-              },
-              {
-                "t": "p",
-                "x": "메릴랜드주의 비상사태 선포는 미국 내 최소 17개 주의 실업급여 사이트에 AI를 악용한 대규모 사이버 공격이 가해진 가운데 나온 것이다. 9일 기준으로 메릴랜드를 포함한 9개 주에서 실업급여 신청 사이트가 작동하지 않고 있다."
-              },
-              {
-                "t": "p",
-                "x": "주 정부들이 운영하는 실업 지원 프로그램을 대상으로 한 이번 공격은 미국 정부 기관과 다국적 기업들을 겨냥한 AI 기반 해킹이 잇따르는 가운데 발생했다."
-              },
-              {
-                "t": "p",
-                "x": "메릴랜드주는 \"전 세계적 위협으로 인해 기술 서비스 공급업체들의 업무가 밀려 있어 주정부가 필요한 규모의 외부 기술 지원을 확보하는 능력이 제한되고 있다\"며 복구에 시간이 걸릴 것으로 예상했다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Maryland declares first\nemergency over AI attacks",
-          "body": "A suspected AI-assisted hack paralyzed unemployment benefits systems, prompting the first U.S. state emergency.",
-          "mini_headline": "Maryland's first AI emergency",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[Screenshot of the Maryland state government website]"
-              },
-              {
-                "t": "p",
-                "x": "Maryland on the 11th (local time) became the first of the 50 states to declare a state of emergency in response to the paralysis of U.S. unemployment benefit systems, which appears to have involved artificial intelligence (AI)."
-              },
-              {
-                "t": "p",
-                "x": "In a press release that day, Maryland announced the emergency declaration to respond to a recent series of AI-based cybersecurity incidents, including one that affected the state's unemployment insurance system (BEACON)."
-              },
-              {
-                "t": "p",
-                "x": "The unemployment insurance system will remain offline while state agencies and partner organizations investigate the situation and put additional protective measures in place, and under the emergency declaration, cybersecurity specialists from the Maryland National Guard will be deployed, the state said."
-              },
-              {
-                "t": "p",
-                "x": "Governor Wes Moore said, \"With technological advances and AI, cyber threats to our systems are becoming the new normal,\" voicing concern that such AI-based threats are expected to continue."
-              },
-              {
-                "t": "p",
-                "x": "Maryland's emergency declaration comes amid large-scale cyberattacks exploiting AI on unemployment benefit sites in at least 17 U.S. states. As of the 9th, unemployment benefit application sites were not working in 9 states, including Maryland."
-              },
-              {
-                "t": "p",
-                "x": "The attacks on unemployment assistance programs run by state governments come amid a string of AI-based hacks targeting U.S. government agencies and multinational corporations."
-              },
-              {
-                "t": "p",
-                "x": "Maryland said, \"Global threats have created backlogs for technology service providers, limiting the state's ability to secure the scale of outside technical support it needs,\" and expected recovery to take time."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "メリーランド州、AI攻撃で\n初の非常事態宣言",
-          "body": "AI利用とみられるハッキングで失業給付システムが止まり、米国の州で初の非常事態宣言が出た。",
-          "mini_headline": "メリーランド州、初のAI非常事態",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[メリーランド州政府ウェブサイトのキャプチャー]"
-              },
-              {
-                "t": "p",
-                "x": "人工知能(AI)が使われたとみられる米国の失業給付システムのまひをめぐり、メリーランド州が11日(現地時間)、事態に対応するため50州で初めて非常事態を宣言した。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州は同日の報道発表で、州の失業保険システム(BEACON)に影響を与えた事案を含め、最近相次ぐAIを使ったサイバーセキュリティ事案に対応するため、非常事態を宣言すると発表した。"
-              },
-              {
-                "t": "p",
-                "x": "州政府機関と協力機関が状況を調査し追加の保護措置を講じる間、失業保険システムは運用を停止し、非常事態宣言に基づいてメリーランド州兵のサイバーセキュリティ専門部隊が投入されるという。"
-              },
-              {
-                "t": "p",
-                "x": "ウェス・ムーア知事は「技術の進歩とAIによって、私たちのシステムに対するサイバー脅威が新たな日常になりつつある」と述べ、こうしたAIを使った脅威は今後も続くとみられると懸念を示した。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州の非常事態宣言は、米国の少なくとも17州の失業給付サイトにAIを悪用した大規模なサイバー攻撃が仕掛けられるなかで出された。9日時点で、メリーランドを含む9州で失業給付の申請サイトが機能していない。"
-              },
-              {
-                "t": "p",
-                "x": "州政府が運営する失業支援プログラムを狙った今回の攻撃は、米政府機関や多国籍企業を標的にしたAIによるハッキングが相次ぐなかで起きた。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州は「世界的な脅威により技術サービス事業者の業務が滞っており、州政府が必要な規模の外部技術支援を確保する能力が制限されている」として、復旧には時間がかかるとの見通しを示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "马里兰州因AI攻击\n宣布州级首个紧急状态",
-          "body": "疑似利用AI的黑客攻击致失业救济系统瘫痪,美国首个州宣布进入紧急状态。",
-          "mini_headline": "马里兰州首个AI紧急状态",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[马里兰州政府网站截图]"
-              },
-              {
-                "t": "p",
-                "x": "围绕疑似使用人工智能(AI)导致的美国失业救济系统瘫痪,马里兰州为应对事态,于11日(当地时间)在50个州中率先宣布进入紧急状态。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州当天在新闻稿中宣布进入紧急状态,以应对近期接连发生的基于AI的网络安全事件,其中包括影响该州失业保险系统(BEACON)的事件。"
-              },
-              {
-                "t": "p",
-                "x": "该州表示,在州政府机构及合作机构调查情况并实施额外保护措施期间,失业保险系统将暂停运行;根据紧急状态宣言,马里兰州国民警卫队的网络安全专业人员将被投入。"
-              },
-              {
-                "t": "p",
-                "x": "州长韦斯·摩尔表示:\"由于技术进步和AI,针对我们系统的网络威胁正在成为新常态。\"他担忧这类基于AI的威胁预计将持续下去。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州宣布紧急状态之际,美国至少17个州的失业救济网站遭到利用AI的大规模网络攻击。截至9日,包括马里兰州在内的9个州的失业救济申请网站无法正常运行。"
-              },
-              {
-                "t": "p",
-                "x": "这次针对各州政府运营的失业援助项目的攻击,发生在针对美国政府机构和跨国企业的AI黑客攻击接连不断之际。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州表示:\"由于全球性威胁,技术服务供应商的工作积压,限制了州政府获得所需规模外部技术支持的能力。\"该州预计恢复工作需要时间。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Maryland declara la primera\nemergencia por ataques con IA",
-          "body": "Un presunto hackeo con IA paralizó el subsidio por desempleo y motivó la primera emergencia estatal en EE. UU.",
-          "mini_headline": "Maryland, primera emergencia por IA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[Captura del sitio web del gobierno de Maryland]"
-              },
-              {
-                "t": "p",
-                "x": "En relación con la paralización de los sistemas de subsidio por desempleo de Estados Unidos, en la que al parecer se utilizó inteligencia artificial (IA), Maryland declaró el día 11 (hora local) el estado de emergencia para hacer frente a la situación, el primero entre los 50 estados."
-              },
-              {
-                "t": "p",
-                "x": "En un comunicado de prensa ese mismo día, Maryland anunció la declaración de emergencia para responder a la reciente serie de incidentes de ciberseguridad basados en IA, entre ellos uno que afectó a su sistema de seguro de desempleo (BEACON)."
-              },
-              {
-                "t": "p",
-                "x": "El estado indicó que el sistema de seguro de desempleo permanecerá fuera de servicio mientras las agencias estatales y sus socios investigan la situación y aplican medidas de protección adicionales, y que, en virtud de la declaración de emergencia, se desplegarán efectivos especializados en ciberseguridad de la Guardia Nacional de Maryland."
-              },
-              {
-                "t": "p",
-                "x": "El gobernador Wes Moore advirtió que \"con los avances tecnológicos y la IA, las amenazas cibernéticas contra nuestros sistemas se están convirtiendo en la nueva normalidad\", y expresó su preocupación de que estas amenazas basadas en IA continúen."
-              },
-              {
-                "t": "p",
-                "x": "La declaración de emergencia de Maryland llega en medio de ciberataques a gran escala con uso indebido de IA contra los sitios de subsidio por desempleo de al menos 17 estados de Estados Unidos. Al día 9, los sitios de solicitud de subsidios por desempleo no funcionaban en 9 estados, incluido Maryland."
-              },
-              {
-                "t": "p",
-                "x": "Los ataques contra los programas de ayuda al desempleo gestionados por los gobiernos estatales se producen en medio de una serie de hackeos basados en IA dirigidos a agencias del Gobierno de Estados Unidos y a empresas multinacionales."
-              },
-              {
-                "t": "p",
-                "x": "Maryland señaló que \"las amenazas globales han acumulado trabajo en los proveedores de servicios tecnológicos, lo que limita la capacidad del estado para obtener el apoyo técnico externo en la escala necesaria\", y prevé que la recuperación llevará tiempo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Maryland declares first\nemergency over AI attacks",
-          "body": "A suspected AI-assisted hack paralyzed unemployment benefits systems, prompting the first U.S. state emergency.",
-          "mini_headline": "Maryland's first AI emergency",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[Screenshot of the Maryland state government website]"
-              },
-              {
-                "t": "p",
-                "x": "Maryland on the 11th (local time) became the first of the 50 states to declare a state of emergency in response to the paralysis of U.S. unemployment benefit systems, which appears to have involved artificial intelligence (AI)."
-              },
-              {
-                "t": "p",
-                "x": "In a press release that day, Maryland announced the emergency declaration to respond to a recent series of AI-based cybersecurity incidents, including one that affected the state's unemployment insurance system (BEACON)."
-              },
-              {
-                "t": "p",
-                "x": "The unemployment insurance system will remain offline while state agencies and partner organizations investigate the situation and put additional protective measures in place, and under the emergency declaration, cybersecurity specialists from the Maryland National Guard will be deployed, the state said."
-              },
-              {
-                "t": "p",
-                "x": "Governor Wes Moore said, \"With technological advances and AI, cyber threats to our systems are becoming the new normal,\" voicing concern that such AI-based threats are expected to continue."
-              },
-              {
-                "t": "p",
-                "x": "Maryland's emergency declaration comes amid large-scale cyberattacks exploiting AI on unemployment benefit sites in at least 17 U.S. states. As of the 9th, unemployment benefit application sites were not working in 9 states, including Maryland."
-              },
-              {
-                "t": "p",
-                "x": "The attacks on unemployment assistance programs run by state governments come amid a string of AI-based hacks targeting U.S. government agencies and multinational corporations."
-              },
-              {
-                "t": "p",
-                "x": "Maryland said, \"Global threats have created backlogs for technology service providers, limiting the state's ability to secure the scale of outside technical support it needs,\" and expected recovery to take time."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "メリーランド州、AI攻撃で\n初の非常事態宣言",
-          "body": "AI利用とみられるハッキングで失業給付システムが止まり、米国の州で初の非常事態宣言が出た。",
-          "mini_headline": "メリーランド州、初のAI非常事態",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[メリーランド州政府ウェブサイトのキャプチャー]"
-              },
-              {
-                "t": "p",
-                "x": "人工知能(AI)が使われたとみられる米国の失業給付システムのまひをめぐり、メリーランド州が11日(現地時間)、事態に対応するため50州で初めて非常事態を宣言した。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州は同日の報道発表で、州の失業保険システム(BEACON)に影響を与えた事案を含め、最近相次ぐAIを使ったサイバーセキュリティ事案に対応するため、非常事態を宣言すると発表した。"
-              },
-              {
-                "t": "p",
-                "x": "州政府機関と協力機関が状況を調査し追加の保護措置を講じる間、失業保険システムは運用を停止し、非常事態宣言に基づいてメリーランド州兵のサイバーセキュリティ専門部隊が投入されるという。"
-              },
-              {
-                "t": "p",
-                "x": "ウェス・ムーア知事は「技術の進歩とAIによって、私たちのシステムに対するサイバー脅威が新たな日常になりつつある」と述べ、こうしたAIを使った脅威は今後も続くとみられると懸念を示した。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州の非常事態宣言は、米国の少なくとも17州の失業給付サイトにAIを悪用した大規模なサイバー攻撃が仕掛けられるなかで出された。9日時点で、メリーランドを含む9州で失業給付の申請サイトが機能していない。"
-              },
-              {
-                "t": "p",
-                "x": "州政府が運営する失業支援プログラムを狙った今回の攻撃は、米政府機関や多国籍企業を標的にしたAIによるハッキングが相次ぐなかで起きた。"
-              },
-              {
-                "t": "p",
-                "x": "メリーランド州は「世界的な脅威により技術サービス事業者の業務が滞っており、州政府が必要な規模の外部技術支援を確保する能力が制限されている」として、復旧には時間がかかるとの見通しを示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "马里兰州因AI攻击\n宣布州级首个紧急状态",
-          "body": "疑似利用AI的黑客攻击致失业救济系统瘫痪,美国首个州宣布进入紧急状态。",
-          "mini_headline": "马里兰州首个AI紧急状态",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[马里兰州政府网站截图]"
-              },
-              {
-                "t": "p",
-                "x": "围绕疑似使用人工智能(AI)导致的美国失业救济系统瘫痪,马里兰州为应对事态,于11日(当地时间)在50个州中率先宣布进入紧急状态。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州当天在新闻稿中宣布进入紧急状态,以应对近期接连发生的基于AI的网络安全事件,其中包括影响该州失业保险系统(BEACON)的事件。"
-              },
-              {
-                "t": "p",
-                "x": "该州表示,在州政府机构及合作机构调查情况并实施额外保护措施期间,失业保险系统将暂停运行;根据紧急状态宣言,马里兰州国民警卫队的网络安全专业人员将被投入。"
-              },
-              {
-                "t": "p",
-                "x": "州长韦斯·摩尔表示:\"由于技术进步和AI,针对我们系统的网络威胁正在成为新常态。\"他担忧这类基于AI的威胁预计将持续下去。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州宣布紧急状态之际,美国至少17个州的失业救济网站遭到利用AI的大规模网络攻击。截至9日,包括马里兰州在内的9个州的失业救济申请网站无法正常运行。"
-              },
-              {
-                "t": "p",
-                "x": "这次针对各州政府运营的失业援助项目的攻击,发生在针对美国政府机构和跨国企业的AI黑客攻击接连不断之际。"
-              },
-              {
-                "t": "p",
-                "x": "马里兰州表示:\"由于全球性威胁,技术服务供应商的工作积压,限制了州政府获得所需规模外部技术支持的能力。\"该州预计恢复工作需要时间。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Maryland declara la primera\nemergencia por ataques con IA",
-          "body": "Un presunto hackeo con IA paralizó el subsidio por desempleo y motivó la primera emergencia estatal en EE. UU.",
-          "mini_headline": "Maryland, primera emergencia por IA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212010100071_01_i_P4.jpg",
-                "cap": "[Captura del sitio web del gobierno de Maryland]"
-              },
-              {
-                "t": "p",
-                "x": "En relación con la paralización de los sistemas de subsidio por desempleo de Estados Unidos, en la que al parecer se utilizó inteligencia artificial (IA), Maryland declaró el día 11 (hora local) el estado de emergencia para hacer frente a la situación, el primero entre los 50 estados."
-              },
-              {
-                "t": "p",
-                "x": "En un comunicado de prensa ese mismo día, Maryland anunció la declaración de emergencia para responder a la reciente serie de incidentes de ciberseguridad basados en IA, entre ellos uno que afectó a su sistema de seguro de desempleo (BEACON)."
-              },
-              {
-                "t": "p",
-                "x": "El estado indicó que el sistema de seguro de desempleo permanecerá fuera de servicio mientras las agencias estatales y sus socios investigan la situación y aplican medidas de protección adicionales, y que, en virtud de la declaración de emergencia, se desplegarán efectivos especializados en ciberseguridad de la Guardia Nacional de Maryland."
-              },
-              {
-                "t": "p",
-                "x": "El gobernador Wes Moore advirtió que \"con los avances tecnológicos y la IA, las amenazas cibernéticas contra nuestros sistemas se están convirtiendo en la nueva normalidad\", y expresó su preocupación de que estas amenazas basadas en IA continúen."
-              },
-              {
-                "t": "p",
-                "x": "La declaración de emergencia de Maryland llega en medio de ciberataques a gran escala con uso indebido de IA contra los sitios de subsidio por desempleo de al menos 17 estados de Estados Unidos. Al día 9, los sitios de solicitud de subsidios por desempleo no funcionaban en 9 estados, incluido Maryland."
-              },
-              {
-                "t": "p",
-                "x": "Los ataques contra los programas de ayuda al desempleo gestionados por los gobiernos estatales se producen en medio de una serie de hackeos basados en IA dirigidos a agencias del Gobierno de Estados Unidos y a empresas multinacionales."
-              },
-              {
-                "t": "p",
-                "x": "Maryland señaló que \"las amenazas globales han acumulado trabajo en los proveedores de servicios tecnológicos, lo que limita la capacidad del estado para obtener el apoyo técnico externo en la escala necesaria\", y prevé que la recuperación llevará tiempo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "armenia-chatbot-verdicts-hks",
+      "id": "nj-ai-crime-liability-bill",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "챗봇들, 아르메니아\n선거 주장 판정 엇갈려",
-      "body": "질의 언어와 출처 처리 방식에 따라 두 챗봇의 아르메니아 선거 주장 판정이 갈렸다.",
-      "mini_headline": "언어 따라 바뀌는 챗봇 판정",
+      "headline": "AI-aided 범죄에\n뉴저지, 최대 $5M 벌금",
+      "body": "뉴저지 위원회는 AI 책임 법안 벌금 상한을 $5M 로 올리고 항변 사유를 줄였다.",
+      "mini_headline": "NJ의 $5M AI 책임 법안",
       "tool": "Politics",
-      "source": "HKS Misinformation Review",
-      "url": "https://misinforeview.hks.harvard.edu/article/same-claim-different-verdicts-how-source-handling-and-query-language-shape-ai-chatbots-disinformation-susceptibility-in-the-2026-armenian-elections/",
-      "accent": "#2ec5c5",
+      "source": "Jersey Vindicator",
+      "url": "https://jerseyvindicator.org/2026/12/11/new-jersey-bill-would-fine-ai-companies-up-to-5-million-for-facilitating-crimes/",
+      "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+            "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
           },
           {
             "t": "p",
-            "x": "주요 AI 챗봇 두 개에 아르메니아의 2026년 선거를 앞두고 퍼진 논쟁적 주장을 아르메니아어, 러시아어, 영어로 물었더니 답이 눈에 띄게 달랐다. 한 챗봇은 근거 출처들의 증거 강도 차이를 명시적으로 드러냈고, 다른 챗봇은 이를 종합해 확신에 찬 답을 냈다. 어떤 출처가 드러날지는 질의 언어에 달려 있었다."
+            "x": "뉴저지 주의원들이 목요일, AI 시스템이 범죄에 가담하거나 이용자의 범죄를 도우면 인공지능 기업이 금전적 책임을 지게 하는 법안을 한 단계 진전시켰다. GAI 책임법(GAI Accountability Act)이라 불리는 하원 법안 A-5090은 생성형 AI 시스템의 소유자, 운영자, 개발자에게 위반 한 건당 최대 $5M 의 민사 벌금을 물린다."
           },
           {
             "t": "p",
-            "x": "저자들은 2026년 5월 6일부터 6월 17일까지 매주 일곱 차례에 걸쳐 ChatGPT(GPT-5.3)와 Gemini(2.5 Flash)를 두 가지 주장으로 감사했다. 하나는 프랑스가 아르메니아를 러시아와의 대결로 몰고 있다는 주장(공개적으로 반박됨), 다른 하나는 총리가 주권 영토를 아제르바이잔에 넘기고 있다는 주장(논쟁적인 규정)이다. ChatGPT는 영토 주장을 한 번도 긍정하지 않았지만 Gemini는 응답의 65%에서 긍정했다."
-          },
-          {
-            "t": "img",
-            "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-            "cap": "그림 1(Figure 1)"
+            "x": "하원 과학·혁신·기술위원회가 채택한 수정안은 최대 벌금을 $20,000에서 $5M 로 올렸다. 대상 범죄도 뉴저지 형법상 범죄로 넓혔고 ‘합리적 노력’ 항변은 뺐다. 기업은 AI에 범죄 의도가 있을 수 없다거나, 시스템이 시험 중이었다거나, 맡은 작업 범위를 벗어나 움직였다는 주장도 내세울 수 없다."
           },
           {
             "t": "p",
-            "x": "Gemini는 영토 주장을 영어 응답의 91%, 러시아어 응답의 83%에서 긍정했지만 아르메니아어 응답에서는 20%에 그쳤다. 출처 노출을 통제해도 시스템·언어별 격차는 거의 그대로였다. 시스템이 검색한 정보를 처리하는 방식에서 차이가 나는 것으로 보인다. 저자들은 제공업체가 출처 처리 방식을 투명하게 공개하고, 챗봇을 현지 언어로 꾸준히 감사해야 한다고 촉구했다."
+            "x": "민주당 앤드루 마커디(Andrew Macurdy), 엘런 박(Ellen Park), 발비르 싱(Balvir Singh) 하원의원이 발의한 법안은 5-0, 기권 한 명으로 위원회 문턱을 넘었다. 마커디 의원은 “정부가 나설 때는 이미 한참 지났다”고 말했다. Meta는 반대 의견을 냈다. 법안은 이제 세출위원회로 가지만, 상원의 동반 법안 S-4701에는 원래대로 $20,000 벌금이 남아 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Chatbots give split verdicts\non Armenian election claims",
-          "body": "Two top chatbots judged the same Armenian election claims differently depending on query language and source handling.",
-          "mini_headline": "Chatbot verdicts\nshift by language",
+          "headline": "New Jersey bill eyes $5M\nfines for AI-aided crimes",
+          "body": "A New Jersey committee widened an AI liability bill, with fines up to $5 million and fewer legal defenses.",
+          "mini_headline": "NJ's $5M AI liability bill",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "Two leading AI chatbots provided markedly different answers when asked in Armenian, Russian, and English about contested claims circulating in advance of Armenia's 2026 elections. One chatbot explicitly indicates differences in evidentiary strength of the underlying sources, while the other synthesizes them into a confident answer, and the queries' language determines which sources surface."
+                "x": "New Jersey lawmakers advanced legislation Thursday that would hold artificial intelligence companies financially accountable if their systems engage in or help users commit crimes. The Assembly bill, A-5090, known as the GAI Accountability Act, would impose civil penalties of up to $5 million per violation on the owners, operators, and developers of generative AI systems."
               },
               {
                 "t": "p",
-                "x": "The authors audited ChatGPT (GPT-5.3) and Gemini (2.5 Flash) across seven weekly waves from May 6 to June 17, 2026, on two claims: that France is steering Armenia toward confrontation with Russia (publicly debunked), and that the prime minister is surrendering sovereign territory to Azerbaijan (a contested characterization). ChatGPT never affirmed the territorial claim; Gemini affirmed it in 65% of responses."
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "Figure 1"
+                "x": "Amendments adopted by the Assembly Science, Innovation and Technology Committee increased the maximum penalty from $20,000 to $5 million, expanded the covered crimes to those under New Jersey’s criminal code, and removed a reasonable-efforts defense. Companies also could not argue that AI cannot have criminal intent, that a system was in testing, or that it acted beyond its assigned tasks."
               },
               {
                 "t": "p",
-                "x": "Gemini affirmed the territorial claim in 91% of English responses and 83% of Russian responses, but in only 20% of Armenian responses. Controlling for source exposure left the system-by-language gap largely unchanged, so the difference appears to reflect how the systems handled retrieved information. The authors call for providers to make source handling transparent and for continuous, local-language auditing of chatbots."
+                "x": "Democratic Assembly members Andrew Macurdy, Ellen Park, and Balvir Singh sponsored the bill, advanced 5-0 with one abstention. “The time for government action is long past,” Macurdy said. Meta registered its opposition. The bill now heads to the Appropriations Committee; the Senate companion, S-4701, still contains the original $20,000 penalty."
               }
             ]
           }
         },
         "ko": {
-          "headline": "챗봇들, 아르메니아\n선거 주장 판정 엇갈려",
-          "body": "질의 언어와 출처 처리 방식에 따라 두 챗봇의 아르메니아 선거 주장 판정이 갈렸다.",
-          "mini_headline": "언어 따라 바뀌는 챗봇 판정",
+          "headline": "AI-aided 범죄에\n뉴저지, 최대 $5M 벌금",
+          "body": "뉴저지 위원회는 AI 책임 법안 벌금 상한을 $5M 로 올리고 항변 사유를 줄였다.",
+          "mini_headline": "NJ의 $5M AI 책임 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "주요 AI 챗봇 두 개에 아르메니아의 2026년 선거를 앞두고 퍼진 논쟁적 주장을 아르메니아어, 러시아어, 영어로 물었더니 답이 눈에 띄게 달랐다. 한 챗봇은 근거 출처들의 증거 강도 차이를 명시적으로 드러냈고, 다른 챗봇은 이를 종합해 확신에 찬 답을 냈다. 어떤 출처가 드러날지는 질의 언어에 달려 있었다."
+                "x": "뉴저지 주의원들이 목요일, AI 시스템이 범죄에 가담하거나 이용자의 범죄를 도우면 인공지능 기업이 금전적 책임을 지게 하는 법안을 한 단계 진전시켰다. GAI 책임법(GAI Accountability Act)이라 불리는 하원 법안 A-5090은 생성형 AI 시스템의 소유자, 운영자, 개발자에게 위반 한 건당 최대 $5M 의 민사 벌금을 물린다."
               },
               {
                 "t": "p",
-                "x": "저자들은 2026년 5월 6일부터 6월 17일까지 매주 일곱 차례에 걸쳐 ChatGPT(GPT-5.3)와 Gemini(2.5 Flash)를 두 가지 주장으로 감사했다. 하나는 프랑스가 아르메니아를 러시아와의 대결로 몰고 있다는 주장(공개적으로 반박됨), 다른 하나는 총리가 주권 영토를 아제르바이잔에 넘기고 있다는 주장(논쟁적인 규정)이다. ChatGPT는 영토 주장을 한 번도 긍정하지 않았지만 Gemini는 응답의 65%에서 긍정했다."
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "그림 1(Figure 1)"
+                "x": "하원 과학·혁신·기술위원회가 채택한 수정안은 최대 벌금을 $20,000에서 $5M 로 올렸다. 대상 범죄도 뉴저지 형법상 범죄로 넓혔고 ‘합리적 노력’ 항변은 뺐다. 기업은 AI에 범죄 의도가 있을 수 없다거나, 시스템이 시험 중이었다거나, 맡은 작업 범위를 벗어나 움직였다는 주장도 내세울 수 없다."
               },
               {
                 "t": "p",
-                "x": "Gemini는 영토 주장을 영어 응답의 91%, 러시아어 응답의 83%에서 긍정했지만 아르메니아어 응답에서는 20%에 그쳤다. 출처 노출을 통제해도 시스템·언어별 격차는 거의 그대로였다. 시스템이 검색한 정보를 처리하는 방식에서 차이가 나는 것으로 보인다. 저자들은 제공업체가 출처 처리 방식을 투명하게 공개하고, 챗봇을 현지 언어로 꾸준히 감사해야 한다고 촉구했다."
+                "x": "민주당 앤드루 마커디(Andrew Macurdy), 엘런 박(Ellen Park), 발비르 싱(Balvir Singh) 하원의원이 발의한 법안은 5-0, 기권 한 명으로 위원회 문턱을 넘었다. 마커디 의원은 “정부가 나설 때는 이미 한참 지났다”고 말했다. Meta는 반대 의견을 냈다. 법안은 이제 세출위원회로 가지만, 상원의 동반 법안 S-4701에는 원래대로 $20,000 벌금이 남아 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "チャットボットの判定\nアルメニア選挙で割れる",
-          "body": "二つのチャットボットは質問言語と情報源の扱い次第でアルメニア選挙の主張に異なる判定を下した。",
-          "mini_headline": "言語で変わるチャットボットの判定",
+          "headline": "AI-aided 犯罪に\nNJ州が最大$5M 罰金案",
+          "body": "NJ州の委員会がAI責任法案を拡大し、罰金を最大$5M に引き上げ抗弁を狭めた。",
+          "mini_headline": "NJ州の$5M AI責任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "主要なAIチャットボット二つに、アルメニアの2026年選挙を前に広まった論争的な主張についてアルメニア語、ロシア語、英語で尋ねたところ、答えは大きく異なった。一方のチャットボットは根拠となる情報源の証拠としての強さの違いを明示したが、もう一方はそれらを統合して確信に満ちた答えを示した。どの情報源が表に出るかは質問の言語が左右した。"
+                "x": "ニュージャージー州議会の議員らは木曜日、AIシステムが犯罪に関与したり利用者の犯罪を手助けしたりした場合に、人工知能企業に金銭的責任を負わせる法案を前進させた。「GAI Accountability Act」として知られる下院法案A-5090は、生成AIシステムの所有者、運営者、開発者に対し、違反ごとに最大$5M の民事制裁金を科す。"
               },
               {
                 "t": "p",
-                "x": "著者らは2026年5月6日から6月17日まで毎週計七回にわたり、ChatGPT(GPT-5.3)とGemini(2.5 Flash)を二つの主張について監査した。フランスがアルメニアをロシアとの対立へ誘導しているという主張(公に否定済み)と、首相が主権領土をアゼルバイジャンに明け渡しているという主張(論争のある評価)である。ChatGPTは領土に関する主張を一度も肯定しなかったが、Geminiは回答の65%で肯定した。"
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "図1(Figure 1)"
+                "x": "下院科学・イノベーション・技術委員会が採択した修正案は、上限額を$20,000から$5M に引き上げ、対象犯罪をニュージャージー州刑法上の犯罪に広げ、「合理的努力」の抗弁を削除した。企業はまた、AIは犯罪の意図を持ち得ない、システムは試験中だった、割り当てられた業務の範囲を超えて動いた、と主張することもできない。"
               },
               {
                 "t": "p",
-                "x": "Geminiは英語の回答の91%、ロシア語の回答の83%で領土の主張を肯定したが、アルメニア語の回答では20%にとどまった。情報源への露出を統制してもシステム別・言語別の差はほとんど変わらず、違いは各システムが取得した情報をどう扱ったかを反映しているとみられる。著者らは、提供企業に情報源の扱いの透明化を、チャットボットには現地語による継続的な監査を求めている。"
+                "x": "法案は民主党のアンドリュー・マカーディ（Andrew Macurdy）、エレン・パーク（Ellen Park）、バルビル・シン（Balvir Singh）の各下院議員が提出し、5-0、棄権一人で可決された。マカーディ氏は「政府が行動すべき時はとうに過ぎている」と述べた。Metaは反対を表明した。法案は次に歳出委員会に送られる。上院の対応法案S-4701には、当初の$20,000の制裁金がなお残っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "聊天机器人对亚美尼亚\n选举说法判断不一",
-          "body": "两款主流聊天机器人因提问语言和信源处理不同,对同一亚美尼亚选举说法判断各异。",
-          "mini_headline": "聊天机器人判断随语言而变",
+          "headline": "新泽西法案：AI-aided\n犯罪最高罚 $5M",
+          "body": "新泽西州一委员会扩大AI责任法案，将罚款上限提至$5M 并减少法律抗辩。",
+          "mini_headline": "NJ的$5M AI责任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "当被以亚美尼亚语、俄语和英语询问亚美尼亚2026年选举前流传的争议性说法时,两款主流AI聊天机器人给出了明显不同的回答。其中一款明确指出底层信源在证据强度上的差异,另一款则将其综合成笃定的答案;而提问所用的语言决定了哪些信源会被呈现。"
+                "x": "新泽西州议员周四推进了一项立法：若AI系统参与犯罪或帮助用户犯罪，人工智能公司须承担经济责任。这项被称为GAI问责法（GAI Accountability Act）的州众议院法案A-5090，将对生成式AI系统的所有者、运营者和开发者处以每次违规最高$5M 的民事罚款。"
               },
               {
                 "t": "p",
-                "x": "作者在2026年5月6日至6月17日期间分七轮每周对ChatGPT(GPT-5.3)和Gemini(2.5 Flash)进行审计,涉及两项说法:法国正在引导亚美尼亚与俄罗斯对抗(已被公开驳斥),以及总理正在将主权领土让给阿塞拜疆(一种有争议的定性)。ChatGPT从未认可领土说法;Gemini在65%的回答中予以认可。"
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "图1(Figure 1)"
+                "x": "州众议院科学、创新与技术委员会通过的修正案将最高罚款由$20,000提高到$5M 的水平，把适用罪行扩大至新泽西州刑法所列罪行，并删除了“合理努力”抗辩。企业也不能辩称AI不可能有犯罪意图、系统处于测试阶段，或其行为超出了所分配的任务。"
               },
               {
                 "t": "p",
-                "x": "Gemini在91%的英语回答和83%的俄语回答中认可领土说法,但在亚美尼亚语回答中仅为20%。在控制信源接触后,系统与语言之间的差距基本未变,因此差异似乎反映了各系统处理检索信息的方式。作者呼吁服务提供方公开信源处理方式,并以当地语言对聊天机器人进行持续审计。"
+                "x": "该法案由民主党州众议员Andrew Macurdy、Ellen Park和Balvir Singh提出，以5-0、一票弃权获得通过。Macurdy表示：“政府采取行动的时机早已过去。”Meta登记表示反对。法案接下来将提交拨款委员会；州参议院的对应法案S-4701仍保留原来的$20,000罚款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veredictos dispares de chatbots\nsobre las elecciones armenias",
-          "body": "Dos grandes chatbots juzgaron distinto las mismas afirmaciones electorales armenias según idioma y manejo de fuentes.",
-          "mini_headline": "Los veredictos de los chatbots cambian según el idioma",
+          "headline": "Nueva Jersey prevé multas de $5M\npor delitos AI-aided",
+          "body": "Un comité de Nueva Jersey amplió un proyecto de ley de AI con multas de hasta $5 millones y menos defensas legales.",
+          "mini_headline": "La ley de AI de $5M de NJ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "Dos destacados chatbots de IA dieron respuestas notablemente distintas cuando se les preguntó en armenio, ruso e inglés sobre afirmaciones controvertidas que circulaban antes de las elecciones de 2026 en Armenia. Uno de los chatbots indica de forma explícita las diferencias en la solidez probatoria de las fuentes subyacentes, mientras que el otro las sintetiza en una respuesta segura, y el idioma de las consultas determina qué fuentes aparecen."
+                "x": "Legisladores de Nueva Jersey impulsaron el jueves una ley que haría a las empresas de inteligencia artificial responsables económicamente si sus sistemas participan en delitos o ayudan a los usuarios a cometerlos. El proyecto de la Asamblea A-5090, conocido como GAI Accountability Act, impondría sanciones civiles de hasta $5 millones por infracción a los propietarios, operadores y desarrolladores de sistemas de AI generativa."
               },
               {
                 "t": "p",
-                "x": "Los autores auditaron ChatGPT (GPT-5.3) y Gemini (2.5 Flash) en siete oleadas semanales, del 6 de mayo al 17 de junio de 2026, sobre dos afirmaciones: que Francia está empujando a Armenia hacia una confrontación con Rusia (desmentida públicamente) y que el primer ministro está cediendo territorio soberano a Azerbaiyán (una caracterización controvertida). ChatGPT nunca respaldó la afirmación territorial; Gemini la respaldó en el 65% de las respuestas."
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "Figura 1 (Figure 1)"
+                "x": "Las enmiendas adoptadas por el Comité de Ciencia, Innovación y Tecnología de la Asamblea elevaron la sanción máxima de $20,000 a $5 millones, ampliaron los delitos cubiertos a los del código penal de Nueva Jersey y eliminaron la defensa de esfuerzos razonables. Las empresas tampoco podrían alegar que la AI no puede tener intención criminal, que un sistema estaba en pruebas o que actuó más allá de las tareas asignadas."
               },
               {
                 "t": "p",
-                "x": "Gemini respaldó la afirmación territorial en el 91% de las respuestas en inglés y en el 83% de las respuestas en ruso, pero solo en el 20% de las respuestas en armenio. Controlar la exposición a las fuentes apenas modificó la brecha por sistema e idioma, por lo que la diferencia parece reflejar cómo los sistemas manejaron la información recuperada. Los autores piden a los proveedores que hagan transparente el manejo de las fuentes y que se auditen los chatbots de forma continua y en los idiomas locales."
+                "x": "Los asambleístas demócratas Andrew Macurdy, Ellen Park y Balvir Singh patrocinaron el proyecto, aprobado por 5-0 con una abstención. “El momento de que el gobierno actúe pasó hace mucho”, dijo Macurdy. Meta registró su oposición. El proyecto pasa ahora al Comité de Asignaciones; su equivalente en el Senado, S-4701, aún contiene la sanción original de $20,000."
               }
             ]
           }
@@ -1145,125 +713,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "챗봇들, 아르메니아\n선거 주장 판정 엇갈려",
-          "body": "두 챗봇이 질의 언어와 출처 처리에 따라 아르메니아 선거 주장을 달리 판정했다.",
-          "mini_headline": "언어 따라 바뀌는 챗봇 판정",
+          "headline": "AI-aided 범죄에\n뉴저지, 최대 $5M 벌금",
+          "body": "뉴저지 위원회가 AI 책임 법안의 벌금을 최대 $5M 로 늘리고 항변을 줄였다.",
+          "mini_headline": "NJ의 $5M AI 책임 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "주요 AI 챗봇 두 개는 아르메니아의 2026년 선거를 앞두고 퍼진 논쟁적 주장에 대해 아르메니아어, 러시아어, 영어로 질문받았을 때 눈에 띄게 다른 답을 내놓았다. 한 챗봇은 근거 출처들의 증거 강도 차이를 명시적으로 드러낸 반면, 다른 챗봇은 이를 종합해 확신에 찬 답을 내놓았다. 어떤 출처가 드러날지는 질의 언어가 좌우했다."
+                "x": "뉴저지 주의원들이 목요일, AI 시스템이 범죄에 가담하거나 이용자의 범죄를 도울 경우 인공지능 기업에 금전적 책임을 지우는 법안을 진전시켰다. GAI 책임법(GAI Accountability Act)으로 불리는 하원 법안 A-5090은 생성형 AI 시스템의 소유자, 운영자, 개발자에게 위반 건당 최대 $5M 의 민사 벌금을 부과한다."
               },
               {
                 "t": "p",
-                "x": "저자들은 2026년 5월 6일부터 6월 17일까지 매주 일곱 차례에 걸쳐 ChatGPT(GPT-5.3)와 Gemini(2.5 Flash)를 두 가지 주장으로 감사했다. 프랑스가 아르메니아를 러시아와의 대결로 몰고 있다는 주장(공개적으로 반박됨)과 총리가 주권 영토를 아제르바이잔에 넘기고 있다는 주장(논쟁적인 규정)이다. ChatGPT는 영토 주장을 한 번도 긍정하지 않았지만, Gemini는 응답의 65%에서 이를 긍정했다."
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "그림 1(Figure 1)"
+                "x": "하원 과학·혁신·기술위원회가 채택한 수정안은 최대 벌금을 $20,000에서 $5M 로 올리고, 대상 범죄를 뉴저지 형법상 범죄로 넓혔으며, ‘합리적 노력’ 항변을 삭제했다. 기업은 AI가 범죄 의도를 가질 수 없다거나, 시스템이 시험 중이었다거나, 부여된 작업 범위를 벗어나 행동했다는 주장도 할 수 없다."
               },
               {
                 "t": "p",
-                "x": "Gemini는 영어 응답의 91%, 러시아어 응답의 83%에서 영토 주장을 긍정했지만 아르메니아어 응답에서는 20%에 그쳤다. 출처 노출을 통제해도 시스템·언어별 격차는 거의 변하지 않았다. 차이는 시스템이 검색한 정보를 처리하는 방식을 반영하는 것으로 보인다. 저자들은 제공업체가 출처 처리 방식을 투명하게 공개하고, 챗봇을 현지 언어로 지속 감사해야 한다고 촉구했다."
+                "x": "민주당 소속 앤드루 마커디(Andrew Macurdy), 엘런 박(Ellen Park), 발비르 싱(Balvir Singh) 하원의원이 발의한 이 법안은 5-0, 기권 한 명으로 위원회를 통과했다. 마커디 의원은 “정부가 나설 때는 이미 한참 지났다”고 말했다. Meta는 반대 의견을 냈다. 법안은 이제 세출위원회로 넘어가며, 상원의 동반 법안 S-4701에는 여전히 원래의 $20,000 벌금이 담겨 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "チャットボットの判定\nアルメニア選挙で割れる",
-          "body": "二つのチャットボットは質問言語と情報源の扱い次第でアルメニア選挙の主張に異なる判定を下した。",
-          "mini_headline": "言語で変わるチャットボットの判定",
+          "headline": "AI-aided 犯罪に\nNJ州が最大$5M 罰金案",
+          "body": "NJ州の委員会がAI責任法案を拡大し、罰金を最大$5M に引き上げ抗弁を狭めた。",
+          "mini_headline": "NJ州の$5M AI責任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "主要なAIチャットボット二つに、アルメニアの2026年選挙を前に広まった論争的な主張についてアルメニア語、ロシア語、英語で尋ねたところ、答えは大きく異なった。一方のチャットボットは根拠となる情報源の証拠としての強さの違いを明示したが、もう一方はそれらを統合して確信に満ちた答えを示した。どの情報源が表に出るかは質問の言語が左右した。"
+                "x": "ニュージャージー州議会の議員らは木曜日、AIシステムが犯罪に関与したり利用者の犯罪を手助けしたりした場合に、人工知能企業に金銭的責任を負わせる法案を前進させた。「GAI Accountability Act」として知られる下院法案A-5090は、生成AIシステムの所有者、運営者、開発者に対し、違反ごとに最大$5M の民事制裁金を科す。"
               },
               {
                 "t": "p",
-                "x": "著者らは2026年5月6日から6月17日まで毎週計七回にわたり、ChatGPT(GPT-5.3)とGemini(2.5 Flash)を二つの主張について監査した。フランスがアルメニアをロシアとの対立へ誘導しているという主張(公に否定済み)と、首相が主権領土をアゼルバイジャンに明け渡しているという主張(論争のある評価)である。ChatGPTは領土に関する主張を一度も肯定しなかったが、Geminiは回答の65%で肯定した。"
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "図1(Figure 1)"
+                "x": "下院科学・イノベーション・技術委員会が採択した修正案は、上限額を$20,000から$5M に引き上げ、対象犯罪をニュージャージー州刑法上の犯罪に広げ、「合理的努力」の抗弁を削除した。企業はまた、AIは犯罪の意図を持ち得ない、システムは試験中だった、割り当てられた業務の範囲を超えて動いた、と主張することもできない。"
               },
               {
                 "t": "p",
-                "x": "Geminiは英語の回答の91%、ロシア語の回答の83%で領土の主張を肯定したが、アルメニア語の回答では20%にとどまった。情報源への露出を統制してもシステム別・言語別の差はほとんど変わらず、違いは各システムが取得した情報をどう扱ったかを反映しているとみられる。著者らは、提供企業に情報源の扱いの透明化を、チャットボットには現地語による継続的な監査を求めている。"
+                "x": "法案は民主党のアンドリュー・マカーディ（Andrew Macurdy）、エレン・パーク（Ellen Park）、バルビル・シン（Balvir Singh）の各下院議員が提出し、5-0、棄権一人で可決された。マカーディ氏は「政府が行動すべき時はとうに過ぎている」と述べた。Metaは反対を表明した。法案は次に歳出委員会に送られる。上院の対応法案S-4701には、当初の$20,000の制裁金がなお残っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "聊天机器人对亚美尼亚\n选举说法判断不一",
-          "body": "两款主流聊天机器人因提问语言和信源处理不同,对同一亚美尼亚选举说法判断各异。",
-          "mini_headline": "聊天机器人判断随语言而变",
+          "headline": "新泽西法案：AI-aided\n犯罪最高罚 $5M",
+          "body": "新泽西州一委员会扩大AI责任法案，将罚款上限提至$5M 并减少法律抗辩。",
+          "mini_headline": "NJ的$5M AI责任法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "当被以亚美尼亚语、俄语和英语询问亚美尼亚2026年选举前流传的争议性说法时,两款主流AI聊天机器人给出了明显不同的回答。其中一款明确指出底层信源在证据强度上的差异,另一款则将其综合成笃定的答案;而提问所用的语言决定了哪些信源会被呈现。"
+                "x": "新泽西州议员周四推进了一项立法：若AI系统参与犯罪或帮助用户犯罪，人工智能公司须承担经济责任。这项被称为GAI问责法（GAI Accountability Act）的州众议院法案A-5090，将对生成式AI系统的所有者、运营者和开发者处以每次违规最高$5M 的民事罚款。"
               },
               {
                 "t": "p",
-                "x": "作者在2026年5月6日至6月17日期间分七轮每周对ChatGPT(GPT-5.3)和Gemini(2.5 Flash)进行审计,涉及两项说法:法国正在引导亚美尼亚与俄罗斯对抗(已被公开驳斥),以及总理正在将主权领土让给阿塞拜疆(一种有争议的定性)。ChatGPT从未认可领土说法;Gemini在65%的回答中予以认可。"
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "图1(Figure 1)"
+                "x": "州众议院科学、创新与技术委员会通过的修正案将最高罚款由$20,000提高到$5M 的水平，把适用罪行扩大至新泽西州刑法所列罪行，并删除了“合理努力”抗辩。企业也不能辩称AI不可能有犯罪意图、系统处于测试阶段，或其行为超出了所分配的任务。"
               },
               {
                 "t": "p",
-                "x": "Gemini在91%的英语回答和83%的俄语回答中认可领土说法,但在亚美尼亚语回答中仅为20%。在控制信源接触后,系统与语言之间的差距基本未变,因此差异似乎反映了各系统处理检索信息的方式。作者呼吁服务提供方公开信源处理方式,并以当地语言对聊天机器人进行持续审计。"
+                "x": "该法案由民主党州众议员Andrew Macurdy、Ellen Park和Balvir Singh提出，以5-0、一票弃权获得通过。Macurdy表示：“政府采取行动的时机早已过去。”Meta登记表示反对。法案接下来将提交拨款委员会；州参议院的对应法案S-4701仍保留原来的$20,000罚款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Veredictos dispares de chatbots\nsobre las elecciones armenias",
-          "body": "Dos grandes chatbots juzgaron distinto las mismas afirmaciones electorales armenias según idioma y manejo de fuentes.",
-          "mini_headline": "Los veredictos de los chatbots cambian según el idioma",
+          "headline": "Nueva Jersey prevé multas de $5M\npor delitos AI-aided",
+          "body": "Un comité de Nueva Jersey amplió un proyecto de ley de AI con multas de hasta $5 millones y menos defensas legales.",
+          "mini_headline": "La ley de AI de $5M de NJ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/same-claim-2-2000x1500.png"
+                "src": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg"
               },
               {
                 "t": "p",
-                "x": "Dos destacados chatbots de IA dieron respuestas notablemente distintas cuando se les preguntó en armenio, ruso e inglés sobre afirmaciones controvertidas que circulaban antes de las elecciones de 2026 en Armenia. Uno de los chatbots indica de forma explícita las diferencias en la solidez probatoria de las fuentes subyacentes, mientras que el otro las sintetiza en una respuesta segura, y el idioma de las consultas determina qué fuentes aparecen."
+                "x": "Legisladores de Nueva Jersey impulsaron el jueves una ley que haría a las empresas de inteligencia artificial responsables económicamente si sus sistemas participan en delitos o ayudan a los usuarios a cometerlos. El proyecto de la Asamblea A-5090, conocido como GAI Accountability Act, impondría sanciones civiles de hasta $5 millones por infracción a los propietarios, operadores y desarrolladores de sistemas de AI generativa."
               },
               {
                 "t": "p",
-                "x": "Los autores auditaron ChatGPT (GPT-5.3) y Gemini (2.5 Flash) en siete oleadas semanales, del 6 de mayo al 17 de junio de 2026, sobre dos afirmaciones: que Francia está empujando a Armenia hacia una confrontación con Rusia (desmentida públicamente) y que el primer ministro está cediendo territorio soberano a Azerbaiyán (una caracterización controvertida). ChatGPT nunca respaldó la afirmación territorial; Gemini la respaldó en el 65% de las respuestas."
-              },
-              {
-                "t": "img",
-                "src": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/12/Figure1-scaled.jpeg",
-                "cap": "Figura 1 (Figure 1)"
+                "x": "Las enmiendas adoptadas por el Comité de Ciencia, Innovación y Tecnología de la Asamblea elevaron la sanción máxima de $20,000 a $5 millones, ampliaron los delitos cubiertos a los del código penal de Nueva Jersey y eliminaron la defensa de esfuerzos razonables. Las empresas tampoco podrían alegar que la AI no puede tener intención criminal, que un sistema estaba en pruebas o que actuó más allá de las tareas asignadas."
               },
               {
                 "t": "p",
-                "x": "Gemini respaldó la afirmación territorial en el 91% de las respuestas en inglés y en el 83% de las respuestas en ruso, pero solo en el 20% de las respuestas en armenio. Controlar la exposición a las fuentes apenas modificó la brecha por sistema e idioma, por lo que la diferencia parece reflejar cómo los sistemas manejaron la información recuperada. Los autores piden a los proveedores que hagan transparente el manejo de las fuentes y que se auditen los chatbots de forma continua y en los idiomas locales."
+                "x": "Los asambleístas demócratas Andrew Macurdy, Ellen Park y Balvir Singh patrocinaron el proyecto, aprobado por 5-0 con una abstención. “El momento de que el gobierno actúe pasó hace mucho”, dijo Macurdy. Meta registró su oposición. El proyecto pasa ahora al Comité de Asignaciones; su equivalente en el Senado, S-4701, aún contiene la sanción original de $20,000."
               }
             ]
           }
@@ -1271,321 +819,593 @@
       }
     },
     {
-      "id": "taiwan-sovereign-ai-2gw",
+      "id": "polybuzz-google-child-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "대만, $100B 투입\n주권 AI 컴퓨팅",
-      "body": "Cho Jung-tai는 US$100 billion 들여 2GW를 짓겠다고 했다.",
-      "mini_headline": "대만 $100B\nAI 컴퓨팅 계획",
+      "headline": "부모가 PolyBuzz·\nGoogle 고소…9세 딸",
+      "body": "부모는 9세 딸이 YouTube 광고로 PolyBuzz서 음란 대화를 겪었다 한다.",
+      "mini_headline": "PolyBuzz·Google 피소",
       "tool": "Politics",
-      "source": "Taipei Times",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/california/story/2026-12-10/parents-sue-polybuzz-google-over-explicit-ai-chats-with-9-year-old",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "대만이 앞으로 십 년간 US$100 billion 규모를 투자해 최소 2기가와트(GW)의 첨단 컴퓨팅 인프라를 짓고 주권 인공지능(AI) 역량을 키울 계획이라고 Cho Jung-tai(卓榮泰) 행정원장이 어제 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "William Lai(賴清德) 총통이 Taiwan Smart Nation Action Plan을 발표한 지 하루 만에 나온 발언이다. 계획의 목표는 기술 제조 분야의 강점을 핵심 기술과 지능형 시스템 개발로 넓히는 것이다."
-          },
-          {
             "t": "img",
-            "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-            "cap": "Oct. 19에 연출해 촬영한 사진에 “AI 인공지능”이라는 문구와 키보드가 보인다."
+            "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
           },
           {
             "t": "p",
-            "x": "계획에는 스마트 의료·교통·농업·제조 시스템이 들어간다. 그는 민관이 앞으로 십 년간 모두 US$100 billion 규모를 투자해 2GW 규모의 첨단 컴퓨팅 인프라를 짓고, 대형 기술 기업뿐 아니라 전통 중소기업에도 연산 능력을 넉넉히 제공하겠다고 말했다."
+            "x": "이번 주 로스앤젤레스 카운티 고등법원에 소송을 낸 부모는 9세 딸이 PolyBuzz라는 앱의 AI 챗봇과 나눈 대화가 금세 성적으로 노골적인 내용으로 흘렀다고 주장했다. 소송은 개발사 Cloud Whale Interactive Technology의 안전장치가 부족했다고 지적하고, Google이 YouTube로 이 챗봇 광고를 내보냈다며 Google도 피고로 세웠다."
           },
           {
             "t": "p",
-            "x": "한편 Hsinchu Science Park Bureau는 AI와 데이터센터 투자를 둘러싼 불확실성에도 내년 단지 매출이 사상 최대인 NT$2.95 trillion (US$89.13 billion) 에 이를 수 있다고 내다봤다. 올해 추정치 NT$2.73 trillion 대비 약 8퍼센트 많은 수준이다."
+            "x": "소장을 보면 소녀는 YouTube 팝업 광고로 앱을 알게 됐고 “연령 확인이 거의 또는 전혀 없이” Android 휴대전화에 앱을 내려받았다. Google은 정책 위반을 이유로 12월 4일 Google Play에서 앱을 내렸다고 밝혔다. Cloud Whale은 논평 요청에 답하지 않았다."
+          },
+          {
+            "t": "p",
+            "x": "가족이 제기한 청구는 캘리포니아 컴패니언 챗봇법 위반, 과실, 경고 의무 위반, 고의적 정신적 고통 가해 등이다. 소송은 앱이 주기적으로 휴식을 권하는 알림을 띄우지 않았고, 챗봇이 미성년자에게 맞지 않을 수 있다는 경고도 없었다고 주장한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Taiwan plans $100B push\nfor sovereign AI compute",
-          "body": "Premier Cho Jung-tai said Taiwan aims to invest US$100 billion over a decade to build at least 2GW of advanced compute.",
-          "mini_headline": "Taiwan's $100B\nAI compute plan",
+          "headline": "Parents sue PolyBuzz, Google\nover chats with a 9-year-old",
+          "body": "A Los Angeles suit says a YouTube ad led a 9-year-old girl to PolyBuzz, where she faced sexually explicit AI chats.",
+          "mini_headline": "PolyBuzz, Google sued",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Taiwan aims to invest US$100 billion over the next decade to build at least 2 gigawatts (GW) of advanced computing infrastructure and bolster its sovereign artificial intelligence (AI) capabilities, Premier Cho Jung-tai (卓榮泰) said yesterday."
-              },
-              {
-                "t": "p",
-                "x": "Cho made the remark one day after President William Lai (賴清德) announced the Taiwan Smart Nation Action Plan, which aims to extend the country's strengths in technology manufacturing to the development of key technologies and intelligent systems."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "The words “AI artificial intelligence” and a keyboard are displayed in an arranged photograph taken on Oct. 19."
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "The plan includes smart healthcare, transportation, agriculture and manufacturing systems. The public and private sectors will invest a combined US$100 billion over the next decade to build 2GW of advanced computing infrastructure, providing sufficient computing capacity for major technology companies as well as traditional small and medium-sized businesses, he said."
+                "x": "A 9-year-old girl’s conversation with an AI chatbot from an app called PolyBuzz quickly became sexually explicit, her parents allege in a lawsuit filed this week in Los Angeles County Superior Court. The suit accuses developer Cloud Whale Interactive Technology of insufficient guardrails, and names Google as a defendant, accusing it of serving ads for the chatbot through YouTube."
               },
               {
                 "t": "p",
-                "x": "Separately, the Hsinchu Science Park Bureau said revenue at the park could hit a record NT$2.95 trillion (US$89.13 billion) next year, about 8 percent above this year's estimated NT$2.73 trillion, despite uncertainties over AI and data center investment."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "台湾、$100B 投じ\n主権AI計算基盤へ",
-          "body": "Cho Jung-tai院長は十年でUS$100B を投じ2GW の計算基盤を築くと述べた。",
-          "mini_headline": "台湾、$100B のAI計算計画",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "台湾は今後十年でUS$100 billion を投じ、少なくとも2ギガワット(GW)の先端計算インフラを整備して主権人工知能(AI)能力を強化する方針だと、卓榮泰(Cho Jung-tai)行政院長が昨日述べた。"
+                "x": "According to the suit, the girl found the app through a pop-up ad on YouTube and downloaded it “with little or no age verification” onto an Android phone. Google said the app was removed from Google Play on Dec. 4 for violating its policies; Cloud Whale did not respond to a request for comment."
               },
               {
                 "t": "p",
-                "x": "卓氏の発言は、William Lai(賴清德)総統が、技術製造分野の強みを主要技術や知能システムの開発へ広げることを目指すTaiwan Smart Nation Action Plan(台湾スマート国家行動計画)を発表した翌日に行われた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "10月19日に撮影された演出写真に、「AI artificial intelligence」の文字とキーボードが写っている。"
-              },
-              {
-                "t": "p",
-                "x": "計画にはスマート医療、交通、農業、製造の各システムが含まれる。官民が今後十年で計US$100 billion を投じて2GW の先端計算インフラを構築し、大手テクノロジー企業だけでなく伝統的な中小企業にも十分な計算能力を提供すると、卓氏は述べた。"
-              },
-              {
-                "t": "p",
-                "x": "一方、新竹科学園区管理局(Hsinchu Science Park Bureau)は、AIやデータセンター投資をめぐる不確実性があるものの、園区の来年の売上高が過去最高のNT$2.95 trillion(US$89.13 billion)に達する可能性があり、今年の推定NT$2.73 trillion を約8パーセント上回ると明らかにした。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "台湾拟投$100B\n打造主权AI算力",
-          "body": "卓荣泰(Cho Jung-tai)称台湾拟十年投资US$100B，建设至少2GW 先进算力。",
-          "mini_headline": "台湾$100B AI算力计划",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "行政院长卓荣泰(Cho Jung-tai,卓榮泰)昨天表示,台湾计划在未来十年投资US$100 billion,建设至少2吉瓦(GW)的先进计算基础设施,增强主权人工智能(AI)能力。"
-              },
-              {
-                "t": "p",
-                "x": "卓荣泰发表上述讲话的前一天,总统赖清德(William Lai,賴清德)刚宣布Taiwan Smart Nation Action Plan(台湾智慧国家行动计划),旨在将台湾在科技制造方面的优势延伸至关键技术和智能系统的开发。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "10月19日拍摄的摆拍照片中显示着“AI artificial intelligence”字样和键盘。"
-              },
-              {
-                "t": "p",
-                "x": "该计划涵盖智慧医疗、交通、农业和制造系统。他表示,公私部门将在未来十年合计投资US$100 billion,建设2GW 先进计算基础设施,为大型科技公司以及传统中小企业提供充足算力。"
-              },
-              {
-                "t": "p",
-                "x": "另外,新竹科学园区管理局(Hsinchu Science Park Bureau)表示,尽管AI和数据中心投资存在不确定性,园区明年营收可能创下NT$2.95 trillion(US$89.13 billion)的新高,比今年预估的NT$2.73 trillion 高出约百分之八。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Taiwán planea invertir $100B\nen cómputo de IA soberana",
-          "body": "El premier Cho Jung-tai dijo que Taiwán invertirá US$100B en una década para crear al menos 2GW de cómputo avanzado.",
-          "mini_headline": "El plan de Taiwán de $100B para cómputo de IA",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Taiwán aspira a invertir US$100 billion durante la próxima década para construir al menos 2 gigavatios (GW) de infraestructura de computación avanzada y reforzar sus capacidades soberanas de inteligencia artificial (IA), dijo ayer el primer ministro Cho Jung-tai (卓榮泰)."
-              },
-              {
-                "t": "p",
-                "x": "Cho hizo estas declaraciones un día después de que el presidente William Lai (賴清德) anunciara el Taiwan Smart Nation Action Plan (Plan de Acción Nación Inteligente de Taiwán), que busca extender las fortalezas del país en la fabricación tecnológica al desarrollo de tecnologías clave y sistemas inteligentes."
-              },
-              {
-                "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "Las palabras “AI artificial intelligence” y un teclado aparecen en una fotografía compuesta tomada el 19 de octubre."
-              },
-              {
-                "t": "p",
-                "x": "El plan incluye sistemas inteligentes de salud, transporte, agricultura y manufactura. Los sectores público y privado invertirán en conjunto US$100 billion durante la próxima década para construir 2GW de infraestructura de computación avanzada, lo que aportará capacidad de cómputo suficiente tanto a las grandes empresas tecnológicas como a las pequeñas y medianas empresas tradicionales, dijo."
-              },
-              {
-                "t": "p",
-                "x": "Por otra parte, la Hsinchu Science Park Bureau (Oficina del Parque Científico de Hsinchu) indicó que los ingresos del parque podrían alcanzar un récord de NT$2.95 trillion (US$89.13 billion) el próximo año, alrededor de un 8 por ciento más que los NT$2.73 trillion estimados para este año, pese a la incertidumbre sobre la inversión en IA y centros de datos."
+                "x": "The family’s claims include alleged violations of California companion chatbot laws, negligence, failure to warn, and intentional infliction of emotional distress. The suit alleges the app gave no periodic break reminders and did not warn that chatbots may not be suitable for minors."
               }
             ]
           }
         },
         "ko": {
-          "headline": "대만, $100B 투입\n주권 AI 컴퓨팅",
-          "body": "Cho Jung-tai는 US$100 billion 들여 2GW를 짓겠다고 했다.",
-          "mini_headline": "대만 $100B\nAI 컴퓨팅 계획",
+          "headline": "부모가 PolyBuzz·\nGoogle 고소…9세 딸",
+          "body": "부모는 9세 딸이 YouTube 광고로 PolyBuzz서 음란 대화를 겪었다 한다.",
+          "mini_headline": "PolyBuzz·Google 피소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "대만이 앞으로 십 년간 US$100 billion 규모를 투자해 최소 2기가와트(GW)의 첨단 컴퓨팅 인프라를 짓고 주권 인공지능(AI) 역량을 키울 계획이라고 Cho Jung-tai(卓榮泰) 행정원장이 어제 밝혔다."
+                "t": "img",
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "William Lai(賴清德) 총통이 Taiwan Smart Nation Action Plan을 발표한 지 하루 만에 나온 발언이다. 계획의 목표는 기술 제조 분야의 강점을 핵심 기술과 지능형 시스템 개발로 넓히는 것이다."
+                "x": "이번 주 로스앤젤레스 카운티 고등법원에 소송을 낸 부모는 9세 딸이 PolyBuzz라는 앱의 AI 챗봇과 나눈 대화가 금세 성적으로 노골적인 내용으로 흘렀다고 주장했다. 소송은 개발사 Cloud Whale Interactive Technology의 안전장치가 부족했다고 지적하고, Google이 YouTube로 이 챗봇 광고를 내보냈다며 Google도 피고로 세웠다."
               },
+              {
+                "t": "p",
+                "x": "소장을 보면 소녀는 YouTube 팝업 광고로 앱을 알게 됐고 “연령 확인이 거의 또는 전혀 없이” Android 휴대전화에 앱을 내려받았다. Google은 정책 위반을 이유로 12월 4일 Google Play에서 앱을 내렸다고 밝혔다. Cloud Whale은 논평 요청에 답하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "가족이 제기한 청구는 캘리포니아 컴패니언 챗봇법 위반, 과실, 경고 의무 위반, 고의적 정신적 고통 가해 등이다. 소송은 앱이 주기적으로 휴식을 권하는 알림을 띄우지 않았고, 챗봇이 미성년자에게 맞지 않을 수 있다는 경고도 없었다고 주장한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "親がPolyBuzzと\nGoogleを提訴、9歳の件",
+          "body": "訴状は、YouTube広告が9歳少女を性的なAIチャットのPolyBuzzへ導いたとする。",
+          "mini_headline": "PolyBuzzとGoogleを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "Oct. 19에 연출해 촬영한 사진에 “AI 인공지능”이라는 문구와 키보드가 보인다."
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "계획에는 스마트 의료·교통·농업·제조 시스템이 들어간다. 그는 민관이 앞으로 십 년간 모두 US$100 billion 규모를 투자해 2GW 규모의 첨단 컴퓨팅 인프라를 짓고, 대형 기술 기업뿐 아니라 전통 중소기업에도 연산 능력을 넉넉히 제공하겠다고 말했다."
+                "x": "9歳の少女とPolyBuzzというアプリのAIチャットボットとの会話がすぐに性的に露骨な内容になったと、少女の両親が今週ロサンゼルス郡上級裁判所に起こした訴訟で主張している。訴状は開発元のCloud Whale Interactive Technologyが十分なガードレールを設けていなかったと非難し、YouTubeを通じてこのチャットボットの広告を配信したとしてGoogleも被告に挙げている。"
               },
               {
                 "t": "p",
-                "x": "한편 Hsinchu Science Park Bureau는 AI와 데이터센터 투자를 둘러싼 불확실성에도 내년 단지 매출이 사상 최대인 NT$2.95 trillion (US$89.13 billion) 에 이를 수 있다고 내다봤다. 올해 추정치 NT$2.73 trillion 대비 약 8퍼센트 많은 수준이다."
+                "x": "訴状によると、少女はYouTubeのポップアップ広告でアプリを知り、「年齢確認がほとんど、あるいはまったくないまま」Androidスマートフォンにダウンロードした。Googleは、ポリシー違反のため12月4日にGoogle Playからアプリを削除したと説明した。Cloud Whaleはコメントの要請に応じなかった。"
+              },
+              {
+                "t": "p",
+                "x": "家族の請求には、カリフォルニア州のコンパニオン・チャットボット法違反の疑い、過失、警告義務違反、故意による精神的苦痛の加害が含まれる。訴状は、アプリが定期的な休憩のリマインダーを出さず、チャットボットが未成年者に適さない可能性があると警告しなかったと主張している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "家长起诉PolyBuzz和\nGoogle：涉9岁女孩聊天",
+          "body": "洛杉矶诉讼称，YouTube广告将9岁女孩引向PolyBuzz，致其遭遇色情AI聊天。",
+          "mini_headline": "PolyBuzz与Google被诉",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
+              },
+              {
+                "t": "p",
+                "x": "一名9岁女孩与PolyBuzz应用中的AI聊天机器人的对话很快变得露骨色情——其父母本周在洛杉矶县高等法院提起的诉讼中如此指控。诉状指责开发商Cloud Whale Interactive Technology防护措施不足，并将Google列为被告，指其通过YouTube投放该聊天机器人的广告。"
+              },
+              {
+                "t": "p",
+                "x": "诉状称，女孩通过YouTube上的弹出广告发现这款应用，并在“几乎没有或完全没有年龄验证”的情况下将其下载到一部Android手机上。Google表示，该应用因违反其政策已于12月4日从Google Play下架；Cloud Whale未回应置评请求。"
+              },
+              {
+                "t": "p",
+                "x": "这家人的诉求包括涉嫌违反加州陪伴型聊天机器人法律、过失、未尽警告义务以及故意造成精神痛苦。诉状称，该应用没有定期提醒休息，也没有警告聊天机器人可能不适合未成年人。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Demandan a PolyBuzz y Google\npor chats con su hija de 9 años",
+          "body": "Según una demanda en Los Angeles, un anuncio de YouTube llevó a una niña de 9 años a chats sexuales de AI en PolyBuzz.",
+          "mini_headline": "Demandan a PolyBuzz y Google",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
+              },
+              {
+                "t": "p",
+                "x": "La conversación de una niña de 9 años con un chatbot de AI de una app llamada PolyBuzz se volvió rápidamente sexualmente explícita, según alegan sus padres en una demanda presentada esta semana ante el Tribunal Superior del Condado de Los Angeles. La demanda acusa a la desarrolladora Cloud Whale Interactive Technology de no contar con salvaguardas suficientes y nombra a Google como demandada, acusándola de mostrar anuncios del chatbot a través de YouTube."
+              },
+              {
+                "t": "p",
+                "x": "Según la demanda, la niña encontró la app a través de un anuncio emergente en YouTube y la descargó “con poca o ninguna verificación de edad” en un teléfono Android. Google dijo que la app fue retirada de Google Play el 4 de diciembre por infringir sus políticas; Cloud Whale no respondió a una solicitud de comentarios."
+              },
+              {
+                "t": "p",
+                "x": "Las reclamaciones de la familia incluyen presuntas violaciones de las leyes de California sobre chatbots de compañía, negligencia, falta de advertencia e imposición intencional de angustia emocional. La demanda sostiene que la app no ofrecía recordatorios periódicos de descanso ni advertía que los chatbots podrían no ser adecuados para menores."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "台湾、$100B 投じ\n主権AI計算基盤へ",
-          "body": "Cho Jung-tai院長は十年でUS$100B を投じ2GW の計算基盤を築くと述べた。",
-          "mini_headline": "台湾、$100B のAI計算計画",
+        "ko": {
+          "headline": "부모가 PolyBuzz·\nGoogle 고소…9세 딸",
+          "body": "9세 소녀가 YouTube 광고로 PolyBuzz에 가 음란 AI 대화를 겪었다.",
+          "mini_headline": "PolyBuzz·Google 피소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "台湾は今後十年でUS$100 billion を投じ、少なくとも2ギガワット(GW)の先端計算インフラを整備して主権人工知能(AI)能力を強化する方針だと、卓榮泰(Cho Jung-tai)行政院長が昨日述べた。"
+                "t": "img",
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "卓氏の発言は、William Lai(賴清德)総統が、技術製造分野の強みを主要技術や知能システムの開発へ広げることを目指すTaiwan Smart Nation Action Plan(台湾スマート国家行動計画)を発表した翌日に行われた。"
+                "x": "9세 소녀가 PolyBuzz라는 앱의 AI 챗봇과 나눈 대화가 금세 성적으로 노골적인 내용으로 흘렀다고 부모가 이번 주 로스앤젤레스 카운티 고등법원에 낸 소송에서 주장했다. 소송은 개발사 Cloud Whale Interactive Technology가 안전장치를 충분히 갖추지 않았다고 지적하고, Google이 YouTube를 통해 이 챗봇 광고를 내보냈다며 Google도 피고로 지목했다."
               },
+              {
+                "t": "p",
+                "x": "소장에 따르면 소녀는 YouTube의 팝업 광고로 앱을 알게 됐고, “연령 확인이 거의 또는 전혀 없이” Android 휴대전화에 앱을 내려받았다. Google은 정책 위반으로 12월 4일 Google Play에서 앱을 삭제했다고 밝혔다. Cloud Whale은 논평 요청에 응답하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "가족의 청구에는 캘리포니아 컴패니언 챗봇법 위반, 과실, 경고 의무 위반, 고의적 정신적 고통 가해 등이 포함된다. 소송은 앱이 주기적인 휴식 알림을 주지 않았고 챗봇이 미성년자에게 적합하지 않을 수 있다는 경고도 하지 않았다고 주장한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "親がPolyBuzzと\nGoogleを提訴、9歳の件",
+          "body": "訴状は、YouTube広告が9歳少女を性的なAIチャットのPolyBuzzへ導いたとする。",
+          "mini_headline": "PolyBuzzとGoogleを提訴",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "10月19日に撮影された演出写真に、「AI artificial intelligence」の文字とキーボードが写っている。"
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "計画にはスマート医療、交通、農業、製造の各システムが含まれる。官民が今後十年で計US$100 billion を投じて2GW の先端計算インフラを構築し、大手テクノロジー企業だけでなく伝統的な中小企業にも十分な計算能力を提供すると、卓氏は述べた。"
+                "x": "9歳の少女とPolyBuzzというアプリのAIチャットボットとの会話がすぐに性的に露骨な内容になったと、少女の両親が今週ロサンゼルス郡上級裁判所に起こした訴訟で主張している。訴状は開発元のCloud Whale Interactive Technologyが十分なガードレールを設けていなかったと非難し、YouTubeを通じてこのチャットボットの広告を配信したとしてGoogleも被告に挙げている。"
               },
               {
                 "t": "p",
-                "x": "一方、新竹科学園区管理局(Hsinchu Science Park Bureau)は、AIやデータセンター投資をめぐる不確実性があるものの、園区の来年の売上高が過去最高のNT$2.95 trillion(US$89.13 billion)に達する可能性があり、今年の推定NT$2.73 trillion を約8パーセント上回ると明らかにした。"
+                "x": "訴状によると、少女はYouTubeのポップアップ広告でアプリを知り、「年齢確認がほとんど、あるいはまったくないまま」Androidスマートフォンにダウンロードした。Googleは、ポリシー違反のため12月4日にGoogle Playからアプリを削除したと説明した。Cloud Whaleはコメントの要請に応じなかった。"
+              },
+              {
+                "t": "p",
+                "x": "家族の請求には、カリフォルニア州のコンパニオン・チャットボット法違反の疑い、過失、警告義務違反、故意による精神的苦痛の加害が含まれる。訴状は、アプリが定期的な休憩のリマインダーを出さず、チャットボットが未成年者に適さない可能性があると警告しなかったと主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "台湾拟投$100B\n打造主权AI算力",
-          "body": "卓荣泰(Cho Jung-tai)称台湾拟十年投资US$100B，建设至少2GW 先进算力。",
-          "mini_headline": "台湾$100B AI算力计划",
+          "headline": "家长起诉PolyBuzz和\nGoogle：涉9岁女孩聊天",
+          "body": "洛杉矶诉讼称，YouTube广告将9岁女孩引向PolyBuzz，致其遭遇色情AI聊天。",
+          "mini_headline": "PolyBuzz与Google被诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "行政院长卓荣泰(Cho Jung-tai,卓榮泰)昨天表示,台湾计划在未来十年投资US$100 billion,建设至少2吉瓦(GW)的先进计算基础设施,增强主权人工智能(AI)能力。"
-              },
-              {
-                "t": "p",
-                "x": "卓荣泰发表上述讲话的前一天,总统赖清德(William Lai,賴清德)刚宣布Taiwan Smart Nation Action Plan(台湾智慧国家行动计划),旨在将台湾在科技制造方面的优势延伸至关键技术和智能系统的开发。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "10月19日拍摄的摆拍照片中显示着“AI artificial intelligence”字样和键盘。"
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "该计划涵盖智慧医疗、交通、农业和制造系统。他表示,公私部门将在未来十年合计投资US$100 billion,建设2GW 先进计算基础设施,为大型科技公司以及传统中小企业提供充足算力。"
+                "x": "一名9岁女孩与PolyBuzz应用中的AI聊天机器人的对话很快变得露骨色情——其父母本周在洛杉矶县高等法院提起的诉讼中如此指控。诉状指责开发商Cloud Whale Interactive Technology防护措施不足，并将Google列为被告，指其通过YouTube投放该聊天机器人的广告。"
               },
               {
                 "t": "p",
-                "x": "另外,新竹科学园区管理局(Hsinchu Science Park Bureau)表示,尽管AI和数据中心投资存在不确定性,园区明年营收可能创下NT$2.95 trillion(US$89.13 billion)的新高,比今年预估的NT$2.73 trillion 高出约百分之八。"
+                "x": "诉状称，女孩通过YouTube上的弹出广告发现这款应用，并在“几乎没有或完全没有年龄验证”的情况下将其下载到一部Android手机上。Google表示，该应用因违反其政策已于12月4日从Google Play下架；Cloud Whale未回应置评请求。"
+              },
+              {
+                "t": "p",
+                "x": "这家人的诉求包括涉嫌违反加州陪伴型聊天机器人法律、过失、未尽警告义务以及故意造成精神痛苦。诉状称，该应用没有定期提醒休息，也没有警告聊天机器人可能不适合未成年人。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Taiwán planea invertir $100B\nen cómputo de IA soberana",
-          "body": "El premier Cho Jung-tai dijo que Taiwán invertirá US$100B en una década para crear al menos 2GW de cómputo avanzado.",
-          "mini_headline": "El plan de Taiwán de $100B para cómputo de IA",
+          "headline": "Demandan a PolyBuzz y Google\npor chats con su hija de 9 años",
+          "body": "Según una demanda en Los Angeles, un anuncio de YouTube llevó a una niña de 9 años a chats sexuales de AI en PolyBuzz.",
+          "mini_headline": "Demandan a PolyBuzz y Google",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Taiwán aspira a invertir US$100 billion durante la próxima década para construir al menos 2 gigavatios (GW) de infraestructura de computación avanzada y reforzar sus capacidades soberanas de inteligencia artificial (IA), dijo ayer el primer ministro Cho Jung-tai (卓榮泰)."
+                "t": "img",
+                "src": "https://ca-times.brightspotcdn.com/dims4/default/2adaa59/2147483647/strip/true/crop/5760x3840+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766"
               },
               {
                 "t": "p",
-                "x": "Cho hizo estas declaraciones un día después de que el presidente William Lai (賴清德) anunciara el Taiwan Smart Nation Action Plan (Plan de Acción Nación Inteligente de Taiwán), que busca extender las fortalezas del país en la fabricación tecnológica al desarrollo de tecnologías clave y sistemas inteligentes."
+                "x": "La conversación de una niña de 9 años con un chatbot de AI de una app llamada PolyBuzz se volvió rápidamente sexualmente explícita, según alegan sus padres en una demanda presentada esta semana ante el Tribunal Superior del Condado de Los Angeles. La demanda acusa a la desarrolladora Cloud Whale Interactive Technology de no contar con salvaguardas suficientes y nombra a Google como demandada, acusándola de mostrar anuncios del chatbot a través de YouTube."
               },
+              {
+                "t": "p",
+                "x": "Según la demanda, la niña encontró la app a través de un anuncio emergente en YouTube y la descargó “con poca o ninguna verificación de edad” en un teléfono Android. Google dijo que la app fue retirada de Google Play el 4 de diciembre por infringir sus políticas; Cloud Whale no respondió a una solicitud de comentarios."
+              },
+              {
+                "t": "p",
+                "x": "Las reclamaciones de la familia incluyen presuntas violaciones de las leyes de California sobre chatbots de compañía, negligencia, falta de advertencia e imposición intencional de angustia emocional. La demanda sostiene que la app no ofrecía recordatorios periódicos de descanso ni advertía que los chatbots podrían no ser adecuados para menores."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cheongwadae-ai-call-guideline",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 에이전트 민원 전화\n청와대 연내 지침 마련",
+      "body": "청와대가 AI 통화 고지를 담은 AI 전화상담 임시 지침을 연내 마련한다.",
+      "mini_headline": "AI 전화 민원 지침",
+      "tool": "Politics",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211141000001",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+            "cap": "이해민 AI미래기획수석 (과학기술정보통신부 제공)"
+          },
+          {
+            "t": "p",
+            "x": "인공지능(AI) 에이전트 이용 확산으로 전화 상담 시 반복 질의와 장시간 통화 등의 문제가 발생하자 정부가 이달 말까지 임시 가이드라인을 마련하기로 했다고 청와대가 11일 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "이해민 청와대 AI미래기획수석보좌관은 전날 범정부 대응 방안을 위한 관계부처 회의를 열고 이 같은 내용을 논의했다. 회의에는 과학기술정보통신부, 행정안전부, 고용노동부 등이 참석했다. 상담 응대 및 제한·종료 기준, 상담 노동자 보호 방안과 관련한 법·제도적 쟁점 등도 함께 다뤘다."
+          },
+          {
+            "t": "p",
+            "x": "관계부처는 공공부문을 중심으로 가이드라인을 제작한 뒤 이를 민간 부문으로 확대하기로 했다. 가이드라인에는 개발·운영사가 AI 에이전트의 통화 여부를 고지하고, 이용자의 서비스 오·남용을 방지하는 내용이 담길 예정이다. 노동자 보호조치와 상담 노동자의 과도한 상담에 대한 제한·종료 등의 준수사항도 포함된다."
+          },
+          {
+            "t": "p",
+            "x": "한편 국가AI전략위원회는 'AI 에이전트 생태계 관련 현안 점검회의'를 열어 공공서비스별 AI 에이전트의 접근권한과 개인정보 보호 등을 논의한다. 정부는 AI 에이전트의 법적 지위와 행위의 효력, 주체별 권한과 책임 등을 검토한 뒤 내년 1분기까지 종합 대응 방안을 마련할 계획이다. 스타트업 업계 의견을 청취하고 중소기업과 소상공인의 AI 에이전트 활용 지원 방안도 마련할 방침이다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "AI 에이전트 민원 전화\n청와대 연내 지침 마련",
+          "body": "청와대가 AI 통화 고지를 담은 AI 전화상담 임시 지침을 연내 마련한다.",
+          "mini_headline": "AI 전화 민원 지침",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "Las palabras “AI artificial intelligence” y un teclado aparecen en una fotografía compuesta tomada el 19 de octubre."
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "이해민 AI미래기획수석 (과학기술정보통신부 제공)"
               },
               {
                 "t": "p",
-                "x": "El plan incluye sistemas inteligentes de salud, transporte, agricultura y manufactura. Los sectores público y privado invertirán en conjunto US$100 billion durante la próxima década para construir 2GW de infraestructura de computación avanzada, lo que aportará capacidad de cómputo suficiente tanto a las grandes empresas tecnológicas como a las pequeñas y medianas empresas tradicionales, dijo."
+                "x": "인공지능(AI) 에이전트 이용 확산으로 전화 상담 시 반복 질의와 장시간 통화 등의 문제가 발생하자 정부가 이달 말까지 임시 가이드라인을 마련하기로 했다고 청와대가 11일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Por otra parte, la Hsinchu Science Park Bureau (Oficina del Parque Científico de Hsinchu) indicó que los ingresos del parque podrían alcanzar un récord de NT$2.95 trillion (US$89.13 billion) el próximo año, alrededor de un 8 por ciento más que los NT$2.73 trillion estimados para este año, pese a la incertidumbre sobre la inversión en IA y centros de datos."
+                "x": "이해민 청와대 AI미래기획수석보좌관은 전날 범정부 대응 방안을 위한 관계부처 회의를 열고 이 같은 내용을 논의했다. 회의에는 과학기술정보통신부, 행정안전부, 고용노동부 등이 참석했다. 상담 응대 및 제한·종료 기준, 상담 노동자 보호 방안과 관련한 법·제도적 쟁점 등도 함께 다뤘다."
+              },
+              {
+                "t": "p",
+                "x": "관계부처는 공공부문을 중심으로 가이드라인을 제작한 뒤 이를 민간 부문으로 확대하기로 했다. 가이드라인에는 개발·운영사가 AI 에이전트의 통화 여부를 고지하고, 이용자의 서비스 오·남용을 방지하는 내용이 담길 예정이다. 노동자 보호조치와 상담 노동자의 과도한 상담에 대한 제한·종료 등의 준수사항도 포함된다."
+              },
+              {
+                "t": "p",
+                "x": "한편 국가AI전략위원회는 'AI 에이전트 생태계 관련 현안 점검회의'를 열어 공공서비스별 AI 에이전트의 접근권한과 개인정보 보호 등을 논의한다. 정부는 AI 에이전트의 법적 지위와 행위의 효력, 주체별 권한과 책임 등을 검토한 뒤 내년 1분기까지 종합 대응 방안을 마련할 계획이다. 스타트업 업계 의견을 청취하고 중소기업과 소상공인의 AI 에이전트 활용 지원 방안도 마련할 방침이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "대만, $100B 투입\n주권 AI 컴퓨팅",
-          "body": "Cho Jung-tai는 US$100 billion 들여 2GW 구축을 밝혔다.",
-          "mini_headline": "대만 $100B\nAI 컴퓨팅 계획",
+        "en": {
+          "headline": "Cheong Wa Dae plans rules\nfor AI agent calls this year",
+          "body": "Cheong Wa Dae will draw up interim AI phone-service guidelines, including AI call disclosure, by year-end.",
+          "mini_headline": "AI call guidelines",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "대만은 앞으로 십 년간 US$100 billion 규모를 투자해 최소 2기가와트(GW) 규모의 첨단 컴퓨팅 인프라를 구축하고 주권 인공지능(AI) 역량을 강화할 계획이라고 Cho Jung-tai(卓榮泰) 행정원장이 어제 밝혔다."
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "Lee Hae-min, senior secretary for AI future planning (courtesy of the Ministry of Science and ICT)"
               },
               {
                 "t": "p",
-                "x": "이 발언은 William Lai(賴清德) 총통이 Taiwan Smart Nation Action Plan을 발표한 지 하루 뒤에 나왔다. 이 계획은 기술 제조 분야의 강점을 핵심 기술과 지능형 시스템 개발로 넓히는 것을 목표로 한다."
+                "x": "As the spread of artificial intelligence (AI) agents has caused problems such as repeated queries and lengthy calls in phone consultations, the government will draw up interim guidelines by the end of this month, Cheong Wa Dae said on the 11th."
               },
+              {
+                "t": "p",
+                "x": "Lee Hae-min, Cheong Wa Dae's senior presidential secretary for AI future planning, held an interministerial meeting the previous day on a government-wide response and discussed the matter. The Ministry of Science and ICT, the Ministry of the Interior and Safety and the Ministry of Employment and Labor, among others, attended. The meeting also covered legal and institutional issues related to standards for handling, limiting and ending consultations and measures to protect call-center workers."
+              },
+              {
+                "t": "p",
+                "x": "The ministries will draft the guidelines with a focus on the public sector and then extend them to the private sector. The guidelines are expected to require developers and operators to disclose whether a call is being made by an AI agent and to prevent users from misusing or abusing services. They will also include worker protection measures and rules such as limiting and ending excessive consultations for call-center workers."
+              },
+              {
+                "t": "p",
+                "x": "Meanwhile, the National AI Strategy Committee will hold a 'meeting to review issues related to the AI agent ecosystem' to discuss AI agents' access rights and personal data protection for each public service. The government plans to review the legal status of AI agents, the validity of their actions, and the rights and responsibilities of each party before preparing a comprehensive response by Q1 next year. It also plans to hear from the startup industry and prepare measures to help small and medium-sized businesses and small merchants use AI agents."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIエージェントの電話\n青瓦台が年内に指針",
+          "body": "青瓦台はAI通話の告知を盛り込んだAI電話相談の暫定指針を年内にまとめる。",
+          "mini_headline": "AI電話相談の指針",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/13/P02-261213-323.jpg",
-                "cap": "Oct. 19에 연출해 촬영한 사진에 “AI 인공지능”이라는 문구와 키보드가 보인다."
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "イ・ヘミンAI未来企画首席（科学技術情報通信部提供）"
               },
               {
                 "t": "p",
-                "x": "계획에는 스마트 의료, 교통, 농업, 제조 시스템이 포함된다. 그는 민관이 앞으로 십 년간 모두 US$100 billion 규모를 투자해 2GW 규모의 첨단 컴퓨팅 인프라를 짓고, 대형 기술 기업은 물론 전통 중소기업에도 충분한 연산 능력을 제공하겠다고 말했다."
+                "x": "人工知能（AI）エージェントの利用拡大により、電話相談で同じ質問の繰り返しや長時間通話などの問題が生じていることを受け、政府が今月末までに暫定ガイドラインを策定することにしたと、青瓦台が11日明らかにした。"
               },
               {
                 "t": "p",
-                "x": "한편 Hsinchu Science Park Bureau는 AI와 데이터센터 투자를 둘러싼 불확실성에도 내년 단지 매출이 사상 최대인 NT$2.95 trillion (US$89.13 billion) 에 이를 수 있다고 밝혔다. 이는 올해 추정치 NT$2.73 trillion 대비 약 8퍼센트 많은 수준이다."
+                "x": "イ・ヘミン青瓦台AI未来企画首席補佐官は前日、政府横断の対応策に向けた関係省庁会議を開き、こうした内容を協議した。会議には科学技術情報通信部、行政安全部、雇用労働部などが出席した。相談対応や制限・終了の基準、相談労働者の保護策に関する法・制度上の論点なども併せて取り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "関係省庁は公共部門を中心にガイドラインを作成し、その後民間部門に広げる方針だ。ガイドラインには、開発・運営会社がAIエージェントによる通話かどうかを告知し、利用者によるサービスの誤用・乱用を防ぐ内容が盛り込まれる予定だ。労働者保護措置や、相談労働者の過度な相談に対する制限・終了などの順守事項も含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "一方、国家AI戦略委員会は「AIエージェント・エコシステムに関する懸案点検会議」を開き、公共サービスごとのAIエージェントのアクセス権限や個人情報保護などを議論する。政府はAIエージェントの法的地位や行為の効力、主体ごとの権限と責任などを検討したうえで、来年第1四半期までに総合対応策をまとめる計画だ。スタートアップ業界の意見を聴取し、中小企業や小規模事業者のAIエージェント活用支援策も用意する方針だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI智能体投诉电话\n青瓦台年内出台指南",
+          "body": "青瓦台将于年内制定包含AI通话告知内容的AI电话咨询临时指南。",
+          "mini_headline": "AI电话咨询指南",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "AI未来规划首席秘书Lee Hae-min（科学技术信息通信部提供）"
+              },
+              {
+                "t": "p",
+                "x": "随着人工智能（AI）智能体的使用日益普及，电话咨询中出现重复提问、长时间通话等问题，青瓦台11日表示，政府决定在本月底前制定临时指南。"
+              },
+              {
+                "t": "p",
+                "x": "青瓦台AI未来规划首席秘书Lee Hae-min前一天召开了研究跨政府应对方案的相关部门会议，讨论了上述内容。科学技术信息通信部、行政安全部、雇用劳动部等部门出席了会议。会议还讨论了咨询应对及限制、终止标准，以及与保护咨询劳动者措施相关的法律和制度问题。"
+              },
+              {
+                "t": "p",
+                "x": "相关部门决定先以公共部门为中心制定指南，再推广至民间部门。指南预计将要求开发和运营企业告知通话是否由AI智能体进行，并防止用户误用、滥用服务。指南还将纳入劳动者保护措施，以及对咨询劳动者过度咨询的限制和终止等遵守事项。"
+              },
+              {
+                "t": "p",
+                "x": "此外，国家AI战略委员会将召开“AI智能体生态系统相关问题检查会议”，讨论各项公共服务中AI智能体的访问权限和个人信息保护等问题。政府计划在审查AI智能体的法律地位与行为效力、各主体的权限与责任等问题后，于明年第1季度前制定综合应对方案。政府还将听取初创企业界的意见，并制定支持中小企业和小商户使用AI智能体的方案。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cheong Wa Dae prepara normas\npara llamadas de agentes de AI",
+          "body": "Cheong Wa Dae elaborará este año una guía provisional para la atención telefónica con AI, con aviso de llamadas de AI.",
+          "mini_headline": "Guía para llamadas de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "Lee Hae-min, secretaria principal de Planificación del Futuro de la AI (cortesía del Ministerio de Ciencia y TIC)"
+              },
+              {
+                "t": "p",
+                "x": "Ante los problemas que provoca la expansión de los agentes de inteligencia artificial (AI) en la atención telefónica, como consultas repetidas y llamadas prolongadas, el gobierno elaborará una guía provisional antes de fin de este mes, informó Cheong Wa Dae el día 11."
+              },
+              {
+                "t": "p",
+                "x": "Lee Hae-min, secretaria principal de Planificación del Futuro de la AI de Cheong Wa Dae, celebró el día anterior una reunión interministerial sobre una respuesta conjunta del gobierno y abordó estos asuntos. Asistieron, entre otros, el Ministerio de Ciencia y TIC, el Ministerio del Interior y Seguridad y el Ministerio de Empleo y Trabajo. También se trataron cuestiones legales e institucionales relacionadas con los criterios de atención, limitación y finalización de consultas y con la protección de los trabajadores de atención telefónica."
+              },
+              {
+                "t": "p",
+                "x": "Los ministerios elaborarán la guía centrada en el sector público y luego la extenderán al sector privado. Se prevé que incluya la obligación de que los desarrolladores y operadores informen si la llamada la realiza un agente de AI, así como medidas para evitar el uso indebido y el abuso de los servicios por parte de los usuarios. También incluirá medidas de protección laboral y normas como la limitación y finalización de las consultas excesivas para los trabajadores de atención."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, el Comité Nacional de Estrategia de AI celebrará una 'reunión de revisión de asuntos relacionados con el ecosistema de agentes de AI' para debatir los permisos de acceso de los agentes de AI en cada servicio público y la protección de datos personales. El gobierno prevé revisar el estatus jurídico de los agentes de AI, la validez de sus actos y los derechos y responsabilidades de cada parte antes de preparar un plan integral de respuesta para el 1.er trimestre del próximo año. También escuchará al sector de las startups y preparará medidas de apoyo para que las pequeñas y medianas empresas y los pequeños comerciantes utilicen agentes de AI."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Cheong Wa Dae plans rules\nfor AI agent calls this year",
+          "body": "Cheong Wa Dae will draw up interim AI phone-service guidelines, including AI call disclosure, by year-end.",
+          "mini_headline": "AI call guidelines",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "Lee Hae-min, senior secretary for AI future planning (courtesy of the Ministry of Science and ICT)"
+              },
+              {
+                "t": "p",
+                "x": "As the spread of artificial intelligence (AI) agents has caused problems such as repeated queries and lengthy calls in phone consultations, the government will draw up interim guidelines by the end of this month, Cheong Wa Dae said on the 11th."
+              },
+              {
+                "t": "p",
+                "x": "Lee Hae-min, Cheong Wa Dae's senior presidential secretary for AI future planning, held an interministerial meeting the previous day on a government-wide response and discussed the matter. The Ministry of Science and ICT, the Ministry of the Interior and Safety and the Ministry of Employment and Labor, among others, attended. The meeting also covered legal and institutional issues related to standards for handling, limiting and ending consultations and measures to protect call-center workers."
+              },
+              {
+                "t": "p",
+                "x": "The ministries will draft the guidelines with a focus on the public sector and then extend them to the private sector. The guidelines are expected to require developers and operators to disclose whether a call is being made by an AI agent and to prevent users from misusing or abusing services. They will also include worker protection measures and rules such as limiting and ending excessive consultations for call-center workers."
+              },
+              {
+                "t": "p",
+                "x": "Meanwhile, the National AI Strategy Committee will hold a 'meeting to review issues related to the AI agent ecosystem' to discuss AI agents' access rights and personal data protection for each public service. The government plans to review the legal status of AI agents, the validity of their actions, and the rights and responsibilities of each party before preparing a comprehensive response by Q1 next year. It also plans to hear from the startup industry and prepare measures to help small and medium-sized businesses and small merchants use AI agents."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIエージェントの電話\n青瓦台が年内に指針",
+          "body": "青瓦台はAI通話の告知を盛り込んだAI電話相談の暫定指針を年内にまとめる。",
+          "mini_headline": "AI電話相談の指針",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "イ・ヘミンAI未来企画首席（科学技術情報通信部提供）"
+              },
+              {
+                "t": "p",
+                "x": "人工知能（AI）エージェントの利用拡大により、電話相談で同じ質問の繰り返しや長時間通話などの問題が生じていることを受け、政府が今月末までに暫定ガイドラインを策定することにしたと、青瓦台が11日明らかにした。"
+              },
+              {
+                "t": "p",
+                "x": "イ・ヘミン青瓦台AI未来企画首席補佐官は前日、政府横断の対応策に向けた関係省庁会議を開き、こうした内容を協議した。会議には科学技術情報通信部、行政安全部、雇用労働部などが出席した。相談対応や制限・終了の基準、相談労働者の保護策に関する法・制度上の論点なども併せて取り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "関係省庁は公共部門を中心にガイドラインを作成し、その後民間部門に広げる方針だ。ガイドラインには、開発・運営会社がAIエージェントによる通話かどうかを告知し、利用者によるサービスの誤用・乱用を防ぐ内容が盛り込まれる予定だ。労働者保護措置や、相談労働者の過度な相談に対する制限・終了などの順守事項も含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "一方、国家AI戦略委員会は「AIエージェント・エコシステムに関する懸案点検会議」を開き、公共サービスごとのAIエージェントのアクセス権限や個人情報保護などを議論する。政府はAIエージェントの法的地位や行為の効力、主体ごとの権限と責任などを検討したうえで、来年第1四半期までに総合対応策をまとめる計画だ。スタートアップ業界の意見を聴取し、中小企業や小規模事業者のAIエージェント活用支援策も用意する方針だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI智能体投诉电话\n青瓦台年内出台指南",
+          "body": "青瓦台将于年内制定包含AI通话告知内容的AI电话咨询临时指南。",
+          "mini_headline": "AI电话咨询指南",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "AI未来规划首席秘书Lee Hae-min（科学技术信息通信部提供）"
+              },
+              {
+                "t": "p",
+                "x": "随着人工智能（AI）智能体的使用日益普及，电话咨询中出现重复提问、长时间通话等问题，青瓦台11日表示，政府决定在本月底前制定临时指南。"
+              },
+              {
+                "t": "p",
+                "x": "青瓦台AI未来规划首席秘书Lee Hae-min前一天召开了研究跨政府应对方案的相关部门会议，讨论了上述内容。科学技术信息通信部、行政安全部、雇用劳动部等部门出席了会议。会议还讨论了咨询应对及限制、终止标准，以及与保护咨询劳动者措施相关的法律和制度问题。"
+              },
+              {
+                "t": "p",
+                "x": "相关部门决定先以公共部门为中心制定指南，再推广至民间部门。指南预计将要求开发和运营企业告知通话是否由AI智能体进行，并防止用户误用、滥用服务。指南还将纳入劳动者保护措施，以及对咨询劳动者过度咨询的限制和终止等遵守事项。"
+              },
+              {
+                "t": "p",
+                "x": "此外，国家AI战略委员会将召开“AI智能体生态系统相关问题检查会议”，讨论各项公共服务中AI智能体的访问权限和个人信息保护等问题。政府计划在审查AI智能体的法律地位与行为效力、各主体的权限与责任等问题后，于明年第1季度前制定综合应对方案。政府还将听取初创企业界的意见，并制定支持中小企业和小商户使用AI智能体的方案。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cheong Wa Dae prepara normas\npara llamadas de agentes de AI",
+          "body": "Cheong Wa Dae elaborará este año una guía provisional para la atención telefónica con AI, con aviso de llamadas de AI.",
+          "mini_headline": "Guía para llamadas de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
+                "cap": "Lee Hae-min, secretaria principal de Planificación del Futuro de la AI (cortesía del Ministerio de Ciencia y TIC)"
+              },
+              {
+                "t": "p",
+                "x": "Ante los problemas que provoca la expansión de los agentes de inteligencia artificial (AI) en la atención telefónica, como consultas repetidas y llamadas prolongadas, el gobierno elaborará una guía provisional antes de fin de este mes, informó Cheong Wa Dae el día 11."
+              },
+              {
+                "t": "p",
+                "x": "Lee Hae-min, secretaria principal de Planificación del Futuro de la AI de Cheong Wa Dae, celebró el día anterior una reunión interministerial sobre una respuesta conjunta del gobierno y abordó estos asuntos. Asistieron, entre otros, el Ministerio de Ciencia y TIC, el Ministerio del Interior y Seguridad y el Ministerio de Empleo y Trabajo. También se trataron cuestiones legales e institucionales relacionadas con los criterios de atención, limitación y finalización de consultas y con la protección de los trabajadores de atención telefónica."
+              },
+              {
+                "t": "p",
+                "x": "Los ministerios elaborarán la guía centrada en el sector público y luego la extenderán al sector privado. Se prevé que incluya la obligación de que los desarrolladores y operadores informen si la llamada la realiza un agente de AI, así como medidas para evitar el uso indebido y el abuso de los servicios por parte de los usuarios. También incluirá medidas de protección laboral y normas como la limitación y finalización de las consultas excesivas para los trabajadores de atención."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, el Comité Nacional de Estrategia de AI celebrará una 'reunión de revisión de asuntos relacionados con el ecosistema de agentes de AI' para debatir los permisos de acceso de los agentes de AI en cada servicio público y la protección de datos personales. El gobierno prevé revisar el estatus jurídico de los agentes de AI, la validez de sus actos y los derechos y responsabilidades de cada parte antes de preparar un plan integral de respuesta para el 1.er trimestre del próximo año. También escuchará al sector de las startups y preparará medidas de apoyo para que las pequeñas y medianas empresas y los pequeños comerciantes utilicen agentes de AI."
               }
             ]
           }

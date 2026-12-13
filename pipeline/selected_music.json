@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "music",
   "items": [
     {
-      "title": "ACE Music V1 Flash: open-weight text-to-song model that runs locally on ~8GB VRAM",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "source": "ACE Music (GitHub)",
-      "published_iso": "2026-12-11T05:20:58Z",
-      "og_image": "https://opengraph.githubassets.com/2bbf505e4ed066fa1f324c4289f8af42644b6cb3143120067088c1545dc884a2/ACE-Music/ACE-Music-V1-Flash",
-      "excerpt": "ACE Music released V1 Flash, the local-inference edition of ACE Music v1: a looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++ that streams whole songs (up to ~10 min, 48kHz stereo, 30 languages) faster than playback on ~8GB VRAM; Apache-2.0 code, community-licensed weights (v0.1.0 release 12-11, v0.1.1 12-12).",
+      "title": "Tensorpunk Releases VAELIS Neural Resampler For Sound Design, DJ Performance",
+      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
+      "source": "Synthtopia",
+      "published_iso": "2026-12-13T19:52:32+00:00",
+      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/vaelis-tensorpunk.webp",
+      "excerpt": "VAELIS encodes audio into the latent space of Stable Audio 3.0 diffusion models so users can reshape samples and full tracks before rendering them back, adding latent effects, playable instrument/pitch modes, a wavetable synth and a two-deck beat-synced DJ workflow, all running locally. VST3/AU/standalone; $99 intro through Dec 20, $199 from Jan 1.",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "rationale": "Producers can run a full-song generator on a consumer GPU today, with open weights. This is a new release from the primary source."
+      "rationale": "Fresh shipping plugin: local latent-space resampling on Stable Audio 3.0 with concrete formats and pricing, directly usable by producers tomorrow."
     },
     {
-      "title": "MasterDAW, a mastering-only DAW with built-in MCP for AI assistants, releases alpha",
-      "url": "https://mixing.co.kr/en/45196",
-      "source": "Monthly Mixing (월간 믹싱)",
-      "published_iso": "2026-12-10T17:31:30+09:00",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796890839663-1a45f1a4592d66fe.webp",
-      "excerpt": "Developer 3VEE released the alpha of MasterDAW, a DAW built specifically for mastering by a 25-year engineer, with DDP 2.00 export, VST3/ARA/CLAP/AU hosting and a built-in MCP feature for connecting AI assistants.",
+      "title": "'It's jingoistic butt rock': why has this AI slop Viking video won over the internet?",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "source": "The Guardian",
+      "published_iso": "2026-12-13T13:00:06+00:00",
+      "og_image": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none",
+      "excerpt": "Iron Peak Records' fully AI-generated music video 'One Day, Little Viking' has been viewed millions of times across YouTube, TikTok and Facebook in just over a month, spawning spin-off videos and memes; the piece examines AI music slop as an engagement economy that monetizes even its critics.",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "A new DAW release where AI assistants can drive the mastering session over built-in MCP. It is a concrete example of agent control reaching pro audio tools."
+      "rationale": "The week's viral AI-music phenomenon, first carded here; Guardian kept over the TechCrunch duplicate of the same cluster."
     },
     {
-      "title": "New data suggests Christian music charts are being dominated by AI-generated artists",
-      "url": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
-      "source": "VICE",
-      "published_iso": "2026-12-12T17:09:22Z",
-      "og_image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg?w=1200",
-      "excerpt": "Research compiled by a Christian singer-songwriter claims AI-generated acts have taken over Christian music charts; Whiskey Riff (12-11) reported 9 of the top 10 songs on the iTunes Christian chart were AI-generated.",
-      "tool": "Music",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "rationale": "New data on AI acts taking over a whole genre chart (9 of the iTunes Christian top 10), at a time when chart bodies are writing AI rules."
-    },
-    {
-      "title": "BBC chart show refuses to play AI-generated protest song 'Touched By The BBC'",
-      "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
-      "source": "Deadline",
-      "published_iso": "2026-12-11T14:07:38Z",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-13.01.52.png?w=1024",
-      "excerpt": "The BBC's Official Chart show will not play 'Touched By The BBC', an AI-generated Crewkerne Gazette song lampooning the 'Netflix tax' that entered the UK top 40, calling it tasteless — a broadcaster-level stance on an AI track charting.",
+      "title": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation",
+      "url": "https://arxiv.org/abs/2612.13366",
+      "source": "arXiv",
+      "published_iso": "2026-12-08T15:29:31+00:00",
+      "og_image": null,
+      "excerpt": "MultiCover extends Pop2Piano-style cover generation to produce music covers across cultural traditions and instruments, a foundation for arrangement systems bridging diverse musical traditions and instrumentation styles.",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "A new broadcaster decision: the BBC chart show will not play an AI-generated track that charted in the UK top 40."
+      "rationale": "New generative-arrangement research (covers across cultures and instruments) with no prior card on cross-instrument cover generation; replaces the Bitwig 6.2 pick, whose source never mentions AI."
     },
     {
-      "title": "Denmark's DR criticised for allowing AI-assisted songs in Dansk Melodi Grand Prix",
-      "url": "https://eurovoix.com/2026/12/11/denmark-dr-criticised-over-ai-dansk-melodi-grand-prix/",
-      "source": "Eurovoix",
-      "published_iso": "2026-12-11T14:26:29Z",
-      "og_image": "https://eurovoix.com/wp-content/uploads/2026/05/260513_Corinne_Cumming_EBU01198-1024x683.jpg",
-      "excerpt": "DMGP rules let songs created at least partially with AI compete if they 'appear as an original, human-made work'; Danish songwriters' body Autor and the Danish Musicians Association criticised DR's approach on DR P1.",
+      "title": "Everyone Is Building Fan Remixing. Are Fans Actually Asking for It?",
+      "url": "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/",
+      "source": "Hypebot",
+      "published_iso": "2026-12-11T19:38:53+00:00",
+      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/Screenshot-2026-12-11-at-2.29.16---PM.png",
+      "excerpt": "Hypebot breaks down AI fan-remixing features from Spotify, Deezer, Suno, Udio, KLAY and others, calling it 2027's biggest upcoming music-tech trend and asking whether fan demand exists.",
+      "tool": "Music",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "rationale": "Cross-platform view of the AI fan-remix wave (Spotify, Deezer, Suno, Udio, KLAY) heading into 2027; a new trend overview, not a recap of one published event."
+    },
+    {
+      "title": "Modeling What's Fake, Not What's Real: One-Class AI-Music Detection",
+      "url": "https://arxiv.org/abs/2612.14491",
+      "source": "arXiv",
+      "published_iso": "2026-12-09T07:28:23+00:00",
+      "og_image": null,
+      "excerpt": "As AI-generated music floods streaming platforms, this paper inverts likelihood-based detection - modeling the distribution of generated music rather than real music - for tagging and moderation of AI tracks.",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Eurovision's Danish selection allows partly AI-made songs, the opposite of the Ivors/NZ/NAMA bans. Songwriter unions are pushing back."
+      "rationale": "New detection approach (model the fake distribution) that bears directly on the labelling and moderation debate; a different paper and method from the 12-09 singer-timbre card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://github.com/ACE-Music/ACE-Music-V1-Flash": {
-        "verdict": "follow-up",
-        "nearest": "https://decrypt.co/383070/new-ai-music-model-already-better-than-suno-ace-review",
-        "new_action": "New release: V1 Flash, the local/open-weight inference edition (v0.1.0 on 12-11, v0.1.1 on 12-12), runs on ~8GB VRAM across MLX/PyTorch/C++. The 11-12 card covered the ACE Music v1 model itself. history_match (Magenta RT 3, 12-09) is a different product."
-      },
-      "https://mixing.co.kr/en/45196": {
+      "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/": {
         "verdict": "new",
-        "nearest": "https://www.kvraudio.com/news/n-track-studio-11-released-with-ai-assistant-vocaltune-2-0-and-more-70122",
+        "nearest": "https://www.kvraudio.com/news/neutone-announces-terra---neural-drum-synth-with-map-based-exploration-au-and-vst3-69705",
         "new_action": ""
       },
-      "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/": {
+      "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video": {
         "verdict": "new",
-        "nearest": "https://www.hitsdailydouble.com/news/streaming/itunes-top-10-ai-2026-11-02",
+        "nearest": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
         "new_action": ""
       },
-      "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/": {
+      "https://arxiv.org/abs/2612.13366": {
         "verdict": "new",
-        "nearest": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+        "nearest": "https://arxiv.org/abs/2612.01638",
         "new_action": ""
       },
-      "https://eurovoix.com/2026/12/11/denmark-dr-criticised-over-ai-dansk-melodi-grand-prix/": {
+      "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/": {
         "verdict": "new",
-        "nearest": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+        "nearest": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
+        "new_action": ""
+      },
+      "https://arxiv.org/abs/2612.14491": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2612.10455",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #8 Music Ally Getty/Stability analysis (orchestrator: the same ruling ran 12-11 in politics, and history_match is the 11-14 CMU BPI card); #10 Billboard op-ed on AI remixing (commentary; the Spotify remix tool has been carded several times 10-23..11-23); #13 NPR indie consent (broadcast version of the 12-07 report, a saturated running story); #17 BBC Australia copyright explainer (no new decision; ARIA campaign carded 11-17/11-20/11-23). Not chosen: #2 Bitwig 6.2 beta and #3 FL Studio 2026.2 (stem separation; the body never says AI and Bitwig's engine is zplane, whose Peel Stems the librarian dropped for having no AI in the body, so it risks failing the non-AI check); #9 TikTok trends (AI is one of three themes); #11 phys.org melody extraction (minor journal); #12 Kyuhyun anecdote; #14 Ladysmith, #15 EU Perspectives, #16 Rap Genie (weak, off-topic or press-release). VICE pick: the nearest card is the 11-04 HITS iTunes top-10 AI story, but this is a new compiled dataset about the Christian genre chart, so it is a different event. Cross-section: no pick appears in the orchestrator's cross-section clash list."
+    "note": "Swap: removed #5 Bitwig Studio 6.2 beta (mixing.co.kr/en/45213) - fetch pass found the source never mentions AI/ML (stem separation credited to zplane only), so AI is not substantive. Replaced in slot 3 by #8 MultiCover (arXiv; 2nd arXiv card, within the <=2 per outlet cap; outlets now Synthtopia, Guardian, arXiv x2, Hypebot). Not chosen as replacement: #10 zero-shot singing voice cloning (history_match 0.358 to the 12-05 Mureka-Synth zero-shot singing card - same research thread); #4 Kyunghyang Seoul Phil post-premiere report (follow-up of the 12-02 Yonhap card; adds reactions/quotes, no new decision or release); #3 TechCrunch Viking (cluster c1 with the Guardian pick). Earlier drops stand: #6 Music Ally Getty v Stability (carded 12-11 in politics). MultiCover has no history_match; nearest is the 12-06 MiguMusic full-song generation/rearrangement paper, a different system and task. Orchestrator should exact-grep published_urls.json for arxiv.org/abs/2612.13366 (Read-only tools here)."
   }
 }

@@ -8526,6 +8526,138 @@
           "x": "El informe se contrató mediante la licitación 'Technical assistance for AI safety' y se adjudicó a CeSIA, Transluce, FAR.AI, Prolific, Equistamp y Apart Research. Ningún modelo superó todas las pruebas sin fallos, las pruebas se hicieron con versiones para desarrolladores y no con aplicaciones de consumo, y el propio informe pide pruebas más largas y multilingües."
         }
       ]
+    },
+    "marketing/iab-content-taxonomy-32-draft": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+          "cap": "IAB Tech Lab propone 47 nuevas categorías de contenido en Taxonomy 3.2, con reglas de GumGum para el etiquetado con AI"
+        },
+        {
+          "t": "p",
+          "x": "IAB Tech Lab abrió a comentarios públicos el 7 de diciembre un borrador de actualización de la lista de categorías que los sistemas publicitarios usan para describir páginas web, videos y pódcasts. Añade 47 categorías y un reglamento aparte, redactado para que lo lean tanto personas como modelos de AI."
+        },
+        {
+          "t": "p",
+          "x": "Content Taxonomy 3.2 pasa de 704 a 751 filas, conserva cada ID de categoría existente y las 37 categorías de primer nivel, y completa tres ramas vacías: Crime (6), Disasters (5) y Law (10). La fila 381 pasa a llamarse \"Accidents, Tragedies, and Disasters.\""
+        },
+        {
+          "t": "p",
+          "x": "El documento de descripciones, de unas 12,000 palabras y aportado por GumGum, suma reglas de inclusión y exclusión y 185 pasajes de ejemplo; IAB Tech Lab afirma que \"funciona como contexto de prompt o como material para evaluación y ajuste fino\". La mayoría de las herramientas automatizadas de segmentación contextual e idoneidad de marca parten de esta taxonomía."
+        },
+        {
+          "t": "p",
+          "x": "El artículo señala IDs de nivel superior incoherentes en las filas de Law, solapamientos entre las pautas de Crime y Law, y la eliminación de una referencia a las directrices de seguridad de marca de GARM. Los comentarios están abiertos hasta el 8 de enero de 2027 a través de GitHub issue 80 o support@iabtechlab.com."
+        }
+      ]
+    },
+    "marketing/11st-ai-ad-grand-sale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+          "cap": "El comercio electrónico amplía el uso de AI (inteligencia artificial) en todo el marketing, desde la producción hasta la difusión de anuncios. La foto es una imagen de AI generativa relacionada con el artículo. [Foto=ChatGPT, cada empresa]"
+        },
+        {
+          "t": "p",
+          "x": "El sector del comercio electrónico está ampliando el uso de la AI generativa más allá de la recomendación de productos y la búsqueda, hacia todo el marketing, incluidas la producción y la difusión de anuncios."
+        },
+        {
+          "t": "p",
+          "x": "En mayo, 11st recreó con AI generativa, en su anuncio 'El Grand 11 Day del que no puedes apartar la vista', una premisa en la que Newton, Galileo y Arquímedes se quedan absortos en el Grand 11 Day incluso en el momento de sus descubrimientos. El presupuesto se redujo un 32% frente al año anterior, pero las reproducciones del video subieron un 111%, hasta 19 millones; el VTR fue 2 veces mayor y el CTR en SNS, 3 veces mayor."
+        },
+        {
+          "t": "p",
+          "x": "En agosto, Gmarket lanzó 'AI Product Ads', con el que la AI analiza datos de ventas y hábitos de compra para mostrar anuncios y ajustar automáticamente las pujas. Funciona en tres modalidades: integrada, concentrada y directa."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+          "cap": "11st anunció el día 9 que ganó el gran premio en la categoría 'Creatividad AI' de los 'Premios de Publicidad Digital de Corea 2026'. [Foto=11st]"
+        },
+        {
+          "t": "p",
+          "x": "El día 9, Cafe24 presentó un servicio que permite a los operadores de tiendas en línea gestionar anuncios de ChatGPT directamente desde el panel de administración de su propia tienda. También pueden consultar resultados como impresiones, clics, ingresos por compras y ROAS."
+        },
+        {
+          "t": "p",
+          "x": "Aun así, algunos señalan que queda por ver si estos intentos se traducirán en mayores tasas de conversión de compra y en una mejor rentabilidad en todo el sector."
+        }
+      ]
+    },
+    "marketing/modoo-ai-mileage-ads": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Gobierno impulsa un plan para incorporar un modelo de recompensas para usuarios a 'AI de Todos', el servicio gratuito de AI para toda la población que se lanza oficialmente el día 15. Es un incentivo para reducir la dependencia de la AI extranjera y lograr que los ciudadanos elijan AI nacional."
+        },
+        {
+          "t": "p",
+          "x": "Según el Ministerio de Ciencia y TIC y el sector IT, el Gobierno estudia otorgar puntos canjeables como dinero en efectivo según el uso de AI o la cesión de datos. Entre los criterios de acumulación se mencionan la aportación de datos y el consumo de tokens, y también se plantea que los puntos acumulados puedan usarse en comercios externos, como tiendas en línea."
+        },
+        {
+          "t": "p",
+          "x": "El presidente Lee Jae-myung dijo en la reunión del Consejo de Ministros del día 1: \"¿Qué tal si damos un dividendo de datos? Se trata de dar más beneficios económicos a quien más lo use\"."
+        },
+        {
+          "t": "p",
+          "x": "El presupuesto del programa para el próximo año, de 2500억원, se aprobó el día 2 en el pleno de la Asamblea Nacional. El Gobierno calcula que, alquilando unas 2000 GPU B200 de Nvidia, podrá atender a 10 millones de usuarios diarios, pero el consumo de tokens podría multiplicarse por cientos si los agentes de AI se intercambian solicitudes."
+        },
+        {
+          "t": "p",
+          "x": "Aunque el Gobierno ha permitido la publicidad y el cobro por funciones avanzadas, aún no se han publicado los criterios sobre dónde y cuántos anuncios se mostrarán ni sobre si los datos de los usuarios podrán usarse con fines publicitarios."
+        }
+      ]
+    },
+    "marketing/wpp-cto-agentic-buying-commercial": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+        },
+        {
+          "t": "p",
+          "x": "El agente de compra de WPP está listo para empezar a operar. El mercado con el que debe negociar aún tiene que desarrollarse, y el CTO Stephan Pretorius atribuye lo que falta a los editores, plataformas y procesos del otro lado de la operación."
+        },
+        {
+          "t": "p",
+          "x": "\"Creo que en este punto es más trabajo comercial que técnico\", dijo. \"La tecnología funciona, ¿no? Quiero decir, ya funciona\"."
+        },
+        {
+          "t": "p",
+          "x": "Según él, un número considerable de editores usará el agente a mediados de 2027, con cobertura total en U.S., U.K. y Alemania, y la compra de medios con agentes despegará a partir de 2028. Por ahora el agente sigue en pruebas; WPP compartirá lo aprendido a principios del próximo año."
+        },
+        {
+          "t": "p",
+          "x": "Los agentes \"hacen en un par de minutos el ir y venir que a las personas les habría llevado varias semanas\", dijo Pretorius. Prevé que la compra con agentes despegue más rápido en los acuerdos IO directos que en la programática, donde las decisiones tardan \"unos cuatro milisegundos\"."
+        },
+        {
+          "t": "p",
+          "x": "Emarketer prevé que las transacciones de medios con agentes superen los 5 mil millones de dólares en 2027 y que la compra abierta agent-to-agent supere los 9 mil millones de dólares para 2028."
+        }
+      ]
+    },
+    "marketing/amex-offers-chatgpt-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+          "cap": "Los titulares de Amex ya pueden añadir ofertas de comercios en pleno chat en ChatGPT, que puede sugerirlas sin que se las pidan"
+        },
+        {
+          "t": "p",
+          "x": "American Express lanzó un plugin de Amex Offers en ChatGPT el 11 de diciembre de 2026. Los Card Members elegibles de US pueden buscar, revisar e inscribirse en ofertas sin salir del chat, y ChatGPT también puede mostrar por su cuenta ofertas personalizadas durante conversaciones relacionadas con compras. Las recompensas siguen exigiendo una compra que cumpla los requisitos en el comercio con una tarjeta Amex elegible."
+        },
+        {
+          "t": "p",
+          "x": "Amex informó de 464 million de inscripciones en US en 2025, aunque una inscripción no significa que la oferta se haya usado. Para los comercios, Amex Offers es una forma de publicidad que se vende junto a Amex Ads, parte de los medios de comercio basados en datos de compra. A diferencia de los anuncios pagados de ChatGPT de OpenAI, una oferta de Amex llega a los compradores a través de un programa del emisor de la tarjeta y no del sistema publicitario de OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "“Los Card Members adoran Amex Offers porque obtienen un valor personalizado de marcas que conocen y aprecian”, afirmó American Express. El anuncio no indica qué tarjetas califican, si OpenAI recibe un pago, qué datos comparte el plugin ni cómo se etiquetan las ofertas no solicitadas."
+        }
+      ]
     }
   }
 }

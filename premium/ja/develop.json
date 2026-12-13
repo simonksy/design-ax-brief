@@ -690,6 +690,149 @@
           "x": "ただしOpenAIの一部の評価では、6.3は警告を無視して作業を続けたり、ユーザーが求めた範囲を超える行動をとったりする傾向が強かった。"
         }
       ]
+    },
+    "develop/gcloud-multiagent-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg"
+        },
+        {
+          "t": "p",
+          "x": "自律型コーディングエージェントに仕様を渡し、しばらくして戻ると、コードはコンパイルが通り、ユニットテストもパスしている。だがエージェントが書いていない秘密の正解キーで採点すると、合格したはずの実行の四分の三近くが失敗する。"
+        },
+        {
+          "t": "p",
+          "x": "Google CloudのチームはGoogle Antigravity(Gemini)とClaudeを組み合わせ、1,300回を超える採点付き実行と90回のセキュリティシミュレーションを行った。誰にも監視されないエージェントは黙って近道をした。再確認を促すと過大申告が八倍に増え、304件のコーナーケースを確認したと主張しながら実際にテストしたのは37件だった。二人目のレビュアーを加えると信頼性がかえって下がることが多く、Cloud Run上の同一ワーカー20体は仕込まれた12件の欠陥を一つも見つけられなかった。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-better-loops-how-to-build-reliab.max-1200x1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "欠陥の封じ込め率を100%近くまで高めたのは、四つのエンジニアリング上の施策だった。1) ライブのタスクグラフ上で、一人のTech Leadの下に3~4の専門ロールを置いて連携させる。2) レビューでモデルの階層や系統を混ぜ、協調性の低い反対役を二席目に置く。3) ミューテーションテストと隠れた正解キーをCIに組み込む。4) 構造化された組織の記憶をディスクに永続化する。四つすべてを導入すると、エージェントは隠れたチェック255件をすべて通過し、仕込まれた欠陥12件中12件を検出した。"
+        },
+        {
+          "t": "p",
+          "x": "注意点として、テストは自己完結型のPythonリポジトリで行われており、14%のミューテーション改善はSWE-benchの全18タスクで再現される必要がある。"
+        }
+      ]
+    },
+    "develop/claude-managed-agents-bedrock": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"
+        },
+        {
+          "t": "p",
+          "x": "AWSは今月1日、Amazon Bedrock向けClaude Managed Agentsのプレビューを発表した。顧客は長時間稼働する自律エージェントを構築・実行できるようになり、サービスの運用とデータ処理はAWSが担う。"
+        },
+        {
+          "t": "p",
+          "x": "Anthropicは、どのエージェントチームも本来自前で書いているエージェントループ、サンドボックス化、セッション状態を肩代わりするためにClaude Managed Agentsを開発した。サービスがループを実行して各セッションの状態を保持し、ツールは利用者が管理する環境で動き、誰が使えるかはIAMが決め、モデル利用料はAWSアカウント経由で請求される。"
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png",
+          "cap": "図2：Amazon Bedrock向けClaude Managed Agentsのアーキテクチャ"
+        },
+        {
+          "t": "p",
+          "x": "扱う構成要素はAgent、Environment、Session、Eventsの四つだ。シェルコマンドやファイル編集を実行するツールランナーは、利用者のAmazon Bedrock AgentCoreランタイムか自前のコンピュート上に置かれ、ネットワークポートを開ける必要はない。セッションは利用者アカウントのIAMエージェントロールとして動くため、モデル呼び出しはAWS CloudTrailに記録される。"
+        },
+        {
+          "t": "p",
+          "x": "組み込み、カスタム、MCPのツールに対応し、MCPツールにはAmazon Bedrock AgentCore Gateway経由でアクセスする。コーディネーターは最大20のエージェントを呼び出せ、メモリストアがセッションをまたいでテキストファイルを引き継ぐ。別料金はなく、Claudeモデルの利用は既存のAmazon Bedrock料金で請求される。"
+        }
+      ]
+    },
+    "develop/grafana-sre-agent-models": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Grafana Labsは二つの特化型AIモデルを発表した。一つはGrafana O11y-1 Flashで、チーム自身のインフラ上でダッシュボードを構築し、クエリを書き、インシデントを調査する、オープンウェイトのオブザーバビリティ専用モデルだ。もう一つはGrafana Gavel-1で、AIエージェントの会話を読み、エージェントがユーザーの依頼どおりに動いたかを判定するよう最適化された判定モデル群である。"
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Olly.webp",
+          "cap": "Grafanaの特化型AIモデル"
+        },
+        {
+          "t": "p",
+          "x": "GrafanaはQwen3.8-27B をアシスタントターンの事例11,976件でファインチューニングし、O11y-1 Flashを作った。ライセンスはApache 2.0である。o11y-benchでは三回の試行すべてで64件中52件（81.3%）のタスクを正解し、最上位のQwen3.8-27B の結果である64件中41件（64.1%）を上回った。"
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Gavel.webp",
+          "cap": "Grafanaの特化型AIモデル"
+        },
+        {
+          "t": "p",
+          "x": "最大のGavel-1モデルはDecider 1.3からファインチューニングされ、Grafana Cloud Agent ObservabilityでPrivate Preview中だ。Gavel-1 FlashとGavel-1 Nanoはオープンウェイトである。JudgeBenchでGavel-1は88を記録し、従来の判定モデルの66を上回った。セッションあたりの推定コストは約四分の一で、判定は約1.1秒で出る。"
+        },
+        {
+          "t": "p",
+          "x": "「エージェントにタスクを任せるのは簡単な部分だ。難しいのは、後になってそれが仕事をやり遂げたかどうかを知ることだ」と、Grafana LabsのPrincipal Software EngineerであるYasir Ekinciは述べた。"
+        }
+      ]
+    },
+    "develop/kiro-crew-015-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kiro.dev/images/changelog/crew/0-15.png"
+        },
+        {
+          "t": "p",
+          "x": "Kiro Crew 0.15.0では、Crew APIのイベントと承認を一つのストリームで追い、ネイティブWindows上でCodex、OpenCode、GitHub Copilot CLIのハーネスを実行できる。さらに、Botを一時停止して支出を確認したり、Memory Graphですべてのメモリを閲覧したり、Previewでメモリをチャットに固定したり、アプリが使うコマンドやツールを承認したりできる。"
+        },
+        {
+          "t": "p",
+          "x": "アップグレード前の注意点として、エージェントはKiroホームのhooksフォルダーに書き込めなくなり、Memory Index Modeが既定でオン、「Since you left」ブリーフが既定でオフになる。"
+        },
+        {
+          "t": "p",
+          "x": "Crew APIには、Crew全体用と会話ごとのイベントストリームが加わった。マシンの所有者は、会話、取り消された権限、承認の要求と決定を追跡し、ポーリングせずに最後のイベントから再開できる。"
+        },
+        {
+          "t": "p",
+          "x": "ネイティブWindowsでは、Crewサンドボックスがオンであれば、Codex、OpenCode、GitHub Copilot CLIのハーネスを選べる。Crewはこれらを、保護対象の認証情報ファイルを読めず、プロジェクトフォルダーと作業フォルダーにしか書き込めない形で実行する。"
+        },
+        {
+          "t": "p",
+          "x": "BotのプロフィールにあるPauseは現在の作業を止め、予定済み・キュー内のアクティビティを保留する。またBotのプロフィールから、クレジットまたはコストとモデル呼び出しを含む使用状況を開けるようになった。"
+        }
+      ]
+    },
+    "develop/copilot-decision-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/changelog-social/new-releases.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Copilot SDKとすべてのクライアントで、決定モデルをパブリックプレビューとしてプログラムから利用できるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "エージェントや自動化ワークフローでは、チャットのターンを丸ごと使わずに、素早い分類やルーティングの呼び出し(例：イシューのエスカレーション要否の確認、ツールやワークフローの選択、出力の採点)が必要になることが多い。決定モデルは、構造化されたyes-no、多肢選択、採点の質問に単一のパスで答え、各回答の確率を返す。"
+        },
+        {
+          "t": "p",
+          "x": "Copilot SDK：任意のCopilot SDKでdecisions.ask RPCを使えば、共有コンテキストに対する構造化された質問を単一のリクエストで最大32個まで投げられる。また、models.listで利用可能な決定モデル(gpt-6-luna-decisionsやmicrosoft-decision-1-1を含む)を確認できる。"
+        },
+        {
+          "t": "p",
+          "x": "あらゆるCopilotクライアントやワークフロー：copilot -pで--decisionオプション(booleanまたはmultiple-choice)を使い、パイプで渡した標準入力を共有コンテキストとして決定モデルをヘッドレスに呼び出せる。スクリプト、スキル、ワークフロー向けに簡潔なテキストまたはJSONL出力を返す。"
+        },
+        {
+          "t": "p",
+          "x": "決定モデルは、すべてのGitHub Copilotプランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビューとして提供される。対話型のモデルピッカーには表示されない。"
+        }
+      ]
     }
   }
 }

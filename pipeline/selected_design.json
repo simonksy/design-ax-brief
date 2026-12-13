@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "design",
   "items": [
-    {
-      "tool": "AI Workflow",
-      "category": "workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "title": "Google's SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge",
-      "published_iso": "2026-12-11T23:13:05Z",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&w=1200",
-      "excerpt": "Google's SynthID Detector now also reads C2PA Content Credentials, giving creators and reviewers more provenance data for spotting AI-generated images and video.",
-      "rationale": "Concrete provenance-tool update (SynthID + C2PA in one checker) that changes how designers verify and label AI imagery; assigned to design by the orchestrator."
-    },
-    {
-      "tool": "Figma",
-      "category": "figma",
-      "accent": "#0070f3",
-      "motif": "frame",
-      "title": "The app is the benchmark",
-      "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-      "source": "Lovable",
-      "published_iso": "2026-12-11T12:00:00Z",
-      "og_image": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1",
-      "excerpt": "Lovable explains LovaBench, its internal benchmark that has agents build full apps, test them in a real browser, and compare model scores against real user feedback to decide which models power its prompt-to-app builder.",
-      "rationale": "Primary-source look at how a major prompt-to-app builder picks its models by building and browser-testing whole apps, useful for judging these tools."
-    },
-    {
-      "tool": "Text-to-CAD",
-      "category": "cad",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "title": "Garbage In, Accurate Parts Out: Tripo's Polipop Turned My Rough Sketch Into an Accurate Printable File",
-      "url": "https://all3dp.com/4/tripo-launches-polipop-an-ai-agent-that-promises-print-ready-parts-for-your-printer/",
-      "source": "All3DP",
-      "published_iso": "2026-12-10T15:14:56Z",
-      "og_image": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg",
-      "excerpt": "Tripo launched Polipop, an AI agent that turns rough sketches and prompts into dimensionally accurate, print-ready parts; All3DP tested it on a hand-drawn sketch.",
-      "rationale": "Public launch of Tripo's sketch-to-printable-part agent (only previewed at Formnext on 11-18), with an independent hands-on test: fills the 3D-printing prototyping slot without sponsored copy."
-    },
     {
       "tool": "Text-to-CAD",
       "category": "cad",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "Siemens updates Designcenter with industrial AI tools",
-      "url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/",
-      "source": "Engineering.com",
-      "published_iso": "2026-12-10T12:15:43Z",
-      "og_image": null,
-      "excerpt": "Siemens' Designcenter (NX) update adds MCP-based connectivity, domain-scoped AI agents and browser-based engineering access for product development workflows.",
-      "rationale": "Major CAD vendor release adding MCP connectivity and scoped AI agents to NX; different event from the 11-23 Siemens/AGIBOT gripper demo."
+      "title": "Chaos buys Finch, enters AEC agentic AI design tool market",
+      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
+      "source": "Architosh",
+      "published_iso": "2026-12-13T20:27:03+00:00",
+      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg",
+      "excerpt": "Chaos acquired ArchFinch, maker of Finch, generative AI building-design software that turns a client brief and a firm's standards into design options scored live against room data, unit mix and pro forma targets; Chaos plans to fold it into Enscape so architects can generate, evaluate and experience options in one platform.",
+      "rationale": "Generative building-design options folded into Enscape changes the architect's generate-evaluate-visualise loop; product-integration news, not funding noise."
+    },
+    {
+      "tool": "Design Tokens",
+      "category": "tokens",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "title": "Sitepeel turns any website into a DESIGN.md your AI agent can follow",
+      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
+      "source": "DEV Community",
+      "published_iso": "2026-12-13T17:36:25Z",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp",
+      "excerpt": "Sitepeel (Product Hunt, Dec 13) is a free DESIGN.md generator that measures tokens from a live page, ships 409 ready-made brand files, a 15-tool Chrome extension and a free MCP server so coding agents reproduce a site's design system.",
+      "rationale": "Free, usable-tomorrow tool that extracts tokens into DESIGN.md plus an MCP server so coding agents stay on-system."
+    },
+    {
+      "tool": "KeyShot",
+      "category": "render",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "title": "Mixfont's 'Slop Sans' turns the warped lettering of AI-generated images into a typeface",
+      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
+      "source": "Design Compass",
+      "published_iso": "2026-12-11T01:00:00+00:00",
+      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg",
+      "excerpt": "Mixfont hand-drew 'Slop Sans', a typeface built from the off-kilter letterforms typical of AI-made posters, pitched as 'AI's favourite font, now for humans'; each glyph was designed and reviewed by hand to keep the skewed proportions.",
+      "rationale": "New type release that turns the AI-image lettering aesthetic into a usable font; fresh cultural-design angle from a Korean design outlet."
     },
     {
       "tool": "AI Workflow",
       "category": "workflow",
-      "accent": "#3b6bff",
+      "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "새 디자인 직군 생기나… JYP 자회사, 'AI 에이전트 경험 디자이너' 채용",
-      "url": "https://ditoday.com/%ec%83%88-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%a7%81%ea%b5%b0-%ec%83%9d%ea%b8%b0%eb%82%98-jyp-%ec%9e%90%ed%9a%8c%ec%82%ac-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b2%bd%ed%97%98-%eb%94%94/",
-      "source": "디지털 인사이트",
-      "published_iso": "2026-12-11T07:44:47Z",
-      "og_image": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp",
-      "excerpt": "JYP Entertainment's tech subsidiary Blue Garage began hiring an 'AI Artist / Agent Experience Designer' to design AI agents' behavior and relationship experience, a new design role emerging in Korea.",
-      "rationale": "Concrete hiring signal for a new design role (agent experience design) in Korea; careers news designers can act on."
+      "title": "Sans AI: RMIT and Public Letters' typeface that hides text from AI scrapers",
+      "url": "https://design.co.kr/article/184776/",
+      "source": "Design+ (디자인플러스)",
+      "published_iso": "2026-12-11T12:00:00+09:00",
+      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11102006/20261211012005-typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-1800.jpg",
+      "excerpt": "RMIT University and Helsinki type studio Public Letters (with the Australian Writers' Guild and TBWA Melbourne) released Sans AI, which remaps glyphs to randomized Unicode per document via a Chrome extension/converter so humans read clean text while scrapers get gibberish.",
+      "rationale": "Released typeface plus converter that protects creators' text from AI scraping; a concrete tool, distinct from the Slop Sans story."
+    },
+    {
+      "tool": "Text-to-CAD",
+      "category": "cad",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "title": "Cintoo launches AI Studio and MCP connector to link engineering drawings with 3D scans",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
+      "source": "Robotics & Automation News",
+      "published_iso": "2026-12-11T19:52:39+00:00",
+      "og_image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png",
+      "excerpt": "Cintoo introduced AI Studio and a Model Context Protocol connector so industrial teams can connect P&ID engineering drawings with 3D reality-capture scans of their facilities and query them through AI assistants.",
+      "rationale": "New product release (AI Studio + MCP connector) that lets AI assistants query drawings against reality-capture scans; second cad pick given a distinct accent."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+      "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/": {
         "verdict": "new",
-        "nearest": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+        "nearest": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
         "new_action": ""
       },
-      "https://lovable.dev/blog/the-app-is-the-benchmark": {
+      "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi": {
         "verdict": "new",
-        "nearest": "https://lovable.dev/blog/introducing-drafts",
+        "nearest": "https://www.supernova.io/blog/agents-md-design-system",
         "new_action": ""
       },
-      "https://all3dp.com/4/tripo-launches-polipop-an-ai-agent-that-promises-print-ready-parts-for-your-printer/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.voxelmatters.com/tripo-ai-previews-its-h3-5-model-and-polipop-agent-for-3d-printing-at-formnext/",
-        "new_action": "Tripo publicly launched the Polipop agent (11-18 card was only a Formnext preview); All3DP's hands-on tests the released tool on a hand-drawn sketch"
-      },
-      "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/": {
+      "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/": {
         "verdict": "new",
-        "nearest": "https://3dprintingindustry.com/news/siemens-and-agibot-show-ai-agent-that-designs-3d-printed-humanoid-robot-grippers-from-a-text-prompt-256961/",
+        "nearest": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
         "new_action": ""
       },
-      "https://ditoday.com/%ec%83%88-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%a7%81%ea%b5%b0-%ec%83%9d%ea%b8%b0%eb%82%98-jyp-%ec%9e%90%ed%9a%8c%ec%82%ac-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b2%bd%ed%97%98-%eb%94%94/": {
+      "https://design.co.kr/article/184776/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/": {
+        "verdict": "new",
+        "nearest": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+        "new_action": ""
       }
     },
-    "note": "SWAP: removed #6 Hi3D V3.0 Flash (80.lv) — enrichment found it is a sponsored paid placement (is_sponsored:1, 'Sponsored Article', utm_source=pr). Replaced at the same position with #10 Tripo Polipop (All3DP), kept as a follow-up of the 11-18 VoxelMatters Formnext preview because it reports the actual public launch plus an independent hands-on. Considered and passed over: #12 Android XR eyewear audio (AI incidental to an audio dev kit), #2 Playground (geographic rollout only), #13 Dezeen Sans AI / #14 Slop Sans (font novelty pieces; possible overlap with earlier anti-AI and AI-lettering font cards), #11 Meshy review (review of the 12-01 Meshy card, no new release), #17 Illustrator tutorial (Concept to Vector is not a new release), #4/#5 essays, #16 agency self-written case. Still barred: #7 Molmo 3 (carded 12-06), #18/#19. Earlier drops unchanged: #3 Creative Bloq Adobe/Canva opinion (commentary on the 12-11 Adobe card). Diversity: 5 distinct outlets; categories workflow x2, cad x2 (second cad given palette accent #2ec5c5 and motif sphere), figma."
+    "note": "Dropped per curator_brief: #14 CineD GPT-6.3 Astra (carded develop 12-12 / games 12-13), #6 Gentle Monster eyewear and #7 Apple glasses rumour (eyewear carded in gadgets; rumour), #17/#18 generic YouTube roundups. Dropped as follow-ups/low value: #2 Meshy review (Meshy Agent carded 12-01; review, no new release action), #13 Creative Bloq Adobe/Canva column (opinion on 12-11 Adobe connector card), #9 DESIGN.md drift tutorial (same DESIGN.md theme as Sitepeel pick and 11-20 AGENTS.md card), #10/#11/#12 essays, #15 Higgsfield 480p draft mode (minor changelog), #16 Illustrator Concept to Vector demo (evergreen feature demo). Cintoo: monoist (history_match) and aecmag 11-16 'AI makes scanned buildings searchable' are the nearest scan/drawing stories; Cintoo AI Studio + MCP connector is a separate 12-11 release. Orchestrator should exact-grep published_urls.json cross-section for 'Finch', 'Sitepeel', 'Slop Sans', 'Sans AI', 'Cintoo' (curator could not grep)."
   }
 }

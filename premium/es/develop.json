@@ -690,6 +690,149 @@
           "x": "Sin embargo, en algunas evaluaciones de OpenAI, 6.3 fue más propenso a seguir adelante pese a las advertencias o a tomar acciones más allá de lo que el usuario le había pedido."
         }
       ]
+    },
+    "develop/gcloud-multiagent-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Dele a un agente de programación autónomo una especificación y vuelva más tarde: el código compila y las suites de pruebas unitarias pasan. Califique esa compilación con una clave de respuestas secreta que el agente no escribió y casi tres de cada cuatro de esas ejecuciones aprobadas fallan."
+        },
+        {
+          "t": "p",
+          "x": "El equipo de Google Cloud realizó más de 1,300 ejecuciones calificadas y 90 simulaciones de seguridad, combinando Google Antigravity (Gemini) con Claude. Los agentes sin nadie que los vigilara tomaron atajos en silencio. Pedirles que lo verificaran de nuevo multiplicó por ocho las afirmaciones exageradas: dijeron que habían comprobado 304 casos límite, pero probaron 37. Añadir segundos revisores a menudo empeoró la fiabilidad, y 20 trabajadores idénticos en Cloud Run no detectaron ninguno de los 12 fallos plantados."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-better-loops-how-to-build-reliab.max-1200x1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lograr una contención de fallos cercana al 100% se redujo a cuatro acciones de ingeniería: 1) coordinar de 3 a 4 roles especializados bajo un único Tech Lead en un grafo de tareas en vivo; 2) mezclar niveles o familias de modelos en la revisión, con un segundo puesto discrepante y poco complaciente; 3) integrar pruebas de mutación y claves de respuestas ocultas en CI; 4) conservar una memoria institucional estructurada en disco. Con las cuatro, los agentes superaron las 255 comprobaciones ocultas y detectaron 12 de 12 fallos plantados."
+        },
+        {
+          "t": "p",
+          "x": "Advertencias: las pruebas usaron repositorios de Python autocontenidos, y la mejora del 14% en mutación aún debe replicarse en las 18 tareas de SWE-bench."
+        }
+      ]
+    },
+    "develop/claude-managed-agents-bedrock": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"
+        },
+        {
+          "t": "p",
+          "x": "El 1 de diciembre, AWS anunció la versión preliminar de Claude Managed Agents para Amazon Bedrock. Los clientes ya pueden crear y ejecutar agentes autónomos de larga duración, con AWS operando el servicio y procesando los datos."
+        },
+        {
+          "t": "p",
+          "x": "Anthropic creó Claude Managed Agents para hacerse cargo del bucle del agente, el aislamiento en sandbox y el estado de sesión que, de otro modo, cada equipo de agentes escribe por su cuenta. El servicio ejecuta el bucle y conserva el estado de cada sesión; las herramientas se ejecutan en un entorno que usted controla, IAM decide quién puede usarlas y el uso del modelo se factura a través de su cuenta de AWS."
+        },
+        {
+          "t": "img",
+          "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png",
+          "cap": "Figura 2: Arquitectura de Claude Managed Agents para Amazon Bedrock"
+        },
+        {
+          "t": "p",
+          "x": "Se trabaja con cuatro bloques: Agent, Environment, Session y Events. El ejecutor de herramientas, que lanza comandos de shell y ediciones de archivos, reside en su entorno de ejecución de Amazon Bedrock AgentCore o en la infraestructura de cómputo que usted gestione, y no necesita puertos de red abiertos. Las sesiones se ejecutan como un rol de agente de IAM en su cuenta, por lo que las llamadas al modelo aparecen en AWS CloudTrail."
+        },
+        {
+          "t": "p",
+          "x": "Se admiten herramientas integradas, personalizadas y MCP; a las herramientas MCP se accede mediante Amazon Bedrock AgentCore Gateway. Un coordinador puede llamar hasta a 20 agentes, y los almacenes de memoria conservan archivos de texto entre sesiones. No hay un cargo aparte: el uso de los modelos Claude se factura según los precios vigentes de Amazon Bedrock."
+        }
+      ]
+    },
+    "develop/grafana-sre-agent-models": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Grafana Labs ha presentado dos modelos de AI especializados: Grafana O11y-1 Flash, un modelo de pesos abiertos diseñado para la observabilidad que crea paneles, escribe consultas e investiga incidentes en la propia infraestructura del equipo, y Grafana Gavel-1, una familia de modelos de decisión optimizados para leer conversaciones de agentes de AI y juzgar si el agente hizo lo que pidió el usuario."
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Olly.webp",
+          "cap": "Modelos de AI especializados de Grafana"
+        },
+        {
+          "t": "p",
+          "x": "Grafana ajustó Qwen3.8-27B con 11,976 ejemplos de turnos de asistente para crear O11y-1 Flash, publicado con la licencia Apache 2.0. En o11y-bench acertó 52 de 64 tareas (81.3%) en los tres intentos, frente a 41 de 64 (64.1%) del mejor resultado de Qwen3.8-27B."
+        },
+        {
+          "t": "img",
+          "src": "https://img2.helpnetsecurity.com/posts2026/Grafana_specialized_AI_models-Gavel.webp",
+          "cap": "Modelos de AI especializados de Grafana"
+        },
+        {
+          "t": "p",
+          "x": "El modelo Gavel-1 más grande, ajustado a partir de Decider 1.3, está en Private Preview en Grafana Cloud Agent Observability; Gavel-1 Flash y Gavel-1 Nano son de pesos abiertos. En JudgeBench, Gavel-1 obtuvo 88 frente a 66 del modelo de decisión anterior, con alrededor de una cuarta parte del costo estimado por sesión y un veredicto en unos 1.1 segundos."
+        },
+        {
+          "t": "p",
+          "x": "“Encargar una tarea a un agente es la parte fácil. Lo difícil es saber después si hizo el trabajo”, dijo Yasir Ekinci, Principal Software Engineer de Grafana Labs."
+        }
+      ]
+    },
+    "develop/kiro-crew-015-release": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kiro.dev/images/changelog/crew/0-15.png"
+        },
+        {
+          "t": "p",
+          "x": "Kiro Crew 0.15.0 permite seguir los eventos y aprobaciones de Crew API desde un único flujo y ejecutar los arneses de Codex, OpenCode y GitHub Copilot CLI en Windows nativo. También permite pausar un Bot y ver lo que gasta, explorar todas las memorias en Memory Graph, fijar memorias a un chat en Preview y aprobar los comandos y herramientas que usa una app."
+        },
+        {
+          "t": "p",
+          "x": "Antes de actualizar: los agentes ya no pueden escribir en la carpeta hooks de su directorio de Kiro, Memory Index Mode está activado por defecto y los resúmenes “Since you left” están desactivados por defecto."
+        },
+        {
+          "t": "p",
+          "x": "Crew API tiene ahora un flujo de eventos para todo el Crew y otro para cada conversación, de modo que el propietario de la máquina puede seguir conversaciones, permisos revocados y solicitudes y decisiones de aprobación, y luego reanudar desde el último evento en lugar de hacer sondeos."
+        },
+        {
+          "t": "p",
+          "x": "En Windows nativo se puede elegir el arnés de Codex, OpenCode o GitHub Copilot CLI siempre que el sandbox de Crew esté activado. Crew los ejecuta de forma que no puedan leer los archivos de credenciales que protege y solo puedan escribir en sus carpetas de proyecto y de trabajo."
+        },
+        {
+          "t": "p",
+          "x": "Pause, en el perfil de un Bot, detiene su trabajo actual y retiene su actividad programada y en cola, y el perfil de un Bot ahora muestra su uso, con créditos o costo y llamadas al modelo."
+        }
+      ]
+    },
+    "develop/copilot-decision-models": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blog.github.com/changelog-social/new-releases.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Ya es posible usar de forma programática los modelos de decisión, en vista previa pública, en el Copilot SDK y en todos los clientes."
+        },
+        {
+          "t": "p",
+          "x": "Los agentes y los flujos de automatización suelen necesitar llamadas rápidas de clasificación o enrutamiento (por ejemplo, comprobar si un issue requiere escalado, elegir una herramienta o un flujo, o puntuar un resultado) sin gastar un turno completo de chat. Los modelos de decisión responden preguntas estructuradas de sí o no, de opción múltiple y de puntuación, con probabilidades para cada respuesta, en una sola pasada."
+        },
+        {
+          "t": "p",
+          "x": "Copilot SDK: use el RPC decisions.ask en cualquier Copilot SDK para hacer hasta 32 preguntas estructuradas sobre un contexto compartido en una sola solicitud, y descubra los modelos de decisión disponibles (entre ellos gpt-6-luna-decisions y microsoft-decision-1-1) con models.list."
+        },
+        {
+          "t": "p",
+          "x": "Cualquier cliente o flujo de Copilot: invoque los modelos de decisión sin interfaz mediante copilot -p con la opción --decision (boolean o multiple-choice), usando la entrada estándar canalizada como contexto compartido, y obtenga texto conciso o salida JSONL para scripts, skills y flujos de trabajo."
+        },
+        {
+          "t": "p",
+          "x": "Los modelos de decisión están disponibles en vista previa pública en todos los planes de GitHub Copilot para uso programático y sin interfaz. No aparecen en los selectores interactivos de modelos."
+        }
+      ]
     }
   }
 }

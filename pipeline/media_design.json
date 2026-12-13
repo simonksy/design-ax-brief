@@ -1,31 +1,7 @@
-{
- "date": "2026-12-13",
- "section": "design",
- "media": [
-  {
-   "id": "google-synthid-c2pa-detector",
-   "type": "image",
-   "src": "pipeline/media/google-synthid-c2pa-detector.jpg"
-  },
-  {
-   "id": "lovable-lovabench-apps",
-   "type": "image",
-   "src": "pipeline/media/lovable-lovabench-apps.png"
-  },
-  {
-   "id": "tripo-polipop-sketch-print",
-   "type": "image",
-   "src": "pipeline/media/tripo-polipop-sketch-print.jpg"
-  },
-  {
-   "id": "siemens-designcenter-mcp-agents",
-   "type": "image",
-   "src": "pipeline/media/siemens-designcenter-mcp-agents.jpg"
-  },
-  {
-   "id": "jyp-agent-experience-designer",
-   "type": "image",
-   "src": "pipeline/media/jyp-agent-experience-designer.jpg"
-  }
- ]
-}
+{"date":"2026-12-14","section":"design","media":[
+{"id":"chaos-finch-enscape","type":"image","src":"pipeline/media/chaos-finch-enscape.jpg"},
+{"id":"sitepeel-designmd-mcp","type":"image","src":"pipeline/media/sitepeel-designmd-mcp.jpg"},
+{"id":"mixfont-slop-sans","type":"image","src":"pipeline/media/mixfont-slop-sans.jpg"},
+{"id":"sans-ai-rmit-typeface","type":"video","src":"pipeline/media/sans-ai-rmit-typeface.mp4","poster":"pipeline/media/sans-ai-rmit-typeface.jpg"},
+{"id":"cintoo-ai-studio-mcp","type":"image","src":"pipeline/media/cintoo-ai-studio-mcp.png"}
+]}

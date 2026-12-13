@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "movies",
   "media": [
     {
-      "id": "china-archive-ai-restoration",
+      "id": "movies-carnahan-badboys5-claude",
       "type": "image",
-      "src": "pipeline/media/china-archive-ai-restoration.jpg"
+      "src": "pipeline/media/movies-carnahan-badboys5-claude.jpg"
     },
     {
-      "id": "beyond-fest-no-ai-stance",
+      "id": "movies-screenburn-wide-launch",
       "type": "image",
-      "src": "pipeline/media/beyond-fest-no-ai-stance.jpg"
+      "src": "pipeline/media/movies-screenburn-wide-launch.jpg"
     },
     {
-      "id": "verge-desi-batman-fan-film",
-      "type": "video",
-      "src": "pipeline/media/verge-desi-batman-fan-film.mp4",
-      "poster": "pipeline/media/verge-desi-batman-fan-film.jpg"
+      "id": "movies-nrg-genz-ai-scripts",
+      "type": "image",
+      "src": "pipeline/media/movies-nrg-genz-ai-scripts.png"
     },
     {
-      "id": "hbo-harry-potter-no-ai",
+      "id": "movies-uk-commercials-tax-credit",
       "type": "image",
-      "src": "pipeline/media/hbo-harry-potter-no-ai.jpg"
+      "src": "pipeline/media/movies-uk-commercials-tax-credit.jpg"
     },
     {
-      "id": "thr-ai-women-pinup-bias",
+      "id": "movies-ellison-feige-sarandos-ai",
       "type": "image",
-      "src": "pipeline/media/thr-ai-women-pinup-bias.jpg"
+      "src": "pipeline/media/movies-ellison-feige-sarandos-ai.jpg"
     }
   ]
 }

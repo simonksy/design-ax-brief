@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "section": "science",
+  "cards": [
+    {
+      "id": "science-lmu-network-channels",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Neural networks organize\ntheir own connections",
+      "body": "LMU Munich physicists showed that learning rules, not data, wire deep networks into channels of strong links.",
+      "mini_headline": "Networks self-organize",
+      "tool": "Science",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-connections-organiz-1.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Physicists at LMU Munich derived from the learning rules themselves that the connection strengths of deep neural networks self-organize during training into network-spanning channels of strongly linked neurons."
+          },
+          {
+            "t": "p",
+            "x": "The pattern arises from the learning dynamics rather than from the training data, and the team confirmed the prediction in simulations. The study is published in Nature Communications."
+          }
+        ]
+      }
+    }
+  ]
+}

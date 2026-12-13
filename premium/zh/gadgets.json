@@ -15502,6 +15502,140 @@
           "x": "Roborock和Dreame都展示过加装机械臂的扫地机器人，但Nariyawala表示，Droid不是扫地机器人，也不会取代Matic。它的外形更接近人形机器人，其高度似乎足以够到茶几甚至台面。Droid计划于下个月在CES上首次亮相。"
         }
       ]
+    },
+    "gadgets/lg-2027-agentic-tvs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+          "cap": "LG G5 OLED TV"
+        },
+        {
+          "t": "p",
+          "x": "尽管部分用户可能并不想要更多AI，LG再次在TV AI上押下重注。LG表示，智能体AI是其2027 TVs的核心主题，将于1月4日至8日在拉斯维加斯举办的The Preview上亮相。LG称，这一AI能够预判用户的下一步需求，并主动提供帮助。LG尚未公布具体型号、规格或价格，也未说明能否关闭AI。"
+        },
+        {
+          "t": "p",
+          "x": "LG的2026 TVs已经叠加了多种AI工具，其CES 2026新闻稿称，这些电视同时集成了Microsoft Copilot和Google Gemini。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "LG Preview 2027"
+        },
+        {
+          "t": "p",
+          "x": "Copilot事件是一个明显的警示：2025年12月，一次webOS更新加入了用户无法删除的Copilot快捷方式。Circana在1月进行的一项调查发现，在知道设备内置AI的U.S.成年人中，有35%对此不感兴趣。"
+        },
+        {
+          "t": "p",
+          "x": "LG表示，其多层LG Shield安全体系可确保整体体验安全可靠，但没有说明AI在哪里处理用户数据。德克萨斯州还曾就收视数据收集起诉LG，LG的U.S.子公司已于5月达成和解；和解协议要求2027年及以后的机型在设置过程中弹出有关收视数据协议的提示。"
+        },
+        {
+          "t": "p",
+          "x": "目前，LG尚未说明哪些2027 TVs将搭载智能体AI、售价多少，以及能否关闭AI。"
+        }
+      ]
+    },
+    "gadgets/nova-lake-npu-hp-elitebook": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+          "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
+        },
+        {
+          "t": "p",
+          "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
+        },
+        {
+          "t": "p",
+          "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+        },
+        {
+          "t": "p",
+          "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
+        },
+        {
+          "t": "p",
+          "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+          "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
+        }
+      ]
+    },
+    "gadgets/gemini-lab-bestbuy-stores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Best Buy昨天宣布，将为搭载Google Gemini的硬件新增“店内专属空间”。与Google的这次“合作”建立在现有的Google Nest和Chromebooks专区基础上，后者现已改作Googlebook展台。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini Lab旨在为购物者提供“另一种方式，去探索Gemini如何在他们日常使用的各类设备上帮助他们规划、创作、娱乐和完成任务”。设计上，可以看到与Google Stores相同的木质风格。"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "演示内容包括：在Pixel手机或Googlebook上规划旅行或活动，在Googlebook上用Gemini把创意变成游戏，借助自然语言提示和Nano Banana改造照片，以及基于Gemini打造的Google Health体验。"
+        },
+        {
+          "t": "p",
+          "x": "展示设备包括“Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV，以及HP、Dell和Lenovo的Googlebooks”。"
+        },
+        {
+          "t": "p",
+          "x": "首批Gemini Labs“已在洛杉矶、芝加哥和迈阿密等地的部分Best Buy门店开放，年底前还将有更多门店加入”。"
+        }
+      ]
+    },
+    "gadgets/hdcp-firmware-keys-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+          "cap": "图片来源：Samsung"
+        },
+        {
+          "t": "p",
+          "x": "HDMI连接所用的复制保护HDCP 2.x已被攻破，所用私钥提取自Samsung、LG和Asus显示器固件，Xusheng Li在Binary Ninja博客上详述了这一过程。他的AI智能体检查了303款显示器的814个固件镜像，发现了12个私钥；配合一块伪装成显示器的开发板，即可解密受保护的视频。"
+        },
+        {
+          "t": "p",
+          "x": "就职于Vector 35的Li原本并非想破解HDCP：他最初借助ChatGPT，是想看看显示器是否会像智能TVs那样上报屏幕内容。握手测试证实，Pixio PX278 Wave和Samsung U32J590使用了已泄露的密钥；Pixio正在修复。"
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.x还需要LC128，这是所有设备共享的16字节密钥。为获取它，智能体用约5.5小时取得了一部二手OnePlus 7 Pro的最高权限。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+          "cap": "图片来源：Tom's Hardware"
+        },
+        {
+          "t": "p",
+          "x": "随后，Li让智能体在AMD/Xilinx ZCU104 FPGA开发板上从零实现HDCP，耗时超过24小时。全部12个密钥均通过校验；Li称，它还在Safari中录下了4K Netflix画面。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+        },
+        {
+          "t": "p",
+          "x": "目前没有任何密钥被吊销，DCP也拒绝回应Li。若封禁这12个密钥，这些显示器的合法用户可能无法合法播放4K 及其他受保护内容。"
+        }
+      ]
     }
   }
 }

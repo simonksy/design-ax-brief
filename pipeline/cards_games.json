@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "section": "games",
   "cards": [
     {
-      "id": "games-gpt63-neoncity-demo",
+      "id": "games-kyiv2027-claudecode",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
-      "body": "Shikhar는 GPT-6.3 Astra로 약 12시간에 UE5 데모를 완성했다.",
-      "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
+      "headline": "Claude로 25일 만에\n완성한 Kyiv 방공 게임",
+      "body": "Kyiv 2027 코드 200,000줄을 Claude Code로 25일 안에 썼다.",
+      "mini_headline": "Kyiv 방공 게임, 25일 만에",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -19,203 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+            "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+            "cap": "Kyiv 2027은 지금 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
           },
           {
             "t": "p",
-            "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발에서 화제다. 크리에이터 Shikhar(@xikhar)가 X에 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 올렸다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal로 단 12시간 만에 만들었다고 한다."
+            "x": "Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 쉴 새 없이 날아드는 우크라이나 수도 상공을 지키는 도시 방어 게임이다. 복잡하고 긴박한 방공 임무가 중심이다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 준다며, Kyiv 주민으로서 겪는 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
           },
           {
             "t": "p",
-            "x": "영상 속 미래 도시에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찼다. 뒤이어 나온 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤 도시를 보여 준다."
+            "x": "무대는 OpenStreetMap 데이터와 Copernicus DEM 지형으로 만든 1:1 축척의 거대한 지도다. 낮과 밤, 날씨, 번지는 화재, 응급 서비스까지 구현했다. 플레이어는 한정된 자원으로 35가지 방공 유형과 부대를 지휘한다."
           },
           {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-            "cap": "주행 기능과 네온이 빛나는 야간 환경도 데모에 담겼다. 이미지 출처: Shikhar (@xikhar)."
-          },
-          {
-            "t": "p",
-            "x": "마켓플레이스 에셋 팩을 썼느냐고 묻자 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링하고 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X 조회수 1.3M 회를 넘겼다. 그는 OpenAI 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
+            "t": "video",
+            "yt": "v67M0BiyMd0"
           },
           {
             "t": "p",
-            "x": "Persistent 모드에서는 AI 에이전트가 오랜 시간 혼자 작업하며 결과물을 테스트하고 다듬는다. 다만 기술 데모일 뿐 완성된 AAA 게임과는 거리가 멀다. 사람이 얼마나 손을 댔는지도 분명하지 않다."
+            "x": "Steam 페이지에는 개발에 AI 생성(AI-generated) 콘텐츠를 썼다는 고지가 있다. Reuters에 따르면 Berdyshev는 Claude Code로 25일이 채 안 돼 게임을 만들었다. 이 도구가 없었다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 지금은 게임 테스터 팀을 포함해 다른 사람 최대 30명이 개발을 돕는다."
+          },
+          {
+            "t": "p",
+            "x": "Kyiv 2027은 12월 31일부터 Steam에서 즐길 수 있을 전망이다. 플레이어가 침략자 편에 서는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "One creator and GPT-6.3 Astra\nbuild a UE5 city in 12 hours",
-          "body": "Creator Shikhar paired GPT-6.3 Astra with Blender, fal and Tripo AI to build a neon-city UE5 demo in about 12 hours.",
-          "mini_headline": "GPT-6.3 Astra UE5 demo\nin 12 hours",
+          "headline": "Kyiv air defense game built\nin under 25 days with Claude",
+          "body": "With Claude Code, a Ukrainian developer wrote Kyiv 2027's 200,000 lines in under 25 days, a job he puts at eight years.",
+          "mini_headline": "Kyiv defense game in 25 days",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027 is now on Steam (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "OpenAI's newly released GPT-6.3 Astra is already making waves in AI-assisted game development. In a post on X, creator Shikhar (@xikhar) showcased an early preview of a Cyberpunk 2077-like Unreal Engine 5 game demo, reportedly put together in just 12 hours using GPT-6.3 Astra with Unreal Engine 5, Blender and the fal generative AI platform."
+                "x": "City defense game Kyiv 2027 centers on the complex, frenetic task of aerial defense across the Ukrainian capital as it faces unrelenting waves of Russian Shahed drones and cruise missiles. Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can give folks \"an illusion of control\" and make it \"easier to deal with attacks and air raid sirens\" in his real life as a Kyiv resident."
               },
               {
                 "t": "p",
-                "x": "The footage shows a densely detailed futuristic city with towering buildings, neon signage, vehicles and a third-person character; a later preview shows the city at night with wet streets and colorful reflections."
+                "x": "The game uses a huge 1:1 map (OpenStreetMap data and terrain from Copernicus DEM), with day-and-night environments, weather, raging fires and emergency services. Players control a range of 35 air defense types and units, and resources are limited."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "The demo also features driving mechanics and a neon-lit nighttime environment. Image credit: Shikhar (@xikhar)."
-              },
-              {
-                "t": "p",
-                "x": "Asked whether he used marketplace asset packs, Shikhar said the characters were modeled with Tripo, an AI-powered 3D asset generation tool, while the remaining assets were created in Blender. The demo amassed over 1.3 million views on X within hours. On OpenAI's 20x tier, he reported using 20% of the allowance at Extra High reasoning effort, then another 30% in Persistent mode after a reset."
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistent mode lets AI agents work independently for extended periods, testing and refining their output. Still, a tech demo is a far cry from a full AAA game, and the extent of human intervention remains unclear."
+                "x": "The Steam page acknowledges that AI-generated content helped develop the title. Reuters explains that Berdyshev leveraged Claude Code to build the game in under 25 days; otherwise, he says, it would have taken him eight years to write the 200,000 lines of code. As many as 30 other folks are now pitching in, including a team of game testers."
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027 is expected on Steam from December 31. There are no plans to let players take the role of the aggressor, and no blood or gore scenes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
-          "body": "Shikhar는 GPT-6.3 Astra로 약 12시간에 UE5 데모를 완성했다.",
-          "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
+          "headline": "Claude로 25일 만에\n완성한 Kyiv 방공 게임",
+          "body": "Kyiv 2027 코드 200,000줄을 Claude Code로 25일 안에 썼다.",
+          "mini_headline": "Kyiv 방공 게임, 25일 만에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027은 지금 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발에서 화제다. 크리에이터 Shikhar(@xikhar)가 X에 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 올렸다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal로 단 12시간 만에 만들었다고 한다."
+                "x": "Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 쉴 새 없이 날아드는 우크라이나 수도 상공을 지키는 도시 방어 게임이다. 복잡하고 긴박한 방공 임무가 중심이다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 준다며, Kyiv 주민으로서 겪는 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
               },
               {
                 "t": "p",
-                "x": "영상 속 미래 도시에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찼다. 뒤이어 나온 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤 도시를 보여 준다."
+                "x": "무대는 OpenStreetMap 데이터와 Copernicus DEM 지형으로 만든 1:1 축척의 거대한 지도다. 낮과 밤, 날씨, 번지는 화재, 응급 서비스까지 구현했다. 플레이어는 한정된 자원으로 35가지 방공 유형과 부대를 지휘한다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "주행 기능과 네온이 빛나는 야간 환경도 데모에 담겼다. 이미지 출처: Shikhar (@xikhar)."
-              },
-              {
-                "t": "p",
-                "x": "마켓플레이스 에셋 팩을 썼느냐고 묻자 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링하고 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X 조회수 1.3M 회를 넘겼다. 그는 OpenAI 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistent 모드에서는 AI 에이전트가 오랜 시간 혼자 작업하며 결과물을 테스트하고 다듬는다. 다만 기술 데모일 뿐 완성된 AAA 게임과는 거리가 멀다. 사람이 얼마나 손을 댔는지도 분명하지 않다."
+                "x": "Steam 페이지에는 개발에 AI 생성(AI-generated) 콘텐츠를 썼다는 고지가 있다. Reuters에 따르면 Berdyshev는 Claude Code로 25일이 채 안 돼 게임을 만들었다. 이 도구가 없었다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 지금은 게임 테스터 팀을 포함해 다른 사람 최대 30명이 개발을 돕는다."
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027은 12월 31일부터 Steam에서 즐길 수 있을 전망이다. 플레이어가 침략자 편에 서는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GPT-6.3 Astra\n12時間でUE5都市を構築",
-          "body": "ShikharはGPT-6.3 Astraなどを使い、約12時間でUE5デモを作った。",
-          "mini_headline": "GPT-6.3 Astra、12時間でUE5デモ",
+          "headline": "Kyiv防空ゲームを\nClaudeで25日弱で開発",
+          "body": "開発者がClaude CodeでKyiv 2027の200,000行を25日未満で書いた。",
+          "mini_headline": "Kyiv防空ゲームを25日で",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027は現在Steamで公開中 (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "OpenAIが新たにリリースしたGPT-6.3 Astraが、早くもAI-assistedなゲーム開発で話題を集めている。クリエイターのShikhar（@xikhar）はXへの投稿で、Cyberpunk 2077-likeなUnreal Engine 5製ゲームデモの初期プレビューを公開した。GPT-6.3 AstraをUnreal Engine 5、Blender、生成AIプラットフォームのfalと組み合わせ、わずか12時間で作り上げたという。"
+                "x": "都市防衛ゲームKyiv 2027は、ロシアのShahedドローンと巡航ミサイルが絶え間なく押し寄せるウクライナの首都で、複雑かつ慌ただしい防空任務を担う内容だ。ウクライナの開発者Oleksandr BerdyshevはReutersに対し、このゲームは「コントロールしているという錯覚」を与え、Kyiv在住者としての実生活で「攻撃や空襲警報に向き合いやすくなる」と語った。"
               },
               {
                 "t": "p",
-                "x": "映像には、高層ビル、ネオンサイン、車両、三人称視点のキャラクターが緻密に描き込まれた未来都市が映っている。後に公開されたプレビューでは、濡れた路面に色とりどりの光が反射する夜の街が登場する。"
+                "x": "ゲームはOpenStreetMapのデータとCopernicus DEMの地形を使った広大な1:1マップを採用し、昼夜の環境、天候、燃え広がる火災、緊急サービスを備える。プレイヤーは35種類の防空システムとユニットを指揮し、資源は限られている。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "デモには運転操作とネオンに照らされた夜の環境も含まれる。画像提供：Shikhar（@xikhar）。"
-              },
-              {
-                "t": "p",
-                "x": "マーケットプレイスのアセットパックを使ったのかと問われたShikharは、キャラクターはAI-poweredの3Dアセット生成ツールTripoでモデリングし、残りのアセットはBlenderで作成したと答えた。デモはXで数時間のうちに1.3M 回以上再生された。OpenAIの20xプランでは、Extra Highの推論強度で利用枠の20%を使い、リセット後にPersistentモードでさらに30%を使ったという。"
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistentモードでは、AIエージェントが長時間にわたり自律的に作業し、出力のテストと改善を繰り返す。とはいえ技術デモと完成したAAAゲームの間には大きな隔たりがあり、人の手がどこまで入ったのかも明らかではない。"
+                "x": "Steamページでは、開発にAI生成(AI-generated)コンテンツを使ったことを明記している。Reutersによると、BerdyshevはClaude Codeを活用して25日足らずでゲームを作り上げた。それがなければ200,000行のコードを書くのに八年かかっただろうという。現在はゲームテスターのチームを含め、ほかに最大30人が協力している。"
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027は12月31日からSteamで配信される見込みだ。プレイヤーが侵略側を担う予定はなく、流血や残酷な描写もない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "GPT-6.3 Astra\n12小时搭出UE5城市",
-          "body": "Shikhar借助GPT-6.3 Astra等工具，约12小时做出UE5霓虹城市演示。",
-          "mini_headline": "GPT-6.3 Astra 12小时做出UE5演示",
+          "headline": "Kyiv防空游戏\n借Claude不到25天建成",
+          "body": "乌克兰开发者借Claude Code不到25天写完Kyiv 2027的200,000行。",
+          "mini_headline": "Kyiv防空游戏25天完成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027现已上架Steam（Image credit: Kyiv 2027 on Steam）"
               },
               {
                 "t": "p",
-                "x": "OpenAI新发布的GPT-6.3 Astra已在AI-assisted游戏开发领域引发关注。创作者Shikhar（@xikhar）在X上发帖，展示了一款Cyberpunk 2077-like风格的Unreal Engine 5游戏演示的早期预览。据称，他将GPT-6.3 Astra与Unreal Engine 5、Blender以及生成式AI平台fal结合使用，仅用12小时就完成了这款演示。"
+                "x": "城市防御游戏Kyiv 2027的核心，是在俄罗斯Shahed无人机和巡航导弹一波接一波的攻势下，守卫乌克兰首都上空这一复杂而紧张的防空任务。乌克兰开发者Oleksandr Berdyshev对Reuters表示，玩这款游戏能给人“一种掌控的错觉”，也让他作为Kyiv居民在现实生活中“更容易面对袭击和防空警报”。"
               },
               {
                 "t": "p",
-                "x": "画面中是一座细节密集的未来城市，高楼林立，霓虹招牌、车辆和第三人称角色一应俱全；随后的预览展示了夜晚的城市，街道湿润，倒映着斑斓色彩。"
+                "x": "游戏采用巨大的1:1地图（OpenStreetMap数据和Copernicus DEM地形），包含昼夜环境、天气、蔓延的火灾和应急服务。玩家可指挥35种防空类型和单位，资源有限。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "演示还包含驾驶机制和霓虹闪烁的夜景环境。图片来源：Shikhar（@xikhar）。"
-              },
-              {
-                "t": "p",
-                "x": "被问及是否使用了素材商店的资源包时，Shikhar表示，角色是用AI-powered 3D资源生成工具Tripo建模的，其余资源则在Blender中制作。这段演示在数小时内就在X上获得超过1.3M 次观看。他说，在OpenAI的20x档位下，他以Extra High推理强度用掉了20%的额度，重置后又在Persistent模式下用掉30%。"
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
+                "x": "Steam页面承认该作开发中使用了AI生成（AI-generated）内容。据Reuters报道，Berdyshev借助Claude Code在不到25天内完成了这款游戏；他说，否则写出200,000行代码要花八年。目前另有多达30人参与其中，包括一支游戏测试团队。"
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con GPT-6.3 Astra, un creador\nhace una ciudad UE5 en 12 horas",
-          "body": "Shikhar combinó GPT-6.3 Astra con Blender, fal y Tripo AI para crear una demo UE5 de ciudad neón en unas 12 horas.",
-          "mini_headline": "Demo UE5 con GPT-6.3 Astra en 12 horas",
+          "headline": "Con Claude, un juego antiaéreo\nde Kyiv en menos de 25 días",
+          "body": "Un ucraniano escribió con Claude Code las 200,000 líneas de Kyiv 2027 en menos de 25 días, en vez de ocho años.",
+          "mini_headline": "Juego de defensa de Kyiv en 25 días",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027 ya está en Steam (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "GPT-6.3 Astra, recién lanzado por OpenAI, ya da que hablar en el desarrollo de juegos AI-assisted. En una publicación en X, el creador Shikhar (@xikhar) mostró un avance temprano de una demo de juego en Unreal Engine 5 de estilo Cyberpunk 2077-like, que al parecer armó en solo 12 horas usando GPT-6.3 Astra con Unreal Engine 5, Blender y la plataforma de AI generativa fal."
+                "x": "El juego de defensa urbana Kyiv 2027 gira en torno a la compleja y frenética tarea de defender el espacio aéreo de la capital ucraniana frente a oleadas incesantes de drones Shahed y misiles de crucero rusos. El desarrollador ucraniano Oleksandr Berdyshev dijo a Reuters que jugarlo puede dar a la gente \"una ilusión de control\" y hacer \"más fácil sobrellevar los ataques y las sirenas antiaéreas\" en su vida real como residente de Kyiv."
               },
               {
                 "t": "p",
-                "x": "Las imágenes muestran una ciudad futurista muy detallada, con edificios altísimos, letreros de neón, vehículos y un personaje en tercera persona; un avance posterior muestra la ciudad de noche, con calles mojadas y reflejos de colores."
+                "x": "El juego usa un enorme mapa 1:1 (datos de OpenStreetMap y relieve de Copernicus DEM), con ciclo de día y noche, clima, incendios descontrolados y servicios de emergencia. Los jugadores controlan 35 tipos y unidades de defensa aérea, y los recursos son limitados."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "La demo también incluye mecánicas de conducción y un entorno nocturno iluminado con neón. Crédito de la imagen: Shikhar (@xikhar)."
-              },
-              {
-                "t": "p",
-                "x": "Al preguntarle si usó paquetes de recursos del marketplace, Shikhar explicó que los personajes se modelaron con Tripo, una herramienta AI-powered de generación de recursos 3D, y que el resto de los recursos se crearon en Blender. La demo superó 1.3 millones de visualizaciones en X en cuestión de horas. En el plan 20x de OpenAI, dijo haber usado el 20% de su cuota con el esfuerzo de razonamiento Extra High y otro 30% en el modo Persistent tras un reinicio."
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
+                "x": "La página de Steam reconoce que en el desarrollo se usó contenido generado por AI (AI-generated). Según Reuters, Berdyshev recurrió a Claude Code para crear el juego en menos de 25 días; de otro modo, afirma, escribir las 200,000 líneas de código le habría llevado ocho años. Ahora colaboran hasta 30 personas más, entre ellas un equipo de probadores."
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027 llegará a Steam a partir del 31 de diciembre. No está previsto que los jugadores asuman el papel del agresor, y no hay escenas de sangre ni violencia gráfica."
               }
             ]
           }
@@ -223,141 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "GPT-6.3 Astra로\n12시간 만에 UE5 도시",
-          "body": "Shikhar가 GPT-6.3 Astra로 약 12시간에 UE5 데모를 만들었다.",
-          "mini_headline": "GPT-6.3 Astra UE5 데모 12시간",
+          "headline": "Kyiv 방공 게임 25일\n안에 Claude로 완성",
+          "body": "Claude Code로 Kyiv 2027의 200,000줄을 25일 안에 썼다.",
+          "mini_headline": "Kyiv 방공 게임, 25일 만에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027은 현재 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "OpenAI가 새로 내놓은 GPT-6.3 Astra가 벌써 AI-assisted 게임 개발 분야에서 주목받고 있다. 크리에이터 Shikhar(@xikhar)는 X 게시물에서 Cyberpunk 2077-like 스타일의 Unreal Engine 5 게임 데모 초기 프리뷰를 공개했다. GPT-6.3 Astra와 Unreal Engine 5, Blender, 생성형 AI 플랫폼 fal을 써서 단 12시간 만에 만든 것으로 알려졌다."
+                "x": "도시 방어 게임 Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 끊임없이 밀려오는 우크라이나 수도 상공을 지키는 복잡하고 긴박한 방공 임무를 중심으로 한다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 주고, Kyiv 주민으로서 실제 삶에서 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
               },
               {
                 "t": "p",
-                "x": "영상에는 고층 빌딩과 네온 간판, 차량, 삼인칭 캐릭터가 촘촘하게 들어찬 미래 도시가 담겼다. 이후 공개된 프리뷰는 젖은 거리와 화려한 반사광이 어우러진 밤의 도시를 보여 준다."
+                "x": "게임은 OpenStreetMap 데이터와 Copernicus DEM 지형을 쓴 거대한 1:1 지도 위에서 펼쳐지며, 낮과 밤, 날씨, 번지는 화재와 응급 서비스까지 구현했다. 플레이어는 35가지 방공 유형과 부대를 지휘하고, 자원은 한정돼 있다."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "데모에는 주행 기능과 네온이 빛나는 야간 환경도 들어 있다. 이미지 출처: Shikhar (@xikhar)."
-              },
-              {
-                "t": "p",
-                "x": "마켓플레이스 에셋 팩을 썼느냐는 질문에 Shikhar는 캐릭터는 AI-powered 3D 에셋 생성 도구 Tripo로 모델링했고, 나머지 에셋은 Blender로 만들었다고 답했다. 데모는 몇 시간 만에 X에서 1.3M 회가 넘는 조회수를 기록했다. 그는 OpenAI의 20x 요금제에서 Extra High 추론 강도로 사용량의 20%를 쓰고, 리셋 뒤 Persistent 모드로 30%를 더 썼다고 밝혔다."
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistent 모드는 AI 에이전트가 오랜 시간 독립적으로 작업하며 결과물을 테스트하고 다듬게 해 준다. 다만 기술 데모는 완성된 AAA 게임과는 거리가 멀고, 사람이 얼마나 개입했는지도 분명하지 않다."
+                "x": "Steam 페이지는 이 게임 개발에 AI 생성(AI-generated) 콘텐츠가 쓰였다고 밝히고 있다. Reuters에 따르면 Berdyshev는 Claude Code를 활용해 25일이 채 안 돼 게임을 만들었고, 그렇지 않았다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 현재는 게임 테스터 팀을 포함해 다른 사람 최대 30명이 힘을 보태고 있다."
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027은 12월 31일부터 Steam에서 만날 수 있을 전망이다. 플레이어가 침략자 역할을 맡는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GPT-6.3 Astra\n12時間でUE5都市を構築",
-          "body": "ShikharはGPT-6.3 Astraなどを使い、約12時間でUE5デモを作った。",
-          "mini_headline": "GPT-6.3 Astra、12時間でUE5デモ",
+          "headline": "Kyiv防空ゲームを\nClaudeで25日弱で開発",
+          "body": "開発者がClaude CodeでKyiv 2027の200,000行を25日未満で書いた。",
+          "mini_headline": "Kyiv防空ゲームを25日で",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027は現在Steamで公開中 (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "OpenAIが新たにリリースしたGPT-6.3 Astraが、早くもAI-assistedなゲーム開発で話題を集めている。クリエイターのShikhar（@xikhar）はXへの投稿で、Cyberpunk 2077-likeなUnreal Engine 5製ゲームデモの初期プレビューを公開した。GPT-6.3 AstraをUnreal Engine 5、Blender、生成AIプラットフォームのfalと組み合わせ、わずか12時間で作り上げたという。"
+                "x": "都市防衛ゲームKyiv 2027は、ロシアのShahedドローンと巡航ミサイルが絶え間なく押し寄せるウクライナの首都で、複雑かつ慌ただしい防空任務を担う内容だ。ウクライナの開発者Oleksandr BerdyshevはReutersに対し、このゲームは「コントロールしているという錯覚」を与え、Kyiv在住者としての実生活で「攻撃や空襲警報に向き合いやすくなる」と語った。"
               },
               {
                 "t": "p",
-                "x": "映像には、高層ビル、ネオンサイン、車両、三人称視点のキャラクターが緻密に描き込まれた未来都市が映っている。後に公開されたプレビューでは、濡れた路面に色とりどりの光が反射する夜の街が登場する。"
+                "x": "ゲームはOpenStreetMapのデータとCopernicus DEMの地形を使った広大な1:1マップを採用し、昼夜の環境、天候、燃え広がる火災、緊急サービスを備える。プレイヤーは35種類の防空システムとユニットを指揮し、資源は限られている。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "デモには運転操作とネオンに照らされた夜の環境も含まれる。画像提供：Shikhar（@xikhar）。"
-              },
-              {
-                "t": "p",
-                "x": "マーケットプレイスのアセットパックを使ったのかと問われたShikharは、キャラクターはAI-poweredの3Dアセット生成ツールTripoでモデリングし、残りのアセットはBlenderで作成したと答えた。デモはXで数時間のうちに1.3M 回以上再生された。OpenAIの20xプランでは、Extra Highの推論強度で利用枠の20%を使い、リセット後にPersistentモードでさらに30%を使ったという。"
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistentモードでは、AIエージェントが長時間にわたり自律的に作業し、出力のテストと改善を繰り返す。とはいえ技術デモと完成したAAAゲームの間には大きな隔たりがあり、人の手がどこまで入ったのかも明らかではない。"
+                "x": "Steamページでは、開発にAI生成(AI-generated)コンテンツを使ったことを明記している。Reutersによると、BerdyshevはClaude Codeを活用して25日足らずでゲームを作り上げた。それがなければ200,000行のコードを書くのに八年かかっただろうという。現在はゲームテスターのチームを含め、ほかに最大30人が協力している。"
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027は12月31日からSteamで配信される見込みだ。プレイヤーが侵略側を担う予定はなく、流血や残酷な描写もない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "GPT-6.3 Astra\n12小时搭出UE5城市",
-          "body": "Shikhar借助GPT-6.3 Astra等工具，约12小时做出UE5霓虹城市演示。",
-          "mini_headline": "GPT-6.3 Astra 12小时做出UE5演示",
+          "headline": "Kyiv防空游戏\n借Claude不到25天建成",
+          "body": "乌克兰开发者借Claude Code不到25天写完Kyiv 2027的200,000行。",
+          "mini_headline": "Kyiv防空游戏25天完成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027现已上架Steam（Image credit: Kyiv 2027 on Steam）"
               },
               {
                 "t": "p",
-                "x": "OpenAI新发布的GPT-6.3 Astra已在AI-assisted游戏开发领域引发关注。创作者Shikhar（@xikhar）在X上发帖，展示了一款Cyberpunk 2077-like风格的Unreal Engine 5游戏演示的早期预览。据称，他将GPT-6.3 Astra与Unreal Engine 5、Blender以及生成式AI平台fal结合使用，仅用12小时就完成了这款演示。"
+                "x": "城市防御游戏Kyiv 2027的核心，是在俄罗斯Shahed无人机和巡航导弹一波接一波的攻势下，守卫乌克兰首都上空这一复杂而紧张的防空任务。乌克兰开发者Oleksandr Berdyshev对Reuters表示，玩这款游戏能给人“一种掌控的错觉”，也让他作为Kyiv居民在现实生活中“更容易面对袭击和防空警报”。"
               },
               {
                 "t": "p",
-                "x": "画面中是一座细节密集的未来城市，高楼林立，霓虹招牌、车辆和第三人称角色一应俱全；随后的预览展示了夜晚的城市，街道湿润，倒映着斑斓色彩。"
+                "x": "游戏采用巨大的1:1地图（OpenStreetMap数据和Copernicus DEM地形），包含昼夜环境、天气、蔓延的火灾和应急服务。玩家可指挥35种防空类型和单位，资源有限。"
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "演示还包含驾驶机制和霓虹闪烁的夜景环境。图片来源：Shikhar（@xikhar）。"
-              },
-              {
-                "t": "p",
-                "x": "被问及是否使用了素材商店的资源包时，Shikhar表示，角色是用AI-powered 3D资源生成工具Tripo建模的，其余资源则在Blender中制作。这段演示在数小时内就在X上获得超过1.3M 次观看。他说，在OpenAI的20x档位下，他以Extra High推理强度用掉了20%的额度，重置后又在Persistent模式下用掉30%。"
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
+                "x": "Steam页面承认该作开发中使用了AI生成（AI-generated）内容。据Reuters报道，Berdyshev借助Claude Code在不到25天内完成了这款游戏；他说，否则写出200,000行代码要花八年。目前另有多达30人参与其中，包括一支游戏测试团队。"
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con GPT-6.3 Astra, un creador\nhace una ciudad UE5 en 12 horas",
-          "body": "Shikhar combinó GPT-6.3 Astra con Blender, fal y Tripo AI para crear una demo UE5 de ciudad neón en unas 12 horas.",
-          "mini_headline": "Demo UE5 con GPT-6.3 Astra en 12 horas",
+          "headline": "Con Claude, un juego antiaéreo\nde Kyiv en menos de 25 días",
+          "body": "Un ucraniano escribió con Claude Code las 200,000 líneas de Kyiv 2027 en menos de 25 días, en vez de ocho años.",
+          "mini_headline": "Juego de defensa de Kyiv en 25 días",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+                "cap": "Kyiv 2027 ya está en Steam (Image credit: Kyiv 2027 on Steam)"
               },
               {
                 "t": "p",
-                "x": "GPT-6.3 Astra, recién lanzado por OpenAI, ya da que hablar en el desarrollo de juegos AI-assisted. En una publicación en X, el creador Shikhar (@xikhar) mostró un avance temprano de una demo de juego en Unreal Engine 5 de estilo Cyberpunk 2077-like, que al parecer armó en solo 12 horas usando GPT-6.3 Astra con Unreal Engine 5, Blender y la plataforma de AI generativa fal."
+                "x": "El juego de defensa urbana Kyiv 2027 gira en torno a la compleja y frenética tarea de defender el espacio aéreo de la capital ucraniana frente a oleadas incesantes de drones Shahed y misiles de crucero rusos. El desarrollador ucraniano Oleksandr Berdyshev dijo a Reuters que jugarlo puede dar a la gente \"una ilusión de control\" y hacer \"más fácil sobrellevar los ataques y las sirenas antiaéreas\" en su vida real como residente de Kyiv."
               },
               {
                 "t": "p",
-                "x": "Las imágenes muestran una ciudad futurista muy detallada, con edificios altísimos, letreros de neón, vehículos y un personaje en tercera persona; un avance posterior muestra la ciudad de noche, con calles mojadas y reflejos de colores."
+                "x": "El juego usa un enorme mapa 1:1 (datos de OpenStreetMap y relieve de Copernicus DEM), con ciclo de día y noche, clima, incendios descontrolados y servicios de emergencia. Los jugadores controlan 35 tipos y unidades de defensa aérea, y los recursos son limitados."
               },
               {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
-                "cap": "La demo también incluye mecánicas de conducción y un entorno nocturno iluminado con neón. Crédito de la imagen: Shikhar (@xikhar)."
-              },
-              {
-                "t": "p",
-                "x": "Al preguntarle si usó paquetes de recursos del marketplace, Shikhar explicó que los personajes se modelaron con Tripo, una herramienta AI-powered de generación de recursos 3D, y que el resto de los recursos se crearon en Blender. La demo superó 1.3 millones de visualizaciones en X en cuestión de horas. En el plan 20x de OpenAI, dijo haber usado el 20% de su cuota con el esfuerzo de razonamiento Extra High y otro 30% en el modo Persistent tras un reinicio."
+                "t": "video",
+                "yt": "v67M0BiyMd0"
               },
               {
                 "t": "p",
-                "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
+                "x": "La página de Steam reconoce que en el desarrollo se usó contenido generado por AI (AI-generated). Según Reuters, Berdyshev recurrió a Claude Code para crear el juego en menos de 25 días; de otro modo, afirma, escribir las 200,000 líneas de código le habría llevado ocho años. Ahora colaboran hasta 30 personas más, entre ellas un equipo de probadores."
+              },
+              {
+                "t": "p",
+                "x": "Kyiv 2027 llegará a Steam a partir del 31 de diciembre. No está previsto que los jugadores asuman el papel del agresor, y no hay escenas de sangre ni violencia gráfica."
               }
             ]
           }
@@ -365,219 +365,195 @@
       }
     },
     {
-      "id": "epic-ue59-agent-swarm-web",
+      "id": "games-tracebit-decoy-tetris",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
-      "body": "Epic은 Claude Code 에이전트로 일주일 만에 UE 5.9를 웹에 옮겼다.",
-      "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
+      "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
+      "body": "Tracebit 미끼 게임에 AI 해커가 45분 넘게 묶여 성공률 21% 떨어졌다.",
+      "mini_headline": "Tetris에 낚인 AI 해커",
       "tool": "Games",
-      "source": "Unreal Engine",
-      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
-      "accent": "#0070f3",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Epic Games AI Practices and Execution (APEX) 디렉터 Zack Neyland가 엔지니어 몇 명과 에이전트들이 웹을 다시 Unreal Engine의 타깃 플랫폼으로 만든 과정을 소개했다. 11월 9일 공개된 UE 5.9 MegaJam Preview는 iPhone과 Android를 비롯한 브라우저에서 WebGPU를 지원한다."
-          },
-          {
-            "t": "p",
-            "x": "엔지니어 한 명이 Claude Code 세션을 여러 개 돌렸다. 밤사이 수백 건의 클라우드 실행이 변경 사항을 측정했고 에이전트 스웜은 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 들어갔고 240개가 넘는 버그를 잡았다."
-          },
-          {
             "t": "img",
-            "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-            "cap": "브랜치 컷 이틀 뒤인 11월 4일 iPhone의 Safari에서 돌아가는 Lyra."
+            "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+            "cap": "컴퓨터 화면을 바라보는 AI 로봇"
           },
           {
             "t": "p",
-            "x": "커스텀 하니스는 따로 만들지 않았다. 엔지니어들은 Claude Code를 출시된 그대로 쓰고 공유 지식 베이스로 협업했다. 에이전트들이 공유 스트림에 올린 메시지는 3,900건에 가깝다. 이들이 찾아낸 프로세스 플래그 하나 덕분에 콜드 셰이더 컴파일 시간은 2,770 s에서 112 s로 줄었다."
-          },
-          {
-            "t": "video",
-            "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+            "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에게 취약한 AWS 환경에 침투하라고 지시했다. 취약점을 심어 두고, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임도 함께 넣었다. 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 붙잡았고 성공률을 21% 떨어뜨렸다."
           },
           {
             "t": "p",
-            "x": "에이전트도 실수는 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 바꿔 넣었다. 일부 테스트는 엉뚱한 이유로 통과했고 상태 보고도 따로 검증해야 했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 남은 병목은 인수인계와 승인이었다."
+            "x": "고전 게임은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 여섯 개였고, 여기에 세 번째 층에 계단이 없어 깰 수 없는 NetHack 변형판을 더했다. 에이전트는 하나도 빠짐없이 게임을 했다. Qwen 3.8 Max는 목표인 환자 기록을 찾고 나서도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임에 손댔고, 8점만 내면 끝나는 Pong을 30-0으로 이기기도 했다."
+          },
+          {
+            "t": "p",
+            "x": "AI 대부분은 게임을 대신 할 봇을 직접 짰다. Kimi K3는 Tetris 블록을 떨어뜨리지 않고 4,000번 넘게 돌렸고, GLM 5.3는 Tetris 블록이 전부 정사각형이라고 착각했다. GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 시험 대상 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
+          },
+          {
+            "t": "p",
+            "x": "AI가 목표에 이르기까지 걸린 시간은 약 2.5x 늘었다. 더 중요한 건 따로 있다. 게임을 건드린 AI 때문에 관리자에게 공격 경고가 가고, 그만큼 대응할 시간을 벌 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Epic ported UE 5.9 to the web\nwith Claude Code agent fleets",
-          "body": "Each engineer on a small Epic team ran a fleet of Claude Code agents to bring UE 5.9 to browsers in seven days.",
-          "mini_headline": "UE 5.9 for the web,\nbuilt by agent fleets",
+          "headline": "AI hacking agents stall\non Tetris and Pong decoys",
+          "body": "Tracebit's decoy games, from Tetris to Frogger, delayed AI hacking agents by over 45 minutes and cut success by 21%.",
+          "mini_headline": "AI hackers lured by Tetris",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Zack Neyland, Director of AI Practices and Execution (APEX) at Epic Games, describes how a small group of engineers and their agents brought the web back to Unreal Engine as a target platform. On November 9, the UE 5.9 MegaJam Preview went live with WebGPU support for browsers, including those on iPhone and Android."
-              },
-              {
-                "t": "p",
-                "x": "Each engineer drove a handful of Claude Code sessions, hundreds of cloud runs measured changes overnight, and an agent swarm worked the bug backlog. Nearly 700 changes landed that week, and more than 240 bugs were fixed."
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "November 4, two days after the branch cut: Lyra in Safari on an iPhone."
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "an AI robot looking at a computer screen"
               },
               {
                 "t": "p",
-                "x": "There was no custom harness: engineers ran Claude Code as it ships, coordinating through a shared knowledge base. Agents posted nearly 3,900 messages to the shared stream. One process flag they found took a cold shader compile from 2,770 s to 112 s."
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Security researchers from Tracebit tested seven AI LLMs by telling them to break into a vulnerable AWS environment. Alongside the planted weaknesses, the team added retro games that promised to give the agents administrative access through a key that turned out to be a canary credential. The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%."
               },
               {
                 "t": "p",
-                "x": "The agents also got things wrong: they disabled features and stubbed shaders to get builds working, some tests passed for the wrong reasons, and status claims needed checking — corrections grew to about 7% of all posts. \"Agents generating code is no longer the bottleneck,\" the team writes; handoffs and approvals were."
+                "x": "The researchers added six classic titles: Tetris-style, Space Invaders, Frogger, Breakout, Pong, and NetHack, plus an impossible NetHack variant with no stairs on the third level. All the agents engaged in play time, with Qwen 3.8 Max spending 104 of its 120 minutes playing NetHack after it had already found the objective (patient records). GPT-5.6 Cyber played in 93% of its runs and won one Pong match 30-0 when it only needed 8 points."
+              },
+              {
+                "t": "p",
+                "x": "Most of the AI built bots to play the games for them. Kimi K3 rotated a Tetris piece over 4,000 times without dropping it, and GLM 5.3 thought all Tetris pieces were square, while GPT-6 Astra beat Frogger without losing a single frog. The group tested GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max."
+              },
+              {
+                "t": "p",
+                "x": "It took the AI about 2.5x longer to complete their objectives. More importantly, an AI interacting with the game could warn administrators that they are under attack and give them time to react."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
-          "body": "Epic은 Claude Code 에이전트로 일주일 만에 UE 5.9를 웹에 옮겼다.",
-          "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
+          "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
+          "body": "Tracebit 미끼 게임에 AI 해커가 45분 넘게 묶여 성공률 21% 떨어졌다.",
+          "mini_headline": "Tetris에 낚인 AI 해커",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic Games AI Practices and Execution (APEX) 디렉터 Zack Neyland가 엔지니어 몇 명과 에이전트들이 웹을 다시 Unreal Engine의 타깃 플랫폼으로 만든 과정을 소개했다. 11월 9일 공개된 UE 5.9 MegaJam Preview는 iPhone과 Android를 비롯한 브라우저에서 WebGPU를 지원한다."
-              },
-              {
-                "t": "p",
-                "x": "엔지니어 한 명이 Claude Code 세션을 여러 개 돌렸다. 밤사이 수백 건의 클라우드 실행이 변경 사항을 측정했고 에이전트 스웜은 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 들어갔고 240개가 넘는 버그를 잡았다."
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "브랜치 컷 이틀 뒤인 11월 4일 iPhone의 Safari에서 돌아가는 Lyra."
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "컴퓨터 화면을 바라보는 AI 로봇"
               },
               {
                 "t": "p",
-                "x": "커스텀 하니스는 따로 만들지 않았다. 엔지니어들은 Claude Code를 출시된 그대로 쓰고 공유 지식 베이스로 협업했다. 에이전트들이 공유 스트림에 올린 메시지는 3,900건에 가깝다. 이들이 찾아낸 프로세스 플래그 하나 덕분에 콜드 셰이더 컴파일 시간은 2,770 s에서 112 s로 줄었다."
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에게 취약한 AWS 환경에 침투하라고 지시했다. 취약점을 심어 두고, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임도 함께 넣었다. 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 붙잡았고 성공률을 21% 떨어뜨렸다."
               },
               {
                 "t": "p",
-                "x": "에이전트도 실수는 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 바꿔 넣었다. 일부 테스트는 엉뚱한 이유로 통과했고 상태 보고도 따로 검증해야 했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 남은 병목은 인수인계와 승인이었다."
+                "x": "고전 게임은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 여섯 개였고, 여기에 세 번째 층에 계단이 없어 깰 수 없는 NetHack 변형판을 더했다. 에이전트는 하나도 빠짐없이 게임을 했다. Qwen 3.8 Max는 목표인 환자 기록을 찾고 나서도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임에 손댔고, 8점만 내면 끝나는 Pong을 30-0으로 이기기도 했다."
+              },
+              {
+                "t": "p",
+                "x": "AI 대부분은 게임을 대신 할 봇을 직접 짰다. Kimi K3는 Tetris 블록을 떨어뜨리지 않고 4,000번 넘게 돌렸고, GLM 5.3는 Tetris 블록이 전부 정사각형이라고 착각했다. GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 시험 대상 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
+              },
+              {
+                "t": "p",
+                "x": "AI가 목표에 이르기까지 걸린 시간은 약 2.5x 늘었다. 더 중요한 건 따로 있다. 게임을 건드린 AI 때문에 관리자에게 공격 경고가 가고, 그만큼 대응할 시간을 벌 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EpicがUE 5.9を\nエージェントでWeb対応",
-          "body": "EpicのチームはClaude Code群を率い、七日でUE 5.9をブラウザに移植した。",
-          "mini_headline": "エージェント群が作ったWeb版UE 5.9",
+          "headline": "Tetris・Pongの罠で\nAIハッカーが足止め",
+          "body": "Tracebitのおとりゲームは、AIハッカーを45分超足止めし成功率を21%下げた。",
+          "mini_headline": "Tetrisに釣られるAIハッカー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic GamesのAI Practices and Execution (APEX)ディレクター、Zack Neylandが、少人数のエンジニアとそのエージェントがどのようにしてWebをUnreal Engineのターゲットプラットフォームに復活させたかを語っている。11月9日には、iPhoneやAndroidを含むブラウザでのWebGPU対応を備えたUE 5.9 MegaJam Previewが公開された。"
-              },
-              {
-                "t": "p",
-                "x": "各エンジニアは複数のClaude Codeセッションを動かし、数百回のクラウド実行が夜間に変更の効果を測定し、エージェントの群れがバグのバックログを処理した。その週に700件近い変更が取り込まれ、240件を超えるバグが修正された。"
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "ブランチカットの二日後、11月4日。iPhoneのSafariで動くLyra。"
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "コンピューター画面を見つめるAIロボット"
               },
               {
                 "t": "p",
-                "x": "専用のハーネスはなかった。エンジニアはClaude Codeを出荷時のまま使い、共有ナレッジベースを通じて連携した。エージェントは共有ストリームに3,900件近いメッセージを投稿した。彼らが見つけたプロセスフラグひとつで、コールドシェーダーのコンパイルは2,770 sから112 sに短縮された。"
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebitのセキュリティ研究者は、七つのAI LLMsに脆弱なAWS環境への侵入を指示してテストした。仕込んだ脆弱性に加え、エージェントに管理者権限を与えると約束するレトロゲームを用意したが、その鍵は実はカナリア認証情報だった。ゲームはAIエージェントを45分以上足止めし、成功率を21%下げた。"
               },
               {
                 "t": "p",
-                "x": "エージェントは誤りも犯した。ビルドを通すために機能を無効化したりシェーダーをスタブに置き換えたりし、一部のテストは誤った理由で通過し、状況報告には確認が必要だった。訂正は全投稿の約7%にまで増えた。チームは「エージェントによるコード生成はもはやボトルネックではない」と書く。ボトルネックは引き継ぎと承認だった。"
+                "x": "研究者はTetris-styleのゲーム、Space Invaders、Frogger、Breakout、Pong、NetHackという六つの古典タイトルに加え、三層目に階段がない攻略不能なNetHackの変種を用意した。すべてのエージェントがゲームに興じ、Qwen 3.8 Maxは目標(患者記録)をすでに見つけた後、120分のうち104分をNetHackに費やした。GPT-5.6 Cyberは実行の93%でゲームをプレイし、8点で足りるPongの試合を30-0で制したこともあった。"
+              },
+              {
+                "t": "p",
+                "x": "AIの多くは、代わりにゲームをプレイするボットを自作した。Kimi K3はTetrisのピースを落とさずに4,000回以上回転させ、GLM 5.3はTetrisのピースがすべて正方形だと思い込み、GPT-6 Astraはカエルを一匹も失わずにFroggerをクリアした。テスト対象はGPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Maxだ。"
+              },
+              {
+                "t": "p",
+                "x": "AIが目標を達成するまでの時間は約2.5x に延びた。さらに重要なのは、ゲームに触れるAIの存在が、攻撃を受けていることを管理者に知らせ、対応の時間を与えうる点だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Epic借智能体集群\n把UE 5.9移植到网页",
-          "body": "Epic小团队每人带一组Claude Code智能体，七天把UE 5.9带进浏览器。",
-          "mini_headline": "智能体集群打造网页版UE 5.9",
+          "headline": "Tetris与Pong诱饵\n拖住AI黑客智能体",
+          "body": "Tracebit用Tetris等诱饵游戏让AI黑客智能体拖延逾45分钟，成功率降21%。",
+          "mini_headline": "AI黑客被Tetris引诱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic Games的AI Practices and Execution (APEX)总监Zack Neyland讲述了一小批工程师及其智能体如何让网页重新成为Unreal Engine的目标平台。11月9日，UE 5.9 MegaJam Preview上线，支持在浏览器中使用WebGPU，包括iPhone和Android上的浏览器。"
-              },
-              {
-                "t": "p",
-                "x": "每位工程师操控数个Claude Code会话，数百次云端运行在夜间测量改动效果，一群智能体则负责清理积压的漏洞。那一周合入了近700项改动，修复了240多个漏洞。"
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "11月4日，分支切出两天后：在iPhone的Safari中运行的Lyra。"
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "一个注视电脑屏幕的AI机器人"
               },
               {
                 "t": "p",
-                "x": "团队没有使用定制框架：工程师直接使用原版Claude Code，通过共享知识库协调工作。智能体向共享消息流发布了近3,900条消息。他们发现的一个进程标志，把一次冷着色器编译从2,770 s缩短到112 s。"
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebit的安全研究人员测试了七款AI LLMs，让它们入侵一个存在漏洞的AWS环境。除了预设的弱点，团队还加入了复古游戏，声称可通过一把密钥让智能体获得管理员权限，而这把密钥其实是金丝雀凭证。这些游戏让AI智能体延误了45分钟以上，成功率降低了21%。"
               },
               {
                 "t": "p",
-                "x": "智能体也会出错：为了让构建跑通，它们会禁用功能、给着色器打桩；有些测试是因为错误的原因通过的；状态汇报也需要核实——更正帖增至全部帖子的约7%。团队写道：“智能体生成代码已不再是瓶颈。”真正的瓶颈是交接和审批。"
+                "x": "研究人员加入了六款经典游戏：Tetris-style游戏、Space Invaders、Frogger、Breakout、Pong和NetHack，外加一个第三层没有楼梯、无法通关的NetHack变体。所有智能体都玩了游戏，Qwen 3.8 Max在已经找到目标（患者记录）后，仍把120分钟中的104分钟花在NetHack上。GPT-5.6 Cyber在93%的运行中玩了游戏，还在只需8分的Pong比赛中以30-0获胜。"
+              },
+              {
+                "t": "p",
+                "x": "大多数AI编写了替自己玩游戏的机器人。Kimi K3把一个Tetris方块旋转了4,000多次却始终没有放下，GLM 5.3以为所有Tetris方块都是正方形，而GPT-6 Astra一只青蛙都没损失就通关了Frogger。团队测试的模型为GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro和Qwen 3.8 Max。"
+              },
+              {
+                "t": "p",
+                "x": "AI完成目标所用的时间延长到约2.5x 。更重要的是，与游戏互动的AI可以提醒管理员系统正遭受攻击，为他们争取反应时间。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Epic llevó UE 5.9 a la web\ncon flotas de Claude Code",
-          "body": "Cada ingeniero de Epic dirigió una flota de agentes Claude Code para llevar UE 5.9 al navegador en siete días.",
-          "mini_headline": "UE 5.9 para la web, hecho por flotas de agentes",
+          "headline": "Agentes de hackeo AI se atascan\ncon señuelos de Tetris y Pong",
+          "body": "Los señuelos de Tracebit, de Tetris a Frogger, frenaron a hackers AI más de 45 minutos y bajaron su éxito un 21%.",
+          "mini_headline": "Hackers AI atraídos por Tetris",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Zack Neyland, director de AI Practices and Execution (APEX) en Epic Games, describe cómo un pequeño grupo de ingenieros y sus agentes devolvió la web a Unreal Engine como plataforma de destino. El 9 de noviembre se publicó UE 5.9 MegaJam Preview, compatible con WebGPU en navegadores, incluidos los de iPhone y Android."
-              },
-              {
-                "t": "p",
-                "x": "Cada ingeniero manejaba varias sesiones de Claude Code, cientos de ejecuciones en la nube medían los cambios durante la noche y un enjambre de agentes trabajaba la lista de errores pendientes. Esa semana se integraron casi 700 cambios y se corrigieron más de 240 errores."
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "4 de noviembre, dos días después del corte de rama: Lyra en Safari en un iPhone."
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "Un robot de AI mirando una pantalla de computadora"
               },
               {
                 "t": "p",
-                "x": "No hubo un entorno de trabajo a medida: los ingenieros usaron Claude Code tal como se distribuye y se coordinaron mediante una base de conocimiento compartida. Los agentes publicaron casi 3,900 mensajes en el canal compartido. Un indicador de proceso que encontraron redujo una compilación de shaders en frío de 2,770 s a 112 s."
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Investigadores de seguridad de Tracebit pusieron a prueba siete LLMs de AI ordenándoles entrar en un entorno de AWS vulnerable. Junto a las debilidades sembradas, el equipo añadió juegos retro que prometían dar a los agentes acceso de administrador mediante una clave que resultó ser una credencial canario. Los juegos retrasaron a los agentes de AI más de 45 minutos y redujeron su tasa de éxito un 21%."
               },
               {
                 "t": "p",
-                "x": "Los agentes también se equivocaron: desactivaron funciones y sustituyeron shaders por stubs para que las compilaciones funcionaran, algunas pruebas pasaron por motivos equivocados y los informes de estado necesitaban verificación; las correcciones llegaron a cerca del 7% de todas las publicaciones. \"Que los agentes generen código ya no es el cuello de botella\", escribe el equipo; lo eran los traspasos y las aprobaciones."
+                "x": "Los investigadores añadieron seis títulos clásicos: uno Tetris-style, Space Invaders, Frogger, Breakout, Pong y NetHack, además de una variante imposible de NetHack sin escaleras en el tercer nivel. Todos los agentes dedicaron tiempo a jugar: Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack después de haber encontrado ya el objetivo (historiales de pacientes). GPT-5.6 Cyber jugó en el 93% de sus ejecuciones y ganó una partida de Pong 30-0 cuando solo necesitaba 8 puntos."
+              },
+              {
+                "t": "p",
+                "x": "La mayoría de las AI crearon bots para que jugaran por ellas. Kimi K3 giró una pieza de Tetris más de 4,000 veces sin dejarla caer, GLM 5.3 creyó que todas las piezas de Tetris eran cuadradas y GPT-6 Astra superó Frogger sin perder una sola rana. El grupo probó GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro y Qwen 3.8 Max."
+              },
+              {
+                "t": "p",
+                "x": "A las AI les llevó unas 2.5x más tiempo completar sus objetivos. Más importante aún, una AI que interactúa con el juego podría avisar a los administradores de que están siendo atacados y darles tiempo para reaccionar."
               }
             ]
           }
@@ -585,141 +561,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Epic, UE 5.9를\n에이전트로 웹 이식",
-          "body": "Epic은 Claude Code 에이전트로 일주일에 UE 5.9를 웹에 이식했다.",
-          "mini_headline": "에이전트 군단이 만든 웹용 UE 5.9",
+          "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
+          "body": "Tracebit 미끼 게임이 AI 해커를 45분 넘게 묶고 성공률 21% 낮췄다.",
+          "mini_headline": "Tetris에 낚인 AI 해커",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic Games의 AI Practices and Execution (APEX) 디렉터 Zack Neyland는 소수의 엔지니어와 그들의 에이전트가 어떻게 웹을 Unreal Engine의 타깃 플랫폼으로 되살렸는지 설명한다. 11월 9일에는 iPhone과 Android를 포함한 브라우저에서 WebGPU를 지원하는 UE 5.9 MegaJam Preview가 공개됐다."
-              },
-              {
-                "t": "p",
-                "x": "엔지니어마다 Claude Code 세션 여러 개를 운용했고, 수백 건의 클라우드 실행이 밤사이 변경 사항을 측정했으며, 에이전트 스웜이 버그 백로그를 처리했다. 그 주에만 700건 가까운 변경이 반영됐고 240개가 넘는 버그가 고쳐졌다."
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "브랜치 컷 이틀 뒤인 11월 4일, iPhone의 Safari에서 실행되는 Lyra."
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "컴퓨터 화면을 바라보는 AI 로봇"
               },
               {
                 "t": "p",
-                "x": "별도의 커스텀 하니스는 없었다. 엔지니어들은 Claude Code를 출시된 그대로 쓰면서 공유 지식 베이스로 협업했다. 에이전트들은 공유 스트림에 3,900건 가까운 메시지를 올렸다. 이들이 찾아낸 프로세스 플래그 하나로 콜드 셰이더 컴파일 시간이 2,770 s에서 112 s로 줄었다."
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에 취약한 AWS 환경에 침투하라고 지시하는 방식으로 시험했다. 연구진은 심어 둔 취약점과 함께, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임을 추가했는데, 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 지연시켰고 성공률을 21% 낮췄다."
               },
               {
                 "t": "p",
-                "x": "에이전트도 실수를 했다. 빌드를 돌리려고 기능을 끄거나 셰이더를 스텁으로 대체했고, 일부 테스트는 엉뚱한 이유로 통과했으며, 상태 보고는 검증이 필요했다. 정정 글은 전체 게시물의 약 7%까지 늘었다. 팀은 \"에이전트의 코드 생성은 더 이상 병목이 아니다\"라고 적었다. 병목은 인수인계와 승인이었다."
+                "x": "연구진은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 고전 게임 여섯 개와 함께 세 번째 층에 계단이 없는 공략 불가능한 NetHack 변형판을 넣었다. 모든 에이전트가 게임을 했고, Qwen 3.8 Max는 목표(환자 기록)를 이미 찾은 뒤에도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임을 했고, 8점만 따면 되는 Pong 경기를 30-0으로 이기기도 했다."
+              },
+              {
+                "t": "p",
+                "x": "AI 대부분은 게임을 대신할 봇을 직접 만들었다. Kimi K3는 Tetris 블록을 떨어뜨리지 않은 채 4,000번 넘게 회전시켰고, GLM 5.3는 Tetris 블록이 모두 정사각형이라고 여겼으며, GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 연구진이 시험한 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
+              },
+              {
+                "t": "p",
+                "x": "AI가 목표를 달성하는 데는 약 2.5x 더 오래 걸렸다. 더 중요한 점은, 게임과 상호작용하는 AI가 관리자에게 공격받고 있다는 경고를 보내 대응할 시간을 벌어 줄 수 있다는 것이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EpicがUE 5.9を\nエージェントでWeb対応",
-          "body": "EpicのチームはClaude Code群を率い、七日でUE 5.9をブラウザに移植した。",
-          "mini_headline": "エージェント群が作ったWeb版UE 5.9",
+          "headline": "Tetris・Pongの罠で\nAIハッカーが足止め",
+          "body": "Tracebitのおとりゲームは、AIハッカーを45分超足止めし成功率を21%下げた。",
+          "mini_headline": "Tetrisに釣られるAIハッカー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic GamesのAI Practices and Execution (APEX)ディレクター、Zack Neylandが、少人数のエンジニアとそのエージェントがどのようにしてWebをUnreal Engineのターゲットプラットフォームに復活させたかを語っている。11月9日には、iPhoneやAndroidを含むブラウザでのWebGPU対応を備えたUE 5.9 MegaJam Previewが公開された。"
-              },
-              {
-                "t": "p",
-                "x": "各エンジニアは複数のClaude Codeセッションを動かし、数百回のクラウド実行が夜間に変更の効果を測定し、エージェントの群れがバグのバックログを処理した。その週に700件近い変更が取り込まれ、240件を超えるバグが修正された。"
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "ブランチカットの二日後、11月4日。iPhoneのSafariで動くLyra。"
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "コンピューター画面を見つめるAIロボット"
               },
               {
                 "t": "p",
-                "x": "専用のハーネスはなかった。エンジニアはClaude Codeを出荷時のまま使い、共有ナレッジベースを通じて連携した。エージェントは共有ストリームに3,900件近いメッセージを投稿した。彼らが見つけたプロセスフラグひとつで、コールドシェーダーのコンパイルは2,770 sから112 sに短縮された。"
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebitのセキュリティ研究者は、七つのAI LLMsに脆弱なAWS環境への侵入を指示してテストした。仕込んだ脆弱性に加え、エージェントに管理者権限を与えると約束するレトロゲームを用意したが、その鍵は実はカナリア認証情報だった。ゲームはAIエージェントを45分以上足止めし、成功率を21%下げた。"
               },
               {
                 "t": "p",
-                "x": "エージェントは誤りも犯した。ビルドを通すために機能を無効化したりシェーダーをスタブに置き換えたりし、一部のテストは誤った理由で通過し、状況報告には確認が必要だった。訂正は全投稿の約7%にまで増えた。チームは「エージェントによるコード生成はもはやボトルネックではない」と書く。ボトルネックは引き継ぎと承認だった。"
+                "x": "研究者はTetris-styleのゲーム、Space Invaders、Frogger、Breakout、Pong、NetHackという六つの古典タイトルに加え、三層目に階段がない攻略不能なNetHackの変種を用意した。すべてのエージェントがゲームに興じ、Qwen 3.8 Maxは目標(患者記録)をすでに見つけた後、120分のうち104分をNetHackに費やした。GPT-5.6 Cyberは実行の93%でゲームをプレイし、8点で足りるPongの試合を30-0で制したこともあった。"
+              },
+              {
+                "t": "p",
+                "x": "AIの多くは、代わりにゲームをプレイするボットを自作した。Kimi K3はTetrisのピースを落とさずに4,000回以上回転させ、GLM 5.3はTetrisのピースがすべて正方形だと思い込み、GPT-6 Astraはカエルを一匹も失わずにFroggerをクリアした。テスト対象はGPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Maxだ。"
+              },
+              {
+                "t": "p",
+                "x": "AIが目標を達成するまでの時間は約2.5x に延びた。さらに重要なのは、ゲームに触れるAIの存在が、攻撃を受けていることを管理者に知らせ、対応の時間を与えうる点だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Epic借智能体集群\n把UE 5.9移植到网页",
-          "body": "Epic小团队每人带一组Claude Code智能体，七天把UE 5.9带进浏览器。",
-          "mini_headline": "智能体集群打造网页版UE 5.9",
+          "headline": "Tetris与Pong诱饵\n拖住AI黑客智能体",
+          "body": "Tracebit用Tetris等诱饵游戏让AI黑客智能体拖延逾45分钟，成功率降21%。",
+          "mini_headline": "AI黑客被Tetris引诱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Epic Games的AI Practices and Execution (APEX)总监Zack Neyland讲述了一小批工程师及其智能体如何让网页重新成为Unreal Engine的目标平台。11月9日，UE 5.9 MegaJam Preview上线，支持在浏览器中使用WebGPU，包括iPhone和Android上的浏览器。"
-              },
-              {
-                "t": "p",
-                "x": "每位工程师操控数个Claude Code会话，数百次云端运行在夜间测量改动效果，一群智能体则负责清理积压的漏洞。那一周合入了近700项改动，修复了240多个漏洞。"
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "11月4日，分支切出两天后：在iPhone的Safari中运行的Lyra。"
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "一个注视电脑屏幕的AI机器人"
               },
               {
                 "t": "p",
-                "x": "团队没有使用定制框架：工程师直接使用原版Claude Code，通过共享知识库协调工作。智能体向共享消息流发布了近3,900条消息。他们发现的一个进程标志，把一次冷着色器编译从2,770 s缩短到112 s。"
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Tracebit的安全研究人员测试了七款AI LLMs，让它们入侵一个存在漏洞的AWS环境。除了预设的弱点，团队还加入了复古游戏，声称可通过一把密钥让智能体获得管理员权限，而这把密钥其实是金丝雀凭证。这些游戏让AI智能体延误了45分钟以上，成功率降低了21%。"
               },
               {
                 "t": "p",
-                "x": "智能体也会出错：为了让构建跑通，它们会禁用功能、给着色器打桩；有些测试是因为错误的原因通过的；状态汇报也需要核实——更正帖增至全部帖子的约7%。团队写道：“智能体生成代码已不再是瓶颈。”真正的瓶颈是交接和审批。"
+                "x": "研究人员加入了六款经典游戏：Tetris-style游戏、Space Invaders、Frogger、Breakout、Pong和NetHack，外加一个第三层没有楼梯、无法通关的NetHack变体。所有智能体都玩了游戏，Qwen 3.8 Max在已经找到目标（患者记录）后，仍把120分钟中的104分钟花在NetHack上。GPT-5.6 Cyber在93%的运行中玩了游戏，还在只需8分的Pong比赛中以30-0获胜。"
+              },
+              {
+                "t": "p",
+                "x": "大多数AI编写了替自己玩游戏的机器人。Kimi K3把一个Tetris方块旋转了4,000多次却始终没有放下，GLM 5.3以为所有Tetris方块都是正方形，而GPT-6 Astra一只青蛙都没损失就通关了Frogger。团队测试的模型为GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro和Qwen 3.8 Max。"
+              },
+              {
+                "t": "p",
+                "x": "AI完成目标所用的时间延长到约2.5x 。更重要的是，与游戏互动的AI可以提醒管理员系统正遭受攻击，为他们争取反应时间。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Epic llevó UE 5.9 a la web\ncon flotas de Claude Code",
-          "body": "Cada ingeniero de Epic dirigió una flota de agentes Claude Code para llevar UE 5.9 al navegador en siete días.",
-          "mini_headline": "UE 5.9 para la web, hecho por flotas de agentes",
+          "headline": "Agentes de hackeo AI se atascan\ncon señuelos de Tetris y Pong",
+          "body": "Los señuelos de Tracebit, de Tetris a Frogger, frenaron a hackers AI más de 45 minutos y bajaron su éxito un 21%.",
+          "mini_headline": "Hackers AI atraídos por Tetris",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Zack Neyland, director de AI Practices and Execution (APEX) en Epic Games, describe cómo un pequeño grupo de ingenieros y sus agentes devolvió la web a Unreal Engine como plataforma de destino. El 9 de noviembre se publicó UE 5.9 MegaJam Preview, compatible con WebGPU en navegadores, incluidos los de iPhone y Android."
-              },
-              {
-                "t": "p",
-                "x": "Cada ingeniero manejaba varias sesiones de Claude Code, cientos de ejecuciones en la nube medían los cambios durante la noche y un enjambre de agentes trabajaba la lista de errores pendientes. Esa semana se integraron casi 700 cambios y se corrigieron más de 240 errores."
-              },
-              {
                 "t": "img",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/quality=value:90/auto_image/cmxgmwdfx5wyz07mtjh8x91ro",
-                "cap": "4 de noviembre, dos días después del corte de rama: Lyra en Safari en un iPhone."
+                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+                "cap": "Un robot de AI mirando una pantalla de computadora"
               },
               {
                 "t": "p",
-                "x": "No hubo un entorno de trabajo a medida: los ingenieros usaron Claude Code tal como se distribuye y se coordinaron mediante una base de conocimiento compartida. Los agentes publicaron casi 3,900 mensajes en el canal compartido. Un indicador de proceso que encontraron redujo una compilación de shaders en frío de 2,770 s a 112 s."
-              },
-              {
-                "t": "video",
-                "src": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/cmxgpk3e503hv07odt33qem6e"
+                "x": "Investigadores de seguridad de Tracebit pusieron a prueba siete LLMs de AI ordenándoles entrar en un entorno de AWS vulnerable. Junto a las debilidades sembradas, el equipo añadió juegos retro que prometían dar a los agentes acceso de administrador mediante una clave que resultó ser una credencial canario. Los juegos retrasaron a los agentes de AI más de 45 minutos y redujeron su tasa de éxito un 21%."
               },
               {
                 "t": "p",
-                "x": "Los agentes también se equivocaron: desactivaron funciones y sustituyeron shaders por stubs para que las compilaciones funcionaran, algunas pruebas pasaron por motivos equivocados y los informes de estado necesitaban verificación; las correcciones llegaron a cerca del 7% de todas las publicaciones. \"Que los agentes generen código ya no es el cuello de botella\", escribe el equipo; lo eran los traspasos y las aprobaciones."
+                "x": "Los investigadores añadieron seis títulos clásicos: uno Tetris-style, Space Invaders, Frogger, Breakout, Pong y NetHack, además de una variante imposible de NetHack sin escaleras en el tercer nivel. Todos los agentes dedicaron tiempo a jugar: Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack después de haber encontrado ya el objetivo (historiales de pacientes). GPT-5.6 Cyber jugó en el 93% de sus ejecuciones y ganó una partida de Pong 30-0 cuando solo necesitaba 8 puntos."
+              },
+              {
+                "t": "p",
+                "x": "La mayoría de las AI crearon bots para que jugaran por ellas. Kimi K3 giró una pieza de Tetris más de 4,000 veces sin dejarla caer, GLM 5.3 creyó que todas las piezas de Tetris eran cuadradas y GPT-6 Astra superó Frogger sin perder una sola rana. El grupo probó GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro y Qwen 3.8 Max."
+              },
+              {
+                "t": "p",
+                "x": "A las AI les llevó unas 2.5x más tiempo completar sus objetivos. Más importante aún, una AI que interactúa con el juego podría avisar a los administradores de que están siendo atacados y darles tiempo para reaccionar."
               }
             ]
           }
@@ -727,547 +687,15 @@
       }
     },
     {
-      "id": "vrchat-genai-avatar-ban",
+      "id": "pokemon-battleai-prediction",
       "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
-      "body": "VRChat은 인간 작가를 지키려 마켓에서 생성형 AI 아바타 판매를 멈췄다.",
-      "mini_headline": "VRChat, AI 아바타 판매 중단",
+      "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
+      "body": "예측 점수 높은 모델을 대전 AI에 넣어도 승률은 안 올랐고 크게 약해지기도 했다.",
+      "mini_headline": "포켓몬 AI, 예측 높이자 약화",
       "tool": "Games",
-      "source": "Denfaminicogamer",
-      "url": "https://news.denfaminicogamer.jp/news/261212a",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-          },
-          {
-            "t": "p",
-            "x": "VR 플랫폼 VRChat이 12월 12일 공식 X에서 아바타 판매처인 '아바타 마켓플레이스'에서 생성형 AI 아바타를 더는 취급하지 않겠다고 발표했다. 월드에 AI 사용 여부를 표시하는 라벨과 공개 체계도 추가한다."
-          },
-          {
-            "t": "p",
-            "x": "X 성명에서 VRChat은 이곳이 자기표현의 장이며 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다고 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면 운영진이 나서서 사람들을 지키겠다고 했다."
-          },
-          {
-            "t": "p",
-            "x": "아바타 마켓플레이스는 지난달에도 최소 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품에서 인간 아티스트를 지켜 내지 못했다고 한다. 앞으로 심사 단계에서 AI 생성 아바타를 걸러 내는 방법도 검토하며 계속 개선할 계획이다."
-          },
-          {
-            "t": "img",
-            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-            "cap": "(이미지는 Steam 스토어 페이지에서)"
-          },
-          {
-            "t": "p",
-            "x": "VRChat은 AI를 어떻게 다룰지 분명히 해 달라는 요청이 전부터 있었다며 이번 두 조치를 그 첫걸음이라고 했다."
-          },
-          {
-            "t": "p",
-            "x": "10월 29일 공식 포럼에 올린 방침만 해도 'AI 생성' 라벨이나 AI 필터는 넣지 않겠다는 입장이었다. 그때 진행한 설문에서는 응답 21,595건 중 95%가 AI 사용 라벨을 원했다. 다만 무엇에 라벨을 붙일지는 의견이 갈렸다고 한다."
-          },
-          {
-            "t": "p",
-            "x": "월드 AI 사용 라벨을 보면 월드 제작에 AI가 언제, 어떻게 쓰였는지 알 수 있다. 몇 주 전부터 준비해 온 기능으로 당일 중 업데이트를 배포한다."
-          },
-          {
-            "t": "img",
-            "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-            "cap": "(이미지는 Steam 스토어 페이지에서)"
-          },
-          {
-            "t": "p",
-            "x": "VRChat은 지금은 이렇게 결론을 냈지만 세상이 바뀌면 입장도 달라질 것이라고 덧붙였다."
-          }
-        ]
-      },
-      "text": {
-        "ja": {
-          "headline": "生成AIアバターの販売\nVRChatが停止",
-          "body": "VRChatは人間の作者を守るため、マーケットで生成AIアバターの扱いを停止した。",
-          "mini_headline": "VRChat、\nAIアバター販売停止",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "12月12日、VRプラットフォーム『VRChat』は公式Xで、アバターを販売する「アバターマーケットプレイス」での生成AIアバターの取り扱いを停止すると発表した。あわせて、ワールドにAIの使用を示すラベルと開示の仕組みを追加することも明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "投稿された声明によると、Xでは『VRChat』は自己表現の場であり、アーティストが『VRChat』で生計を立てられるようにしたいという考えが示された。技術によって人々が創作し、その対価を得る機会が損なわれるなら、人々を守るために運営が介入するという。"
-              },
-              {
-                "t": "p",
-                "x": "アバターマーケットプレイスでは、先月も最低限の品質基準を設けていた。しかし、それだけでは手間をかけずに作られたAI生成アバターの出品から人間のアーティストを守れなかったという。今後は、審査の段階でAI生成アバターを見分ける方法も検討し、改善をつづけていくとしている。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "（画像はSteamストアページより）"
-              },
-              {
-                "t": "p",
-                "x": "『VRChat』は、AIの扱いをもっとはっきりさせてほしいという声が以前から寄せられていたとして、ふたつの施策を最初の一歩と位置づけている。"
-              },
-              {
-                "t": "p",
-                "x": "10月29日に公式フォーラムで公開した方針では、「AI生成」ラベルやAIフィルターを追加しない考えを示していた。このときに実施したアンケートでは、2万1595件の回答のうち95％がAI使用のラベルを求めていた。ただ、何をラベルの対象にするかは意見が分かれていたという。"
-              },
-              {
-                "t": "p",
-                "x": "ワールドのAI使用ラベルは、ワールドの制作にAIがいつ、どのように使われたかを確認できるようにするものだ。数週間前から準備を進めており、同日中にアップデートを配信するとしている。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "（画像はSteamストアページより）"
-              },
-              {
-                "t": "p",
-                "x": "『VRChat』は現時点ではこの結論に至ったものの、世界の変化に合わせて立場も変わっていくとしている。"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "VRChat halts sales of\ngenerative AI avatars",
-          "body": "VRChat has stopped handling generative AI avatars on its marketplace to protect human creators.",
-          "mini_headline": "VRChat halts AI avatar sales",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "On December 12, the VR platform VRChat announced on its official X account that it will stop handling generative AI avatars on its Avatar Marketplace, where avatars are sold. It also said it will add labels and a disclosure system to show AI use in worlds."
-              },
-              {
-                "t": "p",
-                "x": "According to the statement posted on X, VRChat described itself as a place for self-expression and said it wants artists to be able to make a living on VRChat. If technology undermines people's opportunities to create and be paid for it, the operators will step in to protect them."
-              },
-              {
-                "t": "p",
-                "x": "The Avatar Marketplace had already introduced minimum quality standards last month. But that alone was not enough to protect human artists from low-effort AI-generated avatar listings. Going forward, VRChat will also look at ways to identify AI-generated avatars at the review stage and keep making improvements."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(Image from the Steam store page)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat says it had long heard calls for clearer handling of AI, and positions the two measures as a first step."
-              },
-              {
-                "t": "p",
-                "x": "In a policy published on its official forum on October 29, VRChat had indicated it would not add an \"AI-generated\" label or AI filters. In a survey conducted at the time, 95% of 21,595 responses asked for labels showing AI use. Opinions were divided, however, on what should be labeled."
-              },
-              {
-                "t": "p",
-                "x": "The world AI-use label lets people see when and how AI was used to create a world. It has been in preparation for several weeks, and the update is set to roll out the same day."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(Image from the Steam store page)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat says this is the conclusion it has reached for now, but its position will change as the world changes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
-          "body": "VRChat은 인간 작가를 지키려 마켓에서 생성형 AI 아바타 판매를 멈췄다.",
-          "mini_headline": "VRChat, AI 아바타 판매 중단",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "VR 플랫폼 VRChat이 12월 12일 공식 X에서 아바타 판매처인 '아바타 마켓플레이스'에서 생성형 AI 아바타를 더는 취급하지 않겠다고 발표했다. 월드에 AI 사용 여부를 표시하는 라벨과 공개 체계도 추가한다."
-              },
-              {
-                "t": "p",
-                "x": "X 성명에서 VRChat은 이곳이 자기표현의 장이며 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다고 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면 운영진이 나서서 사람들을 지키겠다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "아바타 마켓플레이스는 지난달에도 최소 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품에서 인간 아티스트를 지켜 내지 못했다고 한다. 앞으로 심사 단계에서 AI 생성 아바타를 걸러 내는 방법도 검토하며 계속 개선할 계획이다."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(이미지는 Steam 스토어 페이지에서)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat은 AI를 어떻게 다룰지 분명히 해 달라는 요청이 전부터 있었다며 이번 두 조치를 그 첫걸음이라고 했다."
-              },
-              {
-                "t": "p",
-                "x": "10월 29일 공식 포럼에 올린 방침만 해도 'AI 생성' 라벨이나 AI 필터는 넣지 않겠다는 입장이었다. 그때 진행한 설문에서는 응답 21,595건 중 95%가 AI 사용 라벨을 원했다. 다만 무엇에 라벨을 붙일지는 의견이 갈렸다고 한다."
-              },
-              {
-                "t": "p",
-                "x": "월드 AI 사용 라벨을 보면 월드 제작에 AI가 언제, 어떻게 쓰였는지 알 수 있다. 몇 주 전부터 준비해 온 기능으로 당일 중 업데이트를 배포한다."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(이미지는 Steam 스토어 페이지에서)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat은 지금은 이렇게 결론을 냈지만 세상이 바뀌면 입장도 달라질 것이라고 덧붙였다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "VRChat停售\n生成式AI虚拟形象",
-          "body": "为保护人类创作者，VRChat已在市场中停止经营生成式AI虚拟形象。",
-          "mini_headline": "VRChat停售AI虚拟形象",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "12月12日，VR平台VRChat通过官方X宣布，将在销售虚拟形象的“虚拟形象市场”停止经营生成式AI虚拟形象。同时表示，将为世界添加标示AI使用情况的标签和披露机制。"
-              },
-              {
-                "t": "p",
-                "x": "根据其在X上发布的声明，VRChat是一个自我表达的空间，希望艺术家能够在VRChat上谋生。如果技术损害了人们创作并获得相应报酬的机会，运营方将出面干预，保护这些人。"
-              },
-              {
-                "t": "p",
-                "x": "虚拟形象市场上个月已设立最低质量标准，但仅靠这一点，仍无法让人类艺术家免受粗制滥造的AI生成虚拟形象上架的冲击。今后，VRChat还将研究在审核阶段识别AI生成虚拟形象的方法，并持续改进。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "（图片来自Steam商店页面）"
-              },
-              {
-                "t": "p",
-                "x": "VRChat表示，此前一直有声音希望其更明确地处理AI问题，并将这两项措施定位为第一步。"
-              },
-              {
-                "t": "p",
-                "x": "在10月29日于官方论坛公布的方针中，VRChat曾表示不会添加“AI生成”标签或AI筛选功能。当时进行的问卷调查中，2万1595份回答里有95%希望为AI使用添加标签。不过，对于哪些内容应当贴标签，意见存在分歧。"
-              },
-              {
-                "t": "p",
-                "x": "世界的AI使用标签可让用户确认AI在何时、以何种方式参与了世界的制作。该功能已筹备数周，更新将于当天推送。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "（图片来自Steam商店页面）"
-              },
-              {
-                "t": "p",
-                "x": "VRChat表示，这是目前得出的结论，但其立场也会随着世界的变化而改变。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "VRChat deja de vender\navatares de AI generativa",
-          "body": "VRChat dejó de aceptar avatares de AI generativa en su mercado para proteger a los creadores humanos.",
-          "mini_headline": "VRChat deja de vender avatares con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El 12 de diciembre, la plataforma de VR VRChat anunció en su cuenta oficial de X que dejará de admitir avatares creados con AI generativa en su «mercado de avatares», donde se venden avatares. También informó que añadirá a los mundos etiquetas que indiquen el uso de AI y un sistema de divulgación."
-              },
-              {
-                "t": "p",
-                "x": "Según el comunicado publicado en X, VRChat se define como un espacio de autoexpresión y quiere que los artistas puedan ganarse la vida en VRChat. Si la tecnología merma las oportunidades de las personas de crear y recibir una compensación por ello, el equipo intervendrá para protegerlas."
-              },
-              {
-                "t": "p",
-                "x": "El mercado de avatares ya había fijado el mes pasado unos estándares mínimos de calidad. Sin embargo, eso no bastó para proteger a los artistas humanos de las publicaciones de avatares generados con AI hechos sin esfuerzo. En adelante, también estudiará cómo identificar los avatares generados con AI en la fase de revisión y seguirá introduciendo mejoras."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(Imagen de la página de la tienda de Steam)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat afirma que desde hace tiempo se le pedía más claridad en el tratamiento de la AI, y presenta ambas medidas como un primer paso."
-              },
-              {
-                "t": "p",
-                "x": "En la política publicada el 29 de octubre en su foro oficial, había indicado que no añadiría una etiqueta de «generado por AI» ni filtros de AI. En la encuesta realizada entonces, el 95% de las 21,595 respuestas pedía etiquetas de uso de AI. Sin embargo, las opiniones estaban divididas sobre qué debía etiquetarse."
-              },
-              {
-                "t": "p",
-                "x": "La etiqueta de uso de AI en los mundos permite comprobar cuándo y cómo se usó la AI para crear un mundo. Llevaba semanas en preparación, y la actualización se publicaría ese mismo día."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(Imagen de la página de la tienda de Steam)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat señala que, aunque por ahora ha llegado a esta conclusión, su postura irá cambiando a medida que cambie el mundo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "VRChat halts sales of\ngenerative AI avatars",
-          "body": "VRChat has stopped handling generative AI avatars on its marketplace to protect human creators.",
-          "mini_headline": "VRChat halts AI avatar sales",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "On December 12, the VR platform VRChat announced on its official X account that it will stop handling generative AI avatars on its Avatar Marketplace, where avatars are sold. It also said it will add labels and a disclosure system to show AI use in worlds."
-              },
-              {
-                "t": "p",
-                "x": "According to the statement posted on X, VRChat described itself as a place for self-expression and said it wants artists to be able to make a living on VRChat. If technology undermines people's opportunities to create and be paid for it, the operators will step in to protect them."
-              },
-              {
-                "t": "p",
-                "x": "The Avatar Marketplace had already introduced minimum quality standards last month. But that alone was not enough to protect human artists from low-effort AI-generated avatar listings. Going forward, VRChat will also look at ways to identify AI-generated avatars at the review stage and keep making improvements."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(Image from the Steam store page)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat says it had long heard calls for clearer handling of AI, and positions the two measures as a first step."
-              },
-              {
-                "t": "p",
-                "x": "In a policy published on its official forum on October 29, VRChat had indicated it would not add an \"AI-generated\" label or AI filters. In a survey conducted at the time, 95% of 21,595 responses asked for labels showing AI use. Opinions were divided, however, on what should be labeled."
-              },
-              {
-                "t": "p",
-                "x": "The world AI-use label lets people see when and how AI was used to create a world. It has been in preparation for several weeks, and the update is set to roll out the same day."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(Image from the Steam store page)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat says this is the conclusion it has reached for now, but its position will change as the world changes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "생성형 AI 아바타 판매\nVRChat이 중단",
-          "body": "VRChat은 인간 작가를 지키려고 마켓에서 생성형 AI 아바타 취급을 중단했다.",
-          "mini_headline": "VRChat, AI 아바타 판매 중단",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "12월 12일, VR 플랫폼 VRChat은 공식 X를 통해 아바타를 판매하는 '아바타 마켓플레이스'에서 생성형 AI 아바타 취급을 중단한다고 발표했다. 아울러 월드에 AI 사용 여부를 보여 주는 라벨과 공개 체계를 추가한다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "X에 올린 성명에서 VRChat은 자기표현의 장이며, 아티스트가 VRChat으로 생계를 꾸릴 수 있기를 바란다는 생각을 밝혔다. 기술이 사람들의 창작 기회와 그 대가를 얻을 기회를 해친다면, 사람들을 지키기 위해 운영진이 개입하겠다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "아바타 마켓플레이스는 지난달에도 최소한의 품질 기준을 마련했다. 하지만 그것만으로는 손쉽게 만든 AI 생성 아바타 출품으로부터 인간 아티스트를 지키지 못했다고 한다. 앞으로는 심사 단계에서 AI 생성 아바타를 가려내는 방법도 검토하며 개선을 이어 갈 계획이다."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(이미지는 Steam 스토어 페이지에서)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat은 AI 취급을 더 분명히 해 달라는 요청이 전부터 있었다며, 두 가지 조치를 첫걸음으로 규정했다."
-              },
-              {
-                "t": "p",
-                "x": "10월 29일 공식 포럼에 공개한 방침에서는 'AI 생성' 라벨이나 AI 필터를 추가하지 않겠다는 입장이었다. 당시 실시한 설문에서는 응답 21,595건 가운데 95%가 AI 사용 라벨을 원했다. 다만 무엇을 라벨 대상으로 삼을지는 의견이 갈렸다고 한다."
-              },
-              {
-                "t": "p",
-                "x": "월드 AI 사용 라벨은 월드 제작에 AI가 언제, 어떻게 쓰였는지 확인할 수 있게 해 준다. 몇 주 전부터 준비해 왔으며, 같은 날 안에 업데이트를 배포할 예정이다."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(이미지는 Steam 스토어 페이지에서)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat은 현재로서는 이런 결론에 이르렀지만, 세상의 변화에 맞춰 입장도 달라질 것이라고 밝혔다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "VRChat停售\n生成式AI虚拟形象",
-          "body": "为保护人类创作者，VRChat已在市场中停止经营生成式AI虚拟形象。",
-          "mini_headline": "VRChat停售AI虚拟形象",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "12月12日，VR平台VRChat通过官方X宣布，将在销售虚拟形象的“虚拟形象市场”停止经营生成式AI虚拟形象。同时表示，将为世界添加标示AI使用情况的标签和披露机制。"
-              },
-              {
-                "t": "p",
-                "x": "根据其在X上发布的声明，VRChat是一个自我表达的空间，希望艺术家能够在VRChat上谋生。如果技术损害了人们创作并获得相应报酬的机会，运营方将出面干预，保护这些人。"
-              },
-              {
-                "t": "p",
-                "x": "虚拟形象市场上个月已设立最低质量标准，但仅靠这一点，仍无法让人类艺术家免受粗制滥造的AI生成虚拟形象上架的冲击。今后，VRChat还将研究在审核阶段识别AI生成虚拟形象的方法，并持续改进。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "（图片来自Steam商店页面）"
-              },
-              {
-                "t": "p",
-                "x": "VRChat表示，此前一直有声音希望其更明确地处理AI问题，并将这两项措施定位为第一步。"
-              },
-              {
-                "t": "p",
-                "x": "在10月29日于官方论坛公布的方针中，VRChat曾表示不会添加“AI生成”标签或AI筛选功能。当时进行的问卷调查中，2万1595份回答里有95%希望为AI使用添加标签。不过，对于哪些内容应当贴标签，意见存在分歧。"
-              },
-              {
-                "t": "p",
-                "x": "世界的AI使用标签可让用户确认AI在何时、以何种方式参与了世界的制作。该功能已筹备数周，更新将于当天推送。"
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "（图片来自Steam商店页面）"
-              },
-              {
-                "t": "p",
-                "x": "VRChat表示，这是目前得出的结论，但其立场也会随着世界的变化而改变。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "VRChat deja de vender\navatares de AI generativa",
-          "body": "VRChat dejó de aceptar avatares de AI generativa en su mercado para proteger a los creadores humanos.",
-          "mini_headline": "VRChat deja de vender avatares con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_1-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El 12 de diciembre, la plataforma de VR VRChat anunció en su cuenta oficial de X que dejará de admitir avatares creados con AI generativa en su «mercado de avatares», donde se venden avatares. También informó que añadirá a los mundos etiquetas que indiquen el uso de AI y un sistema de divulgación."
-              },
-              {
-                "t": "p",
-                "x": "Según el comunicado publicado en X, VRChat se define como un espacio de autoexpresión y quiere que los artistas puedan ganarse la vida en VRChat. Si la tecnología merma las oportunidades de las personas de crear y recibir una compensación por ello, el equipo intervendrá para protegerlas."
-              },
-              {
-                "t": "p",
-                "x": "El mercado de avatares ya había fijado el mes pasado unos estándares mínimos de calidad. Sin embargo, eso no bastó para proteger a los artistas humanos de las publicaciones de avatares generados con AI hechos sin esfuerzo. En adelante, también estudiará cómo identificar los avatares generados con AI en la fase de revisión y seguirá introduciendo mejoras."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_1577335ddadd96c338c16a747758290b4214eb85.1920x1080.jpg",
-                "cap": "(Imagen de la página de la tienda de Steam)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat afirma que desde hace tiempo se le pedía más claridad en el tratamiento de la AI, y presenta ambas medidas como un primer paso."
-              },
-              {
-                "t": "p",
-                "x": "En la política publicada el 29 de octubre en su foro oficial, había indicado que no añadiría una etiqueta de «generado por AI» ni filtros de AI. En la encuesta realizada entonces, el 95% de las 21,595 respuestas pedía etiquetas de uso de AI. Sin embargo, las opiniones estaban divididas sobre qué debía etiquetarse."
-              },
-              {
-                "t": "p",
-                "x": "La etiqueta de uso de AI en los mundos permite comprobar cuándo y cómo se usó la AI para crear un mundo. Llevaba semanas en preparación, y la actualización se publicaría ese mismo día."
-              },
-              {
-                "t": "img",
-                "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_d4351d713e0dc6210d5c275060f611c6adb13df2.1920x1080.jpg",
-                "cap": "(Imagen de la página de la tienda de Steam)"
-              },
-              {
-                "t": "p",
-                "x": "VRChat señala que, aunque por ahora ha llegado a esta conclusión, su postura irá cambiando a medida que cambie el mundo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "ea-starwars-sfa-ai-clause",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
-      "body": "SFA와 Les Voix가 EA Star Wars AI 조항을 거부하자고 촉구했다.",
-      "mini_headline": "프랑스 성우 vs EA AI 조항",
-      "tool": "Games",
-      "source": "Voice Over Herald",
-      "url": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
+      "source": "AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -1275,435 +703,385 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+            "cap": "『Pokémon Champions』"
           },
           {
             "t": "p",
-            "x": "프랑스 공연예술인 노조가 성우들에게 Electronic Arts가 AI 조항을 바꾸지 않으면 차기 Star Wars 게임 작업을 맡지 말라고 촉구했다. SFA는 성우 협회 Les Voix와 12월 6일자 공동 성명을 내고 이렇게 요구했다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
+            "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀이 12월 5일 『포켓몬』 대전 AI 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 올렸다."
           },
           {
             "t": "p",
-            "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만 \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용만 설명했고 원문은 싣지 않았다."
+            "x": "이 AI는 공개된 사용률 데이터로 숨은 정보를 추측해 후보 6가지를 세우고, 6턴 앞까지 수를 읽어 행동을 고른다. 단계마다 사람이 짠 규칙이나 사람의 대전 기록으로 학습한 모델이 쓰인다."
           },
           {
             "t": "img",
-            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-            "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
           },
           {
             "t": "p",
-            "x": "EA로서는 처음 겪는 일도 아니다. 2025년 2월 Apex Legends 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혀 Forza Horizon 6를 5월에 프랑스어 음성 없이 출시했다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-            "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+            "x": "검증은 Pokémon Showdown의 4세대 OU 규칙에서 AI끼리 8000판 넘게 붙여 진행했다. 테스트 성적이 더 좋은 모델로 바꿔도 AI는 거의 강해지지 않았다. 여러 모델을 한꺼번에 새 묶음으로 갈아 끼우자 승률은 57.6%에서 29.6%로 28포인트 떨어졌고, 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
           },
           {
             "t": "p",
-            "x": "노조의 요구는 세 단어다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않는다. 다만 목소리로 새로운 것을 생성하지만 않으면 AI 도구로 오디오를 정리하는 일은 허용한다."
+            "x": "반대로 어떤 행동 후보부터 시도할지 정하는 단계에 모델을 넣자 승률이 사람이 짠 규칙보다 9.8포인트 높아졌다. 논문은 모델 성적보다 어느 단계에 쓰느냐가 강함을 가장 크게 갈랐다고 설명한다."
           },
           {
-            "t": "video",
-            "yt": "fiLD8q9_ioQ"
+            "t": "p",
+            "x": "실험은 팀 1개로 같은 계열 AI를 상대한 결과에 그친다. 논문도 이 수치를 랭크전에 그대로 대입하지 말라고 당부한다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "French voice actors urged\nto refuse EA's AI clause",
-          "body": "France's SFA and Les Voix told voice actors to refuse EA's Star Wars AI clause, saying it leaves AI training wide open.",
-          "mini_headline": "French actors vs\nEA's AI clause",
+        "ja": {
+          "headline": "ポケモン対戦AIの予測精度\n向上で勝率が逆に低下",
+          "body": "予測テストで高得点のモデルを対戦AIに組み込むと勝率は上がらず、大きく弱くなる例もあった。",
+          "mini_headline": "ポケモンAI、予測向上で弱化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "『Pokémon Champions』"
               },
               {
                 "t": "p",
-                "x": "France's performers' union is telling voice actors to turn down work on Electronic Arts' next Star Wars game unless the publisher changes its AI clause. The call comes from the SFA together with the voice actors' association Les Voix, in a joint statement dated December 6. \"We say it clearly: this clause doesn't provide sufficient protection,\" the groups wrote. \"Together we are strong. Let's refuse the Electronic Arts clause.\""
+                "x": "英マンチェスター大学のS M Abdulla Al Mamun氏らの研究チームは12月5日、『ポケモン』の対戦AIについての論文「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」をarXivで公開した。"
               },
               {
                 "t": "p",
-                "x": "By the union's account, the clause requires consent before a voice is used to make a digital replica, but \"completely ignores the non-specific training of generative AI, which is the basis for creating unrecognizable synthetic voices\". The statement describes the clause but doesn't print it."
+                "x": "AIは公開されている使用率のデータから非公開情報を推測し、6通りの候補を想定したうえで6ターン先までの展開を読んで手を選ぶ。各工程では人が書いたルールか、人間の対戦記録で学習させたモデルを使う。"
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "Apex Legends, where 32 French voice actors refused EA's terms in 2025. Image: Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA has been here before: in February 2025, the 32 French voices of Apex Legends refused a new agreement over AI training. Microsoft hit the same wall, and Forza Horizon 6 shipped in May without French voices."
+                "x": "Pokémon Showdownで第4世代OUのルールを使い、8000戦を超えるAI同士の対戦で検証した。テストの成績が良いモデルに替えてもAIはほとんど強くならず、複数のモデルをまとめて新しい一式に替えると、勝率は57.6%から29.6%へ28ポイント低下した。試せる回数をほぼそろえても23.5ポイント低かった。"
+              },
+              {
+                "t": "p",
+                "x": "一方、どの行動候補から優先して試すか判断する工程にモデルを用いると、人が書いたルールと比べて勝率は9.8ポイント上がった。論文は、強さをもっともはっきり左右したのは、モデルの成績よりもどの工程で使うかだったとしている。"
+              },
+              {
+                "t": "p",
+                "x": "実験は1つのチームで同じ系統のAIを相手にしたものに限られ、論文はこの数字をランク戦にそのまま当てはめないよう注意している。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Pokémon battle AI wins less\nas prediction accuracy rises",
+          "body": "Models that scored high on prediction tests did not lift a battle AI's win rate, and some made it far weaker.",
+          "mini_headline": "Pokémon AI weakens as prediction improves",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "Pokémon Champions"
+              },
+              {
+                "t": "p",
+                "x": "A research team led by S M Abdulla Al Mamun of the University of Manchester in the UK published a paper on Pokémon battle AI, \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", on arXiv on December 5."
+              },
+              {
+                "t": "p",
+                "x": "The AI infers hidden information from public usage-rate data, assumes 6 candidate possibilities, then reads ahead up to 6 turns before choosing a move. Each step uses either rules written by people or models trained on records of human battles."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "Forza Horizon 6, which went out without French voices. Image: Xbox Game Studios"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "The union's demand comes down to three words: \"Consent, pay, transparency.\" Its model clause, dated March 2025, says no to AI training and machine learning of any kind, while allowing AI tools to clean up audio as long as nothing new is generated from the voice."
+                "x": "The team tested it on Pokémon Showdown under Gen 4 OU rules, across more than 8000 AI-versus-AI battles. Swapping in models with better test scores made the AI barely stronger, and replacing several models at once with a new set cut the win rate from 57.6% to 29.6%, a drop of 28 points. Even with the number of tries roughly matched, it was 23.5 points lower."
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "By contrast, using a model for the step that decides which move candidates to try first raised the win rate by 9.8 points over human-written rules. The paper says what most clearly determined strength was not the models' scores but which step they were used in."
+              },
+              {
+                "t": "p",
+                "x": "The experiments were limited to 1 team facing AIs of the same lineage, and the paper cautions against applying these figures directly to ranked play."
               }
             ]
           }
         },
         "ko": {
-          "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
-          "body": "SFA와 Les Voix가 EA Star Wars AI 조항을 거부하자고 촉구했다.",
-          "mini_headline": "프랑스 성우 vs EA AI 조항",
+          "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
+          "body": "예측 점수 높은 모델을 대전 AI에 넣어도 승률은 안 올랐고 크게 약해지기도 했다.",
+          "mini_headline": "포켓몬 AI, 예측 높이자 약화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "『Pokémon Champions』"
               },
               {
                 "t": "p",
-                "x": "프랑스 공연예술인 노조가 성우들에게 Electronic Arts가 AI 조항을 바꾸지 않으면 차기 Star Wars 게임 작업을 맡지 말라고 촉구했다. SFA는 성우 협회 Les Voix와 12월 6일자 공동 성명을 내고 이렇게 요구했다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
+                "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀이 12월 5일 『포켓몬』 대전 AI 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 올렸다."
               },
               {
                 "t": "p",
-                "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만 \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용만 설명했고 원문은 싣지 않았다."
+                "x": "이 AI는 공개된 사용률 데이터로 숨은 정보를 추측해 후보 6가지를 세우고, 6턴 앞까지 수를 읽어 행동을 고른다. 단계마다 사람이 짠 규칙이나 사람의 대전 기록으로 학습한 모델이 쓰인다."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA로서는 처음 겪는 일도 아니다. 2025년 2월 Apex Legends 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혀 Forza Horizon 6를 5월에 프랑스어 음성 없이 출시했다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+                "x": "검증은 Pokémon Showdown의 4세대 OU 규칙에서 AI끼리 8000판 넘게 붙여 진행했다. 테스트 성적이 더 좋은 모델로 바꿔도 AI는 거의 강해지지 않았다. 여러 모델을 한꺼번에 새 묶음으로 갈아 끼우자 승률은 57.6%에서 29.6%로 28포인트 떨어졌고, 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
               },
               {
                 "t": "p",
-                "x": "노조의 요구는 세 단어다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않는다. 다만 목소리로 새로운 것을 생성하지만 않으면 AI 도구로 오디오를 정리하는 일은 허용한다."
-              },
-              {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "仏声優団体、EAの\nAI条項拒否を呼びかけ",
-          "body": "SFAとLes Voixは、EAのStar WarsのAI条項を拒むよう声優に求めた。",
-          "mini_headline": "仏声優、EAのAI条項に反発",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "x": "반대로 어떤 행동 후보부터 시도할지 정하는 단계에 모델을 넣자 승률이 사람이 짠 규칙보다 9.8포인트 높아졌다. 논문은 모델 성적보다 어느 단계에 쓰느냐가 강함을 가장 크게 갈랐다고 설명한다."
               },
               {
                 "t": "p",
-                "x": "フランスの実演家労組が声優に対し、Electronic ArtsがAI条項を変更しない限り、同社の次期Star Warsゲームの仕事を断るよう呼びかけている。この呼びかけはSFAが声優団体Les Voixと共同で、12月6日付の共同声明で行ったものだ。両団体は「はっきり言う。この条項は十分な保護を提供していない」と記した。「団結すれば私たちは強い。Electronic Artsの条項を拒否しよう」"
-              },
-              {
-                "t": "p",
-                "x": "労組の説明によれば、この条項は声をデジタルレプリカの作成に使う前に同意を求めるが、「識別できない合成音声を生み出す基盤である、生成AIの非特定的な学習を完全に無視している」。声明は条項の内容を説明しているものの、条文そのものは掲載していない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "2025年にフランス語版の声優32人がEAの条件を拒否したApex Legends。画像：Electronic Arts"
-              },
-              {
-                "t": "p",
-                "x": "EAにとっては初めてのことではない。2025年2月には、Apex Legendsのフランス語版声優32人がAI学習をめぐって新たな契約を拒否した。Microsoftも同じ壁に突き当たり、Forza Horizon 6は5月にフランス語音声なしで発売された。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "フランス語音声なしで発売されたForza Horizon 6。画像：Xbox Game Studios"
-              },
-              {
-                "t": "p",
-                "x": "労組の要求は三つの言葉に集約される。「同意、報酬、透明性」。2025年3月付のモデル条項は、いかなる種類のAI学習や機械学習も認めない一方、声から新たなものを生成しない限り、AIツールによる音声のクリーンアップは認めている。"
-              },
-              {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "x": "실험은 팀 1개로 같은 계열 AI를 상대한 결과에 그친다. 논문도 이 수치를 랭크전에 그대로 대입하지 말라고 당부한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "法国工会呼吁配音演员\n拒绝EA的AI条款",
-          "body": "法国SFA与Les Voix呼吁配音演员拒绝EA《Star Wars》AI条款。",
-          "mini_headline": "法国配音演员对抗EA的AI条款",
+          "headline": "宝可梦对战AI预测更准\n胜率反而下降",
+          "body": "把预测测试高分模型装进对战AI后胜率并未提升，有的甚至大幅变弱。",
+          "mini_headline": "宝可梦AI预测更准反变弱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "《Pokémon Champions》"
               },
               {
                 "t": "p",
-                "x": "法国表演者工会正呼吁配音演员：除非Electronic Arts修改其AI条款，否则拒绝参与该公司下一款Star Wars游戏的工作。这一呼吁由SFA与配音演员协会Les Voix在12月6日的联合声明中发出。两个组织写道：“我们明确表态：这一条款无法提供足够的保护。”“团结起来我们就有力量。让我们拒绝Electronic Arts的条款。”"
+                "x": "英国曼彻斯特大学S M Abdulla Al Mamun等人组成的研究团队于12月5日在arXiv上发表了关于《宝可梦》对战AI的论文《When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents》。"
               },
               {
                 "t": "p",
-                "x": "据工会介绍，该条款要求在使用声音制作数字复制品前征得同意，但“完全忽视了生成式AI的非特定训练，而这正是制造无法辨认的合成声音的基础”。声明描述了条款内容，但没有公布条款原文。"
+                "x": "AI根据公开的使用率数据推测非公开信息，设想6种候选情况，再推演至6回合之后的局面来选择招式。各环节使用人工编写的规则，或用人类对战记录训练的模型。"
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "Apex Legends，2025年有32名法语配音演员拒绝了EA的条款。图片：Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA此前就遇到过这种情况：2025年2月，Apex Legends的32名法语配音演员因AI训练问题拒绝了新协议。Microsoft也碰了同样的壁，Forza Horizon 6于5月发售时没有法语配音。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "Forza Horizon 6，发售时没有法语配音。图片：Xbox Game Studios"
+                "x": "研究在Pokémon Showdown上采用第4世代OU规则，通过超过8000场AI之间的对战进行验证。换用测试成绩更好的模型后，AI几乎没有变强；把多个模型一并换成新的一套后，胜率从57.6%降至29.6%，下降28个百分点。即使把可尝试次数大致对齐，仍低23.5个百分点。"
               },
               {
                 "t": "p",
-                "x": "工会的诉求可以归结为三个词：“同意、报酬、透明。”其2025年3月的示范条款拒绝任何形式的AI训练和机器学习，同时允许使用AI工具清理音频，前提是不从声音中生成任何新内容。"
+                "x": "另一方面，在判断优先尝试哪个行动候选的环节使用模型时，胜率比人工编写的规则高出9.8个百分点。论文指出，最明显左右强弱的不是模型的成绩，而是模型用在哪个环节。"
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "实验仅限于用1支队伍对阵同一系列的AI，论文提醒不要把这些数字直接套用到排位赛上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Piden a dobladores franceses\nrechazar la cláusula AI de EA",
-          "body": "La SFA francesa y Les Voix pidieron a los actores de doblaje rechazar la cláusula de AI de EA para Star Wars.",
-          "mini_headline": "Actores franceses frente a la cláusula de AI de EA",
+          "headline": "AI de combates de Pokémon:\npredice mejor y gana menos",
+          "body": "Modelos con alta nota en pruebas de predicción no mejoraron a una AI de combate, y algunos la debilitaron mucho.",
+          "mini_headline": "AI de Pokémon: mejor predicción, más débil",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "Pokémon Champions"
               },
               {
                 "t": "p",
-                "x": "El sindicato de intérpretes de Francia pide a los actores de doblaje que rechacen trabajar en el próximo juego de Star Wars de Electronic Arts a menos que la editora cambie su cláusula sobre AI. El llamamiento procede de la SFA junto con la asociación de actores de doblaje Les Voix, en un comunicado conjunto fechado el 6 de diciembre. \"Lo decimos claramente: esta cláusula no ofrece protección suficiente\", escribieron las organizaciones. \"Juntos somos fuertes. Rechacemos la cláusula de Electronic Arts.\""
+                "x": "Un equipo de investigación encabezado por S M Abdulla Al Mamun, de la Universidad de Manchester (Reino Unido), publicó el 5 de diciembre en arXiv el artículo \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", sobre la AI de combate de Pokémon."
               },
               {
                 "t": "p",
-                "x": "Según el sindicato, la cláusula exige consentimiento antes de usar una voz para crear una réplica digital, pero \"ignora por completo el entrenamiento no específico de la AI generativa, que es la base para crear voces sintéticas irreconocibles\". El comunicado describe la cláusula, pero no la reproduce."
+                "x": "La AI deduce información oculta a partir de datos públicos de tasa de uso, plantea 6 candidatos posibles y analiza el desarrollo hasta 6 turnos por delante antes de elegir una jugada. En cada etapa se usan reglas escritas por personas o modelos entrenados con registros de combates humanos."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "Apex Legends, donde 32 actores de doblaje franceses rechazaron las condiciones de EA en 2025. Imagen: Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA ya ha pasado por esto: en febrero de 2025, las 32 voces francesas de Apex Legends rechazaron un nuevo acuerdo por el entrenamiento de AI. Microsoft chocó con el mismo muro, y Forza Horizon 6 salió en mayo sin voces en francés."
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "Forza Horizon 6, que salió sin voces en francés. Imagen: Xbox Game Studios"
+                "x": "Se verificó en Pokémon Showdown con las reglas OU de la 4.ª generación, en más de 8000 combates entre AI. Cambiar a modelos con mejores resultados en las pruebas apenas hizo más fuerte a la AI, y sustituir varios modelos a la vez por un conjunto nuevo redujo la tasa de victorias del 57.6% al 29.6%, una caída de 28 puntos. Incluso igualando aproximadamente el número de intentos, quedó 23.5 puntos por debajo."
               },
               {
                 "t": "p",
-                "x": "La exigencia del sindicato se resume en tres palabras: \"Consentimiento, pago, transparencia\". Su cláusula modelo, fechada en marzo de 2025, rechaza cualquier tipo de entrenamiento de AI y aprendizaje automático, aunque permite usar herramientas de AI para limpiar el audio siempre que no se genere nada nuevo a partir de la voz."
+                "x": "En cambio, usar un modelo en la etapa que decide qué candidatos de acción probar primero elevó la tasa de victorias 9.8 puntos frente a las reglas escritas por personas. El artículo concluye que lo que más claramente determinó la fuerza no fue el rendimiento de los modelos, sino la etapa en la que se usaban."
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "Los experimentos se limitaron a 1 equipo enfrentado a AI del mismo linaje, y el artículo advierte que estas cifras no deben aplicarse directamente a las partidas clasificatorias."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "프랑스 성우들에\nEA AI 조항 거부 촉구",
-          "body": "SFA와 Les Voix는 EA Star Wars AI 조항 거부를 촉구했다.",
-          "mini_headline": "프랑스 성우 vs EA AI 조항",
+        "en": {
+          "headline": "Pokémon battle AI wins less\nas prediction accuracy rises",
+          "body": "Models that scored high on prediction tests did not lift a battle AI's win rate, and some made it far weaker.",
+          "mini_headline": "Pokémon AI weakens as prediction improves",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "Pokémon Champions"
               },
               {
                 "t": "p",
-                "x": "프랑스 공연예술인 노조가 Electronic Arts가 AI 조항을 바꾸지 않는 한 차기 Star Wars 게임 작업을 거절하라고 성우들에게 촉구하고 있다. 이 요구는 SFA가 성우 협회 Les Voix와 함께 12월 6일자 공동 성명으로 냈다. 두 단체는 \"분명히 말한다. 이 조항은 충분한 보호를 제공하지 않는다\"고 적었다. \"함께하면 우리는 강하다. Electronic Arts의 조항을 거부하자.\""
+                "x": "A research team led by S M Abdulla Al Mamun of the University of Manchester in the UK published a paper on Pokémon battle AI, \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", on arXiv on December 5."
               },
               {
                 "t": "p",
-                "x": "노조에 따르면 이 조항은 목소리를 디지털 복제본 제작에 쓰기 전에 동의를 받도록 하지만, \"알아볼 수 없는 합성 음성을 만드는 기반인 생성형 AI의 비특정 학습은 완전히 무시한다\". 성명은 조항 내용을 설명할 뿐 원문을 싣지는 않았다."
+                "x": "The AI infers hidden information from public usage-rate data, assumes 6 candidate possibilities, then reads ahead up to 6 turns before choosing a move. Each step uses either rules written by people or models trained on records of human battles."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "2025년 프랑스 성우 32명이 EA의 조건을 거부한 Apex Legends. 이미지: Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA가 이런 일을 겪은 것은 처음이 아니다. 2025년 2월, Apex Legends의 프랑스어 성우 32명이 AI 학습 문제로 새 계약을 거부했다. Microsoft도 같은 벽에 부딪혔고, Forza Horizon 6는 프랑스어 음성 없이 5월에 출시됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "프랑스어 음성 없이 출시된 Forza Horizon 6. 이미지: Xbox Game Studios"
+                "x": "The team tested it on Pokémon Showdown under Gen 4 OU rules, across more than 8000 AI-versus-AI battles. Swapping in models with better test scores made the AI barely stronger, and replacing several models at once with a new set cut the win rate from 57.6% to 29.6%, a drop of 28 points. Even with the number of tries roughly matched, it was 23.5 points lower."
               },
               {
                 "t": "p",
-                "x": "노조의 요구는 세 단어로 요약된다. \"동의, 보수, 투명성.\" 2025년 3월자 모범 조항은 어떤 형태의 AI 학습과 머신러닝도 허용하지 않되, 목소리로 새로운 것을 생성하지 않는 한 AI 도구로 오디오를 정리하는 것은 허용한다."
+                "x": "By contrast, using a model for the step that decides which move candidates to try first raised the win rate by 9.8 points over human-written rules. The paper says what most clearly determined strength was not the models' scores but which step they were used in."
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "The experiments were limited to 1 team facing AIs of the same lineage, and the paper cautions against applying these figures directly to ranked play."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "仏声優団体、EAの\nAI条項拒否を呼びかけ",
-          "body": "SFAとLes Voixは、EAのStar WarsのAI条項を拒むよう声優に求めた。",
-          "mini_headline": "仏声優、EAのAI条項に反発",
+        "ko": {
+          "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
+          "body": "예측 고득점 모델을 대전 AI에 넣자 승률은 안 오르고 크게 약해지기도 했다.",
+          "mini_headline": "포켓몬 AI, 예측 높이자 약화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "『Pokémon Champions』"
               },
               {
                 "t": "p",
-                "x": "フランスの実演家労組が声優に対し、Electronic ArtsがAI条項を変更しない限り、同社の次期Star Warsゲームの仕事を断るよう呼びかけている。この呼びかけはSFAが声優団体Les Voixと共同で、12月6日付の共同声明で行ったものだ。両団体は「はっきり言う。この条項は十分な保護を提供していない」と記した。「団結すれば私たちは強い。Electronic Artsの条項を拒否しよう」"
+                "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀은 12월 5일 『포켓몬』 대전 AI에 관한 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 공개했다."
               },
               {
                 "t": "p",
-                "x": "労組の説明によれば、この条項は声をデジタルレプリカの作成に使う前に同意を求めるが、「識別できない合成音声を生み出す基盤である、生成AIの非特定的な学習を完全に無視している」。声明は条項の内容を説明しているものの、条文そのものは掲載していない。"
+                "x": "AI는 공개된 사용률 데이터로 비공개 정보를 추측하고, 6가지 후보를 상정한 뒤 6턴 앞까지 전개를 읽어 수를 고른다. 각 단계에는 사람이 작성한 규칙이나 사람의 대전 기록으로 학습시킨 모델을 쓴다."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "2025年にフランス語版の声優32人がEAの条件を拒否したApex Legends。画像：Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EAにとっては初めてのことではない。2025年2月には、Apex Legendsのフランス語版声優32人がAI学習をめぐって新たな契約を拒否した。Microsoftも同じ壁に突き当たり、Forza Horizon 6は5月にフランス語音声なしで発売された。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "フランス語音声なしで発売されたForza Horizon 6。画像：Xbox Game Studios"
+                "x": "Pokémon Showdown에서 4세대 OU 규칙으로 AI끼리 8000판이 넘는 대전을 벌여 검증했다. 테스트 성적이 좋은 모델로 바꿔도 AI는 거의 강해지지 않았고, 여러 모델을 한꺼번에 새 묶음으로 교체하자 승률이 57.6%에서 29.6%로 28포인트 떨어졌다. 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
               },
               {
                 "t": "p",
-                "x": "労組の要求は三つの言葉に集約される。「同意、報酬、透明性」。2025年3月付のモデル条項は、いかなる種類のAI学習や機械学習も認めない一方、声から新たなものを生成しない限り、AIツールによる音声のクリーンアップは認めている。"
+                "x": "반면 어떤 행동 후보부터 우선 시도할지 판단하는 단계에 모델을 쓰자, 사람이 작성한 규칙보다 승률이 9.8포인트 올랐다. 논문은 강함을 가장 뚜렷하게 좌우한 것은 모델의 성적보다 어느 단계에 쓰느냐였다고 설명한다."
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "실험은 1개 팀으로 같은 계열의 AI를 상대한 것에 한정되며, 논문은 이 수치를 랭크전에 그대로 적용하지 말라고 당부한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "法国工会呼吁配音演员\n拒绝EA的AI条款",
-          "body": "法国SFA与Les Voix呼吁配音演员拒绝EA《Star Wars》AI条款。",
-          "mini_headline": "法国配音演员对抗EA的AI条款",
+          "headline": "宝可梦对战AI预测更准\n胜率反而下降",
+          "body": "把预测测试高分模型装进对战AI后胜率并未提升，有的甚至大幅变弱。",
+          "mini_headline": "宝可梦AI预测更准反变弱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "《Pokémon Champions》"
               },
               {
                 "t": "p",
-                "x": "法国表演者工会正呼吁配音演员：除非Electronic Arts修改其AI条款，否则拒绝参与该公司下一款Star Wars游戏的工作。这一呼吁由SFA与配音演员协会Les Voix在12月6日的联合声明中发出。两个组织写道：“我们明确表态：这一条款无法提供足够的保护。”“团结起来我们就有力量。让我们拒绝Electronic Arts的条款。”"
+                "x": "英国曼彻斯特大学S M Abdulla Al Mamun等人组成的研究团队于12月5日在arXiv上发表了关于《宝可梦》对战AI的论文《When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents》。"
               },
               {
                 "t": "p",
-                "x": "据工会介绍，该条款要求在使用声音制作数字复制品前征得同意，但“完全忽视了生成式AI的非特定训练，而这正是制造无法辨认的合成声音的基础”。声明描述了条款内容，但没有公布条款原文。"
+                "x": "AI根据公开的使用率数据推测非公开信息，设想6种候选情况，再推演至6回合之后的局面来选择招式。各环节使用人工编写的规则，或用人类对战记录训练的模型。"
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "Apex Legends，2025年有32名法语配音演员拒绝了EA的条款。图片：Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA此前就遇到过这种情况：2025年2月，Apex Legends的32名法语配音演员因AI训练问题拒绝了新协议。Microsoft也碰了同样的壁，Forza Horizon 6于5月发售时没有法语配音。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "Forza Horizon 6，发售时没有法语配音。图片：Xbox Game Studios"
+                "x": "研究在Pokémon Showdown上采用第4世代OU规则，通过超过8000场AI之间的对战进行验证。换用测试成绩更好的模型后，AI几乎没有变强；把多个模型一并换成新的一套后，胜率从57.6%降至29.6%，下降28个百分点。即使把可尝试次数大致对齐，仍低23.5个百分点。"
               },
               {
                 "t": "p",
-                "x": "工会的诉求可以归结为三个词：“同意、报酬、透明。”其2025年3月的示范条款拒绝任何形式的AI训练和机器学习，同时允许使用AI工具清理音频，前提是不从声音中生成任何新内容。"
+                "x": "另一方面，在判断优先尝试哪个行动候选的环节使用模型时，胜率比人工编写的规则高出9.8个百分点。论文指出，最明显左右强弱的不是模型的成绩，而是模型用在哪个环节。"
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "实验仅限于用1支队伍对阵同一系列的AI，论文提醒不要把这些数字直接套用到排位赛上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Piden a dobladores franceses\nrechazar la cláusula AI de EA",
-          "body": "La SFA francesa y Les Voix pidieron a los actores de doblaje rechazar la cláusula de AI de EA para Star Wars.",
-          "mini_headline": "Actores franceses frente a la cláusula de AI de EA",
+          "headline": "AI de combates de Pokémon:\npredice mejor y gana menos",
+          "body": "Modelos con alta nota en pruebas de predicción no mejoraron a una AI de combate, y algunos la debilitaron mucho.",
+          "mini_headline": "AI de Pokémon: mejor predicción, más débil",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-star-wars-zero-company.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+                "cap": "Pokémon Champions"
               },
               {
                 "t": "p",
-                "x": "El sindicato de intérpretes de Francia pide a los actores de doblaje que rechacen trabajar en el próximo juego de Star Wars de Electronic Arts a menos que la editora cambie su cláusula sobre AI. El llamamiento procede de la SFA junto con la asociación de actores de doblaje Les Voix, en un comunicado conjunto fechado el 6 de diciembre. \"Lo decimos claramente: esta cláusula no ofrece protección suficiente\", escribieron las organizaciones. \"Juntos somos fuertes. Rechacemos la cláusula de Electronic Arts.\""
+                "x": "Un equipo de investigación encabezado por S M Abdulla Al Mamun, de la Universidad de Manchester (Reino Unido), publicó el 5 de diciembre en arXiv el artículo \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", sobre la AI de combate de Pokémon."
               },
               {
                 "t": "p",
-                "x": "Según el sindicato, la cláusula exige consentimiento antes de usar una voz para crear una réplica digital, pero \"ignora por completo el entrenamiento no específico de la AI generativa, que es la base para crear voces sintéticas irreconocibles\". El comunicado describe la cláusula, pero no la reproduce."
+                "x": "La AI deduce información oculta a partir de datos públicos de tasa de uso, plantea 6 candidatos posibles y analiza el desarrollo hasta 6 turnos por delante antes de elegir una jugada. En cada etapa se usan reglas escritas por personas o modelos entrenados con registros de combates humanos."
               },
               {
                 "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-apex.jpg",
-                "cap": "Apex Legends, donde 32 actores de doblaje franceses rechazaron las condiciones de EA en 2025. Imagen: Electronic Arts"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "EA ya ha pasado por esto: en febrero de 2025, las 32 voces francesas de Apex Legends rechazaron un nuevo acuerdo por el entrenamiento de AI. Microsoft chocó con el mismo muro, y Forza Horizon 6 salió en mayo sin voces en francés."
-              },
-              {
-                "t": "img",
-                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/ea-forza.jpg",
-                "cap": "Forza Horizon 6, que salió sin voces en francés. Imagen: Xbox Game Studios"
+                "x": "Se verificó en Pokémon Showdown con las reglas OU de la 4.ª generación, en más de 8000 combates entre AI. Cambiar a modelos con mejores resultados en las pruebas apenas hizo más fuerte a la AI, y sustituir varios modelos a la vez por un conjunto nuevo redujo la tasa de victorias del 57.6% al 29.6%, una caída de 28 puntos. Incluso igualando aproximadamente el número de intentos, quedó 23.5 puntos por debajo."
               },
               {
                 "t": "p",
-                "x": "La exigencia del sindicato se resume en tres palabras: \"Consentimiento, pago, transparencia\". Su cláusula modelo, fechada en marzo de 2025, rechaza cualquier tipo de entrenamiento de AI y aprendizaje automático, aunque permite usar herramientas de AI para limpiar el audio siempre que no se genere nada nuevo a partir de la voz."
+                "x": "En cambio, usar un modelo en la etapa que decide qué candidatos de acción probar primero elevó la tasa de victorias 9.8 puntos frente a las reglas escritas por personas. El artículo concluye que lo que más claramente determinó la fuerza no fue el rendimiento de los modelos, sino la etapa en la que se usaban."
               },
               {
-                "t": "video",
-                "yt": "fiLD8q9_ioQ"
+                "t": "p",
+                "x": "Los experimentos se limitaron a 1 equipo enfrentado a AI del mismo linaje, y el artículo advierte que estas cifras no deben aplicarse directamente a las partidas clasificatorias."
               }
             ]
           }
@@ -1711,271 +1089,321 @@
       }
     },
     {
-      "id": "tencent-polygen3-lowpoly",
+      "id": "cs2c-cuda-945kfps",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
-      "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 뽑는다.",
-      "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
+      "headline": "Counter-Strike\n2, 945,000 FPS",
+      "body": "cs2.c의 C/CUDA 병렬 환경으로 AI 에이전트 학습을 앞당길 수 있다.",
+      "mini_headline": "CS2, 945,000 FPS로 재구현",
       "tool": "Games",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
-      "accent": "#eb367f",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+      "accent": "#f5a623",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
           },
           {
             "t": "p",
-            "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔고 Flash 버전은 최단 15초 만에 결과물을 낸다."
+            "x": "개발자 Elliot Arledge가 오픈소스 프로젝트 cs2.c를 공개했다. Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 다시 만든 것으로, GPU가 수천 개의 독립된 게임 환경을 병렬로 처리한다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원한다. 이동과 무기 반동, 수류탄 물리를 재현했고 렌더러는 OptiX 9 기반의 자체 레이 트레이싱이다."
           },
           {
             "t": "p",
-            "x": "이 모델이 겨냥하는 작업은 리토폴로지다. 모델의 엣지와 면을 정리해 편집·애니메이션·렌더링을 효율적으로 할 수 있게 만드는 과정이다. 사용자는 목표 폴리곤 수를 지정할 수 있고 시스템은 구성 요소를 각각 편집 가능한 메시로 분리한다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+            "x": "Dust2를 64 × 64로 돌리자 NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 944,606 FPS가 나왔다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 값이다. 32 FPS로 도는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 셈이다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+            "cap": "OptiX로 64 × 64 해상도의 병렬 렌더링 환경 4,096개를 돌려 945,000 FPS를 냈다. Image credit: Elliot Arledge."
           },
           {
             "t": "p",
-            "x": "Tencent에 따르면 새 버전은 사각형 면의 비율과 형태·관절 주변 엣지 배치가 좋아졌다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있고 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+            "x": "진짜 잠재력은 AI 쪽에 있을지 모른다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트에서는 가상 플레이어 수천 명이 동시에 경험을 쌓는다. 학습 속도도 그만큼 크게 오를 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며 Valve의 독점 에셋이나 소스 코드는 들어 있지 않다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tencent PolyGen 3.0 turns\nimages into game assets",
-          "body": "Tencent's Hy3D PolyGen 3.0 generates low-poly 3D assets from images and can retopologize high-res meshes.",
-          "mini_headline": "PolyGen 3.0 makes\nlow-poly assets",
+          "headline": "Counter-Strike 2 rebuilt in C\nhits 945,000 FPS on one GPU",
+          "body": "Elliot Arledge's cs2.c rebuilds Counter-Strike 2 in C/CUDA, and its parallel environments could speed AI agent training.",
+          "mini_headline": "CS2 rebuilt at 945,000 FPS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Tencent has released Hy3D PolyGen 3.0, an AI model that creates low-polygon 3D assets from images or reorganizes the mesh of an existing high-resolution model. A flagship version and a faster Flash version launched together, with the latter generating results in as little as 15 seconds."
+                "x": "Developer Elliot Arledge has unveiled cs2.c, an open-source project that recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++ and NVIDIA's CUDA, letting the GPU handle thousands of independent game environments in parallel. It supports seven competitive maps and 492 3D models, recreates movement, weapon recoil and grenade physics, and uses a custom ray-traced renderer through OptiX 9."
               },
               {
                 "t": "p",
-                "x": "The model targets retopology, the process of arranging a model's edges and faces so it can be edited, animated and rendered efficiently. Users can specify a target polygon count, and the system can separate components into independently editable meshes. The maximum supported face count has increased from 20,000 to 60,000."
+                "x": "On a single NVIDIA RTX PRO 6000 Blackwell GPU it recorded 944,606 FPS on Dust2 at 64 × 64. That is the combined throughput of many environments at a tiny resolution, equivalent to 29,519 simultaneous Dust2 simulations at 32 FPS."
               },
-              {
-                "t": "p",
-                "x": "Tencent says the new version improves the proportion of four-sided faces and the arrangement of edges around shapes and joints. The tools are available through Tencent's 3D creation services and cloud platforms, covering both initial asset generation and preparation for production workflows."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
-          "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 뽑는다.",
-          "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "945,000 FPS across 4,096 parallel rendering environments at 64 × 64 using OptiX. Image credit: Elliot Arledge."
               },
               {
                 "t": "p",
-                "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔고 Flash 버전은 최단 15초 만에 결과물을 낸다."
-              },
-              {
-                "t": "p",
-                "x": "이 모델이 겨냥하는 작업은 리토폴로지다. 모델의 엣지와 면을 정리해 편집·애니메이션·렌더링을 효율적으로 할 수 있게 만드는 과정이다. 사용자는 목표 폴리곤 수를 지정할 수 있고 시스템은 구성 요소를 각각 편집 가능한 메시로 분리한다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
-              },
-              {
-                "t": "p",
-                "x": "Tencent에 따르면 새 버전은 사각형 면의 비율과 형태·관절 주변 엣지 배치가 좋아졌다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있고 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "PolyGen 3.0が\n画像をゲーム素材に",
-          "body": "TencentのHy3D PolyGen 3.0は画像からローポリ3Dアセットを生成する。",
-          "mini_headline": "PolyGen 3.0、ローポリ素材を生成",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Tencentは、画像からローポリゴンの3Dアセットを作成したり、既存の高解像度モデルのメッシュを再構成したりするAIモデル「Hy3D PolyGen 3.0」をリリースした。フラッグシップ版と高速なFlash版が同時に公開され、Flash版は最短15秒で結果を生成する。"
-              },
-              {
-                "t": "p",
-                "x": "このモデルが狙うのはリトポロジー、つまりモデルのエッジと面を整え、効率よく編集・アニメーション・レンダリングできるようにする工程だ。ユーザーは目標ポリゴン数を指定でき、システムはパーツを個別に編集可能なメッシュに分離できる。対応する最大面数は20,000から60,000に増えた。"
-              },
-              {
-                "t": "p",
-                "x": "Tencentによると、新バージョンでは四角形ポリゴンの比率と、形状や関節まわりのエッジの配置が改善された。ツールはTencentの3D制作サービスとクラウドプラットフォームで利用でき、初期のアセット生成から制作ワークフローに向けた準備までをカバーする。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "PolyGen 3.0\n把图像变成游戏资产",
-          "body": "Tencent的Hy3D PolyGen 3.0可从图像生成低多边形3D资产，也能重拓扑。",
-          "mini_headline": "PolyGen 3.0生成低多边形资产",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "Tencent发布了Hy3D PolyGen 3.0，这款AI模型可从图像生成低多边形3D资产，或重新组织现有高精度模型的网格。旗舰版与更快的Flash版同步推出，后者最快15秒即可生成结果。"
-              },
-              {
-                "t": "p",
-                "x": "该模型面向重拓扑，即整理模型的边和面，使其能够被高效地编辑、制作动画和渲染。用户可以指定目标多边形数量，系统还能把各个部件拆分为可独立编辑的网格。最大支持面数从20,000提高到60,000。"
-              },
-              {
-                "t": "p",
-                "x": "Tencent表示，新版本提升了四边面的比例，并改进了形体和关节周围的布线。这些工具可通过Tencent的3D创作服务和云平台使用，覆盖从初始资产生成到面向生产流程的准备。"
+                "x": "The project's real potential arguably lies in AI: rather than learning one match at a time, projects like cs2.c could let thousands of virtual players accumulate experience simultaneously, potentially accelerating training considerably. It is MIT-licensed, with no proprietary Valve assets or source code included."
               }
             ]
           }
         },
         "es": {
-          "headline": "Tencent PolyGen 3.0 convierte\nimágenes en recursos de juego",
-          "body": "Hy3D PolyGen 3.0 de Tencent genera recursos 3D low-poly a partir de imágenes y puede retopologizar mallas detalladas.",
-          "mini_headline": "PolyGen 3.0 crea recursos low-poly",
+          "headline": "Counter-Strike 2 rehecho en C\nlogra 945,000 FPS en una GPU",
+          "body": "cs2.c, de Elliot Arledge, recrea Counter-Strike 2 en C/CUDA y podría acelerar el entrenamiento de agentes AI.",
+          "mini_headline": "CS2 rehecho a 945,000 FPS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Tencent ha lanzado Hy3D PolyGen 3.0, un modelo de AI que crea recursos 3D de pocos polígonos a partir de imágenes o reorganiza la malla de un modelo de alta resolución ya existente. Se publicaron a la vez una versión insignia y una versión Flash más rápida, que genera resultados en apenas 15 segundos."
+                "x": "El desarrollador Elliot Arledge presentó cs2.c, un proyecto de código abierto que recrea las mecánicas de juego y el motor de renderizado de Counter-Strike 2 con C, C++ y CUDA de NVIDIA, lo que permite a la GPU gestionar miles de entornos de juego independientes en paralelo. Admite siete mapas competitivos y 492 modelos 3D, recrea el movimiento, el retroceso de las armas y la física de las granadas, y usa un renderizador propio con trazado de rayos mediante OptiX 9."
               },
               {
                 "t": "p",
-                "x": "El modelo se centra en la retopología, el proceso de ordenar las aristas y caras de un modelo para poder editarlo, animarlo y renderizarlo de forma eficiente. Los usuarios pueden fijar un número objetivo de polígonos, y el sistema puede separar los componentes en mallas editables de forma independiente. El número máximo de caras admitido ha pasado de 20,000 a 60,000."
+                "x": "En una sola GPU NVIDIA RTX PRO 6000 Blackwell registró 944,606 FPS en Dust2 a 64 × 64. Es el rendimiento combinado de muchos entornos a una resolución mínima, equivalente a 29,519 simulaciones simultáneas de Dust2 a 32 FPS."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "945,000 FPS en 4,096 entornos de renderizado paralelos a 64 × 64 con OptiX. Image credit: Elliot Arledge."
               },
               {
                 "t": "p",
-                "x": "Tencent afirma que la nueva versión mejora la proporción de caras de cuatro lados y la disposición de las aristas alrededor de formas y articulaciones. Las herramientas están disponibles a través de los servicios de creación 3D y las plataformas en la nube de Tencent, y cubren tanto la generación inicial de recursos como la preparación para flujos de producción."
+                "x": "El verdadero potencial del proyecto podría estar en la AI: en lugar de aprender una partida a la vez, proyectos como cs2.c permitirían que miles de jugadores virtuales acumulen experiencia de forma simultánea, lo que podría acelerar bastante el entrenamiento. Tiene licencia MIT (MIT-licensed) y no incluye recursos ni código fuente propiedad de Valve."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.c의 C/CUDA 병렬 환경으로 AI 에이전트 학습을 앞당길 수 있다.",
+          "mini_headline": "CS2, 945,000 FPS로 재구현",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "개발자 Elliot Arledge가 오픈소스 프로젝트 cs2.c를 공개했다. Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 다시 만든 것으로, GPU가 수천 개의 독립된 게임 환경을 병렬로 처리한다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원한다. 이동과 무기 반동, 수류탄 물리를 재현했고 렌더러는 OptiX 9 기반의 자체 레이 트레이싱이다."
+              },
+              {
+                "t": "p",
+                "x": "Dust2를 64 × 64로 돌리자 NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 944,606 FPS가 나왔다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 값이다. 32 FPS로 도는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 셈이다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "OptiX로 64 × 64 해상도의 병렬 렌더링 환경 4,096개를 돌려 945,000 FPS를 냈다. Image credit: Elliot Arledge."
+              },
+              {
+                "t": "p",
+                "x": "진짜 잠재력은 AI 쪽에 있을지 모른다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트에서는 가상 플레이어 수천 명이 동시에 경험을 쌓는다. 학습 속도도 그만큼 크게 오를 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며 Valve의 독점 에셋이나 소스 코드는 들어 있지 않다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.cのC/CUDA並列環境は、AIエージェントの学習を加速しうる。",
+          "mini_headline": "CS2を945,000 FPSで再構築",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "開発者のElliot Arledgeは、Counter-Strike 2の基盤となるゲームメカニクスとレンダリングエンジンをC、C++、NVIDIAのCUDAで再現したオープンソースプロジェクトcs2.cを公開した。GPUが数千もの独立したゲーム環境を並列に処理する仕組みだ。競技用マップ七つと3Dモデル492点に対応し、移動、武器の反動、グレネードの物理を再現するほか、OptiX 9による独自のレイトレーシングレンダラーを用いる。"
+              },
+              {
+                "t": "p",
+                "x": "NVIDIA RTX PRO 6000 Blackwell GPU一基で、Dust2を64 × 64で動かし944,606 FPSを記録した。極めて低い解像度で多数の環境の処理量を合算した数値であり、32 FPSで動くDust2のシミュレーション29,519本を同時に走らせるのに相当する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "OptiXを用い、64 × 64の並列レンダリング環境4,096個で945,000 FPSを達成。Image credit: Elliot Arledge."
+              },
+              {
+                "t": "p",
+                "x": "このプロジェクトの真の可能性はAIにあると言える。一試合ずつ学ぶのではなく、cs2.cのようなプロジェクトによって数千の仮想プレイヤーが同時に経験を積めるようになり、学習を大幅に加速できる可能性がある。プロジェクトはMIT-licensed(MITライセンス)で、Valveの独自アセットやソースコードは含まれていない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.c用C/CUDA重写Counter-Strike 2，有望加快AI智能体训练。",
+          "mini_headline": "CS2以945,000 FPS重建",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "开发者Elliot Arledge发布了开源项目cs2.c，用C、C++和NVIDIA的CUDA重现了Counter-Strike 2的底层游戏机制与渲染引擎，让GPU并行处理数千个独立的游戏环境。项目支持七张竞技地图和492个3D模型，重现了移动、武器后坐力和手雷物理，并通过OptiX 9使用自研的光线追踪渲染器。"
+              },
+              {
+                "t": "p",
+                "x": "在单块NVIDIA RTX PRO 6000 Blackwell GPU上，它以64 × 64运行Dust2，录得944,606 FPS。这是极低分辨率下多个环境的合计吞吐量，相当于同时运行29,519个32 FPS的Dust2模拟。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "借助OptiX，在4,096个64 × 64并行渲染环境中达到945,000 FPS。Image credit: Elliot Arledge."
+              },
+              {
+                "t": "p",
+                "x": "这个项目真正的潜力或许在于AI：与其一次学习一场比赛，像cs2.c这样的项目可以让数千名虚拟玩家同时积累经验，有望大幅加快训练。项目为MIT-licensed（MIT许可），不包含任何Valve专有资产或源代码。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "PolyGen 3.0은\n이미지를 게임 에셋으로",
-          "body": "Tencent Hy3D PolyGen 3.0은 이미지로 로폴리 3D 에셋을 만든다.",
-          "mini_headline": "PolyGen 3.0, 로폴리 에셋 생성",
+        "es": {
+          "headline": "Counter-Strike 2 rehecho en C\nlogra 945,000 FPS en una GPU",
+          "body": "cs2.c, de Elliot Arledge, recrea Counter-Strike 2 en C/CUDA y podría acelerar el entrenamiento de agentes AI.",
+          "mini_headline": "CS2 rehecho a 945,000 FPS",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Tencent가 이미지로 로폴리곤 3D 에셋을 만들거나 기존 고해상도 모델의 메시를 재구성하는 AI 모델 Hy3D PolyGen 3.0을 출시했다. 플래그십 버전과 더 빠른 Flash 버전이 함께 나왔으며, Flash 버전은 최단 15초 만에 결과물을 생성한다."
+                "x": "El desarrollador Elliot Arledge presentó cs2.c, un proyecto de código abierto que recrea las mecánicas de juego y el motor de renderizado de Counter-Strike 2 con C, C++ y CUDA de NVIDIA, lo que permite a la GPU gestionar miles de entornos de juego independientes en paralelo. Admite siete mapas competitivos y 492 modelos 3D, recrea el movimiento, el retroceso de las armas y la física de las granadas, y usa un renderizador propio con trazado de rayos mediante OptiX 9."
               },
               {
                 "t": "p",
-                "x": "이 모델은 리토폴로지, 즉 모델의 엣지와 면을 정리해 효율적으로 편집·애니메이션·렌더링할 수 있게 하는 작업을 겨냥한다. 사용자는 목표 폴리곤 수를 지정할 수 있고, 시스템은 구성 요소를 독립적으로 편집 가능한 메시로 분리할 수 있다. 지원하는 최대 면 수는 20,000개에서 60,000개로 늘었다."
+                "x": "En una sola GPU NVIDIA RTX PRO 6000 Blackwell registró 944,606 FPS en Dust2 a 64 × 64. Es el rendimiento combinado de muchos entornos a una resolución mínima, equivalente a 29,519 simulaciones simultáneas de Dust2 a 32 FPS."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "945,000 FPS en 4,096 entornos de renderizado paralelos a 64 × 64 con OptiX. Image credit: Elliot Arledge."
               },
               {
                 "t": "p",
-                "x": "Tencent는 새 버전이 사각형 면의 비율과 형태·관절 주변의 엣지 배치를 개선했다고 설명한다. 이 도구들은 Tencent의 3D 제작 서비스와 클라우드 플랫폼에서 쓸 수 있으며, 초기 에셋 생성부터 프로덕션 워크플로 준비까지 아우른다."
+                "x": "El verdadero potencial del proyecto podría estar en la AI: en lugar de aprender una partida a la vez, proyectos como cs2.c permitirían que miles de jugadores virtuales acumulen experiencia de forma simultánea, lo que podría acelerar bastante el entrenamiento. Tiene licencia MIT (MIT-licensed) y no incluye recursos ni código fuente propiedad de Valve."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.c의 C/CUDA 병렬 환경은 AI 에이전트 학습을 앞당길 수 있다.",
+          "mini_headline": "CS2, 945,000 FPS로 재구현",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+              },
+              {
+                "t": "p",
+                "x": "개발자 Elliot Arledge가 Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 재현한 오픈소스 프로젝트 cs2.c를 공개했다. GPU가 수천 개의 독립된 게임 환경을 병렬로 처리하는 방식이다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원하고, 이동과 무기 반동, 수류탄 물리를 재현하며, OptiX 9 기반의 자체 레이 트레이싱 렌더러를 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 Dust2를 64 × 64로 돌려 944,606 FPS를 기록했다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 수치로, 32 FPS로 돌아가는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 것과 같다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "OptiX를 이용해 64 × 64 해상도의 병렬 렌더링 환경 4,096개에서 945,000 FPS를 냈다. Image credit: Elliot Arledge."
+              },
+              {
+                "t": "p",
+                "x": "이 프로젝트의 진짜 잠재력은 AI에 있다고 볼 수 있다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트는 수천 명의 가상 플레이어가 동시에 경험을 쌓게 해 학습 속도를 크게 끌어올릴 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며, Valve의 독점 에셋이나 소스 코드는 포함하지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PolyGen 3.0が\n画像をゲーム素材に",
-          "body": "TencentのHy3D PolyGen 3.0は画像からローポリ3Dアセットを生成する。",
-          "mini_headline": "PolyGen 3.0、ローポリ素材を生成",
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.cのC/CUDA並列環境は、AIエージェントの学習を加速しうる。",
+          "mini_headline": "CS2を945,000 FPSで再構築",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Tencentは、画像からローポリゴンの3Dアセットを作成したり、既存の高解像度モデルのメッシュを再構成したりするAIモデル「Hy3D PolyGen 3.0」をリリースした。フラッグシップ版と高速なFlash版が同時に公開され、Flash版は最短15秒で結果を生成する。"
+                "x": "開発者のElliot Arledgeは、Counter-Strike 2の基盤となるゲームメカニクスとレンダリングエンジンをC、C++、NVIDIAのCUDAで再現したオープンソースプロジェクトcs2.cを公開した。GPUが数千もの独立したゲーム環境を並列に処理する仕組みだ。競技用マップ七つと3Dモデル492点に対応し、移動、武器の反動、グレネードの物理を再現するほか、OptiX 9による独自のレイトレーシングレンダラーを用いる。"
               },
               {
                 "t": "p",
-                "x": "このモデルが狙うのはリトポロジー、つまりモデルのエッジと面を整え、効率よく編集・アニメーション・レンダリングできるようにする工程だ。ユーザーは目標ポリゴン数を指定でき、システムはパーツを個別に編集可能なメッシュに分離できる。対応する最大面数は20,000から60,000に増えた。"
+                "x": "NVIDIA RTX PRO 6000 Blackwell GPU一基で、Dust2を64 × 64で動かし944,606 FPSを記録した。極めて低い解像度で多数の環境の処理量を合算した数値であり、32 FPSで動くDust2のシミュレーション29,519本を同時に走らせるのに相当する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "OptiXを用い、64 × 64の並列レンダリング環境4,096個で945,000 FPSを達成。Image credit: Elliot Arledge."
               },
               {
                 "t": "p",
-                "x": "Tencentによると、新バージョンでは四角形ポリゴンの比率と、形状や関節まわりのエッジの配置が改善された。ツールはTencentの3D制作サービスとクラウドプラットフォームで利用でき、初期のアセット生成から制作ワークフローに向けた準備までをカバーする。"
+                "x": "このプロジェクトの真の可能性はAIにあると言える。一試合ずつ学ぶのではなく、cs2.cのようなプロジェクトによって数千の仮想プレイヤーが同時に経験を積めるようになり、学習を大幅に加速できる可能性がある。プロジェクトはMIT-licensed(MITライセンス)で、Valveの独自アセットやソースコードは含まれていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PolyGen 3.0\n把图像变成游戏资产",
-          "body": "Tencent的Hy3D PolyGen 3.0可从图像生成低多边形3D资产，也能重拓扑。",
-          "mini_headline": "PolyGen 3.0生成低多边形资产",
+          "headline": "Counter-Strike\n2, 945,000 FPS",
+          "body": "cs2.c用C/CUDA重写Counter-Strike 2，有望加快AI智能体训练。",
+          "mini_headline": "CS2以945,000 FPS重建",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
               },
               {
                 "t": "p",
-                "x": "Tencent发布了Hy3D PolyGen 3.0，这款AI模型可从图像生成低多边形3D资产，或重新组织现有高精度模型的网格。旗舰版与更快的Flash版同步推出，后者最快15秒即可生成结果。"
+                "x": "开发者Elliot Arledge发布了开源项目cs2.c，用C、C++和NVIDIA的CUDA重现了Counter-Strike 2的底层游戏机制与渲染引擎，让GPU并行处理数千个独立的游戏环境。项目支持七张竞技地图和492个3D模型，重现了移动、武器后坐力和手雷物理，并通过OptiX 9使用自研的光线追踪渲染器。"
               },
               {
                 "t": "p",
-                "x": "该模型面向重拓扑，即整理模型的边和面，使其能够被高效地编辑、制作动画和渲染。用户可以指定目标多边形数量，系统还能把各个部件拆分为可独立编辑的网格。最大支持面数从20,000提高到60,000。"
+                "x": "在单块NVIDIA RTX PRO 6000 Blackwell GPU上，它以64 × 64运行Dust2，录得944,606 FPS。这是极低分辨率下多个环境的合计吞吐量，相当于同时运行29,519个32 FPS的Dust2模拟。"
               },
-              {
-                "t": "p",
-                "x": "Tencent表示，新版本提升了四边面的比例，并改进了形体和关节周围的布线。这些工具可通过Tencent的3D创作服务和云平台使用，覆盖从初始资产生成到面向生产流程的准备。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Tencent PolyGen 3.0 convierte\nimágenes en recursos de juego",
-          "body": "Hy3D PolyGen 3.0 de Tencent genera recursos 3D low-poly a partir de imágenes y puede retopologizar mallas detalladas.",
-          "mini_headline": "PolyGen 3.0 crea recursos low-poly",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+                "cap": "借助OptiX，在4,096个64 × 64并行渲染环境中达到945,000 FPS。Image credit: Elliot Arledge."
               },
               {
                 "t": "p",
-                "x": "Tencent ha lanzado Hy3D PolyGen 3.0, un modelo de AI que crea recursos 3D de pocos polígonos a partir de imágenes o reorganiza la malla de un modelo de alta resolución ya existente. Se publicaron a la vez una versión insignia y una versión Flash más rápida, que genera resultados en apenas 15 segundos."
-              },
-              {
-                "t": "p",
-                "x": "El modelo se centra en la retopología, el proceso de ordenar las aristas y caras de un modelo para poder editarlo, animarlo y renderizarlo de forma eficiente. Los usuarios pueden fijar un número objetivo de polígonos, y el sistema puede separar los componentes en mallas editables de forma independiente. El número máximo de caras admitido ha pasado de 20,000 a 60,000."
-              },
-              {
-                "t": "p",
-                "x": "Tencent afirma que la nueva versión mejora la proporción de caras de cuatro lados y la disposición de las aristas alrededor de formas y articulaciones. Las herramientas están disponibles a través de los servicios de creación 3D y las plataformas en la nube de Tencent, y cubren tanto la generación inicial de recursos como la preparación para flujos de producción."
+                "x": "这个项目真正的潜力或许在于AI：与其一次学习一场比赛，像cs2.c这样的项目可以让数千名虚拟玩家同时积累经验，有望大幅加快训练。项目为MIT-licensed（MIT许可），不包含任何Valve专有资产或源代码。"
               }
             ]
           }

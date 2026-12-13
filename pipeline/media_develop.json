@@ -1,7 +1,31 @@
-{"date":"2026-12-13","section":"develop","media":[
-{"id":"copilot-decision-models","type":"image","src":"pipeline/media/copilot-decision-models.jpg"},
-{"id":"cloudflare-artifacts-repos","type":"image","src":"pipeline/media/cloudflare-artifacts-repos.jpg"},
-{"id":"cloudsmith-skills-registry","type":"image","src":"pipeline/media/cloudsmith-skills-registry.jpg"},
-{"id":"zotero-mcp-compromise","type":"image","src":"pipeline/media/zotero-mcp-compromise.png"},
-{"id":"google-ax-kubernetes","type":"video","src":"pipeline/media/google-ax-kubernetes.mp4","poster":"pipeline/media/google-ax-kubernetes.jpg"}
-]}
+{
+  "date": "2026-12-14",
+  "section": "develop",
+  "media": [
+    {
+      "id": "nvidia-nanolize-rewrite",
+      "type": "image",
+      "src": "pipeline/media/nvidia-nanolize-rewrite.jpg"
+    },
+    {
+      "id": "gcloud-multiagent-guardrails",
+      "type": "image",
+      "src": "pipeline/media/gcloud-multiagent-guardrails.jpg"
+    },
+    {
+      "id": "claude-managed-agents-bedrock",
+      "type": "image",
+      "src": "pipeline/media/claude-managed-agents-bedrock.png"
+    },
+    {
+      "id": "grafana-sre-agent-models",
+      "type": "image",
+      "src": "pipeline/media/grafana-sre-agent-models.jpg"
+    },
+    {
+      "id": "kiro-crew-015-release",
+      "type": "image",
+      "src": "pipeline/media/kiro-crew-015-release.png"
+    }
+  ]
+}

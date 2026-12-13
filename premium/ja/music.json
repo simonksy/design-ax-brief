@@ -14024,6 +14024,125 @@
           "x": "動作にはInstrument X(Windows 11、macOS 11以降。VST3、AU、AAX)が必要で、価格は$249で発売中だ。初代Orchestral Strings Collectionの所有者は$149でアップグレードでき、個別の楽器は各$99である。"
         }
       ]
+    },
+    "music/music-ai-viking-slop-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+        },
+        {
+          "t": "p",
+          "x": "北欧の男が息子に、恐れを知らない戦士としての未来を歌って聞かせるAI生成（AI-generated）のミュージックビデオ「One Day, Little Viking」は、公開からひと月余りでYouTube、TikTok、Facebookなどのプラットフォームで数百万回視聴された。"
+        },
+        {
+          "t": "p",
+          "x": "「One Day, Little Viking」を制作したIron Peak Recordsのスピンオフ動画では、AIの「家族」がTel Avivでそろって歌ったり、Ivarが裏拍で手をたたく中Knutがブレイクダンスを披露したりしている。"
+        },
+        {
+          "t": "p",
+          "x": "「AIスロップは批判する人さえ収益化する」と、LLMsと創造性を研究するUniversity of Michigan准教授のParamveer Dhillonは言う。「その経済に参加するのに、好きである必要はない。ただ反応すればいいのだ」"
+        },
+        {
+          "t": "p",
+          "x": "北欧史の研究者らは、動画の三つ編みやアンダーカットは「[Netflix]のTVドラマ『Vikings』から来たもの」だと指摘する。既存のコンテンツを糧にするAI生成（AI-generated）作品は、こうしたステレオタイプや不正確さを再生産しやすいという。"
+        },
+        {
+          "t": "p",
+          "x": "「リップシンクはひどく、子どもは踊っているが足は地面から浮いていて、歌はバットロックかガソリンスタンド・メタルのようだ」とロック評論家のMartin Popoffは語る。FacebookやYouTubeではAIスロップがあふれ、MetaとYouTubeが最近、取り締まり計画を発表したほどだ。"
+        }
+      ]
+    },
+    "music/music-multicover-crosscultural": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "我々は、文化領域と楽器の両方にまたがって音楽カバーを生成するフレームワーク、MultiCoverを提示する。このフレームワークは、多様な音楽伝統と楽器編成のスタイルを橋渡しする音楽アレンジシステムの基盤となる。"
+        },
+        {
+          "t": "p",
+          "x": "ピアノカバー生成の最近のモデルであるPop2Pianoを土台に、その能力を三つの主要な方向へ拡張した。(1) 新たなギリシャ音楽データセットでファインチューニングし、ギリシャのレパートリーに適応させたGreek2Pianoを開発した。(2) ギターカバーのデータセットでモデルを適応させ、Pop2Guitarを作成した。(3) 事前学習済みのカバー識別モデルと音響的音楽理解モデルを活用し、品質を客観的に評価する手法を導入した。"
+        },
+        {
+          "t": "p",
+          "x": "実験により、MultiCoverは新たな文化・楽器領域へうまく汎化し、Greek2Guitarは領域をまたぐ適応性を示唆した。定量評価では、生成されたカバーは目標とするスタイルの慣習に適応しつつ原曲の本質的な音楽的特徴を保ち、ベースラインを上回った。その差は旋律の忠実度で最も明確だった。すべてのデータセットは公開されている。"
+        }
+      ]
+    },
+    "music/music-fan-remixing-demand": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年はAI生成（AI-generated）のファンリミックスをめぐる見出しを避けて通れなかったが、こうした新機能は2027年初めに身近なストリーミングサービスにも届く見通しだ。報道によれば、Spotifyのファンリミックス機能は2027年2月のGrammys前後に開始される予定で、Premium会員は月$4-5を追加で払えば、参加アーティストの楽曲をカバーやリミックスできるようになる。"
+        },
+        {
+          "t": "p",
+          "x": "先行するDeezerは、TikTokで共有されるトラックの30%がすでにユーザーによって改変されている点を挙げる。MIDiAの調査では、Q1 2026に16〜19歳の80%が何らかの音声改変に関心を示した。それをAIでやりたいかは別問題だ。Gallupによれば、AI全般に希望を感じるGen Zは18%にとどまる。"
+        },
+        {
+          "t": "p",
+          "x": "UdioはStarstruckをデモ公開し、ElevenLabsはElevenMusicを発表した。Sunoはアーティストが自分のカタログをファンリミックスに開放できるようにする予定で、KLAYは三大メジャーすべてと契約を結んだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
+          "cap": "DeezerのRemix Labでは、ファンがスタイルを選び、個々の要素を調整し、自分のバージョンを原曲と比べられる。Image: Deezer."
+        },
+        {
+          "t": "p",
+          "x": "ファンリミックスへの参加はビジネス上の判断だ。しかし、リミックスの承認は芸術上の判断である。アーティストが制限を設けたり、特定のリミックスを拒否したり、後から楽曲を引き上げたりできるかを公に明らかにしたプラットフォームはまだなく、Spotifyも料率や配分を開示していない。"
+        },
+        {
+          "t": "p",
+          "x": "ファンリミックスは連続再生とは正反対のことも求める。アルゴリズムに任せるのではなく、手を止め、ツールを開き、何かを作り始めなければならない。"
+        }
+      ]
+    },
+    "music/music-oneclass-fake-detection": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AI生成音楽（AI-generated music、AIGM）がストリーミングプラットフォームにあふれ、タグ付けやモデレーションのための信頼できる検出が求められている。既存の尤度ベースの検出器は本物の音楽の分布をモデル化し、そこからの逸脱を検出する。本研究はその逆、すなわち生成音楽の分布を直接モデル化する方法も同様に有効かを問う。MusicDETの正規化フローの枠組みを土台に、real-only、fake-only（本研究の反転）、class-conditionalという三つの分布モデリングの方向性を、識別型Transformerのベースライン（SpecTTTra）と比較した。"
+        },
+        {
+          "t": "p",
+          "x": "中心的な結果は、偽物の分布をモデル化することがSONICSにおいて有効な分布内戦略だという点だ。AI音楽のみで学習したワンクラスのフローは、EER 0.71%、再現率95%時の偽陽性率0.14%を達成し、class-conditional（EER 0.23%）や識別型（EER 0.55%）のモデルに匹敵した。重要なのは、このfake-onlyモデリングが本物の音楽の密度推定を一切必要とせず、real-onlyモデリングと違って本物とAI音楽を実際に分離するスコアを出す点である。"
+        },
+        {
+          "t": "p",
+          "x": "さらに、先行研究ではほとんど報告されてこなかった偽陽性率を定量化し、再現性の限界を記録したうえで、どのモデリング方向も未知の生成器には転移しないことを示した。これにより、分布内の精度、生成器をまたぐ汎化、低いFPRの三者間のトレードオフが浮き彫りになった。"
+        }
+      ]
+    },
+    "music/ace-music-v1-flash-local": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ACE Music v1 Flashは、ACE Music v1をローカル推論向けに専用学習させた版である。ACE Music v1はArtificial Analysisのボーカルリーダーボードで首位に立つ。Qwen3.5 2B をループ型トランスフォーマーに改造して構築されており、手元のマシンで曲全体を再生速度より速くストリーミングする。オープンソースで無料、ローカルファーストだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
+          "cap": "十一のシステムにおける最初の音声までの時間とWildSongBench総合指数"
+        },
+        {
+          "t": "p",
+          "x": "一つのプロンプトから一曲全体を生成する。最長10分、48 kHzステレオで、30言語での歌唱かインストゥルメンタルに対応する。最初の音声はRTX 5090で4.4秒、M5 Maxで10.7秒後に届き、3分40秒の曲は55秒で完成する。Apple silicon、NVIDIA、AMD、Vulkan、CPUで動作し、8 GB のノートPC用GPUでも動く。"
+        },
+        {
+          "t": "img",
+          "src": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
+          "cap": "ローカルで動作するacemusicのページ"
+        },
+        {
+          "t": "p",
+          "x": "WildSongBenchでFlashはオープンウェイトモデル中で最高のSongBenchスコア6.582を記録し、6.494のYuE2を上回った。Q3Oのプロンプト順守では4.791だった。ループ型言語モデル、DSparkドラフトモデル、畳み込みデコーダーを備えた2B DiTの三つのモデルが連鎖して動く。"
+        },
+        {
+          "t": "p",
+          "x": "ソースコードはApache License 2.0、モデルの重みはACE Music v1 Flash Community License Agreementの下で公開されている。v0.1.0は12月11日、v0.1.1は12月12日に公開された。"
+        }
+      ]
     }
   }
 }

@@ -8526,6 +8526,138 @@
           "x": "该报告通过“Technical assistance for AI safety”招标采购，由CeSIA、Transluce、FAR.AI、Prolific、Equistamp和Apart Research承接。没有一个模型干净利落地通过全部测试；测试针对的是开发者版本而非消费级应用，报告本身也呼吁开展更长期的多语言测试。"
         }
       ]
+    },
+    "marketing/iab-content-taxonomy-32-draft": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
+          "cap": "IAB Tech Lab在Taxonomy 3.2中提议新增47个内容类别，并附上用于AI标注的GumGum规则"
+        },
+        {
+          "t": "p",
+          "x": "IAB Tech Lab于12月7日公开了广告系统用来描述网页、视频和播客的类别清单修订草案，征求公众意见。草案新增47个类别，并附有一份既供人阅读、也供AI模型读取的独立规则手册。"
+        },
+        {
+          "t": "p",
+          "x": "Content Taxonomy 3.2从704行增至751行，保留所有现有类别ID和37个顶级类别，并填补了三个空缺分支：Crime（6）、Disasters（5）和Law（10）。第381行更名为\"Accidents, Tragedies, and Disasters.\""
+        },
+        {
+          "t": "p",
+          "x": "由GumGum贡献的描述文档约12,000词，增加了纳入与排除规则以及185段示例文字；IAB Tech Lab表示，它\"可用作提示上下文，或作为评估和微调的材料\"。大多数自动化情境定向与品牌适宜性工具都以这一分类体系为起点。"
+        },
+        {
+          "t": "p",
+          "x": "文章指出，Law各行的父级IDs不一致，Crime与Law的指引存在重叠，且删除了对GARM品牌安全准则的引用。意见征集截至2027年1月8日，可通过GitHub issue 80或support@iabtechlab.com提交。"
+        }
+      ]
+    },
+    "marketing/11st-ai-ad-grand-sale": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
+          "cap": "电商行业正在把AI（人工智能）的应用扩展到广告制作与投放等整个营销环节。图为与报道相关的生成式AI图片。[图片=ChatGPT，各公司]"
+        },
+        {
+          "t": "p",
+          "x": "电商行业正把生成式AI的应用从商品推荐和搜索扩展到广告制作与投放等整个营销领域。"
+        },
+        {
+          "t": "p",
+          "x": "11街在5月的“让人移不开眼的盛大十一节”广告中，用生成式AI呈现了牛顿、伽利略、阿基米德等人在发现的瞬间也沉迷于盛大十一节的设定。投放预算同比减少32%，但视频播放量达到1900万次，增长111%，VTR提高到2倍，SNS CTR提高到3倍。"
+        },
+        {
+          "t": "p",
+          "x": "Gmarket于8月推出“AI Product Ads”，由AI分析销售数据和购买倾向来投放广告并自动调整出价，分为综合运营型、集中运营型和直接运营型三种方式。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
+          "cap": "11街于9日表示，其在“2026大韩民国数字广告大奖”中获得“AI创意”类别大奖。[图片=11街]"
+        },
+        {
+          "t": "p",
+          "x": "Cafe24于9日推出一项服务，让购物网站经营者可以在自家网站后台直接投放ChatGPT广告，并查看曝光与点击数、购买销售额、ROAS等成效。"
+        },
+        {
+          "t": "p",
+          "x": "不过也有评价认为，这些尝试能否带动全行业购买转化率上升和盈利能力改善，仍有待观察。"
+        }
+      ]
+    },
+    "marketing/modoo-ai-mileage-ads": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "政府正推动在15日正式上线的全民免费AI服务“全民AI”中引入用户奖励模式。这是一项旨在降低对外国AI的依赖、引导国民选择国产AI的激励措施。"
+        },
+        {
+          "t": "p",
+          "x": "据科学技术信息通信部和IT业界消息，政府正在研究根据AI使用量或是否提供数据，为用户累积可像现金一样使用的里程积分等。积分标准包括数据提供和令牌使用量等，另有方案提出让用户在购物网站等外部商家使用累积的积分。"
+        },
+        {
+          "t": "p",
+          "x": "李在明总统1日在国务会议上表示：“给大家发数据红利怎么样？用得多就多给些经济上的好处。”"
+        },
+        {
+          "t": "p",
+          "x": "明年项目预算2500억원已于2日在国会全体会议上确定。政府认为租用约2000张英伟达GPU B200即可承载每天1000万名用户，但AI代理之间相互收发请求时，令牌使用量可能膨胀数百倍。"
+        },
+        {
+          "t": "p",
+          "x": "政府虽已允许投放广告并对高级功能收费，但广告放在哪里、放多少，以及用户数据能否用于广告，相关标准仍未公布。"
+        }
+      ]
+    },
+    "marketing/wpp-cto-agentic-buying-commercial": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+        },
+        {
+          "t": "p",
+          "x": "WPP的采购代理已准备好开始交易。但它要对接的市场仍有待发展，CTO Stephan Pretorius认为，剩下的问题在于交易另一端的发布商、平台和流程。"
+        },
+        {
+          "t": "p",
+          "x": "他说：“我认为现阶段商业层面的工作比技术层面的工作更多。技术是可行的，对吧？我是说，现在已经可行了。”"
+        },
+        {
+          "t": "p",
+          "x": "他表示，到2027年年中将有相当数量的发布商使用该代理，并全面覆盖U.S.、U.K.和德国，代理式媒体购买将从2028年起迅速发展。目前该代理仍处于测试阶段，WPP将在明年初分享其经验。"
+        },
+        {
+          "t": "p",
+          "x": "Pretorius说，代理能“在几分钟内完成人们原本要花几周时间来回沟通的事情”。他预计，代理式采购在直接IO交易中的普及速度将快于程序化交易，因为后者的决策只需“大约四毫秒”。"
+        },
+        {
+          "t": "p",
+          "x": "Emarketer预计，代理式媒体交易额将在2027年超过 $5 billion ，开放的agent-to-agent采购到2028年将超过 $9 billion 。"
+        }
+      ]
+    },
+    "marketing/amex-offers-chatgpt-plugin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/american-express-amex-offers-chatgpt-plugin-speech-bubble-charge-card-coupons.jpg",
+          "cap": "Amex持卡人现在可在ChatGPT聊天中添加商户优惠，ChatGPT也可主动推荐这些优惠"
+        },
+        {
+          "t": "p",
+          "x": "American Express于2026年12月11日在ChatGPT中推出Amex Offers插件。符合条件的US Card Members（持卡会员）无需离开聊天即可查找、查看并注册优惠，ChatGPT也会在与购物相关的对话中主动展示个性化优惠。获得奖励仍需使用符合条件的Amex卡在商户完成合格消费。"
+        },
+        {
+          "t": "p",
+          "x": "Amex称2025年US注册量达464 million 次，但注册并不代表优惠被使用。对商户而言，Amex Offers是与Amex Ads一同销售的一种广告形式，属于基于消费数据的商务媒体。与OpenAI的付费ChatGPT广告不同，Amex优惠通过发卡机构的项目而非OpenAI的广告系统触达购物者。"
+        },
+        {
+          "t": "p",
+          "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
+        }
+      ]
     }
   }
 }

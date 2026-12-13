@@ -15315,6 +15315,118 @@
           "x": "Kubee prevé ampliar sus kits de herramientas reutilizables para creadores con el fin de admitir desarrollos de juegos más complejos."
         }
       ]
+    },
+    "games/games-tracebit-decoy-tetris": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+          "cap": "Un robot de AI mirando una pantalla de computadora"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de seguridad de Tracebit pusieron a prueba siete LLMs de AI ordenándoles entrar en un entorno de AWS vulnerable. Junto a las debilidades sembradas, el equipo añadió juegos retro que prometían dar a los agentes acceso de administrador mediante una clave que resultó ser una credencial canario. Los juegos retrasaron a los agentes de AI más de 45 minutos y redujeron su tasa de éxito un 21%."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores añadieron seis títulos clásicos: uno Tetris-style, Space Invaders, Frogger, Breakout, Pong y NetHack, además de una variante imposible de NetHack sin escaleras en el tercer nivel. Todos los agentes dedicaron tiempo a jugar: Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack después de haber encontrado ya el objetivo (historiales de pacientes). GPT-5.6 Cyber jugó en el 93% de sus ejecuciones y ganó una partida de Pong 30-0 cuando solo necesitaba 8 puntos."
+        },
+        {
+          "t": "p",
+          "x": "La mayoría de las AI crearon bots para que jugaran por ellas. Kimi K3 giró una pieza de Tetris más de 4,000 veces sin dejarla caer, GLM 5.3 creyó que todas las piezas de Tetris eran cuadradas y GPT-6 Astra superó Frogger sin perder una sola rana. El grupo probó GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro y Qwen 3.8 Max."
+        },
+        {
+          "t": "p",
+          "x": "A las AI les llevó unas 2.5x más tiempo completar sus objetivos. Más importante aún, una AI que interactúa con el juego podría avisar a los administradores de que están siendo atacados y darles tiempo para reaccionar."
+        }
+      ]
+    },
+    "games/pokemon-battleai-prediction": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+          "cap": "Pokémon Champions"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo de investigación encabezado por S M Abdulla Al Mamun, de la Universidad de Manchester (Reino Unido), publicó el 5 de diciembre en arXiv el artículo \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", sobre la AI de combate de Pokémon."
+        },
+        {
+          "t": "p",
+          "x": "La AI deduce información oculta a partir de datos públicos de tasa de uso, plantea 6 candidatos posibles y analiza el desarrollo hasta 6 turnos por delante antes de elegir una jugada. En cada etapa se usan reglas escritas por personas o modelos entrenados con registros de combates humanos."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Se verificó en Pokémon Showdown con las reglas OU de la 4.ª generación, en más de 8000 combates entre AI. Cambiar a modelos con mejores resultados en las pruebas apenas hizo más fuerte a la AI, y sustituir varios modelos a la vez por un conjunto nuevo redujo la tasa de victorias del 57.6% al 29.6%, una caída de 28 puntos. Incluso igualando aproximadamente el número de intentos, quedó 23.5 puntos por debajo."
+        },
+        {
+          "t": "p",
+          "x": "En cambio, usar un modelo en la etapa que decide qué candidatos de acción probar primero elevó la tasa de victorias 9.8 puntos frente a las reglas escritas por personas. El artículo concluye que lo que más claramente determinó la fuerza no fue el rendimiento de los modelos, sino la etapa en la que se usaban."
+        },
+        {
+          "t": "p",
+          "x": "Los experimentos se limitaron a 1 equipo enfrentado a AI del mismo linaje, y el artículo advierte que estas cifras no deben aplicarse directamente a las partidas clasificatorias."
+        }
+      ]
+    },
+    "games/cs2c-cuda-945kfps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El desarrollador Elliot Arledge presentó cs2.c, un proyecto de código abierto que recrea las mecánicas de juego y el motor de renderizado de Counter-Strike 2 con C, C++ y CUDA de NVIDIA, lo que permite a la GPU gestionar miles de entornos de juego independientes en paralelo. Admite siete mapas competitivos y 492 modelos 3D, recrea el movimiento, el retroceso de las armas y la física de las granadas, y usa un renderizador propio con trazado de rayos mediante OptiX 9."
+        },
+        {
+          "t": "p",
+          "x": "En una sola GPU NVIDIA RTX PRO 6000 Blackwell registró 944,606 FPS en Dust2 a 64 × 64. Es el rendimiento combinado de muchos entornos a una resolución mínima, equivalente a 29,519 simulaciones simultáneas de Dust2 a 32 FPS."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
+          "cap": "945,000 FPS en 4,096 entornos de renderizado paralelos a 64 × 64 con OptiX. Image credit: Elliot Arledge."
+        },
+        {
+          "t": "p",
+          "x": "El verdadero potencial del proyecto podría estar en la AI: en lugar de aprender una partida a la vez, proyectos como cs2.c permitirían que miles de jugadores virtuales acumulen experiencia de forma simultánea, lo que podría acelerar bastante el entrenamiento. Tiene licencia MIT (MIT-licensed) y no incluye recursos ni código fuente propiedad de Valve."
+        }
+      ]
+    },
+    "games/games-gpt63-neoncity-demo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-Feature.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GPT-6.3 Astra, recién lanzado por OpenAI, ya da que hablar en el desarrollo de juegos AI-assisted. En una publicación en X, el creador Shikhar (@xikhar) mostró un avance temprano de una demo de juego en Unreal Engine 5 de estilo Cyberpunk 2077-like, que al parecer armó en solo 12 horas usando GPT-6.3 Astra con Unreal Engine 5, Blender y la plataforma de AI generativa fal."
+        },
+        {
+          "t": "p",
+          "x": "Las imágenes muestran una ciudad futurista muy detallada, con edificios altísimos, letreros de neón, vehículos y un personaje en tercera persona; un avance posterior muestra la ciudad de noche, con calles mojadas y reflejos de colores."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPT-6.3-Game-2.jpg",
+          "cap": "La demo también incluye mecánicas de conducción y un entorno nocturno iluminado con neón. Crédito de la imagen: Shikhar (@xikhar)."
+        },
+        {
+          "t": "p",
+          "x": "Al preguntarle si usó paquetes de recursos del marketplace, Shikhar explicó que los personajes se modelaron con Tripo, una herramienta AI-powered de generación de recursos 3D, y que el resto de los recursos se crearon en Blender. La demo superó 1.3 millones de visualizaciones en X en cuestión de horas. En el plan 20x de OpenAI, dijo haber usado el 20% de su cuota con el esfuerzo de razonamiento Extra High y otro 30% en el modo Persistent tras un reinicio."
+        },
+        {
+          "t": "p",
+          "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
+        }
+      ]
     }
   }
 }

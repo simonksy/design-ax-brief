@@ -15841,6 +15841,140 @@
           "x": "RoborockやDreameはロボット掃除機に腕を付けた製品を披露しているが、NariyawalaによればDroidはロボット掃除機ではなく、Maticに取って代わるものでもない。形はヒューマノイドに近く、その背丈ならコーヒーテーブルやキッチンカウンターにも手が届くようだ。Droidは来月のCESでデビューする予定だ。"
         }
       ]
+    },
+    "gadgets/lg-2027-agentic-tvs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
+          "cap": "LG G5 OLED TV"
+        },
+        {
+          "t": "p",
+          "x": "AIがこれ以上増えることを望まない所有者もいるかもしれないが、LGは再びTV AIに大きく賭けている。LGによると、エージェントAIは2027 TVsの中心テーマであり、1月4日から8日までラスベガスで開くThe Previewで披露する。LGは、このAIが利用者の次の必要を先読みし、求められなくても手助けを提案できると説明する。ただし、モデル名や仕様、価格はまだ明らかにしておらず、AIをオフにできるかどうかも語っていない。"
+        },
+        {
+          "t": "p",
+          "x": "LGの2026 TVsはすでに複数のAIツールを積み重ねており、CES 2026の発表資料によれば、Microsoft CopilotとGoogle Geminiの両方を統合している。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "LG Preview 2027"
+        },
+        {
+          "t": "p",
+          "x": "Copilotの件は明らかな警告サインだ。2025年12月、webOSのアップデートで、所有者が削除できないCopilotのショートカットが追加された。1月のCircanaの調査では、デバイスに搭載されたAIを知っているU.S.の成人の35%が、それに関心がないと答えた。"
+        },
+        {
+          "t": "p",
+          "x": "LGは、多層構造のLG Shieldセキュリティ体制が体験全体を安全で信頼できるものにすると言うが、AIがどこでデータを処理するのかは説明していない。テキサス州も視聴データの収集をめぐってLGを提訴し、LGのU.S.法人は5月に和解した。和解により、2027年以降のモデルではセットアップ時に視聴データ契約に関するポップアップを表示することが求められる。"
+        },
+        {
+          "t": "p",
+          "x": "現時点でLGは、どの2027 TVsにエージェントAIが搭載されるのか、価格はいくらか、AIをオフにできるのかを明らかにしていない。"
+        }
+      ]
+    },
+    "gadgets/nova-lake-npu-hp-elitebook": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
+          "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
+        },
+        {
+          "t": "p",
+          "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
+        },
+        {
+          "t": "p",
+          "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+        },
+        {
+          "t": "p",
+          "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
+        },
+        {
+          "t": "p",
+          "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
+          "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
+        }
+      ]
+    },
+    "gadgets/gemini-lab-bestbuy-stores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Best Buyは昨日、Google Geminiを搭載したハードウェア向けの新たな「店内専用スペース」を設けると発表した。Googleとのこの「提携」は、Google NestとChromebooksの既存スペースを土台とするもので、後者は現在Googlebookのデスクとして使われている。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini Labは、買い物客に「毎日使うデバイス全体で、Geminiが計画、創作、遊び、作業の完了にどう役立つかを探る、もうひとつの方法」を提供することを目指す。デザイン面では、Google Storesと同じ木目調の雰囲気が見られる。"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "デモには、PixelスマートフォンやGooglebookをまたいだ旅行やイベントの計画、GooglebookのGeminiを使ってアイデアをゲームにすること、自然言語のプロンプトとNano Bananaによる写真の変換、Geminiで構築したGoogle Healthの体験などがある。"
+        },
+        {
+          "t": "p",
+          "x": "展示デバイスは「Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV、そしてHP、Dell、LenovoのGooglebooks」だ。"
+        },
+        {
+          "t": "p",
+          "x": "最初のGemini Labsは「ロサンゼルス、シカゴ、マイアミを含む一部のBest Buy店舗でオープンしており、年末までにさらに店舗が追加される」という。"
+        }
+      ]
+    },
+    "gadgets/hdcp-firmware-keys-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6.jpg",
+          "cap": "画像提供：Samsung"
+        },
+        {
+          "t": "p",
+          "x": "HDMI接続のコピー保護であるHDCP 2.xが、Samsung、LG、Asusのモニターファームウェアから抽出された秘密鍵によって破られた。Xusheng LiがBinary Ninjaのブログで詳しく説明している。彼のAIエージェントは303のモニター機種向けの814のファームウェアイメージを調べ、12個の秘密鍵を発見した。これらの鍵とモニターを装う開発ボードを組み合わせれば、保護された映像を復号できる。"
+        },
+        {
+          "t": "p",
+          "x": "Vector 35に所属するLiは、HDCPを破るつもりはなかった。ChatGPTを使った最初の試みは、モニターがスマートTVsのように画面の内容を報告しているかを確かめるためだった。ハンドシェイク試験で、Pixio PX278 WaveとSamsung U32J590が流出した鍵を使っていることが確認された。Pixioは修正に取り組んでいる。"
+        },
+        {
+          "t": "p",
+          "x": "HDCP 2.xにはLC128も必要だ。これは全デバイスが共有する16バイトの秘密値である。エージェントはその入手のため、中古のOnePlus 7 Proを約5.5時間でルート化した。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/FQ4FY557Um5pEZqhqHHDXM.png",
+          "cap": "画像提供：Tom's Hardware"
+        },
+        {
+          "t": "p",
+          "x": "Liはその後、エージェントにAMD/Xilinx ZCU104 FPGAボードへHDCPをゼロから実装させ、24時間以上を要した。12個の鍵はすべて検証を通過し、LiによればSafariでNetflixを4K で取り込むこともできたという。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/ozmUhRYB48wq4wofAyymh6.jpg"
+        },
+        {
+          "t": "p",
+          "x": "鍵は一つも失効しておらず、DCPはLiへの回答を拒んだ。この12個を無効化すれば、これらのモニターの正規の所有者が、合法的な4K などの保護された再生をできなくなる可能性がある。"
+        }
+      ]
     }
   }
 }

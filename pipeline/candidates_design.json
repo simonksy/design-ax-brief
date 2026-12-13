@@ -1,178 +1,169 @@
 {
- "section": "design",
- "now_iso": "2026-12-12T22:00:42Z",
- "window_hours": 72,
- "items": [
-  {
-   "title": "The app is the benchmark",
-   "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-   "source": "Lovable",
-   "category": "figma",
-   "published_iso": "2026-12-11T12:00:00Z",
-   "excerpt": "Lovable explains LovaBench, its internal benchmark that has agents build full apps, test them in a real browser, and compare model scores against real user feedback to decide which models power its prompt-to-app builder.",
-   "og_image": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1"
-  },
-  {
-   "title": "Playground is expanding to more countries and languages around the world",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "source": "Google Blog",
-   "category": "figma",
-   "published_iso": "2026-12-10T17:00:00Z",
-   "excerpt": "Google Playground, its no-code tool for building and sharing browser games from prompts, expands to 30+ new countries and 40+ languages.",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png"
-  },
-  {
-   "title": "I fear for the future of Adobe and Canva, and here's why",
-   "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
-   "source": "Creative Bloq",
-   "category": "figma",
-   "published_iso": "2026-12-12T11:10:36Z",
-   "excerpt": "Adobe and Canva keep plugging their tools into ChatGPT, Claude and Copilot as connectors; Creative Bloq asks whether designers will eventually stop opening the apps at all. Opinion piece.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg"
-  },
-  {
-   "title": "Temp love: why de-slopping comes too late",
-   "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc",
-   "source": "UX Collective",
-   "category": "figma",
-   "published_iso": "2026-12-09T22:01:28Z",
-   "excerpt": "Like film editors falling for temp music, designers anchor on the AI's first mockup; the author runs a test with Claude to show why cleaning up AI 'slop' after the fact comes too late in the design process. Essay.",
-   "og_image": "https://cdn-images-1.medium.com/max/1024/1*Q_OQxWYIjlItWzni8xAW6Q.jpeg"
-  },
-  {
-   "title": "Design, meet the lawyers",
-   "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b",
-   "source": "UX Collective",
-   "category": "tokens",
-   "published_iso": "2026-12-10T20:35:42Z",
-   "excerpt": "With the EU's proposed Digital Fairness Act and agents increasingly building what users see, designers now carry legal deliverables; the author argues DesignOps should own them and grow into 'RegOps'. Essay.",
-   "og_image": "https://cdn-images-1.medium.com/max/1023/0*y4iNZgc9eEWWkEw3"
-  },
-  {
-   "title": "Hi3D Releases V3.0 Flash, a Faster Model Built for 3D Printing and Rapid Prototyping",
-   "url": "https://80.lv/articles/hi3d-releases-v3-0-flash-a-faster-model-built-for-3d-printing-and-rapid-prototyping/",
-   "source": "80 Level",
-   "category": "render",
-   "published_iso": "2026-12-10T12:20:00Z",
-   "excerpt": "Hi3D's new V3.0 Flash model generates a complete 3D geometry mesh in about 18 seconds on average; the team pitches it for checking proportion and structure before printing.",
-   "og_image": "https://cdn.80.lv/api/upload/meta/51393/images/6b1a68df08b2e/contain_1200x630.png"
-  },
-  {
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-   "source": "The Decoder",
-   "category": "render",
-   "published_iso": "2026-12-12T12:41:15Z",
-   "excerpt": "Ai2 released Molmo 3, an open vision model that estimates distances, surface orientation and detects objects in 3D; its 4B and 8B versions beat much larger API models on spatial benchmarks.",
-   "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg"
-  },
-  {
-   "title": "Google's SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "source": "The Verge",
-   "category": "workflow",
-   "published_iso": "2026-12-11T23:13:05Z",
-   "excerpt": "Google's SynthID Detector now also reads C2PA Content Credentials, giving creators and reviewers more provenance data for spotting AI-generated images and video.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&w=1200"
-  },
-  {
-   "title": "Siemens updates Designcenter with industrial AI tools",
-   "url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/",
-   "source": "Engineering.com",
-   "category": "cad",
-   "published_iso": "2026-12-10T12:15:43Z",
-   "excerpt": "Siemens' Designcenter (NX) update adds MCP-based connectivity, domain-scoped AI agents and browser-based engineering access for product development workflows.",
-   "og_image": null
-  },
-  {
-   "title": "Garbage In, Accurate Parts Out: Tripo's Polipop Turned My Rough Sketch Into an Accurate Printable File",
-   "url": "https://all3dp.com/4/tripo-launches-polipop-an-ai-agent-that-promises-print-ready-parts-for-your-printer/",
-   "source": "All3DP",
-   "category": "cad",
-   "published_iso": "2026-12-10T15:14:56Z",
-   "excerpt": "Tripo launched Polipop, an AI agent that turns rough sketches and prompts into dimensionally accurate, print-ready parts; All3DP tested it on a hand-drawn sketch.",
-   "og_image": "https://i.all3dp.com/workers/images/fit=scale-down,w=1200,h=675,quality=79,gravity=0.5x0.5,format=auto/wp-content/uploads/2026/12/10151316/polipop.jpg"
-  },
-  {
-   "title": "VoxelMatters review: Meshy part 2, it's time to get down to business with AI 3D modeling",
-   "url": "https://www.voxelmatters.com/voxelmatters-review-meshy-part-2-its-time-to-get-down-to-business-with-ai-3d-modeling/",
-   "source": "VoxelMatters",
-   "category": "cad",
-   "published_iso": "2026-12-11T09:22:39Z",
-   "excerpt": "VoxelMatters' second Meshy 7 review takes AI 3D generation into real client work, ending every test in a printed object, starting with 30 hand-shaped bread baskets ordered by a restaurant.",
-   "og_image": "https://www.voxelmatters.com/wp-content/uploads/2026/12/Meshy_review2_Meshy-sample-pelican.png"
-  },
-  {
-   "title": "Start building audio experiences for intelligent eyewear today",
-   "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
-   "source": "Android Developers Blog",
-   "category": "vr",
-   "published_iso": "2026-12-10T00:00:00Z",
-   "excerpt": "Android XR opens audio-first app development for the Gemini-powered intelligent eyewear (Gentle Monster and Warby Parker collections now on sale), using familiar Android tools and code patterns.",
-   "og_image": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
-  },
-  {
-   "title": "Sans AI font reads as \"complete nonsense\" for machine learning",
-   "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
-   "source": "Dezeen",
-   "category": "workflow",
-   "published_iso": "2026-12-10T06:00:00Z",
-   "excerpt": "Type studio Public Letters (with RMIT) developed Sans AI, a typeface legible to humans but designed to be indecipherable to AI scrapers and OCR.",
-   "og_image": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2.jpg"
-  },
-  {
-   "title": "믹스폰트, AI 이미지 속 어긋난 글자를 서체로 만든 '슬롭 산스'",
-   "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
-   "source": "디자인 나침반",
-   "category": "workflow",
-   "published_iso": "2026-12-11T01:00:00Z",
-   "excerpt": "Mixfont hand-drew 'Slop Sans', a typeface built from the off-kilter lettering typical of AI-generated posters, pitched as 'AI's favorite font, now for humans'.",
-   "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
-  },
-  {
-   "title": "새 디자인 직군 생기나… JYP 자회사, 'AI 에이전트 경험 디자이너' 채용",
-   "url": "https://ditoday.com/%ec%83%88-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%a7%81%ea%b5%b0-%ec%83%9d%ea%b8%b0%eb%82%98-jyp-%ec%9e%90%ed%9a%8c%ec%82%ac-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b2%bd%ed%97%98-%eb%94%94/",
-   "source": "디지털 인사이트",
-   "category": "workflow",
-   "published_iso": "2026-12-11T07:44:47Z",
-   "excerpt": "JYP Entertainment's tech subsidiary Blue Garage began hiring an 'AI Artist / Agent Experience Designer' to design AI agents' behavior and relationship experience, a new design role emerging in Korea.",
-   "og_image": "https://ditoday.com/wp-content/uploads/2026/12/optimize.webp"
-  },
-  {
-   "title": "'생성'에서 '제작'으로… 디지털 에이전시가 본 영상 AI의 현주소",
-   "url": "https://ditoday.com/%ec%83%9d%ec%84%b1%ec%97%90%ec%84%9c-%ec%a0%9c%ec%9e%91%ec%9c%bc%eb%a1%9c-%eb%94%94%ec%a7%80%ed%84%b8-%ec%97%90%ec%9d%b4%ec%a0%84%ec%8b%9c%ea%b0%80-%eb%b3%b8/",
-   "source": "디지털 인사이트",
-   "category": "workflow",
-   "published_iso": "2026-12-10T08:40:53Z",
-   "excerpt": "Digital agency Emotion Global walks through its icon-video production case: using video AI for source exploration, scene edits and reference-based generation, and what designers must now plan and QA. Agency-contributed case study.",
-   "og_image": "https://ditoday.com/wp-content/uploads/2026/12/ditoday-158880.png"
-  },
-  {
-   "title": "Turn a Rough Sketch into Editable Vector Art Fast in Illustrator | Adobe Creative Cloud",
-   "url": "https://www.youtube.com/watch?v=RxcsxlYCbIE",
-   "source": "Adobe Creative Cloud (YouTube)",
-   "category": "social",
-   "published_iso": "2026-12-11T19:00:49Z",
-   "excerpt": "Adobe tutorial: Illustrator's Concept to Vector reads a rough pencil sketch and generates clean, editable vectors (Style and Match Reference controls), then Firefly Boards mocks the character onto real-world products.",
-   "og_image": "https://i.ytimg.com/vi/RxcsxlYCbIE/maxresdefault.jpg"
-  },
-  {
-   "title": "Build with full context using Code Layers and Specs",
-   "url": "https://www.youtube.com/watch?v=ZjnmbxmmfPM",
-   "source": "Figma (YouTube)",
-   "category": "social",
-   "published_iso": "2026-12-11T01:00:20Z",
-   "excerpt": "Figma walkthrough of Specs and code layers: gathering research and requirements on the canvas, prototyping a feature with code layers, refining interaction states and handing off with technical context.",
-   "og_image": "https://i.ytimg.com/vi/ZjnmbxmmfPM/maxresdefault.jpg"
-  },
-  {
-   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-   "source": "Two Minute Papers (YouTube)",
-   "category": "social",
-   "published_iso": "2026-12-10T09:22:15Z",
-   "excerpt": "Two Minute Papers breaks down NeDo, an NVIDIA-linked neural method that dramatically speeds up physics simulation for games and interactive 3D.",
-   "og_image": "https://i.ytimg.com/vi/BsfkD3cw1fU/maxresdefault.jpg"
-  }
- ]
+  "section": "design",
+  "now_iso": "2026-12-13T22:00:38Z",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "Chaos buys Finch, enters AEC agentic AI design tool market",
+      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
+      "source": "Architosh",
+      "category": "cad",
+      "published_iso": "2026-12-13T20:27:03+00:00",
+      "excerpt": "Chaos acquired ArchFinch, maker of Finch, generative AI building-design software that turns a client brief and a firm's standards into design options scored live against room data, unit mix and pro forma targets; Chaos plans to fold it into Enscape so architects can generate, evaluate and experience options in one platform.",
+      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+    },
+    {
+      "title": "VoxelMatters review: Meshy part 2, getting down to business with AI 3D modeling (Meshy 7.5, Meshy Agent)",
+      "url": "https://www.voxelmatters.com/voxelmatters-review-meshy-part-2-its-time-to-get-down-to-business-with-ai-3d-modeling/",
+      "source": "VoxelMatters",
+      "category": "cad",
+      "published_iso": "2026-12-11T09:31:00+00:00",
+      "excerpt": "Hands-on test of Meshy 7.5, the latest flagship model, generating printable full-colour models from photos and ideas, plus the Meshy Agent desktop beta that writes code, designs parts to exact dimensions and sends jobs straight to a slicer.",
+      "og_image": "https://www.voxelmatters.com/wp-content/uploads/2026/12/Ornate-Three-Kings-Figurines-1-780x470.jpg"
+    },
+    {
+      "title": "Cintoo launches AI Studio and MCP connector to link engineering drawings with 3D scans",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
+      "source": "Robotics & Automation News",
+      "category": "cad",
+      "published_iso": "2026-12-11T19:52:39+00:00",
+      "excerpt": "Cintoo introduced AI Studio and a Model Context Protocol connector so industrial teams can connect P&ID engineering drawings with 3D reality-capture scans of their facilities and query them through AI assistants. (Off-list outlet: cad on-list feeds had no fresh item on this.)",
+      "og_image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+    },
+    {
+      "title": "Mixfont's 'Slop Sans' turns the warped lettering of AI-generated images into a typeface",
+      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
+      "source": "Design Compass",
+      "category": "render",
+      "published_iso": "2026-12-11T01:00:00+00:00",
+      "excerpt": "Mixfont hand-drew 'Slop Sans', a typeface built from the off-kilter letterforms typical of AI-made posters, pitched as 'AI's favourite font, now for humans'; each glyph was designed and reviewed by hand to keep the skewed proportions.",
+      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+    },
+    {
+      "title": "Sans AI: RMIT and Public Letters' typeface that hides text from AI scrapers",
+      "url": "https://design.co.kr/article/184776/",
+      "source": "Design+ (디자인플러스)",
+      "category": "workflow",
+      "published_iso": "2026-12-11T12:00:00+09:00",
+      "excerpt": "RMIT University and Helsinki type studio Public Letters (with the Australian Writers' Guild and TBWA Melbourne) released Sans AI, which remaps glyphs to randomized Unicode per document via a Chrome extension/converter so humans read clean text while scrapers get gibberish. (Off-list outlet; story widely covered 12-11.)",
+      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11102006/20261211012005-typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-1800.jpg"
+    },
+    {
+      "title": "Gentle Monster, Samsung and Google sketch the future of eyewear (Intelligent Eyewear design analysis)",
+      "url": "https://design.co.kr/article/184826/",
+      "source": "Design+ (디자인플러스)",
+      "category": "vr",
+      "published_iso": "2026-12-13T07:00:00+09:00",
+      "excerpt": "Design analysis of the Google x Samsung x Gentle Monster 'Intelligent Eyewear Collection': how Gemini AI glasses try to challenge Meta's 94% share of display-less AI glasses by leading with fashion-eyewear design. Note: gadgets carded the product launch 12-10/12-11 - cross-section dup risk; only the design angle is new.",
+      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11134204/20261211044202-08.jpg"
+    },
+    {
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "category": "vr",
+      "published_iso": "2026-12-13T21:51:05+00:00",
+      "excerpt": "Roundup of Apple's expected 2027 hardware for the iPhone's 20th anniversary, including first smart glasses. Speculative/rumour piece; weak design hook - low priority.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "title": "Sitepeel turns any website into a DESIGN.md your AI agent can follow",
+      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
+      "source": "DEV Community",
+      "category": "tokens",
+      "published_iso": "2026-12-13T17:36:25Z",
+      "excerpt": "Sitepeel (Product Hunt, Dec 13) is a free DESIGN.md generator that measures tokens from a live page, ships 409 ready-made brand files, a 15-tool Chrome extension and a free MCP server so coding agents reproduce a site's design system.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+    },
+    {
+      "title": "Why prose-only DESIGN.md files drift after 3 prompts in Claude Code (and the 4-file pattern that stops it)",
+      "url": "https://dev.to/revvylab/why-prose-only-designmd-files-drift-after-3-prompts-in-claude-code-and-the-4-file-pattern-that-2i6i",
+      "source": "DEV Community",
+      "category": "tokens",
+      "published_iso": "2026-12-12T15:38:55Z",
+      "excerpt": "Practitioner write-up on why design rules written as prose drift when Claude Code, Cursor or Lovable build frontend screens, and a four-file token/component pattern that keeps AI-generated UI on-system. Tutorial-grade; not a product release.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv66r6bcmqrodksk5xedc.jpg"
+    },
+    {
+      "title": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+      "url": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+      "source": "DEV Community",
+      "category": "workflow",
+      "published_iso": "2026-12-13T14:00:00Z",
+      "excerpt": "A former 10Planet principal designer distils lessons on designing agent products for delegation - approval points, progress visibility and handing control back to users. Essay; republished from ayurchenko.xyz.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz9h7vktzpe18fo4x5enu.jpg"
+    },
+    {
+      "title": "How learning about code changed the way I design with AI",
+      "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-13T00:33:37Z",
+      "excerpt": "UX Collective essay on how a designer's grasp of code changed the way they prompt and collaborate with AI build tools. Member-preview; date from the publication RSS (page Cloudflare-blocked).",
+      "og_image": null
+    },
+    {
+      "title": "AI won't tell you what you need to hear. Your idea sucks.",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-13T00:26:12Z",
+      "excerpt": "Critique of synthetic-user research tools (e.g. Listen Labs' 'user research without the user'): AI can run interviews but misses the moment a real participant starts revealing what matters. Opinion; date from publication RSS.",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*2wTdax0ET20HKT4nFta0vw.jpeg"
+    },
+    {
+      "title": "I fear for the future of Adobe and Canva, and here's why",
+      "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-12-12T11:10:36Z",
+      "excerpt": "Adobe and Canva keep plugging their tools into ChatGPT, Claude, Copilot and Meta Muse; the column asks whether designers will eventually stop opening the apps at all. Opinion, follows the Adobe-for-Muse/Copilot/Claude connector story carded 12-11.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg"
+    },
+    {
+      "title": "GPT-6.3 Astra: native video/audio understanding and storyboard-based video editing",
+      "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
+      "source": "CineD",
+      "category": "render",
+      "published_iso": "2026-12-13T10:51:15+00:00",
+      "excerpt": "What GPT-6.3 Astra's direct video and audio input means for editors: logging footage and storyboard-based edits. Note: Astra launch carded in develop 12-12 and games 12-13; only the video-editing angle is new. Off-list outlet.",
+      "og_image": "https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg"
+    },
+    {
+      "title": "Higgsfield: Draft Mode lands in Seedance 2.5 as a 480p quality option",
+      "url": "https://higgsfield.ai/creator-hub/changelog",
+      "source": "Higgsfield",
+      "category": "render",
+      "published_iso": "2026-12-11T00:00:00Z",
+      "excerpt": "Higgsfield's Dec 11 changelog adds Draft Mode to Seedance 2.5 as a 480p setting for testing ideas before a full-quality render (Higgsfield promoted a year of unlimited 480p drafts at zero credits). Minor feature; changelog shows date only.",
+      "og_image": "https://static.higgsfield.ai/public/thumbnail/default.jpg"
+    },
+    {
+      "title": "Turn a Rough Sketch into Editable Vector Art Fast in Illustrator (Concept to Vector)",
+      "url": "https://www.youtube.com/watch?v=RxcsxlYCbIE",
+      "source": "Adobe Creative Cloud (YouTube)",
+      "category": "social",
+      "published_iso": "2026-12-11T11:00:49-08:00",
+      "excerpt": "Adobe demo: Illustrator's Concept to Vector reads a rough pencil drawing and generates clean, editable vector art instead of tracing line by line.",
+      "og_image": "https://i.ytimg.com/vi/RxcsxlYCbIE/maxresdefault.jpg"
+    },
+    {
+      "title": "AI News: 5 Things That Blew My Mind This Week",
+      "url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+      "source": "Matt Wolfe (YouTube)",
+      "category": "social",
+      "published_iso": "2026-12-11T12:15:34-08:00",
+      "excerpt": "Matt Wolfe's weekly AI roundup (Nano Banana 3, GPT-6.3 Astra and other launches). General AI news; design hook is the image-model segments.",
+      "og_image": "https://i.ytimg.com/vi/4jnAd8OTUCg/maxresdefault.jpg"
+    },
+    {
+      "title": "Latest Insane Updates That Changed How I Use Claude",
+      "url": "https://www.youtube.com/watch?v=QRmXjzWfMAo",
+      "source": "The AI Advantage (YouTube)",
+      "category": "social",
+      "published_iso": "2026-12-11T12:00:35-08:00",
+      "excerpt": "The AI Advantage walks through recent Claude updates and how they changed his workflow. Generic AI-tools video; weak design hook.",
+      "og_image": "https://i.ytimg.com/vi/QRmXjzWfMAo/maxresdefault.jpg"
+    }
+  ]
 }
