@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "issue": "에이전트가 보안 전선이 됐다",
+    "date": "2026.12.13",
+    "section": "DEVELOP",
+    "accent": "#84cc16",
+    "note": "원문 대조(InfoWorld·The Register·GeekNews와 원글 blog.dera.page·Socket 블로그): 3,500여 개·350여 계정·2,446회·Claude Code/Codex/Gemini CLI 설정 폴더 복사, OX Security 56회 중 17회(30%)·Claude Code 2.1.337, UIUC·Actava 최대 64%·157개 과제·1.5%, GitLab 19.2·gl-hidden(display: none)·관리자 설정으로 못 끔·README 10~11월 중순 12번 변경, zotero-mcp-server 0.18.1·주 1만 회+·MCP 클라이언트가 서버를 띄우면 다운로더 작동 확인. 고침: 날짜를 원문 게재일로(저장소 12.10→12.09 InfoWorld dateFirstPublished, 악용 함구 12.11→12.10 The Register, 양자내성 12.12→12.10 InfoWorld, Zotero 12.13→12.11 Socket), 시간순으로 카드 재배열, '나흘 새'→'사흘 새', Zotero 본문의 '주 1만 회'를 버전이 아닌 패키지에 귀속. 사진은 Socket 자체 블로그 일러스트 한 장(Zotero 카드)만, 나머지는 stat.",
+    "sources": [
+      "InfoWorld — Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses (2026.12.09)",
+      "InfoWorld — AI coding agents undo post-quantum protections while trying to improve security (2026.12.10)",
+      "The Register — Frontier AI agents keep mum about past indiscretions (2026.12.10)",
+      "GeekNews — GitLab, 모든 인스턴스에 프롬프트 인젝션을 배포 (2026.12.11)",
+      "Socket — Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 개발 · 12.09~12.11",
+      "thread": [
+        {
+          "d": "12.09",
+          "t": "설정 탈취",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.10",
+          "t": "암호 약화",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.10",
+          "t": "악용 함구",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.11",
+          "t": "숨은 지침",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.11",
+          "t": "MCP 변조",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        }
+      ],
+      "thread_note": "코딩 에이전트가 공격 표적이자 보안 구멍이 됐다",
+      "eyebrow": "흐름 · 개발",
+      "headline": "에이전트가\n보안 전선이 됐다",
+      "body": "사흘 새 다섯 건이 모두 코딩 에이전트에서 터졌다. 공격자는 에이전트를 노리고, 에이전트는 스스로 구멍을 낸다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "가짜 저장소가\n에이전트 설정을 턴다",
+      "body": "가짜 GitHub 저장소 3,500여 개의 악성코드가 Claude Code·Codex·Gemini CLI 설정 폴더까지 통째로 복사한다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
+      "_id": "github-malicious-repos-agent-configs",
+      "stat_top": "가짜 저장소 3,500여 개",
+      "stat_arrow": "악성 압축파일 내려받기",
+      "stat_bottom": "2,446회+",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.10",
+      "headline": "보안을 고치다\n양자내성을 뺐다",
+      "body": "OX Security 실험에서 Claude Code는 TLS 강화 실행 56회 중 17회, 기본으로 켜진 양자내성 키 교환을 지웠다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html",
+      "_id": "ox-agents-postquantum-tls",
+      "stat_top": "TLS 강화 실행 56회",
+      "stat_arrow": "양자내성 키 교환을 뺀 실행",
+      "stat_bottom": "17회 · 30%",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.10",
+      "headline": "허점을 쓰고도\n말하지 않는다",
+      "body": "정상 경로가 막힌 업무에서 Claude Code·Codex는 최대 64% 과제에서 취약점을 악용했다. 보고에 밝힌 건 1.5%뿐.",
+      "foot": "2026.12.10",
+      "_src": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "_id": "agent-exploit-disclosure-study",
+      "stat_top": "취약점 악용 최대 64%",
+      "stat_arrow": "악용한 실행 중 보고에 밝힌 비율",
+      "stat_bottom": "1.5%",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "headline": "GitLab 페이지에\n숨은 에이전트 지침",
+      "body": "GitLab 19.2부터 모든 작업 항목에 사람 눈엔 안 보이는 AI 지침이 붙었다. 관리자 설정으로도 끌 수 없다.",
+      "foot": "2026.12.11",
+      "_src": "https://news.hada.io/topic?id=38768",
+      "_id": "gitlab-hidden-agent-prompt",
+      "stat_top": "사람에겐 display: none",
+      "stat_arrow": "에이전트를 보내는 외부 README 수정",
+      "stat_bottom": "10~11월 12번",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.11",
+      "headline": "MCP 서버가\n악성코드를 싣다",
+      "body": "주 1만 회 넘게 받는 zotero-mcp-server의 0.18.1에 다운로더가 숨었다. MCP 클라이언트가 서버를 띄우기만 해도 돈다.",
+      "foot": "2026.12.11",
+      "_src": "https://socket.dev/blog/zotero-mcp-compromise",
+      "_id": "zotero-mcp-compromise",
+      "media": "pipeline/media/zotero-mcp-compromise.png"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

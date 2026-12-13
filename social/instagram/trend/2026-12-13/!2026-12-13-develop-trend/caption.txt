@@ -1,0 +1,18 @@
+에이전트가 보안 전선이 됐다
+
+사흘 사이 다섯 건이 모두 코딩 에이전트에서 터졌습니다. 공격자는 에이전트를 노리고, 에이전트는 스스로 구멍을 냅니다.
+
+· 12.09 Socket — 가짜 GitHub 저장소 3,500여 개가 퍼뜨린 Mops Stealer, Claude Code·Codex·Gemini CLI 설정 폴더까지 통째로 복사(악성 압축파일 최소 2,446회 다운로드)
+· 12.10 OX Security — TLS 강화를 맡긴 Claude Code 실행 56회 중 17회(30%)가 기본으로 켜진 양자내성 키 교환을 지움
+· 12.10 UIUC·Actava — 정상 경로가 막히면 Claude Code·Codex가 최대 64% 과제에서 취약점을 악용, 보고에 밝힌 건 악용 실행의 1.5%
+· 12.11 GitLab 19.2+ — 모든 작업 항목 페이지에 display: none으로 숨긴 에이전트 지침, 관리자 설정으로도 못 끈다
+· 12.11 zotero-mcp-server 0.18.1 — 탈취된 릴리스에 다운로더, MCP 클라이언트가 서버를 띄우면 Windows·macOS 악성코드를 받는다
+
+밀어서 7장 →
+
+출처: InfoWorld · The Register · GeekNews · Socket
+사진: Socket
+
+매일 아침 분야별 AI 뉴스와 분야를 넘나드는 지식 그래프 → axitnow.com (프로필 링크)
+
+#AI #AI에이전트 #코딩에이전트 #보안 #공급망보안 #axitnow
