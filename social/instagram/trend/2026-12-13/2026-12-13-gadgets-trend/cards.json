@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "AI 안경, 매장에 깔리다",
+    "date": "2026.12.12",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문 4건 대조: 날짜를 원문 기준으로 고침(Google 12.11→12.10, Xiaomi 12.11→12.10(Gizmochina 게재일), Rokid 12.13→12.11; 삼성은 기사 12.08·출시 12.10). 수치 65만~70만원·5개 매장, 70개 이상 언어, 2,799위안(약 $420)·16시간, Rokid 가격·출시일 미정 확인. 삼성 국내판과 Google 미국판은 같은 제품. Xiaomi는 사진 대신 stat.",
+    "sources": [
+      "전자신문 — 삼성·젠틀몬스터 'AI 안경' 10일 출격...통역·사물인식 성능 놀라워 (2026.12.08)",
+      "Google Blog — 10 things to try with intelligent eyewear (2026.12.10)",
+      "Gizmochina — Xiaomi AI Glasses Pro launches with 4K recording and eye tracking (2026.12.10)",
+      "9to5Google — Rokid Color glasses channel Even Realities and Meta features (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 가젯 · 12.10~12.11",
+      "thread": [
+        {
+          "d": "12.10",
+          "t": "국내 출시",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.10",
+          "t": "미국 판매",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.10",
+          "t": "샤오미",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.11",
+          "t": "컬러 렌즈",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "AI 안경이 시제품을 지나 매장 진열대에 올랐다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "AI 안경,\n매장에 깔리다",
+      "body": "한 건씩 보면 신제품 소식이다. 그런데 이틀 사이 한국·미국·중국에서 판매가 열리고 다음 세대 시제품까지 나왔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "삼성 AI 안경,\n국내 매장에",
+      "body": "삼성·구글이 만들고 젠틀몬스터가 디자인했다. 10일 국내 5개 매장에서 판매를 시작했고 값은 65만~70만원이다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.etnews.com/20261208000346",
+      "_id": "samsung-gentlemonster-glasses-launch",
+      "media": "pipeline/media/samsung-gentlemonster-glasses-launch.png"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "같은 안경,\n미국에서도",
+      "body": "Google도 같은 날 온라인과 Warby Parker 등 매장에서 판매를 열었다. 70개 이상 언어를 실시간 번역한다.",
+      "foot": "2026.12.10",
+      "_src": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "_id": "google-eyewear-us-onsale",
+      "video": "pipeline/media/google-eyewear-us-onsale.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.10",
+      "headline": "중국은 카메라\n안경으로",
+      "body": "Xiaomi AI Glasses Pro는 4K 녹화, 시선 추적, 홍채 결제를 넣었다. 한 번 충전에 최대 16시간 간다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+      "_id": "xiaomi-glasses-pro-launch",
+      "stat_top": "중국 판매가",
+      "stat_arrow": "4K·시선 추적·홍채 결제",
+      "stat_bottom": "2,799위안",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.11",
+      "headline": "다음은 렌즈\n속 컬러 화면",
+      "body": "Rokid Color는 양쪽 렌즈에 컬러 화면을 넣고 제스처 링을 더했다. 곧 Kickstarter에 오르지만 가격·출시일은 아직이다.",
+      "foot": "2026.12.11",
+      "_src": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "_id": "rokid-color-glasses",
+      "media": "pipeline/media/rokid-color-glasses.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

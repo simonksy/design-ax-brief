@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "issue": "단백질 AI, 구조 다음을 묻다",
+    "date": "2026.12.12",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 3건 대조(Nature MI 초록·DeepMind 블로그·EurekAlert), phys.org는 차단돼 12-09 수집 기록의 원문 요약으로 확인. 날짜를 원문 게재일로 고침(ViSNet 12.09→12.07 온라인, pCoMole 12.12→12.08, Kinome 12.11→12.10, CoEVFold 12.09→12.03 수집기록 게재일). 수치 50%+·4%·AI 설계 2개 빛남/손 설계 실패·1억5천만·6종·상위 12 vs 33·30단위 고리 확인. 스틸은 CoEVFold 한 장만, Kinome은 영상, 나머지 stat.",
+    "sources": [
+      "Phys.org — Free tool uses clues from evolution to check AI predictions of protein shapes (2026.12.03)",
+      "Nature Machine Intelligence — Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA (2026.12.07)",
+      "EurekAlert! — Using AI to shrink the molecules behind modern medicine (2026.12.08)",
+      "Google DeepMind — AlphaFold Kinome: Mapping the internal wiring of the cell (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 12.03~12.10",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "검산",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.07",
+          "t": "움직임",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.08",
+          "t": "축소 설계",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.10",
+          "t": "배선도",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "단백질 AI가 구조 예측 한 장을 넘어 검산·움직임·설계·배선도로 번진다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "단백질 AI,\n구조 다음을 묻다",
+      "body": "한 건씩 보면 서로 다른 도구다. 이어 보면 AlphaFold가 준 구조 한 장 너머를 일주일 사이 네 방향에서 파고들었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "AI가 낸 구조,\n진화로 검산하다",
+      "body": "Warwick의 CoEVFold는 AlphaFold 3가 온전히 못 그린 포자 채널을 공진화로 짚어, 실험과 같은 30단위 고리를 찾았다.",
+      "foot": "2026.12.03",
+      "_src": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+      "_id": "coevfold-warwick-alphafold-check",
+      "media": "pipeline/media/coevfold-warwick-alphafold-check.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "정지 화면에서\n움직임으로",
+      "body": "ViSNet-PIMA는 장거리 전기적 상호작용을 익혀, 단백질이 접히고 풀리는 시뮬레이션의 에너지·힘 오차를 절반 넘게 줄였다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.nature.com/articles/s42256-026-01367-w",
+      "_id": "visnet-pima-biomolecular-forcefield",
+      "stat_top": "기존 AI2BMD 대비",
+      "stat_arrow": "단백질 에너지·힘 오차",
+      "stat_bottom": "50%+ 감소",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "기능은 두고\n크기만 깎는다",
+      "body": "Penn·Duke의 pCoMole. GFP를 약 4% 줄인 AI 설계 두 개는 빛났고, 손으로 줄인 판은 제대로 빛나지 않았다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.eurekalert.org/news-releases/1154710",
+      "_id": "pcomole-protein-shrink",
+      "stat_top": "AI 설계 2개 · 손 설계 1개",
+      "stat_arrow": "모두 약 4% 짧게",
+      "stat_bottom": "AI 설계만 빛났다",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "구조에서\n세포 배선도로",
+      "body": "AlphaFold 3 기반 Kinome이 6종 키나아제 신호 예측 1억5천만여 건을 공개했다. 정답 후보는 대개 상위 12위 안.",
+      "foot": "2026.12.10",
+      "_src": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "_id": "alphafold-kinome-atlas",
+      "video": "pipeline/media/alphafold-kinome-atlas.mp4"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

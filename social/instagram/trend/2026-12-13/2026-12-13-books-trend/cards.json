@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "몰래 쓴 AI, 줄줄이 드러나다",
+    "date": "2026.12.12",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 4건 대조: 한겨레 12.09(가짜 번역가 김주헌·저자 콜린 우다드 몰랐다·7일 판매 중단), 동아 12.09(강성민·이은혜 공동대표 사과, 윤리 규정·AI 업무 기준 마련까지 신간 출고 중지), 뉴시스 12.11(재단 이사장 사임, 2025년 3월 제8대 선임, 인용문), 경향 12.11(가톨릭출판사 '작은 은총들' 초교에 없던 AI 삽화 25장). 사진은 '김주헌 옮김'이 찍힌 표지 한 장만 쓰고 나머지는 stat/quote.",
+    "sources": [
+      "한겨레 — [단독] AI로 '딸깍 번역', 김○○ 가짜 번역가…저자도 몰랐다 (2026.12.09)",
+      "동아일보 — AI 번역 은폐한 출판사 글항아리 \"신간 출간 중단…속죄할 것\" (2026.12.09)",
+      "뉴시스 — [단독]'AI 번역 은폐' 글항아리 대표, 출판도시문화재단 이사장 사임 (2026.12.11)",
+      "경향신문 — [단독]소설가 김금희 \"가톨릭출판사가 AI 삽화 무단 사용, 계약 해지 요구\" (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 책 · 12.09~12.12",
+      "thread": [
+        {
+          "d": "12.09",
+          "t": "가짜 역자",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.10",
+          "t": "출간 중단",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.12",
+          "t": "대표 사임",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.12",
+          "t": "AI 삽화",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "출판사가 작가·독자 몰래 쓴 AI가 한 주 새 잇달아 드러났다",
+      "eyebrow": "흐름 · 책",
+      "headline": "몰래 쓴 AI,\n줄줄이 드러나다",
+      "body": "한 건만 보면 한 출판사의 일탈이다. 그런데 가짜 역자에서 출간 중단, 대표 사임, 다른 출판사의 AI 삽화까지 한 주 새 이어졌다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "옮긴이는 없는 사람",
+      "body": "글항아리가 '분열하는 미국' 원문 전체를 AI로 번역하고 허위 경력의 가짜 번역가를 내세웠다. 저자도 몰랐다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+      "_id": "books-hani-ai-fake-translator",
+      "stat_top": "김주헌 옮김",
+      "stat_arrow": "판권면의 번역가는",
+      "stat_bottom": "가공의 인물",
+      "stat_strike": true
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "사과, 그리고\n신간 출고 중지",
+      "body": "강성민·이은혜 공동대표가 사과했다. 출판 윤리 규정과 AI 업무 기준을 만들 때까지 신간 출고를 멈춘다.",
+      "foot": "2026.12.10",
+      "_src": "https://www.donga.com/news/Culture/article/all/20261209/135171647/2",
+      "_id": "geulhangari-release-halt",
+      "media": "pipeline/media/geulhangari-release-halt.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.12",
+      "headline": "대표, 재단 이사장 사임",
+      "body": "강성민 대표가 출판도시문화재단 이사장직에서 물러났다. 지난해 3월 제8대 이사장으로 뽑힌 자리다.",
+      "foot": "2026.12.12",
+      "_src": "https://www.newsis.com/view/NISX20261211_0003905972",
+      "_id": "books-geulhangari-chair-resign",
+      "quote": "자격이 안되고,\n여건이 안될 것 같아\n사임 의사를 전했다",
+      "quote_by": "강성민 글항아리 대표 · 뉴시스 통화"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.12",
+      "headline": "다른 출판사에선\nAI 삽화 25장",
+      "body": "가톨릭출판사가 김금희 산문집 '작은 은총들'에 동의 없이 AI 삽화를 넣었다. 작가는 계약 해지를 요구했다.",
+      "foot": "2026.12.12",
+      "_src": "https://www.khan.co.kr/article/202612111735001/",
+      "_id": "books-kimkeumhee-ai-illustration",
+      "stat_top": "초교엔 없던 삽화",
+      "stat_arrow": "재교지에 들어간 AI 그림",
+      "stat_bottom": "25장",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

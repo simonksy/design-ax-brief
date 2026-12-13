@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "issue": "의료 AI, 허가 뒤까지 본다",
+    "date": "2026.12.12",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(Healthcare Dive 12.08→12.07, FSMB 12.11→12.09, Federal Register 12.12→12.09, Seehafer 12.13→12.10, MHRA 12.12→12.11). Endpoints 2건은 유료라 리드·enrich 요약까지만 씀. 일리노이 2025년 8월·캘리포니아 고지, 자동 클래스 III→II, 2027 회계연도, 44개 권고·2개월·2027.2.12 마감 확인. MHRA 이미지는 다른 회차에서 썼으므로 사진은 Seehafer 한 장만.",
+    "sources": [
+      "Healthcare Dive — States are writing their own playbook as federal health AI rules remain murky (2026.12.07)",
+      "Endpoints News — State medical board group proposes framework for overseeing clinical AI (2026.12.09)",
+      "Federal Register (FDA) — Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis (2026.12.09)",
+      "Endpoints News — FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices (2026.12.10)",
+      "GOV.UK (MHRA) — MHRA seeks views on software and AI medical devices improvements (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 의료 · 12.07~12.11",
+      "thread": [
+        {
+          "d": "12.07",
+          "t": "주 규칙",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "책임 면허",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.09",
+          "t": "패혈증",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.10",
+          "t": "시판 후",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.11",
+          "t": "변경 계획",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "의료 AI 감독이 허가 한 번에서 쓰는 내내로 옮겨 간다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "의료 AI,\n허가 뒤까지 본다",
+      "body": "한 건씩 보면 각자의 규정이다. 닷새 사이 주·면허 기구·FDA·영국이 모두 출시 이후의 감독을 꺼냈다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.12.07",
+      "headline": "연방보다 먼저, 주가 규칙을",
+      "body": "일리노이는 2025년 8월 AI 치료를 금지했고, 캘리포니아는 AI가 쓴 환자 안내에 고지를 요구한다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "_id": "state-health-ai-rules-patchwork",
+      "quote": "주들이 연방정부보다\n빠르게 움직이고 있다",
+      "quote_by": "Ali Hartley · SimplePractice 최고법무책임자"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "AI에도 책임질 면허자를",
+      "body": "FSMB 초안은 임상 AI를 기능별 전국 등록부에 올리고 배치마다 책임질 면허 보유자를 두자고 했다.",
+      "foot": "2026.12.09",
+      "_src": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+      "_id": "fsmb-clinical-ai-framework",
+      "stat_top": "AI가 의료 행위를 하면",
+      "stat_arrow": "의료 행위와 같은 보호 장치",
+      "stat_bottom": "배치마다 책임자",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "패혈증 AI, 기준이 생겼다",
+      "body": "FDA 최종 명령으로 패혈증 예측 소프트웨어는 특별 통제 대상이 됐다. 과의존·모델 편향을 위험으로 짚었다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "_id": "fda-sepsis-ai-classii",
+      "stat_top": "자동 클래스 III",
+      "stat_arrow": "De Novo 최종 명령",
+      "stat_bottom": "클래스 II",
+      "stat_strike": true
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "FDA, 출시 뒤를 지켜본다",
+      "body": "FDA 첫 기술 담당 부국장 Jared Seehafer는 생성형 AI 기기의 시판 후 감시 강화를 검토한다. 지침은 FY2027까지.",
+      "foot": "2026.12.10",
+      "_src": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+      "_id": "fda-seehafer-genai-postmarket",
+      "media": "pipeline/media/fda-seehafer-genai-postmarket.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "quote",
+      "eyebrow": "2026.12.11",
+      "headline": "바뀔 범위를 먼저 합의",
+      "body": "MHRA 초안은 AI 기기의 변경 범위와 감시 방법을 미리 정하게 한다. 의견은 2027년 2월 12일까지 받는다.",
+      "foot": "2026.12.11",
+      "_src": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+      "_id": "mhra-pccp-ai-consultation",
+      "quote": "기술이 멈춰 있는 것처럼\n의료 AI를\n규제할 수는 없다",
+      "quote_by": "Alastair Denniston · 영국 의료 AI 규제 국가위원회 위원장"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

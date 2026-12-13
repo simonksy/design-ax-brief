@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "ChatGPT 광고, 사업 꼴을 갖추다",
+    "date": "2026.12.12",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 curl 대조: 날짜를 기사 게재일로 고침(SEJ 12.07, 전자신문·SER 히어로·Digiday 12.09, SER 에이전트 12.10). 수치 30일·매일 갱신, 16:9·1:1, 20%·$100,000·$300,000·10.15~12.31, Max Bid/CPC 2027.1.4 주 종료, 카페24 대표 발언 확인. 사진은 같은 계열 스톡이라 마지막 한 장만 남기고 stat·quote로 바꿈.",
+    "sources": [
+      "Search Engine Journal — GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property (2026.12.07)",
+      "전자신문 — 카페24 쇼핑몰서 챗GPT 광고 바로 집행한다 (2026.12.09)",
+      "Search Engine Roundtable — OpenAI ChatGPT Hero Ad Units Still Rolling Out (2026.12.09)",
+      "Digiday — OpenAI pays up for year-end ad budgets (2026.12.09)",
+      "Search Engine Roundtable — ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates (2026.12.10)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 12.07~12.10",
+      "thread": [
+        {
+          "d": "12.07",
+          "t": "GA4 측정",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "카페24",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "16:9",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.09",
+          "t": "크레딧",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.10",
+          "t": "에이전트",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "ChatGPT 광고가 측정·판매 채널·형식·돈·입찰을 나흘 만에 채워 간다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "ChatGPT 광고,\n사업 꼴을 갖추다",
+      "body": "한 건씩 보면 기능 하나 추가다. 꿰어 보면 측정, 판매 채널, 광고 형식, 크레딧, 입찰 개편이 나흘 새 줄지어 들어섰다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "GA4 매출까지\nAds Manager로",
+      "body": "베타로 GA4 속성을 연결하면 OpenAI가 구매 매출 등 집계 보고서를 읽기 전용으로 가져간다. ChatGPT 밖 유입까지 포함된다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "_id": "chatgpt-ads-ga4-link",
+      "stat_top": "연결하면 먼저",
+      "stat_arrow": "이후 매일 갱신되는 첫 수입분",
+      "stat_bottom": "지난 30일치",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.09",
+      "headline": "쇼핑몰 관리자에서\n바로 집행",
+      "body": "카페24 관리자에서 계정만 연결하면 상품명·가격·이미지가 자동 연동된다. 예산·목표를 정하고 ROAS까지 본다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.etnews.com/20261209000368",
+      "_id": "cafe24-chatgpt-ads-console",
+      "quote": "AI를 통해 상품을 탐색하고\n비교하는 소비자가 늘어나는 것은\n… 새로운 성장 기회",
+      "quote_by": "이재석 · 카페24 대표"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "광고 자리도\n넓어진다",
+      "body": "제목·설명·버튼 위에 16:9 넓은 이미지를 얹는 히어로 광고. 아직 계정마다 열리지 않아, 그 전엔 1:1 이미지를 쓰라고 했다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+      "_id": "openai-chatgpt-hero-image-ads",
+      "stat_top": "정사각 1:1 컴팩트",
+      "stat_arrow": "Ads Manager에 순차 배포 중",
+      "stat_bottom": "16:9 히어로",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.09",
+      "headline": "광고비를\nOpenAI가 보탠다",
+      "body": "10월 15일~12월 31일 연말 프로그램. 기존 광고주가 기준선보다 $100,000 이상 더 쓰면 초과분의 20%를 크레딧으로 준다.",
+      "foot": "2026.12.09",
+      "_src": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      "_id": "openai-chatgpt-ads-credits",
+      "stat_top": "초과 집행분의 20%",
+      "stat_arrow": "기존 광고주 연말 크레딧 상한",
+      "stat_bottom": "$300,000",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "광고 밑에\n브랜드 에이전트",
+      "body": "광고 밑 'Ask [brand]' 버튼으로 브랜드 에이전트와 대화한다. Max Bid·Max CPC는 2027년 1월 4일 주에 종료.",
+      "foot": "2026.12.10",
+      "_src": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "_id": "chatgpt-ads-business-agent-links",
+      "media": "pipeline/media/chatgpt-ads-business-agent-links.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

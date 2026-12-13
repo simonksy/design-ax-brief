@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "issue": "AI 비상 정지권, 주가 먼저 쥔다",
+    "date": "2026.12.12",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "아카이브 5건과 원문 대조: gov.ca.gov 두 건(11.18 권고안·12.11 행정명령)은 직접 받아 Reich 인용·비상 차단 절차·RSI 공개 지표 확인. Courthouse·Virginia Mercury는 차단돼 수집 당시 전문으로 연산 배분 보고·비상서비스국 제한, 하루 $1 million 벌금 확인. Hawley 데이터센터 중단안은 요금 문제라 뺌. 정부 문자 그래픽 두 장은 quote·stat으로 바꿈.",
+    "sources": [
+      "Al Jazeera — California Gov Newsom boosts AI regulation as he eyes 2028 presidential run (2026.10.17)",
+      "Office of the Governor of California — Governor Newsom's nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight (2026.11.18)",
+      "Courthouse News Service — California legislator seeks to hit the brakes on runaway AI development (2026.12.07)",
+      "Virginia Mercury — Spanberger seeks power to restrict dangerous AI models in emergencies (2026.12.10)",
+      "Office of the Governor of California — Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI and stronger encryption to inform pending legislation (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 정책 · 10.19~12.13",
+      "thread": [
+        {
+          "d": "10.19",
+          "t": "위원회",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "11.20",
+          "t": "권고안",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.8",
+          "t": "베커 법안",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.12",
+          "t": "버지니아",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.13",
+          "t": "행정명령",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "AI를 멈출 권한이 권고에서 법안·행정명령으로 굳어 간다",
+      "eyebrow": "흐름 · 정책",
+      "headline": "AI 비상 정지권,\n주가 먼저 쥔다",
+      "body": "한 건씩 보면 위원회, 권고안, 법안이다. 꿰어 보면 두 달 사이 캘리포니아와 버지니아에서 AI를 멈출 권한이 문서로 굳었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.10.19",
+      "headline": "킬스위치,\n위원회부터",
+      "body": "뉴섬은 행정명령으로 AI 모델 독립 검증을 요구하고, 통제를 벗어난 AI 에이전트를 멈출 킬스위치 전문가 위원회를 꾸렸다.",
+      "foot": "2026.10.19",
+      "_src": "https://www.aljazeera.com/economy/2026/10/17/california-gov-newsom-boosts-ai-regulation-as-he-eyes-2028-presidential-run",
+      "_id": "politics-newsom-ai-verification-order",
+      "media": "pipeline/media/politics-newsom-ai-verification-order.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.20",
+      "headline": "주가 멈추게\n하자는 권고안",
+      "body": "캘리포니아 권고안. 기업이 아닌 주가 기준을 정하고, 비상시엔 주가 모델 즉시 중단을 명령할 수 있게 하자고 했다.",
+      "foot": "2026.11.20",
+      "_src": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+      "_id": "california-sb53-killswitch-next-steps",
+      "quote": "프런티어 AI 개발사 직원 식당의\n샌드위치가 그들이 만드는\nAI 모델보다 더 감독받습니다.",
+      "quote_by": "Rob Reich · Stanford 교수, 권고안 자문"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "법안에 들어간\n속도 제한",
+      "body": "베커 주 상원의원 법안. 프런티어 AI 개발사가 안전·연구·설계별 연산 배분을 보고하고, 너무 빠르면 주가 제한을 건다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
+      "_id": "california-becker-ai-control-act",
+      "stat_top": "연산 배분 보고",
+      "stat_arrow": "주 비상서비스국이 검토",
+      "stat_bottom": "속도 제한",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.12",
+      "headline": "버지니아도\n비상 권한 추진",
+      "body": "스팬버거 주지사 법안. 비상사태 동안 위험한 AI 모델의 컴퓨팅을 제한하고, 명령을 어기면 하루 $1 million 벌금을 물린다.",
+      "foot": "2026.12.12",
+      "_src": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+      "_id": "spanberger-virginia-ai-emergency",
+      "media": "pipeline/media/spanberger-virginia-ai-emergency.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.13",
+      "headline": "이번엔 차단\n절차를 짜라",
+      "body": "뉴섬 새 행정명령. 주 기관에 폭주 AI 비상 차단 절차를 세우고, 재귀적 자기개선(RSI) 공개 지표를 정하라고 했다.",
+      "foot": "2026.12.13",
+      "_src": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "_id": "newsom-rsi-shutoff-order",
+      "stat_top": "10월 킬스위치 검토",
+      "stat_arrow": "두 달 뒤 행정명령",
+      "stat_bottom": "비상 차단 절차",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
