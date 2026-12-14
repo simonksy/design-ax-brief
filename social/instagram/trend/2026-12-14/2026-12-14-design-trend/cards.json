@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "issue": "다시 뽑지 않고 고친다",
+    "date": "2026.12.13",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(FLUX 12.05→12.04, Nano Banana 3 12.09→12.08, MJ V9 12.11→12.10 KST, Qwen-SVG 12.12→12.11). 수치 3초·$0.015·16MP 15초 미만, 레이어 분리·hex·SVG, 사고 모드·4K·25회, 107줄·73,000 샘플·-3→-6 진폭 4배 확인. 스틸은 MJ 한 장만, FLUX·Qwen은 stat.",
+    "sources": [
+      "The Decoder — Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 (2026.12.04)",
+      "Google — Introducing Nano Banana 3 (2026.12.08)",
+      "디자인 나침반 — 미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다 (2026.12.10)",
+      "The Decoder — Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 디자인 · 12.04~12.11",
+      "thread": [
+        {
+          "d": "12.04",
+          "t": "3초 편집",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.08",
+          "t": "레이어",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.10",
+          "t": "실시간",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.11",
+          "t": "코드",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "이미지 모델의 경쟁이 새로 뽑기에서 고쳐 쓰기로 옮겨 간다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "다시 뽑지 않고\n고친다",
+      "body": "한 건씩 보면 신기능 하나다. 그런데 일주일 새 네 모델이 모두 원하는 곳만 고치는 쪽으로 움직였다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "고칠 곳만 짚는다",
+      "body": "FLUX 3.1 Image는 고칠 곳을 마스크로 짚고 색 코드를 정하고 박스로 물체 자리를 잡는다.",
+      "foot": "2026.12.04",
+      "_src": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "_id": "bfl-flux31-image-speed",
+      "stat_top": "1MP 생성·편집",
+      "stat_arrow": "Fast 모드, 장당 $0.015",
+      "stat_bottom": "3초",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.08",
+      "headline": "한 장을 레이어로",
+      "body": "Nano Banana 3는 평면 이미지를 배경·물체·글자 레이어로 나누고, 가려진 뒤쪽까지 채워 준다.",
+      "foot": "2026.12.08",
+      "_src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "_id": "nanobanana3-image-control",
+      "video": "pipeline/media/nanobanana3-image-control.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "쓰는 동안 보인다",
+      "body": "미드저니 V9는 프롬프트를 쓰는 동안 이미지를 미리 보여 준다. 생성 뒤 고치는 편집 모델도 담겼다.",
+      "foot": "2026.12.10",
+      "_src": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/",
+      "_id": "midjourney-v9-live-preview",
+      "media": "pipeline/media/midjourney-v9-live-preview.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "headline": "장면을 코드로",
+      "body": "Qwen-SVG는 그림·움직임·자막·소리를 고칠 수 있는 코드로 짠다. 숫자 하나로 소리 크기가 바뀐다.",
+      "foot": "2026.12.11",
+      "_src": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "_id": "qwen-svg-code-scenes",
+      "stat_top": "음성 73,000여 샘플",
+      "stat_arrow": "CodeAudio로 옮기면",
+      "stat_bottom": "107줄",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
