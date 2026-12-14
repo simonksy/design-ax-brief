@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "issue": "AI 곡의 문지기들, 선이 제각각",
+    "date": "2026.12.13",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(AllHipHop 12.10→12.08, Far Out 12.11→12.10, Eurovoix·Deadline 12.13→12.11, VICE 12.13→12.12)·시간순 정렬. 수치 약 400곡·12월 7일 제소·삭제 이틀 전, 12월 14일 시행, iTunes 워십 톱 10 중 9, UK iTunes 1위·Radio 1 미방송 확인. DR은 인용 카드, VICE는 stat 카드로 바꿈.",
+    "sources": [
+      "AllHipHop — EXCLUSIVE: Songwriter Sues To Keep Tidal's AI Ban From Sweeping Up His Music (2026.12.08)",
+      "Far Out Magazine — New Zealand becomes the latest country to ban AI music from charts (2026.12.10)",
+      "Eurovoix — Denmark: DR Criticised Over AI in Dansk Melodi Grand Prix (2026.12.11)",
+      "Deadline — BBC Chart Show Refuses To Play AI Protest Song \"Touched By The BBC\" (2026.12.11)",
+      "VICE — New Data Suggests Christian Music Is Being Dominated by AI-Generated Artists (2026.12.12)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 음악 · 12.08~12.12",
+      "thread": [
+        {
+          "d": "12.08",
+          "t": "Tidal 소송",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.10",
+          "t": "NZ 차트",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.11",
+          "t": "덴마크 경연",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.11",
+          "t": "BBC 차트쇼",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.12",
+          "t": "워십 차트",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "스트리밍·차트·방송·경연이 AI 곡 앞에서 저마다 다른 선을 긋는다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "AI 곡의 문지기들,\n선이 제각각",
+      "body": "한 건만 보면 한 곳의 방침이다. 닷새 사이 스트리밍·차트·방송·경연이 서로 다른 기준을 내놨다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.08",
+      "headline": "Tidal 금지 앞에\n작곡가의 소송",
+      "body": "Suno로 보컬을 만든 앨라배마 작곡가가 약 400곡을 지키려 Tidal을 고소했다. 삭제 시작 이틀 전이다.",
+      "foot": "2026.12.08",
+      "_src": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+      "_id": "music-tidal-ban-lawsuit",
+      "video": "pipeline/media/music-tidal-ban-lawsuit.mp4"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "뉴질랜드 차트도\nAI 곡 뺀다",
+      "body": "호주 ARIA에 이어 12월 14일부터 완전 AI 생성곡은 차트에 못 오른다. 도구로 쓰는 건 허용된다.",
+      "foot": "2026.12.10",
+      "_src": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/",
+      "_id": "nz-aotearoa-charts-aiban",
+      "media": "pipeline/media/nz-aotearoa-charts-aiban.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.11",
+      "headline": "덴마크 경연은\n일부 허용",
+      "body": "DR은 사람이 만든 곡으로 보이면 AI를 일부 써도 받는다. 작곡가·연주자 단체는 반발했다.",
+      "foot": "2026.12.11",
+      "_src": "https://eurovoix.com/2026/12/11/denmark-dr-criticised-over-ai-dansk-melodi-grand-prix/",
+      "_id": "dr-melodi-grand-prix-ai-rule",
+      "quote": "컴퓨터에 한 번\n물어봤다고\n곡을 버려선 안 된다",
+      "quote_by": "구스타우 뤼츠회프트 · DR 음악 편집장"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.11",
+      "headline": "iTunes 1위,\nBBC는 안 튼다",
+      "body": "UK iTunes 1위에 오른 AI 풍자곡 'Touched by the BBC'를 Radio 1 차트 쇼가 틀지 않기로 했다.",
+      "foot": "2026.12.11",
+      "_src": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
+      "_id": "bbc-chart-touched-ai-song",
+      "media": "pipeline/media/bbc-chart-touched-ai-song.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.12",
+      "headline": "워십 차트는\n이미 AI가",
+      "body": "기독교 싱어송라이터 Alan Cox의 집계다. 스트리밍 부풀리기가 아니라 팬이 직접 산 순위다.",
+      "foot": "2026.12.12",
+      "_src": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
+      "_id": "vice-christian-chart-ai-acts",
+      "stat_top": "iTunes 워십 톱 10",
+      "stat_arrow": "AI 페르소나로 표시된 곡",
+      "stat_bottom": "10곡 중 9곡",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
