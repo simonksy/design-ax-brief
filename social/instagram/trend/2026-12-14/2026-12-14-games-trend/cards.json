@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "만드는 사람들이 AI에 선을 긋다",
+    "date": "2026.12.13",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 4건 대조: 원문 게재일은 Game Developer 12.08, Voice Over Herald 12.09, GamesRadar(Kaizen) 12.10, GamesRadar(TGA) 12.11 UTC — 카드 날짜(eyebrow)는 브리프대로 아카이브 날짜. 숨은 대사 문구, Kaizen Bluesky 답('we said no'), Perez 소감(5,000명+·8년), SFA·Les Voix 성명('Let's refuse the Electronic Arts clause'·비특정 AI 학습 누락) 확인. 사진은 GTA 6 한 장만, 나머지는 quote/stat.",
+    "sources": [
+      "Game Developer — Ubisoft developers sneak anti-AI message into new Rayman title (2026.12.08)",
+      "Voice Over Herald — French Union Tells Voice Actors to Refuse EA's AI Clause on Its Next Star Wars Game (2026.12.09)",
+      "GamesRadar+ — Indie studio says Epic asked to use AI in Fortnite crossover (2026.12.10)",
+      "GamesRadar+ — GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 게임 · 12.09~12.13",
+      "thread": [
+        {
+          "d": "12.09",
+          "t": "숨은 대사",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.11",
+          "t": "협업 거절",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.12",
+          "t": "수상 소감",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.13",
+          "t": "성우 조합",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "게임을 만드는 사람들이 자기 자리에서 AI에 '아니오'라고 말하기 시작했다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "만드는 사람들이\nAI에 선을 긋다",
+      "body": "한 건씩 보면 개인의 항의다. 그런데 개발자, 인디 스튜디오, 배우, 성우가 닷새 사이 저마다 AI를 거절했다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.12.09",
+      "headline": "게임 속에 숨긴 항의",
+      "body": "Rayman Legends: Retold에 버튼 코드로만 열리는 대사가 숨어 있었다. AI에 공들이는 Ubisoft를 겨눴다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+      "_id": "rayman-retold-ai-protest",
+      "quote": "개발자는 사람이다.\n개발자 없이는\n게임도 없다.",
+      "quote_by": "Rayman Legends: Retold 속 숨은 대사"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "headline": "Epic의 요청에 \"안 돼요\"",
+      "body": "Kaizen Game Works는 Fortnite 협업에 AI를 써도 되냐는 Epic의 물음에 거절했다. 이 계약이 생명줄인데도.",
+      "foot": "2026.12.11",
+      "_src": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+      "_id": "kaizen-fortnite-ai-refusal",
+      "stat_top": "Epic: AI 써도 될까요?",
+      "stat_arrow": "Kaizen Game Works의 답",
+      "stat_bottom": "No",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.12",
+      "headline": "수상 무대에서\n\"AI 말고 사람\"",
+      "body": "GTA 6 Lucia 역으로 TGA 연기상을 받은 Manni L. Perez. 8년 애쓴 Rockstar 5,000여 명에게 감사했다.",
+      "foot": "2026.12.12",
+      "_src": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+      "_id": "gta6-lucia-tga-speech",
+      "media": "pipeline/media/gta6-lucia-tga-speech.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.13",
+      "headline": "성우들은 계약서에서",
+      "body": "프랑스 SFA·Les Voix가 EA 차기 Star Wars 게임 AI 조항을 거부하자고 했다. 복제만 막고 학습은 열어 둔다며.",
+      "foot": "2026.12.13",
+      "_src": "https://www.voiceoverherald.com/french-voice-actors-refuse-ea-ai-clause-star-wars-game/",
+      "_id": "ea-starwars-sfa-ai-clause",
+      "stat_top": "목소리 복제엔 동의 필요",
+      "stat_arrow": "SFA가 본 EA 조항의 빈칸",
+      "stat_bottom": "AI 학습",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
