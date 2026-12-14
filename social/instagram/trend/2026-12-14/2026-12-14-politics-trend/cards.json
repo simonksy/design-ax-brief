@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI, 비상 권한의 대상이 되다",
+    "date": "2026.12.13",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "원문 4건 대조(Virginia Mercury는 Cloudflare 차단이라 12-12 enrichment 원문 사용). 날짜를 원문 게재일로 표기(VA 12.10, MD 12.11 현지, CA·NSPM-19 12.11). 수치 하루 $1 million·50개 주 첫 선포·최소 17개 주·30일 확인. 메릴랜드는 'AI 사용 추정'으로 유지. 사진은 버지니아 1장만, 나머지는 stat·quote.",
+    "sources": [
+      "Virginia Mercury — Spanberger seeks power to restrict dangerous AI models in emergencies (2026.12.10)",
+      "연합뉴스 — 美메릴랜드주, 실업급여시스템 AI 공격에 첫 '비상사태' 선포 (2026.12.12)",
+      "Governor of California — Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption (2026.12.11)",
+      "The White House — National Security Presidential Memorandum/NSPM-19 (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 정책 · 12.10~12.11",
+      "thread": [
+        {
+          "d": "12.10",
+          "t": "버지니아",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.11",
+          "t": "메릴랜드",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.11",
+          "t": "캘리포니아",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        },
+        {
+          "d": "12.11",
+          "t": "백악관",
+          "c": "#9aa8c7",
+          "s": "POLITICS"
+        }
+      ],
+      "thread_note": "미국 주·연방이 AI를 비상 대응의 대상으로 다루기 시작했다",
+      "eyebrow": "흐름 · 정책",
+      "headline": "AI, 비상 권한의\n대상이 되다",
+      "body": "한 건만 보면 주 법안 하나다. 그런데 이틀 새 세 주와 백악관이 차단·비상사태·점검을 잇따라 꺼냈다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.10",
+      "headline": "버지니아, 비상시\nAI 컴퓨팅 제한",
+      "body": "스팬버거 주지사 법안은 비상사태 때 위험 AI 모델의 컴퓨팅을 제한하고, 거부 기업엔 하루 $1 million 벌금을 매긴다.",
+      "foot": "2026.12.10",
+      "_src": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+      "_id": "spanberger-virginia-ai-emergency",
+      "media": "pipeline/media/spanberger-virginia-ai-emergency.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "foot": "2026.12.11",
+      "headline": "메릴랜드, AI 공격에\n첫 비상사태",
+      "body": "AI가 쓰인 것으로 보이는 공격에 실업급여 시스템이 멈추자, 50개 주 중 처음 비상사태를 선포하고 주방위군을 투입했다.",
+      "_src": "https://www.yna.co.kr/view/AKR20261212010100071",
+      "_id": "maryland-ai-attack-emergency",
+      "stat_top": "AI 악용 공격 받은 주",
+      "stat_arrow": "실업급여 사이트 기준",
+      "stat_bottom": "최소 17곳",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.11",
+      "foot": "2026.12.11",
+      "headline": "캘리포니아,\n비상 차단 절차 준비",
+      "body": "뉴섬 행정명령은 주 기관에 폭주 AI의 비상 차단 절차와 재귀적 자기개선(RSI) 공개 지표를 마련하게 했다.",
+      "_src": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "_id": "newsom-rsi-shutoff-order",
+      "quote": "캘리포니아는\n기술이 우리의 보호 능력을\n앞지르도록\n가만있지 않겠다",
+      "quote_by": "개빈 뉴섬 캘리포니아 주지사 · 주지사실 발표"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.11",
+      "foot": "2026.12.11",
+      "headline": "백악관, 30일 안에\n노출 시스템 목록",
+      "body": "NSPM-19는 연방 민간기관이 AI(SI) 도구 등으로 30일 안에 인터넷에 노출된 IT·OT 시스템 목록을 만들게 했다.",
+      "_src": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "_id": "nspm19-si-cyber-memo",
+      "stat_top": "인터넷 노출 IT·OT 시스템",
+      "stat_arrow": "목록 작성 기한",
+      "stat_bottom": "30일",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
