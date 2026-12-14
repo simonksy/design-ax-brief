@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "Copilot, 모델 대신 판을 짠다",
+    "date": "2026.12.13",
+    "section": "DEVELOP",
+    "accent": "#84cc16",
+    "note": "GitHub 원문 4건 대조: 날짜를 원문 게재일로 고침(Fusion 12.09→12.07, 도구 호출 12.11→12.10, Desktop 12.12→12.10, 결정 모델 12.13→12.12). Fusion Max의 Artificial Analysis 1위·작업당 비용 3분의 1, run_program, decisions.ask 질문 최대 32개 확인. Fusion 사진만 남기고 나머지는 stat·quote.",
+    "sources": [
+      "The GitHub Blog — Copilot Fusion: #1 among coding agents, at one-third the cost (2026.12.07)",
+      "GitHub Changelog — Programmatic tool calling in GitHub Copilot (2026.12.10)",
+      "GitHub Changelog — GitHub Desktop 4.0: Copilot-assisted and per-account commits (2026.12.10)",
+      "GitHub Changelog — Decision models in GitHub Copilot (2026.12.12)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 개발 · 12.07~12.12",
+      "thread": [
+        {
+          "d": "12.07",
+          "t": "턴별 모델",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.10",
+          "t": "도구 코드",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.10",
+          "t": "커밋 분할",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        },
+        {
+          "d": "12.12",
+          "t": "결정 모델",
+          "c": "#84cc16",
+          "s": "DEVELOP"
+        }
+      ],
+      "thread_note": "Copilot의 경쟁은 어떤 모델이냐에서 누가 일을 나누고 고르느냐로 옮겨 간다",
+      "eyebrow": "흐름 · 개발",
+      "headline": "Copilot,\n모델 대신 판을 짠다",
+      "body": "하나씩 보면 기능 추가다. 엿새 사이 모델 배정, 도구 묶기, 커밋 나누기, 분기 판단이 차례로 Copilot에 넘어갔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "턴마다 모델을\n고르는 Fusion",
+      "body": "Fusion은 턴마다 모델·작업 방식·추론 강도를 정한다. Max는 Claude Code 대비 작업당 비용 3분의 1로 1위.",
+      "foot": "2026.12.07",
+      "_src": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "_id": "develop-copilot-fusion",
+      "media": "pipeline/media/develop-copilot-fusion.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.10",
+      "headline": "도구 호출을\n코드 한 편으로",
+      "body": "호출마다 모델로 돌아가지 않고, 모델이 짧은 JavaScript를 써 run_program으로 여러 호출을 엮는다.",
+      "foot": "2026.12.10",
+      "_src": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "_id": "copilot-programmatic-toolcalls",
+      "stat_top": "도구 호출마다 왕복",
+      "stat_arrow": "모델이 짠 JavaScript 한 편",
+      "stat_bottom": "결과만 돌아온다",
+      "stat_strike": true
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.10",
+      "headline": "커밋 나누기도\nCopilot에게",
+      "body": "GitHub Desktop 4.0. 메시지 한 줄 쓰던 Copilot이 이제 고른 변경을 쪼개 커밋 여러 개로 만든다.",
+      "foot": "2026.12.10",
+      "_src": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "_id": "github-desktop-4-copilot-commits",
+      "quote": "Copilot이 계획하고\n나누고\n커밋을 만든다",
+      "quote_by": "GitHub Changelog · GitHub Desktop 4.0"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.12",
+      "headline": "분기 판단만\n맡는 모델",
+      "body": "결정 모델은 예·아니오, 선택, 점수 질문에 답마다 확률을 붙인다. 에이전트의 라우팅·분류용이다.",
+      "foot": "2026.12.12",
+      "_src": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "_id": "copilot-decision-models",
+      "stat_top": "decisions.ask 한 번에",
+      "stat_arrow": "공유 맥락 위 구조화 질문",
+      "stat_bottom": "최대 32개",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
