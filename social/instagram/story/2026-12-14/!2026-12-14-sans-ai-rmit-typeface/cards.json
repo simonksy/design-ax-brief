@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "AI는 못 읽는 서체, RMIT 'Sans AI'",
+    "date": "2026.12.11",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "디자인플러스 원문(이정훈 기자, datePublished 2026-12-11T12:00+09:00 — 초안 날짜 12.14를 12.11로 정정)을 RMIT 공식 프로젝트 페이지(rmit.edu.au …/industry/sans-ai, 2026.12.14 확인)와 대조. 확인: Public Letters(헬싱키) Eino Korkala·Daniel Coull 디자인, 글자마다 무작위 숨은 코드로 바꾸고 문서마다 고유한 폰트 사본만 제 모양으로 되돌림(쓸 때마다 코드가 바뀜 — RMIT 사용법 영상), 395자 모두 Courier와 같은 가로 폭, 시나리오·원고 PDF 변환기(줄·들여쓰기·쪽 나눔 그대로, 복사·스크래핑 시 '읽히는 글자 0'), 크롬 확장 '쓰기→우클릭으로 가리기→웹 폰트로 게시', 모든 처리 로컬(서버·계정·업로드 없음), 이미지 글자 인식은 막지 못함(목적은 대규모 수동 스크래핑 봇), 이미 수집된 글은 되돌릴 수 없음, 복사·검색·자동 번역에 영향, 스크린 리더 미지원·해결 작업 중·그때까지 RMIT 학생 학습 자료엔 쓰지 말 것, 핏잔트자자라·얀쿤트자자라·욜릉우 마타어 지원, 누구나 쓸 수 있고 RMIT 교직원·학생 무료. 원문에만 있고 RMIT 페이지로 확인 못 한 것은 싣지 않음: '1960년대 IBM 셀렉트릭' 복각(RMIT는 '컴퓨터 이전의 IBM 고정폭 서체에서 영향'이라고만 씀), 4가지 스타일 구성, TBWA멜버른 협업(RMIT 페이지엔 호주작가조합 로고만). 영상: RMIT University 공식 YouTube 'Sans AI | RMIT University'(Zg4Y4iAKcc4, RMIT 페이지 임베드 히어로 필름)에서 1.5s·24s·31s 구간 각 4초를 3:2로 잘라 960×640(무음). 초안 pipeline/media 영상은 출처 확인이 안 돼 쓰지 않음.",
+    "sources": [
+      "디자인플러스 — AI의 눈을 속이는 서체, Sans AI (2026.12.11)",
+      "RMIT University — Sans AI: The machine resistant font (공식 프로젝트 페이지, 2026.12.14 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "video": "src/sans-ai-scrape.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "AI × 디자인 · 2026.12.11",
+      "headline": "AI는 못 읽는 서체",
+      "body": "호주 RMIT 대학교가 사람 눈엔 멀쩡한데 AI 수집 봇에겐 엉터리 문자열로 읽히는 서체 ‘Sans AI’를 내놨다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "video": "src/sans-ai-scramble.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "어떻게 막나",
+      "headline": "글자 뒤 코드를 섞는다",
+      "body": "글자 모양은 두고 뒤의 문자 코드만 무작위로 바꾼다. 그 문서 전용 폰트만 제 모양으로 되돌린다.",
+      "foot": "2026.12.11",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "눈으로는 원고 그대로",
+      "stat_arrow": "복사하거나 긁어 가면",
+      "stat_bottom": "읽히는 글자 0",
+      "stat_strike": false,
+      "eyebrow": "PDF 원고도 되나",
+      "headline": "줄 수까지 그대로",
+      "body": "395자 모두 쿠리어와 폭이 같다. 시나리오 PDF를 바꿔도 줄과 쪽 나눔이 흐트러지지 않는다.",
+      "foot": "2026.12.11",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "video": "src/sans-ai-obscure.mp4",
+      "start": 0,
+      "dur": 4,
+      "eyebrow": "쓰는 법은",
+      "headline": "쓰고, 가리고, 올린다",
+      "body": "크롬 확장에서 글을 골라 우클릭하면 끝. 변환은 내 컴퓨터에서만 하고 글은 어디에도 올라가지 않는다.",
+      "foot": "2026.12.11",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "목표는 대규모로 긁어 가는 봇이다.\n스크린샷을 AI에 넣는 경우까진 아니다.",
+      "quote_by": "RMIT · Sans AI 공식 페이지",
+      "eyebrow": "그래서 지금",
+      "headline": "완벽한 방패는 아니다",
+      "body": "스크린 리더와 아직 맞지 않아, RMIT도 해결 전까진 학생 학습 자료엔 쓰지 말라고 했다.",
+      "foot": "2026.12.11",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

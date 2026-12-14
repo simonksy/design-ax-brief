@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "issue": "Google 당뇨망막병증 AI, 논문 10년 만에 검진 100만 건",
+    "date": "2026.12.11",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "Google Research 블로그(Yossi Matias, 페이지 표기 2026.12.11) 원문 대조. 초안 날짜 12.14 → 게재일 12.11로 정정. 확인: 인도·태국·호주 수백 곳 클리닉에서 협력사가 AI 검진 100만 건 넘게 진행, 협력사(인도 Forus Health·Aurolab(Aravind 산하), 태국 Perceptra는 현지 인허가 / 호주 Lions Eye Institute는 TGA Authorised Prescriber 경로로 사용), 10년간 무료 검진 600만 건+ 공동 목표, 태국 국가 검진 140곳+ 병원, 2022년 방문 때 간호사가 30분에 약 20명 검진, Aravind 하루 약 1,000건·100곳+ 병원·비전센터, 결과가 '몇 주 뒤'가 아니라 진료 중 바로 나옴, 루암위분숙 박사 인용(Rajavithi 병원) 원문 번역. 2016 JAMA 논문(Gulshan 외, JAMA 316(22):2402–2410, 2016.12.13호)을 PubMed 초록으로 대조: 학습 128,175장, 판독 패널 54명은 '미국 면허 안과 전문의와 안과 고년차 전공의'라 '안과의·전공의 54명'으로 씀, 검증 EyePACS-1 9,963장+Messidor-2 1,748장=11,711장(블로그 '약 1만 2천 장'과 일치). '100만 명 넘게'(Nature Medicine 제목, Comment 2026.09.23 온라인 게재, 32:3525–3527)는 유료라 본문 미확인 — 카드는 블로그 표현대로 '검진 100만 건'. 초안의 '협력사들이 자사 AI' 같은 단정, 'MedGemma 1,000만 회' 대목은 본 줄기와 멀어 뺌. 사진: 블로그 본문 Google Research 공식 이미지 2장(안저 카메라 검진, 태국 방콕 Rajavithi 병원 현장) — 1800px로 줄여 src/에 저장, 각 1장씩만 사용. 초안 pipeline/media 영상은 쓰지 않음.",
+    "sources": [
+      "Google Research — 10 years: From a landmark paper to one million AI eye screenings (2026.12.11)",
+      "JAMA — Development and Validation of a Deep Learning Algorithm for Detection of Diabetic Retinopathy in Retinal Fundus Photographs (2016.12.13)",
+      "Nature Medicine — Practical lessons in the global scaling of clinical AI (2026.09.23, 초록만 확인)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "media": "src/fundus-camera-screening.jpg",
+      "eyebrow": "AI × 의료 · 2026.12.11",
+      "headline": "AI 눈 검진 100만 건",
+      "body": "Google의 당뇨망막병증 AI로 인도·태국·호주 협력사들이 검진 100만 건을 넘겼다. 첫 논문 후 10년 만이다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "망막 사진 12.8만 장",
+      "stat_arrow": "안과의·전공의 54명 판독으로 학습",
+      "stat_bottom": "안과의만큼 정확",
+      "stat_strike": false,
+      "eyebrow": "출발점은",
+      "headline": "2016년 JAMA 논문",
+      "body": "따로 모은 사진 약 1만 2천 장으로 검증했다. 사진 한 장으로 안과 의사만큼 병을 짚어 냈다.",
+      "foot": "2026.12.11",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "media": "src/thailand-clinic-screening.jpg",
+      "eyebrow": "어떻게 퍼졌나",
+      "headline": "배포는 현지 회사가",
+      "body": "Google은 모델을 라이선스로 넘겼다. 인도 Forus Health·Aurolab, 태국 Perceptra가 현지 인허가를 받았다.",
+      "foot": "2026.12.11",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "몇 주 뒤 결과",
+      "stat_arrow": "간호사가 찍고 AI가 판독",
+      "stat_bottom": "진료 중 바로",
+      "stat_strike": false,
+      "eyebrow": "현장에선",
+      "headline": "결과는 그 자리에서",
+      "body": "태국은 병원 140곳 넘는 국가 검진에 넣었다. 간호사들이 30분에 환자 20명가량을 검진했다.",
+      "foot": "2026.12.11",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "1차 검진 인력의 부담을 덜고\n사회 전체로는 비용도 아꼈다.",
+      "quote_by": "파이산 루암위분숙 · 태국 라자위티 병원",
+      "eyebrow": "그래서 지금",
+      "headline": "기술보다 긴 협력",
+      "body": "Google이 꼽은 교훈은 오래 가는 협력이다. 협력사들은 10년간 무료 검진 600만 건 이상을 목표로 한다.",
+      "foot": "2026.12.11",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
