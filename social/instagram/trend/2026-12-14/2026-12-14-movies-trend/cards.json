@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "issue": "AI, 툴 속 조수로 들어오다",
+    "date": "2026.12.13",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 대조: CG Channel 3건 게재일 12.06·12.07·12.09 확인(카드 날짜 대신 기사 날짜로 씀), AWN은 403이라 12-12 enrichment 원문 요약과 published_iso(12.11 PT)로 확인. 800여 샷·15샷·Head Track ML·SyMCP·ILM/Pixar/WDAS 학습 데이터·OptiX 제거 확인. 영상 3개는 서로 다른 파일, 스틸은 Ranabaali 1장. 어제(AI 거부 선언)·12-11(세로 드라마) movies trend와 겹치지 않음.",
+    "sources": [
+      "CG Channel — Boris FX releases SynthEyes 2027 (2026.12.06)",
+      "CG Channel — ML Motion Inbetweener is a free AI inbetweener for Maya and Blender (2026.12.07)",
+      "CG Channel — Pixar releases RenderMan 28 (2026.12.09)",
+      "Animation World Network — Pavankumar Balagam on the Hybrid AI VFX Behind Ranabaali (2026.12.11)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 12.06~12.11",
+      "thread": [
+        {
+          "d": "12.06",
+          "t": "추적",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.07",
+          "t": "인비트윈",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.09",
+          "t": "디노이즈",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.11",
+          "t": "하이브리드",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI는 VFX를 대신하기보다 기존 툴 속 조수 자리로 들어온다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI, 툴 속\n조수로 들어오다",
+      "body": "하나씩 보면 툴 업데이트다. 엿새 새 추적·애니·렌더·합성이 줄줄이 AI를 들였고, 마지막 손은 아티스트가 쥔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.06",
+      "headline": "매치무브 툴에\nML 머리 추적",
+      "body": "SynthEyes 2027은 화면 속 머리를 모두 찾아 표정까지 메시로 추적하고, MCP로 Claude·ChatGPT와 잇는다.",
+      "foot": "2026.12.06",
+      "_src": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+      "_id": "syntheyes-2027-headtrack",
+      "video": "pipeline/media/syntheyes-2027-headtrack.mp4"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "키 포즈 사이는\nAI가 채운다",
+      "body": "Naughty Dog TD의 무료 애드온. 키 포즈만 잡으면 사이 동작을 채워 고칠 수 있는 키프레임으로 굽는다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+      "_id": "ml-motion-inbetweener",
+      "video": "pipeline/media/ml-motion-inbetweener.mp4"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.09",
+      "headline": "Pixar 렌더러\nAI 디노이저 GPU로",
+      "body": "RenderMan 28은 ILM·Pixar·Disney 제작 데이터로 학습한 AI 디노이저를 GPU로 돌려 작업 중에도 쓴다.",
+      "foot": "2026.12.09",
+      "_src": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+      "_id": "renderman28-gpu-ai-denoiser",
+      "video": "pipeline/media/renderman28-gpu-ai-denoiser.mp4"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.11",
+      "headline": "800여 샷 중\nAI만으론 15샷",
+      "body": "Ranabaali 팀은 물·불을 AI로 만들되 자체 3D·Unreal 렌더에 묶었고, 모든 샷을 여전히 트래킹했다.",
+      "foot": "2026.12.11",
+      "_src": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+      "_id": "ranabaali-hybrid-ai-vfx",
+      "media": "pipeline/media/ranabaali-hybrid-ai-vfx.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 분야마다 새 카드 다섯 장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
