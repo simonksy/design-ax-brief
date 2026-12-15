@@ -14177,6 +14177,142 @@
           "x": "El código fuente usa la Apache License 2.0; los pesos del modelo se publican bajo el ACE Music v1 Flash Community License Agreement. La v0.1.0 se publicó el 11 de diciembre y la v0.1.1, el 12 de diciembre."
         }
       ]
+    },
+    "music/aiode-open-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+          "cap": "Crédito: Aiode"
+        },
+        {
+          "t": "p",
+          "x": "Tras su adquisición por BandLab Technologies en julio, Aiode, desarrolladora de herramientas musicales con AI, lanzó Aiode Open Platform, que permite a músicos y desarrolladores que crean su propio software acceder a los modelos de AI de Aiode mediante una única API."
+        },
+        {
+          "t": "p",
+          "x": "Ofrece tres funciones principales: generación de stems (nuevas interpretaciones instrumentales a partir de una grabación existente), separación de stems con prompts en lenguaje natural como “separa las guitarras acústicas” y mapeo de ritmo que detecta tiempos fuertes, tempo y compás."
+        },
+        {
+          "t": "p",
+          "x": "Aiode espera que los modelos se usen en software y hardware para DJ, videojuegos, sistemas de iluminación sincronizados con la música y más, y afirma que se entrenaron con audio totalmente licenciado y rastreable."
+        },
+        {
+          "t": "p",
+          "x": "“Ya sea que alguien esté escribiendo una canción, editando un video o trabajando con un asistente de AI, queremos que pueda usar la tecnología de Aiode sin salir de la herramienta en la que ya trabaja”, dice Idan Dobrecki, CEO y cofundador (Co-Founder)."
+        },
+        {
+          "t": "p",
+          "x": "Aiode Open Platform ya está disponible en beta pública, con un plan gratuito y suscripciones de pago de $10 a $100 al mes."
+        }
+      ]
+    },
+    "music/nereus-nereid-synth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Nereus Audio lanzó Nereid, un plugin de sintetizador de guitarra para Windows y macOS (VST3/AU e independiente). Escucha una guitarra normal a través de una interfaz de audio y convierte lo que se toca en partes de sintetizador, acordes incluidos, sin pastillas ni hardware especiales."
+        },
+        {
+          "t": "p",
+          "x": "Nereid se basa en un rastreador neuronal de notas entrenado con grabaciones de guitarra real. Sigue acordes rasgueados, arpegios, bends, slides y hammer-ons, hasta ocho notas a la vez, y llega hasta E1. En grabaciones de un guitarrista con el que el rastreador nunca se entrenó, una nota pulsada suena unos 13 ms después del ataque, y el retardo es el mismo para todas las notas."
+        },
+        {
+          "t": "p",
+          "x": "Las notas rastreadas pueden tocar las voces propias de Nereid (seno, sierra, cuadrada y órgano) o cualquier sintetizador VST3 cargado dentro, o enviarse a la DAW como MIDI o MPE. La cadena añade un talk box, un preamplificador de casete 4-track, chorus y una reverb lo-fi."
+        },
+        {
+          "t": "p",
+          "x": "“La mayoría de las herramientas guitar-to-MIDI se quedan en las notas”, dijo el fundador David Rain. “Quería conectar mi guitarra y oír de inmediato un sonido de sintetizador terminado”. Nereid cuesta $27 USD, con una demo 7-day gratuita."
+        }
+      ]
+    },
+    "music/grissom-suno-tradebody-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Un creador musical estadounidense que usa Suno (Suno-using) demandó prácticamente a toda la industria discográfica por las normas que surgen con rapidez para definir y etiquetar la música AI-generated, y por las políticas de los servicios de streaming para desmonetizar o bloquear las pistas AI-generated."
+        },
+        {
+          "t": "p",
+          "x": "Mark Grissom, que opera como Grissom Music Group, escribe letras, hooks, estribillos y estructura narrativa, y usa Suno para convertirlos en canciones terminadas; afirma haber publicado unas 400 canciones entre julio de 2025 y diciembre de 2026."
+        },
+        {
+          "t": "p",
+          "x": "La demanda apunta contra RIAA, A2IM, la Recording Academy y SAG-AFTRA, además de Suno y los servicios de streaming de Tidal, Apple y YouTube, y alega un “plan de exclusión del mercado”. La etiqueta AI-generated propuesta por IFPI abarcaría las pistas en las que la “interpretación vocal principal” o la “interpretación instrumental clave” se hayan generado con AI; YouTube está desmonetizando las pistas de AI en su servicio de música premium y Tidal las está retirando."
+        },
+        {
+          "t": "p",
+          "x": "Grissom se representa a sí mismo, y el tribunal de Alabama ya desestimó la demanda y le ordenó presentar una demanda enmendada con “mayor concisión y claridad” antes de fin de mes."
+        }
+      ]
+    },
+    "music/sgae-ai-licence-cancels": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "La SGAE afirma que algunas tiendas y gimnasios están cancelando sus licencias musicales y sustituyendo la música creada por personas por pistas AI-generated. La entidad española de gestión colectiva no ha revelado cuántas licencias se han cancelado ni cuántos ingresos se ven afectados."
+        },
+        {
+          "t": "p",
+          "x": "“Ya lo estamos viendo en nuestro día a día”, dijo la directora general de la SGAE, Cristina Perpiñá-Robert, en declaraciones publicadas el 6 de diciembre. Describió “tiendas o gimnasios que dan de baja las licencias de la SGAE y sustituyen la música humana por música sintética”."
+        },
+        {
+          "t": "p",
+          "x": "En julio, la SGAE envió una carta a Bruselas en la que pedía protección legal frente a la AI generativa. Señaló que cada vez más negocios alegaban no necesitar licencia porque usaban bibliotecas de música AI supuestamente libres de derechos, como MuzakIA y Ondeon, lo que derivaba en rechazos de licencias, solicitudes de baja y exigencias de tarifas más bajas."
+        },
+        {
+          "t": "p",
+          "x": "Un estudio que la SGAE presentó en septiembre de 2025 estimó que la AI generativa podría poner en riesgo hasta el 28% de los ingresos por derechos de autor musicales en 2028, con un impacto acumulado de entre 160 y 180 millones de euros entre 2025 y 2028. Esas estimaciones son anteriores a las últimas declaraciones y no miden el efecto de las licencias canceladas."
+        },
+        {
+          "t": "p",
+          "x": "Perpiñá-Robert también pidió “obligaciones de transparencia y etiquetado”. En una encuesta de Deezer e Ipsos, el 80 % de los encuestados dijo que la música AI-generated debería etiquetarse."
+        }
+      ]
+    },
+    "music/vaelis-tensorpunk-resampler": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "8AIZyMvI7rg"
+        },
+        {
+          "t": "p",
+          "x": "Tensorpunk ha lanzado VAELIS, un remuestreador neuronal que usa modelos de difusión para transformar muestras y pistas completas en sonidos nuevos."
+        },
+        {
+          "t": "p",
+          "x": "En lugar de depender solo de efectos convencionales, VAELIS codifica el audio en el espacio latente de los modelos Stable Audio 3.0, donde los usuarios pueden remodelarlo con LatentFX, instrucciones de texto y otros controles antes de devolverlo a audio."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios pueden cargar hasta cuatro muestras y transformar una en otra con un crossfader o un pad X/Y. El control Refine ajusta cuánto se aleja el resultado de su origen, mientras que el sistema Directions permite llevar los sonidos hacia cualidades como calidez, pegada o aire, y entrenar direcciones propias a partir de sus colecciones de muestras."
+        },
+        {
+          "t": "p",
+          "x": "El modo Pitch convierte los sonidos generados en instrumentos de teclado tocables, y un sintetizador de tablas de ondas integrado puede superponerse a las muestras. El modo DJ procesa pistas completas en dos platos y aplica los cambios a tiempo con la música, manteniendo debajo el audio original."
+        },
+        {
+          "t": "p",
+          "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
+        }
+      ]
     }
   }
 }

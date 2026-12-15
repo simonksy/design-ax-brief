@@ -1,573 +1,403 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "gadgets",
   "cards": [
     {
-      "id": "germany-pld-ai-liability",
-      "source_lang": "ko",
+      "id": "homepod-mini2-siri-ai",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI도 제조물로 본다\n독일 새 책임법 발효",
-      "body": "독일 새 제조물책임법이 발효돼 가전의 펌웨어·앱·AI도 결함 책임 대상이 됐다.",
-      "mini_headline": "AI도 제조물 책임",
+      "headline": "HomePod mini 2\n27.3에 Siri AI",
+      "body": "HomePod Software 27.3으로 mini 2에 Siri AI가 들어간다.",
+      "mini_headline": "HomePod mini 2에 Siri AI",
       "tool": "Gadgets",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261213000103",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-            "cap": "EU 제조물책임지침(PLD) 주요 개편 내용"
-          },
-          {
             "t": "p",
-            "x": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업 영역을 확장하는 가운데 제품 판매 이후 품질관리 부담도 커질 전망이다."
-          },
-          {
-            "t": "p",
-            "x": "13일 독일 연방정부 등에 따르면 유럽연합(EU)의 개정 제조물책임지침(PLD)을 반영한 독일의 새 제조물책임법이 9일 발효됐다. 이탈리아와 네덜란드도 같은 날 새 규정 시행에 들어갔다."
-          },
-          {
-            "t": "p",
-            "x": "EU가 1985년 도입한 제조물책임제도를 41년 만에 전면 개편한 데 따른 조치다. 9일부터 시장에 출시되는 제품이 적용 대상이다. 프랑스와 스페인 등 다른 EU 회원국뿐만 아니라 영국도 관련 법 개정을 추진하고 있다."
-          },
-          {
-            "t": "p",
-            "x": "이번 법 개정에 따라 EU에서는 제조물 범위가 물리적 제품에서 디지털 영역으로 확장된다. EU는 운영체제(OS)와 펌웨어, 앱, AI 등 SW 자체를 제조물로 명시했다. 제품 기능을 구현하는 데 필요한 디지털 서비스도 제조사 통제 범위에 있다면 제품 구성요소로 간주한다."
+            "x": "Apple이 오늘 iOS 27.3, iPadOS 27.3, macOS 27.3과 함께 HomePod와 HomePod mini용 HomePod Software 27.3을 내놨다."
           },
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-            "cap": "EU 제조물책임지침(PLD)의 회원국 국내법 전환 현황 (12월 9일 기준) - 자료:법무법인 페이그레 드링커(Faegre Drinker)"
+            "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+            "cap": "HomePod mini 2"
           },
           {
             "t": "p",
-            "x": "EU는 스마트TV를 대표 사례로 제시했다. TV제조사가 특정 동영상 앱을 제품 기능으로 광고했다면 소비자가 구매 이후 외부 사업자 홈페이지에서 앱을 내려받더라도 해당 앱 결함으로 발생한 피해에 대해 제조사와 앱 개발사 모두 배상책임을 질 수 있다. 스마트냉장고 온도를 원격으로 제어하는 서비스나 음성으로 가전을 조작하는 서비스도 제조물책임 적용 대상에 포함될 수 있다."
+            "x": "HomePod Software 27.3으로 HomePod mini 2에 Siri AI가 들어간다. 호환되는 iPhone이나 iPad로 스피커를 설정하면 HomePod mini 2의 Siri AI가 폭넓은 세계 지식과 개인 맥락을 활용해 사용자가 \"매일 더 많은 일을 해내도록\" 돕는다."
           },
           {
             "t": "p",
-            "x": "제품 판매 이후 발생한 결함에 대한 제조사 책임도 강화했다. 제조사가 제공하거나 승인한 SW 업데이트와 업그레이드, AI의 지속적인 학습에 따른 기능 변화 등이 결함 판단에 반영된다. 제품 안전성 유지에 필요한 보안 업데이트를 제공하지 않아 피해가 발생한 경우에도 책임을 피하기 어려워졌다."
+            "x": "HomePod mini 2의 Siri AI는 대화가 자연스럽고 답변이 자세하며 스마트홈 제어도 한층 나아졌다."
           },
           {
             "t": "p",
-            "x": "가전업계 플랫폼 사업 확대와 맞물려 파급력이 클 것으로 예상된다. EU 규제 강화로 플랫폼은 물론 SW까지 배상 범위가 확대된 만큼 플랫폼 개방에 따른 법적 책임과 외부 사업자 관리 부담도 커지게 됐다."
+            "x": "HomePod mini 2는 RAM이 2GB뿐이어서 Siri AI의 개인 요청은 Apple Intelligence를 지원하는 페어링된 iOS 기기가 대신 처리한다. Siri AI는 HomePod mini 2에서만 쓸 수 있고 이전 기기에는 들어가지 않는다."
           },
           {
             "t": "p",
-            "x": "실제 삼성전자는 지난달 스마트싱스 응용프로그램인터페이스(API)에 유료화 정책을 도입했다. 이달 15일부터는 유료 요금제에 가입하지 않은 외부 앱의 API 연동을 중단한다."
+            "x": "Apple 릴리스 노트가 꼽은 기능은 Apple Intelligence를 켠 iPhone에서 가져오는 개인 맥락 이해, 폭넓은 세계 지식, 자연어로 음악과 팟캐스트 찾기, 한 번의 요청으로 여러 스마트홈 액세서리와 장면 제어다. HomePod mini 2의 Siri AI는 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 지원한다. 일부 Apple Intelligence와 Siri AI 기능은 하루 사용 한도가 있다."
           },
           {
             "t": "p",
-            "x": "삼성전자 관계자는 “수익화 목적보다는 외부 사업자의 상업적 API 활용과 규제 강화에 대응하기 위한 차원”이라고 설명했다."
+            "x": "HomePod 소프트웨어는 iPhone, iPad, Mac의 Home 앱에서 홈 설정 > 소프트웨어 업데이트로 설치한다. 자동 업데이트를 켜 두면 알아서 깔린다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI도 제조물로 본다\n독일 새 책임법 발효",
-          "body": "독일 새 제조물책임법이 발효돼 가전의 펌웨어·앱·AI도 결함 책임 대상이 됐다.",
-          "mini_headline": "AI도 제조물 책임",
+        "en": {
+          "headline": "HomePod mini 2 gets\nSiri AI in software 27.3",
+          "body": "HomePod Software 27.3 brings Siri AI to the HomePod mini 2, which uses a paired iPhone or iPad for personal requests.",
+          "mini_headline": "HomePod mini 2 gets Siri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "EU 제조물책임지침(PLD) 주요 개편 내용"
-              },
-              {
                 "t": "p",
-                "x": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업 영역을 확장하는 가운데 제품 판매 이후 품질관리 부담도 커질 전망이다."
-              },
-              {
-                "t": "p",
-                "x": "13일 독일 연방정부 등에 따르면 유럽연합(EU)의 개정 제조물책임지침(PLD)을 반영한 독일의 새 제조물책임법이 9일 발효됐다. 이탈리아와 네덜란드도 같은 날 새 규정 시행에 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "EU가 1985년 도입한 제조물책임제도를 41년 만에 전면 개편한 데 따른 조치다. 9일부터 시장에 출시되는 제품이 적용 대상이다. 프랑스와 스페인 등 다른 EU 회원국뿐만 아니라 영국도 관련 법 개정을 추진하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "이번 법 개정에 따라 EU에서는 제조물 범위가 물리적 제품에서 디지털 영역으로 확장된다. EU는 운영체제(OS)와 펌웨어, 앱, AI 등 SW 자체를 제조물로 명시했다. 제품 기능을 구현하는 데 필요한 디지털 서비스도 제조사 통제 범위에 있다면 제품 구성요소로 간주한다."
+                "x": "Alongside iOS 27.3, iPadOS 27.3, and macOS 27.3, Apple today released HomePod Software 27.3 for the HomePod and HomePod mini."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "EU 제조물책임지침(PLD)의 회원국 국내법 전환 현황 (12월 9일 기준) - 자료:법무법인 페이그레 드링커(Faegre Drinker)"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "EU는 스마트TV를 대표 사례로 제시했다. TV제조사가 특정 동영상 앱을 제품 기능으로 광고했다면 소비자가 구매 이후 외부 사업자 홈페이지에서 앱을 내려받더라도 해당 앱 결함으로 발생한 피해에 대해 제조사와 앱 개발사 모두 배상책임을 질 수 있다. 스마트냉장고 온도를 원격으로 제어하는 서비스나 음성으로 가전을 조작하는 서비스도 제조물책임 적용 대상에 포함될 수 있다."
+                "x": "HomePod Software 27.3 adds Siri AI to the HomePod mini 2. When the speaker is set up with a compatible iPhone or iPad, Siri AI on HomePod mini 2 can use broad world knowledge and personal context to help users \"get more done every day.\""
               },
               {
                 "t": "p",
-                "x": "제품 판매 이후 발생한 결함에 대한 제조사 책임도 강화했다. 제조사가 제공하거나 승인한 SW 업데이트와 업그레이드, AI의 지속적인 학습에 따른 기능 변화 등이 결함 판단에 반영된다. 제품 안전성 유지에 필요한 보안 업데이트를 제공하지 않아 피해가 발생한 경우에도 책임을 피하기 어려워졌다."
+                "x": "Siri AI on the HomePod mini 2 supports natural conversations, detailed answers, and improved smart home control."
               },
               {
                 "t": "p",
-                "x": "가전업계 플랫폼 사업 확대와 맞물려 파급력이 클 것으로 예상된다. EU 규제 강화로 플랫폼은 물론 SW까지 배상 범위가 확대된 만큼 플랫폼 개방에 따른 법적 책임과 외부 사업자 관리 부담도 커지게 됐다."
+                "x": "Since the HomePod mini 2 only has 2GB of RAM, it relies on a paired iOS device with Apple Intelligence support to process Siri AI personal requests. Siri AI is limited to the HomePod mini 2 and won't be coming to older devices."
               },
               {
                 "t": "p",
-                "x": "실제 삼성전자는 지난달 스마트싱스 응용프로그램인터페이스(API)에 유료화 정책을 도입했다. 이달 15일부터는 유료 요금제에 가입하지 않은 외부 앱의 API 연동을 중단한다."
+                "x": "Apple's release notes describe personal context understanding drawn from an Apple Intelligence-enabled iPhone, broad world knowledge, natural-language music and podcast discovery, and control of multiple smart home accessories and scenes in a single request. Siri AI on HomePod mini 2 is available in English, French, Japanese, Korean, Portuguese, and Spanish. Daily usage limits apply for some Apple Intelligence and Siri AI features."
               },
               {
                 "t": "p",
-                "x": "삼성전자 관계자는 “수익화 목적보다는 외부 사업자의 상업적 API 활용과 규제 강화에 대응하기 위한 차원”이라고 설명했다."
+                "x": "HomePod software can be installed through the Home app on the iPhone, iPad, or Mac via Home Settings > Software Update, or automatically if automatic updates are on."
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI now counts as a product\nGermany's new liability law",
-          "body": "Germany's new product liability law is in force, making appliance firmware, apps and AI subject to defect liability.",
-          "mini_headline": "AI as a product",
+        "ko": {
+          "headline": "HomePod mini 2\n27.3에 Siri AI",
+          "body": "HomePod Software 27.3으로 mini 2에 Siri AI가 들어간다.",
+          "mini_headline": "HomePod mini 2에 Siri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "Key changes in the revised EU Product Liability Directive (PLD)"
-              },
-              {
                 "t": "p",
-                "x": "Going forward, if consumers in Europe suffer harm from defects in software (SW) or applications (apps) delivered through smart TV sets and other devices, appliance makers will also be liable for damages. As Samsung Electronics, LG Electronics and other appliance makers expand into SW- and service-centered businesses, their quality-management burden after products are sold is expected to grow."
-              },
-              {
-                "t": "p",
-                "x": "According to the German federal government and others on the 13th, Germany's new product liability law, which reflects the European Union's (EU) revised Product Liability Directive (PLD), took effect on the 9th. Italy and the Netherlands also began applying their new rules on the same day."
-              },
-              {
-                "t": "p",
-                "x": "The move follows the EU's complete overhaul, after 41 years, of the product liability regime it introduced in 1985. Products placed on the market from the 9th are covered. Besides other EU member states such as France and Spain, Britain is also pursuing changes to its law."
-              },
-              {
-                "t": "p",
-                "x": "With this revision, the scope of what counts as a product in the EU expands from physical goods to the digital realm. The EU explicitly defines SW itself, including operating systems (OS), firmware, apps and AI, as products. Digital services needed to deliver a product's functions are also treated as product components if they fall within the manufacturer's control."
+                "x": "Apple이 오늘 iOS 27.3, iPadOS 27.3, macOS 27.3과 함께 HomePod와 HomePod mini용 HomePod Software 27.3을 내놨다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "Status of member states' transposition of the EU Product Liability Directive (PLD) into national law (as of December 9) - Source: law firm Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "The EU presented the smart TV as a representative case. If a TV maker advertised a particular video app as a product feature, both the maker and the app developer could be liable for damages caused by defects in that app, even if the consumer downloaded the app from a third party's website after purchase. Services that remotely control a smart refrigerator's temperature or operate appliances by voice could also fall under product liability."
+                "x": "HomePod Software 27.3으로 HomePod mini 2에 Siri AI가 들어간다. 호환되는 iPhone이나 iPad로 스피커를 설정하면 HomePod mini 2의 Siri AI가 폭넓은 세계 지식과 개인 맥락을 활용해 사용자가 \"매일 더 많은 일을 해내도록\" 돕는다."
               },
               {
                 "t": "p",
-                "x": "Manufacturers' liability for defects arising after a product is sold has also been strengthened. SW updates and upgrades provided or approved by the manufacturer, as well as changes in functionality from AI's continuous learning, will be factored into defect assessments. Manufacturers will also find it hard to avoid liability when harm results from failing to provide security updates needed to keep a product safe."
+                "x": "HomePod mini 2의 Siri AI는 대화가 자연스럽고 답변이 자세하며 스마트홈 제어도 한층 나아졌다."
               },
               {
                 "t": "p",
-                "x": "The impact is expected to be significant given appliance makers' expanding platform businesses. With tighter EU rules extending liability to platforms and even SW, the legal liability that comes with opening platforms and the burden of managing third-party providers have both grown."
+                "x": "HomePod mini 2는 RAM이 2GB뿐이어서 Siri AI의 개인 요청은 Apple Intelligence를 지원하는 페어링된 iOS 기기가 대신 처리한다. Siri AI는 HomePod mini 2에서만 쓸 수 있고 이전 기기에는 들어가지 않는다."
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics, in fact, introduced a paid policy for its SmartThings application programming interface (API) last month. From the 15th of this month, it will cut off API integration for third-party apps that have not signed up for a paid plan."
+                "x": "Apple 릴리스 노트가 꼽은 기능은 Apple Intelligence를 켠 iPhone에서 가져오는 개인 맥락 이해, 폭넓은 세계 지식, 자연어로 음악과 팟캐스트 찾기, 한 번의 요청으로 여러 스마트홈 액세서리와 장면 제어다. HomePod mini 2의 Siri AI는 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 지원한다. 일부 Apple Intelligence와 Siri AI 기능은 하루 사용 한도가 있다."
               },
               {
                 "t": "p",
-                "x": "A Samsung Electronics official explained, “It is less about monetization and more about responding to third parties' commercial use of the API and to tighter regulation.”"
+                "x": "HomePod 소프트웨어는 iPhone, iPad, Mac의 Home 앱에서 홈 설정 > 소프트웨어 업데이트로 설치한다. 자동 업데이트를 켜 두면 알아서 깔린다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIも製造物に\nドイツ新責任法が発効",
-          "body": "ドイツ新製造物責任法が発効し、家電のファームウェアやアプリ、AIも欠陥責任の対象になった。",
-          "mini_headline": "AIも製造物責任",
+          "headline": "HomePod mini 2\n27.3でSiri AI対応",
+          "body": "HomePod Software 27.3でmini 2にSiri AIが加わる。",
+          "mini_headline": "HomePod mini 2にSiri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "EU製造物責任指令(PLD)の主な改正内容"
-              },
-              {
                 "t": "p",
-                "x": "今後、欧州でスマートTVなどを通じて提供されるソフトウェア(SW)やアプリケーション(アプリ)の欠陥で消費者に被害が生じれば、家電メーカーも賠償責任を負うことになる。サムスン電子やLG電子など家電業界がSW・サービス中心に事業領域を広げる中、製品販売後の品質管理の負担も大きくなる見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "13日、ドイツ連邦政府などによると、欧州連合(EU)の改正製造物責任指令(PLD)を反映したドイツの新製造物責任法が9日に発効した。イタリアとオランダも同日、新たな規定の施行に入った。"
-              },
-              {
-                "t": "p",
-                "x": "EUが1985年に導入した製造物責任制度を41年ぶりに全面改正したことに伴う措置だ。9日以降に市場に投入される製品が適用対象となる。フランスやスペインなど他のEU加盟国だけでなく、英国も関連法の改正を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の法改正により、EUでは製造物の範囲が物理的な製品からデジタル領域へと広がる。EUはオペレーティングシステム(OS)やファームウェア、アプリ、AIなどSWそのものを製造物と明記した。製品の機能を実現するのに必要なデジタルサービスも、メーカーの管理範囲にあれば製品の構成要素とみなす。"
+                "x": "AppleはiOS 27.3、iPadOS 27.3、macOS 27.3とあわせて、HomePodとHomePod mini向けのHomePod Software 27.3を本日リリースした。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "EU製造物責任指令(PLD)の加盟国における国内法化の状況(12月9日時点) - 出典:法律事務所Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "EUはスマートTVを代表例に挙げた。TVメーカーが特定の動画アプリを製品機能として宣伝していた場合、消費者が購入後に外部事業者のウェブサイトからそのアプリをダウンロードしたとしても、アプリの欠陥による被害についてメーカーとアプリ開発者の双方が賠償責任を負い得る。スマート冷蔵庫の温度を遠隔で制御するサービスや、音声で家電を操作するサービスも製造物責任の対象に含まれる可能性がある。"
+                "x": "HomePod Software 27.3はHomePod mini 2にSiri AIを追加する。対応するiPhoneまたはiPadでスピーカーを設定すると、HomePod mini 2のSiri AIは幅広い世界の知識と個人のコンテキストを生かし、ユーザーが「毎日もっと多くのことをこなせる」よう手助けする。"
               },
               {
                 "t": "p",
-                "x": "製品販売後に生じた欠陥に対するメーカーの責任も強化した。メーカーが提供または承認したSWのアップデートやアップグレード、AIの継続的な学習による機能の変化なども欠陥の判断に反映される。製品の安全性維持に必要なセキュリティアップデートを提供せずに被害が生じた場合も、責任を免れるのは難しくなった。"
+                "x": "HomePod mini 2のSiri AIは、自然な会話、詳しい回答、向上したスマートホーム操作に対応する。"
               },
               {
                 "t": "p",
-                "x": "家電業界のプラットフォーム事業拡大と相まって、影響は大きいとみられる。EUの規制強化でプラットフォームはもちろんSWにまで賠償範囲が広がったため、プラットフォーム開放に伴う法的責任や外部事業者の管理負担も大きくなった。"
+                "x": "HomePod mini 2のRAMは2GBしかないため、Siri AIの個人的なリクエストの処理は、Apple Intelligenceに対応したペアリング済みのiOSデバイスに任せる。Siri AIはHomePod mini 2に限られ、旧機種には提供されない。"
               },
               {
                 "t": "p",
-                "x": "実際、サムスン電子は先月、SmartThingsのアプリケーションプログラミングインターフェース(API)に有料化方針を導入した。今月15日からは、有料プランに加入していない外部アプリのAPI連携を停止する。"
+                "x": "Appleのリリースノートには、Apple Intelligenceを有効にしたiPhoneから得る個人のコンテキストの理解、幅広い世界の知識、自然言語による音楽とポッドキャストの検索、一度のリクエストで複数のスマートホームアクセサリやシーンを操作する機能が挙げられている。HomePod mini 2のSiri AIは英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語で利用できる。一部のApple IntelligenceとSiri AIの機能には一日あたりの利用上限がある。"
               },
               {
                 "t": "p",
-                "x": "サムスン電子の関係者は「収益化が目的というよりも、外部事業者による商業的なAPI利用と規制強化に対応するためだ」と説明した。"
+                "x": "HomePodソフトウェアは、iPhone、iPad、MacのHomeアプリで「ホーム設定」>「ソフトウェアアップデート」からインストールできる。自動アップデートをオンにしていれば自動でインストールされる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI也算产品\n德国新责任法生效",
-          "body": "德国新产品责任法生效，家电的固件、应用和AI也被纳入缺陷责任范围。",
-          "mini_headline": "AI也负产品责任",
+          "headline": "HomePod mini 2\n27.3新增Siri AI",
+          "body": "HomePod Software 27.3为mini 2带来了Siri AI。",
+          "mini_headline": "HomePod mini 2迎来Siri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "EU产品责任指令(PLD)主要修订内容"
-              },
-              {
                 "t": "p",
-                "x": "今后在欧洲，如果通过智能TV等提供的软件(SW)或应用程序(应用)存在缺陷并给消费者造成损害，家电制造商也将承担赔偿责任。在三星电子、LG电子等家电企业以SW和服务为中心拓展业务的背景下，产品售后的质量管理负担预计也将加重。"
-              },
-              {
-                "t": "p",
-                "x": "据德国联邦政府等方面13日消息，反映欧盟(EU)修订版产品责任指令(PLD)的德国新产品责任法已于9日生效。意大利和荷兰也于同日开始施行新规。"
-              },
-              {
-                "t": "p",
-                "x": "此举源于EU对其1985年引入的产品责任制度进行了41年来的首次全面改革。9日起投放市场的产品适用新规。除法国、西班牙等其他EU成员国外，英国也在推进相关法律的修订。"
-              },
-              {
-                "t": "p",
-                "x": "根据此次修法，EU的产品范围从实体产品扩展到数字领域。EU明确将操作系统(OS)、固件、应用、AI等SW本身列为产品。实现产品功能所需的数字服务，若处于制造商控制范围内，也被视为产品组成部分。"
+                "x": "Apple今天随iOS 27.3、iPadOS 27.3和macOS 27.3一同发布了适用于HomePod和HomePod mini的HomePod Software 27.3。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "EU产品责任指令(PLD)在各成员国转化为国内法的情况(截至12月9日) - 资料：Faegre Drinker律师事务所"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "EU以智能TV作为典型案例。如果TV制造商将某款视频应用作为产品功能进行宣传，即使消费者在购买后从第三方网站下载该应用，对于该应用缺陷造成的损害，制造商和应用开发商都可能承担赔偿责任。远程控制智能冰箱温度的服务、以语音操控家电的服务也可能被纳入产品责任适用范围。"
+                "x": "HomePod Software 27.3为HomePod mini 2加入了Siri AI。当这款音箱与兼容的iPhone或iPad一起完成设置后，HomePod mini 2上的Siri AI可以运用广泛的世界知识和个人情境，帮助用户“每天完成更多事情”。"
               },
               {
                 "t": "p",
-                "x": "制造商对产品售出后出现的缺陷所负的责任也得到加强。制造商提供或批准的SW更新与升级、AI持续学习带来的功能变化等，都将纳入缺陷认定。因未提供维持产品安全所需的安全更新而造成损害的，制造商也难以免责。"
+                "x": "HomePod mini 2上的Siri AI支持自然对话、详细回答以及更好的智能家居控制。"
               },
               {
                 "t": "p",
-                "x": "结合家电企业扩大平台业务的趋势，预计影响将相当大。随着EU加强监管，赔偿范围从平台延伸至SW，开放平台带来的法律责任和第三方管理负担也随之加重。"
+                "x": "由于HomePod mini 2只有2GB RAM，它需要借助一台支持Apple Intelligence的已配对iOS设备来处理Siri AI的个人请求。Siri AI仅限HomePod mini 2，不会登陆旧款设备。"
               },
               {
                 "t": "p",
-                "x": "事实上，三星电子上个月对SmartThings应用程序接口(API)推出了收费政策。从本月15日起，将停止未订阅付费套餐的第三方应用的API对接。"
+                "x": "Apple的发布说明提到：从启用Apple Intelligence的iPhone获取的个人情境理解、广泛的世界知识、用自然语言发现音乐和播客，以及在一次请求中控制多个智能家居配件和场景。HomePod mini 2上的Siri AI支持英语、法语、日语、韩语、葡萄牙语和西班牙语。部分Apple Intelligence和Siri AI功能设有每日使用上限。"
               },
               {
                 "t": "p",
-                "x": "三星电子相关人士解释称：“这与其说是为了盈利，不如说是为了应对第三方对API的商业化使用以及监管加强。”"
+                "x": "HomePod软件可通过iPhone、iPad或Mac上的Home应用，在“家庭设置 > 软件更新”中安装；若开启了自动更新，也会自动安装。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI también es un producto\nNueva ley alemana en vigor",
-          "body": "La nueva ley alemana de responsabilidad del producto, ya vigente, cubre firmware, apps y AI de electrodomésticos.",
-          "mini_headline": "La AI, como producto",
+          "headline": "HomePod mini 2 recibe Siri AI\ncon el software 27.3",
+          "body": "HomePod Software 27.3 lleva Siri AI al HomePod mini 2, que usa un iPhone o iPad vinculado para peticiones personales.",
+          "mini_headline": "Siri AI llega al HomePod mini 2",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "Principales cambios de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU"
-              },
-              {
                 "t": "p",
-                "x": "En adelante, si los consumidores en Europa sufren daños por defectos en software (SW) o aplicaciones (apps) ofrecidos a través de la smart TV y otros dispositivos, los fabricantes de electrodomésticos también deberán responder por los daños. A medida que Samsung Electronics, LG Electronics y otras empresas del sector amplían su negocio hacia el SW y los servicios, se prevé que aumente también la carga de control de calidad tras la venta de los productos."
-              },
-              {
-                "t": "p",
-                "x": "Según el Gobierno federal alemán y otras fuentes el día 13, la nueva ley alemana de responsabilidad por productos, que incorpora la Directiva de responsabilidad por productos defectuosos (PLD) revisada de la Unión Europea (EU), entró en vigor el día 9. Italia y los Países Bajos también comenzaron a aplicar sus nuevas normas ese mismo día."
-              },
-              {
-                "t": "p",
-                "x": "La medida responde a la reforma integral, 41 años después, del régimen de responsabilidad por productos que la EU introdujo en 1985. Se aplica a los productos comercializados a partir del día 9. Además de otros Estados miembros de la EU, como Francia y España, el Reino Unido también impulsa cambios en su legislación."
-              },
-              {
-                "t": "p",
-                "x": "Con esta reforma, el concepto de producto en la EU se amplía de los bienes físicos al ámbito digital. La EU establece expresamente que el SW en sí, incluidos los sistemas operativos (OS), el firmware, las apps y la AI, es un producto. Los servicios digitales necesarios para que un producto funcione también se consideran componentes del producto si están bajo el control del fabricante."
+                "x": "Junto con iOS 27.3, iPadOS 27.3 y macOS 27.3, Apple lanzó hoy HomePod Software 27.3 para el HomePod y el HomePod mini."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "Estado de la transposición de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU a las legislaciones nacionales (a 9 de diciembre) - Fuente: bufete Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "La EU presentó la smart TV como caso representativo. Si un fabricante de TV anunció una app de video concreta como función del producto, tanto el fabricante como el desarrollador de la app podrían responder por los daños causados por defectos de esa app, aunque el consumidor la haya descargado después de la compra desde el sitio web de un tercero. Los servicios que controlan a distancia la temperatura de un refrigerador inteligente o que permiten manejar electrodomésticos por voz también podrían quedar sujetos a la responsabilidad por productos."
+                "x": "HomePod Software 27.3 añade Siri AI al HomePod mini 2. Cuando el altavoz se configura con un iPhone o iPad compatible, Siri AI en el HomePod mini 2 puede usar un amplio conocimiento del mundo y el contexto personal para ayudar a los usuarios a \"hacer más cada día\"."
               },
               {
                 "t": "p",
-                "x": "También se refuerza la responsabilidad del fabricante por defectos surgidos después de la venta. Las actualizaciones y mejoras de SW suministradas o aprobadas por el fabricante, así como los cambios de funcionamiento derivados del aprendizaje continuo de la AI, se tendrán en cuenta al evaluar un defecto. Tampoco será fácil eludir la responsabilidad cuando se produzcan daños por no ofrecer las actualizaciones de seguridad necesarias para mantener la seguridad del producto."
+                "x": "Siri AI en el HomePod mini 2 admite conversaciones naturales, respuestas detalladas y un control mejorado del hogar inteligente."
               },
               {
                 "t": "p",
-                "x": "Se espera un impacto considerable, dada la expansión del negocio de plataformas en el sector de electrodomésticos. Como el endurecimiento de las normas de la EU amplía la responsabilidad a las plataformas e incluso al SW, crecen también la responsabilidad legal derivada de abrir las plataformas y la carga de gestionar a terceros."
+                "x": "Como el HomePod mini 2 solo tiene 2GB de RAM, depende de un dispositivo iOS vinculado compatible con Apple Intelligence para procesar las peticiones personales de Siri AI. Siri AI se limita al HomePod mini 2 y no llegará a dispositivos anteriores."
               },
               {
                 "t": "p",
-                "x": "De hecho, Samsung Electronics introdujo el mes pasado una política de pago para la interfaz de programación de aplicaciones (API) de SmartThings. A partir del día 15 de este mes, cortará la integración por API de las apps de terceros que no se hayan suscrito a un plan de pago."
+                "x": "Las notas de la versión de Apple describen la comprensión del contexto personal obtenido de un iPhone con Apple Intelligence activado, un amplio conocimiento del mundo, la búsqueda de música y podcasts en lenguaje natural y el control de varios accesorios y escenas del hogar inteligente en una sola petición. Siri AI en el HomePod mini 2 está disponible en inglés, francés, japonés, coreano, portugués y español. Algunas funciones de Apple Intelligence y Siri AI tienen límites de uso diario."
               },
               {
                 "t": "p",
-                "x": "Un responsable de Samsung Electronics explicó: “Más que con fines de monetización, se trata de responder al uso comercial de la API por parte de terceros y al endurecimiento de la regulación”."
+                "x": "El software del HomePod se puede instalar desde la app Home en el iPhone, iPad o Mac, en Ajustes de la casa > Actualización de software, o de forma automática si las actualizaciones automáticas están activadas."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI now counts as a product\nGermany's new liability law",
-          "body": "Germany's new product liability law is in force, making appliance firmware, apps and AI subject to defect liability.",
-          "mini_headline": "AI as a product",
+        "ko": {
+          "headline": "HomePod mini 2\n27.3에 Siri AI",
+          "body": "HomePod Software 27.3이 mini 2에 Siri AI를 더한다.",
+          "mini_headline": "HomePod mini 2에 Siri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "Key changes in the revised EU Product Liability Directive (PLD)"
-              },
-              {
                 "t": "p",
-                "x": "Going forward, if consumers in Europe suffer harm from defects in software (SW) or applications (apps) delivered through smart TV sets and other devices, appliance makers will also be liable for damages. As Samsung Electronics, LG Electronics and other appliance makers expand into SW- and service-centered businesses, their quality-management burden after products are sold is expected to grow."
-              },
-              {
-                "t": "p",
-                "x": "According to the German federal government and others on the 13th, Germany's new product liability law, which reflects the European Union's (EU) revised Product Liability Directive (PLD), took effect on the 9th. Italy and the Netherlands also began applying their new rules on the same day."
-              },
-              {
-                "t": "p",
-                "x": "The move follows the EU's complete overhaul, after 41 years, of the product liability regime it introduced in 1985. Products placed on the market from the 9th are covered. Besides other EU member states such as France and Spain, Britain is also pursuing changes to its law."
-              },
-              {
-                "t": "p",
-                "x": "With this revision, the scope of what counts as a product in the EU expands from physical goods to the digital realm. The EU explicitly defines SW itself, including operating systems (OS), firmware, apps and AI, as products. Digital services needed to deliver a product's functions are also treated as product components if they fall within the manufacturer's control."
+                "x": "Apple은 오늘 iOS 27.3, iPadOS 27.3, macOS 27.3과 함께 HomePod와 HomePod mini용 HomePod Software 27.3을 내놓았다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "Status of member states' transposition of the EU Product Liability Directive (PLD) into national law (as of December 9) - Source: law firm Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "The EU presented the smart TV as a representative case. If a TV maker advertised a particular video app as a product feature, both the maker and the app developer could be liable for damages caused by defects in that app, even if the consumer downloaded the app from a third party's website after purchase. Services that remotely control a smart refrigerator's temperature or operate appliances by voice could also fall under product liability."
+                "x": "HomePod Software 27.3은 HomePod mini 2에 Siri AI를 더한다. 호환되는 iPhone이나 iPad로 스피커를 설정하면 HomePod mini 2의 Siri AI는 폭넓은 세계 지식과 개인 맥락을 활용해 사용자가 \"매일 더 많은 일을 해내도록\" 돕는다."
               },
               {
                 "t": "p",
-                "x": "Manufacturers' liability for defects arising after a product is sold has also been strengthened. SW updates and upgrades provided or approved by the manufacturer, as well as changes in functionality from AI's continuous learning, will be factored into defect assessments. Manufacturers will also find it hard to avoid liability when harm results from failing to provide security updates needed to keep a product safe."
+                "x": "HomePod mini 2의 Siri AI는 자연스러운 대화와 자세한 답변, 한층 나아진 스마트홈 제어를 지원한다."
               },
               {
                 "t": "p",
-                "x": "The impact is expected to be significant given appliance makers' expanding platform businesses. With tighter EU rules extending liability to platforms and even SW, the legal liability that comes with opening platforms and the burden of managing third-party providers have both grown."
+                "x": "HomePod mini 2는 RAM이 2GB뿐이라 Siri AI의 개인 요청 처리를 Apple Intelligence를 지원하는 페어링된 iOS 기기에 맡긴다. Siri AI는 HomePod mini 2 전용이며 이전 기기에는 제공하지 않는다."
               },
               {
                 "t": "p",
-                "x": "Samsung Electronics, in fact, introduced a paid policy for its SmartThings application programming interface (API) last month. From the 15th of this month, it will cut off API integration for third-party apps that have not signed up for a paid plan."
+                "x": "Apple의 릴리스 노트는 Apple Intelligence를 켠 iPhone에서 가져오는 개인 맥락 이해, 폭넓은 세계 지식, 자연어로 음악과 팟캐스트 찾기, 한 번의 요청으로 여러 스마트홈 액세서리와 장면을 제어하는 기능을 소개한다. HomePod mini 2의 Siri AI는 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어로 쓸 수 있다. 일부 Apple Intelligence와 Siri AI 기능에는 일일 사용 한도가 있다."
               },
               {
                 "t": "p",
-                "x": "A Samsung Electronics official explained, “It is less about monetization and more about responding to third parties' commercial use of the API and to tighter regulation.”"
+                "x": "HomePod 소프트웨어는 iPhone, iPad, Mac의 Home 앱에서 홈 설정 > 소프트웨어 업데이트로 설치할 수 있고, 자동 업데이트를 켜 두면 알아서 설치된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIも製造物に\nドイツ新責任法が発効",
-          "body": "ドイツ新製造物責任法が発効し、家電のファームウェアやアプリ、AIも欠陥責任の対象になった。",
-          "mini_headline": "AIも製造物責任",
+          "headline": "HomePod mini 2\n27.3でSiri AI対応",
+          "body": "HomePod Software 27.3でmini 2にSiri AIが加わる。",
+          "mini_headline": "HomePod mini 2にSiri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "EU製造物責任指令(PLD)の主な改正内容"
-              },
-              {
                 "t": "p",
-                "x": "今後、欧州でスマートTVなどを通じて提供されるソフトウェア(SW)やアプリケーション(アプリ)の欠陥で消費者に被害が生じれば、家電メーカーも賠償責任を負うことになる。サムスン電子やLG電子など家電業界がSW・サービス中心に事業領域を広げる中、製品販売後の品質管理の負担も大きくなる見通しだ。"
-              },
-              {
-                "t": "p",
-                "x": "13日、ドイツ連邦政府などによると、欧州連合(EU)の改正製造物責任指令(PLD)を反映したドイツの新製造物責任法が9日に発効した。イタリアとオランダも同日、新たな規定の施行に入った。"
-              },
-              {
-                "t": "p",
-                "x": "EUが1985年に導入した製造物責任制度を41年ぶりに全面改正したことに伴う措置だ。9日以降に市場に投入される製品が適用対象となる。フランスやスペインなど他のEU加盟国だけでなく、英国も関連法の改正を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の法改正により、EUでは製造物の範囲が物理的な製品からデジタル領域へと広がる。EUはオペレーティングシステム(OS)やファームウェア、アプリ、AIなどSWそのものを製造物と明記した。製品の機能を実現するのに必要なデジタルサービスも、メーカーの管理範囲にあれば製品の構成要素とみなす。"
+                "x": "AppleはiOS 27.3、iPadOS 27.3、macOS 27.3とあわせて、HomePodとHomePod mini向けのHomePod Software 27.3を本日リリースした。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "EU製造物責任指令(PLD)の加盟国における国内法化の状況(12月9日時点) - 出典:法律事務所Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "EUはスマートTVを代表例に挙げた。TVメーカーが特定の動画アプリを製品機能として宣伝していた場合、消費者が購入後に外部事業者のウェブサイトからそのアプリをダウンロードしたとしても、アプリの欠陥による被害についてメーカーとアプリ開発者の双方が賠償責任を負い得る。スマート冷蔵庫の温度を遠隔で制御するサービスや、音声で家電を操作するサービスも製造物責任の対象に含まれる可能性がある。"
+                "x": "HomePod Software 27.3はHomePod mini 2にSiri AIを追加する。対応するiPhoneまたはiPadでスピーカーを設定すると、HomePod mini 2のSiri AIは幅広い世界の知識と個人のコンテキストを生かし、ユーザーが「毎日もっと多くのことをこなせる」よう手助けする。"
               },
               {
                 "t": "p",
-                "x": "製品販売後に生じた欠陥に対するメーカーの責任も強化した。メーカーが提供または承認したSWのアップデートやアップグレード、AIの継続的な学習による機能の変化なども欠陥の判断に反映される。製品の安全性維持に必要なセキュリティアップデートを提供せずに被害が生じた場合も、責任を免れるのは難しくなった。"
+                "x": "HomePod mini 2のSiri AIは、自然な会話、詳しい回答、向上したスマートホーム操作に対応する。"
               },
               {
                 "t": "p",
-                "x": "家電業界のプラットフォーム事業拡大と相まって、影響は大きいとみられる。EUの規制強化でプラットフォームはもちろんSWにまで賠償範囲が広がったため、プラットフォーム開放に伴う法的責任や外部事業者の管理負担も大きくなった。"
+                "x": "HomePod mini 2のRAMは2GBしかないため、Siri AIの個人的なリクエストの処理は、Apple Intelligenceに対応したペアリング済みのiOSデバイスに任せる。Siri AIはHomePod mini 2に限られ、旧機種には提供されない。"
               },
               {
                 "t": "p",
-                "x": "実際、サムスン電子は先月、SmartThingsのアプリケーションプログラミングインターフェース(API)に有料化方針を導入した。今月15日からは、有料プランに加入していない外部アプリのAPI連携を停止する。"
+                "x": "Appleのリリースノートには、Apple Intelligenceを有効にしたiPhoneから得る個人のコンテキストの理解、幅広い世界の知識、自然言語による音楽とポッドキャストの検索、一度のリクエストで複数のスマートホームアクセサリやシーンを操作する機能が挙げられている。HomePod mini 2のSiri AIは英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語で利用できる。一部のApple IntelligenceとSiri AIの機能には一日あたりの利用上限がある。"
               },
               {
                 "t": "p",
-                "x": "サムスン電子の関係者は「収益化が目的というよりも、外部事業者による商業的なAPI利用と規制強化に対応するためだ」と説明した。"
+                "x": "HomePodソフトウェアは、iPhone、iPad、MacのHomeアプリで「ホーム設定」>「ソフトウェアアップデート」からインストールできる。自動アップデートをオンにしていれば自動でインストールされる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI也算产品\n德国新责任法生效",
-          "body": "德国新产品责任法生效，家电的固件、应用和AI也被纳入缺陷责任范围。",
-          "mini_headline": "AI也负产品责任",
+          "headline": "HomePod mini 2\n27.3新增Siri AI",
+          "body": "HomePod Software 27.3为mini 2带来了Siri AI。",
+          "mini_headline": "HomePod mini 2迎来Siri AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "EU产品责任指令(PLD)主要修订内容"
-              },
-              {
                 "t": "p",
-                "x": "今后在欧洲，如果通过智能TV等提供的软件(SW)或应用程序(应用)存在缺陷并给消费者造成损害，家电制造商也将承担赔偿责任。在三星电子、LG电子等家电企业以SW和服务为中心拓展业务的背景下，产品售后的质量管理负担预计也将加重。"
-              },
-              {
-                "t": "p",
-                "x": "据德国联邦政府等方面13日消息，反映欧盟(EU)修订版产品责任指令(PLD)的德国新产品责任法已于9日生效。意大利和荷兰也于同日开始施行新规。"
-              },
-              {
-                "t": "p",
-                "x": "此举源于EU对其1985年引入的产品责任制度进行了41年来的首次全面改革。9日起投放市场的产品适用新规。除法国、西班牙等其他EU成员国外，英国也在推进相关法律的修订。"
-              },
-              {
-                "t": "p",
-                "x": "根据此次修法，EU的产品范围从实体产品扩展到数字领域。EU明确将操作系统(OS)、固件、应用、AI等SW本身列为产品。实现产品功能所需的数字服务，若处于制造商控制范围内，也被视为产品组成部分。"
+                "x": "Apple今天随iOS 27.3、iPadOS 27.3和macOS 27.3一同发布了适用于HomePod和HomePod mini的HomePod Software 27.3。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "EU产品责任指令(PLD)在各成员国转化为国内法的情况(截至12月9日) - 资料：Faegre Drinker律师事务所"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "EU以智能TV作为典型案例。如果TV制造商将某款视频应用作为产品功能进行宣传，即使消费者在购买后从第三方网站下载该应用，对于该应用缺陷造成的损害，制造商和应用开发商都可能承担赔偿责任。远程控制智能冰箱温度的服务、以语音操控家电的服务也可能被纳入产品责任适用范围。"
+                "x": "HomePod Software 27.3为HomePod mini 2加入了Siri AI。当这款音箱与兼容的iPhone或iPad一起完成设置后，HomePod mini 2上的Siri AI可以运用广泛的世界知识和个人情境，帮助用户“每天完成更多事情”。"
               },
               {
                 "t": "p",
-                "x": "制造商对产品售出后出现的缺陷所负的责任也得到加强。制造商提供或批准的SW更新与升级、AI持续学习带来的功能变化等，都将纳入缺陷认定。因未提供维持产品安全所需的安全更新而造成损害的，制造商也难以免责。"
+                "x": "HomePod mini 2上的Siri AI支持自然对话、详细回答以及更好的智能家居控制。"
               },
               {
                 "t": "p",
-                "x": "结合家电企业扩大平台业务的趋势，预计影响将相当大。随着EU加强监管，赔偿范围从平台延伸至SW，开放平台带来的法律责任和第三方管理负担也随之加重。"
+                "x": "由于HomePod mini 2只有2GB RAM，它需要借助一台支持Apple Intelligence的已配对iOS设备来处理Siri AI的个人请求。Siri AI仅限HomePod mini 2，不会登陆旧款设备。"
               },
               {
                 "t": "p",
-                "x": "事实上，三星电子上个月对SmartThings应用程序接口(API)推出了收费政策。从本月15日起，将停止未订阅付费套餐的第三方应用的API对接。"
+                "x": "Apple的发布说明提到：从启用Apple Intelligence的iPhone获取的个人情境理解、广泛的世界知识、用自然语言发现音乐和播客，以及在一次请求中控制多个智能家居配件和场景。HomePod mini 2上的Siri AI支持英语、法语、日语、韩语、葡萄牙语和西班牙语。部分Apple Intelligence和Siri AI功能设有每日使用上限。"
               },
               {
                 "t": "p",
-                "x": "三星电子相关人士解释称：“这与其说是为了盈利，不如说是为了应对第三方对API的商业化使用以及监管加强。”"
+                "x": "HomePod软件可通过iPhone、iPad或Mac上的Home应用，在“家庭设置 > 软件更新”中安装；若开启了自动更新，也会自动安装。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI también es un producto\nNueva ley alemana en vigor",
-          "body": "La nueva ley alemana de responsabilidad del producto, ya vigente, cubre firmware, apps y AI de electrodomésticos.",
-          "mini_headline": "La AI, como producto",
+          "headline": "HomePod mini 2 recibe Siri AI\ncon el software 27.3",
+          "body": "HomePod Software 27.3 lleva Siri AI al HomePod mini 2, que usa un iPhone o iPad vinculado para peticiones personales.",
+          "mini_headline": "Siri AI llega al HomePod mini 2",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-                "cap": "Principales cambios de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU"
-              },
-              {
                 "t": "p",
-                "x": "En adelante, si los consumidores en Europa sufren daños por defectos en software (SW) o aplicaciones (apps) ofrecidos a través de la smart TV y otros dispositivos, los fabricantes de electrodomésticos también deberán responder por los daños. A medida que Samsung Electronics, LG Electronics y otras empresas del sector amplían su negocio hacia el SW y los servicios, se prevé que aumente también la carga de control de calidad tras la venta de los productos."
-              },
-              {
-                "t": "p",
-                "x": "Según el Gobierno federal alemán y otras fuentes el día 13, la nueva ley alemana de responsabilidad por productos, que incorpora la Directiva de responsabilidad por productos defectuosos (PLD) revisada de la Unión Europea (EU), entró en vigor el día 9. Italia y los Países Bajos también comenzaron a aplicar sus nuevas normas ese mismo día."
-              },
-              {
-                "t": "p",
-                "x": "La medida responde a la reforma integral, 41 años después, del régimen de responsabilidad por productos que la EU introdujo en 1985. Se aplica a los productos comercializados a partir del día 9. Además de otros Estados miembros de la EU, como Francia y España, el Reino Unido también impulsa cambios en su legislación."
-              },
-              {
-                "t": "p",
-                "x": "Con esta reforma, el concepto de producto en la EU se amplía de los bienes físicos al ámbito digital. La EU establece expresamente que el SW en sí, incluidos los sistemas operativos (OS), el firmware, las apps y la AI, es un producto. Los servicios digitales necesarios para que un producto funcione también se consideran componentes del producto si están bajo el control del fabricante."
+                "x": "Junto con iOS 27.3, iPadOS 27.3 y macOS 27.3, Apple lanzó hoy HomePod Software 27.3 para el HomePod y el HomePod mini."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.aab8423be3104874b590393e13f4f4a3_P1.jpg",
-                "cap": "Estado de la transposición de la Directiva de responsabilidad por productos defectuosos (PLD) de la EU a las legislaciones nacionales (a 9 de diciembre) - Fuente: bufete Faegre Drinker"
+                "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+                "cap": "HomePod mini 2"
               },
               {
                 "t": "p",
-                "x": "La EU presentó la smart TV como caso representativo. Si un fabricante de TV anunció una app de video concreta como función del producto, tanto el fabricante como el desarrollador de la app podrían responder por los daños causados por defectos de esa app, aunque el consumidor la haya descargado después de la compra desde el sitio web de un tercero. Los servicios que controlan a distancia la temperatura de un refrigerador inteligente o que permiten manejar electrodomésticos por voz también podrían quedar sujetos a la responsabilidad por productos."
+                "x": "HomePod Software 27.3 añade Siri AI al HomePod mini 2. Cuando el altavoz se configura con un iPhone o iPad compatible, Siri AI en el HomePod mini 2 puede usar un amplio conocimiento del mundo y el contexto personal para ayudar a los usuarios a \"hacer más cada día\"."
               },
               {
                 "t": "p",
-                "x": "También se refuerza la responsabilidad del fabricante por defectos surgidos después de la venta. Las actualizaciones y mejoras de SW suministradas o aprobadas por el fabricante, así como los cambios de funcionamiento derivados del aprendizaje continuo de la AI, se tendrán en cuenta al evaluar un defecto. Tampoco será fácil eludir la responsabilidad cuando se produzcan daños por no ofrecer las actualizaciones de seguridad necesarias para mantener la seguridad del producto."
+                "x": "Siri AI en el HomePod mini 2 admite conversaciones naturales, respuestas detalladas y un control mejorado del hogar inteligente."
               },
               {
                 "t": "p",
-                "x": "Se espera un impacto considerable, dada la expansión del negocio de plataformas en el sector de electrodomésticos. Como el endurecimiento de las normas de la EU amplía la responsabilidad a las plataformas e incluso al SW, crecen también la responsabilidad legal derivada de abrir las plataformas y la carga de gestionar a terceros."
+                "x": "Como el HomePod mini 2 solo tiene 2GB de RAM, depende de un dispositivo iOS vinculado compatible con Apple Intelligence para procesar las peticiones personales de Siri AI. Siri AI se limita al HomePod mini 2 y no llegará a dispositivos anteriores."
               },
               {
                 "t": "p",
-                "x": "De hecho, Samsung Electronics introdujo el mes pasado una política de pago para la interfaz de programación de aplicaciones (API) de SmartThings. A partir del día 15 de este mes, cortará la integración por API de las apps de terceros que no se hayan suscrito a un plan de pago."
+                "x": "Las notas de la versión de Apple describen la comprensión del contexto personal obtenido de un iPhone con Apple Intelligence activado, un amplio conocimiento del mundo, la búsqueda de música y podcasts en lenguaje natural y el control de varios accesorios y escenas del hogar inteligente en una sola petición. Siri AI en el HomePod mini 2 está disponible en inglés, francés, japonés, coreano, portugués y español. Algunas funciones de Apple Intelligence y Siri AI tienen límites de uso diario."
               },
               {
                 "t": "p",
-                "x": "Un responsable de Samsung Electronics explicó: “Más que con fines de monetización, se trata de responder al uso comercial de la API por parte de terceros y al endurecimiento de la regulación”."
+                "x": "El software del HomePod se puede instalar desde la app Home en el iPhone, iPad o Mac, en Ajustes de la casa > Actualización de software, o de forma automática si las actualizaciones automáticas están activadas."
               }
             ]
           }
@@ -575,15 +405,15 @@
       }
     },
     {
-      "id": "lg-2027-agentic-tvs",
+      "id": "anker-sleep4-snore",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
-      "body": "LG가 CES 2027에서 2027 TVs의 핵심으로 에이전틱 AI를 내세운다.",
-      "mini_headline": "LG 에이전틱 AI TVs",
+      "headline": "Anker Sleep 4\n파트너 코골이에 맞춘다",
+      "body": "Sleep 4 케이스가 마이크 세 개로 코골이를 듣고 AI가 마스킹 음을 맞춘다.",
+      "mini_headline": "Anker 이어버드, 코골이를 가린다",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -591,233 +421,263 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-            "cap": "LG G5 OLED TV"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+            "cap": "Anker Sleep 4 코골이 차단 이어버드"
           },
           {
             "t": "p",
-            "x": "AI가 더 늘어나길 바라지 않는 소유자도 있겠지만, LG는 또다시 TV AI에 크게 건다. LG는 1월 4일부터 8일까지 라스베이거스에서 여는 The Preview에서 2027 TVs의 핵심 주제인 에이전틱 AI를 선보인다고 밝혔다. 이 AI가 사용자의 다음 필요를 미리 읽고 요청하지 않아도 먼저 도움을 제안한다는 게 LG의 설명이다. 모델과 사양, 가격은 물론 AI를 끌 수 있는지도 아직 밝히지 않았다."
+            "x": "Anker가 9월 IFA에서 미리 공개한 Sleep Earbuds 4를 US 시장에 내놨다. 미국 출시일은 12월 8일이며 본국 시장에서도 막 판매에 들어갔다."
           },
           {
             "t": "p",
-            "x": "LG의 2026 TVs에는 이미 AI 도구가 여럿 들어가 있다. CES 2026 보도자료를 보면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
+            "x": "Anker는 새 모델이 전작보다 20% 작고 이어버드 한 쪽 무게가 약 3 g이라고 밝혔다. 이어팁은 다섯 가지, 고정용 윙은 네 가지 크기가 함께 들어 있다."
           },
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-            "cap": "LG Preview 2027"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+            "cap": "Sleep 4 이어버드는 옆으로 누워 자는 사람도 편하게 낄 수 있다"
           },
           {
             "t": "p",
-            "x": "Copilot 사례가 분명한 경고 신호다. 2025년 12월 webOS 업데이트 때 소유자가 지울 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 관심이 없다고 답했다."
+            "x": "케이스의 마이크 세 개 배열이 코골이를 잡아내면 이어버드의 AI가 크기와 유형에 맞춰 마스킹 소리를 조절한다. 교통 소음이나 가전 소음 같은 저·중주파수 소리는 노이즈 캔슬링이 평균 3~5 dB 더 깊어졌다는 게 Anker의 주장이다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+            "cap": "케이스가 코골이 크기와 변화를 감지해 ANC를 맞춘다."
           },
           {
             "t": "p",
-            "x": "LG는 여러 겹의 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지킨다고 말한다. 다만 AI가 사용자 데이터를 어디서 처리하는지는 설명이 없다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월에 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관 팝업을 띄워야 한다."
+            "x": "Bluetooth 스트리밍 재생 시간은 노이즈 캔슬링을 켜면 8시간, 끄면 11시간이다. 로컬 재생은 각각 9.5시간과 14.5시간으로 늘어난다. 케이스로 약 두 번 더 충전할 수 있고 무선 충전도 된다."
           },
           {
             "t": "p",
-            "x": "LG는 아직 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격이 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
+            "x": "Sleep Earbuds 4의 가격은 US Amazon $229.99, 유럽 €229다. 가장 뚜렷한 경쟁작은 $279짜리 Ozlo Sleepbuds 2인데, ANC와 무선 충전을 모두 갖추지는 않았다. $349.99로 발표된 Sleep Earbuds 4 Pro는 2027년으로 미뤄졌다고 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LG makes agentic AI\nthe theme of its 2027 TVs",
-          "body": "LG says agentic AI headlines its 2027 TVs at CES 2027, but has not named models, prices or an off switch.",
-          "mini_headline": "LG's agentic AI TVs",
+          "headline": "Anker Sleep 4 earbuds\nadapt to a partner's snoring",
+          "body": "The Sleep 4 case hears snoring through three mics, and on-bud AI matches the masking audio to its volume and type.",
+          "mini_headline": "Anker earbuds mask snoring",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4 anti snoring earbuds"
               },
               {
                 "t": "p",
-                "x": "LG is betting big on TV AI again, even though some owners may not want more of it. LG says agentic AI is the main theme for its 2027 TVs, which it will show at The Preview in Las Vegas from January 4 to 8. LG says the AI can anticipate your next need and offer help unprompted. It hasn’t named a model, spec, or price yet, or said whether you can turn the AI off."
+                "x": "After previewing them at IFA in September, Anker has now brought the Sleep Earbuds 4 to market in the US, where they launched on December 8, and to its home turf, where sales just kicked off."
               },
               {
                 "t": "p",
-                "x": "LG’s 2026 TVs already stack several AI tools, and its CES 2026 release says they integrate both Microsoft Copilot and Google Gemini."
+                "x": "Anker says the new model has a 20% smaller profile than its predecessor, and each bud weighs about 3 g. Buyers also get five ear tip sizes and four sizes of stabilizing wings."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "The Sleep 4 earbuds offer comfortable wear for side sleepers"
               },
               {
                 "t": "p",
-                "x": "The Copilot episode is the obvious warning sign: in December 2025, a webOS update added a Copilot shortcut that owners couldn’t delete. A January Circana survey found 35% of U.S. adults who know about AI in devices aren’t interested in it."
+                "x": "The case uses a three-microphone array to pick up snoring, after which AI on the earbuds adapts the masking audio to its volume and type. Anker also claims 3 to 5 dB deeper noise cancellation on average against low and mid-frequency sounds such as traffic and appliance hum."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "The snoring volume and modularity are detected by the case and ANC adjusted accordingly."
               },
               {
                 "t": "p",
-                "x": "LG says its layered LG Shield security setup keeps the whole experience safe and dependable, but doesn’t explain where the AI processes your data. Texas also sued LG over viewing-data collection, and LG’s U.S. arm settled in May; the deal requires a pop-up about its viewing-data agreement during setup on 2027 and later models."
+                "x": "Bluetooth streaming is rated for 8 hours with noise cancellation and 11 hours without, whereas local playback stretches that to 9.5 and 14.5 hours. The case supplies roughly two extra charges and supports wireless charging."
               },
               {
                 "t": "p",
-                "x": "For now, LG hasn’t said which 2027 TVs get agentic AI, what they cost, or whether you can turn the AI off."
+                "x": "The Sleep Earbuds 4 cost $229.99 on Amazon in the US and €229 in Europe. The most obvious rival is the Ozlo Sleepbuds 2 at $279, which lack both ANC and wireless charging. The Sleep Earbuds 4 Pro, announced at $349.99, has reportedly slipped to 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
-          "body": "LG가 CES 2027에서 2027 TVs의 핵심으로 에이전틱 AI를 내세운다.",
-          "mini_headline": "LG 에이전틱 AI TVs",
+          "headline": "Anker Sleep 4\n파트너 코골이에 맞춘다",
+          "body": "Sleep 4 케이스가 마이크 세 개로 코골이를 듣고 AI가 마스킹 음을 맞춘다.",
+          "mini_headline": "Anker 이어버드, 코골이를 가린다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4 코골이 차단 이어버드"
               },
               {
                 "t": "p",
-                "x": "AI가 더 늘어나길 바라지 않는 소유자도 있겠지만, LG는 또다시 TV AI에 크게 건다. LG는 1월 4일부터 8일까지 라스베이거스에서 여는 The Preview에서 2027 TVs의 핵심 주제인 에이전틱 AI를 선보인다고 밝혔다. 이 AI가 사용자의 다음 필요를 미리 읽고 요청하지 않아도 먼저 도움을 제안한다는 게 LG의 설명이다. 모델과 사양, 가격은 물론 AI를 끌 수 있는지도 아직 밝히지 않았다."
+                "x": "Anker가 9월 IFA에서 미리 공개한 Sleep Earbuds 4를 US 시장에 내놨다. 미국 출시일은 12월 8일이며 본국 시장에서도 막 판매에 들어갔다."
               },
               {
                 "t": "p",
-                "x": "LG의 2026 TVs에는 이미 AI 도구가 여럿 들어가 있다. CES 2026 보도자료를 보면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
+                "x": "Anker는 새 모델이 전작보다 20% 작고 이어버드 한 쪽 무게가 약 3 g이라고 밝혔다. 이어팁은 다섯 가지, 고정용 윙은 네 가지 크기가 함께 들어 있다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4 이어버드는 옆으로 누워 자는 사람도 편하게 낄 수 있다"
               },
               {
                 "t": "p",
-                "x": "Copilot 사례가 분명한 경고 신호다. 2025년 12월 webOS 업데이트 때 소유자가 지울 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 관심이 없다고 답했다."
+                "x": "케이스의 마이크 세 개 배열이 코골이를 잡아내면 이어버드의 AI가 크기와 유형에 맞춰 마스킹 소리를 조절한다. 교통 소음이나 가전 소음 같은 저·중주파수 소리는 노이즈 캔슬링이 평균 3~5 dB 더 깊어졌다는 게 Anker의 주장이다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "케이스가 코골이 크기와 변화를 감지해 ANC를 맞춘다."
               },
               {
                 "t": "p",
-                "x": "LG는 여러 겹의 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지킨다고 말한다. 다만 AI가 사용자 데이터를 어디서 처리하는지는 설명이 없다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월에 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관 팝업을 띄워야 한다."
+                "x": "Bluetooth 스트리밍 재생 시간은 노이즈 캔슬링을 켜면 8시간, 끄면 11시간이다. 로컬 재생은 각각 9.5시간과 14.5시간으로 늘어난다. 케이스로 약 두 번 더 충전할 수 있고 무선 충전도 된다."
               },
               {
                 "t": "p",
-                "x": "LG는 아직 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격이 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
+                "x": "Sleep Earbuds 4의 가격은 US Amazon $229.99, 유럽 €229다. 가장 뚜렷한 경쟁작은 $279짜리 Ozlo Sleepbuds 2인데, ANC와 무선 충전을 모두 갖추지는 않았다. $349.99로 발표된 Sleep Earbuds 4 Pro는 2027년으로 미뤄졌다고 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LG 2027 TVs\n主役はエージェントAI",
-          "body": "LGはCES 2027で、2027 TVsの柱にエージェントAIを据えると発表した。",
-          "mini_headline": "LGのエージェントAI TVs",
+          "headline": "Anker Sleep 4\n相手のいびきに適応",
+          "body": "Sleep 4のケースが三つのマイクでいびきを拾い、AIがマスキング音を合わせる。",
+          "mini_headline": "Ankerイヤホンがいびきを覆い隠す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4 いびき対策イヤホン"
               },
               {
                 "t": "p",
-                "x": "AIがこれ以上増えることを望まない所有者もいるかもしれないが、LGは再びTV AIに大きく賭けている。LGによると、エージェントAIは2027 TVsの中心テーマであり、1月4日から8日までラスベガスで開くThe Previewで披露する。LGは、このAIが利用者の次の必要を先読みし、求められなくても手助けを提案できると説明する。ただし、モデル名や仕様、価格はまだ明らかにしておらず、AIをオフにできるかどうかも語っていない。"
+                "x": "AnkerはIFAで9月に先行公開したSleep Earbuds 4を、US市場と本国市場に投入した。USでは12月8日に発売され、本国でも販売が始まったばかりだ。"
               },
               {
                 "t": "p",
-                "x": "LGの2026 TVsはすでに複数のAIツールを積み重ねており、CES 2026の発表資料によれば、Microsoft CopilotとGoogle Geminiの両方を統合している。"
+                "x": "Ankerによると、新モデルは前モデルより20%小さく、片耳の重さは約3 gだ。イヤーチップは五種類、固定用ウイングは四種類のサイズが付属する。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4イヤホンは横向きに寝る人でも快適に装着できる"
               },
               {
                 "t": "p",
-                "x": "Copilotの件は明らかな警告サインだ。2025年12月、webOSのアップデートで、所有者が削除できないCopilotのショートカットが追加された。1月のCircanaの調査では、デバイスに搭載されたAIを知っているU.S.の成人の35%が、それに関心がないと答えた。"
+                "x": "ケースの三つのマイクからなるアレイがいびきを拾い、イヤホン側のAIがその大きさと種類に合わせてマスキング音を調整する。Ankerはさらに、交通音や家電の動作音といった低・中周波の音に対し、ノイズキャンセリングが平均3~5 dB深くなったとしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "ケースがいびきの大きさと変化を検知し、それに応じてANCを調整する。"
               },
               {
                 "t": "p",
-                "x": "LGは、多層構造のLG Shieldセキュリティ体制が体験全体を安全で信頼できるものにすると言うが、AIがどこでデータを処理するのかは説明していない。テキサス州も視聴データの収集をめぐってLGを提訴し、LGのU.S.法人は5月に和解した。和解により、2027年以降のモデルではセットアップ時に視聴データ契約に関するポップアップを表示することが求められる。"
+                "x": "Bluetoothでのストリーミング再生時間はノイズキャンセリング有効時で8時間、無効時で11時間、ローカル再生ではそれぞれ9.5時間と14.5時間に延びる。ケースで約二回分の追加充電ができ、ワイヤレス充電にも対応する。"
               },
               {
                 "t": "p",
-                "x": "現時点でLGは、どの2027 TVsにエージェントAIが搭載されるのか、価格はいくらか、AIをオフにできるのかを明らかにしていない。"
+                "x": "Sleep Earbuds 4の価格はUSのAmazonで$229.99、欧州で€229だ。最も明確な競合は$279のOzlo Sleepbuds 2で、ANCもワイヤレス充電も備えていない。$349.99で発表されたSleep Earbuds 4 Proは2027年にずれ込んだと伝えられている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LG 2027 TVs\n主打智能体AI",
-          "body": "LG称在CES 2027以智能体AI主打2027 TVs，但未公布型号、价格或关闭选项。",
-          "mini_headline": "LG智能体AI TVs",
+          "headline": "Anker Sleep 4\n耳塞按伴侣鼾声调整",
+          "body": "Sleep 4充电盒用三个麦克风捕捉鼾声，耳塞上的AI据其音量和类型调整掩蔽音。",
+          "mini_headline": "Anker耳塞掩盖鼾声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4防鼾耳塞"
               },
               {
                 "t": "p",
-                "x": "尽管部分用户可能并不想要更多AI，LG再次在TV AI上押下重注。LG表示，智能体AI是其2027 TVs的核心主题，将于1月4日至8日在拉斯维加斯举办的The Preview上亮相。LG称，这一AI能够预判用户的下一步需求，并主动提供帮助。LG尚未公布具体型号、规格或价格，也未说明能否关闭AI。"
+                "x": "Anker在九月的IFA上预先展示Sleep Earbuds 4之后，现已将其推向US市场和本土市场。该产品于12月8日在US上市，本土市场也刚刚开售。"
               },
               {
                 "t": "p",
-                "x": "LG的2026 TVs已经叠加了多种AI工具，其CES 2026新闻稿称，这些电视同时集成了Microsoft Copilot和Google Gemini。"
+                "x": "Anker表示，新款比上一代体积小20%，每只耳塞重约3 g。产品还附带五种尺寸的耳塞套和四种尺寸的固定翼。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4耳塞侧睡佩戴也很舒适"
               },
               {
                 "t": "p",
-                "x": "Copilot事件是一个明显的警示：2025年12月，一次webOS更新加入了用户无法删除的Copilot快捷方式。Circana在1月进行的一项调查发现，在知道设备内置AI的U.S.成年人中，有35%对此不感兴趣。"
+                "x": "充电盒通过三麦克风阵列捕捉鼾声，随后耳塞上的AI根据鼾声的音量和类型调整掩蔽音频。Anker还称，面对交通噪音和家电嗡嗡声等中低频声音，降噪深度平均提升3~5 dB。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "充电盒检测鼾声的音量和变化，并据此调整ANC。"
               },
               {
                 "t": "p",
-                "x": "LG表示，其多层LG Shield安全体系可确保整体体验安全可靠，但没有说明AI在哪里处理用户数据。德克萨斯州还曾就收视数据收集起诉LG，LG的U.S.子公司已于5月达成和解；和解协议要求2027年及以后的机型在设置过程中弹出有关收视数据协议的提示。"
+                "x": "Bluetooth串流播放时，开启降噪可用8小时，关闭降噪可用11小时；本地播放则分别延长至9.5小时和14.5小时。充电盒约可额外充电两次，并支持无线充电。"
               },
               {
                 "t": "p",
-                "x": "目前，LG尚未说明哪些2027 TVs将搭载智能体AI、售价多少，以及能否关闭AI。"
+                "x": "Sleep Earbuds 4在US Amazon售价$229.99，欧洲售价€229。最明显的竞品是售价$279的Ozlo Sleepbuds 2，它既没有ANC，也不支持无线充电。据报道，此前公布售价$349.99的Sleep Earbuds 4 Pro已推迟到2027年。"
               }
             ]
           }
         },
         "es": {
-          "headline": "LG hace de la AI agéntica\nel eje de sus TVs de 2027",
-          "body": "LG centra sus TVs de 2027 en la AI agéntica en CES 2027, pero no ha dado modelos, precios ni forma de apagarla.",
-          "mini_headline": "Los TVs con AI agéntica de LG",
+          "headline": "Los Anker Sleep 4 se adaptan\na los ronquidos de la pareja",
+          "body": "El estuche del Sleep 4 detecta ronquidos con tres micrófonos y la AI adapta el audio de enmascaramiento.",
+          "mini_headline": "Auriculares Anker que tapan ronquidos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Auriculares antirronquidos Anker Sleep 4"
               },
               {
                 "t": "p",
-                "x": "LG vuelve a apostar fuerte por la AI en TV, aunque algunos propietarios quizá no quieran más de ella. LG afirma que la AI agéntica es el tema principal de sus TVs de 2027, que mostrará en The Preview, en Las Vegas, del 4 al 8 de enero. Según LG, la AI puede anticipar tu próxima necesidad y ofrecer ayuda sin que se la pidas. Aún no ha dado a conocer ningún modelo, especificación ni precio, ni ha dicho si se podrá desactivar la AI."
+                "x": "Tras presentarlos en IFA en septiembre, Anker ya ha llevado los Sleep Earbuds 4 al mercado de US, donde salieron a la venta el 8 de diciembre, y a su mercado de origen, donde las ventas acaban de comenzar."
               },
               {
                 "t": "p",
-                "x": "Los TVs de 2026 de LG ya acumulan varias herramientas de AI, y su comunicado de CES 2026 indica que integran tanto Microsoft Copilot como Google Gemini."
+                "x": "Según Anker, el nuevo modelo es un 20% más pequeño que su predecesor y cada auricular pesa unos 3 g. Los compradores reciben además cinco tamaños de almohadillas y cuatro tamaños de aletas de sujeción."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Los auriculares Sleep 4 son cómodos para quienes duermen de lado"
               },
               {
                 "t": "p",
-                "x": "El episodio de Copilot es la señal de alarma evidente: en diciembre de 2025, una actualización de webOS añadió un acceso directo a Copilot que los propietarios no podían eliminar. Una encuesta de Circana de enero halló que el 35% de los adultos de U.S. que conocen la AI en los dispositivos no tienen interés en ella."
+                "x": "El estuche usa un conjunto de tres micrófonos para captar los ronquidos, y después la AI de los auriculares adapta el audio de enmascaramiento a su volumen y tipo. Anker afirma además que la cancelación de ruido es de media entre 3 y 5 dB más profunda frente a sonidos de frecuencia baja y media, como el tráfico o el zumbido de los electrodomésticos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "El estuche detecta el volumen y la variación de los ronquidos y ajusta la ANC en consecuencia."
               },
               {
                 "t": "p",
-                "x": "LG asegura que su sistema de seguridad por capas LG Shield mantiene toda la experiencia segura y fiable, pero no explica dónde procesa la AI tus datos. Texas también demandó a LG por la recopilación de datos de visualización, y la filial de LG en U.S. llegó a un acuerdo en mayo; el pacto exige mostrar, durante la configuración de los modelos de 2027 y posteriores, una ventana emergente sobre su acuerdo de datos de visualización."
+                "x": "La reproducción por Bluetooth alcanza 8 horas con cancelación de ruido y 11 horas sin ella, mientras que la reproducción local lo amplía a 9.5 y 14.5 horas. El estuche ofrece unas dos cargas adicionales y admite carga inalámbrica."
               },
               {
                 "t": "p",
-                "x": "Por ahora, LG no ha dicho qué TVs de 2027 tendrán AI agéntica, cuánto costarán ni si se podrá desactivar la AI."
+                "x": "Los Sleep Earbuds 4 cuestan $229.99 en Amazon en US y €229 en Europa. Su rival más evidente son los Ozlo Sleepbuds 2, de $279, que no tienen ANC ni carga inalámbrica. Según los informes, los Sleep Earbuds 4 Pro, anunciados a $349.99, se han retrasado a 2027."
               }
             ]
           }
@@ -825,161 +685,181 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LG 2027 TVs\n화두는 에이전틱 AI",
-          "body": "LG는 CES 2027에서 에이전틱 AI를 2027 TVs 핵심으로 내세운다.",
-          "mini_headline": "LG 에이전틱 AI TVs",
+          "headline": "Anker Sleep 4\n파트너 코골이에 맞춘다",
+          "body": "Sleep 4 케이스가 마이크 세 개로 코골이를 듣고 AI가 마스킹 음을 맞춘다.",
+          "mini_headline": "Anker 이어버드, 코골이를 가린다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4 코골이 차단 이어버드"
               },
               {
                 "t": "p",
-                "x": "일부 소유자는 AI가 더 늘어나길 원하지 않을 수도 있지만, LG는 다시 TV AI에 크게 베팅한다. LG는 에이전틱 AI가 2027 TVs의 핵심 주제이며, 1월 4일부터 8일까지 라스베이거스에서 열리는 The Preview에서 선보인다고 밝혔다. LG는 이 AI가 사용자의 다음 필요를 예측해 요청하지 않아도 도움을 제안할 수 있다고 설명한다. 아직 모델, 사양, 가격은 물론 AI를 끌 수 있는지도 밝히지 않았다."
+                "x": "Anker가 9월 IFA에서 미리 선보인 Sleep Earbuds 4를 US 시장에 내놓았다. 미국에서는 12월 8일 출시됐고, 본국 시장에서도 막 판매를 시작했다."
               },
               {
                 "t": "p",
-                "x": "LG의 2026 TVs에는 이미 여러 AI 도구가 들어가 있으며, CES 2026 보도자료에 따르면 Microsoft Copilot과 Google Gemini를 모두 통합했다."
+                "x": "Anker에 따르면 새 모델은 전작보다 크기가 20% 작고, 이어버드 한 쪽 무게는 약 3 g이다. 이어팁은 다섯 가지 크기, 고정용 윙은 네 가지 크기로 함께 제공한다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4 이어버드는 옆으로 자는 사람도 편하게 착용할 수 있다"
               },
               {
                 "t": "p",
-                "x": "Copilot 사례는 분명한 경고 신호다. 2025년 12월 webOS 업데이트로 소유자가 삭제할 수 없는 Copilot 바로가기가 추가됐다. 1월 Circana 조사에서는 기기 속 AI를 아는 U.S. 성인의 35%가 이에 관심이 없다고 답했다."
+                "x": "케이스의 마이크 세 개 배열이 코골이를 잡아내면, 이어버드의 AI가 그 크기와 유형에 맞춰 마스킹 소리를 조절한다. Anker는 또 교통 소음이나 가전 소음 같은 저·중주파수 소리에 대해 평균 3~5 dB 더 깊은 노이즈 캔슬링을 제공한다고 주장한다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "케이스가 코골이의 크기와 변화를 감지하고 그에 맞춰 ANC를 조정한다."
               },
               {
                 "t": "p",
-                "x": "LG는 여러 겹으로 된 LG Shield 보안 체계가 전체 경험을 안전하고 믿을 수 있게 지켜 준다고 하지만, AI가 사용자 데이터를 어디서 처리하는지는 설명하지 않는다. 텍사스주도 시청 데이터 수집을 문제 삼아 LG를 고소했고, LG의 U.S. 법인은 5월 합의했다. 합의에 따라 2027년형 이후 모델은 설정 과정에서 시청 데이터 약관에 관한 팝업을 띄워야 한다."
+                "x": "Bluetooth 스트리밍 재생 시간은 노이즈 캔슬링을 켜면 8시간, 끄면 11시간이고, 로컬 재생에서는 각각 9.5시간과 14.5시간으로 늘어난다. 케이스로 약 두 번 더 충전할 수 있고 무선 충전도 지원한다."
               },
               {
                 "t": "p",
-                "x": "현재로서는 LG가 어떤 2027 TVs에 에이전틱 AI가 들어가는지, 가격은 얼마인지, AI를 끌 수 있는지 밝히지 않았다."
+                "x": "Sleep Earbuds 4의 가격은 US Amazon에서 $229.99, 유럽에서 €229다. 가장 뚜렷한 경쟁 제품은 $279인 Ozlo Sleepbuds 2로, ANC와 무선 충전을 모두 갖추지 않았다. $349.99로 발표된 Sleep Earbuds 4 Pro는 2027년으로 미뤄진 것으로 전해졌다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LG 2027 TVs\n主役はエージェントAI",
-          "body": "LGはCES 2027で、2027 TVsの柱にエージェントAIを据えると発表した。",
-          "mini_headline": "LGのエージェントAI TVs",
+          "headline": "Anker Sleep 4\n相手のいびきに適応",
+          "body": "Sleep 4のケースが三つのマイクでいびきを拾い、AIがマスキング音を合わせる。",
+          "mini_headline": "Ankerイヤホンがいびきを覆い隠す",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4 いびき対策イヤホン"
               },
               {
                 "t": "p",
-                "x": "AIがこれ以上増えることを望まない所有者もいるかもしれないが、LGは再びTV AIに大きく賭けている。LGによると、エージェントAIは2027 TVsの中心テーマであり、1月4日から8日までラスベガスで開くThe Previewで披露する。LGは、このAIが利用者の次の必要を先読みし、求められなくても手助けを提案できると説明する。ただし、モデル名や仕様、価格はまだ明らかにしておらず、AIをオフにできるかどうかも語っていない。"
+                "x": "AnkerはIFAで9月に先行公開したSleep Earbuds 4を、US市場と本国市場に投入した。USでは12月8日に発売され、本国でも販売が始まったばかりだ。"
               },
               {
                 "t": "p",
-                "x": "LGの2026 TVsはすでに複数のAIツールを積み重ねており、CES 2026の発表資料によれば、Microsoft CopilotとGoogle Geminiの両方を統合している。"
+                "x": "Ankerによると、新モデルは前モデルより20%小さく、片耳の重さは約3 gだ。イヤーチップは五種類、固定用ウイングは四種類のサイズが付属する。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4イヤホンは横向きに寝る人でも快適に装着できる"
               },
               {
                 "t": "p",
-                "x": "Copilotの件は明らかな警告サインだ。2025年12月、webOSのアップデートで、所有者が削除できないCopilotのショートカットが追加された。1月のCircanaの調査では、デバイスに搭載されたAIを知っているU.S.の成人の35%が、それに関心がないと答えた。"
+                "x": "ケースの三つのマイクからなるアレイがいびきを拾い、イヤホン側のAIがその大きさと種類に合わせてマスキング音を調整する。Ankerはさらに、交通音や家電の動作音といった低・中周波の音に対し、ノイズキャンセリングが平均3~5 dB深くなったとしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "ケースがいびきの大きさと変化を検知し、それに応じてANCを調整する。"
               },
               {
                 "t": "p",
-                "x": "LGは、多層構造のLG Shieldセキュリティ体制が体験全体を安全で信頼できるものにすると言うが、AIがどこでデータを処理するのかは説明していない。テキサス州も視聴データの収集をめぐってLGを提訴し、LGのU.S.法人は5月に和解した。和解により、2027年以降のモデルではセットアップ時に視聴データ契約に関するポップアップを表示することが求められる。"
+                "x": "Bluetoothでのストリーミング再生時間はノイズキャンセリング有効時で8時間、無効時で11時間、ローカル再生ではそれぞれ9.5時間と14.5時間に延びる。ケースで約二回分の追加充電ができ、ワイヤレス充電にも対応する。"
               },
               {
                 "t": "p",
-                "x": "現時点でLGは、どの2027 TVsにエージェントAIが搭載されるのか、価格はいくらか、AIをオフにできるのかを明らかにしていない。"
+                "x": "Sleep Earbuds 4の価格はUSのAmazonで$229.99、欧州で€229だ。最も明確な競合は$279のOzlo Sleepbuds 2で、ANCもワイヤレス充電も備えていない。$349.99で発表されたSleep Earbuds 4 Proは2027年にずれ込んだと伝えられている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LG 2027 TVs\n主打智能体AI",
-          "body": "LG称在CES 2027以智能体AI主打2027 TVs，但未公布型号、价格或关闭选项。",
-          "mini_headline": "LG智能体AI TVs",
+          "headline": "Anker Sleep 4\n耳塞按伴侣鼾声调整",
+          "body": "Sleep 4充电盒用三个麦克风捕捉鼾声，耳塞上的AI据其音量和类型调整掩蔽音。",
+          "mini_headline": "Anker耳塞掩盖鼾声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Anker Sleep 4防鼾耳塞"
               },
               {
                 "t": "p",
-                "x": "尽管部分用户可能并不想要更多AI，LG再次在TV AI上押下重注。LG表示，智能体AI是其2027 TVs的核心主题，将于1月4日至8日在拉斯维加斯举办的The Preview上亮相。LG称，这一AI能够预判用户的下一步需求，并主动提供帮助。LG尚未公布具体型号、规格或价格，也未说明能否关闭AI。"
+                "x": "Anker在九月的IFA上预先展示Sleep Earbuds 4之后，现已将其推向US市场和本土市场。该产品于12月8日在US上市，本土市场也刚刚开售。"
               },
               {
                 "t": "p",
-                "x": "LG的2026 TVs已经叠加了多种AI工具，其CES 2026新闻稿称，这些电视同时集成了Microsoft Copilot和Google Gemini。"
+                "x": "Anker表示，新款比上一代体积小20%，每只耳塞重约3 g。产品还附带五种尺寸的耳塞套和四种尺寸的固定翼。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Sleep 4耳塞侧睡佩戴也很舒适"
               },
               {
                 "t": "p",
-                "x": "Copilot事件是一个明显的警示：2025年12月，一次webOS更新加入了用户无法删除的Copilot快捷方式。Circana在1月进行的一项调查发现，在知道设备内置AI的U.S.成年人中，有35%对此不感兴趣。"
+                "x": "充电盒通过三麦克风阵列捕捉鼾声，随后耳塞上的AI根据鼾声的音量和类型调整掩蔽音频。Anker还称，面对交通噪音和家电嗡嗡声等中低频声音，降噪深度平均提升3~5 dB。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "充电盒检测鼾声的音量和变化，并据此调整ANC。"
               },
               {
                 "t": "p",
-                "x": "LG表示，其多层LG Shield安全体系可确保整体体验安全可靠，但没有说明AI在哪里处理用户数据。德克萨斯州还曾就收视数据收集起诉LG，LG的U.S.子公司已于5月达成和解；和解协议要求2027年及以后的机型在设置过程中弹出有关收视数据协议的提示。"
+                "x": "Bluetooth串流播放时，开启降噪可用8小时，关闭降噪可用11小时；本地播放则分别延长至9.5小时和14.5小时。充电盒约可额外充电两次，并支持无线充电。"
               },
               {
                 "t": "p",
-                "x": "目前，LG尚未说明哪些2027 TVs将搭载智能体AI、售价多少，以及能否关闭AI。"
+                "x": "Sleep Earbuds 4在US Amazon售价$229.99，欧洲售价€229。最明显的竞品是售价$279的Ozlo Sleepbuds 2，它既没有ANC，也不支持无线充电。据报道，此前公布售价$349.99的Sleep Earbuds 4 Pro已推迟到2027年。"
               }
             ]
           }
         },
         "es": {
-          "headline": "LG hace de la AI agéntica\nel eje de sus TVs de 2027",
-          "body": "LG centra sus TVs de 2027 en la AI agéntica en CES 2027, pero no ha dado modelos, precios ni forma de apagarla.",
-          "mini_headline": "Los TVs con AI agéntica de LG",
+          "headline": "Los Anker Sleep 4 se adaptan\na los ronquidos de la pareja",
+          "body": "El estuche del Sleep 4 detecta ronquidos con tres micrófonos y la AI adapta el audio de enmascaramiento.",
+          "mini_headline": "Auriculares Anker que tapan ronquidos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C720&ssl=1",
-                "cap": "LG G5 OLED TV"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/9/csm_Anker-Sleep-4-anti-snoring-earbuds_82014bf03e.jpg",
+                "cap": "Auriculares antirronquidos Anker Sleep 4"
               },
               {
                 "t": "p",
-                "x": "LG vuelve a apostar fuerte por la AI en TV, aunque algunos propietarios quizá no quieran más de ella. LG afirma que la AI agéntica es el tema principal de sus TVs de 2027, que mostrará en The Preview, en Las Vegas, del 4 al 8 de enero. Según LG, la AI puede anticipar tu próxima necesidad y ofrecer ayuda sin que se la pidas. Aún no ha dado a conocer ningún modelo, especificación ni precio, ni ha dicho si se podrá desactivar la AI."
+                "x": "Tras presentarlos en IFA en septiembre, Anker ya ha llevado los Sleep Earbuds 4 al mercado de US, donde salieron a la venta el 8 de diciembre, y a su mercado de origen, donde las ventas acaban de comenzar."
               },
               {
                 "t": "p",
-                "x": "Los TVs de 2026 de LG ya acumulan varias herramientas de AI, y su comunicado de CES 2026 indica que integran tanto Microsoft Copilot como Google Gemini."
+                "x": "Según Anker, el nuevo modelo es un 20% más pequeño que su predecesor y cada auricular pesa unos 3 g. Los compradores reciben además cinco tamaños de almohadillas y cuatro tamaños de aletas de sujeción."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-Preview-2027.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "LG Preview 2027"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/e/csm_Anker-Sleep-4-anti-snoring-earbuds-features-2_4fad651af2.jpg",
+                "cap": "Los auriculares Sleep 4 son cómodos para quienes duermen de lado"
               },
               {
                 "t": "p",
-                "x": "El episodio de Copilot es la señal de alarma evidente: en diciembre de 2025, una actualización de webOS añadió un acceso directo a Copilot que los propietarios no podían eliminar. Una encuesta de Circana de enero halló que el 35% de los adultos de U.S. que conocen la AI en los dispositivos no tienen interés en ella."
+                "x": "El estuche usa un conjunto de tres micrófonos para captar los ronquidos, y después la AI de los auriculares adapta el audio de enmascaramiento a su volumen y tipo. Anker afirma además que la cancelación de ruido es de media entre 3 y 5 dB más profunda frente a sonidos de frecuencia baja y media, como el tráfico o el zumbido de los electrodomésticos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/b/3/csm_Anker-Sleep-4-anti-snoring-earbuds-features-1_a35945fd99.jpg",
+                "cap": "El estuche detecta el volumen y la variación de los ronquidos y ajusta la ANC en consecuencia."
               },
               {
                 "t": "p",
-                "x": "LG asegura que su sistema de seguridad por capas LG Shield mantiene toda la experiencia segura y fiable, pero no explica dónde procesa la AI tus datos. Texas también demandó a LG por la recopilación de datos de visualización, y la filial de LG en U.S. llegó a un acuerdo en mayo; el pacto exige mostrar, durante la configuración de los modelos de 2027 y posteriores, una ventana emergente sobre su acuerdo de datos de visualización."
+                "x": "La reproducción por Bluetooth alcanza 8 horas con cancelación de ruido y 11 horas sin ella, mientras que la reproducción local lo amplía a 9.5 y 14.5 horas. El estuche ofrece unas dos cargas adicionales y admite carga inalámbrica."
               },
               {
                 "t": "p",
-                "x": "Por ahora, LG no ha dicho qué TVs de 2027 tendrán AI agéntica, cuánto costarán ni si se podrá desactivar la AI."
+                "x": "Los Sleep Earbuds 4 cuestan $229.99 en Amazon en US y €229 en Europa. Su rival más evidente son los Ozlo Sleepbuds 2, de $279, que no tienen ANC ni carga inalámbrica. Según los informes, los Sleep Earbuds 4 Pro, anunciados a $349.99, se han retrasado a 2027."
               }
             ]
           }
@@ -987,398 +867,1243 @@
       }
     },
     {
-      "id": "nova-lake-npu-hp-elitebook",
-      "source_lang": "en",
+      "id": "kakao-androidxr-glasses",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "HP reveals Nova Lake NPU\nabout 40 percent faster",
-      "body": "HP disclosed that Intel's Nova Lake mobile NPU is about 40 percent faster than the current generation.",
-      "mini_headline": "Nova Lake NPU 40% faster",
+      "headline": "구글 AI 안경에서\n음성으로 카톡 답장",
+      "body": "카카오톡이 안드로이드 XR AI 안경에서 음성 답장과 전화 받기를 지원한다.",
+      "mini_headline": "AI 안경에 카톡 연동",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261214083709",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
-            "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
+            "t": "p",
+            "x": "카카오는 구글과의 협력을 바탕으로 안드로이드 확장(XR) 기반 '인텔리전트 아이웨어'에서 음성으로 메시지에 답장하고, 전화를 받는 등 카카오톡 기능 일부를 이용할 수 있게 됐다고 14일 밝혔다."
           },
           {
             "t": "p",
-            "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
+            "x": "앞서 구글, 삼성전자, 젠틀몬스터가 협업한 인텔리전트 아이웨어는 지난 10일 국내에 출시됐다."
           },
           {
             "t": "p",
-            "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+            "x": "인텔리전트 아이웨어 착용자는 이동 중이거나 양손에 짐을 들고 있어 휴대폰을 꺼내기 어려울 때 받은 카카오톡 메시지를 듣고 음성으로 답장할 수 있다."
           },
           {
             "t": "p",
-            "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
-          },
-          {
-            "t": "p",
-            "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
+            "x": "예를 들어 \"몇 시쯤 도착해?\"라는 메시지를 수신해 듣고 \"10분 뒤 도착해\"라고 말하면 전송 확인을 거쳐 답장 내용이 텍스트로 상대방에게 전달된다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
-            "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
+            "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+            "cap": "지난 8일 서울 성동구 하우스 노웨어 서울에서 마련된 젠틀몬스터 '인텔리전트 아이웨어'를 체험할 수 있는 공간. (사진=지디넷코리아)"
+          },
+          {
+            "t": "p",
+            "x": "보이스톡과 페이스톡이 걸려오면 인텔리전트 아이웨어 다리의 터치패드를 탭해 전화를 받고 아이웨어의 마이크와 스피커로 대화할 수 있다. 아이웨어로 받은 페이스톡은 카메라가 꺼진 상태로 시작된다. 이용자가 통화 중 휴대폰 페이스톡 화면에서 아이웨어 카메라를 선택하면 자신이 보고 있는 장면을 상대방에게 실시간으로 보여줄 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "이번 기능 적용은 카카오와 구글이 지난 2월 발표한 안드로이드 XR 기반 사용자 경험 개발 협력의 첫 성과다."
+          },
+          {
+            "t": "p",
+            "x": "당시 양사는 파트너십을 맺고 안드로이드 XR 기반의 AI 글래스용 사용자 경험과 최신 AI 기술이 접목된 안드로이드 모바일 경험을 개발하기 위해 협력하기로 합의한 바 있다."
+          },
+          {
+            "t": "p",
+            "x": "양사는 안경을 착용한 상태에서도 카카오톡 메시지와 통화 등 일상에서 자주 쓰는 기능을 자연스럽게 이용할 수 있도록 사용 흐름을 함께 설계했다."
+          },
+          {
+            "t": "p",
+            "x": "카카오 관계자는 \"앞으로도 사용자들이 AI 기술을 통해 일상에서 새롭고 진화된 경험을 할 수 있도록 구글과 다방면에서 협력할 계획\"이라고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "HP reveals Nova Lake NPU\nabout 40 percent faster",
-          "body": "HP disclosed that Intel's Nova Lake mobile NPU is about 40 percent faster than the current generation.",
-          "mini_headline": "Nova Lake NPU 40% faster",
+        "ko": {
+          "headline": "구글 AI 안경에서\n음성으로 카톡 답장",
+          "body": "카카오톡이 안드로이드 XR AI 안경에서 음성 답장과 전화 받기를 지원한다.",
+          "mini_headline": "AI 안경에 카톡 연동",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
-                "cap": "The HP EliteBook X G3i is one of the first Intel Nova Lake laptops."
+                "t": "p",
+                "x": "카카오는 구글과의 협력을 바탕으로 안드로이드 확장(XR) 기반 '인텔리전트 아이웨어'에서 음성으로 메시지에 답장하고, 전화를 받는 등 카카오톡 기능 일부를 이용할 수 있게 됐다고 14일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "CPU, GPU...and NPU. Modern CPUs almost all contain the Neural Processing Unit, a special part of their SoC that is meant to efficiently accelerate AI applications. Intel first introduced an NPU into its processors with the Intel Meteor Lake series, also known as Core Ultra Series 1, in 2023."
+                "x": "앞서 구글, 삼성전자, 젠틀몬스터가 협업한 인텔리전트 아이웨어는 지난 10일 국내에 출시됐다."
               },
               {
                 "t": "p",
-                "x": "While this first NPU was pretty weak, it also introduced us to a new performance specification: NPU TOPS (Tera Operations Per Second). With 11 TOPS for the NPU, Intel Meteor Lake was not that strong in this department. Regardless, it was enough for Intel to declare the arrival of the AI PC."
+                "x": "인텔리전트 아이웨어 착용자는 이동 중이거나 양손에 짐을 들고 있어 휴대폰을 꺼내기 어려울 때 받은 카카오톡 메시지를 듣고 음성으로 답장할 수 있다."
               },
               {
                 "t": "p",
-                "x": "A few years later, and Intel has upgraded the NPU twice, which also coincided with the release of Microsoft's ill-fated Copilot+ brand, which created a hard 40 TOPS requirement. First with the Intel Lunar Lake and Panther Lake CPUs, which contained NPUs with up to 48 TOPS and 50 TOPS respectively, and soon, with the new Intel Nova Lake processors, Intel's Core Ultra Series 4. Until now, we did not know the exact TOPS speed of the new NPU."
-              },
-              {
-                "t": "p",
-                "x": "With the announcement of the HP EliteBook X G3i 14, the first Intel Nova Lake laptop announced, HP also revealed the TOPS of the new NPU in their spec-sheet. According to the official information, the Nova Lake NPU will offer up to 70 TOPS, an increase of 40 percent compared to Panther Lake. And of course, compared to the humble beginnings with Meteor Lake, this means NPU performance is an another level."
+                "x": "예를 들어 \"몇 시쯤 도착해?\"라는 메시지를 수신해 듣고 \"10분 뒤 도착해\"라고 말하면 전송 확인을 거쳐 답장 내용이 텍스트로 상대방에게 전달된다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
-                "cap": "Specifications of the HP EliteBook X G3i 14 with the Intel Nova Lake NPU TOPS"
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "지난 8일 서울 성동구 하우스 노웨어 서울에서 마련된 젠틀몬스터 '인텔리전트 아이웨어'를 체험할 수 있는 공간. (사진=지디넷코리아)"
+              },
+              {
+                "t": "p",
+                "x": "보이스톡과 페이스톡이 걸려오면 인텔리전트 아이웨어 다리의 터치패드를 탭해 전화를 받고 아이웨어의 마이크와 스피커로 대화할 수 있다. 아이웨어로 받은 페이스톡은 카메라가 꺼진 상태로 시작된다. 이용자가 통화 중 휴대폰 페이스톡 화면에서 아이웨어 카메라를 선택하면 자신이 보고 있는 장면을 상대방에게 실시간으로 보여줄 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번 기능 적용은 카카오와 구글이 지난 2월 발표한 안드로이드 XR 기반 사용자 경험 개발 협력의 첫 성과다."
+              },
+              {
+                "t": "p",
+                "x": "당시 양사는 파트너십을 맺고 안드로이드 XR 기반의 AI 글래스용 사용자 경험과 최신 AI 기술이 접목된 안드로이드 모바일 경험을 개발하기 위해 협력하기로 합의한 바 있다."
+              },
+              {
+                "t": "p",
+                "x": "양사는 안경을 착용한 상태에서도 카카오톡 메시지와 통화 등 일상에서 자주 쓰는 기능을 자연스럽게 이용할 수 있도록 사용 흐름을 함께 설계했다."
+              },
+              {
+                "t": "p",
+                "x": "카카오 관계자는 \"앞으로도 사용자들이 AI 기술을 통해 일상에서 새롭고 진화된 경험을 할 수 있도록 구글과 다방면에서 협력할 계획\"이라고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Reply to KakaoTalk by voice\non Google's AI glasses",
+          "body": "KakaoTalk now supports voice replies and answering calls on Android XR AI glasses.",
+          "mini_headline": "KakaoTalk comes to AI glasses",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakao said on the 14th that, through its collaboration with Google, some KakaoTalk features, such as replying to messages by voice and answering calls, are now available on 'Intelligent Eyewear' based on Android extended reality (XR)."
+              },
+              {
+                "t": "p",
+                "x": "The Intelligent Eyewear, developed in collaboration by Google, Samsung Electronics and Gentle Monster, was released in Korea on the 10th."
+              },
+              {
+                "t": "p",
+                "x": "Wearers of the Intelligent Eyewear can listen to incoming KakaoTalk messages and reply by voice when it is hard to take out their phone, such as while on the move or with both hands full."
+              },
+              {
+                "t": "p",
+                "x": "For example, after hearing a message that says \"What time will you get here?\", the user can say \"I'll be there in 10 minutes,\" and after a send confirmation the reply is delivered to the other person as text."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "A space for trying Gentle Monster's 'Intelligent Eyewear' at Haus Nowhere Seoul in Seongdong-gu, Seoul, on the 8th. (Photo: ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "When a Voice Talk or Face Talk call comes in, users can tap the touchpad on the eyewear's temple to answer and talk through the eyewear's microphone and speakers. A Face Talk call answered on the eyewear starts with the camera off. If the user selects the eyewear camera on the phone's Face Talk screen during the call, they can show the other person what they are seeing in real time."
+              },
+              {
+                "t": "p",
+                "x": "The feature is the first result of the collaboration on Android XR-based user experiences that Kakao and Google announced in February."
+              },
+              {
+                "t": "p",
+                "x": "At the time, the two companies formed a partnership and agreed to work together on user experiences for Android XR-based AI glasses and on Android mobile experiences that incorporate the latest AI technology."
+              },
+              {
+                "t": "p",
+                "x": "The two companies jointly designed the usage flow so that everyday features such as KakaoTalk messages and calls can be used naturally while wearing the glasses."
+              },
+              {
+                "t": "p",
+                "x": "A Kakao official said, \"We plan to keep cooperating with Google on many fronts so that users can have new and more advanced experiences in their daily lives through AI technology.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Google AIグラスから\n音声でKakaoTalk返信",
+          "body": "KakaoTalkがAndroid XRのAIグラスで音声返信と電話応答に対応する。",
+          "mini_headline": "AIグラスにKakaoTalk連携",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakaoは14日、Googleとの協力により、Android拡張現実(XR)ベースの「インテリジェント・アイウェア」で、音声によるメッセージ返信や電話の応答など、KakaoTalkの一部機能を使えるようになったと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "Google、Samsung電子、Gentle Monsterが協業したインテリジェント・アイウェアは、10日に韓国国内で発売された。"
+              },
+              {
+                "t": "p",
+                "x": "インテリジェント・アイウェアの着用者は、移動中や両手に荷物を持っていてスマートフォンを取り出しにくいときに、届いたKakaoTalkメッセージを聞き、音声で返信できる。"
+              },
+              {
+                "t": "p",
+                "x": "例えば「何時ごろ着く?」というメッセージを受信して聞き、「10分後に着く」と話すと、送信確認を経て返信内容がテキストで相手に届く。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "8日、ソウル・城東区のHaus Nowhere Seoulに設けられた、Gentle Monster「インテリジェント・アイウェア」の体験スペース。(写真=ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "Voice TalkやFace Talkの着信時は、インテリジェント・アイウェアのテンプルにあるタッチパッドをタップして応答し、アイウェアのマイクとスピーカーで通話できる。アイウェアで受けたFace Talkはカメラがオフの状態で始まる。通話中にスマートフォンのFace Talk画面でアイウェアのカメラを選ぶと、自分が見ている光景を相手にリアルタイムで見せられる。"
+              },
+              {
+                "t": "p",
+                "x": "今回の機能対応は、KakaoとGoogleが2月に発表したAndroid XRベースのユーザー体験開発協力の最初の成果だ。"
+              },
+              {
+                "t": "p",
+                "x": "当時両社はパートナーシップを結び、Android XRベースのAIグラス向けユーザー体験と、最新のAI技術を組み合わせたAndroidモバイル体験の開発で協力することで合意していた。"
+              },
+              {
+                "t": "p",
+                "x": "両社は、眼鏡をかけたままでもKakaoTalkのメッセージや通話など日常的によく使う機能を自然に使えるよう、利用の流れを共同で設計した。"
+              },
+              {
+                "t": "p",
+                "x": "Kakaoの関係者は「今後もユーザーがAI技術を通じて日常の中で新しく進化した体験ができるよう、Googleと多方面で協力していく計画だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "在Google AI眼镜上\n语音回复KakaoTalk",
+          "body": "KakaoTalk在Android XR AI眼镜上支持语音回复和接听电话。",
+          "mini_headline": "KakaoTalk登陆AI眼镜",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakao于14日宣布，基于与Google的合作，用户现在可以在基于Android扩展现实（XR）的“智能眼镜”上使用KakaoTalk的部分功能，例如用语音回复消息、接听电话等。"
+              },
+              {
+                "t": "p",
+                "x": "由Google、Samsung电子和Gentle Monster合作打造的这款智能眼镜已于10日在韩国国内上市。"
+              },
+              {
+                "t": "p",
+                "x": "佩戴智能眼镜的用户在移动中或双手提着东西、不便拿出手机时，可以收听收到的KakaoTalk消息并用语音回复。"
+              },
+              {
+                "t": "p",
+                "x": "例如，收到并听到“大概几点到？”这条消息后，只要说出“10分钟后到”，经过发送确认，回复内容就会以文字形式发给对方。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "8日在首尔城东区Haus Nowhere Seoul设立的Gentle Monster“智能眼镜”体验空间。（图片=ZDNet Korea）"
+              },
+              {
+                "t": "p",
+                "x": "有Voice Talk或Face Talk来电时，用户可以轻点智能眼镜镜腿上的触控板接听，并通过眼镜的麦克风和扬声器通话。用眼镜接听的Face Talk会在摄像头关闭的状态下开始。通话中，用户若在手机的Face Talk界面选择眼镜摄像头，就能把自己眼前的画面实时展示给对方。"
+              },
+              {
+                "t": "p",
+                "x": "此次功能上线是Kakao与Google在2月宣布的基于Android XR的用户体验开发合作的首个成果。"
+              },
+              {
+                "t": "p",
+                "x": "当时，双方建立合作伙伴关系，同意共同开发面向Android XR AI眼镜的用户体验，以及融合最新AI技术的Android移动体验。"
+              },
+              {
+                "t": "p",
+                "x": "双方共同设计了使用流程，让用户戴着眼镜也能自然地使用KakaoTalk消息和通话等日常常用功能。"
+              },
+              {
+                "t": "p",
+                "x": "Kakao相关人士表示：“今后我们也计划与Google在多方面展开合作，让用户能够借助AI技术在日常生活中获得全新而进阶的体验。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "HP revela que la NPU Nova Lake\nes cerca de un 40% más rápida",
-          "body": "HP reveló que la NPU móvil Nova Lake de Intel es cerca de un 40 por ciento más rápida que la generación actual.",
-          "mini_headline": "NPU Nova Lake, un 40% más rápida",
+          "headline": "Respuestas de KakaoTalk por voz\nen las gafas AI de Google",
+          "body": "KakaoTalk ya permite responder mensajes por voz y atender llamadas en las gafas AI con Android XR.",
+          "mini_headline": "KakaoTalk llega a las gafas AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
-                "cap": "El HP EliteBook X G3i es uno de los primeros portátiles con Intel Nova Lake."
+                "t": "p",
+                "x": "Kakao anunció el día 14 que, gracias a su colaboración con Google, ya se pueden usar algunas funciones de KakaoTalk, como responder mensajes por voz y atender llamadas, en las 'Intelligent Eyewear' basadas en la realidad extendida (XR) de Android."
               },
               {
                 "t": "p",
-                "x": "CPU, GPU...and NPU. Casi todas las CPUs modernas incluyen la Neural Processing Unit, una parte especial de su SoC pensada para acelerar de forma eficiente las aplicaciones de AI. Intel introdujo por primera vez una NPU en sus procesadores con la serie Intel Meteor Lake, también conocida como Core Ultra Series 1, en 2023."
+                "x": "Las Intelligent Eyewear, fruto de la colaboración entre Google, Samsung Electronics y Gentle Monster, salieron a la venta en Corea el día 10."
               },
               {
                 "t": "p",
-                "x": "Aunque esa primera NPU era bastante débil, también nos presentó una nueva especificación de rendimiento: los NPU TOPS (Tera Operations Per Second). Con 11 TOPS en la NPU, Intel Meteor Lake no destacaba en este apartado. Aun así, fue suficiente para que Intel proclamara la llegada del AI PC."
+                "x": "Quien lleve las Intelligent Eyewear puede escuchar los mensajes de KakaoTalk recibidos y responder por voz cuando le resulte difícil sacar el teléfono, por ejemplo mientras se desplaza o con las dos manos ocupadas."
               },
               {
                 "t": "p",
-                "x": "Unos años después, Intel ha mejorado la NPU dos veces, lo que coincidió además con el lanzamiento de la malograda marca Copilot+ de Microsoft, que fijó un requisito estricto de 40 TOPS. Primero con las CPUs Intel Lunar Lake y Panther Lake, que incluían NPUs de hasta 48 TOPS y 50 TOPS respectivamente, y pronto con los nuevos procesadores Intel Nova Lake, la Core Ultra Series 4 de Intel. Hasta ahora no conocíamos la velocidad exacta en TOPS de la nueva NPU."
-              },
-              {
-                "t": "p",
-                "x": "Con el anuncio del HP EliteBook X G3i 14, el primer portátil con Intel Nova Lake anunciado, HP también reveló los TOPS de la nueva NPU en su ficha técnica. Según la información oficial, la NPU de Nova Lake ofrecerá hasta 70 TOPS, un aumento del 40 por ciento respecto a Panther Lake. Y, por supuesto, frente a los modestos comienzos de Meteor Lake, esto sitúa el rendimiento de la NPU en otro nivel."
+                "x": "Por ejemplo, al recibir y escuchar el mensaje \"¿A qué hora llegas?\" y decir \"Llego en 10 minutos\", tras confirmar el envío la respuesta llega al destinatario como texto."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
-                "cap": "Especificaciones del HP EliteBook X G3i 14 con los TOPS de la NPU Intel Nova Lake"
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "Espacio para probar las 'Intelligent Eyewear' de Gentle Monster instalado el día 8 en Haus Nowhere Seoul, en Seongdong-gu, Seúl. (Foto: ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "Cuando entra una llamada de Voice Talk o Face Talk, basta con tocar el panel táctil de la patilla de las gafas para contestar y hablar a través de su micrófono y sus altavoces. Las llamadas de Face Talk atendidas con las gafas empiezan con la cámara apagada. Si durante la llamada el usuario elige la cámara de las gafas en la pantalla de Face Talk del teléfono, puede mostrar al interlocutor lo que está viendo en tiempo real."
+              },
+              {
+                "t": "p",
+                "x": "Esta función es el primer resultado de la colaboración para desarrollar experiencias de usuario basadas en Android XR que Kakao y Google anunciaron en febrero."
+              },
+              {
+                "t": "p",
+                "x": "Entonces, ambas empresas firmaron una alianza y acordaron colaborar en el desarrollo de experiencias de usuario para gafas AI basadas en Android XR y de experiencias móviles de Android que incorporen la tecnología AI más reciente."
+              },
+              {
+                "t": "p",
+                "x": "Las dos compañías diseñaron juntas el flujo de uso para que las funciones cotidianas más habituales, como los mensajes y las llamadas de KakaoTalk, se puedan usar con naturalidad sin quitarse las gafas."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Kakao afirmó: \"Seguiremos colaborando con Google en distintos frentes para que los usuarios puedan disfrutar en su día a día de experiencias nuevas y más avanzadas gracias a la tecnología AI\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
+        "en": {
+          "headline": "Reply to KakaoTalk by voice\non Google's AI glasses",
+          "body": "KakaoTalk now supports voice replies and answering calls on Android XR AI glasses.",
+          "mini_headline": "KakaoTalk comes to AI glasses",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakao said on the 14th that, through its collaboration with Google, some KakaoTalk features, such as replying to messages by voice and answering calls, are now available on 'Intelligent Eyewear' based on Android extended reality (XR)."
+              },
+              {
+                "t": "p",
+                "x": "The Intelligent Eyewear, developed in collaboration by Google, Samsung Electronics and Gentle Monster, was released in Korea on the 10th."
+              },
+              {
+                "t": "p",
+                "x": "Wearers of the Intelligent Eyewear can listen to incoming KakaoTalk messages and reply by voice when it is hard to take out their phone, such as while on the move or with both hands full."
+              },
+              {
+                "t": "p",
+                "x": "For example, after hearing a message that says \"What time will you get here?\", the user can say \"I'll be there in 10 minutes,\" and after a send confirmation the reply is delivered to the other person as text."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "A space for trying Gentle Monster's 'Intelligent Eyewear' at Haus Nowhere Seoul in Seongdong-gu, Seoul, on the 8th. (Photo: ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "When a Voice Talk or Face Talk call comes in, users can tap the touchpad on the eyewear's temple to answer and talk through the eyewear's microphone and speakers. A Face Talk call answered on the eyewear starts with the camera off. If the user selects the eyewear camera on the phone's Face Talk screen during the call, they can show the other person what they are seeing in real time."
+              },
+              {
+                "t": "p",
+                "x": "The feature is the first result of the collaboration on Android XR-based user experiences that Kakao and Google announced in February."
+              },
+              {
+                "t": "p",
+                "x": "At the time, the two companies formed a partnership and agreed to work together on user experiences for Android XR-based AI glasses and on Android mobile experiences that incorporate the latest AI technology."
+              },
+              {
+                "t": "p",
+                "x": "The two companies jointly designed the usage flow so that everyday features such as KakaoTalk messages and calls can be used naturally while wearing the glasses."
+              },
+              {
+                "t": "p",
+                "x": "A Kakao official said, \"We plan to keep cooperating with Google on many fronts so that users can have new and more advanced experiences in their daily lives through AI technology.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Google AIグラスから\n音声でKakaoTalk返信",
+          "body": "KakaoTalkがAndroid XRのAIグラスで音声返信と電話応答に対応する。",
+          "mini_headline": "AIグラスにKakaoTalk連携",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakaoは14日、Googleとの協力により、Android拡張現実(XR)ベースの「インテリジェント・アイウェア」で、音声によるメッセージ返信や電話の応答など、KakaoTalkの一部機能を使えるようになったと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "Google、Samsung電子、Gentle Monsterが協業したインテリジェント・アイウェアは、10日に韓国国内で発売された。"
+              },
+              {
+                "t": "p",
+                "x": "インテリジェント・アイウェアの着用者は、移動中や両手に荷物を持っていてスマートフォンを取り出しにくいときに、届いたKakaoTalkメッセージを聞き、音声で返信できる。"
+              },
+              {
+                "t": "p",
+                "x": "例えば「何時ごろ着く?」というメッセージを受信して聞き、「10分後に着く」と話すと、送信確認を経て返信内容がテキストで相手に届く。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "8日、ソウル・城東区のHaus Nowhere Seoulに設けられた、Gentle Monster「インテリジェント・アイウェア」の体験スペース。(写真=ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "Voice TalkやFace Talkの着信時は、インテリジェント・アイウェアのテンプルにあるタッチパッドをタップして応答し、アイウェアのマイクとスピーカーで通話できる。アイウェアで受けたFace Talkはカメラがオフの状態で始まる。通話中にスマートフォンのFace Talk画面でアイウェアのカメラを選ぶと、自分が見ている光景を相手にリアルタイムで見せられる。"
+              },
+              {
+                "t": "p",
+                "x": "今回の機能対応は、KakaoとGoogleが2月に発表したAndroid XRベースのユーザー体験開発協力の最初の成果だ。"
+              },
+              {
+                "t": "p",
+                "x": "当時両社はパートナーシップを結び、Android XRベースのAIグラス向けユーザー体験と、最新のAI技術を組み合わせたAndroidモバイル体験の開発で協力することで合意していた。"
+              },
+              {
+                "t": "p",
+                "x": "両社は、眼鏡をかけたままでもKakaoTalkのメッセージや通話など日常的によく使う機能を自然に使えるよう、利用の流れを共同で設計した。"
+              },
+              {
+                "t": "p",
+                "x": "Kakaoの関係者は「今後もユーザーがAI技術を通じて日常の中で新しく進化した体験ができるよう、Googleと多方面で協力していく計画だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "在Google AI眼镜上\n语音回复KakaoTalk",
+          "body": "KakaoTalk在Android XR AI眼镜上支持语音回复和接听电话。",
+          "mini_headline": "KakaoTalk登陆AI眼镜",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakao于14日宣布，基于与Google的合作，用户现在可以在基于Android扩展现实（XR）的“智能眼镜”上使用KakaoTalk的部分功能，例如用语音回复消息、接听电话等。"
+              },
+              {
+                "t": "p",
+                "x": "由Google、Samsung电子和Gentle Monster合作打造的这款智能眼镜已于10日在韩国国内上市。"
+              },
+              {
+                "t": "p",
+                "x": "佩戴智能眼镜的用户在移动中或双手提着东西、不便拿出手机时，可以收听收到的KakaoTalk消息并用语音回复。"
+              },
+              {
+                "t": "p",
+                "x": "例如，收到并听到“大概几点到？”这条消息后，只要说出“10分钟后到”，经过发送确认，回复内容就会以文字形式发给对方。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "8日在首尔城东区Haus Nowhere Seoul设立的Gentle Monster“智能眼镜”体验空间。（图片=ZDNet Korea）"
+              },
+              {
+                "t": "p",
+                "x": "有Voice Talk或Face Talk来电时，用户可以轻点智能眼镜镜腿上的触控板接听，并通过眼镜的麦克风和扬声器通话。用眼镜接听的Face Talk会在摄像头关闭的状态下开始。通话中，用户若在手机的Face Talk界面选择眼镜摄像头，就能把自己眼前的画面实时展示给对方。"
+              },
+              {
+                "t": "p",
+                "x": "此次功能上线是Kakao与Google在2月宣布的基于Android XR的用户体验开发合作的首个成果。"
+              },
+              {
+                "t": "p",
+                "x": "当时，双方建立合作伙伴关系，同意共同开发面向Android XR AI眼镜的用户体验，以及融合最新AI技术的Android移动体验。"
+              },
+              {
+                "t": "p",
+                "x": "双方共同设计了使用流程，让用户戴着眼镜也能自然地使用KakaoTalk消息和通话等日常常用功能。"
+              },
+              {
+                "t": "p",
+                "x": "Kakao相关人士表示：“今后我们也计划与Google在多方面展开合作，让用户能够借助AI技术在日常生活中获得全新而进阶的体验。”"
+              }
+            ]
+          }
+        },
         "es": {
-          "headline": "HP revela que la NPU Nova Lake\nes cerca de un 40% más rápida",
-          "body": "HP reveló que la NPU móvil Nova Lake de Intel es cerca de un 40 por ciento más rápida que la generación actual.",
-          "mini_headline": "NPU Nova Lake, un 40% más rápida",
+          "headline": "Respuestas de KakaoTalk por voz\nen las gafas AI de Google",
+          "body": "KakaoTalk ya permite responder mensajes por voz y atender llamadas en las gafas AI con Android XR.",
+          "mini_headline": "KakaoTalk llega a las gafas AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Kakao anunció el día 14 que, gracias a su colaboración con Google, ya se pueden usar algunas funciones de KakaoTalk, como responder mensajes por voz y atender llamadas, en las 'Intelligent Eyewear' basadas en la realidad extendida (XR) de Android."
+              },
+              {
+                "t": "p",
+                "x": "Las Intelligent Eyewear, fruto de la colaboración entre Google, Samsung Electronics y Gentle Monster, salieron a la venta en Corea el día 10."
+              },
+              {
+                "t": "p",
+                "x": "Quien lleve las Intelligent Eyewear puede escuchar los mensajes de KakaoTalk recibidos y responder por voz cuando le resulte difícil sacar el teléfono, por ejemplo mientras se desplaza o con las dos manos ocupadas."
+              },
+              {
+                "t": "p",
+                "x": "Por ejemplo, al recibir y escuchar el mensaje \"¿A qué hora llegas?\" y decir \"Llego en 10 minutos\", tras confirmar el envío la respuesta llega al destinatario como texto."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+                "cap": "Espacio para probar las 'Intelligent Eyewear' de Gentle Monster instalado el día 8 en Haus Nowhere Seoul, en Seongdong-gu, Seúl. (Foto: ZDNet Korea)"
+              },
+              {
+                "t": "p",
+                "x": "Cuando entra una llamada de Voice Talk o Face Talk, basta con tocar el panel táctil de la patilla de las gafas para contestar y hablar a través de su micrófono y sus altavoces. Las llamadas de Face Talk atendidas con las gafas empiezan con la cámara apagada. Si durante la llamada el usuario elige la cámara de las gafas en la pantalla de Face Talk del teléfono, puede mostrar al interlocutor lo que está viendo en tiempo real."
+              },
+              {
+                "t": "p",
+                "x": "Esta función es el primer resultado de la colaboración para desarrollar experiencias de usuario basadas en Android XR que Kakao y Google anunciaron en febrero."
+              },
+              {
+                "t": "p",
+                "x": "Entonces, ambas empresas firmaron una alianza y acordaron colaborar en el desarrollo de experiencias de usuario para gafas AI basadas en Android XR y de experiencias móviles de Android que incorporen la tecnología AI más reciente."
+              },
+              {
+                "t": "p",
+                "x": "Las dos compañías diseñaron juntas el flujo de uso para que las funciones cotidianas más habituales, como los mensajes y las llamadas de KakaoTalk, se puedan usar con naturalidad sin quitarse las gafas."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Kakao afirmó: \"Seguiremos colaborando con Google en distintos frentes para que los usuarios puedan disfrutar en su día a día de experiencias nuevas y más avanzadas gracias a la tecnología AI\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "samsung-ai-sports-mode",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "삼성 AI TV\n스포츠 모드 8종목 확대",
+      "body": "삼성전자 2027년형 AI TV가 축구 모드를 야구·골프 등 8개 종목으로 넓힌다.",
+      "mini_headline": "삼성 TV 스포츠 모드",
+      "tool": "Gadgets",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261215000022",
+      "accent": "#2ec5c5",
+      "motif": "headset",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+            "cap": "삼성전자가 2027년형 AI TV 라인업에 'AI 스포츠 모드(AI Sports Mode)'를 확대 적용한다."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자가 2027년형 AI TV의 스포츠 시청 기능을 대폭 강화한다. 올해 선보인 'AI 축구 모드'를 'AI 스포츠 모드'로 확대하고 지원 종목을 8개로 늘린다. 프리미엄 대화면 TV의 핵심 활용처인 스포츠 중계를 앞세워 시청 경험 차별화에 나선 것이다."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자는 'AI 스포츠 모드' 지원 종목을 기존 축구에서 야구·농구·골프·미식축구·크리켓·테니스·아이스하키까지 넓힌다고 밝혔다. 이 기능은 스포츠 중계를 실시간으로 인식해 종목에 맞는 화질과 음질을 자동 적용한다."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자는 다음 달 미국 라스베이거스에서 열리는 'CES 2027'에 앞서 4일(현지시간) 단독 전시관에서 '더 퍼스트룩(The First Look)' 행사를 열고 이 기능을 적용한 2027년형 AI TV를 전시한다."
+          },
+          {
+            "t": "p",
+            "x": "삼성전자는 대화면 프리미엄 TV로 스포츠 중계를 보는 소비자의 시청 환경을 분석해 종목 맞춤형 화질·음질 알고리즘을 개발했다. 야구 중계에서는 공이 배트에 맞는 타격음과 포수 미트에 들어가는 포구음을 또렷하게 살린다. 골프는 드라이버 샷 타격음과 함께 그린의 굴곡과 거리감을 선명하게 표현한다."
+          },
+          {
+            "t": "p",
+            "x": "크리켓은 공이 위켓을 맞혀 스텀프가 쓰러지는 소리를, 테니스는 공이 코트에 떨어진 자국을 강조한다. 축구는 공을 차는 소리를 선명하게 들려주고 잔디 격자무늬 시인성을 높여 오프사이드 라인 등을 살피기 쉽게 했다."
+          },
+          {
+            "t": "p",
+            "x": "'사운드 컨트롤러'는 해설 음성과 경기장 배경음 볼륨을 각각 조절하는 기능이다. 전술 설명에 집중하려면 해설을, 현장 분위기를 느끼려면 관중 함성을 키우는 식이다. '맞춤 화질·음질 추천(Viewing Optimizer)'은 TV가 화면을 분석해 스포츠 중계를 감지하면 AI 스포츠 모드를 켜도록 안내한다."
+          },
+          {
+            "t": "p",
+            "x": "이헌 삼성전자 영상디스플레이사업부 부사장은 \"야구의 타격음부터 골프 그린의 굴곡까지, 팬들이 경기를 볼 때 주목하는 디테일을 화면과 소리에 담았다\"며 \"더 많은 종목에서 생생한 스포츠 시청 경험을 제공하겠다\"고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "삼성 AI TV\n스포츠 모드 8종목 확대",
+          "body": "삼성전자 2027년형 AI TV가 축구 모드를 야구·골프 등 8개 종목으로 넓힌다.",
+          "mini_headline": "삼성 TV 스포츠 모드",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
-                "cap": "El HP EliteBook X G3i es uno de los primeros portátiles con Intel Nova Lake."
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "삼성전자가 2027년형 AI TV 라인업에 'AI 스포츠 모드(AI Sports Mode)'를 확대 적용한다."
               },
               {
                 "t": "p",
-                "x": "CPU, GPU...and NPU. Casi todas las CPUs modernas incluyen la Neural Processing Unit, una parte especial de su SoC pensada para acelerar de forma eficiente las aplicaciones de AI. Intel introdujo por primera vez una NPU en sus procesadores con la serie Intel Meteor Lake, también conocida como Core Ultra Series 1, en 2023."
+                "x": "삼성전자가 2027년형 AI TV의 스포츠 시청 기능을 대폭 강화한다. 올해 선보인 'AI 축구 모드'를 'AI 스포츠 모드'로 확대하고 지원 종목을 8개로 늘린다. 프리미엄 대화면 TV의 핵심 활용처인 스포츠 중계를 앞세워 시청 경험 차별화에 나선 것이다."
               },
               {
                 "t": "p",
-                "x": "Aunque esa primera NPU era bastante débil, también nos presentó una nueva especificación de rendimiento: los NPU TOPS (Tera Operations Per Second). Con 11 TOPS en la NPU, Intel Meteor Lake no destacaba en este apartado. Aun así, fue suficiente para que Intel proclamara la llegada del AI PC."
+                "x": "삼성전자는 'AI 스포츠 모드' 지원 종목을 기존 축구에서 야구·농구·골프·미식축구·크리켓·테니스·아이스하키까지 넓힌다고 밝혔다. 이 기능은 스포츠 중계를 실시간으로 인식해 종목에 맞는 화질과 음질을 자동 적용한다."
               },
               {
                 "t": "p",
-                "x": "Unos años después, Intel ha mejorado la NPU dos veces, lo que coincidió además con el lanzamiento de la malograda marca Copilot+ de Microsoft, que fijó un requisito estricto de 40 TOPS. Primero con las CPUs Intel Lunar Lake y Panther Lake, que incluían NPUs de hasta 48 TOPS y 50 TOPS respectivamente, y pronto con los nuevos procesadores Intel Nova Lake, la Core Ultra Series 4 de Intel. Hasta ahora no conocíamos la velocidad exacta en TOPS de la nueva NPU."
+                "x": "삼성전자는 다음 달 미국 라스베이거스에서 열리는 'CES 2027'에 앞서 4일(현지시간) 단독 전시관에서 '더 퍼스트룩(The First Look)' 행사를 열고 이 기능을 적용한 2027년형 AI TV를 전시한다."
               },
               {
                 "t": "p",
-                "x": "Con el anuncio del HP EliteBook X G3i 14, el primer portátil con Intel Nova Lake anunciado, HP también reveló los TOPS de la nueva NPU en su ficha técnica. Según la información oficial, la NPU de Nova Lake ofrecerá hasta 70 TOPS, un aumento del 40 por ciento respecto a Panther Lake. Y, por supuesto, frente a los modestos comienzos de Meteor Lake, esto sitúa el rendimiento de la NPU en otro nivel."
+                "x": "삼성전자는 대화면 프리미엄 TV로 스포츠 중계를 보는 소비자의 시청 환경을 분석해 종목 맞춤형 화질·음질 알고리즘을 개발했다. 야구 중계에서는 공이 배트에 맞는 타격음과 포수 미트에 들어가는 포구음을 또렷하게 살린다. 골프는 드라이버 샷 타격음과 함께 그린의 굴곡과 거리감을 선명하게 표현한다."
               },
+              {
+                "t": "p",
+                "x": "크리켓은 공이 위켓을 맞혀 스텀프가 쓰러지는 소리를, 테니스는 공이 코트에 떨어진 자국을 강조한다. 축구는 공을 차는 소리를 선명하게 들려주고 잔디 격자무늬 시인성을 높여 오프사이드 라인 등을 살피기 쉽게 했다."
+              },
+              {
+                "t": "p",
+                "x": "'사운드 컨트롤러'는 해설 음성과 경기장 배경음 볼륨을 각각 조절하는 기능이다. 전술 설명에 집중하려면 해설을, 현장 분위기를 느끼려면 관중 함성을 키우는 식이다. '맞춤 화질·음질 추천(Viewing Optimizer)'은 TV가 화면을 분석해 스포츠 중계를 감지하면 AI 스포츠 모드를 켜도록 안내한다."
+              },
+              {
+                "t": "p",
+                "x": "이헌 삼성전자 영상디스플레이사업부 부사장은 \"야구의 타격음부터 골프 그린의 굴곡까지, 팬들이 경기를 볼 때 주목하는 디테일을 화면과 소리에 담았다\"며 \"더 많은 종목에서 생생한 스포츠 시청 경험을 제공하겠다\"고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Samsung AI TV sports mode\nexpands to 8 sports",
+          "body": "Samsung Electronics' 2027 AI TV lineup extends its soccer mode to 8 sports, including baseball and golf.",
+          "mini_headline": "Samsung TV sports mode",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-10-151845.jpg",
-                "cap": "Especificaciones del HP EliteBook X G3i 14 con los TOPS de la NPU Intel Nova Lake"
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung Electronics is expanding 'AI Sports Mode' across its 2027 AI TV lineup."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics is substantially strengthening the sports viewing features of its 2027 AI TV lineup. It is expanding the 'AI Soccer Mode' introduced this year into 'AI Sports Mode' and raising the number of supported sports to 8. The company is leaning on sports broadcasts, a core use for premium large-screen TVs, to set its viewing experience apart."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics said it is extending 'AI Sports Mode' support from soccer to baseball, basketball, golf, American football, cricket, tennis and ice hockey. The feature recognizes sports broadcasts in real time and automatically applies picture and sound settings suited to each sport."
+              },
+              {
+                "t": "p",
+                "x": "Ahead of 'CES 2027' in Las Vegas next month, Samsung Electronics will hold 'The First Look' event at its standalone exhibition hall on the 4th (local time) and show 2027 AI TV models with the feature."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics analyzed the viewing conditions of consumers who watch sports broadcasts on large premium TVs and developed picture and sound algorithms tailored to each sport. In baseball broadcasts, it brings out the crack of the ball off the bat and the pop of the ball landing in the catcher's mitt. For golf, it clearly renders the sound of a driver shot along with the contours of the green and a sense of distance."
+              },
+              {
+                "t": "p",
+                "x": "For cricket, it emphasizes the sound of the ball hitting the wicket and knocking over the stumps, and for tennis, the mark the ball leaves on the court. For soccer, it makes the sound of the ball being kicked clearer and improves the visibility of the grass stripe pattern, making details such as the offside line easier to follow."
+              },
+              {
+                "t": "p",
+                "x": "'Sound Controller' adjusts the volume of the commentary and the stadium background sound separately. Viewers can turn up the commentary to focus on tactical analysis, or turn up the crowd noise to feel the atmosphere of the venue. 'Customized picture and sound recommendation (Viewing Optimizer)' prompts viewers to turn on AI Sports Mode when the TV analyzes the screen and detects a sports broadcast."
+              },
+              {
+                "t": "p",
+                "x": "Lee Heon, Vice President of Samsung Electronics' Visual Display Business, said, \"From the crack of the bat in baseball to the contours of a golf green, we have captured in picture and sound the details fans pay attention to when they watch a game,\" adding, \"We will offer a vivid sports viewing experience across more sports.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Samsung AI TV\nスポーツモード8競技に拡大",
+          "body": "Samsungの2027年型AI TVがサッカーモードを野球やゴルフなど8競技に広げる。",
+          "mini_headline": "Samsung TVのスポーツモード",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung電子は2027年型AI TVのラインアップに「AIスポーツモード(AI Sports Mode)」を拡大適用する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子が2027年型AI TVのスポーツ視聴機能を大幅に強化する。今年投入した「AIサッカーモード」を「AIスポーツモード」に拡張し、対応競技を8つに増やす。プレミアム大画面TVの主な用途であるスポーツ中継を前面に出し、視聴体験の差別化を図る狙いだ。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は「AIスポーツモード」の対応競技を、従来のサッカーから野球、バスケットボール、ゴルフ、アメリカンフットボール、クリケット、テニス、アイスホッケーまで広げると明らかにした。この機能はスポーツ中継をリアルタイムで認識し、競技に合った画質と音質を自動で適用する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は来月米ラスベガスで開かれる「CES 2027」に先立ち、4日(現地時間)に単独展示館で「The First Look」イベントを開き、この機能を搭載した2027年型AI TVを展示する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は大画面のプレミアムTVでスポーツ中継を見る消費者の視聴環境を分析し、競技ごとの画質・音質アルゴリズムを開発した。野球中継では、ボールがバットに当たる打球音と捕手のミットに収まる捕球音をくっきりと再現する。ゴルフではドライバーショットの打球音とともに、グリーンの起伏と距離感を鮮明に表現する。"
+              },
+              {
+                "t": "p",
+                "x": "クリケットではボールがウィケットに当たってスタンプが倒れる音を、テニスではボールがコートに落ちた跡を強調する。サッカーではボールを蹴る音をはっきり聞かせ、芝の格子模様を見やすくしてオフサイドラインなどを確認しやすくした。"
+              },
+              {
+                "t": "p",
+                "x": "「サウンドコントローラー」は、実況・解説の音声と競技場の背景音の音量を個別に調整する機能だ。戦術解説に集中したいなら解説を、現場の雰囲気を味わいたいなら観客の歓声を大きくするといった使い方ができる。「おすすめ画質・音質(Viewing Optimizer)」は、TVが画面を分析してスポーツ中継を検知すると、AIスポーツモードをオンにするよう案内する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子映像ディスプレイ事業部のイ・ホン副社長は「野球の打球音からゴルフグリーンの起伏まで、ファンが試合を見るときに注目するディテールを映像と音に込めた」とし、「より多くの競技で臨場感あるスポーツ視聴体験を提供していく」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Samsung AI TV\n体育模式扩至8个项目",
+          "body": "Samsung电子2027年款AI TV将足球模式扩展至棒球、高尔夫等8个项目。",
+          "mini_headline": "Samsung TV体育模式",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung电子将在2027年款AI TV产品线上扩大应用“AI体育模式（AI Sports Mode）”。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子将大幅强化2027年款AI TV的体育观赛功能。它把今年推出的“AI足球模式”扩展为“AI体育模式”，支持的项目增加到8个。此举意在以高端大屏TV的核心用途——体育直播为抓手，打造差异化的观看体验。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子表示，“AI体育模式”支持的项目将从原有的足球扩展到棒球、篮球、高尔夫、美式橄榄球、板球、网球和冰球。该功能可实时识别体育直播，并自动套用适合该项目的画质和音质。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子将在下月于美国拉斯维加斯举行的“CES 2027”之前，于4日（当地时间）在独立展馆举办“The First Look”活动，展出搭载这一功能的2027年款AI TV。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子分析了消费者用大屏高端TV观看体育直播时的观看环境，开发了针对各项目的画质和音质算法。在棒球直播中，它会清晰还原球被球棒击中的击球声和球落入捕手手套的接球声。在高尔夫项目中，它会在呈现开球杆击球声的同时，清晰表现果岭的起伏和距离感。"
+              },
+              {
+                "t": "p",
+                "x": "板球会突出球击中三柱门、横木倒下的声音，网球则突出球落在场地上留下的痕迹。足球会清晰呈现踢球声，并提高草坪格纹的可见度，让越位线等细节更容易看清。"
+              },
+              {
+                "t": "p",
+                "x": "“声音控制器”可分别调节解说声音和赛场背景音的音量。想专注于战术讲解就调高解说，想感受现场气氛就调高观众欢呼声。“定制画质·音质推荐（Viewing Optimizer）”会在TV分析画面并检测到体育直播时，提示用户开启AI体育模式。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子影像显示事业部副社长李宪表示：“从棒球的击球声到高尔夫果岭的起伏，我们把球迷观赛时关注的细节融入了画面和声音中。”他还说：“我们将在更多项目上提供生动的体育观看体验。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Samsung AI TV amplía su modo\ndeportivo a 8 deportes",
+          "body": "La gama AI TV 2027 de Samsung Electronics amplía el modo fútbol a 8 deportes, como béisbol y golf.",
+          "mini_headline": "Modo deportivo de Samsung TV",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung Electronics amplía el 'Modo deportivo AI (AI Sports Mode)' a su gama AI TV 2027."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics refuerza de forma notable las funciones para ver deportes de su gama AI TV 2027. Amplía el 'Modo fútbol AI' presentado este año a un 'Modo deportivo AI' y eleva a 8 los deportes compatibles. La empresa apuesta por las retransmisiones deportivas, uno de los usos principales de los TV premium de gran pantalla, para diferenciar la experiencia de visionado."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics indicó que el 'Modo deportivo AI', hasta ahora limitado al fútbol, se extiende al béisbol, el baloncesto, el golf, el fútbol americano, el críquet, el tenis y el hockey sobre hielo. La función reconoce en tiempo real las retransmisiones deportivas y aplica automáticamente la imagen y el sonido adecuados para cada deporte."
+              },
+              {
+                "t": "p",
+                "x": "Antes de 'CES 2027', que se celebra el mes próximo en Las Vegas (Estados Unidos), Samsung Electronics organizará el día 4 (hora local) el evento 'The First Look' en su pabellón propio, donde expondrá los AI TV 2027 con esta función."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics analizó las condiciones en que los consumidores ven deportes en TV premium de gran tamaño y desarrolló algoritmos de imagen y sonido adaptados a cada deporte. En el béisbol, resalta con nitidez el golpe de la bola contra el bate y el sonido de la bola al entrar en el guante del receptor. En el golf, reproduce el golpe del driver y muestra con claridad las ondulaciones del green y la sensación de distancia."
+              },
+              {
+                "t": "p",
+                "x": "En el críquet destaca el sonido de la bola al golpear el wicket y derribar los stumps, y en el tenis, la marca que deja la bola en la pista. En el fútbol, hace más nítido el sonido del balón al ser golpeado y mejora la visibilidad del patrón de franjas del césped para seguir mejor detalles como la línea del fuera de juego."
+              },
+              {
+                "t": "p",
+                "x": "El 'Controlador de sonido' permite ajustar por separado el volumen de los comentarios y el del ambiente del estadio. Quien quiera centrarse en la explicación táctica puede subir los comentarios, y quien prefiera sentir el ambiente puede subir los gritos del público. La 'Recomendación personalizada de imagen y sonido (Viewing Optimizer)' sugiere activar el Modo deportivo AI cuando el TV analiza la pantalla y detecta una retransmisión deportiva."
+              },
+              {
+                "t": "p",
+                "x": "Lee Heon, vicepresidente de la división Visual Display de Samsung Electronics, afirmó: \"Desde el sonido del bate en el béisbol hasta las ondulaciones del green en el golf, hemos plasmado en la imagen y el sonido los detalles en los que se fijan los aficionados al ver un partido\", y añadió: \"Ofreceremos una experiencia deportiva vívida en más deportes\"."
               }
             ]
           }
         }
       },
-      "i18n_status": {
-        "ko": "fallback",
-        "ja": "fallback",
-        "zh": "fallback"
+      "_i18n_passed": {
+        "en": {
+          "headline": "Samsung AI TV sports mode\nexpands to 8 sports",
+          "body": "Samsung Electronics' 2027 AI TV lineup extends its soccer mode to 8 sports, including baseball and golf.",
+          "mini_headline": "Samsung TV sports mode",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung Electronics is expanding 'AI Sports Mode' across its 2027 AI TV lineup."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics is substantially strengthening the sports viewing features of its 2027 AI TV lineup. It is expanding the 'AI Soccer Mode' introduced this year into 'AI Sports Mode' and raising the number of supported sports to 8. The company is leaning on sports broadcasts, a core use for premium large-screen TVs, to set its viewing experience apart."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics said it is extending 'AI Sports Mode' support from soccer to baseball, basketball, golf, American football, cricket, tennis and ice hockey. The feature recognizes sports broadcasts in real time and automatically applies picture and sound settings suited to each sport."
+              },
+              {
+                "t": "p",
+                "x": "Ahead of 'CES 2027' in Las Vegas next month, Samsung Electronics will hold 'The First Look' event at its standalone exhibition hall on the 4th (local time) and show 2027 AI TV models with the feature."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics analyzed the viewing conditions of consumers who watch sports broadcasts on large premium TVs and developed picture and sound algorithms tailored to each sport. In baseball broadcasts, it brings out the crack of the ball off the bat and the pop of the ball landing in the catcher's mitt. For golf, it clearly renders the sound of a driver shot along with the contours of the green and a sense of distance."
+              },
+              {
+                "t": "p",
+                "x": "For cricket, it emphasizes the sound of the ball hitting the wicket and knocking over the stumps, and for tennis, the mark the ball leaves on the court. For soccer, it makes the sound of the ball being kicked clearer and improves the visibility of the grass stripe pattern, making details such as the offside line easier to follow."
+              },
+              {
+                "t": "p",
+                "x": "'Sound Controller' adjusts the volume of the commentary and the stadium background sound separately. Viewers can turn up the commentary to focus on tactical analysis, or turn up the crowd noise to feel the atmosphere of the venue. 'Customized picture and sound recommendation (Viewing Optimizer)' prompts viewers to turn on AI Sports Mode when the TV analyzes the screen and detects a sports broadcast."
+              },
+              {
+                "t": "p",
+                "x": "Lee Heon, Vice President of Samsung Electronics' Visual Display Business, said, \"From the crack of the bat in baseball to the contours of a golf green, we have captured in picture and sound the details fans pay attention to when they watch a game,\" adding, \"We will offer a vivid sports viewing experience across more sports.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Samsung AI TV\nスポーツモード8競技に拡大",
+          "body": "Samsungの2027年型AI TVがサッカーモードを野球やゴルフなど8競技に広げる。",
+          "mini_headline": "Samsung TVのスポーツモード",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung電子は2027年型AI TVのラインアップに「AIスポーツモード(AI Sports Mode)」を拡大適用する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子が2027年型AI TVのスポーツ視聴機能を大幅に強化する。今年投入した「AIサッカーモード」を「AIスポーツモード」に拡張し、対応競技を8つに増やす。プレミアム大画面TVの主な用途であるスポーツ中継を前面に出し、視聴体験の差別化を図る狙いだ。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は「AIスポーツモード」の対応競技を、従来のサッカーから野球、バスケットボール、ゴルフ、アメリカンフットボール、クリケット、テニス、アイスホッケーまで広げると明らかにした。この機能はスポーツ中継をリアルタイムで認識し、競技に合った画質と音質を自動で適用する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は来月米ラスベガスで開かれる「CES 2027」に先立ち、4日(現地時間)に単独展示館で「The First Look」イベントを開き、この機能を搭載した2027年型AI TVを展示する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子は大画面のプレミアムTVでスポーツ中継を見る消費者の視聴環境を分析し、競技ごとの画質・音質アルゴリズムを開発した。野球中継では、ボールがバットに当たる打球音と捕手のミットに収まる捕球音をくっきりと再現する。ゴルフではドライバーショットの打球音とともに、グリーンの起伏と距離感を鮮明に表現する。"
+              },
+              {
+                "t": "p",
+                "x": "クリケットではボールがウィケットに当たってスタンプが倒れる音を、テニスではボールがコートに落ちた跡を強調する。サッカーではボールを蹴る音をはっきり聞かせ、芝の格子模様を見やすくしてオフサイドラインなどを確認しやすくした。"
+              },
+              {
+                "t": "p",
+                "x": "「サウンドコントローラー」は、実況・解説の音声と競技場の背景音の音量を個別に調整する機能だ。戦術解説に集中したいなら解説を、現場の雰囲気を味わいたいなら観客の歓声を大きくするといった使い方ができる。「おすすめ画質・音質(Viewing Optimizer)」は、TVが画面を分析してスポーツ中継を検知すると、AIスポーツモードをオンにするよう案内する。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung電子映像ディスプレイ事業部のイ・ホン副社長は「野球の打球音からゴルフグリーンの起伏まで、ファンが試合を見るときに注目するディテールを映像と音に込めた」とし、「より多くの競技で臨場感あるスポーツ視聴体験を提供していく」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Samsung AI TV\n体育模式扩至8个项目",
+          "body": "Samsung电子2027年款AI TV将足球模式扩展至棒球、高尔夫等8个项目。",
+          "mini_headline": "Samsung TV体育模式",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung电子将在2027年款AI TV产品线上扩大应用“AI体育模式（AI Sports Mode）”。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子将大幅强化2027年款AI TV的体育观赛功能。它把今年推出的“AI足球模式”扩展为“AI体育模式”，支持的项目增加到8个。此举意在以高端大屏TV的核心用途——体育直播为抓手，打造差异化的观看体验。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子表示，“AI体育模式”支持的项目将从原有的足球扩展到棒球、篮球、高尔夫、美式橄榄球、板球、网球和冰球。该功能可实时识别体育直播，并自动套用适合该项目的画质和音质。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子将在下月于美国拉斯维加斯举行的“CES 2027”之前，于4日（当地时间）在独立展馆举办“The First Look”活动，展出搭载这一功能的2027年款AI TV。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子分析了消费者用大屏高端TV观看体育直播时的观看环境，开发了针对各项目的画质和音质算法。在棒球直播中，它会清晰还原球被球棒击中的击球声和球落入捕手手套的接球声。在高尔夫项目中，它会在呈现开球杆击球声的同时，清晰表现果岭的起伏和距离感。"
+              },
+              {
+                "t": "p",
+                "x": "板球会突出球击中三柱门、横木倒下的声音，网球则突出球落在场地上留下的痕迹。足球会清晰呈现踢球声，并提高草坪格纹的可见度，让越位线等细节更容易看清。"
+              },
+              {
+                "t": "p",
+                "x": "“声音控制器”可分别调节解说声音和赛场背景音的音量。想专注于战术讲解就调高解说，想感受现场气氛就调高观众欢呼声。“定制画质·音质推荐（Viewing Optimizer）”会在TV分析画面并检测到体育直播时，提示用户开启AI体育模式。"
+              },
+              {
+                "t": "p",
+                "x": "Samsung电子影像显示事业部副社长李宪表示：“从棒球的击球声到高尔夫果岭的起伏，我们把球迷观赛时关注的细节融入了画面和声音中。”他还说：“我们将在更多项目上提供生动的体育观看体验。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Samsung AI TV amplía su modo\ndeportivo a 8 deportes",
+          "body": "La gama AI TV 2027 de Samsung Electronics amplía el modo fútbol a 8 deportes, como béisbol y golf.",
+          "mini_headline": "Modo deportivo de Samsung TV",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+                "cap": "Samsung Electronics amplía el 'Modo deportivo AI (AI Sports Mode)' a su gama AI TV 2027."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics refuerza de forma notable las funciones para ver deportes de su gama AI TV 2027. Amplía el 'Modo fútbol AI' presentado este año a un 'Modo deportivo AI' y eleva a 8 los deportes compatibles. La empresa apuesta por las retransmisiones deportivas, uno de los usos principales de los TV premium de gran pantalla, para diferenciar la experiencia de visionado."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics indicó que el 'Modo deportivo AI', hasta ahora limitado al fútbol, se extiende al béisbol, el baloncesto, el golf, el fútbol americano, el críquet, el tenis y el hockey sobre hielo. La función reconoce en tiempo real las retransmisiones deportivas y aplica automáticamente la imagen y el sonido adecuados para cada deporte."
+              },
+              {
+                "t": "p",
+                "x": "Antes de 'CES 2027', que se celebra el mes próximo en Las Vegas (Estados Unidos), Samsung Electronics organizará el día 4 (hora local) el evento 'The First Look' en su pabellón propio, donde expondrá los AI TV 2027 con esta función."
+              },
+              {
+                "t": "p",
+                "x": "Samsung Electronics analizó las condiciones en que los consumidores ven deportes en TV premium de gran tamaño y desarrolló algoritmos de imagen y sonido adaptados a cada deporte. En el béisbol, resalta con nitidez el golpe de la bola contra el bate y el sonido de la bola al entrar en el guante del receptor. En el golf, reproduce el golpe del driver y muestra con claridad las ondulaciones del green y la sensación de distancia."
+              },
+              {
+                "t": "p",
+                "x": "En el críquet destaca el sonido de la bola al golpear el wicket y derribar los stumps, y en el tenis, la marca que deja la bola en la pista. En el fútbol, hace más nítido el sonido del balón al ser golpeado y mejora la visibilidad del patrón de franjas del césped para seguir mejor detalles como la línea del fuera de juego."
+              },
+              {
+                "t": "p",
+                "x": "El 'Controlador de sonido' permite ajustar por separado el volumen de los comentarios y el del ambiente del estadio. Quien quiera centrarse en la explicación táctica puede subir los comentarios, y quien prefiera sentir el ambiente puede subir los gritos del público. La 'Recomendación personalizada de imagen y sonido (Viewing Optimizer)' sugiere activar el Modo deportivo AI cuando el TV analiza la pantalla y detecta una retransmisión deportiva."
+              },
+              {
+                "t": "p",
+                "x": "Lee Heon, vicepresidente de la división Visual Display de Samsung Electronics, afirmó: \"Desde el sonido del bate en el béisbol hasta las ondulaciones del green en el golf, hemos plasmado en la imagen y el sonido los detalles en los que se fijan los aficionados al ver un partido\", y añadió: \"Ofreceremos una experiencia deportiva vívida en más deportes\"."
+              }
+            ]
+          }
+        }
       }
     },
     {
-      "id": "gemini-lab-bestbuy-stores",
+      "id": "woofen-dog-eeg-cap",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Best Buy 매장에\nGemini Lab 신설",
-      "body": "Best Buy가 Pixel·Galaxy 체험 공간인 Gemini Lab을 연다.",
-      "mini_headline": "Best Buy에 Gemini Lab",
+      "headline": "Woofen EEG 캡\n개의 기분·수면 읽는다",
+      "body": "Woofen의 AI는 480,000건 넘는 기록으로 개의 기분·수면·통증을 읽는다.",
+      "mini_headline": "개용 Woofen EEG 캡",
       "tool": "Gadgets",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
-      "accent": "#2ec5c5",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
+      "accent": "#eb367f",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+            "cap": "Woofen EEG 캡을 쓰면 주인이 하루 내내 개의 기분, 수면, 건강을 살필 수 있다."
           },
           {
             "t": "p",
-            "x": "Best Buy는 어제 Google Gemini 탑재 하드웨어를 위한 “매장 내 전용 공간”을 새로 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 토대로 하며, Chromebooks 공간은 이제 Googlebook 데스크로 쓰인다."
+            "x": "개용 Woofen EEG 캡이 다음 달 CES 2027에서 세계 무대에 데뷔한다. 캡이 개의 뇌 활동을 재면 주인은 어떤 놀이가 뇌의 어느 부위를 깨우는지, 수면 주기는 어떤지, 노화와 건강 문제로 생긴 통증은 없는지, 지금 기분과 집중도는 어떤지 확인할 수 있다."
           },
           {
             "t": "p",
-            "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 주려는 공간이다. 디자인은 Google Stores에서 보던 목재 느낌 그대로다."
+            "x": "이식할 필요가 없는 이 캡은 젤 없이 털 위에서도 쓰는 전극으로 8-channel EEG(8채널 뇌파)를 측정한다. 샘플링 속도는 2,000 Hz(활동 중인 개) 또는 250 Hz(잠든 개)다. 특허 출원 중인 이 기기의 AI 모델은 33개가 넘는 견종에서 모은 480,000건 이상의 EEG 기록으로 학습했다."
+          },
+          {
+            "t": "p",
+            "x": "Woofen은 기분 인식 정확도가 86%라고 밝혔다. 결과는 긍정, 중립, 부정으로 나온다. 통증은 점수로 보여 주기 때문에 주인이 개가 치료에 얼마나 잘 반응하는지 알 수 있다."
           },
           {
             "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+            "cap": "Woofen 앱으로 주인은 멀리서도 24/7 개의 건강, 기분, 수면을 지켜본다."
           },
           {
             "t": "p",
-            "x": "데모는 Pixel 휴대폰이나 Googlebook으로 여행·행사 계획 짜기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 바꾸기, Gemini로 만든 Google Health 체험 등으로 꾸렸다."
+            "x": "깊은 회복 단계인 REM 주기를 포함해 수면 구간을 하루 내내 추적한다. 깨어 있을 때는 집중도를 높음에서 낮음까지 점수로 매기고 8-channel EEG로 어느 부위가 활성화되는지 보여 주는 뇌 활동 지도를 그린다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+            "cap": "뇌 지도를 보면 어떤 활동이 뇌를 가장 많이 활성화하는지 알 수 있다."
           },
           {
             "t": "p",
-            "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
-          },
-          {
-            "t": "p",
-            "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
+            "x": "캡 무게는 170 g(6 oz)이고 IPX7-rated 방수 등급을 받았다. Bluetooth 6.0 LE로 연결하며 배터리는 최대 12시간 간다. 의료 제품은 아니다. 회사는 2027년 두 번째 분기에 Kickstarter를 열고 네 번째 분기에 배송을 시작할 계획이다. 가격은 공개하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Best Buy adds in-store\nGemini Lab showcases",
-          "body": "Best Buy is adding in-store Gemini Lab spaces for Gemini-powered Pixel phones, Galaxy devices and Googlebooks.",
-          "mini_headline": "Gemini Lab at Best Buy",
+          "headline": "Woofen's EEG cap reads\na dog's mood and sleep",
+          "body": "Woofen's 8-channel EEG cap for dogs uses AI trained on over 480,000 recordings to read mood, sleep and pain.",
+          "mini_headline": "Woofen EEG cap for dogs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "The Woofen EEG cap for dogs allows owners to track mood, sleep, and health throughout the day."
               },
               {
                 "t": "p",
-                "x": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. This “team up” with Google builds on existing spaces for Google Nest and Chromebooks, with the latter now serving as Googlebook desks."
+                "x": "The Woofen EEG cap for dogs will make its global debut at CES 2027 next month. The cap measures a dog's brain activity, allowing owners to see how various types of play activate various areas of the dog's brain, monitor sleep cycles, detect pain due to aging and health issues, and check the current mood and focus."
               },
               {
                 "t": "p",
-                "x": "The Gemini Lab is intended to give shoppers “another way to explore how Gemini can help them plan, create, play and get things done across the devices they use every day.” Design-wise, we see the same wooden aesthetic found in Google Stores."
+                "x": "The implant-free cap uses gel-free, fur-friendly electrodes to sense brainwaves through an 8-channel EEG, with a sampling rate of 2,000 Hz (active dog) or 250 Hz (sleeping dog). The patent-pending device uses an AI model trained on over 480,000 EEG recordings, covering over 33 dog breeds."
+              },
+              {
+                "t": "p",
+                "x": "Mood is evaluated with an 86% recognition accuracy, according to Woofen, and displayed as positive, neutral, or negative. Pain is scored and displayed, allowing owners to see how well the dog is responding to treatments."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "The Woofen app allows owners to monitor dog health, mood, and sleep from afar 24/7."
               },
               {
                 "t": "p",
-                "x": "Demos include planning a trip or event across a Pixel phone or Googlebook, using Gemini on a Googlebook to turn ideas into games, transforming photos with natural-language prompts and Nano Banana, and Google Health experiences built with Gemini."
+                "x": "Sleep periods, including deep restorative REM cycles, are tracked throughout the day. When awake, focus is scored from high to low, and the 8-channel EEG creates a brain activity map showing which areas are activated."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "A brain map allows owners to see what activities activate the brain the most."
               },
               {
                 "t": "p",
-                "x": "Featured devices include the “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV and Googlebooks from HP, Dell and Lenovo.”"
-              },
-              {
-                "t": "p",
-                "x": "The first Gemini Labs are “open at select Best Buy stores, including Los Angeles, Chicago and Miami, with additional locations coming by the end of the year.”"
+                "x": "The 170 g (6 oz) cap is IPX7-rated, with up to 12 hours of battery runtime over Bluetooth 6.0 LE. It is not a medical product. The company expects to launch a Kickstarter in the second quarter of 2027, with shipping beginning in the fourth quarter. Price has not been revealed."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Best Buy 매장에\nGemini Lab 신설",
-          "body": "Best Buy가 Pixel·Galaxy 체험 공간인 Gemini Lab을 연다.",
-          "mini_headline": "Best Buy에 Gemini Lab",
+          "headline": "Woofen EEG 캡\n개의 기분·수면 읽는다",
+          "body": "Woofen의 AI는 480,000건 넘는 기록으로 개의 기분·수면·통증을 읽는다.",
+          "mini_headline": "개용 Woofen EEG 캡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "Woofen EEG 캡을 쓰면 주인이 하루 내내 개의 기분, 수면, 건강을 살필 수 있다."
               },
               {
                 "t": "p",
-                "x": "Best Buy는 어제 Google Gemini 탑재 하드웨어를 위한 “매장 내 전용 공간”을 새로 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 토대로 하며, Chromebooks 공간은 이제 Googlebook 데스크로 쓰인다."
+                "x": "개용 Woofen EEG 캡이 다음 달 CES 2027에서 세계 무대에 데뷔한다. 캡이 개의 뇌 활동을 재면 주인은 어떤 놀이가 뇌의 어느 부위를 깨우는지, 수면 주기는 어떤지, 노화와 건강 문제로 생긴 통증은 없는지, 지금 기분과 집중도는 어떤지 확인할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 주려는 공간이다. 디자인은 Google Stores에서 보던 목재 느낌 그대로다."
+                "x": "이식할 필요가 없는 이 캡은 젤 없이 털 위에서도 쓰는 전극으로 8-channel EEG(8채널 뇌파)를 측정한다. 샘플링 속도는 2,000 Hz(활동 중인 개) 또는 250 Hz(잠든 개)다. 특허 출원 중인 이 기기의 AI 모델은 33개가 넘는 견종에서 모은 480,000건 이상의 EEG 기록으로 학습했다."
+              },
+              {
+                "t": "p",
+                "x": "Woofen은 기분 인식 정확도가 86%라고 밝혔다. 결과는 긍정, 중립, 부정으로 나온다. 통증은 점수로 보여 주기 때문에 주인이 개가 치료에 얼마나 잘 반응하는지 알 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "Woofen 앱으로 주인은 멀리서도 24/7 개의 건강, 기분, 수면을 지켜본다."
               },
               {
                 "t": "p",
-                "x": "데모는 Pixel 휴대폰이나 Googlebook으로 여행·행사 계획 짜기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 바꾸기, Gemini로 만든 Google Health 체험 등으로 꾸렸다."
+                "x": "깊은 회복 단계인 REM 주기를 포함해 수면 구간을 하루 내내 추적한다. 깨어 있을 때는 집중도를 높음에서 낮음까지 점수로 매기고 8-channel EEG로 어느 부위가 활성화되는지 보여 주는 뇌 활동 지도를 그린다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "뇌 지도를 보면 어떤 활동이 뇌를 가장 많이 활성화하는지 알 수 있다."
               },
               {
                 "t": "p",
-                "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
-              },
-              {
-                "t": "p",
-                "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
+                "x": "캡 무게는 170 g(6 oz)이고 IPX7-rated 방수 등급을 받았다. Bluetooth 6.0 LE로 연결하며 배터리는 최대 12시간 간다. 의료 제품은 아니다. 회사는 2027년 두 번째 분기에 Kickstarter를 열고 네 번째 분기에 배송을 시작할 계획이다. 가격은 공개하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Best Buy店頭に\nGemini Labを新設",
-          "body": "Best Buyは店内にPixelやGalaxyを試せるGemini Labを設ける。",
-          "mini_headline": "Best BuyにGemini Lab",
+          "headline": "WoofenのEEGキャップ\n犬の気分と睡眠を読む",
+          "body": "WoofenのAIは480,000件超の記録で学び、犬の気分・睡眠・痛みを読む。",
+          "mini_headline": "犬用Woofen EEGキャップ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "犬用のWoofen EEGキャップで、飼い主は一日を通して気分、睡眠、健康を追跡できる。"
               },
               {
                 "t": "p",
-                "x": "Best Buyは昨日、Google Geminiを搭載したハードウェア向けの新たな「店内専用スペース」を設けると発表した。Googleとのこの「提携」は、Google NestとChromebooksの既存スペースを土台とするもので、後者は現在Googlebookのデスクとして使われている。"
+                "x": "犬用のWoofen EEGキャップが来月のCES 2027で世界デビューする。キャップは犬の脳活動を測定し、さまざまな遊びが脳のどの領域を活性化させるかを飼い主が確認したり、睡眠サイクルを見守ったり、加齢や健康問題による痛みを察知したり、今の気分や集中度を確かめたりできるようにする。"
               },
               {
                 "t": "p",
-                "x": "Gemini Labは、買い物客に「毎日使うデバイス全体で、Geminiが計画、創作、遊び、作業の完了にどう役立つかを探る、もうひとつの方法」を提供することを目指す。デザイン面では、Google Storesと同じ木目調の雰囲気が見られる。"
+                "x": "埋め込み不要のこのキャップは、ジェル不要で毛の上からでも使える電極を備え、8-channel EEG(8チャンネル脳波計)で脳波を捉える。サンプリングレートは2,000 Hz(活動中の犬)または250 Hz(睡眠中の犬)だ。特許出願中のこのデバイスは、33を超える犬種を網羅する480,000件超のEEG記録で学習したAIモデルを使う。"
+              },
+              {
+                "t": "p",
+                "x": "Woofenによると、気分は86%の認識精度で判定され、ポジティブ、ニュートラル、ネガティブで表示される。痛みはスコアで表示されるため、飼い主は犬が治療にどれだけ反応しているかを確認できる。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "Woofenアプリで、飼い主は離れた場所からでも24/7で犬の健康、気分、睡眠を見守れる。"
               },
               {
                 "t": "p",
-                "x": "デモには、PixelスマートフォンやGooglebookをまたいだ旅行やイベントの計画、GooglebookのGeminiを使ってアイデアをゲームにすること、自然言語のプロンプトとNano Bananaによる写真の変換、Geminiで構築したGoogle Healthの体験などがある。"
+                "x": "深い回復段階であるREMサイクルを含む睡眠時間を、一日を通して記録する。起きている間は集中度を高から低までスコア化し、8-channel EEGがどの領域が活性化しているかを示す脳活動マップを作成する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "脳マップで、飼い主はどの活動が脳を最も活性化させるかを確認できる。"
               },
               {
                 "t": "p",
-                "x": "展示デバイスは「Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV、そしてHP、Dell、LenovoのGooglebooks」だ。"
-              },
-              {
-                "t": "p",
-                "x": "最初のGemini Labsは「ロサンゼルス、シカゴ、マイアミを含む一部のBest Buy店舗でオープンしており、年末までにさらに店舗が追加される」という。"
+                "x": "重さ170 g(6 oz)のキャップはIPX7-ratedの防水性能を持ち、Bluetooth 6.0 LE接続でバッテリーは最大12時間持つ。医療製品ではない。同社は2027年第二四半期にKickstarterを始め、第四四半期に出荷を開始する見込みだ。価格は明らかにされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Best Buy门店\n新设Gemini Lab",
-          "body": "Best Buy在门店设Gemini Lab，展示Pixel、Galaxy等设备。",
-          "mini_headline": "Best Buy开设Gemini Lab",
+          "headline": "Woofen EEG帽\n读懂狗狗情绪与睡眠",
+          "body": "Woofen的8通道EEG帽用480,000多条记录训练的AI读取狗的情绪、睡眠和疼痛。",
+          "mini_headline": "Woofen狗用EEG帽",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "借助狗用Woofen EEG帽，主人可以全天追踪狗的情绪、睡眠和健康。"
               },
               {
                 "t": "p",
-                "x": "Best Buy昨天宣布，将为搭载Google Gemini的硬件新增“店内专属空间”。与Google的这次“合作”建立在现有的Google Nest和Chromebooks专区基础上，后者现已改作Googlebook展台。"
+                "x": "狗用Woofen EEG帽将于下月在CES 2027上全球首发。这款帽子测量狗的大脑活动，让主人了解不同类型的玩耍会激活狗大脑的哪些区域，监测睡眠周期，察觉衰老和健康问题带来的疼痛，并查看狗当下的情绪和专注度。"
               },
               {
                 "t": "p",
-                "x": "Gemini Lab旨在为购物者提供“另一种方式，去探索Gemini如何在他们日常使用的各类设备上帮助他们规划、创作、娱乐和完成任务”。设计上，可以看到与Google Stores相同的木质风格。"
+                "x": "这款无需植入的帽子采用免凝胶、适合毛发的电极，通过8-channel EEG（8通道脑电）感知脑电波，采样率为2,000 Hz（活动中的狗）或250 Hz（睡眠中的狗）。这款正在申请专利的设备使用的AI模型，基于覆盖超过33个犬种的480,000多条EEG记录训练而成。"
+              },
+              {
+                "t": "p",
+                "x": "据Woofen介绍，情绪识别准确率为86%，结果以积极、中性或消极显示。疼痛会以评分形式显示，主人可借此了解狗对治疗的反应如何。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "通过Woofen应用，主人可以远程24/7监测狗的健康、情绪和睡眠。"
               },
               {
                 "t": "p",
-                "x": "演示内容包括：在Pixel手机或Googlebook上规划旅行或活动，在Googlebook上用Gemini把创意变成游戏，借助自然语言提示和Nano Banana改造照片，以及基于Gemini打造的Google Health体验。"
+                "x": "设备全天追踪睡眠时段，包括具有深度恢复作用的REM周期。清醒时，专注度会按从高到低评分，8-channel EEG还会生成大脑活动图，显示哪些区域处于激活状态。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "通过大脑图谱，主人可以看到哪些活动最能激活大脑。"
               },
               {
                 "t": "p",
-                "x": "展示设备包括“Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV，以及HP、Dell和Lenovo的Googlebooks”。"
-              },
-              {
-                "t": "p",
-                "x": "首批Gemini Labs“已在洛杉矶、芝加哥和迈阿密等地的部分Best Buy门店开放，年底前还将有更多门店加入”。"
+                "x": "这款重170 g（6 oz）的帽子达到IPX7-rated防水等级，通过Bluetooth 6.0 LE连接时续航最长12小时。它不是医疗产品。公司预计在2027年第二季度启动Kickstarter，并于第四季度开始发货。价格尚未公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Best Buy abre en sus tiendas\nespacios Gemini Lab",
-          "body": "Best Buy suma espacios Gemini Lab en tienda para teléfonos Pixel, dispositivos Galaxy y Googlebooks con Gemini.",
-          "mini_headline": "Gemini Lab en Best Buy",
+          "headline": "La gorra EEG de Woofen lee\nel ánimo y el sueño del perro",
+          "body": "La gorra EEG de 8 canales de Woofen usa AI entrenada con más de 480,000 registros para leer ánimo, sueño y dolor.",
+          "mini_headline": "Gorra EEG Woofen para perros",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "La gorra EEG Woofen para perros permite a los dueños seguir el ánimo, el sueño y la salud a lo largo del día."
               },
               {
                 "t": "p",
-                "x": "Best Buy anunció ayer que añadirá nuevos “espacios dedicados en tienda” para hardware con Google Gemini. Esta “alianza” con Google amplía los espacios ya existentes para Google Nest y Chromebooks, y estos últimos funcionan ahora como mostradores de Googlebook."
+                "x": "La gorra EEG Woofen para perros hará su debut mundial en CES 2027 el mes próximo. La gorra mide la actividad cerebral del perro y permite a los dueños ver qué áreas del cerebro activan los distintos tipos de juego, vigilar los ciclos de sueño, detectar el dolor causado por la edad y los problemas de salud, y conocer su estado de ánimo y su concentración en cada momento."
               },
               {
                 "t": "p",
-                "x": "El Gemini Lab pretende ofrecer a los compradores “otra forma de explorar cómo Gemini puede ayudarles a planificar, crear, jugar y completar tareas en los dispositivos que usan a diario”. En cuanto al diseño, se aprecia la misma estética de madera de las Google Stores."
+                "x": "La gorra, que no requiere implantes, usa electrodos sin gel aptos para el pelaje que captan las ondas cerebrales mediante un EEG 8-channel (de 8 canales), con una frecuencia de muestreo de 2,000 Hz (perro activo) o 250 Hz (perro dormido). El dispositivo, con patente en trámite, usa un modelo de AI entrenado con más de 480,000 registros de EEG de más de 33 razas de perro."
+              },
+              {
+                "t": "p",
+                "x": "Según Woofen, el ánimo se evalúa con una precisión de reconocimiento del 86% y se muestra como positivo, neutral o negativo. El dolor se puntúa y se muestra, de modo que los dueños pueden ver cómo responde el perro a los tratamientos."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "La app de Woofen permite a los dueños vigilar a distancia la salud, el ánimo y el sueño del perro 24/7."
               },
               {
                 "t": "p",
-                "x": "Las demostraciones incluyen planificar un viaje o un evento entre un teléfono Pixel y un Googlebook, usar Gemini en un Googlebook para convertir ideas en juegos, transformar fotos con instrucciones en lenguaje natural y Nano Banana, y experiencias de Google Health creadas con Gemini."
+                "x": "Los periodos de sueño, incluidos los ciclos REM de descanso profundo, se registran a lo largo del día. Cuando el perro está despierto, la concentración se puntúa de alta a baja, y el EEG 8-channel crea un mapa de actividad cerebral que muestra qué áreas están activas."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "Un mapa cerebral permite a los dueños ver qué actividades estimulan más el cerebro."
               },
               {
                 "t": "p",
-                "x": "Entre los dispositivos destacados figuran el “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV y Googlebooks de HP, Dell y Lenovo”."
-              },
-              {
-                "t": "p",
-                "x": "Los primeros Gemini Labs “están abiertos en algunas tiendas de Best Buy, como las de Los Ángeles, Chicago y Miami, y habrá más ubicaciones antes de fin de año”."
+                "x": "La gorra, de 170 g (6 oz), tiene clasificación IPX7-rated y ofrece hasta 12 horas de batería con Bluetooth 6.0 LE. No es un producto médico. La empresa prevé lanzar una campaña en Kickstarter en el segundo trimestre de 2027 y empezar los envíos en el cuarto trimestre. El precio no se ha revelado."
               }
             ]
           }
@@ -1386,153 +2111,181 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Best Buy 매장에\nGemini Lab 신설",
-          "body": "Best Buy가 Pixel·Galaxy를 체험할 Gemini Lab을 연다.",
-          "mini_headline": "Best Buy에 Gemini Lab",
+          "headline": "Woofen EEG 캡\n개의 기분·수면 읽는다",
+          "body": "Woofen의 AI는 480,000건 넘게 학습해 개의 기분·수면·통증을 읽는다.",
+          "mini_headline": "개용 Woofen EEG 캡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "개용 Woofen EEG 캡으로 주인은 하루 내내 개의 기분, 수면, 건강을 추적할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Best Buy는 어제 Google Gemini를 탑재한 하드웨어를 위한 새 “매장 내 전용 공간”을 마련한다고 발표했다. Google과의 이번 “협업”은 기존 Google Nest와 Chromebooks 공간을 바탕으로 하며, Chromebooks 공간은 이제 Googlebook 데스크 역할을 한다."
+                "x": "개용 Woofen EEG 캡이 다음 달 CES 2027에서 세계 무대에 처음 선보인다. 캡은 개의 뇌 활동을 측정해, 주인이 여러 놀이가 뇌의 어느 부위를 활성화하는지 보고, 수면 주기를 살피고, 노화와 건강 문제로 생긴 통증을 알아채고, 지금의 기분과 집중도를 확인하게 해 준다."
               },
               {
                 "t": "p",
-                "x": "Gemini Lab은 쇼핑객에게 “매일 쓰는 기기 전반에서 Gemini가 계획하고, 만들고, 즐기고, 일을 끝내는 데 어떻게 도움이 되는지 살펴볼 또 다른 방법”을 제공하려는 공간이다. 디자인은 Google Stores에서 볼 수 있는 것과 같은 목재 느낌이다."
+                "x": "이식이 필요 없는 이 캡은 젤 없이 털 위에서도 쓸 수 있는 전극으로 8-channel EEG(8채널 뇌파)를 통해 뇌파를 감지하며, 샘플링 속도는 2,000 Hz(활동 중인 개) 또는 250 Hz(잠든 개)다. 특허 출원 중인 이 기기는 33개가 넘는 견종을 아우르는 480,000건 이상의 EEG 기록으로 학습한 AI 모델을 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "Woofen에 따르면 기분 인식 정확도는 86%이며, 결과는 긍정, 중립, 부정으로 나타난다. 통증은 점수로 보여 주므로 주인은 개가 치료에 얼마나 잘 반응하는지 알 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "Woofen 앱으로 주인은 멀리서도 24/7 개의 건강, 기분, 수면을 지켜볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "데모로는 Pixel 휴대폰이나 Googlebook에서 여행이나 행사 계획하기, Googlebook의 Gemini로 아이디어를 게임으로 만들기, 자연어 프롬프트와 Nano Banana로 사진 변환하기, Gemini로 만든 Google Health 체험 등이 있다."
+                "x": "깊은 회복 단계인 REM 주기를 포함한 수면 구간을 하루 내내 추적한다. 깨어 있을 때는 집중도를 높음부터 낮음까지 점수로 매기고, 8-channel EEG가 어느 부위가 활성화되는지 보여 주는 뇌 활동 지도를 만든다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "뇌 지도로 주인은 어떤 활동이 뇌를 가장 많이 활성화하는지 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "전시 기기는 “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV, 그리고 HP, Dell, Lenovo의 Googlebooks”다."
-              },
-              {
-                "t": "p",
-                "x": "첫 Gemini Labs는 “로스앤젤레스, 시카고, 마이애미를 포함한 일부 Best Buy 매장에서 문을 열었으며, 연말까지 매장이 더 늘어난다.”"
+                "x": "170 g(6 oz) 무게의 캡은 IPX7-rated 방수 등급을 갖췄고, Bluetooth 6.0 LE 연결로 배터리가 최대 12시간 간다. 의료 제품은 아니다. 회사는 2027년 두 번째 분기에 Kickstarter를 열고 네 번째 분기에 배송을 시작할 계획이다. 가격은 공개하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Best Buy店頭に\nGemini Labを新設",
-          "body": "Best Buyは店内にPixelやGalaxyを試せるGemini Labを設ける。",
-          "mini_headline": "Best BuyにGemini Lab",
+          "headline": "WoofenのEEGキャップ\n犬の気分と睡眠を読む",
+          "body": "WoofenのAIは480,000件超の記録で学び、犬の気分・睡眠・痛みを読む。",
+          "mini_headline": "犬用Woofen EEGキャップ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "犬用のWoofen EEGキャップで、飼い主は一日を通して気分、睡眠、健康を追跡できる。"
               },
               {
                 "t": "p",
-                "x": "Best Buyは昨日、Google Geminiを搭載したハードウェア向けの新たな「店内専用スペース」を設けると発表した。Googleとのこの「提携」は、Google NestとChromebooksの既存スペースを土台とするもので、後者は現在Googlebookのデスクとして使われている。"
+                "x": "犬用のWoofen EEGキャップが来月のCES 2027で世界デビューする。キャップは犬の脳活動を測定し、さまざまな遊びが脳のどの領域を活性化させるかを飼い主が確認したり、睡眠サイクルを見守ったり、加齢や健康問題による痛みを察知したり、今の気分や集中度を確かめたりできるようにする。"
               },
               {
                 "t": "p",
-                "x": "Gemini Labは、買い物客に「毎日使うデバイス全体で、Geminiが計画、創作、遊び、作業の完了にどう役立つかを探る、もうひとつの方法」を提供することを目指す。デザイン面では、Google Storesと同じ木目調の雰囲気が見られる。"
+                "x": "埋め込み不要のこのキャップは、ジェル不要で毛の上からでも使える電極を備え、8-channel EEG(8チャンネル脳波計)で脳波を捉える。サンプリングレートは2,000 Hz(活動中の犬)または250 Hz(睡眠中の犬)だ。特許出願中のこのデバイスは、33を超える犬種を網羅する480,000件超のEEG記録で学習したAIモデルを使う。"
+              },
+              {
+                "t": "p",
+                "x": "Woofenによると、気分は86%の認識精度で判定され、ポジティブ、ニュートラル、ネガティブで表示される。痛みはスコアで表示されるため、飼い主は犬が治療にどれだけ反応しているかを確認できる。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "Woofenアプリで、飼い主は離れた場所からでも24/7で犬の健康、気分、睡眠を見守れる。"
               },
               {
                 "t": "p",
-                "x": "デモには、PixelスマートフォンやGooglebookをまたいだ旅行やイベントの計画、GooglebookのGeminiを使ってアイデアをゲームにすること、自然言語のプロンプトとNano Bananaによる写真の変換、Geminiで構築したGoogle Healthの体験などがある。"
+                "x": "深い回復段階であるREMサイクルを含む睡眠時間を、一日を通して記録する。起きている間は集中度を高から低までスコア化し、8-channel EEGがどの領域が活性化しているかを示す脳活動マップを作成する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "脳マップで、飼い主はどの活動が脳を最も活性化させるかを確認できる。"
               },
               {
                 "t": "p",
-                "x": "展示デバイスは「Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV、そしてHP、Dell、LenovoのGooglebooks」だ。"
-              },
-              {
-                "t": "p",
-                "x": "最初のGemini Labsは「ロサンゼルス、シカゴ、マイアミを含む一部のBest Buy店舗でオープンしており、年末までにさらに店舗が追加される」という。"
+                "x": "重さ170 g(6 oz)のキャップはIPX7-ratedの防水性能を持ち、Bluetooth 6.0 LE接続でバッテリーは最大12時間持つ。医療製品ではない。同社は2027年第二四半期にKickstarterを始め、第四四半期に出荷を開始する見込みだ。価格は明らかにされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Best Buy门店\n新设Gemini Lab",
-          "body": "Best Buy在门店设Gemini Lab，展示Pixel、Galaxy等设备。",
-          "mini_headline": "Best Buy开设Gemini Lab",
+          "headline": "Woofen EEG帽\n读懂狗狗情绪与睡眠",
+          "body": "Woofen的8通道EEG帽用480,000多条记录训练的AI读取狗的情绪、睡眠和疼痛。",
+          "mini_headline": "Woofen狗用EEG帽",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "借助狗用Woofen EEG帽，主人可以全天追踪狗的情绪、睡眠和健康。"
               },
               {
                 "t": "p",
-                "x": "Best Buy昨天宣布，将为搭载Google Gemini的硬件新增“店内专属空间”。与Google的这次“合作”建立在现有的Google Nest和Chromebooks专区基础上，后者现已改作Googlebook展台。"
+                "x": "狗用Woofen EEG帽将于下月在CES 2027上全球首发。这款帽子测量狗的大脑活动，让主人了解不同类型的玩耍会激活狗大脑的哪些区域，监测睡眠周期，察觉衰老和健康问题带来的疼痛，并查看狗当下的情绪和专注度。"
               },
               {
                 "t": "p",
-                "x": "Gemini Lab旨在为购物者提供“另一种方式，去探索Gemini如何在他们日常使用的各类设备上帮助他们规划、创作、娱乐和完成任务”。设计上，可以看到与Google Stores相同的木质风格。"
+                "x": "这款无需植入的帽子采用免凝胶、适合毛发的电极，通过8-channel EEG（8通道脑电）感知脑电波，采样率为2,000 Hz（活动中的狗）或250 Hz（睡眠中的狗）。这款正在申请专利的设备使用的AI模型，基于覆盖超过33个犬种的480,000多条EEG记录训练而成。"
+              },
+              {
+                "t": "p",
+                "x": "据Woofen介绍，情绪识别准确率为86%，结果以积极、中性或消极显示。疼痛会以评分形式显示，主人可借此了解狗对治疗的反应如何。"
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "通过Woofen应用，主人可以远程24/7监测狗的健康、情绪和睡眠。"
               },
               {
                 "t": "p",
-                "x": "演示内容包括：在Pixel手机或Googlebook上规划旅行或活动，在Googlebook上用Gemini把创意变成游戏，借助自然语言提示和Nano Banana改造照片，以及基于Gemini打造的Google Health体验。"
+                "x": "设备全天追踪睡眠时段，包括具有深度恢复作用的REM周期。清醒时，专注度会按从高到低评分，8-channel EEG还会生成大脑活动图，显示哪些区域处于激活状态。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "通过大脑图谱，主人可以看到哪些活动最能激活大脑。"
               },
               {
                 "t": "p",
-                "x": "展示设备包括“Google Pixel 11 Pro XL、Google Pixel Watch 5、Google Fitbit Air、Samsung Galaxy Z Fold8、Samsung Galaxy Tab S12 Ultra、TCL QM8 Series Google TV，以及HP、Dell和Lenovo的Googlebooks”。"
-              },
-              {
-                "t": "p",
-                "x": "首批Gemini Labs“已在洛杉矶、芝加哥和迈阿密等地的部分Best Buy门店开放，年底前还将有更多门店加入”。"
+                "x": "这款重170 g（6 oz）的帽子达到IPX7-rated防水等级，通过Bluetooth 6.0 LE连接时续航最长12小时。它不是医疗产品。公司预计在2027年第二季度启动Kickstarter，并于第四季度开始发货。价格尚未公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Best Buy abre en sus tiendas\nespacios Gemini Lab",
-          "body": "Best Buy suma espacios Gemini Lab en tienda para teléfonos Pixel, dispositivos Galaxy y Googlebooks con Gemini.",
-          "mini_headline": "Gemini Lab en Best Buy",
+          "headline": "La gorra EEG de Woofen lee\nel ánimo y el sueño del perro",
+          "body": "La gorra EEG de 8 canales de Woofen usa AI entrenada con más de 480,000 registros para leer ánimo, sueño y dolor.",
+          "mini_headline": "Gorra EEG Woofen para perros",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/e/9/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep_6654a4b56c.jpg",
+                "cap": "La gorra EEG Woofen para perros permite a los dueños seguir el ánimo, el sueño y la salud a lo largo del día."
               },
               {
                 "t": "p",
-                "x": "Best Buy anunció ayer que añadirá nuevos “espacios dedicados en tienda” para hardware con Google Gemini. Esta “alianza” con Google amplía los espacios ya existentes para Google Nest y Chromebooks, y estos últimos funcionan ahora como mostradores de Googlebook."
+                "x": "La gorra EEG Woofen para perros hará su debut mundial en CES 2027 el mes próximo. La gorra mide la actividad cerebral del perro y permite a los dueños ver qué áreas del cerebro activan los distintos tipos de juego, vigilar los ciclos de sueño, detectar el dolor causado por la edad y los problemas de salud, y conocer su estado de ánimo y su concentración en cada momento."
               },
               {
                 "t": "p",
-                "x": "El Gemini Lab pretende ofrecer a los compradores “otra forma de explorar cómo Gemini puede ayudarles a planificar, crear, jugar y completar tareas en los dispositivos que usan a diario”. En cuanto al diseño, se aprecia la misma estética de madera de las Google Stores."
+                "x": "La gorra, que no requiere implantes, usa electrodos sin gel aptos para el pelaje que captan las ondas cerebrales mediante un EEG 8-channel (de 8 canales), con una frecuencia de muestreo de 2,000 Hz (perro activo) o 250 Hz (perro dormido). El dispositivo, con patente en trámite, usa un modelo de AI entrenado con más de 480,000 registros de EEG de más de 33 razas de perro."
+              },
+              {
+                "t": "p",
+                "x": "Según Woofen, el ánimo se evalúa con una precisión de reconocimiento del 86% y se muestra como positivo, neutral o negativo. El dolor se puntúa y se muestra, de modo que los dueños pueden ver cómo responde el perro a los tratamientos."
               },
               {
                 "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Lab-Best-Buy.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/d/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-b_541e64c561.jpg",
+                "cap": "La app de Woofen permite a los dueños vigilar a distancia la salud, el ánimo y el sueño del perro 24/7."
               },
               {
                 "t": "p",
-                "x": "Las demostraciones incluyen planificar un viaje o un evento entre un teléfono Pixel y un Googlebook, usar Gemini en un Googlebook para convertir ideas en juegos, transformar fotos con instrucciones en lenguaje natural y Nano Banana, y experiencias de Google Health creadas con Gemini."
+                "x": "Los periodos de sueño, incluidos los ciclos REM de descanso profundo, se registran a lo largo del día. Cuando el perro está despierto, la concentración se puntúa de alta a baja, y el EEG 8-channel crea un mapa de actividad cerebral que muestra qué áreas están activas."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/0/1/csm_Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep-d_7adf987895.jpg",
+                "cap": "Un mapa cerebral permite a los dueños ver qué actividades estimulan más el cerebro."
               },
               {
                 "t": "p",
-                "x": "Entre los dispositivos destacados figuran el “Google Pixel 11 Pro XL, Google Pixel Watch 5, Google Fitbit Air, Samsung Galaxy Z Fold8, Samsung Galaxy Tab S12 Ultra, TCL QM8 Series Google TV y Googlebooks de HP, Dell y Lenovo”."
-              },
-              {
-                "t": "p",
-                "x": "Los primeros Gemini Labs “están abiertos en algunas tiendas de Best Buy, como las de Los Ángeles, Chicago y Miami, y habrá más ubicaciones antes de fin de año”."
+                "x": "La gorra, de 170 g (6 oz), tiene clasificación IPX7-rated y ofrece hasta 12 horas de batería con Bluetooth 6.0 LE. No es un producto médico. La empresa prevé lanzar una campaña en Kickstarter en el segundo trimestre de 2027 y empezar los envíos en el cuarto trimestre. El precio no se ha revelado."
               }
             ]
           }

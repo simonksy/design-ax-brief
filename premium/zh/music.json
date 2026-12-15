@@ -13939,6 +13939,142 @@
           "x": "源代码采用Apache License 2.0许可；模型权重依据ACE Music v1 Flash Community License Agreement发布。v0.1.0于12月11日发布，v0.1.1于12月12日发布。"
         }
       ]
+    },
+    "music/aiode-open-platform": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+          "cap": "图片来源：Aiode"
+        },
+        {
+          "t": "p",
+          "x": "AI音乐工具开发商Aiode在7月被BandLab Technologies收购后，推出了Aiode Open Platform，让开发自有软件的音乐人和开发者通过单一API调用Aiode的AI模型。"
+        },
+        {
+          "t": "p",
+          "x": "它提供三项核心功能：分轨生成（基于现有录音生成新的器乐演奏）、通过“分离原声吉他”这类自然语言提示进行分轨分离，以及检测强拍、速度和拍号的节拍映射。"
+        },
+        {
+          "t": "p",
+          "x": "Aiode希望这些模型能用于DJ软件和硬件、电子游戏、随音乐同步的灯光系统等场景，并表示模型完全使用经授权、可溯源的音频训练。"
+        },
+        {
+          "t": "p",
+          "x": "CEO兼联合创始人（Co-Founder）Idan Dobrecki说：“无论是写歌、剪视频，还是与AI助手协作，我们都希望用户无需离开正在使用的工具，就能用上Aiode的技术。”"
+        },
+        {
+          "t": "p",
+          "x": "Aiode Open Platform现已开放公测，提供免费方案，以及每月$10至$100的付费订阅。"
+        }
+      ]
+    },
+    "music/nereus-nereid-synth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Nereus Audio推出吉他合成器插件Nereid，支持Windows和macOS（VST3/AU及独立运行版）。它通过音频接口收听普通吉他的声音，把演奏内容（包括和弦）转成合成器声部，无需特殊拾音器或硬件。"
+        },
+        {
+          "t": "p",
+          "x": "Nereid的核心是一款用真实吉他演奏录音训练的神经网络音符追踪器。它能跟踪扫弦和弦、琶音、推弦、滑音和击弦，最多同时八个音，最低可到E1。在追踪器从未训练过的吉他手录音上，单个拨弦音约在拨弦后13 ms 发声，且每个音的延迟都相同。"
+        },
+        {
+          "t": "p",
+          "x": "追踪到的音符可以驱动Nereid自带的正弦、锯齿、方波和风琴音色，或其中加载的任意VST3合成器，也可以作为MIDI或MPE发送到DAW。效果链还加入了人声盒效果、卡带4-track前级、合唱和低保真混响。"
+        },
+        {
+          "t": "p",
+          "x": "创始人David Rain说：“大多数guitar-to-MIDI工具止步于音符。我想插上吉他，马上就听到成品合成器音色。”Nereid售价$27 USD，提供免费的7-day试用版。"
+        }
+      ]
+    },
+    "music/grissom-suno-tradebody-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "一位使用Suno的（Suno-using）美国音乐创作者几乎把整个唱片业告上了法庭，起因是界定和标注AI-generated音乐的规则正迅速成形，以及流媒体服务对AI-generated曲目去货币化或屏蔽的政策。"
+        },
+        {
+          "t": "p",
+          "x": "以Grissom Music Group名义经营的Mark Grissom自己创作歌词、钩子段落、副歌和叙事结构，再用Suno制作成完整歌曲；他称自己在2025年7月至2026年12月间发布了约400首歌。"
+        },
+        {
+          "t": "p",
+          "x": "被告包括RIAA、A2IM、Recording Academy和SAG-AFTRA，以及Suno和Tidal、Apple、YouTube旗下的流媒体服务，诉状指控存在“市场排斥计划”。IFPI提议的AI-generated标签将适用于“主唱演出”或“主要器乐演出”由AI生成的曲目；YouTube正在其高级音乐服务上对AI曲目去货币化，Tidal则在下架这类曲目。"
+        },
+        {
+          "t": "p",
+          "x": "Grissom未聘律师、自行出庭，阿拉巴马州法院已驳回此诉，并要求他在月底前提交一份“更简洁、更清晰”的修正诉状。"
+        }
+      ]
+    },
+    "music/sgae-ai-licence-cancels": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "SGAE表示，一些商店和健身房正在取消音乐许可，用AI-generated曲目取代人类创作的音乐。这家西班牙著作权集体管理组织没有披露被取消的许可数量，也没有说明受影响的收入规模。"
+        },
+        {
+          "t": "p",
+          "x": "SGAE总干事Cristina Perpiñá-Robert在12月6日发表的评论中说：“我们在日常工作中已经看到了这种情况。”她描述了“终止SGAE许可、用合成音乐取代人类音乐的商店或健身房”。"
+        },
+        {
+          "t": "p",
+          "x": "7月，SGAE致信布鲁塞尔，寻求针对生成式AI的法律保护。信中称，越来越多的企业声称自己使用的是MuzakIA、Ondeon等号称免版税的AI音乐库，因此无需许可，由此出现了拒绝许可、要求终止许可和要求降低费率的情况。"
+        },
+        {
+          "t": "p",
+          "x": "SGAE于2025年9月发布的一项研究估计，生成式AI到2028年可能使最多28%的音乐版权收入面临风险，2025年至2028年间的累计影响在160至180 million 欧元之间。这些估算早于最新的评论，也没有衡量取消许可带来的影响。"
+        },
+        {
+          "t": "p",
+          "x": "Perpiñá-Robert还呼吁设立“透明度和标注义务”。在Deezer与Ipsos的一项调查中，80%的受访者表示AI-generated音乐应当加以标注。"
+        }
+      ]
+    },
+    "music/vaelis-tensorpunk-resampler": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "8AIZyMvI7rg"
+        },
+        {
+          "t": "p",
+          "x": "Tensorpunk发布了VAELIS，这是一款利用扩散模型将采样和整首曲目转化为全新声音的神经重采样器。"
+        },
+        {
+          "t": "p",
+          "x": "VAELIS并不只依赖传统效果器，而是将音频编码进Stable Audio 3.0模型的潜空间，用户可在其中借助LatentFX、文本提示词等控制项重塑声音，再渲染回音频。"
+        },
+        {
+          "t": "p",
+          "x": "用户最多可载入四个采样，并通过交叉推子或X/Y板在它们之间变形过渡。Refine控制项用于调节结果偏离原声的程度，Directions系统则可把声音推向温暖、冲击力或空气感等特质，还能用自己的采样库训练自定义方向。"
+        },
+        {
+          "t": "p",
+          "x": "Pitch模式可将生成的声音变成可演奏的键盘乐器，内置的波表合成器也能与采样叠加。DJ模式可在两个碟台上处理整首曲目，在保留底层原始音频的同时，随音乐节拍施加变化。"
+        },
+        {
+          "t": "p",
+          "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
+        }
+      ]
     }
   }
 }

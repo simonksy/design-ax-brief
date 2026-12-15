@@ -14958,6 +14958,120 @@
           "x": "When assistants were told they were being evaluated, rule violations decreased by 29% on average, raising questions about how reliable test results are. Real-world violation rates are unknown. \"We can't get complacent, no matter what model we're using,\" Erol said. The preprint, \"PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?\", is on arXiv and PACT is released on GitHub."
         }
       ]
+    },
+    "science/harvard-impedancemimic-biomechanics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
+          "cap": "ImpedanceMimic uses real-life motion and ground-force recordings to learn joint stiffness and damping for six types of movements. Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Harvard researchers Matthias Jammot and Gizem Özdil built ImpedanceMimic, an AI system that controls simulated human bodies. Most motion-imitation controllers match only positions and orientations; ImpedanceMimic adjusts the desired motion along with joint stiffness and damping, and matches the ground reaction forces recorded while participants moved on force plates."
+        },
+        {
+          "t": "p",
+          "x": "Measuring those forces normally means “you need a lab equipped with expensive force plates.” “Our approach estimates those forces from movement alone.” Across six movements — walking, running, jumping, sidestepping, lunging and standing — it proved more accurate overall at reproducing both motion and ground forces than comparison controllers. Trained on five of the six tasks, it performed the sixth without further training, and it transferred to a simulated Unitree G1 humanoid robot without additional training."
+        },
+        {
+          "t": "p",
+          "x": "The authors see uses in robotic manipulation, estimating forces on athletes from game footage, and remote mobility monitoring for older adults. The paper, posted on arXiv, was accepted to the Sim2Science and Physical World Model workshops at NeurIPS 2026 and won a Best Paper Award at the PhysWorldAI workshop."
+        }
+      ]
+    },
+    "science/boise-tempo-morse-benchmark": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
+          "cap": "A real amateur radio Morse recording at 18 words per minute — raw, filtered and segmented — used to calibrate TEMPO's human-timing parameters. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
+        },
+        {
+          "t": "p",
+          "x": "Boise State University researchers Lucas S. Hindman and Professor Kurtis D. Cantley created TEMPO (Temporal Encoding Morse Protocol for Operators), an open benchmark that tests whether spiking neural networks actually use timing. It is built on Morse code and models the natural timing variability of human operators, a signature that radio operators call a “fist.” Each Morse element becomes a single spike on a dot or dash channel with a 1-millisecond time base, and the team fitted their distributions to measurements from 44 real recordings spanning diverse speeds and keying styles."
+        },
+        {
+          "t": "p",
+          "x": "A proof-of-concept multi-timescale spiking network reached 75.7% accuracy on 26-letter classification, which now stands as an open baseline for future architectures. Randomizing the order of spikes while keeping the spike counts the same dropped accuracy, showing the task requires timing, and a network trained only on clean signals performed well above chance under severe noise. Whether models trained on TEMPO transfer to physical neuromorphic hardware has not yet been tested. The study appears in Neuromorphic Computing and Engineering."
+        }
+      ]
+    },
+    "science/quanta-alquraishi-after-alphafold": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
+          "cap": "Mohammed AlQuraishi was an expert on the protein-folding problem when AI made it obsolete in 2020. Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "For most of his career, Mohammed AlQuraishi was one of the world’s leading experts on the protein-folding problem at Columbia University. DeepMind’s AlphaFold, and then AlphaFold2 with predictions over 90% accurate, left the problem all but solved. In 2026, it was the mathematicians’ turn, as AI companies produced highly publicized proofs of long-standing open problems."
+        },
+        {
+          "t": "p",
+          "x": "His message to mathematicians: “There’s no point fighting it. One has to realize this is the new world.” He expects science to bifurcate: agents building solutions that may or may not be human-interpretable, and models distilling results into “a narrative that a human can understand.”"
+        },
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
+          "cap": "“Everything has accelerated so much,” AlQuraishi said. Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "His lab now aims to simulate an entire metazoan cell. “I thought it would be a 2050 goal. Now I think it’s maybe a 2035 goal.” Biology may take longer “by virtue of the fact that we’re dealing with atoms rather than theorems or symbols. … A mouse takes six months to grow.”"
+        },
+        {
+          "t": "p",
+          "x": "He sees a decoupling of problem-solving from understanding: “The journey was what mattered, and now it’s all about the destination.” Understanding may come as “some sort of digestion by an LLM to create a narrative … And maybe we call that science.”"
+        }
+      ]
+    },
+    "science/chemworld-caco3-ion-pairing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
+          "cap": "© BSIP/Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Model’s predictions of calcium carbonate’s behaviour in water closely matched experimental results."
+        },
+        {
+          "t": "p",
+          "x": "Combining machine learning with quantum chemistry, scientists say they can now more accurately predict how ions interact and form pairs in water. Understanding this is important because ions are essential to processes ranging from the formation of coral reefs to the development of energy storage technologies."
+        }
+      ]
+    },
+    "science/casp17-snu-seok-baek": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2026/12/409188b54adb62dad16c809433288133.jpeg",
+          "cap": "Junsang Park, a researcher in Seoul National University professor Chaok Seok's team, presents at the CASP17 conference in Rome, Italy. Courtesy of Galux"
+        },
+        {
+          "t": "p",
+          "x": "AI drug discovery company Galux said on the 9th that the research teams of Chaok Seok, a professor of chemistry at Seoul National University (and CEO of Galux), and Minkyung Baek, a professor of biological sciences, placed 1st in the 'small-molecule ligand prediction' and 'high-difficulty immune complex prediction' categories, respectively, at CASP17, the international protein structure prediction assessment."
+        },
+        {
+          "t": "p",
+          "x": "CASP is a competition in which teams first predict and submit biomolecular structures not yet determined by experiment, then compete on accuracy as their predictions are compared with actual experimental results. At the CASP17 conference held in Rome, Italy, from the 1st to the 5th, the top-performing teams in each category were announced based on the results of the competition held this summer. From Korea, the two teams and a team from the Korea Institute for Advanced Study were invited to the conference for their top results."
+        },
+        {
+          "t": "p",
+          "x": "Seok's team presented an AI model that predicts how small molecules bind to biomolecules. For each prediction target, it first assessed the reliability of the reference structural information, explored a range of binding positions and orientations, and then refined candidate structures by reflecting the chemical properties of the molecules. As a result, it ranked 1st in the overall rankings, which covered not only the server category, where only automated programs compete, but also the human category, where human judgment is involved."
+        },
+        {
+          "t": "p",
+          "x": "Baek's team's AI model for predicting antibody-antigen complex structures starts by finding which part of an antigen an antibody attaches to. The team used AI agents to gather binding-site clues from papers, patents and experimental data, generated candidates with several structure prediction AIs, and found hints even in low-resolution electron microscopy data, predicting structures that other teams almost never got right."
+        },
+        {
+          "t": "p",
+          "x": "The two results suggest that reviewing AI predictions alongside scientific clues can more accurately identify how small molecules and antibodies bind to their targets. Predicting binding modes in advance helps select drug candidates for experimental validation and reduce trial and error in the early stages of drug development. Galux, which Seok co-founded in 2020, develops AI precision protein design technology and conducts joint research with pharmaceutical companies in Korea and abroad."
+        }
+      ]
     }
   }
 }

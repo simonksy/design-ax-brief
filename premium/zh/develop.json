@@ -833,6 +833,136 @@
           "x": "决策模型已在所有GitHub Copilot套餐中以公开预览形式提供，可用于编程和无界面场景。它们不会出现在交互式模型选择器中。"
         }
       ]
+    },
+    "develop/xcode-273-copilot-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple 今天发布了 Xcode 27.3，带来多项新功能，其中最重要的是内置编码助手开始支持 GitHub Copilot，同时为 AI 编码智能体加入了新能力。"
+        },
+        {
+          "t": "p",
+          "x": "Apple 最初在 Xcode 26 中引入 ChatGPT 集成，随后加入 Anthropic 的 Claude。Xcode 26.3 通过 OpenAI 的 Codex 和 Anthropic 的 Claude Agent 加入了智能体编码，Xcode 27 则加入了 Google Gemini、重新设计的界面、交互式规划和多轮对话。"
+        },
+        {
+          "t": "p",
+          "x": "对于公司已将 GitHub Copilot 定为标准工具的开发者来说，这尤其是个好消息：他们现在可以直接在 Xcode 中使用公司首选的 AI 编码工具。"
+        },
+        {
+          "t": "p",
+          "x": "新技能包括 Touch gestures、Localization、Siri Evaluations 和 Foundation Models（借助 Apple 的 Foundation Models 框架构建 AI-powered 功能，涵盖工具调用、引导式生成、智能体工作流和自定义模型集成）。"
+        },
+        {
+          "t": "p",
+          "x": "编码智能体还获得了可直接处理 String Catalogs 的新工具，用编码智能体翻译项目时消耗的 token 也更少。随着 Apple 转向 Apple Encrypted Archive (.aea) 格式，Xcode 27.3 将是最后一个支持 .xip 格式的版本。"
+        }
+      ]
+    },
+    "develop/vite-cve-agent-backdoor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg"
+        },
+        {
+          "t": "p",
+          "x": "威胁行为者正在利用最近修补的 Vite 漏洞 CVE-2026-140097（CVSS 评分：9.1），投放一种新的植入程序，专门窃取与 Anthropic Claude Code、OpenAI Codex、Google Antigravity 和 Gemini CLI 等 AI 编码工具相关的凭证和令牌。利用该漏洞需要 Vite 开发服务器通过 --host 或 server.host 选项可从网络访问。"
+        },
+        {
+          "t": "p",
+          "x": "据 Lupovis 称，该植入程序在开发者自己的开发服务器内的隐藏路径 /_sw_rpc 上监听，执行攻击者发来的 JavaScript，还会瞄准 .env 文件以及 AWS、Kubernetes、Supabase、Firebase 和 Cloudflare Workers 的配置。"
+        },
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA0jPS_lcC9Vi2I9hxYjaTMeM6Qzm70T0VetwyoK43vORvg5oa0IInGY7AlDbC1eGugGaFfwSOHYgmVEqJkeDaYEXc3N-vQrDK_VCnEbEb_0RP5MV5x-5C9qS4mbNs7MAslgp2EMXEKlShwbQalbypQFaiYGhlZOhNWcL-lz6tpxE0hALM_t2iaeQFEBn/s1700-nu-rw-lo-l85-e365/payload.png"
+        },
+        {
+          "t": "p",
+          "x": "“它在开发服务器内隐藏一个 /_sw_rpc 端点，通过 Docker 套接字提权到 root，植入 SSH 密钥，并拿走受害者自己的私钥，”Lupovis CEO Xavier Bellekens 说，“没有 C2：结果就藏在攻击者自己的请求里传回来。”"
+        },
+        {
+          "t": "p",
+          "x": "Lupovis 发现，2026年12月12日的七个小时内有三个版本的植入程序被使用，由 20 个国家的 39 个网络中的 48 个地址投递。CISA 已将该漏洞列入 KEV 目录；受影响的用户应撤销 AI 工具会话并轮换所有密钥。"
+        }
+      ]
+    },
+    "develop/vercel-agent-flags-cleanup": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vercel Agent 现在可以通过提交拉取请求、从代码中移除标志，来清理已上线的功能标志。"
+        },
+        {
+          "t": "p",
+          "x": "运行 vercel flags stale 可列出过时的标志并附上各自的原因。然后运行 vercel flags cleanup 检查某个标志是否可以移除，加上 --vercel-agent 即可让 Vercel Agent 提交拉取请求，供你审查并合并。"
+        },
+        {
+          "t": "p",
+          "x": "当某个标志在生产环境中连续 3 天只返回单一值后，也可以在控制台的标志页面中发起清理。"
+        },
+        {
+          "t": "img",
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7uJUugCOM3IIbrvj72MXyA%2F98e191a48ee9b53c0c92dc4531bdb67d%2Fflag-cleanup-light-01-sanitized.png&w=1920&q=95",
+          "cap": "控制台会显示启动 Vercel Agent 之前标志需要通过的各项检查。"
+        },
+        {
+          "t": "p",
+          "x": "Vercel Agent 从不合并拉取请求、不部署，也不会在 Vercel 中更改标志。无法安全移除某个标志时，它会说明原因。"
+        },
+        {
+          "t": "p",
+          "x": "Flags Cleanup Automation 在 Pro 和 Enterprise 计划中处于公测阶段，需要已连接的 GitHub 仓库和 Vercel Agent。清理运行按标准费率计入 Vercel Agent 用量，不提供免费额度。"
+        }
+      ]
+    },
+    "develop/gzdoom-archived-ai-split": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GZDoom 作者 Christoph \"Graf Zahl\" Oelckers 已将该项目的 GitHub 仓库归档，这个最受欢迎的 Doom 原始源代码移植项目之一就此落幕。归档后的代码为只读状态，所有者可以撤销归档。"
+        },
+        {
+          "t": "p",
+          "x": "最后的冲突始于一年前，当时 Oelckers 带着新的 vibe-coded 贡献回到项目。相当一部分社区成员不喜欢这些 AI-generated 提交，他则告诉不满的程序员，他们可以选择另建一个分支。"
+        },
+        {
+          "t": "p",
+          "x": "许多贡献者创建了 UZDoom，于2025年11月28日完成分叉。其开发者表示，这场“分裂”酝酿已久，vibe-coded 提交只是最后一根稻草。他主导项目期间还因 AI-generated 代码法律地位存疑而受到批评。"
+        },
+        {
+          "t": "p",
+          "x": "UZDoom 如今已是自然的继任者；其最近发布的 5.0 版本修复了多个严重安全漏洞，改进了手柄支持，并重写了多人联机代码。"
+        }
+      ]
+    },
+    "develop/nvidia-nanolize-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "cap": "Nano Banana Pro prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia希望让编码智能体从头重写臃肿的软件，将代码量平均削减45%至59%。为此，它将编写代码的智能体与设计测试的智能体严格分开。"
+        },
+        {
+          "t": "p",
+          "x": "许多软件项目多年来不断膨胀，积累了可选功能、兼容层以及散落在代码库各处的辅助函数。Nvidia Research的一个团队写道，AI-generated 代码正在加速这种膨胀。"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia Research的方法Nanolize利用AI智能体重建开源项目，在保留全部功能的同时，代码量平均减少45%至59%。一道防火墙将编写代码的智能体与设计测试的智能体隔开，使AI无法钻测试的空子。代码已在GitHub上公开。"
+        }
+      ]
     }
   }
 }

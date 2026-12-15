@@ -833,6 +833,136 @@
           "x": "Decision models are available in public preview across all GitHub Copilot plans for programmatic and headless use. They do not appear in interactive model pickers."
         }
       ]
+    },
+    "develop/xcode-273-copilot-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple today released Xcode 27.3 with multiple new features, chief among them an expansion of its built-in coding assistant to support GitHub Copilot, alongside new capabilities for AI coding agents."
+        },
+        {
+          "t": "p",
+          "x": "Apple initially introduced ChatGPT integration in Xcode 26, followed by Anthropic's Claude. In Xcode 26.3 it added agentic coding through OpenAI's Codex and Anthropic's Claude Agent, and Xcode 27 added Google Gemini, a redesigned interface, interactive planning and multi-turn conversations."
+        },
+        {
+          "t": "p",
+          "x": "Copilot support is particularly good news for developers whose companies have standardized on GitHub Copilot, as they can now use their company's preferred AI coding tool directly within Xcode."
+        },
+        {
+          "t": "p",
+          "x": "New skills include Touch gestures, Localization, Siri Evaluations and Foundation Models (building AI-powered features with Apple's Foundation Models framework, including tool calling, guided generation, agentic workflows and custom model integration)."
+        },
+        {
+          "t": "p",
+          "x": "Coding agents also get new tools to work directly with String Catalogs, and translating projects with coding agents now uses fewer tokens. Xcode 27.3 will be the last version to support the .xip format, as Apple transitions to the Apple Encrypted Archive (.aea) format."
+        }
+      ]
+    },
+    "develop/vite-cve-agent-backdoor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Threat actors are exploiting a recently patched Vite flaw, CVE-2026-140097 (CVSS score: 9.1), to deliver a new implant designed to steal credentials and tokens associated with AI coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. Exploitation requires Vite dev servers reachable from the network using the --host or server.host option."
+        },
+        {
+          "t": "p",
+          "x": "According to Lupovis, the implant listens on a hidden path, /_sw_rpc, inside the developer's own dev server, runs attacker JavaScript sent to it, and also targets .env files, AWS, Kubernetes, Supabase, Firebase and Cloudflare Workers configurations."
+        },
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA0jPS_lcC9Vi2I9hxYjaTMeM6Qzm70T0VetwyoK43vORvg5oa0IInGY7AlDbC1eGugGaFfwSOHYgmVEqJkeDaYEXc3N-vQrDK_VCnEbEb_0RP5MV5x-5C9qS4mbNs7MAslgp2EMXEKlShwbQalbypQFaiYGhlZOhNWcL-lz6tpxE0hALM_t2iaeQFEBn/s1700-nu-rw-lo-l85-e365/payload.png"
+        },
+        {
+          "t": "p",
+          "x": "\"It hides a /_sw_rpc endpoint inside the dev server, escalates to root through the Docker socket, plants an SSH key and takes the victim's own private key,\" said Lupovis CEO Xavier Bellekens. \"There is no C2: results come back inside the attacker's own requests.\""
+        },
+        {
+          "t": "p",
+          "x": "Lupovis found three versions of the implant used within seven hours on December 12, 2026, carried by 48 addresses across 39 networks in 20 countries. CISA added the flaw to its KEV catalog; exposed users should revoke AI tool sessions and rotate every secret."
+        }
+      ]
+    },
+    "develop/vercel-agent-flags-cleanup": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code."
+        },
+        {
+          "t": "p",
+          "x": "Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge."
+        },
+        {
+          "t": "p",
+          "x": "You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days."
+        },
+        {
+          "t": "img",
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7uJUugCOM3IIbrvj72MXyA%2F98e191a48ee9b53c0c92dc4531bdb67d%2Fflag-cleanup-light-01-sanitized.png&w=1920&q=95",
+          "cap": "The dashboard shows the checks a flag has to pass before you start Vercel Agent."
+        },
+        {
+          "t": "p",
+          "x": "Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why."
+        },
+        {
+          "t": "p",
+          "x": "Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as Vercel Agent usage at standard rates, with no free allowance."
+        }
+      ]
+    },
+    "develop/gzdoom-archived-ai-split": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GZDoom creator Christoph \"Graf Zahl\" Oelckers has archived the project's GitHub repository, putting an end to one of the most popular porting projects of Doom's original source code. Archived code is read-only, and the owner can reverse it."
+        },
+        {
+          "t": "p",
+          "x": "The final clash started a year ago, when Oelckers came back to the project with new vibe-coded contributions. A significant portion of the community did not like the AI-generated commits, and he told disgruntled programmers they had the option of creating a new fork."
+        },
+        {
+          "t": "p",
+          "x": "Many contributors created UZDoom, forked on November 28, 2025. Its developers said the \"schism\" had been a long time coming; the vibe-coded commits were the last straw. His tenure was also criticized for the troublesome legal status of AI-generated code."
+        },
+        {
+          "t": "p",
+          "x": "UZDoom is now the natural successor; its recent 5.0 release brings fixes for several critical security bugs, improved controller support and overhauled multiplayer code."
+        }
+      ]
+    },
+    "develop/nvidia-nanolize-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "cap": "Nano Banana Pro prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia wants coding agents to rewrite bloated software from scratch and cut the amount of code by an average of 45 to 59 percent. To do that, it keeps the agent that writes the code strictly separate from the one that designs the tests."
+        },
+        {
+          "t": "p",
+          "x": "Many software projects have grown over the years, accumulating optional features, compatibility layers, and helper functions scattered across the codebase. AI-generated code is speeding up that growth, a team at Nvidia Research writes."
+        },
+        {
+          "t": "p",
+          "x": "Nvidia Research's method, Nanolize, uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub."
+        }
+      ]
     }
   }
 }

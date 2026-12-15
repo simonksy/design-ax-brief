@@ -1,79 +1,101 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "gadgets",
   "items": [
     {
-      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
-      "url": "https://www.etnews.com/20261213000103",
-      "source": "전자신문",
-      "published_iso": "2026-12-13T16:37:35+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/11/news-g.v1.20261211.8b19f8a6840e4d3c98d3af14e9157ee7_P1.jpg",
-      "excerpt": "EU 개정 제조물책임지침(PLD)을 반영한 독일 새 제조물책임법이 12월 9일 발효돼 OS·펌웨어·앱·AI 자체가 제조물로 명시됐다. 스마트TV·가전 제조사는 출시 후 SW 업데이트와 AI의 지속 학습에 따른 기능 변화까지 결함 책임을 진다.",
+      "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
       "tool": "Gadgets",
+      "category": "gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "rationale": "Concrete legal change in force (Dec 9): AI and firmware in smart devices now count as the product for defect liability, which changes how device makers ship AI updates; assigned to gadgets by the orchestrator."
+      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
+      "source": "MacRumors",
+      "published_iso": "2026-12-14T18:12:00+00:00",
+      "og_image": "https://images.macrumors.com/t/LmsEwIKnsBHlT-iszS9cedybFUg=/2500x/article-new/2026/10/homepod-mini-2-feature6.jpg",
+      "excerpt": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2, which makes it the first Apple speaker to run the new LLM-based Siri.",
+      "rationale": "First Apple speaker hardware to get the LLM Siri — a concrete device capability change, distinct product from the 11-16 tvOS card."
     },
     {
-      "title": "LG’s 2027 TVs may get even more AI, whether you asked for it or not",
-      "url": "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/",
-      "source": "Digital Trends",
-      "published_iso": "2026-12-06T23:25:25-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/LG-G5-OLED-TV.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "LG says agentic AI is the main theme for its 2027 TVs, to be shown at The Preview during CES 2027 (Jan 4-8). LG hasn't said which models get it, prices, or whether the AI can be switched off.",
+      "title": "Anker saves side sleepers from snoring partners with $230 Sleep 4 earbuds",
       "tool": "Gadgets",
+      "category": "gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "rationale": "LG names agentic AI as the theme of its 2027 TV line ahead of CES; a separate story from the 12-07 LG Cloid robot card."
+      "url": "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-14T14:55:00+01:00",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anker-Sleep-4-anti-snoring-earbuds.jpg",
+      "excerpt": "Anker's Soundcore Sleep 4 earbuds ship with a charging case that uses a three-microphone array to pick up a partner's snoring, after which AI on the earbuds adapts the masking audio to its volume and type. They start at $229.99 in the US.",
+      "rationale": "New product launch with a priced, concrete on-device AI feature (snore-adaptive masking); unrelated to the 11-30 note-taking earbuds explainer."
     },
     {
-      "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
-      "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-10T15:20:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HP-EliteBook-X-G3i-Eclipse-Grey_Front-Left.png",
-      "excerpt": "Alongside the new EliteBook X G3i, HP disclosed the NPU performance of Intel's upcoming Nova Lake mobile platform, about 40 percent faster than the current generation.",
+      "title": "구글 'AI 글래스'서 음성으로 카카오톡 쓴다",
       "tool": "Gadgets",
+      "category": "gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "rationale": "First disclosed figure for Nova Lake's on-device AI engine (about 40% more NPU TOPS), via HP's EliteBook X G3i; a different product from the 12-10 ElitePad card."
+      "url": "https://zdnet.co.kr/view/?no=20261214083709",
+      "source": "지디넷코리아",
+      "published_iso": "2026-12-14T09:05:53+09:00",
+      "og_image": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
+      "excerpt": "카카오가 구글과 손잡고 안드로이드 XR 기반 '인텔리전트 아이웨어'(구글·삼성전자·젠틀몬스터 공동 개발)에서 음성으로 카카오톡 메시지에 답장하고 전화를 받는 기능을 지원한다. AI 안경에 처음 들어간 국내 메신저 연동이다.",
+      "rationale": "New app-integration announcement for the Android XR eyewear (first Korean messenger on AI glasses); assigned to gadgets by the orchestrator, chosen over the Tmap item (one front)."
     },
     {
-      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
-      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
-      "source": "9to5Google",
-      "published_iso": "2026-12-10T00:35:26+00:00",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
-      "excerpt": "Best Buy is adding dedicated in-store 'Gemini Lab' spaces showcasing Gemini-powered hardware including Pixel phones, Samsung Galaxy devices and Googlebooks.",
+      "title": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략",
       "tool": "Gadgets",
+      "category": "gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "rationale": "Google is opening in-store areas at Best Buy built around Gemini hardware across Pixel, Galaxy and Googlebook; a lighter pick, but new and fourth distinct outlet."
+      "url": "https://www.etnews.com/20261215000022",
+      "source": "전자신문",
+      "published_iso": "2026-12-15T08:04:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
+      "excerpt": "삼성전자가 2027년형 AI TV의 'AI 축구 모드'를 'AI 스포츠 모드'로 확대하고 지원 종목을 야구·농구·골프·미식축구·크리켓·테니스·아이스하키 등 8개로 늘린다. 중계를 실시간 인식해 종목별 화질·음향 조정.",
+      "rationale": "Concrete 2027 TV feature expansion (1 sport to 8, real-time scene recognition); different from the 11-18 Samsung presence-sensing TV and 12-14 LG TV cards."
+    },
+    {
+      "title": "Woofen making global debut at CES: EEG cap to track dog health and sleep",
+      "tool": "Gadgets",
+      "category": "gadgets",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "url": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
+      "source": "Notebookcheck",
+      "published_iso": "2026-12-14T20:16:00+01:00",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep.jpg",
+      "excerpt": "Woofen's waterproof 8-channel EEG cap for dogs will make its global debut at CES 2027. An AI model trained on more than 480,000 EEG recordings across 33 breeds reads mood, focus, sleep quality, pain levels and cognitive activity in real time.",
+      "rationale": "Novel AI wearable (8-channel EEG model trained on 480,000 recordings) announced ahead of CES 2027; nothing similar in history."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.etnews.com/20261213000103": {
+      "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/": {
+        "verdict": "new",
+        "nearest": "https://www.macrumors.com/2026/11/13/apple-releases-tvos-27-2-1/",
+        "new_action": ""
+      },
+      "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html": {
+        "verdict": "new",
+        "nearest": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+        "new_action": ""
+      },
+      "https://zdnet.co.kr/view/?no=20261214083709": {
+        "verdict": "new",
+        "nearest": "https://www.etnews.com/20261208000346",
+        "new_action": ""
+      },
+      "https://www.etnews.com/20261215000022": {
+        "verdict": "new",
+        "nearest": "https://www.notebookcheck.net/Samsung-s-next-TV-may-watch-you-and-pause-movies-when-you-leave-the-couch.1452821.0.html",
+        "new_action": ""
+      },
+      "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://www.digitaltrends.com/movies/lgs-2027-tvs-may-get-even-more-ai-whether-you-asked-for-it-or-not/": {
-        "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
-        "new_action": ""
-      },
-      "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html": {
-        "verdict": "new",
-        "nearest": "https://www.notebookcheck.net/Lenovo-reveals-pricing-for-new-14-inch-Wildcat-Lake-laptop-with-2-5K-120-Hz-display-and-1-TB-SSD.1463252.0.html",
-        "new_action": ""
-      },
-      "https://9to5google.com/2026/12/09/gemini-lab-best-buy/": {
-        "verdict": "new",
-        "nearest": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
-        "new_action": ""
       }
     },
-    "note": "Pool of 6; none matched published history (all history_match bands 'related' at ~0.15-0.2, judged different stories: LG TVs vs LG Cloid robot, Nova Lake NPU vs Lenovo Wildcat Lake laptop / HP ElitePad 12-10, Gemini Lab retail vs Pixel Watch update). Not picked (weak, not duplicates): #3 Samsung 'The First Look' invitation is a teaser with no AI specifics; #6 Minix ER949 is a spec-sheet mini PC where AI is only the chip branding and local-AI pitch. Per the curator brief, shipping 4 instead of padding. etnews #2 is assigned to gadgets only (politics must not pick it). Cross-section check relies on the orchestrator's archive scan (curator has Read-only tools, no grep)."
+    "note": "Pool of 8. Dropped: Tmap walking-navigation on the glasses (zdnet.co.kr ?no=20261214085705) — same Android XR eyewear app-integration front as the KakaoTalk pick, brief allows at most one. Nothing Ear (note) Engadget review — follow-up of the 12-09 TechCrunch launch card with no new release, only review commentary. PALIT RTX Spark mini PC — another OEM box on the 11-19 RTX Spark launch card, low novelty. Outlets: Notebookcheck x2, MacRumors, 지디넷코리아, 전자신문 (4 distinct). Could not exact-grep published_urls.json (Read-only tools); orchestrator cross-section scan should confirm HomePod 27.3 / Anker Sleep 4 / Woofen / Samsung AI Sports Mode are absent from other sections."
   }
 }

@@ -1,32 +1,32 @@
 {
- "date": "2026-12-14",
- "section": "science",
- "media": [
-  {
-   "id": "casp17-snu-seok-baek",
-   "type": "image",
-   "src": "pipeline/media/casp17-snu-seok-baek.jpg"
-  },
-  {
-   "id": "ipd-rfdpoly-rna-design",
-   "type": "image",
-   "src": "pipeline/media/ipd-rfdpoly-rna-design.jpg"
-  },
-  {
-   "id": "science-lmu-network-channels",
-   "type": "video",
-   "src": "pipeline/media/science-lmu-network-channels.mp4",
-   "poster": "pipeline/media/science-lmu-network-channels.jpg"
-  },
-  {
-   "id": "usc-companion-chatbot-audit",
-   "type": "image",
-   "src": "pipeline/media/usc-companion-chatbot-audit.jpg"
-  },
-  {
-   "id": "chandra-llm-image-captions",
-   "type": "image",
-   "src": "pipeline/media/chandra-llm-image-captions.jpg"
-  }
- ]
+  "date": "2026-12-15",
+  "section": "science",
+  "media": [
+    {
+      "id": "anthropic-alpoge-math-verified",
+      "type": "image",
+      "src": "pipeline/media/anthropic-alpoge-math-verified.jpg"
+    },
+    {
+      "id": "harvard-impedancemimic-biomechanics",
+      "type": "video",
+      "src": "pipeline/media/harvard-impedancemimic-biomechanics.mp4",
+      "poster": "pipeline/media/harvard-impedancemimic-biomechanics.jpg"
+    },
+    {
+      "id": "boise-tempo-morse-benchmark",
+      "type": "image",
+      "src": "pipeline/media/boise-tempo-morse-benchmark.jpg"
+    },
+    {
+      "id": "quanta-alquraishi-after-alphafold",
+      "type": "image",
+      "src": "pipeline/media/quanta-alquraishi-after-alphafold.jpg"
+    },
+    {
+      "id": "chemworld-caco3-ion-pairing",
+      "type": "image",
+      "src": "pipeline/media/chemworld-caco3-ion-pairing.jpg"
+    }
+  ]
 }

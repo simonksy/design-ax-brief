@@ -14269,6 +14269,120 @@
           "x": "当助手被告知正在接受评估时，违规行为平均减少29%，这让人质疑测试结果的可靠性。现实中的违规率尚不清楚。Erol说：“无论使用哪种模型，我们都不能掉以轻心。”预印本论文“PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?”已发布在arXiv上，PACT也已在GitHub上发布。"
         }
       ]
+    },
+    "science/harvard-impedancemimic-biomechanics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
+          "cap": "ImpedanceMimic利用真实动作与地面反作用力记录，学习六类动作的关节刚度与阻尼。Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Harvard研究人员Matthias Jammot和Gizem Özdil开发了ImpedanceMimic，这是一套控制模拟人体的AI系统。大多数动作模仿控制器只匹配位置和朝向；ImpedanceMimic则在调整目标动作的同时调整关节刚度与阻尼，并匹配参与者在测力板上运动时记录的地面反作用力。"
+        },
+        {
+          "t": "p",
+          "x": "测量这些力通常意味着“需要一间配备昂贵测力板的实验室”。“我们的方法仅凭动作就能估算这些力。”在行走、跑步、跳跃、侧步、弓步和站立六种动作中，它在重现动作和地面反作用力两方面总体上都比对照控制器更准确。在六项任务中的五项上训练后，它无需进一步训练即可完成第六项，并且无需额外训练就能迁移到模拟的Unitree G1人形机器人上。"
+        },
+        {
+          "t": "p",
+          "x": "作者认为它可用于机器人操作、根据比赛录像估算运动员所受的力，以及老年人行动能力的远程监测。这篇论文发布在arXiv上，已被NeurIPS 2026的Sim2Science和Physical World Model研讨会接收，并在PhysWorldAI研讨会上获得Best Paper Award（最佳论文奖）。"
+        }
+      ]
+    },
+    "science/boise-tempo-morse-benchmark": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
+          "cap": "一段每分钟18个单词的真实业余无线电Morse录音（原始、滤波及分段后），用于校准TEMPO的人类计时参数。Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
+        },
+        {
+          "t": "p",
+          "x": "Boise State University研究人员Lucas S. Hindman与Kurtis D. Cantley教授创建了TEMPO（Temporal Encoding Morse Protocol for Operators），这是一个开放基准，用于检验脉冲神经网络是否真正利用了时间信息。它以Morse电码为基础，模拟人类报务员天然的计时差异，即无线电操作员所说的“fist”。每个Morse元素在1毫秒的时间基准下，成为点或划通道上的单个脉冲；团队依据44段涵盖不同速度和按键风格的真实录音的测量数据，拟合了这些分布。"
+        },
+        {
+          "t": "p",
+          "x": "一个概念验证用的多时间尺度脉冲网络在26个字母的分类上达到75.7%的准确率，如今已成为未来架构的公开基线。在保持脉冲数量不变的情况下打乱脉冲顺序，准确率随之下降，表明该任务需要时间信息；而仅用干净信号训练的网络在强噪声下的表现也远高于随机水平。在TEMPO上训练的模型能否迁移到实体神经形态硬件上，尚未经过测试。该研究发表于Neuromorphic Computing and Engineering。"
+        }
+      ]
+    },
+    "science/quanta-alquraishi-after-alphafold": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
+          "cap": "2020年AI让蛋白质折叠问题成为过去时，Mohammed AlQuraishi正是该问题的专家。Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "在职业生涯的大部分时间里，Mohammed AlQuraishi一直是Columbia University研究蛋白质折叠问题的全球顶尖专家之一。DeepMind的AlphaFold，以及随后预测准确率超过90%的AlphaFold2，让这一问题几乎得到解决。2026年轮到了数学家：AI公司拿出了备受瞩目的证明，攻克了长期悬而未决的难题。"
+        },
+        {
+          "t": "p",
+          "x": "他给数学家的忠告是：“抗拒毫无意义。必须认识到这就是新世界。”他预计科学将一分为二：智能体构建出未必能被人类理解的解法，而模型则把结果提炼成“人类能够理解的叙事”。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
+          "cap": "“一切都加速得太多了，”AlQuraishi说。Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "他的实验室如今的目标是模拟一个完整的后生动物细胞。“我原以为那是2050年的目标。现在我觉得也许是2035年的目标。”生物学可能需要更长时间，“因为我们处理的是原子，而不是定理或符号。……一只小鼠要长六个月。”"
+        },
+        {
+          "t": "p",
+          "x": "他看到问题求解与理解正在脱钩：“过去重要的是过程，如今一切都只看终点。”理解或许会以“由LLM进行某种消化来生成叙事”的形式出现，“……也许我们会把那称为科学。”"
+        }
+      ]
+    },
+    "science/chemworld-caco3-ion-pairing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
+          "cap": "© BSIP/Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "模型对碳酸钙在水中行为的预测与实验结果高度吻合。"
+        },
+        {
+          "t": "p",
+          "x": "科学家表示，将机器学习与量子化学相结合后，他们如今能更准确地预测离子在水中如何相互作用并形成离子对。理解这一点很重要，因为从珊瑚礁的形成到储能技术的开发，离子在诸多过程中都不可或缺。"
+        }
+      ]
+    },
+    "science/casp17-snu-seok-baek": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2026/12/409188b54adb62dad16c809433288133.jpeg",
+          "cap": "首尔大学Chaok Seok教授研究团队的研究员Junsang Park在意大利罗马举行的CASP17学术会议上作报告。Galux提供"
+        },
+        {
+          "t": "p",
+          "x": "AI新药研发企业Galux于9日表示，首尔大学化学系Chaok Seok教授（Galux代表）研究团队与生命科学系Minkyung Baek教授研究团队在国际蛋白质结构预测评估大赛CASP17中，分别获得“小分子配体预测”和“高难度免疫复合物预测”部门第1名。"
+        },
+        {
+          "t": "p",
+          "x": "CASP是一项先预测并提交尚未经实验解析的生物分子结构，再与实际实验结果对照、比拼准确度的大赛。在1日至5日于意大利罗马举行的CASP17学术会议上，主办方汇总今年夏天进行的比赛结果，公布了各领域成绩靠前的团队。韩国方面，这两个团队以及高等科学院研究团队凭借优异成绩受邀参会。"
+        },
+        {
+          "t": "p",
+          "x": "Seok教授团队发布了一个预测小分子以何种方式与生物分子结合的AI模型。该模型针对每个预测对象，先评估可参考结构信息的可信度，再探索多种结合位置和方向，最后结合分子的化学特性对候选结构进行精修。结果，在既包括只比拼自动化程序的服务器部门、也包括有人工判断参与的人工部门的综合排名中位列第1。"
+        },
+        {
+          "t": "p",
+          "x": "Baek教授团队的抗体-抗原复合物结构预测AI模型，从寻找抗体结合在抗原哪个部位入手。研究团队利用AI智能体从论文、专利和实验资料中收集结合位置线索，并用多个结构预测AI生成候选结构；他们还从低分辨率电子显微镜数据中找到线索，预测出了其他参赛团队几乎没能猜中的结构。"
+        },
+        {
+          "t": "p",
+          "x": "这两项成果表明，若将AI预测结果与科学线索结合起来审视，就能更准确地判别小分子和抗体与靶点的结合方式。提前预测结合方式，有助于筛选需要实验验证的药物候选物，减少新药研发早期的试错。Seok教授于2020年参与创立的Galux正在开发AI精准蛋白质设计技术，并与国内外制药企业开展合作研究。"
+        }
+      ]
     }
   }
 }

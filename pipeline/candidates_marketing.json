@@ -1,106 +1,169 @@
 {
-  "section": "marketing",
-  "now_iso": "2026-12-13T22:00:38Z",
-  "window_hours": 72,
-  "items": [
-    {
-      "title": "Amazon lets AI agents create and delete advertising audiences",
-      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-13T19:16:12Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-      "excerpt": "On Dec 10 Amazon opened six Audiences operations in Amazon Ads API v1 to all developers and added create/update/delete audience tools to its Amazon Ads MCP server, so AI agents can build and remove targeting audiences. Query and lookalike audiences work across sponsored ads and Amazon DSP; dataset, behavioral and event-based audiences are DSP-only; beta, deletions permanent.",
-      "category": "marketing"
-    },
-    {
-      "title": "Amazon's AI makes more ad decisions. Its change log can't say who made them",
-      "url": "https://ppc.land/amazons-ai-makes-more-ad-decisions-its-change-log-cant-say-who-made-them/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-13T21:01:30Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-agent-change-history-no-audit-trail-white-glove-hand.gif",
-      "excerpt": "Amazon's ads agent and automated systems now pick audiences, formats, bids and deals in simplified campaign types, but Amazon's change history covers only Sponsored Products and Sponsored Brands for 90 days and does not record whether a human or the AI made each change; public docs describe no log of agent actions.",
-      "category": "marketing"
-    },
-    {
-      "title": "IAB Tech Lab proposes 47 new labels for the content ads run beside",
-      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-13T20:28:29Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-      "excerpt": "IAB Tech Lab's draft Content Taxonomy 3.2 adds 47 categories (Crime, Disasters, Law) plus GumGum-written inclusion/exclusion rules designed as prompt context and fine-tuning material so LLMs classify pages consistently for brand-suitability ad placement; comments open until Jan 8, 2027.",
-      "category": "marketing"
-    },
-    {
-      "title": "'The stuff works': WPP's CTO says agentic buying is now a commercial problem, not a tech one",
-      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
-      "source": "Digiday",
-      "published_iso": "2026-12-11T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
-      "excerpt": "WPP's buying agent is ready to start trading, its CTO says, but the market of seller agents it is meant to trade with still needs developing - the bottleneck for agentic media buying is now commercial terms, not technology.",
-      "category": "marketing"
-    },
-    {
-      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
-      "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
-      "source": "Digiday",
-      "published_iso": "2026-12-11T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg",
-      "excerpt": "Brands and agencies are working to retake the reins of programmatic from ad tech intermediaries - and in the same move are handing the buying work over to AI agents.",
-      "category": "marketing"
-    },
-    {
-      "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
-      "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
-      "source": "Adweek",
-      "published_iso": "2026-12-11T16:31:03-05:00",
-      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/muse-download-image.png?w=600&h=315&crop=1",
-      "excerpt": "Meta has dedicated nearly half of its Q4 advertising budget so far to promoting its Muse personal AI agent as it tries to maintain early momentum, yet download growth has stalled.",
-      "category": "marketing"
-    },
-    {
-      "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
-      "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
-      "source": "Adweek",
-      "published_iso": "2026-12-11T12:30:38-05:00",
-      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-ulta-beauty-kelly-mahoney.png?w=600&h=315&crop=1",
-      "excerpt": "Ulta Beauty's CMO Kelly Mahoney on leading marketing with a 'human AI' strategy, and why TikTok Shop made more sense once Ulta stopped treating it as a distribution channel. (Interview; lower priority.)",
-      "category": "marketing"
-    },
-    {
-      "title": "Google Ads Smart Bidding Continuously Learns In The Background",
-      "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html",
-      "source": "Search Engine Roundtable",
-      "published_iso": "2026-12-11T07:11:00-05:00",
-      "og_image": "https://images.seroundtable.com/google-ads-pmax-smart-bidding-cont-learning-43mMsMdt.png",
-      "excerpt": "Google updated its Performance Max help doc with a new statement that 'Smart Bidding continuously learns in the background,' and revised the learning-period, performance-evaluation, budget-change and bidding/targeting-change guidance.",
-      "category": "marketing"
-    },
-    {
-      "title": "AI 쓸수록 마일리지 쌓여 쇼핑몰 등서 활용할수도",
-      "url": "https://www.mk.co.kr/news/it/12233047",
-      "source": "매일경제",
-      "published_iso": "2026-12-13T17:30:05+09:00",
-      "og_image": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "excerpt": "정부가 15일 정식 출시하는 무료 국민 AI 서비스 '모두의 AI'에 사용량·데이터 제공에 따라 쇼핑몰 등에서 쓰는 마일리지 보상을 검토 중이다. 광고와 고도화 기능 유료화는 허용했지만 광고를 어디에 얼마나 붙일지, 이용자 데이터를 광고에 쓸 수 있는지 기준은 아직 공개되지 않았다.",
-      "category": "marketing"
-    },
-    {
-      "title": "“자사몰 데이터로 광고 만들고 바로 집행” 아임웹, AI 마케팅 지원 확대…브랜드 광고 운영 부담 낮춘다",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30034",
-      "source": "매드타임스(MADTimes)",
-      "published_iso": "2026-12-11T08:04:36+09:00",
-      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/30034_74056_330_v150.jpg",
-      "excerpt": "아임웹이 자사몰의 상품 정보·판매 추이·상세페이지 데이터를 바탕으로 광고할 상품 추천, 소구점 제안, 소재 제작, 광고 집행과 성과 분석까지 한 화면에서 처리하는 AI 광고 관리 기능을 공개했다.",
-      "category": "marketing"
-    },
-    {
-      "title": "\"뉴턴도 쇼핑에 빠뜨렸다\"…이커머스 광고판 흔드는 AI",
-      "url": "https://www.inews24.com/view/2036600",
-      "source": "아이뉴스24",
-      "published_iso": "2026-12-14T06:00:00+09:00",
-      "og_image": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-      "excerpt": "11번가는 생성형 AI로 만든 그랜드십일절 광고로 집행 예산을 전년 대비 32% 줄이고도 조회수 1900만회(+111%), VTR 2배, SNS CTR 3배를 기록했다. G마켓은 AI가 노출·입찰가를 자동 조정하는 'AI Product Ads'를, 카페24는 자사몰 관리자에서 챗GPT 광고 운영을 붙였다. (Off-list outlet: on-list Korean feeds had no comparable fresh AI-ad item.)",
-      "category": "marketing"
-    }
-  ]
+ "section": "marketing",
+ "now_iso": "2026-12-14T22:54:53Z",
+ "window_hours": 72,
+ "items": [
+  {
+   "title": "Meta's Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
+   "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+   "source": "ADWEEK",
+   "category": "marketing",
+   "published_iso": "2026-12-14T05:00:28-05:00",
+   "excerpt": "In November, Art of Tea logged nearly 2,500 organic conversions from Meta's Muse agent, about 1,000 more from paid ads and its first 15 purchases inside the agent; ChatGPT drove 267. Brand-level conversion data comparing assistants as sales/ad surfaces.",
+   "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=600&h=315&crop=1"
+  },
+  {
+   "title": "AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta's Message-Based Marketing Dreams Reality?",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-14122026/",
+   "source": "AdExchanger",
+   "category": "marketing",
+   "published_iso": "2026-12-14T05:03:45+00:00",
+   "excerpt": "Instinct expects a 20-30% fee on agent-booked transactions while Meta removes rival assistants from WhatsApp and pushes Muse; Meta's Nicola Mendelsohn says CMOs lean heavily into messaging-app marketing. Also notes a PMax update. (Daily roundup format.)",
+   "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/01/agentic-programmatic-comic-featured-1.jpeg"
+  },
+  {
+   "title": "Search shrinkflation is setting in, and Google is still the one cashing in",
+   "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
+   "source": "Digiday",
+   "category": "marketing",
+   "published_iso": "2026-12-14T05:01:00+00:00",
+   "excerpt": "Google paid-click growth slowed to 8% in Q3 while CPCs keep rising; agencies say AI answers and limited ad space in AI Overviews squeeze advertisers, with PMax absorbing more spend.",
+   "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg"
+  },
+  {
+   "title": "AI is giving in-house marketing teams a bigger role – and agency fees are paying the price",
+   "url": "https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/",
+   "source": "Digiday",
+   "category": "marketing",
+   "published_iso": "2026-12-14T05:01:00+00:00",
+   "excerpt": "Lower AI costs let CMOs unwind agency retainers and redirect budgets to media buys and specialized in-house hires. (Borderline: agency-economics trend.)",
+   "og_image": "https://digiday.com/wp-content/uploads/sites/3/2024/12/inhousing-digiday.jpg"
+  },
+  {
+   "title": "Agencies race to stay ahead of demand for AI visibility creator marketing fixes",
+   "url": "https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/",
+   "source": "Digiday",
+   "category": "marketing",
+   "published_iso": "2026-12-14T05:01:00+00:00",
+   "excerpt": "Agencies like Publicis build departments to influence AI agents via paid influencer/creator marketing. (Same event as Marketing Dive Le CLIC item; GEO-adjacent.)",
+   "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/zero-click-digiday.jpg"
+  },
+  {
+   "title": "Publicis' new practice takes on fusion of earned influence, AI search",
+   "url": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "published_iso": "2026-12-14T16:10:00Z",
+   "excerpt": "Publicis launches Le CLIC, an extension of Le Truc drawing on Epsilon and Influential, to combine creator/earned influence with AI-search visibility. (Agency practice launch; GEO-adjacent.)",
+   "og_image": null
+  },
+  {
+   "title": "Google AI Mode Got 2027 Ad Forecasts Mostly Right – The Misses Matter For PPC Budgets",
+   "url": "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "published_iso": "2026-12-14T20:00:37+00:00",
+   "excerpt": "Traces 2026/27 forecasts: IAB nudged paid search down to 8.1% while ads inside AI-generated answers are expected to more than double in 2027 (WPP Media); Google's AI answers earn less per query than classic SERPs. Contributor analysis.",
+   "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ppc-ad-budget.webp"
+  },
+  {
+   "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
+   "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "published_iso": "2026-12-14T13:00:14+00:00",
+   "excerpt": "In a controlled test GA4 counted only 6 of 24 AI-assistant clicks as AI traffic and filed 18 as direct/other - an attribution gap for AI-referred commerce. (Measurement, no paid placement; may fail marketing note.)",
+   "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/tracking-gaps.webp"
+  },
+  {
+   "title": "AI Shopping Hosts Are Coming for the Influencer Economy",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
+   "source": "PYMNTS",
+   "category": "marketing",
+   "published_iso": "2026-12-14T20:46:18+00:00",
+   "excerpt": "Perfect raised $70M for AI-generated personalized shopping videos; 70,000+ JD.com merchants use AI shopping hosts at one-tenth the cost of human presenters; Baidu cut digital-human costs ~80%.",
+   "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-influencers-China-1.jpeg"
+  },
+  {
+   "title": "New York City Bans Surveillance Pricing With $1,000 Fine Per Violation",
+   "url": "https://www.pymnts.com/legal/2026/new-york-city-bans-surveillance-pricing-with-1000-fine-per-violation/",
+   "source": "PYMNTS",
+   "category": "marketing",
+   "published_iso": "2026-12-14T20:34:05+00:00",
+   "excerpt": "NYC law (effective Dec 12) bars companies from using personal data and algorithms to set individualized prices; DCWP can fine $1,000 per consumer or transaction. (Algorithmic pricing; AI not explicit in headline.)",
+   "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-City-pricing.jpeg"
+  },
+  {
+   "title": "Google's new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "TechCrunch",
+   "category": "marketing",
+   "published_iso": "2026-12-14T17:00:00+00:00",
+   "excerpt": "Gemini agent (US, Canada, Australia, South Korea) can research and monitor products, place orders via Universal Commerce Protocol and call businesses for availability/pricing. (Agentic commerce; no ad component; likely gadgets/develop cross-section.)",
+   "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+  },
+  {
+   "title": "NRF increases focus on agentic commerce public policy",
+   "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
+   "source": "Retail Dive",
+   "category": "marketing",
+   "published_iso": "2026-12-14T16:53:00Z",
+   "excerpt": "NRF created a new initiative convening retail executives to develop public-policy recommendations on agentic commerce.",
+   "og_image": null
+  },
+  {
+   "title": "Amazon's AI makes more ad decisions. Its change log can't say who made them",
+   "url": "https://ppc.land/amazons-ai-makes-more-ad-decisions-its-change-log-cant-say-who-made-them/",
+   "source": "PPC Land",
+   "category": "marketing",
+   "published_iso": "2026-12-13T21:01:00Z",
+   "excerpt": "Amazon Ads shifts audiences, bids, formats and deal selection to automation and an approval-gated AI agent, but its change history covers only two search ad products for 90 days and doesn't identify who (person, agency, tool or Amazon) made a change.",
+   "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-agent-change-history-no-audit-trail-white-glove-hand.gif"
+  },
+  {
+   "title": "Dingell bill would let people sue platforms over AI clones of real doctors",
+   "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/",
+   "source": "PPC Land",
+   "category": "marketing",
+   "published_iso": "2026-12-14T22:05:00Z",
+   "excerpt": "The Stop Medical Deepfakes Act (H.R. 11337) targets AI replicas of licensed physicians used to sell medical products; platforms must label and remove them, FTC enforces, and harmed people can sue platforms. (Possible politics cross-section.)",
+   "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg"
+  },
+  {
+   "title": "인스타 AI 계정 17배 '껑충'…AI 인플루언서 확산에 마케팅 시장 재편",
+   "url": "https://www.etnews.com/20261214000514",
+   "source": "전자신문",
+   "category": "marketing",
+   "published_iso": "2026-12-14T19:32:05+09:00",
+   "excerpt": "피처링 분석 결과 11월 인스타그램 'AI 라벨' 계정 수가 6월 대비 17배, AI 라벨 콘텐츠 발행량은 전년 동월 대비 3.7배 증가. 국내 AI 기업은 광고 제작·캠페인 기획·실시간 판매 방송으로 사업 확대.",
+   "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.1ea23685eb874efc943f36117e66a562_P1.png"
+  },
+  {
+   "title": "“손님보다 손님의 AI가 먼저 온다”…카카오의 답은 ‘단골’",
+   "url": "https://byline.network/2026/12/14_kakao/",
+   "source": "바이라인네트워크",
+   "category": "marketing",
+   "published_iso": "2026-12-14T13:50:41+09:00",
+   "excerpt": "카카오는 카카오톡 채널 친구 기반 사업자-고객 관계(재구매·재방문)에 AI를 접목해 사업자가 매장 운영·고객 응대를 AI에 맡기도록 한다는 계획. 12월 16일 에이전틱 커머스 공개 전 프리뷰 성격.",
+   "og_image": "https://cdn.byline.network/wp-content/uploads/2026/12/IMG_6718-1.jpg"
+  },
+  {
+   "title": "John Lewis becomes first UK retailer to offer sponsored agent within ChatGPT",
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
+   "source": "Retail Gazette",
+   "category": "marketing",
+   "published_iso": "2026-12-14T14:20:22+00:00",
+   "excerpt": "In an initial test, shoppers who see a John Lewis ad in ChatGPT can tap 'start chat' to talk to the retailer's AI gifting agent before clicking through to buy; John Lewis is also testing its own on-site assistant. (Off-list domain: no allowed outlet carried it.)",
+   "og_image": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg"
+  },
+  {
+   "title": "Muse is failing to hold user attention",
+   "url": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "published_iso": "2026-12-13T23:23:27Z",
+   "excerpt": "Sensor Tower data: usage of Meta's Muse agent drops off for most people three weeks after download - relevant to Muse as an ad/commerce surface. (Weak: usage data, no ad mechanics.)",
+   "og_image": null
+  }
+ ]
 }

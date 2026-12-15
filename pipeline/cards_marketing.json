@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "marketing",
   "cards": [
     {
-      "id": "amazon-ads-mcp-audiences-delete",
+      "id": "gemini-shopping-agent-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
-      "body": "Amazon Ads MCP 서버에서 AI 에이전트가 오디언스를 만들고 지운다.",
-      "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
+      "headline": "Google Gemini\nagent가 쇼핑·전화",
+      "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
+      "mini_headline": "Gemini agent, 쇼핑 시작",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
@@ -19,179 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-            "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 지우게 했다. 지운 오디언스는 영구히 사라진다"
+            "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+            "cap": "이미지 제공: Google"
           },
           {
             "t": "p",
-            "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가됐다. 이제 AI 어시스턴트는 오디언스를 읽기만 하지 않고 직접 고친다."
+            "x": "Google이 AI 에이전트를 하나 더 내놓는다. 이름은 Gemini agent, 이번에 맞서려는 상대는 Instinct와 Muse다. 이전 메시지의 맥락을 그대로 이어 가는 대화 스레드 하나를 제공하겠다는 구상이다."
           },
           {
             "t": "p",
-            "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓴다. 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP에서만 된다."
+            "x": "Gemini agent는 새로 생기는 “Agent” 탭에 들어가며 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 활용해 상품을 조사·추적하고, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일도 살펴본다."
           },
           {
             "t": "p",
-            "x": "릴리스 노트는 CreateAudience를 \"Sponsored Ads 및 Amazon DSP 광고주\"용 기능으로 소개했다. 그런데 Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주에게만 준다."
+            "x": "사용자 대신 업체에 전화를 걸어 매장 재고를 확인하고 서비스 가격을 묻고 예약까지 잡은 뒤, 처리한 내용을 요약해 준다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터도 새로 생겨 문자 메시지에서 정보를 끌어오고 답장 초안을 쓴다."
           },
           {
             "t": "p",
-            "x": "기능은 모두 베타 딱지를 달았다. 새 오디언스는 PROCESSING 상태로 출발하며 ACTIVE가 될 때까지 타기팅이 안 된다. 국가 코드는 오디언스마다 하나씩 정하는데 만든 뒤에는 못 바꾼다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
+            "x": "Google은 Gemini Live에도 70개가 넘는 언어로 기능을 더한다. 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 휴대폰을 잠가도 에이전트는 작업을 이어 간다."
+          },
+          {
+            "t": "p",
+            "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포된다. 내년에는 더 많은 국가로 넓힐 계획이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Amazon lets AI agents\nbuild and delete audiences",
-          "body": "Amazon's Ads MCP server now lets AI agents create, update and permanently delete targeting audiences, in beta.",
-          "mini_headline": "Amazon AI agents manage audiences",
+          "headline": "Google's Gemini agent shops\nand calls stores for you",
+          "body": "Google's Gemini agent researches products, places orders via Universal Commerce Protocol and phones businesses.",
+          "mini_headline": "Gemini agent starts shopping",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon lets AI agents create and delete ad audiences, and a deleted audience is gone for good"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "Image Credits: Google"
               },
               {
                 "t": "p",
-                "x": "On December 10, 2026, Amazon made six Amazon Ads API v1 audience operations \"available to all Amazon Ads API developers\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience and DeleteAudience. Three tools were added to the Amazon Ads MCP server: create_audience, update_audience and delete_audience, so AI assistants can now change audiences as well as read them."
+                "x": "Google is launching yet another AI agent, called Gemini agent, and this time it is trying to take on Instinct and Muse. The idea is to provide a single conversation thread that can forward context from previous messages."
               },
               {
                 "t": "p",
-                "x": "Creation accepts batches of 1 to 10; retrieval, updates and deletion accept 1 to 100. Query and lookalike audiences work across Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television and Amazon DSP; dataset, behavioral, combined and event-based audiences are Amazon DSP only."
+                "x": "Gemini agent will live in a new “Agent” tab and connect to Google apps like Calendar, Gmail, and Drive. Through these connections and other personal context, the agent can research products, monitor products, place an order through Universal Commerce Protocol (UCP), and go through email."
               },
               {
                 "t": "p",
-                "x": "The release note says CreateAudience serves \"Sponsored Ads and Amazon DSP advertisers,\" while the Get started guide limits creation to Amazon DSP advertisers with edit permission."
+                "x": "It will also be able to call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks — capabilities pulled from new voice models released by Google. A new connector for Google Messages on Android in the U.S. lets it pull details from texts and draft replies."
               },
               {
                 "t": "p",
-                "x": "The operations are labelled beta. A new audience starts in PROCESSING and cannot be targeted until it is ACTIVE; each audience takes one country code that cannot change after creation. Deletion is permanent: \"Not all audience types can be deleted, so check the deletable field first.\" Amazon has not published rate limits, minimum audience sizes or a general availability date."
+                "x": "Google is also adding features to Gemini Live in more than 70 languages; users can show it a video feed and ask about items in it or build a shopping list. The agent keeps working when a user locks their phone."
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with more countries planned next year."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
-          "body": "Amazon Ads MCP 서버에서 AI 에이전트가 오디언스를 만들고 지운다.",
-          "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
+          "headline": "Google Gemini\nagent가 쇼핑·전화",
+          "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
+          "mini_headline": "Gemini agent, 쇼핑 시작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 지우게 했다. 지운 오디언스는 영구히 사라진다"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "이미지 제공: Google"
               },
               {
                 "t": "p",
-                "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가됐다. 이제 AI 어시스턴트는 오디언스를 읽기만 하지 않고 직접 고친다."
+                "x": "Google이 AI 에이전트를 하나 더 내놓는다. 이름은 Gemini agent, 이번에 맞서려는 상대는 Instinct와 Muse다. 이전 메시지의 맥락을 그대로 이어 가는 대화 스레드 하나를 제공하겠다는 구상이다."
               },
               {
                 "t": "p",
-                "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓴다. 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP에서만 된다."
+                "x": "Gemini agent는 새로 생기는 “Agent” 탭에 들어가며 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 활용해 상품을 조사·추적하고, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일도 살펴본다."
               },
               {
                 "t": "p",
-                "x": "릴리스 노트는 CreateAudience를 \"Sponsored Ads 및 Amazon DSP 광고주\"용 기능으로 소개했다. 그런데 Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주에게만 준다."
+                "x": "사용자 대신 업체에 전화를 걸어 매장 재고를 확인하고 서비스 가격을 묻고 예약까지 잡은 뒤, 처리한 내용을 요약해 준다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터도 새로 생겨 문자 메시지에서 정보를 끌어오고 답장 초안을 쓴다."
               },
               {
                 "t": "p",
-                "x": "기능은 모두 베타 딱지를 달았다. 새 오디언스는 PROCESSING 상태로 출발하며 ACTIVE가 될 때까지 타기팅이 안 된다. 국가 코드는 오디언스마다 하나씩 정하는데 만든 뒤에는 못 바꾼다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
+                "x": "Google은 Gemini Live에도 70개가 넘는 언어로 기능을 더한다. 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 휴대폰을 잠가도 에이전트는 작업을 이어 간다."
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포된다. 내년에는 더 많은 국가로 넓힐 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AmazonのAIが\nオーディエンスを作成・削除",
-          "body": "Amazon Ads MCPサーバーでAIエージェントがオーディエンスを作成・削除できる。",
-          "mini_headline": "AmazonのAIがオーディエンス管理",
+          "headline": "GoogleのGemini\nagentが買い物も電話も",
+          "body": "Google Gemini agentが商品を調べて注文し、店にも電話をかける。",
+          "mini_headline": "Gemini agentが買い物を開始",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "AmazonはAIエージェントによる広告オーディエンスの作成と削除を可能にした。削除したオーディエンスは元に戻らない"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "画像提供: Google"
               },
               {
                 "t": "p",
-                "x": "Amazonは2026年12月10日、六つのAmazon Ads API v1オーディエンス操作を「すべてのAmazon Ads API開発者が利用可能」にした。QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience、DeleteAudienceである。Amazon Ads MCPサーバーにはcreate_audience、update_audience、delete_audienceの三つのツールが追加され、AIアシスタントはオーディエンスを読み取るだけでなく変更もできるようになった。"
+                "x": "Googleがまた新たなAIエージェント「Gemini agent」を投入する。今回はInstinctとMuseに対抗する狙いだ。過去のメッセージの文脈を引き継げる単一の会話スレッドを提供するという構想である。"
               },
               {
                 "t": "p",
-                "x": "作成は一度に1〜10件、取得・更新・削除は1〜100件まで扱える。Queryオーディエンスと類似(lookalike)オーディエンスはSponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television、Amazon DSPで使え、データセット、行動、組み合わせ、イベントベースのオーディエンスはAmazon DSP限定である。"
+                "x": "Gemini agentは新設の「Agent」タブに置かれ、Calendar、Gmail、DriveといったGoogleアプリと連携する。こうした連携やその他の個人的な文脈を通じて、商品の調査や監視、Universal Commerce Protocol(UCP)による注文、メールの確認ができる。"
               },
               {
                 "t": "p",
-                "x": "リリースノートはCreateAudienceが「Sponsored AdsおよびAmazon DSPの広告主」向けだとするが、Get startedガイドは作成を編集権限を持つAmazon DSP広告主に限っている。"
+                "x": "ユーザーに代わって店舗に電話をかけ、商品の在庫確認、サービス料金の問い合わせ、予約を行い、作業内容を要約することもできる。これらはGoogleが新たに公開した音声モデルに由来する機能だ。U.S.(米国)のAndroid向けGoogle Messagesの新しいコネクターにより、テキストメッセージから情報を拾い、返信の下書きも作れる。"
               },
               {
                 "t": "p",
-                "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
+                "x": "GoogleはGemini Liveにも70を超える言語で機能を追加する。ユーザーは映像を見せて、映っている物について質問したり、買い物リストを作ったりできる。ユーザーがスマートフォンをロックしても、エージェントは作業を続ける。"
+              },
+              {
+                "t": "p",
+                "x": "Gemini agentはU.S.(米国)、カナダ、オーストラリア、韓国の全ユーザーに向け、Android、iOS、ウェブ、macOS、Windowsで順次提供される。来年にはさらに多くの国に広げる予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon让AI代理\n创建和删除受众",
-          "body": "Amazon Ads MCP服务器现以测试版让AI代理创建、更新并永久删除受众。",
-          "mini_headline": "Amazon AI代理管理受众",
+          "headline": "Google Gemini\nagent帮你购物、打电话",
+          "body": "Google的Gemini agent可调研商品、下单，还能替用户给商家打电话。",
+          "mini_headline": "Gemini agent开始购物",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon让AI代理创建和删除广告受众，受众一经删除便永久消失"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "图片来源：Google"
               },
               {
                 "t": "p",
-                "x": "2026年12月10日，Amazon将六项Amazon Ads API v1受众操作开放给“所有Amazon Ads API开发者”：QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience和DeleteAudience。Amazon Ads MCP服务器新增三个工具：create_audience、update_audience和delete_audience，AI助手现在不仅能读取受众，也能修改受众。"
+                "x": "Google又推出一款AI智能体，名为Gemini agent，这次意在与Instinct和Muse竞争。其思路是提供统一的对话线程，可承接此前消息中的上下文。"
               },
               {
                 "t": "p",
-                "x": "创建操作每批支持1至10个，检索、更新和删除每批支持1至100个。Query受众和相似（lookalike）受众适用于Sponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television和Amazon DSP；数据集、行为、组合和基于事件的受众仅限Amazon DSP。"
+                "x": "Gemini agent将位于新的“Agent”标签页，并连接Calendar、Gmail和Drive等Google应用。借助这些连接及其他个人背景信息，它可以调研商品、追踪商品、通过Universal Commerce Protocol（UCP）下单，并查阅电子邮件。"
               },
               {
                 "t": "p",
-                "x": "发布说明称CreateAudience面向“Sponsored Ads和Amazon DSP广告主”，而Get started指南则把创建权限限定为拥有编辑权限的Amazon DSP广告主。"
+                "x": "它还能代表用户致电商家，查询商品的门店库存、了解服务价格、预约，并汇总所完成的任务——这些能力来自Google新发布的语音模型。U.S.（美国）Android上新增的Google Messages连接器，让它能从短信中提取信息并起草回复。"
               },
               {
                 "t": "p",
-                "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
+                "x": "Google还在70多种语言中为Gemini Live增加功能；用户可以向它展示视频画面，询问其中的物品，或建立购物清单。用户锁屏后，智能体仍会继续工作。"
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent正面向U.S.（美国）、加拿大、澳大利亚和韩国的所有用户推出，覆盖Android、iOS、网页、macOS和Windows，明年计划扩展到更多国家。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon deja que agentes AI\ncreen y borren audiencias",
-          "body": "El servidor Ads MCP de Amazon ya permite a agentes AI crear, actualizar y borrar para siempre audiencias, en beta.",
-          "mini_headline": "Agentes AI de Amazon gestionan audiencias",
+          "headline": "El Gemini agent de Google\ncompra y llama a tiendas por ti",
+          "body": "El Gemini agent de Google investiga productos, hace pedidos mediante Universal Commerce Protocol y llama a negocios.",
+          "mini_headline": "Gemini agent empieza a comprar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon permite que agentes de AI creen y eliminen audiencias publicitarias, y una audiencia eliminada desaparece para siempre"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "Créditos de imagen: Google"
               },
               {
                 "t": "p",
-                "x": "El 10 de diciembre de 2026, Amazon puso seis operaciones de audiencias de Amazon Ads API v1 \"a disposición de todos los desarrolladores de Amazon Ads API\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience y DeleteAudience. Se añadieron tres herramientas al servidor Amazon Ads MCP: create_audience, update_audience y delete_audience, de modo que los asistentes de AI ahora pueden modificar audiencias además de leerlas."
+                "x": "Google lanza otro agente de AI, llamado Gemini agent, y esta vez busca competir con Instinct y Muse. La idea es ofrecer un único hilo de conversación capaz de trasladar el contexto de mensajes anteriores."
               },
               {
                 "t": "p",
-                "x": "La creación admite lotes de 1 a 10; la recuperación, las actualizaciones y la eliminación admiten de 1 a 100. Las audiencias Query y las similares (lookalike) funcionan en Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television y Amazon DSP; las audiencias de conjuntos de datos, de comportamiento, combinadas y basadas en eventos son exclusivas de Amazon DSP."
+                "x": "Gemini agent estará en una nueva pestaña “Agent” y se conectará con aplicaciones de Google como Calendar, Gmail y Drive. A través de estas conexiones y de otro contexto personal, el agente puede investigar productos, hacer seguimiento de ellos, realizar pedidos mediante Universal Commerce Protocol (UCP) y revisar el correo electrónico."
               },
               {
                 "t": "p",
-                "x": "La nota de la versión dice que CreateAudience sirve a \"anunciantes de Sponsored Ads y Amazon DSP\", mientras que la guía Get started limita la creación a anunciantes de Amazon DSP con permiso de edición."
+                "x": "También podrá llamar a negocios en nombre del usuario para comprobar la disponibilidad de un artículo en tienda, consultar precios de servicios, reservar una cita y ofrecer un resumen de sus tareas, capacidades que proceden de nuevos modelos de voz publicados por Google. Un nuevo conector para Google Messages en Android en U.S. (Estados Unidos) le permite extraer datos de los mensajes de texto y redactar respuestas."
               },
               {
                 "t": "p",
-                "x": "Las operaciones están etiquetadas como beta. Una audiencia nueva empieza en PROCESSING y no puede segmentarse hasta que está ACTIVE; cada audiencia lleva un código de país que no puede cambiarse después de crearla. La eliminación es permanente: \"No todos los tipos de audiencia pueden eliminarse, así que compruebe primero el campo deletable\". Amazon no ha publicado límites de tasa, tamaños mínimos de audiencia ni una fecha de disponibilidad general."
+                "x": "Google también añade funciones a Gemini Live en más de 70 idiomas; los usuarios pueden mostrarle una imagen de video y preguntar por los objetos que aparecen o crear una lista de compras. El agente sigue trabajando cuando el usuario bloquea el teléfono."
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent llega a todos los usuarios de U.S., Canadá, Australia y Corea del Sur en Android, iOS, web, macOS y Windows, y está previsto ampliarlo a más países el próximo año."
               }
             ]
           }
@@ -199,125 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Amazon AI 에이전트\n오디언스 생성·삭제",
-          "body": "Amazon Ads MCP 서버로 AI 에이전트가 오디언스를 생성·삭제한다.",
-          "mini_headline": "Amazon AI 에이전트, 오디언스 관리",
+          "headline": "Google Gemini\nagent가 쇼핑·전화",
+          "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
+          "mini_headline": "Gemini agent, 쇼핑 시작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon은 AI 에이전트가 광고 오디언스를 만들고 삭제할 수 있게 했으며, 삭제한 오디언스는 영구히 사라진다"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "이미지 제공: Google"
               },
               {
                 "t": "p",
-                "x": "Amazon은 2026년 12월 10일 Amazon Ads API v1 오디언스 기능 여섯 가지를 \"모든 Amazon Ads API 개발자가 쓸 수 있게\" 공개했다. QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience, DeleteAudience다. Amazon Ads MCP 서버에는 create_audience, update_audience, delete_audience 세 도구가 추가돼, AI 어시스턴트가 오디언스를 읽는 데 그치지 않고 변경까지 할 수 있게 됐다."
+                "x": "Google이 또 하나의 AI 에이전트 Gemini agent를 내놓는다. 이번에는 Instinct와 Muse에 맞서려 한다. 이전 메시지의 맥락을 이어받는 하나의 대화 스레드를 제공하겠다는 구상이다."
               },
               {
                 "t": "p",
-                "x": "생성은 한 번에 1~10개, 조회·수정·삭제는 1~100개 단위로 처리한다. Query 오디언스와 유사(lookalike) 오디언스는 Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television, Amazon DSP 전반에서 쓸 수 있고, 데이터셋·행동·결합·이벤트 기반 오디언스는 Amazon DSP 전용이다."
+                "x": "Gemini agent는 새로 생기는 “Agent” 탭에 자리 잡고 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 바탕으로 상품을 조사하고 추적하며, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일을 살펴볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "릴리스 노트는 CreateAudience가 \"Sponsored Ads 및 Amazon DSP 광고주\"를 위한 기능이라고 밝혔지만, Get started 가이드는 생성 권한을 편집 권한이 있는 Amazon DSP 광고주로 한정한다."
+                "x": "사용자를 대신해 업체에 전화를 걸어 매장 재고를 확인하고, 서비스 가격을 알아보고, 예약을 잡은 뒤 처리한 일을 요약해 주는 기능도 갖춘다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터가 새로 생겨 문자 메시지에서 정보를 가져오고 답장 초안도 쓴다."
               },
               {
                 "t": "p",
-                "x": "이 기능들은 베타로 표시돼 있다. 새 오디언스는 PROCESSING 상태로 시작해 ACTIVE가 되기 전까지는 타기팅할 수 없고, 오디언스마다 국가 코드 하나를 지정하며 생성 후에는 바꿀 수 없다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
+                "x": "Google은 70개가 넘는 언어로 Gemini Live에도 기능을 더한다. 사용자는 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 사용자가 휴대폰을 잠가도 에이전트는 계속 작업한다."
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포되며, 내년에 더 많은 국가로 넓힐 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AmazonのAIが\nオーディエンスを作成・削除",
-          "body": "Amazon Ads MCPサーバーでAIエージェントがオーディエンスを作成・削除できる。",
-          "mini_headline": "AmazonのAIがオーディエンス管理",
+          "headline": "GoogleのGemini\nagentが買い物も電話も",
+          "body": "Google Gemini agentが商品を調べて注文し、店にも電話をかける。",
+          "mini_headline": "Gemini agentが買い物を開始",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "AmazonはAIエージェントによる広告オーディエンスの作成と削除を可能にした。削除したオーディエンスは元に戻らない"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "画像提供: Google"
               },
               {
                 "t": "p",
-                "x": "Amazonは2026年12月10日、六つのAmazon Ads API v1オーディエンス操作を「すべてのAmazon Ads API開発者が利用可能」にした。QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience、DeleteAudienceである。Amazon Ads MCPサーバーにはcreate_audience、update_audience、delete_audienceの三つのツールが追加され、AIアシスタントはオーディエンスを読み取るだけでなく変更もできるようになった。"
+                "x": "Googleがまた新たなAIエージェント「Gemini agent」を投入する。今回はInstinctとMuseに対抗する狙いだ。過去のメッセージの文脈を引き継げる単一の会話スレッドを提供するという構想である。"
               },
               {
                 "t": "p",
-                "x": "作成は一度に1〜10件、取得・更新・削除は1〜100件まで扱える。Queryオーディエンスと類似(lookalike)オーディエンスはSponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television、Amazon DSPで使え、データセット、行動、組み合わせ、イベントベースのオーディエンスはAmazon DSP限定である。"
+                "x": "Gemini agentは新設の「Agent」タブに置かれ、Calendar、Gmail、DriveといったGoogleアプリと連携する。こうした連携やその他の個人的な文脈を通じて、商品の調査や監視、Universal Commerce Protocol(UCP)による注文、メールの確認ができる。"
               },
               {
                 "t": "p",
-                "x": "リリースノートはCreateAudienceが「Sponsored AdsおよびAmazon DSPの広告主」向けだとするが、Get startedガイドは作成を編集権限を持つAmazon DSP広告主に限っている。"
+                "x": "ユーザーに代わって店舗に電話をかけ、商品の在庫確認、サービス料金の問い合わせ、予約を行い、作業内容を要約することもできる。これらはGoogleが新たに公開した音声モデルに由来する機能だ。U.S.(米国)のAndroid向けGoogle Messagesの新しいコネクターにより、テキストメッセージから情報を拾い、返信の下書きも作れる。"
               },
               {
                 "t": "p",
-                "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
+                "x": "GoogleはGemini Liveにも70を超える言語で機能を追加する。ユーザーは映像を見せて、映っている物について質問したり、買い物リストを作ったりできる。ユーザーがスマートフォンをロックしても、エージェントは作業を続ける。"
+              },
+              {
+                "t": "p",
+                "x": "Gemini agentはU.S.(米国)、カナダ、オーストラリア、韓国の全ユーザーに向け、Android、iOS、ウェブ、macOS、Windowsで順次提供される。来年にはさらに多くの国に広げる予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Amazon让AI代理\n创建和删除受众",
-          "body": "Amazon Ads MCP服务器现以测试版让AI代理创建、更新并永久删除受众。",
-          "mini_headline": "Amazon AI代理管理受众",
+          "headline": "Google Gemini\nagent帮你购物、打电话",
+          "body": "Google的Gemini agent可调研商品、下单，还能替用户给商家打电话。",
+          "mini_headline": "Gemini agent开始购物",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon让AI代理创建和删除广告受众，受众一经删除便永久消失"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "图片来源：Google"
               },
               {
                 "t": "p",
-                "x": "2026年12月10日，Amazon将六项Amazon Ads API v1受众操作开放给“所有Amazon Ads API开发者”：QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience和DeleteAudience。Amazon Ads MCP服务器新增三个工具：create_audience、update_audience和delete_audience，AI助手现在不仅能读取受众，也能修改受众。"
+                "x": "Google又推出一款AI智能体，名为Gemini agent，这次意在与Instinct和Muse竞争。其思路是提供统一的对话线程，可承接此前消息中的上下文。"
               },
               {
                 "t": "p",
-                "x": "创建操作每批支持1至10个，检索、更新和删除每批支持1至100个。Query受众和相似（lookalike）受众适用于Sponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television和Amazon DSP；数据集、行为、组合和基于事件的受众仅限Amazon DSP。"
+                "x": "Gemini agent将位于新的“Agent”标签页，并连接Calendar、Gmail和Drive等Google应用。借助这些连接及其他个人背景信息，它可以调研商品、追踪商品、通过Universal Commerce Protocol（UCP）下单，并查阅电子邮件。"
               },
               {
                 "t": "p",
-                "x": "发布说明称CreateAudience面向“Sponsored Ads和Amazon DSP广告主”，而Get started指南则把创建权限限定为拥有编辑权限的Amazon DSP广告主。"
+                "x": "它还能代表用户致电商家，查询商品的门店库存、了解服务价格、预约，并汇总所完成的任务——这些能力来自Google新发布的语音模型。U.S.（美国）Android上新增的Google Messages连接器，让它能从短信中提取信息并起草回复。"
               },
               {
                 "t": "p",
-                "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
+                "x": "Google还在70多种语言中为Gemini Live增加功能；用户可以向它展示视频画面，询问其中的物品，或建立购物清单。用户锁屏后，智能体仍会继续工作。"
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent正面向U.S.（美国）、加拿大、澳大利亚和韩国的所有用户推出，覆盖Android、iOS、网页、macOS和Windows，明年计划扩展到更多国家。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Amazon deja que agentes AI\ncreen y borren audiencias",
-          "body": "El servidor Ads MCP de Amazon ya permite a agentes AI crear, actualizar y borrar para siempre audiencias, en beta.",
-          "mini_headline": "Agentes AI de Amazon gestionan audiencias",
+          "headline": "El Gemini agent de Google\ncompra y llama a tiendas por ti",
+          "body": "El Gemini agent de Google investiga productos, hace pedidos mediante Universal Commerce Protocol y llama a negocios.",
+          "mini_headline": "Gemini agent empieza a comprar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-                "cap": "Amazon permite que agentes de AI creen y eliminen audiencias publicitarias, y una audiencia eliminada desaparece para siempre"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+                "cap": "Créditos de imagen: Google"
               },
               {
                 "t": "p",
-                "x": "El 10 de diciembre de 2026, Amazon puso seis operaciones de audiencias de Amazon Ads API v1 \"a disposición de todos los desarrolladores de Amazon Ads API\": QueryAudienceCategory, QueryAudience, RetrieveAudience, CreateAudience, UpdateAudience y DeleteAudience. Se añadieron tres herramientas al servidor Amazon Ads MCP: create_audience, update_audience y delete_audience, de modo que los asistentes de AI ahora pueden modificar audiencias además de leerlas."
+                "x": "Google lanza otro agente de AI, llamado Gemini agent, y esta vez busca competir con Instinct y Muse. La idea es ofrecer un único hilo de conversación capaz de trasladar el contexto de mensajes anteriores."
               },
               {
                 "t": "p",
-                "x": "La creación admite lotes de 1 a 10; la recuperación, las actualizaciones y la eliminación admiten de 1 a 100. Las audiencias Query y las similares (lookalike) funcionan en Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored Television y Amazon DSP; las audiencias de conjuntos de datos, de comportamiento, combinadas y basadas en eventos son exclusivas de Amazon DSP."
+                "x": "Gemini agent estará en una nueva pestaña “Agent” y se conectará con aplicaciones de Google como Calendar, Gmail y Drive. A través de estas conexiones y de otro contexto personal, el agente puede investigar productos, hacer seguimiento de ellos, realizar pedidos mediante Universal Commerce Protocol (UCP) y revisar el correo electrónico."
               },
               {
                 "t": "p",
-                "x": "La nota de la versión dice que CreateAudience sirve a \"anunciantes de Sponsored Ads y Amazon DSP\", mientras que la guía Get started limita la creación a anunciantes de Amazon DSP con permiso de edición."
+                "x": "También podrá llamar a negocios en nombre del usuario para comprobar la disponibilidad de un artículo en tienda, consultar precios de servicios, reservar una cita y ofrecer un resumen de sus tareas, capacidades que proceden de nuevos modelos de voz publicados por Google. Un nuevo conector para Google Messages en Android en U.S. (Estados Unidos) le permite extraer datos de los mensajes de texto y redactar respuestas."
               },
               {
                 "t": "p",
-                "x": "Las operaciones están etiquetadas como beta. Una audiencia nueva empieza en PROCESSING y no puede segmentarse hasta que está ACTIVE; cada audiencia lleva un código de país que no puede cambiarse después de crearla. La eliminación es permanente: \"No todos los tipos de audiencia pueden eliminarse, así que compruebe primero el campo deletable\". Amazon no ha publicado límites de tasa, tamaños mínimos de audiencia ni una fecha de disponibilidad general."
+                "x": "Google también añade funciones a Gemini Live en más de 70 idiomas; los usuarios pueden mostrarle una imagen de video y preguntar por los objetos que aparecen o crear una lista de compras. El agente sigue trabajando cuando el usuario bloquea el teléfono."
+              },
+              {
+                "t": "p",
+                "x": "Gemini agent llega a todos los usuarios de U.S., Canadá, Australia y Corea del Sur en Android, iOS, web, macOS y Windows, y está previsto ampliarlo a más países el próximo año."
               }
             ]
           }
@@ -325,15 +365,15 @@
       }
     },
     {
-      "id": "iab-content-taxonomy-32-draft",
+      "id": "muse-art-of-tea-conversions",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "IAB Tech Lab\n47개 신규 분류 제안",
-      "body": "IAB Tech Lab 초안에 47개 범주와 LLMs용 적합성 규칙이 담겼다.",
-      "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
+      "headline": "Meta Muse가\nChatGPT 전환 추월",
+      "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
+      "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
+      "source": "ADWEEK",
+      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -341,179 +381,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-            "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
+            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+            "cap": "사진: Smith Collection/Gado / Contributor"
           },
           {
             "t": "p",
-            "x": "IAB Tech Lab이 12월 7일 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 내놓고 의견을 받기 시작했다. 범주 47개가 새로 들어갔다. 사람만이 아니라 AI 모델도 읽게끔 쓴 규칙서도 따로 붙였다."
+            "x": "9월만 해도 Art of Tea의 전환을 가장 많이 이끈 AI 플랫폼은 ChatGPT였다. 이 차 브랜드 웹사이트로 보낸 오가닉 전환이 약 3,000건이었는데, 11월에는 267건으로 떨어졌다. 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
           },
           {
             "t": "p",
-            "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 손대지 않았다. 대신 비어 있던 세 갈래 Crime(6), Disasters(5), Law(10)를 채웠다. 381행 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
+            "x": "Art of Tea 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 나왔다. 이달 들어 지금까지 Shopify 에이전트 주문 탭에 기록된 Muse 거래는 15건이다."
           },
           {
             "t": "p",
-            "x": "GumGum이 기여한 설명 문서는 약 12,000단어 분량이며 포함·제외 규칙과 예시 문단 185개를 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동 문맥 타기팅이나 브랜드 적합성 도구는 대부분 이 분류 체계를 출발점으로 삼는다."
+            "x": "한 브랜드가 Cyber Week 전후 짧은 기간에 얻은 수치다. OpenAI 대변인은 두 수치를 비교할 수 없다면서 ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
           },
           {
             "t": "p",
-            "x": "기사는 Law 행의 상위 IDs가 들쭉날쭉한 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 짚었다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
+            "x": "Profound 연구원 Allison Huang이 83,000건이 넘는 사용자 대화를 분석해 보니, 상업적 의도가 담긴 대화는 Muse가 28%, ChatGPT가 17%였다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 따지지 못한다고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "IAB Tech Lab proposes\n47 new content labels",
-          "body": "IAB Tech Lab's draft taxonomy adds 47 categories, with rules meant to help LLMs classify pages for brand suitability.",
-          "mini_headline": "IAB drafts 47 content labels",
+          "headline": "Meta's Muse out-converts\nChatGPT for a tea brand",
+          "body": "In November, Art of Tea logged nearly 2,500 organic conversions from Meta's Muse agent, while ChatGPT drove just 267.",
+          "mini_headline": "Muse tops ChatGPT on sales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab proposes 47 new content categories in Taxonomy 3.2, with GumGum rules for AI tagging"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "Credit: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab on December 7 opened a draft update of the category list that advertising systems use to describe web pages, videos and podcasts for public comment, adding 47 categories and a separate rulebook written to be read by AI models as well as by people."
+                "x": "In September, ChatGPT was Art of Tea’s biggest driver of conversion from AI platforms, sending about 3,000 organic conversions to the tea brand’s website. By November, that number dropped to just 267. Meta’s Muse, which launched on Sept. 8, meanwhile, drove nearly 2,500 organic conversions in November."
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2 grows from 704 to 751 rows, keeps every existing category ID and the 37 top-level categories, and fills three empty branches: Crime (6), Disasters (5) and Law (10). Row 381 is renamed \"Accidents, Tragedies, and Disasters.\""
+                "x": "“It almost seems like overnight there was this swing,” said Lisa Burton, director of growth at Art of Tea. About 1,000 additional conversions on Muse came from one of the brand’s paid Instagram ads, and it has recorded 15 Muse transactions so far this month via Shopify’s agentic orders tab."
               },
               {
                 "t": "p",
-                "x": "The roughly 12,000-word descriptions document, contributed by GumGum, adds inclusion and exclusion rules and 185 example passages; IAB Tech Lab says it \"works as prompt context or as material for evaluation and fine-tuning.\" Most automated contextual targeting and brand suitability tools start from this taxonomy."
+                "x": "The figures come from one brand over a short period around Cyber Week. An OpenAI spokesperson said the figures were not comparable and pointed to more than 1.2 billion weekly ChatGPT users."
               },
               {
                 "t": "p",
-                "x": "The article flags inconsistent parent IDs in the Law rows, overlap between Crime and Law guidance, and a removed reference to GARM's brand-safety guidelines. Comments are open until January 8, 2027, via GitHub issue 80 or support@iabtechlab.com."
+                "x": "Profound researcher Allison Huang analyzed over 83,000 user exchanges and found that 28% of Muse conversations carry commercial intent, compared with 17% on ChatGPT. At least three ad buyers said they are unable to attribute ROI to Muse because measurement is not yet available within the Meta platform."
               }
             ]
           }
         },
         "ko": {
-          "headline": "IAB Tech Lab\n47개 신규 분류 제안",
-          "body": "IAB Tech Lab 초안에 47개 범주와 LLMs용 적합성 규칙이 담겼다.",
-          "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
+          "headline": "Meta Muse가\nChatGPT 전환 추월",
+          "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
+          "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "사진: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab이 12월 7일 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 내놓고 의견을 받기 시작했다. 범주 47개가 새로 들어갔다. 사람만이 아니라 AI 모델도 읽게끔 쓴 규칙서도 따로 붙였다."
+                "x": "9월만 해도 Art of Tea의 전환을 가장 많이 이끈 AI 플랫폼은 ChatGPT였다. 이 차 브랜드 웹사이트로 보낸 오가닉 전환이 약 3,000건이었는데, 11월에는 267건으로 떨어졌다. 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 손대지 않았다. 대신 비어 있던 세 갈래 Crime(6), Disasters(5), Law(10)를 채웠다. 381행 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
+                "x": "Art of Tea 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 나왔다. 이달 들어 지금까지 Shopify 에이전트 주문 탭에 기록된 Muse 거래는 15건이다."
               },
               {
                 "t": "p",
-                "x": "GumGum이 기여한 설명 문서는 약 12,000단어 분량이며 포함·제외 규칙과 예시 문단 185개를 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동 문맥 타기팅이나 브랜드 적합성 도구는 대부분 이 분류 체계를 출발점으로 삼는다."
+                "x": "한 브랜드가 Cyber Week 전후 짧은 기간에 얻은 수치다. OpenAI 대변인은 두 수치를 비교할 수 없다면서 ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
               },
               {
                 "t": "p",
-                "x": "기사는 Law 행의 상위 IDs가 들쭉날쭉한 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 짚었다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
+                "x": "Profound 연구원 Allison Huang이 83,000건이 넘는 사용자 대화를 분석해 보니, 상업적 의도가 담긴 대화는 Muse가 28%, ChatGPT가 17%였다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 따지지 못한다고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "IAB Tech Lab\n47の新分類を提案",
-          "body": "IAB Tech Lab草案は47分類を加え、LLMsの適合性判定規則も示す。",
-          "mini_headline": "IAB、47のコンテンツ分類案",
+          "headline": "Meta Museが\n成果でChatGPT超え",
+          "body": "Art of Teaの11月の成果はMuse約2,500件、ChatGPT 267件だ。",
+          "mini_headline": "MuseがChatGPTを上回る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech LabはTaxonomy 3.2で47の新コンテンツカテゴリーと、AIタグ付け向けのGumGumの規則を提案した"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "写真: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Labは12月7日、広告システムがウェブページや動画、ポッドキャストを記述する際に使うカテゴリー一覧の改訂草案を公開し、意見募集を始めた。47のカテゴリーを追加し、人だけでなくAIモデルも読めるよう書かれた別冊のルールブックを添えた。"
+                "x": "9月、AIプラットフォームからArt of Teaへのコンバージョンを最も多くもたらしていたのはChatGPTで、同ブランドのウェブサイトに約3,000件のオーガニックコンバージョンを送っていた。11月にはその数が267件にまで落ち込んだ。一方、9月8日に公開されたMetaのMuseは、11月に約2,500件のオーガニックコンバージョンを生んだ。"
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2は704行から751行に増える。既存のカテゴリーIDと37の最上位カテゴリーはすべて維持し、空だった三つの枝、Crime(6)、Disasters(5)、Law(10)を埋めた。381行目の名称は\"Accidents, Tragedies, and Disasters.\"に改められた。"
+                "x": "Art of Teaのグロース担当ディレクター、Lisa Burtonは「ほとんど一夜にして流れが変わったようだ」と語る。Museでの追加のコンバージョン約1,000件は同ブランドの有料Instagram広告の一つから生まれたもので、今月はこれまでにShopifyのエージェント注文タブを通じてMuse経由の取引が15件記録されている。"
               },
               {
                 "t": "p",
-                "x": "GumGumが提供した約12,000語の説明文書は、包含・除外の規則と185の例文を加えている。IAB Tech Labは、この文書が「プロンプトの文脈として、あるいは評価やファインチューニングの素材として機能する」としている。自動化された文脈ターゲティングやブランド適合性ツールの多くは、この分類体系を出発点とする。"
+                "x": "これらの数字は一つのブランドの、Cyber Week前後の短い期間のものだ。OpenAIの広報担当者は数字は比較できないとし、ChatGPTの週間ユーザーが12億人(1.2 billion)を超える点を挙げた。"
               },
               {
                 "t": "p",
-                "x": "記事は、Law行の親IDsに不整合があること、CrimeとLawの指針が重なること、GARMのブランドセーフティ指針への言及が削除されたことを指摘している。意見は2027年1月8日まで、GitHub issue 80またはsupport@iabtechlab.comで受け付ける。"
+                "x": "Profoundの研究者Allison Huangは83,000件を超えるユーザーとのやり取りを分析し、Museの会話の28%に購買意図があるのに対し、ChatGPTでは17%だったと明らかにした。少なくとも三人の広告バイヤーは、Metaのプラットフォーム内でまだ効果測定ができないため、MuseのROIを把握できないと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IAB Tech Lab\n拟新增47个内容类别",
-          "body": "IAB Tech Lab草案新增47个类别，并为LLMs制定品牌适宜性分类规则。",
-          "mini_headline": "IAB起草47个内容标签",
+          "headline": "Meta Muse为茶品牌\n带来转化超ChatGPT",
+          "body": "11月，Art of Tea从Muse获得近2,500次转化，ChatGPT仅267次。",
+          "mini_headline": "Muse带货胜过ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab在Taxonomy 3.2中提议新增47个内容类别，并附上用于AI标注的GumGum规则"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "图片来源：Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab于12月7日公开了广告系统用来描述网页、视频和播客的类别清单修订草案，征求公众意见。草案新增47个类别，并附有一份既供人阅读、也供AI模型读取的独立规则手册。"
+                "x": "9月，ChatGPT是Art of Tea来自AI平台的最大转化来源，为这家茶品牌的网站带来约3,000次自然转化。到11月，这一数字降至仅267次。与此同时，9月8日上线的Meta旗下Muse在11月带来了近2,500次自然转化。"
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2从704行增至751行，保留所有现有类别ID和37个顶级类别，并填补了三个空缺分支：Crime（6）、Disasters（5）和Law（10）。第381行更名为\"Accidents, Tragedies, and Disasters.\""
+                "x": "Art of Tea增长总监Lisa Burton说：“几乎像是转眼之间就发生了这种转变。”Muse上另有约1,000次转化来自该品牌的某条Instagram付费广告；本月迄今，通过Shopify的代理式订单标签页，已记录15笔Muse交易。"
               },
               {
                 "t": "p",
-                "x": "由GumGum贡献的描述文档约12,000词，增加了纳入与排除规则以及185段示例文字；IAB Tech Lab表示，它\"可用作提示上下文，或作为评估和微调的材料\"。大多数自动化情境定向与品牌适宜性工具都以这一分类体系为起点。"
+                "x": "这些数据来自单个品牌在Cyber Week前后的短时间段。OpenAI发言人表示这些数据不具可比性，并指出ChatGPT每周用户超过12亿（1.2 billion）。"
               },
               {
                 "t": "p",
-                "x": "文章指出，Law各行的父级IDs不一致，Crime与Law的指引存在重叠，且删除了对GARM品牌安全准则的引用。意见征集截至2027年1月8日，可通过GitHub issue 80或support@iabtechlab.com提交。"
+                "x": "Profound研究员Allison Huang分析了超过83,000次用户对话，发现Muse上28%的对话带有商业意图，而ChatGPT为17%。至少三位广告采购方表示，由于Meta平台内尚无法进行效果衡量，他们无法将ROI归因于Muse。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IAB Tech Lab propone 47\nnuevas etiquetas de contenido",
-          "body": "El borrador de IAB Tech Lab suma 47 categorías y reglas para que los LLMs clasifiquen páginas por idoneidad de marca.",
-          "mini_headline": "IAB plantea 47 etiquetas de contenido",
+          "headline": "Muse de Meta convierte más\nque ChatGPT para una marca de té",
+          "body": "En noviembre, Art of Tea registró casi 2,500 conversiones orgánicas desde Muse, de Meta, frente a solo 267 de ChatGPT.",
+          "mini_headline": "Muse supera a ChatGPT en ventas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab propone 47 nuevas categorías de contenido en Taxonomy 3.2, con reglas de GumGum para el etiquetado con AI"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "Crédito: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab abrió a comentarios públicos el 7 de diciembre un borrador de actualización de la lista de categorías que los sistemas publicitarios usan para describir páginas web, videos y pódcasts. Añade 47 categorías y un reglamento aparte, redactado para que lo lean tanto personas como modelos de AI."
+                "x": "En septiembre, ChatGPT era la principal fuente de conversiones de Art of Tea entre las plataformas de AI, con unas 3,000 conversiones orgánicas hacia el sitio web de la marca de té. En noviembre, esa cifra cayó a solo 267. Mientras tanto, Muse, de Meta, lanzado el 8 de septiembre, generó casi 2,500 conversiones orgánicas en noviembre."
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2 pasa de 704 a 751 filas, conserva cada ID de categoría existente y las 37 categorías de primer nivel, y completa tres ramas vacías: Crime (6), Disasters (5) y Law (10). La fila 381 pasa a llamarse \"Accidents, Tragedies, and Disasters.\""
+                "x": "“Casi parece que este giro ocurrió de la noche a la mañana”, dijo Lisa Burton, directora de crecimiento de Art of Tea. Unas 1,000 conversiones adicionales en Muse procedieron de uno de los anuncios pagados de la marca en Instagram, y en lo que va de mes ha registrado 15 transacciones de Muse a través de la pestaña de pedidos agénticos de Shopify."
               },
               {
                 "t": "p",
-                "x": "El documento de descripciones, de unas 12,000 palabras y aportado por GumGum, suma reglas de inclusión y exclusión y 185 pasajes de ejemplo; IAB Tech Lab afirma que \"funciona como contexto de prompt o como material para evaluación y ajuste fino\". La mayoría de las herramientas automatizadas de segmentación contextual e idoneidad de marca parten de esta taxonomía."
+                "x": "Las cifras corresponden a una sola marca durante un periodo breve en torno a la Cyber Week. Un portavoz de OpenAI afirmó que las cifras no son comparables y destacó que ChatGPT tiene más de 1.2 mil millones de usuarios semanales."
               },
               {
                 "t": "p",
-                "x": "El artículo señala IDs de nivel superior incoherentes en las filas de Law, solapamientos entre las pautas de Crime y Law, y la eliminación de una referencia a las directrices de seguridad de marca de GARM. Los comentarios están abiertos hasta el 8 de enero de 2027 a través de GitHub issue 80 o support@iabtechlab.com."
+                "x": "Allison Huang, investigadora de Profound, analizó más de 83,000 interacciones de usuarios y halló que el 28% de las conversaciones en Muse tiene intención comercial, frente al 17% en ChatGPT. Al menos tres compradores de medios dijeron que no pueden atribuir ROI a Muse porque la medición aún no está disponible en la plataforma de Meta."
               }
             ]
           }
@@ -521,125 +561,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "IAB Tech Lab\n47개 신규 분류 제안",
-          "body": "IAB Tech Lab 초안은 47개 범주와 LLMs용 적합성 규칙을 담았다.",
-          "mini_headline": "IAB, 콘텐츠 분류 47개 초안",
+          "headline": "Meta Muse가\nChatGPT 전환 추월",
+          "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
+          "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab은 Taxonomy 3.2에서 47개 신규 콘텐츠 범주와 AI 태깅용 GumGum 규칙을 제안했다"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "사진: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab은 12월 7일, 광고 시스템이 웹 페이지와 동영상, 팟캐스트를 설명할 때 쓰는 범주 목록의 개정 초안을 공개하고 의견 수렴에 들어갔다. 47개 범주를 더했고, 사람뿐 아니라 AI 모델도 읽도록 쓴 별도 규칙서를 함께 냈다."
+                "x": "9월에는 ChatGPT가 AI 플랫폼 가운데 Art of Tea의 전환을 가장 많이 이끌어, 이 차 브랜드 웹사이트로 약 3,000건의 오가닉 전환을 보냈다. 11월에는 이 수치가 267건으로 떨어졌다. 반면 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2는 704행에서 751행으로 늘었다. 기존 범주 ID와 37개 최상위 범주는 모두 그대로 두고, 비어 있던 세 갈래인 Crime(6), Disasters(5), Law(10)를 채웠다. 381행의 이름은 \"Accidents, Tragedies, and Disasters.\"로 바뀌었다."
+                "x": "Art of Tea의 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 비롯됐고, 이달 들어 지금까지 Shopify의 에이전트 주문 탭을 통해 Muse 거래 15건이 기록됐다."
               },
               {
                 "t": "p",
-                "x": "GumGum이 기여한 약 12,000단어 분량의 설명 문서는 포함·제외 규칙과 185개 예시 문단을 담았다. IAB Tech Lab은 이 문서가 \"프롬프트 맥락으로, 또는 평가와 파인튜닝 자료로 쓸 수 있다\"고 밝혔다. 자동화된 문맥 타기팅과 브랜드 적합성 도구 대부분이 이 분류 체계에서 출발한다."
+                "x": "이 수치는 한 브랜드가 Cyber Week 전후의 짧은 기간에 얻은 것이다. OpenAI 대변인은 두 수치를 비교할 수 없다며, ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
               },
               {
                 "t": "p",
-                "x": "기사는 Law 행의 상위 IDs가 일관되지 않은 점, Crime과 Law 지침이 겹치는 점, GARM의 브랜드 안전 지침 언급이 빠진 점을 지적했다. 의견은 2027년 1월 8일까지 GitHub issue 80 또는 support@iabtechlab.com으로 받는다."
+                "x": "Profound 연구원 Allison Huang은 83,000건이 넘는 사용자 대화를 분석해 Muse 대화의 28%에 상업적 의도가 담겨 있으며 ChatGPT는 17%라는 결과를 얻었다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 산정하지 못한다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "IAB Tech Lab\n47の新分類を提案",
-          "body": "IAB Tech Lab草案は47分類を加え、LLMsの適合性判定規則も示す。",
-          "mini_headline": "IAB、47のコンテンツ分類案",
+          "headline": "Meta Museが\n成果でChatGPT超え",
+          "body": "Art of Teaの11月の成果はMuse約2,500件、ChatGPT 267件だ。",
+          "mini_headline": "MuseがChatGPTを上回る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech LabはTaxonomy 3.2で47の新コンテンツカテゴリーと、AIタグ付け向けのGumGumの規則を提案した"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "写真: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Labは12月7日、広告システムがウェブページや動画、ポッドキャストを記述する際に使うカテゴリー一覧の改訂草案を公開し、意見募集を始めた。47のカテゴリーを追加し、人だけでなくAIモデルも読めるよう書かれた別冊のルールブックを添えた。"
+                "x": "9月、AIプラットフォームからArt of Teaへのコンバージョンを最も多くもたらしていたのはChatGPTで、同ブランドのウェブサイトに約3,000件のオーガニックコンバージョンを送っていた。11月にはその数が267件にまで落ち込んだ。一方、9月8日に公開されたMetaのMuseは、11月に約2,500件のオーガニックコンバージョンを生んだ。"
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2は704行から751行に増える。既存のカテゴリーIDと37の最上位カテゴリーはすべて維持し、空だった三つの枝、Crime(6)、Disasters(5)、Law(10)を埋めた。381行目の名称は\"Accidents, Tragedies, and Disasters.\"に改められた。"
+                "x": "Art of Teaのグロース担当ディレクター、Lisa Burtonは「ほとんど一夜にして流れが変わったようだ」と語る。Museでの追加のコンバージョン約1,000件は同ブランドの有料Instagram広告の一つから生まれたもので、今月はこれまでにShopifyのエージェント注文タブを通じてMuse経由の取引が15件記録されている。"
               },
               {
                 "t": "p",
-                "x": "GumGumが提供した約12,000語の説明文書は、包含・除外の規則と185の例文を加えている。IAB Tech Labは、この文書が「プロンプトの文脈として、あるいは評価やファインチューニングの素材として機能する」としている。自動化された文脈ターゲティングやブランド適合性ツールの多くは、この分類体系を出発点とする。"
+                "x": "これらの数字は一つのブランドの、Cyber Week前後の短い期間のものだ。OpenAIの広報担当者は数字は比較できないとし、ChatGPTの週間ユーザーが12億人(1.2 billion)を超える点を挙げた。"
               },
               {
                 "t": "p",
-                "x": "記事は、Law行の親IDsに不整合があること、CrimeとLawの指針が重なること、GARMのブランドセーフティ指針への言及が削除されたことを指摘している。意見は2027年1月8日まで、GitHub issue 80またはsupport@iabtechlab.comで受け付ける。"
+                "x": "Profoundの研究者Allison Huangは83,000件を超えるユーザーとのやり取りを分析し、Museの会話の28%に購買意図があるのに対し、ChatGPTでは17%だったと明らかにした。少なくとも三人の広告バイヤーは、Metaのプラットフォーム内でまだ効果測定ができないため、MuseのROIを把握できないと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "IAB Tech Lab\n拟新增47个内容类别",
-          "body": "IAB Tech Lab草案新增47个类别，并为LLMs制定品牌适宜性分类规则。",
-          "mini_headline": "IAB起草47个内容标签",
+          "headline": "Meta Muse为茶品牌\n带来转化超ChatGPT",
+          "body": "11月，Art of Tea从Muse获得近2,500次转化，ChatGPT仅267次。",
+          "mini_headline": "Muse带货胜过ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab在Taxonomy 3.2中提议新增47个内容类别，并附上用于AI标注的GumGum规则"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "图片来源：Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab于12月7日公开了广告系统用来描述网页、视频和播客的类别清单修订草案，征求公众意见。草案新增47个类别，并附有一份既供人阅读、也供AI模型读取的独立规则手册。"
+                "x": "9月，ChatGPT是Art of Tea来自AI平台的最大转化来源，为这家茶品牌的网站带来约3,000次自然转化。到11月，这一数字降至仅267次。与此同时，9月8日上线的Meta旗下Muse在11月带来了近2,500次自然转化。"
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2从704行增至751行，保留所有现有类别ID和37个顶级类别，并填补了三个空缺分支：Crime（6）、Disasters（5）和Law（10）。第381行更名为\"Accidents, Tragedies, and Disasters.\""
+                "x": "Art of Tea增长总监Lisa Burton说：“几乎像是转眼之间就发生了这种转变。”Muse上另有约1,000次转化来自该品牌的某条Instagram付费广告；本月迄今，通过Shopify的代理式订单标签页，已记录15笔Muse交易。"
               },
               {
                 "t": "p",
-                "x": "由GumGum贡献的描述文档约12,000词，增加了纳入与排除规则以及185段示例文字；IAB Tech Lab表示，它\"可用作提示上下文，或作为评估和微调的材料\"。大多数自动化情境定向与品牌适宜性工具都以这一分类体系为起点。"
+                "x": "这些数据来自单个品牌在Cyber Week前后的短时间段。OpenAI发言人表示这些数据不具可比性，并指出ChatGPT每周用户超过12亿（1.2 billion）。"
               },
               {
                 "t": "p",
-                "x": "文章指出，Law各行的父级IDs不一致，Crime与Law的指引存在重叠，且删除了对GARM品牌安全准则的引用。意见征集截至2027年1月8日，可通过GitHub issue 80或support@iabtechlab.com提交。"
+                "x": "Profound研究员Allison Huang分析了超过83,000次用户对话，发现Muse上28%的对话带有商业意图，而ChatGPT为17%。至少三位广告采购方表示，由于Meta平台内尚无法进行效果衡量，他们无法将ROI归因于Muse。"
               }
             ]
           }
         },
         "es": {
-          "headline": "IAB Tech Lab propone 47\nnuevas etiquetas de contenido",
-          "body": "El borrador de IAB Tech Lab suma 47 categorías y reglas para que los LLMs clasifiquen páginas por idoneidad de marca.",
-          "mini_headline": "IAB plantea 47 etiquetas de contenido",
+          "headline": "Muse de Meta convierte más\nque ChatGPT para una marca de té",
+          "body": "En noviembre, Art of Tea registró casi 2,500 conversiones orgánicas desde Muse, de Meta, frente a solo 267 de ChatGPT.",
+          "mini_headline": "Muse supera a ChatGPT en ventas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-                "cap": "IAB Tech Lab propone 47 nuevas categorías de contenido en Taxonomy 3.2, con reglas de GumGum para el etiquetado con AI"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+                "cap": "Crédito: Smith Collection/Gado / Contributor"
               },
               {
                 "t": "p",
-                "x": "IAB Tech Lab abrió a comentarios públicos el 7 de diciembre un borrador de actualización de la lista de categorías que los sistemas publicitarios usan para describir páginas web, videos y pódcasts. Añade 47 categorías y un reglamento aparte, redactado para que lo lean tanto personas como modelos de AI."
+                "x": "En septiembre, ChatGPT era la principal fuente de conversiones de Art of Tea entre las plataformas de AI, con unas 3,000 conversiones orgánicas hacia el sitio web de la marca de té. En noviembre, esa cifra cayó a solo 267. Mientras tanto, Muse, de Meta, lanzado el 8 de septiembre, generó casi 2,500 conversiones orgánicas en noviembre."
               },
               {
                 "t": "p",
-                "x": "Content Taxonomy 3.2 pasa de 704 a 751 filas, conserva cada ID de categoría existente y las 37 categorías de primer nivel, y completa tres ramas vacías: Crime (6), Disasters (5) y Law (10). La fila 381 pasa a llamarse \"Accidents, Tragedies, and Disasters.\""
+                "x": "“Casi parece que este giro ocurrió de la noche a la mañana”, dijo Lisa Burton, directora de crecimiento de Art of Tea. Unas 1,000 conversiones adicionales en Muse procedieron de uno de los anuncios pagados de la marca en Instagram, y en lo que va de mes ha registrado 15 transacciones de Muse a través de la pestaña de pedidos agénticos de Shopify."
               },
               {
                 "t": "p",
-                "x": "El documento de descripciones, de unas 12,000 palabras y aportado por GumGum, suma reglas de inclusión y exclusión y 185 pasajes de ejemplo; IAB Tech Lab afirma que \"funciona como contexto de prompt o como material para evaluación y ajuste fino\". La mayoría de las herramientas automatizadas de segmentación contextual e idoneidad de marca parten de esta taxonomía."
+                "x": "Las cifras corresponden a una sola marca durante un periodo breve en torno a la Cyber Week. Un portavoz de OpenAI afirmó que las cifras no son comparables y destacó que ChatGPT tiene más de 1.2 mil millones de usuarios semanales."
               },
               {
                 "t": "p",
-                "x": "El artículo señala IDs de nivel superior incoherentes en las filas de Law, solapamientos entre las pautas de Crime y Law, y la eliminación de una referencia a las directrices de seguridad de marca de GARM. Los comentarios están abiertos hasta el 8 de enero de 2027 a través de GitHub issue 80 o support@iabtechlab.com."
+                "x": "Allison Huang, investigadora de Profound, analizó más de 83,000 interacciones de usuarios y halló que el 28% de las conversaciones en Muse tiene intención comercial, frente al 17% en ChatGPT. Al menos tres compradores de medios dijeron que no pueden atribuir ROI a Muse porque la medición aún no está disponible en la plataforma de Meta."
               }
             ]
           }
@@ -647,15 +687,15 @@
       }
     },
     {
-      "id": "11st-ai-ad-grand-sale",
-      "source_lang": "ko",
+      "id": "google-search-shrinkflation",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "11번가 AI 광고\n예산 줄고 조회 늘어",
-      "body": "11번가는 생성형 AI 광고로 예산을 32% 줄이고도 조회수를 111% 늘렸다.",
-      "mini_headline": "11번가 AI 광고 성과",
+      "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
+      "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
+      "mini_headline": "검색 광고 축소, 승자는 Google",
       "tool": "Marketing",
-      "source": "아이뉴스24",
-      "url": "https://www.inews24.com/view/2036600",
+      "source": "Digiday",
+      "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -663,395 +703,295 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-            "cap": "이커머스 업계가 광고 제작·집행 등 마케팅 전반에 AI(인공지능) 활용을 확대하고 있다. 사진은 기사 관련 생성형 AI 이미지. [사진=ChatGPT, 각 사]"
+            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
           },
           {
             "t": "p",
-            "x": "이커머스 업계가 상품 추천과 검색을 넘어 광고 제작과 집행 등 마케팅 전반에 생성형 AI 활용을 확대하는 모습이다."
+            "x": "검색에도 슈링크플레이션 조짐이 보인다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔다. 그러나 유료 클릭 증가율은 직전 두 분기 각 13%에서 셋째 분기 8%로 꺾였다. 클릭당 가격은 그사이에도 올랐다. Alphabet 공시를 보면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
           },
           {
             "t": "p",
-            "x": "11번가는 지난 5월 '눈을 뗄 수 없는 그랜드십일절' 광고에서 뉴턴과 갈릴레오, 아르키메데스 등이 발견의 순간에도 그랜드십일절에 빠진다는 설정을 생성형 AI로 구현했다. 집행 예산은 전년 대비 32% 줄었지만 영상 조회수는 1900만회로 111% 증가했고, VTR은 2배, SNS CTR은 3배 높아졌다."
+            "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
           },
           {
             "t": "p",
-            "x": "G마켓은 지난 8월 AI가 판매 데이터와 구매 성향을 분석해 광고를 노출하고 입찰가를 자동 조정하는 'AI Product Ads'를 출시했다. 통합 운영형·집중 운영형·직접 운영형 세 가지 방식으로 운영된다."
-          },
-          {
-            "t": "img",
-            "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-            "cap": "11번가가 '2026 대한민국 디지털 광고 대상'에서 'AI크리에이티브' 부문 대상을 수상했다고 9일 밝혔다. [사진=11번가]"
+            "x": "Digiday 타운홀에 모인 에이전시 임원들 말로는 고객사가 검색 예산을 줄이지는 않는다. 다만 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다. 한 에이전시는 내년 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토 중이다."
           },
           {
             "t": "p",
-            "x": "카페24는 지난 9일 쇼핑몰 사업자가 자사몰 관리자 화면에서 챗GPT 광고를 직접 운영할 수 있는 서비스를 선보였다. 노출·클릭 수, 구매 매출, ROAS 등 성과도 확인할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "다만 이런 시도가 업계 전반의 구매 전환율 상승과 수익성 개선으로 이어질지는 지켜봐야 한다는 평가도 나온다."
+            "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion에 이를 것으로 본다. Kate Scott-Dawkins는 이를 “관리된 잠식(managed cannibalization)”이라고 불렀다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "11번가 AI 광고\n예산 줄고 조회 늘어",
-          "body": "11번가는 생성형 AI 광고로 예산을 32% 줄이고도 조회수를 111% 늘렸다.",
-          "mini_headline": "11번가 AI 광고 성과",
+        "en": {
+          "headline": "Search ads shrink as Google\nkeeps cashing in",
+          "body": "Google's paid-click growth slowed to 8% in Q3 while CPCs kept rising, as AI Overviews leave less room for ads.",
+          "mini_headline": "Search ads shrink, Google wins",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "이커머스 업계가 광고 제작·집행 등 마케팅 전반에 AI(인공지능) 활용을 확대하고 있다. 사진은 기사 관련 생성형 AI 이미지. [사진=ChatGPT, 각 사]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "이커머스 업계가 상품 추천과 검색을 넘어 광고 제작과 집행 등 마케팅 전반에 생성형 AI 활용을 확대하는 모습이다."
+                "x": "Search is starting to show signs of shrinkflation. Alphabet says searches on Google are growing at their fastest rate in five years, yet growth in paid clicks slowed to 8% in the third quarter, down from 13% in each of the previous two, while the price of each click kept climbing. Alphabet’s filings put that CPC rise at 3% in the second quarter and 4% in the third."
               },
               {
                 "t": "p",
-                "x": "11번가는 지난 5월 '눈을 뗄 수 없는 그랜드십일절' 광고에서 뉴턴과 갈릴레오, 아르키메데스 등이 발견의 순간에도 그랜드십일절에 빠진다는 설정을 생성형 AI로 구현했다. 집행 예산은 전년 대비 32% 줄었지만 영상 조회수는 1900만회로 111% 증가했고, VTR은 2배, SNS CTR은 3배 높아졌다."
+                "x": "“If you look at ad presence in AI Overviews, there’s a lot less space for advertisers to compete for, which means the few spots of premium visibility will cost a lot more,” said Farhad Divecha of AccuraCast."
               },
               {
                 "t": "p",
-                "x": "G마켓은 지난 8월 AI가 판매 데이터와 구매 성향을 분석해 광고를 노출하고 입찰가를 자동 조정하는 'AI Product Ads'를 출시했다. 통합 운영형·집중 운영형·직접 운영형 세 가지 방식으로 운영된다."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11번가가 '2026 대한민국 디지털 광고 대상'에서 'AI크리에이티브' 부문 대상을 수상했다고 9일 밝혔다. [사진=11번가]"
+                "x": "Agency execs at a Digiday town hall said clients aren’t cutting search budgets, but many customers are “not clicking on ads” and get what they need from AI Overviews and organic listings. One agency is weighing shifting around 15% of a client’s search budget elsewhere next year."
               },
               {
                 "t": "p",
-                "x": "카페24는 지난 9일 쇼핑몰 사업자가 자사몰 관리자 화면에서 챗GPT 광고를 직접 운영할 수 있는 서비스를 선보였다. 노출·클릭 수, 구매 매출, ROAS 등 성과도 확인할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "다만 이런 시도가 업계 전반의 구매 전환율 상승과 수익성 개선으로 이어질지는 지켜봐야 한다는 평가도 나온다."
+                "x": "Performance Max lets a dollar pulled from search land in another Google product. WPP Media expects generative search ad revenue to more than double next year to about $23 billion — “managed cannibalization,” in Kate Scott-Dawkins’ words."
               }
             ]
           }
         },
-        "en": {
-          "headline": "11st's AI ad cut its budget\nand still drew more views",
-          "body": "11st cut its budget 32% with a generative AI ad and still raised video views 111%.",
-          "mini_headline": "11st AI ad results",
+        "ko": {
+          "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
+          "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
+          "mini_headline": "검색 광고 축소, 승자는 Google",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "E-commerce companies are expanding AI (artificial intelligence) use across marketing, from ad production to placement. The photo is a generative AI image related to the article. [Photo=ChatGPT, each company]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "E-commerce companies are expanding their use of generative AI beyond product recommendations and search into marketing as a whole, including ad production and placement."
+                "x": "검색에도 슈링크플레이션 조짐이 보인다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔다. 그러나 유료 클릭 증가율은 직전 두 분기 각 13%에서 셋째 분기 8%로 꺾였다. 클릭당 가격은 그사이에도 올랐다. Alphabet 공시를 보면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
               },
               {
                 "t": "p",
-                "x": "In May, 11st used generative AI in its 'Grand 11 Day You Can't Take Your Eyes Off' ad to stage a premise in which Newton, Galileo and Archimedes get absorbed in Grand 11 Day even at their moments of discovery. The budget fell 32% from the previous year, yet video views rose 111% to 19 million, VTR was 2 times higher and SNS CTR 3 times higher."
+                "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "In August, Gmarket launched 'AI Product Ads', in which AI analyzes sales data and purchase tendencies to serve ads and automatically adjust bids. It runs in three modes: integrated, focused and self-managed."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11st said on the 9th that it won the grand prize in the 'AI Creative' category at the '2026 Korea Digital Advertising Awards.' [Photo=11st]"
+                "x": "Digiday 타운홀에 모인 에이전시 임원들 말로는 고객사가 검색 예산을 줄이지는 않는다. 다만 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다. 한 에이전시는 내년 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토 중이다."
               },
               {
                 "t": "p",
-                "x": "On the 9th, Cafe24 launched a service that lets online store operators run ChatGPT ads directly from their own store's admin screen. They can also check results such as impressions, clicks, purchase revenue and ROAS."
-              },
-              {
-                "t": "p",
-                "x": "Some observers say it remains to be seen whether these efforts will lead to higher purchase conversion rates and better profitability across the industry."
+                "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion에 이를 것으로 본다. Kate Scott-Dawkins는 이를 “관리된 잠식(managed cannibalization)”이라고 불렀다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "11番街のAI広告\n予算減でも再生増",
-          "body": "11番街は生成AI広告で予算を32%減らしながら、再生回数を111%伸ばした。",
-          "mini_headline": "11番街のAI広告の成果",
+          "headline": "検索広告は縮んでも\nGoogleは稼ぎ続ける",
+          "body": "Googleの有料クリックの伸びはQ3に8%へ鈍化したが、CPCsは上昇を続けた。",
+          "mini_headline": "検索広告は縮小、Googleは得をする",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "EC業界は広告制作・運用などマーケティング全般でAI(人工知能)の活用を広げている。写真は記事に関連する生成AI画像。[写真=ChatGPT、各社]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "EC業界は商品推薦や検索にとどまらず、広告の制作や運用などマーケティング全般に生成AIの活用を広げている。"
+                "x": "検索にシュリンクフレーションの兆しが見え始めている。AlphabetはGoogleでの検索数がここ五年で最も速いペースで伸びているとするが、有料クリックの伸びはそれ以前の二四半期でいずれも13%だったのが、第三四半期には8%に鈍化した。その一方でクリック単価は上がり続けた。Alphabetの開示資料によると、CPCの上昇率は第二四半期が3%、第三四半期が4%だった。"
               },
               {
                 "t": "p",
-                "x": "11番街は5月の「目が離せないグランド十一節」広告で、ニュートンやガリレオ、アルキメデスらが発見の瞬間にもグランド十一節に夢中になるという設定を生成AIで表現した。運用予算は前年比32%減ったが、動画再生回数は1900万回と111%増え、VTRは2倍、SNS CTRは3倍に高まった。"
+                "x": "AccuraCastのFarhad Divechaは「AI Overviewsでの広告の露出を見ると、広告主が競える枠はずっと少ない。つまり、目立つ数少ない枠の価格はずっと高くなる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Gマーケットは8月、AIが販売データと購買傾向を分析して広告を表示し、入札価格を自動調整する「AI Product Ads」を発売した。統合運用型・集中運用型・直接運用型の三つの方式で運用される。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11番街は「2026大韓民国デジタル広告大賞」で「AIクリエイティブ」部門の大賞を受賞したと9日に明らかにした。[写真=11番街]"
+                "x": "Digidayのタウンホールに参加したエージェンシー幹部らは、クライアントは検索予算を削っていないものの、多くの消費者が「広告をクリックせず」、AI Overviewsやオーガニックの検索結果から必要な情報を得ていると話した。あるエージェンシーは、来年クライアントの検索予算の約15%を別の用途に移すことを検討している。"
               },
               {
                 "t": "p",
-                "x": "Cafe24は9日、ショッピングモール事業者が自社モールの管理画面からChatGPT広告を直接運用できるサービスを発表した。表示・クリック数、購入売上、ROASなどの成果も確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "ただし、こうした取り組みが業界全体の購入転換率の上昇や収益性の改善につながるかは見守る必要があるとの評価も出ている。"
+                "x": "Performance Maxを使えば、検索から引き揚げた予算が別のGoogle製品に回る。WPP Mediaは、生成型検索の広告収入が来年には倍以上に増え、約$23 billion に達すると予測する。Kate Scott-Dawkinsの言葉を借りれば「管理されたカニバリゼーション(managed cannibalization)」だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "11街AI广告\n预算降而播放升",
-          "body": "11街借助生成式AI广告，在预算减少32%的同时将播放量提高了111%。",
-          "mini_headline": "11街AI广告成效",
+          "headline": "搜索广告缩水\nGoogle照样赚钱",
+          "body": "Google付费点击增速在Q3放缓至8%，而CPCs持续上涨。",
+          "mini_headline": "搜索广告缩水，Google受益",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "电商行业正在把AI（人工智能）的应用扩展到广告制作与投放等整个营销环节。图为与报道相关的生成式AI图片。[图片=ChatGPT，各公司]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "电商行业正把生成式AI的应用从商品推荐和搜索扩展到广告制作与投放等整个营销领域。"
+                "x": "搜索开始出现“缩水式通胀”的迹象。Alphabet称，Google搜索量正以五年来最快的速度增长，但付费点击增速在第三季度放缓至8%，而此前两个季度均为13%；与此同时，每次点击的价格持续攀升。Alphabet的财报文件显示，CPC在第二季度上涨3%，第三季度上涨4%。"
               },
               {
                 "t": "p",
-                "x": "11街在5月的“让人移不开眼的盛大十一节”广告中，用生成式AI呈现了牛顿、伽利略、阿基米德等人在发现的瞬间也沉迷于盛大十一节的设定。投放预算同比减少32%，但视频播放量达到1900万次，增长111%，VTR提高到2倍，SNS CTR提高到3倍。"
+                "x": "AccuraCast的Farhad Divecha说：“看看AI Overviews里的广告展示，广告主可竞争的空间少了很多，这意味着为数不多的优质曝光位置会贵得多。”"
               },
               {
                 "t": "p",
-                "x": "Gmarket于8月推出“AI Product Ads”，由AI分析销售数据和购买倾向来投放广告并自动调整出价，分为综合运营型、集中运营型和直接运营型三种方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11街于9日表示，其在“2026大韩民国数字广告大奖”中获得“AI创意”类别大奖。[图片=11街]"
+                "x": "在Digiday的一场座谈会上，代理商高管们表示，客户并没有削减搜索预算，但许多消费者“不点广告”，而是从AI Overviews和自然搜索结果中获取所需信息。某家代理商正考虑明年将一位客户约15%的搜索预算转投他处。"
               },
               {
                 "t": "p",
-                "x": "Cafe24于9日推出一项服务，让购物网站经营者可以在自家网站后台直接投放ChatGPT广告，并查看曝光与点击数、购买销售额、ROAS等成效。"
-              },
-              {
-                "t": "p",
-                "x": "不过也有评价认为，这些尝试能否带动全行业购买转化率上升和盈利能力改善，仍有待观察。"
+                "x": "借助Performance Max，从搜索中撤出的预算可以流向Google的其他产品。WPP Media预计，生成式搜索广告收入明年将翻倍有余，达到约$23 billion ——用Kate Scott-Dawkins的话说，这是“可控的自我蚕食”（managed cannibalization）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El anuncio con AI de 11st\ngastó menos y sumó vistas",
-          "body": "11st redujo un 32% su presupuesto con un anuncio de AI generativa y aun así aumentó un 111% sus reproducciones.",
-          "mini_headline": "Resultados del anuncio con AI de 11st",
+          "headline": "La búsqueda paga se encoge\ny Google sigue ganando",
+          "body": "El crecimiento de clics pagados de Google bajó al 8% en Q3 y los CPCs subieron, con menos espacio en AI Overviews.",
+          "mini_headline": "Menos anuncios, más ingresos para Google",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "El comercio electrónico amplía el uso de AI (inteligencia artificial) en todo el marketing, desde la producción hasta la difusión de anuncios. La foto es una imagen de AI generativa relacionada con el artículo. [Foto=ChatGPT, cada empresa]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "El sector del comercio electrónico está ampliando el uso de la AI generativa más allá de la recomendación de productos y la búsqueda, hacia todo el marketing, incluidas la producción y la difusión de anuncios."
+                "x": "La búsqueda empieza a mostrar signos de reduflación. Alphabet afirma que las búsquedas en Google crecen al ritmo más rápido en cinco años, pero el crecimiento de los clics pagados se frenó al 8% en el tercer trimestre, frente al 13% de cada uno de los dos anteriores, mientras el precio de cada clic siguió subiendo. Los informes de Alphabet sitúan ese aumento del CPC en el 3% en el segundo trimestre y el 4% en el tercero."
               },
               {
                 "t": "p",
-                "x": "En mayo, 11st recreó con AI generativa, en su anuncio 'El Grand 11 Day del que no puedes apartar la vista', una premisa en la que Newton, Galileo y Arquímedes se quedan absortos en el Grand 11 Day incluso en el momento de sus descubrimientos. El presupuesto se redujo un 32% frente al año anterior, pero las reproducciones del video subieron un 111%, hasta 19 millones; el VTR fue 2 veces mayor y el CTR en SNS, 3 veces mayor."
+                "x": "“Si se observa la presencia publicitaria en AI Overviews, hay mucho menos espacio por el que puedan competir los anunciantes, lo que significa que los pocos espacios de máxima visibilidad costarán mucho más”, dijo Farhad Divecha, de AccuraCast."
               },
               {
                 "t": "p",
-                "x": "En agosto, Gmarket lanzó 'AI Product Ads', con el que la AI analiza datos de ventas y hábitos de compra para mostrar anuncios y ajustar automáticamente las pujas. Funciona en tres modalidades: integrada, concentrada y directa."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11st anunció el día 9 que ganó el gran premio en la categoría 'Creatividad AI' de los 'Premios de Publicidad Digital de Corea 2026'. [Foto=11st]"
+                "x": "Ejecutivos de agencias en un encuentro de Digiday dijeron que los clientes no están recortando sus presupuestos de búsqueda, pero que muchos consumidores “no hacen clic en los anuncios” y obtienen lo que necesitan de AI Overviews y de los resultados orgánicos. Una agencia estudia trasladar el próximo año cerca del 15% del presupuesto de búsqueda de un cliente a otros canales."
               },
               {
                 "t": "p",
-                "x": "El día 9, Cafe24 presentó un servicio que permite a los operadores de tiendas en línea gestionar anuncios de ChatGPT directamente desde el panel de administración de su propia tienda. También pueden consultar resultados como impresiones, clics, ingresos por compras y ROAS."
-              },
-              {
-                "t": "p",
-                "x": "Aun así, algunos señalan que queda por ver si estos intentos se traducirán en mayores tasas de conversión de compra y en una mejor rentabilidad en todo el sector."
+                "x": "Performance Max permite que un dólar retirado de la búsqueda acabe en otro producto de Google. WPP Media prevé que los ingresos publicitarios de la búsqueda generativa se dupliquen con creces el próximo año, hasta unos 23 mil millones de dólares: una “canibalización gestionada”, en palabras de Kate Scott-Dawkins."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "11st's AI ad cut its budget\nand still drew more views",
-          "body": "11st cut its budget 32% with a generative AI ad and still raised video views 111%.",
-          "mini_headline": "11st AI ad results",
+        "ko": {
+          "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
+          "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
+          "mini_headline": "검색 광고 축소, 승자는 Google",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "E-commerce companies are expanding AI (artificial intelligence) use across marketing, from ad production to placement. The photo is a generative AI image related to the article. [Photo=ChatGPT, each company]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "E-commerce companies are expanding their use of generative AI beyond product recommendations and search into marketing as a whole, including ad production and placement."
+                "x": "검색에 슈링크플레이션 조짐이 보이기 시작했다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔지만, 유료 클릭 증가율은 직전 두 분기의 각 13%에서 셋째 분기 8%로 둔화했다. 그사이 클릭당 가격은 계속 올랐다. Alphabet 공시에 따르면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
               },
               {
                 "t": "p",
-                "x": "In May, 11st used generative AI in its 'Grand 11 Day You Can't Take Your Eyes Off' ad to stage a premise in which Newton, Galileo and Archimedes get absorbed in Grand 11 Day even at their moments of discovery. The budget fell 32% from the previous year, yet video views rose 111% to 19 million, VTR was 2 times higher and SNS CTR 3 times higher."
+                "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "In August, Gmarket launched 'AI Product Ads', in which AI analyzes sales data and purchase tendencies to serve ads and automatically adjust bids. It runs in three modes: integrated, focused and self-managed."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11st said on the 9th that it won the grand prize in the 'AI Creative' category at the '2026 Korea Digital Advertising Awards.' [Photo=11st]"
+                "x": "Digiday 타운홀에 모인 에이전시 임원들은 고객사가 검색 예산을 줄이지는 않지만, 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다고 말했다. 한 에이전시는 내년에 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토하고 있다."
               },
               {
                 "t": "p",
-                "x": "On the 9th, Cafe24 launched a service that lets online store operators run ChatGPT ads directly from their own store's admin screen. They can also check results such as impressions, clicks, purchase revenue and ROAS."
-              },
-              {
-                "t": "p",
-                "x": "Some observers say it remains to be seen whether these efforts will lead to higher purchase conversion rates and better profitability across the industry."
+                "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion 규모에 이를 것으로 내다본다. Kate Scott-Dawkins의 표현을 빌리면 “관리된 잠식(managed cannibalization)”이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "11番街のAI広告\n予算減でも再生増",
-          "body": "11番街は生成AI広告で予算を32%減らしながら、再生回数を111%伸ばした。",
-          "mini_headline": "11番街のAI広告の成果",
+          "headline": "検索広告は縮んでも\nGoogleは稼ぎ続ける",
+          "body": "Googleの有料クリックの伸びはQ3に8%へ鈍化したが、CPCsは上昇を続けた。",
+          "mini_headline": "検索広告は縮小、Googleは得をする",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "EC業界は広告制作・運用などマーケティング全般でAI(人工知能)の活用を広げている。写真は記事に関連する生成AI画像。[写真=ChatGPT、各社]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "EC業界は商品推薦や検索にとどまらず、広告の制作や運用などマーケティング全般に生成AIの活用を広げている。"
+                "x": "検索にシュリンクフレーションの兆しが見え始めている。AlphabetはGoogleでの検索数がここ五年で最も速いペースで伸びているとするが、有料クリックの伸びはそれ以前の二四半期でいずれも13%だったのが、第三四半期には8%に鈍化した。その一方でクリック単価は上がり続けた。Alphabetの開示資料によると、CPCの上昇率は第二四半期が3%、第三四半期が4%だった。"
               },
               {
                 "t": "p",
-                "x": "11番街は5月の「目が離せないグランド十一節」広告で、ニュートンやガリレオ、アルキメデスらが発見の瞬間にもグランド十一節に夢中になるという設定を生成AIで表現した。運用予算は前年比32%減ったが、動画再生回数は1900万回と111%増え、VTRは2倍、SNS CTRは3倍に高まった。"
+                "x": "AccuraCastのFarhad Divechaは「AI Overviewsでの広告の露出を見ると、広告主が競える枠はずっと少ない。つまり、目立つ数少ない枠の価格はずっと高くなる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Gマーケットは8月、AIが販売データと購買傾向を分析して広告を表示し、入札価格を自動調整する「AI Product Ads」を発売した。統合運用型・集中運用型・直接運用型の三つの方式で運用される。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11番街は「2026大韓民国デジタル広告大賞」で「AIクリエイティブ」部門の大賞を受賞したと9日に明らかにした。[写真=11番街]"
+                "x": "Digidayのタウンホールに参加したエージェンシー幹部らは、クライアントは検索予算を削っていないものの、多くの消費者が「広告をクリックせず」、AI Overviewsやオーガニックの検索結果から必要な情報を得ていると話した。あるエージェンシーは、来年クライアントの検索予算の約15%を別の用途に移すことを検討している。"
               },
               {
                 "t": "p",
-                "x": "Cafe24は9日、ショッピングモール事業者が自社モールの管理画面からChatGPT広告を直接運用できるサービスを発表した。表示・クリック数、購入売上、ROASなどの成果も確認できる。"
-              },
-              {
-                "t": "p",
-                "x": "ただし、こうした取り組みが業界全体の購入転換率の上昇や収益性の改善につながるかは見守る必要があるとの評価も出ている。"
+                "x": "Performance Maxを使えば、検索から引き揚げた予算が別のGoogle製品に回る。WPP Mediaは、生成型検索の広告収入が来年には倍以上に増え、約$23 billion に達すると予測する。Kate Scott-Dawkinsの言葉を借りれば「管理されたカニバリゼーション(managed cannibalization)」だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "11街AI广告\n预算降而播放升",
-          "body": "11街借助生成式AI广告，在预算减少32%的同时将播放量提高了111%。",
-          "mini_headline": "11街AI广告成效",
+          "headline": "搜索广告缩水\nGoogle照样赚钱",
+          "body": "Google付费点击增速在Q3放缓至8%，而CPCs持续上涨。",
+          "mini_headline": "搜索广告缩水，Google受益",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "电商行业正在把AI（人工智能）的应用扩展到广告制作与投放等整个营销环节。图为与报道相关的生成式AI图片。[图片=ChatGPT，各公司]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "电商行业正把生成式AI的应用从商品推荐和搜索扩展到广告制作与投放等整个营销领域。"
+                "x": "搜索开始出现“缩水式通胀”的迹象。Alphabet称，Google搜索量正以五年来最快的速度增长，但付费点击增速在第三季度放缓至8%，而此前两个季度均为13%；与此同时，每次点击的价格持续攀升。Alphabet的财报文件显示，CPC在第二季度上涨3%，第三季度上涨4%。"
               },
               {
                 "t": "p",
-                "x": "11街在5月的“让人移不开眼的盛大十一节”广告中，用生成式AI呈现了牛顿、伽利略、阿基米德等人在发现的瞬间也沉迷于盛大十一节的设定。投放预算同比减少32%，但视频播放量达到1900万次，增长111%，VTR提高到2倍，SNS CTR提高到3倍。"
+                "x": "AccuraCast的Farhad Divecha说：“看看AI Overviews里的广告展示，广告主可竞争的空间少了很多，这意味着为数不多的优质曝光位置会贵得多。”"
               },
               {
                 "t": "p",
-                "x": "Gmarket于8月推出“AI Product Ads”，由AI分析销售数据和购买倾向来投放广告并自动调整出价，分为综合运营型、集中运营型和直接运营型三种方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11街于9日表示，其在“2026大韩民国数字广告大奖”中获得“AI创意”类别大奖。[图片=11街]"
+                "x": "在Digiday的一场座谈会上，代理商高管们表示，客户并没有削减搜索预算，但许多消费者“不点广告”，而是从AI Overviews和自然搜索结果中获取所需信息。某家代理商正考虑明年将一位客户约15%的搜索预算转投他处。"
               },
               {
                 "t": "p",
-                "x": "Cafe24于9日推出一项服务，让购物网站经营者可以在自家网站后台直接投放ChatGPT广告，并查看曝光与点击数、购买销售额、ROAS等成效。"
-              },
-              {
-                "t": "p",
-                "x": "不过也有评价认为，这些尝试能否带动全行业购买转化率上升和盈利能力改善，仍有待观察。"
+                "x": "借助Performance Max，从搜索中撤出的预算可以流向Google的其他产品。WPP Media预计，生成式搜索广告收入明年将翻倍有余，达到约$23 billion ——用Kate Scott-Dawkins的话说，这是“可控的自我蚕食”（managed cannibalization）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El anuncio con AI de 11st\ngastó menos y sumó vistas",
-          "body": "11st redujo un 32% su presupuesto con un anuncio de AI generativa y aun así aumentó un 111% sus reproducciones.",
-          "mini_headline": "Resultados del anuncio con AI de 11st",
+          "headline": "La búsqueda paga se encoge\ny Google sigue ganando",
+          "body": "El crecimiento de clics pagados de Google bajó al 8% en Q3 y los CPCs subieron, con menos espacio en AI Overviews.",
+          "mini_headline": "Menos anuncios, más ingresos para Google",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-                "cap": "El comercio electrónico amplía el uso de AI (inteligencia artificial) en todo el marketing, desde la producción hasta la difusión de anuncios. La foto es una imagen de AI generativa relacionada con el artículo. [Foto=ChatGPT, cada empresa]"
+                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
               },
               {
                 "t": "p",
-                "x": "El sector del comercio electrónico está ampliando el uso de la AI generativa más allá de la recomendación de productos y la búsqueda, hacia todo el marketing, incluidas la producción y la difusión de anuncios."
+                "x": "La búsqueda empieza a mostrar signos de reduflación. Alphabet afirma que las búsquedas en Google crecen al ritmo más rápido en cinco años, pero el crecimiento de los clics pagados se frenó al 8% en el tercer trimestre, frente al 13% de cada uno de los dos anteriores, mientras el precio de cada clic siguió subiendo. Los informes de Alphabet sitúan ese aumento del CPC en el 3% en el segundo trimestre y el 4% en el tercero."
               },
               {
                 "t": "p",
-                "x": "En mayo, 11st recreó con AI generativa, en su anuncio 'El Grand 11 Day del que no puedes apartar la vista', una premisa en la que Newton, Galileo y Arquímedes se quedan absortos en el Grand 11 Day incluso en el momento de sus descubrimientos. El presupuesto se redujo un 32% frente al año anterior, pero las reproducciones del video subieron un 111%, hasta 19 millones; el VTR fue 2 veces mayor y el CTR en SNS, 3 veces mayor."
+                "x": "“Si se observa la presencia publicitaria en AI Overviews, hay mucho menos espacio por el que puedan competir los anunciantes, lo que significa que los pocos espacios de máxima visibilidad costarán mucho más”, dijo Farhad Divecha, de AccuraCast."
               },
               {
                 "t": "p",
-                "x": "En agosto, Gmarket lanzó 'AI Product Ads', con el que la AI analiza datos de ventas y hábitos de compra para mostrar anuncios y ajustar automáticamente las pujas. Funciona en tres modalidades: integrada, concentrada y directa."
-              },
-              {
-                "t": "img",
-                "src": "https://image.inews24.com/v1/e6527bba4f9d45.jpg",
-                "cap": "11st anunció el día 9 que ganó el gran premio en la categoría 'Creatividad AI' de los 'Premios de Publicidad Digital de Corea 2026'. [Foto=11st]"
+                "x": "Ejecutivos de agencias en un encuentro de Digiday dijeron que los clientes no están recortando sus presupuestos de búsqueda, pero que muchos consumidores “no hacen clic en los anuncios” y obtienen lo que necesitan de AI Overviews y de los resultados orgánicos. Una agencia estudia trasladar el próximo año cerca del 15% del presupuesto de búsqueda de un cliente a otros canales."
               },
               {
                 "t": "p",
-                "x": "El día 9, Cafe24 presentó un servicio que permite a los operadores de tiendas en línea gestionar anuncios de ChatGPT directamente desde el panel de administración de su propia tienda. También pueden consultar resultados como impresiones, clics, ingresos por compras y ROAS."
-              },
-              {
-                "t": "p",
-                "x": "Aun así, algunos señalan que queda por ver si estos intentos se traducirán en mayores tasas de conversión de compra y en una mejor rentabilidad en todo el sector."
+                "x": "Performance Max permite que un dólar retirado de la búsqueda acabe en otro producto de Google. WPP Media prevé que los ingresos publicitarios de la búsqueda generativa se dupliquen con creces el próximo año, hasta unos 23 mil millones de dólares: una “canibalización gestionada”, en palabras de Kate Scott-Dawkins."
               }
             ]
           }
@@ -1059,311 +999,321 @@
       }
     },
     {
-      "id": "modoo-ai-mileage-ads",
-      "source_lang": "ko",
+      "id": "dingell-medical-deepfakes-bill",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "정부 '모두의 AI'\n마일리지 보상 검토",
-      "body": "'모두의 AI'는 광고를 허용했지만 광고 위치와 데이터 활용 기준은 공개 전이다.",
-      "mini_headline": "모두의 AI 마일리지 보상",
+      "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
+      "body": "법안은 플랫폼에 AI 의사 복제물 표시·삭제를 의무화하고 피해자 소송도 허용한다.",
+      "mini_headline": "AI 의사 복제 광고, 소송 대상",
       "tool": "Marketing",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/it/12233047",
+      "source": "PPC Land",
+      "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "정부가 15일 정식 출시하는 전 국민 무료 AI 서비스 '모두의 AI'에 이용자 보상 모델을 접목하는 방안을 추진한다. 외산 AI 의존도를 낮추고 국민이 국산 AI를 고르게 하려는 유인책이다."
+            "t": "img",
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+            "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
           },
           {
             "t": "p",
-            "x": "과학기술정보통신부와 IT 업계에 따르면 정부는 AI 사용량이나 데이터 제공 여부에 따라 현금처럼 쓸 수 있는 마일리지 등을 쌓아주는 방안을 검토하고 있다. 적립 기준으로는 데이터 제공과 토큰 사용량 등이 거론되며, 쌓인 마일리지를 쇼핑몰 등 외부 판매처에서 쓰게 하는 방안도 거론된다."
+            "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 의료 제품을 팔거나 건강 정보를 전하는 데 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 쓰지 못하게 하는 법안이다."
           },
           {
             "t": "p",
-            "x": "이재명 대통령은 지난 1일 국무회의에서 \"데이터 배당을 해주는 게 어떨까. 많이 쓰면 경제적 혜택을 더 드리는 것\"이라고 말했다."
+            "x": "면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 꾸민 오디오, 비디오, 시청각 콘텐츠가 대상이다. 가상의 의사나 텍스트 전용 챗봇은 빠진다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
           },
           {
             "t": "p",
-            "x": "내년 사업 예산 2500억원은 지난 2일 국회 본회의에서 확정됐다. 정부는 엔비디아 GPU B200 약 2000장을 빌려 하루 이용자 1000만명을 감당할 수 있다고 보지만, AI 에이전트끼리 요청을 주고받으면 토큰 사용량이 수백 배로 불어날 수 있다."
+            "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시하고, 법 위반임을 알았거나 합리적으로 알 수 있었다면 삭제해야 한다. 삭제 기한은 법안에 없다. 집행은 FTC가 맡는다. 피해를 입은 개인은 연방 법원에서 플랫폼에 소송을 걸 수 있고, 분쟁 전 중재 조항으로도 이를 막지 못한다."
           },
           {
             "t": "p",
-            "x": "정부가 광고와 고도화 기능 유료화를 허용했지만, 광고를 어디에 얼마나 붙일지와 이용자 데이터를 광고에 쓸 수 있는지에 대한 기준은 아직 공개되지 않았다."
+            "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 이름을 올린 공동 발의자는 없다. 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "정부 '모두의 AI'\n마일리지 보상 검토",
-          "body": "'모두의 AI'는 광고를 허용했지만 광고 위치와 데이터 활용 기준은 공개 전이다.",
-          "mini_headline": "모두의 AI 마일리지 보상",
+        "en": {
+          "headline": "Bill targets AI clones\nof real doctors in ads",
+          "body": "The Stop Medical Deepfakes Act would make platforms label and remove AI replicas of doctors, and let harmed people sue.",
+          "mini_headline": "AI doctor-clone ads face suits",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "정부가 15일 정식 출시하는 전 국민 무료 AI 서비스 '모두의 AI'에 이용자 보상 모델을 접목하는 방안을 추진한다. 외산 AI 의존도를 낮추고 국민이 국산 AI를 고르게 하려는 유인책이다."
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingell bill would ban AI deepfakes of real doctors in health ads and let people sue platforms"
               },
               {
                 "t": "p",
-                "x": "과학기술정보통신부와 IT 업계에 따르면 정부는 AI 사용량이나 데이터 제공 여부에 따라 현금처럼 쓸 수 있는 마일리지 등을 쌓아주는 방안을 검토하고 있다. 적립 기준으로는 데이터 제공과 토큰 사용량 등이 거론되며, 쌓인 마일리지를 쇼핑몰 등 외부 판매처에서 쓰게 하는 방안도 거론된다."
+                "x": "Rep. Debbie Dingell (D-Mich.) introduced the Stop Medical Deepfakes Act (H.R. 11337) on December 10, 2026. The bill would prohibit AI-generated replicas of real, licensed physicians used to sell medical products or provide health information."
               },
               {
                 "t": "p",
-                "x": "이재명 대통령은 지난 1일 국무회의에서 \"데이터 배당을 해주는 게 어떨까. 많이 쓰면 경제적 혜택을 더 드리는 것\"이라고 말했다."
+                "x": "It covers audio, video, or audiovisual content that falsely shows a licensed physician endorsing a product or giving medical advice, but not invented doctors or text-only chatbots. Liability applies to knowing, reckless, or negligent conduct."
               },
               {
                 "t": "p",
-                "x": "내년 사업 예산 2500억원은 지난 2일 국회 본회의에서 확정됐다. 정부는 엔비디아 GPU B200 약 2000장을 빌려 하루 이용자 1000만명을 감당할 수 있다고 보지만, AI 에이전트끼리 요청을 주고받으면 토큰 사용량이 수백 배로 불어날 수 있다."
+                "x": "Platforms would need to label such content as AI-generated and remove it once they know or reasonably should know it violates the law; the bill sets no removal deadline. The FTC would enforce the law, and harmed individuals could sue platforms in federal court, with predispute arbitration clauses unable to block these suits."
               },
               {
                 "t": "p",
-                "x": "정부가 광고와 고도화 기능 유료화를 허용했지만, 광고를 어디에 얼마나 붙일지와 이용자 데이터를 광고에 쓸 수 있는지에 대한 기준은 아직 공개되지 않았다."
+                "x": "Clearly labeled satire or parody, bona fide news or research disclosed as synthetic, and content the physician authorized in writing are exempt. The bill has no listed cosponsors, the 119th Congress ends January 3, 2027, and the American Medical Association endorses it."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Government weighs mileage\nrewards for 'Everyone's AI'",
-          "body": "'Everyone's AI' allows ads, but rules on ad placement and use of user data have not yet been made public.",
-          "mini_headline": "'Everyone's AI' mileage rewards",
+        "ko": {
+          "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
+          "body": "법안은 플랫폼에 AI 의사 복제물 표시·삭제를 의무화하고 피해자 소송도 허용한다.",
+          "mini_headline": "AI 의사 복제 광고, 소송 대상",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The government is pushing to add a user reward model to 'Everyone's AI', a free AI service for all citizens that officially launches on the 15th. It is an incentive meant to reduce reliance on foreign AI and get people to choose domestic AI."
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
               },
               {
                 "t": "p",
-                "x": "According to the Ministry of Science and ICT and the IT industry, the government is considering giving users mileage, usable like cash, based on how much they use AI or whether they provide data. Data provision and token usage are among the criteria under discussion, and letting users spend accumulated mileage at outside retailers such as shopping malls has also been floated."
+                "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 의료 제품을 팔거나 건강 정보를 전하는 데 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 쓰지 못하게 하는 법안이다."
               },
               {
                 "t": "p",
-                "x": "At a Cabinet meeting on the 1st, President Lee Jae-myung said, \"How about paying a data dividend? It means giving more economic benefits to those who use it more.\""
+                "x": "면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 꾸민 오디오, 비디오, 시청각 콘텐츠가 대상이다. 가상의 의사나 텍스트 전용 챗봇은 빠진다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
               },
               {
                 "t": "p",
-                "x": "Next year's program budget of 2500억원 was finalized at a National Assembly plenary session on the 2nd. The government believes that renting about 2000 Nvidia GPU B200 chips will let it handle 10 million users a day, but token usage could balloon hundreds of times over when AI agents exchange requests with one another."
+                "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시하고, 법 위반임을 알았거나 합리적으로 알 수 있었다면 삭제해야 한다. 삭제 기한은 법안에 없다. 집행은 FTC가 맡는다. 피해를 입은 개인은 연방 법원에서 플랫폼에 소송을 걸 수 있고, 분쟁 전 중재 조항으로도 이를 막지 못한다."
               },
               {
                 "t": "p",
-                "x": "Although the government has allowed ads and paid premium features, it has not yet disclosed standards for where and how many ads will appear or whether user data can be used for advertising."
+                "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 이름을 올린 공동 발의자는 없다. 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "政府「みんなのAI」\nマイレージ還元を検討",
-          "body": "「みんなのAI」は広告を認めたが、掲載位置やデータ活用の基準は未公開だ。",
-          "mini_headline": "「みんなのAI」マイレージ還元",
+          "headline": "実在医師のAI複製\n広告を狙う法案",
+          "body": "法案はプラットフォームにAI医師の複製の表示と削除を求め、被害者の提訴も認める。",
+          "mini_headline": "AI医師クローン広告に訴訟リスク",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "政府は15日に正式公開する全国民向け無料AIサービス「みんなのAI」に、利用者への還元モデルを組み込む案を進めている。外国製AIへの依存を減らし、国民に国産AIを選んでもらうための誘因策だ。"
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingellの法案は、健康広告で実在の医師のAIディープフェイクを禁じ、プラットフォームを提訴できるようにする"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部とIT業界によると、政府はAIの使用量やデータ提供の有無に応じて、現金のように使えるマイレージなどを貯める案を検討している。積立基準としてはデータ提供やトークン使用量などが挙がっており、貯まったマイレージをショッピングモールなど外部の販売先で使えるようにする案も取り沙汰されている。"
+                "x": "Debbie Dingell下院議員(D-Mich.)は2026年12月10日、Stop Medical Deepfakes Act(H.R. 11337)を提出した。法案は、医療製品の販売や健康情報の提供に使われる、免許を持つ実在の医師のAI生成(AI-generated)の複製を禁じる。"
               },
               {
                 "t": "p",
-                "x": "李在明大統領は1日の国務会議で「データ配当をしてはどうか。たくさん使えば経済的な恩恵をより多く差し上げるということだ」と述べた。"
+                "x": "対象は、免許を持つ医師が製品を推奨したり医療上の助言をしたりしているかのように偽って見せる音声、動画、視聴覚コンテンツで、架空の医師やテキストのみのチャットボットは含まない。責任は、故意、無謀、過失による行為に適用される。"
               },
               {
                 "t": "p",
-                "x": "来年の事業予算2500억원は2日の国会本会議で確定した。政府はNVIDIAのGPU B200を約2000枚借りれば一日に1000万人の利用者に対応できるとみているが、AIエージェント同士がリクエストをやり取りすると、トークン使用量は数百倍に膨らみうる。"
+                "x": "プラットフォームはこうしたコンテンツをAI生成(AI-generated)と表示し、法律違反だと知った時点、または合理的に知り得た時点で削除しなければならない。削除期限は定めていない。執行はFTCが担い、被害を受けた個人は連邦裁判所でプラットフォームを提訴でき、紛争前の仲裁条項でこうした訴訟を妨げることはできない。"
               },
               {
                 "t": "p",
-                "x": "政府は広告や高度な機能の有料化を認めたが、広告をどこにどれだけ載せるのか、利用者データを広告に使えるのかについての基準はまだ公表されていない。"
+                "x": "明確に表示された風刺やパロディ、合成であると開示した正当な報道や研究、医師が書面で許可したコンテンツは対象外となる。共同提案者は記載されておらず、第119議会は2027年1月3日に閉会する。American Medical Association(米国医師会)は法案を支持している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "政府“全民AI”\n研究里程积分奖励",
-          "body": "“全民AI”已允许投放广告，但广告位置和数据使用标准尚未公布。",
-          "mini_headline": "“全民AI”里程积分奖励",
+          "headline": "法案剑指广告中\n真实医生的AI克隆",
+          "body": "该法案要求平台标注并删除医生的AI复制品，并允许受害者起诉。",
+          "mini_headline": "AI克隆医生广告或遭起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "政府正推动在15日正式上线的全民免费AI服务“全民AI”中引入用户奖励模式。这是一项旨在降低对外国AI的依赖、引导国民选择国产AI的激励措施。"
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingell的法案将禁止在健康广告中使用真实医生的AI深度伪造，并允许民众起诉平台"
               },
               {
                 "t": "p",
-                "x": "据科学技术信息通信部和IT业界消息，政府正在研究根据AI使用量或是否提供数据，为用户累积可像现金一样使用的里程积分等。积分标准包括数据提供和令牌使用量等，另有方案提出让用户在购物网站等外部商家使用累积的积分。"
+                "x": "众议员Debbie Dingell（D-Mich.）于2026年12月10日提出Stop Medical Deepfakes Act（H.R. 11337）。该法案将禁止用于销售医疗产品或提供健康信息的、有执照的真实医生的AI生成（AI-generated）复制品。"
               },
               {
                 "t": "p",
-                "x": "李在明总统1日在国务会议上表示：“给大家发数据红利怎么样？用得多就多给些经济上的好处。”"
+                "x": "法案涵盖虚假呈现执业医生为产品背书或提供医疗建议的音频、视频或视听内容，但不包括虚构的医生或纯文本聊天机器人。责任适用于明知、鲁莽或过失行为。"
               },
               {
                 "t": "p",
-                "x": "明年项目预算2500억원已于2日在国会全体会议上确定。政府认为租用约2000张英伟达GPU B200即可承载每天1000万名用户，但AI代理之间相互收发请求时，令牌使用量可能膨胀数百倍。"
+                "x": "平台须将此类内容标注为AI生成（AI-generated），并在知道或理应知道其违法后将其删除；法案未设定删除期限。该法由FTC执行，受害个人可在联邦法院起诉平台，争议前仲裁条款不能阻止此类诉讼。"
               },
               {
                 "t": "p",
-                "x": "政府虽已允许投放广告并对高级功能收费，但广告放在哪里、放多少，以及用户数据能否用于广告，相关标准仍未公布。"
+                "x": "明确标注的讽刺或戏仿作品、已披露为合成内容的真实新闻或研究，以及经医生书面授权的内容不受限制。该法案目前没有列出联署人，第119届国会将于2027年1月3日结束，American Medical Association（美国医学会）对法案表示支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gobierno estudia recompensas\ncon puntos para 'AI de Todos'",
-          "body": "'AI de Todos' admite publicidad, pero aún no se han publicado los criterios sobre su ubicación y el uso de datos.",
-          "mini_headline": "Recompensas en puntos de 'AI de Todos'",
+          "headline": "Proyecto apunta a clones de AI\nde médicos reales en anuncios",
+          "body": "La Stop Medical Deepfakes Act obligaría a etiquetar y retirar clones de médicos con AI y abriría la vía a demandas.",
+          "mini_headline": "Demandas contra clones médicos con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Gobierno impulsa un plan para incorporar un modelo de recompensas para usuarios a 'AI de Todos', el servicio gratuito de AI para toda la población que se lanza oficialmente el día 15. Es un incentivo para reducir la dependencia de la AI extranjera y lograr que los ciudadanos elijan AI nacional."
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "El proyecto de Dingell prohibiría los deepfakes con AI de médicos reales en anuncios de salud y permitiría demandar a las plataformas"
               },
               {
                 "t": "p",
-                "x": "Según el Ministerio de Ciencia y TIC y el sector IT, el Gobierno estudia otorgar puntos canjeables como dinero en efectivo según el uso de AI o la cesión de datos. Entre los criterios de acumulación se mencionan la aportación de datos y el consumo de tokens, y también se plantea que los puntos acumulados puedan usarse en comercios externos, como tiendas en línea."
+                "x": "La representante Debbie Dingell (D-Mich.) presentó la Stop Medical Deepfakes Act (H.R. 11337) el 10 de diciembre de 2026. El proyecto prohibiría las réplicas generadas con AI (AI-generated) de médicos reales y con licencia que se usen para vender productos médicos o dar información de salud."
               },
               {
                 "t": "p",
-                "x": "El presidente Lee Jae-myung dijo en la reunión del Consejo de Ministros del día 1: \"¿Qué tal si damos un dividendo de datos? Se trata de dar más beneficios económicos a quien más lo use\"."
+                "x": "Abarca el contenido de audio, video o audiovisual que muestre falsamente a un médico con licencia respaldando un producto o dando consejo médico, pero no a médicos inventados ni a chatbots solo de texto. La responsabilidad se aplica a conductas a sabiendas, temerarias o negligentes."
               },
               {
                 "t": "p",
-                "x": "El presupuesto del programa para el próximo año, de 2500억원, se aprobó el día 2 en el pleno de la Asamblea Nacional. El Gobierno calcula que, alquilando unas 2000 GPU B200 de Nvidia, podrá atender a 10 millones de usuarios diarios, pero el consumo de tokens podría multiplicarse por cientos si los agentes de AI se intercambian solicitudes."
+                "x": "Las plataformas tendrían que etiquetar ese contenido como generado con AI (AI-generated) y retirarlo en cuanto sepan o deban saber razonablemente que infringe la ley; el proyecto no fija plazo de retirada. La FTC aplicaría la ley, y las personas perjudicadas podrían demandar a las plataformas ante un tribunal federal, sin que las cláusulas de arbitraje previas a la disputa puedan impedir esas demandas."
               },
               {
                 "t": "p",
-                "x": "Aunque el Gobierno ha permitido la publicidad y el cobro por funciones avanzadas, aún no se han publicado los criterios sobre dónde y cuántos anuncios se mostrarán ni sobre si los datos de los usuarios podrán usarse con fines publicitarios."
+                "x": "Quedan exentos la sátira o parodia claramente etiquetadas, las noticias o investigaciones legítimas que declaren su carácter sintético y el contenido que el médico haya autorizado por escrito. El proyecto no tiene copatrocinadores registrados, el 119.º Congreso termina el 3 de enero de 2027 y la American Medical Association lo respalda."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Government weighs mileage\nrewards for 'Everyone's AI'",
-          "body": "'Everyone's AI' allows ads, but rules on ad placement and use of user data have not yet been made public.",
-          "mini_headline": "'Everyone's AI' mileage rewards",
+        "ko": {
+          "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
+          "body": "이 법안은 플랫폼이 AI 의사 복제물을 표시·삭제하고 피해자 소송도 허용한다.",
+          "mini_headline": "AI 의사 복제 광고, 소송 대상",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The government is pushing to add a user reward model to 'Everyone's AI', a free AI service for all citizens that officially launches on the 15th. It is an incentive meant to reduce reliance on foreign AI and get people to choose domestic AI."
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
               },
               {
                 "t": "p",
-                "x": "According to the Ministry of Science and ICT and the IT industry, the government is considering giving users mileage, usable like cash, based on how much they use AI or whether they provide data. Data provision and token usage are among the criteria under discussion, and letting users spend accumulated mileage at outside retailers such as shopping malls has also been floated."
+                "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 법안은 의료 제품 판매나 건강 정보 제공에 쓰이는, 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 금지한다."
               },
               {
                 "t": "p",
-                "x": "At a Cabinet meeting on the 1st, President Lee Jae-myung said, \"How about paying a data dividend? It means giving more economic benefits to those who use it more.\""
+                "x": "대상은 면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 보여 주는 오디오, 비디오, 시청각 콘텐츠다. 가상의 의사나 텍스트 전용 챗봇은 포함하지 않는다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
               },
               {
                 "t": "p",
-                "x": "Next year's program budget of 2500억원 was finalized at a National Assembly plenary session on the 2nd. The government believes that renting about 2000 Nvidia GPU B200 chips will let it handle 10 million users a day, but token usage could balloon hundreds of times over when AI agents exchange requests with one another."
+                "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시해야 하며, 법 위반임을 알았거나 합리적으로 알 수 있었을 때 삭제해야 한다. 법안에 삭제 기한은 없다. 법 집행은 FTC가 맡고, 피해를 입은 개인은 연방 법원에서 플랫폼을 상대로 소송할 수 있으며, 분쟁 전 중재 조항으로 이 소송을 막을 수 없다."
               },
               {
                 "t": "p",
-                "x": "Although the government has allowed ads and paid premium features, it has not yet disclosed standards for where and how many ads will appear or whether user data can be used for advertising."
+                "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 법안에 이름을 올린 공동 발의자는 없고, 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "政府「みんなのAI」\nマイレージ還元を検討",
-          "body": "「みんなのAI」は広告を認めたが、掲載位置やデータ活用の基準は未公開だ。",
-          "mini_headline": "「みんなのAI」マイレージ還元",
+          "headline": "実在医師のAI複製\n広告を狙う法案",
+          "body": "法案はプラットフォームにAI医師の複製の表示と削除を求め、被害者の提訴も認める。",
+          "mini_headline": "AI医師クローン広告に訴訟リスク",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "政府は15日に正式公開する全国民向け無料AIサービス「みんなのAI」に、利用者への還元モデルを組み込む案を進めている。外国製AIへの依存を減らし、国民に国産AIを選んでもらうための誘因策だ。"
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingellの法案は、健康広告で実在の医師のAIディープフェイクを禁じ、プラットフォームを提訴できるようにする"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部とIT業界によると、政府はAIの使用量やデータ提供の有無に応じて、現金のように使えるマイレージなどを貯める案を検討している。積立基準としてはデータ提供やトークン使用量などが挙がっており、貯まったマイレージをショッピングモールなど外部の販売先で使えるようにする案も取り沙汰されている。"
+                "x": "Debbie Dingell下院議員(D-Mich.)は2026年12月10日、Stop Medical Deepfakes Act(H.R. 11337)を提出した。法案は、医療製品の販売や健康情報の提供に使われる、免許を持つ実在の医師のAI生成(AI-generated)の複製を禁じる。"
               },
               {
                 "t": "p",
-                "x": "李在明大統領は1日の国務会議で「データ配当をしてはどうか。たくさん使えば経済的な恩恵をより多く差し上げるということだ」と述べた。"
+                "x": "対象は、免許を持つ医師が製品を推奨したり医療上の助言をしたりしているかのように偽って見せる音声、動画、視聴覚コンテンツで、架空の医師やテキストのみのチャットボットは含まない。責任は、故意、無謀、過失による行為に適用される。"
               },
               {
                 "t": "p",
-                "x": "来年の事業予算2500억원は2日の国会本会議で確定した。政府はNVIDIAのGPU B200を約2000枚借りれば一日に1000万人の利用者に対応できるとみているが、AIエージェント同士がリクエストをやり取りすると、トークン使用量は数百倍に膨らみうる。"
+                "x": "プラットフォームはこうしたコンテンツをAI生成(AI-generated)と表示し、法律違反だと知った時点、または合理的に知り得た時点で削除しなければならない。削除期限は定めていない。執行はFTCが担い、被害を受けた個人は連邦裁判所でプラットフォームを提訴でき、紛争前の仲裁条項でこうした訴訟を妨げることはできない。"
               },
               {
                 "t": "p",
-                "x": "政府は広告や高度な機能の有料化を認めたが、広告をどこにどれだけ載せるのか、利用者データを広告に使えるのかについての基準はまだ公表されていない。"
+                "x": "明確に表示された風刺やパロディ、合成であると開示した正当な報道や研究、医師が書面で許可したコンテンツは対象外となる。共同提案者は記載されておらず、第119議会は2027年1月3日に閉会する。American Medical Association(米国医師会)は法案を支持している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "政府“全民AI”\n研究里程积分奖励",
-          "body": "“全民AI”已允许投放广告，但广告位置和数据使用标准尚未公布。",
-          "mini_headline": "“全民AI”里程积分奖励",
+          "headline": "法案剑指广告中\n真实医生的AI克隆",
+          "body": "该法案要求平台标注并删除医生的AI复制品，并允许受害者起诉。",
+          "mini_headline": "AI克隆医生广告或遭起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "政府正推动在15日正式上线的全民免费AI服务“全民AI”中引入用户奖励模式。这是一项旨在降低对外国AI的依赖、引导国民选择国产AI的激励措施。"
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "Dingell的法案将禁止在健康广告中使用真实医生的AI深度伪造，并允许民众起诉平台"
               },
               {
                 "t": "p",
-                "x": "据科学技术信息通信部和IT业界消息，政府正在研究根据AI使用量或是否提供数据，为用户累积可像现金一样使用的里程积分等。积分标准包括数据提供和令牌使用量等，另有方案提出让用户在购物网站等外部商家使用累积的积分。"
+                "x": "众议员Debbie Dingell（D-Mich.）于2026年12月10日提出Stop Medical Deepfakes Act（H.R. 11337）。该法案将禁止用于销售医疗产品或提供健康信息的、有执照的真实医生的AI生成（AI-generated）复制品。"
               },
               {
                 "t": "p",
-                "x": "李在明总统1日在国务会议上表示：“给大家发数据红利怎么样？用得多就多给些经济上的好处。”"
+                "x": "法案涵盖虚假呈现执业医生为产品背书或提供医疗建议的音频、视频或视听内容，但不包括虚构的医生或纯文本聊天机器人。责任适用于明知、鲁莽或过失行为。"
               },
               {
                 "t": "p",
-                "x": "明年项目预算2500억원已于2日在国会全体会议上确定。政府认为租用约2000张英伟达GPU B200即可承载每天1000万名用户，但AI代理之间相互收发请求时，令牌使用量可能膨胀数百倍。"
+                "x": "平台须将此类内容标注为AI生成（AI-generated），并在知道或理应知道其违法后将其删除；法案未设定删除期限。该法由FTC执行，受害个人可在联邦法院起诉平台，争议前仲裁条款不能阻止此类诉讼。"
               },
               {
                 "t": "p",
-                "x": "政府虽已允许投放广告并对高级功能收费，但广告放在哪里、放多少，以及用户数据能否用于广告，相关标准仍未公布。"
+                "x": "明确标注的讽刺或戏仿作品、已披露为合成内容的真实新闻或研究，以及经医生书面授权的内容不受限制。该法案目前没有列出联署人，第119届国会将于2027年1月3日结束，American Medical Association（美国医学会）对法案表示支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gobierno estudia recompensas\ncon puntos para 'AI de Todos'",
-          "body": "'AI de Todos' admite publicidad, pero aún no se han publicado los criterios sobre su ubicación y el uso de datos.",
-          "mini_headline": "Recompensas en puntos de 'AI de Todos'",
+          "headline": "Proyecto apunta a clones de AI\nde médicos reales en anuncios",
+          "body": "La Stop Medical Deepfakes Act obligaría a etiquetar y retirar clones de médicos con AI y abriría la vía a demandas.",
+          "mini_headline": "Demandas contra clones médicos con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "El Gobierno impulsa un plan para incorporar un modelo de recompensas para usuarios a 'AI de Todos', el servicio gratuito de AI para toda la población que se lanza oficialmente el día 15. Es un incentivo para reducir la dependencia de la AI extranjera y lograr que los ciudadanos elijan AI nacional."
+                "t": "img",
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+                "cap": "El proyecto de Dingell prohibiría los deepfakes con AI de médicos reales en anuncios de salud y permitiría demandar a las plataformas"
               },
               {
                 "t": "p",
-                "x": "Según el Ministerio de Ciencia y TIC y el sector IT, el Gobierno estudia otorgar puntos canjeables como dinero en efectivo según el uso de AI o la cesión de datos. Entre los criterios de acumulación se mencionan la aportación de datos y el consumo de tokens, y también se plantea que los puntos acumulados puedan usarse en comercios externos, como tiendas en línea."
+                "x": "La representante Debbie Dingell (D-Mich.) presentó la Stop Medical Deepfakes Act (H.R. 11337) el 10 de diciembre de 2026. El proyecto prohibiría las réplicas generadas con AI (AI-generated) de médicos reales y con licencia que se usen para vender productos médicos o dar información de salud."
               },
               {
                 "t": "p",
-                "x": "El presidente Lee Jae-myung dijo en la reunión del Consejo de Ministros del día 1: \"¿Qué tal si damos un dividendo de datos? Se trata de dar más beneficios económicos a quien más lo use\"."
+                "x": "Abarca el contenido de audio, video o audiovisual que muestre falsamente a un médico con licencia respaldando un producto o dando consejo médico, pero no a médicos inventados ni a chatbots solo de texto. La responsabilidad se aplica a conductas a sabiendas, temerarias o negligentes."
               },
               {
                 "t": "p",
-                "x": "El presupuesto del programa para el próximo año, de 2500억원, se aprobó el día 2 en el pleno de la Asamblea Nacional. El Gobierno calcula que, alquilando unas 2000 GPU B200 de Nvidia, podrá atender a 10 millones de usuarios diarios, pero el consumo de tokens podría multiplicarse por cientos si los agentes de AI se intercambian solicitudes."
+                "x": "Las plataformas tendrían que etiquetar ese contenido como generado con AI (AI-generated) y retirarlo en cuanto sepan o deban saber razonablemente que infringe la ley; el proyecto no fija plazo de retirada. La FTC aplicaría la ley, y las personas perjudicadas podrían demandar a las plataformas ante un tribunal federal, sin que las cláusulas de arbitraje previas a la disputa puedan impedir esas demandas."
               },
               {
                 "t": "p",
-                "x": "Aunque el Gobierno ha permitido la publicidad y el cobro por funciones avanzadas, aún no se han publicado los criterios sobre dónde y cuántos anuncios se mostrarán ni sobre si los datos de los usuarios podrán usarse con fines publicitarios."
+                "x": "Quedan exentos la sátira o parodia claramente etiquetadas, las noticias o investigaciones legítimas que declaren su carácter sintético y el contenido que el médico haya autorizado por escrito. El proyecto no tiene copatrocinadores registrados, el 119.º Congreso termina el 3 de enero de 2027 y la American Medical Association lo respalda."
               }
             ]
           }
@@ -1371,15 +1321,15 @@
       }
     },
     {
-      "id": "wpp-cto-agentic-buying-commercial",
+      "id": "john-lewis-chatgpt-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
-      "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장은 아직 덜 여물었다고 봤다.",
-      "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
+      "headline": "John Lewis,\nChatGPT에 에이전트",
+      "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
+      "mini_headline": "ChatGPT 속 John Lewis 에이전트",
       "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+      "source": "Retail Gazette",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1387,197 +1337,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+            "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+            "cap": "John Lewis"
           },
           {
             "t": "p",
-            "x": "WPP의 구매 에이전트는 거래를 시작할 채비를 마쳤다. 문제는 상대할 시장이 아직 덜 자랐다는 점이다. CTO Stephan Pretorius는 남은 숙제가 거래 반대편의 퍼블리셔, 플랫폼, 프로세스에 있다고 본다."
+            "x": "자체 사이트에 AI 어시스턴트를 선보인 John Lewis가 이번에는 OpenAI와 손잡고 ChatGPT 안에 후원 에이전트를 들인다."
           },
           {
             "t": "p",
-            "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
+            "x": "John Lewis는 UK(영국) 소매업체 가운데 처음으로 OpenAI와 함께 ChatGPT 안에 후원 에이전트를 출시했다. 초기 테스트로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 노릇을 한다."
           },
           {
             "t": "p",
-            "x": "그는 2027년 중반이면 U.S.(미국), U.K.(영국), 독일에 걸쳐 상당수 퍼블리셔가 이 에이전트를 쓰고 2028년부터 에이전트 기반 미디어 구매가 본격화한다고 내다봤다. 에이전트는 아직 테스트 단계다. WPP는 내년 초 그간 얻은 교훈을 공유한다."
+            "x": "쇼핑객은 John Lewis 광고에서 ‘start chat’을 누르면 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산을 알려 주고 엄선된 추천 상품을 둘러본 뒤 johnlewis.com으로 넘어가 구매를 마치는 식이다."
           },
           {
             "t": "p",
-            "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 에이전트 구매는 결정이 \"네 밀리초 정도\"에 끝나는 프로그래매틱보다 직접 IO 거래에서 더 빨리 퍼질 것이라는 게 그의 전망이다."
+            "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했고, 크리스마스 전에 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 중에서 맞춤 추천을 해 준다."
           },
           {
             "t": "p",
-            "x": "Emarketer 전망으로는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고 개방형 agent-to-agent 구매는 2028년까지 $9 billion 규모를 넘어선다."
+            "x": "John Lewis 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "WPP says agentic buying\nis now a commercial problem",
-          "body": "WPP's CTO says its buying agent is ready to trade, but the market it's meant to trade with still needs developing.",
-          "mini_headline": "WPP: agentic buying is commercial",
+          "headline": "John Lewis tests a sponsored\nagent inside ChatGPT",
+          "body": "Shoppers who see a John Lewis ad in ChatGPT can tap 'start chat' to talk to its AI gifting agent before buying.",
+          "mini_headline": "John Lewis agent in ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPP's buying agent is ready to start trading. The market it's meant to trade with still needs developing, and CTO Stephan Pretorius puts what's left down to the publishers, platforms and processes on the other side of the deal."
+                "x": "John Lewis has not only launched its own on-site AI assistant, but will also partner with OpenAI to introduce a sponsored agent within ChatGPT."
               },
               {
                 "t": "p",
-                "x": "\"I think it's more commercial work than it is technical work at this point,\" he said. \"The stuff works right? I mean, it works now.\""
+                "x": "In a UK first, John Lewis is the first retailer to partner with OpenAI to launch a sponsored agent within ChatGPT. Available as part of an initial test, the feature acts as an AI-powered Christmas gifting companion inside ChatGPT."
               },
               {
                 "t": "p",
-                "x": "A significant number of publishers will be using the agent by the middle of 2027, he said, with full coverage in the U.S., the U.K. and Germany, and agentic media buying taking off from 2028. For now the agent is still a test; WPP will share what it has learned early next year."
+                "x": "When shoppers see a John Lewis ad, they can select ‘start chat’ to converse directly with the retailer’s AI representative, sharing details such as interests, age, and budget to explore curated recommendations before clicking through to johnlewis.com to complete their purchase."
               },
               {
                 "t": "p",
-                "x": "Agents \"do the to and fro that people would've have done over several weeks in a couple of minutes,\" Pretorius said. He expects agentic buying to take off faster in direct IO deals than in programmatic, where decisions take \"like four milliseconds.\""
+                "x": "John Lewis has also started testing its own conversational AI Assistant on its website with a small number of customers, expanding onto its app in the run up to Christmas. It gives tailored recommendations from across a range of over 300,000 products."
               },
               {
                 "t": "p",
-                "x": "Emarketer expects agentic media transactions to top $5 billion in 2027 and open agent-to-agent buying to exceed $9 billion by 2028."
+                "x": "Dom McBrien, chief digital and omnichannel officer at John Lewis, said it “marks an exciting step in our broader strategy to modernise how people discover products with us online.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
-          "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장은 아직 덜 여물었다고 봤다.",
-          "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
+          "headline": "John Lewis,\nChatGPT에 에이전트",
+          "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
+          "mini_headline": "ChatGPT 속 John Lewis 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPP의 구매 에이전트는 거래를 시작할 채비를 마쳤다. 문제는 상대할 시장이 아직 덜 자랐다는 점이다. CTO Stephan Pretorius는 남은 숙제가 거래 반대편의 퍼블리셔, 플랫폼, 프로세스에 있다고 본다."
+                "x": "자체 사이트에 AI 어시스턴트를 선보인 John Lewis가 이번에는 OpenAI와 손잡고 ChatGPT 안에 후원 에이전트를 들인다."
               },
               {
                 "t": "p",
-                "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
+                "x": "John Lewis는 UK(영국) 소매업체 가운데 처음으로 OpenAI와 함께 ChatGPT 안에 후원 에이전트를 출시했다. 초기 테스트로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 노릇을 한다."
               },
               {
                 "t": "p",
-                "x": "그는 2027년 중반이면 U.S.(미국), U.K.(영국), 독일에 걸쳐 상당수 퍼블리셔가 이 에이전트를 쓰고 2028년부터 에이전트 기반 미디어 구매가 본격화한다고 내다봤다. 에이전트는 아직 테스트 단계다. WPP는 내년 초 그간 얻은 교훈을 공유한다."
+                "x": "쇼핑객은 John Lewis 광고에서 ‘start chat’을 누르면 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산을 알려 주고 엄선된 추천 상품을 둘러본 뒤 johnlewis.com으로 넘어가 구매를 마치는 식이다."
               },
               {
                 "t": "p",
-                "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 에이전트 구매는 결정이 \"네 밀리초 정도\"에 끝나는 프로그래매틱보다 직접 IO 거래에서 더 빨리 퍼질 것이라는 게 그의 전망이다."
+                "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했고, 크리스마스 전에 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 중에서 맞춤 추천을 해 준다."
               },
               {
                 "t": "p",
-                "x": "Emarketer 전망으로는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고 개방형 agent-to-agent 구매는 2028년까지 $9 billion 규모를 넘어선다."
+                "x": "John Lewis 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "WPP、エージェント購買は\n今や商業上の課題",
-          "body": "WPPのCTOは、購買エージェントは準備済みだが取引相手の市場はまだ未成熟だと語った。",
-          "mini_headline": "WPP「エージェント購買は商業課題」",
+          "headline": "John Lewis、\nChatGPTにエージェント",
+          "body": "ChatGPTでJohn Lewisの広告を見た人は、AIギフト担当と会話できる。",
+          "mini_headline": "ChatGPT内にJohn Lewisのエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPPの購買エージェントは取引を始める準備ができている。だが取引相手となる市場はまだ発展途上で、CTOのStephan Pretoriusは、残る課題は取引の反対側にいるパブリッシャー、プラットフォーム、プロセスにあるとみている。"
+                "x": "John Lewisは自社サイトにAIアシスタントを導入しただけでなく、OpenAIと提携し、ChatGPT内にスポンサー付きエージェントも投入する。"
               },
               {
                 "t": "p",
-                "x": "「現時点では、技術的な作業よりも商業的な作業のほうが多いと思う」と彼は語った。「技術は動くよね? つまり、もう動いている」"
+                "x": "John LewisはUK(英国)で初めて、OpenAIと提携してChatGPT内にスポンサー付きエージェントを立ち上げる小売業者となった。初期テストの一環として提供されるこの機能は、ChatGPT内でAI搭載(AI-powered)のクリスマスギフト選びの相棒として働く。"
               },
               {
                 "t": "p",
-                "x": "彼によれば、2027年半ばまでにかなりの数のパブリッシャーがこのエージェントを使うようになり、U.S.、U.K.、ドイツを完全にカバーし、エージェントによるメディア購買は2028年から本格化する。現時点でエージェントはまだテスト段階で、WPPは来年初めに得られた知見を共有する予定だ。"
+                "x": "買い物客はJohn Lewisの広告を見ると「start chat」を選んで同社のAI担当者と直接会話でき、興味、年齢、予算といった情報を伝えて厳選されたおすすめを見たうえで、johnlewis.comに移って購入を完了する。"
               },
               {
                 "t": "p",
-                "x": "エージェントは「人が数週間かけて行っていたやり取りを数分でこなす」とPretoriusは言う。彼は、判断に「四ミリ秒ほど」しかかからないプログラマティックよりも、直接のIO取引でエージェント購買が早く広がるとみている。"
+                "x": "John Lewisは自社ウェブサイトでも少数の顧客を対象に独自の対話型AI Assistantのテストを始めており、クリスマスに向けてアプリにも広げる。300,000点を超える商品の中から、個々の客に合わせたおすすめを提示する。"
               },
               {
                 "t": "p",
-                "x": "Emarketerは、エージェントによるメディア取引が2027年に$5 billion を超え、オープンなagent-to-agent購買が2028年までに$9 billion を上回ると予測している。"
+                "x": "John Lewisのチーフ・デジタル&オムニチャネル・オフィサー、Dom McBrienは、これは「オンラインで人々が当社の商品を見つける方法を刷新する、より広い戦略における心躍る一歩だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "WPP：代理式采购\n已成商业问题",
-          "body": "WPP的CTO称其采购代理已可开始交易，但相应市场仍有待发展。",
-          "mini_headline": "WPP：代理式采购是商业问题",
+          "headline": "John Lewis在\nChatGPT试水赞助智能体",
+          "body": "在ChatGPT看到John Lewis广告的用户，可与其AI送礼智能体对话。",
+          "mini_headline": "John Lewis智能体入驻ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPP的采购代理已准备好开始交易。但它要对接的市场仍有待发展，CTO Stephan Pretorius认为，剩下的问题在于交易另一端的发布商、平台和流程。"
+                "x": "John Lewis不仅在自家网站推出了AI助手，还将与OpenAI合作，在ChatGPT中推出赞助智能体。"
               },
               {
                 "t": "p",
-                "x": "他说：“我认为现阶段商业层面的工作比技术层面的工作更多。技术是可行的，对吧？我是说，现在已经可行了。”"
+                "x": "John Lewis成为UK（英国）首家与OpenAI合作、在ChatGPT中推出赞助智能体的零售商。该功能作为初期测试的一部分上线，在ChatGPT内充当AI驱动（AI-powered）的圣诞送礼助手。"
               },
               {
                 "t": "p",
-                "x": "他表示，到2027年年中将有相当数量的发布商使用该代理，并全面覆盖U.S.、U.K.和德国，代理式媒体购买将从2028年起迅速发展。目前该代理仍处于测试阶段，WPP将在明年初分享其经验。"
+                "x": "购物者看到John Lewis广告时，可选择“start chat”，直接与该零售商的AI代表对话，提供兴趣、年龄和预算等信息，浏览精选推荐，再点击进入johnlewis.com完成购买。"
               },
               {
                 "t": "p",
-                "x": "Pretorius说，代理能“在几分钟内完成人们原本要花几周时间来回沟通的事情”。他预计，代理式采购在直接IO交易中的普及速度将快于程序化交易，因为后者的决策只需“大约四毫秒”。"
+                "x": "John Lewis还开始在官网上面向少量顾客测试自有的对话式AI Assistant，并将在圣诞节前扩展到应用程序。它可从超过300,000件商品中给出个性化推荐。"
               },
               {
                 "t": "p",
-                "x": "Emarketer预计，代理式媒体交易额将在2027年超过 $5 billion ，开放的agent-to-agent采购到2028年将超过 $9 billion 。"
+                "x": "John Lewis首席数字与全渠道官Dom McBrien表示，这“标志着我们更宏观战略中令人兴奋的一步，旨在让人们在网上发现我们商品的方式更加现代化”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "WPP: la compra con agentes\nya es un problema comercial",
-          "body": "El CTO de WPP dice que su agente de compra ya puede operar, pero el mercado con el que negociará aún no está maduro.",
-          "mini_headline": "WPP: la compra con agentes es comercial",
+          "headline": "John Lewis prueba un agente\npatrocinado dentro de ChatGPT",
+          "body": "Quien vea un anuncio de John Lewis en ChatGPT puede pulsar 'start chat' y hablar con su agente de AI antes de comprar.",
+          "mini_headline": "Agente de John Lewis en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "El agente de compra de WPP está listo para empezar a operar. El mercado con el que debe negociar aún tiene que desarrollarse, y el CTO Stephan Pretorius atribuye lo que falta a los editores, plataformas y procesos del otro lado de la operación."
+                "x": "John Lewis no solo ha lanzado su propio asistente de AI en su sitio web, sino que también se asociará con OpenAI para introducir un agente patrocinado dentro de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "\"Creo que en este punto es más trabajo comercial que técnico\", dijo. \"La tecnología funciona, ¿no? Quiero decir, ya funciona\"."
+                "x": "En una primicia para UK, John Lewis es el primer minorista que se asocia con OpenAI para lanzar un agente patrocinado dentro de ChatGPT. Disponible como parte de una prueba inicial, la función actúa como un acompañante impulsado por AI (AI-powered) para elegir regalos de Navidad dentro de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "Según él, un número considerable de editores usará el agente a mediados de 2027, con cobertura total en U.S., U.K. y Alemania, y la compra de medios con agentes despegará a partir de 2028. Por ahora el agente sigue en pruebas; WPP compartirá lo aprendido a principios del próximo año."
+                "x": "Cuando los compradores ven un anuncio de John Lewis, pueden seleccionar ‘start chat’ para conversar directamente con el representante de AI del minorista y compartir datos como intereses, edad y presupuesto para explorar recomendaciones seleccionadas antes de pasar a johnlewis.com y completar su compra."
               },
               {
                 "t": "p",
-                "x": "Los agentes \"hacen en un par de minutos el ir y venir que a las personas les habría llevado varias semanas\", dijo Pretorius. Prevé que la compra con agentes despegue más rápido en los acuerdos IO directos que en la programática, donde las decisiones tardan \"unos cuatro milisegundos\"."
+                "x": "John Lewis también ha empezado a probar su propio AI Assistant conversacional en su sitio web con un pequeño número de clientes, y lo ampliará a su app en las semanas previas a Navidad. Ofrece recomendaciones personalizadas entre más de 300,000 productos."
               },
               {
                 "t": "p",
-                "x": "Emarketer prevé que las transacciones de medios con agentes superen los 5 mil millones de dólares en 2027 y que la compra abierta agent-to-agent supere los 9 mil millones de dólares para 2028."
+                "x": "Dom McBrien, director digital y omnicanal de John Lewis, afirmó que esto “marca un paso emocionante en nuestra estrategia más amplia para modernizar la forma en que las personas descubren productos con nosotros en línea”."
               }
             ]
           }
@@ -1585,137 +1541,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "WPP \"에이전트 구매,\n이제 상업적 문제\"",
-          "body": "WPP CTO는 구매 에이전트는 준비됐지만 거래 시장이 아직 미성숙하다고 했다.",
-          "mini_headline": "WPP \"에이전트 구매는 상업 과제\"",
+          "headline": "John Lewis,\nChatGPT에 에이전트",
+          "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
+          "mini_headline": "ChatGPT 속 John Lewis 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPP의 구매 에이전트는 거래를 시작할 준비가 됐다. 다만 거래 상대가 될 시장은 아직 더 발전해야 하며, CTO Stephan Pretorius는 남은 과제를 거래 반대편에 있는 퍼블리셔, 플랫폼, 프로세스의 몫으로 본다."
+                "x": "John Lewis는 자체 사이트에 AI 어시스턴트를 선보인 데 이어, OpenAI와 손잡고 ChatGPT 안에 후원 에이전트도 들인다."
               },
               {
                 "t": "p",
-                "x": "그는 \"지금 시점에서는 기술적인 일보다 상업적인 일이 더 많다고 생각한다\"며 \"기술은 작동한다. 그러니까, 이제는 작동한다\"고 말했다."
+                "x": "UK(영국)에서 처음으로, John Lewis는 OpenAI와 협력해 ChatGPT 안에 후원 에이전트를 출시하는 첫 소매업체가 됐다. 초기 테스트의 일환으로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 역할을 한다."
               },
               {
                 "t": "p",
-                "x": "그는 2027년 중반까지 상당수 퍼블리셔가 이 에이전트를 쓰게 되고, U.S.(미국), U.K.(영국), 독일을 모두 아우르며, 2028년부터 에이전트 기반 미디어 구매가 본격화할 것이라고 했다. 에이전트는 아직 테스트 단계이며, WPP는 내년 초 그동안 얻은 교훈을 공유할 예정이다."
+                "x": "쇼핑객은 John Lewis 광고를 보면 ‘start chat’을 눌러 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산 같은 정보를 알려 주고 엄선된 추천 상품을 살펴본 뒤 johnlewis.com으로 넘어가 구매를 마치면 된다."
               },
               {
                 "t": "p",
-                "x": "Pretorius는 에이전트가 \"사람이 몇 주에 걸쳐 주고받았을 협상을 몇 분 만에 해낸다\"고 말했다. 그는 결정이 \"네 밀리초 정도\"에 이뤄지는 프로그래매틱보다 직접 IO 거래에서 에이전트 구매가 더 빨리 확산할 것으로 본다."
+                "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했으며, 크리스마스를 앞두고 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 가운데서 맞춤 추천을 제공한다."
               },
               {
                 "t": "p",
-                "x": "Emarketer는 에이전트 기반 미디어 거래가 2027년 $5 billion 규모를 넘고, 개방형 agent-to-agent 구매가 2028년까지 $9 billion 규모를 넘어설 것으로 전망한다."
+                "x": "John Lewis의 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "WPP、エージェント購買は\n今や商業上の課題",
-          "body": "WPPのCTOは、購買エージェントは準備済みだが取引相手の市場はまだ未成熟だと語った。",
-          "mini_headline": "WPP「エージェント購買は商業課題」",
+          "headline": "John Lewis、\nChatGPTにエージェント",
+          "body": "ChatGPTでJohn Lewisの広告を見た人は、AIギフト担当と会話できる。",
+          "mini_headline": "ChatGPT内にJohn Lewisのエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPPの購買エージェントは取引を始める準備ができている。だが取引相手となる市場はまだ発展途上で、CTOのStephan Pretoriusは、残る課題は取引の反対側にいるパブリッシャー、プラットフォーム、プロセスにあるとみている。"
+                "x": "John Lewisは自社サイトにAIアシスタントを導入しただけでなく、OpenAIと提携し、ChatGPT内にスポンサー付きエージェントも投入する。"
               },
               {
                 "t": "p",
-                "x": "「現時点では、技術的な作業よりも商業的な作業のほうが多いと思う」と彼は語った。「技術は動くよね? つまり、もう動いている」"
+                "x": "John LewisはUK(英国)で初めて、OpenAIと提携してChatGPT内にスポンサー付きエージェントを立ち上げる小売業者となった。初期テストの一環として提供されるこの機能は、ChatGPT内でAI搭載(AI-powered)のクリスマスギフト選びの相棒として働く。"
               },
               {
                 "t": "p",
-                "x": "彼によれば、2027年半ばまでにかなりの数のパブリッシャーがこのエージェントを使うようになり、U.S.、U.K.、ドイツを完全にカバーし、エージェントによるメディア購買は2028年から本格化する。現時点でエージェントはまだテスト段階で、WPPは来年初めに得られた知見を共有する予定だ。"
+                "x": "買い物客はJohn Lewisの広告を見ると「start chat」を選んで同社のAI担当者と直接会話でき、興味、年齢、予算といった情報を伝えて厳選されたおすすめを見たうえで、johnlewis.comに移って購入を完了する。"
               },
               {
                 "t": "p",
-                "x": "エージェントは「人が数週間かけて行っていたやり取りを数分でこなす」とPretoriusは言う。彼は、判断に「四ミリ秒ほど」しかかからないプログラマティックよりも、直接のIO取引でエージェント購買が早く広がるとみている。"
+                "x": "John Lewisは自社ウェブサイトでも少数の顧客を対象に独自の対話型AI Assistantのテストを始めており、クリスマスに向けてアプリにも広げる。300,000点を超える商品の中から、個々の客に合わせたおすすめを提示する。"
               },
               {
                 "t": "p",
-                "x": "Emarketerは、エージェントによるメディア取引が2027年に$5 billion を超え、オープンなagent-to-agent購買が2028年までに$9 billion を上回ると予測している。"
+                "x": "John Lewisのチーフ・デジタル&オムニチャネル・オフィサー、Dom McBrienは、これは「オンラインで人々が当社の商品を見つける方法を刷新する、より広い戦略における心躍る一歩だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "WPP：代理式采购\n已成商业问题",
-          "body": "WPP的CTO称其采购代理已可开始交易，但相应市场仍有待发展。",
-          "mini_headline": "WPP：代理式采购是商业问题",
+          "headline": "John Lewis在\nChatGPT试水赞助智能体",
+          "body": "在ChatGPT看到John Lewis广告的用户，可与其AI送礼智能体对话。",
+          "mini_headline": "John Lewis智能体入驻ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "WPP的采购代理已准备好开始交易。但它要对接的市场仍有待发展，CTO Stephan Pretorius认为，剩下的问题在于交易另一端的发布商、平台和流程。"
+                "x": "John Lewis不仅在自家网站推出了AI助手，还将与OpenAI合作，在ChatGPT中推出赞助智能体。"
               },
               {
                 "t": "p",
-                "x": "他说：“我认为现阶段商业层面的工作比技术层面的工作更多。技术是可行的，对吧？我是说，现在已经可行了。”"
+                "x": "John Lewis成为UK（英国）首家与OpenAI合作、在ChatGPT中推出赞助智能体的零售商。该功能作为初期测试的一部分上线，在ChatGPT内充当AI驱动（AI-powered）的圣诞送礼助手。"
               },
               {
                 "t": "p",
-                "x": "他表示，到2027年年中将有相当数量的发布商使用该代理，并全面覆盖U.S.、U.K.和德国，代理式媒体购买将从2028年起迅速发展。目前该代理仍处于测试阶段，WPP将在明年初分享其经验。"
+                "x": "购物者看到John Lewis广告时，可选择“start chat”，直接与该零售商的AI代表对话，提供兴趣、年龄和预算等信息，浏览精选推荐，再点击进入johnlewis.com完成购买。"
               },
               {
                 "t": "p",
-                "x": "Pretorius说，代理能“在几分钟内完成人们原本要花几周时间来回沟通的事情”。他预计，代理式采购在直接IO交易中的普及速度将快于程序化交易，因为后者的决策只需“大约四毫秒”。"
+                "x": "John Lewis还开始在官网上面向少量顾客测试自有的对话式AI Assistant，并将在圣诞节前扩展到应用程序。它可从超过300,000件商品中给出个性化推荐。"
               },
               {
                 "t": "p",
-                "x": "Emarketer预计，代理式媒体交易额将在2027年超过 $5 billion ，开放的agent-to-agent采购到2028年将超过 $9 billion 。"
+                "x": "John Lewis首席数字与全渠道官Dom McBrien表示，这“标志着我们更宏观战略中令人兴奋的一步，旨在让人们在网上发现我们商品的方式更加现代化”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "WPP: la compra con agentes\nya es un problema comercial",
-          "body": "El CTO de WPP dice que su agente de compra ya puede operar, pero el mercado con el que negociará aún no está maduro.",
-          "mini_headline": "WPP: la compra con agentes es comercial",
+          "headline": "John Lewis prueba un agente\npatrocinado dentro de ChatGPT",
+          "body": "Quien vea un anuncio de John Lewis en ChatGPT puede pulsar 'start chat' y hablar con su agente de AI antes de comprar.",
+          "mini_headline": "Agente de John Lewis en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+                "cap": "John Lewis"
               },
               {
                 "t": "p",
-                "x": "El agente de compra de WPP está listo para empezar a operar. El mercado con el que debe negociar aún tiene que desarrollarse, y el CTO Stephan Pretorius atribuye lo que falta a los editores, plataformas y procesos del otro lado de la operación."
+                "x": "John Lewis no solo ha lanzado su propio asistente de AI en su sitio web, sino que también se asociará con OpenAI para introducir un agente patrocinado dentro de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "\"Creo que en este punto es más trabajo comercial que técnico\", dijo. \"La tecnología funciona, ¿no? Quiero decir, ya funciona\"."
+                "x": "En una primicia para UK, John Lewis es el primer minorista que se asocia con OpenAI para lanzar un agente patrocinado dentro de ChatGPT. Disponible como parte de una prueba inicial, la función actúa como un acompañante impulsado por AI (AI-powered) para elegir regalos de Navidad dentro de ChatGPT."
               },
               {
                 "t": "p",
-                "x": "Según él, un número considerable de editores usará el agente a mediados de 2027, con cobertura total en U.S., U.K. y Alemania, y la compra de medios con agentes despegará a partir de 2028. Por ahora el agente sigue en pruebas; WPP compartirá lo aprendido a principios del próximo año."
+                "x": "Cuando los compradores ven un anuncio de John Lewis, pueden seleccionar ‘start chat’ para conversar directamente con el representante de AI del minorista y compartir datos como intereses, edad y presupuesto para explorar recomendaciones seleccionadas antes de pasar a johnlewis.com y completar su compra."
               },
               {
                 "t": "p",
-                "x": "Los agentes \"hacen en un par de minutos el ir y venir que a las personas les habría llevado varias semanas\", dijo Pretorius. Prevé que la compra con agentes despegue más rápido en los acuerdos IO directos que en la programática, donde las decisiones tardan \"unos cuatro milisegundos\"."
+                "x": "John Lewis también ha empezado a probar su propio AI Assistant conversacional en su sitio web con un pequeño número de clientes, y lo ampliará a su app en las semanas previas a Navidad. Ofrece recomendaciones personalizadas entre más de 300,000 productos."
               },
               {
                 "t": "p",
-                "x": "Emarketer prevé que las transacciones de medios con agentes superen los 5 mil millones de dólares en 2027 y que la compra abierta agent-to-agent supere los 9 mil millones de dólares para 2028."
+                "x": "Dom McBrien, director digital y omnicanal de John Lewis, afirmó que esto “marca un paso emocionante en nuestra estrategia más amplia para modernizar la forma en que las personas descubren productos con nosotros en línea”."
               }
             ]
           }

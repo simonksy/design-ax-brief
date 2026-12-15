@@ -22317,6 +22317,134 @@
           "x": "Google은 블로그 게시물에서 AI 영상·아바타 플랫폼 HeyGen도 SynthID를 쓰기 시작한다고 밝혔다. Google Cloud는 목요일부터 이미지용 Verify AI API를 정식 출시한다. Verify AI는 이미지 픽셀에서 생성형 AI 특징을 살피고, “암호화 디지털 서명, 인증된 서명 주체, 모델명, 기록된 편집 이력”을 담은 C2PA 메타데이터도 점검한다."
         }
       ]
+    },
+    "design/figma-community-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "이제 Figma Community에서 추천 커넥터를 둘러보고 검색할 수 있다. 커넥터를 연결하면 평소 쓰는 도구의 맥락을 Figma Design, FigJam, Slides, Specs, Make 어디서든 에이전트 작업에 끌어올 수 있다. 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓과 PRs를 불러와 작업에 반영하고, 반대로 Figma에서 각 도구로 업데이트를 바로 보낸다."
+        },
+        {
+          "t": "p",
+          "x": "Community에서 커넥터를 써 보려면 커넥터 페이지에서 Try in을 누르고 사용할 Figma 파일을 고르면 된다. 처음 쓰는 커넥터라면 해당 서비스에 로그인해 계정부터 연결한다."
+        },
+        {
+          "t": "p",
+          "x": "Figma 파일 안 에이전트 채팅에서도 커넥터를 찾아 추가할 수 있다. + 버튼을 누르고 Connectors를 고른 뒤 Manage를 클릭하면 된다."
+        }
+      ]
+    },
+    "design/seed3d-3-bytedance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance에 따르면 Seed3D 3.0은 최대 4K 지오메트리와 8K 텍스처의 3D 객체를 생성하며, 산업 디자인과 물리 시뮬레이션 같은 실무 워크플로를 노린다. 디테일 수준은 초기 디자인부터 3D 프린팅용 모델까지 다섯 단계 중에서 고르고, 참조 이미지 한 장에서 여섯 장으로 객체의 형태와 색상, 패턴을 조절한다. 빛에 사실적으로 반응하는 재질도 만든다. ByteDance는 전문가 120명이 참여한 내부 테스트에서 Seed3D 3.0이 비교 대상 모델들을 지오메트리와 텍스처 모두에서 앞섰다고 밝혔다."
+        },
+        {
+          "t": "video",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Seed3D 3.0은 복잡한 객체를 부품 단위로 쪼개고, 부품마다 빈틈없이 닫힌 표면을 만든다고 ByteDance는 설명한다. 각 부품을 따로 편집한 뒤 제자리에 정확히 다시 끼울 수 있다. 그래서 시스템은 AI 에이전트로 질량과 마찰, 관절을 더해 로봇 테스트에 곧장 쓸 시뮬레이션 모델을 만든다. 다만 Seed3D 3.0은 얼굴, 아주 작은 글자, 폴리곤 수가 적은 모델에 아직 약하다고 ByteDance는 인정했다. 단순한 모델을 생성하는 기능은 개발 중이다."
+        },
+        {
+          "t": "p",
+          "x": "Seed3D 3.0은 Jimeng에서 써 볼 수 있다. ByteDance는 Volcengine으로 제공할 API를 발표했지만 출시일과 가격은 밝히지 않았다. Scenario 같은 외부 업체는 이미 이 모델을 API로 내놓았다."
+        }
+      ]
+    },
+    "design/claude-phone-widgets": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "다음 회의 메모나 출시 전 남은 작업처럼 휴대폰에서 바로 확인하고 싶은 내용을 이제 개인 위젯으로 만들 수 있다. 무엇을 보고 싶은지, 어떤 모습이면 좋을지 Claude에게 말하기만 하면 된다. Claude는 연결된 앱에서 세부 정보를 가져오고, 고치고 싶은 부분은 요청하면 바뀐다. 위젯은 Pro, Max, Ultra 플랜에서 베타로 제공된다."
+        },
+        {
+          "t": "video",
+          "yt": "Vyf_xvsn4Os"
+        },
+        {
+          "t": "p",
+          "x": "회의 준비. “다음 회의와 그 회의에 필요한 정보, 참가 버튼을 담은 Home Screen 위젯을 만들어 줘.”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+          "cap": "Join 버튼이 달린 다음 회의 위젯"
+        },
+        {
+          "t": "p",
+          "x": "출시 카운트다운. “1월 14일 출시까지 남은 날을 세고, 남은 일인 QA, 가격 페이지, 보도 자료 키트를 보여 주는 Home Screen 위젯을 만들어 줘.”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+          "cap": "출시까지 31일 남았다고 알리고 남은 작업 세 개를 띄운 카운트다운 위젯"
+        },
+        {
+          "t": "p",
+          "x": "위젯마다 Claude에 연결한 앱 하나나 사용자가 승인한 웹사이트를 쓸 수 있다. Claude 앱을 닫아도 위젯은 계속 업데이트되며, 보통 15~60분마다 새로 고침된다. Android에서는 목록을 스크롤하거나 위젯에 바로 입력할 수 있고, 배경화면에 맞춰 위젯을 꾸밀 수도 있다. iOS 26.4 이상 또는 Android 12 이상이 필요하다."
+        }
+      ]
+    },
+    "design/supernova-figma-to-code-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+        },
+        {
+          "t": "p",
+          "x": "Supernova가 통제된 조건에서 직접 진행한 화면 감사에서, Figma MCP로 받은 가공 전 Figma 컨텍스트는 design-system 계약 16개 중 0개를 해결했다. 컴포넌트를 모두 처음부터 다시 만들면서 하드코딩된 hex·픽셀 리터럴을 16개나 쏟아냈다. 부분적인 Figma Code Connect 템플릿을 더하자 해결된 계약이 16개 중 4개로 늘었지만, 원시 리터럴 10개가 여전히 남았고 @acme/ui 컴포넌트 2개가 빠졌다. 프레임 컨텍스트를 Supernova MCP와 함께 쓰자 16개 중 16개 계약이 모두 해결됐다고 Supernova는 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Supernova는 정식 컴포넌트 네 개, 사용 중단된 컴포넌트 한 개, 시맨틱 CSS 커스텀 속성 여덟 개로 이뤄진 TypeScript·React 픽스처(Team Access & Billing Settings Drawer)를 만들고, 문서화된 서버 페이로드를 기준으로 세 구성을 감사했다. 이번 감사는 실시간 multi-run LLM 샘플링이 아니라 4-component 픽스처 하나를 테스트한 결과이며, 다른 모델을 쓰거나 Code Connect를 전부 적용하면 수치가 달라진다고 Supernova는 덧붙였다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+          "cap": "16개 계약을 기준으로 Figma MCP, Code Connect+Figma MCP, Supernova MCP를 비교한 Supernova 자료"
+        },
+        {
+          "t": "p",
+          "x": "모든 구현은 tsc --noEmit에서 TypeScript 오류 하나 없이 컴파일됐다. Supernova는 표준 CI 타입 검사만으로는 하드코딩된 스타일 드리프트를 전혀 잡지 못한다는 사실이 이 결과로 드러났다고 설명한다. 그래서 Supernova는 디자이너가 그린 것은 Figma MCP로, 코드베이스가 허용하는 것은 Supernova MCP로 확인하도록 둘을 함께 쓰라고 권한다."
+        }
+      ]
+    },
+    "design/chaos-finch-enscape": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 밝히지 않았다. Chaos는 올가을에도 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals를 인수한 바 있다."
+        },
+        {
+          "t": "p",
+          "x": "지금의 Finch는 고객 브리프와 설계사무소가 쌓아 온 도면·표준을 받아 건축 설계안을 만든다. 이렇게 나온 안은 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 대조된다."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Chaos는 Enscape를 중심으로 검토·시각화·납품 도구를 갖춰 왔고, Finch는 그 앞에 첫 단계인 건물의 형태 잡기를 더한다."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+          "cap": "타워 프로젝트의 세대 구성을 3D 모델로 보여주는 Finch 화면."
+        },
+        {
+          "t": "p",
+          "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,31 @@
-{"date":"2026-12-14","section":"marketing","media":[
-{"id":"amazon-ads-mcp-audiences-delete","type":"image","src":"pipeline/media/amazon-ads-mcp-audiences-delete.jpg"},
-{"id":"iab-content-taxonomy-32-draft","type":"image","src":"pipeline/media/iab-content-taxonomy-32-draft.jpg"},
-{"id":"11st-ai-ad-grand-sale","type":"svg"},
-{"id":"modoo-ai-mileage-ads","type":"svg"},
-{"id":"wpp-cto-agentic-buying-commercial","type":"image","src":"pipeline/media/wpp-cto-agentic-buying-commercial.jpg"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "marketing",
+  "media": [
+    {
+      "id": "gemini-shopping-agent-launch",
+      "type": "image",
+      "src": "pipeline/media/gemini-shopping-agent-launch.jpg"
+    },
+    {
+      "id": "muse-art-of-tea-conversions",
+      "type": "image",
+      "src": "pipeline/media/muse-art-of-tea-conversions.jpg"
+    },
+    {
+      "id": "google-search-shrinkflation",
+      "type": "image",
+      "src": "pipeline/media/google-search-shrinkflation.jpg"
+    },
+    {
+      "id": "dingell-medical-deepfakes-bill",
+      "type": "image",
+      "src": "pipeline/media/dingell-medical-deepfakes-bill.jpg"
+    },
+    {
+      "id": "john-lewis-chatgpt-agent",
+      "type": "image",
+      "src": "pipeline/media/john-lewis-chatgpt-agent.jpg"
+    }
+  ]
+}

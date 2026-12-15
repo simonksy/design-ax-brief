@@ -833,6 +833,136 @@
           "x": "決定モデルは、すべてのGitHub Copilotプランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビューとして提供される。対話型のモデルピッカーには表示されない。"
         }
       ]
+    },
+    "develop/xcode-273-copilot-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Appleは本日、Xcode 27.3をリリースした。多数の新機能のうち最大の目玉は、内蔵のコーディングアシスタントがGitHub Copilotに対応したことで、AIコーディングエージェント向けの新機能も加わった。"
+        },
+        {
+          "t": "p",
+          "x": "AppleはまずXcode 26でChatGPT連携を導入し、続いてAnthropicのClaudeを追加した。Xcode 26.3ではOpenAIのCodexとAnthropicのClaude Agentによるエージェント型コーディングを加え、Xcode 27ではGoogle Gemini、刷新したインターフェース、対話型のプランニング、マルチターン会話を追加した。"
+        },
+        {
+          "t": "p",
+          "x": "会社がGitHub Copilotを標準ツールに定めている開発者には特に朗報だ。会社が推奨するAIコーディングツールをXcode内で直接使えるようになる。"
+        },
+        {
+          "t": "p",
+          "x": "新しいスキルにはTouch gestures、Localization、Siri Evaluations、Foundation Models（AppleのFoundation ModelsフレームワークでAI-poweredな機能を構築するもので、ツール呼び出し、ガイド付き生成、エージェント型ワークフロー、カスタムモデル統合を含む）がある。"
+        },
+        {
+          "t": "p",
+          "x": "コーディングエージェントにはString Catalogsを直接扱う新ツールも加わり、コーディングエージェントでプロジェクトを翻訳する際のトークン消費も減った。AppleがApple Encrypted Archive (.aea) 形式へ移行するため、Xcode 27.3は.xip形式をサポートする最後のバージョンとなる。"
+        }
+      ]
+    },
+    "develop/vite-cve-agent-backdoor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg"
+        },
+        {
+          "t": "p",
+          "x": "脅威アクターが最近修正されたVite脆弱性CVE-2026-140097（CVSSスコア: 9.1）を悪用し、Anthropic Claude Code、OpenAI Codex、Google Antigravity、Gemini CLIなどのAIコーディングツールに関連する認証情報とトークンを盗む新たなインプラントを送り込んでいる。悪用には、--hostまたはserver.hostオプションでネットワークから到達可能なVite開発サーバーが必要だ。"
+        },
+        {
+          "t": "p",
+          "x": "Lupovisによると、このインプラントは開発者自身の開発サーバー内の隠しパス/_sw_rpcで待ち受け、送られてきた攻撃者のJavaScriptを実行するほか、.envファイルやAWS、Kubernetes、Supabase、Firebase、Cloudflare Workersの設定も狙う。"
+        },
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA0jPS_lcC9Vi2I9hxYjaTMeM6Qzm70T0VetwyoK43vORvg5oa0IInGY7AlDbC1eGugGaFfwSOHYgmVEqJkeDaYEXc3N-vQrDK_VCnEbEb_0RP5MV5x-5C9qS4mbNs7MAslgp2EMXEKlShwbQalbypQFaiYGhlZOhNWcL-lz6tpxE0hALM_t2iaeQFEBn/s1700-nu-rw-lo-l85-e365/payload.png"
+        },
+        {
+          "t": "p",
+          "x": "「開発サーバー内に/_sw_rpcエンドポイントを隠し、Dockerソケット経由でrootに昇格し、SSH鍵を仕込み、被害者自身の秘密鍵を奪う」とLupovisのCEO、Xavier Bellekens氏は述べた。「C2はない。結果は攻撃者自身のリクエストの中に入って返ってくる」"
+        },
+        {
+          "t": "p",
+          "x": "Lupovisは、2026年12月12日の七時間のうちに使われたインプラントの三つのバージョンを発見した。20か国、39のネットワークにまたがる48のアドレスが運んでいた。CISAはこの脆弱性をKEVカタログに追加した。影響を受けたユーザーはAIツールのセッションを無効にし、すべてのシークレットをローテーションすべきだ。"
+        }
+      ]
+    },
+    "develop/vercel-agent-flags-cleanup": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vercel Agentは、コードからフラグを削除するプルリクエストを作成することで、展開済みのフラグを整理できるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "vercel flags staleを実行すると、古くなったフラグがそれぞれの理由とともに一覧表示される。続いてvercel flags cleanupでフラグを削除できる状態か確認し、--vercel-agentを付ければVercel Agentがプルリクエストを作成する。レビューとマージはユーザーが行う。"
+        },
+        {
+          "t": "p",
+          "x": "フラグが本番環境で3日間、単一の値を返し続けていれば、ダッシュボードのフラグページからも整理を始められる。"
+        },
+        {
+          "t": "img",
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7uJUugCOM3IIbrvj72MXyA%2F98e191a48ee9b53c0c92dc4531bdb67d%2Fflag-cleanup-light-01-sanitized.png&w=1920&q=95",
+          "cap": "ダッシュボードには、Vercel Agentを開始する前にフラグが通過すべきチェックが表示される。"
+        },
+        {
+          "t": "p",
+          "x": "Vercel Agentがプルリクエストをマージしたり、デプロイしたり、Vercel上のフラグを変更したりすることはない。フラグを安全に削除できない場合は、その理由を報告する。"
+        },
+        {
+          "t": "p",
+          "x": "Flags Cleanup AutomationはProおよびEnterpriseプランで公開ベータとして提供され、接続済みのGitHubリポジトリとVercel Agentが必要だ。整理の実行は無料枠なしで、Vercel Agentの利用として標準料金で課金される。"
+        }
+      ]
+    },
+    "develop/gzdoom-archived-ai-split": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GZDoomの作者Christoph \"Graf Zahl\" Oelckers氏がプロジェクトのGitHubリポジトリをアーカイブし、Doomのオリジナルソースコードを移植したプロジェクトの中でも特に人気の高いひとつに幕が下りた。アーカイブされたコードは読み取り専用となり、所有者は元に戻すことができる。"
+        },
+        {
+          "t": "p",
+          "x": "最後の衝突は一年前、Oelckers氏が新たなvibe-codedの貢献を携えてプロジェクトに戻ったことから始まった。コミュニティのかなりの部分がAI-generatedのコミットを快く思わず、同氏は不満を抱くプログラマーに新たなフォークを作る選択肢もあると告げた。"
+        },
+        {
+          "t": "p",
+          "x": "多くのコントリビューターが2025年11月28日にフォークしたUZDoomを立ち上げた。開発者らは、この「分裂」はずっと前から避けられなかったもので、vibe-codedのコミットが決定打になったと述べた。同氏の運営は、AI-generatedコードの法的な位置づけが不安定な点でも批判されていた。"
+        },
+        {
+          "t": "p",
+          "x": "現在はUZDoomが自然な後継となっている。最近の5.0リリースでは、複数の重大なセキュリティバグの修正、コントローラー対応の改善、マルチプレイヤーコードの全面刷新が行われた。"
+        }
+      ]
+    },
+    "develop/nvidia-nanolize-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "cap": "Nano Banana Pro prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Nvidiaは、コーディングエージェントに肥大化したソフトウェアを一から書き直させ、コード量を平均45~59パーセント削減することを目指している。そのために、コードを書くエージェントとテストを設計するエージェントを厳密に分けている。"
+        },
+        {
+          "t": "p",
+          "x": "多くのソフトウェアプロジェクトは長年にわたって膨らみ、オプション機能や互換レイヤー、コードベースに散在するヘルパー関数を抱え込んできた。AI-generated コードがその膨張を加速させていると、Nvidia Researchのチームは書いている。"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia Researchの手法Nanolizeは、AIエージェントを使ってオープンソースプロジェクトを再構築し、すべての機能を保ったままコードを平均45~59パーセント削減する。ファイアウォールがコードを書くエージェントとテストを設計するエージェントを隔て、AIがテストを欺けないようにしている。コードはGitHubで公開されている。"
+        }
+      ]
     }
   }
 }

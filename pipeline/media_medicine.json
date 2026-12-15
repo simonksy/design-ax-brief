@@ -1,7 +1,29 @@
-{"date":"2026-12-14","section":"medicine","media":[
-{"id":"google-retinopathy-million","type":"video","src":"pipeline/media/google-retinopathy-million.mp4","poster":"pipeline/media/google-retinopathy-million.jpg"},
-{"id":"jama-chatbot-suicide-consensus","type":"svg"},
-{"id":"emory-liver-radiomics-hf","type":"image","src":"pipeline/media/emory-liver-radiomics-hf.jpg"},
-{"id":"npj-ultrasound-llm-priors","type":"image","src":"pipeline/media/npj-ultrasound-llm-priors.png"},
-{"id":"knowtex-trials-agent","type":"image","src":"pipeline/media/knowtex-trials-agent.jpg"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "medicine",
+  "media": [
+    {
+      "id": "medicine-doctor-ai-clones",
+      "type": "image",
+      "src": "pipeline/media/medicine-doctor-ai-clones.jpg"
+    },
+    {
+      "id": "parkland-ai-drift-fingerprint",
+      "type": "image",
+      "src": "pipeline/media/parkland-ai-drift-fingerprint.jpg"
+    },
+    {
+      "id": "coreline-neurocad-billing",
+      "type": "image",
+      "src": "pipeline/media/coreline-neurocad-billing.png"
+    },
+    {
+      "id": "pacs-ai-six-sites",
+      "type": "svg"
+    },
+    {
+      "id": "breast-pathology-genai-variance",
+      "type": "svg"
+    }
+  ]
+}

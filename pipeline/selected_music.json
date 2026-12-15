@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "music",
   "items": [
     {
-      "title": "Tensorpunk Releases VAELIS Neural Resampler For Sound Design, DJ Performance",
-      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
-      "source": "Synthtopia",
-      "published_iso": "2026-12-13T19:52:32+00:00",
-      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/vaelis-tensorpunk.webp",
-      "excerpt": "VAELIS encodes audio into the latent space of Stable Audio 3.0 diffusion models so users can reshape samples and full tracks before rendering them back, adding latent effects, playable instrument/pitch modes, a wavetable synth and a two-deck beat-synced DJ workflow, all running locally. VST3/AU/standalone; $99 intro through Dec 20, $199 from Jan 1.",
+      "title": "Suno rolls out v6.1 and v6.1-wild: crisper vocals, more control and bigger exploration",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "source": "Suno",
+      "published_iso": "2026-12-14T16:53:00Z",
+      "og_image": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?rect=0,37,1966,1032&w=1200&h=630&fit=crop&auto=format",
+      "excerpt": "Suno's v6.1 model family is rolling out to subscribers with improvements driven by community feedback after the muffled-audio backlash to v6: crisper vocals, tighter prompt adherence and a wilder exploration variant.",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "rationale": "Fresh shipping plugin: local latent-space resampling on Stable Audio 3.0 with concrete formats and pricing, directly usable by producers tomorrow."
+      "rationale": "Primary-source model release from the category's biggest generator, answering the v6 audio-quality backlash; directly changes what creators get tomorrow."
     },
     {
-      "title": "'It's jingoistic butt rock': why has this AI slop Viking video won over the internet?",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-      "source": "The Guardian",
-      "published_iso": "2026-12-13T13:00:06+00:00",
-      "og_image": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none",
-      "excerpt": "Iron Peak Records' fully AI-generated music video 'One Day, Little Viking' has been viewed millions of times across YouTube, TikTok and Facebook in just over a month, spawning spin-off videos and memes; the piece examines AI music slop as an engagement economy that monetizes even its critics.",
+      "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
+      "url": "https://musictech.com/news/industry/aiode-open-platform/",
+      "source": "MusicTech",
+      "published_iso": "2026-12-14T16:50:54+00:00",
+      "og_image": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500-1068x801.jpg",
+      "excerpt": "BandLab-owned Aiode launches Aiode Open Platform, opening its licensed-data AI models (prompt-based stem separation, take generation, beat mapping) to third-party DAWs, DJ software, games and AI assistants.",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "The week's viral AI-music phenomenon, first carded here; Guardian kept over the TechCrunch duplicate of the same cluster."
+      "rationale": "New developer platform putting licensed-data stem separation and take generation into third-party DAWs and DJ apps; on-list outlet, concrete launch."
     },
     {
-      "title": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation",
-      "url": "https://arxiv.org/abs/2612.13366",
-      "source": "arXiv",
-      "published_iso": "2026-12-08T15:29:31+00:00",
-      "og_image": null,
-      "excerpt": "MultiCover extends Pop2Piano-style cover generation to produce music covers across cultural traditions and instruments, a foundation for arrangement systems bridging diverse musical traditions and instrumentation styles.",
+      "title": "Nereus Audio releases Nereid guitar synth plugin with a neural note tracker",
+      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/",
+      "source": "Rekkerd.org",
+      "published_iso": "2026-12-14T14:26:19+00:00",
+      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid.jpg",
+      "excerpt": "Nereid turns an ordinary guitar into polyphonic synth parts with a neural note tracker trained on real guitar playing — up to eight notes, bends and slides, ~13 ms latency, no hex pickup — then runs it through a talk box and 90s cassette chain.",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "New generative-arrangement research (covers across cultures and instruments) with no prior card on cross-instrument cover generation; replaces the Bitwig 6.2 pick, whose source never mentions AI."
+      "rationale": "Shipping plugin where the neural tracker is the core feature (8-voice polyphony, ~13 ms, no hex pickup) — a hands-on tool for players."
     },
     {
-      "title": "Everyone Is Building Fan Remixing. Are Fans Actually Asking for It?",
-      "url": "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/",
-      "source": "Hypebot",
-      "published_iso": "2026-12-11T19:38:53+00:00",
-      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/Screenshot-2026-12-11-at-2.29.16---PM.png",
-      "excerpt": "Hypebot breaks down AI fan-remixing features from Spotify, Deezer, Suno, Udio, KLAY and others, calling it 2027's biggest upcoming music-tech trend and asking whether fan demand exists.",
+      "title": "Record label 'industry controllers' operating a 'market-exclusion scheme' against AI creators, says Suno user in lawsuit",
+      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+      "source": "CMU",
+      "published_iso": "2026-12-14T16:35:56Z",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+      "excerpt": "Mark Grissom (Grissom Music Group), who made ~400 songs with Suno, has sued trade bodies and streaming services over AI-music definitions, labelling rules and demonetisation of AI tracks.",
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "Cross-platform view of the AI fan-remix wave (Spotify, Deezer, Suno, Udio, KLAY) heading into 2027; a new trend overview, not a recap of one published event."
+      "rationale": "New, broader filing by the same plaintiff as the 12-10 Tidal card — now targeting trade bodies and multiple streamers over AI labelling/demonetisation rules."
     },
     {
-      "title": "Modeling What's Fake, Not What's Real: One-Class AI-Music Detection",
-      "url": "https://arxiv.org/abs/2612.14491",
-      "source": "arXiv",
-      "published_iso": "2026-12-09T07:28:23+00:00",
-      "og_image": null,
-      "excerpt": "As AI-generated music floods streaming platforms, this paper inverts likelihood-based detection - modeling the distribution of generated music rather than real music - for tagging and moderation of AI tracks.",
+      "title": "SGAE says shops and gyms are canceling music licenses for AI tracks",
+      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/",
+      "source": "InterSpace Music",
+      "published_iso": "2026-12-14T18:17:02+00:00",
+      "og_image": "https://i0.wp.com/interspacemusic.com/blog/wp-content/uploads/2026/12/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=2560%2C1707&ssl=1",
+      "excerpt": "Spain's SGAE says businesses are terminating public-performance licences and swapping in 'royalty-free' AI music libraries such as MuzakIA and Ondeon; SGAE estimates up to 28% of music copyright revenue at risk by 2028.",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "New detection approach (model the fake distribution) that bears directly on the labelling and moderation debate; a different paper and method from the 12-09 singer-timbre card."
+      "rationale": "Hard industry signal from a collecting society (licence cancellations, 28% revenue at risk by 2028) — the economics angle the other four picks lack."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/": {
+      "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration": {
         "verdict": "new",
-        "nearest": "https://www.kvraudio.com/news/neutone-announces-terra---neural-drum-synth-with-map-based-exploration-au-and-vst3-69705",
+        "nearest": "https://suno.com/blog/introducing-visuals",
         "new_action": ""
       },
-      "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video": {
+      "https://musictech.com/news/industry/aiode-open-platform/": {
         "verdict": "new",
-        "nearest": "https://www.vice.com/en/article/new-data-suggests-christian-music-is-being-dominated-by-ai-generated-artists/",
+        "nearest": "https://www.gearnews.com/ua-universe-studio/",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2612.13366": {
+      "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2612.01638",
+        "nearest": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
         "new_action": ""
       },
-      "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/": {
-        "verdict": "new",
-        "nearest": "https://www.musicbusinessworldwide.com/lee-soo-man-backed-neutune-signs-ai-remix-licensing-deal-with-k-pop-company-rbw-launches-pilots-with-beyond-music/",
-        "new_action": ""
+      "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/": {
+        "verdict": "follow-up",
+        "nearest": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+        "new_action": "New, broader lawsuit filed by Grissom against trade bodies and streaming services (not just Tidal) over AI-music definitions, labelling rules and demonetisation of AI tracks."
       },
-      "https://arxiv.org/abs/2612.14491": {
+      "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2612.10455",
+        "nearest": "https://www.newsis.com/view/NISX20261204_0003896389",
         "new_action": ""
       }
     },
-    "note": "Swap: removed #5 Bitwig Studio 6.2 beta (mixing.co.kr/en/45213) - fetch pass found the source never mentions AI/ML (stem separation credited to zplane only), so AI is not substantive. Replaced in slot 3 by #8 MultiCover (arXiv; 2nd arXiv card, within the <=2 per outlet cap; outlets now Synthtopia, Guardian, arXiv x2, Hypebot). Not chosen as replacement: #10 zero-shot singing voice cloning (history_match 0.358 to the 12-05 Mureka-Synth zero-shot singing card - same research thread); #4 Kyunghyang Seoul Phil post-premiere report (follow-up of the 12-02 Yonhap card; adds reactions/quotes, no new decision or release); #3 TechCrunch Viking (cluster c1 with the Guardian pick). Earlier drops stand: #6 Music Ally Getty v Stability (carded 12-11 in politics). MultiCover has no history_match; nearest is the 12-06 MiguMusic full-song generation/rearrangement paper, a different system and task. Orchestrator should exact-grep published_urls.json for arxiv.org/abs/2612.13366 (Read-only tools here)."
+    "note": "Dropped as duplicates/follow-ups without new action: Kyunghyang and YTN 'Seoul's Silent Night' (one story, follow-up of the 12-02 Yonhap premiere card; post-show reactions/quotes are not a new release — consistent with the 12-14 drop). Not chosen (lower score, not duplicates): Music Ally PNK Audio (startup profile; tools already 3 of 5), Music Week CTS Eventim x Gemini (ticketing pilot, history_match related to Google Recorder only by keyword), Music Week CISAC interview, New Yorker feature, Blabbermouth Carmine Appice, AI Post Cyril Jimenez interview, Newsis EBS documentary, American Songwriter Neal Schon (AI misinformation, not music creation), etnews Moody Music (PR). Outlets: 5 distinct (Suno, MusicTech, Rekkerd, CMU, InterSpace). Cross-section: Read-only tools here — orchestrator should exact-grep published_urls.json for these 5 URLs and the terms 'Suno v6.1', 'Aiode', 'Nereid', 'Grissom', 'SGAE' (Grissom's 12-10 card was music; no other section expected)."
   }
 }

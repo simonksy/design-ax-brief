@@ -1,363 +1,593 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "games",
   "cards": [
     {
-      "id": "games-kyiv2027-claudecode",
-      "source_lang": "en",
+      "id": "sie-ps6-ai-lighting-patent",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Claude로 25일 만에\n완성한 Kyiv 방공 게임",
-      "body": "Kyiv 2027 코드 200,000줄을 Claude Code로 25일 안에 썼다.",
-      "mini_headline": "Kyiv 방공 게임, 25일 만에",
+      "headline": "소니, AI 특허 공개\n레이트레이싱 깜빡임 억제",
+      "body": "레이트레이싱 깜빡임을 잡는 AI와 영화급 조명 AI, SIE 특허 출원이 공개됐다.",
+      "mini_headline": "소니 AI 렌더링 특허",
       "tool": "Games",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "source": "Game*Spark",
+      "url": "http://www.gamespark.jp/article/2026/12/15/176131.html",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-            "cap": "Kyiv 2027은 지금 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
+            "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
           },
           {
             "t": "p",
-            "x": "Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 쉴 새 없이 날아드는 우크라이나 수도 상공을 지키는 도시 방어 게임이다. 복잡하고 긴박한 방공 임무가 중심이다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 준다며, Kyiv 주민으로서 겪는 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
+            "x": "소니 인터랙티브 엔터테인먼트(SIE)의 특허 출원이 12월 10일 공개됐다. AI 2종을 결합해 레이트레이싱 조명 품질을 끌어올리는 기술 등이 담겼다."
           },
           {
             "t": "p",
-            "x": "무대는 OpenStreetMap 데이터와 Copernicus DEM 지형으로 만든 1:1 축척의 거대한 지도다. 낮과 밤, 날씨, 번지는 화재, 응급 서비스까지 구현했다. 플레이어는 한정된 자원으로 35가지 방공 유형과 부대를 지휘한다."
+            "x": "차세대기 게임 경험에 AI는 필수, 학습으로 더 가볍고 깨끗한 그래픽을 노린다"
           },
           {
-            "t": "video",
-            "yt": "v67M0BiyMd0"
-          },
-          {
-            "t": "p",
-            "x": "Steam 페이지에는 개발에 AI 생성(AI-generated) 콘텐츠를 썼다는 고지가 있다. Reuters에 따르면 Berdyshev는 Claude Code로 25일이 채 안 돼 게임을 만들었다. 이 도구가 없었다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 지금은 게임 테스터 팀을 포함해 다른 사람 최대 30명이 개발을 돕는다."
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
           },
           {
             "t": "p",
-            "x": "Kyiv 2027은 12월 31일부터 Steam에서 즐길 수 있을 전망이다. 플레이어가 침략자 편에 서는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
+            "x": "이번에 공개된 특허 출원 「Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network(생성적 적대 신경망을 이용한 시간적으로 안정된 몬테카를로 노이즈 제거)」는 1픽셀마다 막대한 수의 광선을 시뮬레이션하는 사실적 조명 대신, 노이즈는 많아도 부하가 가벼운 '몬테카를로 렌더링'으로 화면을 그린다. 여기에 노이즈를 걷어 내 깨끗한 프레임을 만드는 AI와, 느리지만 거의 완벽한 풀 패스 트레이싱을 기준 삼아 연속 프레임에 깜빡임이 없는지 가려내는 AI를 한 네트워크로 묶고 서로 경쟁하며 학습하게 한다. 깜빡임이 적고 시간적으로 안정된 레이트레이싱 조명이 목표다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+          },
+          {
+            "t": "p",
+            "x": "렌더러는 정리(노이즈 제거)를 돕도록 깊이, 표면 방향, 머티리얼 색상, 그림자 강도, 움직임 같은 추가 데이터 레이어도 넘겨준다. 예측 네트워크는 노이즈를 걷어 낸 프레임이 렌더러가 보고한 표면 방향과 맞는지 확인하고, 어긋난 부분을 생성 AI에 알린다. 이 단계를 모두 거친 프레임이 마지막에 콘솔의 프레임 버퍼에서 화면으로 나가는 구조다."
+          },
+          {
+            "t": "p",
+            "x": "기존 디노이저와 달리 과거 프레임에 기대지 않으니 고스팅(번짐)을 피하고, GAN 학습으로 깜빡임도 줄인다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+          },
+          {
+            "t": "p",
+            "x": "'Global Illumination Style Transfer(글로벌 일루미네이션 스타일 전송)'라는 특허도 따로 있다. 광원의 직접광만 다루는 빠른 방식과, 장면 안에서 튕기는 빛까지 추적해 느린 방식으로 같은 장면을 그린 2종류의 프레임 쌍을 학습시켜 AI가 전자로 후자를 만들어 내게 하는 기술이다."
+          },
+          {
+            "t": "p",
+            "x": "학습으로 게임 그래픽에 영화급 조명을 입히는 AI 필터인 셈이다. AI 성능을 평가하는 방법도 3가지 마련했다. '사용자가 보기에 2개 이미지가 얼마나 비슷한가', '두 프레임의 픽셀 단위 비교', 'AI의 출력과 실제 느린 렌더링을 구별하려는 제2 네트워크(판별기)를 속일 수 있는가'다."
+          },
+          {
+            "t": "p",
+            "x": "이 신기술들이 PS6 등에 쓰일 것으로 기대되는 만큼 차세대 게임기는 'AI 기술로 도약하는 시대'를 맞을 듯하다. '더 깨끗한 그래픽을 더 가볍게'를 내건 차세대기에서 어떤 게임 경험을 즐기게 될지 궁금하다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Kyiv air defense game built\nin under 25 days with Claude",
-          "body": "With Claude Code, a Ukrainian developer wrote Kyiv 2027's 200,000 lines in under 25 days, a job he puts at eight years.",
-          "mini_headline": "Kyiv defense game in 25 days",
+        "ja": {
+          "headline": "ソニーがAI特許を公開\nレイトレのちらつき抑制",
+          "body": "SIEがレイトレのちらつきを消すAIと映画級ライティングAIの特許出願を公開した。",
+          "mini_headline": "ソニーのAI描画特許",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027 is now on Steam (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "City defense game Kyiv 2027 centers on the complex, frenetic task of aerial defense across the Ukrainian capital as it faces unrelenting waves of Russian Shahed drones and cruise missiles. Ukrainian developer Oleksandr Berdyshev told Reuters that playing it can give folks \"an illusion of control\" and make it \"easier to deal with attacks and air raid sirens\" in his real life as a Kyiv resident."
+                "x": "ソニー・インタラクティブエンタテインメント（SIE）による、2種類のAIを組み合わせてレイトレースライティングの品質の向上を図る技術などの特許出願が、12月10日に公開されました。"
               },
               {
                 "t": "p",
-                "x": "The game uses a huge 1:1 map (OpenStreetMap data and terrain from Copernicus DEM), with day-and-night environments, weather, raging fires and emergency services. Players control a range of 35 air defense types and units, and resources are limited."
+                "x": "次世代機でのゲーム体験にAIは不可欠、学習を通じてより軽量で綺麗なグラフィックを目指す"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "The Steam page acknowledges that AI-generated content helped develop the title. Reuters explains that Berdyshev leveraged Claude Code to build the game in under 25 days; otherwise, he says, it would have taken him eight years to write the 200,000 lines of code. As many as 30 other folks are now pitching in, including a team of game testers."
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027 is expected on Steam from December 31. There are no plans to let players take the role of the aggressor, and no blood or gore scenes."
+                "x": "今回公開され特許出願「Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network（敵対的生成ネットワークを用いた時間的に安定なモンテカルロノイズ除去）」は、1ピクセルごとに膨大な数の光線をシミュレートするリアルライティングの代わりにノイズが多い一方負荷の軽い「モンテカルロレンダリング」で画面を描画。その後、デノイズを行いクリーンアップされたフレームを生成するAIと、遅くほぼ完璧なフルパストレースを参照しつつ、フレームの連なりにちらつきなどがないかを判定するAIの組み合わせからなるネットワークを通じて互いに競争的に学習させることで、ちらつきの少ない、時間的に安定したレイトレースライティングを目指すというものです。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "また、レンダラーはクリーンアップ（ノイズ除去）の補助として深さ、表面方向、マテリアルの色、影の強さ、動きといった追加のデータレイヤーを提供し、予測ネットワークがデノイズされたフレームがレンダラーが報告した表面方向と一致しているかの確認とエラーの生成AIへの報告といった段階を経て、最終的にコンソールのフレームバッファーから画面への出力がなされるという流れになっています。"
+              },
+              {
+                "t": "p",
+                "x": "結果として、従来のデノイザーと異なり過去のフレームに依存しないため、ゴースティング（にじみ）を避けられ、GANの学習によってちらつきも抑えられます。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "他にも、「Global Illumination Style Transfer（グローバルイルミネーションスタイル転送）」と呼ばれる別の特許は、光源からの直接光のみを扱う高速な手法と、シーン内で反射する光を追うため処理が遅い手法で、同じシーンを描いた2種類のフレームのペアを学習させることで、AIが前者から後者を生成できるようにする技術です。"
+              },
+              {
+                "t": "p",
+                "x": "いわば、学習を通じてゲームグラフィックに映画クラスのライティングを付加するAIフィルターとも言うべきもので、「ユーザーから見た2つの画像の近似度」「両フレームのピクセル単位での比較」「AIの出力と本物の低速レンダリングを見分けようとする第2のネットワーク（識別器）を欺けるかどうか」という3つのAIの働きの評価方法も用意されています。"
+              },
+              {
+                "t": "p",
+                "x": "こういった様々な新技術はPS6などへの活用も期待されることから、次世代ゲーム機は「AI技術で躍進する時代」だと言えそうです。「より綺麗なグラフィックをより軽く」、果たして次世代機ではどのようなゲーム体験を楽しめるのか気になってなりません。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Sony publishes AI patents\nto curb ray tracing flicker",
+          "body": "SIE has published patent filings for an AI that removes ray tracing flicker and an AI for film-grade lighting.",
+          "mini_headline": "Sony's AI rendering patents",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
+              },
+              {
+                "t": "p",
+                "x": "A patent application by Sony Interactive Entertainment (SIE) for, among other things, technology that combines 2 types of AI to improve the quality of ray-traced lighting was published on December 10."
+              },
+              {
+                "t": "p",
+                "x": "AI is indispensable to next-generation gaming; the aim is lighter, cleaner graphics through training"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
+              },
+              {
+                "t": "p",
+                "x": "The newly published patent application, “Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network,” draws the screen with “Monte Carlo rendering,” which is noisy but light on processing, instead of realistic lighting that simulates an enormous number of rays for each 1 pixel. It then has an AI that denoises and generates a cleaned-up frame and an AI that checks sequences of frames for flicker and similar problems, while referring to a slow, near-perfect full path trace, learn competitively against each other through a combined network, aiming for temporally stable ray-traced lighting with less flicker."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "In addition, the renderer provides extra data layers such as depth, surface orientation, material color, shadow strength and motion to assist the cleanup (denoising). A prediction network checks whether the denoised frame matches the surface orientation reported by the renderer and reports errors to the generative AI, and after these steps the output finally goes from the console's frame buffer to the screen."
+              },
+              {
+                "t": "p",
+                "x": "As a result, unlike conventional denoisers, it does not depend on past frames, so ghosting (smearing) can be avoided, and GAN training also suppresses flicker."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "Another patent, called “Global Illumination Style Transfer,” trains an AI on pairs of 2 types of frames depicting the same scene, one made with a fast method that handles only direct light from light sources and one made with a slow method that traces light bouncing around the scene, so that the AI can generate the latter from the former."
+              },
+              {
+                "t": "p",
+                "x": "In effect, it could be called an AI filter that adds film-class lighting to game graphics through training, and it comes with 3 ways of evaluating the AI's work: “how close the 2 images look to the user,” “a pixel-by-pixel comparison of both frames,” and “whether it can fool a 2nd network (discriminator) that tries to tell the AI's output from a real slow render.”"
+              },
+              {
+                "t": "p",
+                "x": "Because these new technologies are expected to be used in the PS6 and elsewhere, next-generation consoles look set for “an era of leaps through AI technology.” “Cleaner graphics with a lighter load”: I can't help wondering what kind of gaming experience the next generation of hardware will bring."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Claude로 25일 만에\n완성한 Kyiv 방공 게임",
-          "body": "Kyiv 2027 코드 200,000줄을 Claude Code로 25일 안에 썼다.",
-          "mini_headline": "Kyiv 방공 게임, 25일 만에",
+          "headline": "소니, AI 특허 공개\n레이트레이싱 깜빡임 억제",
+          "body": "레이트레이싱 깜빡임을 잡는 AI와 영화급 조명 AI, SIE 특허 출원이 공개됐다.",
+          "mini_headline": "소니 AI 렌더링 특허",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027은 지금 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 쉴 새 없이 날아드는 우크라이나 수도 상공을 지키는 도시 방어 게임이다. 복잡하고 긴박한 방공 임무가 중심이다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 준다며, Kyiv 주민으로서 겪는 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
+                "x": "소니 인터랙티브 엔터테인먼트(SIE)의 특허 출원이 12월 10일 공개됐다. AI 2종을 결합해 레이트레이싱 조명 품질을 끌어올리는 기술 등이 담겼다."
               },
               {
                 "t": "p",
-                "x": "무대는 OpenStreetMap 데이터와 Copernicus DEM 지형으로 만든 1:1 축척의 거대한 지도다. 낮과 밤, 날씨, 번지는 화재, 응급 서비스까지 구현했다. 플레이어는 한정된 자원으로 35가지 방공 유형과 부대를 지휘한다."
+                "x": "차세대기 게임 경험에 AI는 필수, 학습으로 더 가볍고 깨끗한 그래픽을 노린다"
               },
-              {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "Steam 페이지에는 개발에 AI 생성(AI-generated) 콘텐츠를 썼다는 고지가 있다. Reuters에 따르면 Berdyshev는 Claude Code로 25일이 채 안 돼 게임을 만들었다. 이 도구가 없었다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 지금은 게임 테스터 팀을 포함해 다른 사람 최대 30명이 개발을 돕는다."
-              },
-              {
-                "t": "p",
-                "x": "Kyiv 2027은 12월 31일부터 Steam에서 즐길 수 있을 전망이다. 플레이어가 침략자 편에 서는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Kyiv防空ゲームを\nClaudeで25日弱で開発",
-          "body": "開発者がClaude CodeでKyiv 2027の200,000行を25日未満で書いた。",
-          "mini_headline": "Kyiv防空ゲームを25日で",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027は現在Steamで公開中 (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "都市防衛ゲームKyiv 2027は、ロシアのShahedドローンと巡航ミサイルが絶え間なく押し寄せるウクライナの首都で、複雑かつ慌ただしい防空任務を担う内容だ。ウクライナの開発者Oleksandr BerdyshevはReutersに対し、このゲームは「コントロールしているという錯覚」を与え、Kyiv在住者としての実生活で「攻撃や空襲警報に向き合いやすくなる」と語った。"
+                "x": "이번에 공개된 특허 출원 「Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network(생성적 적대 신경망을 이용한 시간적으로 안정된 몬테카를로 노이즈 제거)」는 1픽셀마다 막대한 수의 광선을 시뮬레이션하는 사실적 조명 대신, 노이즈는 많아도 부하가 가벼운 '몬테카를로 렌더링'으로 화면을 그린다. 여기에 노이즈를 걷어 내 깨끗한 프레임을 만드는 AI와, 느리지만 거의 완벽한 풀 패스 트레이싱을 기준 삼아 연속 프레임에 깜빡임이 없는지 가려내는 AI를 한 네트워크로 묶고 서로 경쟁하며 학습하게 한다. 깜빡임이 적고 시간적으로 안정된 레이트레이싱 조명이 목표다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
               },
               {
                 "t": "p",
-                "x": "ゲームはOpenStreetMapのデータとCopernicus DEMの地形を使った広大な1:1マップを採用し、昼夜の環境、天候、燃え広がる火災、緊急サービスを備える。プレイヤーは35種類の防空システムとユニットを指揮し、資源は限られている。"
-              },
-              {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
+                "x": "렌더러는 정리(노이즈 제거)를 돕도록 깊이, 표면 방향, 머티리얼 색상, 그림자 강도, 움직임 같은 추가 데이터 레이어도 넘겨준다. 예측 네트워크는 노이즈를 걷어 낸 프레임이 렌더러가 보고한 표면 방향과 맞는지 확인하고, 어긋난 부분을 생성 AI에 알린다. 이 단계를 모두 거친 프레임이 마지막에 콘솔의 프레임 버퍼에서 화면으로 나가는 구조다."
               },
               {
                 "t": "p",
-                "x": "Steamページでは、開発にAI生成(AI-generated)コンテンツを使ったことを明記している。Reutersによると、BerdyshevはClaude Codeを活用して25日足らずでゲームを作り上げた。それがなければ200,000行のコードを書くのに八年かかっただろうという。現在はゲームテスターのチームを含め、ほかに最大30人が協力している。"
+                "x": "기존 디노이저와 달리 과거 프레임에 기대지 않으니 고스팅(번짐)을 피하고, GAN 학습으로 깜빡임도 줄인다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027は12月31日からSteamで配信される見込みだ。プレイヤーが侵略側を担う予定はなく、流血や残酷な描写もない。"
+                "x": "'Global Illumination Style Transfer(글로벌 일루미네이션 스타일 전송)'라는 특허도 따로 있다. 광원의 직접광만 다루는 빠른 방식과, 장면 안에서 튕기는 빛까지 추적해 느린 방식으로 같은 장면을 그린 2종류의 프레임 쌍을 학습시켜 AI가 전자로 후자를 만들어 내게 하는 기술이다."
+              },
+              {
+                "t": "p",
+                "x": "학습으로 게임 그래픽에 영화급 조명을 입히는 AI 필터인 셈이다. AI 성능을 평가하는 방법도 3가지 마련했다. '사용자가 보기에 2개 이미지가 얼마나 비슷한가', '두 프레임의 픽셀 단위 비교', 'AI의 출력과 실제 느린 렌더링을 구별하려는 제2 네트워크(판별기)를 속일 수 있는가'다."
+              },
+              {
+                "t": "p",
+                "x": "이 신기술들이 PS6 등에 쓰일 것으로 기대되는 만큼 차세대 게임기는 'AI 기술로 도약하는 시대'를 맞을 듯하다. '더 깨끗한 그래픽을 더 가볍게'를 내건 차세대기에서 어떤 게임 경험을 즐기게 될지 궁금하다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Kyiv防空游戏\n借Claude不到25天建成",
-          "body": "乌克兰开发者借Claude Code不到25天写完Kyiv 2027的200,000行。",
-          "mini_headline": "Kyiv防空游戏25天完成",
+          "headline": "索尼公开AI专利\n抑制光线追踪闪烁",
+          "body": "SIE公开了消除光线追踪闪烁的AI和电影级照明AI的专利申请。",
+          "mini_headline": "索尼AI渲染专利",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027现已上架Steam（Image credit: Kyiv 2027 on Steam）"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "城市防御游戏Kyiv 2027的核心，是在俄罗斯Shahed无人机和巡航导弹一波接一波的攻势下，守卫乌克兰首都上空这一复杂而紧张的防空任务。乌克兰开发者Oleksandr Berdyshev对Reuters表示，玩这款游戏能给人“一种掌控的错觉”，也让他作为Kyiv居民在现实生活中“更容易面对袭击和防空警报”。"
+                "x": "索尼互动娱乐（SIE）一项结合2种AI以提升光线追踪照明质量的技术等专利申请，已于12月10日公开。"
               },
               {
                 "t": "p",
-                "x": "游戏采用巨大的1:1地图（OpenStreetMap数据和Copernicus DEM地形），包含昼夜环境、天气、蔓延的火灾和应急服务。玩家可指挥35种防空类型和单位，资源有限。"
+                "x": "AI对次世代主机的游戏体验不可或缺，目标是通过学习实现更轻量、更精美的画面"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "Steam页面承认该作开发中使用了AI生成（AI-generated）内容。据Reuters报道，Berdyshev借助Claude Code在不到25天内完成了这款游戏；他说，否则写出200,000行代码要花八年。目前另有多达30人参与其中，包括一支游戏测试团队。"
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
+                "x": "此次公开的专利申请“Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network（利用生成对抗网络实现时间稳定的蒙特卡洛降噪）”，不采用为每1个像素模拟海量光线的真实照明，而是用噪点多但负载轻的“蒙特卡洛渲染”绘制画面。随后，由生成降噪后干净帧的AI，与参照缓慢但近乎完美的完整路径追踪、判断连续帧中是否存在闪烁等问题的AI组成网络，让它们相互竞争学习，从而实现闪烁更少、时间上更稳定的光线追踪照明。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "此外，渲染器会提供深度、表面朝向、材质颜色、阴影强度、运动等额外数据层，辅助清理（降噪）；预测网络则检查降噪后的帧是否与渲染器报告的表面朝向一致，并将错误反馈给生成AI。经过这些步骤，画面最终从主机的帧缓冲输出到屏幕。"
+              },
+              {
+                "t": "p",
+                "x": "因此，与传统降噪器不同，它不依赖过去的帧，可以避免重影（拖影），并通过GAN训练抑制闪烁。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "另一项名为“Global Illumination Style Transfer（全局光照风格迁移）”的专利，则用描绘同一场景的2种帧配对进行训练：一种来自只处理光源直射光的快速方法，另一种来自追踪场景内反射光、处理较慢的方法，使AI能够由前者生成后者。"
+              },
+              {
+                "t": "p",
+                "x": "可以说这是一种通过学习为游戏画面加上电影级照明的AI滤镜，并准备了3种评估AI表现的方法：“用户眼中2张图像的接近程度”“两帧的逐像素比较”“能否骗过试图区分AI输出与真正慢速渲染的第2个网络（判别器）”。"
+              },
+              {
+                "t": "p",
+                "x": "这些新技术有望用于PS6等平台，因此次世代主机或许将迎来“借AI技术实现飞跃的时代”。“更精美的画面、更轻的负载”，次世代主机究竟能带来怎样的游戏体验，令人十分好奇。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con Claude, un juego antiaéreo\nde Kyiv en menos de 25 días",
-          "body": "Un ucraniano escribió con Claude Code las 200,000 líneas de Kyiv 2027 en menos de 25 días, en vez de ocho años.",
-          "mini_headline": "Juego de defensa de Kyiv en 25 días",
+          "headline": "Sony publica patentes de AI\nTrazado de rayos sin parpadeo",
+          "body": "SIE publicó solicitudes de patente de una AI contra el parpadeo del trazado de rayos y otra de iluminación de cine.",
+          "mini_headline": "Patentes de render AI de Sony",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027 ya está en Steam (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "El juego de defensa urbana Kyiv 2027 gira en torno a la compleja y frenética tarea de defender el espacio aéreo de la capital ucraniana frente a oleadas incesantes de drones Shahed y misiles de crucero rusos. El desarrollador ucraniano Oleksandr Berdyshev dijo a Reuters que jugarlo puede dar a la gente \"una ilusión de control\" y hacer \"más fácil sobrellevar los ataques y las sirenas antiaéreas\" en su vida real como residente de Kyiv."
+                "x": "El 10 de diciembre se publicó una solicitud de patente de Sony Interactive Entertainment (SIE) que incluye, entre otras, una tecnología que combina 2 tipos de AI para mejorar la calidad de la iluminación con trazado de rayos."
               },
               {
                 "t": "p",
-                "x": "El juego usa un enorme mapa 1:1 (datos de OpenStreetMap y relieve de Copernicus DEM), con ciclo de día y noche, clima, incendios descontrolados y servicios de emergencia. Los jugadores controlan 35 tipos y unidades de defensa aérea, y los recursos son limitados."
+                "x": "La AI es indispensable para la experiencia de juego en la próxima generación; el objetivo es lograr gráficos más ligeros y limpios mediante el aprendizaje"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "La página de Steam reconoce que en el desarrollo se usó contenido generado por AI (AI-generated). Según Reuters, Berdyshev recurrió a Claude Code para crear el juego en menos de 25 días; de otro modo, afirma, escribir las 200,000 líneas de código le habría llevado ocho años. Ahora colaboran hasta 30 personas más, entre ellas un equipo de probadores."
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027 llegará a Steam a partir del 31 de diciembre. No está previsto que los jugadores asuman el papel del agresor, y no hay escenas de sangre ni violencia gráfica."
+                "x": "La solicitud publicada, «Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network» (eliminación de ruido Monte Carlo temporalmente estable mediante una red generativa antagónica), dibuja la imagen con «renderizado Monte Carlo», que produce mucho ruido pero exige poca carga, en lugar de una iluminación realista que simula una enorme cantidad de rayos por cada 1 píxel. Después, una AI que elimina el ruido y genera un fotograma limpio y otra AI que, tomando como referencia un trazado de rutas completo, lento y casi perfecto, evalúa si la secuencia de fotogramas presenta parpadeos se combinan en una red y aprenden compitiendo entre sí, con el objetivo de lograr una iluminación con trazado de rayos estable en el tiempo y con menos parpadeo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "Además, el renderizador aporta capas de datos adicionales, como profundidad, orientación de la superficie, color del material, intensidad de la sombra y movimiento, para ayudar a la limpieza (eliminación de ruido). La red de predicción comprueba si el fotograma limpio coincide con la orientación de la superficie que indica el renderizador e informa de los errores a la AI generativa; tras estos pasos, la imagen pasa finalmente del búfer de fotogramas de la consola a la pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Como resultado, a diferencia de los eliminadores de ruido convencionales, no depende de fotogramas anteriores, por lo que evita el ghosting (difuminado), y el entrenamiento GAN también reduce el parpadeo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "Otra patente, llamada «Global Illumination Style Transfer» (transferencia de estilo de iluminación global), entrena a una AI con pares de 2 tipos de fotogramas de la misma escena, uno generado con un método rápido que solo trata la luz directa de las fuentes y otro con un método lento que sigue la luz que rebota en la escena, para que la AI pueda generar el segundo a partir del primero."
+              },
+              {
+                "t": "p",
+                "x": "Se trata, por así decirlo, de un filtro de AI que añade iluminación de nivel cinematográfico a los gráficos de juego mediante el aprendizaje, e incluye 3 métodos para evaluar el trabajo de la AI: «la similitud de las 2 imágenes vistas por el usuario», «la comparación píxel a píxel de ambos fotogramas» y «si logra engañar a una 2.ª red (discriminador) que intenta distinguir la salida de la AI de un renderizado lento real»."
+              },
+              {
+                "t": "p",
+                "x": "Como se espera que estas nuevas tecnologías se apliquen en PS6, entre otras, parece que las consolas de próxima generación vivirán «una era de avances gracias a la tecnología AI». «Gráficos más limpios con menos carga»: cuesta no preguntarse qué experiencias de juego ofrecerá la próxima generación."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Kyiv 방공 게임 25일\n안에 Claude로 완성",
-          "body": "Claude Code로 Kyiv 2027의 200,000줄을 25일 안에 썼다.",
-          "mini_headline": "Kyiv 방공 게임, 25일 만에",
+        "en": {
+          "headline": "Sony publishes AI patents\nto curb ray tracing flicker",
+          "body": "SIE has published patent filings for an AI that removes ray tracing flicker and an AI for film-grade lighting.",
+          "mini_headline": "Sony's AI rendering patents",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027은 현재 Steam에 올라 있다 (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "도시 방어 게임 Kyiv 2027은 러시아의 Shahed 드론과 순항미사일이 끊임없이 밀려오는 우크라이나 수도 상공을 지키는 복잡하고 긴박한 방공 임무를 중심으로 한다. 우크라이나 개발자 Oleksandr Berdyshev는 Reuters에 이 게임이 \"통제한다는 착각\"을 주고, Kyiv 주민으로서 실제 삶에서 \"공격과 공습 사이렌을 견디기 쉽게\" 해 준다고 말했다."
+                "x": "A patent application by Sony Interactive Entertainment (SIE) for, among other things, technology that combines 2 types of AI to improve the quality of ray-traced lighting was published on December 10."
               },
               {
                 "t": "p",
-                "x": "게임은 OpenStreetMap 데이터와 Copernicus DEM 지형을 쓴 거대한 1:1 지도 위에서 펼쳐지며, 낮과 밤, 날씨, 번지는 화재와 응급 서비스까지 구현했다. 플레이어는 35가지 방공 유형과 부대를 지휘하고, 자원은 한정돼 있다."
+                "x": "AI is indispensable to next-generation gaming; the aim is lighter, cleaner graphics through training"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "Steam 페이지는 이 게임 개발에 AI 생성(AI-generated) 콘텐츠가 쓰였다고 밝히고 있다. Reuters에 따르면 Berdyshev는 Claude Code를 활용해 25일이 채 안 돼 게임을 만들었고, 그렇지 않았다면 200,000줄의 코드를 쓰는 데 여덟 해가 걸렸을 것이라고 한다. 현재는 게임 테스터 팀을 포함해 다른 사람 최대 30명이 힘을 보태고 있다."
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027은 12월 31일부터 Steam에서 만날 수 있을 전망이다. 플레이어가 침략자 역할을 맡는 방식은 계획에 없고, 유혈이나 잔혹한 장면도 없다."
+                "x": "The newly published patent application, “Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network,” draws the screen with “Monte Carlo rendering,” which is noisy but light on processing, instead of realistic lighting that simulates an enormous number of rays for each 1 pixel. It then has an AI that denoises and generates a cleaned-up frame and an AI that checks sequences of frames for flicker and similar problems, while referring to a slow, near-perfect full path trace, learn competitively against each other through a combined network, aiming for temporally stable ray-traced lighting with less flicker."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "In addition, the renderer provides extra data layers such as depth, surface orientation, material color, shadow strength and motion to assist the cleanup (denoising). A prediction network checks whether the denoised frame matches the surface orientation reported by the renderer and reports errors to the generative AI, and after these steps the output finally goes from the console's frame buffer to the screen."
+              },
+              {
+                "t": "p",
+                "x": "As a result, unlike conventional denoisers, it does not depend on past frames, so ghosting (smearing) can be avoided, and GAN training also suppresses flicker."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "Another patent, called “Global Illumination Style Transfer,” trains an AI on pairs of 2 types of frames depicting the same scene, one made with a fast method that handles only direct light from light sources and one made with a slow method that traces light bouncing around the scene, so that the AI can generate the latter from the former."
+              },
+              {
+                "t": "p",
+                "x": "In effect, it could be called an AI filter that adds film-class lighting to game graphics through training, and it comes with 3 ways of evaluating the AI's work: “how close the 2 images look to the user,” “a pixel-by-pixel comparison of both frames,” and “whether it can fool a 2nd network (discriminator) that tries to tell the AI's output from a real slow render.”"
+              },
+              {
+                "t": "p",
+                "x": "Because these new technologies are expected to be used in the PS6 and elsewhere, next-generation consoles look set for “an era of leaps through AI technology.” “Cleaner graphics with a lighter load”: I can't help wondering what kind of gaming experience the next generation of hardware will bring."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "Kyiv防空ゲームを\nClaudeで25日弱で開発",
-          "body": "開発者がClaude CodeでKyiv 2027の200,000行を25日未満で書いた。",
-          "mini_headline": "Kyiv防空ゲームを25日で",
+        "ko": {
+          "headline": "소니, AI 특허 공개\n레이트레이싱 깜빡임 억제",
+          "body": "SIE가 레이트레이싱 깜빡임 제거 AI와 영화급 조명 AI 특허 출원을 공개했다.",
+          "mini_headline": "소니 AI 렌더링 특허",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027は現在Steamで公開中 (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "都市防衛ゲームKyiv 2027は、ロシアのShahedドローンと巡航ミサイルが絶え間なく押し寄せるウクライナの首都で、複雑かつ慌ただしい防空任務を担う内容だ。ウクライナの開発者Oleksandr BerdyshevはReutersに対し、このゲームは「コントロールしているという錯覚」を与え、Kyiv在住者としての実生活で「攻撃や空襲警報に向き合いやすくなる」と語った。"
+                "x": "소니 인터랙티브 엔터테인먼트(SIE)의 특허 출원이 12월 10일 공개됐다. 2종류의 AI를 결합해 레이트레이싱 조명의 품질을 높이는 기술 등이 담겼다."
               },
               {
                 "t": "p",
-                "x": "ゲームはOpenStreetMapのデータとCopernicus DEMの地形を使った広大な1:1マップを採用し、昼夜の環境、天候、燃え広がる火災、緊急サービスを備える。プレイヤーは35種類の防空システムとユニットを指揮し、資源は限られている。"
+                "x": "차세대기 게임 경험에 AI는 필수, 학습을 통해 더 가볍고 깨끗한 그래픽을 지향한다"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "Steamページでは、開発にAI生成(AI-generated)コンテンツを使ったことを明記している。Reutersによると、BerdyshevはClaude Codeを活用して25日足らずでゲームを作り上げた。それがなければ200,000行のコードを書くのに八年かかっただろうという。現在はゲームテスターのチームを含め、ほかに最大30人が協力している。"
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027は12月31日からSteamで配信される見込みだ。プレイヤーが侵略側を担う予定はなく、流血や残酷な描写もない。"
+                "x": "이번에 공개된 특허 출원 「Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network(생성적 적대 신경망을 이용한 시간적으로 안정된 몬테카를로 노이즈 제거)」는 1픽셀마다 막대한 수의 광선을 시뮬레이션하는 사실적 조명 대신, 노이즈는 많지만 부하가 가벼운 '몬테카를로 렌더링'으로 화면을 그린다. 이어 노이즈를 제거해 깨끗한 프레임을 만드는 AI와, 느리지만 거의 완벽한 풀 패스 트레이싱을 참조하며 연속된 프레임에 깜빡임 등이 없는지 판정하는 AI를 하나의 네트워크로 묶어 서로 경쟁하며 학습하게 한다. 이를 통해 깜빡임이 적고 시간적으로 안정된 레이트레이싱 조명을 구현하는 것이 목표다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "또한 렌더러는 정리(노이즈 제거)를 돕기 위해 깊이, 표면 방향, 머티리얼 색상, 그림자 강도, 움직임 같은 추가 데이터 레이어를 제공한다. 예측 네트워크는 노이즈를 제거한 프레임이 렌더러가 보고한 표면 방향과 맞는지 확인하고 오류를 생성 AI에 알린다. 이런 단계를 거쳐 최종적으로 콘솔의 프레임 버퍼에서 화면으로 출력하는 구조다."
+              },
+              {
+                "t": "p",
+                "x": "그 결과 기존 디노이저와 달리 과거 프레임에 의존하지 않아 고스팅(번짐)을 피할 수 있고, GAN 학습으로 깜빡임도 줄일 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "이 밖에 'Global Illumination Style Transfer(글로벌 일루미네이션 스타일 전송)'라는 다른 특허도 있다. 광원의 직접광만 다루는 빠른 방식과, 장면 안에서 반사되는 빛을 추적해 처리가 느린 방식으로 같은 장면을 그린 2종류의 프레임 쌍을 학습시켜, AI가 전자에서 후자를 만들어 내게 하는 기술이다."
+              },
+              {
+                "t": "p",
+                "x": "말하자면 학습을 통해 게임 그래픽에 영화급 조명을 입히는 AI 필터라 할 만하다. '사용자가 보기에 2개 이미지가 얼마나 비슷한가', '두 프레임의 픽셀 단위 비교', 'AI의 출력과 실제 느린 렌더링을 구별하려는 제2 네트워크(판별기)를 속일 수 있는가'라는 3가지 AI 성능 평가 방법도 마련했다."
+              },
+              {
+                "t": "p",
+                "x": "이런 다양한 신기술은 PS6 등에 활용될 것으로 기대되는 만큼, 차세대 게임기는 'AI 기술로 도약하는 시대'를 맞을 듯하다. '더 깨끗한 그래픽을 더 가볍게', 과연 차세대기에서는 어떤 게임 경험을 즐길 수 있을지 궁금하다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Kyiv防空游戏\n借Claude不到25天建成",
-          "body": "乌克兰开发者借Claude Code不到25天写完Kyiv 2027的200,000行。",
-          "mini_headline": "Kyiv防空游戏25天完成",
+          "headline": "索尼公开AI专利\n抑制光线追踪闪烁",
+          "body": "SIE公开了消除光线追踪闪烁的AI和电影级照明AI的专利申请。",
+          "mini_headline": "索尼AI渲染专利",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027现已上架Steam（Image credit: Kyiv 2027 on Steam）"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "城市防御游戏Kyiv 2027的核心，是在俄罗斯Shahed无人机和巡航导弹一波接一波的攻势下，守卫乌克兰首都上空这一复杂而紧张的防空任务。乌克兰开发者Oleksandr Berdyshev对Reuters表示，玩这款游戏能给人“一种掌控的错觉”，也让他作为Kyiv居民在现实生活中“更容易面对袭击和防空警报”。"
+                "x": "索尼互动娱乐（SIE）一项结合2种AI以提升光线追踪照明质量的技术等专利申请，已于12月10日公开。"
               },
               {
                 "t": "p",
-                "x": "游戏采用巨大的1:1地图（OpenStreetMap数据和Copernicus DEM地形），包含昼夜环境、天气、蔓延的火灾和应急服务。玩家可指挥35种防空类型和单位，资源有限。"
+                "x": "AI对次世代主机的游戏体验不可或缺，目标是通过学习实现更轻量、更精美的画面"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "Steam页面承认该作开发中使用了AI生成（AI-generated）内容。据Reuters报道，Berdyshev借助Claude Code在不到25天内完成了这款游戏；他说，否则写出200,000行代码要花八年。目前另有多达30人参与其中，包括一支游戏测试团队。"
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
+                "x": "此次公开的专利申请“Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network（利用生成对抗网络实现时间稳定的蒙特卡洛降噪）”，不采用为每1个像素模拟海量光线的真实照明，而是用噪点多但负载轻的“蒙特卡洛渲染”绘制画面。随后，由生成降噪后干净帧的AI，与参照缓慢但近乎完美的完整路径追踪、判断连续帧中是否存在闪烁等问题的AI组成网络，让它们相互竞争学习，从而实现闪烁更少、时间上更稳定的光线追踪照明。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "此外，渲染器会提供深度、表面朝向、材质颜色、阴影强度、运动等额外数据层，辅助清理（降噪）；预测网络则检查降噪后的帧是否与渲染器报告的表面朝向一致，并将错误反馈给生成AI。经过这些步骤，画面最终从主机的帧缓冲输出到屏幕。"
+              },
+              {
+                "t": "p",
+                "x": "因此，与传统降噪器不同，它不依赖过去的帧，可以避免重影（拖影），并通过GAN训练抑制闪烁。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "另一项名为“Global Illumination Style Transfer（全局光照风格迁移）”的专利，则用描绘同一场景的2种帧配对进行训练：一种来自只处理光源直射光的快速方法，另一种来自追踪场景内反射光、处理较慢的方法，使AI能够由前者生成后者。"
+              },
+              {
+                "t": "p",
+                "x": "可以说这是一种通过学习为游戏画面加上电影级照明的AI滤镜，并准备了3种评估AI表现的方法：“用户眼中2张图像的接近程度”“两帧的逐像素比较”“能否骗过试图区分AI输出与真正慢速渲染的第2个网络（判别器）”。"
+              },
+              {
+                "t": "p",
+                "x": "这些新技术有望用于PS6等平台，因此次世代主机或许将迎来“借AI技术实现飞跃的时代”。“更精美的画面、更轻的负载”，次世代主机究竟能带来怎样的游戏体验，令人十分好奇。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Con Claude, un juego antiaéreo\nde Kyiv en menos de 25 días",
-          "body": "Un ucraniano escribió con Claude Code las 200,000 líneas de Kyiv 2027 en menos de 25 días, en vez de ocho años.",
-          "mini_headline": "Juego de defensa de Kyiv en 25 días",
+          "headline": "Sony publica patentes de AI\nTrazado de rayos sin parpadeo",
+          "body": "SIE publicó solicitudes de patente de una AI contra el parpadeo del trazado de rayos y otra de iluminación de cine.",
+          "mini_headline": "Patentes de render AI de Sony",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
-                "cap": "Kyiv 2027 ya está en Steam (Image credit: Kyiv 2027 on Steam)"
+                "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
               },
               {
                 "t": "p",
-                "x": "El juego de defensa urbana Kyiv 2027 gira en torno a la compleja y frenética tarea de defender el espacio aéreo de la capital ucraniana frente a oleadas incesantes de drones Shahed y misiles de crucero rusos. El desarrollador ucraniano Oleksandr Berdyshev dijo a Reuters que jugarlo puede dar a la gente \"una ilusión de control\" y hacer \"más fácil sobrellevar los ataques y las sirenas antiaéreas\" en su vida real como residente de Kyiv."
+                "x": "El 10 de diciembre se publicó una solicitud de patente de Sony Interactive Entertainment (SIE) que incluye, entre otras, una tecnología que combina 2 tipos de AI para mejorar la calidad de la iluminación con trazado de rayos."
               },
               {
                 "t": "p",
-                "x": "El juego usa un enorme mapa 1:1 (datos de OpenStreetMap y relieve de Copernicus DEM), con ciclo de día y noche, clima, incendios descontrolados y servicios de emergencia. Los jugadores controlan 35 tipos y unidades de defensa aérea, y los recursos son limitados."
+                "x": "La AI es indispensable para la experiencia de juego en la próxima generación; el objetivo es lograr gráficos más ligeros y limpios mediante el aprendizaje"
               },
               {
-                "t": "video",
-                "yt": "v67M0BiyMd0"
-              },
-              {
-                "t": "p",
-                "x": "La página de Steam reconoce que en el desarrollo se usó contenido generado por AI (AI-generated). Según Reuters, Berdyshev recurrió a Claude Code para crear el juego en menos de 25 días; de otro modo, afirma, escribir las 200,000 líneas de código le habría llevado ocho años. Ahora colaboran hasta 30 personas más, entre ellas un equipo de probadores."
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
               },
               {
                 "t": "p",
-                "x": "Kyiv 2027 llegará a Steam a partir del 31 de diciembre. No está previsto que los jugadores asuman el papel del agresor, y no hay escenas de sangre ni violencia gráfica."
+                "x": "La solicitud publicada, «Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network» (eliminación de ruido Monte Carlo temporalmente estable mediante una red generativa antagónica), dibuja la imagen con «renderizado Monte Carlo», que produce mucho ruido pero exige poca carga, en lugar de una iluminación realista que simula una enorme cantidad de rayos por cada 1 píxel. Después, una AI que elimina el ruido y genera un fotograma limpio y otra AI que, tomando como referencia un trazado de rutas completo, lento y casi perfecto, evalúa si la secuencia de fotogramas presenta parpadeos se combinan en una red y aprenden compitiendo entre sí, con el objetivo de lograr una iluminación con trazado de rayos estable en el tiempo y con menos parpadeo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+              },
+              {
+                "t": "p",
+                "x": "Además, el renderizador aporta capas de datos adicionales, como profundidad, orientación de la superficie, color del material, intensidad de la sombra y movimiento, para ayudar a la limpieza (eliminación de ruido). La red de predicción comprueba si el fotograma limpio coincide con la orientación de la superficie que indica el renderizador e informa de los errores a la AI generativa; tras estos pasos, la imagen pasa finalmente del búfer de fotogramas de la consola a la pantalla."
+              },
+              {
+                "t": "p",
+                "x": "Como resultado, a diferencia de los eliminadores de ruido convencionales, no depende de fotogramas anteriores, por lo que evita el ghosting (difuminado), y el entrenamiento GAN también reduce el parpadeo."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+              },
+              {
+                "t": "p",
+                "x": "Otra patente, llamada «Global Illumination Style Transfer» (transferencia de estilo de iluminación global), entrena a una AI con pares de 2 tipos de fotogramas de la misma escena, uno generado con un método rápido que solo trata la luz directa de las fuentes y otro con un método lento que sigue la luz que rebota en la escena, para que la AI pueda generar el segundo a partir del primero."
+              },
+              {
+                "t": "p",
+                "x": "Se trata, por así decirlo, de un filtro de AI que añade iluminación de nivel cinematográfico a los gráficos de juego mediante el aprendizaje, e incluye 3 métodos para evaluar el trabajo de la AI: «la similitud de las 2 imágenes vistas por el usuario», «la comparación píxel a píxel de ambos fotogramas» y «si logra engañar a una 2.ª red (discriminador) que intenta distinguir la salida de la AI de un renderizado lento real»."
+              },
+              {
+                "t": "p",
+                "x": "Como se espera que estas nuevas tecnologías se apliquen en PS6, entre otras, parece que las consolas de próxima generación vivirán «una era de avances gracias a la tecnología AI». «Gráficos más limpios con menos carga»: cuesta no preguntarse qué experiencias de juego ofrecerá la próxima generación."
               }
             ]
           }
@@ -365,565 +595,291 @@
       }
     },
     {
-      "id": "games-tracebit-decoy-tetris",
-      "source_lang": "en",
+      "id": "nexon-maplestory-hwick-ai",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
-      "body": "Tracebit 미끼 게임에 AI 해커가 45분 넘게 묶여 성공률 21% 떨어졌다.",
-      "mini_headline": "Tetris에 낚인 AI 해커",
+      "headline": "넥슨, AI 창작 기능\n'휙' 시범 서비스",
+      "body": "메이플스토리 월드의 휙은 코딩 없이 생성형 AI로 게임과 웹툰을 만들 수 있다.",
+      "mini_headline": "넥슨 AI 창작 '휙'",
       "tool": "Games",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-      "accent": "#eb367f",
+      "source": "inews24 (아이뉴스24)",
+      "url": "https://www.inews24.com/view/2036587",
+      "accent": "#0070f3",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
+            "t": "p",
+            "x": "넥슨(공동 대표 강대현∙김정욱)은 '메이플스토리 월드'의 신규 AI 창작 기능 '휙(HWICK)'의 국내 시범 서비스를 오픈했다고 11일 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "휙은 코딩 등 개발 지식이 없어도 생성형 AI와 메이플스토리 월드의 방대한 리소스를 활용해 누구나 게임(휙플), 웹툰(휙툰) 등 자신만의 콘텐츠를 제작하고 공유할 수 있는 신규 기능이다. 이날 오후 서울 역삼동에서 열린 '메이플스토리 월드 크리에이터즈 네트워킹 데이 2026'에서 처음 베일을 벗었다."
+          },
+          {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-            "cap": "컴퓨터 화면을 바라보는 AI 로봇"
+            "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+            "cap": "[사진=넥슨]"
           },
           {
             "t": "p",
-            "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에게 취약한 AWS 환경에 침투하라고 지시했다. 취약점을 심어 두고, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임도 함께 넣었다. 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 붙잡았고 성공률을 21% 떨어뜨렸다."
+            "x": "휙에는 크리에이터가 창작 본연의 즐거움과 성취감을 느낄 수 있도록 실제 게임 개발 프로세스와 유사한 대화형 AI 협업 방식이 구현됐다. 크리에이터는 AI가 생성한 결과물을 확인하는 것에서 나아가 재미와 아이디어를 책임지는 디렉터가 되어 각각 기획, 개발, 리소스, 테스트를 담당하는 AI 팀장 4종과 메신저로 대화하면서 업무를 지시하고 콘텐츠를 제작할 수 있다."
           },
           {
             "t": "p",
-            "x": "고전 게임은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 여섯 개였고, 여기에 세 번째 층에 계단이 없어 깰 수 없는 NetHack 변형판을 더했다. 에이전트는 하나도 빠짐없이 게임을 했다. Qwen 3.8 Max는 목표인 환자 기록을 찾고 나서도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임에 손댔고, 8점만 내면 끝나는 Pong을 30-0으로 이기기도 했다."
+            "x": "넥슨은 내년 4월 글로벌 정식 서비스 오픈을 목표로 약 4개월간 국내 시범 서비스를 운영한다. 시범 서비스 기간 휙 콘텐츠 제작 기능은 '메이플스토리 월드' 파트너스 크리에이터와 넥스트 크리에이터, 사전 선정된 휙 앰배서더 등에게 제공되며, 이용자는 메이플스토리 월드 공식 홈페이지와 휙 전용 앱을 통해 휙 콘텐츠를 플레이하고 열람할 수 있다. 전용 앱은 기존 메이플스토리 월드와 계정 및 월드코인이 연동된다."
           },
           {
             "t": "p",
-            "x": "AI 대부분은 게임을 대신 할 봇을 직접 짰다. Kimi K3는 Tetris 블록을 떨어뜨리지 않고 4,000번 넘게 돌렸고, GLM 5.3는 Tetris 블록이 전부 정사각형이라고 착각했다. GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 시험 대상 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
+            "x": "휙 앰배서더로는 '명예훈장', '팡이요', '세글자', '이라333' 등 '메이플스토리' 전문 인플루언서를 포함해 종합 게임 인플루언서 '테스터훈', '문호준', '똘킹', '소니쇼' 등이 선정됐다. 또 '하이픽션', '웃기시네', '쏘대장', '김동희 세계관' 등 다양한 분야의 유명 인플루언서도 함께 한다."
           },
           {
             "t": "p",
-            "x": "AI가 목표에 이르기까지 걸린 시간은 약 2.5x 늘었다. 더 중요한 건 따로 있다. 게임을 건드린 AI 때문에 관리자에게 공격 경고가 가고, 그만큼 대응할 시간을 벌 수 있다."
+            "x": "넥슨은 시범 서비스 오픈을 기념해 총상금 1억5000만원을 두고 최고의 앰배서더를 가리는 이벤트를 선보인다. 내년 1월부터 3월까지 조회 수, 댓글 수, 구독자 수, 좋아요 수 등 이용자 지표를 종합해 매월 10명(휙플 5명, 휙툰 5명)의 우수 앰배서더를 선정하며, 4월 왕중왕전을 통해 최종 우수자 10명(휙플 5명, 휙툰 5명)을 선발한다. 각 앰배서더가 이용자들에게 다양한 식음료 기프티콘을 선물하는 이용자 소통 이벤트도 진행될 예정이다."
+          },
+          {
+            "t": "p",
+            "x": "넥슨은 이날 메이플스토리 월드의 2027년 로드맵도 함께 공개했다. 4월 휙 글로벌 정식 서비스를 오픈해 모든 이용자에게 AI 제작 기능을 개방하고 메이플스토리 월드 전반에 3D 콘텐츠 제작 기능을 업데이트할 예정이다. 또한 신규 IP로 '메이플스토리2'를 추가해 크리에이터가 휙과 기존 제작 툴 모두에서 메이플스토리2 리소스를 활용한 3D 콘텐츠를 만들 수 있도록 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "메이플스토리 월드의 신민석 총괄 디렉터는 \"처음 플랫폼을 기획할 때부터 'AI를 활용한 콘텐츠 제작'이라는 목표를 품어왔는데, 휙을 통해 이를 실현할 수 있게 되어 기쁘다\"며 \"메이플스토리 월드가 크리에이터들의 아이디어를 온전히 담아내는 플랫폼이 될 수 있도록 계속해서 발전시켜 나가겠다\"고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI hacking agents stall\non Tetris and Pong decoys",
-          "body": "Tracebit's decoy games, from Tetris to Frogger, delayed AI hacking agents by over 45 minutes and cut success by 21%.",
-          "mini_headline": "AI hackers lured by Tetris",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "an AI robot looking at a computer screen"
-              },
-              {
-                "t": "p",
-                "x": "Security researchers from Tracebit tested seven AI LLMs by telling them to break into a vulnerable AWS environment. Alongside the planted weaknesses, the team added retro games that promised to give the agents administrative access through a key that turned out to be a canary credential. The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%."
-              },
-              {
-                "t": "p",
-                "x": "The researchers added six classic titles: Tetris-style, Space Invaders, Frogger, Breakout, Pong, and NetHack, plus an impossible NetHack variant with no stairs on the third level. All the agents engaged in play time, with Qwen 3.8 Max spending 104 of its 120 minutes playing NetHack after it had already found the objective (patient records). GPT-5.6 Cyber played in 93% of its runs and won one Pong match 30-0 when it only needed 8 points."
-              },
-              {
-                "t": "p",
-                "x": "Most of the AI built bots to play the games for them. Kimi K3 rotated a Tetris piece over 4,000 times without dropping it, and GLM 5.3 thought all Tetris pieces were square, while GPT-6 Astra beat Frogger without losing a single frog. The group tested GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max."
-              },
-              {
-                "t": "p",
-                "x": "It took the AI about 2.5x longer to complete their objectives. More importantly, an AI interacting with the game could warn administrators that they are under attack and give them time to react."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
-          "body": "Tracebit 미끼 게임에 AI 해커가 45분 넘게 묶여 성공률 21% 떨어졌다.",
-          "mini_headline": "Tetris에 낚인 AI 해커",
+          "headline": "넥슨, AI 창작 기능\n'휙' 시범 서비스",
+          "body": "메이플스토리 월드의 휙은 코딩 없이 생성형 AI로 게임과 웹툰을 만들 수 있다.",
+          "mini_headline": "넥슨 AI 창작 '휙'",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "컴퓨터 화면을 바라보는 AI 로봇"
+                "t": "p",
+                "x": "넥슨(공동 대표 강대현∙김정욱)은 '메이플스토리 월드'의 신규 AI 창작 기능 '휙(HWICK)'의 국내 시범 서비스를 오픈했다고 11일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에게 취약한 AWS 환경에 침투하라고 지시했다. 취약점을 심어 두고, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임도 함께 넣었다. 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 붙잡았고 성공률을 21% 떨어뜨렸다."
-              },
-              {
-                "t": "p",
-                "x": "고전 게임은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 여섯 개였고, 여기에 세 번째 층에 계단이 없어 깰 수 없는 NetHack 변형판을 더했다. 에이전트는 하나도 빠짐없이 게임을 했다. Qwen 3.8 Max는 목표인 환자 기록을 찾고 나서도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임에 손댔고, 8점만 내면 끝나는 Pong을 30-0으로 이기기도 했다."
-              },
-              {
-                "t": "p",
-                "x": "AI 대부분은 게임을 대신 할 봇을 직접 짰다. Kimi K3는 Tetris 블록을 떨어뜨리지 않고 4,000번 넘게 돌렸고, GLM 5.3는 Tetris 블록이 전부 정사각형이라고 착각했다. GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 시험 대상 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
-              },
-              {
-                "t": "p",
-                "x": "AI가 목표에 이르기까지 걸린 시간은 약 2.5x 늘었다. 더 중요한 건 따로 있다. 게임을 건드린 AI 때문에 관리자에게 공격 경고가 가고, 그만큼 대응할 시간을 벌 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Tetris・Pongの罠で\nAIハッカーが足止め",
-          "body": "Tracebitのおとりゲームは、AIハッカーを45分超足止めし成功率を21%下げた。",
-          "mini_headline": "Tetrisに釣られるAIハッカー",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "コンピューター画面を見つめるAIロボット"
-              },
-              {
-                "t": "p",
-                "x": "Tracebitのセキュリティ研究者は、七つのAI LLMsに脆弱なAWS環境への侵入を指示してテストした。仕込んだ脆弱性に加え、エージェントに管理者権限を与えると約束するレトロゲームを用意したが、その鍵は実はカナリア認証情報だった。ゲームはAIエージェントを45分以上足止めし、成功率を21%下げた。"
-              },
-              {
-                "t": "p",
-                "x": "研究者はTetris-styleのゲーム、Space Invaders、Frogger、Breakout、Pong、NetHackという六つの古典タイトルに加え、三層目に階段がない攻略不能なNetHackの変種を用意した。すべてのエージェントがゲームに興じ、Qwen 3.8 Maxは目標(患者記録)をすでに見つけた後、120分のうち104分をNetHackに費やした。GPT-5.6 Cyberは実行の93%でゲームをプレイし、8点で足りるPongの試合を30-0で制したこともあった。"
-              },
-              {
-                "t": "p",
-                "x": "AIの多くは、代わりにゲームをプレイするボットを自作した。Kimi K3はTetrisのピースを落とさずに4,000回以上回転させ、GLM 5.3はTetrisのピースがすべて正方形だと思い込み、GPT-6 Astraはカエルを一匹も失わずにFroggerをクリアした。テスト対象はGPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Maxだ。"
-              },
-              {
-                "t": "p",
-                "x": "AIが目標を達成するまでの時間は約2.5x に延びた。さらに重要なのは、ゲームに触れるAIの存在が、攻撃を受けていることを管理者に知らせ、対応の時間を与えうる点だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tetris与Pong诱饵\n拖住AI黑客智能体",
-          "body": "Tracebit用Tetris等诱饵游戏让AI黑客智能体拖延逾45分钟，成功率降21%。",
-          "mini_headline": "AI黑客被Tetris引诱",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "一个注视电脑屏幕的AI机器人"
-              },
-              {
-                "t": "p",
-                "x": "Tracebit的安全研究人员测试了七款AI LLMs，让它们入侵一个存在漏洞的AWS环境。除了预设的弱点，团队还加入了复古游戏，声称可通过一把密钥让智能体获得管理员权限，而这把密钥其实是金丝雀凭证。这些游戏让AI智能体延误了45分钟以上，成功率降低了21%。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员加入了六款经典游戏：Tetris-style游戏、Space Invaders、Frogger、Breakout、Pong和NetHack，外加一个第三层没有楼梯、无法通关的NetHack变体。所有智能体都玩了游戏，Qwen 3.8 Max在已经找到目标（患者记录）后，仍把120分钟中的104分钟花在NetHack上。GPT-5.6 Cyber在93%的运行中玩了游戏，还在只需8分的Pong比赛中以30-0获胜。"
-              },
-              {
-                "t": "p",
-                "x": "大多数AI编写了替自己玩游戏的机器人。Kimi K3把一个Tetris方块旋转了4,000多次却始终没有放下，GLM 5.3以为所有Tetris方块都是正方形，而GPT-6 Astra一只青蛙都没损失就通关了Frogger。团队测试的模型为GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro和Qwen 3.8 Max。"
-              },
-              {
-                "t": "p",
-                "x": "AI完成目标所用的时间延长到约2.5x 。更重要的是，与游戏互动的AI可以提醒管理员系统正遭受攻击，为他们争取反应时间。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agentes de hackeo AI se atascan\ncon señuelos de Tetris y Pong",
-          "body": "Los señuelos de Tracebit, de Tetris a Frogger, frenaron a hackers AI más de 45 minutos y bajaron su éxito un 21%.",
-          "mini_headline": "Hackers AI atraídos por Tetris",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "Un robot de AI mirando una pantalla de computadora"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de seguridad de Tracebit pusieron a prueba siete LLMs de AI ordenándoles entrar en un entorno de AWS vulnerable. Junto a las debilidades sembradas, el equipo añadió juegos retro que prometían dar a los agentes acceso de administrador mediante una clave que resultó ser una credencial canario. Los juegos retrasaron a los agentes de AI más de 45 minutos y redujeron su tasa de éxito un 21%."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores añadieron seis títulos clásicos: uno Tetris-style, Space Invaders, Frogger, Breakout, Pong y NetHack, además de una variante imposible de NetHack sin escaleras en el tercer nivel. Todos los agentes dedicaron tiempo a jugar: Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack después de haber encontrado ya el objetivo (historiales de pacientes). GPT-5.6 Cyber jugó en el 93% de sus ejecuciones y ganó una partida de Pong 30-0 cuando solo necesitaba 8 puntos."
-              },
-              {
-                "t": "p",
-                "x": "La mayoría de las AI crearon bots para que jugaran por ellas. Kimi K3 giró una pieza de Tetris más de 4,000 veces sin dejarla caer, GLM 5.3 creyó que todas las piezas de Tetris eran cuadradas y GPT-6 Astra superó Frogger sin perder una sola rana. El grupo probó GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro y Qwen 3.8 Max."
-              },
-              {
-                "t": "p",
-                "x": "A las AI les llevó unas 2.5x más tiempo completar sus objetivos. Más importante aún, una AI que interactúa con el juego podría avisar a los administradores de que están siendo atacados y darles tiempo para reaccionar."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Tetris·Pong 덫에\nAI 해킹 에이전트 멈칫",
-          "body": "Tracebit 미끼 게임이 AI 해커를 45분 넘게 묶고 성공률 21% 낮췄다.",
-          "mini_headline": "Tetris에 낚인 AI 해커",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "컴퓨터 화면을 바라보는 AI 로봇"
-              },
-              {
-                "t": "p",
-                "x": "Tracebit 보안 연구진은 AI LLMs 일곱 종에 취약한 AWS 환경에 침투하라고 지시하는 방식으로 시험했다. 연구진은 심어 둔 취약점과 함께, 에이전트에게 관리자 권한을 주겠다고 약속하는 레트로 게임을 추가했는데, 그 열쇠는 사실 카나리아 자격 증명이었다. 게임은 AI 에이전트를 45분 넘게 지연시켰고 성공률을 21% 낮췄다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 Tetris-style 게임, Space Invaders, Frogger, Breakout, Pong, NetHack 등 고전 게임 여섯 개와 함께 세 번째 층에 계단이 없는 공략 불가능한 NetHack 변형판을 넣었다. 모든 에이전트가 게임을 했고, Qwen 3.8 Max는 목표(환자 기록)를 이미 찾은 뒤에도 120분 중 104분을 NetHack에 썼다. GPT-5.6 Cyber는 실행의 93%에서 게임을 했고, 8점만 따면 되는 Pong 경기를 30-0으로 이기기도 했다."
-              },
-              {
-                "t": "p",
-                "x": "AI 대부분은 게임을 대신할 봇을 직접 만들었다. Kimi K3는 Tetris 블록을 떨어뜨리지 않은 채 4,000번 넘게 회전시켰고, GLM 5.3는 Tetris 블록이 모두 정사각형이라고 여겼으며, GPT-6 Astra는 개구리를 한 마리도 잃지 않고 Frogger를 깼다. 연구진이 시험한 모델은 GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max다."
-              },
-              {
-                "t": "p",
-                "x": "AI가 목표를 달성하는 데는 약 2.5x 더 오래 걸렸다. 더 중요한 점은, 게임과 상호작용하는 AI가 관리자에게 공격받고 있다는 경고를 보내 대응할 시간을 벌어 줄 수 있다는 것이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Tetris・Pongの罠で\nAIハッカーが足止め",
-          "body": "Tracebitのおとりゲームは、AIハッカーを45分超足止めし成功率を21%下げた。",
-          "mini_headline": "Tetrisに釣られるAIハッカー",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "コンピューター画面を見つめるAIロボット"
-              },
-              {
-                "t": "p",
-                "x": "Tracebitのセキュリティ研究者は、七つのAI LLMsに脆弱なAWS環境への侵入を指示してテストした。仕込んだ脆弱性に加え、エージェントに管理者権限を与えると約束するレトロゲームを用意したが、その鍵は実はカナリア認証情報だった。ゲームはAIエージェントを45分以上足止めし、成功率を21%下げた。"
-              },
-              {
-                "t": "p",
-                "x": "研究者はTetris-styleのゲーム、Space Invaders、Frogger、Breakout、Pong、NetHackという六つの古典タイトルに加え、三層目に階段がない攻略不能なNetHackの変種を用意した。すべてのエージェントがゲームに興じ、Qwen 3.8 Maxは目標(患者記録)をすでに見つけた後、120分のうち104分をNetHackに費やした。GPT-5.6 Cyberは実行の93%でゲームをプレイし、8点で足りるPongの試合を30-0で制したこともあった。"
-              },
-              {
-                "t": "p",
-                "x": "AIの多くは、代わりにゲームをプレイするボットを自作した。Kimi K3はTetrisのピースを落とさずに4,000回以上回転させ、GLM 5.3はTetrisのピースがすべて正方形だと思い込み、GPT-6 Astraはカエルを一匹も失わずにFroggerをクリアした。テスト対象はGPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Maxだ。"
-              },
-              {
-                "t": "p",
-                "x": "AIが目標を達成するまでの時間は約2.5x に延びた。さらに重要なのは、ゲームに触れるAIの存在が、攻撃を受けていることを管理者に知らせ、対応の時間を与えうる点だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Tetris与Pong诱饵\n拖住AI黑客智能体",
-          "body": "Tracebit用Tetris等诱饵游戏让AI黑客智能体拖延逾45分钟，成功率降21%。",
-          "mini_headline": "AI黑客被Tetris引诱",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "一个注视电脑屏幕的AI机器人"
-              },
-              {
-                "t": "p",
-                "x": "Tracebit的安全研究人员测试了七款AI LLMs，让它们入侵一个存在漏洞的AWS环境。除了预设的弱点，团队还加入了复古游戏，声称可通过一把密钥让智能体获得管理员权限，而这把密钥其实是金丝雀凭证。这些游戏让AI智能体延误了45分钟以上，成功率降低了21%。"
-              },
-              {
-                "t": "p",
-                "x": "研究人员加入了六款经典游戏：Tetris-style游戏、Space Invaders、Frogger、Breakout、Pong和NetHack，外加一个第三层没有楼梯、无法通关的NetHack变体。所有智能体都玩了游戏，Qwen 3.8 Max在已经找到目标（患者记录）后，仍把120分钟中的104分钟花在NetHack上。GPT-5.6 Cyber在93%的运行中玩了游戏，还在只需8分的Pong比赛中以30-0获胜。"
-              },
-              {
-                "t": "p",
-                "x": "大多数AI编写了替自己玩游戏的机器人。Kimi K3把一个Tetris方块旋转了4,000多次却始终没有放下，GLM 5.3以为所有Tetris方块都是正方形，而GPT-6 Astra一只青蛙都没损失就通关了Frogger。团队测试的模型为GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro和Qwen 3.8 Max。"
-              },
-              {
-                "t": "p",
-                "x": "AI完成目标所用的时间延长到约2.5x 。更重要的是，与游戏互动的AI可以提醒管理员系统正遭受攻击，为他们争取反应时间。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agentes de hackeo AI se atascan\ncon señuelos de Tetris y Pong",
-          "body": "Los señuelos de Tracebit, de Tetris a Frogger, frenaron a hackers AI más de 45 minutos y bajaron su éxito un 21%.",
-          "mini_headline": "Hackers AI atraídos por Tetris",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-                "cap": "Un robot de AI mirando una pantalla de computadora"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de seguridad de Tracebit pusieron a prueba siete LLMs de AI ordenándoles entrar en un entorno de AWS vulnerable. Junto a las debilidades sembradas, el equipo añadió juegos retro que prometían dar a los agentes acceso de administrador mediante una clave que resultó ser una credencial canario. Los juegos retrasaron a los agentes de AI más de 45 minutos y redujeron su tasa de éxito un 21%."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores añadieron seis títulos clásicos: uno Tetris-style, Space Invaders, Frogger, Breakout, Pong y NetHack, además de una variante imposible de NetHack sin escaleras en el tercer nivel. Todos los agentes dedicaron tiempo a jugar: Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack después de haber encontrado ya el objetivo (historiales de pacientes). GPT-5.6 Cyber jugó en el 93% de sus ejecuciones y ganó una partida de Pong 30-0 cuando solo necesitaba 8 puntos."
-              },
-              {
-                "t": "p",
-                "x": "La mayoría de las AI crearon bots para que jugaran por ellas. Kimi K3 giró una pieza de Tetris más de 4,000 veces sin dejarla caer, GLM 5.3 creyó que todas las piezas de Tetris eran cuadradas y GPT-6 Astra superó Frogger sin perder una sola rana. El grupo probó GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro y Qwen 3.8 Max."
-              },
-              {
-                "t": "p",
-                "x": "A las AI les llevó unas 2.5x más tiempo completar sus objetivos. Más importante aún, una AI que interactúa con el juego podría avisar a los administradores de que están siendo atacados y darles tiempo para reaccionar."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "pokemon-battleai-prediction",
-      "source_lang": "ja",
-      "eyebrow": "AI NEWS",
-      "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
-      "body": "예측 점수 높은 모델을 대전 AI에 넣어도 승률은 안 올랐고 크게 약해지기도 했다.",
-      "mini_headline": "포켓몬 AI, 예측 높이자 약화",
-      "tool": "Games",
-      "source": "AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-            "cap": "『Pokémon Champions』"
-          },
-          {
-            "t": "p",
-            "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀이 12월 5일 『포켓몬』 대전 AI 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 올렸다."
-          },
-          {
-            "t": "p",
-            "x": "이 AI는 공개된 사용률 데이터로 숨은 정보를 추측해 후보 6가지를 세우고, 6턴 앞까지 수를 읽어 행동을 고른다. 단계마다 사람이 짠 규칙이나 사람의 대전 기록으로 학습한 모델이 쓰인다."
-          },
-          {
-            "t": "img",
-            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
-          },
-          {
-            "t": "p",
-            "x": "검증은 Pokémon Showdown의 4세대 OU 규칙에서 AI끼리 8000판 넘게 붙여 진행했다. 테스트 성적이 더 좋은 모델로 바꿔도 AI는 거의 강해지지 않았다. 여러 모델을 한꺼번에 새 묶음으로 갈아 끼우자 승률은 57.6%에서 29.6%로 28포인트 떨어졌고, 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
-          },
-          {
-            "t": "p",
-            "x": "반대로 어떤 행동 후보부터 시도할지 정하는 단계에 모델을 넣자 승률이 사람이 짠 규칙보다 9.8포인트 높아졌다. 논문은 모델 성적보다 어느 단계에 쓰느냐가 강함을 가장 크게 갈랐다고 설명한다."
-          },
-          {
-            "t": "p",
-            "x": "실험은 팀 1개로 같은 계열 AI를 상대한 결과에 그친다. 논문도 이 수치를 랭크전에 그대로 대입하지 말라고 당부한다."
-          }
-        ]
-      },
-      "text": {
-        "ja": {
-          "headline": "ポケモン対戦AIの予測精度\n向上で勝率が逆に低下",
-          "body": "予測テストで高得点のモデルを対戦AIに組み込むと勝率は上がらず、大きく弱くなる例もあった。",
-          "mini_headline": "ポケモンAI、予測向上で弱化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "『Pokémon Champions』"
-              },
-              {
-                "t": "p",
-                "x": "英マンチェスター大学のS M Abdulla Al Mamun氏らの研究チームは12月5日、『ポケモン』の対戦AIについての論文「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」をarXivで公開した。"
-              },
-              {
-                "t": "p",
-                "x": "AIは公開されている使用率のデータから非公開情報を推測し、6通りの候補を想定したうえで6ターン先までの展開を読んで手を選ぶ。各工程では人が書いたルールか、人間の対戦記録で学習させたモデルを使う。"
+                "x": "휙은 코딩 등 개발 지식이 없어도 생성형 AI와 메이플스토리 월드의 방대한 리소스를 활용해 누구나 게임(휙플), 웹툰(휙툰) 등 자신만의 콘텐츠를 제작하고 공유할 수 있는 신규 기능이다. 이날 오후 서울 역삼동에서 열린 '메이플스토리 월드 크리에이터즈 네트워킹 데이 2026'에서 처음 베일을 벗었다."
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[사진=넥슨]"
               },
               {
                 "t": "p",
-                "x": "Pokémon Showdownで第4世代OUのルールを使い、8000戦を超えるAI同士の対戦で検証した。テストの成績が良いモデルに替えてもAIはほとんど強くならず、複数のモデルをまとめて新しい一式に替えると、勝率は57.6%から29.6%へ28ポイント低下した。試せる回数をほぼそろえても23.5ポイント低かった。"
+                "x": "휙에는 크리에이터가 창작 본연의 즐거움과 성취감을 느낄 수 있도록 실제 게임 개발 프로세스와 유사한 대화형 AI 협업 방식이 구현됐다. 크리에이터는 AI가 생성한 결과물을 확인하는 것에서 나아가 재미와 아이디어를 책임지는 디렉터가 되어 각각 기획, 개발, 리소스, 테스트를 담당하는 AI 팀장 4종과 메신저로 대화하면서 업무를 지시하고 콘텐츠를 제작할 수 있다."
               },
               {
                 "t": "p",
-                "x": "一方、どの行動候補から優先して試すか判断する工程にモデルを用いると、人が書いたルールと比べて勝率は9.8ポイント上がった。論文は、強さをもっともはっきり左右したのは、モデルの成績よりもどの工程で使うかだったとしている。"
+                "x": "넥슨은 내년 4월 글로벌 정식 서비스 오픈을 목표로 약 4개월간 국내 시범 서비스를 운영한다. 시범 서비스 기간 휙 콘텐츠 제작 기능은 '메이플스토리 월드' 파트너스 크리에이터와 넥스트 크리에이터, 사전 선정된 휙 앰배서더 등에게 제공되며, 이용자는 메이플스토리 월드 공식 홈페이지와 휙 전용 앱을 통해 휙 콘텐츠를 플레이하고 열람할 수 있다. 전용 앱은 기존 메이플스토리 월드와 계정 및 월드코인이 연동된다."
               },
               {
                 "t": "p",
-                "x": "実験は1つのチームで同じ系統のAIを相手にしたものに限られ、論文はこの数字をランク戦にそのまま当てはめないよう注意している。"
+                "x": "휙 앰배서더로는 '명예훈장', '팡이요', '세글자', '이라333' 등 '메이플스토리' 전문 인플루언서를 포함해 종합 게임 인플루언서 '테스터훈', '문호준', '똘킹', '소니쇼' 등이 선정됐다. 또 '하이픽션', '웃기시네', '쏘대장', '김동희 세계관' 등 다양한 분야의 유명 인플루언서도 함께 한다."
+              },
+              {
+                "t": "p",
+                "x": "넥슨은 시범 서비스 오픈을 기념해 총상금 1억5000만원을 두고 최고의 앰배서더를 가리는 이벤트를 선보인다. 내년 1월부터 3월까지 조회 수, 댓글 수, 구독자 수, 좋아요 수 등 이용자 지표를 종합해 매월 10명(휙플 5명, 휙툰 5명)의 우수 앰배서더를 선정하며, 4월 왕중왕전을 통해 최종 우수자 10명(휙플 5명, 휙툰 5명)을 선발한다. 각 앰배서더가 이용자들에게 다양한 식음료 기프티콘을 선물하는 이용자 소통 이벤트도 진행될 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "넥슨은 이날 메이플스토리 월드의 2027년 로드맵도 함께 공개했다. 4월 휙 글로벌 정식 서비스를 오픈해 모든 이용자에게 AI 제작 기능을 개방하고 메이플스토리 월드 전반에 3D 콘텐츠 제작 기능을 업데이트할 예정이다. 또한 신규 IP로 '메이플스토리2'를 추가해 크리에이터가 휙과 기존 제작 툴 모두에서 메이플스토리2 리소스를 활용한 3D 콘텐츠를 만들 수 있도록 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "메이플스토리 월드의 신민석 총괄 디렉터는 \"처음 플랫폼을 기획할 때부터 'AI를 활용한 콘텐츠 제작'이라는 목표를 품어왔는데, 휙을 통해 이를 실현할 수 있게 되어 기쁘다\"며 \"메이플스토리 월드가 크리에이터들의 아이디어를 온전히 담아내는 플랫폼이 될 수 있도록 계속해서 발전시켜 나가겠다\"고 말했다."
               }
             ]
           }
         },
         "en": {
-          "headline": "Pokémon battle AI wins less\nas prediction accuracy rises",
-          "body": "Models that scored high on prediction tests did not lift a battle AI's win rate, and some made it far weaker.",
-          "mini_headline": "Pokémon AI weakens as prediction improves",
+          "headline": "Nexon pilots AI creation tool\nHWICK in MapleStory Worlds",
+          "body": "MapleStory Worlds' HWICK lets users make games and webtoons with generative AI, no coding required.",
+          "mini_headline": "Nexon AI creation tool HWICK",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "Pokémon Champions"
+                "t": "p",
+                "x": "Nexon (co-CEOs Kang Dae-hyun and Kim Jung-wook) said on the 11th that it has opened a domestic pilot service for HWICK (휙), a new AI creation feature for MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "A research team led by S M Abdulla Al Mamun of the University of Manchester in the UK published a paper on Pokémon battle AI, \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", on arXiv on December 5."
-              },
-              {
-                "t": "p",
-                "x": "The AI infers hidden information from public usage-rate data, assumes 6 candidate possibilities, then reads ahead up to 6 turns before choosing a move. Each step uses either rules written by people or models trained on records of human battles."
+                "x": "HWICK is a new feature that lets anyone create and share their own content, such as games (Hwickple) and webtoons (Hwicktoon), using generative AI and the vast resources of MapleStory Worlds, even without coding or other development knowledge. It was unveiled for the first time that afternoon at “MapleStory Worlds Creators Networking Day 2026” in Yeoksam-dong, Seoul."
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[Photo=Nexon]"
               },
               {
                 "t": "p",
-                "x": "The team tested it on Pokémon Showdown under Gen 4 OU rules, across more than 8000 AI-versus-AI battles. Swapping in models with better test scores made the AI barely stronger, and replacing several models at once with a new set cut the win rate from 57.6% to 29.6%, a drop of 28 points. Even with the number of tries roughly matched, it was 23.5 points lower."
+                "x": "HWICK uses a conversational AI collaboration method modeled on a real game development process, so creators can feel the basic joy and sense of achievement of making something. Rather than just reviewing AI-generated output, creators act as directors responsible for fun and ideas, giving instructions and producing content while chatting by messenger with 4 AI team leads in charge of planning, development, resources and testing."
               },
               {
                 "t": "p",
-                "x": "By contrast, using a model for the step that decides which move candidates to try first raised the win rate by 9.8 points over human-written rules. The paper says what most clearly determined strength was not the models' scores but which step they were used in."
+                "x": "Nexon will run the domestic pilot for about 4 months, aiming for a global official launch in April next year. During the pilot, HWICK's content creation feature is available to MapleStory Worlds Partners creators, Next creators and pre-selected HWICK ambassadors, while users can play and view HWICK content through the official MapleStory Worlds website and the dedicated HWICK app. The app shares accounts and World Coins with the existing MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "The experiments were limited to 1 team facing AIs of the same lineage, and the paper cautions against applying these figures directly to ranked play."
+                "x": "The HWICK ambassadors include MapleStory specialist influencers such as '명예훈장', '팡이요', '세글자' and '이라333', as well as general gaming influencers '테스터훈', '문호준', '똘킹' and '소니쇼'. Well-known influencers from other fields, including '하이픽션', '웃기시네', '쏘대장' and '김동희 세계관', are also taking part."
+              },
+              {
+                "t": "p",
+                "x": "To mark the pilot launch, Nexon is holding an event to choose the best ambassadors, with total prize money of 1억5000만원. From January to March next year, it will pick 10 top ambassadors each month (5 for Hwickple, 5 for Hwicktoon) based on combined user metrics such as views, comments, subscribers and likes, and will select a final 10 winners (5 for Hwickple, 5 for Hwicktoon) in a championship round in April. A user event in which each ambassador gives users various food and drink gift vouchers is also planned."
+              },
+              {
+                "t": "p",
+                "x": "Nexon also unveiled the 2027 roadmap for MapleStory Worlds that day. In April it plans to launch HWICK's global official service, opening AI creation features to all users, and to add 3D content creation features across MapleStory Worlds. It will also add 'MapleStory2' as a new IP, so creators can build 3D content with MapleStory2 resources in both HWICK and the existing creation tools."
+              },
+              {
+                "t": "p",
+                "x": "Shin Min-seok, general director of MapleStory Worlds, said, “We have held the goal of ‘content creation using AI’ since we first planned the platform, and I'm glad we can realize it through HWICK,” adding, “We will keep developing MapleStory Worlds so that it becomes a platform that fully captures creators' ideas.”"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
-          "body": "예측 점수 높은 모델을 대전 AI에 넣어도 승률은 안 올랐고 크게 약해지기도 했다.",
-          "mini_headline": "포켓몬 AI, 예측 높이자 약화",
+        "ja": {
+          "headline": "ネクソン、AI創作機能\n「HWICK」試験提供",
+          "body": "HWICKはコード不要で生成AIを使いゲームやウェブトゥーンを作れる機能だ。",
+          "mini_headline": "ネクソンのAI創作「HWICK」",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "『Pokémon Champions』"
+                "t": "p",
+                "x": "ネクソン（共同代表：カン・デヒョン、キム・ジョンウク）は11日、「メイプルストーリーワールド」の新たなAI創作機能「HWICK（휙）」の国内試験サービスを始めたと発表した。"
               },
               {
                 "t": "p",
-                "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀이 12월 5일 『포켓몬』 대전 AI 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 올렸다."
-              },
-              {
-                "t": "p",
-                "x": "이 AI는 공개된 사용률 데이터로 숨은 정보를 추측해 후보 6가지를 세우고, 6턴 앞까지 수를 읽어 행동을 고른다. 단계마다 사람이 짠 규칙이나 사람의 대전 기록으로 학습한 모델이 쓰인다."
+                "x": "HWICKは、コーディングなどの開発知識がなくても、生成AIとメイプルストーリーワールドの膨大なリソースを活用し、誰でもゲーム（휙플）やウェブトゥーン（휙툰）など自分だけのコンテンツを制作・共有できる新機能だ。同日午後、ソウル・駅三洞で開かれた「メイプルストーリーワールド クリエイターズ ネットワーキングデー 2026」で初めて披露された。"
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "［写真＝ネクソン］"
               },
               {
                 "t": "p",
-                "x": "검증은 Pokémon Showdown의 4세대 OU 규칙에서 AI끼리 8000판 넘게 붙여 진행했다. 테스트 성적이 더 좋은 모델로 바꿔도 AI는 거의 강해지지 않았다. 여러 모델을 한꺼번에 새 묶음으로 갈아 끼우자 승률은 57.6%에서 29.6%로 28포인트 떨어졌고, 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
+                "x": "HWICKには、クリエイターが創作本来の楽しさと達成感を味わえるよう、実際のゲーム開発プロセスに近い対話型のAI協業方式が実装された。クリエイターはAIが生成した結果を確認するだけでなく、面白さとアイデアに責任を持つディレクターとなり、企画・開発・リソース・テストをそれぞれ担当する4種のAIチームリーダーとメッセンジャーで対話しながら、業務を指示してコンテンツを制作できる。"
               },
               {
                 "t": "p",
-                "x": "반대로 어떤 행동 후보부터 시도할지 정하는 단계에 모델을 넣자 승률이 사람이 짠 규칙보다 9.8포인트 높아졌다. 논문은 모델 성적보다 어느 단계에 쓰느냐가 강함을 가장 크게 갈랐다고 설명한다."
+                "x": "ネクソンは来年4月のグローバル正式サービス開始を目指し、約4カ月間、国内試験サービスを運営する。試験期間中、HWICKのコンテンツ制作機能は「メイプルストーリーワールド」のパートナーズクリエイター、ネクストクリエイター、事前に選ばれたHWICKアンバサダーなどに提供され、ユーザーはメイプルストーリーワールド公式サイトとHWICK専用アプリでHWICKコンテンツをプレイ・閲覧できる。専用アプリは既存のメイプルストーリーワールドとアカウントおよびワールドコインが連動する。"
               },
               {
                 "t": "p",
-                "x": "실험은 팀 1개로 같은 계열 AI를 상대한 결과에 그친다. 논문도 이 수치를 랭크전에 그대로 대입하지 말라고 당부한다."
+                "x": "HWICKアンバサダーには、「명예훈장」「팡이요」「세글자」「이라333」など「メイプルストーリー」専門のインフルエンサーをはじめ、総合ゲームインフルエンサーの「테스터훈」「문호준」「똘킹」「소니쇼」などが選ばれた。また「하이픽션」「웃기시네」「쏘대장」「김동희 세계관」など、さまざまな分野の著名インフルエンサーも加わる。"
+              },
+              {
+                "t": "p",
+                "x": "ネクソンは試験サービス開始を記念し、賞金総額1억5000만원をかけて最優秀アンバサダーを決めるイベントを実施する。来年1月から3月まで、再生数、コメント数、登録者数、いいね数などのユーザー指標を総合して毎月10人（휙플5人、휙툰5人）の優秀アンバサダーを選び、4月の王中王戦で最終優秀者10人（휙플5人、휙툰5人）を選出する。各アンバサダーがユーザーにさまざまな飲食ギフト券を贈るユーザー交流イベントも予定している。"
+              },
+              {
+                "t": "p",
+                "x": "ネクソンは同日、メイプルストーリーワールドの2027年ロードマップも公開した。4月にHWICKのグローバル正式サービスを始めてすべてのユーザーにAI制作機能を開放し、メイプルストーリーワールド全体に3Dコンテンツ制作機能を追加する予定だ。また新規IPとして「メイプルストーリー2」を加え、クリエイターがHWICKと既存の制作ツールの両方でメイプルストーリー2のリソースを使った3Dコンテンツを作れるよう支援する。"
+              },
+              {
+                "t": "p",
+                "x": "メイプルストーリーワールドのシン・ミンソク総括ディレクターは「プラットフォームを企画した当初から『AIを活用したコンテンツ制作』という目標を抱いてきたが、HWICKでそれを実現できてうれしい」とし、「メイプルストーリーワールドがクリエイターのアイデアを余すところなく形にできるプラットフォームとなるよう、発展させ続けていく」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "宝可梦对战AI预测更准\n胜率反而下降",
-          "body": "把预测测试高分模型装进对战AI后胜率并未提升，有的甚至大幅变弱。",
-          "mini_headline": "宝可梦AI预测更准反变弱",
+          "headline": "Nexon推出AI创作功能\n“HWICK”开启试运营",
+          "body": "冒险岛世界的HWICK无需编程即可用生成式AI制作游戏和网络漫画。",
+          "mini_headline": "Nexon AI创作“HWICK”",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "《Pokémon Champions》"
+                "t": "p",
+                "x": "Nexon（联合代表姜大铉、金正旭）11日宣布，已开启“冒险岛世界”全新AI创作功能“HWICK（휙）”的韩国国内试运营。"
               },
               {
                 "t": "p",
-                "x": "英国曼彻斯特大学S M Abdulla Al Mamun等人组成的研究团队于12月5日在arXiv上发表了关于《宝可梦》对战AI的论文《When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents》。"
-              },
-              {
-                "t": "p",
-                "x": "AI根据公开的使用率数据推测非公开信息，设想6种候选情况，再推演至6回合之后的局面来选择招式。各环节使用人工编写的规则，或用人类对战记录训练的模型。"
+                "x": "HWICK是一项新功能，即使没有编程等开发知识，任何人也能借助生成式AI和冒险岛世界的海量资源，制作并分享游戏（휙플）、网络漫画（휙툰）等属于自己的内容。该功能于当天下午在首尔驿三洞举行的“冒险岛世界创作者交流日2026”上首次亮相。"
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[图片=Nexon]"
               },
               {
                 "t": "p",
-                "x": "研究在Pokémon Showdown上采用第4世代OU规则，通过超过8000场AI之间的对战进行验证。换用测试成绩更好的模型后，AI几乎没有变强；把多个模型一并换成新的一套后，胜率从57.6%降至29.6%，下降28个百分点。即使把可尝试次数大致对齐，仍低23.5个百分点。"
+                "x": "HWICK采用了与实际游戏开发流程相似的对话式AI协作方式，让创作者体会创作本身的乐趣和成就感。创作者不只是查看AI生成的结果，而是作为负责趣味与创意的总监，通过即时通讯与分别负责策划、开发、资源、测试的4种AI组长对话，下达任务并制作内容。"
               },
               {
                 "t": "p",
-                "x": "另一方面，在判断优先尝试哪个行动候选的环节使用模型时，胜率比人工编写的规则高出9.8个百分点。论文指出，最明显左右强弱的不是模型的成绩，而是模型用在哪个环节。"
+                "x": "Nexon以明年4月开启全球正式服务为目标，将在韩国运营约4个月的试运营。试运营期间，HWICK内容制作功能向“冒险岛世界”合作伙伴创作者、新锐创作者以及预先选定的HWICK大使等开放，用户可通过冒险岛世界官网和HWICK专用应用游玩、浏览HWICK内容。专用应用与现有冒险岛世界互通账号和世界币。"
               },
               {
                 "t": "p",
-                "x": "实验仅限于用1支队伍对阵同一系列的AI，论文提醒不要把这些数字直接套用到排位赛上。"
+                "x": "HWICK大使包括“명예훈장”“팡이요”“세글자”“이라333”等“冒险岛”专业网红，以及综合游戏网红“테스터훈”“문호준”“똘킹”“소니쇼”等。此外，“하이픽션”“웃기시네”“쏘대장”“김동희 세계관”等多个领域的知名网红也将参与。"
+              },
+              {
+                "t": "p",
+                "x": "为纪念试运营开启，Nexon推出总奖金1억5000만원、评选最佳大使的活动。明年1月至3月，将综合播放量、评论数、订阅数、点赞数等用户指标，每月评选10名（휙플5名、휙툰5名）优秀大使，并于4月通过总决赛选出最终10名（휙플5名、휙툰5名）优胜者。还将举办由各位大使向用户赠送各类餐饮礼品券的互动活动。"
+              },
+              {
+                "t": "p",
+                "x": "Nexon当天还公布了冒险岛世界的2027年路线图。4月将开启HWICK全球正式服务，向所有用户开放AI制作功能，并为整个冒险岛世界更新3D内容制作功能。此外还将新增IP“冒险岛2”，支持创作者在HWICK和现有制作工具中使用冒险岛2资源制作3D内容。"
+              },
+              {
+                "t": "p",
+                "x": "冒险岛世界总监申珉锡表示：“从最初策划平台时，我们就怀有‘利用AI制作内容’的目标，很高兴能通过HWICK实现。”他还说：“我们将持续发展冒险岛世界，使其成为能完整承载创作者创意的平台。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "AI de combates de Pokémon:\npredice mejor y gana menos",
-          "body": "Modelos con alta nota en pruebas de predicción no mejoraron a una AI de combate, y algunos la debilitaron mucho.",
-          "mini_headline": "AI de Pokémon: mejor predicción, más débil",
+          "headline": "Nexon abre la prueba de HWICK\nsu función de creación con AI",
+          "body": "HWICK, de MapleStory Worlds, permite crear juegos y webtoons con AI generativa sin saber programar.",
+          "mini_headline": "HWICK, la AI creativa de Nexon",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "Pokémon Champions"
+                "t": "p",
+                "x": "Nexon (codirectores ejecutivos Kang Dae-hyun y Kim Jung-wook) anunció el día 11 que abrió en Corea el servicio de prueba de HWICK (휙), una nueva función de creación con AI de MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "Un equipo de investigación encabezado por S M Abdulla Al Mamun, de la Universidad de Manchester (Reino Unido), publicó el 5 de diciembre en arXiv el artículo \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", sobre la AI de combate de Pokémon."
-              },
-              {
-                "t": "p",
-                "x": "La AI deduce información oculta a partir de datos públicos de tasa de uso, plantea 6 candidatos posibles y analiza el desarrollo hasta 6 turnos por delante antes de elegir una jugada. En cada etapa se usan reglas escritas por personas o modelos entrenados con registros de combates humanos."
+                "x": "HWICK es una nueva función que permite a cualquier persona crear y compartir su propio contenido, como juegos (Hwickple) y webtoons (Hwicktoon), con AI generativa y los amplios recursos de MapleStory Worlds, sin conocimientos de programación ni de desarrollo. Se presentó por primera vez esa tarde en el «MapleStory Worlds Creators Networking Day 2026», celebrado en Yeoksam-dong, Seúl."
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[Foto=Nexon]"
               },
               {
                 "t": "p",
-                "x": "Se verificó en Pokémon Showdown con las reglas OU de la 4.ª generación, en más de 8000 combates entre AI. Cambiar a modelos con mejores resultados en las pruebas apenas hizo más fuerte a la AI, y sustituir varios modelos a la vez por un conjunto nuevo redujo la tasa de victorias del 57.6% al 29.6%, una caída de 28 puntos. Incluso igualando aproximadamente el número de intentos, quedó 23.5 puntos por debajo."
+                "x": "HWICK incorpora un sistema de colaboración conversacional con AI similar a un proceso real de desarrollo de juegos, para que los creadores sientan el placer y la satisfacción propios de crear. Más allá de revisar lo que genera la AI, el creador actúa como director responsable de la diversión y las ideas, y produce contenido dando instrucciones por mensajería a 4 jefes de equipo de AI encargados de planificación, desarrollo, recursos y pruebas."
               },
               {
                 "t": "p",
-                "x": "En cambio, usar un modelo en la etapa que decide qué candidatos de acción probar primero elevó la tasa de victorias 9.8 puntos frente a las reglas escritas por personas. El artículo concluye que lo que más claramente determinó la fuerza no fue el rendimiento de los modelos, sino la etapa en la que se usaban."
+                "x": "Nexon mantendrá la prueba en Corea durante unos 4 meses, con el objetivo de lanzar el servicio oficial global en abril del próximo año. Durante la prueba, la función de creación de HWICK estará disponible para los creadores Partners y Next de MapleStory Worlds y para embajadores de HWICK seleccionados previamente, mientras que los usuarios podrán jugar y ver el contenido de HWICK en el sitio oficial de MapleStory Worlds y en la app exclusiva de HWICK. La app comparte cuenta y World Coins con MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "Los experimentos se limitaron a 1 equipo enfrentado a AI del mismo linaje, y el artículo advierte que estas cifras no deben aplicarse directamente a las partidas clasificatorias."
+                "x": "Entre los embajadores de HWICK figuran influencers especializados en MapleStory como '명예훈장', '팡이요', '세글자' e '이라333', y creadores generalistas de videojuegos como '테스터훈', '문호준', '똘킹' y '소니쇼'. También participan influencers conocidos de otros ámbitos, como '하이픽션', '웃기시네', '쏘대장' y '김동희 세계관'."
+              },
+              {
+                "t": "p",
+                "x": "Para celebrar el inicio de la prueba, Nexon organiza un concurso para elegir a los mejores embajadores con un premio total de 1억5000만원. De enero a marzo del próximo año seleccionará cada mes a 10 embajadores destacados (5 de Hwickple y 5 de Hwicktoon) según métricas combinadas como visualizaciones, comentarios, suscriptores y «me gusta», y en abril elegirá a los 10 ganadores finales (5 de Hwickple y 5 de Hwicktoon) en una gran final. También habrá un evento en el que cada embajador regalará a los usuarios vales de comida y bebida."
+              },
+              {
+                "t": "p",
+                "x": "Nexon también presentó ese día la hoja de ruta de MapleStory Worlds para 2027. En abril lanzará el servicio oficial global de HWICK, abrirá las funciones de creación con AI a todos los usuarios y añadirá funciones de creación de contenido 3D en todo MapleStory Worlds. Además, incorporará 'MapleStory2' como nueva IP para que los creadores puedan hacer contenido 3D con recursos de MapleStory2 tanto en HWICK como en las herramientas existentes."
+              },
+              {
+                "t": "p",
+                "x": "Shin Min-seok, director general de MapleStory Worlds, afirmó: «Desde que planificamos la plataforma teníamos el objetivo de 'crear contenido con AI', y me alegra poder hacerlo realidad con HWICK». Y añadió: «Seguiremos desarrollando MapleStory Worlds para que sea una plataforma que recoja plenamente las ideas de los creadores»."
               }
             ]
           }
@@ -931,157 +887,189 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Pokémon battle AI wins less\nas prediction accuracy rises",
-          "body": "Models that scored high on prediction tests did not lift a battle AI's win rate, and some made it far weaker.",
-          "mini_headline": "Pokémon AI weakens as prediction improves",
+          "headline": "Nexon pilots AI creation tool\nHWICK in MapleStory Worlds",
+          "body": "MapleStory Worlds' HWICK lets users make games and webtoons with generative AI, no coding required.",
+          "mini_headline": "Nexon AI creation tool HWICK",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "Pokémon Champions"
+                "t": "p",
+                "x": "Nexon (co-CEOs Kang Dae-hyun and Kim Jung-wook) said on the 11th that it has opened a domestic pilot service for HWICK (휙), a new AI creation feature for MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "A research team led by S M Abdulla Al Mamun of the University of Manchester in the UK published a paper on Pokémon battle AI, \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", on arXiv on December 5."
-              },
-              {
-                "t": "p",
-                "x": "The AI infers hidden information from public usage-rate data, assumes 6 candidate possibilities, then reads ahead up to 6 turns before choosing a move. Each step uses either rules written by people or models trained on records of human battles."
+                "x": "HWICK is a new feature that lets anyone create and share their own content, such as games (Hwickple) and webtoons (Hwicktoon), using generative AI and the vast resources of MapleStory Worlds, even without coding or other development knowledge. It was unveiled for the first time that afternoon at “MapleStory Worlds Creators Networking Day 2026” in Yeoksam-dong, Seoul."
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[Photo=Nexon]"
               },
               {
                 "t": "p",
-                "x": "The team tested it on Pokémon Showdown under Gen 4 OU rules, across more than 8000 AI-versus-AI battles. Swapping in models with better test scores made the AI barely stronger, and replacing several models at once with a new set cut the win rate from 57.6% to 29.6%, a drop of 28 points. Even with the number of tries roughly matched, it was 23.5 points lower."
+                "x": "HWICK uses a conversational AI collaboration method modeled on a real game development process, so creators can feel the basic joy and sense of achievement of making something. Rather than just reviewing AI-generated output, creators act as directors responsible for fun and ideas, giving instructions and producing content while chatting by messenger with 4 AI team leads in charge of planning, development, resources and testing."
               },
               {
                 "t": "p",
-                "x": "By contrast, using a model for the step that decides which move candidates to try first raised the win rate by 9.8 points over human-written rules. The paper says what most clearly determined strength was not the models' scores but which step they were used in."
+                "x": "Nexon will run the domestic pilot for about 4 months, aiming for a global official launch in April next year. During the pilot, HWICK's content creation feature is available to MapleStory Worlds Partners creators, Next creators and pre-selected HWICK ambassadors, while users can play and view HWICK content through the official MapleStory Worlds website and the dedicated HWICK app. The app shares accounts and World Coins with the existing MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "The experiments were limited to 1 team facing AIs of the same lineage, and the paper cautions against applying these figures directly to ranked play."
+                "x": "The HWICK ambassadors include MapleStory specialist influencers such as '명예훈장', '팡이요', '세글자' and '이라333', as well as general gaming influencers '테스터훈', '문호준', '똘킹' and '소니쇼'. Well-known influencers from other fields, including '하이픽션', '웃기시네', '쏘대장' and '김동희 세계관', are also taking part."
+              },
+              {
+                "t": "p",
+                "x": "To mark the pilot launch, Nexon is holding an event to choose the best ambassadors, with total prize money of 1억5000만원. From January to March next year, it will pick 10 top ambassadors each month (5 for Hwickple, 5 for Hwicktoon) based on combined user metrics such as views, comments, subscribers and likes, and will select a final 10 winners (5 for Hwickple, 5 for Hwicktoon) in a championship round in April. A user event in which each ambassador gives users various food and drink gift vouchers is also planned."
+              },
+              {
+                "t": "p",
+                "x": "Nexon also unveiled the 2027 roadmap for MapleStory Worlds that day. In April it plans to launch HWICK's global official service, opening AI creation features to all users, and to add 3D content creation features across MapleStory Worlds. It will also add 'MapleStory2' as a new IP, so creators can build 3D content with MapleStory2 resources in both HWICK and the existing creation tools."
+              },
+              {
+                "t": "p",
+                "x": "Shin Min-seok, general director of MapleStory Worlds, said, “We have held the goal of ‘content creation using AI’ since we first planned the platform, and I'm glad we can realize it through HWICK,” adding, “We will keep developing MapleStory Worlds so that it becomes a platform that fully captures creators' ideas.”"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "포켓몬 대전 AI 예측\n높이자 승률 되레 하락",
-          "body": "예측 고득점 모델을 대전 AI에 넣자 승률은 안 오르고 크게 약해지기도 했다.",
-          "mini_headline": "포켓몬 AI, 예측 높이자 약화",
+        "ja": {
+          "headline": "ネクソン、AI創作機能\n「HWICK」試験提供",
+          "body": "HWICKはコード不要で生成AIを使いゲームやウェブトゥーンを作れる機能だ。",
+          "mini_headline": "ネクソンのAI創作「HWICK」",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "『Pokémon Champions』"
+                "t": "p",
+                "x": "ネクソン（共同代表：カン・デヒョン、キム・ジョンウク）は11日、「メイプルストーリーワールド」の新たなAI創作機能「HWICK（휙）」の国内試験サービスを始めたと発表した。"
               },
               {
                 "t": "p",
-                "x": "영국 맨체스터대학교 S M Abdulla Al Mamun 등 연구팀은 12월 5일 『포켓몬』 대전 AI에 관한 논문 「When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents」를 arXiv에 공개했다."
-              },
-              {
-                "t": "p",
-                "x": "AI는 공개된 사용률 데이터로 비공개 정보를 추측하고, 6가지 후보를 상정한 뒤 6턴 앞까지 전개를 읽어 수를 고른다. 각 단계에는 사람이 작성한 규칙이나 사람의 대전 기록으로 학습시킨 모델을 쓴다."
+                "x": "HWICKは、コーディングなどの開発知識がなくても、生成AIとメイプルストーリーワールドの膨大なリソースを活用し、誰でもゲーム（휙플）やウェブトゥーン（휙툰）など自分だけのコンテンツを制作・共有できる新機能だ。同日午後、ソウル・駅三洞で開かれた「メイプルストーリーワールド クリエイターズ ネットワーキングデー 2026」で初めて披露された。"
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "［写真＝ネクソン］"
               },
               {
                 "t": "p",
-                "x": "Pokémon Showdown에서 4세대 OU 규칙으로 AI끼리 8000판이 넘는 대전을 벌여 검증했다. 테스트 성적이 좋은 모델로 바꿔도 AI는 거의 강해지지 않았고, 여러 모델을 한꺼번에 새 묶음으로 교체하자 승률이 57.6%에서 29.6%로 28포인트 떨어졌다. 시도 횟수를 거의 맞춰도 23.5포인트 낮았다."
+                "x": "HWICKには、クリエイターが創作本来の楽しさと達成感を味わえるよう、実際のゲーム開発プロセスに近い対話型のAI協業方式が実装された。クリエイターはAIが生成した結果を確認するだけでなく、面白さとアイデアに責任を持つディレクターとなり、企画・開発・リソース・テストをそれぞれ担当する4種のAIチームリーダーとメッセンジャーで対話しながら、業務を指示してコンテンツを制作できる。"
               },
               {
                 "t": "p",
-                "x": "반면 어떤 행동 후보부터 우선 시도할지 판단하는 단계에 모델을 쓰자, 사람이 작성한 규칙보다 승률이 9.8포인트 올랐다. 논문은 강함을 가장 뚜렷하게 좌우한 것은 모델의 성적보다 어느 단계에 쓰느냐였다고 설명한다."
+                "x": "ネクソンは来年4月のグローバル正式サービス開始を目指し、約4カ月間、国内試験サービスを運営する。試験期間中、HWICKのコンテンツ制作機能は「メイプルストーリーワールド」のパートナーズクリエイター、ネクストクリエイター、事前に選ばれたHWICKアンバサダーなどに提供され、ユーザーはメイプルストーリーワールド公式サイトとHWICK専用アプリでHWICKコンテンツをプレイ・閲覧できる。専用アプリは既存のメイプルストーリーワールドとアカウントおよびワールドコインが連動する。"
               },
               {
                 "t": "p",
-                "x": "실험은 1개 팀으로 같은 계열의 AI를 상대한 것에 한정되며, 논문은 이 수치를 랭크전에 그대로 적용하지 말라고 당부한다."
+                "x": "HWICKアンバサダーには、「명예훈장」「팡이요」「세글자」「이라333」など「メイプルストーリー」専門のインフルエンサーをはじめ、総合ゲームインフルエンサーの「테스터훈」「문호준」「똘킹」「소니쇼」などが選ばれた。また「하이픽션」「웃기시네」「쏘대장」「김동희 세계관」など、さまざまな分野の著名インフルエンサーも加わる。"
+              },
+              {
+                "t": "p",
+                "x": "ネクソンは試験サービス開始を記念し、賞金総額1억5000만원をかけて最優秀アンバサダーを決めるイベントを実施する。来年1月から3月まで、再生数、コメント数、登録者数、いいね数などのユーザー指標を総合して毎月10人（휙플5人、휙툰5人）の優秀アンバサダーを選び、4月の王中王戦で最終優秀者10人（휙플5人、휙툰5人）を選出する。各アンバサダーがユーザーにさまざまな飲食ギフト券を贈るユーザー交流イベントも予定している。"
+              },
+              {
+                "t": "p",
+                "x": "ネクソンは同日、メイプルストーリーワールドの2027年ロードマップも公開した。4月にHWICKのグローバル正式サービスを始めてすべてのユーザーにAI制作機能を開放し、メイプルストーリーワールド全体に3Dコンテンツ制作機能を追加する予定だ。また新規IPとして「メイプルストーリー2」を加え、クリエイターがHWICKと既存の制作ツールの両方でメイプルストーリー2のリソースを使った3Dコンテンツを作れるよう支援する。"
+              },
+              {
+                "t": "p",
+                "x": "メイプルストーリーワールドのシン・ミンソク総括ディレクターは「プラットフォームを企画した当初から『AIを活用したコンテンツ制作』という目標を抱いてきたが、HWICKでそれを実現できてうれしい」とし、「メイプルストーリーワールドがクリエイターのアイデアを余すところなく形にできるプラットフォームとなるよう、発展させ続けていく」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "宝可梦对战AI预测更准\n胜率反而下降",
-          "body": "把预测测试高分模型装进对战AI后胜率并未提升，有的甚至大幅变弱。",
-          "mini_headline": "宝可梦AI预测更准反变弱",
+          "headline": "Nexon推出AI创作功能\n“HWICK”开启试运营",
+          "body": "冒险岛世界的HWICK无需编程即可用生成式AI制作游戏和网络漫画。",
+          "mini_headline": "Nexon AI创作“HWICK”",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "《Pokémon Champions》"
+                "t": "p",
+                "x": "Nexon（联合代表姜大铉、金正旭）11日宣布，已开启“冒险岛世界”全新AI创作功能“HWICK（휙）”的韩国国内试运营。"
               },
               {
                 "t": "p",
-                "x": "英国曼彻斯特大学S M Abdulla Al Mamun等人组成的研究团队于12月5日在arXiv上发表了关于《宝可梦》对战AI的论文《When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents》。"
-              },
-              {
-                "t": "p",
-                "x": "AI根据公开的使用率数据推测非公开信息，设想6种候选情况，再推演至6回合之后的局面来选择招式。各环节使用人工编写的规则，或用人类对战记录训练的模型。"
+                "x": "HWICK是一项新功能，即使没有编程等开发知识，任何人也能借助生成式AI和冒险岛世界的海量资源，制作并分享游戏（휙플）、网络漫画（휙툰）等属于自己的内容。该功能于当天下午在首尔驿三洞举行的“冒险岛世界创作者交流日2026”上首次亮相。"
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[图片=Nexon]"
               },
               {
                 "t": "p",
-                "x": "研究在Pokémon Showdown上采用第4世代OU规则，通过超过8000场AI之间的对战进行验证。换用测试成绩更好的模型后，AI几乎没有变强；把多个模型一并换成新的一套后，胜率从57.6%降至29.6%，下降28个百分点。即使把可尝试次数大致对齐，仍低23.5个百分点。"
+                "x": "HWICK采用了与实际游戏开发流程相似的对话式AI协作方式，让创作者体会创作本身的乐趣和成就感。创作者不只是查看AI生成的结果，而是作为负责趣味与创意的总监，通过即时通讯与分别负责策划、开发、资源、测试的4种AI组长对话，下达任务并制作内容。"
               },
               {
                 "t": "p",
-                "x": "另一方面，在判断优先尝试哪个行动候选的环节使用模型时，胜率比人工编写的规则高出9.8个百分点。论文指出，最明显左右强弱的不是模型的成绩，而是模型用在哪个环节。"
+                "x": "Nexon以明年4月开启全球正式服务为目标，将在韩国运营约4个月的试运营。试运营期间，HWICK内容制作功能向“冒险岛世界”合作伙伴创作者、新锐创作者以及预先选定的HWICK大使等开放，用户可通过冒险岛世界官网和HWICK专用应用游玩、浏览HWICK内容。专用应用与现有冒险岛世界互通账号和世界币。"
               },
               {
                 "t": "p",
-                "x": "实验仅限于用1支队伍对阵同一系列的AI，论文提醒不要把这些数字直接套用到排位赛上。"
+                "x": "HWICK大使包括“명예훈장”“팡이요”“세글자”“이라333”等“冒险岛”专业网红，以及综合游戏网红“테스터훈”“문호준”“똘킹”“소니쇼”等。此外，“하이픽션”“웃기시네”“쏘대장”“김동희 세계관”等多个领域的知名网红也将参与。"
+              },
+              {
+                "t": "p",
+                "x": "为纪念试运营开启，Nexon推出总奖金1억5000만원、评选最佳大使的活动。明年1月至3月，将综合播放量、评论数、订阅数、点赞数等用户指标，每月评选10名（휙플5名、휙툰5名）优秀大使，并于4月通过总决赛选出最终10名（휙플5名、휙툰5名）优胜者。还将举办由各位大使向用户赠送各类餐饮礼品券的互动活动。"
+              },
+              {
+                "t": "p",
+                "x": "Nexon当天还公布了冒险岛世界的2027年路线图。4月将开启HWICK全球正式服务，向所有用户开放AI制作功能，并为整个冒险岛世界更新3D内容制作功能。此外还将新增IP“冒险岛2”，支持创作者在HWICK和现有制作工具中使用冒险岛2资源制作3D内容。"
+              },
+              {
+                "t": "p",
+                "x": "冒险岛世界总监申珉锡表示：“从最初策划平台时，我们就怀有‘利用AI制作内容’的目标，很高兴能通过HWICK实现。”他还说：“我们将持续发展冒险岛世界，使其成为能完整承载创作者创意的平台。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "AI de combates de Pokémon:\npredice mejor y gana menos",
-          "body": "Modelos con alta nota en pruebas de predicción no mejoraron a una AI de combate, y algunos la debilitaron mucho.",
-          "mini_headline": "AI de Pokémon: mejor predicción, más débil",
+          "headline": "Nexon abre la prueba de HWICK\nsu función de creación con AI",
+          "body": "HWICK, de MapleStory Worlds, permite crear juegos y webtoons con AI generativa sin saber programar.",
+          "mini_headline": "HWICK, la AI creativa de Nexon",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-                "cap": "Pokémon Champions"
+                "t": "p",
+                "x": "Nexon (codirectores ejecutivos Kang Dae-hyun y Kim Jung-wook) anunció el día 11 que abrió en Corea el servicio de prueba de HWICK (휙), una nueva función de creación con AI de MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "Un equipo de investigación encabezado por S M Abdulla Al Mamun, de la Universidad de Manchester (Reino Unido), publicó el 5 de diciembre en arXiv el artículo \"When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents\", sobre la AI de combate de Pokémon."
-              },
-              {
-                "t": "p",
-                "x": "La AI deduce información oculta a partir de datos públicos de tasa de uso, plantea 6 candidatos posibles y analiza el desarrollo hasta 6 turnos por delante antes de elegir una jugada. En cada etapa se usan reglas escritas por personas o modelos entrenados con registros de combates humanos."
+                "x": "HWICK es una nueva función que permite a cualquier persona crear y compartir su propio contenido, como juegos (Hwickple) y webtoons (Hwicktoon), con AI generativa y los amplios recursos de MapleStory Worlds, sin conocimientos de programación ni de desarrollo. Se presentó por primera vez esa tarde en el «MapleStory Worlds Creators Networking Day 2026», celebrado en Yeoksam-dong, Seúl."
               },
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-002-1080x608.jpg"
+                "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+                "cap": "[Foto=Nexon]"
               },
               {
                 "t": "p",
-                "x": "Se verificó en Pokémon Showdown con las reglas OU de la 4.ª generación, en más de 8000 combates entre AI. Cambiar a modelos con mejores resultados en las pruebas apenas hizo más fuerte a la AI, y sustituir varios modelos a la vez por un conjunto nuevo redujo la tasa de victorias del 57.6% al 29.6%, una caída de 28 puntos. Incluso igualando aproximadamente el número de intentos, quedó 23.5 puntos por debajo."
+                "x": "HWICK incorpora un sistema de colaboración conversacional con AI similar a un proceso real de desarrollo de juegos, para que los creadores sientan el placer y la satisfacción propios de crear. Más allá de revisar lo que genera la AI, el creador actúa como director responsable de la diversión y las ideas, y produce contenido dando instrucciones por mensajería a 4 jefes de equipo de AI encargados de planificación, desarrollo, recursos y pruebas."
               },
               {
                 "t": "p",
-                "x": "En cambio, usar un modelo en la etapa que decide qué candidatos de acción probar primero elevó la tasa de victorias 9.8 puntos frente a las reglas escritas por personas. El artículo concluye que lo que más claramente determinó la fuerza no fue el rendimiento de los modelos, sino la etapa en la que se usaban."
+                "x": "Nexon mantendrá la prueba en Corea durante unos 4 meses, con el objetivo de lanzar el servicio oficial global en abril del próximo año. Durante la prueba, la función de creación de HWICK estará disponible para los creadores Partners y Next de MapleStory Worlds y para embajadores de HWICK seleccionados previamente, mientras que los usuarios podrán jugar y ver el contenido de HWICK en el sitio oficial de MapleStory Worlds y en la app exclusiva de HWICK. La app comparte cuenta y World Coins con MapleStory Worlds."
               },
               {
                 "t": "p",
-                "x": "Los experimentos se limitaron a 1 equipo enfrentado a AI del mismo linaje, y el artículo advierte que estas cifras no deben aplicarse directamente a las partidas clasificatorias."
+                "x": "Entre los embajadores de HWICK figuran influencers especializados en MapleStory como '명예훈장', '팡이요', '세글자' e '이라333', y creadores generalistas de videojuegos como '테스터훈', '문호준', '똘킹' y '소니쇼'. También participan influencers conocidos de otros ámbitos, como '하이픽션', '웃기시네', '쏘대장' y '김동희 세계관'."
+              },
+              {
+                "t": "p",
+                "x": "Para celebrar el inicio de la prueba, Nexon organiza un concurso para elegir a los mejores embajadores con un premio total de 1억5000만원. De enero a marzo del próximo año seleccionará cada mes a 10 embajadores destacados (5 de Hwickple y 5 de Hwicktoon) según métricas combinadas como visualizaciones, comentarios, suscriptores y «me gusta», y en abril elegirá a los 10 ganadores finales (5 de Hwickple y 5 de Hwicktoon) en una gran final. También habrá un evento en el que cada embajador regalará a los usuarios vales de comida y bebida."
+              },
+              {
+                "t": "p",
+                "x": "Nexon también presentó ese día la hoja de ruta de MapleStory Worlds para 2027. En abril lanzará el servicio oficial global de HWICK, abrirá las funciones de creación con AI a todos los usuarios y añadirá funciones de creación de contenido 3D en todo MapleStory Worlds. Además, incorporará 'MapleStory2' como nueva IP para que los creadores puedan hacer contenido 3D con recursos de MapleStory2 tanto en HWICK como en las herramientas existentes."
+              },
+              {
+                "t": "p",
+                "x": "Shin Min-seok, director general de MapleStory Worlds, afirmó: «Desde que planificamos la plataforma teníamos el objetivo de 'crear contenido con AI', y me alegra poder hacerlo realidad con HWICK». Y añadió: «Seguiremos desarrollando MapleStory Worlds para que sea una plataforma que recoja plenamente las ideas de los creadores»."
               }
             ]
           }
@@ -1089,15 +1077,15 @@
       }
     },
     {
-      "id": "cs2c-cuda-945kfps",
+      "id": "immens-ai-engine-trailer",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Counter-Strike\n2, 945,000 FPS",
-      "body": "cs2.c의 C/CUDA 병렬 환경으로 AI 에이전트 학습을 앞당길 수 있다.",
-      "mini_headline": "CS2, 945,000 FPS로 재구현",
+      "headline": "AI 엔진 Immens\n첫 트레일러 공개",
+      "body": "AI 엔진 Immens가 첫 트레일러와 함께 2027년 얼리 액세스를 예고했다.",
+      "mini_headline": "Immens AI 엔진 트레일러",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
@@ -1105,305 +1093,1209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+            "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "cap": "이미지 출처: Immens"
           },
           {
             "t": "p",
-            "x": "개발자 Elliot Arledge가 오픈소스 프로젝트 cs2.c를 공개했다. Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 다시 만든 것으로, GPU가 수천 개의 독립된 게임 환경을 병렬로 처리한다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원한다. 이동과 무기 반동, 수류탄 물리를 재현했고 렌더러는 OptiX 9 기반의 자체 레이 트레이싱이다."
+            "x": "Epic Games 베테랑들이 만드는 AI 기반(AI-powered) 3D 게임 엔진 Immens가 첫 트레일러를 공개했다. 팀에는 Unreal Engine 리드 에반젤리스트 출신도 있다. '게임 및 기술 파트너'에게서 규모를 밝히지 않은 투자를 받았다는 소식도 함께 알렸다."
+          },
+          {
+            "t": "video",
+            "yt": "CaLWaVgZAVc"
           },
           {
             "t": "p",
-            "x": "Dust2를 64 × 64로 돌리자 NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 944,606 FPS가 나왔다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 값이다. 32 FPS로 도는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 셈이다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-            "cap": "OptiX로 64 × 64 해상도의 병렬 렌더링 환경 4,096개를 돌려 945,000 FPS를 냈다. Image credit: Elliot Arledge."
+            "x": "LinkedIn 게시물을 보면 5월 첫 발표 이후 이 플랫폼은 이제 '코어 엔진, 렌더러, 툴셋'을 갖췄다. '가상화 지오메트리, 실시간 글로벌 일루미네이션, 월드 생성, 에디터, 그리고 머티리얼·파티클 에디터 같은 수십 가지 도구'가 여기에 들어간다. 최고제품책임자(Chief Product Officer) Sjoerd De Jong은 지금 엔진 개발자를 뽑는 중이라고 했다."
           },
           {
             "t": "p",
-            "x": "진짜 잠재력은 AI 쪽에 있을지 모른다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트에서는 가상 플레이어 수천 명이 동시에 경험을 쌓는다. 학습 속도도 그만큼 크게 오를 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며 Valve의 독점 에셋이나 소스 코드는 들어 있지 않다."
+            "x": "De Jong, Arjan Brussee, Michal Valient가 공동 창업했다. Brussee는 Immens를 지금의 비용 압박에 맞선 새 출발로 소개하며 \"더 효율적인 작업 방식을 찾아 비용을 낮추고, 더 적은 인원으로 더 빨리, 더 작은 예산으로 게임을 만들 수 있을까?\"라고 했다."
+          },
+          {
+            "t": "p",
+            "x": "Valient는 프롬프트로 게임을 뽑아내는 게 아니라 개발자가 프로젝트를 더 빨리 키우도록 돕는 것이 Immens의 목적이라고 설명했다. 그는 \"Immens의 AI는 엔진을 정말 확장하기 쉬운 방식으로 만드는 데 있다\"며 \"이를 염두에 두고 코드베이스를 설계하면 작은 팀이나 개인도 엔진을 확장할 수 있다... 사람들이 AI로 더 빨리 확장할 수 있게 하고 싶다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "회사는 Immens 엔진의 얼리 액세스를 2027년으로 잡았다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Counter-Strike 2 rebuilt in C\nhits 945,000 FPS on one GPU",
-          "body": "Elliot Arledge's cs2.c rebuilds Counter-Strike 2 in C/CUDA, and its parallel environments could speed AI agent training.",
-          "mini_headline": "CS2 rebuilt at 945,000 FPS",
+          "headline": "AI game engine Immens\nshows its first trailer",
+          "body": "AI-powered game engine Immens announced initial investment and a first trailer, with early access planned for 2027.",
+          "mini_headline": "Immens AI engine trailer",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Image credit: Immens"
               },
               {
                 "t": "p",
-                "x": "Developer Elliot Arledge has unveiled cs2.c, an open-source project that recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++ and NVIDIA's CUDA, letting the GPU handle thousands of independent game environments in parallel. It supports seven competitive maps and 492 3D models, recreates movement, weapon recoil and grenade physics, and uses a custom ray-traced renderer through OptiX 9."
+                "x": "AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has debuted its first trailer, and announced an unspecified level of investment from \"game and tech partners.\""
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "On a single NVIDIA RTX PRO 6000 Blackwell GPU it recorded 944,606 FPS on Dust2 at 64 × 64. That is the combined throughput of many environments at a tiny resolution, equivalent to 29,519 simultaneous Dust2 simulations at 32 FPS."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "945,000 FPS across 4,096 parallel rendering environments at 64 × 64 using OptiX. Image credit: Elliot Arledge."
+                "x": "Following an initial announcement in May, the platform now has a \"core engine, renderer, and toolset\" according to a post on LinkedIn, including \"virtualised geometry, real-time global illumination, world generation, the editor, and dozens of tools like material and particle editors.\" Chief Product Officer Sjoerd De Jong said the firm was currently hiring engine developers."
               },
               {
                 "t": "p",
-                "x": "The project's real potential arguably lies in AI: rather than learning one match at a time, projects like cs2.c could let thousands of virtual players accumulate experience simultaneously, potentially accelerating training considerably. It is MIT-licensed, with no proprietary Valve assets or source code included."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Counter-Strike 2 rehecho en C\nlogra 945,000 FPS en una GPU",
-          "body": "cs2.c, de Elliot Arledge, recrea Counter-Strike 2 en C/CUDA y podría acelerar el entrenamiento de agentes AI.",
-          "mini_headline": "CS2 rehecho a 945,000 FPS",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "x": "The firm was founded by De Jong, Arjan Brussee, and Michal Valient. Brussee pitched Immens as a fresh start that addressed current cost pressures: \"Can we find more efficient ways of working, to help decrease the cost and make games with fewer people in a faster time with smaller budgets?\""
               },
               {
                 "t": "p",
-                "x": "El desarrollador Elliot Arledge presentó cs2.c, un proyecto de código abierto que recrea las mecánicas de juego y el motor de renderizado de Counter-Strike 2 con C, C++ y CUDA de NVIDIA, lo que permite a la GPU gestionar miles de entornos de juego independientes en paralelo. Admite siete mapas competitivos y 492 modelos 3D, recrea el movimiento, el retroceso de las armas y la física de las granadas, y usa un renderizador propio con trazado de rayos mediante OptiX 9."
+                "x": "Valient said that Immens was not intended to prompt games into existence, but make it easy for developers to expand projects more rapidly. \"The AI in Immens is about building the engine in a way that is really extensible,\" he said. \"If we design the code base with this in mind, then even smaller teams or individuals can come and extend the engine... We want to enable people to use AI to extend it faster.\""
               },
               {
                 "t": "p",
-                "x": "En una sola GPU NVIDIA RTX PRO 6000 Blackwell registró 944,606 FPS en Dust2 a 64 × 64. Es el rendimiento combinado de muchos entornos a una resolución mínima, equivalente a 29,519 simulaciones simultáneas de Dust2 a 32 FPS."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "945,000 FPS en 4,096 entornos de renderizado paralelos a 64 × 64 con OptiX. Image credit: Elliot Arledge."
-              },
-              {
-                "t": "p",
-                "x": "El verdadero potencial del proyecto podría estar en la AI: en lugar de aprender una partida a la vez, proyectos como cs2.c permitirían que miles de jugadores virtuales acumulen experiencia de forma simultánea, lo que podría acelerar bastante el entrenamiento. Tiene licencia MIT (MIT-licensed) y no incluye recursos ni código fuente propiedad de Valve."
+                "x": "The firm said that early access for the Immens engine is planned for 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.c의 C/CUDA 병렬 환경으로 AI 에이전트 학습을 앞당길 수 있다.",
-          "mini_headline": "CS2, 945,000 FPS로 재구현",
+          "headline": "AI 엔진 Immens\n첫 트레일러 공개",
+          "body": "AI 엔진 Immens가 첫 트레일러와 함께 2027년 얼리 액세스를 예고했다.",
+          "mini_headline": "Immens AI 엔진 트레일러",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "이미지 출처: Immens"
               },
               {
                 "t": "p",
-                "x": "개발자 Elliot Arledge가 오픈소스 프로젝트 cs2.c를 공개했다. Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 다시 만든 것으로, GPU가 수천 개의 독립된 게임 환경을 병렬로 처리한다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원한다. 이동과 무기 반동, 수류탄 물리를 재현했고 렌더러는 OptiX 9 기반의 자체 레이 트레이싱이다."
+                "x": "Epic Games 베테랑들이 만드는 AI 기반(AI-powered) 3D 게임 엔진 Immens가 첫 트레일러를 공개했다. 팀에는 Unreal Engine 리드 에반젤리스트 출신도 있다. '게임 및 기술 파트너'에게서 규모를 밝히지 않은 투자를 받았다는 소식도 함께 알렸다."
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "Dust2를 64 × 64로 돌리자 NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 944,606 FPS가 나왔다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 값이다. 32 FPS로 도는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 셈이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "OptiX로 64 × 64 해상도의 병렬 렌더링 환경 4,096개를 돌려 945,000 FPS를 냈다. Image credit: Elliot Arledge."
+                "x": "LinkedIn 게시물을 보면 5월 첫 발표 이후 이 플랫폼은 이제 '코어 엔진, 렌더러, 툴셋'을 갖췄다. '가상화 지오메트리, 실시간 글로벌 일루미네이션, 월드 생성, 에디터, 그리고 머티리얼·파티클 에디터 같은 수십 가지 도구'가 여기에 들어간다. 최고제품책임자(Chief Product Officer) Sjoerd De Jong은 지금 엔진 개발자를 뽑는 중이라고 했다."
               },
               {
                 "t": "p",
-                "x": "진짜 잠재력은 AI 쪽에 있을지 모른다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트에서는 가상 플레이어 수천 명이 동시에 경험을 쌓는다. 학습 속도도 그만큼 크게 오를 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며 Valve의 독점 에셋이나 소스 코드는 들어 있지 않다."
+                "x": "De Jong, Arjan Brussee, Michal Valient가 공동 창업했다. Brussee는 Immens를 지금의 비용 압박에 맞선 새 출발로 소개하며 \"더 효율적인 작업 방식을 찾아 비용을 낮추고, 더 적은 인원으로 더 빨리, 더 작은 예산으로 게임을 만들 수 있을까?\"라고 했다."
+              },
+              {
+                "t": "p",
+                "x": "Valient는 프롬프트로 게임을 뽑아내는 게 아니라 개발자가 프로젝트를 더 빨리 키우도록 돕는 것이 Immens의 목적이라고 설명했다. 그는 \"Immens의 AI는 엔진을 정말 확장하기 쉬운 방식으로 만드는 데 있다\"며 \"이를 염두에 두고 코드베이스를 설계하면 작은 팀이나 개인도 엔진을 확장할 수 있다... 사람들이 AI로 더 빨리 확장할 수 있게 하고 싶다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 Immens 엔진의 얼리 액세스를 2027년으로 잡았다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.cのC/CUDA並列環境は、AIエージェントの学習を加速しうる。",
-          "mini_headline": "CS2を945,000 FPSで再構築",
+          "headline": "AIエンジンImmens\n初のトレーラー公開",
+          "body": "AIエンジンImmensが初トレーラーを公開し、2027年の早期アクセスを予定する。",
+          "mini_headline": "Immens AIエンジン予告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "画像提供：Immens"
               },
               {
                 "t": "p",
-                "x": "開発者のElliot Arledgeは、Counter-Strike 2の基盤となるゲームメカニクスとレンダリングエンジンをC、C++、NVIDIAのCUDAで再現したオープンソースプロジェクトcs2.cを公開した。GPUが数千もの独立したゲーム環境を並列に処理する仕組みだ。競技用マップ七つと3Dモデル492点に対応し、移動、武器の反動、グレネードの物理を再現するほか、OptiX 9による独自のレイトレーシングレンダラーを用いる。"
+                "x": "Unreal Engineの元リードエバンジェリストを含むEpic Gamesのベテランチームが開発するAI搭載（AI-powered）の3DゲームエンジンImmensが初のトレーラーを公開し、「ゲームおよびテックパートナー」から額を明かさない投資を受けたと発表した。"
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "NVIDIA RTX PRO 6000 Blackwell GPU一基で、Dust2を64 × 64で動かし944,606 FPSを記録した。極めて低い解像度で多数の環境の処理量を合算した数値であり、32 FPSで動くDust2のシミュレーション29,519本を同時に走らせるのに相当する。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "OptiXを用い、64 × 64の並列レンダリング環境4,096個で945,000 FPSを達成。Image credit: Elliot Arledge."
+                "x": "LinkedInへの投稿によると、5月の最初の発表を経て、同プラットフォームには現在「コアエンジン、レンダラー、ツールセット」がそろっており、「仮想化ジオメトリ、リアルタイムのグローバルイルミネーション、ワールド生成、エディター、そしてマテリアルエディターやパーティクルエディターなど数十のツール」が含まれる。最高製品責任者（Chief Product Officer）のSjoerd De Jongは、同社が現在エンジン開発者を採用中だと述べた。"
               },
               {
                 "t": "p",
-                "x": "このプロジェクトの真の可能性はAIにあると言える。一試合ずつ学ぶのではなく、cs2.cのようなプロジェクトによって数千の仮想プレイヤーが同時に経験を積めるようになり、学習を大幅に加速できる可能性がある。プロジェクトはMIT-licensed(MITライセンス)で、Valveの独自アセットやソースコードは含まれていない。"
+                "x": "同社はDe Jong、Arjan Brussee、Michal Valientが創業した。BrusseeはImmensを現在のコスト圧力に応える新たな出発と位置づけ、「より効率的な働き方を見つけてコストを下げ、より少ない人数で、より短い期間に、より小さな予算でゲームを作れないだろうか」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Valientによると、Immensはプロンプトでゲームを生み出すためのものではなく、開発者がプロジェクトをより速く拡張しやすくするためのものだ。「ImmensにおけるAIとは、本当に拡張しやすい形でエンジンを作ることだ」と彼は言う。「それを念頭にコードベースを設計すれば、小さなチームや個人でもエンジンを拡張できる……AIを使ってより速く拡張できるようにしたい」"
+              },
+              {
+                "t": "p",
+                "x": "同社によると、Immensエンジンの早期アクセスは2027年に予定されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.c用C/CUDA重写Counter-Strike 2，有望加快AI智能体训练。",
-          "mini_headline": "CS2以945,000 FPS重建",
+          "headline": "AI游戏引擎Immens\n发布首支预告片",
+          "body": "AI游戏引擎Immens发布首支预告片并宣布获得投资，计划于2027年推出抢先体验。",
+          "mini_headline": "Immens AI引擎预告片",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "图片来源：Immens"
               },
               {
                 "t": "p",
-                "x": "开发者Elliot Arledge发布了开源项目cs2.c，用C、C++和NVIDIA的CUDA重现了Counter-Strike 2的底层游戏机制与渲染引擎，让GPU并行处理数千个独立的游戏环境。项目支持七张竞技地图和492个3D模型，重现了移动、武器后坐力和手雷物理，并通过OptiX 9使用自研的光线追踪渲染器。"
+                "x": "由包括前Unreal Engine首席布道师在内的Epic Games资深团队开发的AI驱动（AI-powered）3D游戏引擎Immens发布了首支预告片，并宣布获得来自“游戏与科技合作伙伴”的投资，具体金额未披露。"
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "在单块NVIDIA RTX PRO 6000 Blackwell GPU上，它以64 × 64运行Dust2，录得944,606 FPS。这是极低分辨率下多个环境的合计吞吐量，相当于同时运行29,519个32 FPS的Dust2模拟。"
+                "x": "据LinkedIn上的一篇帖子，继5月首次公布之后，该平台现已拥有“核心引擎、渲染器和工具集”，包括“虚拟化几何体、实时全局光照、世界生成、编辑器，以及材质和粒子编辑器等数十种工具”。首席产品官（Chief Product Officer）Sjoerd De Jong表示，公司目前正在招聘引擎开发人员。"
               },
+              {
+                "t": "p",
+                "x": "公司由De Jong、Arjan Brussee和Michal Valient创立。Brussee将Immens定位为应对当前成本压力的全新起点：“我们能否找到更高效的工作方式，帮助降低成本，用更少的人、更短的时间、更小的预算做游戏？”"
+              },
+              {
+                "t": "p",
+                "x": "Valient表示，Immens并非要靠提示词直接生成游戏，而是让开发者更容易快速扩展项目。“Immens中的AI，是要以真正可扩展的方式构建引擎，”他说，“如果在设计代码库时就考虑到这一点，那么即使是更小的团队或个人也能来扩展引擎……我们希望让人们用AI更快地扩展它。”"
+              },
+              {
+                "t": "p",
+                "x": "公司表示，Immens引擎计划于2027年推出抢先体验。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El motor de AI Immens\nmuestra su primer tráiler",
+          "body": "El motor de juegos basado en AI Immens anunció inversión inicial y un primer tráiler, con acceso anticipado en 2027.",
+          "mini_headline": "Tráiler del motor AI Immens",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "借助OptiX，在4,096个64 × 64并行渲染环境中达到945,000 FPS。Image credit: Elliot Arledge."
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Crédito de imagen: Immens"
               },
               {
                 "t": "p",
-                "x": "这个项目真正的潜力或许在于AI：与其一次学习一场比赛，像cs2.c这样的项目可以让数千名虚拟玩家同时积累经验，有望大幅加快训练。项目为MIT-licensed（MIT许可），不包含任何Valve专有资产或源代码。"
+                "x": "Immens, un motor de juegos 3D impulsado por AI (AI-powered) desarrollado por un equipo veterano de Epic Games que incluye al antiguo evangelista principal de Unreal Engine, ha presentado su primer tráiler y ha anunciado una inversión de cuantía no revelada de «socios de juegos y tecnología»."
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
+              },
+              {
+                "t": "p",
+                "x": "Tras un primer anuncio en mayo, la plataforma cuenta ya con un «motor central, renderizador y conjunto de herramientas», según una publicación en LinkedIn, que incluye «geometría virtualizada, iluminación global en tiempo real, generación de mundos, el editor y decenas de herramientas como editores de materiales y de partículas». El director de producto (Chief Product Officer), Sjoerd De Jong, dijo que la empresa está contratando desarrolladores de motores."
+              },
+              {
+                "t": "p",
+                "x": "La empresa fue fundada por De Jong, Arjan Brussee y Michal Valient. Brussee presentó Immens como un nuevo comienzo frente a las actuales presiones de costes: «¿Podemos encontrar formas de trabajar más eficientes que ayuden a reducir el coste y a hacer juegos con menos personas, en menos tiempo y con presupuestos más pequeños?»."
+              },
+              {
+                "t": "p",
+                "x": "Valient explicó que Immens no pretende generar juegos a partir de instrucciones, sino facilitar que los desarrolladores amplíen sus proyectos con mayor rapidez. «La AI en Immens consiste en construir el motor de una forma realmente extensible», dijo. «Si diseñamos la base de código con esto en mente, incluso equipos más pequeños o personas individuales pueden ampliar el motor... Queremos que la gente pueda usar la AI para ampliarlo más rápido»."
+              },
+              {
+                "t": "p",
+                "x": "La empresa indicó que el acceso anticipado al motor Immens está previsto para 2027."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "Counter-Strike 2 rehecho en C\nlogra 945,000 FPS en una GPU",
-          "body": "cs2.c, de Elliot Arledge, recrea Counter-Strike 2 en C/CUDA y podría acelerar el entrenamiento de agentes AI.",
-          "mini_headline": "CS2 rehecho a 945,000 FPS",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El desarrollador Elliot Arledge presentó cs2.c, un proyecto de código abierto que recrea las mecánicas de juego y el motor de renderizado de Counter-Strike 2 con C, C++ y CUDA de NVIDIA, lo que permite a la GPU gestionar miles de entornos de juego independientes en paralelo. Admite siete mapas competitivos y 492 modelos 3D, recrea el movimiento, el retroceso de las armas y la física de las granadas, y usa un renderizador propio con trazado de rayos mediante OptiX 9."
-              },
-              {
-                "t": "p",
-                "x": "En una sola GPU NVIDIA RTX PRO 6000 Blackwell registró 944,606 FPS en Dust2 a 64 × 64. Es el rendimiento combinado de muchos entornos a una resolución mínima, equivalente a 29,519 simulaciones simultáneas de Dust2 a 32 FPS."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "945,000 FPS en 4,096 entornos de renderizado paralelos a 64 × 64 con OptiX. Image credit: Elliot Arledge."
-              },
-              {
-                "t": "p",
-                "x": "El verdadero potencial del proyecto podría estar en la AI: en lugar de aprender una partida a la vez, proyectos como cs2.c permitirían que miles de jugadores virtuales acumulen experiencia de forma simultánea, lo que podría acelerar bastante el entrenamiento. Tiene licencia MIT (MIT-licensed) y no incluye recursos ni código fuente propiedad de Valve."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.c의 C/CUDA 병렬 환경은 AI 에이전트 학습을 앞당길 수 있다.",
-          "mini_headline": "CS2, 945,000 FPS로 재구현",
+          "headline": "AI 엔진 Immens\n첫 트레일러 공개",
+          "body": "AI 엔진 Immens가 첫 트레일러를 내고 2027년 얼리 액세스를 예고했다.",
+          "mini_headline": "Immens AI 엔진 트레일러",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "이미지 출처: Immens"
               },
               {
                 "t": "p",
-                "x": "개발자 Elliot Arledge가 Counter-Strike 2의 기반 게임 메커니즘과 렌더링 엔진을 C, C++, NVIDIA의 CUDA로 재현한 오픈소스 프로젝트 cs2.c를 공개했다. GPU가 수천 개의 독립된 게임 환경을 병렬로 처리하는 방식이다. 경쟁전 맵 일곱 개와 3D 모델 492개를 지원하고, 이동과 무기 반동, 수류탄 물리를 재현하며, OptiX 9 기반의 자체 레이 트레이싱 렌더러를 쓴다."
+                "x": "Unreal Engine 리드 에반젤리스트 출신을 포함한 Epic Games 베테랑 팀이 개발하는 AI 기반(AI-powered) 3D 게임 엔진 Immens가 첫 트레일러를 공개했다. '게임 및 기술 파트너'로부터 규모를 밝히지 않은 투자를 받았다고도 발표했다."
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "NVIDIA RTX PRO 6000 Blackwell GPU 한 장에서 Dust2를 64 × 64로 돌려 944,606 FPS를 기록했다. 아주 낮은 해상도에서 여러 환경의 처리량을 합친 수치로, 32 FPS로 돌아가는 Dust2 시뮬레이션 29,519개를 동시에 실행하는 것과 같다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "OptiX를 이용해 64 × 64 해상도의 병렬 렌더링 환경 4,096개에서 945,000 FPS를 냈다. Image credit: Elliot Arledge."
+                "x": "LinkedIn 게시물에 따르면 5월 첫 발표 이후 이 플랫폼은 이제 '코어 엔진, 렌더러, 툴셋'을 갖췄다. 여기에는 '가상화 지오메트리, 실시간 글로벌 일루미네이션, 월드 생성, 에디터, 그리고 머티리얼·파티클 에디터 같은 수십 가지 도구'가 포함된다. 최고제품책임자(Chief Product Officer) Sjoerd De Jong은 회사가 현재 엔진 개발자를 채용하고 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "이 프로젝트의 진짜 잠재력은 AI에 있다고 볼 수 있다. 한 번에 한 경기씩 배우는 대신, cs2.c 같은 프로젝트는 수천 명의 가상 플레이어가 동시에 경험을 쌓게 해 학습 속도를 크게 끌어올릴 수 있다. 프로젝트는 MIT-licensed(MIT 라이선스)이며, Valve의 독점 에셋이나 소스 코드는 포함하지 않는다."
+                "x": "회사는 De Jong, Arjan Brussee, Michal Valient가 세웠다. Brussee는 Immens를 현재의 비용 압박에 대응하는 새 출발로 소개하며 \"더 효율적인 작업 방식을 찾아 비용을 낮추고, 더 적은 인원으로 더 빨리, 더 작은 예산으로 게임을 만들 수 있을까?\"라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Valient는 Immens가 프롬프트로 게임을 만들어 내려는 것이 아니라, 개발자가 프로젝트를 더 빠르게 확장하도록 돕는 것이 목적이라고 설명했다. 그는 \"Immens의 AI는 엔진을 정말 확장하기 쉬운 방식으로 만드는 데 있다\"며 \"이를 염두에 두고 코드베이스를 설계하면 작은 팀이나 개인도 엔진을 확장할 수 있다... 사람들이 AI로 더 빨리 확장할 수 있게 하고 싶다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 Immens 엔진의 얼리 액세스를 2027년으로 계획하고 있다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.cのC/CUDA並列環境は、AIエージェントの学習を加速しうる。",
-          "mini_headline": "CS2を945,000 FPSで再構築",
+          "headline": "AIエンジンImmens\n初のトレーラー公開",
+          "body": "AIエンジンImmensが初トレーラーを公開し、2027年の早期アクセスを予定する。",
+          "mini_headline": "Immens AIエンジン予告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "画像提供：Immens"
               },
               {
                 "t": "p",
-                "x": "開発者のElliot Arledgeは、Counter-Strike 2の基盤となるゲームメカニクスとレンダリングエンジンをC、C++、NVIDIAのCUDAで再現したオープンソースプロジェクトcs2.cを公開した。GPUが数千もの独立したゲーム環境を並列に処理する仕組みだ。競技用マップ七つと3Dモデル492点に対応し、移動、武器の反動、グレネードの物理を再現するほか、OptiX 9による独自のレイトレーシングレンダラーを用いる。"
+                "x": "Unreal Engineの元リードエバンジェリストを含むEpic Gamesのベテランチームが開発するAI搭載（AI-powered）の3DゲームエンジンImmensが初のトレーラーを公開し、「ゲームおよびテックパートナー」から額を明かさない投資を受けたと発表した。"
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "NVIDIA RTX PRO 6000 Blackwell GPU一基で、Dust2を64 × 64で動かし944,606 FPSを記録した。極めて低い解像度で多数の環境の処理量を合算した数値であり、32 FPSで動くDust2のシミュレーション29,519本を同時に走らせるのに相当する。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "OptiXを用い、64 × 64の並列レンダリング環境4,096個で945,000 FPSを達成。Image credit: Elliot Arledge."
+                "x": "LinkedInへの投稿によると、5月の最初の発表を経て、同プラットフォームには現在「コアエンジン、レンダラー、ツールセット」がそろっており、「仮想化ジオメトリ、リアルタイムのグローバルイルミネーション、ワールド生成、エディター、そしてマテリアルエディターやパーティクルエディターなど数十のツール」が含まれる。最高製品責任者（Chief Product Officer）のSjoerd De Jongは、同社が現在エンジン開発者を採用中だと述べた。"
               },
               {
                 "t": "p",
-                "x": "このプロジェクトの真の可能性はAIにあると言える。一試合ずつ学ぶのではなく、cs2.cのようなプロジェクトによって数千の仮想プレイヤーが同時に経験を積めるようになり、学習を大幅に加速できる可能性がある。プロジェクトはMIT-licensed(MITライセンス)で、Valveの独自アセットやソースコードは含まれていない。"
+                "x": "同社はDe Jong、Arjan Brussee、Michal Valientが創業した。BrusseeはImmensを現在のコスト圧力に応える新たな出発と位置づけ、「より効率的な働き方を見つけてコストを下げ、より少ない人数で、より短い期間に、より小さな予算でゲームを作れないだろうか」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Valientによると、Immensはプロンプトでゲームを生み出すためのものではなく、開発者がプロジェクトをより速く拡張しやすくするためのものだ。「ImmensにおけるAIとは、本当に拡張しやすい形でエンジンを作ることだ」と彼は言う。「それを念頭にコードベースを設計すれば、小さなチームや個人でもエンジンを拡張できる……AIを使ってより速く拡張できるようにしたい」"
+              },
+              {
+                "t": "p",
+                "x": "同社によると、Immensエンジンの早期アクセスは2027年に予定されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Counter-Strike\n2, 945,000 FPS",
-          "body": "cs2.c用C/CUDA重写Counter-Strike 2，有望加快AI智能体训练。",
-          "mini_headline": "CS2以945,000 FPS重建",
+          "headline": "AI游戏引擎Immens\n发布首支预告片",
+          "body": "AI游戏引擎Immens发布首支预告片并宣布获得投资，计划于2027年推出抢先体验。",
+          "mini_headline": "Immens AI引擎预告片",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "图片来源：Immens"
               },
               {
                 "t": "p",
-                "x": "开发者Elliot Arledge发布了开源项目cs2.c，用C、C++和NVIDIA的CUDA重现了Counter-Strike 2的底层游戏机制与渲染引擎，让GPU并行处理数千个独立的游戏环境。项目支持七张竞技地图和492个3D模型，重现了移动、武器后坐力和手雷物理，并通过OptiX 9使用自研的光线追踪渲染器。"
+                "x": "由包括前Unreal Engine首席布道师在内的Epic Games资深团队开发的AI驱动（AI-powered）3D游戏引擎Immens发布了首支预告片，并宣布获得来自“游戏与科技合作伙伴”的投资，具体金额未披露。"
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
               },
               {
                 "t": "p",
-                "x": "在单块NVIDIA RTX PRO 6000 Blackwell GPU上，它以64 × 64运行Dust2，录得944,606 FPS。这是极低分辨率下多个环境的合计吞吐量，相当于同时运行29,519个32 FPS的Dust2模拟。"
+                "x": "据LinkedIn上的一篇帖子，继5月首次公布之后，该平台现已拥有“核心引擎、渲染器和工具集”，包括“虚拟化几何体、实时全局光照、世界生成、编辑器，以及材质和粒子编辑器等数十种工具”。首席产品官（Chief Product Officer）Sjoerd De Jong表示，公司目前正在招聘引擎开发人员。"
+              },
+              {
+                "t": "p",
+                "x": "公司由De Jong、Arjan Brussee和Michal Valient创立。Brussee将Immens定位为应对当前成本压力的全新起点：“我们能否找到更高效的工作方式，帮助降低成本，用更少的人、更短的时间、更小的预算做游戏？”"
+              },
+              {
+                "t": "p",
+                "x": "Valient表示，Immens并非要靠提示词直接生成游戏，而是让开发者更容易快速扩展项目。“Immens中的AI，是要以真正可扩展的方式构建引擎，”他说，“如果在设计代码库时就考虑到这一点，那么即使是更小的团队或个人也能来扩展引擎……我们希望让人们用AI更快地扩展它。”"
+              },
+              {
+                "t": "p",
+                "x": "公司表示，Immens引擎计划于2027年推出抢先体验。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El motor de AI Immens\nmuestra su primer tráiler",
+          "body": "El motor de juegos basado en AI Immens anunció inversión inicial y un primer tráiler, con acceso anticipado en 2027.",
+          "mini_headline": "Tráiler del motor AI Immens",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Crédito de imagen: Immens"
+              },
+              {
+                "t": "p",
+                "x": "Immens, un motor de juegos 3D impulsado por AI (AI-powered) desarrollado por un equipo veterano de Epic Games que incluye al antiguo evangelista principal de Unreal Engine, ha presentado su primer tráiler y ha anunciado una inversión de cuantía no revelada de «socios de juegos y tecnología»."
+              },
+              {
+                "t": "video",
+                "yt": "CaLWaVgZAVc"
+              },
+              {
+                "t": "p",
+                "x": "Tras un primer anuncio en mayo, la plataforma cuenta ya con un «motor central, renderizador y conjunto de herramientas», según una publicación en LinkedIn, que incluye «geometría virtualizada, iluminación global en tiempo real, generación de mundos, el editor y decenas de herramientas como editores de materiales y de partículas». El director de producto (Chief Product Officer), Sjoerd De Jong, dijo que la empresa está contratando desarrolladores de motores."
+              },
+              {
+                "t": "p",
+                "x": "La empresa fue fundada por De Jong, Arjan Brussee y Michal Valient. Brussee presentó Immens como un nuevo comienzo frente a las actuales presiones de costes: «¿Podemos encontrar formas de trabajar más eficientes que ayuden a reducir el coste y a hacer juegos con menos personas, en menos tiempo y con presupuestos más pequeños?»."
+              },
+              {
+                "t": "p",
+                "x": "Valient explicó que Immens no pretende generar juegos a partir de instrucciones, sino facilitar que los desarrolladores amplíen sus proyectos con mayor rapidez. «La AI en Immens consiste en construir el motor de una forma realmente extensible», dijo. «Si diseñamos la base de código con esto en mente, incluso equipos más pequeños o personas individuales pueden ampliar el motor... Queremos que la gente pueda usar la AI para ampliarlo más rápido»."
+              },
+              {
+                "t": "p",
+                "x": "La empresa indicó que el acceso anticipado al motor Immens está previsto para 2027."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "games-claudecode-gamey-tools",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "클로드 코드 게임 도구\n설치 조건은 제각각",
+      "body": "릴스에서 퍼진 클로드 코드용 게임 도구 6개는 설치 조건이 크게 달랐다.",
+      "mini_headline": "AI 게임 도구 점검",
+      "tool": "Games",
+      "source": "Gamey (게임와이)",
+      "url": "https://www.gamey.kr/news/articleView.html?idxno=3020362",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+            "cap": "클로드 코드 게임 스튜디오 깃허브 저장소. 13일 기준 별 4만 3100개를 기록했다 /깃허브"
+          },
+          {
+            "t": "p",
+            "x": "최근 클로드(Claude) 코드로 게임을 만들 때 쓸 수 있는 무료 오픈소스 도구를 소개하는 짧은 영상이 인스타그램 릴스에서 잇따라 퍼지고 있다. 게임와이가 6개 도구의 깃허브(GitHub) 저장소와 공식 문서를 확인한 결과, 설치 조건은 도구마다 크게 달랐다."
+          },
+          {
+            "t": "p",
+            "x": "클로드 코드 게임 스튜디오(Claude Code Game Studios)는 13일 기준 별 4만 3100개를 기록한 클로드 코드용 프로젝트 틀로, 역할을 나눈 에이전트 49개와 스킬 75개, 자동 점검 훅 15개가 들어 있다. README의 자체 비교에서는 standard 빌드가 최하위로 평가됐고, 현재 기본값은 문서 작성과 검토를 최소화한 minimal이다."
+          },
+          {
+            "t": "p",
+            "x": "고도 MCP(Godot MCP)는 AI가 고도 에디터를 열고 디버그 실행 결과를 받아 올 수 있지만 고도 엔진과 Node.js 18 이상을 먼저 설치해야 한다. 언리얼클로드(UnrealClaude)는 언리얼 엔진 5.7 에디터 안에 클로드 코드 CLI를 넣은 플러그인으로, 소스를 받아 직접 빌드해야 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+            "cap": "에이스스텝 1.5 깃허브 README. A100에서 2초, RTX 3090에서 10초 미만에 곡 하나를 만든다고 소개했다 /에이스스텝"
+          },
+          {
+            "t": "p",
+            "x": "에이스스텝 1.5(ACE-Step 1.5)는 A100에서는 곡 하나를 2초 안에, RTX 3090에서는 10초 안에 만들 수 있는 오픈소스 음악 생성 모델로, VRAM 4GB 미만에서도 로컬로 실행된다. 엔비디아 모션브릭스(MotionBricks)는 35만 개가 넘는 모션 클립을 신경망 하나로 학습한 실시간 동작 생성 기술로, 텐서RT 데모를 실행하려면 엔비디아 그래픽카드가 필요하다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+            "cap": "랭코어 라이브2D 스튜디오 웹 데모 화면. 브라우저에서 표정·입 모양·머리 각도를 바로 조절할 수 있다 /미사카고"
+          },
+          {
+            "t": "p",
+            "x": "랭코어 라이브2D 스튜디오(LangCore Live2D Studio)는 나노 바나나 3을 이용해 캐릭터 그림을 47개 파츠로 나눠 움직이게 하며 브라우저에서 바로 실행되지만, 깃허브 페이지에는 라이선스 표기가 없다."
+          },
+          {
+            "t": "p",
+            "x": "6개 도구 중 고도 MCP·언리얼클로드·모션브릭스는 특정 엔진이나 엔비디아 그래픽카드가 필요하다. 별도 엔진 없이 HTML 웹게임에 바로 활용할 수 있는 도구는 클로드 코드 게임 스튜디오와 랭코어 정도다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "클로드 코드 게임 도구\n설치 조건은 제각각",
+          "body": "릴스에서 퍼진 클로드 코드용 게임 도구 6개는 설치 조건이 크게 달랐다.",
+          "mini_headline": "AI 게임 도구 점검",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "클로드 코드 게임 스튜디오 깃허브 저장소. 13일 기준 별 4만 3100개를 기록했다 /깃허브"
+              },
+              {
+                "t": "p",
+                "x": "최근 클로드(Claude) 코드로 게임을 만들 때 쓸 수 있는 무료 오픈소스 도구를 소개하는 짧은 영상이 인스타그램 릴스에서 잇따라 퍼지고 있다. 게임와이가 6개 도구의 깃허브(GitHub) 저장소와 공식 문서를 확인한 결과, 설치 조건은 도구마다 크게 달랐다."
+              },
+              {
+                "t": "p",
+                "x": "클로드 코드 게임 스튜디오(Claude Code Game Studios)는 13일 기준 별 4만 3100개를 기록한 클로드 코드용 프로젝트 틀로, 역할을 나눈 에이전트 49개와 스킬 75개, 자동 점검 훅 15개가 들어 있다. README의 자체 비교에서는 standard 빌드가 최하위로 평가됐고, 현재 기본값은 문서 작성과 검토를 최소화한 minimal이다."
+              },
+              {
+                "t": "p",
+                "x": "고도 MCP(Godot MCP)는 AI가 고도 에디터를 열고 디버그 실행 결과를 받아 올 수 있지만 고도 엔진과 Node.js 18 이상을 먼저 설치해야 한다. 언리얼클로드(UnrealClaude)는 언리얼 엔진 5.7 에디터 안에 클로드 코드 CLI를 넣은 플러그인으로, 소스를 받아 직접 빌드해야 한다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/CS2-4%C3%974-Mediterranean-Multi-View-Grid.jpg",
-                "cap": "借助OptiX，在4,096个64 × 64并行渲染环境中达到945,000 FPS。Image credit: Elliot Arledge."
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "에이스스텝 1.5 깃허브 README. A100에서 2초, RTX 3090에서 10초 미만에 곡 하나를 만든다고 소개했다 /에이스스텝"
               },
               {
                 "t": "p",
-                "x": "这个项目真正的潜力或许在于AI：与其一次学习一场比赛，像cs2.c这样的项目可以让数千名虚拟玩家同时积累经验，有望大幅加快训练。项目为MIT-licensed（MIT许可），不包含任何Valve专有资产或源代码。"
+                "x": "에이스스텝 1.5(ACE-Step 1.5)는 A100에서는 곡 하나를 2초 안에, RTX 3090에서는 10초 안에 만들 수 있는 오픈소스 음악 생성 모델로, VRAM 4GB 미만에서도 로컬로 실행된다. 엔비디아 모션브릭스(MotionBricks)는 35만 개가 넘는 모션 클립을 신경망 하나로 학습한 실시간 동작 생성 기술로, 텐서RT 데모를 실행하려면 엔비디아 그래픽카드가 필요하다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "랭코어 라이브2D 스튜디오 웹 데모 화면. 브라우저에서 표정·입 모양·머리 각도를 바로 조절할 수 있다 /미사카고"
+              },
+              {
+                "t": "p",
+                "x": "랭코어 라이브2D 스튜디오(LangCore Live2D Studio)는 나노 바나나 3을 이용해 캐릭터 그림을 47개 파츠로 나눠 움직이게 하며 브라우저에서 바로 실행되지만, 깃허브 페이지에는 라이선스 표기가 없다."
+              },
+              {
+                "t": "p",
+                "x": "6개 도구 중 고도 MCP·언리얼클로드·모션브릭스는 특정 엔진이나 엔비디아 그래픽카드가 필요하다. 별도 엔진 없이 HTML 웹게임에 바로 활용할 수 있는 도구는 클로드 코드 게임 스튜디오와 랭코어 정도다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Claude Code game tools\nvary widely in setup needs",
+          "body": "The 6 Claude Code game tools that spread via Instagram Reels differ widely in what they need to install.",
+          "mini_headline": "AI game tools checked",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "The Claude Code Game Studios GitHub repository, which had 43,100 stars as of the 13th /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "Short videos introducing free, open-source tools for making games with Claude Code have recently been spreading one after another on Instagram Reels. When Gamey checked the GitHub repositories and official documentation of 6 of these tools, installation requirements differed widely from tool to tool."
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios, a project template for Claude Code that had 43,100 stars as of the 13th, contains 49 role-specific agents, 75 skills and 15 automated check hooks. In the README's own comparison, the standard build was rated lowest, and the current default is minimal, which keeps documentation and review to a minimum."
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP lets AI open the Godot editor and pull back debug run results, but the Godot engine and Node.js 18 or later must be installed first. UnrealClaude is a plugin that puts the Claude Code CLI inside the Unreal Engine 5.7 editor, and it has to be built from source."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "The ACE-Step 1.5 GitHub README, which says it makes a song in 2 seconds on an A100 and in under 10 seconds on an RTX 3090 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5 is an open-source music generation model that can make a song within 2 seconds on an A100 and within 10 seconds on an RTX 3090, and it runs locally even with less than 4GB of VRAM. NVIDIA MotionBricks is a real-time motion generation technology that trains a single neural network on more than 350,000 motion clips; running its TensorRT demo requires an NVIDIA graphics card."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "The LangCore Live2D Studio web demo. Facial expressions, mouth shapes and head angles can be adjusted right in the browser /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio uses Nano Banana 3 to split a character illustration into 47 parts and animate it, and it runs directly in the browser, but its GitHub page shows no license."
+              },
+              {
+                "t": "p",
+                "x": "Of the 6 tools, Godot MCP, UnrealClaude and MotionBricks need a specific engine or an NVIDIA graphics card. The ones that can be used directly for HTML web games without a separate engine are essentially Claude Code Game Studios and LangCore."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Claude Code向け\nゲーム道具、導入条件に差",
+          "body": "リールで広まったClaude Code用ゲームツール6種は導入条件が大きく異なる。",
+          "mini_headline": "AIゲームツール検証",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Claude Code Game StudiosのGitHubリポジトリ。13日時点でスター4万3100を記録した /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "最近、Claude Codeでゲームを作る際に使える無料のオープンソースツールを紹介する短い動画が、Instagramのリールで相次いで拡散している。ゲームワイが6つのツールのGitHubリポジトリと公式ドキュメントを確認したところ、導入条件はツールごとに大きく異なっていた。"
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studiosは、13日時点でスター4万3100を記録したClaude Code用のプロジェクトテンプレートで、役割を分けたエージェント49個、スキル75個、自動チェック用フック15個を含む。READMEの自己比較ではstandardビルドが最下位と評価され、現在のデフォルトはドキュメント作成とレビューを最小限にしたminimalだ。"
+              },
+              {
+                "t": "p",
+                "x": "Godot MCPは、AIがGodotエディターを開いてデバッグ実行の結果を取得できるが、先にGodotエンジンとNode.js 18以上をインストールする必要がある。UnrealClaudeはUnreal Engine 5.7のエディター内にClaude Code CLIを組み込んだプラグインで、ソースを入手して自分でビルドしなければならない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "ACE-Step 1.5のGitHub README。A100で2秒、RTX 3090で10秒未満で曲を作れると紹介している /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5は、A100なら2秒以内、RTX 3090なら10秒以内で曲を作れるオープンソースの音楽生成モデルで、VRAM 4GB未満でもローカルで動作する。NVIDIAのMotionBricksは、35万を超えるモーションクリップを単一のニューラルネットワークで学習したリアルタイム動作生成技術で、TensorRTデモを動かすにはNVIDIAのグラフィックカードが必要だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "LangCore Live2D StudioのWebデモ画面。ブラウザー上で表情・口の形・頭の角度をすぐに調整できる /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studioは、Nano Banana 3を使ってキャラクターのイラストを47個のパーツに分けて動かし、ブラウザーですぐに実行できるが、GitHubページにはライセンス表記がない。"
+              },
+              {
+                "t": "p",
+                "x": "6つのツールのうち、Godot MCP・UnrealClaude・MotionBricksは特定のエンジンかNVIDIAのグラフィックカードが必要だ。別途エンジンなしでHTMLのWebゲームにすぐ使えるのは、Claude Code Game StudiosとLangCoreくらいだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Claude Code游戏\n工具安装条件各异",
+          "body": "在Reels上走红的6款Claude Code游戏工具安装条件差异很大。",
+          "mini_headline": "AI游戏工具核查",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Claude Code Game Studios的GitHub仓库，截至13日已获得4万3100颗星 /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "最近，介绍可用于以Claude Code制作游戏的免费开源工具的短视频在Instagram Reels上接连流传。Gamey查看了其中6款工具的GitHub仓库和官方文档，发现各工具的安装条件差异很大。"
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios是供Claude Code使用的项目框架，截至13日已获得4万3100颗星，内含按角色划分的49个代理、75项技能和15个自动检查钩子。在README的自我对比中，standard构建被评为最差，目前的默认选项是把文档编写和审查降到最低的minimal。"
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP可让AI打开Godot编辑器并获取调试运行结果，但需要先安装Godot引擎和Node.js 18以上版本。UnrealClaude是把Claude Code CLI嵌入Unreal Engine 5.7编辑器的插件，需要获取源代码自行构建。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "ACE-Step 1.5的GitHub README，称在A100上2秒、在RTX 3090上不到10秒即可生成一首歌 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5是一款开源音乐生成模型，在A100上可在2秒内、在RTX 3090上可在10秒内生成一首歌曲，VRAM不足4GB也能在本地运行。NVIDIA MotionBricks是用单个神经网络学习了超过35万个动作片段的实时动作生成技术，运行其TensorRT演示需要NVIDIA显卡。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "LangCore Live2D Studio网页演示画面，可在浏览器中直接调整表情、口型和头部角度 /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio借助Nano Banana 3将角色插画拆分为47个部件并让其动起来，可直接在浏览器中运行，但其GitHub页面没有标注许可证。"
+              },
+              {
+                "t": "p",
+                "x": "6款工具中，Godot MCP、UnrealClaude和MotionBricks需要特定引擎或NVIDIA显卡。无需额外引擎、可直接用于HTML网页游戏的，大致只有Claude Code Game Studios和LangCore。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Herramientas de Claude Code\ncon requisitos dispares",
+          "body": "Las 6 herramientas de juego para Claude Code difundidas en Reels tenían requisitos de instalación muy distintos.",
+          "mini_headline": "Revisión de herramientas AI para juegos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Repositorio de GitHub de Claude Code Game Studios, que registraba 43100 estrellas el día 13 /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "En Instagram Reels se difunden uno tras otro vídeos cortos que presentan herramientas gratuitas de código abierto para crear juegos con Claude Code. Tras revisar los repositorios de GitHub y la documentación oficial de 6 herramientas, Gamey comprobó que los requisitos de instalación variaban mucho de una a otra."
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios, con 43100 estrellas el día 13, es una plantilla de proyecto para Claude Code que incluye 49 agentes con roles definidos, 75 skills y 15 hooks de revisión automática. En la comparación propia del README, la compilación standard quedó en último lugar, y el valor predeterminado actual es minimal, que reduce al mínimo la redacción de documentos y las revisiones."
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP permite que la AI abra el editor de Godot y reciba los resultados de la ejecución de depuración, pero exige instalar antes el motor Godot y Node.js 18 o superior. UnrealClaude es un plugin que integra la CLI de Claude Code en el editor de Unreal Engine 5.7 y debe compilarse a partir del código fuente."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "README de ACE-Step 1.5 en GitHub, que indica que genera una canción en 2 segundos en una A100 y en menos de 10 segundos en una RTX 3090 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5 es un modelo de código abierto de generación musical que crea una canción en 2 segundos en una A100 y en 10 segundos en una RTX 3090, y funciona en local incluso con menos de 4GB de VRAM. MotionBricks de NVIDIA es una tecnología de generación de movimiento en tiempo real que entrenó una sola red neuronal con más de 350000 clips de movimiento; para ejecutar la demo de TensorRT se necesita una tarjeta gráfica de NVIDIA."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "Demo web de LangCore Live2D Studio, donde se pueden ajustar al instante en el navegador la expresión, la forma de la boca y el ángulo de la cabeza /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio usa Nano Banana 3 para dividir la ilustración de un personaje en 47 partes y animarla, y se ejecuta directamente en el navegador, aunque su página de GitHub no indica licencia."
+              },
+              {
+                "t": "p",
+                "x": "De las 6 herramientas, Godot MCP, UnrealClaude y MotionBricks requieren un motor concreto o una tarjeta gráfica de NVIDIA. Las que pueden usarse directamente en juegos web HTML sin un motor aparte son, en la práctica, Claude Code Game Studios y LangCore."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Claude Code game tools\nvary widely in setup needs",
+          "body": "The 6 Claude Code game tools that spread via Instagram Reels differ widely in what they need to install.",
+          "mini_headline": "AI game tools checked",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "The Claude Code Game Studios GitHub repository, which had 43,100 stars as of the 13th /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "Short videos introducing free, open-source tools for making games with Claude Code have recently been spreading one after another on Instagram Reels. When Gamey checked the GitHub repositories and official documentation of 6 of these tools, installation requirements differed widely from tool to tool."
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios, a project template for Claude Code that had 43,100 stars as of the 13th, contains 49 role-specific agents, 75 skills and 15 automated check hooks. In the README's own comparison, the standard build was rated lowest, and the current default is minimal, which keeps documentation and review to a minimum."
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP lets AI open the Godot editor and pull back debug run results, but the Godot engine and Node.js 18 or later must be installed first. UnrealClaude is a plugin that puts the Claude Code CLI inside the Unreal Engine 5.7 editor, and it has to be built from source."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "The ACE-Step 1.5 GitHub README, which says it makes a song in 2 seconds on an A100 and in under 10 seconds on an RTX 3090 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5 is an open-source music generation model that can make a song within 2 seconds on an A100 and within 10 seconds on an RTX 3090, and it runs locally even with less than 4GB of VRAM. NVIDIA MotionBricks is a real-time motion generation technology that trains a single neural network on more than 350,000 motion clips; running its TensorRT demo requires an NVIDIA graphics card."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "The LangCore Live2D Studio web demo. Facial expressions, mouth shapes and head angles can be adjusted right in the browser /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio uses Nano Banana 3 to split a character illustration into 47 parts and animate it, and it runs directly in the browser, but its GitHub page shows no license."
+              },
+              {
+                "t": "p",
+                "x": "Of the 6 tools, Godot MCP, UnrealClaude and MotionBricks need a specific engine or an NVIDIA graphics card. The ones that can be used directly for HTML web games without a separate engine are essentially Claude Code Game Studios and LangCore."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Claude Code向け\nゲーム道具、導入条件に差",
+          "body": "リールで広まったClaude Code用ゲームツール6種は導入条件が大きく異なる。",
+          "mini_headline": "AIゲームツール検証",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Claude Code Game StudiosのGitHubリポジトリ。13日時点でスター4万3100を記録した /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "最近、Claude Codeでゲームを作る際に使える無料のオープンソースツールを紹介する短い動画が、Instagramのリールで相次いで拡散している。ゲームワイが6つのツールのGitHubリポジトリと公式ドキュメントを確認したところ、導入条件はツールごとに大きく異なっていた。"
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studiosは、13日時点でスター4万3100を記録したClaude Code用のプロジェクトテンプレートで、役割を分けたエージェント49個、スキル75個、自動チェック用フック15個を含む。READMEの自己比較ではstandardビルドが最下位と評価され、現在のデフォルトはドキュメント作成とレビューを最小限にしたminimalだ。"
+              },
+              {
+                "t": "p",
+                "x": "Godot MCPは、AIがGodotエディターを開いてデバッグ実行の結果を取得できるが、先にGodotエンジンとNode.js 18以上をインストールする必要がある。UnrealClaudeはUnreal Engine 5.7のエディター内にClaude Code CLIを組み込んだプラグインで、ソースを入手して自分でビルドしなければならない。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "ACE-Step 1.5のGitHub README。A100で2秒、RTX 3090で10秒未満で曲を作れると紹介している /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5は、A100なら2秒以内、RTX 3090なら10秒以内で曲を作れるオープンソースの音楽生成モデルで、VRAM 4GB未満でもローカルで動作する。NVIDIAのMotionBricksは、35万を超えるモーションクリップを単一のニューラルネットワークで学習したリアルタイム動作生成技術で、TensorRTデモを動かすにはNVIDIAのグラフィックカードが必要だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "LangCore Live2D StudioのWebデモ画面。ブラウザー上で表情・口の形・頭の角度をすぐに調整できる /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studioは、Nano Banana 3を使ってキャラクターのイラストを47個のパーツに分けて動かし、ブラウザーですぐに実行できるが、GitHubページにはライセンス表記がない。"
+              },
+              {
+                "t": "p",
+                "x": "6つのツールのうち、Godot MCP・UnrealClaude・MotionBricksは特定のエンジンかNVIDIAのグラフィックカードが必要だ。別途エンジンなしでHTMLのWebゲームにすぐ使えるのは、Claude Code Game StudiosとLangCoreくらいだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Claude Code游戏\n工具安装条件各异",
+          "body": "在Reels上走红的6款Claude Code游戏工具安装条件差异很大。",
+          "mini_headline": "AI游戏工具核查",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Claude Code Game Studios的GitHub仓库，截至13日已获得4万3100颗星 /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "最近，介绍可用于以Claude Code制作游戏的免费开源工具的短视频在Instagram Reels上接连流传。Gamey查看了其中6款工具的GitHub仓库和官方文档，发现各工具的安装条件差异很大。"
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios是供Claude Code使用的项目框架，截至13日已获得4万3100颗星，内含按角色划分的49个代理、75项技能和15个自动检查钩子。在README的自我对比中，standard构建被评为最差，目前的默认选项是把文档编写和审查降到最低的minimal。"
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP可让AI打开Godot编辑器并获取调试运行结果，但需要先安装Godot引擎和Node.js 18以上版本。UnrealClaude是把Claude Code CLI嵌入Unreal Engine 5.7编辑器的插件，需要获取源代码自行构建。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "ACE-Step 1.5的GitHub README，称在A100上2秒、在RTX 3090上不到10秒即可生成一首歌 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5是一款开源音乐生成模型，在A100上可在2秒内、在RTX 3090上可在10秒内生成一首歌曲，VRAM不足4GB也能在本地运行。NVIDIA MotionBricks是用单个神经网络学习了超过35万个动作片段的实时动作生成技术，运行其TensorRT演示需要NVIDIA显卡。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "LangCore Live2D Studio网页演示画面，可在浏览器中直接调整表情、口型和头部角度 /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio借助Nano Banana 3将角色插画拆分为47个部件并让其动起来，可直接在浏览器中运行，但其GitHub页面没有标注许可证。"
+              },
+              {
+                "t": "p",
+                "x": "6款工具中，Godot MCP、UnrealClaude和MotionBricks需要特定引擎或NVIDIA显卡。无需额外引擎、可直接用于HTML网页游戏的，大致只有Claude Code Game Studios和LangCore。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Herramientas de Claude Code\ncon requisitos dispares",
+          "body": "Las 6 herramientas de juego para Claude Code difundidas en Reels tenían requisitos de instalación muy distintos.",
+          "mini_headline": "Revisión de herramientas AI para juegos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+                "cap": "Repositorio de GitHub de Claude Code Game Studios, que registraba 43100 estrellas el día 13 /GitHub"
+              },
+              {
+                "t": "p",
+                "x": "En Instagram Reels se difunden uno tras otro vídeos cortos que presentan herramientas gratuitas de código abierto para crear juegos con Claude Code. Tras revisar los repositorios de GitHub y la documentación oficial de 6 herramientas, Gamey comprobó que los requisitos de instalación variaban mucho de una a otra."
+              },
+              {
+                "t": "p",
+                "x": "Claude Code Game Studios, con 43100 estrellas el día 13, es una plantilla de proyecto para Claude Code que incluye 49 agentes con roles definidos, 75 skills y 15 hooks de revisión automática. En la comparación propia del README, la compilación standard quedó en último lugar, y el valor predeterminado actual es minimal, que reduce al mínimo la redacción de documentos y las revisiones."
+              },
+              {
+                "t": "p",
+                "x": "Godot MCP permite que la AI abra el editor de Godot y reciba los resultados de la ejecución de depuración, pero exige instalar antes el motor Godot y Node.js 18 o superior. UnrealClaude es un plugin que integra la CLI de Claude Code en el editor de Unreal Engine 5.7 y debe compilarse a partir del código fuente."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+                "cap": "README de ACE-Step 1.5 en GitHub, que indica que genera una canción en 2 segundos en una A100 y en menos de 10 segundos en una RTX 3090 /ACE-Step"
+              },
+              {
+                "t": "p",
+                "x": "ACE-Step 1.5 es un modelo de código abierto de generación musical que crea una canción en 2 segundos en una A100 y en 10 segundos en una RTX 3090, y funciona en local incluso con menos de 4GB de VRAM. MotionBricks de NVIDIA es una tecnología de generación de movimiento en tiempo real que entrenó una sola red neuronal con más de 350000 clips de movimiento; para ejecutar la demo de TensorRT se necesita una tarjeta gráfica de NVIDIA."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+                "cap": "Demo web de LangCore Live2D Studio, donde se pueden ajustar al instante en el navegador la expresión, la forma de la boca y el ángulo de la cabeza /Misakago"
+              },
+              {
+                "t": "p",
+                "x": "LangCore Live2D Studio usa Nano Banana 3 para dividir la ilustración de un personaje en 47 partes y animarla, y se ejecuta directamente en el navegador, aunque su página de GitHub no indica licencia."
+              },
+              {
+                "t": "p",
+                "x": "De las 6 herramientas, Godot MCP, UnrealClaude y MotionBricks requieren un motor concreto o una tarjeta gráfica de NVIDIA. Las que pueden usarse directamente en juegos web HTML sin un motor aparte son, en la práctica, Claude Code Game Studios y LangCore."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cdprojekt-people-made-ai-tools",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "CD Projekt\n게임은 사람, AI는 도구",
+      "body": "CD Projekt는 게임은 사람이 만들되 개발용 AI 도구는 직접 만든다고 했다.",
+      "mini_headline": "CD Projekt: 게임은 사람이 만든다",
+      "tool": "Games",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+            "cap": "Cyberpunk 2077 속 사이버스페이스의 Maman Brigitte"
+          },
+          {
+            "t": "p",
+            "x": "CD Projekt Red 최고재무책임자 Piotr Nielubowicz가 최근 Reuters 인터뷰(GamesIndustry.biz 경유)에서 스튜디오의 가까운 계획 일부를 공개했다. 직원 수는 약 1,500명에서 2027년 말까지 1,800명 이상으로 늘린다. AI 기반(AI-based) 게임 개발 도구도 만들고, 향후 게임에 쓸 새 지식재산 인수도 살피며 선택지를 따져 보는 중이다."
+          },
+          {
+            "t": "p",
+            "x": "AI 도구를 둘러싼 논란은 여전하다. 개발자 약 40%가 쓰지만 절반 넘게는 그 영향이 긍정적이지 않다고 본다는 추산도 있다. Nielubowicz는 CDPR 게임의 창작 측면은 훼손되지 않는다며 “플레이어가 보고 경험하는 사실상 모든 것, 즉 스토리, 그래픽, 애니메이션, 음악은 사람이 사람을 위해 만든다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Witcher 3 확장팩 Songs of the Past 폴란드어판에서는 성우 Jacek Rozenek이 뇌졸중을 겪은 뒤 스튜디오가 AI 기업 Respeecher와 손잡고 Geralt의 목소리를 손봤다. 현지화 프로듀서 Mikołaj Szwed는 이를 “특별한 경우”라고 했다."
+          },
+          {
+            "t": "p",
+            "x": "인수 문제에서 Nielubowicz는 “그런 기회가 생길 때마다 검토한다”면서도 “우리 스스로 인수 대상이 되고 싶지는 않다”고 덧붙였다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "CD Projekt keeps game content\nhuman-made, builds AI tools",
+          "body": "CD Projekt says everything players experience will stay created by people, while it works on AI tools for development.",
+          "mini_headline": "CD Projekt: games stay human-made",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Maman Brigitte in cyberspace in Cyberpunk 2077"
+              },
+              {
+                "t": "p",
+                "x": "In a recent interview with Reuters (via GamesIndustry.biz), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. It's also weighing its options for the future, as it works on AI-based gamedev tools and looks at new intellectual properties it could acquire for future games."
+              },
+              {
+                "t": "p",
+                "x": "AI tools remain contentious, with estimates suggesting around 40% of developers use them and over half don't think their impact is positive. Nielubowicz said the creative side of CDPR's games won't be compromised: \"Essentially everything the player sees and experiences, that is, the storyline, graphics, animations and music, is created by people for people.\""
+              },
+              {
+                "t": "p",
+                "x": "For the Polish version of the Witcher 3 expansion Songs of the Past, the studio worked with AI company Respeecher to modify Geralt's voice after voice actor Jacek Rozenek suffered a stroke; localization producer Mikołaj Szwed called it \"a special case.\""
+              },
+              {
+                "t": "p",
+                "x": "On acquisitions, Nielubowicz said \"whenever such opportunities arise, we consider them,\" adding: \"we certainly do not want to become an acquisition target ourselves.\""
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "CD Projekt\n게임은 사람, AI는 도구",
+          "body": "CD Projekt는 게임은 사람이 만들되 개발용 AI 도구는 직접 만든다고 했다.",
+          "mini_headline": "CD Projekt: 게임은 사람이 만든다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077 속 사이버스페이스의 Maman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Red 최고재무책임자 Piotr Nielubowicz가 최근 Reuters 인터뷰(GamesIndustry.biz 경유)에서 스튜디오의 가까운 계획 일부를 공개했다. 직원 수는 약 1,500명에서 2027년 말까지 1,800명 이상으로 늘린다. AI 기반(AI-based) 게임 개발 도구도 만들고, 향후 게임에 쓸 새 지식재산 인수도 살피며 선택지를 따져 보는 중이다."
+              },
+              {
+                "t": "p",
+                "x": "AI 도구를 둘러싼 논란은 여전하다. 개발자 약 40%가 쓰지만 절반 넘게는 그 영향이 긍정적이지 않다고 본다는 추산도 있다. Nielubowicz는 CDPR 게임의 창작 측면은 훼손되지 않는다며 “플레이어가 보고 경험하는 사실상 모든 것, 즉 스토리, 그래픽, 애니메이션, 음악은 사람이 사람을 위해 만든다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Witcher 3 확장팩 Songs of the Past 폴란드어판에서는 성우 Jacek Rozenek이 뇌졸중을 겪은 뒤 스튜디오가 AI 기업 Respeecher와 손잡고 Geralt의 목소리를 손봤다. 현지화 프로듀서 Mikołaj Szwed는 이를 “특별한 경우”라고 했다."
+              },
+              {
+                "t": "p",
+                "x": "인수 문제에서 Nielubowicz는 “그런 기회가 생길 때마다 검토한다”면서도 “우리 스스로 인수 대상이 되고 싶지는 않다”고 덧붙였다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CD Projekt\n作るのは人、AIは道具",
+          "body": "CD Projektはプレイヤーが体験するものは人が作るとし、開発用AIツールを進める。",
+          "mini_headline": "CD Projekt、ゲームは人の手で",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077のサイバースペースにいるMaman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Redの最高財務責任者Piotr Nielubowiczは、Reutersとの最近のインタビュー（GamesIndustry.biz経由）で、スタジオの当面の計画を一部明らかにした。従業員数を2027年末までに約1,500人から1,800人超に増やす見込みだという。また、AIベース（AI-based）のゲーム開発ツールに取り組み、将来のゲームのために取得できる新たな知的財産を検討しながら、今後の選択肢を探っている。"
+              },
+              {
+                "t": "p",
+                "x": "AIツールは依然として議論を呼んでおり、開発者の約40%が使い、半数以上はその影響を肯定的に捉えていないという推計もある。NielubowiczはCDPRのゲームの創作面が損なわれることはないとし、「プレイヤーが見て体験するほぼすべて、つまりストーリー、グラフィック、アニメーション、音楽は、人が人のために作っている」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Witcher 3の拡張版Songs of the Pastのポーランド語版では、声優のJacek Rozenekが脳卒中を患った後、スタジオがAI企業RespeecherとともにGeraltの声を修正した。ローカライズプロデューサーのMikołaj Szwedはこれを「特別なケース」と呼んだ。"
+              },
+              {
+                "t": "p",
+                "x": "買収についてNielubowiczは「そうした機会があれば、その都度検討している」と述べ、「自分たちが買収の標的になることは決して望んでいない」と付け加えた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "CD Projekt\n内容由人创作，AI作工具",
+          "body": "CD Projekt表示玩家体验的一切仍将由人创作，同时开发AI工具。",
+          "mini_headline": "CD Projekt：内容由人创作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077中身处赛博空间的Maman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Red首席财务官Piotr Nielubowicz在近期接受Reuters采访时（转引自GamesIndustry.biz）透露了工作室近期计划的一些细节：预计到2027年底，员工人数将从约1,500人增至1,800人以上。同时，工作室正在研发基于AI（AI-based）的游戏开发工具，并考察未来可收购用于新作的知识产权，权衡今后的选择。"
+              },
+              {
+                "t": "p",
+                "x": "AI工具仍有争议，据估计约40%的开发者在使用，而超过半数认为其影响并不正面。Nielubowicz表示，CDPR游戏的创作层面不会受到影响：“基本上，玩家看到和体验到的一切，即故事、画面、动画和音乐，都是由人为人创作的。”"
+              },
+              {
+                "t": "p",
+                "x": "在Witcher 3资料片Songs of the Past的波兰语版中，由于配音演员Jacek Rozenek中风，工作室与AI公司Respeecher合作修改了Geralt的声音；本地化制作人Mikołaj Szwed称其为“特殊情况”。"
+              },
+              {
+                "t": "p",
+                "x": "谈及收购，Nielubowicz表示：“每当出现这样的机会，我们都会考虑。”他还补充说：“我们当然不希望自己成为收购对象。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "CD Projekt mantiene lo humano\ny desarrolla herramientas de AI",
+          "body": "CD Projekt afirma que todo lo que viven los jugadores seguirá hecho por personas, mientras crea herramientas de AI.",
+          "mini_headline": "CD Projekt: juegos hechos por personas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Maman Brigitte en el ciberespacio en Cyberpunk 2077"
+              },
+              {
+                "t": "p",
+                "x": "En una entrevista reciente con Reuters (vía GamesIndustry.biz), el director financiero de CD Projekt Red, Piotr Nielubowicz, compartió algunos detalles de los planes inmediatos del estudio: prevé aumentar su plantilla de unas 1500 personas a más de 1800 a finales de 2027. También sopesa sus opciones de futuro, mientras trabaja en herramientas de desarrollo de juegos basadas en AI (AI-based) y estudia nuevas propiedades intelectuales que podría adquirir para futuros juegos."
+              },
+              {
+                "t": "p",
+                "x": "Las herramientas de AI siguen siendo polémicas: según estimaciones, alrededor del 40% de los desarrolladores las usa y más de la mitad no cree que su impacto sea positivo. Nielubowicz aseguró que la parte creativa de los juegos de CDPR no se verá comprometida: «Básicamente, todo lo que el jugador ve y experimenta, es decir, la historia, los gráficos, las animaciones y la música, lo crean personas para personas»."
+              },
+              {
+                "t": "p",
+                "x": "Para la versión polaca de la expansión de Witcher 3 Songs of the Past, el estudio colaboró con la empresa de AI Respeecher para modificar la voz de Geralt después de que el actor de doblaje Jacek Rozenek sufriera un ictus; el productor de localización Mikołaj Szwed lo calificó de «un caso especial»."
+              },
+              {
+                "t": "p",
+                "x": "Sobre las adquisiciones, Nielubowicz dijo que «cuando surgen esas oportunidades, las consideramos», y añadió: «desde luego, no queremos convertirnos nosotros mismos en objetivo de una adquisición»."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "CD Projekt\n게임은 사람, AI는 도구",
+          "body": "CD Projekt는 게임은 사람이 만들고 개발용 AI 도구를 만든다고 했다.",
+          "mini_headline": "CD Projekt: 게임은 사람이 만든다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077 속 사이버스페이스의 Maman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Red의 최고재무책임자 Piotr Nielubowicz는 최근 Reuters와의 인터뷰(GamesIndustry.biz 경유)에서 스튜디오의 당면 계획 일부를 밝혔다. 직원 수를 약 1,500명에서 2027년 말까지 1,800명 이상으로 늘릴 계획이다. 또 AI 기반(AI-based) 게임 개발 도구를 만들고, 향후 게임을 위해 인수할 만한 새 지식재산을 살피며 앞으로의 선택지를 따져 보고 있다."
+              },
+              {
+                "t": "p",
+                "x": "AI 도구는 여전히 논란거리다. 개발자의 약 40%가 쓰고 있고, 절반 이상은 그 영향이 긍정적이지 않다고 본다는 추산도 있다. Nielubowicz는 CDPR 게임의 창작 측면은 훼손되지 않을 것이라며 “플레이어가 보고 경험하는 사실상 모든 것, 즉 스토리, 그래픽, 애니메이션, 음악은 사람이 사람을 위해 만든다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Witcher 3 확장팩 Songs of the Past의 폴란드어판에서는 성우 Jacek Rozenek이 뇌졸중을 겪은 뒤 스튜디오가 AI 기업 Respeecher와 함께 Geralt의 목소리를 수정했다. 현지화 프로듀서 Mikołaj Szwed는 이를 “특별한 경우”라고 불렀다."
+              },
+              {
+                "t": "p",
+                "x": "인수에 대해 Nielubowicz는 “그런 기회가 생길 때마다 검토한다”고 말하며 “우리 스스로 인수 대상이 되고 싶지는 않다”고 덧붙였다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CD Projekt\n作るのは人、AIは道具",
+          "body": "CD Projektはプレイヤーが体験するものは人が作るとし、開発用AIツールを進める。",
+          "mini_headline": "CD Projekt、ゲームは人の手で",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077のサイバースペースにいるMaman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Redの最高財務責任者Piotr Nielubowiczは、Reutersとの最近のインタビュー（GamesIndustry.biz経由）で、スタジオの当面の計画を一部明らかにした。従業員数を2027年末までに約1,500人から1,800人超に増やす見込みだという。また、AIベース（AI-based）のゲーム開発ツールに取り組み、将来のゲームのために取得できる新たな知的財産を検討しながら、今後の選択肢を探っている。"
+              },
+              {
+                "t": "p",
+                "x": "AIツールは依然として議論を呼んでおり、開発者の約40%が使い、半数以上はその影響を肯定的に捉えていないという推計もある。NielubowiczはCDPRのゲームの創作面が損なわれることはないとし、「プレイヤーが見て体験するほぼすべて、つまりストーリー、グラフィック、アニメーション、音楽は、人が人のために作っている」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Witcher 3の拡張版Songs of the Pastのポーランド語版では、声優のJacek Rozenekが脳卒中を患った後、スタジオがAI企業RespeecherとともにGeraltの声を修正した。ローカライズプロデューサーのMikołaj Szwedはこれを「特別なケース」と呼んだ。"
+              },
+              {
+                "t": "p",
+                "x": "買収についてNielubowiczは「そうした機会があれば、その都度検討している」と述べ、「自分たちが買収の標的になることは決して望んでいない」と付け加えた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "CD Projekt\n内容由人创作，AI作工具",
+          "body": "CD Projekt表示玩家体验的一切仍将由人创作，同时开发AI工具。",
+          "mini_headline": "CD Projekt：内容由人创作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Cyberpunk 2077中身处赛博空间的Maman Brigitte"
+              },
+              {
+                "t": "p",
+                "x": "CD Projekt Red首席财务官Piotr Nielubowicz在近期接受Reuters采访时（转引自GamesIndustry.biz）透露了工作室近期计划的一些细节：预计到2027年底，员工人数将从约1,500人增至1,800人以上。同时，工作室正在研发基于AI（AI-based）的游戏开发工具，并考察未来可收购用于新作的知识产权，权衡今后的选择。"
+              },
+              {
+                "t": "p",
+                "x": "AI工具仍有争议，据估计约40%的开发者在使用，而超过半数认为其影响并不正面。Nielubowicz表示，CDPR游戏的创作层面不会受到影响：“基本上，玩家看到和体验到的一切，即故事、画面、动画和音乐，都是由人为人创作的。”"
+              },
+              {
+                "t": "p",
+                "x": "在Witcher 3资料片Songs of the Past的波兰语版中，由于配音演员Jacek Rozenek中风，工作室与AI公司Respeecher合作修改了Geralt的声音；本地化制作人Mikołaj Szwed称其为“特殊情况”。"
+              },
+              {
+                "t": "p",
+                "x": "谈及收购，Nielubowicz表示：“每当出现这样的机会，我们都会考虑。”他还补充说：“我们当然不希望自己成为收购对象。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "CD Projekt mantiene lo humano\ny desarrolla herramientas de AI",
+          "body": "CD Projekt afirma que todo lo que viven los jugadores seguirá hecho por personas, mientras crea herramientas de AI.",
+          "mini_headline": "CD Projekt: juegos hechos por personas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+                "cap": "Maman Brigitte en el ciberespacio en Cyberpunk 2077"
+              },
+              {
+                "t": "p",
+                "x": "En una entrevista reciente con Reuters (vía GamesIndustry.biz), el director financiero de CD Projekt Red, Piotr Nielubowicz, compartió algunos detalles de los planes inmediatos del estudio: prevé aumentar su plantilla de unas 1500 personas a más de 1800 a finales de 2027. También sopesa sus opciones de futuro, mientras trabaja en herramientas de desarrollo de juegos basadas en AI (AI-based) y estudia nuevas propiedades intelectuales que podría adquirir para futuros juegos."
+              },
+              {
+                "t": "p",
+                "x": "Las herramientas de AI siguen siendo polémicas: según estimaciones, alrededor del 40% de los desarrolladores las usa y más de la mitad no cree que su impacto sea positivo. Nielubowicz aseguró que la parte creativa de los juegos de CDPR no se verá comprometida: «Básicamente, todo lo que el jugador ve y experimenta, es decir, la historia, los gráficos, las animaciones y la música, lo crean personas para personas»."
+              },
+              {
+                "t": "p",
+                "x": "Para la versión polaca de la expansión de Witcher 3 Songs of the Past, el estudio colaboró con la empresa de AI Respeecher para modificar la voz de Geralt después de que el actor de doblaje Jacek Rozenek sufriera un ictus; el productor de localización Mikołaj Szwed lo calificó de «un caso especial»."
+              },
+              {
+                "t": "p",
+                "x": "Sobre las adquisiciones, Nielubowicz dijo que «cuando surgen esas oportunidades, las consideramos», y añadió: «desde luego, no queremos convertirnos nosotros mismos en objetivo de una adquisición»."
               }
             ]
           }

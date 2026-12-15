@@ -1,79 +1,106 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "games",
   "items": [
     {
-      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-12-13T14:25:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg",
-      "excerpt": "A Ukrainian developer built Kyiv 2027, a 1:1 city air-defense strategy game, in under 25 days with Claude Code; he says the 200,000 lines of code would have taken eight years by hand. Launch is planned for end of 2027.",
+      "rank": 1,
+      "title": "PS6の画質はAIが決める？ソニー、レイトレのちらつきを消すAIと「映画級ライティング」AIの特許出願が公開",
+      "url": "http://www.gamespark.jp/article/2026/12/15/176131.html",
+      "source": "Game*Spark",
+      "published_iso": "2026-12-15T00:43:21+09:00",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1230778.png",
+      "excerpt": "SIEがAIを駆使した複数の特許を公開しました",
+      "category": "games",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Concrete solo-dev case: 200k lines in 25 days with a coding agent on a full-scale city sim — a fresh, specific data point on AI-accelerated game production."
+      "rationale": "New SIE patent filings (AI ray-tracing denoise/anti-flicker and AI cinematic lighting) - distinct from the 12-08 chained-upscaler patent card; signals how next-gen console rendering will lean on neural passes."
     },
     {
-      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-      "source": "Tom's Hardware",
-      "published_iso": "2026-12-13T11:05:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
-      "excerpt": "Tracebit researchers planted playable games (Tetris, Pong, Frogger, NetHack) as decoys; AI hacking agents got distracted, delaying attacks by over 45 minutes and cutting success rates by 21%.",
+      "rank": 2,
+      "title": "넥슨, '메이플스토리 월드' AI 창작 기능 '휙' 시범 서비스 오픈",
+      "url": "https://www.inews24.com/view/2036587",
+      "source": "inews24 (아이뉴스24)",
+      "published_iso": "2026-12-11T16:24:28+09:00",
+      "og_image": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+      "excerpt": "넥슨(공동 대표 강대현∙김정욱)은 '메이플스토리 월드'의 신규 AI 창작 기능 '휙(HWICK)'의 국내 시범 서비스를 오픈했다고 11일 밝혔다. 휙은 코딩 등 개발 지식이 없어도 생성형 AI와 메이플스토리 월드의 방대한 리소스를 활용해 게임·웹툰 등 콘텐츠를 제작할 수 있다.",
+      "category": "games",
       "tool": "Games",
-      "accent": "#eb367f",
+      "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "New research where classic video games are the mechanism: AI agents compulsively play planted games, with concrete numbers (45+ min delay, 21% lower success)."
+      "rationale": "Concrete product launch: Nexon opens a no-code generative-AI creation feature on MapleStory Worlds - Korea's answer to Roblox's AI builder, usable today."
     },
     {
-      "title": "『ポケモン』の対戦AIを“予測上手”に改良したら、「逆に勝率が落ちた」研究事例",
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
-      "source": "AUTOMATON",
-      "published_iso": "2026-12-12T08:37:11+00:00",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
-      "excerpt": "Research on Pokemon battle AI: plugging a machine-learning model that scores well on standalone prediction tests into the battle agent did not raise win rates and in some cases made it much weaker.",
-      "tool": "Games",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "rationale": "Counter-intuitive game-AI research finding (better prediction, lower win rate) useful for anyone building opponent AI."
-    },
-    {
-      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
-      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
-      "source": "Wccftech",
-      "published_iso": "2026-12-12T11:49:42+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
-      "excerpt": "Elliot Arledge's cs2.c recreates Counter-Strike 2 in C/CUDA, rendering 945,000 FPS across 4,096 parallel 64x64 environments on one RTX PRO 6000 via OptiX - built as a massively parallel environment for training game-playing AI agents.",
+      "rank": 3,
+      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "source": "GamesIndustry.biz",
+      "published_iso": "2026-12-14T14:59:30+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Early access for the Immens engine is planned for 2027",
+      "category": "games",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New open project: a massively parallel CS2 re-implementation purpose-built as an AI agent training environment, with a striking concrete number."
+      "rationale": "First public reveal of a new AI-native game engine with a trailer and a 2027 early-access date - the product reveal, not the funding, is the news."
+    },
+    {
+      "rank": 4,
+      "title": "라이브2D, 언리얼, 고도엔진...별 4만 'AI 게임 스튜디오' 반전",
+      "url": "https://www.gamey.kr/news/articleView.html?idxno=3020362",
+      "source": "Gamey (게임와이)",
+      "published_iso": "2026-12-13T16:19:22+09:00",
+      "og_image": "https://cdn.gamey.kr/news/thumbnail/202612/3020362_177054_3819_v150.jpg",
+      "excerpt": "최근 클로드(Claude) 코드로 게임을 만들 때 쓸 수 있는 무료 오픈소스 도구를 소개하는 짧은 영상이 인스타그램 릴스에서 잇따라 퍼지고 있다. 게임와이가 6개 도구의 깃허브(GitHub) 저장소와 공식 문서를 확인한 결과, 설치 조건은 도구마다 크게 달랐다.",
+      "category": "games",
+      "tool": "Games",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "rationale": "Hands-on verification of six viral open-source Claude Code game-making repos (Live2D, Unreal, Godot) and their real install requirements - directly actionable for devs."
+    },
+    {
+      "rank": 5,
+      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+      "source": "PC Gamer",
+      "published_iso": "2026-12-12T20:41:42Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+      "excerpt": "It's also considering options for a potential acquisition, as a treat.",
+      "category": "games",
+      "tool": "Games",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "rationale": "New official CD Projekt position (The Witcher/Cyberpunk maker): player-facing content stays human-made while the studio builds internal AI dev tools - a concrete policy line from a major AAA studio, distinct from the 12-11 PlayStation statement."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually": {
+      "http://www.gamespark.jp/article/2026/12/15/176131.html": {
         "verdict": "new",
-        "nearest": "http://www.gamespark.jp/article/2026/11/23/175187.html",
+        "nearest": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
         "new_action": ""
       },
-      "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent": {
+      "https://www.inews24.com/view/2036587": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
         "new_action": ""
       },
-      "https://automaton-media.com/articles/newsjp/20261211-484499/": {
+      "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer": {
         "verdict": "new",
-        "nearest": "https://automaton-media.com/articles/newsjp/20261126-481134/",
+        "nearest": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
         "new_action": ""
       },
-      "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/": {
+      "https://www.gamey.kr/news/articleView.html?idxno=3020362": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "http://www.gamey.kr/news/articleView.html?idxno=3019684",
+        "new_action": ""
+      },
+      "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/": {
+        "verdict": "new",
+        "nearest": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
         "new_action": ""
       }
     },
-    "note": "Re-judge after fetch pass: DROPPED Voice Over Herald voice-clone rental (no games angle - clones used for AI apps/IVR) and Unity Blog 3D data prep (industrial CAD/HMI marketing, not game dev). Replaced slot 2 with Tom's Hardware Tracebit decoy-games story (no match in 30-day games digest; same story also ran at The Verge 12-12 - orchestrator should confirm it is not published in another section). Unity slot left empty, shipping 4: 4Gamer Access Accepted #882 is a column/analysis on the AI-clone/demo theme already carded 11-14, 11-24, 11-25, 12-08, 12-10 with no new concrete event, so it fails the follow-up test; Dexerto xQc Roblox Claude stream is a low-value influencer demo (related to 12-09 Roblox card). Earlier drop stands: Dexerto Ninja/Epic Fortnite reaction (follow-up of 12-07/12-08 cards, no new action). Outlets: Tom's Hardware x2, AUTOMATON, Wccftech - 3 outlets, no repeated URL."
+    "note": "SWAP: removed Gamey 'D2 Path Master' (idxno=3020390) after enrichment found AI only incidental (mod infers map seed from floor tiles); replaced with PC Gamer CD Projekt AI-policy statement (no CD Projekt card in games' 30-day history; nearest is the 12-11 PlayStation 'not to replace people' statement - different company, different statement). Other swap options rejected: Unity 3D data-prep blog (vendor tutorial), xQc Claude Roblox (anecdote), Wccftech Hollow Wake (Astra follow-up, no new release), GamesRadar Epic COO / Aftermath / Dexerto Ninja (Fortnite-Epic AI running story), Game*Spark Steam curator keys (Steam AI-slop running story), Spyro/Steelblood (AI incidental), Inven HypeReels (outside games). Earlier drops unchanged: Aftermath 'Paranoia Over AI Is Eating Fortnite' and Dexerto 'Ninja calls Epic AI disgusting' (carded 12-07/12-08/12-11 running story); GamesRadar Epic COO GTA6 quote; Wccftech 'Hollow Wake' (follow-up of 12-13 Astra card); 4Gamer Access Accepted column (covered 11-24 / 12-10). Cross-section: orchestrator should re-scan 'CD Projekt' in published_urls.json / archive.json."
   }
 }

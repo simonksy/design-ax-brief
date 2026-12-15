@@ -1,7 +1,31 @@
-{"date":"2026-12-14","section":"music","media":[
-{"id":"vaelis-tensorpunk-resampler","type":"video","src":"pipeline/media/vaelis-tensorpunk-resampler.mp4","poster":"pipeline/media/vaelis-tensorpunk-resampler.jpg"},
-{"id":"music-ai-viking-slop-video","type":"video","src":"pipeline/media/music-ai-viking-slop-video.mp4","poster":"pipeline/media/music-ai-viking-slop-video.jpg"},
-{"id":"music-multicover-crosscultural","type":"svg"},
-{"id":"music-fan-remixing-demand","type":"image","src":"pipeline/media/music-fan-remixing-demand.jpg"},
-{"id":"music-oneclass-fake-detection","type":"svg"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "music",
+  "media": [
+    {
+      "id": "suno-v61-wild",
+      "type": "image",
+      "src": "pipeline/media/suno-v61-wild.jpg"
+    },
+    {
+      "id": "aiode-open-platform",
+      "type": "image",
+      "src": "pipeline/media/aiode-open-platform.jpg"
+    },
+    {
+      "id": "nereus-nereid-synth",
+      "type": "image",
+      "src": "pipeline/media/nereus-nereid-synth.jpg"
+    },
+    {
+      "id": "grissom-suno-tradebody-suit",
+      "type": "image",
+      "src": "pipeline/media/grissom-suno-tradebody-suit.jpg"
+    },
+    {
+      "id": "sgae-ai-licence-cancels",
+      "type": "image",
+      "src": "pipeline/media/sgae-ai-licence-cancels.jpg"
+    }
+  ]
+}

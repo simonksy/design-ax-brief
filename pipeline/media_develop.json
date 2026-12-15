@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "develop",
   "media": [
     {
-      "id": "nvidia-nanolize-rewrite",
+      "id": "claude-code-eval-builder",
       "type": "image",
-      "src": "pipeline/media/nvidia-nanolize-rewrite.jpg"
+      "src": "pipeline/media/claude-code-eval-builder.png"
     },
     {
-      "id": "gcloud-multiagent-guardrails",
+      "id": "xcode-273-copilot-assistant",
       "type": "image",
-      "src": "pipeline/media/gcloud-multiagent-guardrails.jpg"
+      "src": "pipeline/media/xcode-273-copilot-assistant.jpg"
     },
     {
-      "id": "claude-managed-agents-bedrock",
+      "id": "vite-cve-agent-backdoor",
       "type": "image",
-      "src": "pipeline/media/claude-managed-agents-bedrock.png"
+      "src": "pipeline/media/vite-cve-agent-backdoor.jpg"
     },
     {
-      "id": "grafana-sre-agent-models",
+      "id": "vercel-agent-flags-cleanup",
       "type": "image",
-      "src": "pipeline/media/grafana-sre-agent-models.jpg"
+      "src": "pipeline/media/vercel-agent-flags-cleanup.png"
     },
     {
-      "id": "kiro-crew-015-release",
+      "id": "gzdoom-archived-ai-split",
       "type": "image",
-      "src": "pipeline/media/kiro-crew-015-release.png"
+      "src": "pipeline/media/gzdoom-archived-ai-split.jpg"
     }
   ]
 }

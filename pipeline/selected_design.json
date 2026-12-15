@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "design",
   "items": [
     {
-      "tool": "Text-to-CAD",
-      "category": "cad",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "title": "Chaos buys Finch, enters AEC agentic AI design tool market",
-      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
-      "source": "Architosh",
-      "published_iso": "2026-12-13T20:27:03+00:00",
-      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg",
-      "excerpt": "Chaos acquired ArchFinch, maker of Finch, generative AI building-design software that turns a client brief and a firm's standards into design options scored live against room data, unit mix and pro forma targets; Chaos plans to fold it into Enscape so architects can generate, evaluate and experience options in one platform.",
-      "rationale": "Generative building-design options folded into Enscape changes the architect's generate-evaluate-visualise loop; product-integration news, not funding noise."
+      "tool": "Figma",
+      "category": "figma",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "title": "Workflow Lab: From existing code to editable designs with MCP",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "source": "Figma Blog",
+      "published_iso": "2026-12-14T20:21:00.000Z",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "An engineer uses Figma's MCP server to pull an existing app's live UI into Figma as editable designs, then guides Codex through an onboarding redesign that round-trips back to code.",
+      "rationale": "Primary-source walkthrough of the code-to-Figma-to-code loop over MCP that designers can reproduce tomorrow; a different workflow from the 11-22 Specs Workflow Lab."
     },
     {
-      "tool": "Design Tokens",
-      "category": "tokens",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "title": "Sitepeel turns any website into a DESIGN.md your AI agent can follow",
-      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
-      "source": "DEV Community",
-      "published_iso": "2026-12-13T17:36:25Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp",
-      "excerpt": "Sitepeel (Product Hunt, Dec 13) is a free DESIGN.md generator that measures tokens from a live page, ships 409 ready-made brand files, a 15-tool Chrome extension and a free MCP server so coding agents reproduce a site's design system.",
-      "rationale": "Free, usable-tomorrow tool that extracts tokens into DESIGN.md plus an MCP server so coding agents stay on-system."
+      "tool": "Figma",
+      "category": "figma",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "title": "Discover connectors in the Community",
+      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
+      "source": "Figma Release Notes",
+      "published_iso": "2026-12-14T00:00:00Z",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "Figma Community now lists featured connectors that feed customer research, product data, tickets and PRs into the Figma agent across Design, FigJam, Slides, Specs and Make, and push updates back out. (Release note is date-only; time from Atom feed.)",
+      "rationale": "New release: a connector directory for the Figma agent, so teams can pipe research, tickets and PRs into design work; second Figma pick given a distinct palette accent."
     },
     {
       "tool": "KeyShot",
       "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Mixfont's 'Slop Sans' turns the warped lettering of AI-generated images into a typeface",
-      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
-      "source": "Design Compass",
-      "published_iso": "2026-12-11T01:00:00+00:00",
-      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg",
-      "excerpt": "Mixfont hand-drew 'Slop Sans', a typeface built from the off-kilter letterforms typical of AI-made posters, pitched as 'AI's favourite font, now for humans'; each glyph was designed and reviewed by hand to keep the skewed proportions.",
-      "rationale": "New type release that turns the AI-image lettering aesthetic into a usable font; fresh cultural-design angle from a Korean design outlet."
+      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+      "source": "The Decoder",
+      "published_iso": "2026-12-14T18:11:14+00:00",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png",
+      "excerpt": "Seed3D 3.0 turns up to six images into 3D objects with 4K geometry and 8K textures, offers five precision levels from design sketch to 3D print, and splits objects into separable parts.",
+      "rationale": "New image-to-3D model release with part separation and precision levels from sketch to print, relevant to product and 3D designers; not a repeat of the Hy3D 3.6 or Tripo cards."
     },
     {
       "tool": "AI Workflow",
       "category": "workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "Sans AI: RMIT and Public Letters' typeface that hides text from AI scrapers",
-      "url": "https://design.co.kr/article/184776/",
-      "source": "Design+ (디자인플러스)",
-      "published_iso": "2026-12-11T12:00:00+09:00",
-      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11102006/20261211012005-typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-1800.jpg",
-      "excerpt": "RMIT University and Helsinki type studio Public Letters (with the Australian Writers' Guild and TBWA Melbourne) released Sans AI, which remaps glyphs to randomized Unicode per document via a Chrome extension/converter so humans read clean text while scrapers get gibberish.",
-      "rationale": "Released typeface plus converter that protects creators' text from AI scraping; a concrete tool, distinct from the Slop Sans story."
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/blog/make-widgets",
+      "source": "Claude",
+      "published_iso": "2026-12-14T00:00:00Z",
+      "og_image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "excerpt": "Claude can now build custom Home Screen widgets for iPhone, iPad and Android from a text prompt, in beta on Pro, Max and Ultra plans: prompt-to-UI generation landing on the phone home screen. (Page is date-only; Engadget/9to5Mac covered it 12-14 ~18:00-21:00 UTC.)",
+      "rationale": "New feature release: prompt-to-UI that ships real home-screen widgets, a new surface for generated interface design; distinct from the 11-22 Claude mobile redesign and 11-25 Artifacts desktop apps cards."
     },
     {
-      "tool": "Text-to-CAD",
-      "category": "cad",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "title": "Cintoo launches AI Studio and MCP connector to link engineering drawings with 3D scans",
-      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
-      "source": "Robotics & Automation News",
-      "published_iso": "2026-12-11T19:52:39+00:00",
-      "og_image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png",
-      "excerpt": "Cintoo introduced AI Studio and a Model Context Protocol connector so industrial teams can connect P&ID engineering drawings with 3D reality-capture scans of their facilities and query them through AI assistants.",
-      "rationale": "New product release (AI Studio + MCP connector) that lets AI assistants query drawings against reality-capture scans; second cad pick given a distinct accent."
+      "tool": "Design Tokens",
+      "category": "tokens",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "title": "Figma to Code: Figma MCP vs. Code Connect vs. Supernova",
+      "url": "https://www.supernova.io/blog/figma-to-code-design-system-mcp",
+      "source": "Supernova",
+      "published_iso": "2026-12-14T00:00:00.000Z",
+      "og_image": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png",
+      "excerpt": "Supernova audited Figma-to-code setups using raw Figma MCP, Code Connect and Supernova MCP, counting off-token literals, missing components and contract drift in the generated code. Vendor benchmark of its own product.",
+      "rationale": "Measured comparison of three design-system-to-code setups (off-token literals, missing components, drift) that helps teams choose a pipeline; vendor benchmark, so the card should attribute the numbers to Supernova."
     }
   ],
   "dedup": {
     "checks": {
-      "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/": {
+      "https://www.figma.com/blog/workflow-lab-mcp/": {
         "verdict": "new",
-        "nearest": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+        "nearest": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
         "new_action": ""
       },
-      "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi": {
+      "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community": {
         "verdict": "new",
-        "nearest": "https://www.supernova.io/blog/agents-md-design-system",
+        "nearest": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
         "new_action": ""
       },
-      "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/": {
+      "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/": {
         "verdict": "new",
-        "nearest": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+        "nearest": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
         "new_action": ""
       },
-      "https://design.co.kr/article/184776/": {
+      "https://claude.com/blog/make-widgets": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
         "new_action": ""
       },
-      "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/": {
+      "https://www.supernova.io/blog/figma-to-code-design-system-mcp": {
         "verdict": "new",
-        "nearest": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+        "nearest": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
         "new_action": ""
       }
     },
-    "note": "Dropped per curator_brief: #14 CineD GPT-6.3 Astra (carded develop 12-12 / games 12-13), #6 Gentle Monster eyewear and #7 Apple glasses rumour (eyewear carded in gadgets; rumour), #17/#18 generic YouTube roundups. Dropped as follow-ups/low value: #2 Meshy review (Meshy Agent carded 12-01; review, no new release action), #13 Creative Bloq Adobe/Canva column (opinion on 12-11 Adobe connector card), #9 DESIGN.md drift tutorial (same DESIGN.md theme as Sitepeel pick and 11-20 AGENTS.md card), #10/#11/#12 essays, #15 Higgsfield 480p draft mode (minor changelog), #16 Illustrator Concept to Vector demo (evergreen feature demo). Cintoo: monoist (history_match) and aecmag 11-16 'AI makes scanned buildings searchable' are the nearest scan/drawing stories; Cintoo AI Studio + MCP connector is a separate 12-11 release. Orchestrator should exact-grep published_urls.json cross-section for 'Finch', 'Sitepeel', 'Slop Sans', 'Sans AI', 'Cintoo' (curator could not grep)."
+    "note": "Excluded per curator_brief cross-section assignments: Kling 4.5 on Higgsfield (movies only), Google 'new Gemini agent' (marketing only), AI타임스 KakaoTalk on Google AI glasses (gadgets only), Mapbox/Ray-Ban Display navigation (device news, design skips), OpenAI Skydive (general assistant, no concrete design angle), Krea 'Touch' GPT-6.3 Astra tutorial (Astra carded 12-12 develop / 12-13 games). Dropped as low value or near-repeat: UI UX Pro Max dev.to (follow-up of a carded agent-skill theme, same author), 'How to Give an AI-Built App a Design System' dev.to (evergreen; 11-28 components card), Eleken AI-ready design system (same theme as the 12-09 Smashing AI-ready docs card), Creative Bloq Adobe/Canva column (opinion on the 12-11 Adobe connector card), Design Matters Tokyo report (body unverified, conference recap), TechRadar ChatGPT fake drawing timelapse (off-list; cut on diversity, render already covered), Animation Magazine 3ds Max/PhotoCraft/ONYX roundup (assigned to design, but a review roundup where AI is incidental), AI Jason EveryApp video (vibe-coding demo, weak design angle). No within-pool same-story clusters. Two figma.com picks (Blog + Release Notes) are different releases and stay within the 2-per-outlet cap; 4 distinct outlets. Curator could not grep across sections: the orchestrator should exact-grep published_urls.json/archive.json for 'make-widgets'/'Claude widgets' (develop/gadgets), 'Seed3D', 'workflow-lab-mcp', 'connectors in the Community', 'Supernova' before roll. The gadgets pool for today has no widget item."
   }
 }

@@ -1,7 +1,31 @@
-{"date":"2026-12-14","section":"books","media":[
-{"id":"books-writers-ai-redlines","type":"image","src":"pipeline/media/books-writers-ai-redlines.jpg"},
-{"id":"books-kocca-webtoon-ai-survey","type":"image","src":"pipeline/media/books-kocca-webtoon-ai-survey.png"},
-{"id":"books-bloomsbury-anthropic-payout","type":"image","src":"pipeline/media/books-bloomsbury-anthropic-payout.jpg"},
-{"id":"books-srf-ohne-ki-labels","type":"image","src":"pipeline/media/books-srf-ohne-ki-labels.jpg"},
-{"id":"books-kpa-geulhangari-statement","type":"svg"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "books",
+  "media": [
+    {
+      "id": "books-meta-vellum-scan",
+      "type": "image",
+      "src": "pipeline/media/books-meta-vellum-scan.png"
+    },
+    {
+      "id": "books-kpub-data-license",
+      "type": "image",
+      "src": "pipeline/media/books-kpub-data-license.jpg"
+    },
+    {
+      "id": "books-motive-fake-authors",
+      "type": "image",
+      "src": "pipeline/media/books-motive-fake-authors.jpg"
+    },
+    {
+      "id": "books-chennai-fair-screen",
+      "type": "image",
+      "src": "pipeline/media/books-chennai-fair-screen.jpg"
+    },
+    {
+      "id": "books-seoul-ai-encyclopedia",
+      "type": "image",
+      "src": "pipeline/media/books-seoul-ai-encyclopedia.jpg"
+    }
+  ]
+}

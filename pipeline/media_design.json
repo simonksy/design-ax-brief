@@ -1,7 +1,33 @@
-{"date":"2026-12-14","section":"design","media":[
-{"id":"chaos-finch-enscape","type":"image","src":"pipeline/media/chaos-finch-enscape.jpg"},
-{"id":"sitepeel-designmd-mcp","type":"image","src":"pipeline/media/sitepeel-designmd-mcp.jpg"},
-{"id":"mixfont-slop-sans","type":"image","src":"pipeline/media/mixfont-slop-sans.jpg"},
-{"id":"sans-ai-rmit-typeface","type":"video","src":"pipeline/media/sans-ai-rmit-typeface.mp4","poster":"pipeline/media/sans-ai-rmit-typeface.jpg"},
-{"id":"cintoo-ai-studio-mcp","type":"image","src":"pipeline/media/cintoo-ai-studio-mcp.png"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "design",
+  "media": [
+    {
+      "id": "figma-mcp-code-roundtrip",
+      "type": "image",
+      "src": "pipeline/media/figma-mcp-code-roundtrip.jpg"
+    },
+    {
+      "id": "figma-community-connectors",
+      "type": "image",
+      "src": "pipeline/media/figma-community-connectors.jpg"
+    },
+    {
+      "id": "seed3d-3-bytedance",
+      "type": "video",
+      "src": "pipeline/media/seed3d-3-bytedance.mp4",
+      "poster": "pipeline/media/seed3d-3-bytedance.jpg"
+    },
+    {
+      "id": "claude-phone-widgets",
+      "type": "video",
+      "src": "pipeline/media/claude-phone-widgets.mp4",
+      "poster": "pipeline/media/claude-phone-widgets.jpg"
+    },
+    {
+      "id": "supernova-figma-to-code-audit",
+      "type": "image",
+      "src": "pipeline/media/supernova-figma-to-code-audit.png"
+    }
+  ]
+}

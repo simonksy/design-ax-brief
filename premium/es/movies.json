@@ -14701,6 +14701,129 @@
           "x": "Sanchai Chotirosseranee, subdirector del Thai Film Archive (TFA), señaló que muchos cinéfilos tailandeses intentan ‘restauraciones completas’ con AI, en las que “la AI acaba generando imágenes nuevas e inventando detalles que pueden contradecir el registro histórico original”. Afirmó que los archivos tienen la “responsabilidad de informar al público de que se trata de imágenes AI-generated (generadas por AI), no de restauraciones auténticas”, y que está abierto a colaborar con el CFA."
         }
       ]
+    },
+    "movies/movies-kocca-genai-adoption-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+          "cap": "Dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» [Cortesía de la Agencia de Contenidos Creativos de Corea]"
+        },
+        {
+          "t": "p",
+          "x": "El Ministerio de Cultura, Deportes y Turismo y la Agencia de Contenidos Creativos de Corea señalaron, en el dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» publicado recientemente, que la tasa de adopción de AI generativa entre las empresas del sector pasó del 13.2% en el Q2 de 2024 al 45.6% en el Q2 de este año. Ambas instituciones concluyeron que la llegada de la AI ha dado lugar a los «neocreadores», que producen contenidos con nuevos lenguajes y tecnologías, y que el ecosistema de contenidos se ha reorganizado."
+        },
+        {
+          "t": "p",
+          "x": "La agencia propuso 6 palabras clave para las perspectivas del próximo año, entre ellas «Agente Kim Bujang» y «Amor posible». «Agente Kim Bujang» anticipa un aumento de los contenidos creados por la combinación de humanos y AI, como la serie «Kim Bujang», que utilizó imágenes producidas con AI. La agencia prevé que «cuanto mejor reproduzca el contenido de AI a los humanos, más importante será el papel humano en la elección y la aceptación de la expresión y la perspectiva»."
+        },
+        {
+          "t": "p",
+          "x": "«Amor posible» apunta al surgimiento de un nuevo tipo de contenido de AI basado en la interacción relacional; la agencia anticipó que «se pasará de personajes que se miran a personajes con los que se establece una relación». Los ingresos de la industria de contenidos de este año se estiman en 174조4천억원 y las exportaciones en 155억5천만 달러 (unos 20조5천억원)."
+        }
+      ]
+    },
+    "movies/vizrt-agentic-graphics-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+          "cap": "(De izquierda a derecha) Niki Whittle, gerente principal de producto de Vizrt; Caroline Cardozo, VP de gestión de producto; y Michelle Fernandes, directora de operaciones de producto"
+        },
+        {
+          "t": "p",
+          "x": "Vizrt ha lanzado un programa piloto que prueba el uso de agentes de IA en gráficos de emisión. Sky Germany y AE Live figuran entre las empresas que participan en el piloto, en el que se utilizan dos herramientas de IA agéntica en entornos non-production. El piloto comenzó en octubre y se extiende hasta mid-January (mediados de enero)."
+        },
+        {
+          "t": "p",
+          "x": "Los dos agentes son Knowledge Base Agent y Design Agent. Knowledge Base Agent permite buscar en lenguaje natural información de fuentes de conocimiento aprobadas de Vizrt, que incluyen más de 500 plugins y casi 2,000 lecciones de formación, y acompaña sus respuestas con las fuentes que las respaldan."
+        },
+        {
+          "t": "p",
+          "x": "Con Design Agent, también se usa el lenguaje natural para describir lo que se quiere crear, o se aportan referencias visuales aprobadas. El agente puede entonces acelerar partes del flujo de diseño en Viz Artist y Viz Engine. Puede apoyar la creación de escenas, gráficos reference-based, animaciones, controles, scripting y la exploración de shaders, siempre dentro de Graphic Hub y carpetas locales aprobadas. Todo el resultado sigue siendo editable."
+        },
+        {
+          "t": "p",
+          "x": "El piloto y las soluciones AI-powered de Vizrt en general se desarrollan de acuerdo con los OECD AI Principles y los requisitos pertinentes de la EU AI Act. Los datos de usuario del piloto no se emplean para entrenar los LLMs subyacentes."
+        },
+        {
+          "t": "p",
+          "x": "Cardozo afirmó: “La IA en la producción en directo no puede ser one-size-fits-all. Las cadenas y los equipos de producción necesitan flexibilidad para decidir dónde aporta valor la IA y cómo encaja en sus flujos de trabajo existentes”."
+        }
+      ]
+    },
+    "movies/sensetime-realita-avatar-model": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+        },
+        {
+          "t": "p",
+          "x": "SenseTime ha lanzado SenseNova Realita, un modelo de humanos digitales que genera video y audio sincronizados a partir de una imagen de referencia y acepta nuevas instrucciones de movimiento durante la generación. Basado en MiniMax H3, produce un flujo continuo en pequeños segmentos, lo que permite cambiar las acciones de un avatar sin reiniciar el video."
+        },
+        {
+          "t": "p",
+          "x": "Un prompt global mantiene el personaje y la escena, mientras que instrucciones independientes guían el movimiento en segmentos sucesivos de 17 fotogramas, unos 0.71 segundos a 24 fotogramas por segundo. El proyecto admite animación impulsada por audio, así como generación de voz y video a partir de texto y una voz de referencia. SenseTime mostró muestras de una sesión de generación continua de 24 horas."
+        },
+        {
+          "t": "p",
+          "x": "El código de inferencia se publicó el 10 de diciembre, y el 11 de diciembre llegaron unos presets que permiten ejecutar dos modos de funcionamiento en una sola RTX 5090 con 32GB de memoria. Las pruebas de rendimiento en tiempo real que reporta el proyecto usaron cuatro GPUs para video de menor resolución u ocho para salida en 768p."
+        }
+      ]
+    },
+    "movies/pentera-big-game-ai-ad-challenge": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "La empresa de ciberseguridad Pentera confía su anuncio del Big Game a un cineasta que trabaje con AI. El Pentera Big Game Ad Challenge pide un spot AI-generated de 30 segundos para Pentera Apps, y está previsto que el anuncio ganador se emita en el Big Game Sunday, el 14 de febrero de 2027."
+        },
+        {
+          "t": "p",
+          "x": "El brief sitúa en el centro a un héroe inesperado: el ingeniero de AppSec, una de esas personas discretas que mantienen seguras las aplicaciones web mientras los desarrolladores publican código más rápido que nunca. Pentera quiere una pieza ingeniosa, cálida y humana. Nada de hackers con capucha, ni lluvia de código, ni catastrofismo."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Las piezas deben durar 30 segundos, incluido el cierre de Pentera Apps, en formato 16:9 a 1920×1080 o superior, con locución o diálogos en inglés. Los cineastas publican su spot en LinkedIn, etiquetan a Pentera y añaden #PenteraBigGameAd y #PenteraApps. El jurado incluye al CMO y al Creative Director de Pentera, a un Video Partnership Manager de Google y al Director of Creative AI de Artlist."
+        },
+        {
+          "t": "p",
+          "x": "El primer puesto obtiene tiempo de emisión antes del Big Game, un premio de $3,000 y crédito como creador. El segundo puesto gana un MacBook Pro de 16 pulgadas, y el tercero, un año de suscripciones de video con AI por valor de hasta $3,000. El plazo de inscripción cierra el 31 de diciembre."
+        }
+      ]
+    },
+    "movies/movies-carnahan-badboys5-claude": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+          "cap": "Will Smith y Martin Lawrence en 'Bad Boys: Ride or Die' (2024)"
+        },
+        {
+          "t": "p",
+          "x": "Joe Carnahan, coguionista de Bad Boys for Life, la tercera entrega de 2020, reveló en el pódcast The Bulwark Goes to Hollywood que está escribiendo Bad Boys 5 y que la AI “ha sido invaluable” para el guion, pues usa Claude como “asistente de escritura” virtual."
+        },
+        {
+          "t": "p",
+          "x": "“Acabo de escribir una versión de Bad Boys 5. Y la escribí en tres semanas y media, en gran parte porque podía recurrir a Claude y decirle: ‘Dame un arma que podría tener un multimillonario odioso e imbécil’. … Como asistente de investigación, amigo, es extraordinario. Mis reglas son: tú no escribes nada, no comentas a menos que te lo pida”, dijo."
+        },
+        {
+          "t": "p",
+          "x": "Reconoció que la AI ha vuelto “obsoletos” muchos trabajos en el set: “Veo a estos tipos hacer en el área de VFX cosas que les habrían llevado tres meses, y las hacen en tres semanas… Pero al mismo tiempo, creo que sin duda está causando esta compresión y este colapso dentro del sistema de estudios… y ese es el peligro”."
+        },
+        {
+          "t": "p",
+          "x": "“Eso se entregó y recibió luz verde”, añadió Carnahan. “En ciertos aspectos va a costarle a la gente su sustento. Pero también creo que nos corresponde a todos ver cómo hacer que funcione a nuestro favor… Porque esto no va a cambiar: el genio ya salió por completo de la botella”."
+        }
+      ]
     }
   }
 }

@@ -16482,6 +16482,134 @@
           "x": "Googleはブログ投稿で、AI動画・アバタープラットフォームのHeyGenがSynthIDの利用を始めると明らかにした。さらにGoogle Cloudは木曜日から、画像向けのVerify AI APIを一般提供する。Verify AIは画像のピクセルに生成AIの特徴がないかを調べ、「暗号化デジタル署名、認証された署名主体、モデル名、記録された編集履歴」を含むC2PAメタデータを確認する。"
         }
       ]
+    },
+    "design/figma-community-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Figma Communityで、注目のコネクタを閲覧・検索できるようになった。コネクタを使えば、普段使っているツールのコンテキストを、Figma Design、FigJam、Slides、Specs、Makeにわたるエージェントとの作業に持ち込める。顧客リサーチや製品データ、チームの議論、プロジェクトのチケットやPRsを取り込んで作業に生かし、Figmaから直接各ツールへ更新を送り返せる。"
+        },
+        {
+          "t": "p",
+          "x": "Communityのコネクタを試すには、コネクタのページでTry inを選び、使いたいFigmaファイルを指定する。初めて使うコネクタの場合は、そのサービスにサインインしてアカウントを接続する。"
+        },
+        {
+          "t": "p",
+          "x": "Figmaファイル内のエージェントチャットからも、コネクタを閲覧・追加できる。+ボタンをクリックし、Connectorsを選んでからManageをクリックする。"
+        }
+      ]
+    },
+    "design/seed3d-3-bytedance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDanceによると、Seed3D 3.0は最大4K のジオメトリと8K のテクスチャを備えた3Dオブジェクトを生成し、工業デザインや物理シミュレーションといった制作ワークフローに向けたものだ。ユーザーは初期デザインから3Dプリント用モデルまで五段階の詳細度を選べ、一～六枚の参照画像でオブジェクトの形状、色、パターンを制御できる。モデルは光にリアルに反応するマテリアルも生成する。ByteDanceは専門家120人による社内テストで、Seed3D 3.0がジオメトリとテクスチャの両面で比較した他のモデルを上回ったとしている。"
+        },
+        {
+          "t": "video",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ByteDanceによれば、Seed3D 3.0は複雑なオブジェクトを部品に分解し、各部品は隙間のない閉じた表面を持つ。部品ごとに個別に編集し、元の位置へ正確に戻せる。これによりシステムはAIエージェントを使って質量、摩擦、関節を加え、ロボットのテストにそのまま使えるシミュレーションモデルを作れる。ByteDanceは、Seed3D 3.0が顔やごく小さな文字、ポリゴン数の少ないモデルをまだ苦手としていると認めている。同社は簡素なモデルを生成する機能を開発中だ。"
+        },
+        {
+          "t": "p",
+          "x": "Seed3D 3.0はJimengで試せる。ByteDanceはVolcengine経由のAPIを発表したが、提供開始日や価格は明らかにしていない。Scenarioなどのサードパーティ事業者はすでにこのモデルをAPI経由で提供している。"
+        }
+      ]
+    },
+    "design/claude-phone-widgets": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "次の会議のメモやローンチ前に残ったタスクなど、スマホですばやく確認したい情報を自分用のウィジェットにできるようになった。何を表示したいか、どんな見た目にしたいかをClaudeに伝えるだけだ。Claudeは接続したアプリから詳細を取り込める。変えたい点があれば頼めばよい。ウィジェットはPro、Max、Ultraプランでベータ提供される。"
+        },
+        {
+          "t": "video",
+          "yt": "Vyf_xvsn4Os"
+        },
+        {
+          "t": "p",
+          "x": "会議の準備。「次の会議と、そのために知っておくべきこと、参加ボタンを載せたHome Screenウィジェットを作って」"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+          "cap": "Joinボタン付きの次の会議ウィジェット"
+        },
+        {
+          "t": "p",
+          "x": "ローンチのカウントダウン。「1月14日のローンチまでの日数を数え、残っている作業としてQA、価格ページ、プレスキットを並べるHome Screenウィジェットを作って」"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+          "cap": "残り31日と、残る三つのタスクを表示したローンチのカウントダウンウィジェット"
+        },
+        {
+          "t": "p",
+          "x": "各ウィジェットは、Claudeに接続したアプリ一つ、または承認したWebサイトを利用できる。ウィジェットはClaudeアプリを閉じていても更新を続け、通常15～60分ごとに再読み込みされる。Androidでは、リストのスクロールやウィジェットへの直接入力、壁紙に合わせた見た目の調整もできる。ウィジェットにはiOS 26.4以降またはAndroid 12以降が必要だ。"
+        }
+      ]
+    },
+    "design/supernova-figma-to-code-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+        },
+        {
+          "t": "p",
+          "x": "Supernovaが自社で実施した統制された画面監査では、Figma MCP経由の生のFigmaコンテキストはdesign-systemの契約16件のうち0件しか解決できず、すべてのコンポーネントを一から作り直しながら、ハードコードされたhexやピクセルのリテラルを16個出力した。部分的なFigma Code Connectテンプレートを加えると解決数は16件中4件に増えたが、なお生のリテラル10個が残り、@acme/uiのコンポーネント2個が欠けていた。Supernovaによると、フレームのコンテキストをSupernova MCPと組み合わせると、16件中16件すべての契約が解決した。"
+        },
+        {
+          "t": "p",
+          "x": "Supernovaは、正規コンポーネント四つ、非推奨コンポーネント一つ、セマンティックなCSSカスタムプロパティ八つを備えたTypeScriptとReactのフィクスチャ(Team Access & Billing Settings Drawer)を作り、文書化されたサーバーペイロードに照らして三つの構成を監査した。Supernovaは、この監査がライブのmulti-run LLMサンプリングではなく、4-componentのフィクスチャ一つを検証したものであり、別のモデルやCode Connectの完全な適用で数値は変わると注記している。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+          "cap": "16件の契約について、Figma MCP、Code Connect+Figma MCP、Supernova MCPを比較したSupernovaの図"
+        },
+        {
+          "t": "p",
+          "x": "すべての実装はtsc --noEmitでTypeScriptエラーがゼロのままコンパイルされた。Supernovaによれば、これは標準的なCIの型チェックではハードコードされたスタイルのドリフトを一つも検出できないことを示している。Supernovaは、デザイナーが描いたものにはFigma MCPを、コードベースが許容するものにはSupernova MCPを、組み合わせて使うよう勧めている。"
+        }
+      ]
+    },
+    "design/chaos-finch-enscape": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Chaosは、AI-powered（AI搭載）の建築設計ソフトウェアFinchを手がけるArchFinch ABを買収した。条件は公表していない。Chaosはこの秋、リアルタイムのBIMデータ可視化・QAプラットフォームVyssualsも買収している。"
+        },
+        {
+          "t": "p",
+          "x": "現行版のFinchは、施主のブリーフと設計事務所独自の図面や基準を建築設計案に変換し、ブリーフの室データシート、住戸構成、事業収支（pro forma）の目標とリアルタイムで照合する。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "「Finchによって、こうした可能性を建築設計の最も初期の段階にまで広げる」とChaosのCEO、Iveta Cabajovaは述べた。Finchは、ChaosがEnscapeを軸に築いてきた検証・可視化・納品のツール群に、建物の形を決めるという最初の段階を加える。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+          "cap": "タワープロジェクトの住戸構成3Dモデルを表示したFinchの画面。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
+        }
+      ]
     }
   }
 }

@@ -15116,6 +15116,129 @@
           "x": "Sanchai Chotirosseranee, deputy director of the Thai Film Archive (TFA), said many Thai cinephiles attempt ‘full restorations’ using AI, during which “AI ends up generating new imagery and fabricating details that can contradict the original historical record.” He said archives have a “responsibility to inform the public that these are AI-generated images, not authentic restorations,” and that he is open to collaborating with the CFA."
         }
       ]
+    },
+    "movies/movies-kocca-genai-adoption-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+          "cap": "Content Industry 2026 Review and 2027 Outlook report [Courtesy of the Korea Creative Content Agency]"
+        },
+        {
+          "t": "p",
+          "x": "In its recently released report 'Content Industry 2026 Review, 2027 Outlook,' the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency said generative AI adoption among content industry businesses jumped from 13.2% in Q2 2024 to 45.6% in Q2 this year. The two bodies said the arrival of AI has given rise to 'neo-creators' who make content with new grammars and technologies, and that the content ecosystem has been reshaped."
+        },
+        {
+          "t": "p",
+          "x": "The agency presented 6 keywords for next year's outlook, including 'Agent Kim Bujang' and 'Possible Love.' 'Agent Kim Bujang' predicts more content made by humans and AI together, like the drama 'Kim Bujang,' which used AI-produced footage. The agency expects that \"the better AI content reproduces humans, the more important the human role will become in choosing and accepting expression and perspective.\""
+        },
+        {
+          "t": "p",
+          "x": "'Possible Love' is the forecast that a new type of AI content based on relational interaction will emerge; the agency predicted a shift \"from characters you watch to characters you form relationships with.\" This year's content industry revenue is estimated at 174조4천억원 and exports at 155억5천만 달러 (about 20조5천억원)."
+        }
+      ]
+    },
+    "movies/vizrt-agentic-graphics-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+          "cap": "(Left to right) Vizrt principal product manager Niki Whittle, VP of product management Caroline Cardozo, and director of product operations Michelle Fernandes"
+        },
+        {
+          "t": "p",
+          "x": "Vizrt has launched a pilot programme testing the use of AI agents in broadcast graphics. Sky Germany and AE Live are among the companies taking part in the pilot, which sees two agentic AI tools being used in non-production environments. The pilot began in October and runs until mid-January."
+        },
+        {
+          "t": "p",
+          "x": "The two agents are Knowledge Base Agent and Design Agent. Knowledge Base Agent allows users to search with natural language for information from approved Vizrt knowledge sources including more than 500 plugins and nearly 2,000 training lessons, and provides supporting sources alongside its responses."
+        },
+        {
+          "t": "p",
+          "x": "With Design Agent, natural language is used again to describe what users want to create, or provide approved visual references. The agent can then accelerate parts of the design workflow across Viz Artist and Viz Engine. It can support scene creation, reference-based graphics, animations, controls, scripting and shader exploration, while working within approved Graphic Hub and local folders. All output remains editable."
+        },
+        {
+          "t": "p",
+          "x": "The pilot and Vizrt’s wider AI-powered solutions are developed in line with the OECD AI Principles and relevant requirements of the EU AI Act. User data from the pilot is not used to train the underlying LLMs."
+        },
+        {
+          "t": "p",
+          "x": "Cardozo said: “AI in live production can’t be one-size-fits-all. Broadcasters and production teams need the flexibility to decide where AI adds value and how it fits into their existing workflows.”"
+        }
+      ]
+    },
+    "movies/sensetime-realita-avatar-model": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+        },
+        {
+          "t": "p",
+          "x": "SenseTime has released SenseNova Realita, a digital-human model that generates synchronized video and audio from a reference image while accepting new motion instructions during generation. Built on MiniMax H3, it produces a continuous stream in small segments, allowing an avatar’s actions to change without restarting the video."
+        },
+        {
+          "t": "p",
+          "x": "A global prompt maintains the character and scene, while separate instructions guide movement in successive 17-frame segments—about 0.71 seconds at 24 frames per second. The project supports audio-driven animation as well as speech and video generation from text and a reference voice. SenseTime demonstrated samples from a continuous 24-hour generation run."
+        },
+        {
+          "t": "p",
+          "x": "The inference code became public on December 10, followed by presets on December 11 that allow two operating modes to run on a single RTX 5090 with 32GB of memory. The project’s reported real-time benchmarks used four GPUs for lower-resolution video or eight for 768p output."
+        }
+      ]
+    },
+    "movies/pentera-big-game-ai-ad-challenge": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Cybersecurity company Pentera is handing its Big Game commercial to an AI filmmaker. The Pentera Big Game Ad Challenge asks for a 30-second AI-generated spot for Pentera Apps, and the winning ad is planned to air on Big Game Sunday, February 14, 2027."
+        },
+        {
+          "t": "p",
+          "x": "The brief puts an unlikely hero at the center: the AppSec engineer, one of the quiet people who keep web apps safe while developers ship code faster than ever. Pentera wants the work witty, warm and human. No hooded hackers, no code rain, no doom."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Entries run 30 seconds, including the Pentera Apps end card, in 16:9 at 1920×1080 or higher, with English voiceover or dialogue. Filmmakers post their spot on LinkedIn, tag Pentera, and add #PenteraBigGameAd and #PenteraApps. Judges include Pentera’s CMO and Creative Director, a Video Partnership Manager at Google and the Director of Creative AI at Artlist."
+        },
+        {
+          "t": "p",
+          "x": "First place earns airtime before the Big Game, a $3,000 prize and creator credit. Second place wins a 16-inch MacBook Pro, and third a year of AI video subscriptions worth up to $3,000. Entries close December 31."
+        }
+      ]
+    },
+    "movies/movies-carnahan-badboys5-claude": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+          "cap": "Will Smith and Martin Lawrence in 'Bad Boys: Ride or Die' (2024)"
+        },
+        {
+          "t": "p",
+          "x": "Joe Carnahan, who co-wrote the 2020 third installment Bad Boys for Life, revealed on The Bulwark Goes to Hollywood podcast that he’s penning Bad Boys 5 and that AI “has been invaluable” in writing the script, using Claude as a virtual “writing assistant.”"
+        },
+        {
+          "t": "p",
+          "x": "“I just wrote a version of Bad Boys 5. And I wrote that in three and a half weeks, in large part because I could turn to Claude and go, ‘Give me a gun that a billionaire obnoxious douchebag may own.’ … As a research assistant, dude, it’s extraordinary. My rules are, you don’t write anything, you don’t comment unless I ask you,” he said."
+        },
+        {
+          "t": "p",
+          "x": "He acknowledged AI has made many jobs “obsolete” on set: “I’m watching these guys do stuff on the VFX side that would have taken them three months, they’re doing it in three weeks… But at the same time, I think it’s certainly causing this compression and collapse inside the studio system… and that’s the danger.”"
+        },
+        {
+          "t": "p",
+          "x": "“That thing went in, it got greenlit,” Carnahan added. “It’s going to cost people their livelihoods in certain respects. But I also think it’s incumbent on all of us, how do we make it work for us… Because it’s not going to change, the genie is completely out of the bottle.”"
+        }
+      ]
     }
   }
 }

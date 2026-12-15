@@ -15300,6 +15300,177 @@
           "x": "Persistent模式让AI智能体能长时间独立工作，反复测试并完善输出。不过，技术演示与完整的AAA游戏相去甚远，人工介入的程度也尚不清楚。"
         }
       ]
+    },
+    "games/nexon-maplestory-hwick-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nexon（联合代表姜大铉、金正旭）11日宣布，已开启“冒险岛世界”全新AI创作功能“HWICK（휙）”的韩国国内试运营。"
+        },
+        {
+          "t": "p",
+          "x": "HWICK是一项新功能，即使没有编程等开发知识，任何人也能借助生成式AI和冒险岛世界的海量资源，制作并分享游戏（휙플）、网络漫画（휙툰）等属于自己的内容。该功能于当天下午在首尔驿三洞举行的“冒险岛世界创作者交流日2026”上首次亮相。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+          "cap": "[图片=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "HWICK采用了与实际游戏开发流程相似的对话式AI协作方式，让创作者体会创作本身的乐趣和成就感。创作者不只是查看AI生成的结果，而是作为负责趣味与创意的总监，通过即时通讯与分别负责策划、开发、资源、测试的4种AI组长对话，下达任务并制作内容。"
+        },
+        {
+          "t": "p",
+          "x": "Nexon以明年4月开启全球正式服务为目标，将在韩国运营约4个月的试运营。试运营期间，HWICK内容制作功能向“冒险岛世界”合作伙伴创作者、新锐创作者以及预先选定的HWICK大使等开放，用户可通过冒险岛世界官网和HWICK专用应用游玩、浏览HWICK内容。专用应用与现有冒险岛世界互通账号和世界币。"
+        },
+        {
+          "t": "p",
+          "x": "HWICK大使包括“명예훈장”“팡이요”“세글자”“이라333”等“冒险岛”专业网红，以及综合游戏网红“테스터훈”“문호준”“똘킹”“소니쇼”等。此外，“하이픽션”“웃기시네”“쏘대장”“김동희 세계관”等多个领域的知名网红也将参与。"
+        },
+        {
+          "t": "p",
+          "x": "为纪念试运营开启，Nexon推出总奖金1억5000만원、评选最佳大使的活动。明年1月至3月，将综合播放量、评论数、订阅数、点赞数等用户指标，每月评选10名（휙플5名、휙툰5名）优秀大使，并于4月通过总决赛选出最终10名（휙플5名、휙툰5名）优胜者。还将举办由各位大使向用户赠送各类餐饮礼品券的互动活动。"
+        },
+        {
+          "t": "p",
+          "x": "Nexon当天还公布了冒险岛世界的2027年路线图。4月将开启HWICK全球正式服务，向所有用户开放AI制作功能，并为整个冒险岛世界更新3D内容制作功能。此外还将新增IP“冒险岛2”，支持创作者在HWICK和现有制作工具中使用冒险岛2资源制作3D内容。"
+        },
+        {
+          "t": "p",
+          "x": "冒险岛世界总监申珉锡表示：“从最初策划平台时，我们就怀有‘利用AI制作内容’的目标，很高兴能通过HWICK实现。”他还说：“我们将持续发展冒险岛世界，使其成为能完整承载创作者创意的平台。”"
+        }
+      ]
+    },
+    "games/immens-ai-engine-trailer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "图片来源：Immens"
+        },
+        {
+          "t": "p",
+          "x": "由包括前Unreal Engine首席布道师在内的Epic Games资深团队开发的AI驱动（AI-powered）3D游戏引擎Immens发布了首支预告片，并宣布获得来自“游戏与科技合作伙伴”的投资，具体金额未披露。"
+        },
+        {
+          "t": "video",
+          "yt": "CaLWaVgZAVc"
+        },
+        {
+          "t": "p",
+          "x": "据LinkedIn上的一篇帖子，继5月首次公布之后，该平台现已拥有“核心引擎、渲染器和工具集”，包括“虚拟化几何体、实时全局光照、世界生成、编辑器，以及材质和粒子编辑器等数十种工具”。首席产品官（Chief Product Officer）Sjoerd De Jong表示，公司目前正在招聘引擎开发人员。"
+        },
+        {
+          "t": "p",
+          "x": "公司由De Jong、Arjan Brussee和Michal Valient创立。Brussee将Immens定位为应对当前成本压力的全新起点：“我们能否找到更高效的工作方式，帮助降低成本，用更少的人、更短的时间、更小的预算做游戏？”"
+        },
+        {
+          "t": "p",
+          "x": "Valient表示，Immens并非要靠提示词直接生成游戏，而是让开发者更容易快速扩展项目。“Immens中的AI，是要以真正可扩展的方式构建引擎，”他说，“如果在设计代码库时就考虑到这一点，那么即使是更小的团队或个人也能来扩展引擎……我们希望让人们用AI更快地扩展它。”"
+        },
+        {
+          "t": "p",
+          "x": "公司表示，Immens引擎计划于2027年推出抢先体验。"
+        }
+      ]
+    },
+    "games/games-claudecode-gamey-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+          "cap": "Claude Code Game Studios的GitHub仓库，截至13日已获得4万3100颗星 /GitHub"
+        },
+        {
+          "t": "p",
+          "x": "最近，介绍可用于以Claude Code制作游戏的免费开源工具的短视频在Instagram Reels上接连流传。Gamey查看了其中6款工具的GitHub仓库和官方文档，发现各工具的安装条件差异很大。"
+        },
+        {
+          "t": "p",
+          "x": "Claude Code Game Studios是供Claude Code使用的项目框架，截至13日已获得4万3100颗星，内含按角色划分的49个代理、75项技能和15个自动检查钩子。在README的自我对比中，standard构建被评为最差，目前的默认选项是把文档编写和审查降到最低的minimal。"
+        },
+        {
+          "t": "p",
+          "x": "Godot MCP可让AI打开Godot编辑器并获取调试运行结果，但需要先安装Godot引擎和Node.js 18以上版本。UnrealClaude是把Claude Code CLI嵌入Unreal Engine 5.7编辑器的插件，需要获取源代码自行构建。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+          "cap": "ACE-Step 1.5的GitHub README，称在A100上2秒、在RTX 3090上不到10秒即可生成一首歌 /ACE-Step"
+        },
+        {
+          "t": "p",
+          "x": "ACE-Step 1.5是一款开源音乐生成模型，在A100上可在2秒内、在RTX 3090上可在10秒内生成一首歌曲，VRAM不足4GB也能在本地运行。NVIDIA MotionBricks是用单个神经网络学习了超过35万个动作片段的实时动作生成技术，运行其TensorRT演示需要NVIDIA显卡。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+          "cap": "LangCore Live2D Studio网页演示画面，可在浏览器中直接调整表情、口型和头部角度 /Misakago"
+        },
+        {
+          "t": "p",
+          "x": "LangCore Live2D Studio借助Nano Banana 3将角色插画拆分为47个部件并让其动起来，可直接在浏览器中运行，但其GitHub页面没有标注许可证。"
+        },
+        {
+          "t": "p",
+          "x": "6款工具中，Godot MCP、UnrealClaude和MotionBricks需要特定引擎或NVIDIA显卡。无需额外引擎、可直接用于HTML网页游戏的，大致只有Claude Code Game Studios和LangCore。"
+        }
+      ]
+    },
+    "games/cdprojekt-people-made-ai-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+          "cap": "Cyberpunk 2077中身处赛博空间的Maman Brigitte"
+        },
+        {
+          "t": "p",
+          "x": "CD Projekt Red首席财务官Piotr Nielubowicz在近期接受Reuters采访时（转引自GamesIndustry.biz）透露了工作室近期计划的一些细节：预计到2027年底，员工人数将从约1,500人增至1,800人以上。同时，工作室正在研发基于AI（AI-based）的游戏开发工具，并考察未来可收购用于新作的知识产权，权衡今后的选择。"
+        },
+        {
+          "t": "p",
+          "x": "AI工具仍有争议，据估计约40%的开发者在使用，而超过半数认为其影响并不正面。Nielubowicz表示，CDPR游戏的创作层面不会受到影响：“基本上，玩家看到和体验到的一切，即故事、画面、动画和音乐，都是由人为人创作的。”"
+        },
+        {
+          "t": "p",
+          "x": "在Witcher 3资料片Songs of the Past的波兰语版中，由于配音演员Jacek Rozenek中风，工作室与AI公司Respeecher合作修改了Geralt的声音；本地化制作人Mikołaj Szwed称其为“特殊情况”。"
+        },
+        {
+          "t": "p",
+          "x": "谈及收购，Nielubowicz表示：“每当出现这样的机会，我们都会考虑。”他还补充说：“我们当然不希望自己成为收购对象。”"
+        }
+      ]
+    },
+    "games/games-kyiv2027-claudecode": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+          "cap": "Kyiv 2027现已上架Steam（Image credit: Kyiv 2027 on Steam）"
+        },
+        {
+          "t": "p",
+          "x": "城市防御游戏Kyiv 2027的核心，是在俄罗斯Shahed无人机和巡航导弹一波接一波的攻势下，守卫乌克兰首都上空这一复杂而紧张的防空任务。乌克兰开发者Oleksandr Berdyshev对Reuters表示，玩这款游戏能给人“一种掌控的错觉”，也让他作为Kyiv居民在现实生活中“更容易面对袭击和防空警报”。"
+        },
+        {
+          "t": "p",
+          "x": "游戏采用巨大的1:1地图（OpenStreetMap数据和Copernicus DEM地形），包含昼夜环境、天气、蔓延的火灾和应急服务。玩家可指挥35种防空类型和单位，资源有限。"
+        },
+        {
+          "t": "video",
+          "yt": "v67M0BiyMd0"
+        },
+        {
+          "t": "p",
+          "x": "Steam页面承认该作开发中使用了AI生成（AI-generated）内容。据Reuters报道，Berdyshev借助Claude Code在不到25天内完成了这款游戏；他说，否则写出200,000行代码要花八年。目前另有多达30人参与其中，包括一支游戏测试团队。"
+        },
+        {
+          "t": "p",
+          "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
+        }
+      ]
     }
   }
 }

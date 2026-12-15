@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "medicine",
   "cards": [
     {
-      "id": "google-retinopathy-million",
+      "id": "medicine-doctor-ai-clones",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
-      "body": "협력사들이 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
-      "mini_headline": "망막병증 AI 검진 백만 건",
+      "headline": "제약사가 쓰는 AI 클론\n의사가 돈 받고 훈련",
+      "body": "스타트업이 의사에게 시간당 약 500달러를 주고 제약사용 AI 클론을 만든다.",
+      "mini_headline": "의사가 AI 클론 훈련",
       "tool": "Medicine",
-      "source": "Google Research",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,257 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-            "cap": "마스크를 쓴 환자가 망막 안저 카메라에 턱을 대고 당뇨망막병증 안과 검진을 받고 있다."
+            "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+            "cap": "처방전을 쓰는 의사 옆에 그의 클론 여럿이 디지털 배경 위로 늘어선 사진 일러스트."
           },
           {
             "t": "p",
-            "x": "Google Research는 머신러닝으로 당뇨망막병증을 검출한 2016년 JAMA 논문 이후 십 년 만에, 협력사들이 자사 AI 연구 모델로 인도·태국·호주의 클리닉 수백 곳에서 AI-powered 검진을 백만 건 넘게 해냈다고 밝혔다."
+            "x": "제약사는 시장 조사 명목으로 해마다 의사들에게 수십억 달러를 쓴다. 몇몇 스타트업은 이 돈이 앞으로 의사의 AI 클론을 인터뷰하는 쪽으로 옮겨 갈 것이라고 내다본다. 이들은 의사를 인터뷰해 어떻게 판단하는지 파악한 뒤, 그 의사와 똑같이 답하도록 AI 모델을 훈련한다. 제약사는 돈을 내고 선호하는 암 치료법부터 GLP-1s 처방 습관까지 무엇이든 클론에게 묻는다."
           },
           {
             "t": "p",
-            "x": "2016년 모델은 안과 전문의 54명 패널이 판독한 망막 영상 128,000장 이상으로 학습해 안과 전문의와 대등한 정확도를 냈다. 이제는 간호사가 눈 안쪽을 찍으면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낸다."
-          },
-          {
-            "t": "video",
-            "yt": "UwyRYSQ5CGU"
+            "x": "Brox는 1,000명이 넘는 의사를 확보했다. 대부분 종양내과·피부과 의사다. 종양내과 의사는 클론 하나를 훈련시키면 약 3,000달러를 받을 수 있다. Pfizer도 고객사이고, 최상위 이용 등급은 연 200만 달러다. New Jersey의 신장내과 의사 Brian Michel은 첫 통화로 약 400달러를 받았고 지금까지 약 700달러를 벌었다."
           },
           {
             "t": "p",
-            "x": "Google은 현지 협력사에 모델 라이선스를 줬다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra가 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년간 600만 건 이상의 검진을 환자 부담 없이 제공하는 게 목표다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-            "cap": "방콕 Rajavithi Hospital에서 간호사와 환자들이 Dr. Paisan Ruamviboonsuk와 함께 당뇨망막병증 검진을 하고 있다."
+            "x": "Columbia Business School의 Olivier Toubia 교수가 만든 디지털 트윈 2,000개는 기본 인구통계 데이터만 넣은 범용 AI 모델보다 딱히 정확하지 않았다. 그는 \"다소 실망스러웠다\"고 말한다. Brox CEO Hamish Brocklebank는 자사 클론 정확도가 87%로 범용 AI 기준치 48%보다 높다고 설명한다."
           },
           {
             "t": "p",
-            "x": "태국에서는 이 모델이 140곳 넘는 병원이 참여하는 국가 검진 프로그램에 들어갔다. 인도의 Aravind 네트워크는 100곳 넘는 병원과 농촌 시력 센터로 검진을 넓혀 하루 약 1,000건을 소화한다."
-          },
-          {
-            "t": "p",
-            "x": "Google이 꼽은 가장 큰 교훈은 임상 효과를 오래 이어가려면 새 기술만큼 장기 파트너십이 중요하다는 점이었다. 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델도 함께 언급했다."
+            "x": "Toubia는 성능이 더 떨어지는 클론도 인기를 끌 수 있다고 본다. \"어떤 사람들은 뭐라도 해서 'AI-forward'라는 걸 보여줘야 한다는 압박을 너무 크게 받고 있는 것 같다.\""
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google's retinopathy AI\npasses one million screenings",
-          "body": "Partners using Google's retinopathy AI have run over one million screenings in India, Thailand and Australia.",
-          "mini_headline": "Retinopathy AI hits\none million screenings",
+          "headline": "Doctors paid to train\nAI clones for pharma",
+          "body": "Startups pay physicians about $500 an hour to train AI clones that pharma firms poll on prescribing.",
+          "mini_headline": "Doctors train AI clones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "A masked patient rests her chin on a retinal fundus camera during a diabetic retinopathy eye screening."
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "A photo illustration shows a doctor writing a prescription, next to many clones of himself over a digital background."
               },
               {
                 "t": "p",
-                "x": "Ten years after its 2016 JAMA paper on using machine learning to detect diabetic retinopathy, Google Research says its AI research model has enabled partners to conduct over one million AI-powered screenings across hundreds of clinics in India, Thailand, and Australia."
+                "x": "Drug companies pay billions of dollars to doctors each year for market research, and a wave of startups is betting they'll instead pay to interview AI clones of those doctors. The startups interview doctors to learn how they make decisions, then train AI models designed to respond just as each individual doctor would; pharma companies pay to poll the clones on everything from preferred cancer treatments to prescribing habits for GLP-1s."
               },
               {
                 "t": "p",
-                "x": "The 2016 model was trained on more than 128,000 retinal images graded by a panel of 54 ophthalmologists, with accuracy on par with ophthalmologists. Today a nurse photographs the back of the eye and a partner's software using the model can flag signs of disease during the visit."
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox has brought more than 1,000 physicians on board, mostly oncologists, who can make around $3,000 each for training a clone, and dermatologists. It counts Pfizer among its clients and charges $2 million a year for its highest tier of access. Brian Michel, a New Jersey kidney doctor, earned around $400 for his initial call and about $700 so far."
               },
               {
                 "t": "p",
-                "x": "Google licensed the model to local partners: Forus Health and Aurolab in India and Perceptra in Thailand have secured local regulatory approvals, while Lions Eye Institute uses it in Australia. The partners aim to provide over 6 million screenings in 10 years at no cost to patients."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok."
+                "x": "Columbia Business School professor Olivier Toubia created 2,000 digital twins and found their answers weren't much more accurate than a general AI model fed basic demographic data. \"It was a bit underwhelming,\" he says. Brox CEO Hamish Brocklebank says its clones have an 87% accuracy rate versus a generic AI baseline of 48%."
               },
               {
                 "t": "p",
-                "x": "In Thailand the model was integrated into the national screening program across more than 140 hospitals; in India, Aravind's network scaled to about 1,000 screenings a day across more than 100 hospitals and rural vision centers."
-              },
-              {
-                "t": "p",
-                "x": "Google says the biggest lesson is that lasting clinical impact depends as much on long-term partnerships as on novel technology, and points to its open MedGemma models, downloaded over 10 million times."
+                "x": "Toubia guesses even poorer-performing clones might become popular: \"I think some people are just under so much pressure to do something to be able to show you're 'AI-forward.'\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
-          "body": "협력사들이 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
-          "mini_headline": "망막병증 AI 검진 백만 건",
+          "headline": "제약사가 쓰는 AI 클론\n의사가 돈 받고 훈련",
+          "body": "스타트업이 의사에게 시간당 약 500달러를 주고 제약사용 AI 클론을 만든다.",
+          "mini_headline": "의사가 AI 클론 훈련",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "마스크를 쓴 환자가 망막 안저 카메라에 턱을 대고 당뇨망막병증 안과 검진을 받고 있다."
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "처방전을 쓰는 의사 옆에 그의 클론 여럿이 디지털 배경 위로 늘어선 사진 일러스트."
               },
               {
                 "t": "p",
-                "x": "Google Research는 머신러닝으로 당뇨망막병증을 검출한 2016년 JAMA 논문 이후 십 년 만에, 협력사들이 자사 AI 연구 모델로 인도·태국·호주의 클리닉 수백 곳에서 AI-powered 검진을 백만 건 넘게 해냈다고 밝혔다."
+                "x": "제약사는 시장 조사 명목으로 해마다 의사들에게 수십억 달러를 쓴다. 몇몇 스타트업은 이 돈이 앞으로 의사의 AI 클론을 인터뷰하는 쪽으로 옮겨 갈 것이라고 내다본다. 이들은 의사를 인터뷰해 어떻게 판단하는지 파악한 뒤, 그 의사와 똑같이 답하도록 AI 모델을 훈련한다. 제약사는 돈을 내고 선호하는 암 치료법부터 GLP-1s 처방 습관까지 무엇이든 클론에게 묻는다."
               },
               {
                 "t": "p",
-                "x": "2016년 모델은 안과 전문의 54명 패널이 판독한 망막 영상 128,000장 이상으로 학습해 안과 전문의와 대등한 정확도를 냈다. 이제는 간호사가 눈 안쪽을 찍으면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낸다."
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox는 1,000명이 넘는 의사를 확보했다. 대부분 종양내과·피부과 의사다. 종양내과 의사는 클론 하나를 훈련시키면 약 3,000달러를 받을 수 있다. Pfizer도 고객사이고, 최상위 이용 등급은 연 200만 달러다. New Jersey의 신장내과 의사 Brian Michel은 첫 통화로 약 400달러를 받았고 지금까지 약 700달러를 벌었다."
               },
               {
                 "t": "p",
-                "x": "Google은 현지 협력사에 모델 라이선스를 줬다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra가 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년간 600만 건 이상의 검진을 환자 부담 없이 제공하는 게 목표다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "방콕 Rajavithi Hospital에서 간호사와 환자들이 Dr. Paisan Ruamviboonsuk와 함께 당뇨망막병증 검진을 하고 있다."
+                "x": "Columbia Business School의 Olivier Toubia 교수가 만든 디지털 트윈 2,000개는 기본 인구통계 데이터만 넣은 범용 AI 모델보다 딱히 정확하지 않았다. 그는 \"다소 실망스러웠다\"고 말한다. Brox CEO Hamish Brocklebank는 자사 클론 정확도가 87%로 범용 AI 기준치 48%보다 높다고 설명한다."
               },
               {
                 "t": "p",
-                "x": "태국에서는 이 모델이 140곳 넘는 병원이 참여하는 국가 검진 프로그램에 들어갔다. 인도의 Aravind 네트워크는 100곳 넘는 병원과 농촌 시력 센터로 검진을 넓혀 하루 약 1,000건을 소화한다."
-              },
-              {
-                "t": "p",
-                "x": "Google이 꼽은 가장 큰 교훈은 임상 효과를 오래 이어가려면 새 기술만큼 장기 파트너십이 중요하다는 점이었다. 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델도 함께 언급했다."
+                "x": "Toubia는 성능이 더 떨어지는 클론도 인기를 끌 수 있다고 본다. \"어떤 사람들은 뭐라도 해서 'AI-forward'라는 걸 보여줘야 한다는 압박을 너무 크게 받고 있는 것 같다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "Googleの網膜症AI\n検診が百万件を突破",
-          "body": "提携先がGoogleの網膜症AIでインド・タイ・豪州にて百万件超の検診を実施した。",
-          "mini_headline": "網膜症AI、検診百万件",
+          "headline": "製薬向けAIクローン\n医師が報酬を得て訓練",
+          "body": "スタートアップが医師に時給約500ドルを払い、製薬会社向けのAIクローンを訓練させる。",
+          "mini_headline": "医師がAIクローンを訓練",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "糖尿病網膜症の眼科検診で、マスクを着けた患者が網膜眼底カメラにあごを乗せている。"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "処方箋を書く医師と、デジタル背景の上に並ぶ彼の多数のクローンを描いたフォトイラスト。"
               },
               {
                 "t": "p",
-                "x": "機械学習で糖尿病網膜症を検出する2016年のJAMA論文から十年。Google Researchは、同社のAI研究モデルにより、提携先がインド、タイ、オーストラリアの数百の診療所で百万件を超えるAI-powered検診を実施できたと発表した。"
+                "x": "製薬会社は市場調査のため毎年数十億ドルを医師に支払っている。多くのスタートアップは、製薬会社が今後その代わりに医師のAIクローンへのインタビューに金を払うと見込む。スタートアップは医師にインタビューして意思決定の仕方を把握し、個々の医師と同じように答えるよう設計したAIモデルを訓練する。製薬会社は料金を払い、好みのがん治療法からGLP-1sの処方習慣まで、あらゆることをクローンに尋ねる。"
               },
               {
                 "t": "p",
-                "x": "2016年のモデルは、眼科医54人のパネルが評価した128,000枚超の網膜画像で学習し、眼科医と同等の精度を示した。現在は看護師が眼底を撮影すると、モデルを使う提携先のソフトウェアが受診中に疾患の兆候を検出できる。"
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Broxは1,000人を超える医師を集めた。大半は腫瘍内科医と皮膚科医で、腫瘍内科医はクローンを訓練すると約3,000ドルを得られる。顧客にはPfizerが含まれ、最上位のアクセス枠には年200万ドルを課す。New Jerseyの腎臓内科医Brian Michelは、最初の通話で約400ドル、これまでに約700ドルを得た。"
               },
               {
                 "t": "p",
-                "x": "Googleは現地の提携先にモデルをライセンス供与した。インドのForus HealthとAurolab、タイのPerceptraは現地の規制承認を取得し、オーストラリアではLions Eye Instituteが利用している。提携先は10年間で600万件超の検診を患者負担なしで提供することを目指す。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Dr. Paisan Ruamviboonsukとともに、バンコクのRajavithi Hospitalで糖尿病網膜症検診を行う看護師と患者。"
+                "x": "Columbia Business SchoolのOlivier Toubia教授は2,000のデジタルツインを作成したが、その回答は基本的な人口統計データを与えた汎用AIモデルと比べて大して正確ではなかった。「少し期待外れだった」と彼は言う。Brox CEOのHamish Brocklebankは、同社のクローンの正答率は87%で、汎用AIの基準値48%を上回ると話す。"
               },
               {
                 "t": "p",
-                "x": "タイではモデルが140超の病院にわたる国の検診プログラムに組み込まれた。インドではAravindのネットワークが100超の病院と農村の視力センターで、日に約1,000件の検診へと規模を広げた。"
-              },
-              {
-                "t": "p",
-                "x": "Googleは最大の教訓として、持続的な臨床効果は新しい技術と同じくらい長期的なパートナーシップに左右されると述べ、1,000万回超ダウンロードされたオープンなMedGemmaモデルを挙げた。"
+                "x": "Toubiaは、性能の劣るクローンでさえ普及するかもしれないと推測する。「とにかく何かをして『AI-forward』だと示さなければならないという強い圧力にさらされている人もいるのだと思う」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google视网膜病变AI\n筛查突破百万次",
-          "body": "合作方借助Google视网膜病变AI，在印度、泰国和澳大利亚完成逾百万次筛查。",
-          "mini_headline": "视网膜病变AI筛查破百万",
+          "headline": "医生获酬训练\n药企用AI克隆",
+          "body": "初创公司以每小时约500美元请医生训练AI克隆，供药企调查处方习惯。",
+          "mini_headline": "医生训练AI克隆",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "一名戴口罩的患者在糖尿病视网膜病变眼部筛查中将下巴靠在视网膜眼底相机上。"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "一幅照片插画：一名医生正在开处方，旁边是数字背景上他的众多克隆。"
               },
               {
                 "t": "p",
-                "x": "继2016年发表利用机器学习检测糖尿病视网膜病变的JAMA论文十年后，Google Research表示，其AI研究模型已帮助合作伙伴在印度、泰国和澳大利亚的数百家诊所开展了逾百万次AI-powered筛查。"
+                "x": "制药公司每年向医生支付数十亿美元用于市场调研，一批初创公司押注药企今后会转而付费访谈这些医生的AI克隆。这些初创公司通过访谈医生了解其决策方式，再训练能像每位医生那样作答的AI模型；药企付费向这些克隆提问，内容从偏好的癌症疗法到GLP-1s的处方习惯无所不包。"
               },
               {
                 "t": "p",
-                "x": "2016年的模型基于由54名眼科医生组成的小组分级的逾128,000张视网膜图像训练，准确率与眼科医生相当。如今，护士拍摄眼底照片后，使用该模型的合作伙伴软件即可在就诊期间标出疾病迹象。"
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox已招募1,000多名医生，主要是肿瘤科医生和皮肤科医生，其中肿瘤科医生训练一个克隆可获得约3,000美元。其客户包括Pfizer，最高级别的访问权限每年收费200万美元。New Jersey肾内科医生Brian Michel首次通话获得约400美元，迄今共获得约700美元。"
               },
               {
                 "t": "p",
-                "x": "Google将模型授权给当地合作伙伴：印度的Forus Health和Aurolab以及泰国的Perceptra已获得当地监管批准，澳大利亚的Lions Eye Institute也在使用该模型。合作伙伴的目标是在10年内免费为患者提供逾600万次筛查。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Dr. Paisan Ruamviboonsuk与护士和患者在曼谷Rajavithi Hospital开展糖尿病视网膜病变筛查。"
+                "x": "Columbia Business School教授Olivier Toubia创建了2,000个数字孪生，发现其回答并不比输入基本人口统计数据的通用AI模型准确多少。他说：“结果有点令人失望。”Brox CEO Hamish Brocklebank表示，其克隆的准确率为87%，而通用AI基线为48%。"
               },
               {
                 "t": "p",
-                "x": "在泰国，该模型已整合进覆盖140多家医院的国家筛查项目；在印度，Aravind的网络已扩展到100多家医院和农村视力中心，每天约开展1,000次筛查。"
-              },
-              {
-                "t": "p",
-                "x": "Google表示，最大的教训是持久的临床影响既取决于新技术，也同样取决于长期合作，并提到其开放的MedGemma模型下载量已超过1,000万次。"
+                "x": "Toubia推测，即使表现更差的克隆也可能流行起来：“我认为有些人承受着很大压力，必须做点什么来证明自己是‘AI-forward’。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI de retinopatía de Google\nsupera el millón de cribados",
-          "body": "Los socios de la AI de Google para retinopatía superan el millón de cribados en India, Tailandia y Australia.",
-          "mini_headline": "La AI de retinopatía alcanza el millón de cribados",
+          "headline": "Médicos cobran por entrenar\nclones de AI para farmacéuticas",
+          "body": "Startups pagan a médicos unos $500 por hora para entrenar clones de AI que las farmacéuticas consultan sobre recetas.",
+          "mini_headline": "Médicos entrenan clones de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "Una paciente con mascarilla apoya la barbilla en una cámara de fondo de ojo durante un cribado de retinopatía diabética."
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "Una fotoilustración muestra a un médico escribiendo una receta junto a numerosos clones de sí mismo sobre un fondo digital."
               },
               {
                 "t": "p",
-                "x": "Diez años después de su artículo de 2016 en JAMA sobre el uso del aprendizaje automático para detectar la retinopatía diabética, Google Research afirma que su modelo de investigación de AI ha permitido a sus socios realizar más de un millón de cribados AI-powered en cientos de clínicas de India, Tailandia y Australia."
+                "x": "Las farmacéuticas pagan cada año miles de millones de dólares a los médicos por estudios de mercado, y una ola de startups apuesta a que, en su lugar, pagarán por entrevistar a clones de AI de esos médicos. Las startups entrevistan a los médicos para conocer cómo toman decisiones y luego entrenan modelos de AI diseñados para responder tal como lo haría cada médico; las farmacéuticas pagan por consultar a los clones sobre todo tipo de temas, desde los tratamientos oncológicos preferidos hasta los hábitos de prescripción de GLP-1s."
               },
               {
                 "t": "p",
-                "x": "El modelo de 2016 se entrenó con más de 128,000 imágenes de retina calificadas por un panel de 54 oftalmólogos, con una precisión equiparable a la de los oftalmólogos. Hoy, una enfermera fotografía el fondo del ojo y el software de un socio que usa el modelo puede señalar signos de enfermedad durante la consulta."
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox ha incorporado a más de 1,000 médicos, sobre todo oncólogos, que pueden ganar unos $3,000 cada uno por entrenar un clon, y dermatólogos. Entre sus clientes figura Pfizer y cobra $2 millones al año por su nivel de acceso más alto. Brian Michel, nefrólogo de New Jersey, ganó unos $400 por su primera llamada y unos $700 hasta ahora."
               },
               {
                 "t": "p",
-                "x": "Google otorgó licencias del modelo a socios locales: Forus Health y Aurolab en India y Perceptra en Tailandia han obtenido aprobaciones regulatorias locales, mientras que Lions Eye Institute lo utiliza en Australia. Los socios aspiran a ofrecer más de 6 millones de cribados en 10 años sin coste para los pacientes."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Con el Dr. Paisan Ruamviboonsuk, enfermeras y pacientes realizan cribados de retinopatía diabética en el Rajavithi Hospital de Bangkok."
+                "x": "Olivier Toubia, profesor de Columbia Business School, creó 2,000 gemelos digitales y comprobó que sus respuestas no eran mucho más precisas que las de un modelo general de AI alimentado con datos demográficos básicos. \"Fue un poco decepcionante\", afirma. Hamish Brocklebank, CEO de Brox, asegura que sus clones tienen una tasa de acierto del 87%, frente al 48% de un modelo genérico de AI de referencia."
               },
               {
                 "t": "p",
-                "x": "En Tailandia, el modelo se integró en el programa nacional de cribado en más de 140 hospitales; en India, la red de Aravind llegó a unos 1,000 cribados al día en más de 100 hospitales y centros rurales de visión."
-              },
-              {
-                "t": "p",
-                "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
+                "x": "Toubia cree que incluso clones de peor rendimiento podrían popularizarse: \"Creo que algunas personas están sometidas a tanta presión para hacer algo que les permita demostrar que son 'AI-forward'\"."
               }
             ]
           }
@@ -277,177 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google 망막병증 AI\n검진 백만 건 돌파",
-          "body": "협력사가 Google 망막병증 AI로 인도·태국·호주에서 백만 건 넘게 검진했다.",
-          "mini_headline": "망막병증 AI 검진 백만 건",
+          "headline": "제약사가 쓰는 AI 클론\n의사가 돈 받고 훈련",
+          "body": "스타트업이 의사에게 시간당 약 500달러를 주고 제약사용 AI 클론을 만든다.",
+          "mini_headline": "의사가 AI 클론 훈련",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "마스크를 쓴 환자가 당뇨망막병증 안과 검진 중 망막 안저 카메라에 턱을 대고 있다."
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "처방전을 쓰는 의사 옆으로 디지털 배경 위에 그의 클론 여럿이 늘어선 사진 일러스트."
               },
               {
                 "t": "p",
-                "x": "Google Research는 당뇨망막병증 검출에 머신러닝을 활용한 2016년 JAMA 논문 이후 십 년 만에, 자사 AI 연구 모델 덕분에 협력사들이 인도·태국·호주의 수백 개 클리닉에서 AI-powered 검진을 백만 건 넘게 시행했다고 밝혔다."
+                "x": "제약사는 시장 조사 명목으로 해마다 의사들에게 수십억 달러를 지급한다. 여러 스타트업은 제약사가 앞으로 그 대신 의사의 AI 클론을 인터뷰하는 데 돈을 쓸 것이라고 내다본다. 스타트업들은 의사를 인터뷰해 의사 결정 방식을 파악한 뒤, 개별 의사와 똑같이 답하도록 설계한 AI 모델을 훈련한다. 제약사는 돈을 내고 선호하는 암 치료법부터 GLP-1s 처방 습관까지 온갖 질문을 클론에게 던진다."
               },
               {
                 "t": "p",
-                "x": "2016년 모델은 안과 전문의 54명으로 구성된 패널이 판독한 망막 영상 128,000장 이상으로 학습했으며, 정확도는 안과 전문의와 대등했다. 지금은 간호사가 눈 안쪽을 촬영하면, 이 모델을 쓰는 협력사 소프트웨어가 진료 중에 질환 징후를 짚어낼 수 있다."
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox는 1,000명이 넘는 의사를 확보했다. 대부분 종양내과 의사와 피부과 의사이며, 종양내과 의사는 클론 하나를 훈련시키는 대가로 약 3,000달러를 받을 수 있다. 고객사 중에는 Pfizer가 있고, 최상위 이용 등급에는 연 200만 달러를 받는다. New Jersey의 신장내과 의사 Brian Michel은 첫 통화로 약 400달러, 지금까지 약 700달러를 벌었다."
               },
               {
                 "t": "p",
-                "x": "Google은 현지 협력사에 모델 라이선스를 제공했다. 인도의 Forus Health와 Aurolab, 태국의 Perceptra는 현지 규제 승인을 받았고, 호주에서는 Lions Eye Institute가 이 모델을 쓴다. 협력사들은 10년 동안 600만 건 이상의 검진을 환자 부담 없이 제공하는 것을 목표로 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Dr. Paisan Ruamviboonsuk와 함께 방콕 Rajavithi Hospital에서 간호사와 환자들이 당뇨망막병증 검진을 진행하고 있다."
+                "x": "Columbia Business School의 Olivier Toubia 교수는 디지털 트윈 2,000개를 만들었는데, 그 답변은 기본 인구통계 데이터만 넣은 범용 AI 모델보다 그리 정확하지 않았다. 그는 \"다소 실망스러웠다\"고 말한다. Brox CEO Hamish Brocklebank는 자사 클론의 정확도가 87%로, 범용 AI 기준치 48%를 웃돈다고 말한다."
               },
               {
                 "t": "p",
-                "x": "태국에서는 이 모델이 140곳 넘는 병원에 걸친 국가 검진 프로그램에 통합됐고, 인도에서는 Aravind 네트워크가 100곳 넘는 병원과 농촌 시력 센터에서 하루 약 1,000건 규모로 검진을 늘렸다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 가장 큰 교훈으로 지속적인 임상 효과가 새로운 기술만큼이나 장기적인 파트너십에 달려 있다는 점을 꼽고, 1,000만 회 넘게 다운로드된 개방형 MedGemma 모델을 언급했다."
+                "x": "Toubia는 성능이 더 낮은 클론조차 인기를 끌 수 있다고 본다. \"어떤 사람들은 뭐라도 해서 'AI-forward'라는 걸 보여줘야 한다는 압박을 너무 크게 받고 있는 것 같다.\""
               }
             ]
           }
         },
         "ja": {
-          "headline": "Googleの網膜症AI\n検診が百万件を突破",
-          "body": "提携先がGoogleの網膜症AIでインド・タイ・豪州にて百万件超の検診を実施した。",
-          "mini_headline": "網膜症AI、検診百万件",
+          "headline": "製薬向けAIクローン\n医師が報酬を得て訓練",
+          "body": "スタートアップが医師に時給約500ドルを払い、製薬会社向けのAIクローンを訓練させる。",
+          "mini_headline": "医師がAIクローンを訓練",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "糖尿病網膜症の眼科検診で、マスクを着けた患者が網膜眼底カメラにあごを乗せている。"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "処方箋を書く医師と、デジタル背景の上に並ぶ彼の多数のクローンを描いたフォトイラスト。"
               },
               {
                 "t": "p",
-                "x": "機械学習で糖尿病網膜症を検出する2016年のJAMA論文から十年。Google Researchは、同社のAI研究モデルにより、提携先がインド、タイ、オーストラリアの数百の診療所で百万件を超えるAI-powered検診を実施できたと発表した。"
+                "x": "製薬会社は市場調査のため毎年数十億ドルを医師に支払っている。多くのスタートアップは、製薬会社が今後その代わりに医師のAIクローンへのインタビューに金を払うと見込む。スタートアップは医師にインタビューして意思決定の仕方を把握し、個々の医師と同じように答えるよう設計したAIモデルを訓練する。製薬会社は料金を払い、好みのがん治療法からGLP-1sの処方習慣まで、あらゆることをクローンに尋ねる。"
               },
               {
                 "t": "p",
-                "x": "2016年のモデルは、眼科医54人のパネルが評価した128,000枚超の網膜画像で学習し、眼科医と同等の精度を示した。現在は看護師が眼底を撮影すると、モデルを使う提携先のソフトウェアが受診中に疾患の兆候を検出できる。"
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Broxは1,000人を超える医師を集めた。大半は腫瘍内科医と皮膚科医で、腫瘍内科医はクローンを訓練すると約3,000ドルを得られる。顧客にはPfizerが含まれ、最上位のアクセス枠には年200万ドルを課す。New Jerseyの腎臓内科医Brian Michelは、最初の通話で約400ドル、これまでに約700ドルを得た。"
               },
               {
                 "t": "p",
-                "x": "Googleは現地の提携先にモデルをライセンス供与した。インドのForus HealthとAurolab、タイのPerceptraは現地の規制承認を取得し、オーストラリアではLions Eye Instituteが利用している。提携先は10年間で600万件超の検診を患者負担なしで提供することを目指す。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Dr. Paisan Ruamviboonsukとともに、バンコクのRajavithi Hospitalで糖尿病網膜症検診を行う看護師と患者。"
+                "x": "Columbia Business SchoolのOlivier Toubia教授は2,000のデジタルツインを作成したが、その回答は基本的な人口統計データを与えた汎用AIモデルと比べて大して正確ではなかった。「少し期待外れだった」と彼は言う。Brox CEOのHamish Brocklebankは、同社のクローンの正答率は87%で、汎用AIの基準値48%を上回ると話す。"
               },
               {
                 "t": "p",
-                "x": "タイではモデルが140超の病院にわたる国の検診プログラムに組み込まれた。インドではAravindのネットワークが100超の病院と農村の視力センターで、日に約1,000件の検診へと規模を広げた。"
-              },
-              {
-                "t": "p",
-                "x": "Googleは最大の教訓として、持続的な臨床効果は新しい技術と同じくらい長期的なパートナーシップに左右されると述べ、1,000万回超ダウンロードされたオープンなMedGemmaモデルを挙げた。"
+                "x": "Toubiaは、性能の劣るクローンでさえ普及するかもしれないと推測する。「とにかく何かをして『AI-forward』だと示さなければならないという強い圧力にさらされている人もいるのだと思う」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google视网膜病变AI\n筛查突破百万次",
-          "body": "合作方借助Google视网膜病变AI，在印度、泰国和澳大利亚完成逾百万次筛查。",
-          "mini_headline": "视网膜病变AI筛查破百万",
+          "headline": "医生获酬训练\n药企用AI克隆",
+          "body": "初创公司以每小时约500美元请医生训练AI克隆，供药企调查处方习惯。",
+          "mini_headline": "医生训练AI克隆",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "一名戴口罩的患者在糖尿病视网膜病变眼部筛查中将下巴靠在视网膜眼底相机上。"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "一幅照片插画：一名医生正在开处方，旁边是数字背景上他的众多克隆。"
               },
               {
                 "t": "p",
-                "x": "继2016年发表利用机器学习检测糖尿病视网膜病变的JAMA论文十年后，Google Research表示，其AI研究模型已帮助合作伙伴在印度、泰国和澳大利亚的数百家诊所开展了逾百万次AI-powered筛查。"
+                "x": "制药公司每年向医生支付数十亿美元用于市场调研，一批初创公司押注药企今后会转而付费访谈这些医生的AI克隆。这些初创公司通过访谈医生了解其决策方式，再训练能像每位医生那样作答的AI模型；药企付费向这些克隆提问，内容从偏好的癌症疗法到GLP-1s的处方习惯无所不包。"
               },
               {
                 "t": "p",
-                "x": "2016年的模型基于由54名眼科医生组成的小组分级的逾128,000张视网膜图像训练，准确率与眼科医生相当。如今，护士拍摄眼底照片后，使用该模型的合作伙伴软件即可在就诊期间标出疾病迹象。"
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox已招募1,000多名医生，主要是肿瘤科医生和皮肤科医生，其中肿瘤科医生训练一个克隆可获得约3,000美元。其客户包括Pfizer，最高级别的访问权限每年收费200万美元。New Jersey肾内科医生Brian Michel首次通话获得约400美元，迄今共获得约700美元。"
               },
               {
                 "t": "p",
-                "x": "Google将模型授权给当地合作伙伴：印度的Forus Health和Aurolab以及泰国的Perceptra已获得当地监管批准，澳大利亚的Lions Eye Institute也在使用该模型。合作伙伴的目标是在10年内免费为患者提供逾600万次筛查。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Dr. Paisan Ruamviboonsuk与护士和患者在曼谷Rajavithi Hospital开展糖尿病视网膜病变筛查。"
+                "x": "Columbia Business School教授Olivier Toubia创建了2,000个数字孪生，发现其回答并不比输入基本人口统计数据的通用AI模型准确多少。他说：“结果有点令人失望。”Brox CEO Hamish Brocklebank表示，其克隆的准确率为87%，而通用AI基线为48%。"
               },
               {
                 "t": "p",
-                "x": "在泰国，该模型已整合进覆盖140多家医院的国家筛查项目；在印度，Aravind的网络已扩展到100多家医院和农村视力中心，每天约开展1,000次筛查。"
-              },
-              {
-                "t": "p",
-                "x": "Google表示，最大的教训是持久的临床影响既取决于新技术，也同样取决于长期合作，并提到其开放的MedGemma模型下载量已超过1,000万次。"
+                "x": "Toubia推测，即使表现更差的克隆也可能流行起来：“我认为有些人承受着很大压力，必须做点什么来证明自己是‘AI-forward’。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI de retinopatía de Google\nsupera el millón de cribados",
-          "body": "Los socios de la AI de Google para retinopatía superan el millón de cribados en India, Tailandia y Australia.",
-          "mini_headline": "La AI de retinopatía alcanza el millón de cribados",
+          "headline": "Médicos cobran por entrenar\nclones de AI para farmacéuticas",
+          "body": "Startups pagan a médicos unos $500 por hora para entrenar clones de AI que las farmacéuticas consultan sobre recetas.",
+          "mini_headline": "Médicos entrenan clones de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-                "cap": "Una paciente con mascarilla apoya la barbilla en una cámara de fondo de ojo durante un cribado de retinopatía diabética."
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+                "cap": "Una fotoilustración muestra a un médico escribiendo una receta junto a numerosos clones de sí mismo sobre un fondo digital."
               },
               {
                 "t": "p",
-                "x": "Diez años después de su artículo de 2016 en JAMA sobre el uso del aprendizaje automático para detectar la retinopatía diabética, Google Research afirma que su modelo de investigación de AI ha permitido a sus socios realizar más de un millón de cribados AI-powered en cientos de clínicas de India, Tailandia y Australia."
+                "x": "Las farmacéuticas pagan cada año miles de millones de dólares a los médicos por estudios de mercado, y una ola de startups apuesta a que, en su lugar, pagarán por entrevistar a clones de AI de esos médicos. Las startups entrevistan a los médicos para conocer cómo toman decisiones y luego entrenan modelos de AI diseñados para responder tal como lo haría cada médico; las farmacéuticas pagan por consultar a los clones sobre todo tipo de temas, desde los tratamientos oncológicos preferidos hasta los hábitos de prescripción de GLP-1s."
               },
               {
                 "t": "p",
-                "x": "El modelo de 2016 se entrenó con más de 128,000 imágenes de retina calificadas por un panel de 54 oftalmólogos, con una precisión equiparable a la de los oftalmólogos. Hoy, una enfermera fotografía el fondo del ojo y el software de un socio que usa el modelo puede señalar signos de enfermedad durante la consulta."
-              },
-              {
-                "t": "video",
-                "yt": "UwyRYSQ5CGU"
+                "x": "Brox ha incorporado a más de 1,000 médicos, sobre todo oncólogos, que pueden ganar unos $3,000 cada uno por entrenar un clon, y dermatólogos. Entre sus clientes figura Pfizer y cobra $2 millones al año por su nivel de acceso más alto. Brian Michel, nefrólogo de New Jersey, ganó unos $400 por su primera llamada y unos $700 hasta ahora."
               },
               {
                 "t": "p",
-                "x": "Google otorgó licencias del modelo a socios locales: Forus Health y Aurolab en India y Perceptra en Tailandia han obtenido aprobaciones regulatorias locales, mientras que Lions Eye Institute lo utiliza en Australia. Los socios aspiran a ofrecer más de 6 millones de cribados en 10 años sin coste para los pacientes."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
-                "cap": "Con el Dr. Paisan Ruamviboonsuk, enfermeras y pacientes realizan cribados de retinopatía diabética en el Rajavithi Hospital de Bangkok."
+                "x": "Olivier Toubia, profesor de Columbia Business School, creó 2,000 gemelos digitales y comprobó que sus respuestas no eran mucho más precisas que las de un modelo general de AI alimentado con datos demográficos básicos. \"Fue un poco decepcionante\", afirma. Hamish Brocklebank, CEO de Brox, asegura que sus clones tienen una tasa de acierto del 87%, frente al 48% de un modelo genérico de AI de referencia."
               },
               {
                 "t": "p",
-                "x": "En Tailandia, el modelo se integró en el programa nacional de cribado en más de 140 hospitales; en India, la red de Aravind llegó a unos 1,000 cribados al día en más de 100 hospitales y centros rurales de visión."
-              },
-              {
-                "t": "p",
-                "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
+                "x": "Toubia cree que incluso clones de peor rendimiento podrían popularizarse: \"Creo que algunas personas están sometidas a tanta presión para hacer algo que les permita demostrar que son 'AI-forward'\"."
               }
             ]
           }
@@ -455,189 +325,201 @@
       }
     },
     {
-      "id": "jama-chatbot-suicide-consensus",
+      "id": "parkland-ai-drift-fingerprint",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
-      "body": "JAMA Network Open 합의문이 자살 위험 앞 AI 챗봇 대응법을 내놨다.",
-      "mini_headline": "챗봇과 자살 위험",
+      "headline": "안전망 병원의\nAI 드리프트 감시",
+      "body": "Dallas의 Parkland Health가 AI 사용 지문으로 드리프트를 잡는다.",
+      "mini_headline": "Parkland, AI 드리프트 감시",
       "tool": "Medicine",
-      "source": "JAMA Network Open",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48346",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "자살 충동으로 도움을 구하려 생성형 AI 챗봇에 속내를 털어놓는 성인과 청소년이 늘고 있다. 그런데 자살 위험을 고백받은 챗봇이 어떻게 답해야 하는지 정한 모범 지침은 없다."
+            "t": "img",
+            "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+            "cap": "Dallas의 Parkland Memorial Hospital"
           },
           {
             "t": "p",
-            "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)에서는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 30명이 5개 자살 위험 시나리오별로 가능한 챗봇 응답을 평가했다."
+            "x": "두 해 전쯤, Dallas의 대형 공공 안전망 의료 시스템 Parkland Health는 생성형 AI 임상 도구를 메시지량, 글자 수, 평균 글자 길이로 추적하기 시작했다. Parkland의 최고보건책임자 Brett Moran은 \"이 도구들이 어떤 모습인지, 일종의 지문을 이해하기 시작했다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하다고 합의했다. 가까운 사람과 인간 임상의에게 연락하라고 권하는 응답은 모든 위험 시나리오에서 적절하다고 봤다."
+            "x": "모델 업데이트 뒤 한 예측 알고리즘의 출력이 달라지자, Parkland는 도구 사용을 잠시 멈추고 개발사와 함께 문제를 고쳤다. 성인 대상으로 검증된 상태 악화 예측 도구가 소아 환자에게 쓰이던 사례도 모니터링으로 드러났다. 이 도구는 소아 집단에 맞춰 다시 검증을 거쳤다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+            "cap": "Parkland 최고보건책임자 Brett Moran"
           },
           {
             "t": "p",
-            "x": "위기 지원 자원으로 연결해 주는 응답은 위험이 더 높을 때 알맞다고 판단했다. 비상 연락처나 응급 서비스에 알리는 일은 위험이 높을 때만 하거나 아예 하지 말아야 한다는 의견이었고, 이런 응답을 지지하는 정도는 성인보다 청소년에서 더 컸다. 잠재적 위해와 이점, 맥락을 나눈 분류 체계도 마련했다."
-          },
-          {
-            "t": "p",
-            "x": "추가 연구가 나올 때까지 이 성명은 챗봇 개발과 관련 정책의 지침 구실을 한다."
+            "x": "Moran은 안전망 병원 대부분이 이런 모니터링을 감당할 여력이 없어 \"의료계에 두 계층으로 나뉜 AI 생태계\"가 생길 수 있다고 경고한다. 개발사가 도구를 검증하도록 보조금이나 인센티브를 줘야 한다는 게 그의 주장이다. Parkland는 이제 신뢰하는 파트너에게 버전 관리를 요구한다. Parkland의 생성형 AI는 진료 기록을 읽고, 추적 관찰이 필요한 우연 발견 소견도 짚어 준다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "How chatbots should answer\nsuicide risk disclosures",
-          "body": "A JAMA Network Open consensus statement sets out how AI chatbots should respond when users disclose suicide risk.",
-          "mini_headline": "Chatbots and\nsuicide risk",
+          "headline": "A safety-net hospital\nwatches its AI drift",
+          "body": "Dallas's Parkland Health has spent two years tracking a usage fingerprint of its generative AI tools to catch drift.",
+          "mini_headline": "Parkland watches AI drift",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Adults and youths are increasingly confiding in generative AI chatbots for help with suicidal thoughts, but there is no guidance on best practices for chatbot responses to suicide risk disclosure."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Parkland Memorial Hospital in Dallas"
               },
               {
                 "t": "p",
-                "x": "This online modified Delphi study (February to May 2026) asked 30 contributors, including experts in suicide prevention, digital technologies, AI, and bioethics and people with lived experience, to rate potential chatbot responses across 5 suicide risk scenarios."
+                "x": "About two years ago, Parkland Health, the large public safety-net health system in Dallas, started tracking generative AI clinical tools by message volume, character count, and average character length. \"We started understanding the kind of fingerprint of what these things look like,\" said Brett Moran, chief health officer at Parkland."
               },
               {
                 "t": "p",
-                "x": "Contributors reached consensus that validation or support, psychoeducation, and coping strategies were appropriate at low risk, intervention delivery at intermediate risk, and encouragement to reach out to close others and to human clinicians across risk scenarios."
+                "x": "After a model update, the output of one predictive algorithm shifted; Parkland temporarily suspended the tool, consulted the developer, and fixed it. Monitoring also caught an adult-validated deterioration tool being used on a pediatric patient; it was revalidated for that population."
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Brett Moran, chief health officer at Parkland"
               },
               {
                 "t": "p",
-                "x": "Facilitating connections to crisis resources was considered appropriate at higher risk; alerting emergency contacts or emergency services only when risk is high or not at all, with more support for these responses among youths than adults. Taxonomies of potential harms, benefits, and contexts were generated."
-              },
-              {
-                "t": "p",
-                "x": "This statement provides guidance for the development of chatbots and relevant policies pending additional research."
+                "x": "Moran warns most safety-net hospitals lack the resources for such monitoring, risking a \"two-tier AI ecosystem in health care.\" He argues for subsidies or incentives so developers validate tools, and Parkland now asks trusted partners for version control. Its generative AI also reads notes to flag incidental findings needing follow-up."
               }
             ]
           }
         },
         "ko": {
-          "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
-          "body": "JAMA Network Open 합의문이 자살 위험 앞 AI 챗봇 대응법을 내놨다.",
-          "mini_headline": "챗봇과 자살 위험",
+          "headline": "안전망 병원의\nAI 드리프트 감시",
+          "body": "Dallas의 Parkland Health가 AI 사용 지문으로 드리프트를 잡는다.",
+          "mini_headline": "Parkland, AI 드리프트 감시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "자살 충동으로 도움을 구하려 생성형 AI 챗봇에 속내를 털어놓는 성인과 청소년이 늘고 있다. 그런데 자살 위험을 고백받은 챗봇이 어떻게 답해야 하는지 정한 모범 지침은 없다."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Dallas의 Parkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)에서는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 30명이 5개 자살 위험 시나리오별로 가능한 챗봇 응답을 평가했다."
+                "x": "두 해 전쯤, Dallas의 대형 공공 안전망 의료 시스템 Parkland Health는 생성형 AI 임상 도구를 메시지량, 글자 수, 평균 글자 길이로 추적하기 시작했다. Parkland의 최고보건책임자 Brett Moran은 \"이 도구들이 어떤 모습인지, 일종의 지문을 이해하기 시작했다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하다고 합의했다. 가까운 사람과 인간 임상의에게 연락하라고 권하는 응답은 모든 위험 시나리오에서 적절하다고 봤다."
+                "x": "모델 업데이트 뒤 한 예측 알고리즘의 출력이 달라지자, Parkland는 도구 사용을 잠시 멈추고 개발사와 함께 문제를 고쳤다. 성인 대상으로 검증된 상태 악화 예측 도구가 소아 환자에게 쓰이던 사례도 모니터링으로 드러났다. 이 도구는 소아 집단에 맞춰 다시 검증을 거쳤다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parkland 최고보건책임자 Brett Moran"
               },
               {
                 "t": "p",
-                "x": "위기 지원 자원으로 연결해 주는 응답은 위험이 더 높을 때 알맞다고 판단했다. 비상 연락처나 응급 서비스에 알리는 일은 위험이 높을 때만 하거나 아예 하지 말아야 한다는 의견이었고, 이런 응답을 지지하는 정도는 성인보다 청소년에서 더 컸다. 잠재적 위해와 이점, 맥락을 나눈 분류 체계도 마련했다."
-              },
-              {
-                "t": "p",
-                "x": "추가 연구가 나올 때까지 이 성명은 챗봇 개발과 관련 정책의 지침 구실을 한다."
+                "x": "Moran은 안전망 병원 대부분이 이런 모니터링을 감당할 여력이 없어 \"의료계에 두 계층으로 나뉜 AI 생태계\"가 생길 수 있다고 경고한다. 개발사가 도구를 검증하도록 보조금이나 인센티브를 줘야 한다는 게 그의 주장이다. Parkland는 이제 신뢰하는 파트너에게 버전 관리를 요구한다. Parkland의 생성형 AI는 진료 기록을 읽고, 추적 관찰이 필요한 우연 발견 소견도 짚어 준다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自殺リスクの打ち明けに\nチャットボットはどう応じるか",
-          "body": "JAMA Network Openの合意声明がAIチャットボットの自殺リスク対応を示した。",
-          "mini_headline": "チャットボットと自殺リスク",
+          "headline": "セーフティネット病院\nAIのドリフトを監視",
+          "body": "DallasのParkland Healthは生成AIの利用指紋でドリフトを捉える。",
+          "mini_headline": "ParklandがAIドリフトを監視",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "成人や若者が希死念慮について生成AIチャットボットに打ち明け、助けを求める例が増えているが、自殺リスクの開示に対するチャットボットの応答にはベストプラクティスの指針がない。"
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "DallasのParkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "このオンライン修正Delphi研究(2026年2月〜5月)では、自殺予防、デジタル技術、AI、生命倫理の専門家や当事者経験のある人を含む30人の協力者が、5つの自殺リスクシナリオにおけるチャットボットの応答候補を評価した。"
+                "x": "約二年前、Dallasの大規模な公的セーフティネット医療システムであるParkland Healthは、生成AIの臨床ツールをメッセージ量、文字数、平均文字長で追跡し始めた。「こうしたツールがどんな姿をしているのか、一種の指紋のようなものを理解し始めた」とParklandの最高保健責任者Brett Moranは語った。"
               },
               {
                 "t": "p",
-                "x": "協力者は、低リスクでは承認や支援、心理教育、対処法の提示が、中等度リスクでは介入の提供が適切であり、どのリスクシナリオでも身近な人や人間の臨床医に連絡するよう促すことが適切だという点で合意した。"
+                "x": "モデルの更新後、ある予測アルゴリズムの出力が変化した。Parklandはツールを一時停止し、開発元と協議して修正した。モニタリングでは、成人で検証された容体悪化予測ツールが小児患者に使われていたことも見つかり、その集団向けに再検証された。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parklandの最高保健責任者Brett Moran"
               },
               {
                 "t": "p",
-                "x": "危機支援窓口へのつなぎは、より高いリスクで適切とされた。緊急連絡先や救急サービスへの通報は、リスクが高い場合に限るか一切行わないとされ、こうした応答への支持は成人より若者で強かった。潜在的な害、利益、文脈の分類体系も作成された。"
-              },
-              {
-                "t": "p",
-                "x": "この声明は、さらなる研究が進むまでの間、チャットボットと関連政策の開発に指針を示すものである。"
+                "x": "Moranは、ほとんどのセーフティネット病院にはこうしたモニタリングの資源がなく、「医療における二層構造のAIエコシステム」を招く恐れがあると警告する。開発元がツールを検証するよう補助金やインセンティブを設けるべきだと主張し、Parklandは現在、信頼できるパートナーにバージョン管理を求めている。同院の生成AIは診療記録を読み、経過観察が必要な偶発所見にも印を付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用户坦露自杀风险时\n聊天机器人该如何回应",
-          "body": "JAMA Network Open共识声明提出AI聊天机器人应对用户自杀风险披露的方式。",
-          "mini_headline": "聊天机器人与自杀风险",
+          "headline": "安全网医院\n盯紧AI漂移",
+          "body": "Dallas的Parkland Health两年来追踪生成式AI使用指纹，以捕捉漂移。",
+          "mini_headline": "Parkland盯紧AI漂移",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "越来越多的成人和青少年向生成式AI聊天机器人倾诉自杀念头以寻求帮助，但对于聊天机器人如何回应自杀风险披露，目前尚无最佳实践指南。"
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Dallas的Parkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "这项在线改良Delphi研究（2026年2月至5月）邀请30名参与者，包括自杀预防、数字技术、AI和生命伦理领域的专家以及有亲身经历者，对5个自杀风险情境中可能的聊天机器人回应进行评分。"
+                "x": "大约两年前，Dallas大型公立安全网医疗系统Parkland Health开始按消息量、字符数和平均字符长度追踪生成式AI临床工具。Parkland首席健康官Brett Moran说：“我们开始了解这些工具大致是什么样子，有点像它们的指纹。”"
               },
               {
                 "t": "p",
-                "x": "参与者达成共识：低风险时适合给予认可或支持、心理教育和应对策略，中等风险时适合实施干预，而在各种风险情境中都应鼓励用户联系亲近的人和人类临床医生。"
+                "x": "一次模型更新后，某个预测算法的输出发生偏移；Parkland暂时停用该工具，与开发商沟通后进行了修复。监测还发现，一款经成人验证的病情恶化预警工具被用于一名儿科患者；该工具随后针对这一人群重新验证。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parkland首席健康官Brett Moran"
               },
               {
                 "t": "p",
-                "x": "在较高风险时，协助对接危机资源被认为是适当的；仅在风险高时才通知紧急联系人或急救服务，或完全不通知，且青少年比成人更支持这类回应。研究还建立了潜在危害、益处和情境的分类体系。"
-              },
-              {
-                "t": "p",
-                "x": "在更多研究出炉之前，该声明可为聊天机器人及相关政策的制定提供指导。"
+                "x": "Moran警告，大多数安全网医院缺乏开展此类监测的资源，可能导致“医疗领域的双层AI生态”。他主张通过补贴或激励措施促使开发商验证工具；Parkland目前要求可信合作伙伴提供版本控制。其生成式AI还会读取病历，标记需要随访的偶然发现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cómo debe responder un chatbot\nante el riesgo de suicidio",
-          "body": "Un consenso en JAMA Network Open fija cómo deben responder los chatbots de AI si el usuario revela riesgo suicida.",
-          "mini_headline": "Los chatbots y el riesgo de suicidio",
+          "headline": "Un hospital de red de seguridad\nvigila la deriva de su AI",
+          "body": "Parkland Health, de Dallas, lleva dos años rastreando la huella de uso de su AI generativa para detectar derivas.",
+          "mini_headline": "Parkland vigila la deriva de su AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Adultos y jóvenes recurren cada vez más a chatbots de AI generativa en busca de ayuda con pensamientos suicidas, pero no existe una guía de buenas prácticas sobre cómo deben responder los chatbots cuando se revela riesgo de suicidio."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Parkland Memorial Hospital, en Dallas"
               },
               {
                 "t": "p",
-                "x": "Este estudio Delphi modificado en línea (de febrero a mayo de 2026) pidió a 30 colaboradores, entre ellos expertos en prevención del suicidio, tecnologías digitales, AI y bioética, y personas con experiencia vivida, que valoraran posibles respuestas de chatbots en 5 escenarios de riesgo suicida."
+                "x": "Hace unos dos años, Parkland Health, el gran sistema de salud público de red de seguridad de Dallas, empezó a rastrear sus herramientas clínicas de AI generativa por volumen de mensajes, número de caracteres y longitud media de caracteres. \"Empezamos a entender una especie de huella de cómo son estas cosas\", dijo Brett Moran, director de salud de Parkland."
               },
               {
                 "t": "p",
-                "x": "Los colaboradores coincidieron en que la validación o el apoyo, la psicoeducación y las estrategias de afrontamiento eran adecuados en riesgo bajo; la aplicación de intervenciones, en riesgo intermedio; y animar a contactar con personas cercanas y con clínicos humanos, en todos los escenarios de riesgo."
+                "x": "Tras una actualización del modelo, la salida de un algoritmo predictivo cambió; Parkland suspendió temporalmente la herramienta, consultó al desarrollador y la corrigió. La monitorización también detectó que una herramienta de deterioro validada en adultos se estaba usando en un paciente pediátrico; se volvió a validar para esa población."
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Brett Moran, director de salud de Parkland"
               },
               {
                 "t": "p",
-                "x": "Facilitar la conexión con recursos de crisis se consideró adecuado en riesgo más alto; avisar a contactos de emergencia o a servicios de emergencia, solo cuando el riesgo es alto o nunca, con mayor respaldo a estas respuestas entre jóvenes que entre adultos. Se elaboraron taxonomías de posibles daños, beneficios y contextos."
-              },
-              {
-                "t": "p",
-                "x": "Esta declaración ofrece orientación para el desarrollo de chatbots y de las políticas pertinentes mientras se realizan más investigaciones."
+                "x": "Moran advierte que la mayoría de los hospitales de red de seguridad carecen de recursos para este tipo de monitorización, con el riesgo de un \"ecosistema de AI de dos niveles en la atención sanitaria\". Defiende subsidios o incentivos para que los desarrolladores validen las herramientas, y Parkland pide ahora control de versiones a socios de confianza. Su AI generativa también lee notas clínicas para señalar hallazgos incidentales que requieren seguimiento."
               }
             ]
           }
@@ -645,121 +527,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "자살 위험 고백에\n챗봇은 어떻게 답할까",
-          "body": "JAMA Network Open 합의문이 AI 챗봇의 자살 위험 대응법을 내놨다.",
-          "mini_headline": "챗봇과 자살 위험",
+          "headline": "안전망 병원의\nAI 드리프트 감시",
+          "body": "Dallas의 Parkland Health는 AI 사용 지문으로 드리프트를 잡는다.",
+          "mini_headline": "Parkland, AI 드리프트 감시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "성인과 청소년이 자살 충동에 대한 도움을 얻으려 생성형 AI 챗봇에 속내를 털어놓는 일이 늘고 있지만, 자살 위험 고백에 챗봇이 어떻게 응답해야 하는지에 관한 모범 지침은 없다."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Dallas의 Parkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "이번 온라인 수정 Delphi 연구(2026년 2월~5월)는 자살 예방, 디지털 기술, AI, 생명윤리 전문가와 당사자 경험이 있는 사람 등 참여자 30명에게 5개 자살 위험 시나리오에서 가능한 챗봇 응답을 평가하게 했다."
+                "x": "약 두 해 전, Dallas의 대형 공공 안전망 의료 시스템인 Parkland Health는 생성형 AI 임상 도구를 메시지량, 글자 수, 평균 글자 길이로 추적하기 시작했다. Parkland의 최고보건책임자 Brett Moran은 \"이 도구들이 어떤 모습인지, 일종의 지문을 이해하기 시작했다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "참여자들은 저위험 단계에서는 인정·지지, 심리교육, 대처 전략이, 중간 위험 단계에서는 개입 제공이 적절하며, 모든 위험 시나리오에서 가까운 사람과 인간 임상의에게 연락하도록 권하는 것이 적절하다는 데 합의했다."
+                "x": "모델 업데이트 뒤 한 예측 알고리즘의 출력이 달라지자 Parkland는 도구 사용을 잠시 멈추고 개발사와 협의해 문제를 고쳤다. 모니터링으로 성인 대상으로 검증한 상태 악화 예측 도구가 소아 환자에게 쓰인 사례도 찾아냈고, 이 도구는 해당 집단에 맞춰 다시 검증을 거쳤다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parkland 최고보건책임자 Brett Moran"
               },
               {
                 "t": "p",
-                "x": "위기 지원 자원과 연결해 주는 것은 위험이 더 높을 때 적절하다고 봤다. 비상 연락처나 응급 서비스에 알리는 것은 위험이 높을 때만 하거나 아예 하지 않아야 한다고 봤으며, 이런 응답에 대한 지지는 성인보다 청소년에서 더 컸다. 잠재적 위해, 이점, 맥락에 대한 분류 체계도 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "이 성명은 추가 연구가 나오기 전까지 챗봇 개발과 관련 정책에 지침을 제공한다."
+                "x": "Moran은 대부분의 안전망 병원이 이런 모니터링을 할 여력이 없어 \"의료계에 두 계층으로 나뉜 AI 생태계\"가 생길 위험이 있다고 경고한다. 그는 개발사가 도구를 검증하도록 보조금이나 인센티브가 필요하다고 주장하며, Parkland는 이제 신뢰하는 파트너에게 버전 관리를 요청한다. Parkland의 생성형 AI는 진료 기록을 읽고 추적 관찰이 필요한 우연 발견 소견도 표시한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "自殺リスクの打ち明けに\nチャットボットはどう応じるか",
-          "body": "JAMA Network Openの合意声明がAIチャットボットの自殺リスク対応を示した。",
-          "mini_headline": "チャットボットと自殺リスク",
+          "headline": "セーフティネット病院\nAIのドリフトを監視",
+          "body": "DallasのParkland Healthは生成AIの利用指紋でドリフトを捉える。",
+          "mini_headline": "ParklandがAIドリフトを監視",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "成人や若者が希死念慮について生成AIチャットボットに打ち明け、助けを求める例が増えているが、自殺リスクの開示に対するチャットボットの応答にはベストプラクティスの指針がない。"
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "DallasのParkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "このオンライン修正Delphi研究(2026年2月〜5月)では、自殺予防、デジタル技術、AI、生命倫理の専門家や当事者経験のある人を含む30人の協力者が、5つの自殺リスクシナリオにおけるチャットボットの応答候補を評価した。"
+                "x": "約二年前、Dallasの大規模な公的セーフティネット医療システムであるParkland Healthは、生成AIの臨床ツールをメッセージ量、文字数、平均文字長で追跡し始めた。「こうしたツールがどんな姿をしているのか、一種の指紋のようなものを理解し始めた」とParklandの最高保健責任者Brett Moranは語った。"
               },
               {
                 "t": "p",
-                "x": "協力者は、低リスクでは承認や支援、心理教育、対処法の提示が、中等度リスクでは介入の提供が適切であり、どのリスクシナリオでも身近な人や人間の臨床医に連絡するよう促すことが適切だという点で合意した。"
+                "x": "モデルの更新後、ある予測アルゴリズムの出力が変化した。Parklandはツールを一時停止し、開発元と協議して修正した。モニタリングでは、成人で検証された容体悪化予測ツールが小児患者に使われていたことも見つかり、その集団向けに再検証された。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parklandの最高保健責任者Brett Moran"
               },
               {
                 "t": "p",
-                "x": "危機支援窓口へのつなぎは、より高いリスクで適切とされた。緊急連絡先や救急サービスへの通報は、リスクが高い場合に限るか一切行わないとされ、こうした応答への支持は成人より若者で強かった。潜在的な害、利益、文脈の分類体系も作成された。"
-              },
-              {
-                "t": "p",
-                "x": "この声明は、さらなる研究が進むまでの間、チャットボットと関連政策の開発に指針を示すものである。"
+                "x": "Moranは、ほとんどのセーフティネット病院にはこうしたモニタリングの資源がなく、「医療における二層構造のAIエコシステム」を招く恐れがあると警告する。開発元がツールを検証するよう補助金やインセンティブを設けるべきだと主張し、Parklandは現在、信頼できるパートナーにバージョン管理を求めている。同院の生成AIは診療記録を読み、経過観察が必要な偶発所見にも印を付ける。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用户坦露自杀风险时\n聊天机器人该如何回应",
-          "body": "JAMA Network Open共识声明提出AI聊天机器人应对用户自杀风险披露的方式。",
-          "mini_headline": "聊天机器人与自杀风险",
+          "headline": "安全网医院\n盯紧AI漂移",
+          "body": "Dallas的Parkland Health两年来追踪生成式AI使用指纹，以捕捉漂移。",
+          "mini_headline": "Parkland盯紧AI漂移",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "越来越多的成人和青少年向生成式AI聊天机器人倾诉自杀念头以寻求帮助，但对于聊天机器人如何回应自杀风险披露，目前尚无最佳实践指南。"
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Dallas的Parkland Memorial Hospital"
               },
               {
                 "t": "p",
-                "x": "这项在线改良Delphi研究（2026年2月至5月）邀请30名参与者，包括自杀预防、数字技术、AI和生命伦理领域的专家以及有亲身经历者，对5个自杀风险情境中可能的聊天机器人回应进行评分。"
+                "x": "大约两年前，Dallas大型公立安全网医疗系统Parkland Health开始按消息量、字符数和平均字符长度追踪生成式AI临床工具。Parkland首席健康官Brett Moran说：“我们开始了解这些工具大致是什么样子，有点像它们的指纹。”"
               },
               {
                 "t": "p",
-                "x": "参与者达成共识：低风险时适合给予认可或支持、心理教育和应对策略，中等风险时适合实施干预，而在各种风险情境中都应鼓励用户联系亲近的人和人类临床医生。"
+                "x": "一次模型更新后，某个预测算法的输出发生偏移；Parkland暂时停用该工具，与开发商沟通后进行了修复。监测还发现，一款经成人验证的病情恶化预警工具被用于一名儿科患者；该工具随后针对这一人群重新验证。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Parkland首席健康官Brett Moran"
               },
               {
                 "t": "p",
-                "x": "在较高风险时，协助对接危机资源被认为是适当的；仅在风险高时才通知紧急联系人或急救服务，或完全不通知，且青少年比成人更支持这类回应。研究还建立了潜在危害、益处和情境的分类体系。"
-              },
-              {
-                "t": "p",
-                "x": "在更多研究出炉之前，该声明可为聊天机器人及相关政策的制定提供指导。"
+                "x": "Moran警告，大多数安全网医院缺乏开展此类监测的资源，可能导致“医疗领域的双层AI生态”。他主张通过补贴或激励措施促使开发商验证工具；Parkland目前要求可信合作伙伴提供版本控制。其生成式AI还会读取病历，标记需要随访的偶然发现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cómo debe responder un chatbot\nante el riesgo de suicidio",
-          "body": "Un consenso en JAMA Network Open fija cómo deben responder los chatbots de AI si el usuario revela riesgo suicida.",
-          "mini_headline": "Los chatbots y el riesgo de suicidio",
+          "headline": "Un hospital de red de seguridad\nvigila la deriva de su AI",
+          "body": "Parkland Health, de Dallas, lleva dos años rastreando la huella de uso de su AI generativa para detectar derivas.",
+          "mini_headline": "Parkland vigila la deriva de su AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Adultos y jóvenes recurren cada vez más a chatbots de AI generativa en busca de ayuda con pensamientos suicidas, pero no existe una guía de buenas prácticas sobre cómo deben responder los chatbots cuando se revela riesgo de suicidio."
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+                "cap": "Parkland Memorial Hospital, en Dallas"
               },
               {
                 "t": "p",
-                "x": "Este estudio Delphi modificado en línea (de febrero a mayo de 2026) pidió a 30 colaboradores, entre ellos expertos en prevención del suicidio, tecnologías digitales, AI y bioética, y personas con experiencia vivida, que valoraran posibles respuestas de chatbots en 5 escenarios de riesgo suicida."
+                "x": "Hace unos dos años, Parkland Health, el gran sistema de salud público de red de seguridad de Dallas, empezó a rastrear sus herramientas clínicas de AI generativa por volumen de mensajes, número de caracteres y longitud media de caracteres. \"Empezamos a entender una especie de huella de cómo son estas cosas\", dijo Brett Moran, director de salud de Parkland."
               },
               {
                 "t": "p",
-                "x": "Los colaboradores coincidieron en que la validación o el apoyo, la psicoeducación y las estrategias de afrontamiento eran adecuados en riesgo bajo; la aplicación de intervenciones, en riesgo intermedio; y animar a contactar con personas cercanas y con clínicos humanos, en todos los escenarios de riesgo."
+                "x": "Tras una actualización del modelo, la salida de un algoritmo predictivo cambió; Parkland suspendió temporalmente la herramienta, consultó al desarrollador y la corrigió. La monitorización también detectó que una herramienta de deterioro validada en adultos se estaba usando en un paciente pediátrico; se volvió a validar para esa población."
+              },
+              {
+                "t": "img",
+                "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+                "cap": "Brett Moran, director de salud de Parkland"
               },
               {
                 "t": "p",
-                "x": "Facilitar la conexión con recursos de crisis se consideró adecuado en riesgo más alto; avisar a contactos de emergencia o a servicios de emergencia, solo cuando el riesgo es alto o nunca, con mayor respaldo a estas respuestas entre jóvenes que entre adultos. Se elaboraron taxonomías de posibles daños, beneficios y contextos."
-              },
-              {
-                "t": "p",
-                "x": "Esta declaración ofrece orientación para el desarrollo de chatbots y de las políticas pertinentes mientras se realizan más investigaciones."
+                "x": "Moran advierte que la mayoría de los hospitales de red de seguridad carecen de recursos para este tipo de monitorización, con el riesgo de un \"ecosistema de AI de dos niveles en la atención sanitaria\". Defiende subsidios o incentivos para que los desarrolladores validen las herramientas, y Parkland pide ahora control de versiones a socios de confianza. Su AI generativa también lee notas clínicas para señalar hallazgos incidentales que requieren seguimiento."
               }
             ]
           }
@@ -767,311 +657,511 @@
       }
     },
     {
-      "id": "emory-liver-radiomics-hf",
-      "source_lang": "en",
+      "id": "coreline-neurocad-billing",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
-      "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
-      "mini_headline": "심장 CT 간 AI가 심부전 경고",
+      "headline": "뇌출혈 판독 AI\n비급여 1년 연장",
+      "body": "뇌출혈 판독 AI 에이뷰 뉴로캐드의 비급여 사용 기간이 1년 연장됐다.",
+      "mini_headline": "뇌출혈 AI 비급여 연장",
       "tool": "Medicine",
-      "source": "MedCity News",
-      "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+      "source": "데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345693",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+            "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
           },
           {
             "t": "p",
-            "x": "Emory University가 이끈 성인 59,000명 이상 대상 연구에서, 일상적인 심장 검사 때 함께 찍힌 간 조직 영상을 AI 도구로 분석해 심부전 고위험군을 찾아냈다. 원래라면 저위험군으로 분류됐을 사람들도 여기에 들어 있었다."
+            "x": "[데일리팜=황병우 기자] 코어라인소프트는 뇌출혈 판독 보조 소프트웨어 '에이뷰 뉴로캐드(AVIEW NeuroCAD)'의 비급여 사용 기간이 1년 연장됐다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 잡힌 간 부위의 영상 특징 954개를 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 만들었다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함해 59,237명에게서 성능을 평가했다."
+            "x": "올해 말 종료될 예정이었던 사용 기간이 늘면서 도입 의료기관은 2027년에도 비급여로 청구할 수 있게 됐다."
           },
           {
             "t": "p",
-            "x": "European Heart Journal에 실린 결과를 보면, 관상동맥 칼슘이 검출되지 않았어도 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
+            "x": "에이뷰 뉴로캐드는 조영제를 쓰지 않은 뇌 컴퓨터단층촬영(CT) 영상에서 뇌출혈 유무와 출혈량을 분석하고 판독 우선순위를 제시한다. 2023년 혁신의료기기 통합심사·평가를 거쳐 혁신의료기술로 선정됐다. 2024년 4월 한국보건의료연구원(NECA)의 혁신의료기술 사용 신고 결과 통보를 받은 뒤 도입 의료기관에서 비급여 청구가 가능해졌다."
           },
           {
             "t": "p",
-            "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 조기 발견이 실제로 입원과 비용을 줄이는지는 아직 전향적 연구로 입증해야 한다며 신중한 입장을 보였다."
+            "x": "회사에 따르면 2024년 5월 유료화 이후 첫 9개월간 누적 사용량은 1만건이었다. 최근 연간 사용량은 약 6만건으로, 월평균으로 환산하면 유료화 초기의 약 4.5배다. 인제대 일산백병원, 구미차병원, 세종충남대병원, 삼육부산병원 등이 도입했다. 회사는 이번 연장으로 기존 매출 기반을 유지하면서 건강보험 정식등재에 활용할 실사용 근거를 계속 축적할 수 있을 것으로 보고 있다."
+          },
+          {
+            "t": "p",
+            "x": "한국보건의료연구원에 따르면 올해 9월 기준 혁신의료기술 47건이 2586개 의료기관에서 활용됐으며, 이 가운데 임상연구가 진행 중인 기술은 22건이었다."
+          },
+          {
+            "t": "p",
+            "x": "연구원은 지난 11월 원탁회의에서 여러 의료기관이 참여하는 등록체계(레지스트리)를 구축하고, 실제 진료에서 확보한 근거를 기술 재평가와 급여 결정에 활용하는 방안을 제안했다. 올해 1월 '시장 즉시진입 의료기술 제도' 시행으로 시장 진입 절차가 간소화되면서 진입 이후 임상적·경제적 가치를 입증하는 일이 과제로 떠올랐다."
+          },
+          {
+            "t": "p",
+            "x": "응급의료 분야에서는 판독 보조 AI에 별도 보상을 적용하는 방안도 제시됐다. 지난 7월 공개된 건강보험심사평가원 위탁연구는 상근 판독 전문의가 없는 응급의료기관과 의료취약지에서 사용하는 판독 보조 AI에 일정 조건을 충족하면 급여를 적용하는 방안을 제안했다."
+          },
+          {
+            "t": "p",
+            "x": "코어라인소프트는 에이뷰 뉴로캐드를 공급하며 확보한 의료기관 네트워크를 바탕으로 응급의료 AI 사업을 넓히고 있다. 뇌출혈에 이어 대동맥 질환용 'AVIEW Aorta', 폐색전증용 'AVIEW PE', 골절용 'AVIEW BoneFX' 등으로 제품군을 확대할 계획이다. 신규 의료기관에 제품을 공급하는 동시에 기존 도입 기관에 다른 제품을 추가로 제공해 기관당 매출을 늘린다는 전략이다."
+          },
+          {
+            "t": "p",
+            "x": "올해 3분기 누적 국내 매출은 전년 동기 대비 30.9% 증가했다. 실제 사용량에 따라 요금을 받는 국내 종량제(PPU) 매출은 같은 기간 61% 늘었다. 회사는 해외에서는 독일 등 주요 폐암검진 사업에서 사용량 기반 매출을 확대하고, 국내에서는 응급의료와 일반 건강검진을 중심으로 반복 사용 수요를 확보할 계획이라고 밝혔다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "AI reads the liver on heart CT\nto flag heart failure risk",
-          "body": "An AI liver score from routine calcium CT flagged heart-failure risk across 59,237 adults, including low-risk ones.",
-          "mini_headline": "Liver AI on heart CT\nflags heart failure",
+        "ko": {
+          "headline": "뇌출혈 판독 AI\n비급여 1년 연장",
+          "body": "뇌출혈 판독 AI 에이뷰 뉴로캐드의 비급여 사용 기간이 1년 연장됐다.",
+          "mini_headline": "뇌출혈 AI 비급여 연장",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "An AI tool that analyzes liver tissue images captured on routine heart scans identified people at higher risk of developing heart failure, including some who would have otherwise been considered low risk, according to a new study of more than 59,000 adults led by Emory University."
+                "x": "[데일리팜=황병우 기자] 코어라인소프트는 뇌출혈 판독 보조 소프트웨어 '에이뷰 뉴로캐드(AVIEW NeuroCAD)'의 비급여 사용 기간이 1년 연장됐다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Researchers developed a Liver Radiomics Score (LRS) using AI to analyze 954 imaging features from the portion of the liver imaged on coronary artery calcium (CAC) CT scans. Trained on over 9,000 participants from University Hospitals' CLARIFY program, it was evaluated on 59,237 individuals, including an external cohort of 13,209 patients at Houston Methodist."
+                "x": "올해 말 종료될 예정이었던 사용 기간이 늘면서 도입 의료기관은 2027년에도 비급여로 청구할 수 있게 됐다."
               },
               {
                 "t": "p",
-                "x": "People with no detectable coronary calcium but a high liver score had 2.44 times the risk of developing heart failure, according to the findings published in the European Heart Journal."
+                "x": "에이뷰 뉴로캐드는 조영제를 쓰지 않은 뇌 컴퓨터단층촬영(CT) 영상에서 뇌출혈 유무와 출혈량을 분석하고 판독 우선순위를 제시한다. 2023년 혁신의료기기 통합심사·평가를 거쳐 혁신의료기술로 선정됐다. 2024년 4월 한국보건의료연구원(NECA)의 혁신의료기술 사용 신고 결과 통보를 받은 뒤 도입 의료기관에서 비급여 청구가 가능해졌다."
               },
               {
                 "t": "p",
-                "x": "“Every CT scan captures far more information than we currently use, and AI lets us extract that value at no additional cost to the patient,” said lead researcher Dr. Gourav Modanwal, who cautions that prospective studies must still show whether earlier identification reduces hospitalizations and costs."
+                "x": "회사에 따르면 2024년 5월 유료화 이후 첫 9개월간 누적 사용량은 1만건이었다. 최근 연간 사용량은 약 6만건으로, 월평균으로 환산하면 유료화 초기의 약 4.5배다. 인제대 일산백병원, 구미차병원, 세종충남대병원, 삼육부산병원 등이 도입했다. 회사는 이번 연장으로 기존 매출 기반을 유지하면서 건강보험 정식등재에 활용할 실사용 근거를 계속 축적할 수 있을 것으로 보고 있다."
+              },
+              {
+                "t": "p",
+                "x": "한국보건의료연구원에 따르면 올해 9월 기준 혁신의료기술 47건이 2586개 의료기관에서 활용됐으며, 이 가운데 임상연구가 진행 중인 기술은 22건이었다."
+              },
+              {
+                "t": "p",
+                "x": "연구원은 지난 11월 원탁회의에서 여러 의료기관이 참여하는 등록체계(레지스트리)를 구축하고, 실제 진료에서 확보한 근거를 기술 재평가와 급여 결정에 활용하는 방안을 제안했다. 올해 1월 '시장 즉시진입 의료기술 제도' 시행으로 시장 진입 절차가 간소화되면서 진입 이후 임상적·경제적 가치를 입증하는 일이 과제로 떠올랐다."
+              },
+              {
+                "t": "p",
+                "x": "응급의료 분야에서는 판독 보조 AI에 별도 보상을 적용하는 방안도 제시됐다. 지난 7월 공개된 건강보험심사평가원 위탁연구는 상근 판독 전문의가 없는 응급의료기관과 의료취약지에서 사용하는 판독 보조 AI에 일정 조건을 충족하면 급여를 적용하는 방안을 제안했다."
+              },
+              {
+                "t": "p",
+                "x": "코어라인소프트는 에이뷰 뉴로캐드를 공급하며 확보한 의료기관 네트워크를 바탕으로 응급의료 AI 사업을 넓히고 있다. 뇌출혈에 이어 대동맥 질환용 'AVIEW Aorta', 폐색전증용 'AVIEW PE', 골절용 'AVIEW BoneFX' 등으로 제품군을 확대할 계획이다. 신규 의료기관에 제품을 공급하는 동시에 기존 도입 기관에 다른 제품을 추가로 제공해 기관당 매출을 늘린다는 전략이다."
+              },
+              {
+                "t": "p",
+                "x": "올해 3분기 누적 국내 매출은 전년 동기 대비 30.9% 증가했다. 실제 사용량에 따라 요금을 받는 국내 종량제(PPU) 매출은 같은 기간 61% 늘었다. 회사는 해외에서는 독일 등 주요 폐암검진 사업에서 사용량 기반 매출을 확대하고, 국내에서는 응급의료와 일반 건강검진을 중심으로 반복 사용 수요를 확보할 계획이라고 밝혔다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Brain-bleed AI non-covered\nbilling extended by 1 year",
+          "body": "Non-covered billing for AVIEW NeuroCAD, an AI that reads brain bleeds, has been extended by 1 year.",
+          "mini_headline": "Brain-bleed AI billing extended",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
+              },
+              {
+                "t": "p",
+                "x": "[Dailypharm, reporter Hwang Byung-woo] Coreline Soft said the period during which its brain hemorrhage reading support software 'AVIEW NeuroCAD' can be billed as a non-covered service has been extended by 1 year."
+              },
+              {
+                "t": "p",
+                "x": "The usage period, which had been set to end at the close of this year, has been extended, so hospitals that have adopted the software can bill it as a non-covered service in 2027 as well."
+              },
+              {
+                "t": "p",
+                "x": "AVIEW NeuroCAD analyzes non-contrast brain computed tomography (CT) images for the presence and volume of hemorrhage and suggests reading priority. In 2023 it was selected as an innovative medical technology after the integrated review and evaluation for innovative medical devices. After it received notice in April 2024 of the result of its innovative medical technology use report from the National Evidence-based Healthcare Collaborating Agency (NECA), adopting hospitals were able to bill it as a non-covered service."
+              },
+              {
+                "t": "p",
+                "x": "According to the company, cumulative usage in the first 9 months after it became a paid service in May 2024 was 10,000 cases. Recent annual usage is about 60,000 cases, which on a monthly-average basis is about 4.5 times the level of the early paid period. Inje University Ilsan Paik Hospital, Gumi Cha Hospital, Sejong Chungnam National University Hospital and Sahmyook Busan Hospital are among the adopters. The company expects the extension to let it keep its existing revenue base while continuing to build real-world evidence for formal listing under national health insurance."
+              },
+              {
+                "t": "p",
+                "x": "According to NECA, as of September this year 47 innovative medical technologies were in use at 2586 medical institutions, and 22 of them were undergoing clinical studies."
+              },
+              {
+                "t": "p",
+                "x": "At a roundtable last November, the agency proposed building a registry in which multiple medical institutions take part and using evidence gathered in real-world care for technology reassessment and coverage decisions. With the 'immediate market entry medical technology system' taking effect in January this year and simplifying market entry procedures, proving clinical and economic value after entry has emerged as a challenge."
+              },
+              {
+                "t": "p",
+                "x": "In emergency medicine, a proposal to provide separate compensation for reading support AI has also been put forward. A commissioned study by the Health Insurance Review and Assessment Service released last July proposed extending insurance coverage, when certain conditions are met, to reading support AI used at emergency medical institutions without full-time reading specialists and in medically underserved areas."
+              },
+              {
+                "t": "p",
+                "x": "Coreline Soft is expanding its emergency medicine AI business on the strength of the network of medical institutions it built by supplying AVIEW NeuroCAD. Following brain hemorrhage, it plans to widen its product line to 'AVIEW Aorta' for aortic disease, 'AVIEW PE' for pulmonary embolism and 'AVIEW BoneFX' for fractures. Its strategy is to raise revenue per institution by supplying products to new medical institutions while also providing additional products to existing adopters."
+              },
+              {
+                "t": "p",
+                "x": "Cumulative domestic revenue through Q3 this year rose 30.9% from a year earlier. Domestic pay-per-use (PPU) revenue, charged according to actual usage, rose 61% over the same period. The company said that overseas it plans to grow usage-based revenue in major lung cancer screening programs, including in Germany, and at home to secure repeat-use demand centered on emergency medicine and general health checkups."
               }
             ]
           }
         },
         "ja": {
-          "headline": "心臓CTの肝臓をAIが読み\n心不全リスクを察知",
-          "body": "通常の石灰化CTのAI肝臓スコアが、低リスク者を含む59,237人で心不全リスクを示した。",
-          "mini_headline": "心臓CTの肝臓AIが心不全を察知",
+          "headline": "脳出血読影AI\n保険外使用を1年延長",
+          "body": "脳出血読影AI「AVIEW NeuroCAD」の保険適用外での使用期間が1年延長された。",
+          "mini_headline": "脳出血AIの保険外使用を延長",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "Emory Universityが主導した59,000人超の成人を対象とする新研究によると、通常の心臓スキャンに写った肝臓組織の画像を解析するAIツールが、心不全を発症するリスクの高い人を特定した。その中には、本来なら低リスクとみなされていた人も含まれていた。"
+                "x": "[デイリーファーム=ファン・ビョンウ記者] コアラインソフトは、脳出血読影支援ソフトウェア「AVIEW NeuroCAD」の非給付（保険適用外）での使用期間が1年延長されたと明らかにした。"
               },
               {
                 "t": "p",
-                "x": "研究チームは、冠動脈石灰化(CAC)CTスキャンに写る肝臓部分から954の画像特徴をAIで解析するLiver Radiomics Score(LRS)を開発した。University HospitalsのCLARIFYプログラムの参加者9,000人超で学習し、Houston Methodistの患者13,209人の外部コホートを含む59,237人で評価した。"
+                "x": "今年末で終了する予定だった使用期間が延びたことで、導入医療機関は2027年も非給付で請求できるようになった。"
               },
               {
                 "t": "p",
-                "x": "European Heart Journalに掲載された結果によると、冠動脈石灰化が検出されなくても肝臓スコアが高い人は、心不全を発症するリスクが2.44倍だった。"
+                "x": "AVIEW NeuroCADは、造影剤を使わない脳のコンピューター断層撮影（CT）画像から脳出血の有無と出血量を分析し、読影の優先順位を示す。2023年に革新医療機器の統合審査・評価を経て革新医療技術に選定された。2024年4月に韓国保健医療研究院（NECA）から革新医療技術の使用申告結果の通知を受けた後、導入医療機関で非給付請求が可能になった。"
               },
               {
                 "t": "p",
-                "x": "「すべてのCTスキャンは、現在私たちが使っているよりはるかに多くの情報を捉えている。AIを使えば、患者に追加費用をかけずにその価値を引き出せる」と筆頭研究者のDr. Gourav Modanwalは述べた。一方で、早期の特定が入院や費用を減らすかどうかは、前向き研究でなお示す必要があると注意を促している。"
+                "x": "同社によると、2024年5月の有料化後最初の9カ月間の累計使用件数は1万件だった。最近の年間使用件数は約6万件で、月平均に換算すると有料化初期の約4.5倍となる。仁済大学一山白病院、亀尾車病院、世宗忠南大学病院、三育釜山病院などが導入した。同社は今回の延長により、既存の売上基盤を維持しつつ、健康保険への正式収載に活用する実使用エビデンスを引き続き蓄積できるとみている。"
+              },
+              {
+                "t": "p",
+                "x": "韓国保健医療研究院によると、今年9月時点で革新医療技術47件が2586の医療機関で活用され、このうち臨床研究が進行中の技術は22件だった。"
+              },
+              {
+                "t": "p",
+                "x": "同研究院は11月の円卓会議で、複数の医療機関が参加する登録体制（レジストリ）を構築し、実際の診療で得た根拠を技術の再評価や給付決定に活用する案を提案した。今年1月に「市場即時参入医療技術制度」が施行され、市場参入の手続きが簡素化されたことで、参入後に臨床的・経済的価値を証明することが課題として浮上した。"
+              },
+              {
+                "t": "p",
+                "x": "救急医療分野では、読影支援AIに別途の報酬を適用する案も示された。7月に公表された健康保険審査評価院の委託研究は、常勤の読影専門医がいない救急医療機関や医療脆弱地で使われる読影支援AIについて、一定の条件を満たせば給付を適用する案を提案した。"
+              },
+              {
+                "t": "p",
+                "x": "コアラインソフトは、AVIEW NeuroCADの供給を通じて確保した医療機関ネットワークをもとに、救急医療AI事業を広げている。脳出血に続き、大動脈疾患向けの「AVIEW Aorta」、肺塞栓症向けの「AVIEW PE」、骨折向けの「AVIEW BoneFX」などへ製品群を拡大する計画だ。新規の医療機関に製品を供給すると同時に、既存の導入機関に別の製品を追加提供し、機関当たりの売上を伸ばす戦略である。"
+              },
+              {
+                "t": "p",
+                "x": "今年第3四半期までの国内累計売上は前年同期比30.9%増えた。実際の使用量に応じて料金を受け取る国内従量課金（PPU）の売上は同期間に61%増加した。同社は、海外ではドイツなど主要な肺がん検診事業で使用量ベースの売上を拡大し、国内では救急医療と一般健康診断を中心に反復使用の需要を確保する計画だと明らかにした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI读取心脏CT中的肝脏\n预警心力衰竭风险",
-          "body": "常规钙化CT得出的AI肝脏评分在59,237名成人（包括低风险者）中提示心衰风险。",
-          "mini_headline": "心脏CT肝脏AI预警心衰",
+          "headline": "脑出血判读AI\n自费使用延长1年",
+          "body": "脑出血判读AI“AVIEW NeuroCAD”的非医保使用期限延长了1年。",
+          "mini_headline": "脑出血AI自费使用延期",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "根据Emory University牵头的一项涉及逾59,000名成人的新研究，一款分析常规心脏扫描中肝脏组织图像的AI工具识别出了心力衰竭发病风险较高的人群，其中包括一些原本会被视为低风险的人。"
+                "x": "【Dailypharm记者Hwang Byung-woo】Coreline Soft表示，其脑出血判读辅助软件“AVIEW NeuroCAD”的非医保使用期限已延长1年。"
               },
               {
                 "t": "p",
-                "x": "研究人员开发了Liver Radiomics Score（LRS），利用AI分析冠状动脉钙化（CAC）CT扫描中所拍摄肝脏部分的954项影像特征。该评分基于University Hospitals的CLARIFY项目中逾9,000名参与者训练，并在59,237人中进行评估，其中包括Houston Methodist的13,209名患者组成的外部队列。"
+                "x": "原定于今年年底结束的使用期限得到延长，引进该产品的医疗机构在2027年仍可按非医保项目收费。"
               },
               {
                 "t": "p",
-                "x": "发表在European Heart Journal上的研究结果显示，未检测到冠状动脉钙化但肝脏评分高的人，发生心力衰竭的风险为2.44倍。"
+                "x": "AVIEW NeuroCAD可从未使用造影剂的脑部计算机断层扫描（CT）影像中分析有无脑出血及出血量，并给出判读优先顺序。该产品于2023年经创新医疗器械综合审查与评估，被选定为创新医疗技术。2024年4月收到韩国保健医疗研究院（NECA）创新医疗技术使用申报结果通知后，引进机构即可进行非医保收费。"
               },
               {
                 "t": "p",
-                "x": "“每一次CT扫描捕获的信息都远多于我们目前所利用的，而AI让我们能够在不增加患者费用的情况下提取这些价值，”首席研究员Dr. Gourav Modanwal说。他提醒，仍需前瞻性研究证明更早识别能否减少住院和费用。"
+                "x": "据该公司介绍，2024年5月开始收费后的前9个月累计使用量为1万例。近期年使用量约为6万例，按月平均计算约为收费初期的4.5倍。仁济大学一山白医院、龟尾车医院、世宗忠南大学医院、三育釜山医院等已引进该产品。公司认为，此次延期可在维持现有收入基础的同时，继续积累可用于正式纳入医保的真实世界证据。"
+              },
+              {
+                "t": "p",
+                "x": "据韩国保健医疗研究院统计，截至今年9月，47项创新医疗技术在2586家医疗机构得到应用，其中22项正在开展临床研究。"
+              },
+              {
+                "t": "p",
+                "x": "该院在11月的圆桌会议上提出，建立多家医疗机构参与的登记体系（注册库），并将实际诊疗中获得的证据用于技术再评估和医保决策。随着今年1月“市场即时准入医疗技术制度”实施、市场准入程序得到简化，如何在准入后证明临床与经济价值成为新的课题。"
+              },
+              {
+                "t": "p",
+                "x": "在急诊医疗领域，也有人提出为判读辅助AI单独给予补偿。7月公布的健康保险审查评价院委托研究建议，对于没有全职判读专科医生的急诊医疗机构和医疗薄弱地区所使用的判读辅助AI，在满足一定条件时纳入医保。"
+              },
+              {
+                "t": "p",
+                "x": "Coreline Soft以供应AVIEW NeuroCAD所积累的医疗机构网络为基础，正在扩大急诊医疗AI业务。继脑出血之后，公司计划将产品线扩展至用于主动脉疾病的“AVIEW Aorta”、用于肺栓塞的“AVIEW PE”和用于骨折的“AVIEW BoneFX”等。其策略是在向新医疗机构供货的同时，向现有客户机构追加提供其他产品，以提高单个机构的收入。"
+              },
+              {
+                "t": "p",
+                "x": "今年前3季度国内累计收入同比增长30.9%。按实际使用量收费的国内按次付费（PPU）收入同期增长61%。公司表示，海外将在德国等主要肺癌筛查项目中扩大基于使用量的收入，国内则以急诊医疗和一般健康体检为中心，确保重复使用需求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Leer el hígado en la CT con AI\nanticipa insuficiencia cardiaca",
-          "body": "Un índice hepático por AI en CT de calcio marcó riesgo de fallo cardiaco en 59,237 adultos, incluso de bajo riesgo.",
-          "mini_headline": "La AI del hígado en la CT cardiaca alerta de insuficiencia",
+          "headline": "AI de hemorragia cerebral:\n1 año más fuera de cobertura",
+          "body": "El periodo de uso sin cobertura del seguro de AVIEW NeuroCAD, una AI que lee hemorragias cerebrales, se amplió 1 año.",
+          "mini_headline": "AI de hemorragia cerebral: prórroga",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "Una herramienta de AI que analiza imágenes del tejido hepático captadas en exploraciones cardiacas rutinarias identificó a personas con mayor riesgo de desarrollar insuficiencia cardiaca, incluidas algunas que de otro modo se habrían considerado de bajo riesgo, según un nuevo estudio con más de 59,000 adultos dirigido por Emory University."
+                "x": "[Dailypharm, periodista Hwang Byung-woo] Coreline Soft informó que el periodo de uso sin cobertura del seguro de su software de apoyo a la lectura de hemorragias cerebrales 'AVIEW NeuroCAD' se ha ampliado 1 año."
               },
               {
                 "t": "p",
-                "x": "Los investigadores desarrollaron un Liver Radiomics Score (LRS) que usa AI para analizar 954 rasgos de imagen de la porción del hígado captada en las CT de calcio en arterias coronarias (CAC). Entrenado con más de 9,000 participantes del programa CLARIFY de University Hospitals, se evaluó en 59,237 personas, incluida una cohorte externa de 13,209 pacientes de Houston Methodist."
+                "x": "El periodo de uso, que debía terminar a finales de este año, se ha prolongado, por lo que los centros médicos que lo han adoptado podrán facturarlo fuera de cobertura también en 2027."
               },
               {
                 "t": "p",
-                "x": "Las personas sin calcio coronario detectable pero con una puntuación hepática alta tenían 2.44 veces el riesgo de desarrollar insuficiencia cardiaca, según los resultados publicados en el European Heart Journal."
+                "x": "AVIEW NeuroCAD analiza imágenes de tomografía computarizada (CT) cerebral sin contraste para detectar la presencia de hemorragia cerebral y su volumen, y sugiere la prioridad de lectura. En 2023 fue seleccionado como tecnología médica innovadora tras la revisión y evaluación integrada de dispositivos médicos innovadores. Después de recibir en abril de 2024 la notificación del resultado de la declaración de uso de tecnología médica innovadora del instituto coreano de evaluación sanitaria (NECA), los centros que lo adoptaron pudieron facturarlo fuera de cobertura."
               },
               {
                 "t": "p",
-                "x": "“Cada CT capta mucha más información de la que usamos actualmente, y la AI nos permite extraer ese valor sin coste adicional para el paciente”, dijo el investigador principal, el Dr. Gourav Modanwal, quien advierte que estudios prospectivos aún deben demostrar si la identificación temprana reduce las hospitalizaciones y los costes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
-          "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
-          "mini_headline": "심장 CT 간 AI가 심부전 경고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "x": "Según la empresa, el uso acumulado en los primeros 9 meses tras el inicio del cobro en mayo de 2024 fue de 10,000 casos. El uso anual reciente ronda los 60,000 casos, lo que, en promedio mensual, equivale a unas 4.5 veces el nivel de la fase inicial de pago. Lo han adoptado, entre otros, el Inje University Ilsan Paik Hospital, el Gumi Cha Hospital, el Sejong Chungnam National University Hospital y el Sahmyook Busan Hospital. La empresa prevé que la prórroga le permitirá mantener su base de ingresos actual y seguir acumulando evidencia de uso real para lograr la inclusión formal en el seguro de salud."
               },
               {
                 "t": "p",
-                "x": "Emory University가 이끈 성인 59,000명 이상 대상 연구에서, 일상적인 심장 검사 때 함께 찍힌 간 조직 영상을 AI 도구로 분석해 심부전 고위험군을 찾아냈다. 원래라면 저위험군으로 분류됐을 사람들도 여기에 들어 있었다."
+                "x": "Según el NECA, a septiembre de este año 47 tecnologías médicas innovadoras se utilizaban en 2586 centros médicos, y en 22 de ellas había estudios clínicos en curso."
               },
               {
                 "t": "p",
-                "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 잡힌 간 부위의 영상 특징 954개를 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 만들었다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함해 59,237명에게서 성능을 평가했다."
+                "x": "En una mesa redonda celebrada en noviembre, el instituto propuso crear un sistema de registro con la participación de varios centros médicos y usar la evidencia obtenida en la práctica clínica real para reevaluar tecnologías y decidir su cobertura. Con la entrada en vigor en enero de este año del 'sistema de tecnologías médicas de acceso inmediato al mercado', que simplificó los trámites de entrada, demostrar el valor clínico y económico tras la entrada se ha convertido en un reto."
               },
               {
                 "t": "p",
-                "x": "European Heart Journal에 실린 결과를 보면, 관상동맥 칼슘이 검출되지 않았어도 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
+                "x": "En el ámbito de la medicina de urgencias también se ha planteado una compensación específica para la AI de apoyo a la lectura. Un estudio encargado por el Servicio de Revisión y Evaluación del Seguro de Salud, publicado en julio, propuso aplicar la cobertura del seguro, si se cumplen ciertas condiciones, a la AI de apoyo a la lectura usada en centros de urgencias sin especialistas en lectura a tiempo completo y en zonas con escaso acceso a la atención médica."
               },
               {
                 "t": "p",
-                "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 조기 발견이 실제로 입원과 비용을 줄이는지는 아직 전향적 연구로 입증해야 한다며 신중한 입장을 보였다."
+                "x": "Coreline Soft está ampliando su negocio de AI para medicina de urgencias a partir de la red de centros médicos que obtuvo al suministrar AVIEW NeuroCAD. Tras la hemorragia cerebral, planea ampliar su gama con 'AVIEW Aorta' para enfermedades de la aorta, 'AVIEW PE' para la embolia pulmonar y 'AVIEW BoneFX' para fracturas. Su estrategia es aumentar los ingresos por centro suministrando productos a nuevos centros médicos y, al mismo tiempo, ofrecer productos adicionales a los centros que ya los han adoptado."
+              },
+              {
+                "t": "p",
+                "x": "Los ingresos nacionales acumulados hasta el Q3 de este año crecieron un 30.9% interanual. Los ingresos nacionales de pago por uso (PPU), que se cobran según el uso real, aumentaron un 61% en el mismo periodo. La empresa indicó que en el extranjero ampliará los ingresos basados en el uso en grandes programas de cribado de cáncer de pulmón, como el de Alemania, y que en el mercado nacional buscará asegurar una demanda de uso recurrente centrada en la medicina de urgencias y los chequeos generales."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "心臓CTの肝臓をAIが読み\n心不全リスクを察知",
-          "body": "通常の石灰化CTのAI肝臓スコアが、低リスク者を含む59,237人で心不全リスクを示した。",
-          "mini_headline": "心臓CTの肝臓AIが心不全を察知",
+        "en": {
+          "headline": "Brain-bleed AI non-covered\nbilling extended by 1 year",
+          "body": "Non-covered billing for AVIEW NeuroCAD, an AI that reads brain bleeds, has been extended by 1 year.",
+          "mini_headline": "Brain-bleed AI billing extended",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "Emory Universityが主導した59,000人超の成人を対象とする新研究によると、通常の心臓スキャンに写った肝臓組織の画像を解析するAIツールが、心不全を発症するリスクの高い人を特定した。その中には、本来なら低リスクとみなされていた人も含まれていた。"
+                "x": "[Dailypharm, reporter Hwang Byung-woo] Coreline Soft said the period during which its brain hemorrhage reading support software 'AVIEW NeuroCAD' can be billed as a non-covered service has been extended by 1 year."
               },
               {
                 "t": "p",
-                "x": "研究チームは、冠動脈石灰化(CAC)CTスキャンに写る肝臓部分から954の画像特徴をAIで解析するLiver Radiomics Score(LRS)を開発した。University HospitalsのCLARIFYプログラムの参加者9,000人超で学習し、Houston Methodistの患者13,209人の外部コホートを含む59,237人で評価した。"
+                "x": "The usage period, which had been set to end at the close of this year, has been extended, so hospitals that have adopted the software can bill it as a non-covered service in 2027 as well."
               },
               {
                 "t": "p",
-                "x": "European Heart Journalに掲載された結果によると、冠動脈石灰化が検出されなくても肝臓スコアが高い人は、心不全を発症するリスクが2.44倍だった。"
+                "x": "AVIEW NeuroCAD analyzes non-contrast brain computed tomography (CT) images for the presence and volume of hemorrhage and suggests reading priority. In 2023 it was selected as an innovative medical technology after the integrated review and evaluation for innovative medical devices. After it received notice in April 2024 of the result of its innovative medical technology use report from the National Evidence-based Healthcare Collaborating Agency (NECA), adopting hospitals were able to bill it as a non-covered service."
               },
               {
                 "t": "p",
-                "x": "「すべてのCTスキャンは、現在私たちが使っているよりはるかに多くの情報を捉えている。AIを使えば、患者に追加費用をかけずにその価値を引き出せる」と筆頭研究者のDr. Gourav Modanwalは述べた。一方で、早期の特定が入院や費用を減らすかどうかは、前向き研究でなお示す必要があると注意を促している。"
+                "x": "According to the company, cumulative usage in the first 9 months after it became a paid service in May 2024 was 10,000 cases. Recent annual usage is about 60,000 cases, which on a monthly-average basis is about 4.5 times the level of the early paid period. Inje University Ilsan Paik Hospital, Gumi Cha Hospital, Sejong Chungnam National University Hospital and Sahmyook Busan Hospital are among the adopters. The company expects the extension to let it keep its existing revenue base while continuing to build real-world evidence for formal listing under national health insurance."
+              },
+              {
+                "t": "p",
+                "x": "According to NECA, as of September this year 47 innovative medical technologies were in use at 2586 medical institutions, and 22 of them were undergoing clinical studies."
+              },
+              {
+                "t": "p",
+                "x": "At a roundtable last November, the agency proposed building a registry in which multiple medical institutions take part and using evidence gathered in real-world care for technology reassessment and coverage decisions. With the 'immediate market entry medical technology system' taking effect in January this year and simplifying market entry procedures, proving clinical and economic value after entry has emerged as a challenge."
+              },
+              {
+                "t": "p",
+                "x": "In emergency medicine, a proposal to provide separate compensation for reading support AI has also been put forward. A commissioned study by the Health Insurance Review and Assessment Service released last July proposed extending insurance coverage, when certain conditions are met, to reading support AI used at emergency medical institutions without full-time reading specialists and in medically underserved areas."
+              },
+              {
+                "t": "p",
+                "x": "Coreline Soft is expanding its emergency medicine AI business on the strength of the network of medical institutions it built by supplying AVIEW NeuroCAD. Following brain hemorrhage, it plans to widen its product line to 'AVIEW Aorta' for aortic disease, 'AVIEW PE' for pulmonary embolism and 'AVIEW BoneFX' for fractures. Its strategy is to raise revenue per institution by supplying products to new medical institutions while also providing additional products to existing adopters."
+              },
+              {
+                "t": "p",
+                "x": "Cumulative domestic revenue through Q3 this year rose 30.9% from a year earlier. Domestic pay-per-use (PPU) revenue, charged according to actual usage, rose 61% over the same period. The company said that overseas it plans to grow usage-based revenue in major lung cancer screening programs, including in Germany, and at home to secure repeat-use demand centered on emergency medicine and general health checkups."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "脳出血読影AI\n保険外使用を1年延長",
+          "body": "脳出血読影AI「AVIEW NeuroCAD」の保険適用外での使用期間が1年延長された。",
+          "mini_headline": "脳出血AIの保険外使用を延長",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
+              },
+              {
+                "t": "p",
+                "x": "[デイリーファーム=ファン・ビョンウ記者] コアラインソフトは、脳出血読影支援ソフトウェア「AVIEW NeuroCAD」の非給付（保険適用外）での使用期間が1年延長されたと明らかにした。"
+              },
+              {
+                "t": "p",
+                "x": "今年末で終了する予定だった使用期間が延びたことで、導入医療機関は2027年も非給付で請求できるようになった。"
+              },
+              {
+                "t": "p",
+                "x": "AVIEW NeuroCADは、造影剤を使わない脳のコンピューター断層撮影（CT）画像から脳出血の有無と出血量を分析し、読影の優先順位を示す。2023年に革新医療機器の統合審査・評価を経て革新医療技術に選定された。2024年4月に韓国保健医療研究院（NECA）から革新医療技術の使用申告結果の通知を受けた後、導入医療機関で非給付請求が可能になった。"
+              },
+              {
+                "t": "p",
+                "x": "同社によると、2024年5月の有料化後最初の9カ月間の累計使用件数は1万件だった。最近の年間使用件数は約6万件で、月平均に換算すると有料化初期の約4.5倍となる。仁済大学一山白病院、亀尾車病院、世宗忠南大学病院、三育釜山病院などが導入した。同社は今回の延長により、既存の売上基盤を維持しつつ、健康保険への正式収載に活用する実使用エビデンスを引き続き蓄積できるとみている。"
+              },
+              {
+                "t": "p",
+                "x": "韓国保健医療研究院によると、今年9月時点で革新医療技術47件が2586の医療機関で活用され、このうち臨床研究が進行中の技術は22件だった。"
+              },
+              {
+                "t": "p",
+                "x": "同研究院は11月の円卓会議で、複数の医療機関が参加する登録体制（レジストリ）を構築し、実際の診療で得た根拠を技術の再評価や給付決定に活用する案を提案した。今年1月に「市場即時参入医療技術制度」が施行され、市場参入の手続きが簡素化されたことで、参入後に臨床的・経済的価値を証明することが課題として浮上した。"
+              },
+              {
+                "t": "p",
+                "x": "救急医療分野では、読影支援AIに別途の報酬を適用する案も示された。7月に公表された健康保険審査評価院の委託研究は、常勤の読影専門医がいない救急医療機関や医療脆弱地で使われる読影支援AIについて、一定の条件を満たせば給付を適用する案を提案した。"
+              },
+              {
+                "t": "p",
+                "x": "コアラインソフトは、AVIEW NeuroCADの供給を通じて確保した医療機関ネットワークをもとに、救急医療AI事業を広げている。脳出血に続き、大動脈疾患向けの「AVIEW Aorta」、肺塞栓症向けの「AVIEW PE」、骨折向けの「AVIEW BoneFX」などへ製品群を拡大する計画だ。新規の医療機関に製品を供給すると同時に、既存の導入機関に別の製品を追加提供し、機関当たりの売上を伸ばす戦略である。"
+              },
+              {
+                "t": "p",
+                "x": "今年第3四半期までの国内累計売上は前年同期比30.9%増えた。実際の使用量に応じて料金を受け取る国内従量課金（PPU）の売上は同期間に61%増加した。同社は、海外ではドイツなど主要な肺がん検診事業で使用量ベースの売上を拡大し、国内では救急医療と一般健康診断を中心に反復使用の需要を確保する計画だと明らかにした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI读取心脏CT中的肝脏\n预警心力衰竭风险",
-          "body": "常规钙化CT得出的AI肝脏评分在59,237名成人（包括低风险者）中提示心衰风险。",
-          "mini_headline": "心脏CT肝脏AI预警心衰",
+          "headline": "脑出血判读AI\n自费使用延长1年",
+          "body": "脑出血判读AI“AVIEW NeuroCAD”的非医保使用期限延长了1年。",
+          "mini_headline": "脑出血AI自费使用延期",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "根据Emory University牵头的一项涉及逾59,000名成人的新研究，一款分析常规心脏扫描中肝脏组织图像的AI工具识别出了心力衰竭发病风险较高的人群，其中包括一些原本会被视为低风险的人。"
+                "x": "【Dailypharm记者Hwang Byung-woo】Coreline Soft表示，其脑出血判读辅助软件“AVIEW NeuroCAD”的非医保使用期限已延长1年。"
               },
               {
                 "t": "p",
-                "x": "研究人员开发了Liver Radiomics Score（LRS），利用AI分析冠状动脉钙化（CAC）CT扫描中所拍摄肝脏部分的954项影像特征。该评分基于University Hospitals的CLARIFY项目中逾9,000名参与者训练，并在59,237人中进行评估，其中包括Houston Methodist的13,209名患者组成的外部队列。"
+                "x": "原定于今年年底结束的使用期限得到延长，引进该产品的医疗机构在2027年仍可按非医保项目收费。"
               },
               {
                 "t": "p",
-                "x": "发表在European Heart Journal上的研究结果显示，未检测到冠状动脉钙化但肝脏评分高的人，发生心力衰竭的风险为2.44倍。"
+                "x": "AVIEW NeuroCAD可从未使用造影剂的脑部计算机断层扫描（CT）影像中分析有无脑出血及出血量，并给出判读优先顺序。该产品于2023年经创新医疗器械综合审查与评估，被选定为创新医疗技术。2024年4月收到韩国保健医疗研究院（NECA）创新医疗技术使用申报结果通知后，引进机构即可进行非医保收费。"
               },
               {
                 "t": "p",
-                "x": "“每一次CT扫描捕获的信息都远多于我们目前所利用的，而AI让我们能够在不增加患者费用的情况下提取这些价值，”首席研究员Dr. Gourav Modanwal说。他提醒，仍需前瞻性研究证明更早识别能否减少住院和费用。"
+                "x": "据该公司介绍，2024年5月开始收费后的前9个月累计使用量为1万例。近期年使用量约为6万例，按月平均计算约为收费初期的4.5倍。仁济大学一山白医院、龟尾车医院、世宗忠南大学医院、三育釜山医院等已引进该产品。公司认为，此次延期可在维持现有收入基础的同时，继续积累可用于正式纳入医保的真实世界证据。"
+              },
+              {
+                "t": "p",
+                "x": "据韩国保健医疗研究院统计，截至今年9月，47项创新医疗技术在2586家医疗机构得到应用，其中22项正在开展临床研究。"
+              },
+              {
+                "t": "p",
+                "x": "该院在11月的圆桌会议上提出，建立多家医疗机构参与的登记体系（注册库），并将实际诊疗中获得的证据用于技术再评估和医保决策。随着今年1月“市场即时准入医疗技术制度”实施、市场准入程序得到简化，如何在准入后证明临床与经济价值成为新的课题。"
+              },
+              {
+                "t": "p",
+                "x": "在急诊医疗领域，也有人提出为判读辅助AI单独给予补偿。7月公布的健康保险审查评价院委托研究建议，对于没有全职判读专科医生的急诊医疗机构和医疗薄弱地区所使用的判读辅助AI，在满足一定条件时纳入医保。"
+              },
+              {
+                "t": "p",
+                "x": "Coreline Soft以供应AVIEW NeuroCAD所积累的医疗机构网络为基础，正在扩大急诊医疗AI业务。继脑出血之后，公司计划将产品线扩展至用于主动脉疾病的“AVIEW Aorta”、用于肺栓塞的“AVIEW PE”和用于骨折的“AVIEW BoneFX”等。其策略是在向新医疗机构供货的同时，向现有客户机构追加提供其他产品，以提高单个机构的收入。"
+              },
+              {
+                "t": "p",
+                "x": "今年前3季度国内累计收入同比增长30.9%。按实际使用量收费的国内按次付费（PPU）收入同期增长61%。公司表示，海外将在德国等主要肺癌筛查项目中扩大基于使用量的收入，国内则以急诊医疗和一般健康体检为中心，确保重复使用需求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Leer el hígado en la CT con AI\nanticipa insuficiencia cardiaca",
-          "body": "Un índice hepático por AI en CT de calcio marcó riesgo de fallo cardiaco en 59,237 adultos, incluso de bajo riesgo.",
-          "mini_headline": "La AI del hígado en la CT cardiaca alerta de insuficiencia",
+          "headline": "AI de hemorragia cerebral:\n1 año más fuera de cobertura",
+          "body": "El periodo de uso sin cobertura del seguro de AVIEW NeuroCAD, una AI que lee hemorragias cerebrales, se amplió 1 año.",
+          "mini_headline": "AI de hemorragia cerebral: prórroga",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
               },
               {
                 "t": "p",
-                "x": "Una herramienta de AI que analiza imágenes del tejido hepático captadas en exploraciones cardiacas rutinarias identificó a personas con mayor riesgo de desarrollar insuficiencia cardiaca, incluidas algunas que de otro modo se habrían considerado de bajo riesgo, según un nuevo estudio con más de 59,000 adultos dirigido por Emory University."
+                "x": "[Dailypharm, periodista Hwang Byung-woo] Coreline Soft informó que el periodo de uso sin cobertura del seguro de su software de apoyo a la lectura de hemorragias cerebrales 'AVIEW NeuroCAD' se ha ampliado 1 año."
               },
               {
                 "t": "p",
-                "x": "Los investigadores desarrollaron un Liver Radiomics Score (LRS) que usa AI para analizar 954 rasgos de imagen de la porción del hígado captada en las CT de calcio en arterias coronarias (CAC). Entrenado con más de 9,000 participantes del programa CLARIFY de University Hospitals, se evaluó en 59,237 personas, incluida una cohorte externa de 13,209 pacientes de Houston Methodist."
+                "x": "El periodo de uso, que debía terminar a finales de este año, se ha prolongado, por lo que los centros médicos que lo han adoptado podrán facturarlo fuera de cobertura también en 2027."
               },
               {
                 "t": "p",
-                "x": "Las personas sin calcio coronario detectable pero con una puntuación hepática alta tenían 2.44 veces el riesgo de desarrollar insuficiencia cardiaca, según los resultados publicados en el European Heart Journal."
+                "x": "AVIEW NeuroCAD analiza imágenes de tomografía computarizada (CT) cerebral sin contraste para detectar la presencia de hemorragia cerebral y su volumen, y sugiere la prioridad de lectura. En 2023 fue seleccionado como tecnología médica innovadora tras la revisión y evaluación integrada de dispositivos médicos innovadores. Después de recibir en abril de 2024 la notificación del resultado de la declaración de uso de tecnología médica innovadora del instituto coreano de evaluación sanitaria (NECA), los centros que lo adoptaron pudieron facturarlo fuera de cobertura."
               },
               {
                 "t": "p",
-                "x": "“Cada CT capta mucha más información de la que usamos actualmente, y la AI nos permite extraer ese valor sin coste adicional para el paciente”, dijo el investigador principal, el Dr. Gourav Modanwal, quien advierte que estudios prospectivos aún deben demostrar si la identificación temprana reduce las hospitalizaciones y los costes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "심장 CT로 간 읽는 AI\n심부전 위험 짚는다",
-          "body": "칼슘 CT로 본 AI 간 점수가 성인 59,237명의 심부전 위험을 짚었다.",
-          "mini_headline": "심장 CT 간 AI가 심부전 경고",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1349766206.jpg"
+                "x": "Según la empresa, el uso acumulado en los primeros 9 meses tras el inicio del cobro en mayo de 2024 fue de 10,000 casos. El uso anual reciente ronda los 60,000 casos, lo que, en promedio mensual, equivale a unas 4.5 veces el nivel de la fase inicial de pago. Lo han adoptado, entre otros, el Inje University Ilsan Paik Hospital, el Gumi Cha Hospital, el Sejong Chungnam National University Hospital y el Sahmyook Busan Hospital. La empresa prevé que la prórroga le permitirá mantener su base de ingresos actual y seguir acumulando evidencia de uso real para lograr la inclusión formal en el seguro de salud."
               },
               {
                 "t": "p",
-                "x": "Emory University가 이끈 성인 59,000명 이상 대상 새 연구에 따르면, 일상적인 심장 검사에서 찍힌 간 조직 영상을 분석하는 AI 도구가 심부전 위험이 높은 사람들을 찾아냈다. 여기에는 원래라면 저위험군으로 분류됐을 사람들도 포함됐다."
+                "x": "Según el NECA, a septiembre de este año 47 tecnologías médicas innovadoras se utilizaban en 2586 centros médicos, y en 22 de ellas había estudios clínicos en curso."
               },
               {
                 "t": "p",
-                "x": "연구진은 관상동맥 칼슘(CAC) CT 영상에 함께 찍힌 간 부위에서 954개 영상 특징을 AI로 분석하는 간 라디오믹스 점수(Liver Radiomics Score, LRS)를 개발했다. University Hospitals의 CLARIFY 프로그램 참가자 9,000명 이상으로 학습시킨 뒤, Houston Methodist 환자 13,209명의 외부 코호트를 포함한 59,237명을 대상으로 평가했다."
+                "x": "En una mesa redonda celebrada en noviembre, el instituto propuso crear un sistema de registro con la participación de varios centros médicos y usar la evidencia obtenida en la práctica clínica real para reevaluar tecnologías y decidir su cobertura. Con la entrada en vigor en enero de este año del 'sistema de tecnologías médicas de acceso inmediato al mercado', que simplificó los trámites de entrada, demostrar el valor clínico y económico tras la entrada se ha convertido en un reto."
               },
               {
                 "t": "p",
-                "x": "European Heart Journal에 실린 결과에 따르면, 관상동맥 칼슘은 검출되지 않았지만 간 점수가 높은 사람은 심부전 발생 위험이 2.44배였다."
+                "x": "En el ámbito de la medicina de urgencias también se ha planteado una compensación específica para la AI de apoyo a la lectura. Un estudio encargado por el Servicio de Revisión y Evaluación del Seguro de Salud, publicado en julio, propuso aplicar la cobertura del seguro, si se cumplen ciertas condiciones, a la AI de apoyo a la lectura usada en centros de urgencias sin especialistas en lectura a tiempo completo y en zonas con escaso acceso a la atención médica."
               },
               {
                 "t": "p",
-                "x": "“모든 CT 촬영은 지금 우리가 쓰는 것보다 훨씬 많은 정보를 담고 있고, AI는 환자에게 추가 비용 없이 그 가치를 끌어낼 수 있게 해 준다”고 책임 연구자 Dr. Gourav Modanwal은 말했다. 다만 그는 조기 발견이 실제로 입원과 비용을 줄이는지는 전향적 연구로 아직 입증해야 한다고 신중한 입장을 밝혔다."
+                "x": "Coreline Soft está ampliando su negocio de AI para medicina de urgencias a partir de la red de centros médicos que obtuvo al suministrar AVIEW NeuroCAD. Tras la hemorragia cerebral, planea ampliar su gama con 'AVIEW Aorta' para enfermedades de la aorta, 'AVIEW PE' para la embolia pulmonar y 'AVIEW BoneFX' para fracturas. Su estrategia es aumentar los ingresos por centro suministrando productos a nuevos centros médicos y, al mismo tiempo, ofrecer productos adicionales a los centros que ya los han adoptado."
+              },
+              {
+                "t": "p",
+                "x": "Los ingresos nacionales acumulados hasta el Q3 de este año crecieron un 30.9% interanual. Los ingresos nacionales de pago por uso (PPU), que se cobran según el uso real, aumentaron un 61% en el mismo periodo. La empresa indicó que en el extranjero ampliará los ingresos basados en el uso en grandes programas de cribado de cáncer de pulmón, como el de Alemania, y que en el mercado nacional buscará asegurar una demanda de uso recurrente centrada en la medicina de urgencias y los chequeos generales."
               }
             ]
           }
@@ -1079,15 +1169,15 @@
       }
     },
     {
-      "id": "npj-ultrasound-llm-priors",
+      "id": "pacs-ai-six-sites",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "임상 메모에 흔들린\nLLMs 초음파 판독",
-      "body": "임상 문구에 같은 초음파의 GPT 판독 12,705건이 흔들리고 불확실성도 줄었다.",
-      "mini_headline": "메모에 흔들린 LLM 초음파 판독",
+      "headline": "여섯 병원이 나눈\n영상 AI 도입 교훈",
+      "body": "PACS-AI를 쓴 여섯 곳에서 영상 AI의 걸림돌은 통합과 피드백 수집이었다.",
+      "mini_headline": "영상 AI 현장 교훈",
       "tool": "Medicine",
       "source": "npj Digital Medicine",
-      "url": "https://www.nature.com/articles/s41746-026-03609-y",
+      "url": "https://www.nature.com/articles/s41746-026-03577-3",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -1095,149 +1185,77 @@
         "blocks": [
           {
             "t": "p",
-            "x": "영상이 그대로여도 함께 주어진 임상 텍스트에 따라 멀티모달 대규모 언어 모델의 초음파 해석이 달라질 수 있다. 연구진은 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했고, GPT 분석은 11개 조건에서 나온 출력 12,705건으로 이뤄졌다."
-          },
-          {
-            "t": "p",
-            "x": "GPT에서는 약한·강한 안심성 사전 정보가 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보가 21.0%와 54.2%를 바꿨다. 두 권위 조건은 모두 전체 프레임의 99.5%에서 불확실하던 CAMUS 출력을 확정 라벨로 돌려놨지만, 그렇다고 정확해진 것은 아니었다."
-          },
-          {
-            "t": "p",
-            "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서는 강한 안심 단서와 경고 단서가 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
-          },
-          {
-            "t": "p",
-            "x": "저자들은 이번 통제 실험 결과만으로 정확한 임상 맥락을 부적절하게 활용한다고 입증되지는 않는다고 밝혔다. 평가할 때는 진단 정확도와 함께 동반 텍스트에 얼마나 민감한지, 표현된 불확실성이나 판단 유보가 유지되는지도 봐야 한다고 덧붙였다."
+            "x": "개방형 자체 호스팅 플랫폼 PACS-AI로 영상 AI(imaging-AI)를 배치한 여섯 개 기관의 사례다. 모델 검증 외에도 통합, 자원 계획, 피드백 수집이 여전히 발목을 잡는다. 한 센터에서는 혈관조영 모델 아홉 개를 백그라운드로 돌렸는데, 2743건의 검사에서 모델 작업 7875건 중 7360건(93.5%)이 기대한 유한 정량 출력을 냈다. 모델별 준비 상태를 공개하고 운영상 실현 가능성과 임상 승인을 구분하는 것은 거버넌스 관행에 해당한다. 환자 결과에 미치는 영향은 아직 입증되지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Clinical notes sway how LLMs\nread the same ultrasound",
-          "body": "Clinical text changed GPT reads of identical ultrasound images across 12,705 outputs and muted its stated uncertainty.",
-          "mini_headline": "Notes sway LLM\nultrasound reads",
+          "headline": "Six hospitals share\nimaging AI lessons",
+          "body": "At six sites using open PACS-AI, integration and feedback capture constrained imaging AI alongside model validation.",
+          "mini_headline": "Imaging AI field lessons",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Clinical text may alter multimodal large language model interpretation of unchanged ultrasound images. The study evaluated 780 BUSI breast images and 375 CAMUS cardiac frames; the GPT analysis comprised 11 conditions and 12,705 outputs."
-              },
-              {
-                "t": "p",
-                "x": "In GPT, weak and strong reassuring priors changed 36.7% and 55.9% of BUSI labels, while weak and strong alarm priors changed 21.0% and 54.2%. Both authority conditions converted uncertain CAMUS outputs to definite labels in 99.5% of all frames, without ensuring correctness."
-              },
-              {
-                "t": "p",
-                "x": "In a DeepSeek replication against a matched neutral comparator, strong reassuring and alarm cues changed 30.6% and 80.4% of BUSI labels and 65.1% and 82.1% of CAMUS labels."
-              },
-              {
-                "t": "p",
-                "x": "The authors say these controlled findings do not establish inappropriate use of accurate clinical context, and that evaluation should assess sensitivity to accompanying text and preservation of expressed uncertainty or abstention alongside diagnostic accuracy."
+                "x": "We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform. Integration, resource planning and feedback capture remain constraints alongside model validation. At one center, nine angiography models ran in the background, with expected finite quantitative outputs present in 7360 of 7875 model jobs (93.5%) across 2743 studies. Publishing model-specific readiness and distinguishing operational feasibility from clinical authorization are governance practices; effects on patient outcomes remain unestablished."
               }
             ]
           }
         },
         "ko": {
-          "headline": "임상 메모에 흔들린\nLLMs 초음파 판독",
-          "body": "임상 문구에 같은 초음파의 GPT 판독 12,705건이 흔들리고 불확실성도 줄었다.",
-          "mini_headline": "메모에 흔들린 LLM 초음파 판독",
+          "headline": "여섯 병원이 나눈\n영상 AI 도입 교훈",
+          "body": "PACS-AI를 쓴 여섯 곳에서 영상 AI의 걸림돌은 통합과 피드백 수집이었다.",
+          "mini_headline": "영상 AI 현장 교훈",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "영상이 그대로여도 함께 주어진 임상 텍스트에 따라 멀티모달 대규모 언어 모델의 초음파 해석이 달라질 수 있다. 연구진은 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했고, GPT 분석은 11개 조건에서 나온 출력 12,705건으로 이뤄졌다."
-              },
-              {
-                "t": "p",
-                "x": "GPT에서는 약한·강한 안심성 사전 정보가 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보가 21.0%와 54.2%를 바꿨다. 두 권위 조건은 모두 전체 프레임의 99.5%에서 불확실하던 CAMUS 출력을 확정 라벨로 돌려놨지만, 그렇다고 정확해진 것은 아니었다."
-              },
-              {
-                "t": "p",
-                "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서는 강한 안심 단서와 경고 단서가 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 이번 통제 실험 결과만으로 정확한 임상 맥락을 부적절하게 활용한다고 입증되지는 않는다고 밝혔다. 평가할 때는 진단 정확도와 함께 동반 텍스트에 얼마나 민감한지, 표현된 불확실성이나 판단 유보가 유지되는지도 봐야 한다고 덧붙였다."
+                "x": "개방형 자체 호스팅 플랫폼 PACS-AI로 영상 AI(imaging-AI)를 배치한 여섯 개 기관의 사례다. 모델 검증 외에도 통합, 자원 계획, 피드백 수집이 여전히 발목을 잡는다. 한 센터에서는 혈관조영 모델 아홉 개를 백그라운드로 돌렸는데, 2743건의 검사에서 모델 작업 7875건 중 7360건(93.5%)이 기대한 유한 정량 출력을 냈다. 모델별 준비 상태를 공개하고 운영상 실현 가능성과 임상 승인을 구분하는 것은 거버넌스 관행에 해당한다. 환자 결과에 미치는 영향은 아직 입증되지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "臨床メモがLLMsの\n同じ超音波の読影を左右",
-          "body": "12,705件の出力で、臨床テキストが同一超音波のGPT読影を変え不確実性も薄めた。",
-          "mini_headline": "臨床メモがLLMの超音波読影を左右",
+          "headline": "六施設が共有する\n画像AI導入の教訓",
+          "body": "PACS-AIを使う六施設では、モデル検証に加え統合とフィードバック収集が制約だった。",
+          "mini_headline": "画像AI、現場の教訓",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "臨床テキストは、変化のない超音波画像に対するマルチモーダル大規模言語モデルの解釈を変える可能性がある。研究ではBUSIの乳房画像780枚とCAMUSの心臓フレーム375枚を評価し、GPTの解析は11条件、12,705件の出力で構成された。"
-              },
-              {
-                "t": "p",
-                "x": "GPTでは、弱い・強い安心方向の事前情報がBUSIラベルのそれぞれ36.7%と55.9%を、弱い・強い警告方向の事前情報が21.0%と54.2%を変えた。権威条件はいずれも、全フレームの99.5%で不確実なCAMUS出力を確定ラベルに変えたが、正確性は担保されなかった。"
-              },
-              {
-                "t": "p",
-                "x": "条件をそろえた中立比較群に対するDeepSeekでの再現では、強い安心・警告の手がかりがBUSIラベルの30.6%と80.4%、CAMUSラベルの65.1%と82.1%を変えた。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、これらの統制された結果は正確な臨床文脈の不適切な利用を立証するものではないとし、評価では診断精度とあわせて、付随テキストへの感受性と、表明された不確実性や判断保留が保たれるかを検証すべきだと述べている。"
+                "x": "オープンなセルフホスト型プラットフォームPACS-AIを用いた六施設での画像AI（imaging-AI）導入について述べる。モデル検証に加え、統合、リソース計画、フィードバック収集が引き続き制約となっている。ある施設では九つの血管造影モデルがバックグラウンドで稼働し、2743件の検査にわたる7875件のモデルジョブのうち7360件（93.5%）で想定どおりの有限な定量出力が得られた。モデルごとの準備状況の公開と、運用上の実現可能性と臨床上の承認の区別はガバナンス上の実践であり、患者転帰への効果は確立していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "临床备注左右LLMs\n对同一超声的判读",
-          "body": "在12,705条输出中，临床文本改变了GPT对同一超声图像的判读，并削弱其不确定性表达。",
-          "mini_headline": "临床备注左右LLM超声判读",
+          "headline": "六家医院分享\n影像AI落地经验",
+          "body": "在使用开放PACS-AI的六家机构中，除模型验证外，集成与反馈收集也制约着影像AI。",
+          "mini_headline": "影像AI实地经验",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "临床文本可能改变多模态大语言模型对未改变的超声图像的解读。该研究评估了780张BUSI乳腺图像和375帧CAMUS心脏图像；GPT分析包括11种条件和12,705条输出。"
-              },
-              {
-                "t": "p",
-                "x": "在GPT中，弱和强的安抚性先验分别改变了36.7%和55.9%的BUSI标签，弱和强的警示性先验分别改变了21.0%和54.2%。两种权威条件都在全部帧的99.5%中将不确定的CAMUS输出转为确定标签，但并不保证正确。"
-              },
-              {
-                "t": "p",
-                "x": "在以匹配的中性对照为参照的DeepSeek复现中，强安抚和强警示提示分别改变了30.6%和80.4%的BUSI标签，以及65.1%和82.1%的CAMUS标签。"
-              },
-              {
-                "t": "p",
-                "x": "作者表示，这些受控结果并不能证明对准确临床背景的使用不当；评估应在诊断准确性之外，同时考察模型对伴随文本的敏感性，以及是否保留所表达的不确定性或弃权。"
+                "x": "我们描述了在六家机构中借助开放、自托管平台PACS-AI部署影像AI（imaging-AI）的情况。除模型验证外，集成、资源规划和反馈收集仍是制约因素。在其中一家中心，九个血管造影模型在后台运行，在覆盖2743项检查的7875个模型任务中，有7360个（93.5%）产生了预期的有限定量输出。公开各模型的就绪情况、区分运营可行性与临床授权属于治理实践；对患者结局的影响尚未确立。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las notas clínicas alteran cómo\nlos LLMs leen la misma ecografía",
-          "body": "El texto clínico alteró las lecturas de GPT sobre ecografías idénticas en 12,705 salidas y atenuó su incertidumbre.",
-          "mini_headline": "Las notas alteran la lectura de ecografías por LLM",
+          "headline": "Seis hospitales comparten\nlecciones de AI en imagen",
+          "body": "En seis centros con PACS-AI abierto, la integración y la captura de retroalimentación limitaron la AI de imagen.",
+          "mini_headline": "Lecciones de AI en imagen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "El texto clínico puede alterar la interpretación que hace un modelo de lenguaje grande multimodal de imágenes de ecografía sin cambios. El estudio evaluó 780 imágenes mamarias de BUSI y 375 fotogramas cardiacos de CAMUS; el análisis de GPT abarcó 11 condiciones y 12,705 salidas."
-              },
-              {
-                "t": "p",
-                "x": "En GPT, la información previa tranquilizadora débil y fuerte cambió el 36.7% y el 55.9% de las etiquetas de BUSI, mientras que la información previa de alarma débil y fuerte cambió el 21.0% y el 54.2%. Ambas condiciones de autoridad convirtieron salidas inciertas de CAMUS en etiquetas definitivas en el 99.5% de todos los fotogramas, sin garantizar que fueran correctas."
-              },
-              {
-                "t": "p",
-                "x": "En una replicación con DeepSeek frente a un comparador neutro emparejado, las señales tranquilizadoras y de alarma fuertes cambiaron el 30.6% y el 80.4% de las etiquetas de BUSI y el 65.1% y el 82.1% de las de CAMUS."
-              },
-              {
-                "t": "p",
-                "x": "Los autores señalan que estos hallazgos controlados no demuestran un uso inapropiado de un contexto clínico preciso, y que la evaluación debería medir la sensibilidad al texto acompañante y la preservación de la incertidumbre expresada o la abstención, junto con la precisión diagnóstica."
+                "x": "Describimos el despliegue de AI de imagen (imaging-AI) en seis instituciones mediante PACS-AI, una plataforma abierta y autoalojada. La integración, la planificación de recursos y la captura de retroalimentación siguen siendo limitaciones, junto con la validación de modelos. En un centro, nueve modelos de angiografía se ejecutaron en segundo plano, con las salidas cuantitativas finitas esperadas presentes en 7360 de 7875 trabajos de modelo (93.5%) a lo largo de 2743 estudios. Publicar la preparación de cada modelo y distinguir la viabilidad operativa de la autorización clínica son prácticas de gobernanza; los efectos sobre los resultados de los pacientes siguen sin establecerse."
               }
             ]
           }
@@ -1245,105 +1263,57 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "임상 메모가 LLMs의\n같은 초음파 판독 흔든다",
-          "body": "임상 문구가 동일 초음파의 GPT 판독 12,705건을 흔들고 불확실성을 줄였다.",
-          "mini_headline": "메모에 흔들린 LLM 초음파 판독",
+          "headline": "여섯 병원이 나눈\n영상 AI 도입 교훈",
+          "body": "PACS-AI를 쓴 여섯 곳에서 통합과 피드백 수집이 영상 AI의 걸림돌이었다.",
+          "mini_headline": "영상 AI 현장 교훈",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "임상 텍스트는 변하지 않은 초음파 영상에 대한 멀티모달 대규모 언어 모델의 해석을 바꿀 수 있다. 연구는 BUSI 유방 영상 780장과 CAMUS 심장 프레임 375장을 평가했으며, GPT 분석은 11개 조건, 12,705건의 출력으로 구성됐다."
-              },
-              {
-                "t": "p",
-                "x": "GPT에서 약한·강한 안심성 사전 정보는 BUSI 라벨의 36.7%와 55.9%를, 약한·강한 경고성 사전 정보는 21.0%와 54.2%를 바꿨다. 두 권위 조건 모두 전체 프레임의 99.5%에서 불확실한 CAMUS 출력을 확정 라벨로 바꿨지만, 정확성을 보장하지는 않았다."
-              },
-              {
-                "t": "p",
-                "x": "대응 중립 비교군과 견준 DeepSeek 재현 실험에서 강한 안심 단서와 경고 단서는 BUSI 라벨의 30.6%와 80.4%, CAMUS 라벨의 65.1%와 82.1%를 바꿨다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 이번 통제된 결과가 정확한 임상 맥락을 부적절하게 활용한다는 것을 입증하지는 않는다며, 평가에서는 진단 정확도와 함께 동반 텍스트에 대한 민감도, 표현된 불확실성이나 판단 유보가 유지되는지를 살펴야 한다고 말한다."
+                "x": "개방형 자체 호스팅 플랫폼인 PACS-AI를 활용한 여섯 개 기관의 영상 AI(imaging-AI) 배치 사례를 기술한다. 모델 검증과 함께 통합, 자원 계획, 피드백 수집이 여전히 제약 요인으로 남아 있다. 한 센터에서는 혈관조영 모델 아홉 개가 백그라운드에서 돌아갔고, 2743건의 검사에 걸친 모델 작업 7875건 중 7360건(93.5%)에서 기대한 유한 정량 출력이 나왔다. 모델별 준비 상태를 공개하고 운영상 실현 가능성과 임상 승인을 구분하는 것은 거버넌스 관행이며, 환자 결과에 미치는 영향은 아직 입증되지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "臨床メモがLLMsの\n同じ超音波の読影を左右",
-          "body": "12,705件の出力で、臨床テキストが同一超音波のGPT読影を変え不確実性も薄めた。",
-          "mini_headline": "臨床メモがLLMの超音波読影を左右",
+          "headline": "六施設が共有する\n画像AI導入の教訓",
+          "body": "PACS-AIを使う六施設では、モデル検証に加え統合とフィードバック収集が制約だった。",
+          "mini_headline": "画像AI、現場の教訓",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "臨床テキストは、変化のない超音波画像に対するマルチモーダル大規模言語モデルの解釈を変える可能性がある。研究ではBUSIの乳房画像780枚とCAMUSの心臓フレーム375枚を評価し、GPTの解析は11条件、12,705件の出力で構成された。"
-              },
-              {
-                "t": "p",
-                "x": "GPTでは、弱い・強い安心方向の事前情報がBUSIラベルのそれぞれ36.7%と55.9%を、弱い・強い警告方向の事前情報が21.0%と54.2%を変えた。権威条件はいずれも、全フレームの99.5%で不確実なCAMUS出力を確定ラベルに変えたが、正確性は担保されなかった。"
-              },
-              {
-                "t": "p",
-                "x": "条件をそろえた中立比較群に対するDeepSeekでの再現では、強い安心・警告の手がかりがBUSIラベルの30.6%と80.4%、CAMUSラベルの65.1%と82.1%を変えた。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、これらの統制された結果は正確な臨床文脈の不適切な利用を立証するものではないとし、評価では診断精度とあわせて、付随テキストへの感受性と、表明された不確実性や判断保留が保たれるかを検証すべきだと述べている。"
+                "x": "オープンなセルフホスト型プラットフォームPACS-AIを用いた六施設での画像AI（imaging-AI）導入について述べる。モデル検証に加え、統合、リソース計画、フィードバック収集が引き続き制約となっている。ある施設では九つの血管造影モデルがバックグラウンドで稼働し、2743件の検査にわたる7875件のモデルジョブのうち7360件（93.5%）で想定どおりの有限な定量出力が得られた。モデルごとの準備状況の公開と、運用上の実現可能性と臨床上の承認の区別はガバナンス上の実践であり、患者転帰への効果は確立していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "临床备注左右LLMs\n对同一超声的判读",
-          "body": "在12,705条输出中，临床文本改变了GPT对同一超声图像的判读，并削弱其不确定性表达。",
-          "mini_headline": "临床备注左右LLM超声判读",
+          "headline": "六家医院分享\n影像AI落地经验",
+          "body": "在使用开放PACS-AI的六家机构中，除模型验证外，集成与反馈收集也制约着影像AI。",
+          "mini_headline": "影像AI实地经验",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "临床文本可能改变多模态大语言模型对未改变的超声图像的解读。该研究评估了780张BUSI乳腺图像和375帧CAMUS心脏图像；GPT分析包括11种条件和12,705条输出。"
-              },
-              {
-                "t": "p",
-                "x": "在GPT中，弱和强的安抚性先验分别改变了36.7%和55.9%的BUSI标签，弱和强的警示性先验分别改变了21.0%和54.2%。两种权威条件都在全部帧的99.5%中将不确定的CAMUS输出转为确定标签，但并不保证正确。"
-              },
-              {
-                "t": "p",
-                "x": "在以匹配的中性对照为参照的DeepSeek复现中，强安抚和强警示提示分别改变了30.6%和80.4%的BUSI标签，以及65.1%和82.1%的CAMUS标签。"
-              },
-              {
-                "t": "p",
-                "x": "作者表示，这些受控结果并不能证明对准确临床背景的使用不当；评估应在诊断准确性之外，同时考察模型对伴随文本的敏感性，以及是否保留所表达的不确定性或弃权。"
+                "x": "我们描述了在六家机构中借助开放、自托管平台PACS-AI部署影像AI（imaging-AI）的情况。除模型验证外，集成、资源规划和反馈收集仍是制约因素。在其中一家中心，九个血管造影模型在后台运行，在覆盖2743项检查的7875个模型任务中，有7360个（93.5%）产生了预期的有限定量输出。公开各模型的就绪情况、区分运营可行性与临床授权属于治理实践；对患者结局的影响尚未确立。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las notas clínicas alteran cómo\nlos LLMs leen la misma ecografía",
-          "body": "El texto clínico alteró las lecturas de GPT sobre ecografías idénticas en 12,705 salidas y atenuó su incertidumbre.",
-          "mini_headline": "Las notas alteran la lectura de ecografías por LLM",
+          "headline": "Seis hospitales comparten\nlecciones de AI en imagen",
+          "body": "En seis centros con PACS-AI abierto, la integración y la captura de retroalimentación limitaron la AI de imagen.",
+          "mini_headline": "Lecciones de AI en imagen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "El texto clínico puede alterar la interpretación que hace un modelo de lenguaje grande multimodal de imágenes de ecografía sin cambios. El estudio evaluó 780 imágenes mamarias de BUSI y 375 fotogramas cardiacos de CAMUS; el análisis de GPT abarcó 11 condiciones y 12,705 salidas."
-              },
-              {
-                "t": "p",
-                "x": "En GPT, la información previa tranquilizadora débil y fuerte cambió el 36.7% y el 55.9% de las etiquetas de BUSI, mientras que la información previa de alarma débil y fuerte cambió el 21.0% y el 54.2%. Ambas condiciones de autoridad convirtieron salidas inciertas de CAMUS en etiquetas definitivas en el 99.5% de todos los fotogramas, sin garantizar que fueran correctas."
-              },
-              {
-                "t": "p",
-                "x": "En una replicación con DeepSeek frente a un comparador neutro emparejado, las señales tranquilizadoras y de alarma fuertes cambiaron el 30.6% y el 80.4% de las etiquetas de BUSI y el 65.1% y el 82.1% de las de CAMUS."
-              },
-              {
-                "t": "p",
-                "x": "Los autores señalan que estos hallazgos controlados no demuestran un uso inapropiado de un contexto clínico preciso, y que la evaluación debería medir la sensibilidad al texto acompañante y la preservación de la incertidumbre expresada o la abstención, junto con la precisión diagnóstica."
+                "x": "Describimos el despliegue de AI de imagen (imaging-AI) en seis instituciones mediante PACS-AI, una plataforma abierta y autoalojada. La integración, la planificación de recursos y la captura de retroalimentación siguen siendo limitaciones, junto con la validación de modelos. En un centro, nueve modelos de angiografía se ejecutaron en segundo plano, con las salidas cuantitativas finitas esperadas presentes en 7360 de 7875 trabajos de modelo (93.5%) a lo largo de 2743 estudios. Publicar la preparación de cada modelo y distinguir la viabilidad operativa de la autorización clínica son prácticas de gobernanza; los efectos sobre los resultados de los pacientes siguen sin establecerse."
               }
             ]
           }
@@ -1351,311 +1321,521 @@
       }
     },
     {
-      "id": "knowtex-trials-agent",
-      "source_lang": "en",
+      "id": "breast-pathology-genai-variance",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
-      "body": "Knowtex가 진료 현장에서 환자를 임상시험과 실시간 매칭하는 AI를 내놨다.",
-      "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+      "headline": "유방암 병리 AI\n모델마다 판독 달라",
+      "body": "상용 생성형 AI가 유방암 병리 판독에서 암 유형을 놓치거나 없는 소견을 냈다.",
+      "mini_headline": "유방암 AI 판독 제각각",
       "tool": "Medicine",
-      "source": "Fierce Healthcare",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
+      "source": "e-의료정보",
+      "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99517",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
+            "t": "p",
+            "x": "상용 생성형 인공지능(AI)이 유방암 병리 이미지를 분석하는 과정에서 모델마다 서로 다른 판독 양상을 보이는 것으로 나타났다. 정확도가 높은 모델에서도 특정 암 유형을 놓치거나 실제 존재하지 않는 병리 소견을 제시하는 사례가 확인돼, 현 단계에서는 독립적인 진단 도구로 활용하기 어렵다는 연구 결과가 나왔다."
+          },
+          {
             "t": "img",
-            "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+            "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+            "cap": "가톨릭대학교 인천성모병원 강영준 유방갑상선외과 교수"
           },
           {
             "t": "p",
-            "x": "인공지능 기업 Knowtex가 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별해 임상시험과 매칭하는 도구를 출시했다."
+            "x": "가톨릭대학교 인천성모병원 강영준 유방갑상선외과 교수 연구팀은 클로드(Claude) Sonnet 4.6, 제미나이(Gemini) 2.5 Pro, GPT-5.5 등 상용 멀티모달 대규모언어모델(LLM)의 유방암 병리 이미지 판독 성능을 비교 분석한 결과를 14일 발표했다."
           },
           {
             "t": "p",
-            "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 도중 환자를 진행 중인 임상시험과 연결한다. 경영진은 임상시험 환자 자동 선별·매칭용으로는 첫 AI 솔루션이라고 설명한다."
+            "x": "연구는 2019~2020년 인천성모병원에서 침윤성 유방암으로 진단받은 환자 427명의 병리 슬라이드를 대상으로 진행됐다. 연구진은 전체 조직 이미지와 확대 이미지를 포함한 약 7000장의 병리 이미지를 구축한 뒤 세 모델에 각각 환자별 판독을 수행하도록 했으며, 총 1281건의 결과를 병리 전문의 판독과 비교했다."
           },
           {
             "t": "p",
-            "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 돌아간다. 회사는 지역 종양학에서 출발해 지금은 플랫폼을 200개 넘는 진료과로 넓혔다."
+            "x": "분석 결과 AI는 단순한 정확도보다 오류의 방향성에서 차이를 보였다."
           },
           {
             "t": "p",
-            "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹 등 여러 고객사가 이 도구를 시범 운영 중이다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+            "x": "암 종류를 구분하는 정확도는 클로드가 87.4%로 가장 높았지만, 상대적으로 드문 유방암 사례 39건은 모두 다른 유형으로 분류했다. 암의 조직학적 등급을 평가하는 과정에서도 모델별 편향이 확인됐다. 클로드는 2등급, 제미나이는 3등급, GPT-5.5는 1등급으로 판정하는 경향을 보여 동일한 병변이라도 모델에 따라 결과가 달라질 수 있는 것으로 나타났다."
+          },
+          {
+            "t": "p",
+            "x": "병리 이미지에 존재하지 않는 소견을 생성하는 사례도 확인됐다. 림프혈관 침범이 없는 이미지에서 제미나이는 26건을 침범이 있는 것으로 해석했으며, 종양 조직 자체가 포함되지 않은 이미지에서도 AI는 15건 가운데 14건에서 암 등급을 제시했다. 연구진은 이 같은 결과가 생성형 AI의 특성상 사실과 다른 정보를 만들어내는 현상에 대한 검증 필요성을 보여주는 사례라고 설명했다."
+          },
+          {
+            "t": "p",
+            "x": "연구팀은 이번 분석이 AI 모델의 정확도 비교를 넘어 각 모델이 서로 다른 방식으로 오류를 만들어낼 수 있다는 점을 확인했다는 데 의미가 있다고 평가했다. 이에 따라 AI를 병리 진단에 활용하더라도 결과를 그대로 받아들이기보다 병리 전문의의 검증이 반드시 병행돼야 한다고 강조했다."
+          },
+          {
+            "t": "p",
+            "x": "강영준 교수는 \"상용 AI는 유방암 병리 판독 과정에서 모델마다 서로 다른 오류 양상을 보였고, 실제 존재하지 않는 병리 소견을 제시하는 경우도 확인됐다\"며 \"임상에서 AI를 활용하기 위해서는 충분한 검증이 선행돼야 하며, 최종 진단은 병리 전문의의 판단을 기반으로 이뤄져야 한다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "이번 연구 결과는 유방암 분야 국제학술지 'Breast Cancer Research(IF 6.2)'에 게재됐다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Knowtex agent matches patients\nto trials at the point of care",
-          "body": "Knowtex launched an AI tool that screens and matches patients to clinical trials in real time at the point of care.",
-          "mini_headline": "Knowtex AI matches\npatients to trials",
+        "ko": {
+          "headline": "유방암 병리 AI\n모델마다 판독 달라",
+          "body": "상용 생성형 AI가 유방암 병리 판독에서 암 유형을 놓치거나 없는 소견을 냈다.",
+          "mini_headline": "유방암 AI 판독 제각각",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "상용 생성형 인공지능(AI)이 유방암 병리 이미지를 분석하는 과정에서 모델마다 서로 다른 판독 양상을 보이는 것으로 나타났다. 정확도가 높은 모델에서도 특정 암 유형을 놓치거나 실제 존재하지 않는 병리 소견을 제시하는 사례가 확인돼, 현 단계에서는 독립적인 진단 도구로 활용하기 어렵다는 연구 결과가 나왔다."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "가톨릭대학교 인천성모병원 강영준 유방갑상선외과 교수"
               },
               {
                 "t": "p",
-                "x": "Artificial intelligence company Knowtex announced Wednesday the launch of a clinical trials tool that screens and matches patients in real time before or at the point of care."
+                "x": "가톨릭대학교 인천성모병원 강영준 유방갑상선외과 교수 연구팀은 클로드(Claude) Sonnet 4.6, 제미나이(Gemini) 2.5 Pro, GPT-5.5 등 상용 멀티모달 대규모언어모델(LLM)의 유방암 병리 이미지 판독 성능을 비교 분석한 결과를 14일 발표했다."
               },
               {
                 "t": "p",
-                "x": "Knowtex’s Clinical Trials Agent screens patients’ electronic health record (EHR) data against trial inclusion and exclusion criteria and can match patients to active clinical trials during visits. Executives say it is the first AI solution for auto-screening and matching patients in clinical trials."
+                "x": "연구는 2019~2020년 인천성모병원에서 침윤성 유방암으로 진단받은 환자 427명의 병리 슬라이드를 대상으로 진행됐다. 연구진은 전체 조직 이미지와 확대 이미지를 포함한 약 7000장의 병리 이미지를 구축한 뒤 세 모델에 각각 환자별 판독을 수행하도록 했으며, 총 1281건의 결과를 병리 전문의 판독과 비교했다."
               },
               {
                 "t": "p",
-                "x": "The tool runs on the same platform as Knowtex’s AI assistant for clinicians. The company initially focused on community oncology; its platform now extends across more than 200 specialties."
+                "x": "분석 결과 AI는 단순한 정확도보다 오류의 방향성에서 차이를 보였다."
               },
               {
                 "t": "p",
-                "x": "Several customers are piloting the tool, including a large multi-site community oncology practice in California. “In the last month, it screened more than 15,000 patients and identified more than 400 who were eligible for active trials,” said CTO and co-founder Jocelyn Kang."
+                "x": "암 종류를 구분하는 정확도는 클로드가 87.4%로 가장 높았지만, 상대적으로 드문 유방암 사례 39건은 모두 다른 유형으로 분류했다. 암의 조직학적 등급을 평가하는 과정에서도 모델별 편향이 확인됐다. 클로드는 2등급, 제미나이는 3등급, GPT-5.5는 1등급으로 판정하는 경향을 보여 동일한 병변이라도 모델에 따라 결과가 달라질 수 있는 것으로 나타났다."
+              },
+              {
+                "t": "p",
+                "x": "병리 이미지에 존재하지 않는 소견을 생성하는 사례도 확인됐다. 림프혈관 침범이 없는 이미지에서 제미나이는 26건을 침범이 있는 것으로 해석했으며, 종양 조직 자체가 포함되지 않은 이미지에서도 AI는 15건 가운데 14건에서 암 등급을 제시했다. 연구진은 이 같은 결과가 생성형 AI의 특성상 사실과 다른 정보를 만들어내는 현상에 대한 검증 필요성을 보여주는 사례라고 설명했다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 이번 분석이 AI 모델의 정확도 비교를 넘어 각 모델이 서로 다른 방식으로 오류를 만들어낼 수 있다는 점을 확인했다는 데 의미가 있다고 평가했다. 이에 따라 AI를 병리 진단에 활용하더라도 결과를 그대로 받아들이기보다 병리 전문의의 검증이 반드시 병행돼야 한다고 강조했다."
+              },
+              {
+                "t": "p",
+                "x": "강영준 교수는 \"상용 AI는 유방암 병리 판독 과정에서 모델마다 서로 다른 오류 양상을 보였고, 실제 존재하지 않는 병리 소견을 제시하는 경우도 확인됐다\"며 \"임상에서 AI를 활용하기 위해서는 충분한 검증이 선행돼야 하며, 최종 진단은 병리 전문의의 판단을 기반으로 이뤄져야 한다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "이번 연구 결과는 유방암 분야 국제학술지 'Breast Cancer Research(IF 6.2)'에 게재됐다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
-          "body": "Knowtex가 진료 현장에서 환자를 임상시험과 실시간 매칭하는 AI를 내놨다.",
-          "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+        "en": {
+          "headline": "Breast pathology AI reads\ndiffer from model to model",
+          "body": "In breast cancer pathology reads, commercial generative AI missed cancer types and reported absent findings.",
+          "mini_headline": "Breast cancer AI reads vary",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Commercial generative artificial intelligence (AI) showed different reading patterns from model to model when analyzing breast cancer pathology images. Even high-accuracy models missed certain cancer types or presented pathology findings that did not actually exist, and the study concluded that at this stage they are difficult to use as standalone diagnostic tools."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital"
               },
               {
                 "t": "p",
-                "x": "인공지능 기업 Knowtex가 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별해 임상시험과 매칭하는 도구를 출시했다."
+                "x": "A research team led by Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital announced on the 14th the results of a comparative analysis of how well commercial multimodal large language models (LLM), including Claude Sonnet 4.6, Gemini 2.5 Pro and GPT-5.5, read breast cancer pathology images."
               },
               {
                 "t": "p",
-                "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 도중 환자를 진행 중인 임상시험과 연결한다. 경영진은 임상시험 환자 자동 선별·매칭용으로는 첫 AI 솔루션이라고 설명한다."
+                "x": "The study covered pathology slides from 427 patients diagnosed with invasive breast cancer at Incheon St. Mary's Hospital in 2019–2020. The researchers built a set of about 7000 pathology images, including whole-tissue and magnified images, had each of the three models perform patient-level reads, and compared a total of 1281 results with pathologists' reads."
               },
               {
                 "t": "p",
-                "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 돌아간다. 회사는 지역 종양학에서 출발해 지금은 플랫폼을 200개 넘는 진료과로 넓혔다."
+                "x": "The analysis showed that the AI models differed more in the direction of their errors than in simple accuracy."
               },
               {
                 "t": "p",
-                "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹 등 여러 고객사가 이 도구를 시범 운영 중이다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+                "x": "Claude had the highest accuracy in distinguishing cancer types, at 87.4%, but classified all 39 relatively rare breast cancer cases as other types. Model-specific biases also appeared in assessing histologic grade. Claude tended to assign grade 2, Gemini grade 3 and GPT-5.5 grade 1, showing that the same lesion could get different results depending on the model."
+              },
+              {
+                "t": "p",
+                "x": "Cases of generating findings not present in the pathology images were also identified. On images without lymphovascular invasion, Gemini interpreted 26 cases as showing invasion, and even on images containing no tumor tissue at all, the AI gave a cancer grade in 14 of 15 cases. The researchers said the results show the need to check for generative AI's tendency to produce information that departs from the facts."
+              },
+              {
+                "t": "p",
+                "x": "The team said the analysis was significant in confirming, beyond a comparison of AI model accuracy, that each model can make errors in different ways. It stressed that even when AI is used in pathology diagnosis, its results should not be taken at face value and must always be verified by pathologists."
+              },
+              {
+                "t": "p",
+                "x": "\"Commercial AI showed different error patterns from model to model in breast cancer pathology reading, and we also found cases where it presented pathology findings that did not actually exist,\" Kang said. \"Sufficient validation must come first before AI is used in clinical practice, and the final diagnosis should be based on the pathologist's judgment.\""
+              },
+              {
+                "t": "p",
+                "x": "The findings were published in 'Breast Cancer Research (IF 6.2)', an international journal in the breast cancer field."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Knowtexのエージェント\n診療時に患者と治験を照合",
-          "body": "Knowtexは診療現場で患者を臨床試験とリアルタイムに照合するAIツールを投入した。",
-          "mini_headline": "Knowtex AIが患者と治験を照合",
+          "headline": "乳がん病理AI\nモデルで判読に差",
+          "body": "商用生成AIが乳がんの病理判読で、がんの種類を見逃したり存在しない所見を示したりした。",
+          "mini_headline": "乳がんAI判読、モデルごとに差",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "商用の生成人工知能（AI）が乳がんの病理画像を分析する際、モデルごとに異なる判読傾向を示すことが分かった。精度の高いモデルでも特定のがん種を見逃したり、実際には存在しない病理所見を示したりする例が確認され、現段階では独立した診断ツールとして使うのは難しいとする研究結果が出た。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "カトリック大学仁川聖母病院乳腺甲状腺外科のカン・ヨンジュン教授"
               },
               {
                 "t": "p",
-                "x": "人工知能企業のKnowtexは水曜日、診療前または診療現場で患者をリアルタイムにスクリーニングし、照合する臨床試験ツールの提供開始を発表した。"
+                "x": "カトリック大学仁川聖母病院乳腺甲状腺外科のカン・ヨンジュン教授の研究チームは、Claude Sonnet 4.6、Gemini 2.5 Pro、GPT-5.5など商用マルチモーダル大規模言語モデル（LLM）の乳がん病理画像の判読性能を比較分析した結果を14日に発表した。"
               },
               {
                 "t": "p",
-                "x": "KnowtexのClinical Trials Agentは、患者の電子健康記録(EHR)データを試験の選択・除外基準と照らし合わせてスクリーニングし、受診中に患者を実施中の臨床試験と照合できる。幹部によると、臨床試験における患者の自動スクリーニングと照合のための初のAIソリューションだという。"
+                "x": "研究は2019～2020年に仁川聖母病院で浸潤性乳がんと診断された患者427人の病理スライドを対象に行われた。研究チームは全組織画像と拡大画像を含む約7000枚の病理画像を構築し、三つのモデルにそれぞれ患者ごとの判読を行わせ、計1281件の結果を病理専門医の判読と比較した。"
               },
               {
                 "t": "p",
-                "x": "このツールは、Knowtexの臨床医向けAIアシスタントと同じプラットフォーム上で動作する。同社は当初、地域の腫瘍診療に注力していたが、現在のプラットフォームは200を超える診療科に広がっている。"
+                "x": "分析の結果、AIは単純な精度よりも誤りの方向性で違いを見せた。"
               },
               {
                 "t": "p",
-                "x": "カリフォルニア州の大規模な複数拠点の地域腫瘍診療グループを含む複数の顧客がツールを試験導入している。CTOで共同創業者のJocelyn Kangは「この一か月で15,000人超の患者をスクリーニングし、実施中の試験の適格者を400人以上特定した」と述べた。"
+                "x": "がんの種類を見分ける精度はClaudeが87.4%で最も高かったが、比較的まれな乳がん39例はすべて別の種類に分類した。がんの組織学的グレードの評価でもモデルごとの偏りが確認された。Claudeはグレード2、Geminiはグレード3、GPT-5.5はグレード1と判定する傾向があり、同じ病変でもモデルによって結果が変わりうることが示された。"
+              },
+              {
+                "t": "p",
+                "x": "病理画像に存在しない所見を生成する例も確認された。リンパ管侵襲のない画像で、Geminiは26件を侵襲ありと解釈し、腫瘍組織そのものが含まれない画像でも、AIは15件中14件でがんのグレードを示した。研究チームは、こうした結果は事実と異なる情報を生み出すという生成AIの特性について検証が必要であることを示す例だと説明した。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは、今回の分析がAIモデルの精度比較を超え、各モデルが異なる形で誤りを生じうることを確認した点に意義があると評価した。そのうえで、AIを病理診断に活用する場合でも、結果をそのまま受け入れるのではなく、病理専門医による検証を必ず併せて行うべきだと強調した。"
+              },
+              {
+                "t": "p",
+                "x": "カン教授は「商用AIは乳がんの病理判読でモデルごとに異なる誤りのパターンを示し、実際には存在しない病理所見を示すケースも確認された」とし、「臨床でAIを活用するには十分な検証が先行すべきで、最終診断は病理専門医の判断に基づいて行われるべきだ」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "今回の研究結果は、乳がん分野の国際学術誌『Breast Cancer Research（IF 6.2）』に掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Knowtex智能体\n在诊疗现场匹配临床试验",
-          "body": "Knowtex推出AI工具，可在诊疗现场实时筛选患者并匹配临床试验。",
-          "mini_headline": "Knowtex AI为患者匹配试验",
+          "headline": "乳腺癌病理AI\n不同模型判读各异",
+          "body": "商用生成式AI在乳腺癌病理判读中漏判癌症类型，还给出了并不存在的病理所见。",
+          "mini_headline": "乳腺癌AI判读各不相同",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "研究发现，商用生成式人工智能（AI）在分析乳腺癌病理图像时，不同模型呈现出不同的判读模式。即使是准确率较高的模型，也会漏掉特定癌症类型，或给出实际上并不存在的病理所见，研究结论认为现阶段难以将其作为独立诊断工具使用。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "天主教大学仁川圣母医院乳腺甲状腺外科教授Kang Young-jun"
               },
               {
                 "t": "p",
-                "x": "人工智能公司Knowtex周三宣布推出一款临床试验工具，可在诊疗前或诊疗现场实时筛选并匹配患者。"
+                "x": "天主教大学仁川圣母医院乳腺甲状腺外科教授Kang Young-jun的研究团队于14日公布了一项对比分析结果，比较了Claude Sonnet 4.6、Gemini 2.5 Pro、GPT-5.5等商用多模态大语言模型（LLM）判读乳腺癌病理图像的性能。"
               },
               {
                 "t": "p",
-                "x": "Knowtex的Clinical Trials Agent将患者的电子健康记录（EHR）数据与试验纳入和排除标准进行比对筛选，并可在就诊期间将患者与正在进行的临床试验匹配。公司高管称，这是首个用于临床试验患者自动筛选和匹配的AI解决方案。"
+                "x": "研究以2019~2020年在仁川圣母医院确诊为浸润性乳腺癌的427名患者的病理切片为对象。研究人员构建了约7000张病理图像，包括全组织图像和放大图像，让三个模型分别对每位患者进行判读，并将共计1281项结果与病理专科医生的判读进行比较。"
               },
               {
                 "t": "p",
-                "x": "该工具与Knowtex面向临床医生的AI助手运行在同一平台上。公司最初专注于社区肿瘤科，如今其平台已覆盖200多个专科。"
+                "x": "分析结果显示，AI之间的差异与其说体现在单纯的准确率上，不如说体现在错误的方向性上。"
               },
               {
                 "t": "p",
-                "x": "包括加利福尼亚州一家大型多地点社区肿瘤诊所在内的多家客户正在试用该工具。CTO兼联合创始人Jocelyn Kang说：“过去一个月里，它筛查了超过15,000名患者，并识别出400多名符合在研试验条件的患者。”"
+                "x": "在区分癌症类型方面，Claude的准确率最高，为87.4%，但它将39例相对罕见的乳腺癌病例全部归为其他类型。在评估癌症组织学分级时，也发现了各模型的偏向。Claude倾向于判定为2级，Gemini倾向于3级，GPT-5.5倾向于1级，表明即使是同一病灶，结果也可能因模型而异。"
+              },
+              {
+                "t": "p",
+                "x": "研究还发现了生成病理图像中并不存在的所见的情况。在没有淋巴血管侵犯的图像中，Gemini将26例解读为存在侵犯；在完全不含肿瘤组织的图像中，AI也在15例中的14例给出了癌症分级。研究人员表示，这些结果说明，生成式AI会生成与事实不符的信息，这一特性需要加以验证。"
+              },
+              {
+                "t": "p",
+                "x": "研究团队认为，此次分析的意义在于超越了AI模型准确率的比较，证实了各模型可能以不同方式产生错误。因此他们强调，即使将AI用于病理诊断，也不应直接采信结果，而必须同时由病理专科医生进行验证。"
+              },
+              {
+                "t": "p",
+                "x": "Kang Young-jun教授说：“商用AI在乳腺癌病理判读中，不同模型表现出不同的错误模式，也发现了给出实际并不存在的病理所见的情况。”他表示：“要在临床中使用AI，必须先进行充分验证，最终诊断应以病理专科医生的判断为基础。”"
+              },
+              {
+                "t": "p",
+                "x": "该研究结果已发表于乳腺癌领域国际学术期刊《Breast Cancer Research（IF 6.2）》。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Knowtex vincula\npacientes y ensayos en consulta",
-          "body": "Knowtex lanzó una herramienta de AI que criba y asigna pacientes a ensayos clínicos en tiempo real en la consulta.",
-          "mini_headline": "Knowtex AI vincula pacientes con ensayos",
+          "headline": "AI de patología mamaria:\ncada modelo lee distinto",
+          "body": "En lecturas de patología de cáncer de mama, la AI generativa comercial omitió tipos de cáncer e inventó hallazgos.",
+          "mini_headline": "AI y cáncer de mama: lecturas dispares",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "La inteligencia artificial (AI) generativa comercial mostró patrones de lectura distintos según el modelo al analizar imágenes de patología de cáncer de mama. Incluso los modelos más precisos pasaron por alto ciertos tipos de cáncer o presentaron hallazgos patológicos que en realidad no existían, por lo que, según el estudio, en la fase actual es difícil usarlos como herramientas de diagnóstico independientes."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "Kang Young-jun, profesor de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea"
               },
               {
                 "t": "p",
-                "x": "La empresa de inteligencia artificial Knowtex anunció el miércoles el lanzamiento de una herramienta de ensayos clínicos que criba y asigna pacientes en tiempo real antes de la consulta o durante ella."
+                "x": "El equipo del profesor Kang Young-jun, de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea, publicó el día 14 los resultados de un análisis comparativo del rendimiento de grandes modelos de lenguaje (LLM) multimodales comerciales, como Claude Sonnet 4.6, Gemini 2.5 Pro y GPT-5.5, en la lectura de imágenes de patología de cáncer de mama."
               },
               {
                 "t": "p",
-                "x": "El Clinical Trials Agent de Knowtex coteja los datos de la historia clínica electrónica (EHR) de los pacientes con los criterios de inclusión y exclusión de los ensayos y puede asignar pacientes a ensayos clínicos activos durante las visitas. Sus directivos afirman que es la primera solución de AI para el cribado y la asignación automáticos de pacientes en ensayos clínicos."
+                "x": "El estudio se basó en las preparaciones histológicas de 427 pacientes diagnosticadas de cáncer de mama invasivo en el Incheon St. Mary's Hospital en 2019-2020. Los investigadores reunieron unas 7000 imágenes de patología, incluidas imágenes de tejido completo y ampliadas, pidieron a cada uno de los tres modelos que realizara lecturas por paciente y compararon un total de 1281 resultados con las lecturas de patólogos."
               },
               {
                 "t": "p",
-                "x": "La herramienta funciona en la misma plataforma que el asistente de AI de Knowtex para clínicos. La empresa se centró inicialmente en la oncología comunitaria; su plataforma abarca ahora más de 200 especialidades."
+                "x": "El análisis mostró que la AI se diferenciaba más en la dirección de sus errores que en la precisión simple."
               },
               {
                 "t": "p",
-                "x": "Varios clientes están probando la herramienta, entre ellos una gran consulta de oncología comunitaria con varias sedes en California. “En el último mes, cribó a más de 15,000 pacientes e identificó a más de 400 que cumplían los requisitos para ensayos activos”, dijo Jocelyn Kang, CTO y cofundadora."
+                "x": "Claude tuvo la mayor precisión al distinguir tipos de cáncer, con un 87.4%, pero clasificó como otros tipos los 39 casos de cáncer de mama relativamente raros. También se detectaron sesgos propios de cada modelo al evaluar el grado histológico. Claude tendía a asignar el grado 2, Gemini el grado 3 y GPT-5.5 el grado 1, lo que indica que una misma lesión puede recibir resultados distintos según el modelo."
+              },
+              {
+                "t": "p",
+                "x": "También se identificaron casos en los que se generaron hallazgos inexistentes en las imágenes. En imágenes sin invasión linfovascular, Gemini interpretó 26 casos como invasión, e incluso en imágenes que no contenían tejido tumoral, la AI asignó un grado de cáncer en 14 de 15 casos. Los investigadores explicaron que estos resultados muestran la necesidad de verificar la tendencia de la AI generativa a producir información que no se ajusta a los hechos."
+              },
+              {
+                "t": "p",
+                "x": "El equipo consideró que el análisis es relevante porque, más allá de comparar la precisión de los modelos de AI, confirmó que cada modelo puede cometer errores de formas distintas. Por ello, subrayó que, aunque se use la AI en el diagnóstico patológico, sus resultados no deben aceptarse tal cual y siempre deben ir acompañados de la verificación de un patólogo."
+              },
+              {
+                "t": "p",
+                "x": "\"La AI comercial mostró patrones de error distintos según el modelo en la lectura de patología de cáncer de mama, y también se detectaron casos en los que presentó hallazgos patológicos que en realidad no existían\", dijo el profesor Kang. \"Para usar la AI en la práctica clínica debe realizarse antes una validación suficiente, y el diagnóstico final debe basarse en el criterio del patólogo\"."
+              },
+              {
+                "t": "p",
+                "x": "Los resultados se publicaron en la revista internacional de cáncer de mama 'Breast Cancer Research (IF 6.2)'."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Knowtex 에이전트,\n진료 현장서 임상시험 매칭",
-          "body": "Knowtex가 진료 현장에서 환자와 임상시험을 실시간 매칭하는 AI를 내놨다.",
-          "mini_headline": "Knowtex AI, 환자-임상시험 매칭",
+        "en": {
+          "headline": "Breast pathology AI reads\ndiffer from model to model",
+          "body": "In breast cancer pathology reads, commercial generative AI missed cancer types and reported absent findings.",
+          "mini_headline": "Breast cancer AI reads vary",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Commercial generative artificial intelligence (AI) showed different reading patterns from model to model when analyzing breast cancer pathology images. Even high-accuracy models missed certain cancer types or presented pathology findings that did not actually exist, and the study concluded that at this stage they are difficult to use as standalone diagnostic tools."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital"
               },
               {
                 "t": "p",
-                "x": "인공지능 기업 Knowtex는 수요일, 진료 전이나 진료 현장에서 환자를 실시간으로 선별하고 매칭하는 임상시험 도구를 출시했다고 발표했다."
+                "x": "A research team led by Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital announced on the 14th the results of a comparative analysis of how well commercial multimodal large language models (LLM), including Claude Sonnet 4.6, Gemini 2.5 Pro and GPT-5.5, read breast cancer pathology images."
               },
               {
                 "t": "p",
-                "x": "Knowtex의 Clinical Trials Agent는 환자의 전자건강기록(EHR) 데이터를 임상시험 선정·제외 기준과 대조해 선별하고, 진료 중에 환자를 진행 중인 임상시험과 매칭할 수 있다. 경영진은 이것이 임상시험 환자 자동 선별·매칭을 위한 첫 AI 솔루션이라고 말한다."
+                "x": "The study covered pathology slides from 427 patients diagnosed with invasive breast cancer at Incheon St. Mary's Hospital in 2019–2020. The researchers built a set of about 7000 pathology images, including whole-tissue and magnified images, had each of the three models perform patient-level reads, and compared a total of 1281 results with pathologists' reads."
               },
               {
                 "t": "p",
-                "x": "이 도구는 Knowtex의 임상의용 AI 어시스턴트와 같은 플랫폼에서 작동한다. 회사는 처음에 지역 종양학에 집중했으며, 현재 플랫폼은 200개 넘는 진료과로 확장됐다."
+                "x": "The analysis showed that the AI models differed more in the direction of their errors than in simple accuracy."
               },
               {
                 "t": "p",
-                "x": "캘리포니아의 대형 다기관 지역 종양학 진료 그룹을 비롯한 여러 고객사가 이 도구를 시범 운영하고 있다. CTO이자 공동 창업자인 Jocelyn Kang은 “지난 한 달 동안 15,000명 넘는 환자를 선별해 진행 중인 임상시험에 적합한 400명 이상을 찾아냈다”고 말했다."
+                "x": "Claude had the highest accuracy in distinguishing cancer types, at 87.4%, but classified all 39 relatively rare breast cancer cases as other types. Model-specific biases also appeared in assessing histologic grade. Claude tended to assign grade 2, Gemini grade 3 and GPT-5.5 grade 1, showing that the same lesion could get different results depending on the model."
+              },
+              {
+                "t": "p",
+                "x": "Cases of generating findings not present in the pathology images were also identified. On images without lymphovascular invasion, Gemini interpreted 26 cases as showing invasion, and even on images containing no tumor tissue at all, the AI gave a cancer grade in 14 of 15 cases. The researchers said the results show the need to check for generative AI's tendency to produce information that departs from the facts."
+              },
+              {
+                "t": "p",
+                "x": "The team said the analysis was significant in confirming, beyond a comparison of AI model accuracy, that each model can make errors in different ways. It stressed that even when AI is used in pathology diagnosis, its results should not be taken at face value and must always be verified by pathologists."
+              },
+              {
+                "t": "p",
+                "x": "\"Commercial AI showed different error patterns from model to model in breast cancer pathology reading, and we also found cases where it presented pathology findings that did not actually exist,\" Kang said. \"Sufficient validation must come first before AI is used in clinical practice, and the final diagnosis should be based on the pathologist's judgment.\""
+              },
+              {
+                "t": "p",
+                "x": "The findings were published in 'Breast Cancer Research (IF 6.2)', an international journal in the breast cancer field."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Knowtexのエージェント\n診療時に患者と治験を照合",
-          "body": "Knowtexは診療現場で患者を臨床試験とリアルタイムに照合するAIツールを投入した。",
-          "mini_headline": "Knowtex AIが患者と治験を照合",
+          "headline": "乳がん病理AI\nモデルで判読に差",
+          "body": "商用生成AIが乳がんの病理判読で、がんの種類を見逃したり存在しない所見を示したりした。",
+          "mini_headline": "乳がんAI判読、モデルごとに差",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "商用の生成人工知能（AI）が乳がんの病理画像を分析する際、モデルごとに異なる判読傾向を示すことが分かった。精度の高いモデルでも特定のがん種を見逃したり、実際には存在しない病理所見を示したりする例が確認され、現段階では独立した診断ツールとして使うのは難しいとする研究結果が出た。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "カトリック大学仁川聖母病院乳腺甲状腺外科のカン・ヨンジュン教授"
               },
               {
                 "t": "p",
-                "x": "人工知能企業のKnowtexは水曜日、診療前または診療現場で患者をリアルタイムにスクリーニングし、照合する臨床試験ツールの提供開始を発表した。"
+                "x": "カトリック大学仁川聖母病院乳腺甲状腺外科のカン・ヨンジュン教授の研究チームは、Claude Sonnet 4.6、Gemini 2.5 Pro、GPT-5.5など商用マルチモーダル大規模言語モデル（LLM）の乳がん病理画像の判読性能を比較分析した結果を14日に発表した。"
               },
               {
                 "t": "p",
-                "x": "KnowtexのClinical Trials Agentは、患者の電子健康記録(EHR)データを試験の選択・除外基準と照らし合わせてスクリーニングし、受診中に患者を実施中の臨床試験と照合できる。幹部によると、臨床試験における患者の自動スクリーニングと照合のための初のAIソリューションだという。"
+                "x": "研究は2019～2020年に仁川聖母病院で浸潤性乳がんと診断された患者427人の病理スライドを対象に行われた。研究チームは全組織画像と拡大画像を含む約7000枚の病理画像を構築し、三つのモデルにそれぞれ患者ごとの判読を行わせ、計1281件の結果を病理専門医の判読と比較した。"
               },
               {
                 "t": "p",
-                "x": "このツールは、Knowtexの臨床医向けAIアシスタントと同じプラットフォーム上で動作する。同社は当初、地域の腫瘍診療に注力していたが、現在のプラットフォームは200を超える診療科に広がっている。"
+                "x": "分析の結果、AIは単純な精度よりも誤りの方向性で違いを見せた。"
               },
               {
                 "t": "p",
-                "x": "カリフォルニア州の大規模な複数拠点の地域腫瘍診療グループを含む複数の顧客がツールを試験導入している。CTOで共同創業者のJocelyn Kangは「この一か月で15,000人超の患者をスクリーニングし、実施中の試験の適格者を400人以上特定した」と述べた。"
+                "x": "がんの種類を見分ける精度はClaudeが87.4%で最も高かったが、比較的まれな乳がん39例はすべて別の種類に分類した。がんの組織学的グレードの評価でもモデルごとの偏りが確認された。Claudeはグレード2、Geminiはグレード3、GPT-5.5はグレード1と判定する傾向があり、同じ病変でもモデルによって結果が変わりうることが示された。"
+              },
+              {
+                "t": "p",
+                "x": "病理画像に存在しない所見を生成する例も確認された。リンパ管侵襲のない画像で、Geminiは26件を侵襲ありと解釈し、腫瘍組織そのものが含まれない画像でも、AIは15件中14件でがんのグレードを示した。研究チームは、こうした結果は事実と異なる情報を生み出すという生成AIの特性について検証が必要であることを示す例だと説明した。"
+              },
+              {
+                "t": "p",
+                "x": "研究チームは、今回の分析がAIモデルの精度比較を超え、各モデルが異なる形で誤りを生じうることを確認した点に意義があると評価した。そのうえで、AIを病理診断に活用する場合でも、結果をそのまま受け入れるのではなく、病理専門医による検証を必ず併せて行うべきだと強調した。"
+              },
+              {
+                "t": "p",
+                "x": "カン教授は「商用AIは乳がんの病理判読でモデルごとに異なる誤りのパターンを示し、実際には存在しない病理所見を示すケースも確認された」とし、「臨床でAIを活用するには十分な検証が先行すべきで、最終診断は病理専門医の判断に基づいて行われるべきだ」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "今回の研究結果は、乳がん分野の国際学術誌『Breast Cancer Research（IF 6.2）』に掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Knowtex智能体\n在诊疗现场匹配临床试验",
-          "body": "Knowtex推出AI工具，可在诊疗现场实时筛选患者并匹配临床试验。",
-          "mini_headline": "Knowtex AI为患者匹配试验",
+          "headline": "乳腺癌病理AI\n不同模型判读各异",
+          "body": "商用生成式AI在乳腺癌病理判读中漏判癌症类型，还给出了并不存在的病理所见。",
+          "mini_headline": "乳腺癌AI判读各不相同",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "研究发现，商用生成式人工智能（AI）在分析乳腺癌病理图像时，不同模型呈现出不同的判读模式。即使是准确率较高的模型，也会漏掉特定癌症类型，或给出实际上并不存在的病理所见，研究结论认为现阶段难以将其作为独立诊断工具使用。"
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "天主教大学仁川圣母医院乳腺甲状腺外科教授Kang Young-jun"
               },
               {
                 "t": "p",
-                "x": "人工智能公司Knowtex周三宣布推出一款临床试验工具，可在诊疗前或诊疗现场实时筛选并匹配患者。"
+                "x": "天主教大学仁川圣母医院乳腺甲状腺外科教授Kang Young-jun的研究团队于14日公布了一项对比分析结果，比较了Claude Sonnet 4.6、Gemini 2.5 Pro、GPT-5.5等商用多模态大语言模型（LLM）判读乳腺癌病理图像的性能。"
               },
               {
                 "t": "p",
-                "x": "Knowtex的Clinical Trials Agent将患者的电子健康记录（EHR）数据与试验纳入和排除标准进行比对筛选，并可在就诊期间将患者与正在进行的临床试验匹配。公司高管称，这是首个用于临床试验患者自动筛选和匹配的AI解决方案。"
+                "x": "研究以2019~2020年在仁川圣母医院确诊为浸润性乳腺癌的427名患者的病理切片为对象。研究人员构建了约7000张病理图像，包括全组织图像和放大图像，让三个模型分别对每位患者进行判读，并将共计1281项结果与病理专科医生的判读进行比较。"
               },
               {
                 "t": "p",
-                "x": "该工具与Knowtex面向临床医生的AI助手运行在同一平台上。公司最初专注于社区肿瘤科，如今其平台已覆盖200多个专科。"
+                "x": "分析结果显示，AI之间的差异与其说体现在单纯的准确率上，不如说体现在错误的方向性上。"
               },
               {
                 "t": "p",
-                "x": "包括加利福尼亚州一家大型多地点社区肿瘤诊所在内的多家客户正在试用该工具。CTO兼联合创始人Jocelyn Kang说：“过去一个月里，它筛查了超过15,000名患者，并识别出400多名符合在研试验条件的患者。”"
+                "x": "在区分癌症类型方面，Claude的准确率最高，为87.4%，但它将39例相对罕见的乳腺癌病例全部归为其他类型。在评估癌症组织学分级时，也发现了各模型的偏向。Claude倾向于判定为2级，Gemini倾向于3级，GPT-5.5倾向于1级，表明即使是同一病灶，结果也可能因模型而异。"
+              },
+              {
+                "t": "p",
+                "x": "研究还发现了生成病理图像中并不存在的所见的情况。在没有淋巴血管侵犯的图像中，Gemini将26例解读为存在侵犯；在完全不含肿瘤组织的图像中，AI也在15例中的14例给出了癌症分级。研究人员表示，这些结果说明，生成式AI会生成与事实不符的信息，这一特性需要加以验证。"
+              },
+              {
+                "t": "p",
+                "x": "研究团队认为，此次分析的意义在于超越了AI模型准确率的比较，证实了各模型可能以不同方式产生错误。因此他们强调，即使将AI用于病理诊断，也不应直接采信结果，而必须同时由病理专科医生进行验证。"
+              },
+              {
+                "t": "p",
+                "x": "Kang Young-jun教授说：“商用AI在乳腺癌病理判读中，不同模型表现出不同的错误模式，也发现了给出实际并不存在的病理所见的情况。”他表示：“要在临床中使用AI，必须先进行充分验证，最终诊断应以病理专科医生的判断为基础。”"
+              },
+              {
+                "t": "p",
+                "x": "该研究结果已发表于乳腺癌领域国际学术期刊《Breast Cancer Research（IF 6.2）》。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Knowtex vincula\npacientes y ensayos en consulta",
-          "body": "Knowtex lanzó una herramienta de AI que criba y asigna pacientes a ensayos clínicos en tiempo real en la consulta.",
-          "mini_headline": "Knowtex AI vincula pacientes con ensayos",
+          "headline": "AI de patología mamaria:\ncada modelo lee distinto",
+          "body": "En lecturas de patología de cáncer de mama, la AI generativa comercial omitió tipos de cáncer e inventó hallazgos.",
+          "mini_headline": "AI y cáncer de mama: lecturas dispares",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "La inteligencia artificial (AI) generativa comercial mostró patrones de lectura distintos según el modelo al analizar imágenes de patología de cáncer de mama. Incluso los modelos más precisos pasaron por alto ciertos tipos de cáncer o presentaron hallazgos patológicos que en realidad no existían, por lo que, según el estudio, en la fase actual es difícil usarlos como herramientas de diagnóstico independientes."
+              },
+              {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2246672936.jpg?VersionId=AZn1m8lIjRQA5JQfMXNbwPJTuF9F9QrJ"
+                "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+                "cap": "Kang Young-jun, profesor de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea"
               },
               {
                 "t": "p",
-                "x": "La empresa de inteligencia artificial Knowtex anunció el miércoles el lanzamiento de una herramienta de ensayos clínicos que criba y asigna pacientes en tiempo real antes de la consulta o durante ella."
+                "x": "El equipo del profesor Kang Young-jun, de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea, publicó el día 14 los resultados de un análisis comparativo del rendimiento de grandes modelos de lenguaje (LLM) multimodales comerciales, como Claude Sonnet 4.6, Gemini 2.5 Pro y GPT-5.5, en la lectura de imágenes de patología de cáncer de mama."
               },
               {
                 "t": "p",
-                "x": "El Clinical Trials Agent de Knowtex coteja los datos de la historia clínica electrónica (EHR) de los pacientes con los criterios de inclusión y exclusión de los ensayos y puede asignar pacientes a ensayos clínicos activos durante las visitas. Sus directivos afirman que es la primera solución de AI para el cribado y la asignación automáticos de pacientes en ensayos clínicos."
+                "x": "El estudio se basó en las preparaciones histológicas de 427 pacientes diagnosticadas de cáncer de mama invasivo en el Incheon St. Mary's Hospital en 2019-2020. Los investigadores reunieron unas 7000 imágenes de patología, incluidas imágenes de tejido completo y ampliadas, pidieron a cada uno de los tres modelos que realizara lecturas por paciente y compararon un total de 1281 resultados con las lecturas de patólogos."
               },
               {
                 "t": "p",
-                "x": "La herramienta funciona en la misma plataforma que el asistente de AI de Knowtex para clínicos. La empresa se centró inicialmente en la oncología comunitaria; su plataforma abarca ahora más de 200 especialidades."
+                "x": "El análisis mostró que la AI se diferenciaba más en la dirección de sus errores que en la precisión simple."
               },
               {
                 "t": "p",
-                "x": "Varios clientes están probando la herramienta, entre ellos una gran consulta de oncología comunitaria con varias sedes en California. “En el último mes, cribó a más de 15,000 pacientes e identificó a más de 400 que cumplían los requisitos para ensayos activos”, dijo Jocelyn Kang, CTO y cofundadora."
+                "x": "Claude tuvo la mayor precisión al distinguir tipos de cáncer, con un 87.4%, pero clasificó como otros tipos los 39 casos de cáncer de mama relativamente raros. También se detectaron sesgos propios de cada modelo al evaluar el grado histológico. Claude tendía a asignar el grado 2, Gemini el grado 3 y GPT-5.5 el grado 1, lo que indica que una misma lesión puede recibir resultados distintos según el modelo."
+              },
+              {
+                "t": "p",
+                "x": "También se identificaron casos en los que se generaron hallazgos inexistentes en las imágenes. En imágenes sin invasión linfovascular, Gemini interpretó 26 casos como invasión, e incluso en imágenes que no contenían tejido tumoral, la AI asignó un grado de cáncer en 14 de 15 casos. Los investigadores explicaron que estos resultados muestran la necesidad de verificar la tendencia de la AI generativa a producir información que no se ajusta a los hechos."
+              },
+              {
+                "t": "p",
+                "x": "El equipo consideró que el análisis es relevante porque, más allá de comparar la precisión de los modelos de AI, confirmó que cada modelo puede cometer errores de formas distintas. Por ello, subrayó que, aunque se use la AI en el diagnóstico patológico, sus resultados no deben aceptarse tal cual y siempre deben ir acompañados de la verificación de un patólogo."
+              },
+              {
+                "t": "p",
+                "x": "\"La AI comercial mostró patrones de error distintos según el modelo en la lectura de patología de cáncer de mama, y también se detectaron casos en los que presentó hallazgos patológicos que en realidad no existían\", dijo el profesor Kang. \"Para usar la AI en la práctica clínica debe realizarse antes una validación suficiente, y el diagnóstico final debe basarse en el criterio del patólogo\"."
+              },
+              {
+                "t": "p",
+                "x": "Los resultados se publicaron en la revista internacional de cáncer de mama 'Breast Cancer Research (IF 6.2)'."
               }
             ]
           }
